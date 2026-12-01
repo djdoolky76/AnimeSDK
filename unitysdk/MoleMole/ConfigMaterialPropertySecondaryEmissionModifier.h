@@ -11,25 +11,25 @@
 #include "unitysdk/MoleMole/MaterialPropertyModifierValueVector.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-class ILLCEFBALCI;
+class BHHCBJIJOAH;
 
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOAFTERONENTER_OFFSET UNITYSDK_OFFSET(0x1BA58DE0)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOONENTER_FORUSER_OFFSET UNITYSDK_OFFSET(0x1BA5B5E0)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOONENTER_OFFSET UNITYSDK_OFFSET(0x1BA58CE0)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOWARMUP_OFFSET UNITYSDK_OFFSET(0x1BA5B400)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_ONDONE_OFFSET UNITYSDK_OFFSET(0x1BA5B650)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PREPAREONENTER_OFFSET UNITYSDK_OFFSET(0x1BA58810)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PREPAREONEXIT_OFFSET UNITYSDK_OFFSET(0x1BA58F30)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSENTER_OFFSET UNITYSDK_OFFSET(0x1BA58E40)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSEXIT_OFFSET UNITYSDK_OFFSET(0x1BA58F90)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSKEEP_OFFSET UNITYSDK_OFFSET(0x1BA59F30)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_SYNCENABLES_OFFSET UNITYSDK_OFFSET(0x1BA597D0)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_SYNCVALUES_OFFSET UNITYSDK_OFFSET(0x1BA59120)
-#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA5B6D0)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOAFTERONENTER_OFFSET UNITYSDK_OFFSET(0x1D5047F0)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOONENTER_FORUSER_OFFSET UNITYSDK_OFFSET(0x1D506FF0)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOONENTER_OFFSET UNITYSDK_OFFSET(0x1D5046F0)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOWARMUP_OFFSET UNITYSDK_OFFSET(0x1D506E10)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_ONDONE_OFFSET UNITYSDK_OFFSET(0x1D507060)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PREPAREONENTER_OFFSET UNITYSDK_OFFSET(0x1D504220)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PREPAREONEXIT_OFFSET UNITYSDK_OFFSET(0x1D504940)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSENTER_OFFSET UNITYSDK_OFFSET(0x1D504850)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSEXIT_OFFSET UNITYSDK_OFFSET(0x1D5049B0)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSKEEP_OFFSET UNITYSDK_OFFSET(0x1D505950)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_SYNCENABLES_OFFSET UNITYSDK_OFFSET(0x1D5051F0)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_SYNCVALUES_OFFSET UNITYSDK_OFFSET(0x1D504B40)
+#define MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5070F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigMaterialPropertySecondaryEmissionModifier_TypeDefinitionIndex = 86698;
+	inline static constexpr unsigned int ConfigMaterialPropertySecondaryEmissionModifier_TypeDefinitionIndex = 58282;
 
 	class ConfigMaterialPropertySecondaryEmissionModifier : public ::MoleMole::ConfigMaterialPropertyModifier
 	{
@@ -37,23 +37,23 @@ namespace MoleMole
 		::MoleMole::MaterialPropertyModifierValueTexture _SecondaryEmissionTex; // 0x48
 		::MoleMole::MaterialPropertyModifierValueTexture _SecondaryEmissionMaskTex; // 0x78
 		::UnityEngine::Color _MatCapColorTintFxRef; // 0xA8
-		::MoleMole::MaterialPropertyModifierValueVector _SecondaryEmissionTexSpeed; // 0xB8
-		::UnityEngine::Color _SecondaryEmissionColorDefault; // 0xD0
-		::MoleMole::MaterialPropertyModifierValueColor _MatCapColorTintFx; // 0xE0
-		::MoleMole::MaterialPropertyModifierValueFloat _MatCapBumpScaleFx; // 0xF4
-		::MoleMole::MaterialPropertyModifierValueFloat _VertexOffset; // 0xFC
-		::MoleMole::MaterialPropertyModifierEnumDefine::MaterialPropertyModifierValueSecondaryEmissionBlendMode _MatCapFX; // 0x104
-		::MoleMole::MaterialPropertyModifierValueBool _SecondaryEmissionUseUV2; // 0x107
-		::MoleMole::MaterialPropertyModifierValueBool _SecondaryEmissionMultiplyAlbedo; // 0x10A
-		::MoleMole::MaterialPropertyModifierValueBool _SecondaryEmission; // 0x10D
-		::UnityEngine::Color _SecondaryEmissionColorRef; // 0x110
-		::MoleMole::MaterialPropertyModifierValueColor _SecondaryEmissionColor; // 0x120
-		::MoleMole::MaterialPropertyModifierValueVector _ColorOverrideAlbedo; // 0x134
-		::MoleMole::MaterialPropertyModifierEnumDefine::MaterialPropertyModifierValueMaskChannelType _SecondaryEmissionMaskChannel; // 0x14C
-		::MoleMole::MaterialPropertyModifierEnumDefine::MaterialPropertyModifierValueChannelEnumType _SecondaryEmissionChannel; // 0x14F
+		::MoleMole::MaterialPropertyModifierValueVector _ColorOverrideAlbedo; // 0xB8
+		::MoleMole::MaterialPropertyModifierValueBool _SecondaryEmissionMultiplyAlbedo; // 0xD0
+		::MoleMole::MaterialPropertyModifierValueBool _SecondaryEmission; // 0xD3
 		::System::Byte _padding0[0x2];
-		::UnityEngine::Color _MatCapColorTintFxDefault; // 0x154
-		::MoleMole::MaterialPropertyModifierValueFloat _MatCapUSpeedFx; // 0x164
+		::MoleMole::MaterialPropertyModifierValueVector _SecondaryEmissionTexSpeed; // 0xD8
+		::MoleMole::MaterialPropertyModifierValueBool _SecondaryEmissionUseUV2; // 0xF0
+		::MoleMole::MaterialPropertyModifierEnumDefine::MaterialPropertyModifierValueSecondaryEmissionBlendMode _MatCapFX; // 0xF3
+		::MoleMole::MaterialPropertyModifierEnumDefine::MaterialPropertyModifierValueChannelEnumType _SecondaryEmissionChannel; // 0xF6
+		::MoleMole::MaterialPropertyModifierEnumDefine::MaterialPropertyModifierValueMaskChannelType _SecondaryEmissionMaskChannel; // 0xF9
+		::UnityEngine::Color _SecondaryEmissionColorRef; // 0xFC
+		::MoleMole::MaterialPropertyModifierValueColor _MatCapColorTintFx; // 0x10C
+		::UnityEngine::Color _MatCapColorTintFxDefault; // 0x120
+		::MoleMole::MaterialPropertyModifierValueFloat _VertexOffset; // 0x130
+		::UnityEngine::Color _SecondaryEmissionColorDefault; // 0x138
+		::MoleMole::MaterialPropertyModifierValueFloat _MatCapUSpeedFx; // 0x148
+		::MoleMole::MaterialPropertyModifierValueColor _SecondaryEmissionColor; // 0x150
+		::MoleMole::MaterialPropertyModifierValueFloat _MatCapBumpScaleFx; // 0x164
 
 		::System::Void _ctor()
 		{
@@ -65,44 +65,44 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PREPAREONENTER_OFFSET))(this);
 		}
 
-		::System::Void DoOnEnter(::ILLCEFBALCI* instance)
+		::System::Void DoOnEnter(::BHHCBJIJOAH* instance)
 		{
-			return ((::System::Void(*)(::PVOID, ::ILLCEFBALCI*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOONENTER_OFFSET))(this, instance);
+			return ((::System::Void(*)(::PVOID, ::BHHCBJIJOAH*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOONENTER_OFFSET))(this, instance);
 		}
 
-		::System::Void DoAfterOnEnter(::ILLCEFBALCI* instance)
+		::System::Void DoAfterOnEnter(::BHHCBJIJOAH* instance)
 		{
-			return ((::System::Void(*)(::PVOID, ::ILLCEFBALCI*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOAFTERONENTER_OFFSET))(this, instance);
+			return ((::System::Void(*)(::PVOID, ::BHHCBJIJOAH*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOAFTERONENTER_OFFSET))(this, instance);
 		}
 
-		::System::Void ProcessEnter(::ILLCEFBALCI* instance, ::System::Single timer)
+		::System::Void ProcessEnter(::BHHCBJIJOAH* instance, ::System::Single timer)
 		{
-			return ((::System::Void(*)(::PVOID, ::ILLCEFBALCI*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSENTER_OFFSET))(this, instance, timer);
+			return ((::System::Void(*)(::PVOID, ::BHHCBJIJOAH*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSENTER_OFFSET))(this, instance, timer);
 		}
 
-		::System::Void PrepareOnExit(::ILLCEFBALCI* instance)
+		::System::Void PrepareOnExit(::BHHCBJIJOAH* instance)
 		{
-			return ((::System::Void(*)(::PVOID, ::ILLCEFBALCI*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PREPAREONEXIT_OFFSET))(this, instance);
+			return ((::System::Void(*)(::PVOID, ::BHHCBJIJOAH*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PREPAREONEXIT_OFFSET))(this, instance);
 		}
 
-		::System::Void ProcessExit(::ILLCEFBALCI* instance, ::System::Single timer)
+		::System::Void ProcessExit(::BHHCBJIJOAH* instance, ::System::Single timer)
 		{
-			return ((::System::Void(*)(::PVOID, ::ILLCEFBALCI*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSEXIT_OFFSET))(this, instance, timer);
+			return ((::System::Void(*)(::PVOID, ::BHHCBJIJOAH*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSEXIT_OFFSET))(this, instance, timer);
 		}
 
-		::System::Void SyncValues(::ILLCEFBALCI* instance)
+		::System::Void SyncValues(::BHHCBJIJOAH* instance)
 		{
-			return ((::System::Void(*)(::PVOID, ::ILLCEFBALCI*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_SYNCVALUES_OFFSET))(this, instance);
+			return ((::System::Void(*)(::PVOID, ::BHHCBJIJOAH*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_SYNCVALUES_OFFSET))(this, instance);
 		}
 
-		::System::Void SyncEnables(::ILLCEFBALCI* instance, ::System::Boolean stop)
+		::System::Void SyncEnables(::BHHCBJIJOAH* instance, ::System::Boolean stop)
 		{
-			return ((::System::Void(*)(::PVOID, ::ILLCEFBALCI*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_SYNCENABLES_OFFSET))(this, instance, stop);
+			return ((::System::Void(*)(::PVOID, ::BHHCBJIJOAH*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_SYNCENABLES_OFFSET))(this, instance, stop);
 		}
 
-		::System::Void ProcessKeep(::ILLCEFBALCI* instance, ::System::Single timer)
+		::System::Void ProcessKeep(::BHHCBJIJOAH* instance, ::System::Single timer)
 		{
-			return ((::System::Void(*)(::PVOID, ::ILLCEFBALCI*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSKEEP_OFFSET))(this, instance, timer);
+			return ((::System::Void(*)(::PVOID, ::BHHCBJIJOAH*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_PROCESSKEEP_OFFSET))(this, instance, timer);
 		}
 
 		::System::Void DoWarmUp()
@@ -110,14 +110,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOWARMUP_OFFSET))(this);
 		}
 
-		::System::Void DoOnEnter_ForUser(::ILLCEFBALCI* instance)
+		::System::Void DoOnEnter_ForUser(::BHHCBJIJOAH* instance)
 		{
-			return ((::System::Void(*)(::PVOID, ::ILLCEFBALCI*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOONENTER_FORUSER_OFFSET))(this, instance);
+			return ((::System::Void(*)(::PVOID, ::BHHCBJIJOAH*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_DOONENTER_FORUSER_OFFSET))(this, instance);
 		}
 
-		::System::Void OnDone(::ILLCEFBALCI* instance)
+		::System::Void OnDone(::BHHCBJIJOAH* instance)
 		{
-			return ((::System::Void(*)(::PVOID, ::ILLCEFBALCI*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_ONDONE_OFFSET))(this, instance);
+			return ((::System::Void(*)(::PVOID, ::BHHCBJIJOAH*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGMATERIALPROPERTYSECONDARYEMISSIONMODIFIER_ONDONE_OFFSET))(this, instance);
 		}
 	};
 }

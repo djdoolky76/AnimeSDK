@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ExitUntilAnimationSuccess_AnimationType_TypeDefinitionIndex = 66436;
+	inline static constexpr unsigned int ExitUntilAnimationSuccess_AnimationType_TypeDefinitionIndex = 68272;
 
 	enum class ExitUntilAnimationSuccess_AnimationType : ::System::Int32
 	{
-		Normal = 0,
 		LoopCheckFirst = 1,
 		LoopCheckAlways = 2,
+		Normal = 0,
 	};
 }

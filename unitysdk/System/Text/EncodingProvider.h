@@ -7,14 +7,14 @@ namespace System::Text { class DecoderFallback; }
 namespace System::Text { class EncoderFallback; }
 namespace System::Text { class Encoding; }
 
-#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODINGFROMPROVIDER_1_OFFSET UNITYSDK_OFFSET(0x1C8B8F30)
-#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODINGFROMPROVIDER_2_OFFSET UNITYSDK_OFFSET(0x1C8B9070)
-#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODINGFROMPROVIDER_3_OFFSET UNITYSDK_OFFSET(0x1C8B91C0)
-#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODINGFROMPROVIDER_OFFSET UNITYSDK_OFFSET(0x1C8B8DF0)
-#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODING_2_OFFSET UNITYSDK_OFFSET(0x1C8B8C30)
-#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODING_3_OFFSET UNITYSDK_OFFSET(0x1C8B8D10)
-#define SYSTEM_TEXT_ENCODINGPROVIDER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C8B9330)
-#define SYSTEM_TEXT_ENCODINGPROVIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C8B8C20)
+#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODINGFROMPROVIDER_1_OFFSET UNITYSDK_OFFSET(0x1DE8DFF0)
+#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODINGFROMPROVIDER_2_OFFSET UNITYSDK_OFFSET(0x1DE8E130)
+#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODINGFROMPROVIDER_3_OFFSET UNITYSDK_OFFSET(0x1DE8E280)
+#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODINGFROMPROVIDER_OFFSET UNITYSDK_OFFSET(0x1DE8DEB0)
+#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODING_2_OFFSET UNITYSDK_OFFSET(0x1DE8DCF0)
+#define SYSTEM_TEXT_ENCODINGPROVIDER_GETENCODING_3_OFFSET UNITYSDK_OFFSET(0x1DE8DDD0)
+#define SYSTEM_TEXT_ENCODINGPROVIDER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE8E3F0)
+#define SYSTEM_TEXT_ENCODINGPROVIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE8DCE0)
 
 namespace System::Text
 {
@@ -23,13 +23,13 @@ namespace System::Text
 	class EncodingProvider : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet_s_InternalSyncObject()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(EncodingProvider_TypeDefinitionIndex)->GetStaticField(0x10F0);
-		}
 		static ::Il2CppArray<::System::Text::EncodingProvider*>** StaticGet_s_providers()
 		{
-			return (::Il2CppArray<::System::Text::EncodingProvider*>**)Il2CppClass::FromTypeDefinitionIndex(EncodingProvider_TypeDefinitionIndex)->GetStaticField(0x10F8);
+			return (::Il2CppArray<::System::Text::EncodingProvider*>**)Il2CppClass::FromTypeDefinitionIndex(EncodingProvider_TypeDefinitionIndex)->GetStaticField(0x10F0);
+		}
+		static ::System::Object** StaticGet_s_InternalSyncObject()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(EncodingProvider_TypeDefinitionIndex)->GetStaticField(0x10F8);
 		}
 
 		::System::Void _ctor()

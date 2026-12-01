@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/Bounds.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_SERILIZEDBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x18958890)
+#define MOLEMOLE_SERILIZEDBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x14760650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SerilizedBounds_TypeDefinitionIndex = 40951;
+	inline static constexpr unsigned int SerilizedBounds_TypeDefinitionIndex = 93080;
 
 	class SerilizedBounds : public ::UnityEngine::MonoBehaviour
 	{

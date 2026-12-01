@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleSelectPageController___c__DisplayClass77_1_TypeDefinitionIndex = 59200;
+	inline static constexpr unsigned int UIRoleSelectPageController___c__DisplayClass77_1_TypeDefinitionIndex = 89563;
 
 	template <typename T>
 	struct alignas(8) UIRoleSelectPageController___c__DisplayClass77_1

@@ -4,11 +4,11 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_THREADING_PARALLEL_FOR_OFFSET UNITYSDK_OFFSET(0x1ED61EF0)
+#define FLUFFYUNDERWARE_DEVTOOLS_THREADING_PARALLEL_FOR_OFFSET UNITYSDK_OFFSET(0x204DB0E0)
 
 namespace FluffyUnderware::DevTools::Threading
 {
-	inline static constexpr unsigned int Parallel_TypeDefinitionIndex = 28458;
+	inline static constexpr unsigned int Parallel_TypeDefinitionIndex = 29354;
 
 	class Parallel : public ::System::Object
 	{

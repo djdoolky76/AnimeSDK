@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MOLEMOLE_CASETEST_REMOTEMINVALUEATTRIBUTE_GET_MINVALUE_OFFSET UNITYSDK_OFFSET(0x11E6B0B0)
-#define MOLEMOLE_CASETEST_REMOTEMINVALUEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x11E6B0C0)
+#define MOLEMOLE_CASETEST_REMOTEMINVALUEATTRIBUTE_GET_MINVALUE_OFFSET UNITYSDK_OFFSET(0x1363E0C0)
+#define MOLEMOLE_CASETEST_REMOTEMINVALUEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1363E0D0)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int RemoteMinValueAttribute_TypeDefinitionIndex = 88236;
+	inline static constexpr unsigned int RemoteMinValueAttribute_TypeDefinitionIndex = 95389;
 
 	class RemoteMinValueAttribute : public ::System::Attribute
 	{

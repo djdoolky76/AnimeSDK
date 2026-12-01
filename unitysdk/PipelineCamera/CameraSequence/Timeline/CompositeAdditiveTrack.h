@@ -4,11 +4,11 @@
 
 namespace PipelineCamera::CameraSequence { class CoreDataCompositeAdditiveTrack; }
 
-#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_COMPOSITEADDITIVETRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x2006F9F0)
+#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_COMPOSITEADDITIVETRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x217ECDC0)
 
 namespace PipelineCamera::CameraSequence::Timeline
 {
-	inline static constexpr unsigned int CompositeAdditiveTrack_TypeDefinitionIndex = 96102;
+	inline static constexpr unsigned int CompositeAdditiveTrack_TypeDefinitionIndex = 99999;
 
 	class CompositeAdditiveTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

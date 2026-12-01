@@ -3,10 +3,10 @@
 #include "unitysdk/WwiseObjectReference.h"
 #include "unitysdk/WwiseObjectType.h"
 
-#define WWISEEVENTREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x1FFDDE90)
-#define WWISEEVENTREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFDDEA0)
+#define WWISEEVENTREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x21756030)
+#define WWISEEVENTREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x21756040)
 
-inline static constexpr unsigned int WwiseEventReference_TypeDefinitionIndex = 33289;
+inline static constexpr unsigned int WwiseEventReference_TypeDefinitionIndex = 34197;
 
 class WwiseEventReference : public ::WwiseObjectReference
 {

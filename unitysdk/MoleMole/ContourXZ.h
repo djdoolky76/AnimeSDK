@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_CONTOURXZ__CTOR_OFFSET UNITYSDK_OFFSET(0x118F73F0)
+#define MOLEMOLE_CONTOURXZ__CTOR_OFFSET UNITYSDK_OFFSET(0x16E37780)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ContourXZ_TypeDefinitionIndex = 55119;
+	inline static constexpr unsigned int ContourXZ_TypeDefinitionIndex = 93871;
 
 	class ContourXZ : public ::System::Object
 	{

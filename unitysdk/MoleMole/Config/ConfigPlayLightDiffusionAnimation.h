@@ -4,32 +4,32 @@
 #include "unitysdk/MoleMole/Config/ConfigUIBaseActionNode.h"
 #include "unitysdk/MoleMole/Vector2Int.h"
 
-class ADCIIHIOAMH;
+class GJACGENHMPJ;
 
-#define MOLEMOLE_CONFIG_CONFIGPLAYLIGHTDIFFUSIONANIMATION_GETUIANIMATIONNODE_OFFSET UNITYSDK_OFFSET(0x1BA39AF0)
-#define MOLEMOLE_CONFIG_CONFIGPLAYLIGHTDIFFUSIONANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA39BB0)
+#define MOLEMOLE_CONFIG_CONFIGPLAYLIGHTDIFFUSIONANIMATION_GETUIANIMATIONNODE_OFFSET UNITYSDK_OFFSET(0x1D4E2710)
+#define MOLEMOLE_CONFIG_CONFIGPLAYLIGHTDIFFUSIONANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4E27D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPlayLightDiffusionAnimation_TypeDefinitionIndex = 92405;
+	inline static constexpr unsigned int ConfigPlayLightDiffusionAnimation_TypeDefinitionIndex = 54609;
 
 	class ConfigPlayLightDiffusionAnimation : public ::MoleMole::Config::ConfigUIBaseActionNode
 	{
 	public:
-		::System::Boolean UsePlayerPos; // 0x18
-		::System::Byte _padding0[0x3];
+		::System::Single DiffusionDuration; // 0x18
 		::MoleMole::Vector2Int StartPos; // 0x1C
-		::MoleMole::Config::ConfigPlayLightDiffusionAnimation_DiffusionType Diffusion; // 0x24
-		::System::Single DiffusionDuration; // 0x28
+		::System::Boolean UsePlayerPos; // 0x24
+		::System::Byte _padding0[0x3];
+		::MoleMole::Config::ConfigPlayLightDiffusionAnimation_DiffusionType Diffusion; // 0x28
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPLAYLIGHTDIFFUSIONANIMATION__CTOR_OFFSET))(this);
 		}
 
-		::ADCIIHIOAMH* GetUIAnimationNode()
+		::GJACGENHMPJ* GetUIAnimationNode()
 		{
-			return ((::ADCIIHIOAMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPLAYLIGHTDIFFUSIONANIMATION_GETUIANIMATIONNODE_OFFSET))(this);
+			return ((::GJACGENHMPJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPLAYLIGHTDIFFUSIONANIMATION_GETUIANIMATIONNODE_OFFSET))(this);
 		}
 	};
 }

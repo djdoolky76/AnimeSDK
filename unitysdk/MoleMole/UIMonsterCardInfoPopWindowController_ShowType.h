@@ -3,14 +3,14 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMonsterCardInfoPopWindowController_ShowType_TypeDefinitionIndex = 86429;
+	inline static constexpr unsigned int UIMonsterCardInfoPopWindowController_ShowType_TypeDefinitionIndex = 41778;
 
 	enum class UIMonsterCardInfoPopWindowController_ShowType : ::System::Int32
 	{
-		HDD = 2,
-		CampIdle = 4,
 		Hollow = 1,
-		ActivityBattle = 3,
 		Abyss = 0,
+		CampIdle = 4,
+		ActivityBattle = 3,
+		HDD = 2,
 	};
 }

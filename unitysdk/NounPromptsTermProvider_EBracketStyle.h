@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NounPromptsTermProvider_EBracketStyle_TypeDefinitionIndex = 76592;
+inline static constexpr unsigned int NounPromptsTermProvider_EBracketStyle_TypeDefinitionIndex = 61520;
 
 enum class NounPromptsTermProvider_EBracketStyle : ::System::Int32
 {
-	Square = 1,
-	None = 0,
 	Corner = 2,
+	None = 0,
+	Square = 1,
 };

@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_TRANSITIONDISPLAYITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x14AEB500)
+#define MOLEMOLE_GALGAME_TRANSITIONDISPLAYITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x13D12E40)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int TransitionDisplayItem_TypeDefinitionIndex = 88566;
+	inline static constexpr unsigned int TransitionDisplayItem_TypeDefinitionIndex = 67198;
 
 	class TransitionDisplayItem : public ::System::Object
 	{

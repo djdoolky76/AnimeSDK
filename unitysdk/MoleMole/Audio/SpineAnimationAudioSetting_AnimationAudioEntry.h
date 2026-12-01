@@ -6,7 +6,7 @@ namespace MoleMole::Config { class ConfigSoundActionGeneral; }
 
 namespace MoleMole::Audio
 {
-	inline static constexpr unsigned int SpineAnimationAudioSetting_AnimationAudioEntry_TypeDefinitionIndex = 80251;
+	inline static constexpr unsigned int SpineAnimationAudioSetting_AnimationAudioEntry_TypeDefinitionIndex = 60138;
 
 	struct alignas(8) SpineAnimationAudioSetting_AnimationAudioEntry
 	{

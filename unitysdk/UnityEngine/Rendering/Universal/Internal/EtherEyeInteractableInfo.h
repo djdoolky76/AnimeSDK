@@ -6,12 +6,12 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_ETHEREYEINTERACTABLEINFO_GET_ENABLEPASS_OFFSET UNITYSDK_OFFSET(0x1E15AD40)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_ETHEREYEINTERACTABLEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E15AD70)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_ETHEREYEINTERACTABLEINFO_GET_ENABLEPASS_OFFSET UNITYSDK_OFFSET(0x1F6C5A10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_ETHEREYEINTERACTABLEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C5A40)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int EtherEyeInteractableInfo_TypeDefinitionIndex = 27004;
+	inline static constexpr unsigned int EtherEyeInteractableInfo_TypeDefinitionIndex = 27635;
 
 	class EtherEyeInteractableInfo : public ::System::Object
 	{

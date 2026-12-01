@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISCARYNIGHTRECOMMENDCARDINFOWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1859EA50)
+#define MOLEMOLE_UISCARYNIGHTRECOMMENDCARDINFOWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1842F190)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightRecommendCardInfoWidgetController_Context_TypeDefinitionIndex = 79435;
+	inline static constexpr unsigned int UIScaryNightRecommendCardInfoWidgetController_Context_TypeDefinitionIndex = 46715;
 
 	class UIScaryNightRecommendCardInfoWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

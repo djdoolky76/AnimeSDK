@@ -3,12 +3,13 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int TeleportSelectionType_TypeDefinitionIndex = 61947;
+	inline static constexpr unsigned int TeleportSelectionType_TypeDefinitionIndex = 78159;
 
 	enum class TeleportSelectionType : ::System::Int32
 	{
-		Hookshot = 1,
 		Unknown = -1,
 		Zhenzhen = 0,
+		Hookshot = 1,
+		BreakDoor = 2,
 	};
 }

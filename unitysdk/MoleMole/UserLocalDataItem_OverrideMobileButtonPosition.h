@@ -4,12 +4,12 @@
 #include "unitysdk/MoleMole/ConfigUICommon_Input_PositionType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_USERLOCALDATAITEM_OVERRIDEMOBILEBUTTONPOSITION_DGNAAPGKIPL_OFFSET UNITYSDK_OFFSET(0x120A60A0)
-#define MOLEMOLE_USERLOCALDATAITEM_OVERRIDEMOBILEBUTTONPOSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x120A6090)
+#define MOLEMOLE_USERLOCALDATAITEM_OVERRIDEMOBILEBUTTONPOSITION_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0x12DCC670)
+#define MOLEMOLE_USERLOCALDATAITEM_OVERRIDEMOBILEBUTTONPOSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x12DCC660)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UserLocalDataItem_OverrideMobileButtonPosition_TypeDefinitionIndex = 89805;
+	inline static constexpr unsigned int UserLocalDataItem_OverrideMobileButtonPosition_TypeDefinitionIndex = 46277;
 
 	class UserLocalDataItem_OverrideMobileButtonPosition : public ::System::Object
 	{
@@ -25,9 +25,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_OVERRIDEMOBILEBUTTONPOSITION__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition* DGNAAPGKIPL()
+		::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition* DFKGBHLNJNB()
 		{
-			return ((::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_OVERRIDEMOBILEBUTTONPOSITION_DGNAAPGKIPL_OFFSET))(this);
+			return ((::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_OVERRIDEMOBILEBUTTONPOSITION_DFKGBHLNJNB_OFFSET))(this);
 		}
 	};
 }

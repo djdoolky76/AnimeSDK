@@ -7,29 +7,29 @@ namespace System { template <typename T> class Comparison_1; }
 namespace UnityEngine::Timeline { class Frame; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define UNITYENGINE_TIMELINE_TRACKASSET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC37890)
-#define UNITYENGINE_TIMELINE_TRACKASSET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC378D0)
-#define UNITYENGINE_TIMELINE_TRACKASSET___C__GET_END_B__59_0_OFFSET UNITYSDK_OFFSET(0x1FC378E0)
-#define UNITYENGINE_TIMELINE_TRACKASSET___C__SORTCLIPS_B__153_0_OFFSET UNITYSDK_OFFSET(0x1FC37900)
+#define UNITYENGINE_TIMELINE_TRACKASSET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x2137CB40)
+#define UNITYENGINE_TIMELINE_TRACKASSET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x2137CB80)
+#define UNITYENGINE_TIMELINE_TRACKASSET___C__GET_END_B__59_0_OFFSET UNITYSDK_OFFSET(0x2137CB90)
+#define UNITYENGINE_TIMELINE_TRACKASSET___C__SORTCLIPS_B__153_0_OFFSET UNITYSDK_OFFSET(0x2137CBB0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TrackAsset___c_TypeDefinitionIndex = 32367;
+	inline static constexpr unsigned int TrackAsset___c_TypeDefinitionIndex = 33275;
 
 	class TrackAsset___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(TrackAsset___c_TypeDefinitionIndex)->GetStaticField(0x29260);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(TrackAsset___c_TypeDefinitionIndex)->GetStaticField(0x2A650);
 		}
 		static ::System::Func_2<::UnityEngine::Timeline::Frame*, ::System::Single>** StaticGet___9__59_0()
 		{
-			return (::System::Func_2<::UnityEngine::Timeline::Frame*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(TrackAsset___c_TypeDefinitionIndex)->GetStaticField(0x29268);
+			return (::System::Func_2<::UnityEngine::Timeline::Frame*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(TrackAsset___c_TypeDefinitionIndex)->GetStaticField(0x2A658);
 		}
 		static ::System::Comparison_1<::UnityEngine::Timeline::TimelineClip*>** StaticGet___9__153_0()
 		{
-			return (::System::Comparison_1<::UnityEngine::Timeline::TimelineClip*>**)Il2CppClass::FromTypeDefinitionIndex(TrackAsset___c_TypeDefinitionIndex)->GetStaticField(0x29270);
+			return (::System::Comparison_1<::UnityEngine::Timeline::TimelineClip*>**)Il2CppClass::FromTypeDefinitionIndex(TrackAsset___c_TypeDefinitionIndex)->GetStaticField(0x2A660);
 		}
 
 		static ::System::Void _cctor()

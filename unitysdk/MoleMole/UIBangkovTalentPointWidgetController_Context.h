@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class DMHOLJNNCJA_FIMJMKHPCBG;
+class FCJLCKKCMIP_LKKICIMDNMJ;
 namespace System { class Object; }
-template <typename T> class LJHFMILANJA_1;
+template <typename T> class OFFOKECEPFF_1;
 
-#define MOLEMOLE_UIBANGKOVTALENTPOINTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19190070)
+#define MOLEMOLE_UIBANGKOVTALENTPOINTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C39A6A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovTalentPointWidgetController_Context_TypeDefinitionIndex = 44562;
+	inline static constexpr unsigned int UIBangkovTalentPointWidgetController_Context_TypeDefinitionIndex = 65067;
 
 	class UIBangkovTalentPointWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::DMHOLJNNCJA_FIMJMKHPCBG* Node; // 0x28
-		::LJHFMILANJA_1<::System::Object*>* PropertyCurrentSelectedNode; // 0x30
+		::FCJLCKKCMIP_LKKICIMDNMJ* Node; // 0x28
+		::OFFOKECEPFF_1<::System::Object*>* PropertyCurrentSelectedNode; // 0x30
 		::System::Boolean IsForeground; // 0x38
 
 		::System::Void _ctor()

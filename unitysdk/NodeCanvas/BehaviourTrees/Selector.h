@@ -6,22 +6,23 @@
 namespace NodeCanvas::Framework { class IBlackboard; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_SELECTOR_ONCHILDDISCONNECTED_OFFSET UNITYSDK_OFFSET(0x1F2FFF80)
-#define NODECANVAS_BEHAVIOURTREES_SELECTOR_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1F2FFCA0)
-#define NODECANVAS_BEHAVIOURTREES_SELECTOR_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x1F2FFF90)
-#define NODECANVAS_BEHAVIOURTREES_SELECTOR_ONRESET_OFFSET UNITYSDK_OFFSET(0x1F2FFF20)
-#define NODECANVAS_BEHAVIOURTREES_SELECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2FFFF0)
+#define NODECANVAS_BEHAVIOURTREES_SELECTOR_ONCHILDDISCONNECTED_OFFSET UNITYSDK_OFFSET(0x209EABE0)
+#define NODECANVAS_BEHAVIOURTREES_SELECTOR_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x209EA900)
+#define NODECANVAS_BEHAVIOURTREES_SELECTOR_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x209EABF0)
+#define NODECANVAS_BEHAVIOURTREES_SELECTOR_ONRESET_OFFSET UNITYSDK_OFFSET(0x209EAB80)
+#define NODECANVAS_BEHAVIOURTREES_SELECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x209EAC50)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Selector_TypeDefinitionIndex = 29900;
+	inline static constexpr unsigned int Selector_TypeDefinitionIndex = 31791;
 
 	class Selector : public ::NodeCanvas::BehaviourTrees::BTComposite
 	{
 	public:
-		::System::Int32 lastRunningNodeIndex; // 0x78
-		::System::Boolean random; // 0x7C
-		::System::Boolean dynamic; // 0x7D
+		::System::Boolean random; // 0x78
+		::System::Boolean dynamic; // 0x79
+		::System::Byte _padding0[0x2];
+		::System::Int32 lastRunningNodeIndex; // 0x7C
 
 		::System::Void _ctor()
 		{

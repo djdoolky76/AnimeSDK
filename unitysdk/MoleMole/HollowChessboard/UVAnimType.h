@@ -3,12 +3,12 @@
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int UVAnimType_TypeDefinitionIndex = 42771;
+	inline static constexpr unsigned int UVAnimType_TypeDefinitionIndex = 48910;
 
 	enum class UVAnimType : ::System::Int32
 	{
-		FixAnchorScaleAnim = 2,
 		Normal = 1,
 		FullFillScaleAnim = 0,
+		FixAnchorScaleAnim = 2,
 	};
 }

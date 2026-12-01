@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/CameraShotData_EKNIALFMDNP.h"
+#include "unitysdk/MoleMole/CameraShotData_INPICNDHHBP.h"
 #include "unitysdk/System/ValueType.h"
 
 namespace System { class String; }
@@ -8,11 +8,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraShotData_ShotAttachOffsetData_TypeDefinitionIndex = 46405;
+	inline static constexpr unsigned int CameraShotData_ShotAttachOffsetData_TypeDefinitionIndex = 51401;
 
 	struct alignas(8) CameraShotData_ShotAttachOffsetData
 	{
-		::MoleMole::CameraShotData_EKNIALFMDNP followType; // 0x10
+		::MoleMole::CameraShotData_INPICNDHHBP followType; // 0x10
 		::System::Byte _padding0[0x4];
 		::System::String* baseAttachPoint; // 0x18
 		::System::Boolean alwaysCalcOffset; // 0x20

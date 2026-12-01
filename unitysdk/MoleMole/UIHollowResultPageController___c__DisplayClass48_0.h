@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIHollowResultPageController; }
 
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__DISPLAYCLASS48_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1978D300)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__DISPLAYCLASS48_0__DOSHOWPROGRESS_B__0_OFFSET UNITYSDK_OFFSET(0x1978D310)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__DISPLAYCLASS48_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B34380)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__DISPLAYCLASS48_0__DOSHOWPROGRESS_B__0_OFFSET UNITYSDK_OFFSET(0x19B34390)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowResultPageController___c__DisplayClass48_0_TypeDefinitionIndex = 71575;
+	inline static constexpr unsigned int UIHollowResultPageController___c__DisplayClass48_0_TypeDefinitionIndex = 71448;
 
 	class UIHollowResultPageController___c__DisplayClass48_0 : public ::System::Object
 	{

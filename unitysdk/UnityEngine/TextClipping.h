@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TextClipping_TypeDefinitionIndex = 6431;
+	inline static constexpr unsigned int TextClipping_TypeDefinitionIndex = 6434;
 
 	enum class TextClipping : ::System::Int32
 	{

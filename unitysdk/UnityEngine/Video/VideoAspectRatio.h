@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Video
 {
-	inline static constexpr unsigned int VideoAspectRatio_TypeDefinitionIndex = 18577;
+	inline static constexpr unsigned int VideoAspectRatio_TypeDefinitionIndex = 19149;
 
 	enum class VideoAspectRatio : ::System::Int32
 	{

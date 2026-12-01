@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int INapNotification_TypeDefinitionIndex = 32478;
+	inline static constexpr unsigned int INapNotification_TypeDefinitionIndex = 33386;
 
 	class INapNotification
 	{

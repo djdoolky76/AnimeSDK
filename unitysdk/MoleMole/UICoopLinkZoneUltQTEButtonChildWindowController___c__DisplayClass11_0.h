@@ -5,12 +5,12 @@
 namespace MoleMole { class UICoopLinkZoneUltQTEButtonChildWindowController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UICOOPLINKZONEULTQTEBUTTONCHILDWINDOWCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1739BC20)
-#define MOLEMOLE_UICOOPLINKZONEULTQTEBUTTONCHILDWINDOWCONTROLLER___C__DISPLAYCLASS11_0__PLAYFADEOUTANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1739BC30)
+#define MOLEMOLE_UICOOPLINKZONEULTQTEBUTTONCHILDWINDOWCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19150A60)
+#define MOLEMOLE_UICOOPLINKZONEULTQTEBUTTONCHILDWINDOWCONTROLLER___C__DISPLAYCLASS11_0__PLAYFADEOUTANIM_B__0_OFFSET UNITYSDK_OFFSET(0x19150A70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopLinkZoneUltQTEButtonChildWindowController___c__DisplayClass11_0_TypeDefinitionIndex = 42108;
+	inline static constexpr unsigned int UICoopLinkZoneUltQTEButtonChildWindowController___c__DisplayClass11_0_TypeDefinitionIndex = 69255;
 
 	class UICoopLinkZoneUltQTEButtonChildWindowController___c__DisplayClass11_0 : public ::System::Object
 	{

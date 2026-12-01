@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int ITwoPointDragReceiver_TypeDefinitionIndex = 82554;
+	inline static constexpr unsigned int ITwoPointDragReceiver_TypeDefinitionIndex = 96895;
 
 	class ITwoPointDragReceiver
 	{

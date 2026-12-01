@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BPHGNMNLLHF;
-class PLDJFGCHMKK;
+class KICNGBEOMDI;
+class OMAEGAOCBAK;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIACTIVITYFISHMAINPAGECONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A11E5A0)
-#define MOLEMOLE_UIACTIVITYFISHMAINPAGECONTROLLER___C__DISPLAYCLASS23_0__REFRESHAVATARREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x1A11E5B0)
-#define MOLEMOLE_UIACTIVITYFISHMAINPAGECONTROLLER___C__DISPLAYCLASS23_0__REFRESHAVATARREWARD_G__ONINFOBTNCLICK_1_OFFSET UNITYSDK_OFFSET(0x1A11E6C0)
+#define MOLEMOLE_UIACTIVITYFISHMAINPAGECONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B1648D0)
+#define MOLEMOLE_UIACTIVITYFISHMAINPAGECONTROLLER___C__DISPLAYCLASS23_0__REFRESHAVATARREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x1B1648E0)
+#define MOLEMOLE_UIACTIVITYFISHMAINPAGECONTROLLER___C__DISPLAYCLASS23_0__REFRESHAVATARREWARD_G__ONINFOBTNCLICK_1_OFFSET UNITYSDK_OFFSET(0x1B1649E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityFishMainPageController___c__DisplayClass23_0_TypeDefinitionIndex = 46849;
+	inline static constexpr unsigned int UIActivityFishMainPageController___c__DisplayClass23_0_TypeDefinitionIndex = 68814;
 
 	class UIActivityFishMainPageController___c__DisplayClass23_0 : public ::System::Object
 	{
 	public:
-		::PLDJFGCHMKK* reward; // 0x10
-		::System::Collections::Generic::List_1<::BPHGNMNLLHF*>* avatarItemList; // 0x18
+		::KICNGBEOMDI* reward; // 0x10
+		::System::Collections::Generic::List_1<::OMAEGAOCBAK*>* avatarItemList; // 0x18
 
 		::System::Void _ctor()
 		{

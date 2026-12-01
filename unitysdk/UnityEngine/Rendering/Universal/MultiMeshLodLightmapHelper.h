@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_MULTIMESHLODLIGHTMAPHELPER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1CF8FD90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_MULTIMESHLODLIGHTMAPHELPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF90120)
+#define UNITYENGINE_RENDERING_UNIVERSAL_MULTIMESHLODLIGHTMAPHELPER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1E3F08D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_MULTIMESHLODLIGHTMAPHELPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3F0C60)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int MultiMeshLodLightmapHelper_TypeDefinitionIndex = 27316;
+	inline static constexpr unsigned int MultiMeshLodLightmapHelper_TypeDefinitionIndex = 27168;
 
 	class MultiMeshLodLightmapHelper : public ::UnityEngine::MonoBehaviour
 	{

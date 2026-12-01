@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/HollowChessboard/HollowEntityMoveComponent_MoveCmd_Dir.h"
 #include "unitysdk/MoleMole/Vector2Int.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWGETPOSITIONBYDIR_INVOKE_OFFSET UNITYSDK_OFFSET(0x12B33530)
-#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWGETPOSITIONBYDIR__CTOR_OFFSET UNITYSDK_OFFSET(0x12B33920)
+#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWGETPOSITIONBYDIR_INVOKE_OFFSET UNITYSDK_OFFSET(0x14EE2B70)
+#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWGETPOSITIONBYDIR__CTOR_OFFSET UNITYSDK_OFFSET(0x14EE2F60)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int HollowGetPositionByDir_TypeDefinitionIndex = 78552;
+	inline static constexpr unsigned int HollowGetPositionByDir_TypeDefinitionIndex = 65310;
 
 	class HollowGetPositionByDir
 	{

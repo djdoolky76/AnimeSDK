@@ -2,12 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/ContinuesTickAction.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
+#include "unitysdk/MoleMole/ComprehensiveAttack_AnimationStartSnapshot.h"
 #include "unitysdk/UnityEngine/AnimatorStateInfo.h"
 
-class ACNLKLCDALA;
-class EIMHGJELHGN;
-class NLDPBEOABAP;
-class NLNIIPDCABP;
+class BCELJLLOAFK;
+class DKDEPLEBEDP;
+class EDLLKNDJGMM;
+class GHABGNEMJHA;
 namespace BehaviorDesigner::Runtime { class SharedFloat; }
 namespace BehaviorDesigner::Runtime { class SharedInt; }
 namespace BehaviorDesigner::Runtime { class SharedString; }
@@ -17,63 +18,64 @@ namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_COMPREHENSIVEATTACK_ALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x163F4DD0)
-#define MOLEMOLE_COMPREHENSIVEATTACK_APPLYPARAMVALUES_OFFSET UNITYSDK_OFFSET(0x163F5D70)
-#define MOLEMOLE_COMPREHENSIVEATTACK_APPLYRESULT_OFFSET UNITYSDK_OFFSET(0x163F5A10)
-#define MOLEMOLE_COMPREHENSIVEATTACK_CHECKFORCEEXIT_OFFSET UNITYSDK_OFFSET(0x163F5BD0)
-#define MOLEMOLE_COMPREHENSIVEATTACK_CHECKSUCCESSEXITCONDITION_OFFSET UNITYSDK_OFFSET(0x163F5F40)
-#define MOLEMOLE_COMPREHENSIVEATTACK_DEALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x163F4EE0)
-#define MOLEMOLE_COMPREHENSIVEATTACK_ISSUCCESSEXITSETTINGVALID_OFFSET UNITYSDK_OFFSET(0x163F5EB0)
-#define MOLEMOLE_COMPREHENSIVEATTACK_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x163F4820)
-#define MOLEMOLE_COMPREHENSIVEATTACK_ONEND_OFFSET UNITYSDK_OFFSET(0x163F60F0)
-#define MOLEMOLE_COMPREHENSIVEATTACK_ONRESET_OFFSET UNITYSDK_OFFSET(0x163F66D0)
-#define MOLEMOLE_COMPREHENSIVEATTACK_ONSTART_OFFSET UNITYSDK_OFFSET(0x163F4FD0)
-#define MOLEMOLE_COMPREHENSIVEATTACK_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x163F5170)
-#define MOLEMOLE_COMPREHENSIVEATTACK_REFRESHSUCCESSEXITTRACKING_OFFSET UNITYSDK_OFFSET(0x163F63B0)
-#define MOLEMOLE_COMPREHENSIVEATTACK_SYNCCONTINUESTICKTASKSTATE_OFFSET UNITYSDK_OFFSET(0x163F5B20)
-#define MOLEMOLE_COMPREHENSIVEATTACK__CTOR_OFFSET UNITYSDK_OFFSET(0x163F6850)
-#define MOLEMOLE_COMPREHENSIVEATTACK___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x163F6A10)
-#define MOLEMOLE_COMPREHENSIVEATTACK___BASE_ONEND_OFFSET UNITYSDK_OFFSET(0x163F6AA0)
-#define MOLEMOLE_COMPREHENSIVEATTACK___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x163F6B30)
-#define MOLEMOLE_COMPREHENSIVEATTACK___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x163F6BC0)
-#define MOLEMOLE_COMPREHENSIVEATTACK___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x163F6C50)
+#define MOLEMOLE_COMPREHENSIVEATTACK_ALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x175D5AA0)
+#define MOLEMOLE_COMPREHENSIVEATTACK_APPLYPARAMVALUES_OFFSET UNITYSDK_OFFSET(0x175D6E50)
+#define MOLEMOLE_COMPREHENSIVEATTACK_APPLYRESULT_OFFSET UNITYSDK_OFFSET(0x175D6B60)
+#define MOLEMOLE_COMPREHENSIVEATTACK_CHECKFORCEEXIT_OFFSET UNITYSDK_OFFSET(0x175D6F90)
+#define MOLEMOLE_COMPREHENSIVEATTACK_CHECKSUCCESSEXITCONDITION_OFFSET UNITYSDK_OFFSET(0x175D71D0)
+#define MOLEMOLE_COMPREHENSIVEATTACK_DEALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x175D5BE0)
+#define MOLEMOLE_COMPREHENSIVEATTACK_ISSUCCESSEXITSETTINGVALID_OFFSET UNITYSDK_OFFSET(0x175D7140)
+#define MOLEMOLE_COMPREHENSIVEATTACK_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x175D54E0)
+#define MOLEMOLE_COMPREHENSIVEATTACK_ONEND_OFFSET UNITYSDK_OFFSET(0x175D7380)
+#define MOLEMOLE_COMPREHENSIVEATTACK_ONRESET_OFFSET UNITYSDK_OFFSET(0x175D7960)
+#define MOLEMOLE_COMPREHENSIVEATTACK_ONSTART_OFFSET UNITYSDK_OFFSET(0x175D5CD0)
+#define MOLEMOLE_COMPREHENSIVEATTACK_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x175D6210)
+#define MOLEMOLE_COMPREHENSIVEATTACK_REFRESHSUCCESSEXITTRACKING_OFFSET UNITYSDK_OFFSET(0x175D7640)
+#define MOLEMOLE_COMPREHENSIVEATTACK_SYNCCONTINUESTICKTASKSTATE_OFFSET UNITYSDK_OFFSET(0x175D6C70)
+#define MOLEMOLE_COMPREHENSIVEATTACK__CTOR_OFFSET UNITYSDK_OFFSET(0x175D7AE0)
+#define MOLEMOLE_COMPREHENSIVEATTACK___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x175D7CA0)
+#define MOLEMOLE_COMPREHENSIVEATTACK___BASE_ONEND_OFFSET UNITYSDK_OFFSET(0x175D7D30)
+#define MOLEMOLE_COMPREHENSIVEATTACK___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x175D7DC0)
+#define MOLEMOLE_COMPREHENSIVEATTACK___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x175D7E50)
+#define MOLEMOLE_COMPREHENSIVEATTACK___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x175D7EE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComprehensiveAttack_TypeDefinitionIndex = 74993;
+	inline static constexpr unsigned int ComprehensiveAttack_TypeDefinitionIndex = 69324;
 
 	class ComprehensiveAttack : public ::BehaviorDesigner::Runtime::Tasks::ContinuesTickAction
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedString* AttackTrigger; // 0x58
+		::BehaviorDesigner::Runtime::SharedFloat* MaxWaitTime; // 0x58
 		::MoleMole::Battle::Entity* _ownerEntity; // 0x60
-		::MoleMole::ComprehensiveAttack_ForceExitSettingData* ForceExitSetting; // 0x68
-		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnExitSuccessValues; // 0x70
-		::EIMHGJELHGN* _aiComponent; // 0x78
-		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnExitFailValues; // 0x80
-		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnEnterValues; // 0x88
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x90
-		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnExitSuccessParams; // 0x98
-		::Il2CppArray<::System::String*>* AnimatorIDs; // 0xA0
-		::BehaviorDesigner::Runtime::SharedInt* AttackIndexNum; // 0xA8
-		::NLNIIPDCABP* _animatorComponent; // 0xB0
-		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnEnterParams; // 0xB8
-		::BehaviorDesigner::Runtime::SharedInt* AnimatorLayer; // 0xC0
-		::BehaviorDesigner::Runtime::SharedFloat* MaxWaitTime; // 0xC8
-		::MoleMole::ComprehensiveAttack_SuccessExitSettingData* SuccessExitSetting; // 0xD0
-		::Il2CppArray<::BehaviorDesigner::Runtime::SharedString*>* SharedAnimatorIDs; // 0xD8
-		::NLDPBEOABAP* comprehensiveAttackTask; // 0xE0
-		::Il2CppArray<::System::Int32>* _animatorIDHashes; // 0xE8
-		::ACNLKLCDALA* _inputComponent; // 0xF0
-		::BehaviorDesigner::Runtime::SharedString* AttackIndexName; // 0xF8
-		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnExitFailParams; // 0x100
-		::System::Boolean _resultApplied; // 0x108
-		::System::Boolean _enteredSuccessExitAnim; // 0x109
-		::System::Boolean _onEnterApplied; // 0x10A
-		::System::Boolean _inCurrentAnim; // 0x10B
-		::System::Single _waitTimer; // 0x10C
-		::System::Int32 _currentAnimIndex; // 0x110
-		::System::Single _successExitNormalizedTime; // 0x114
+		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnEnterValues; // 0x68
+		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnExitFailParams; // 0x70
+		::BCELJLLOAFK* _inputComponent; // 0x78
+		::Il2CppArray<::System::Int32>* _animatorIDHashes; // 0x80
+		::MoleMole::ComprehensiveAttack_SuccessExitSettingData* SuccessExitSetting; // 0x88
+		::BehaviorDesigner::Runtime::SharedInt* AttackIndexNum; // 0x90
+		::GHABGNEMJHA* _aiComponent; // 0x98
+		::BehaviorDesigner::Runtime::SharedInt* AnimatorLayer; // 0xA0
+		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnExitSuccessParams; // 0xA8
+		::MoleMole::ComprehensiveAttack_ForceExitSettingData* ForceExitSetting; // 0xB0
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0xB8
+		::Il2CppArray<::System::String*>* AnimatorIDs; // 0xC0
+		::DKDEPLEBEDP* _animatorComponent; // 0xC8
+		::BehaviorDesigner::Runtime::SharedString* AttackIndexName; // 0xD0
+		::EDLLKNDJGMM* comprehensiveAttackTask; // 0xD8
+		::BehaviorDesigner::Runtime::SharedString* AttackTrigger; // 0xE0
+		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnExitSuccessValues; // 0xE8
+		::Il2CppArray<::BehaviorDesigner::Runtime::SharedString*>* SharedAnimatorIDs; // 0xF0
+		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnExitFailValues; // 0xF8
+		::Il2CppArray<::BehaviorDesigner::Runtime::SharedFloat*>* OnEnterParams; // 0x100
+		::System::Int32 _currentAnimIndex; // 0x108
+		::MoleMole::ComprehensiveAttack_AnimationStartSnapshot _animationStartSnapshot; // 0x10C
+		::System::Single _waitTimer; // 0x120
+		::System::Boolean _onEnterApplied; // 0x124
+		::System::Boolean _resultApplied; // 0x125
+		::System::Boolean _inCurrentAnim; // 0x126
+		::System::Boolean _enteredSuccessExitAnim; // 0x127
+		::System::Single _successExitNormalizedTime; // 0x128
 
 		::System::Void _ctor()
 		{

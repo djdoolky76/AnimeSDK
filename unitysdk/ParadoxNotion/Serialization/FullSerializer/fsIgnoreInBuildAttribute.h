@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSIGNOREINBUILDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F304B70)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSIGNOREINBUILDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x209EF7B0)
 
 namespace ParadoxNotion::Serialization::FullSerializer
 {
-	inline static constexpr unsigned int fsIgnoreInBuildAttribute_TypeDefinitionIndex = 30695;
+	inline static constexpr unsigned int fsIgnoreInBuildAttribute_TypeDefinitionIndex = 30807;
 
 	class fsIgnoreInBuildAttribute : public ::System::Attribute
 	{

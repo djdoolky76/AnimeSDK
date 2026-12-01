@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWOPENDIALOGANIMPRESET_PRESET__CTOR_OFFSET UNITYSDK_OFFSET(0x1B921BD0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWOPENDIALOGANIMPRESET_PRESET__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1646B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowOpenDialogAnimPreset_Preset_TypeDefinitionIndex = 42837;
+	inline static constexpr unsigned int ConfigHollowOpenDialogAnimPreset_Preset_TypeDefinitionIndex = 78032;
 
 	class ConfigHollowOpenDialogAnimPreset_Preset : public ::System::Object
 	{
 	public:
-		::System::String* LoopAnim; // 0x10
+		::System::String* EndAnim; // 0x10
 		::System::String* StartAnim; // 0x18
-		::System::String* EndAnim; // 0x20
+		::System::String* LoopAnim; // 0x20
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ClipType_TypeDefinitionIndex = 32511;
+	inline static constexpr unsigned int ClipType_TypeDefinitionIndex = 33419;
 
 	enum class ClipType : ::System::Int32
 	{

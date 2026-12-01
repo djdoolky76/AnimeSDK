@@ -4,20 +4,20 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UINEWBIEGUIDEROLEITEMWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1797F910)
+#define MOLEMOLE_UINEWBIEGUIDEROLEITEMWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C345190)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewbieGuideRoleItemWidgetController_Data_TypeDefinitionIndex = 73832;
+	inline static constexpr unsigned int UINewbieGuideRoleItemWidgetController_Data_TypeDefinitionIndex = 94833;
 
 	class UINewbieGuideRoleItemWidgetController_Data : public ::System::Object
 	{
 	public:
 		::System::Action_1<::System::Int32>* OnClick; // 0x10
-		::System::Boolean IsSelected; // 0x18
+		::System::Int32 AvatarId; // 0x18
+		::System::Boolean IsSelected; // 0x1C
 		::System::Byte _padding0[0x3];
-		::System::Int32 Index; // 0x1C
-		::System::Int32 AvatarId; // 0x20
+		::System::Int32 Index; // 0x20
 
 		::System::Void _ctor()
 		{

@@ -4,13 +4,13 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 #include "unitysdk/MoleMole/Config/EnterBattleState.h"
 
-#define MOLEMOLE_CHECKENTERBATTLESTATEBASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x19274C30)
-#define MOLEMOLE_CHECKENTERBATTLESTATEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x19274C90)
-#define MOLEMOLE_CHECKENTERBATTLESTATEBASE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x19274D20)
+#define MOLEMOLE_CHECKENTERBATTLESTATEBASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x16BF2560)
+#define MOLEMOLE_CHECKENTERBATTLESTATEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x16BF25C0)
+#define MOLEMOLE_CHECKENTERBATTLESTATEBASE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x16BF2650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CheckEnterBattleStateBase_TypeDefinitionIndex = 81666;
+	inline static constexpr unsigned int CheckEnterBattleStateBase_TypeDefinitionIndex = 43889;
 
 	class CheckEnterBattleStateBase : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{

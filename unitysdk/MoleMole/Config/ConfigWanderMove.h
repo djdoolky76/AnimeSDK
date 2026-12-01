@@ -6,12 +6,12 @@ namespace MoleMole::Config { class ConfigWanderMove_ConfigWanderMoveEntry; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGWANDERMOVE_GETCONFIG_OFFSET UNITYSDK_OFFSET(0x16540280)
-#define MOLEMOLE_CONFIG_CONFIGWANDERMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x16540360)
+#define MOLEMOLE_CONFIG_CONFIGWANDERMOVE_GETCONFIG_OFFSET UNITYSDK_OFFSET(0x1AB1E2D0)
+#define MOLEMOLE_CONFIG_CONFIGWANDERMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB1E3B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigWanderMove_TypeDefinitionIndex = 86394;
+	inline static constexpr unsigned int ConfigWanderMove_TypeDefinitionIndex = 48463;
 
 	class ConfigWanderMove : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int Confirm_ConfirmResult_TypeDefinitionIndex = 19492;
+	inline static constexpr unsigned int Confirm_ConfirmResult_TypeDefinitionIndex = 20066;
 
 	enum class Confirm_ConfirmResult : ::System::Int32
 	{

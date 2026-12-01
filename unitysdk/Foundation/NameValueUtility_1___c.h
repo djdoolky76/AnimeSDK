@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NameValueUtility_1___c_TypeDefinitionIndex = 8880;
+	inline static constexpr unsigned int NameValueUtility_1___c_TypeDefinitionIndex = 8816;
 
 	template <typename T>
 	class NameValueUtility_1___c : public ::System::Object

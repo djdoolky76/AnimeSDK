@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GPGJDLDJEGF.h"
+#include "unitysdk/System/Object.h"
+
+class ACGPGGIIGBN;
+class ANBNOOBJMOD;
+class MAKPIILJADI;
+
+#define MLAJICCPICD_LPMCODAPAFI_BEKCAIBJPJP_OFFSET UNITYSDK_OFFSET(0x1567FDE0)
+#define MLAJICCPICD_LPMCODAPAFI_LLCADLFDNKJ_OFFSET UNITYSDK_OFFSET(0x1567FC00)
+#define MLAJICCPICD_LPMCODAPAFI__CTOR_OFFSET UNITYSDK_OFFSET(0x1567FBF0)
+
+inline static constexpr unsigned int MLAJICCPICD_LPMCODAPAFI_TypeDefinitionIndex = 56704;
+
+class MLAJICCPICD_LPMCODAPAFI : public ::System::Object
+{
+public:
+	::ACGPGGIIGBN* HNKHEHHNKHE; // 0x10
+	::GPGJDLDJEGF GBGMOKKKJEL; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MLAJICCPICD_LPMCODAPAFI__CTOR_OFFSET))(this);
+	}
+
+	::System::Void LLCADLFDNKJ(::MAKPIILJADI* HGCLDJPNMCI)
+	{
+		return ((::System::Void(*)(::PVOID, ::MAKPIILJADI*))((::PBYTE)hIl2Cpp + MLAJICCPICD_LPMCODAPAFI_LLCADLFDNKJ_OFFSET))(this, HGCLDJPNMCI);
+	}
+
+	::System::Void BEKCAIBJPJP(::ANBNOOBJMOD* GLAGCHIHNCM)
+	{
+		return ((::System::Void(*)(::PVOID, ::ANBNOOBJMOD*))((::PBYTE)hIl2Cpp + MLAJICCPICD_LPMCODAPAFI_BEKCAIBJPJP_OFFSET))(this, GLAGCHIHNCM);
+	}
+};

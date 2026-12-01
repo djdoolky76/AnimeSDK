@@ -5,10 +5,10 @@
 namespace System { class String; }
 namespace UnityEngine { class Collider; }
 
-#define DESTROYONTRIGGER_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x10F194C0)
-#define DESTROYONTRIGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x10F19610)
+#define DESTROYONTRIGGER_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x1AC60A20)
+#define DESTROYONTRIGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1AC60B70)
 
-inline static constexpr unsigned int DestroyOnTrigger_TypeDefinitionIndex = 77655;
+inline static constexpr unsigned int DestroyOnTrigger_TypeDefinitionIndex = 96313;
 
 class DestroyOnTrigger : public ::UnityEngine::MonoBehaviour
 {

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIHOUSERHYTHMLEVELUPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16F0F630)
+#define MOLEMOLE_UIHOUSERHYTHMLEVELUPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19E713C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHouseRhythmLevelUpContext_TypeDefinitionIndex = 38663;
+	inline static constexpr unsigned int UIHouseRhythmLevelUpContext_TypeDefinitionIndex = 42235;
 
 	class UIHouseRhythmLevelUpContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -3,17 +3,17 @@
 #include "unitysdk/MoleMole/UIVirusCollectWidgetController_CollectTabType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIVIRUSSELECTROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10562BF0)
+#define MOLEMOLE_UIVIRUSSELECTROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x16676B00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVirusSelectRowWidgetController_Data_TypeDefinitionIndex = 64743;
+	inline static constexpr unsigned int UIVirusSelectRowWidgetController_Data_TypeDefinitionIndex = 84939;
 
 	class UIVirusSelectRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::MoleMole::UIVirusCollectWidgetController_CollectTabType tabType; // 0x10
-		::System::Int32 id; // 0x14
+		::System::Int32 id; // 0x10
+		::MoleMole::UIVirusCollectWidgetController_CollectTabType tabType; // 0x14
 
 		::System::Void _ctor()
 		{

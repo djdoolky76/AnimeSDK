@@ -3,11 +3,11 @@
 #include "unitysdk/Sirenix/OdinInspector/SerializedMonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_MONOHOLLOWGUIDECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A91C760)
+#define MOLEMOLE_MONOHOLLOWGUIDECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18CF3820)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoHollowGuideConfig_TypeDefinitionIndex = 84064;
+	inline static constexpr unsigned int MonoHollowGuideConfig_TypeDefinitionIndex = 70115;
 
 	class MonoHollowGuideConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

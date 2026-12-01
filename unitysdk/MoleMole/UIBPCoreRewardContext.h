@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class KPEKFAGMKCL;
+class LIFHGLJJFNB;
 namespace MoleMole { class UIBPPagePageController; }
 
-#define MOLEMOLE_UIBPCOREREWARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19D34150)
+#define MOLEMOLE_UIBPCOREREWARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA57060)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBPCoreRewardContext_TypeDefinitionIndex = 44178;
+	inline static constexpr unsigned int UIBPCoreRewardContext_TypeDefinitionIndex = 85673;
 
 	class UIBPCoreRewardContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::MoleMole::UIBPPagePageController* bpPageController; // 0x28
-		::KPEKFAGMKCL* bpView; // 0x30
+		::LIFHGLJJFNB* bpView; // 0x30
 
 		::System::Void _ctor()
 		{

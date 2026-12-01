@@ -3,7 +3,7 @@
 
 namespace Ara
 {
-	inline static constexpr unsigned int AraTrail_TrailAlignment_TypeDefinitionIndex = 33103;
+	inline static constexpr unsigned int AraTrail_TrailAlignment_TypeDefinitionIndex = 34011;
 
 	enum class AraTrail_TrailAlignment : ::System::Int32
 	{

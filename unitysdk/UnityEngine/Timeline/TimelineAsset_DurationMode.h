@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TimelineAsset_DurationMode_TypeDefinitionIndex = 32357;
+	inline static constexpr unsigned int TimelineAsset_DurationMode_TypeDefinitionIndex = 33265;
 
 	enum class TimelineAsset_DurationMode : ::System::Int32
 	{

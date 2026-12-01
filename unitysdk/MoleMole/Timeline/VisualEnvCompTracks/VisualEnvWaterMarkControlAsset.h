@@ -8,13 +8,13 @@ class WeatherConfig;
 namespace MoleMole::Timeline::VisualEnvCompTracks { class VisualEnvWaterMarkControlBehavior; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1C0E2420)
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET_HFJBDMGMBLB_OFFSET UNITYSDK_OFFSET(0x1C0E2600)
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0E2570)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET_AFOPDBHANMJ_OFFSET UNITYSDK_OFFSET(0x1DDD9800)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1DDD9620)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1DDD9770)
 
 namespace MoleMole::Timeline::VisualEnvCompTracks
 {
-	inline static constexpr unsigned int VisualEnvWaterMarkControlAsset_TypeDefinitionIndex = 89623;
+	inline static constexpr unsigned int VisualEnvWaterMarkControlAsset_TypeDefinitionIndex = 39645;
 
 	class VisualEnvWaterMarkControlAsset : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -26,14 +26,14 @@ namespace MoleMole::Timeline::VisualEnvCompTracks
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET__CTOR_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, NJOAJLDJCCJ);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, GMMOMGHMCJI);
 		}
 
-		::System::Void HFJBDMGMBLB(::WeatherConfig* HMOGPGGAJLO)
+		::System::Void AFOPDBHANMJ(::WeatherConfig* FDMACLAGMKN)
 		{
-			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET_HFJBDMGMBLB_OFFSET))(this, HMOGPGGAJLO);
+			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONTROLASSET_AFOPDBHANMJ_OFFSET))(this, FDMACLAGMKN);
 		}
 	};
 }

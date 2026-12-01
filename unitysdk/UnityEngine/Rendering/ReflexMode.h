@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ReflexMode_TypeDefinitionIndex = 6151;
+	inline static constexpr unsigned int ReflexMode_TypeDefinitionIndex = 6154;
 
 	enum class ReflexMode : ::System::Int32
 	{

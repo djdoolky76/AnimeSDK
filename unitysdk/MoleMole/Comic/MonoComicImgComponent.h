@@ -20,83 +20,83 @@ namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::Timeline { class SplitScreenEvent; }
 
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_ALJNKBIPAEM_OFFSET UNITYSDK_OFFSET(0x127604A0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_AWAKE_OFFSET UNITYSDK_OFFSET(0x1275B5A0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_DEAGDCOOELJ_OFFSET UNITYSDK_OFFSET(0x1275EB40)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_EOKGEIOGBMF_OFFSET UNITYSDK_OFFSET(0x12760550)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_FFJJKPBHKPC_OFFSET UNITYSDK_OFFSET(0x1275C4F0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETBGNODESBYLOCATION_OFFSET UNITYSDK_OFFSET(0x1275E660)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGDECOROOT_OFFSET UNITYSDK_OFFSET(0x1275FEA0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGMOVEVECTORWHENSPLITSCREEN_OFFSET UNITYSDK_OFFSET(0x1275FDF0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGOBJBYPART_OFFSET UNITYSDK_OFFSET(0x1275DCA0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GET_ASSETPATH_OFFSET UNITYSDK_OFFSET(0x1275B580)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GET_SELFGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x1275D8E0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GET_SELFRECTTRANSFORM_OFFSET UNITYSDK_OFFSET(0x1275DA60)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GLFFPBONLCL_OFFSET UNITYSDK_OFFSET(0x1275FFD0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_HMODAHNFCNI_OFFSET UNITYSDK_OFFSET(0x1275CBA0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_ICJNDBDMCCN_OFFSET UNITYSDK_OFFSET(0x1275CE00)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_IIOFIEGGMMG_OFFSET UNITYSDK_OFFSET(0x12760330)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_INITBYSTYLECONFIG_OFFSET UNITYSDK_OFFSET(0x1275CD90)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_IOODENDDGEG_OFFSET UNITYSDK_OFFSET(0x1275EFC0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_IOPABPJIMGE_OFFSET UNITYSDK_OFFSET(0x127605F0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_ISPLAYINGANIMATION_OFFSET UNITYSDK_OFFSET(0x1275E7C0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_MAONANOPIEJ_OFFSET UNITYSDK_OFFSET(0x1275C970)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_NCBIBDGHBPM_OFFSET UNITYSDK_OFFSET(0x1275FF20)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1275DC50)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_RECORDNODESFORCURTAIN_OFFSET UNITYSDK_OFFSET(0x1275F550)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_RESETCURTAINSTATETODEFAULT_OFFSET UNITYSDK_OFFSET(0x1275F880)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_RESETTODEFAULT_OFFSET UNITYSDK_OFFSET(0x1275B810)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_RESET_OFFSET UNITYSDK_OFFSET(0x1275CD40)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SAMESTYLE_OFFSET UNITYSDK_OFFSET(0x1275DBF0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SETIMAGELIST_OFFSET UNITYSDK_OFFSET(0x1275DDE0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SET_ASSETPATH_OFFSET UNITYSDK_OFFSET(0x1275B590)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SIMULATEANIMPROGRESSFOROUTER_OFFSET UNITYSDK_OFFSET(0x1275FE40)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_STARTCOMICANIMATION_OFFSET UNITYSDK_OFFSET(0x1275E810)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_STARTCURTAINANIMATION_OFFSET UNITYSDK_OFFSET(0x1275F7D0)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_TRIGGERWHENSPLITSCREENFINISH_OFFSET UNITYSDK_OFFSET(0x1275F440)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_UPDATETIME_OFFSET UNITYSDK_OFFSET(0x1275B640)
-#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x12760160)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_AMBHEEGFHDB_OFFSET UNITYSDK_OFFSET(0x13E09460)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_AWAKE_OFFSET UNITYSDK_OFFSET(0x13E05A40)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_CLCIGJHHEKA_OFFSET UNITYSDK_OFFSET(0x13E07040)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_DHFGONIFJDO_OFFSET UNITYSDK_OFFSET(0x13E0A880)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_FDKJKFMGMAI_OFFSET UNITYSDK_OFFSET(0x13E08FE0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETBGNODESBYLOCATION_OFFSET UNITYSDK_OFFSET(0x13E08B00)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGDECOROOT_OFFSET UNITYSDK_OFFSET(0x13E0A340)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGMOVEVECTORWHENSPLITSCREEN_OFFSET UNITYSDK_OFFSET(0x13E0A290)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGOBJBYPART_OFFSET UNITYSDK_OFFSET(0x13E08140)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GET_ASSETPATH_OFFSET UNITYSDK_OFFSET(0x13E05A20)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GET_SELFGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x13E07D80)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GET_SELFRECTTRANSFORM_OFFSET UNITYSDK_OFFSET(0x13E07F00)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GHPLNKBCAGD_OFFSET UNITYSDK_OFFSET(0x13E0AAE0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GJDMCAMFPML_OFFSET UNITYSDK_OFFSET(0x13E072A0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_HJCICCJFECH_OFFSET UNITYSDK_OFFSET(0x13E06990)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_IFHCOIOCMNL_OFFSET UNITYSDK_OFFSET(0x13E0A7D0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_IMPBDEGMFCE_OFFSET UNITYSDK_OFFSET(0x13E0A9F0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_INITBYSTYLECONFIG_OFFSET UNITYSDK_OFFSET(0x13E07230)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_ISPLAYINGANIMATION_OFFSET UNITYSDK_OFFSET(0x13E08C60)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_LONGDCKDLOJ_OFFSET UNITYSDK_OFFSET(0x13E0A3C0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_MHILAGJGDHH_OFFSET UNITYSDK_OFFSET(0x13E0A470)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_NHIECCKMHOM_OFFSET UNITYSDK_OFFSET(0x13E06E10)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x13E080F0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_RECORDNODESFORCURTAIN_OFFSET UNITYSDK_OFFSET(0x13E099F0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_RESETCURTAINSTATETODEFAULT_OFFSET UNITYSDK_OFFSET(0x13E09D20)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_RESETTODEFAULT_OFFSET UNITYSDK_OFFSET(0x13E05CB0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_RESET_OFFSET UNITYSDK_OFFSET(0x13E071E0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SAMESTYLE_OFFSET UNITYSDK_OFFSET(0x13E08090)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SETIMAGELIST_OFFSET UNITYSDK_OFFSET(0x13E08280)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SET_ASSETPATH_OFFSET UNITYSDK_OFFSET(0x13E05A30)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SIMULATEANIMPROGRESSFOROUTER_OFFSET UNITYSDK_OFFSET(0x13E0A2E0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_STARTCOMICANIMATION_OFFSET UNITYSDK_OFFSET(0x13E08CB0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_STARTCURTAINANIMATION_OFFSET UNITYSDK_OFFSET(0x13E09C70)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_TRIGGERWHENSPLITSCREENFINISH_OFFSET UNITYSDK_OFFSET(0x13E098E0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_UPDATETIME_OFFSET UNITYSDK_OFFSET(0x13E05AE0)
+#define MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x13E0A600)
 
 namespace MoleMole::Comic
 {
-	inline static constexpr unsigned int MonoComicImgComponent_TypeDefinitionIndex = 49198;
+	inline static constexpr unsigned int MonoComicImgComponent_TypeDefinitionIndex = 50301;
 
 	class MonoComicImgComponent : public ::MoleMole::Comic::MonoComicKeyEventBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::MoleMole::ComicImgPart>* JKDGOLCFAIB; // 0x50
-		::System::Collections::Generic::List_1<::UnityEngine::RectTransform*>* FCACJEGLANK; // 0x58
-		::System::Collections::Generic::List_1<::UnityEngine::RectTransform*>* NOLKEHCGGCM; // 0x60
-		::System::Collections::Generic::List_1<::UnityEngine::RectTransform*>* CINNKLOCKEF; // 0x68
-		::System::Collections::Generic::List_1<::UnityEngine::RectTransform*>* JBMJJAKJBMF; // 0x70
-		::UnityEngine::Transform* NADLODANDGI; // 0x78
-		::UnityEngine::Transform* MBGBEBFKDDL; // 0x80
-		::UnityEngine::CanvasGroup* JHOEJAKPCMN; // 0x88
-		::MoleMole::ComicImgStyle* DFMKILICPFB; // 0x90
-		::System::Collections::Generic::List_1<::MoleMole::ComicScreenInfo*>* AFDKGNOIJJG; // 0x98
-		::System::Collections::Generic::List_1<::System::Object*>* BLOHKEOHNAE; // 0xA0
-		::System::Collections::Generic::Dictionary_2<::MoleMole::ComicImgPart, ::UnityEngine::Vector2>* BDPGNEIPGAI; // 0xA8
-		::System::Collections::Generic::HashSet_1<::MoleMole::ComicImgPart>* PCGHDBNPOPE; // 0xB0
-		::System::Boolean AFCBOKFJJCE; // 0xB8
+		::System::Collections::Generic::List_1<::MoleMole::ComicImgPart>* MGGCOCKPNNC; // 0x50
+		::System::Collections::Generic::List_1<::UnityEngine::RectTransform*>* NDMHNIGKKGO; // 0x58
+		::System::Collections::Generic::List_1<::UnityEngine::RectTransform*>* MHFNHHJKENO; // 0x60
+		::System::Collections::Generic::List_1<::UnityEngine::RectTransform*>* GLNJMKEPCNP; // 0x68
+		::System::Collections::Generic::List_1<::UnityEngine::RectTransform*>* CIFEMACPAIA; // 0x70
+		::UnityEngine::Transform* EKNIDBPEELP; // 0x78
+		::UnityEngine::Transform* NJOHJODOBJH; // 0x80
+		::UnityEngine::CanvasGroup* DLJPPGPJKLD; // 0x88
+		::MoleMole::ComicImgStyle* HBJOMBHDEDL; // 0x90
+		::System::Collections::Generic::List_1<::MoleMole::ComicScreenInfo*>* GJJFJGNCPHE; // 0x98
+		::System::Collections::Generic::List_1<::System::Object*>* INNIMFLLDGL; // 0xA0
+		::System::Collections::Generic::Dictionary_2<::MoleMole::ComicImgPart, ::UnityEngine::Vector2>* HNKJDEAJEDC; // 0xA8
+		::System::Collections::Generic::HashSet_1<::MoleMole::ComicImgPart>* GJGFHAMGNNA; // 0xB0
+		::System::Boolean AMNNBNIKGPA; // 0xB8
 		::System::Byte _padding0[0x7];
-		::UnityEngine::AnimationCurve* BDGDJJALNCJ; // 0xC0
-		::MoleMole::ComicScreenInfo* COOOIKHADAO; // 0xC8
-		::System::Action* GJJFBEGOGOI; // 0xD0
-		::System::String* OMMOFJOLHNN; // 0xD8
-		::UnityEngine::GameObject* OMPHGGCEIBD; // 0xE0
-		::System::Collections::Generic::List_1<::MoleMole::ComicPartInfo*>* NAGOMMIKEDP; // 0xE8
-		::System::Collections::Generic::List_1<::System::Object*>* BDJEMFDEKLP; // 0xF0
-		::System::Collections::Generic::List_1<::MoleMole::ComicPartInfo*>* BOJFNBCDHIL; // 0xF8
-		::System::Single LPKMHAGLCLP; // 0x100
-		::System::Boolean BFFCOPGIJGG; // 0x104
+		::UnityEngine::AnimationCurve* OINIOLJOFJI; // 0xC0
+		::MoleMole::ComicScreenInfo* LLLLICJAOEA; // 0xC8
+		::System::Action* LJBIPOHOODF; // 0xD0
+		::System::String* MLGKMNGCEKL; // 0xD8
+		::UnityEngine::GameObject* FMCGPINOEPE; // 0xE0
+		::System::Collections::Generic::List_1<::MoleMole::ComicPartInfo*>* FALNKFMHAMJ; // 0xE8
+		::System::Collections::Generic::List_1<::System::Object*>* LPKKEOGJNBO; // 0xF0
+		::System::Collections::Generic::List_1<::MoleMole::ComicPartInfo*>* OCFPKKEMCGB; // 0xF8
+		::System::Single HNGKOICGBCA; // 0x100
+		::System::Boolean NMOJEJAJJLD; // 0x104
 		::System::Byte _padding1[0x3];
-		::System::Single EAKONPNCOFP; // 0x108
-		::System::Single LEMHKPCCICG; // 0x10C
-		::System::Boolean MNAGCMOEGJF; // 0x110
-		::System::Boolean LDAJDAELDOD; // 0x111
+		::System::Single ELGGDKBINAE; // 0x108
+		::System::Single IDFLFBBBDIO; // 0x10C
+		::System::Boolean NAMLPNHCIBO; // 0x110
+		::System::Boolean ADFOLLIOKOA; // 0x111
 		::System::Byte _padding2[0x2];
-		::System::Single ICLCGBAHCIE; // 0x114
-		::System::Single ACNCAAGKFLF; // 0x118
+		::System::Single CBKMMJABGBI; // 0x114
+		::System::Single IGEEBJGAFAE; // 0x118
 
 		::System::Void _ctor()
 		{
@@ -108,9 +108,9 @@ namespace MoleMole::Comic
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GET_ASSETPATH_OFFSET))(this);
 		}
 
-		::System::Void set_AssetPath(::System::String* EGEGIMGMJHN)
+		::System::Void set_AssetPath(::System::String* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SET_ASSETPATH_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SET_ASSETPATH_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Void Awake()
@@ -118,9 +118,9 @@ namespace MoleMole::Comic
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_AWAKE_OFFSET))(this);
 		}
 
-		::System::Void UpdateTime(::System::Single PMNLNNGEIFM)
+		::System::Void UpdateTime(::System::Single JIFKLPMPILA)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_UPDATETIME_OFFSET))(this, PMNLNNGEIFM);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_UPDATETIME_OFFSET))(this, JIFKLPMPILA);
 		}
 
 		::System::Void ResetToDefault()
@@ -133,9 +133,9 @@ namespace MoleMole::Comic
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_RESET_OFFSET))(this);
 		}
 
-		::System::Void InitByStyleConfig(::MoleMole::ComicImgStyle* DEICIAHOEAD)
+		::System::Void InitByStyleConfig(::MoleMole::ComicImgStyle* IJEHLDGPCCN)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::ComicImgStyle*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_INITBYSTYLECONFIG_OFFSET))(this, DEICIAHOEAD);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::ComicImgStyle*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_INITBYSTYLECONFIG_OFFSET))(this, IJEHLDGPCCN);
 		}
 
 		::UnityEngine::GameObject* get_SelfGameObject()
@@ -148,9 +148,9 @@ namespace MoleMole::Comic
 			return ((::UnityEngine::RectTransform*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GET_SELFRECTTRANSFORM_OFFSET))(this);
 		}
 
-		::System::Boolean SameStyle(::MoleMole::ComicImgStyle* IFBIKDHCCOF)
+		::System::Boolean SameStyle(::MoleMole::ComicImgStyle* EMMINOEFLIC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::ComicImgStyle*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SAMESTYLE_OFFSET))(this, IFBIKDHCCOF);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::ComicImgStyle*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SAMESTYLE_OFFSET))(this, EMMINOEFLIC);
 		}
 
 		::System::Void OnDestroy()
@@ -158,19 +158,19 @@ namespace MoleMole::Comic
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_ONDESTROY_OFFSET))(this);
 		}
 
-		::UnityEngine::Transform* GetImgObjByPart(::MoleMole::ComicImgPart DDCKPCOODAM)
+		::UnityEngine::Transform* GetImgObjByPart(::MoleMole::ComicImgPart JEPOOIFOLPK)
 		{
-			return ((::UnityEngine::Transform*(*)(::PVOID, ::MoleMole::ComicImgPart))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGOBJBYPART_OFFSET))(this, DDCKPCOODAM);
+			return ((::UnityEngine::Transform*(*)(::PVOID, ::MoleMole::ComicImgPart))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGOBJBYPART_OFFSET))(this, JEPOOIFOLPK);
 		}
 
-		::System::Void SetImageList(::System::Collections::Generic::List_1<::System::Object*>* BLOHKEOHNAE)
+		::System::Void SetImageList(::System::Collections::Generic::List_1<::System::Object*>* INNIMFLLDGL)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SETIMAGELIST_OFFSET))(this, BLOHKEOHNAE);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SETIMAGELIST_OFFSET))(this, INNIMFLLDGL);
 		}
 
-		::System::Void GetBGNodesByLocation(::MoleMole::ComicImgPart DDCKPCOODAM, ::UnityEngine::Transform*& LODPMIHLJBA, ::UnityEngine::Transform*& PLMPJKECMMF)
+		::System::Void GetBGNodesByLocation(::MoleMole::ComicImgPart JEPOOIFOLPK, ::UnityEngine::Transform*& CLJOKEGJOEO, ::UnityEngine::Transform*& IOMBGLLGGKN)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::ComicImgPart, ::UnityEngine::Transform*&, ::UnityEngine::Transform*&))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETBGNODESBYLOCATION_OFFSET))(this, DDCKPCOODAM, LODPMIHLJBA, PLMPJKECMMF);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::ComicImgPart, ::UnityEngine::Transform*&, ::UnityEngine::Transform*&))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETBGNODESBYLOCATION_OFFSET))(this, JEPOOIFOLPK, CLJOKEGJOEO, IOMBGLLGGKN);
 		}
 
 		::System::Boolean IsPlayingAnimation()
@@ -178,14 +178,14 @@ namespace MoleMole::Comic
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_ISPLAYINGANIMATION_OFFSET))(this);
 		}
 
-		::System::Void StartComicAnimation(::UnityEngine::Timeline::SplitScreenEvent* LOEFAGKJLAO)
+		::System::Void StartComicAnimation(::UnityEngine::Timeline::SplitScreenEvent* BKDLJCAMPAO)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Timeline::SplitScreenEvent*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_STARTCOMICANIMATION_OFFSET))(this, LOEFAGKJLAO);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Timeline::SplitScreenEvent*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_STARTCOMICANIMATION_OFFSET))(this, BKDLJCAMPAO);
 		}
 
-		::System::Void TriggerWhenSplitScreenFinish(::System::Action* DMPEOJCCCLO)
+		::System::Void TriggerWhenSplitScreenFinish(::System::Action* AJICOLNMHCO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_TRIGGERWHENSPLITSCREENFINISH_OFFSET))(this, DMPEOJCCCLO);
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_TRIGGERWHENSPLITSCREENFINISH_OFFSET))(this, AJICOLNMHCO);
 		}
 
 		::System::Void RecordNodesForCurtain()
@@ -193,9 +193,9 @@ namespace MoleMole::Comic
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_RECORDNODESFORCURTAIN_OFFSET))(this);
 		}
 
-		::System::Void StartCurtainAnimation(::System::Single NHLCCIEKEPD, ::System::Single FNIOFNFDEEL)
+		::System::Void StartCurtainAnimation(::System::Single DHPBGENPFDH, ::System::Single EPCBPPMKHOM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_STARTCURTAINANIMATION_OFFSET))(this, NHLCCIEKEPD, FNIOFNFDEEL);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_STARTCURTAINANIMATION_OFFSET))(this, DHPBGENPFDH, EPCBPPMKHOM);
 		}
 
 		::System::Void ResetCurtainStateToDefault()
@@ -208,74 +208,74 @@ namespace MoleMole::Comic
 			return ((::System::Collections::Generic::List_1<::MoleMole::ComicPartInfo*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGMOVEVECTORWHENSPLITSCREEN_OFFSET))(this);
 		}
 
-		::System::Void SimulateAnimProgressForOuter(::System::Single PMGFIHJAJHL)
+		::System::Void SimulateAnimProgressForOuter(::System::Single DFIICEFONJO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SIMULATEANIMPROGRESSFOROUTER_OFFSET))(this, PMGFIHJAJHL);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_SIMULATEANIMPROGRESSFOROUTER_OFFSET))(this, DFIICEFONJO);
 		}
 
-		::UnityEngine::RectTransform* GetImgDecoRoot(::System::Boolean HGADNEALGDH, ::MoleMole::ComicImgPart OLLCOEKKMDO, ::System::Int32 KMOHKCADPNA)
+		::UnityEngine::RectTransform* GetImgDecoRoot(::System::Boolean ECOCLEGENHH, ::MoleMole::ComicImgPart DBGNLKBKAGL, ::System::Int32 IDHKCLCPPFK)
 		{
-			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::System::Boolean, ::MoleMole::ComicImgPart, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGDECOROOT_OFFSET))(this, HGADNEALGDH, OLLCOEKKMDO, KMOHKCADPNA);
+			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::System::Boolean, ::MoleMole::ComicImgPart, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GETIMGDECOROOT_OFFSET))(this, ECOCLEGENHH, DBGNLKBKAGL, IDHKCLCPPFK);
 		}
 
-		::UnityEngine::RectTransform* NCBIBDGHBPM(::System::Int32 KMOHKCADPNA)
+		::System::Void IFHCOIOCMNL()
 		{
-			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_NCBIBDGHBPM_OFFSET))(this, KMOHKCADPNA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_IFHCOIOCMNL_OFFSET))(this);
 		}
 
-		::UnityEngine::RectTransform* GLFFPBONLCL(::MoleMole::ComicImgPart OLLCOEKKMDO, ::System::Int32 KMOHKCADPNA)
+		::System::Void AMBHEEGFHDB()
 		{
-			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::MoleMole::ComicImgPart, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GLFFPBONLCL_OFFSET))(this, OLLCOEKKMDO, KMOHKCADPNA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_AMBHEEGFHDB_OFFSET))(this);
 		}
 
-		::System::Void ICJNDBDMCCN(::MoleMole::ComicImgStyle* DEICIAHOEAD)
+		::UnityEngine::RectTransform* DHFGONIFJDO(::UnityEngine::Transform* MFGFJLOLGMP)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::ComicImgStyle*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_ICJNDBDMCCN_OFFSET))(this, DEICIAHOEAD);
+			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_DHFGONIFJDO_OFFSET))(this, MFGFJLOLGMP);
 		}
 
-		::System::Void ALJNKBIPAEM()
+		::System::Void FDKJKFMGMAI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_ALJNKBIPAEM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_FDKJKFMGMAI_OFFSET))(this);
 		}
 
-		::UnityEngine::Transform* HMODAHNFCNI(::UnityEngine::RectTransform* KEMCCOLLBMC, ::System::Boolean PKBDIEJPDOL)
+		::UnityEngine::RectTransform* MHILAGJGDHH(::MoleMole::ComicImgPart DBGNLKBKAGL, ::System::Int32 IDHKCLCPPFK)
 		{
-			return ((::UnityEngine::Transform*(*)(::PVOID, ::UnityEngine::RectTransform*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_HMODAHNFCNI_OFFSET))(this, KEMCCOLLBMC, PKBDIEJPDOL);
+			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::MoleMole::ComicImgPart, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_MHILAGJGDHH_OFFSET))(this, DBGNLKBKAGL, IDHKCLCPPFK);
 		}
 
-		::System::Void FFJJKPBHKPC(::System::Single PMGFIHJAJHL)
+		::System::Void GJDMCAMFPML(::MoleMole::ComicImgStyle* IJEHLDGPCCN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_FFJJKPBHKPC_OFFSET))(this, PMGFIHJAJHL);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::ComicImgStyle*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GJDMCAMFPML_OFFSET))(this, IJEHLDGPCCN);
 		}
 
-		::System::Void IOODENDDGEG()
+		::UnityEngine::RectTransform* LONGDCKDLOJ(::System::Int32 IDHKCLCPPFK)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_IOODENDDGEG_OFFSET))(this);
+			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_LONGDCKDLOJ_OFFSET))(this, IDHKCLCPPFK);
 		}
 
-		::UnityEngine::RectTransform* IIOFIEGGMMG(::UnityEngine::Transform* PKPABDCIDDD)
+		::System::Collections::Generic::List_1<::MoleMole::ComicImgPart>* NHIECCKMHOM()
 		{
-			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_IIOFIEGGMMG_OFFSET))(this, PKPABDCIDDD);
+			return ((::System::Collections::Generic::List_1<::MoleMole::ComicImgPart>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_NHIECCKMHOM_OFFSET))(this);
 		}
 
-		::System::Void DEAGDCOOELJ()
+		::UnityEngine::Transform* CLCIGJHHEKA(::UnityEngine::RectTransform* APLOBGNENDK, ::System::Boolean PELABLOEBNG)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_DEAGDCOOELJ_OFFSET))(this);
+			return ((::UnityEngine::Transform*(*)(::PVOID, ::UnityEngine::RectTransform*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_CLCIGJHHEKA_OFFSET))(this, APLOBGNENDK, PELABLOEBNG);
 		}
 
-		::System::Void EOKGEIOGBMF(::System::Single MIALFKCCCPI)
+		::System::Boolean IMPBDEGMFCE(::System::Collections::Generic::List_1<::MoleMole::ComicImgPart>* DECAFKGANIK)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_EOKGEIOGBMF_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::List_1<::MoleMole::ComicImgPart>*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_IMPBDEGMFCE_OFFSET))(this, DECAFKGANIK);
 		}
 
-		::System::Boolean IOPABPJIMGE(::System::Collections::Generic::List_1<::MoleMole::ComicImgPart>* OEKAANBPGDM)
+		::System::Void GHPLNKBCAGD(::System::Single JHCNJMPAMGC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::List_1<::MoleMole::ComicImgPart>*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_IOPABPJIMGE_OFFSET))(this, OEKAANBPGDM);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_GHPLNKBCAGD_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Collections::Generic::List_1<::MoleMole::ComicImgPart>* MAONANOPIEJ()
+		::System::Void HJCICCJFECH(::System::Single DFIICEFONJO)
 		{
-			return ((::System::Collections::Generic::List_1<::MoleMole::ComicImgPart>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_MAONANOPIEJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COMIC_MONOCOMICIMGCOMPONENT_HJCICCJFECH_OFFSET))(this, DFIICEFONJO);
 		}
 	};
 }

@@ -5,10 +5,10 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CONVERTHELPER_CHARTOINT_OFFSET UNITYSDK_OFFSET(0x1831A8E0)
-#define CONVERTHELPER_STRINGTOINTLIST_OFFSET UNITYSDK_OFFSET(0x1831A930)
+#define CONVERTHELPER_CHARTOINT_OFFSET UNITYSDK_OFFSET(0x17BF0270)
+#define CONVERTHELPER_STRINGTOINTLIST_OFFSET UNITYSDK_OFFSET(0x17BF02C0)
 
-inline static constexpr unsigned int ConvertHelper_TypeDefinitionIndex = 84025;
+inline static constexpr unsigned int ConvertHelper_TypeDefinitionIndex = 64035;
 
 class ConvertHelper : public ::System::Object
 {

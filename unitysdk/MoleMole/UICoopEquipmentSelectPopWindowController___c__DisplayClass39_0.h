@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIRoleSelectPageContext; }
 
-#define MOLEMOLE_UICOOPEQUIPMENTSELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS39_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18077970)
-#define MOLEMOLE_UICOOPEQUIPMENTSELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS39_0__ONJUMPBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x18077980)
+#define MOLEMOLE_UICOOPEQUIPMENTSELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS39_0__CTOR_OFFSET UNITYSDK_OFFSET(0x193EA230)
+#define MOLEMOLE_UICOOPEQUIPMENTSELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS39_0__ONJUMPBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x193EA240)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopEquipmentSelectPopWindowController___c__DisplayClass39_0_TypeDefinitionIndex = 53958;
+	inline static constexpr unsigned int UICoopEquipmentSelectPopWindowController___c__DisplayClass39_0_TypeDefinitionIndex = 87106;
 
 	class UICoopEquipmentSelectPopWindowController___c__DisplayClass39_0 : public ::System::Object
 	{

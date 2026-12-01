@@ -4,19 +4,20 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UINUMDIGITSWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1797FD70)
+#define MOLEMOLE_UINUMDIGITSWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C345580)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINumDigitsWidgetController_Context_TypeDefinitionIndex = 80396;
+	inline static constexpr unsigned int UINumDigitsWidgetController_Context_TypeDefinitionIndex = 73447;
 
 	class UINumDigitsWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::String* DigitImgFormat; // 0x28
-		::System::Int32 Num; // 0x30
-		::System::Boolean UseAnimation; // 0x34
-		::System::Boolean HideLeadingZeros; // 0x35
+		::System::Boolean HideLeadingZeros; // 0x30
+		::System::Boolean UseAnimation; // 0x31
+		::System::Byte _padding0[0x2];
+		::System::Int32 Num; // 0x34
 
 		::System::Void _ctor()
 		{

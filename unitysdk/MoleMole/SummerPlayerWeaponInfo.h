@@ -5,11 +5,11 @@
 namespace MoleMole { class SummerWeaponConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_SUMMERPLAYERWEAPONINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x189668F0)
+#define MOLEMOLE_SUMMERPLAYERWEAPONINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1476ECB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SummerPlayerWeaponInfo_TypeDefinitionIndex = 43987;
+	inline static constexpr unsigned int SummerPlayerWeaponInfo_TypeDefinitionIndex = 85625;
 
 	class SummerPlayerWeaponInfo : public ::System::Object
 	{

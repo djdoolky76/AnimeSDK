@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NDJMLGEEHAC.h"
+
+namespace System { class Object; }
+template <typename T> class LACHJAJGPHO_1;
+template <typename T> class OFFOKECEPFF_1;
+
+#define JOCMALONJHG_BJMOFBLMLID_AJEONMAAEFO_OFFSET UNITYSDK_OFFSET(0x1C9768E0)
+#define JOCMALONJHG_BJMOFBLMLID_JFBCIPMGFGM_OFFSET UNITYSDK_OFFSET(0x1C9768C0)
+#define JOCMALONJHG_BJMOFBLMLID_LDPMNGPHJAE_OFFSET UNITYSDK_OFFSET(0x1C9768D0)
+#define JOCMALONJHG_BJMOFBLMLID_NBLGDIMCPHB_OFFSET UNITYSDK_OFFSET(0x1C9768F0)
+#define JOCMALONJHG_BJMOFBLMLID_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x1C976810)
+#define JOCMALONJHG_BJMOFBLMLID__CTOR_OFFSET UNITYSDK_OFFSET(0x1C9768B0)
+
+inline static constexpr unsigned int JOCMALONJHG_BJMOFBLMLID_TypeDefinitionIndex = 57299;
+
+class JOCMALONJHG_BJMOFBLMLID : public ::NDJMLGEEHAC
+{
+public:
+	::OFFOKECEPFF_1<::System::Int32>* _ICADCHFOOBM_k__BackingField; // 0x88
+	::LACHJAJGPHO_1<::System::Object*>* _HGBCMMJLIJK_k__BackingField; // 0x90
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JOCMALONJHG_BJMOFBLMLID__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OnCreateProperty()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JOCMALONJHG_BJMOFBLMLID_ONCREATEPROPERTY_OFFSET))(this);
+	}
+
+	::System::Void JFBCIPMGFGM(::OFFOKECEPFF_1<::System::Int32>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::System::Int32>*))((::PBYTE)hIl2Cpp + JOCMALONJHG_BJMOFBLMLID_JFBCIPMGFGM_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void LDPMNGPHJAE(::LACHJAJGPHO_1<::System::Object*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::LACHJAJGPHO_1<::System::Object*>*))((::PBYTE)hIl2Cpp + JOCMALONJHG_BJMOFBLMLID_LDPMNGPHJAE_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::LACHJAJGPHO_1<::System::Object*>* AJEONMAAEFO()
+	{
+		return ((::LACHJAJGPHO_1<::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JOCMALONJHG_BJMOFBLMLID_AJEONMAAEFO_OFFSET))(this);
+	}
+
+	::OFFOKECEPFF_1<::System::Int32>* NBLGDIMCPHB()
+	{
+		return ((::OFFOKECEPFF_1<::System::Int32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JOCMALONJHG_BJMOFBLMLID_NBLGDIMCPHB_OFFSET))(this);
+	}
+};

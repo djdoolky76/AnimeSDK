@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class ConfigHollowLongpressInteractList; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARDINTERACT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B921440)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARDINTERACT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D164550)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboardInteract_TypeDefinitionIndex = 40661;
+	inline static constexpr unsigned int ConfigHollowChessboardInteract_TypeDefinitionIndex = 70841;
 
 	class ConfigHollowChessboardInteract : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBaseChatPlayController_RecordFlag_TypeDefinitionIndex = 85911;
+	inline static constexpr unsigned int UIBaseChatPlayController_RecordFlag_TypeDefinitionIndex = 78780;
 
 	enum class UIBaseChatPlayController_RecordFlag : ::System::Int32
 	{
-		OnlyProcess = 2,
 		All = 0,
 		OnlyRecord = 1,
+		OnlyProcess = 2,
 	};
 }

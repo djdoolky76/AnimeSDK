@@ -3,12 +3,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_GETNEXTAREAIDSELECTIONS_INVOKE_OFFSET UNITYSDK_OFFSET(0x180E5930)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_GETNEXTAREAIDSELECTIONS__CTOR_OFFSET UNITYSDK_OFFSET(0x180E5A80)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_GETNEXTAREAIDSELECTIONS_INVOKE_OFFSET UNITYSDK_OFFSET(0x1BCEABE0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_GETNEXTAREAIDSELECTIONS__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCEAD30)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_AbyssS2_GetNextAreaIDSelections_TypeDefinitionIndex = 85310;
+	inline static constexpr unsigned int LD_AbyssS2_GetNextAreaIDSelections_TypeDefinitionIndex = 66313;
 
 	class LD_AbyssS2_GetNextAreaIDSelections
 	{

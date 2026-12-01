@@ -3,12 +3,12 @@
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int LookController_FaceDir_TypeDefinitionIndex = 36940;
+	inline static constexpr unsigned int LookController_FaceDir_TypeDefinitionIndex = 37720;
 
 	enum class LookController_FaceDir : ::System::Byte
 	{
-		Left = 1,
-		None = 0,
 		Right = 2,
+		None = 0,
+		Left = 1,
 	};
 }

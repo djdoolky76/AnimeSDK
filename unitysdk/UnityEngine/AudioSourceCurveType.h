@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AudioSourceCurveType_TypeDefinitionIndex = 17907;
+	inline static constexpr unsigned int AudioSourceCurveType_TypeDefinitionIndex = 18338;
 
 	enum class AudioSourceCurveType : ::System::Int32
 	{

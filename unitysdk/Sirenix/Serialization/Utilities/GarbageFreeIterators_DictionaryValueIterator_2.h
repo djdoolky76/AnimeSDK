@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int GarbageFreeIterators_DictionaryValueIterator_2_TypeDefinitionIndex = 7631;
+	inline static constexpr unsigned int GarbageFreeIterators_DictionaryValueIterator_2_TypeDefinitionIndex = 7636;
 
 	template <typename T1, typename T2>
 	struct alignas(8) GarbageFreeIterators_DictionaryValueIterator_2

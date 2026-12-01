@@ -5,24 +5,24 @@
 namespace MiHoYo::SDK { class NetworkResponseModel; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_CONSOLE_CN_PAYMANAGERCX___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D49D2B0)
-#define MIHOYO_SDK_CONSOLE_CN_PAYMANAGERCX___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D49D2F0)
-#define MIHOYO_SDK_CONSOLE_CN_PAYMANAGERCX___C__REQUESTDETECTPAY_B__10_0_OFFSET UNITYSDK_OFFSET(0x1D49D300)
+#define MIHOYO_SDK_CONSOLE_CN_PAYMANAGERCX___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EB91E90)
+#define MIHOYO_SDK_CONSOLE_CN_PAYMANAGERCX___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB91ED0)
+#define MIHOYO_SDK_CONSOLE_CN_PAYMANAGERCX___C__REQUESTDETECTPAY_B__10_0_OFFSET UNITYSDK_OFFSET(0x1EB91EE0)
 
 namespace MiHoYo::SDK::Console::CN
 {
-	inline static constexpr unsigned int PayManagerCX___c_TypeDefinitionIndex = 20423;
+	inline static constexpr unsigned int PayManagerCX___c_TypeDefinitionIndex = 21025;
 
 	class PayManagerCX___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(PayManagerCX___c_TypeDefinitionIndex)->GetStaticField(0xB310);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(PayManagerCX___c_TypeDefinitionIndex)->GetStaticField(0xB640);
 		}
 		static ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>** StaticGet___9__10_0()
 		{
-			return (::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>**)Il2CppClass::FromTypeDefinitionIndex(PayManagerCX___c_TypeDefinitionIndex)->GetStaticField(0xB318);
+			return (::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>**)Il2CppClass::FromTypeDefinitionIndex(PayManagerCX___c_TypeDefinitionIndex)->GetStaticField(0xB648);
 		}
 
 		static ::System::Void _cctor()

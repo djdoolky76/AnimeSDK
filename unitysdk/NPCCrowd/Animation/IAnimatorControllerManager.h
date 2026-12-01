@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int IAnimatorControllerManager_TypeDefinitionIndex = 69193;
+	inline static constexpr unsigned int IAnimatorControllerManager_TypeDefinitionIndex = 60782;
 
 	class IAnimatorControllerManager
 	{

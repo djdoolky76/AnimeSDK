@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class UISystemCameraLibrary; }
 
-#define MOLEMOLE_CONFIG_BUDDYDIYPAGECAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0xFFCA980)
+#define MOLEMOLE_CONFIG_BUDDYDIYPAGECAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x10876EA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int BuddyDiyPageCamera_TypeDefinitionIndex = 43336;
+	inline static constexpr unsigned int BuddyDiyPageCamera_TypeDefinitionIndex = 95674;
 
 	class BuddyDiyPageCamera : public ::MoleMole::Config::ConfigPageCameraBase
 	{

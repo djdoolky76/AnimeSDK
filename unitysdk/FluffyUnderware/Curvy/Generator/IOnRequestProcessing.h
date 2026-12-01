@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int IOnRequestProcessing_TypeDefinitionIndex = 37598;
+	inline static constexpr unsigned int IOnRequestProcessing_TypeDefinitionIndex = 38384;
 
 	class IOnRequestProcessing
 	{

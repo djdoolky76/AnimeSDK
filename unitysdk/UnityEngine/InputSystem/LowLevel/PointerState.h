@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/InputSystem/Utilities/FourCC.h"
 
-#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_POINTERSTATE_GET_FORMAT_OFFSET UNITYSDK_OFFSET(0x99B2A0)
-#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_POINTERSTATE_GET_KFORMAT_OFFSET UNITYSDK_OFFSET(0x1FC21600)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_POINTERSTATE_GET_FORMAT_OFFSET UNITYSDK_OFFSET(0xA1FF90)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_POINTERSTATE_GET_KFORMAT_OFFSET UNITYSDK_OFFSET(0x21364A50)
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int PointerState_TypeDefinitionIndex = 31956;
+	inline static constexpr unsigned int PointerState_TypeDefinitionIndex = 32864;
 
 	struct alignas(4) PointerState
 	{

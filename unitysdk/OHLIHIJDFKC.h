@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+class BCACPHNIMEF;
+class FIONBLKJCGN;
+class MJLBMJLDPHG;
+
+#define OHLIHIJDFKC_AOMOFJPKLFK_OFFSET UNITYSDK_OFFSET(0x6D0600)
+#define OHLIHIJDFKC_KKKNDDBGIEJ_OFFSET UNITYSDK_OFFSET(0x6D0660)
+#define OHLIHIJDFKC__CTOR_1_OFFSET UNITYSDK_OFFSET(0x38A6C0)
+#define OHLIHIJDFKC__CTOR_OFFSET UNITYSDK_OFFSET(0x6D05F0)
+
+inline static constexpr unsigned int OHLIHIJDFKC_TypeDefinitionIndex = 75393;
+
+struct alignas(8) OHLIHIJDFKC
+{
+	::Il2CppArray<::FIONBLKJCGN*>* OAOCGKBLHAO; // 0x10
+
+	::System::Void _ctor(::FIONBLKJCGN* AFICMAGLMAH)
+	{
+		return ((::System::Void(*)(::PVOID, ::FIONBLKJCGN*))((::PBYTE)hIl2Cpp + OHLIHIJDFKC__CTOR_OFFSET))(this, AFICMAGLMAH);
+	}
+
+	::System::Void _ctor_1(::Il2CppArray<::FIONBLKJCGN*>* NFPKMJKEFLL)
+	{
+		return ((::System::Void(*)(::PVOID, ::Il2CppArray<::FIONBLKJCGN*>*))((::PBYTE)hIl2Cpp + OHLIHIJDFKC__CTOR_1_OFFSET))(this, NFPKMJKEFLL);
+	}
+
+	::MJLBMJLDPHG* AOMOFJPKLFK(::BCACPHNIMEF* BPCOEFHKJDL)
+	{
+		return ((::MJLBMJLDPHG*(*)(::PVOID, ::BCACPHNIMEF*))((::PBYTE)hIl2Cpp + OHLIHIJDFKC_AOMOFJPKLFK_OFFSET))(this, BPCOEFHKJDL);
+	}
+
+	::MJLBMJLDPHG* KKKNDDBGIEJ(::BCACPHNIMEF* BPCOEFHKJDL)
+	{
+		return ((::MJLBMJLDPHG*(*)(::PVOID, ::BCACPHNIMEF*))((::PBYTE)hIl2Cpp + OHLIHIJDFKC_KKKNDDBGIEJ_OFFSET))(this, BPCOEFHKJDL);
+	}
+};

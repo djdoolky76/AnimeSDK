@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_CASETEST_GETBONESANDVERTEXNUM_START_OFFSET UNITYSDK_OFFSET(0x174E3290)
-#define MOLEMOLE_CASETEST_GETBONESANDVERTEXNUM__CTOR_OFFSET UNITYSDK_OFFSET(0x174E3850)
+#define MOLEMOLE_CASETEST_GETBONESANDVERTEXNUM_START_OFFSET UNITYSDK_OFFSET(0x1BE7BB70)
+#define MOLEMOLE_CASETEST_GETBONESANDVERTEXNUM__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE7C130)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int GetBonesAndVertexNum_TypeDefinitionIndex = 43474;
+	inline static constexpr unsigned int GetBonesAndVertexNum_TypeDefinitionIndex = 51854;
 
 	class GetBonesAndVertexNum : public ::UnityEngine::MonoBehaviour
 	{

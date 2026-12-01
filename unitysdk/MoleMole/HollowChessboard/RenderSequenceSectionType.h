@@ -3,16 +3,16 @@
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int RenderSequenceSectionType_TypeDefinitionIndex = 42238;
+	inline static constexpr unsigned int RenderSequenceSectionType_TypeDefinitionIndex = 70948;
 
 	enum class RenderSequenceSectionType : ::System::UInt32
 	{
-		Sound = 3,
-		SceneColorModify = 6,
-		None = 0,
-		UV = 5,
-		All = 1,
-		ScreenContent = 2,
 		Effect = 4,
+		ScreenContent = 2,
+		SceneColorModify = 6,
+		UV = 5,
+		Sound = 3,
+		None = 0,
+		All = 1,
 	};
 }

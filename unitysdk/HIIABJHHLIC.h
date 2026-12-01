@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/APHMMDMAEOP.h"
+
+class LNMIPINHJCD;
+class NIFJNBKJJEF;
+
+#define HIIABJHHLIC_BINPBGMCACF_OFFSET UNITYSDK_OFFSET(0x19CD4410)
+#define HIIABJHHLIC_MJPNJNDNLIE_OFFSET UNITYSDK_OFFSET(0x19CD4270)
+#define HIIABJHHLIC__CTOR_OFFSET UNITYSDK_OFFSET(0x19CD41E0)
+
+inline static constexpr unsigned int HIIABJHHLIC_TypeDefinitionIndex = 49681;
+
+class HIIABJHHLIC : public ::APHMMDMAEOP
+{
+public:
+	::System::Void _ctor(::NIFJNBKJJEF* JBDHCNJNCPL)
+	{
+		return ((::System::Void(*)(::PVOID, ::NIFJNBKJJEF*))((::PBYTE)hIl2Cpp + HIIABJHHLIC__CTOR_OFFSET))(this, JBDHCNJNCPL);
+	}
+
+	::System::Void MJPNJNDNLIE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HIIABJHHLIC_MJPNJNDNLIE_OFFSET))(this);
+	}
+
+	::HIIABJHHLIC* BINPBGMCACF(::LNMIPINHJCD* DNDEDPBHDOD)
+	{
+		return ((::HIIABJHHLIC*(*)(::PVOID, ::LNMIPINHJCD*))((::PBYTE)hIl2Cpp + HIIABJHHLIC_BINPBGMCACF_OFFSET))(this, DNDEDPBHDOD);
+	}
+};

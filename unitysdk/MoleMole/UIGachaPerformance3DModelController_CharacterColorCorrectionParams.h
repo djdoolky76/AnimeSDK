@@ -6,28 +6,28 @@
 namespace System { template <typename T1, typename T2> class Tuple_2; }
 namespace UnityEngine::Rendering::Universal { class CharacterColorCorrection; }
 
-#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER_CHARACTERCOLORCORRECTIONPARAMS_CACHEPARAMS_OFFSET UNITYSDK_OFFSET(0x1A3D4C50)
-#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER_CHARACTERCOLORCORRECTIONPARAMS_RECOVERPARAMS_OFFSET UNITYSDK_OFFSET(0x1A3D5140)
-#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER_CHARACTERCOLORCORRECTIONPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1A3D4C40)
+#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER_CHARACTERCOLORCORRECTIONPARAMS_CACHEPARAMS_OFFSET UNITYSDK_OFFSET(0x1C02D410)
+#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER_CHARACTERCOLORCORRECTIONPARAMS_RECOVERPARAMS_OFFSET UNITYSDK_OFFSET(0x1C02D900)
+#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER_CHARACTERCOLORCORRECTIONPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C02D400)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaPerformance3DModelController_CharacterColorCorrectionParams_TypeDefinitionIndex = 52565;
+	inline static constexpr unsigned int UIGachaPerformance3DModelController_CharacterColorCorrectionParams_TypeDefinitionIndex = 92401;
 
 	class UIGachaPerformance3DModelController_CharacterColorCorrectionParams : public ::System::Object
 	{
 	public:
 		::UnityEngine::Rendering::Universal::CharacterColorCorrection* _sourceData; // 0x10
-		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* outlineTint; // 0x18
-		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* shadowTint; // 0x20
-		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* ambient; // 0x28
-		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* shadowFadeTint; // 0x30
-		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* shallowTint; // 0x38
-		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* frontTint; // 0x40
-		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* shallowFadeTint; // 0x48
+		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* frontTint; // 0x18
+		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* ambient; // 0x20
+		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* shallowFadeTint; // 0x28
+		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* shallowTint; // 0x30
+		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* ambientGradient; // 0x38
+		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* shadowFadeTint; // 0x40
+		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* sssTint; // 0x48
 		::System::Tuple_2<::System::Boolean, ::System::Boolean>* useShadowTintAsOutline; // 0x50
-		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* ambientGradient; // 0x58
-		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* sssTint; // 0x60
+		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* outlineTint; // 0x58
+		::System::Tuple_2<::System::Boolean, ::UnityEngine::Color>* shadowTint; // 0x60
 
 		::System::Void _ctor(::UnityEngine::Rendering::Universal::CharacterColorCorrection* sourceData)
 		{

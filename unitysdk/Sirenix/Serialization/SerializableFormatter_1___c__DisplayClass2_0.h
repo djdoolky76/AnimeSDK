@@ -6,7 +6,7 @@ namespace System::Reflection { class ConstructorInfo; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int SerializableFormatter_1___c__DisplayClass2_0_TypeDefinitionIndex = 7498;
+	inline static constexpr unsigned int SerializableFormatter_1___c__DisplayClass2_0_TypeDefinitionIndex = 7503;
 
 	template <typename T>
 	class SerializableFormatter_1___c__DisplayClass2_0 : public ::System::Object

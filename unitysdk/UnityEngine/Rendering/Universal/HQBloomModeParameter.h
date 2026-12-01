@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/HQBloomMode.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_HQBLOOMMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C854EA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_HQBLOOMMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC3EE90)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int HQBloomModeParameter_TypeDefinitionIndex = 26932;
+	inline static constexpr unsigned int HQBloomModeParameter_TypeDefinitionIndex = 27745;
 
 	class HQBloomModeParameter
 	{

@@ -4,7 +4,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int Documentation_TypeDefinitionIndex = 34284;
+	inline static constexpr unsigned int Documentation_TypeDefinitionIndex = 35192;
 
 	class Documentation : public ::System::Object
 	{

@@ -4,17 +4,18 @@
 
 namespace UnityEngine::Rendering::Universal { class VolumetricCloudV2Config; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICCLOUDCONFIGV2__CTOR_OFFSET UNITYSDK_OFFSET(0x1C87F570)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICCLOUDCONFIGV2__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC6BAF0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VolumetricCloudConfigV2_TypeDefinitionIndex = 26138;
+	inline static constexpr unsigned int VolumetricCloudConfigV2_TypeDefinitionIndex = 27412;
 
 	class VolumetricCloudConfigV2 : public ::System::Object
 	{
 	public:
 		::System::Boolean enabled; // 0x10
-		::System::Byte _padding0[0x7];
+		::System::Boolean renderInTransparentPhase; // 0x11
+		::System::Byte _padding0[0x6];
 		::UnityEngine::Rendering::Universal::VolumetricCloudV2Config* config; // 0x18
 
 		::System::Void _ctor()

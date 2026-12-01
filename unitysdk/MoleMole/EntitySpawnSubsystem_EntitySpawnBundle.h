@@ -8,22 +8,22 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define MOLEMOLE_ENTITYSPAWNSUBSYSTEM_ENTITYSPAWNBUNDLE_ADDINVALIDRID_OFFSET UNITYSDK_OFFSET(0x1A8DCBD0)
-#define MOLEMOLE_ENTITYSPAWNSUBSYSTEM_ENTITYSPAWNBUNDLE_ADDREQUEST_OFFSET UNITYSDK_OFFSET(0x1A8DCCE0)
-#define MOLEMOLE_ENTITYSPAWNSUBSYSTEM_ENTITYSPAWNBUNDLE_GET_REACHEDREQUESTS_OFFSET UNITYSDK_OFFSET(0x1A8DC820)
-#define MOLEMOLE_ENTITYSPAWNSUBSYSTEM_ENTITYSPAWNBUNDLE_ISREQUESTSALLREACHED_OFFSET UNITYSDK_OFFSET(0x1A8DCE70)
-#define MOLEMOLE_ENTITYSPAWNSUBSYSTEM_ENTITYSPAWNBUNDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8DC830)
+#define MOLEMOLE_ENTITYSPAWNSUBSYSTEM_ENTITYSPAWNBUNDLE_ADDINVALIDRID_OFFSET UNITYSDK_OFFSET(0x1B915DA0)
+#define MOLEMOLE_ENTITYSPAWNSUBSYSTEM_ENTITYSPAWNBUNDLE_ADDREQUEST_OFFSET UNITYSDK_OFFSET(0x1B915EB0)
+#define MOLEMOLE_ENTITYSPAWNSUBSYSTEM_ENTITYSPAWNBUNDLE_GET_REACHEDREQUESTS_OFFSET UNITYSDK_OFFSET(0x1B9159F0)
+#define MOLEMOLE_ENTITYSPAWNSUBSYSTEM_ENTITYSPAWNBUNDLE_ISREQUESTSALLREACHED_OFFSET UNITYSDK_OFFSET(0x1B916040)
+#define MOLEMOLE_ENTITYSPAWNSUBSYSTEM_ENTITYSPAWNBUNDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B915A00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EntitySpawnSubsystem_EntitySpawnBundle_TypeDefinitionIndex = 87041;
+	inline static constexpr unsigned int EntitySpawnSubsystem_EntitySpawnBundle_TypeDefinitionIndex = 46942;
 
 	class EntitySpawnSubsystem_EntitySpawnBundle : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _reachedRequests; // 0x10
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* _ridBundle; // 0x18
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* _invalidRid; // 0x20
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* _invalidRid; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _reachedRequests; // 0x18
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* _ridBundle; // 0x20
 		::System::Boolean IsCanceled; // 0x28
 
 		::System::Void _ctor(::System::Collections::Generic::IEnumerable_1<::System::UInt32>* ridBundle)

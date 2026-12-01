@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLYCAMERA_GETBASEINPUT_OFFSET UNITYSDK_OFFSET(0x1FF7C8A0)
-#define FLYCAMERA_UPDATE_OFFSET UNITYSDK_OFFSET(0x1FF7C200)
-#define FLYCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF7C970)
+#define FLYCAMERA_GETBASEINPUT_OFFSET UNITYSDK_OFFSET(0x216F17D0)
+#define FLYCAMERA_UPDATE_OFFSET UNITYSDK_OFFSET(0x216F1130)
+#define FLYCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x216F18A0)
 
-inline static constexpr unsigned int FlyCamera_TypeDefinitionIndex = 96671;
+inline static constexpr unsigned int FlyCamera_TypeDefinitionIndex = 100728;
 
 class FlyCamera : public ::UnityEngine::MonoBehaviour
 {

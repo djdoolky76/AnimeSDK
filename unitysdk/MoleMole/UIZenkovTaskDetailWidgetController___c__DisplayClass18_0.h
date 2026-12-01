@@ -5,12 +5,12 @@
 namespace MoleMole { class UIZenkovTaskDetailWidgetController; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13B42D50)
-#define MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS18_0__ONSHOW_B__0_OFFSET UNITYSDK_OFFSET(0x13B42D60)
+#define MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x140A4410)
+#define MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS18_0__ONSHOW_B__0_OFFSET UNITYSDK_OFFSET(0x140A4420)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovTaskDetailWidgetController___c__DisplayClass18_0_TypeDefinitionIndex = 92938;
+	inline static constexpr unsigned int UIZenkovTaskDetailWidgetController___c__DisplayClass18_0_TypeDefinitionIndex = 47846;
 
 	class UIZenkovTaskDetailWidgetController___c__DisplayClass18_0 : public ::System::Object
 	{

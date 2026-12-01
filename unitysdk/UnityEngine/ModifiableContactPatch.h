@@ -6,7 +6,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ModifiableContactPatch_TypeDefinitionIndex = 7800;
+	inline static constexpr unsigned int ModifiableContactPatch_TypeDefinitionIndex = 7807;
 
 	struct alignas(4) ModifiableContactPatch
 	{

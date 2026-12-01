@@ -1,0 +1,44 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MGEKAMGBCCL.h"
+#include "unitysdk/System/Object.h"
+
+#define LLDEIMMECIO_KMGGNCNEFEF_OFFSET UNITYSDK_OFFSET(0x15F1F240)
+#define LLDEIMMECIO_LPGFDKKIMOD_OFFSET UNITYSDK_OFFSET(0x15F1F2A0)
+#define LLDEIMMECIO_NKMPIGJAOLF_OFFSET UNITYSDK_OFFSET(0x15F1F210)
+#define LLDEIMMECIO_PJMFCKLGOIJ_OFFSET UNITYSDK_OFFSET(0x15F1F280)
+#define LLDEIMMECIO__CTOR_OFFSET UNITYSDK_OFFSET(0x15F1F270)
+
+inline static constexpr unsigned int LLDEIMMECIO_TypeDefinitionIndex = 83106;
+
+class LLDEIMMECIO : public ::System::Object
+{
+public:
+	::MGEKAMGBCCL _ELPHDPOAAGI_k__BackingField; // 0x10
+	::MGEKAMGBCCL _KPEPFPBACDN_k__BackingField; // 0x48
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LLDEIMMECIO__CTOR_OFFSET))(this);
+	}
+
+	::MGEKAMGBCCL NKMPIGJAOLF()
+	{
+		return ((::MGEKAMGBCCL(*)(::PVOID))((::PBYTE)hIl2Cpp + LLDEIMMECIO_NKMPIGJAOLF_OFFSET))(this);
+	}
+
+	::MGEKAMGBCCL KMGGNCNEFEF()
+	{
+		return ((::MGEKAMGBCCL(*)(::PVOID))((::PBYTE)hIl2Cpp + LLDEIMMECIO_KMGGNCNEFEF_OFFSET))(this);
+	}
+
+	::System::Void PJMFCKLGOIJ(::MGEKAMGBCCL HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MGEKAMGBCCL))((::PBYTE)hIl2Cpp + LLDEIMMECIO_PJMFCKLGOIJ_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void LPGFDKKIMOD(::MGEKAMGBCCL HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MGEKAMGBCCL))((::PBYTE)hIl2Cpp + LLDEIMMECIO_LPGFDKKIMOD_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

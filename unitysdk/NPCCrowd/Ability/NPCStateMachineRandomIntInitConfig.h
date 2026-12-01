@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define NPCCROWD_ABILITY_NPCSTATEMACHINERANDOMINTINITCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x115B4830)
+#define NPCCROWD_ABILITY_NPCSTATEMACHINERANDOMINTINITCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xF096DC0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCStateMachineRandomIntInitConfig_TypeDefinitionIndex = 54027;
+	inline static constexpr unsigned int NPCStateMachineRandomIntInitConfig_TypeDefinitionIndex = 95678;
 
 	class NPCStateMachineRandomIntInitConfig : public ::System::Object
 	{

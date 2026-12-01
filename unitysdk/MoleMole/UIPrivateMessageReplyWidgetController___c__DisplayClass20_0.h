@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MLJGMELKNCC_GMMMIPGEBLE;
+class NPFDDAHMCIA_KCDOLPHCOKC;
 namespace MoleMole { class UIPrivateMessageReplyWidgetController; }
 
-#define MOLEMOLE_UIPRIVATEMESSAGEREPLYWIDGETCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17D6F0A0)
-#define MOLEMOLE_UIPRIVATEMESSAGEREPLYWIDGETCONTROLLER___C__DISPLAYCLASS20_0__UPDATEREPLYEMOJI_B__0_OFFSET UNITYSDK_OFFSET(0x17D6F0B0)
-#define MOLEMOLE_UIPRIVATEMESSAGEREPLYWIDGETCONTROLLER___C__DISPLAYCLASS20_0__UPDATEREPLYEMOJI_B__1_OFFSET UNITYSDK_OFFSET(0x17D6F0E0)
+#define MOLEMOLE_UIPRIVATEMESSAGEREPLYWIDGETCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A27EAA0)
+#define MOLEMOLE_UIPRIVATEMESSAGEREPLYWIDGETCONTROLLER___C__DISPLAYCLASS20_0__UPDATEREPLYEMOJI_B__0_OFFSET UNITYSDK_OFFSET(0x1A27EAB0)
+#define MOLEMOLE_UIPRIVATEMESSAGEREPLYWIDGETCONTROLLER___C__DISPLAYCLASS20_0__UPDATEREPLYEMOJI_B__1_OFFSET UNITYSDK_OFFSET(0x1A27EAE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPrivateMessageReplyWidgetController___c__DisplayClass20_0_TypeDefinitionIndex = 80477;
+	inline static constexpr unsigned int UIPrivateMessageReplyWidgetController___c__DisplayClass20_0_TypeDefinitionIndex = 90309;
 
 	class UIPrivateMessageReplyWidgetController___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIPrivateMessageReplyWidgetController* __4__this; // 0x10
-		::MLJGMELKNCC_GMMMIPGEBLE* singleMessage; // 0x18
+		::NPFDDAHMCIA_KCDOLPHCOKC* singleMessage; // 0x18
 
 		::System::Void _ctor()
 		{

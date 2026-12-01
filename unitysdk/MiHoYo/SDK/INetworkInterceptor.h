@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int INetworkInterceptor_TypeDefinitionIndex = 19437;
+	inline static constexpr unsigned int INetworkInterceptor_TypeDefinitionIndex = 20011;
 
 	class INetworkInterceptor
 	{

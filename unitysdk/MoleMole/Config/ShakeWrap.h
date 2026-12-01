@@ -4,17 +4,17 @@
 
 namespace MoleMole::Config { class DynamicInt; }
 
-#define MOLEMOLE_CONFIG_SHAKEWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6EF240)
+#define MOLEMOLE_CONFIG_SHAKEWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA69C70)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ShakeWrap_TypeDefinitionIndex = 55046;
+	inline static constexpr unsigned int ShakeWrap_TypeDefinitionIndex = 88083;
 
 	class ShakeWrap : public ::System::Object
 	{
 	public:
-		::MoleMole::Config::DynamicInt* BackupAttackerFrameHalt; // 0x10
-		::MoleMole::Config::DynamicInt* BackupFrameHalt; // 0x18
+		::MoleMole::Config::DynamicInt* BackupFrameHalt; // 0x10
+		::MoleMole::Config::DynamicInt* BackupAttackerFrameHalt; // 0x18
 		::System::Boolean IsUseBackupFrameHalt; // 0x20
 
 		::System::Void _ctor()

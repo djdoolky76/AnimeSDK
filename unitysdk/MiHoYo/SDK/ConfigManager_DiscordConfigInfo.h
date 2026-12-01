@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYO_SDK_CONFIGMANAGER_DISCORDCONFIGINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE280E0)
+#define MIHOYO_SDK_CONFIGMANAGER_DISCORDCONFIGINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E5666E0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConfigManager_DiscordConfigInfo_TypeDefinitionIndex = 19463;
+	inline static constexpr unsigned int ConfigManager_DiscordConfigInfo_TypeDefinitionIndex = 20037;
 
 	class ConfigManager_DiscordConfigInfo : public ::System::Object
 	{

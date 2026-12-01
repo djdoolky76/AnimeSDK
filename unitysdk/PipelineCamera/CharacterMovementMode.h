@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CharacterMovementMode_TypeDefinitionIndex = 36177;
+	inline static constexpr unsigned int CharacterMovementMode_TypeDefinitionIndex = 37094;
 
 	enum class CharacterMovementMode : ::System::Byte
 	{

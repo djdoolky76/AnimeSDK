@@ -4,12 +4,12 @@
 
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define NPCCROWD_ANIMATION_CROWDBENCHMARKTEST___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0xE11C5B0)
-#define NPCCROWD_ANIMATION_CROWDBENCHMARKTEST___C__DISPLAYCLASS8_0__GETCROWDNPCTESTCASES_B__1_OFFSET UNITYSDK_OFFSET(0xE11C5C0)
+#define NPCCROWD_ANIMATION_CROWDBENCHMARKTEST___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0xFC0FFE0)
+#define NPCCROWD_ANIMATION_CROWDBENCHMARKTEST___C__DISPLAYCLASS8_0__GETCROWDNPCTESTCASES_B__1_OFFSET UNITYSDK_OFFSET(0xFC0FFF0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int CrowdBenchmarkTest___c__DisplayClass8_0_TypeDefinitionIndex = 57517;
+	inline static constexpr unsigned int CrowdBenchmarkTest___c__DisplayClass8_0_TypeDefinitionIndex = 81751;
 
 	class CrowdBenchmarkTest___c__DisplayClass8_0 : public ::System::Object
 	{

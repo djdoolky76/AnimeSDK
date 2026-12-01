@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigLazyLoadItem_1_TypeDefinitionIndex = 89446;
+	inline static constexpr unsigned int ConfigLazyLoadItem_1_TypeDefinitionIndex = 87176;
 
 	template <typename T>
 	class ConfigLazyLoadItem_1 : public ::System::Object

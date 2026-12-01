@@ -6,9 +6,9 @@
 namespace System { class Type; }
 namespace System::Reflection { class MemberInfo; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_MEMBERHOLDER_EQUALS_OFFSET UNITYSDK_OFFSET(0x1E6984A0)
-#define SYSTEM_RUNTIME_SERIALIZATION_MEMBERHOLDER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1E698460)
-#define SYSTEM_RUNTIME_SERIALIZATION_MEMBERHOLDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E698450)
+#define SYSTEM_RUNTIME_SERIALIZATION_MEMBERHOLDER_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FD26780)
+#define SYSTEM_RUNTIME_SERIALIZATION_MEMBERHOLDER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FD26740)
+#define SYSTEM_RUNTIME_SERIALIZATION_MEMBERHOLDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD26730)
 
 namespace System::Runtime::Serialization
 {
@@ -18,8 +18,8 @@ namespace System::Runtime::Serialization
 	{
 	public:
 		::Il2CppArray<::System::Reflection::MemberInfo*>* members; // 0x10
-		::System::Type* memberType; // 0x18
-		::System::Runtime::Serialization::StreamingContext context; // 0x20
+		::System::Runtime::Serialization::StreamingContext context; // 0x18
+		::System::Type* memberType; // 0x28
 
 		::System::Void _ctor(::System::Type* type, ::System::Runtime::Serialization::StreamingContext ctx)
 		{

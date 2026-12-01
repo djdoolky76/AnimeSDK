@@ -5,13 +5,13 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_UITEXTSTYLETEMPLATE_DPIHOJBBGLA_OFFSET UNITYSDK_OFFSET(0x19261C80)
-#define MOLEMOLE_CONFIG_UITEXTSTYLETEMPLATE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x19261C10)
-#define MOLEMOLE_CONFIG_UITEXTSTYLETEMPLATE__CTOR_OFFSET UNITYSDK_OFFSET(0x19261C70)
+#define MOLEMOLE_CONFIG_UITEXTSTYLETEMPLATE_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x1CC4B330)
+#define MOLEMOLE_CONFIG_UITEXTSTYLETEMPLATE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1CC4B2C0)
+#define MOLEMOLE_CONFIG_UITEXTSTYLETEMPLATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC4B320)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UITextStyleTemplate_TypeDefinitionIndex = 42038;
+	inline static constexpr unsigned int UITextStyleTemplate_TypeDefinitionIndex = 82682;
 
 	class UITextStyleTemplate : public ::System::Object
 	{
@@ -30,9 +30,9 @@ namespace MoleMole::Config
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_UITEXTSTYLETEMPLATE_TOSTRING_OFFSET))(this);
 		}
 
-		::System::String* DPIHOJBBGLA()
+		::System::String* BAFJFFOCDAC()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_UITEXTSTYLETEMPLATE_DPIHOJBBGLA_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_UITEXTSTYLETEMPLATE_BAFJFFOCDAC_OFFSET))(this);
 		}
 	};
 }

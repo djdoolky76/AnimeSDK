@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define RECTANGLEPACKER_SORTABLESIZE__CTOR_OFFSET UNITYSDK_OFFSET(0x3D9940)
+#define RECTANGLEPACKER_SORTABLESIZE__CTOR_OFFSET UNITYSDK_OFFSET(0x3BFDC0)
 
-inline static constexpr unsigned int RectanglePacker_SortableSize_TypeDefinitionIndex = 26191;
+inline static constexpr unsigned int RectanglePacker_SortableSize_TypeDefinitionIndex = 26999;
 
 struct alignas(4) RectanglePacker_SortableSize
 {

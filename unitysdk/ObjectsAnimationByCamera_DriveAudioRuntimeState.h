@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OBJECTSANIMATIONBYCAMERA_DRIVEAUDIORUNTIMESTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x119504D0)
+#define OBJECTSANIMATIONBYCAMERA_DRIVEAUDIORUNTIMESTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x14A6E200)
 
-inline static constexpr unsigned int ObjectsAnimationByCamera_DriveAudioRuntimeState_TypeDefinitionIndex = 38921;
+inline static constexpr unsigned int ObjectsAnimationByCamera_DriveAudioRuntimeState_TypeDefinitionIndex = 91010;
 
 class ObjectsAnimationByCamera_DriveAudioRuntimeState : public ::System::Object
 {

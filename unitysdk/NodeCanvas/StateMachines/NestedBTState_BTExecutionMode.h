@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::StateMachines
 {
-	inline static constexpr unsigned int NestedBTState_BTExecutionMode_TypeDefinitionIndex = 30286;
+	inline static constexpr unsigned int NestedBTState_BTExecutionMode_TypeDefinitionIndex = 30275;
 
 	enum class NestedBTState_BTExecutionMode : ::System::Int32
 	{

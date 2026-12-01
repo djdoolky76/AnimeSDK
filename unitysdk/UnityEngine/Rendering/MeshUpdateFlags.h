@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int MeshUpdateFlags_TypeDefinitionIndex = 6168;
+	inline static constexpr unsigned int MeshUpdateFlags_TypeDefinitionIndex = 6171;
 
 	enum class MeshUpdateFlags : ::System::Int32
 	{

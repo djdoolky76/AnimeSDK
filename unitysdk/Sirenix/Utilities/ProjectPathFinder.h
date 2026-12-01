@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define SIRENIX_UTILITIES_PROJECTPATHFINDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F660070)
+#define SIRENIX_UTILITIES_PROJECTPATHFINDER__CTOR_OFFSET UNITYSDK_OFFSET(0x20D56690)
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int ProjectPathFinder_TypeDefinitionIndex = 6515;
+	inline static constexpr unsigned int ProjectPathFinder_TypeDefinitionIndex = 6518;
 
 	class ProjectPathFinder : public ::UnityEngine::ScriptableObject
 	{

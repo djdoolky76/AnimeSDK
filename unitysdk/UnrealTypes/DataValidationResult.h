@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int DataValidationResult_TypeDefinitionIndex = 27793;
+	inline static constexpr unsigned int DataValidationResult_TypeDefinitionIndex = 28686;
 
 	enum class DataValidationResult : ::System::Int32
 	{

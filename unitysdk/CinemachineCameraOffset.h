@@ -7,10 +7,10 @@
 
 namespace Cinemachine { class CinemachineVirtualCameraBase; }
 
-#define CINEMACHINECAMERAOFFSET_POSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0x1FACE750)
-#define CINEMACHINECAMERAOFFSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1FACEC90)
+#define CINEMACHINECAMERAOFFSET_POSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0x21231D50)
+#define CINEMACHINECAMERAOFFSET__CTOR_OFFSET UNITYSDK_OFFSET(0x21232290)
 
-inline static constexpr unsigned int CinemachineCameraOffset_TypeDefinitionIndex = 34178;
+inline static constexpr unsigned int CinemachineCameraOffset_TypeDefinitionIndex = 35086;
 
 class CinemachineCameraOffset : public ::Cinemachine::CinemachineExtension
 {

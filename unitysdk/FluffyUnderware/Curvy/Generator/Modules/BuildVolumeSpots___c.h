@@ -6,24 +6,24 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class GUIContent; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBB1C50)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBB1C90)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__GET_BOUNDSNAMES_B__57_0_OFFSET UNITYSDK_OFFSET(0x1FBB1CA0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x21303350)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x21303390)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__GET_BOUNDSNAMES_B__57_0_OFFSET UNITYSDK_OFFSET(0x213033A0)
 
 namespace FluffyUnderware::Curvy::Generator::Modules
 {
-	inline static constexpr unsigned int BuildVolumeSpots___c_TypeDefinitionIndex = 37601;
+	inline static constexpr unsigned int BuildVolumeSpots___c_TypeDefinitionIndex = 38406;
 
 	class BuildVolumeSpots___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::String*, ::UnityEngine::GUIContent*>** StaticGet___9__57_0()
 		{
-			return (::System::Func_2<::System::String*, ::UnityEngine::GUIContent*>**)Il2CppClass::FromTypeDefinitionIndex(BuildVolumeSpots___c_TypeDefinitionIndex)->GetStaticField(0x2C100);
+			return (::System::Func_2<::System::String*, ::UnityEngine::GUIContent*>**)Il2CppClass::FromTypeDefinitionIndex(BuildVolumeSpots___c_TypeDefinitionIndex)->GetStaticField(0x2D4E0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(BuildVolumeSpots___c_TypeDefinitionIndex)->GetStaticField(0x2C108);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(BuildVolumeSpots___c_TypeDefinitionIndex)->GetStaticField(0x2D4E8);
 		}
 
 		static ::System::Void _cctor()

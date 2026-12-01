@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_UNLOCKMAPNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x10D1E120)
-#define MOLEMOLE_FLOWCANVAS_UNLOCKMAPNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x10D1E170)
+#define MOLEMOLE_FLOWCANVAS_UNLOCKMAPNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x12A970A0)
+#define MOLEMOLE_FLOWCANVAS_UNLOCKMAPNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x12A970F0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int UnlockMapNode_TypeDefinitionIndex = 66973;
+	inline static constexpr unsigned int UnlockMapNode_TypeDefinitionIndex = 44692;
 
 	class UnlockMapNode
 	{

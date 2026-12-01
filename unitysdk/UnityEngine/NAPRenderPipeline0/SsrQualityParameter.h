@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/SsrQuality.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_SSRQUALITYPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEFE590)
+#define UNITYENGINE_NAPRENDERPIPELINE0_SSRQUALITYPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x205DD480)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SsrQualityParameter_TypeDefinitionIndex = 6108;
+	inline static constexpr unsigned int SsrQualityParameter_TypeDefinitionIndex = 6111;
 
 	class SsrQualityParameter
 	{

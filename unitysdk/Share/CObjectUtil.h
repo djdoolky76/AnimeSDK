@@ -5,11 +5,11 @@
 namespace Share { class CRandom; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SHARE_COBJECTUTIL_SHUFFLEINDEXS_OFFSET UNITYSDK_OFFSET(0x1D0097C0)
+#define SHARE_COBJECTUTIL_SHUFFLEINDEXS_OFFSET UNITYSDK_OFFSET(0x217BA750)
 
 namespace Share
 {
-	inline static constexpr unsigned int CObjectUtil_TypeDefinitionIndex = 11985;
+	inline static constexpr unsigned int CObjectUtil_TypeDefinitionIndex = 18068;
 
 	class CObjectUtil : public ::System::Object
 	{

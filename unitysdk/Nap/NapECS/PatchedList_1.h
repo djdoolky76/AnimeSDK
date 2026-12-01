@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int PatchedList_1_TypeDefinitionIndex = 36024;
+	inline static constexpr unsigned int PatchedList_1_TypeDefinitionIndex = 36909;
 
 	template <typename T>
 	class PatchedList_1 : public ::System::Object

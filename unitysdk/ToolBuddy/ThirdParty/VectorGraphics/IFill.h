@@ -3,7 +3,7 @@
 
 namespace ToolBuddy::ThirdParty::VectorGraphics
 {
-	inline static constexpr unsigned int IFill_TypeDefinitionIndex = 31223;
+	inline static constexpr unsigned int IFill_TypeDefinitionIndex = 32132;
 
 	class IFill
 	{

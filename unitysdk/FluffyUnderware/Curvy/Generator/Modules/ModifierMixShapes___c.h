@@ -5,24 +5,24 @@
 namespace FluffyUnderware::Curvy::Generator { class SamplePointsMaterialGroup; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_MODIFIERMIXSHAPES___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9B6340)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_MODIFIERMIXSHAPES___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B6380)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_MODIFIERMIXSHAPES___C__INTERPOLATESHAPE_B__15_0_OFFSET UNITYSDK_OFFSET(0x1F9B6390)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_MODIFIERMIXSHAPES___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x2114DC30)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_MODIFIERMIXSHAPES___C__CTOR_OFFSET UNITYSDK_OFFSET(0x2114DC70)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_MODIFIERMIXSHAPES___C__INTERPOLATESHAPE_B__15_0_OFFSET UNITYSDK_OFFSET(0x2114DC80)
 
 namespace FluffyUnderware::Curvy::Generator::Modules
 {
-	inline static constexpr unsigned int ModifierMixShapes___c_TypeDefinitionIndex = 37455;
+	inline static constexpr unsigned int ModifierMixShapes___c_TypeDefinitionIndex = 38579;
 
 	class ModifierMixShapes___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ModifierMixShapes___c_TypeDefinitionIndex)->GetStaticField(0x2C230);
-		}
 		static ::System::Func_2<::FluffyUnderware::Curvy::Generator::SamplePointsMaterialGroup*, ::FluffyUnderware::Curvy::Generator::SamplePointsMaterialGroup*>** StaticGet___9__15_0()
 		{
-			return (::System::Func_2<::FluffyUnderware::Curvy::Generator::SamplePointsMaterialGroup*, ::FluffyUnderware::Curvy::Generator::SamplePointsMaterialGroup*>**)Il2CppClass::FromTypeDefinitionIndex(ModifierMixShapes___c_TypeDefinitionIndex)->GetStaticField(0x2C238);
+			return (::System::Func_2<::FluffyUnderware::Curvy::Generator::SamplePointsMaterialGroup*, ::FluffyUnderware::Curvy::Generator::SamplePointsMaterialGroup*>**)Il2CppClass::FromTypeDefinitionIndex(ModifierMixShapes___c_TypeDefinitionIndex)->GetStaticField(0x2D610);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ModifierMixShapes___c_TypeDefinitionIndex)->GetStaticField(0x2D618);
 		}
 
 		static ::System::Void _cctor()

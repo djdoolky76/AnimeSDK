@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PBDMassUseType_TypeDefinitionIndex = 18307;
+	inline static constexpr unsigned int PBDMassUseType_TypeDefinitionIndex = 18878;
 
 	enum class PBDMassUseType : ::System::Int32
 	{

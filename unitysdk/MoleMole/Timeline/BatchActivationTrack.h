@@ -9,15 +9,15 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class IExposedPropertyTable; }
 
-#define MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x162F7240)
-#define MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_HDLFPMKIKAA_OFFSET UNITYSDK_OFFSET(0x162F75B0)
-#define MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_JMHKEDIANHH_OFFSET UNITYSDK_OFFSET(0x162F7920)
-#define MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_LGAGFNHGIGH_OFFSET UNITYSDK_OFFSET(0x162F7AA0)
-#define MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x162F7870)
+#define MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x1B5B8420)
+#define MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_GAHOKLOIPIN_OFFSET UNITYSDK_OFFSET(0x1B5B8B00)
+#define MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_IMCKPDEGIGJ_OFFSET UNITYSDK_OFFSET(0x1B5B8C80)
+#define MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_LMKFNOHPEHO_OFFSET UNITYSDK_OFFSET(0x1B5B8790)
+#define MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B8A50)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int BatchActivationTrack_TypeDefinitionIndex = 75838;
+	inline static constexpr unsigned int BatchActivationTrack_TypeDefinitionIndex = 95734;
 
 	class BatchActivationTrack : public ::UnityEngine::Timeline::TrackAsset
 	{
@@ -31,24 +31,24 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK__CTOR_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreateTrackMixer(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* NJOAJLDJCCJ, ::System::Int32 BMHCCJPEFPI)
+		::UnityEngine::Playables::Playable CreateTrackMixer(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* GMMOMGHMCJI, ::System::Int32 KBPFFPAINDC)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_CREATETRACKMIXER_OFFSET))(this, MHPNGBGGMMN, NJOAJLDJCCJ, BMHCCJPEFPI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_CREATETRACKMIXER_OFFSET))(this, EEMMJIIDEIO, GMMOMGHMCJI, KBPFFPAINDC);
 		}
 
-		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* HDLFPMKIKAA()
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* LMKFNOHPEHO()
 		{
-			return ((::System::Collections::Generic::List_1<::UnityEngine::GameObject*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_HDLFPMKIKAA_OFFSET))(this);
+			return ((::System::Collections::Generic::List_1<::UnityEngine::GameObject*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_LMKFNOHPEHO_OFFSET))(this);
 		}
 
-		::System::Void JMHKEDIANHH()
+		::System::Void GAHOKLOIPIN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_JMHKEDIANHH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_GAHOKLOIPIN_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable LGAGFNHGIGH(::UnityEngine::Playables::PlayableGraph MIALFKCCCPI, ::UnityEngine::GameObject* KMGKAIDEIBA, ::System::Int32 FDHMCIFPNCK)
+		::UnityEngine::Playables::Playable IMCKPDEGIGJ(::UnityEngine::Playables::PlayableGraph JHCNJMPAMGC, ::UnityEngine::GameObject* HKHKMBJKEBI, ::System::Int32 JCDFFNBNOJL)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_LGAGFNHGIGH_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA, FDHMCIFPNCK);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BATCHACTIVATIONTRACK_IMCKPDEGIGJ_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
 		}
 	};
 }

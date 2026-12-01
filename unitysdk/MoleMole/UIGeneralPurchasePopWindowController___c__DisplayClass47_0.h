@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace MoleMole { class UIGeneralPurchasePopWindowController; }
 
-#define MOLEMOLE_UIGENERALPURCHASEPOPWINDOWCONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x173CEAB0)
+#define MOLEMOLE_UIGENERALPURCHASEPOPWINDOWCONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19184C70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralPurchasePopWindowController___c__DisplayClass47_0_TypeDefinitionIndex = 56608;
+	inline static constexpr unsigned int UIGeneralPurchasePopWindowController___c__DisplayClass47_0_TypeDefinitionIndex = 48450;
 
 	class UIGeneralPurchasePopWindowController___c__DisplayClass47_0 : public ::System::Object
 	{
 	public:
-		::HGAJKHIMKJP* itemData; // 0x10
-		::MoleMole::UIGeneralPurchasePopWindowController* __4__this; // 0x18
+		::MoleMole::UIGeneralPurchasePopWindowController* __4__this; // 0x10
+		::LLCDNGJDBDO* itemData; // 0x18
 
 		::System::Void _ctor()
 		{

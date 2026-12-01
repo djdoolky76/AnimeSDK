@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BLPGOKHGFGE;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define DGJEKHNBHFB_BCOKHDKAAHG_BGAKHBFCPDM_OFFSET UNITYSDK_OFFSET(0x14416CB0)
+#define DGJEKHNBHFB_BCOKHDKAAHG_EDFLAGFIJPP_OFFSET UNITYSDK_OFFSET(0x14416BC0)
+#define DGJEKHNBHFB_BCOKHDKAAHG_IEPMNKNIKKE_OFFSET UNITYSDK_OFFSET(0x14416EC0)
+#define DGJEKHNBHFB_BCOKHDKAAHG_NJIOLNCIMEO_OFFSET UNITYSDK_OFFSET(0x14416D70)
+#define DGJEKHNBHFB_BCOKHDKAAHG_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x14416FA0)
+#define DGJEKHNBHFB_BCOKHDKAAHG_OGGBMPKDBMA_OFFSET UNITYSDK_OFFSET(0x14416AD0)
+#define DGJEKHNBHFB_BCOKHDKAAHG__CTOR_OFFSET UNITYSDK_OFFSET(0x144169A0)
+
+inline static constexpr unsigned int DGJEKHNBHFB_BCOKHDKAAHG_TypeDefinitionIndex = 52218;
+
+class DGJEKHNBHFB_BCOKHDKAAHG : public ::System::Object
+{
+public:
+	// static const ::System::Int32 IENMGGHBEBG = 0x6; // 0x0
+	::System::Collections::Generic::List_1<::BLPGOKHGFGE*>* KEBNGFEBDPA; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DGJEKHNBHFB_BCOKHDKAAHG__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OGGBMPKDBMA(::System::Int32 KOHODCIHOCM)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + DGJEKHNBHFB_BCOKHDKAAHG_OGGBMPKDBMA_OFFSET))(this, KOHODCIHOCM);
+	}
+
+	::System::Void EDFLAGFIJPP(::System::Int32 KOHODCIHOCM, ::BLPGOKHGFGE* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32, ::BLPGOKHGFGE*))((::PBYTE)hIl2Cpp + DGJEKHNBHFB_BCOKHDKAAHG_EDFLAGFIJPP_OFFSET))(this, KOHODCIHOCM, PHHDCIKMJBO);
+	}
+
+	::BLPGOKHGFGE* BGAKHBFCPDM(::System::Int32 KOHODCIHOCM)
+	{
+		return ((::BLPGOKHGFGE*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + DGJEKHNBHFB_BCOKHDKAAHG_BGAKHBFCPDM_OFFSET))(this, KOHODCIHOCM);
+	}
+
+	::System::Int32 NJIOLNCIMEO()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + DGJEKHNBHFB_BCOKHDKAAHG_NJIOLNCIMEO_OFFSET))(this);
+	}
+
+	::System::Object* IEPMNKNIKKE()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + DGJEKHNBHFB_BCOKHDKAAHG_IEPMNKNIKKE_OFFSET))(this);
+	}
+
+	::System::Void OCBKAGJIFII()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DGJEKHNBHFB_BCOKHDKAAHG_OCBKAGJIFII_OFFSET))(this);
+	}
+};

@@ -6,7 +6,7 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/FlowCanvas/Flow.h"
 
-class FOLOGHLENFB;
+class NCADIOKJGCI;
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace FlowCanvas { template <typename T> class ValueOutput_1; }
@@ -14,31 +14,31 @@ namespace System::Collections::Generic { template <typename T> class IEnumerator
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Coroutine; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3_CREATEITEMCO_OFFSET UNITYSDK_OFFSET(0x10418870)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3_GETCREATERESULTS_OFFSET UNITYSDK_OFFSET(0x104188F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x104184E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3_SPAWNITEM_OFFSET UNITYSDK_OFFSET(0x104189A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3_STARTCREATE_OFFSET UNITYSDK_OFFSET(0x104186F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x10418C40)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3_CREATEITEMCO_OFFSET UNITYSDK_OFFSET(0x11855940)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3_GETCREATERESULTS_OFFSET UNITYSDK_OFFSET(0x118559C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x118555B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3_SPAWNITEM_OFFSET UNITYSDK_OFFSET(0x11855A70)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3_STARTCREATE_OFFSET UNITYSDK_OFFSET(0x118557C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEITEMBYVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x11855D20)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDWaveItemByVector3_TypeDefinitionIndex = 81269;
+	inline static constexpr unsigned int LDWaveItemByVector3_TypeDefinitionIndex = 57272;
 
 	class LDWaveItemByVector3 : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Int32>* overridePickTypeInput; // 0xA8
-		::FlowCanvas::FlowOutput* output; // 0xB0
-		::FlowCanvas::ValueInput_1<::MoleMole::GameplayTag>* gameplayTagInput; // 0xB8
-		::FlowCanvas::FlowOutput* finishOutput; // 0xC0
-		::FlowCanvas::ValueInput_1<::System::Single>* defaultIntervalInput; // 0xC8
-		::FlowCanvas::ValueInput_1<::UnityEngine::Vector3>* createPosition; // 0xD0
-		::FlowCanvas::ValueInput_1<::System::Int32>* itemIdInput; // 0xD8
-		::FlowCanvas::ValueInput_1<::System::Int32>* createCount; // 0xE0
-		::Il2CppArray<::System::Collections::Generic::KeyValuePair_2<::FOLOGHLENFB*, ::System::Int32>>* itemList; // 0xE8
-		::UnityEngine::Coroutine* createCo; // 0xF0
-		::FlowCanvas::ValueOutput_1<::System::Collections::Generic::List_1<::System::UInt32>*>* itemIdListOutput; // 0xF8
+		::FlowCanvas::ValueInput_1<::UnityEngine::Vector3>* createPosition; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Int32>* itemIdInput; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::Int32>* createCount; // 0xB8
+		::FlowCanvas::FlowOutput* output; // 0xC0
+		::Il2CppArray<::System::Collections::Generic::KeyValuePair_2<::NCADIOKJGCI*, ::System::Int32>>* itemList; // 0xC8
+		::FlowCanvas::ValueOutput_1<::System::Collections::Generic::List_1<::System::UInt32>*>* itemIdListOutput; // 0xD0
+		::UnityEngine::Coroutine* createCo; // 0xD8
+		::FlowCanvas::ValueInput_1<::MoleMole::GameplayTag>* gameplayTagInput; // 0xE0
+		::FlowCanvas::FlowOutput* finishOutput; // 0xE8
+		::FlowCanvas::ValueInput_1<::System::Single>* defaultIntervalInput; // 0xF0
+		::FlowCanvas::ValueInput_1<::System::Int32>* overridePickTypeInput; // 0xF8
 		::System::Collections::Generic::List_1<::System::UInt32>* createIdList; // 0x100
 		::System::Boolean runInCo; // 0x108
 

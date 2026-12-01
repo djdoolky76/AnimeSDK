@@ -4,38 +4,38 @@
 
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_MONOANIMATIONPLUGINBASE_BAODLFKJJPL_OFFSET UNITYSDK_OFFSET(0x10D37290)
-#define MOLEMOLE_MONOANIMATIONPLUGINBASE_GJFFHHJCEPH_OFFSET UNITYSDK_OFFSET(0x10D372A0)
-#define MOLEMOLE_MONOANIMATIONPLUGINBASE_ILPLLKOCKKB_OFFSET UNITYSDK_OFFSET(0x10D372B0)
-#define MOLEMOLE_MONOANIMATIONPLUGINBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x10D37240)
+#define MOLEMOLE_MONOANIMATIONPLUGINBASE_FDNBPKBAAKI_OFFSET UNITYSDK_OFFSET(0x12AB4580)
+#define MOLEMOLE_MONOANIMATIONPLUGINBASE_LODGMLOOCMF_OFFSET UNITYSDK_OFFSET(0x12AB4570)
+#define MOLEMOLE_MONOANIMATIONPLUGINBASE_MGDMGCBGFJC_OFFSET UNITYSDK_OFFSET(0x12AB4560)
+#define MOLEMOLE_MONOANIMATIONPLUGINBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x12AB4510)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoAnimationPluginBase_TypeDefinitionIndex = 88365;
+	inline static constexpr unsigned int MonoAnimationPluginBase_TypeDefinitionIndex = 55525;
 
 	class MonoAnimationPluginBase : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::UnityEngine::Animation* _JBBOBBECHDB_k__BackingField; // 0x18
+		::UnityEngine::Animation* _FEKFINONDMP_k__BackingField; // 0x18
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOANIMATIONPLUGINBASE__CTOR_OFFSET))(this);
 		}
 
-		::System::Void BAODLFKJJPL(::UnityEngine::Animation* EGEGIMGMJHN)
+		::UnityEngine::Animation* MGDMGCBGFJC()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Animation*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOANIMATIONPLUGINBASE_BAODLFKJJPL_OFFSET))(this, EGEGIMGMJHN);
+			return ((::UnityEngine::Animation*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOANIMATIONPLUGINBASE_MGDMGCBGFJC_OFFSET))(this);
 		}
 
-		::UnityEngine::Animation* GJFFHHJCEPH()
+		::System::Void LODGMLOOCMF(::UnityEngine::Animation* HNKPIJBBEMN)
 		{
-			return ((::UnityEngine::Animation*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOANIMATIONPLUGINBASE_GJFFHHJCEPH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Animation*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOANIMATIONPLUGINBASE_LODGMLOOCMF_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::UnityEngine::Animation* ILPLLKOCKKB()
+		::UnityEngine::Animation* FDNBPKBAAKI()
 		{
-			return ((::UnityEngine::Animation*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOANIMATIONPLUGINBASE_ILPLLKOCKKB_OFFSET))(this);
+			return ((::UnityEngine::Animation*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOANIMATIONPLUGINBASE_FDNBPKBAAKI_OFFSET))(this);
 		}
 	};
 }

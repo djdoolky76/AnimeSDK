@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_DELTATIMEDVECTOR3_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EF4DAF0)
-#define FLOWCANVAS_NODES_DELTATIMEDVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF4DB50)
+#define FLOWCANVAS_NODES_DELTATIMEDVECTOR3_INVOKE_OFFSET UNITYSDK_OFFSET(0x2060E4A0)
+#define FLOWCANVAS_NODES_DELTATIMEDVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x2060E500)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int DeltaTimedVector3_TypeDefinitionIndex = 30651;
+	inline static constexpr unsigned int DeltaTimedVector3_TypeDefinitionIndex = 30049;
 
 	class DeltaTimedVector3
 	{

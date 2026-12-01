@@ -4,19 +4,19 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_PAYINFOPARAM_EXPEND_MKEFBLKCNKE_OFFSET UNITYSDK_OFFSET(0x724100)
+#define MOLEMOLE_PAYINFOPARAM_EXPEND_OHDFBFPGMJK_OFFSET UNITYSDK_OFFSET(0x7D5250)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PayInfoParam_Expend_TypeDefinitionIndex = 90956;
+	inline static constexpr unsigned int PayInfoParam_Expend_TypeDefinitionIndex = 72879;
 
 	struct alignas(4) PayInfoParam_Expend
 	{
 		::System::UInt32 tab_id; // 0x10
 
-		::System::String* MKEFBLKCNKE()
+		::System::String* OHDFBFPGMJK()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PAYINFOPARAM_EXPEND_MKEFBLKCNKE_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PAYINFOPARAM_EXPEND_OHDFBFPGMJK_OFFSET))(this);
 		}
 	};
 }

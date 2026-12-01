@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::ReporterUtil
 {
-	inline static constexpr unsigned int Analyzer_1_SortAction_TypeDefinitionIndex = 35665;
+	inline static constexpr unsigned int Analyzer_1_SortAction_TypeDefinitionIndex = 36580;
 
 	enum class Analyzer_1_SortAction : ::System::Int32
 	{

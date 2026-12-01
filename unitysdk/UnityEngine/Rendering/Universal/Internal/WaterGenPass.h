@@ -25,277 +25,277 @@ namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 namespace UnityEngine::NAPRenderPipeline0 { template <typename T> class ConsoleVariableT_1; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ADDBUFFERTRANSITION_OFFSET UNITYSDK_OFFSET(0x1CF87F90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ALLOCATERESOURCE_OFFSET UNITYSDK_OFFSET(0x1CF84ED0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CALCULATELODDISTANCESCALEFACTOR_OFFSET UNITYSDK_OFFSET(0x1CF8E820)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CALCULATEWATERGENCENTER_OFFSET UNITYSDK_OFFSET(0x1CF8E2A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKALLOCATEBUFFER_1_OFFSET UNITYSDK_OFFSET(0x1CF85D30)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKALLOCATEBUFFER_OFFSET UNITYSDK_OFFSET(0x1CF8EC50)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKALLOCATETEXTURE_1_OFFSET UNITYSDK_OFFSET(0x1CF8ED50)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKALLOCATETEXTURE_OFFSET UNITYSDK_OFFSET(0x1CF85DF0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKBUFFERVALID_OFFSET UNITYSDK_OFFSET(0x1CF88A90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKTEXTUREVALID_OFFSET UNITYSDK_OFFSET(0x1CF8E9F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1CF87D10)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CREATEPLANEMESH_OFFSET UNITYSDK_OFFSET(0x1CF836A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_DRAWGENWATER_OFFSET UNITYSDK_OFFSET(0x1CF880F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1CF89710)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_GET_PATCHMESHFARLOD_OFFSET UNITYSDK_OFFSET(0x1CF83C20)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_GET_PATCHMESHNEARLOD_OFFSET UNITYSDK_OFFSET(0x1CF83500)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_GET_PATCHMESHNORMALLOD_OFFSET UNITYSDK_OFFSET(0x1CF83DD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_INITDYPARAMS_OFFSET UNITYSDK_OFFSET(0x1CF83F80)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_INITPARAMS_OFFSET UNITYSDK_OFFSET(0x1CF83FC0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_INITRESOURCE_OFFSET UNITYSDK_OFFSET(0x1CF86260)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONBRANCHEDNUMREADBACK_OFFSET UNITYSDK_OFFSET(0x1CF87120)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONCULLEDPATCHLISTNUMFARLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1CF867F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONCULLEDPATCHLISTNUMNEARLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1CF86A60)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONCULLEDPATCHLISTNUMNORMALLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1CF862A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONFINALNODELISTNUMFARLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1CF86E40)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONFINALNODELISTNUMNEARLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1CF86FB0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONFINALNODELISTNUMNORMALLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1CF86CD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SAFERELEASEANDRESET_OFFSET UNITYSDK_OFFSET(0x1CF8EBB0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SETBUFFERCAPACITIES_OFFSET UNITYSDK_OFFSET(0x1CF83370)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1CF872D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SET_PATCHMESHFARLOD_OFFSET UNITYSDK_OFFSET(0x1CF83DC0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SET_PATCHMESHNEARLOD_OFFSET UNITYSDK_OFFSET(0x1CF83C10)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SET_PATCHMESHNORMALLOD_OFFSET UNITYSDK_OFFSET(0x1CF83F70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_UPDATETOTALSTATS_OFFSET UNITYSDK_OFFSET(0x1CF86730)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CF8EE40)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF84C50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ADDBUFFERTRANSITION_OFFSET UNITYSDK_OFFSET(0x1E3E8AB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ALLOCATERESOURCE_OFFSET UNITYSDK_OFFSET(0x1E3E59F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CALCULATELODDISTANCESCALEFACTOR_OFFSET UNITYSDK_OFFSET(0x1E3EF350)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CALCULATEWATERGENCENTER_OFFSET UNITYSDK_OFFSET(0x1E3EEDD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKALLOCATEBUFFER_1_OFFSET UNITYSDK_OFFSET(0x1E3E6850)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKALLOCATEBUFFER_OFFSET UNITYSDK_OFFSET(0x1E3EF780)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKALLOCATETEXTURE_1_OFFSET UNITYSDK_OFFSET(0x1E3EF880)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKALLOCATETEXTURE_OFFSET UNITYSDK_OFFSET(0x1E3E6910)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKBUFFERVALID_OFFSET UNITYSDK_OFFSET(0x1E3E95B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CHECKTEXTUREVALID_OFFSET UNITYSDK_OFFSET(0x1E3EF520)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1E3E8830)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_CREATEPLANEMESH_OFFSET UNITYSDK_OFFSET(0x1E3E41C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_DRAWGENWATER_OFFSET UNITYSDK_OFFSET(0x1E3E8C10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E3EA230)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_GET_PATCHMESHFARLOD_OFFSET UNITYSDK_OFFSET(0x1E3E4740)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_GET_PATCHMESHNEARLOD_OFFSET UNITYSDK_OFFSET(0x1E3E4020)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_GET_PATCHMESHNORMALLOD_OFFSET UNITYSDK_OFFSET(0x1E3E48F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_INITDYPARAMS_OFFSET UNITYSDK_OFFSET(0x1E3E4AA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_INITPARAMS_OFFSET UNITYSDK_OFFSET(0x1E3E4AE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_INITRESOURCE_OFFSET UNITYSDK_OFFSET(0x1E3E6D80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONBRANCHEDNUMREADBACK_OFFSET UNITYSDK_OFFSET(0x1E3E7C40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONCULLEDPATCHLISTNUMFARLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1E3E7310)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONCULLEDPATCHLISTNUMNEARLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1E3E7580)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONCULLEDPATCHLISTNUMNORMALLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1E3E6DC0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONFINALNODELISTNUMFARLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1E3E7960)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONFINALNODELISTNUMNEARLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1E3E7AD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_ONFINALNODELISTNUMNORMALLODREADBACK_OFFSET UNITYSDK_OFFSET(0x1E3E77F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SAFERELEASEANDRESET_OFFSET UNITYSDK_OFFSET(0x1E3EF6E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SETBUFFERCAPACITIES_OFFSET UNITYSDK_OFFSET(0x1E3E3E90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1E3E7DF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SET_PATCHMESHFARLOD_OFFSET UNITYSDK_OFFSET(0x1E3E48E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SET_PATCHMESHNEARLOD_OFFSET UNITYSDK_OFFSET(0x1E3E4730)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_SET_PATCHMESHNORMALLOD_OFFSET UNITYSDK_OFFSET(0x1E3E4A90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS_UPDATETOTALSTATS_OFFSET UNITYSDK_OFFSET(0x1E3E7250)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3EF970)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERGENPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E5770)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int WaterGenPass_TypeDefinitionIndex = 26250;
+	inline static constexpr unsigned int WaterGenPass_TypeDefinitionIndex = 27947;
 
 	class WaterGenPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
-		static ::Il2CppArray<::System::Int32>** StaticGet_NodeSizeSqrtLOD()
+		static ::Il2CppArray<::System::Single>** StaticGet_LODDistanceMedium()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x241D0);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25560);
 		}
 		static ::Il2CppArray<::System::Single>** StaticGet_GridSizeSqrtNormalLOD()
 		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x241D8);
-		}
-		static ::Il2CppArray<::System::Single>** StaticGet_PatchSizeSqrtNormalLOD()
-		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x241E0);
-		}
-		static ::Il2CppArray<::System::Single>** StaticGet_GridSizeSqrtFarLOD()
-		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x241E8);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_WaterGenNodeEvalC()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x241F0);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_ChangeRateNormalLOD()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x241F8);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_PatchNumPerNodeNearLOD()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24200);
-		}
-		static ::Il2CppArray<::System::Single>** StaticGet_GridSizeSqrtNearLOD()
-		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24208);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_PatchNumPerNodeNormalLOD()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24210);
-		}
-		static ::Il2CppArray<::System::Single>** StaticGet_PatchSizeSqrtNearLOD()
-		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24218);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_ChangeRateNearLOD()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24220);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_NodeNumLOD()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24228);
-		}
-		static ::Il2CppArray<::System::Single>** StaticGet_LODDistanceHigh()
-		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24230);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_ChangeRateFarLOD()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24238);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_NodeNumSqrtLOD()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24240);
-		}
-		static ::Il2CppArray<::System::Single>** StaticGet_LODDistanceMedium()
-		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24248);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25568);
 		}
 		static ::Il2CppArray<::System::Single>** StaticGet_LODDistanceLow()
 		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24250);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25570);
 		}
 		static ::Il2CppArray<::System::Single>** StaticGet_LODDistance()
 		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24258);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25578);
 		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_WaterGenLodDistanceScaleFactor()
+		static ::Il2CppArray<::System::Int32>** StaticGet_NodeSizeSqrtLOD()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24260);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25580);
 		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_waterGenParams()
+		static ::Il2CppArray<::System::Int32>** StaticGet_ChangeRateNormalLOD()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24268);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25588);
 		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_WaterEnableByCamera()
+		static ::Il2CppArray<::System::Single>** StaticGet_GridSizeSqrtFarLOD()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24270);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25590);
 		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_WaterGenGroundCullParam()
+		static ::Il2CppArray<::System::Int32>** StaticGet_ChangeRateNearLOD()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24278);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25598);
 		}
-		static ::Il2CppArray<::System::Single>** StaticGet_PatchSizeSqrtFarLOD()
+		static ::Il2CppArray<::System::Int32>** StaticGet_PatchNumPerNodeNearLOD()
 		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24280);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255A0);
+		}
+		static ::Il2CppArray<::System::Single>** StaticGet_GridSizeSqrtNearLOD()
+		{
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255A8);
 		}
 		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_WaterGenCenterForwardDistance()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24288);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255B0);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_ChangeRateFarLOD()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255B8);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_PatchNumPerNodeNormalLOD()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255C0);
+		}
+		static ::Il2CppArray<::System::Single>** StaticGet_PatchSizeSqrtNormalLOD()
+		{
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255C8);
 		}
 		static ::Il2CppArray<::System::Int32>** StaticGet_PatchNumPerNodeFarLOD()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x24290);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255D0);
 		}
-		static ::System::Single* StaticGet_GridSizeSqrtMinNormalLOD()
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_waterGenParams()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6650);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255D8);
 		}
-		static ::System::Int32* StaticGet_GridNumSqrtMinFarLOD()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_WaterGenNodeEvalC()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6654);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255E0);
 		}
-		static ::System::Int32* StaticGet_NodeNumMaxNearLOD()
+		static ::Il2CppArray<::System::Int32>** StaticGet_NodeNumLOD()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6658);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255E8);
 		}
-		static ::System::Int32* StaticGet_MAX_FINAL_NODE_LIST_NUM_NORMAL_LOD()
+		static ::Il2CppArray<::System::Single>** StaticGet_LODDistanceHigh()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x665C);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255F0);
 		}
-		static ::System::Boolean* StaticGet_EnableDumpWaterGenInfo()
+		static ::Il2CppArray<::System::Int32>** StaticGet_NodeNumSqrtLOD()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6660);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x255F8);
 		}
-		static ::System::Single* StaticGet_GridSizeSqrtMinFarLOD()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_WaterGenGroundCullParam()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6664);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25600);
 		}
-		static ::System::Int32* StaticGet_LODNodeTotalNum()
+		static ::Il2CppArray<::System::Single>** StaticGet_PatchSizeSqrtFarLOD()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6668);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25608);
 		}
-		static ::System::Int32* StaticGet_MaxFinalNodeListNumFarLOD()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_WaterGenLodDistanceScaleFactor()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x666C);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25610);
 		}
-		static ::System::Int32* StaticGet_MAX_FINAL_NODE_LIST_NUM_NEAR_LOD()
+		static ::Il2CppArray<::System::Single>** StaticGet_PatchSizeSqrtNearLOD()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6670);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25618);
 		}
-		static ::System::Int32* StaticGet_PatchNumPerNodeSqrtMaxFarLOD()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_WaterEnableByCamera()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6674);
-		}
-		static ::System::Int32* StaticGet_WaterTotalSizeSqrt()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6678);
-		}
-		static ::System::Int32* StaticGet_NodeNumMaxFarLOD()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x667C);
-		}
-		static ::System::Int32* StaticGet_BuildPatchDispatchThreadGroupSizeSqrt()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6680);
-		}
-		static ::System::Int32* StaticGet_WaterNormalSizeSqrt()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6684);
-		}
-		static ::System::Int32* StaticGet_NodeNumSqrtMax()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6688);
-		}
-		static ::System::Int32* StaticGet_GridNumSqrtMinNearLOD()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x668C);
-		}
-		static ::System::Int32* StaticGet_GridNumSqrtMinNormalLOD()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6690);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x25620);
 		}
 		static ::System::Int32* StaticGet_WaterNearSizeSqrt()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6694);
-		}
-		static ::System::Int32* StaticGet_PatchNumPerNodeMaxNearLOD()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6698);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C00);
 		}
 		static ::System::Int32* StaticGet_PatchNumPerNodeSqrtMaxNearLOD()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x669C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C04);
+		}
+		static ::System::Boolean* StaticGet_EnableDumpWaterGenInfo()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C08);
+		}
+		static ::System::Int32* StaticGet_NodeNumMaxNearLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C0C);
 		}
 		static ::System::Int32* StaticGet_MAX_FINAL_NODE_LIST_NUM_FAR_LOD()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66A0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C10);
 		}
-		static ::System::Int32* StaticGet_NodeNumMaxNormalLOD()
+		static ::System::Int32* StaticGet_MAX_FINAL_NODE_LIST_NUM_NORMAL_LOD()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66A4);
-		}
-		static ::System::Int32* StaticGet_PatchNumPerNodeMaxFarLOD()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66A8);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C14);
 		}
 		static ::System::Int32* StaticGet_BuildQuadDispatchThreadNum()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66AC);
-		}
-		static ::System::Single* StaticGet_GridSizeSqrtMinNearLOD()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66B0);
-		}
-		static ::System::Int32* StaticGet_MaxFinalNodeListNumNormalLOD()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66B4);
-		}
-		static ::System::Int32* StaticGet_MaxFinalNodeListNumNearLOD()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66B8);
-		}
-		static ::System::Int32* StaticGet_BuildQuadDispatchThreadGroupSizeSqrt()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66BC);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C18);
 		}
 		static ::System::Int32* StaticGet_RenderPatchStripSize()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66C0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C1C);
+		}
+		static ::System::Int32* StaticGet_MaxFinalNodeListNumNormalLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C20);
+		}
+		static ::System::Single* StaticGet_GridSizeSqrtMinNearLOD()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C24);
+		}
+		static ::System::Int32* StaticGet_NodeNumSqrtMax()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C28);
+		}
+		static ::System::Int32* StaticGet_GridNumSqrtMinNearLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C2C);
+		}
+		static ::System::Int32* StaticGet_PatchNumPerNodeMaxNearLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C30);
+		}
+		static ::System::Int32* StaticGet_MaxFinalNodeListNumNearLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C34);
+		}
+		static ::System::Int32* StaticGet_WaterTotalSizeSqrt()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C38);
+		}
+		static ::System::Int32* StaticGet_PatchNumPerNodeSqrtMaxFarLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C3C);
+		}
+		static ::System::Int32* StaticGet_MAX_FINAL_NODE_LIST_NUM_NEAR_LOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C40);
+		}
+		static ::System::Int32* StaticGet_WaterNormalSizeSqrt()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C44);
 		}
 		static ::System::Int32* StaticGet_PatchNumPerNodeMaxNormalLOD()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66C4);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C48);
 		}
-		static ::System::Int32* StaticGet_BuildPatchDispatchThreadNum()
+		static ::System::Int32* StaticGet_BuildQuadDispatchThreadGroupSizeSqrt()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66C8);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C4C);
+		}
+		static ::System::Single* StaticGet_GridSizeSqrtMinFarLOD()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C50);
 		}
 		static ::System::Int32* StaticGet_PatchNumPerNodeSqrtMaxNormalLOD()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x66CC);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C54);
+		}
+		static ::System::Int32* StaticGet_LODNodeTotalNum()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C58);
+		}
+		static ::System::Int32* StaticGet_BuildPatchDispatchThreadGroupSizeSqrt()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C5C);
+		}
+		static ::System::Int32* StaticGet_MaxFinalNodeListNumFarLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C60);
+		}
+		static ::System::Int32* StaticGet_GridNumSqrtMinNormalLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C64);
+		}
+		static ::System::Int32* StaticGet_PatchNumPerNodeMaxFarLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C68);
+		}
+		static ::System::Int32* StaticGet_BuildPatchDispatchThreadNum()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C6C);
+		}
+		static ::System::Single* StaticGet_GridSizeSqrtMinNormalLOD()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C70);
+		}
+		static ::System::Int32* StaticGet_NodeNumMaxFarLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C74);
+		}
+		static ::System::Int32* StaticGet_GridNumSqrtMinFarLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C78);
+		}
+		static ::System::Int32* StaticGet_NodeNumMaxNormalLOD()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterGenPass_TypeDefinitionIndex)->GetStaticField(0x6C7C);
 		}
 		// static const ::System::Int32 ClearResourceID = 0x0; // 0x0
 		// static const ::System::Int32 BuildQuadTreeID = 0x1; // 0x0
@@ -312,43 +312,43 @@ namespace UnityEngine::Rendering::Universal::Internal
 		// static const ::System::Int32 MaxCulledPatchNumNormalLOD = 0x100; // 0x0
 		// static const ::System::Int32 MaxCulledPatchNumNearLOD = 0x100; // 0x0
 		// static const ::System::Int32 MaxCulledPatchNumFarLOD = 0x80; // 0x0
-		::UnityEngine::Mesh* m_PatchMeshNormalLOD; // 0xA8
-		::Il2CppArray<::System::Int32>* m_bufferCapacities; // 0xB0
-		::UnityEngine::ComputeBuffer* m_FinalNodeListNumFarLOD; // 0xB8
-		::UnityEngine::ComputeBuffer* m_CulledPatchListFarLOD; // 0xC0
-		::Il2CppArray<::System::Int32>* m_buildPatchParamsNormal; // 0xC8
-		::UnityEngine::ComputeBuffer* m_CulledPatchListNormalLOD; // 0xD0
-		::Il2CppArray<::System::Int32>* m_NodeIDOffsetLOD; // 0xD8
-		::Il2CppArray<::System::Int32>* m_buildPatchParamsFar; // 0xE0
-		::Il2CppArray<::UnityEngine::Vector4>* m_WaterParamsLOD; // 0xE8
-		::UnityEngine::RenderTexture* m_LodMap; // 0xF0
-		::UnityEngine::Mesh* m_PatchMeshNearLOD; // 0xF8
-		::Il2CppArray<::UnityEngine::Vector4>* m_WaterParams2LOD; // 0x100
-		::UnityEngine::ComputeBuffer* m_CulledPatchListNumFarLOD; // 0x108
-		::Il2CppArray<::UnityEngine::Vector4>* m_WaterParams3LOD; // 0x110
-		::UnityEngine::Mesh* m_PatchMeshFarLOD; // 0x118
-		::Il2CppArray<::UnityEngine::Plane>* m_CullingPlanes; // 0x120
-		::UnityEngine::ComputeBuffer* m_BranchedNum; // 0x128
-		::UnityEngine::ComputeShader* m_WaterGenCS; // 0x130
-		::UnityEngine::ComputeBuffer* m_WaterFinalNodeListNormalLOD; // 0x138
-		::UnityEngine::ComputeBuffer* m_WaterFinalNodeListFarLOD; // 0x140
-		::Il2CppArray<::UnityEngine::Vector4>* m_CullingPlanesParam; // 0x148
-		::UnityEngine::ComputeBuffer* m_CulledPatchListNumNormalLOD; // 0x150
-		::Il2CppArray<::System::Int32>* m_patchMeshIndexCountParams; // 0x158
-		::UnityEngine::ComputeBuffer* m_FinalNodeListNumNearLOD; // 0x160
-		::Il2CppArray<::UnityEngine::Vector4>* m_WaterParams4LOD; // 0x168
-		::Il2CppArray<::System::Int32>* m_buildPatchParamsNear; // 0x170
-		::Il2CppArray<::UnityEngine::Vector4>* m_WaterParams5LOD; // 0x178
-		::UnityEngine::ComputeBuffer* m_WaterTempNodeList1; // 0x180
-		::UnityEngine::ComputeBuffer* m_FinalNodeListNumNormalLOD; // 0x188
-		::UnityEngine::ComputeBuffer* m_WaterTempNodeList0; // 0x190
-		::UnityEngine::ComputeBuffer* m_CulledPatchListNearLOD; // 0x198
-		::UnityEngine::ComputeBuffer* m_CulledPatchListNumNearLOD; // 0x1A0
-		::System::String* m_ProfilerTag; // 0x1A8
-		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0x1B0
-		::UnityEngine::ComputeBuffer* m_WaterFinalNodeListNearLOD; // 0x1B8
-		::System::Boolean isRenderWaterCamera; // 0x1C0
-		::System::Boolean bAllocated; // 0x1C1
+		::Il2CppArray<::System::Int32>* m_patchMeshIndexCountParams; // 0xA8
+		::UnityEngine::ComputeBuffer* m_CulledPatchListNormalLOD; // 0xB0
+		::Il2CppArray<::UnityEngine::Vector4>* m_WaterParams2LOD; // 0xB8
+		::Il2CppArray<::UnityEngine::Vector4>* m_WaterParams5LOD; // 0xC0
+		::Il2CppArray<::UnityEngine::Vector4>* m_WaterParams4LOD; // 0xC8
+		::UnityEngine::Mesh* m_PatchMeshNearLOD; // 0xD0
+		::Il2CppArray<::System::Int32>* m_bufferCapacities; // 0xD8
+		::Il2CppArray<::UnityEngine::Plane>* m_CullingPlanes; // 0xE0
+		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xE8
+		::System::String* m_ProfilerTag; // 0xF0
+		::Il2CppArray<::System::Int32>* m_NodeIDOffsetLOD; // 0xF8
+		::UnityEngine::ComputeBuffer* m_CulledPatchListNumNormalLOD; // 0x100
+		::Il2CppArray<::UnityEngine::Vector4>* m_WaterParams3LOD; // 0x108
+		::UnityEngine::ComputeBuffer* m_FinalNodeListNumNearLOD; // 0x110
+		::Il2CppArray<::System::Int32>* m_buildPatchParamsFar; // 0x118
+		::Il2CppArray<::System::Int32>* m_buildPatchParamsNear; // 0x120
+		::UnityEngine::ComputeBuffer* m_CulledPatchListFarLOD; // 0x128
+		::UnityEngine::ComputeBuffer* m_CulledPatchListNumNearLOD; // 0x130
+		::UnityEngine::ComputeBuffer* m_WaterTempNodeList0; // 0x138
+		::UnityEngine::Mesh* m_PatchMeshFarLOD; // 0x140
+		::UnityEngine::ComputeBuffer* m_WaterFinalNodeListFarLOD; // 0x148
+		::UnityEngine::ComputeBuffer* m_WaterFinalNodeListNormalLOD; // 0x150
+		::UnityEngine::RenderTexture* m_LodMap; // 0x158
+		::UnityEngine::ComputeBuffer* m_FinalNodeListNumFarLOD; // 0x160
+		::UnityEngine::Mesh* m_PatchMeshNormalLOD; // 0x168
+		::UnityEngine::ComputeBuffer* m_CulledPatchListNearLOD; // 0x170
+		::UnityEngine::ComputeShader* m_WaterGenCS; // 0x178
+		::Il2CppArray<::UnityEngine::Vector4>* m_WaterParamsLOD; // 0x180
+		::UnityEngine::ComputeBuffer* m_BranchedNum; // 0x188
+		::UnityEngine::ComputeBuffer* m_WaterTempNodeList1; // 0x190
+		::Il2CppArray<::System::Int32>* m_buildPatchParamsNormal; // 0x198
+		::UnityEngine::ComputeBuffer* m_WaterFinalNodeListNearLOD; // 0x1A0
+		::Il2CppArray<::UnityEngine::Vector4>* m_CullingPlanesParam; // 0x1A8
+		::UnityEngine::ComputeBuffer* m_FinalNodeListNumNormalLOD; // 0x1B0
+		::UnityEngine::ComputeBuffer* m_CulledPatchListNumFarLOD; // 0x1B8
+		::System::Boolean bAllocated; // 0x1C0
+		::System::Boolean isRenderWaterCamera; // 0x1C1
 
 		::System::Void _ctor(::System::String* profilerTag, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::NAPRenderPipeline0::RenderPassEvent>* renderPassEventConfig, ::UnityEngine::ComputeShader* waterGenCS)
 		{

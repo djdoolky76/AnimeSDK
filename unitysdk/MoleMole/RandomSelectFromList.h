@@ -6,19 +6,19 @@
 namespace BehaviorDesigner::Runtime { class SharedVariable; }
 namespace MoleMole { class SharedStrList; }
 
-#define MOLEMOLE_RANDOMSELECTFROMLIST_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x15AD57E0)
-#define MOLEMOLE_RANDOMSELECTFROMLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x15AD5C10)
-#define MOLEMOLE_RANDOMSELECTFROMLIST___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x15AD5CA0)
+#define MOLEMOLE_RANDOMSELECTFROMLIST_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17A6F440)
+#define MOLEMOLE_RANDOMSELECTFROMLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x17A6F8A0)
+#define MOLEMOLE_RANDOMSELECTFROMLIST___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17A6F930)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RandomSelectFromList_TypeDefinitionIndex = 84120;
+	inline static constexpr unsigned int RandomSelectFromList_TypeDefinitionIndex = 47683;
 
 	class RandomSelectFromList : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedVariable* Output; // 0x58
-		::MoleMole::SharedStrList* TargetList; // 0x60
+		::MoleMole::SharedStrList* TargetList; // 0x58
+		::BehaviorDesigner::Runtime::SharedVariable* Output; // 0x60
 		::System::Boolean AutoRemove; // 0x68
 
 		::System::Void _ctor()

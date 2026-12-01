@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class LPKCNCBNLGO;
+class FPGNMBHKNMF;
 
-#define MOLEMOLE_UIMINISCAPEENTRUSTPOPWINDOWCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18820B30)
-#define MOLEMOLE_UIMINISCAPEENTRUSTPOPWINDOWCONTROLLER___C__DISPLAYCLASS11_0__GOTOTASK_B__0_OFFSET UNITYSDK_OFFSET(0x18820B40)
+#define MOLEMOLE_UIMINISCAPEENTRUSTPOPWINDOWCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A01A000)
+#define MOLEMOLE_UIMINISCAPEENTRUSTPOPWINDOWCONTROLLER___C__DISPLAYCLASS11_0__GOTOTASK_B__0_OFFSET UNITYSDK_OFFSET(0x1A01A010)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMiniscapeEntrustPopWindowController___c__DisplayClass11_0_TypeDefinitionIndex = 49095;
+	inline static constexpr unsigned int UIMiniscapeEntrustPopWindowController___c__DisplayClass11_0_TypeDefinitionIndex = 57711;
 
 	class UIMiniscapeEntrustPopWindowController___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::LPKCNCBNLGO* task; // 0x10
+		::FPGNMBHKNMF* task; // 0x10
 
 		::System::Void _ctor()
 		{

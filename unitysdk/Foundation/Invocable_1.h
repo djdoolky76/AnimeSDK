@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Invocable_1_TypeDefinitionIndex = 8968;
+	inline static constexpr unsigned int Invocable_1_TypeDefinitionIndex = 9118;
 
 	template <typename T>
 	class Invocable_1 : public ::System::Object

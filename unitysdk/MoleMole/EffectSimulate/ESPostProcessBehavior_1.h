@@ -4,7 +4,7 @@
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int ESPostProcessBehavior_1_TypeDefinitionIndex = 62618;
+	inline static constexpr unsigned int ESPostProcessBehavior_1_TypeDefinitionIndex = 75240;
 
 	template <typename T>
 	class ESPostProcessBehavior_1 : public ::MoleMole::EffectSimulate::ESPostProcessBehavior

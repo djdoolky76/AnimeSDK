@@ -5,12 +5,12 @@
 #include "unitysdk/Foundation/Geometry/Segment2D.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define FOUNDATION_GEOMETRY___DETAILS_OF_EXTENDCONVEXHULL2D_SEGMENTEDGEMETADATA_GENERATE_OFFSET UNITYSDK_OFFSET(0x975360)
-#define FOUNDATION_GEOMETRY___DETAILS_OF_EXTENDCONVEXHULL2D_SEGMENTEDGEMETADATA__CTOR_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define FOUNDATION_GEOMETRY___DETAILS_OF_EXTENDCONVEXHULL2D_SEGMENTEDGEMETADATA_GENERATE_OFFSET UNITYSDK_OFFSET(0x9F8220)
+#define FOUNDATION_GEOMETRY___DETAILS_OF_EXTENDCONVEXHULL2D_SEGMENTEDGEMETADATA__CTOR_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace Foundation::Geometry::__details_of_ExtendConvexHull2D
 {
-	inline static constexpr unsigned int SegmentEdgeMetaData_TypeDefinitionIndex = 9080;
+	inline static constexpr unsigned int SegmentEdgeMetaData_TypeDefinitionIndex = 8753;
 
 	struct alignas(4) SegmentEdgeMetaData
 	{

@@ -8,11 +8,11 @@ namespace System::Xml::Schema { class Asttree; }
 namespace System::Xml::Schema { class ConstraintStruct; }
 namespace System::Xml::Schema { class KeySequence; }
 
-#define SYSTEM_XML_SCHEMA_SELECTORACTIVEAXIS_ENDELEMENT_OFFSET UNITYSDK_OFFSET(0x1F4028C0)
-#define SYSTEM_XML_SCHEMA_SELECTORACTIVEAXIS_GET_LASTDEPTH_OFFSET UNITYSDK_OFFSET(0x1F402770)
-#define SYSTEM_XML_SCHEMA_SELECTORACTIVEAXIS_POPKS_OFFSET UNITYSDK_OFFSET(0x1F402CF0)
-#define SYSTEM_XML_SCHEMA_SELECTORACTIVEAXIS_PUSHKS_OFFSET UNITYSDK_OFFSET(0x1F4028F0)
-#define SYSTEM_XML_SCHEMA_SELECTORACTIVEAXIS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F402810)
+#define SYSTEM_XML_SCHEMA_SELECTORACTIVEAXIS_ENDELEMENT_OFFSET UNITYSDK_OFFSET(0x20AF1820)
+#define SYSTEM_XML_SCHEMA_SELECTORACTIVEAXIS_GET_LASTDEPTH_OFFSET UNITYSDK_OFFSET(0x20AF16D0)
+#define SYSTEM_XML_SCHEMA_SELECTORACTIVEAXIS_POPKS_OFFSET UNITYSDK_OFFSET(0x20AF1C50)
+#define SYSTEM_XML_SCHEMA_SELECTORACTIVEAXIS_PUSHKS_OFFSET UNITYSDK_OFFSET(0x20AF1850)
+#define SYSTEM_XML_SCHEMA_SELECTORACTIVEAXIS__CTOR_OFFSET UNITYSDK_OFFSET(0x20AF1770)
 
 namespace System::Xml::Schema
 {
@@ -21,8 +21,8 @@ namespace System::Xml::Schema
 	class SelectorActiveAxis : public ::System::Xml::Schema::ActiveAxis
 	{
 	public:
-		::System::Xml::Schema::ConstraintStruct* cs; // 0x28
-		::System::Collections::ArrayList* KSs; // 0x30
+		::System::Collections::ArrayList* KSs; // 0x28
+		::System::Xml::Schema::ConstraintStruct* cs; // 0x30
 		::System::Int32 KSpointer; // 0x38
 
 		::System::Void _ctor(::System::Xml::Schema::Asttree* axisTree, ::System::Xml::Schema::ConstraintStruct* cs)

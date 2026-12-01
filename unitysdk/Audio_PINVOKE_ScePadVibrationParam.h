@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int Audio_PINVOKE_ScePadVibrationParam_TypeDefinitionIndex = 38677;
+inline static constexpr unsigned int Audio_PINVOKE_ScePadVibrationParam_TypeDefinitionIndex = 97018;
 
 struct alignas(4) Audio_PINVOKE_ScePadVibrationParam
 {

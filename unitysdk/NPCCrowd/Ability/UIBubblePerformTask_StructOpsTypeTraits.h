@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/StructOpsTraitsBase.h"
 
-#define NPCCROWD_ABILITY_UIBUBBLEPERFORMTASK_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0xE10BCA0)
-#define NPCCROWD_ABILITY_UIBUBBLEPERFORMTASK_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0xE10BCB0)
+#define NPCCROWD_ABILITY_UIBUBBLEPERFORMTASK_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0xFBFF130)
+#define NPCCROWD_ABILITY_UIBUBBLEPERFORMTASK_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0xFBFF140)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int UIBubblePerformTask_StructOpsTypeTraits_TypeDefinitionIndex = 70251;
+	inline static constexpr unsigned int UIBubblePerformTask_StructOpsTypeTraits_TypeDefinitionIndex = 91165;
 
 	class UIBubblePerformTask_StructOpsTypeTraits : public ::UnrealTypes::StructOpsTraitsBase
 	{

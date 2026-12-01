@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int ERewardReason_TypeDefinitionIndex = 16738;
+	inline static constexpr unsigned int ERewardReason_TypeDefinitionIndex = 14197;
 
 	enum class ERewardReason : ::System::Int16
 	{

@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JIDCGMLKKJP.h"
+#include "unitysdk/EPOPCIACJDG.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CPIOFALHLMD;
+class OKAEJOGJPJF;
 
-#define MOLEMOLE_ACTIVITYOVAGOMAINBATTLECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x11A350B0)
+#define MOLEMOLE_ACTIVITYOVAGOMAINBATTLECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12333AF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityOVAGOMainBattleContext_TypeDefinitionIndex = 84797;
+	inline static constexpr unsigned int ActivityOVAGOMainBattleContext_TypeDefinitionIndex = 47186;
 
 	class ActivityOVAGOMainBattleContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CPIOFALHLMD* battleLevelItemData; // 0x28
-		::JIDCGMLKKJP type; // 0x30
-		::System::Int32 storyConfigID; // 0x34
+		::OKAEJOGJPJF* battleLevelItemData; // 0x28
+		::System::Int32 storyConfigID; // 0x30
+		::EPOPCIACJDG type; // 0x34
 
 		::System::Void _ctor()
 		{

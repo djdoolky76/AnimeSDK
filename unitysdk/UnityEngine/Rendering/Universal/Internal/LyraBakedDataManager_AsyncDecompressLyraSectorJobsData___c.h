@@ -6,24 +6,24 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Threading::Tasks { class Task; }
 namespace UnityEngine::Rendering::Universal::Internal { class LyraBakedDataManager_AsyncDecompressLyraSectorJobsData; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_ASYNCDECOMPRESSLYRASECTORJOBSDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C986590)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_ASYNCDECOMPRESSLYRASECTORJOBSDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1C9865D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_ASYNCDECOMPRESSLYRASECTORJOBSDATA___C__DECOMPRESSASYNC_B__1_0_OFFSET UNITYSDK_OFFSET(0x1C9865E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_ASYNCDECOMPRESSLYRASECTORJOBSDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB88C60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_ASYNCDECOMPRESSLYRASECTORJOBSDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB88CA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_ASYNCDECOMPRESSLYRASECTORJOBSDATA___C__DECOMPRESSASYNC_B__1_0_OFFSET UNITYSDK_OFFSET(0x1DB88CB0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int LyraBakedDataManager_AsyncDecompressLyraSectorJobsData___c_TypeDefinitionIndex = 26751;
+	inline static constexpr unsigned int LyraBakedDataManager_AsyncDecompressLyraSectorJobsData___c_TypeDefinitionIndex = 27294;
 
 	class LyraBakedDataManager_AsyncDecompressLyraSectorJobsData___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Object*, ::System::Threading::Tasks::Task*>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Threading::Tasks::Task*>**)Il2CppClass::FromTypeDefinitionIndex(LyraBakedDataManager_AsyncDecompressLyraSectorJobsData___c_TypeDefinitionIndex)->GetStaticField(0x22490);
+			return (::System::Func_2<::System::Object*, ::System::Threading::Tasks::Task*>**)Il2CppClass::FromTypeDefinitionIndex(LyraBakedDataManager_AsyncDecompressLyraSectorJobsData___c_TypeDefinitionIndex)->GetStaticField(0x237B0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(LyraBakedDataManager_AsyncDecompressLyraSectorJobsData___c_TypeDefinitionIndex)->GetStaticField(0x22498);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(LyraBakedDataManager_AsyncDecompressLyraSectorJobsData___c_TypeDefinitionIndex)->GetStaticField(0x237B8);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements::UIR::Implementation
 {
-	inline static constexpr unsigned int ClipMethod_TypeDefinitionIndex = 27639;
+	inline static constexpr unsigned int ClipMethod_TypeDefinitionIndex = 28533;
 
 	enum class ClipMethod : ::System::Int32
 	{

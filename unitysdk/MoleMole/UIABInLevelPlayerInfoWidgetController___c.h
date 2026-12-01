@@ -3,33 +3,33 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-class EMPMHOJOLHJ;
-class JEHLBFOILMA;
+class FBPGIAHGCGB;
+class MJIAAKFPPON;
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14BDE7E0)
-#define MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x14BDE820)
-#define MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__REFRESHBANGBOO_B__19_0_OFFSET UNITYSDK_OFFSET(0x14BDE830)
-#define MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__REFRESHBANGBOO_B__19_1_OFFSET UNITYSDK_OFFSET(0x14BDE880)
+#define MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CC8A400)
+#define MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC8A440)
+#define MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__REFRESHBANGBOO_B__19_0_OFFSET UNITYSDK_OFFSET(0x1CC8A450)
+#define MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__REFRESHBANGBOO_B__19_1_OFFSET UNITYSDK_OFFSET(0x1CC8A4A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIABInLevelPlayerInfoWidgetController___c_TypeDefinitionIndex = 70079;
+	inline static constexpr unsigned int UIABInLevelPlayerInfoWidgetController___c_TypeDefinitionIndex = 87172;
 
 	class UIABInLevelPlayerInfoWidgetController___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_2<::MJIAAKFPPON*, ::System::Boolean>** StaticGet___9__19_0()
+		{
+			return (::System::Func_2<::MJIAAKFPPON*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIABInLevelPlayerInfoWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41D90);
+		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIABInLevelPlayerInfoWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3EBE0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIABInLevelPlayerInfoWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41D98);
 		}
-		static ::System::Func_2<::JEHLBFOILMA*, ::System::ValueTuple_2<::EMPMHOJOLHJ*, ::JEHLBFOILMA*>>** StaticGet___9__19_1()
+		static ::System::Func_2<::MJIAAKFPPON*, ::System::ValueTuple_2<::FBPGIAHGCGB*, ::MJIAAKFPPON*>>** StaticGet___9__19_1()
 		{
-			return (::System::Func_2<::JEHLBFOILMA*, ::System::ValueTuple_2<::EMPMHOJOLHJ*, ::JEHLBFOILMA*>>**)Il2CppClass::FromTypeDefinitionIndex(UIABInLevelPlayerInfoWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3EBE8);
-		}
-		static ::System::Func_2<::JEHLBFOILMA*, ::System::Boolean>** StaticGet___9__19_0()
-		{
-			return (::System::Func_2<::JEHLBFOILMA*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIABInLevelPlayerInfoWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3EBF0);
+			return (::System::Func_2<::MJIAAKFPPON*, ::System::ValueTuple_2<::FBPGIAHGCGB*, ::MJIAAKFPPON*>>**)Il2CppClass::FromTypeDefinitionIndex(UIABInLevelPlayerInfoWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41DA0);
 		}
 
 		static ::System::Void _cctor()
@@ -42,14 +42,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _RefreshBangBoo_b__19_0(::JEHLBFOILMA* slot)
+		::System::Boolean _RefreshBangBoo_b__19_0(::MJIAAKFPPON* slot)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::JEHLBFOILMA*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__REFRESHBANGBOO_B__19_0_OFFSET))(this, slot);
+			return ((::System::Boolean(*)(::PVOID, ::MJIAAKFPPON*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__REFRESHBANGBOO_B__19_0_OFFSET))(this, slot);
 		}
 
-		::System::ValueTuple_2<::EMPMHOJOLHJ*, ::JEHLBFOILMA*> _RefreshBangBoo_b__19_1(::JEHLBFOILMA* slot)
+		::System::ValueTuple_2<::FBPGIAHGCGB*, ::MJIAAKFPPON*> _RefreshBangBoo_b__19_1(::MJIAAKFPPON* slot)
 		{
-			return ((::System::ValueTuple_2<::EMPMHOJOLHJ*, ::JEHLBFOILMA*>(*)(::PVOID, ::JEHLBFOILMA*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__REFRESHBANGBOO_B__19_1_OFFSET))(this, slot);
+			return ((::System::ValueTuple_2<::FBPGIAHGCGB*, ::MJIAAKFPPON*>(*)(::PVOID, ::MJIAAKFPPON*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABINLEVELPLAYERINFOWIDGETCONTROLLER___C__REFRESHBANGBOO_B__19_1_OFFSET))(this, slot);
 		}
 	};
 }

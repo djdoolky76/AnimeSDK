@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/GetItemListShow.h"
 
-class GEAEOIGGMIE;
+class LEBPIOBMNOH;
 
-#define MOLEMOLE_RECHARGEGETITEMLISTSHOW_ORDERCONFIRM_OFFSET UNITYSDK_OFFSET(0x146A9130)
-#define MOLEMOLE_RECHARGEGETITEMLISTSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x146A90C0)
-#define MOLEMOLE_RECHARGEGETITEMLISTSHOW___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0x146A9270)
+#define MOLEMOLE_RECHARGEGETITEMLISTSHOW_ORDERCONFIRM_OFFSET UNITYSDK_OFFSET(0x1C4D66A0)
+#define MOLEMOLE_RECHARGEGETITEMLISTSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4D6630)
+#define MOLEMOLE_RECHARGEGETITEMLISTSHOW___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0x1C4D67E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RechargeGetItemListShow_TypeDefinitionIndex = 86991;
+	inline static constexpr unsigned int RechargeGetItemListShow_TypeDefinitionIndex = 40265;
 
 	class RechargeGetItemListShow : public ::MoleMole::GetItemListShow
 	{
 	public:
-		::System::Void _ctor(::GEAEOIGGMIE* context)
+		::System::Void _ctor(::LEBPIOBMNOH* context)
 		{
-			return ((::System::Void(*)(::PVOID, ::GEAEOIGGMIE*))((::PBYTE)hIl2Cpp + MOLEMOLE_RECHARGEGETITEMLISTSHOW__CTOR_OFFSET))(this, context);
+			return ((::System::Void(*)(::PVOID, ::LEBPIOBMNOH*))((::PBYTE)hIl2Cpp + MOLEMOLE_RECHARGEGETITEMLISTSHOW__CTOR_OFFSET))(this, context);
 		}
 
 		::System::Void OrderConfirm()

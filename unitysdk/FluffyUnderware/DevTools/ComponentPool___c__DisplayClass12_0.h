@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_COMPONENTPOOL___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED52890)
-#define FLUFFYUNDERWARE_DEVTOOLS_COMPONENTPOOL___C__DISPLAYCLASS12_0__ONAFTERDESERIALIZE_B__0_OFFSET UNITYSDK_OFFSET(0x1ED52EA0)
+#define FLUFFYUNDERWARE_DEVTOOLS_COMPONENTPOOL___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x204CBA70)
+#define FLUFFYUNDERWARE_DEVTOOLS_COMPONENTPOOL___C__DISPLAYCLASS12_0__ONAFTERDESERIALIZE_B__0_OFFSET UNITYSDK_OFFSET(0x204CC080)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int ComponentPool___c__DisplayClass12_0_TypeDefinitionIndex = 28428;
+	inline static constexpr unsigned int ComponentPool___c__DisplayClass12_0_TypeDefinitionIndex = 29324;
 
 	class ComponentPool___c__DisplayClass12_0 : public ::System::Object
 	{

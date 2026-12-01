@@ -3,12 +3,12 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int OrientationModeEnum_TypeDefinitionIndex = 37545;
+	inline static constexpr unsigned int OrientationModeEnum_TypeDefinitionIndex = 38363;
 
 	enum class OrientationModeEnum : ::System::Int32
 	{
 		None = 0,
-		Tangent = 2,
 		Orientation = 1,
+		Tangent = 2,
 	};
 }

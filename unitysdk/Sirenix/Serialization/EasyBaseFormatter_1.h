@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int EasyBaseFormatter_1_TypeDefinitionIndex = 7467;
+	inline static constexpr unsigned int EasyBaseFormatter_1_TypeDefinitionIndex = 7472;
 
 	template <typename T>
 	class EasyBaseFormatter_1

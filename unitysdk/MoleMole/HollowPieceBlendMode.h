@@ -3,14 +3,14 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HollowPieceBlendMode_TypeDefinitionIndex = 88283;
+	inline static constexpr unsigned int HollowPieceBlendMode_TypeDefinitionIndex = 84966;
 
 	enum class HollowPieceBlendMode : ::System::Int32
 	{
-		Add = 1,
-		AlphaBlend = 0,
-		Multiply = 2,
-		Overlay = 3,
 		None = -1,
+		Multiply = 2,
+		AlphaBlend = 0,
+		Overlay = 3,
+		Add = 1,
 	};
 }

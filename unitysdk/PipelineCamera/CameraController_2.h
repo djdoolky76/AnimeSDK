@@ -6,7 +6,7 @@ namespace PipelineCamera { template <typename T1, typename T2> class CameraContr
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraController_2_TypeDefinitionIndex = 36171;
+	inline static constexpr unsigned int CameraController_2_TypeDefinitionIndex = 37088;
 
 	template <typename T1, typename T2>
 	class CameraController_2

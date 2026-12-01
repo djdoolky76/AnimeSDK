@@ -6,12 +6,12 @@ namespace Foundation { class EffectPool_AssetInfo; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class Object; }
 
-#define FOUNDATION_EFFECTPOOL___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F37C900)
-#define FOUNDATION_EFFECTPOOL___C__DISPLAYCLASS33_0__GETINSTANCEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1F37C910)
+#define FOUNDATION_EFFECTPOOL___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x208F7CF0)
+#define FOUNDATION_EFFECTPOOL___C__DISPLAYCLASS33_0__GETINSTANCEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x208F7D00)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int EffectPool___c__DisplayClass33_0_TypeDefinitionIndex = 8620;
+	inline static constexpr unsigned int EffectPool___c__DisplayClass33_0_TypeDefinitionIndex = 8474;
 
 	class EffectPool___c__DisplayClass33_0 : public ::System::Object
 	{

@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class ILKICKDDECB;
+class NAIFJENEBPK;
 namespace MoleMole { class UINPCNameWidgetControllerV2; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UINPCNAMEWIDGETCONTROLLERV2___C__DISPLAYCLASS52_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18EB2300)
-#define MOLEMOLE_UINPCNAMEWIDGETCONTROLLERV2___C__DISPLAYCLASS52_0__PLAYDIFFTRACKICONANIM_B__0_OFFSET UNITYSDK_OFFSET(0x18EB23E0)
-#define MOLEMOLE_UINPCNAMEWIDGETCONTROLLERV2___C__DISPLAYCLASS52_0__PLAYDIFFTRACKICONANIM_B__1_OFFSET UNITYSDK_OFFSET(0x18EB2310)
+#define MOLEMOLE_UINPCNAMEWIDGETCONTROLLERV2___C__DISPLAYCLASS52_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5B4CC0)
+#define MOLEMOLE_UINPCNAMEWIDGETCONTROLLERV2___C__DISPLAYCLASS52_0__PLAYDIFFTRACKICONANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1A5B4DA0)
+#define MOLEMOLE_UINPCNAMEWIDGETCONTROLLERV2___C__DISPLAYCLASS52_0__PLAYDIFFTRACKICONANIM_B__1_OFFSET UNITYSDK_OFFSET(0x1A5B4CD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINPCNameWidgetControllerV2___c__DisplayClass52_0_TypeDefinitionIndex = 40239;
+	inline static constexpr unsigned int UINPCNameWidgetControllerV2___c__DisplayClass52_0_TypeDefinitionIndex = 81200;
 
 	class UINPCNameWidgetControllerV2___c__DisplayClass52_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* trackIconObject; // 0x10
+		::NAIFJENEBPK* trackIconAnim; // 0x10
 		::MoleMole::UINPCNameWidgetControllerV2* __4__this; // 0x18
-		::ILKICKDDECB* trackIconAnim; // 0x20
+		::UnityEngine::GameObject* trackIconObject; // 0x20
 
 		::System::Void _ctor()
 		{

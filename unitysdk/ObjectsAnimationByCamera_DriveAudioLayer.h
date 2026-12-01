@@ -6,10 +6,10 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define OBJECTSANIMATIONBYCAMERA_DRIVEAUDIOLAYER_CAPTUREEMITTERWORLDPOSITION_OFFSET UNITYSDK_OFFSET(0x1948DA20)
-#define OBJECTSANIMATIONBYCAMERA_DRIVEAUDIOLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x1948DC10)
+#define OBJECTSANIMATIONBYCAMERA_DRIVEAUDIOLAYER_CAPTUREEMITTERWORLDPOSITION_OFFSET UNITYSDK_OFFSET(0x17A47110)
+#define OBJECTSANIMATIONBYCAMERA_DRIVEAUDIOLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x17A47300)
 
-inline static constexpr unsigned int ObjectsAnimationByCamera_DriveAudioLayer_TypeDefinitionIndex = 38919;
+inline static constexpr unsigned int ObjectsAnimationByCamera_DriveAudioLayer_TypeDefinitionIndex = 91012;
 
 class ObjectsAnimationByCamera_DriveAudioLayer : public ::System::Object
 {

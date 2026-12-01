@@ -4,7 +4,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int TValueUISpecialNum_1_TypeDefinitionIndex = 76338;
+	inline static constexpr unsigned int TValueUISpecialNum_1_TypeDefinitionIndex = 84580;
 
 	template <typename T>
 	class TValueUISpecialNum_1 : public ::MoleMole::Config::BaseObjectUISpecialNum

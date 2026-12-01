@@ -3,11 +3,11 @@
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int Patrol_PatrolMode_TypeDefinitionIndex = 30573;
+	inline static constexpr unsigned int Patrol_PatrolMode_TypeDefinitionIndex = 30228;
 
 	enum class Patrol_PatrolMode : ::System::Int32
 	{
-		Random = 1,
 		Progressive = 0,
+		Random = 1,
 	};
 }

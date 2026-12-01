@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int IMoveHandler_TypeDefinitionIndex = 18533;
+	inline static constexpr unsigned int IMoveHandler_TypeDefinitionIndex = 19105;
 
 	class IMoveHandler
 	{

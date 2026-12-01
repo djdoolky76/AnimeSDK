@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/HFLECJCLMOM.h"
+
+class MOMPCLIKLOG_MBPAGNMDJPP;
+
+#define MOMPCLIKLOG_DLPOIKJPFMC_OFFSET UNITYSDK_OFFSET(0x14921820)
+#define MOMPCLIKLOG_FCJBJFFGCCA_OFFSET UNITYSDK_OFFSET(0x14921650)
+#define MOMPCLIKLOG_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x14921A50)
+#define MOMPCLIKLOG_KHHPOFGLOAC_OFFSET UNITYSDK_OFFSET(0x149211D0)
+#define MOMPCLIKLOG_NBKJJDCPCPM_OFFSET UNITYSDK_OFFSET(0x14921600)
+#define MOMPCLIKLOG__CTOR_OFFSET UNITYSDK_OFFSET(0x149211C0)
+
+inline static constexpr unsigned int MOMPCLIKLOG_TypeDefinitionIndex = 40484;
+
+class MOMPCLIKLOG : public ::System::Object
+{
+public:
+	::MOMPCLIKLOG_MBPAGNMDJPP* PHHDCIKMJBO; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOMPCLIKLOG__CTOR_OFFSET))(this);
+	}
+
+	::System::Void KHHPOFGLOAC(::HFLECJCLMOM IKMKIFGMEAL)
+	{
+		return ((::System::Void(*)(::PVOID, ::HFLECJCLMOM))((::PBYTE)hIl2Cpp + MOMPCLIKLOG_KHHPOFGLOAC_OFFSET))(this, IKMKIFGMEAL);
+	}
+
+	::System::Void NBKJJDCPCPM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOMPCLIKLOG_NBKJJDCPCPM_OFFSET))(this);
+	}
+
+	static ::System::Void FCJBJFFGCCA(::HFLECJCLMOM IKMKIFGMEAL, ::System::Boolean BBGEMADPBOK)
+	{
+		return ((::System::Void(*)(::HFLECJCLMOM, ::System::Boolean))((::PBYTE)hIl2Cpp + MOMPCLIKLOG_FCJBJFFGCCA_OFFSET))(IKMKIFGMEAL, BBGEMADPBOK);
+	}
+
+	::System::Void DLPOIKJPFMC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOMPCLIKLOG_DLPOIKJPFMC_OFFSET))(this);
+	}
+
+	::System::Void KBMCCJFGBFI(::MOMPCLIKLOG_MBPAGNMDJPP* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::MOMPCLIKLOG_MBPAGNMDJPP*))((::PBYTE)hIl2Cpp + MOMPCLIKLOG_KBMCCJFGBFI_OFFSET))(this, PHHDCIKMJBO);
+	}
+};

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int WebViewOpenActionType_TypeDefinitionIndex = 19377;
+	inline static constexpr unsigned int WebViewOpenActionType_TypeDefinitionIndex = 19950;
 
 	enum class WebViewOpenActionType : ::System::Int32
 	{

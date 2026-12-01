@@ -5,24 +5,24 @@
 namespace System { class EventArgs; }
 namespace System { class EventHandler; }
 
-#define FLATBUFFERS_NATIVEARRAYALLOCATOR___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9E9100)
-#define FLATBUFFERS_NATIVEARRAYALLOCATOR___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E9140)
-#define FLATBUFFERS_NATIVEARRAYALLOCATOR___C___CTOR_B__5_0_OFFSET UNITYSDK_OFFSET(0x1F9E9150)
+#define FLATBUFFERS_NATIVEARRAYALLOCATOR___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x21181AE0)
+#define FLATBUFFERS_NATIVEARRAYALLOCATOR___C__CTOR_OFFSET UNITYSDK_OFFSET(0x21181B20)
+#define FLATBUFFERS_NATIVEARRAYALLOCATOR___C___CTOR_B__5_0_OFFSET UNITYSDK_OFFSET(0x21181B30)
 
 namespace FlatBuffers
 {
-	inline static constexpr unsigned int NativeArrayAllocator___c_TypeDefinitionIndex = 6733;
+	inline static constexpr unsigned int NativeArrayAllocator___c_TypeDefinitionIndex = 6736;
 
 	class NativeArrayAllocator___c : public ::System::Object
 	{
 	public:
-		static ::System::EventHandler** StaticGet___9__5_0()
-		{
-			return (::System::EventHandler**)Il2CppClass::FromTypeDefinitionIndex(NativeArrayAllocator___c_TypeDefinitionIndex)->GetStaticField(0x5AB0);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NativeArrayAllocator___c_TypeDefinitionIndex)->GetStaticField(0x5AB8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NativeArrayAllocator___c_TypeDefinitionIndex)->GetStaticField(0x5AB0);
+		}
+		static ::System::EventHandler** StaticGet___9__5_0()
+		{
+			return (::System::EventHandler**)Il2CppClass::FromTypeDefinitionIndex(NativeArrayAllocator___c_TypeDefinitionIndex)->GetStaticField(0x5AB8);
 		}
 
 		static ::System::Void _cctor()

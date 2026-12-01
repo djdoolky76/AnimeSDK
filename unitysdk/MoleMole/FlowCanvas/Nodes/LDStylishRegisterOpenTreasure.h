@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FlowCanvas/Nodes/CallableActionNode.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTYLISHREGISTEROPENTREASURE_INVOKE_OFFSET UNITYSDK_OFFSET(0x139DF990)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTYLISHREGISTEROPENTREASURE__CTOR_OFFSET UNITYSDK_OFFSET(0x139DFA10)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTYLISHREGISTEROPENTREASURE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1724FDC0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTYLISHREGISTEROPENTREASURE__CTOR_OFFSET UNITYSDK_OFFSET(0x1724FE40)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDStylishRegisterOpenTreasure_TypeDefinitionIndex = 91276;
+	inline static constexpr unsigned int LDStylishRegisterOpenTreasure_TypeDefinitionIndex = 78107;
 
 	class LDStylishRegisterOpenTreasure : public ::FlowCanvas::Nodes::CallableActionNode
 	{

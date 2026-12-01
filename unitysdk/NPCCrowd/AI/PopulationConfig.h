@@ -8,13 +8,13 @@
 namespace NPCCrowd::AI { class PopulationTimeConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_POPULATIONCONFIG_GETTIMECONFIG_1_OFFSET UNITYSDK_OFFSET(0xEE734D0)
-#define NPCCROWD_AI_POPULATIONCONFIG_GETTIMECONFIG_OFFSET UNITYSDK_OFFSET(0xEE73380)
-#define NPCCROWD_AI_POPULATIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xEE73680)
+#define NPCCROWD_AI_POPULATIONCONFIG_GETTIMECONFIG_1_OFFSET UNITYSDK_OFFSET(0x11F167B0)
+#define NPCCROWD_AI_POPULATIONCONFIG_GETTIMECONFIG_OFFSET UNITYSDK_OFFSET(0x11F16660)
+#define NPCCROWD_AI_POPULATIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11F16960)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PopulationConfig_TypeDefinitionIndex = 80448;
+	inline static constexpr unsigned int PopulationConfig_TypeDefinitionIndex = 88086;
 
 	class PopulationConfig : public ::System::Object
 	{

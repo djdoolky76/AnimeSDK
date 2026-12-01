@@ -5,22 +5,22 @@
 namespace Foundation { class IObject; }
 namespace Foundation { class ObjectService; }
 
-#define FOUNDATION_OBJECTHANDLE_DESTROY_OFFSET UNITYSDK_OFFSET(0x908660)
-#define FOUNDATION_OBJECTHANDLE_GET_ISNULL_OFFSET UNITYSDK_OFFSET(0x908650)
-#define FOUNDATION_OBJECTHANDLE_GET_MANAGER_OFFSET UNITYSDK_OFFSET(0x1E5FAFF0)
-#define FOUNDATION_OBJECTHANDLE_RESET_OFFSET UNITYSDK_OFFSET(0x90AD90)
-#define FOUNDATION_OBJECTHANDLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5FDF60)
-#define FOUNDATION_OBJECTHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x2E4140)
+#define FOUNDATION_OBJECTHANDLE_DESTROY_OFFSET UNITYSDK_OFFSET(0x98E530)
+#define FOUNDATION_OBJECTHANDLE_GET_ISNULL_OFFSET UNITYSDK_OFFSET(0x98E520)
+#define FOUNDATION_OBJECTHANDLE_GET_MANAGER_OFFSET UNITYSDK_OFFSET(0x1FCAF200)
+#define FOUNDATION_OBJECTHANDLE_RESET_OFFSET UNITYSDK_OFFSET(0x990C60)
+#define FOUNDATION_OBJECTHANDLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCB2170)
+#define FOUNDATION_OBJECTHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x30B7E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectHandle_TypeDefinitionIndex = 8810;
+	inline static constexpr unsigned int ObjectHandle_TypeDefinitionIndex = 8994;
 
 	struct alignas(4) ObjectHandle
 	{
 		static ::Foundation::ObjectHandle* StaticGet_Null()
 		{
-			return (::Foundation::ObjectHandle*)Il2CppClass::FromTypeDefinitionIndex(ObjectHandle_TypeDefinitionIndex)->GetStaticField(0x3AA0);
+			return (::Foundation::ObjectHandle*)Il2CppClass::FromTypeDefinitionIndex(ObjectHandle_TypeDefinitionIndex)->GetStaticField(0x3AF0);
 		}
 		::System::Int32 Index; // 0x10
 		::System::Int32 Id; // 0x14

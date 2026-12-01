@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int ITaskSystem_TypeDefinitionIndex = 29881;
+	inline static constexpr unsigned int ITaskSystem_TypeDefinitionIndex = 30840;
 
 	class ITaskSystem
 	{

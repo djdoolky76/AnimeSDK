@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorZoneHitWallEffect_RayAxis_TypeDefinitionIndex = 47856;
+	inline static constexpr unsigned int AnimatorZoneHitWallEffect_RayAxis_TypeDefinitionIndex = 64619;
 
 	enum class AnimatorZoneHitWallEffect_RayAxis : ::System::Int32
 	{
-		LOCAL_X = 1,
 		LOCAL_Z = 3,
+		LOCAL_X = 1,
 		LOCAL_Y = 2,
 	};
 }

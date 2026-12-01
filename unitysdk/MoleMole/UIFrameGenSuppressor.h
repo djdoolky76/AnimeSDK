@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_UIFRAMEGENSUPPRESSOR_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x18932060)
-#define MOLEMOLE_UIFRAMEGENSUPPRESSOR_ONENABLE_OFFSET UNITYSDK_OFFSET(0x18931FB0)
-#define MOLEMOLE_UIFRAMEGENSUPPRESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x18932110)
+#define MOLEMOLE_UIFRAMEGENSUPPRESSOR_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1C6D14D0)
+#define MOLEMOLE_UIFRAMEGENSUPPRESSOR_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1C6D1420)
+#define MOLEMOLE_UIFRAMEGENSUPPRESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6D1580)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFrameGenSuppressor_TypeDefinitionIndex = 43890;
+	inline static constexpr unsigned int UIFrameGenSuppressor_TypeDefinitionIndex = 85896;
 
 	class UIFrameGenSuppressor : public ::UnityEngine::MonoBehaviour
 	{

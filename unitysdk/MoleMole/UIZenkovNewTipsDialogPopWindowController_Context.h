@@ -4,11 +4,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIZENKOVNEWTIPSDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12C0B580)
+#define MOLEMOLE_UIZENKOVNEWTIPSDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13E41840)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovNewTipsDialogPopWindowController_Context_TypeDefinitionIndex = 77640;
+	inline static constexpr unsigned int UIZenkovNewTipsDialogPopWindowController_Context_TypeDefinitionIndex = 53737;
 
 	class UIZenkovNewTipsDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

@@ -4,11 +4,11 @@
 
 namespace UnityEngine::UI { class VertexHelper; }
 
-#define EMPTY4RAYCAST_ONPOPULATEMESH_OFFSET UNITYSDK_OFFSET(0xBB2EF80)
-#define EMPTY4RAYCAST__CTOR_OFFSET UNITYSDK_OFFSET(0xBB2EF60)
-#define EMPTY4RAYCAST___BASE_ONPOPULATEMESH_OFFSET UNITYSDK_OFFSET(0xBB2EFE0)
+#define EMPTY4RAYCAST_ONPOPULATEMESH_OFFSET UNITYSDK_OFFSET(0x154DFBE0)
+#define EMPTY4RAYCAST__CTOR_OFFSET UNITYSDK_OFFSET(0x154DFBC0)
+#define EMPTY4RAYCAST___BASE_ONPOPULATEMESH_OFFSET UNITYSDK_OFFSET(0x154DFC40)
 
-inline static constexpr unsigned int Empty4RayCast_TypeDefinitionIndex = 78045;
+inline static constexpr unsigned int Empty4RayCast_TypeDefinitionIndex = 69557;
 
 class Empty4RayCast : public ::UnityEngine::UI::MaskableGraphic
 {

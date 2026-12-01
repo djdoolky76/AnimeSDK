@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/Jobs/TransformAccess.h"
 
-#define FLUFFYUNDERWARE_CURVY_CURVYCONTROLLERTICKMANAGER_CALCULATECULLJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x998D70)
+#define FLUFFYUNDERWARE_CURVY_CURVYCONTROLLERTICKMANAGER_CALCULATECULLJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0xA1DEB0)
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvyControllerTickManager_CalculateCullJob_TypeDefinitionIndex = 37636;
+	inline static constexpr unsigned int CurvyControllerTickManager_CalculateCullJob_TypeDefinitionIndex = 38576;
 
 	struct alignas(4) CurvyControllerTickManager_CalculateCullJob
 	{

@@ -5,12 +5,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDDTARGETAREASOURCE_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1190BFB0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDDTARGETAREASOURCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1190C060)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDDTARGETAREASOURCE_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x16E4A860)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDDTARGETAREASOURCE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E4A910)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDDTargetAreaSource_TypeDefinitionIndex = 53177;
+	inline static constexpr unsigned int LDDTargetAreaSource_TypeDefinitionIndex = 48190;
 
 	class LDDTargetAreaSource : public ::System::Object
 	{

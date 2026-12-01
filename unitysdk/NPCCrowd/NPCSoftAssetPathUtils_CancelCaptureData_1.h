@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class Stack_1; }
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSoftAssetPathUtils_CancelCaptureData_1_TypeDefinitionIndex = 69512;
+	inline static constexpr unsigned int NPCSoftAssetPathUtils_CancelCaptureData_1_TypeDefinitionIndex = 60518;
 
 	template <typename T>
 	class NPCSoftAssetPathUtils_CancelCaptureData_1 : public ::System::Object

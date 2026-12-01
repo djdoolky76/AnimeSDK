@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IPeriodicPolicy_1_TypeDefinitionIndex = 9030;
+	inline static constexpr unsigned int IPeriodicPolicy_1_TypeDefinitionIndex = 8747;
 
 	template <typename T>
 	class IPeriodicPolicy_1

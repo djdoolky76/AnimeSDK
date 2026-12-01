@@ -3,13 +3,13 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EHollowPositionOffsetType_TypeDefinitionIndex = 16134;
+	inline static constexpr unsigned int EHollowPositionOffsetType_TypeDefinitionIndex = 17025;
 
 	enum class EHollowPositionOffsetType : ::System::Int16
 	{
-		Absolute = 1,
-		Relative = 0,
 		EventPos = 2,
+		Absolute = 1,
 		EnumCount = 3,
+		Relative = 0,
 	};
 }

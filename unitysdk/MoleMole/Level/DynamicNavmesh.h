@@ -5,11 +5,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_LEVEL_DYNAMICNAVMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x130E25E0)
+#define MOLEMOLE_LEVEL_DYNAMICNAVMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x17D2AAE0)
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int DynamicNavmesh_TypeDefinitionIndex = 56796;
+	inline static constexpr unsigned int DynamicNavmesh_TypeDefinitionIndex = 60181;
 
 	class DynamicNavmesh : public ::UnityEngine::MonoBehaviour
 	{

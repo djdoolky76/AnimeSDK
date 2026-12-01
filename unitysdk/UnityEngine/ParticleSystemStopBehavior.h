@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemStopBehavior_TypeDefinitionIndex = 7762;
+	inline static constexpr unsigned int ParticleSystemStopBehavior_TypeDefinitionIndex = 7769;
 
 	enum class ParticleSystemStopBehavior : ::System::Int32
 	{

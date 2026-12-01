@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AggregateObjectCache_InterfaceData_TypeDefinitionIndex = 8734;
+	inline static constexpr unsigned int AggregateObjectCache_InterfaceData_TypeDefinitionIndex = 8889;
 
 	struct alignas(4) AggregateObjectCache_InterfaceData
 	{

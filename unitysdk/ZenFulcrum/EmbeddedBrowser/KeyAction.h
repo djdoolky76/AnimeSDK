@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int KeyAction_TypeDefinitionIndex = 32844;
+	inline static constexpr unsigned int KeyAction_TypeDefinitionIndex = 33752;
 
 	enum class KeyAction : ::System::Int32
 	{

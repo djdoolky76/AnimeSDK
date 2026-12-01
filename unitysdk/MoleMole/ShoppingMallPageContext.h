@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class AMAJILNNDMA;
+class JGOEHCJJFBA;
 
-#define MOLEMOLE_SHOPPINGMALLPAGECONTEXT_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x1249E700)
-#define MOLEMOLE_SHOPPINGMALLPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1249E840)
-#define MOLEMOLE_SHOPPINGMALLPAGECONTEXT___BASE_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x1249E8A0)
+#define MOLEMOLE_SHOPPINGMALLPAGECONTEXT_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x14814860)
+#define MOLEMOLE_SHOPPINGMALLPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x148149A0)
+#define MOLEMOLE_SHOPPINGMALLPAGECONTEXT___BASE_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x14814A00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ShoppingMallPageContext_TypeDefinitionIndex = 56515;
+	inline static constexpr unsigned int ShoppingMallPageContext_TypeDefinitionIndex = 95266;
 
 	class ShoppingMallPageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::AMAJILNNDMA* ItemDataPair; // 0x28
+		::JGOEHCJJFBA* ItemDataPair; // 0x28
 		::System::Int32 TabID; // 0x30
 		::System::Int32 RecommendID; // 0x34
 		::System::Int32 TabGroupID; // 0x38

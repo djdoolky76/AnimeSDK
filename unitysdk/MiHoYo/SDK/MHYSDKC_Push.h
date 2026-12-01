@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Push_TypeDefinitionIndex = 35196;
+	inline static constexpr unsigned int MHYSDKC_Push_TypeDefinitionIndex = 36104;
 
 	class MHYSDKC_Push : public ::System::Object
 	{

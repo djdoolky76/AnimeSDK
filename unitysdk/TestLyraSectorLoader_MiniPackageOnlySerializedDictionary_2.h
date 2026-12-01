@@ -4,7 +4,7 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-inline static constexpr unsigned int TestLyraSectorLoader_MiniPackageOnlySerializedDictionary_2_TypeDefinitionIndex = 27104;
+inline static constexpr unsigned int TestLyraSectorLoader_MiniPackageOnlySerializedDictionary_2_TypeDefinitionIndex = 28184;
 
 template <typename T1, typename T2>
 class TestLyraSectorLoader_MiniPackageOnlySerializedDictionary_2

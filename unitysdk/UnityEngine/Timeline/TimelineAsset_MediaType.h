@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TimelineAsset_MediaType_TypeDefinitionIndex = 32356;
+	inline static constexpr unsigned int TimelineAsset_MediaType_TypeDefinitionIndex = 33264;
 
 	enum class TimelineAsset_MediaType : ::System::Int32
 	{

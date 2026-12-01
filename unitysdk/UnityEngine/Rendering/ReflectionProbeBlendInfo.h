@@ -6,7 +6,7 @@ namespace UnityEngine { class ReflectionProbe; }
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ReflectionProbeBlendInfo_TypeDefinitionIndex = 6200;
+	inline static constexpr unsigned int ReflectionProbeBlendInfo_TypeDefinitionIndex = 6203;
 
 	struct alignas(8) ReflectionProbeBlendInfo
 	{

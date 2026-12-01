@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HHDPDELCDNI.h"
+#include "unitysdk/MLNMJOGIGBM.h"
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeSlice_1.h"
 #include "unitysdk/UnityEngine/LayerMask.h"
@@ -8,26 +8,26 @@
 
 namespace System { class Object; }
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING_GETFOOTINDEX_OFFSET UNITYSDK_OFFSET(0x67E7A0)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING_GETTOEINDEX_OFFSET UNITYSDK_OFFSET(0x67E7B0)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING__CCTOR_OFFSET UNITYSDK_OFFSET(0x114C4F90)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING_GETFOOTINDEX_OFFSET UNITYSDK_OFFSET(0x4E65F0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING_GETTOEINDEX_OFFSET UNITYSDK_OFFSET(0x4E6600)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING__CCTOR_OFFSET UNITYSDK_OFFSET(0xC92AEB0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_FootStepSetting_TypeDefinitionIndex = 81200;
+	inline static constexpr unsigned int AnimationSubManager_FootStepSetting_TypeDefinitionIndex = 84415;
 
 	struct alignas(8) AnimationSubManager_FootStepSetting
 	{
 		static ::NPCCrowd::Animation::AnimationSubManager_FootStepSetting* StaticGet_Default()
 		{
-			return (::NPCCrowd::Animation::AnimationSubManager_FootStepSetting*)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_FootStepSetting_TypeDefinitionIndex)->GetStaticField(0x11000);
+			return (::NPCCrowd::Animation::AnimationSubManager_FootStepSetting*)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_FootStepSetting_TypeDefinitionIndex)->GetStaticField(0x118D0);
 		}
 		::System::Single BlendTime; // 0x10
-		::HHDPDELCDNI LeftFootIndex; // 0x14
-		::HHDPDELCDNI RightFootIndex; // 0x18
-		::HHDPDELCDNI LeftToeIndex; // 0x1C
-		::HHDPDELCDNI RightToeIndex; // 0x20
-		::HHDPDELCDNI PelvisIndex; // 0x24
+		::MLNMJOGIGBM LeftFootIndex; // 0x14
+		::MLNMJOGIGBM RightFootIndex; // 0x18
+		::MLNMJOGIGBM LeftToeIndex; // 0x1C
+		::MLNMJOGIGBM RightToeIndex; // 0x20
+		::MLNMJOGIGBM PelvisIndex; // 0x24
 		::System::Single MaxCastDistance; // 0x28
 		::System::Single LegLength; // 0x2C
 		::System::Single FootHeight; // 0x30
@@ -57,14 +57,14 @@ namespace NPCCrowd::Animation
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING__CCTOR_OFFSET))();
 		}
 
-		::HHDPDELCDNI GetFootIndex(::System::Int32 i)
+		::MLNMJOGIGBM GetFootIndex(::System::Int32 i)
 		{
-			return ((::HHDPDELCDNI(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING_GETFOOTINDEX_OFFSET))(this, i);
+			return ((::MLNMJOGIGBM(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING_GETFOOTINDEX_OFFSET))(this, i);
 		}
 
-		::HHDPDELCDNI GetToeIndex(::System::Int32 i)
+		::MLNMJOGIGBM GetToeIndex(::System::Int32 i)
 		{
-			return ((::HHDPDELCDNI(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING_GETTOEINDEX_OFFSET))(this, i);
+			return ((::MLNMJOGIGBM(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPSETTING_GETTOEINDEX_OFFSET))(this, i);
 		}
 	};
 }

@@ -6,23 +6,23 @@
 namespace BehaviorDesigner::Runtime { class SharedFloat; }
 namespace BehaviorDesigner::Runtime { class SharedVector2; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR2_MOVETOWARDS_ONRESET_OFFSET UNITYSDK_OFFSET(0x1FDB9520)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR2_MOVETOWARDS_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FDB92D0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR2_MOVETOWARDS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDB9580)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR2_MOVETOWARDS___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1FDB9610)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR2_MOVETOWARDS___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FDB96A0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR2_MOVETOWARDS_ONRESET_OFFSET UNITYSDK_OFFSET(0x2150D1A0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR2_MOVETOWARDS_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x2150CF50)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR2_MOVETOWARDS__CTOR_OFFSET UNITYSDK_OFFSET(0x2150D200)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR2_MOVETOWARDS___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x2150D290)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR2_MOVETOWARDS___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x2150D320)
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::UnityVector2
 {
-	inline static constexpr unsigned int MoveTowards_TypeDefinitionIndex = 33599;
+	inline static constexpr unsigned int MoveTowards_TypeDefinitionIndex = 34507;
 
 	class MoveTowards : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedFloat* speed; // 0x58
-		::BehaviorDesigner::Runtime::SharedVector2* storeResult; // 0x60
-		::BehaviorDesigner::Runtime::SharedVector2* targetPosition; // 0x68
-		::BehaviorDesigner::Runtime::SharedVector2* currentPosition; // 0x70
+		::BehaviorDesigner::Runtime::SharedVector2* currentPosition; // 0x58
+		::BehaviorDesigner::Runtime::SharedFloat* speed; // 0x60
+		::BehaviorDesigner::Runtime::SharedVector2* storeResult; // 0x68
+		::BehaviorDesigner::Runtime::SharedVector2* targetPosition; // 0x70
 
 		::System::Void _ctor()
 		{

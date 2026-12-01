@@ -4,11 +4,11 @@
 
 namespace MoleMole { class ActivityWidgetContext; }
 
-#define MOLEMOLE_UIACTIVITYBLINDBOXBIGREWARDROOTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14BEB670)
+#define MOLEMOLE_UIACTIVITYBLINDBOXBIGREWARDROOTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC96EC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBlindBoxBigRewardRootWidgetController_Context_TypeDefinitionIndex = 45058;
+	inline static constexpr unsigned int UIActivityBlindBoxBigRewardRootWidgetController_Context_TypeDefinitionIndex = 72025;
 
 	class UIActivityBlindBoxBigRewardRootWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

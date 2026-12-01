@@ -5,18 +5,18 @@
 namespace MoleMole::Utils { class ITypeErasedCompletionSource; }
 namespace System { template <typename T> class Func_1; }
 
-#define MOLEMOLE_UTILS_AUTORESETTASKBASEDEVENTPAYLOAD__CCTOR_OFFSET UNITYSDK_OFFSET(0x12C1B7E0)
+#define MOLEMOLE_UTILS_AUTORESETTASKBASEDEVENTPAYLOAD__CCTOR_OFFSET UNITYSDK_OFFSET(0x13E573B0)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int AutoResetTaskBasedEventPayload_TypeDefinitionIndex = 75413;
+	inline static constexpr unsigned int AutoResetTaskBasedEventPayload_TypeDefinitionIndex = 84897;
 
 	class AutoResetTaskBasedEventPayload : public ::System::Object
 	{
 	public:
 		static ::System::Func_1<::System::Func_1<::MoleMole::Utils::ITypeErasedCompletionSource*>*>** StaticGet_Constructor()
 		{
-			return (::System::Func_1<::System::Func_1<::MoleMole::Utils::ITypeErasedCompletionSource*>*>**)Il2CppClass::FromTypeDefinitionIndex(AutoResetTaskBasedEventPayload_TypeDefinitionIndex)->GetStaticField(0x50E70);
+			return (::System::Func_1<::System::Func_1<::MoleMole::Utils::ITypeErasedCompletionSource*>*>**)Il2CppClass::FromTypeDefinitionIndex(AutoResetTaskBasedEventPayload_TypeDefinitionIndex)->GetStaticField(0x55D00);
 		}
 
 		static ::System::Void _cctor()

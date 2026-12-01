@@ -8,18 +8,18 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_UISYSTEMCAMERALIBRARY_FINDCAMERAMOVE_OFFSET UNITYSDK_OFFSET(0x1B8BA300)
-#define MOLEMOLE_CONFIG_UISYSTEMCAMERALIBRARY__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8BA620)
+#define MOLEMOLE_CONFIG_UISYSTEMCAMERALIBRARY_FINDCAMERAMOVE_OFFSET UNITYSDK_OFFSET(0x1D1F69F0)
+#define MOLEMOLE_CONFIG_UISYSTEMCAMERALIBRARY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1F6D10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UISystemCameraLibrary_TypeDefinitionIndex = 69175;
+	inline static constexpr unsigned int UISystemCameraLibrary_TypeDefinitionIndex = 89990;
 
 	class UISystemCameraLibrary : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Config::CameraTargetConfig*>* Library; // 0x10
-		::System::Collections::Generic::List_1<::MoleMole::Config::CameraMoveTime*>* CameraMoveLibrary; // 0x18
+		::System::Collections::Generic::List_1<::MoleMole::Config::CameraMoveTime*>* CameraMoveLibrary; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Config::CameraTargetConfig*>* Library; // 0x18
 
 		::System::Void _ctor()
 		{

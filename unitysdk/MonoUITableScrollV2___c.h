@@ -5,47 +5,47 @@
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine::UI { class ILayoutElement; }
 
-#define MONOUITABLESCROLLV2___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x12FC67D0)
-#define MONOUITABLESCROLLV2___C__CTOR_OFFSET UNITYSDK_OFFSET(0x12FC6810)
-#define MONOUITABLESCROLLV2___C__GETMINHEIGHT_B__912_0_OFFSET UNITYSDK_OFFSET(0x12FC6C30)
-#define MONOUITABLESCROLLV2___C__GETMINWIDTH_B__911_0_OFFSET UNITYSDK_OFFSET(0x12FC6B60)
-#define MONOUITABLESCROLLV2___C__GETPREFERREDHEIGHT_B__910_0_OFFSET UNITYSDK_OFFSET(0x12FC69C0)
-#define MONOUITABLESCROLLV2___C__GETPREFERREDHEIGHT_B__910_1_OFFSET UNITYSDK_OFFSET(0x12FC6A90)
-#define MONOUITABLESCROLLV2___C__GETPREFERREDWIDTH_B__909_0_OFFSET UNITYSDK_OFFSET(0x12FC6820)
-#define MONOUITABLESCROLLV2___C__GETPREFERREDWIDTH_B__909_1_OFFSET UNITYSDK_OFFSET(0x12FC68F0)
+#define MONOUITABLESCROLLV2___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x17203A10)
+#define MONOUITABLESCROLLV2___C__CTOR_OFFSET UNITYSDK_OFFSET(0x17203A50)
+#define MONOUITABLESCROLLV2___C__GETMINHEIGHT_B__929_0_OFFSET UNITYSDK_OFFSET(0x17203E70)
+#define MONOUITABLESCROLLV2___C__GETMINWIDTH_B__928_0_OFFSET UNITYSDK_OFFSET(0x17203DA0)
+#define MONOUITABLESCROLLV2___C__GETPREFERREDHEIGHT_B__927_0_OFFSET UNITYSDK_OFFSET(0x17203C00)
+#define MONOUITABLESCROLLV2___C__GETPREFERREDHEIGHT_B__927_1_OFFSET UNITYSDK_OFFSET(0x17203CD0)
+#define MONOUITABLESCROLLV2___C__GETPREFERREDWIDTH_B__926_0_OFFSET UNITYSDK_OFFSET(0x17203A60)
+#define MONOUITABLESCROLLV2___C__GETPREFERREDWIDTH_B__926_1_OFFSET UNITYSDK_OFFSET(0x17203B30)
 
-inline static constexpr unsigned int MonoUITableScrollV2___c_TypeDefinitionIndex = 40060;
+inline static constexpr unsigned int MonoUITableScrollV2___c_TypeDefinitionIndex = 41650;
 
 class MonoUITableScrollV2___c : public ::System::Object
 {
 public:
-	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__911_0()
+	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__928_0()
 	{
-		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x39410);
+		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x3C5D0);
 	}
-	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__912_0()
+	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__927_0()
 	{
-		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x39418);
+		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x3C5D8);
 	}
-	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__910_1()
+	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__926_0()
 	{
-		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x39420);
+		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x3C5E0);
 	}
-	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__909_1()
+	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__929_0()
 	{
-		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x39428);
+		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x3C5E8);
 	}
-	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__910_0()
+	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__927_1()
 	{
-		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x39430);
-	}
-	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__909_0()
-	{
-		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x39438);
+		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x3C5F0);
 	}
 	static ::System::Object** StaticGet___9()
 	{
-		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x39440);
+		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x3C5F8);
+	}
+	static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__926_1()
+	{
+		return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(MonoUITableScrollV2___c_TypeDefinitionIndex)->GetStaticField(0x3C600);
 	}
 
 	static ::System::Void _cctor()
@@ -58,33 +58,33 @@ public:
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__CTOR_OFFSET))(this);
 	}
 
-	::System::Single _GetPreferredWidth_b__909_0(::UnityEngine::UI::ILayoutElement* e)
+	::System::Single _GetPreferredWidth_b__926_0(::UnityEngine::UI::ILayoutElement* e)
 	{
-		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETPREFERREDWIDTH_B__909_0_OFFSET))(this, e);
+		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETPREFERREDWIDTH_B__926_0_OFFSET))(this, e);
 	}
 
-	::System::Single _GetPreferredWidth_b__909_1(::UnityEngine::UI::ILayoutElement* e)
+	::System::Single _GetPreferredWidth_b__926_1(::UnityEngine::UI::ILayoutElement* e)
 	{
-		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETPREFERREDWIDTH_B__909_1_OFFSET))(this, e);
+		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETPREFERREDWIDTH_B__926_1_OFFSET))(this, e);
 	}
 
-	::System::Single _GetPreferredHeight_b__910_0(::UnityEngine::UI::ILayoutElement* e)
+	::System::Single _GetPreferredHeight_b__927_0(::UnityEngine::UI::ILayoutElement* e)
 	{
-		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETPREFERREDHEIGHT_B__910_0_OFFSET))(this, e);
+		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETPREFERREDHEIGHT_B__927_0_OFFSET))(this, e);
 	}
 
-	::System::Single _GetPreferredHeight_b__910_1(::UnityEngine::UI::ILayoutElement* e)
+	::System::Single _GetPreferredHeight_b__927_1(::UnityEngine::UI::ILayoutElement* e)
 	{
-		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETPREFERREDHEIGHT_B__910_1_OFFSET))(this, e);
+		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETPREFERREDHEIGHT_B__927_1_OFFSET))(this, e);
 	}
 
-	::System::Single _GetMinWidth_b__911_0(::UnityEngine::UI::ILayoutElement* e)
+	::System::Single _GetMinWidth_b__928_0(::UnityEngine::UI::ILayoutElement* e)
 	{
-		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETMINWIDTH_B__911_0_OFFSET))(this, e);
+		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETMINWIDTH_B__928_0_OFFSET))(this, e);
 	}
 
-	::System::Single _GetMinHeight_b__912_0(::UnityEngine::UI::ILayoutElement* e)
+	::System::Single _GetMinHeight_b__929_0(::UnityEngine::UI::ILayoutElement* e)
 	{
-		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETMINHEIGHT_B__912_0_OFFSET))(this, e);
+		return ((::System::Single(*)(::PVOID, ::UnityEngine::UI::ILayoutElement*))((::PBYTE)hIl2Cpp + MONOUITABLESCROLLV2___C__GETMINHEIGHT_B__929_0_OFFSET))(this, e);
 	}
 };

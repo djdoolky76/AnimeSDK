@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int MaskingTypes_TypeDefinitionIndex = 37873;
+	inline static constexpr unsigned int MaskingTypes_TypeDefinitionIndex = 38791;
 
 	enum class MaskingTypes : ::System::Int32
 	{

@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCardCollectWidgetController_FilterGroupIndex_TypeDefinitionIndex = 84544;
+	inline static constexpr unsigned int UIHollowCardCollectWidgetController_FilterGroupIndex_TypeDefinitionIndex = 47937;
 
 	enum class UIHollowCardCollectWidgetController_FilterGroupIndex : ::System::Int32
 	{
-		Genre = 2,
-		Rarity = 0,
 		Collected = 1,
+		Rarity = 0,
+		Genre = 2,
 	};
 }

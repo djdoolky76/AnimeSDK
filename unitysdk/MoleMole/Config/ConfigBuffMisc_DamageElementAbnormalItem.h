@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigBuffMisc_DamageElementAbnormalItem_TypeDefinitionIndex = 72971;
+	inline static constexpr unsigned int ConfigBuffMisc_DamageElementAbnormalItem_TypeDefinitionIndex = 41590;
 
 	struct alignas(4) ConfigBuffMisc_DamageElementAbnormalItem
 	{

@@ -4,11 +4,11 @@
 
 namespace MiHoYo::SDK { class MmtManager_CheckResultModel; }
 
-#define MIHOYO_SDK_MMTMANAGER___C__DISPLAYCLASS13_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA301D0)
+#define MIHOYO_SDK_MMTMANAGER___C__DISPLAYCLASS13_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1F05FB40)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MmtManager___c__DisplayClass13_1_TypeDefinitionIndex = 19294;
+	inline static constexpr unsigned int MmtManager___c__DisplayClass13_1_TypeDefinitionIndex = 19866;
 
 	template <typename T>
 	class MmtManager___c__DisplayClass13_1 : public ::System::Object

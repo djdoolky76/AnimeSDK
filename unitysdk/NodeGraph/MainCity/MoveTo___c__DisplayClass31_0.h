@@ -5,12 +5,12 @@
 namespace MoleMole::Battle { class Entity; }
 namespace NodeGraph::MainCity { class MoveTo; }
 
-#define NODEGRAPH_MAINCITY_MOVETO___C__DISPLAYCLASS31_0__CTOR_OFFSET UNITYSDK_OFFSET(0x106CDEC0)
-#define NODEGRAPH_MAINCITY_MOVETO___C__DISPLAYCLASS31_0__ONNODEUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x106CDED0)
+#define NODEGRAPH_MAINCITY_MOVETO___C__DISPLAYCLASS31_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1182C200)
+#define NODEGRAPH_MAINCITY_MOVETO___C__DISPLAYCLASS31_0__ONNODEUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x1182C210)
 
 namespace NodeGraph::MainCity
 {
-	inline static constexpr unsigned int MoveTo___c__DisplayClass31_0_TypeDefinitionIndex = 82885;
+	inline static constexpr unsigned int MoveTo___c__DisplayClass31_0_TypeDefinitionIndex = 90697;
 
 	class MoveTo___c__DisplayClass31_0 : public ::System::Object
 	{

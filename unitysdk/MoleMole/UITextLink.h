@@ -17,47 +17,47 @@ namespace System::Text::RegularExpressions { class Regex; }
 namespace UnityEngine::EventSystems { class PointerEventData; }
 namespace UnityEngine::UI { class VertexHelper; }
 
-#define MOLEMOLE_UITEXTLINK_AWAKE_OFFSET UNITYSDK_OFFSET(0x1718D030)
-#define MOLEMOLE_UITEXTLINK_BBLHCDDOKHF_OFFSET UNITYSDK_OFFSET(0x1718F960)
-#define MOLEMOLE_UITEXTLINK_CFGIPMCNBAL_OFFSET UNITYSDK_OFFSET(0x1718F940)
-#define MOLEMOLE_UITEXTLINK_GET_GETHYPERLINKINFO_OFFSET UNITYSDK_OFFSET(0x1718D020)
-#define MOLEMOLE_UITEXTLINK_GET_ONHREFCLICK_OFFSET UNITYSDK_OFFSET(0x1718D000)
-#define MOLEMOLE_UITEXTLINK_GOKBADGGEMB_OFFSET UNITYSDK_OFFSET(0x1718FAF0)
-#define MOLEMOLE_UITEXTLINK_GPGLNOBDBGJ_OFFSET UNITYSDK_OFFSET(0x1718F950)
-#define MOLEMOLE_UITEXTLINK_ICCPMCDGBDH_OFFSET UNITYSDK_OFFSET(0x1718E040)
-#define MOLEMOLE_UITEXTLINK_ILHIIDBCNEC_OFFSET UNITYSDK_OFFSET(0x1718F930)
-#define MOLEMOLE_UITEXTLINK_KBOIHOEPHCI_OFFSET UNITYSDK_OFFSET(0x1718F920)
-#define MOLEMOLE_UITEXTLINK_KDOIBCBFBAG_OFFSET UNITYSDK_OFFSET(0x1718FAE0)
-#define MOLEMOLE_UITEXTLINK_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1718D170)
-#define MOLEMOLE_UITEXTLINK_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1718D080)
-#define MOLEMOLE_UITEXTLINK_ONPOINTERCLICK_OFFSET UNITYSDK_OFFSET(0x1718F2C0)
-#define MOLEMOLE_UITEXTLINK_ONPOPULATEMESH_OFFSET UNITYSDK_OFFSET(0x1718D310)
-#define MOLEMOLE_UITEXTLINK_PHHMMHHLHBE_OFFSET UNITYSDK_OFFSET(0x1718DAD0)
-#define MOLEMOLE_UITEXTLINK_SETVERTICESDIRTY_OFFSET UNITYSDK_OFFSET(0x1718D240)
-#define MOLEMOLE_UITEXTLINK_SET_ONHREFCLICK_OFFSET UNITYSDK_OFFSET(0x1718D010)
-#define MOLEMOLE_UITEXTLINK_UNITYENGINE_EVENTSYSTEMS_IPOINTERDOWNHANDLER_ONPOINTERDOWN_OFFSET UNITYSDK_OFFSET(0x1718F600)
-#define MOLEMOLE_UITEXTLINK_UPDATEGEOMETRY_OFFSET UNITYSDK_OFFSET(0x1718D2B0)
-#define MOLEMOLE_UITEXTLINK__CCTOR_OFFSET UNITYSDK_OFFSET(0x1718F7E0)
-#define MOLEMOLE_UITEXTLINK__CTOR_OFFSET UNITYSDK_OFFSET(0x1718F650)
+#define MOLEMOLE_UITEXTLINK_ALNPHNFEABH_OFFSET UNITYSDK_OFFSET(0x19831280)
+#define MOLEMOLE_UITEXTLINK_AMAILCJDAED_OFFSET UNITYSDK_OFFSET(0x19831450)
+#define MOLEMOLE_UITEXTLINK_AWAKE_OFFSET UNITYSDK_OFFSET(0x1982E990)
+#define MOLEMOLE_UITEXTLINK_DILOKEMEDMD_OFFSET UNITYSDK_OFFSET(0x1982F430)
+#define MOLEMOLE_UITEXTLINK_EONBBLBPOGF_OFFSET UNITYSDK_OFFSET(0x1982F9A0)
+#define MOLEMOLE_UITEXTLINK_GET_GETHYPERLINKINFO_OFFSET UNITYSDK_OFFSET(0x1982E980)
+#define MOLEMOLE_UITEXTLINK_GET_ONHREFCLICK_OFFSET UNITYSDK_OFFSET(0x1982E960)
+#define MOLEMOLE_UITEXTLINK_HMJKLGGMCFO_OFFSET UNITYSDK_OFFSET(0x19831440)
+#define MOLEMOLE_UITEXTLINK_KLFDHAEJDEO_OFFSET UNITYSDK_OFFSET(0x19831290)
+#define MOLEMOLE_UITEXTLINK_MBBEMCLONGF_OFFSET UNITYSDK_OFFSET(0x19831420)
+#define MOLEMOLE_UITEXTLINK_MCHHLEDBOBG_OFFSET UNITYSDK_OFFSET(0x19831410)
+#define MOLEMOLE_UITEXTLINK_MJANMCIGDEN_OFFSET UNITYSDK_OFFSET(0x19831430)
+#define MOLEMOLE_UITEXTLINK_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1982EAD0)
+#define MOLEMOLE_UITEXTLINK_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1982E9E0)
+#define MOLEMOLE_UITEXTLINK_ONPOINTERCLICK_OFFSET UNITYSDK_OFFSET(0x19830C20)
+#define MOLEMOLE_UITEXTLINK_ONPOPULATEMESH_OFFSET UNITYSDK_OFFSET(0x1982EC70)
+#define MOLEMOLE_UITEXTLINK_SETVERTICESDIRTY_OFFSET UNITYSDK_OFFSET(0x1982EBA0)
+#define MOLEMOLE_UITEXTLINK_SET_ONHREFCLICK_OFFSET UNITYSDK_OFFSET(0x1982E970)
+#define MOLEMOLE_UITEXTLINK_UNITYENGINE_EVENTSYSTEMS_IPOINTERDOWNHANDLER_ONPOINTERDOWN_OFFSET UNITYSDK_OFFSET(0x19830F60)
+#define MOLEMOLE_UITEXTLINK_UPDATEGEOMETRY_OFFSET UNITYSDK_OFFSET(0x1982EC10)
+#define MOLEMOLE_UITEXTLINK__CCTOR_OFFSET UNITYSDK_OFFSET(0x19831140)
+#define MOLEMOLE_UITEXTLINK__CTOR_OFFSET UNITYSDK_OFFSET(0x19830FB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITextLink_TypeDefinitionIndex = 74691;
+	inline static constexpr unsigned int UITextLink_TypeDefinitionIndex = 90408;
 
 	class UITextLink : public ::UnityEngine::UI::UIText
 	{
 	public:
-		static ::System::Text::RegularExpressions::Regex** StaticGet_s_HrefRegex()
-		{
-			return (::System::Text::RegularExpressions::Regex**)Il2CppClass::FromTypeDefinitionIndex(UITextLink_TypeDefinitionIndex)->GetStaticField(0x52230);
-		}
 		static ::System::String** StaticGet_temp()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(UITextLink_TypeDefinitionIndex)->GetStaticField(0x52238);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(UITextLink_TypeDefinitionIndex)->GetStaticField(0x51240);
 		}
 		static ::System::Text::StringBuilder** StaticGet_s_TextBuilder()
 		{
-			return (::System::Text::StringBuilder**)Il2CppClass::FromTypeDefinitionIndex(UITextLink_TypeDefinitionIndex)->GetStaticField(0x52240);
+			return (::System::Text::StringBuilder**)Il2CppClass::FromTypeDefinitionIndex(UITextLink_TypeDefinitionIndex)->GetStaticField(0x51248);
+		}
+		static ::System::Text::RegularExpressions::Regex** StaticGet_s_HrefRegex()
+		{
+			return (::System::Text::RegularExpressions::Regex**)Il2CppClass::FromTypeDefinitionIndex(UITextLink_TypeDefinitionIndex)->GetStaticField(0x51250);
 		}
 		::System::String* m_OutputText; // 0x3C8
 		::System::Collections::Generic::List_1<::System::Object*>* m_HrefInfos; // 0x3D0
@@ -91,9 +91,9 @@ namespace MoleMole
 			return ((::MoleMole::UITextLink_HrefClickEvent*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_GET_ONHREFCLICK_OFFSET))(this);
 		}
 
-		::System::Void set_onHrefClick(::MoleMole::UITextLink_HrefClickEvent* EGEGIMGMJHN)
+		::System::Void set_onHrefClick(::MoleMole::UITextLink_HrefClickEvent* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::UITextLink_HrefClickEvent*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_SET_ONHREFCLICK_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UITextLink_HrefClickEvent*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_SET_ONHREFCLICK_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::String* get_GetHyperlinkInfo()
@@ -126,64 +126,64 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_UPDATEGEOMETRY_OFFSET))(this);
 		}
 
-		::System::Void OnPopulateMesh(::UnityEngine::UI::VertexHelper* CDAHODBFMLM)
+		::System::Void OnPopulateMesh(::UnityEngine::UI::VertexHelper* BOFAMFDAIJH)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::VertexHelper*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_ONPOPULATEMESH_OFFSET))(this, CDAHODBFMLM);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::VertexHelper*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_ONPOPULATEMESH_OFFSET))(this, BOFAMFDAIJH);
 		}
 
-		::System::String* ICCPMCDGBDH(::System::String* KDLLCKNMNEI)
+		::System::String* EONBBLBPOGF(::System::String* GJNNJMFLKNN)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_ICCPMCDGBDH_OFFSET))(this, KDLLCKNMNEI);
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_EONBBLBPOGF_OFFSET))(this, GJNNJMFLKNN);
 		}
 
-		::System::Void OnPointerClick(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnPointerClick(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_ONPOINTERCLICK_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_ONPOINTERCLICK_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void UnityEngine_EventSystems_IPointerDownHandler_OnPointerDown(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void UnityEngine_EventSystems_IPointerDownHandler_OnPointerDown(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_UNITYENGINE_EVENTSYSTEMS_IPOINTERDOWNHANDLER_ONPOINTERDOWN_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_UNITYENGINE_EVENTSYSTEMS_IPOINTERDOWNHANDLER_ONPOINTERDOWN_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void PHHMMHHLHBE(::UnityEngine::UI::VertexHelper* LMDJKLKHMNA, ::System::Collections::Generic::IList_1<::UnityEngine::UIVertex>* FPOHOIOEKFG, ::UnityEngine::Vector3 DEMOHAIKEBC, ::UnityEngine::Vector3 KGMIOMAGGGB)
+		::System::Void ALNPHNFEABH()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::VertexHelper*, ::System::Collections::Generic::IList_1<::UnityEngine::UIVertex>*, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_PHHMMHHLHBE_OFFSET))(this, LMDJKLKHMNA, FPOHOIOEKFG, DEMOHAIKEBC, KGMIOMAGGGB);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_ALNPHNFEABH_OFFSET))(this);
 		}
 
-		::System::Void KBOIHOEPHCI()
+		::System::Void KLFDHAEJDEO(::System::String* FCHGCOHPANN)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_KBOIHOEPHCI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_KLFDHAEJDEO_OFFSET))(this, FCHGCOHPANN);
 		}
 
-		::System::Void ILHIIDBCNEC()
+		::System::Void MCHHLEDBOBG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_ILHIIDBCNEC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_MCHHLEDBOBG_OFFSET))(this);
 		}
 
-		::System::Void CFGIPMCNBAL()
+		::System::Void MBBEMCLONGF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_CFGIPMCNBAL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_MBBEMCLONGF_OFFSET))(this);
 		}
 
-		::System::Void GPGLNOBDBGJ()
+		::System::Void MJANMCIGDEN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_GPGLNOBDBGJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_MJANMCIGDEN_OFFSET))(this);
 		}
 
-		::System::Void BBLHCDDOKHF(::System::String* HMMMOCJAEOA)
+		::System::Void HMJKLGGMCFO()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_BBLHCDDOKHF_OFFSET))(this, HMMMOCJAEOA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_HMJKLGGMCFO_OFFSET))(this);
 		}
 
-		::System::Void KDOIBCBFBAG()
+		::System::Void AMAILCJDAED(::UnityEngine::UI::VertexHelper* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_KDOIBCBFBAG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::VertexHelper*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_AMAILCJDAED_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void GOKBADGGEMB(::UnityEngine::UI::VertexHelper* MIALFKCCCPI)
+		::System::Void DILOKEMEDMD(::UnityEngine::UI::VertexHelper* GOBKGBHFLEO, ::System::Collections::Generic::IList_1<::UnityEngine::UIVertex>* EDAMDHOOKEI, ::UnityEngine::Vector3 KFILCKCFACC, ::UnityEngine::Vector3 NLNKMMJBEAP)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::VertexHelper*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_GOKBADGGEMB_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::VertexHelper*, ::System::Collections::Generic::IList_1<::UnityEngine::UIVertex>*, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_UITEXTLINK_DILOKEMEDMD_OFFSET))(this, GOBKGBHFLEO, EDAMDHOOKEI, KFILCKCFACC, NLNKMMJBEAP);
 		}
 	};
 }

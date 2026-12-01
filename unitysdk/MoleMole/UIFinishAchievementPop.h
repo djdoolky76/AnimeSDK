@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-class JFLHGHFBNGJ;
+class BNEMDCMPICB;
 
-#define MOLEMOLE_UIFINISHACHIEVEMENTPOP_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x17085F60)
-#define MOLEMOLE_UIFINISHACHIEVEMENTPOP_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x17085FB0)
-#define MOLEMOLE_UIFINISHACHIEVEMENTPOP__CTOR_OFFSET UNITYSDK_OFFSET(0x17085F70)
+#define MOLEMOLE_UIFINISHACHIEVEMENTPOP_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x196A2DF0)
+#define MOLEMOLE_UIFINISHACHIEVEMENTPOP_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x196A2E40)
+#define MOLEMOLE_UIFINISHACHIEVEMENTPOP__CTOR_OFFSET UNITYSDK_OFFSET(0x196A2E00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFinishAchievementPop_TypeDefinitionIndex = 64178;
+	inline static constexpr unsigned int UIFinishAchievementPop_TypeDefinitionIndex = 95955;
 
 	class UIFinishAchievementPop : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::JFLHGHFBNGJ* _data; // 0x28
+		::BNEMDCMPICB* _data; // 0x28
 
-		::System::Void _ctor(::JFLHGHFBNGJ* data)
+		::System::Void _ctor(::BNEMDCMPICB* data)
 		{
-			return ((::System::Void(*)(::PVOID, ::JFLHGHFBNGJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFINISHACHIEVEMENTPOP__CTOR_OFFSET))(this, data);
+			return ((::System::Void(*)(::PVOID, ::BNEMDCMPICB*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFINISHACHIEVEMENTPOP__CTOR_OFFSET))(this, data);
 		}
 
 		::System::Int32 get_Priority()

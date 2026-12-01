@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int ICameraSubModule_1_TypeDefinitionIndex = 36257;
+	inline static constexpr unsigned int ICameraSubModule_1_TypeDefinitionIndex = 37174;
 
 	template <typename T>
 	class ICameraSubModule_1

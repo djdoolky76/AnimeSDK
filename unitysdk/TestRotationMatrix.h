@@ -4,22 +4,22 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define TESTROTATIONMATRIX_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D647E60)
-#define TESTROTATIONMATRIX__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D648770)
-#define TESTROTATIONMATRIX__CTOR_OFFSET UNITYSDK_OFFSET(0x1D648720)
+#define TESTROTATIONMATRIX_UPDATE_OFFSET UNITYSDK_OFFSET(0x1662D580)
+#define TESTROTATIONMATRIX__CCTOR_OFFSET UNITYSDK_OFFSET(0x1662DE90)
+#define TESTROTATIONMATRIX__CTOR_OFFSET UNITYSDK_OFFSET(0x1662DE40)
 
-inline static constexpr unsigned int TestRotationMatrix_TypeDefinitionIndex = 48465;
+inline static constexpr unsigned int TestRotationMatrix_TypeDefinitionIndex = 85999;
 
 class TestRotationMatrix : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::System::Int32* StaticGet_WorldToPlaneSpace2()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TestRotationMatrix_TypeDefinitionIndex)->GetStaticField(0x11690);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TestRotationMatrix_TypeDefinitionIndex)->GetStaticField(0x12260);
 	}
 	static ::System::Int32* StaticGet_WorldToPlaneSpace()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TestRotationMatrix_TypeDefinitionIndex)->GetStaticField(0x11694);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TestRotationMatrix_TypeDefinitionIndex)->GetStaticField(0x12264);
 	}
 	::UnityEngine::GameObject* characterGO; // 0x18
 	::UnityEngine::GameObject* planeGO; // 0x20

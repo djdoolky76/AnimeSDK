@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIAVATARSTORYACTIVITYPAGECONTROLLER___C__DISPLAYCLASS37_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1917B550)
-#define MOLEMOLE_UIAVATARSTORYACTIVITYPAGECONTROLLER___C__DISPLAYCLASS37_1__ONENTEROVA_B__2_OFFSET UNITYSDK_OFFSET(0x1917B560)
+#define MOLEMOLE_UIAVATARSTORYACTIVITYPAGECONTROLLER___C__DISPLAYCLASS37_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1C3856F0)
+#define MOLEMOLE_UIAVATARSTORYACTIVITYPAGECONTROLLER___C__DISPLAYCLASS37_1__ONENTEROVA_B__2_OFFSET UNITYSDK_OFFSET(0x1C385700)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAvatarStoryActivityPageController___c__DisplayClass37_1_TypeDefinitionIndex = 83302;
+	inline static constexpr unsigned int UIAvatarStoryActivityPageController___c__DisplayClass37_1_TypeDefinitionIndex = 82329;
 
 	template <typename T>
 	class UIAvatarStoryActivityPageController___c__DisplayClass37_1 : public ::System::Object

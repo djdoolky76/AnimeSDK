@@ -10,23 +10,23 @@ namespace System { class String; }
 namespace UnityEngine { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define FLOWCANVAS_NODES_INVOKESIGNAL_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1F2F8970)
-#define FLOWCANVAS_NODES_INVOKESIGNAL_GET_SIGNALDEFINITION_OFFSET UNITYSDK_OFFSET(0x1F2F88B0)
-#define FLOWCANVAS_NODES_INVOKESIGNAL_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1F2F8CC0)
-#define FLOWCANVAS_NODES_INVOKESIGNAL_SETTARGET_OFFSET UNITYSDK_OFFSET(0x1F2F8C00)
-#define FLOWCANVAS_NODES_INVOKESIGNAL_SET_SIGNALDEFINITION_OFFSET UNITYSDK_OFFSET(0x1F2F8910)
-#define FLOWCANVAS_NODES_INVOKESIGNAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F9160)
+#define FLOWCANVAS_NODES_INVOKESIGNAL_GET_NAME_OFFSET UNITYSDK_OFFSET(0x209E35C0)
+#define FLOWCANVAS_NODES_INVOKESIGNAL_GET_SIGNALDEFINITION_OFFSET UNITYSDK_OFFSET(0x209E3500)
+#define FLOWCANVAS_NODES_INVOKESIGNAL_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x209E3910)
+#define FLOWCANVAS_NODES_INVOKESIGNAL_SETTARGET_OFFSET UNITYSDK_OFFSET(0x209E3850)
+#define FLOWCANVAS_NODES_INVOKESIGNAL_SET_SIGNALDEFINITION_OFFSET UNITYSDK_OFFSET(0x209E3560)
+#define FLOWCANVAS_NODES_INVOKESIGNAL__CTOR_OFFSET UNITYSDK_OFFSET(0x209E3DB0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int InvokeSignal_TypeDefinitionIndex = 29216;
+	inline static constexpr unsigned int InvokeSignal_TypeDefinitionIndex = 31427;
 
 	class InvokeSignal : public ::FlowCanvas::FlowNode
 	{
 	public:
 		::NodeCanvas::Framework::BBParameter_1<::NodeCanvas::Framework::SignalDefinition*>* _signalDefinition; // 0xA8
-		::FlowCanvas::ValueInput_1<::UnityEngine::Transform*>* target; // 0xB0
-		::Il2CppArray<::FlowCanvas::ValueInput*>* inputArgs; // 0xB8
+		::Il2CppArray<::FlowCanvas::ValueInput*>* inputArgs; // 0xB0
+		::FlowCanvas::ValueInput_1<::UnityEngine::Transform*>* target; // 0xB8
 		::System::Boolean global; // 0xC0
 
 		::System::Void _ctor()

@@ -5,12 +5,12 @@
 namespace Sirenix::Serialization { class ISerializationPolicy; }
 namespace System::Reflection { class MemberInfo; }
 
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF9C910)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY___C__DISPLAYCLASS7_0__GETODINWILLSERIALIZEMEMBERS_B__0_OFFSET UNITYSDK_OFFSET(0x1FF9C920)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x21713640)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY___C__DISPLAYCLASS7_0__GETODINWILLSERIALIZEMEMBERS_B__0_OFFSET UNITYSDK_OFFSET(0x21713650)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int UnitySerializationUtility___c__DisplayClass7_0_TypeDefinitionIndex = 7617;
+	inline static constexpr unsigned int UnitySerializationUtility___c__DisplayClass7_0_TypeDefinitionIndex = 7622;
 
 	class UnitySerializationUtility___c__DisplayClass7_0 : public ::System::Object
 	{

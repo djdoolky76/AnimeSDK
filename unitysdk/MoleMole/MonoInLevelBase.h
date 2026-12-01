@@ -10,22 +10,22 @@ namespace UnityEngine { class Sprite; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Image; }
 
-#define MOLEMOLE_MONOINLEVELBASE_AWAKE_OFFSET UNITYSDK_OFFSET(0x13106D50)
-#define MOLEMOLE_MONOINLEVELBASE_LOADSPRITEASYNC_OFFSET UNITYSDK_OFFSET(0x13107680)
-#define MOLEMOLE_MONOINLEVELBASE_LOADSPRITE_OFFSET UNITYSDK_OFFSET(0x13107360)
-#define MOLEMOLE_MONOINLEVELBASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x13106DF0)
-#define MOLEMOLE_MONOINLEVELBASE_SETUPIMAGESPRITE_1_OFFSET UNITYSDK_OFFSET(0x131075D0)
-#define MOLEMOLE_MONOINLEVELBASE_SETUPIMAGESPRITE_OFFSET UNITYSDK_OFFSET(0x13106FE0)
-#define MOLEMOLE_MONOINLEVELBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x13107780)
+#define MOLEMOLE_MONOINLEVELBASE_AWAKE_OFFSET UNITYSDK_OFFSET(0x17D4C330)
+#define MOLEMOLE_MONOINLEVELBASE_LOADSPRITEASYNC_OFFSET UNITYSDK_OFFSET(0x17D4CC60)
+#define MOLEMOLE_MONOINLEVELBASE_LOADSPRITE_OFFSET UNITYSDK_OFFSET(0x17D4C940)
+#define MOLEMOLE_MONOINLEVELBASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x17D4C3D0)
+#define MOLEMOLE_MONOINLEVELBASE_SETUPIMAGESPRITE_1_OFFSET UNITYSDK_OFFSET(0x17D4CBB0)
+#define MOLEMOLE_MONOINLEVELBASE_SETUPIMAGESPRITE_OFFSET UNITYSDK_OFFSET(0x17D4C5C0)
+#define MOLEMOLE_MONOINLEVELBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x17D4CD60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoInLevelBase_TypeDefinitionIndex = 84513;
+	inline static constexpr unsigned int MonoInLevelBase_TypeDefinitionIndex = 75374;
 
 	class MonoInLevelBase : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>* DDEMKFDHFBO; // 0x18
+		::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>* OOLGCOOBLDB; // 0x18
 
 		::System::Void _ctor()
 		{
@@ -42,24 +42,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELBASE_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Void SetupImageSprite(::UnityEngine::Transform* LNEEMAGIHLB, ::System::String* FNJPKKAHJAJ)
+		::System::Void SetupImageSprite(::UnityEngine::Transform* PNMMNDFPELC, ::System::String* JOOMHJPGKOD)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELBASE_SETUPIMAGESPRITE_OFFSET))(this, LNEEMAGIHLB, FNJPKKAHJAJ);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELBASE_SETUPIMAGESPRITE_OFFSET))(this, PNMMNDFPELC, JOOMHJPGKOD);
 		}
 
-		::System::Void SetupImageSprite_1(::UnityEngine::UI::Image* CGJEBPGPIHO, ::System::String* FNJPKKAHJAJ)
+		::System::Void SetupImageSprite_1(::UnityEngine::UI::Image* PIMANALKLIF, ::System::String* JOOMHJPGKOD)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::Image*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELBASE_SETUPIMAGESPRITE_1_OFFSET))(this, CGJEBPGPIHO, FNJPKKAHJAJ);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::Image*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELBASE_SETUPIMAGESPRITE_1_OFFSET))(this, PIMANALKLIF, JOOMHJPGKOD);
 		}
 
-		::UnityEngine::Sprite* LoadSprite(::System::String* CJBJONJDOLI)
+		::UnityEngine::Sprite* LoadSprite(::System::String* PNMFOKAHPHG)
 		{
-			return ((::UnityEngine::Sprite*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELBASE_LOADSPRITE_OFFSET))(this, CJBJONJDOLI);
+			return ((::UnityEngine::Sprite*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELBASE_LOADSPRITE_OFFSET))(this, PNMFOKAHPHG);
 		}
 
-		::System::Void LoadSpriteAsync(::System::String* CJBJONJDOLI, ::System::Action_1<::UnityEngine::Sprite*>* NKIFJCDNCFI)
+		::System::Void LoadSpriteAsync(::System::String* PNMFOKAHPHG, ::System::Action_1<::UnityEngine::Sprite*>* KNAKCOEOIAH)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::UnityEngine::Sprite*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELBASE_LOADSPRITEASYNC_OFFSET))(this, CJBJONJDOLI, NKIFJCDNCFI);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_1<::UnityEngine::Sprite*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELBASE_LOADSPRITEASYNC_OFFSET))(this, PNMFOKAHPHG, KNAKCOEOIAH);
 		}
 	};
 }

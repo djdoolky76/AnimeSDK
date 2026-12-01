@@ -5,11 +5,11 @@
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPCCROWD_ANIMATION_NPCCROWDMONTAGETEMPLATECONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0x11FBFED0)
+#define NPCCROWD_ANIMATION_NPCCROWDMONTAGETEMPLATECONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0x1290CB60)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdMontageTemplateConfigSO_TypeDefinitionIndex = 62639;
+	inline static constexpr unsigned int NPCCrowdMontageTemplateConfigSO_TypeDefinitionIndex = 81753;
 
 	class NPCCrowdMontageTemplateConfigSO : public ::Foundation::MihoyoSerializedScriptableObject
 	{

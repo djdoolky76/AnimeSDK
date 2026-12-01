@@ -5,29 +5,29 @@
 namespace System { class Action; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x147F99F0)
-#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x147F9A30)
-#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__ONUIOPEN_B__12_0_OFFSET UNITYSDK_OFFSET(0x147F9A40)
-#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__ONUIOPEN_B__12_1_OFFSET UNITYSDK_OFFSET(0x147F9D90)
+#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18211BF0)
+#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18211C30)
+#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__ONUIOPEN_B__12_0_OFFSET UNITYSDK_OFFSET(0x18211C40)
+#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__ONUIOPEN_B__12_1_OFFSET UNITYSDK_OFFSET(0x18211F90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABInLevelBattleWidgetController___c_TypeDefinitionIndex = 71070;
+	inline static constexpr unsigned int UIRABInLevelBattleWidgetController___c_TypeDefinitionIndex = 78837;
 
 	class UIRABInLevelBattleWidgetController___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__12_1()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBattleWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4C500);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBattleWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4C508);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBattleWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BFE0);
+		}
+		static ::System::Action** StaticGet___9__12_1()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBattleWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BFE8);
 		}
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__12_0()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBattleWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4C510);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBattleWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BFF0);
 		}
 
 		static ::System::Void _cctor()

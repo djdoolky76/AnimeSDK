@@ -1,0 +1,54 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NPJBJDGNDLA.h"
+#include "unitysdk/System/ValueType.h"
+
+class MNOPBBCLLBA;
+
+#define OAAJLEAALKB_HDOHONNMGCM_OFFSET UNITYSDK_OFFSET(0x740F50)
+#define OAAJLEAALKB_HGCEHPMJLIK_OFFSET UNITYSDK_OFFSET(0x740FA0)
+#define OAAJLEAALKB_JFIIECMHLBO_OFFSET UNITYSDK_OFFSET(0x740F60)
+#define OAAJLEAALKB__CTOR_1_OFFSET UNITYSDK_OFFSET(0x740F10)
+#define OAAJLEAALKB__CTOR_2_OFFSET UNITYSDK_OFFSET(0x740F30)
+#define OAAJLEAALKB__CTOR_OFFSET UNITYSDK_OFFSET(0x740F00)
+
+inline static constexpr unsigned int OAAJLEAALKB_TypeDefinitionIndex = 47567;
+
+struct alignas(8) OAAJLEAALKB
+{
+	::System::Int32 JOCEBJFKJFO; // 0x10
+	::System::Int32 KDBDNIPKGEN; // 0x14
+	::NPJBJDGNDLA FNECDMGJHNC; // 0x18
+	::System::Byte _padding0[0x4];
+	::MNOPBBCLLBA* NDNFFAMOFFL; // 0x20
+
+	::System::Void _ctor(::NPJBJDGNDLA LEGNCMNKCKG, ::MNOPBBCLLBA* MGGDCJKMBEP)
+	{
+		return ((::System::Void(*)(::PVOID, ::NPJBJDGNDLA, ::MNOPBBCLLBA*))((::PBYTE)hIl2Cpp + OAAJLEAALKB__CTOR_OFFSET))(this, LEGNCMNKCKG, MGGDCJKMBEP);
+	}
+
+	::System::Void _ctor_1(::NPJBJDGNDLA LEGNCMNKCKG, ::System::Int32 NLNMPJOJNGE, ::MNOPBBCLLBA* MGGDCJKMBEP)
+	{
+		return ((::System::Void(*)(::PVOID, ::NPJBJDGNDLA, ::System::Int32, ::MNOPBBCLLBA*))((::PBYTE)hIl2Cpp + OAAJLEAALKB__CTOR_1_OFFSET))(this, LEGNCMNKCKG, NLNMPJOJNGE, MGGDCJKMBEP);
+	}
+
+	::System::Void _ctor_2(::NPJBJDGNDLA LEGNCMNKCKG, ::System::Int32 NICFJKOIEGK, ::System::Int32 NLNMPJOJNGE, ::MNOPBBCLLBA* MGGDCJKMBEP)
+	{
+		return ((::System::Void(*)(::PVOID, ::NPJBJDGNDLA, ::System::Int32, ::System::Int32, ::MNOPBBCLLBA*))((::PBYTE)hIl2Cpp + OAAJLEAALKB__CTOR_2_OFFSET))(this, LEGNCMNKCKG, NICFJKOIEGK, NLNMPJOJNGE, MGGDCJKMBEP);
+	}
+
+	::System::Void HDOHONNMGCM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OAAJLEAALKB_HDOHONNMGCM_OFFSET))(this);
+	}
+
+	::System::Void JFIIECMHLBO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OAAJLEAALKB_JFIIECMHLBO_OFFSET))(this);
+	}
+
+	::System::Void HGCEHPMJLIK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OAAJLEAALKB_HGCEHPMJLIK_OFFSET))(this);
+	}
+};

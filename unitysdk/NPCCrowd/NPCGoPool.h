@@ -6,24 +6,24 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 namespace UnityEngine { class GameObject; }
 
-#define NPCCROWD_NPCGOPOOL_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x15F489E0)
-#define NPCCROWD_NPCGOPOOL_CLEAR_OFFSET UNITYSDK_OFFSET(0x15F48EC0)
-#define NPCCROWD_NPCGOPOOL_INIT_OFFSET UNITYSDK_OFFSET(0x15F487A0)
-#define NPCCROWD_NPCGOPOOL_RELEASE_OFFSET UNITYSDK_OFFSET(0x15F48B90)
-#define NPCCROWD_NPCGOPOOL_RESET_OFFSET UNITYSDK_OFFSET(0x15F48DC0)
-#define NPCCROWD_NPCGOPOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x15F49150)
+#define NPCCROWD_NPCGOPOOL_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x11F6BA70)
+#define NPCCROWD_NPCGOPOOL_CLEAR_OFFSET UNITYSDK_OFFSET(0x11F6BF50)
+#define NPCCROWD_NPCGOPOOL_INIT_OFFSET UNITYSDK_OFFSET(0x11F6B830)
+#define NPCCROWD_NPCGOPOOL_RELEASE_OFFSET UNITYSDK_OFFSET(0x11F6BC20)
+#define NPCCROWD_NPCGOPOOL_RESET_OFFSET UNITYSDK_OFFSET(0x11F6BE50)
+#define NPCCROWD_NPCGOPOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x11F6C1E0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCGoPool_TypeDefinitionIndex = 66798;
+	inline static constexpr unsigned int NPCGoPool_TypeDefinitionIndex = 80647;
 
 	class NPCGoPool : public ::System::Object
 	{
 	public:
 		// static const ::System::String* POOLGONAME; // 0x0
 		// static const ::System::String* POOLRootNAME; // 0x0
-		::UnityEngine::GameObject* root; // 0x10
-		::System::Collections::Generic::Stack_1<::UnityEngine::GameObject*>* goPool; // 0x18
+		::System::Collections::Generic::Stack_1<::UnityEngine::GameObject*>* goPool; // 0x10
+		::UnityEngine::GameObject* root; // 0x18
 		::System::Int32 poolMaxNum; // 0x20
 
 		::System::Void _ctor()

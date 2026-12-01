@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int jvalue_TypeDefinitionIndex = 37940;
+	inline static constexpr unsigned int jvalue_TypeDefinitionIndex = 38858;
 
 	struct alignas(4) jvalue
 	{

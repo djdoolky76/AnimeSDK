@@ -5,9 +5,9 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MONOUIGACHAITEMPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x18F81D50)
+#define MONOUIGACHAITEMPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x12B81870)
 
-inline static constexpr unsigned int MonoUIGachaItemParam_TypeDefinitionIndex = 52936;
+inline static constexpr unsigned int MonoUIGachaItemParam_TypeDefinitionIndex = 62850;
 
 class MonoUIGachaItemParam : public ::UnityEngine::MonoBehaviour
 {

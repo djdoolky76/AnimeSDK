@@ -10,13 +10,13 @@ namespace StateTreeCore { class StateTreeSchema; }
 namespace UnrealTypes { class ScriptStruct; }
 namespace UnrealTypes { template <typename T> class ManagedStructList_1; }
 
-#define STATETREECORE_STATETREELINKER_GET_STATUS_OFFSET UNITYSDK_OFFSET(0x2003C8D0)
-#define STATETREECORE_STATETREELINKER_LINKEXTERNALDATA_1_OFFSET UNITYSDK_OFFSET(0x2003C9E0)
-#define STATETREECORE_STATETREELINKER__CTOR_OFFSET UNITYSDK_OFFSET(0x2003C8E0)
+#define STATETREECORE_STATETREELINKER_GET_STATUS_OFFSET UNITYSDK_OFFSET(0x2170E7A0)
+#define STATETREECORE_STATETREELINKER_LINKEXTERNALDATA_1_OFFSET UNITYSDK_OFFSET(0x2170E8B0)
+#define STATETREECORE_STATETREELINKER__CTOR_OFFSET UNITYSDK_OFFSET(0x2170E7B0)
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeLinker_TypeDefinitionIndex = 31023;
+	inline static constexpr unsigned int StateTreeLinker_TypeDefinitionIndex = 31924;
 
 	class StateTreeLinker : public ::System::Object
 	{

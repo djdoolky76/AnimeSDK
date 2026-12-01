@@ -1,0 +1,33 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/CCOOAGBGKNH_NMBJKILJKPI.h"
+#include "unitysdk/System/Object.h"
+
+class PPKKPJGJIFN;
+
+#define CCOOAGBGKNH_NLJLAIONGEF_FHEPLODIOOK_OFFSET UNITYSDK_OFFSET(0x1424F900)
+#define CCOOAGBGKNH_NLJLAIONGEF_OFBCANJJGBN_OFFSET UNITYSDK_OFFSET(0x1424F990)
+#define CCOOAGBGKNH_NLJLAIONGEF__CTOR_OFFSET UNITYSDK_OFFSET(0x1424F8F0)
+
+inline static constexpr unsigned int CCOOAGBGKNH_NLJLAIONGEF_TypeDefinitionIndex = 84618;
+
+class CCOOAGBGKNH_NLJLAIONGEF : public ::System::Object
+{
+public:
+	::CCOOAGBGKNH_NMBJKILJKPI CGCONFOHBOL; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CCOOAGBGKNH_NLJLAIONGEF__CTOR_OFFSET))(this);
+	}
+
+	::System::Void FHEPLODIOOK(::PPKKPJGJIFN* FMFNCMCILOL)
+	{
+		return ((::System::Void(*)(::PVOID, ::PPKKPJGJIFN*))((::PBYTE)hIl2Cpp + CCOOAGBGKNH_NLJLAIONGEF_FHEPLODIOOK_OFFSET))(this, FMFNCMCILOL);
+	}
+
+	::System::Void OFBCANJJGBN(::PPKKPJGJIFN* FMFNCMCILOL)
+	{
+		return ((::System::Void(*)(::PVOID, ::PPKKPJGJIFN*))((::PBYTE)hIl2Cpp + CCOOAGBGKNH_NLJLAIONGEF_OFBCANJJGBN_OFFSET))(this, FMFNCMCILOL);
+	}
+};

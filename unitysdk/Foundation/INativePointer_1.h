@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int INativePointer_1_TypeDefinitionIndex = 9111;
+	inline static constexpr unsigned int INativePointer_1_TypeDefinitionIndex = 9130;
 
 	template <typename T>
 	class INativePointer_1

@@ -9,20 +9,20 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEROOTMOTIONPROCESSOR_PARALLELJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x633290)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEROOTMOTIONPROCESSOR_PARALLELJOB_EXTRACTROOTMOTION_OFFSET UNITYSDK_OFFSET(0x105F1110)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEROOTMOTIONPROCESSOR_PARALLELJOB_FETCHTRANSFORM_OFFSET UNITYSDK_OFFSET(0x105F0F50)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEROOTMOTIONPROCESSOR_PARALLELJOB_TRYRESOLVEDISPATCHINDEX_OFFSET UNITYSDK_OFFSET(0x105F06B0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEROOTMOTIONPROCESSOR_PARALLELJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x71F4D0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEROOTMOTIONPROCESSOR_PARALLELJOB_EXTRACTROOTMOTION_OFFSET UNITYSDK_OFFSET(0x120B6560)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEROOTMOTIONPROCESSOR_PARALLELJOB_FETCHTRANSFORM_OFFSET UNITYSDK_OFFSET(0x120B63A0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEROOTMOTIONPROCESSOR_PARALLELJOB_TRYRESOLVEDISPATCHINDEX_OFFSET UNITYSDK_OFFSET(0x120B5B00)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_SampleRootMotionProcessor_ParallelJob_TypeDefinitionIndex = 81212;
+	inline static constexpr unsigned int AnimationSubManager_SampleRootMotionProcessor_ParallelJob_TypeDefinitionIndex = 84396;
 
 	struct alignas(4) AnimationSubManager_SampleRootMotionProcessor_ParallelJob
 	{
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_s_sources()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_SampleRootMotionProcessor_ParallelJob_TypeDefinitionIndex)->GetStaticField(0x4B0D0);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_SampleRootMotionProcessor_ParallelJob_TypeDefinitionIndex)->GetStaticField(0x4A0D0);
 		}
 		// static const ::System::Int32 RootMotionParamCount = 0x7; // 0x0
 

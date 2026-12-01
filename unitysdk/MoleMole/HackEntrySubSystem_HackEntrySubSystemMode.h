@@ -3,14 +3,15 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HackEntrySubSystem_HackEntrySubSystemMode_TypeDefinitionIndex = 70995;
+	inline static constexpr unsigned int HackEntrySubSystem_HackEntrySubSystemMode_TypeDefinitionIndex = 53303;
 
 	enum class HackEntrySubSystem_HackEntrySubSystemMode : ::System::Int32
 	{
-		Camera = 1,
-		LittleRobot = 3,
-		GiantMech = 4,
 		Drone = 2,
 		Normal = 0,
+		GiantMech = 4,
+		LittleRobot = 3,
+		Camera = 1,
+		HumanCannon = 5,
 	};
 }

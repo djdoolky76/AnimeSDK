@@ -4,24 +4,24 @@
 
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEC4200)
-#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEC4240)
-#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__8_3_OFFSET UNITYSDK_OFFSET(0x1FEC4250)
+#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20A66A40)
+#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20A66A80)
+#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__8_3_OFFSET UNITYSDK_OFFSET(0x20A66A90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameConflateDialogPopWindowController___c_TypeDefinitionIndex = 94978;
+	inline static constexpr unsigned int UIBallGameConflateDialogPopWindowController___c_TypeDefinitionIndex = 98920;
 
 	class UIBallGameConflateDialogPopWindowController___c : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::Events::UnityAction** StaticGet___9__8_3()
-		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIBallGameConflateDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x52900);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIBallGameConflateDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x52908);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIBallGameConflateDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x563A0);
+		}
+		static ::UnityEngine::Events::UnityAction** StaticGet___9__8_3()
+		{
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIBallGameConflateDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x563A8);
 		}
 
 		static ::System::Void _cctor()

@@ -6,7 +6,7 @@ namespace Foundation::AssetLoadTask { template <typename T> class IAssetLoadComp
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadCompletion_1_TypeDefinitionIndex = 7982;
+	inline static constexpr unsigned int AssetLoadCompletion_1_TypeDefinitionIndex = 8493;
 
 	template <typename T>
 	struct alignas(8) AssetLoadCompletion_1

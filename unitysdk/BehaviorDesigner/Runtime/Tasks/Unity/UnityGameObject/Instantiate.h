@@ -7,23 +7,23 @@ namespace BehaviorDesigner::Runtime { class SharedGameObject; }
 namespace BehaviorDesigner::Runtime { class SharedQuaternion; }
 namespace BehaviorDesigner::Runtime { class SharedVector3; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYGAMEOBJECT_INSTANTIATE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1FB798A0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYGAMEOBJECT_INSTANTIATE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FB79630)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYGAMEOBJECT_INSTANTIATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB79930)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYGAMEOBJECT_INSTANTIATE___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1FB799E0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYGAMEOBJECT_INSTANTIATE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FB79A70)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYGAMEOBJECT_INSTANTIATE_ONRESET_OFFSET UNITYSDK_OFFSET(0x212D2FA0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYGAMEOBJECT_INSTANTIATE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x212D2D30)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYGAMEOBJECT_INSTANTIATE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D3030)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYGAMEOBJECT_INSTANTIATE___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x212D30E0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYGAMEOBJECT_INSTANTIATE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x212D3170)
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::UnityGameObject
 {
-	inline static constexpr unsigned int Instantiate_TypeDefinitionIndex = 33904;
+	inline static constexpr unsigned int Instantiate_TypeDefinitionIndex = 34812;
 
 	class Instantiate : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedGameObject* storeResult; // 0x58
-		::BehaviorDesigner::Runtime::SharedGameObject* targetGameObject; // 0x60
-		::BehaviorDesigner::Runtime::SharedQuaternion* rotation; // 0x68
-		::BehaviorDesigner::Runtime::SharedVector3* position; // 0x70
+		::BehaviorDesigner::Runtime::SharedGameObject* targetGameObject; // 0x58
+		::BehaviorDesigner::Runtime::SharedQuaternion* rotation; // 0x60
+		::BehaviorDesigner::Runtime::SharedVector3* position; // 0x68
+		::BehaviorDesigner::Runtime::SharedGameObject* storeResult; // 0x70
 
 		::System::Void _ctor()
 		{

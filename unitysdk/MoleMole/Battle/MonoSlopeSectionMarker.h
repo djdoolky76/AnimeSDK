@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_BATTLE_MONOSLOPESECTIONMARKER_GET_VALID_OFFSET UNITYSDK_OFFSET(0x11A372D0)
-#define MOLEMOLE_BATTLE_MONOSLOPESECTIONMARKER__CTOR_OFFSET UNITYSDK_OFFSET(0x11A37470)
+#define MOLEMOLE_BATTLE_MONOSLOPESECTIONMARKER_GET_VALID_OFFSET UNITYSDK_OFFSET(0x12335AD0)
+#define MOLEMOLE_BATTLE_MONOSLOPESECTIONMARKER__CTOR_OFFSET UNITYSDK_OFFSET(0x12335C70)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int MonoSlopeSectionMarker_TypeDefinitionIndex = 89786;
+	inline static constexpr unsigned int MonoSlopeSectionMarker_TypeDefinitionIndex = 73312;
 
 	class MonoSlopeSectionMarker : public ::System::Object
 	{

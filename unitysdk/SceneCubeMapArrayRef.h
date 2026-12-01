@@ -4,9 +4,9 @@
 
 namespace UnityEngine { class CubemapArray; }
 
-#define SCENECUBEMAPARRAYREF__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA3EE60)
+#define SCENECUBEMAPARRAYREF__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF64130)
 
-inline static constexpr unsigned int SceneCubeMapArrayRef_TypeDefinitionIndex = 26453;
+inline static constexpr unsigned int SceneCubeMapArrayRef_TypeDefinitionIndex = 27357;
 
 class SceneCubeMapArrayRef : public ::UnityEngine::ScriptableObject
 {

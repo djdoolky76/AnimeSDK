@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Console_TypeDefinitionIndex = 35178;
+	inline static constexpr unsigned int MHYSDKC_Console_TypeDefinitionIndex = 36086;
 
 	class MHYSDKC_Console : public ::System::Object
 	{

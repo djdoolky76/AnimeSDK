@@ -7,7 +7,7 @@ namespace System::Reflection { class MemberInfo; }
 
 namespace LitJson
 {
-	inline static constexpr unsigned int PropertyMetadata_TypeDefinitionIndex = 7867;
+	inline static constexpr unsigned int PropertyMetadata_TypeDefinitionIndex = 8025;
 
 	struct alignas(8) PropertyMetadata
 	{

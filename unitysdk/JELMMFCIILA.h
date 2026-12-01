@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DPIOKDHLOJJ.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class FPIIABKIIMD;
+class HMFKLNIKKFM;
+class KEMNDCBNLLF_FLLJNBMEIHC;
+
+#define JELMMFCIILA_JHGJLEABILH_OFFSET UNITYSDK_OFFSET(0x1486CE00)
+#define JELMMFCIILA_OLFIEBKAHBC_OFFSET UNITYSDK_OFFSET(0x1486CDA0)
+#define JELMMFCIILA_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x1486CCC0)
+#define JELMMFCIILA__CTOR_OFFSET UNITYSDK_OFFSET(0x1486CD50)
+
+inline static constexpr unsigned int JELMMFCIILA_TypeDefinitionIndex = 86820;
+
+class JELMMFCIILA : public ::DPIOKDHLOJJ
+{
+public:
+	::FPIIABKIIMD* GGKHBEPFHOO; // 0x50
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JELMMFCIILA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + JELMMFCIILA_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::System::Void OLFIEBKAHBC(::KEMNDCBNLLF_FLLJNBMEIHC* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KEMNDCBNLLF_FLLJNBMEIHC*))((::PBYTE)hIl2Cpp + JELMMFCIILA_OLFIEBKAHBC_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void JHGJLEABILH(::System::Boolean JHJHKGKICBB)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + JELMMFCIILA_JHGJLEABILH_OFFSET))(this, JHJHKGKICBB);
+	}
+};

@@ -5,19 +5,19 @@
 namespace MoleMole::Config { class ConfigSoundActionGeneral; }
 namespace System::Collections { class IEnumerable; }
 
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_GLOBALVALUE_BRANCHOPERATION__CCTOR_OFFSET UNITYSDK_OFFSET(0x190A6470)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_GLOBALVALUE_BRANCHOPERATION__CTOR_OFFSET UNITYSDK_OFFSET(0x190A6460)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_GLOBALVALUE_BRANCHOPERATION__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D891C90)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_GLOBALVALUE_BRANCHOPERATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D891C80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSoundAction_GlobalValue_BranchOperation_TypeDefinitionIndex = 90875;
+	inline static constexpr unsigned int ConfigSoundAction_GlobalValue_BranchOperation_TypeDefinitionIndex = 78313;
 
 	class ConfigSoundAction_GlobalValue_BranchOperation : public ::System::Object
 	{
 	public:
 		static ::System::Collections::IEnumerable** StaticGet_ops()
 		{
-			return (::System::Collections::IEnumerable**)Il2CppClass::FromTypeDefinitionIndex(ConfigSoundAction_GlobalValue_BranchOperation_TypeDefinitionIndex)->GetStaticField(0x41A60);
+			return (::System::Collections::IEnumerable**)Il2CppClass::FromTypeDefinitionIndex(ConfigSoundAction_GlobalValue_BranchOperation_TypeDefinitionIndex)->GetStaticField(0x52240);
 		}
 		::System::Int32 op; // 0x10
 		::System::Int32 value; // 0x14

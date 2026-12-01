@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Sirenix/OdinInspector/SerializedScriptableObject.h"
 
-#define MOLEMOLE_UTILS_NAPCAMERASEQUENCEDATATABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x13EB2290)
+#define MOLEMOLE_UTILS_NAPCAMERASEQUENCEDATATABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x14E6F980)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int NapCameraSequenceDataTable_TypeDefinitionIndex = 55343;
+	inline static constexpr unsigned int NapCameraSequenceDataTable_TypeDefinitionIndex = 52150;
 
 	class NapCameraSequenceDataTable : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

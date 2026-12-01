@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowChessPieceParticle_TransformType_TypeDefinitionIndex = 83512;
+	inline static constexpr unsigned int UIHollowChessPieceParticle_TransformType_TypeDefinitionIndex = 73555;
 
 	enum class UIHollowChessPieceParticle_TransformType : ::System::Int32
 	{

@@ -4,12 +4,12 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_TASKS_ACTIONS_MOVEAWAY_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1EF585F0)
-#define NODECANVAS_TASKS_ACTIONS_MOVEAWAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF58930)
+#define NODECANVAS_TASKS_ACTIONS_MOVEAWAY_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x20618F90)
+#define NODECANVAS_TASKS_ACTIONS_MOVEAWAY__CTOR_OFFSET UNITYSDK_OFFSET(0x206192D0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int MoveAway_TypeDefinitionIndex = 29553;
+	inline static constexpr unsigned int MoveAway_TypeDefinitionIndex = 31527;
 
 	class MoveAway
 	{

@@ -4,12 +4,12 @@
 #include "unitysdk/System/ReadOnlySpan_1_F48FB86071006F3E.h"
 #include "unitysdk/System/Span_1_9011FAD97750D224.h"
 
-#define FOUNDATION_EXTENSION___HEAP_DETAILS___GET_CHILDREN_OFFSET UNITYSDK_OFFSET(0x1F4745A0)
-#define FOUNDATION_EXTENSION___HEAP_DETAILS___GET_PARENT_OFFSET UNITYSDK_OFFSET(0x1F474590)
+#define FOUNDATION_EXTENSION___HEAP_DETAILS___GET_CHILDREN_OFFSET UNITYSDK_OFFSET(0x20B54610)
+#define FOUNDATION_EXTENSION___HEAP_DETAILS___GET_PARENT_OFFSET UNITYSDK_OFFSET(0x20B54600)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Extension___heap_details_TypeDefinitionIndex = 8906;
+	inline static constexpr unsigned int Extension___heap_details_TypeDefinitionIndex = 9005;
 
 	class Extension___heap_details : public ::System::Object
 	{

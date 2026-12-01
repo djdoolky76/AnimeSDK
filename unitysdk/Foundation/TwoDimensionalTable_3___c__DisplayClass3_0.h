@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TwoDimensionalTable_3___c__DisplayClass3_0_TypeDefinitionIndex = 8479;
+	inline static constexpr unsigned int TwoDimensionalTable_3___c__DisplayClass3_0_TypeDefinitionIndex = 8422;
 
 	template <typename T1, typename T2, typename T3>
 	class TwoDimensionalTable_3___c__DisplayClass3_0 : public ::System::Object

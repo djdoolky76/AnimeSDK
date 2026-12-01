@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS20_1__CTOR_OFFSET UNITYSDK_OFFSET(0x14C93F50)
-#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS20_1__ONUIOPEN_B__3_OFFSET UNITYSDK_OFFSET(0x14C93F60)
+#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS20_1__CTOR_OFFSET UNITYSDK_OFFSET(0x157EBCC0)
+#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS20_1__ONUIOPEN_B__3_OFFSET UNITYSDK_OFFSET(0x157EBCD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityNavigationPageController___c__DisplayClass20_1_TypeDefinitionIndex = 80963;
+	inline static constexpr unsigned int UIMainCityNavigationPageController___c__DisplayClass20_1_TypeDefinitionIndex = 95360;
 
 	template <typename T>
 	class UIMainCityNavigationPageController___c__DisplayClass20_1 : public ::System::Object

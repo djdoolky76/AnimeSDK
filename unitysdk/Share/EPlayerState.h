@@ -3,12 +3,12 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EPlayerState_TypeDefinitionIndex = 10040;
+	inline static constexpr unsigned int EPlayerState_TypeDefinitionIndex = 14880;
 
 	enum class EPlayerState : ::System::Int16
 	{
-		Death = 1,
 		Alive = 0,
 		EnumCount = 2,
+		Death = 1,
 	};
 }

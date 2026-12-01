@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIBRANCHRELCICOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16EB1F90)
-#define MOLEMOLE_UIBRANCHRELCICOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS4_0__INITSORT_B__1_OFFSET UNITYSDK_OFFSET(0x16EB1FA0)
+#define MOLEMOLE_UIBRANCHRELCICOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1945B820)
+#define MOLEMOLE_UIBRANCHRELCICOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS4_0__INITSORT_B__1_OFFSET UNITYSDK_OFFSET(0x1945B830)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBranchRelciCollectWidgetController___c__DisplayClass4_0_TypeDefinitionIndex = 51336;
+	inline static constexpr unsigned int UIBranchRelciCollectWidgetController___c__DisplayClass4_0_TypeDefinitionIndex = 91666;
 
 	class UIBranchRelciCollectWidgetController___c__DisplayClass4_0 : public ::System::Object
 	{

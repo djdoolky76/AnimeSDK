@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NDBGKBBPBHK.h"
+#include "unitysdk/POHFHEDEPIP.h"
+
+template <typename T> class GANPOKIFOBM_1;
+
+#define DINACLBEPGJ_FPNLDGAGPCO_OFFSET UNITYSDK_OFFSET(0x1326F2F0)
+#define DINACLBEPGJ_INFFDFMCNFC_OFFSET UNITYSDK_OFFSET(0x1326F1D0)
+#define DINACLBEPGJ_KOGINABEBLF_OFFSET UNITYSDK_OFFSET(0x1326F1E0)
+#define DINACLBEPGJ_NFDBPJPCBKE_OFFSET UNITYSDK_OFFSET(0x1326F1B0)
+#define DINACLBEPGJ_PNNIEINPGNH_OFFSET UNITYSDK_OFFSET(0x1326F1C0)
+#define DINACLBEPGJ__CTOR_OFFSET UNITYSDK_OFFSET(0x1326F2A0)
+
+inline static constexpr unsigned int DINACLBEPGJ_TypeDefinitionIndex = 96651;
+
+class DINACLBEPGJ
+{
+public:
+	::GANPOKIFOBM_1<::POHFHEDEPIP>* HPCDBAFOKGA; // 0x230
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DINACLBEPGJ__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean NFDBPJPCBKE()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + DINACLBEPGJ_NFDBPJPCBKE_OFFSET))(this);
+	}
+
+	::System::Boolean PNNIEINPGNH()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + DINACLBEPGJ_PNNIEINPGNH_OFFSET))(this);
+	}
+
+	::NDBGKBBPBHK INFFDFMCNFC()
+	{
+		return ((::NDBGKBBPBHK(*)(::PVOID))((::PBYTE)hIl2Cpp + DINACLBEPGJ_INFFDFMCNFC_OFFSET))(this);
+	}
+
+	::GANPOKIFOBM_1<::POHFHEDEPIP>* KOGINABEBLF()
+	{
+		return ((::GANPOKIFOBM_1<::POHFHEDEPIP>*(*)(::PVOID))((::PBYTE)hIl2Cpp + DINACLBEPGJ_KOGINABEBLF_OFFSET))(this);
+	}
+
+	::POHFHEDEPIP FPNLDGAGPCO()
+	{
+		return ((::POHFHEDEPIP(*)(::PVOID))((::PBYTE)hIl2Cpp + DINACLBEPGJ_FPNLDGAGPCO_OFFSET))(this);
+	}
+};

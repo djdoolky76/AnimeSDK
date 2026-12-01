@@ -3,12 +3,12 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EFairyState_TypeDefinitionIndex = 10271;
+	inline static constexpr unsigned int EFairyState_TypeDefinitionIndex = 9437;
 
 	enum class EFairyState : ::System::Byte
 	{
-		Unlock = 0,
 		Close = 1,
+		Unlock = 0,
 		EnumCount = 2,
 	};
 }

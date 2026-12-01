@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputActionState_BindingState_Flags_TypeDefinitionIndex = 31634;
+	inline static constexpr unsigned int InputActionState_BindingState_Flags_TypeDefinitionIndex = 32542;
 
 	enum class InputActionState_BindingState_Flags : ::System::Int32
 	{

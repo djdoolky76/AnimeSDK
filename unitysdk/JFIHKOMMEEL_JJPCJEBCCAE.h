@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NCDBOLPGMJP.h"
+
+class LMFCMMCLHCM;
+class ShaderAniHelp;
+namespace MoleMole { class UIControlCollection; }
+
+#define JFIHKOMMEEL_JJPCJEBCCAE_APMMPNPJLPC_OFFSET UNITYSDK_OFFSET(0x1C3B8AF0)
+#define JFIHKOMMEEL_JJPCJEBCCAE_CCNICFHCBAK_OFFSET UNITYSDK_OFFSET(0x1C3B8A40)
+#define JFIHKOMMEEL_JJPCJEBCCAE_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x1C3B8A50)
+#define JFIHKOMMEEL_JJPCJEBCCAE_NBFCKHODMCN_OFFSET UNITYSDK_OFFSET(0x1C3B8B00)
+#define JFIHKOMMEEL_JJPCJEBCCAE_OODMIOFCNMJ_OFFSET UNITYSDK_OFFSET(0x1C3B8B10)
+#define JFIHKOMMEEL_JJPCJEBCCAE_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x1C3B8980)
+#define JFIHKOMMEEL_JJPCJEBCCAE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C3B8A30)
+
+inline static constexpr unsigned int JFIHKOMMEEL_JJPCJEBCCAE_TypeDefinitionIndex = 56881;
+
+class JFIHKOMMEEL_JJPCJEBCCAE : public ::NCDBOLPGMJP
+{
+public:
+	::ShaderAniHelp* _EGFIKDDCGDK_k__BackingField; // 0x18
+	::ShaderAniHelp* _OIDGPPJLKJD_k__BackingField; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JFIHKOMMEEL_JJPCJEBCCAE__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + JFIHKOMMEEL_JJPCJEBCCAE_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::System::Void CCNICFHCBAK(::ShaderAniHelp* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::ShaderAniHelp*))((::PBYTE)hIl2Cpp + JFIHKOMMEEL_JJPCJEBCCAE_CCNICFHCBAK_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void HLFIANNEPJE(::LMFCMMCLHCM* JHCNJMPAMGC, ::MoleMole::UIControlCollection* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + JFIHKOMMEEL_JJPCJEBCCAE_HLFIANNEPJE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::ShaderAniHelp* APMMPNPJLPC()
+	{
+		return ((::ShaderAniHelp*(*)(::PVOID))((::PBYTE)hIl2Cpp + JFIHKOMMEEL_JJPCJEBCCAE_APMMPNPJLPC_OFFSET))(this);
+	}
+
+	::ShaderAniHelp* NBFCKHODMCN()
+	{
+		return ((::ShaderAniHelp*(*)(::PVOID))((::PBYTE)hIl2Cpp + JFIHKOMMEEL_JJPCJEBCCAE_NBFCKHODMCN_OFFSET))(this);
+	}
+
+	::System::Void OODMIOFCNMJ(::ShaderAniHelp* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::ShaderAniHelp*))((::PBYTE)hIl2Cpp + JFIHKOMMEEL_JJPCJEBCCAE_OODMIOFCNMJ_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

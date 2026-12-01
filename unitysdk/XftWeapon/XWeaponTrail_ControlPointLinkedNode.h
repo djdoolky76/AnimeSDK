@@ -7,20 +7,20 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define XFTWEAPON_XWEAPONTRAIL_CONTROLPOINTLINKEDNODE_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EC81FE0)
-#define XFTWEAPON_XWEAPONTRAIL_CONTROLPOINTLINKEDNODE_GET_OFFSET UNITYSDK_OFFSET(0x1EC78530)
-#define XFTWEAPON_XWEAPONTRAIL_CONTROLPOINTLINKEDNODE_RETURN_OFFSET UNITYSDK_OFFSET(0x1EC77DD0)
-#define XFTWEAPON_XWEAPONTRAIL_CONTROLPOINTLINKEDNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC82080)
+#define XFTWEAPON_XWEAPONTRAIL_CONTROLPOINTLINKEDNODE_CLEAR_OFFSET UNITYSDK_OFFSET(0x203A7160)
+#define XFTWEAPON_XWEAPONTRAIL_CONTROLPOINTLINKEDNODE_GET_OFFSET UNITYSDK_OFFSET(0x2039D100)
+#define XFTWEAPON_XWEAPONTRAIL_CONTROLPOINTLINKEDNODE_RETURN_OFFSET UNITYSDK_OFFSET(0x2039C9A0)
+#define XFTWEAPON_XWEAPONTRAIL_CONTROLPOINTLINKEDNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x203A7200)
 
 namespace XftWeapon
 {
-	inline static constexpr unsigned int XWeaponTrail_ControlPointLinkedNode_TypeDefinitionIndex = 37971;
+	inline static constexpr unsigned int XWeaponTrail_ControlPointLinkedNode_TypeDefinitionIndex = 38890;
 
 	class XWeaponTrail_ControlPointLinkedNode : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* Vertices_List; // 0x10
-		::System::Collections::Generic::List_1<::UnityEngine::Vector2>* UVs_List; // 0x18
+		::System::Collections::Generic::List_1<::UnityEngine::Vector2>* UVs_List; // 0x10
+		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* Vertices_List; // 0x18
 		::System::Collections::Generic::List_1<::UnityEngine::Color>* Colors_List; // 0x20
 
 		::System::Void _ctor()

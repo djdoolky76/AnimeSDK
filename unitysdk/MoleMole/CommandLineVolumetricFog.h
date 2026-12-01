@@ -5,13 +5,13 @@
 
 namespace MoleMole { class VolumetricFogProfileContext; }
 
-#define MOLEMOLE_COMMANDLINEVOLUMETRICFOG_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x131C5FD0)
-#define MOLEMOLE_COMMANDLINEVOLUMETRICFOG_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x131C60E0)
-#define MOLEMOLE_COMMANDLINEVOLUMETRICFOG__CTOR_OFFSET UNITYSDK_OFFSET(0x131C60A0)
+#define MOLEMOLE_COMMANDLINEVOLUMETRICFOG_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x1450E690)
+#define MOLEMOLE_COMMANDLINEVOLUMETRICFOG_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x1450E7A0)
+#define MOLEMOLE_COMMANDLINEVOLUMETRICFOG__CTOR_OFFSET UNITYSDK_OFFSET(0x1450E760)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineVolumetricFog_TypeDefinitionIndex = 82177;
+	inline static constexpr unsigned int CommandLineVolumetricFog_TypeDefinitionIndex = 94190;
 
 	class CommandLineVolumetricFog
 	{
@@ -23,14 +23,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEVOLUMETRICFOG__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineVolumetricFog* ALEKEEINDAO(::MoleMole::VolumetricFogProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineVolumetricFog* ICBKMNGPBJL(::MoleMole::VolumetricFogProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineVolumetricFog*(*)(::PVOID, ::MoleMole::VolumetricFogProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEVOLUMETRICFOG_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineVolumetricFog*(*)(::PVOID, ::MoleMole::VolumetricFogProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEVOLUMETRICFOG_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::VolumetricFogProfileContext* PMKOMFHNKOE(::MoleMole::VolumetricFogProfileContext* LJBPECKCCEA)
+		::MoleMole::VolumetricFogProfileContext* PEPACCOCMBP(::MoleMole::VolumetricFogProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::VolumetricFogProfileContext*(*)(::PVOID, ::MoleMole::VolumetricFogProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEVOLUMETRICFOG_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::VolumetricFogProfileContext*(*)(::PVOID, ::MoleMole::VolumetricFogProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEVOLUMETRICFOG_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FILNFMCNCFE;
+class EFDJPODAPIJ;
 namespace MoleMole { class UIRidusGotBooChangeClothPageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIRIDUSGOTBOOCHANGECLOTHPAGECONTROLLER___C__DISPLAYCLASS74_0__CTOR_OFFSET UNITYSDK_OFFSET(0x147FF720)
-#define MOLEMOLE_UIRIDUSGOTBOOCHANGECLOTHPAGECONTROLLER___C__DISPLAYCLASS74_0__REFRESHBUDDYRT_B__1_OFFSET UNITYSDK_OFFSET(0x147FF730)
+#define MOLEMOLE_UIRIDUSGOTBOOCHANGECLOTHPAGECONTROLLER___C__DISPLAYCLASS74_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18217910)
+#define MOLEMOLE_UIRIDUSGOTBOOCHANGECLOTHPAGECONTROLLER___C__DISPLAYCLASS74_0__REFRESHBUDDYRT_B__1_OFFSET UNITYSDK_OFFSET(0x18217920)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRidusGotBooChangeClothPageController___c__DisplayClass74_0_TypeDefinitionIndex = 62993;
+	inline static constexpr unsigned int UIRidusGotBooChangeClothPageController___c__DisplayClass74_0_TypeDefinitionIndex = 48398;
 
 	class UIRidusGotBooChangeClothPageController___c__DisplayClass74_0 : public ::System::Object
 	{
 	public:
-		::FILNFMCNCFE* rawImage; // 0x10
-		::MoleMole::UIRidusGotBooChangeClothPageController* __4__this; // 0x18
+		::MoleMole::UIRidusGotBooChangeClothPageController* __4__this; // 0x10
+		::EFDJPODAPIJ* rawImage; // 0x18
 		::System::Action* __9__1; // 0x20
 		::System::Int32 monsterID; // 0x28
 

@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int BehaviorManager_BehaviorAsyncLoadMode_TypeDefinitionIndex = 33401;
+	inline static constexpr unsigned int BehaviorManager_BehaviorAsyncLoadMode_TypeDefinitionIndex = 34309;
 
 	enum class BehaviorManager_BehaviorAsyncLoadMode : ::System::Int32
 	{

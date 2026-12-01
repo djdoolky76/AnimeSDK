@@ -5,7 +5,7 @@ namespace Foundation::AssetLoadTask { template <typename T> class AssetLoadTaskR
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadTaskRunNodeEdgeOperation_1_TypeDefinitionIndex = 8196;
+	inline static constexpr unsigned int AssetLoadTaskRunNodeEdgeOperation_1_TypeDefinitionIndex = 7843;
 
 	template <typename T>
 	class AssetLoadTaskRunNodeEdgeOperation_1

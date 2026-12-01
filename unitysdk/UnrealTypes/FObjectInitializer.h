@@ -8,7 +8,7 @@ namespace UnrealTypes { class Object; }
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int FObjectInitializer_TypeDefinitionIndex = 27766;
+	inline static constexpr unsigned int FObjectInitializer_TypeDefinitionIndex = 28660;
 
 	struct alignas(8) FObjectInitializer
 	{

@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigColor_TypeDefinitionIndex = 70984;
+	inline static constexpr unsigned int ConfigColor_TypeDefinitionIndex = 93869;
 
 	struct alignas(4) ConfigColor
 	{

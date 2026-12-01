@@ -3,7 +3,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int IEcsComponentTask_TypeDefinitionIndex = 35945;
+	inline static constexpr unsigned int IEcsComponentTask_TypeDefinitionIndex = 36874;
 
 	class IEcsComponentTask
 	{

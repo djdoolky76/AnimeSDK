@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDCOLOR_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1F9CD670)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CD740)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDCOLOR_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x2115C170)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x2115C240)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedColor_TypeDefinitionIndex = 33460;
+	inline static constexpr unsigned int SharedColor_TypeDefinitionIndex = 34368;
 
 	class SharedColor
 	{

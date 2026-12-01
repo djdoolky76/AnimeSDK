@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FINBKLLLFJO_KKHOJENCKFM.h"
+#include "unitysdk/MoleMole/Config/ValueCompareType.h"
+
+#define EDOAHBGKLCJ_DADOHPOHGJH_ABGLLPLGDCC_OFFSET UNITYSDK_OFFSET(0x1DCAA670)
+#define EDOAHBGKLCJ_DADOHPOHGJH_BMNLNCEPPHL_OFFSET UNITYSDK_OFFSET(0x1DCAA280)
+#define EDOAHBGKLCJ_DADOHPOHGJH_COOGBFAIECB_OFFSET UNITYSDK_OFFSET(0x1DCAA4B0)
+#define EDOAHBGKLCJ_DADOHPOHGJH_HHBAKEHKMJB_OFFSET UNITYSDK_OFFSET(0x1DCAA550)
+#define EDOAHBGKLCJ_DADOHPOHGJH_JMFNMPFMHNM_OFFSET UNITYSDK_OFFSET(0x1DCAA2F0)
+#define EDOAHBGKLCJ_DADOHPOHGJH__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCAA270)
+
+inline static constexpr unsigned int EDOAHBGKLCJ_DADOHPOHGJH_TypeDefinitionIndex = 89225;
+
+class EDOAHBGKLCJ_DADOHPOHGJH : public ::FINBKLLLFJO_KKHOJENCKFM
+{
+public:
+	::MoleMole::Config::ValueCompareType ILHONODEILJ; // 0x28
+	::System::Int32 JHLLCAGKPOI; // 0x2C
+
+	::System::Void _ctor(::MoleMole::Config::ValueCompareType CDBBHCDIIOA, ::System::Int32 CLNKOJJBIHM)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::Config::ValueCompareType, ::System::Int32))((::PBYTE)hIl2Cpp + EDOAHBGKLCJ_DADOHPOHGJH__CTOR_OFFSET))(this, CDBBHCDIIOA, CLNKOJJBIHM);
+	}
+
+	::System::Int32 BMNLNCEPPHL()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + EDOAHBGKLCJ_DADOHPOHGJH_BMNLNCEPPHL_OFFSET))(this);
+	}
+
+	::System::Void COOGBFAIECB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EDOAHBGKLCJ_DADOHPOHGJH_COOGBFAIECB_OFFSET))(this);
+	}
+
+	::System::Boolean JMFNMPFMHNM()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EDOAHBGKLCJ_DADOHPOHGJH_JMFNMPFMHNM_OFFSET))(this);
+	}
+
+	::System::Void HHBAKEHKMJB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EDOAHBGKLCJ_DADOHPOHGJH_HHBAKEHKMJB_OFFSET))(this);
+	}
+
+	::System::Int32 ABGLLPLGDCC()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + EDOAHBGKLCJ_DADOHPOHGJH_ABGLLPLGDCC_OFFSET))(this);
+	}
+};

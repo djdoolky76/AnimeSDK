@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int TouchPhase_TypeDefinitionIndex = 31746;
+	inline static constexpr unsigned int TouchPhase_TypeDefinitionIndex = 32654;
 
 	enum class TouchPhase : ::System::Int32
 	{

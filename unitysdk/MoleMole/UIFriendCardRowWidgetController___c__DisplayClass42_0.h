@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIFriendCardRowWidgetController; }
 
-#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS42_0__BINDHEADPORTRAITCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1AFFA000)
-#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1AFF9FF0)
+#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS42_0__BINDHEADPORTRAITCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1D37E890)
+#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D37E880)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendCardRowWidgetController___c__DisplayClass42_0_TypeDefinitionIndex = 76303;
+	inline static constexpr unsigned int UIFriendCardRowWidgetController___c__DisplayClass42_0_TypeDefinitionIndex = 60291;
 
 	class UIFriendCardRowWidgetController___c__DisplayClass42_0 : public ::System::Object
 	{

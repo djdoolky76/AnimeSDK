@@ -5,12 +5,12 @@
 
 namespace NPCCrowd::Ability { class NPCAbilityRuntimeData; }
 
-#define NPCCROWD_ABILITY_NPCABILITYPATHFOLLOWNODEAPPLYPROCESSOR_EXECUTE_OFFSET UNITYSDK_OFFSET(0x10693930)
-#define NPCCROWD_ABILITY_NPCABILITYPATHFOLLOWNODEAPPLYPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x10693B20)
+#define NPCCROWD_ABILITY_NPCABILITYPATHFOLLOWNODEAPPLYPROCESSOR_EXECUTE_OFFSET UNITYSDK_OFFSET(0x117EFEE0)
+#define NPCCROWD_ABILITY_NPCABILITYPATHFOLLOWNODEAPPLYPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x117F00C0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityPathFollowNodeApplyProcessor_TypeDefinitionIndex = 67966;
+	inline static constexpr unsigned int NPCAbilityPathFollowNodeApplyProcessor_TypeDefinitionIndex = 75292;
 
 	class NPCAbilityPathFollowNodeApplyProcessor : public ::System::Object
 	{

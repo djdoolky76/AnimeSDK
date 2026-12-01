@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/GraphicSettingProfileContextBase.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/MirrorReflectionQuality.h"
 
-#define MOLEMOLE_MIRRORREFLECTIONPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12B54FE0)
+#define MOLEMOLE_MIRRORREFLECTIONPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14F0AED0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MirrorReflectionProfileContext_TypeDefinitionIndex = 71921;
+	inline static constexpr unsigned int MirrorReflectionProfileContext_TypeDefinitionIndex = 57651;
 
 	class MirrorReflectionProfileContext : public ::MoleMole::GraphicSettingProfileContextBase
 	{

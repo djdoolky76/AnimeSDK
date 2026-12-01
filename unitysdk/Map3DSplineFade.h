@@ -6,38 +6,38 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define MAP3DSPLINEFADE_GETWORLDPOSITION_OFFSET UNITYSDK_OFFSET(0x18B60C20)
-#define MAP3DSPLINEFADE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x18B60A20)
-#define MAP3DSPLINEFADE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x18B603F0)
-#define MAP3DSPLINEFADE_REFRESHCACHEDCENTERS_OFFSET UNITYSDK_OFFSET(0x18B60540)
-#define MAP3DSPLINEFADE_UPDATE_OFFSET UNITYSDK_OFFSET(0x18B60AE0)
-#define MAP3DSPLINEFADE__CCTOR_OFFSET UNITYSDK_OFFSET(0x18B60E40)
-#define MAP3DSPLINEFADE__CTOR_OFFSET UNITYSDK_OFFSET(0x18B60DF0)
+#define MAP3DSPLINEFADE_GETWORLDPOSITION_OFFSET UNITYSDK_OFFSET(0x15695760)
+#define MAP3DSPLINEFADE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x15695560)
+#define MAP3DSPLINEFADE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x15694F20)
+#define MAP3DSPLINEFADE_REFRESHCACHEDCENTERS_OFFSET UNITYSDK_OFFSET(0x15695070)
+#define MAP3DSPLINEFADE_UPDATE_OFFSET UNITYSDK_OFFSET(0x15695620)
+#define MAP3DSPLINEFADE__CCTOR_OFFSET UNITYSDK_OFFSET(0x15695980)
+#define MAP3DSPLINEFADE__CTOR_OFFSET UNITYSDK_OFFSET(0x15695930)
 
-inline static constexpr unsigned int Map3DSplineFade_TypeDefinitionIndex = 54025;
+inline static constexpr unsigned int Map3DSplineFade_TypeDefinitionIndex = 95006;
 
 class Map3DSplineFade : public ::UnityEngine::MonoBehaviour
 {
 public:
-	static ::UnityEngine::Transform** StaticGet_CachedCenter2()
-	{
-		return (::UnityEngine::Transform**)Il2CppClass::FromTypeDefinitionIndex(Map3DSplineFade_TypeDefinitionIndex)->GetStaticField(0x46B50);
-	}
 	static ::UnityEngine::Transform** StaticGet_CachedCenter1()
 	{
-		return (::UnityEngine::Transform**)Il2CppClass::FromTypeDefinitionIndex(Map3DSplineFade_TypeDefinitionIndex)->GetStaticField(0x46B58);
+		return (::UnityEngine::Transform**)Il2CppClass::FromTypeDefinitionIndex(Map3DSplineFade_TypeDefinitionIndex)->GetStaticField(0x4F730);
 	}
 	static ::System::Collections::Generic::List_1<::Map3DSplineFade*>** StaticGet_Instances()
 	{
-		return (::System::Collections::Generic::List_1<::Map3DSplineFade*>**)Il2CppClass::FromTypeDefinitionIndex(Map3DSplineFade_TypeDefinitionIndex)->GetStaticField(0x46B60);
+		return (::System::Collections::Generic::List_1<::Map3DSplineFade*>**)Il2CppClass::FromTypeDefinitionIndex(Map3DSplineFade_TypeDefinitionIndex)->GetStaticField(0x4F738);
 	}
-	static ::System::Int32* StaticGet_Map3DSphericalFadeCenter1()
+	static ::UnityEngine::Transform** StaticGet_CachedCenter2()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Map3DSplineFade_TypeDefinitionIndex)->GetStaticField(0x10500);
+		return (::UnityEngine::Transform**)Il2CppClass::FromTypeDefinitionIndex(Map3DSplineFade_TypeDefinitionIndex)->GetStaticField(0x4F740);
 	}
 	static ::System::Int32* StaticGet_Map3DSphericalFadeCenter2()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Map3DSplineFade_TypeDefinitionIndex)->GetStaticField(0x10504);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Map3DSplineFade_TypeDefinitionIndex)->GetStaticField(0x13530);
+	}
+	static ::System::Int32* StaticGet_Map3DSphericalFadeCenter1()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Map3DSplineFade_TypeDefinitionIndex)->GetStaticField(0x13534);
 	}
 
 	::System::Void _ctor()

@@ -1,33 +1,33 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HEKAJBHGPBN.h"
+#include "unitysdk/EIHLDCICMEO.h"
 #include "unitysdk/MoleMole/Config/ConfigPatrolPoint.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace MoleMole::Config { class ConfigStreamGamePatrolReachedAction; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1A766450)
-#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1A767840)
-#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1A766B70)
-#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_IAEALJJMOKA_OFFSET UNITYSDK_OFFSET(0x1A7678A0)
-#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_PDHKICNJNGG_OFFSET UNITYSDK_OFFSET(0x1A766BF0)
-#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1A767D40)
+#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1BEA33C0)
+#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x1BEA4820)
+#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BEA47C0)
+#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1BEA3AF0)
+#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x1BEA3B70)
+#define MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEA4CC0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPatrolPointSet_TypeDefinitionIndex = 88548;
+	inline static constexpr unsigned int ConfigPatrolPointSet_TypeDefinitionIndex = 48077;
 
 	class ConfigPatrolPointSet : public ::System::Object
 	{
 	public:
 		::System::String* SetId; // 0x10
-		::HEKAJBHGPBN PatrolMode; // 0x18
+		::EIHLDCICMEO PatrolMode; // 0x18
 		::System::Boolean UseNavMesh; // 0x1C
 		::System::Byte _padding0[0x3];
 		::System::Single TurnSpeed; // 0x20
@@ -41,29 +41,29 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET__CTOR_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* NLKHAICJJAL, ::System::String* GLBEOLEENIJ)
+		::System::Void ExposeMember(::MLPHJKCMKPO* JAJDJOIBPFL, ::System::String* AHACOFHLAOL)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_EXPOSEMEMBER_OFFSET))(this, NLKHAICJJAL, GLBEOLEENIJ);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_EXPOSEMEMBER_OFFSET))(this, JAJDJOIBPFL, AHACOFHLAOL);
 		}
 
-		::System::Boolean FromFlx(::FlexBuffers::FlxValue HHIJHDFHPOI)
+		::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_FROMFLX_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_FROMFLX_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_FROMBINARY_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 
-		::System::Boolean PDHKICNJNGG(::FlexBuffers::FlxMap HHIJHDFHPOI)
+		::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_PDHKICNJNGG_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean IAEALJJMOKA(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_IAEALJJMOKA_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPATROLPOINTSET_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 	};
 }

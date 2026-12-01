@@ -7,12 +7,12 @@ namespace MiHoYo::SDK::Win { class LoginManager; }
 namespace MiHoYo::SDK::Win { class TapTapToken; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS105_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D86A570)
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS105_0__SHOWTAPTAPLOGINVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1D86A580)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS105_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF331A0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS105_0__SHOWTAPTAPLOGINVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1EF331B0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass105_0_TypeDefinitionIndex = 20758;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass105_0_TypeDefinitionIndex = 21352;
 
 	class LoginManager___c__DisplayClass105_0 : public ::System::Object
 	{

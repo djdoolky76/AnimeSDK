@@ -6,13 +6,13 @@ namespace RootMotion::FinalIK { class IKSolverLookAt_LookAtBone; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Transform; }
 
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11FC2810)
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS33_0__ENABLEIKCOMPONENT_B__0_OFFSET UNITYSDK_OFFSET(0x11FC2820)
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS33_0__ENABLEIKCOMPONENT_B__2_OFFSET UNITYSDK_OFFSET(0x11FC2A20)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1290F3C0)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS33_0__ENABLEIKCOMPONENT_B__0_OFFSET UNITYSDK_OFFSET(0x1290F3D0)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS33_0__ENABLEIKCOMPONENT_B__2_OFFSET UNITYSDK_OFFSET(0x1290F5D0)
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int NPCCrowdAvatarManager___c__DisplayClass33_0_TypeDefinitionIndex = 61117;
+	inline static constexpr unsigned int NPCCrowdAvatarManager___c__DisplayClass33_0_TypeDefinitionIndex = 89250;
 
 	class NPCCrowdAvatarManager___c__DisplayClass33_0 : public ::System::Object
 	{

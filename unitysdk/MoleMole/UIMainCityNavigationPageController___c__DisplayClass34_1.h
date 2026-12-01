@@ -4,12 +4,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS34_1__CTOR_OFFSET UNITYSDK_OFFSET(0x15D0CF20)
-#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS34_1__SELECTAREA_B__1_OFFSET UNITYSDK_OFFSET(0x15D0CF30)
+#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS34_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1B77A980)
+#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS34_1__SELECTAREA_B__1_OFFSET UNITYSDK_OFFSET(0x1B77A990)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityNavigationPageController___c__DisplayClass34_1_TypeDefinitionIndex = 80965;
+	inline static constexpr unsigned int UIMainCityNavigationPageController___c__DisplayClass34_1_TypeDefinitionIndex = 95362;
 
 	template <typename T>
 	class UIMainCityNavigationPageController___c__DisplayClass34_1 : public ::System::Object

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/BaseRedDotRecord.h"
 
-#define MOLEMOLE_ACTIVITYREDDOTWEBLINKRECORD_GET_RECORDVERSION_OFFSET UNITYSDK_OFFSET(0x19216FE0)
-#define MOLEMOLE_ACTIVITYREDDOTWEBLINKRECORD__CTOR_OFFSET UNITYSDK_OFFSET(0x19216FF0)
+#define MOLEMOLE_ACTIVITYREDDOTWEBLINKRECORD_GET_RECORDVERSION_OFFSET UNITYSDK_OFFSET(0x1492E050)
+#define MOLEMOLE_ACTIVITYREDDOTWEBLINKRECORD__CTOR_OFFSET UNITYSDK_OFFSET(0x1492E060)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityRedDotWeblinkRecord_TypeDefinitionIndex = 41582;
+	inline static constexpr unsigned int ActivityRedDotWeblinkRecord_TypeDefinitionIndex = 87382;
 
 	class ActivityRedDotWeblinkRecord : public ::MoleMole::BaseRedDotRecord
 	{

@@ -6,9 +6,9 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Text { class StringBuilder; }
 
-#define SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE_ADDKEYHASH_OFFSET UNITYSDK_OFFSET(0x1E714CE0)
-#define SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE_GET_DATATYPE_OFFSET UNITYSDK_OFFSET(0x1E714CC0)
-#define SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E714CB0)
+#define SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE_ADDKEYHASH_OFFSET UNITYSDK_OFFSET(0x1FE852D0)
+#define SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE_GET_DATATYPE_OFFSET UNITYSDK_OFFSET(0x1FE852B0)
+#define SYSTEM_XML_SERIALIZATION_XMLTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE852A0)
 
 namespace System::Xml::Serialization
 {
@@ -17,8 +17,8 @@ namespace System::Xml::Serialization
 	class XmlTextAttribute : public ::System::Attribute
 	{
 	public:
-		::System::Type* type; // 0x10
-		::System::String* dataType; // 0x18
+		::System::String* dataType; // 0x10
+		::System::Type* type; // 0x18
 
 		::System::Void _ctor()
 		{

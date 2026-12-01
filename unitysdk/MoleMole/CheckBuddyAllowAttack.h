@@ -6,14 +6,14 @@
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_CHECKBUDDYALLOWATTACK_CHECKCONDITION_OFFSET UNITYSDK_OFFSET(0x19089350)
-#define MOLEMOLE_CHECKBUDDYALLOWATTACK_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x19089100)
-#define MOLEMOLE_CHECKBUDDYALLOWATTACK__CTOR_OFFSET UNITYSDK_OFFSET(0x19089550)
-#define MOLEMOLE_CHECKBUDDYALLOWATTACK___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x190895F0)
+#define MOLEMOLE_CHECKBUDDYALLOWATTACK_CHECKCONDITION_OFFSET UNITYSDK_OFFSET(0x14F9D3E0)
+#define MOLEMOLE_CHECKBUDDYALLOWATTACK_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14F9D190)
+#define MOLEMOLE_CHECKBUDDYALLOWATTACK__CTOR_OFFSET UNITYSDK_OFFSET(0x14F9D5E0)
+#define MOLEMOLE_CHECKBUDDYALLOWATTACK___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14F9D680)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CheckBuddyAllowAttack_TypeDefinitionIndex = 78616;
+	inline static constexpr unsigned int CheckBuddyAllowAttack_TypeDefinitionIndex = 54459;
 
 	class CheckBuddyAllowAttack : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{
@@ -21,9 +21,9 @@ namespace MoleMole
 		::System::String* ExtraTargetSharedValName; // 0x50
 		::System::String* TargetSharedValName; // 0x58
 		::System::Int32 CheckNum; // 0x60
-		::System::Boolean UseExtraCondition; // 0x64
+		::System::Int32 TargetSharedValValue; // 0x64
+		::System::Boolean UseExtraCondition; // 0x68
 		::System::Byte _padding0[0x3];
-		::System::Int32 TargetSharedValValue; // 0x68
 		::System::Int32 ExtraTargetSharedValValue; // 0x6C
 
 		::System::Void _ctor()

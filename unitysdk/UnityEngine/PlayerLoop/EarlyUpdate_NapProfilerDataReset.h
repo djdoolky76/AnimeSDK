@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_NapProfilerDataReset_TypeDefinitionIndex = 5540;
+	inline static constexpr unsigned int EarlyUpdate_NapProfilerDataReset_TypeDefinitionIndex = 5543;
 
 	struct alignas(4) EarlyUpdate_NapProfilerDataReset
 	{

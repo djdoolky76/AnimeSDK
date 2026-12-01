@@ -6,11 +6,11 @@ namespace Foundation { class VersionFileInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CDNCONFIGEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x163E1D40)
+#define MOLEMOLE_CDNCONFIGEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x175C4AA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CDNConfigExtension_TypeDefinitionIndex = 80924;
+	inline static constexpr unsigned int CDNConfigExtension_TypeDefinitionIndex = 85735;
 
 	class CDNConfigExtension : public ::System::Object
 	{

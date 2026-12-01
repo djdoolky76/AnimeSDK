@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_BACKFLOWLOCALDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x174BE800)
+#define MOLEMOLE_BACKFLOWLOCALDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x159E1820)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BackFlowLocalData_TypeDefinitionIndex = 51435;
+	inline static constexpr unsigned int BackFlowLocalData_TypeDefinitionIndex = 77278;
 
 	class BackFlowLocalData : public ::System::Object
 	{

@@ -5,19 +5,19 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define NPCCROWD_ABILITY_INTERACTSLOT_ONRELEASED_OFFSET UNITYSDK_OFFSET(0x115B45C0)
-#define NPCCROWD_ABILITY_INTERACTSLOT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x115B45A0)
-#define NPCCROWD_ABILITY_INTERACTSLOT__CTOR_OFFSET UNITYSDK_OFFSET(0x115B4590)
+#define NPCCROWD_ABILITY_INTERACTSLOT_ONRELEASED_OFFSET UNITYSDK_OFFSET(0xF096B50)
+#define NPCCROWD_ABILITY_INTERACTSLOT__CTOR_1_OFFSET UNITYSDK_OFFSET(0xF096B30)
+#define NPCCROWD_ABILITY_INTERACTSLOT__CTOR_OFFSET UNITYSDK_OFFSET(0xF096B20)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int InteractSlot_TypeDefinitionIndex = 46796;
+	inline static constexpr unsigned int InteractSlot_TypeDefinitionIndex = 87719;
 
 	class InteractSlot : public ::System::Object
 	{
 	public:
-		::NPCCrowd::Ability::SlotState state; // 0x10
-		::UnityEngine::Quaternion rotation; // 0x14
+		::UnityEngine::Quaternion rotation; // 0x10
+		::NPCCrowd::Ability::SlotState state; // 0x20
 		::UnityEngine::Vector3 position; // 0x24
 
 		::System::Void _ctor()

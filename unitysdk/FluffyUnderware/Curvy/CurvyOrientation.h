@@ -3,12 +3,12 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvyOrientation_TypeDefinitionIndex = 37650;
+	inline static constexpr unsigned int CurvyOrientation_TypeDefinitionIndex = 38565;
 
 	enum class CurvyOrientation : ::System::Int32
 	{
-		None = 0,
 		Static = 2,
 		Dynamic = 1,
+		None = 0,
 	};
 }

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define NAPSTREAMING_NAPSTREAMINGVIEWPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x15FB91B0)
+#define NAPSTREAMING_NAPSTREAMINGVIEWPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x136B5C10)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int NapStreamingViewport_TypeDefinitionIndex = 43986;
+	inline static constexpr unsigned int NapStreamingViewport_TypeDefinitionIndex = 50061;
 
 	class NapStreamingViewport : public ::UnityEngine::MonoBehaviour
 	{

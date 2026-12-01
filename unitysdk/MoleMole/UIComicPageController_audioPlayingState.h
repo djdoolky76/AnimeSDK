@@ -4,20 +4,19 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UICOMICPAGECONTROLLER_AUDIOPLAYINGSTATE_RESET_OFFSET UNITYSDK_OFFSET(0x196761A0)
-#define MOLEMOLE_UICOMICPAGECONTROLLER_AUDIOPLAYINGSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x19676200)
+#define MOLEMOLE_UICOMICPAGECONTROLLER_AUDIOPLAYINGSTATE_RESET_OFFSET UNITYSDK_OFFSET(0x1C45C1B0)
+#define MOLEMOLE_UICOMICPAGECONTROLLER_AUDIOPLAYINGSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C45C210)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIComicPageController_audioPlayingState_TypeDefinitionIndex = 84220;
+	inline static constexpr unsigned int UIComicPageController_audioPlayingState_TypeDefinitionIndex = 72472;
 
 	class UIComicPageController_audioPlayingState : public ::System::Object
 	{
 	public:
 		::System::String* audioKey; // 0x10
-		::System::Boolean isFinish; // 0x18
-		::System::Byte _padding0[0x3];
-		::System::UInt32 audioPendingID; // 0x1C
+		::System::UInt32 audioPendingID; // 0x18
+		::System::Boolean isFinish; // 0x1C
 
 		::System::Void _ctor()
 		{

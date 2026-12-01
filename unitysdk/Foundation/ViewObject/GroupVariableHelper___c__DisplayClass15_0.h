@@ -2,19 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IHNJCJPPBIH;
-namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+class GCCBMFNPMJD;
+namespace Foundation::ViewObject { class GroupVariableHelper; }
 
-#define FOUNDATION_VIEWOBJECT_GROUPVARIABLEHELPER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x10ED7930)
+#define FOUNDATION_VIEWOBJECT_GROUPVARIABLEHELPER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C7E7860)
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int GroupVariableHelper___c__DisplayClass15_0_TypeDefinitionIndex = 41717;
+	inline static constexpr unsigned int GroupVariableHelper___c__DisplayClass15_0_TypeDefinitionIndex = 94930;
 
 	class GroupVariableHelper___c__DisplayClass15_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::IHNJCJPPBIH*>* msgMap; // 0x10
+		::Foundation::ViewObject::GroupVariableHelper* __4__this; // 0x10
+		::GCCBMFNPMJD* reason; // 0x18
 
 		::System::Void _ctor()
 		{

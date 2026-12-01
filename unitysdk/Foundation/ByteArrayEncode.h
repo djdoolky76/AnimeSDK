@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_BYTEARRAYENCODE_FROMNUMBER_OFFSET UNITYSDK_OFFSET(0x1F3A3ED0)
-#define FOUNDATION_BYTEARRAYENCODE_TONUMBER_OFFSET UNITYSDK_OFFSET(0x1F3A3FB0)
-#define FOUNDATION_BYTEARRAYENCODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3A40B0)
+#define FOUNDATION_BYTEARRAYENCODE_FROMNUMBER_OFFSET UNITYSDK_OFFSET(0x20AAA4C0)
+#define FOUNDATION_BYTEARRAYENCODE_TONUMBER_OFFSET UNITYSDK_OFFSET(0x20AAA5A0)
+#define FOUNDATION_BYTEARRAYENCODE__CTOR_OFFSET UNITYSDK_OFFSET(0x20AAA6A0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ByteArrayEncode_TypeDefinitionIndex = 8243;
+	inline static constexpr unsigned int ByteArrayEncode_TypeDefinitionIndex = 8252;
 
 	class ByteArrayEncode : public ::System::Object
 	{

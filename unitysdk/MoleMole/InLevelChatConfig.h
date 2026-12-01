@@ -3,17 +3,17 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_INLEVELCHATCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x1432DBC0)
+#define MOLEMOLE_INLEVELCHATCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x13197060)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int InLevelChatConfig_TypeDefinitionIndex = 56861;
+	inline static constexpr unsigned int InLevelChatConfig_TypeDefinitionIndex = 70707;
 
 	struct alignas(4) InLevelChatConfig
 	{
 		static ::MoleMole::InLevelChatConfig* StaticGet_Fallback()
 		{
-			return (::MoleMole::InLevelChatConfig*)Il2CppClass::FromTypeDefinitionIndex(InLevelChatConfig_TypeDefinitionIndex)->GetStaticField(0xC0A0);
+			return (::MoleMole::InLevelChatConfig*)Il2CppClass::FromTypeDefinitionIndex(InLevelChatConfig_TypeDefinitionIndex)->GetStaticField(0xD550);
 		}
 		::UnityEngine::Vector3 ChatEntityOffset; // 0x10
 

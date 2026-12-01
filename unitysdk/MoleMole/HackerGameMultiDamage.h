@@ -5,12 +5,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_HACKERGAMEMULTIDAMAGE_APPLY_OFFSET UNITYSDK_OFFSET(0x11922830)
-#define MOLEMOLE_HACKERGAMEMULTIDAMAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x119229D0)
+#define MOLEMOLE_HACKERGAMEMULTIDAMAGE_APPLY_OFFSET UNITYSDK_OFFSET(0x16E68570)
+#define MOLEMOLE_HACKERGAMEMULTIDAMAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E68710)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HackerGameMultiDamage_TypeDefinitionIndex = 84151;
+	inline static constexpr unsigned int HackerGameMultiDamage_TypeDefinitionIndex = 57600;
 
 	class HackerGameMultiDamage : public ::MoleMole::HackerGameBaseDamage
 	{

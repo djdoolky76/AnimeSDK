@@ -3,7 +3,7 @@
 
 namespace MoleMole::MiniGame::TartarusHounds
 {
-	inline static constexpr unsigned int MonoMatTextureOffSetUpdater_UpdateOffsetMethod_TypeDefinitionIndex = 89219;
+	inline static constexpr unsigned int MonoMatTextureOffSetUpdater_UpdateOffsetMethod_TypeDefinitionIndex = 46214;
 
 	enum class MonoMatTextureOffSetUpdater_UpdateOffsetMethod : ::System::Int32
 	{

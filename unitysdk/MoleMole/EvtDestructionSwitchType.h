@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EvtDestructionSwitchType_TypeDefinitionIndex = 48338;
+	inline static constexpr unsigned int EvtDestructionSwitchType_TypeDefinitionIndex = 55901;
 
 	enum class EvtDestructionSwitchType : ::System::Int32
 	{
-		Die = 2,
 		ExitStatus = 0,
+		Die = 2,
 		EnterStatus = 1,
 	};
 }

@@ -5,11 +5,11 @@
 namespace MoleMole::GalGame { class GalSwitchPoseRelatedParam; }
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_GALSWITCHPOSEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x180EB610)
+#define MOLEMOLE_GALGAME_GALSWITCHPOSEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD37180)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalSwitchPoseData_TypeDefinitionIndex = 63461;
+	inline static constexpr unsigned int GalSwitchPoseData_TypeDefinitionIndex = 83384;
 
 	class GalSwitchPoseData : public ::System::Object
 	{

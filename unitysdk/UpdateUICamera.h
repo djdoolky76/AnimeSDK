@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Camera; }
 
-#define UPDATEUICAMERA_AWAKE_OFFSET UNITYSDK_OFFSET(0x1BA14DA0)
-#define UPDATEUICAMERA_UPDATE_OFFSET UNITYSDK_OFFSET(0x1BA14E70)
-#define UPDATEUICAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA150B0)
+#define UPDATEUICAMERA_AWAKE_OFFSET UNITYSDK_OFFSET(0x2162FBD0)
+#define UPDATEUICAMERA_UPDATE_OFFSET UNITYSDK_OFFSET(0x2162FCA0)
+#define UPDATEUICAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x2162FEE0)
 
-inline static constexpr unsigned int UpdateUICamera_TypeDefinitionIndex = 68281;
+inline static constexpr unsigned int UpdateUICamera_TypeDefinitionIndex = 85709;
 
 class UpdateUICamera : public ::UnityEngine::MonoBehaviour
 {

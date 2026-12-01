@@ -3,13 +3,13 @@
 
 namespace HexagonalLib
 {
-	inline static constexpr unsigned int HexagonalGridType_TypeDefinitionIndex = 28946;
+	inline static constexpr unsigned int HexagonalGridType_TypeDefinitionIndex = 29838;
 
 	enum class HexagonalGridType : ::System::Byte
 	{
-		FlatOdd = 2,
 		PointyOdd = 0,
-		FlatEven = 3,
 		PointyEven = 1,
+		FlatOdd = 2,
+		FlatEven = 3,
 	};
 }

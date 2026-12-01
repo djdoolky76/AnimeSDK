@@ -6,7 +6,7 @@ namespace Foundation { template <typename T1, typename T2> class DictionaryPoolI
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectDictionaryPool_2_TypeDefinitionIndex = 8007;
+	inline static constexpr unsigned int ObjectDictionaryPool_2_TypeDefinitionIndex = 7993;
 
 	template <typename T1, typename T2>
 	class ObjectDictionaryPool_2 : public ::System::Object

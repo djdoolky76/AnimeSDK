@@ -1,15 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/BallGameRoleLocalData.h"
+#include "unitysdk/MoleMole/ConfigUICommon_Input_SceneType.h"
 #include "unitysdk/MoleMole/HollowCameraSerializeField.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class ActivityQuestRedDotRecord; }
 namespace MoleMole { class BackFlowLocalData; }
-namespace MoleMole { class UserLocalDataItem_AEEJOIBCMIA; }
-namespace MoleMole { class UserLocalDataItem_AEPLMAFJBEP; }
+namespace MoleMole { class ConfigUICommon_Input; }
+namespace MoleMole { class UserLocalDataItem_CECCEFFGIMO; }
 namespace MoleMole { class UserLocalDataItem_ConfigMobileButtonGlobal; }
-namespace MoleMole { class UserLocalDataItem_LMHFFJHMOPG; }
+namespace MoleMole { class UserLocalDataItem_HICLAPIEHLC; }
+namespace MoleMole { class UserLocalDataItem_IEKAOPOOFOM; }
+namespace MoleMole { class UserLocalDataItem_MobileButtonSceneLayout; }
 namespace MoleMole { class UserLocalDataItem_OverrideMobileButtonPosition; }
 namespace MoleMole { class UserLocalDataItem_TempleSimulationRecord; }
 namespace MoleMole::MusicGame { class MusicCalibrationData; }
@@ -18,44 +21,45 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_USERLOCALDATAITEM_AGCENOKIIGB_OFFSET UNITYSDK_OFFSET(0x12C1AE60)
-#define MOLEMOLE_USERLOCALDATAITEM_BKNNDHJEBNF_OFFSET UNITYSDK_OFFSET(0x12C1A970)
-#define MOLEMOLE_USERLOCALDATAITEM_CEACGLPNCKN_OFFSET UNITYSDK_OFFSET(0x12C1B6C0)
-#define MOLEMOLE_USERLOCALDATAITEM_DIOEADPGOGE_OFFSET UNITYSDK_OFFSET(0x12C1AB20)
-#define MOLEMOLE_USERLOCALDATAITEM_DNGBKFINIKD_OFFSET UNITYSDK_OFFSET(0x12C1B5D0)
-#define MOLEMOLE_USERLOCALDATAITEM_GET_CONFIGMOBILEBUTTONS_OFFSET UNITYSDK_OFFSET(0x12C15EC0)
-#define MOLEMOLE_USERLOCALDATAITEM_GET_OVERRIDEMOBILEBUTTONPANELS_OFFSET UNITYSDK_OFFSET(0x12C15740)
-#define MOLEMOLE_USERLOCALDATAITEM_GET_OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET UNITYSDK_OFFSET(0x12C14FC0)
-#define MOLEMOLE_USERLOCALDATAITEM_GET__CONFIGMOBILEBUTTONPANELSWRAPPER_OFFSET UNITYSDK_OFFSET(0x12C15820)
-#define MOLEMOLE_USERLOCALDATAITEM_GET__CONFIGMOBILEBUTTONSWRAPPER_OFFSET UNITYSDK_OFFSET(0x12C150A0)
-#define MOLEMOLE_USERLOCALDATAITEM_GET__OVERRIDEMOBILEBUTTONPANELS_OFFSET UNITYSDK_OFFSET(0x12C15CB0)
-#define MOLEMOLE_USERLOCALDATAITEM_GET__OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET UNITYSDK_OFFSET(0x12C15530)
-#define MOLEMOLE_USERLOCALDATAITEM_JGECEJIHMLG_OFFSET UNITYSDK_OFFSET(0x12C1B020)
-#define MOLEMOLE_USERLOCALDATAITEM_JIDMADDMGIE_OFFSET UNITYSDK_OFFSET(0x12C1A450)
-#define MOLEMOLE_USERLOCALDATAITEM_KPPDPPFMNDO_OFFSET UNITYSDK_OFFSET(0x12C1B700)
-#define MOLEMOLE_USERLOCALDATAITEM_LCCGLBGHAAN_OFFSET UNITYSDK_OFFSET(0x12C1AD90)
-#define MOLEMOLE_USERLOCALDATAITEM_LGJBBHMPDFG_OFFSET UNITYSDK_OFFSET(0x12C1B7A0)
-#define MOLEMOLE_USERLOCALDATAITEM_MCMLJCNJAGO_OFFSET UNITYSDK_OFFSET(0x12C1AF30)
-#define MOLEMOLE_USERLOCALDATAITEM_MPIGEECIKOP_OFFSET UNITYSDK_OFFSET(0x12C1B530)
-#define MOLEMOLE_USERLOCALDATAITEM_NPBGJFABENJ_OFFSET UNITYSDK_OFFSET(0x12C1B670)
-#define MOLEMOLE_USERLOCALDATAITEM_SET_CONFIGMOBILEBUTTONS_OFFSET UNITYSDK_OFFSET(0x12C15ED0)
-#define MOLEMOLE_USERLOCALDATAITEM_SET_OVERRIDEMOBILEBUTTONPANELS_OFFSET UNITYSDK_OFFSET(0x12C158B0)
-#define MOLEMOLE_USERLOCALDATAITEM_SET_OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET UNITYSDK_OFFSET(0x12C15130)
-#define MOLEMOLE_USERLOCALDATAITEM_SET__OVERRIDEMOBILEBUTTONPANELS_OFFSET UNITYSDK_OFFSET(0x12C15CC0)
-#define MOLEMOLE_USERLOCALDATAITEM_SET__OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET UNITYSDK_OFFSET(0x12C15540)
-#define MOLEMOLE_USERLOCALDATAITEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x12C19430)
-#define MOLEMOLE_USERLOCALDATAITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x12C16090)
+#define MOLEMOLE_USERLOCALDATAITEM_BADPLDLGFCF_OFFSET UNITYSDK_OFFSET(0x13E54800)
+#define MOLEMOLE_USERLOCALDATAITEM_BLBLIHDKLDF_OFFSET UNITYSDK_OFFSET(0x13E54130)
+#define MOLEMOLE_USERLOCALDATAITEM_CIKBBIICOLN_OFFSET UNITYSDK_OFFSET(0x13E54970)
+#define MOLEMOLE_USERLOCALDATAITEM_COCPGDNIAFG_OFFSET UNITYSDK_OFFSET(0x13E54F30)
+#define MOLEMOLE_USERLOCALDATAITEM_EANAOEFODOE_OFFSET UNITYSDK_OFFSET(0x13E53C20)
+#define MOLEMOLE_USERLOCALDATAITEM_EOELEMONKAA_OFFSET UNITYSDK_OFFSET(0x13E548A0)
+#define MOLEMOLE_USERLOCALDATAITEM_GET_CONFIGMOBILEBUTTONS_OFFSET UNITYSDK_OFFSET(0x13E4F5F0)
+#define MOLEMOLE_USERLOCALDATAITEM_GET_OVERRIDEMOBILEBUTTONPANELS_OFFSET UNITYSDK_OFFSET(0x13E4ED40)
+#define MOLEMOLE_USERLOCALDATAITEM_GET_OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET UNITYSDK_OFFSET(0x13E4E6A0)
+#define MOLEMOLE_USERLOCALDATAITEM_GET__CONFIGMOBILEBUTTONPANELSWRAPPER_OFFSET UNITYSDK_OFFSET(0x13E4EE20)
+#define MOLEMOLE_USERLOCALDATAITEM_GET__CONFIGMOBILEBUTTONSWRAPPER_OFFSET UNITYSDK_OFFSET(0x13E4E6B0)
+#define MOLEMOLE_USERLOCALDATAITEM_GET__OVERRIDEMOBILEBUTTONPANELS_OFFSET UNITYSDK_OFFSET(0x13E4F3D0)
+#define MOLEMOLE_USERLOCALDATAITEM_GET__OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET UNITYSDK_OFFSET(0x13E4EBB0)
+#define MOLEMOLE_USERLOCALDATAITEM_ICMACPBBKND_OFFSET UNITYSDK_OFFSET(0x13E542B0)
+#define MOLEMOLE_USERLOCALDATAITEM_KGNELNEBFIC_OFFSET UNITYSDK_OFFSET(0x13E54E90)
+#define MOLEMOLE_USERLOCALDATAITEM_LKEJHNNMOLE_1_OFFSET UNITYSDK_OFFSET(0x13E54520)
+#define MOLEMOLE_USERLOCALDATAITEM_LKEJHNNMOLE_OFFSET UNITYSDK_OFFSET(0x13E54210)
+#define MOLEMOLE_USERLOCALDATAITEM_NHAHHHPHGCP_OFFSET UNITYSDK_OFFSET(0x13E54FC0)
+#define MOLEMOLE_USERLOCALDATAITEM_OGDGAAACAOA_OFFSET UNITYSDK_OFFSET(0x13E54F80)
+#define MOLEMOLE_USERLOCALDATAITEM_PJKNOJLJHEN_OFFSET UNITYSDK_OFFSET(0x13E541D0)
+#define MOLEMOLE_USERLOCALDATAITEM_PNJJOBAIPKH_OFFSET UNITYSDK_OFFSET(0x13E55450)
+#define MOLEMOLE_USERLOCALDATAITEM_SET_CONFIGMOBILEBUTTONS_OFFSET UNITYSDK_OFFSET(0x13E4F600)
+#define MOLEMOLE_USERLOCALDATAITEM_SET_OVERRIDEMOBILEBUTTONPANELS_OFFSET UNITYSDK_OFFSET(0x13E4EEB0)
+#define MOLEMOLE_USERLOCALDATAITEM_SET_OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET UNITYSDK_OFFSET(0x13E4E840)
+#define MOLEMOLE_USERLOCALDATAITEM_SET__OVERRIDEMOBILEBUTTONPANELS_OFFSET UNITYSDK_OFFSET(0x13E4F3E0)
+#define MOLEMOLE_USERLOCALDATAITEM_SET__OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET UNITYSDK_OFFSET(0x13E4EBC0)
+#define MOLEMOLE_USERLOCALDATAITEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x13E52C00)
+#define MOLEMOLE_USERLOCALDATAITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x13E4F7C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UserLocalDataItem_TypeDefinitionIndex = 89792;
+	inline static constexpr unsigned int UserLocalDataItem_TypeDefinitionIndex = 46271;
 
 	class UserLocalDataItem : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet__defaultConfigMobileButtons()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UserLocalDataItem_TypeDefinitionIndex)->GetStaticField(0x50E60);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UserLocalDataItem_TypeDefinitionIndex)->GetStaticField(0x55CF0);
 		}
 		// static const ::System::String* Field_1; // 0x0
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::BallGameRoleLocalData>* BallGameRoleLocalDict; // 0x10
@@ -224,7 +228,7 @@ namespace MoleMole
 		::System::Collections::Generic::List_1<::System::Int32>* OperationYumShownNewHintQuestIDs; // 0x460
 		::System::Int32 AbyssTrirdLoopBetaQuestId; // 0x468
 		::System::Byte _padding20[0x4];
-		::MoleMole::UserLocalDataItem_LMHFFJHMOPG* FlowerShopLocalCache; // 0x470
+		::MoleMole::UserLocalDataItem_IEKAOPOOFOM* FlowerShopLocalCache; // 0x470
 		::MoleMole::UserLocalDataItem_TempleSimulationRecord* TempleRecord; // 0x478
 		::System::Collections::Generic::List_1<::System::UInt32>* TempleBuddyUidRecords; // 0x480
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::Int32>*>* TempleBuddyTalentSkillRecords; // 0x488
@@ -299,41 +303,44 @@ namespace MoleMole
 		::System::Int32 ZenkovDelegateExpiringBubbleDay; // 0x604
 		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovMarketSeenTaskIds; // 0x608
 		::System::Int64 ZenkovMarketTaskNewWeekStamp; // 0x610
-		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovCraftSeenUnlockedPageIds; // 0x618
-		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovCraftSeenUnlockedProductIds; // 0x620
-		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovCraftSeenUnlockedBenchIds; // 0x628
-		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovMissionSeenUnlockedDungeonIds; // 0x630
-		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovMissionNotifiedUnlockedDungeonIds; // 0x638
-		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovMissionSeenEventIds; // 0x640
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>* PinkDisplayHasRead; // 0x648
-		::System::Boolean ScaryNightDontShowCombatTip; // 0x650
+		::System::Collections::Generic::List_1<::System::UInt32>* BidKingSeenTaskIds; // 0x618
+		::System::Int64 BidKingTaskNewWeekStamp; // 0x620
+		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovCraftSeenUnlockedPageIds; // 0x628
+		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovCraftSeenUnlockedProductIds; // 0x630
+		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovCraftSeenUnlockedBenchIds; // 0x638
+		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovMissionSeenUnlockedDungeonIds; // 0x640
+		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovMissionNotifiedUnlockedDungeonIds; // 0x648
+		::System::Collections::Generic::List_1<::System::UInt32>* ZenkovMissionSeenEventIds; // 0x650
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>* PinkDisplayHasRead; // 0x658
+		::System::Boolean ScaryNightDontShowCombatTip; // 0x660
 		::System::Byte _padding33[0x7];
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* _configMobileButtons; // 0x658
-		::MoleMole::UserLocalDataItem_AEEJOIBCMIA* __configMobileButtonsWrapper; // 0x660
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* _configMobileButtonPanels; // 0x668
-		::MoleMole::UserLocalDataItem_AEPLMAFJBEP* __configMobileButtonPanelsWrapper; // 0x670
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* _configMobileButtonsOld; // 0x678
-		::MoleMole::UserLocalDataItem_ConfigMobileButtonGlobal* configMobileButtonGlobal_Battle; // 0x680
-		::MoleMole::UserLocalDataItem_ConfigMobileButtonGlobal* configMobileButtonGlobal_MainCity; // 0x688
-		::MoleMole::UserLocalDataItem_ConfigMobileButtonGlobal* configMobileButtonGlobal_Hollow; // 0x690
-		::MoleMole::UserLocalDataItem_ConfigMobileButtonGlobal* configMobileButtonGlobal_Bangboo; // 0x698
-		::MoleMole::UserLocalDataItem_ConfigMobileButtonGlobal* configMobileButtonGlobal_TriggerTPS; // 0x6A0
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* FrontCameraQuestTipBadge; // 0x6A8
-		::System::Collections::Generic::List_1<::System::Int32>* unlockedOverlordFeastGames; // 0x6B0
-		::System::Collections::Generic::List_1<::System::Int32>* unlockedOverlordFeastTodoQuests; // 0x6B8
-		::System::Collections::Generic::List_1<::System::Int32>* overlordFeastPromotionShowed; // 0x6C0
-		::System::Collections::Generic::List_1<::System::Int32>* unlockedOverlordFeastDevItem; // 0x6C8
-		::System::Collections::Generic::List_1<::System::Int32>* overlordFeastDevItemWithTips; // 0x6D0
-		::System::Collections::Generic::List_1<::System::Int32>* overlordFeastHiddenGuestWithTips; // 0x6D8
-		::System::Collections::Generic::List_1<::System::Int32>* overlordFeastTodoQuestsWithTips; // 0x6E0
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* overlordGameStars; // 0x6E8
-		::System::Int32 miniscapeCacheLevel; // 0x6F0
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* MobileButtonSceneLayouts; // 0x668
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* _configMobileButtons; // 0x670
+		::MoleMole::UserLocalDataItem_CECCEFFGIMO* __configMobileButtonsWrapper; // 0x678
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* _configMobileButtonPanels; // 0x680
+		::MoleMole::UserLocalDataItem_HICLAPIEHLC* __configMobileButtonPanelsWrapper; // 0x688
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* _configMobileButtonsOld; // 0x690
+		::MoleMole::UserLocalDataItem_ConfigMobileButtonGlobal* configMobileButtonGlobal_Battle; // 0x698
+		::MoleMole::UserLocalDataItem_ConfigMobileButtonGlobal* configMobileButtonGlobal_MainCity; // 0x6A0
+		::MoleMole::UserLocalDataItem_ConfigMobileButtonGlobal* configMobileButtonGlobal_Hollow; // 0x6A8
+		::MoleMole::UserLocalDataItem_ConfigMobileButtonGlobal* configMobileButtonGlobal_Bangboo; // 0x6B0
+		::MoleMole::UserLocalDataItem_ConfigMobileButtonGlobal* configMobileButtonGlobal_TriggerTPS; // 0x6B8
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* FrontCameraQuestTipBadge; // 0x6C0
+		::System::Collections::Generic::List_1<::System::Int32>* unlockedOverlordFeastGames; // 0x6C8
+		::System::Collections::Generic::List_1<::System::Int32>* unlockedOverlordFeastTodoQuests; // 0x6D0
+		::System::Collections::Generic::List_1<::System::Int32>* overlordFeastPromotionShowed; // 0x6D8
+		::System::Collections::Generic::List_1<::System::Int32>* unlockedOverlordFeastDevItem; // 0x6E0
+		::System::Collections::Generic::List_1<::System::Int32>* overlordFeastDevItemWithTips; // 0x6E8
+		::System::Collections::Generic::List_1<::System::Int32>* overlordFeastHiddenGuestWithTips; // 0x6F0
+		::System::Collections::Generic::List_1<::System::Int32>* overlordFeastTodoQuestsWithTips; // 0x6F8
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* overlordGameStars; // 0x700
+		::System::Int32 miniscapeCacheLevel; // 0x708
 		::System::Byte _padding34[0x4];
-		::System::Int64 miniscapeTaskRefreshTimeStamp; // 0x6F8
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* SummerTideBeachStageLocalDict; // 0x700
-		::System::Boolean ReadWeaponBatchLockRecord; // 0x708
+		::System::Int64 miniscapeTaskRefreshTimeStamp; // 0x710
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* SummerTideBeachStageLocalDict; // 0x718
+		::System::Boolean ReadWeaponBatchLockRecord; // 0x720
 		::System::Byte _padding35[0x3];
-		::System::Int32 NewbieGuideSelectedSquadIndex; // 0x70C
+		::System::Int32 NewbieGuideSelectedSquadIndex; // 0x724
 
 		::System::Void _ctor()
 		{
@@ -350,9 +357,9 @@ namespace MoleMole
 			return ((::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_GET_OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET))(this);
 		}
 
-		::System::Void set_OverrideMobileButtonPositions(::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>* EGEGIMGMJHN)
+		::System::Void set_OverrideMobileButtonPositions(::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_SET_OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_SET_OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* get__overrideMobileButtonPositions()
@@ -360,9 +367,9 @@ namespace MoleMole
 			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_GET__OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET))(this);
 		}
 
-		::System::Void set__overrideMobileButtonPositions(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* EGEGIMGMJHN)
+		::System::Void set__overrideMobileButtonPositions(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_SET__OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_SET__OVERRIDEMOBILEBUTTONPOSITIONS_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>* get_OverrideMobileButtonPanels()
@@ -370,9 +377,9 @@ namespace MoleMole
 			return ((::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_GET_OVERRIDEMOBILEBUTTONPANELS_OFFSET))(this);
 		}
 
-		::System::Void set_OverrideMobileButtonPanels(::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>* EGEGIMGMJHN)
+		::System::Void set_OverrideMobileButtonPanels(::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_SET_OVERRIDEMOBILEBUTTONPANELS_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IDictionary_2<::System::Int32, ::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_SET_OVERRIDEMOBILEBUTTONPANELS_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* get__overrideMobileButtonPanels()
@@ -380,19 +387,19 @@ namespace MoleMole
 			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_GET__OVERRIDEMOBILEBUTTONPANELS_OFFSET))(this);
 		}
 
-		::System::Void set__overrideMobileButtonPanels(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* EGEGIMGMJHN)
+		::System::Void set__overrideMobileButtonPanels(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_SET__OVERRIDEMOBILEBUTTONPANELS_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_SET__OVERRIDEMOBILEBUTTONPANELS_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::MoleMole::UserLocalDataItem_AEEJOIBCMIA* get__configMobileButtonsWrapper()
+		::MoleMole::UserLocalDataItem_CECCEFFGIMO* get__configMobileButtonsWrapper()
 		{
-			return ((::MoleMole::UserLocalDataItem_AEEJOIBCMIA*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_GET__CONFIGMOBILEBUTTONSWRAPPER_OFFSET))(this);
+			return ((::MoleMole::UserLocalDataItem_CECCEFFGIMO*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_GET__CONFIGMOBILEBUTTONSWRAPPER_OFFSET))(this);
 		}
 
-		::MoleMole::UserLocalDataItem_AEPLMAFJBEP* get__configMobileButtonPanelsWrapper()
+		::MoleMole::UserLocalDataItem_HICLAPIEHLC* get__configMobileButtonPanelsWrapper()
 		{
-			return ((::MoleMole::UserLocalDataItem_AEPLMAFJBEP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_GET__CONFIGMOBILEBUTTONPANELSWRAPPER_OFFSET))(this);
+			return ((::MoleMole::UserLocalDataItem_HICLAPIEHLC*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_GET__CONFIGMOBILEBUTTONPANELSWRAPPER_OFFSET))(this);
 		}
 
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* get_configMobileButtons()
@@ -400,74 +407,79 @@ namespace MoleMole
 			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_GET_CONFIGMOBILEBUTTONS_OFFSET))(this);
 		}
 
-		::System::Void set_configMobileButtons(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* EGEGIMGMJHN)
+		::System::Void set_configMobileButtons(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_SET_CONFIGMOBILEBUTTONS_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_SET_CONFIGMOBILEBUTTONS_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		static ::MoleMole::UserLocalDataItem* JIDMADDMGIE(::System::String* AAOCANGHBDG)
+		static ::System::String* EANAOEFODOE(::MoleMole::UserLocalDataItem* CPHHAKAPELD)
 		{
-			return ((::MoleMole::UserLocalDataItem*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_JIDMADDMGIE_OFFSET))(AAOCANGHBDG);
+			return ((::System::String*(*)(::MoleMole::UserLocalDataItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_EANAOEFODOE_OFFSET))(CPHHAKAPELD);
 		}
 
-		static ::System::Boolean BKNNDHJEBNF(::System::Int32 MCOHLHMKLIP, ::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition*& EGEGIMGMJHN)
+		::System::Boolean BLBLIHDKLDF(::System::UInt64 EAKAOFLHNBD)
 		{
-			return ((::System::Boolean(*)(::System::Int32, ::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition*&))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_BKNNDHJEBNF_OFFSET))(MCOHLHMKLIP, EGEGIMGMJHN);
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_BLBLIHDKLDF_OFFSET))(this, EAKAOFLHNBD);
 		}
 
-		::System::Void AGCENOKIIGB(::System::String* MCOHLHMKLIP, ::System::Boolean LJBPECKCCEA)
+		::System::Void PJKNOJLJHEN()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_AGCENOKIIGB_OFFSET))(this, MCOHLHMKLIP, LJBPECKCCEA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_PJKNOJLJHEN_OFFSET))(this);
 		}
 
-		::System::Boolean MCMLJCNJAGO(::System::String* MCOHLHMKLIP)
+		static ::System::Boolean LKEJHNNMOLE(::System::Int32 GJAIDBBKNBF, ::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition*& HNKPIJBBEMN)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_MCMLJCNJAGO_OFFSET))(this, MCOHLHMKLIP);
+			return ((::System::Boolean(*)(::System::Int32, ::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition*&))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_LKEJHNNMOLE_OFFSET))(GJAIDBBKNBF, HNKPIJBBEMN);
 		}
 
-		static ::System::String* JGECEJIHMLG(::MoleMole::UserLocalDataItem* BNHIFIHNCHD)
+		::System::Void BADPLDLGFCF(::System::UInt32 EFMGFJKLPOH, ::System::Boolean BAOFJNDGGCL)
 		{
-			return ((::System::String*(*)(::MoleMole::UserLocalDataItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_JGECEJIHMLG_OFFSET))(BNHIFIHNCHD);
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_BADPLDLGFCF_OFFSET))(this, EFMGFJKLPOH, BAOFJNDGGCL);
 		}
 
-		::System::Void MPIGEECIKOP(::System::UInt32 KGIOFDBFGAM, ::System::Boolean JKBLDFBGBPK)
+		::System::Void EOELEMONKAA(::System::String* GJAIDBBKNBF, ::System::Boolean PHHDCIKMJBO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_MPIGEECIKOP_OFFSET))(this, KGIOFDBFGAM, JKBLDFBGBPK);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_EOELEMONKAA_OFFSET))(this, GJAIDBBKNBF, PHHDCIKMJBO);
 		}
 
-		static ::System::Boolean DIOEADPGOGE()
+		static ::MoleMole::UserLocalDataItem* CIKBBIICOLN(::System::String* JFOCNGJBBPF)
 		{
-			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_DIOEADPGOGE_OFFSET))();
+			return ((::MoleMole::UserLocalDataItem*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_CIKBBIICOLN_OFFSET))(JFOCNGJBBPF);
 		}
 
-		::System::Boolean DNGBKFINIKD(::System::UInt32 KGIOFDBFGAM)
+		::System::Boolean KGNELNEBFIC(::System::UInt32 EFMGFJKLPOH)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_DNGBKFINIKD_OFFSET))(this, KGIOFDBFGAM);
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_KGNELNEBFIC_OFFSET))(this, EFMGFJKLPOH);
 		}
 
-		::System::Void NPBGJFABENJ(::System::UInt64 EBLLOAONOIP)
+		::System::Void COCPGDNIAFG(::System::UInt64 NPHIJOEIMBA)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_NPBGJFABENJ_OFFSET))(this, EBLLOAONOIP);
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_COCPGDNIAFG_OFFSET))(this, NPHIJOEIMBA);
 		}
 
-		::System::Void CEACGLPNCKN()
+		::System::Void OGDGAAACAOA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_CEACGLPNCKN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_OGDGAAACAOA_OFFSET))(this);
 		}
 
-		::System::Boolean KPPDPPFMNDO(::System::UInt64 LJMPICLENII)
+		::MoleMole::UserLocalDataItem_MobileButtonSceneLayout* NHAHHHPHGCP(::MoleMole::ConfigUICommon_Input_SceneType ANJNMCHFCPG)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_KPPDPPFMNDO_OFFSET))(this, LJMPICLENII);
+			return ((::MoleMole::UserLocalDataItem_MobileButtonSceneLayout*(*)(::PVOID, ::MoleMole::ConfigUICommon_Input_SceneType))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_NHAHHHPHGCP_OFFSET))(this, ANJNMCHFCPG);
 		}
 
-		static ::System::Boolean LCCGLBGHAAN(::System::Int32 MCOHLHMKLIP, ::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition*& EGEGIMGMJHN)
+		static ::System::Boolean ICMACPBBKND()
 		{
-			return ((::System::Boolean(*)(::System::Int32, ::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition*&))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_LCCGLBGHAAN_OFFSET))(MCOHLHMKLIP, EGEGIMGMJHN);
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_ICMACPBBKND_OFFSET))();
 		}
 
-		::System::Void LGJBBHMPDFG()
+		static ::System::Boolean LKEJHNNMOLE_1(::System::Int32 GJAIDBBKNBF, ::System::Boolean OJHFAALNGAI, ::System::Boolean POFMOLKABMO, ::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition*& HNKPIJBBEMN, ::MoleMole::ConfigUICommon_Input* DLAIELBCDCN)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_LGJBBHMPDFG_OFFSET))(this);
+			return ((::System::Boolean(*)(::System::Int32, ::System::Boolean, ::System::Boolean, ::MoleMole::UserLocalDataItem_OverrideMobileButtonPosition*&, ::MoleMole::ConfigUICommon_Input*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_LKEJHNNMOLE_1_OFFSET))(GJAIDBBKNBF, OJHFAALNGAI, POFMOLKABMO, HNKPIJBBEMN, DLAIELBCDCN);
+		}
+
+		::System::Boolean PNJJOBAIPKH(::System::String* GJAIDBBKNBF)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_PNJJOBAIPKH_OFFSET))(this, GJAIDBBKNBF);
 		}
 	};
 }

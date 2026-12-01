@@ -3,11 +3,11 @@
 #include "unitysdk/CriWare/CriAtomEx_VoiceAllocationMethod.h"
 #include "unitysdk/System/ValueType.h"
 
-#define CRIWARE_CRIATOMEXPLAYER_CONFIG_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1FF93270)
+#define CRIWARE_CRIATOMEXPLAYER_CONFIG_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x21707B10)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExPlayer_Config_TypeDefinitionIndex = 34499;
+	inline static constexpr unsigned int CriAtomExPlayer_Config_TypeDefinitionIndex = 35407;
 
 	struct alignas(4) CriAtomExPlayer_Config
 	{

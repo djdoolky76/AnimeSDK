@@ -6,20 +6,20 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_AREACATEGORYINOUTSUBSYSTEM_CATEGORYCHECKSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x164F9BE0)
+#define MOLEMOLE_AREACATEGORYINOUTSUBSYSTEM_CATEGORYCHECKSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x15ED8780)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AreaCategoryInOutSubsystem_CategoryCheckState_TypeDefinitionIndex = 60548;
+	inline static constexpr unsigned int AreaCategoryInOutSubsystem_CategoryCheckState_TypeDefinitionIndex = 65814;
 
 	class AreaCategoryInOutSubsystem_CategoryCheckState : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::MoleMole::Config::SceneConfigRuntimeDataArea>* CachedAreas; // 0x10
-		::System::String* NextHitSceneNameId; // 0x18
-		::MoleMole::Config::SceneConfigRuntimeDataArea NextHitArea; // 0x20
-		::System::String* CurrentHitSceneNameId; // 0x68
-		::MoleMole::Config::SceneConfigRuntimeDataArea CurrentHitArea; // 0x70
+		::System::String* CurrentHitSceneNameId; // 0x10
+		::MoleMole::Config::SceneConfigRuntimeDataArea CurrentHitArea; // 0x18
+		::MoleMole::Config::SceneConfigRuntimeDataArea NextHitArea; // 0x60
+		::System::String* NextHitSceneNameId; // 0xA8
+		::System::Collections::Generic::List_1<::MoleMole::Config::SceneConfigRuntimeDataArea>* CachedAreas; // 0xB0
 
 		::System::Void _ctor()
 		{

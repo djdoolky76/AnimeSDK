@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGrandMarcelAdventurePageContext_RoomType_TypeDefinitionIndex = 72283;
+	inline static constexpr unsigned int UIGrandMarcelAdventurePageContext_RoomType_TypeDefinitionIndex = 63054;
 
 	enum class UIGrandMarcelAdventurePageContext_RoomType : ::System::Int32
 	{
-		Match = 1,
 		Rank = 2,
+		Match = 1,
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int IPosedActive_TypeDefinitionIndex = 33046;
+	inline static constexpr unsigned int IPosedActive_TypeDefinitionIndex = 33954;
 
 	class IPosedActive
 	{

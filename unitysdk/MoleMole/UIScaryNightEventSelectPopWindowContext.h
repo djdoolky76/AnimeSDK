@@ -5,19 +5,19 @@
 namespace System { class Action; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define MOLEMOLE_UISCARYNIGHTEVENTSELECTPOPWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18256E40)
+#define MOLEMOLE_UISCARYNIGHTEVENTSELECTPOPWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B99D320)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightEventSelectPopWindowContext_TypeDefinitionIndex = 38897;
+	inline static constexpr unsigned int UIScaryNightEventSelectPopWindowContext_TypeDefinitionIndex = 94393;
 
 	class UIScaryNightEventSelectPopWindowContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Action* OnShown; // 0x28
 		::System::Action_2<::System::Int32, ::System::Action*>* OnEventSelected; // 0x30
-		::System::Int32 SecondEventId; // 0x38
-		::System::Int32 FirstEventId; // 0x3C
+		::System::Int32 FirstEventId; // 0x38
+		::System::Int32 SecondEventId; // 0x3C
 
 		::System::Void _ctor()
 		{

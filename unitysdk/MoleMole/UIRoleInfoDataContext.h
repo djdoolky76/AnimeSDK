@@ -1,45 +1,44 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BLEMFNFDGPD.h"
+#include "unitysdk/LHAPHBOBMAD.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/Share/EItemType.h"
 
-class BPHGNMNLLHF;
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
+class OMAEGAOCBAK;
 namespace MoleMole { class UIGeneralTokenContext; }
 namespace MoleMole { class UIRoleEquipReplaceWidgetController; }
 namespace MoleMole { class UITokenShowConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIROLEINFODATACONTEXT_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x17BE2E50)
-#define MOLEMOLE_UIROLEINFODATACONTEXT_CONSTRUCT_OFFSET UNITYSDK_OFFSET(0x17BE2C50)
-#define MOLEMOLE_UIROLEINFODATACONTEXT_GET_ISFRIENDPREVIEWMODE_OFFSET UNITYSDK_OFFSET(0x17BE2BF0)
-#define MOLEMOLE_UIROLEINFODATACONTEXT_GET_ISPREVIEWMODE_OFFSET UNITYSDK_OFFSET(0x17BE2B80)
-#define MOLEMOLE_UIROLEINFODATACONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17BE2F10)
-#define MOLEMOLE_UIROLEINFODATACONTEXT___BASE_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x17BE2F70)
+#define MOLEMOLE_UIROLEINFODATACONTEXT_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x18FD0210)
+#define MOLEMOLE_UIROLEINFODATACONTEXT_CONSTRUCT_OFFSET UNITYSDK_OFFSET(0x18FD0010)
+#define MOLEMOLE_UIROLEINFODATACONTEXT_GET_ISFRIENDPREVIEWMODE_OFFSET UNITYSDK_OFFSET(0x18FCFFB0)
+#define MOLEMOLE_UIROLEINFODATACONTEXT_GET_ISPREVIEWMODE_OFFSET UNITYSDK_OFFSET(0x18FCFF40)
+#define MOLEMOLE_UIROLEINFODATACONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FD02D0)
+#define MOLEMOLE_UIROLEINFODATACONTEXT___BASE_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x18FD0330)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleInfoDataContext_TypeDefinitionIndex = 39931;
+	inline static constexpr unsigned int UIRoleInfoDataContext_TypeDefinitionIndex = 94214;
 
 	class UIRoleInfoDataContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::HGAJKHIMKJP* CurItemData; // 0x28
-		::BPHGNMNLLHF* CurAvatarData; // 0x30
-		::MoleMole::UIRoleEquipReplaceWidgetController* equipReplaceWidget; // 0x38
-		::System::Int32 CloseIndex; // 0x40
-		::System::Single BackgroundPicPos; // 0x44
+		::LLCDNGJDBDO* CurItemData; // 0x28
+		::MoleMole::UIRoleEquipReplaceWidgetController* equipReplaceWidget; // 0x30
+		::OMAEGAOCBAK* CurAvatarData; // 0x38
+		::LHAPHBOBMAD _usage; // 0x40
+		::System::Int32 curSelectedSkillIndex; // 0x44
 		::System::Int32 SlotIndex; // 0x48
-		::System::Int32 curSelectedSkillIndex; // 0x4C
+		::System::Boolean TriggerBySwitchAvatar; // 0x4C
+		::System::Boolean forceFriendPreviewMode; // 0x4D
+		::System::Boolean forcePreviewMode; // 0x4E
+		::System::Boolean IsNeedFadeInDetail; // 0x4F
 		::Share::EItemType CurItemType; // 0x50
-		::System::Boolean TriggerBySwitchAvatar; // 0x52
-		::System::Boolean forcePreviewMode; // 0x53
-		::System::Boolean forceFriendPreviewMode; // 0x54
-		::System::Boolean IsNeedFadeInDetail; // 0x55
-		::System::Byte _padding0[0x2];
-		::BLEMFNFDGPD _usage; // 0x58
-		::System::Byte _padding1[0x4];
+		::System::Int32 CloseIndex; // 0x54
+		::System::Single BackgroundPicPos; // 0x58
+		::System::Byte _padding0[0x4];
 		::System::UInt64 ForceSelectWeaponUid; // 0x60
 
 		::System::Void _ctor()

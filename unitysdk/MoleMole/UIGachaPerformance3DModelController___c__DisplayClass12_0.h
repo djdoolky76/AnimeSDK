@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIGachaPerformance3DModelController; }
 
-#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17839780)
-#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER___C__DISPLAYCLASS12_0__PLAYSTAGE_B__0_OFFSET UNITYSDK_OFFSET(0x17839790)
+#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170A5E10)
+#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER___C__DISPLAYCLASS12_0__PLAYSTAGE_B__0_OFFSET UNITYSDK_OFFSET(0x170A5E20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaPerformance3DModelController___c__DisplayClass12_0_TypeDefinitionIndex = 52561;
+	inline static constexpr unsigned int UIGachaPerformance3DModelController___c__DisplayClass12_0_TypeDefinitionIndex = 92402;
 
 	class UIGachaPerformance3DModelController___c__DisplayClass12_0 : public ::System::Object
 	{

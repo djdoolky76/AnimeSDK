@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CinemaProjectorStruct_TypeDefinitionIndex = 85660;
+	inline static constexpr unsigned int CinemaProjectorStruct_TypeDefinitionIndex = 82902;
 
 	struct alignas(4) CinemaProjectorStruct
 	{

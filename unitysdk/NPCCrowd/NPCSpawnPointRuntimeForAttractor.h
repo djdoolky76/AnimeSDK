@@ -3,34 +3,36 @@
 #include "unitysdk/NPCCrowd/NPCSpawnPointRuntime.h"
 #include "unitysdk/NPCCrowd/NPCPathGraphManager_PopulationLimitCheckData.h"
 
-class COCJHGGDBCA;
+class FCJGEEGPFAC;
 namespace NPCCrowd::AI { class AttractorRuntime; }
+namespace NPCCrowd::AI { class AttractorSlotRuntime; }
 namespace NPCCrowd::AI { class SpawnConfigForAttractor; }
 namespace NPCCrowd::AI { class SpawnPointGroup; }
 
-#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_PATHCOUNTVALID_OFFSET UNITYSDK_OFFSET(0x114DB230)
-#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SETATTRACTORENABLE_OFFSET UNITYSDK_OFFSET(0x114DB2D0)
-#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SETATTRACTORVALID_OFFSET UNITYSDK_OFFSET(0x114DB280)
-#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SPAWNINFOVALID_OFFSET UNITYSDK_OFFSET(0x114DB130)
-#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SPAWNNPC_OFFSET UNITYSDK_OFFSET(0x114DB320)
-#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x114DAEA0)
-#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR___BASE_PATHCOUNTVALID_OFFSET UNITYSDK_OFFSET(0x114DB510)
-#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR___BASE_SPAWNINFOVALID_OFFSET UNITYSDK_OFFSET(0x114DB520)
-#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR___BASE_SPAWNNPC_OFFSET UNITYSDK_OFFSET(0x114DB530)
+#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_PATHCOUNTVALID_OFFSET UNITYSDK_OFFSET(0xC942400)
+#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SETATTRACTORENABLE_OFFSET UNITYSDK_OFFSET(0xC9424A0)
+#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SETATTRACTORVALID_OFFSET UNITYSDK_OFFSET(0xC942450)
+#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SPAWNINFOVALID_OFFSET UNITYSDK_OFFSET(0xC942300)
+#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SPAWNNPC_OFFSET UNITYSDK_OFFSET(0xC9424F0)
+#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR__CTOR_OFFSET UNITYSDK_OFFSET(0xC942010)
+#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR___BASE_PATHCOUNTVALID_OFFSET UNITYSDK_OFFSET(0xC942780)
+#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR___BASE_SPAWNINFOVALID_OFFSET UNITYSDK_OFFSET(0xC942790)
+#define NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR___BASE_SPAWNNPC_OFFSET UNITYSDK_OFFSET(0xC9427A0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSpawnPointRuntimeForAttractor_TypeDefinitionIndex = 71841;
+	inline static constexpr unsigned int NPCSpawnPointRuntimeForAttractor_TypeDefinitionIndex = 85037;
 
 	class NPCSpawnPointRuntimeForAttractor : public ::NPCCrowd::NPCSpawnPointRuntime
 	{
 	public:
-		::NPCCrowd::AI::AttractorRuntime* attractorRuntime; // 0xA0
-		::System::Boolean attractorEnable; // 0xA8
-		::System::Boolean infoValid; // 0xA9
-		::System::Boolean attractorValid; // 0xAA
+		::NPCCrowd::AI::AttractorRuntime* attractorRuntime; // 0xC0
+		::NPCCrowd::AI::AttractorSlotRuntime* slotRuntime; // 0xC8
+		::System::Boolean infoValid; // 0xD0
+		::System::Boolean attractorValid; // 0xD1
+		::System::Boolean attractorEnable; // 0xD2
 		::System::Byte _padding0[0x1];
-		::System::Int32 attractorHandler; // 0xAC
+		::System::Int32 attractorHandler; // 0xD4
 
 		::System::Void _ctor(::NPCCrowd::AI::SpawnConfigForAttractor* config, ::NPCCrowd::AI::SpawnPointGroup* groupConfig)
 		{
@@ -57,9 +59,9 @@ namespace NPCCrowd
 			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SETATTRACTORENABLE_OFFSET))(this, valid);
 		}
 
-		::System::Boolean SpawnNPC(::COCJHGGDBCA*& npcComp)
+		::System::Boolean SpawnNPC(::FCJGEEGPFAC*& npcComp)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*&))((::PBYTE)hIl2Cpp + NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SPAWNNPC_OFFSET))(this, npcComp);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*&))((::PBYTE)hIl2Cpp + NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR_SPAWNNPC_OFFSET))(this, npcComp);
 		}
 
 		::System::Boolean __base_PathCountValid(::System::Boolean P0, ::NPCCrowd::NPCPathGraphManager_PopulationLimitCheckData& P1)
@@ -72,9 +74,9 @@ namespace NPCCrowd
 			return ((::System::Boolean(*)(::PVOID, ::System::Boolean, ::NPCCrowd::NPCPathGraphManager_PopulationLimitCheckData&))((::PBYTE)hIl2Cpp + NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR___BASE_SPAWNINFOVALID_OFFSET))(this, P0, P1);
 		}
 
-		::System::Boolean __base_SpawnNPC(::COCJHGGDBCA*& P0)
+		::System::Boolean __base_SpawnNPC(::FCJGEEGPFAC*& P0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*&))((::PBYTE)hIl2Cpp + NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR___BASE_SPAWNNPC_OFFSET))(this, P0);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*&))((::PBYTE)hIl2Cpp + NPCCROWD_NPCSPAWNPOINTRUNTIMEFORATTRACTOR___BASE_SPAWNNPC_OFFSET))(this, P0);
 		}
 	};
 }

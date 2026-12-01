@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int OHCLIJMFKOK_TypeDefinitionIndex = 25921;
+
+enum class OHCLIJMFKOK : ::System::Int32
+{
+	PLJDNGAHNKL = 1014,
+	ADGIELHGBBM = 1003,
+	IGCHGLLNLME = 1035,
+	JOJOOAMFEIG = 0,
+	HMPGKDDDFED = 1006,
+	JLBIJPLCGMO = 1012,
+	DJGEAHACNLI = 1036,
+	MBJDAEILFJD = 1013,
+	DJHHOMOGNCL = 1037,
+	FAJDNJPPJJJ = 1001,
+	ACFKLBNILNF = 1007,
+	GPOECHBAEML = 1002,
+	CBIJFDJAOJF = 1004,
+};

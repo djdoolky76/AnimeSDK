@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LoopSubdivSettings_TypeDefinitionIndex = 5262;
+	inline static constexpr unsigned int LoopSubdivSettings_TypeDefinitionIndex = 5263;
 
 	struct alignas(4) LoopSubdivSettings
 	{

@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class IComparer_1
 
 namespace Foundation
 {
-	inline static constexpr unsigned int PriorityQueue_2_TypeDefinitionIndex = 8566;
+	inline static constexpr unsigned int PriorityQueue_2_TypeDefinitionIndex = 8197;
 
 	template <typename T1, typename T2>
 	class PriorityQueue_2 : public ::System::Object

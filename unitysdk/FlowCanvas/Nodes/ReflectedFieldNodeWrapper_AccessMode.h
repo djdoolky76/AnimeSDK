@@ -3,11 +3,11 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ReflectedFieldNodeWrapper_AccessMode_TypeDefinitionIndex = 29701;
+	inline static constexpr unsigned int ReflectedFieldNodeWrapper_AccessMode_TypeDefinitionIndex = 30711;
 
 	enum class ReflectedFieldNodeWrapper_AccessMode : ::System::Int32
 	{
-		GetField = 0,
 		SetField = 1,
+		GetField = 0,
 	};
 }

@@ -3,17 +3,17 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int InteractionSegment_TypeDefinitionIndex = 75684;
+	inline static constexpr unsigned int InteractionSegment_TypeDefinitionIndex = 42433;
 
 	enum class InteractionSegment : ::System::Int32
 	{
-		BeginDrag = 1,
 		Drag = 2,
-		EndTwoPointDrag = 64,
-		EndScroll = 16,
 		BeforeTwoPointDrag = 32,
-		None = 0,
+		BeginDrag = 1,
 		BeforeScroll = 8,
 		EndDrag = 4,
+		EndScroll = 16,
+		EndTwoPointDrag = 64,
+		None = 0,
 	};
 }

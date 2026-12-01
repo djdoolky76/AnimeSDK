@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int MusicBattleMarkerNodeType_TypeDefinitionIndex = 69201;
+	inline static constexpr unsigned int MusicBattleMarkerNodeType_TypeDefinitionIndex = 79878;
 
 	enum class MusicBattleMarkerNodeType : ::System::Int32
 	{

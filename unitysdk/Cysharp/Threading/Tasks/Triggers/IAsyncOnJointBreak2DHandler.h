@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnJointBreak2DHandler_TypeDefinitionIndex = 31441;
+	inline static constexpr unsigned int IAsyncOnJointBreak2DHandler_TypeDefinitionIndex = 32349;
 
 	class IAsyncOnJointBreak2DHandler
 	{

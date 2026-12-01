@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int BloomResolution_TypeDefinitionIndex = 26643;
+	inline static constexpr unsigned int BloomResolution_TypeDefinitionIndex = 27872;
 
 	enum class BloomResolution : ::System::Int32
 	{

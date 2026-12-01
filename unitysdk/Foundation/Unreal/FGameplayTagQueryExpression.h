@@ -4,12 +4,12 @@
 #include "unitysdk/Foundation/Unreal/GameplayTagQueryExpressionType.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERYEXPRESSION_NEW_1_OFFSET UNITYSDK_OFFSET(0x1B7B2610)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERYEXPRESSION_NEW_OFFSET UNITYSDK_OFFSET(0x1B7B25D0)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERYEXPRESSION_NEW_1_OFFSET UNITYSDK_OFFSET(0x190481A0)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERYEXPRESSION_NEW_OFFSET UNITYSDK_OFFSET(0x19048160)
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FGameplayTagQueryExpression_TypeDefinitionIndex = 13024;
+	inline static constexpr unsigned int FGameplayTagQueryExpression_TypeDefinitionIndex = 12722;
 
 	struct alignas(8) FGameplayTagQueryExpression
 	{

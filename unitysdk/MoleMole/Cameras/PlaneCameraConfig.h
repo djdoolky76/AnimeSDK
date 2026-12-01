@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_CAMERAS_PLANECAMERACONFIG_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x19273F70)
-#define MOLEMOLE_CAMERAS_PLANECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19273FE0)
+#define MOLEMOLE_CAMERAS_PLANECAMERACONFIG_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x16BF2300)
+#define MOLEMOLE_CAMERAS_PLANECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16BF2370)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int PlaneCameraConfig_TypeDefinitionIndex = 54315;
+	inline static constexpr unsigned int PlaneCameraConfig_TypeDefinitionIndex = 74759;
 
 	class PlaneCameraConfig : public ::System::Object
 	{

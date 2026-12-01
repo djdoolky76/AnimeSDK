@@ -1,0 +1,48 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class DAIOPBANLIE_NLHLEJIMMCM;
+namespace MoleMole::Battle { class Entity; }
+
+#define DAIOPBANLIE_CCMJBPMFLED_HBDJKFNNAEI_OFFSET UNITYSDK_OFFSET(0x17643780)
+#define DAIOPBANLIE_CCMJBPMFLED_JAOHJCHNKDE_OFFSET UNITYSDK_OFFSET(0x176440F0)
+#define DAIOPBANLIE_CCMJBPMFLED_JKAEIBHNCJE_OFFSET UNITYSDK_OFFSET(0x17643E40)
+#define DAIOPBANLIE_CCMJBPMFLED__CCTOR_OFFSET UNITYSDK_OFFSET(0x17644160)
+#define DAIOPBANLIE_CCMJBPMFLED__CTOR_OFFSET UNITYSDK_OFFSET(0x17644150)
+
+inline static constexpr unsigned int DAIOPBANLIE_CCMJBPMFLED_TypeDefinitionIndex = 80080;
+
+class DAIOPBANLIE_CCMJBPMFLED : public ::System::Object
+{
+public:
+	static ::DAIOPBANLIE_CCMJBPMFLED** StaticGet_EALJOLKPDEI()
+	{
+		return (::DAIOPBANLIE_CCMJBPMFLED**)Il2CppClass::FromTypeDefinitionIndex(DAIOPBANLIE_CCMJBPMFLED_TypeDefinitionIndex)->GetStaticField(0x40AB0);
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DAIOPBANLIE_CCMJBPMFLED__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + DAIOPBANLIE_CCMJBPMFLED__CCTOR_OFFSET))();
+	}
+
+	::System::Void HBDJKFNNAEI(::System::Boolean GBKFBFNDLCL, ::DAIOPBANLIE_NLHLEJIMMCM* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean, ::DAIOPBANLIE_NLHLEJIMMCM*))((::PBYTE)hIl2Cpp + DAIOPBANLIE_CCMJBPMFLED_HBDJKFNNAEI_OFFSET))(this, GBKFBFNDLCL, PHHDCIKMJBO);
+	}
+
+	::System::Void JAOHJCHNKDE(::MoleMole::Battle::Entity* GKLLGGAELNG, ::DAIOPBANLIE_NLHLEJIMMCM* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::DAIOPBANLIE_NLHLEJIMMCM*))((::PBYTE)hIl2Cpp + DAIOPBANLIE_CCMJBPMFLED_JAOHJCHNKDE_OFFSET))(this, GKLLGGAELNG, PHHDCIKMJBO);
+	}
+
+	::System::Void JKAEIBHNCJE(::MoleMole::Battle::Entity* GKLLGGAELNG, ::DAIOPBANLIE_NLHLEJIMMCM* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::DAIOPBANLIE_NLHLEJIMMCM*))((::PBYTE)hIl2Cpp + DAIOPBANLIE_CCMJBPMFLED_JKAEIBHNCJE_OFFSET))(this, GKLLGGAELNG, PHHDCIKMJBO);
+	}
+};

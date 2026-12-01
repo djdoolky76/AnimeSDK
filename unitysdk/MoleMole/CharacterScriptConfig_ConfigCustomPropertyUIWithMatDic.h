@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CHARACTERSCRIPTCONFIG_CONFIGCUSTOMPROPERTYUIWITHMATDIC__CTOR_OFFSET UNITYSDK_OFFSET(0x19086E30)
+#define MOLEMOLE_CHARACTERSCRIPTCONFIG_CONFIGCUSTOMPROPERTYUIWITHMATDIC__CTOR_OFFSET UNITYSDK_OFFSET(0x14F9BBC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CharacterScriptConfig_ConfigCustomPropertyUIWithMatDic_TypeDefinitionIndex = 51778;
+	inline static constexpr unsigned int CharacterScriptConfig_ConfigCustomPropertyUIWithMatDic_TypeDefinitionIndex = 77730;
 
 	class CharacterScriptConfig_ConfigCustomPropertyUIWithMatDic : public ::MoleMole::CharacterScriptConfig_ConfigCustomPropertyUI
 	{

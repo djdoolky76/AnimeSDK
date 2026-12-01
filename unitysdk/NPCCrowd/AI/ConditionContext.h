@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int ConditionContext_TypeDefinitionIndex = 39656;
+	inline static constexpr unsigned int ConditionContext_TypeDefinitionIndex = 46838;
 
 	struct alignas(4) ConditionContext
 	{

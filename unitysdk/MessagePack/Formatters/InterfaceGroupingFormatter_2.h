@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int InterfaceGroupingFormatter_2_TypeDefinitionIndex = 30793;
+	inline static constexpr unsigned int InterfaceGroupingFormatter_2_TypeDefinitionIndex = 30407;
 
 	template <typename T1, typename T2>
 	class InterfaceGroupingFormatter_2 : public ::System::Object

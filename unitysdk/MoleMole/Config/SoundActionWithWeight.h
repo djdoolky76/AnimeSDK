@@ -4,18 +4,18 @@
 
 namespace MoleMole::Config { class ConfigSoundActionGeneral; }
 
-#define MOLEMOLE_CONFIG_SOUNDACTIONWITHWEIGHT__CTOR_OFFSET UNITYSDK_OFFSET(0x1925F250)
+#define MOLEMOLE_CONFIG_SOUNDACTIONWITHWEIGHT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC48480)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SoundActionWithWeight_TypeDefinitionIndex = 88559;
+	inline static constexpr unsigned int SoundActionWithWeight_TypeDefinitionIndex = 57023;
 
 	class SoundActionWithWeight : public ::System::Object
 	{
 	public:
 		::MoleMole::Config::ConfigSoundActionGeneral* soundAction; // 0x10
-		::System::Int32 lastPlay; // 0x18
-		::System::Single weight; // 0x1C
+		::System::Single weight; // 0x18
+		::System::Int32 lastPlay; // 0x1C
 
 		::System::Void _ctor()
 		{

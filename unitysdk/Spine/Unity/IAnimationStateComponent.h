@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int IAnimationStateComponent_TypeDefinitionIndex = 38181;
+	inline static constexpr unsigned int IAnimationStateComponent_TypeDefinitionIndex = 39101;
 
 	class IAnimationStateComponent
 	{

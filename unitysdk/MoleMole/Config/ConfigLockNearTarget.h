@@ -1,39 +1,40 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/ConfigLockTarget.h"
-#include "unitysdk/MGHNAPKHBOG.h"
-#include "unitysdk/MoleMole/Config/ConfigLockNearTarget_JDFNFHLGJDN.h"
-#include "unitysdk/MoleMole/Config/ConfigLockNearTarget_JMBFHFCBPOM.h"
-#include "unitysdk/MoleMole/Config/ConfigLockNearTarget_MIGNEKMGNDG.h"
+#include "unitysdk/GGDFJOBIIIC.h"
+#include "unitysdk/LKOBNCEBOGB.h"
+#include "unitysdk/MoleMole/Config/ConfigLockNearTarget_APMHFOIEPFC.h"
+#include "unitysdk/MoleMole/Config/ConfigLockNearTarget_JEKFMEACBLC.h"
+#include "unitysdk/MoleMole/Config/ConfigLockNearTarget_KIPHPGCANGJ.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class ACNLKLCDALA;
-class CAPAFILOMGC;
-class HAFLGNENJDI;
-class OAMAMDGEJKH;
+class BCELJLLOAFK;
+class CNCEDJHGFGO;
+class FHDIMDAKGBK;
+class MKPBONFLAJL;
 namespace MoleMole::Battle { class Entity; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_AHLDBDIKPJD_OFFSET UNITYSDK_OFFSET(0x16411F90)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_CAPCJFGPJKP_OFFSET UNITYSDK_OFFSET(0x16415D30)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_EFMCGNNHLOP_OFFSET UNITYSDK_OFFSET(0x16414730)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_EJLIFGDOKGH_OFFSET UNITYSDK_OFFSET(0x16415A70)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_FLHGDDHPPPH_OFFSET UNITYSDK_OFFSET(0x16415250)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_HOKMODKPIJM_OFFSET UNITYSDK_OFFSET(0x16412A80)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_IFANKJFNPAD_OFFSET UNITYSDK_OFFSET(0x16415060)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_IGNLCAOMPOC_OFFSET UNITYSDK_OFFSET(0x16414CB0)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_LKIHOOHPNAI_OFFSET UNITYSDK_OFFSET(0x16415700)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_MPCLKAKBFAP_OFFSET UNITYSDK_OFFSET(0x16414900)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_NHANIMFANIC_OFFSET UNITYSDK_OFFSET(0x164145D0)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_NLLENAPEDIF_OFFSET UNITYSDK_OFFSET(0x16411E60)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_OBPHODDCAOF_OFFSET UNITYSDK_OFFSET(0x16415C80)
-#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x16414640)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_DIHAIHLMELM_OFFSET UNITYSDK_OFFSET(0x175F9810)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_ELLBLGNFODE_OFFSET UNITYSDK_OFFSET(0x175F84C0)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_FELFBOGLDHD_OFFSET UNITYSDK_OFFSET(0x175F9060)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_GDODGHHKHDD_OFFSET UNITYSDK_OFFSET(0x175FAC80)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_HDPOCLBJOBP_OFFSET UNITYSDK_OFFSET(0x175F8670)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_KHHNMPECJGO_OFFSET UNITYSDK_OFFSET(0x175F9250)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_KPKFKEHAPFG_OFFSET UNITYSDK_OFFSET(0x175FB030)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_LDJJJNGNBAD_OFFSET UNITYSDK_OFFSET(0x175F9460)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_LFKIFJKAKOM_OFFSET UNITYSDK_OFFSET(0x175F6910)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_LKAFOCLPJKH_OFFSET UNITYSDK_OFFSET(0x175F8CF0)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_LKNEDLBGANF_OFFSET UNITYSDK_OFFSET(0x175F8840)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_NIOOJAFAAEC_OFFSET UNITYSDK_OFFSET(0x175F5AE0)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_PDOJHHAIEAB_OFFSET UNITYSDK_OFFSET(0x175F5C60)
+#define MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x175F8580)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigLockNearTarget_TypeDefinitionIndex = 65939;
+	inline static constexpr unsigned int ConfigLockNearTarget_TypeDefinitionIndex = 57718;
 
 	class ConfigLockNearTarget : public ::MoleMole::Config::ConfigLockTarget
 	{
@@ -64,76 +65,76 @@ namespace MoleMole::Config
 		::System::Boolean PreferManualLockTarget; // 0xA2
 		::System::Boolean IgnoreAISelectTarget; // 0xA3
 		::System::UInt32 _lookIKPrecedenceEntityID; // 0xA4
-		::System::Collections::Generic::List_1<::OAMAMDGEJKH*>* _finalCandidateList; // 0xA8
+		::System::Collections::Generic::List_1<::CNCEDJHGFGO*>* _finalCandidateList; // 0xA8
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET__CTOR_OFFSET))(this);
 		}
 
-		::MGHNAPKHBOG NLLENAPEDIF(::MoleMole::Battle::Entity* AMNIHACKELI, ::System::Boolean IMNFFBEOLCD, ::System::Boolean GDBMNPFHEMF, ::System::Boolean GHCOJHODPLJ, ::System::Boolean JCKGCHEOBCA, ::System::Boolean LLOOEPCHLBN, ::System::Boolean KCFDOHCLAKL, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>* JCLLEIHKKMA, ::MoleMole::Battle::Entity* HGLDEJMEIBC)
+		::GGDFJOBIIIC NIOOJAFAAEC(::MoleMole::Battle::Entity* FJMKJNLDGLJ, ::System::Boolean MLIPKLGMFNK, ::System::Boolean OCDPLKCGENH, ::System::Boolean LJLNBJGJPEH, ::System::Boolean KGCCFEOEIAF, ::System::Boolean MOKFGGKKIDM, ::System::Boolean CCKBJFMMGPP, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>* MJDBABLPBAJ, ::LKOBNCEBOGB EACGJPHGKEN, ::MoleMole::Battle::Entity* IKDDKNDOGKF)
 		{
-			return ((::MGHNAPKHBOG(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_NLLENAPEDIF_OFFSET))(this, AMNIHACKELI, IMNFFBEOLCD, GDBMNPFHEMF, GHCOJHODPLJ, JCKGCHEOBCA, LLOOEPCHLBN, KCFDOHCLAKL, JCLLEIHKKMA, HGLDEJMEIBC);
+			return ((::GGDFJOBIIIC(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>*, ::LKOBNCEBOGB, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_NIOOJAFAAEC_OFFSET))(this, FJMKJNLDGLJ, MLIPKLGMFNK, OCDPLKCGENH, LJLNBJGJPEH, KGCCFEOEIAF, MOKFGGKKIDM, CCKBJFMMGPP, MJDBABLPBAJ, EACGJPHGKEN, IKDDKNDOGKF);
 		}
 
-		::OAMAMDGEJKH* HOKMODKPIJM(::MoleMole::Battle::Entity* CBCNBLOFPLO, ::UnityEngine::Vector3 GKOEEJHILPG, ::UnityEngine::Vector3 PIAJFHFLAAD, ::System::Collections::Generic::List_1<::OAMAMDGEJKH*>* NMLHOFLPLCD, ::System::Single GANKIIECJHF, ::System::Single KNGCNADHHFO, ::HAFLGNENJDI* AEOIHGKHAIL, ::System::Boolean FNEDONOJBON)
+		::CNCEDJHGFGO* LFKIFJKAKOM(::MoleMole::Battle::Entity* MFHPCLJIBGA, ::UnityEngine::Vector3 FKJFDNEMOMG, ::UnityEngine::Vector3 EMLKOOAEABH, ::System::Collections::Generic::List_1<::CNCEDJHGFGO*>* KGDMCMCEALO, ::System::Single OJFPCDJKIOG, ::System::Single JJLJKJLBCLP, ::FHDIMDAKGBK* LKEJACMHJOC, ::System::Boolean MNGPJIENDCN, ::System::Boolean HPBPCFNHLLN)
 		{
-			return ((::OAMAMDGEJKH*(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Collections::Generic::List_1<::OAMAMDGEJKH*>*, ::System::Single, ::System::Single, ::HAFLGNENJDI*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_HOKMODKPIJM_OFFSET))(this, CBCNBLOFPLO, GKOEEJHILPG, PIAJFHFLAAD, NMLHOFLPLCD, GANKIIECJHF, KNGCNADHHFO, AEOIHGKHAIL, FNEDONOJBON);
+			return ((::CNCEDJHGFGO*(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Collections::Generic::List_1<::CNCEDJHGFGO*>*, ::System::Single, ::System::Single, ::FHDIMDAKGBK*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_LFKIFJKAKOM_OFFSET))(this, MFHPCLJIBGA, FKJFDNEMOMG, EMLKOOAEABH, KGDMCMCEALO, OJFPCDJKIOG, JJLJKJLBCLP, LKEJACMHJOC, MNGPJIENDCN, HPBPCFNHLLN);
 		}
 
-		::System::Single EFMCGNNHLOP()
+		::System::Single HDPOCLBJOBP()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_EFMCGNNHLOP_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_HDPOCLBJOBP_OFFSET))(this);
 		}
 
-		::System::Boolean MPCLKAKBFAP(::UnityEngine::Vector3 MDEICMIHPPC, ::UnityEngine::Vector3 DFDIKCJJCCD, ::OAMAMDGEJKH* HODAIDNDKHD)
+		::System::Boolean LKNEDLBGANF(::MoleMole::Battle::Entity* FMCGPINOEPE, ::MoleMole::Battle::Entity* KDGLIEKCDJB, ::CNCEDJHGFGO* GNAPANHMBHO, ::System::Collections::Generic::List_1<::System::UInt32>* OGEBGPLMJBH, ::UnityEngine::Vector3 IEELIABIJHE, ::UnityEngine::Vector3 IJHKABHMJAH, ::System::Single NMIMEECJEHM, ::System::Boolean MNGPJIENDCN, ::System::Boolean BFMKBKFOBCG)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::OAMAMDGEJKH*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_MPCLKAKBFAP_OFFSET))(this, MDEICMIHPPC, DFDIKCJJCCD, HODAIDNDKHD);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::CNCEDJHGFGO*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_LKNEDLBGANF_OFFSET))(this, FMCGPINOEPE, KDGLIEKCDJB, GNAPANHMBHO, OGEBGPLMJBH, IEELIABIJHE, IJHKABHMJAH, NMIMEECJEHM, MNGPJIENDCN, BFMKBKFOBCG);
 		}
 
-		::System::Boolean IGNLCAOMPOC(::UnityEngine::Vector3 MDEICMIHPPC, ::UnityEngine::Vector3 DFDIKCJJCCD, ::OAMAMDGEJKH* HODAIDNDKHD)
+		::System::Boolean LDJJJNGNBAD(::UnityEngine::Vector3 IEELIABIJHE, ::UnityEngine::Vector3 IJHKABHMJAH, ::CNCEDJHGFGO* KDGLIEKCDJB)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::OAMAMDGEJKH*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_IGNLCAOMPOC_OFFSET))(this, MDEICMIHPPC, DFDIKCJJCCD, HODAIDNDKHD);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::CNCEDJHGFGO*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_LDJJJNGNBAD_OFFSET))(this, IEELIABIJHE, IJHKABHMJAH, KDGLIEKCDJB);
 		}
 
-		::UnityEngine::Vector3 IFANKJFNPAD()
+		static ::System::Void ELLBLGNFODE(::MoleMole::Config::ConfigLockNearTarget_JEKFMEACBLC& param_0, ::MoleMole::Config::ConfigLockNearTarget_KIPHPGCANGJ& param_1, ::MoleMole::Config::ConfigLockNearTarget_APMHFOIEPFC& param_2)
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_IFANKJFNPAD_OFFSET))(this);
+			return ((::System::Void(*)(::MoleMole::Config::ConfigLockNearTarget_JEKFMEACBLC&, ::MoleMole::Config::ConfigLockNearTarget_KIPHPGCANGJ&, ::MoleMole::Config::ConfigLockNearTarget_APMHFOIEPFC&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_ELLBLGNFODE_OFFSET))(param_0, param_1, param_2);
 		}
 
-		::System::Boolean FLHGDDHPPPH(::MoleMole::Battle::Entity* OMPHGGCEIBD, ::MoleMole::Battle::Entity* HODAIDNDKHD, ::OAMAMDGEJKH* FDFGNNAJLDN, ::System::Collections::Generic::List_1<::System::UInt32>* PNJOCIIDHOE, ::UnityEngine::Vector3 MDEICMIHPPC, ::UnityEngine::Vector3 DFDIKCJJCCD, ::System::Single ICJDDEMGCOP, ::System::Boolean FNEDONOJBON, ::System::Boolean PLMEOAMMAGN)
+		::GGDFJOBIIIC DIHAIHLMELM(::MoleMole::Battle::Entity* MFHPCLJIBGA, ::MKPBONFLAJL* MIJDJBALKBM, ::FHDIMDAKGBK* LKEJACMHJOC, ::BCELJLLOAFK* DLNCLCIIOBC, ::System::Collections::Generic::List_1<::System::UInt32>* OGEBGPLMJBH, ::UnityEngine::Vector3 IEELIABIJHE, ::UnityEngine::Vector3 IJHKABHMJAH, ::System::Single BGBHBMLBIFC, ::System::Single NMIMEECJEHM, ::System::Boolean MNGPJIENDCN, ::System::Single JJLJKJLBCLP, ::System::Boolean KGCCFEOEIAF, ::System::Boolean OJMAIPPHCMF, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>* MJDBABLPBAJ, ::LKOBNCEBOGB EACGJPHGKEN)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::OAMAMDGEJKH*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_FLHGDDHPPPH_OFFSET))(this, OMPHGGCEIBD, HODAIDNDKHD, FDFGNNAJLDN, PNJOCIIDHOE, MDEICMIHPPC, DFDIKCJJCCD, ICJDDEMGCOP, FNEDONOJBON, PLMEOAMMAGN);
+			return ((::GGDFJOBIIIC(*)(::PVOID, ::MoleMole::Battle::Entity*, ::MKPBONFLAJL*, ::FHDIMDAKGBK*, ::BCELJLLOAFK*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::System::Single, ::System::Boolean, ::System::Single, ::System::Boolean, ::System::Boolean, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>*, ::LKOBNCEBOGB))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_DIHAIHLMELM_OFFSET))(this, MFHPCLJIBGA, MIJDJBALKBM, LKEJACMHJOC, DLNCLCIIOBC, OGEBGPLMJBH, IEELIABIJHE, IJHKABHMJAH, BGBHBMLBIFC, NMIMEECJEHM, MNGPJIENDCN, JJLJKJLBCLP, KGCCFEOEIAF, OJMAIPPHCMF, MJDBABLPBAJ, EACGJPHGKEN);
 		}
 
-		::System::Void OBPHODDCAOF(::MoleMole::Battle::Entity* KECKGDFIALJ)
+		::System::Void KPKFKEHAPFG(::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_OBPHODDCAOF_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_KPKFKEHAPFG_OFFSET))(this, GKLLGGAELNG);
 		}
 
-		::System::Boolean LKIHOOHPNAI(::UnityEngine::Vector3 MDEICMIHPPC, ::UnityEngine::Vector3 DFDIKCJJCCD, ::OAMAMDGEJKH* HODAIDNDKHD, ::System::Boolean FNEDONOJBON)
+		::UnityEngine::Vector3 FELFBOGLDHD()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::OAMAMDGEJKH*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_LKIHOOHPNAI_OFFSET))(this, MDEICMIHPPC, DFDIKCJJCCD, HODAIDNDKHD, FNEDONOJBON);
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_FELFBOGLDHD_OFFSET))(this);
 		}
 
-		::MGHNAPKHBOG AHLDBDIKPJD(::MoleMole::Battle::Entity* CBCNBLOFPLO, ::System::Single KNGCNADHHFO, ::System::Boolean IMNFFBEOLCD, ::System::Boolean GDBMNPFHEMF, ::System::Boolean GHCOJHODPLJ, ::System::Boolean JCKGCHEOBCA, ::System::Boolean LLOOEPCHLBN, ::System::Boolean KCFDOHCLAKL, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>* JCLLEIHKKMA, ::MoleMole::Battle::Entity* HGLDEJMEIBC)
+		::System::Boolean LKAFOCLPJKH(::UnityEngine::Vector3 IEELIABIJHE, ::UnityEngine::Vector3 IJHKABHMJAH, ::CNCEDJHGFGO* KDGLIEKCDJB, ::System::Boolean MNGPJIENDCN)
 		{
-			return ((::MGHNAPKHBOG(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_AHLDBDIKPJD_OFFSET))(this, CBCNBLOFPLO, KNGCNADHHFO, IMNFFBEOLCD, GDBMNPFHEMF, GHCOJHODPLJ, JCKGCHEOBCA, LLOOEPCHLBN, KCFDOHCLAKL, JCLLEIHKKMA, HGLDEJMEIBC);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::CNCEDJHGFGO*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_LKAFOCLPJKH_OFFSET))(this, IEELIABIJHE, IJHKABHMJAH, KDGLIEKCDJB, MNGPJIENDCN);
 		}
 
-		static ::System::Void NHANIMFANIC(::MoleMole::Config::ConfigLockNearTarget_JDFNFHLGJDN& param_0, ::MoleMole::Config::ConfigLockNearTarget_MIGNEKMGNDG& param_1, ::MoleMole::Config::ConfigLockNearTarget_JMBFHFCBPOM& param_2)
+		static ::System::Boolean KHHNMPECJGO(::CNCEDJHGFGO* KDGLIEKCDJB, ::UnityEngine::Vector3 IEELIABIJHE, ::UnityEngine::Vector3 IJHKABHMJAH, ::System::Single HDIADGAJLJC)
 		{
-			return ((::System::Void(*)(::MoleMole::Config::ConfigLockNearTarget_JDFNFHLGJDN&, ::MoleMole::Config::ConfigLockNearTarget_MIGNEKMGNDG&, ::MoleMole::Config::ConfigLockNearTarget_JMBFHFCBPOM&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_NHANIMFANIC_OFFSET))(param_0, param_1, param_2);
+			return ((::System::Boolean(*)(::CNCEDJHGFGO*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_KHHNMPECJGO_OFFSET))(KDGLIEKCDJB, IEELIABIJHE, IJHKABHMJAH, HDIADGAJLJC);
 		}
 
-		static ::System::Boolean EJLIFGDOKGH(::OAMAMDGEJKH* HODAIDNDKHD, ::UnityEngine::Vector3 MDEICMIHPPC, ::UnityEngine::Vector3 DFDIKCJJCCD, ::System::Single NFHLODHMCHC)
+		::GGDFJOBIIIC PDOJHHAIEAB(::MoleMole::Battle::Entity* MFHPCLJIBGA, ::System::Single JJLJKJLBCLP, ::System::Boolean MLIPKLGMFNK, ::System::Boolean OCDPLKCGENH, ::System::Boolean LJLNBJGJPEH, ::System::Boolean KGCCFEOEIAF, ::System::Boolean MOKFGGKKIDM, ::System::Boolean CCKBJFMMGPP, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>* MJDBABLPBAJ, ::LKOBNCEBOGB EACGJPHGKEN, ::MoleMole::Battle::Entity* IKDDKNDOGKF)
 		{
-			return ((::System::Boolean(*)(::OAMAMDGEJKH*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_EJLIFGDOKGH_OFFSET))(HODAIDNDKHD, MDEICMIHPPC, DFDIKCJJCCD, NFHLODHMCHC);
+			return ((::GGDFJOBIIIC(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Boolean, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>*, ::LKOBNCEBOGB, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_PDOJHHAIEAB_OFFSET))(this, MFHPCLJIBGA, JJLJKJLBCLP, MLIPKLGMFNK, OCDPLKCGENH, LJLNBJGJPEH, KGCCFEOEIAF, MOKFGGKKIDM, CCKBJFMMGPP, MJDBABLPBAJ, EACGJPHGKEN, IKDDKNDOGKF);
 		}
 
-		::MGHNAPKHBOG CAPCJFGPJKP(::MoleMole::Battle::Entity* CBCNBLOFPLO, ::CAPAFILOMGC* JPMBBNEMEDD, ::HAFLGNENJDI* AEOIHGKHAIL, ::ACNLKLCDALA* CCAPFHEOCPJ, ::System::Collections::Generic::List_1<::System::UInt32>* PNJOCIIDHOE, ::UnityEngine::Vector3 MDEICMIHPPC, ::UnityEngine::Vector3 DFDIKCJJCCD, ::System::Single HHHIKNNFLPM, ::System::Single ICJDDEMGCOP, ::System::Boolean FNEDONOJBON, ::System::Single KNGCNADHHFO, ::System::Boolean JCKGCHEOBCA, ::System::Boolean PDLDKFJJOIB, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>* JCLLEIHKKMA)
+		::System::Boolean GDODGHHKHDD(::UnityEngine::Vector3 IEELIABIJHE, ::UnityEngine::Vector3 IJHKABHMJAH, ::CNCEDJHGFGO* KDGLIEKCDJB)
 		{
-			return ((::MGHNAPKHBOG(*)(::PVOID, ::MoleMole::Battle::Entity*, ::CAPAFILOMGC*, ::HAFLGNENJDI*, ::ACNLKLCDALA*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::System::Single, ::System::Boolean, ::System::Single, ::System::Boolean, ::System::Boolean, ::System::Func_3<::MoleMole::Battle::Entity*, ::MoleMole::Battle::Entity*, ::System::Boolean>*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_CAPCJFGPJKP_OFFSET))(this, CBCNBLOFPLO, JPMBBNEMEDD, AEOIHGKHAIL, CCAPFHEOCPJ, PNJOCIIDHOE, MDEICMIHPPC, DFDIKCJJCCD, HHHIKNNFLPM, ICJDDEMGCOP, FNEDONOJBON, KNGCNADHHFO, JCKGCHEOBCA, PDLDKFJJOIB, JCLLEIHKKMA);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::CNCEDJHGFGO*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLOCKNEARTARGET_GDODGHHKHDD_OFFSET))(this, IEELIABIJHE, IJHKABHMJAH, KDGLIEKCDJB);
 		}
 	};
 }

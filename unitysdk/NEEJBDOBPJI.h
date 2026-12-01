@@ -1,0 +1,16 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Attribute.h"
+
+#define NEEJBDOBPJI__CTOR_OFFSET UNITYSDK_OFFSET(0x10D75560)
+
+inline static constexpr unsigned int NEEJBDOBPJI_TypeDefinitionIndex = 87189;
+
+class NEEJBDOBPJI : public ::System::Attribute
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEEJBDOBPJI__CTOR_OFFSET))(this);
+	}
+};

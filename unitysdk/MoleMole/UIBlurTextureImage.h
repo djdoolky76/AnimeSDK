@@ -4,22 +4,22 @@
 
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_UIBLURTEXTUREIMAGE_AWAKE_OFFSET UNITYSDK_OFFSET(0x17FF9C40)
-#define MOLEMOLE_UIBLURTEXTUREIMAGE_GPGLNOBDBGJ_OFFSET UNITYSDK_OFFSET(0x17FFA060)
-#define MOLEMOLE_UIBLURTEXTUREIMAGE_SETTEXTURE_OFFSET UNITYSDK_OFFSET(0x17FF9CE0)
-#define MOLEMOLE_UIBLURTEXTUREIMAGE__CCTOR_OFFSET UNITYSDK_OFFSET(0x17FFA020)
-#define MOLEMOLE_UIBLURTEXTUREIMAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x17FF9F80)
+#define MOLEMOLE_UIBLURTEXTUREIMAGE_AWAKE_OFFSET UNITYSDK_OFFSET(0x1A9E8830)
+#define MOLEMOLE_UIBLURTEXTUREIMAGE_MJANMCIGDEN_OFFSET UNITYSDK_OFFSET(0x1A9E8C50)
+#define MOLEMOLE_UIBLURTEXTUREIMAGE_SETTEXTURE_OFFSET UNITYSDK_OFFSET(0x1A9E88D0)
+#define MOLEMOLE_UIBLURTEXTUREIMAGE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A9E8C10)
+#define MOLEMOLE_UIBLURTEXTUREIMAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A9E8B70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBlurTextureImage_TypeDefinitionIndex = 78256;
+	inline static constexpr unsigned int UIBlurTextureImage_TypeDefinitionIndex = 80498;
 
 	class UIBlurTextureImage : public ::MoleMole::UIBlurBaseImage
 	{
 	public:
-		static ::System::Int32* StaticGet_FNCOEANIFEL()
+		static ::System::Int32* StaticGet_LCJGBBGMOCN()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIBlurTextureImage_TypeDefinitionIndex)->GetStaticField(0x10EC0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIBlurTextureImage_TypeDefinitionIndex)->GetStaticField(0x11740);
 		}
 		// static const ::System::String* matPath; // 0x0
 
@@ -38,14 +38,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLURTEXTUREIMAGE_AWAKE_OFFSET))(this);
 		}
 
-		::System::Void SetTexture(::UnityEngine::Texture* GLBPBKDPCBD)
+		::System::Void SetTexture(::UnityEngine::Texture* MBJBMGMAFMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Texture*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLURTEXTUREIMAGE_SETTEXTURE_OFFSET))(this, GLBPBKDPCBD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Texture*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLURTEXTUREIMAGE_SETTEXTURE_OFFSET))(this, MBJBMGMAFMN);
 		}
 
-		::System::Void GPGLNOBDBGJ()
+		::System::Void MJANMCIGDEN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLURTEXTUREIMAGE_GPGLNOBDBGJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLURTEXTUREIMAGE_MJANMCIGDEN_OFFSET))(this);
 		}
 	};
 }

@@ -5,7 +5,7 @@ namespace MoleMole { template <typename T> class EmptyList_1; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EmptyList_1_TypeDefinitionIndex = 77136;
+	inline static constexpr unsigned int EmptyList_1_TypeDefinitionIndex = 76274;
 
 	template <typename T>
 	class EmptyList_1

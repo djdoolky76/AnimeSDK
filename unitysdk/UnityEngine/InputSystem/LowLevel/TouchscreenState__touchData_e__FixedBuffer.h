@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int TouchscreenState__touchData_e__FixedBuffer_TypeDefinitionIndex = 31966;
+	inline static constexpr unsigned int TouchscreenState__touchData_e__FixedBuffer_TypeDefinitionIndex = 32874;
 
 	struct alignas(4) TouchscreenState__touchData_e__FixedBuffer
 	{

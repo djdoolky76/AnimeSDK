@@ -6,11 +6,11 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_EXPERIMENTAL_RENDERING_UNIVERSAL_RENDEROBJECTS_FILTERSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1569A0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_UNIVERSAL_RENDEROBJECTS_FILTERSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C15E0)
 
 namespace UnityEngine::Experimental::Rendering::Universal
 {
-	inline static constexpr unsigned int RenderObjects_FilterSettings_TypeDefinitionIndex = 26219;
+	inline static constexpr unsigned int RenderObjects_FilterSettings_TypeDefinitionIndex = 27721;
 
 	class RenderObjects_FilterSettings : public ::System::Object
 	{

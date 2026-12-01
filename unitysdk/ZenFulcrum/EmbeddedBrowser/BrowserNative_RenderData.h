@@ -4,7 +4,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative_RenderData_TypeDefinitionIndex = 32673;
+	inline static constexpr unsigned int BrowserNative_RenderData_TypeDefinitionIndex = 33581;
 
 	struct alignas(4) BrowserNative_RenderData
 	{

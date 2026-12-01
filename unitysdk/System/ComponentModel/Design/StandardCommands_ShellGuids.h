@@ -3,7 +3,7 @@
 #include "unitysdk/System/Guid.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_COMPONENTMODEL_DESIGN_STANDARDCOMMANDS_SHELLGUIDS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF1D810)
+#define SYSTEM_COMPONENTMODEL_DESIGN_STANDARDCOMMANDS_SHELLGUIDS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F535E00)
 
 namespace System::ComponentModel::Design
 {
@@ -12,11 +12,11 @@ namespace System::ComponentModel::Design
 	class StandardCommands_ShellGuids : public ::System::Object
 	{
 	public:
-		static ::System::Guid* StaticGet_SID_SOleComponentUIManager()
+		static ::System::Guid* StaticGet_guidDsdCmdId()
 		{
 			return (::System::Guid*)Il2CppClass::FromTypeDefinitionIndex(StandardCommands_ShellGuids_TypeDefinitionIndex)->GetStaticField(0x11F0);
 		}
-		static ::System::Guid* StaticGet_guidDsdCmdId()
+		static ::System::Guid* StaticGet_GUID_PropertyBrowserToolWindow()
 		{
 			return (::System::Guid*)Il2CppClass::FromTypeDefinitionIndex(StandardCommands_ShellGuids_TypeDefinitionIndex)->GetStaticField(0x1200);
 		}
@@ -28,7 +28,7 @@ namespace System::ComponentModel::Design
 		{
 			return (::System::Guid*)Il2CppClass::FromTypeDefinitionIndex(StandardCommands_ShellGuids_TypeDefinitionIndex)->GetStaticField(0x1220);
 		}
-		static ::System::Guid* StaticGet_GUID_PropertyBrowserToolWindow()
+		static ::System::Guid* StaticGet_SID_SOleComponentUIManager()
 		{
 			return (::System::Guid*)Il2CppClass::FromTypeDefinitionIndex(StandardCommands_ShellGuids_TypeDefinitionIndex)->GetStaticField(0x1230);
 		}

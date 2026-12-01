@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_MUSICGAME_MUSICCALIBRATIONDATA_GET_TIMESTAMP_OFFSET UNITYSDK_OFFSET(0x12B835C0)
-#define MOLEMOLE_MUSICGAME_MUSICCALIBRATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12B835D0)
+#define MOLEMOLE_MUSICGAME_MUSICCALIBRATIONDATA_GET_TIMESTAMP_OFFSET UNITYSDK_OFFSET(0x1B436D90)
+#define MOLEMOLE_MUSICGAME_MUSICCALIBRATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B436DA0)
 
 namespace MoleMole::MusicGame
 {
-	inline static constexpr unsigned int MusicCalibrationData_TypeDefinitionIndex = 58305;
+	inline static constexpr unsigned int MusicCalibrationData_TypeDefinitionIndex = 57069;
 
 	class MusicCalibrationData : public ::System::Object
 	{

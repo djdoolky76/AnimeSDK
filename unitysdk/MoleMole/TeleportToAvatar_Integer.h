@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TeleportToAvatar_Integer_TypeDefinitionIndex = 82657;
+	inline static constexpr unsigned int TeleportToAvatar_Integer_TypeDefinitionIndex = 76831;
 
 	struct alignas(8) TeleportToAvatar_Integer
 	{

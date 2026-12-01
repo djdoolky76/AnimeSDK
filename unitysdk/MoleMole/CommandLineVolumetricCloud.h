@@ -5,13 +5,13 @@
 
 namespace MoleMole { class VolumetricCloudProfileContext; }
 
-#define MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x11E72490)
-#define MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x11E725A0)
-#define MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD__CTOR_OFFSET UNITYSDK_OFFSET(0x11E72560)
+#define MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x13642860)
+#define MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x13642970)
+#define MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD__CTOR_OFFSET UNITYSDK_OFFSET(0x13642930)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineVolumetricCloud_TypeDefinitionIndex = 50840;
+	inline static constexpr unsigned int CommandLineVolumetricCloud_TypeDefinitionIndex = 64498;
 
 	class CommandLineVolumetricCloud
 	{
@@ -23,14 +23,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineVolumetricCloud* ALEKEEINDAO(::MoleMole::VolumetricCloudProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineVolumetricCloud* ICBKMNGPBJL(::MoleMole::VolumetricCloudProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineVolumetricCloud*(*)(::PVOID, ::MoleMole::VolumetricCloudProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineVolumetricCloud*(*)(::PVOID, ::MoleMole::VolumetricCloudProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::VolumetricCloudProfileContext* PMKOMFHNKOE(::MoleMole::VolumetricCloudProfileContext* LJBPECKCCEA)
+		::MoleMole::VolumetricCloudProfileContext* PEPACCOCMBP(::MoleMole::VolumetricCloudProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::VolumetricCloudProfileContext*(*)(::PVOID, ::MoleMole::VolumetricCloudProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::VolumetricCloudProfileContext*(*)(::PVOID, ::MoleMole::VolumetricCloudProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEVOLUMETRICCLOUD_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

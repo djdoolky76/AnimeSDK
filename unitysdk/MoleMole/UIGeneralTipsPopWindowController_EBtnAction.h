@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralTipsPopWindowController_EBtnAction_TypeDefinitionIndex = 73793;
+	inline static constexpr unsigned int UIGeneralTipsPopWindowController_EBtnAction_TypeDefinitionIndex = 96074;
 
 	enum class UIGeneralTipsPopWindowController_EBtnAction : ::System::Int32
 	{
-		Go = 3,
 		Ok = 1,
-		Cancel = 2,
 		Close = 4,
+		Cancel = 2,
+		Go = 3,
 	};
 }

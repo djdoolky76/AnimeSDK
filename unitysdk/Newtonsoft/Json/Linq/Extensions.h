@@ -8,14 +8,14 @@ namespace Newtonsoft::Json::Linq { class JToken; }
 namespace Newtonsoft::Json::Linq { template <typename T> class IJEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define NEWTONSOFT_JSON_LINQ_EXTENSIONS_ASJENUMERABLE_OFFSET UNITYSDK_OFFSET(0x1F781990)
-#define NEWTONSOFT_JSON_LINQ_EXTENSIONS_PROPERTIES_OFFSET UNITYSDK_OFFSET(0x1F7816E0)
-#define NEWTONSOFT_JSON_LINQ_EXTENSIONS_VALUES_1_OFFSET UNITYSDK_OFFSET(0x1F7819D0)
-#define NEWTONSOFT_JSON_LINQ_EXTENSIONS_VALUES_OFFSET UNITYSDK_OFFSET(0x1F781920)
+#define NEWTONSOFT_JSON_LINQ_EXTENSIONS_ASJENUMERABLE_OFFSET UNITYSDK_OFFSET(0x20E8E330)
+#define NEWTONSOFT_JSON_LINQ_EXTENSIONS_PROPERTIES_OFFSET UNITYSDK_OFFSET(0x20E8E080)
+#define NEWTONSOFT_JSON_LINQ_EXTENSIONS_VALUES_1_OFFSET UNITYSDK_OFFSET(0x20E8E370)
+#define NEWTONSOFT_JSON_LINQ_EXTENSIONS_VALUES_OFFSET UNITYSDK_OFFSET(0x20E8E2C0)
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int Extensions_TypeDefinitionIndex = 7169;
+	inline static constexpr unsigned int Extensions_TypeDefinitionIndex = 7174;
 
 	class Extensions : public ::System::Object
 	{

@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int ReadOnlyRawPtr_1_TypeDefinitionIndex = 27712;
+	inline static constexpr unsigned int ReadOnlyRawPtr_1_TypeDefinitionIndex = 28605;
 
 	template <typename T>
 	struct alignas(8) ReadOnlyRawPtr_1

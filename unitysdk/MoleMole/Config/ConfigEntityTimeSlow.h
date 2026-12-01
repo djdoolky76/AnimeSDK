@@ -4,13 +4,13 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYTIMESLOW_GBFDGJHMKFK_OFFSET UNITYSDK_OFFSET(0x1A02C570)
-#define MOLEMOLE_CONFIG_CONFIGENTITYTIMESLOW_GET_DURATION_OFFSET UNITYSDK_OFFSET(0x1A02C500)
-#define MOLEMOLE_CONFIG_CONFIGENTITYTIMESLOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1A02C550)
+#define MOLEMOLE_CONFIG_CONFIGENTITYTIMESLOW_DBHGPEDNCJH_OFFSET UNITYSDK_OFFSET(0x18CA5E40)
+#define MOLEMOLE_CONFIG_CONFIGENTITYTIMESLOW_GET_DURATION_OFFSET UNITYSDK_OFFSET(0x18CA5DD0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYTIMESLOW__CTOR_OFFSET UNITYSDK_OFFSET(0x18CA5E20)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityTimeSlow_TypeDefinitionIndex = 91305;
+	inline static constexpr unsigned int ConfigEntityTimeSlow_TypeDefinitionIndex = 88017;
 
 	class ConfigEntityTimeSlow : public ::MoleMole::Config::ConfigEntityTimeSlowBase
 	{
@@ -35,9 +35,9 @@ namespace MoleMole::Config
 			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGENTITYTIMESLOW_GET_DURATION_OFFSET))(this);
 		}
 
-		::System::Single GBFDGJHMKFK()
+		::System::Single DBHGPEDNCJH()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGENTITYTIMESLOW_GBFDGJHMKFK_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGENTITYTIMESLOW_DBHGPEDNCJH_OFFSET))(this);
 		}
 	};
 }

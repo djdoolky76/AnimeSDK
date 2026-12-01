@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ZXING_PDF417_INTERNAL_DIMENSIONS_GET_MAXCOLS_OFFSET UNITYSDK_OFFSET(0x1C324960)
-#define ZXING_PDF417_INTERNAL_DIMENSIONS_GET_MAXROWS_OFFSET UNITYSDK_OFFSET(0x1C324980)
-#define ZXING_PDF417_INTERNAL_DIMENSIONS_GET_MINCOLS_OFFSET UNITYSDK_OFFSET(0x1C324950)
-#define ZXING_PDF417_INTERNAL_DIMENSIONS_GET_MINROWS_OFFSET UNITYSDK_OFFSET(0x1C324970)
+#define ZXING_PDF417_INTERNAL_DIMENSIONS_GET_MAXCOLS_OFFSET UNITYSDK_OFFSET(0x1D7C4320)
+#define ZXING_PDF417_INTERNAL_DIMENSIONS_GET_MAXROWS_OFFSET UNITYSDK_OFFSET(0x1D7C4340)
+#define ZXING_PDF417_INTERNAL_DIMENSIONS_GET_MINCOLS_OFFSET UNITYSDK_OFFSET(0x1D7C4310)
+#define ZXING_PDF417_INTERNAL_DIMENSIONS_GET_MINROWS_OFFSET UNITYSDK_OFFSET(0x1D7C4330)
 
 namespace ZXing::PDF417::Internal
 {
-	inline static constexpr unsigned int Dimensions_TypeDefinitionIndex = 18658;
+	inline static constexpr unsigned int Dimensions_TypeDefinitionIndex = 19230;
 
 	class Dimensions : public ::System::Object
 	{
 	public:
-		::System::Int32 maxCols; // 0x10
-		::System::Int32 minRows; // 0x14
+		::System::Int32 minRows; // 0x10
+		::System::Int32 maxCols; // 0x14
 		::System::Int32 minCols; // 0x18
 		::System::Int32 maxRows; // 0x1C
 

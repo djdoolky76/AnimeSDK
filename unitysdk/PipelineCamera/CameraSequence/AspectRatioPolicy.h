@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define PIPELINECAMERA_CAMERASEQUENCE_ASPECTRATIOPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC2EC90)
+#define PIPELINECAMERA_CAMERASEQUENCE_ASPECTRATIOPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x20359420)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int AspectRatioPolicy_TypeDefinitionIndex = 36572;
+	inline static constexpr unsigned int AspectRatioPolicy_TypeDefinitionIndex = 37490;
 
 	class AspectRatioPolicy
 	{

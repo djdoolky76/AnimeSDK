@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int IPointerExitHandler_TypeDefinitionIndex = 18520;
+	inline static constexpr unsigned int IPointerExitHandler_TypeDefinitionIndex = 19092;
 
 	class IPointerExitHandler
 	{

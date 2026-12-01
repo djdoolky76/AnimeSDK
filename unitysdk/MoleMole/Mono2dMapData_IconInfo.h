@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_MONO2DMAPDATA_ICONINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1042FF70)
+#define MOLEMOLE_MONO2DMAPDATA_ICONINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1187F230)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int Mono2dMapData_IconInfo_TypeDefinitionIndex = 75760;
+	inline static constexpr unsigned int Mono2dMapData_IconInfo_TypeDefinitionIndex = 91507;
 
 	class Mono2dMapData_IconInfo : public ::System::Object
 	{

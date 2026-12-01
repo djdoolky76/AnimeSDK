@@ -7,7 +7,7 @@ namespace System::Reflection { class ConstructorInfo; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int DerivedDictionaryFormatter_3_TypeDefinitionIndex = 7464;
+	inline static constexpr unsigned int DerivedDictionaryFormatter_3_TypeDefinitionIndex = 7469;
 
 	template <typename T1, typename T2, typename T3>
 	class DerivedDictionaryFormatter_3

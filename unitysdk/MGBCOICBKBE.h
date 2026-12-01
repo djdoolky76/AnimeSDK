@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FNIMDGKAIEF.h"
+
+class BBIMPACGOEO;
+class MMJBHPLHKIB;
+
+#define MGBCOICBKBE_APLLHNOBCCN_OFFSET UNITYSDK_OFFSET(0x1D9F4F70)
+#define MGBCOICBKBE_HFILHKDFJME_OFFSET UNITYSDK_OFFSET(0x1D9F5220)
+#define MGBCOICBKBE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F5190)
+
+inline static constexpr unsigned int MGBCOICBKBE_TypeDefinitionIndex = 75940;
+
+class MGBCOICBKBE : public ::FNIMDGKAIEF
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MGBCOICBKBE__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean APLLHNOBCCN(::MMJBHPLHKIB* HEIOCNHEOIL, ::BBIMPACGOEO* OJLOONGOLAH)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::MMJBHPLHKIB*, ::BBIMPACGOEO*))((::PBYTE)hIl2Cpp + MGBCOICBKBE_APLLHNOBCCN_OFFSET))(this, HEIOCNHEOIL, OJLOONGOLAH);
+	}
+
+	::System::Boolean HFILHKDFJME(::MMJBHPLHKIB* JHCNJMPAMGC, ::BBIMPACGOEO* HKHKMBJKEBI)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::MMJBHPLHKIB*, ::BBIMPACGOEO*))((::PBYTE)hIl2Cpp + MGBCOICBKBE_HFILHKDFJME_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+};

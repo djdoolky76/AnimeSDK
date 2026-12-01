@@ -6,9 +6,9 @@
 
 namespace System { class String; }
 
-#define MB_TEXTUREARRAYFORMAT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F8322D0)
+#define MB_TEXTUREARRAYFORMAT__CTOR_OFFSET UNITYSDK_OFFSET(0x20F74920)
 
-inline static constexpr unsigned int MB_TextureArrayFormat_TypeDefinitionIndex = 96146;
+inline static constexpr unsigned int MB_TextureArrayFormat_TypeDefinitionIndex = 100192;
 
 class MB_TextureArrayFormat : public ::System::Object
 {

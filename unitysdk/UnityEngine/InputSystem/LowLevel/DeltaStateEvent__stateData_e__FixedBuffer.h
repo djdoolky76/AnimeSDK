@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int DeltaStateEvent__stateData_e__FixedBuffer_TypeDefinitionIndex = 31970;
+	inline static constexpr unsigned int DeltaStateEvent__stateData_e__FixedBuffer_TypeDefinitionIndex = 32878;
 
 	struct alignas(4) DeltaStateEvent__stateData_e__FixedBuffer
 	{

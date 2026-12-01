@@ -2,28 +2,28 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BNFIIBMAMDO;
+class MHPMMOIEKJJ;
 namespace MoleMole { class UIBossChallengeSelectZonePageController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170501A0)
-#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_B__1_OFFSET UNITYSDK_OFFSET(0x17050230)
-#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_B__2_OFFSET UNITYSDK_OFFSET(0x170503A0)
-#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_B__3_OFFSET UNITYSDK_OFFSET(0x17050510)
-#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_G__SORTKEY_0_OFFSET UNITYSDK_OFFSET(0x170501B0)
+#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4D12F0)
+#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_B__1_OFFSET UNITYSDK_OFFSET(0x1C4D1380)
+#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_B__2_OFFSET UNITYSDK_OFFSET(0x1C4D14F0)
+#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_B__3_OFFSET UNITYSDK_OFFSET(0x1C4D1660)
+#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_G__SORTKEY_0_OFFSET UNITYSDK_OFFSET(0x1C4D1300)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBossChallengeSelectZonePageController___c__DisplayClass8_0_TypeDefinitionIndex = 54720;
+	inline static constexpr unsigned int UIBossChallengeSelectZonePageController___c__DisplayClass8_0_TypeDefinitionIndex = 39259;
 
 	class UIBossChallengeSelectZonePageController___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::BNFIIBMAMDO* hadalModel; // 0x10
+		::MoleMole::UIBossChallengeSelectZonePageController* __4__this; // 0x10
 		::UnityEngine::Events::UnityAction* __9__3; // 0x18
-		::System::Collections::Generic::List_1<::System::Int32>* allNewHadalZoneIDs; // 0x20
-		::MoleMole::UIBossChallengeSelectZonePageController* __4__this; // 0x28
+		::MHPMMOIEKJJ* hadalModel; // 0x20
+		::System::Collections::Generic::List_1<::System::Int32>* allNewHadalZoneIDs; // 0x28
 
 		::System::Void _ctor()
 		{

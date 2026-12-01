@@ -6,32 +6,32 @@
 #include "unitysdk/FlexBuffers/FlxValue.h"
 #include "unitysdk/MoleMole/EntityHandle.h"
 
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace MoleMole { class MonoItemState; }
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x127934A0)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x127935A0)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x12793450)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x12793B80)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x12793740)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x12793590)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x12793BE0)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x127937C0)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_ONPOSTENTITYREADY_OFFSET UNITYSDK_OFFSET(0x12793F60)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x12793DD0)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x12793A40)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_UPDATEITEMSTATE_OFFSET UNITYSDK_OFFSET(0x12794220)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x12794560)
-#define MOLEMOLE_CONFIG_ITEMSTATETRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x12794570)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1C14E090)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1C14E190)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1C14E040)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1C14E770)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1C14E330)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1C14E180)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1C14E7D0)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1C14E3B0)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_ONPOSTENTITYREADY_OFFSET UNITYSDK_OFFSET(0x1C14EB50)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1C14E9C0)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1C14E630)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT_UPDATEITEMSTATE_OFFSET UNITYSDK_OFFSET(0x1C14EE10)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C14F150)
+#define MOLEMOLE_CONFIG_ITEMSTATETRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1C14F160)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ItemStateTrait_TypeDefinitionIndex = 76746;
+	inline static constexpr unsigned int ItemStateTrait_TypeDefinitionIndex = 79353;
 
 	class ItemStateTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
@@ -58,9 +58,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -78,19 +78,19 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::ItemStateTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::ItemStateTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::ItemStateTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::ItemStateTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::ItemStateTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
 		::System::Void OnPostEntityReady(::MoleMole::EntityHandle entityHandle)
@@ -103,9 +103,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::MoleMole::MonoItemState*, ::System::Collections::Generic::List_1<::MoleMole::Config::StringBoolPair>*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT_UPDATEITEMSTATE_OFFSET))(monoItemState, itemStateList);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ITEMSTATETRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 	};
 }

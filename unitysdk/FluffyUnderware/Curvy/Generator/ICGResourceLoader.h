@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int ICGResourceLoader_TypeDefinitionIndex = 37658;
+	inline static constexpr unsigned int ICGResourceLoader_TypeDefinitionIndex = 38432;
 
 	class ICGResourceLoader
 	{

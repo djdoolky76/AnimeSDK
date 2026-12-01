@@ -8,15 +8,15 @@
 namespace MoleMole::Timeline { class WwiseAudioBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x19D00DC0)
-#define MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x19D00DB0)
-#define MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_GPGDFMIHALE_OFFSET UNITYSDK_OFFSET(0x19D01160)
-#define MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_KOPLHACOBFC_OFFSET UNITYSDK_OFFSET(0x19D01080)
-#define MOLEMOLE_TIMELINE_WWISEAUDIOCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x19D011C0)
+#define MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_BCBOAAJEADC_OFFSET UNITYSDK_OFFSET(0x1CA238A0)
+#define MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1CA235E0)
+#define MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1CA235D0)
+#define MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_KPLOHJJMLLA_OFFSET UNITYSDK_OFFSET(0x1CA23980)
+#define MOLEMOLE_TIMELINE_WWISEAUDIOCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA239E0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int WwiseAudioClip_TypeDefinitionIndex = 90120;
+	inline static constexpr unsigned int WwiseAudioClip_TypeDefinitionIndex = 62838;
 
 	class WwiseAudioClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -36,19 +36,19 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 
-		::System::Boolean GPGDFMIHALE()
+		::System::Boolean BCBOAAJEADC()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_GPGDFMIHALE_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_BCBOAAJEADC_OFFSET))(this);
 		}
 
-		::System::Boolean KOPLHACOBFC()
+		::System::Boolean KPLOHJJMLLA()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_KOPLHACOBFC_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEAUDIOCLIP_KPLOHJJMLLA_OFFSET))(this);
 		}
 	};
 }

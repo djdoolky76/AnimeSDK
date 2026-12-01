@@ -5,11 +5,11 @@
 namespace Cysharp::Threading::Tasks { class UniTaskCompletionSource; }
 namespace MoleMole { class UIAbyssS2EntrancePageController; }
 
-#define MOLEMOLE_UIABYSSS2ENTRANCEPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18980650)
+#define MOLEMOLE_UIABYSSS2ENTRANCEPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14786FB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2EntrancePageController___c__DisplayClass22_0_TypeDefinitionIndex = 60672;
+	inline static constexpr unsigned int UIAbyssS2EntrancePageController___c__DisplayClass22_0_TypeDefinitionIndex = 92271;
 
 	class UIAbyssS2EntrancePageController___c__DisplayClass22_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int MiniJSON_Parser_TOKEN_TypeDefinitionIndex = 33432;
+	inline static constexpr unsigned int MiniJSON_Parser_TOKEN_TypeDefinitionIndex = 34340;
 
 	enum class MiniJSON_Parser_TOKEN : ::System::Int32
 	{

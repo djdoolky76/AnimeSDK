@@ -7,7 +7,7 @@ namespace UnityEngine { class Transform; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem_TemporaryCollisionTargetPose_TypeDefinitionIndex = 56768;
+	inline static constexpr unsigned int PinballSubsystem_TemporaryCollisionTargetPose_TypeDefinitionIndex = 69725;
 
 	struct alignas(8) PinballSubsystem_TemporaryCollisionTargetPose
 	{

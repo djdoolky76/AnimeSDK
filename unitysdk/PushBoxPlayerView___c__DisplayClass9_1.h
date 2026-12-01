@@ -3,10 +3,10 @@
 #include "unitysdk/PushBoxPlayerView_PushBoxPlayerAppearance.h"
 #include "unitysdk/System/Object.h"
 
-#define PUSHBOXPLAYERVIEW___C__DISPLAYCLASS9_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2C9D80)
-#define PUSHBOXPLAYERVIEW___C__DISPLAYCLASS9_1__SETAPPEARANCE_B__0_OFFSET UNITYSDK_OFFSET(0x1C2C9D90)
+#define PUSHBOXPLAYERVIEW___C__DISPLAYCLASS9_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA9DB10)
+#define PUSHBOXPLAYERVIEW___C__DISPLAYCLASS9_1__SETAPPEARANCE_B__0_OFFSET UNITYSDK_OFFSET(0x1CA9DB20)
 
-inline static constexpr unsigned int PushBoxPlayerView___c__DisplayClass9_1_TypeDefinitionIndex = 51903;
+inline static constexpr unsigned int PushBoxPlayerView___c__DisplayClass9_1_TypeDefinitionIndex = 68210;
 
 template <typename T>
 class PushBoxPlayerView___c__DisplayClass9_1 : public ::System::Object

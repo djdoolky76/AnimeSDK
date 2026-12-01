@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int ReadOnlyArrayExtensions_TypeDefinitionIndex = 32149;
+	inline static constexpr unsigned int ReadOnlyArrayExtensions_TypeDefinitionIndex = 33057;
 
 	class ReadOnlyArrayExtensions : public ::System::Object
 	{

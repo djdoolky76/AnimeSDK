@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/FriendMoreOptionContext.h"
 
-class GBINEPNHKKO;
-class IDGDIFDMIDP;
+class DKOEKCCLPBE;
+class MAKPIILJADI;
 
-#define MOLEMOLE_SOCIALCIRCLEMEMBERFRIENDMOREOPTIONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15AD7150)
+#define MOLEMOLE_SOCIALCIRCLEMEMBERFRIENDMOREOPTIONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17A70B80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SocialCircleMemberFriendMoreOptionContext_TypeDefinitionIndex = 74632;
+	inline static constexpr unsigned int SocialCircleMemberFriendMoreOptionContext_TypeDefinitionIndex = 55471;
 
 	class SocialCircleMemberFriendMoreOptionContext : public ::MoleMole::FriendMoreOptionContext
 	{
 	public:
-		::GBINEPNHKKO* CircleMemberData; // 0x48
-		::IDGDIFDMIDP* CircleData; // 0x50
+		::MAKPIILJADI* CircleData; // 0x48
+		::DKOEKCCLPBE* CircleMemberData; // 0x50
 
 		::System::Void _ctor()
 		{

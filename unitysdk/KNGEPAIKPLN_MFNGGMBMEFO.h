@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KNGEPAIKPLN_KNFAALCMHBB.h"
+
+class KNGEPAIKPLN;
+
+#define KNGEPAIKPLN_MFNGGMBMEFO_CIBKNIIBPMJ_OFFSET UNITYSDK_OFFSET(0x12630060)
+#define KNGEPAIKPLN_MFNGGMBMEFO_IGCLFFKDONB_OFFSET UNITYSDK_OFFSET(0x1262FFE0)
+#define KNGEPAIKPLN_MFNGGMBMEFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1262FFA0)
+
+inline static constexpr unsigned int KNGEPAIKPLN_MFNGGMBMEFO_TypeDefinitionIndex = 54146;
+
+class KNGEPAIKPLN_MFNGGMBMEFO : public ::KNGEPAIKPLN_KNFAALCMHBB
+{
+public:
+	::System::Void _ctor(::KNGEPAIKPLN* KEMGANFMKKI)
+	{
+		return ((::System::Void(*)(::PVOID, ::KNGEPAIKPLN*))((::PBYTE)hIl2Cpp + KNGEPAIKPLN_MFNGGMBMEFO__CTOR_OFFSET))(this, KEMGANFMKKI);
+	}
+
+	::System::Boolean IGCLFFKDONB(::System::Boolean KEECCJCCALH)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + KNGEPAIKPLN_MFNGGMBMEFO_IGCLFFKDONB_OFFSET))(this, KEECCJCCALH);
+	}
+
+	::System::Boolean CIBKNIIBPMJ(::System::Boolean JHCNJMPAMGC)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + KNGEPAIKPLN_MFNGGMBMEFO_CIBKNIIBPMJ_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

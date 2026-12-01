@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSoundActionTriggerCondition_ObjectSwitch_MatchMode_TypeDefinitionIndex = 43313;
+	inline static constexpr unsigned int ConfigSoundActionTriggerCondition_ObjectSwitch_MatchMode_TypeDefinitionIndex = 73235;
 
 	enum class ConfigSoundActionTriggerCondition_ObjectSwitch_MatchMode : ::System::Int32
 	{

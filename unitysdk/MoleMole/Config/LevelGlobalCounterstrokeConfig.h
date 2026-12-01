@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_LEVELGLOBALCOUNTERSTROKECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A046430)
+#define MOLEMOLE_CONFIG_LEVELGLOBALCOUNTERSTROKECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18CC38D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LevelGlobalCounterstrokeConfig_TypeDefinitionIndex = 57817;
+	inline static constexpr unsigned int LevelGlobalCounterstrokeConfig_TypeDefinitionIndex = 74361;
 
 	class LevelGlobalCounterstrokeConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

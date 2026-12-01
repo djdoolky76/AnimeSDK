@@ -5,10 +5,10 @@
 
 namespace System { class String; }
 
-#define RICHTAPTOOLMANAGER_FILEMODEL_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F626610)
-#define RICHTAPTOOLMANAGER_FILEMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6261F0)
+#define RICHTAPTOOLMANAGER_FILEMODEL_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20D2B480)
+#define RICHTAPTOOLMANAGER_FILEMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x20D2B060)
 
-inline static constexpr unsigned int RichTapToolManager_FileModel_TypeDefinitionIndex = 36739;
+inline static constexpr unsigned int RichTapToolManager_FileModel_TypeDefinitionIndex = 37657;
 
 class RichTapToolManager_FileModel : public ::System::Object
 {

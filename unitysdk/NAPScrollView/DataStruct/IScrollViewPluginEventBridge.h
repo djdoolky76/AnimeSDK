@@ -3,7 +3,7 @@
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int IScrollViewPluginEventBridge_TypeDefinitionIndex = 68131;
+	inline static constexpr unsigned int IScrollViewPluginEventBridge_TypeDefinitionIndex = 43866;
 
 	class IScrollViewPluginEventBridge
 	{

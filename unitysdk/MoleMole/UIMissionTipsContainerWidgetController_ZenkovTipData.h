@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/UIMissionTipsContainerWidgetController_MissionTipData.h"
 #include "unitysdk/MoleMole/UIMissionTipsContainerWidgetController_MissionTipType.h"
 
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER_ZENKOVTIPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15D15DD0)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER_ZENKOVTIPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B7837C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMissionTipsContainerWidgetController_ZenkovTipData_TypeDefinitionIndex = 77606;
+	inline static constexpr unsigned int UIMissionTipsContainerWidgetController_ZenkovTipData_TypeDefinitionIndex = 58883;
 
 	class UIMissionTipsContainerWidgetController_ZenkovTipData : public ::MoleMole::UIMissionTipsContainerWidgetController_MissionTipData
 	{

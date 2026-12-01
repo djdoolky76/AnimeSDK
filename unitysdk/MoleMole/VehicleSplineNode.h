@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int VehicleSplineNode_TypeDefinitionIndex = 44080;
+	inline static constexpr unsigned int VehicleSplineNode_TypeDefinitionIndex = 58810;
 
 	struct alignas(4) VehicleSplineNode
 	{

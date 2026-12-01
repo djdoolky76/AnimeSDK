@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int IHasSkeletonDataAsset_TypeDefinitionIndex = 38178;
+	inline static constexpr unsigned int IHasSkeletonDataAsset_TypeDefinitionIndex = 39098;
 
 	class IHasSkeletonDataAsset
 	{

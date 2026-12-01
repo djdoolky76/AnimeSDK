@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int IScreenLayout_TypeDefinitionIndex = 38546;
+	inline static constexpr unsigned int IScreenLayout_TypeDefinitionIndex = 41615;
 
 	class IScreenLayout
 	{

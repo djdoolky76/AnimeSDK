@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int FPropertyBagContainerTypes___types_e__FixedBuffer_TypeDefinitionIndex = 27841;
+	inline static constexpr unsigned int FPropertyBagContainerTypes___types_e__FixedBuffer_TypeDefinitionIndex = 28737;
 
 	struct alignas(4) FPropertyBagContainerTypes___types_e__FixedBuffer
 	{

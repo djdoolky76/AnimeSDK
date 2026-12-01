@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::XR
 {
-	inline static constexpr unsigned int XRUtilities_TypeDefinitionIndex = 31791;
+	inline static constexpr unsigned int XRUtilities_TypeDefinitionIndex = 32699;
 
 	class XRUtilities : public ::System::Object
 	{

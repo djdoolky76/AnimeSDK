@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GLOBALDISPATCHDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8F8B00)
+#define MOLEMOLE_GLOBALDISPATCHDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18CCD5D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GlobalDispatchData_TypeDefinitionIndex = 61315;
+	inline static constexpr unsigned int GlobalDispatchData_TypeDefinitionIndex = 75254;
 
 	class GlobalDispatchData : public ::System::Object
 	{

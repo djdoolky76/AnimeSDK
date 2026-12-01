@@ -7,22 +7,22 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Light; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSIONMASK_BINDLIGHT_OFFSET UNITYSDK_OFFSET(0x16E5CC30)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSIONMASK_UPDATEMATRIXWITHHLAFLAMBERTPOW_OFFSET UNITYSDK_OFFSET(0x16E5D8A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSIONMASK_UPDATEMATRIXWITHLIGHTOCCLUSION_OFFSET UNITYSDK_OFFSET(0x16E5CC80)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSIONMASK__CCTOR_OFFSET UNITYSDK_OFFSET(0x16E5DA70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSIONMASK__CTOR_OFFSET UNITYSDK_OFFSET(0x16E5DA10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSIONMASK_BINDLIGHT_OFFSET UNITYSDK_OFFSET(0x12CA6ED0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSIONMASK_UPDATEMATRIXWITHHLAFLAMBERTPOW_OFFSET UNITYSDK_OFFSET(0x12CA7B40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSIONMASK_UPDATEMATRIXWITHLIGHTOCCLUSION_OFFSET UNITYSDK_OFFSET(0x12CA6F20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSIONMASK__CCTOR_OFFSET UNITYSDK_OFFSET(0x12CA7D10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSIONMASK__CTOR_OFFSET UNITYSDK_OFFSET(0x12CA7CB0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LightOcclusionMask_TypeDefinitionIndex = 26697;
+	inline static constexpr unsigned int LightOcclusionMask_TypeDefinitionIndex = 26958;
 
 	class LightOcclusionMask : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>** StaticGet_s_TargetOccluder()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(LightOcclusionMask_TypeDefinitionIndex)->GetStaticField(0x224D0);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(LightOcclusionMask_TypeDefinitionIndex)->GetStaticField(0x237F0);
 		}
 		::UnityEngine::Vector3 m_PreviewSize; // 0x18
 		::System::Byte _padding0[0x4];

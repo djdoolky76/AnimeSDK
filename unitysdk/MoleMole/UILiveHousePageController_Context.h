@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/System/Nullable_1.h"
 
-#define MOLEMOLE_UILIVEHOUSEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x183E2FD0)
+#define MOLEMOLE_UILIVEHOUSEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4A6380)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILiveHousePageController_Context_TypeDefinitionIndex = 48361;
+	inline static constexpr unsigned int UILiveHousePageController_Context_TypeDefinitionIndex = 50866;
 
 	class UILiveHousePageController_Context : public ::MoleMole::UIControllerContextBase
 	{

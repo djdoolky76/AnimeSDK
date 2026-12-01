@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define HOLLOWINFOPROGRESSPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x140D2C40)
+#define HOLLOWINFOPROGRESSPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x11662B40)
 
-inline static constexpr unsigned int HollowInfoProgressParam_TypeDefinitionIndex = 79021;
+inline static constexpr unsigned int HollowInfoProgressParam_TypeDefinitionIndex = 69504;
 
 class HollowInfoProgressParam : public ::UnityEngine::MonoBehaviour
 {

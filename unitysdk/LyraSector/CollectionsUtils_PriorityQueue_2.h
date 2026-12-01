@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class IComparer_1
 
 namespace LyraSector
 {
-	inline static constexpr unsigned int CollectionsUtils_PriorityQueue_2_TypeDefinitionIndex = 26700;
+	inline static constexpr unsigned int CollectionsUtils_PriorityQueue_2_TypeDefinitionIndex = 28146;
 
 	template <typename T1, typename T2>
 	class CollectionsUtils_PriorityQueue_2 : public ::System::Object

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIPINBALLCHALLENGEPREPAREPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1906C3E0)
+#define MOLEMOLE_UIPINBALLCHALLENGEPREPAREPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A192F20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballChallengePreparePageController_Context_TypeDefinitionIndex = 41512;
+	inline static constexpr unsigned int UIPinballChallengePreparePageController_Context_TypeDefinitionIndex = 81265;
 
 	class UIPinballChallengePreparePageController_Context : public ::MoleMole::UIControllerContextBase
 	{

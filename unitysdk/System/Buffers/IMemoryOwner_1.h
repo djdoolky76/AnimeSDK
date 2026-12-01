@@ -3,7 +3,7 @@
 
 namespace System::Buffers
 {
-	inline static constexpr unsigned int IMemoryOwner_1_TypeDefinitionIndex = 6593;
+	inline static constexpr unsigned int IMemoryOwner_1_TypeDefinitionIndex = 6596;
 
 	template <typename T>
 	class IMemoryOwner_1

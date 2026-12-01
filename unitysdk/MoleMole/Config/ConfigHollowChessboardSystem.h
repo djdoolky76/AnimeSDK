@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARDSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x11E947C0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARDSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x13660F30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboardSystem_TypeDefinitionIndex = 86534;
+	inline static constexpr unsigned int ConfigHollowChessboardSystem_TypeDefinitionIndex = 50643;
 
 	class ConfigHollowChessboardSystem : public ::Foundation::MihoyoSerializedScriptableObject
 	{

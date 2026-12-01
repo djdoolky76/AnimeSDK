@@ -4,9 +4,9 @@
 
 namespace NPCCrowd::Avatar { class NPCAvatarGOReference; }
 
-#define NPCAVATARUTILS___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11F8FE20)
+#define NPCAVATARUTILS___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x128DCE90)
 
-inline static constexpr unsigned int NPCAvatarUtils___c__DisplayClass20_0_TypeDefinitionIndex = 47751;
+inline static constexpr unsigned int NPCAvatarUtils___c__DisplayClass20_0_TypeDefinitionIndex = 96389;
 
 class NPCAvatarUtils___c__DisplayClass20_0 : public ::System::Object
 {

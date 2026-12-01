@@ -3,7 +3,7 @@
 
 namespace System::Buffers
 {
-	inline static constexpr unsigned int ArrayPoolEventSource_EC2E07CC351D71B1_BufferAllocatedReason_TypeDefinitionIndex = 6533;
+	inline static constexpr unsigned int ArrayPoolEventSource_EC2E07CC351D71B1_BufferAllocatedReason_TypeDefinitionIndex = 6536;
 
 	enum class ArrayPoolEventSource_EC2E07CC351D71B1_BufferAllocatedReason : ::System::Int32
 	{

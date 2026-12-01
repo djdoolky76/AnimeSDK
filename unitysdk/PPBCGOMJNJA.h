@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JOOBPEFKFEF.h"
+
+class BDICLKEECIP;
+class HGMOKPGFINB;
+class NGODLOAENGA_NLPJKNLPLJE;
+
+#define PPBCGOMJNJA_ADDLJEBJNJJ_OFFSET UNITYSDK_OFFSET(0x1CB04AD0)
+#define PPBCGOMJNJA_DDJPFPHACCL_OFFSET UNITYSDK_OFFSET(0x1CB04BE0)
+#define PPBCGOMJNJA_ECJENANIJOC_OFFSET UNITYSDK_OFFSET(0x1CB04860)
+#define PPBCGOMJNJA_HLCLOLGAJFC_OFFSET UNITYSDK_OFFSET(0x1CB04A50)
+#define PPBCGOMJNJA_LNOCBLIHPAE_OFFSET UNITYSDK_OFFSET(0x1CB04CF0)
+#define PPBCGOMJNJA_MDGOAJDDHME_OFFSET UNITYSDK_OFFSET(0x1CB04C80)
+#define PPBCGOMJNJA_MJKOGBPEPEI_OFFSET UNITYSDK_OFFSET(0x1CB04BF0)
+#define PPBCGOMJNJA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CB04BD0)
+
+inline static constexpr unsigned int PPBCGOMJNJA_TypeDefinitionIndex = 86231;
+
+class PPBCGOMJNJA : public ::JOOBPEFKFEF
+{
+public:
+	// static const ::System::String* DNJCBOCPFHM; // 0x0
+	// static const ::System::String* PJCEOPLOEJB; // 0x0
+	::BDICLKEECIP* LBJMLAFGBHP; // 0x88
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PPBCGOMJNJA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void ECJENANIJOC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PPBCGOMJNJA_ECJENANIJOC_OFFSET))(this);
+	}
+
+	::System::Void HLCLOLGAJFC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PPBCGOMJNJA_HLCLOLGAJFC_OFFSET))(this);
+	}
+
+	::HGMOKPGFINB* ADDLJEBJNJJ()
+	{
+		return ((::HGMOKPGFINB*(*)(::PVOID))((::PBYTE)hIl2Cpp + PPBCGOMJNJA_ADDLJEBJNJJ_OFFSET))(this);
+	}
+
+	::HGMOKPGFINB* DDJPFPHACCL()
+	{
+		return ((::HGMOKPGFINB*(*)(::PVOID))((::PBYTE)hIl2Cpp + PPBCGOMJNJA_DDJPFPHACCL_OFFSET))(this);
+	}
+
+	::System::Void MJKOGBPEPEI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PPBCGOMJNJA_MJKOGBPEPEI_OFFSET))(this);
+	}
+
+	::NGODLOAENGA_NLPJKNLPLJE* MDGOAJDDHME()
+	{
+		return ((::NGODLOAENGA_NLPJKNLPLJE*(*)(::PVOID))((::PBYTE)hIl2Cpp + PPBCGOMJNJA_MDGOAJDDHME_OFFSET))(this);
+	}
+
+	::System::Void LNOCBLIHPAE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PPBCGOMJNJA_LNOCBLIHPAE_OFFSET))(this);
+	}
+};

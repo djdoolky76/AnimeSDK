@@ -8,7 +8,7 @@ namespace NPCCrowd::Animation { template <typename T> class AnimatorControllerSt
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimatorControllerInstance_2_TypeDefinitionIndex = 60327;
+	inline static constexpr unsigned int AnimatorControllerInstance_2_TypeDefinitionIndex = 83003;
 
 	template <typename T1, typename T2>
 	class AnimatorControllerInstance_2 : public ::System::Object

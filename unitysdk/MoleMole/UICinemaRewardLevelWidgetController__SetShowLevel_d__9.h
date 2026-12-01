@@ -7,12 +7,12 @@
 namespace MoleMole { class UICinemaRewardLevelWidgetController; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define MOLEMOLE_UICINEMAREWARDLEVELWIDGETCONTROLLER__SETSHOWLEVEL_D__9_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x7A13F0)
-#define MOLEMOLE_UICINEMAREWARDLEVELWIDGETCONTROLLER__SETSHOWLEVEL_D__9_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define MOLEMOLE_UICINEMAREWARDLEVELWIDGETCONTROLLER__SETSHOWLEVEL_D__9_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x872300)
+#define MOLEMOLE_UICINEMAREWARDLEVELWIDGETCONTROLLER__SETSHOWLEVEL_D__9_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICinemaRewardLevelWidgetController__SetShowLevel_d__9_TypeDefinitionIndex = 65286;
+	inline static constexpr unsigned int UICinemaRewardLevelWidgetController__SetShowLevel_d__9_TypeDefinitionIndex = 86416;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9>
 	struct alignas(8) UICinemaRewardLevelWidgetController__SetShowLevel_d__9
@@ -21,10 +21,9 @@ namespace MoleMole
 		::Cysharp::Threading::Tasks::UniTask_Awaiter __u__1; // 0x18
 		::MoleMole::UICinemaRewardLevelWidgetController* __4__this; // 0x28
 		::System::Int32 level; // 0x30
-		::System::Boolean isGold; // 0x34
-		::System::Boolean hasEffect; // 0x35
-		::System::Byte _padding0[0x2];
-		::System::Int32 __1__state; // 0x38
+		::System::Int32 __1__state; // 0x34
+		::System::Boolean hasEffect; // 0x38
+		::System::Boolean isGold; // 0x39
 
 		::System::Void MoveNext()
 		{

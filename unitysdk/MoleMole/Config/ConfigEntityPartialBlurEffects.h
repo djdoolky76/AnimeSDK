@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityPartialBlurEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x19B17310)
+#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1333C2A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityPartialBlurEffects_TypeDefinitionIndex = 55926;
+	inline static constexpr unsigned int ConfigEntityPartialBlurEffects_TypeDefinitionIndex = 90270;
 
 	class ConfigEntityPartialBlurEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

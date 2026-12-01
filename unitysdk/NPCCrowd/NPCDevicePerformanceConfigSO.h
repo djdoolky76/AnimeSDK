@@ -7,11 +7,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPCCROWD_NPCDEVICEPERFORMANCECONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0x105FB690)
+#define NPCCROWD_NPCDEVICEPERFORMANCECONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0x120C0D10)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCDevicePerformanceConfigSO_TypeDefinitionIndex = 70125;
+	inline static constexpr unsigned int NPCDevicePerformanceConfigSO_TypeDefinitionIndex = 46857;
 
 	class NPCDevicePerformanceConfigSO : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

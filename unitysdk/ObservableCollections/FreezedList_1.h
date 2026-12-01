@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class IReadOnlyLi
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int FreezedList_1_TypeDefinitionIndex = 28121;
+	inline static constexpr unsigned int FreezedList_1_TypeDefinitionIndex = 28985;
 
 	template <typename T>
 	class FreezedList_1 : public ::System::Object

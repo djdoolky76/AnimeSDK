@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_UTILITIES_PERSISTENTASSEMBLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F660060)
+#define SIRENIX_UTILITIES_PERSISTENTASSEMBLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20D56680)
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int PersistentAssemblyAttribute_TypeDefinitionIndex = 6514;
+	inline static constexpr unsigned int PersistentAssemblyAttribute_TypeDefinitionIndex = 6517;
 
 	class PersistentAssemblyAttribute : public ::System::Attribute
 	{

@@ -1,25 +1,25 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JGGILHEBIAA.h"
-#include "unitysdk/LJIBNLBCGFG.h"
+#include "unitysdk/CFPNABEJPKF.h"
+#include "unitysdk/MBGMOJAANEJ.h"
 #include "unitysdk/PushBoxCell.h"
 #include "unitysdk/Share/GridDir.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector2.h"
-#include "unitysdk/EAOGLMKGMGE.h"
+#include "unitysdk/IPHOOFAEGLJ.h"
 #include "unitysdk/MoleMole/HollowChessboard/HollowCell.h"
 #include "unitysdk/MoleMole/HollowChessboard/HollowChessboardUID.h"
 #include "unitysdk/PushBoxGameView___c__DisplayClass28_0.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class FAIKBPENCON;
-class FMNAIOANOLK;
-class GMPLKJPGNIP;
-class GOIKJCHFIIO;
-class IANEJNBHNPJ;
-class IPMBELDBAJK;
-class MIKBKMMKEML;
-class OBKNEEOLOPB;
+class CJJCONBOEJH;
+class DJMINFDNNIG;
+class DPJFLEGMLEG;
+class ELELPCFDMLJ;
+class GFOIMPFHENF;
+class IPPKCEJIOHO;
+class KIBOOLALJDA;
+class OGGKDMPGJAM;
 class PushBoxNpcView;
 class PushBoxPlayerView;
 class PushBoxTileView;
@@ -37,51 +37,51 @@ namespace UnityEngine { class SpriteRenderer; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define PUSHBOXGAMEVIEW_BINDUI_OFFSET UNITYSDK_OFFSET(0x1D63CC70)
-#define PUSHBOXGAMEVIEW_CANMOVETO_OFFSET UNITYSDK_OFFSET(0x1D6400C0)
-#define PUSHBOXGAMEVIEW_CREATENPC_OFFSET UNITYSDK_OFFSET(0x1D63F270)
-#define PUSHBOXGAMEVIEW_CREATETILE_OFFSET UNITYSDK_OFFSET(0x1D63F030)
-#define PUSHBOXGAMEVIEW_CREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1D641800)
-#define PUSHBOXGAMEVIEW_DESTROYVIEW_OFFSET UNITYSDK_OFFSET(0x1D6418E0)
-#define PUSHBOXGAMEVIEW_DOGENCHESSBOARD_OFFSET UNITYSDK_OFFSET(0x1D63CFC0)
-#define PUSHBOXGAMEVIEW_FRESHCHESSBOARDVIEW_OFFSET UNITYSDK_OFFSET(0x1D63FA40)
-#define PUSHBOXGAMEVIEW_GENCHESSBOARD_OFFSET UNITYSDK_OFFSET(0x1D63CCC0)
-#define PUSHBOXGAMEVIEW_GETINDEXWORLDPOS_OFFSET UNITYSDK_OFFSET(0x1D63F720)
-#define PUSHBOXGAMEVIEW_GETMOVEDIR_OFFSET UNITYSDK_OFFSET(0x1D641420)
-#define PUSHBOXGAMEVIEW_GETMOVETARGETINDEX_OFFSET UNITYSDK_OFFSET(0x1D6410B0)
-#define PUSHBOXGAMEVIEW_GET_CURBOARDTYPE_OFFSET UNITYSDK_OFFSET(0x1D6410A0)
-#define PUSHBOXGAMEVIEW_GET_REALXSIZE_OFFSET UNITYSDK_OFFSET(0x1D63F6D0)
-#define PUSHBOXGAMEVIEW_GET_SECTIONUID_OFFSET UNITYSDK_OFFSET(0x1D641BB0)
-#define PUSHBOXGAMEVIEW_HIDEALL_OFFSET UNITYSDK_OFFSET(0x1D63E700)
-#define PUSHBOXGAMEVIEW_INITALLNPC_OFFSET UNITYSDK_OFFSET(0x1D640840)
-#define PUSHBOXGAMEVIEW_INITCHESSPIECES_OFFSET UNITYSDK_OFFSET(0x1D63D900)
-#define PUSHBOXGAMEVIEW_INITPLAYER_OFFSET UNITYSDK_OFFSET(0x1D63E260)
-#define PUSHBOXGAMEVIEW_ONNPCUPDATE_OFFSET UNITYSDK_OFFSET(0x1D640370)
-#define PUSHBOXGAMEVIEW_PLAYFULLSCREENTEXTURE_OFFSET UNITYSDK_OFFSET(0x1D641940)
-#define PUSHBOXGAMEVIEW_PLAYINITANIM_OFFSET UNITYSDK_OFFSET(0x1D63EED0)
-#define PUSHBOXGAMEVIEW_PLAYRESETANIM_OFFSET UNITYSDK_OFFSET(0x1D63D280)
-#define PUSHBOXGAMEVIEW_REFRESHPLAYERAPPEARANCE_OFFSET UNITYSDK_OFFSET(0x1D640300)
-#define PUSHBOXGAMEVIEW_REFRESHPLAYERPOS_OFFSET UNITYSDK_OFFSET(0x1D63E370)
-#define PUSHBOXGAMEVIEW_SET_SECTIONUID_OFFSET UNITYSDK_OFFSET(0x1D641BC0)
-#define PUSHBOXGAMEVIEW_SHOWNPCANDPLAYER_OFFSET UNITYSDK_OFFSET(0x1D63EB30)
-#define PUSHBOXGAMEVIEW_TRYENTITYMOVE_OFFSET UNITYSDK_OFFSET(0x1D641BD0)
-#define PUSHBOXGAMEVIEW_UPDATESINGLENPC_OFFSET UNITYSDK_OFFSET(0x1D640590)
-#define PUSHBOXGAMEVIEW_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D63E630)
-#define PUSHBOXGAMEVIEW__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D642020)
-#define PUSHBOXGAMEVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x1D641E60)
-#define PUSHBOXGAMEVIEW__INITCHESSPIECES_G____CALCENTERPOS_28_0_OFFSET UNITYSDK_OFFSET(0x1D63F690)
-#define PUSHBOXGAMEVIEW__INITCHESSPIECES_G____CREATELOGICINFO_28_1_OFFSET UNITYSDK_OFFSET(0x1D63F480)
-#define PUSHBOXGAMEVIEW__PLAYINITANIM_B__24_0_OFFSET UNITYSDK_OFFSET(0x1D6420D0)
-#define PUSHBOXGAMEVIEW__PLAYINITANIM_B__24_1_OFFSET UNITYSDK_OFFSET(0x1D6423D0)
+#define PUSHBOXGAMEVIEW_BINDUI_OFFSET UNITYSDK_OFFSET(0x16621F70)
+#define PUSHBOXGAMEVIEW_CANMOVETO_OFFSET UNITYSDK_OFFSET(0x166253C0)
+#define PUSHBOXGAMEVIEW_CREATENPC_OFFSET UNITYSDK_OFFSET(0x16624570)
+#define PUSHBOXGAMEVIEW_CREATETILE_OFFSET UNITYSDK_OFFSET(0x16624330)
+#define PUSHBOXGAMEVIEW_CREATEVIEW_OFFSET UNITYSDK_OFFSET(0x16626B00)
+#define PUSHBOXGAMEVIEW_DESTROYVIEW_OFFSET UNITYSDK_OFFSET(0x16626BE0)
+#define PUSHBOXGAMEVIEW_DOGENCHESSBOARD_OFFSET UNITYSDK_OFFSET(0x166222C0)
+#define PUSHBOXGAMEVIEW_FRESHCHESSBOARDVIEW_OFFSET UNITYSDK_OFFSET(0x16624D40)
+#define PUSHBOXGAMEVIEW_GENCHESSBOARD_OFFSET UNITYSDK_OFFSET(0x16621FC0)
+#define PUSHBOXGAMEVIEW_GETINDEXWORLDPOS_OFFSET UNITYSDK_OFFSET(0x16624A20)
+#define PUSHBOXGAMEVIEW_GETMOVEDIR_OFFSET UNITYSDK_OFFSET(0x16626720)
+#define PUSHBOXGAMEVIEW_GETMOVETARGETINDEX_OFFSET UNITYSDK_OFFSET(0x166263B0)
+#define PUSHBOXGAMEVIEW_GET_CURBOARDTYPE_OFFSET UNITYSDK_OFFSET(0x166263A0)
+#define PUSHBOXGAMEVIEW_GET_REALXSIZE_OFFSET UNITYSDK_OFFSET(0x166249D0)
+#define PUSHBOXGAMEVIEW_GET_SECTIONUID_OFFSET UNITYSDK_OFFSET(0x16626EB0)
+#define PUSHBOXGAMEVIEW_HIDEALL_OFFSET UNITYSDK_OFFSET(0x16623A00)
+#define PUSHBOXGAMEVIEW_INITALLNPC_OFFSET UNITYSDK_OFFSET(0x16625B40)
+#define PUSHBOXGAMEVIEW_INITCHESSPIECES_OFFSET UNITYSDK_OFFSET(0x16622C00)
+#define PUSHBOXGAMEVIEW_INITPLAYER_OFFSET UNITYSDK_OFFSET(0x16623560)
+#define PUSHBOXGAMEVIEW_ONNPCUPDATE_OFFSET UNITYSDK_OFFSET(0x16625670)
+#define PUSHBOXGAMEVIEW_PLAYFULLSCREENTEXTURE_OFFSET UNITYSDK_OFFSET(0x16626C40)
+#define PUSHBOXGAMEVIEW_PLAYINITANIM_OFFSET UNITYSDK_OFFSET(0x166241D0)
+#define PUSHBOXGAMEVIEW_PLAYRESETANIM_OFFSET UNITYSDK_OFFSET(0x16622580)
+#define PUSHBOXGAMEVIEW_REFRESHPLAYERAPPEARANCE_OFFSET UNITYSDK_OFFSET(0x16625600)
+#define PUSHBOXGAMEVIEW_REFRESHPLAYERPOS_OFFSET UNITYSDK_OFFSET(0x16623670)
+#define PUSHBOXGAMEVIEW_SET_SECTIONUID_OFFSET UNITYSDK_OFFSET(0x16626EC0)
+#define PUSHBOXGAMEVIEW_SHOWNPCANDPLAYER_OFFSET UNITYSDK_OFFSET(0x16623E30)
+#define PUSHBOXGAMEVIEW_TRYENTITYMOVE_OFFSET UNITYSDK_OFFSET(0x16626ED0)
+#define PUSHBOXGAMEVIEW_UPDATESINGLENPC_OFFSET UNITYSDK_OFFSET(0x16625890)
+#define PUSHBOXGAMEVIEW_UPDATE_OFFSET UNITYSDK_OFFSET(0x16623930)
+#define PUSHBOXGAMEVIEW__CCTOR_OFFSET UNITYSDK_OFFSET(0x16627320)
+#define PUSHBOXGAMEVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x16627160)
+#define PUSHBOXGAMEVIEW__INITCHESSPIECES_G____CALCENTERPOS_28_0_OFFSET UNITYSDK_OFFSET(0x16624990)
+#define PUSHBOXGAMEVIEW__INITCHESSPIECES_G____CREATELOGICINFO_28_1_OFFSET UNITYSDK_OFFSET(0x16624780)
+#define PUSHBOXGAMEVIEW__PLAYINITANIM_B__24_0_OFFSET UNITYSDK_OFFSET(0x166273D0)
+#define PUSHBOXGAMEVIEW__PLAYINITANIM_B__24_1_OFFSET UNITYSDK_OFFSET(0x166276D0)
 
-inline static constexpr unsigned int PushBoxGameView_TypeDefinitionIndex = 61722;
+inline static constexpr unsigned int PushBoxGameView_TypeDefinitionIndex = 73001;
 
 class PushBoxGameView : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::Il2CppArray<::Share::GridDir>** StaticGet_GRID_DIR_FOUR()
 	{
-		return (::Il2CppArray<::Share::GridDir>**)Il2CppClass::FromTypeDefinitionIndex(PushBoxGameView_TypeDefinitionIndex)->GetStaticField(0x4B310);
+		return (::Il2CppArray<::Share::GridDir>**)Il2CppClass::FromTypeDefinitionIndex(PushBoxGameView_TypeDefinitionIndex)->GetStaticField(0x4A4D0);
 	}
 	// static const ::System::Int32 PLAY_UI_MAZE_MINIGAME_PUSHBOX_RESTART = 0x84C1EC; // 0x0
 	// static const ::System::Int32 _placeholderNumRow = 0x0; // 0x0
@@ -103,18 +103,18 @@ public:
 	::System::Single FadeOutDuration; // 0x74
 	::System::Boolean inited; // 0x78
 	::System::Byte _padding0[0x7];
-	::MIKBKMMKEML* spriteRenderAnim; // 0x80
+	::DPJFLEGMLEG* spriteRenderAnim; // 0x80
 	::System::Collections::Generic::List_1<::System::Int32>* _toDeleteNpcList; // 0x88
-	::LJIBNLBCGFG _SectionUID_k__BackingField; // 0x90
-	::GOIKJCHFIIO* _spriteResourceProxy; // 0x98
+	::CFPNABEJPKF _SectionUID_k__BackingField; // 0x90
+	::CJJCONBOEJH* _spriteResourceProxy; // 0x98
 	::System::Int32 _realXmin; // 0xA0
 	::System::Int32 _realXmax; // 0xA4
 	::System::Int32 _realYmin; // 0xA8
 	::System::Int32 _realYmax; // 0xAC
 	::System::Boolean _isInitMapping; // 0xB0
 	::System::Byte _padding1[0x7];
-	::OBKNEEOLOPB* _hollowModel; // 0xB8
-	::IANEJNBHNPJ* _chessboardServerInfo; // 0xC0
+	::OGGKDMPGJAM* _hollowModel; // 0xB8
+	::GFOIMPFHENF* _chessboardServerInfo; // 0xC0
 	::System::Collections::Generic::Dictionary_2<::PushBoxCell, ::PushBoxTileView*>* _allChessPieces; // 0xC8
 	::System::Collections::Generic::Dictionary_2<::System::Int32, ::PushBoxNpcView*>* _allNpcDic; // 0xD0
 	::PushBoxPlayerView* _playerView; // 0xD8
@@ -135,14 +135,14 @@ public:
 		return ((::System::Void(*)(::PVOID, ::MoleMole::UIHollowPushBoxGame3DModelController*))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_BINDUI_OFFSET))(this, controller);
 	}
 
-	::System::Void GenChessboard(::LJIBNLBCGFG sectionId, ::MoleMole::HollowChessboard::HollowChessboardUID chessboardUid)
+	::System::Void GenChessboard(::CFPNABEJPKF sectionId, ::MoleMole::HollowChessboard::HollowChessboardUID chessboardUid)
 	{
-		return ((::System::Void(*)(::PVOID, ::LJIBNLBCGFG, ::MoleMole::HollowChessboard::HollowChessboardUID))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_GENCHESSBOARD_OFFSET))(this, sectionId, chessboardUid);
+		return ((::System::Void(*)(::PVOID, ::CFPNABEJPKF, ::MoleMole::HollowChessboard::HollowChessboardUID))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_GENCHESSBOARD_OFFSET))(this, sectionId, chessboardUid);
 	}
 
-	::System::Void DoGenChessboard(::LJIBNLBCGFG sectionId, ::MoleMole::HollowChessboard::HollowChessboardUID chessboardUid)
+	::System::Void DoGenChessboard(::CFPNABEJPKF sectionId, ::MoleMole::HollowChessboard::HollowChessboardUID chessboardUid)
 	{
-		return ((::System::Void(*)(::PVOID, ::LJIBNLBCGFG, ::MoleMole::HollowChessboard::HollowChessboardUID))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_DOGENCHESSBOARD_OFFSET))(this, sectionId, chessboardUid);
+		return ((::System::Void(*)(::PVOID, ::CFPNABEJPKF, ::MoleMole::HollowChessboard::HollowChessboardUID))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_DOGENCHESSBOARD_OFFSET))(this, sectionId, chessboardUid);
 	}
 
 	::System::Void Update()
@@ -180,9 +180,9 @@ public:
 		return ((::PushBoxNpcView*(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_CREATENPC_OFFSET))(this, npcTemplateID, initMap);
 	}
 
-	::System::Void InitChessPieces(::System::Collections::Generic::IReadOnlyDictionary_2<::EAOGLMKGMGE, ::FMNAIOANOLK*>* gridInfo)
+	::System::Void InitChessPieces(::System::Collections::Generic::IReadOnlyDictionary_2<::IPHOOFAEGLJ, ::ELELPCFDMLJ*>* gridInfo)
 	{
-		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IReadOnlyDictionary_2<::EAOGLMKGMGE, ::FMNAIOANOLK*>*))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_INITCHESSPIECES_OFFSET))(this, gridInfo);
+		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IReadOnlyDictionary_2<::IPHOOFAEGLJ, ::ELELPCFDMLJ*>*))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_INITCHESSPIECES_OFFSET))(this, gridInfo);
 	}
 
 	::System::Int32 get_RealXSize()
@@ -195,9 +195,9 @@ public:
 		return ((::UnityEngine::Vector3(*)(::PVOID, ::MoleMole::HollowChessboard::HollowCell))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_GETINDEXWORLDPOS_OFFSET))(this, hollowCell);
 	}
 
-	::System::Void FreshChessboardView(::GMPLKJPGNIP* value)
+	::System::Void FreshChessboardView(::IPPKCEJIOHO* value)
 	{
-		return ((::System::Void(*)(::PVOID, ::GMPLKJPGNIP*))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_FRESHCHESSBOARDVIEW_OFFSET))(this, value);
+		return ((::System::Void(*)(::PVOID, ::IPPKCEJIOHO*))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_FRESHCHESSBOARDVIEW_OFFSET))(this, value);
 	}
 
 	::System::Boolean CanMoveTo(::MoleMole::HollowChessboard::HollowCell index)
@@ -230,14 +230,14 @@ public:
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_INITALLNPC_OFFSET))(this);
 	}
 
-	::System::Void UpdateSingleNpc(::FAIKBPENCON* npc, ::System::Boolean initMap)
+	::System::Void UpdateSingleNpc(::KIBOOLALJDA* npc, ::System::Boolean initMap)
 	{
-		return ((::System::Void(*)(::PVOID, ::FAIKBPENCON*, ::System::Boolean))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_UPDATESINGLENPC_OFFSET))(this, npc, initMap);
+		return ((::System::Void(*)(::PVOID, ::KIBOOLALJDA*, ::System::Boolean))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_UPDATESINGLENPC_OFFSET))(this, npc, initMap);
 	}
 
-	::JGGILHEBIAA get_CurBoardType()
+	::MBGMOJAANEJ get_CurBoardType()
 	{
-		return ((::JGGILHEBIAA(*)(::PVOID))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_GET_CURBOARDTYPE_OFFSET))(this);
+		return ((::MBGMOJAANEJ(*)(::PVOID))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_GET_CURBOARDTYPE_OFFSET))(this);
 	}
 
 	::MoleMole::HollowChessboard::HollowCell GetMoveTargetIndex(::MoleMole::HollowChessboard::HollowCell sourceIndex, ::Share::GridDir moveDir)
@@ -265,14 +265,14 @@ public:
 		return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Events::UnityAction*, ::System::Boolean))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_PLAYFULLSCREENTEXTURE_OFFSET))(this, textureSheetKey, onEnd, useRealXSizeAsFullScreen);
 	}
 
-	::LJIBNLBCGFG get_SectionUID()
+	::CFPNABEJPKF get_SectionUID()
 	{
-		return ((::LJIBNLBCGFG(*)(::PVOID))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_GET_SECTIONUID_OFFSET))(this);
+		return ((::CFPNABEJPKF(*)(::PVOID))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_GET_SECTIONUID_OFFSET))(this);
 	}
 
-	::System::Void set_SectionUID(::LJIBNLBCGFG value)
+	::System::Void set_SectionUID(::CFPNABEJPKF value)
 	{
-		return ((::System::Void(*)(::PVOID, ::LJIBNLBCGFG))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_SET_SECTIONUID_OFFSET))(this, value);
+		return ((::System::Void(*)(::PVOID, ::CFPNABEJPKF))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW_SET_SECTIONUID_OFFSET))(this, value);
 	}
 
 	::System::Void TryEntityMove(::MoleMole::HollowChessboard::HollowCell sourceIndex, ::MoleMole::HollowChessboard::HollowCell targetIndex, ::System::Action_2<::MoleMole::HollowChessboard::HollowCell, ::MoleMole::HollowChessboard::HollowCell>* onMoveSuccess, ::System::Action* onMoveFail)
@@ -295,8 +295,8 @@ public:
 		return ((::UnityEngine::Vector3(*)(::PVOID, ::PushBoxGameView___c__DisplayClass28_0&, ::System::Object*&, ::System::Object*&))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW__INITCHESSPIECES_G____CALCENTERPOS_28_0_OFFSET))(this, param_0, param_1, param_2);
 	}
 
-	::IPMBELDBAJK* _InitChessPieces_g____createLogicInfo_28_1(::PushBoxGameView___c__DisplayClass28_0& param_0, ::System::Object*& param_1)
+	::DJMINFDNNIG* _InitChessPieces_g____createLogicInfo_28_1(::PushBoxGameView___c__DisplayClass28_0& param_0, ::System::Object*& param_1)
 	{
-		return ((::IPMBELDBAJK*(*)(::PVOID, ::PushBoxGameView___c__DisplayClass28_0&, ::System::Object*&))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW__INITCHESSPIECES_G____CREATELOGICINFO_28_1_OFFSET))(this, param_0, param_1);
+		return ((::DJMINFDNNIG*(*)(::PVOID, ::PushBoxGameView___c__DisplayClass28_0&, ::System::Object*&))((::PBYTE)hIl2Cpp + PUSHBOXGAMEVIEW__INITCHESSPIECES_G____CREATELOGICINFO_28_1_OFFSET))(this, param_0, param_1);
 	}
 };

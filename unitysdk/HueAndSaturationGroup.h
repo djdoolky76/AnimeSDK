@@ -5,9 +5,9 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HUEANDSATURATIONGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1819D6A0)
+#define HUEANDSATURATIONGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x173FFB50)
 
-inline static constexpr unsigned int HueAndSaturationGroup_TypeDefinitionIndex = 61958;
+inline static constexpr unsigned int HueAndSaturationGroup_TypeDefinitionIndex = 78903;
 
 class HueAndSaturationGroup : public ::System::Object
 {

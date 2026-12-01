@@ -4,7 +4,7 @@
 
 namespace RichTap::Internal
 {
-	inline static constexpr unsigned int SingletonBase_1_TypeDefinitionIndex = 36760;
+	inline static constexpr unsigned int SingletonBase_1_TypeDefinitionIndex = 37678;
 
 	template <typename T>
 	class SingletonBase_1 : public ::System::Object

@@ -4,12 +4,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYINVINCIBLEFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x19B16C50)
-#define MOLEMOLE_CONFIG_CONFIGENTITYINVINCIBLEFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x19B16DA0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYINVINCIBLEFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x1333BBE0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYINVINCIBLEFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1333BD30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityInvincibleFilter_TypeDefinitionIndex = 73679;
+	inline static constexpr unsigned int ConfigEntityInvincibleFilter_TypeDefinitionIndex = 82086;
 
 	class ConfigEntityInvincibleFilter : public ::MoleMole::Config::ConfigEntityFilter
 	{

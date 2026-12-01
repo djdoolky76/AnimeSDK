@@ -5,12 +5,12 @@
 namespace MoleMole { class UIFishContestMainPageController; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIFISHCONTESTMAINPAGECONTROLLER___C__DISPLAYCLASS60_0__CTOR_OFFSET UNITYSDK_OFFSET(0x196947B0)
-#define MOLEMOLE_UIFISHCONTESTMAINPAGECONTROLLER___C__DISPLAYCLASS60_0__SHOWNEWTIPS_B__0_OFFSET UNITYSDK_OFFSET(0x196947C0)
+#define MOLEMOLE_UIFISHCONTESTMAINPAGECONTROLLER___C__DISPLAYCLASS60_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1709B290)
+#define MOLEMOLE_UIFISHCONTESTMAINPAGECONTROLLER___C__DISPLAYCLASS60_0__SHOWNEWTIPS_B__0_OFFSET UNITYSDK_OFFSET(0x1709B2A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFishContestMainPageController___c__DisplayClass60_0_TypeDefinitionIndex = 49987;
+	inline static constexpr unsigned int UIFishContestMainPageController___c__DisplayClass60_0_TypeDefinitionIndex = 75140;
 
 	class UIFishContestMainPageController___c__DisplayClass60_0 : public ::System::Object
 	{

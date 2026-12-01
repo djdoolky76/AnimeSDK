@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Console
 {
-	inline static constexpr unsigned int SDKUIControllerInputKey_TypeDefinitionIndex = 20269;
+	inline static constexpr unsigned int SDKUIControllerInputKey_TypeDefinitionIndex = 20863;
 
 	enum class SDKUIControllerInputKey : ::System::Int32
 	{

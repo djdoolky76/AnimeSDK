@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_DYNAMICBONEPARA__CTOR_OFFSET UNITYSDK_OFFSET(0x19B36F80)
+#define MOLEMOLE_DYNAMICBONEPARA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C29BF50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DynamicBonePara_TypeDefinitionIndex = 57650;
+	inline static constexpr unsigned int DynamicBonePara_TypeDefinitionIndex = 96055;
 
 	class DynamicBonePara : public ::System::Object
 	{

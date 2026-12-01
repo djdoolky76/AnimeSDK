@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_OverseaBindAccountActionParam_TypeDefinitionIndex = 20536;
+	inline static constexpr unsigned int PluginUIConstants_OverseaBindAccountActionParam_TypeDefinitionIndex = 21138;
 
 	class PluginUIConstants_OverseaBindAccountActionParam : public ::System::Object
 	{

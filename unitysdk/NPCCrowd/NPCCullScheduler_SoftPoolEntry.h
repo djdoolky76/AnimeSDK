@@ -4,7 +4,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCullScheduler_SoftPoolEntry_TypeDefinitionIndex = 69725;
+	inline static constexpr unsigned int NPCCullScheduler_SoftPoolEntry_TypeDefinitionIndex = 45269;
 
 	struct alignas(4) NPCCullScheduler_SoftPoolEntry
 	{

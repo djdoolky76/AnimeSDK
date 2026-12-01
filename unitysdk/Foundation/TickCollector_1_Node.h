@@ -8,7 +8,7 @@ namespace System { class Object; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickCollector_1_Node_TypeDefinitionIndex = 8737;
+	inline static constexpr unsigned int TickCollector_1_Node_TypeDefinitionIndex = 9106;
 
 	template <typename T>
 	struct alignas(8) TickCollector_1_Node

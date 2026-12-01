@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/SampleDistanceMode.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SAMPLEDISTANCEMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E161010)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SAMPLEDISTANCEMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6CBCE0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SampleDistanceModeParameter_TypeDefinitionIndex = 26535;
+	inline static constexpr unsigned int SampleDistanceModeParameter_TypeDefinitionIndex = 27993;
 
 	class SampleDistanceModeParameter
 	{

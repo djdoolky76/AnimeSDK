@@ -7,23 +7,23 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONPLAY_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x130D02A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONPLAY__CTOR_OFFSET UNITYSDK_OFFSET(0x130D0410)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONPLAY__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x130D0450)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONPLAY_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1C2DCDE0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONPLAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2DCF50)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONPLAY__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x1C2DCF90)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSceneAnimationPlay_TypeDefinitionIndex = 62258;
+	inline static constexpr unsigned int LDSceneAnimationPlay_TypeDefinitionIndex = 85364;
 
 	class LDSceneAnimationPlay : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Boolean>* IsLoop; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Int32>* AnimationEndFrame; // 0xA8
 		::FlowCanvas::FlowOutput* output; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::Int32>* AnimationStartFrame; // 0xB8
-		::FlowCanvas::ValueInput_1<::System::String*>* SceneDynamicKey; // 0xC0
-		::FlowCanvas::ValueInput_1<::System::Int32>* AnimationEndFrame; // 0xC8
-		::FlowCanvas::ValueInput_1<::System::Boolean>* IsResume; // 0xD0
+		::FlowCanvas::ValueInput_1<::System::String*>* SceneDynamicKey; // 0xB8
+		::FlowCanvas::ValueInput_1<::System::Boolean>* IsResume; // 0xC0
+		::FlowCanvas::ValueInput_1<::System::Int32>* AnimationStartFrame; // 0xC8
+		::FlowCanvas::ValueInput_1<::System::Boolean>* IsLoop; // 0xD0
 
 		::System::Void _ctor()
 		{

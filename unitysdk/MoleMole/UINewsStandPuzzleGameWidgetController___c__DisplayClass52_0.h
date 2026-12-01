@@ -5,18 +5,18 @@
 namespace MoleMole { class UINewsStandPuzzleGameWidgetController; }
 namespace MoleMole { class UINewsStandPuzzlePageController; }
 
-#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS52_0__CHECKCOMPLETE_B__1_OFFSET UNITYSDK_OFFSET(0x1840B0C0)
-#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS52_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1840B0B0)
+#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS52_0__CHECKCOMPLETE_B__1_OFFSET UNITYSDK_OFFSET(0x1B4CEA60)
+#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS52_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4CEA50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewsStandPuzzleGameWidgetController___c__DisplayClass52_0_TypeDefinitionIndex = 39634;
+	inline static constexpr unsigned int UINewsStandPuzzleGameWidgetController___c__DisplayClass52_0_TypeDefinitionIndex = 95208;
 
 	class UINewsStandPuzzleGameWidgetController___c__DisplayClass52_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UINewsStandPuzzlePageController* pa; // 0x10
-		::MoleMole::UINewsStandPuzzleGameWidgetController* __4__this; // 0x18
+		::MoleMole::UINewsStandPuzzleGameWidgetController* __4__this; // 0x10
+		::MoleMole::UINewsStandPuzzlePageController* pa; // 0x18
 
 		::System::Void _ctor()
 		{

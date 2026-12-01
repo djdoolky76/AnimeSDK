@@ -4,12 +4,12 @@
 
 namespace Cysharp::Threading::Tasks { class UniTaskCompletionSource; }
 
-#define MOLEMOLE_UIBANGBOOUAVLEVELPAGECONTROLLER___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1965B660)
-#define MOLEMOLE_UIBANGBOOUAVLEVELPAGECONTROLLER___C__DISPLAYCLASS26_0__TRYSHOWNEWEQUIPTIPSASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1965B670)
+#define MOLEMOLE_UIBANGBOOUAVLEVELPAGECONTROLLER___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C43F070)
+#define MOLEMOLE_UIBANGBOOUAVLEVELPAGECONTROLLER___C__DISPLAYCLASS26_0__TRYSHOWNEWEQUIPTIPSASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1C43F080)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangBooUAVLevelPageController___c__DisplayClass26_0_TypeDefinitionIndex = 74647;
+	inline static constexpr unsigned int UIBangBooUAVLevelPageController___c__DisplayClass26_0_TypeDefinitionIndex = 87595;
 
 	class UIBangBooUAVLevelPageController___c__DisplayClass26_0 : public ::System::Object
 	{

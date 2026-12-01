@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class RectTransform; }
 
-#define RECTTRANSFORMDEBUG_AWAKE_OFFSET UNITYSDK_OFFSET(0x1C6BB2D0)
-#define RECTTRANSFORMDEBUG_UPDATE_OFFSET UNITYSDK_OFFSET(0x1C6BB3A0)
-#define RECTTRANSFORMDEBUG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6BB530)
+#define RECTTRANSFORMDEBUG_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DF03CE0)
+#define RECTTRANSFORMDEBUG_UPDATE_OFFSET UNITYSDK_OFFSET(0x1DF03DB0)
+#define RECTTRANSFORMDEBUG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF03F40)
 
-inline static constexpr unsigned int RectTransformDebug_TypeDefinitionIndex = 74916;
+inline static constexpr unsigned int RectTransformDebug_TypeDefinitionIndex = 80060;
 
 class RectTransformDebug : public ::UnityEngine::MonoBehaviour
 {

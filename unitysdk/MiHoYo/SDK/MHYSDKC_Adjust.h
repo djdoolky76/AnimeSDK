@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Adjust_TypeDefinitionIndex = 35204;
+	inline static constexpr unsigned int MHYSDKC_Adjust_TypeDefinitionIndex = 36112;
 
 	class MHYSDKC_Adjust : public ::System::Object
 	{

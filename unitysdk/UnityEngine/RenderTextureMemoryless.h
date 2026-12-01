@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RenderTextureMemoryless_TypeDefinitionIndex = 5248;
+	inline static constexpr unsigned int RenderTextureMemoryless_TypeDefinitionIndex = 5249;
 
 	enum class RenderTextureMemoryless : ::System::Int32
 	{

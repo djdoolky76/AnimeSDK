@@ -5,11 +5,11 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Texture2D; }
 
-#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSOUTPUT_DESTROYGENERATEDASSETS_OFFSET UNITYSDK_OFFSET(0x9C13D0)
+#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSOUTPUT_DESTROYGENERATEDASSETS_OFFSET UNITYSDK_OFFSET(0xA460C0)
 
 namespace Spine::Unity::AttachmentTools
 {
-	inline static constexpr unsigned int AtlasUtilities_RepackAttachmentsOutput_TypeDefinitionIndex = 38230;
+	inline static constexpr unsigned int AtlasUtilities_RepackAttachmentsOutput_TypeDefinitionIndex = 39150;
 
 	struct alignas(8) AtlasUtilities_RepackAttachmentsOutput
 	{

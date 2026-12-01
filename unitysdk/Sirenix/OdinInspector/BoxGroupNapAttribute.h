@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace UnityEngine { class GUILayoutOption; }
 
-#define SIRENIX_ODININSPECTOR_BOXGROUPNAPATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F381EA0)
-#define SIRENIX_ODININSPECTOR_BOXGROUPNAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3818B0)
+#define SIRENIX_ODININSPECTOR_BOXGROUPNAPATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x208FD8D0)
+#define SIRENIX_ODININSPECTOR_BOXGROUPNAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x208FD2E0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int BoxGroupNapAttribute_TypeDefinitionIndex = 8273;
+	inline static constexpr unsigned int BoxGroupNapAttribute_TypeDefinitionIndex = 8083;
 
 	class BoxGroupNapAttribute : public ::Sirenix::OdinInspector::BoxGroupAttribute
 	{

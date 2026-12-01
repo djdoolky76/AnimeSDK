@@ -3,7 +3,7 @@
 
 namespace WeLing::SDK
 {
-	inline static constexpr unsigned int GyroType_TypeDefinitionIndex = 18794;
+	inline static constexpr unsigned int GyroType_TypeDefinitionIndex = 19366;
 
 	enum class GyroType : ::System::Int32
 	{

@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONOIGNOREGROUNDCHECK_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x15AC2390)
-#define MOLEMOLE_MONOIGNOREGROUNDCHECK_ONENABLE_OFFSET UNITYSDK_OFFSET(0x15AC2290)
-#define MOLEMOLE_MONOIGNOREGROUNDCHECK__CTOR_OFFSET UNITYSDK_OFFSET(0x15AC2490)
+#define MOLEMOLE_MONOIGNOREGROUNDCHECK_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x131B1960)
+#define MOLEMOLE_MONOIGNOREGROUNDCHECK_ONENABLE_OFFSET UNITYSDK_OFFSET(0x131B1860)
+#define MOLEMOLE_MONOIGNOREGROUNDCHECK__CTOR_OFFSET UNITYSDK_OFFSET(0x131B1A60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoIgnoreGroundCheck_TypeDefinitionIndex = 84096;
+	inline static constexpr unsigned int MonoIgnoreGroundCheck_TypeDefinitionIndex = 46559;
 
 	class MonoIgnoreGroundCheck : public ::UnityEngine::MonoBehaviour
 	{

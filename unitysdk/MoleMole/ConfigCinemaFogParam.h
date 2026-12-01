@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigCinemaFogParam_TypeDefinitionIndex = 61009;
+	inline static constexpr unsigned int ConfigCinemaFogParam_TypeDefinitionIndex = 87378;
 
 	struct alignas(4) ConfigCinemaFogParam
 	{

@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace BehaviorDesigner::Runtime::Tasks::Services
 {
-	inline static constexpr unsigned int SubTaskStatusInfo_TypeDefinitionIndex = 34032;
+	inline static constexpr unsigned int SubTaskStatusInfo_TypeDefinitionIndex = 34940;
 
 	struct alignas(8) SubTaskStatusInfo
 	{

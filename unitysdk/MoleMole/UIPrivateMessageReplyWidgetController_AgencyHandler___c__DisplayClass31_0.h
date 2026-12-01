@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class GCIMMDDIFBJ;
-class ILKICKDDECB;
+class JCDKDPFBJEG;
+class NAIFJENEBPK;
 namespace MoleMole { class UIPrivateMessageReplyWidgetController_AgencyHandler; }
 
-#define MOLEMOLE_UIPRIVATEMESSAGEREPLYWIDGETCONTROLLER_AGENCYHANDLER___C__DISPLAYCLASS31_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19073220)
-#define MOLEMOLE_UIPRIVATEMESSAGEREPLYWIDGETCONTROLLER_AGENCYHANDLER___C__DISPLAYCLASS31_0__ONJOINAGENCY_B__1_OFFSET UNITYSDK_OFFSET(0x19073230)
+#define MOLEMOLE_UIPRIVATEMESSAGEREPLYWIDGETCONTROLLER_AGENCYHANDLER___C__DISPLAYCLASS31_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1995F0)
+#define MOLEMOLE_UIPRIVATEMESSAGEREPLYWIDGETCONTROLLER_AGENCYHANDLER___C__DISPLAYCLASS31_0__ONJOINAGENCY_B__1_OFFSET UNITYSDK_OFFSET(0x1A199600)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPrivateMessageReplyWidgetController_AgencyHandler___c__DisplayClass31_0_TypeDefinitionIndex = 80472;
+	inline static constexpr unsigned int UIPrivateMessageReplyWidgetController_AgencyHandler___c__DisplayClass31_0_TypeDefinitionIndex = 90312;
 
 	class UIPrivateMessageReplyWidgetController_AgencyHandler___c__DisplayClass31_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIPrivateMessageReplyWidgetController_AgencyHandler* __4__this; // 0x10
-		::GCIMMDDIFBJ* anim; // 0x18
-		::ILKICKDDECB* animHelper; // 0x20
+		::JCDKDPFBJEG* anim; // 0x10
+		::MoleMole::UIPrivateMessageReplyWidgetController_AgencyHandler* __4__this; // 0x18
+		::NAIFJENEBPK* animHelper; // 0x20
 
 		::System::Void _ctor()
 		{

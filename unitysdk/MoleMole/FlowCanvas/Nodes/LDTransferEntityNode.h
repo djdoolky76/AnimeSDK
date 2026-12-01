@@ -4,12 +4,12 @@
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTRANSFERENTITYNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x12B3D320)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTRANSFERENTITYNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x12B3D790)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTRANSFERENTITYNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x14EECC00)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTRANSFERENTITYNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x14EED070)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDTransferEntityNode_TypeDefinitionIndex = 50675;
+	inline static constexpr unsigned int LDTransferEntityNode_TypeDefinitionIndex = 71584;
 
 	class LDTransferEntityNode
 	{

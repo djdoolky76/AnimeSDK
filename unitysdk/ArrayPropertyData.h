@@ -4,9 +4,9 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/System/ValueTuple_6.h"
 
-#define ARRAYPROPERTYDATA_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x16E42D30)
+#define ARRAYPROPERTYDATA_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x12C85990)
 
-inline static constexpr unsigned int ArrayPropertyData_TypeDefinitionIndex = 26410;
+inline static constexpr unsigned int ArrayPropertyData_TypeDefinitionIndex = 28034;
 
 struct alignas(8) ArrayPropertyData
 {

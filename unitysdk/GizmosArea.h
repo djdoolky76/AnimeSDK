@@ -7,9 +7,9 @@
 
 namespace UnityEngine { class Transform; }
 
-#define GIZMOSAREA__CTOR_OFFSET UNITYSDK_OFFSET(0x1816AF40)
+#define GIZMOSAREA__CTOR_OFFSET UNITYSDK_OFFSET(0x13BB29E0)
 
-inline static constexpr unsigned int GizmosArea_TypeDefinitionIndex = 86439;
+inline static constexpr unsigned int GizmosArea_TypeDefinitionIndex = 78053;
 
 class GizmosArea : public ::UnityEngine::MonoBehaviour
 {

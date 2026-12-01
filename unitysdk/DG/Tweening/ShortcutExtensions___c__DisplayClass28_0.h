@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class Rigidbody; }
 
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20058BB0)
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS28_0__DOMOVE_B__0_OFFSET UNITYSDK_OFFSET(0x20058BC0)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x217D2F50)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS28_0__DOMOVE_B__0_OFFSET UNITYSDK_OFFSET(0x217D2F60)
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int ShortcutExtensions___c__DisplayClass28_0_TypeDefinitionIndex = 27922;
+	inline static constexpr unsigned int ShortcutExtensions___c__DisplayClass28_0_TypeDefinitionIndex = 28818;
 
 	class ShortcutExtensions___c__DisplayClass28_0 : public ::System::Object
 	{

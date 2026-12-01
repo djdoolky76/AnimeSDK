@@ -3,15 +3,15 @@
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadNodeState_TypeDefinitionIndex = 8485;
+	inline static constexpr unsigned int AssetLoadNodeState_TypeDefinitionIndex = 8215;
 
 	enum class AssetLoadNodeState : ::System::Int32
 	{
-		Canceled = 4,
 		Failed = 3,
-		Pending = 0,
-		Succeeded = 2,
 		Running = 1,
+		Succeeded = 2,
 		Unloaded = 5,
+		Canceled = 4,
+		Pending = 0,
 	};
 }

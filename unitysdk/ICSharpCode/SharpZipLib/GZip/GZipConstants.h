@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ICSHARPCODE_SHARPZIPLIB_GZIP_GZIPCONSTANTS__CTOR_OFFSET UNITYSDK_OFFSET(0x20046CD0)
+#define ICSHARPCODE_SHARPZIPLIB_GZIP_GZIPCONSTANTS__CTOR_OFFSET UNITYSDK_OFFSET(0x217BF250)
 
 namespace ICSharpCode::SharpZipLib::GZip
 {
-	inline static constexpr unsigned int GZipConstants_TypeDefinitionIndex = 6812;
+	inline static constexpr unsigned int GZipConstants_TypeDefinitionIndex = 6815;
 
 	class GZipConstants : public ::System::Object
 	{

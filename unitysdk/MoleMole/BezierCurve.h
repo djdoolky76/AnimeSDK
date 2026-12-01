@@ -3,22 +3,22 @@
 #include "unitysdk/Sirenix/OdinInspector/SerializedScriptableObject.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class NJADBOGPHMC;
+class FDNCHBCODJP;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_BEZIERCURVE_AUTOSMOOTHALL_OFFSET UNITYSDK_OFFSET(0x163E1BE0)
-#define MOLEMOLE_BEZIERCURVE_GETPOSITIONBYNORMALIZETIME_OFFSET UNITYSDK_OFFSET(0x163E1B60)
-#define MOLEMOLE_BEZIERCURVE_GET_MAXTIME_OFFSET UNITYSDK_OFFSET(0x163E1AC0)
-#define MOLEMOLE_BEZIERCURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x163E1C60)
+#define MOLEMOLE_BEZIERCURVE_AUTOSMOOTHALL_OFFSET UNITYSDK_OFFSET(0x175C4180)
+#define MOLEMOLE_BEZIERCURVE_GETPOSITIONBYNORMALIZETIME_OFFSET UNITYSDK_OFFSET(0x175C4100)
+#define MOLEMOLE_BEZIERCURVE_GET_MAXTIME_OFFSET UNITYSDK_OFFSET(0x175C4060)
+#define MOLEMOLE_BEZIERCURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x175C4200)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BezierCurve_TypeDefinitionIndex = 54957;
+	inline static constexpr unsigned int BezierCurve_TypeDefinitionIndex = 69983;
 
 	class BezierCurve : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{
 	public:
-		::System::Collections::Generic::List_1<::NJADBOGPHMC*>* points; // 0x58
+		::System::Collections::Generic::List_1<::FDNCHBCODJP*>* points; // 0x58
 
 		::System::Void _ctor()
 		{

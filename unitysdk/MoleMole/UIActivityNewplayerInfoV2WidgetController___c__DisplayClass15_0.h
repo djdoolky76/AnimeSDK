@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CJKHLPEHFLA;
+class BNPFKLJCGLK;
 namespace MoleMole { class UIActivityNewplayerInfoV2WidgetController; }
 
-#define MOLEMOLE_UIACTIVITYNEWPLAYERINFOV2WIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19F96630)
-#define MOLEMOLE_UIACTIVITYNEWPLAYERINFOV2WIDGETCONTROLLER___C__DISPLAYCLASS15_0__ONCLICKTASK_B__0_OFFSET UNITYSDK_OFFSET(0x19F96640)
+#define MOLEMOLE_UIACTIVITYNEWPLAYERINFOV2WIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D319D20)
+#define MOLEMOLE_UIACTIVITYNEWPLAYERINFOV2WIDGETCONTROLLER___C__DISPLAYCLASS15_0__ONCLICKTASK_B__0_OFFSET UNITYSDK_OFFSET(0x1D319D30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityNewplayerInfoV2WidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 69100;
+	inline static constexpr unsigned int UIActivityNewplayerInfoV2WidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 62748;
 
 	class UIActivityNewplayerInfoV2WidgetController___c__DisplayClass15_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIActivityNewplayerInfoV2WidgetController* __4__this; // 0x10
-		::CJKHLPEHFLA* missionTask; // 0x18
+		::BNPFKLJCGLK* missionTask; // 0x18
 
 		::System::Void _ctor()
 		{

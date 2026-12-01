@@ -5,7 +5,7 @@
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int StreamingCommand_TypeDefinitionIndex = 54379;
+	inline static constexpr unsigned int StreamingCommand_TypeDefinitionIndex = 57105;
 
 	struct alignas(4) StreamingCommand
 	{

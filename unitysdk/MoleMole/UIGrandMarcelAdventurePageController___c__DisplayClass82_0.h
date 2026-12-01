@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIGrandMarcelAdventurePageController; }
 
-#define MOLEMOLE_UIGRANDMARCELADVENTUREPAGECONTROLLER___C__DISPLAYCLASS82_0__CTOR_OFFSET UNITYSDK_OFFSET(0x199C1F10)
+#define MOLEMOLE_UIGRANDMARCELADVENTUREPAGECONTROLLER___C__DISPLAYCLASS82_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B28AC90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGrandMarcelAdventurePageController___c__DisplayClass82_0_TypeDefinitionIndex = 49343;
+	inline static constexpr unsigned int UIGrandMarcelAdventurePageController___c__DisplayClass82_0_TypeDefinitionIndex = 40732;
 
 	class UIGrandMarcelAdventurePageController___c__DisplayClass82_0 : public ::System::Object
 	{

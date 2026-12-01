@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_GALCONTINUOUSSHAKENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x104219E0)
+#define MOLEMOLE_GALGAME_GALCONTINUOUSSHAKENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1185E290)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalContinuousShakeNode_TypeDefinitionIndex = 74013;
+	inline static constexpr unsigned int GalContinuousShakeNode_TypeDefinitionIndex = 67263;
 
 	class GalContinuousShakeNode : public ::MoleMole::GalGame::GalPlayableNodeBase
 	{

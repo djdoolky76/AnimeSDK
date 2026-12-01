@@ -5,25 +5,25 @@
 
 namespace System { template <typename T1, typename T2> class Converter_2; }
 
-#define UNITYENGINE_MESH___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E96CDB0)
-#define UNITYENGINE_MESH___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E96CDF0)
-#define UNITYENGINE_MESH___C__GET_BVHBAKELEVELS_B__83_0_OFFSET UNITYSDK_OFFSET(0x1E96CE00)
-#define UNITYENGINE_MESH___C__SET_BVHBAKELEVELS_B__84_0_OFFSET UNITYSDK_OFFSET(0x1E96CE10)
+#define UNITYENGINE_MESH___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20060940)
+#define UNITYENGINE_MESH___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20060980)
+#define UNITYENGINE_MESH___C__GET_BVHBAKELEVELS_B__83_0_OFFSET UNITYSDK_OFFSET(0x20060990)
+#define UNITYENGINE_MESH___C__SET_BVHBAKELEVELS_B__84_0_OFFSET UNITYSDK_OFFSET(0x200609A0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int Mesh___c_TypeDefinitionIndex = 5266;
+	inline static constexpr unsigned int Mesh___c_TypeDefinitionIndex = 5267;
 
 	class Mesh___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(Mesh___c_TypeDefinitionIndex)->GetStaticField(0x5100);
-		}
 		static ::System::Converter_2<::System::Byte, ::UnityEngine::MeshBVHBakeLevel>** StaticGet___9__83_0()
 		{
-			return (::System::Converter_2<::System::Byte, ::UnityEngine::MeshBVHBakeLevel>**)Il2CppClass::FromTypeDefinitionIndex(Mesh___c_TypeDefinitionIndex)->GetStaticField(0x5108);
+			return (::System::Converter_2<::System::Byte, ::UnityEngine::MeshBVHBakeLevel>**)Il2CppClass::FromTypeDefinitionIndex(Mesh___c_TypeDefinitionIndex)->GetStaticField(0x5100);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(Mesh___c_TypeDefinitionIndex)->GetStaticField(0x5108);
 		}
 		static ::System::Converter_2<::UnityEngine::MeshBVHBakeLevel, ::System::Byte>** StaticGet___9__84_0()
 		{

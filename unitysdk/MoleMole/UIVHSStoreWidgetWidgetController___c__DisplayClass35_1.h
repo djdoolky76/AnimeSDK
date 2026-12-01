@@ -5,12 +5,12 @@
 namespace MoleMole { class UIVHSStorePicBtnWidgetController; }
 namespace MoleMole { class UIVHSStoreWidgetWidgetController; }
 
-#define MOLEMOLE_UIVHSSTOREWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS35_1__CTOR_OFFSET UNITYSDK_OFFSET(0x185EB660)
-#define MOLEMOLE_UIVHSSTOREWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS35_1__INITSLOT_B__5_OFFSET UNITYSDK_OFFSET(0x185EB670)
+#define MOLEMOLE_UIVHSSTOREWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS35_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A49FF90)
+#define MOLEMOLE_UIVHSSTOREWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS35_1__INITSLOT_B__5_OFFSET UNITYSDK_OFFSET(0x1A49FFA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVHSStoreWidgetWidgetController___c__DisplayClass35_1_TypeDefinitionIndex = 68409;
+	inline static constexpr unsigned int UIVHSStoreWidgetWidgetController___c__DisplayClass35_1_TypeDefinitionIndex = 89040;
 
 	template <typename T>
 	class UIVHSStoreWidgetWidgetController___c__DisplayClass35_1 : public ::System::Object

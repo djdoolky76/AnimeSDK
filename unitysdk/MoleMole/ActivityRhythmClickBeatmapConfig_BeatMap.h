@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_ACTIVITYRHYTHMCLICKBEATMAPCONFIG_BEATMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x14D9C200)
+#define MOLEMOLE_ACTIVITYRHYTHMCLICKBEATMAPCONFIG_BEATMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x10855FD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityRhythmClickBeatmapConfig_BeatMap_TypeDefinitionIndex = 89889;
+	inline static constexpr unsigned int ActivityRhythmClickBeatmapConfig_BeatMap_TypeDefinitionIndex = 96281;
 
 	class ActivityRhythmClickBeatmapConfig_BeatMap : public ::System::Object
 	{

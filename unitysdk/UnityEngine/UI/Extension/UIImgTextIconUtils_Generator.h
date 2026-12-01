@@ -1,16 +1,16 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GJDLKFAMLAC_PAANKEAOJEI.h"
+#include "unitysdk/ANGDGHALPMF_PGOKGHPJNPB.h"
 #include "unitysdk/UnityEngine/UI/Extension/UIImgTextIconUtils_EIconType.h"
 
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GENERATOR_ADDICON_OFFSET UNITYSDK_OFFSET(0x1CB710E0)
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1CB711E0)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GENERATOR_ADDICON_OFFSET UNITYSDK_OFFSET(0x14CE9A20)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x14CE9B20)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UIImgTextIconUtils_Generator_TypeDefinitionIndex = 91536;
+	inline static constexpr unsigned int UIImgTextIconUtils_Generator_TypeDefinitionIndex = 89514;
 
-	class UIImgTextIconUtils_Generator : public ::GJDLKFAMLAC_PAANKEAOJEI
+	class UIImgTextIconUtils_Generator : public ::ANGDGHALPMF_PGOKGHPJNPB
 	{
 	public:
 		::System::Void _ctor()

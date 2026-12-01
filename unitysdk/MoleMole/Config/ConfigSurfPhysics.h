@@ -7,7 +7,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSurfPhysics_TypeDefinitionIndex = 55345;
+	inline static constexpr unsigned int ConfigSurfPhysics_TypeDefinitionIndex = 56893;
 
 	struct alignas(8) ConfigSurfPhysics
 	{

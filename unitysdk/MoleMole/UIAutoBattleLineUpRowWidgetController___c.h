@@ -7,59 +7,59 @@ namespace MoleMole { class ScrollViewItemWidgetController; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A0EC5A0)
-#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0EC5E0)
-#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_0_OFFSET UNITYSDK_OFFSET(0x1A0EC5F0)
-#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_1_OFFSET UNITYSDK_OFFSET(0x1A0EC610)
-#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_2_OFFSET UNITYSDK_OFFSET(0x1A0EC620)
-#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_3_OFFSET UNITYSDK_OFFSET(0x1A0EC640)
-#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_4_OFFSET UNITYSDK_OFFSET(0x1A0EC650)
-#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_5_OFFSET UNITYSDK_OFFSET(0x1A0EC670)
-#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_6_OFFSET UNITYSDK_OFFSET(0x1A0EC680)
-#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_7_OFFSET UNITYSDK_OFFSET(0x1A0EC6A0)
+#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19C64590)
+#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19C645D0)
+#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_0_OFFSET UNITYSDK_OFFSET(0x19C645E0)
+#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_1_OFFSET UNITYSDK_OFFSET(0x19C64600)
+#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_2_OFFSET UNITYSDK_OFFSET(0x19C64610)
+#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_3_OFFSET UNITYSDK_OFFSET(0x19C64630)
+#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_4_OFFSET UNITYSDK_OFFSET(0x19C64640)
+#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_5_OFFSET UNITYSDK_OFFSET(0x19C64660)
+#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_6_OFFSET UNITYSDK_OFFSET(0x19C64670)
+#define MOLEMOLE_UIAUTOBATTLELINEUPROWWIDGETCONTROLLER___C__REFRESHVIEW_B__11_7_OFFSET UNITYSDK_OFFSET(0x19C64690)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex = 53087;
+	inline static constexpr unsigned int UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex = 69280;
 
 	class UIAutoBattleLineUpRowWidgetController___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>** StaticGet___9__11_1()
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>** StaticGet___9__11_7()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41F50);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BC60);
 		}
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>** StaticGet___9__11_3()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41F58);
-		}
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>** StaticGet___9__11_5()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41F60);
-		}
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>** StaticGet___9__11_6()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41F68);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41F70);
-		}
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>** StaticGet___9__11_2()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41F78);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BC68);
 		}
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>** StaticGet___9__11_4()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41F80);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BC70);
+		}
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>** StaticGet___9__11_6()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BC78);
+		}
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>** StaticGet___9__11_2()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BC80);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BC88);
+		}
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>** StaticGet___9__11_5()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BC90);
+		}
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>** StaticGet___9__11_1()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BC98);
 		}
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>** StaticGet___9__11_0()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41F88);
-		}
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>** StaticGet___9__11_7()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x41F90);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::UnityEngine::GameObject*, ::MoleMole::ScrollViewItemWidgetController*>, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattleLineUpRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BCA0);
 		}
 
 		static ::System::Void _cctor()

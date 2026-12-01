@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/PIFNPPIMBFF.h"
+
+class AGLAPKDIHHE;
+class ALKCPIKBPCL;
+class CEDBPAFGOAD;
+class EAMPOMGKFOD;
+class FMIAOAOBOAD;
+namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
+
+#define MPMIPIPENHO_HCDCMBKDLNE_OFFSET UNITYSDK_OFFSET(0x207CD110)
+#define MPMIPIPENHO_HLCDBPCBDCD_OFFSET UNITYSDK_OFFSET(0x207CCED0)
+#define MPMIPIPENHO_ICNDIABPMMB_OFFSET UNITYSDK_OFFSET(0x207CD370)
+#define MPMIPIPENHO_IECJJMBMDDA_OFFSET UNITYSDK_OFFSET(0x207CD2E0)
+#define MPMIPIPENHO_NPNHLCHAOPC_OFFSET UNITYSDK_OFFSET(0x207CD240)
+#define MPMIPIPENHO__CTOR_OFFSET UNITYSDK_OFFSET(0x207CD1C0)
+
+inline static constexpr unsigned int MPMIPIPENHO_TypeDefinitionIndex = 98571;
+
+class MPMIPIPENHO : public ::PIFNPPIMBFF
+{
+public:
+	::System::Action_3<::FMIAOAOBOAD*, ::CEDBPAFGOAD*, ::ALKCPIKBPCL*>* ELHBDEJFGBF; // 0x28
+	::EAMPOMGKFOD* BPCOEFHKJDL; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MPMIPIPENHO__CTOR_OFFSET))(this);
+	}
+
+	::System::Void HLCDBPCBDCD(::AGLAPKDIHHE* BPCOEFHKJDL)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGLAPKDIHHE*))((::PBYTE)hIl2Cpp + MPMIPIPENHO_HLCDBPCBDCD_OFFSET))(this, BPCOEFHKJDL);
+	}
+
+	::System::Void HCDCMBKDLNE(::System::Single JIFKLPMPILA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MPMIPIPENHO_HCDCMBKDLNE_OFFSET))(this, JIFKLPMPILA);
+	}
+
+	::System::Void NPNHLCHAOPC(::System::Single JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MPMIPIPENHO_NPNHLCHAOPC_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void IECJJMBMDDA(::AGLAPKDIHHE* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGLAPKDIHHE*))((::PBYTE)hIl2Cpp + MPMIPIPENHO_IECJJMBMDDA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void ICNDIABPMMB(::FMIAOAOBOAD* JFNJOMBOIHL, ::CEDBPAFGOAD* DFEDHHBCFFG, ::ALKCPIKBPCL* LGKJBBFAPDC)
+	{
+		return ((::System::Void(*)(::PVOID, ::FMIAOAOBOAD*, ::CEDBPAFGOAD*, ::ALKCPIKBPCL*))((::PBYTE)hIl2Cpp + MPMIPIPENHO_ICNDIABPMMB_OFFSET))(this, JFNJOMBOIHL, DFEDHHBCFFG, LGKJBBFAPDC);
+	}
+};

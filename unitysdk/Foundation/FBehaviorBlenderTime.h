@@ -3,12 +3,12 @@
 #include "unitysdk/Foundation/Variable_2.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_FBEHAVIORBLENDERTIME_GETALPHA_OFFSET UNITYSDK_OFFSET(0x9980E0)
-#define FOUNDATION_FBEHAVIORBLENDERTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x9980A0)
+#define FOUNDATION_FBEHAVIORBLENDERTIME_GETALPHA_OFFSET UNITYSDK_OFFSET(0xA1D4D0)
+#define FOUNDATION_FBEHAVIORBLENDERTIME__CTOR_OFFSET UNITYSDK_OFFSET(0xA1D490)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int FBehaviorBlenderTime_TypeDefinitionIndex = 9008;
+	inline static constexpr unsigned int FBehaviorBlenderTime_TypeDefinitionIndex = 8975;
 
 	struct alignas(8) FBehaviorBlenderTime
 	{

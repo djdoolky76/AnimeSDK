@@ -5,12 +5,12 @@
 namespace MoleMole { class UIAutoBattlePVPPageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS79_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A229A60)
-#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS79_0__SHOWINVITE_B__0_OFFSET UNITYSDK_OFFSET(0x1A229A70)
+#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS79_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD6D790)
+#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS79_0__SHOWINVITE_B__0_OFFSET UNITYSDK_OFFSET(0x1BD6D7A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAutoBattlePVPPageController___c__DisplayClass79_0_TypeDefinitionIndex = 62973;
+	inline static constexpr unsigned int UIAutoBattlePVPPageController___c__DisplayClass79_0_TypeDefinitionIndex = 51141;
 
 	class UIAutoBattlePVPPageController___c__DisplayClass79_0 : public ::System::Object
 	{

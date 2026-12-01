@@ -7,12 +7,12 @@ namespace System { class IAsyncResult; }
 namespace System { class Object; }
 namespace System::Net { class Base64Stream; }
 
-#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT_COMPLETEWRITE_OFFSET UNITYSDK_OFFSET(0x1DAE4CF0)
-#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT_END_OFFSET UNITYSDK_OFFSET(0x1DAE4FE0)
-#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT_ONWRITE_OFFSET UNITYSDK_OFFSET(0x1DAE4D60)
-#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT_WRITE_OFFSET UNITYSDK_OFFSET(0x1DAE4AB0)
-#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DAE5050)
-#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE4A10)
+#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT_COMPLETEWRITE_OFFSET UNITYSDK_OFFSET(0x1F1DB6A0)
+#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT_END_OFFSET UNITYSDK_OFFSET(0x1F1DB980)
+#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT_ONWRITE_OFFSET UNITYSDK_OFFSET(0x1F1DB700)
+#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT_WRITE_OFFSET UNITYSDK_OFFSET(0x1F1DB470)
+#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1DB9F0)
+#define SYSTEM_NET_BASE64STREAM_WRITEASYNCRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1DB3D0)
 
 namespace System::Net
 {
@@ -25,10 +25,10 @@ namespace System::Net
 		{
 			return (::System::AsyncCallback**)Il2CppClass::FromTypeDefinitionIndex(Base64Stream_WriteAsyncResult_TypeDefinitionIndex)->GetStaticField(0x35A0);
 		}
-		::Il2CppArray<::System::Byte>* buffer; // 0x48
-		::System::Net::Base64Stream* parent; // 0x50
-		::System::Int32 offset; // 0x58
-		::System::Int32 count; // 0x5C
+		::System::Net::Base64Stream* parent; // 0x48
+		::Il2CppArray<::System::Byte>* buffer; // 0x50
+		::System::Int32 count; // 0x58
+		::System::Int32 offset; // 0x5C
 		::System::Int32 written; // 0x60
 
 		::System::Void _ctor(::System::Net::Base64Stream* parent, ::Il2CppArray<::System::Byte>* buffer, ::System::Int32 offset, ::System::Int32 count, ::System::AsyncCallback* callback, ::System::Object* state)

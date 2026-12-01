@@ -3,7 +3,7 @@
 
 namespace System::Net::Http::Headers
 {
-	inline static constexpr unsigned int HttpHeaderKind_TypeDefinitionIndex = 26081;
+	inline static constexpr unsigned int HttpHeaderKind_TypeDefinitionIndex = 26907;
 
 	enum class HttpHeaderKind : ::System::Int32
 	{

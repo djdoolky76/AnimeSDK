@@ -3,7 +3,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int GUILayoutOptions_GUILayoutOptionType_TypeDefinitionIndex = 6497;
+	inline static constexpr unsigned int GUILayoutOptions_GUILayoutOptionType_TypeDefinitionIndex = 6500;
 
 	enum class GUILayoutOptions_GUILayoutOptionType : ::System::Int32
 	{

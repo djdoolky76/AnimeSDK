@@ -8,23 +8,24 @@ namespace NPCCrowd::Ability { class InteractSlot; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ABILITY_INTERACTTARGETBASE_CHECKINTERACTVALID_OFFSET UNITYSDK_OFFSET(0xE0C2530)
-#define NPCCROWD_ABILITY_INTERACTTARGETBASE_INITSLOTS_OFFSET UNITYSDK_OFFSET(0xE0C24E0)
-#define NPCCROWD_ABILITY_INTERACTTARGETBASE_ONSTARTINTERACT_OFFSET UNITYSDK_OFFSET(0xE0C2650)
-#define NPCCROWD_ABILITY_INTERACTTARGETBASE_TRYOCCUPYVALIDSLOT_OFFSET UNITYSDK_OFFSET(0xE0C25C0)
-#define NPCCROWD_ABILITY_INTERACTTARGETBASE_TRYRELEASESLOT_OFFSET UNITYSDK_OFFSET(0xE0C2700)
-#define NPCCROWD_ABILITY_INTERACTTARGETBASE_UPDATESLOTS_OFFSET UNITYSDK_OFFSET(0xE0C26A0)
-#define NPCCROWD_ABILITY_INTERACTTARGETBASE__CTOR_OFFSET UNITYSDK_OFFSET(0xE0C2750)
+#define NPCCROWD_ABILITY_INTERACTTARGETBASE_CHECKAVAILABLESLOT_OFFSET UNITYSDK_OFFSET(0x12A3EA90)
+#define NPCCROWD_ABILITY_INTERACTTARGETBASE_CHECKINTERACTVALID_OFFSET UNITYSDK_OFFSET(0x12A3E870)
+#define NPCCROWD_ABILITY_INTERACTTARGETBASE_INITSLOTS_OFFSET UNITYSDK_OFFSET(0x12A3E820)
+#define NPCCROWD_ABILITY_INTERACTTARGETBASE_ONSTARTINTERACT_OFFSET UNITYSDK_OFFSET(0x12A3E990)
+#define NPCCROWD_ABILITY_INTERACTTARGETBASE_TRYOCCUPYVALIDSLOT_OFFSET UNITYSDK_OFFSET(0x12A3E900)
+#define NPCCROWD_ABILITY_INTERACTTARGETBASE_TRYRELEASESLOT_OFFSET UNITYSDK_OFFSET(0x12A3EA40)
+#define NPCCROWD_ABILITY_INTERACTTARGETBASE_UPDATESLOTS_OFFSET UNITYSDK_OFFSET(0x12A3E9E0)
+#define NPCCROWD_ABILITY_INTERACTTARGETBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x12A3EAD0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int InteractTargetBase_TypeDefinitionIndex = 49820;
+	inline static constexpr unsigned int InteractTargetBase_TypeDefinitionIndex = 89285;
 
 	class InteractTargetBase : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::NPCCrowd::Ability::InteractSlot*>* slotMap; // 0x10
-		::System::Collections::Generic::List_1<::NPCCrowd::Ability::InteractSlot*>* slots; // 0x18
+		::System::Collections::Generic::List_1<::NPCCrowd::Ability::InteractSlot*>* slots; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::NPCCrowd::Ability::InteractSlot*>* slotMap; // 0x18
 
 		::System::Void _ctor()
 		{
@@ -59,6 +60,11 @@ namespace NPCCrowd::Ability
 		::System::Boolean TryReleaseSlot(::System::UInt32 entityID)
 		{
 			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_INTERACTTARGETBASE_TRYRELEASESLOT_OFFSET))(this, entityID);
+		}
+
+		::System::Boolean CheckAvailableSlot()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_INTERACTTARGETBASE_CHECKAVAILABLESLOT_OFFSET))(this);
 		}
 	};
 }

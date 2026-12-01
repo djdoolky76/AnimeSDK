@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int BehaviorManager_ThirdPartyObjectType_TypeDefinitionIndex = 33408;
+	inline static constexpr unsigned int BehaviorManager_ThirdPartyObjectType_TypeDefinitionIndex = 34316;
 
 	enum class BehaviorManager_ThirdPartyObjectType : ::System::Int32
 	{

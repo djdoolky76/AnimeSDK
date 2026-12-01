@@ -7,13 +7,13 @@
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_CROWDCONDITIONGROUP_CHECKCONDITIONS_OFFSET UNITYSDK_OFFSET(0x13780260)
-#define NPCCROWD_AI_CROWDCONDITIONGROUP_CHECK_OFFSET UNITYSDK_OFFSET(0x13780200)
-#define NPCCROWD_AI_CROWDCONDITIONGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x13780170)
+#define NPCCROWD_AI_CROWDCONDITIONGROUP_CHECKCONDITIONS_OFFSET UNITYSDK_OFFSET(0x152449A0)
+#define NPCCROWD_AI_CROWDCONDITIONGROUP_CHECK_OFFSET UNITYSDK_OFFSET(0x15244940)
+#define NPCCROWD_AI_CROWDCONDITIONGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x152448B0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int CrowdConditionGroup_TypeDefinitionIndex = 70776;
+	inline static constexpr unsigned int CrowdConditionGroup_TypeDefinitionIndex = 87563;
 
 	class CrowdConditionGroup : public ::NPCCrowd::AI::CrowdConditionBase
 	{

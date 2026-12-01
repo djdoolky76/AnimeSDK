@@ -5,11 +5,11 @@
 namespace Sirenix::OdinInspector { class CustomContextMenuAttribute; }
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_COLLECTIONELEMENTCUSTOMCONTEXTMENUATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E0A93A0)
+#define SIRENIX_ODININSPECTOR_COLLECTIONELEMENTCUSTOMCONTEXTMENUATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1C7910)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int CollectionElementCustomContextMenuAttribute_TypeDefinitionIndex = 8300;
+	inline static constexpr unsigned int CollectionElementCustomContextMenuAttribute_TypeDefinitionIndex = 8496;
 
 	class CollectionElementCustomContextMenuAttribute : public ::System::Attribute
 	{

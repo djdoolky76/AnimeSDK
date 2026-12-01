@@ -3,13 +3,13 @@
 
 namespace MoleMole::Utils::CameraSequence
 {
-	inline static constexpr unsigned int AttributeSetType_TypeDefinitionIndex = 78028;
+	inline static constexpr unsigned int AttributeSetType_TypeDefinitionIndex = 57835;
 
 	enum class AttributeSetType : ::System::Int32
 	{
+		Clamp = 3,
 		Value = 0,
 		AtLeast = 1,
-		Clamp = 3,
 		AtMost = 2,
 	};
 }

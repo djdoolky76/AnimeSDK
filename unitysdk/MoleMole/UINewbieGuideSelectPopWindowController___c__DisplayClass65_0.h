@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UINewbieGuideSelectPopWindowController; }
 
-#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS65_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17C8C360)
-#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS65_0__FETCHREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x17C8C370)
+#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS65_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186793A0)
+#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS65_0__FETCHREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x186793B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewbieGuideSelectPopWindowController___c__DisplayClass65_0_TypeDefinitionIndex = 61159;
+	inline static constexpr unsigned int UINewbieGuideSelectPopWindowController___c__DisplayClass65_0_TypeDefinitionIndex = 95321;
 
 	class UINewbieGuideSelectPopWindowController___c__DisplayClass65_0 : public ::System::Object
 	{

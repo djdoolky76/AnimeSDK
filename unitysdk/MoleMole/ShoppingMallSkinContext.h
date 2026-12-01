@@ -2,26 +2,27 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/ShoppingMallBaseContextBase.h"
 
-class LGINJIKKBJA;
-class NBDLJECLJJO;
+class BGOAALCJNBA;
+class EBCLJGKEICM;
+class IBPFCIAIPLH;
 namespace MoleMole { class MonoGamepadRegion; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_SHOPPINGMALLSKINCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13A06F20)
+#define MOLEMOLE_SHOPPINGMALLSKINCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17277170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ShoppingMallSkinContext_TypeDefinitionIndex = 62141;
+	inline static constexpr unsigned int ShoppingMallSkinContext_TypeDefinitionIndex = 39768;
 
 	class ShoppingMallSkinContext : public ::MoleMole::ShoppingMallBaseContextBase
 	{
 	public:
-		::LGINJIKKBJA* Down_DetailBtn; // 0x58
+		::EBCLJGKEICM* Down_DetailBtn; // 0x60
 
-		::System::Void _ctor(::System::Collections::Generic::List_1<::NBDLJECLJJO*>* goods, ::MoleMole::MonoGamepadRegion* region, ::LGINJIKKBJA* Down_DetailBtn, ::System::Action_1<::System::Int32>* onClick)
+		::System::Void _ctor(::BGOAALCJNBA* tabData, ::System::Collections::Generic::List_1<::IBPFCIAIPLH*>* goods, ::MoleMole::MonoGamepadRegion* region, ::EBCLJGKEICM* Down_DetailBtn, ::System::Action_1<::System::Int32>* onClick)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::NBDLJECLJJO*>*, ::MoleMole::MonoGamepadRegion*, ::LGINJIKKBJA*, ::System::Action_1<::System::Int32>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLSKINCONTEXT__CTOR_OFFSET))(this, goods, region, Down_DetailBtn, onClick);
+			return ((::System::Void(*)(::PVOID, ::BGOAALCJNBA*, ::System::Collections::Generic::List_1<::IBPFCIAIPLH*>*, ::MoleMole::MonoGamepadRegion*, ::EBCLJGKEICM*, ::System::Action_1<::System::Int32>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLSKINCONTEXT__CTOR_OFFSET))(this, tabData, goods, region, Down_DetailBtn, onClick);
 		}
 	};
 }

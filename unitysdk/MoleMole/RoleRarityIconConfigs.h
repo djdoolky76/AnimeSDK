@@ -5,11 +5,11 @@
 namespace MoleMole { class RoleRarityIconItemConfig; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_ROLERARITYICONCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x198D1BA0)
+#define MOLEMOLE_ROLERARITYICONCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1B442F70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RoleRarityIconConfigs_TypeDefinitionIndex = 39381;
+	inline static constexpr unsigned int RoleRarityIconConfigs_TypeDefinitionIndex = 57928;
 
 	class RoleRarityIconConfigs : public ::System::Object
 	{

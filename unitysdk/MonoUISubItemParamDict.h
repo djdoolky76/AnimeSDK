@@ -5,9 +5,9 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MONOUISUBITEMPARAMDICT__CTOR_OFFSET UNITYSDK_OFFSET(0x12C22740)
+#define MONOUISUBITEMPARAMDICT__CTOR_OFFSET UNITYSDK_OFFSET(0x13E5D380)
 
-inline static constexpr unsigned int MonoUISubItemParamDict_TypeDefinitionIndex = 91084;
+inline static constexpr unsigned int MonoUISubItemParamDict_TypeDefinitionIndex = 69436;
 
 class MonoUISubItemParamDict : public ::UnityEngine::MonoBehaviour
 {

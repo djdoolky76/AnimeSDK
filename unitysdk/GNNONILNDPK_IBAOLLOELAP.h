@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIBangkovBagPageController_LocalBangkovItemInfo.h"
+#include "unitysdk/System/Object.h"
+
+class FNNGPGNPAME;
+class GNNONILNDPK;
+class KGAEGGJLLHK;
+class OFIKNGFFHBL;
+
+#define GNNONILNDPK_IBAOLLOELAP_DLLNOPKDGBH_OFFSET UNITYSDK_OFFSET(0x15FD8AD0)
+#define GNNONILNDPK_IBAOLLOELAP_DPCHDPALIKH_OFFSET UNITYSDK_OFFSET(0x15FD8AC0)
+#define GNNONILNDPK_IBAOLLOELAP_GPBLPBMFHJP_OFFSET UNITYSDK_OFFSET(0x15FD8C00)
+#define GNNONILNDPK_IBAOLLOELAP_LNOEAHOFKDH_OFFSET UNITYSDK_OFFSET(0x15FD8C60)
+#define GNNONILNDPK_IBAOLLOELAP_NPCOLNABCLP_OFFSET UNITYSDK_OFFSET(0x15FD8FC0)
+#define GNNONILNDPK_IBAOLLOELAP__CTOR_OFFSET UNITYSDK_OFFSET(0x15FD7C10)
+
+inline static constexpr unsigned int GNNONILNDPK_IBAOLLOELAP_TypeDefinitionIndex = 76262;
+
+class GNNONILNDPK_IBAOLLOELAP : public ::System::Object
+{
+public:
+	::OFIKNGFFHBL* ADPPGGFDDMP; // 0x10
+	::GNNONILNDPK* FNBOEMNMCMG; // 0x18
+	::MoleMole::UIBangkovBagPageController_LocalBangkovItemInfo EKANHIPJBKJ; // 0x20
+	::KGAEGGJLLHK* BKJLCMPCCLG; // 0x38
+	::System::Int32 ELONIFNOGBL; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GNNONILNDPK_IBAOLLOELAP__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean DPCHDPALIKH()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GNNONILNDPK_IBAOLLOELAP_DPCHDPALIKH_OFFSET))(this);
+	}
+
+	::System::Void DLLNOPKDGBH(::FNNGPGNPAME* DCFGPKLKLCF)
+	{
+		return ((::System::Void(*)(::PVOID, ::FNNGPGNPAME*))((::PBYTE)hIl2Cpp + GNNONILNDPK_IBAOLLOELAP_DLLNOPKDGBH_OFFSET))(this, DCFGPKLKLCF);
+	}
+
+	::System::Object* GPBLPBMFHJP()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + GNNONILNDPK_IBAOLLOELAP_GPBLPBMFHJP_OFFSET))(this);
+	}
+
+	::System::Void LNOEAHOFKDH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GNNONILNDPK_IBAOLLOELAP_LNOEAHOFKDH_OFFSET))(this);
+	}
+
+	::System::Single NPCOLNABCLP()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + GNNONILNDPK_IBAOLLOELAP_NPCOLNABCLP_OFFSET))(this);
+	}
+};

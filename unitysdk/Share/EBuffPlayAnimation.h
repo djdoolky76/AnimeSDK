@@ -3,13 +3,13 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EBuffPlayAnimation_TypeDefinitionIndex = 16795;
+	inline static constexpr unsigned int EBuffPlayAnimation_TypeDefinitionIndex = 15532;
 
 	enum class EBuffPlayAnimation : ::System::Int16
 	{
-		EnumCount = 3,
-		None = 0,
-		True = 1,
 		False = 2,
+		EnumCount = 3,
+		True = 1,
+		None = 0,
 	};
 }

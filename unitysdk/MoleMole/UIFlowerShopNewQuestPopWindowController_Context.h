@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIFLOWERSHOPNEWQUESTPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18931D20)
+#define MOLEMOLE_UIFLOWERSHOPNEWQUESTPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6D1190)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFlowerShopNewQuestPopWindowController_Context_TypeDefinitionIndex = 80494;
+	inline static constexpr unsigned int UIFlowerShopNewQuestPopWindowController_Context_TypeDefinitionIndex = 91296;
 
 	class UIFlowerShopNewQuestPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

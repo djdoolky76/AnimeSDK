@@ -1,0 +1,19 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class JLIKIHLFLNF;
+class NPFDDAHMCIA_CLLMOPDFJFB;
+
+#define NPFDDAHMCIA_FNAPHMIDGPB_FCMCFAJKCED_OFFSET UNITYSDK_OFFSET(0xFC1CDA0)
+
+inline static constexpr unsigned int NPFDDAHMCIA_FNAPHMIDGPB_TypeDefinitionIndex = 63855;
+
+class NPFDDAHMCIA_FNAPHMIDGPB : public ::System::Object
+{
+public:
+	static ::NPFDDAHMCIA_CLLMOPDFJFB* FCMCFAJKCED(::JLIKIHLFLNF* JFLOILKDMFM)
+	{
+		return ((::NPFDDAHMCIA_CLLMOPDFJFB*(*)(::JLIKIHLFLNF*))((::PBYTE)hIl2Cpp + NPFDDAHMCIA_FNAPHMIDGPB_FCMCFAJKCED_OFFSET))(JFLOILKDMFM);
+	}
+};

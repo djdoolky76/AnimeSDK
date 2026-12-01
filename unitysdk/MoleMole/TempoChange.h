@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_TEMPOCHANGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A722DD0)
+#define MOLEMOLE_TEMPOCHANGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D9332F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TempoChange_TypeDefinitionIndex = 45521;
+	inline static constexpr unsigned int TempoChange_TypeDefinitionIndex = 92821;
 
 	class TempoChange : public ::System::Object
 	{

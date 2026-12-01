@@ -6,16 +6,16 @@
 
 namespace System { class Object; }
 
-#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE_EQUALS_OFFSET UNITYSDK_OFFSET(0x1DD2FE60)
-#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1DD2FEC0)
-#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE_GET_BINDABLE_OFFSET UNITYSDK_OFFSET(0x1DD2FE40)
-#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE_GET_DIRECTION_OFFSET UNITYSDK_OFFSET(0x1DD2FE50)
-#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE_ISDEFAULTATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1DD2FED0)
-#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DD2FF90)
-#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1DD2FDF0)
-#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1DD2FE00)
-#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE__CTOR_3_OFFSET UNITYSDK_OFFSET(0x1DD2FE20)
-#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DD2FDE0)
+#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F349AB0)
+#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F349B10)
+#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE_GET_BINDABLE_OFFSET UNITYSDK_OFFSET(0x1F349A90)
+#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE_GET_DIRECTION_OFFSET UNITYSDK_OFFSET(0x1F349AA0)
+#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE_ISDEFAULTATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1F349B20)
+#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F349BE0)
+#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F349A40)
+#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1F349A50)
+#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE__CTOR_3_OFFSET UNITYSDK_OFFSET(0x1F349A70)
+#define SYSTEM_COMPONENTMODEL_BINDABLEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F349A30)
 
 namespace System::ComponentModel
 {
@@ -24,21 +24,22 @@ namespace System::ComponentModel
 	class BindableAttribute : public ::System::Attribute
 	{
 	public:
-		static ::System::ComponentModel::BindableAttribute** StaticGet_Default()
+		static ::System::ComponentModel::BindableAttribute** StaticGet_No()
 		{
 			return (::System::ComponentModel::BindableAttribute**)Il2CppClass::FromTypeDefinitionIndex(BindableAttribute_TypeDefinitionIndex)->GetStaticField(0x28D0);
 		}
-		static ::System::ComponentModel::BindableAttribute** StaticGet_No()
+		static ::System::ComponentModel::BindableAttribute** StaticGet_Yes()
 		{
 			return (::System::ComponentModel::BindableAttribute**)Il2CppClass::FromTypeDefinitionIndex(BindableAttribute_TypeDefinitionIndex)->GetStaticField(0x28D8);
 		}
-		static ::System::ComponentModel::BindableAttribute** StaticGet_Yes()
+		static ::System::ComponentModel::BindableAttribute** StaticGet_Default()
 		{
 			return (::System::ComponentModel::BindableAttribute**)Il2CppClass::FromTypeDefinitionIndex(BindableAttribute_TypeDefinitionIndex)->GetStaticField(0x28E0);
 		}
-		::System::ComponentModel::BindingDirection direction; // 0x10
-		::System::Boolean bindable; // 0x14
-		::System::Boolean isDefault; // 0x15
+		::System::Boolean bindable; // 0x10
+		::System::Boolean isDefault; // 0x11
+		::System::Byte _padding0[0x2];
+		::System::ComponentModel::BindingDirection direction; // 0x14
 
 		::System::Void _ctor(::System::Boolean bindable)
 		{

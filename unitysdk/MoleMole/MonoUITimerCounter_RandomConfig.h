@@ -7,7 +7,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUITimerCounter_RandomConfig_TypeDefinitionIndex = 60710;
+	inline static constexpr unsigned int MonoUITimerCounter_RandomConfig_TypeDefinitionIndex = 49183;
 
 	struct alignas(8) MonoUITimerCounter_RandomConfig
 	{

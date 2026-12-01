@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::DualShock::LowLevel
 {
-	inline static constexpr unsigned int DualSenseHIDOutputReportPayload_TypeDefinitionIndex = 31899;
+	inline static constexpr unsigned int DualSenseHIDOutputReportPayload_TypeDefinitionIndex = 32807;
 
 	struct alignas(4) DualSenseHIDOutputReportPayload
 	{

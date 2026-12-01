@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_TIMELINE_FIXPARAMS_IBBLCAOMCKF_OFFSET UNITYSDK_OFFSET(0x18126490)
-#define MOLEMOLE_TIMELINE_FIXPARAMS_NGPBDFKGNIC_OFFSET UNITYSDK_OFFSET(0x181265F0)
-#define MOLEMOLE_TIMELINE_FIXPARAMS_OBPDBKIJIGA_OFFSET UNITYSDK_OFFSET(0x18126330)
-#define MOLEMOLE_TIMELINE_FIXPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x18126320)
+#define MOLEMOLE_TIMELINE_FIXPARAMS_FHNPDLLMCKG_OFFSET UNITYSDK_OFFSET(0x1AD7AEF0)
+#define MOLEMOLE_TIMELINE_FIXPARAMS_IGBJPLONOJB_OFFSET UNITYSDK_OFFSET(0x1AD7B050)
+#define MOLEMOLE_TIMELINE_FIXPARAMS_LHKOPJCGKFL_OFFSET UNITYSDK_OFFSET(0x1AD7AD90)
+#define MOLEMOLE_TIMELINE_FIXPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD7AD80)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int FixParams_TypeDefinitionIndex = 92497;
+	inline static constexpr unsigned int FixParams_TypeDefinitionIndex = 57865;
 
 	class FixParams : public ::System::Object
 	{
@@ -22,19 +22,19 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FIXPARAMS__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OBPDBKIJIGA()
+		::System::Void LHKOPJCGKFL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FIXPARAMS_OBPDBKIJIGA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FIXPARAMS_LHKOPJCGKFL_OFFSET))(this);
 		}
 
-		::System::Void IBBLCAOMCKF()
+		::System::Void FHNPDLLMCKG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FIXPARAMS_IBBLCAOMCKF_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FIXPARAMS_FHNPDLLMCKG_OFFSET))(this);
 		}
 
-		::System::Void NGPBDFKGNIC()
+		::System::Void IGBJPLONOJB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FIXPARAMS_NGPBDFKGNIC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FIXPARAMS_IGBJPLONOJB_OFFSET))(this);
 		}
 	};
 }

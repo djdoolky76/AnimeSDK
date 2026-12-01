@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int WriteDeferredDictionary_2_ModifyRequest_TypeDefinitionIndex = 8693;
+	inline static constexpr unsigned int WriteDeferredDictionary_2_ModifyRequest_TypeDefinitionIndex = 8632;
 
 	template <typename T1, typename T2>
 	struct alignas(8) WriteDeferredDictionary_2_ModifyRequest

@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int LensFlareCommonSRP_ComponentContext_TypeDefinitionIndex = 26384;
+	inline static constexpr unsigned int LensFlareCommonSRP_ComponentContext_TypeDefinitionIndex = 28125;
 
 	struct alignas(4) LensFlareCommonSRP_ComponentContext
 	{

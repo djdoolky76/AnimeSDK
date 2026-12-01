@@ -1,0 +1,48 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MMGJEBEFLCG.h"
+#include "unitysdk/System/Object.h"
+
+class LMJFBBGNDEM;
+class OMAEGAOCBAK;
+
+#define IGGOILOHOCP_BACKCCCHJJI_BHEDIJDEBBG_OFFSET UNITYSDK_OFFSET(0x18B4B8A0)
+#define IGGOILOHOCP_BACKCCCHJJI_CMAGIANDLEP_OFFSET UNITYSDK_OFFSET(0x18B4B960)
+#define IGGOILOHOCP_BACKCCCHJJI_DBFONMMCDBD_OFFSET UNITYSDK_OFFSET(0x18B4B9C0)
+#define IGGOILOHOCP_BACKCCCHJJI_MBDJEGKABAO_OFFSET UNITYSDK_OFFSET(0x18B4B900)
+#define IGGOILOHOCP_BACKCCCHJJI__CTOR_OFFSET UNITYSDK_OFFSET(0x18B4B890)
+
+inline static constexpr unsigned int IGGOILOHOCP_BACKCCCHJJI_TypeDefinitionIndex = 76675;
+
+class IGGOILOHOCP_BACKCCCHJJI : public ::System::Object
+{
+public:
+	::OMAEGAOCBAK* JHHGGMHAEBM; // 0x10
+	::LMJFBBGNDEM* JJMGPOKMMAO; // 0x18
+	::MMGJEBEFLCG HOGBGHHADNN; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IGGOILOHOCP_BACKCCCHJJI__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 BHEDIJDEBBG()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + IGGOILOHOCP_BACKCCCHJJI_BHEDIJDEBBG_OFFSET))(this);
+	}
+
+	::System::Int32 MBDJEGKABAO()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + IGGOILOHOCP_BACKCCCHJJI_MBDJEGKABAO_OFFSET))(this);
+	}
+
+	::System::Int32 CMAGIANDLEP()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + IGGOILOHOCP_BACKCCCHJJI_CMAGIANDLEP_OFFSET))(this);
+	}
+
+	::System::Int32 DBFONMMCDBD()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + IGGOILOHOCP_BACKCCCHJJI_DBFONMMCDBD_OFFSET))(this);
+	}
+};

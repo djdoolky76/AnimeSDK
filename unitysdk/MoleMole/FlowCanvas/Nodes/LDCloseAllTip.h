@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FlowCanvas/Nodes/CallableActionNode.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCLOSEALLTIP_INVOKE_OFFSET UNITYSDK_OFFSET(0x13567920)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCLOSEALLTIP__CTOR_OFFSET UNITYSDK_OFFSET(0x13568220)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCLOSEALLTIP_INVOKE_OFFSET UNITYSDK_OFFSET(0x150E71B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCLOSEALLTIP__CTOR_OFFSET UNITYSDK_OFFSET(0x150E7AC0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDCloseAllTip_TypeDefinitionIndex = 63048;
+	inline static constexpr unsigned int LDCloseAllTip_TypeDefinitionIndex = 66677;
 
 	class LDCloseAllTip : public ::FlowCanvas::Nodes::CallableActionNode
 	{

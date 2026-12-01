@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int TextureBlender_TypeDefinitionIndex = 96195;
+	inline static constexpr unsigned int TextureBlender_TypeDefinitionIndex = 100241;
 
 	class TextureBlender
 	{

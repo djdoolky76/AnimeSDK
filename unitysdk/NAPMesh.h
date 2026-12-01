@@ -6,10 +6,10 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NAPMESH_AWAKE_OFFSET UNITYSDK_OFFSET(0xE54E450)
-#define NAPMESH__CTOR_OFFSET UNITYSDK_OFFSET(0xE54E5E0)
+#define NAPMESH_AWAKE_OFFSET UNITYSDK_OFFSET(0x173A3C60)
+#define NAPMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x173A3DF0)
 
-inline static constexpr unsigned int NAPMesh_TypeDefinitionIndex = 67377;
+inline static constexpr unsigned int NAPMesh_TypeDefinitionIndex = 54100;
 
 class NAPMesh : public ::UnityEngine::MonoBehaviour
 {

@@ -11,26 +11,26 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Threading { class Mutex; }
 namespace UnityEngine { class Texture2D; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_LYRACLIPMAPMANAGERDATA_ADDASSET_OFFSET UNITYSDK_OFFSET(0x1C86C850)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_LYRACLIPMAPMANAGERDATA_REMOVEASSETIMPL_OFFSET UNITYSDK_OFFSET(0x1C876BE0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_LYRACLIPMAPMANAGERDATA_REMOVEASSET_OFFSET UNITYSDK_OFFSET(0x1C86CDE0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_LYRACLIPMAPMANAGERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C869F40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_LYRACLIPMAPMANAGERDATA_ADDASSET_OFFSET UNITYSDK_OFFSET(0x1DC585B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_LYRACLIPMAPMANAGERDATA_REMOVEASSETIMPL_OFFSET UNITYSDK_OFFSET(0x1DC62950)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_LYRACLIPMAPMANAGERDATA_REMOVEASSET_OFFSET UNITYSDK_OFFSET(0x1DC58B40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRABAKEDDATAMANAGER_LYRACLIPMAPMANAGERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC55CA0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int LyraBakedDataManager_LyraClipmapManagerData_TypeDefinitionIndex = 26737;
+	inline static constexpr unsigned int LyraBakedDataManager_LyraClipmapManagerData_TypeDefinitionIndex = 27277;
 
 	class LyraBakedDataManager_LyraClipmapManagerData : public ::System::Object
 	{
 	public:
-		::System::Threading::Mutex* m_SectorMutex; // 0x10
-		::System::Collections::Generic::HashSet_1<::LyraSector::LyraSectorCoord>* m_ChangedAssetsCoords; // 0x18
-		::System::Collections::Generic::Dictionary_2<::LyraSector::LyraSectorCoord, ::LyraSector::LyraPackedAsset*>* m_LoadedPackedAssets; // 0x20
-		::System::Collections::Generic::Dictionary_2<::LyraSector::LyraPackedAsset*, ::System::Collections::Generic::HashSet_1<::LyraSector::LyraSectorCoord>*>* m_LoadedSectorAssetsCoords; // 0x28
-		::System::Collections::Generic::Dictionary_2<::LyraSector::LyraSectorCoord, ::LyraSector::LyraSectorRenderingData*>* m_SectorGpuData; // 0x30
-		::System::Collections::Generic::Dictionary_2<::LyraSector::LyraSectorCoord, ::LyraSector::LyraSparseTreeBakedData*>* m_DecompressedSectors; // 0x38
-		::System::Collections::Generic::Dictionary_2<::LyraSector::LyraSectorCoord, ::System::Object*>* m_DecompressingSectorJobs; // 0x40
-		::UnityEngine::Texture2D* m_AlbedoLutTex; // 0x48
+		::System::Collections::Generic::Dictionary_2<::LyraSector::LyraPackedAsset*, ::System::Collections::Generic::HashSet_1<::LyraSector::LyraSectorCoord>*>* m_LoadedSectorAssetsCoords; // 0x10
+		::System::Collections::Generic::Dictionary_2<::LyraSector::LyraSectorCoord, ::LyraSector::LyraSectorRenderingData*>* m_SectorGpuData; // 0x18
+		::System::Collections::Generic::Dictionary_2<::LyraSector::LyraSectorCoord, ::LyraSector::LyraSparseTreeBakedData*>* m_DecompressedSectors; // 0x20
+		::System::Threading::Mutex* m_SectorMutex; // 0x28
+		::System::Collections::Generic::Dictionary_2<::LyraSector::LyraSectorCoord, ::LyraSector::LyraPackedAsset*>* m_LoadedPackedAssets; // 0x30
+		::System::Collections::Generic::Dictionary_2<::LyraSector::LyraSectorCoord, ::System::Object*>* m_DecompressingSectorJobs; // 0x38
+		::UnityEngine::Texture2D* m_AlbedoLutTex; // 0x40
+		::System::Collections::Generic::HashSet_1<::LyraSector::LyraSectorCoord>* m_ChangedAssetsCoords; // 0x48
 		::System::Boolean m_IsForDistanceField; // 0x50
 		::System::Byte _padding0[0x3];
 		::System::Int32 m_LoadedAssetSize; // 0x54

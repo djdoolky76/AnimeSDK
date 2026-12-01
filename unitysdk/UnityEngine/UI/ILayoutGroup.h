@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ILayoutGroup_TypeDefinitionIndex = 18404;
+	inline static constexpr unsigned int ILayoutGroup_TypeDefinitionIndex = 18976;
 
 	class ILayoutGroup
 	{

@@ -7,7 +7,7 @@ namespace UnrealTypes { class Struct; }
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int FieldEnumerator_1_Enumerator_TypeDefinitionIndex = 27756;
+	inline static constexpr unsigned int FieldEnumerator_1_Enumerator_TypeDefinitionIndex = 28650;
 
 	template <typename T>
 	struct alignas(8) FieldEnumerator_1_Enumerator

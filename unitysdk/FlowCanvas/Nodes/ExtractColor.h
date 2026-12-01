@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define FLOWCANVAS_NODES_EXTRACTCOLOR_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EF5ECF0)
-#define FLOWCANVAS_NODES_EXTRACTCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF5ED20)
+#define FLOWCANVAS_NODES_EXTRACTCOLOR_INVOKE_OFFSET UNITYSDK_OFFSET(0x1FE34C20)
+#define FLOWCANVAS_NODES_EXTRACTCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE34C50)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractColor_TypeDefinitionIndex = 30375;
+	inline static constexpr unsigned int ExtractColor_TypeDefinitionIndex = 30444;
 
 	class ExtractColor
 	{

@@ -3,12 +3,12 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EHollowSystemUIState_TypeDefinitionIndex = 11672;
+	inline static constexpr unsigned int EHollowSystemUIState_TypeDefinitionIndex = 11481;
 
 	enum class EHollowSystemUIState : ::System::Int16
 	{
-		Brighten = 2,
 		Normal = 0,
+		Brighten = 2,
 		Close = 1,
 	};
 }

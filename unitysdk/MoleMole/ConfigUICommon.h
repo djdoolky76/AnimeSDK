@@ -1,8 +1,8 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BubbleProgressColorType.h"
-#include "unitysdk/CCONENNDJNF.h"
 #include "unitysdk/DG/Tweening/Ease.h"
+#include "unitysdk/ENBPFNDNNHB.h"
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
 #include "unitysdk/MoleMole/Config/DamageElementType.h"
@@ -52,12 +52,12 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Texture2D; }
 
-#define MOLEMOLE_CONFIGUICOMMON_INITINTERKNOTPOSTHEIGHT_OFFSET UNITYSDK_OFFSET(0x1A05CC40)
-#define MOLEMOLE_CONFIGUICOMMON__CTOR_OFFSET UNITYSDK_OFFSET(0x1A05D4B0)
+#define MOLEMOLE_CONFIGUICOMMON_INITINTERKNOTPOSTHEIGHT_OFFSET UNITYSDK_OFFSET(0x19506E20)
+#define MOLEMOLE_CONFIGUICOMMON__CTOR_OFFSET UNITYSDK_OFFSET(0x19507690)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICommon_TypeDefinitionIndex = 50403;
+	inline static constexpr unsigned int ConfigUICommon_TypeDefinitionIndex = 53530;
 
 	class ConfigUICommon : public ::Foundation::MihoyoSerializedScriptableObject
 	{
@@ -148,7 +148,7 @@ namespace MoleMole
 		::System::Boolean DamageTextFollowDampingEnabled; // 0x2B8
 		::System::Byte _padding5[0x3];
 		::System::Single DamageTextFollowDampingSpeed; // 0x2BC
-		::CCONENNDJNF DamageTextTargetFollow; // 0x2C0
+		::ENBPFNDNNHB DamageTextTargetFollow; // 0x2C0
 		::System::Byte _padding6[0x4];
 		::UnityEngine::AnimationCurve* DamageTextScreenSpaceYOffsetCurve; // 0x2C8
 		::System::Single DamageTextCharWidthOffset; // 0x2D0

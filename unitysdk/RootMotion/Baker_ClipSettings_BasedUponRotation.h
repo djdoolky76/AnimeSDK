@@ -3,11 +3,11 @@
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int Baker_ClipSettings_BasedUponRotation_TypeDefinitionIndex = 36920;
+	inline static constexpr unsigned int Baker_ClipSettings_BasedUponRotation_TypeDefinitionIndex = 37746;
 
 	enum class Baker_ClipSettings_BasedUponRotation : ::System::Int32
 	{
-		BodyOrientation = 1,
 		Original = 0,
+		BodyOrientation = 1,
 	};
 }

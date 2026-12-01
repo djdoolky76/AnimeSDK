@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_ReferenceCPUCostLateUpdate0_TypeDefinitionIndex = 5673;
+	inline static constexpr unsigned int PostLateUpdate_ReferenceCPUCostLateUpdate0_TypeDefinitionIndex = 5676;
 
 	struct alignas(4) PostLateUpdate_ReferenceCPUCostLateUpdate0
 	{

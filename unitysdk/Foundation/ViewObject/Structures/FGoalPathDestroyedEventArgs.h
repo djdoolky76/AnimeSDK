@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace Foundation::ViewObject::Structures
 {
-	inline static constexpr unsigned int FGoalPathDestroyedEventArgs_TypeDefinitionIndex = 54735;
+	inline static constexpr unsigned int FGoalPathDestroyedEventArgs_TypeDefinitionIndex = 87395;
 
 	struct alignas(8) FGoalPathDestroyedEventArgs
 	{

@@ -5,12 +5,12 @@
 
 class AkCallbackInfo;
 
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS61_1__CTOR_OFFSET UNITYSDK_OFFSET(0x199BAD40)
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS61_1__PLAYSOUND_B__1_OFFSET UNITYSDK_OFFSET(0x199BAD50)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS61_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1B283BB0)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS61_1__PLAYSOUND_B__1_OFFSET UNITYSDK_OFFSET(0x1B283BC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass61_1_TypeDefinitionIndex = 80533;
+	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass61_1_TypeDefinitionIndex = 82632;
 
 	template <typename T>
 	class UIGeneralNewsBubbleRowWidgetController___c__DisplayClass61_1 : public ::System::Object

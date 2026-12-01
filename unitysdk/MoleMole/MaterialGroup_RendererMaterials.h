@@ -2,36 +2,38 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
+namespace MoleMole { class MaterialGroup; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_DPIHOJBBGLA_OFFSET UNITYSDK_OFFSET(0x130E3360)
-#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_GET_MATERIALS_OFFSET UNITYSDK_OFFSET(0x130E2980)
-#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_GET_SHADEDMATERIALS_OFFSET UNITYSDK_OFFSET(0x130E2D30)
-#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_HNDGJKPNIHA_OFFSET UNITYSDK_OFFSET(0x130E2ED0)
-#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x130E2DB0)
-#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS__CCTOR_OFFSET UNITYSDK_OFFSET(0x130E2E80)
-#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS__CTOR_OFFSET UNITYSDK_OFFSET(0x130E2E10)
+#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x17D2B960)
+#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_EBKNDCDKOGD_OFFSET UNITYSDK_OFFSET(0x17D2B4D0)
+#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_GET_MATERIALS_OFFSET UNITYSDK_OFFSET(0x17D2AE80)
+#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_GET_SHADEDMATERIALS_OFFSET UNITYSDK_OFFSET(0x17D2B330)
+#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x17D2B3B0)
+#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS__CCTOR_OFFSET UNITYSDK_OFFSET(0x17D2B480)
+#define MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS__CTOR_OFFSET UNITYSDK_OFFSET(0x17D2B410)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MaterialGroup_RendererMaterials_TypeDefinitionIndex = 48528;
+	inline static constexpr unsigned int MaterialGroup_RendererMaterials_TypeDefinitionIndex = 74255;
 
 	class MaterialGroup_RendererMaterials : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::UnityEngine::Material*>** StaticGet_EMPTY_MATERIALS()
 		{
-			return (::Il2CppArray<::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(MaterialGroup_RendererMaterials_TypeDefinitionIndex)->GetStaticField(0x34AD0);
+			return (::Il2CppArray<::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(MaterialGroup_RendererMaterials_TypeDefinitionIndex)->GetStaticField(0x370C0);
 		}
-		::Il2CppArray<::UnityEngine::Material*>* _materials; // 0x10
-		::UnityEngine::Renderer* renderer; // 0x18
-		::System::Boolean materialsInstanced; // 0x20
+		::MoleMole::MaterialGroup* cacheOwner; // 0x10
+		::Il2CppArray<::UnityEngine::Material*>* _materials; // 0x18
+		::UnityEngine::Renderer* renderer; // 0x20
+		::System::Boolean materialsInstanced; // 0x28
 		::System::Byte _padding0[0x7];
-		::System::Collections::Generic::List_1<::UnityEngine::Material*>* _shadedMaterials; // 0x28
-		::System::Boolean skipped; // 0x30
+		::System::Collections::Generic::List_1<::UnityEngine::Material*>* _shadedMaterials; // 0x30
+		::System::Boolean skipped; // 0x38
 
 		::System::Void _ctor()
 		{
@@ -58,14 +60,14 @@ namespace MoleMole
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_TOSTRING_OFFSET))(this);
 		}
 
-		::System::Void HNDGJKPNIHA()
+		::System::Void EBKNDCDKOGD()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_HNDGJKPNIHA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_EBKNDCDKOGD_OFFSET))(this);
 		}
 
-		::System::String* DPIHOJBBGLA()
+		::System::String* BAFJFFOCDAC()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_DPIHOJBBGLA_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MATERIALGROUP_RENDERERMATERIALS_BAFJFFOCDAC_OFFSET))(this);
 		}
 	};
 }

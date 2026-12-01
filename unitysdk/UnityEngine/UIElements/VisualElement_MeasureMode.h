@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int VisualElement_MeasureMode_TypeDefinitionIndex = 27497;
+	inline static constexpr unsigned int VisualElement_MeasureMode_TypeDefinitionIndex = 28391;
 
 	enum class VisualElement_MeasureMode : ::System::Int32
 	{

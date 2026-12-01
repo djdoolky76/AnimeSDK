@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define BABELTOWERPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1398BC40)
+#define BABELTOWERPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D679EF0)
 
-inline static constexpr unsigned int BabelTowerParam_TypeDefinitionIndex = 54745;
+inline static constexpr unsigned int BabelTowerParam_TypeDefinitionIndex = 69284;
 
 class BabelTowerParam : public ::UnityEngine::MonoBehaviour
 {

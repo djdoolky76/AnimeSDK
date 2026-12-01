@@ -6,11 +6,11 @@ class ReplayCheckpointElement;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define REPLAYCHECKPOINT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1CEB0370)
-#define REPLAYCHECKPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CEB65A0)
-#define REPLAYCHECKPOINT___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1CEB65E0)
+#define REPLAYCHECKPOINT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E535D70)
+#define REPLAYCHECKPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E560C10)
+#define REPLAYCHECKPOINT___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E560C50)
 
-inline static constexpr unsigned int ReplayCheckpoint_TypeDefinitionIndex = 34746;
+inline static constexpr unsigned int ReplayCheckpoint_TypeDefinitionIndex = 35683;
 
 class ReplayCheckpoint : public ::System::Object
 {

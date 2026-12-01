@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIActivitySignInPopWindowController; }
 
-#define MOLEMOLE_UIACTIVITYSIGNINPOPWINDOWCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17EA2370)
-#define MOLEMOLE_UIACTIVITYSIGNINPOPWINDOWCONTROLLER___C__DISPLAYCLASS21_0__SETDAYLIST_B__0_OFFSET UNITYSDK_OFFSET(0x17EA2380)
+#define MOLEMOLE_UIACTIVITYSIGNINPOPWINDOWCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B318B20)
+#define MOLEMOLE_UIACTIVITYSIGNINPOPWINDOWCONTROLLER___C__DISPLAYCLASS21_0__SETDAYLIST_B__0_OFFSET UNITYSDK_OFFSET(0x1B318B30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivitySignInPopWindowController___c__DisplayClass21_0_TypeDefinitionIndex = 69200;
+	inline static constexpr unsigned int UIActivitySignInPopWindowController___c__DisplayClass21_0_TypeDefinitionIndex = 67793;
 
 	class UIActivitySignInPopWindowController___c__DisplayClass21_0 : public ::System::Object
 	{

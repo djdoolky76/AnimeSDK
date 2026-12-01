@@ -10,12 +10,12 @@ namespace NPCCrowd::Ability { class NPCAbilitySmoothOrientationParameters; }
 namespace NPCCrowd::Ability { class NPCAbilityStandingSteeringParameters; }
 namespace NPCCrowd::Ability { class NPCAgentParameters; }
 
-#define NPCCROWD_ABILITY_NPCABILITYPARAMETERS_REFRESH_OFFSET UNITYSDK_OFFSET(0x10693700)
-#define NPCCROWD_ABILITY_NPCABILITYPARAMETERS__CTOR_OFFSET UNITYSDK_OFFSET(0x10693750)
+#define NPCCROWD_ABILITY_NPCABILITYPARAMETERS_REFRESH_OFFSET UNITYSDK_OFFSET(0x117EFCB0)
+#define NPCCROWD_ABILITY_NPCABILITYPARAMETERS__CTOR_OFFSET UNITYSDK_OFFSET(0x117EFD00)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityParameters_TypeDefinitionIndex = 51567;
+	inline static constexpr unsigned int NPCAbilityParameters_TypeDefinitionIndex = 64539;
 
 	class NPCAbilityParameters : public ::System::Object
 	{

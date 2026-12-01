@@ -5,7 +5,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SpanUtils_SpanIterator_1_TypeDefinitionIndex = 8711;
+	inline static constexpr unsigned int SpanUtils_SpanIterator_1_TypeDefinitionIndex = 9062;
 
 	template <typename T>
 	struct alignas(8) SpanUtils_SpanIterator_1

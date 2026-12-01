@@ -4,12 +4,12 @@
 #include "unitysdk/NPCCrowd/Lod/NPCCrowdLodManager_LODRenderMode.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_LOD_NPCCROWDLODMANAGER_LODRENDERRULECONFIG_GETRENDERMODE_OFFSET UNITYSDK_OFFSET(0x592F80)
-#define NPCCROWD_LOD_NPCCROWDLODMANAGER_LODRENDERRULECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x592F60)
+#define NPCCROWD_LOD_NPCCROWDLODMANAGER_LODRENDERRULECONFIG_GETRENDERMODE_OFFSET UNITYSDK_OFFSET(0x7478D0)
+#define NPCCROWD_LOD_NPCCROWDLODMANAGER_LODRENDERRULECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x7478B0)
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int NPCCrowdLodManager_LODRenderRuleConfig_TypeDefinitionIndex = 66186;
+	inline static constexpr unsigned int NPCCrowdLodManager_LODRenderRuleConfig_TypeDefinitionIndex = 79375;
 
 	struct alignas(4) NPCCrowdLodManager_LODRenderRuleConfig
 	{

@@ -1,0 +1,19 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FFAMPMGJMJJ.h"
+
+class JBGMJFLHGDN;
+class KCAOMNKBJPG;
+
+#define BOOBEHHGAKJ__CTOR_OFFSET UNITYSDK_OFFSET(0x17FF7910)
+
+inline static constexpr unsigned int BOOBEHHGAKJ_TypeDefinitionIndex = 80197;
+
+class BOOBEHHGAKJ : public ::FFAMPMGJMJJ
+{
+public:
+	::System::Void _ctor(::KCAOMNKBJPG* FLMBHOFPEPN, ::KCAOMNKBJPG* AFFIBIGLDFF, ::KCAOMNKBJPG* AKILBKENLJM, ::JBGMJFLHGDN* CMDPEIFGGAH)
+	{
+		return ((::System::Void(*)(::PVOID, ::KCAOMNKBJPG*, ::KCAOMNKBJPG*, ::KCAOMNKBJPG*, ::JBGMJFLHGDN*))((::PBYTE)hIl2Cpp + BOOBEHHGAKJ__CTOR_OFFSET))(this, FLMBHOFPEPN, AFFIBIGLDFF, AKILBKENLJM, CMDPEIFGGAH);
+	}
+};

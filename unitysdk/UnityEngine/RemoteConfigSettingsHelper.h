@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RemoteConfigSettingsHelper_TypeDefinitionIndex = 95421;
+	inline static constexpr unsigned int RemoteConfigSettingsHelper_TypeDefinitionIndex = 99316;
 
 	class RemoteConfigSettingsHelper : public ::System::Object
 	{

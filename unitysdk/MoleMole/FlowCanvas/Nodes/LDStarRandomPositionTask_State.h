@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDStarRandomPositionTask_State_TypeDefinitionIndex = 68477;
+	inline static constexpr unsigned int LDStarRandomPositionTask_State_TypeDefinitionIndex = 93191;
 
 	enum class LDStarRandomPositionTask_State : ::System::Int32
 	{

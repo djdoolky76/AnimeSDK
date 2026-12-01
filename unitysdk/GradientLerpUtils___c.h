@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GRADIENTLERPUTILS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CEBFCD0)
-#define GRADIENTLERPUTILS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1CEBFD10)
-#define GRADIENTLERPUTILS___C___CCTOR_B__13_0_OFFSET UNITYSDK_OFFSET(0x1CEBFD20)
+#define GRADIENTLERPUTILS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4DF190)
+#define GRADIENTLERPUTILS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4DF1D0)
+#define GRADIENTLERPUTILS___C___CCTOR_B__13_0_OFFSET UNITYSDK_OFFSET(0x1E4DF1E0)
 
-inline static constexpr unsigned int GradientLerpUtils___c_TypeDefinitionIndex = 26827;
+inline static constexpr unsigned int GradientLerpUtils___c_TypeDefinitionIndex = 27469;
 
 class GradientLerpUtils___c : public ::System::Object
 {
 public:
 	static ::System::Object** StaticGet___9()
 	{
-		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(GradientLerpUtils___c_TypeDefinitionIndex)->GetStaticField(0x248D0);
+		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(GradientLerpUtils___c_TypeDefinitionIndex)->GetStaticField(0x25CC0);
 	}
 
 	static ::System::Void _cctor()

@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ArrayExt___c__DisplayClass27_1_1_TypeDefinitionIndex = 8670;
+	inline static constexpr unsigned int ArrayExt___c__DisplayClass27_1_1_TypeDefinitionIndex = 8561;
 
 	template <typename T>
 	class ArrayExt___c__DisplayClass27_1_1 : public ::System::Object

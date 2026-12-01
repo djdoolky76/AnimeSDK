@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IMKKDNNJGBL.h"
+#include "unitysdk/KFGLMHADLPE.h"
+#include "unitysdk/PKKHLPHFEIO.h"
+#include "unitysdk/HACFAKPBAKE.h"
+
+class JIFLHGAPBFA;
+class MIMJPNDPEMP;
+
+#define NHBBJCMADBM_EABJGPOKMAG_OFFSET UNITYSDK_OFFSET(0x132BA550)
+#define NHBBJCMADBM_KKKLOJFLLDP_OFFSET UNITYSDK_OFFSET(0x132B98E0)
+#define NHBBJCMADBM_OGMFDIMDLDM_OFFSET UNITYSDK_OFFSET(0x132B98D0)
+#define NHBBJCMADBM__CTOR_OFFSET UNITYSDK_OFFSET(0x132B9880)
+
+inline static constexpr unsigned int NHBBJCMADBM_TypeDefinitionIndex = 54454;
+
+class NHBBJCMADBM : public ::IMKKDNNJGBL
+{
+public:
+	::KFGLMHADLPE EPCFMMNDCGG; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NHBBJCMADBM__CTOR_OFFSET))(this);
+	}
+
+	::PKKHLPHFEIO OGMFDIMDLDM()
+	{
+		return ((::PKKHLPHFEIO(*)(::PVOID))((::PBYTE)hIl2Cpp + NHBBJCMADBM_OGMFDIMDLDM_OFFSET))(this);
+	}
+
+	::System::Void KKKLOJFLLDP(::MIMJPNDPEMP* JFOCNGJBBPF, ::HACFAKPBAKE& INGEENKINNO)
+	{
+		return ((::System::Void(*)(::PVOID, ::MIMJPNDPEMP*, ::HACFAKPBAKE&))((::PBYTE)hIl2Cpp + NHBBJCMADBM_KKKLOJFLLDP_OFFSET))(this, JFOCNGJBBPF, INGEENKINNO);
+	}
+
+	::System::Boolean EABJGPOKMAG(::JIFLHGAPBFA* HICIJLFGCNL)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::JIFLHGAPBFA*))((::PBYTE)hIl2Cpp + NHBBJCMADBM_EABJGPOKMAG_OFFSET))(this, HICIJLFGCNL);
+	}
+};

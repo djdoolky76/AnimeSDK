@@ -5,32 +5,32 @@
 #include "unitysdk/FlexBuffers/FlxValue.h"
 #include "unitysdk/Foundation/ViewObject/EntityBuildContext.h"
 
-class EKHEOJOFLLA;
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
+class LCNOKPIKJGM;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_BUILDENTITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0x1A042F60)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1A042470)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1A042570)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1A042460)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1A042AA0)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1A042710)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1A042EC0)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1A042560)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1A042B00)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1A042790)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1A042D30)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1A042960)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A042FF0)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1A043000)
-#define MOLEMOLE_CONFIG_GIANTMECHTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1A043010)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_BUILDENTITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0x18CC0140)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x18CBF650)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x18CBF750)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x18CBF640)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x18CBFC80)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x18CBF8F0)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x18CC00A0)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x18CBF740)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x18CBFCE0)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x18CBF970)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x18CBFF10)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x18CBFB40)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x18CC01D0)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x18CC01E0)
+#define MOLEMOLE_CONFIG_GIANTMECHTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x18CC01F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int GiantMechTrait_TypeDefinitionIndex = 38355;
+	inline static constexpr unsigned int GiantMechTrait_TypeDefinitionIndex = 57309;
 
 	class GiantMechTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
@@ -57,9 +57,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -77,24 +77,24 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::GiantMechTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::GiantMechTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::GiantMechTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::GiantMechTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::GiantMechTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
-		::System::Boolean GenerateComponent(::EKHEOJOFLLA* buildContext)
+		::System::Boolean GenerateComponent(::LCNOKPIKJGM* buildContext)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
 		}
 
 		::System::Boolean BuildEntityComponent(::Foundation::ViewObject::EntityBuildContext& buildContext)
@@ -102,14 +102,14 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::PVOID, ::Foundation::ViewObject::EntityBuildContext&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT_BUILDENTITYCOMPONENT_OFFSET))(this, buildContext);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 
-		::System::Boolean __base_GenerateComponent(::EKHEOJOFLLA* P0)
+		::System::Boolean __base_GenerateComponent(::LCNOKPIKJGM* P0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_GIANTMECHTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
 		}
 	};
 }

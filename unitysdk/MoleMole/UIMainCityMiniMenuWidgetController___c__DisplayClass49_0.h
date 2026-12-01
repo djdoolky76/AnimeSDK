@@ -5,12 +5,12 @@
 namespace MoleMole { class UIMainCityMiniMenuWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMAINCITYMINIMENUWIDGETCONTROLLER___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15D0CE90)
-#define MOLEMOLE_UIMAINCITYMINIMENUWIDGETCONTROLLER___C__DISPLAYCLASS49_0__SETFOLDERSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x15D0CEA0)
+#define MOLEMOLE_UIMAINCITYMINIMENUWIDGETCONTROLLER___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B77A8F0)
+#define MOLEMOLE_UIMAINCITYMINIMENUWIDGETCONTROLLER___C__DISPLAYCLASS49_0__SETFOLDERSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x1B77A900)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMiniMenuWidgetController___c__DisplayClass49_0_TypeDefinitionIndex = 68967;
+	inline static constexpr unsigned int UIMainCityMiniMenuWidgetController___c__DisplayClass49_0_TypeDefinitionIndex = 42196;
 
 	class UIMainCityMiniMenuWidgetController___c__DisplayClass49_0 : public ::System::Object
 	{

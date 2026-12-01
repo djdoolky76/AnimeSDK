@@ -5,12 +5,12 @@
 namespace System { class Object; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_MONOZENKOVRESULTPAGECONFIG_GETENDANIMINTERVALSAMPLE_OFFSET UNITYSDK_OFFSET(0x14B0B4C0)
-#define MOLEMOLE_MONOZENKOVRESULTPAGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14B0B570)
+#define MOLEMOLE_MONOZENKOVRESULTPAGECONFIG_GETENDANIMINTERVALSAMPLE_OFFSET UNITYSDK_OFFSET(0x13D315F0)
+#define MOLEMOLE_MONOZENKOVRESULTPAGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13D316A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoZenkovResultPageConfig_TypeDefinitionIndex = 87883;
+	inline static constexpr unsigned int MonoZenkovResultPageConfig_TypeDefinitionIndex = 72813;
 
 	class MonoZenkovResultPageConfig : public ::UnityEngine::MonoBehaviour
 	{
@@ -30,9 +30,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZENKOVRESULTPAGECONFIG__CTOR_OFFSET))(this);
 		}
 
-		::System::Single GetEndAnimIntervalSample(::System::Int32 ABHBKFJKINO, ::System::Int32 JHFKDGBCOBA)
+		::System::Single GetEndAnimIntervalSample(::System::Int32 BIOCAHKFBAA, ::System::Int32 GFFMHPMPOKP)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZENKOVRESULTPAGECONFIG_GETENDANIMINTERVALSAMPLE_OFFSET))(this, ABHBKFJKINO, JHFKDGBCOBA);
+			return ((::System::Single(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZENKOVRESULTPAGECONFIG_GETENDANIMINTERVALSAMPLE_OFFSET))(this, BIOCAHKFBAA, GFFMHPMPOKP);
 		}
 	};
 }

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_DEVICESETTINGPROFILE__CTOR_OFFSET UNITYSDK_OFFSET(0x142CEFA0)
+#define MOLEMOLE_DEVICESETTINGPROFILE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C16B9E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DeviceSettingProfile_TypeDefinitionIndex = 72269;
+	inline static constexpr unsigned int DeviceSettingProfile_TypeDefinitionIndex = 74486;
 
 	class DeviceSettingProfile : public ::System::Object
 	{

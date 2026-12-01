@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_LEVEL_LEVELCONFIG_GLOBALAIUPGRADEPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x139ED820)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_GLOBALAIUPGRADEPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x1725E080)
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int LevelConfig_GlobalAIUpgradePair_TypeDefinitionIndex = 40480;
+	inline static constexpr unsigned int LevelConfig_GlobalAIUpgradePair_TypeDefinitionIndex = 93143;
 
 	class LevelConfig_GlobalAIUpgradePair : public ::System::Object
 	{

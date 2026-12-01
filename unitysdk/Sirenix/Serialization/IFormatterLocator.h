@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int IFormatterLocator_TypeDefinitionIndex = 7451;
+	inline static constexpr unsigned int IFormatterLocator_TypeDefinitionIndex = 7456;
 
 	class IFormatterLocator
 	{

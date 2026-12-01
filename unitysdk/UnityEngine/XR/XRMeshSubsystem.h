@@ -4,12 +4,12 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define UNITYENGINE_XR_XRMESHSUBSYSTEM_INVOKEMESHREADYDELEGATE_OFFSET UNITYSDK_OFFSET(0x1FF6B5E0)
-#define UNITYENGINE_XR_XRMESHSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF6B650)
+#define UNITYENGINE_XR_XRMESHSUBSYSTEM_INVOKEMESHREADYDELEGATE_OFFSET UNITYSDK_OFFSET(0x216E2F70)
+#define UNITYENGINE_XR_XRMESHSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x216E2FE0)
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int XRMeshSubsystem_TypeDefinitionIndex = 27679;
+	inline static constexpr unsigned int XRMeshSubsystem_TypeDefinitionIndex = 28573;
 
 	class XRMeshSubsystem
 	{

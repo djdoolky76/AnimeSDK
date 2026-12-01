@@ -5,13 +5,13 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ANIMATION_GPUIBONE_ADDCHILD_OFFSET UNITYSDK_OFFSET(0xB2D9660)
-#define NPCCROWD_ANIMATION_GPUIBONE_REMOVECHILD_OFFSET UNITYSDK_OFFSET(0xB2D9730)
-#define NPCCROWD_ANIMATION_GPUIBONE__CTOR_OFFSET UNITYSDK_OFFSET(0xB2D9790)
+#define NPCCROWD_ANIMATION_GPUIBONE_ADDCHILD_OFFSET UNITYSDK_OFFSET(0x108AC770)
+#define NPCCROWD_ANIMATION_GPUIBONE_REMOVECHILD_OFFSET UNITYSDK_OFFSET(0x108AC840)
+#define NPCCROWD_ANIMATION_GPUIBONE__CTOR_OFFSET UNITYSDK_OFFSET(0x108AC8A0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int GPUIBone_TypeDefinitionIndex = 56567;
+	inline static constexpr unsigned int GPUIBone_TypeDefinitionIndex = 57209;
 
 	class GPUIBone : public ::System::Object
 	{

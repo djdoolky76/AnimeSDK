@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SelectOnInt_1_TypeDefinitionIndex = 30123;
+	inline static constexpr unsigned int SelectOnInt_1_TypeDefinitionIndex = 30352;
 
 	template <typename T>
 	class SelectOnInt_1 : public ::FlowCanvas::Nodes::FlowControlNode

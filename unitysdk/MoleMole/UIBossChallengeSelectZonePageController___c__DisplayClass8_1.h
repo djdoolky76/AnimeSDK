@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19193310)
-#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_1__ONUIINIT_B__4_OFFSET UNITYSDK_OFFSET(0x19193320)
+#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1C3A9D80)
+#define MOLEMOLE_UIBOSSCHALLENGESELECTZONEPAGECONTROLLER___C__DISPLAYCLASS8_1__ONUIINIT_B__4_OFFSET UNITYSDK_OFFSET(0x1C3A9D90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBossChallengeSelectZonePageController___c__DisplayClass8_1_TypeDefinitionIndex = 54721;
+	inline static constexpr unsigned int UIBossChallengeSelectZonePageController___c__DisplayClass8_1_TypeDefinitionIndex = 39258;
 
 	template <typename T>
 	class UIBossChallengeSelectZonePageController___c__DisplayClass8_1 : public ::System::Object

@@ -5,12 +5,12 @@
 namespace RootMotion::FinalIK { class VirtualBone; }
 namespace UnityEngine { class Transform; }
 
-#define ROOTMOTION_FINALIK_VIRTUALBONEHIERARCHY___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5173C0)
-#define ROOTMOTION_FINALIK_VIRTUALBONEHIERARCHY___C__DISPLAYCLASS6_0__FINDBONE_B__0_OFFSET UNITYSDK_OFFSET(0x1F5173D0)
+#define ROOTMOTION_FINALIK_VIRTUALBONEHIERARCHY___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20C0F370)
+#define ROOTMOTION_FINALIK_VIRTUALBONEHIERARCHY___C__DISPLAYCLASS6_0__FINDBONE_B__0_OFFSET UNITYSDK_OFFSET(0x20C0F380)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int VirtualBoneHierarchy___c__DisplayClass6_0_TypeDefinitionIndex = 36775;
+	inline static constexpr unsigned int VirtualBoneHierarchy___c__DisplayClass6_0_TypeDefinitionIndex = 37737;
 
 	class VirtualBoneHierarchy___c__DisplayClass6_0 : public ::System::Object
 	{

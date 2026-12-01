@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/TipShowObj.h"
 
-class ILGMDCBGNNP;
+class KBJCBKPLPGI;
 
-#define MOLEMOLE_UIYOROZUYATIPS_GET_LOOPBROADCAST_OFFSET UNITYSDK_OFFSET(0x164EE5F0)
-#define MOLEMOLE_UIYOROZUYATIPS_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x164EE6F0)
-#define MOLEMOLE_UIYOROZUYATIPS__CTOR_OFFSET UNITYSDK_OFFSET(0x164EE670)
+#define MOLEMOLE_UIYOROZUYATIPS_GET_LOOPBROADCAST_OFFSET UNITYSDK_OFFSET(0x183311B0)
+#define MOLEMOLE_UIYOROZUYATIPS_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x183312B0)
+#define MOLEMOLE_UIYOROZUYATIPS__CTOR_OFFSET UNITYSDK_OFFSET(0x18331230)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaTips_TypeDefinitionIndex = 39333;
+	inline static constexpr unsigned int UIYorozuyaTips_TypeDefinitionIndex = 42894;
 
 	class UIYorozuyaTips : public ::MoleMole::TipShowObj
 	{
 	public:
-		::ILGMDCBGNNP* template_; // 0x30
+		::KBJCBKPLPGI* template_; // 0x30
 		::System::Int32 fairyID; // 0x38
 
 		::System::Void _ctor(::System::Int32 fairyID)

@@ -6,7 +6,7 @@ namespace Cysharp::Threading::Tasks { template <typename T> class IUniTaskSource
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_1_IsCanceledSource_TypeDefinitionIndex = 31345;
+	inline static constexpr unsigned int UniTask_1_IsCanceledSource_TypeDefinitionIndex = 32254;
 
 	template <typename T>
 	class UniTask_1_IsCanceledSource : public ::System::Object

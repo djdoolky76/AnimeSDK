@@ -5,18 +5,18 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIGACHAITEMNAMEWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18E37460)
+#define MOLEMOLE_UIGACHAITEMNAMEWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C06AC50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaItemNameWidgetContext_TypeDefinitionIndex = 67747;
+	inline static constexpr unsigned int UIGachaItemNameWidgetContext_TypeDefinitionIndex = 50871;
 
 	class UIGachaItemNameWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* NameText; // 0x28
+		::System::Action* OnClickBtn; // 0x28
 		::System::String* NameEFText; // 0x30
-		::System::Action* OnClickBtn; // 0x38
+		::System::String* NameText; // 0x38
 		::System::Boolean ShowBtn; // 0x40
 
 		::System::Void _ctor()

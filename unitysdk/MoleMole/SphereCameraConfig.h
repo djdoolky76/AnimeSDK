@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/SphereCameraConfig_LOMLDGKMEIB.h"
+#include "unitysdk/MoleMole/SphereCameraConfig_JCGEEEGJGAM.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_SPHERECAMERACONFIG_GET_OVERRIDEFOCUSPOINTHEIGHTVALUE_OFFSET UNITYSDK_OFFSET(0x10D5D940)
-#define MOLEMOLE_SPHERECAMERACONFIG_SET_OVERRIDEFOCUSPOINTHEIGHTVALUE_OFFSET UNITYSDK_OFFSET(0x10D5D950)
-#define MOLEMOLE_SPHERECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10D5D9B0)
+#define MOLEMOLE_SPHERECAMERACONFIG_GET_OVERRIDEFOCUSPOINTHEIGHTVALUE_OFFSET UNITYSDK_OFFSET(0x1D2C8CA0)
+#define MOLEMOLE_SPHERECAMERACONFIG_SET_OVERRIDEFOCUSPOINTHEIGHTVALUE_OFFSET UNITYSDK_OFFSET(0x1D2C8CB0)
+#define MOLEMOLE_SPHERECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2C8D10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SphereCameraConfig_TypeDefinitionIndex = 76854;
+	inline static constexpr unsigned int SphereCameraConfig_TypeDefinitionIndex = 86709;
 
 	class SphereCameraConfig : public ::UnityEngine::MonoBehaviour
 	{
@@ -29,12 +29,12 @@ namespace MoleMole
 		::System::Boolean LockYaw; // 0x40
 		::System::Boolean LockPitch; // 0x41
 		::System::Byte _padding2[0x2];
-		::MoleMole::SphereCameraConfig_LOMLDGKMEIB RadiusEditMode; // 0x44
+		::MoleMole::SphereCameraConfig_JCGEEEGJGAM RadiusEditMode; // 0x44
 		::System::Single Radius; // 0x48
 		::System::Single MaxRadius; // 0x4C
 		::System::Single MinRadius; // 0x50
 		::System::Single DebugRadius; // 0x54
-		::MoleMole::SphereCameraConfig_LOMLDGKMEIB PitchEditMode; // 0x58
+		::MoleMole::SphereCameraConfig_JCGEEEGJGAM PitchEditMode; // 0x58
 		::System::Single Pitch; // 0x5C
 		::System::Single MaxPitch; // 0x60
 		::System::Single MinPitch; // 0x64
@@ -52,9 +52,9 @@ namespace MoleMole
 			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SPHERECAMERACONFIG_GET_OVERRIDEFOCUSPOINTHEIGHTVALUE_OFFSET))(this);
 		}
 
-		::System::Void set_OverrideFocusPointHeightValue(::System::Single EGEGIMGMJHN)
+		::System::Void set_OverrideFocusPointHeightValue(::System::Single HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_SPHERECAMERACONFIG_SET_OVERRIDEFOCUSPOINTHEIGHTVALUE_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_SPHERECAMERACONFIG_SET_OVERRIDEFOCUSPOINTHEIGHTVALUE_OFFSET))(this, HNKPIJBBEMN);
 		}
 	};
 }

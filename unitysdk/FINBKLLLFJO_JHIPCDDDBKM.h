@@ -1,0 +1,28 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FINBKLLLFJO_JHIPCDDDBKM_DPADNICHNLB.h"
+#include "unitysdk/FINBKLLLFJO_NBNIMNBOPAG.h"
+
+namespace System { class String; }
+
+#define FINBKLLLFJO_JHIPCDDDBKM_INFPHDFDNAK_OFFSET UNITYSDK_OFFSET(0x1BFC7F80)
+#define FINBKLLLFJO_JHIPCDDDBKM__CTOR_OFFSET UNITYSDK_OFFSET(0x1BFC7F60)
+
+inline static constexpr unsigned int FINBKLLLFJO_JHIPCDDDBKM_TypeDefinitionIndex = 72704;
+
+class FINBKLLLFJO_JHIPCDDDBKM : public ::FINBKLLLFJO_NBNIMNBOPAG
+{
+public:
+	::System::String* PIJCHMGDCOG; // 0x28
+	::FINBKLLLFJO_JHIPCDDDBKM_DPADNICHNLB KPOHANIALKM; // 0x30
+
+	::System::Void _ctor(::System::String* GECPPGPIIOK, ::FINBKLLLFJO_JHIPCDDDBKM_DPADNICHNLB BDOHMIFDDFA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::String*, ::FINBKLLLFJO_JHIPCDDDBKM_DPADNICHNLB))((::PBYTE)hIl2Cpp + FINBKLLLFJO_JHIPCDDDBKM__CTOR_OFFSET))(this, GECPPGPIIOK, BDOHMIFDDFA);
+	}
+
+	::System::Boolean INFPHDFDNAK()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_JHIPCDDDBKM_INFPHDFDNAK_OFFSET))(this);
+	}
+};

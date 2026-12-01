@@ -3,13 +3,13 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int AIParamType_TypeDefinitionIndex = 82131;
+	inline static constexpr unsigned int AIParamType_TypeDefinitionIndex = 62820;
 
 	enum class AIParamType : ::System::Int32
 	{
 		Boolean = 3,
 		Float = 0,
-		Int = 1,
 		String = 2,
+		Int = 1,
 	};
 }

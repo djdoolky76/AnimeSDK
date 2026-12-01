@@ -11,13 +11,13 @@ namespace MoleMole::Config { class Map3DFontItem; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM_FODEECNMNON_OFFSET UNITYSDK_OFFSET(0xFAD11B0)
-#define MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM_ICPGCHKGHIJ_OFFSET UNITYSDK_OFFSET(0xFAD1150)
-#define MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM__CTOR_OFFSET UNITYSDK_OFFSET(0xFAD10D0)
+#define MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM_BLBOJIAANPH_OFFSET UNITYSDK_OFFSET(0x125C1820)
+#define MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM_KIBCJLFHCIL_OFFSET UNITYSDK_OFFSET(0x125C1880)
+#define MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x125C17A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int Map3DVisualConfigItem_TypeDefinitionIndex = 50767;
+	inline static constexpr unsigned int Map3DVisualConfigItem_TypeDefinitionIndex = 68886;
 
 	class Map3DVisualConfigItem : public ::System::Object
 	{
@@ -57,14 +57,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM__CTOR_OFFSET))(this);
 		}
 
-		::System::Void ICPGCHKGHIJ()
+		::System::Void BLBOJIAANPH()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM_ICPGCHKGHIJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM_BLBOJIAANPH_OFFSET))(this);
 		}
 
-		::System::Void FODEECNMNON()
+		::System::Void KIBCJLFHCIL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM_FODEECNMNON_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MAP3DVISUALCONFIGITEM_KIBCJLFHCIL_OFFSET))(this);
 		}
 	};
 }

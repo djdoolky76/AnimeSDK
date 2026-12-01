@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Collections
 {
-	inline static constexpr unsigned int IIndexedItem_1_TypeDefinitionIndex = 18495;
+	inline static constexpr unsigned int IIndexedItem_1_TypeDefinitionIndex = 19067;
 
 	template <typename T>
 	class IIndexedItem_1

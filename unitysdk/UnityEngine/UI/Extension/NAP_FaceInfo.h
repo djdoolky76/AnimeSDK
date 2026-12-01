@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITYENGINE_UI_EXTENSION_NAP_FACEINFO_GET_LINEHEIGHT_OFFSET UNITYSDK_OFFSET(0x801550)
+#define UNITYENGINE_UI_EXTENSION_NAP_FACEINFO_GET_LINEHEIGHT_OFFSET UNITYSDK_OFFSET(0x75FA10)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int NAP_FaceInfo_TypeDefinitionIndex = 73192;
+	inline static constexpr unsigned int NAP_FaceInfo_TypeDefinitionIndex = 82257;
 
 	struct alignas(4) NAP_FaceInfo
 	{

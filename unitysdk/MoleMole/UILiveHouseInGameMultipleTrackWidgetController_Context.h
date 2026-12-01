@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UILIVEHOUSEINGAMEMULTIPLETRACKWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1795E730)
+#define MOLEMOLE_UILIVEHOUSEINGAMEMULTIPLETRACKWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C324170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILiveHouseInGameMultipleTrackWidgetController_Context_TypeDefinitionIndex = 46140;
+	inline static constexpr unsigned int UILiveHouseInGameMultipleTrackWidgetController_Context_TypeDefinitionIndex = 79502;
 
 	class UILiveHouseInGameMultipleTrackWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class LineRenderer; }
 
-#define MOLEMOLE_LASERSEGMENTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1246B2F0)
+#define MOLEMOLE_LASERSEGMENTS__CTOR_OFFSET UNITYSDK_OFFSET(0x147E3C80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LaserSegments_TypeDefinitionIndex = 42423;
+	inline static constexpr unsigned int LaserSegments_TypeDefinitionIndex = 73126;
 
 	class LaserSegments : public ::System::Object
 	{

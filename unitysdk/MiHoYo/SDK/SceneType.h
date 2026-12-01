@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SceneType_TypeDefinitionIndex = 19338;
+	inline static constexpr unsigned int SceneType_TypeDefinitionIndex = 19911;
 
 	enum class SceneType : ::System::Int32
 	{

@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BBNGMAHAFFE.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/PAGLIECHLFI.h"
 
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x164A8EE0)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x182EB960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISettingResourceManagePageContext_TypeDefinitionIndex = 41952;
+	inline static constexpr unsigned int UISettingResourceManagePageContext_TypeDefinitionIndex = 79964;
 
 	class UISettingResourceManagePageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BBNGMAHAFFE PageType; // 0x28
+		::PAGLIECHLFI PageType; // 0x28
 		::System::Int32 TypeId; // 0x2C
 
 		::System::Void _ctor()

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIACTIVITYHOTPOTPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19B925E0)
+#define MOLEMOLE_UIACTIVITYHOTPOTPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA01F80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotPotPageController_Context_TypeDefinitionIndex = 43360;
+	inline static constexpr unsigned int UIActivityHotPotPageController_Context_TypeDefinitionIndex = 76787;
 
 	class UIActivityHotPotPageController_Context : public ::MoleMole::UIControllerContextBase
 	{

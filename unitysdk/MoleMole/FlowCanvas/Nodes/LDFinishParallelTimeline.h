@@ -7,20 +7,20 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDFINISHPARALLELTIMELINE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x104076E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDFINISHPARALLELTIMELINE_TRYCALLOUTPUT_OFFSET UNITYSDK_OFFSET(0x104077D0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDFINISHPARALLELTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x10407860)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDFINISHPARALLELTIMELINE__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x104078A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDFINISHPARALLELTIMELINE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x11844720)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDFINISHPARALLELTIMELINE_TRYCALLOUTPUT_OFFSET UNITYSDK_OFFSET(0x11844810)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDFINISHPARALLELTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x118448A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDFINISHPARALLELTIMELINE__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x118448E0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDFinishParallelTimeline_TypeDefinitionIndex = 49510;
+	inline static constexpr unsigned int LDFinishParallelTimeline_TypeDefinitionIndex = 50997;
 
 	class LDFinishParallelTimeline : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* _output; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::String*>* _customTag; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::String*>* _customTag; // 0xA8
+		::FlowCanvas::FlowOutput* _output; // 0xB0
 
 		::System::Void _ctor()
 		{

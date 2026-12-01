@@ -4,12 +4,12 @@
 
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS157_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18EE9C00)
-#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS157_1__ONSORTERMARKDELETECLICK_B__1_OFFSET UNITYSDK_OFFSET(0x18EE9C90)
+#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS157_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5EF310)
+#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS157_1__ONSORTERMARKDELETECLICK_B__1_OFFSET UNITYSDK_OFFSET(0x1A5EF3A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController___c__DisplayClass157_1_TypeDefinitionIndex = 40805;
+	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController___c__DisplayClass157_1_TypeDefinitionIndex = 69875;
 
 	template <typename T>
 	class UIRoleEquipReplaceWidgetController___c__DisplayClass157_1 : public ::System::Object

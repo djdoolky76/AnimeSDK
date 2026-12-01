@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_UITALENTPOINTMONO__CTOR_OFFSET UNITYSDK_OFFSET(0x188DE720)
+#define MOLEMOLE_UITALENTPOINTMONO__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA93480)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITalentPointMono_TypeDefinitionIndex = 89671;
+	inline static constexpr unsigned int UITalentPointMono_TypeDefinitionIndex = 60920;
 
 	class UITalentPointMono : public ::UnityEngine::MonoBehaviour
 	{

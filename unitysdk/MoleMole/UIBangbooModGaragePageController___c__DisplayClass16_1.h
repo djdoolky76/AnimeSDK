@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIGeneralTipsPopWindowController; }
 
-#define MOLEMOLE_UIBANGBOOMODGARAGEPAGECONTROLLER___C__DISPLAYCLASS16_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17ECD490)
-#define MOLEMOLE_UIBANGBOOMODGARAGEPAGECONTROLLER___C__DISPLAYCLASS16_1__ONFAVORITEBTNCLICKED_B__0_OFFSET UNITYSDK_OFFSET(0x17ECD4A0)
+#define MOLEMOLE_UIBANGBOOMODGARAGEPAGECONTROLLER___C__DISPLAYCLASS16_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1B3452A0)
+#define MOLEMOLE_UIBANGBOOMODGARAGEPAGECONTROLLER___C__DISPLAYCLASS16_1__ONFAVORITEBTNCLICKED_B__0_OFFSET UNITYSDK_OFFSET(0x1B3452B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooModGaragePageController___c__DisplayClass16_1_TypeDefinitionIndex = 90045;
+	inline static constexpr unsigned int UIBangbooModGaragePageController___c__DisplayClass16_1_TypeDefinitionIndex = 94445;
 
 	template <typename T>
 	class UIBangbooModGaragePageController___c__DisplayClass16_1 : public ::System::Object

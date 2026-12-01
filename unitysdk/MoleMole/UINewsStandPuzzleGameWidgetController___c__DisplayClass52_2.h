@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS52_2__CHECKCOMPLETE_B__3_OFFSET UNITYSDK_OFFSET(0x1840B1F0)
-#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS52_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1840B1E0)
+#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS52_2__CHECKCOMPLETE_B__3_OFFSET UNITYSDK_OFFSET(0x1B4CEB90)
+#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS52_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4CEB80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewsStandPuzzleGameWidgetController___c__DisplayClass52_2_TypeDefinitionIndex = 39635;
+	inline static constexpr unsigned int UINewsStandPuzzleGameWidgetController___c__DisplayClass52_2_TypeDefinitionIndex = 95210;
 
 	template <typename T1, typename T2>
 	class UINewsStandPuzzleGameWidgetController___c__DisplayClass52_2 : public ::System::Object

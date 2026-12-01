@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelOnlineRoleTipsWidgetController_EState_TypeDefinitionIndex = 71311;
+	inline static constexpr unsigned int UIInLevelOnlineRoleTipsWidgetController_EState_TypeDefinitionIndex = 54186;
 
 	enum class UIInLevelOnlineRoleTipsWidgetController_EState : ::System::Int32
 	{
-		HideToShow = 2,
-		ShowToHide = 3,
 		Hide = 0,
+		HideToShow = 2,
 		Show = 1,
+		ShowToHide = 3,
 	};
 }

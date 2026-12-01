@@ -6,21 +6,21 @@ namespace MoleMole::Config { class AnimatorEvent; }
 namespace MoleMole::Config { class ConfigSoundActionGeneral; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTAUDIOEFFECTENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0xFAA2210)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTAUDIOEFFECTENTRY_GET_MUTEFORCETRIGGER_OFFSET UNITYSDK_OFFSET(0xFAA21B0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTAUDIOEFFECTENTRY_SET_MUTEFORCETRIGGER_OFFSET UNITYSDK_OFFSET(0xFAA21C0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTAUDIOEFFECTENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0xFAA2290)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTAUDIOEFFECTENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x1258ED00)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTAUDIOEFFECTENTRY_GET_MUTEFORCETRIGGER_OFFSET UNITYSDK_OFFSET(0x1258ECA0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTAUDIOEFFECTENTRY_SET_MUTEFORCETRIGGER_OFFSET UNITYSDK_OFFSET(0x1258ECB0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTAUDIOEFFECTENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1258ED80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventAudioEffectEntry_TypeDefinitionIndex = 67912;
+	inline static constexpr unsigned int AnimatorEventAudioEffectEntry_TypeDefinitionIndex = 65073;
 
 	class AnimatorEventAudioEffectEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{
 	public:
 		::MoleMole::Config::ConfigSoundActionGeneral* actionMp; // 0x58
-		::MoleMole::Config::ConfigSoundActionGeneral* action; // 0x60
-		::System::String* audioEventNameMp; // 0x68
+		::System::String* audioEventNameMp; // 0x60
+		::MoleMole::Config::ConfigSoundActionGeneral* action; // 0x68
 		::System::String* audioEventName; // 0x70
 
 		::System::Void _ctor()

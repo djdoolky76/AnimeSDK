@@ -1,23 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/CAFHGMKOGNG.h"
+#include "unitysdk/MABFNDGOGIN.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class NDFPHHKNGGL;
+class FGCFFJLHJNE;
 namespace UnityEngine { class RenderTexture; }
 
-#define MOLEMOLE_UIACTIVITYCAMERASETTLEMENTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19D0EE50)
+#define MOLEMOLE_UIACTIVITYCAMERASETTLEMENTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA31800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityCameraSettlementContext_TypeDefinitionIndex = 75225;
+	inline static constexpr unsigned int UIActivityCameraSettlementContext_TypeDefinitionIndex = 74505;
 
 	class UIActivityCameraSettlementContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::UnityEngine::RenderTexture* captureRT; // 0x28
-		::NDFPHHKNGGL* settlementRecord; // 0x30
-		::CAFHGMKOGNG SourceType; // 0x38
+		::FGCFFJLHJNE* settlementRecord; // 0x28
+		::UnityEngine::RenderTexture* captureRT; // 0x30
+		::MABFNDGOGIN SourceType; // 0x38
 		::System::Boolean IsRequestFinishPhotoQuest; // 0x3C
 
 		::System::Void _ctor()

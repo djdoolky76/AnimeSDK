@@ -8,21 +8,21 @@ namespace System { class Action; }
 namespace System { class Object; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define MOLEMOLE_UIZIPLINEHINTCHILDWINDOWCONTROLLER___PLAYINNERHIDEANIM_D__16_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x62F9F0)
-#define MOLEMOLE_UIZIPLINEHINTCHILDWINDOWCONTROLLER___PLAYINNERHIDEANIM_D__16_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define MOLEMOLE_UIZIPLINEHINTCHILDWINDOWCONTROLLER___PLAYINNERHIDEANIM_D__16_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x773B30)
+#define MOLEMOLE_UIZIPLINEHINTCHILDWINDOWCONTROLLER___PLAYINNERHIDEANIM_D__16_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZipLineHintChildWindowController___PlayInnerHideAnim_d__16_TypeDefinitionIndex = 71613;
+	inline static constexpr unsigned int UIZipLineHintChildWindowController___PlayInnerHideAnim_d__16_TypeDefinitionIndex = 82949;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13, typename T14, typename T15, typename T16>
 	struct alignas(8) UIZipLineHintChildWindowController___PlayInnerHideAnim_d__16
 	{
-		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskVoidMethodBuilder __t__builder; // 0x10
-		::MoleMole::UIZipLineHintChildWindowController* __4__this; // 0x18
-		::System::Object* __u__1; // 0x20
+		::System::Action* onFinish; // 0x10
+		::System::Object* __u__1; // 0x18
 		::System::Byte _padding0[0x8];
-		::System::Action* onFinish; // 0x30
+		::MoleMole::UIZipLineHintChildWindowController* __4__this; // 0x28
+		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskVoidMethodBuilder __t__builder; // 0x30
 		::System::Int32 __1__state; // 0x38
 
 		::System::Void MoveNext()

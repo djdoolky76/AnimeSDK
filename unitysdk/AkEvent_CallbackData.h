@@ -7,10 +7,10 @@ namespace AK::Wwise { class CallbackFlags; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define AKEVENT_CALLBACKDATA_CALLFUNCTION_OFFSET UNITYSDK_OFFSET(0x2004AA40)
-#define AKEVENT_CALLBACKDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x2004ABC0)
+#define AKEVENT_CALLBACKDATA_CALLFUNCTION_OFFSET UNITYSDK_OFFSET(0x217C2FB0)
+#define AKEVENT_CALLBACKDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x217C3130)
 
-inline static constexpr unsigned int AkEvent_CallbackData_TypeDefinitionIndex = 33327;
+inline static constexpr unsigned int AkEvent_CallbackData_TypeDefinitionIndex = 34235;
 
 class AkEvent_CallbackData : public ::System::Object
 {

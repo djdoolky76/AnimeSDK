@@ -3,12 +3,12 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int EndOfFramePhase_TypeDefinitionIndex = 8854;
+	inline static constexpr unsigned int EndOfFramePhase_TypeDefinitionIndex = 8780;
 
 	enum class EndOfFramePhase : ::System::Int32
 	{
-		UpdateTimestamp = 1,
 		UpdateGameplayTag = 0,
+		UpdateTimestamp = 1,
 		Count = 1,
 	};
 }

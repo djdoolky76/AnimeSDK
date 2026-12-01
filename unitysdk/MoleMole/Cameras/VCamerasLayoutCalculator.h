@@ -6,13 +6,13 @@
 namespace Cinemachine { class CinemachineVirtualCamera; }
 namespace MoleMole::Cameras { class VCamerasBaseLayout; }
 
-#define MOLEMOLE_CAMERAS_VCAMERASLAYOUTCALCULATOR_SETTLELAYOUT_1_OFFSET UNITYSDK_OFFSET(0x12758F40)
-#define MOLEMOLE_CAMERAS_VCAMERASLAYOUTCALCULATOR_SETTLELAYOUT_OFFSET UNITYSDK_OFFSET(0x12758EA0)
-#define MOLEMOLE_CAMERAS_VCAMERASLAYOUTCALCULATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x12759030)
+#define MOLEMOLE_CAMERAS_VCAMERASLAYOUTCALCULATOR_SETTLELAYOUT_1_OFFSET UNITYSDK_OFFSET(0x13E01E60)
+#define MOLEMOLE_CAMERAS_VCAMERASLAYOUTCALCULATOR_SETTLELAYOUT_OFFSET UNITYSDK_OFFSET(0x13E01DC0)
+#define MOLEMOLE_CAMERAS_VCAMERASLAYOUTCALCULATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x13E01F50)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int VCamerasLayoutCalculator_TypeDefinitionIndex = 65009;
+	inline static constexpr unsigned int VCamerasLayoutCalculator_TypeDefinitionIndex = 92237;
 
 	class VCamerasLayoutCalculator : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

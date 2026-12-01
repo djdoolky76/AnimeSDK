@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class NDJAPPKDNED;
+class DONKAKKLJPD;
 namespace Cysharp::Threading::Tasks { template <typename T> class UniTaskCompletionSource_1; }
 
-#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A113D80)
-#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS47_0__SHOWVERSIONUPDATEREMINDER_WITHUNITASK_B__0_OFFSET UNITYSDK_OFFSET(0x1A113D90)
+#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B15A0E0)
+#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS47_0__SHOWVERSIONUPDATEREMINDER_WITHUNITASK_B__0_OFFSET UNITYSDK_OFFSET(0x1B15A0F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssEntrancePageController___c__DisplayClass47_0_TypeDefinitionIndex = 91011;
+	inline static constexpr unsigned int UIAbyssEntrancePageController___c__DisplayClass47_0_TypeDefinitionIndex = 43672;
 
 	class UIAbyssEntrancePageController___c__DisplayClass47_0 : public ::System::Object
 	{
 	public:
-		::NDJAPPKDNED* needShowConfig; // 0x10
-		::Cysharp::Threading::Tasks::UniTaskCompletionSource_1<::System::Int32>* tcs; // 0x18
+		::Cysharp::Threading::Tasks::UniTaskCompletionSource_1<::System::Int32>* tcs; // 0x10
+		::DONKAKKLJPD* needShowConfig; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int EmoStateManager_EmoState_TypeDefinitionIndex = 38046;
+	inline static constexpr unsigned int EmoStateManager_EmoState_TypeDefinitionIndex = 38938;
 
 	enum class EmoStateManager_EmoState : ::System::Int32
 	{

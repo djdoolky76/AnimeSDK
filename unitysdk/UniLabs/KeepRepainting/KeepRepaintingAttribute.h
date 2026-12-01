@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define UNILABS_KEEPREPAINTING_KEEPREPAINTINGATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FFBA2A0)
-#define UNILABS_KEEPREPAINTING_KEEPREPAINTINGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFBA290)
+#define UNILABS_KEEPREPAINTING_KEEPREPAINTINGATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x21733280)
+#define UNILABS_KEEPREPAINTING_KEEPREPAINTINGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x21733270)
 
 namespace UniLabs::KeepRepainting
 {
-	inline static constexpr unsigned int KeepRepaintingAttribute_TypeDefinitionIndex = 96696;
+	inline static constexpr unsigned int KeepRepaintingAttribute_TypeDefinitionIndex = 100742;
 
 	class KeepRepaintingAttribute : public ::System::Attribute
 	{

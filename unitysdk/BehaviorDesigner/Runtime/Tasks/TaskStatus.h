@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime::Tasks
 {
-	inline static constexpr unsigned int TaskStatus_TypeDefinitionIndex = 33560;
+	inline static constexpr unsigned int TaskStatus_TypeDefinitionIndex = 34468;
 
 	enum class TaskStatus : ::System::Int32
 	{

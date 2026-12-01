@@ -9,42 +9,42 @@ namespace MoleMole::Config { class ScreenEffectColor; }
 namespace MoleMole::Config { class ScreenEffectFloat; }
 namespace MoleMole::Config { class ScreenEffectVector2; }
 
-#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETCENTER_OFFSET UNITYSDK_OFFSET(0x19B13CD0)
-#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETCOLORB_OFFSET UNITYSDK_OFFSET(0x19B14010)
-#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETCOLORG_OFFSET UNITYSDK_OFFSET(0x19B13EF0)
-#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETCOLORR_OFFSET UNITYSDK_OFFSET(0x19B13DD0)
-#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x19B13C50)
-#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETPOWERB_OFFSET UNITYSDK_OFFSET(0x19B140B0)
-#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETPOWERG_OFFSET UNITYSDK_OFFSET(0x19B13F90)
-#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETPOWERR_OFFSET UNITYSDK_OFFSET(0x19B13E70)
-#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETPOWER_OFFSET UNITYSDK_OFFSET(0x19B13D50)
-#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION__CTOR_OFFSET UNITYSDK_OFFSET(0x19B14130)
+#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETCENTER_OFFSET UNITYSDK_OFFSET(0x133381E0)
+#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETCOLORB_OFFSET UNITYSDK_OFFSET(0x13338520)
+#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETCOLORG_OFFSET UNITYSDK_OFFSET(0x13338400)
+#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETCOLORR_OFFSET UNITYSDK_OFFSET(0x133382E0)
+#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x13338160)
+#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETPOWERB_OFFSET UNITYSDK_OFFSET(0x133385C0)
+#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETPOWERG_OFFSET UNITYSDK_OFFSET(0x133384A0)
+#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETPOWERR_OFFSET UNITYSDK_OFFSET(0x13338380)
+#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION_GETPOWER_OFFSET UNITYSDK_OFFSET(0x13338260)
+#define MOLEMOLE_CONFIG_CONFIGCHROMATICABERRATION__CTOR_OFFSET UNITYSDK_OFFSET(0x13338640)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigChromaticAberration_TypeDefinitionIndex = 81971;
+	inline static constexpr unsigned int ConfigChromaticAberration_TypeDefinitionIndex = 53778;
 
 	class ConfigChromaticAberration : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectColor* ColorG; // 0x40
-		::MoleMole::Config::ScreenEffectFloat* PowerB; // 0x48
-		::MoleMole::Config::ScreenEffectFloat* PowerR; // 0x50
-		::MoleMole::Config::ScreenEffectColor* ColorR; // 0x58
-		::MoleMole::Config::ScreenEffectColor* ColorB; // 0x60
-		::MoleMole::Config::ScreenEffectFloat* power; // 0x68
-		::MoleMole::Config::ScreenEffectFloat* PowerG; // 0x70
-		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x78
-		::MoleMole::Config::ScreenEffectVector2* center; // 0x80
-		::MoleMole::Config::ScreenEffectFieldHandleType PowerGHandleType; // 0x88
-		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x8C
-		::MoleMole::Config::ScreenEffectFieldHandleType ColorGHandleType; // 0x90
-		::MoleMole::Config::ScreenEffectFieldHandleType centerHandleType; // 0x94
-		::MoleMole::Config::ScreenEffectFieldHandleType ColorBHandleType; // 0x98
-		::MoleMole::Config::ScreenEffectFieldHandleType powerHandleType; // 0x9C
-		::MoleMole::Config::ScreenEffectFieldHandleType PowerRHandleType; // 0xA0
-		::MoleMole::Config::ScreenEffectFieldHandleType ColorRHandleType; // 0xA4
-		::MoleMole::Config::ScreenEffectFieldHandleType PowerBHandleType; // 0xA8
+		::MoleMole::Config::ScreenEffectFloat* PowerB; // 0x40
+		::MoleMole::Config::ScreenEffectColor* ColorR; // 0x48
+		::MoleMole::Config::ScreenEffectFloat* PowerG; // 0x50
+		::MoleMole::Config::ScreenEffectFloat* power; // 0x58
+		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x60
+		::MoleMole::Config::ScreenEffectColor* ColorB; // 0x68
+		::MoleMole::Config::ScreenEffectVector2* center; // 0x70
+		::MoleMole::Config::ScreenEffectColor* ColorG; // 0x78
+		::MoleMole::Config::ScreenEffectFloat* PowerR; // 0x80
+		::MoleMole::Config::ScreenEffectFieldHandleType centerHandleType; // 0x88
+		::MoleMole::Config::ScreenEffectFieldHandleType ColorGHandleType; // 0x8C
+		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x90
+		::MoleMole::Config::ScreenEffectFieldHandleType ColorRHandleType; // 0x94
+		::MoleMole::Config::ScreenEffectFieldHandleType PowerRHandleType; // 0x98
+		::MoleMole::Config::ScreenEffectFieldHandleType ColorBHandleType; // 0x9C
+		::MoleMole::Config::ScreenEffectFieldHandleType powerHandleType; // 0xA0
+		::MoleMole::Config::ScreenEffectFieldHandleType PowerBHandleType; // 0xA4
+		::MoleMole::Config::ScreenEffectFieldHandleType PowerGHandleType; // 0xA8
 
 		::System::Void _ctor()
 		{

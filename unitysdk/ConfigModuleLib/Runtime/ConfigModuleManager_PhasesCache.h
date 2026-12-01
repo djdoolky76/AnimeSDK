@@ -6,7 +6,7 @@
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int ConfigModuleManager_PhasesCache_TypeDefinitionIndex = 8194;
+	inline static constexpr unsigned int ConfigModuleManager_PhasesCache_TypeDefinitionIndex = 8500;
 
 	struct alignas(4) ConfigModuleManager_PhasesCache
 	{

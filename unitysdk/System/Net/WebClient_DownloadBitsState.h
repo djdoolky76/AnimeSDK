@@ -11,11 +11,11 @@ namespace System::Net { class WebClient_ProgressData; }
 namespace System::Net { class WebRequest; }
 namespace System::Net { class WebResponse; }
 
-#define SYSTEM_NET_WEBCLIENT_DOWNLOADBITSSTATE_CLOSE_OFFSET UNITYSDK_OFFSET(0x1CBF60B0)
-#define SYSTEM_NET_WEBCLIENT_DOWNLOADBITSSTATE_GET_ASYNC_OFFSET UNITYSDK_OFFSET(0x1CBF5B10)
-#define SYSTEM_NET_WEBCLIENT_DOWNLOADBITSSTATE_RETRIEVEBYTES_OFFSET UNITYSDK_OFFSET(0x1CBF5DD0)
-#define SYSTEM_NET_WEBCLIENT_DOWNLOADBITSSTATE_SETRESPONSE_OFFSET UNITYSDK_OFFSET(0x1CBF5B20)
-#define SYSTEM_NET_WEBCLIENT_DOWNLOADBITSSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CBF5AF0)
+#define SYSTEM_NET_WEBCLIENT_DOWNLOADBITSSTATE_CLOSE_OFFSET UNITYSDK_OFFSET(0x1E354A10)
+#define SYSTEM_NET_WEBCLIENT_DOWNLOADBITSSTATE_GET_ASYNC_OFFSET UNITYSDK_OFFSET(0x1E354470)
+#define SYSTEM_NET_WEBCLIENT_DOWNLOADBITSSTATE_RETRIEVEBYTES_OFFSET UNITYSDK_OFFSET(0x1E354730)
+#define SYSTEM_NET_WEBCLIENT_DOWNLOADBITSSTATE_SETRESPONSE_OFFSET UNITYSDK_OFFSET(0x1E354480)
+#define SYSTEM_NET_WEBCLIENT_DOWNLOADBITSSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E354440)
 
 namespace System::Net
 {
@@ -25,15 +25,15 @@ namespace System::Net
 	{
 	public:
 		// static const ::System::Int32 Offset = 0x0; // 0x0
-		::System::Net::WebClient_ProgressData* Progress; // 0x10
-		::System::Net::WebClient* WebClient; // 0x18
-		::System::IO::Stream* WriteStream; // 0x20
-		::System::IO::Stream* ReadStream; // 0x28
+		::Il2CppArray<::System::Byte>* InnerBuffer; // 0x10
+		::System::IO::Stream* WriteStream; // 0x18
+		::System::Net::WebClient_ProgressData* Progress; // 0x20
+		::System::Net::ScatterGatherBuffers* SgBuffers; // 0x28
 		::System::Net::WebRequest* Request; // 0x30
 		::System::ComponentModel::AsyncOperation* AsyncOp; // 0x38
 		::System::Net::CompletionDelegate* CompletionDelegate; // 0x40
-		::System::Net::ScatterGatherBuffers* SgBuffers; // 0x48
-		::Il2CppArray<::System::Byte>* InnerBuffer; // 0x50
+		::System::Net::WebClient* WebClient; // 0x48
+		::System::IO::Stream* ReadStream; // 0x50
 		::System::Int64 ContentLength; // 0x58
 		::System::Int64 Length; // 0x60
 

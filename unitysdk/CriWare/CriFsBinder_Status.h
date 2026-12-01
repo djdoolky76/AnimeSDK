@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriFsBinder_Status_TypeDefinitionIndex = 34507;
+	inline static constexpr unsigned int CriFsBinder_Status_TypeDefinitionIndex = 35415;
 
 	enum class CriFsBinder_Status : ::System::Int32
 	{

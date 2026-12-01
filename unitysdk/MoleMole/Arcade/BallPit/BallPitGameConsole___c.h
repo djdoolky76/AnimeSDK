@@ -5,24 +5,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_ARCADE_BALLPIT_BALLPITGAMECONSOLE___C_JPMLGLACAIK_OFFSET UNITYSDK_OFFSET(0x1EB5BE30)
-#define MOLEMOLE_ARCADE_BALLPIT_BALLPITGAMECONSOLE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EB5BDE0)
-#define MOLEMOLE_ARCADE_BALLPIT_BALLPITGAMECONSOLE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB5BE20)
+#define MOLEMOLE_ARCADE_BALLPIT_BALLPITGAMECONSOLE___C_EPFFPOLIFOA_OFFSET UNITYSDK_OFFSET(0x207B20D0)
+#define MOLEMOLE_ARCADE_BALLPIT_BALLPITGAMECONSOLE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x207B2080)
+#define MOLEMOLE_ARCADE_BALLPIT_BALLPITGAMECONSOLE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x207B20C0)
 
 namespace MoleMole::Arcade::BallPit
 {
-	inline static constexpr unsigned int BallPitGameConsole___c_TypeDefinitionIndex = 94943;
+	inline static constexpr unsigned int BallPitGameConsole___c_TypeDefinitionIndex = 98829;
 
 	class BallPitGameConsole___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(BallPitGameConsole___c_TypeDefinitionIndex)->GetStaticField(0x52910);
-		}
 		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__85_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(BallPitGameConsole___c_TypeDefinitionIndex)->GetStaticField(0x52918);
+			return (::System::Func_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(BallPitGameConsole___c_TypeDefinitionIndex)->GetStaticField(0x562E0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(BallPitGameConsole___c_TypeDefinitionIndex)->GetStaticField(0x562E8);
 		}
 
 		static ::System::Void _cctor()
@@ -35,9 +35,9 @@ namespace MoleMole::Arcade::BallPit
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_BALLPIT_BALLPITGAMECONSOLE___C__CTOR_OFFSET))(this);
 		}
 
-		::System::String* JPMLGLACAIK(::System::String* IJKOLMELBBC)
+		::System::String* EPFFPOLIFOA(::System::String* EODLKHMNCLM)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_BALLPIT_BALLPITGAMECONSOLE___C_JPMLGLACAIK_OFFSET))(this, IJKOLMELBBC);
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_BALLPIT_BALLPITGAMECONSOLE___C_EPFFPOLIFOA_OFFSET))(this, EODLKHMNCLM);
 		}
 	};
 }

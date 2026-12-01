@@ -3,10 +3,10 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define MB_PRESERVELIGHTMAPDATA_AWAKE_OFFSET UNITYSDK_OFFSET(0x1FB1EF70)
-#define MB_PRESERVELIGHTMAPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1F1D0)
+#define MB_PRESERVELIGHTMAPDATA_AWAKE_OFFSET UNITYSDK_OFFSET(0x21280330)
+#define MB_PRESERVELIGHTMAPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x21280590)
 
-inline static constexpr unsigned int MB_PreserveLightmapData_TypeDefinitionIndex = 96177;
+inline static constexpr unsigned int MB_PreserveLightmapData_TypeDefinitionIndex = 100223;
 
 class MB_PreserveLightmapData : public ::UnityEngine::MonoBehaviour
 {

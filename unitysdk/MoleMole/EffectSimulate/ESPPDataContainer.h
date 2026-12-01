@@ -6,14 +6,14 @@ namespace MoleMole::EffectSimulate::PostProcess { class ExportContextBase; }
 namespace Sirenix::OdinInspector { template <typename T> class ValueDropdownList_1; }
 namespace System { class String; }
 
-#define MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_ALFGBFDHJIB_OFFSET UNITYSDK_OFFSET(0x19B37980)
-#define MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_ALOOPMLNOMI_OFFSET UNITYSDK_OFFSET(0x19B378B0)
-#define MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_TRYEXPORT_OFFSET UNITYSDK_OFFSET(0x19B377B0)
-#define MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0x19B37860)
+#define MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_KFAPEEKANKM_OFFSET UNITYSDK_OFFSET(0x1C29C960)
+#define MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_MPKJPFONKAG_OFFSET UNITYSDK_OFFSET(0x1C29C880)
+#define MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_TRYEXPORT_OFFSET UNITYSDK_OFFSET(0x1C29C780)
+#define MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C29C830)
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int ESPPDataContainer_TypeDefinitionIndex = 54949;
+	inline static constexpr unsigned int ESPPDataContainer_TypeDefinitionIndex = 65272;
 
 	class ESPPDataContainer : public ::UnityEngine::MonoBehaviour
 	{
@@ -25,19 +25,19 @@ namespace MoleMole::EffectSimulate
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean TryExport(::System::String*& LIFIDOINPKP, ::System::String*& IMILJHBDOGJ)
+		::System::Boolean TryExport(::System::String*& MJEPEHONHAB, ::System::String*& OCJKJCLDNII)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::String*&, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_TRYEXPORT_OFFSET))(this, LIFIDOINPKP, IMILJHBDOGJ);
+			return ((::System::Boolean(*)(::PVOID, ::System::String*&, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_TRYEXPORT_OFFSET))(this, MJEPEHONHAB, OCJKJCLDNII);
 		}
 
-		::Sirenix::OdinInspector::ValueDropdownList_1<::MoleMole::EffectSimulate::PostProcess::ExportContextBase*>* ALOOPMLNOMI()
+		::System::Boolean MPKJPFONKAG()
 		{
-			return ((::Sirenix::OdinInspector::ValueDropdownList_1<::MoleMole::EffectSimulate::PostProcess::ExportContextBase*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_ALOOPMLNOMI_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_MPKJPFONKAG_OFFSET))(this);
 		}
 
-		::System::Boolean ALFGBFDHJIB()
+		::Sirenix::OdinInspector::ValueDropdownList_1<::MoleMole::EffectSimulate::PostProcess::ExportContextBase*>* KFAPEEKANKM()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_ALFGBFDHJIB_OFFSET))(this);
+			return ((::Sirenix::OdinInspector::ValueDropdownList_1<::MoleMole::EffectSimulate::PostProcess::ExportContextBase*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPPDATACONTAINER_KFAPEEKANKM_OFFSET))(this);
 		}
 	};
 }

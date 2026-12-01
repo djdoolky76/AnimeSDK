@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int TransparentDynamicShadingRateMethod_TypeDefinitionIndex = 5903;
+	inline static constexpr unsigned int TransparentDynamicShadingRateMethod_TypeDefinitionIndex = 5906;
 
 	enum class TransparentDynamicShadingRateMethod : ::System::Int32
 	{

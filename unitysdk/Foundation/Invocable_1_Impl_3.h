@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2, typename T3, typename T4>
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Invocable_1_Impl_3_TypeDefinitionIndex = 8970;
+	inline static constexpr unsigned int Invocable_1_Impl_3_TypeDefinitionIndex = 9120;
 
 	template <typename T1, typename T2, typename T3>
 	struct alignas(8) Invocable_1_Impl_3

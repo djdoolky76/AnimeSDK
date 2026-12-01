@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class KIBCMAJOLIM;
+class CJKOFEILLAC;
 namespace MoleMole { class UIHIADoubleWeekActivityPageController; }
 
-#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPAGECONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16EEE750)
-#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPAGECONTROLLER___C__DISPLAYCLASS20_0__ONSELECTGRID_B__0_OFFSET UNITYSDK_OFFSET(0x16EEE760)
+#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPAGECONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19498170)
+#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPAGECONTROLLER___C__DISPLAYCLASS20_0__ONSELECTGRID_B__0_OFFSET UNITYSDK_OFFSET(0x19498180)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHIADoubleWeekActivityPageController___c__DisplayClass20_0_TypeDefinitionIndex = 55981;
+	inline static constexpr unsigned int UIHIADoubleWeekActivityPageController___c__DisplayClass20_0_TypeDefinitionIndex = 44641;
 
 	class UIHIADoubleWeekActivityPageController___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
-		::KIBCMAJOLIM* grid; // 0x10
+		::CJKOFEILLAC* grid; // 0x10
 		::MoleMole::UIHIADoubleWeekActivityPageController* __4__this; // 0x18
 		::System::Int32 idx; // 0x20
 

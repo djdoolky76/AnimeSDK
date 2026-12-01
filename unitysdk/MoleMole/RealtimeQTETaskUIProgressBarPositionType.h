@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RealtimeQTETaskUIProgressBarPositionType_TypeDefinitionIndex = 75567;
+	inline static constexpr unsigned int RealtimeQTETaskUIProgressBarPositionType_TypeDefinitionIndex = 83801;
 
 	enum class RealtimeQTETaskUIProgressBarPositionType : ::System::Int32
 	{

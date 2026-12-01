@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ImagePosition_TypeDefinitionIndex = 6430;
+	inline static constexpr unsigned int ImagePosition_TypeDefinitionIndex = 6433;
 
 	enum class ImagePosition : ::System::Int32
 	{

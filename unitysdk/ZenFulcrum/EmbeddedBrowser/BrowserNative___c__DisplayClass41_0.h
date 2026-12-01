@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS41_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC0C7D0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS41_0__LOGTHREADSAFE_B__0_OFFSET UNITYSDK_OFFSET(0x1FC0C7E0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS41_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2134FC00)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS41_0__LOGTHREADSAFE_B__0_OFFSET UNITYSDK_OFFSET(0x2134FC10)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative___c__DisplayClass41_0_TypeDefinitionIndex = 32737;
+	inline static constexpr unsigned int BrowserNative___c__DisplayClass41_0_TypeDefinitionIndex = 33645;
 
 	class BrowserNative___c__DisplayClass41_0 : public ::System::Object
 	{

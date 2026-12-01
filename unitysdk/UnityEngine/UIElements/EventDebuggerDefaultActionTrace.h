@@ -4,7 +4,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int EventDebuggerDefaultActionTrace_TypeDefinitionIndex = 27595;
+	inline static constexpr unsigned int EventDebuggerDefaultActionTrace_TypeDefinitionIndex = 28489;
 
 	class EventDebuggerDefaultActionTrace : public ::UnityEngine::UIElements::EventDebuggerTrace
 	{

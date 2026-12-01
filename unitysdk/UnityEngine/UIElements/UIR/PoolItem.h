@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_UIELEMENTS_UIR_POOLITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5C5210)
+#define UNITYENGINE_UIELEMENTS_UIR_POOLITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC798F0)
 
 namespace UnityEngine::UIElements::UIR
 {
-	inline static constexpr unsigned int PoolItem_TypeDefinitionIndex = 27635;
+	inline static constexpr unsigned int PoolItem_TypeDefinitionIndex = 28529;
 
 	class PoolItem : public ::System::Object
 	{

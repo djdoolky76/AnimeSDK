@@ -4,29 +4,29 @@
 
 namespace DigitalOpus::MB::Core { class MB2_TexturePackerRegular_Node; }
 
-#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_PROBERESULT_GETSCORE_OFFSET UNITYSDK_OFFSET(0x1F93A700)
-#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_PROBERESULT_PRINTTREE_OFFSET UNITYSDK_OFFSET(0x1F93A740)
-#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_PROBERESULT_SET_OFFSET UNITYSDK_OFFSET(0x1F93A6C0)
-#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_PROBERESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F93A780)
+#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_PROBERESULT_GETSCORE_OFFSET UNITYSDK_OFFSET(0x2109E0B0)
+#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_PROBERESULT_PRINTTREE_OFFSET UNITYSDK_OFFSET(0x2109E0F0)
+#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_PROBERESULT_SET_OFFSET UNITYSDK_OFFSET(0x2109E070)
+#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_PROBERESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x2109E130)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB2_TexturePackerRegular_ProbeResult_TypeDefinitionIndex = 96304;
+	inline static constexpr unsigned int MB2_TexturePackerRegular_ProbeResult_TypeDefinitionIndex = 100350;
 
 	class MB2_TexturePackerRegular_ProbeResult : public ::System::Object
 	{
 	public:
 		::DigitalOpus::MB::Core::MB2_TexturePackerRegular_Node* root; // 0x10
-		::System::Boolean largerOrEqualToMaxDim; // 0x18
+		::System::Int32 h; // 0x18
+		::System::Single squareness; // 0x1C
+		::System::Int32 w; // 0x20
+		::System::Int32 outW; // 0x24
+		::System::Boolean largerOrEqualToMaxDim; // 0x28
 		::System::Byte _padding0[0x3];
-		::System::Int32 outH; // 0x1C
-		::System::Int32 outW; // 0x20
-		::System::Single squareness; // 0x24
-		::System::Single efficiency; // 0x28
-		::System::Int32 w; // 0x2C
-		::System::Int32 h; // 0x30
+		::System::Int32 numAtlases; // 0x2C
+		::System::Int32 outH; // 0x30
 		::System::Single totalAtlasArea; // 0x34
-		::System::Int32 numAtlases; // 0x38
+		::System::Single efficiency; // 0x38
 
 		::System::Void _ctor()
 		{

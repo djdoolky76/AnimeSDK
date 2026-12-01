@@ -3,20 +3,20 @@
 #include "unitysdk/System/Attribute.h"
 #include "unitysdk/UniLabs/Time/TimeUnit.h"
 
-#define UNILABS_TIME_TIMESPANDRAWERSETTINGSATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FFBA2C0)
-#define UNILABS_TIME_TIMESPANDRAWERSETTINGSATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1FFBA2D0)
-#define UNILABS_TIME_TIMESPANDRAWERSETTINGSATTRIBUTE__CTOR_3_OFFSET UNITYSDK_OFFSET(0x1FFBA2F0)
-#define UNILABS_TIME_TIMESPANDRAWERSETTINGSATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFBA2B0)
+#define UNILABS_TIME_TIMESPANDRAWERSETTINGSATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x217332A0)
+#define UNILABS_TIME_TIMESPANDRAWERSETTINGSATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x217332B0)
+#define UNILABS_TIME_TIMESPANDRAWERSETTINGSATTRIBUTE__CTOR_3_OFFSET UNITYSDK_OFFSET(0x217332D0)
+#define UNILABS_TIME_TIMESPANDRAWERSETTINGSATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x21733290)
 
 namespace UniLabs::Time
 {
-	inline static constexpr unsigned int TimeSpanDrawerSettingsAttribute_TypeDefinitionIndex = 96687;
+	inline static constexpr unsigned int TimeSpanDrawerSettingsAttribute_TypeDefinitionIndex = 100733;
 
 	class TimeSpanDrawerSettingsAttribute : public ::System::Attribute
 	{
 	public:
-		::UniLabs::Time::TimeUnit HighestUnit; // 0x10
-		::UniLabs::Time::TimeUnit LowestUnit; // 0x14
+		::UniLabs::Time::TimeUnit LowestUnit; // 0x10
+		::UniLabs::Time::TimeUnit HighestUnit; // 0x14
 
 		::System::Void _ctor()
 		{

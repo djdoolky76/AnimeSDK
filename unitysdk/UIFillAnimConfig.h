@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define UIFILLANIMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF474B0)
+#define UIFILLANIMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1A79A0)
 
-inline static constexpr unsigned int UIFillAnimConfig_TypeDefinitionIndex = 38874;
+inline static constexpr unsigned int UIFillAnimConfig_TypeDefinitionIndex = 72911;
 
 class UIFillAnimConfig : public ::UnityEngine::MonoBehaviour
 {

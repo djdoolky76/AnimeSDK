@@ -1,34 +1,34 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DJDDGKFCNAJ_IGOPHLMOGAO.h"
+#include "unitysdk/KFPLIBLCPLG_BILLFDAJGAF.h"
 #include "unitysdk/System/Object.h"
 
-class EFCCPGCGLIE;
+class BJOPAPDENEM;
 namespace MoleMole { class UICafePageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UICAFEPAGECONTROLLER___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18488110)
-#define MOLEMOLE_UICAFEPAGECONTROLLER___C__DISPLAYCLASS26_0__ONSHOWDRINKCAFEFINISHED_B__0_OFFSET UNITYSDK_OFFSET(0x18488120)
-#define MOLEMOLE_UICAFEPAGECONTROLLER___C__DISPLAYCLASS26_0__ONSHOWDRINKCAFEFINISHED_G__SHOWTIP_1_OFFSET UNITYSDK_OFFSET(0x18488130)
+#define MOLEMOLE_UICAFEPAGECONTROLLER___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8083B0)
+#define MOLEMOLE_UICAFEPAGECONTROLLER___C__DISPLAYCLASS26_0__ONSHOWDRINKCAFEFINISHED_B__0_OFFSET UNITYSDK_OFFSET(0x1A8083C0)
+#define MOLEMOLE_UICAFEPAGECONTROLLER___C__DISPLAYCLASS26_0__ONSHOWDRINKCAFEFINISHED_G__SHOWTIP_1_OFFSET UNITYSDK_OFFSET(0x1A8083D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICafePageController___c__DisplayClass26_0_TypeDefinitionIndex = 52440;
+	inline static constexpr unsigned int UICafePageController___c__DisplayClass26_0_TypeDefinitionIndex = 52711;
 
 	class UICafePageController___c__DisplayClass26_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UICafePageController* __4__this; // 0x10
-		::EFCCPGCGLIE* cafeItem; // 0x18
+		::BJOPAPDENEM* cafeItem; // 0x10
+		::MoleMole::UICafePageController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAFEPAGECONTROLLER___C__DISPLAYCLASS26_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _OnShowDrinkCafeFinished_b__0(::DJDDGKFCNAJ_IGOPHLMOGAO _)
+		::System::Void _OnShowDrinkCafeFinished_b__0(::KFPLIBLCPLG_BILLFDAJGAF _)
 		{
-			return ((::System::Void(*)(::PVOID, ::DJDDGKFCNAJ_IGOPHLMOGAO))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAFEPAGECONTROLLER___C__DISPLAYCLASS26_0__ONSHOWDRINKCAFEFINISHED_B__0_OFFSET))(this, _);
+			return ((::System::Void(*)(::PVOID, ::KFPLIBLCPLG_BILLFDAJGAF))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAFEPAGECONTROLLER___C__DISPLAYCLASS26_0__ONSHOWDRINKCAFEFINISHED_B__0_OFFSET))(this, _);
 		}
 
 		::System::Void _OnShowDrinkCafeFinished_g__ShowTip_1(::System::Action* onFinish)

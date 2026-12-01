@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace PipelineCamera::SubModule
 {
-	inline static constexpr unsigned int DefaultCollisionResolverConfig_2_TypeDefinitionIndex = 36682;
+	inline static constexpr unsigned int DefaultCollisionResolverConfig_2_TypeDefinitionIndex = 37600;
 
 	template <typename T1, typename T2>
 	struct alignas(8) DefaultCollisionResolverConfig_2

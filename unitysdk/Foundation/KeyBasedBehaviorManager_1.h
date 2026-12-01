@@ -10,7 +10,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int KeyBasedBehaviorManager_1_TypeDefinitionIndex = 9001;
+	inline static constexpr unsigned int KeyBasedBehaviorManager_1_TypeDefinitionIndex = 8802;
 
 	template <typename T>
 	class KeyBasedBehaviorManager_1 : public ::System::Object

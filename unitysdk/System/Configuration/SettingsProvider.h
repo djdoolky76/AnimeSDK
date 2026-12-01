@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Configuration/Provider/ProviderBase.h"
 
-#define SYSTEM_CONFIGURATION_SETTINGSPROVIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1CFBD8A0)
+#define SYSTEM_CONFIGURATION_SETTINGSPROVIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E617D30)
 
 namespace System::Configuration
 {

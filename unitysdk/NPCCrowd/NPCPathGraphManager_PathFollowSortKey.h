@@ -4,7 +4,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPathGraphManager_PathFollowSortKey_TypeDefinitionIndex = 71332;
+	inline static constexpr unsigned int NPCPathGraphManager_PathFollowSortKey_TypeDefinitionIndex = 49060;
 
 	struct alignas(4) NPCPathGraphManager_PathFollowSortKey
 	{

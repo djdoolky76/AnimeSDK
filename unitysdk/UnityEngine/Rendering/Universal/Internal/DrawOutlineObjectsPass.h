@@ -11,34 +11,34 @@ namespace System { class String; }
 namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOUTLINEOBJECTSPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1D702310)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOUTLINEOBJECTSPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1D703080)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOUTLINEOBJECTSPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D703190)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOUTLINEOBJECTSPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D7021E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOUTLINEOBJECTSPASS___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1D7031E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOUTLINEOBJECTSPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1EBEAC10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOUTLINEOBJECTSPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1EBEB980)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOUTLINEOBJECTSPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBEBA90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOUTLINEOBJECTSPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBEAAE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOUTLINEOBJECTSPASS___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1EBEBAE0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DrawOutlineObjectsPass_TypeDefinitionIndex = 27325;
+	inline static constexpr unsigned int DrawOutlineObjectsPass_TypeDefinitionIndex = 27262;
 
 	class DrawOutlineObjectsPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
-		static ::System::Int32* StaticGet__OutlineObjectsTex()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DrawOutlineObjectsPass_TypeDefinitionIndex)->GetStaticField(0x6EC0);
-		}
 		static ::System::Int32* StaticGet__OutlineFadeAlphaTex()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DrawOutlineObjectsPass_TypeDefinitionIndex)->GetStaticField(0x6EC4);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DrawOutlineObjectsPass_TypeDefinitionIndex)->GetStaticField(0x74B0);
+		}
+		static ::System::Int32* StaticGet__OutlineObjectsTex()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DrawOutlineObjectsPass_TypeDefinitionIndex)->GetStaticField(0x74B4);
 		}
 		// static const ::System::Int32 downSample = 0x4; // 0x0
-		::Il2CppArray<::UnityEngine::Rendering::RenderTargetIdentifier>* m_MRT2; // 0xA8
-		::System::String* m_ProfilerTag; // 0xB0
+		::System::String* m_ProfilerTag; // 0xA8
+		::Il2CppArray<::UnityEngine::Rendering::RenderTargetIdentifier>* m_MRT2; // 0xB0
 		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xB8
 		::System::Int32 cullingMask; // 0xC0
-		::System::Boolean m_HasAllocatedOutlineTex; // 0xC4
-		::System::Boolean m_HasBattleOutlines; // 0xC5
+		::System::Boolean m_HasBattleOutlines; // 0xC4
+		::System::Boolean m_HasAllocatedOutlineTex; // 0xC5
 
 		::System::Void _ctor(::UnityEngine::NAPRenderPipeline0::RenderPassEvent evt)
 		{

@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIABInLevelGeneralWidgetController; }
 
-#define MOLEMOLE_UIABINLEVELGENERALWIDGETCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B7BE60)
+#define MOLEMOLE_UIABINLEVELGENERALWIDGETCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD8FC90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIABInLevelGeneralWidgetController___c__DisplayClass20_0_TypeDefinitionIndex = 86034;
+	inline static constexpr unsigned int UIABInLevelGeneralWidgetController___c__DisplayClass20_0_TypeDefinitionIndex = 77597;
 
 	class UIABInLevelGeneralWidgetController___c__DisplayClass20_0 : public ::System::Object
 	{

@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsComponentMetaInfo_TypeDefinitionIndex = 35976;
+	inline static constexpr unsigned int EcsComponentMetaInfo_TypeDefinitionIndex = 36855;
 
 	struct alignas(8) EcsComponentMetaInfo
 	{

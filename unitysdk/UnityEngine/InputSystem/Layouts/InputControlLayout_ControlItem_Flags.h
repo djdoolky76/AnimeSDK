@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::Layouts
 {
-	inline static constexpr unsigned int InputControlLayout_ControlItem_Flags_TypeDefinitionIndex = 32047;
+	inline static constexpr unsigned int InputControlLayout_ControlItem_Flags_TypeDefinitionIndex = 32955;
 
 	enum class InputControlLayout_ControlItem_Flags : ::System::Int32
 	{

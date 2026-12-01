@@ -4,7 +4,7 @@
 
 namespace MessagePack::Resolvers
 {
-	inline static constexpr unsigned int GraphPrimitiveEnum_Resolver_EnumAsInFormatter_1_TypeDefinitionIndex = 30529;
+	inline static constexpr unsigned int GraphPrimitiveEnum_Resolver_EnumAsInFormatter_1_TypeDefinitionIndex = 31125;
 
 	template <typename T>
 	class GraphPrimitiveEnum_Resolver_EnumAsInFormatter_1 : public ::System::Object

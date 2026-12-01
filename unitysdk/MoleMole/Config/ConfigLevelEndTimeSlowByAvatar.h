@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGLEVELENDTIMESLOWBYAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x1A765B60)
+#define MOLEMOLE_CONFIG_CONFIGLEVELENDTIMESLOWBYAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEA2DA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigLevelEndTimeSlowByAvatar_TypeDefinitionIndex = 77536;
+	inline static constexpr unsigned int ConfigLevelEndTimeSlowByAvatar_TypeDefinitionIndex = 93600;
 
 	class ConfigLevelEndTimeSlowByAvatar : public ::System::Object
 	{

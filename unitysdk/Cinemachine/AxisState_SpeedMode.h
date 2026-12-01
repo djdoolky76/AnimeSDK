@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int AxisState_SpeedMode_TypeDefinitionIndex = 34270;
+	inline static constexpr unsigned int AxisState_SpeedMode_TypeDefinitionIndex = 35178;
 
 	enum class AxisState_SpeedMode : ::System::Int32
 	{

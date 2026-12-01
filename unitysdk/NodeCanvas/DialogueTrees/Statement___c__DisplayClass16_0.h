@@ -5,12 +5,12 @@
 namespace NodeCanvas::Framework { class IBlackboard; }
 namespace System { class String; }
 
-#define NODECANVAS_DIALOGUETREES_STATEMENT___C__DISPLAYCLASS16_0__BLACKBOARDREPLACE_B__0_OFFSET UNITYSDK_OFFSET(0x1E4062B0)
-#define NODECANVAS_DIALOGUETREES_STATEMENT___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4062A0)
+#define NODECANVAS_DIALOGUETREES_STATEMENT___C__DISPLAYCLASS16_0__BLACKBOARDREPLACE_B__0_OFFSET UNITYSDK_OFFSET(0x1FA73F40)
+#define NODECANVAS_DIALOGUETREES_STATEMENT___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA73F30)
 
 namespace NodeCanvas::DialogueTrees
 {
-	inline static constexpr unsigned int Statement___c__DisplayClass16_0_TypeDefinitionIndex = 30709;
+	inline static constexpr unsigned int Statement___c__DisplayClass16_0_TypeDefinitionIndex = 30070;
 
 	class Statement___c__DisplayClass16_0 : public ::System::Object
 	{

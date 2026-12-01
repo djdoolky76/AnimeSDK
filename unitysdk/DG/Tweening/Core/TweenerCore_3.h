@@ -8,7 +8,7 @@ namespace DG::Tweening::Plugins::Core { template <typename T1, typename T2, type
 
 namespace DG::Tweening::Core
 {
-	inline static constexpr unsigned int TweenerCore_3_TypeDefinitionIndex = 28038;
+	inline static constexpr unsigned int TweenerCore_3_TypeDefinitionIndex = 28934;
 
 	template <typename T1, typename T2, typename T3>
 	class TweenerCore_3 : public ::DG::Tweening::Tweener

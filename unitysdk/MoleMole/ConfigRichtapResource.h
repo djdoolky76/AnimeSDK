@@ -6,11 +6,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGRICHTAPRESOURCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C702D70)
+#define MOLEMOLE_CONFIGRICHTAPRESOURCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA7A6C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigRichtapResource_TypeDefinitionIndex = 91332;
+	inline static constexpr unsigned int ConfigRichtapResource_TypeDefinitionIndex = 66567;
 
 	class ConfigRichtapResource : public ::Foundation::MihoyoSerializedScriptableObject
 	{

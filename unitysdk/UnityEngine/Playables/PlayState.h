@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Playables
 {
-	inline static constexpr unsigned int PlayState_TypeDefinitionIndex = 6314;
+	inline static constexpr unsigned int PlayState_TypeDefinitionIndex = 6317;
 
 	enum class PlayState : ::System::Int32
 	{

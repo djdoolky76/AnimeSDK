@@ -7,12 +7,12 @@ namespace PipelineCamera::Demo::Pipeline { class DemoFollowPipelineConfig; }
 namespace PipelineCamera::Demo::Pipeline { class DemoFollowPlayerController; }
 namespace UnityEngine { class Camera; }
 
-#define PIPELINECAMERA_DEMO_PIPELINE_DEMOFOLLOWPIPELINECONTROLLER_GET_CONTROLLER_OFFSET UNITYSDK_OFFSET(0x1EC33AF0)
-#define PIPELINECAMERA_DEMO_PIPELINE_DEMOFOLLOWPIPELINECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC33B00)
+#define PIPELINECAMERA_DEMO_PIPELINE_DEMOFOLLOWPIPELINECONTROLLER_GET_CONTROLLER_OFFSET UNITYSDK_OFFSET(0x2035E280)
+#define PIPELINECAMERA_DEMO_PIPELINE_DEMOFOLLOWPIPELINECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x2035E290)
 
 namespace PipelineCamera::Demo::Pipeline
 {
-	inline static constexpr unsigned int DemoFollowPipelineController_TypeDefinitionIndex = 36433;
+	inline static constexpr unsigned int DemoFollowPipelineController_TypeDefinitionIndex = 37351;
 
 	class DemoFollowPipelineController : public ::UnityEngine::MonoBehaviour
 	{

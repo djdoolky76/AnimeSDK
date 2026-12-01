@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UIELEMENTS_POINTEROVEREVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5BB160)
+#define UNITYENGINE_UIELEMENTS_POINTEROVEREVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6F840)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int PointerOverEvent_TypeDefinitionIndex = 27585;
+	inline static constexpr unsigned int PointerOverEvent_TypeDefinitionIndex = 28479;
 
 	class PointerOverEvent
 	{

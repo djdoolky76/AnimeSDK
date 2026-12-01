@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int HoYoSDKConfirmWithTitle_EventName_TypeDefinitionIndex = 35783;
+	inline static constexpr unsigned int HoYoSDKConfirmWithTitle_EventName_TypeDefinitionIndex = 36698;
 
 	class HoYoSDKConfirmWithTitle_EventName : public ::System::Object
 	{

@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FBOFFDLOOND_DLFFACOPGFF.h"
+#include "unitysdk/EMMEPKNFCLO_LLIFAGHDEEA.h"
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
 #include "unitysdk/MoleMole/LightbarCurveEntry.h"
 #include "unitysdk/MoleMole/LightbarPresetEntry.h"
@@ -8,20 +8,20 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGLIGHTBARPRESET_GETPRESETKEYS_OFFSET UNITYSDK_OFFSET(0x127A02E0)
-#define MOLEMOLE_CONFIGLIGHTBARPRESET_TRYGETCURVEENTRY_OFFSET UNITYSDK_OFFSET(0x127A0070)
-#define MOLEMOLE_CONFIGLIGHTBARPRESET_TRYGETPRESET_OFFSET UNITYSDK_OFFSET(0x127A01B0)
-#define MOLEMOLE_CONFIGLIGHTBARPRESET__CTOR_OFFSET UNITYSDK_OFFSET(0x127A0370)
+#define MOLEMOLE_CONFIGLIGHTBARPRESET_GETPRESETKEYS_OFFSET UNITYSDK_OFFSET(0x1C15B460)
+#define MOLEMOLE_CONFIGLIGHTBARPRESET_TRYGETCURVEENTRY_OFFSET UNITYSDK_OFFSET(0x1C15B1F0)
+#define MOLEMOLE_CONFIGLIGHTBARPRESET_TRYGETPRESET_OFFSET UNITYSDK_OFFSET(0x1C15B330)
+#define MOLEMOLE_CONFIGLIGHTBARPRESET__CTOR_OFFSET UNITYSDK_OFFSET(0x1C15B4F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigLightbarPreset_TypeDefinitionIndex = 41822;
+	inline static constexpr unsigned int ConfigLightbarPreset_TypeDefinitionIndex = 41608;
 
 	class ConfigLightbarPreset : public ::Foundation::MihoyoSerializedScriptableObject
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::LightbarPresetEntry>* presets; // 0x58
-		::FBOFFDLOOND_DLFFACOPGFF defaultPlaymixFlags; // 0x60
+		::EMMEPKNFCLO_LLIFAGHDEEA defaultPlaymixFlags; // 0x60
 		::System::Byte _padding0[0x4];
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::LightbarCurveEntry>* curveMap; // 0x68
 

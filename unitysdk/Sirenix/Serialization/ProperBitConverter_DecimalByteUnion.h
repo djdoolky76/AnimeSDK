@@ -5,7 +5,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int ProperBitConverter_DecimalByteUnion_TypeDefinitionIndex = 7536;
+	inline static constexpr unsigned int ProperBitConverter_DecimalByteUnion_TypeDefinitionIndex = 7541;
 
 	struct alignas(4) ProperBitConverter_DecimalByteUnion
 	{

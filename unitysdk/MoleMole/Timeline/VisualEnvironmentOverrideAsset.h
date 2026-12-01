@@ -7,12 +7,12 @@
 namespace MoleMole::Timeline { class VisualEnvironmentOverrideBehavior; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_VISUALENVIRONMENTOVERRIDEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1A0FE6C0)
-#define MOLEMOLE_TIMELINE_VISUALENVIRONMENTOVERRIDEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0FE810)
+#define MOLEMOLE_TIMELINE_VISUALENVIRONMENTOVERRIDEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1B144DE0)
+#define MOLEMOLE_TIMELINE_VISUALENVIRONMENTOVERRIDEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1B144F30)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int VisualEnvironmentOverrideAsset_TypeDefinitionIndex = 39668;
+	inline static constexpr unsigned int VisualEnvironmentOverrideAsset_TypeDefinitionIndex = 73996;
 
 	class VisualEnvironmentOverrideAsset : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -24,9 +24,9 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVIRONMENTOVERRIDEASSET__CTOR_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVIRONMENTOVERRIDEASSET_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVIRONMENTOVERRIDEASSET_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 	};
 }

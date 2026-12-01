@@ -5,18 +5,18 @@
 namespace System { template <typename T> class IObserver_1; }
 namespace UnityEngine::InputSystem { class RemoteInputPlayerConnection; }
 
-#define UNITYENGINE_INPUTSYSTEM_REMOTEINPUTPLAYERCONNECTION_SUBSCRIBER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1F4EC280)
-#define UNITYENGINE_INPUTSYSTEM_REMOTEINPUTPLAYERCONNECTION_SUBSCRIBER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4EC2E0)
+#define UNITYENGINE_INPUTSYSTEM_REMOTEINPUTPLAYERCONNECTION_SUBSCRIBER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x20BEA070)
+#define UNITYENGINE_INPUTSYSTEM_REMOTEINPUTPLAYERCONNECTION_SUBSCRIBER__CTOR_OFFSET UNITYSDK_OFFSET(0x20BEA0D0)
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int RemoteInputPlayerConnection_Subscriber_TypeDefinitionIndex = 31732;
+	inline static constexpr unsigned int RemoteInputPlayerConnection_Subscriber_TypeDefinitionIndex = 32640;
 
 	class RemoteInputPlayerConnection_Subscriber : public ::System::Object
 	{
 	public:
-		::UnityEngine::InputSystem::RemoteInputPlayerConnection* owner; // 0x10
-		::System::IObserver_1<::System::Object*>* observer; // 0x18
+		::System::IObserver_1<::System::Object*>* observer; // 0x10
+		::UnityEngine::InputSystem::RemoteInputPlayerConnection* owner; // 0x18
 
 		::System::Void _ctor()
 		{

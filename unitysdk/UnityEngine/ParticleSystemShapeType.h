@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemShapeType_TypeDefinitionIndex = 7759;
+	inline static constexpr unsigned int ParticleSystemShapeType_TypeDefinitionIndex = 7766;
 
 	enum class ParticleSystemShapeType : ::System::Int32
 	{

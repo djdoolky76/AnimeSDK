@@ -5,19 +5,19 @@
 namespace MoleMole::Config { class AnimatorEvent; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTARATRAILENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x12763500)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTARATRAILENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x12763580)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTARATRAILENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x13E0DA80)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTARATRAILENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x13E0DB00)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventAraTrailEntry_TypeDefinitionIndex = 82375;
+	inline static constexpr unsigned int AnimatorEventAraTrailEntry_TypeDefinitionIndex = 67945;
 
 	class AnimatorEventAraTrailEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{
 	public:
-		::System::String* Tag; // 0x58
-		::System::String* AttachPoint; // 0x60
-		::System::String* ConfigKey; // 0x68
+		::System::String* ConfigKey; // 0x58
+		::System::String* Tag; // 0x60
+		::System::String* AttachPoint; // 0x68
 
 		::System::Void _ctor()
 		{

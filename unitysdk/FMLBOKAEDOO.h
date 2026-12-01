@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DPIOKDHLOJJ.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class DBBKMAOMGAB;
+class HMFKLNIKKFM;
+template <typename T> class GANPOKIFOBM_1;
+
+#define FMLBOKAEDOO_GDJNIDJNOBM_OFFSET UNITYSDK_OFFSET(0x1387A050)
+#define FMLBOKAEDOO_GOOOHIMIFNH_OFFSET UNITYSDK_OFFSET(0x1387A060)
+#define FMLBOKAEDOO_IPGGCMBFCKP_OFFSET UNITYSDK_OFFSET(0x13879F30)
+#define FMLBOKAEDOO_MKBLNKGNIBO_OFFSET UNITYSDK_OFFSET(0x1387A130)
+#define FMLBOKAEDOO_PIBKJHJJHKH_OFFSET UNITYSDK_OFFSET(0x1387A140)
+#define FMLBOKAEDOO_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x13879CD0)
+#define FMLBOKAEDOO__CTOR_OFFSET UNITYSDK_OFFSET(0x1387A000)
+
+inline static constexpr unsigned int FMLBOKAEDOO_TypeDefinitionIndex = 82068;
+
+class FMLBOKAEDOO : public ::DPIOKDHLOJJ
+{
+public:
+	::GANPOKIFOBM_1<::System::Int64>* _ACOHNMFNLOF_k__BackingField; // 0x50
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FMLBOKAEDOO__CTOR_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + FMLBOKAEDOO_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::DBBKMAOMGAB* IPGGCMBFCKP()
+	{
+		return ((::DBBKMAOMGAB*(*)(::PVOID))((::PBYTE)hIl2Cpp + FMLBOKAEDOO_IPGGCMBFCKP_OFFSET))(this);
+	}
+
+	::GANPOKIFOBM_1<::System::Int64>* GDJNIDJNOBM()
+	{
+		return ((::GANPOKIFOBM_1<::System::Int64>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FMLBOKAEDOO_GDJNIDJNOBM_OFFSET))(this);
+	}
+
+	::System::Int64 GOOOHIMIFNH()
+	{
+		return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + FMLBOKAEDOO_GOOOHIMIFNH_OFFSET))(this);
+	}
+
+	::System::Void MKBLNKGNIBO(::GANPOKIFOBM_1<::System::Int64>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GANPOKIFOBM_1<::System::Int64>*))((::PBYTE)hIl2Cpp + FMLBOKAEDOO_MKBLNKGNIBO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Int64 PIBKJHJJHKH()
+	{
+		return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + FMLBOKAEDOO_PIBKJHJJHKH_OFFSET))(this);
+	}
+};

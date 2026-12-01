@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Object; }
 
-#define COFFEE_UIPARTICLEEXTENSIONS_MISC_DESTROYIMMEDIATE_OFFSET UNITYSDK_OFFSET(0x1E20F130)
-#define COFFEE_UIPARTICLEEXTENSIONS_MISC_DESTROY_OFFSET UNITYSDK_OFFSET(0x1E1E0310)
+#define COFFEE_UIPARTICLEEXTENSIONS_MISC_DESTROYIMMEDIATE_OFFSET UNITYSDK_OFFSET(0x1F7BD950)
+#define COFFEE_UIPARTICLEEXTENSIONS_MISC_DESTROY_OFFSET UNITYSDK_OFFSET(0x1F78EB00)
 
 namespace Coffee::UIParticleExtensions
 {
-	inline static constexpr unsigned int Misc_TypeDefinitionIndex = 34397;
+	inline static constexpr unsigned int Misc_TypeDefinitionIndex = 35305;
 
 	class Misc : public ::System::Object
 	{

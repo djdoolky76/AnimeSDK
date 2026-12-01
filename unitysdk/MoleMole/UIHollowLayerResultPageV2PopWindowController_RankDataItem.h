@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowLayerResultPageV2PopWindowController_RankDataItem_TypeDefinitionIndex = 90738;
+	inline static constexpr unsigned int UIHollowLayerResultPageV2PopWindowController_RankDataItem_TypeDefinitionIndex = 90190;
 
 	struct alignas(8) UIHollowLayerResultPageV2PopWindowController_RankDataItem
 	{

@@ -3,7 +3,7 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int ExtractBoneInfo_TypeDefinitionIndex = 26684;
+inline static constexpr unsigned int ExtractBoneInfo_TypeDefinitionIndex = 27754;
 
 struct alignas(4) ExtractBoneInfo
 {

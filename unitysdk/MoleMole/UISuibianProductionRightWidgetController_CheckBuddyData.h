@@ -7,7 +7,7 @@ namespace System { class Action; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianProductionRightWidgetController_CheckBuddyData_TypeDefinitionIndex = 61883;
+	inline static constexpr unsigned int UISuibianProductionRightWidgetController_CheckBuddyData_TypeDefinitionIndex = 42827;
 
 	struct alignas(8) UISuibianProductionRightWidgetController_CheckBuddyData
 	{

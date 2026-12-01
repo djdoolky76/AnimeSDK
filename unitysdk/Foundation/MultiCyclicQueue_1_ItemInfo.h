@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MultiCyclicQueue_1_ItemInfo_TypeDefinitionIndex = 8361;
+	inline static constexpr unsigned int MultiCyclicQueue_1_ItemInfo_TypeDefinitionIndex = 7963;
 
 	template <typename T>
 	struct alignas(8) MultiCyclicQueue_1_ItemInfo

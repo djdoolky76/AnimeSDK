@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Ray.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_EXTRACTRAY_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F2F8480)
-#define FLOWCANVAS_NODES_EXTRACTRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F84A0)
+#define FLOWCANVAS_NODES_EXTRACTRAY_INVOKE_OFFSET UNITYSDK_OFFSET(0x209E30D0)
+#define FLOWCANVAS_NODES_EXTRACTRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x209E30F0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractRay_TypeDefinitionIndex = 30497;
+	inline static constexpr unsigned int ExtractRay_TypeDefinitionIndex = 30754;
 
 	class ExtractRay
 	{

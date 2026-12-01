@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class KBDGKAJPALP;
+class FJDHFOKIAAH;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F959340)
+#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x2117B7D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameConflateDialogPopWindowController_Context_TypeDefinitionIndex = 94976;
+	inline static constexpr unsigned int UIBallGameConflateDialogPopWindowController_Context_TypeDefinitionIndex = 98922;
 
 	class UIBallGameConflateDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::KBDGKAJPALP* world; // 0x28
+		::FJDHFOKIAAH* world; // 0x28
 		::System::Collections::Generic::List_1<::System::Int32>* SourceEventIDList; // 0x30
 
 		::System::Void _ctor()

@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int UberPostAndFinalPassSharedData_TypeDefinitionIndex = 26323;
+	inline static constexpr unsigned int UberPostAndFinalPassSharedData_TypeDefinitionIndex = 28266;
 
 	struct alignas(4) UberPostAndFinalPassSharedData
 	{

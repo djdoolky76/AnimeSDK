@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdClipTextureManager_AtlasStats_TypeDefinitionIndex = 64380;
+	inline static constexpr unsigned int NPCCrowdClipTextureManager_AtlasStats_TypeDefinitionIndex = 60993;
 
 	struct alignas(8) NPCCrowdClipTextureManager_AtlasStats
 	{

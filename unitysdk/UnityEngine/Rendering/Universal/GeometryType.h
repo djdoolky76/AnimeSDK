@@ -3,11 +3,11 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GeometryType_TypeDefinitionIndex = 27347;
+	inline static constexpr unsigned int GeometryType_TypeDefinitionIndex = 27442;
 
 	enum class GeometryType : ::System::Int32
 	{
-		VertexOffset = 0,
 		Tesselation = 1,
+		VertexOffset = 0,
 	};
 }

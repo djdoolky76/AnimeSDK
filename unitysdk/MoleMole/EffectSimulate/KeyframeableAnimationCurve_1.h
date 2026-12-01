@@ -3,7 +3,7 @@
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int KeyframeableAnimationCurve_1_TypeDefinitionIndex = 86811;
+	inline static constexpr unsigned int KeyframeableAnimationCurve_1_TypeDefinitionIndex = 65489;
 
 	template <typename T>
 	class KeyframeableAnimationCurve_1

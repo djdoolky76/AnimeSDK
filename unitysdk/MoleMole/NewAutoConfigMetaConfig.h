@@ -3,18 +3,18 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
 
-#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_BUILDABILITYCONFIGINFO_OFFSET UNITYSDK_OFFSET(0x13112A40)
-#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_BUILDAUTOMETACONFIG_OFFSET UNITYSDK_OFFSET(0x13112990)
-#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_GET_AUTOABILITYREGISTRYCONFIGPATH_OFFSET UNITYSDK_OFFSET(0x13112850)
-#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_GET_AUTOGRAPHREGISTRYCONFIGPATH_OFFSET UNITYSDK_OFFSET(0x131128A0)
-#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_GET_AUTOLEVELGROUPREGISTRYCONFIGPATH_OFFSET UNITYSDK_OFFSET(0x131128F0)
-#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_GET_AUTOVOSEQREGISTRYCONFIGPATH_OFFSET UNITYSDK_OFFSET(0x13112940)
-#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_REFRESHGAMESTARTSCRIPTOBJECTS_OFFSET UNITYSDK_OFFSET(0x13112A80)
-#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13112AC0)
+#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_BUILDABILITYCONFIGINFO_OFFSET UNITYSDK_OFFSET(0x17D58630)
+#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_BUILDAUTOMETACONFIG_OFFSET UNITYSDK_OFFSET(0x17D58580)
+#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_GET_AUTOABILITYREGISTRYCONFIGPATH_OFFSET UNITYSDK_OFFSET(0x17D58440)
+#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_GET_AUTOGRAPHREGISTRYCONFIGPATH_OFFSET UNITYSDK_OFFSET(0x17D58490)
+#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_GET_AUTOLEVELGROUPREGISTRYCONFIGPATH_OFFSET UNITYSDK_OFFSET(0x17D584E0)
+#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_GET_AUTOVOSEQREGISTRYCONFIGPATH_OFFSET UNITYSDK_OFFSET(0x17D58530)
+#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG_REFRESHGAMESTARTSCRIPTOBJECTS_OFFSET UNITYSDK_OFFSET(0x17D58670)
+#define MOLEMOLE_NEWAUTOCONFIGMETACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17D586B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int NewAutoConfigMetaConfig_TypeDefinitionIndex = 46163;
+	inline static constexpr unsigned int NewAutoConfigMetaConfig_TypeDefinitionIndex = 91308;
 
 	class NewAutoConfigMetaConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{
@@ -173,31 +173,34 @@ namespace MoleMole
 		::Il2CppArray<::Foundation::AssetPath>* realtimeQTEConfigPaths; // 0x510
 		::Il2CppArray<::Foundation::AssetPath>* overShoulderCameraConfigPaths; // 0x518
 		::Il2CppArray<::Foundation::AssetPath>* avatarLayoutCameraConfigPaths; // 0x520
-		::Il2CppArray<::Foundation::AssetPath>* globalSoundActionPaths; // 0x528
-		::Il2CppArray<::Foundation::AssetPath>* npcCrowdJsonPaths; // 0x530
-		::Il2CppArray<::Foundation::AssetPath>* npcCrowdAssetSoPaths; // 0x538
-		::Il2CppArray<::Foundation::AssetPath>* npcCrowdAnimationSoPaths; // 0x540
-		::Il2CppArray<::Foundation::AssetPath>* textureConfigPaths; // 0x548
-		::Il2CppArray<::Foundation::AssetPath>* cameraOverrideTrackPaths; // 0x550
-		::Il2CppArray<::Foundation::AssetPath>* cameraBangbooAdjustmentPaths; // 0x558
-		::Il2CppArray<::Foundation::AssetPath>* chessboardPluginRegistryPathes; // 0x560
-		::Il2CppArray<::Foundation::AssetPath>* chessboardEntityRegistryPaths; // 0x568
-		::Il2CppArray<::Foundation::AssetPath>* dynamicOverrideWeatherPaths; // 0x570
-		::Il2CppArray<::Foundation::AssetPath>* bigSceneCommonSkillPaths; // 0x578
-		::Il2CppArray<::Foundation::AssetPath>* bigSceneGroupEntityPriorityPaths; // 0x580
-		::Il2CppArray<::Foundation::AssetPath>* dynamicCheckTreePaths; // 0x588
-		::Il2CppArray<::Foundation::AssetPath>* GroupChallengeConfigRegistryPaths; // 0x590
-		::Il2CppArray<::Foundation::AssetPath>* LevelWeatherPaths; // 0x598
-		::Il2CppArray<::Foundation::AssetPath>* CinemaSingleBeatMapConfigPath; // 0x5A0
-		::Il2CppArray<::Foundation::AssetPath>* SurfGameItemDataConfigPaths; // 0x5A8
-		::Il2CppArray<::Foundation::AssetPath>* GraphInteractConfigPaths; // 0x5B0
-		::Il2CppArray<::Foundation::AssetPath>* AbilityTargetDataConfigPaths; // 0x5B8
-		::Il2CppArray<::Foundation::AssetPath>* simpleMoveConfigPaths; // 0x5C0
-		::Il2CppArray<::Foundation::AssetPath>* SlideRopeCameraConfigPaths; // 0x5C8
-		::Il2CppArray<::Foundation::AssetPath>* SlideRopeLockCameraConfigPaths; // 0x5D0
-		::Il2CppArray<::Foundation::AssetPath>* SlideRopePatternConfigPaths; // 0x5D8
-		::Il2CppArray<::Foundation::AssetPath>* HighLightAirCombatConfigPaths; // 0x5E0
-		::Il2CppArray<::Foundation::AssetPath>* HighLightAirCombatCameraConfigPaths; // 0x5E8
+		::Il2CppArray<::Foundation::AssetPath>* roleAvatarIconConfigPaths; // 0x528
+		::Il2CppArray<::Foundation::AssetPath>* humanCannonCameraConfigPaths; // 0x530
+		::Il2CppArray<::Foundation::AssetPath>* humanCannonballCameraConfigPaths; // 0x538
+		::Il2CppArray<::Foundation::AssetPath>* globalSoundActionPaths; // 0x540
+		::Il2CppArray<::Foundation::AssetPath>* npcCrowdJsonPaths; // 0x548
+		::Il2CppArray<::Foundation::AssetPath>* npcCrowdAssetSoPaths; // 0x550
+		::Il2CppArray<::Foundation::AssetPath>* npcCrowdAnimationSoPaths; // 0x558
+		::Il2CppArray<::Foundation::AssetPath>* textureConfigPaths; // 0x560
+		::Il2CppArray<::Foundation::AssetPath>* cameraOverrideTrackPaths; // 0x568
+		::Il2CppArray<::Foundation::AssetPath>* cameraBangbooAdjustmentPaths; // 0x570
+		::Il2CppArray<::Foundation::AssetPath>* chessboardPluginRegistryPathes; // 0x578
+		::Il2CppArray<::Foundation::AssetPath>* chessboardEntityRegistryPaths; // 0x580
+		::Il2CppArray<::Foundation::AssetPath>* dynamicOverrideWeatherPaths; // 0x588
+		::Il2CppArray<::Foundation::AssetPath>* bigSceneCommonSkillPaths; // 0x590
+		::Il2CppArray<::Foundation::AssetPath>* bigSceneGroupEntityPriorityPaths; // 0x598
+		::Il2CppArray<::Foundation::AssetPath>* dynamicCheckTreePaths; // 0x5A0
+		::Il2CppArray<::Foundation::AssetPath>* GroupChallengeConfigRegistryPaths; // 0x5A8
+		::Il2CppArray<::Foundation::AssetPath>* LevelWeatherPaths; // 0x5B0
+		::Il2CppArray<::Foundation::AssetPath>* CinemaSingleBeatMapConfigPath; // 0x5B8
+		::Il2CppArray<::Foundation::AssetPath>* SurfGameItemDataConfigPaths; // 0x5C0
+		::Il2CppArray<::Foundation::AssetPath>* GraphInteractConfigPaths; // 0x5C8
+		::Il2CppArray<::Foundation::AssetPath>* AbilityTargetDataConfigPaths; // 0x5D0
+		::Il2CppArray<::Foundation::AssetPath>* simpleMoveConfigPaths; // 0x5D8
+		::Il2CppArray<::Foundation::AssetPath>* SlideRopeCameraConfigPaths; // 0x5E0
+		::Il2CppArray<::Foundation::AssetPath>* SlideRopeLockCameraConfigPaths; // 0x5E8
+		::Il2CppArray<::Foundation::AssetPath>* SlideRopePatternConfigPaths; // 0x5F0
+		::Il2CppArray<::Foundation::AssetPath>* HighLightAirCombatConfigPaths; // 0x5F8
+		::Il2CppArray<::Foundation::AssetPath>* HighLightAirCombatCameraConfigPaths; // 0x600
 
 		::System::Void _ctor()
 		{

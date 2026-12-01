@@ -1,0 +1,100 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWindowController.h"
+#include "unitysdk/OLIJFPDENGI.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class BEEBBCAEGHN;
+class EBCLJGKEICM;
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole { class UIControllerContextBase; }
+
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x1B17CE40)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_GETROLEBTN_OFFSET UNITYSDK_OFFSET(0x1B17D100)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_GETWEAPONBTN_OFFSET UNITYSDK_OFFSET(0x1B17D060)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_GET_WINDOWTYPE_OFFSET UNITYSDK_OFFSET(0x1B17CB60)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1B17CB70)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1B17CEB0)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_ONUICLOSE_OFFSET UNITYSDK_OFFSET(0x1B17CF60)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1B17CC10)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1B17D1A0)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1B17D1B0)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1B17D250)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER___BASE_ONUICLOSE_OFFSET UNITYSDK_OFFSET(0x1B17D260)
+#define MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1B17D320)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIActivityTastyMainPageController_TypeDefinitionIndex = 59904;
+
+	class UIActivityTastyMainPageController : public ::MoleMole::UIWindowController
+	{
+	public:
+		// static const ::System::Int32 COIN_ITEM_ID = 0x88; // 0x0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::OLIJFPDENGI get_windowType()
+		{
+			return ((::OLIJFPDENGI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_GET_WINDOWTYPE_OFFSET))(this);
+		}
+
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+		}
+
+		::System::Void OnUIOpen(::MoleMole::UIControllerContextBase* openCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_ONUIOPEN_OFFSET))(this, openCtrlContext);
+		}
+
+		::System::Void OnShow(::MoleMole::UIControllerContextBase* showCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_ONSHOW_OFFSET))(this, showCtrlContext);
+		}
+
+		::System::Void OnUIClose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_ONUICLOSE_OFFSET))(this);
+		}
+
+		::EBCLJGKEICM* GetWeaponBtn()
+		{
+			return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_GETWEAPONBTN_OFFSET))(this);
+		}
+
+		::EBCLJGKEICM* GetRoleBtn()
+		{
+			return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_GETROLEBTN_OFFSET))(this);
+		}
+
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+		}
+
+		::System::Void __base_OnShow(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER___BASE_ONSHOW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnUIClose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER___BASE_ONUICLOSE_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIOpen(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER___BASE_ONUIOPEN_OFFSET))(this, P0);
+		}
+
+		::BEEBBCAEGHN* ALEDLFCFHEK()
+		{
+			return ((::BEEBBCAEGHN*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYMAINPAGECONTROLLER_ALEDLFCFHEK_OFFSET))(this);
+		}
+	};
+}

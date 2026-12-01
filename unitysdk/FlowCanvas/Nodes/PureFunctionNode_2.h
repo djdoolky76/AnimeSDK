@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int PureFunctionNode_2_TypeDefinitionIndex = 30797;
+	inline static constexpr unsigned int PureFunctionNode_2_TypeDefinitionIndex = 30110;
 
 	template <typename T1, typename T2>
 	class PureFunctionNode_2 : public ::FlowCanvas::Nodes::PureFunctionNodeBase

@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class AHHFJEIELFC;
+class JMAFIAFOANA;
+class MJPHIMPPGOE;
+class MLKBOLKEICN;
+
+#define MFPFAKAHJAK_CHJNLPFIIMA_OFFSET UNITYSDK_OFFSET(0x20E9AC70)
+#define MFPFAKAHJAK_DDGGIHGJJIJ_OFFSET UNITYSDK_OFFSET(0x20E9ADE0)
+#define MFPFAKAHJAK_DPLBKEHOAPJ_OFFSET UNITYSDK_OFFSET(0x20E9AC10)
+#define MFPFAKAHJAK_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x20E9AC20)
+#define MFPFAKAHJAK__CTOR_OFFSET UNITYSDK_OFFSET(0x20E9ADD0)
+
+inline static constexpr unsigned int MFPFAKAHJAK_TypeDefinitionIndex = 29902;
+
+class MFPFAKAHJAK : public ::System::Object
+{
+public:
+	::JMAFIAFOANA* OBLANGNJJAD; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MFPFAKAHJAK__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 DPLBKEHOAPJ()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MFPFAKAHJAK_DPLBKEHOAPJ_OFFSET))(this);
+	}
+
+	::System::Void KBMCCJFGBFI(::AHHFJEIELFC* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::AHHFJEIELFC*))((::PBYTE)hIl2Cpp + MFPFAKAHJAK_KBMCCJFGBFI_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Boolean CHJNLPFIIMA(::System::Single JIFKLPMPILA, ::MLKBOLKEICN* GOFMHBMIAJO, ::System::Int32 CJNEFKDGCDC, ::MJPHIMPPGOE* JFOCNGJBBPF)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Single, ::MLKBOLKEICN*, ::System::Int32, ::MJPHIMPPGOE*))((::PBYTE)hIl2Cpp + MFPFAKAHJAK_CHJNLPFIIMA_OFFSET))(this, JIFKLPMPILA, GOFMHBMIAJO, CJNEFKDGCDC, JFOCNGJBBPF);
+	}
+
+	::System::Void DDGGIHGJJIJ(::JMAFIAFOANA* KBHDKLKEMOO)
+	{
+		return ((::System::Void(*)(::PVOID, ::JMAFIAFOANA*))((::PBYTE)hIl2Cpp + MFPFAKAHJAK_DDGGIHGJJIJ_OFFSET))(this, KBHDKLKEMOO);
+	}
+};

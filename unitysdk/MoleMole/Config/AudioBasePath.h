@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_AUDIOBASEPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x16405220)
+#define MOLEMOLE_CONFIG_AUDIOBASEPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x175E5510)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AudioBasePath_TypeDefinitionIndex = 51293;
+	inline static constexpr unsigned int AudioBasePath_TypeDefinitionIndex = 67007;
 
 	class AudioBasePath : public ::System::Object
 	{

@@ -1,26 +1,26 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GHJBICIBNEL.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/OBLBNIFDDFN.h"
 
-class FPFDFMDKEFE;
-class OFFPFEPIFPH;
+class EKGAKGDFFLB;
+class JKCKEGOEJFM;
 
-#define MOLEMOLE_UIPLAYERZENKOVPRICEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17D6ED00)
+#define MOLEMOLE_UIPLAYERZENKOVPRICEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A27E700)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPlayerZenkovPriceWidgetController_Context_TypeDefinitionIndex = 50191;
+	inline static constexpr unsigned int UIPlayerZenkovPriceWidgetController_Context_TypeDefinitionIndex = 47293;
 
 	class UIPlayerZenkovPriceWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::FPFDFMDKEFE* PurchaseHistoryRecord; // 0x28
-		::OFFPFEPIFPH* ZenkovMarketBrief; // 0x30
-		::GHJBICIBNEL FunctionType; // 0x38
-		::System::Boolean IsFriendHighestPrice; // 0x3C
-		::System::Boolean IsCurrentSelectFriend; // 0x3D
-		::System::Boolean IsSelfCardRow; // 0x3E
+		::JKCKEGOEJFM* ZenkovMarketBrief; // 0x28
+		::EKGAKGDFFLB* PurchaseHistoryRecord; // 0x30
+		::OBLBNIFDDFN FunctionType; // 0x38
+		::System::Boolean IsSelfCardRow; // 0x3C
+		::System::Boolean IsFriendHighestPrice; // 0x3D
+		::System::Boolean IsCurrentSelectFriend; // 0x3E
 
 		::System::Void _ctor()
 		{

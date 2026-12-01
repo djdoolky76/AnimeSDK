@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int GraphicsTier_TypeDefinitionIndex = 6191;
+	inline static constexpr unsigned int GraphicsTier_TypeDefinitionIndex = 6194;
 
 	enum class GraphicsTier : ::System::Int32
 	{

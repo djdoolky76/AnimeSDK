@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Reflection { class MemberInfo; }
 
-#define SIRENIX_SERIALIZATION_UTILITIES_MEMBERINFOEXTENSIONS_GETNICENAME_OFFSET UNITYSDK_OFFSET(0x1FF9CE00)
+#define SIRENIX_SERIALIZATION_UTILITIES_MEMBERINFOEXTENSIONS_GETNICENAME_OFFSET UNITYSDK_OFFSET(0x21713B30)
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int MemberInfoExtensions_TypeDefinitionIndex = 7634;
+	inline static constexpr unsigned int MemberInfoExtensions_TypeDefinitionIndex = 7639;
 
 	class MemberInfoExtensions : public ::System::Object
 	{

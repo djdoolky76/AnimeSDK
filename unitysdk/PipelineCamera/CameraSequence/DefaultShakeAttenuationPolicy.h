@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define PIPELINECAMERA_CAMERASEQUENCE_DEFAULTSHAKEATTENUATIONPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC32290)
+#define PIPELINECAMERA_CAMERASEQUENCE_DEFAULTSHAKEATTENUATIONPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x2035CA20)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int DefaultShakeAttenuationPolicy_TypeDefinitionIndex = 36641;
+	inline static constexpr unsigned int DefaultShakeAttenuationPolicy_TypeDefinitionIndex = 37559;
 
 	class DefaultShakeAttenuationPolicy
 	{

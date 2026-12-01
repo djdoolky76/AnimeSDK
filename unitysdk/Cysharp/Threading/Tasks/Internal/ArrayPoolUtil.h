@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int ArrayPoolUtil_TypeDefinitionIndex = 31540;
+	inline static constexpr unsigned int ArrayPoolUtil_TypeDefinitionIndex = 32448;
 
 	class ArrayPoolUtil : public ::System::Object
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UINEWBIEGUIDEROLELISTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17B90F60)
+#define MOLEMOLE_UINEWBIEGUIDEROLELISTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x188660A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewbieGuideRoleListContext_TypeDefinitionIndex = 42051;
+	inline static constexpr unsigned int UINewbieGuideRoleListContext_TypeDefinitionIndex = 94812;
 
 	class UINewbieGuideRoleListContext : public ::MoleMole::UIControllerContextBase
 	{

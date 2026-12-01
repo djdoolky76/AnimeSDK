@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MiHoYo/SDK/PluginUI/MiHoYoSDKUIContainer.h"
 
-#define CUSTOMSKIN_TOAST_INSTANCE_OFFSET UNITYSDK_OFFSET(0x13E256F0)
-#define CUSTOMSKIN_TOAST_ONCLOSE_OFFSET UNITYSDK_OFFSET(0x13E25A10)
-#define CUSTOMSKIN_TOAST_ONSHOW_OFFSET UNITYSDK_OFFSET(0x13E258B0)
-#define CUSTOMSKIN_TOAST__CTOR_OFFSET UNITYSDK_OFFSET(0x13E25820)
+#define CUSTOMSKIN_TOAST_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1AE53150)
+#define CUSTOMSKIN_TOAST_ONCLOSE_OFFSET UNITYSDK_OFFSET(0x1AE53470)
+#define CUSTOMSKIN_TOAST_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1AE53310)
+#define CUSTOMSKIN_TOAST__CTOR_OFFSET UNITYSDK_OFFSET(0x1AE53280)
 
-inline static constexpr unsigned int CustomSkin_Toast_TypeDefinitionIndex = 40660;
+inline static constexpr unsigned int CustomSkin_Toast_TypeDefinitionIndex = 54411;
 
 class CustomSkin_Toast : public ::MiHoYo::SDK::PluginUI::MiHoYoSDKUIContainer
 {
 public:
 	static ::CustomSkin_Toast** StaticGet__instance()
 	{
-		return (::CustomSkin_Toast**)Il2CppClass::FromTypeDefinitionIndex(CustomSkin_Toast_TypeDefinitionIndex)->GetStaticField(0x4E260);
+		return (::CustomSkin_Toast**)Il2CppClass::FromTypeDefinitionIndex(CustomSkin_Toast_TypeDefinitionIndex)->GetStaticField(0x53DD0);
 	}
 
 	::System::Void _ctor()

@@ -6,21 +6,21 @@
 namespace UnityEngine { class BoxCollider; }
 namespace UnityEngine { class Collider; }
 
-#define MOLEMOLE_MONOONEWAYDOORSENSOR_EJKKFLACDLH_OFFSET UNITYSDK_OFFSET(0x181032A0)
-#define MOLEMOLE_MONOONEWAYDOORSENSOR_MAEAJKAMBAG_OFFSET UNITYSDK_OFFSET(0x181037E0)
-#define MOLEMOLE_MONOONEWAYDOORSENSOR_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x18102E20)
-#define MOLEMOLE_MONOONEWAYDOORSENSOR_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0x181035B0)
-#define MOLEMOLE_MONOONEWAYDOORSENSOR_SYNCSIZE_OFFSET UNITYSDK_OFFSET(0x18103650)
-#define MOLEMOLE_MONOONEWAYDOORSENSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x18103790)
+#define MOLEMOLE_MONOONEWAYDOORSENSOR_AOAEILLKGDL_OFFSET UNITYSDK_OFFSET(0x1AD57800)
+#define MOLEMOLE_MONOONEWAYDOORSENSOR_IHGFJPANOKI_OFFSET UNITYSDK_OFFSET(0x1AD57D40)
+#define MOLEMOLE_MONOONEWAYDOORSENSOR_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x1AD57380)
+#define MOLEMOLE_MONOONEWAYDOORSENSOR_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0x1AD57B10)
+#define MOLEMOLE_MONOONEWAYDOORSENSOR_SYNCSIZE_OFFSET UNITYSDK_OFFSET(0x1AD57BB0)
+#define MOLEMOLE_MONOONEWAYDOORSENSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD57CF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoOneWayDoorSensor_TypeDefinitionIndex = 86599;
+	inline static constexpr unsigned int MonoOneWayDoorSensor_TypeDefinitionIndex = 90605;
 
 	class MonoOneWayDoorSensor : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		// static const ::System::Single AOLJLCIIJHJ; // 0x0
+		// static const ::System::Single FJGHNLLKCMA; // 0x0
 		::UnityEngine::BoxCollider* stageCollider; // 0x18
 		::UnityEngine::BoxCollider* sensorTrigger; // 0x20
 		::System::Single sensingRange; // 0x28
@@ -31,14 +31,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOONEWAYDOORSENSOR__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnTriggerEnter(::UnityEngine::Collider* LIBPKNHDIGP)
+		::System::Void OnTriggerEnter(::UnityEngine::Collider* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOONEWAYDOORSENSOR_ONTRIGGERENTER_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOONEWAYDOORSENSOR_ONTRIGGERENTER_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		::System::Void OnTriggerExit(::UnityEngine::Collider* LIBPKNHDIGP)
+		::System::Void OnTriggerExit(::UnityEngine::Collider* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOONEWAYDOORSENSOR_ONTRIGGEREXIT_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOONEWAYDOORSENSOR_ONTRIGGEREXIT_OFFSET))(this, AKKLNKEOECJ);
 		}
 
 		::System::Void SyncSize()
@@ -46,14 +46,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOONEWAYDOORSENSOR_SYNCSIZE_OFFSET))(this);
 		}
 
-		::UnityEngine::Vector3 EJKKFLACDLH()
+		::UnityEngine::Vector3 AOAEILLKGDL()
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOONEWAYDOORSENSOR_EJKKFLACDLH_OFFSET))(this);
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOONEWAYDOORSENSOR_AOAEILLKGDL_OFFSET))(this);
 		}
 
-		::System::Void MAEAJKAMBAG()
+		::System::Void IHGFJPANOKI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOONEWAYDOORSENSOR_MAEAJKAMBAG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOONEWAYDOORSENSOR_IHGFJPANOKI_OFFSET))(this);
 		}
 	};
 }

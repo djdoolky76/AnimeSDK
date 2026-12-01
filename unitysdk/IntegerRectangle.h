@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define INTEGERRECTANGLE_EQUALS_OFFSET UNITYSDK_OFFSET(0x850330)
-#define INTEGERRECTANGLE_GET_ISINITIALIZED_OFFSET UNITYSDK_OFFSET(0x4983D0)
-#define INTEGERRECTANGLE__CTOR_OFFSET UNITYSDK_OFFSET(0x850300)
+#define INTEGERRECTANGLE_EQUALS_OFFSET UNITYSDK_OFFSET(0x8C6C40)
+#define INTEGERRECTANGLE_GET_ISINITIALIZED_OFFSET UNITYSDK_OFFSET(0x4E51E0)
+#define INTEGERRECTANGLE__CTOR_OFFSET UNITYSDK_OFFSET(0x8C6C10)
 
-inline static constexpr unsigned int IntegerRectangle_TypeDefinitionIndex = 26227;
+inline static constexpr unsigned int IntegerRectangle_TypeDefinitionIndex = 27975;
 
 struct alignas(4) IntegerRectangle
 {

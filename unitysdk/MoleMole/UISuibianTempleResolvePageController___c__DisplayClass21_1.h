@@ -2,20 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UISUIBIANTEMPLERESOLVEPAGECONTROLLER___C__DISPLAYCLASS21_1__CTOR_OFFSET UNITYSDK_OFFSET(0x11354D70)
-#define MOLEMOLE_UISUIBIANTEMPLERESOLVEPAGECONTROLLER___C__DISPLAYCLASS21_1__REFRESHPRODUCTORMATERIALTYPE_B__0_OFFSET UNITYSDK_OFFSET(0x11354D80)
+#define MOLEMOLE_UISUIBIANTEMPLERESOLVEPAGECONTROLLER___C__DISPLAYCLASS21_1__CTOR_OFFSET UNITYSDK_OFFSET(0x13F7E9C0)
+#define MOLEMOLE_UISUIBIANTEMPLERESOLVEPAGECONTROLLER___C__DISPLAYCLASS21_1__REFRESHPRODUCTORMATERIALTYPE_B__0_OFFSET UNITYSDK_OFFSET(0x13F7E9D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleResolvePageController___c__DisplayClass21_1_TypeDefinitionIndex = 58813;
+	inline static constexpr unsigned int UISuibianTempleResolvePageController___c__DisplayClass21_1_TypeDefinitionIndex = 62051;
 
 	template <typename T>
 	class UISuibianTempleResolvePageController___c__DisplayClass21_1 : public ::System::Object
 	{
 	public:
 		::System::Object* CS___8__locals1; // 0x10
-		::System::Int32 i; // 0x18
-		::System::Boolean locked; // 0x1C
+		::System::Boolean locked; // 0x18
+		::System::Byte _padding0[0x3];
+		::System::Int32 i; // 0x1C
 
 		::System::Void _ctor()
 		{

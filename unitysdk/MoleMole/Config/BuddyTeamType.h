@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int BuddyTeamType_TypeDefinitionIndex = 71513;
+	inline static constexpr unsigned int BuddyTeamType_TypeDefinitionIndex = 57512;
 
 	enum class BuddyTeamType : ::System::Int32
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-#define MOLEMOLE_OPENSYNCTIPDIALOGMESSAGE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x162ECBE0)
-#define MOLEMOLE_OPENSYNCTIPDIALOGMESSAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x162ECBA0)
+#define MOLEMOLE_OPENSYNCTIPDIALOGMESSAGE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x1B5AE000)
+#define MOLEMOLE_OPENSYNCTIPDIALOGMESSAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5ADFC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int OpenSyncTipDialogMessage_TypeDefinitionIndex = 53344;
+	inline static constexpr unsigned int OpenSyncTipDialogMessage_TypeDefinitionIndex = 48415;
 
 	class OpenSyncTipDialogMessage : public ::MoleMole::DisplayMessageBase
 	{

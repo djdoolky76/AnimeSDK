@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class ConfigGachaPerformMisc; }
 
-#define MOLEMOLE_CONFIG_CONFIGGACHAPERFORMANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x16539BC0)
+#define MOLEMOLE_CONFIG_CONFIGGACHAPERFORMANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB17A60)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigGachaPerformance_TypeDefinitionIndex = 66696;
+	inline static constexpr unsigned int ConfigGachaPerformance_TypeDefinitionIndex = 54757;
 
 	class ConfigGachaPerformance : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_AI_PATHGRAPHREF__CTOR_OFFSET UNITYSDK_OFFSET(0x114B4410)
+#define NPCCROWD_AI_PATHGRAPHREF__CTOR_OFFSET UNITYSDK_OFFSET(0xC91A180)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphRef_TypeDefinitionIndex = 59282;
+	inline static constexpr unsigned int PathGraphRef_TypeDefinitionIndex = 50574;
 
 	class PathGraphRef : public ::System::Object
 	{

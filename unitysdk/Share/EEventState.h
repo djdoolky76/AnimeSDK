@@ -3,17 +3,17 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EEventState_TypeDefinitionIndex = 17148;
+	inline static constexpr unsigned int EEventState_TypeDefinitionIndex = 13020;
 
 	enum class EEventState : ::System::Int16
 	{
-		Initing = 0,
-		Finished = 5,
 		Pause = 2,
+		Running = 1,
+		Initing = 0,
+		WaitingMsg = 3,
 		Error = 6,
 		EnumCount = 7,
 		WaitingClient = 4,
-		WaitingMsg = 3,
-		Running = 1,
+		Finished = 5,
 	};
 }

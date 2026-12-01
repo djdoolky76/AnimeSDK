@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_ProtocolReConfirmElements_TypeDefinitionIndex = 20479;
+	inline static constexpr unsigned int PluginUIConstants_ProtocolReConfirmElements_TypeDefinitionIndex = 21081;
 
 	class PluginUIConstants_ProtocolReConfirmElements : public ::System::Object
 	{

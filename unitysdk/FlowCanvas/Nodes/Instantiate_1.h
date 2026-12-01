@@ -3,7 +3,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int Instantiate_1_TypeDefinitionIndex = 29221;
+	inline static constexpr unsigned int Instantiate_1_TypeDefinitionIndex = 30207;
 
 	template <typename T>
 	class Instantiate_1

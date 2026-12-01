@@ -1,0 +1,74 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/EntityHandle.h"
+#include "unitysdk/NDJMLGEEHAC.h"
+
+class HGCFGBNDBAD;
+namespace MoleMole::Config { class ConfigZipLine; }
+template <typename T> class IPPLCLPPPNI_1;
+template <typename T> class OFFOKECEPFF_1;
+
+#define HGCFGBNDBAD_NPNHOBKNLBN_DEODMJIKNFP_OFFSET UNITYSDK_OFFSET(0x19CCDF80)
+#define HGCFGBNDBAD_NPNHOBKNLBN_GMOPMGMFPEB_OFFSET UNITYSDK_OFFSET(0x19CCDF60)
+#define HGCFGBNDBAD_NPNHOBKNLBN_HCGPAPAGBPG_OFFSET UNITYSDK_OFFSET(0x19CCDF40)
+#define HGCFGBNDBAD_NPNHOBKNLBN_IPBCAPHMKHD_OFFSET UNITYSDK_OFFSET(0x19CCDF90)
+#define HGCFGBNDBAD_NPNHOBKNLBN_KIFPPHHOAPG_OFFSET UNITYSDK_OFFSET(0x19CCDF30)
+#define HGCFGBNDBAD_NPNHOBKNLBN_MACPKAJEDPI_OFFSET UNITYSDK_OFFSET(0x19CCDF50)
+#define HGCFGBNDBAD_NPNHOBKNLBN_OBPDABJMIKC_OFFSET UNITYSDK_OFFSET(0x19CCDF20)
+#define HGCFGBNDBAD_NPNHOBKNLBN_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x19CCDE10)
+#define HGCFGBNDBAD_NPNHOBKNLBN__CTOR_OFFSET UNITYSDK_OFFSET(0x19CCDC50)
+
+inline static constexpr unsigned int HGCFGBNDBAD_NPNHOBKNLBN_TypeDefinitionIndex = 41035;
+
+class HGCFGBNDBAD_NPNHOBKNLBN : public ::NDJMLGEEHAC
+{
+public:
+	::IPPLCLPPPNI_1<::MoleMole::Config::ConfigZipLine*>* _EOBDACEDKAL_k__BackingField; // 0x88
+	::HGCFGBNDBAD* _HAMHGNOIGJF_k__BackingField; // 0x90
+	::OFFOKECEPFF_1<::MoleMole::EntityHandle>* _JEFHOOLAJMP_k__BackingField; // 0x98
+
+	::System::Void _ctor(::HGCFGBNDBAD* EEBGKEBJIOD)
+	{
+		return ((::System::Void(*)(::PVOID, ::HGCFGBNDBAD*))((::PBYTE)hIl2Cpp + HGCFGBNDBAD_NPNHOBKNLBN__CTOR_OFFSET))(this, EEBGKEBJIOD);
+	}
+
+	::System::Void OnCreateProperty()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGCFGBNDBAD_NPNHOBKNLBN_ONCREATEPROPERTY_OFFSET))(this);
+	}
+
+	::IPPLCLPPPNI_1<::MoleMole::Config::ConfigZipLine*>* OBPDABJMIKC()
+	{
+		return ((::IPPLCLPPPNI_1<::MoleMole::Config::ConfigZipLine*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + HGCFGBNDBAD_NPNHOBKNLBN_OBPDABJMIKC_OFFSET))(this);
+	}
+
+	::System::Void KIFPPHHOAPG(::HGCFGBNDBAD* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::HGCFGBNDBAD*))((::PBYTE)hIl2Cpp + HGCFGBNDBAD_NPNHOBKNLBN_KIFPPHHOAPG_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::HGCFGBNDBAD* HCGPAPAGBPG()
+	{
+		return ((::HGCFGBNDBAD*(*)(::PVOID))((::PBYTE)hIl2Cpp + HGCFGBNDBAD_NPNHOBKNLBN_HCGPAPAGBPG_OFFSET))(this);
+	}
+
+	::System::Void MACPKAJEDPI(::IPPLCLPPPNI_1<::MoleMole::Config::ConfigZipLine*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::IPPLCLPPPNI_1<::MoleMole::Config::ConfigZipLine*>*))((::PBYTE)hIl2Cpp + HGCFGBNDBAD_NPNHOBKNLBN_MACPKAJEDPI_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::MoleMole::Config::ConfigZipLine* GMOPMGMFPEB()
+	{
+		return ((::MoleMole::Config::ConfigZipLine*(*)(::PVOID))((::PBYTE)hIl2Cpp + HGCFGBNDBAD_NPNHOBKNLBN_GMOPMGMFPEB_OFFSET))(this);
+	}
+
+	::OFFOKECEPFF_1<::MoleMole::EntityHandle>* DEODMJIKNFP()
+	{
+		return ((::OFFOKECEPFF_1<::MoleMole::EntityHandle>*(*)(::PVOID))((::PBYTE)hIl2Cpp + HGCFGBNDBAD_NPNHOBKNLBN_DEODMJIKNFP_OFFSET))(this);
+	}
+
+	::System::Void IPBCAPHMKHD(::OFFOKECEPFF_1<::MoleMole::EntityHandle>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::MoleMole::EntityHandle>*))((::PBYTE)hIl2Cpp + HGCFGBNDBAD_NPNHOBKNLBN_IPBCAPHMKHD_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

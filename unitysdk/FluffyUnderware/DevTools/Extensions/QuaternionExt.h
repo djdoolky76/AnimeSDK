@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 
-#define FLUFFYUNDERWARE_DEVTOOLS_EXTENSIONS_QUATERNIONEXT_DIFFERENTORIENTATION_OFFSET UNITYSDK_OFFSET(0x1ED5C670)
-#define FLUFFYUNDERWARE_DEVTOOLS_EXTENSIONS_QUATERNIONEXT_SAMEORIENTATION_OFFSET UNITYSDK_OFFSET(0x1ED5C620)
+#define FLUFFYUNDERWARE_DEVTOOLS_EXTENSIONS_QUATERNIONEXT_DIFFERENTORIENTATION_OFFSET UNITYSDK_OFFSET(0x204D5850)
+#define FLUFFYUNDERWARE_DEVTOOLS_EXTENSIONS_QUATERNIONEXT_SAMEORIENTATION_OFFSET UNITYSDK_OFFSET(0x204D5800)
 
 namespace FluffyUnderware::DevTools::Extensions
 {
-	inline static constexpr unsigned int QuaternionExt_TypeDefinitionIndex = 28445;
+	inline static constexpr unsigned int QuaternionExt_TypeDefinitionIndex = 29341;
 
 	class QuaternionExt : public ::System::Object
 	{

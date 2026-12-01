@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MarcelShape_TypeDefinitionIndex = 72416;
+	inline static constexpr unsigned int MarcelShape_TypeDefinitionIndex = 70759;
 
 	enum class MarcelShape : ::System::Int32
 	{

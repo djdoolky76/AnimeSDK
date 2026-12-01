@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MonoUIBtnScaleAnim_AnimState_TypeDefinitionIndex = 55356;
+inline static constexpr unsigned int MonoUIBtnScaleAnim_AnimState_TypeDefinitionIndex = 46494;
 
 enum class MonoUIBtnScaleAnim_AnimState : ::System::Int32
 {

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int DeviceType_TypeDefinitionIndex = 5404;
+	inline static constexpr unsigned int DeviceType_TypeDefinitionIndex = 5406;
 
 	enum class DeviceType : ::System::Int32
 	{

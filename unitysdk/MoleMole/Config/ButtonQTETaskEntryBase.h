@@ -8,11 +8,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_BUTTONQTETASKENTRYBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1652BD30)
+#define MOLEMOLE_CONFIG_BUTTONQTETASKENTRYBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB09710)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ButtonQTETaskEntryBase_TypeDefinitionIndex = 54711;
+	inline static constexpr unsigned int ButtonQTETaskEntryBase_TypeDefinitionIndex = 94682;
 
 	class ButtonQTETaskEntryBase : public ::MoleMole::Config::RealtimeQTETaskEntryBase
 	{

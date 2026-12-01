@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int InlinedArray_1_TypeDefinitionIndex = 32116;
+	inline static constexpr unsigned int InlinedArray_1_TypeDefinitionIndex = 33024;
 
 	template <typename T>
 	struct alignas(8) InlinedArray_1

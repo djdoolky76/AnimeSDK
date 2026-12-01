@@ -6,19 +6,19 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGUIMAINPAGESHOWSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x103E4380)
+#define MOLEMOLE_CONFIGUIMAINPAGESHOWSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC5E090)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIMainPageShowSetting_TypeDefinitionIndex = 40029;
+	inline static constexpr unsigned int ConfigUIMainPageShowSetting_TypeDefinitionIndex = 50718;
 
 	class ConfigUIMainPageShowSetting : public ::System::Object
 	{
 	public:
 		::System::String* AnimationClipPath; // 0x10
-		::System::String* AnimatorControllerPath; // 0x18
-		::System::String* TimelinePrefabPath; // 0x20
-		::System::String* MainPagePrefabPath; // 0x28
+		::System::String* TimelinePrefabPath; // 0x18
+		::System::String* MainPagePrefabPath; // 0x20
+		::System::String* AnimatorControllerPath; // 0x28
 		::MoleMole::ConfigUIMainPageShowSetting_PerformType CameraPerformType; // 0x30
 		::UnityEngine::Vector2 CameraClippingPlanes; // 0x34
 

@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class BBPKFLDHCHF;
+class JJJGAICFKMK;
+class OIDKPOOOIDL;
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+template <typename T> class FGECAKKPBKN_1;
+
+#define FHEPJKPOENO_BEADAMHKOPN_OFFSET UNITYSDK_OFFSET(0x1775C360)
+#define FHEPJKPOENO_COMPFEJFPFK_OFFSET UNITYSDK_OFFSET(0x1775BFE0)
+#define FHEPJKPOENO_DDIGBPNLHBD_OFFSET UNITYSDK_OFFSET(0x1775BFA0)
+#define FHEPJKPOENO_FIHJPOOPCIM_OFFSET UNITYSDK_OFFSET(0x1775BA90)
+#define FHEPJKPOENO_GBNOJMACGJD_OFFSET UNITYSDK_OFFSET(0x1775BD70)
+#define FHEPJKPOENO_JBNKCGDEFFK_OFFSET UNITYSDK_OFFSET(0x1775C040)
+#define FHEPJKPOENO_MJPNJNDNLIE_OFFSET UNITYSDK_OFFSET(0x1775B9A0)
+#define FHEPJKPOENO__CTOR_OFFSET UNITYSDK_OFFSET(0x1775B8A0)
+
+inline static constexpr unsigned int FHEPJKPOENO_TypeDefinitionIndex = 42273;
+
+class FHEPJKPOENO
+{
+public:
+	::System::Collections::Generic::Dictionary_2<::System::UInt32, ::BBPKFLDHCHF*>* IFLJMFDEJGC; // 0x28
+
+	::System::Void _ctor(::JJJGAICFKMK* EEGDMDMKKDP, ::FGECAKKPBKN_1<::OIDKPOOOIDL*>* OHIJDEJJFNK)
+	{
+		return ((::System::Void(*)(::PVOID, ::JJJGAICFKMK*, ::FGECAKKPBKN_1<::OIDKPOOOIDL*>*))((::PBYTE)hIl2Cpp + FHEPJKPOENO__CTOR_OFFSET))(this, EEGDMDMKKDP, OHIJDEJJFNK);
+	}
+
+	::System::Void MJPNJNDNLIE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FHEPJKPOENO_MJPNJNDNLIE_OFFSET))(this);
+	}
+
+	::System::Int32 FIHJPOOPCIM()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FHEPJKPOENO_FIHJPOOPCIM_OFFSET))(this);
+	}
+
+	::System::Int32 GBNOJMACGJD()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FHEPJKPOENO_GBNOJMACGJD_OFFSET))(this);
+	}
+
+	::System::Void DDIGBPNLHBD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FHEPJKPOENO_DDIGBPNLHBD_OFFSET))(this);
+	}
+
+	::OIDKPOOOIDL* COMPFEJFPFK(::System::UInt32 KFJPHHCHFPG)
+	{
+		return ((::OIDKPOOOIDL*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + FHEPJKPOENO_COMPFEJFPFK_OFFSET))(this, KFJPHHCHFPG);
+	}
+
+	::OIDKPOOOIDL* BEADAMHKOPN(::System::Int32 FODGNJGALPB)
+	{
+		return ((::OIDKPOOOIDL*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + FHEPJKPOENO_BEADAMHKOPN_OFFSET))(this, FODGNJGALPB);
+	}
+
+	::BBPKFLDHCHF* JBNKCGDEFFK(::System::UInt32 KFJPHHCHFPG)
+	{
+		return ((::BBPKFLDHCHF*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + FHEPJKPOENO_JBNKCGDEFFK_OFFSET))(this, KFJPHHCHFPG);
+	}
+};

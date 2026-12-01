@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_COLLECTIONS_LISTDICTIONARYINTERNAL_DICTIONARYNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E257400)
+#define SYSTEM_COLLECTIONS_LISTDICTIONARYINTERNAL_DICTIONARYNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F828E20)
 
 namespace System::Collections
 {
@@ -12,8 +12,8 @@ namespace System::Collections
 	{
 	public:
 		::System::Collections::ListDictionaryInternal_DictionaryNode* next; // 0x10
-		::System::Object* key; // 0x18
-		::System::Object* value; // 0x20
+		::System::Object* value; // 0x18
+		::System::Object* key; // 0x20
 
 		::System::Void _ctor()
 		{

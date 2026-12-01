@@ -5,21 +5,21 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMSPEEDCURVEACTION_EXECUTE_OFFSET UNITYSDK_OFFSET(0x192AD9E0)
-#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMSPEEDCURVEACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x192ADBB0)
+#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMSPEEDCURVEACTION_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1BCACE40)
+#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMSPEEDCURVEACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCAD030)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSurfGameItemSpeedCurveAction_TypeDefinitionIndex = 65562;
+	inline static constexpr unsigned int ConfigSurfGameItemSpeedCurveAction_TypeDefinitionIndex = 46558;
 
 	class ConfigSurfGameItemSpeedCurveAction : public ::MoleMole::Config::ConfigSurfGameItemAction
 	{
 	public:
 		::UnityEngine::AnimationCurve* SpeedCurve; // 0x10
 		::System::Single MinSpeed; // 0x18
-		::System::Single MaxSpeed; // 0x1C
-		::MoleMole::Config::ConfigSurfGameItemSpeedCurveType SpeedCurveType; // 0x20
-		::System::Single Duration; // 0x24
+		::System::Single Duration; // 0x1C
+		::System::Single MaxSpeed; // 0x20
+		::MoleMole::Config::ConfigSurfGameItemSpeedCurveType SpeedCurveType; // 0x24
 
 		::System::Void _ctor()
 		{

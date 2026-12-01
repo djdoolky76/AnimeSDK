@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/AkTriggerBase.h"
 
-#define AKTRIGGERENABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x2004C930)
+#define AKTRIGGERENABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x217C4EA0)
 
-inline static constexpr unsigned int AkTriggerEnable_TypeDefinitionIndex = 33368;
+inline static constexpr unsigned int AkTriggerEnable_TypeDefinitionIndex = 34276;
 
 class AkTriggerEnable : public ::AkTriggerBase
 {

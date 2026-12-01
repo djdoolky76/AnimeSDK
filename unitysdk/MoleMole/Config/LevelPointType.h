@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LevelPointType_TypeDefinitionIndex = 50837;
+	inline static constexpr unsigned int LevelPointType_TypeDefinitionIndex = 86835;
 
 	enum class LevelPointType : ::System::Int32
 	{

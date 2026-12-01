@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/GroupTrack.h"
 
-#define MOLEMOLE_TIMELINE_ZNET_ZNETCACHEGROUPTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x19F62960)
+#define MOLEMOLE_TIMELINE_ZNET_ZNETCACHEGROUPTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2E3EF0)
 
 namespace MoleMole::Timeline::ZNet
 {
-	inline static constexpr unsigned int ZNetCacheGroupTrack_TypeDefinitionIndex = 84993;
+	inline static constexpr unsigned int ZNetCacheGroupTrack_TypeDefinitionIndex = 56690;
 
 	class ZNetCacheGroupTrack : public ::UnityEngine::Timeline::GroupTrack
 	{

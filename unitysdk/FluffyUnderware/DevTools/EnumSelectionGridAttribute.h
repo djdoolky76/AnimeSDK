@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_ENUMSELECTIONGRIDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5A340)
+#define FLUFFYUNDERWARE_DEVTOOLS_ENUMSELECTIONGRIDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D3520)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int EnumSelectionGridAttribute_TypeDefinitionIndex = 28412;
+	inline static constexpr unsigned int EnumSelectionGridAttribute_TypeDefinitionIndex = 29308;
 
 	class EnumSelectionGridAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{

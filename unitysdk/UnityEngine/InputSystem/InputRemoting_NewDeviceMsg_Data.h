@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputRemoting_NewDeviceMsg_Data_TypeDefinitionIndex = 31724;
+	inline static constexpr unsigned int InputRemoting_NewDeviceMsg_Data_TypeDefinitionIndex = 32632;
 
 	struct alignas(8) InputRemoting_NewDeviceMsg_Data
 	{

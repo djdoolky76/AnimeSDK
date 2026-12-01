@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_GameParameters_TypeDefinitionIndex = 35220;
+	inline static constexpr unsigned int MHYSDKC_GameParameters_TypeDefinitionIndex = 36128;
 
 	class MHYSDKC_GameParameters : public ::System::Object
 	{

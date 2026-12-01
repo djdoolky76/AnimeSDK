@@ -1,38 +1,38 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MNCIGAHEFLF.h"
+#include "unitysdk/AENNNMLDLOF.h"
+#include "unitysdk/GOINFCFLKBE.h"
 #include "unitysdk/MoleMole/ScrollViewItemWidgetController.h"
-#include "unitysdk/OKKIMONLGJD.h"
-#include "unitysdk/LIBOIKJGAIH.h"
+#include "unitysdk/GFFJFFCMDGN.h"
 #include "unitysdk/MoleMole/InputActionEvent.h"
 
-class IBIBHALFHCD;
+class HMKJKADCNIC;
 namespace MoleMole { class MonoGamepadModule; }
 namespace MoleMole { class UIControlReference; }
 namespace MoleMole { class UIZenkovPresetsRowWidgetController_Data; }
 namespace System { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_GETMONOGAMEPADMODULE_OFFSET UNITYSDK_OFFSET(0x14E4C130)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_HASDATA_OFFSET UNITYSDK_OFFSET(0x14E4AF40)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_OGMPOGIHBIK_OFFSET UNITYSDK_OFFSET(0x14E4AED0)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x14E4ABF0)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONGAMEPADMODULESELECTINDEX_OFFSET UNITYSDK_OFFSET(0x14E4B0D0)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONGAMEPADMODULETRYOVERRIDENAVIGATETARGET_OFFSET UNITYSDK_OFFSET(0x14E4B260)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONINPUTACTION_OFFSET UNITYSDK_OFFSET(0x14E4C010)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x14E4AC90)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_REFRESHVIEW_OFFSET UNITYSDK_OFFSET(0x14E4AD50)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_SETCHECKBTNACTIVE_OFFSET UNITYSDK_OFFSET(0x14E4C080)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x14E4C1D0)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x14E4C1E0)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONGAMEPADMODULESELECTINDEX_OFFSET UNITYSDK_OFFSET(0x14E4C280)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONGAMEPADMODULETRYOVERRIDENAVIGATETARGET_OFFSET UNITYSDK_OFFSET(0x14E4C330)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONINPUTACTION_OFFSET UNITYSDK_OFFSET(0x14E4C410)
-#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x14E4C440)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x16AA5070)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_GETMONOGAMEPADMODULE_OFFSET UNITYSDK_OFFSET(0x16AA62D0)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_HASDATA_OFFSET UNITYSDK_OFFSET(0x16AA50E0)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x16AA4D90)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONGAMEPADMODULESELECTINDEX_OFFSET UNITYSDK_OFFSET(0x16AA5270)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONGAMEPADMODULETRYOVERRIDENAVIGATETARGET_OFFSET UNITYSDK_OFFSET(0x16AA5400)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONINPUTACTION_OFFSET UNITYSDK_OFFSET(0x16AA61B0)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x16AA4E30)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_REFRESHVIEW_OFFSET UNITYSDK_OFFSET(0x16AA4EF0)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_SETCHECKBTNACTIVE_OFFSET UNITYSDK_OFFSET(0x16AA6220)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x16AA6370)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x16AA6380)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONGAMEPADMODULESELECTINDEX_OFFSET UNITYSDK_OFFSET(0x16AA6420)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONGAMEPADMODULETRYOVERRIDENAVIGATETARGET_OFFSET UNITYSDK_OFFSET(0x16AA64D0)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONINPUTACTION_OFFSET UNITYSDK_OFFSET(0x16AA65B0)
+#define MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x16AA65E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovPresetsRowWidgetController_TypeDefinitionIndex = 75496;
+	inline static constexpr unsigned int UIZenkovPresetsRowWidgetController_TypeDefinitionIndex = 83420;
 
 	class UIZenkovPresetsRowWidgetController : public ::MoleMole::ScrollViewItemWidgetController
 	{
@@ -42,9 +42,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnCreateViewModel(::LIBOIKJGAIH& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
 		{
-			return ((::System::Void(*)(::PVOID, ::LIBOIKJGAIH&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
 		}
 
 		::System::Void OnScrollItemUpdate(::System::Int32 index, ::System::Object* data, ::System::Boolean init)
@@ -62,14 +62,14 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_HASDATA_OFFSET))(this);
 		}
 
-		::System::Void OnGamepadModuleSelectIndex(::MoleMole::MonoGamepadModule* gamepadModule, ::System::Int32 index, ::UnityEngine::Transform* trans, ::OKKIMONLGJD result)
+		::System::Void OnGamepadModuleSelectIndex(::MoleMole::MonoGamepadModule* gamepadModule, ::System::Int32 index, ::UnityEngine::Transform* trans, ::GOINFCFLKBE result)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::System::Int32, ::UnityEngine::Transform*, ::OKKIMONLGJD))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONGAMEPADMODULESELECTINDEX_OFFSET))(this, gamepadModule, index, trans, result);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::System::Int32, ::UnityEngine::Transform*, ::GOINFCFLKBE))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONGAMEPADMODULESELECTINDEX_OFFSET))(this, gamepadModule, index, trans, result);
 		}
 
-		::MoleMole::MonoGamepadModule* OnGamepadModuleTryOverrideNavigateTarget(::MoleMole::MonoGamepadModule* gamepadModule, ::MoleMole::MonoGamepadModule* navTarget, ::MNCIGAHEFLF navDir, ::MoleMole::InputActionEvent inputEvent)
+		::MoleMole::MonoGamepadModule* OnGamepadModuleTryOverrideNavigateTarget(::MoleMole::MonoGamepadModule* gamepadModule, ::MoleMole::MonoGamepadModule* navTarget, ::AENNNMLDLOF navDir, ::MoleMole::InputActionEvent inputEvent)
 		{
-			return ((::MoleMole::MonoGamepadModule*(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::MoleMole::MonoGamepadModule*, ::MNCIGAHEFLF, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONGAMEPADMODULETRYOVERRIDENAVIGATETARGET_OFFSET))(this, gamepadModule, navTarget, navDir, inputEvent);
+			return ((::MoleMole::MonoGamepadModule*(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::MoleMole::MonoGamepadModule*, ::AENNNMLDLOF, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ONGAMEPADMODULETRYOVERRIDENAVIGATETARGET_OFFSET))(this, gamepadModule, navTarget, navDir, inputEvent);
 		}
 
 		::System::Boolean OnInputAction(::MoleMole::InputActionEvent inputAction)
@@ -87,19 +87,19 @@ namespace MoleMole
 			return ((::MoleMole::MonoGamepadModule*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_GETMONOGAMEPADMODULE_OFFSET))(this);
 		}
 
-		::System::Void __base_OnCreateViewModel(::LIBOIKJGAIH& P0, ::MoleMole::UIControlReference* P1)
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::LIBOIKJGAIH&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
 		}
 
-		::System::Void __base_OnGamepadModuleSelectIndex(::MoleMole::MonoGamepadModule* P0, ::System::Int32 P1, ::UnityEngine::Transform* P2, ::OKKIMONLGJD P3)
+		::System::Void __base_OnGamepadModuleSelectIndex(::MoleMole::MonoGamepadModule* P0, ::System::Int32 P1, ::UnityEngine::Transform* P2, ::GOINFCFLKBE P3)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::System::Int32, ::UnityEngine::Transform*, ::OKKIMONLGJD))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONGAMEPADMODULESELECTINDEX_OFFSET))(this, P0, P1, P2, P3);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::System::Int32, ::UnityEngine::Transform*, ::GOINFCFLKBE))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONGAMEPADMODULESELECTINDEX_OFFSET))(this, P0, P1, P2, P3);
 		}
 
-		::MoleMole::MonoGamepadModule* __base_OnGamepadModuleTryOverrideNavigateTarget(::MoleMole::MonoGamepadModule* P0, ::MoleMole::MonoGamepadModule* P1, ::MNCIGAHEFLF P2, ::MoleMole::InputActionEvent P3)
+		::MoleMole::MonoGamepadModule* __base_OnGamepadModuleTryOverrideNavigateTarget(::MoleMole::MonoGamepadModule* P0, ::MoleMole::MonoGamepadModule* P1, ::AENNNMLDLOF P2, ::MoleMole::InputActionEvent P3)
 		{
-			return ((::MoleMole::MonoGamepadModule*(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::MoleMole::MonoGamepadModule*, ::MNCIGAHEFLF, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONGAMEPADMODULETRYOVERRIDENAVIGATETARGET_OFFSET))(this, P0, P1, P2, P3);
+			return ((::MoleMole::MonoGamepadModule*(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::MoleMole::MonoGamepadModule*, ::AENNNMLDLOF, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONGAMEPADMODULETRYOVERRIDENAVIGATETARGET_OFFSET))(this, P0, P1, P2, P3);
 		}
 
 		::System::Boolean __base_OnInputAction(::MoleMole::InputActionEvent P0)
@@ -112,9 +112,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET))(this, P0, P1, P2);
 		}
 
-		::IBIBHALFHCD* OGMPOGIHBIK()
+		::HMKJKADCNIC* ALEDLFCFHEK()
 		{
-			return ((::IBIBHALFHCD*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_OGMPOGIHBIK_OFFSET))(this);
+			return ((::HMKJKADCNIC*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVPRESETSROWWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET))(this);
 		}
 	};
 }

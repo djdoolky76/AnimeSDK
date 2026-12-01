@@ -6,11 +6,11 @@
 namespace MoleMole::Config { class ConfigUISimpleParkourGame_SerializableJudgmentConfig; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGUISIMPLEPARKOURGAME_SIMPLEPARKOURGLOBALCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6DC800)
+#define MOLEMOLE_CONFIG_CONFIGUISIMPLEPARKOURGAME_SIMPLEPARKOURGLOBALCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA53A60)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigUISimpleParkourGame_SimpleParkourGlobalConfig_TypeDefinitionIndex = 64081;
+	inline static constexpr unsigned int ConfigUISimpleParkourGame_SimpleParkourGlobalConfig_TypeDefinitionIndex = 88694;
 
 	class ConfigUISimpleParkourGame_SimpleParkourGlobalConfig : public ::System::Object
 	{

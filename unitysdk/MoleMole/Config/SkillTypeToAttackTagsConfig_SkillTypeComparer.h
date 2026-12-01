@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Config/EntitySkillType.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_CONFIG_SKILLTYPETOATTACKTAGSCONFIG_SKILLTYPECOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x785590)
-#define MOLEMOLE_CONFIG_SKILLTYPETOATTACKTAGSCONFIG_SKILLTYPECOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x785540)
+#define MOLEMOLE_CONFIG_SKILLTYPETOATTACKTAGSCONFIG_SKILLTYPECOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x827D40)
+#define MOLEMOLE_CONFIG_SKILLTYPETOATTACKTAGSCONFIG_SKILLTYPECOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x827CF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SkillTypeToAttackTagsConfig_SkillTypeComparer_TypeDefinitionIndex = 55495;
+	inline static constexpr unsigned int SkillTypeToAttackTagsConfig_SkillTypeComparer_TypeDefinitionIndex = 74246;
 
 	struct alignas(4) SkillTypeToAttackTagsConfig_SkillTypeComparer
 	{

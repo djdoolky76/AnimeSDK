@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKFIELDSSPLITELINEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5DF050)
+#define BEHAVIORDESIGNER_RUNTIME_TASKFIELDSSPLITELINEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20CC64D0)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int TaskFieldsSpliteLineAttribute_TypeDefinitionIndex = 33393;
+	inline static constexpr unsigned int TaskFieldsSpliteLineAttribute_TypeDefinitionIndex = 34301;
 
 	class TaskFieldsSpliteLineAttribute : public ::System::Attribute
 	{

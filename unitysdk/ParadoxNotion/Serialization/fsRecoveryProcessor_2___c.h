@@ -9,7 +9,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace ParadoxNotion::Serialization
 {
-	inline static constexpr unsigned int fsRecoveryProcessor_2___c_TypeDefinitionIndex = 30075;
+	inline static constexpr unsigned int fsRecoveryProcessor_2___c_TypeDefinitionIndex = 30939;
 
 	template <typename T1, typename T2>
 	class fsRecoveryProcessor_2___c : public ::System::Object

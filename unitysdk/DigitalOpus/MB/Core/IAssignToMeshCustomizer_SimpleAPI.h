@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int IAssignToMeshCustomizer_SimpleAPI_TypeDefinitionIndex = 96280;
+	inline static constexpr unsigned int IAssignToMeshCustomizer_SimpleAPI_TypeDefinitionIndex = 100326;
 
 	class IAssignToMeshCustomizer_SimpleAPI
 	{

@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IEqualsFunc_1_TypeDefinitionIndex = 8840;
+	inline static constexpr unsigned int IEqualsFunc_1_TypeDefinitionIndex = 8927;
 
 	template <typename T>
 	class IEqualsFunc_1

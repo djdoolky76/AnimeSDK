@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONORUNTIMEGENERATECOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x14B014F0)
+#define MOLEMOLE_MONORUNTIMEGENERATECOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x13D26E90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoRuntimeGenerateCollider_TypeDefinitionIndex = 57500;
+	inline static constexpr unsigned int MonoRuntimeGenerateCollider_TypeDefinitionIndex = 45807;
 
 	class MonoRuntimeGenerateCollider : public ::UnityEngine::MonoBehaviour
 	{

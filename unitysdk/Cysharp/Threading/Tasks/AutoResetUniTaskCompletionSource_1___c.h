@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int AutoResetUniTaskCompletionSource_1___c_TypeDefinitionIndex = 31354;
+	inline static constexpr unsigned int AutoResetUniTaskCompletionSource_1___c_TypeDefinitionIndex = 32263;
 
 	template <typename T>
 	class AutoResetUniTaskCompletionSource_1___c : public ::System::Object

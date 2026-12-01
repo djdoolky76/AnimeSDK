@@ -5,12 +5,12 @@
 
 namespace NPCCrowd::AI { class NPCPoolConfig; }
 
-#define NPCCROWD_AI_POPULATIONRUNTIME___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x172C0650)
-#define NPCCROWD_AI_POPULATIONRUNTIME___C__DISPLAYCLASS49_0__INITIALIZE_B__0_OFFSET UNITYSDK_OFFSET(0x172C0660)
+#define NPCCROWD_AI_POPULATIONRUNTIME___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1088A2E0)
+#define NPCCROWD_AI_POPULATIONRUNTIME___C__DISPLAYCLASS49_0__INITIALIZE_B__0_OFFSET UNITYSDK_OFFSET(0x1088A2F0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PopulationRuntime___c__DisplayClass49_0_TypeDefinitionIndex = 57564;
+	inline static constexpr unsigned int PopulationRuntime___c__DisplayClass49_0_TypeDefinitionIndex = 48810;
 
 	class PopulationRuntime___c__DisplayClass49_0 : public ::System::Object
 	{

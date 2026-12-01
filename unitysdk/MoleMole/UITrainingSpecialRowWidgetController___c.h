@@ -5,24 +5,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UITRAININGSPECIALROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13E74880)
-#define MOLEMOLE_UITRAININGSPECIALROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13E748C0)
-#define MOLEMOLE_UITRAININGSPECIALROWWIDGETCONTROLLER___C__ENTERSPECIALTRAINING_B__4_2_OFFSET UNITYSDK_OFFSET(0x13E748D0)
+#define MOLEMOLE_UITRAININGSPECIALROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A88B9E0)
+#define MOLEMOLE_UITRAININGSPECIALROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A88BA20)
+#define MOLEMOLE_UITRAININGSPECIALROWWIDGETCONTROLLER___C__ENTERSPECIALTRAINING_B__4_2_OFFSET UNITYSDK_OFFSET(0x1A88BA30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITrainingSpecialRowWidgetController___c_TypeDefinitionIndex = 54290;
+	inline static constexpr unsigned int UITrainingSpecialRowWidgetController___c_TypeDefinitionIndex = 68238;
 
 	class UITrainingSpecialRowWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UITrainingSpecialRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x47360);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UITrainingSpecialRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4C0E0);
 		}
 		static ::System::Func_2<::System::Int32, ::System::String*>** StaticGet___9__4_2()
 		{
-			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UITrainingSpecialRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x47368);
+			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UITrainingSpecialRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4C0E8);
 		}
 
 		static ::System::Void _cctor()

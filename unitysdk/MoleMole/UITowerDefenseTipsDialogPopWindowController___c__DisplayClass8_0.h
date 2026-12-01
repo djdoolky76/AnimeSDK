@@ -5,18 +5,18 @@
 namespace MoleMole { class UITowerDefenseTipsDialogPopWindowController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UITOWERDEFENSETIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x188E7C10)
-#define MOLEMOLE_UITOWERDEFENSETIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__REFRESHBUDDY_B__0_OFFSET UNITYSDK_OFFSET(0x188E7C20)
+#define MOLEMOLE_UITOWERDEFENSETIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x171BADF0)
+#define MOLEMOLE_UITOWERDEFENSETIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__REFRESHBUDDY_B__0_OFFSET UNITYSDK_OFFSET(0x171BAE00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITowerDefenseTipsDialogPopWindowController___c__DisplayClass8_0_TypeDefinitionIndex = 68860;
+	inline static constexpr unsigned int UITowerDefenseTipsDialogPopWindowController___c__DisplayClass8_0_TypeDefinitionIndex = 73654;
 
 	class UITowerDefenseTipsDialogPopWindowController___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UITowerDefenseTipsDialogPopWindowController* __4__this; // 0x10
-		::System::Action* callback; // 0x18
+		::System::Action* callback; // 0x10
+		::MoleMole::UITowerDefenseTipsDialogPopWindowController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

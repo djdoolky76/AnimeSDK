@@ -5,12 +5,12 @@
 
 namespace FlowCanvas { class FlowOutput; }
 
-#define FLOWCANVAS_NODES_DUMMY___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C6A80)
-#define FLOWCANVAS_NODES_DUMMY___C__DISPLAYCLASS2_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1E9C6A90)
+#define FLOWCANVAS_NODES_DUMMY___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x200F64A0)
+#define FLOWCANVAS_NODES_DUMMY___C__DISPLAYCLASS2_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x200F64B0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int Dummy___c__DisplayClass2_0_TypeDefinitionIndex = 29814;
+	inline static constexpr unsigned int Dummy___c__DisplayClass2_0_TypeDefinitionIndex = 30540;
 
 	class Dummy___c__DisplayClass2_0 : public ::System::Object
 	{

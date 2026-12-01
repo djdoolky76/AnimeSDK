@@ -7,7 +7,7 @@
 
 namespace UnityEngine::Experimental::GlobalIllumination
 {
-	inline static constexpr unsigned int DirectionalLight_TypeDefinitionIndex = 6331;
+	inline static constexpr unsigned int DirectionalLight_TypeDefinitionIndex = 6334;
 
 	struct alignas(4) DirectionalLight
 	{

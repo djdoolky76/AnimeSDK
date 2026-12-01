@@ -1,12 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/AssetRequestHandle.h"
+#include "unitysdk/NDJOJFEBDBM.h"
 #include "unitysdk/NPCCrowd/NPCCrowdModuleMainSystem_EModulePreloadPhase.h"
-#include "unitysdk/OAOOLPCNHKA.h"
 
 namespace NPCCrowd { class NPCCrowdModuleManagerBase; }
 namespace NPCCrowd { class NPCCrowdModuleSubSystemBase; }
 namespace NPCCrowd { class NPCCrowdNativeDataManager; }
+namespace NPCCrowd::Lod { class NPCCrowdPlayerAgent; }
 namespace Nap::NapECS { class EcsFilter; }
 namespace Nap::NapECS { class EcsWorld; }
 namespace System { class Action; }
@@ -17,123 +18,125 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Object; }
 
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0xFD32C40)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_DISABLEMODULE_OFFSET UNITYSDK_OFFSET(0xFD32FE0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ENABLEMODULE_OFFSET UNITYSDK_OFFSET(0xFD32F60)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ENABLESYSTEM_OFFSET UNITYSDK_OFFSET(0xFD35B10)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_END_OFFSET UNITYSDK_OFFSET(0xFD33090)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_GETISPRELOADFINISHED_OFFSET UNITYSDK_OFFSET(0xFD31BB0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_GET_BISLOADEDASSETS_OFFSET UNITYSDK_OFFSET(0xFD30450)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_GET_ENABLEASYNCFLUSHGPUREADBACKBONEDATA_OFFSET UNITYSDK_OFFSET(0xFD30390)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_GET_OFFSET UNITYSDK_OFFSET(0xFD16E00)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xFD34950)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_LOADALLCONFIGDATAASYNC_OFFSET UNITYSDK_OFFSET(0xFD31000)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xFD35790)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONEARLYUPDATE_OFFSET UNITYSDK_OFFSET(0xFD33620)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONNPCCROWDTICKPAUSE_OFFSET UNITYSDK_OFFSET(0xFD356F0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONNPCCROWDTICKRESUME_OFFSET UNITYSDK_OFFSET(0xFD35740)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONPOSTSIMULATIONUPDATE_OFFSET UNITYSDK_OFFSET(0xFD35370)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONPRELOADFINISHEDCHECK_OFFSET UNITYSDK_OFFSET(0xFD31A10)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONPRELOADFINISHED_OFFSET UNITYSDK_OFFSET(0xFD31DD0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONPREUPDATE_OFFSET UNITYSDK_OFFSET(0xFD33920)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_POSTLATEUPDATE_OFFSET UNITYSDK_OFFSET(0xFD35000)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_POSTUPDATE_OFFSET UNITYSDK_OFFSET(0xFD343B0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_PRELOADASSETS_OFFSET UNITYSDK_OFFSET(0xFD31090)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0xFD30F10)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_SETSTREAMINGABILITYTICKENABLE_OFFSET UNITYSDK_OFFSET(0xFD32BC0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_SETTICKPAUSESTATE_OFFSET UNITYSDK_OFFSET(0xFD32620)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_SET_ENABLEASYNCFLUSHGPUREADBACKBONEDATA_OFFSET UNITYSDK_OFFSET(0xFD303F0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_START_OFFSET UNITYSDK_OFFSET(0xFD32030)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_UPDATE_OFFSET UNITYSDK_OFFSET(0xFD33E50)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0xFD35B90)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0xFD304B0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0xFD35BB0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xFD35C40)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xFD35CD0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_POSTLATEUPDATE_OFFSET UNITYSDK_OFFSET(0xFD35D60)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_START_OFFSET UNITYSDK_OFFSET(0xFD35DF0)
-#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_UPDATE_OFFSET UNITYSDK_OFFSET(0xFD35E80)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0x120445E0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_DISABLEMODULE_OFFSET UNITYSDK_OFFSET(0x12044970)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ENABLEMODULE_OFFSET UNITYSDK_OFFSET(0x120448F0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ENABLESYSTEM_OFFSET UNITYSDK_OFFSET(0x12047560)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_END_OFFSET UNITYSDK_OFFSET(0x12044A20)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_GETISPRELOADFINISHED_OFFSET UNITYSDK_OFFSET(0x12043540)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_GET_BISLOADEDASSETS_OFFSET UNITYSDK_OFFSET(0x12041CE0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_GET_ENABLEASYNCFLUSHGPUREADBACKBONEDATA_OFFSET UNITYSDK_OFFSET(0x12041C20)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_GET_OFFSET UNITYSDK_OFFSET(0x12028220)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x12046380)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_LOADALLCONFIGDATAASYNC_OFFSET UNITYSDK_OFFSET(0x12042960)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x120471B0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONEARLYUPDATE_OFFSET UNITYSDK_OFFSET(0x12044FC0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONNPCCROWDTICKPAUSE_OFFSET UNITYSDK_OFFSET(0x12047110)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONNPCCROWDTICKRESUME_OFFSET UNITYSDK_OFFSET(0x12047160)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONPOSTSIMULATIONUPDATE_OFFSET UNITYSDK_OFFSET(0x12046DA0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONPRELOADFINISHEDCHECK_OFFSET UNITYSDK_OFFSET(0x120433A0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONPRELOADFINISHED_OFFSET UNITYSDK_OFFSET(0x12043760)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_ONPREUPDATE_OFFSET UNITYSDK_OFFSET(0x120452C0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_POSTLATEUPDATE_OFFSET UNITYSDK_OFFSET(0x12046A30)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_POSTUPDATE_OFFSET UNITYSDK_OFFSET(0x12045DE0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_PRELOADASSETS_OFFSET UNITYSDK_OFFSET(0x120429F0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x12042870)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_SETSTREAMINGABILITYTICKENABLE_OFFSET UNITYSDK_OFFSET(0x1201C930)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_SETTICKPAUSESTATE_OFFSET UNITYSDK_OFFSET(0x12044020)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_SET_ENABLEASYNCFLUSHGPUREADBACKBONEDATA_OFFSET UNITYSDK_OFFSET(0x12041C80)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_START_OFFSET UNITYSDK_OFFSET(0x120439C0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM_UPDATE_OFFSET UNITYSDK_OFFSET(0x12045880)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x120475E0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x12041D40)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0x12047610)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x120476A0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x12047730)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_POSTLATEUPDATE_OFFSET UNITYSDK_OFFSET(0x120477C0)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_START_OFFSET UNITYSDK_OFFSET(0x12047850)
+#define NPCCROWD_NPCCROWDMODULEMAINSYSTEM___BASE_UPDATE_OFFSET UNITYSDK_OFFSET(0x120478E0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdModuleMainSystem_TypeDefinitionIndex = 66621;
+	inline static constexpr unsigned int NPCCrowdModuleMainSystem_TypeDefinitionIndex = 83915;
 
-	class NPCCrowdModuleMainSystem : public ::OAOOLPCNHKA
+	class NPCCrowdModuleMainSystem : public ::NDJOJFEBDBM
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>** StaticGet_waitedAssetsRequest()
-		{
-			return (::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0x2FB00);
-		}
 		static ::NPCCrowd::NPCCrowdModuleMainSystem** StaticGet__self()
 		{
-			return (::NPCCrowd::NPCCrowdModuleMainSystem**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0x2FB08);
+			return (::NPCCrowd::NPCCrowdModuleMainSystem**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0x392F0);
 		}
 		static ::System::Action** StaticGet_loadAssetsFinishedAction()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0x2FB10);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0x392F8);
 		}
-		static ::NPCCrowd::NPCCrowdModuleMainSystem_EModulePreloadPhase* StaticGet_preloadPhase()
+		static ::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>** StaticGet_waitedAssetsRequest()
 		{
-			return (::NPCCrowd::NPCCrowdModuleMainSystem_EModulePreloadPhase*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xA3A0);
-		}
-		static ::System::Boolean* StaticGet_PauseNpcCrowdFlag()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xA3A4);
-		}
-		static ::System::Boolean* StaticGet_EnableLODSystem()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xA3A5);
-		}
-		static ::System::Boolean* StaticGet__EnableAsyncFlushGPUReadBackBoneData_k__BackingField()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xA3A6);
+			return (::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0x39300);
 		}
 		static ::System::Boolean* StaticGet_DisableSubsystemInStreamingGame()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xA3A7);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xD230);
 		}
 		static ::System::Boolean* StaticGet_enableSkipTickWhenNoNPC()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xA3A8);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xD231);
 		}
-		::NPCCrowd::NPCCrowdModuleSubSystemBase* lodSubSystem; // 0x20
-		::NPCCrowd::NPCCrowdModuleSubSystemBase* debuggerAvatarSubSystem; // 0x28
-		::NPCCrowd::NPCCrowdModuleManagerBase* accessoryAnimatorManager; // 0x30
-		::NPCCrowd::NPCCrowdModuleManagerBase* debuggerManager; // 0x38
-		::NPCCrowd::NPCCrowdModuleManagerBase* distanceManager; // 0x40
-		::NPCCrowd::NPCCrowdModuleManagerBase* frameKeyManager; // 0x48
-		::NPCCrowd::NPCCrowdModuleSubSystemBase* animationSubSystem; // 0x50
-		::Nap::NapECS::EcsWorld* ecsWorld; // 0x58
-		::NPCCrowd::NPCCrowdModuleSubSystemBase* gpTaskContainerSubSystem; // 0x60
-		::NPCCrowd::NPCCrowdModuleManagerBase* avatarMeshManager; // 0x68
-		::NPCCrowd::NPCCrowdModuleManagerBase* pathGraphManager; // 0x70
-		::NPCCrowd::NPCCrowdModuleManagerBase* performanceManager; // 0x78
-		::NPCCrowd::NPCCrowdModuleManagerBase* accessoryMeshManager; // 0x80
-		::NPCCrowd::NPCCrowdModuleManagerBase* abilityManager; // 0x88
+		static ::System::Boolean* StaticGet__EnableAsyncFlushGPUReadBackBoneData_k__BackingField()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xD232);
+		}
+		static ::NPCCrowd::NPCCrowdModuleMainSystem_EModulePreloadPhase* StaticGet_preloadPhase()
+		{
+			return (::NPCCrowd::NPCCrowdModuleMainSystem_EModulePreloadPhase*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xD234);
+		}
+		static ::System::Boolean* StaticGet_EnableLODSystem()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xD238);
+		}
+		static ::System::Boolean* StaticGet_PauseNpcCrowdFlag()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdModuleMainSystem_TypeDefinitionIndex)->GetStaticField(0xD239);
+		}
+		::Nap::NapECS::EcsFilter* npcFilter; // 0x20
+		::NPCCrowd::NPCCrowdModuleSubSystemBase* visibleSubSystem; // 0x28
+		::NPCCrowd::NPCCrowdModuleManagerBase* interactTargetManager; // 0x30
+		::NPCCrowd::NPCCrowdModuleManagerBase* distanceManager; // 0x38
+		::NPCCrowd::NPCCrowdModuleManagerBase* accessoryManager; // 0x40
+		::NPCCrowd::NPCCrowdModuleManagerBase* accessoryMeshManager; // 0x48
+		::System::Collections::Generic::List_1<::NPCCrowd::NPCCrowdModuleSubSystemBase*>* allSubSystem; // 0x50
+		::NPCCrowd::NPCCrowdModuleManagerBase* debuggerManager; // 0x58
+		::NPCCrowd::NPCCrowdModuleManagerBase* frustumManager; // 0x60
+		::NPCCrowd::NPCCrowdNativeDataManager* nativeDataManager; // 0x68
+		::NPCCrowd::Lod::NPCCrowdPlayerAgent* playerAgent; // 0x70
+		::NPCCrowd::NPCCrowdModuleSubSystemBase* debuggerAvatarSubSystem; // 0x78
+		::Nap::NapECS::EcsWorld* ecsWorld; // 0x80
+		::NPCCrowd::NPCCrowdModuleSubSystemBase* avatarSubSystem; // 0x88
 		::NPCCrowd::NPCCrowdModuleManagerBase* crowdAvatarManager; // 0x90
-		::NPCCrowd::NPCCrowdModuleManagerBase* interactTargetManager; // 0x98
-		::NPCCrowd::NPCCrowdModuleManagerBase* physicsManager; // 0xA0
-		::NPCCrowd::NPCCrowdModuleManagerBase* unionAnimatorManager; // 0xA8
-		::NPCCrowd::NPCCrowdModuleManagerBase* cpuAnimatorManager; // 0xB0
-		::Nap::NapECS::EcsFilter* npcFilter; // 0xB8
-		::NPCCrowd::NPCCrowdModuleManagerBase* spawnManager; // 0xC0
+		::NPCCrowd::NPCCrowdModuleManagerBase* avatarDitherManager; // 0x98
+		::NPCCrowd::NPCCrowdModuleManagerBase* accessoryAnimatorManager; // 0xA0
+		::NPCCrowd::NPCCrowdModuleManagerBase* spawnManager; // 0xA8
+		::NPCCrowd::NPCCrowdModuleManagerBase* frameKeyManager; // 0xB0
+		::NPCCrowd::NPCCrowdModuleManagerBase* montageManager; // 0xB8
+		::NPCCrowd::NPCCrowdModuleSubSystemBase* animationSubSystem; // 0xC0
 		::NPCCrowd::NPCCrowdModuleManagerBase* emotionManager; // 0xC8
-		::NPCCrowd::NPCCrowdNativeDataManager* nativeDataManager; // 0xD0
-		::System::Collections::Generic::List_1<::NPCCrowd::NPCCrowdModuleSubSystemBase*>* allSubSystem; // 0xD8
-		::NPCCrowd::NPCCrowdModuleManagerBase* avatarDitherManager; // 0xE0
-		::NPCCrowd::NPCCrowdModuleManagerBase* reactionManager; // 0xE8
-		::NPCCrowd::NPCCrowdModuleManagerBase* montageManager; // 0xF0
-		::NPCCrowd::NPCCrowdModuleSubSystemBase* visibleSubSystem; // 0xF8
-		::NPCCrowd::NPCCrowdModuleManagerBase* accessoryManager; // 0x100
-		::NPCCrowd::NPCCrowdModuleSubSystemBase* avatarSubSystem; // 0x108
-		::NPCCrowd::NPCCrowdModuleSubSystemBase* physicsSubSystem; // 0x110
-		::System::Collections::Generic::List_1<::NPCCrowd::NPCCrowdModuleManagerBase*>* allManager; // 0x118
-		::NPCCrowd::NPCCrowdModuleManagerBase* crowdAnimationManager; // 0x120
-		::NPCCrowd::NPCCrowdModuleManagerBase* timelineManager; // 0x128
-		::NPCCrowd::NPCCrowdModuleManagerBase* actionManager; // 0x130
-		::NPCCrowd::NPCCrowdModuleManagerBase* lodManager; // 0x138
-		::System::Boolean _start; // 0x140
+		::NPCCrowd::NPCCrowdModuleManagerBase* abilityManager; // 0xD0
+		::NPCCrowd::NPCCrowdModuleManagerBase* lodManager; // 0xD8
+		::NPCCrowd::NPCCrowdModuleManagerBase* actionManager; // 0xE0
+		::NPCCrowd::NPCCrowdModuleManagerBase* timelineManager; // 0xE8
+		::NPCCrowd::NPCCrowdModuleManagerBase* avatarMeshManager; // 0xF0
+		::NPCCrowd::NPCCrowdModuleManagerBase* physicsManager; // 0xF8
+		::NPCCrowd::NPCCrowdModuleSubSystemBase* physicsSubSystem; // 0x100
+		::NPCCrowd::NPCCrowdModuleManagerBase* crowdAnimationManager; // 0x108
+		::NPCCrowd::NPCCrowdModuleSubSystemBase* gpTaskContainerSubSystem; // 0x110
+		::NPCCrowd::NPCCrowdModuleManagerBase* performanceManager; // 0x118
+		::NPCCrowd::NPCCrowdModuleManagerBase* reactionManager; // 0x120
+		::NPCCrowd::NPCCrowdModuleManagerBase* cpuAnimatorManager; // 0x128
+		::NPCCrowd::NPCCrowdModuleSubSystemBase* lodSubSystem; // 0x130
+		::NPCCrowd::NPCCrowdModuleManagerBase* unionAnimatorManager; // 0x138
+		::NPCCrowd::NPCCrowdModuleManagerBase* pathGraphManager; // 0x140
+		::System::Collections::Generic::List_1<::NPCCrowd::NPCCrowdModuleManagerBase*>* allManager; // 0x148
+		::System::Boolean _start; // 0x150
 
 		::System::Void _ctor()
 		{

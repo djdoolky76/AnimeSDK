@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define PIPELINECAMERA_CAMERASEQUENCE_CAMERASEQUENCEALPHASAMPLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3D4A70)
+#define PIPELINECAMERA_CAMERASEQUENCE_CAMERASEQUENCEALPHASAMPLER__CTOR_OFFSET UNITYSDK_OFFSET(0x20AB02A0)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceAlphaSampler_TypeDefinitionIndex = 36518;
+	inline static constexpr unsigned int CameraSequenceAlphaSampler_TypeDefinitionIndex = 37436;
 
 	class CameraSequenceAlphaSampler
 	{

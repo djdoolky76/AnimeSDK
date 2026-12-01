@@ -3,22 +3,21 @@
 #include "unitysdk/System/Object.h"
 
 namespace MiHoYo::SDK { class ABTestInfo; }
-namespace MiHoYo::SDK { class AbTestConfig_7911CDDE5D92E7D1; }
+namespace MiHoYo::SDK { class AbTestConfig_0610364D5D6941F8; }
 namespace MiHoYo::SDK { class AccountPlatConfig; }
 namespace MiHoYo::SDK { class BilibiliConfigModel; }
 namespace MiHoYo::SDK { class ConfigManager_WebViewABTestModel; }
 namespace MiHoYo::SDK { class ConfigUrlModel; }
 namespace MiHoYo::SDK { class EOSParametersModel; }
-namespace MiHoYo::SDK { class GooglePlayAbTestConfig; }
 namespace MiHoYo::SDK { class SteamParametersModel; }
 namespace MiHoYo::SDK { class WatermarkInfo; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_LOCALCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEB9F30)
+#define MIHOYO_SDK_LOCALCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F84A6C0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int LocalConfig_TypeDefinitionIndex = 19161;
+	inline static constexpr unsigned int LocalConfig_TypeDefinitionIndex = 19733;
 
 	class LocalConfig : public ::System::Object
 	{
@@ -54,19 +53,17 @@ namespace MiHoYo::SDK
 		::MiHoYo::SDK::ConfigUrlModel* url; // 0xB0
 		::MiHoYo::SDK::BilibiliConfigModel* bilibili_sdk; // 0xB8
 		::MiHoYo::SDK::WatermarkInfo* watermark; // 0xC0
-		::MiHoYo::SDK::AbTestConfig_7911CDDE5D92E7D1* abtestOS; // 0xC8
-		::MiHoYo::SDK::AbTestConfig_7911CDDE5D92E7D1* compliance_abtest; // 0xD0
+		::MiHoYo::SDK::AbTestConfig_0610364D5D6941F8* abtestOS; // 0xC8
+		::MiHoYo::SDK::AbTestConfig_0610364D5D6941F8* compliance_abtest; // 0xD0
 		::MiHoYo::SDK::ABTestInfo* abtestCN; // 0xD8
 		::MiHoYo::SDK::ConfigManager_WebViewABTestModel* webview; // 0xE0
 		::MiHoYo::SDK::AccountPlatConfig* account_platform; // 0xE8
 		::System::Boolean ps4_bind_email_can_skip; // 0xF0
 		::System::Boolean console_detect_pay_xsts_enable; // 0xF1
 		::System::Boolean enable_color_text_fix; // 0xF2
-		::System::Boolean enable_googleplaypc_v2; // 0xF3
-		::System::Byte _padding4[0x4];
-		::MiHoYo::SDK::GooglePlayAbTestConfig* googleplay_abtest; // 0xF8
-		::MiHoYo::SDK::SteamParametersModel* steam_parameters; // 0x100
-		::System::Boolean enable_device_limit; // 0x108
+		::System::Byte _padding4[0x5];
+		::MiHoYo::SDK::SteamParametersModel* steam_parameters; // 0xF8
+		::System::Boolean enable_device_limit; // 0x100
 
 		::System::Void _ctor()
 		{

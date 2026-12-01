@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputControlList_1_Enumerator_TypeDefinitionIndex = 31685;
+	inline static constexpr unsigned int InputControlList_1_Enumerator_TypeDefinitionIndex = 32593;
 
 	template <typename T>
 	struct alignas(8) InputControlList_1_Enumerator

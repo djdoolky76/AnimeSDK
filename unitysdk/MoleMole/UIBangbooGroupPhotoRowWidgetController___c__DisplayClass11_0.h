@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class GCIMMDDIFBJ;
+class JCDKDPFBJEG;
 namespace MoleMole { class UIBangbooGroupPhotoRowWidgetController; }
 
-#define MOLEMOLE_UIBANGBOOGROUPPHOTOROWWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1983F930)
-#define MOLEMOLE_UIBANGBOOGROUPPHOTOROWWIDGETCONTROLLER___C__DISPLAYCLASS11_0__PLAYANIMACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0x1983F940)
+#define MOLEMOLE_UIBANGBOOGROUPPHOTOROWWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE2C210)
+#define MOLEMOLE_UIBANGBOOGROUPPHOTOROWWIDGETCONTROLLER___C__DISPLAYCLASS11_0__PLAYANIMACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0x1BE2C220)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooGroupPhotoRowWidgetController___c__DisplayClass11_0_TypeDefinitionIndex = 55226;
+	inline static constexpr unsigned int UIBangbooGroupPhotoRowWidgetController___c__DisplayClass11_0_TypeDefinitionIndex = 40599;
 
 	class UIBangbooGroupPhotoRowWidgetController___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::GCIMMDDIFBJ* rootAnim; // 0x10
+		::JCDKDPFBJEG* rootAnim; // 0x10
 		::MoleMole::UIBangbooGroupPhotoRowWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()

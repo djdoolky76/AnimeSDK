@@ -3,16 +3,16 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int DayOfWeekFlag_TypeDefinitionIndex = 57290;
+	inline static constexpr unsigned int DayOfWeekFlag_TypeDefinitionIndex = 82534;
 
 	enum class DayOfWeekFlag : ::System::Int32
 	{
-		Tuesday = 4,
-		Monday = 2,
-		Thursday = 16,
-		Wednesday = 8,
 		Sunday = 1,
-		Friday = 32,
+		Monday = 2,
 		Saturday = 64,
+		Wednesday = 8,
+		Friday = 32,
+		Tuesday = 4,
+		Thursday = 16,
 	};
 }

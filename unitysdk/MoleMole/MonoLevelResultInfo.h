@@ -5,11 +5,11 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class RectTransform; }
 
-#define MOLEMOLE_MONOLEVELRESULTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x18102B20)
+#define MOLEMOLE_MONOLEVELRESULTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD57080)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoLevelResultInfo_TypeDefinitionIndex = 81739;
+	inline static constexpr unsigned int MonoLevelResultInfo_TypeDefinitionIndex = 68220;
 
 	class MonoLevelResultInfo : public ::UnityEngine::MonoBehaviour
 	{

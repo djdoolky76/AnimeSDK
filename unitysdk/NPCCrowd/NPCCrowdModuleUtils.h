@@ -4,7 +4,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdModuleUtils_TypeDefinitionIndex = 54477;
+	inline static constexpr unsigned int NPCCrowdModuleUtils_TypeDefinitionIndex = 53399;
 
 	class NPCCrowdModuleUtils : public ::System::Object
 	{

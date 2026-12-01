@@ -16,37 +16,37 @@ namespace NPCCrowd::Animation { class NPCAccessoryCPUAnimator; }
 namespace NPCCrowd::Animation { class NPCUnionAnimator; }
 namespace NPCCrowd::Lod { class NPCCrowdLodRuntimeData; }
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORY_BUILDLAYERFLAGS_OFFSET UNITYSDK_OFFSET(0xFD26130)
-#define NPCCROWD_ACCESSORIES_NPCACCESSORY_GETVALIDLAYERIDX_OFFSET UNITYSDK_OFFSET(0xFD26630)
-#define NPCCROWD_ACCESSORIES_NPCACCESSORY_SETATTACHEDLOCALPRS_OFFSET UNITYSDK_OFFSET(0xFD24AC0)
-#define NPCCROWD_ACCESSORIES_NPCACCESSORY__CTOR_OFFSET UNITYSDK_OFFSET(0xFD266B0)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORY_BUILDLAYERFLAGS_OFFSET UNITYSDK_OFFSET(0x120377A0)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORY_GETVALIDLAYERIDX_OFFSET UNITYSDK_OFFSET(0x12037CA0)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORY_SETATTACHEDLOCALPRS_OFFSET UNITYSDK_OFFSET(0x12036170)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORY__CTOR_OFFSET UNITYSDK_OFFSET(0x12037D20)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessory_TypeDefinitionIndex = 58330;
+	inline static constexpr unsigned int NPCAccessory_TypeDefinitionIndex = 45916;
 
 	class NPCAccessory : public ::System::Object
 	{
 	public:
-		::NPCCrowd::Accessories::FNPCAccessoryAttachSlotInfo attachSlotInfo; // 0x10
-		::NPCCrowd::Animation::NPCUnionAnimator* attachedNPCAnimator; // 0x58
-		::NPCCrowd::Accessories::NPCAccessoryAvatarAssetsSO* accessoryConfig; // 0x60
-		::NPCCrowd::Lod::NPCCrowdLodRuntimeData* lodRuntimeData; // 0x68
-		::NPCCrowd::Animation::NPCAccessoryCPUAnimator* accessoryAnimator; // 0x70
-		::NPCCrowd::Accessories::NPCAccessoryAnimationRuntimeData* accessoryRuntimeData; // 0x78
-		::NPCCrowd::Accessories::NPCAccessoryLodMeshAssets* meshConfig; // 0x80
-		::NPCCrowd::Accessories::NPCAccessoryReferenceComponentInfo* accessoryGoInfo; // 0x88
-		::NPCCrowd::Accessories::AccessoryDirtyFlags optimizationDirtyFlags; // 0x90
-		::System::Byte boneLayerFlags; // 0x91
-		::System::Byte _padding0[0x2];
-		::System::UInt32 ownerEntityID; // 0x94
-		::NPCCrowd::FNPCAttachPointNameHandle attachedPoint; // 0x98
-		::System::Nullable_1<::System::ValueTuple_2<::System::Int32, ::System::Int32>> SampleCache; // 0x9C
+		::NPCCrowd::Animation::NPCUnionAnimator* attachedNPCAnimator; // 0x10
+		::NPCCrowd::Accessories::NPCAccessoryAvatarAssetsSO* accessoryConfig; // 0x18
+		::NPCCrowd::Accessories::FNPCAccessoryAttachSlotInfo attachSlotInfo; // 0x20
+		::NPCCrowd::Accessories::NPCAccessoryLodMeshAssets* meshConfig; // 0x68
+		::NPCCrowd::Accessories::NPCAccessoryReferenceComponentInfo* accessoryGoInfo; // 0x70
+		::NPCCrowd::Lod::NPCCrowdLodRuntimeData* lodRuntimeData; // 0x78
+		::NPCCrowd::Animation::NPCAccessoryCPUAnimator* accessoryAnimator; // 0x80
+		::NPCCrowd::Accessories::NPCAccessoryAnimationRuntimeData* accessoryRuntimeData; // 0x88
+		::System::Byte boneLayerFlags; // 0x90
+		::System::Byte _padding0[0x3];
+		::NPCCrowd::FNPCAttachPointNameHandle attachedPoint; // 0x94
+		::System::UInt32 ownerEntityID; // 0x98
+		::System::Byte layerFlags; // 0x9C
+		::System::Boolean optimizationAlive; // 0x9D
+		::System::Boolean followTransformInitialized; // 0x9E
+		::NPCCrowd::Accessories::AccessoryDirtyFlags optimizationDirtyFlags; // 0x9F
+		::System::Nullable_1<::System::ValueTuple_2<::System::Int32, ::System::Int32>> SampleCache; // 0xA0
 		::System::Byte _padding1[0x4];
-		::System::Int32 followIndex; // 0xA8
-		::System::Boolean optimizationAlive; // 0xAC
-		::System::Boolean followTransformInitialized; // 0xAD
-		::System::Byte layerFlags; // 0xAE
+		::System::Int32 followIndex; // 0xAC
 
 		::System::Void _ctor()
 		{

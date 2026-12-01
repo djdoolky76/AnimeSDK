@@ -9,12 +9,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_INVOKEONRENDEROBJECTCALLBACKPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1ED9C130)
-#define UNITYENGINE_NAPRENDERPIPELINE0_INVOKEONRENDEROBJECTCALLBACKPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED9C0A0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_INVOKEONRENDEROBJECTCALLBACKPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x203EC270)
+#define UNITYENGINE_NAPRENDERPIPELINE0_INVOKEONRENDEROBJECTCALLBACKPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x203EC1E0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int InvokeOnRenderObjectCallbackPass_TypeDefinitionIndex = 5755;
+	inline static constexpr unsigned int InvokeOnRenderObjectCallbackPass_TypeDefinitionIndex = 5758;
 
 	class InvokeOnRenderObjectCallbackPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{

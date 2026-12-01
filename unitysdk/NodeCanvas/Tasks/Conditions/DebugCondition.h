@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NodeCanvas/Framework/ConditionTask.h"
 
-#define NODECANVAS_TASKS_CONDITIONS_DEBUGCONDITION_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1EDD0CA0)
-#define NODECANVAS_TASKS_CONDITIONS_DEBUGCONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDD0CB0)
+#define NODECANVAS_TASKS_CONDITIONS_DEBUGCONDITION_ONCHECK_OFFSET UNITYSDK_OFFSET(0x204FDAD0)
+#define NODECANVAS_TASKS_CONDITIONS_DEBUGCONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0x204FDAE0)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int DebugCondition_TypeDefinitionIndex = 30459;
+	inline static constexpr unsigned int DebugCondition_TypeDefinitionIndex = 31410;
 
 	class DebugCondition : public ::NodeCanvas::Framework::ConditionTask
 	{

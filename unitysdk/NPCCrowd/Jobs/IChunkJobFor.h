@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Jobs
 {
-	inline static constexpr unsigned int IChunkJobFor_TypeDefinitionIndex = 8991;
+	inline static constexpr unsigned int IChunkJobFor_TypeDefinitionIndex = 8771;
 
 	class IChunkJobFor
 	{

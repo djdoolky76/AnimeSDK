@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CheckEventValue_1_TypeDefinitionIndex = 30763;
+	inline static constexpr unsigned int CheckEventValue_1_TypeDefinitionIndex = 30513;
 
 	template <typename T>
 	class CheckEventValue_1

@@ -4,11 +4,11 @@
 
 namespace System::IO { class DirectoryInfo; }
 
-#define SIRENIX_SERIALIZATION_UTILITIES_PATHUTILITIES_HASSUBDIRECTORY_OFFSET UNITYSDK_OFFSET(0x1FF885B0)
+#define SIRENIX_SERIALIZATION_UTILITIES_PATHUTILITIES_HASSUBDIRECTORY_OFFSET UNITYSDK_OFFSET(0x216FD4E0)
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int PathUtilities_TypeDefinitionIndex = 7637;
+	inline static constexpr unsigned int PathUtilities_TypeDefinitionIndex = 7642;
 
 	class PathUtilities : public ::System::Object
 	{

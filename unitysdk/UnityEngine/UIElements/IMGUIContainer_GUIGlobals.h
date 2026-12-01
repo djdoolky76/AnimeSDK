@@ -6,7 +6,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int IMGUIContainer_GUIGlobals_TypeDefinitionIndex = 27471;
+	inline static constexpr unsigned int IMGUIContainer_GUIGlobals_TypeDefinitionIndex = 28365;
 
 	struct alignas(4) IMGUIContainer_GUIGlobals
 	{

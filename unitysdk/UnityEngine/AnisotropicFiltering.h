@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnisotropicFiltering_TypeDefinitionIndex = 5232;
+	inline static constexpr unsigned int AnisotropicFiltering_TypeDefinitionIndex = 5233;
 
 	enum class AnisotropicFiltering : ::System::Int32
 	{

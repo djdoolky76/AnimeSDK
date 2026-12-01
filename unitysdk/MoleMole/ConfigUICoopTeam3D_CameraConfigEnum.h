@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICoopTeam3D_CameraConfigEnum_TypeDefinitionIndex = 54377;
+	inline static constexpr unsigned int ConfigUICoopTeam3D_CameraConfigEnum_TypeDefinitionIndex = 49753;
 
 	enum class ConfigUICoopTeam3D_CameraConfigEnum : ::System::Int32
 	{
+		Small = 0,
 		Middle = 1,
 		Custom = 99,
-		Small = 0,
 		Large = 2,
 	};
 }

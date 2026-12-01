@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Config/LevelEndType.h"
 #include "unitysdk/MoleMole/ExitPerform/ExitPerformEventGroup.h"
 
-#define MOLEMOLE_EXITPERFORM_KILLTYPEEXITPERFORMEVENTGROUP_GET_ISENABLED_OFFSET UNITYSDK_OFFSET(0x103FCA30)
-#define MOLEMOLE_EXITPERFORM_KILLTYPEEXITPERFORMEVENTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x103FCB90)
+#define MOLEMOLE_EXITPERFORM_KILLTYPEEXITPERFORMEVENTGROUP_GET_ISENABLED_OFFSET UNITYSDK_OFFSET(0x118396C0)
+#define MOLEMOLE_EXITPERFORM_KILLTYPEEXITPERFORMEVENTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x11839820)
 
 namespace MoleMole::ExitPerform
 {
-	inline static constexpr unsigned int KillTypeExitPerformEventGroup_TypeDefinitionIndex = 42152;
+	inline static constexpr unsigned int KillTypeExitPerformEventGroup_TypeDefinitionIndex = 66874;
 
 	class KillTypeExitPerformEventGroup : public ::MoleMole::ExitPerform::ExitPerformEventGroup
 	{

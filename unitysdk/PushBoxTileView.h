@@ -5,32 +5,32 @@
 #include "unitysdk/MoleMole/HollowChessboard/HollowCell.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class FMNAIOANOLK;
-class GOIKJCHFIIO;
-class MIKBKMMKEML;
+class CJJCONBOEJH;
+class DPJFLEGMLEG;
+class ELELPCFDMLJ;
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class SpriteRenderer; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define PUSHBOXTILEVIEW_AWAKE_OFFSET UNITYSDK_OFFSET(0x1B9FCB90)
-#define PUSHBOXTILEVIEW_GETWORLDLOCALPOS_OFFSET UNITYSDK_OFFSET(0x1B9FD390)
-#define PUSHBOXTILEVIEW_GET_SELFGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x1B9FDAD0)
-#define PUSHBOXTILEVIEW_GET_SELFTRANSFORM_OFFSET UNITYSDK_OFFSET(0x1B9FD960)
-#define PUSHBOXTILEVIEW_INIT_OFFSET UNITYSDK_OFFSET(0x1B9FCFE0)
-#define PUSHBOXTILEVIEW_PLAYFRONTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1B9FCD80)
-#define PUSHBOXTILEVIEW_PLAYTEXTURE_OFFSET UNITYSDK_OFFSET(0x1B9FD650)
-#define PUSHBOXTILEVIEW_REFRESHBYSERVERINFO_OFFSET UNITYSDK_OFFSET(0x1B9FD430)
-#define PUSHBOXTILEVIEW_SETHIDDEN_OFFSET UNITYSDK_OFFSET(0x1B9FCBF0)
-#define PUSHBOXTILEVIEW_SETWORLDLOCALPOS_OFFSET UNITYSDK_OFFSET(0x1B9FD300)
-#define PUSHBOXTILEVIEW_SHOWREALTILE_OFFSET UNITYSDK_OFFSET(0x1B9FCF30)
-#define PUSHBOXTILEVIEW_SHOWRESETFRAME_OFFSET UNITYSDK_OFFSET(0x1B9FCCE0)
-#define PUSHBOXTILEVIEW_SHOWWHITE_OFFSET UNITYSDK_OFFSET(0x1B9FCC50)
-#define PUSHBOXTILEVIEW_UPDATE_OFFSET UNITYSDK_OFFSET(0x1B9FD800)
-#define PUSHBOXTILEVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9FDC40)
+#define PUSHBOXTILEVIEW_AWAKE_OFFSET UNITYSDK_OFFSET(0x1CB163F0)
+#define PUSHBOXTILEVIEW_GETWORLDLOCALPOS_OFFSET UNITYSDK_OFFSET(0x1CB16BF0)
+#define PUSHBOXTILEVIEW_GET_SELFGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x1CB17340)
+#define PUSHBOXTILEVIEW_GET_SELFTRANSFORM_OFFSET UNITYSDK_OFFSET(0x1CB171D0)
+#define PUSHBOXTILEVIEW_INIT_OFFSET UNITYSDK_OFFSET(0x1CB16840)
+#define PUSHBOXTILEVIEW_PLAYFRONTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1CB165E0)
+#define PUSHBOXTILEVIEW_PLAYTEXTURE_OFFSET UNITYSDK_OFFSET(0x1CB16EC0)
+#define PUSHBOXTILEVIEW_REFRESHBYSERVERINFO_OFFSET UNITYSDK_OFFSET(0x1CB16C90)
+#define PUSHBOXTILEVIEW_SETHIDDEN_OFFSET UNITYSDK_OFFSET(0x1CB16450)
+#define PUSHBOXTILEVIEW_SETWORLDLOCALPOS_OFFSET UNITYSDK_OFFSET(0x1CB16B60)
+#define PUSHBOXTILEVIEW_SHOWREALTILE_OFFSET UNITYSDK_OFFSET(0x1CB16790)
+#define PUSHBOXTILEVIEW_SHOWRESETFRAME_OFFSET UNITYSDK_OFFSET(0x1CB16540)
+#define PUSHBOXTILEVIEW_SHOWWHITE_OFFSET UNITYSDK_OFFSET(0x1CB164B0)
+#define PUSHBOXTILEVIEW_UPDATE_OFFSET UNITYSDK_OFFSET(0x1CB17070)
+#define PUSHBOXTILEVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x1CB174B0)
 
-inline static constexpr unsigned int PushBoxTileView_TypeDefinitionIndex = 89420;
+inline static constexpr unsigned int PushBoxTileView_TypeDefinitionIndex = 70146;
 
 class PushBoxTileView : public ::UnityEngine::MonoBehaviour
 {
@@ -40,8 +40,8 @@ public:
 	::UnityEngine::SpriteRenderer* frontWhiteRender; // 0x28
 	::UnityEngine::Transform* selfTran; // 0x30
 	::UnityEngine::GameObject* go; // 0x38
-	::MIKBKMMKEML* spriteRenderAnim; // 0x40
-	::MIKBKMMKEML* gridRenderAnim; // 0x48
+	::DPJFLEGMLEG* spriteRenderAnim; // 0x40
+	::DPJFLEGMLEG* gridRenderAnim; // 0x48
 	::UnityEngine::Vector2 _cacheSize; // 0x50
 
 	::System::Void _ctor()
@@ -74,9 +74,9 @@ public:
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PUSHBOXTILEVIEW_SHOWREALTILE_OFFSET))(this);
 	}
 
-	::System::Void Init(::MoleMole::HollowChessboard::HollowCell cell, ::GOIKJCHFIIO* spriteResourceProxy, ::System::String* gridKey, ::System::Boolean initMap, ::UnityEngine::Vector2 tileSize)
+	::System::Void Init(::MoleMole::HollowChessboard::HollowCell cell, ::CJJCONBOEJH* spriteResourceProxy, ::System::String* gridKey, ::System::Boolean initMap, ::UnityEngine::Vector2 tileSize)
 	{
-		return ((::System::Void(*)(::PVOID, ::MoleMole::HollowChessboard::HollowCell, ::GOIKJCHFIIO*, ::System::String*, ::System::Boolean, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + PUSHBOXTILEVIEW_INIT_OFFSET))(this, cell, spriteResourceProxy, gridKey, initMap, tileSize);
+		return ((::System::Void(*)(::PVOID, ::MoleMole::HollowChessboard::HollowCell, ::CJJCONBOEJH*, ::System::String*, ::System::Boolean, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + PUSHBOXTILEVIEW_INIT_OFFSET))(this, cell, spriteResourceProxy, gridKey, initMap, tileSize);
 	}
 
 	::System::Void SetWorldLocalPos(::UnityEngine::Vector3 position)
@@ -89,9 +89,9 @@ public:
 		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + PUSHBOXTILEVIEW_GETWORLDLOCALPOS_OFFSET))(this);
 	}
 
-	::System::Void RefreshByServerInfo(::FMNAIOANOLK* serverInfo, ::System::Boolean initMap)
+	::System::Void RefreshByServerInfo(::ELELPCFDMLJ* serverInfo, ::System::Boolean initMap)
 	{
-		return ((::System::Void(*)(::PVOID, ::FMNAIOANOLK*, ::System::Boolean))((::PBYTE)hIl2Cpp + PUSHBOXTILEVIEW_REFRESHBYSERVERINFO_OFFSET))(this, serverInfo, initMap);
+		return ((::System::Void(*)(::PVOID, ::ELELPCFDMLJ*, ::System::Boolean))((::PBYTE)hIl2Cpp + PUSHBOXTILEVIEW_REFRESHBYSERVERINFO_OFFSET))(this, serverInfo, initMap);
 	}
 
 	::System::Void PlayTexture(::System::String* textureSheetKey, ::UnityEngine::Events::UnityAction* finishCallBack)

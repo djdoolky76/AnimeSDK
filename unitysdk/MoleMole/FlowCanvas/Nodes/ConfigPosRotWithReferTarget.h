@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/ConfigPosRot.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_CONFIGPOSROTWITHREFERTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x16230360)
+#define MOLEMOLE_FLOWCANVAS_NODES_CONFIGPOSROTWITHREFERTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x13421D60)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ConfigPosRotWithReferTarget_TypeDefinitionIndex = 85359;
+	inline static constexpr unsigned int ConfigPosRotWithReferTarget_TypeDefinitionIndex = 65304;
 
 	class ConfigPosRotWithReferTarget : public ::MoleMole::Config::ConfigPosRot
 	{

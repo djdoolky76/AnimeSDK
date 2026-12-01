@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigGalgameAvatarCameraShake_ParamType_TypeDefinitionIndex = 47873;
+	inline static constexpr unsigned int ConfigGalgameAvatarCameraShake_ParamType_TypeDefinitionIndex = 84713;
 
 	enum class ConfigGalgameAvatarCameraShake_ParamType : ::System::Int32
 	{

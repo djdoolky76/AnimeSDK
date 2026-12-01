@@ -1,0 +1,54 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace MoleMole { class MonoRenderHandler; }
+namespace MoleMole::Battle { class Entity; }
+
+#define NHGMOKGKCMJ_KJNJCAAHFEC_AOMOFJPKLFK_OFFSET UNITYSDK_OFFSET(0x12A1FCB0)
+#define NHGMOKGKCMJ_KJNJCAAHFEC_DHGHOPNNBIE_OFFSET UNITYSDK_OFFSET(0x12A20460)
+#define NHGMOKGKCMJ_KJNJCAAHFEC_KGANPHGMMPN_OFFSET UNITYSDK_OFFSET(0x744FF0)
+#define NHGMOKGKCMJ_KJNJCAAHFEC_MAAJAKDDKHE_OFFSET UNITYSDK_OFFSET(0x12A202E0)
+#define NHGMOKGKCMJ_KJNJCAAHFEC_NENJJPDBPFJ_OFFSET UNITYSDK_OFFSET(0x744FE0)
+
+inline static constexpr unsigned int NHGMOKGKCMJ_KJNJCAAHFEC_TypeDefinitionIndex = 77441;
+
+struct alignas(4) NHGMOKGKCMJ_KJNJCAAHFEC
+{
+	::System::Boolean HCODJPKOKJP; // 0x10
+	::System::Byte _padding0[0x3];
+	::System::Int32 JFPGJEICAHK; // 0x14
+	::System::Int32 DFFDADIHAHJ; // 0x18
+	::System::Boolean MGALEBKAAJF; // 0x1C
+
+	::System::Boolean NENJJPDBPFJ()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NHGMOKGKCMJ_KJNJCAAHFEC_NENJJPDBPFJ_OFFSET))(this);
+	}
+
+	/*
+	static ::NHGMOKGKCMJ_KJNJCAAHFEC AOMOFJPKLFK(::MoleMole::MonoRenderHandler* AHNPJOCMLEI)
+	{
+		return ((::NHGMOKGKCMJ_KJNJCAAHFEC(*)(::MoleMole::MonoRenderHandler*))((::PBYTE)hIl2Cpp + NHGMOKGKCMJ_KJNJCAAHFEC_AOMOFJPKLFK_OFFSET))(AHNPJOCMLEI);
+	}
+	*/
+
+	::System::Int32 KGANPHGMMPN()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NHGMOKGKCMJ_KJNJCAAHFEC_KGANPHGMMPN_OFFSET))(this);
+	}
+
+	/*
+	static ::NHGMOKGKCMJ_KJNJCAAHFEC MAAJAKDDKHE(::MoleMole::MonoRenderHandler* AHNPJOCMLEI)
+	{
+		return ((::NHGMOKGKCMJ_KJNJCAAHFEC(*)(::MoleMole::MonoRenderHandler*))((::PBYTE)hIl2Cpp + NHGMOKGKCMJ_KJNJCAAHFEC_MAAJAKDDKHE_OFFSET))(AHNPJOCMLEI);
+	}
+	*/
+
+	/*
+	static ::NHGMOKGKCMJ_KJNJCAAHFEC DHGHOPNNBIE(::MoleMole::Battle::Entity* FJMKJNLDGLJ)
+	{
+		return ((::NHGMOKGKCMJ_KJNJCAAHFEC(*)(::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + NHGMOKGKCMJ_KJNJCAAHFEC_DHGHOPNNBIE_OFFSET))(FJMKJNLDGLJ);
+	}
+	*/
+};

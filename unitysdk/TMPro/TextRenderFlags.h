@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TextRenderFlags_TypeDefinitionIndex = 37871;
+	inline static constexpr unsigned int TextRenderFlags_TypeDefinitionIndex = 38789;
 
 	enum class TextRenderFlags : ::System::Int32
 	{

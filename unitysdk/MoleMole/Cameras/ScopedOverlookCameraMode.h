@@ -1,17 +1,17 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/Cameras/ScopedOverlookCameraMode_JKJBPHJLCGN.h"
+#include "unitysdk/MoleMole/Cameras/ScopedOverlookCameraMode_AMPHOOPBGFD.h"
 #include "unitysdk/PipelineCamera/WorldBasicCameraData.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/Cysharp/Threading/Tasks/UniTaskVoid.h"
-#include "unitysdk/MoleMole/Cameras/ScopedOverlookCameraMode_GPLCDLEGLPG.h"
+#include "unitysdk/MoleMole/Cameras/ScopedOverlookCameraMode_CEEKHIGKFBE.h"
 #include "unitysdk/PipelineCamera/CameraVariableFetchContext_1.h"
 #include "unitysdk/PipelineCamera/ScopedDelegateHandle.h"
 #include "unitysdk/System/ValueTuple_2.h"
 #include "unitysdk/UnityEngine/BoundingSphere.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class DKCCJKFGKJG;
+class FCMDDLCFKOC;
 namespace MoleMole::Cameras { class OverlookCameraConfig; }
 namespace MoleMole::Utils { template <typename T> class TaskBasedEventCollection_1; }
 namespace Nap::NapECS { class EcsWorld; }
@@ -22,39 +22,39 @@ namespace PipelineCamera { template <typename T> class CameraVariableSubModule_1
 namespace System { template <typename T> class Predicate_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_AENJJMLMPGM_OFFSET UNITYSDK_OFFSET(0xFA93350)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_AHCDDGDCBEA_OFFSET UNITYSDK_OFFSET(0xFA96E30)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ANBMOLJGOCN_OFFSET UNITYSDK_OFFSET(0xFA93760)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ANJAOOMDFLA_OFFSET UNITYSDK_OFFSET(0xFA93B70)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_BFNKCLFNHLE_OFFSET UNITYSDK_OFFSET(0xFA96530)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_CFHBPGGKCFN_OFFSET UNITYSDK_OFFSET(0xFA92050)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_DFFBGMLDFOJ_OFFSET UNITYSDK_OFFSET(0xFA95B10)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_DIDBPABJPMF_OFFSET UNITYSDK_OFFSET(0xFA97330)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFA920D0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_EBJMJDJFGFN_OFFSET UNITYSDK_OFFSET(0xFA92690)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ECIMKJEAPNI_OFFSET UNITYSDK_OFFSET(0xFA942C0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_EGKKAEKNPCJ_OFFSET UNITYSDK_OFFSET(0xFA97CF0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_FFDBJPEBMDF_OFFSET UNITYSDK_OFFSET(0xFA92AF0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_GET_TARGET_OFFSET UNITYSDK_OFFSET(0xFA91BE0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_GIAOBHOJCDP_OFFSET UNITYSDK_OFFSET(0xFA95210)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_JBCKOINENMJ_OFFSET UNITYSDK_OFFSET(0xFA94650)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_JEHEPCKOJFO_OFFSET UNITYSDK_OFFSET(0xFA92EB0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_JLFNAHONPGB_OFFSET UNITYSDK_OFFSET(0xFA93FB0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_JLPHCPJBDGG_OFFSET UNITYSDK_OFFSET(0xFA94AF0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_JPCFMNEJBDG_OFFSET UNITYSDK_OFFSET(0xFA93310)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_LFLPKHCNNCB_OFFSET UNITYSDK_OFFSET(0xFA97B10)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_MGKJNNGDCOO_OFFSET UNITYSDK_OFFSET(0xFA96A50)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_MPPEKPDIDFO_OFFSET UNITYSDK_OFFSET(0xFA97BE0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OCANJFPDHAA_OFFSET UNITYSDK_OFFSET(0xFA96D80)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OKFFKNLOOIL_OFFSET UNITYSDK_OFFSET(0xFA94FD0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OKJCHFGIKBH_OFFSET UNITYSDK_OFFSET(0xFA95ED0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OLOAJBDNMHF_OFFSET UNITYSDK_OFFSET(0xFA96970)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OMHOEKPJDLG_OFFSET UNITYSDK_OFFSET(0xFA966E0)
-#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE__CTOR_OFFSET UNITYSDK_OFFSET(0xFA91EB0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ABINEGELPNO_OFFSET UNITYSDK_OFFSET(0x1257F050)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ADMBAJNMNJI_OFFSET UNITYSDK_OFFSET(0x12583870)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_AFNHCDLDGLB_OFFSET UNITYSDK_OFFSET(0x12582B20)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_AOJBCKOJFFO_OFFSET UNITYSDK_OFFSET(0x125828E0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_APIEMNLEMFD_OFFSET UNITYSDK_OFFSET(0x12584330)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_APNOPDLLKKA_OFFSET UNITYSDK_OFFSET(0x12581D80)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_BNHHNJPAHGP_OFFSET UNITYSDK_OFFSET(0x12580860)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_CMNPAGOEIJO_OFFSET UNITYSDK_OFFSET(0x125843E0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1257F0D0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_EABBEOJLGOA_OFFSET UNITYSDK_OFFSET(0x1257F690)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_EAFJAILHEMC_OFFSET UNITYSDK_OFFSET(0x12580CB0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ENJOPCGPPOB_OFFSET UNITYSDK_OFFSET(0x125823E0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_FBFLDLJEBIB_OFFSET UNITYSDK_OFFSET(0x12580260)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_FJOFELHIBGC_OFFSET UNITYSDK_OFFSET(0x12583090)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_GBNIGDBFFLG_OFFSET UNITYSDK_OFFSET(0x1257FA50)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_GET_TARGET_OFFSET UNITYSDK_OFFSET(0x1257EBD0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_HHGDHJAJIFE_OFFSET UNITYSDK_OFFSET(0x125808A0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_IBKHBPCOOEB_OFFSET UNITYSDK_OFFSET(0x125846A0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_IFGFDLGLKOD_OFFSET UNITYSDK_OFFSET(0x12583BE0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_IJBFEBKNMCF_OFFSET UNITYSDK_OFFSET(0x1257FF30)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_INCCCDJNING_OFFSET UNITYSDK_OFFSET(0x125810C0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_KPICEFFHCLG_OFFSET UNITYSDK_OFFSET(0x12584590)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_LOFNNOKJENI_OFFSET UNITYSDK_OFFSET(0x125819C0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_MDAKDILANJP_OFFSET UNITYSDK_OFFSET(0x12584020)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_MHKELNKDHFN_OFFSET UNITYSDK_OFFSET(0x12584A30)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OELDFGFKCIN_OFFSET UNITYSDK_OFFSET(0x125803F0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OPCCNEFPPHB_OFFSET UNITYSDK_OFFSET(0x12583950)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_PIEDDDOPLCE_OFFSET UNITYSDK_OFFSET(0x12582FC0)
+#define MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1257EEA0)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int ScopedOverlookCameraMode_TypeDefinitionIndex = 65480;
+	inline static constexpr unsigned int ScopedOverlookCameraMode_TypeDefinitionIndex = 49630;
 
 	class ScopedOverlookCameraMode : public ::System::Object
 	{
@@ -68,20 +68,20 @@ namespace MoleMole::Cameras
 		::System::Byte _padding1[0x4];
 		::PipelineCamera::ICameraDataBlenderBuilder* _blenderBuilder; // 0x30
 		::PipelineCamera::CameraVariableSubModule_1<::PipelineCamera::WorldBasicCameraData>* _subModule; // 0x38
-		::DKCCJKFGKJG* _mainTarget; // 0x40
-		::System::Collections::Generic::List_1<::DKCCJKFGKJG*>* _additionalTarget; // 0x48
-		::System::Predicate_1<::DKCCJKFGKJG*>* _invalidTarget; // 0x50
+		::FCMDDLCFKOC* _mainTarget; // 0x40
+		::System::Collections::Generic::List_1<::FCMDDLCFKOC*>* _additionalTarget; // 0x48
+		::System::Predicate_1<::FCMDDLCFKOC*>* _invalidTarget; // 0x50
 		::Nap::NapECS::EcsWorld* _entityWorld; // 0x58
 		::PipelineCamera::WorldBasicCameraData _result; // 0x60
 
-		::System::Void _ctor(::MoleMole::Cameras::OverlookCameraConfig*& DFMKILICPFB, ::DKCCJKFGKJG* NHBEBFLAMBK)
+		::System::Void _ctor(::MoleMole::Cameras::OverlookCameraConfig*& HBJOMBHDEDL, ::FCMDDLCFKOC* CCBMBDJKCHM)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Cameras::OverlookCameraConfig*&, ::DKCCJKFGKJG*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE__CTOR_OFFSET))(this, DFMKILICPFB, NHBEBFLAMBK);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Cameras::OverlookCameraConfig*&, ::FCMDDLCFKOC*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE__CTOR_OFFSET))(this, HBJOMBHDEDL, CCBMBDJKCHM);
 		}
 
-		::MoleMole::Cameras::ScopedOverlookCameraMode_JKJBPHJLCGN get_Target()
+		::MoleMole::Cameras::ScopedOverlookCameraMode_AMPHOOPBGFD get_Target()
 		{
-			return ((::MoleMole::Cameras::ScopedOverlookCameraMode_JKJBPHJLCGN(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_GET_TARGET_OFFSET))(this);
+			return ((::MoleMole::Cameras::ScopedOverlookCameraMode_AMPHOOPBGFD(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_GET_TARGET_OFFSET))(this);
 		}
 
 		::System::Void Dispose()
@@ -89,134 +89,134 @@ namespace MoleMole::Cameras
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_DISPOSE_OFFSET))(this);
 		}
 
-		::System::Void EBJMJDJFGFN(::PipelineCamera::CameraVariableSubModule_1<::PipelineCamera::WorldBasicCameraData>* FKMJKPGNCJI, ::MoleMole::Cameras::OverlookCameraConfig*& DFMKILICPFB)
+		::PipelineCamera::WorldBasicCameraData EABBEOJLGOA()
 		{
-			return ((::System::Void(*)(::PVOID, ::PipelineCamera::CameraVariableSubModule_1<::PipelineCamera::WorldBasicCameraData>*, ::MoleMole::Cameras::OverlookCameraConfig*&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_EBJMJDJFGFN_OFFSET))(this, FKMJKPGNCJI, DFMKILICPFB);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_EABBEOJLGOA_OFFSET))(this);
 		}
 
-		::PipelineCamera::WorldBasicCameraData FFDBJPEBMDF()
+		::UnityEngine::BoundingSphere GBNIGDBFFLG()
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_FFDBJPEBMDF_OFFSET))(this);
+			return ((::UnityEngine::BoundingSphere(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_GBNIGDBFFLG_OFFSET))(this);
 		}
 
-		::PipelineCamera::WorldBasicCameraData JEHEPCKOJFO(::PipelineCamera::WorldBasicCameraData PJBDLMBIIBH, ::UnityEngine::BoundingSphere HODAIDNDKHD)
+		::System::Void FBFLDLJEBIB(::FCMDDLCFKOC* LJGNDFNFGLK)
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData, ::UnityEngine::BoundingSphere))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_JEHEPCKOJFO_OFFSET))(this, PJBDLMBIIBH, HODAIDNDKHD);
+			return ((::System::Void(*)(::PVOID, ::FCMDDLCFKOC*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_FBFLDLJEBIB_OFFSET))(this, LJGNDFNFGLK);
 		}
 
-		::PipelineCamera::ScopedDelegateHandle ANJAOOMDFLA(::MoleMole::Cameras::OverlookCameraConfig*& DFMKILICPFB)
+		::PipelineCamera::WorldBasicCameraData OELDFGFKCIN(::PipelineCamera::WorldBasicCameraData BFEOHPBECEH, ::UnityEngine::BoundingSphere KDGLIEKCDJB)
 		{
-			return ((::PipelineCamera::ScopedDelegateHandle(*)(::PVOID, ::MoleMole::Cameras::OverlookCameraConfig*&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ANJAOOMDFLA_OFFSET))(this, DFMKILICPFB);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData, ::UnityEngine::BoundingSphere))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OELDFGFKCIN_OFFSET))(this, BFEOHPBECEH, KDGLIEKCDJB);
 		}
 
-		::Cysharp::Threading::Tasks::UniTaskVoid CFHBPGGKCFN(::MoleMole::Cameras::OverlookCameraConfig* DFMKILICPFB)
+		::PipelineCamera::WorldBasicCameraData INCCCDJNING(::PipelineCamera::CameraVariableFetchContext_1<::PipelineCamera::WorldBasicCameraData> LHKBJKKDCAG)
 		{
-			return ((::Cysharp::Threading::Tasks::UniTaskVoid(*)(::PVOID, ::MoleMole::Cameras::OverlookCameraConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_CFHBPGGKCFN_OFFSET))(this, DFMKILICPFB);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::CameraVariableFetchContext_1<::PipelineCamera::WorldBasicCameraData>))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_INCCCDJNING_OFFSET))(this, LHKBJKKDCAG);
 		}
 
-		::PipelineCamera::WorldBasicCameraData ECIMKJEAPNI(::PipelineCamera::WorldBasicCameraData PJBDLMBIIBH, ::UnityEngine::BoundingSphere HODAIDNDKHD)
+		::PipelineCamera::WorldBasicCameraData ENJOPCGPPOB()
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData, ::UnityEngine::BoundingSphere))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ECIMKJEAPNI_OFFSET))(this, PJBDLMBIIBH, HODAIDNDKHD);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ENJOPCGPPOB_OFFSET))(this);
 		}
 
-		::PipelineCamera::WorldBasicCameraData JBCKOINENMJ()
+		::PipelineCamera::WorldBasicCameraData AFNHCDLDGLB()
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_JBCKOINENMJ_OFFSET))(this);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_AFNHCDLDGLB_OFFSET))(this);
 		}
 
-		::PipelineCamera::WorldBasicCameraData GIAOBHOJCDP(::PipelineCamera::CameraVariableFetchContext_1<::PipelineCamera::WorldBasicCameraData> ILNDOANENID)
+		::System::Single PIEDDDOPLCE(::System::Single OCFDDNPHFKB, ::System::Single KNLEJKDEJJH, ::System::Single MKGFMOECJJN, ::MoleMole::Cameras::ScopedOverlookCameraMode_CEEKHIGKFBE& param_3)
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::CameraVariableFetchContext_1<::PipelineCamera::WorldBasicCameraData>))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_GIAOBHOJCDP_OFFSET))(this, ILNDOANENID);
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single, ::MoleMole::Cameras::ScopedOverlookCameraMode_CEEKHIGKFBE&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_PIEDDDOPLCE_OFFSET))(this, OCFDDNPHFKB, KNLEJKDEJJH, MKGFMOECJJN, param_3);
 		}
 
-		::System::Void BFNKCLFNHLE(::DKCCJKFGKJG* DENJNGAAIME)
+		::System::Void FJOFELHIBGC(::PipelineCamera::WorldBasicCameraData& KOBJPNJNKAA)
 		{
-			return ((::System::Void(*)(::PVOID, ::DKCCJKFGKJG*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_BFNKCLFNHLE_OFFSET))(this, DENJNGAAIME);
+			return ((::System::Void(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_FJOFELHIBGC_OFFSET))(this, KOBJPNJNKAA);
 		}
 
-		::PipelineCamera::WorldBasicCameraData OKFFKNLOOIL(::PipelineCamera::WorldBasicCameraData PJBDLMBIIBH, ::UnityEngine::BoundingSphere HODAIDNDKHD)
+		::System::Boolean ADMBAJNMNJI(::FCMDDLCFKOC* NLIGAOIEMNM)
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData, ::UnityEngine::BoundingSphere))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OKFFKNLOOIL_OFFSET))(this, PJBDLMBIIBH, HODAIDNDKHD);
+			return ((::System::Boolean(*)(::PVOID, ::FCMDDLCFKOC*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ADMBAJNMNJI_OFFSET))(this, NLIGAOIEMNM);
 		}
 
-		::System::Boolean OLOAJBDNMHF(::DKCCJKFGKJG* IPMMCGDMODG)
+		::System::ValueTuple_2<::System::Single, ::System::Single> HHGDHJAJIFE(::MoleMole::Cameras::ScopedOverlookCameraMode_CEEKHIGKFBE& param_0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::DKCCJKFGKJG*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OLOAJBDNMHF_OFFSET))(this, IPMMCGDMODG);
+			return ((::System::ValueTuple_2<::System::Single, ::System::Single>(*)(::PVOID, ::MoleMole::Cameras::ScopedOverlookCameraMode_CEEKHIGKFBE&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_HHGDHJAJIFE_OFFSET))(this, param_0);
 		}
 
-		::PipelineCamera::WorldBasicCameraData OKJCHFGIKBH(::PipelineCamera::WorldBasicCameraData GPBKDGGEBCF)
+		::PipelineCamera::WorldBasicCameraData OPCCNEFPPHB(::PipelineCamera::WorldBasicCameraData BFEOHPBECEH, ::UnityEngine::BoundingSphere KDGLIEKCDJB)
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OKJCHFGIKBH_OFFSET))(this, GPBKDGGEBCF);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData, ::UnityEngine::BoundingSphere))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OPCCNEFPPHB_OFFSET))(this, BFEOHPBECEH, KDGLIEKCDJB);
 		}
 
-		::System::Void JLFNAHONPGB(::MoleMole::Cameras::OverlookCameraConfig* EJJNGFCGNAK, ::PipelineCamera::CameraCommandSpawnSubModules*& INBNCFGMKCL, ::PipelineCamera::CameraCommandUnSpawnSubModules*& MJJIOHKLAKK)
+		::PipelineCamera::ScopedDelegateHandle IFGFDLGLKOD(::MoleMole::Cameras::OverlookCameraConfig*& HBJOMBHDEDL)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Cameras::OverlookCameraConfig*, ::PipelineCamera::CameraCommandSpawnSubModules*&, ::PipelineCamera::CameraCommandUnSpawnSubModules*&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_JLFNAHONPGB_OFFSET))(this, EJJNGFCGNAK, INBNCFGMKCL, MJJIOHKLAKK);
+			return ((::PipelineCamera::ScopedDelegateHandle(*)(::PVOID, ::MoleMole::Cameras::OverlookCameraConfig*&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_IFGFDLGLKOD_OFFSET))(this, HBJOMBHDEDL);
 		}
 
-		::UnityEngine::BoundingSphere JLPHCPJBDGG()
+		::PipelineCamera::WorldBasicCameraData LOFNNOKJENI(::PipelineCamera::WorldBasicCameraData EKMFHPHGGOO)
 		{
-			return ((::UnityEngine::BoundingSphere(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_JLPHCPJBDGG_OFFSET))(this);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_LOFNNOKJENI_OFFSET))(this, EKMFHPHGGOO);
 		}
 
-		::PipelineCamera::WorldBasicCameraData OCANJFPDHAA()
+		::System::Void CMNPAGOEIJO(::FCMDDLCFKOC* LJGNDFNFGLK)
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OCANJFPDHAA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::FCMDDLCFKOC*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_CMNPAGOEIJO_OFFSET))(this, LJGNDFNFGLK);
 		}
 
-		::UnityEngine::Vector3 MGKJNNGDCOO()
+		::System::Void KPICEFFHCLG()
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_MGKJNNGDCOO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_KPICEFFHCLG_OFFSET))(this);
 		}
 
-		::PipelineCamera::WorldBasicCameraData AHCDDGDCBEA()
+		::System::Void MDAKDILANJP(::MoleMole::Cameras::OverlookCameraConfig* KGKPEAFMJNE, ::PipelineCamera::CameraCommandSpawnSubModules*& HCELEKDDMFA, ::PipelineCamera::CameraCommandUnSpawnSubModules*& AGDJNKMLKAK)
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_AHCDDGDCBEA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Cameras::OverlookCameraConfig*, ::PipelineCamera::CameraCommandSpawnSubModules*&, ::PipelineCamera::CameraCommandUnSpawnSubModules*&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_MDAKDILANJP_OFFSET))(this, KGKPEAFMJNE, HCELEKDDMFA, AGDJNKMLKAK);
 		}
 
-		::PipelineCamera::WorldBasicCameraData DFFBGMLDFOJ(::PipelineCamera::WorldBasicCameraData GPBKDGGEBCF)
+		::PipelineCamera::WorldBasicCameraData AOJBCKOJFFO(::PipelineCamera::WorldBasicCameraData BFEOHPBECEH, ::UnityEngine::BoundingSphere KDGLIEKCDJB)
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_DFFBGMLDFOJ_OFFSET))(this, GPBKDGGEBCF);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData, ::UnityEngine::BoundingSphere))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_AOJBCKOJFFO_OFFSET))(this, BFEOHPBECEH, KDGLIEKCDJB);
 		}
 
-		::System::Void DIDBPABJPMF(::PipelineCamera::WorldBasicCameraData& IIHGNBNLLNG)
+		::PipelineCamera::WorldBasicCameraData IBKHBPCOOEB(::PipelineCamera::WorldBasicCameraData BFEOHPBECEH, ::UnityEngine::BoundingSphere KDGLIEKCDJB)
 		{
-			return ((::System::Void(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_DIDBPABJPMF_OFFSET))(this, IIHGNBNLLNG);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData, ::UnityEngine::BoundingSphere))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_IBKHBPCOOEB_OFFSET))(this, BFEOHPBECEH, KDGLIEKCDJB);
 		}
 
-		::System::ValueTuple_2<::System::Single, ::System::Single> AENJJMLMPGM(::MoleMole::Cameras::ScopedOverlookCameraMode_GPLCDLEGLPG& param_0)
+		::PipelineCamera::WorldBasicCameraData APNOPDLLKKA(::PipelineCamera::WorldBasicCameraData EKMFHPHGGOO)
 		{
-			return ((::System::ValueTuple_2<::System::Single, ::System::Single>(*)(::PVOID, ::MoleMole::Cameras::ScopedOverlookCameraMode_GPLCDLEGLPG&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_AENJJMLMPGM_OFFSET))(this, param_0);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_APNOPDLLKKA_OFFSET))(this, EKMFHPHGGOO);
 		}
 
-		::System::ValueTuple_2<::System::Single, ::System::Single> ANBMOLJGOCN(::MoleMole::Cameras::ScopedOverlookCameraMode_GPLCDLEGLPG& param_0)
+		::System::Single BNHHNJPAHGP(::System::Single JBNNBNJMIEN, ::System::Single PNBPACBHPDN, ::MoleMole::Cameras::ScopedOverlookCameraMode_CEEKHIGKFBE& param_2)
 		{
-			return ((::System::ValueTuple_2<::System::Single, ::System::Single>(*)(::PVOID, ::MoleMole::Cameras::ScopedOverlookCameraMode_GPLCDLEGLPG&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ANBMOLJGOCN_OFFSET))(this, param_0);
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single, ::MoleMole::Cameras::ScopedOverlookCameraMode_CEEKHIGKFBE&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_BNHHNJPAHGP_OFFSET))(this, JBNNBNJMIEN, PNBPACBHPDN, param_2);
 		}
 
-		::System::Void MPPEKPDIDFO()
+		::UnityEngine::Vector3 IJBFEBKNMCF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_MPPEKPDIDFO_OFFSET))(this);
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_IJBFEBKNMCF_OFFSET))(this);
 		}
 
-		::PipelineCamera::WorldBasicCameraData OMHOEKPJDLG(::PipelineCamera::WorldBasicCameraData PJBDLMBIIBH, ::UnityEngine::BoundingSphere HODAIDNDKHD)
+		::Cysharp::Threading::Tasks::UniTaskVoid ABINEGELPNO(::MoleMole::Cameras::OverlookCameraConfig* HBJOMBHDEDL)
 		{
-			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID, ::PipelineCamera::WorldBasicCameraData, ::UnityEngine::BoundingSphere))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_OMHOEKPJDLG_OFFSET))(this, PJBDLMBIIBH, HODAIDNDKHD);
+			return ((::Cysharp::Threading::Tasks::UniTaskVoid(*)(::PVOID, ::MoleMole::Cameras::OverlookCameraConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_ABINEGELPNO_OFFSET))(this, HBJOMBHDEDL);
 		}
 
-		::System::Single LFLPKHCNNCB(::System::Single MHHHEIHIICP, ::System::Single KFCLKOAHMKC, ::System::Single EJAOAGGJHHA, ::MoleMole::Cameras::ScopedOverlookCameraMode_GPLCDLEGLPG& param_3)
+		::System::Void MHKELNKDHFN(::PipelineCamera::CameraVariableSubModule_1<::PipelineCamera::WorldBasicCameraData>* MPIKOMDCGHG, ::MoleMole::Cameras::OverlookCameraConfig*& HBJOMBHDEDL)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single, ::MoleMole::Cameras::ScopedOverlookCameraMode_GPLCDLEGLPG&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_LFLPKHCNNCB_OFFSET))(this, MHHHEIHIICP, KFCLKOAHMKC, EJAOAGGJHHA, param_3);
+			return ((::System::Void(*)(::PVOID, ::PipelineCamera::CameraVariableSubModule_1<::PipelineCamera::WorldBasicCameraData>*, ::MoleMole::Cameras::OverlookCameraConfig*&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_MHKELNKDHFN_OFFSET))(this, MPIKOMDCGHG, HBJOMBHDEDL);
 		}
 
-		::System::Void EGKKAEKNPCJ(::DKCCJKFGKJG* DENJNGAAIME)
+		::System::ValueTuple_2<::System::Single, ::System::Single> EAFJAILHEMC(::MoleMole::Cameras::ScopedOverlookCameraMode_CEEKHIGKFBE& param_0)
 		{
-			return ((::System::Void(*)(::PVOID, ::DKCCJKFGKJG*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_EGKKAEKNPCJ_OFFSET))(this, DENJNGAAIME);
+			return ((::System::ValueTuple_2<::System::Single, ::System::Single>(*)(::PVOID, ::MoleMole::Cameras::ScopedOverlookCameraMode_CEEKHIGKFBE&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_EAFJAILHEMC_OFFSET))(this, param_0);
 		}
 
-		::System::Single JPCFMNEJBDG(::System::Single NELAJOPANDI, ::System::Single ICJCLINBNID, ::MoleMole::Cameras::ScopedOverlookCameraMode_GPLCDLEGLPG& param_2)
+		::PipelineCamera::WorldBasicCameraData APIEMNLEMFD()
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single, ::MoleMole::Cameras::ScopedOverlookCameraMode_GPLCDLEGLPG&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_JPCFMNEJBDG_OFFSET))(this, NELAJOPANDI, ICJCLINBNID, param_2);
+			return ((::PipelineCamera::WorldBasicCameraData(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_SCOPEDOVERLOOKCAMERAMODE_APIEMNLEMFD_OFFSET))(this);
 		}
 	};
 }

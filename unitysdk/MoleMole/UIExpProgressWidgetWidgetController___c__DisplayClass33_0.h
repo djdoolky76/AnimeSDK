@@ -6,20 +6,20 @@ namespace MoleMole { class UIExpProgressWidgetWidgetController; }
 namespace System { class Action; }
 namespace System::Collections { class IEnumerator; }
 
-#define MOLEMOLE_UIEXPPROGRESSWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16ECC890)
-#define MOLEMOLE_UIEXPPROGRESSWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS33_0__STARTEXPPROGRESS_G___FULL_HANDLE_1_OFFSET UNITYSDK_OFFSET(0x16ECC900)
-#define MOLEMOLE_UIEXPPROGRESSWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS33_0__STARTEXPPROGRESS_G____FILL_EXP_0_OFFSET UNITYSDK_OFFSET(0x16ECC8A0)
+#define MOLEMOLE_UIEXPPROGRESSWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19475FB0)
+#define MOLEMOLE_UIEXPPROGRESSWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS33_0__STARTEXPPROGRESS_G___FULL_HANDLE_1_OFFSET UNITYSDK_OFFSET(0x19476020)
+#define MOLEMOLE_UIEXPPROGRESSWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS33_0__STARTEXPPROGRESS_G____FILL_EXP_0_OFFSET UNITYSDK_OFFSET(0x19475FC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIExpProgressWidgetWidgetController___c__DisplayClass33_0_TypeDefinitionIndex = 40882;
+	inline static constexpr unsigned int UIExpProgressWidgetWidgetController___c__DisplayClass33_0_TypeDefinitionIndex = 90770;
 
 	class UIExpProgressWidgetWidgetController___c__DisplayClass33_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIExpProgressWidgetWidgetController* __4__this; // 0x10
-		::System::Int32 addExpPerS; // 0x18
-		::System::Single inFillDuration; // 0x1C
+		::System::Single inFillDuration; // 0x18
+		::System::Int32 addExpPerS; // 0x1C
 
 		::System::Void _ctor()
 		{

@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace UnityEngine::Timeline { class TrackAsset; }
 
-#define UNITYENGINE_TIMELINE_TIMELINEASSET___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x200242D0)
-#define UNITYENGINE_TIMELINE_TIMELINEASSET___C__DISPLAYCLASS45_0__GETOUTPUTTRACK_B__0_OFFSET UNITYSDK_OFFSET(0x200242E0)
+#define UNITYENGINE_TIMELINE_TIMELINEASSET___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x217A0870)
+#define UNITYENGINE_TIMELINE_TIMELINEASSET___C__DISPLAYCLASS45_0__GETOUTPUTTRACK_B__0_OFFSET UNITYSDK_OFFSET(0x217A0880)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TimelineAsset___c__DisplayClass45_0_TypeDefinitionIndex = 32360;
+	inline static constexpr unsigned int TimelineAsset___c__DisplayClass45_0_TypeDefinitionIndex = 33268;
 
 	class TimelineAsset___c__DisplayClass45_0 : public ::System::Object
 	{

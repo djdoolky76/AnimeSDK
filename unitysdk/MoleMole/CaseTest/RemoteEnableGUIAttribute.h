@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MOLEMOLE_CASETEST_REMOTEENABLEGUIATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x12759410)
+#define MOLEMOLE_CASETEST_REMOTEENABLEGUIATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x13E02330)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int RemoteEnableGUIAttribute_TypeDefinitionIndex = 57560;
+	inline static constexpr unsigned int RemoteEnableGUIAttribute_TypeDefinitionIndex = 43623;
 
 	class RemoteEnableGUIAttribute : public ::System::Attribute
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIHOLLOWROLEDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x178698C0)
+#define MOLEMOLE_UIHOLLOWROLEDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170DCF70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowRoleDialogContext_TypeDefinitionIndex = 68129;
+	inline static constexpr unsigned int UIHollowRoleDialogContext_TypeDefinitionIndex = 63596;
 
 	class UIHollowRoleDialogContext : public ::MoleMole::UIControllerContextBase
 	{

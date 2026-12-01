@@ -3,11 +3,11 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LongPressTriggerStateType_TypeDefinitionIndex = 63232;
+	inline static constexpr unsigned int LongPressTriggerStateType_TypeDefinitionIndex = 70298;
 
 	enum class LongPressTriggerStateType : ::System::Int32
 	{
-		OnRealTrigger = 1,
 		OnPointDown = 0,
+		OnRealTrigger = 1,
 	};
 }

@@ -6,12 +6,12 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_MATERIALRECORDERTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x1F1ADB00)
-#define MOLEMOLE_TIMELINE_MATERIALRECORDERTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1ADBD0)
+#define MOLEMOLE_TIMELINE_MATERIALRECORDERTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x208922B0)
+#define MOLEMOLE_TIMELINE_MATERIALRECORDERTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x20892380)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int MaterialRecorderTrack_TypeDefinitionIndex = 32279;
+	inline static constexpr unsigned int MaterialRecorderTrack_TypeDefinitionIndex = 33187;
 
 	class MaterialRecorderTrack : public ::MoleMole::Timeline::MaterialBaseTrack
 	{

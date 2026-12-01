@@ -4,10 +4,10 @@
 
 namespace UnityEngine { class Material; }
 
-#define WEAPONTRANSMATMODIFIER_SETUPWEAPONTRANSPARENTMATERIAL_OFFSET UNITYSDK_OFFSET(0x1D8DCD40)
-#define WEAPONTRANSMATMODIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8DD0D0)
+#define WEAPONTRANSMATMODIFIER_SETUPWEAPONTRANSPARENTMATERIAL_OFFSET UNITYSDK_OFFSET(0x1ED4ECF0)
+#define WEAPONTRANSMATMODIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED4F080)
 
-inline static constexpr unsigned int WeaponTransMatModifier_TypeDefinitionIndex = 26273;
+inline static constexpr unsigned int WeaponTransMatModifier_TypeDefinitionIndex = 27197;
 
 class WeaponTransMatModifier : public ::UnityEngine::MonoBehaviour
 {

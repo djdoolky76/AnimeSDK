@@ -3,23 +3,24 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define DEST_MATH_VECTOR2EX_INFORMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD678E0)
+#define DEST_MATH_VECTOR2EX_INFORMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x214A7460)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Vector2ex_Information_TypeDefinitionIndex = 34976;
+	inline static constexpr unsigned int Vector2ex_Information_TypeDefinitionIndex = 35884;
 
 	class Vector2ex_Information : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Int32>* Extreme; // 0x10
-		::Il2CppArray<::UnityEngine::Vector2>* Direction; // 0x18
-		::UnityEngine::Vector2 Min; // 0x20
-		::UnityEngine::Vector2 Origin; // 0x28
-		::System::Single MaxRange; // 0x30
-		::UnityEngine::Vector2 Max; // 0x34
-		::System::Int32 Dimension; // 0x3C
-		::System::Boolean ExtremeCCW; // 0x40
+		::Il2CppArray<::UnityEngine::Vector2>* Direction; // 0x10
+		::Il2CppArray<::System::Int32>* Extreme; // 0x18
+		::UnityEngine::Vector2 Max; // 0x20
+		::System::Single MaxRange; // 0x28
+		::System::Int32 Dimension; // 0x2C
+		::System::Boolean ExtremeCCW; // 0x30
+		::System::Byte _padding0[0x3];
+		::UnityEngine::Vector2 Origin; // 0x34
+		::UnityEngine::Vector2 Min; // 0x3C
 
 		::System::Void _ctor()
 		{

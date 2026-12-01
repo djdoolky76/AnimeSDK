@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITY_COLLECTIONS_NATIVEQUEUEBLOCKPOOLDATA_ALLOCATEBLOCK_OFFSET UNITYSDK_OFFSET(0x9B7600)
-#define UNITY_COLLECTIONS_NATIVEQUEUEBLOCKPOOLDATA_FREEBLOCK_OFFSET UNITYSDK_OFFSET(0x9B7670)
+#define UNITY_COLLECTIONS_NATIVEQUEUEBLOCKPOOLDATA_ALLOCATEBLOCK_OFFSET UNITYSDK_OFFSET(0xA3D070)
+#define UNITY_COLLECTIONS_NATIVEQUEUEBLOCKPOOLDATA_FREEBLOCK_OFFSET UNITYSDK_OFFSET(0xA3D0E0)
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int NativeQueueBlockPoolData_TypeDefinitionIndex = 18023;
+	inline static constexpr unsigned int NativeQueueBlockPoolData_TypeDefinitionIndex = 18583;
 
 	struct alignas(4) NativeQueueBlockPoolData
 	{

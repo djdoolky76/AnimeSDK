@@ -9,11 +9,11 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_MARCELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x162D2860)
+#define MOLEMOLE_MARCELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1954B3B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MarcelConfig_TypeDefinitionIndex = 69138;
+	inline static constexpr unsigned int MarcelConfig_TypeDefinitionIndex = 42367;
 
 	class MarcelConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriFsBindRequest_BindType_TypeDefinitionIndex = 34517;
+	inline static constexpr unsigned int CriFsBindRequest_BindType_TypeDefinitionIndex = 35425;
 
 	enum class CriFsBindRequest_BindType : ::System::Int32
 	{

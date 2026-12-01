@@ -3,18 +3,18 @@
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int AccessoryDirtyFlags_TypeDefinitionIndex = 60737;
+	inline static constexpr unsigned int AccessoryDirtyFlags_TypeDefinitionIndex = 77377;
 
 	enum class AccessoryDirtyFlags : ::System::Byte
 	{
-		DeviceWheelBinding = 64,
-		FollowTopology = 8,
-		Visibility = 1,
-		FollowSource = 16,
-		All = 127,
-		RendererBinding = 2,
-		GpuMaterial = 4,
-		FollowEnable = 32,
 		None = 0,
+		FollowSource = 16,
+		FollowTopology = 8,
+		DeviceWheelBinding = 64,
+		FollowEnable = 32,
+		RendererBinding = 2,
+		Visibility = 1,
+		GpuMaterial = 4,
+		All = 127,
 	};
 }

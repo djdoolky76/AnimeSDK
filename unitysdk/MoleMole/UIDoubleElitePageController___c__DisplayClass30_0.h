@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1968F4F0)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__DISPLAYCLASS30_0__ONCLICKCONSOLECHECKCONSUMEBTN_G__ONCLICKITEMBTN_0_OFFSET UNITYSDK_OFFSET(0x19692350)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17097980)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__DISPLAYCLASS30_0__ONCLICKCONSOLECHECKCONSUMEBTN_G__ONCLICKITEMBTN_0_OFFSET UNITYSDK_OFFSET(0x17098E20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDoubleElitePageController___c__DisplayClass30_0_TypeDefinitionIndex = 55845;
+	inline static constexpr unsigned int UIDoubleElitePageController___c__DisplayClass30_0_TypeDefinitionIndex = 67558;
 
 	class UIDoubleElitePageController___c__DisplayClass30_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::HGAJKHIMKJP*>* items; // 0x10
+		::System::Collections::Generic::List_1<::LLCDNGJDBDO*>* items; // 0x10
 
 		::System::Void _ctor()
 		{

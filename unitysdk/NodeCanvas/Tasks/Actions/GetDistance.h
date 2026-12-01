@@ -5,13 +5,13 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_TASKS_ACTIONS_GETDISTANCE_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1D490320)
-#define NODECANVAS_TASKS_ACTIONS_GETDISTANCE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1D4903A0)
-#define NODECANVAS_TASKS_ACTIONS_GETDISTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D490520)
+#define NODECANVAS_TASKS_ACTIONS_GETDISTANCE_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1F4D9240)
+#define NODECANVAS_TASKS_ACTIONS_GETDISTANCE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1F4D92C0)
+#define NODECANVAS_TASKS_ACTIONS_GETDISTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D9440)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int GetDistance_TypeDefinitionIndex = 29441;
+	inline static constexpr unsigned int GetDistance_TypeDefinitionIndex = 30162;
 
 	class GetDistance
 	{

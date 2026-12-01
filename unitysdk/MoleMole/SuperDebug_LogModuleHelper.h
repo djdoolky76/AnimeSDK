@@ -6,22 +6,22 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_SUPERDEBUG_LOGMODULEHELPER_GET_SWITCHKEYARRAY_OFFSET UNITYSDK_OFFSET(0x1F3E65E0)
-#define MOLEMOLE_SUPERDEBUG_LOGMODULEHELPER_INITLOGMODULECOLOR_OFFSET UNITYSDK_OFFSET(0x1F3E6AC0)
-#define MOLEMOLE_SUPERDEBUG_LOGMODULEHELPER_INITLOGMODULEHELPER_OFFSET UNITYSDK_OFFSET(0x1F3E6A00)
-#define MOLEMOLE_SUPERDEBUG_LOGMODULEHELPER_INITSWITCHKEYARRAY_OFFSET UNITYSDK_OFFSET(0x1F3E6620)
-#define MOLEMOLE_SUPERDEBUG_LOGMODULEHELPER_RESETLOGMODULEHELPER_OFFSET UNITYSDK_OFFSET(0x1F3E6770)
+#define MOLEMOLE_SUPERDEBUG_LOGMODULEHELPER_GET_SWITCHKEYARRAY_OFFSET UNITYSDK_OFFSET(0x20F41260)
+#define MOLEMOLE_SUPERDEBUG_LOGMODULEHELPER_INITLOGMODULECOLOR_OFFSET UNITYSDK_OFFSET(0x20F41760)
+#define MOLEMOLE_SUPERDEBUG_LOGMODULEHELPER_INITLOGMODULEHELPER_OFFSET UNITYSDK_OFFSET(0x20F416A0)
+#define MOLEMOLE_SUPERDEBUG_LOGMODULEHELPER_INITSWITCHKEYARRAY_OFFSET UNITYSDK_OFFSET(0x20F412A0)
+#define MOLEMOLE_SUPERDEBUG_LOGMODULEHELPER_RESETLOGMODULEHELPER_OFFSET UNITYSDK_OFFSET(0x20F413F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SuperDebug_LogModuleHelper_TypeDefinitionIndex = 7953;
+	inline static constexpr unsigned int SuperDebug_LogModuleHelper_TypeDefinitionIndex = 7847;
 
 	class SuperDebug_LogModuleHelper : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet__switchKeyArray()
 		{
-			return (::System::Collections::Generic::List_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(SuperDebug_LogModuleHelper_TypeDefinitionIndex)->GetStaticField(0x71B0);
+			return (::System::Collections::Generic::List_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(SuperDebug_LogModuleHelper_TypeDefinitionIndex)->GetStaticField(0x7240);
 		}
 
 		static ::System::Collections::Generic::List_1<::System::String*>* get_SwitchKeyArray()

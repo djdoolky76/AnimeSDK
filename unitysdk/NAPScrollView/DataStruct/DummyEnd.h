@@ -3,7 +3,7 @@
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int DummyEnd_TypeDefinitionIndex = 65895;
+	inline static constexpr unsigned int DummyEnd_TypeDefinitionIndex = 78914;
 
 	enum class DummyEnd : ::System::Int32
 	{

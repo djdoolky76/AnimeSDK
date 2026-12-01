@@ -3,13 +3,13 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int ESceneUnitType_TypeDefinitionIndex = 9548;
+	inline static constexpr unsigned int ESceneUnitType_TypeDefinitionIndex = 11929;
 
 	enum class ESceneUnitType : ::System::Int16
 	{
-		Player = 1,
-		Avatar = 2,
 		Npc = 0,
+		Avatar = 2,
 		Buddy = 3,
+		Player = 1,
 	};
 }

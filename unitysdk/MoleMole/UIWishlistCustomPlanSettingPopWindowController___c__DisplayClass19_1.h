@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1719A830)
-#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_1__REFRESHAVATARTYPEVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1719A840)
+#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1983F330)
+#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_1__REFRESHAVATARTYPEVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1983F340)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWishlistCustomPlanSettingPopWindowController___c__DisplayClass19_1_TypeDefinitionIndex = 79211;
+	inline static constexpr unsigned int UIWishlistCustomPlanSettingPopWindowController___c__DisplayClass19_1_TypeDefinitionIndex = 73705;
 
 	template <typename T>
 	class UIWishlistCustomPlanSettingPopWindowController___c__DisplayClass19_1 : public ::System::Object

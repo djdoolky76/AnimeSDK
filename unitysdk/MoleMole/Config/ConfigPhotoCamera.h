@@ -5,12 +5,12 @@
 namespace MoleMole::Config { class CharacterConfigPhotoCamera; }
 namespace MoleMole::Config { class UIConfigPhotoCamera; }
 
-#define MOLEMOLE_CONFIG_CONFIGPHOTOCAMERA_RELOADCONFIG_OFFSET UNITYSDK_OFFSET(0x1C6CC2E0)
-#define MOLEMOLE_CONFIG_CONFIGPHOTOCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6CC480)
+#define MOLEMOLE_CONFIG_CONFIGPHOTOCAMERA_RELOADCONFIG_OFFSET UNITYSDK_OFFSET(0x1DA41610)
+#define MOLEMOLE_CONFIG_CONFIGPHOTOCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA417B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPhotoCamera_TypeDefinitionIndex = 88657;
+	inline static constexpr unsigned int ConfigPhotoCamera_TypeDefinitionIndex = 46717;
 
 	class ConfigPhotoCamera : public ::Foundation::MihoyoSerializedScriptableObject
 	{

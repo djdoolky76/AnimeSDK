@@ -5,12 +5,12 @@
 namespace MoleMole::Config { class CameraStoryDataActiveCondition; }
 namespace MoleMole::Config { class ConfigCameraStory; }
 
-#define MOLEMOLE_CONFIG_CAMERASTORYDATAENTRY_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x19294CA0)
-#define MOLEMOLE_CONFIG_CAMERASTORYDATAENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x19294D00)
+#define MOLEMOLE_CONFIG_CAMERASTORYDATAENTRY_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x1BC94800)
+#define MOLEMOLE_CONFIG_CAMERASTORYDATAENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC94860)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CameraStoryDataEntry_TypeDefinitionIndex = 62577;
+	inline static constexpr unsigned int CameraStoryDataEntry_TypeDefinitionIndex = 85034;
 
 	class CameraStoryDataEntry : public ::System::Object
 	{

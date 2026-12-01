@@ -9,7 +9,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int LetAsyncNode_1_TypeDefinitionIndex = 8038;
+	inline static constexpr unsigned int LetAsyncNode_1_TypeDefinitionIndex = 8466;
 
 	template <typename T>
 	class LetAsyncNode_1

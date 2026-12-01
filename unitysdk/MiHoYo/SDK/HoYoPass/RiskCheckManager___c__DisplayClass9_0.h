@@ -8,21 +8,21 @@ namespace MiHoYo::SDK::HoYoPass { class RiskCheckManager; }
 namespace MiHoYo::SDK::PC::OS { class GeetestV4Model; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_HOYOPASS_RISKCHECKMANAGER___C__DISPLAYCLASS9_0__CREATERISKCHECK_B__0_OFFSET UNITYSDK_OFFSET(0x1D1367C0)
-#define MIHOYO_SDK_HOYOPASS_RISKCHECKMANAGER___C__DISPLAYCLASS9_0__CREATERISKCHECK_B__1_OFFSET UNITYSDK_OFFSET(0x1D136C90)
-#define MIHOYO_SDK_HOYOPASS_RISKCHECKMANAGER___C__DISPLAYCLASS9_0__CREATERISKCHECK_B__2_OFFSET UNITYSDK_OFFSET(0x1D136D10)
-#define MIHOYO_SDK_HOYOPASS_RISKCHECKMANAGER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1367B0)
+#define MIHOYO_SDK_HOYOPASS_RISKCHECKMANAGER___C__DISPLAYCLASS9_0__CREATERISKCHECK_B__0_OFFSET UNITYSDK_OFFSET(0x1E6B9CE0)
+#define MIHOYO_SDK_HOYOPASS_RISKCHECKMANAGER___C__DISPLAYCLASS9_0__CREATERISKCHECK_B__1_OFFSET UNITYSDK_OFFSET(0x1E6BA1B0)
+#define MIHOYO_SDK_HOYOPASS_RISKCHECKMANAGER___C__DISPLAYCLASS9_0__CREATERISKCHECK_B__2_OFFSET UNITYSDK_OFFSET(0x1E6BA230)
+#define MIHOYO_SDK_HOYOPASS_RISKCHECKMANAGER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6B9CD0)
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int RiskCheckManager___c__DisplayClass9_0_TypeDefinitionIndex = 19599;
+	inline static constexpr unsigned int RiskCheckManager___c__DisplayClass9_0_TypeDefinitionIndex = 20173;
 
 	class RiskCheckManager___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::PC::OS::GeetestV4Model* aigisParams; // 0x10
-		::MiHoYo::SDK::Web* geetestV4Web; // 0x18
-		::MiHoYo::SDK::HoYoPass::RiskCheckManager* __4__this; // 0x20
+		::MiHoYo::SDK::Web* geetestV4Web; // 0x10
+		::MiHoYo::SDK::HoYoPass::RiskCheckManager* __4__this; // 0x18
+		::MiHoYo::SDK::PC::OS::GeetestV4Model* aigisParams; // 0x20
 
 		::System::Void _ctor()
 		{

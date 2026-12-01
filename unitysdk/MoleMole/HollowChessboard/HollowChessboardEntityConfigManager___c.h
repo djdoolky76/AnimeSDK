@@ -2,27 +2,27 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HNGEILFEGAG;
+class IBJNDKKKKHJ;
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER___C_FODPNENGGDH_OFFSET UNITYSDK_OFFSET(0x1466FF00)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1466FEB0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1466FEF0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER___C_ONEODKGJNIH_OFFSET UNITYSDK_OFFSET(0x1648BDA0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1648BD50)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1648BD90)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int HollowChessboardEntityConfigManager___c_TypeDefinitionIndex = 68708;
+	inline static constexpr unsigned int HollowChessboardEntityConfigManager___c_TypeDefinitionIndex = 96468;
 
 	class HollowChessboardEntityConfigManager___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager___c_TypeDefinitionIndex)->GetStaticField(0x41B50);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager___c_TypeDefinitionIndex)->GetStaticField(0x49940);
 		}
-		static ::System::Action_1<::HNGEILFEGAG*>** StaticGet___9__7_0()
+		static ::System::Action_1<::IBJNDKKKKHJ*>** StaticGet___9__7_0()
 		{
-			return (::System::Action_1<::HNGEILFEGAG*>**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager___c_TypeDefinitionIndex)->GetStaticField(0x41B58);
+			return (::System::Action_1<::IBJNDKKKKHJ*>**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager___c_TypeDefinitionIndex)->GetStaticField(0x49948);
 		}
 
 		static ::System::Void _cctor()
@@ -35,9 +35,9 @@ namespace MoleMole::HollowChessboard
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Void FODPNENGGDH(::HNGEILFEGAG* GPOFBDLMLNJ)
+		::System::Void ONEODKGJNIH(::IBJNDKKKKHJ* BHAAOECPGCL)
 		{
-			return ((::System::Void(*)(::PVOID, ::HNGEILFEGAG*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER___C_FODPNENGGDH_OFFSET))(this, GPOFBDLMLNJ);
+			return ((::System::Void(*)(::PVOID, ::IBJNDKKKKHJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER___C_ONEODKGJNIH_OFFSET))(this, BHAAOECPGCL);
 		}
 	};
 }

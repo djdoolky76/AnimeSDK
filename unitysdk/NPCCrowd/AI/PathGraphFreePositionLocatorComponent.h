@@ -3,11 +3,11 @@
 #include "unitysdk/NPCCrowd/AI/PathGraphLocatorComponent.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define NPCCROWD_AI_PATHGRAPHFREEPOSITIONLOCATORCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x105D3750)
+#define NPCCROWD_AI_PATHGRAPHFREEPOSITIONLOCATORCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x120988B0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphFreePositionLocatorComponent_TypeDefinitionIndex = 87102;
+	inline static constexpr unsigned int PathGraphFreePositionLocatorComponent_TypeDefinitionIndex = 52095;
 
 	class PathGraphFreePositionLocatorComponent : public ::NPCCrowd::AI::PathGraphLocatorComponent
 	{

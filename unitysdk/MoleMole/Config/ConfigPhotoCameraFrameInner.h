@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class ConfigPhotoCameraFrame; }
 
-#define MOLEMOLE_CONFIG_CONFIGPHOTOCAMERAFRAMEINNER__CTOR_OFFSET UNITYSDK_OFFSET(0x12776410)
+#define MOLEMOLE_CONFIG_CONFIGPHOTOCAMERAFRAMEINNER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C12F330)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPhotoCameraFrameInner_TypeDefinitionIndex = 68186;
+	inline static constexpr unsigned int ConfigPhotoCameraFrameInner_TypeDefinitionIndex = 73036;
 
 	class ConfigPhotoCameraFrameInner : public ::Foundation::MihoyoSerializedScriptableObject
 	{

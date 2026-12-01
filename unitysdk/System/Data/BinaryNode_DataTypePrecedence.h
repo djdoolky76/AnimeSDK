@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int BinaryNode_DataTypePrecedence_TypeDefinitionIndex = 37290;
+	inline static constexpr unsigned int BinaryNode_DataTypePrecedence_TypeDefinitionIndex = 38208;
 
 	enum class BinaryNode_DataTypePrecedence : ::System::Int32
 	{

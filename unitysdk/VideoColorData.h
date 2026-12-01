@@ -7,10 +7,10 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define VIDEOCOLORDATA_ADDVIDEODATA_OFFSET UNITYSDK_OFFSET(0x1D9ECC60)
-#define VIDEOCOLORDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D9ECD90)
+#define VIDEOCOLORDATA_ADDVIDEODATA_OFFSET UNITYSDK_OFFSET(0x2079DFC0)
+#define VIDEOCOLORDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x2079E0F0)
 
-inline static constexpr unsigned int VideoColorData_TypeDefinitionIndex = 41483;
+inline static constexpr unsigned int VideoColorData_TypeDefinitionIndex = 96139;
 
 class VideoColorData : public ::UnityEngine::ScriptableObject
 {

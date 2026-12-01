@@ -4,11 +4,11 @@
 
 namespace UnityEngine::Rendering::Unversal { class SRPHelperExecuteContext; }
 
-#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREADSHAREDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF04810)
+#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREADSHAREDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E525680)
 
 namespace UnityEngine::Rendering::Unversal
 {
-	inline static constexpr unsigned int SRPThreadSharedData_TypeDefinitionIndex = 27323;
+	inline static constexpr unsigned int SRPThreadSharedData_TypeDefinitionIndex = 27626;
 
 	class SRPThreadSharedData : public ::System::Object
 	{

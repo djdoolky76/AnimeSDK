@@ -4,10 +4,10 @@
 
 namespace System { class Action; }
 
-#define CALLBACKSCOPE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1D6E8350)
-#define CALLBACKSCOPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6E8340)
+#define CALLBACKSCOPE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1EBD05C0)
+#define CALLBACKSCOPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD05B0)
 
-inline static constexpr unsigned int CallbackScope_TypeDefinitionIndex = 26456;
+inline static constexpr unsigned int CallbackScope_TypeDefinitionIndex = 27848;
 
 class CallbackScope : public ::System::Object
 {

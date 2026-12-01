@@ -7,22 +7,22 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::IO { class BinaryReader; }
 
-#define PARADOXNOTION_SERIALIZATION_V2BINARYDECODER_DECODE_OFFSET UNITYSDK_OFFSET(0x1EF6EFD0)
-#define PARADOXNOTION_SERIALIZATION_V2BINARYDECODER_READ7BITINT_OFFSET UNITYSDK_OFFSET(0x1EF700E0)
-#define PARADOXNOTION_SERIALIZATION_V2BINARYDECODER_READNODE_OFFSET UNITYSDK_OFFSET(0x1EF6F790)
-#define PARADOXNOTION_SERIALIZATION_V2BINARYDECODER_READSTRING_OFFSET UNITYSDK_OFFSET(0x1EF6FF30)
-#define PARADOXNOTION_SERIALIZATION_V2BINARYDECODER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF70140)
+#define PARADOXNOTION_SERIALIZATION_V2BINARYDECODER_DECODE_OFFSET UNITYSDK_OFFSET(0x1FE44F00)
+#define PARADOXNOTION_SERIALIZATION_V2BINARYDECODER_READ7BITINT_OFFSET UNITYSDK_OFFSET(0x1FE46010)
+#define PARADOXNOTION_SERIALIZATION_V2BINARYDECODER_READNODE_OFFSET UNITYSDK_OFFSET(0x1FE456C0)
+#define PARADOXNOTION_SERIALIZATION_V2BINARYDECODER_READSTRING_OFFSET UNITYSDK_OFFSET(0x1FE45E60)
+#define PARADOXNOTION_SERIALIZATION_V2BINARYDECODER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE46070)
 
 namespace ParadoxNotion::Serialization
 {
-	inline static constexpr unsigned int V2BinaryDecoder_TypeDefinitionIndex = 29934;
+	inline static constexpr unsigned int V2BinaryDecoder_TypeDefinitionIndex = 30802;
 
 	class V2BinaryDecoder : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Byte>** StaticGet_ExpectedMagic()
 		{
-			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(V2BinaryDecoder_TypeDefinitionIndex)->GetStaticField(0x27390);
+			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(V2BinaryDecoder_TypeDefinitionIndex)->GetStaticField(0x27D20);
 		}
 		// static const ::System::Byte TAG_NULL = 0x0; // 0x0
 		// static const ::System::Byte TAG_FALSE = 0x1; // 0x0

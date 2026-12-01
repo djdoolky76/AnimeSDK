@@ -15,74 +15,74 @@ namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine { class Texture3D; }
 
-#define VOLUMETRICMIST_APPLYQUALITYSETTING_OFFSET UNITYSDK_OFFSET(0x16E8AD40)
-#define VOLUMETRICMIST_GENERATEOPTIMIZEMESH_OFFSET UNITYSDK_OFFSET(0x16E8B140)
-#define VOLUMETRICMIST_INITMATERIAL_OFFSET UNITYSDK_OFFSET(0x16E8AB80)
-#define VOLUMETRICMIST_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x16E8C5F0)
-#define VOLUMETRICMIST_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16E8A960)
-#define VOLUMETRICMIST_ONLIGHTWEIGHTACTIVE_OFFSET UNITYSDK_OFFSET(0x16E8AB20)
-#define VOLUMETRICMIST_ONREALENABLE_OFFSET UNITYSDK_OFFSET(0x16E8AA20)
-#define VOLUMETRICMIST_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x16E8C680)
-#define VOLUMETRICMIST_ONWILLRENDEROBJECT_OFFSET UNITYSDK_OFFSET(0x16E8C6D0)
-#define VOLUMETRICMIST__CCTOR_OFFSET UNITYSDK_OFFSET(0x16E8CF50)
-#define VOLUMETRICMIST__CTOR_OFFSET UNITYSDK_OFFSET(0x16E8CEA0)
+#define VOLUMETRICMIST_APPLYQUALITYSETTING_OFFSET UNITYSDK_OFFSET(0x12CD5930)
+#define VOLUMETRICMIST_GENERATEOPTIMIZEMESH_OFFSET UNITYSDK_OFFSET(0x12CD5D30)
+#define VOLUMETRICMIST_INITMATERIAL_OFFSET UNITYSDK_OFFSET(0x12CD5770)
+#define VOLUMETRICMIST_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x12CD71E0)
+#define VOLUMETRICMIST_ONENABLE_OFFSET UNITYSDK_OFFSET(0x12CD5550)
+#define VOLUMETRICMIST_ONLIGHTWEIGHTACTIVE_OFFSET UNITYSDK_OFFSET(0x12CD5710)
+#define VOLUMETRICMIST_ONREALENABLE_OFFSET UNITYSDK_OFFSET(0x12CD5610)
+#define VOLUMETRICMIST_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x12CD7270)
+#define VOLUMETRICMIST_ONWILLRENDEROBJECT_OFFSET UNITYSDK_OFFSET(0x12CD72C0)
+#define VOLUMETRICMIST__CCTOR_OFFSET UNITYSDK_OFFSET(0x12CD7B40)
+#define VOLUMETRICMIST__CTOR_OFFSET UNITYSDK_OFFSET(0x12CD7A90)
 
-inline static constexpr unsigned int VolumetricMist_TypeDefinitionIndex = 26947;
+inline static constexpr unsigned int VolumetricMist_TypeDefinitionIndex = 27334;
 
 class VolumetricMist : public ::UnityEngine::MonoBehaviour
 {
 public:
-	static ::System::Int32* StaticGet__NoiseScale()
+	static ::System::Int32* StaticGet__MistParams2()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x5330);
-	}
-	static ::System::Int32* StaticGet__VolumeNoise()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x5334);
-	}
-	static ::System::Int32* StaticGet__NoiseChannelWeights()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x5338);
-	}
-	static ::System::Int32* StaticGet__NoiseOffset()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x533C);
-	}
-	static ::System::Int32* StaticGet__EdgeFade()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x5340);
-	}
-	static ::System::Int32* StaticGet__MainLightScatteringColor()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x5344);
-	}
-	static ::System::Int32* StaticGet__CustomVolumetricParams()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x5348);
-	}
-	static ::System::Int32* StaticGet__AmbientScatteringColor()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x534C);
-	}
-	static ::System::Int32* StaticGet__MistParamsPartA()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x5350);
-	}
-	static ::System::Int32* StaticGet__BoundingBoxScale()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x5354);
-	}
-	static ::System::Int32* StaticGet__MistParams1()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x5358);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58A0);
 	}
 	static ::System::Int32* StaticGet__MistMaskMap()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x535C);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58A4);
 	}
-	static ::System::Int32* StaticGet__MistParams2()
+	static ::System::Int32* StaticGet__BoundingBoxScale()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x5360);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58A8);
+	}
+	static ::System::Int32* StaticGet__AmbientScatteringColor()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58AC);
+	}
+	static ::System::Int32* StaticGet__EdgeFade()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58B0);
+	}
+	static ::System::Int32* StaticGet__NoiseOffset()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58B4);
+	}
+	static ::System::Int32* StaticGet__MistParamsPartA()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58B8);
+	}
+	static ::System::Int32* StaticGet__CustomVolumetricParams()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58BC);
+	}
+	static ::System::Int32* StaticGet__MistParams1()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58C0);
+	}
+	static ::System::Int32* StaticGet__VolumeNoise()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58C4);
+	}
+	static ::System::Int32* StaticGet__MainLightScatteringColor()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58C8);
+	}
+	static ::System::Int32* StaticGet__NoiseScale()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58CC);
+	}
+	static ::System::Int32* StaticGet__NoiseChannelWeights()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMist_TypeDefinitionIndex)->GetStaticField(0x58D0);
 	}
 	::UnityEngine::Material* VolumetricMistMaterial; // 0x18
 	::VolumetricMist_MistModeType MistMode; // 0x20

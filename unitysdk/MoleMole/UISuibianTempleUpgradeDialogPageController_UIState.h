@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JJEJBPGJPJN.h"
+#include "unitysdk/NDJMLGEEHAC.h"
 
-template <typename T> class LJHFMILANJA_1;
+template <typename T> class OFFOKECEPFF_1;
 
-#define MOLEMOLE_UISUIBIANTEMPLEUPGRADEDIALOGPAGECONTROLLER_UISTATE_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x14821870)
-#define MOLEMOLE_UISUIBIANTEMPLEUPGRADEDIALOGPAGECONTROLLER_UISTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x14821910)
+#define MOLEMOLE_UISUIBIANTEMPLEUPGRADEDIALOGPAGECONTROLLER_UISTATE_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x1A86DF10)
+#define MOLEMOLE_UISUIBIANTEMPLEUPGRADEDIALOGPAGECONTROLLER_UISTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A86DFB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleUpgradeDialogPageController_UIState_TypeDefinitionIndex = 89391;
+	inline static constexpr unsigned int UISuibianTempleUpgradeDialogPageController_UIState_TypeDefinitionIndex = 60933;
 
-	class UISuibianTempleUpgradeDialogPageController_UIState : public ::JJEJBPGJPJN
+	class UISuibianTempleUpgradeDialogPageController_UIState : public ::NDJMLGEEHAC
 	{
 	public:
-		::LJHFMILANJA_1<::System::Int32>* CurrentLevel; // 0x88
-		::LJHFMILANJA_1<::System::Boolean>* EnableUpgrade; // 0x90
+		::OFFOKECEPFF_1<::System::Int32>* CurrentLevel; // 0x88
+		::OFFOKECEPFF_1<::System::Boolean>* EnableUpgrade; // 0x90
 
 		::System::Void _ctor()
 		{

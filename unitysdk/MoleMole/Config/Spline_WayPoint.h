@@ -4,27 +4,27 @@
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class FKNIEPCILLG;
+class LODKMMPEDHL;
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x7DCDA0)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_EQUALS_OFFSET UNITYSDK_OFFSET(0x7DCD00)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x7DCF20)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x7DCE90)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x7DCDB0)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_GET_EMPTY_OFFSET UNITYSDK_OFFSET(0x1925F260)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_HLPHPBAODIF_OFFSET UNITYSDK_OFFSET(0x7DD0C0)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_IAEALJJMOKA_OFFSET UNITYSDK_OFFSET(0x7DD020)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_INCFIJKMIGG_OFFSET UNITYSDK_OFFSET(0x1925FDA0)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_JGBGPJACDOG_OFFSET UNITYSDK_OFFSET(0x7DCF80)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_KBMFDNKHBAP_OFFSET UNITYSDK_OFFSET(0x7DD030)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_NOGJIJMACNO_OFFSET UNITYSDK_OFFSET(0x1925FBD0)
-#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_PDHKICNJNGG_OFFSET UNITYSDK_OFFSET(0x7DCFF0)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x893A90)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_EQUALS_OFFSET UNITYSDK_OFFSET(0x8939F0)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FCJEACJMACP_OFFSET UNITYSDK_OFFSET(0x1CC48E00)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x893E00)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x893C10)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x893B80)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_GCBMLKHCMPC_OFFSET UNITYSDK_OFFSET(0x1CC48EE0)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x893AA0)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_GET_EMPTY_OFFSET UNITYSDK_OFFSET(0x1CC48490)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x893CE0)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_HKMLFHJLCLM_OFFSET UNITYSDK_OFFSET(0x893D10)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_ILGJKHHHFCN_OFFSET UNITYSDK_OFFSET(0x893C70)
+#define MOLEMOLE_CONFIG_SPLINE_WAYPOINT_KFOEDOONLKE_OFFSET UNITYSDK_OFFSET(0x893DA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int Spline_WayPoint_TypeDefinitionIndex = 80990;
+	inline static constexpr unsigned int Spline_WayPoint_TypeDefinitionIndex = 51263;
 
 	struct alignas(8) Spline_WayPoint
 	{
@@ -39,15 +39,15 @@ namespace MoleMole::Config
 		*/
 
 		/*
-		::System::Boolean Equals(::MoleMole::Config::Spline_WayPoint LIBPKNHDIGP)
+		::System::Boolean Equals(::MoleMole::Config::Spline_WayPoint AKKLNKEOECJ)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Config::Spline_WayPoint))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_EQUALS_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Config::Spline_WayPoint))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_EQUALS_OFFSET))(this, AKKLNKEOECJ);
 		}
 		*/
 
-		::System::Boolean Equals_1(::System::Object* EIFONLCJOPG)
+		::System::Boolean Equals_1(::System::Object* CCPFNEJPEPE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_EQUALS_1_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_EQUALS_1_OFFSET))(this, CCPFNEJPEPE);
 		}
 
 		::System::Int32 GetHashCode()
@@ -55,55 +55,55 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_GETHASHCODE_OFFSET))(this);
 		}
 
-		::System::Boolean FromFlx(::FlexBuffers::FlxValue HHIJHDFHPOI)
+		::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FROMFLX_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FROMFLX_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FROMBINARY_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 
-		::System::Boolean JGBGPJACDOG(::System::Object* MIALFKCCCPI)
+		::System::Boolean ILGJKHHHFCN(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_JGBGPJACDOG_OFFSET))(this, MIALFKCCCPI);
-		}
-
-		/*
-		static ::System::Boolean NOGJIJMACNO(::MoleMole::Config::Spline_WayPoint KILPCOMOCMD, ::MoleMole::Config::Spline_WayPoint BBCODANAFGI)
-		{
-			return ((::System::Boolean(*)(::MoleMole::Config::Spline_WayPoint, ::MoleMole::Config::Spline_WayPoint))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_NOGJIJMACNO_OFFSET))(KILPCOMOCMD, BBCODANAFGI);
-		}
-		*/
-
-		::System::Boolean PDHKICNJNGG(::FlexBuffers::FlxMap HHIJHDFHPOI)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_PDHKICNJNGG_OFFSET))(this, HHIJHDFHPOI);
-		}
-
-		::System::Boolean IAEALJJMOKA(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_IAEALJJMOKA_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_ILGJKHHHFCN_OFFSET))(this, JHCNJMPAMGC);
 		}
 
 		/*
-		::System::Boolean KBMFDNKHBAP(::MoleMole::Config::Spline_WayPoint& LIBPKNHDIGP)
+		static ::System::Boolean FCJEACJMACP(::MoleMole::Config::Spline_WayPoint GOGJODBCPHH, ::MoleMole::Config::Spline_WayPoint LFNGCGMMHGK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Config::Spline_WayPoint&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_KBMFDNKHBAP_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Boolean(*)(::MoleMole::Config::Spline_WayPoint, ::MoleMole::Config::Spline_WayPoint))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FCJEACJMACP_OFFSET))(GOGJODBCPHH, LFNGCGMMHGK);
 		}
 		*/
 
-		::System::Int32 HLPHPBAODIF()
+		/*
+		static ::System::Boolean GCBMLKHCMPC(::MoleMole::Config::Spline_WayPoint GOGJODBCPHH, ::MoleMole::Config::Spline_WayPoint LFNGCGMMHGK)
 		{
-			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_HLPHPBAODIF_OFFSET))(this);
+			return ((::System::Boolean(*)(::MoleMole::Config::Spline_WayPoint, ::MoleMole::Config::Spline_WayPoint))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_GCBMLKHCMPC_OFFSET))(GOGJODBCPHH, LFNGCGMMHGK);
+		}
+		*/
+
+		::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
 		}
 
 		/*
-		static ::System::Boolean INCFIJKMIGG(::MoleMole::Config::Spline_WayPoint KILPCOMOCMD, ::MoleMole::Config::Spline_WayPoint BBCODANAFGI)
+		::System::Boolean HKMLFHJLCLM(::MoleMole::Config::Spline_WayPoint& AKKLNKEOECJ)
 		{
-			return ((::System::Boolean(*)(::MoleMole::Config::Spline_WayPoint, ::MoleMole::Config::Spline_WayPoint))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_INCFIJKMIGG_OFFSET))(KILPCOMOCMD, BBCODANAFGI);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Config::Spline_WayPoint&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_HKMLFHJLCLM_OFFSET))(this, AKKLNKEOECJ);
 		}
 		*/
+
+		::System::Int32 KFOEDOONLKE()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_KFOEDOONLKE_OFFSET))(this);
+		}
+
+		::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SPLINE_WAYPOINT_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+		}
 	};
 }

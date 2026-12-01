@@ -6,7 +6,7 @@
 
 namespace BinaryTracingFramework::Foundation
 {
-	inline static constexpr unsigned int GuidUtils_GuidWarp_TypeDefinitionIndex = 34172;
+	inline static constexpr unsigned int GuidUtils_GuidWarp_TypeDefinitionIndex = 35080;
 
 	struct alignas(4) GuidUtils_GuidWarp
 	{

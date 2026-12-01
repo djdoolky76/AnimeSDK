@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/Timeline/FXFogBehaviour_GIPGJELJLAK.h"
+#include "unitysdk/MoleMole/Timeline/FXFogBehaviour_MEECCJEMMNL.h"
 #include "unitysdk/MoleMole/Timeline/PostProcessBehaviourBase.h"
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
@@ -9,26 +9,26 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace UnityEngine::Rendering::Universal { class FXFog; }
 
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET UNITYSDK_OFFSET(0x1896B330)
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_FHHMGNCKDAI_OFFSET UNITYSDK_OFFSET(0x1896BA20)
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_GHDJIEJFFKG_OFFSET UNITYSDK_OFFSET(0x189700E0)
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_KBDIIEDMPHD_OFFSET UNITYSDK_OFFSET(0x189700D0)
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_ODLBLHOKABA_OFFSET UNITYSDK_OFFSET(0x1896C0D0)
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_OGPBBOPCBKO_OFFSET UNITYSDK_OFFSET(0x189700B0)
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x1896BE10)
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_PDEDKHJDBDD_OFFSET UNITYSDK_OFFSET(0x189700C0)
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x1896E2D0)
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1896E6B0)
-#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1896FF80)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET UNITYSDK_OFFSET(0x147737E0)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_DCKCKIGEEML_OFFSET UNITYSDK_OFFSET(0x14778570)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_GHGHLICNNDB_OFFSET UNITYSDK_OFFSET(0x14778590)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_GNHMLCMEBIM_OFFSET UNITYSDK_OFFSET(0x14774580)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_IGGENGHBOCF_OFFSET UNITYSDK_OFFSET(0x14773ED0)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_LOOGOEIKLKI_OFFSET UNITYSDK_OFFSET(0x14778580)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x147742C0)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_OOIABPNKOFI_OFFSET UNITYSDK_OFFSET(0x14778560)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x14776780)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_SETVALUE_OFFSET UNITYSDK_OFFSET(0x14776B60)
+#define MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x14778430)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int FXFogBehaviour_TypeDefinitionIndex = 84315;
+	inline static constexpr unsigned int FXFogBehaviour_TypeDefinitionIndex = 85565;
 
 	class FXFogBehaviour : public ::MoleMole::Timeline::PostProcessBehaviourBase
 	{
 	public:
-		::MoleMole::Timeline::FXFogBehaviour_GIPGJELJLAK _methodParm; // 0x18
+		::MoleMole::Timeline::FXFogBehaviour_MEECCJEMMNL _methodParm; // 0x18
 		::System::Boolean enabled; // 0xE8
 		::System::Boolean active_PPFogEnable; // 0xE9
 		::System::Boolean use_PPFogEnable; // 0xEA
@@ -125,54 +125,54 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR__CTOR_OFFSET))(this);
 		}
 
-		::System::Void CopyValueFromComp(::System::Object* NEEMKJBIIBC)
+		::System::Void CopyValueFromComp(::System::Object* JCFHEPFEJIE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET))(this, NEEMKJBIIBC);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET))(this, JCFHEPFEJIE);
 		}
 
-		::System::Void OnPlayableDestroy(::UnityEngine::Playables::Playable HKOFGPMIFHB)
+		::System::Void OnPlayableDestroy(::UnityEngine::Playables::Playable BCHJBMHGNIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET))(this, HKOFGPMIFHB);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET))(this, BCHJBMHGNIM);
 		}
 
-		::System::Void ProcessFrame(::System::Object* NEEMKJBIIBC)
+		::System::Void ProcessFrame(::System::Object* JCFHEPFEJIE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_PROCESSFRAME_OFFSET))(this, NEEMKJBIIBC);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_PROCESSFRAME_OFFSET))(this, JCFHEPFEJIE);
 		}
 
-		::System::Void SetValue(::System::String* KEKLFCCONCL, ::System::Single EEKENHBPKGO)
+		::System::Void SetValue(::System::String* ILGCCLCKLBP, ::System::Single HPMPJDFOHEE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_SETVALUE_OFFSET))(this, KEKLFCCONCL, EEKENHBPKGO);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_SETVALUE_OFFSET))(this, ILGCCLCKLBP, HPMPJDFOHEE);
 		}
 
-		::UnityEngine::Rendering::Universal::FXFog* FHHMGNCKDAI(::System::Object* NEEMKJBIIBC)
+		::System::Void OOIABPNKOFI(::System::String* JHCNJMPAMGC, ::System::Single HKHKMBJKEBI)
 		{
-			return ((::UnityEngine::Rendering::Universal::FXFog*(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_FHHMGNCKDAI_OFFSET))(this, NEEMKJBIIBC);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_OOIABPNKOFI_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 
-		::System::Void OGPBBOPCBKO(::System::String* MIALFKCCCPI, ::System::Single KMGKAIDEIBA)
+		::System::Void DCKCKIGEEML(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_OGPBBOPCBKO_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_DCKCKIGEEML_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void PDEDKHJDBDD(::UnityEngine::Playables::Playable MIALFKCCCPI)
+		::UnityEngine::Rendering::Universal::FXFog* IGGENGHBOCF(::System::Object* JCFHEPFEJIE)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_PDEDKHJDBDD_OFFSET))(this, MIALFKCCCPI);
+			return ((::UnityEngine::Rendering::Universal::FXFog*(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_IGGENGHBOCF_OFFSET))(this, JCFHEPFEJIE);
 		}
 
-		::System::Void KBDIIEDMPHD(::System::Object* MIALFKCCCPI)
+		::System::Void LOOGOEIKLKI(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_KBDIIEDMPHD_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_LOOGOEIKLKI_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void ODLBLHOKABA()
+		::System::Void GHGHLICNNDB(::UnityEngine::Playables::Playable JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_ODLBLHOKABA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_GHGHLICNNDB_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void GHDJIEJFFKG(::System::Object* MIALFKCCCPI)
+		::System::Void GNHMLCMEBIM()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_GHDJIEJFFKG_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FXFOGBEHAVIOUR_GNHMLCMEBIM_OFFSET))(this);
 		}
 	};
 }

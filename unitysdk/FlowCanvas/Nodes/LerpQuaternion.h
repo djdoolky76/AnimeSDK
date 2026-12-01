@@ -3,12 +3,12 @@
 #include "unitysdk/ParadoxNotion/Animation/EaseType.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 
-#define FLOWCANVAS_NODES_LERPQUATERNION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1DE97D20)
-#define FLOWCANVAS_NODES_LERPQUATERNION__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE97DF0)
+#define FLOWCANVAS_NODES_LERPQUATERNION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F4E5220)
+#define FLOWCANVAS_NODES_LERPQUATERNION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E52F0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LerpQuaternion_TypeDefinitionIndex = 30380;
+	inline static constexpr unsigned int LerpQuaternion_TypeDefinitionIndex = 30184;
 
 	class LerpQuaternion
 	{

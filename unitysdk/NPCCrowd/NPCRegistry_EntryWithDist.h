@@ -5,7 +5,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCRegistry_EntryWithDist_TypeDefinitionIndex = 92446;
+	inline static constexpr unsigned int NPCRegistry_EntryWithDist_TypeDefinitionIndex = 86694;
 
 	struct alignas(4) NPCRegistry_EntryWithDist
 	{

@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_LEVEL_LEVELCONFIG_SCENEMOVEELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x16262280)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_SCENEMOVEELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x13456D80)
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int LevelConfig_SceneMoveElement_TypeDefinitionIndex = 40481;
+	inline static constexpr unsigned int LevelConfig_SceneMoveElement_TypeDefinitionIndex = 93140;
 
 	class LevelConfig_SceneMoveElement : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_RANDOMGROUPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x139E4650)
+#define MOLEMOLE_FLOWCANVAS_NODES_RANDOMGROUPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x17254BD0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int RandomGroupInfo_TypeDefinitionIndex = 40720;
+	inline static constexpr unsigned int RandomGroupInfo_TypeDefinitionIndex = 68240;
 
 	class RandomGroupInfo : public ::System::Object
 	{

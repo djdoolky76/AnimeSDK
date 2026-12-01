@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UrbanMapBangkovScrollViewContext; }
 
-#define MOLEMOLE_UIURBANMAPRIGHTBANGKOVCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1055DF10)
+#define MOLEMOLE_UIURBANMAPRIGHTBANGKOVCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x166713D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapRightBangkovContext_TypeDefinitionIndex = 72031;
+	inline static constexpr unsigned int UIUrbanMapRightBangkovContext_TypeDefinitionIndex = 56849;
 
 	class UIUrbanMapRightBangkovContext : public ::MoleMole::UIControllerContextBase
 	{

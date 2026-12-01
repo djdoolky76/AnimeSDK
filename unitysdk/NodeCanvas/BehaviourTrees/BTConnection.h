@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NodeCanvas/Framework/Connection.h"
 
-#define NODECANVAS_BEHAVIOURTREES_BTCONNECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5E45C0)
+#define NODECANVAS_BEHAVIOURTREES_BTCONNECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC98CB0)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int BTConnection_TypeDefinitionIndex = 30830;
+	inline static constexpr unsigned int BTConnection_TypeDefinitionIndex = 31813;
 
 	class BTConnection : public ::NodeCanvas::Framework::Connection
 	{

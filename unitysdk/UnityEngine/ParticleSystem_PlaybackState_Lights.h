@@ -5,7 +5,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystem_PlaybackState_Lights_TypeDefinitionIndex = 7732;
+	inline static constexpr unsigned int ParticleSystem_PlaybackState_Lights_TypeDefinitionIndex = 7739;
 
 	struct alignas(4) ParticleSystem_PlaybackState_Lights
 	{

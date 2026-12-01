@@ -5,26 +5,26 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_AUDIORTPCCONVERT_CONVERT_OFFSET UNITYSDK_OFFSET(0x131D8940)
-#define MOLEMOLE_CONFIG_AUDIORTPCCONVERT_TESTBUTTON_OFFSET UNITYSDK_OFFSET(0x131D8AB0)
-#define MOLEMOLE_CONFIG_AUDIORTPCCONVERT_TOGGLETESTPANEL_OFFSET UNITYSDK_OFFSET(0x131D8A70)
-#define MOLEMOLE_CONFIG_AUDIORTPCCONVERT__CTOR_OFFSET UNITYSDK_OFFSET(0x131D8B00)
+#define MOLEMOLE_CONFIG_AUDIORTPCCONVERT_CONVERT_OFFSET UNITYSDK_OFFSET(0x145260C0)
+#define MOLEMOLE_CONFIG_AUDIORTPCCONVERT_TESTBUTTON_OFFSET UNITYSDK_OFFSET(0x14526230)
+#define MOLEMOLE_CONFIG_AUDIORTPCCONVERT_TOGGLETESTPANEL_OFFSET UNITYSDK_OFFSET(0x145261F0)
+#define MOLEMOLE_CONFIG_AUDIORTPCCONVERT__CTOR_OFFSET UNITYSDK_OFFSET(0x14526280)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AudioRTPCConvert_TypeDefinitionIndex = 86645;
+	inline static constexpr unsigned int AudioRTPCConvert_TypeDefinitionIndex = 51047;
 
 	class AudioRTPCConvert : public ::System::Object
 	{
 	public:
 		::System::String* rtpcName; // 0x10
 		::System::Single _debugOutputValue; // 0x18
-		::System::Single minValue; // 0x1C
-		::System::Boolean _showDebug; // 0x20
+		::System::Boolean _showDebug; // 0x1C
 		::System::Byte _padding0[0x3];
-		::System::Single maxValue; // 0x24
-		::MoleMole::Config::AudioRTPCConvert_ConvertType convertType; // 0x28
-		::System::Single _debugInputValue; // 0x2C
+		::System::Single _debugInputValue; // 0x20
+		::MoleMole::Config::AudioRTPCConvert_ConvertType convertType; // 0x24
+		::System::Single maxValue; // 0x28
+		::System::Single minValue; // 0x2C
 
 		::System::Void _ctor()
 		{

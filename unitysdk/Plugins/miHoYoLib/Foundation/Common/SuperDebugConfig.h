@@ -3,13 +3,14 @@
 
 namespace Plugins::miHoYoLib::Foundation::Common
 {
-	inline static constexpr unsigned int SuperDebugConfig_TypeDefinitionIndex = 8242;
+	inline static constexpr unsigned int SuperDebugConfig_TypeDefinitionIndex = 8063;
 
 	enum class SuperDebugConfig : ::System::Int32
 	{
+		WithEngine = 1,
+		None = 0,
 		WithFile = 2,
 		AllLogWin = 4,
-		None = 0,
-		WithEngine = 1,
+		IgnoreLogEditor = 8,
 	};
 }

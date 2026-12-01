@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define LABACKGROUND__CTOR_OFFSET UNITYSDK_OFFSET(0x129B1690)
+#define LABACKGROUND__CTOR_OFFSET UNITYSDK_OFFSET(0x180B8400)
 
-inline static constexpr unsigned int LABackGround_TypeDefinitionIndex = 54502;
+inline static constexpr unsigned int LABackGround_TypeDefinitionIndex = 77931;
 
 class LABackGround : public ::UnityEngine::MonoBehaviour
 {

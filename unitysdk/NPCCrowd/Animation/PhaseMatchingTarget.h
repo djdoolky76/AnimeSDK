@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int PhaseMatchingTarget_TypeDefinitionIndex = 74425;
+	inline static constexpr unsigned int PhaseMatchingTarget_TypeDefinitionIndex = 93127;
 
 	struct alignas(4) PhaseMatchingTarget
 	{

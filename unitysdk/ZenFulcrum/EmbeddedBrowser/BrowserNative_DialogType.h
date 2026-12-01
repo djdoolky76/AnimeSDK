@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative_DialogType_TypeDefinitionIndex = 32666;
+	inline static constexpr unsigned int BrowserNative_DialogType_TypeDefinitionIndex = 33574;
 
 	enum class BrowserNative_DialogType : ::System::Int32
 	{

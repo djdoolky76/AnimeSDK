@@ -5,18 +5,18 @@
 namespace MoleMole { class UIEtherInfectionProgressWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIETHERINFECTIONPROGRESSWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1985BD70)
-#define MOLEMOLE_UIETHERINFECTIONPROGRESSWIDGETCONTROLLER___C__DISPLAYCLASS42_0__SETVISIBLE_B__0_OFFSET UNITYSDK_OFFSET(0x1985BD80)
+#define MOLEMOLE_UIETHERINFECTIONPROGRESSWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE491A0)
+#define MOLEMOLE_UIETHERINFECTIONPROGRESSWIDGETCONTROLLER___C__DISPLAYCLASS42_0__SETVISIBLE_B__0_OFFSET UNITYSDK_OFFSET(0x1BE491B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIEtherInfectionProgressWidgetController___c__DisplayClass42_0_TypeDefinitionIndex = 72537;
+	inline static constexpr unsigned int UIEtherInfectionProgressWidgetController___c__DisplayClass42_0_TypeDefinitionIndex = 70237;
 
 	class UIEtherInfectionProgressWidgetController___c__DisplayClass42_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIEtherInfectionProgressWidgetController* __4__this; // 0x10
-		::System::Action* onTweenEnd; // 0x18
+		::System::Action* onTweenEnd; // 0x10
+		::MoleMole::UIEtherInfectionProgressWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

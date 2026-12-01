@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_CITYHASH_UINT128__CTOR_OFFSET UNITYSDK_OFFSET(0x3657B0)
+#define FOUNDATION_CITYHASH_UINT128__CTOR_OFFSET UNITYSDK_OFFSET(0x38E580)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int CityHash_Uint128_TypeDefinitionIndex = 8990;
+	inline static constexpr unsigned int CityHash_Uint128_TypeDefinitionIndex = 8959;
 
 	struct alignas(4) CityHash_Uint128
 	{

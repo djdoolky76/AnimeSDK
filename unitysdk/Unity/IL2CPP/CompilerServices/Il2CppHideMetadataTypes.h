@@ -3,7 +3,7 @@
 
 namespace Unity::IL2CPP::CompilerServices
 {
-	inline static constexpr unsigned int Il2CppHideMetadataTypes_TypeDefinitionIndex = 6917;
+	inline static constexpr unsigned int Il2CppHideMetadataTypes_TypeDefinitionIndex = 6920;
 
 	enum class Il2CppHideMetadataTypes : ::System::Int32
 	{

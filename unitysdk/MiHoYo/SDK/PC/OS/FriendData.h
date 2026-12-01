@@ -6,11 +6,11 @@ namespace MiHoYo::SDK::PC::OS { class DiscordFriendExtension; }
 namespace MiHoYo::SDK::PC::OS { class XboxFriendExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_FRIENDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CAE0F80)
+#define MIHOYO_SDK_PC_OS_FRIENDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E10C220)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int FriendData_TypeDefinitionIndex = 19910;
+	inline static constexpr unsigned int FriendData_TypeDefinitionIndex = 20476;
 
 	class FriendData : public ::System::Object
 	{

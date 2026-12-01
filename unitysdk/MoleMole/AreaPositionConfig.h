@@ -5,19 +5,19 @@
 
 namespace MoleMole { class ExpeditionAreaNavConfig; }
 
-#define MOLEMOLE_AREAPOSITIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11A35830)
+#define MOLEMOLE_AREAPOSITIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12334350)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AreaPositionConfig_TypeDefinitionIndex = 87591;
+	inline static constexpr unsigned int AreaPositionConfig_TypeDefinitionIndex = 54476;
 
 	class AreaPositionConfig : public ::System::Object
 	{
 	public:
 		::MoleMole::ExpeditionAreaNavConfig* NavConfig; // 0x10
-		::UnityEngine::Vector2 ConsolePosition; // 0x18
+		::UnityEngine::Vector2 MobilePosition; // 0x18
 		::UnityEngine::Vector2 Position; // 0x20
-		::UnityEngine::Vector2 MobilePosition; // 0x28
+		::UnityEngine::Vector2 ConsolePosition; // 0x28
 
 		::System::Void _ctor()
 		{

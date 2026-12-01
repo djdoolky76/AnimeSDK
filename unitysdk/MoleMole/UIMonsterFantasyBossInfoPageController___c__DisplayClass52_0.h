@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS52_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18EAE990)
-#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS52_0__REFRESHVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x18EAE9A0)
+#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS52_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5B13B0)
+#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS52_0__REFRESHVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1A5B13C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMonsterFantasyBossInfoPageController___c__DisplayClass52_0_TypeDefinitionIndex = 59116;
+	inline static constexpr unsigned int UIMonsterFantasyBossInfoPageController___c__DisplayClass52_0_TypeDefinitionIndex = 86441;
 
 	class UIMonsterFantasyBossInfoPageController___c__DisplayClass52_0 : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FOUNDATION_LERPVECTOR3FUNC_LERP_OFFSET UNITYSDK_OFFSET(0x9B6FC0)
+#define FOUNDATION_LERPVECTOR3FUNC_LERP_OFFSET UNITYSDK_OFFSET(0xA3CA30)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LerpVector3Func_TypeDefinitionIndex = 8781;
+	inline static constexpr unsigned int LerpVector3Func_TypeDefinitionIndex = 8937;
 
 	struct alignas(4) LerpVector3Func
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/RootMotion/FinalIK/InteractionObject_WeightCurve_Type.h"
 #include "unitysdk/System/Object.h"
 
-#define ROOTMOTION_FINALIK_INTERACTIONTARGET_MULTIPLIER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1F4810)
+#define ROOTMOTION_FINALIK_INTERACTIONTARGET_MULTIPLIER__CTOR_OFFSET UNITYSDK_OFFSET(0x208E2F50)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int InteractionTarget_Multiplier_TypeDefinitionIndex = 36974;
+	inline static constexpr unsigned int InteractionTarget_Multiplier_TypeDefinitionIndex = 37707;
 
 	class InteractionTarget_Multiplier : public ::System::Object
 	{

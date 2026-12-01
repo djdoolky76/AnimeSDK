@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TextAlignmentOptions_TypeDefinitionIndex = 37868;
+	inline static constexpr unsigned int TextAlignmentOptions_TypeDefinitionIndex = 38786;
 
 	enum class TextAlignmentOptions : ::System::Int32
 	{

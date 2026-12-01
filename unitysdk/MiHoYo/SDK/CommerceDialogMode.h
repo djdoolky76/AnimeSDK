@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int CommerceDialogMode_TypeDefinitionIndex = 19373;
+	inline static constexpr unsigned int CommerceDialogMode_TypeDefinitionIndex = 19946;
 
 	class CommerceDialogMode : public ::System::Object
 	{

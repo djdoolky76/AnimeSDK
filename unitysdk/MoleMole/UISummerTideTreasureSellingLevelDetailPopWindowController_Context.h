@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISUMMERTIDETREASURESELLINGLEVELDETAILPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x167DC570)
+#define MOLEMOLE_UISUMMERTIDETREASURESELLINGLEVELDETAILPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A21CA80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureSellingLevelDetailPopWindowController_Context_TypeDefinitionIndex = 58579;
+	inline static constexpr unsigned int UISummerTideTreasureSellingLevelDetailPopWindowController_Context_TypeDefinitionIndex = 42631;
 
 	class UISummerTideTreasureSellingLevelDetailPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

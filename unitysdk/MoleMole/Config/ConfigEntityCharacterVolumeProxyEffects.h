@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityCharacterVolumeProxyEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYCHARACTERVOLUMEPROXYEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA2B960)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCHARACTERVOLUMEPROXYEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4D5990)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityCharacterVolumeProxyEffects_TypeDefinitionIndex = 68381;
+	inline static constexpr unsigned int ConfigEntityCharacterVolumeProxyEffects_TypeDefinitionIndex = 67058;
 
 	class ConfigEntityCharacterVolumeProxyEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

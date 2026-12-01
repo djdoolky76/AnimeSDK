@@ -3,12 +3,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECOVERFEVERNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1A092410)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECOVERFEVERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x162C3B10)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECOVERFEVERNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1953BF10)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECOVERFEVERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1953C100)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_RecoverFeverNode_TypeDefinitionIndex = 67749;
+	inline static constexpr unsigned int LD_RecoverFeverNode_TypeDefinitionIndex = 56430;
 
 	class LD_RecoverFeverNode
 	{

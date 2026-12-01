@@ -7,33 +7,33 @@
 namespace MoleMole::Config { class ScreenEffectFloat; }
 namespace MoleMole::Config { class ScreenEffectVector2; }
 
-#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETCENTER_OFFSET UNITYSDK_OFFSET(0x1A765AC0)
-#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETDEPTHCLIP_OFFSET UNITYSDK_OFFSET(0x1A765A40)
-#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x1A765840)
-#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETSCALE_OFFSET UNITYSDK_OFFSET(0x1A7659C0)
-#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETXMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x1A7658C0)
-#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETYMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x1A765940)
-#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1A765B40)
+#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETCENTER_OFFSET UNITYSDK_OFFSET(0x1BEA2D00)
+#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETDEPTHCLIP_OFFSET UNITYSDK_OFFSET(0x1BEA2C80)
+#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x1BEA2A80)
+#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETSCALE_OFFSET UNITYSDK_OFFSET(0x1BEA2C00)
+#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETXMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x1BEA2B00)
+#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION_GETYMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x1BEA2B80)
+#define MOLEMOLE_CONFIG_CONFIGLENSDISTORTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEA2D80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigLensDistortion_TypeDefinitionIndex = 48840;
+	inline static constexpr unsigned int ConfigLensDistortion_TypeDefinitionIndex = 52928;
 
 	class ConfigLensDistortion : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectVector2* center; // 0x40
-		::MoleMole::Config::ScreenEffectFloat* scale; // 0x48
-		::MoleMole::Config::ScreenEffectFloat* depthClip; // 0x50
-		::MoleMole::Config::ScreenEffectFloat* yMultiplier; // 0x58
-		::MoleMole::Config::ScreenEffectFloat* xMultiplier; // 0x60
-		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x68
-		::MoleMole::Config::ScreenEffectFieldHandleType depthClipHandleType; // 0x70
-		::MoleMole::Config::ScreenEffectFieldHandleType scaleHandleType; // 0x74
-		::MoleMole::Config::ScreenEffectFieldHandleType xMultiplierHandleType; // 0x78
-		::MoleMole::Config::ScreenEffectFieldHandleType yMultiplierHandleType; // 0x7C
-		::MoleMole::Config::ScreenEffectFieldHandleType centerHandleType; // 0x80
-		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x84
+		::MoleMole::Config::ScreenEffectFloat* depthClip; // 0x40
+		::MoleMole::Config::ScreenEffectFloat* yMultiplier; // 0x48
+		::MoleMole::Config::ScreenEffectFloat* xMultiplier; // 0x50
+		::MoleMole::Config::ScreenEffectFloat* scale; // 0x58
+		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x60
+		::MoleMole::Config::ScreenEffectVector2* center; // 0x68
+		::MoleMole::Config::ScreenEffectFieldHandleType centerHandleType; // 0x70
+		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x74
+		::MoleMole::Config::ScreenEffectFieldHandleType yMultiplierHandleType; // 0x78
+		::MoleMole::Config::ScreenEffectFieldHandleType xMultiplierHandleType; // 0x7C
+		::MoleMole::Config::ScreenEffectFieldHandleType scaleHandleType; // 0x80
+		::MoleMole::Config::ScreenEffectFieldHandleType depthClipHandleType; // 0x84
 
 		::System::Void _ctor()
 		{

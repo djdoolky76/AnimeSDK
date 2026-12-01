@@ -6,7 +6,7 @@ namespace Sirenix::Serialization { class IFormatterLocator; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int FormatterLocator_FormatterLocatorInfo_TypeDefinitionIndex = 7447;
+	inline static constexpr unsigned int FormatterLocator_FormatterLocatorInfo_TypeDefinitionIndex = 7452;
 
 	struct alignas(8) FormatterLocator_FormatterLocatorInfo
 	{

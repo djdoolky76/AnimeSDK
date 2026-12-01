@@ -6,7 +6,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int GalSplitScreenParam_TypeDefinitionIndex = 39792;
+	inline static constexpr unsigned int GalSplitScreenParam_TypeDefinitionIndex = 82542;
 
 	struct alignas(8) GalSplitScreenParam
 	{

@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class ParticleSystem; }
 
-#define UNITYENGINE_PARTICLESYSTEM_INHERITVELOCITYMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x358B00)
+#define UNITYENGINE_PARTICLESYSTEM_INHERITVELOCITYMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x38A6C0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystem_InheritVelocityModule_TypeDefinitionIndex = 7737;
+	inline static constexpr unsigned int ParticleSystem_InheritVelocityModule_TypeDefinitionIndex = 7744;
 
 	struct alignas(8) ParticleSystem_InheritVelocityModule
 	{

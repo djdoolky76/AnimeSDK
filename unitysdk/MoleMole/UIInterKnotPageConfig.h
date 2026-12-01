@@ -8,12 +8,12 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIINTERKNOTPAGECONFIG_GETCOLORCONFIGBYTYPE_OFFSET UNITYSDK_OFFSET(0x173EB490)
-#define MOLEMOLE_UIINTERKNOTPAGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x173EB610)
+#define MOLEMOLE_UIINTERKNOTPAGECONFIG_GETCOLORCONFIGBYTYPE_OFFSET UNITYSDK_OFFSET(0x19DF0720)
+#define MOLEMOLE_UIINTERKNOTPAGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19DF08A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotPageConfig_TypeDefinitionIndex = 39731;
+	inline static constexpr unsigned int UIInterKnotPageConfig_TypeDefinitionIndex = 95998;
 
 	class UIInterKnotPageConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

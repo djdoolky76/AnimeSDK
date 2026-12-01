@@ -1,0 +1,17 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int OEFJDJBMIJJ_TypeDefinitionIndex = 54384;
+
+enum class OEFJDJBMIJJ : ::System::Int32
+{
+	DUNGEON_PLAY_PARKOURGAME = 107,
+	DUNGEON_PLAY_HADAL = 105,
+	DUNGEON_PLAY_ZENKOV = 102,
+	DUNGEON_PLAY_HSRTACTICS = 104,
+	DUNGEON_PLAY_MARKET_ZENKOV = 106,
+	DUNGEON_PLAY_BANGKOV = 101,
+	DUNGEON_PLAY_BOSS_BATTLE = 108,
+	DUNGEON_PLAY_PINBALL = 103,
+	None = 0,
+};

@@ -5,7 +5,7 @@
 
 namespace RootMotion::FinalIK::SolverLegNap
 {
-	inline static constexpr unsigned int FABRIKChainLink_TypeDefinitionIndex = 36832;
+	inline static constexpr unsigned int FABRIKChainLink_TypeDefinitionIndex = 37898;
 
 	struct alignas(4) FABRIKChainLink
 	{

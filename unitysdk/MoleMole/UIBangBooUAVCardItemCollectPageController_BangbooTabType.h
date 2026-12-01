@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangBooUAVCardItemCollectPageController_BangbooTabType_TypeDefinitionIndex = 41545;
+	inline static constexpr unsigned int UIBangBooUAVCardItemCollectPageController_BangbooTabType_TypeDefinitionIndex = 85209;
 
 	enum class UIBangBooUAVCardItemCollectPageController_BangbooTabType : ::System::Int32
 	{

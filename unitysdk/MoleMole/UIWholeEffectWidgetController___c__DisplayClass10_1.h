@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIWHOLEEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__CTOR_OFFSET UNITYSDK_OFFSET(0x13E7BA20)
-#define MOLEMOLE_UIWHOLEEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__INITCARD_B__1_OFFSET UNITYSDK_OFFSET(0x13E7BA30)
+#define MOLEMOLE_UIWHOLEEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8913E0)
+#define MOLEMOLE_UIWHOLEEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__INITCARD_B__1_OFFSET UNITYSDK_OFFSET(0x1A8913F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWholeEffectWidgetController___c__DisplayClass10_1_TypeDefinitionIndex = 83316;
+	inline static constexpr unsigned int UIWholeEffectWidgetController___c__DisplayClass10_1_TypeDefinitionIndex = 47142;
 
 	template <typename T>
 	class UIWholeEffectWidgetController___c__DisplayClass10_1 : public ::System::Object
 	{
 	public:
-		::HGAJKHIMKJP* card; // 0x10
+		::LLCDNGJDBDO* card; // 0x10
 
 		::System::Void _ctor()
 		{

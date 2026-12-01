@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int KibanaLogLevel_TypeDefinitionIndex = 18828;
+	inline static constexpr unsigned int KibanaLogLevel_TypeDefinitionIndex = 19402;
 
 	enum class KibanaLogLevel : ::System::Int32
 	{

@@ -10,11 +10,11 @@ namespace MoleMole::Config { class ConfigEntityAttackProperty; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYUNDERLYINGANIMEVENTS__CTOR_OFFSET UNITYSDK_OFFSET(0xFFD3B50)
+#define MOLEMOLE_CONFIG_CONFIGENTITYUNDERLYINGANIMEVENTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1087F6C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityUnderlyingAnimEvents_TypeDefinitionIndex = 91229;
+	inline static constexpr unsigned int ConfigEntityUnderlyingAnimEvents_TypeDefinitionIndex = 49152;
 
 	class ConfigEntityUnderlyingAnimEvents : public ::Foundation::MihoyoSerializedScriptableObject
 	{

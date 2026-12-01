@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int RendererType_TypeDefinitionIndex = 5906;
+	inline static constexpr unsigned int RendererType_TypeDefinitionIndex = 5909;
 
 	enum class RendererType : ::System::Int32
 	{

@@ -10,11 +10,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_SCENEPERFORMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B44FC60)
+#define MOLEMOLE_CONFIG_SCENEPERFORMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCBA830)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ScenePerformConfig_TypeDefinitionIndex = 49374;
+	inline static constexpr unsigned int ScenePerformConfig_TypeDefinitionIndex = 70853;
 
 	class ScenePerformConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

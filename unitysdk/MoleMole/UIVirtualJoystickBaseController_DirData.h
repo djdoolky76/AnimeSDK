@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIVIRTUALJOYSTICKBASECONTROLLER_DIRDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14E2E4D0)
+#define MOLEMOLE_UIVIRTUALJOYSTICKBASECONTROLLER_DIRDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x176D2050)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVirtualJoystickBaseController_DirData_TypeDefinitionIndex = 83610;
+	inline static constexpr unsigned int UIVirtualJoystickBaseController_DirData_TypeDefinitionIndex = 67321;
 
 	class UIVirtualJoystickBaseController_DirData : public ::System::Object
 	{

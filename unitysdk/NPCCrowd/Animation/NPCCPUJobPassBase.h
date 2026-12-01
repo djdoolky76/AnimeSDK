@@ -3,12 +3,12 @@
 #include "unitysdk/NPCCrowd/Animation/NPCCPUAnimationPassBase.h"
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 
-#define NPCCROWD_ANIMATION_NPCCPUJOBPASSBASE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x137A9420)
-#define NPCCROWD_ANIMATION_NPCCPUJOBPASSBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x137A9410)
+#define NPCCROWD_ANIMATION_NPCCPUJOBPASSBASE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1526DB70)
+#define NPCCROWD_ANIMATION_NPCCPUJOBPASSBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1526DB60)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCPUJobPassBase_TypeDefinitionIndex = 43162;
+	inline static constexpr unsigned int NPCCPUJobPassBase_TypeDefinitionIndex = 60883;
 
 	class NPCCPUJobPassBase : public ::NPCCrowd::Animation::NPCCPUAnimationPassBase
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Config/ConfigGachaPerformanceScreenEffect.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER___C__DISPLAYCLASS59_0__CTOR_OFFSET UNITYSDK_OFFSET(0x199B0350)
-#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER___C__DISPLAYCLASS59_0__HANDLETVRARITYSPERFORM_B__0_OFFSET UNITYSDK_OFFSET(0x199B47D0)
+#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER___C__DISPLAYCLASS59_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B279570)
+#define MOLEMOLE_UIGACHAPERFORMANCE3DMODELCONTROLLER___C__DISPLAYCLASS59_0__HANDLETVRARITYSPERFORM_B__0_OFFSET UNITYSDK_OFFSET(0x1B27D990)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaPerformance3DModelController___c__DisplayClass59_0_TypeDefinitionIndex = 52560;
+	inline static constexpr unsigned int UIGachaPerformance3DModelController___c__DisplayClass59_0_TypeDefinitionIndex = 92400;
 
 	class UIGachaPerformance3DModelController___c__DisplayClass59_0 : public ::System::Object
 	{

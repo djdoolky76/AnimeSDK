@@ -3,17 +3,17 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int WeatherType_TypeDefinitionIndex = 52193;
+	inline static constexpr unsigned int WeatherType_TypeDefinitionIndex = 67460;
 
 	enum class WeatherType : ::System::Int32
 	{
-		None = -1,
-		SunShine = 0,
-		Cloudy = 2,
 		ThickCloudy = 6,
-		Rain = 3,
-		Fog = 1,
+		None = -1,
+		Cloudy = 2,
 		ThickFog = 5,
+		Fog = 1,
 		Thunder = 4,
+		SunShine = 0,
+		Rain = 3,
 	};
 }

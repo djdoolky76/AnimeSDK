@@ -3,7 +3,7 @@
 
 namespace Codable
 {
-	inline static constexpr unsigned int JSONNode_Enumerator_Type_TypeDefinitionIndex = 35099;
+	inline static constexpr unsigned int JSONNode_Enumerator_Type_TypeDefinitionIndex = 36007;
 
 	enum class JSONNode_Enumerator_Type : ::System::Int32
 	{

@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIZenkovSeasonRankWidgetController; }
 
-#define MOLEMOLE_UIZENKOVSEASONRANKWIDGETCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1209F8D0)
-#define MOLEMOLE_UIZENKOVSEASONRANKWIDGETCONTROLLER___C__DISPLAYCLASS14_0__REFRESHRANKICON_B__0_OFFSET UNITYSDK_OFFSET(0x1209F8E0)
+#define MOLEMOLE_UIZENKOVSEASONRANKWIDGETCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12DC5990)
+#define MOLEMOLE_UIZENKOVSEASONRANKWIDGETCONTROLLER___C__DISPLAYCLASS14_0__REFRESHRANKICON_B__0_OFFSET UNITYSDK_OFFSET(0x12DC59A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovSeasonRankWidgetController___c__DisplayClass14_0_TypeDefinitionIndex = 40958;
+	inline static constexpr unsigned int UIZenkovSeasonRankWidgetController___c__DisplayClass14_0_TypeDefinitionIndex = 58166;
 
 	class UIZenkovSeasonRankWidgetController___c__DisplayClass14_0 : public ::System::Object
 	{

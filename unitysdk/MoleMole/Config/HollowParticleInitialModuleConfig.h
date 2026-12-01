@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/HollowChessboardParticleModuleConfig.h"
 
-class AENDIENHBKL;
+class JDAONIPFMHA;
 namespace UnityEngine { class ParticleSystem; }
 
-#define MOLEMOLE_CONFIG_HOLLOWPARTICLEINITIALMODULECONFIG_CREATEMODULE_OFFSET UNITYSDK_OFFSET(0x1C6E3160)
-#define MOLEMOLE_CONFIG_HOLLOWPARTICLEINITIALMODULECONFIG_GETMODULEID_OFFSET UNITYSDK_OFFSET(0x1C6E3240)
-#define MOLEMOLE_CONFIG_HOLLOWPARTICLEINITIALMODULECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6E3310)
+#define MOLEMOLE_CONFIG_HOLLOWPARTICLEINITIALMODULECONFIG_CREATEMODULE_OFFSET UNITYSDK_OFFSET(0x1DA5A6D0)
+#define MOLEMOLE_CONFIG_HOLLOWPARTICLEINITIALMODULECONFIG_GETMODULEID_OFFSET UNITYSDK_OFFSET(0x1DA5A7B0)
+#define MOLEMOLE_CONFIG_HOLLOWPARTICLEINITIALMODULECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5A880)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowParticleInitialModuleConfig_TypeDefinitionIndex = 90028;
+	inline static constexpr unsigned int HollowParticleInitialModuleConfig_TypeDefinitionIndex = 75019;
 
 	class HollowParticleInitialModuleConfig : public ::MoleMole::Config::HollowChessboardParticleModuleConfig
 	{
@@ -23,9 +23,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWPARTICLEINITIALMODULECONFIG__CTOR_OFFSET))(this);
 		}
 
-		::AENDIENHBKL* CreateModule(::UnityEngine::ParticleSystem* p)
+		::JDAONIPFMHA* CreateModule(::UnityEngine::ParticleSystem* p)
 		{
-			return ((::AENDIENHBKL*(*)(::PVOID, ::UnityEngine::ParticleSystem*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWPARTICLEINITIALMODULECONFIG_CREATEMODULE_OFFSET))(this, p);
+			return ((::JDAONIPFMHA*(*)(::PVOID, ::UnityEngine::ParticleSystem*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWPARTICLEINITIALMODULECONFIG_CREATEMODULE_OFFSET))(this, p);
 		}
 
 		::System::Int32 GetModuleID()

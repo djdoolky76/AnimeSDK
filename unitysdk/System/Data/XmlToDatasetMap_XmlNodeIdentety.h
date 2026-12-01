@@ -4,19 +4,19 @@
 
 namespace System { class String; }
 
-#define SYSTEM_DATA_XMLTODATASETMAP_XMLNODEIDENTETY_EQUALS_OFFSET UNITYSDK_OFFSET(0x1E47AC00)
-#define SYSTEM_DATA_XMLTODATASETMAP_XMLNODEIDENTETY_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1E47AB70)
-#define SYSTEM_DATA_XMLTODATASETMAP_XMLNODEIDENTETY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E47AB60)
+#define SYSTEM_DATA_XMLTODATASETMAP_XMLNODEIDENTETY_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FAE95D0)
+#define SYSTEM_DATA_XMLTODATASETMAP_XMLNODEIDENTETY_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FAE9540)
+#define SYSTEM_DATA_XMLTODATASETMAP_XMLNODEIDENTETY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FAE9530)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int XmlToDatasetMap_XmlNodeIdentety_TypeDefinitionIndex = 37359;
+	inline static constexpr unsigned int XmlToDatasetMap_XmlNodeIdentety_TypeDefinitionIndex = 38277;
 
 	class XmlToDatasetMap_XmlNodeIdentety : public ::System::Object
 	{
 	public:
-		::System::String* NamespaceURI; // 0x10
-		::System::String* LocalName; // 0x18
+		::System::String* LocalName; // 0x10
+		::System::String* NamespaceURI; // 0x18
 
 		::System::Void _ctor(::System::String* localName, ::System::String* namespaceURI)
 		{

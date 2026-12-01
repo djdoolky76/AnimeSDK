@@ -3,13 +3,13 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EEventGraphOwnerType_TypeDefinitionIndex = 15280;
+	inline static constexpr unsigned int EEventGraphOwnerType_TypeDefinitionIndex = 16834;
 
 	enum class EEventGraphOwnerType : ::System::Int16
 	{
-		Scene = 0,
-		Hollow = 3,
 		Section = 1,
+		Scene = 0,
 		SceneUnit = 2,
+		Hollow = 3,
 	};
 }

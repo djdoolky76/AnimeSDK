@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LOGLLHHDALC.h"
+#include "unitysdk/System/Object.h"
+
+class AIHEJENFEOH;
+class EAMPOMGKFOD;
+
+#define EEMKBAMDKPN_IMIKKLOGIAG_OFFSET UNITYSDK_OFFSET(0x1FBF7C60)
+#define EEMKBAMDKPN_LIMFLKLJPEP_1_OFFSET UNITYSDK_OFFSET(0x1FBF81B0)
+#define EEMKBAMDKPN_LIMFLKLJPEP_OFFSET UNITYSDK_OFFSET(0x1FBF7F30)
+#define EEMKBAMDKPN_LNMAMIMEJHL_OFFSET UNITYSDK_OFFSET(0x1FBF7B50)
+
+inline static constexpr unsigned int EEMKBAMDKPN_TypeDefinitionIndex = 98630;
+
+class EEMKBAMDKPN : public ::System::Object
+{
+public:
+	static ::System::Boolean LNMAMIMEJHL(::AIHEJENFEOH* MEAFEOAPDPC, ::System::Int32 PPIGOGMMLNB, ::System::Int64 GCNPELDAGKM, ::System::Int64& CJDJIPMLAFK)
+	{
+		return ((::System::Boolean(*)(::AIHEJENFEOH*, ::System::Int32, ::System::Int64, ::System::Int64&))((::PBYTE)hIl2Cpp + EEMKBAMDKPN_LNMAMIMEJHL_OFFSET))(MEAFEOAPDPC, PPIGOGMMLNB, GCNPELDAGKM, CJDJIPMLAFK);
+	}
+
+	static ::System::Boolean IMIKKLOGIAG(::AIHEJENFEOH* MEAFEOAPDPC, ::System::Int32 PPIGOGMMLNB, ::System::Int64 HGHKNPKLLPL, ::LOGLLHHDALC OJAMMJEMEGG, ::System::Int64& CLBIBJGBHIG, ::System::Boolean GNLNHMLIPNC)
+	{
+		return ((::System::Boolean(*)(::AIHEJENFEOH*, ::System::Int32, ::System::Int64, ::LOGLLHHDALC, ::System::Int64&, ::System::Boolean))((::PBYTE)hIl2Cpp + EEMKBAMDKPN_IMIKKLOGIAG_OFFSET))(MEAFEOAPDPC, PPIGOGMMLNB, HGHKNPKLLPL, OJAMMJEMEGG, CLBIBJGBHIG, GNLNHMLIPNC);
+	}
+
+	static ::System::Void LIMFLKLJPEP(::AIHEJENFEOH* MEAFEOAPDPC)
+	{
+		return ((::System::Void(*)(::AIHEJENFEOH*))((::PBYTE)hIl2Cpp + EEMKBAMDKPN_LIMFLKLJPEP_OFFSET))(MEAFEOAPDPC);
+	}
+
+	static ::System::Void LIMFLKLJPEP_1(::EAMPOMGKFOD* BPCOEFHKJDL)
+	{
+		return ((::System::Void(*)(::EAMPOMGKFOD*))((::PBYTE)hIl2Cpp + EEMKBAMDKPN_LIMFLKLJPEP_1_OFFSET))(BPCOEFHKJDL);
+	}
+};

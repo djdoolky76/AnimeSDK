@@ -3,15 +3,15 @@
 #include "unitysdk/MoleMole/Config/BaseHollowCameraPredicate.h"
 #include "unitysdk/MoleMole/Config/HollowCameraPredicateSimpleValueType.h"
 #include "unitysdk/MoleMole/Config/ValueCompareType.h"
-#include "unitysdk/IFNOIBOIGFM.h"
+#include "unitysdk/BGGIEKGOFGB.h"
 
-#define MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1BA476D0)
-#define MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE_TRYGETVALUE_OFFSET UNITYSDK_OFFSET(0x1BA477D0)
-#define MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA478B0)
+#define MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1D4F0B20)
+#define MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE_TRYGETVALUE_OFFSET UNITYSDK_OFFSET(0x1D4F0C20)
+#define MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4F0D00)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowCameraSimpleValueComparePredicate_TypeDefinitionIndex = 56782;
+	inline static constexpr unsigned int HollowCameraSimpleValueComparePredicate_TypeDefinitionIndex = 51256;
 
 	class HollowCameraSimpleValueComparePredicate : public ::MoleMole::Config::BaseHollowCameraPredicate
 	{
@@ -25,14 +25,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean Evaluate(::IFNOIBOIGFM& info)
+		::System::Boolean Evaluate(::BGGIEKGOFGB& info)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::IFNOIBOIGFM&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE_EVALUATE_OFFSET))(this, info);
+			return ((::System::Boolean(*)(::PVOID, ::BGGIEKGOFGB&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE_EVALUATE_OFFSET))(this, info);
 		}
 
-		::System::Boolean TryGetValue(::IFNOIBOIGFM& info, ::System::Single& value)
+		::System::Boolean TryGetValue(::BGGIEKGOFGB& info, ::System::Single& value)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::IFNOIBOIGFM&, ::System::Single&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE_TRYGETVALUE_OFFSET))(this, info, value);
+			return ((::System::Boolean(*)(::PVOID, ::BGGIEKGOFGB&, ::System::Single&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWCAMERASIMPLEVALUECOMPAREPREDICATE_TRYGETVALUE_OFFSET))(this, info, value);
 		}
 	};
 }

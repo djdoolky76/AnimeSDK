@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define CODE_LOGIC_DATA_SCRIPTOBJECT_LEVEL_LAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x193F1060)
+#define CODE_LOGIC_DATA_SCRIPTOBJECT_LEVEL_LAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x103F7F20)
 
 namespace Code::Logic::Data::ScriptObject::Level
 {
-	inline static constexpr unsigned int Layer_TypeDefinitionIndex = 47955;
+	inline static constexpr unsigned int Layer_TypeDefinitionIndex = 45411;
 
 	class Layer : public ::System::Object
 	{

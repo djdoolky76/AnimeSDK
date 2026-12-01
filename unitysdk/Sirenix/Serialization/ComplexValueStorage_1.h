@@ -4,7 +4,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int ComplexValueStorage_1_TypeDefinitionIndex = 7552;
+	inline static constexpr unsigned int ComplexValueStorage_1_TypeDefinitionIndex = 7557;
 
 	template <typename T>
 	struct alignas(8) ComplexValueStorage_1

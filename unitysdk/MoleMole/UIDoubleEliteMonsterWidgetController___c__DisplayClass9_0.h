@@ -4,12 +4,12 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIDOUBLEELITEMONSTERWIDGETCONTROLLER___C__DISPLAYCLASS9_0__BINDONCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x184AD540)
-#define MOLEMOLE_UIDOUBLEELITEMONSTERWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x184AC960)
+#define MOLEMOLE_UIDOUBLEELITEMONSTERWIDGETCONTROLLER___C__DISPLAYCLASS9_0__BINDONCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x1A82DAE0)
+#define MOLEMOLE_UIDOUBLEELITEMONSTERWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A82CEF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDoubleEliteMonsterWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 70374;
+	inline static constexpr unsigned int UIDoubleEliteMonsterWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 71031;
 
 	class UIDoubleEliteMonsterWidgetController___c__DisplayClass9_0 : public ::System::Object
 	{

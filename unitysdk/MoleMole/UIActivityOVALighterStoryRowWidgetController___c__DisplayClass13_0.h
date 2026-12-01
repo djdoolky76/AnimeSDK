@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class NHPBOEGJOMH;
+class PCLJFJHPCBL;
 
-#define MOLEMOLE_UIACTIVITYOVALIGHTERSTORYROWWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1915A930)
-#define MOLEMOLE_UIACTIVITYOVALIGHTERSTORYROWWIDGETCONTROLLER___C__DISPLAYCLASS13_0__OPENGOSTORYWIDGET_B__0_OFFSET UNITYSDK_OFFSET(0x1915A940)
+#define MOLEMOLE_UIACTIVITYOVALIGHTERSTORYROWWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C3612B0)
+#define MOLEMOLE_UIACTIVITYOVALIGHTERSTORYROWWIDGETCONTROLLER___C__DISPLAYCLASS13_0__OPENGOSTORYWIDGET_B__0_OFFSET UNITYSDK_OFFSET(0x1C3612C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityOVALighterStoryRowWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 58991;
+	inline static constexpr unsigned int UIActivityOVALighterStoryRowWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 73585;
 
 	class UIActivityOVALighterStoryRowWidgetController___c__DisplayClass13_0 : public ::System::Object
 	{
 	public:
-		::NHPBOEGJOMH* aSAStoryDisplayConfig; // 0x10
+		::PCLJFJHPCBL* aSAStoryDisplayConfig; // 0x10
 
 		::System::Void _ctor()
 		{

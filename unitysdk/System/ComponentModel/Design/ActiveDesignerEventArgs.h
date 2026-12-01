@@ -4,9 +4,9 @@
 
 namespace System::ComponentModel::Design { class IDesignerHost; }
 
-#define SYSTEM_COMPONENTMODEL_DESIGN_ACTIVEDESIGNEREVENTARGS_GET_NEWDESIGNER_OFFSET UNITYSDK_OFFSET(0x1DB9B2A0)
-#define SYSTEM_COMPONENTMODEL_DESIGN_ACTIVEDESIGNEREVENTARGS_GET_OLDDESIGNER_OFFSET UNITYSDK_OFFSET(0x1DB9B290)
-#define SYSTEM_COMPONENTMODEL_DESIGN_ACTIVEDESIGNEREVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB9B220)
+#define SYSTEM_COMPONENTMODEL_DESIGN_ACTIVEDESIGNEREVENTARGS_GET_NEWDESIGNER_OFFSET UNITYSDK_OFFSET(0x1F22F660)
+#define SYSTEM_COMPONENTMODEL_DESIGN_ACTIVEDESIGNEREVENTARGS_GET_OLDDESIGNER_OFFSET UNITYSDK_OFFSET(0x1F22F650)
+#define SYSTEM_COMPONENTMODEL_DESIGN_ACTIVEDESIGNEREVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F22F5E0)
 
 namespace System::ComponentModel::Design
 {
@@ -15,8 +15,8 @@ namespace System::ComponentModel::Design
 	class ActiveDesignerEventArgs : public ::System::EventArgs
 	{
 	public:
-		::System::ComponentModel::Design::IDesignerHost* oldDesigner; // 0x10
-		::System::ComponentModel::Design::IDesignerHost* newDesigner; // 0x18
+		::System::ComponentModel::Design::IDesignerHost* newDesigner; // 0x10
+		::System::ComponentModel::Design::IDesignerHost* oldDesigner; // 0x18
 
 		::System::Void _ctor(::System::ComponentModel::Design::IDesignerHost* oldDesigner, ::System::ComponentModel::Design::IDesignerHost* newDesigner)
 		{

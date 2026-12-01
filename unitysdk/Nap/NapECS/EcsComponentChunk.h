@@ -8,20 +8,20 @@ namespace Nap::NapECS { class IEcsComponentList; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NAP_NAPECS_ECSCOMPONENTCHUNK_REGISTERENTITY_OFFSET UNITYSDK_OFFSET(0x1CE02E60)
-#define NAP_NAPECS_ECSCOMPONENTCHUNK_REMOVESWAPENTITYID_OFFSET UNITYSDK_OFFSET(0x1CE03940)
-#define NAP_NAPECS_ECSCOMPONENTCHUNK_UNREGISTERENTITY_OFFSET UNITYSDK_OFFSET(0x1CE03300)
-#define NAP_NAPECS_ECSCOMPONENTCHUNK__CTOR_OFFSET UNITYSDK_OFFSET(0x1CDFBD80)
+#define NAP_NAPECS_ECSCOMPONENTCHUNK_REGISTERENTITY_OFFSET UNITYSDK_OFFSET(0x1E41C300)
+#define NAP_NAPECS_ECSCOMPONENTCHUNK_REMOVESWAPENTITYID_OFFSET UNITYSDK_OFFSET(0x1E41CDD0)
+#define NAP_NAPECS_ECSCOMPONENTCHUNK_UNREGISTERENTITY_OFFSET UNITYSDK_OFFSET(0x1E41C7A0)
+#define NAP_NAPECS_ECSCOMPONENTCHUNK__CTOR_OFFSET UNITYSDK_OFFSET(0x1E415030)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsComponentChunk_TypeDefinitionIndex = 36047;
+	inline static constexpr unsigned int EcsComponentChunk_TypeDefinitionIndex = 36893;
 
 	class EcsComponentChunk : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* _componentIndexToEntityId; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* _entityIdToComponentIndex; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* _entityIdToComponentIndex; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* _componentIndexToEntityId; // 0x18
 		::Il2CppArray<::Nap::NapECS::IEcsComponentList*>* _components; // 0x20
 		::Nap::NapECS::ComponentMask _mask; // 0x28
 

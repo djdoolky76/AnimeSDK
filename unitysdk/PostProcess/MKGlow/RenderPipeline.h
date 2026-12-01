@@ -3,11 +3,11 @@
 
 namespace PostProcess::MKGlow
 {
-	inline static constexpr unsigned int RenderPipeline_TypeDefinitionIndex = 27207;
+	inline static constexpr unsigned int RenderPipeline_TypeDefinitionIndex = 28199;
 
 	enum class RenderPipeline : ::System::Int32
 	{
-		Legacy = 0,
 		SRP = 1,
+		Legacy = 0,
 	};
 }

@@ -7,7 +7,7 @@ namespace System::Data { template <typename T> class RBTree_1; }
 
 namespace System::Data
 {
-	inline static constexpr unsigned int RBTree_1_RBTreeEnumerator_TypeDefinitionIndex = 37330;
+	inline static constexpr unsigned int RBTree_1_RBTreeEnumerator_TypeDefinitionIndex = 38248;
 
 	template <typename T>
 	struct alignas(8) RBTree_1_RBTreeEnumerator

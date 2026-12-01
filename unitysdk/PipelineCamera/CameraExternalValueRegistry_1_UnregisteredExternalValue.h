@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraExternalValueRegistry_1_UnregisteredExternalValue_TypeDefinitionIndex = 36184;
+	inline static constexpr unsigned int CameraExternalValueRegistry_1_UnregisteredExternalValue_TypeDefinitionIndex = 37101;
 
 	template <typename T>
 	class CameraExternalValueRegistry_1_UnregisteredExternalValue

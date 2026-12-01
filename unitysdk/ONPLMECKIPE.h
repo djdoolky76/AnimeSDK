@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FNIMDGKAIEF.h"
+
+class BBIMPACGOEO;
+class MMJBHPLHKIB;
+
+#define ONPLMECKIPE_APLLHNOBCCN_OFFSET UNITYSDK_OFFSET(0x15379300)
+#define ONPLMECKIPE_HFILHKDFJME_OFFSET UNITYSDK_OFFSET(0x153795B0)
+#define ONPLMECKIPE__CTOR_OFFSET UNITYSDK_OFFSET(0x15379520)
+
+inline static constexpr unsigned int ONPLMECKIPE_TypeDefinitionIndex = 67382;
+
+class ONPLMECKIPE : public ::FNIMDGKAIEF
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ONPLMECKIPE__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean APLLHNOBCCN(::MMJBHPLHKIB* HEIOCNHEOIL, ::BBIMPACGOEO* OJLOONGOLAH)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::MMJBHPLHKIB*, ::BBIMPACGOEO*))((::PBYTE)hIl2Cpp + ONPLMECKIPE_APLLHNOBCCN_OFFSET))(this, HEIOCNHEOIL, OJLOONGOLAH);
+	}
+
+	::System::Boolean HFILHKDFJME(::MMJBHPLHKIB* JHCNJMPAMGC, ::BBIMPACGOEO* HKHKMBJKEBI)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::MMJBHPLHKIB*, ::BBIMPACGOEO*))((::PBYTE)hIl2Cpp + ONPLMECKIPE_HFILHKDFJME_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+};

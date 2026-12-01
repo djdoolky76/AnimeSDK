@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_DISCORDINVITERECEIVEDEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC6B7C0)
+#define MIHOYO_SDK_PC_OS_DISCORDINVITERECEIVEDEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2AA670)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int DiscordInviteReceivedExtension_TypeDefinitionIndex = 19792;
+	inline static constexpr unsigned int DiscordInviteReceivedExtension_TypeDefinitionIndex = 20368;
 
 	class DiscordInviteReceivedExtension : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Audio
 {
-	inline static constexpr unsigned int AudioMixerUpdateMode_TypeDefinitionIndex = 17917;
+	inline static constexpr unsigned int AudioMixerUpdateMode_TypeDefinitionIndex = 18348;
 
 	enum class AudioMixerUpdateMode : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIABYSSARPEGGIOCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0F5860)
+#define MOLEMOLE_UIABYSSARPEGGIOCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DDECAB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssArpeggioContext_TypeDefinitionIndex = 66838;
+	inline static constexpr unsigned int UIAbyssArpeggioContext_TypeDefinitionIndex = 78432;
 
 	class UIAbyssArpeggioContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3Int.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDVECTOR3INT_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1FC12980)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDVECTOR3INT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC12A60)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDVECTOR3INT_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x21355DE0)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDVECTOR3INT__CTOR_OFFSET UNITYSDK_OFFSET(0x21355EC0)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedVector3Int_TypeDefinitionIndex = 33482;
+	inline static constexpr unsigned int SharedVector3Int_TypeDefinitionIndex = 34390;
 
 	class SharedVector3Int
 	{

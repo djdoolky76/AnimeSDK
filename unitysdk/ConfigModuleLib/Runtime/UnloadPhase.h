@@ -3,12 +3,12 @@
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int UnloadPhase_TypeDefinitionIndex = 8323;
+	inline static constexpr unsigned int UnloadPhase_TypeDefinitionIndex = 8487;
 
 	enum class UnloadPhase : ::System::Int32
 	{
 		GameInsUnLoad = 4,
-		ChessboardUnLoad = 2,
 		Never = 0,
+		ChessboardUnLoad = 2,
 	};
 }

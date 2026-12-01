@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineCore_Stage_TypeDefinitionIndex = 34286;
+	inline static constexpr unsigned int CinemachineCore_Stage_TypeDefinitionIndex = 35194;
 
 	enum class CinemachineCore_Stage : ::System::Int32
 	{

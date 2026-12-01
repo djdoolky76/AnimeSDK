@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class ConfigSoundActionGeneral; }
 
-#define MOLEMOLE_SCENESOUNDDATA_SUBAREACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13A06060)
+#define MOLEMOLE_SCENESOUNDDATA_SUBAREACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x172762B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SceneSoundData_SubAreaConfig_TypeDefinitionIndex = 71270;
+	inline static constexpr unsigned int SceneSoundData_SubAreaConfig_TypeDefinitionIndex = 64937;
 
 	class SceneSoundData_SubAreaConfig : public ::System::Object
 	{

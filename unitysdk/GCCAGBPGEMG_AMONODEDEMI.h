@@ -1,0 +1,71 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class GCCAGBPGEMG;
+class GCCAGBPGEMG_FGEMKCMEPHO;
+namespace MoleMole { class UIControllerContextBase; }
+
+#define GCCAGBPGEMG_AMONODEDEMI_AHPPOFPDJCN_OFFSET UNITYSDK_OFFSET(0x1C622A00)
+#define GCCAGBPGEMG_AMONODEDEMI_BHFEJPIBOOF_OFFSET UNITYSDK_OFFSET(0x1C622A30)
+#define GCCAGBPGEMG_AMONODEDEMI_CGMPDKCIFLL_OFFSET UNITYSDK_OFFSET(0x1C622810)
+#define GCCAGBPGEMG_AMONODEDEMI_GAOLKMHOFLA_OFFSET UNITYSDK_OFFSET(0x1C622650)
+#define GCCAGBPGEMG_AMONODEDEMI_HPPLIMGNEMG_OFFSET UNITYSDK_OFFSET(0x1C622AF0)
+#define GCCAGBPGEMG_AMONODEDEMI_KCGHCEICJON_OFFSET UNITYSDK_OFFSET(0x1C622620)
+#define GCCAGBPGEMG_AMONODEDEMI_LDFHAICILML_OFFSET UNITYSDK_OFFSET(0x1C6228D0)
+#define GCCAGBPGEMG_AMONODEDEMI_PKELGAEJCGP_OFFSET UNITYSDK_OFFSET(0x1C6225F0)
+#define GCCAGBPGEMG_AMONODEDEMI__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6225E0)
+
+inline static constexpr unsigned int GCCAGBPGEMG_AMONODEDEMI_TypeDefinitionIndex = 81384;
+
+class GCCAGBPGEMG_AMONODEDEMI : public ::System::Object
+{
+public:
+	::GCCAGBPGEMG_FGEMKCMEPHO* HOKHFLNCJHK; // 0x10
+	::GCCAGBPGEMG* FNBOEMNMCMG; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_AMONODEDEMI__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean PKELGAEJCGP()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_AMONODEDEMI_PKELGAEJCGP_OFFSET))(this);
+	}
+
+	::System::Boolean KCGHCEICJON()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_AMONODEDEMI_KCGHCEICJON_OFFSET))(this);
+	}
+
+	::MoleMole::UIControllerContextBase* GAOLKMHOFLA()
+	{
+		return ((::MoleMole::UIControllerContextBase*(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_AMONODEDEMI_GAOLKMHOFLA_OFFSET))(this);
+	}
+
+	::System::Boolean CGMPDKCIFLL()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_AMONODEDEMI_CGMPDKCIFLL_OFFSET))(this);
+	}
+
+	::System::Boolean LDFHAICILML()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_AMONODEDEMI_LDFHAICILML_OFFSET))(this);
+	}
+
+	::System::Boolean AHPPOFPDJCN()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_AMONODEDEMI_AHPPOFPDJCN_OFFSET))(this);
+	}
+
+	::System::Boolean BHFEJPIBOOF()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_AMONODEDEMI_BHFEJPIBOOF_OFFSET))(this);
+	}
+
+	::System::Boolean HPPLIMGNEMG()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_AMONODEDEMI_HPPLIMGNEMG_OFFSET))(this);
+	}
+};

@@ -6,12 +6,12 @@ namespace ConfigModuleLib::Runtime { template <typename T> class LoadOp_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE_CREATEOP_OFFSET UNITYSDK_OFFSET(0x106C8E00)
-#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x106C8D70)
+#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE_CREATEOP_OFFSET UNITYSDK_OFFSET(0x11825290)
+#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x11825200)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdRandomLibraryConfigModule_TypeDefinitionIndex = 90529;
+	inline static constexpr unsigned int NPCCrowdRandomLibraryConfigModule_TypeDefinitionIndex = 51336;
 
 	class NPCCrowdRandomLibraryConfigModule
 	{

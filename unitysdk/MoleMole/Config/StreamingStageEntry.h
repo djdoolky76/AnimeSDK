@@ -2,27 +2,27 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/StageEntry.h"
 
-class MBAOHJLIJHD;
+class CAFOPAGNLDK;
 namespace MoleMole { class MonoStageEnv; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x192B9F40)
-#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_GET_CUSTOMDATA_OFFSET UNITYSDK_OFFSET(0x192B9F30)
-#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_GET_STAGESCENEPATH_OFFSET UNITYSDK_OFFSET(0x192B9F20)
-#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_LOADSTAGEENV_OFFSET UNITYSDK_OFFSET(0x192B9FF0)
-#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x192B9FE0)
-#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY___BASE_LOADSTAGEENV_OFFSET UNITYSDK_OFFSET(0x192BA4B0)
+#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x1BCB9720)
+#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_GET_CUSTOMDATA_OFFSET UNITYSDK_OFFSET(0x1BCB9710)
+#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_GET_STAGESCENEPATH_OFFSET UNITYSDK_OFFSET(0x1BCB9700)
+#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_LOADSTAGEENV_OFFSET UNITYSDK_OFFSET(0x1BCB97D0)
+#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCB97C0)
+#define MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY___BASE_LOADSTAGEENV_OFFSET UNITYSDK_OFFSET(0x1BCB9C90)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int StreamingStageEntry_TypeDefinitionIndex = 52934;
+	inline static constexpr unsigned int StreamingStageEntry_TypeDefinitionIndex = 44422;
 
 	class StreamingStageEntry : public ::MoleMole::Config::StageEntry
 	{
 	public:
-		::System::String* _sceneName; // 0x80
-		::MBAOHJLIJHD* _sceneData; // 0x88
+		::CAFOPAGNLDK* _sceneData; // 0x80
+		::System::String* _sceneName; // 0x88
 
 		::System::Void _ctor()
 		{
@@ -39,9 +39,9 @@ namespace MoleMole::Config
 			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_GET_CUSTOMDATA_OFFSET))(this);
 		}
 
-		static ::MoleMole::Config::StreamingStageEntry* Allocate(::System::String* sceneName, ::MBAOHJLIJHD* streamingSceneData)
+		static ::MoleMole::Config::StreamingStageEntry* Allocate(::System::String* sceneName, ::CAFOPAGNLDK* streamingSceneData)
 		{
-			return ((::MoleMole::Config::StreamingStageEntry*(*)(::System::String*, ::MBAOHJLIJHD*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_ALLOCATE_OFFSET))(sceneName, streamingSceneData);
+			return ((::MoleMole::Config::StreamingStageEntry*(*)(::System::String*, ::CAFOPAGNLDK*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STREAMINGSTAGEENTRY_ALLOCATE_OFFSET))(sceneName, streamingSceneData);
 		}
 
 		::MoleMole::MonoStageEnv* LoadStageEnv()

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_TIMELINE_HANDLEADDITIVESCENEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x162F8800)
+#define MOLEMOLE_TIMELINE_HANDLEADDITIVESCENEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B99A0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int HandleAdditiveSceneBehaviour_TypeDefinitionIndex = 84709;
+	inline static constexpr unsigned int HandleAdditiveSceneBehaviour_TypeDefinitionIndex = 47700;
 
 	class HandleAdditiveSceneBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

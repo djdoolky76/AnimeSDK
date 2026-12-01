@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnApplicationPauseHandler_TypeDefinitionIndex = 31401;
+	inline static constexpr unsigned int IAsyncOnApplicationPauseHandler_TypeDefinitionIndex = 32309;
 
 	class IAsyncOnApplicationPauseHandler
 	{

@@ -6,7 +6,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int RBDManager___c__DisplayClass101_0_1_TypeDefinitionIndex = 26544;
+	inline static constexpr unsigned int RBDManager___c__DisplayClass101_0_1_TypeDefinitionIndex = 28263;
 
 	template <typename T>
 	class RBDManager___c__DisplayClass101_0_1 : public ::System::Object

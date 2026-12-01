@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int QueuePool_1___c_TypeDefinitionIndex = 8296;
+	inline static constexpr unsigned int QueuePool_1___c_TypeDefinitionIndex = 8452;
 
 	template <typename T>
 	class QueuePool_1___c : public ::System::Object

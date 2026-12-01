@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NODECANVAS_DIALOGUETREES_DIALOGUETREE_DERIVEDSERIALIZATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF61F80)
+#define NODECANVAS_DIALOGUETREES_DIALOGUETREE_DERIVEDSERIALIZATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE37EB0)
 
 namespace NodeCanvas::DialogueTrees
 {
-	inline static constexpr unsigned int DialogueTree_DerivedSerializationData_TypeDefinitionIndex = 30490;
+	inline static constexpr unsigned int DialogueTree_DerivedSerializationData_TypeDefinitionIndex = 30551;
 
 	class DialogueTree_DerivedSerializationData : public ::System::Object
 	{

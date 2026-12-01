@@ -3,7 +3,7 @@
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalGameImgExchangeType_TypeDefinitionIndex = 50066;
+	inline static constexpr unsigned int GalGameImgExchangeType_TypeDefinitionIndex = 55652;
 
 	enum class GalGameImgExchangeType : ::System::Int32
 	{

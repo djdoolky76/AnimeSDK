@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int OneOrMore_2_TypeDefinitionIndex = 32144;
+	inline static constexpr unsigned int OneOrMore_2_TypeDefinitionIndex = 33052;
 
 	template <typename T1, typename T2>
 	struct alignas(8) OneOrMore_2

@@ -4,12 +4,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_CHESSFIXHOLLOWCELLLIST_INVOKE_OFFSET UNITYSDK_OFFSET(0x16229BF0)
-#define MOLEMOLE_FLOWCANVAS_CHESSFIXHOLLOWCELLLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x16229D30)
+#define MOLEMOLE_FLOWCANVAS_CHESSFIXHOLLOWCELLLIST_INVOKE_OFFSET UNITYSDK_OFFSET(0x1341B440)
+#define MOLEMOLE_FLOWCANVAS_CHESSFIXHOLLOWCELLLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1341B580)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessFixHollowCellList_TypeDefinitionIndex = 81664;
+	inline static constexpr unsigned int ChessFixHollowCellList_TypeDefinitionIndex = 48343;
 
 	class ChessFixHollowCellList
 	{

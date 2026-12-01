@@ -9,13 +9,13 @@ namespace UnityEngine { class ParticleSystem; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainBottomWidgetController_BuffSlot___c__DisplayClass38_0_TypeDefinitionIndex = 43700;
+	inline static constexpr unsigned int UIHollowMainBottomWidgetController_BuffSlot___c__DisplayClass38_0_TypeDefinitionIndex = 71310;
 
 	struct alignas(8) UIHollowMainBottomWidgetController_BuffSlot___c__DisplayClass38_0
 	{
-		::Coffee::UIExtensions::UIParticle* oLoop2; // 0x10
-		::UnityEngine::ParticleSystem* oStart; // 0x18
-		::UnityEngine::GameObject* oLoop; // 0x20
+		::UnityEngine::ParticleSystem* oStart; // 0x10
+		::UnityEngine::GameObject* oLoop; // 0x18
+		::Coffee::UIExtensions::UIParticle* oLoop2; // 0x20
 		::UnityEngine::ParticleSystem* oEnd; // 0x28
 		::MoleMole::UIHollowMainBottomWidgetController_BuffSlot* __4__this; // 0x30
 	};

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_AdInfo_TypeDefinitionIndex = 35249;
+	inline static constexpr unsigned int MHYSDKC_AdInfo_TypeDefinitionIndex = 36157;
 
 	class MHYSDKC_AdInfo : public ::System::Object
 	{

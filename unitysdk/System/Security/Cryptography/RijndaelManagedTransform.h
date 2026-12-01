@@ -5,27 +5,27 @@
 #include "unitysdk/System/Security/Cryptography/RijndaelManagedTransformMode.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_DECRYPTDATA_OFFSET UNITYSDK_OFFSET(0x1D2D46F0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_DEC_OFFSET UNITYSDK_OFFSET(0x1D2D6630)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x1D2D2930)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1D2D2920)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_ENCRYPTDATA_OFFSET UNITYSDK_OFFSET(0x1D2D2CE0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_ENC_OFFSET UNITYSDK_OFFSET(0x1D2D6410)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_GENERATEKEYEXPANSION_OFFSET UNITYSDK_OFFSET(0x1D2D21F0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_GET_CANTRANSFORMMULTIPLEBLOCKS_OFFSET UNITYSDK_OFFSET(0x1D2D2A10)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_GET_INPUTBLOCKSIZE_OFFSET UNITYSDK_OFFSET(0x1D2D29F0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_GET_OUTPUTBLOCKSIZE_OFFSET UNITYSDK_OFFSET(0x1D2D2A00)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_MULX_OFFSET UNITYSDK_OFFSET(0x1D2D69A0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_RESET_OFFSET UNITYSDK_OFFSET(0x1D2D63A0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_ROT1_OFFSET UNITYSDK_OFFSET(0x1D2D69D0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_ROT2_OFFSET UNITYSDK_OFFSET(0x1D2D69C0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_ROT3_OFFSET UNITYSDK_OFFSET(0x1D2D6860)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_SUBWORD_OFFSET UNITYSDK_OFFSET(0x1D2D6870)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_TRANSFORMBLOCK_OFFSET UNITYSDK_OFFSET(0x1D2D2A20)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_TRANSFORMFINALBLOCK_OFFSET UNITYSDK_OFFSET(0x1D2D6070)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D2D69E0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D2D6D90)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2D1A70)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_DECRYPTDATA_OFFSET UNITYSDK_OFFSET(0x1E9F7F30)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_DEC_OFFSET UNITYSDK_OFFSET(0x1E9F9E70)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x1E9F6170)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E9F6160)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_ENCRYPTDATA_OFFSET UNITYSDK_OFFSET(0x1E9F6520)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_ENC_OFFSET UNITYSDK_OFFSET(0x1E9F9C50)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_GENERATEKEYEXPANSION_OFFSET UNITYSDK_OFFSET(0x1E9F5A30)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_GET_CANTRANSFORMMULTIPLEBLOCKS_OFFSET UNITYSDK_OFFSET(0x1E9F6250)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_GET_INPUTBLOCKSIZE_OFFSET UNITYSDK_OFFSET(0x1E9F6230)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_GET_OUTPUTBLOCKSIZE_OFFSET UNITYSDK_OFFSET(0x1E9F6240)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_MULX_OFFSET UNITYSDK_OFFSET(0x1E9FA1E0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_RESET_OFFSET UNITYSDK_OFFSET(0x1E9F9BE0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_ROT1_OFFSET UNITYSDK_OFFSET(0x1E9FA210)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_ROT2_OFFSET UNITYSDK_OFFSET(0x1E9FA200)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_ROT3_OFFSET UNITYSDK_OFFSET(0x1E9FA0A0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_SUBWORD_OFFSET UNITYSDK_OFFSET(0x1E9FA0B0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_TRANSFORMBLOCK_OFFSET UNITYSDK_OFFSET(0x1E9F6260)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM_TRANSFORMFINALBLOCK_OFFSET UNITYSDK_OFFSET(0x1E9F98B0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E9FA220)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E9FA5D0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RIJNDAELMANAGEDTRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F52B0)
 
 namespace System::Security::Cryptography
 {
@@ -34,48 +34,48 @@ namespace System::Security::Cryptography
 	class RijndaelManagedTransform : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_Rcon()
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_T()
 		{
 			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RijndaelManagedTransform_TypeDefinitionIndex)->GetStaticField(0xBB0);
 		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_TF()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RijndaelManagedTransform_TypeDefinitionIndex)->GetStaticField(0xBB8);
+		}
 		static ::Il2CppArray<::System::Byte>** StaticGet_s_Sbox()
 		{
-			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(RijndaelManagedTransform_TypeDefinitionIndex)->GetStaticField(0xBB8);
+			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(RijndaelManagedTransform_TypeDefinitionIndex)->GetStaticField(0xBC0);
 		}
 		static ::Il2CppArray<::System::Int32>** StaticGet_s_iTF()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RijndaelManagedTransform_TypeDefinitionIndex)->GetStaticField(0xBC0);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_TF()
-		{
 			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RijndaelManagedTransform_TypeDefinitionIndex)->GetStaticField(0xBC8);
 		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_iT()
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_Rcon()
 		{
 			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RijndaelManagedTransform_TypeDefinitionIndex)->GetStaticField(0xBD0);
 		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_T()
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_iT()
 		{
 			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RijndaelManagedTransform_TypeDefinitionIndex)->GetStaticField(0xBD8);
 		}
-		::Il2CppArray<::System::Int32>* m_lastBlockBuffer; // 0x10
-		::Il2CppArray<::System::Int32>* m_IV; // 0x18
-		::Il2CppArray<::System::Int32>* m_encryptindex; // 0x20
+		::Il2CppArray<::System::Byte>* m_shiftRegister; // 0x10
+		::Il2CppArray<::System::Int32>* m_decryptKeyExpansion; // 0x18
+		::Il2CppArray<::System::Int32>* m_decryptindex; // 0x20
 		::Il2CppArray<::System::Int32>* m_encryptKeyExpansion; // 0x28
-		::Il2CppArray<::System::Int32>* m_decryptindex; // 0x30
+		::Il2CppArray<::System::Int32>* m_IV; // 0x30
 		::Il2CppArray<::System::Byte>* m_depadBuffer; // 0x38
-		::Il2CppArray<::System::Byte>* m_shiftRegister; // 0x40
-		::Il2CppArray<::System::Int32>* m_decryptKeyExpansion; // 0x48
-		::System::Int32 m_blockSizeBits; // 0x50
-		::System::Security::Cryptography::RijndaelManagedTransformMode m_transformMode; // 0x54
-		::System::Int32 m_Nb; // 0x58
-		::System::Int32 m_Nk; // 0x5C
-		::System::Security::Cryptography::CipherMode m_cipherMode; // 0x60
-		::System::Int32 m_outputBlockSize; // 0x64
-		::System::Int32 m_Nr; // 0x68
-		::System::Security::Cryptography::PaddingMode m_paddingValue; // 0x6C
-		::System::Int32 m_blockSizeBytes; // 0x70
-		::System::Int32 m_inputBlockSize; // 0x74
+		::Il2CppArray<::System::Int32>* m_lastBlockBuffer; // 0x40
+		::Il2CppArray<::System::Int32>* m_encryptindex; // 0x48
+		::System::Int32 m_Nb; // 0x50
+		::System::Security::Cryptography::PaddingMode m_paddingValue; // 0x54
+		::System::Int32 m_Nr; // 0x58
+		::System::Int32 m_outputBlockSize; // 0x5C
+		::System::Int32 m_blockSizeBits; // 0x60
+		::System::Security::Cryptography::RijndaelManagedTransformMode m_transformMode; // 0x64
+		::System::Int32 m_blockSizeBytes; // 0x68
+		::System::Security::Cryptography::CipherMode m_cipherMode; // 0x6C
+		::System::Int32 m_inputBlockSize; // 0x70
+		::System::Int32 m_Nk; // 0x74
 
 		::System::Void _ctor(::Il2CppArray<::System::Byte>* rgbKey, ::System::Security::Cryptography::CipherMode mode, ::Il2CppArray<::System::Byte>* rgbIV, ::System::Int32 blockSize, ::System::Int32 feedbackSize, ::System::Security::Cryptography::PaddingMode PaddingValue, ::System::Security::Cryptography::RijndaelManagedTransformMode transformMode)
 		{

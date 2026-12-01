@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int LoginPattern_TypeDefinitionIndex = 19349;
+	inline static constexpr unsigned int LoginPattern_TypeDefinitionIndex = 19922;
 
 	enum class LoginPattern : ::System::Int32
 	{

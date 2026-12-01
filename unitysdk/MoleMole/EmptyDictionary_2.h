@@ -5,7 +5,7 @@ namespace MoleMole { template <typename T1, typename T2> class EmptyDictionary_2
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EmptyDictionary_2_TypeDefinitionIndex = 90594;
+	inline static constexpr unsigned int EmptyDictionary_2_TypeDefinitionIndex = 39339;
 
 	template <typename T1, typename T2>
 	class EmptyDictionary_2

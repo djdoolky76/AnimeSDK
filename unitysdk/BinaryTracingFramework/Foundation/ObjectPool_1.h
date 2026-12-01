@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
 namespace BinaryTracingFramework::Foundation
 {
-	inline static constexpr unsigned int ObjectPool_1_TypeDefinitionIndex = 34176;
+	inline static constexpr unsigned int ObjectPool_1_TypeDefinitionIndex = 35084;
 
 	template <typename T>
 	class ObjectPool_1 : public ::System::Object

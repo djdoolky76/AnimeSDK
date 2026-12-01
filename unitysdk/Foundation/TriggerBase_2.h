@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TriggerBase_2_TypeDefinitionIndex = 8443;
+	inline static constexpr unsigned int TriggerBase_2_TypeDefinitionIndex = 8013;
 
 	template <typename T1, typename T2>
 	class TriggerBase_2 : public ::System::Object

@@ -3,10 +3,10 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/System/Object.h"
 
-#define EFFECTCASTRECORDER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1427D110)
-#define EFFECTCASTRECORDER___C__DISPLAYCLASS18_0__WRITEFILEIFNEED_B__3_OFFSET UNITYSDK_OFFSET(0x1427D120)
+#define EFFECTCASTRECORDER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19BB0010)
+#define EFFECTCASTRECORDER___C__DISPLAYCLASS18_0__WRITEFILEIFNEED_B__3_OFFSET UNITYSDK_OFFSET(0x19BB0020)
 
-inline static constexpr unsigned int EffectCastRecorder___c__DisplayClass18_0_TypeDefinitionIndex = 89820;
+inline static constexpr unsigned int EffectCastRecorder___c__DisplayClass18_0_TypeDefinitionIndex = 70888;
 
 class EffectCastRecorder___c__DisplayClass18_0 : public ::System::Object
 {

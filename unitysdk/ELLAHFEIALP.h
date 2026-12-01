@@ -1,0 +1,64 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NDJMLGEEHAC.h"
+
+class ILNFKCENCAP;
+template <typename T> class OFFOKECEPFF_1;
+
+#define ELLAHFEIALP_AGKGNNAIJAF_OFFSET UNITYSDK_OFFSET(0x1710D860)
+#define ELLAHFEIALP_CBKACONHBPC_OFFSET UNITYSDK_OFFSET(0x1710D960)
+#define ELLAHFEIALP_DMCEPNJFCDC_OFFSET UNITYSDK_OFFSET(0x1710DAB0)
+#define ELLAHFEIALP_GCBPCEEKCKB_OFFSET UNITYSDK_OFFSET(0x1710D850)
+#define ELLAHFEIALP_NHNDIMBGHMI_OFFSET UNITYSDK_OFFSET(0x1710D970)
+#define ELLAHFEIALP_NOFKLBPAOKO_OFFSET UNITYSDK_OFFSET(0x1710DAA0)
+#define ELLAHFEIALP_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x1710D6A0)
+#define ELLAHFEIALP__CTOR_OFFSET UNITYSDK_OFFSET(0x1710D840)
+
+inline static constexpr unsigned int ELLAHFEIALP_TypeDefinitionIndex = 47446;
+
+class ELLAHFEIALP : public ::NDJMLGEEHAC
+{
+public:
+	::OFFOKECEPFF_1<::ILNFKCENCAP*>* _ACLOFJLBIPM_k__BackingField; // 0x88
+	::OFFOKECEPFF_1<::System::Int32>* _KBCHHBCAOAD_k__BackingField; // 0x90
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ELLAHFEIALP__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OnCreateProperty()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ELLAHFEIALP_ONCREATEPROPERTY_OFFSET))(this);
+	}
+
+	::OFFOKECEPFF_1<::System::Int32>* GCBPCEEKCKB()
+	{
+		return ((::OFFOKECEPFF_1<::System::Int32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + ELLAHFEIALP_GCBPCEEKCKB_OFFSET))(this);
+	}
+
+	::System::Int32 AGKGNNAIJAF()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + ELLAHFEIALP_AGKGNNAIJAF_OFFSET))(this);
+	}
+
+	::OFFOKECEPFF_1<::ILNFKCENCAP*>* CBKACONHBPC()
+	{
+		return ((::OFFOKECEPFF_1<::ILNFKCENCAP*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + ELLAHFEIALP_CBKACONHBPC_OFFSET))(this);
+	}
+
+	::System::Void NHNDIMBGHMI(::System::Int32 ONFHHJELJBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ELLAHFEIALP_NHNDIMBGHMI_OFFSET))(this, ONFHHJELJBN);
+	}
+
+	::System::Void NOFKLBPAOKO(::OFFOKECEPFF_1<::ILNFKCENCAP*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::ILNFKCENCAP*>*))((::PBYTE)hIl2Cpp + ELLAHFEIALP_NOFKLBPAOKO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void DMCEPNJFCDC(::OFFOKECEPFF_1<::System::Int32>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::System::Int32>*))((::PBYTE)hIl2Cpp + ELLAHFEIALP_DMCEPNJFCDC_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

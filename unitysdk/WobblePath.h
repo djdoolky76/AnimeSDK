@@ -3,10 +3,10 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define WOBBLEPATH_UPDATE_OFFSET UNITYSDK_OFFSET(0x1F9FB550)
-#define WOBBLEPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9FB7A0)
+#define WOBBLEPATH_UPDATE_OFFSET UNITYSDK_OFFSET(0x21193E80)
+#define WOBBLEPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x211940D0)
 
-inline static constexpr unsigned int WobblePath_TypeDefinitionIndex = 33096;
+inline static constexpr unsigned int WobblePath_TypeDefinitionIndex = 34004;
 
 class WobblePath : public ::UnityEngine::MonoBehaviour
 {

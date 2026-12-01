@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopEquipmentSelectPopWindowController_FocusType_TypeDefinitionIndex = 53956;
+	inline static constexpr unsigned int UICoopEquipmentSelectPopWindowController_FocusType_TypeDefinitionIndex = 87103;
 
 	enum class UICoopEquipmentSelectPopWindowController_FocusType : ::System::Int32
 	{

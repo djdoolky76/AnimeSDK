@@ -3,7 +3,7 @@
 
 namespace RichTap::Types
 {
-	inline static constexpr unsigned int TriggerIndex_TypeDefinitionIndex = 36745;
+	inline static constexpr unsigned int TriggerIndex_TypeDefinitionIndex = 37663;
 
 	enum class TriggerIndex : ::System::Int32
 	{

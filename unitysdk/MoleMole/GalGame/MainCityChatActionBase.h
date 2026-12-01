@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_GALGAME_MAINCITYCHATACTIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x12B43140)
+#define MOLEMOLE_GALGAME_MAINCITYCHATACTIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x14EF1B00)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int MainCityChatActionBase_TypeDefinitionIndex = 64721;
+	inline static constexpr unsigned int MainCityChatActionBase_TypeDefinitionIndex = 94740;
 
 	class MainCityChatActionBase : public ::System::Object
 	{

@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigChessEntity_StateMachineParamsWrapper_TypeDefinitionIndex = 55143;
+	inline static constexpr unsigned int ConfigChessEntity_StateMachineParamsWrapper_TypeDefinitionIndex = 80877;
 
 	struct alignas(8) ConfigChessEntity_StateMachineParamsWrapper
 	{

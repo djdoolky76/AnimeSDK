@@ -4,7 +4,7 @@
 
 namespace System { class String; }
 
-#define SYSTEM_XML_XMLSQLBINARYREADER_NAMESPACEDECL__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED18DD0)
+#define SYSTEM_XML_XMLSQLBINARYREADER_NAMESPACEDECL__CTOR_OFFSET UNITYSDK_OFFSET(0x20492C90)
 
 namespace System::Xml
 {
@@ -13,8 +13,8 @@ namespace System::Xml
 	class XmlSqlBinaryReader_NamespaceDecl : public ::System::Object
 	{
 	public:
-		::System::Xml::XmlSqlBinaryReader_NamespaceDecl* prevLink; // 0x10
-		::System::String* uri; // 0x18
+		::System::String* uri; // 0x10
+		::System::Xml::XmlSqlBinaryReader_NamespaceDecl* prevLink; // 0x18
 		::System::String* prefix; // 0x20
 		::System::Xml::XmlSqlBinaryReader_NamespaceDecl* scopeLink; // 0x28
 		::System::Boolean implied; // 0x30

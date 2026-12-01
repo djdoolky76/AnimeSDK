@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int CallbackPhase_TypeDefinitionIndex = 27529;
+	inline static constexpr unsigned int CallbackPhase_TypeDefinitionIndex = 28423;
 
 	enum class CallbackPhase : ::System::Int32
 	{

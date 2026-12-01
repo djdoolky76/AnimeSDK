@@ -5,11 +5,11 @@
 namespace MoleMole::GalGame { class GalSwitchPoseData; }
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_GALSINGLESPEAKERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12462FE0)
+#define MOLEMOLE_GALGAME_GALSINGLESPEAKERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x147DBA50)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalSingleSpeakerData_TypeDefinitionIndex = 81762;
+	inline static constexpr unsigned int GalSingleSpeakerData_TypeDefinitionIndex = 54033;
 
 	class GalSingleSpeakerData : public ::System::Object
 	{

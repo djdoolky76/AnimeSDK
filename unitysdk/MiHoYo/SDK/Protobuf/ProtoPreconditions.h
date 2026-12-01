@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::Protobuf
 {
-	inline static constexpr unsigned int ProtoPreconditions_TypeDefinitionIndex = 28513;
+	inline static constexpr unsigned int ProtoPreconditions_TypeDefinitionIndex = 29409;
 
 	class ProtoPreconditions : public ::System::Object
 	{

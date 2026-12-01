@@ -5,17 +5,17 @@
 namespace System { class Object; }
 namespace System::Threading { class SendOrPostCallback; }
 
-#define CYSHARP_THREADING_TASKS_UNITASKSYNCHRONIZATIONCONTEXT_CALLBACK_INVOKE_OFFSET UNITYSDK_OFFSET(0x9B22B0)
-#define CYSHARP_THREADING_TASKS_UNITASKSYNCHRONIZATIONCONTEXT_CALLBACK__CTOR_OFFSET UNITYSDK_OFFSET(0x3657B0)
+#define CYSHARP_THREADING_TASKS_UNITASKSYNCHRONIZATIONCONTEXT_CALLBACK_INVOKE_OFFSET UNITYSDK_OFFSET(0xA37F40)
+#define CYSHARP_THREADING_TASKS_UNITASKSYNCHRONIZATIONCONTEXT_CALLBACK__CTOR_OFFSET UNITYSDK_OFFSET(0x38E440)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskSynchronizationContext_Callback_TypeDefinitionIndex = 31374;
+	inline static constexpr unsigned int UniTaskSynchronizationContext_Callback_TypeDefinitionIndex = 32282;
 
 	struct alignas(8) UniTaskSynchronizationContext_Callback
 	{
-		::System::Threading::SendOrPostCallback* callback; // 0x10
-		::System::Object* state; // 0x18
+		::System::Object* state; // 0x10
+		::System::Threading::SendOrPostCallback* callback; // 0x18
 
 		::System::Void _ctor(::System::Threading::SendOrPostCallback* callback, ::System::Object* state)
 		{

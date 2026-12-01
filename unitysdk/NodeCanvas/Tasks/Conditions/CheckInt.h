@@ -6,19 +6,19 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_CONDITIONS_CHECKINT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1D491ED0)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKINT_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1D491F30)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D491FB0)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKINT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1F4DADF0)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKINT_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1F4DAE50)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4DAED0)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CheckInt_TypeDefinitionIndex = 30225;
+	inline static constexpr unsigned int CheckInt_TypeDefinitionIndex = 31088;
 
 	class CheckInt : public ::NodeCanvas::Framework::ConditionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* valueB; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* valueA; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* valueA; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* valueB; // 0x68
 		::ParadoxNotion::CompareMethod checkType; // 0x70
 
 		::System::Void _ctor()

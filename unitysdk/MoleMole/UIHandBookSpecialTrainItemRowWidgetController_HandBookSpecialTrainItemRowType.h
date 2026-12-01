@@ -3,20 +3,20 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookSpecialTrainItemRowWidgetController_HandBookSpecialTrainItemRowType_TypeDefinitionIndex = 66569;
+	inline static constexpr unsigned int UIHandBookSpecialTrainItemRowWidgetController_HandBookSpecialTrainItemRowType_TypeDefinitionIndex = 95429;
 
 	enum class UIHandBookSpecialTrainItemRowWidgetController_HandBookSpecialTrainItemRowType : ::System::Int32
 	{
 		WeaponLevelUp = 2,
-		SkillCore = 7,
-		SkillCoin = 8,
-		AvatarCoin = 4,
-		WeaponBreakThrough = 3,
 		AvatarLevelUp = 0,
-		EquipLevelUp = 9,
+		SkillCore = 7,
+		AvatarCoin = 4,
 		SkillCoreLittle = 6,
-		EquipDoubleElite = 10,
 		AvatarBreakThrough = 1,
+		SkillCoin = 8,
+		EquipLevelUp = 9,
 		SkillLevelUp = 5,
+		EquipDoubleElite = 10,
+		WeaponBreakThrough = 3,
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int PerObjectData_TypeDefinitionIndex = 6265;
+	inline static constexpr unsigned int PerObjectData_TypeDefinitionIndex = 6268;
 
 	enum class PerObjectData : ::System::Int32
 	{

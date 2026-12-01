@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS45_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC0DEA0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS45_2__INITWEBVIEWASYNC_B__2_OFFSET UNITYSDK_OFFSET(0x1FC0DEB0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS45_2__CTOR_OFFSET UNITYSDK_OFFSET(0x213512E0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS45_2__INITWEBVIEWASYNC_B__2_OFFSET UNITYSDK_OFFSET(0x213512F0)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative___c__DisplayClass45_2_TypeDefinitionIndex = 32740;
+	inline static constexpr unsigned int BrowserNative___c__DisplayClass45_2_TypeDefinitionIndex = 33648;
 
 	template <typename T1, typename T2>
 	class BrowserNative___c__DisplayClass45_2 : public ::System::Object

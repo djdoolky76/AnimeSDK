@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_ATTACKCDUPDATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19292430)
+#define MOLEMOLE_CONFIG_ATTACKCDUPDATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC91B50)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AttackCDUpdateData_TypeDefinitionIndex = 62184;
+	inline static constexpr unsigned int AttackCDUpdateData_TypeDefinitionIndex = 84847;
 
 	class AttackCDUpdateData : public ::System::Object
 	{

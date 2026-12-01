@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass32_0_TypeDefinitionIndex = 20720;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass32_0_TypeDefinitionIndex = 21314;
 
 	struct alignas(4) ComboManager___c__DisplayClass32_0
 	{

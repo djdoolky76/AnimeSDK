@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_CONTAINER_POINTER__CTOR_OFFSET UNITYSDK_OFFSET(0x3657B0)
+#define FOUNDATION_CONTAINER_POINTER__CTOR_OFFSET UNITYSDK_OFFSET(0x38E580)
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int Pointer_TypeDefinitionIndex = 8751;
+	inline static constexpr unsigned int Pointer_TypeDefinitionIndex = 8759;
 
 	struct alignas(4) Pointer
 	{

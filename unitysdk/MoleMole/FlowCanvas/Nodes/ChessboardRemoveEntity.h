@@ -4,12 +4,12 @@
 namespace MoleMole { class ChessEntity; }
 namespace MoleMole { class ChessEntityCollection; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_CHESSBOARDREMOVEENTITY_INVOKE_OFFSET UNITYSDK_OFFSET(0x12B331B0)
-#define MOLEMOLE_FLOWCANVAS_NODES_CHESSBOARDREMOVEENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x12B33220)
+#define MOLEMOLE_FLOWCANVAS_NODES_CHESSBOARDREMOVEENTITY_INVOKE_OFFSET UNITYSDK_OFFSET(0x14EE27F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_CHESSBOARDREMOVEENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x14EE2860)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ChessboardRemoveEntity_TypeDefinitionIndex = 40014;
+	inline static constexpr unsigned int ChessboardRemoveEntity_TypeDefinitionIndex = 72126;
 
 	class ChessboardRemoveEntity
 	{

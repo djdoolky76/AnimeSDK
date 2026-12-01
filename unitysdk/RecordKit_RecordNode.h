@@ -4,10 +4,10 @@
 
 namespace System { class String; }
 
-#define RECORDKIT_RECORDNODE_WRITEVALUE_OFFSET UNITYSDK_OFFSET(0x1F3E6E20)
-#define RECORDKIT_RECORDNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E6E10)
+#define RECORDKIT_RECORDNODE_WRITEVALUE_OFFSET UNITYSDK_OFFSET(0x20F41AC0)
+#define RECORDKIT_RECORDNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x20F41AB0)
 
-inline static constexpr unsigned int RecordKit_RecordNode_TypeDefinitionIndex = 8674;
+inline static constexpr unsigned int RecordKit_RecordNode_TypeDefinitionIndex = 8537;
 
 class RecordKit_RecordNode : public ::System::Object
 {

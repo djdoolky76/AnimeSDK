@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JNHGEEOLJKL.h"
+#include "unitysdk/PPPCOEPIBHN.h"
 #include "unitysdk/System/Object.h"
 
-class OMEHCMNBOBL;
+class KNDGOCENFFB;
 
-#define MOLEMOLE_UICAMPIDLEREWARDDIALOGPOPWINDOWCONTROLLER_CAMPIDLEPROGRESSREWARDTEMPLATEEXTWITHPLAYTYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x17056030)
+#define MOLEMOLE_UICAMPIDLEREWARDDIALOGPOPWINDOWCONTROLLER_CAMPIDLEPROGRESSREWARDTEMPLATEEXTWITHPLAYTYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x19673AA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICampIdleRewardDialogPopWindowController_CampIdleProgressRewardTemplateExtWithPlayType_TypeDefinitionIndex = 55330;
+	inline static constexpr unsigned int UICampIdleRewardDialogPopWindowController_CampIdleProgressRewardTemplateExtWithPlayType_TypeDefinitionIndex = 76562;
 
 	class UICampIdleRewardDialogPopWindowController_CampIdleProgressRewardTemplateExtWithPlayType : public ::System::Object
 	{
 	public:
-		::OMEHCMNBOBL* m_quest; // 0x10
-		::JNHGEEOLJKL m_playType; // 0x18
+		::KNDGOCENFFB* m_quest; // 0x10
+		::PPPCOEPIBHN m_playType; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONOMERGEMESHINLEVEL_MERGEMESH_OFFSET UNITYSDK_OFFSET(0x14B00B60)
-#define MOLEMOLE_MONOMERGEMESHINLEVEL_START_OFFSET UNITYSDK_OFFSET(0x14B00B10)
-#define MOLEMOLE_MONOMERGEMESHINLEVEL__CTOR_OFFSET UNITYSDK_OFFSET(0x14B01400)
+#define MOLEMOLE_MONOMERGEMESHINLEVEL_MERGEMESH_OFFSET UNITYSDK_OFFSET(0x13D264A0)
+#define MOLEMOLE_MONOMERGEMESHINLEVEL_START_OFFSET UNITYSDK_OFFSET(0x13D26450)
+#define MOLEMOLE_MONOMERGEMESHINLEVEL__CTOR_OFFSET UNITYSDK_OFFSET(0x13D26D40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMergeMeshInLevel_TypeDefinitionIndex = 43130;
+	inline static constexpr unsigned int MonoMergeMeshInLevel_TypeDefinitionIndex = 78431;
 
 	class MonoMergeMeshInLevel : public ::UnityEngine::MonoBehaviour
 	{

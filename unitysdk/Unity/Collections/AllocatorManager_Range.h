@@ -4,11 +4,11 @@
 #include "unitysdk/Unity/Collections/AllocatorManager_BlockHandle.h"
 #include "unitysdk/Unity/Collections/AllocatorManager_SmallAllocatorHandle.h"
 
-#define UNITY_COLLECTIONS_ALLOCATORMANAGER_RANGE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x9B7430)
+#define UNITY_COLLECTIONS_ALLOCATORMANAGER_RANGE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xA3CEA0)
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int AllocatorManager_Range_TypeDefinitionIndex = 18009;
+	inline static constexpr unsigned int AllocatorManager_Range_TypeDefinitionIndex = 18569;
 
 	struct alignas(4) AllocatorManager_Range
 	{

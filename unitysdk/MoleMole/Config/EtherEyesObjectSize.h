@@ -3,14 +3,14 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int EtherEyesObjectSize_TypeDefinitionIndex = 52732;
+	inline static constexpr unsigned int EtherEyesObjectSize_TypeDefinitionIndex = 63159;
 
 	enum class EtherEyesObjectSize : ::System::Int32
 	{
-		Size_2 = 1,
 		Size_3 = 2,
-		Size_4 = 3,
 		Size_5 = 4,
+		Size_2 = 1,
+		Size_4 = 3,
 		Size_1 = 0,
 	};
 }

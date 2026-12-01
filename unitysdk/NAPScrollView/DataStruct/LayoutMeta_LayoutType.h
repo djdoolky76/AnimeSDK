@@ -3,12 +3,12 @@
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int LayoutMeta_LayoutType_TypeDefinitionIndex = 39629;
+	inline static constexpr unsigned int LayoutMeta_LayoutType_TypeDefinitionIndex = 57702;
 
 	enum class LayoutMeta_LayoutType : ::System::Int32
 	{
-		Horizontal = 0,
 		HorizontalFlow = 3,
+		Horizontal = 0,
 		Vertical = 1,
 		Grid = 2,
 	};

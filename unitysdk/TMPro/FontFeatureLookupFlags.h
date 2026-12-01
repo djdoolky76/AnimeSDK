@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int FontFeatureLookupFlags_TypeDefinitionIndex = 37812;
+	inline static constexpr unsigned int FontFeatureLookupFlags_TypeDefinitionIndex = 38730;
 
 	enum class FontFeatureLookupFlags : ::System::Int32
 	{

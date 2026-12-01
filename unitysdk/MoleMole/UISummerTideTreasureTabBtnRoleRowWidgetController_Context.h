@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CGPDJGDBGCA;
+class MDAAHOALMMO;
 
-#define MOLEMOLE_UISUMMERTIDETREASURETABBTNROLEROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1135F180)
+#define MOLEMOLE_UISUMMERTIDETREASURETABBTNROLEROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13F88E00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureTabBtnRoleRowWidgetController_Context_TypeDefinitionIndex = 71092;
+	inline static constexpr unsigned int UISummerTideTreasureTabBtnRoleRowWidgetController_Context_TypeDefinitionIndex = 52121;
 
 	class UISummerTideTreasureTabBtnRoleRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CGPDJGDBGCA* RoleConfig; // 0x28
+		::MDAAHOALMMO* RoleConfig; // 0x28
 
 		::System::Void _ctor()
 		{

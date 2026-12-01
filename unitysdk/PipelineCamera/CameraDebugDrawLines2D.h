@@ -9,24 +9,24 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D_ADDLINESTRIP_OFFSET UNITYSDK_OFFSET(0x1DFF6270)
-#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D_ADDLINE_OFFSET UNITYSDK_OFFSET(0x1DFF61B0)
-#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DFF6390)
-#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D_DRAW_OFFSET UNITYSDK_OFFSET(0x1DFF6470)
-#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D_ENSURE_OFFSET UNITYSDK_OFFSET(0x1DFF5FA0)
-#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D__CTOR_OFFSET UNITYSDK_OFFSET(0x1DFF6DA0)
-#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D__DRAW_G__DRAWLINESTRIPS_8_1_OFFSET UNITYSDK_OFFSET(0x1DFF6980)
-#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D__DRAW_G__DRAWLINES_8_0_OFFSET UNITYSDK_OFFSET(0x1DFF6600)
+#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D_ADDLINESTRIP_OFFSET UNITYSDK_OFFSET(0x1F60B2B0)
+#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D_ADDLINE_OFFSET UNITYSDK_OFFSET(0x1F60B1F0)
+#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D_CLEAR_OFFSET UNITYSDK_OFFSET(0x1F60B3D0)
+#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D_DRAW_OFFSET UNITYSDK_OFFSET(0x1F60B4B0)
+#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D_ENSURE_OFFSET UNITYSDK_OFFSET(0x1F60AFE0)
+#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D__CTOR_OFFSET UNITYSDK_OFFSET(0x1F60BDE0)
+#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D__DRAW_G__DRAWLINESTRIPS_8_1_OFFSET UNITYSDK_OFFSET(0x1F60B9C0)
+#define PIPELINECAMERA_CAMERADEBUGDRAWLINES2D__DRAW_G__DRAWLINES_8_0_OFFSET UNITYSDK_OFFSET(0x1F60B640)
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraDebugDrawLines2D_TypeDefinitionIndex = 36277;
+	inline static constexpr unsigned int CameraDebugDrawLines2D_TypeDefinitionIndex = 37195;
 
 	class CameraDebugDrawLines2D : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::Color, ::System::ValueTuple_2<::System::Collections::Generic::List_1<::System::Object*>*, ::System::Collections::Generic::List_1<::System::Object*>*>>* _items; // 0x10
-		::System::Collections::Generic::List_1<::UnityEngine::Vector2>* _stripPoints; // 0x18
+		::System::Collections::Generic::List_1<::UnityEngine::Vector2>* _stripPoints; // 0x10
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::Color, ::System::ValueTuple_2<::System::Collections::Generic::List_1<::System::Object*>*, ::System::Collections::Generic::List_1<::System::Object*>*>>* _items; // 0x18
 
 		::System::Void _ctor()
 		{

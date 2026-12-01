@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int RingBufferSpan_1_Enumerator_TypeDefinitionIndex = 28138;
+	inline static constexpr unsigned int RingBufferSpan_1_Enumerator_TypeDefinitionIndex = 29141;
 
 	template <typename T>
 	struct alignas(8) RingBufferSpan_1_Enumerator

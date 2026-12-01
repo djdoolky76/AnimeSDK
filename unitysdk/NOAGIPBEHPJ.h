@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MICBPPCMGDM_CEDADLPHHIH.h"
+#include "unitysdk/System/Object.h"
+
+#define NOAGIPBEHPJ_CEIJIHDKLAA_OFFSET UNITYSDK_OFFSET(0x12A2F7B0)
+#define NOAGIPBEHPJ_GDDKKJOFBAP_OFFSET UNITYSDK_OFFSET(0x12A2F720)
+#define NOAGIPBEHPJ_OACGGJIJOBD_OFFSET UNITYSDK_OFFSET(0x12A2F760)
+
+inline static constexpr unsigned int NOAGIPBEHPJ_TypeDefinitionIndex = 88580;
+
+class NOAGIPBEHPJ : public ::System::Object
+{
+public:
+	static ::System::Boolean GDDKKJOFBAP(::MICBPPCMGDM_CEDADLPHHIH EDLHIBBHHIK)
+	{
+		return ((::System::Boolean(*)(::MICBPPCMGDM_CEDADLPHHIH))((::PBYTE)hIl2Cpp + NOAGIPBEHPJ_GDDKKJOFBAP_OFFSET))(EDLHIBBHHIK);
+	}
+
+	static ::System::Boolean OACGGJIJOBD(::MICBPPCMGDM_CEDADLPHHIH EDLHIBBHHIK)
+	{
+		return ((::System::Boolean(*)(::MICBPPCMGDM_CEDADLPHHIH))((::PBYTE)hIl2Cpp + NOAGIPBEHPJ_OACGGJIJOBD_OFFSET))(EDLHIBBHHIK);
+	}
+
+	static ::System::Boolean CEIJIHDKLAA(::MICBPPCMGDM_CEDADLPHHIH EDLHIBBHHIK)
+	{
+		return ((::System::Boolean(*)(::MICBPPCMGDM_CEDADLPHHIH))((::PBYTE)hIl2Cpp + NOAGIPBEHPJ_CEIJIHDKLAA_OFFSET))(EDLHIBBHHIK);
+	}
+};

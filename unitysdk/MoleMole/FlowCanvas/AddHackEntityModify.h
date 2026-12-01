@@ -4,12 +4,12 @@
 namespace MoleMole { class ChessEntityCollection; }
 namespace MoleMole::FlowCanvas { class HackModify; }
 
-#define MOLEMOLE_FLOWCANVAS_ADDHACKENTITYMODIFY_INVOKE_OFFSET UNITYSDK_OFFSET(0x11903D00)
-#define MOLEMOLE_FLOWCANVAS_ADDHACKENTITYMODIFY__CTOR_OFFSET UNITYSDK_OFFSET(0x11903D90)
+#define MOLEMOLE_FLOWCANVAS_ADDHACKENTITYMODIFY_INVOKE_OFFSET UNITYSDK_OFFSET(0x16E43080)
+#define MOLEMOLE_FLOWCANVAS_ADDHACKENTITYMODIFY__CTOR_OFFSET UNITYSDK_OFFSET(0x16E43110)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int AddHackEntityModify_TypeDefinitionIndex = 68661;
+	inline static constexpr unsigned int AddHackEntityModify_TypeDefinitionIndex = 72026;
 
 	class AddHackEntityModify
 	{

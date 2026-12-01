@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UITrainingCoursePagePageController; }
 
-#define MOLEMOLE_UITRAININGCOURSEPAGEPAGECONTROLLER___C__DISPLAYCLASS13_1__CTOR_OFFSET UNITYSDK_OFFSET(0x166FB330)
-#define MOLEMOLE_UITRAININGCOURSEPAGEPAGECONTROLLER___C__DISPLAYCLASS13_1__ONUIOPEN_B__1_OFFSET UNITYSDK_OFFSET(0x166FB340)
+#define MOLEMOLE_UITRAININGCOURSEPAGEPAGECONTROLLER___C__DISPLAYCLASS13_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1DDFB0)
+#define MOLEMOLE_UITRAININGCOURSEPAGEPAGECONTROLLER___C__DISPLAYCLASS13_1__ONUIOPEN_B__1_OFFSET UNITYSDK_OFFSET(0x1A1DDFC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITrainingCoursePagePageController___c__DisplayClass13_1_TypeDefinitionIndex = 44112;
+	inline static constexpr unsigned int UITrainingCoursePagePageController___c__DisplayClass13_1_TypeDefinitionIndex = 61619;
 
 	template <typename T>
 	class UITrainingCoursePagePageController___c__DisplayClass13_1 : public ::System::Object

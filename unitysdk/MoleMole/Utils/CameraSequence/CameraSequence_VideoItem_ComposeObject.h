@@ -5,12 +5,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UTILS_CAMERASEQUENCE_CAMERASEQUENCE_VIDEOITEM_COMPOSEOBJECT__AUTOSET_OFFSET UNITYSDK_OFFSET(0x18C3DA40)
-#define MOLEMOLE_UTILS_CAMERASEQUENCE_CAMERASEQUENCE_VIDEOITEM_COMPOSEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x18C3DB50)
+#define MOLEMOLE_UTILS_CAMERASEQUENCE_CAMERASEQUENCE_VIDEOITEM_COMPOSEOBJECT__AUTOSET_OFFSET UNITYSDK_OFFSET(0x1B1D40F0)
+#define MOLEMOLE_UTILS_CAMERASEQUENCE_CAMERASEQUENCE_VIDEOITEM_COMPOSEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B1D4200)
 
 namespace MoleMole::Utils::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequence_VideoItem_ComposeObject_TypeDefinitionIndex = 46816;
+	inline static constexpr unsigned int CameraSequence_VideoItem_ComposeObject_TypeDefinitionIndex = 72158;
 
 	class CameraSequence_VideoItem_ComposeObject : public ::System::Object
 	{

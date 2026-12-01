@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIMainCityClockWidgetController; }
 
-#define MOLEMOLE_UIMAINCITYCLOCKWIDGETCONTROLLER___C__DISPLAYCLASS43_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18809CB0)
-#define MOLEMOLE_UIMAINCITYCLOCKWIDGETCONTROLLER___C__DISPLAYCLASS43_0__DOREFRESHTIME_B__1_OFFSET UNITYSDK_OFFSET(0x18809CC0)
+#define MOLEMOLE_UIMAINCITYCLOCKWIDGETCONTROLLER___C__DISPLAYCLASS43_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A64F6F0)
+#define MOLEMOLE_UIMAINCITYCLOCKWIDGETCONTROLLER___C__DISPLAYCLASS43_0__DOREFRESHTIME_B__1_OFFSET UNITYSDK_OFFSET(0x1A64F700)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityClockWidgetController___c__DisplayClass43_0_TypeDefinitionIndex = 50228;
+	inline static constexpr unsigned int UIMainCityClockWidgetController___c__DisplayClass43_0_TypeDefinitionIndex = 84861;
 
 	class UIMainCityClockWidgetController___c__DisplayClass43_0 : public ::System::Object
 	{

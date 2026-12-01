@@ -8,21 +8,21 @@ namespace System { class String; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORLOOKUPEFFECT_GETCONTRIBUTION_OFFSET UNITYSDK_OFFSET(0x1A7641C0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORLOOKUPEFFECT_GETTEXTURE_OFFSET UNITYSDK_OFFSET(0x1A764150)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORLOOKUPEFFECT_GET_TEXTURE_OFFSET UNITYSDK_OFFSET(0x1A763F60)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORLOOKUPEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A764240)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORLOOKUPEFFECT_GETCONTRIBUTION_OFFSET UNITYSDK_OFFSET(0x1BE9F5A0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORLOOKUPEFFECT_GETTEXTURE_OFFSET UNITYSDK_OFFSET(0x1BE9F530)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORLOOKUPEFFECT_GET_TEXTURE_OFFSET UNITYSDK_OFFSET(0x1BE9F340)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORLOOKUPEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE9F620)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityColorLookupEffect_TypeDefinitionIndex = 39325;
+	inline static constexpr unsigned int ConfigEntityColorLookupEffect_TypeDefinitionIndex = 48042;
 
 	class ConfigEntityColorLookupEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectFloat* contribution; // 0x40
-		::System::String* texturePath; // 0x48
-		::UnityEngine::Texture2D* _texture; // 0x50
+		::System::String* texturePath; // 0x40
+		::UnityEngine::Texture2D* _texture; // 0x48
+		::MoleMole::Config::ScreenEffectFloat* contribution; // 0x50
 		::MoleMole::Config::ScreenEffectFieldHandleType contributionHandleType; // 0x58
 		::MoleMole::Config::ScreenEffectFieldHandleType textureHandleType; // 0x5C
 

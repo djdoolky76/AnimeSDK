@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UITHREEDMAPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19C9CE60)
+#define MOLEMOLE_UITHREEDMAPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18FEF620)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIThreeDMapConfig_TypeDefinitionIndex = 71177;
+	inline static constexpr unsigned int UIThreeDMapConfig_TypeDefinitionIndex = 91824;
 
 	class UIThreeDMapConfig : public ::System::Object
 	{

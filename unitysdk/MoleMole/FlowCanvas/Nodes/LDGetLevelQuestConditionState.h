@@ -8,23 +8,23 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace FlowCanvas { template <typename T> class ValueOutput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETLEVELQUESTCONDITIONSTATE_BEGIN_OFFSET UNITYSDK_OFFSET(0x1190C600)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETLEVELQUESTCONDITIONSTATE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1190C4A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETLEVELQUESTCONDITIONSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1190C6A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETLEVELQUESTCONDITIONSTATE__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x1190C6E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETLEVELQUESTCONDITIONSTATE__REGISTERPORTS_B__5_1_OFFSET UNITYSDK_OFFSET(0x1190C7A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETLEVELQUESTCONDITIONSTATE_BEGIN_OFFSET UNITYSDK_OFFSET(0x16E4AF10)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETLEVELQUESTCONDITIONSTATE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x16E4ADB0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETLEVELQUESTCONDITIONSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E4AFB0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETLEVELQUESTCONDITIONSTATE__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x16E4AFF0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETLEVELQUESTCONDITIONSTATE__REGISTERPORTS_B__5_1_OFFSET UNITYSDK_OFFSET(0x16E4B0B0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDGetLevelQuestConditionState_TypeDefinitionIndex = 58670;
+	inline static constexpr unsigned int LDGetLevelQuestConditionState_TypeDefinitionIndex = 69416;
 
 	class LDGetLevelQuestConditionState : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Int32>* levelQuestID; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Boolean>* isFail; // 0xB0
-		::FlowCanvas::FlowOutput* output; // 0xB8
-		::FlowCanvas::FlowInput* input; // 0xC0
+		::FlowCanvas::ValueInput_1<::System::Boolean>* isFail; // 0xA8
+		::FlowCanvas::FlowOutput* output; // 0xB0
+		::FlowCanvas::FlowInput* input; // 0xB8
+		::FlowCanvas::ValueInput_1<::System::Int32>* levelQuestID; // 0xC0
 		::FlowCanvas::ValueOutput_1<::System::Int32>* value; // 0xC8
 
 		::System::Void _ctor()

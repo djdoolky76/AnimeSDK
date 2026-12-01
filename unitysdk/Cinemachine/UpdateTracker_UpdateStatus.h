@@ -4,26 +4,26 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Matrix4x4.h"
 
-#define CINEMACHINE_UPDATETRACKER_UPDATESTATUS_GET_PREFERREDUPDATE_OFFSET UNITYSDK_OFFSET(0x1FD49FB0)
-#define CINEMACHINE_UPDATETRACKER_UPDATESTATUS_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FD4A020)
-#define CINEMACHINE_UPDATETRACKER_UPDATESTATUS_SET_PREFERREDUPDATE_OFFSET UNITYSDK_OFFSET(0x1FD49FC0)
-#define CINEMACHINE_UPDATETRACKER_UPDATESTATUS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD49FD0)
+#define CINEMACHINE_UPDATETRACKER_UPDATESTATUS_GET_PREFERREDUPDATE_OFFSET UNITYSDK_OFFSET(0x21489B40)
+#define CINEMACHINE_UPDATETRACKER_UPDATESTATUS_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x21489BB0)
+#define CINEMACHINE_UPDATETRACKER_UPDATESTATUS_SET_PREFERREDUPDATE_OFFSET UNITYSDK_OFFSET(0x21489B50)
+#define CINEMACHINE_UPDATETRACKER_UPDATESTATUS__CTOR_OFFSET UNITYSDK_OFFSET(0x21489B60)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int UpdateTracker_UpdateStatus_TypeDefinitionIndex = 34346;
+	inline static constexpr unsigned int UpdateTracker_UpdateStatus_TypeDefinitionIndex = 35254;
 
 	class UpdateTracker_UpdateStatus : public ::System::Object
 	{
 	public:
 		// static const ::System::Int32 kWindowSize = 0x1E; // 0x0
-		::System::Int32 lastFrameUpdated; // 0x10
-		::System::Int32 numWindowLateUpdateMoves; // 0x14
-		::System::Int32 numWindowFixedUpdateMoves; // 0x18
-		::System::Int32 numWindows; // 0x1C
-		::Cinemachine::UpdateTracker_UpdateClock _PreferredUpdate_k__BackingField; // 0x20
-		::System::Int32 windowStart; // 0x24
-		::UnityEngine::Matrix4x4 lastPos; // 0x28
+		::System::Int32 windowStart; // 0x10
+		::UnityEngine::Matrix4x4 lastPos; // 0x14
+		::System::Int32 numWindows; // 0x54
+		::System::Int32 lastFrameUpdated; // 0x58
+		::System::Int32 numWindowLateUpdateMoves; // 0x5C
+		::System::Int32 numWindowFixedUpdateMoves; // 0x60
+		::Cinemachine::UpdateTracker_UpdateClock _PreferredUpdate_k__BackingField; // 0x64
 
 		::System::Void _ctor(::System::Int32 currentFrame, ::UnityEngine::Matrix4x4 pos)
 		{

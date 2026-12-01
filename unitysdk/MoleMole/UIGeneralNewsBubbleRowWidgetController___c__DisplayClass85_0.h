@@ -5,19 +5,19 @@
 namespace MoleMole { class UIGeneralNewsBubbleRowWidgetController; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS85_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1759F680)
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS85_0__SETKEY_B__0_OFFSET UNITYSDK_OFFSET(0x1759F690)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS85_0__CTOR_OFFSET UNITYSDK_OFFSET(0x187E16E0)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS85_0__SETKEY_B__0_OFFSET UNITYSDK_OFFSET(0x187E16F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass85_0_TypeDefinitionIndex = 80534;
+	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass85_0_TypeDefinitionIndex = 82661;
 
 	class UIGeneralNewsBubbleRowWidgetController___c__DisplayClass85_0 : public ::System::Object
 	{
 	public:
-		::System::String* key; // 0x10
-		::MoleMole::UIGeneralNewsBubbleRowWidgetController* __4__this; // 0x18
-		::System::String* strParam; // 0x20
+		::MoleMole::UIGeneralNewsBubbleRowWidgetController* __4__this; // 0x10
+		::System::String* strParam; // 0x18
+		::System::String* key; // 0x20
 
 		::System::Void _ctor()
 		{

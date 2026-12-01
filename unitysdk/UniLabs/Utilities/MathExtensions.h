@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNILABS_UTILITIES_MATHEXTENSIONS_POSITIVEMODULO_1_OFFSET UNITYSDK_OFFSET(0x1FFBDE30)
-#define UNILABS_UTILITIES_MATHEXTENSIONS_POSITIVEMODULO_OFFSET UNITYSDK_OFFSET(0x1FFBDE10)
+#define UNILABS_UTILITIES_MATHEXTENSIONS_POSITIVEMODULO_1_OFFSET UNITYSDK_OFFSET(0x21736E10)
+#define UNILABS_UTILITIES_MATHEXTENSIONS_POSITIVEMODULO_OFFSET UNITYSDK_OFFSET(0x21736DF0)
 
 namespace UniLabs::Utilities
 {
-	inline static constexpr unsigned int MathExtensions_TypeDefinitionIndex = 96686;
+	inline static constexpr unsigned int MathExtensions_TypeDefinitionIndex = 100732;
 
 	class MathExtensions : public ::System::Object
 	{

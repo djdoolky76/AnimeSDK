@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MESSAGEPACK_TINYJSONEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA62E80)
+#define MESSAGEPACK_TINYJSONEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x20183840)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int TinyJsonException_TypeDefinitionIndex = 30716;
+	inline static constexpr unsigned int TinyJsonException_TypeDefinitionIndex = 30922;
 
 	class TinyJsonException : public ::MessagePack::MessagePackSerializationException
 	{

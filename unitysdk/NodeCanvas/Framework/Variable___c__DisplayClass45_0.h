@@ -5,13 +5,13 @@
 namespace NodeCanvas::Framework { class Variable; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define NODECANVAS_FRAMEWORK_VARIABLE___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB54C0)
-#define NODECANVAS_FRAMEWORK_VARIABLE___C__DISPLAYCLASS45_0__GETGETCONVERTER_B__0_OFFSET UNITYSDK_OFFSET(0x1EBB54D0)
-#define NODECANVAS_FRAMEWORK_VARIABLE___C__DISPLAYCLASS45_0__GETGETCONVERTER_B__1_OFFSET UNITYSDK_OFFSET(0x1EBB5510)
+#define NODECANVAS_FRAMEWORK_VARIABLE___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2026E790)
+#define NODECANVAS_FRAMEWORK_VARIABLE___C__DISPLAYCLASS45_0__GETGETCONVERTER_B__0_OFFSET UNITYSDK_OFFSET(0x2026E7A0)
+#define NODECANVAS_FRAMEWORK_VARIABLE___C__DISPLAYCLASS45_0__GETGETCONVERTER_B__1_OFFSET UNITYSDK_OFFSET(0x2026E7E0)
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int Variable___c__DisplayClass45_0_TypeDefinitionIndex = 30382;
+	inline static constexpr unsigned int Variable___c__DisplayClass45_0_TypeDefinitionIndex = 31497;
 
 	class Variable___c__DisplayClass45_0 : public ::System::Object
 	{

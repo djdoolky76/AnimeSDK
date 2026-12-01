@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/EOEINMHNDKN_PGJMKCMFFAP.h"
+#include "unitysdk/System/Object.h"
+
+#define EOEINMHNDKN_EJIOAKDGGNC_OFFSET UNITYSDK_OFFSET(0x210F3030)
+#define EOEINMHNDKN_HPMEADENLJM_OFFSET UNITYSDK_OFFSET(0x210F3040)
+#define EOEINMHNDKN_ODLPPFKDHPO_OFFSET UNITYSDK_OFFSET(0x210F3020)
+
+inline static constexpr unsigned int EOEINMHNDKN_TypeDefinitionIndex = 18852;
+
+class EOEINMHNDKN : public ::System::Object
+{
+public:
+	static ::System::Int32 ODLPPFKDHPO(::System::UInt32 GDNBCIDDGGF)
+	{
+		return ((::System::Int32(*)(::System::UInt32))((::PBYTE)hIl2Cpp + EOEINMHNDKN_ODLPPFKDHPO_OFFSET))(GDNBCIDDGGF);
+	}
+
+	static ::System::UInt32 EJIOAKDGGNC(::System::Int32 KPPHMLCILDG, ::EOEINMHNDKN_PGJMKCMFFAP HAFPCLNGIBO)
+	{
+		return ((::System::UInt32(*)(::System::Int32, ::EOEINMHNDKN_PGJMKCMFFAP))((::PBYTE)hIl2Cpp + EOEINMHNDKN_EJIOAKDGGNC_OFFSET))(KPPHMLCILDG, HAFPCLNGIBO);
+	}
+
+	static ::EOEINMHNDKN_PGJMKCMFFAP HPMEADENLJM(::System::UInt32 GDNBCIDDGGF)
+	{
+		return ((::EOEINMHNDKN_PGJMKCMFFAP(*)(::System::UInt32))((::PBYTE)hIl2Cpp + EOEINMHNDKN_HPMEADENLJM_OFFSET))(GDNBCIDDGGF);
+	}
+};

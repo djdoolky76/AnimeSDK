@@ -4,24 +4,24 @@
 
 namespace ParadoxNotion::Serialization::FullSerializer { class fsMetaType_ObjectGenerator; }
 
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSMETATYPE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E40C3A0)
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSMETATYPE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E40C3E0)
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSMETATYPE___C__GETGENERATOR_B__21_3_OFFSET UNITYSDK_OFFSET(0x1E40C3F0)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSMETATYPE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA7A030)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSMETATYPE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7A070)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSMETATYPE___C__GETGENERATOR_B__21_3_OFFSET UNITYSDK_OFFSET(0x1FA7A080)
 
 namespace ParadoxNotion::Serialization::FullSerializer
 {
-	inline static constexpr unsigned int fsMetaType___c_TypeDefinitionIndex = 29426;
+	inline static constexpr unsigned int fsMetaType___c_TypeDefinitionIndex = 31467;
 
 	class fsMetaType___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(fsMetaType___c_TypeDefinitionIndex)->GetStaticField(0x26880);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(fsMetaType___c_TypeDefinitionIndex)->GetStaticField(0x27C70);
 		}
 		static ::ParadoxNotion::Serialization::FullSerializer::fsMetaType_ObjectGenerator** StaticGet___9__21_3()
 		{
-			return (::ParadoxNotion::Serialization::FullSerializer::fsMetaType_ObjectGenerator**)Il2CppClass::FromTypeDefinitionIndex(fsMetaType___c_TypeDefinitionIndex)->GetStaticField(0x26888);
+			return (::ParadoxNotion::Serialization::FullSerializer::fsMetaType_ObjectGenerator**)Il2CppClass::FromTypeDefinitionIndex(fsMetaType___c_TypeDefinitionIndex)->GetStaticField(0x27C78);
 		}
 
 		static ::System::Void _cctor()

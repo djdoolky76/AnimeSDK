@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONOTHELEVELPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x12499950)
+#define MOLEMOLE_MONOTHELEVELPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1480F980)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoTheLevelProxy_TypeDefinitionIndex = 60469;
+	inline static constexpr unsigned int MonoTheLevelProxy_TypeDefinitionIndex = 67506;
 
 	class MonoTheLevelProxy : public ::UnityEngine::MonoBehaviour
 	{

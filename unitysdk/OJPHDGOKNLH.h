@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BAHHAALPBIE.h"
+#include "unitysdk/BOJAPGEJOHM.h"
+#include "unitysdk/NPOEHBCGMMB_JBEGLKMFJMM.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/NPOEHBCGMMB.h"
+
+namespace System { class Object; }
+
+#define OJPHDGOKNLH_EIKPCMFAJPF_OFFSET UNITYSDK_OFFSET(0x20528420)
+#define OJPHDGOKNLH_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x9BBCD0)
+#define OJPHDGOKNLH_EQUALS_OFFSET UNITYSDK_OFFSET(0x9BBC10)
+#define OJPHDGOKNLH_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x9BBCE0)
+#define OJPHDGOKNLH_ILGJKHHHFCN_OFFSET UNITYSDK_OFFSET(0x9BBD80)
+#define OJPHDGOKNLH_KFOEDOONLKE_OFFSET UNITYSDK_OFFSET(0x9BBDF0)
+#define OJPHDGOKNLH__CTOR_OFFSET UNITYSDK_OFFSET(0x3BFDC0)
+
+inline static constexpr unsigned int OJPHDGOKNLH_TypeDefinitionIndex = 19322;
+
+struct alignas(4) OJPHDGOKNLH
+{
+	::BAHHAALPBIE FAKBHICADFM; // 0x10
+	::BOJAPGEJOHM DOAPALGAOOJ; // 0x14
+	::NPOEHBCGMMB_JBEGLKMFJMM GNEMPAABBJK; // 0x18
+
+	::System::Void _ctor(::BAHHAALPBIE HLEOOIPMIAG, ::BOJAPGEJOHM KPIOOEIGMBG, ::NPOEHBCGMMB_JBEGLKMFJMM DALOCMGGPHF)
+	{
+		return ((::System::Void(*)(::PVOID, ::BAHHAALPBIE, ::BOJAPGEJOHM, ::NPOEHBCGMMB_JBEGLKMFJMM))((::PBYTE)hIl2Cpp + OJPHDGOKNLH__CTOR_OFFSET))(this, HLEOOIPMIAG, KPIOOEIGMBG, DALOCMGGPHF);
+	}
+
+	/*
+	::System::Boolean Equals(::OJPHDGOKNLH AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::OJPHDGOKNLH))((::PBYTE)hIl2Cpp + OJPHDGOKNLH_EQUALS_OFFSET))(this, AKKLNKEOECJ);
+	}
+	*/
+
+	::System::Boolean Equals_1(::System::Object* CCPFNEJPEPE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + OJPHDGOKNLH_EQUALS_1_OFFSET))(this, CCPFNEJPEPE);
+	}
+
+	::System::Int32 GetHashCode()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + OJPHDGOKNLH_GETHASHCODE_OFFSET))(this);
+	}
+
+	::System::Boolean ILGJKHHHFCN(::System::Object* JHCNJMPAMGC)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + OJPHDGOKNLH_ILGJKHHHFCN_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Int32 KFOEDOONLKE()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + OJPHDGOKNLH_KFOEDOONLKE_OFFSET))(this);
+	}
+
+	/*
+	static ::OJPHDGOKNLH EIKPCMFAJPF(::NPOEHBCGMMB ENKOPDFJDAJ)
+	{
+		return ((::OJPHDGOKNLH(*)(::NPOEHBCGMMB))((::PBYTE)hIl2Cpp + OJPHDGOKNLH_EIKPCMFAJPF_OFFSET))(ENKOPDFJDAJ);
+	}
+	*/
+};

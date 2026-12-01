@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HitStrengthType_TypeDefinitionIndex = 44338;
+	inline static constexpr unsigned int HitStrengthType_TypeDefinitionIndex = 85353;
 
 	enum class HitStrengthType : ::System::Int32
 	{

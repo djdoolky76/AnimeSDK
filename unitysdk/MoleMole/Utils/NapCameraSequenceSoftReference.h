@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_UTILS_NAPCAMERASEQUENCESOFTREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x170DD4E0)
+#define MOLEMOLE_UTILS_NAPCAMERASEQUENCESOFTREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x193AA220)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int NapCameraSequenceSoftReference_TypeDefinitionIndex = 83130;
+	inline static constexpr unsigned int NapCameraSequenceSoftReference_TypeDefinitionIndex = 95682;
 
 	class NapCameraSequenceSoftReference
 	{

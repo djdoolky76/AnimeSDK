@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class Action; }
+
+#define DBBHIBABINO_DBLINHDCLFC_DKJKFDAOAII_OFFSET UNITYSDK_OFFSET(0x19A046A0)
+#define DBBHIBABINO_DBLINHDCLFC_EMLPEGBPNBD_OFFSET UNITYSDK_OFFSET(0x19A04C70)
+#define DBBHIBABINO_DBLINHDCLFC_IAKALKJOCPJ_OFFSET UNITYSDK_OFFSET(0x19A046C0)
+#define DBBHIBABINO_DBLINHDCLFC_IMBFKCNNODD_OFFSET UNITYSDK_OFFSET(0x19A04A40)
+#define DBBHIBABINO_DBLINHDCLFC_JLFCBBNAPFD_OFFSET UNITYSDK_OFFSET(0x19A04800)
+#define DBBHIBABINO_DBLINHDCLFC_KFBIGBLLOMP_OFFSET UNITYSDK_OFFSET(0x19A047F0)
+#define DBBHIBABINO_DBLINHDCLFC_OILBAOLBLGE_OFFSET UNITYSDK_OFFSET(0x19A04A30)
+#define DBBHIBABINO_DBLINHDCLFC__CTOR_OFFSET UNITYSDK_OFFSET(0x19A04690)
+
+inline static constexpr unsigned int DBBHIBABINO_DBLINHDCLFC_TypeDefinitionIndex = 42410;
+
+class DBBHIBABINO_DBLINHDCLFC : public ::System::Object
+{
+public:
+	::System::Action* FKKFMDDKCCF; // 0x10
+	::System::Action* ELENFPPOHNG; // 0x18
+	::System::Action* ACODFGONEJA; // 0x20
+	::System::Action* HKGGELFPCIB; // 0x28
+	::System::Action* GGJAKMHHKHB; // 0x30
+	::System::Boolean FKJPLEJNFPM; // 0x38
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBBHIBABINO_DBLINHDCLFC__CTOR_OFFSET))(this);
+	}
+
+	::System::Void DKJKFDAOAII()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBBHIBABINO_DBLINHDCLFC_DKJKFDAOAII_OFFSET))(this);
+	}
+
+	::System::Void IAKALKJOCPJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBBHIBABINO_DBLINHDCLFC_IAKALKJOCPJ_OFFSET))(this);
+	}
+
+	::System::Void KFBIGBLLOMP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBBHIBABINO_DBLINHDCLFC_KFBIGBLLOMP_OFFSET))(this);
+	}
+
+	::System::Void JLFCBBNAPFD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBBHIBABINO_DBLINHDCLFC_JLFCBBNAPFD_OFFSET))(this);
+	}
+
+	::System::Void OILBAOLBLGE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBBHIBABINO_DBLINHDCLFC_OILBAOLBLGE_OFFSET))(this);
+	}
+
+	::System::Void IMBFKCNNODD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBBHIBABINO_DBLINHDCLFC_IMBFKCNNODD_OFFSET))(this);
+	}
+
+	::System::Void EMLPEGBPNBD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBBHIBABINO_DBLINHDCLFC_EMLPEGBPNBD_OFFSET))(this);
+	}
+};

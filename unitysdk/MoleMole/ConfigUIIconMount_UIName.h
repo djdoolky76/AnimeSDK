@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIIconMount_UIName_TypeDefinitionIndex = 56838;
+	inline static constexpr unsigned int ConfigUIIconMount_UIName_TypeDefinitionIndex = 65796;
 
 	struct alignas(4) ConfigUIIconMount_UIName
 	{

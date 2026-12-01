@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ITransformTraverser_TypeDefinitionIndex = 62440;
+	inline static constexpr unsigned int ITransformTraverser_TypeDefinitionIndex = 73419;
 
 	class ITransformTraverser
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CAMERAMODULEDIRECTIONDATA_LERP_OFFSET UNITYSDK_OFFSET(0x11A420C0)
-#define MOLEMOLE_CAMERAMODULEDIRECTIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x11A421E0)
+#define MOLEMOLE_CAMERAMODULEDIRECTIONDATA_LERP_OFFSET UNITYSDK_OFFSET(0x12340E60)
+#define MOLEMOLE_CAMERAMODULEDIRECTIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12340F80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraModuleDirectionData_TypeDefinitionIndex = 81070;
+	inline static constexpr unsigned int CameraModuleDirectionData_TypeDefinitionIndex = 54779;
 
 	class CameraModuleDirectionData : public ::System::Object
 	{

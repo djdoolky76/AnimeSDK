@@ -5,11 +5,11 @@
 namespace System::Data { class DataTable; }
 namespace System::Data { class XmlToDatasetMap_XmlNodeIdHashtable; }
 
-#define SYSTEM_DATA_XMLTODATASETMAP_TABLESCHEMAINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F144F20)
+#define SYSTEM_DATA_XMLTODATASETMAP_TABLESCHEMAINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x20805650)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int XmlToDatasetMap_TableSchemaInfo_TypeDefinitionIndex = 37361;
+	inline static constexpr unsigned int XmlToDatasetMap_TableSchemaInfo_TypeDefinitionIndex = 38279;
 
 	class XmlToDatasetMap_TableSchemaInfo : public ::System::Object
 	{

@@ -6,11 +6,11 @@ namespace MoleMole { class ConfigGalgameShakeData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGGALGAMESHAKE__CTOR_OFFSET UNITYSDK_OFFSET(0x190C2440)
+#define MOLEMOLE_CONFIGGALGAMESHAKE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8AE4D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigGalgameShake_TypeDefinitionIndex = 82179;
+	inline static constexpr unsigned int ConfigGalgameShake_TypeDefinitionIndex = 77345;
 
 	class ConfigGalgameShake : public ::Foundation::MihoyoSerializedScriptableObject
 	{

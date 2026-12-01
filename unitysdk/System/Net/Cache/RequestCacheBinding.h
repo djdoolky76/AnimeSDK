@@ -6,10 +6,10 @@ namespace System::Net::Cache { class RequestCache; }
 namespace System::Net::Cache { class RequestCachePolicy; }
 namespace System::Net::Cache { class RequestCacheValidator; }
 
-#define SYSTEM_NET_CACHE_REQUESTCACHEBINDING_GET_CACHE_OFFSET UNITYSDK_OFFSET(0x1EC4FD40)
-#define SYSTEM_NET_CACHE_REQUESTCACHEBINDING_GET_POLICY_OFFSET UNITYSDK_OFFSET(0x1EC4FD60)
-#define SYSTEM_NET_CACHE_REQUESTCACHEBINDING_GET_VALIDATOR_OFFSET UNITYSDK_OFFSET(0x1EC4FD50)
-#define SYSTEM_NET_CACHE_REQUESTCACHEBINDING__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC4FD30)
+#define SYSTEM_NET_CACHE_REQUESTCACHEBINDING_GET_CACHE_OFFSET UNITYSDK_OFFSET(0x203B1530)
+#define SYSTEM_NET_CACHE_REQUESTCACHEBINDING_GET_POLICY_OFFSET UNITYSDK_OFFSET(0x203B1550)
+#define SYSTEM_NET_CACHE_REQUESTCACHEBINDING_GET_VALIDATOR_OFFSET UNITYSDK_OFFSET(0x203B1540)
+#define SYSTEM_NET_CACHE_REQUESTCACHEBINDING__CTOR_OFFSET UNITYSDK_OFFSET(0x203B1520)
 
 namespace System::Net::Cache
 {
@@ -19,8 +19,8 @@ namespace System::Net::Cache
 	{
 	public:
 		::System::Net::Cache::RequestCacheValidator* m_CacheValidator; // 0x10
-		::System::Net::Cache::RequestCache* m_RequestCache; // 0x18
-		::System::Net::Cache::RequestCachePolicy* m_Policy; // 0x20
+		::System::Net::Cache::RequestCachePolicy* m_Policy; // 0x18
+		::System::Net::Cache::RequestCache* m_RequestCache; // 0x20
 
 		::System::Void _ctor(::System::Net::Cache::RequestCache* requestCache, ::System::Net::Cache::RequestCacheValidator* cacheValidator, ::System::Net::Cache::RequestCachePolicy* policy)
 		{

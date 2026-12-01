@@ -4,7 +4,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int UnitySerializationUtility_CachedSerializationBackendResult_TypeDefinitionIndex = 7615;
+	inline static constexpr unsigned int UnitySerializationUtility_CachedSerializationBackendResult_TypeDefinitionIndex = 7620;
 
 	struct alignas(4) UnitySerializationUtility_CachedSerializationBackendResult
 	{

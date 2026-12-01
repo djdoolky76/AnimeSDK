@@ -8,27 +8,26 @@ class ZzzUiCurveGraphic_CurveSegment;
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIZENKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE_RECREATECURVE_OFFSET UNITYSDK_OFFSET(0x12C13CD0)
-#define MOLEMOLE_UIZENKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE_SETOPEN_OFFSET UNITYSDK_OFFSET(0x12C13E50)
-#define MOLEMOLE_UIZENKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x12C13C90)
-#define MOLEMOLE_UIZENKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE__SETOPEN_B__9_0_OFFSET UNITYSDK_OFFSET(0x12C13FE0)
+#define MOLEMOLE_UIZENKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE_RECREATECURVE_OFFSET UNITYSDK_OFFSET(0x13E4D410)
+#define MOLEMOLE_UIZENKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE_SETOPEN_OFFSET UNITYSDK_OFFSET(0x13E4D590)
+#define MOLEMOLE_UIZENKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x13E4D3D0)
+#define MOLEMOLE_UIZENKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE__SETOPEN_B__9_0_OFFSET UNITYSDK_OFFSET(0x13E4D720)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovTalentPageController_TalentConnectionLine_TypeDefinitionIndex = 43039;
+	inline static constexpr unsigned int UIZenkovTalentPageController_TalentConnectionLine_TypeDefinitionIndex = 52188;
 
 	class UIZenkovTalentPageController_TalentConnectionLine : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* _to; // 0x10
+		::UnityEngine::Transform* _from; // 0x10
 		::UnityEngine::RectTransform* _root; // 0x18
 		::ZzzUiCurveGraphic* _drawer; // 0x20
-		::ZzzUiCurveGraphic_CurveSegment* _segment; // 0x28
-		::UnityEngine::Transform* _from; // 0x30
-		::System::Single _smoothness; // 0x38
-		::System::Boolean _isOpen; // 0x3C
-		::System::Byte _padding0[0x3];
-		::ZzzUiCurveGraphic_CurveType _curveType; // 0x40
+		::UnityEngine::Transform* _to; // 0x28
+		::ZzzUiCurveGraphic_CurveSegment* _segment; // 0x30
+		::ZzzUiCurveGraphic_CurveType _curveType; // 0x38
+		::System::Single _smoothness; // 0x3C
+		::System::Boolean _isOpen; // 0x40
 
 		::System::Void _ctor(::UnityEngine::Transform* from, ::UnityEngine::Transform* to, ::UnityEngine::RectTransform* root, ::ZzzUiCurveGraphic* drawer, ::System::Boolean isOpen, ::ZzzUiCurveGraphic_CurveType curveType, ::System::Single smoothness)
 		{

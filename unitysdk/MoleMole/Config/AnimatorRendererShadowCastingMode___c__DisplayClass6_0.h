@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_CONFIG_ANIMATORRENDERERSHADOWCASTINGMODE___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11E740B0)
-#define MOLEMOLE_CONFIG_ANIMATORRENDERERSHADOWCASTINGMODE___C__DISPLAYCLASS6_0__ONZONEEXIT_B__0_OFFSET UNITYSDK_OFFSET(0x11E740C0)
+#define MOLEMOLE_CONFIG_ANIMATORRENDERERSHADOWCASTINGMODE___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13644480)
+#define MOLEMOLE_CONFIG_ANIMATORRENDERERSHADOWCASTINGMODE___C__DISPLAYCLASS6_0__ONZONEEXIT_B__0_OFFSET UNITYSDK_OFFSET(0x13644490)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorRendererShadowCastingMode___c__DisplayClass6_0_TypeDefinitionIndex = 80101;
+	inline static constexpr unsigned int AnimatorRendererShadowCastingMode___c__DisplayClass6_0_TypeDefinitionIndex = 83027;
 
 	class AnimatorRendererShadowCastingMode___c__DisplayClass6_0 : public ::System::Object
 	{

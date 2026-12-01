@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/Battle/LevelQuestConditionOperation.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LEVELQUESTCONDITIONMODIFYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10D1DEE0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LEVELQUESTCONDITIONMODIFYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12A96E60)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LevelQuestConditionModifyData_TypeDefinitionIndex = 53440;
+	inline static constexpr unsigned int LevelQuestConditionModifyData_TypeDefinitionIndex = 83825;
 
 	class LevelQuestConditionModifyData : public ::System::Object
 	{

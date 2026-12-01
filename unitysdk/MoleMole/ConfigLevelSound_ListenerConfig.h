@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGLEVELSOUND_LISTENERCONFIG_TESTLISTENERCONFIG_OFFSET UNITYSDK_OFFSET(0x815CC0)
+#define MOLEMOLE_CONFIGLEVELSOUND_LISTENERCONFIG_TESTLISTENERCONFIG_OFFSET UNITYSDK_OFFSET(0x898650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigLevelSound_ListenerConfig_TypeDefinitionIndex = 84182;
+	inline static constexpr unsigned int ConfigLevelSound_ListenerConfig_TypeDefinitionIndex = 50039;
 
 	struct alignas(8) ConfigLevelSound_ListenerConfig
 	{

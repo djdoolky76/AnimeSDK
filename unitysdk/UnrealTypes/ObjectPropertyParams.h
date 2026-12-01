@@ -5,11 +5,11 @@
 namespace System { template <typename T> class Func_1; }
 namespace UnrealTypes { class Class; }
 
-#define UNREALTYPES_OBJECTPROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E29EA20)
+#define UNREALTYPES_OBJECTPROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F73C370)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int ObjectPropertyParams_TypeDefinitionIndex = 27782;
+	inline static constexpr unsigned int ObjectPropertyParams_TypeDefinitionIndex = 28676;
 
 	class ObjectPropertyParams : public ::UnrealTypes::PropertyParamsBase
 	{

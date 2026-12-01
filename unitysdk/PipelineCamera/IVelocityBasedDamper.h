@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int IVelocityBasedDamper_TypeDefinitionIndex = 36316;
+	inline static constexpr unsigned int IVelocityBasedDamper_TypeDefinitionIndex = 37234;
 
 	class IVelocityBasedDamper
 	{

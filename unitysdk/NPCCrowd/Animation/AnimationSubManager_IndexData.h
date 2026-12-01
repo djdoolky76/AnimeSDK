@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_INDEXDATA_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x5A8690)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_INDEXDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0xE788660)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_INDEXDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x5A86F0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_INDEXDATA_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x712240)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_INDEXDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x11F59A40)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_INDEXDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x7122A0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_IndexData_TypeDefinitionIndex = 81130;
+	inline static constexpr unsigned int AnimationSubManager_IndexData_TypeDefinitionIndex = 84393;
 
 	struct alignas(4) AnimationSubManager_IndexData
 	{
 		static ::NPCCrowd::Animation::AnimationSubManager_IndexData* StaticGet_Invalid()
 		{
-			return (::NPCCrowd::Animation::AnimationSubManager_IndexData*)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_IndexData_TypeDefinitionIndex)->GetStaticField(0xEAB0);
+			return (::NPCCrowd::Animation::AnimationSubManager_IndexData*)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_IndexData_TypeDefinitionIndex)->GetStaticField(0x102C0);
 		}
 		::System::UInt16 StateMachineArchetypeIndex; // 0x10
 		::System::UInt16 AvatarArchetypeIndex; // 0x12

@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class AGFBDEFDLAM;
+class BIBDBOIDICL;
 
-#define MOLEMOLE_UICOMMENTMAINPAGECONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x198509E0)
-#define MOLEMOLE_UICOMMENTMAINPAGECONTROLLER___C__DISPLAYCLASS15_0__INITACTIVITYREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x198509F0)
+#define MOLEMOLE_UICOMMENTMAINPAGECONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE3E270)
+#define MOLEMOLE_UICOMMENTMAINPAGECONTROLLER___C__DISPLAYCLASS15_0__INITACTIVITYREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x1BE3E280)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICommentMainPageController___c__DisplayClass15_0_TypeDefinitionIndex = 86186;
+	inline static constexpr unsigned int UICommentMainPageController___c__DisplayClass15_0_TypeDefinitionIndex = 53856;
 
 	class UICommentMainPageController___c__DisplayClass15_0 : public ::System::Object
 	{
 	public:
-		::AGFBDEFDLAM* compBtnData; // 0x10
+		::BIBDBOIDICL* compBtnData; // 0x10
 
 		::System::Void _ctor()
 		{

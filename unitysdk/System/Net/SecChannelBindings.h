@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_NET_SECCHANNELBINDINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1CBF0750)
+#define SYSTEM_NET_SECCHANNELBINDINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E34F0A0)
 
 namespace System::Net
 {

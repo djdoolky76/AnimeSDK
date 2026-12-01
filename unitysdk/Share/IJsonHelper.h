@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int IJsonHelper_TypeDefinitionIndex = 15594;
+	inline static constexpr unsigned int IJsonHelper_TypeDefinitionIndex = 16974;
 
 	class IJsonHelper
 	{

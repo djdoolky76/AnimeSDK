@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/GenericPropertyParams.h"
 
-#define UNREALTYPES_UINT32PROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2B8B40)
+#define UNREALTYPES_UINT32PROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F756540)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int UInt32PropertyParams_TypeDefinitionIndex = 27776;
+	inline static constexpr unsigned int UInt32PropertyParams_TypeDefinitionIndex = 28670;
 
 	class UInt32PropertyParams : public ::UnrealTypes::GenericPropertyParams
 	{

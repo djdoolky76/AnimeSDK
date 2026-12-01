@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::InputSystem
 {
-	inline static constexpr unsigned int IGamepadService_TypeDefinitionIndex = 18785;
+	inline static constexpr unsigned int IGamepadService_TypeDefinitionIndex = 19357;
 
 	class IGamepadService
 	{

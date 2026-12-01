@@ -4,7 +4,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int DelegateExtensions_TypeDefinitionIndex = 6447;
+	inline static constexpr unsigned int DelegateExtensions_TypeDefinitionIndex = 6450;
 
 	class DelegateExtensions : public ::System::Object
 	{

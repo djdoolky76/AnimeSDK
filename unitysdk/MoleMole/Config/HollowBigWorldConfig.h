@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_HOLLOWBIGWORLDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B933590)
+#define MOLEMOLE_CONFIG_HOLLOWBIGWORLDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1700B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowBigWorldConfig_TypeDefinitionIndex = 58531;
+	inline static constexpr unsigned int HollowBigWorldConfig_TypeDefinitionIndex = 94555;
 
 	class HollowBigWorldConfig : public ::System::Object
 	{

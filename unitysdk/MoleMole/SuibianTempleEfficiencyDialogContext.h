@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class HLKFBHJONFL;
+class HIGMILLCFKF;
 
-#define MOLEMOLE_SUIBIANTEMPLEEFFICIENCYDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1249F130)
+#define MOLEMOLE_SUIBIANTEMPLEEFFICIENCYDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14815290)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SuibianTempleEfficiencyDialogContext_TypeDefinitionIndex = 44305;
+	inline static constexpr unsigned int SuibianTempleEfficiencyDialogContext_TypeDefinitionIndex = 75568;
 
 	class SuibianTempleEfficiencyDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::HLKFBHJONFL* ServerProgressData; // 0x28
+		::HIGMILLCFKF* ServerProgressData; // 0x28
 
 		::System::Void _ctor()
 		{

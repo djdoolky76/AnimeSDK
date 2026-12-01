@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int WorldBasicCameraDeltaData_DeltaBlendingCoreSpace___c__DisplayClass6_0_TypeDefinitionIndex = 36269;
+	inline static constexpr unsigned int WorldBasicCameraDeltaData_DeltaBlendingCoreSpace___c__DisplayClass6_0_TypeDefinitionIndex = 37186;
 
 	struct alignas(4) WorldBasicCameraDeltaData_DeltaBlendingCoreSpace___c__DisplayClass6_0
 	{

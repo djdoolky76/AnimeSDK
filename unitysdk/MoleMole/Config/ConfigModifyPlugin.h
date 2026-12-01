@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/ConfigUIBaseActionNode.h"
 
-class ADCIIHIOAMH;
+class GJACGENHMPJ;
 
-#define MOLEMOLE_CONFIG_CONFIGMODIFYPLUGIN_GETUIANIMATIONNODE_OFFSET UNITYSDK_OFFSET(0x12775DD0)
-#define MOLEMOLE_CONFIG_CONFIGMODIFYPLUGIN__CTOR_OFFSET UNITYSDK_OFFSET(0x12775E90)
+#define MOLEMOLE_CONFIG_CONFIGMODIFYPLUGIN_GETUIANIMATIONNODE_OFFSET UNITYSDK_OFFSET(0x1C12DFB0)
+#define MOLEMOLE_CONFIG_CONFIGMODIFYPLUGIN__CTOR_OFFSET UNITYSDK_OFFSET(0x1C12E070)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigModifyPlugin_TypeDefinitionIndex = 54703;
+	inline static constexpr unsigned int ConfigModifyPlugin_TypeDefinitionIndex = 46620;
 
 	class ConfigModifyPlugin : public ::MoleMole::Config::ConfigUIBaseActionNode
 	{
@@ -19,9 +19,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGMODIFYPLUGIN__CTOR_OFFSET))(this);
 		}
 
-		::ADCIIHIOAMH* GetUIAnimationNode()
+		::GJACGENHMPJ* GetUIAnimationNode()
 		{
-			return ((::ADCIIHIOAMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGMODIFYPLUGIN_GETUIANIMATIONNODE_OFFSET))(this);
+			return ((::GJACGENHMPJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGMODIFYPLUGIN_GETUIANIMATIONNODE_OFFSET))(this);
 		}
 	};
 }

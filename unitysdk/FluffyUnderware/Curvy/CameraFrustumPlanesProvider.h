@@ -7,33 +7,33 @@
 namespace System { template <typename T> class Lazy_1; }
 namespace UnityEngine { class Camera; }
 
-#define FLUFFYUNDERWARE_CURVY_CAMERAFRUSTUMPLANESPROVIDER_GETFRUSTUMPLANES_OFFSET UNITYSDK_OFFSET(0x1FBA9C80)
-#define FLUFFYUNDERWARE_CURVY_CAMERAFRUSTUMPLANESPROVIDER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1FBA9C00)
-#define FLUFFYUNDERWARE_CURVY_CAMERAFRUSTUMPLANESPROVIDER_ISCACHEOUTDATED_OFFSET UNITYSDK_OFFSET(0x1FBAA330)
-#define FLUFFYUNDERWARE_CURVY_CAMERAFRUSTUMPLANESPROVIDER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBAA490)
-#define FLUFFYUNDERWARE_CURVY_CAMERAFRUSTUMPLANESPROVIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBAA420)
+#define FLUFFYUNDERWARE_CURVY_CAMERAFRUSTUMPLANESPROVIDER_GETFRUSTUMPLANES_OFFSET UNITYSDK_OFFSET(0x212FB380)
+#define FLUFFYUNDERWARE_CURVY_CAMERAFRUSTUMPLANESPROVIDER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x212FB300)
+#define FLUFFYUNDERWARE_CURVY_CAMERAFRUSTUMPLANESPROVIDER_ISCACHEOUTDATED_OFFSET UNITYSDK_OFFSET(0x212FBA30)
+#define FLUFFYUNDERWARE_CURVY_CAMERAFRUSTUMPLANESPROVIDER__CCTOR_OFFSET UNITYSDK_OFFSET(0x212FBB90)
+#define FLUFFYUNDERWARE_CURVY_CAMERAFRUSTUMPLANESPROVIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x212FBB20)
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CameraFrustumPlanesProvider_TypeDefinitionIndex = 37718;
+	inline static constexpr unsigned int CameraFrustumPlanesProvider_TypeDefinitionIndex = 38463;
 
 	class CameraFrustumPlanesProvider : public ::System::Object
 	{
 	public:
 		static ::System::Lazy_1<::FluffyUnderware::Curvy::CameraFrustumPlanesProvider*>** StaticGet_instance()
 		{
-			return (::System::Lazy_1<::FluffyUnderware::Curvy::CameraFrustumPlanesProvider*>**)Il2CppClass::FromTypeDefinitionIndex(CameraFrustumPlanesProvider_TypeDefinitionIndex)->GetStaticField(0x2C180);
+			return (::System::Lazy_1<::FluffyUnderware::Curvy::CameraFrustumPlanesProvider*>**)Il2CppClass::FromTypeDefinitionIndex(CameraFrustumPlanesProvider_TypeDefinitionIndex)->GetStaticField(0x2D560);
 		}
 		static ::System::Object** StaticGet_lockObject()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CameraFrustumPlanesProvider_TypeDefinitionIndex)->GetStaticField(0x2C188);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CameraFrustumPlanesProvider_TypeDefinitionIndex)->GetStaticField(0x2D568);
 		}
 		::Il2CppArray<::UnityEngine::Plane>* cachedPlanes; // 0x10
-		::System::Single cachedFov; // 0x18
-		::UnityEngine::Vector3 cachedPosition; // 0x1C
-		::System::Int32 cachedPixelWidth; // 0x28
-		::System::Int32 cachedPixelHeight; // 0x2C
-		::UnityEngine::Vector3 cachedForward; // 0x30
+		::UnityEngine::Vector3 cachedForward; // 0x18
+		::System::Int32 cachedPixelWidth; // 0x24
+		::System::Int32 cachedPixelHeight; // 0x28
+		::System::Single cachedFov; // 0x2C
+		::UnityEngine::Vector3 cachedPosition; // 0x30
 
 		::System::Void _ctor()
 		{

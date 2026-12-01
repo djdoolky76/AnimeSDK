@@ -3,7 +3,7 @@
 
 namespace ToolBuddy::ThirdParty::VectorGraphics
 {
-	inline static constexpr unsigned int ViewportOptions_TypeDefinitionIndex = 31165;
+	inline static constexpr unsigned int ViewportOptions_TypeDefinitionIndex = 32074;
 
 	enum class ViewportOptions : ::System::Int32
 	{

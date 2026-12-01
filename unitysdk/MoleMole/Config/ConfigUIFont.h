@@ -1,8 +1,8 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/EBKMPHHKOAL.h"
 #include "unitysdk/Foundation/AssetRequestHandle.h"
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
-#include "unitysdk/HCKAMCEHGII.h"
 #include "unitysdk/MoleMole/Config/LanguageAligmentPref.h"
 #include "unitysdk/MoleMole/Config/LanguageFontMap.h"
 #include "unitysdk/MoleMole/LanguageType.h"
@@ -14,35 +14,35 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Shader; }
 
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_AWAKE_OFFSET UNITYSDK_OFFSET(0x1B8AB9F0)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_GETALIGMENTPREF_OFFSET UNITYSDK_OFFSET(0x1B8AB900)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_GETFONTPATH_OFFSET UNITYSDK_OFFSET(0x1B8AB6D0)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_GETLANGUAGEFONTNAME_OFFSET UNITYSDK_OFFSET(0x1B8AB0D0)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_GET_DEFAULTFONTSHADER_OFFSET UNITYSDK_OFFSET(0x1B8AA340)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_GET_ISDEFAULTFONTSHADERLOAD_OFFSET UNITYSDK_OFFSET(0x1B8AA520)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_ISDECORATE_OFFSET UNITYSDK_OFFSET(0x1B8AAA10)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_ISFONTSHADER_OFFSET UNITYSDK_OFFSET(0x1B8AA650)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_ONKFONTALPHAADJUSTBYLUMINANCECHANGED_OFFSET UNITYSDK_OFFSET(0x1B8ABB30)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_SETKFONTALPHAADJUSTBYLUMINANCE_OFFSET UNITYSDK_OFFSET(0x1B8ABAA0)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_SHOULDUSELIGHTFONT_OFFSET UNITYSDK_OFFSET(0x1B8AB7D0)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_TRYGETLANGUAGEFONTNAME_OFFSET UNITYSDK_OFFSET(0x1B8AB290)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT_TRYINITIALIZEDICTCACHE_OFFSET UNITYSDK_OFFSET(0x1B8AAAD0)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B8AC3E0)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8AC0D0)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT__TRYINITIALIZEDICTCACHE_G__ADDFONT_32_1_OFFSET UNITYSDK_OFFSET(0x1B8ABBE0)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT__TRYINITIALIZEDICTCACHE_G__REMOVEEXTENSIONNAME_32_2_OFFSET UNITYSDK_OFFSET(0x1B8AC420)
-#define MOLEMOLE_CONFIG_CONFIGUIFONT__TRYINITIALIZEDICTCACHE_G__TRYADDLANGUAGEFONT_32_0_OFFSET UNITYSDK_OFFSET(0x1B8ABF70)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_AWAKE_OFFSET UNITYSDK_OFFSET(0x1D1E6D50)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_GETALIGMENTPREF_OFFSET UNITYSDK_OFFSET(0x1D1E6C60)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_GETFONTPATH_OFFSET UNITYSDK_OFFSET(0x1D1E6A30)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_GETLANGUAGEFONTNAME_OFFSET UNITYSDK_OFFSET(0x1D1E6430)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_GET_DEFAULTFONTSHADER_OFFSET UNITYSDK_OFFSET(0x1D1E56A0)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_GET_ISDEFAULTFONTSHADERLOAD_OFFSET UNITYSDK_OFFSET(0x1D1E5880)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_ISDECORATE_OFFSET UNITYSDK_OFFSET(0x1D1E5D70)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_ISFONTSHADER_OFFSET UNITYSDK_OFFSET(0x1D1E59B0)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_ONKFONTALPHAADJUSTBYLUMINANCECHANGED_OFFSET UNITYSDK_OFFSET(0x1D1E6E90)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_SETKFONTALPHAADJUSTBYLUMINANCE_OFFSET UNITYSDK_OFFSET(0x1D1E6E00)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_SHOULDUSELIGHTFONT_OFFSET UNITYSDK_OFFSET(0x1D1E6B30)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_TRYGETLANGUAGEFONTNAME_OFFSET UNITYSDK_OFFSET(0x1D1E65F0)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT_TRYINITIALIZEDICTCACHE_OFFSET UNITYSDK_OFFSET(0x1D1E5E30)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D1E7740)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1E7430)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT__TRYINITIALIZEDICTCACHE_G__ADDFONT_32_1_OFFSET UNITYSDK_OFFSET(0x1D1E6F40)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT__TRYINITIALIZEDICTCACHE_G__REMOVEEXTENSIONNAME_32_2_OFFSET UNITYSDK_OFFSET(0x1D1E7780)
+#define MOLEMOLE_CONFIG_CONFIGUIFONT__TRYINITIALIZEDICTCACHE_G__TRYADDLANGUAGEFONT_32_0_OFFSET UNITYSDK_OFFSET(0x1D1E72D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigUIFont_TypeDefinitionIndex = 54538;
+	inline static constexpr unsigned int ConfigUIFont_TypeDefinitionIndex = 49665;
 
 	class ConfigUIFont : public ::Foundation::MihoyoSerializedScriptableObject
 	{
 	public:
 		static ::System::Int32* StaticGet_FontAlphaAdjustByLuminance()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ConfigUIFont_TypeDefinitionIndex)->GetStaticField(0xCC10);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ConfigUIFont_TypeDefinitionIndex)->GetStaticField(0xDB00);
 		}
 		::System::String* fontPath; // 0x58
 		::System::String* SpecialFontPath; // 0x60
@@ -53,8 +53,8 @@ namespace MoleMole::Config
 		::System::Single KFontAlphaAdjustByLuminance; // 0x88
 		::System::Byte _padding0[0x4];
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* fontGroupDic; // 0x90
-		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::MoleMole::LanguageType, ::HCKAMCEHGII>, ::System::String*>* languageFontMap; // 0x98
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::MoleMole::LanguageType, ::HCKAMCEHGII>, ::System::String*>*>* fontLanguageDic; // 0xA0
+		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::MoleMole::LanguageType, ::EBKMPHHKOAL>, ::System::String*>* languageFontMap; // 0x98
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::MoleMole::LanguageType, ::EBKMPHHKOAL>, ::System::String*>*>* fontLanguageDic; // 0xA0
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* fontAssetDic; // 0xA8
 		::System::Collections::Generic::Dictionary_2<::MoleMole::LanguageType, ::MoleMole::Config::LanguageAligmentPref>* aligmentPref; // 0xB0
 		::Il2CppArray<::System::Int32>* _languageLightFontSizeThresholdsMobile; // 0xB8
@@ -93,14 +93,14 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGUIFONT_ISDECORATE_OFFSET))(this, fontName);
 		}
 
-		::System::String* GetLanguageFontName(::MoleMole::LanguageType lanType, ::HCKAMCEHGII style, ::HCKAMCEHGII fallbackStyle)
+		::System::String* GetLanguageFontName(::MoleMole::LanguageType lanType, ::EBKMPHHKOAL style, ::EBKMPHHKOAL fallbackStyle)
 		{
-			return ((::System::String*(*)(::PVOID, ::MoleMole::LanguageType, ::HCKAMCEHGII, ::HCKAMCEHGII))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGUIFONT_GETLANGUAGEFONTNAME_OFFSET))(this, lanType, style, fallbackStyle);
+			return ((::System::String*(*)(::PVOID, ::MoleMole::LanguageType, ::EBKMPHHKOAL, ::EBKMPHHKOAL))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGUIFONT_GETLANGUAGEFONTNAME_OFFSET))(this, lanType, style, fallbackStyle);
 		}
 
-		::System::Boolean TryGetLanguageFontName(::System::String* fontName, ::MoleMole::LanguageType lanType, ::System::String*& resultFontName, ::System::Boolean forceChange, ::HCKAMCEHGII style)
+		::System::Boolean TryGetLanguageFontName(::System::String* fontName, ::MoleMole::LanguageType lanType, ::System::String*& resultFontName, ::System::Boolean forceChange, ::EBKMPHHKOAL style)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::MoleMole::LanguageType, ::System::String*&, ::System::Boolean, ::HCKAMCEHGII))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGUIFONT_TRYGETLANGUAGEFONTNAME_OFFSET))(this, fontName, lanType, resultFontName, forceChange, style);
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::MoleMole::LanguageType, ::System::String*&, ::System::Boolean, ::EBKMPHHKOAL))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGUIFONT_TRYGETLANGUAGEFONTNAME_OFFSET))(this, fontName, lanType, resultFontName, forceChange, style);
 		}
 
 		::System::String* GetFontPath(::System::String* fontName)
@@ -138,14 +138,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGUIFONT_TRYINITIALIZEDICTCACHE_OFFSET))(this);
 		}
 
-		::System::Void _TryInitializeDictCache_g__TryAddLanguageFont_32_0(::System::String* fontNameWithExtension, ::MoleMole::LanguageType language, ::HCKAMCEHGII style)
+		::System::Void _TryInitializeDictCache_g__TryAddLanguageFont_32_0(::System::String* fontNameWithExtension, ::MoleMole::LanguageType language, ::EBKMPHHKOAL style)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::MoleMole::LanguageType, ::HCKAMCEHGII))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGUIFONT__TRYINITIALIZEDICTCACHE_G__TRYADDLANGUAGEFONT_32_0_OFFSET))(this, fontNameWithExtension, language, style);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::MoleMole::LanguageType, ::EBKMPHHKOAL))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGUIFONT__TRYINITIALIZEDICTCACHE_G__TRYADDLANGUAGEFONT_32_0_OFFSET))(this, fontNameWithExtension, language, style);
 		}
 
-		::System::Void _TryInitializeDictCache_g__AddFont_32_1(::System::String* fontNameWithExtension, ::System::Int32 groupIndex, ::MoleMole::LanguageType language, ::HCKAMCEHGII style)
+		::System::Void _TryInitializeDictCache_g__AddFont_32_1(::System::String* fontNameWithExtension, ::System::Int32 groupIndex, ::MoleMole::LanguageType language, ::EBKMPHHKOAL style)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32, ::MoleMole::LanguageType, ::HCKAMCEHGII))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGUIFONT__TRYINITIALIZEDICTCACHE_G__ADDFONT_32_1_OFFSET))(this, fontNameWithExtension, groupIndex, language, style);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32, ::MoleMole::LanguageType, ::EBKMPHHKOAL))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGUIFONT__TRYINITIALIZEDICTCACHE_G__ADDFONT_32_1_OFFSET))(this, fontNameWithExtension, groupIndex, language, style);
 		}
 
 		static ::System::String* _TryInitializeDictCache_g__RemoveExtensionName_32_2(::System::String* nameWithExtension)

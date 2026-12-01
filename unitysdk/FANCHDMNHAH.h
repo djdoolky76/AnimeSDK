@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class EOMLFIBGKGO;
+class IDOALOFCBFG;
+class KOGFHPBHJLL;
+class MMBBJPKNCOJ;
+namespace MoleMole { class UIHollowMainPageController; }
+
+#define FANCHDMNHAH_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x19BB1760)
+#define FANCHDMNHAH_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x19BB1090)
+#define FANCHDMNHAH_NFOMDHMONMD_OFFSET UNITYSDK_OFFSET(0x19BB1420)
+#define FANCHDMNHAH_NOHPAJFFKCD_OFFSET UNITYSDK_OFFSET(0x19BB17F0)
+#define FANCHDMNHAH_PJLLLPCGOHB_OFFSET UNITYSDK_OFFSET(0x19BB1580)
+#define FANCHDMNHAH__CTOR_OFFSET UNITYSDK_OFFSET(0x19BB1000)
+
+inline static constexpr unsigned int FANCHDMNHAH_TypeDefinitionIndex = 69790;
+
+class FANCHDMNHAH
+{
+public:
+	::MMBBJPKNCOJ* JFOCNGJBBPF; // 0x30
+	::IDOALOFCBFG* KGAGIJLCAOJ; // 0x38
+	::MoleMole::UIHollowMainPageController* OGBHLAHPANB; // 0x40
+
+	::System::Void _ctor(::KOGFHPBHJLL* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KOGFHPBHJLL*))((::PBYTE)hIl2Cpp + FANCHDMNHAH__CTOR_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + FANCHDMNHAH_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void NFOMDHMONMD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FANCHDMNHAH_NFOMDHMONMD_OFFSET))(this);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + FANCHDMNHAH_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void PJLLLPCGOHB(::EOMLFIBGKGO* FCHGCOHPANN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EOMLFIBGKGO*))((::PBYTE)hIl2Cpp + FANCHDMNHAH_PJLLLPCGOHB_OFFSET))(this, FCHGCOHPANN);
+	}
+
+	::System::Void NOHPAJFFKCD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FANCHDMNHAH_NOHPAJFFKCD_OFFSET))(this);
+	}
+};

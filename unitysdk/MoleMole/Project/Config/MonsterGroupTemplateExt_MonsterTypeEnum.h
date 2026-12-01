@@ -3,12 +3,12 @@
 
 namespace MoleMole::Project::Config
 {
-	inline static constexpr unsigned int MonsterGroupTemplateExt_MonsterTypeEnum_TypeDefinitionIndex = 62409;
+	inline static constexpr unsigned int MonsterGroupTemplateExt_MonsterTypeEnum_TypeDefinitionIndex = 40036;
 
 	enum class MonsterGroupTemplateExt_MonsterTypeEnum : ::System::Int32
 	{
-		Boss = 3,
 		Elite = 2,
+		Boss = 3,
 		Minions = 1,
 	};
 }

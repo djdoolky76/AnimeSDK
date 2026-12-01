@@ -7,20 +7,20 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_TASKS_ACTIONS_CREATEGAMEOBJECT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF204C0)
-#define NODECANVAS_TASKS_ACTIONS_CREATEGAMEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF206D0)
+#define NODECANVAS_TASKS_ACTIONS_CREATEGAMEOBJECT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x205FA580)
+#define NODECANVAS_TASKS_ACTIONS_CREATEGAMEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x205FA790)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int CreateGameObject_TypeDefinitionIndex = 30508;
+	inline static constexpr unsigned int CreateGameObject_TypeDefinitionIndex = 30176;
 
 	class CreateGameObject : public ::NodeCanvas::Framework::ActionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::String*>* objectName; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::GameObject*>* saveAs; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* position; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::String*>* objectName; // 0x68
 		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* rotation; // 0x70
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* position; // 0x78
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::GameObject*>* saveAs; // 0x78
 
 		::System::Void _ctor()
 		{

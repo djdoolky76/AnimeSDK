@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Foundation
 {
-	inline static constexpr unsigned int DictionaryPool_2_TypeDefinitionIndex = 8612;
+	inline static constexpr unsigned int DictionaryPool_2_TypeDefinitionIndex = 8090;
 
 	template <typename T1, typename T2>
 	class DictionaryPool_2 : public ::System::Object

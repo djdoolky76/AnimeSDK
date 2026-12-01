@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IFOHGNLIAKH;
+class FNNGPGNPAME;
 
-#define MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS23_1__CTOR_OFFSET UNITYSDK_OFFSET(0x13B3FC90)
-#define MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS23_1__INITREWARDPREVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x13B3FCA0)
+#define MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS23_1__CTOR_OFFSET UNITYSDK_OFFSET(0x140A11D0)
+#define MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS23_1__INITREWARDPREVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x140A11E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovLotteryGamePageController___c__DisplayClass23_1_TypeDefinitionIndex = 57270;
+	inline static constexpr unsigned int UIZenkovLotteryGamePageController___c__DisplayClass23_1_TypeDefinitionIndex = 53259;
 
 	template <typename T>
 	class UIZenkovLotteryGamePageController___c__DisplayClass23_1 : public ::System::Object
@@ -23,9 +23,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS23_1__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _InitRewardPreview_b__2(::IFOHGNLIAKH* ctrl)
+		::System::Void _InitRewardPreview_b__2(::FNNGPGNPAME* ctrl)
 		{
-			return ((::System::Void(*)(::PVOID, ::IFOHGNLIAKH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS23_1__INITREWARDPREVIEW_B__2_OFFSET))(this, ctrl);
+			return ((::System::Void(*)(::PVOID, ::FNNGPGNPAME*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS23_1__INITREWARDPREVIEW_B__2_OFFSET))(this, ctrl);
 		}
 	};
 }

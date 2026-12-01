@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EHollowShopShowType_TypeDefinitionIndex = 15480;
+	inline static constexpr unsigned int EHollowShopShowType_TypeDefinitionIndex = 11405;
 
 	enum class EHollowShopShowType : ::System::Int16
 	{

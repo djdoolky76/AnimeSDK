@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int VirtualJoystickMoveType_TypeDefinitionIndex = 66650;
+	inline static constexpr unsigned int VirtualJoystickMoveType_TypeDefinitionIndex = 71994;
 
 	enum class VirtualJoystickMoveType : ::System::Int32
 	{
-		Modern = 1,
 		Classic = 0,
+		Modern = 1,
 	};
 }

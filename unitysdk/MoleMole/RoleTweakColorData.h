@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_ROLETWEAKCOLORDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1810FFE0)
+#define MOLEMOLE_ROLETWEAKCOLORDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD64490)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RoleTweakColorData_TypeDefinitionIndex = 42705;
+	inline static constexpr unsigned int RoleTweakColorData_TypeDefinitionIndex = 62249;
 
 	class RoleTweakColorData : public ::System::Object
 	{

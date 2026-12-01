@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_LABELTEXTATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB80CB0)
-#define SIRENIX_ODININSPECTOR_LABELTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB80CA0)
+#define SIRENIX_ODININSPECTOR_LABELTEXTATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212DA3C0)
+#define SIRENIX_ODININSPECTOR_LABELTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DA3B0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int LabelTextAttribute_TypeDefinitionIndex = 7334;
+	inline static constexpr unsigned int LabelTextAttribute_TypeDefinitionIndex = 7339;
 
 	class LabelTextAttribute : public ::System::Attribute
 	{

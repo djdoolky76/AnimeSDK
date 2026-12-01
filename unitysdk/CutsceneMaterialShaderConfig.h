@@ -5,9 +5,9 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CUTSCENEMATERIALSHADERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD8B300)
+#define CUTSCENEMATERIALSHADERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x214D3670)
 
-inline static constexpr unsigned int CutsceneMaterialShaderConfig_TypeDefinitionIndex = 32192;
+inline static constexpr unsigned int CutsceneMaterialShaderConfig_TypeDefinitionIndex = 33100;
 
 class CutsceneMaterialShaderConfig : public ::UnityEngine::ScriptableObject
 {

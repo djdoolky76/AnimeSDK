@@ -7,8 +7,8 @@ namespace System::Reflection { class MethodInfo; }
 namespace System::Xml::Serialization { class XmlSerializationWriter; }
 namespace System::Xml::Serialization { class XmlSerializerImplementation; }
 
-#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZER_SERIALIZERDATA_CREATEWRITER_OFFSET UNITYSDK_OFFSET(0x1F4CE2C0)
-#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZER_SERIALIZERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4CE360)
+#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZER_SERIALIZERDATA_CREATEWRITER_OFFSET UNITYSDK_OFFSET(0x20BA95C0)
+#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZER_SERIALIZERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x20BA9660)
 
 namespace System::Xml::Serialization
 {
@@ -17,10 +17,10 @@ namespace System::Xml::Serialization
 	class XmlSerializer_SerializerData : public ::System::Object
 	{
 	public:
-		::System::Reflection::MethodInfo* ReaderMethod; // 0x10
+		::System::Reflection::MethodInfo* WriterMethod; // 0x10
 		::System::Xml::Serialization::XmlSerializerImplementation* Implementation; // 0x18
-		::System::Type* WriterType; // 0x20
-		::System::Reflection::MethodInfo* WriterMethod; // 0x28
+		::System::Reflection::MethodInfo* ReaderMethod; // 0x20
+		::System::Type* WriterType; // 0x28
 
 		::System::Void _ctor()
 		{

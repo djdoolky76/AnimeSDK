@@ -8,12 +8,12 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Reflection { class MethodInfo; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_ACTIONATTRIBUTE_CALLBACK_OFFSET UNITYSDK_OFFSET(0x1ED51D10)
-#define FLUFFYUNDERWARE_DEVTOOLS_ACTIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED51CD0)
+#define FLUFFYUNDERWARE_DEVTOOLS_ACTIONATTRIBUTE_CALLBACK_OFFSET UNITYSDK_OFFSET(0x204CAEF0)
+#define FLUFFYUNDERWARE_DEVTOOLS_ACTIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204CAEB0)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int ActionAttribute_TypeDefinitionIndex = 28356;
+	inline static constexpr unsigned int ActionAttribute_TypeDefinitionIndex = 29252;
 
 	class ActionAttribute : public ::FluffyUnderware::DevTools::DTAttribute
 	{

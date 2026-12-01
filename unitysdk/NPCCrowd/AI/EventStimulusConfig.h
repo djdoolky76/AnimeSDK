@@ -6,7 +6,7 @@ namespace NPCCrowd::AI { class EventStimulusItem; }
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int EventStimulusConfig_TypeDefinitionIndex = 50097;
+	inline static constexpr unsigned int EventStimulusConfig_TypeDefinitionIndex = 56926;
 
 	struct alignas(8) EventStimulusConfig
 	{

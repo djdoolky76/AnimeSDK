@@ -3,7 +3,7 @@
 
 namespace DG::Tweening::Core
 {
-	inline static constexpr unsigned int DOTweenSettings_SettingsLocation_TypeDefinitionIndex = 28032;
+	inline static constexpr unsigned int DOTweenSettings_SettingsLocation_TypeDefinitionIndex = 28928;
 
 	enum class DOTweenSettings_SettingsLocation : ::System::Int32
 	{

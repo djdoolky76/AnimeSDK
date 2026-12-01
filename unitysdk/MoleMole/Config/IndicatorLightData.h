@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int IndicatorLightData_TypeDefinitionIndex = 44025;
+	inline static constexpr unsigned int IndicatorLightData_TypeDefinitionIndex = 55226;
 
 	struct alignas(4) IndicatorLightData
 	{

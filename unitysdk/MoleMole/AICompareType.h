@@ -3,15 +3,15 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AICompareType_TypeDefinitionIndex = 75295;
+	inline static constexpr unsigned int AICompareType_TypeDefinitionIndex = 40925;
 
 	enum class AICompareType : ::System::Int32
 	{
-		Less = 3,
-		Equal = 2,
 		Greater = 0,
-		GreaterEqual = 1,
 		LessEqual = 4,
+		Less = 3,
 		NotEqual = 5,
+		GreaterEqual = 1,
+		Equal = 2,
 	};
 }

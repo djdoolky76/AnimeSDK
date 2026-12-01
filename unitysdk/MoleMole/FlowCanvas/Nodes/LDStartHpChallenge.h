@@ -3,12 +3,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTHPCHALLENGE_INVOKE_OFFSET UNITYSDK_OFFSET(0x143079C0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTHPCHALLENGE__CTOR_OFFSET UNITYSDK_OFFSET(0x14307CA0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTHPCHALLENGE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1316E640)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTHPCHALLENGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1316E920)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDStartHpChallenge_TypeDefinitionIndex = 45267;
+	inline static constexpr unsigned int LDStartHpChallenge_TypeDefinitionIndex = 44050;
 
 	class LDStartHpChallenge
 	{

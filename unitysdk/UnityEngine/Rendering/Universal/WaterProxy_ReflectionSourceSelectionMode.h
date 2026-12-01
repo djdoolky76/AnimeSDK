@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int WaterProxy_ReflectionSourceSelectionMode_TypeDefinitionIndex = 26137;
+	inline static constexpr unsigned int WaterProxy_ReflectionSourceSelectionMode_TypeDefinitionIndex = 27179;
 
 	enum class WaterProxy_ReflectionSourceSelectionMode : ::System::Int32
 	{

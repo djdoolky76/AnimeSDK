@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RBDDESTRUCTION_SIMULATIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x108B8230)
+#define RBDDESTRUCTION_SIMULATIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x101C6DE0)
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int SimulationConfig_TypeDefinitionIndex = 27058;
+	inline static constexpr unsigned int SimulationConfig_TypeDefinitionIndex = 28137;
 
 	class SimulationConfig : public ::System::Object
 	{

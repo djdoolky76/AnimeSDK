@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/ViewObject/EViewObjectComponentFlags.h"
-#include "unitysdk/MCKCKBEGCCM.h"
+#include "unitysdk/OCMLJFHFPGB.h"
 #include "unitysdk/System/Object.h"
 
 namespace Foundation::ViewObject { template <typename T> class ViewObjectBase_1; }
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int BaseViewObjectComponent_2_TypeDefinitionIndex = 76709;
+	inline static constexpr unsigned int BaseViewObjectComponent_2_TypeDefinitionIndex = 65418;
 
 	template <typename T1, typename T2>
 	class BaseViewObjectComponent_2 : public ::System::Object
 	{
 	public:
-		static ::MCKCKBEGCCM* StaticGet__ReceiveEventMask()
+		static ::OCMLJFHFPGB* StaticGet__ReceiveEventMask()
 		{
-			return (::MCKCKBEGCCM*)Il2CppClass::FromTypeDefinitionIndex(BaseViewObjectComponent_2_TypeDefinitionIndex)->GetStaticField(0x0);
+			return (::OCMLJFHFPGB*)Il2CppClass::FromTypeDefinitionIndex(BaseViewObjectComponent_2_TypeDefinitionIndex)->GetStaticField(0x0);
 		}
 		::System::Int32 _RecycleVersion_k__BackingField; // 0x0
 		::Foundation::ViewObject::EViewObjectComponentFlags flags; // 0x0

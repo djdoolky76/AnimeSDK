@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/IOKKBNGCBJL.h"
+#include "unitysdk/ACLNGCJKJCH.h"
 #include "unitysdk/UnityEngine/Playables/PlayableAsset.h"
 #include "unitysdk/UnityEngine/Timeline/ClipCaps.h"
 #include "unitysdk/UnityEngine/ExposedReference_1.h"
@@ -11,19 +11,19 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class IExposedPropertyTable; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x13F25B80)
-#define MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_FDNCPNFNNLJ_OFFSET UNITYSDK_OFFSET(0x13F25DE0)
-#define MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x13F25B70)
-#define MOLEMOLE_TIMELINE_IKBINDTARGETCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x13F25D80)
+#define MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1C48CF90)
+#define MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1C48CF80)
+#define MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_GHANNAAFNBO_OFFSET UNITYSDK_OFFSET(0x1C48D1F0)
+#define MOLEMOLE_TIMELINE_IKBINDTARGETCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1C48D190)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int IKBindTargetClip_TypeDefinitionIndex = 73951;
+	inline static constexpr unsigned int IKBindTargetClip_TypeDefinitionIndex = 65414;
 
 	class IKBindTargetClip : public ::UnityEngine::Playables::PlayableAsset
 	{
 	public:
-		::IOKKBNGCBJL ikType; // 0x18
+		::ACLNGCJKJCH ikType; // 0x18
 		::System::Byte _padding0[0x4];
 		::UnityEngine::ExposedReference_1<::UnityEngine::Transform*> target; // 0x20
 		::System::Byte _padding1[0x8];
@@ -39,14 +39,14 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 
-		::System::Void FDNCPNFNNLJ(::UnityEngine::IExposedPropertyTable* AHEDFMJIOLN)
+		::System::Void GHANNAAFNBO(::UnityEngine::IExposedPropertyTable* KAIGGCDJLHN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::IExposedPropertyTable*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_FDNCPNFNNLJ_OFFSET))(this, AHEDFMJIOLN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::IExposedPropertyTable*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKBINDTARGETCLIP_GHANNAAFNBO_OFFSET))(this, KAIGGCDJLHN);
 		}
 	};
 }

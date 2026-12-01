@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int StructFlags_TypeDefinitionIndex = 27734;
+	inline static constexpr unsigned int StructFlags_TypeDefinitionIndex = 28628;
 
 	enum class StructFlags : ::System::UInt32
 	{

@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-class CAOKACBLMBH;
+class DKPKGMHFIMJ;
 
-#define MOLEMOLE_UNLOCKDISPLAYMESSAGE_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x170DC420)
-#define MOLEMOLE_UNLOCKDISPLAYMESSAGE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x170DC460)
-#define MOLEMOLE_UNLOCKDISPLAYMESSAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x170DC430)
+#define MOLEMOLE_UNLOCKDISPLAYMESSAGE_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x193A9170)
+#define MOLEMOLE_UNLOCKDISPLAYMESSAGE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x193A91B0)
+#define MOLEMOLE_UNLOCKDISPLAYMESSAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x193A9180)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UnlockDisplayMessage_TypeDefinitionIndex = 78982;
+	inline static constexpr unsigned int UnlockDisplayMessage_TypeDefinitionIndex = 51011;
 
 	class UnlockDisplayMessage : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::CAOKACBLMBH* unlockConfig; // 0x28
+		::DKPKGMHFIMJ* unlockConfig; // 0x28
 
-		::System::Void _ctor(::CAOKACBLMBH* unlockConfig)
+		::System::Void _ctor(::DKPKGMHFIMJ* unlockConfig)
 		{
-			return ((::System::Void(*)(::PVOID, ::CAOKACBLMBH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UNLOCKDISPLAYMESSAGE__CTOR_OFFSET))(this, unlockConfig);
+			return ((::System::Void(*)(::PVOID, ::DKPKGMHFIMJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_UNLOCKDISPLAYMESSAGE__CTOR_OFFSET))(this, unlockConfig);
 		}
 
 		::System::Int32 get_Priority()

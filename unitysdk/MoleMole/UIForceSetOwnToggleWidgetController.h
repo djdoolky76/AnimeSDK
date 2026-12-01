@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIWidgetController.h"
-#include "unitysdk/LIBOIKJGAIH.h"
+#include "unitysdk/GFFJFFCMDGN.h"
 
-class KBLGHPDBEFK;
+class BBOHFIBKPEE;
 namespace MoleMole { class UIControlReference; }
 namespace MoleMole { class UIGeneralFilterPopWindowController; }
 
-#define MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_INIT_OFFSET UNITYSDK_OFFSET(0x184BF920)
-#define MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_OGMPOGIHBIK_OFFSET UNITYSDK_OFFSET(0x184BF9E0)
-#define MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x184BFA50)
-#define MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x184BFB10)
-#define MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x184BFB70)
+#define MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x1A8402D0)
+#define MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_INIT_OFFSET UNITYSDK_OFFSET(0x1A840210)
+#define MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1A840340)
+#define MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1A840400)
+#define MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1A840460)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIForceSetOwnToggleWidgetController_TypeDefinitionIndex = 91722;
+	inline static constexpr unsigned int UIForceSetOwnToggleWidgetController_TypeDefinitionIndex = 95203;
 
 	class UIForceSetOwnToggleWidgetController : public ::MoleMole::UIWidgetController
 	{
@@ -30,19 +30,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::MoleMole::UIGeneralFilterPopWindowController*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_INIT_OFFSET))(this, popWindow, ownFilterGroupIndex);
 		}
 
-		::System::Void OnCreateViewModel(::LIBOIKJGAIH& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
 		{
-			return ((::System::Void(*)(::PVOID, ::LIBOIKJGAIH&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
 		}
 
-		::System::Void __base_OnCreateViewModel(::LIBOIKJGAIH& P0, ::MoleMole::UIControlReference* P1)
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::LIBOIKJGAIH&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
 		}
 
-		::KBLGHPDBEFK* OGMPOGIHBIK()
+		::BBOHFIBKPEE* ALEDLFCFHEK()
 		{
-			return ((::KBLGHPDBEFK*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_OGMPOGIHBIK_OFFSET))(this);
+			return ((::BBOHFIBKPEE*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFORCESETOWNTOGGLEWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET))(this);
 		}
 	};
 }

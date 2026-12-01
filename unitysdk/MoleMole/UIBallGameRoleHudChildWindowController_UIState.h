@@ -1,25 +1,25 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JJEJBPGJPJN.h"
+#include "unitysdk/NDJMLGEEHAC.h"
 
-template <typename T> class LJHFMILANJA_1;
+template <typename T> class OFFOKECEPFF_1;
 
-#define MOLEMOLE_UIBALLGAMEROLEHUDCHILDWINDOWCONTROLLER_UISTATE_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x1FB88A00)
-#define MOLEMOLE_UIBALLGAMEROLEHUDCHILDWINDOWCONTROLLER_UISTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB88B20)
+#define MOLEMOLE_UIBALLGAMEROLEHUDCHILDWINDOWCONTROLLER_UISTATE_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x21756E30)
+#define MOLEMOLE_UIBALLGAMEROLEHUDCHILDWINDOWCONTROLLER_UISTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x21756F50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameRoleHudChildWindowController_UIState_TypeDefinitionIndex = 94936;
+	inline static constexpr unsigned int UIBallGameRoleHudChildWindowController_UIState_TypeDefinitionIndex = 98901;
 
-	class UIBallGameRoleHudChildWindowController_UIState : public ::JJEJBPGJPJN
+	class UIBallGameRoleHudChildWindowController_UIState : public ::NDJMLGEEHAC
 	{
 	public:
-		::LJHFMILANJA_1<::System::Single>* MaxHp; // 0x88
-		::LJHFMILANJA_1<::System::Single>* CurSp; // 0x90
-		::LJHFMILANJA_1<::System::Single>* ArrowPosition; // 0x98
-		::LJHFMILANJA_1<::System::Single>* MaxSp; // 0xA0
-		::LJHFMILANJA_1<::System::Single>* CurHp; // 0xA8
-		::LJHFMILANJA_1<::System::Single>* TargetSp; // 0xB0
+		::OFFOKECEPFF_1<::System::Single>* TargetSp; // 0x88
+		::OFFOKECEPFF_1<::System::Single>* CurHp; // 0x90
+		::OFFOKECEPFF_1<::System::Single>* ArrowPosition; // 0x98
+		::OFFOKECEPFF_1<::System::Single>* CurSp; // 0xA0
+		::OFFOKECEPFF_1<::System::Single>* MaxSp; // 0xA8
+		::OFFOKECEPFF_1<::System::Single>* MaxHp; // 0xB0
 
 		::System::Void _ctor()
 		{

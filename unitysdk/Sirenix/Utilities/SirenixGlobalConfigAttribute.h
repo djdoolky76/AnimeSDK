@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Sirenix/Utilities/GlobalConfigAttribute.h"
 
-#define SIRENIX_UTILITIES_SIRENIXGLOBALCONFIGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F662D20)
+#define SIRENIX_UTILITIES_SIRENIXGLOBALCONFIGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20D59340)
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int SirenixGlobalConfigAttribute_TypeDefinitionIndex = 6522;
+	inline static constexpr unsigned int SirenixGlobalConfigAttribute_TypeDefinitionIndex = 6525;
 
 	class SirenixGlobalConfigAttribute : public ::Sirenix::Utilities::GlobalConfigAttribute
 	{

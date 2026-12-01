@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGrandMarcelRuleDialogPopWindowController_MapType_TypeDefinitionIndex = 75376;
+	inline static constexpr unsigned int UIGrandMarcelRuleDialogPopWindowController_MapType_TypeDefinitionIndex = 80850;
 
 	enum class UIGrandMarcelRuleDialogPopWindowController_MapType : ::System::Int32
 	{

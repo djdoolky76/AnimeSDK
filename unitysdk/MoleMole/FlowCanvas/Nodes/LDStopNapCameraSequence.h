@@ -10,25 +10,25 @@ namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace PipelineCamera::CameraSequence { class CameraSequenceBlendSetting; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTOPNAPCAMERASEQUENCE_DO_OFFSET UNITYSDK_OFFSET(0x119110A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTOPNAPCAMERASEQUENCE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x11910F30)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTOPNAPCAMERASEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x119112C0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTOPNAPCAMERASEQUENCE__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x11911300)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTOPNAPCAMERASEQUENCE__REGISTERPORTS_B__6_1_OFFSET UNITYSDK_OFFSET(0x119115E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTOPNAPCAMERASEQUENCE_DO_OFFSET UNITYSDK_OFFSET(0x16E4FAA0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTOPNAPCAMERASEQUENCE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x16E4F930)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTOPNAPCAMERASEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E4FCC0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTOPNAPCAMERASEQUENCE__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x16E4FD00)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTOPNAPCAMERASEQUENCE__REGISTERPORTS_B__6_1_OFFSET UNITYSDK_OFFSET(0x16E4FFE0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDStopNapCameraSequence_TypeDefinitionIndex = 74065;
+	inline static constexpr unsigned int LDStopNapCameraSequence_TypeDefinitionIndex = 85564;
 
 	class LDStopNapCameraSequence : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::System::String* _errorMessage; // 0xA8
-		::FlowCanvas::ValueInput_1<::PipelineCamera::CameraSequence::CameraSequenceBlendSetting*>* _blendSetting; // 0xB0
-		::FlowCanvas::FlowOutput* _onFailed; // 0xB8
-		::FlowCanvas::ValueInput_1<::MoleMole::FlowCanvas::Nodes::NapCameraSequenceHandle>* _handle; // 0xC0
-		::FlowCanvas::FlowInput* _in; // 0xC8
-		::FlowCanvas::FlowOutput* _out; // 0xD0
+		::FlowCanvas::FlowInput* _in; // 0xA8
+		::FlowCanvas::FlowOutput* _onFailed; // 0xB0
+		::FlowCanvas::FlowOutput* _out; // 0xB8
+		::FlowCanvas::ValueInput_1<::PipelineCamera::CameraSequence::CameraSequenceBlendSetting*>* _blendSetting; // 0xC0
+		::FlowCanvas::ValueInput_1<::MoleMole::FlowCanvas::Nodes::NapCameraSequenceHandle>* _handle; // 0xC8
+		::System::String* _errorMessage; // 0xD0
 
 		::System::Void _ctor()
 		{

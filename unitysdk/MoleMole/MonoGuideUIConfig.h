@@ -6,11 +6,11 @@ namespace MoleMole { class ItemStyle; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOGUIDEUICONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10D3BB40)
+#define MOLEMOLE_MONOGUIDEUICONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12AB97D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoGuideUIConfig_TypeDefinitionIndex = 54952;
+	inline static constexpr unsigned int MonoGuideUIConfig_TypeDefinitionIndex = 84733;
 
 	class MonoGuideUIConfig : public ::MoleMole::MonoGuideUIBaseConfig
 	{

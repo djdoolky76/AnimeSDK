@@ -8,22 +8,22 @@ namespace FlowCanvas { class FlowOutput; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define FLOWCANVAS_NODES_MERGEBOTH_GET_PORTCOUNT_OFFSET UNITYSDK_OFFSET(0x1EB7D840)
-#define FLOWCANVAS_NODES_MERGEBOTH_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1EB7D860)
-#define FLOWCANVAS_NODES_MERGEBOTH_SET_PORTCOUNT_OFFSET UNITYSDK_OFFSET(0x1EB7D850)
-#define FLOWCANVAS_NODES_MERGEBOTH__CHECKOUT_OFFSET UNITYSDK_OFFSET(0x1EB7D9C0)
-#define FLOWCANVAS_NODES_MERGEBOTH__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB7DBD0)
+#define FLOWCANVAS_NODES_MERGEBOTH_GET_PORTCOUNT_OFFSET UNITYSDK_OFFSET(0x20250680)
+#define FLOWCANVAS_NODES_MERGEBOTH_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x202506A0)
+#define FLOWCANVAS_NODES_MERGEBOTH_SET_PORTCOUNT_OFFSET UNITYSDK_OFFSET(0x20250690)
+#define FLOWCANVAS_NODES_MERGEBOTH__CHECKOUT_OFFSET UNITYSDK_OFFSET(0x20250800)
+#define FLOWCANVAS_NODES_MERGEBOTH__CTOR_OFFSET UNITYSDK_OFFSET(0x20250A20)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int MergeBoth_TypeDefinitionIndex = 29225;
+	inline static constexpr unsigned int MergeBoth_TypeDefinitionIndex = 31370;
 
 	class MergeBoth : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
 		::FlowCanvas::FlowOutput* _output; // 0xA8
-		::System::Collections::Generic::HashSet_1<::System::Int32>* _triggerPorts; // 0xB0
-		::System::Collections::Generic::Dictionary_2<::FlowCanvas::FlowInput*, ::System::Int32>* _portStatus; // 0xB8
+		::System::Collections::Generic::Dictionary_2<::FlowCanvas::FlowInput*, ::System::Int32>* _portStatus; // 0xB0
+		::System::Collections::Generic::HashSet_1<::System::Int32>* _triggerPorts; // 0xB8
 		::System::Int32 _portCount; // 0xC0
 
 		::System::Void _ctor()

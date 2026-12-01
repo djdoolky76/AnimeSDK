@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int INoProcessing_TypeDefinitionIndex = 37646;
+	inline static constexpr unsigned int INoProcessing_TypeDefinitionIndex = 38589;
 
 	class INoProcessing
 	{

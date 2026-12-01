@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LineAlignment_TypeDefinitionIndex = 5254;
+	inline static constexpr unsigned int LineAlignment_TypeDefinitionIndex = 5255;
 
 	enum class LineAlignment : ::System::Int32
 	{

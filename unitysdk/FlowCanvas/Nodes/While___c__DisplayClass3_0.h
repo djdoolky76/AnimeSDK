@@ -7,20 +7,20 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace FlowCanvas::Nodes { class While; }
 
-#define FLOWCANVAS_NODES_WHILE___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA59580)
-#define FLOWCANVAS_NODES_WHILE___C__DISPLAYCLASS3_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1EA59590)
+#define FLOWCANVAS_NODES_WHILE___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20179F40)
+#define FLOWCANVAS_NODES_WHILE___C__DISPLAYCLASS3_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x20179F50)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int While___c__DisplayClass3_0_TypeDefinitionIndex = 30235;
+	inline static constexpr unsigned int While___c__DisplayClass3_0_TypeDefinitionIndex = 31405;
 
 	class While___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
 		::FlowCanvas::ValueInput_1<::System::Boolean>* c; // 0x10
 		::FlowCanvas::Nodes::While* __4__this; // 0x18
-		::FlowCanvas::FlowOutput* fUpdate; // 0x20
-		::FlowCanvas::FlowOutput* fFinish; // 0x28
+		::FlowCanvas::FlowOutput* fFinish; // 0x20
+		::FlowCanvas::FlowOutput* fUpdate; // 0x28
 
 		::System::Void _ctor()
 		{

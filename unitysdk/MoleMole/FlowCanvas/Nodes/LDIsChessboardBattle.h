@@ -6,21 +6,21 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISCHESSBOARDBATTLE_ISCHESSBOARDBATTLE_OFFSET UNITYSDK_OFFSET(0x16235B00)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISCHESSBOARDBATTLE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x162359E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISCHESSBOARDBATTLE__CTOR_OFFSET UNITYSDK_OFFSET(0x16235CA0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISCHESSBOARDBATTLE__REGISTERPORTS_B__3_0_OFFSET UNITYSDK_OFFSET(0x16235CE0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISCHESSBOARDBATTLE_ISCHESSBOARDBATTLE_OFFSET UNITYSDK_OFFSET(0x134277C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISCHESSBOARDBATTLE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x134276A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISCHESSBOARDBATTLE__CTOR_OFFSET UNITYSDK_OFFSET(0x13427990)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISCHESSBOARDBATTLE__REGISTERPORTS_B__3_0_OFFSET UNITYSDK_OFFSET(0x134279D0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDIsChessboardBattle_TypeDefinitionIndex = 58429;
+	inline static constexpr unsigned int LDIsChessboardBattle_TypeDefinitionIndex = 40153;
 
 	class LDIsChessboardBattle : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* trueOutput; // 0xA8
-		::FlowCanvas::FlowOutput* falseOutput; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::Boolean>* enableInput; // 0xB8
+		::FlowCanvas::FlowOutput* falseOutput; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Boolean>* enableInput; // 0xB0
+		::FlowCanvas::FlowOutput* trueOutput; // 0xB8
 
 		::System::Void _ctor()
 		{

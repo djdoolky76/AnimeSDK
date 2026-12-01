@@ -6,13 +6,13 @@ namespace AraSamples { class AxleInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class WheelCollider; }
 
-#define ARASAMPLES_CARCONTROLLER_APPLYLOCALPOSITIONTOVISUALS_OFFSET UNITYSDK_OFFSET(0x1F9FA210)
-#define ARASAMPLES_CARCONTROLLER_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x1F9FA320)
-#define ARASAMPLES_CARCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9FA540)
+#define ARASAMPLES_CARCONTROLLER_APPLYLOCALPOSITIONTOVISUALS_OFFSET UNITYSDK_OFFSET(0x21192B40)
+#define ARASAMPLES_CARCONTROLLER_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x21192C50)
+#define ARASAMPLES_CARCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x21192E70)
 
 namespace AraSamples
 {
-	inline static constexpr unsigned int CarController_TypeDefinitionIndex = 33098;
+	inline static constexpr unsigned int CarController_TypeDefinitionIndex = 34006;
 
 	class CarController : public ::UnityEngine::MonoBehaviour
 	{

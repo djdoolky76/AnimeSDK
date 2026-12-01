@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUITimerCounter_TimePointStyle_TypeDefinitionIndex = 60708;
+	inline static constexpr unsigned int MonoUITimerCounter_TimePointStyle_TypeDefinitionIndex = 49180;
 
 	enum class MonoUITimerCounter_TimePointStyle : ::System::Int32
 	{

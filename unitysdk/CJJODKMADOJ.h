@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IKNJHLIMDIE.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+#include "unitysdk/OAAJLEAALKB.h"
+
+class NAKBMNEBOEM;
+class NLKGFAJPEEL;
+template <typename T> class PALBHFKANAL_1;
+
+#define CJJODKMADOJ_BHFHBKGLGOL_OFFSET UNITYSDK_OFFSET(0x19619A50)
+#define CJJODKMADOJ_BNAEBGCGAEL_OFFSET UNITYSDK_OFFSET(0x19619E40)
+#define CJJODKMADOJ_GPNEMMINGHN_OFFSET UNITYSDK_OFFSET(0x19619B20)
+#define CJJODKMADOJ_LNNGJAIFIPB_OFFSET UNITYSDK_OFFSET(0x19619BD0)
+#define CJJODKMADOJ__CTOR_OFFSET UNITYSDK_OFFSET(0x19619D40)
+
+inline static constexpr unsigned int CJJODKMADOJ_TypeDefinitionIndex = 44196;
+
+class CJJODKMADOJ : public ::IKNJHLIMDIE
+{
+public:
+	::PALBHFKANAL_1<::System::Int32>* BJBJKOEDEPF; // 0x18
+	::NAKBMNEBOEM* CODNAKKAIEC; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CJJODKMADOJ__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BHFHBKGLGOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CJJODKMADOJ_BHFHBKGLGOL_OFFSET))(this);
+	}
+
+	::System::Void GPNEMMINGHN(::NLKGFAJPEEL* EEMMJIIDEIO, ::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::NLKGFAJPEEL*, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + CJJODKMADOJ_GPNEMMINGHN_OFFSET))(this, EEMMJIIDEIO, AADBGMDGJPB);
+	}
+
+	::System::Void LNNGJAIFIPB(::EFMNFHEMMBN& AADBGMDGJPB, ::OAAJLEAALKB ALOJNMGCDDN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&, ::OAAJLEAALKB))((::PBYTE)hIl2Cpp + CJJODKMADOJ_LNNGJAIFIPB_OFFSET))(this, AADBGMDGJPB, ALOJNMGCDDN);
+	}
+
+	::System::Void BNAEBGCGAEL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CJJODKMADOJ_BNAEBGCGAEL_OFFSET))(this);
+	}
+};

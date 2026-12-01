@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AGBBKIOLDHE.h"
+#include "unitysdk/GGLPCLKAGHI.h"
+#include "unitysdk/JDODGAIDDJI.h"
+#include "unitysdk/MIBENAKNCNF.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/PGHHJNNIOPG.h"
+
+#define FGMBNMGHHPM_BDMEIKNHOJJ_OFFSET UNITYSDK_OFFSET(0x776BE0)
+#define FGMBNMGHHPM_CMDBNGJEFPL_OFFSET UNITYSDK_OFFSET(0x3D0060)
+#define FGMBNMGHHPM_HGKBAGECJLB_OFFSET UNITYSDK_OFFSET(0x3D0060)
+#define FGMBNMGHHPM_IFCIKDOFAEI_OFFSET UNITYSDK_OFFSET(0x6D0250)
+#define FGMBNMGHHPM_LHNAOJKBGNK_OFFSET UNITYSDK_OFFSET(0x3D0060)
+#define FGMBNMGHHPM_OJDBLADOKEP_OFFSET UNITYSDK_OFFSET(0x776BF0)
+#define FGMBNMGHHPM_OMMIONODMJC_OFFSET UNITYSDK_OFFSET(0x4BDBF0)
+#define FGMBNMGHHPM__CTOR_OFFSET UNITYSDK_OFFSET(0x776BD0)
+
+inline static constexpr unsigned int FGMBNMGHHPM_TypeDefinitionIndex = 60135;
+
+struct alignas(4) FGMBNMGHHPM
+{
+	::MIBENAKNCNF EJGHMKIAPII; // 0x10
+	::System::UInt32 OHPDMANGBBP; // 0x11
+	::System::Int32 FGPCOIBIFLN; // 0x15
+
+	::System::Void _ctor(::MIBENAKNCNF KMLFAPFNPGO, ::System::UInt32 FDNFMMLOLCJ, ::System::Int32 BJFDLNJMPDG)
+	{
+		return ((::System::Void(*)(::PVOID, ::MIBENAKNCNF, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + FGMBNMGHHPM__CTOR_OFFSET))(this, KMLFAPFNPGO, FDNFMMLOLCJ, BJFDLNJMPDG);
+	}
+
+	::System::UInt16 BDMEIKNHOJJ()
+	{
+		return ((::System::UInt16(*)(::PVOID))((::PBYTE)hIl2Cpp + FGMBNMGHHPM_BDMEIKNHOJJ_OFFSET))(this);
+	}
+
+	::AGBBKIOLDHE IFCIKDOFAEI()
+	{
+		return ((::AGBBKIOLDHE(*)(::PVOID))((::PBYTE)hIl2Cpp + FGMBNMGHHPM_IFCIKDOFAEI_OFFSET))(this);
+	}
+
+	::JDODGAIDDJI HGKBAGECJLB()
+	{
+		return ((::JDODGAIDDJI(*)(::PVOID))((::PBYTE)hIl2Cpp + FGMBNMGHHPM_HGKBAGECJLB_OFFSET))(this);
+	}
+
+	::GGLPCLKAGHI CMDBNGJEFPL()
+	{
+		return ((::GGLPCLKAGHI(*)(::PVOID))((::PBYTE)hIl2Cpp + FGMBNMGHHPM_CMDBNGJEFPL_OFFSET))(this);
+	}
+
+	::System::Boolean LHNAOJKBGNK()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FGMBNMGHHPM_LHNAOJKBGNK_OFFSET))(this);
+	}
+
+	::System::Byte OMMIONODMJC()
+	{
+		return ((::System::Byte(*)(::PVOID))((::PBYTE)hIl2Cpp + FGMBNMGHHPM_OMMIONODMJC_OFFSET))(this);
+	}
+
+	::Il2CppArray<::PGHHJNNIOPG>* OJDBLADOKEP()
+	{
+		return ((::Il2CppArray<::PGHHJNNIOPG>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FGMBNMGHHPM_OJDBLADOKEP_OFFSET))(this);
+	}
+};

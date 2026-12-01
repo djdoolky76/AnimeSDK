@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXBLOCKLISTENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1CAE1EB0)
+#define MIHOYO_SDK_PC_OS_XBOXBLOCKLISTENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E10D150)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxBlockListEntry_TypeDefinitionIndex = 19963;
+	inline static constexpr unsigned int XboxBlockListEntry_TypeDefinitionIndex = 20529;
 
 	class XboxBlockListEntry : public ::System::Object
 	{

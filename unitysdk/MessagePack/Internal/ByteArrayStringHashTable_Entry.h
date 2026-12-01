@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MESSAGEPACK_INTERNAL_BYTEARRAYSTRINGHASHTABLE_ENTRY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x93EA40)
+#define MESSAGEPACK_INTERNAL_BYTEARRAYSTRINGHASHTABLE_ENTRY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x9C3240)
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int ByteArrayStringHashTable_Entry_TypeDefinitionIndex = 30449;
+	inline static constexpr unsigned int ByteArrayStringHashTable_Entry_TypeDefinitionIndex = 31271;
 
 	struct alignas(8) ByteArrayStringHashTable_Entry
 	{

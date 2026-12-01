@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SyncAnimatorStateBehaviour_SyncBlendTreeParams_TypeDefinitionIndex = 50055;
+	inline static constexpr unsigned int SyncAnimatorStateBehaviour_SyncBlendTreeParams_TypeDefinitionIndex = 45966;
 
 	struct alignas(8) SyncAnimatorStateBehaviour_SyncBlendTreeParams
 	{

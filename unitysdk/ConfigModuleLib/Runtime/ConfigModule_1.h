@@ -4,7 +4,7 @@
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int ConfigModule_1_TypeDefinitionIndex = 7948;
+	inline static constexpr unsigned int ConfigModule_1_TypeDefinitionIndex = 8024;
 
 	template <typename T>
 	class ConfigModule_1 : public ::ConfigModuleLib::Runtime::ConfigModule

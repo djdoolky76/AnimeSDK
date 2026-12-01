@@ -3,28 +3,28 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TextureSheetType_TypeDefinitionIndex = 59791;
+	inline static constexpr unsigned int TextureSheetType_TypeDefinitionIndex = 78735;
 
 	enum class TextureSheetType : ::System::Int32
 	{
-		CommonUI = 11,
 		InterKnot = 13,
-		Galgame = 14,
-		GachaPerform = 4,
-		Digiboo = 17,
-		MainCityObject = 1,
-		Count = 18,
-		HollowItemCollect = 6,
-		Tips = 10,
+		Level = 9,
+		SnakeDuel = 7,
 		SoulHounds = 3,
+		HollowChessboardPushBox = 5,
+		GachaPerform = 4,
+		CommonUI = 11,
+		Weapon = 12,
+		Galgame = 14,
+		Tips = 10,
+		ArcadeGame = 2,
+		HollowItemCollect = 6,
+		MiniGame = 15,
+		BallPit = 16,
 		HollowChessboard = 0,
 		Battle = 8,
-		Weapon = 12,
-		ArcadeGame = 2,
-		SnakeDuel = 7,
-		BallPit = 16,
-		MiniGame = 15,
-		Level = 9,
-		HollowChessboardPushBox = 5,
+		MainCityObject = 1,
+		Digiboo = 17,
+		Count = 18,
 	};
 }

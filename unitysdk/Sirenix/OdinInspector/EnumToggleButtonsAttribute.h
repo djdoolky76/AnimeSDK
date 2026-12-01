@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_ENUMTOGGLEBUTTONSATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB801B0)
+#define SIRENIX_ODININSPECTOR_ENUMTOGGLEBUTTONSATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D98D0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int EnumToggleButtonsAttribute_TypeDefinitionIndex = 7305;
+	inline static constexpr unsigned int EnumToggleButtonsAttribute_TypeDefinitionIndex = 7310;
 
 	class EnumToggleButtonsAttribute : public ::System::Attribute
 	{

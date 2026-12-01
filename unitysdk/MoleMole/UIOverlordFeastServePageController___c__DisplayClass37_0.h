@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIOverlordFeastDishObjectControlWidgetController; }
 
-#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS37_0__AUTOPUSHINNER_B__0_OFFSET UNITYSDK_OFFSET(0x1905FF30)
-#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS37_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1905FF20)
+#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS37_0__AUTOPUSHINNER_B__0_OFFSET UNITYSDK_OFFSET(0x1A186A00)
+#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS37_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1869F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOverlordFeastServePageController___c__DisplayClass37_0_TypeDefinitionIndex = 66425;
+	inline static constexpr unsigned int UIOverlordFeastServePageController___c__DisplayClass37_0_TypeDefinitionIndex = 93513;
 
 	class UIOverlordFeastServePageController___c__DisplayClass37_0 : public ::System::Object
 	{

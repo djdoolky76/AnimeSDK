@@ -4,19 +4,19 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIRABCITYENTRANCEPAGECONTROLLER_CONTEXT_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x16778650)
-#define MOLEMOLE_UIRABCITYENTRANCEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x167786C0)
-#define MOLEMOLE_UIRABCITYENTRANCEPAGECONTROLLER_CONTEXT___BASE_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x16778720)
+#define MOLEMOLE_UIRABCITYENTRANCEPAGECONTROLLER_CONTEXT_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x1898B420)
+#define MOLEMOLE_UIRABCITYENTRANCEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1898B490)
+#define MOLEMOLE_UIRABCITYENTRANCEPAGECONTROLLER_CONTEXT___BASE_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x1898B4F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABCityEntrancePageController_Context_TypeDefinitionIndex = 90533;
+	inline static constexpr unsigned int UIRABCityEntrancePageController_Context_TypeDefinitionIndex = 92312;
 
 	class UIRABCityEntrancePageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action* ConfirmAction; // 0x28
-		::System::Action* CancelAction; // 0x30
+		::System::Action* CancelAction; // 0x28
+		::System::Action* ConfirmAction; // 0x30
 		::System::Int32 ChallengeId; // 0x38
 
 		::System::Void _ctor()

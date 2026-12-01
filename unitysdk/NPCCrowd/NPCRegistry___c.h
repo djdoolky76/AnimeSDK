@@ -6,29 +6,29 @@
 
 namespace System { template <typename T> class Comparison_1; }
 
-#define NPCCROWD_NPCREGISTRY___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x114DACE0)
-#define NPCCROWD_NPCREGISTRY___C__CTOR_OFFSET UNITYSDK_OFFSET(0x114DAD20)
-#define NPCCROWD_NPCREGISTRY___C__GETBACKSTAGEENTRIES_B__30_0_OFFSET UNITYSDK_OFFSET(0x114DAD30)
-#define NPCCROWD_NPCREGISTRY___C__GETCULLCANDIDATES_B__32_0_OFFSET UNITYSDK_OFFSET(0x114DADB0)
+#define NPCCROWD_NPCREGISTRY___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xC941E50)
+#define NPCCROWD_NPCREGISTRY___C__CTOR_OFFSET UNITYSDK_OFFSET(0xC941E90)
+#define NPCCROWD_NPCREGISTRY___C__GETBACKSTAGEENTRIES_B__30_0_OFFSET UNITYSDK_OFFSET(0xC941EA0)
+#define NPCCROWD_NPCREGISTRY___C__GETCULLCANDIDATES_B__32_0_OFFSET UNITYSDK_OFFSET(0xC941F20)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCRegistry___c_TypeDefinitionIndex = 92447;
+	inline static constexpr unsigned int NPCRegistry___c_TypeDefinitionIndex = 86695;
 
 	class NPCRegistry___c : public ::System::Object
 	{
 	public:
+		static ::System::Comparison_1<::NPCCrowd::NPCRegistryEntry>** StaticGet___9__30_0()
+		{
+			return (::System::Comparison_1<::NPCCrowd::NPCRegistryEntry>**)Il2CppClass::FromTypeDefinitionIndex(NPCRegistry___c_TypeDefinitionIndex)->GetStaticField(0x4A120);
+		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NPCRegistry___c_TypeDefinitionIndex)->GetStaticField(0x4B120);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NPCRegistry___c_TypeDefinitionIndex)->GetStaticField(0x4A128);
 		}
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__32_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NPCRegistry___c_TypeDefinitionIndex)->GetStaticField(0x4B128);
-		}
-		static ::System::Comparison_1<::NPCCrowd::NPCRegistryEntry>** StaticGet___9__30_0()
-		{
-			return (::System::Comparison_1<::NPCCrowd::NPCRegistryEntry>**)Il2CppClass::FromTypeDefinitionIndex(NPCRegistry___c_TypeDefinitionIndex)->GetStaticField(0x4B130);
+			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NPCRegistry___c_TypeDefinitionIndex)->GetStaticField(0x4A130);
 		}
 
 		static ::System::Void _cctor()

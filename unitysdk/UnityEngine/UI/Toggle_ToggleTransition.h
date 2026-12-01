@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Toggle_ToggleTransition_TypeDefinitionIndex = 18472;
+	inline static constexpr unsigned int Toggle_ToggleTransition_TypeDefinitionIndex = 19044;
 
 	enum class Toggle_ToggleTransition : ::System::Int32
 	{

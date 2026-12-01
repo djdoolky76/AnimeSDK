@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Editor
 {
-	inline static constexpr unsigned int FCValueDropList_1___c_TypeDefinitionIndex = 30078;
+	inline static constexpr unsigned int FCValueDropList_1___c_TypeDefinitionIndex = 30065;
 
 	template <typename T>
 	class FCValueDropList_1___c : public ::System::Object

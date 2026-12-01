@@ -5,24 +5,24 @@
 
 namespace System { template <typename T> class Comparison_1; }
 
-#define NPCCROWD_AI_POPULATIONTICKETPOOL___C__BUILDNONWHITEROUNDORDER_B__14_0_OFFSET UNITYSDK_OFFSET(0xED557F0)
-#define NPCCROWD_AI_POPULATIONTICKETPOOL___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xED557A0)
-#define NPCCROWD_AI_POPULATIONTICKETPOOL___C__CTOR_OFFSET UNITYSDK_OFFSET(0xED557E0)
+#define NPCCROWD_AI_POPULATIONTICKETPOOL___C__BUILDNONWHITEROUNDORDER_B__14_0_OFFSET UNITYSDK_OFFSET(0x135A40F0)
+#define NPCCROWD_AI_POPULATIONTICKETPOOL___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x135A40A0)
+#define NPCCROWD_AI_POPULATIONTICKETPOOL___C__CTOR_OFFSET UNITYSDK_OFFSET(0x135A40E0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PopulationTicketPool___c_TypeDefinitionIndex = 48305;
+	inline static constexpr unsigned int PopulationTicketPool___c_TypeDefinitionIndex = 69194;
 
 	class PopulationTicketPool___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::System::ValueTuple_2<::System::Int32, ::System::Single>>** StaticGet___9__14_0()
-		{
-			return (::System::Comparison_1<::System::ValueTuple_2<::System::Int32, ::System::Single>>**)Il2CppClass::FromTypeDefinitionIndex(PopulationTicketPool___c_TypeDefinitionIndex)->GetStaticField(0x4DC20);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(PopulationTicketPool___c_TypeDefinitionIndex)->GetStaticField(0x4DC28);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(PopulationTicketPool___c_TypeDefinitionIndex)->GetStaticField(0x4E730);
+		}
+		static ::System::Comparison_1<::System::ValueTuple_2<::System::Int32, ::System::Single>>** StaticGet___9__14_0()
+		{
+			return (::System::Comparison_1<::System::ValueTuple_2<::System::Int32, ::System::Single>>**)Il2CppClass::FromTypeDefinitionIndex(PopulationTicketPool___c_TypeDefinitionIndex)->GetStaticField(0x4E738);
 		}
 
 		static ::System::Void _cctor()

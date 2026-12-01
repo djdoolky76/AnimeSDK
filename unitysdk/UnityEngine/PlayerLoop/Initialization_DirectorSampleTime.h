@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int Initialization_DirectorSampleTime_TypeDefinitionIndex = 5531;
+	inline static constexpr unsigned int Initialization_DirectorSampleTime_TypeDefinitionIndex = 5534;
 
 	struct alignas(4) Initialization_DirectorSampleTime
 	{

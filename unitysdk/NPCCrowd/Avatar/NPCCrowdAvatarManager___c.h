@@ -11,44 +11,44 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Predicate_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xE121F20)
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__CREATEAVATARBODYPARTSASYNC_B__44_0_OFFSET UNITYSDK_OFFSET(0xE122020)
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0xE121F60)
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__ENABLEIKCOMPONENT_B__33_1_OFFSET UNITYSDK_OFFSET(0xE121F90)
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__ENABLEIKCOMPONENT_B__33_3_OFFSET UNITYSDK_OFFSET(0xE121FA0)
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__ENABLEIKCOMPONENT_B__33_4_OFFSET UNITYSDK_OFFSET(0xE121FB0)
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__POSTLOADAVATARGOGALGAME_B__32_0_OFFSET UNITYSDK_OFFSET(0xE121F70)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xFC158F0)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__CREATEAVATARBODYPARTSASYNC_B__44_0_OFFSET UNITYSDK_OFFSET(0xFC159F0)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0xFC15930)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__ENABLEIKCOMPONENT_B__33_1_OFFSET UNITYSDK_OFFSET(0xFC15960)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__ENABLEIKCOMPONENT_B__33_3_OFFSET UNITYSDK_OFFSET(0xFC15970)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__ENABLEIKCOMPONENT_B__33_4_OFFSET UNITYSDK_OFFSET(0xFC15980)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__POSTLOADAVATARGOGALGAME_B__32_0_OFFSET UNITYSDK_OFFSET(0xFC15940)
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int NPCCrowdAvatarManager___c_TypeDefinitionIndex = 61111;
+	inline static constexpr unsigned int NPCCrowdAvatarManager___c_TypeDefinitionIndex = 89251;
 
 	class NPCCrowdAvatarManager___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x427C0);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__33_3()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x427C8);
-		}
-		static ::System::Predicate_1<::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo*>** StaticGet___9__32_0()
-		{
-			return (::System::Predicate_1<::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x427D0);
-		}
-		static ::System::Func_2<::Il2CppArray<::System::ValueTuple_2<::System::Int32, ::UnityEngine::Color32>>*, ::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::UnityEngine::Color32>>*>** StaticGet___9__44_0()
-		{
-			return (::System::Func_2<::Il2CppArray<::System::ValueTuple_2<::System::Int32, ::UnityEngine::Color32>>*, ::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::UnityEngine::Color32>>*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x427D8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x4E840);
 		}
 		static ::System::Func_2<::MoleMole::AttachPoint*, ::System::Boolean>** StaticGet___9__33_4()
 		{
-			return (::System::Func_2<::MoleMole::AttachPoint*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x427E0);
+			return (::System::Func_2<::MoleMole::AttachPoint*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x4E848);
+		}
+		static ::System::Func_2<::Il2CppArray<::System::ValueTuple_2<::System::Int32, ::UnityEngine::Color32>>*, ::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::UnityEngine::Color32>>*>** StaticGet___9__44_0()
+		{
+			return (::System::Func_2<::Il2CppArray<::System::ValueTuple_2<::System::Int32, ::UnityEngine::Color32>>*, ::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::UnityEngine::Color32>>*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x4E850);
+		}
+		static ::System::Predicate_1<::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo*>** StaticGet___9__32_0()
+		{
+			return (::System::Predicate_1<::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x4E858);
 		}
 		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__33_1()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x427E8);
+			return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x4E860);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__33_3()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAvatarManager___c_TypeDefinitionIndex)->GetStaticField(0x4E868);
 		}
 
 		static ::System::Void _cctor()

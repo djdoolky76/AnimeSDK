@@ -4,18 +4,18 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_AGGREGATEOBJECTCACHE__CTOR_OFFSET UNITYSDK_OFFSET(0x2003B610)
+#define FOUNDATION_AGGREGATEOBJECTCACHE__CTOR_OFFSET UNITYSDK_OFFSET(0x217B54E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AggregateObjectCache_TypeDefinitionIndex = 8733;
+	inline static constexpr unsigned int AggregateObjectCache_TypeDefinitionIndex = 8888;
 
 	class AggregateObjectCache : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Object*>* Components; // 0x10
-		::Il2CppArray<::System::Collections::Generic::List_1<::System::Int32>*>* EventDispatcher; // 0x18
-		::System::Collections::Generic::List_1<::System::Object*>* Interfaces; // 0x20
+		::System::Collections::Generic::List_1<::System::Object*>* Interfaces; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* Components; // 0x18
+		::Il2CppArray<::System::Collections::Generic::List_1<::System::Int32>*>* EventDispatcher; // 0x20
 		::System::Int64 EventTypeHash; // 0x28
 
 		::System::Void _ctor(::System::Int64 eventTypeHash, ::Il2CppArray<::System::Collections::Generic::List_1<::System::Int32>*>* eventDispatcher, ::System::Collections::Generic::List_1<::System::Object*>* interfaces, ::System::Collections::Generic::List_1<::System::Object*>* components)

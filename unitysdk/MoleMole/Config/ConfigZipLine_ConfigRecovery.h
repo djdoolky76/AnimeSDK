@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGRECOVERY__CTOR_OFFSET UNITYSDK_OFFSET(0xFFE5210)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGRECOVERY__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8DC8E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_ConfigRecovery_TypeDefinitionIndex = 54260;
+	inline static constexpr unsigned int ConfigZipLine_ConfigRecovery_TypeDefinitionIndex = 64206;
 
 	class ConfigZipLine_ConfigRecovery : public ::System::Object
 	{

@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int FNPCGameplayTagActionRuntimeFragment_TypeDefinitionIndex = 42774;
+	inline static constexpr unsigned int FNPCGameplayTagActionRuntimeFragment_TypeDefinitionIndex = 79786;
 
 	struct alignas(4) FNPCGameplayTagActionRuntimeFragment
 	{

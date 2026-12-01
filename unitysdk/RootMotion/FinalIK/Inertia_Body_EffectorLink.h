@@ -3,11 +3,11 @@
 #include "unitysdk/RootMotion/FinalIK/FullBodyBipedEffector.h"
 #include "unitysdk/System/Object.h"
 
-#define ROOTMOTION_FINALIK_INERTIA_BODY_EFFECTORLINK__CTOR_OFFSET UNITYSDK_OFFSET(0x1FED9CC0)
+#define ROOTMOTION_FINALIK_INERTIA_BODY_EFFECTORLINK__CTOR_OFFSET UNITYSDK_OFFSET(0x2164BC40)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int Inertia_Body_EffectorLink_TypeDefinitionIndex = 36819;
+	inline static constexpr unsigned int Inertia_Body_EffectorLink_TypeDefinitionIndex = 37929;
 
 	class Inertia_Body_EffectorLink : public ::System::Object
 	{

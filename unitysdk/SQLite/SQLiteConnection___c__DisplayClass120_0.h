@@ -6,12 +6,12 @@ namespace SQLite { class SQLiteConnection; }
 namespace System { class String; }
 namespace System::Collections { class IEnumerable; }
 
-#define SQLITE_SQLITECONNECTION___C__DISPLAYCLASS120_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFE4F0)
-#define SQLITE_SQLITECONNECTION___C__DISPLAYCLASS120_0__INSERTALL_B__0_OFFSET UNITYSDK_OFFSET(0x1ED00030)
+#define SQLITE_SQLITECONNECTION___C__DISPLAYCLASS120_0__CTOR_OFFSET UNITYSDK_OFFSET(0x204783B0)
+#define SQLITE_SQLITECONNECTION___C__DISPLAYCLASS120_0__INSERTALL_B__0_OFFSET UNITYSDK_OFFSET(0x20479EF0)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int SQLiteConnection___c__DisplayClass120_0_TypeDefinitionIndex = 37033;
+	inline static constexpr unsigned int SQLiteConnection___c__DisplayClass120_0_TypeDefinitionIndex = 37951;
 
 	class SQLiteConnection___c__DisplayClass120_0 : public ::System::Object
 	{

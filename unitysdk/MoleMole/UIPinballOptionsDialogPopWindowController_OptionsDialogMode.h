@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballOptionsDialogPopWindowController_OptionsDialogMode_TypeDefinitionIndex = 47937;
+	inline static constexpr unsigned int UIPinballOptionsDialogPopWindowController_OptionsDialogMode_TypeDefinitionIndex = 92597;
 
 	enum class UIPinballOptionsDialogPopWindowController_OptionsDialogMode : ::System::Int32
 	{

@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABLevelBossPageController_EOnUIOpenSelectType_TypeDefinitionIndex = 76009;
+	inline static constexpr unsigned int UIRABLevelBossPageController_EOnUIOpenSelectType_TypeDefinitionIndex = 62994;
 
 	enum class UIRABLevelBossPageController_EOnUIOpenSelectType : ::System::Int32
 	{
-		SelectBossGroupID = 3,
-		UnlockedMaxIdBoss = 1,
 		SelectBossID = 2,
+		SelectBossGroupID = 3,
 		NoSelect = 0,
+		UnlockedMaxIdBoss = 1,
 	};
 }

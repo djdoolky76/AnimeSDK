@@ -13,32 +13,32 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class ComputeShader; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1D6FAA50)
-#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1D6FB6E0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE_SETCOMPUTEPARAMS_OFFSET UNITYSDK_OFFSET(0x1D6FB140)
-#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE_SETUP_OFFSET UNITYSDK_OFFSET(0x1D6FA6A0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6FA600)
-#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1D6FB780)
+#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1EBE3080)
+#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1EBE3D10)
+#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE_SETCOMPUTEPARAMS_OFFSET UNITYSDK_OFFSET(0x1EBE3770)
+#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE_SETUP_OFFSET UNITYSDK_OFFSET(0x1EBE2CC0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE2C20)
+#define UNITYENGINE_NAPRENDERPIPELINE0_CAPSULEAOPASS_NOTNATIVE___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1EBE3DB0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int CapsuleAOPass_NotNative_TypeDefinitionIndex = 27266;
+	inline static constexpr unsigned int CapsuleAOPass_NotNative_TypeDefinitionIndex = 28099;
 
 	class CapsuleAOPass_NotNative : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
-		::System::String* _profilerTag; // 0xA8
-		::UnityEngine::ComputeShader* compute; // 0xB0
-		::System::Int32 width; // 0xB8
-		::System::Int32 height; // 0xBC
-		::System::Single ShadowIntensity; // 0xC0
-		::UnityEngine::RenderTextureDescriptor desc; // 0xC4
+		::UnityEngine::ComputeShader* compute; // 0xA8
+		::System::String* _profilerTag; // 0xB0
+		::System::Int32 height; // 0xB8
+		::System::Single ShadowSharpness; // 0xBC
+		::UnityEngine::Rendering::RenderTargetIdentifier targetHandle; // 0xC0
+		::System::Int32 kernel; // 0xE8
+		::System::Int32 width; // 0xEC
+		::System::Single LuminanceBlend; // 0xF0
+		::System::Single ShadowIntensity; // 0xF4
+		::System::Single AmbientIntensity; // 0xF8
 		::System::Single rtScale; // 0xFC
-		::UnityEngine::Rendering::RenderTargetIdentifier targetHandle; // 0x100
-		::System::Single LuminanceBlend; // 0x128
-		::System::Int32 kernel; // 0x12C
-		::System::Single AmbientIntensity; // 0x130
-		::System::Single ShadowSharpness; // 0x134
+		::UnityEngine::RenderTextureDescriptor desc; // 0x100
 
 		::System::Void _ctor(::System::String* profilerTag, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::NAPRenderPipeline0::RenderPassEvent>* renderPassEventConfig, ::UnityEngine::ComputeShader* compute)
 		{

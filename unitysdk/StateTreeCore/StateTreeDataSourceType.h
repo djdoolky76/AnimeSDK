@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeDataSourceType_TypeDefinitionIndex = 31126;
+	inline static constexpr unsigned int StateTreeDataSourceType_TypeDefinitionIndex = 32035;
 
 	enum class StateTreeDataSourceType : ::System::Byte
 	{

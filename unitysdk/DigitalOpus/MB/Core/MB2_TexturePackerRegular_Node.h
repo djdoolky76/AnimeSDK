@@ -7,20 +7,20 @@ namespace DigitalOpus::MB::Core { class MB2_TexturePackerRegular_ProbeResult; }
 namespace DigitalOpus::MB::Core { class MB2_TexturePacker_Image; }
 namespace DigitalOpus::MB::Core { class MB2_TexturePacker_PixRect; }
 
-#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_NODE_INSERT_OFFSET UNITYSDK_OFFSET(0x1F828D20)
-#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_NODE_ISLEAF_OFFSET UNITYSDK_OFFSET(0x1F828CC0)
-#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_NODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F828C70)
+#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_NODE_INSERT_OFFSET UNITYSDK_OFFSET(0x20F6B340)
+#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_NODE_ISLEAF_OFFSET UNITYSDK_OFFSET(0x20F6B2E0)
+#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKERREGULAR_NODE__CTOR_OFFSET UNITYSDK_OFFSET(0x20F6B290)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB2_TexturePackerRegular_Node_TypeDefinitionIndex = 96305;
+	inline static constexpr unsigned int MB2_TexturePackerRegular_Node_TypeDefinitionIndex = 100351;
 
 	class MB2_TexturePackerRegular_Node : public ::System::Object
 	{
 	public:
-		::DigitalOpus::MB::Core::MB2_TexturePackerRegular_ProbeResult* bestRoot; // 0x10
+		::DigitalOpus::MB::Core::MB2_TexturePacker_PixRect* r; // 0x10
 		::DigitalOpus::MB::Core::MB2_TexturePacker_Image* img; // 0x18
-		::DigitalOpus::MB::Core::MB2_TexturePacker_PixRect* r; // 0x20
+		::DigitalOpus::MB::Core::MB2_TexturePackerRegular_ProbeResult* bestRoot; // 0x20
 		::Il2CppArray<::System::Object*>* child; // 0x28
 		::DigitalOpus::MB::Core::MB2_TexturePacker_NodeType isFullAtlas; // 0x30
 

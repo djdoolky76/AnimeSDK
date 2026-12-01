@@ -4,12 +4,12 @@
 
 namespace UnityEngine::XR::WSA { class WorldAnchor_OnTrackingChangedDelegate; }
 
-#define UNITYENGINE_XR_WSA_WORLDANCHOR_INTERNAL_TRIGGEREVENTONTRACKINGLOST_OFFSET UNITYSDK_OFFSET(0x200619B0)
-#define UNITYENGINE_XR_WSA_WORLDANCHOR__CTOR_OFFSET UNITYSDK_OFFSET(0x20061960)
+#define UNITYENGINE_XR_WSA_WORLDANCHOR_INTERNAL_TRIGGEREVENTONTRACKINGLOST_OFFSET UNITYSDK_OFFSET(0x217DC910)
+#define UNITYENGINE_XR_WSA_WORLDANCHOR__CTOR_OFFSET UNITYSDK_OFFSET(0x217DC8C0)
 
 namespace UnityEngine::XR::WSA
 {
-	inline static constexpr unsigned int WorldAnchor_TypeDefinitionIndex = 9123;
+	inline static constexpr unsigned int WorldAnchor_TypeDefinitionIndex = 9147;
 
 	class WorldAnchor : public ::UnityEngine::Component
 	{

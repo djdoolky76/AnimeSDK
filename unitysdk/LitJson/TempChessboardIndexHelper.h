@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LITJSON_TEMPCHESSBOARDINDEXHELPER_GETXPOSFROMCOMBINEINDEX_OFFSET UNITYSDK_OFFSET(0x1EA30840)
-#define LITJSON_TEMPCHESSBOARDINDEXHELPER_GETYPOSFROMCOMBINEINDEX_OFFSET UNITYSDK_OFFSET(0x1EA30850)
+#define LITJSON_TEMPCHESSBOARDINDEXHELPER_GETXPOSFROMCOMBINEINDEX_OFFSET UNITYSDK_OFFSET(0x1FF48020)
+#define LITJSON_TEMPCHESSBOARDINDEXHELPER_GETYPOSFROMCOMBINEINDEX_OFFSET UNITYSDK_OFFSET(0x1FF48030)
 
 namespace LitJson
 {
-	inline static constexpr unsigned int TempChessboardIndexHelper_TypeDefinitionIndex = 8422;
+	inline static constexpr unsigned int TempChessboardIndexHelper_TypeDefinitionIndex = 7887;
 
 	class TempChessboardIndexHelper : public ::System::Object
 	{

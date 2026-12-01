@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define TESTPLAYSOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2CB8E0)
+#define TESTPLAYSOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA9F660)
 
-inline static constexpr unsigned int TestPlaySound_TypeDefinitionIndex = 80271;
+inline static constexpr unsigned int TestPlaySound_TypeDefinitionIndex = 90505;
 
 class TestPlaySound : public ::UnityEngine::MonoBehaviour
 {

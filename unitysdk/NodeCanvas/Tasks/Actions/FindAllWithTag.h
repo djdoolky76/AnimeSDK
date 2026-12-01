@@ -7,19 +7,19 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_TASKS_ACTIONS_FINDALLWITHTAG_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EB89390)
-#define NODECANVAS_TASKS_ACTIONS_FINDALLWITHTAG_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EB895E0)
-#define NODECANVAS_TASKS_ACTIONS_FINDALLWITHTAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB896D0)
+#define NODECANVAS_TASKS_ACTIONS_FINDALLWITHTAG_GET_INFO_OFFSET UNITYSDK_OFFSET(0x2025C1F0)
+#define NODECANVAS_TASKS_ACTIONS_FINDALLWITHTAG_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x2025C440)
+#define NODECANVAS_TASKS_ACTIONS_FINDALLWITHTAG__CTOR_OFFSET UNITYSDK_OFFSET(0x2025C530)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int FindAllWithTag_TypeDefinitionIndex = 30293;
+	inline static constexpr unsigned int FindAllWithTag_TypeDefinitionIndex = 30309;
 
 	class FindAllWithTag : public ::NodeCanvas::Framework::ActionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::String*>* searchTag; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::Collections::Generic::List_1<::UnityEngine::GameObject*>*>* saveAs; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::System::Collections::Generic::List_1<::UnityEngine::GameObject*>*>* saveAs; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::String*>* searchTag; // 0x68
 
 		::System::Void _ctor()
 		{

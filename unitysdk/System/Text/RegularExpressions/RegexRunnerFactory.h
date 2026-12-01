@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNERFACTORY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E34F460)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXRUNNERFACTORY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F955290)
 
 namespace System::Text::RegularExpressions
 {

@@ -6,13 +6,13 @@
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_RENDERING_CAMERACAPTUREACTION_EQUALS_OFFSET UNITYSDK_OFFSET(0x1D069980)
-#define UNITYENGINE_RENDERING_CAMERACAPTUREACTION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D069A20)
-#define UNITYENGINE_RENDERING_CAMERACAPTUREACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D069970)
+#define UNITYENGINE_RENDERING_CAMERACAPTUREACTION_EQUALS_OFFSET UNITYSDK_OFFSET(0x1E7187B0)
+#define UNITYENGINE_RENDERING_CAMERACAPTUREACTION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E718850)
+#define UNITYENGINE_RENDERING_CAMERACAPTUREACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7187A0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CameraCaptureAction_TypeDefinitionIndex = 17880;
+	inline static constexpr unsigned int CameraCaptureAction_TypeDefinitionIndex = 18311;
 
 	class CameraCaptureAction : public ::System::Object
 	{

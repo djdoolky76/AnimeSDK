@@ -5,24 +5,24 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_TASKS_ACTIONS_FLEE_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EF69B90)
-#define NODECANVAS_TASKS_ACTIONS_FLEE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF69C00)
-#define NODECANVAS_TASKS_ACTIONS_FLEE_ONPAUSE_OFFSET UNITYSDK_OFFSET(0x1EF6A410)
-#define NODECANVAS_TASKS_ACTIONS_FLEE_ONSTOP_OFFSET UNITYSDK_OFFSET(0x1EF6A420)
-#define NODECANVAS_TASKS_ACTIONS_FLEE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1EF69F30)
-#define NODECANVAS_TASKS_ACTIONS_FLEE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF6A4B0)
+#define NODECANVAS_TASKS_ACTIONS_FLEE_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1FE3FAC0)
+#define NODECANVAS_TASKS_ACTIONS_FLEE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1FE3FB30)
+#define NODECANVAS_TASKS_ACTIONS_FLEE_ONPAUSE_OFFSET UNITYSDK_OFFSET(0x1FE40340)
+#define NODECANVAS_TASKS_ACTIONS_FLEE_ONSTOP_OFFSET UNITYSDK_OFFSET(0x1FE40350)
+#define NODECANVAS_TASKS_ACTIONS_FLEE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FE3FE60)
+#define NODECANVAS_TASKS_ACTIONS_FLEE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE403E0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int Flee_TypeDefinitionIndex = 30396;
+	inline static constexpr unsigned int Flee_TypeDefinitionIndex = 31675;
 
 	class Flee
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* lookAhead; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::GameObject*>* target; // 0x60
 		::NodeCanvas::Framework::BBParameter_1<::System::Single>* speed; // 0x68
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* fledDistance; // 0x70
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::GameObject*>* target; // 0x78
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* lookAhead; // 0x70
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* fledDistance; // 0x78
 
 		::System::Void _ctor()
 		{

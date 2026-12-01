@@ -4,12 +4,12 @@
 
 namespace UnityEngine::Rendering::Universal::Internal { class DecalProjector; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALSYSTEM_DECALHANDLE_ISVALID_OFFSET UNITYSDK_OFFSET(0x1CF7FA30)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALSYSTEM_DECALHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF7F9E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALSYSTEM_DECALHANDLE_ISVALID_OFFSET UNITYSDK_OFFSET(0x1E3E0500)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALSYSTEM_DECALHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E04B0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DecalSystem_DecalHandle_TypeDefinitionIndex = 27143;
+	inline static constexpr unsigned int DecalSystem_DecalHandle_TypeDefinitionIndex = 27135;
 
 	class DecalSystem_DecalHandle : public ::System::Object
 	{

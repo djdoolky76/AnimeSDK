@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AxisMappingType_TypeDefinitionIndex = 61655;
+	inline static constexpr unsigned int AxisMappingType_TypeDefinitionIndex = 61183;
 
 	enum class AxisMappingType : ::System::Int32
 	{

@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractorNode_3_TypeDefinitionIndex = 30355;
+	inline static constexpr unsigned int ExtractorNode_3_TypeDefinitionIndex = 31129;
 
 	template <typename T1, typename T2, typename T3>
 	class ExtractorNode_3 : public ::FlowCanvas::Nodes::ExtractorNode

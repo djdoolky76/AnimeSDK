@@ -3,7 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/Foundation/Container/HierarchicalHashGrid2D_2.h"
 #include "unitysdk/Foundation/Container/NativeHashSet_2.h"
+#include "unitysdk/NPCCrowd/Ability/FNPCCrowdChatDitherData.h"
 #include "unitysdk/NPCCrowd/Ability/FNPCDitherStateFragment.h"
+#include "unitysdk/NPCCrowd/Ability/FTransformFragment.h"
 #include "unitysdk/NPCCrowd/Ability/NPCEntityNativeData.h"
 #include "unitysdk/NPCCrowd/Ability/NavigationObstacleItem.h"
 #include "unitysdk/NPCCrowd/Ability/NavigationObstacleItemEqualsFunc.h"
@@ -14,16 +16,16 @@
 
 namespace NPCCrowd::Ability { class NPCAbilityRuntimeData; }
 
-#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_EXECUTE_1_OFFSET UNITYSDK_OFFSET(0xED5A420)
-#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_EXECUTE_OFFSET UNITYSDK_OFFSET(0xED58F90)
-#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_FINDCLOSESTENTITY_OFFSET UNITYSDK_OFFSET(0xED59D30)
-#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_GETCLOSESTENTITYDISTANCE_OFFSET UNITYSDK_OFFSET(0xED592A0)
-#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_TRYGETNATIVEDATA_OFFSET UNITYSDK_OFFSET(0xED59190)
-#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0xED5A630)
+#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_EXECUTE_1_OFFSET UNITYSDK_OFFSET(0x1366EE10)
+#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1366D4A0)
+#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_FINDCLOSESTENTITY_OFFSET UNITYSDK_OFFSET(0x1366E720)
+#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_GETCLOSESTENTITYDISTANCE_OFFSET UNITYSDK_OFFSET(0x1366DC90)
+#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_TRYGETNATIVEDATA_OFFSET UNITYSDK_OFFSET(0x1366DB70)
+#define NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1366F030)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityDitherProcessor_TypeDefinitionIndex = 53690;
+	inline static constexpr unsigned int NPCAbilityDitherProcessor_TypeDefinitionIndex = 46005;
 
 	class NPCAbilityDitherProcessor : public ::System::Object
 	{
@@ -35,9 +37,9 @@ namespace NPCCrowd::Ability
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR__CTOR_OFFSET))(this);
 		}
 
-		static ::System::Void Execute(::System::Int32 index, ::Unity::Collections::NativeArray_1<::NPCCrowd::Ability::FNPCDitherStateFragment>& ditherStateFragments, ::Unity::Collections::NativeArray_1<::System::UInt32> entityIdFragments, ::Foundation::Container::NativeHashSet_2<::NPCCrowd::Ability::NPCEntityNativeData, ::NPCCrowd::Ability::NPCEntityNativeData> entityMap, ::Foundation::Container::HierarchicalHashGrid2D_2<::NPCCrowd::Ability::NavigationObstacleItem, ::NPCCrowd::Ability::NavigationObstacleItemEqualsFunc> obstacleGrid, ::System::Single ditherRadius)
+		static ::System::Void Execute(::System::Int32 index, ::Unity::Collections::NativeArray_1<::NPCCrowd::Ability::FNPCDitherStateFragment>& ditherStateFragments, ::Unity::Collections::NativeArray_1<::System::UInt32> entityIdFragments, ::Foundation::Container::NativeHashSet_2<::NPCCrowd::Ability::NPCEntityNativeData, ::NPCCrowd::Ability::NPCEntityNativeData> entityMap, ::Foundation::Container::HierarchicalHashGrid2D_2<::NPCCrowd::Ability::NavigationObstacleItem, ::NPCCrowd::Ability::NavigationObstacleItemEqualsFunc> obstacleGrid, ::System::Single ditherRadius, ::Unity::Collections::NativeArray_1<::NPCCrowd::Ability::FTransformFragment> transformFragments, ::NPCCrowd::Ability::FNPCCrowdChatDitherData chatDitherData)
 		{
-			return ((::System::Void(*)(::System::Int32, ::Unity::Collections::NativeArray_1<::NPCCrowd::Ability::FNPCDitherStateFragment>&, ::Unity::Collections::NativeArray_1<::System::UInt32>, ::Foundation::Container::NativeHashSet_2<::NPCCrowd::Ability::NPCEntityNativeData, ::NPCCrowd::Ability::NPCEntityNativeData>, ::Foundation::Container::HierarchicalHashGrid2D_2<::NPCCrowd::Ability::NavigationObstacleItem, ::NPCCrowd::Ability::NavigationObstacleItemEqualsFunc>, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_EXECUTE_OFFSET))(index, ditherStateFragments, entityIdFragments, entityMap, obstacleGrid, ditherRadius);
+			return ((::System::Void(*)(::System::Int32, ::Unity::Collections::NativeArray_1<::NPCCrowd::Ability::FNPCDitherStateFragment>&, ::Unity::Collections::NativeArray_1<::System::UInt32>, ::Foundation::Container::NativeHashSet_2<::NPCCrowd::Ability::NPCEntityNativeData, ::NPCCrowd::Ability::NPCEntityNativeData>, ::Foundation::Container::HierarchicalHashGrid2D_2<::NPCCrowd::Ability::NavigationObstacleItem, ::NPCCrowd::Ability::NavigationObstacleItemEqualsFunc>, ::System::Single, ::Unity::Collections::NativeArray_1<::NPCCrowd::Ability::FTransformFragment>, ::NPCCrowd::Ability::FNPCCrowdChatDitherData))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_NPCABILITYDITHERPROCESSOR_EXECUTE_OFFSET))(index, ditherStateFragments, entityIdFragments, entityMap, obstacleGrid, ditherRadius, transformFragments, chatDitherData);
 		}
 
 		static ::System::Boolean TryGetNativeData(::System::UInt32 entityId, ::Foundation::Container::NativeHashSet_2<::NPCCrowd::Ability::NPCEntityNativeData, ::NPCCrowd::Ability::NPCEntityNativeData> entityMap, ::NPCCrowd::Ability::NPCEntityNativeData& data)

@@ -5,7 +5,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NativeVariable_1_TypeDefinitionIndex = 8782;
+	inline static constexpr unsigned int NativeVariable_1_TypeDefinitionIndex = 8957;
 
 	template <typename T>
 	struct alignas(8) NativeVariable_1

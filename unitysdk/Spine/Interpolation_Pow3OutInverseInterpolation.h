@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Spine/Interpolation.h"
 
-#define SPINE_INTERPOLATION_POW3OUTINVERSEINTERPOLATION_APPLY_OFFSET UNITYSDK_OFFSET(0x1F55FC40)
-#define SPINE_INTERPOLATION_POW3OUTINVERSEINTERPOLATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F55FBE0)
+#define SPINE_INTERPOLATION_POW3OUTINVERSEINTERPOLATION_APPLY_OFFSET UNITYSDK_OFFSET(0x20C52470)
+#define SPINE_INTERPOLATION_POW3OUTINVERSEINTERPOLATION__CTOR_OFFSET UNITYSDK_OFFSET(0x20C52410)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Interpolation_Pow3OutInverseInterpolation_TypeDefinitionIndex = 33012;
+	inline static constexpr unsigned int Interpolation_Pow3OutInverseInterpolation_TypeDefinitionIndex = 33920;
 
 	class Interpolation_Pow3OutInverseInterpolation : public ::Spine::Interpolation
 	{

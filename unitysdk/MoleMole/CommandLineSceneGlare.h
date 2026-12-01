@@ -4,13 +4,13 @@
 
 namespace MoleMole { class SceneGlareProfileContext; }
 
-#define MOLEMOLE_COMMANDLINESCENEGLARE_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x192838A0)
-#define MOLEMOLE_COMMANDLINESCENEGLARE_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x192839B0)
-#define MOLEMOLE_COMMANDLINESCENEGLARE__CTOR_OFFSET UNITYSDK_OFFSET(0x19283970)
+#define MOLEMOLE_COMMANDLINESCENEGLARE_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x16C011B0)
+#define MOLEMOLE_COMMANDLINESCENEGLARE_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x16C012C0)
+#define MOLEMOLE_COMMANDLINESCENEGLARE__CTOR_OFFSET UNITYSDK_OFFSET(0x16C01280)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineSceneGlare_TypeDefinitionIndex = 81347;
+	inline static constexpr unsigned int CommandLineSceneGlare_TypeDefinitionIndex = 53041;
 
 	class CommandLineSceneGlare
 	{
@@ -22,14 +22,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESCENEGLARE__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineSceneGlare* ALEKEEINDAO(::MoleMole::SceneGlareProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineSceneGlare* ICBKMNGPBJL(::MoleMole::SceneGlareProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineSceneGlare*(*)(::PVOID, ::MoleMole::SceneGlareProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESCENEGLARE_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineSceneGlare*(*)(::PVOID, ::MoleMole::SceneGlareProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESCENEGLARE_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::SceneGlareProfileContext* PMKOMFHNKOE(::MoleMole::SceneGlareProfileContext* LJBPECKCCEA)
+		::MoleMole::SceneGlareProfileContext* PEPACCOCMBP(::MoleMole::SceneGlareProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::SceneGlareProfileContext*(*)(::PVOID, ::MoleMole::SceneGlareProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESCENEGLARE_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::SceneGlareProfileContext*(*)(::PVOID, ::MoleMole::SceneGlareProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESCENEGLARE_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

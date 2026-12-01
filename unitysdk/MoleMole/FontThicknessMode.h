@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FontThicknessMode_TypeDefinitionIndex = 42414;
+	inline static constexpr unsigned int FontThicknessMode_TypeDefinitionIndex = 39930;
 
 	enum class FontThicknessMode : ::System::Int32
 	{
-		Thick = 2,
 		None = 0,
 		Recommend = 1,
 		Thin = 3,
+		Thick = 2,
 	};
 }

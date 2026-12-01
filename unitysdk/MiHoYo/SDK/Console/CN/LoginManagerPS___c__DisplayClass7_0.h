@@ -5,18 +5,18 @@
 namespace MiHoYo::SDK { class NetworkResponseModel; }
 namespace MiHoYo::SDK::Console::CN { class LoginManagerPS; }
 
-#define MIHOYO_SDK_CONSOLE_CN_LOGINMANAGERPS___C__DISPLAYCLASS7_0__CHECKAGREEMENT_B__0_OFFSET UNITYSDK_OFFSET(0x1D124A80)
-#define MIHOYO_SDK_CONSOLE_CN_LOGINMANAGERPS___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D124A70)
+#define MIHOYO_SDK_CONSOLE_CN_LOGINMANAGERPS___C__DISPLAYCLASS7_0__CHECKAGREEMENT_B__0_OFFSET UNITYSDK_OFFSET(0x1E6A6FE0)
+#define MIHOYO_SDK_CONSOLE_CN_LOGINMANAGERPS___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6A6FD0)
 
 namespace MiHoYo::SDK::Console::CN
 {
-	inline static constexpr unsigned int LoginManagerPS___c__DisplayClass7_0_TypeDefinitionIndex = 20415;
+	inline static constexpr unsigned int LoginManagerPS___c__DisplayClass7_0_TypeDefinitionIndex = 21017;
 
 	class LoginManagerPS___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::Console::CN::LoginManagerPS* __4__this; // 0x10
-		::MiHoYo::SDK::NetworkResponseModel* response; // 0x18
+		::MiHoYo::SDK::NetworkResponseModel* response; // 0x10
+		::MiHoYo::SDK::Console::CN::LoginManagerPS* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

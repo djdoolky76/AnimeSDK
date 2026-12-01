@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int ILogger_TypeDefinitionIndex = 6552;
+	inline static constexpr unsigned int ILogger_TypeDefinitionIndex = 6555;
 
 	class ILogger
 	{

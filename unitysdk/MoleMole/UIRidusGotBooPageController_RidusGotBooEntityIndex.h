@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRidusGotBooPageController_RidusGotBooEntityIndex_TypeDefinitionIndex = 45866;
+	inline static constexpr unsigned int UIRidusGotBooPageController_RidusGotBooEntityIndex_TypeDefinitionIndex = 83602;
 
 	enum class UIRidusGotBooPageController_RidusGotBooEntityIndex : ::System::Int32
 	{
-		NPC = 1,
 		Eous = 0,
+		NPC = 1,
 	};
 }

@@ -4,10 +4,10 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define BIGSCENEGROUPCHALLENGEUTIL___C__DISPLAYCLASS3_0__CHECKTELEPROTANDREGISTERDYNAMICGROUP_B__0_OFFSET UNITYSDK_OFFSET(0x159A6390)
-#define BIGSCENEGROUPCHALLENGEUTIL___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x159A6380)
+#define BIGSCENEGROUPCHALLENGEUTIL___C__DISPLAYCLASS3_0__CHECKTELEPROTANDREGISTERDYNAMICGROUP_B__0_OFFSET UNITYSDK_OFFSET(0x14034760)
+#define BIGSCENEGROUPCHALLENGEUTIL___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14034750)
 
-inline static constexpr unsigned int BigSceneGroupChallengeUtil___c__DisplayClass3_0_TypeDefinitionIndex = 91850;
+inline static constexpr unsigned int BigSceneGroupChallengeUtil___c__DisplayClass3_0_TypeDefinitionIndex = 66515;
 
 class BigSceneGroupChallengeUtil___c__DisplayClass3_0 : public ::System::Object
 {

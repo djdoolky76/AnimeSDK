@@ -8,12 +8,12 @@ namespace MiHoYo::SDK::PC::OS { class XboxPayInfo; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PC_OS_XBOXPAYMENTNETWORKREQUEST_DETECTPAY_OFFSET UNITYSDK_OFFSET(0x1D4AF4E0)
-#define MIHOYO_SDK_PC_OS_XBOXPAYMENTNETWORKREQUEST_RETRIEVETOKEN_OFFSET UNITYSDK_OFFSET(0x1D4AD980)
+#define MIHOYO_SDK_PC_OS_XBOXPAYMENTNETWORKREQUEST_DETECTPAY_OFFSET UNITYSDK_OFFSET(0x1EBA4330)
+#define MIHOYO_SDK_PC_OS_XBOXPAYMENTNETWORKREQUEST_RETRIEVETOKEN_OFFSET UNITYSDK_OFFSET(0x1EBA27E0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxPaymentNetworkRequest_TypeDefinitionIndex = 19991;
+	inline static constexpr unsigned int XboxPaymentNetworkRequest_TypeDefinitionIndex = 20557;
 
 	class XboxPaymentNetworkRequest : public ::System::Object
 	{

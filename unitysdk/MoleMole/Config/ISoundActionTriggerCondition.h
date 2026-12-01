@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ISoundActionTriggerCondition_TypeDefinitionIndex = 81761;
+	inline static constexpr unsigned int ISoundActionTriggerCondition_TypeDefinitionIndex = 67289;
 
 	class ISoundActionTriggerCondition
 	{

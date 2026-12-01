@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SPINE_SLIDERPOSE_GET_MIX_OFFSET UNITYSDK_OFFSET(0x200662D0)
-#define SPINE_SLIDERPOSE_GET_TIME_OFFSET UNITYSDK_OFFSET(0x200662B0)
-#define SPINE_SLIDERPOSE_SET_MIX_OFFSET UNITYSDK_OFFSET(0x200662E0)
-#define SPINE_SLIDERPOSE_SET_OFFSET UNITYSDK_OFFSET(0x20066290)
-#define SPINE_SLIDERPOSE_SET_TIME_OFFSET UNITYSDK_OFFSET(0x200662C0)
-#define SPINE_SLIDERPOSE__CTOR_OFFSET UNITYSDK_OFFSET(0x200662F0)
+#define SPINE_SLIDERPOSE_GET_MIX_OFFSET UNITYSDK_OFFSET(0x217E28E0)
+#define SPINE_SLIDERPOSE_GET_TIME_OFFSET UNITYSDK_OFFSET(0x217E28C0)
+#define SPINE_SLIDERPOSE_SET_MIX_OFFSET UNITYSDK_OFFSET(0x217E28F0)
+#define SPINE_SLIDERPOSE_SET_OFFSET UNITYSDK_OFFSET(0x217E28A0)
+#define SPINE_SLIDERPOSE_SET_TIME_OFFSET UNITYSDK_OFFSET(0x217E28D0)
+#define SPINE_SLIDERPOSE__CTOR_OFFSET UNITYSDK_OFFSET(0x217E2900)
 
 namespace Spine
 {
-	inline static constexpr unsigned int SliderPose_TypeDefinitionIndex = 33068;
+	inline static constexpr unsigned int SliderPose_TypeDefinitionIndex = 33976;
 
 	class SliderPose : public ::System::Object
 	{
 	public:
-		::System::Single time; // 0x10
-		::System::Single mix; // 0x14
+		::System::Single mix; // 0x10
+		::System::Single time; // 0x14
 
 		::System::Void _ctor()
 		{

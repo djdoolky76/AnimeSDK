@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int ICinemachineCamera_TypeDefinitionIndex = 34320;
+	inline static constexpr unsigned int ICinemachineCamera_TypeDefinitionIndex = 35228;
 
 	class ICinemachineCamera
 	{

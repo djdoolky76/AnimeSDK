@@ -4,12 +4,12 @@
 
 namespace System { class Type; }
 
-#define UNITYENGINE_TIMELINE_TIMELINEFRAME___C__DISPLAYCLASS48_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F596900)
-#define UNITYENGINE_TIMELINE_TIMELINEFRAME___C__DISPLAYCLASS48_0__SETCURVEVALUE_B__0_OFFSET UNITYSDK_OFFSET(0x1F596910)
+#define UNITYENGINE_TIMELINE_TIMELINEFRAME___C__DISPLAYCLASS48_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20C80E00)
+#define UNITYENGINE_TIMELINE_TIMELINEFRAME___C__DISPLAYCLASS48_0__SETCURVEVALUE_B__0_OFFSET UNITYSDK_OFFSET(0x20C80E10)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TimelineFrame___c__DisplayClass48_0_TypeDefinitionIndex = 32384;
+	inline static constexpr unsigned int TimelineFrame___c__DisplayClass48_0_TypeDefinitionIndex = 33292;
 
 	class TimelineFrame___c__DisplayClass48_0 : public ::System::Object
 	{

@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BladeIllusionNPCInfo_TypeDefinitionIndex = 74983;
+	inline static constexpr unsigned int BladeIllusionNPCInfo_TypeDefinitionIndex = 42899;
 
 	struct alignas(8) BladeIllusionNPCInfo
 	{

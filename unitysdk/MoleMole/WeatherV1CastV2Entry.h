@@ -6,11 +6,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_WEATHERV1CASTV2ENTRY_FFCPIEDHBDP_OFFSET UNITYSDK_OFFSET(0x71EC80)
+#define MOLEMOLE_WEATHERV1CASTV2ENTRY_PFNHGPFCJCD_OFFSET UNITYSDK_OFFSET(0x816B10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int WeatherV1CastV2Entry_TypeDefinitionIndex = 55240;
+	inline static constexpr unsigned int WeatherV1CastV2Entry_TypeDefinitionIndex = 65685;
 
 	struct alignas(8) WeatherV1CastV2Entry
 	{
@@ -18,9 +18,9 @@ namespace MoleMole
 		::MoleMole::Config::WeatherType weatherType; // 0x14
 		::System::String* castKey; // 0x18
 
-		::System::Boolean FFCPIEDHBDP()
+		::System::Boolean PFNHGPFCJCD()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WEATHERV1CASTV2ENTRY_FFCPIEDHBDP_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WEATHERV1CASTV2ENTRY_PFNHGPFCJCD_OFFSET))(this);
 		}
 	};
 }

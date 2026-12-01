@@ -11,12 +11,12 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_UIYOROZUYACONFIG_GETCOLORCONFIGBYTYPE_OFFSET UNITYSDK_OFFSET(0x11389350)
-#define MOLEMOLE_UIYOROZUYACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11389460)
+#define MOLEMOLE_UIYOROZUYACONFIG_GETCOLORCONFIGBYTYPE_OFFSET UNITYSDK_OFFSET(0x13FB1DB0)
+#define MOLEMOLE_UIYOROZUYACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13FB1EC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaConfig_TypeDefinitionIndex = 70209;
+	inline static constexpr unsigned int UIYorozuyaConfig_TypeDefinitionIndex = 87051;
 
 	class UIYorozuyaConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

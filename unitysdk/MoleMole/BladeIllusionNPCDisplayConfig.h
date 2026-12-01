@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define MOLEMOLE_BLADEILLUSIONNPCDISPLAYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18B7B2C0)
+#define MOLEMOLE_BLADEILLUSIONNPCDISPLAYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18C89220)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BladeIllusionNPCDisplayConfig_TypeDefinitionIndex = 58271;
+	inline static constexpr unsigned int BladeIllusionNPCDisplayConfig_TypeDefinitionIndex = 78446;
 
 	class BladeIllusionNPCDisplayConfig : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

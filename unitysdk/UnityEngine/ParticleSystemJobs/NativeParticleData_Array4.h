@@ -4,7 +4,7 @@
 
 namespace UnityEngine::ParticleSystemJobs
 {
-	inline static constexpr unsigned int NativeParticleData_Array4_TypeDefinitionIndex = 7782;
+	inline static constexpr unsigned int NativeParticleData_Array4_TypeDefinitionIndex = 7789;
 
 	struct alignas(8) NativeParticleData_Array4
 	{

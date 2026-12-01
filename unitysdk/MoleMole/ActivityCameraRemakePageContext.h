@@ -1,34 +1,34 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DJPBMMDAFKB.h"
+#include "unitysdk/LLNNEIJCMLO.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT_GET_ACTIVITYTYPE_OFFSET UNITYSDK_OFFSET(0x11E52A20)
-#define MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT_SET_ACTIVITYTYPE_OFFSET UNITYSDK_OFFSET(0x11E52A30)
-#define MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x11E52A40)
+#define MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT_GET_ACTIVITYTYPE_OFFSET UNITYSDK_OFFSET(0x13620C00)
+#define MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT_SET_ACTIVITYTYPE_OFFSET UNITYSDK_OFFSET(0x13620C10)
+#define MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13620C20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityCameraRemakePageContext_TypeDefinitionIndex = 50638;
+	inline static constexpr unsigned int ActivityCameraRemakePageContext_TypeDefinitionIndex = 44274;
 
 	class ActivityCameraRemakePageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::DJPBMMDAFKB _ActivityType_k__BackingField; // 0x28
+		::LLNNEIJCMLO _ActivityType_k__BackingField; // 0x28
 
-		::System::Void _ctor(::DJPBMMDAFKB activityType)
+		::System::Void _ctor(::LLNNEIJCMLO activityType)
 		{
-			return ((::System::Void(*)(::PVOID, ::DJPBMMDAFKB))((::PBYTE)hIl2Cpp + MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT__CTOR_OFFSET))(this, activityType);
+			return ((::System::Void(*)(::PVOID, ::LLNNEIJCMLO))((::PBYTE)hIl2Cpp + MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT__CTOR_OFFSET))(this, activityType);
 		}
 
-		::DJPBMMDAFKB get_ActivityType()
+		::LLNNEIJCMLO get_ActivityType()
 		{
-			return ((::DJPBMMDAFKB(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT_GET_ACTIVITYTYPE_OFFSET))(this);
+			return ((::LLNNEIJCMLO(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT_GET_ACTIVITYTYPE_OFFSET))(this);
 		}
 
-		::System::Void set_ActivityType(::DJPBMMDAFKB value)
+		::System::Void set_ActivityType(::LLNNEIJCMLO value)
 		{
-			return ((::System::Void(*)(::PVOID, ::DJPBMMDAFKB))((::PBYTE)hIl2Cpp + MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT_SET_ACTIVITYTYPE_OFFSET))(this, value);
+			return ((::System::Void(*)(::PVOID, ::LLNNEIJCMLO))((::PBYTE)hIl2Cpp + MOLEMOLE_ACTIVITYCAMERAREMAKEPAGECONTEXT_SET_ACTIVITYTYPE_OFFSET))(this, value);
 		}
 	};
 }

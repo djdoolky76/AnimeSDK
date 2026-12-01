@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/GraphicSettingProfileContextBase.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/AntialiasingMode.h"
 
-#define MOLEMOLE_ANTIALIASPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18B766D0)
+#define MOLEMOLE_ANTIALIASPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18C7B350)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AntiAliasProfileContext_TypeDefinitionIndex = 70164;
+	inline static constexpr unsigned int AntiAliasProfileContext_TypeDefinitionIndex = 44814;
 
 	class AntiAliasProfileContext : public ::MoleMole::GraphicSettingProfileContextBase
 	{

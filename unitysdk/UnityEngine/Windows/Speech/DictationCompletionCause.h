@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Windows::Speech
 {
-	inline static constexpr unsigned int DictationCompletionCause_TypeDefinitionIndex = 5466;
+	inline static constexpr unsigned int DictationCompletionCause_TypeDefinitionIndex = 5469;
 
 	enum class DictationCompletionCause : ::System::Int32
 	{

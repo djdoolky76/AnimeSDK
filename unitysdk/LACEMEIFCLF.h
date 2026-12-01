@@ -1,0 +1,256 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DLFBAGHOPGE.h"
+#include "unitysdk/AJLCDOCAEBP.h"
+#include "unitysdk/FFMENOHDHLE.h"
+
+class DMGNHBPLJBO;
+class GIGOCLAKDMF;
+class JGBLDDBEOBC;
+class LHGFAMEAMLA;
+class LKJLJBIIJOE;
+namespace System { class Object; }
+namespace System { class String; }
+template <typename T> class GNLPHIKEIML_1;
+template <typename T> class NPJKFCGGJMO_1;
+
+#define LACEMEIFCLF_AIMKOLNLLKC_OFFSET UNITYSDK_OFFSET(0x1B060320)
+#define LACEMEIFCLF_BLCGJEODCKJ_1_OFFSET UNITYSDK_OFFSET(0x1B05F370)
+#define LACEMEIFCLF_BLCGJEODCKJ_OFFSET UNITYSDK_OFFSET(0x1B05F230)
+#define LACEMEIFCLF_BMCBNEAEPEF_OFFSET UNITYSDK_OFFSET(0x1B060350)
+#define LACEMEIFCLF_CBBPNIDAHEP_OFFSET UNITYSDK_OFFSET(0x1B05ED90)
+#define LACEMEIFCLF_CEPAOGEELIO_OFFSET UNITYSDK_OFFSET(0x1B05F6D0)
+#define LACEMEIFCLF_DCLLNLJGPHM_OFFSET UNITYSDK_OFFSET(0x1B05E580)
+#define LACEMEIFCLF_DDBNAKAFHDP_OFFSET UNITYSDK_OFFSET(0x1B060340)
+#define LACEMEIFCLF_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0x1B05E510)
+#define LACEMEIFCLF_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1B05E710)
+#define LACEMEIFCLF_EQUALS_OFFSET UNITYSDK_OFFSET(0x1B05E6B0)
+#define LACEMEIFCLF_FGPNODDOHHM_OFFSET UNITYSDK_OFFSET(0x1B060310)
+#define LACEMEIFCLF_FIELECDBCPJ_OFFSET UNITYSDK_OFFSET(0x1B05F3A0)
+#define LACEMEIFCLF_FNFCPLCMDMD_OFFSET UNITYSDK_OFFSET(0x1B0603A0)
+#define LACEMEIFCLF_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1B05E840)
+#define LACEMEIFCLF_GJAAJMCLLDH_OFFSET UNITYSDK_OFFSET(0x1B05F410)
+#define LACEMEIFCLF_GKNJACACGEL_OFFSET UNITYSDK_OFFSET(0x1B060330)
+#define LACEMEIFCLF_INLFFMJIKHP_OFFSET UNITYSDK_OFFSET(0x1B05E2F0)
+#define LACEMEIFCLF_JHCNDBAICCL_OFFSET UNITYSDK_OFFSET(0x1B05FD70)
+#define LACEMEIFCLF_JPKJBCBPBCH_OFFSET UNITYSDK_OFFSET(0x1B05E2E0)
+#define LACEMEIFCLF_KJAFLGDGIIK_OFFSET UNITYSDK_OFFSET(0x1B060390)
+#define LACEMEIFCLF_KNFHKELBKIO_OFFSET UNITYSDK_OFFSET(0x1B060370)
+#define LACEMEIFCLF_LGNIAPDDPHO_OFFSET UNITYSDK_OFFSET(0x1B05F800)
+#define LACEMEIFCLF_METHOD_21_OFFSET UNITYSDK_OFFSET(0x1B05FD30)
+#define LACEMEIFCLF_MIBMFAMDGHK_OFFSET UNITYSDK_OFFSET(0x1B060360)
+#define LACEMEIFCLF_MJDFHICMDMG_OFFSET UNITYSDK_OFFSET(0x1B05EDC0)
+#define LACEMEIFCLF_MMNBFPKHKPA_OFFSET UNITYSDK_OFFSET(0x1B060380)
+#define LACEMEIFCLF_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x1B05F470)
+#define LACEMEIFCLF_ONGDOJLHKJC_OFFSET UNITYSDK_OFFSET(0x1B05F810)
+#define LACEMEIFCLF_PCACIGABLPF_OFFSET UNITYSDK_OFFSET(0x1B05F460)
+#define LACEMEIFCLF_PNAEPDIJEOJ_OFFSET UNITYSDK_OFFSET(0x1B060300)
+#define LACEMEIFCLF_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1B05ED10)
+#define LACEMEIFCLF__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B05F710)
+#define LACEMEIFCLF__CTOR_OFFSET UNITYSDK_OFFSET(0x1B05E300)
+
+inline static constexpr unsigned int LACEMEIFCLF_TypeDefinitionIndex = 22259;
+
+class LACEMEIFCLF : public ::DLFBAGHOPGE
+{
+public:
+	static ::NPJKFCGGJMO_1<::System::UInt32>** StaticGet_KEDPDOCEBLO()
+	{
+		return (::NPJKFCGGJMO_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(LACEMEIFCLF_TypeDefinitionIndex)->GetStaticField(0x17930);
+	}
+	static ::NPJKFCGGJMO_1<::System::UInt32>** StaticGet_MFDDBAHCIED()
+	{
+		return (::NPJKFCGGJMO_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(LACEMEIFCLF_TypeDefinitionIndex)->GetStaticField(0x17938);
+	}
+	static ::NPJKFCGGJMO_1<::System::UInt32>** StaticGet_IEPCDDPDICF()
+	{
+		return (::NPJKFCGGJMO_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(LACEMEIFCLF_TypeDefinitionIndex)->GetStaticField(0x17940);
+	}
+	static ::JGBLDDBEOBC** StaticGet_AOMOCJBBICJ()
+	{
+		return (::JGBLDDBEOBC**)Il2CppClass::FromTypeDefinitionIndex(LACEMEIFCLF_TypeDefinitionIndex)->GetStaticField(0x17948);
+	}
+	static ::NPJKFCGGJMO_1<::System::UInt32>** StaticGet_GBMFMGLDPJL()
+	{
+		return (::NPJKFCGGJMO_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(LACEMEIFCLF_TypeDefinitionIndex)->GetStaticField(0x17950);
+	}
+	::GNLPHIKEIML_1<::System::UInt32>* BEABKKNHGIF; // 0x20
+	::LKJLJBIIJOE* BAPMFPLBEOI; // 0x28
+	::GNLPHIKEIML_1<::System::UInt32>* KEPIPIAEMDK; // 0x30
+	::GNLPHIKEIML_1<::System::UInt32>* DEPEFHGDDAM; // 0x38
+	::GNLPHIKEIML_1<::System::UInt32>* NLNBFCMMPPB; // 0x40
+	::System::Boolean NCGPPDIGLEG; // 0x48
+	::System::Boolean HCOLNEODGLP; // 0x49
+	::System::Byte _padding0[0x6];
+	::System::Int64 ALFLGKDALGA; // 0x50
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + LACEMEIFCLF__CCTOR_OFFSET))();
+	}
+
+	::System::UInt16 JPKJBCBPBCH()
+	{
+		return ((::System::UInt16(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_JPKJBCBPBCH_OFFSET))(this);
+	}
+
+	::GIGOCLAKDMF* INLFFMJIKHP()
+	{
+		return ((::GIGOCLAKDMF*(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_INLFFMJIKHP_OFFSET))(this);
+	}
+
+	::LACEMEIFCLF* DFKGBHLNJNB()
+	{
+		return ((::LACEMEIFCLF*(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_DFKGBHLNJNB_OFFSET))(this);
+	}
+
+	::System::Boolean Equals(::System::Object* AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + LACEMEIFCLF_EQUALS_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Boolean Equals_1(::LACEMEIFCLF* AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LACEMEIFCLF*))((::PBYTE)hIl2Cpp + LACEMEIFCLF_EQUALS_1_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Int32 GetHashCode()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_GETHASHCODE_OFFSET))(this);
+	}
+
+	::System::String* ToString()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_TOSTRING_OFFSET))(this);
+	}
+
+	::System::Void CBBPNIDAHEP(::DMGNHBPLJBO* KFDENPFLIEI)
+	{
+		return ((::System::Void(*)(::PVOID, ::DMGNHBPLJBO*))((::PBYTE)hIl2Cpp + LACEMEIFCLF_CBBPNIDAHEP_OFFSET))(this, KFDENPFLIEI);
+	}
+
+	::System::Int32 MJDFHICMDMG()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_MJDFHICMDMG_OFFSET))(this);
+	}
+
+	::System::Void BLCGJEODCKJ(::LACEMEIFCLF* AKKLNKEOECJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::LACEMEIFCLF*))((::PBYTE)hIl2Cpp + LACEMEIFCLF_BLCGJEODCKJ_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Void BLCGJEODCKJ_1(::LHGFAMEAMLA* DNDEDPBHDOD)
+	{
+		return ((::System::Void(*)(::PVOID, ::LHGFAMEAMLA*))((::PBYTE)hIl2Cpp + LACEMEIFCLF_BLCGJEODCKJ_1_OFFSET))(this, DNDEDPBHDOD);
+	}
+
+	::System::Void FIELECDBCPJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_FIELECDBCPJ_OFFSET))(this);
+	}
+
+	::System::Void GJAAJMCLLDH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_GJAAJMCLLDH_OFFSET))(this);
+	}
+
+	::System::Void PCACIGABLPF(::System::Boolean HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + LACEMEIFCLF_PCACIGABLPF_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void OCBKAGJIFII()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_OCBKAGJIFII_OFFSET))(this);
+	}
+
+	::System::Void CEPAOGEELIO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_CEPAOGEELIO_OFFSET))(this);
+	}
+
+	::System::Void DCLLNLJGPHM(::LACEMEIFCLF* AKKLNKEOECJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::LACEMEIFCLF*))((::PBYTE)hIl2Cpp + LACEMEIFCLF_DCLLNLJGPHM_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::GNLPHIKEIML_1<::System::UInt32>* LGNIAPDDPHO()
+	{
+		return ((::GNLPHIKEIML_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_LGNIAPDDPHO_OFFSET))(this);
+	}
+
+	::System::Void ONGDOJLHKJC(::AJLCDOCAEBP& KFDENPFLIEI)
+	{
+		return ((::System::Void(*)(::PVOID, ::AJLCDOCAEBP&))((::PBYTE)hIl2Cpp + LACEMEIFCLF_ONGDOJLHKJC_OFFSET))(this, KFDENPFLIEI);
+	}
+
+	static ::LACEMEIFCLF* Method_21()
+	{
+		return ((::LACEMEIFCLF*(*)())((::PBYTE)hIl2Cpp + LACEMEIFCLF_METHOD_21_OFFSET))();
+	}
+
+	::System::Void JHCNDBAICCL(::FFMENOHDHLE& DNDEDPBHDOD)
+	{
+		return ((::System::Void(*)(::PVOID, ::FFMENOHDHLE&))((::PBYTE)hIl2Cpp + LACEMEIFCLF_JHCNDBAICCL_OFFSET))(this, DNDEDPBHDOD);
+	}
+
+	::LKJLJBIIJOE* PNAEPDIJEOJ()
+	{
+		return ((::LKJLJBIIJOE*(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_PNAEPDIJEOJ_OFFSET))(this);
+	}
+
+	::GNLPHIKEIML_1<::System::UInt32>* FGPNODDOHHM()
+	{
+		return ((::GNLPHIKEIML_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_FGPNODDOHHM_OFFSET))(this);
+	}
+
+	::GNLPHIKEIML_1<::System::UInt32>* AIMKOLNLLKC()
+	{
+		return ((::GNLPHIKEIML_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_AIMKOLNLLKC_OFFSET))(this);
+	}
+
+	::System::Void GKNJACACGEL(::System::Int64 HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + LACEMEIFCLF_GKNJACACGEL_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void DDBNAKAFHDP(::System::Boolean HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + LACEMEIFCLF_DDBNAKAFHDP_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::GNLPHIKEIML_1<::System::UInt32>* BMCBNEAEPEF()
+	{
+		return ((::GNLPHIKEIML_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_BMCBNEAEPEF_OFFSET))(this);
+	}
+
+	::System::Void MIBMFAMDGHK(::System::Boolean HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + LACEMEIFCLF_MIBMFAMDGHK_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Boolean KNFHKELBKIO()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_KNFHKELBKIO_OFFSET))(this);
+	}
+
+	::System::Void MMNBFPKHKPA(::LKJLJBIIJOE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::LKJLJBIIJOE*))((::PBYTE)hIl2Cpp + LACEMEIFCLF_MMNBFPKHKPA_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Int64 KJAFLGDGIIK()
+	{
+		return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_KJAFLGDGIIK_OFFSET))(this);
+	}
+
+	::System::Boolean FNFCPLCMDMD()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + LACEMEIFCLF_FNFCPLCMDMD_OFFSET))(this);
+	}
+};

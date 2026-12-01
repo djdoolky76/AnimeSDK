@@ -4,12 +4,12 @@
 
 namespace FlowCanvas { class FlowNode; }
 
-#define FLOWCANVAS_NODES_CALLABLEACTIONNODE_ONREGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1EF5EAB0)
-#define FLOWCANVAS_NODES_CALLABLEACTIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF5EB80)
+#define FLOWCANVAS_NODES_CALLABLEACTIONNODE_ONREGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1FE349E0)
+#define FLOWCANVAS_NODES_CALLABLEACTIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE34AB0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CallableActionNode_TypeDefinitionIndex = 29851;
+	inline static constexpr unsigned int CallableActionNode_TypeDefinitionIndex = 31706;
 
 	class CallableActionNode : public ::FlowCanvas::Nodes::CallableActionNodeBase
 	{

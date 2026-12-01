@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceContextVariableAccessor_1_Accessor_1_TypeDefinitionIndex = 36606;
+	inline static constexpr unsigned int CameraSequenceContextVariableAccessor_1_Accessor_1_TypeDefinitionIndex = 37524;
 
 	template <typename T>
 	class CameraSequenceContextVariableAccessor_1_Accessor_1 : public ::System::Object

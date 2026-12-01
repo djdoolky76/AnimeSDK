@@ -4,12 +4,12 @@
 
 namespace MoleMole { class IVideoPlayer; }
 
-#define MOLEMOLE_CHESSSTATEMACHINE_TEXTURESHEETCONFIGACTION___C__DISPLAYCLASS7_1__CTOR_OFFSET UNITYSDK_OFFSET(0xFFC3E40)
-#define MOLEMOLE_CHESSSTATEMACHINE_TEXTURESHEETCONFIGACTION___C__DISPLAYCLASS7_1__RUN_B__0_OFFSET UNITYSDK_OFFSET(0xFFC3E50)
+#define MOLEMOLE_CHESSSTATEMACHINE_TEXTURESHEETCONFIGACTION___C__DISPLAYCLASS7_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1086C910)
+#define MOLEMOLE_CHESSSTATEMACHINE_TEXTURESHEETCONFIGACTION___C__DISPLAYCLASS7_1__RUN_B__0_OFFSET UNITYSDK_OFFSET(0x1086C920)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int TextureSheetConfigAction___c__DisplayClass7_1_TypeDefinitionIndex = 63240;
+	inline static constexpr unsigned int TextureSheetConfigAction___c__DisplayClass7_1_TypeDefinitionIndex = 39979;
 
 	template <typename T>
 	class TextureSheetConfigAction___c__DisplayClass7_1 : public ::System::Object

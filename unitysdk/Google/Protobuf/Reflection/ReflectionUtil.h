@@ -3,8 +3,8 @@
 #include "unitysdk/Google/Protobuf/Reflection/ReflectionUtil_SampleEnum.h"
 #include "unitysdk/System/Object.h"
 
-class ALCEJNMFHOK;
-class IHNJCJPPBIH;
+class FELMBOMOFOK;
+class JBDPPEEJHEJ;
 namespace Google::Protobuf::Reflection { class ReflectionUtil_IExtensionReflectionHelper; }
 namespace Google::Protobuf::Reflection { class ReflectionUtil_IReflectionHelper; }
 namespace System { class Type; }
@@ -13,32 +13,32 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Reflection { class MethodInfo; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CHECKCANCONVERTENUMFUNCTOINT32FUNC_OFFSET UNITYSDK_OFFSET(0x1FCD9100)
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEACTIONIMESSAGEOBJECT_OFFSET UNITYSDK_OFFSET(0x1FCD9720)
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEACTIONIMESSAGE_OFFSET UNITYSDK_OFFSET(0x1FCD98A0)
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEEXTENSIONHELPER_OFFSET UNITYSDK_OFFSET(0x1FCD9B20)
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEBOOL_OFFSET UNITYSDK_OFFSET(0x1FCD99F0)
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEINT32_OFFSET UNITYSDK_OFFSET(0x1FCD95F0)
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEOBJECT_OFFSET UNITYSDK_OFFSET(0x1FCD92F0)
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_GETREFLECTIONHELPER_OFFSET UNITYSDK_OFFSET(0x1FCD9420)
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_GET_CANCONVERTENUMFUNCTOINT32FUNC_OFFSET UNITYSDK_OFFSET(0x1FCD9E00)
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_TEST_OFFSET UNITYSDK_OFFSET(0x1FCD92E0)
-#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCD8C50)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CHECKCANCONVERTENUMFUNCTOINT32FUNC_OFFSET UNITYSDK_OFFSET(0x210532B0)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEACTIONIMESSAGEOBJECT_OFFSET UNITYSDK_OFFSET(0x210538D0)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEACTIONIMESSAGE_OFFSET UNITYSDK_OFFSET(0x21053A50)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEEXTENSIONHELPER_OFFSET UNITYSDK_OFFSET(0x21053CD0)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEBOOL_OFFSET UNITYSDK_OFFSET(0x21053BA0)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEINT32_OFFSET UNITYSDK_OFFSET(0x210537A0)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEOBJECT_OFFSET UNITYSDK_OFFSET(0x210534A0)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_GETREFLECTIONHELPER_OFFSET UNITYSDK_OFFSET(0x210535D0)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_GET_CANCONVERTENUMFUNCTOINT32FUNC_OFFSET UNITYSDK_OFFSET(0x21053FB0)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_TEST_OFFSET UNITYSDK_OFFSET(0x21053490)
+#define GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL__CCTOR_OFFSET UNITYSDK_OFFSET(0x21052E00)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int ReflectionUtil_TypeDefinitionIndex = 18080;
+	inline static constexpr unsigned int ReflectionUtil_TypeDefinitionIndex = 18766;
 
 	class ReflectionUtil : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Type*>** StaticGet_EmptyTypes()
 		{
-			return (::Il2CppArray<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(ReflectionUtil_TypeDefinitionIndex)->GetStaticField(0x7FF0);
+			return (::Il2CppArray<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(ReflectionUtil_TypeDefinitionIndex)->GetStaticField(0x8210);
 		}
 		static ::System::Boolean* StaticGet__CanConvertEnumFuncToInt32Func_k__BackingField()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ReflectionUtil_TypeDefinitionIndex)->GetStaticField(0x4180);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ReflectionUtil_TypeDefinitionIndex)->GetStaticField(0x4630);
 		}
 
 		static ::System::Void _cctor()
@@ -46,34 +46,34 @@ namespace Google::Protobuf::Reflection
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL__CCTOR_OFFSET))();
 		}
 
-		static ::System::Func_2<::IHNJCJPPBIH*, ::System::Object*>* CreateFuncIMessageObject(::System::Reflection::MethodInfo* method)
+		static ::System::Func_2<::JBDPPEEJHEJ*, ::System::Object*>* CreateFuncIMessageObject(::System::Reflection::MethodInfo* method)
 		{
-			return ((::System::Func_2<::IHNJCJPPBIH*, ::System::Object*>*(*)(::System::Reflection::MethodInfo*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEOBJECT_OFFSET))(method);
+			return ((::System::Func_2<::JBDPPEEJHEJ*, ::System::Object*>*(*)(::System::Reflection::MethodInfo*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEOBJECT_OFFSET))(method);
 		}
 
-		static ::System::Func_2<::IHNJCJPPBIH*, ::System::Int32>* CreateFuncIMessageInt32(::System::Reflection::MethodInfo* method)
+		static ::System::Func_2<::JBDPPEEJHEJ*, ::System::Int32>* CreateFuncIMessageInt32(::System::Reflection::MethodInfo* method)
 		{
-			return ((::System::Func_2<::IHNJCJPPBIH*, ::System::Int32>*(*)(::System::Reflection::MethodInfo*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEINT32_OFFSET))(method);
+			return ((::System::Func_2<::JBDPPEEJHEJ*, ::System::Int32>*(*)(::System::Reflection::MethodInfo*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEINT32_OFFSET))(method);
 		}
 
-		static ::System::Action_2<::IHNJCJPPBIH*, ::System::Object*>* CreateActionIMessageObject(::System::Reflection::MethodInfo* method)
+		static ::System::Action_2<::JBDPPEEJHEJ*, ::System::Object*>* CreateActionIMessageObject(::System::Reflection::MethodInfo* method)
 		{
-			return ((::System::Action_2<::IHNJCJPPBIH*, ::System::Object*>*(*)(::System::Reflection::MethodInfo*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEACTIONIMESSAGEOBJECT_OFFSET))(method);
+			return ((::System::Action_2<::JBDPPEEJHEJ*, ::System::Object*>*(*)(::System::Reflection::MethodInfo*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEACTIONIMESSAGEOBJECT_OFFSET))(method);
 		}
 
-		static ::System::Action_1<::IHNJCJPPBIH*>* CreateActionIMessage(::System::Reflection::MethodInfo* method)
+		static ::System::Action_1<::JBDPPEEJHEJ*>* CreateActionIMessage(::System::Reflection::MethodInfo* method)
 		{
-			return ((::System::Action_1<::IHNJCJPPBIH*>*(*)(::System::Reflection::MethodInfo*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEACTIONIMESSAGE_OFFSET))(method);
+			return ((::System::Action_1<::JBDPPEEJHEJ*>*(*)(::System::Reflection::MethodInfo*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEACTIONIMESSAGE_OFFSET))(method);
 		}
 
-		static ::System::Func_2<::IHNJCJPPBIH*, ::System::Boolean>* CreateFuncIMessageBool(::System::Reflection::MethodInfo* method)
+		static ::System::Func_2<::JBDPPEEJHEJ*, ::System::Boolean>* CreateFuncIMessageBool(::System::Reflection::MethodInfo* method)
 		{
-			return ((::System::Func_2<::IHNJCJPPBIH*, ::System::Boolean>*(*)(::System::Reflection::MethodInfo*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEBOOL_OFFSET))(method);
+			return ((::System::Func_2<::JBDPPEEJHEJ*, ::System::Boolean>*(*)(::System::Reflection::MethodInfo*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEFUNCIMESSAGEBOOL_OFFSET))(method);
 		}
 
-		static ::Google::Protobuf::Reflection::ReflectionUtil_IExtensionReflectionHelper* CreateExtensionHelper(::ALCEJNMFHOK* extension)
+		static ::Google::Protobuf::Reflection::ReflectionUtil_IExtensionReflectionHelper* CreateExtensionHelper(::FELMBOMOFOK* extension)
 		{
-			return ((::Google::Protobuf::Reflection::ReflectionUtil_IExtensionReflectionHelper*(*)(::ALCEJNMFHOK*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEEXTENSIONHELPER_OFFSET))(extension);
+			return ((::Google::Protobuf::Reflection::ReflectionUtil_IExtensionReflectionHelper*(*)(::FELMBOMOFOK*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_REFLECTIONUTIL_CREATEEXTENSIONHELPER_OFFSET))(extension);
 		}
 
 		static ::Google::Protobuf::Reflection::ReflectionUtil_IReflectionHelper* GetReflectionHelper(::System::Type* t1, ::System::Type* t2)

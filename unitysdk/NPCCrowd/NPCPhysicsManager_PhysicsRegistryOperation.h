@@ -3,11 +3,11 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPhysicsManager_PhysicsRegistryOperation_TypeDefinitionIndex = 67734;
+	inline static constexpr unsigned int NPCPhysicsManager_PhysicsRegistryOperation_TypeDefinitionIndex = 53992;
 
 	enum class NPCPhysicsManager_PhysicsRegistryOperation : ::System::Byte
 	{
-		Unregister = 1,
 		Register = 0,
+		Unregister = 1,
 	};
 }

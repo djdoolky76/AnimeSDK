@@ -3,18 +3,18 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int EConditionType_TypeDefinitionIndex = 46207;
+	inline static constexpr unsigned int EConditionType_TypeDefinitionIndex = 43840;
 
 	enum class EConditionType : ::System::Int32
 	{
-		Group = 5,
-		Entity = 4,
-		Not = 6,
-		None = 0,
-		Time = 1,
-		Compare = 2,
 		Activity = 8,
-		SectionOrScene = 7,
 		Default = 3,
+		Group = 5,
+		Not = 6,
+		Entity = 4,
+		None = 0,
+		Compare = 2,
+		SectionOrScene = 7,
+		Time = 1,
 	};
 }

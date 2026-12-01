@@ -6,7 +6,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraDebugDrawLines3D_Line_TypeDefinitionIndex = 36294;
+	inline static constexpr unsigned int CameraDebugDrawLines3D_Line_TypeDefinitionIndex = 37212;
 
 	struct alignas(4) CameraDebugDrawLines3D_Line
 	{

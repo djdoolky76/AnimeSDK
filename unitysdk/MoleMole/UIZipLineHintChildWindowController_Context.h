@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZIPLINEHINTCHILDWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170DC390)
+#define MOLEMOLE_UIZIPLINEHINTCHILDWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193A90E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZipLineHintChildWindowController_Context_TypeDefinitionIndex = 71615;
+	inline static constexpr unsigned int UIZipLineHintChildWindowController_Context_TypeDefinitionIndex = 82950;
 
 	class UIZipLineHintChildWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

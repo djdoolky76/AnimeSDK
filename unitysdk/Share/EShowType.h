@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EShowType_TypeDefinitionIndex = 15714;
+	inline static constexpr unsigned int EShowType_TypeDefinitionIndex = 13766;
 
 	enum class EShowType : ::System::Int16
 	{

@@ -1,27 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HLJOBMIPNEL.h"
+#include "unitysdk/KDKKDAPDKMK.h"
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_QUESTSHOWAREADATA_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x849FF0)
-#define MOLEMOLE_CONFIG_QUESTSHOWAREADATA_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x84A090)
-#define MOLEMOLE_CONFIG_QUESTSHOWAREADATA_FROMFLX_OFFSET UNITYSDK_OFFSET(0x84A000)
-#define MOLEMOLE_CONFIG_QUESTSHOWAREADATA_IAEALJJMOKA_OFFSET UNITYSDK_OFFSET(0x84A120)
-#define MOLEMOLE_CONFIG_QUESTSHOWAREADATA_PDHKICNJNGG_OFFSET UNITYSDK_OFFSET(0x84A0F0)
+#define MOLEMOLE_CONFIG_QUESTSHOWAREADATA_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x8A5640)
+#define MOLEMOLE_CONFIG_QUESTSHOWAREADATA_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x8A5770)
+#define MOLEMOLE_CONFIG_QUESTSHOWAREADATA_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x8A56E0)
+#define MOLEMOLE_CONFIG_QUESTSHOWAREADATA_FROMFLX_OFFSET UNITYSDK_OFFSET(0x8A5650)
+#define MOLEMOLE_CONFIG_QUESTSHOWAREADATA_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x8A5740)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int QuestShowAreaData_TypeDefinitionIndex = 73857;
+	inline static constexpr unsigned int QuestShowAreaData_TypeDefinitionIndex = 85853;
 
 	struct alignas(8) QuestShowAreaData
 	{
-		::HLJOBMIPNEL AreaShapeType; // 0x10
+		::KDKKDAPDKMK AreaShapeType; // 0x10
 		::System::Single RectAreaLength; // 0x14
 		::System::Single RectAreaWidth; // 0x18
 		::System::Single CircleAreaRadius; // 0x1C
@@ -33,29 +33,29 @@ namespace MoleMole::Config
 		::System::Byte _padding0[0x7];
 		::System::String* EffectName; // 0x38
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* NLKHAICJJAL, ::System::String* GLBEOLEENIJ)
+		::System::Void ExposeMember(::MLPHJKCMKPO* JAJDJOIBPFL, ::System::String* AHACOFHLAOL)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QUESTSHOWAREADATA_EXPOSEMEMBER_OFFSET))(this, NLKHAICJJAL, GLBEOLEENIJ);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QUESTSHOWAREADATA_EXPOSEMEMBER_OFFSET))(this, JAJDJOIBPFL, AHACOFHLAOL);
 		}
 
-		::System::Boolean FromFlx(::FlexBuffers::FlxValue HHIJHDFHPOI)
+		::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QUESTSHOWAREADATA_FROMFLX_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QUESTSHOWAREADATA_FROMFLX_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QUESTSHOWAREADATA_FROMBINARY_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QUESTSHOWAREADATA_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 
-		::System::Boolean PDHKICNJNGG(::FlexBuffers::FlxMap HHIJHDFHPOI)
+		::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QUESTSHOWAREADATA_PDHKICNJNGG_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QUESTSHOWAREADATA_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean IAEALJJMOKA(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QUESTSHOWAREADATA_IAEALJJMOKA_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QUESTSHOWAREADATA_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 	};
 }

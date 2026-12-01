@@ -3,7 +3,7 @@
 
 namespace System::Net::Http
 {
-	inline static constexpr unsigned int HttpCompletionOption_TypeDefinitionIndex = 26052;
+	inline static constexpr unsigned int HttpCompletionOption_TypeDefinitionIndex = 26878;
 
 	enum class HttpCompletionOption : ::System::Int32
 	{

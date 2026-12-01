@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace ObservableCollections::Internal
 {
-	inline static constexpr unsigned int FreezedView_2___c__DisplayClass14_0_TypeDefinitionIndex = 28135;
+	inline static constexpr unsigned int FreezedView_2___c__DisplayClass14_0_TypeDefinitionIndex = 29110;
 
 	template <typename T1, typename T2>
 	class FreezedView_2___c__DisplayClass14_0 : public ::System::Object

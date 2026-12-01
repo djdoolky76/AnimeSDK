@@ -3,7 +3,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ITraitTraitsUpdater_TypeDefinitionIndex = 70421;
+	inline static constexpr unsigned int ITraitTraitsUpdater_TypeDefinitionIndex = 66077;
 
 	class ITraitTraitsUpdater
 	{

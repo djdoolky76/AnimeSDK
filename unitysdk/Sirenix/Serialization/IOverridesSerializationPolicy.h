@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int IOverridesSerializationPolicy_TypeDefinitionIndex = 7621;
+	inline static constexpr unsigned int IOverridesSerializationPolicy_TypeDefinitionIndex = 7626;
 
 	class IOverridesSerializationPolicy
 	{

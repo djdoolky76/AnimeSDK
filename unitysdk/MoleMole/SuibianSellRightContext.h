@@ -4,11 +4,11 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_SUIBIANSELLRIGHTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x162F5120)
+#define MOLEMOLE_SUIBIANSELLRIGHTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B77C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SuibianSellRightContext_TypeDefinitionIndex = 47394;
+	inline static constexpr unsigned int SuibianSellRightContext_TypeDefinitionIndex = 83070;
 
 	class SuibianSellRightContext : public ::MoleMole::UIControllerContextBase
 	{

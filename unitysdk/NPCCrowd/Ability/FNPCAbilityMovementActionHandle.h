@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int FNPCAbilityMovementActionHandle_TypeDefinitionIndex = 43271;
+	inline static constexpr unsigned int FNPCAbilityMovementActionHandle_TypeDefinitionIndex = 52392;
 
 	struct alignas(4) FNPCAbilityMovementActionHandle
 	{

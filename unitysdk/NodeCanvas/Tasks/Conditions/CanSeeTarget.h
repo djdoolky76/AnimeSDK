@@ -7,24 +7,24 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_TASKS_CONDITIONS_CANSEETARGET_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EF58A00)
-#define NODECANVAS_TASKS_CONDITIONS_CANSEETARGET_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1EF58A40)
-#define NODECANVAS_TASKS_CONDITIONS_CANSEETARGET_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x1EF591D0)
-#define NODECANVAS_TASKS_CONDITIONS_CANSEETARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF59B30)
+#define NODECANVAS_TASKS_CONDITIONS_CANSEETARGET_GET_INFO_OFFSET UNITYSDK_OFFSET(0x206193A0)
+#define NODECANVAS_TASKS_CONDITIONS_CANSEETARGET_ONCHECK_OFFSET UNITYSDK_OFFSET(0x206193E0)
+#define NODECANVAS_TASKS_CONDITIONS_CANSEETARGET_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x20619B70)
+#define NODECANVAS_TASKS_CONDITIONS_CANSEETARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x2061A4D0)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CanSeeTarget_TypeDefinitionIndex = 30298;
+	inline static constexpr unsigned int CanSeeTarget_TypeDefinitionIndex = 30253;
 
 	class CanSeeTarget
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* viewAngle; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* awarnessDistance; // 0x60
 		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::GameObject*>* target; // 0x68
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* maxDistance; // 0x70
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* awarnessDistance; // 0x78
-		::UnityEngine::RaycastHit hit; // 0x80
-		::UnityEngine::Vector3 offset; // 0xB4
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* viewAngle; // 0x70
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* maxDistance; // 0x78
+		::UnityEngine::Vector3 offset; // 0x80
+		::UnityEngine::RaycastHit hit; // 0x8C
 
 		::System::Void _ctor()
 		{

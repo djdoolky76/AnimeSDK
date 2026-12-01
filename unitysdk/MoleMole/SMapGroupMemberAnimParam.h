@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SMapGroupMemberAnimParam_TypeDefinitionIndex = 80814;
+	inline static constexpr unsigned int SMapGroupMemberAnimParam_TypeDefinitionIndex = 53065;
 
 	struct alignas(8) SMapGroupMemberAnimParam
 	{

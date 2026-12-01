@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SQLITE_NOTNULLATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECEFF00)
+#define SQLITE_NOTNULLATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20469DB0)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int NotNullAttribute_TypeDefinitionIndex = 37050;
+	inline static constexpr unsigned int NotNullAttribute_TypeDefinitionIndex = 37968;
 
 	class NotNullAttribute : public ::System::Attribute
 	{

@@ -4,26 +4,26 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_GROUPATTRIBUTE_GET_PATHISABSOLUTE_OFFSET UNITYSDK_OFFSET(0x1ED5E9C0)
-#define FLUFFYUNDERWARE_DEVTOOLS_GROUPATTRIBUTE_GET_PATH_OFFSET UNITYSDK_OFFSET(0x1ED5E910)
-#define FLUFFYUNDERWARE_DEVTOOLS_GROUPATTRIBUTE_SET_PATHISABSOLUTE_OFFSET UNITYSDK_OFFSET(0x1ED5E9D0)
-#define FLUFFYUNDERWARE_DEVTOOLS_GROUPATTRIBUTE_SET_PATH_OFFSET UNITYSDK_OFFSET(0x1ED5E920)
-#define FLUFFYUNDERWARE_DEVTOOLS_GROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED52140)
+#define FLUFFYUNDERWARE_DEVTOOLS_GROUPATTRIBUTE_GET_PATHISABSOLUTE_OFFSET UNITYSDK_OFFSET(0x204D7BA0)
+#define FLUFFYUNDERWARE_DEVTOOLS_GROUPATTRIBUTE_GET_PATH_OFFSET UNITYSDK_OFFSET(0x204D7AF0)
+#define FLUFFYUNDERWARE_DEVTOOLS_GROUPATTRIBUTE_SET_PATHISABSOLUTE_OFFSET UNITYSDK_OFFSET(0x204D7BB0)
+#define FLUFFYUNDERWARE_DEVTOOLS_GROUPATTRIBUTE_SET_PATH_OFFSET UNITYSDK_OFFSET(0x204D7B00)
+#define FLUFFYUNDERWARE_DEVTOOLS_GROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204CB320)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int GroupAttribute_TypeDefinitionIndex = 28355;
+	inline static constexpr unsigned int GroupAttribute_TypeDefinitionIndex = 29251;
 
 	class GroupAttribute : public ::FluffyUnderware::DevTools::DTAttribute
 	{
 	public:
-		::System::String* mPath; // 0x20
-		::System::String* Label; // 0x28
-		::System::String* HelpURL; // 0x30
-		::System::String* Tooltip; // 0x38
-		::System::Boolean Invisible; // 0x40
+		::System::String* Tooltip; // 0x20
+		::System::String* mPath; // 0x28
+		::System::String* Label; // 0x30
+		::System::String* HelpURL; // 0x38
+		::System::Boolean Expanded; // 0x40
 		::System::Boolean _PathIsAbsolute_k__BackingField; // 0x41
-		::System::Boolean Expanded; // 0x42
+		::System::Boolean Invisible; // 0x42
 
 		::System::Void _ctor(::System::String* pathAndName)
 		{

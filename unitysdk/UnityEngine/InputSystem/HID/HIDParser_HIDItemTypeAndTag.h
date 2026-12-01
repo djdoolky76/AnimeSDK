@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::HID
 {
-	inline static constexpr unsigned int HIDParser_HIDItemTypeAndTag_TypeDefinitionIndex = 31872;
+	inline static constexpr unsigned int HIDParser_HIDItemTypeAndTag_TypeDefinitionIndex = 32780;
 
 	enum class HIDParser_HIDItemTypeAndTag : ::System::Int32
 	{

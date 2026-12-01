@@ -6,7 +6,7 @@ namespace System::Buffers { template <typename T> class ArrayPool_1_1036FF0C6A51
 
 namespace System::Buffers
 {
-	inline static constexpr unsigned int ArrayPool_1_1036FF0C6A510415_TypeDefinitionIndex = 6531;
+	inline static constexpr unsigned int ArrayPool_1_1036FF0C6A510415_TypeDefinitionIndex = 6534;
 
 	template <typename T>
 	class ArrayPool_1_1036FF0C6A510415 : public ::System::Object

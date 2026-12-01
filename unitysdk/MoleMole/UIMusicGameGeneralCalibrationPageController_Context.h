@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HNKFDFJGKEO.h"
+#include "unitysdk/IIAGBJINLHC.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIMUSICGAMEGENERALCALIBRATIONPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1675D580)
+#define MOLEMOLE_UIMUSICGAMEGENERALCALIBRATIONPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18971520)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMusicGameGeneralCalibrationPageController_Context_TypeDefinitionIndex = 71656;
+	inline static constexpr unsigned int UIMusicGameGeneralCalibrationPageController_Context_TypeDefinitionIndex = 55458;
 
 	class UIMusicGameGeneralCalibrationPageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::HNKFDFJGKEO source; // 0x28
+		::IIAGBJINLHC source; // 0x28
 
 		::System::Void _ctor()
 		{

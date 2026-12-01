@@ -2,20 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NPCCrowd/AI/SpawnPoint.h"
 
-#define NPCCROWD_AI_SPAWNCONFIGFORATTRACTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x172C28E0)
+#define NPCCROWD_AI_SPAWNCONFIGFORATTRACTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1088C580)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int SpawnConfigForAttractor_TypeDefinitionIndex = 81280;
+	inline static constexpr unsigned int SpawnConfigForAttractor_TypeDefinitionIndex = 90654;
 
 	class SpawnConfigForAttractor : public ::NPCCrowd::AI::SpawnPoint
 	{
 	public:
-		::System::Int32 npcCommonTagID; // 0x40
-		::System::Boolean useNpcSub; // 0x44
+		::System::Int32 slotIndex; // 0x40
+		::System::Int32 npcSubID; // 0x44
+		::System::Int32 npcCommonTagID; // 0x48
+		::System::Boolean useNpcSub; // 0x4C
 		::System::Byte _padding0[0x3];
-		::System::Int32 npcSubID; // 0x48
-		::System::Int32 attractorHandler; // 0x4C
+		::System::Int32 attractorHandler; // 0x50
 
 		::System::Void _ctor()
 		{

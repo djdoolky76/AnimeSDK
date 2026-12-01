@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_BABELTOWER_GETCURFLOORINDEX_INVOKE_OFFSET UNITYSDK_OFFSET(0x1245D760)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_BABELTOWER_GETCURFLOORINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1245D890)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_BABELTOWER_GETCURFLOORINDEX_INVOKE_OFFSET UNITYSDK_OFFSET(0x147D5A30)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_BABELTOWER_GETCURFLOORINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x147D5B60)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_BabelTower_GetCurFloorIndex_TypeDefinitionIndex = 71595;
+	inline static constexpr unsigned int LD_BabelTower_GetCurFloorIndex_TypeDefinitionIndex = 73170;
 
 	class LD_BabelTower_GetCurFloorIndex
 	{

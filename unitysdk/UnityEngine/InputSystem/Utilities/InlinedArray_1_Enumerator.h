@@ -5,7 +5,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int InlinedArray_1_Enumerator_TypeDefinitionIndex = 32117;
+	inline static constexpr unsigned int InlinedArray_1_Enumerator_TypeDefinitionIndex = 33025;
 
 	template <typename T>
 	struct alignas(8) InlinedArray_1_Enumerator

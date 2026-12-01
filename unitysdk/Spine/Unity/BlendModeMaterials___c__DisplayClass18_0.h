@@ -5,12 +5,12 @@
 namespace Spine { class AtlasRegion; }
 namespace Spine::Unity { class BlendModeMaterials_ReplacementMaterial; }
 
-#define SPINE_UNITY_BLENDMODEMATERIALS___C__DISPLAYCLASS18_0__CREATEFORREGION_B__0_OFFSET UNITYSDK_OFFSET(0x1FF43630)
-#define SPINE_UNITY_BLENDMODEMATERIALS___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF43620)
+#define SPINE_UNITY_BLENDMODEMATERIALS___C__DISPLAYCLASS18_0__CREATEFORREGION_B__0_OFFSET UNITYSDK_OFFSET(0x216B0F10)
+#define SPINE_UNITY_BLENDMODEMATERIALS___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x216B0F00)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int BlendModeMaterials___c__DisplayClass18_0_TypeDefinitionIndex = 38101;
+	inline static constexpr unsigned int BlendModeMaterials___c__DisplayClass18_0_TypeDefinitionIndex = 39021;
 
 	class BlendModeMaterials___c__DisplayClass18_0 : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 
 namespace MoleMole { class ConfigDigibooEffect_EffectActionContext; }
 
-#define MOLEMOLE_UIDIGIBOOSPINEWIDGETCONTROLLER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x191AC0C0)
+#define MOLEMOLE_UIDIGIBOOSPINEWIDGETCONTROLLER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B254170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDigibooSpineWidgetController___c__DisplayClass33_0_TypeDefinitionIndex = 87514;
+	inline static constexpr unsigned int UIDigibooSpineWidgetController___c__DisplayClass33_0_TypeDefinitionIndex = 54572;
 
 	class UIDigibooSpineWidgetController___c__DisplayClass33_0 : public ::System::Object
 	{

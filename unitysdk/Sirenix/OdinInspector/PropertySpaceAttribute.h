@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_PROPERTYSPACEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB816D0)
-#define SIRENIX_ODININSPECTOR_PROPERTYSPACEATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1FB816E0)
-#define SIRENIX_ODININSPECTOR_PROPERTYSPACEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB816C0)
+#define SIRENIX_ODININSPECTOR_PROPERTYSPACEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212DADC0)
+#define SIRENIX_ODININSPECTOR_PROPERTYSPACEATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x212DADD0)
+#define SIRENIX_ODININSPECTOR_PROPERTYSPACEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DADB0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int PropertySpaceAttribute_TypeDefinitionIndex = 7355;
+	inline static constexpr unsigned int PropertySpaceAttribute_TypeDefinitionIndex = 7360;
 
 	class PropertySpaceAttribute : public ::System::Attribute
 	{
 	public:
-		::System::Single SpaceBefore; // 0x10
-		::System::Single SpaceAfter; // 0x14
+		::System::Single SpaceAfter; // 0x10
+		::System::Single SpaceBefore; // 0x14
 
 		::System::Void _ctor()
 		{

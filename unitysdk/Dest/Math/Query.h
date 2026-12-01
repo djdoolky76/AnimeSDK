@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DEST_MATH_QUERY_SORT_1_OFFSET UNITYSDK_OFFSET(0x1FFBFD30)
-#define DEST_MATH_QUERY_SORT_2_OFFSET UNITYSDK_OFFSET(0x1FFBFDA0)
-#define DEST_MATH_QUERY_SORT_OFFSET UNITYSDK_OFFSET(0x1FFBFD10)
-#define DEST_MATH_QUERY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFBFD00)
+#define DEST_MATH_QUERY_SORT_1_OFFSET UNITYSDK_OFFSET(0x21737200)
+#define DEST_MATH_QUERY_SORT_2_OFFSET UNITYSDK_OFFSET(0x21737270)
+#define DEST_MATH_QUERY_SORT_OFFSET UNITYSDK_OFFSET(0x217371E0)
+#define DEST_MATH_QUERY__CTOR_OFFSET UNITYSDK_OFFSET(0x217371D0)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Query_TypeDefinitionIndex = 35021;
+	inline static constexpr unsigned int Query_TypeDefinitionIndex = 35929;
 
 	class Query : public ::System::Object
 	{

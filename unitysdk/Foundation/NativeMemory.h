@@ -10,30 +10,30 @@
 namespace System::Collections::Generic { template <typename T> class Comparer_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_NATIVEMEMORY_ALLOCATESTORAGE_OFFSET UNITYSDK_OFFSET(0x1FFA8DD0)
-#define FOUNDATION_NATIVEMEMORY_CREATE_OFFSET UNITYSDK_OFFSET(0x1FFA8C00)
-#define FOUNDATION_NATIVEMEMORY_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1FFA91D0)
-#define FOUNDATION_NATIVEMEMORY_RESOLVEREQUESTBYBINARYSEARCH_OFFSET UNITYSDK_OFFSET(0x1FFA93B0)
-#define FOUNDATION_NATIVEMEMORY_RESOLVEREQUESTSEQUENTIAL_OFFSET UNITYSDK_OFFSET(0x1FFA92F0)
-#define FOUNDATION_NATIVEMEMORY_RESOLVEREQUEST_OFFSET UNITYSDK_OFFSET(0x1FFA9220)
-#define FOUNDATION_NATIVEMEMORY_RESOLVE_1_OFFSET UNITYSDK_OFFSET(0x1FFA8F90)
-#define FOUNDATION_NATIVEMEMORY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFA9550)
-#define FOUNDATION_NATIVEMEMORY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA8C80)
+#define FOUNDATION_NATIVEMEMORY_ALLOCATESTORAGE_OFFSET UNITYSDK_OFFSET(0x21721B70)
+#define FOUNDATION_NATIVEMEMORY_CREATE_OFFSET UNITYSDK_OFFSET(0x217219A0)
+#define FOUNDATION_NATIVEMEMORY_DISPOSE_OFFSET UNITYSDK_OFFSET(0x21721F70)
+#define FOUNDATION_NATIVEMEMORY_RESOLVEREQUESTBYBINARYSEARCH_OFFSET UNITYSDK_OFFSET(0x21722150)
+#define FOUNDATION_NATIVEMEMORY_RESOLVEREQUESTSEQUENTIAL_OFFSET UNITYSDK_OFFSET(0x21722090)
+#define FOUNDATION_NATIVEMEMORY_RESOLVEREQUEST_OFFSET UNITYSDK_OFFSET(0x21721FC0)
+#define FOUNDATION_NATIVEMEMORY_RESOLVE_1_OFFSET UNITYSDK_OFFSET(0x21721D30)
+#define FOUNDATION_NATIVEMEMORY__CCTOR_OFFSET UNITYSDK_OFFSET(0x217222F0)
+#define FOUNDATION_NATIVEMEMORY__CTOR_OFFSET UNITYSDK_OFFSET(0x21721A20)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NativeMemory_TypeDefinitionIndex = 8961;
+	inline static constexpr unsigned int NativeMemory_TypeDefinitionIndex = 8799;
 
 	class NativeMemory : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Comparer_1<::Foundation::NativeMemoryRequest>** StaticGet_RequestComparer()
 		{
-			return (::System::Collections::Generic::Comparer_1<::Foundation::NativeMemoryRequest>**)Il2CppClass::FromTypeDefinitionIndex(NativeMemory_TypeDefinitionIndex)->GetStaticField(0x75E0);
+			return (::System::Collections::Generic::Comparer_1<::Foundation::NativeMemoryRequest>**)Il2CppClass::FromTypeDefinitionIndex(NativeMemory_TypeDefinitionIndex)->GetStaticField(0x7620);
 		}
 		static ::System::Collections::Generic::Comparer_1<::Foundation::NativeMemoryAllocation>** StaticGet_InstanceComparer()
 		{
-			return (::System::Collections::Generic::Comparer_1<::Foundation::NativeMemoryAllocation>**)Il2CppClass::FromTypeDefinitionIndex(NativeMemory_TypeDefinitionIndex)->GetStaticField(0x75E8);
+			return (::System::Collections::Generic::Comparer_1<::Foundation::NativeMemoryAllocation>**)Il2CppClass::FromTypeDefinitionIndex(NativeMemory_TypeDefinitionIndex)->GetStaticField(0x7628);
 		}
 		::Il2CppArray<::Foundation::NativeMemoryAllocation>* _instances; // 0x10
 		::Unity::Collections::NativeArray_1<::System::Byte> _storage; // 0x18

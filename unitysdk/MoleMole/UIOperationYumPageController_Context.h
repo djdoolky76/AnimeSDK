@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_UIOPERATIONYUMPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1905FCD0)
+#define MOLEMOLE_UIOPERATIONYUMPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1867A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOperationYumPageController_Context_TypeDefinitionIndex = 89409;
+	inline static constexpr unsigned int UIOperationYumPageController_Context_TypeDefinitionIndex = 72607;
 
 	class UIOperationYumPageController_Context : public ::MoleMole::UIControllerContextBase
 	{

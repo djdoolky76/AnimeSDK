@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int IGraphElement_TypeDefinitionIndex = 30560;
+	inline static constexpr unsigned int IGraphElement_TypeDefinitionIndex = 31572;
 
 	class IGraphElement
 	{

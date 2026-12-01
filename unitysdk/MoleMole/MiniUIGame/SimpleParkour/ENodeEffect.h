@@ -3,12 +3,12 @@
 
 namespace MoleMole::MiniUIGame::SimpleParkour
 {
-	inline static constexpr unsigned int ENodeEffect_TypeDefinitionIndex = 52184;
+	inline static constexpr unsigned int ENodeEffect_TypeDefinitionIndex = 68843;
 
 	enum class ENodeEffect : ::System::Int32
 	{
-		FadeOut = 2,
-		FadeIn = 1,
 		None = 0,
+		FadeIn = 1,
+		FadeOut = 2,
 	};
 }

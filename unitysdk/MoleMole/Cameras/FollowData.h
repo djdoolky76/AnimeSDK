@@ -5,7 +5,7 @@
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int FollowData_TypeDefinitionIndex = 62361;
+	inline static constexpr unsigned int FollowData_TypeDefinitionIndex = 42586;
 
 	struct alignas(4) FollowData
 	{

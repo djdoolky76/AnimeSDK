@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/StructOpsTraitsBase.h"
 
-#define NPCCROWD_ABILITY_STATETREECROWDCONDITIONBASE_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0xEE856B0)
-#define NPCCROWD_ABILITY_STATETREECROWDCONDITIONBASE_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0xEE856C0)
+#define NPCCROWD_ABILITY_STATETREECROWDCONDITIONBASE_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x11F28EC0)
+#define NPCCROWD_ABILITY_STATETREECROWDCONDITIONBASE_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x11F28ED0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int StateTreeCrowdConditionBase_StructOpsTypeTraits_TypeDefinitionIndex = 43508;
+	inline static constexpr unsigned int StateTreeCrowdConditionBase_StructOpsTypeTraits_TypeDefinitionIndex = 67538;
 
 	class StateTreeCrowdConditionBase_StructOpsTypeTraits : public ::UnrealTypes::StructOpsTraitsBase
 	{

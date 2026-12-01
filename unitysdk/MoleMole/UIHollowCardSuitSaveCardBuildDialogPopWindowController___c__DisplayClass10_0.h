@@ -5,18 +5,18 @@
 namespace MoleMole { class UIHollowCardSuitSaveCardBuildDialogPopWindowController; }
 namespace UnityEngine::UI::Extension { class UITabButton; }
 
-#define MOLEMOLE_UIHOLLOWCARDSUITSAVECARDBUILDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18E6D440)
-#define MOLEMOLE_UIHOLLOWCARDSUITSAVECARDBUILDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS10_0__REFRESHTABSDATA_B__0_OFFSET UNITYSDK_OFFSET(0x18E6D450)
+#define MOLEMOLE_UIHOLLOWCARDSUITSAVECARDBUILDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0A7CC0)
+#define MOLEMOLE_UIHOLLOWCARDSUITSAVECARDBUILDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS10_0__REFRESHTABSDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1C0A7CD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCardSuitSaveCardBuildDialogPopWindowController___c__DisplayClass10_0_TypeDefinitionIndex = 65836;
+	inline static constexpr unsigned int UIHollowCardSuitSaveCardBuildDialogPopWindowController___c__DisplayClass10_0_TypeDefinitionIndex = 75734;
 
 	class UIHollowCardSuitSaveCardBuildDialogPopWindowController___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::UI::Extension::UITabButton* tab; // 0x10
-		::MoleMole::UIHollowCardSuitSaveCardBuildDialogPopWindowController* __4__this; // 0x18
+		::MoleMole::UIHollowCardSuitSaveCardBuildDialogPopWindowController* __4__this; // 0x10
+		::UnityEngine::UI::Extension::UITabButton* tab; // 0x18
 
 		::System::Void _ctor()
 		{

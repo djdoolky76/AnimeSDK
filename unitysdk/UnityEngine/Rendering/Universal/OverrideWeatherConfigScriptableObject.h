@@ -14,12 +14,12 @@ namespace UnityEngine::Rendering::Universal::WeatherSystem { class GIConfig; }
 namespace UnityEngine::Rendering::Universal::WeatherSystem { class MainLightConfig; }
 namespace UnityEngine::Rendering::Universal::WeatherSystem { class VolumetricFogConfig; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDEWEATHERCONFIGSCRIPTABLEOBJECT_APPLY_OFFSET UNITYSDK_OFFSET(0x1E15EF00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDEWEATHERCONFIGSCRIPTABLEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E160A40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDEWEATHERCONFIGSCRIPTABLEOBJECT_APPLY_OFFSET UNITYSDK_OFFSET(0x1F6C9BD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDEWEATHERCONFIGSCRIPTABLEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6CB710)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int OverrideWeatherConfigScriptableObject_TypeDefinitionIndex = 26982;
+	inline static constexpr unsigned int OverrideWeatherConfigScriptableObject_TypeDefinitionIndex = 27417;
 
 	class OverrideWeatherConfigScriptableObject : public ::UnityEngine::ScriptableObject
 	{

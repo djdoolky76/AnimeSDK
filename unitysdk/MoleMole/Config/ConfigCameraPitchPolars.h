@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigCameraPitchPolar; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGCAMERAPITCHPOLARS__CTOR_OFFSET UNITYSDK_OFFSET(0x190968E0)
+#define MOLEMOLE_CONFIG_CONFIGCAMERAPITCHPOLARS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8813E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCameraPitchPolars_TypeDefinitionIndex = 49060;
+	inline static constexpr unsigned int ConfigCameraPitchPolars_TypeDefinitionIndex = 69684;
 
 	class ConfigCameraPitchPolars : public ::Foundation::MihoyoSerializedScriptableObject
 	{

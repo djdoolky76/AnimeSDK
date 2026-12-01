@@ -1,24 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GCPCJLCCGDG.h"
+#include "unitysdk/ADBHNHNJCDN.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class UIBabeltowerList03WidgetController; }
 
-#define MOLEMOLE_UIBABELTOWERLIST03WIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19652600)
-#define MOLEMOLE_UIBABELTOWERLIST03WIDGETCONTROLLER___C__DISPLAYCLASS13_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x19652610)
-#define MOLEMOLE_UIBABELTOWERLIST03WIDGETCONTROLLER___C__DISPLAYCLASS13_0__REFRESHVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x19652680)
+#define MOLEMOLE_UIBABELTOWERLIST03WIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4339E0)
+#define MOLEMOLE_UIBABELTOWERLIST03WIDGETCONTROLLER___C__DISPLAYCLASS13_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1C4339F0)
+#define MOLEMOLE_UIBABELTOWERLIST03WIDGETCONTROLLER___C__DISPLAYCLASS13_0__REFRESHVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1C433A60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabeltowerList03WidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 91228;
+	inline static constexpr unsigned int UIBabeltowerList03WidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 40066;
 
 	class UIBabeltowerList03WidgetController___c__DisplayClass13_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIBabeltowerList03WidgetController* __4__this; // 0x10
 		::System::Int32 index; // 0x18
-		::GCPCJLCCGDG data; // 0x1C
+		::ADBHNHNJCDN data; // 0x1C
 
 		::System::Void _ctor()
 		{

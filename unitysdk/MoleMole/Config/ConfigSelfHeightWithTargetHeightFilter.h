@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BBDGELOKMMC.h"
+#include "unitysdk/BBMIPIHMHPO.h"
 #include "unitysdk/MoleMole/Config/ConfigEntityFilter.h"
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CONFIG_CONFIGSELFHEIGHTWITHTARGETHEIGHTFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x1C6D6EF0)
-#define MOLEMOLE_CONFIG_CONFIGSELFHEIGHTWITHTARGETHEIGHTFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6D7240)
+#define MOLEMOLE_CONFIG_CONFIGSELFHEIGHTWITHTARGETHEIGHTFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x1DA4CE90)
+#define MOLEMOLE_CONFIG_CONFIGSELFHEIGHTWITHTARGETHEIGHTFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA4D1E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSelfHeightWithTargetHeightFilter_TypeDefinitionIndex = 91807;
+	inline static constexpr unsigned int ConfigSelfHeightWithTargetHeightFilter_TypeDefinitionIndex = 81146;
 
 	class ConfigSelfHeightWithTargetHeightFilter : public ::MoleMole::Config::ConfigEntityFilter
 	{
 	public:
 		::System::Single Height; // 0x18
-		::BBDGELOKMMC CompareType; // 0x1C
+		::BBMIPIHMHPO CompareType; // 0x1C
 
 		::System::Void _ctor()
 		{

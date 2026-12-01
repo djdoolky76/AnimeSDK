@@ -8,11 +8,11 @@
 namespace UnityEngine { class Cubemap; }
 namespace UnityEngine { class Material; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_UNITYENVIRONMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA7AAC0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_UNITYENVIRONMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DFA1A30)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int UnityEnvironment_TypeDefinitionIndex = 26955;
+	inline static constexpr unsigned int UnityEnvironment_TypeDefinitionIndex = 27220;
 
 	class UnityEnvironment : public ::System::Object
 	{

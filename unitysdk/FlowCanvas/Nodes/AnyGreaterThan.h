@@ -3,12 +3,12 @@
 
 namespace System { class IComparable; }
 
-#define FLOWCANVAS_NODES_ANYGREATERTHAN_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EDC3C70)
-#define FLOWCANVAS_NODES_ANYGREATERTHAN__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDC3D50)
+#define FLOWCANVAS_NODES_ANYGREATERTHAN_INVOKE_OFFSET UNITYSDK_OFFSET(0x204F0A70)
+#define FLOWCANVAS_NODES_ANYGREATERTHAN__CTOR_OFFSET UNITYSDK_OFFSET(0x204F0B50)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int AnyGreaterThan_TypeDefinitionIndex = 29365;
+	inline static constexpr unsigned int AnyGreaterThan_TypeDefinitionIndex = 30185;
 
 	class AnyGreaterThan
 	{

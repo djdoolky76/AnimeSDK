@@ -9,8 +9,8 @@ namespace Mono::Net::Security { class AsyncProtocolRequest; }
 namespace System { class Object; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define MONO_NET_SECURITY_ASYNCPROTOCOLREQUEST__INNERREAD_D__25_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x8D7960)
-#define MONO_NET_SECURITY_ASYNCPROTOCOLREQUEST__INNERREAD_D__25_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x4B0120)
+#define MONO_NET_SECURITY_ASYNCPROTOCOLREQUEST__INNERREAD_D__25_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x958CA0)
+#define MONO_NET_SECURITY_ASYNCPROTOCOLREQUEST__INNERREAD_D__25_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x562820)
 
 namespace Mono::Net::Security
 {
@@ -21,10 +21,10 @@ namespace Mono::Net::Security
 	{
 		::System::Object* __u__1; // 0x10
 		::System::Byte _padding0[0x8];
-		::Mono::Net::Security::AsyncProtocolRequest* __4__this; // 0x20
-		::System::Threading::CancellationToken cancellationToken; // 0x28
-		::System::Runtime::CompilerServices::AsyncTaskMethodBuilder_1<::System::Nullable_1<::System::Int32>> __t__builder; // 0x30
+		::System::Threading::CancellationToken cancellationToken; // 0x20
+		::System::Runtime::CompilerServices::AsyncTaskMethodBuilder_1<::System::Nullable_1<::System::Int32>> __t__builder; // 0x28
 		::System::Byte _padding1[0x10];
+		::Mono::Net::Security::AsyncProtocolRequest* __4__this; // 0x40
 		::System::Int32 __1__state; // 0x48
 		::System::Int32 _requestedSize_5__1; // 0x4C
 		::System::Nullable_1<::System::Int32> _totalRead_5__2; // 0x50

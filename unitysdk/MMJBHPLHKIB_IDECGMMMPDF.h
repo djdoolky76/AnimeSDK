@@ -1,0 +1,75 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class ENIEMOBACIC;
+class MMJBHPLHKIB;
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+
+#define MMJBHPLHKIB_IDECGMMMPDF_HHBLAFINICP_OFFSET UNITYSDK_OFFSET(0x14919FE0)
+#define MMJBHPLHKIB_IDECGMMMPDF_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1491A0C0)
+#define MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_MOLEMOLE_GAMEPADROUTERLISTPATH__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1491A5C0)
+#define MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_MOLEMOLE_GAMEPADROUTERLISTPATH__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1491A550)
+#define MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1491A640)
+#define MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1491A5B0)
+#define MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1491A560)
+#define MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14919EF0)
+#define MMJBHPLHKIB_IDECGMMMPDF__CTOR_OFFSET UNITYSDK_OFFSET(0x14919ED0)
+
+inline static constexpr unsigned int MMJBHPLHKIB_IDECGMMMPDF_TypeDefinitionIndex = 87872;
+
+class MMJBHPLHKIB_IDECGMMMPDF : public ::System::Object
+{
+public:
+	::System::Collections::Generic::IEnumerator_1<::ENIEMOBACIC*>* OOLEGOBOPHC; // 0x10
+	::ENIEMOBACIC* JDGPOCBBICN; // 0x18
+	::MMJBHPLHKIB* FNBOEMNMCMG; // 0x20
+	::System::Int32 MKKFGKAKCJO; // 0x28
+	::System::Int32 KDJCFDLEBCI; // 0x2C
+
+	::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MMJBHPLHKIB_IDECGMMMPDF__CTOR_OFFSET))(this, MKKFGKAKCJO);
+	}
+
+	::System::Void System_IDisposable_Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean MoveNext()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MMJBHPLHKIB_IDECGMMMPDF_MOVENEXT_OFFSET))(this);
+	}
+
+	::ENIEMOBACIC* System_Collections_Generic_IEnumerator_MoleMole_GamepadRouterListPath__get_Current()
+	{
+		return ((::ENIEMOBACIC*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_MOLEMOLE_GAMEPADROUTERLISTPATH__GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Void System_Collections_IEnumerator_Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_IEnumerator_get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::IEnumerator_1<::ENIEMOBACIC*>* System_Collections_Generic_IEnumerable_MoleMole_GamepadRouterListPath__GetEnumerator()
+	{
+		return ((::System::Collections::Generic::IEnumerator_1<::ENIEMOBACIC*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_MOLEMOLE_GAMEPADROUTERLISTPATH__GETENUMERATOR_OFFSET))(this);
+	}
+
+	::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+	{
+		return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMJBHPLHKIB_IDECGMMMPDF_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+	}
+
+	::System::Void HHBLAFINICP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MMJBHPLHKIB_IDECGMMMPDF_HHBLAFINICP_OFFSET))(this);
+	}
+};

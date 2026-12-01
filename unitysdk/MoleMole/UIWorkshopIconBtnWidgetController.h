@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIItemIconBtnWidgetController.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIWORKSHOPICONBTNWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x185F8050)
-#define MOLEMOLE_UIWORKSHOPICONBTNWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x185F81F0)
-#define MOLEMOLE_UIWORKSHOPICONBTNWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x185F8210)
+#define MOLEMOLE_UIWORKSHOPICONBTNWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1A4AC8F0)
+#define MOLEMOLE_UIWORKSHOPICONBTNWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1A4ACA90)
+#define MOLEMOLE_UIWORKSHOPICONBTNWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1A4ACAB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWorkshopIconBtnWidgetController_TypeDefinitionIndex = 39620;
+	inline static constexpr unsigned int UIWorkshopIconBtnWidgetController_TypeDefinitionIndex = 88901;
 
 	class UIWorkshopIconBtnWidgetController : public ::MoleMole::UIItemIconBtnWidgetController
 	{
 	public:
-		::System::Action_1<::MoleMole::UIWorkshopIconBtnWidgetController*>* RefreshEquipStateAction; // 0x3E0
-		::HGAJKHIMKJP* itemData; // 0x3E8
+		::System::Action_1<::MoleMole::UIWorkshopIconBtnWidgetController*>* RefreshEquipStateAction; // 0x3D0
+		::LLCDNGJDBDO* itemData; // 0x3D8
 
 		::System::Void _ctor()
 		{

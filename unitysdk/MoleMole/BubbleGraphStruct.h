@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BubbleGraphStruct_TypeDefinitionIndex = 65127;
+	inline static constexpr unsigned int BubbleGraphStruct_TypeDefinitionIndex = 64918;
 
 	struct alignas(8) BubbleGraphStruct
 	{

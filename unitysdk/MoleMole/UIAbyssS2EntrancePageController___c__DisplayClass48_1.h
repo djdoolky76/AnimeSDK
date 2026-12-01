@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIAbyssS2EventContext; }
 
-#define MOLEMOLE_UIABYSSS2ENTRANCEPAGECONTROLLER___C__DISPLAYCLASS48_1__CTOR_OFFSET UNITYSDK_OFFSET(0x14BDF760)
-#define MOLEMOLE_UIABYSSS2ENTRANCEPAGECONTROLLER___C__DISPLAYCLASS48_1__ONLIMBOENTRANCE_B__0_OFFSET UNITYSDK_OFFSET(0x14BDF770)
+#define MOLEMOLE_UIABYSSS2ENTRANCEPAGECONTROLLER___C__DISPLAYCLASS48_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC8B380)
+#define MOLEMOLE_UIABYSSS2ENTRANCEPAGECONTROLLER___C__DISPLAYCLASS48_1__ONLIMBOENTRANCE_B__0_OFFSET UNITYSDK_OFFSET(0x1CC8B390)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2EntrancePageController___c__DisplayClass48_1_TypeDefinitionIndex = 60686;
+	inline static constexpr unsigned int UIAbyssS2EntrancePageController___c__DisplayClass48_1_TypeDefinitionIndex = 92273;
 
 	template <typename T>
 	class UIAbyssS2EntrancePageController___c__DisplayClass48_1 : public ::System::Object

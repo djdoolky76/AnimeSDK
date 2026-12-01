@@ -5,29 +5,29 @@
 namespace System { template <typename T> class Predicate_1; }
 namespace UnityEngine { class Renderer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BATTLEOUTLINERENDERER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D19CF30)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BATTLEOUTLINERENDERER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D19CF70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BATTLEOUTLINERENDERER___C__ONENABLE_B__17_0_OFFSET UNITYSDK_OFFSET(0x1D19CF80)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BATTLEOUTLINERENDERER___C__UPDATE_B__21_0_OFFSET UNITYSDK_OFFSET(0x1D19CFA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BATTLEOUTLINERENDERER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E800C30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BATTLEOUTLINERENDERER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E800C70)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BATTLEOUTLINERENDERER___C__ONENABLE_B__17_0_OFFSET UNITYSDK_OFFSET(0x1E800C80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BATTLEOUTLINERENDERER___C__UPDATE_B__21_0_OFFSET UNITYSDK_OFFSET(0x1E800CA0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int BattleOutlineRenderer___c_TypeDefinitionIndex = 27054;
+	inline static constexpr unsigned int BattleOutlineRenderer___c_TypeDefinitionIndex = 27817;
 
 	class BattleOutlineRenderer___c : public ::System::Object
 	{
 	public:
-		static ::System::Predicate_1<::UnityEngine::Renderer*>** StaticGet___9__17_0()
-		{
-			return (::System::Predicate_1<::UnityEngine::Renderer*>**)Il2CppClass::FromTypeDefinitionIndex(BattleOutlineRenderer___c_TypeDefinitionIndex)->GetStaticField(0x24520);
-		}
 		static ::System::Predicate_1<::UnityEngine::Renderer*>** StaticGet___9__21_0()
 		{
-			return (::System::Predicate_1<::UnityEngine::Renderer*>**)Il2CppClass::FromTypeDefinitionIndex(BattleOutlineRenderer___c_TypeDefinitionIndex)->GetStaticField(0x24528);
+			return (::System::Predicate_1<::UnityEngine::Renderer*>**)Il2CppClass::FromTypeDefinitionIndex(BattleOutlineRenderer___c_TypeDefinitionIndex)->GetStaticField(0x25900);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(BattleOutlineRenderer___c_TypeDefinitionIndex)->GetStaticField(0x24530);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(BattleOutlineRenderer___c_TypeDefinitionIndex)->GetStaticField(0x25908);
+		}
+		static ::System::Predicate_1<::UnityEngine::Renderer*>** StaticGet___9__17_0()
+		{
+			return (::System::Predicate_1<::UnityEngine::Renderer*>**)Il2CppClass::FromTypeDefinitionIndex(BattleOutlineRenderer___c_TypeDefinitionIndex)->GetStaticField(0x25910);
 		}
 
 		static ::System::Void _cctor()

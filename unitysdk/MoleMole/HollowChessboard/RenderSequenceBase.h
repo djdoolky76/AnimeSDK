@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_RENDERSEQUENCEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x12B4C7A0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_RENDERSEQUENCEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x14EF8230)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int RenderSequenceBase_TypeDefinitionIndex = 85210;
+	inline static constexpr unsigned int RenderSequenceBase_TypeDefinitionIndex = 55537;
 
 	class RenderSequenceBase : public ::System::Object
 	{

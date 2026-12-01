@@ -5,12 +5,12 @@
 
 namespace NPCCrowd::Ability { class NPCAbility; }
 
-#define NPCCROWD_ABILITY_NPCABILITYBRIDGEDATA_REFRESHDATA_OFFSET UNITYSDK_OFFSET(0xE1BD7F0)
-#define NPCCROWD_ABILITY_NPCABILITYBRIDGEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xE1BD9D0)
+#define NPCCROWD_ABILITY_NPCABILITYBRIDGEDATA_REFRESHDATA_OFFSET UNITYSDK_OFFSET(0xE561E10)
+#define NPCCROWD_ABILITY_NPCABILITYBRIDGEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xE561FF0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityBridgeData_TypeDefinitionIndex = 51698;
+	inline static constexpr unsigned int NPCAbilityBridgeData_TypeDefinitionIndex = 87428;
 
 	class NPCAbilityBridgeData : public ::System::Object
 	{
@@ -18,8 +18,8 @@ namespace NPCCrowd::Ability
 		::NPCCrowd::Ability::FTransformFragment transform; // 0x10
 		::System::Int32 stairType; // 0x40
 		::System::Boolean IsPathFollowFinished; // 0x44
-		::System::Boolean navmeshEnable; // 0x45
-		::System::Boolean navmeshArrived; // 0x46
+		::System::Boolean navmeshArrived; // 0x45
+		::System::Boolean navmeshEnable; // 0x46
 		::System::Byte _padding0[0x1];
 		::System::Single attractorCDTimer; // 0x48
 

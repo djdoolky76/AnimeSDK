@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigControllableObjectCommonParam; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGCONTROLLABLEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x165317C0)
+#define MOLEMOLE_CONFIG_CONFIGCONTROLLABLEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB0D230)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigControllableObject_TypeDefinitionIndex = 61530;
+	inline static constexpr unsigned int ConfigControllableObject_TypeDefinitionIndex = 79423;
 
 	class ConfigControllableObject : public ::Foundation::MihoyoSerializedScriptableObject
 	{
@@ -21,7 +21,6 @@ namespace MoleMole::Config
 		::System::String* backToAvatarBlackCurveKey; // 0x68
 		::System::Single backToAvatarFadeInDuration; // 0x70
 		::System::Single backToAvatarFadeOutDuration; // 0x74
-		::System::Boolean avatarControlStreaming; // 0x78
 
 		::System::Void _ctor()
 		{

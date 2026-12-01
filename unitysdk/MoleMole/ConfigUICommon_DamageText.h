@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/CCONENNDJNF.h"
+#include "unitysdk/ENBPFNDNNHB.h"
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
 #include "unitysdk/MoleMole/Config/DamageElementType.h"
@@ -13,11 +13,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIGUICOMMON_DAMAGETEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8C4880)
+#define MOLEMOLE_CONFIGUICOMMON_DAMAGETEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1FF1D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICommon_DamageText_TypeDefinitionIndex = 65931;
+	inline static constexpr unsigned int ConfigUICommon_DamageText_TypeDefinitionIndex = 49309;
 
 	class ConfigUICommon_DamageText : public ::Foundation::MihoyoSerializedScriptableObject
 	{
@@ -34,7 +34,7 @@ namespace MoleMole
 		::System::Boolean DamageTextFollowDampingEnabled; // 0x98
 		::System::Byte _padding1[0x3];
 		::System::Single DamageTextFollowDampingSpeed; // 0x9C
-		::CCONENNDJNF DamageTextTargetFollow; // 0xA0
+		::ENBPFNDNNHB DamageTextTargetFollow; // 0xA0
 		::System::Byte _padding2[0x4];
 		::UnityEngine::AnimationCurve* DamageTextScreenSpaceYOffsetCurve; // 0xA8
 		::System::Single DamageTextCharWidthOffset; // 0xB0

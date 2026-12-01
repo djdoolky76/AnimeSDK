@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_SECTIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5F070)
+#define FLUFFYUNDERWARE_DEVTOOLS_SECTIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D8260)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int SectionAttribute_TypeDefinitionIndex = 28365;
+	inline static constexpr unsigned int SectionAttribute_TypeDefinitionIndex = 29261;
 
 	class SectionAttribute : public ::FluffyUnderware::DevTools::GroupAttribute
 	{

@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsFilter_Foreach_rcc_3_TypeDefinitionIndex = 35998;
+	inline static constexpr unsigned int EcsFilter_Foreach_rcc_3_TypeDefinitionIndex = 36862;
 
 	template <typename T1, typename T2, typename T3>
 	class EcsFilter_Foreach_rcc_3 : public ::System::MulticastDelegate

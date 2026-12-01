@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIGUIMAINCITY_INTERACTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A05FBA0)
+#define MOLEMOLE_CONFIGUIMAINCITY_INTERACTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19509030)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIMainCity_InteractConfig_TypeDefinitionIndex = 75951;
+	inline static constexpr unsigned int ConfigUIMainCity_InteractConfig_TypeDefinitionIndex = 93875;
 
 	class ConfigUIMainCity_InteractConfig : public ::System::Object
 	{

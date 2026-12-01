@@ -6,11 +6,11 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Threading { class CancellationTokenSource; }
 
-#define MOLEMOLE_BATTLE_HIGHLIGHTAIRCOMBATSUBSYSTEM_RUNTIMEMONSTERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0xFA88B30)
+#define MOLEMOLE_BATTLE_HIGHLIGHTAIRCOMBATSUBSYSTEM_RUNTIMEMONSTERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x12576020)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int HighLightAirCombatSubSystem_RuntimeMonsterGroup_TypeDefinitionIndex = 83431;
+	inline static constexpr unsigned int HighLightAirCombatSubSystem_RuntimeMonsterGroup_TypeDefinitionIndex = 43169;
 
 	class HighLightAirCombatSubSystem_RuntimeMonsterGroup : public ::System::Object
 	{

@@ -2,21 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIMAINCITYSIDEBARCONTEXT_COPY_OFFSET UNITYSDK_OFFSET(0x17964CD0)
-#define MOLEMOLE_UIMAINCITYSIDEBARCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17964DC0)
+#define MOLEMOLE_UIMAINCITYSIDEBARCONTEXT_COPY_OFFSET UNITYSDK_OFFSET(0x1C32A6A0)
+#define MOLEMOLE_UIMAINCITYSIDEBARCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C32A790)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCitySidebarContext_TypeDefinitionIndex = 63437;
+	inline static constexpr unsigned int UIMainCitySidebarContext_TypeDefinitionIndex = 43155;
 
 	class UIMainCitySidebarContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Boolean FromStore; // 0x28
-		::System::Boolean FromBack; // 0x29
-		::System::Boolean PreviewMode; // 0x2A
-		::System::Byte _padding0[0x1];
-		::System::Int32 CurrentSidebarFocusId; // 0x2C
+		::System::Int32 CurrentSidebarFocusId; // 0x28
+		::System::Boolean FromBack; // 0x2C
+		::System::Boolean PreviewMode; // 0x2D
+		::System::Boolean FromStore; // 0x2E
 
 		::System::Void _ctor()
 		{

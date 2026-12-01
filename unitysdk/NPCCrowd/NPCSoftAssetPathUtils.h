@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_NPCSOFTASSETPATHUTILS_GET_ISNPCUNLOADIMMEDIATE_OFFSET UNITYSDK_OFFSET(0xF1596A0)
-#define NPCCROWD_NPCSOFTASSETPATHUTILS_SET_ISNPCUNLOADIMMEDIATE_OFFSET UNITYSDK_OFFSET(0xF159700)
-#define NPCCROWD_NPCSOFTASSETPATHUTILS__CCTOR_OFFSET UNITYSDK_OFFSET(0xF159760)
+#define NPCCROWD_NPCSOFTASSETPATHUTILS_GET_ISNPCUNLOADIMMEDIATE_OFFSET UNITYSDK_OFFSET(0xE59ED00)
+#define NPCCROWD_NPCSOFTASSETPATHUTILS_SET_ISNPCUNLOADIMMEDIATE_OFFSET UNITYSDK_OFFSET(0xE59ED60)
+#define NPCCROWD_NPCSOFTASSETPATHUTILS__CCTOR_OFFSET UNITYSDK_OFFSET(0xE59EDC0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSoftAssetPathUtils_TypeDefinitionIndex = 69508;
+	inline static constexpr unsigned int NPCSoftAssetPathUtils_TypeDefinitionIndex = 60515;
 
 	class NPCSoftAssetPathUtils : public ::System::Object
 	{
 	public:
 		static ::System::Boolean* StaticGet__IsNpcUnloadImmediate_k__BackingField()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCSoftAssetPathUtils_TypeDefinitionIndex)->GetStaticField(0x10760);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCSoftAssetPathUtils_TypeDefinitionIndex)->GetStaticField(0x13860);
 		}
 
 		static ::System::Void _cctor()

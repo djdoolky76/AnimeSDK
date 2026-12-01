@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GNIHOJJEEHC.h"
+#include "unitysdk/MGEKAMGBCCL.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { class String; }
+
+#define PEPPPDHFCML_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x7C3620)
+#define PEPPPDHFCML_GFEGJCCPKGI_OFFSET UNITYSDK_OFFSET(0x474300)
+#define PEPPPDHFCML_JDBBHLAJDOK_OFFSET UNITYSDK_OFFSET(0x474870)
+#define PEPPPDHFCML_JJDFLKAMJCA_OFFSET UNITYSDK_OFFSET(0x14C8EB60)
+#define PEPPPDHFCML_OJHJAIKAJHB_OFFSET UNITYSDK_OFFSET(0x7C36B0)
+#define PEPPPDHFCML_PMFLBJODENL_OFFSET UNITYSDK_OFFSET(0x7C35F0)
+#define PEPPPDHFCML_TOSTRING_OFFSET UNITYSDK_OFFSET(0x7C35E0)
+
+inline static constexpr unsigned int PEPPPDHFCML_TypeDefinitionIndex = 65830;
+
+struct alignas(4) PEPPPDHFCML
+{
+	::GNIHOJJEEHC _FPCKJDMHCNO_k__BackingField; // 0x10
+	::MGEKAMGBCCL _CKPGGKOLCOH_k__BackingField; // 0x68
+
+	::System::String* ToString()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PEPPPDHFCML_TOSTRING_OFFSET))(this);
+	}
+
+	::System::Void GFEGJCCPKGI(::GNIHOJJEEHC HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GNIHOJJEEHC))((::PBYTE)hIl2Cpp + PEPPPDHFCML_GFEGJCCPKGI_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::MGEKAMGBCCL PMFLBJODENL()
+	{
+		return ((::MGEKAMGBCCL(*)(::PVOID))((::PBYTE)hIl2Cpp + PEPPPDHFCML_PMFLBJODENL_OFFSET))(this);
+	}
+
+	::GNIHOJJEEHC JDBBHLAJDOK()
+	{
+		return ((::GNIHOJJEEHC(*)(::PVOID))((::PBYTE)hIl2Cpp + PEPPPDHFCML_JDBBHLAJDOK_OFFSET))(this);
+	}
+
+	::System::String* BAFJFFOCDAC()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PEPPPDHFCML_BAFJFFOCDAC_OFFSET))(this);
+	}
+
+	/*
+	static ::PEPPPDHFCML JJDFLKAMJCA()
+	{
+		return ((::PEPPPDHFCML(*)())((::PBYTE)hIl2Cpp + PEPPPDHFCML_JJDFLKAMJCA_OFFSET))();
+	}
+	*/
+
+	::System::Void OJHJAIKAJHB(::MGEKAMGBCCL HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MGEKAMGBCCL))((::PBYTE)hIl2Cpp + PEPPPDHFCML_OJHJAIKAJHB_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

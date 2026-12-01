@@ -6,7 +6,7 @@ namespace MessagePack::Formatters { template <typename T> class IMessagePackForm
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int StaticNullableFormatter_1_TypeDefinitionIndex = 30576;
+	inline static constexpr unsigned int StaticNullableFormatter_1_TypeDefinitionIndex = 31239;
 
 	template <typename T>
 	class StaticNullableFormatter_1 : public ::System::Object

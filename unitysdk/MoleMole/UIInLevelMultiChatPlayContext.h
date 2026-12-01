@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FCFOAKMODLK.h"
 #include "unitysdk/MoleMole/UIMainCityChatPlayContext.h"
+#include "unitysdk/PMECMKJPJNA.h"
 
-#define MOLEMOLE_UIINLEVELMULTICHATPLAYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x182CF440)
+#define MOLEMOLE_UIINLEVELMULTICHATPLAYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19ADFA00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelMultiChatPlayContext_TypeDefinitionIndex = 72419;
+	inline static constexpr unsigned int UIInLevelMultiChatPlayContext_TypeDefinitionIndex = 81427;
 
 	class UIInLevelMultiChatPlayContext : public ::MoleMole::UIMainCityChatPlayContext
 	{
 	public:
-		::Il2CppArray<::FCFOAKMODLK>* chatEntities; // 0x58
+		::Il2CppArray<::PMECMKJPJNA>* chatEntities; // 0x58
 
 		::System::Void _ctor()
 		{

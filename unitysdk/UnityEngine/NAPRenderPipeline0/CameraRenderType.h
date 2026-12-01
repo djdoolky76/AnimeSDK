@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int CameraRenderType_TypeDefinitionIndex = 5877;
+	inline static constexpr unsigned int CameraRenderType_TypeDefinitionIndex = 5880;
 
 	enum class CameraRenderType : ::System::Int32
 	{

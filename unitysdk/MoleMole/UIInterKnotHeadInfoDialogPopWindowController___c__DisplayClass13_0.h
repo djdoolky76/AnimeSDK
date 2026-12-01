@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIINTERKNOTHEADINFODIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_0__CHANGE_B__0_OFFSET UNITYSDK_OFFSET(0x187EA7F0)
-#define MOLEMOLE_UIINTERKNOTHEADINFODIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x187EA7E0)
+#define MOLEMOLE_UIINTERKNOTHEADINFODIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_0__CHANGE_B__0_OFFSET UNITYSDK_OFFSET(0x1A62FF10)
+#define MOLEMOLE_UIINTERKNOTHEADINFODIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A62FF00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotHeadInfoDialogPopWindowController___c__DisplayClass13_0_TypeDefinitionIndex = 54387;
+	inline static constexpr unsigned int UIInterKnotHeadInfoDialogPopWindowController___c__DisplayClass13_0_TypeDefinitionIndex = 63656;
 
 	class UIInterKnotHeadInfoDialogPopWindowController___c__DisplayClass13_0 : public ::System::Object
 	{

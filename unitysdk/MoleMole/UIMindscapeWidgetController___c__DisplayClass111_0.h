@@ -8,19 +8,19 @@ namespace System { class Action; }
 namespace System { class String; }
 namespace UnityEngine { class Object; }
 
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___C__DISPLAYCLASS111_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17623D00)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___C__DISPLAYCLASS111_0__SETBGMODEL_B__0_OFFSET UNITYSDK_OFFSET(0x17623D10)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___C__DISPLAYCLASS111_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1884CAE0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___C__DISPLAYCLASS111_0__SETBGMODEL_B__0_OFFSET UNITYSDK_OFFSET(0x1884CAF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMindscapeWidgetController___c__DisplayClass111_0_TypeDefinitionIndex = 40361;
+	inline static constexpr unsigned int UIMindscapeWidgetController___c__DisplayClass111_0_TypeDefinitionIndex = 73383;
 
 	class UIMindscapeWidgetController___c__DisplayClass111_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIMindscapeWidgetController* __4__this; // 0x10
-		::System::String* bgName; // 0x18
-		::System::Action* completeHandle; // 0x20
+		::System::String* bgName; // 0x10
+		::System::Action* completeHandle; // 0x18
+		::MoleMole::UIMindscapeWidgetController* __4__this; // 0x20
 
 		::System::Void _ctor()
 		{

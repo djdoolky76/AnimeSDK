@@ -4,7 +4,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int Range_1_TypeDefinitionIndex = 46663;
+	inline static constexpr unsigned int Range_1_TypeDefinitionIndex = 90990;
 
 	template <typename T>
 	class Range_1 : public ::System::Object

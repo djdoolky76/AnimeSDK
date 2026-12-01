@@ -5,11 +5,11 @@
 namespace MoleMole { class GalgameEffectData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_ALLEFFECTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0xFA84890)
+#define MOLEMOLE_ALLEFFECTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x12570770)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AllEffectParam_TypeDefinitionIndex = 38553;
+	inline static constexpr unsigned int AllEffectParam_TypeDefinitionIndex = 50562;
 
 	class AllEffectParam : public ::System::Object
 	{

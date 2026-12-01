@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define PIPELINECAMERA_CAMERASEQUENCE_FRAMEPIVOTINCORE_DATAPROVIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F23F6B0)
+#define PIPELINECAMERA_CAMERASEQUENCE_FRAMEPIVOTINCORE_DATAPROVIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x20956C80)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int FramePivotInCore_DataProvider_TypeDefinitionIndex = 36630;
+	inline static constexpr unsigned int FramePivotInCore_DataProvider_TypeDefinitionIndex = 37548;
 
 	class FramePivotInCore_DataProvider
 	{

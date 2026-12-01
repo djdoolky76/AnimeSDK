@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB_TexSet_PipelineVariation_TypeDefinitionIndex = 96324;
+	inline static constexpr unsigned int MB_TexSet_PipelineVariation_TypeDefinitionIndex = 100370;
 
 	class MB_TexSet_PipelineVariation
 	{

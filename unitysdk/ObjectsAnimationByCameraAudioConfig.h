@@ -6,10 +6,10 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OBJECTSANIMATIONBYCAMERAAUDIOCONFIG_REFRESHEMITTERWORLDPOSITIONS_OFFSET UNITYSDK_OFFSET(0x13A7F680)
-#define OBJECTSANIMATIONBYCAMERAAUDIOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13A7F970)
+#define OBJECTSANIMATIONBYCAMERAAUDIOCONFIG_REFRESHEMITTERWORLDPOSITIONS_OFFSET UNITYSDK_OFFSET(0x148D81C0)
+#define OBJECTSANIMATIONBYCAMERAAUDIOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x148D84B0)
 
-inline static constexpr unsigned int ObjectsAnimationByCameraAudioConfig_TypeDefinitionIndex = 57849;
+inline static constexpr unsigned int ObjectsAnimationByCameraAudioConfig_TypeDefinitionIndex = 65023;
 
 class ObjectsAnimationByCameraAudioConfig : public ::UnityEngine::ScriptableObject
 {

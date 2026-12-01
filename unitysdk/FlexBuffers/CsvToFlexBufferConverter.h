@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLEXBUFFERS_CSVTOFLEXBUFFERCONVERTER_CONVERT_OFFSET UNITYSDK_OFFSET(0x1ECC8FD0)
+#define FLEXBUFFERS_CSVTOFLEXBUFFERCONVERTER_CONVERT_OFFSET UNITYSDK_OFFSET(0x2041CFC0)
 
 namespace FlexBuffers
 {
-	inline static constexpr unsigned int CsvToFlexBufferConverter_TypeDefinitionIndex = 6749;
+	inline static constexpr unsigned int CsvToFlexBufferConverter_TypeDefinitionIndex = 6752;
 
 	class CsvToFlexBufferConverter : public ::System::Object
 	{

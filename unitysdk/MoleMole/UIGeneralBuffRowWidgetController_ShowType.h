@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralBuffRowWidgetController_ShowType_TypeDefinitionIndex = 56893;
+	inline static constexpr unsigned int UIGeneralBuffRowWidgetController_ShowType_TypeDefinitionIndex = 64276;
 
 	enum class UIGeneralBuffRowWidgetController_ShowType : ::System::Int32
 	{

@@ -6,23 +6,23 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4DBE70)
-#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS7_0__DRAWCAPSULE_B__0_OFFSET UNITYSDK_OFFSET(0x1F4DBE80)
+#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20B25B10)
+#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS7_0__DRAWCAPSULE_B__0_OFFSET UNITYSDK_OFFSET(0x20B25B20)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MyLogger___c__DisplayClass7_0_TypeDefinitionIndex = 8172;
+	inline static constexpr unsigned int MyLogger___c__DisplayClass7_0_TypeDefinitionIndex = 8671;
 
 	class MyLogger___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
 		::Foundation::MyLogger_GeometryType type; // 0x10
-		::UnityEngine::Color wiredColor; // 0x14
-		::System::Single height; // 0x24
-		::UnityEngine::Vector3 position; // 0x28
-		::System::Single width; // 0x34
-		::UnityEngine::Quaternion rotation; // 0x38
-		::UnityEngine::Color color; // 0x48
+		::System::Single width; // 0x14
+		::UnityEngine::Color color; // 0x18
+		::UnityEngine::Quaternion rotation; // 0x28
+		::UnityEngine::Vector3 position; // 0x38
+		::UnityEngine::Color wiredColor; // 0x44
+		::System::Single height; // 0x54
 
 		::System::Void _ctor()
 		{

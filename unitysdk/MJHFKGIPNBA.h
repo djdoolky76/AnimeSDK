@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HMFKLNIKKFM.h"
+
+class FBHGBBPGIDE;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+
+#define MJHFKGIPNBA_ANBFLBPOGIO_OFFSET UNITYSDK_OFFSET(0x15EB9660)
+#define MJHFKGIPNBA_DGIIOLMJDHB_OFFSET UNITYSDK_OFFSET(0x15EB9670)
+#define MJHFKGIPNBA_GFELDCOLHAM_OFFSET UNITYSDK_OFFSET(0x15EB9680)
+#define MJHFKGIPNBA_LFCCLFBIJGB_OFFSET UNITYSDK_OFFSET(0x15EB9650)
+#define MJHFKGIPNBA_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x15EB93E0)
+#define MJHFKGIPNBA_PBHNDPLMOKE_OFFSET UNITYSDK_OFFSET(0x15EB9480)
+#define MJHFKGIPNBA_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x15EB9280)
+#define MJHFKGIPNBA__CTOR_OFFSET UNITYSDK_OFFSET(0x15EB95C0)
+
+inline static constexpr unsigned int MJHFKGIPNBA_TypeDefinitionIndex = 39267;
+
+class MJHFKGIPNBA : public ::HMFKLNIKKFM
+{
+public:
+	::FBHGBBPGIDE* _HHNJFEEEFHB_k__BackingField; // 0x28
+	::FBHGBBPGIDE* _PMGAGMBBNCD_k__BackingField; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MJHFKGIPNBA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + MJHFKGIPNBA_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::FBHGBBPGIDE* LFCCLFBIJGB()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + MJHFKGIPNBA_LFCCLFBIJGB_OFFSET))(this);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MJHFKGIPNBA_OOMHGIGLFKE_OFFSET))(this);
+	}
+
+	::FBHGBBPGIDE* ANBFLBPOGIO()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + MJHFKGIPNBA_ANBFLBPOGIO_OFFSET))(this);
+	}
+
+	::System::Void PBHNDPLMOKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MJHFKGIPNBA_PBHNDPLMOKE_OFFSET))(this);
+	}
+
+	::System::Void DGIIOLMJDHB(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + MJHFKGIPNBA_DGIIOLMJDHB_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void GFELDCOLHAM(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + MJHFKGIPNBA_GFELDCOLHAM_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int ConstructorHandling_TypeDefinitionIndex = 6989;
+	inline static constexpr unsigned int ConstructorHandling_TypeDefinitionIndex = 6994;
 
 	enum class ConstructorHandling : ::System::Int32
 	{

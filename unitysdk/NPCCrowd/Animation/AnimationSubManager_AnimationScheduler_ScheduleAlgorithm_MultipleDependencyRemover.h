@@ -6,11 +6,11 @@
 
 namespace System { class Object; }
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ANIMATIONSCHEDULER_SCHEDULEALGORITHM_MULTIPLEDEPENDENCYREMOVER_INVOKE_OFFSET UNITYSDK_OFFSET(0x6331F0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ANIMATIONSCHEDULER_SCHEDULEALGORITHM_MULTIPLEDEPENDENCYREMOVER_INVOKE_OFFSET UNITYSDK_OFFSET(0x71F430)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_ScheduleAlgorithm_MultipleDependencyRemover_TypeDefinitionIndex = 81184;
+	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_ScheduleAlgorithm_MultipleDependencyRemover_TypeDefinitionIndex = 84351;
 
 	struct alignas(8) AnimationSubManager_AnimationScheduler_ScheduleAlgorithm_MultipleDependencyRemover
 	{

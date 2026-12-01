@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MultiCyclicQueue_1_GroupInfo_TypeDefinitionIndex = 8360;
+	inline static constexpr unsigned int MultiCyclicQueue_1_GroupInfo_TypeDefinitionIndex = 7961;
 
 	template <typename T>
 	struct alignas(4) MultiCyclicQueue_1_GroupInfo

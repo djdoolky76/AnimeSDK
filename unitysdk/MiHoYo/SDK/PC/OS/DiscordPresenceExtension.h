@@ -11,11 +11,11 @@ namespace MiHoYo::SDK::PC::OS { class DiscordPresenceSecrets; }
 namespace MiHoYo::SDK::PC::OS { class DiscordPresenceTimestamps; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_DISCORDPRESENCEEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D13B830)
+#define MIHOYO_SDK_PC_OS_DISCORDPRESENCEEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6C0100)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int DiscordPresenceExtension_TypeDefinitionIndex = 19801;
+	inline static constexpr unsigned int DiscordPresenceExtension_TypeDefinitionIndex = 20377;
 
 	class DiscordPresenceExtension : public ::System::Object
 	{

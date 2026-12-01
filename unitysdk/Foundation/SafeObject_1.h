@@ -6,7 +6,7 @@ namespace Foundation { template <typename T> class SafeObjectPoolProxy_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SafeObject_1_TypeDefinitionIndex = 7965;
+	inline static constexpr unsigned int SafeObject_1_TypeDefinitionIndex = 7836;
 
 	template <typename T>
 	class SafeObject_1 : public ::System::Object

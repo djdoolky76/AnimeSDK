@@ -4,7 +4,7 @@
 
 namespace SGF::SEvent
 {
-	inline static constexpr unsigned int Signal_3_TypeDefinitionIndex = 8695;
+	inline static constexpr unsigned int Signal_3_TypeDefinitionIndex = 8503;
 
 	template <typename T1, typename T2, typename T3>
 	class Signal_3 : public ::SGF::SEvent::SignalBase

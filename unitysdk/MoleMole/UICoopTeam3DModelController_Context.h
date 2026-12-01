@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UICOOPTEAM3DMODELCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18078DC0)
+#define MOLEMOLE_UICOOPTEAM3DMODELCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193EB5A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopTeam3DModelController_Context_TypeDefinitionIndex = 45958;
+	inline static constexpr unsigned int UICoopTeam3DModelController_Context_TypeDefinitionIndex = 86404;
 
 	class UICoopTeam3DModelController_Context : public ::MoleMole::UIControllerContextBase
 	{

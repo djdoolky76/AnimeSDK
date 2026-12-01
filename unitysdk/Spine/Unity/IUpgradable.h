@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int IUpgradable_TypeDefinitionIndex = 38187;
+	inline static constexpr unsigned int IUpgradable_TypeDefinitionIndex = 39107;
 
 	class IUpgradable
 	{

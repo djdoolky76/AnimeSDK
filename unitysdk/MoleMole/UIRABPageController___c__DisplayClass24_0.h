@@ -5,12 +5,12 @@
 namespace MoleMole { class UIRABPageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIRABPAGECONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x166C3770)
-#define MOLEMOLE_UIRABPAGECONTROLLER___C__DISPLAYCLASS24_0__PLAYBLACKMASKANI_B__0_OFFSET UNITYSDK_OFFSET(0x166C3780)
+#define MOLEMOLE_UIRABPAGECONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1A7990)
+#define MOLEMOLE_UIRABPAGECONTROLLER___C__DISPLAYCLASS24_0__PLAYBLACKMASKANI_B__0_OFFSET UNITYSDK_OFFSET(0x1A1A79A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABPageController___c__DisplayClass24_0_TypeDefinitionIndex = 85851;
+	inline static constexpr unsigned int UIRABPageController___c__DisplayClass24_0_TypeDefinitionIndex = 74075;
 
 	class UIRABPageController___c__DisplayClass24_0 : public ::System::Object
 	{

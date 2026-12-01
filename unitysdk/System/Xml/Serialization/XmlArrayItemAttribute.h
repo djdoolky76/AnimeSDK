@@ -7,10 +7,10 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Text { class StringBuilder; }
 
-#define SYSTEM_XML_SERIALIZATION_XMLARRAYITEMATTRIBUTE_ADDKEYHASH_OFFSET UNITYSDK_OFFSET(0x1DA61DE0)
-#define SYSTEM_XML_SERIALIZATION_XMLARRAYITEMATTRIBUTE_GET_DATATYPE_OFFSET UNITYSDK_OFFSET(0x1DA61DA0)
-#define SYSTEM_XML_SERIALIZATION_XMLARRAYITEMATTRIBUTE_GET_ELEMENTNAME_OFFSET UNITYSDK_OFFSET(0x1DA61DC0)
-#define SYSTEM_XML_SERIALIZATION_XMLARRAYITEMATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA61D90)
+#define SYSTEM_XML_SERIALIZATION_XMLARRAYITEMATTRIBUTE_ADDKEYHASH_OFFSET UNITYSDK_OFFSET(0x1F17C9A0)
+#define SYSTEM_XML_SERIALIZATION_XMLARRAYITEMATTRIBUTE_GET_DATATYPE_OFFSET UNITYSDK_OFFSET(0x1F17C960)
+#define SYSTEM_XML_SERIALIZATION_XMLARRAYITEMATTRIBUTE_GET_ELEMENTNAME_OFFSET UNITYSDK_OFFSET(0x1F17C980)
+#define SYSTEM_XML_SERIALIZATION_XMLARRAYITEMATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F17C950)
 
 namespace System::Xml::Serialization
 {
@@ -19,14 +19,15 @@ namespace System::Xml::Serialization
 	class XmlArrayItemAttribute : public ::System::Attribute
 	{
 	public:
-		::System::String* dataType; // 0x10
-		::System::String* ns; // 0x18
-		::System::String* elementName; // 0x20
-		::System::Type* type; // 0x28
-		::System::Xml::Schema::XmlSchemaForm form; // 0x30
+		::System::String* ns; // 0x10
+		::System::String* dataType; // 0x18
+		::System::Type* type; // 0x20
+		::System::String* elementName; // 0x28
+		::System::Boolean isNullable; // 0x30
+		::System::Boolean isNullableSpecified; // 0x31
+		::System::Byte _padding0[0x2];
 		::System::Int32 nestingLevel; // 0x34
-		::System::Boolean isNullable; // 0x38
-		::System::Boolean isNullableSpecified; // 0x39
+		::System::Xml::Schema::XmlSchemaForm form; // 0x38
 
 		::System::Void _ctor()
 		{

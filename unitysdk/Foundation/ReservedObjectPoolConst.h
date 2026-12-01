@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ReservedObjectPoolConst_TypeDefinitionIndex = 70662;
+	inline static constexpr unsigned int ReservedObjectPoolConst_TypeDefinitionIndex = 45824;
 
 	class ReservedObjectPoolConst : public ::System::Object
 	{

@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HPFBEABCPEO.h"
+#include "unitysdk/FOMHDKJEPDB.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class KDFEBFHFCHO;
+class IPEFKBMJPCD;
 
-#define MOLEMOLE_UIVRBOSSBATTLEINFOCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12F8F540)
+#define MOLEMOLE_UIVRBOSSBATTLEINFOCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x171C5B60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVRBossBattleInfoContext_TypeDefinitionIndex = 50249;
+	inline static constexpr unsigned int UIVRBossBattleInfoContext_TypeDefinitionIndex = 39192;
 
 	class UIVRBossBattleInfoContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::KDFEBFHFCHO* questTemplate; // 0x28
-		::HPFBEABCPEO JumpData; // 0x30
+		::IPEFKBMJPCD* questTemplate; // 0x28
+		::FOMHDKJEPDB JumpData; // 0x30
 
 		::System::Void _ctor()
 		{

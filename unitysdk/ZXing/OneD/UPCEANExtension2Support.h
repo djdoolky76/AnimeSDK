@@ -4,11 +4,11 @@
 
 namespace System::Text { class StringBuilder; }
 
-#define ZXING_ONED_UPCEANEXTENSION2SUPPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C321D80)
+#define ZXING_ONED_UPCEANEXTENSION2SUPPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D7C1740)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int UPCEANExtension2Support_TypeDefinitionIndex = 18685;
+	inline static constexpr unsigned int UPCEANExtension2Support_TypeDefinitionIndex = 19257;
 
 	class UPCEANExtension2Support : public ::System::Object
 	{

@@ -6,12 +6,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_ADVANCEDCOLLISIONCONFIGDATA_BUILDRUNNINGTAG_OFFSET UNITYSDK_OFFSET(0xFA84620)
-#define MOLEMOLE_ADVANCEDCOLLISIONCONFIGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xFA84730)
+#define MOLEMOLE_ADVANCEDCOLLISIONCONFIGDATA_BUILDRUNNINGTAG_OFFSET UNITYSDK_OFFSET(0x12570500)
+#define MOLEMOLE_ADVANCEDCOLLISIONCONFIGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12570610)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AdvancedCollisionConfigData_TypeDefinitionIndex = 75964;
+	inline static constexpr unsigned int AdvancedCollisionConfigData_TypeDefinitionIndex = 68567;
 
 	class AdvancedCollisionConfigData : public ::System::Object
 	{

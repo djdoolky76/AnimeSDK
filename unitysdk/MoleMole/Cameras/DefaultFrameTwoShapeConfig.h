@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class JMIFADLDJED;
+class BDOAAFDNNKO;
 namespace MoleMole::Cameras { class CameraTrackBlending; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CAMERAS_DEFAULTFRAMETWOSHAPECONFIG_CREATEPOLICY_OFFSET UNITYSDK_OFFSET(0xFA8BD40)
-#define MOLEMOLE_CAMERAS_DEFAULTFRAMETWOSHAPECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xFA8BF10)
+#define MOLEMOLE_CAMERAS_DEFAULTFRAMETWOSHAPECONFIG_CREATEPOLICY_OFFSET UNITYSDK_OFFSET(0x12579810)
+#define MOLEMOLE_CAMERAS_DEFAULTFRAMETWOSHAPECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12579A00)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int DefaultFrameTwoShapeConfig_TypeDefinitionIndex = 49132;
+	inline static constexpr unsigned int DefaultFrameTwoShapeConfig_TypeDefinitionIndex = 53376;
 
 	class DefaultFrameTwoShapeConfig : public ::System::Object
 	{
@@ -35,9 +35,9 @@ namespace MoleMole::Cameras
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_DEFAULTFRAMETWOSHAPECONFIG__CTOR_OFFSET))(this);
 		}
 
-		::JMIFADLDJED* CreatePolicy()
+		::BDOAAFDNNKO* CreatePolicy()
 		{
-			return ((::JMIFADLDJED*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_DEFAULTFRAMETWOSHAPECONFIG_CREATEPOLICY_OFFSET))(this);
+			return ((::BDOAAFDNNKO*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_DEFAULTFRAMETWOSHAPECONFIG_CREATEPOLICY_OFFSET))(this);
 		}
 	};
 }

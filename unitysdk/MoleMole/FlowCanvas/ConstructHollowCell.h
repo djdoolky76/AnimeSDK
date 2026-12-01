@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/HollowChessboard/HollowCell.h"
 
-#define MOLEMOLE_FLOWCANVAS_CONSTRUCTHOLLOWCELL_INVOKE_OFFSET UNITYSDK_OFFSET(0x130C4820)
-#define MOLEMOLE_FLOWCANVAS_CONSTRUCTHOLLOWCELL__CTOR_OFFSET UNITYSDK_OFFSET(0x130C48D0)
+#define MOLEMOLE_FLOWCANVAS_CONSTRUCTHOLLOWCELL_INVOKE_OFFSET UNITYSDK_OFFSET(0x1C2D0D10)
+#define MOLEMOLE_FLOWCANVAS_CONSTRUCTHOLLOWCELL__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2D0DC0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ConstructHollowCell_TypeDefinitionIndex = 73759;
+	inline static constexpr unsigned int ConstructHollowCell_TypeDefinitionIndex = 84522;
 
 	class ConstructHollowCell
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define NPCCROWD_ANIMATION_BLENDSHAPENAMEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x137A3660)
+#define NPCCROWD_ANIMATION_BLENDSHAPENAMEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15267D40)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int BlendShapeNameData_TypeDefinitionIndex = 65308;
+	inline static constexpr unsigned int BlendShapeNameData_TypeDefinitionIndex = 41959;
 
 	class BlendShapeNameData : public ::System::Object
 	{

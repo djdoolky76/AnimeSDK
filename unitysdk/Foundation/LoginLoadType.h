@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LoginLoadType_TypeDefinitionIndex = 8005;
+	inline static constexpr unsigned int LoginLoadType_TypeDefinitionIndex = 8457;
 
 	enum class LoginLoadType : ::System::Byte
 	{

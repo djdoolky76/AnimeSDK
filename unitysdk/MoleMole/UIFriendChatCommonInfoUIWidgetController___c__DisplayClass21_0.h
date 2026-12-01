@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class FPMPOPLGEEC_EBKCIJACAKC;
+class ABPBOBDIFKA_IOEJOEPHJHF;
 namespace MoleMole { class UIFriendChatCommonInfoUIWidgetController; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendChatCommonInfoUIWidgetController___c__DisplayClass21_0_TypeDefinitionIndex = 50712;
+	inline static constexpr unsigned int UIFriendChatCommonInfoUIWidgetController___c__DisplayClass21_0_TypeDefinitionIndex = 95726;
 
 	struct alignas(8) UIFriendChatCommonInfoUIWidgetController___c__DisplayClass21_0
 	{
-		::MoleMole::UIFriendChatCommonInfoUIWidgetController* __4__this; // 0x10
-		::FPMPOPLGEEC_EBKCIJACAKC* infoWidgetView; // 0x18
+		::ABPBOBDIFKA_IOEJOEPHJHF* infoWidgetView; // 0x10
+		::MoleMole::UIFriendChatCommonInfoUIWidgetController* __4__this; // 0x18
 	};
 }

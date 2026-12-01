@@ -5,12 +5,12 @@
 namespace MoleMole { class UIPlayerSkinSwitchRoleCardWidgetControllerContext; }
 namespace MoleMole { class UIPlayerSkinSwitchWidgetController; }
 
-#define MOLEMOLE_UIPLAYERSKINSWITCHWIDGETCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14CB8760)
-#define MOLEMOLE_UIPLAYERSKINSWITCHWIDGETCONTROLLER___C__DISPLAYCLASS27_0__REFRESHCONTEXTS_B__0_OFFSET UNITYSDK_OFFSET(0x14CB8770)
+#define MOLEMOLE_UIPLAYERSKINSWITCHWIDGETCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15810940)
+#define MOLEMOLE_UIPLAYERSKINSWITCHWIDGETCONTROLLER___C__DISPLAYCLASS27_0__REFRESHCONTEXTS_B__0_OFFSET UNITYSDK_OFFSET(0x15810950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPlayerSkinSwitchWidgetController___c__DisplayClass27_0_TypeDefinitionIndex = 61252;
+	inline static constexpr unsigned int UIPlayerSkinSwitchWidgetController___c__DisplayClass27_0_TypeDefinitionIndex = 92874;
 
 	class UIPlayerSkinSwitchWidgetController___c__DisplayClass27_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int NewScriptableObject_1_TypeDefinitionIndex = 29332;
+	inline static constexpr unsigned int NewScriptableObject_1_TypeDefinitionIndex = 31257;
 
 	template <typename T>
 	class NewScriptableObject_1

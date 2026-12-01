@@ -3,13 +3,13 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ShoesType_TypeDefinitionIndex = 88330;
+	inline static constexpr unsigned int ShoesType_TypeDefinitionIndex = 62424;
 
 	enum class ShoesType : ::System::Int32
 	{
 		Mech = 2,
-		Sports = 3,
 		Heels = 1,
+		Sports = 3,
 		Bear = 4,
 		Boots = 0,
 	};

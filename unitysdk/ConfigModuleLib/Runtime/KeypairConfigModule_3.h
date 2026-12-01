@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int KeypairConfigModule_3_TypeDefinitionIndex = 7880;
+	inline static constexpr unsigned int KeypairConfigModule_3_TypeDefinitionIndex = 8146;
 
 	template <typename T1, typename T2, typename T3>
 	class KeypairConfigModule_3

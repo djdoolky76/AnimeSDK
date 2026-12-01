@@ -6,7 +6,7 @@ namespace NAPScrollView::DataStruct { class ScrollViewPluginContainer; }
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int ScrollViewPluginEventBridge_1_TypeDefinitionIndex = 61780;
+	inline static constexpr unsigned int ScrollViewPluginEventBridge_1_TypeDefinitionIndex = 66163;
 
 	template <typename T>
 	class ScrollViewPluginEventBridge_1 : public ::System::Object

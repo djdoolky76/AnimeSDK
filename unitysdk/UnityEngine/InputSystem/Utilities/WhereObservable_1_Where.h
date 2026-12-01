@@ -7,7 +7,7 @@ namespace UnityEngine::InputSystem::Utilities { template <typename T> class Wher
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int WhereObservable_1_Where_TypeDefinitionIndex = 32143;
+	inline static constexpr unsigned int WhereObservable_1_Where_TypeDefinitionIndex = 33051;
 
 	template <typename T>
 	class WhereObservable_1_Where : public ::System::Object

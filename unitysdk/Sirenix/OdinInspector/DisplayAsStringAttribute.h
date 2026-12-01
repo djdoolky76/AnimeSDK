@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_DISPLAYASSTRINGATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB800F0)
-#define SIRENIX_ODININSPECTOR_DISPLAYASSTRINGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB800E0)
+#define SIRENIX_ODININSPECTOR_DISPLAYASSTRINGATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212D9810)
+#define SIRENIX_ODININSPECTOR_DISPLAYASSTRINGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9800)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int DisplayAsStringAttribute_TypeDefinitionIndex = 7296;
+	inline static constexpr unsigned int DisplayAsStringAttribute_TypeDefinitionIndex = 7301;
 
 	class DisplayAsStringAttribute : public ::System::Attribute
 	{

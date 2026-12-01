@@ -7,10 +7,10 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define DYNAMICBONEV2_TRANSFORMCONFIG_GETLABELTEXT_OFFSET UNITYSDK_OFFSET(0x1F9AFB60)
-#define DYNAMICBONEV2_TRANSFORMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AF670)
+#define DYNAMICBONEV2_TRANSFORMCONFIG_GETLABELTEXT_OFFSET UNITYSDK_OFFSET(0x21135F30)
+#define DYNAMICBONEV2_TRANSFORMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x21135A40)
 
-inline static constexpr unsigned int DynamicBoneV2_TransformConfig_TypeDefinitionIndex = 34865;
+inline static constexpr unsigned int DynamicBoneV2_TransformConfig_TypeDefinitionIndex = 35773;
 
 class DynamicBoneV2_TransformConfig : public ::System::Object
 {

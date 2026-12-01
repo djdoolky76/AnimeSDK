@@ -4,29 +4,29 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_SCENEOBJECTSTATEWIDGET___C_BKALFDHLPKF_OFFSET UNITYSDK_OFFSET(0x162EE0A0)
-#define MOLEMOLE_SCENEOBJECTSTATEWIDGET___C_FGLFLIMDOGA_OFFSET UNITYSDK_OFFSET(0x162EE090)
-#define MOLEMOLE_SCENEOBJECTSTATEWIDGET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x162EE040)
-#define MOLEMOLE_SCENEOBJECTSTATEWIDGET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x162EE080)
+#define MOLEMOLE_SCENEOBJECTSTATEWIDGET___C_GIEJIPIACOG_OFFSET UNITYSDK_OFFSET(0x1B5AF4B0)
+#define MOLEMOLE_SCENEOBJECTSTATEWIDGET___C_KPKBMIKJFBG_OFFSET UNITYSDK_OFFSET(0x1B5AF4A0)
+#define MOLEMOLE_SCENEOBJECTSTATEWIDGET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B5AF450)
+#define MOLEMOLE_SCENEOBJECTSTATEWIDGET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5AF490)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SceneObjectStateWidget___c_TypeDefinitionIndex = 63266;
+	inline static constexpr unsigned int SceneObjectStateWidget___c_TypeDefinitionIndex = 66933;
 
 	class SceneObjectStateWidget___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__43_2()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(SceneObjectStateWidget___c_TypeDefinitionIndex)->GetStaticField(0x46CE0);
-		}
-		static ::System::Action** StaticGet___9__43_1()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(SceneObjectStateWidget___c_TypeDefinitionIndex)->GetStaticField(0x46CE8);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(SceneObjectStateWidget___c_TypeDefinitionIndex)->GetStaticField(0x4E1D0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SceneObjectStateWidget___c_TypeDefinitionIndex)->GetStaticField(0x46CF0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SceneObjectStateWidget___c_TypeDefinitionIndex)->GetStaticField(0x4E1D8);
+		}
+		static ::System::Action** StaticGet___9__43_1()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(SceneObjectStateWidget___c_TypeDefinitionIndex)->GetStaticField(0x4E1E0);
 		}
 
 		static ::System::Void _cctor()
@@ -39,14 +39,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEOBJECTSTATEWIDGET___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Void FGLFLIMDOGA()
+		::System::Void KPKBMIKJFBG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEOBJECTSTATEWIDGET___C_FGLFLIMDOGA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEOBJECTSTATEWIDGET___C_KPKBMIKJFBG_OFFSET))(this);
 		}
 
-		::System::Void BKALFDHLPKF()
+		::System::Void GIEJIPIACOG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEOBJECTSTATEWIDGET___C_BKALFDHLPKF_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEOBJECTSTATEWIDGET___C_GIEJIPIACOG_OFFSET))(this);
 		}
 	};
 }

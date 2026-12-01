@@ -3,12 +3,12 @@
 #include "unitysdk/ICSharpCode/SharpZipLib/Zip/FileUpdateMode.h"
 #include "unitysdk/System/Object.h"
 
-#define ICSHARPCODE_SHARPZIPLIB_ZIP_BASEARCHIVESTORAGE_GET_UPDATEMODE_OFFSET UNITYSDK_OFFSET(0x1F0BFE20)
-#define ICSHARPCODE_SHARPZIPLIB_ZIP_BASEARCHIVESTORAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0BFE10)
+#define ICSHARPCODE_SHARPZIPLIB_ZIP_BASEARCHIVESTORAGE_GET_UPDATEMODE_OFFSET UNITYSDK_OFFSET(0x2075A6B0)
+#define ICSHARPCODE_SHARPZIPLIB_ZIP_BASEARCHIVESTORAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x2075A6A0)
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int BaseArchiveStorage_TypeDefinitionIndex = 6892;
+	inline static constexpr unsigned int BaseArchiveStorage_TypeDefinitionIndex = 6895;
 
 	class BaseArchiveStorage : public ::System::Object
 	{

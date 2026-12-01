@@ -4,7 +4,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int DictionaryPool_2___c_TypeDefinitionIndex = 5984;
+	inline static constexpr unsigned int DictionaryPool_2___c_TypeDefinitionIndex = 5987;
 
 	template <typename T1, typename T2>
 	class DictionaryPool_2___c : public ::System::Object

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int NapResourceFileType_TypeDefinitionIndex = 7693;
+	inline static constexpr unsigned int NapResourceFileType_TypeDefinitionIndex = 7698;
 
 	enum class NapResourceFileType : ::System::Int32
 	{

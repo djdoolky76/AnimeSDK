@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Gradient; }
 
-#define MOLEMOLE_CONFIG_BUDDYCAMPOUTLINECONFIG_GET_SHOWOUTLINE_OFFSET UNITYSDK_OFFSET(0x11A628D0)
-#define MOLEMOLE_CONFIG_BUDDYCAMPOUTLINECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11A62930)
+#define MOLEMOLE_CONFIG_BUDDYCAMPOUTLINECONFIG_GET_SHOWOUTLINE_OFFSET UNITYSDK_OFFSET(0x1D158830)
+#define MOLEMOLE_CONFIG_BUDDYCAMPOUTLINECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D158890)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int BuddyCampOutlineConfig_TypeDefinitionIndex = 66920;
+	inline static constexpr unsigned int BuddyCampOutlineConfig_TypeDefinitionIndex = 86594;
 
 	class BuddyCampOutlineConfig : public ::System::Object
 	{

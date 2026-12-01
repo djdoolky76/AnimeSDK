@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOUIDOUBLEWEEKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xEB3CBD0)
+#define MONOUIDOUBLEWEEKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10D2B9B0)
 
-inline static constexpr unsigned int MonoUIDoubleWeekConfig_TypeDefinitionIndex = 48990;
+inline static constexpr unsigned int MonoUIDoubleWeekConfig_TypeDefinitionIndex = 93002;
 
 class MonoUIDoubleWeekConfig : public ::UnityEngine::MonoBehaviour
 {

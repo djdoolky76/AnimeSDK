@@ -6,7 +6,7 @@
 
 namespace MoleMole::Arcade::BallsRace::Client
 {
-	inline static constexpr unsigned int BrChangeColorEvent_TypeDefinitionIndex = 95089;
+	inline static constexpr unsigned int BrChangeColorEvent_TypeDefinitionIndex = 98819;
 
 	struct alignas(8) BrChangeColorEvent
 	{

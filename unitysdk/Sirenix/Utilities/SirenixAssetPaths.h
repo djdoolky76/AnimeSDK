@@ -4,17 +4,17 @@
 
 namespace System { class String; }
 
-#define SIRENIX_UTILITIES_SIRENIXASSETPATHS_TOPATHSAFESTRING_OFFSET UNITYSDK_OFFSET(0x1F662AC0)
-#define SIRENIX_UTILITIES_SIRENIXASSETPATHS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6629D0)
+#define SIRENIX_UTILITIES_SIRENIXASSETPATHS_TOPATHSAFESTRING_OFFSET UNITYSDK_OFFSET(0x20D590E0)
+#define SIRENIX_UTILITIES_SIRENIXASSETPATHS__CCTOR_OFFSET UNITYSDK_OFFSET(0x20D58FF0)
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int SirenixAssetPaths_TypeDefinitionIndex = 6517;
+	inline static constexpr unsigned int SirenixAssetPaths_TypeDefinitionIndex = 6520;
 
 	class SirenixAssetPaths : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_SirenixAssembliesPath()
+		static ::System::String** StaticGet_SirenixPluginPath()
 		{
 			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(SirenixAssetPaths_TypeDefinitionIndex)->GetStaticField(0x5940);
 		}
@@ -22,27 +22,27 @@ namespace Sirenix::Utilities
 		{
 			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(SirenixAssetPaths_TypeDefinitionIndex)->GetStaticField(0x5948);
 		}
-		static ::System::String** StaticGet_SirenixPluginPath()
+		static ::System::String** StaticGet_OdinResourcesConfigsPath()
 		{
 			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(SirenixAssetPaths_TypeDefinitionIndex)->GetStaticField(0x5950);
 		}
-		static ::System::String** StaticGet_OdinEditorConfigsPath()
+		static ::System::String** StaticGet_OdinTempPath()
 		{
 			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(SirenixAssetPaths_TypeDefinitionIndex)->GetStaticField(0x5958);
 		}
-		static ::System::String** StaticGet_OdinTempPath()
+		static ::System::String** StaticGet_OdinResourcesPath()
 		{
 			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(SirenixAssetPaths_TypeDefinitionIndex)->GetStaticField(0x5960);
 		}
-		static ::System::String** StaticGet_OdinResourcesConfigsPath()
+		static ::System::String** StaticGet_SirenixAssembliesPath()
 		{
 			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(SirenixAssetPaths_TypeDefinitionIndex)->GetStaticField(0x5968);
 		}
-		static ::System::String** StaticGet_OdinResourcesPath()
+		static ::System::String** StaticGet_OdinPath()
 		{
 			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(SirenixAssetPaths_TypeDefinitionIndex)->GetStaticField(0x5970);
 		}
-		static ::System::String** StaticGet_OdinPath()
+		static ::System::String** StaticGet_OdinEditorConfigsPath()
 		{
 			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(SirenixAssetPaths_TypeDefinitionIndex)->GetStaticField(0x5978);
 		}

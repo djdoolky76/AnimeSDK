@@ -3,14 +3,14 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphCrossingPointComponent_StopMode_TypeDefinitionIndex = 90698;
+	inline static constexpr unsigned int PathGraphCrossingPointComponent_StopMode_TypeDefinitionIndex = 70616;
 
 	enum class PathGraphCrossingPointComponent_StopMode : ::System::Int32
 	{
-		OnStartNodeImmediately = 3,
 		OnBothImmediately = 4,
-		OnStopNodeImmediately = 2,
+		OnStartNodeImmediately = 3,
 		OnStartNodeEnter = 1,
 		OnStopNodeExit = 0,
+		OnStopNodeImmediately = 2,
 	};
 }

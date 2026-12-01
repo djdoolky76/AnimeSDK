@@ -10,7 +10,7 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickService_1_TypeDefinitionIndex = 8771;
+	inline static constexpr unsigned int TickService_1_TypeDefinitionIndex = 9115;
 
 	template <typename T>
 	class TickService_1 : public ::System::Object

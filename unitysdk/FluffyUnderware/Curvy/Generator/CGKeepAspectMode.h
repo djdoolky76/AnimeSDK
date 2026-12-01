@@ -3,12 +3,12 @@
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int CGKeepAspectMode_TypeDefinitionIndex = 37668;
+	inline static constexpr unsigned int CGKeepAspectMode_TypeDefinitionIndex = 38570;
 
 	enum class CGKeepAspectMode : ::System::Int32
 	{
-		ScaleU = 1,
 		ScaleV = 2,
 		Off = 0,
+		ScaleU = 1,
 	};
 }

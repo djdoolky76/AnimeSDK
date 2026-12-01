@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ILensFlareCommonSRP_TypeDefinitionIndex = 5923;
+	inline static constexpr unsigned int ILensFlareCommonSRP_TypeDefinitionIndex = 5926;
 
 	class ILensFlareCommonSRP
 	{

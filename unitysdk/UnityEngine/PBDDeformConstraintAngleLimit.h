@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PBDDeformConstraintAngleLimit_TypeDefinitionIndex = 18317;
+	inline static constexpr unsigned int PBDDeformConstraintAngleLimit_TypeDefinitionIndex = 18889;
 
 	struct alignas(4) PBDDeformConstraintAngleLimit
 	{

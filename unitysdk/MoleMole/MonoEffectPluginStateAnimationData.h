@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginStateAnimationData_TypeDefinitionIndex = 54331;
+	inline static constexpr unsigned int MonoEffectPluginStateAnimationData_TypeDefinitionIndex = 88316;
 
 	struct alignas(8) MonoEffectPluginStateAnimationData
 	{

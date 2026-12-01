@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_IndexFetcher___buffer_e__FixedBuffer_TypeDefinitionIndex = 81195;
+	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_IndexFetcher___buffer_e__FixedBuffer_TypeDefinitionIndex = 84355;
 
 	struct alignas(4) AnimationSubManager_AnimationScheduler_IndexFetcher___buffer_e__FixedBuffer
 	{

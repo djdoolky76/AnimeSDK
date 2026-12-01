@@ -11,26 +11,26 @@ namespace UnityEngine::EventSystems { class PointerEventData; }
 namespace UnityEngine::UI::Extension { class UIButtonEx; }
 namespace UnityEngine::UI::Extension { class UILocalizationText; }
 
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_GET_PARENTSCROLLVIEW_OFFSET UNITYSDK_OFFSET(0x14B01560)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_GET_SCROLLONLY_OFFSET UNITYSDK_OFFSET(0x14B01540)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ISRAYCASTLOCATIONVALID_OFFSET UNITYSDK_OFFSET(0x14B02AC0)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONBEGINDRAG_OFFSET UNITYSDK_OFFSET(0x14B01580)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONDRAG_OFFSET UNITYSDK_OFFSET(0x14B01F10)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONENDDRAG_OFFSET UNITYSDK_OFFSET(0x14B02210)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONINITIALIZEPOTENTIALDRAG_OFFSET UNITYSDK_OFFSET(0x14B02510)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERCLICK_OFFSET UNITYSDK_OFFSET(0x14B02680)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERDOWN_OFFSET UNITYSDK_OFFSET(0x14B02570)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERUP_OFFSET UNITYSDK_OFFSET(0x14B02610)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONSCROLL_OFFSET UNITYSDK_OFFSET(0x14B02B60)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SETENABLED_OFFSET UNITYSDK_OFFSET(0x14B02A50)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SET_PARENTSCROLLVIEW_OFFSET UNITYSDK_OFFSET(0x14B01570)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SET_SCROLLONLY_OFFSET UNITYSDK_OFFSET(0x14B01550)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_UPDATE_OFFSET UNITYSDK_OFFSET(0x14B02950)
-#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING__CTOR_OFFSET UNITYSDK_OFFSET(0x14B02D80)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_GET_PARENTSCROLLVIEW_OFFSET UNITYSDK_OFFSET(0x13D26F00)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_GET_SCROLLONLY_OFFSET UNITYSDK_OFFSET(0x13D26EE0)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ISRAYCASTLOCATIONVALID_OFFSET UNITYSDK_OFFSET(0x13D28460)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONBEGINDRAG_OFFSET UNITYSDK_OFFSET(0x13D26F20)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONDRAG_OFFSET UNITYSDK_OFFSET(0x13D278B0)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONENDDRAG_OFFSET UNITYSDK_OFFSET(0x13D27BB0)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONINITIALIZEPOTENTIALDRAG_OFFSET UNITYSDK_OFFSET(0x13D27EB0)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERCLICK_OFFSET UNITYSDK_OFFSET(0x13D28020)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERDOWN_OFFSET UNITYSDK_OFFSET(0x13D27F10)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERUP_OFFSET UNITYSDK_OFFSET(0x13D27FB0)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONSCROLL_OFFSET UNITYSDK_OFFSET(0x13D28500)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SETENABLED_OFFSET UNITYSDK_OFFSET(0x13D283F0)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SET_PARENTSCROLLVIEW_OFFSET UNITYSDK_OFFSET(0x13D26F10)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SET_SCROLLONLY_OFFSET UNITYSDK_OFFSET(0x13D26EF0)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_UPDATE_OFFSET UNITYSDK_OFFSET(0x13D282F0)
+#define MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING__CTOR_OFFSET UNITYSDK_OFFSET(0x13D28720)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoScaryNightCardDragForwarding_TypeDefinitionIndex = 78535;
+	inline static constexpr unsigned int MonoScaryNightCardDragForwarding_TypeDefinitionIndex = 40202;
 
 	class MonoScaryNightCardDragForwarding : public ::UnityEngine::MonoBehaviour
 	{
@@ -47,14 +47,14 @@ namespace MoleMole
 		::UnityEngine::UI::Extension::UIButtonEx* DelegateButton; // 0x58
 		::MonoUITableScrollV2* ScrollView; // 0x60
 		::System::Boolean _enabled; // 0x68
-		::System::Boolean _JPAICGOHHKM_k__BackingField; // 0x69
+		::System::Boolean _DJKALEIMKIO_k__BackingField; // 0x69
 		::System::Byte _padding1[0x6];
-		::MonoUITableScrollV2* _HHABFELDHMP_k__BackingField; // 0x70
-		::System::Single FNLFPFKGLKD; // 0x78
-		::System::Boolean OOFAJCOANBB; // 0x7C
-		::System::Boolean EFKKOGOPAKK; // 0x7D
+		::MonoUITableScrollV2* _OPKGNAAHBHE_k__BackingField; // 0x70
+		::System::Single MAKKPACDDED; // 0x78
+		::System::Boolean JLCEFMLJACG; // 0x7C
+		::System::Boolean HMOHJPEPDAE; // 0x7D
 		::System::Byte _padding2[0x2];
-		::UnityEngine::GameObject* JLBDAIMNOOO; // 0x80
+		::UnityEngine::GameObject* HOMMJBIFHPO; // 0x80
 
 		::System::Void _ctor()
 		{
@@ -66,9 +66,9 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_GET_SCROLLONLY_OFFSET))(this);
 		}
 
-		::System::Void set_ScrollOnly(::System::Boolean EGEGIMGMJHN)
+		::System::Void set_ScrollOnly(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SET_SCROLLONLY_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SET_SCROLLONLY_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::MonoUITableScrollV2* get_ParentScrollView()
@@ -76,44 +76,44 @@ namespace MoleMole
 			return ((::MonoUITableScrollV2*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_GET_PARENTSCROLLVIEW_OFFSET))(this);
 		}
 
-		::System::Void set_ParentScrollView(::MonoUITableScrollV2* EGEGIMGMJHN)
+		::System::Void set_ParentScrollView(::MonoUITableScrollV2* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::MonoUITableScrollV2*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SET_PARENTSCROLLVIEW_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::MonoUITableScrollV2*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SET_PARENTSCROLLVIEW_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void OnBeginDrag(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnBeginDrag(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONBEGINDRAG_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONBEGINDRAG_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnDrag(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnDrag(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONDRAG_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONDRAG_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnEndDrag(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnEndDrag(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONENDDRAG_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONENDDRAG_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnInitializePotentialDrag(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnInitializePotentialDrag(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONINITIALIZEPOTENTIALDRAG_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONINITIALIZEPOTENTIALDRAG_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnPointerDown(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnPointerDown(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERDOWN_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERDOWN_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnPointerUp(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnPointerUp(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERUP_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERUP_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnPointerClick(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnPointerClick(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERCLICK_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONPOINTERCLICK_OFFSET))(this, ALOJNMGCDDN);
 		}
 
 		::System::Void Update()
@@ -121,19 +121,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_UPDATE_OFFSET))(this);
 		}
 
-		::System::Void SetEnabled(::System::Boolean DECIDLELLCP)
+		::System::Void SetEnabled(::System::Boolean AJFEGCIIIFK)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SETENABLED_OFFSET))(this, DECIDLELLCP);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_SETENABLED_OFFSET))(this, AJFEGCIIIFK);
 		}
 
-		::System::Boolean IsRaycastLocationValid(::UnityEngine::Vector2 LPFMJMABGNH, ::UnityEngine::Camera* CPBJOCELGNO)
+		::System::Boolean IsRaycastLocationValid(::UnityEngine::Vector2 FCJLLLOAHFO, ::UnityEngine::Camera* FKDJDIAPEGC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Camera*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ISRAYCASTLOCATIONVALID_OFFSET))(this, LPFMJMABGNH, CPBJOCELGNO);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Camera*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ISRAYCASTLOCATIONVALID_OFFSET))(this, FCJLLLOAHFO, FKDJDIAPEGC);
 		}
 
-		::System::Void OnScroll(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnScroll(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONSCROLL_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCARYNIGHTCARDDRAGFORWARDING_ONSCROLL_OFFSET))(this, ALOJNMGCDDN);
 		}
 	};
 }

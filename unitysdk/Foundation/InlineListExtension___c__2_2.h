@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2, typename T3> class Func_3
 
 namespace Foundation
 {
-	inline static constexpr unsigned int InlineListExtension___c__2_2_TypeDefinitionIndex = 9115;
+	inline static constexpr unsigned int InlineListExtension___c__2_2_TypeDefinitionIndex = 9077;
 
 	template <typename T1, typename T2>
 	class InlineListExtension___c__2_2 : public ::System::Object

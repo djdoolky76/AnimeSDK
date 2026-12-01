@@ -4,12 +4,12 @@
 
 namespace FlowCanvas::Nodes { class CustomFunctionEvent; }
 
-#define FLOWCANVAS_NODES_CUSTOMFUNCTIONEVENT___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBAB1F0)
-#define FLOWCANVAS_NODES_CUSTOMFUNCTIONEVENT___C__DISPLAYCLASS19_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1EBAB200)
+#define FLOWCANVAS_NODES_CUSTOMFUNCTIONEVENT___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x202644D0)
+#define FLOWCANVAS_NODES_CUSTOMFUNCTIONEVENT___C__DISPLAYCLASS19_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x202644E0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CustomFunctionEvent___c__DisplayClass19_0_TypeDefinitionIndex = 29304;
+	inline static constexpr unsigned int CustomFunctionEvent___c__DisplayClass19_0_TypeDefinitionIndex = 31003;
 
 	class CustomFunctionEvent___c__DisplayClass19_0 : public ::System::Object
 	{

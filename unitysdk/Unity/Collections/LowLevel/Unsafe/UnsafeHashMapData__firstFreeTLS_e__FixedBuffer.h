@@ -4,7 +4,7 @@
 
 namespace Unity::Collections::LowLevel::Unsafe
 {
-	inline static constexpr unsigned int UnsafeHashMapData__firstFreeTLS_e__FixedBuffer_TypeDefinitionIndex = 18032;
+	inline static constexpr unsigned int UnsafeHashMapData__firstFreeTLS_e__FixedBuffer_TypeDefinitionIndex = 18592;
 
 	struct alignas(4) UnsafeHashMapData__firstFreeTLS_e__FixedBuffer
 	{

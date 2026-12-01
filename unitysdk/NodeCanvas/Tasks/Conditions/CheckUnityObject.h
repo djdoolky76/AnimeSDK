@@ -6,19 +6,19 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 namespace UnityEngine { class Object; }
 
-#define NODECANVAS_TASKS_CONDITIONS_CHECKUNITYOBJECT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1E7B8B10)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKUNITYOBJECT_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1E7B8B50)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKUNITYOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B8BE0)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKUNITYOBJECT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1FED82F0)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKUNITYOBJECT_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1FED8330)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKUNITYOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FED83C0)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CheckUnityObject_TypeDefinitionIndex = 29775;
+	inline static constexpr unsigned int CheckUnityObject_TypeDefinitionIndex = 30931;
 
 	class CheckUnityObject : public ::NodeCanvas::Framework::ConditionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Object*>* valueA; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Object*>* valueB; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Object*>* valueB; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Object*>* valueA; // 0x68
 
 		::System::Void _ctor()
 		{

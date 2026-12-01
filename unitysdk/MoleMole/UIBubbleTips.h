@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BNDGEFKCNPE.h"
-#include "unitysdk/FAKODLEPJOA.h"
-#include "unitysdk/HONDAKBIFKM.h"
+#include "unitysdk/BDANDOLBPDG.h"
+#include "unitysdk/GCKKPEHFDNL.h"
+#include "unitysdk/HGFNBFEAIHA.h"
+#include "unitysdk/MKKJJIIEAPP.h"
 #include "unitysdk/MoleMole/TipShowObj.h"
-#include "unitysdk/NKJFLOBLNNF.h"
 #include "unitysdk/System/Nullable_1.h"
 
-class CJIFEPECODO;
+class CFGNGPDDDFN;
 namespace System { class Action; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
@@ -15,23 +15,23 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIBUBBLETIPS_FILLPARAMMAP_OFFSET UNITYSDK_OFFSET(0x17054440)
-#define MOLEMOLE_UIBUBBLETIPS_FILLPARAM_OFFSET UNITYSDK_OFFSET(0x17054250)
-#define MOLEMOLE_UIBUBBLETIPS_GETBUBBLETEXT_OFFSET UNITYSDK_OFFSET(0x170540D0)
-#define MOLEMOLE_UIBUBBLETIPS_GET_ISDELAYSHOW_OFFSET UNITYSDK_OFFSET(0x17055260)
-#define MOLEMOLE_UIBUBBLETIPS_ISMIDDLETIPWHITELIST_OFFSET UNITYSDK_OFFSET(0x17055270)
-#define MOLEMOLE_UIBUBBLETIPS_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x17055420)
-#define MOLEMOLE_UIBUBBLETIPS_RESET_OFFSET UNITYSDK_OFFSET(0x17053980)
-#define MOLEMOLE_UIBUBBLETIPS_SENDEXTRAFINISH_OFFSET UNITYSDK_OFFSET(0x17054EC0)
-#define MOLEMOLE_UIBUBBLETIPS_SENDFINISH_OFFSET UNITYSDK_OFFSET(0x17054F20)
-#define MOLEMOLE_UIBUBBLETIPS_TRIGGERWAITSTART_OFFSET UNITYSDK_OFFSET(0x17055200)
-#define MOLEMOLE_UIBUBBLETIPS__CTOR_OFFSET UNITYSDK_OFFSET(0x170539F0)
-#define MOLEMOLE_UIBUBBLETIPS__FILLPARAMMAP_G___FILLPARAMMAP_48_0_OFFSET UNITYSDK_OFFSET(0x17054620)
-#define MOLEMOLE_UIBUBBLETIPS__ONPROCESS_B__55_0_OFFSET UNITYSDK_OFFSET(0x17055970)
+#define MOLEMOLE_UIBUBBLETIPS_FILLPARAMMAP_OFFSET UNITYSDK_OFFSET(0x19671EA0)
+#define MOLEMOLE_UIBUBBLETIPS_FILLPARAM_OFFSET UNITYSDK_OFFSET(0x19671CC0)
+#define MOLEMOLE_UIBUBBLETIPS_GETBUBBLETEXT_OFFSET UNITYSDK_OFFSET(0x19671B40)
+#define MOLEMOLE_UIBUBBLETIPS_GET_ISDELAYSHOW_OFFSET UNITYSDK_OFFSET(0x19672CC0)
+#define MOLEMOLE_UIBUBBLETIPS_ISMIDDLETIPWHITELIST_OFFSET UNITYSDK_OFFSET(0x19672CD0)
+#define MOLEMOLE_UIBUBBLETIPS_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x19672E80)
+#define MOLEMOLE_UIBUBBLETIPS_RESET_OFFSET UNITYSDK_OFFSET(0x19671440)
+#define MOLEMOLE_UIBUBBLETIPS_SENDEXTRAFINISH_OFFSET UNITYSDK_OFFSET(0x19672900)
+#define MOLEMOLE_UIBUBBLETIPS_SENDFINISH_OFFSET UNITYSDK_OFFSET(0x19672970)
+#define MOLEMOLE_UIBUBBLETIPS_TRIGGERWAITSTART_OFFSET UNITYSDK_OFFSET(0x19672C60)
+#define MOLEMOLE_UIBUBBLETIPS__CTOR_OFFSET UNITYSDK_OFFSET(0x196714B0)
+#define MOLEMOLE_UIBUBBLETIPS__FILLPARAMMAP_G___FILLPARAMMAP_48_0_OFFSET UNITYSDK_OFFSET(0x19672080)
+#define MOLEMOLE_UIBUBBLETIPS__ONPROCESS_B__55_0_OFFSET UNITYSDK_OFFSET(0x196733D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBubbleTips_TypeDefinitionIndex = 80177;
+	inline static constexpr unsigned int UIBubbleTips_TypeDefinitionIndex = 68646;
 
 	class UIBubbleTips : public ::MoleMole::TipShowObj
 	{
@@ -43,48 +43,47 @@ namespace MoleMole
 		// static const ::System::String* PureCurrent; // 0x0
 		// static const ::System::String* PureItemID; // 0x0
 		// static const ::System::Int32 PopWindowTipID = 0x1895F; // 0x0
-		::System::String* UpdateTextCallbackCacheString; // 0x30
-		::HONDAKBIFKM bubbleData; // 0x38
-		::CJIFEPECODO* extra; // 0x68
-		::System::String* taskDesc; // 0x70
-		::System::Collections::Generic::List_1<::System::String*>* UpdateTextCallbackCacheStringParamList; // 0x78
-		::System::String* RealShowText; // 0x80
-		::System::String* tipText; // 0x88
-		::System::String* soundKey; // 0x90
-		::System::Action* CustomInitAction; // 0x98
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* sceneVarDic; // 0xA0
-		::System::Action* OnShowed; // 0xA8
-		::System::String* overrideTipsIcon; // 0xB0
-		::System::String* UpdateTextCallbackCacheStringParam; // 0xB8
-		::System::Action* startAddWaitListCallback; // 0xC0
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* specialsDic; // 0xC8
-		::System::Action_1<::NKJFLOBLNNF>* UpdateTextCallback; // 0xD0
-		::System::Action* finishCallback; // 0xD8
-		::System::Func_2<::System::String*, ::System::String*>* InitTextCallback; // 0xE0
-		::System::String* voiceKey; // 0xE8
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* paramMap; // 0xF0
-		::System::Int32 tipid; // 0xF8
-		::System::Int32 taskCurrent; // 0xFC
-		::System::Int32 taskTotal; // 0x100
-		::System::Int32 extParam; // 0x104
-		::System::Boolean hasExtra; // 0x108
-		::System::Boolean UseUpdateTextAnim; // 0x109
-		::System::Boolean canSkip; // 0x10A
-		::System::Byte _padding0[0x1];
-		::System::Int32 tipflagid; // 0x10C
-		::System::Int32 OverrideAvatarId; // 0x110
-		::System::Int32 soundID; // 0x114
-		::System::Single soundPlayedTime; // 0x118
-		::System::Boolean SoundPlayedFinish; // 0x11C
-		::System::Boolean IsUpdateTextAnim; // 0x11D
-		::System::Boolean isSoundPlayed; // 0x11E
-		::System::Nullable_1<::System::Boolean> ShowWhenMiddleTip; // 0x11F
-		::BNDGEFKCNPE UpdateType; // 0x124
-		::System::Int32 VoiceSourceTag; // 0x128
+		::System::String* UpdateTextCallbackCacheStringParam; // 0x30
+		::System::String* soundKey; // 0x38
+		::BDANDOLBPDG bubbleData; // 0x40
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* sceneVarDic; // 0x70
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* paramMap; // 0x78
+		::System::String* tipText; // 0x80
+		::System::Action* OnShowed; // 0x88
+		::System::String* taskDesc; // 0x90
+		::System::String* UpdateTextCallbackCacheString; // 0x98
+		::CFGNGPDDDFN* extra; // 0xA0
+		::System::Action* finishCallback; // 0xA8
+		::System::Action* CustomInitAction; // 0xB0
+		::System::String* overrideTipsIcon; // 0xB8
+		::System::String* voiceKey; // 0xC0
+		::System::Func_2<::System::String*, ::System::String*>* InitTextCallback; // 0xC8
+		::System::Collections::Generic::List_1<::System::String*>* UpdateTextCallbackCacheStringParamList; // 0xD0
+		::System::String* RealShowText; // 0xD8
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* specialsDic; // 0xE0
+		::System::Action* startAddWaitListCallback; // 0xE8
+		::System::Action_1<::HGFNBFEAIHA>* UpdateTextCallback; // 0xF0
+		::System::Int32 VoiceSourceTag; // 0xF8
+		::System::Int32 extParam; // 0xFC
+		::System::Nullable_1<::System::Boolean> ShowWhenMiddleTip; // 0x100
+		::System::Boolean isSoundPlayed; // 0x102
+		::System::Boolean canSkip; // 0x103
+		::System::Boolean hasExtra; // 0x104
+		::System::Boolean SoundPlayedFinish; // 0x105
+		::System::Boolean UseUpdateTextAnim; // 0x106
+		::System::Boolean IsUpdateTextAnim; // 0x107
+		::System::Single soundPlayedTime; // 0x108
+		::MKKJJIIEAPP UpdateType; // 0x10C
+		::System::Int32 soundID; // 0x110
+		::System::Int32 taskTotal; // 0x114
+		::System::Int32 tipflagid; // 0x118
+		::System::Int32 OverrideAvatarId; // 0x11C
+		::System::Int32 tipid; // 0x120
+		::System::Int32 taskCurrent; // 0x124
 
-		::System::Void _ctor(::System::Int32 tipid, ::FAKODLEPJOA page, ::System::Nullable_1<::HONDAKBIFKM> bubbleParam, ::CJIFEPECODO* extra, ::System::Action* finishCallback)
+		::System::Void _ctor(::System::Int32 tipid, ::GCKKPEHFDNL page, ::System::Nullable_1<::BDANDOLBPDG> bubbleParam, ::CFGNGPDDDFN* extra, ::System::Action* finishCallback)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::FAKODLEPJOA, ::System::Nullable_1<::HONDAKBIFKM>, ::CJIFEPECODO*, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUBBLETIPS__CTOR_OFFSET))(this, tipid, page, bubbleParam, extra, finishCallback);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::GCKKPEHFDNL, ::System::Nullable_1<::BDANDOLBPDG>, ::CFGNGPDDDFN*, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUBBLETIPS__CTOR_OFFSET))(this, tipid, page, bubbleParam, extra, finishCallback);
 		}
 
 		::System::Void Reset()

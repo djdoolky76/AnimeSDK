@@ -5,7 +5,7 @@
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadNodeToken_1_TypeDefinitionIndex = 8255;
+	inline static constexpr unsigned int AssetLoadNodeToken_1_TypeDefinitionIndex = 8695;
 
 	template <typename T>
 	struct alignas(4) AssetLoadNodeToken_1

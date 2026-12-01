@@ -5,19 +5,20 @@
 namespace MoleMole { class UIABInLevelCampInfoWidgetController; }
 namespace MoleMole { class UIABInLevelGeneralWidgetController; }
 
-#define MOLEMOLE_UIABINLEVELGENERALWIDGETCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0BEED0)
-#define MOLEMOLE_UIABINLEVELGENERALWIDGETCONTROLLER___C__DISPLAYCLASS21_0__TOGGLECAMPINFO_B__1_OFFSET UNITYSDK_OFFSET(0x1A0BEEE0)
+#define MOLEMOLE_UIABINLEVELGENERALWIDGETCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C50D4A0)
+#define MOLEMOLE_UIABINLEVELGENERALWIDGETCONTROLLER___C__DISPLAYCLASS21_0__TOGGLECAMPINFO_B__1_OFFSET UNITYSDK_OFFSET(0x1C50D4B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIABInLevelGeneralWidgetController___c__DisplayClass21_0_TypeDefinitionIndex = 86032;
+	inline static constexpr unsigned int UIABInLevelGeneralWidgetController___c__DisplayClass21_0_TypeDefinitionIndex = 77593;
 
 	class UIABInLevelGeneralWidgetController___c__DisplayClass21_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIABInLevelGeneralWidgetController* __4__this; // 0x10
-		::System::Int32 campId; // 0x18
-		::System::Boolean isAdd; // 0x1C
+		::System::Boolean isAdd; // 0x18
+		::System::Byte _padding0[0x3];
+		::System::Int32 campId; // 0x1C
 
 		::System::Void _ctor()
 		{

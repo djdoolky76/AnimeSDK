@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_BACKENDAUDIOPAUSESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14D9E320)
+#define MOLEMOLE_BACKENDAUDIOPAUSESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x10856EA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BackendAudioPauseSettingContext_TypeDefinitionIndex = 46884;
+	inline static constexpr unsigned int BackendAudioPauseSettingContext_TypeDefinitionIndex = 95050;
 
 	class BackendAudioPauseSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

@@ -7,7 +7,7 @@ namespace ObservableCollections { template <typename T> class RingBuffer_1; }
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ObservableRingBuffer_1_TypeDefinitionIndex = 28177;
+	inline static constexpr unsigned int ObservableRingBuffer_1_TypeDefinitionIndex = 29043;
 
 	template <typename T>
 	class ObservableRingBuffer_1 : public ::System::Object

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define PARADOXNOTION_DESIGN_NODEHIDEIFATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B8C10)
+#define PARADOXNOTION_DESIGN_NODEHIDEIFATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FED83F0)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int NodeHideIfAttribute_TypeDefinitionIndex = 29929;
+	inline static constexpr unsigned int NodeHideIfAttribute_TypeDefinitionIndex = 30048;
 
 	class NodeHideIfAttribute : public ::System::Attribute
 	{

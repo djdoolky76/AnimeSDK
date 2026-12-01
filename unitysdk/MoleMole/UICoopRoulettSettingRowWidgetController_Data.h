@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UICOOPROULETTSETTINGROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1800B2E0)
+#define MOLEMOLE_UICOOPROULETTSETTINGROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A9F9CC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopRoulettSettingRowWidgetController_Data_TypeDefinitionIndex = 85948;
+	inline static constexpr unsigned int UICoopRoulettSettingRowWidgetController_Data_TypeDefinitionIndex = 58120;
 
 	class UICoopRoulettSettingRowWidgetController_Data : public ::System::Object
 	{

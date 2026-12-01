@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_DirectorRenderImage_TypeDefinitionIndex = 5648;
+	inline static constexpr unsigned int PostLateUpdate_DirectorRenderImage_TypeDefinitionIndex = 5651;
 
 	struct alignas(4) PostLateUpdate_DirectorRenderImage
 	{

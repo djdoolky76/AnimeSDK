@@ -7,7 +7,7 @@ namespace UnityEngine::UIElements { class VisualElement; }
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int FocusController_FocusedElement_TypeDefinitionIndex = 27469;
+	inline static constexpr unsigned int FocusController_FocusedElement_TypeDefinitionIndex = 28363;
 
 	struct alignas(8) FocusController_FocusedElement
 	{

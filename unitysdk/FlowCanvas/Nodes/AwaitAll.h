@@ -5,23 +5,23 @@
 
 namespace FlowCanvas { class FlowOutput; }
 
-#define FLOWCANVAS_NODES_AWAITALL_CHECK_OFFSET UNITYSDK_OFFSET(0x1D5D01B0)
-#define FLOWCANVAS_NODES_AWAITALL_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x1D5CFFB0)
-#define FLOWCANVAS_NODES_AWAITALL_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1D5D00B0)
-#define FLOWCANVAS_NODES_AWAITALL_RESET_OFFSET UNITYSDK_OFFSET(0x1D5D0030)
-#define FLOWCANVAS_NODES_AWAITALL__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5D02F0)
+#define FLOWCANVAS_NODES_AWAITALL_CHECK_OFFSET UNITYSDK_OFFSET(0x1EC848A0)
+#define FLOWCANVAS_NODES_AWAITALL_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x1EC846A0)
+#define FLOWCANVAS_NODES_AWAITALL_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1EC847A0)
+#define FLOWCANVAS_NODES_AWAITALL_RESET_OFFSET UNITYSDK_OFFSET(0x1EC84720)
+#define FLOWCANVAS_NODES_AWAITALL__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC849E0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int AwaitAll_TypeDefinitionIndex = 30384;
+	inline static constexpr unsigned int AwaitAll_TypeDefinitionIndex = 30851;
 
 	class AwaitAll : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::Il2CppArray<::System::Single>* calls; // 0xA8
-		::FlowCanvas::FlowOutput* fOut; // 0xB0
-		::System::Int32 _portCount; // 0xB8
-		::System::Single maxAwaitTime; // 0xBC
+		::FlowCanvas::FlowOutput* fOut; // 0xA8
+		::Il2CppArray<::System::Single>* calls; // 0xB0
+		::System::Single maxAwaitTime; // 0xB8
+		::System::Int32 _portCount; // 0xBC
 
 		::System::Void _ctor()
 		{

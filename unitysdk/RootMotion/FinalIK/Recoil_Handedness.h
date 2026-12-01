@@ -3,7 +3,7 @@
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int Recoil_Handedness_TypeDefinitionIndex = 36966;
+	inline static constexpr unsigned int Recoil_Handedness_TypeDefinitionIndex = 37824;
 
 	enum class Recoil_Handedness : ::System::Int32
 	{

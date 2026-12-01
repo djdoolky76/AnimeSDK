@@ -4,12 +4,12 @@
 
 namespace System { class Type; }
 
-#define MOLEMOLE_CHARACTERSCRIPTCONFIGBASE___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12759430)
-#define MOLEMOLE_CHARACTERSCRIPTCONFIGBASE___C__DISPLAYCLASS24_0__FILTERQTECAMERABASEINFO_B__0_OFFSET UNITYSDK_OFFSET(0x12759440)
+#define MOLEMOLE_CHARACTERSCRIPTCONFIGBASE___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13E02350)
+#define MOLEMOLE_CHARACTERSCRIPTCONFIGBASE___C__DISPLAYCLASS24_0__FILTERQTECAMERABASEINFO_B__0_OFFSET UNITYSDK_OFFSET(0x13E02360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CharacterScriptConfigBase___c__DisplayClass24_0_TypeDefinitionIndex = 41076;
+	inline static constexpr unsigned int CharacterScriptConfigBase___c__DisplayClass24_0_TypeDefinitionIndex = 82987;
 
 	class CharacterScriptConfigBase___c__DisplayClass24_0 : public ::System::Object
 	{

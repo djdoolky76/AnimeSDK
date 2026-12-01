@@ -13,11 +13,11 @@ namespace MoleMole::Cameras { template <typename T> class NapVirtual3DActionCame
 namespace UnityEngine { class Camera; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_CAMERAS_MONOPIPELINEMOVECAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0xFFBFDC0)
+#define MOLEMOLE_CAMERAS_MONOPIPELINEMOVECAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x10865E00)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int MonoPipelineMoveCamera_TypeDefinitionIndex = 54753;
+	inline static constexpr unsigned int MonoPipelineMoveCamera_TypeDefinitionIndex = 54171;
 
 	class MonoPipelineMoveCamera : public ::UnityEngine::MonoBehaviour
 	{

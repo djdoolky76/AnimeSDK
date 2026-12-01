@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_OverseaAccountListLogoutConfirmOption_TypeDefinitionIndex = 20547;
+	inline static constexpr unsigned int PluginUIConstants_OverseaAccountListLogoutConfirmOption_TypeDefinitionIndex = 21149;
 
 	class PluginUIConstants_OverseaAccountListLogoutConfirmOption : public ::System::Object
 	{

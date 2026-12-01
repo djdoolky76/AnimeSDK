@@ -5,16 +5,16 @@
 #include "unitysdk/MoleMole/HollowChessboard/ColorModifyInfo.h"
 #include "unitysdk/System/Nullable_1.h"
 
-class AENDIENHBKL;
+class JDAONIPFMHA;
 namespace UnityEngine { class ParticleSystem; }
 
-#define MOLEMOLE_CONFIG_HOLLOWPARTICLESCREENCOLORMODULECONFIG_CREATEMODULE_OFFSET UNITYSDK_OFFSET(0x16543BF0)
-#define MOLEMOLE_CONFIG_HOLLOWPARTICLESCREENCOLORMODULECONFIG_GETMODULEID_OFFSET UNITYSDK_OFFSET(0x16543D90)
-#define MOLEMOLE_CONFIG_HOLLOWPARTICLESCREENCOLORMODULECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16543E60)
+#define MOLEMOLE_CONFIG_HOLLOWPARTICLESCREENCOLORMODULECONFIG_CREATEMODULE_OFFSET UNITYSDK_OFFSET(0x1AB24030)
+#define MOLEMOLE_CONFIG_HOLLOWPARTICLESCREENCOLORMODULECONFIG_GETMODULEID_OFFSET UNITYSDK_OFFSET(0x1AB241D0)
+#define MOLEMOLE_CONFIG_HOLLOWPARTICLESCREENCOLORMODULECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB242A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowParticleScreenColorModuleConfig_TypeDefinitionIndex = 41750;
+	inline static constexpr unsigned int HollowParticleScreenColorModuleConfig_TypeDefinitionIndex = 63027;
 
 	class HollowParticleScreenColorModuleConfig : public ::MoleMole::Config::HollowChessboardParticleModuleConfig
 	{
@@ -28,9 +28,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWPARTICLESCREENCOLORMODULECONFIG__CTOR_OFFSET))(this);
 		}
 
-		::AENDIENHBKL* CreateModule(::UnityEngine::ParticleSystem* p)
+		::JDAONIPFMHA* CreateModule(::UnityEngine::ParticleSystem* p)
 		{
-			return ((::AENDIENHBKL*(*)(::PVOID, ::UnityEngine::ParticleSystem*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWPARTICLESCREENCOLORMODULECONFIG_CREATEMODULE_OFFSET))(this, p);
+			return ((::JDAONIPFMHA*(*)(::PVOID, ::UnityEngine::ParticleSystem*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOLLOWPARTICLESCREENCOLORMODULECONFIG_CREATEMODULE_OFFSET))(this, p);
 		}
 
 		::System::Int32 GetModuleID()

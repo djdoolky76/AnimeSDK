@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/StructOpsTraitsBase.h"
 
-#define NPCCROWD_ABILITY_FNPCABILITYMOVETARGETFRAGMENT_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0xFD1EAC0)
-#define NPCCROWD_ABILITY_FNPCABILITYMOVETARGETFRAGMENT_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0xFD1EAD0)
+#define NPCCROWD_ABILITY_FNPCABILITYMOVETARGETFRAGMENT_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x1202FF60)
+#define NPCCROWD_ABILITY_FNPCABILITYMOVETARGETFRAGMENT_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x1202FF70)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int FNPCAbilityMoveTargetFragment_StructOpsTypeTraits_TypeDefinitionIndex = 47306;
+	inline static constexpr unsigned int FNPCAbilityMoveTargetFragment_StructOpsTypeTraits_TypeDefinitionIndex = 51152;
 
 	class FNPCAbilityMoveTargetFragment_StructOpsTypeTraits : public ::UnrealTypes::StructOpsTraitsBase
 	{

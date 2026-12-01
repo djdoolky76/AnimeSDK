@@ -8,36 +8,36 @@
 namespace MoleMole::Config { class ScreenEffectBool; }
 namespace MoleMole::Config { class ScreenEffectFloat; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETDOWNSCALEFACTOR_OFFSET UNITYSDK_OFFSET(0x1929C120)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETEFFECTRENDERQUEUE_OFFSET UNITYSDK_OFFSET(0x1929C420)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETFORCEACTIVE_OFFSET UNITYSDK_OFFSET(0x1929C320)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETFORCEDISTORTIONONLOWPLATFORM_OFFSET UNITYSDK_OFFSET(0x1929C3A0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x1929C190)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETRGBSHIFT_OFFSET UNITYSDK_OFFSET(0x1929C210)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETSEPARATERGBINTENSITY_OFFSET UNITYSDK_OFFSET(0x1929C2A0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1929C490)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETDOWNSCALEFACTOR_OFFSET UNITYSDK_OFFSET(0x1BC9B980)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETEFFECTRENDERQUEUE_OFFSET UNITYSDK_OFFSET(0x1BC9BC80)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETFORCEACTIVE_OFFSET UNITYSDK_OFFSET(0x1BC9BB80)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETFORCEDISTORTIONONLOWPLATFORM_OFFSET UNITYSDK_OFFSET(0x1BC9BC00)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x1BC9B9F0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETRGBSHIFT_OFFSET UNITYSDK_OFFSET(0x1BC9BA70)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT_GETSEPARATERGBINTENSITY_OFFSET UNITYSDK_OFFSET(0x1BC9BB00)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDISTORTIONEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC9BCF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityDistortionEffect_TypeDefinitionIndex = 91537;
+	inline static constexpr unsigned int ConfigEntityDistortionEffect_TypeDefinitionIndex = 91994;
 
 	class ConfigEntityDistortionEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectFloat* separateRGBIntensity; // 0x40
+		::MoleMole::Config::ScreenEffectBool* forceDistortionOnLowPlatform; // 0x40
 		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x48
-		::MoleMole::Config::ScreenEffectBool* forceDistortionOnLowPlatform; // 0x50
+		::MoleMole::Config::ScreenEffectFloat* separateRGBIntensity; // 0x50
 		::MoleMole::Config::ScreenEffectBool* forceActive; // 0x58
-		::UnityEngine::Vector3 rgbShift; // 0x60
-		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x6C
-		::MoleMole::Config::ScreenEffectFieldHandleType rgbShiftHandleType; // 0x70
-		::System::Int32 downScaleFactor; // 0x74
-		::MoleMole::Config::ScreenEffectFieldHandleType effectRenderQueueHandleType; // 0x78
-		::MoleMole::Config::ScreenEffectFieldHandleType separateRGBIntensityHandleType; // 0x7C
-		::UnityEngine::NAPRenderPipeline0::DistortionQueueType effectRenderQueue; // 0x80
-		::MoleMole::Config::ScreenEffectFieldHandleType forceDistortionOnLowPlatformHandleType; // 0x84
+		::MoleMole::Config::ScreenEffectFieldHandleType effectRenderQueueHandleType; // 0x60
+		::UnityEngine::NAPRenderPipeline0::DistortionQueueType effectRenderQueue; // 0x64
+		::MoleMole::Config::ScreenEffectFieldHandleType rgbShiftHandleType; // 0x68
+		::MoleMole::Config::ScreenEffectFieldHandleType forceDistortionOnLowPlatformHandleType; // 0x6C
+		::MoleMole::Config::ScreenEffectFieldHandleType separateRGBIntensityHandleType; // 0x70
+		::UnityEngine::Vector3 rgbShift; // 0x74
+		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x80
+		::MoleMole::Config::ScreenEffectFieldHandleType downScaleFactorHandleType; // 0x84
 		::MoleMole::Config::ScreenEffectFieldHandleType forceActiveHandleType; // 0x88
-		::MoleMole::Config::ScreenEffectFieldHandleType downScaleFactorHandleType; // 0x8C
+		::System::Int32 downScaleFactor; // 0x8C
 
 		::System::Void _ctor()
 		{

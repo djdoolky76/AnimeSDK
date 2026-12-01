@@ -5,11 +5,11 @@
 namespace UnityEngine { class CanvasRenderer; }
 namespace UnityEngine::UI { class RawImage; }
 
-#define MOLEMOLE_SPINESKELETONGRAPHICIMAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1249EAF0)
+#define MOLEMOLE_SPINESKELETONGRAPHICIMAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x14814C50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SpineSkeletonGraphicImage_TypeDefinitionIndex = 87913;
+	inline static constexpr unsigned int SpineSkeletonGraphicImage_TypeDefinitionIndex = 84952;
 
 	class SpineSkeletonGraphicImage : public ::System::Object
 	{

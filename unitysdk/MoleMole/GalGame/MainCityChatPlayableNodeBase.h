@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/GalGame/MainCityChatPlayableNodeType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_GALGAME_MAINCITYCHATPLAYABLENODEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1466B970)
+#define MOLEMOLE_GALGAME_MAINCITYCHATPLAYABLENODEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x16484C50)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int MainCityChatPlayableNodeBase_TypeDefinitionIndex = 48461;
+	inline static constexpr unsigned int MainCityChatPlayableNodeBase_TypeDefinitionIndex = 82973;
 
 	class MainCityChatPlayableNodeBase : public ::System::Object
 	{

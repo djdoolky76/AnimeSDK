@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ILPBGPPPHBO.h"
+#include "unitysdk/IJFDENGPOIK.h"
 #include "unitysdk/MoleMole/Config/CampType.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
@@ -10,11 +10,11 @@ namespace RBDDestruction { class BuildingConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Collider; }
 
-#define MOLEMOLE_BATTLE_RBDBATTLEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x11E67A70)
+#define MOLEMOLE_BATTLE_RBDBATTLEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13639FF0)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int RBDBattleData_TypeDefinitionIndex = 71474;
+	inline static constexpr unsigned int RBDBattleData_TypeDefinitionIndex = 54177;
 
 	class RBDBattleData : public ::UnityEngine::MonoBehaviour
 	{
@@ -33,7 +33,7 @@ namespace MoleMole::Battle
 		::RBDDestruction::BuildingConfig* m_bdConfig; // 0x50
 		::System::Single m_fCurrentProtectTime; // 0x58
 		::System::Single m_fCurrentDispearTime; // 0x5C
-		::ILPBGPPPHBO m_unitType; // 0x60
+		::IJFDENGPOIK m_unitType; // 0x60
 
 		::System::Void _ctor()
 		{

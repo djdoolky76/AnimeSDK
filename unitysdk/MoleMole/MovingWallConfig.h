@@ -9,21 +9,21 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MOVINGWALLCONFIG_GETWALLCONFIG_OFFSET UNITYSDK_OFFSET(0x1A711290)
-#define MOLEMOLE_MOVINGWALLCONFIG_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x1A7111A0)
-#define MOLEMOLE_MOVINGWALLCONFIG_RELOADFROMFILE_OFFSET UNITYSDK_OFFSET(0x1A710F80)
-#define MOLEMOLE_MOVINGWALLCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7114B0)
+#define MOLEMOLE_MOVINGWALLCONFIG_GETWALLCONFIG_OFFSET UNITYSDK_OFFSET(0x1347CE70)
+#define MOLEMOLE_MOVINGWALLCONFIG_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x1347CD80)
+#define MOLEMOLE_MOVINGWALLCONFIG_RELOADFROMFILE_OFFSET UNITYSDK_OFFSET(0x1347CB60)
+#define MOLEMOLE_MOVINGWALLCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1347D090)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MovingWallConfig_TypeDefinitionIndex = 83412;
+	inline static constexpr unsigned int MovingWallConfig_TypeDefinitionIndex = 41787;
 
 	class MovingWallConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{
 	public:
 		static ::MoleMole::MovingWallConfig** StaticGet__instance()
 		{
-			return (::MoleMole::MovingWallConfig**)Il2CppClass::FromTypeDefinitionIndex(MovingWallConfig_TypeDefinitionIndex)->GetStaticField(0x3EB10);
+			return (::MoleMole::MovingWallConfig**)Il2CppClass::FromTypeDefinitionIndex(MovingWallConfig_TypeDefinitionIndex)->GetStaticField(0x41CC0);
 		}
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::WallConfig*>*>* Walls; // 0x58
 

@@ -5,7 +5,7 @@
 
 namespace Foundation::ViewObject::Structures
 {
-	inline static constexpr unsigned int FBattleStateChangeArgs_TypeDefinitionIndex = 49666;
+	inline static constexpr unsigned int FBattleStateChangeArgs_TypeDefinitionIndex = 70650;
 
 	struct alignas(4) FBattleStateChangeArgs
 	{

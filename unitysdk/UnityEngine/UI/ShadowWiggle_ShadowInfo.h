@@ -7,7 +7,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ShadowWiggle_ShadowInfo_TypeDefinitionIndex = 51649;
+	inline static constexpr unsigned int ShadowWiggle_ShadowInfo_TypeDefinitionIndex = 77615;
 
 	struct alignas(4) ShadowWiggle_ShadowInfo
 	{

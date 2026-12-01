@@ -6,11 +6,11 @@
 namespace Code::Logic::Data::ScriptObject::Level { class MoveCoordinate; }
 namespace System { class String; }
 
-#define CODE_LOGIC_DATA_SCRIPTOBJECT_LEVEL_PATTERNTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1534EC90)
+#define CODE_LOGIC_DATA_SCRIPTOBJECT_LEVEL_PATTERNTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x13254D40)
 
 namespace Code::Logic::Data::ScriptObject::Level
 {
-	inline static constexpr unsigned int PatternTimeline_TypeDefinitionIndex = 85164;
+	inline static constexpr unsigned int PatternTimeline_TypeDefinitionIndex = 93970;
 
 	class PatternTimeline : public ::System::Object
 	{

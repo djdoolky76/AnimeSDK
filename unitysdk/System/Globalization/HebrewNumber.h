@@ -6,11 +6,11 @@
 
 namespace System { class String; }
 
-#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_ISDIGIT_OFFSET UNITYSDK_OFFSET(0x1D2B9CA0)
-#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_PARSEBYCHAR_OFFSET UNITYSDK_OFFSET(0x1D2B9A40)
-#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D2B96A0)
-#define SYSTEM_GLOBALIZATION_HEBREWNUMBER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D2B9D90)
-#define SYSTEM_GLOBALIZATION_HEBREWNUMBER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2B9690)
+#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_ISDIGIT_OFFSET UNITYSDK_OFFSET(0x1E9DD4E0)
+#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_PARSEBYCHAR_OFFSET UNITYSDK_OFFSET(0x1E9DD280)
+#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E9DCEE0)
+#define SYSTEM_GLOBALIZATION_HEBREWNUMBER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E9DD5D0)
+#define SYSTEM_GLOBALIZATION_HEBREWNUMBER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9DCED0)
 
 namespace System::Globalization
 {
@@ -19,13 +19,13 @@ namespace System::Globalization
 	class HebrewNumber : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::Il2CppArray<::System::Object*>*>** StaticGet_NumberPasingState()
-		{
-			return (::Il2CppArray<::Il2CppArray<::System::Object*>*>**)Il2CppClass::FromTypeDefinitionIndex(HebrewNumber_TypeDefinitionIndex)->GetStaticField(0xB10);
-		}
 		static ::Il2CppArray<::System::Object*>** StaticGet_HebrewValues()
 		{
-			return (::Il2CppArray<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(HebrewNumber_TypeDefinitionIndex)->GetStaticField(0xB18);
+			return (::Il2CppArray<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(HebrewNumber_TypeDefinitionIndex)->GetStaticField(0xB10);
+		}
+		static ::Il2CppArray<::Il2CppArray<::System::Object*>*>** StaticGet_NumberPasingState()
+		{
+			return (::Il2CppArray<::Il2CppArray<::System::Object*>*>**)Il2CppClass::FromTypeDefinitionIndex(HebrewNumber_TypeDefinitionIndex)->GetStaticField(0xB18);
 		}
 		static ::System::Char* StaticGet_maxHebrewNumberCh()
 		{

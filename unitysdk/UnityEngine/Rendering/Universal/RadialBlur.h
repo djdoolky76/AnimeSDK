@@ -10,13 +10,13 @@ namespace UnityEngine::NAPRenderPipeline0 { class Vector2Parameter; }
 namespace UnityEngine::Rendering::Universal { class DownSampleParameter; }
 namespace UnityEngine::Rendering::Universal { class SampleDistanceModeParameter; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_RADIALBLUR_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x1E8F41F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_RADIALBLUR_ISTILECOMPATIBLE_OFFSET UNITYSDK_OFFSET(0x1E8F4290)
-#define UNITYENGINE_RENDERING_UNIVERSAL_RADIALBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F42D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_RADIALBLUR_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x1FFCDFD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_RADIALBLUR_ISTILECOMPATIBLE_OFFSET UNITYSDK_OFFSET(0x1FFCE070)
+#define UNITYENGINE_RENDERING_UNIVERSAL_RADIALBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFCE0B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int RadialBlur_TypeDefinitionIndex = 26669;
+	inline static constexpr unsigned int RadialBlur_TypeDefinitionIndex = 27974;
 
 	class RadialBlur : public ::UnityEngine::NAPRenderPipeline0::VolumeComponent
 	{

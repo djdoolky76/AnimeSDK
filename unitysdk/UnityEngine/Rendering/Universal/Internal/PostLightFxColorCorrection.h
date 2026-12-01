@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_POSTLIGHTFXCOLORCORRECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1C87D280)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_POSTLIGHTFXCOLORCORRECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC68FF0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int PostLightFxColorCorrection_TypeDefinitionIndex = 26665;
+	inline static constexpr unsigned int PostLightFxColorCorrection_TypeDefinitionIndex = 27971;
 
 	class PostLightFxColorCorrection : public ::System::Object
 	{

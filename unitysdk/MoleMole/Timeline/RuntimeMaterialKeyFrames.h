@@ -8,12 +8,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALKEYFRAMES_CHJFJPOKFAN_OFFSET UNITYSDK_OFFSET(0x1A728DE0)
-#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALKEYFRAMES__CTOR_OFFSET UNITYSDK_OFFSET(0x1A728D00)
+#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALKEYFRAMES_JBKKOIACLOJ_OFFSET UNITYSDK_OFFSET(0x1D9394B0)
+#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALKEYFRAMES__CTOR_OFFSET UNITYSDK_OFFSET(0x1D9393D0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int RuntimeMaterialKeyFrames_TypeDefinitionIndex = 44509;
+	inline static constexpr unsigned int RuntimeMaterialKeyFrames_TypeDefinitionIndex = 53718;
 
 	class RuntimeMaterialKeyFrames : public ::System::Object
 	{
@@ -26,9 +26,9 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALKEYFRAMES__CTOR_OFFSET))(this);
 		}
 
-		::System::Void CHJFJPOKFAN(::System::Boolean JEHCBLBLEAO)
+		::System::Void JBKKOIACLOJ(::System::Boolean FLDLLAGHGGD)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALKEYFRAMES_CHJFJPOKFAN_OFFSET))(this, JEHCBLBLEAO);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALKEYFRAMES_JBKKOIACLOJ_OFFSET))(this, FLDLLAGHGGD);
 		}
 	};
 }

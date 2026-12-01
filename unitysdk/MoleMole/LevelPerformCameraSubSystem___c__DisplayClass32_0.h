@@ -1,0 +1,62 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NDBPGOLCPGA.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace MoleMole { class LevelPerformCameraSubSystem; }
+
+#define MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13456D90)
+#define MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__0_OFFSET UNITYSDK_OFFSET(0x13456E00)
+#define MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__1_OFFSET UNITYSDK_OFFSET(0x13456E10)
+#define MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__2_OFFSET UNITYSDK_OFFSET(0x13456E50)
+#define MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__3_OFFSET UNITYSDK_OFFSET(0x13456E80)
+#define MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__4_OFFSET UNITYSDK_OFFSET(0x13456EA0)
+#define MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__5_OFFSET UNITYSDK_OFFSET(0x13456DA0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int LevelPerformCameraSubSystem___c__DisplayClass32_0_TypeDefinitionIndex = 93033;
+
+	class LevelPerformCameraSubSystem___c__DisplayClass32_0 : public ::System::Object
+	{
+	public:
+		::NDBPGOLCPGA data; // 0x10
+		::MoleMole::LevelPerformCameraSubSystem* __4__this; // 0x68
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__CTOR_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector3 _RefreshLevelPerformCamera_b__5()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__5_OFFSET))(this);
+		}
+
+		::System::Single _RefreshLevelPerformCamera_b__0()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__0_OFFSET))(this);
+		}
+
+		::System::Single _RefreshLevelPerformCamera_b__1()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__1_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector3 _RefreshLevelPerformCamera_b__2()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__2_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector3 _RefreshLevelPerformCamera_b__3()
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__3_OFFSET))(this);
+		}
+
+		::System::Void _RefreshLevelPerformCamera_b__4()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELPERFORMCAMERASUBSYSTEM___C__DISPLAYCLASS32_0__REFRESHLEVELPERFORMCAMERA_B__4_OFFSET))(this);
+		}
+	};
+}

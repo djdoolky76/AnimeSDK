@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_DISCORDAUTHTOKENEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D847060)
+#define MIHOYO_SDK_PC_OS_DISCORDAUTHTOKENEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF0FD10)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int DiscordAuthTokenExtension_TypeDefinitionIndex = 19790;
+	inline static constexpr unsigned int DiscordAuthTokenExtension_TypeDefinitionIndex = 20366;
 
 	class DiscordAuthTokenExtension : public ::System::Object
 	{

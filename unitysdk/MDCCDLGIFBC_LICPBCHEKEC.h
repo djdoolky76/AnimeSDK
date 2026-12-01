@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class MDCCDLGIFBC;
+namespace System { class Action; }
+
+#define MDCCDLGIFBC_LICPBCHEKEC_BOHIGBLIMDN_OFFSET UNITYSDK_OFFSET(0x16303270)
+#define MDCCDLGIFBC_LICPBCHEKEC_INMMHILOMDM_OFFSET UNITYSDK_OFFSET(0x16303370)
+#define MDCCDLGIFBC_LICPBCHEKEC_IPLJOKPCFML_OFFSET UNITYSDK_OFFSET(0x16303510)
+#define MDCCDLGIFBC_LICPBCHEKEC_JANMHDGFKMG_OFFSET UNITYSDK_OFFSET(0x16303300)
+#define MDCCDLGIFBC_LICPBCHEKEC_KMCICNBEGFN_OFFSET UNITYSDK_OFFSET(0x163031D0)
+#define MDCCDLGIFBC_LICPBCHEKEC_LDBEEAGNABM_OFFSET UNITYSDK_OFFSET(0x163034A0)
+#define MDCCDLGIFBC_LICPBCHEKEC_PODHHFJFOMO_OFFSET UNITYSDK_OFFSET(0x163032E0)
+#define MDCCDLGIFBC_LICPBCHEKEC__CTOR_OFFSET UNITYSDK_OFFSET(0x163031C0)
+
+inline static constexpr unsigned int MDCCDLGIFBC_LICPBCHEKEC_TypeDefinitionIndex = 43960;
+
+class MDCCDLGIFBC_LICPBCHEKEC : public ::System::Object
+{
+public:
+	::MDCCDLGIFBC* FNBOEMNMCMG; // 0x10
+	::System::Action* BBECELMJMIA; // 0x18
+	::System::Boolean GLCCJKGFMDI; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDCCDLGIFBC_LICPBCHEKEC__CTOR_OFFSET))(this);
+	}
+
+	::System::Void KMCICNBEGFN()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDCCDLGIFBC_LICPBCHEKEC_KMCICNBEGFN_OFFSET))(this);
+	}
+
+	::System::Void BOHIGBLIMDN()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDCCDLGIFBC_LICPBCHEKEC_BOHIGBLIMDN_OFFSET))(this);
+	}
+
+	::System::Void PODHHFJFOMO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDCCDLGIFBC_LICPBCHEKEC_PODHHFJFOMO_OFFSET))(this);
+	}
+
+	::System::Void JANMHDGFKMG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDCCDLGIFBC_LICPBCHEKEC_JANMHDGFKMG_OFFSET))(this);
+	}
+
+	::System::Void INMMHILOMDM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDCCDLGIFBC_LICPBCHEKEC_INMMHILOMDM_OFFSET))(this);
+	}
+
+	::System::Void LDBEEAGNABM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDCCDLGIFBC_LICPBCHEKEC_LDBEEAGNABM_OFFSET))(this);
+	}
+
+	::System::Void IPLJOKPCFML()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDCCDLGIFBC_LICPBCHEKEC_IPLJOKPCFML_OFFSET))(this);
+	}
+};

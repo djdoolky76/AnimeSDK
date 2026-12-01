@@ -3,7 +3,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int QueryTypes_TypeDefinitionIndex = 35020;
+	inline static constexpr unsigned int QueryTypes_TypeDefinitionIndex = 35928;
 
 	enum class QueryTypes : ::System::Int32
 	{

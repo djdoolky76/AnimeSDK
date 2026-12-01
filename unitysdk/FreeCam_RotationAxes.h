@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FreeCam_RotationAxes_TypeDefinitionIndex = 75355;
+inline static constexpr unsigned int FreeCam_RotationAxes_TypeDefinitionIndex = 67205;
 
 enum class FreeCam_RotationAxes : ::System::Int32
 {

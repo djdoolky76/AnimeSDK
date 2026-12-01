@@ -4,18 +4,18 @@
 
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define MOLEMOLE_UIWISHLISTCUSTOMSETTINGSLOTPROPERTYSELECTWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x164E32B0)
+#define MOLEMOLE_UIWISHLISTCUSTOMSETTINGSLOTPROPERTYSELECTWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18325D70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWishlistCustomSettingSlotPropertySelectWidgetContext_TypeDefinitionIndex = 76323;
+	inline static constexpr unsigned int UIWishlistCustomSettingSlotPropertySelectWidgetContext_TypeDefinitionIndex = 76973;
 
 	class UIWishlistCustomSettingSlotPropertySelectWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Action_2<::System::Int32, ::System::UInt32>* OnPropertySelect; // 0x28
-		::System::Int32 SlotIndex; // 0x30
-		::System::UInt32 InitPropertyId; // 0x34
+		::System::UInt32 InitPropertyId; // 0x30
+		::System::Int32 SlotIndex; // 0x34
 
 		::System::Void _ctor()
 		{

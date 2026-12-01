@@ -3,15 +3,15 @@
 #include "unitysdk/MoleMole/RealtimeQTETaskUIPositionType.h"
 #include "unitysdk/System/Object.h"
 
-class BCMJNECADGK;
+class JNHLIKJIBAF;
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_REALTIMEQTETASKENTRYBASE_CREATEREALTIMEQTETASK_OFFSET UNITYSDK_OFFSET(0x1925F010)
-#define MOLEMOLE_CONFIG_REALTIMEQTETASKENTRYBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1925F050)
+#define MOLEMOLE_CONFIG_REALTIMEQTETASKENTRYBASE_CREATEREALTIMEQTETASK_OFFSET UNITYSDK_OFFSET(0x1CC48240)
+#define MOLEMOLE_CONFIG_REALTIMEQTETASKENTRYBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC48280)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int RealtimeQTETaskEntryBase_TypeDefinitionIndex = 43717;
+	inline static constexpr unsigned int RealtimeQTETaskEntryBase_TypeDefinitionIndex = 76553;
 
 	class RealtimeQTETaskEntryBase : public ::System::Object
 	{
@@ -43,9 +43,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_REALTIMEQTETASKENTRYBASE__CTOR_OFFSET))(this);
 		}
 
-		::BCMJNECADGK* CreateRealtimeQTETask()
+		::JNHLIKJIBAF* CreateRealtimeQTETask()
 		{
-			return ((::BCMJNECADGK*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_REALTIMEQTETASKENTRYBASE_CREATEREALTIMEQTETASK_OFFSET))(this);
+			return ((::JNHLIKJIBAF*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_REALTIMEQTETASKENTRYBASE_CREATEREALTIMEQTETASK_OFFSET))(this);
 		}
 	};
 }

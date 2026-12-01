@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Experimental/AI/PathQueryStatus.h"
 
-#define STATUSUTILS_ISFAILURE_OFFSET UNITYSDK_OFFSET(0x1EBC6370)
-#define STATUSUTILS_ISINPROGRESS_OFFSET UNITYSDK_OFFSET(0x1EBC63B0)
-#define STATUSUTILS_ISSUCCESS_OFFSET UNITYSDK_OFFSET(0x1EBC6320)
+#define STATUSUTILS_ISFAILURE_OFFSET UNITYSDK_OFFSET(0x1F973770)
+#define STATUSUTILS_ISINPROGRESS_OFFSET UNITYSDK_OFFSET(0x1F9737B0)
+#define STATUSUTILS_ISSUCCESS_OFFSET UNITYSDK_OFFSET(0x1F973720)
 
-inline static constexpr unsigned int StatusUtils_TypeDefinitionIndex = 67555;
+inline static constexpr unsigned int StatusUtils_TypeDefinitionIndex = 53489;
 
 class StatusUtils : public ::System::Object
 {

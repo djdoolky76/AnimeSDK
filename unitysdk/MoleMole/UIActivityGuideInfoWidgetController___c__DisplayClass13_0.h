@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class AKIIBAKCEBN;
+class FEJKBKIDLEA;
 namespace MoleMole { class UIActivityGuideInfoWidgetController; }
 namespace MoleMole { class UIActivityVideoWidgetController; }
 
-#define MOLEMOLE_UIACTIVITYGUIDEINFOWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B92310)
-#define MOLEMOLE_UIACTIVITYGUIDEINFOWIDGETCONTROLLER___C__DISPLAYCLASS13_0__REFRESHSUBTABS_B__0_OFFSET UNITYSDK_OFFSET(0x19B92320)
+#define MOLEMOLE_UIACTIVITYGUIDEINFOWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA01CA0)
+#define MOLEMOLE_UIACTIVITYGUIDEINFOWIDGETCONTROLLER___C__DISPLAYCLASS13_0__REFRESHSUBTABS_B__0_OFFSET UNITYSDK_OFFSET(0x1BA01CB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityGuideInfoWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 53140;
+	inline static constexpr unsigned int UIActivityGuideInfoWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 76919;
 
 	class UIActivityGuideInfoWidgetController___c__DisplayClass13_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIActivityVideoWidgetController* videoCtrl; // 0x10
-		::MoleMole::UIActivityGuideInfoWidgetController* __4__this; // 0x18
-		::AKIIBAKCEBN* questRuleTemplate; // 0x20
+		::MoleMole::UIActivityGuideInfoWidgetController* __4__this; // 0x10
+		::FEJKBKIDLEA* questRuleTemplate; // 0x18
+		::MoleMole::UIActivityVideoWidgetController* videoCtrl; // 0x20
 
 		::System::Void _ctor()
 		{

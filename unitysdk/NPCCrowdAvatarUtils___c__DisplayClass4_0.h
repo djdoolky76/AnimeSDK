@@ -5,10 +5,10 @@
 class NPCCrowdAvatarUtils_CrowdAvatarShaderInfo;
 namespace System { class String; }
 
-#define NPCCROWDAVATARUTILS___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15FB5410)
-#define NPCCROWDAVATARUTILS___C__DISPLAYCLASS4_0__GETCROWDSHADER_B__0_OFFSET UNITYSDK_OFFSET(0x15FB5420)
+#define NPCCROWDAVATARUTILS___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x136A43D0)
+#define NPCCROWDAVATARUTILS___C__DISPLAYCLASS4_0__GETCROWDSHADER_B__0_OFFSET UNITYSDK_OFFSET(0x136A43E0)
 
-inline static constexpr unsigned int NPCCrowdAvatarUtils___c__DisplayClass4_0_TypeDefinitionIndex = 86658;
+inline static constexpr unsigned int NPCCrowdAvatarUtils___c__DisplayClass4_0_TypeDefinitionIndex = 83772;
 
 class NPCCrowdAvatarUtils___c__DisplayClass4_0 : public ::System::Object
 {

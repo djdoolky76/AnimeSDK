@@ -7,10 +7,10 @@ class ConfigTextureSheetDataModule_TextureSheetTable;
 namespace MoleMole { class ConfigTextureSheet; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CONFIGTEXTURESHEETDATAMODULE___C__DISPLAYCLASS5_0__CREATEOP_B__2_OFFSET UNITYSDK_OFFSET(0x13E1F250)
-#define CONFIGTEXTURESHEETDATAMODULE___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13E1F240)
+#define CONFIGTEXTURESHEETDATAMODULE___C__DISPLAYCLASS5_0__CREATEOP_B__2_OFFSET UNITYSDK_OFFSET(0x1AE4CCE0)
+#define CONFIGTEXTURESHEETDATAMODULE___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1AE4CCD0)
 
-inline static constexpr unsigned int ConfigTextureSheetDataModule___c__DisplayClass5_0_TypeDefinitionIndex = 43799;
+inline static constexpr unsigned int ConfigTextureSheetDataModule___c__DisplayClass5_0_TypeDefinitionIndex = 48819;
 
 class ConfigTextureSheetDataModule___c__DisplayClass5_0 : public ::System::Object
 {

@@ -5,24 +5,24 @@
 
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA___C_KEHKCEEBFHN_OFFSET UNITYSDK_OFFSET(0x10D399C0)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x10D39970)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x10D399B0)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA___C_NIKIBIBEMGA_OFFSET UNITYSDK_OFFSET(0x12AB7630)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x12AB75E0)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x12AB7620)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginAttachToCamera___c_TypeDefinitionIndex = 60953;
+	inline static constexpr unsigned int MonoEffectPluginAttachToCamera___c_TypeDefinitionIndex = 84599;
 
 	class MonoEffectPluginAttachToCamera___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginAttachToCamera___c_TypeDefinitionIndex)->GetStaticField(0x38960);
-		}
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__28_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginAttachToCamera___c_TypeDefinitionIndex)->GetStaticField(0x38968);
+			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginAttachToCamera___c_TypeDefinitionIndex)->GetStaticField(0x3BB40);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginAttachToCamera___c_TypeDefinitionIndex)->GetStaticField(0x3BB48);
 		}
 
 		static ::System::Void _cctor()
@@ -35,9 +35,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Int32 KEHKCEEBFHN(::MoleMole::MonoEffectPluginAttachToCamera_AspectOffset DPGFPHIMDEL, ::MoleMole::MonoEffectPluginAttachToCamera_AspectOffset DLJPLHKELCO)
+		::System::Int32 NIKIBIBEMGA(::MoleMole::MonoEffectPluginAttachToCamera_AspectOffset KMNMBHBFMAD, ::MoleMole::MonoEffectPluginAttachToCamera_AspectOffset EHFMEBFEKIL)
 		{
-			return ((::System::Int32(*)(::PVOID, ::MoleMole::MonoEffectPluginAttachToCamera_AspectOffset, ::MoleMole::MonoEffectPluginAttachToCamera_AspectOffset))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA___C_KEHKCEEBFHN_OFFSET))(this, DPGFPHIMDEL, DLJPLHKELCO);
+			return ((::System::Int32(*)(::PVOID, ::MoleMole::MonoEffectPluginAttachToCamera_AspectOffset, ::MoleMole::MonoEffectPluginAttachToCamera_AspectOffset))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA___C_NIKIBIBEMGA_OFFSET))(this, KMNMBHBFMAD, EHFMEBFEKIL);
 		}
 	};
 }

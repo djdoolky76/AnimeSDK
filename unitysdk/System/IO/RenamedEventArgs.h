@@ -5,9 +5,9 @@
 
 namespace System { class String; }
 
-#define SYSTEM_IO_RENAMEDEVENTARGS_GET_OLDFULLPATH_OFFSET UNITYSDK_OFFSET(0x1DF2AC80)
-#define SYSTEM_IO_RENAMEDEVENTARGS_GET_OLDNAME_OFFSET UNITYSDK_OFFSET(0x1DF2AC90)
-#define SYSTEM_IO_RENAMEDEVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF2ABF0)
+#define SYSTEM_IO_RENAMEDEVENTARGS_GET_OLDFULLPATH_OFFSET UNITYSDK_OFFSET(0x1F543280)
+#define SYSTEM_IO_RENAMEDEVENTARGS_GET_OLDNAME_OFFSET UNITYSDK_OFFSET(0x1F543290)
+#define SYSTEM_IO_RENAMEDEVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5431F0)
 
 namespace System::IO
 {
@@ -16,8 +16,8 @@ namespace System::IO
 	class RenamedEventArgs : public ::System::IO::FileSystemEventArgs
 	{
 	public:
-		::System::String* oldName; // 0x28
-		::System::String* oldFullPath; // 0x30
+		::System::String* oldFullPath; // 0x28
+		::System::String* oldName; // 0x30
 
 		::System::Void _ctor(::System::IO::WatcherChangeTypes changeType, ::System::String* directory, ::System::String* name, ::System::String* oldName)
 		{

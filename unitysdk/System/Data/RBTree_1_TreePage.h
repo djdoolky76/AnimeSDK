@@ -4,7 +4,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int RBTree_1_TreePage_TypeDefinitionIndex = 37329;
+	inline static constexpr unsigned int RBTree_1_TreePage_TypeDefinitionIndex = 38247;
 
 	template <typename T>
 	class RBTree_1_TreePage : public ::System::Object

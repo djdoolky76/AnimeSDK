@@ -3,11 +3,11 @@
 
 namespace FluffyUnderware::Curvy::ImportExport
 {
-	inline static constexpr unsigned int FileFormat_TypeDefinitionIndex = 37709;
+	inline static constexpr unsigned int FileFormat_TypeDefinitionIndex = 38602;
 
 	enum class FileFormat : ::System::Int32
 	{
-		SVG = 1,
 		JSON = 0,
+		SVG = 1,
 	};
 }

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define FLOWCANVAS_NODES_EXTRACTVECTOR4_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EBAB250)
-#define FLOWCANVAS_NODES_EXTRACTVECTOR4__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBAB280)
+#define FLOWCANVAS_NODES_EXTRACTVECTOR4_INVOKE_OFFSET UNITYSDK_OFFSET(0x20264530)
+#define FLOWCANVAS_NODES_EXTRACTVECTOR4__CTOR_OFFSET UNITYSDK_OFFSET(0x20264560)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractVector4_TypeDefinitionIndex = 29515;
+	inline static constexpr unsigned int ExtractVector4_TypeDefinitionIndex = 30929;
 
 	class ExtractVector4
 	{

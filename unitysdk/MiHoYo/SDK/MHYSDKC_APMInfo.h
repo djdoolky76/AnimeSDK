@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_APMInfo_TypeDefinitionIndex = 35256;
+	inline static constexpr unsigned int MHYSDKC_APMInfo_TypeDefinitionIndex = 36164;
 
 	class MHYSDKC_APMInfo : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowShopWidgetChildWindowController_CurrencyCountType_TypeDefinitionIndex = 61294;
+	inline static constexpr unsigned int UIHollowShopWidgetChildWindowController_CurrencyCountType_TypeDefinitionIndex = 79270;
 
 	enum class UIHollowShopWidgetChildWindowController_CurrencyCountType : ::System::Int32
 	{

@@ -1,0 +1,74 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NDJOJFEBDBM.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class AJLJIJDNAMI;
+class HJHDHIOGGAI;
+class NPMDJLIFFLE;
+namespace MoleMole::Battle { class Entity; }
+namespace Nap::NapECS { class EcsFilter; }
+namespace Nap::NapECS { class EcsWorld; }
+
+#define OOKKDGFIOKN_ACEIDHIHMDF_OFFSET UNITYSDK_OFFSET(0x15051E80)
+#define OOKKDGFIOKN_AIBFMFAEDFK_OFFSET UNITYSDK_OFFSET(0x150520D0)
+#define OOKKDGFIOKN_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0x150517B0)
+#define OOKKDGFIOKN_IECJJMBMDDA_OFFSET UNITYSDK_OFFSET(0x150521A0)
+#define OOKKDGFIOKN_JAOHJCHNKDE_OFFSET UNITYSDK_OFFSET(0x15051B50)
+#define OOKKDGFIOKN_KBLHFGLBHDK_OFFSET UNITYSDK_OFFSET(0x15051BC0)
+#define OOKKDGFIOKN_OEDKJGMCKHA_OFFSET UNITYSDK_OFFSET(0x15052010)
+#define OOKKDGFIOKN_PLKENJAGDEI_OFFSET UNITYSDK_OFFSET(0x15051D60)
+#define OOKKDGFIOKN__CTOR_OFFSET UNITYSDK_OFFSET(0x15051B00)
+
+inline static constexpr unsigned int OOKKDGFIOKN_TypeDefinitionIndex = 78999;
+
+class OOKKDGFIOKN : public ::NDJOJFEBDBM
+{
+public:
+	::Nap::NapECS::EcsFilter* FKJFAOOCMMJ; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OOKKDGFIOKN__CTOR_OFFSET))(this);
+	}
+
+	::System::Void CreateFilters(::Nap::NapECS::EcsWorld* BPCOEFHKJDL)
+	{
+		return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsWorld*))((::PBYTE)hIl2Cpp + OOKKDGFIOKN_CREATEFILTERS_OFFSET))(this, BPCOEFHKJDL);
+	}
+
+	static ::System::Void JAOHJCHNKDE(::AJLJIJDNAMI* NEFICJPNCCI, ::NPMDJLIFFLE* ABDJEACMJNO)
+	{
+		return ((::System::Void(*)(::AJLJIJDNAMI*, ::NPMDJLIFFLE*))((::PBYTE)hIl2Cpp + OOKKDGFIOKN_JAOHJCHNKDE_OFFSET))(NEFICJPNCCI, ABDJEACMJNO);
+	}
+
+	static ::System::Void OEDKJGMCKHA(::HJHDHIOGGAI* CKIBKCOOHPF, ::MoleMole::Battle::Entity* GKLLGGAELNG)
+	{
+		return ((::System::Void(*)(::HJHDHIOGGAI*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + OOKKDGFIOKN_OEDKJGMCKHA_OFFSET))(CKIBKCOOHPF, GKLLGGAELNG);
+	}
+
+	static ::System::Void PLKENJAGDEI(::AJLJIJDNAMI* NEFICJPNCCI, ::NPMDJLIFFLE* ABDJEACMJNO)
+	{
+		return ((::System::Void(*)(::AJLJIJDNAMI*, ::NPMDJLIFFLE*))((::PBYTE)hIl2Cpp + OOKKDGFIOKN_PLKENJAGDEI_OFFSET))(NEFICJPNCCI, ABDJEACMJNO);
+	}
+
+	static ::System::Void ACEIDHIHMDF(::AJLJIJDNAMI* NEFICJPNCCI, ::System::Boolean LCLNLHLEPNG)
+	{
+		return ((::System::Void(*)(::AJLJIJDNAMI*, ::System::Boolean))((::PBYTE)hIl2Cpp + OOKKDGFIOKN_ACEIDHIHMDF_OFFSET))(NEFICJPNCCI, LCLNLHLEPNG);
+	}
+
+	static ::System::Void KBLHFGLBHDK(::AJLJIJDNAMI* FDFGJKEHCEN, ::System::Single NGFIHLAIEEA)
+	{
+		return ((::System::Void(*)(::AJLJIJDNAMI*, ::System::Single))((::PBYTE)hIl2Cpp + OOKKDGFIOKN_KBLHFGLBHDK_OFFSET))(FDFGJKEHCEN, NGFIHLAIEEA);
+	}
+
+	::System::Void IECJJMBMDDA(::Nap::NapECS::EcsWorld* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsWorld*))((::PBYTE)hIl2Cpp + OOKKDGFIOKN_IECJJMBMDDA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	static ::UnityEngine::Vector3 AIBFMFAEDFK(::AJLJIJDNAMI* FDFGJKEHCEN, ::System::Single DFIICEFONJO)
+	{
+		return ((::UnityEngine::Vector3(*)(::AJLJIJDNAMI*, ::System::Single))((::PBYTE)hIl2Cpp + OOKKDGFIOKN_AIBFMFAEDFK_OFFSET))(FDFGJKEHCEN, DFIICEFONJO);
+	}
+};

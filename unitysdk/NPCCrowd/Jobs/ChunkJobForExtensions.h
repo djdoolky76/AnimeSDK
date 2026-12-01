@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Jobs
 {
-	inline static constexpr unsigned int ChunkJobForExtensions_TypeDefinitionIndex = 8784;
+	inline static constexpr unsigned int ChunkJobForExtensions_TypeDefinitionIndex = 8895;
 
 	class ChunkJobForExtensions : public ::System::Object
 	{

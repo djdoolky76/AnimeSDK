@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::DualShock::LowLevel
 {
-	inline static constexpr unsigned int DualShockHIDOutputReport__unknown2_e__FixedBuffer_TypeDefinitionIndex = 31909;
+	inline static constexpr unsigned int DualShockHIDOutputReport__unknown2_e__FixedBuffer_TypeDefinitionIndex = 32817;
 
 	struct alignas(4) DualShockHIDOutputReport__unknown2_e__FixedBuffer
 	{

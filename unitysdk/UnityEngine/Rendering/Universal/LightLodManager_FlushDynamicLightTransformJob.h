@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/Jobs/TransformAccess.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTLODMANAGER_FLUSHDYNAMICLIGHTTRANSFORMJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x8B0430)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTLODMANAGER_FLUSHDYNAMICLIGHTTRANSFORMJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x92DC80)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LightLodManager_FlushDynamicLightTransformJob_TypeDefinitionIndex = 27234;
+	inline static constexpr unsigned int LightLodManager_FlushDynamicLightTransformJob_TypeDefinitionIndex = 27804;
 
 	struct alignas(8) LightLodManager_FlushDynamicLightTransformJob
 	{

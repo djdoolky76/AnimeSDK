@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigBuffMisc_ConfigLumenMisc_TypeDefinitionIndex = 72969;
+	inline static constexpr unsigned int ConfigBuffMisc_ConfigLumenMisc_TypeDefinitionIndex = 41591;
 
 	struct alignas(8) ConfigBuffMisc_ConfigLumenMisc
 	{

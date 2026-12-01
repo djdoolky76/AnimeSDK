@@ -4,12 +4,12 @@
 
 namespace NPCCrowd::AI { class PathGraphSpawnGroupRuntime; }
 
-#define NPCCROWD_AI_PATHGRAPHSTATERUNTIME___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0xEE73340)
-#define NPCCROWD_AI_PATHGRAPHSTATERUNTIME___C__DISPLAYCLASS16_0__GETSPAWNGROUP_B__0_OFFSET UNITYSDK_OFFSET(0xEE73350)
+#define NPCCROWD_AI_PATHGRAPHSTATERUNTIME___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11F16620)
+#define NPCCROWD_AI_PATHGRAPHSTATERUNTIME___C__DISPLAYCLASS16_0__GETSPAWNGROUP_B__0_OFFSET UNITYSDK_OFFSET(0x11F16630)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphStateRuntime___c__DisplayClass16_0_TypeDefinitionIndex = 55605;
+	inline static constexpr unsigned int PathGraphStateRuntime___c__DisplayClass16_0_TypeDefinitionIndex = 80709;
 
 	class PathGraphStateRuntime___c__DisplayClass16_0 : public ::System::Object
 	{

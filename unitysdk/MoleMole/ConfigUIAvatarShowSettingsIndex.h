@@ -5,12 +5,12 @@
 #include "unitysdk/MoleMole/ConfigUIAvatarShowSettingsIndexEntry.h"
 #include "unitysdk/Foundation/AssetPath.h"
 
-#define MOLEMOLE_CONFIGUIAVATARSHOWSETTINGSINDEX_GET_INDEXASSETPATH_OFFSET UNITYSDK_OFFSET(0x1BA5BBF0)
-#define MOLEMOLE_CONFIGUIAVATARSHOWSETTINGSINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA5BC40)
+#define MOLEMOLE_CONFIGUIAVATARSHOWSETTINGSINDEX_GET_INDEXASSETPATH_OFFSET UNITYSDK_OFFSET(0x1D507610)
+#define MOLEMOLE_CONFIGUIAVATARSHOWSETTINGSINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1D507660)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIAvatarShowSettingsIndex_TypeDefinitionIndex = 41616;
+	inline static constexpr unsigned int ConfigUIAvatarShowSettingsIndex_TypeDefinitionIndex = 88844;
 
 	class ConfigUIAvatarShowSettingsIndex : public ::Foundation::MihoyoSerializedScriptableObject
 	{

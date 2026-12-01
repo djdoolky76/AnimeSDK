@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::Rendering
 {
-	inline static constexpr unsigned int FormatUsage_TypeDefinitionIndex = 6350;
+	inline static constexpr unsigned int FormatUsage_TypeDefinitionIndex = 6353;
 
 	enum class FormatUsage : ::System::Int32
 	{

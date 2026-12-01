@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_ACTIVITYWEBLINKTRAININGINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xFA84610)
+#define MOLEMOLE_ACTIVITYWEBLINKTRAININGINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x125704F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityWeblinkTrainingInfo_TypeDefinitionIndex = 40872;
+	inline static constexpr unsigned int ActivityWeblinkTrainingInfo_TypeDefinitionIndex = 76443;
 
 	class ActivityWeblinkTrainingInfo : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int IVirtualBoneHierarchy_TypeDefinitionIndex = 36781;
+	inline static constexpr unsigned int IVirtualBoneHierarchy_TypeDefinitionIndex = 37774;
 
 	class IVirtualBoneHierarchy
 	{

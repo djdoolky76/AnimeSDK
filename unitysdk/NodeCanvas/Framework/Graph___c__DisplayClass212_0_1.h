@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int Graph___c__DisplayClass212_0_1_TypeDefinitionIndex = 30022;
+	inline static constexpr unsigned int Graph___c__DisplayClass212_0_1_TypeDefinitionIndex = 30475;
 
 	template <typename T>
 	class Graph___c__DisplayClass212_0_1 : public ::System::Object

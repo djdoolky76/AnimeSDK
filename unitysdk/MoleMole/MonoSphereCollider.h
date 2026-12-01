@@ -1,31 +1,31 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/LayerMaskStatic_LDGDJLOILCG.h"
+#include "unitysdk/MoleMole/LayerMaskStatic_DMIJIOJLIJJ.h"
 #include "unitysdk/MoleMole/MonoConfigurableCollider.h"
 #include "unitysdk/UnityEngine/LayerMask.h"
 
 namespace MoleMole::Config { class ConfigTimeDrivenAttackCollider; }
 namespace UnityEngine { class SphereCollider; }
 
-#define MOLEMOLE_MONOSPHERECOLLIDER_AWAKE_OFFSET UNITYSDK_OFFSET(0x135BFA20)
-#define MOLEMOLE_MONOSPHERECOLLIDER_CLEANUP_OFFSET UNITYSDK_OFFSET(0x135BFD70)
-#define MOLEMOLE_MONOSPHERECOLLIDER_DRAWLINE_OFFSET UNITYSDK_OFFSET(0x135BFDD0)
-#define MOLEMOLE_MONOSPHERECOLLIDER_HJAMMCMDOIN_OFFSET UNITYSDK_OFFSET(0x135C0130)
-#define MOLEMOLE_MONOSPHERECOLLIDER_JLIKKGIONDO_OFFSET UNITYSDK_OFFSET(0x135C0140)
-#define MOLEMOLE_MONOSPHERECOLLIDER_KGNCJGKMBBN_OFFSET UNITYSDK_OFFSET(0x135BFF30)
-#define MOLEMOLE_MONOSPHERECOLLIDER_OAINLNDJEOH_OFFSET UNITYSDK_OFFSET(0x135C01D0)
-#define MOLEMOLE_MONOSPHERECOLLIDER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x135BFCF0)
-#define MOLEMOLE_MONOSPHERECOLLIDER_PKJHDIJLBNE_OFFSET UNITYSDK_OFFSET(0x135BFE60)
-#define MOLEMOLE_MONOSPHERECOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x135C00D0)
+#define MOLEMOLE_MONOSPHERECOLLIDER_ADNKLPDCCIM_OFFSET UNITYSDK_OFFSET(0x151411D0)
+#define MOLEMOLE_MONOSPHERECOLLIDER_AWAKE_OFFSET UNITYSDK_OFFSET(0x15140AC0)
+#define MOLEMOLE_MONOSPHERECOLLIDER_CLEANUP_OFFSET UNITYSDK_OFFSET(0x15140E10)
+#define MOLEMOLE_MONOSPHERECOLLIDER_DRAWLINE_OFFSET UNITYSDK_OFFSET(0x15140E70)
+#define MOLEMOLE_MONOSPHERECOLLIDER_IOOGNFEAAMI_OFFSET UNITYSDK_OFFSET(0x15141270)
+#define MOLEMOLE_MONOSPHERECOLLIDER_JNKFKIDJEOP_OFFSET UNITYSDK_OFFSET(0x15140F00)
+#define MOLEMOLE_MONOSPHERECOLLIDER_OAJAKHNOBFC_OFFSET UNITYSDK_OFFSET(0x151411E0)
+#define MOLEMOLE_MONOSPHERECOLLIDER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x15140D90)
+#define MOLEMOLE_MONOSPHERECOLLIDER_PKLGOGMJCDO_OFFSET UNITYSDK_OFFSET(0x15140FD0)
+#define MOLEMOLE_MONOSPHERECOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x15141170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoSphereCollider_TypeDefinitionIndex = 86211;
+	inline static constexpr unsigned int MonoSphereCollider_TypeDefinitionIndex = 60015;
 
 	class MonoSphereCollider : public ::MoleMole::MonoConfigurableCollider
 	{
 	public:
-		::UnityEngine::SphereCollider* DOOHLLGEEPA; // 0x78
+		::UnityEngine::SphereCollider* KLODEHFCADC; // 0x78
 
 		::System::Void _ctor()
 		{
@@ -42,14 +42,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Void DrawLine(::System::Boolean KBJJDPHGEDI)
+		::System::Void DrawLine(::System::Boolean EGNODDHMGKM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_DRAWLINE_OFFSET))(this, KBJJDPHGEDI);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_DRAWLINE_OFFSET))(this, EGNODDHMGKM);
 		}
 
-		::System::Void PKJHDIJLBNE(::MoleMole::Config::ConfigTimeDrivenAttackCollider* DFMKILICPFB, ::UnityEngine::LayerMask FBNGKPGLADH, ::MoleMole::LayerMaskStatic_LDGDJLOILCG BBFAJBKOAOB)
+		::System::Void JNKFKIDJEOP(::MoleMole::Config::ConfigTimeDrivenAttackCollider* HBJOMBHDEDL, ::UnityEngine::LayerMask BHCLJOJLOGO, ::MoleMole::LayerMaskStatic_DMIJIOJLIJJ DFIAOELMIHC)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::ConfigTimeDrivenAttackCollider*, ::UnityEngine::LayerMask, ::MoleMole::LayerMaskStatic_LDGDJLOILCG))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_PKJHDIJLBNE_OFFSET))(this, DFMKILICPFB, FBNGKPGLADH, BBFAJBKOAOB);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::ConfigTimeDrivenAttackCollider*, ::UnityEngine::LayerMask, ::MoleMole::LayerMaskStatic_DMIJIOJLIJJ))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_JNKFKIDJEOP_OFFSET))(this, HBJOMBHDEDL, BHCLJOJLOGO, DFIAOELMIHC);
 		}
 
 		::System::Void CleanUp()
@@ -57,24 +57,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_CLEANUP_OFFSET))(this);
 		}
 
-		::System::Void HJAMMCMDOIN(::MoleMole::Config::ConfigTimeDrivenAttackCollider* MIALFKCCCPI, ::UnityEngine::LayerMask KMGKAIDEIBA, ::MoleMole::LayerMaskStatic_LDGDJLOILCG FDHMCIFPNCK)
+		::System::Void ADNKLPDCCIM(::MoleMole::Config::ConfigTimeDrivenAttackCollider* JHCNJMPAMGC, ::UnityEngine::LayerMask HKHKMBJKEBI, ::MoleMole::LayerMaskStatic_DMIJIOJLIJJ JCDFFNBNOJL)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::ConfigTimeDrivenAttackCollider*, ::UnityEngine::LayerMask, ::MoleMole::LayerMaskStatic_LDGDJLOILCG))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_HJAMMCMDOIN_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA, FDHMCIFPNCK);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::ConfigTimeDrivenAttackCollider*, ::UnityEngine::LayerMask, ::MoleMole::LayerMaskStatic_DMIJIOJLIJJ))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_ADNKLPDCCIM_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
 		}
 
-		::System::Void JLIKKGIONDO()
+		::System::Void PKLGOGMJCDO(::System::Single GCLGPANBPLF)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_JLIKKGIONDO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_PKLGOGMJCDO_OFFSET))(this, GCLGPANBPLF);
 		}
 
-		::System::Void OAINLNDJEOH(::System::Boolean MIALFKCCCPI)
+		::System::Void OAJAKHNOBFC(::System::Boolean JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_OAINLNDJEOH_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_OAJAKHNOBFC_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void KGNCJGKMBBN(::System::Single NCCDJLDKFGA)
+		::System::Void IOOGNFEAAMI()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_KGNCJGKMBBN_OFFSET))(this, NCCDJLDKFGA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPHERECOLLIDER_IOOGNFEAAMI_OFFSET))(this);
 		}
 	};
 }

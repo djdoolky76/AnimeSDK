@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVHSStorePageController_Context_Mode_TypeDefinitionIndex = 57179;
+	inline static constexpr unsigned int UIVHSStorePageController_Context_Mode_TypeDefinitionIndex = 95189;
 
 	enum class UIVHSStorePageController_Context_Mode : ::System::Int32
 	{
-		Normal = 0,
 		MiniGame = 1,
+		Normal = 0,
 	};
 }

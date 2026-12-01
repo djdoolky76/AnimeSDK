@@ -3,12 +3,12 @@
 
 namespace BehaviorDesigner::Runtime { class GenericVariable; }
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDGENERICVARIABLE_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1FDB09B0)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDGENERICVARIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDB0870)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDGENERICVARIABLE_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x21504640)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDGENERICVARIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x21504500)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedGenericVariable_TypeDefinitionIndex = 33465;
+	inline static constexpr unsigned int SharedGenericVariable_TypeDefinitionIndex = 34373;
 
 	class SharedGenericVariable
 	{

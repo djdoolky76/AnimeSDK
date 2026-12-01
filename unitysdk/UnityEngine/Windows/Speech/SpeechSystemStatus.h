@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Windows::Speech
 {
-	inline static constexpr unsigned int SpeechSystemStatus_TypeDefinitionIndex = 5463;
+	inline static constexpr unsigned int SpeechSystemStatus_TypeDefinitionIndex = 5466;
 
 	enum class SpeechSystemStatus : ::System::Int32
 	{

@@ -5,19 +5,19 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIGUIAVATARSHOWDATA___C__DISPLAYCLASS0_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B34BD0)
-#define MOLEMOLE_CONFIGUIAVATARSHOWDATA___C__DISPLAYCLASS0_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x19B34BE0)
+#define MOLEMOLE_CONFIGUIAVATARSHOWDATA___C__DISPLAYCLASS0_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2991B0)
+#define MOLEMOLE_CONFIGUIAVATARSHOWDATA___C__DISPLAYCLASS0_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1C2991C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIAvatarShowData___c__DisplayClass0_0_TypeDefinitionIndex = 75162;
+	inline static constexpr unsigned int ConfigUIAvatarShowData___c__DisplayClass0_0_TypeDefinitionIndex = 74773;
 
 	class ConfigUIAvatarShowData___c__DisplayClass0_0 : public ::System::Object
 	{
 	public:
 		::System::Action_1<::System::String*>* finishCallback; // 0x10
-		::System::Action_1<::System::Single>* moveOneStepCallback; // 0x18
-		::System::String* dataName; // 0x20
+		::System::String* dataName; // 0x18
+		::System::Action_1<::System::Single>* moveOneStepCallback; // 0x20
 		::System::Single progressSpan; // 0x28
 
 		::System::Void _ctor()

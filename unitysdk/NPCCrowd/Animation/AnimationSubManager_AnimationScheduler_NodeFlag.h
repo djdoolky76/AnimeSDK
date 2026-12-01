@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_NodeFlag_TypeDefinitionIndex = 81191;
+	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_NodeFlag_TypeDefinitionIndex = 84357;
 
 	enum class AnimationSubManager_AnimationScheduler_NodeFlag : ::System::Byte
 	{

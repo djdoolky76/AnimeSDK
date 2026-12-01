@@ -7,7 +7,7 @@
 namespace System::Xml::Schema { class XsdBuilder_XsdEndChildFunction; }
 namespace System::Xml::Schema { class XsdBuilder_XsdInitFunction; }
 
-#define SYSTEM_XML_SCHEMA_XSDBUILDER_XSDENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4CCFB0)
+#define SYSTEM_XML_SCHEMA_XSDBUILDER_XSDENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x20BA82B0)
 
 namespace System::Xml::Schema
 {
@@ -16,13 +16,14 @@ namespace System::Xml::Schema
 	class XsdBuilder_XsdEntry : public ::System::Object
 	{
 	public:
-		::System::Xml::Schema::XsdBuilder_XsdEndChildFunction* EndChildFunc; // 0x10
-		::Il2CppArray<::System::Object*>* Attributes; // 0x18
-		::Il2CppArray<::System::Object*>* NextStates; // 0x20
-		::System::Xml::Schema::XsdBuilder_XsdInitFunction* InitFunc; // 0x28
-		::System::Xml::Schema::SchemaNames_Token Name; // 0x30
+		::Il2CppArray<::System::Object*>* NextStates; // 0x10
+		::System::Xml::Schema::XsdBuilder_XsdInitFunction* InitFunc; // 0x18
+		::Il2CppArray<::System::Object*>* Attributes; // 0x20
+		::System::Xml::Schema::XsdBuilder_XsdEndChildFunction* EndChildFunc; // 0x28
+		::System::Boolean ParseContent; // 0x30
+		::System::Byte _padding0[0x3];
 		::System::Xml::Schema::XsdBuilder_State CurrentState; // 0x34
-		::System::Boolean ParseContent; // 0x38
+		::System::Xml::Schema::SchemaNames_Token Name; // 0x38
 
 		::System::Void _ctor(::System::Xml::Schema::SchemaNames_Token n, ::System::Xml::Schema::XsdBuilder_State state, ::Il2CppArray<::System::Object*>* nextStates, ::Il2CppArray<::System::Object*>* attributes, ::System::Xml::Schema::XsdBuilder_XsdInitFunction* init, ::System::Xml::Schema::XsdBuilder_XsdEndChildFunction* end, ::System::Boolean parseContent)
 		{

@@ -3,7 +3,7 @@
 #include "unitysdk/OneBoneLayerRuntimeData.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int Blend2DRuntimeData_TypeDefinitionIndex = 49661;
+inline static constexpr unsigned int Blend2DRuntimeData_TypeDefinitionIndex = 76856;
 
 struct alignas(8) Blend2DRuntimeData
 {

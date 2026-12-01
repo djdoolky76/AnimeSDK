@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline::UnActivation
 {
-	inline static constexpr unsigned int UnActivationTrack_PostPlaybackState_TypeDefinitionIndex = 32541;
+	inline static constexpr unsigned int UnActivationTrack_PostPlaybackState_TypeDefinitionIndex = 33449;
 
 	enum class UnActivationTrack_PostPlaybackState : ::System::Int32
 	{

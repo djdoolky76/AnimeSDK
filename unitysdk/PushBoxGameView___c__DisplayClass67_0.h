@@ -6,16 +6,16 @@
 class PushBoxGameView;
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define PUSHBOXGAMEVIEW___C__DISPLAYCLASS67_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9FC830)
-#define PUSHBOXGAMEVIEW___C__DISPLAYCLASS67_0__TRYENTITYMOVE_B__0_OFFSET UNITYSDK_OFFSET(0x1B9FC840)
+#define PUSHBOXGAMEVIEW___C__DISPLAYCLASS67_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CB16090)
+#define PUSHBOXGAMEVIEW___C__DISPLAYCLASS67_0__TRYENTITYMOVE_B__0_OFFSET UNITYSDK_OFFSET(0x1CB160A0)
 
-inline static constexpr unsigned int PushBoxGameView___c__DisplayClass67_0_TypeDefinitionIndex = 61729;
+inline static constexpr unsigned int PushBoxGameView___c__DisplayClass67_0_TypeDefinitionIndex = 73005;
 
 class PushBoxGameView___c__DisplayClass67_0 : public ::System::Object
 {
 public:
-	::System::Action_2<::MoleMole::HollowChessboard::HollowCell, ::MoleMole::HollowChessboard::HollowCell>* onMoveSuccess; // 0x10
-	::PushBoxGameView* __4__this; // 0x18
+	::PushBoxGameView* __4__this; // 0x10
+	::System::Action_2<::MoleMole::HollowChessboard::HollowCell, ::MoleMole::HollowChessboard::HollowCell>* onMoveSuccess; // 0x18
 
 	::System::Void _ctor()
 	{

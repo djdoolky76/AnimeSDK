@@ -1,8 +1,8 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/MonoEffectPluginAttachToCamera_AspectOffset.h"
-#include "unitysdk/MoleMole/MonoEffectPluginAttachToCamera_FJEONJBIOAB.h"
 #include "unitysdk/MoleMole/MonoEffectPluginAttachToCamera_FovOffset.h"
+#include "unitysdk/MoleMole/MonoEffectPluginAttachToCamera_LOKLDLHBKMO.h"
 #include "unitysdk/MoleMole/MonoEffectPluginAttachToCamera_V3Curve.h"
 #include "unitysdk/MoleMole/MonoEffectPluginBase.h"
 #include "unitysdk/UnityEngine/Vector3.h"
@@ -10,39 +10,39 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_BLIBHKOHFAO_OFFSET UNITYSDK_OFFSET(0x12B59560)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_CBLPICBDCEE_OFFSET UNITYSDK_OFFSET(0x12B58850)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_DHKEJBEMFMP_OFFSET UNITYSDK_OFFSET(0x12B59AA0)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_GETADAPTASPECTOFFSET_OFFSET UNITYSDK_OFFSET(0x12B58590)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_GPBDLOFAHDE_OFFSET UNITYSDK_OFFSET(0x12B59980)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_HENPHINNCGG_OFFSET UNITYSDK_OFFSET(0x12B59E40)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_HEOCKGCDOCM_OFFSET UNITYSDK_OFFSET(0x12B593F0)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_HHLBCDMFFEG_OFFSET UNITYSDK_OFFSET(0x12B595D0)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_IBDFFFLDKDL_OFFSET UNITYSDK_OFFSET(0x12B598C0)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_IBFHAFJPODF_OFFSET UNITYSDK_OFFSET(0x12B59DE0)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_NKCHODBECHA_OFFSET UNITYSDK_OFFSET(0x12B59080)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_PAFBLKOHIDA_OFFSET UNITYSDK_OFFSET(0x12B59A10)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_PIFHOHAKBMC_OFFSET UNITYSDK_OFFSET(0x12B59920)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA__CCTOR_OFFSET UNITYSDK_OFFSET(0x12B59550)
-#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x12B59500)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_BOBKAOPFCMH_OFFSET UNITYSDK_OFFSET(0x14F0F160)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_DAELABJNPEH_OFFSET UNITYSDK_OFFSET(0x14F10240)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_FENMOAALBNG_OFFSET UNITYSDK_OFFSET(0x14F0FD00)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_GETADAPTASPECTOFFSET_OFFSET UNITYSDK_OFFSET(0x14F0EEA0)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_GLDJAOEHDJL_OFFSET UNITYSDK_OFFSET(0x14F0F990)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_GMMMOAJDGHN_OFFSET UNITYSDK_OFFSET(0x14F101B0)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_HNHNGIPBKFN_OFFSET UNITYSDK_OFFSET(0x14F10680)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_IKMDGINLHKM_OFFSET UNITYSDK_OFFSET(0x14F0FE70)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_JCMMFEKENKE_OFFSET UNITYSDK_OFFSET(0x14F102A0)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_KFOCCFLFJGG_OFFSET UNITYSDK_OFFSET(0x14F10590)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_LOKIBFNANGH_OFFSET UNITYSDK_OFFSET(0x14F10620)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_MJPNGODKCAO_OFFSET UNITYSDK_OFFSET(0x14F106F0)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_NDFLMDEIGPB_OFFSET UNITYSDK_OFFSET(0x14F10750)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA__CCTOR_OFFSET UNITYSDK_OFFSET(0x14F0FE60)
+#define MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x14F0FE10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginAttachToCamera_TypeDefinitionIndex = 60948;
+	inline static constexpr unsigned int MonoEffectPluginAttachToCamera_TypeDefinitionIndex = 84597;
 
 	class MonoEffectPluginAttachToCamera : public ::MoleMole::MonoEffectPluginBase
 	{
 	public:
-		static ::System::Single* StaticGet_HKACCIPJAKB()
+		static ::System::Single* StaticGet_NJPGJLIBKJM()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginAttachToCamera_TypeDefinitionIndex)->GetStaticField(0x122C0);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginAttachToCamera_TypeDefinitionIndex)->GetStaticField(0x12F10);
 		}
-		// static const ::System::String* BHIJPFPBMIN; // 0x0
-		// static const ::System::String* BFOKLIIIECF; // 0x0
-		// static const ::System::String* FPACMHFCMEA; // 0x0
-		// static const ::System::String* DIFAAKPDANH; // 0x0
+		// static const ::System::String* JOPJJBMEJDJ; // 0x0
+		// static const ::System::String* FLGFPDGINEL; // 0x0
+		// static const ::System::String* EKDMFKGEEHP; // 0x0
+		// static const ::System::String* FBKPJCPLCGD; // 0x0
 		::System::String* transformRootName; // 0x18
-		::MoleMole::MonoEffectPluginAttachToCamera_FJEONJBIOAB attachStrategy; // 0x20
+		::MoleMole::MonoEffectPluginAttachToCamera_LOKLDLHBKMO attachStrategy; // 0x20
 		::System::Byte _padding0[0x4];
 		::Il2CppArray<::System::Object*>* AspectOffsets; // 0x28
 		::UnityEngine::Vector3 attachOffset; // 0x30
@@ -73,69 +73,69 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA__CCTOR_OFFSET))();
 		}
 
-		::UnityEngine::Vector3 GetAdaptAspectOffset(::System::Single KHPPKNBOGIB, ::System::Single ECMOEENIHME)
+		::UnityEngine::Vector3 GetAdaptAspectOffset(::System::Single IJIFFMIGOEJ, ::System::Single GIAPJIJPLND)
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_GETADAPTASPECTOFFSET_OFFSET))(this, KHPPKNBOGIB, ECMOEENIHME);
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_GETADAPTASPECTOFFSET_OFFSET))(this, IJIFFMIGOEJ, GIAPJIJPLND);
 		}
 
-		::System::Void BLIBHKOHFAO()
+		::System::Void IKMDGINLHKM()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_BLIBHKOHFAO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_IKMDGINLHKM_OFFSET))(this);
 		}
 
-		::UnityEngine::Vector3 CBLPICBDCEE(::System::Single KHPPKNBOGIB, ::System::Single IEMAHGKKOCC)
+		::System::Boolean GMMMOAJDGHN()
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_CBLPICBDCEE_OFFSET))(this, KHPPKNBOGIB, IEMAHGKKOCC);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_GMMMOAJDGHN_OFFSET))(this);
 		}
 
-		::System::Boolean IBDFFFLDKDL()
+		::UnityEngine::Vector3 BOBKAOPFCMH(::System::Single IJIFFMIGOEJ, ::System::Single HLDLLJGEHBE)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_IBDFFFLDKDL_OFFSET))(this);
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_BOBKAOPFCMH_OFFSET))(this, IJIFFMIGOEJ, HLDLLJGEHBE);
 		}
 
-		::System::Boolean PIFHOHAKBMC()
+		::System::Boolean KFOCCFLFJGG()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_PIFHOHAKBMC_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_KFOCCFLFJGG_OFFSET))(this);
 		}
 
-		::System::Boolean GPBDLOFAHDE()
+		::System::Boolean LOKIBFNANGH()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_GPBDLOFAHDE_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_LOKIBFNANGH_OFFSET))(this);
 		}
 
-		::System::Boolean PAFBLKOHIDA()
+		::System::Boolean DAELABJNPEH()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_PAFBLKOHIDA_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_DAELABJNPEH_OFFSET))(this);
 		}
 
-		::System::Void DHKEJBEMFMP()
+		::System::Void HNHNGIPBKFN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_DHKEJBEMFMP_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_HNHNGIPBKFN_OFFSET))(this);
 		}
 
-		::System::Boolean IBFHAFJPODF()
+		::System::Boolean GLDJAOEHDJL(::System::Single IJIFFMIGOEJ, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset& JIEJJPFICLP, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset& BGNGKKMODEN)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_IBFHAFJPODF_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::System::Single, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset&, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_GLDJAOEHDJL_OFFSET))(this, IJIFFMIGOEJ, JIEJJPFICLP, BGNGKKMODEN);
 		}
 
-		::System::Boolean NKCHODBECHA(::System::Single KHPPKNBOGIB, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset& OIOONBIOPFE, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset& KHNALLBHNOO)
+		static ::UnityEngine::Vector3 FENMOAALBNG(::System::Single HLDLLJGEHBE, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset CJHGEGMHFNL, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset MIGGPJPDNEN)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Single, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset&, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_NKCHODBECHA_OFFSET))(this, KHPPKNBOGIB, OIOONBIOPFE, KHNALLBHNOO);
+			return ((::UnityEngine::Vector3(*)(::System::Single, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_FENMOAALBNG_OFFSET))(HLDLLJGEHBE, CJHGEGMHFNL, MIGGPJPDNEN);
 		}
 
-		::System::Boolean HHLBCDMFFEG(::System::Single KHPPKNBOGIB, ::UnityEngine::Vector3& BOGPAHGJOJK)
+		::System::Boolean MJPNGODKCAO()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Single, ::UnityEngine::Vector3&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_HHLBCDMFFEG_OFFSET))(this, KHPPKNBOGIB, BOGPAHGJOJK);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_MJPNGODKCAO_OFFSET))(this);
 		}
 
-		::System::Boolean HENPHINNCGG()
+		::System::Boolean JCMMFEKENKE(::System::Single IJIFFMIGOEJ, ::UnityEngine::Vector3& FEFLDILBLMD)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_HENPHINNCGG_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::System::Single, ::UnityEngine::Vector3&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_JCMMFEKENKE_OFFSET))(this, IJIFFMIGOEJ, FEFLDILBLMD);
 		}
 
-		static ::UnityEngine::Vector3 HEOCKGCDOCM(::System::Single IEMAHGKKOCC, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset OLNDGBHFONK, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset KMKPEGHOIMD)
+		::System::Boolean NDFLMDEIGPB()
 		{
-			return ((::UnityEngine::Vector3(*)(::System::Single, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset, ::MoleMole::MonoEffectPluginAttachToCamera_FovOffset))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_HEOCKGCDOCM_OFFSET))(IEMAHGKKOCC, OLNDGBHFONK, KMKPEGHOIMD);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINATTACHTOCAMERA_NDFLMDEIGPB_OFFSET))(this);
 		}
 	};
 }

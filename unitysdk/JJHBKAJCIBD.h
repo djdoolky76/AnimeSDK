@@ -1,0 +1,121 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JOOBPEFKFEF.h"
+
+class DMMGHOAILON;
+class EBCLJGKEICM;
+class HGMOKPGFINB;
+namespace MoleMole { class UIBangkovBagBtnWidgetController; }
+namespace MoleMole { class UIBaseController; }
+namespace System { class EventArgs; }
+
+#define JJHBKAJCIBD_ADDLJEBJNJJ_OFFSET UNITYSDK_OFFSET(0x1471E4C0)
+#define JJHBKAJCIBD_BBGEIKONFPI_OFFSET UNITYSDK_OFFSET(0x1471ECF0)
+#define JJHBKAJCIBD_BNEHGAHDHDP_OFFSET UNITYSDK_OFFSET(0x1471EB70)
+#define JJHBKAJCIBD_CGMNICEHHLM_OFFSET UNITYSDK_OFFSET(0x1471E8B0)
+#define JJHBKAJCIBD_DDJPFPHACCL_OFFSET UNITYSDK_OFFSET(0x1471EAD0)
+#define JJHBKAJCIBD_HBCPFLBDDBD_OFFSET UNITYSDK_OFFSET(0x1471EC00)
+#define JJHBKAJCIBD_HLCLOLGAJFC_OFFSET UNITYSDK_OFFSET(0x1471E2B0)
+#define JJHBKAJCIBD_HMBFINGGIFD_OFFSET UNITYSDK_OFFSET(0x1471E680)
+#define JJHBKAJCIBD_ILENMDENOMI_OFFSET UNITYSDK_OFFSET(0x1471E330)
+#define JJHBKAJCIBD_JPKMICHJBOC_OFFSET UNITYSDK_OFFSET(0x1471ED80)
+#define JJHBKAJCIBD_KDCOGMLMGCK_OFFSET UNITYSDK_OFFSET(0x1471E450)
+#define JJHBKAJCIBD_KHHACHFKHCI_OFFSET UNITYSDK_OFFSET(0x1471EC60)
+#define JJHBKAJCIBD_KPAELBBACAI_OFFSET UNITYSDK_OFFSET(0x1471E850)
+#define JJHBKAJCIBD_MJKOGBPEPEI_OFFSET UNITYSDK_OFFSET(0x1471EAE0)
+#define JJHBKAJCIBD_NFLAEAIPJPG_OFFSET UNITYSDK_OFFSET(0x1471EA30)
+#define JJHBKAJCIBD_PJNPFNMPEFI_OFFSET UNITYSDK_OFFSET(0x1471EE10)
+#define JJHBKAJCIBD__CTOR_OFFSET UNITYSDK_OFFSET(0x1471EA20)
+
+inline static constexpr unsigned int JJHBKAJCIBD_TypeDefinitionIndex = 54655;
+
+class JJHBKAJCIBD : public ::JOOBPEFKFEF
+{
+public:
+	::DMMGHOAILON* LIFMPLIKBMG; // 0x88
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD__CTOR_OFFSET))(this);
+	}
+
+	::System::Void HLCLOLGAJFC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_HLCLOLGAJFC_OFFSET))(this);
+	}
+
+	::System::Void ILENMDENOMI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_ILENMDENOMI_OFFSET))(this);
+	}
+
+	::HGMOKPGFINB* ADDLJEBJNJJ()
+	{
+		return ((::HGMOKPGFINB*(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_ADDLJEBJNJJ_OFFSET))(this);
+	}
+
+	::System::Void HMBFINGGIFD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_HMBFINGGIFD_OFFSET))(this);
+	}
+
+	::System::Void CGMNICEHHLM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_CGMNICEHHLM_OFFSET))(this);
+	}
+
+	::System::Void NFLAEAIPJPG(::System::EventArgs* JKPKOLGAMFD)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_NFLAEAIPJPG_OFFSET))(this, JKPKOLGAMFD);
+	}
+
+	::EBCLJGKEICM* KDCOGMLMGCK()
+	{
+		return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_KDCOGMLMGCK_OFFSET))(this);
+	}
+
+	::HGMOKPGFINB* DDJPFPHACCL()
+	{
+		return ((::HGMOKPGFINB*(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_DDJPFPHACCL_OFFSET))(this);
+	}
+
+	::MoleMole::UIBangkovBagBtnWidgetController* KPAELBBACAI()
+	{
+		return ((::MoleMole::UIBangkovBagBtnWidgetController*(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_KPAELBBACAI_OFFSET))(this);
+	}
+
+	::System::Void MJKOGBPEPEI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_MJKOGBPEPEI_OFFSET))(this);
+	}
+
+	::System::Void BNEHGAHDHDP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_BNEHGAHDHDP_OFFSET))(this);
+	}
+
+	::MoleMole::UIBaseController* HBCPFLBDDBD()
+	{
+		return ((::MoleMole::UIBaseController*(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_HBCPFLBDDBD_OFFSET))(this);
+	}
+
+	::System::Void KHHACHFKHCI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_KHHACHFKHCI_OFFSET))(this);
+	}
+
+	::System::Void BBGEIKONFPI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_BBGEIKONFPI_OFFSET))(this);
+	}
+
+	::System::Void JPKMICHJBOC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_JPKMICHJBOC_OFFSET))(this);
+	}
+
+	::System::Void PJNPFNMPEFI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJHBKAJCIBD_PJNPFNMPEFI_OFFSET))(this);
+	}
+};

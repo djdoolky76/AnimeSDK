@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int StringEscapeHandling_TypeDefinitionIndex = 7037;
+	inline static constexpr unsigned int StringEscapeHandling_TypeDefinitionIndex = 7042;
 
 	enum class StringEscapeHandling : ::System::Int32
 	{

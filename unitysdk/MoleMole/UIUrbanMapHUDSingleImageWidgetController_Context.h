@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CACLMPKMPHM;
+class KBMCLDJALHC;
 namespace MoleMole { class ConfigUIUrbanMap; }
 
-#define MOLEMOLE_UIURBANMAPHUDSINGLEIMAGEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x164CF170)
+#define MOLEMOLE_UIURBANMAPHUDSINGLEIMAGEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18311810)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapHUDSingleImageWidgetController_Context_TypeDefinitionIndex = 76250;
+	inline static constexpr unsigned int UIUrbanMapHUDSingleImageWidgetController_Context_TypeDefinitionIndex = 78990;
 
 	class UIUrbanMapHUDSingleImageWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CACLMPKMPHM* MapRadarStateItemData; // 0x28
-		::MoleMole::ConfigUIUrbanMap* So; // 0x30
+		::MoleMole::ConfigUIUrbanMap* So; // 0x28
+		::KBMCLDJALHC* MapRadarStateItemData; // 0x30
 		::System::Int32 MapAreaId; // 0x38
 
 		::System::Void _ctor()

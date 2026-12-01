@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int WaterInteractiveDynamicObjectState_TypeDefinitionIndex = 26317;
+	inline static constexpr unsigned int WaterInteractiveDynamicObjectState_TypeDefinitionIndex = 27152;
 
 	enum class WaterInteractiveDynamicObjectState : ::System::Int32
 	{

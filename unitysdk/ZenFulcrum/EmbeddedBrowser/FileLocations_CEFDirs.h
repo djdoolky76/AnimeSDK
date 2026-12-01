@@ -4,21 +4,21 @@
 
 namespace System { class String; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_FILELOCATIONS_CEFDIRS__CTOR_OFFSET UNITYSDK_OFFSET(0x200077C0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_FILELOCATIONS_CEFDIRS__CTOR_OFFSET UNITYSDK_OFFSET(0x21784B10)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int FileLocations_CEFDirs_TypeDefinitionIndex = 32781;
+	inline static constexpr unsigned int FileLocations_CEFDirs_TypeDefinitionIndex = 33689;
 
 	class FileLocations_CEFDirs : public ::System::Object
 	{
 	public:
-		::System::String* resourcesPath; // 0x10
-		::System::String* cachePath; // 0x18
-		::System::String* binariesPath; // 0x20
-		::System::String* logFile; // 0x28
-		::System::String* subprocessFile; // 0x30
-		::System::String* localesPath; // 0x38
+		::System::String* binariesPath; // 0x10
+		::System::String* subprocessFile; // 0x18
+		::System::String* resourcesPath; // 0x20
+		::System::String* cachePath; // 0x28
+		::System::String* localesPath; // 0x30
+		::System::String* logFile; // 0x38
 
 		::System::Void _ctor()
 		{

@@ -6,20 +6,20 @@ namespace System::IO { class Stream; }
 namespace System::Net { class TransportContext; }
 namespace System::Threading::Tasks { class Task; }
 
-#define SYSTEM_NET_HTTP_BYTEARRAYCONTENT_SERIALIZETOSTREAMASYNC_OFFSET UNITYSDK_OFFSET(0x1EADC7A0)
-#define SYSTEM_NET_HTTP_BYTEARRAYCONTENT_TRYCOMPUTELENGTH_OFFSET UNITYSDK_OFFSET(0x1EADC830)
-#define SYSTEM_NET_HTTP_BYTEARRAYCONTENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EADC720)
+#define SYSTEM_NET_HTTP_BYTEARRAYCONTENT_SERIALIZETOSTREAMASYNC_OFFSET UNITYSDK_OFFSET(0x201DF0A0)
+#define SYSTEM_NET_HTTP_BYTEARRAYCONTENT_TRYCOMPUTELENGTH_OFFSET UNITYSDK_OFFSET(0x201DF130)
+#define SYSTEM_NET_HTTP_BYTEARRAYCONTENT__CTOR_OFFSET UNITYSDK_OFFSET(0x201DF020)
 
 namespace System::Net::Http
 {
-	inline static constexpr unsigned int ByteArrayContent_TypeDefinitionIndex = 26046;
+	inline static constexpr unsigned int ByteArrayContent_TypeDefinitionIndex = 26872;
 
 	class ByteArrayContent : public ::System::Net::Http::HttpContent
 	{
 	public:
 		::Il2CppArray<::System::Byte>* content; // 0x28
-		::System::Int32 offset; // 0x30
-		::System::Int32 count; // 0x34
+		::System::Int32 count; // 0x30
+		::System::Int32 offset; // 0x34
 
 		::System::Void _ctor(::Il2CppArray<::System::Byte>* content)
 		{

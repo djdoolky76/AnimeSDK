@@ -3,7 +3,7 @@
 
 namespace PathCreation::Examples
 {
-	inline static constexpr unsigned int PathPlacer_MainAxis_TypeDefinitionIndex = 36126;
+	inline static constexpr unsigned int PathPlacer_MainAxis_TypeDefinitionIndex = 37043;
 
 	enum class PathPlacer_MainAxis : ::System::Int32
 	{

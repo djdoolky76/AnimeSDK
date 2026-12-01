@@ -3,22 +3,22 @@
 #include "unitysdk/MoleMole/UIMissionTipsContainerWidgetController_MissionTipType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER_MISSIONTIPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1904D990)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER_MISSIONTIPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19EA7740)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMissionTipsContainerWidgetController_MissionTipData_TypeDefinitionIndex = 77616;
+	inline static constexpr unsigned int UIMissionTipsContainerWidgetController_MissionTipData_TypeDefinitionIndex = 58860;
 
 	class UIMissionTipsContainerWidgetController_MissionTipData : public ::System::Object
 	{
 	public:
-		::System::Boolean IsFadeOut; // 0x10
-		::System::Boolean EnableDelayClose; // 0x11
-		::System::Boolean IsModified; // 0x12
-		::System::Boolean IsFromResume; // 0x13
-		::System::Int32 DelayTime; // 0x14
-		::MoleMole::UIMissionTipsContainerWidgetController_MissionTipType TipType; // 0x18
-		::System::Int32 QuestID; // 0x1C
+		::System::Int32 QuestID; // 0x10
+		::MoleMole::UIMissionTipsContainerWidgetController_MissionTipType TipType; // 0x14
+		::System::Int32 DelayTime; // 0x18
+		::System::Boolean IsFadeOut; // 0x1C
+		::System::Boolean IsModified; // 0x1D
+		::System::Boolean EnableDelayClose; // 0x1E
+		::System::Boolean IsFromResume; // 0x1F
 
 		::System::Void _ctor(::MoleMole::UIMissionTipsContainerWidgetController_MissionTipType tipType, ::System::Boolean fromResume, ::System::Int32 questID)
 		{

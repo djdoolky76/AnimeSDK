@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDREGISTERFIGHTSCORE_INVOKE_OFFSET UNITYSDK_OFFSET(0x16238CD0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDREGISTERFIGHTSCORE__CTOR_OFFSET UNITYSDK_OFFSET(0x16238E40)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDREGISTERFIGHTSCORE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1342AB10)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDREGISTERFIGHTSCORE__CTOR_OFFSET UNITYSDK_OFFSET(0x1342AC80)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDRegisterFightScore_TypeDefinitionIndex = 73491;
+	inline static constexpr unsigned int LDRegisterFightScore_TypeDefinitionIndex = 43818;
 
 	class LDRegisterFightScore
 	{

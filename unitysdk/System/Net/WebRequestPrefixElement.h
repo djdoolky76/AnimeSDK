@@ -6,10 +6,10 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Net { class IWebRequestCreate; }
 
-#define SYSTEM_NET_WEBREQUESTPREFIXELEMENT_GET_CREATOR_OFFSET UNITYSDK_OFFSET(0x1CFDA830)
-#define SYSTEM_NET_WEBREQUESTPREFIXELEMENT_SET_CREATOR_OFFSET UNITYSDK_OFFSET(0x1CFDA9C0)
-#define SYSTEM_NET_WEBREQUESTPREFIXELEMENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1CFDAB00)
-#define SYSTEM_NET_WEBREQUESTPREFIXELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CFDA9D0)
+#define SYSTEM_NET_WEBREQUESTPREFIXELEMENT_GET_CREATOR_OFFSET UNITYSDK_OFFSET(0x1E634D90)
+#define SYSTEM_NET_WEBREQUESTPREFIXELEMENT_SET_CREATOR_OFFSET UNITYSDK_OFFSET(0x1E634F20)
+#define SYSTEM_NET_WEBREQUESTPREFIXELEMENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E635060)
+#define SYSTEM_NET_WEBREQUESTPREFIXELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E634F30)
 
 namespace System::Net
 {
@@ -18,8 +18,8 @@ namespace System::Net
 	class WebRequestPrefixElement : public ::System::Object
 	{
 	public:
-		::System::Net::IWebRequestCreate* creator; // 0x10
-		::System::Type* creatorType; // 0x18
+		::System::Type* creatorType; // 0x10
+		::System::Net::IWebRequestCreate* creator; // 0x18
 		::System::String* Prefix; // 0x20
 
 		::System::Void _ctor(::System::String* P, ::System::Type* creatorType)

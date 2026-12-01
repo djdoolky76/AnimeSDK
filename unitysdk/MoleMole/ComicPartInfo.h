@@ -5,11 +5,11 @@
 
 namespace MoleMole { class ComicImgUITransformData; }
 
-#define MOLEMOLE_COMICPARTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF197B0)
+#define MOLEMOLE_COMICPARTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x2167EBC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicPartInfo_TypeDefinitionIndex = 32215;
+	inline static constexpr unsigned int ComicPartInfo_TypeDefinitionIndex = 33123;
 
 	class ComicPartInfo : public ::System::Object
 	{

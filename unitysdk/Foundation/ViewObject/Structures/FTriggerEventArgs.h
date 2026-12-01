@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace Foundation::ViewObject::Structures
 {
-	inline static constexpr unsigned int FTriggerEventArgs_TypeDefinitionIndex = 76627;
+	inline static constexpr unsigned int FTriggerEventArgs_TypeDefinitionIndex = 59984;
 
 	struct alignas(8) FTriggerEventArgs
 	{

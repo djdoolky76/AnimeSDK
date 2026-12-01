@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int IntegratedSubsystem_1_TypeDefinitionIndex = 18334;
+	inline static constexpr unsigned int IntegratedSubsystem_1_TypeDefinitionIndex = 18906;
 
 	template <typename T>
 	class IntegratedSubsystem_1 : public ::UnityEngine::IntegratedSubsystem

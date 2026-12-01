@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MESHDECIMATOR_ALGORITHMS_FASTQUADRICMESHSIMPLIFICATION_BORDERVERTEX__CTOR_OFFSET UNITYSDK_OFFSET(0x2E4140)
+#define MESHDECIMATOR_ALGORITHMS_FASTQUADRICMESHSIMPLIFICATION_BORDERVERTEX__CTOR_OFFSET UNITYSDK_OFFSET(0x30B7E0)
 
 namespace MeshDecimator::Algorithms
 {
-	inline static constexpr unsigned int FastQuadricMeshSimplification_BorderVertex_TypeDefinitionIndex = 35069;
+	inline static constexpr unsigned int FastQuadricMeshSimplification_BorderVertex_TypeDefinitionIndex = 35977;
 
 	struct alignas(4) FastQuadricMeshSimplification_BorderVertex
 	{

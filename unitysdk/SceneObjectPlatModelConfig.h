@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SCENEOBJECTPLATMODELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6423F0)
+#define SCENEOBJECTPLATMODELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x166276F0)
 
-inline static constexpr unsigned int SceneObjectPlatModelConfig_TypeDefinitionIndex = 44874;
+inline static constexpr unsigned int SceneObjectPlatModelConfig_TypeDefinitionIndex = 42168;
 
 class SceneObjectPlatModelConfig : public ::System::Object
 {

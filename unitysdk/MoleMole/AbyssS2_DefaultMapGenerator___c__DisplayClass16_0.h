@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssS2_DefaultMapGenerator___c__DisplayClass16_0_TypeDefinitionIndex = 93066;
+	inline static constexpr unsigned int AbyssS2_DefaultMapGenerator___c__DisplayClass16_0_TypeDefinitionIndex = 82917;
 
 	struct alignas(4) AbyssS2_DefaultMapGenerator___c__DisplayClass16_0
 	{

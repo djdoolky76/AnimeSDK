@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/ConfigUIBaseActionNode.h"
 
-class ADCIIHIOAMH;
+class GJACGENHMPJ;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGPLAYFILTERPLUGINSPECIALEFFECT_GETUIANIMATIONNODE_OFFSET UNITYSDK_OFFSET(0x190A50C0)
-#define MOLEMOLE_CONFIG_CONFIGPLAYFILTERPLUGINSPECIALEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x190A5180)
+#define MOLEMOLE_CONFIG_CONFIGPLAYFILTERPLUGINSPECIALEFFECT_GETUIANIMATIONNODE_OFFSET UNITYSDK_OFFSET(0x1D890850)
+#define MOLEMOLE_CONFIG_CONFIGPLAYFILTERPLUGINSPECIALEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D890910)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPlayFilterPluginSpecialEffect_TypeDefinitionIndex = 72867;
+	inline static constexpr unsigned int ConfigPlayFilterPluginSpecialEffect_TypeDefinitionIndex = 77891;
 
 	class ConfigPlayFilterPluginSpecialEffect : public ::MoleMole::Config::ConfigUIBaseActionNode
 	{
@@ -24,9 +24,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPLAYFILTERPLUGINSPECIALEFFECT__CTOR_OFFSET))(this);
 		}
 
-		::ADCIIHIOAMH* GetUIAnimationNode()
+		::GJACGENHMPJ* GetUIAnimationNode()
 		{
-			return ((::ADCIIHIOAMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPLAYFILTERPLUGINSPECIALEFFECT_GETUIANIMATIONNODE_OFFSET))(this);
+			return ((::GJACGENHMPJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGPLAYFILTERPLUGINSPECIALEFFECT_GETUIANIMATIONNODE_OFFSET))(this);
 		}
 	};
 }

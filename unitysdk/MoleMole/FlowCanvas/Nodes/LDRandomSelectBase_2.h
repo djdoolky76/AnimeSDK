@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDRandomSelectBase_2_TypeDefinitionIndex = 52158;
+	inline static constexpr unsigned int LDRandomSelectBase_2_TypeDefinitionIndex = 96936;
 
 	template <typename T1, typename T2>
 	class LDRandomSelectBase_2 : public ::FlowCanvas::Nodes::SimplexNode

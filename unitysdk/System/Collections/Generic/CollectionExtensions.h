@@ -4,7 +4,7 @@
 
 namespace System::Collections::Generic
 {
-	inline static constexpr unsigned int CollectionExtensions_TypeDefinitionIndex = 28301;
+	inline static constexpr unsigned int CollectionExtensions_TypeDefinitionIndex = 29193;
 
 	class CollectionExtensions : public ::System::Object
 	{

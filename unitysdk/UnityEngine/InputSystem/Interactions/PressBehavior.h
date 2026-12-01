@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::Interactions
 {
-	inline static constexpr unsigned int PressBehavior_TypeDefinitionIndex = 32098;
+	inline static constexpr unsigned int PressBehavior_TypeDefinitionIndex = 33006;
 
 	enum class PressBehavior : ::System::Int32
 	{

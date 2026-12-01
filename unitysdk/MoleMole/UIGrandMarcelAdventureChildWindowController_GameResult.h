@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGrandMarcelAdventureChildWindowController_GameResult_TypeDefinitionIndex = 80388;
+	inline static constexpr unsigned int UIGrandMarcelAdventureChildWindowController_GameResult_TypeDefinitionIndex = 93416;
 
 	enum class UIGrandMarcelAdventureChildWindowController_GameResult : ::System::Int32
 	{

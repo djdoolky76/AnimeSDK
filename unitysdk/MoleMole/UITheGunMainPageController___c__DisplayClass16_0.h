@@ -5,18 +5,18 @@
 namespace MoleMole { class UITheGunMainPageController; }
 namespace MoleMole { class UITheGunMainPageController_Context; }
 
-#define MOLEMOLE_UITHEGUNMAINPAGECONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x166F0AF0)
-#define MOLEMOLE_UITHEGUNMAINPAGECONTROLLER___C__DISPLAYCLASS16_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x166F0B00)
+#define MOLEMOLE_UITHEGUNMAINPAGECONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1D20F0)
+#define MOLEMOLE_UITHEGUNMAINPAGECONTROLLER___C__DISPLAYCLASS16_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x1A1D2100)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITheGunMainPageController___c__DisplayClass16_0_TypeDefinitionIndex = 56258;
+	inline static constexpr unsigned int UITheGunMainPageController___c__DisplayClass16_0_TypeDefinitionIndex = 48680;
 
 	class UITheGunMainPageController___c__DisplayClass16_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UITheGunMainPageController_Context* context; // 0x10
-		::MoleMole::UITheGunMainPageController* __4__this; // 0x18
+		::MoleMole::UITheGunMainPageController* __4__this; // 0x10
+		::MoleMole::UITheGunMainPageController_Context* context; // 0x18
 		::System::Boolean openLevelDetail; // 0x20
 		::System::Byte _padding0[0x3];
 		::System::Int32 questID; // 0x24

@@ -3,13 +3,13 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int TargetValueModifyFunc_TypeDefinitionIndex = 70563;
+	inline static constexpr unsigned int TargetValueModifyFunc_TypeDefinitionIndex = 53959;
 
 	enum class TargetValueModifyFunc : ::System::Int32
 	{
-		Mul = 2,
-		Add = 1,
 		Unknow = 0,
 		Replace = 3,
+		Add = 1,
+		Mul = 2,
 	};
 }

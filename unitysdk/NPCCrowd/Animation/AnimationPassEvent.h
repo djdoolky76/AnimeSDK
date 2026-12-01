@@ -3,17 +3,17 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationPassEvent_TypeDefinitionIndex = 58251;
+	inline static constexpr unsigned int AnimationPassEvent_TypeDefinitionIndex = 48796;
 
 	enum class AnimationPassEvent : ::System::Int32
 	{
-		BeforeInverseKinematics = 400,
+		BeforeAnimation = 0,
+		ForwardKinematics = 200,
+		AfterForwardKinematics = 300,
+		AfterInverseKinematics = 600,
 		AfterAnimation = 1000,
 		BeforeForwardKinematics = 100,
-		BeforeAnimation = 0,
-		AfterInverseKinematics = 600,
-		AfterForwardKinematics = 300,
-		ForwardKinematics = 200,
+		BeforeInverseKinematics = 400,
 		InverseKinematics = 500,
 	};
 }

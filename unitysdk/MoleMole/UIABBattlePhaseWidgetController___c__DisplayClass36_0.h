@@ -3,20 +3,20 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/Collections/Generic/KeyValuePair_2.h"
 
-class MJGHEKNNBNA;
+class FGEEBGKAHFD;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define MOLEMOLE_UIABBATTLEPHASEWIDGETCONTROLLER___C__DISPLAYCLASS36_0__CTOR_OFFSET UNITYSDK_OFFSET(0x162FF2B0)
-#define MOLEMOLE_UIABBATTLEPHASEWIDGETCONTROLLER___C__DISPLAYCLASS36_0__ONCAMPCHANGE_B__1_OFFSET UNITYSDK_OFFSET(0x162FF2C0)
+#define MOLEMOLE_UIABBATTLEPHASEWIDGETCONTROLLER___C__DISPLAYCLASS36_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5C0790)
+#define MOLEMOLE_UIABBATTLEPHASEWIDGETCONTROLLER___C__DISPLAYCLASS36_0__ONCAMPCHANGE_B__1_OFFSET UNITYSDK_OFFSET(0x1B5C07A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIABBattlePhaseWidgetController___c__DisplayClass36_0_TypeDefinitionIndex = 87229;
+	inline static constexpr unsigned int UIABBattlePhaseWidgetController___c__DisplayClass36_0_TypeDefinitionIndex = 86319;
 
 	class UIABBattlePhaseWidgetController___c__DisplayClass36_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::IEnumerable_1<::MJGHEKNNBNA*>* curList; // 0x10
+		::System::Collections::Generic::IEnumerable_1<::FGEEBGKAHFD*>* curList; // 0x10
 
 		::System::Void _ctor()
 		{

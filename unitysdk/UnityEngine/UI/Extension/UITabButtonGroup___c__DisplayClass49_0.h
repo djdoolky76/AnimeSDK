@@ -7,7 +7,7 @@ namespace UnityEngine::UI::Extension { class UITabButton; }
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITabButtonGroup___c__DisplayClass49_0_TypeDefinitionIndex = 57567;
+	inline static constexpr unsigned int UITabButtonGroup___c__DisplayClass49_0_TypeDefinitionIndex = 64565;
 
 	struct alignas(8) UITabButtonGroup___c__DisplayClass49_0
 	{

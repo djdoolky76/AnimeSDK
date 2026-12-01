@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BOGHMNOJHMP.h"
+
+class FHINGBBAOKM;
+
+#define JNELOEODODD_BLLLLOFGBPJ_OFFSET UNITYSDK_OFFSET(0x16B68A20)
+#define JNELOEODODD_EDECDKLODAO_OFFSET UNITYSDK_OFFSET(0x16B68A40)
+#define JNELOEODODD_GNKOMIEMKDG_OFFSET UNITYSDK_OFFSET(0x16B689B0)
+#define JNELOEODODD_KLCBEOBOFMC_OFFSET UNITYSDK_OFFSET(0x16B68A30)
+#define JNELOEODODD_OMHPLFALMIH_OFFSET UNITYSDK_OFFSET(0x16B68A50)
+#define JNELOEODODD__CTOR_OFFSET UNITYSDK_OFFSET(0x16B689A0)
+
+inline static constexpr unsigned int JNELOEODODD_TypeDefinitionIndex = 66085;
+
+class JNELOEODODD : public ::BOGHMNOJHMP
+{
+public:
+	::FHINGBBAOKM* _MNHPLJLAMPI_k__BackingField; // 0x10
+	::System::UInt32 _EDEEGCIAPGF_k__BackingField; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JNELOEODODD__CTOR_OFFSET))(this);
+	}
+
+	static ::JNELOEODODD* GNKOMIEMKDG()
+	{
+		return ((::JNELOEODODD*(*)())((::PBYTE)hIl2Cpp + JNELOEODODD_GNKOMIEMKDG_OFFSET))();
+	}
+
+	::System::UInt32 BLLLLOFGBPJ()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + JNELOEODODD_BLLLLOFGBPJ_OFFSET))(this);
+	}
+
+	::System::Void KLCBEOBOFMC(::System::UInt32 HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + JNELOEODODD_KLCBEOBOFMC_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void EDECDKLODAO(::FHINGBBAOKM* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FHINGBBAOKM*))((::PBYTE)hIl2Cpp + JNELOEODODD_EDECDKLODAO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::FHINGBBAOKM* OMHPLFALMIH()
+	{
+		return ((::FHINGBBAOKM*(*)(::PVOID))((::PBYTE)hIl2Cpp + JNELOEODODD_OMHPLFALMIH_OFFSET))(this);
+	}
+};

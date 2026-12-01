@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int IPoolable_TypeDefinitionIndex = 28389;
+	inline static constexpr unsigned int IPoolable_TypeDefinitionIndex = 29285;
 
 	class IPoolable
 	{

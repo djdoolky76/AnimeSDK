@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIACTIVITYSKINREWARDWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14BFF630)
-#define MOLEMOLE_UIACTIVITYSKINREWARDWIDGETCONTROLLER___C__DISPLAYCLASS7_0__SETSKINREWARDSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x14BFF640)
+#define MOLEMOLE_UIACTIVITYSKINREWARDWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CCAB7C0)
+#define MOLEMOLE_UIACTIVITYSKINREWARDWIDGETCONTROLLER___C__DISPLAYCLASS7_0__SETSKINREWARDSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x1CCAB7D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivitySkinRewardWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 47971;
+	inline static constexpr unsigned int UIActivitySkinRewardWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 63045;
 
 	class UIActivitySkinRewardWidgetController___c__DisplayClass7_0 : public ::System::Object
 	{

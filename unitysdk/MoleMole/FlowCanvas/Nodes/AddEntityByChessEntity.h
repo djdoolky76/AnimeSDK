@@ -4,12 +4,12 @@
 namespace MoleMole { class ChessEntity; }
 namespace MoleMole { class ChessEntityCollection; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_ADDENTITYBYCHESSENTITY_INVOKE_OFFSET UNITYSDK_OFFSET(0x139D2E30)
-#define MOLEMOLE_FLOWCANVAS_NODES_ADDENTITYBYCHESSENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x139D2EA0)
+#define MOLEMOLE_FLOWCANVAS_NODES_ADDENTITYBYCHESSENTITY_INVOKE_OFFSET UNITYSDK_OFFSET(0x17242D60)
+#define MOLEMOLE_FLOWCANVAS_NODES_ADDENTITYBYCHESSENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x17242DD0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int AddEntityByChessEntity_TypeDefinitionIndex = 70562;
+	inline static constexpr unsigned int AddEntityByChessEntity_TypeDefinitionIndex = 88009;
 
 	class AddEntityByChessEntity
 	{

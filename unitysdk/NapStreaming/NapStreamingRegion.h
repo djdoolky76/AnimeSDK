@@ -6,13 +6,13 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define NAPSTREAMING_NAPSTREAMINGREGION_CALCLOADBOUNDS_OFFSET UNITYSDK_OFFSET(0x14F4A960)
-#define NAPSTREAMING_NAPSTREAMINGREGION_ONENABLE_OFFSET UNITYSDK_OFFSET(0x14F4A750)
-#define NAPSTREAMING_NAPSTREAMINGREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x14F4ADA0)
+#define NAPSTREAMING_NAPSTREAMINGREGION_CALCLOADBOUNDS_OFFSET UNITYSDK_OFFSET(0x18A69180)
+#define NAPSTREAMING_NAPSTREAMINGREGION_ONENABLE_OFFSET UNITYSDK_OFFSET(0x18A68F70)
+#define NAPSTREAMING_NAPSTREAMINGREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x18A695C0)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int NapStreamingRegion_TypeDefinitionIndex = 73525;
+	inline static constexpr unsigned int NapStreamingRegion_TypeDefinitionIndex = 67253;
 
 	class NapStreamingRegion : public ::UnityEngine::MonoBehaviour
 	{

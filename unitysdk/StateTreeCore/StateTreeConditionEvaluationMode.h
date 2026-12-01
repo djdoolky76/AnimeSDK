@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeConditionEvaluationMode_TypeDefinitionIndex = 30977;
+	inline static constexpr unsigned int StateTreeConditionEvaluationMode_TypeDefinitionIndex = 31873;
 
 	enum class StateTreeConditionEvaluationMode : ::System::Byte
 	{

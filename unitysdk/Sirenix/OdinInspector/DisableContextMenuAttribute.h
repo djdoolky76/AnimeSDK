@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_DISABLECONTEXTMENUATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB80020)
+#define SIRENIX_ODININSPECTOR_DISABLECONTEXTMENUATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9740)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int DisableContextMenuAttribute_TypeDefinitionIndex = 7287;
+	inline static constexpr unsigned int DisableContextMenuAttribute_TypeDefinitionIndex = 7292;
 
 	class DisableContextMenuAttribute : public ::System::Attribute
 	{

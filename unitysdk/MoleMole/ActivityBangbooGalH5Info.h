@@ -4,11 +4,11 @@
 
 namespace MoleMole { class ActivityBangbooGalH5Info_ProgressInfo; }
 
-#define MOLEMOLE_ACTIVITYBANGBOOGALH5INFO__CTOR_OFFSET UNITYSDK_OFFSET(0x192154F0)
+#define MOLEMOLE_ACTIVITYBANGBOOGALH5INFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1492C560)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityBangbooGalH5Info_TypeDefinitionIndex = 86588;
+	inline static constexpr unsigned int ActivityBangbooGalH5Info_TypeDefinitionIndex = 87791;
 
 	class ActivityBangbooGalH5Info : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::IO { class Stream; }
 
-#define ICSHARPCODE_SHARPZIPLIB_ZIP_STATICDISKDATASOURCE_GETSOURCE_OFFSET UNITYSDK_OFFSET(0x200111B0)
-#define ICSHARPCODE_SHARPZIPLIB_ZIP_STATICDISKDATASOURCE__CTOR_OFFSET UNITYSDK_OFFSET(0x200111A0)
+#define ICSHARPCODE_SHARPZIPLIB_ZIP_STATICDISKDATASOURCE_GETSOURCE_OFFSET UNITYSDK_OFFSET(0x2178DE40)
+#define ICSHARPCODE_SHARPZIPLIB_ZIP_STATICDISKDATASOURCE__CTOR_OFFSET UNITYSDK_OFFSET(0x2178DE30)
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int StaticDiskDataSource_TypeDefinitionIndex = 6889;
+	inline static constexpr unsigned int StaticDiskDataSource_TypeDefinitionIndex = 6892;
 
 	class StaticDiskDataSource : public ::System::Object
 	{

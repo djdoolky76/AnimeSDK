@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class NKOPBFPBHCM;
+class NHFDEKBMCCN;
 
-#define MOLEMOLE_UIBABELTOWERMENUBTNWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15947F00)
-#define MOLEMOLE_UIBABELTOWERMENUBTNWIDGETCONTROLLER___C__DISPLAYCLASS6_0__REFRESHTOWERID_B__0_OFFSET UNITYSDK_OFFSET(0x15947F10)
+#define MOLEMOLE_UIBABELTOWERMENUBTNWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186C5600)
+#define MOLEMOLE_UIBABELTOWERMENUBTNWIDGETCONTROLLER___C__DISPLAYCLASS6_0__REFRESHTOWERID_B__0_OFFSET UNITYSDK_OFFSET(0x186C5610)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabeltowerMenuBtnWidgetController___c__DisplayClass6_0_TypeDefinitionIndex = 83931;
+	inline static constexpr unsigned int UIBabeltowerMenuBtnWidgetController___c__DisplayClass6_0_TypeDefinitionIndex = 76504;
 
 	class UIBabeltowerMenuBtnWidgetController___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::NKOPBFPBHCM* template_; // 0x10
+		::NHFDEKBMCCN* template_; // 0x10
 		::System::Int32 towerid; // 0x18
 
 		::System::Void _ctor()

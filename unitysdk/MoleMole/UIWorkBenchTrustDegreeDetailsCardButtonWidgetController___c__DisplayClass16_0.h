@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class CKGNBCLLHMK;
+class JCJMAJGJJHB;
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWorkBenchTrustDegreeDetailsCardButtonWidgetController___c__DisplayClass16_0_TypeDefinitionIndex = 65190;
+	inline static constexpr unsigned int UIWorkBenchTrustDegreeDetailsCardButtonWidgetController___c__DisplayClass16_0_TypeDefinitionIndex = 74237;
 
 	struct alignas(8) UIWorkBenchTrustDegreeDetailsCardButtonWidgetController___c__DisplayClass16_0
 	{
-		::CKGNBCLLHMK* value; // 0x10
+		::JCJMAJGJJHB* value; // 0x10
 	};
 }

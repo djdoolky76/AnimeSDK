@@ -4,7 +4,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int BaseFormatter_1_SerializationCallback_TypeDefinitionIndex = 7458;
+	inline static constexpr unsigned int BaseFormatter_1_SerializationCallback_TypeDefinitionIndex = 7463;
 
 	template <typename T>
 	class BaseFormatter_1_SerializationCallback : public ::System::MulticastDelegate

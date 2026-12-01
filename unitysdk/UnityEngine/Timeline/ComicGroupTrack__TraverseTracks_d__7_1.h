@@ -6,7 +6,7 @@ namespace UnityEngine::Timeline { class ComicGroupTrack; }
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ComicGroupTrack__TraverseTracks_d__7_1_TypeDefinitionIndex = 32396;
+	inline static constexpr unsigned int ComicGroupTrack__TraverseTracks_d__7_1_TypeDefinitionIndex = 33304;
 
 	template <typename T>
 	class ComicGroupTrack__TraverseTracks_d__7_1 : public ::System::Object

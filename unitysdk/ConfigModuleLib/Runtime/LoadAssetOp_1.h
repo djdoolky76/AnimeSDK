@@ -8,7 +8,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int LoadAssetOp_1_TypeDefinitionIndex = 8071;
+	inline static constexpr unsigned int LoadAssetOp_1_TypeDefinitionIndex = 8263;
 
 	template <typename T>
 	class LoadAssetOp_1

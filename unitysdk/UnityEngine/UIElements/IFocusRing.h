@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int IFocusRing_TypeDefinitionIndex = 27467;
+	inline static constexpr unsigned int IFocusRing_TypeDefinitionIndex = 28361;
 
 	class IFocusRing
 	{

@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int PropertyFlags_TypeDefinitionIndex = 27800;
+	inline static constexpr unsigned int PropertyFlags_TypeDefinitionIndex = 28693;
 
 	enum class PropertyFlags : ::System::UInt32
 	{

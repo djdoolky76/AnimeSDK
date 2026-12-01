@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_JSONCONFIGDROPDOWNATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3AC100)
+#define SIRENIX_ODININSPECTOR_JSONCONFIGDROPDOWNATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20AB0290)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int JsonConfigDropdownAttribute_TypeDefinitionIndex = 7863;
+	inline static constexpr unsigned int JsonConfigDropdownAttribute_TypeDefinitionIndex = 8185;
 
 	class JsonConfigDropdownAttribute : public ::System::Attribute
 	{
 	public:
-		::System::String* JsonConfigName; // 0x10
+		::System::String* FunctionName; // 0x10
 		::System::String* FieldName; // 0x18
-		::System::String* FunctionName; // 0x20
+		::System::String* JsonConfigName; // 0x20
 
 		::System::Void _ctor(::System::String* JsonConfigName, ::System::String* DescFieldName, ::System::String* DescCustomGetter)
 		{

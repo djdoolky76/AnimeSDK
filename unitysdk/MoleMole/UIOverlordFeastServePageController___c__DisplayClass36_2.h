@@ -6,19 +6,19 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS36_2__CTOR_OFFSET UNITYSDK_OFFSET(0x17B945D0)
-#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS36_2__ONSELECTCHILD_B__0_OFFSET UNITYSDK_OFFSET(0x17B945E0)
+#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS36_2__CTOR_OFFSET UNITYSDK_OFFSET(0x18869720)
+#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS36_2__ONSELECTCHILD_B__0_OFFSET UNITYSDK_OFFSET(0x18869730)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOverlordFeastServePageController___c__DisplayClass36_2_TypeDefinitionIndex = 66420;
+	inline static constexpr unsigned int UIOverlordFeastServePageController___c__DisplayClass36_2_TypeDefinitionIndex = 93509;
 
 	template <typename T1, typename T2>
 	class UIOverlordFeastServePageController___c__DisplayClass36_2 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::MoleMole::Vector2Int>* validGrids; // 0x10
-		::System::Object* CS___8__locals2; // 0x18
+		::System::Object* CS___8__locals2; // 0x10
+		::System::Collections::Generic::List_1<::MoleMole::Vector2Int>* validGrids; // 0x18
 		::UnityEngine::Vector3 pushPos; // 0x20
 
 		::System::Void _ctor()

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RBDDESTRUCTION_GROUPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8BB330)
+#define RBDDESTRUCTION_GROUPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2B700)
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int GroupData_TypeDefinitionIndex = 26517;
+	inline static constexpr unsigned int GroupData_TypeDefinitionIndex = 28045;
 
 	class GroupData : public ::System::Object
 	{

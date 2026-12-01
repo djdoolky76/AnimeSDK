@@ -4,7 +4,7 @@
 
 namespace Octree
 {
-	inline static constexpr unsigned int BoundsOctree_1_TypeDefinitionIndex = 61412;
+	inline static constexpr unsigned int BoundsOctree_1_TypeDefinitionIndex = 42895;
 
 	template <typename T>
 	class BoundsOctree_1 : public ::System::Object

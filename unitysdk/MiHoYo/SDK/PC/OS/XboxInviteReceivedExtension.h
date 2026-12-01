@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXINVITERECEIVEDEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE38760)
+#define MIHOYO_SDK_PC_OS_XBOXINVITERECEIVEDEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E576BB0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxInviteReceivedExtension_TypeDefinitionIndex = 19983;
+	inline static constexpr unsigned int XboxInviteReceivedExtension_TypeDefinitionIndex = 20549;
 
 	class XboxInviteReceivedExtension : public ::System::Object
 	{

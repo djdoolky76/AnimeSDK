@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_GLOBALIZATION_CULTUREINFO_A7B8D269D705F270_GET_INVARIANTCULTURE_OFFSET UNITYSDK_OFFSET(0x20073540)
+#define SYSTEM_GLOBALIZATION_CULTUREINFO_A7B8D269D705F270_GET_INVARIANTCULTURE_OFFSET UNITYSDK_OFFSET(0x217F09A0)
 
 namespace System::Globalization
 {
-	inline static constexpr unsigned int CultureInfo_A7B8D269D705F270_TypeDefinitionIndex = 31162;
+	inline static constexpr unsigned int CultureInfo_A7B8D269D705F270_TypeDefinitionIndex = 32071;
 
 	class CultureInfo_A7B8D269D705F270 : public ::System::Object
 	{

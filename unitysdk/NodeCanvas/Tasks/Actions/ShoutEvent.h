@@ -6,24 +6,24 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NODECANVAS_TASKS_ACTIONS_SHOUTEVENT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1F302920)
-#define NODECANVAS_TASKS_ACTIONS_SHOUTEVENT_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x1F302D30)
-#define NODECANVAS_TASKS_ACTIONS_SHOUTEVENT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1F3029A0)
-#define NODECANVAS_TASKS_ACTIONS_SHOUTEVENT_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1F302A50)
-#define NODECANVAS_TASKS_ACTIONS_SHOUTEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F302F60)
+#define NODECANVAS_TASKS_ACTIONS_SHOUTEVENT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x209ED580)
+#define NODECANVAS_TASKS_ACTIONS_SHOUTEVENT_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x209ED990)
+#define NODECANVAS_TASKS_ACTIONS_SHOUTEVENT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x209ED600)
+#define NODECANVAS_TASKS_ACTIONS_SHOUTEVENT_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x209ED6B0)
+#define NODECANVAS_TASKS_ACTIONS_SHOUTEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x209EDBC0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int ShoutEvent_TypeDefinitionIndex = 29516;
+	inline static constexpr unsigned int ShoutEvent_TypeDefinitionIndex = 31182;
 
 	class ShoutEvent
 	{
 	public:
-		::Il2CppArray<::NodeCanvas::Framework::GraphOwner*>* owners; // 0x60
-		::System::Collections::Generic::List_1<::NodeCanvas::Framework::GraphOwner*>* receivedOwners; // 0x68
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* completionTime; // 0x70
-		::NodeCanvas::Framework::BBParameter_1<::System::String*>* eventName; // 0x78
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* shoutRange; // 0x80
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* completionTime; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::String*>* eventName; // 0x68
+		::Il2CppArray<::NodeCanvas::Framework::GraphOwner*>* owners; // 0x70
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* shoutRange; // 0x78
+		::System::Collections::Generic::List_1<::NodeCanvas::Framework::GraphOwner*>* receivedOwners; // 0x80
 		::System::Single traveledDistance; // 0x88
 
 		::System::Void _ctor()

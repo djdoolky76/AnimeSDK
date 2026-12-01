@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int Nodes_TypeDefinitionIndex = 37296;
+	inline static constexpr unsigned int Nodes_TypeDefinitionIndex = 38214;
 
 	enum class Nodes : ::System::Int32
 	{

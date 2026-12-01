@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int StringUtils_SnakeCaseState_TypeDefinitionIndex = 7098;
+	inline static constexpr unsigned int StringUtils_SnakeCaseState_TypeDefinitionIndex = 7103;
 
 	enum class StringUtils_SnakeCaseState : ::System::Int32
 	{

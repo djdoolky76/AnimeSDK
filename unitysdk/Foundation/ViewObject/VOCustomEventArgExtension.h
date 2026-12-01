@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/Foundation/ViewObject/ViewObjectHandle.h"
 
-#define FOUNDATION_VIEWOBJECT_VOCUSTOMEVENTARGEXTENSION_NOTIFYCOMPONENTCUSTOMEVENT_OFFSET UNITYSDK_OFFSET(0x179C5C40)
+#define FOUNDATION_VIEWOBJECT_VOCUSTOMEVENTARGEXTENSION_NOTIFYCOMPONENTCUSTOMEVENT_OFFSET UNITYSDK_OFFSET(0x15D024A0)
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int VOCustomEventArgExtension_TypeDefinitionIndex = 48149;
+	inline static constexpr unsigned int VOCustomEventArgExtension_TypeDefinitionIndex = 76935;
 
 	class VOCustomEventArgExtension : public ::System::Object
 	{

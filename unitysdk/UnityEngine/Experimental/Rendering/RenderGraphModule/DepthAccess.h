@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::Rendering::RenderGraphModule
 {
-	inline static constexpr unsigned int DepthAccess_TypeDefinitionIndex = 17791;
+	inline static constexpr unsigned int DepthAccess_TypeDefinitionIndex = 18222;
 
 	enum class DepthAccess : ::System::Int32
 	{

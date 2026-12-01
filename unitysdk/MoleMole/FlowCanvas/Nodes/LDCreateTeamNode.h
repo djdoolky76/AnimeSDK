@@ -4,12 +4,12 @@
 namespace MoleMole { class TeamGroupDataItem; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATETEAMNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1B4AF630)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATETEAMNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4AF7C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATETEAMNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x13CFA3D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATETEAMNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x13CFA560)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDCreateTeamNode_TypeDefinitionIndex = 66918;
+	inline static constexpr unsigned int LDCreateTeamNode_TypeDefinitionIndex = 39284;
 
 	class LDCreateTeamNode
 	{

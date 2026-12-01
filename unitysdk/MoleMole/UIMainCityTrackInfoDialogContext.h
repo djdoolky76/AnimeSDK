@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIMAINCITYTRACKINFODIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1761ECF0)
+#define MOLEMOLE_UIMAINCITYTRACKINFODIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18847B90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityTrackInfoDialogContext_TypeDefinitionIndex = 59158;
+	inline static constexpr unsigned int UIMainCityTrackInfoDialogContext_TypeDefinitionIndex = 65200;
 
 	class UIMainCityTrackInfoDialogContext : public ::MoleMole::UIControllerContextBase
 	{

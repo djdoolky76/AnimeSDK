@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/KFMMEBPBDGB_KAPCIOCCOHI.h"
+#include "unitysdk/LHJIMOKEEPA_KKOGECGPGKD.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMUSICGAMEGENERALCALIBRATIONINPUTDELAYWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x168CF970)
+#define MOLEMOLE_UIMUSICGAMEGENERALCALIBRATIONINPUTDELAYWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A039120)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMusicGameGeneralCalibrationInputDelayWidgetController_Context_TypeDefinitionIndex = 48796;
+	inline static constexpr unsigned int UIMusicGameGeneralCalibrationInputDelayWidgetController_Context_TypeDefinitionIndex = 87129;
 
 	class UIMusicGameGeneralCalibrationInputDelayWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Action* OnFinishAllChecker; // 0x28
-		::System::Int32 checkerCount; // 0x30
-		::KFMMEBPBDGB_KAPCIOCCOHI GameType; // 0x34
+		::LHJIMOKEEPA_KKOGECGPGKD GameType; // 0x30
+		::System::Int32 checkerCount; // 0x34
 
 		::System::Void _ctor()
 		{

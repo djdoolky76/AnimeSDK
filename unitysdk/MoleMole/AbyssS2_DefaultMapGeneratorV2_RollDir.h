@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssS2_DefaultMapGeneratorV2_RollDir_TypeDefinitionIndex = 93072;
+	inline static constexpr unsigned int AbyssS2_DefaultMapGeneratorV2_RollDir_TypeDefinitionIndex = 82931;
 
 	enum class AbyssS2_DefaultMapGeneratorV2_RollDir : ::System::Int32
 	{
-		Left = 0,
 		None = -1,
 		Up = 1,
+		Left = 0,
 		Right = 2,
 	};
 }

@@ -7,10 +7,10 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_NAMEINFO_GET_ISSEALED_OFFSET UNITYSDK_OFFSET(0x1E0EE730)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_NAMEINFO_GET_NINAME_OFFSET UNITYSDK_OFFSET(0x1E0EE780)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_NAMEINFO_INIT_OFFSET UNITYSDK_OFFSET(0x1E0EE720)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_NAMEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E0EE710)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_NAMEINFO_GET_ISSEALED_OFFSET UNITYSDK_OFFSET(0x1F6B04B0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_NAMEINFO_GET_NINAME_OFFSET UNITYSDK_OFFSET(0x1F6B0500)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_NAMEINFO_INIT_OFFSET UNITYSDK_OFFSET(0x1F6B0490)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_NAMEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B0480)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -19,19 +19,20 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	class NameInfo : public ::System::Object
 	{
 	public:
-		::System::String* NIFullName; // 0x10
-		::System::Type* NItype; // 0x18
-		::System::Boolean NIisArray; // 0x20
+		::System::Type* NItype; // 0x10
+		::System::String* NIFullName; // 0x18
+		::System::Boolean NItransmitTypeOnMember; // 0x20
 		::System::Boolean NIsealedStatusChecked; // 0x21
-		::System::Boolean NIisSealed; // 0x22
-		::System::Boolean NIisArrayItem; // 0x23
-		::System::Runtime::Serialization::Formatters::Binary::InternalArrayTypeE NIarrayEnum; // 0x24
-		::System::Int64 NIassemId; // 0x28
-		::System::Int64 NIobjectId; // 0x30
-		::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE NIprimitiveTypeEnum; // 0x38
-		::System::Boolean NItransmitTypeOnObject; // 0x3C
-		::System::Boolean NItransmitTypeOnMember; // 0x3D
-		::System::Boolean NIisParentTypeOnObject; // 0x3E
+		::System::Boolean NIisParentTypeOnObject; // 0x22
+		::System::Boolean NIisSealed; // 0x23
+		::System::Boolean NIisArray; // 0x24
+		::System::Boolean NItransmitTypeOnObject; // 0x25
+		::System::Boolean NIisArrayItem; // 0x26
+		::System::Byte _padding0[0x1];
+		::System::Int64 NIobjectId; // 0x28
+		::System::Int64 NIassemId; // 0x30
+		::System::Runtime::Serialization::Formatters::Binary::InternalArrayTypeE NIarrayEnum; // 0x38
+		::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE NIprimitiveTypeEnum; // 0x3C
 
 		::System::Void _ctor()
 		{

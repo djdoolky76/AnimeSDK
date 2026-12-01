@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int SmoothMask_FillOriginVertical_TypeDefinitionIndex = 18460;
+	inline static constexpr unsigned int SmoothMask_FillOriginVertical_TypeDefinitionIndex = 19032;
 
 	enum class SmoothMask_FillOriginVertical : ::System::Int32
 	{

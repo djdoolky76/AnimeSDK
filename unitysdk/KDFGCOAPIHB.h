@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FAPBDJHOJBD.h"
+#include "unitysdk/JODOAEMBPLN.h"
+#include "unitysdk/PFGAMMFBDPA.h"
+#include "unitysdk/System/ValueType.h"
+
+class JIPOKGAFNAO;
+namespace System { class EventArgs; }
+namespace System { template <typename T1, typename T2> class Func_2; }
+
+#define KDFGCOAPIHB_BGMKLALLGEO_OFFSET UNITYSDK_OFFSET(0x181311B0)
+#define KDFGCOAPIHB_DDAEJBMJKBL_OFFSET UNITYSDK_OFFSET(0x845DB0)
+#define KDFGCOAPIHB_DEMJOBJNABN_OFFSET UNITYSDK_OFFSET(0x845E50)
+#define KDFGCOAPIHB_ILJKELBDGKG_OFFSET UNITYSDK_OFFSET(0x845D40)
+#define KDFGCOAPIHB_MBGOECHEOEF_OFFSET UNITYSDK_OFFSET(0x845ED0)
+#define KDFGCOAPIHB_PKJDBDPBFND_OFFSET UNITYSDK_OFFSET(0x845F70)
+
+inline static constexpr unsigned int KDFGCOAPIHB_TypeDefinitionIndex = 96619;
+
+struct alignas(8) KDFGCOAPIHB
+{
+	::JIPOKGAFNAO* KMPKOOLJGIO; // 0x10
+
+	/*
+	static ::KDFGCOAPIHB BGMKLALLGEO(::JIPOKGAFNAO* HNKPIJBBEMN)
+	{
+		return ((::KDFGCOAPIHB(*)(::JIPOKGAFNAO*))((::PBYTE)hIl2Cpp + KDFGCOAPIHB_BGMKLALLGEO_OFFSET))(HNKPIJBBEMN);
+	}
+	*/
+
+	/*
+	::KDFGCOAPIHB ILJKELBDGKG(::PFGAMMFBDPA EBAHBKIFJHI, ::System::Func_2<::System::EventArgs*, ::System::Boolean>* NPEFLCBKFDP)
+	{
+		return ((::KDFGCOAPIHB(*)(::PVOID, ::PFGAMMFBDPA, ::System::Func_2<::System::EventArgs*, ::System::Boolean>*))((::PBYTE)hIl2Cpp + KDFGCOAPIHB_ILJKELBDGKG_OFFSET))(this, EBAHBKIFJHI, NPEFLCBKFDP);
+	}
+	*/
+
+	/*
+	::KDFGCOAPIHB DDAEJBMJKBL(::JODOAEMBPLN ICJKIBHEKJC)
+	{
+		return ((::KDFGCOAPIHB(*)(::PVOID, ::JODOAEMBPLN))((::PBYTE)hIl2Cpp + KDFGCOAPIHB_DDAEJBMJKBL_OFFSET))(this, ICJKIBHEKJC);
+	}
+	*/
+
+	/*
+	::KDFGCOAPIHB DEMJOBJNABN(::FAPBDJHOJBD EEAIDMLFMIM, ::System::Int32 IJGAHEOLJOI, ::System::Func_2<::System::EventArgs*, ::System::Boolean>* NPEFLCBKFDP)
+	{
+		return ((::KDFGCOAPIHB(*)(::PVOID, ::FAPBDJHOJBD, ::System::Int32, ::System::Func_2<::System::EventArgs*, ::System::Boolean>*))((::PBYTE)hIl2Cpp + KDFGCOAPIHB_DEMJOBJNABN_OFFSET))(this, EEAIDMLFMIM, IJGAHEOLJOI, NPEFLCBKFDP);
+	}
+	*/
+
+	/*
+	::KDFGCOAPIHB MBGOECHEOEF(::JODOAEMBPLN ICJKIBHEKJC)
+	{
+		return ((::KDFGCOAPIHB(*)(::PVOID, ::JODOAEMBPLN))((::PBYTE)hIl2Cpp + KDFGCOAPIHB_MBGOECHEOEF_OFFSET))(this, ICJKIBHEKJC);
+	}
+	*/
+
+	/*
+	::KDFGCOAPIHB PKJDBDPBFND(::JODOAEMBPLN ICJKIBHEKJC)
+	{
+		return ((::KDFGCOAPIHB(*)(::PVOID, ::JODOAEMBPLN))((::PBYTE)hIl2Cpp + KDFGCOAPIHB_PKJDBDPBFND_OFFSET))(this, ICJKIBHEKJC);
+	}
+	*/
+};

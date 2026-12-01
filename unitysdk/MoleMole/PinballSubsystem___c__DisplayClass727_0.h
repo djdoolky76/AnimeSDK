@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MGBBDIIJPFJ;
+class HCGPJGBFIAC;
 namespace MoleMole { class PinballSubsystem; }
 
-#define MOLEMOLE_PINBALLSUBSYSTEM___C__DISPLAYCLASS727_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14BC0350)
-#define MOLEMOLE_PINBALLSUBSYSTEM___C__DISPLAYCLASS727_0__UPDATETARGETPRESENTATIONS_B__0_OFFSET UNITYSDK_OFFSET(0x14BC0360)
+#define MOLEMOLE_PINBALLSUBSYSTEM___C__DISPLAYCLASS727_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18D20150)
+#define MOLEMOLE_PINBALLSUBSYSTEM___C__DISPLAYCLASS727_0__UPDATETARGETPRESENTATIONS_B__0_OFFSET UNITYSDK_OFFSET(0x18D20160)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem___c__DisplayClass727_0_TypeDefinitionIndex = 56759;
+	inline static constexpr unsigned int PinballSubsystem___c__DisplayClass727_0_TypeDefinitionIndex = 69728;
 
 	class PinballSubsystem___c__DisplayClass727_0 : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PINBALLSUBSYSTEM___C__DISPLAYCLASS727_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _UpdateTargetPresentations_b__0(::MGBBDIIJPFJ* target)
+		::System::Void _UpdateTargetPresentations_b__0(::HCGPJGBFIAC* target)
 		{
-			return ((::System::Void(*)(::PVOID, ::MGBBDIIJPFJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_PINBALLSUBSYSTEM___C__DISPLAYCLASS727_0__UPDATETARGETPRESENTATIONS_B__0_OFFSET))(this, target);
+			return ((::System::Void(*)(::PVOID, ::HCGPJGBFIAC*))((::PBYTE)hIl2Cpp + MOLEMOLE_PINBALLSUBSYSTEM___C__DISPLAYCLASS727_0__UPDATETARGETPRESENTATIONS_B__0_OFFSET))(this, target);
 		}
 	};
 }

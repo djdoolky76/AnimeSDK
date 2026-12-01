@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RENDERERVISIBILITYSNAPSHOT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D458E10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RENDERERVISIBILITYSNAPSHOT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E470260)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapNREHarness_RendererVisibilitySnapshot_TypeDefinitionIndex = 26852;
+	inline static constexpr unsigned int NapNREHarness_RendererVisibilitySnapshot_TypeDefinitionIndex = 28215;
 
 	class NapNREHarness_RendererVisibilitySnapshot : public ::System::Object
 	{
@@ -14,8 +14,8 @@ namespace UnityEngine::Rendering::Universal
 		::Il2CppArray<::System::Object*>* records; // 0x10
 		::System::Boolean valid; // 0x18
 		::System::Byte _padding0[0x3];
-		::System::Int32 renderedFrameCount; // 0x1C
-		::System::Int32 cameraInstanceID; // 0x20
+		::System::Int32 cameraInstanceID; // 0x1C
+		::System::Int32 renderedFrameCount; // 0x20
 
 		::System::Void _ctor()
 		{

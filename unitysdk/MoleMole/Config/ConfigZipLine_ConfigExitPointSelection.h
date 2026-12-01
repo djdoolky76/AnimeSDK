@@ -6,11 +6,11 @@
 namespace MoleMole::Config { class ConfigZipLine_ConfigExitPointSelection_NavMesh; }
 namespace MoleMole::Config { class ConfigZipLine_ConfigPreEnterPointSelection; }
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGEXITPOINTSELECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x11EA36F0)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGEXITPOINTSELECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB1090)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_ConfigExitPointSelection_TypeDefinitionIndex = 54282;
+	inline static constexpr unsigned int ConfigZipLine_ConfigExitPointSelection_TypeDefinitionIndex = 64205;
 
 	class ConfigZipLine_ConfigExitPointSelection : public ::System::Object
 	{

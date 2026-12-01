@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIBossChallengeTabBtnsWidgetController; }
 
-#define MOLEMOLE_UIBOSSCHALLENGETABBTNSWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A360590)
-#define MOLEMOLE_UIBOSSCHALLENGETABBTNSWIDGETCONTROLLER___C__DISPLAYCLASS11_0__SETUP_B__0_OFFSET UNITYSDK_OFFSET(0x1A3619C0)
+#define MOLEMOLE_UIBOSSCHALLENGETABBTNSWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CBF8BD0)
+#define MOLEMOLE_UIBOSSCHALLENGETABBTNSWIDGETCONTROLLER___C__DISPLAYCLASS11_0__SETUP_B__0_OFFSET UNITYSDK_OFFSET(0x1CBFA000)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBossChallengeTabBtnsWidgetController___c__DisplayClass11_0_TypeDefinitionIndex = 38430;
+	inline static constexpr unsigned int UIBossChallengeTabBtnsWidgetController___c__DisplayClass11_0_TypeDefinitionIndex = 76516;
 
 	class UIBossChallengeTabBtnsWidgetController___c__DisplayClass11_0 : public ::System::Object
 	{

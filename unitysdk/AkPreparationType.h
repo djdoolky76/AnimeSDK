@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkPreparationType_TypeDefinitionIndex = 33187;
+inline static constexpr unsigned int AkPreparationType_TypeDefinitionIndex = 34095;
 
 enum class AkPreparationType : ::System::Int32
 {

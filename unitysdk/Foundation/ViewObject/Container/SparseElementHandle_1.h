@@ -7,7 +7,7 @@ namespace System { template <typename T> class WeakReference_1; }
 
 namespace Foundation::ViewObject::Container
 {
-	inline static constexpr unsigned int SparseElementHandle_1_TypeDefinitionIndex = 48564;
+	inline static constexpr unsigned int SparseElementHandle_1_TypeDefinitionIndex = 86530;
 
 	template <typename T>
 	struct alignas(8) SparseElementHandle_1

@@ -1,0 +1,121 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWidgetController.h"
+
+class KGBHNDCHLDK;
+class OHJPNALDFCE;
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole { class UIControllerContextBase; }
+namespace UnityEngine { class RectTransform; }
+namespace UnityEngine { class Transform; }
+
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_LGPLAIBDLBD_OFFSET UNITYSDK_OFFSET(0x1D377540)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_LNGEAACMLEP_OFFSET UNITYSDK_OFFSET(0x1D377640)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1D3771B0)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONHIDE_OFFSET UNITYSDK_OFFSET(0x1D377C70)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1D377380)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONUICLOSE_OFFSET UNITYSDK_OFFSET(0x1D377CE0)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1D377D40)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1D377240)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_SETTARGET_OFFSET UNITYSDK_OFFSET(0x1D377DD0)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D377F70)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1D377FD0)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONHIDE_OFFSET UNITYSDK_OFFSET(0x1D378060)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1D3780F0)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONUICLOSE_OFFSET UNITYSDK_OFFSET(0x1D378190)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1D3781A0)
+#define MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1D378230)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIEntityCameraTrackWidgetController_TypeDefinitionIndex = 40459;
+
+	class UIEntityCameraTrackWidgetController : public ::MoleMole::UIWidgetController
+	{
+	public:
+		::KGBHNDCHLDK* _view; // 0x2B8
+		::UnityEngine::RectTransform* JIGEMOIGNKF; // 0x2C0
+		::UnityEngine::Transform* BIMHFFJEMLA; // 0x2C8
+		::OHJPNALDFCE* FFGJEJMPOBJ; // 0x2D0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnCreateView(::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONCREATEVIEW_OFFSET))(this, controlReference);
+		}
+
+		::System::Void OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void OnShow(::MoleMole::UIControllerContextBase* showCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONSHOW_OFFSET))(this, showCtrlContext);
+		}
+
+		::System::Void OnHide()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONHIDE_OFFSET))(this);
+		}
+
+		::System::Void OnUIClose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONUICLOSE_OFFSET))(this);
+		}
+
+		::System::Void OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void SetTarget(::UnityEngine::Transform* target)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_SETTARGET_OFFSET))(this, target);
+		}
+
+		::System::Void __base_OnCreateView(::MoleMole::UIControlReference* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnHide()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONHIDE_OFFSET))(this);
+		}
+
+		::System::Void __base_OnShow(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONSHOW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnUIClose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONUICLOSE_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void LGPLAIBDLBD()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_LGPLAIBDLBD_OFFSET))(this);
+		}
+
+		::System::Void LNGEAACMLEP()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIENTITYCAMERATRACKWIDGETCONTROLLER_LNGEAACMLEP_OFFSET))(this);
+		}
+	};
+}

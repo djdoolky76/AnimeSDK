@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGVIDEO__CTOR_OFFSET UNITYSDK_OFFSET(0x1A781940)
+#define MOLEMOLE_CONFIGVIDEO__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEBBBF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigVideo_TypeDefinitionIndex = 60932;
+	inline static constexpr unsigned int ConfigVideo_TypeDefinitionIndex = 42286;
 
 	class ConfigVideo : public ::System::Object
 	{

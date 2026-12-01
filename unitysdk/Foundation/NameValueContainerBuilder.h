@@ -8,21 +8,21 @@
 namespace System::Collections::Generic { template <typename T> class Comparer_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_NAMEVALUECONTAINERBUILDER_ADDNAME_OFFSET UNITYSDK_OFFSET(0x1F919D10)
-#define FOUNDATION_NAMEVALUECONTAINERBUILDER_SORT_OFFSET UNITYSDK_OFFSET(0x1F919D50)
-#define FOUNDATION_NAMEVALUECONTAINERBUILDER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F919E90)
-#define FOUNDATION_NAMEVALUECONTAINERBUILDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F919E00)
+#define FOUNDATION_NAMEVALUECONTAINERBUILDER_ADDNAME_OFFSET UNITYSDK_OFFSET(0x2107D480)
+#define FOUNDATION_NAMEVALUECONTAINERBUILDER_SORT_OFFSET UNITYSDK_OFFSET(0x2107D4C0)
+#define FOUNDATION_NAMEVALUECONTAINERBUILDER__CCTOR_OFFSET UNITYSDK_OFFSET(0x2107D600)
+#define FOUNDATION_NAMEVALUECONTAINERBUILDER__CTOR_OFFSET UNITYSDK_OFFSET(0x2107D570)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NameValueContainerBuilder_TypeDefinitionIndex = 9075;
+	inline static constexpr unsigned int NameValueContainerBuilder_TypeDefinitionIndex = 8767;
 
 	class NameValueContainerBuilder : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Comparer_1<::System::ValueTuple_2<::Foundation::Unreal::FName, ::System::Int32>>** StaticGet_Comparer()
 		{
-			return (::System::Collections::Generic::Comparer_1<::System::ValueTuple_2<::Foundation::Unreal::FName, ::System::Int32>>**)Il2CppClass::FromTypeDefinitionIndex(NameValueContainerBuilder_TypeDefinitionIndex)->GetStaticField(0x7540);
+			return (::System::Collections::Generic::Comparer_1<::System::ValueTuple_2<::Foundation::Unreal::FName, ::System::Int32>>**)Il2CppClass::FromTypeDefinitionIndex(NameValueContainerBuilder_TypeDefinitionIndex)->GetStaticField(0x7580);
 		}
 		::System::Collections::Generic::List_1<::System::ValueTuple_2<::Foundation::Unreal::FName, ::System::Int32>>* _names; // 0x10
 		::Foundation::NativeMemoryRequestHandle _valueRequest; // 0x18

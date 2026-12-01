@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DLSSOptimalSettings_TypeDefinitionIndex = 6153;
+	inline static constexpr unsigned int DLSSOptimalSettings_TypeDefinitionIndex = 6156;
 
 	struct alignas(4) DLSSOptimalSettings
 	{

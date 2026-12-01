@@ -4,19 +4,19 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/System/Nullable_1.h"
 
-#define MOLEMOLE_UIBATTLEPORTAL_HADALZONEV2PAGECONTROLLER_UIBATTLEPORTAL_HADALZONEV2PAGECONTEXT_APPLYTELEPORTUIPARAMS_OFFSET UNITYSDK_OFFSET(0x16EB0E30)
-#define MOLEMOLE_UIBATTLEPORTAL_HADALZONEV2PAGECONTROLLER_UIBATTLEPORTAL_HADALZONEV2PAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16EB0F90)
+#define MOLEMOLE_UIBATTLEPORTAL_HADALZONEV2PAGECONTROLLER_UIBATTLEPORTAL_HADALZONEV2PAGECONTEXT_APPLYTELEPORTUIPARAMS_OFFSET UNITYSDK_OFFSET(0x194566A0)
+#define MOLEMOLE_UIBATTLEPORTAL_HADALZONEV2PAGECONTROLLER_UIBATTLEPORTAL_HADALZONEV2PAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19456800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBattlePortal_HadalZoneV2PageController_UIBattlePortal_HadalZoneV2PageContext_TypeDefinitionIndex = 85861;
+	inline static constexpr unsigned int UIBattlePortal_HadalZoneV2PageController_UIBattlePortal_HadalZoneV2PageContext_TypeDefinitionIndex = 83756;
 
 	class UIBattlePortal_HadalZoneV2PageController_UIBattlePortal_HadalZoneV2PageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::MoleMole::UIBattlePortal_HadalZoneV2PageController_CurrentStatus CurrentStatus; // 0x28
-		::System::Nullable_1<::System::Int32> OverrideLayerIndex; // 0x2C
-		::System::Nullable_1<::System::Int32> OverrideSubLayerIndex; // 0x34
+		::System::Nullable_1<::System::Int32> OverrideSubLayerIndex; // 0x28
+		::MoleMole::UIBattlePortal_HadalZoneV2PageController_CurrentStatus CurrentStatus; // 0x30
+		::System::Nullable_1<::System::Int32> OverrideLayerIndex; // 0x34
 
 		::System::Void _ctor()
 		{

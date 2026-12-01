@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_GALNARRATORITEMICONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x124626B0)
+#define MOLEMOLE_GALGAME_GALNARRATORITEMICONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x147DB740)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalNarratorItemIconNode_TypeDefinitionIndex = 66367;
+	inline static constexpr unsigned int GalNarratorItemIconNode_TypeDefinitionIndex = 96762;
 
 	class GalNarratorItemIconNode : public ::MoleMole::GalGame::GalPlayableNodeBase
 	{

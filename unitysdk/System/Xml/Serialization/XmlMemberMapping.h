@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_XML_SERIALIZATION_XMLMEMBERMAPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D01F0)
+#define SYSTEM_XML_SERIALIZATION_XMLMEMBERMAPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC63EE0)
 
 namespace System::Xml::Serialization
 {

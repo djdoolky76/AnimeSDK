@@ -3,7 +3,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int IntersectionTypes_TypeDefinitionIndex = 34966;
+	inline static constexpr unsigned int IntersectionTypes_TypeDefinitionIndex = 35874;
 
 	enum class IntersectionTypes : ::System::Int32
 	{

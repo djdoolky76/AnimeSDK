@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Sirenix/OdinInspector/SerializedMonoBehaviour.h"
 
-#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_MONOSOULHOUNDGAMEENDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1042AC00)
+#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_MONOSOULHOUNDGAMEENDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11879F30)
 
 namespace MoleMole::MiniGame::TartarusHounds
 {
-	inline static constexpr unsigned int MonoSoulHoundGameEndConfig_TypeDefinitionIndex = 89034;
+	inline static constexpr unsigned int MonoSoulHoundGameEndConfig_TypeDefinitionIndex = 59203;
 
 	class MonoSoulHoundGameEndConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

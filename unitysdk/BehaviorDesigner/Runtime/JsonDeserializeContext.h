@@ -7,19 +7,19 @@ namespace BehaviorDesigner::Runtime { class IVariableSource; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Object; }
 
-#define BEHAVIORDESIGNER_RUNTIME_JSONDESERIALIZECONTEXT_GET_TASKIDS_OFFSET UNITYSDK_OFFSET(0x1F9CD640)
-#define BEHAVIORDESIGNER_RUNTIME_JSONDESERIALIZECONTEXT_SET_TASKIDS_OFFSET UNITYSDK_OFFSET(0x1F9CD650)
-#define BEHAVIORDESIGNER_RUNTIME_JSONDESERIALIZECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CD660)
+#define BEHAVIORDESIGNER_RUNTIME_JSONDESERIALIZECONTEXT_GET_TASKIDS_OFFSET UNITYSDK_OFFSET(0x2115C140)
+#define BEHAVIORDESIGNER_RUNTIME_JSONDESERIALIZECONTEXT_SET_TASKIDS_OFFSET UNITYSDK_OFFSET(0x2115C150)
+#define BEHAVIORDESIGNER_RUNTIME_JSONDESERIALIZECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x2115C160)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int JsonDeserializeContext_TypeDefinitionIndex = 33438;
+	inline static constexpr unsigned int JsonDeserializeContext_TypeDefinitionIndex = 34346;
 
 	class JsonDeserializeContext : public ::System::Object
 	{
 	public:
-		::BehaviorDesigner::Runtime::IVariableSource* VariableSource; // 0x10
-		::System::Collections::Generic::List_1<::UnityEngine::Object*>* UnityObjects; // 0x18
+		::System::Collections::Generic::List_1<::UnityEngine::Object*>* UnityObjects; // 0x10
+		::BehaviorDesigner::Runtime::IVariableSource* VariableSource; // 0x18
 		::System::Boolean UpdatedSerialization; // 0x20
 
 		::System::Void _ctor()

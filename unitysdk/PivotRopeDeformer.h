@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class Transform; }
 
-#define PIVOTROPEDEFORMER_UPDATEROPE_OFFSET UNITYSDK_OFFSET(0x1D440870)
-#define PIVOTROPEDEFORMER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D440810)
-#define PIVOTROPEDEFORMER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D441150)
+#define PIVOTROPEDEFORMER_UPDATEROPE_OFFSET UNITYSDK_OFFSET(0x1E457C40)
+#define PIVOTROPEDEFORMER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1E457BE0)
+#define PIVOTROPEDEFORMER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E458520)
 
-inline static constexpr unsigned int PivotRopeDeformer_TypeDefinitionIndex = 27149;
+inline static constexpr unsigned int PivotRopeDeformer_TypeDefinitionIndex = 28297;
 
 class PivotRopeDeformer : public ::UnityEngine::MonoBehaviour
 {

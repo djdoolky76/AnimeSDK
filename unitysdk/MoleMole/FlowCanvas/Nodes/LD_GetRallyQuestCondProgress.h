@@ -3,12 +3,12 @@
 
 namespace MoleMole::FlowCanvas::Nodes { class LD_GetRallyQuestCondProgress_ProgressPair; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETRALLYQUESTCONDPROGRESS_INVOKE_OFFSET UNITYSDK_OFFSET(0x11914D70)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETRALLYQUESTCONDPROGRESS__CTOR_OFFSET UNITYSDK_OFFSET(0x119150C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETRALLYQUESTCONDPROGRESS_INVOKE_OFFSET UNITYSDK_OFFSET(0x16E53A70)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETRALLYQUESTCONDPROGRESS__CTOR_OFFSET UNITYSDK_OFFSET(0x16E53E10)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_GetRallyQuestCondProgress_TypeDefinitionIndex = 74236;
+	inline static constexpr unsigned int LD_GetRallyQuestCondProgress_TypeDefinitionIndex = 93652;
 
 	class LD_GetRallyQuestCondProgress
 	{

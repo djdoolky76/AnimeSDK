@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::DualShock::LowLevel
 {
-	inline static constexpr unsigned int DualShockHIDOutputReport_Flags_TypeDefinitionIndex = 31907;
+	inline static constexpr unsigned int DualShockHIDOutputReport_Flags_TypeDefinitionIndex = 32815;
 
 	enum class DualShockHIDOutputReport_Flags : ::System::Int32
 	{

@@ -10,11 +10,11 @@ namespace UnityEngine::Rendering::Universal { class BloomResolutionParameter; }
 namespace UnityEngine::Rendering::Universal { class HQBloomModeParameter; }
 namespace UnityEngine::Rendering::Universal { class PPQualityParameter; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPBLOOM__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EECE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPBLOOM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFC8AC0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapBloom_TypeDefinitionIndex = 27064;
+	inline static constexpr unsigned int NapBloom_TypeDefinitionIndex = 28131;
 
 	class NapBloom : public ::UnityEngine::NAPRenderPipeline0::NapBloom_NativeSRP
 	{

@@ -5,11 +5,11 @@
 namespace NPCCrowd::AI { class WaitingSlotTemplate; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_WAITINGSLOTTEMPLATESSO__CTOR_OFFSET UNITYSDK_OFFSET(0xE7800D0)
+#define NPCCROWD_AI_WAITINGSLOTTEMPLATESSO__CTOR_OFFSET UNITYSDK_OFFSET(0x11F50C70)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int WaitingSlotTemplatesSO_TypeDefinitionIndex = 41431;
+	inline static constexpr unsigned int WaitingSlotTemplatesSO_TypeDefinitionIndex = 50256;
 
 	class WaitingSlotTemplatesSO : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

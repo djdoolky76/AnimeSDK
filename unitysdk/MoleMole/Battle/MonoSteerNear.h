@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/MonoSteer.h"
 
-class BBDCAGEKHAJ;
+class GGIPDGHNLCF;
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_BATTLE_MONOSTEERNEAR_GETWEIGHT_OFFSET UNITYSDK_OFFSET(0x11E678F0)
-#define MOLEMOLE_BATTLE_MONOSTEERNEAR_ONSTEERCREATE_OFFSET UNITYSDK_OFFSET(0x11E677F0)
-#define MOLEMOLE_BATTLE_MONOSTEERNEAR__CTOR_OFFSET UNITYSDK_OFFSET(0x11E67A00)
+#define MOLEMOLE_BATTLE_MONOSTEERNEAR_GETWEIGHT_OFFSET UNITYSDK_OFFSET(0x13636020)
+#define MOLEMOLE_BATTLE_MONOSTEERNEAR_ONSTEERCREATE_OFFSET UNITYSDK_OFFSET(0x13635F20)
+#define MOLEMOLE_BATTLE_MONOSTEERNEAR__CTOR_OFFSET UNITYSDK_OFFSET(0x13636130)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int MonoSteerNear_TypeDefinitionIndex = 48191;
+	inline static constexpr unsigned int MonoSteerNear_TypeDefinitionIndex = 89034;
 
 	class MonoSteerNear : public ::MoleMole::MonoSteer
 	{
@@ -25,14 +25,14 @@ namespace MoleMole::Battle
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_MONOSTEERNEAR__CTOR_OFFSET))(this);
 		}
 
-		::BBDCAGEKHAJ* OnSteerCreate(::MoleMole::MonoSteer* MKIGHGFHEJO, ::MoleMole::Battle::Entity* KECKGDFIALJ)
+		::GGIPDGHNLCF* OnSteerCreate(::MoleMole::MonoSteer* KGJFBCFNJCO, ::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::BBDCAGEKHAJ*(*)(::PVOID, ::MoleMole::MonoSteer*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_MONOSTEERNEAR_ONSTEERCREATE_OFFSET))(this, MKIGHGFHEJO, KECKGDFIALJ);
+			return ((::GGIPDGHNLCF*(*)(::PVOID, ::MoleMole::MonoSteer*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_MONOSTEERNEAR_ONSTEERCREATE_OFFSET))(this, KGJFBCFNJCO, GKLLGGAELNG);
 		}
 
-		::System::Single GetWeight(::MoleMole::Battle::Entity* KECKGDFIALJ)
+		::System::Single GetWeight(::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::System::Single(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_MONOSTEERNEAR_GETWEIGHT_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Single(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_MONOSTEERNEAR_GETWEIGHT_OFFSET))(this, GKLLGGAELNG);
 		}
 	};
 }

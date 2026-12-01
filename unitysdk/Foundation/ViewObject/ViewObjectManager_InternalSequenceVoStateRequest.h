@@ -4,14 +4,14 @@
 #include "unitysdk/Foundation/ViewObject/ViewObjectManager_InternalSequenceVoStateRequestType.h"
 #include "unitysdk/System/ValueType.h"
 
-class BIJIGJPHCED;
+class GCCBMFNPMJD;
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T> class Action_1; }
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectManager_InternalSequenceVoStateRequest_TypeDefinitionIndex = 66676;
+	inline static constexpr unsigned int ViewObjectManager_InternalSequenceVoStateRequest_TypeDefinitionIndex = 55192;
 
 	struct alignas(8) ViewObjectManager_InternalSequenceVoStateRequest
 	{
@@ -25,6 +25,6 @@ namespace Foundation::ViewObject
 		::System::Action_1<::System::Boolean>* writeCallback; // 0x38
 		::System::Int32 callbackTag; // 0x40
 		::System::Byte _padding2[0x4];
-		::BIJIGJPHCED* reason; // 0x48
+		::GCCBMFNPMJD* reason; // 0x48
 	};
 }

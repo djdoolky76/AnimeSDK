@@ -5,12 +5,12 @@
 
 namespace MoleMole { class UIHollowProgressCircleRowWidgetController; }
 
-#define MOLEMOLE_UIGENERALPHASEPROGRESSWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18047930)
-#define MOLEMOLE_UIGENERALPHASEPROGRESSWIDGETCONTROLLER___C__DISPLAYCLASS10_0__MAINICONANIM_B__0_OFFSET UNITYSDK_OFFSET(0x18047940)
+#define MOLEMOLE_UIGENERALPHASEPROGRESSWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA32940)
+#define MOLEMOLE_UIGENERALPHASEPROGRESSWIDGETCONTROLLER___C__DISPLAYCLASS10_0__MAINICONANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1AA32950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralPhaseProgressWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 87599;
+	inline static constexpr unsigned int UIGeneralPhaseProgressWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 89553;
 
 	class UIGeneralPhaseProgressWidgetController___c__DisplayClass10_0 : public ::System::Object
 	{

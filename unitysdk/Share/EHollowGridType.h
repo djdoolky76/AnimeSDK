@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EHollowGridType_TypeDefinitionIndex = 11324;
+	inline static constexpr unsigned int EHollowGridType_TypeDefinitionIndex = 10056;
 
 	enum class EHollowGridType : ::System::Byte
 	{

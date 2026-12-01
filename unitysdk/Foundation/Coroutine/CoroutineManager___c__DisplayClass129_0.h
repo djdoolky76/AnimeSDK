@@ -5,12 +5,12 @@
 
 namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
 
-#define FOUNDATION_COROUTINE_COROUTINEMANAGER___C__DISPLAYCLASS129_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C78B0)
-#define FOUNDATION_COROUTINE_COROUTINEMANAGER___C__DISPLAYCLASS129_0___STARTWHENDONE_B__0_OFFSET UNITYSDK_OFFSET(0x1F9C78C0)
+#define FOUNDATION_COROUTINE_COROUTINEMANAGER___C__DISPLAYCLASS129_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20D5F670)
+#define FOUNDATION_COROUTINE_COROUTINEMANAGER___C__DISPLAYCLASS129_0___STARTWHENDONE_B__0_OFFSET UNITYSDK_OFFSET(0x20D5F680)
 
 namespace Foundation::Coroutine
 {
-	inline static constexpr unsigned int CoroutineManager___c__DisplayClass129_0_TypeDefinitionIndex = 8538;
+	inline static constexpr unsigned int CoroutineManager___c__DisplayClass129_0_TypeDefinitionIndex = 8443;
 
 	class CoroutineManager___c__DisplayClass129_0 : public ::System::Object
 	{

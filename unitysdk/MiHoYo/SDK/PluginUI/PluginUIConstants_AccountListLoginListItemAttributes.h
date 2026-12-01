@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_AccountListLoginListItemAttributes_TypeDefinitionIndex = 20518;
+	inline static constexpr unsigned int PluginUIConstants_AccountListLoginListItemAttributes_TypeDefinitionIndex = 21120;
 
 	class PluginUIConstants_AccountListLoginListItemAttributes : public ::System::Object
 	{

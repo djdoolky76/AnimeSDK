@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int BuiltinRenderTextureType_TypeDefinitionIndex = 6186;
+	inline static constexpr unsigned int BuiltinRenderTextureType_TypeDefinitionIndex = 6189;
 
 	enum class BuiltinRenderTextureType : ::System::Int32
 	{

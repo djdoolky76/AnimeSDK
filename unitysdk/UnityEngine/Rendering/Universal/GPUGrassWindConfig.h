@@ -7,7 +7,7 @@ namespace UnityEngine { class Texture2D; }
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GPUGrassWindConfig_TypeDefinitionIndex = 26690;
+	inline static constexpr unsigned int GPUGrassWindConfig_TypeDefinitionIndex = 27181;
 
 	struct alignas(8) GPUGrassWindConfig
 	{

@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SocialPostSizeType_TypeDefinitionIndex = 47968;
+	inline static constexpr unsigned int SocialPostSizeType_TypeDefinitionIndex = 93736;
 
 	enum class SocialPostSizeType : ::System::Int32
 	{
-		EnumCount = 3,
-		Middle = 1,
 		Small = 2,
+		Middle = 1,
+		EnumCount = 3,
 		Long = 0,
 	};
 }

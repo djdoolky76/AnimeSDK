@@ -3,12 +3,12 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define POSTPROCESS_MKGLOW_MINMAXRANGE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x358B00)
-#define POSTPROCESS_MKGLOW_MINMAXRANGE__CTOR_OFFSET UNITYSDK_OFFSET(0x409320)
+#define POSTPROCESS_MKGLOW_MINMAXRANGE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x38A6C0)
+#define POSTPROCESS_MKGLOW_MINMAXRANGE__CTOR_OFFSET UNITYSDK_OFFSET(0x42C020)
 
 namespace PostProcess::MKGlow
 {
-	inline static constexpr unsigned int MinMaxRange_TypeDefinitionIndex = 27236;
+	inline static constexpr unsigned int MinMaxRange_TypeDefinitionIndex = 27680;
 
 	struct alignas(4) MinMaxRange
 	{

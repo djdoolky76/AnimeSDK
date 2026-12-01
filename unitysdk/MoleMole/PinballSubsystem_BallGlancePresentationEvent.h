@@ -6,7 +6,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem_BallGlancePresentationEvent_TypeDefinitionIndex = 56734;
+	inline static constexpr unsigned int PinballSubsystem_BallGlancePresentationEvent_TypeDefinitionIndex = 69731;
 
 	struct alignas(4) PinballSubsystem_BallGlancePresentationEvent
 	{

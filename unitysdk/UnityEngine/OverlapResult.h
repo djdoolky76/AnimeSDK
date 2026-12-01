@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITYENGINE_OVERLAPRESULT_GET_COLLIDERTAG_OFFSET UNITYSDK_OFFSET(0x3CE9E0)
-#define UNITYENGINE_OVERLAPRESULT_GET_INSTANCEID_OFFSET UNITYSDK_OFFSET(0x359320)
+#define UNITYENGINE_OVERLAPRESULT_GET_COLLIDERTAG_OFFSET UNITYSDK_OFFSET(0x3F62D0)
+#define UNITYENGINE_OVERLAPRESULT_GET_INSTANCEID_OFFSET UNITYSDK_OFFSET(0x38C9A0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int OverlapResult_TypeDefinitionIndex = 7802;
+	inline static constexpr unsigned int OverlapResult_TypeDefinitionIndex = 7809;
 
 	struct alignas(4) OverlapResult
 	{

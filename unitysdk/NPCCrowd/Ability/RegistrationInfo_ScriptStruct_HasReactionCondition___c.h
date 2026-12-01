@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_HASREACTIONCONDITION___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x10694690)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_HASREACTIONCONDITION___C__CTOR_OFFSET UNITYSDK_OFFSET(0x106946D0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_HASREACTIONCONDITION___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x106946E0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_HASREACTIONCONDITION___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x10694740)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_HASREACTIONCONDITION___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x117F0C20)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_HASREACTIONCONDITION___C__CTOR_OFFSET UNITYSDK_OFFSET(0x117F0C60)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_HASREACTIONCONDITION___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x117F0C70)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_HASREACTIONCONDITION___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x117F0CD0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_HasReactionCondition___c_TypeDefinitionIndex = 41287;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_HasReactionCondition___c_TypeDefinitionIndex = 49745;
 
 	class RegistrationInfo_ScriptStruct_HasReactionCondition___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_HasReactionCondition___c_TypeDefinitionIndex)->GetStaticField(0x39A80);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_HasReactionCondition___c_TypeDefinitionIndex)->GetStaticField(0x3C860);
 		}
 
 		static ::System::Void _cctor()

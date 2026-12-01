@@ -3,16 +3,16 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Bounds.h"
 
-#define MAP3DFOGITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1C5A1C70)
+#define MAP3DFOGITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x142A1F70)
 
-inline static constexpr unsigned int Map3DFogItem_TypeDefinitionIndex = 85559;
+inline static constexpr unsigned int Map3DFogItem_TypeDefinitionIndex = 88616;
 
 class Map3DFogItem : public ::System::Object
 {
 public:
 	::System::Single lifeTime; // 0x10
-	::UnityEngine::Bounds fogBounds; // 0x14
-	::System::Single intensity; // 0x2C
+	::System::Single intensity; // 0x14
+	::UnityEngine::Bounds fogBounds; // 0x18
 
 	::System::Void _ctor()
 	{

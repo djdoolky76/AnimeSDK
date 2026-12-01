@@ -4,17 +4,17 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_CUSTOMCONTEXTMENUNAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D757620)
+#define SIRENIX_ODININSPECTOR_CUSTOMCONTEXTMENUNAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEF48A0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int CustomContextMenuNapAttribute_TypeDefinitionIndex = 8149;
+	inline static constexpr unsigned int CustomContextMenuNapAttribute_TypeDefinitionIndex = 8532;
 
 	class CustomContextMenuNapAttribute : public ::System::Attribute
 	{
 	public:
-		::System::String* MenuItem; // 0x10
-		::System::String* MethodName; // 0x18
+		::System::String* MethodName; // 0x10
+		::System::String* MenuItem; // 0x18
 		::System::String* VisibleMethod; // 0x20
 		::System::Boolean IsVisible; // 0x28
 

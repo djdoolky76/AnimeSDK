@@ -5,12 +5,12 @@
 
 namespace DigitalOpus::MB::Core { class MB3_AgglomerativeClustering_item_s; }
 
-#define DIGITALOPUS_MB_CORE_MB3_AGGLOMERATIVECLUSTERING_CLUSTERNODE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F6B9640)
-#define DIGITALOPUS_MB_CORE_MB3_AGGLOMERATIVECLUSTERING_CLUSTERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B95A0)
+#define DIGITALOPUS_MB_CORE_MB3_AGGLOMERATIVECLUSTERING_CLUSTERNODE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x20D9D950)
+#define DIGITALOPUS_MB_CORE_MB3_AGGLOMERATIVECLUSTERING_CLUSTERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x20D9D8B0)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_AgglomerativeClustering_ClusterNode_TypeDefinitionIndex = 96235;
+	inline static constexpr unsigned int MB3_AgglomerativeClustering_ClusterNode_TypeDefinitionIndex = 100281;
 
 	class MB3_AgglomerativeClustering_ClusterNode : public ::System::Object
 	{

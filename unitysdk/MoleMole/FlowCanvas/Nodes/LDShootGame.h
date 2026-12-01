@@ -3,7 +3,7 @@
 #include "unitysdk/FlowCanvas/Nodes/FlowControlNode.h"
 #include "unitysdk/FlowCanvas/Flow.h"
 
-class ALBECGBGKOD;
+class LNKFLNBLFJC;
 namespace FlowCanvas { class FlowInput; }
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
@@ -11,28 +11,28 @@ namespace System { class String; }
 namespace System::Collections { class IEnumerator; }
 namespace UnityEngine { class Coroutine; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAME_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x14660010)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAME_START_OFFSET UNITYSDK_OFFSET(0x14660180)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAME_WAITGAMEFINISHED_OFFSET UNITYSDK_OFFSET(0x14660DA0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAME__CTOR_OFFSET UNITYSDK_OFFSET(0x14660E20)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAME__REGISTERPORTS_B__9_0_OFFSET UNITYSDK_OFFSET(0x14660E60)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAME_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x164780E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAME_START_OFFSET UNITYSDK_OFFSET(0x16478250)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAME_WAITGAMEFINISHED_OFFSET UNITYSDK_OFFSET(0x16478E70)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAME__CTOR_OFFSET UNITYSDK_OFFSET(0x16478EF0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAME__REGISTERPORTS_B__9_0_OFFSET UNITYSDK_OFFSET(0x16478F30)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDShootGame_TypeDefinitionIndex = 51158;
+	inline static constexpr unsigned int LDShootGame_TypeDefinitionIndex = 58609;
 
 	class LDShootGame : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* output; // 0xA8
+		::FlowCanvas::FlowOutput* gameEndOutput; // 0xA8
 		::FlowCanvas::ValueInput_1<::System::Boolean>* isStoryModeInput; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::Int32>* gameIdInput; // 0xB8
+		::LNKFLNBLFJC* gameModule; // 0xB8
 		::UnityEngine::Coroutine* waitGameCoro; // 0xC0
 		::FlowCanvas::FlowInput* input; // 0xC8
 		::FlowCanvas::ValueInput_1<::System::Boolean>* exitShootModeInput; // 0xD0
-		::FlowCanvas::FlowOutput* gameEndOutput; // 0xD8
-		::ALBECGBGKOD* gameModule; // 0xE0
-		::FlowCanvas::ValueInput_1<::System::String*>* avatarPositionInput; // 0xE8
+		::FlowCanvas::ValueInput_1<::System::Int32>* gameIdInput; // 0xD8
+		::FlowCanvas::ValueInput_1<::System::String*>* avatarPositionInput; // 0xE0
+		::FlowCanvas::FlowOutput* output; // 0xE8
 
 		::System::Void _ctor()
 		{

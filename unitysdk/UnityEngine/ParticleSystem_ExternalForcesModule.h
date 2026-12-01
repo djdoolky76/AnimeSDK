@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class ParticleSystem; }
 
-#define UNITYENGINE_PARTICLESYSTEM_EXTERNALFORCESMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x358B00)
+#define UNITYENGINE_PARTICLESYSTEM_EXTERNALFORCESMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x38A6C0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystem_ExternalForcesModule_TypeDefinitionIndex = 7745;
+	inline static constexpr unsigned int ParticleSystem_ExternalForcesModule_TypeDefinitionIndex = 7752;
 
 	struct alignas(8) ParticleSystem_ExternalForcesModule
 	{

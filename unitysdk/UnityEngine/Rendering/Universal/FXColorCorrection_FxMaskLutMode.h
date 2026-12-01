@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int FXColorCorrection_FxMaskLutMode_TypeDefinitionIndex = 27260;
+	inline static constexpr unsigned int FXColorCorrection_FxMaskLutMode_TypeDefinitionIndex = 27573;
 
 	enum class FXColorCorrection_FxMaskLutMode : ::System::Int32
 	{

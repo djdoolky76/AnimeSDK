@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_CONFIGUIDAMAGETEXTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1CD15B40)
+#define MOLEMOLE_CONFIGUIDAMAGETEXTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1B73F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIDamageTextItem_TypeDefinitionIndex = 88389;
+	inline static constexpr unsigned int ConfigUIDamageTextItem_TypeDefinitionIndex = 57792;
 
 	class ConfigUIDamageTextItem
 	{

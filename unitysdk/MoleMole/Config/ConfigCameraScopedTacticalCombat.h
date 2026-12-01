@@ -5,11 +5,11 @@
 namespace MoleMole::Cameras { class TacticalCombatCameraConfig; }
 namespace MoleMole::Config { class ScopedTacticalCombatConfigInput; }
 
-#define MOLEMOLE_CONFIG_CONFIGCAMERASCOPEDTACTICALCOMBAT__CTOR_OFFSET UNITYSDK_OFFSET(0xFFD1860)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASCOPEDTACTICALCOMBAT__CTOR_OFFSET UNITYSDK_OFFSET(0x1087DA30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCameraScopedTacticalCombat_TypeDefinitionIndex = 70271;
+	inline static constexpr unsigned int ConfigCameraScopedTacticalCombat_TypeDefinitionIndex = 95818;
 
 	class ConfigCameraScopedTacticalCombat : public ::Foundation::MihoyoSerializedScriptableObject
 	{

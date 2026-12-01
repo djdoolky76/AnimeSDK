@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigRotation; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGLOGICROTATIONREGISTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x19241CD0)
+#define MOLEMOLE_CONFIG_CONFIGLOGICROTATIONREGISTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC2A010)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigLogicRotationRegistry_TypeDefinitionIndex = 84282;
+	inline static constexpr unsigned int ConfigLogicRotationRegistry_TypeDefinitionIndex = 57896;
 
 	class ConfigLogicRotationRegistry : public ::Foundation::MihoyoSerializedScriptableObject
 	{

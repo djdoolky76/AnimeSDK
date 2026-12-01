@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphShadowOverrideConfig_TypeDefinitionIndex = 84208;
+	inline static constexpr unsigned int PathGraphShadowOverrideConfig_TypeDefinitionIndex = 73275;
 
 	struct alignas(4) PathGraphShadowOverrideConfig
 	{

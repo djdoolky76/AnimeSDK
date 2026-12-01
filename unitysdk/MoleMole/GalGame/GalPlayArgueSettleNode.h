@@ -5,18 +5,18 @@
 namespace MoleMole::GalGame { class GalSwitchPoseData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_GALGAME_GALPLAYARGUESETTLENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x130DA520)
+#define MOLEMOLE_GALGAME_GALPLAYARGUESETTLENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2E64A0)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalPlayArgueSettleNode_TypeDefinitionIndex = 87401;
+	inline static constexpr unsigned int GalPlayArgueSettleNode_TypeDefinitionIndex = 77903;
 
 	class GalPlayArgueSettleNode : public ::MoleMole::GalGame::GalConditionNode
 	{
 	public:
-		::System::Collections::Generic::List_1<::MoleMole::GalGame::GalSwitchPoseData*>* switchPoseList_Lose; // 0x30
-		::System::Collections::Generic::List_1<::MoleMole::GalGame::GalSwitchPoseData*>* switchPoseList_Draw; // 0x38
-		::System::Collections::Generic::List_1<::MoleMole::GalGame::GalSwitchPoseData*>* switchPoseList_Win; // 0x40
+		::System::Collections::Generic::List_1<::MoleMole::GalGame::GalSwitchPoseData*>* switchPoseList_Win; // 0x30
+		::System::Collections::Generic::List_1<::MoleMole::GalGame::GalSwitchPoseData*>* switchPoseList_Lose; // 0x38
+		::System::Collections::Generic::List_1<::MoleMole::GalGame::GalSwitchPoseData*>* switchPoseList_Draw; // 0x40
 
 		::System::Void _ctor()
 		{

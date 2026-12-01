@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IAssetPool_TypeDefinitionIndex = 8452;
+	inline static constexpr unsigned int IAssetPool_TypeDefinitionIndex = 8664;
 
 	class IAssetPool
 	{

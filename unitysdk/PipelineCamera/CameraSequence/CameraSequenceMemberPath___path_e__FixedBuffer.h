@@ -4,7 +4,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceMemberPath___path_e__FixedBuffer_TypeDefinitionIndex = 36622;
+	inline static constexpr unsigned int CameraSequenceMemberPath___path_e__FixedBuffer_TypeDefinitionIndex = 37540;
 
 	struct alignas(4) CameraSequenceMemberPath___path_e__FixedBuffer
 	{

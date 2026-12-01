@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SCENEPOSTOVERRIDECONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x16E88470)
-#define UNITYENGINE_RENDERING_UNIVERSAL_SCENEPOSTOVERRIDECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16E88530)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SCENEPOSTOVERRIDECONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x12CD2700)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SCENEPOSTOVERRIDECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12CD27C0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ScenePostOverrideConfig_TypeDefinitionIndex = 27271;
+	inline static constexpr unsigned int ScenePostOverrideConfig_TypeDefinitionIndex = 27023;
 
 	class ScenePostOverrideConfig
 	{

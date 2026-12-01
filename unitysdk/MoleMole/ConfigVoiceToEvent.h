@@ -8,13 +8,13 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_CONFIGVOICETOEVENT_TRYGETRULELIST_OFFSET UNITYSDK_OFFSET(0x180CAB80)
-#define MOLEMOLE_CONFIGVOICETOEVENT_TRYGETWWISEEVENT_OFFSET UNITYSDK_OFFSET(0x180CADF0)
-#define MOLEMOLE_CONFIGVOICETOEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x180CB0A0)
+#define MOLEMOLE_CONFIGVOICETOEVENT_TRYGETRULELIST_OFFSET UNITYSDK_OFFSET(0x1BCCFD30)
+#define MOLEMOLE_CONFIGVOICETOEVENT_TRYGETWWISEEVENT_OFFSET UNITYSDK_OFFSET(0x1BCCFFA0)
+#define MOLEMOLE_CONFIGVOICETOEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCD0250)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigVoiceToEvent_TypeDefinitionIndex = 55839;
+	inline static constexpr unsigned int ConfigVoiceToEvent_TypeDefinitionIndex = 62769;
 
 	class ConfigVoiceToEvent : public ::Foundation::MihoyoSerializedScriptableObject
 	{

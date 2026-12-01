@@ -7,19 +7,19 @@ namespace MoleMole { class ConfigAvatarDateTeleport; }
 namespace MoleMole::Battle { class Entity; }
 namespace System { class Action; }
 
-#define NODEGRAPH_GRAPHLOGICUTIL___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1365C5D0)
-#define NODEGRAPH_GRAPHLOGICUTIL___C__DISPLAYCLASS7_0__TELEPORTTOPOS_B__0_OFFSET UNITYSDK_OFFSET(0x1365C5E0)
+#define NODEGRAPH_GRAPHLOGICUTIL___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14D02F20)
+#define NODEGRAPH_GRAPHLOGICUTIL___C__DISPLAYCLASS7_0__TELEPORTTOPOS_B__0_OFFSET UNITYSDK_OFFSET(0x14D02F30)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphLogicUtil___c__DisplayClass7_0_TypeDefinitionIndex = 78401;
+	inline static constexpr unsigned int GraphLogicUtil___c__DisplayClass7_0_TypeDefinitionIndex = 90296;
 
 	class GraphLogicUtil___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
-		::System::Action* callback; // 0x10
-		::MoleMole::ConfigAvatarDateTeleport* config; // 0x18
-		::MoleMole::Battle::Entity* ownerEntity; // 0x20
+		::MoleMole::ConfigAvatarDateTeleport* config; // 0x10
+		::MoleMole::Battle::Entity* ownerEntity; // 0x18
+		::System::Action* callback; // 0x20
 		::System::Single faceDir; // 0x28
 		::UnityEngine::Vector3 switchInPos; // 0x2C
 

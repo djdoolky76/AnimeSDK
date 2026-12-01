@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class PLDJFGCHMKK;
+class KICNGBEOMDI;
 
-#define MOLEMOLE_UIACTIVITYFISHMAINPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18850BF0)
-#define MOLEMOLE_UIACTIVITYFISHMAINPAGECONTROLLER___C__DISPLAYCLASS22_0__REFRESHWEAPONREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x18850C10)
+#define MOLEMOLE_UIACTIVITYFISHMAINPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0EDE20)
+#define MOLEMOLE_UIACTIVITYFISHMAINPAGECONTROLLER___C__DISPLAYCLASS22_0__REFRESHWEAPONREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x1B0EE950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityFishMainPageController___c__DisplayClass22_0_TypeDefinitionIndex = 46851;
+	inline static constexpr unsigned int UIActivityFishMainPageController___c__DisplayClass22_0_TypeDefinitionIndex = 68809;
 
 	class UIActivityFishMainPageController___c__DisplayClass22_0 : public ::System::Object
 	{
 	public:
-		::PLDJFGCHMKK* reward; // 0x10
+		::KICNGBEOMDI* reward; // 0x10
 
 		::System::Void _ctor()
 		{

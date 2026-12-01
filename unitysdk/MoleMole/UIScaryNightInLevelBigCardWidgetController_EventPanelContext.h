@@ -4,11 +4,11 @@
 
 class MonoUITableScrollV2;
 
-#define MOLEMOLE_UISCARYNIGHTINLEVELBIGCARDWIDGETCONTROLLER_EVENTPANELCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1889A630)
+#define MOLEMOLE_UISCARYNIGHTINLEVELBIGCARDWIDGETCONTROLLER_EVENTPANELCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA4E210)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightInLevelBigCardWidgetController_EventPanelContext_TypeDefinitionIndex = 83192;
+	inline static constexpr unsigned int UIScaryNightInLevelBigCardWidgetController_EventPanelContext_TypeDefinitionIndex = 57939;
 
 	class UIScaryNightInLevelBigCardWidgetController_EventPanelContext : public ::MoleMole::UIScaryNightInLevelBaseCardWidgetController_Context
 	{

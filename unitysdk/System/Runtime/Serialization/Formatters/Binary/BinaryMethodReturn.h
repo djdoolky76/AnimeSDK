@@ -6,9 +6,9 @@
 namespace System { class Type; }
 namespace System::Runtime::Serialization::Formatters::Binary { class __BinaryWriter; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN_WRITE_OFFSET UNITYSDK_OFFSET(0x1C8A1C00)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C8A1B60)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN__CTOR_OFFSET UNITYSDK_OFFSET(0x1C8A1BF0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN_WRITE_OFFSET UNITYSDK_OFFSET(0x1DE76CD0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE76C30)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE76CC0)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -22,13 +22,12 @@ namespace System::Runtime::Serialization::Formatters::Binary
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(BinaryMethodReturn_TypeDefinitionIndex)->GetStaticField(0x10A0);
 		}
 		::System::Object* returnValue; // 0x10
-		::System::Type* returnType; // 0x18
-		::System::Object* callContext; // 0x20
-		::Il2CppArray<::System::Type*>* argTypes; // 0x28
+		::Il2CppArray<::System::Type*>* argTypes; // 0x18
+		::System::Type* returnType; // 0x20
+		::System::Object* callContext; // 0x28
 		::Il2CppArray<::System::Object*>* args; // 0x30
-		::System::Boolean bArgsPrimitive; // 0x38
-		::System::Byte _padding0[0x3];
-		::System::Runtime::Serialization::Formatters::Binary::MessageEnum messageEnum; // 0x3C
+		::System::Runtime::Serialization::Formatters::Binary::MessageEnum messageEnum; // 0x38
+		::System::Boolean bArgsPrimitive; // 0x3C
 
 		static ::System::Void _cctor()
 		{

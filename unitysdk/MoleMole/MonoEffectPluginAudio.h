@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/MonoEffectPluginAudio_MLIKNBKAKAO.h"
+#include "unitysdk/MoleMole/MonoEffectPluginAudio_KPIDIMOENEA.h"
 #include "unitysdk/MoleMole/MonoEffectSerializedPluginBase.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
@@ -9,13 +9,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINAUDIO_DAAMOHAHJOK_OFFSET UNITYSDK_OFFSET(0x11939560)
-#define MOLEMOLE_MONOEFFECTPLUGINAUDIO_GET_SOUNDACTIONSOURCEHINT_OFFSET UNITYSDK_OFFSET(0x11939310)
-#define MOLEMOLE_MONOEFFECTPLUGINAUDIO__CTOR_OFFSET UNITYSDK_OFFSET(0x11939370)
+#define MOLEMOLE_MONOEFFECTPLUGINAUDIO_GET_SOUNDACTIONSOURCEHINT_OFFSET UNITYSDK_OFFSET(0x16E80420)
+#define MOLEMOLE_MONOEFFECTPLUGINAUDIO_JLFPIFLMAHE_OFFSET UNITYSDK_OFFSET(0x16E80670)
+#define MOLEMOLE_MONOEFFECTPLUGINAUDIO__CTOR_OFFSET UNITYSDK_OFFSET(0x16E80480)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginAudio_TypeDefinitionIndex = 86106;
+	inline static constexpr unsigned int MonoEffectPluginAudio_TypeDefinitionIndex = 40818;
 
 	class MonoEffectPluginAudio : public ::MoleMole::MonoEffectSerializedPluginBase
 	{
@@ -33,7 +33,7 @@ namespace MoleMole
 		::System::Boolean isMpEffectAudioEnable; // 0xA0
 		::System::Boolean adjustPosToApproachAvatar; // 0xA1
 		::System::Byte _padding1[0x2];
-		::MoleMole::MonoEffectPluginAudio_MLIKNBKAKAO adjustPosMode; // 0xA4
+		::MoleMole::MonoEffectPluginAudio_KPIDIMOENEA adjustPosMode; // 0xA4
 		::UnityEngine::Vector3 startPos; // 0xA8
 		::UnityEngine::Vector3 endPos; // 0xB4
 		::System::Boolean mergeAudioEffect; // 0xC0
@@ -55,9 +55,9 @@ namespace MoleMole
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINAUDIO_GET_SOUNDACTIONSOURCEHINT_OFFSET))(this);
 		}
 
-		::UnityEngine::GameObject* DAAMOHAHJOK()
+		::UnityEngine::GameObject* JLFPIFLMAHE()
 		{
-			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINAUDIO_DAAMOHAHJOK_OFFSET))(this);
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINAUDIO_JLFPIFLMAHE_OFFSET))(this);
 		}
 	};
 }

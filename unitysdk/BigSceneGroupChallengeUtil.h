@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/IMFBAIGBFOK.h"
+#include "unitysdk/BJAMMGMPJKJ.h"
 
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define BIGSCENEGROUPCHALLENGEUTIL_CHECKCURRENTTEAMAVATARISINAREA_OFFSET UNITYSDK_OFFSET(0x1858FD70)
-#define BIGSCENEGROUPCHALLENGEUTIL_CHECKTELEPROTANDREGISTERDYNAMICGROUP_OFFSET UNITYSDK_OFFSET(0x1858FFE0)
-#define BIGSCENEGROUPCHALLENGEUTIL_OPENMONSTERCARDPOPUIBYGROUPCHALLENGE_OFFSET UNITYSDK_OFFSET(0x18590150)
-#define BIGSCENEGROUPCHALLENGEUTIL_REGISTERDYNAMICGROUPCHALLENGE_OFFSET UNITYSDK_OFFSET(0x1858FC10)
-#define BIGSCENEGROUPCHALLENGEUTIL_SETSTARTGROUPCHALLENGE_OFFSET UNITYSDK_OFFSET(0x1858F9B0)
-#define BIGSCENEGROUPCHALLENGEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x185903F0)
+#define BIGSCENEGROUPCHALLENGEUTIL_CHECKCURRENTTEAMAVATARISINAREA_OFFSET UNITYSDK_OFFSET(0x177C7180)
+#define BIGSCENEGROUPCHALLENGEUTIL_CHECKTELEPROTANDREGISTERDYNAMICGROUP_OFFSET UNITYSDK_OFFSET(0x177C73F0)
+#define BIGSCENEGROUPCHALLENGEUTIL_OPENMONSTERCARDPOPUIBYGROUPCHALLENGE_OFFSET UNITYSDK_OFFSET(0x177C7590)
+#define BIGSCENEGROUPCHALLENGEUTIL_REGISTERDYNAMICGROUPCHALLENGE_OFFSET UNITYSDK_OFFSET(0x177C7020)
+#define BIGSCENEGROUPCHALLENGEUTIL_SETSTARTGROUPCHALLENGE_OFFSET UNITYSDK_OFFSET(0x177C6DC0)
+#define BIGSCENEGROUPCHALLENGEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x177C7830)
 
-inline static constexpr unsigned int BigSceneGroupChallengeUtil_TypeDefinitionIndex = 91848;
+inline static constexpr unsigned int BigSceneGroupChallengeUtil_TypeDefinitionIndex = 66511;
 
 class BigSceneGroupChallengeUtil : public ::System::Object
 {
@@ -28,9 +28,9 @@ public:
 		return ((::System::Void(*)(::System::UInt32, ::System::UInt32, ::System::Action_1<::System::Boolean>*, ::System::Boolean))((::PBYTE)hIl2Cpp + BIGSCENEGROUPCHALLENGEUTIL_SETSTARTGROUPCHALLENGE_OFFSET))(groupID, challengeID, ret, isDynamic);
 	}
 
-	static ::System::Void RegisterDynamicGroupChallenge(::IMFBAIGBFOK levelInfo, ::System::Action_1<::System::Boolean>* ret, ::System::Boolean isDynamic, ::System::Boolean forceResetTeamData)
+	static ::System::Void RegisterDynamicGroupChallenge(::BJAMMGMPJKJ levelInfo, ::System::Action_1<::System::Boolean>* ret, ::System::Boolean isDynamic, ::System::Boolean forceResetTeamData)
 	{
-		return ((::System::Void(*)(::IMFBAIGBFOK, ::System::Action_1<::System::Boolean>*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + BIGSCENEGROUPCHALLENGEUTIL_REGISTERDYNAMICGROUPCHALLENGE_OFFSET))(levelInfo, ret, isDynamic, forceResetTeamData);
+		return ((::System::Void(*)(::BJAMMGMPJKJ, ::System::Action_1<::System::Boolean>*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + BIGSCENEGROUPCHALLENGEUTIL_REGISTERDYNAMICGROUPCHALLENGE_OFFSET))(levelInfo, ret, isDynamic, forceResetTeamData);
 	}
 
 	static ::System::Boolean CheckCurrentTeamAvatarIsInArea(::System::String* areaID)
@@ -38,9 +38,9 @@ public:
 		return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + BIGSCENEGROUPCHALLENGEUTIL_CHECKCURRENTTEAMAVATARISINAREA_OFFSET))(areaID);
 	}
 
-	static ::System::Void CheckTeleprotAndRegisterDynamicGroup(::IMFBAIGBFOK levelInfo, ::System::Action_1<::System::Boolean>* ret)
+	static ::System::Void CheckTeleprotAndRegisterDynamicGroup(::BJAMMGMPJKJ levelInfo, ::System::Action_1<::System::Boolean>* ret)
 	{
-		return ((::System::Void(*)(::IMFBAIGBFOK, ::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + BIGSCENEGROUPCHALLENGEUTIL_CHECKTELEPROTANDREGISTERDYNAMICGROUP_OFFSET))(levelInfo, ret);
+		return ((::System::Void(*)(::BJAMMGMPJKJ, ::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + BIGSCENEGROUPCHALLENGEUTIL_CHECKTELEPROTANDREGISTERDYNAMICGROUP_OFFSET))(levelInfo, ret);
 	}
 
 	static ::System::Void OpenMonsterCardPopUIByGroupChallenge(::System::Int32 groupID)

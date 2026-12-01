@@ -6,11 +6,11 @@ namespace MiHoYo::SDK::PC::OS { class EpicProductExtension; }
 namespace MiHoYo::SDK::PC::OS { class XboxProductExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_PRODUCTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D507FA0)
+#define MIHOYO_SDK_PC_OS_PRODUCTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB14AE0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int ProductData_TypeDefinitionIndex = 19888;
+	inline static constexpr unsigned int ProductData_TypeDefinitionIndex = 20454;
 
 	class ProductData : public ::System::Object
 	{

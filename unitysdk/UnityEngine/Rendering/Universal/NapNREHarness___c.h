@@ -5,29 +5,29 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8D3530)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__COMPAREMONOPOSREGISTRY_B__95_0_OFFSET UNITYSDK_OFFSET(0x1D8D3580)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__COMPAREMONOPOSREGISTRY_B__95_1_OFFSET UNITYSDK_OFFSET(0x1D8D37F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8D3570)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED43A90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__COMPAREMONOPOSREGISTRY_B__95_0_OFFSET UNITYSDK_OFFSET(0x1ED43AE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__COMPAREMONOPOSREGISTRY_B__95_1_OFFSET UNITYSDK_OFFSET(0x1ED43D50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED43AD0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapNREHarness___c_TypeDefinitionIndex = 26857;
+	inline static constexpr unsigned int NapNREHarness___c_TypeDefinitionIndex = 28210;
 
 	class NapNREHarness___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness___c_TypeDefinitionIndex)->GetStaticField(0x22B20);
-		}
-		static ::System::Converter_2<::System::Int32, ::System::String*>** StaticGet___9__95_1()
-		{
-			return (::System::Converter_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness___c_TypeDefinitionIndex)->GetStaticField(0x22B28);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness___c_TypeDefinitionIndex)->GetStaticField(0x23E20);
 		}
 		static ::System::Converter_2<::System::Int32, ::System::String*>** StaticGet___9__95_0()
 		{
-			return (::System::Converter_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness___c_TypeDefinitionIndex)->GetStaticField(0x22B30);
+			return (::System::Converter_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness___c_TypeDefinitionIndex)->GetStaticField(0x23E28);
+		}
+		static ::System::Converter_2<::System::Int32, ::System::String*>** StaticGet___9__95_1()
+		{
+			return (::System::Converter_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness___c_TypeDefinitionIndex)->GetStaticField(0x23E30);
 		}
 
 		static ::System::Void _cctor()

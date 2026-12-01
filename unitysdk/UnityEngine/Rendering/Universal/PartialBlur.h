@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/PartialBlur_NativeSRP.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_PARTIALBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x16E87480)
+#define UNITYENGINE_RENDERING_UNIVERSAL_PARTIALBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x12CD1710)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int PartialBlur_TypeDefinitionIndex = 26257;
+	inline static constexpr unsigned int PartialBlur_TypeDefinitionIndex = 27901;
 
 	class PartialBlur : public ::UnityEngine::NAPRenderPipeline0::PartialBlur_NativeSRP
 	{

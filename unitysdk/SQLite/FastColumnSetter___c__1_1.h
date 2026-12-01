@@ -15,7 +15,7 @@ namespace System::Text { class StringBuilder; }
 
 namespace SQLite
 {
-	inline static constexpr unsigned int FastColumnSetter___c__1_1_TypeDefinitionIndex = 37072;
+	inline static constexpr unsigned int FastColumnSetter___c__1_1_TypeDefinitionIndex = 37990;
 
 	template <typename T>
 	class FastColumnSetter___c__1_1 : public ::System::Object

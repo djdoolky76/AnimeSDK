@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DHDBFPFHLEO.h"
+#include "unitysdk/MBKNBNLFKMJ.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIGENERALINTERACTINGCONTAINERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18043EF0)
+#define MOLEMOLE_UIGENERALINTERACTINGCONTAINERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA2F0C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralInteractingContainerContext_TypeDefinitionIndex = 66052;
+	inline static constexpr unsigned int UIGeneralInteractingContainerContext_TypeDefinitionIndex = 51490;
 
 	class UIGeneralInteractingContainerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::DHDBFPFHLEO ShowType; // 0x28
+		::MBKNBNLFKMJ ShowType; // 0x28
 
 		::System::Void _ctor()
 		{

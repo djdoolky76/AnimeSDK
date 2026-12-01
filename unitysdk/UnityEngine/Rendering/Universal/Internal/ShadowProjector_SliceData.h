@@ -6,19 +6,20 @@
 
 namespace UnityEngine { class Renderer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_SHADOWPROJECTOR_SLICEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E15B110)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_SHADOWPROJECTOR_SLICEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C5DE0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int ShadowProjector_SliceData_TypeDefinitionIndex = 26618;
+	inline static constexpr unsigned int ShadowProjector_SliceData_TypeDefinitionIndex = 27750;
 
 	class ShadowProjector_SliceData : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::UnityEngine::Renderer*>* renderers; // 0x10
-		::UnityEngine::Rendering::Universal::Internal::ShadowProjector_SliceData_SliceDataPerFrame sliceDataPerFrame; // 0x18
-		::UnityEngine::Bounds customBoundOffset; // 0x1B4
-		::System::Boolean useCustomBounds; // 0x1CC
+		::System::Boolean useCustomBounds; // 0x18
+		::System::Byte _padding0[0x3];
+		::UnityEngine::Bounds customBoundOffset; // 0x1C
+		::UnityEngine::Rendering::Universal::Internal::ShadowProjector_SliceData_SliceDataPerFrame sliceDataPerFrame; // 0x34
 
 		::System::Void _ctor()
 		{

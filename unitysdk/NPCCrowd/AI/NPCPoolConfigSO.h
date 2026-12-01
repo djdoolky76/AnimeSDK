@@ -5,11 +5,11 @@
 namespace NPCCrowd::AI { class NPCPoolConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_NPCPOOLCONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0x172BFE70)
+#define NPCCROWD_AI_NPCPOOLCONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0x10889B00)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int NPCPoolConfigSO_TypeDefinitionIndex = 45385;
+	inline static constexpr unsigned int NPCPoolConfigSO_TypeDefinitionIndex = 81244;
 
 	class NPCPoolConfigSO : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

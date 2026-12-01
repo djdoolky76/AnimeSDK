@@ -6,14 +6,14 @@ namespace MoleMole { class MonoUIGyro_ManipulatedTransform; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOUIGYRO_AWAKE_OFFSET UNITYSDK_OFFSET(0x139FA3D0)
-#define MOLEMOLE_MONOUIGYRO_TRANSTIONBYGYRO_OFFSET UNITYSDK_OFFSET(0x139FA800)
-#define MOLEMOLE_MONOUIGYRO_UPDATE_OFFSET UNITYSDK_OFFSET(0x139FA6A0)
-#define MOLEMOLE_MONOUIGYRO__CTOR_OFFSET UNITYSDK_OFFSET(0x139FAB00)
+#define MOLEMOLE_MONOUIGYRO_AWAKE_OFFSET UNITYSDK_OFFSET(0x1726A950)
+#define MOLEMOLE_MONOUIGYRO_TRANSTIONBYGYRO_OFFSET UNITYSDK_OFFSET(0x1726AD80)
+#define MOLEMOLE_MONOUIGYRO_UPDATE_OFFSET UNITYSDK_OFFSET(0x1726AC20)
+#define MOLEMOLE_MONOUIGYRO__CTOR_OFFSET UNITYSDK_OFFSET(0x1726B080)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUIGyro_TypeDefinitionIndex = 56638;
+	inline static constexpr unsigned int MonoUIGyro_TypeDefinitionIndex = 65854;
 
 	class MonoUIGyro : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

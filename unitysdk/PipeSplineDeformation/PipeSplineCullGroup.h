@@ -5,7 +5,7 @@
 
 namespace PipeSplineDeformation
 {
-	inline static constexpr unsigned int PipeSplineCullGroup_TypeDefinitionIndex = 26329;
+	inline static constexpr unsigned int PipeSplineCullGroup_TypeDefinitionIndex = 28296;
 
 	struct alignas(4) PipeSplineCullGroup
 	{

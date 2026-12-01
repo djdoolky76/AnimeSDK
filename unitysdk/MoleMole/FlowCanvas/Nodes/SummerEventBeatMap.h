@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_SUMMEREVENTBEATMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8F4DD0)
+#define MOLEMOLE_FLOWCANVAS_NODES_SUMMEREVENTBEATMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1B92F7C0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SummerEventBeatMap_TypeDefinitionIndex = 43272;
+	inline static constexpr unsigned int SummerEventBeatMap_TypeDefinitionIndex = 93520;
 
 	class SummerEventBeatMap : public ::System::Object
 	{

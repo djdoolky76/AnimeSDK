@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_JOBSUTILS__CCTOR_OFFSET UNITYSDK_OFFSET(0x105FAF90)
+#define NPCCROWD_JOBSUTILS__CCTOR_OFFSET UNITYSDK_OFFSET(0x120C0610)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int JobsUtils_TypeDefinitionIndex = 77111;
+	inline static constexpr unsigned int JobsUtils_TypeDefinitionIndex = 76087;
 
 	class JobsUtils : public ::System::Object
 	{
 	public:
 		static ::System::Int32* StaticGet_INNER_LOOP_BATCH_COUNT()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(JobsUtils_TypeDefinitionIndex)->GetStaticField(0xC030);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(JobsUtils_TypeDefinitionIndex)->GetStaticField(0xCA60);
 		}
 
 		static ::System::Void _cctor()

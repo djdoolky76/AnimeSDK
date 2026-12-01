@@ -8,10 +8,10 @@ namespace System::Xml { class XmlName; }
 namespace System::Xml { class XmlNameTable; }
 namespace System::Xml::Schema { class IXmlSchemaInfo; }
 
-#define SYSTEM_XML_DOMNAMETABLE_ADDNAME_OFFSET UNITYSDK_OFFSET(0x1F042E40)
-#define SYSTEM_XML_DOMNAMETABLE_GETNAME_OFFSET UNITYSDK_OFFSET(0x1F042C10)
-#define SYSTEM_XML_DOMNAMETABLE_GROW_OFFSET UNITYSDK_OFFSET(0x1F043240)
-#define SYSTEM_XML_DOMNAMETABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F042B90)
+#define SYSTEM_XML_DOMNAMETABLE_ADDNAME_OFFSET UNITYSDK_OFFSET(0x206E1BB0)
+#define SYSTEM_XML_DOMNAMETABLE_GETNAME_OFFSET UNITYSDK_OFFSET(0x206E1980)
+#define SYSTEM_XML_DOMNAMETABLE_GROW_OFFSET UNITYSDK_OFFSET(0x206E1FB0)
+#define SYSTEM_XML_DOMNAMETABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x206E1900)
 
 namespace System::Xml
 {
@@ -20,11 +20,11 @@ namespace System::Xml
 	class DomNameTable : public ::System::Object
 	{
 	public:
-		::System::Xml::XmlDocument* ownerDocument; // 0x10
-		::Il2CppArray<::System::Xml::XmlName*>* entries; // 0x18
-		::System::Xml::XmlNameTable* nameTable; // 0x20
-		::System::Int32 mask; // 0x28
-		::System::Int32 count; // 0x2C
+		::Il2CppArray<::System::Xml::XmlName*>* entries; // 0x10
+		::System::Xml::XmlNameTable* nameTable; // 0x18
+		::System::Xml::XmlDocument* ownerDocument; // 0x20
+		::System::Int32 count; // 0x28
+		::System::Int32 mask; // 0x2C
 
 		::System::Void _ctor(::System::Xml::XmlDocument* document)
 		{

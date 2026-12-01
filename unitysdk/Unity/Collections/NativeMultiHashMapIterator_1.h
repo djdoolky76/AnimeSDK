@@ -4,7 +4,7 @@
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int NativeMultiHashMapIterator_1_TypeDefinitionIndex = 18016;
+	inline static constexpr unsigned int NativeMultiHashMapIterator_1_TypeDefinitionIndex = 18576;
 
 	template <typename T>
 	struct alignas(8) NativeMultiHashMapIterator_1

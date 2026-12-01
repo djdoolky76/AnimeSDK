@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_PATHSECTIONASSETSO__CTOR_OFFSET UNITYSDK_OFFSET(0x172C0510)
+#define NPCCROWD_AI_PATHSECTIONASSETSO__CTOR_OFFSET UNITYSDK_OFFSET(0x1088A1A0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathSectionAssetSO_TypeDefinitionIndex = 39103;
+	inline static constexpr unsigned int PathSectionAssetSO_TypeDefinitionIndex = 52053;
 
 	class PathSectionAssetSO : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

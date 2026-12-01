@@ -5,11 +5,11 @@
 namespace MoleMole { class RTCameraSetting; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CHARACTERRTSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x131C2910)
+#define MOLEMOLE_CHARACTERRTSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1450B030)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CharacterRTSettings_TypeDefinitionIndex = 44024;
+	inline static constexpr unsigned int CharacterRTSettings_TypeDefinitionIndex = 41485;
 
 	class CharacterRTSettings : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

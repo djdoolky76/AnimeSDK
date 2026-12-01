@@ -7,7 +7,7 @@ namespace System::Collections { class IEnumerator; }
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int LinqExtensions__FilterCast_d__28_1_TypeDefinitionIndex = 6479;
+	inline static constexpr unsigned int LinqExtensions__FilterCast_d__28_1_TypeDefinitionIndex = 6482;
 
 	template <typename T>
 	class LinqExtensions__FilterCast_d__28_1 : public ::System::Object

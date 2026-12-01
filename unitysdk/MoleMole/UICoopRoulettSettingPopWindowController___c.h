@@ -2,27 +2,27 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class NHKKCIHHDDA;
+class NNLKEHHKFCH;
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_UICOOPROULETTSETTINGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19852D80)
-#define MOLEMOLE_UICOOPROULETTSETTINGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19852DC0)
-#define MOLEMOLE_UICOOPROULETTSETTINGPOPWINDOWCONTROLLER___C__GETMESSAGELISTBYTYPE_B__49_1_OFFSET UNITYSDK_OFFSET(0x19852DD0)
+#define MOLEMOLE_UICOOPROULETTSETTINGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1BE40610)
+#define MOLEMOLE_UICOOPROULETTSETTINGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE40650)
+#define MOLEMOLE_UICOOPROULETTSETTINGPOPWINDOWCONTROLLER___C__GETMESSAGELISTBYTYPE_B__49_1_OFFSET UNITYSDK_OFFSET(0x1BE40660)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopRoulettSettingPopWindowController___c_TypeDefinitionIndex = 80416;
+	inline static constexpr unsigned int UICoopRoulettSettingPopWindowController___c_TypeDefinitionIndex = 89196;
 
 	class UICoopRoulettSettingPopWindowController___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::NHKKCIHHDDA*>** StaticGet___9__49_1()
+		static ::System::Comparison_1<::NNLKEHHKFCH*>** StaticGet___9__49_1()
 		{
-			return (::System::Comparison_1<::NHKKCIHHDDA*>**)Il2CppClass::FromTypeDefinitionIndex(UICoopRoulettSettingPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x42030);
+			return (::System::Comparison_1<::NNLKEHHKFCH*>**)Il2CppClass::FromTypeDefinitionIndex(UICoopRoulettSettingPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x52520);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UICoopRoulettSettingPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x42038);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UICoopRoulettSettingPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x52528);
 		}
 
 		static ::System::Void _cctor()
@@ -35,9 +35,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICOOPROULETTSETTINGPOPWINDOWCONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Int32 _GetMessageListByType_b__49_1(::NHKKCIHHDDA* a, ::NHKKCIHHDDA* b)
+		::System::Int32 _GetMessageListByType_b__49_1(::NNLKEHHKFCH* a, ::NNLKEHHKFCH* b)
 		{
-			return ((::System::Int32(*)(::PVOID, ::NHKKCIHHDDA*, ::NHKKCIHHDDA*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICOOPROULETTSETTINGPOPWINDOWCONTROLLER___C__GETMESSAGELISTBYTYPE_B__49_1_OFFSET))(this, a, b);
+			return ((::System::Int32(*)(::PVOID, ::NNLKEHHKFCH*, ::NNLKEHHKFCH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICOOPROULETTSETTINGPOPWINDOWCONTROLLER___C__GETMESSAGELISTBYTYPE_B__49_1_OFFSET))(this, a, b);
 		}
 	};
 }

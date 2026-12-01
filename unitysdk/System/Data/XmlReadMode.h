@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int XmlReadMode_TypeDefinitionIndex = 37357;
+	inline static constexpr unsigned int XmlReadMode_TypeDefinitionIndex = 38275;
 
 	enum class XmlReadMode : ::System::Int32
 	{

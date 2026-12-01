@@ -5,13 +5,13 @@
 namespace MoleMole::Config { class HotPotFoodAssetConfig; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOTPOTFOODASSETS_GETCONFIGBYID_OFFSET UNITYSDK_OFFSET(0x1A7651F0)
-#define MOLEMOLE_CONFIG_CONFIGHOTPOTFOODASSETS_LOADELITEFOODMAP_OFFSET UNITYSDK_OFFSET(0x1A765310)
-#define MOLEMOLE_CONFIG_CONFIGHOTPOTFOODASSETS__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7657E0)
+#define MOLEMOLE_CONFIG_CONFIGHOTPOTFOODASSETS_GETCONFIGBYID_OFFSET UNITYSDK_OFFSET(0x1BEA2430)
+#define MOLEMOLE_CONFIG_CONFIGHOTPOTFOODASSETS_LOADELITEFOODMAP_OFFSET UNITYSDK_OFFSET(0x1BEA2550)
+#define MOLEMOLE_CONFIG_CONFIGHOTPOTFOODASSETS__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEA2A20)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHotPotFoodAssets_TypeDefinitionIndex = 73953;
+	inline static constexpr unsigned int ConfigHotPotFoodAssets_TypeDefinitionIndex = 75447;
 
 	class ConfigHotPotFoodAssets : public ::MoleMole::SerializedScriptableObjectBase
 	{

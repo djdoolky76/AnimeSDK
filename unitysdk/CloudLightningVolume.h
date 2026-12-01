@@ -6,10 +6,10 @@
 
 namespace UnityEngine { class Transform; }
 
-#define CLOUDLIGHTNINGVOLUME_DEFAULT_OFFSET UNITYSDK_OFFSET(0x16E42ED0)
-#define CLOUDLIGHTNINGVOLUME_GETWORLDMATRIX_OFFSET UNITYSDK_OFFSET(0x79ECA0)
+#define CLOUDLIGHTNINGVOLUME_DEFAULT_OFFSET UNITYSDK_OFFSET(0x12C85B30)
+#define CLOUDLIGHTNINGVOLUME_GETWORLDMATRIX_OFFSET UNITYSDK_OFFSET(0x74A7A0)
 
-inline static constexpr unsigned int CloudLightningVolume_TypeDefinitionIndex = 26888;
+inline static constexpr unsigned int CloudLightningVolume_TypeDefinitionIndex = 27896;
 
 struct alignas(4) CloudLightningVolume
 {

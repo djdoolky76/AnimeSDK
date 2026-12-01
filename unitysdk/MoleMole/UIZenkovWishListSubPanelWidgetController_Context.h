@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZENKOVWISHLISTSUBPANELWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13C081F0)
+#define MOLEMOLE_UIZENKOVWISHLISTSUBPANELWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16DCFF20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovWishListSubPanelWidgetController_Context_TypeDefinitionIndex = 67131;
+	inline static constexpr unsigned int UIZenkovWishListSubPanelWidgetController_Context_TypeDefinitionIndex = 68943;
 
 	class UIZenkovWishListSubPanelWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

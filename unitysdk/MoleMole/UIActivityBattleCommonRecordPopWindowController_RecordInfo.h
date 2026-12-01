@@ -4,17 +4,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIACTIVITYBATTLECOMMONRECORDPOPWINDOWCONTROLLER_RECORDINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x19F78BA0)
+#define MOLEMOLE_UIACTIVITYBATTLECOMMONRECORDPOPWINDOWCONTROLLER_RECORDINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2FC360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBattleCommonRecordPopWindowController_RecordInfo_TypeDefinitionIndex = 90332;
+	inline static constexpr unsigned int UIActivityBattleCommonRecordPopWindowController_RecordInfo_TypeDefinitionIndex = 61934;
 
 	class UIActivityBattleCommonRecordPopWindowController_RecordInfo : public ::System::Object
 	{
 	public:
-		::System::String* valueStr; // 0x10
-		::System::String* nameKey; // 0x18
+		::System::String* nameKey; // 0x10
+		::System::String* valueStr; // 0x18
 		::System::String* descKey; // 0x20
 
 		::System::Void _ctor()

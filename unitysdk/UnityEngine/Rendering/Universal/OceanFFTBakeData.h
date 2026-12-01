@@ -6,11 +6,11 @@
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine { class Texture3D; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_OCEANFFTBAKEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1A7A70)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OCEANFFTBAKEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E80C150)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int OceanFFTBakeData_TypeDefinitionIndex = 27155;
+	inline static constexpr unsigned int OceanFFTBakeData_TypeDefinitionIndex = 27649;
 
 	class OceanFFTBakeData : public ::UnityEngine::ScriptableObject
 	{

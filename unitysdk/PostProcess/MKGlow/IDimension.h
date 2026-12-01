@@ -3,7 +3,7 @@
 
 namespace PostProcess::MKGlow
 {
-	inline static constexpr unsigned int IDimension_TypeDefinitionIndex = 26262;
+	inline static constexpr unsigned int IDimension_TypeDefinitionIndex = 27606;
 
 	class IDimension
 	{

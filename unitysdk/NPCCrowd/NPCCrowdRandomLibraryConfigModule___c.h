@@ -10,29 +10,29 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class TextAsset; }
 
-#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xE0D3DA0)
-#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE___C__CREATEOP_B__1_0_OFFSET UNITYSDK_OFFSET(0xE0D3DF0)
-#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE___C__CREATEOP_B__1_1_OFFSET UNITYSDK_OFFSET(0xE0D3F30)
-#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE___C__CTOR_OFFSET UNITYSDK_OFFSET(0xE0D3DE0)
+#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x12A50570)
+#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE___C__CREATEOP_B__1_0_OFFSET UNITYSDK_OFFSET(0x12A505C0)
+#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE___C__CREATEOP_B__1_1_OFFSET UNITYSDK_OFFSET(0x12A50700)
+#define NPCCROWD_NPCCROWDRANDOMLIBRARYCONFIGMODULE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x12A505B0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdRandomLibraryConfigModule___c_TypeDefinitionIndex = 90530;
+	inline static constexpr unsigned int NPCCrowdRandomLibraryConfigModule___c_TypeDefinitionIndex = 51337;
 
 	class NPCCrowdRandomLibraryConfigModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdRandomLibraryConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x39C50);
-		}
 		static ::System::Func_2<::UnityEngine::TextAsset*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::FNpcAvatarGenericParams>*>*>** StaticGet___9__1_1()
 		{
-			return (::System::Func_2<::UnityEngine::TextAsset*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::FNpcAvatarGenericParams>*>*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdRandomLibraryConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x39C58);
+			return (::System::Func_2<::UnityEngine::TextAsset*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::FNpcAvatarGenericParams>*>*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdRandomLibraryConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x3CA30);
 		}
 		static ::System::Func_1<::Foundation::AssetLoadTask::AssetLoadTask_1<::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::FNpcAvatarGenericParams>*>*>*>** StaticGet___9__1_0()
 		{
-			return (::System::Func_1<::Foundation::AssetLoadTask::AssetLoadTask_1<::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::FNpcAvatarGenericParams>*>*>*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdRandomLibraryConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x39C60);
+			return (::System::Func_1<::Foundation::AssetLoadTask::AssetLoadTask_1<::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::FNpcAvatarGenericParams>*>*>*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdRandomLibraryConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x3CA38);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdRandomLibraryConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x3CA40);
 		}
 
 		static ::System::Void _cctor()

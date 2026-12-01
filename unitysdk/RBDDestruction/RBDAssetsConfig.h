@@ -6,11 +6,11 @@ namespace RBDDestruction { class RBDAsset; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class ComputeShader; }
 
-#define RBDDESTRUCTION_RBDASSETSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x108B80D0)
+#define RBDDESTRUCTION_RBDASSETSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x101C6C80)
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int RBDAssetsConfig_TypeDefinitionIndex = 26482;
+	inline static constexpr unsigned int RBDAssetsConfig_TypeDefinitionIndex = 28191;
 
 	class RBDAssetsConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

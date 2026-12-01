@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINER_COMBINETEXTURESINTOATLASESCOROUTINERESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1D78A0)
+#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINER_COMBINETEXTURESINTOATLASESCOROUTINERESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x208C5FE0)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_TextureCombiner_CombineTexturesIntoAtlasesCoroutineResult_TypeDefinitionIndex = 96315;
+	inline static constexpr unsigned int MB3_TextureCombiner_CombineTexturesIntoAtlasesCoroutineResult_TypeDefinitionIndex = 100361;
 
 	class MB3_TextureCombiner_CombineTexturesIntoAtlasesCoroutineResult : public ::System::Object
 	{

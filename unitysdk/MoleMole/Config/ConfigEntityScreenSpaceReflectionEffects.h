@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityScreenSpaceReflectionEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEREFLECTIONEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0xFFD38C0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEREFLECTIONEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1087F430)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityScreenSpaceReflectionEffects_TypeDefinitionIndex = 82579;
+	inline static constexpr unsigned int ConfigEntityScreenSpaceReflectionEffects_TypeDefinitionIndex = 44074;
 
 	class ConfigEntityScreenSpaceReflectionEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

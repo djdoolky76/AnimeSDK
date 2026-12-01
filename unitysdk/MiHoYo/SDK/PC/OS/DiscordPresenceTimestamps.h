@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_PC_OS_DISCORDPRESENCETIMESTAMPS__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC6B7D0)
+#define MIHOYO_SDK_PC_OS_DISCORDPRESENCETIMESTAMPS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2AA680)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int DiscordPresenceTimestamps_TypeDefinitionIndex = 19798;
+	inline static constexpr unsigned int DiscordPresenceTimestamps_TypeDefinitionIndex = 20374;
 
 	class DiscordPresenceTimestamps : public ::System::Object
 	{

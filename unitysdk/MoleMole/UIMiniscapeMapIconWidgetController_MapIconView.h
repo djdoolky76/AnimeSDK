@@ -5,12 +5,12 @@
 namespace MoleMole { class UIMiniscapeMapIconWidgetController; }
 namespace UnityEngine { class RectTransform; }
 
-#define MOLEMOLE_UIMINISCAPEMAPICONWIDGETCONTROLLER_MAPICONVIEW_GET_ICONROOT_OFFSET UNITYSDK_OFFSET(0x1740AC90)
-#define MOLEMOLE_UIMINISCAPEMAPICONWIDGETCONTROLLER_MAPICONVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x1740ACC0)
+#define MOLEMOLE_UIMINISCAPEMAPICONWIDGETCONTROLLER_MAPICONVIEW_GET_ICONROOT_OFFSET UNITYSDK_OFFSET(0x19E0FE50)
+#define MOLEMOLE_UIMINISCAPEMAPICONWIDGETCONTROLLER_MAPICONVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x19E0FE80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMiniscapeMapIconWidgetController_MapIconView_TypeDefinitionIndex = 81754;
+	inline static constexpr unsigned int UIMiniscapeMapIconWidgetController_MapIconView_TypeDefinitionIndex = 91123;
 
 	class UIMiniscapeMapIconWidgetController_MapIconView : public ::System::Object
 	{

@@ -2,50 +2,67 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
+namespace IFix::Core { class NewFieldInfo_Record; }
 namespace IFix::Core { class ThreadStackInfo; }
 namespace IFix::Core { class VirtualMachine; }
 namespace System { class String; }
 namespace System { class Type; }
-namespace System { class WeakReference; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define IFIX_CORE_NEWFIELDINFO_CHECKINIT_OFFSET UNITYSDK_OFFSET(0x1E413330)
-#define IFIX_CORE_NEWFIELDINFO_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1E412920)
-#define IFIX_CORE_NEWFIELDINFO_HASINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1E414FB0)
-#define IFIX_CORE_NEWFIELDINFO_OBJECTTOINDEX_OFFSET UNITYSDK_OFFSET(0x1E415220)
-#define IFIX_CORE_NEWFIELDINFO_SETDEFAULTVALUE_OFFSET UNITYSDK_OFFSET(0x1E414F50)
-#define IFIX_CORE_NEWFIELDINFO_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1E412F30)
-#define IFIX_CORE_NEWFIELDINFO_SWEEP_OFFSET UNITYSDK_OFFSET(0x1E411F50)
-#define IFIX_CORE_NEWFIELDINFO__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4152B0)
-#define IFIX_CORE_NEWFIELDINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4152A0)
+#define IFIX_CORE_NEWFIELDINFO_CHECKINIT_OFFSET UNITYSDK_OFFSET(0x1F9826C0)
+#define IFIX_CORE_NEWFIELDINFO_DEFAULTVALUE_OFFSET UNITYSDK_OFFSET(0x1F982380)
+#define IFIX_CORE_NEWFIELDINFO_FINDRECORD_OFFSET UNITYSDK_OFFSET(0x1F9816B0)
+#define IFIX_CORE_NEWFIELDINFO_FINDRECORD_OFFSET UNITYSDK_OFFSET(0x1F981950)
+#define IFIX_CORE_NEWFIELDINFO_GETVALUE_1_OFFSET UNITYSDK_OFFSET(0x1F97F360)
+#define IFIX_CORE_NEWFIELDINFO_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1F982A40)
+#define IFIX_CORE_NEWFIELDINFO_HASINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1F982920)
+#define IFIX_CORE_NEWFIELDINFO_OBJECTTOINDEX_OFFSET UNITYSDK_OFFSET(0x1F9829C0)
+#define IFIX_CORE_NEWFIELDINFO_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1F97FAF0)
+#define IFIX_CORE_NEWFIELDINFO_SWEEPRECORDS_OFFSET UNITYSDK_OFFSET(0x1F982020)
+#define IFIX_CORE_NEWFIELDINFO_SWEEP_OFFSET UNITYSDK_OFFSET(0x1F9823C0)
+#define IFIX_CORE_NEWFIELDINFO__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F982BD0)
+#define IFIX_CORE_NEWFIELDINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F982BC0)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int NewFieldInfo_TypeDefinitionIndex = 6960;
+	inline static constexpr unsigned int NewFieldInfo_TypeDefinitionIndex = 6963;
 
 	class NewFieldInfo : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::WeakReference*>** StaticGet_objList()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::WeakReference*>**)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x5C70);
-		}
 		static ::IFix::Core::ThreadStackInfo** StaticGet_stack()
 		{
-			return (::IFix::Core::ThreadStackInfo**)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x5C78);
+			return (::IFix::Core::ThreadStackInfo**)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x5C70);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>*>** StaticGet_newFieldValues()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_valueRecords()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>*>**)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x5C80);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x5C78);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_records()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x5C80);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>** StaticGet_staticRecords()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x5C88);
+		}
+		static ::System::Int32* StaticGet_sweepThreshold()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x31B0);
 		}
 		static ::System::Int32* StaticGet_staticObjectKey()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x31A0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x31B4);
 		}
-		::System::String* Name; // 0x10
+		static ::System::Int32* StaticGet_createdSinceSweep()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NewFieldInfo_TypeDefinitionIndex)->GetStaticField(0x31B8);
+		}
+		::IFix::Core::NewFieldInfo_Record* staticRecord; // 0x10
 		::System::Type* FieldType; // 0x18
 		::System::Type* DeclaringType; // 0x20
-		::System::Int32 MethodId; // 0x28
+		::System::String* Name; // 0x28
+		::System::Int32 MethodId; // 0x30
 
 		::System::Void _ctor()
 		{
@@ -57,9 +74,24 @@ namespace IFix::Core
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + IFIX_CORE_NEWFIELDINFO__CCTOR_OFFSET))();
 		}
 
-		::System::Object* SetDefaultValue(::System::Object* obj)
+		::IFix::Core::NewFieldInfo_Record* findRecord(::System::Object* obj, ::System::Boolean create)
 		{
-			return ((::System::Object*(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + IFIX_CORE_NEWFIELDINFO_SETDEFAULTVALUE_OFFSET))(this, obj);
+			return ((::IFix::Core::NewFieldInfo_Record*(*)(::PVOID, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + IFIX_CORE_NEWFIELDINFO_FINDRECORD_OFFSET))(this, obj, create);
+		}
+
+		static ::IFix::Core::NewFieldInfo_Record* FindRecord(::System::Object* obj, ::System::Boolean create)
+		{
+			return ((::IFix::Core::NewFieldInfo_Record*(*)(::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + IFIX_CORE_NEWFIELDINFO_FINDRECORD_OFFSET))(obj, create);
+		}
+
+		static ::System::Void sweepRecords()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + IFIX_CORE_NEWFIELDINFO_SWEEPRECORDS_OFFSET))();
+		}
+
+		::System::Object* defaultValue()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + IFIX_CORE_NEWFIELDINFO_DEFAULTVALUE_OFFSET))(this);
 		}
 
 		static ::System::Void Sweep()
@@ -85,6 +117,11 @@ namespace IFix::Core
 		::System::Object* GetValue(::System::Object* obj)
 		{
 			return ((::System::Object*(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + IFIX_CORE_NEWFIELDINFO_GETVALUE_OFFSET))(this, obj);
+		}
+
+		::System::Object* GetValue_1(::IFix::Core::VirtualMachine* virtualMachine, ::System::Object* obj)
+		{
+			return ((::System::Object*(*)(::PVOID, ::IFix::Core::VirtualMachine*, ::System::Object*))((::PBYTE)hIl2Cpp + IFIX_CORE_NEWFIELDINFO_GETVALUE_1_OFFSET))(this, virtualMachine, obj);
 		}
 
 		::System::Void SetValue(::System::Object* obj, ::System::Object* value)

@@ -4,22 +4,22 @@
 
 namespace UnityEngine::InputSystem::Controls { class Vector3Control; }
 
-#define UNITY_XR_OPENVR_VIVETRACKER_FINISHSETUP_OFFSET UNITYSDK_OFFSET(0x1EED0890)
-#define UNITY_XR_OPENVR_VIVETRACKER_GET_DEVICEANGULARVELOCITY_OFFSET UNITYSDK_OFFSET(0x1EED0870)
-#define UNITY_XR_OPENVR_VIVETRACKER_GET_DEVICEVELOCITY_OFFSET UNITYSDK_OFFSET(0x1EED0850)
-#define UNITY_XR_OPENVR_VIVETRACKER_SET_DEVICEANGULARVELOCITY_OFFSET UNITYSDK_OFFSET(0x1EED0880)
-#define UNITY_XR_OPENVR_VIVETRACKER_SET_DEVICEVELOCITY_OFFSET UNITYSDK_OFFSET(0x1EED0860)
-#define UNITY_XR_OPENVR_VIVETRACKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EED0900)
+#define UNITY_XR_OPENVR_VIVETRACKER_FINISHSETUP_OFFSET UNITYSDK_OFFSET(0x205DEE50)
+#define UNITY_XR_OPENVR_VIVETRACKER_GET_DEVICEANGULARVELOCITY_OFFSET UNITYSDK_OFFSET(0x205DEE30)
+#define UNITY_XR_OPENVR_VIVETRACKER_GET_DEVICEVELOCITY_OFFSET UNITYSDK_OFFSET(0x205DEE10)
+#define UNITY_XR_OPENVR_VIVETRACKER_SET_DEVICEANGULARVELOCITY_OFFSET UNITYSDK_OFFSET(0x205DEE40)
+#define UNITY_XR_OPENVR_VIVETRACKER_SET_DEVICEVELOCITY_OFFSET UNITYSDK_OFFSET(0x205DEE20)
+#define UNITY_XR_OPENVR_VIVETRACKER__CTOR_OFFSET UNITYSDK_OFFSET(0x205DEEC0)
 
 namespace Unity::XR::OpenVR
 {
-	inline static constexpr unsigned int ViveTracker_TypeDefinitionIndex = 31576;
+	inline static constexpr unsigned int ViveTracker_TypeDefinitionIndex = 32484;
 
 	class ViveTracker : public ::UnityEngine::InputSystem::TrackedDevice
 	{
 	public:
-		::UnityEngine::InputSystem::Controls::Vector3Control* _deviceAngularVelocity_k__BackingField; // 0x178
-		::UnityEngine::InputSystem::Controls::Vector3Control* _deviceVelocity_k__BackingField; // 0x180
+		::UnityEngine::InputSystem::Controls::Vector3Control* _deviceVelocity_k__BackingField; // 0x178
+		::UnityEngine::InputSystem::Controls::Vector3Control* _deviceAngularVelocity_k__BackingField; // 0x180
 
 		::System::Void _ctor()
 		{

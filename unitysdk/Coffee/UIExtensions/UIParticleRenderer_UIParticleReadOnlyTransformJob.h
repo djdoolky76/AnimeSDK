@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Jobs/TransformAccess.h"
 
-#define COFFEE_UIEXTENSIONS_UIPARTICLERENDERER_UIPARTICLEREADONLYTRANSFORMJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x8E4470)
+#define COFFEE_UIEXTENSIONS_UIPARTICLERENDERER_UIPARTICLEREADONLYTRANSFORMJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x96A7E0)
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticleRenderer_UIParticleReadOnlyTransformJob_TypeDefinitionIndex = 34415;
+	inline static constexpr unsigned int UIParticleRenderer_UIParticleReadOnlyTransformJob_TypeDefinitionIndex = 35323;
 
 	struct alignas(4) UIParticleRenderer_UIParticleReadOnlyTransformJob
 	{

@@ -3,7 +3,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int IDropedReferenceNode_TypeDefinitionIndex = 29348;
+	inline static constexpr unsigned int IDropedReferenceNode_TypeDefinitionIndex = 30382;
 
 	class IDropedReferenceNode
 	{

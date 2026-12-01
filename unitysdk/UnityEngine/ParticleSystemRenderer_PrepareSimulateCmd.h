@@ -5,7 +5,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemRenderer_PrepareSimulateCmd_TypeDefinitionIndex = 7770;
+	inline static constexpr unsigned int ParticleSystemRenderer_PrepareSimulateCmd_TypeDefinitionIndex = 7777;
 
 	struct alignas(4) ParticleSystemRenderer_PrepareSimulateCmd
 	{

@@ -5,25 +5,25 @@
 
 namespace System { class String; }
 
-#define MESSAGEPACK_MESSAGEPACKCODE_ISSIGNEDINTEGER_OFFSET UNITYSDK_OFFSET(0x1EA62CE0)
-#define MESSAGEPACK_MESSAGEPACKCODE_TOFORMATNAME_OFFSET UNITYSDK_OFFSET(0x1EA62C40)
-#define MESSAGEPACK_MESSAGEPACKCODE_TOMESSAGEPACKTYPE_OFFSET UNITYSDK_OFFSET(0x1EA62BA0)
-#define MESSAGEPACK_MESSAGEPACKCODE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA61950)
+#define MESSAGEPACK_MESSAGEPACKCODE_ISSIGNEDINTEGER_OFFSET UNITYSDK_OFFSET(0x201836A0)
+#define MESSAGEPACK_MESSAGEPACKCODE_TOFORMATNAME_OFFSET UNITYSDK_OFFSET(0x20183600)
+#define MESSAGEPACK_MESSAGEPACKCODE_TOMESSAGEPACKTYPE_OFFSET UNITYSDK_OFFSET(0x20183560)
+#define MESSAGEPACK_MESSAGEPACKCODE__CCTOR_OFFSET UNITYSDK_OFFSET(0x20182310)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int MessagePackCode_TypeDefinitionIndex = 30851;
+	inline static constexpr unsigned int MessagePackCode_TypeDefinitionIndex = 31563;
 
 	class MessagePackCode : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::MessagePack::MessagePackType>** StaticGet_TypeLookupTable()
 		{
-			return (::Il2CppArray<::MessagePack::MessagePackType>**)Il2CppClass::FromTypeDefinitionIndex(MessagePackCode_TypeDefinitionIndex)->GetStaticField(0x26D30);
+			return (::Il2CppArray<::MessagePack::MessagePackType>**)Il2CppClass::FromTypeDefinitionIndex(MessagePackCode_TypeDefinitionIndex)->GetStaticField(0x28040);
 		}
 		static ::Il2CppArray<::System::String*>** StaticGet_FormatNameTable()
 		{
-			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(MessagePackCode_TypeDefinitionIndex)->GetStaticField(0x26D38);
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(MessagePackCode_TypeDefinitionIndex)->GetStaticField(0x28048);
 		}
 		// static const ::System::Byte MinFixInt = 0x0; // 0x0
 		// static const ::System::Byte MaxFixInt = 0x7F; // 0x0

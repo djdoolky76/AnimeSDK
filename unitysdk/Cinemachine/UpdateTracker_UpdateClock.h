@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int UpdateTracker_UpdateClock_TypeDefinitionIndex = 34345;
+	inline static constexpr unsigned int UpdateTracker_UpdateClock_TypeDefinitionIndex = 35253;
 
 	enum class UpdateTracker_UpdateClock : ::System::Int32
 	{

@@ -7,12 +7,12 @@
 namespace System { class String; }
 namespace System::Collections { class IEnumerable; }
 
-#define MOLEMOLE_CONFIG_CHESSBOARDICONANIMITEM_GETSWITCHLISTVALUEDROPDOWN_OFFSET UNITYSDK_OFFSET(0xFAB6910)
-#define MOLEMOLE_CONFIG_CHESSBOARDICONANIMITEM__CTOR_OFFSET UNITYSDK_OFFSET(0xFAB6B80)
+#define MOLEMOLE_CONFIG_CHESSBOARDICONANIMITEM_GETSWITCHLISTVALUEDROPDOWN_OFFSET UNITYSDK_OFFSET(0x125A4F20)
+#define MOLEMOLE_CONFIG_CHESSBOARDICONANIMITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x125A5190)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ChessBoardIconAnimItem_TypeDefinitionIndex = 91146;
+	inline static constexpr unsigned int ChessBoardIconAnimItem_TypeDefinitionIndex = 89482;
 
 	class ChessBoardIconAnimItem : public ::System::Object
 	{

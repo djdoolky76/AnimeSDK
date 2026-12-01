@@ -7,9 +7,9 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Texture2D; }
 
-#define MB_ATLASESANDRECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBC3CA0)
+#define MB_ATLASESANDRECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x2130D4E0)
 
-inline static constexpr unsigned int MB_AtlasesAndRects_TypeDefinitionIndex = 96138;
+inline static constexpr unsigned int MB_AtlasesAndRects_TypeDefinitionIndex = 100184;
 
 class MB_AtlasesAndRects : public ::System::Object
 {

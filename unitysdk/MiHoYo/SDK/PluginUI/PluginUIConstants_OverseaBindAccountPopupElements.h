@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_OverseaBindAccountPopupElements_TypeDefinitionIndex = 20534;
+	inline static constexpr unsigned int PluginUIConstants_OverseaBindAccountPopupElements_TypeDefinitionIndex = 21136;
 
 	class PluginUIConstants_OverseaBindAccountPopupElements : public ::System::Object
 	{

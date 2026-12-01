@@ -4,7 +4,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Util_TypeDefinitionIndex = 35042;
+	inline static constexpr unsigned int Util_TypeDefinitionIndex = 35950;
 
 	class Util : public ::System::Object
 	{

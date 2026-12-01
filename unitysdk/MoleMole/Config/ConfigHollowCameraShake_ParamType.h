@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowCameraShake_ParamType_TypeDefinitionIndex = 76644;
+	inline static constexpr unsigned int ConfigHollowCameraShake_ParamType_TypeDefinitionIndex = 73545;
 
 	enum class ConfigHollowCameraShake_ParamType : ::System::Int32
 	{

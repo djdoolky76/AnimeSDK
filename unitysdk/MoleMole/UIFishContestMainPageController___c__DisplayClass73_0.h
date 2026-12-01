@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class GPCLMNFMNBJ;
+class BBECNJBAMHN;
 namespace MoleMole { class UIFishContestMainPageController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIFISHCONTESTMAINPAGECONTROLLER___C__DISPLAYCLASS73_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1985E9A0)
-#define MOLEMOLE_UIFISHCONTESTMAINPAGECONTROLLER___C__DISPLAYCLASS73_0__UPDATEPLAYERINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1985E9B0)
+#define MOLEMOLE_UIFISHCONTESTMAINPAGECONTROLLER___C__DISPLAYCLASS73_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE4BDD0)
+#define MOLEMOLE_UIFISHCONTESTMAINPAGECONTROLLER___C__DISPLAYCLASS73_0__UPDATEPLAYERINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1BE4BDE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFishContestMainPageController___c__DisplayClass73_0_TypeDefinitionIndex = 49985;
+	inline static constexpr unsigned int UIFishContestMainPageController___c__DisplayClass73_0_TypeDefinitionIndex = 75143;
 
 	class UIFishContestMainPageController___c__DisplayClass73_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::GPCLMNFMNBJ*>* addlist; // 0x10
+		::System::Collections::Generic::List_1<::BBECNJBAMHN*>* addlist; // 0x10
 		::MoleMole::UIFishContestMainPageController* __4__this; // 0x18
 
 		::System::Void _ctor()

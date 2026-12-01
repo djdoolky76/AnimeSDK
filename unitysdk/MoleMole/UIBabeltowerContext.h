@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class MHNDLMJEPIN;
+class BCLFDDGLCOK;
 
-#define MOLEMOLE_UIBABELTOWERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A230290)
+#define MOLEMOLE_UIBABELTOWERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD74570)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabeltowerContext_TypeDefinitionIndex = 90312;
+	inline static constexpr unsigned int UIBabeltowerContext_TypeDefinitionIndex = 47353;
 
 	class UIBabeltowerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::MHNDLMJEPIN* DataLogic; // 0x28
+		::BCLFDDGLCOK* DataLogic; // 0x28
 		::System::Int32 towerid; // 0x30
 		::System::Boolean DirectOpenFightInfo; // 0x34
 

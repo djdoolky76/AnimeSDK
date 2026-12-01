@@ -8,30 +8,30 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYOEMOTION_ODINNEWINITIALIZER_INITODINNEW_OFFSET UNITYSDK_OFFSET(0x1D5A4AB0)
-#define MIHOYOEMOTION_ODINNEWINITIALIZER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5A4C90)
-#define MIHOYOEMOTION_ODINNEWINITIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A4C80)
+#define MIHOYOEMOTION_ODINNEWINITIALIZER_INITODINNEW_OFFSET UNITYSDK_OFFSET(0x1EB8E4B0)
+#define MIHOYOEMOTION_ODINNEWINITIALIZER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EB8E690)
+#define MIHOYOEMOTION_ODINNEWINITIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB8E680)
 
-inline static constexpr unsigned int miHoYoEmotion_OdinNewInitializer_TypeDefinitionIndex = 38057;
+inline static constexpr unsigned int miHoYoEmotion_OdinNewInitializer_TypeDefinitionIndex = 38972;
 
 class miHoYoEmotion_OdinNewInitializer : public ::System::Object
 {
 public:
+	static ::Sirenix::Serialization::Serializer_1<::System::String*>** StaticGet_CachedSerializer1()
+	{
+		return (::Sirenix::Serialization::Serializer_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(miHoYoEmotion_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x2EF60);
+	}
 	static ::Sirenix::Serialization::Serializer_1<::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::miHoYoEmotion::BlendShapeData>*>*>** StaticGet_CachedSerializer3()
 	{
-		return (::Sirenix::Serialization::Serializer_1<::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::miHoYoEmotion::BlendShapeData>*>*>**)Il2CppClass::FromTypeDefinitionIndex(miHoYoEmotion_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x2DB80);
+		return (::Sirenix::Serialization::Serializer_1<::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::miHoYoEmotion::BlendShapeData>*>*>**)Il2CppClass::FromTypeDefinitionIndex(miHoYoEmotion_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x2EF68);
 	}
 	static ::Sirenix::Serialization::Serializer_1<::System::Single>** StaticGet_CachedSerializer2()
 	{
-		return (::Sirenix::Serialization::Serializer_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(miHoYoEmotion_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x2DB88);
-	}
-	static ::Sirenix::Serialization::Serializer_1<::System::String*>** StaticGet_CachedSerializer1()
-	{
-		return (::Sirenix::Serialization::Serializer_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(miHoYoEmotion_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x2DB90);
+		return (::Sirenix::Serialization::Serializer_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(miHoYoEmotion_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x2EF70);
 	}
 	static ::Sirenix::Serialization::Serializer_1<::System::Int32>** StaticGet_CachedSerializer0()
 	{
-		return (::Sirenix::Serialization::Serializer_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(miHoYoEmotion_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x2DB98);
+		return (::Sirenix::Serialization::Serializer_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(miHoYoEmotion_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x2EF78);
 	}
 
 	::System::Void _ctor()

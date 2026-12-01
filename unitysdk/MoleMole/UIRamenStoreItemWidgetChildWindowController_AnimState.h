@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRamenStoreItemWidgetChildWindowController_AnimState_TypeDefinitionIndex = 69989;
+	inline static constexpr unsigned int UIRamenStoreItemWidgetChildWindowController_AnimState_TypeDefinitionIndex = 39516;
 
 	enum class UIRamenStoreItemWidgetChildWindowController_AnimState : ::System::Int32
 	{
+		FadeInFinish = 1,
 		FadeOutDoing = 2,
 		FadeInDoing = 0,
-		FadeInFinish = 1,
 		FadeOutFinish = 3,
 	};
 }

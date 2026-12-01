@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_CLOTHTORENDERERSDATADICENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x18B82C70)
+#define MOLEMOLE_CLOTHTORENDERERSDATADICENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x18C90DE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ClothToRenderersDataDicEntry_TypeDefinitionIndex = 82473;
+	inline static constexpr unsigned int ClothToRenderersDataDicEntry_TypeDefinitionIndex = 74060;
 
 	class ClothToRenderersDataDicEntry
 	{

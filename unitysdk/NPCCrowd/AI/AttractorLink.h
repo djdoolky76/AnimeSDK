@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AttractorLink_TypeDefinitionIndex = 77032;
+	inline static constexpr unsigned int AttractorLink_TypeDefinitionIndex = 76010;
 
 	struct alignas(4) AttractorLink
 	{

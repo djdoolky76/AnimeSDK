@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class KOIDMLPJGML;
-template <typename T> class DHLIOFKOPIP_1;
+class JNHKEENAHLC;
+template <typename T> class BIENKJPKGKB_1;
 
-#define MOLEMOLE_UIDEPOSITORYPAGECONTROLLER___C__DISPLAYCLASS76_0__CREATEFILTERANDSORTDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1800CFB0)
-#define MOLEMOLE_UIDEPOSITORYPAGECONTROLLER___C__DISPLAYCLASS76_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1800CFA0)
+#define MOLEMOLE_UIDEPOSITORYPAGECONTROLLER___C__DISPLAYCLASS76_0__CREATEFILTERANDSORTDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1A9FAE90)
+#define MOLEMOLE_UIDEPOSITORYPAGECONTROLLER___C__DISPLAYCLASS76_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A9FAE80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDepositoryPageController___c__DisplayClass76_0_TypeDefinitionIndex = 63593;
+	inline static constexpr unsigned int UIDepositoryPageController___c__DisplayClass76_0_TypeDefinitionIndex = 93925;
 
 	class UIDepositoryPageController___c__DisplayClass76_0 : public ::System::Object
 	{
 	public:
-		::DHLIOFKOPIP_1<::KOIDMLPJGML*>* slotFilterGroup; // 0x10
+		::BIENKJPKGKB_1<::JNHKEENAHLC*>* slotFilterGroup; // 0x10
 
 		::System::Void _ctor()
 		{

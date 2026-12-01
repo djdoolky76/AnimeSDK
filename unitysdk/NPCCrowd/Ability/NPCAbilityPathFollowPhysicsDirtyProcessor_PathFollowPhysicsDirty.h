@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityPathFollowPhysicsDirtyProcessor_PathFollowPhysicsDirty_TypeDefinitionIndex = 85607;
+	inline static constexpr unsigned int NPCAbilityPathFollowPhysicsDirtyProcessor_PathFollowPhysicsDirty_TypeDefinitionIndex = 62565;
 
 	struct alignas(4) NPCAbilityPathFollowPhysicsDirtyProcessor_PathFollowPhysicsDirty
 	{

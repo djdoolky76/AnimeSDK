@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::GameplayTask
 {
-	inline static constexpr unsigned int EGameplayTaskEvent_TypeDefinitionIndex = 75232;
+	inline static constexpr unsigned int EGameplayTaskEvent_TypeDefinitionIndex = 72388;
 
 	enum class EGameplayTaskEvent : ::System::Int32
 	{

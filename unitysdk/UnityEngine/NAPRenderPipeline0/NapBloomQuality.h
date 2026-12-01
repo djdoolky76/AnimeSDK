@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int NapBloomQuality_TypeDefinitionIndex = 5858;
+	inline static constexpr unsigned int NapBloomQuality_TypeDefinitionIndex = 5861;
 
 	enum class NapBloomQuality : ::System::Int32
 	{

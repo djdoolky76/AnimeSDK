@@ -6,7 +6,7 @@
 
 namespace Foundation::Geometry::__details_of_ExtendConvexHull2D
 {
-	inline static constexpr unsigned int EdgeStorage_TypeDefinitionIndex = 9043;
+	inline static constexpr unsigned int EdgeStorage_TypeDefinitionIndex = 8953;
 
 	struct alignas(4) EdgeStorage
 	{

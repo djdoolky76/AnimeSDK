@@ -7,12 +7,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define UNITYENGINE_TIMELINE_ANIMATIONPARAMSTRIGGERTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1FD60880)
-#define UNITYENGINE_TIMELINE_ANIMATIONPARAMSTRIGGERTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD60A30)
+#define UNITYENGINE_TIMELINE_ANIMATIONPARAMSTRIGGERTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x214A0400)
+#define UNITYENGINE_TIMELINE_ANIMATIONPARAMSTRIGGERTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x214A05B0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int AnimationParamsTriggerTrack_TypeDefinitionIndex = 32330;
+	inline static constexpr unsigned int AnimationParamsTriggerTrack_TypeDefinitionIndex = 33238;
 
 	class AnimationParamsTriggerTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

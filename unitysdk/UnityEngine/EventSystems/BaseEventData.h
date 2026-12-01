@@ -5,12 +5,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::EventSystems { class EventSystem; }
 
-#define UNITYENGINE_EVENTSYSTEMS_BASEEVENTDATA_SET_SELECTEDOBJECT_OFFSET UNITYSDK_OFFSET(0x1FC26FC0)
-#define UNITYENGINE_EVENTSYSTEMS_BASEEVENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC26FB0)
+#define UNITYENGINE_EVENTSYSTEMS_BASEEVENTDATA_SET_SELECTEDOBJECT_OFFSET UNITYSDK_OFFSET(0x2136C270)
+#define UNITYENGINE_EVENTSYSTEMS_BASEEVENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x2136C260)
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int BaseEventData_TypeDefinitionIndex = 18513;
+	inline static constexpr unsigned int BaseEventData_TypeDefinitionIndex = 19085;
 
 	class BaseEventData : public ::UnityEngine::EventSystems::AbstractEventData
 	{

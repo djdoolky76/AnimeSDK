@@ -4,12 +4,12 @@
 namespace MoleMole::Battle { class Entity; }
 namespace System { class Object; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTURNBASEDADDBATTLEINFO_INVOKE_OFFSET UNITYSDK_OFFSET(0x10D18AE0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTURNBASEDADDBATTLEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x10D18CB0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTURNBASEDADDBATTLEINFO_INVOKE_OFFSET UNITYSDK_OFFSET(0x12A91940)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTURNBASEDADDBATTLEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x12A91B10)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDTurnBasedAddBattleInfo_TypeDefinitionIndex = 60914;
+	inline static constexpr unsigned int LDTurnBasedAddBattleInfo_TypeDefinitionIndex = 55213;
 
 	class LDTurnBasedAddBattleInfo
 	{

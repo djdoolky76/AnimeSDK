@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class AudioBasePath; }
 
-#define MOLEMOLE_CONFIG_CONFIGAUDIOBASEPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x131DBB10)
+#define MOLEMOLE_CONFIG_CONFIGAUDIOBASEPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x14528D50)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigAudioBasePath_TypeDefinitionIndex = 56569;
+	inline static constexpr unsigned int ConfigAudioBasePath_TypeDefinitionIndex = 43816;
 
 	class ConfigAudioBasePath : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -8,24 +8,24 @@ namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace FlowCanvas { template <typename T> class ValueOutput_1; }
 namespace MoleMole { class UIBubbleTips; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDFARIYTIPCOUNTDOWN_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x10407030)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDFARIYTIPCOUNTDOWN__CTOR_OFFSET UNITYSDK_OFFSET(0x104071F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDFARIYTIPCOUNTDOWN__GETCREATEDTIPOBJECT_OFFSET UNITYSDK_OFFSET(0x104071A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDFARIYTIPCOUNTDOWN__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x10407230)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDFARIYTIPCOUNTDOWN_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x11844070)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDFARIYTIPCOUNTDOWN__CTOR_OFFSET UNITYSDK_OFFSET(0x11844230)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDFARIYTIPCOUNTDOWN__GETCREATEDTIPOBJECT_OFFSET UNITYSDK_OFFSET(0x118441E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDFARIYTIPCOUNTDOWN__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x11844270)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDFariyTipCountDown_TypeDefinitionIndex = 77827;
+	inline static constexpr unsigned int LDFariyTipCountDown_TypeDefinitionIndex = 70071;
 
 	class LDFariyTipCountDown : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Single>* seconds; // 0xA8
-		::FlowCanvas::FlowOutput* output; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::Int32>* tipID; // 0xB8
-		::FlowCanvas::FlowOutput* finish; // 0xC0
-		::MoleMole::UIBubbleTips* _bubbleTip; // 0xC8
-		::FlowCanvas::ValueOutput_1<::MoleMole::UIBubbleTips*>* tipObjectOut; // 0xD0
+		::FlowCanvas::ValueOutput_1<::MoleMole::UIBubbleTips*>* tipObjectOut; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Int32>* tipID; // 0xB0
+		::FlowCanvas::FlowOutput* finish; // 0xB8
+		::MoleMole::UIBubbleTips* _bubbleTip; // 0xC0
+		::FlowCanvas::ValueInput_1<::System::Single>* seconds; // 0xC8
+		::FlowCanvas::FlowOutput* output; // 0xD0
 
 		::System::Void _ctor()
 		{

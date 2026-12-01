@@ -6,9 +6,9 @@ namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 namespace UnityEngine { class GameObject; }
 
-#define BINDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF4F640)
+#define BINDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3ACFE0)
 
-inline static constexpr unsigned int BindData_TypeDefinitionIndex = 26912;
+inline static constexpr unsigned int BindData_TypeDefinitionIndex = 27843;
 
 class BindData : public ::System::Object
 {

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PS
 {
-	inline static constexpr unsigned int PSWelcomeDialog_DisplayStage_TypeDefinitionIndex = 20240;
+	inline static constexpr unsigned int PSWelcomeDialog_DisplayStage_TypeDefinitionIndex = 20834;
 
 	enum class PSWelcomeDialog_DisplayStage : ::System::Int32
 	{

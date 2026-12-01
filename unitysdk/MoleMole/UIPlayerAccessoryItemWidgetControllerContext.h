@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIPLAYERACCESSORYITEMWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15C4A300)
+#define MOLEMOLE_UIPLAYERACCESSORYITEMWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x186F60A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPlayerAccessoryItemWidgetControllerContext_TypeDefinitionIndex = 72205;
+	inline static constexpr unsigned int UIPlayerAccessoryItemWidgetControllerContext_TypeDefinitionIndex = 55311;
 
 	class UIPlayerAccessoryItemWidgetControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Boolean ClientEquipped; // 0x28
-		::System::Boolean Banned; // 0x29
+		::System::Boolean Banned; // 0x28
+		::System::Boolean ClientEquipped; // 0x29
 		::System::Boolean ServerEquipped; // 0x2A
 		::System::Byte _padding0[0x1];
 		::System::Int32 SheetType; // 0x2C

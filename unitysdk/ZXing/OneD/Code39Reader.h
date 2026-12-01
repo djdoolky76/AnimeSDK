@@ -5,36 +5,36 @@
 namespace System { class String; }
 namespace System::Text { class StringBuilder; }
 
-#define ZXING_ONED_CODE39READER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C3190D0)
-#define ZXING_ONED_CODE39READER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1C318FD0)
-#define ZXING_ONED_CODE39READER__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1C318FE0)
-#define ZXING_ONED_CODE39READER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C318EE0)
+#define ZXING_ONED_CODE39READER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D7B8A90)
+#define ZXING_ONED_CODE39READER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D7B8990)
+#define ZXING_ONED_CODE39READER__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1D7B89A0)
+#define ZXING_ONED_CODE39READER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D7B88A0)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int Code39Reader_TypeDefinitionIndex = 18672;
+	inline static constexpr unsigned int Code39Reader_TypeDefinitionIndex = 19244;
 
 	class Code39Reader : public ::ZXing::OneD::OneDReader
 	{
 	public:
-		static ::Il2CppArray<::System::Int32>** StaticGet_CHARACTER_ENCODINGS()
+		static ::System::String** StaticGet_CHECK_DIGIT_STRING()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(Code39Reader_TypeDefinitionIndex)->GetStaticField(0x8CB0);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(Code39Reader_TypeDefinitionIndex)->GetStaticField(0x8FC0);
 		}
 		static ::System::String** StaticGet_ALPHABET_STRING()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(Code39Reader_TypeDefinitionIndex)->GetStaticField(0x8CB8);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(Code39Reader_TypeDefinitionIndex)->GetStaticField(0x8FC8);
 		}
-		static ::System::String** StaticGet_CHECK_DIGIT_STRING()
+		static ::Il2CppArray<::System::Int32>** StaticGet_CHARACTER_ENCODINGS()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(Code39Reader_TypeDefinitionIndex)->GetStaticField(0x8CC0);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(Code39Reader_TypeDefinitionIndex)->GetStaticField(0x8FD0);
 		}
 		static ::System::Int32* StaticGet_ASTERISK_ENCODING()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Code39Reader_TypeDefinitionIndex)->GetStaticField(0x4490);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Code39Reader_TypeDefinitionIndex)->GetStaticField(0x4960);
 		}
-		::System::Text::StringBuilder* decodeRowResult; // 0x10
-		::Il2CppArray<::System::Int32>* counters; // 0x18
+		::Il2CppArray<::System::Int32>* counters; // 0x10
+		::System::Text::StringBuilder* decodeRowResult; // 0x18
 		::System::Boolean extendedMode; // 0x20
 		::System::Boolean usingCheckDigit; // 0x21
 

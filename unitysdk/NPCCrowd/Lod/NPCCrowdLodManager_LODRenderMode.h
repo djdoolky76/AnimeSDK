@@ -3,12 +3,12 @@
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int NPCCrowdLodManager_LODRenderMode_TypeDefinitionIndex = 66189;
+	inline static constexpr unsigned int NPCCrowdLodManager_LODRenderMode_TypeDefinitionIndex = 79372;
 
 	enum class NPCCrowdLodManager_LODRenderMode : ::System::Byte
 	{
-		GPU = 1,
 		GPUSimpleModel = 2,
+		GPU = 1,
 		Hide = 3,
 		CPU = 0,
 	};

@@ -5,7 +5,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int CurveFrame_TypeDefinitionIndex = 35027;
+	inline static constexpr unsigned int CurveFrame_TypeDefinitionIndex = 35935;
 
 	struct alignas(4) CurveFrame
 	{

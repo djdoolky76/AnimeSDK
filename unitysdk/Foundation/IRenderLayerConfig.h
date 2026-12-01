@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IRenderLayerConfig_TypeDefinitionIndex = 94980;
+	inline static constexpr unsigned int IRenderLayerConfig_TypeDefinitionIndex = 99046;
 
 	class IRenderLayerConfig
 	{

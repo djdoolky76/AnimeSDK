@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int IStaticDataSource_TypeDefinitionIndex = 6887;
+	inline static constexpr unsigned int IStaticDataSource_TypeDefinitionIndex = 6890;
 
 	class IStaticDataSource
 	{

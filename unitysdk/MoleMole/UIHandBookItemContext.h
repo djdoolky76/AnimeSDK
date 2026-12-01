@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class ALLHKDOEKBK;
+class IMJMMKJKGGJ;
 
-#define MOLEMOLE_UIHANDBOOKITEMCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C41120)
+#define MOLEMOLE_UIHANDBOOKITEMCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CDBC330)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookItemContext_TypeDefinitionIndex = 80307;
+	inline static constexpr unsigned int UIHandBookItemContext_TypeDefinitionIndex = 96355;
 
 	class UIHandBookItemContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::ALLHKDOEKBK* navigationTemplateMap; // 0x28
+		::IMJMMKJKGGJ* navigationTemplateMap; // 0x28
 
 		::System::Void _ctor()
 		{

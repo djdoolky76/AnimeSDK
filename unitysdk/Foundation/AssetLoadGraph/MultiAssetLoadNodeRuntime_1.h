@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int MultiAssetLoadNodeRuntime_1_TypeDefinitionIndex = 8561;
+	inline static constexpr unsigned int MultiAssetLoadNodeRuntime_1_TypeDefinitionIndex = 7858;
 
 	template <typename T>
 	class MultiAssetLoadNodeRuntime_1

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS88_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19046EC0)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS88_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19EA0BD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass88_1_TypeDefinitionIndex = 60174;
+	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass88_1_TypeDefinitionIndex = 92741;
 
 	template <typename T>
 	class UIMainStoryPageController___c__DisplayClass88_1 : public ::System::Object

@@ -5,9 +5,9 @@
 namespace System { class String; }
 namespace System::Xml { class XmlQualifiedName; }
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMANOTATION_GET_NAMEATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1F4CCEA0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMANOTATION_SET_NAMEATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1F4CCEB0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMANOTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4CCEC0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMANOTATION_GET_NAMEATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x20BA81A0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMANOTATION_SET_NAMEATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x20BA81B0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMANOTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x20BA81C0)
 
 namespace System::Xml::Schema
 {
@@ -16,10 +16,10 @@ namespace System::Xml::Schema
 	class XmlSchemaNotation : public ::System::Xml::Schema::XmlSchemaAnnotated
 	{
 	public:
-		::System::String* name; // 0x50
-		::System::Xml::XmlQualifiedName* qname; // 0x58
-		::System::String* publicId; // 0x60
-		::System::String* systemId; // 0x68
+		::System::String* publicId; // 0x50
+		::System::String* systemId; // 0x58
+		::System::Xml::XmlQualifiedName* qname; // 0x60
+		::System::String* name; // 0x68
 
 		::System::Void _ctor()
 		{

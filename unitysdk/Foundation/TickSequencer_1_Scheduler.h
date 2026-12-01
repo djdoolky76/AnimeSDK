@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class Stack_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickSequencer_1_Scheduler_TypeDefinitionIndex = 8803;
+	inline static constexpr unsigned int TickSequencer_1_Scheduler_TypeDefinitionIndex = 8914;
 
 	template <typename T>
 	class TickSequencer_1_Scheduler : public ::System::Object

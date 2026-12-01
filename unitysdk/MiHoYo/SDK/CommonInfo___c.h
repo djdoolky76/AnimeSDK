@@ -4,20 +4,20 @@
 
 namespace MiHoYo::SDK { class CommonInfo; }
 
-#define MIHOYO_SDK_COMMONINFO___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F969CF0)
-#define MIHOYO_SDK_COMMONINFO___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F969D30)
-#define MIHOYO_SDK_COMMONINFO___C___CCTOR_B__59_0_OFFSET UNITYSDK_OFFSET(0x1F969D40)
+#define MIHOYO_SDK_COMMONINFO___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x210E5C80)
+#define MIHOYO_SDK_COMMONINFO___C__CTOR_OFFSET UNITYSDK_OFFSET(0x210E5CC0)
+#define MIHOYO_SDK_COMMONINFO___C___CCTOR_B__59_0_OFFSET UNITYSDK_OFFSET(0x210E5CD0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int CommonInfo___c_TypeDefinitionIndex = 35393;
+	inline static constexpr unsigned int CommonInfo___c_TypeDefinitionIndex = 36301;
 
 	class CommonInfo___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CommonInfo___c_TypeDefinitionIndex)->GetStaticField(0x2B1D0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CommonInfo___c_TypeDefinitionIndex)->GetStaticField(0x2C5B0);
 		}
 
 		static ::System::Void _cctor()

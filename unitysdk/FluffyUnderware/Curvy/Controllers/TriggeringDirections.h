@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::Curvy::Controllers
 {
-	inline static constexpr unsigned int TriggeringDirections_TypeDefinitionIndex = 37649;
+	inline static constexpr unsigned int TriggeringDirections_TypeDefinitionIndex = 38407;
 
 	enum class TriggeringDirections : ::System::Int32
 	{

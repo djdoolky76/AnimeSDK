@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19774DF0)
-#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS42_0__SHOWREWARDITEMS_B__0_OFFSET UNITYSDK_OFFSET(0x19774E00)
+#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B1BAD0)
+#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS42_0__SHOWREWARDITEMS_B__0_OFFSET UNITYSDK_OFFSET(0x19B1BAE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookRABItemRowWidgetController___c__DisplayClass42_0_TypeDefinitionIndex = 60899;
+	inline static constexpr unsigned int UIHandBookRABItemRowWidgetController___c__DisplayClass42_0_TypeDefinitionIndex = 76609;
 
 	class UIHandBookRABItemRowWidgetController___c__DisplayClass42_0 : public ::System::Object
 	{

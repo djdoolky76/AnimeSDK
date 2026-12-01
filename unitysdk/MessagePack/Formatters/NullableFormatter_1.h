@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int NullableFormatter_1_TypeDefinitionIndex = 30843;
+	inline static constexpr unsigned int NullableFormatter_1_TypeDefinitionIndex = 30946;
 
 	template <typename T>
 	class NullableFormatter_1 : public ::System::Object

@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-#define MOLEMOLE_MAINCITYPAGESTORYEND_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x16262540)
-#define MOLEMOLE_MAINCITYPAGESTORYEND_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x16262550)
-#define MOLEMOLE_MAINCITYPAGESTORYEND__CTOR_OFFSET UNITYSDK_OFFSET(0x16262530)
+#define MOLEMOLE_MAINCITYPAGESTORYEND_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x134570C0)
+#define MOLEMOLE_MAINCITYPAGESTORYEND_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x134570D0)
+#define MOLEMOLE_MAINCITYPAGESTORYEND__CTOR_OFFSET UNITYSDK_OFFSET(0x134570B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MainCityPageStoryEnd_TypeDefinitionIndex = 60974;
+	inline static constexpr unsigned int MainCityPageStoryEnd_TypeDefinitionIndex = 60998;
 
 	class MainCityPageStoryEnd : public ::MoleMole::DisplayMessageBase
 	{

@@ -10,52 +10,52 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_CURRENTNONPARENTTASKINDEX_OFFSET UNITYSDK_OFFSET(0x1FC11DB0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_CURRENTNONPARENTTASK_OFFSET UNITYSDK_OFFSET(0x1FC11DF0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_LASTNONPARENTTASKINFO_INDEX_OFFSET UNITYSDK_OFFSET(0x1FC11EA0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_LASTNONPARENTTASKINFO_NAME_OFFSET UNITYSDK_OFFSET(0x1FC11E80)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_LASTNONPARENTTASKSTATUS_OFFSET UNITYSDK_OFFSET(0x1FC11E60)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_LASTNONPARENTTASK_OFFSET UNITYSDK_OFFSET(0x1FC11DD0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1FC11EC0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_CURRENTNONPARENTTASKINDEX_OFFSET UNITYSDK_OFFSET(0x1FC11DC0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_CURRENTNONPARENTTASK_OFFSET UNITYSDK_OFFSET(0x1FC11E00)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_LASTNONPARENTTASKINFO_INDEX_OFFSET UNITYSDK_OFFSET(0x1FC11EB0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_LASTNONPARENTTASKINFO_NAME_OFFSET UNITYSDK_OFFSET(0x1FC11E90)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_LASTNONPARENTTASKSTATUS_OFFSET UNITYSDK_OFFSET(0x1FC11E70)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_LASTNONPARENTTASK_OFFSET UNITYSDK_OFFSET(0x1FC11DE0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC12380)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_CURRENTNONPARENTTASKINDEX_OFFSET UNITYSDK_OFFSET(0x21355200)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_CURRENTNONPARENTTASK_OFFSET UNITYSDK_OFFSET(0x21355240)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_LASTNONPARENTTASKINFO_INDEX_OFFSET UNITYSDK_OFFSET(0x21355300)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_LASTNONPARENTTASKINFO_NAME_OFFSET UNITYSDK_OFFSET(0x213552E0)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_LASTNONPARENTTASKSTATUS_OFFSET UNITYSDK_OFFSET(0x213552C0)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_GET_LASTNONPARENTTASK_OFFSET UNITYSDK_OFFSET(0x21355220)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x21355320)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_CURRENTNONPARENTTASKINDEX_OFFSET UNITYSDK_OFFSET(0x21355210)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_CURRENTNONPARENTTASK_OFFSET UNITYSDK_OFFSET(0x21355250)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_LASTNONPARENTTASKINFO_INDEX_OFFSET UNITYSDK_OFFSET(0x21355310)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_LASTNONPARENTTASKINFO_NAME_OFFSET UNITYSDK_OFFSET(0x213552F0)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_LASTNONPARENTTASKSTATUS_OFFSET UNITYSDK_OFFSET(0x213552D0)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE_SET_LASTNONPARENTTASK_OFFSET UNITYSDK_OFFSET(0x21355230)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORTREE__CTOR_OFFSET UNITYSDK_OFFSET(0x213557E0)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int BehaviorManager_BehaviorTree_TypeDefinitionIndex = 33406;
+	inline static constexpr unsigned int BehaviorManager_BehaviorTree_TypeDefinitionIndex = 34314;
 
 	class BehaviorManager_BehaviorTree : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::BehaviorDesigner::Runtime::Tasks::Task*>* taskList; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* conditionalReevaluateMap; // 0x18
-		::BehaviorDesigner::Runtime::Tasks::Task* _lastNonParentTask_k__BackingField; // 0x20
-		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::System::Int32>*>* childConditionalIndex; // 0x28
-		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::System::Int32>*>* childrenIndex; // 0x30
-		::BehaviorDesigner::Runtime::Behavior* behavior; // 0x38
-		::System::Collections::Generic::List_1<::System::Int32>* relativeChildIndex; // 0x40
-		::System::Collections::Generic::List_1<::System::Int32>* parentIndex; // 0x48
-		::System::Collections::Generic::List_1<::System::Int32>* parentCompositeIndex; // 0x50
-		::BehaviorDesigner::Runtime::Tasks::Task* _currentNonParentTask; // 0x58
-		::System::Collections::Generic::List_1<::System::Int32>* parentReevaluate; // 0x60
-		::System::Collections::Generic::List_1<::BehaviorDesigner::Runtime::Tasks::TaskStatus>* interruptionTaskStatus; // 0x68
-		::System::Collections::Generic::List_1<::BehaviorDesigner::Runtime::Tasks::TaskStatus>* nonInstantTaskStatus; // 0x70
-		::System::String* _LastNonParentTaskInfo_Name_k__BackingField; // 0x78
-		::System::Collections::Generic::List_1<::System::Int32>* interruptionIndex; // 0x80
-		::System::Collections::Generic::List_1<::System::Object*>* conditionalReevaluate; // 0x88
-		::System::Collections::Generic::List_1<::System::Collections::Generic::Stack_1<::System::Int32>*>* activeStack; // 0x90
-		::System::String* errorState; // 0x98
-		::System::Int32 stepTag; // 0xA0
+		::System::Collections::Generic::List_1<::BehaviorDesigner::Runtime::Tasks::TaskStatus>* nonInstantTaskStatus; // 0x10
+		::BehaviorDesigner::Runtime::Behavior* behavior; // 0x18
+		::System::Collections::Generic::List_1<::System::Object*>* conditionalReevaluate; // 0x20
+		::System::Collections::Generic::List_1<::System::Int32>* parentIndex; // 0x28
+		::BehaviorDesigner::Runtime::Tasks::Task* _lastNonParentTask_k__BackingField; // 0x30
+		::System::Collections::Generic::List_1<::System::Int32>* relativeChildIndex; // 0x38
+		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::System::Int32>*>* childConditionalIndex; // 0x40
+		::System::Collections::Generic::List_1<::System::Int32>* parentReevaluate; // 0x48
+		::System::Collections::Generic::List_1<::System::Collections::Generic::Stack_1<::System::Int32>*>* activeStack; // 0x50
+		::System::String* _LastNonParentTaskInfo_Name_k__BackingField; // 0x58
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* conditionalReevaluateMap; // 0x60
+		::System::String* errorState; // 0x68
+		::System::Collections::Generic::List_1<::System::Int32>* interruptionIndex; // 0x70
+		::System::Collections::Generic::List_1<::System::Int32>* parentCompositeIndex; // 0x78
+		::BehaviorDesigner::Runtime::Tasks::Task* _currentNonParentTask; // 0x80
+		::System::Collections::Generic::List_1<::BehaviorDesigner::Runtime::Tasks::Task*>* taskList; // 0x88
+		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::System::Int32>*>* childrenIndex; // 0x90
+		::System::Collections::Generic::List_1<::BehaviorDesigner::Runtime::Tasks::TaskStatus>* interruptionTaskStatus; // 0x98
+		::System::Int32 _currentNonParentTaskIndex_k__BackingField; // 0xA0
 		::System::Int32 executionCount; // 0xA4
 		::System::Boolean destroyBehavior; // 0xA8
 		::System::Byte _padding0[0x3];
-		::System::Int32 _currentNonParentTaskIndex_k__BackingField; // 0xAC
-		::System::Int32 _LastNonParentTaskInfo_Index_k__BackingField; // 0xB0
+		::System::Int32 _LastNonParentTaskInfo_Index_k__BackingField; // 0xAC
+		::System::Int32 stepTag; // 0xB0
 		::BehaviorDesigner::Runtime::Tasks::TaskStatus _LastNonParentTaskStatus_k__BackingField; // 0xB4
 
 		::System::Void _ctor()

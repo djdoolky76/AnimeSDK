@@ -3,11 +3,11 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LongPressTotalTimeType_TypeDefinitionIndex = 75254;
+	inline static constexpr unsigned int LongPressTotalTimeType_TypeDefinitionIndex = 41760;
 
 	enum class LongPressTotalTimeType : ::System::Int32
 	{
-		ByEffect = 1,
 		Number = 0,
+		ByEffect = 1,
 	};
 }

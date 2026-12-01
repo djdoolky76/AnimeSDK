@@ -12,7 +12,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Share
 {
-	inline static constexpr unsigned int CPropertyOperator_1_TypeDefinitionIndex = 16341;
+	inline static constexpr unsigned int CPropertyOperator_1_TypeDefinitionIndex = 10802;
 
 	template <typename T>
 	class CPropertyOperator_1 : public ::System::Object

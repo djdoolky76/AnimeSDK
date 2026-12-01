@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Extension_AnimationCurveDetail_IKeyFrameInterval_TypeDefinitionIndex = 8911;
+	inline static constexpr unsigned int Extension_AnimationCurveDetail_IKeyFrameInterval_TypeDefinitionIndex = 9010;
 
 	class Extension_AnimationCurveDetail_IKeyFrameInterval
 	{

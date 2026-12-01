@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int Physics_TypeDefinitionIndex = 33039;
+	inline static constexpr unsigned int Physics_TypeDefinitionIndex = 33947;
 
 	enum class Physics : ::System::Int32
 	{

@@ -8,21 +8,21 @@
 
 namespace UnityEngine { class Camera; }
 
-#define MOLEMOLE_COMMANDBUILDER_ARROWHEADARC_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
-#define MOLEMOLE_COMMANDBUILDER_GET_INGAME_OFFSET UNITYSDK_OFFSET(0x20072970)
-#define MOLEMOLE_COMMANDBUILDER_WIRESPHERE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
-#define MOLEMOLE_COMMANDBUILDER_WITHCOLOR_OFFSET UNITYSDK_OFFSET(0x3B9490)
-#define MOLEMOLE_COMMANDBUILDER_WITHDURATION_OFFSET UNITYSDK_OFFSET(0x3B9490)
+#define MOLEMOLE_COMMANDBUILDER_ARROWHEADARC_OFFSET UNITYSDK_OFFSET(0x2E5B40)
+#define MOLEMOLE_COMMANDBUILDER_GET_INGAME_OFFSET UNITYSDK_OFFSET(0x217EFDE0)
+#define MOLEMOLE_COMMANDBUILDER_WIRESPHERE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
+#define MOLEMOLE_COMMANDBUILDER_WITHCOLOR_OFFSET UNITYSDK_OFFSET(0x3D0060)
+#define MOLEMOLE_COMMANDBUILDER_WITHDURATION_OFFSET UNITYSDK_OFFSET(0x3D0060)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandBuilder_TypeDefinitionIndex = 37208;
+	inline static constexpr unsigned int CommandBuilder_TypeDefinitionIndex = 38126;
 
 	struct alignas(8) CommandBuilder
 	{
 		static ::MoleMole::CommandBuilder* StaticGet_builder()
 		{
-			return (::MoleMole::CommandBuilder*)Il2CppClass::FromTypeDefinitionIndex(CommandBuilder_TypeDefinitionIndex)->GetStaticField(0x2BCF0);
+			return (::MoleMole::CommandBuilder*)Il2CppClass::FromTypeDefinitionIndex(CommandBuilder_TypeDefinitionIndex)->GetStaticField(0x2D0D0);
 		}
 		::Il2CppArray<::UnityEngine::Camera*>* _cameraTargets; // 0x10
 

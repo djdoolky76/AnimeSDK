@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define FLOWCANVAS_NODES_EXTRACTANIMATIONCURVE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D5D0620)
-#define FLOWCANVAS_NODES_EXTRACTANIMATIONCURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5D0690)
+#define FLOWCANVAS_NODES_EXTRACTANIMATIONCURVE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EC84D10)
+#define FLOWCANVAS_NODES_EXTRACTANIMATIONCURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC84D80)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractAnimationCurve_TypeDefinitionIndex = 30863;
+	inline static constexpr unsigned int ExtractAnimationCurve_TypeDefinitionIndex = 30739;
 
 	class ExtractAnimationCurve
 	{

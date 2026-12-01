@@ -2,28 +2,28 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_SRPGLOBALDEBUGINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEFC050)
+#define UNITYENGINE_NAPRENDERPIPELINE0_SRPGLOBALDEBUGINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x205DAF40)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SRPGlobalDebugInfo_TypeDefinitionIndex = 6045;
+	inline static constexpr unsigned int SRPGlobalDebugInfo_TypeDefinitionIndex = 6048;
 
 	class SRPGlobalDebugInfo : public ::System::Object
 	{
 	public:
-		static ::System::Int32* StaticGet_visiableReflectionProbeCount()
+		static ::System::Int32* StaticGet_visiableCharacterNapLightDataCount()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29D0);
 		}
-		static ::System::Int32* StaticGet_visiablePointLightCount()
+		static ::System::Int32* StaticGet_visiableSpotLightCount()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29D4);
 		}
-		static ::System::Int32* StaticGet_visiableNapLightDataCount()
+		static ::System::Int32* StaticGet_visiablePointLightCount()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29D8);
 		}
-		static ::System::Int32* StaticGet_visiableCharacterNapLightDataCount()
+		static ::System::Int32* StaticGet_visiableReflectionProbeCount()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29DC);
 		}
@@ -31,7 +31,7 @@ namespace UnityEngine::NAPRenderPipeline0
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29E0);
 		}
-		static ::System::Int32* StaticGet_visiableSpotLightCount()
+		static ::System::Int32* StaticGet_visiableNapLightDataCount()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29E4);
 		}
@@ -39,11 +39,11 @@ namespace UnityEngine::NAPRenderPipeline0
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29E8);
 		}
-		static ::System::Int32* StaticGet_visiableLightCount()
+		static ::System::Int32* StaticGet_visaibleFakeSpotLightFogCount()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29EC);
 		}
-		static ::System::Int32* StaticGet_visiableSceneNapLightDataCount()
+		static ::System::Int32* StaticGet_visiablePointShadowCount()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29F0);
 		}
@@ -51,15 +51,15 @@ namespace UnityEngine::NAPRenderPipeline0
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29F4);
 		}
-		static ::System::Int32* StaticGet_visiableFakePointLightFogCount()
+		static ::System::Int32* StaticGet_visiableLightCount()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29F8);
 		}
-		static ::System::Int32* StaticGet_visiablePointShadowCount()
+		static ::System::Int32* StaticGet_visiableFakePointLightFogCount()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x29FC);
 		}
-		static ::System::Int32* StaticGet_visaibleFakeSpotLightFogCount()
+		static ::System::Int32* StaticGet_visiableSceneNapLightDataCount()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPGlobalDebugInfo_TypeDefinitionIndex)->GetStaticField(0x2A00);
 		}

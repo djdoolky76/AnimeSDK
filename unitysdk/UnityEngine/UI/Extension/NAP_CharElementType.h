@@ -3,11 +3,11 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int NAP_CharElementType_TypeDefinitionIndex = 53452;
+	inline static constexpr unsigned int NAP_CharElementType_TypeDefinitionIndex = 96785;
 
 	enum class NAP_CharElementType : ::System::Byte
 	{
-		Icon = 1,
 		Character = 0,
+		Icon = 1,
 	};
 }

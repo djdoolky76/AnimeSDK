@@ -2,79 +2,79 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CFMGIKJLMBJ;
-class HGAJKHIMKJP;
-class KNBADLOICGB;
-class NKJLGFPNLBD;
+class AFJLEOKLOOC;
+class DCLJJOMFFBF;
+class LHBJBALOCAD;
+class LLCDNGJDBDO;
 namespace System { class Action; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Comparison_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x17865A60)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x17865AA0)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__EXITHOLLOW_B__75_0_OFFSET UNITYSDK_OFFSET(0x17866180)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__INITMISSION_B__71_0_OFFSET UNITYSDK_OFFSET(0x17865FE0)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__INITMISSION_B__71_1_OFFSET UNITYSDK_OFFSET(0x178660B0)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONSHOW_B__19_2_OFFSET UNITYSDK_OFFSET(0x17865AB0)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONSHOW_B__19_3_OFFSET UNITYSDK_OFFSET(0x17865AC0)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_0_OFFSET UNITYSDK_OFFSET(0x17865E50)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_1_OFFSET UNITYSDK_OFFSET(0x17865E80)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_2_OFFSET UNITYSDK_OFFSET(0x17865EB0)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C___TRYRALLYNEXT_B__23_2_OFFSET UNITYSDK_OFFSET(0x17865B10)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C___TRYRALLYNEXT_B__23_3_OFFSET UNITYSDK_OFFSET(0x17865AD0)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x170D90C0)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x170D9100)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__EXITHOLLOW_B__75_0_OFFSET UNITYSDK_OFFSET(0x170D9830)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__INITMISSION_B__71_0_OFFSET UNITYSDK_OFFSET(0x170D9690)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__INITMISSION_B__71_1_OFFSET UNITYSDK_OFFSET(0x170D9760)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONSHOW_B__19_2_OFFSET UNITYSDK_OFFSET(0x170D9110)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONSHOW_B__19_3_OFFSET UNITYSDK_OFFSET(0x170D9120)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_0_OFFSET UNITYSDK_OFFSET(0x170D9500)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_1_OFFSET UNITYSDK_OFFSET(0x170D9530)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_2_OFFSET UNITYSDK_OFFSET(0x170D9560)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C___TRYRALLYNEXT_B__23_2_OFFSET UNITYSDK_OFFSET(0x170D91C0)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C___TRYRALLYNEXT_B__23_3_OFFSET UNITYSDK_OFFSET(0x170D9130)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowResultPageController___c_TypeDefinitionIndex = 71579;
+	inline static constexpr unsigned int UIHollowResultPageController___c_TypeDefinitionIndex = 71443;
 
 	class UIHollowResultPageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::KNBADLOICGB*>** StaticGet___9__71_1()
+		static ::System::Func_2<::LLCDNGJDBDO*, ::System::Boolean>** StaticGet___9__29_0()
 		{
-			return (::System::Comparison_1<::KNBADLOICGB*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38E60);
-		}
-		static ::System::Func_2<::HGAJKHIMKJP*, ::System::Boolean>** StaticGet___9__29_0()
-		{
-			return (::System::Func_2<::HGAJKHIMKJP*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38E68);
+			return (::System::Func_2<::LLCDNGJDBDO*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3BFF0);
 		}
 		static ::System::Action** StaticGet___9__19_2()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38E70);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3BFF8);
 		}
-		static ::System::Action** StaticGet___9__19_3()
+		static ::System::Func_2<::LLCDNGJDBDO*, ::System::Boolean>** StaticGet___9__29_1()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38E78);
+			return (::System::Func_2<::LLCDNGJDBDO*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C000);
 		}
-		static ::System::Func_2<::HGAJKHIMKJP*, ::System::Boolean>** StaticGet___9__29_1()
+		static ::System::Comparison_1<::LLCDNGJDBDO*>** StaticGet___9__29_2()
 		{
-			return (::System::Func_2<::HGAJKHIMKJP*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38E80);
+			return (::System::Comparison_1<::LLCDNGJDBDO*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C008);
 		}
-		static ::System::Action** StaticGet___9__75_0()
+		static ::System::Action_1<::System::Collections::Generic::List_1<::LHBJBALOCAD*>*>** StaticGet___9__23_2()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38E88);
-		}
-		static ::System::Comparison_1<::KNBADLOICGB*>** StaticGet___9__71_0()
-		{
-			return (::System::Comparison_1<::KNBADLOICGB*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38E90);
-		}
-		static ::System::Action_1<::NKJLGFPNLBD*>** StaticGet___9__23_3()
-		{
-			return (::System::Action_1<::NKJLGFPNLBD*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38E98);
-		}
-		static ::System::Comparison_1<::HGAJKHIMKJP*>** StaticGet___9__29_2()
-		{
-			return (::System::Comparison_1<::HGAJKHIMKJP*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38EA0);
+			return (::System::Action_1<::System::Collections::Generic::List_1<::LHBJBALOCAD*>*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C010);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38EA8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C018);
 		}
-		static ::System::Action_1<::System::Collections::Generic::List_1<::CFMGIKJLMBJ*>*>** StaticGet___9__23_2()
+		static ::System::Action** StaticGet___9__19_3()
 		{
-			return (::System::Action_1<::System::Collections::Generic::List_1<::CFMGIKJLMBJ*>*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x38EB0);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C020);
+		}
+		static ::System::Comparison_1<::AFJLEOKLOOC*>** StaticGet___9__71_0()
+		{
+			return (::System::Comparison_1<::AFJLEOKLOOC*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C028);
+		}
+		static ::System::Comparison_1<::AFJLEOKLOOC*>** StaticGet___9__71_1()
+		{
+			return (::System::Comparison_1<::AFJLEOKLOOC*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C030);
+		}
+		static ::System::Action_1<::DCLJJOMFFBF*>** StaticGet___9__23_3()
+		{
+			return (::System::Action_1<::DCLJJOMFFBF*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C038);
+		}
+		static ::System::Action** StaticGet___9__75_0()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C040);
 		}
 
 		static ::System::Void _cctor()
@@ -97,39 +97,39 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONSHOW_B__19_3_OFFSET))(this);
 		}
 
-		::System::Void __TryRallyNext_b__23_3(::NKJLGFPNLBD* ret)
+		::System::Void __TryRallyNext_b__23_3(::DCLJJOMFFBF* ret)
 		{
-			return ((::System::Void(*)(::PVOID, ::NKJLGFPNLBD*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C___TRYRALLYNEXT_B__23_3_OFFSET))(this, ret);
+			return ((::System::Void(*)(::PVOID, ::DCLJJOMFFBF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C___TRYRALLYNEXT_B__23_3_OFFSET))(this, ret);
 		}
 
-		::System::Void __TryRallyNext_b__23_2(::System::Collections::Generic::List_1<::CFMGIKJLMBJ*>* ntfs)
+		::System::Void __TryRallyNext_b__23_2(::System::Collections::Generic::List_1<::LHBJBALOCAD*>* ntfs)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::CFMGIKJLMBJ*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C___TRYRALLYNEXT_B__23_2_OFFSET))(this, ntfs);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::LHBJBALOCAD*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C___TRYRALLYNEXT_B__23_2_OFFSET))(this, ntfs);
 		}
 
-		::System::Boolean _OnUIInit_b__29_0(::HGAJKHIMKJP* item)
+		::System::Boolean _OnUIInit_b__29_0(::LLCDNGJDBDO* item)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::HGAJKHIMKJP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_0_OFFSET))(this, item);
+			return ((::System::Boolean(*)(::PVOID, ::LLCDNGJDBDO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_0_OFFSET))(this, item);
 		}
 
-		::System::Boolean _OnUIInit_b__29_1(::HGAJKHIMKJP* item)
+		::System::Boolean _OnUIInit_b__29_1(::LLCDNGJDBDO* item)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::HGAJKHIMKJP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_1_OFFSET))(this, item);
+			return ((::System::Boolean(*)(::PVOID, ::LLCDNGJDBDO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_1_OFFSET))(this, item);
 		}
 
-		::System::Int32 _OnUIInit_b__29_2(::HGAJKHIMKJP* a, ::HGAJKHIMKJP* b)
+		::System::Int32 _OnUIInit_b__29_2(::LLCDNGJDBDO* a, ::LLCDNGJDBDO* b)
 		{
-			return ((::System::Int32(*)(::PVOID, ::HGAJKHIMKJP*, ::HGAJKHIMKJP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_2_OFFSET))(this, a, b);
+			return ((::System::Int32(*)(::PVOID, ::LLCDNGJDBDO*, ::LLCDNGJDBDO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__ONUIINIT_B__29_2_OFFSET))(this, a, b);
 		}
 
-		::System::Int32 _InitMission_b__71_0(::KNBADLOICGB* a, ::KNBADLOICGB* b)
+		::System::Int32 _InitMission_b__71_0(::AFJLEOKLOOC* a, ::AFJLEOKLOOC* b)
 		{
-			return ((::System::Int32(*)(::PVOID, ::KNBADLOICGB*, ::KNBADLOICGB*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__INITMISSION_B__71_0_OFFSET))(this, a, b);
+			return ((::System::Int32(*)(::PVOID, ::AFJLEOKLOOC*, ::AFJLEOKLOOC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__INITMISSION_B__71_0_OFFSET))(this, a, b);
 		}
 
-		::System::Int32 _InitMission_b__71_1(::KNBADLOICGB* a, ::KNBADLOICGB* b)
+		::System::Int32 _InitMission_b__71_1(::AFJLEOKLOOC* a, ::AFJLEOKLOOC* b)
 		{
-			return ((::System::Int32(*)(::PVOID, ::KNBADLOICGB*, ::KNBADLOICGB*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__INITMISSION_B__71_1_OFFSET))(this, a, b);
+			return ((::System::Int32(*)(::PVOID, ::AFJLEOKLOOC*, ::AFJLEOKLOOC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__INITMISSION_B__71_1_OFFSET))(this, a, b);
 		}
 
 		::System::Void _ExitHollow_b__75_0()

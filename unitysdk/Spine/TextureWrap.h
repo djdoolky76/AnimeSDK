@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int TextureWrap_TypeDefinitionIndex = 32961;
+	inline static constexpr unsigned int TextureWrap_TypeDefinitionIndex = 33869;
 
 	enum class TextureWrap : ::System::Int32
 	{

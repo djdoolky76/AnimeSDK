@@ -3,12 +3,12 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VisualEnvironmentE_WeatherConfigDataType_TypeDefinitionIndex = 26359;
+	inline static constexpr unsigned int VisualEnvironmentE_WeatherConfigDataType_TypeDefinitionIndex = 28014;
 
 	enum class VisualEnvironmentE_WeatherConfigDataType : ::System::Int32
 	{
 		LocalVolumeData = 2,
-		Default = 0,
 		TempPostVolumeData = 1,
+		Default = 0,
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int IUniversalAdditionalCameraData_TypeDefinitionIndex = 5916;
+	inline static constexpr unsigned int IUniversalAdditionalCameraData_TypeDefinitionIndex = 5919;
 
 	class IUniversalAdditionalCameraData
 	{

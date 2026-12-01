@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int SubdivisionMode_TypeDefinitionIndex = 47073;
+inline static constexpr unsigned int SubdivisionMode_TypeDefinitionIndex = 39817;
 
 enum class SubdivisionMode : ::System::Int32
 {
-	Distance = 0,
 	Count = 1,
+	Distance = 0,
 };

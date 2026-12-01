@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemRenderer_BatchPrepareRenderersParams_TypeDefinitionIndex = 7772;
+	inline static constexpr unsigned int ParticleSystemRenderer_BatchPrepareRenderersParams_TypeDefinitionIndex = 7779;
 
 	struct alignas(4) ParticleSystemRenderer_BatchPrepareRenderersParams
 	{

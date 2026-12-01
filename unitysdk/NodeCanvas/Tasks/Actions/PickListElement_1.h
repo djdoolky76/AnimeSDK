@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int PickListElement_1_TypeDefinitionIndex = 29484;
+	inline static constexpr unsigned int PickListElement_1_TypeDefinitionIndex = 31744;
 
 	template <typename T>
 	class PickListElement_1 : public ::NodeCanvas::Framework::ActionTask

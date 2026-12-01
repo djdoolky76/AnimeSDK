@@ -8,7 +8,7 @@ namespace Nap::NapECS { template <typename T> class EcsEntityTaskParam_1; }
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsComponentTask_1_TypeDefinitionIndex = 36002;
+	inline static constexpr unsigned int EcsComponentTask_1_TypeDefinitionIndex = 36911;
 
 	template <typename T>
 	struct alignas(8) EcsComponentTask_1

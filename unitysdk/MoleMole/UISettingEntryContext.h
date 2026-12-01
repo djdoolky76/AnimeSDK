@@ -5,21 +5,21 @@
 
 namespace MoleMole { class SystemSettingEntryBase; }
 
-#define MOLEMOLE_UISETTINGENTRYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1889CCD0)
+#define MOLEMOLE_UISETTINGENTRYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA508B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISettingEntryContext_TypeDefinitionIndex = 47029;
+	inline static constexpr unsigned int UISettingEntryContext_TypeDefinitionIndex = 80788;
 
 	class UISettingEntryContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::MoleMole::SystemSettingEntryBase* SettingEntry; // 0x28
 		::System::Int32 ParentLayer; // 0x30
-		::MoleMole::ESystemSettingType SystemSettingType; // 0x34
-		::System::Boolean IsFromLoginPage; // 0x38
+		::System::Boolean IsFromLoginPage; // 0x34
 		::System::Byte _padding0[0x3];
-		::System::Int32 maxHeight; // 0x3C
+		::System::Int32 maxHeight; // 0x38
+		::MoleMole::ESystemSettingType SystemSettingType; // 0x3C
 
 		::System::Void _ctor()
 		{

@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaOptPageController_ETab_TypeDefinitionIndex = 74057;
+	inline static constexpr unsigned int UIGachaOptPageController_ETab_TypeDefinitionIndex = 71718;
 
 	enum class UIGachaOptPageController_ETab : ::System::Int32
 	{
-		A = 1,
 		S = 0,
+		A = 1,
 	};
 }

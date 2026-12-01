@@ -8,12 +8,12 @@ namespace System::Collections::ObjectModel { template <typename T> class ReadOnl
 namespace System::Linq::Expressions { class Expression; }
 namespace System::Linq::Expressions { class ParameterExpression; }
 
-#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5_GETEXPRESSION_OFFSET UNITYSDK_OFFSET(0x1F74F2D0)
-#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5_GETORMAKEEXPRESSIONS_OFFSET UNITYSDK_OFFSET(0x1F74FB30)
-#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5_GET_EXPRESSIONCOUNT_OFFSET UNITYSDK_OFFSET(0x1F74FB20)
-#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5_REWRITE_OFFSET UNITYSDK_OFFSET(0x1F74FB40)
-#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5_SAMEEXPRESSIONS_OFFSET UNITYSDK_OFFSET(0x1F74F360)
-#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5__CTOR_OFFSET UNITYSDK_OFFSET(0x1F74F250)
+#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5_GETEXPRESSION_OFFSET UNITYSDK_OFFSET(0x20DC8280)
+#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5_GETORMAKEEXPRESSIONS_OFFSET UNITYSDK_OFFSET(0x20DC8AE0)
+#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5_GET_EXPRESSIONCOUNT_OFFSET UNITYSDK_OFFSET(0x20DC8AD0)
+#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5_REWRITE_OFFSET UNITYSDK_OFFSET(0x20DC8AF0)
+#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5_SAMEEXPRESSIONS_OFFSET UNITYSDK_OFFSET(0x20DC8310)
+#define SYSTEM_LINQ_EXPRESSIONS_BLOCK5__CTOR_OFFSET UNITYSDK_OFFSET(0x20DC8200)
 
 namespace System::Linq::Expressions
 {
@@ -22,11 +22,11 @@ namespace System::Linq::Expressions
 	class Block5 : public ::System::Linq::Expressions::BlockExpression
 	{
 	public:
-		::System::Linq::Expressions::Expression* _arg4; // 0x10
-		::System::Linq::Expressions::Expression* _arg2; // 0x18
-		::System::Linq::Expressions::Expression* _arg3; // 0x20
-		::System::Linq::Expressions::Expression* _arg1; // 0x28
-		::System::Object* _arg0; // 0x30
+		::System::Linq::Expressions::Expression* _arg3; // 0x10
+		::System::Linq::Expressions::Expression* _arg4; // 0x18
+		::System::Object* _arg0; // 0x20
+		::System::Linq::Expressions::Expression* _arg2; // 0x28
+		::System::Linq::Expressions::Expression* _arg1; // 0x30
 
 		::System::Void _ctor(::System::Linq::Expressions::Expression* arg0, ::System::Linq::Expressions::Expression* arg1, ::System::Linq::Expressions::Expression* arg2, ::System::Linq::Expressions::Expression* arg3, ::System::Linq::Expressions::Expression* arg4)
 		{

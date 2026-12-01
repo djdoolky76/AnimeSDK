@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int LoadAssetsOperation_1_TypeDefinitionIndex = 8055;
+	inline static constexpr unsigned int LoadAssetsOperation_1_TypeDefinitionIndex = 8727;
 
 	template <typename T>
 	class LoadAssetsOperation_1
@@ -22,5 +22,6 @@ namespace Foundation::AssetLoadTask
 		::System::Int32 _pendingCount; // 0x0
 		::System::Boolean _started; // 0x0
 		::Il2CppArray<::System::Boolean>* _completed; // 0x0
+		::Il2CppArray<::System::Int64>* _loadStartTimestamps; // 0x0
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int StencilComFunc_TypeDefinitionIndex = 5866;
+	inline static constexpr unsigned int StencilComFunc_TypeDefinitionIndex = 5869;
 
 	enum class StencilComFunc : ::System::Int32
 	{

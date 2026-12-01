@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int Required_TypeDefinitionIndex = 7036;
+	inline static constexpr unsigned int Required_TypeDefinitionIndex = 7041;
 
 	enum class Required : ::System::Int32
 	{

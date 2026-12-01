@@ -4,24 +4,24 @@
 
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIHANDBOOKTOWERWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18F22BA0)
-#define MOLEMOLE_UIHANDBOOKTOWERWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18F22BE0)
-#define MOLEMOLE_UIHANDBOOKTOWERWIDGETCONTROLLER___C__ONUIINIT_B__2_2_OFFSET UNITYSDK_OFFSET(0x18F22BF0)
+#define MOLEMOLE_UIHANDBOOKTOWERWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C644A30)
+#define MOLEMOLE_UIHANDBOOKTOWERWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1C644A70)
+#define MOLEMOLE_UIHANDBOOKTOWERWIDGETCONTROLLER___C__ONUIINIT_B__2_2_OFFSET UNITYSDK_OFFSET(0x1C644A80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookTowerWidgetController___c_TypeDefinitionIndex = 63794;
+	inline static constexpr unsigned int UIHandBookTowerWidgetController___c_TypeDefinitionIndex = 60440;
 
 	class UIHandBookTowerWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHandBookTowerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4ABB0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHandBookTowerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49B70);
 		}
 		static ::System::Func_2<::System::Int32, ::System::Int32>** StaticGet___9__2_2()
 		{
-			return (::System::Func_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIHandBookTowerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4ABB8);
+			return (::System::Func_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIHandBookTowerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49B78);
 		}
 
 		static ::System::Void _cctor()

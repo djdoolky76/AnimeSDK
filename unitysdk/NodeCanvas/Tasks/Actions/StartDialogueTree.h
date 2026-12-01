@@ -5,21 +5,21 @@ namespace NodeCanvas::DialogueTrees { class DialogueTreeController; }
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_STARTDIALOGUETREE_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1D4916C0)
-#define NODECANVAS_TASKS_ACTIONS_STARTDIALOGUETREE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1D491730)
-#define NODECANVAS_TASKS_ACTIONS_STARTDIALOGUETREE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4918A0)
-#define NODECANVAS_TASKS_ACTIONS_STARTDIALOGUETREE__ONEXECUTE_B__6_0_OFFSET UNITYSDK_OFFSET(0x1D4918B0)
-#define NODECANVAS_TASKS_ACTIONS_STARTDIALOGUETREE__ONEXECUTE_B__6_1_OFFSET UNITYSDK_OFFSET(0x1D4919C0)
+#define NODECANVAS_TASKS_ACTIONS_STARTDIALOGUETREE_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1F4DA5E0)
+#define NODECANVAS_TASKS_ACTIONS_STARTDIALOGUETREE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1F4DA650)
+#define NODECANVAS_TASKS_ACTIONS_STARTDIALOGUETREE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4DA7C0)
+#define NODECANVAS_TASKS_ACTIONS_STARTDIALOGUETREE__ONEXECUTE_B__6_0_OFFSET UNITYSDK_OFFSET(0x1F4DA7D0)
+#define NODECANVAS_TASKS_ACTIONS_STARTDIALOGUETREE__ONEXECUTE_B__6_1_OFFSET UNITYSDK_OFFSET(0x1F4DA8E0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int StartDialogueTree_TypeDefinitionIndex = 30575;
+	inline static constexpr unsigned int StartDialogueTree_TypeDefinitionIndex = 30897;
 
 	class StartDialogueTree
 	{
 	public:
-		::NodeCanvas::DialogueTrees::DialogueTreeController* instance; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::NodeCanvas::DialogueTrees::DialogueTreeController*>* dialogueTreeController; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::NodeCanvas::DialogueTrees::DialogueTreeController*>* dialogueTreeController; // 0x60
+		::NodeCanvas::DialogueTrees::DialogueTreeController* instance; // 0x68
 		::System::Boolean waitActionFinish; // 0x70
 		::System::Boolean isPrefab; // 0x71
 

@@ -4,21 +4,21 @@
 
 namespace System { class String; }
 
-#define FOUNDATION_CONFIGDIFFPATCHER_GETDEFAULTCONFIG_OFFSET UNITYSDK_OFFSET(0x175104D0)
-#define FOUNDATION_CONFIGDIFFPATCHER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x17510580)
-#define FOUNDATION_CONFIGDIFFPATCHER__CTOR_OFFSET UNITYSDK_OFFSET(0x17510570)
-#define FOUNDATION_CONFIGDIFFPATCHER___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x17510660)
+#define FOUNDATION_CONFIGDIFFPATCHER_GETDEFAULTCONFIG_OFFSET UNITYSDK_OFFSET(0x13882EF0)
+#define FOUNDATION_CONFIGDIFFPATCHER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x13882FA0)
+#define FOUNDATION_CONFIGDIFFPATCHER__CTOR_OFFSET UNITYSDK_OFFSET(0x13882F90)
+#define FOUNDATION_CONFIGDIFFPATCHER___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x13883080)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ConfigDiffPatcher_TypeDefinitionIndex = 45508;
+	inline static constexpr unsigned int ConfigDiffPatcher_TypeDefinitionIndex = 47374;
 
 	class ConfigDiffPatcher : public ::System::Object
 	{
 	public:
 		static ::Foundation::ConfigDiffPatcher** StaticGet__configDiffPatcher()
 		{
-			return (::Foundation::ConfigDiffPatcher**)Il2CppClass::FromTypeDefinitionIndex(ConfigDiffPatcher_TypeDefinitionIndex)->GetStaticField(0x37780);
+			return (::Foundation::ConfigDiffPatcher**)Il2CppClass::FromTypeDefinitionIndex(ConfigDiffPatcher_TypeDefinitionIndex)->GetStaticField(0x3A6E0);
 		}
 		::System::Int32 diffThreadCount; // 0x10
 		::System::Int32 timeSlice; // 0x14

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define PVSMANAGER_PVSLEVELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x3D9940)
+#define PVSMANAGER_PVSLEVELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x3BFDC0)
 
-inline static constexpr unsigned int PVSManager_PVSLevelData_TypeDefinitionIndex = 36102;
+inline static constexpr unsigned int PVSManager_PVSLevelData_TypeDefinitionIndex = 37019;
 
 struct alignas(4) PVSManager_PVSLevelData
 {

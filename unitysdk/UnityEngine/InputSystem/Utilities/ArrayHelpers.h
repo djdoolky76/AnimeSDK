@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int ArrayHelpers_TypeDefinitionIndex = 32104;
+	inline static constexpr unsigned int ArrayHelpers_TypeDefinitionIndex = 33012;
 
 	class ArrayHelpers : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ITimerClock_TypeDefinitionIndex = 8408;
+	inline static constexpr unsigned int ITimerClock_TypeDefinitionIndex = 8659;
 
 	class ITimerClock
 	{

@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class LDIBODLHCNK;
+class AGCCPMKMHLA;
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ZenkovQuestSubSystem_PendingSetEvacuationData_TypeDefinitionIndex = 52925;
+	inline static constexpr unsigned int ZenkovQuestSubSystem_PendingSetEvacuationData_TypeDefinitionIndex = 68637;
 
 	struct alignas(8) ZenkovQuestSubSystem_PendingSetEvacuationData
 	{
-		::LDIBODLHCNK* Data; // 0x10
+		::AGCCPMKMHLA* Data; // 0x10
 		::System::Boolean IsUpdate; // 0x18
 	};
 }

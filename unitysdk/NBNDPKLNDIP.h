@@ -1,0 +1,116 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DPIOKDHLOJJ.h"
+#include "unitysdk/Foundation/AssetPath.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class CDODCEGNFND;
+class HMFKLNIKKFM;
+class IEDAPGJIBFI;
+namespace System { class Object; }
+template <typename T> class OFFOKECEPFF_1;
+
+#define NBNDPKLNDIP_ALPIPAKILLK_OFFSET UNITYSDK_OFFSET(0x16FDF120)
+#define NBNDPKLNDIP_CFFHIMNCBMO_OFFSET UNITYSDK_OFFSET(0x16FDE9C0)
+#define NBNDPKLNDIP_DOBCIENKFBH_OFFSET UNITYSDK_OFFSET(0x16FDEE90)
+#define NBNDPKLNDIP_FKFBKKFMNPL_OFFSET UNITYSDK_OFFSET(0x16FDEFF0)
+#define NBNDPKLNDIP_HGJFNPNDPPF_OFFSET UNITYSDK_OFFSET(0x16FDF1B0)
+#define NBNDPKLNDIP_HIAENDKGKGH_OFFSET UNITYSDK_OFFSET(0x16FDF000)
+#define NBNDPKLNDIP_IHFEMHAMIFB_OFFSET UNITYSDK_OFFSET(0x16FDF1D0)
+#define NBNDPKLNDIP_IKGNONJHHKI_OFFSET UNITYSDK_OFFSET(0x16FDF280)
+#define NBNDPKLNDIP_JBCIPGHCLLC_OFFSET UNITYSDK_OFFSET(0x16FDEE30)
+#define NBNDPKLNDIP_LCJGPMGJBCO_OFFSET UNITYSDK_OFFSET(0x16FDEA40)
+#define NBNDPKLNDIP_MCKMLBNODIG_OFFSET UNITYSDK_OFFSET(0x16FDED30)
+#define NBNDPKLNDIP_NPMKKNOLEGM_OFFSET UNITYSDK_OFFSET(0x16FDF1F0)
+#define NBNDPKLNDIP_OACLJEGBJCH_OFFSET UNITYSDK_OFFSET(0x16FDEE40)
+#define NBNDPKLNDIP_ONHLIHAGDND_OFFSET UNITYSDK_OFFSET(0x16FDECD0)
+#define NBNDPKLNDIP_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x16FDE970)
+#define NBNDPKLNDIP__CTOR_OFFSET UNITYSDK_OFFSET(0x16FDEC80)
+
+inline static constexpr unsigned int NBNDPKLNDIP_TypeDefinitionIndex = 52172;
+
+class NBNDPKLNDIP : public ::DPIOKDHLOJJ
+{
+public:
+	::OFFOKECEPFF_1<::System::Object*>* _EFDAKBNAHFB_k__BackingField; // 0x50
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP__CTOR_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::System::Void CFFHIMNCBMO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_CFFHIMNCBMO_OFFSET))(this);
+	}
+
+	::System::Void LCJGPMGJBCO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_LCJGPMGJBCO_OFFSET))(this);
+	}
+
+	::System::Int32 ONHLIHAGDND()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_ONHLIHAGDND_OFFSET))(this);
+	}
+
+	::OFFOKECEPFF_1<::System::Object*>* JBCIPGHCLLC()
+	{
+		return ((::OFFOKECEPFF_1<::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_JBCIPGHCLLC_OFFSET))(this);
+	}
+
+	::Foundation::AssetPath OACLJEGBJCH()
+	{
+		return ((::Foundation::AssetPath(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_OACLJEGBJCH_OFFSET))(this);
+	}
+
+	::System::Void FKFBKKFMNPL(::OFFOKECEPFF_1<::System::Object*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::System::Object*>*))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_FKFBKKFMNPL_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Int32 HIAENDKGKGH()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_HIAENDKGKGH_OFFSET))(this);
+	}
+
+	::CDODCEGNFND* DOBCIENKFBH()
+	{
+		return ((::CDODCEGNFND*(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_DOBCIENKFBH_OFFSET))(this);
+	}
+
+	::System::Void ALPIPAKILLK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_ALPIPAKILLK_OFFSET))(this);
+	}
+
+	::System::Boolean HGJFNPNDPPF()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_HGJFNPNDPPF_OFFSET))(this);
+	}
+
+	::System::Boolean IHFEMHAMIFB()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_IHFEMHAMIFB_OFFSET))(this);
+	}
+
+	::System::Void NPMKKNOLEGM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_NPMKKNOLEGM_OFFSET))(this);
+	}
+
+	::IEDAPGJIBFI* MCKMLBNODIG()
+	{
+		return ((::IEDAPGJIBFI*(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_MCKMLBNODIG_OFFSET))(this);
+	}
+
+	::System::Boolean IKGNONJHHKI()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NBNDPKLNDIP_IKGNONJHHKI_OFFSET))(this);
+	}
+};

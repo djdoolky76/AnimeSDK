@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int WorldBasicCameraDataDeltaFlag_TypeDefinitionIndex = 36264;
+	inline static constexpr unsigned int WorldBasicCameraDataDeltaFlag_TypeDefinitionIndex = 37181;
 
 	enum class WorldBasicCameraDataDeltaFlag : ::System::Int32
 	{
@@ -24,5 +24,6 @@ namespace PipelineCamera
 		IgnoreOffset = 1792,
 		FromCurrent = 2048,
 		RotationByShortest = 4096,
+		CoreSpaceV2 = 8192,
 	};
 }

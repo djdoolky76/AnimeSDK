@@ -4,7 +4,7 @@
 
 namespace DG::Tweening::Core
 {
-	inline static constexpr unsigned int Extensions_TypeDefinitionIndex = 28033;
+	inline static constexpr unsigned int Extensions_TypeDefinitionIndex = 28929;
 
 	class Extensions : public ::System::Object
 	{

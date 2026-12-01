@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_OverseaDeviceAlertElements_TypeDefinitionIndex = 35883;
+	inline static constexpr unsigned int UIConstants_OverseaDeviceAlertElements_TypeDefinitionIndex = 36798;
 
 	class UIConstants_OverseaDeviceAlertElements : public ::System::Object
 	{

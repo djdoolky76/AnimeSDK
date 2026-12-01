@@ -3,15 +3,15 @@
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int LookAtBoneForwardAxis_TypeDefinitionIndex = 47082;
+	inline static constexpr unsigned int LookAtBoneForwardAxis_TypeDefinitionIndex = 61236;
 
 	enum class LookAtBoneForwardAxis : ::System::Int32
 	{
-		Down = 3,
-		Right = 5,
-		Backward = 1,
 		Up = 2,
-		Left = 4,
+		Backward = 1,
+		Down = 3,
 		Forward = 0,
+		Left = 4,
+		Right = 5,
 	};
 }

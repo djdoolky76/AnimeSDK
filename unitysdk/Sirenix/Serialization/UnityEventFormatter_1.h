@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int UnityEventFormatter_1_TypeDefinitionIndex = 7605;
+	inline static constexpr unsigned int UnityEventFormatter_1_TypeDefinitionIndex = 7610;
 
 	template <typename T>
 	class UnityEventFormatter_1

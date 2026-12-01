@@ -6,12 +6,12 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define UNITYENGINE_TIMELINE_ACTIVATIONPLAYABLEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0x1F6DC0F0)
-#define UNITYENGINE_TIMELINE_ACTIVATIONPLAYABLEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6DC260)
+#define UNITYENGINE_TIMELINE_ACTIVATIONPLAYABLEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0x20DEA730)
+#define UNITYENGINE_TIMELINE_ACTIVATIONPLAYABLEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x20DEA8A0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ActivationPlayableBehaviour_TypeDefinitionIndex = 32323;
+	inline static constexpr unsigned int ActivationPlayableBehaviour_TypeDefinitionIndex = 33231;
 
 	class ActivationPlayableBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

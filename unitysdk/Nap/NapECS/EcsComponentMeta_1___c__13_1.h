@@ -6,7 +6,7 @@ namespace Nap::NapECS { class EcsComponentMetaInfo_CreateComponentList; }
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsComponentMeta_1___c__13_1_TypeDefinitionIndex = 35961;
+	inline static constexpr unsigned int EcsComponentMeta_1___c__13_1_TypeDefinitionIndex = 36919;
 
 	template <typename T>
 	class EcsComponentMeta_1___c__13_1 : public ::System::Object

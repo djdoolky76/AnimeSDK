@@ -9,50 +9,50 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ITEMCOLLECTCONFIGDATA_GETFADEOUTEFFECTTYPE_OFFSET UNITYSDK_OFFSET(0x11E933B0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ITEMCOLLECTCONFIGDATA_GETITEMCOLLECTEFFECTCONFIG_OFFSET UNITYSDK_OFFSET(0x11E93580)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ITEMCOLLECTCONFIGDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x11E93830)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ITEMCOLLECTCONFIGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x11E93730)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ITEMCOLLECTCONFIGDATA_GETFADEOUTEFFECTTYPE_OFFSET UNITYSDK_OFFSET(0x1365FB20)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ITEMCOLLECTCONFIGDATA_GETITEMCOLLECTEFFECTCONFIG_OFFSET UNITYSDK_OFFSET(0x1365FCF0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ITEMCOLLECTCONFIGDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x1365FFA0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ITEMCOLLECTCONFIGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1365FEA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_ItemCollectConfigData_TypeDefinitionIndex = 46343;
+	inline static constexpr unsigned int ConfigHollowChessboard_ItemCollectConfigData_TypeDefinitionIndex = 88333;
 
 	class ConfigHollowChessboard_ItemCollectConfigData : public ::System::Object
 	{
 	public:
 		static ::System::Int32* StaticGet_DEFAULT_KEY()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ConfigHollowChessboard_ItemCollectConfigData_TypeDefinitionIndex)->GetStaticField(0x10B90);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ConfigHollowChessboard_ItemCollectConfigData_TypeDefinitionIndex)->GetStaticField(0x11380);
 		}
-		::UnityEngine::AnimationCurve* BurstFrameCurve; // 0x10
-		::UnityEngine::AnimationCurve* BurstCurve; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* EffectConfigDic; // 0x20
+		::UnityEngine::AnimationCurve* ShadowDistanceCurve; // 0x10
+		::UnityEngine::AnimationCurve* InitFlashWhiteEffectFadeOutCurve; // 0x18
+		::UnityEngine::AnimationCurve* FinalFlashWhiteEffectFadeInCurve; // 0x20
 		::UnityEngine::AnimationCurve* CollectCurve; // 0x28
-		::System::Collections::Generic::List_1<::System::Object*>* ItemCollectLayerDistributeConfigs; // 0x30
+		::UnityEngine::AnimationCurve* CollectFrameCurve; // 0x30
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* TVParticleConfigDic; // 0x38
-		::UnityEngine::AnimationCurve* InitFlashWhiteEffectFadeOutCurve; // 0x40
-		::UnityEngine::AnimationCurve* FinalFlashWhiteEffectFadeInCurve; // 0x48
-		::UnityEngine::AnimationCurve* CollectFrameCurve; // 0x50
-		::System::Collections::Generic::List_1<::System::Object*>* ItemCollectLayerConfigs; // 0x58
+		::System::Collections::Generic::List_1<::System::Object*>* ItemCollectLayerDistributeConfigs; // 0x40
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* EffectConfigDic; // 0x48
+		::System::Collections::Generic::List_1<::System::Object*>* ItemCollectLayerConfigs; // 0x50
+		::UnityEngine::AnimationCurve* BurstFrameCurve; // 0x58
 		::UnityEngine::AnimationCurve* ShadowOpacityCurve; // 0x60
-		::UnityEngine::AnimationCurve* ShadowDistanceCurve; // 0x68
-		::System::Boolean EnableShadow; // 0x70
-		::System::Byte _padding0[0x3];
+		::UnityEngine::AnimationCurve* BurstCurve; // 0x68
+		::System::Int32 AudioID; // 0x70
 		::System::Single InitFlashWhiteEffectDuration; // 0x74
-		::UnityEngine::Vector2 InitFlashWhiteEffectBeginEnd; // 0x78
-		::System::Int32 AudioID; // 0x80
-		::System::Int32 ParticlePoolInitSize; // 0x84
-		::UnityEngine::Vector2 BurstScaleBeginEnd; // 0x88
-		::System::Single FinalFlashWhiteEffectDuration; // 0x90
-		::UnityEngine::Vector2 BurstEllipseSizeRatio; // 0x94
-		::System::Single ShadowAngle; // 0x9C
-		::UnityEngine::Vector2 ShadowOpacityRange; // 0xA0
-		::UnityEngine::Vector2 FinalFlashWhiteEffectBeginEnd; // 0xA8
-		::System::Int32 MaxParticleCountOnce; // 0xB0
-		::System::Single FinalParticlePlayAdvanceTime; // 0xB4
-		::UnityEngine::Vector2 CollectScaleBeginEnd; // 0xB8
-		::UnityEngine::Vector2 ShadowDistanceRange; // 0xC0
+		::System::Single FinalParticlePlayAdvanceTime; // 0x78
+		::UnityEngine::Vector2 CollectScaleBeginEnd; // 0x7C
+		::System::Single FinalFlashWhiteEffectDuration; // 0x84
+		::System::Int32 MaxParticleCountOnce; // 0x88
+		::UnityEngine::Vector2 ShadowOpacityRange; // 0x8C
+		::UnityEngine::Vector2 InitFlashWhiteEffectBeginEnd; // 0x94
+		::System::Int32 ParticlePoolInitSize; // 0x9C
+		::System::Boolean EnableShadow; // 0xA0
+		::System::Byte _padding0[0x3];
+		::UnityEngine::Vector2 BurstEllipseSizeRatio; // 0xA4
+		::UnityEngine::Vector2 ShadowDistanceRange; // 0xAC
+		::UnityEngine::Vector2 BurstScaleBeginEnd; // 0xB4
+		::System::Single ShadowAngle; // 0xBC
+		::UnityEngine::Vector2 FinalFlashWhiteEffectBeginEnd; // 0xC0
 
 		::System::Void _ctor()
 		{

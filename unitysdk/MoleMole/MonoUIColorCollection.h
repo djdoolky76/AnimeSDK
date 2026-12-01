@@ -5,12 +5,12 @@
 
 namespace UnityEngine::UI { class Graphic; }
 
-#define MOLEMOLE_MONOUICOLORCOLLECTION_TRIGGERIMAGEGREYCOLOR_OFFSET UNITYSDK_OFFSET(0x11946EC0)
-#define MOLEMOLE_MONOUICOLORCOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x11947050)
+#define MOLEMOLE_MONOUICOLORCOLLECTION_TRIGGERIMAGEGREYCOLOR_OFFSET UNITYSDK_OFFSET(0x16E8E730)
+#define MOLEMOLE_MONOUICOLORCOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x16E8E8C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUIColorCollection_TypeDefinitionIndex = 80785;
+	inline static constexpr unsigned int MonoUIColorCollection_TypeDefinitionIndex = 70664;
 
 	class MonoUIColorCollection : public ::UnityEngine::MonoBehaviour
 	{

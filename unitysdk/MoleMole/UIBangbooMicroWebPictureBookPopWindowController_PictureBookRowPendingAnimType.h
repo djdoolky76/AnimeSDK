@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooMicroWebPictureBookPopWindowController_PictureBookRowPendingAnimType_TypeDefinitionIndex = 51602;
+	inline static constexpr unsigned int UIBangbooMicroWebPictureBookPopWindowController_PictureBookRowPendingAnimType_TypeDefinitionIndex = 56761;
 
 	enum class UIBangbooMicroWebPictureBookPopWindowController_PictureBookRowPendingAnimType : ::System::Int32
 	{
-		EmptyIn = 1,
 		Unlock = 0,
+		EmptyIn = 1,
 	};
 }

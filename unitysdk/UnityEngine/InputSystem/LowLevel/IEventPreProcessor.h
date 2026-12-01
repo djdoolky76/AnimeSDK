@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int IEventPreProcessor_TypeDefinitionIndex = 31946;
+	inline static constexpr unsigned int IEventPreProcessor_TypeDefinitionIndex = 32854;
 
 	class IEventPreProcessor
 	{

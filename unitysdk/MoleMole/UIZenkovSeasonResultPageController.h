@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIWindowController.h"
 
-#define MOLEMOLE_UIZENKOVSEASONRESULTPAGECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1671CDA0)
+#define MOLEMOLE_UIZENKOVSEASONRESULTPAGECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x14FBA2E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovSeasonResultPageController_TypeDefinitionIndex = 51547;
+	inline static constexpr unsigned int UIZenkovSeasonResultPageController_TypeDefinitionIndex = 84648;
 
 	class UIZenkovSeasonResultPageController : public ::MoleMole::UIWindowController
 	{

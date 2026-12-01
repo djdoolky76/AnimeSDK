@@ -3,11 +3,11 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int RandomSelectType_TypeDefinitionIndex = 86933;
+	inline static constexpr unsigned int RandomSelectType_TypeDefinitionIndex = 63718;
 
 	enum class RandomSelectType : ::System::Int32
 	{
-		RandomIgnoreWeight = 1,
 		RandomByWeight = 0,
+		RandomIgnoreWeight = 1,
 	};
 }

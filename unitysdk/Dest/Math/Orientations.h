@@ -3,7 +3,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Orientations_TypeDefinitionIndex = 35017;
+	inline static constexpr unsigned int Orientations_TypeDefinitionIndex = 35925;
 
 	enum class Orientations : ::System::Int32
 	{

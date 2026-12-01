@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_EDITOREXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E33B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_EDITOREXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFBC070)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int EditorExtension_TypeDefinitionIndex = 26198;
+	inline static constexpr unsigned int EditorExtension_TypeDefinitionIndex = 27461;
 
 	class EditorExtension : public ::System::Object
 	{

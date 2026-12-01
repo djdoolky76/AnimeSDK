@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class GPPIBFNLGIL;
+class DNOKGAEKALP;
 namespace MoleMole { class UIGeneralFilterGroupRowWidgetController; }
 
-#define MOLEMOLE_UIGENERALFILTERGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18F0C560)
-#define MOLEMOLE_UIGENERALFILTERGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS24_0__DEALSHOWTYPE_B__0_OFFSET UNITYSDK_OFFSET(0x18F0C570)
-#define MOLEMOLE_UIGENERALFILTERGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS24_0__DEALSHOWTYPE_B__1_OFFSET UNITYSDK_OFFSET(0x18F0C5A0)
+#define MOLEMOLE_UIGENERALFILTERGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x196C77B0)
+#define MOLEMOLE_UIGENERALFILTERGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS24_0__DEALSHOWTYPE_B__0_OFFSET UNITYSDK_OFFSET(0x196C77C0)
+#define MOLEMOLE_UIGENERALFILTERGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS24_0__DEALSHOWTYPE_B__1_OFFSET UNITYSDK_OFFSET(0x196C77F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralFilterGroupRowWidgetController___c__DisplayClass24_0_TypeDefinitionIndex = 88323;
+	inline static constexpr unsigned int UIGeneralFilterGroupRowWidgetController___c__DisplayClass24_0_TypeDefinitionIndex = 62731;
 
 	class UIGeneralFilterGroupRowWidgetController___c__DisplayClass24_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIGeneralFilterGroupRowWidgetController* __4__this; // 0x10
-		::GPPIBFNLGIL* typedData; // 0x18
+		::DNOKGAEKALP* typedData; // 0x18
 
 		::System::Void _ctor()
 		{

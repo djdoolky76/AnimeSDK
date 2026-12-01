@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int _Module__D4523AC0B650F2D5_TypeDefinitionIndex = 7699;
+inline static constexpr unsigned int _Module__D4523AC0B650F2D5_TypeDefinitionIndex = 7706;
 
 class _Module__D4523AC0B650F2D5
 {

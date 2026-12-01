@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CCPCAPILDDK;
+class LBJACCHNDAG;
 
-#define MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS57_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1889F0E0)
-#define MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS57_0__FINDTABDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1889F0F0)
+#define MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS57_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA52D20)
+#define MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS57_0__FINDTABDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1AA52D30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIShoppingMallCasperPageController___c__DisplayClass57_0_TypeDefinitionIndex = 60510;
+	inline static constexpr unsigned int UIShoppingMallCasperPageController___c__DisplayClass57_0_TypeDefinitionIndex = 83406;
 
 	class UIShoppingMallCasperPageController___c__DisplayClass57_0 : public ::System::Object
 	{
@@ -21,9 +21,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS57_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _FindTabData_b__0(::CCPCAPILDDK* x)
+		::System::Boolean _FindTabData_b__0(::LBJACCHNDAG* x)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CCPCAPILDDK*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS57_0__FINDTABDATA_B__0_OFFSET))(this, x);
+			return ((::System::Boolean(*)(::PVOID, ::LBJACCHNDAG*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS57_0__FINDTABDATA_B__0_OFFSET))(this, x);
 		}
 	};
 }

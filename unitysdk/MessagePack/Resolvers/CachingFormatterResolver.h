@@ -5,11 +5,11 @@
 namespace MessagePack::Formatters { class IMessagePackFormatter; }
 namespace MessagePack::Internal { template <typename T> class ThreadsafeTypeKeyHashTable_1; }
 
-#define MESSAGEPACK_RESOLVERS_CACHINGFORMATTERRESOLVER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF516D0)
+#define MESSAGEPACK_RESOLVERS_CACHINGFORMATTERRESOLVER__CTOR_OFFSET UNITYSDK_OFFSET(0x20612080)
 
 namespace MessagePack::Resolvers
 {
-	inline static constexpr unsigned int CachingFormatterResolver_TypeDefinitionIndex = 30554;
+	inline static constexpr unsigned int CachingFormatterResolver_TypeDefinitionIndex = 30270;
 
 	class CachingFormatterResolver : public ::System::Object
 	{

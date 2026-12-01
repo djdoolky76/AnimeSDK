@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickFunction_1_TypeDefinitionIndex = 9072;
+	inline static constexpr unsigned int TickFunction_1_TypeDefinitionIndex = 9047;
 
 	template <typename T>
 	class TickFunction_1 : public ::System::Object

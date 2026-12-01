@@ -4,11 +4,11 @@
 
 namespace MoleMole { class LightOverrideShowSetting; }
 
-#define MOLEMOLE_SKINOVERRIDESHOWSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x162F3F80)
+#define MOLEMOLE_SKINOVERRIDESHOWSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B65A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SkinOverrideShowSetting_TypeDefinitionIndex = 57726;
+	inline static constexpr unsigned int SkinOverrideShowSetting_TypeDefinitionIndex = 80766;
 
 	class SkinOverrideShowSetting : public ::System::Object
 	{

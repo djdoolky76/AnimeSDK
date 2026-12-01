@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MINKOFHKOMP.h"
+#include "unitysdk/PEHPMMEPKHH.h"
 #include "unitysdk/System/Object.h"
 
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_PRELOADMANUALSUPPLEMENTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x146A7B70)
+#define MOLEMOLE_PRELOADMANUALSUPPLEMENTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x164C39B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PreloadManualSupplementConfig_TypeDefinitionIndex = 80190;
+	inline static constexpr unsigned int PreloadManualSupplementConfig_TypeDefinitionIndex = 63079;
 
 	class PreloadManualSupplementConfig : public ::System::Object
 	{
 	public:
-		::MINKOFHKOMP targetType; // 0x10
+		::PEHPMMEPKHH targetType; // 0x10
 		::System::Int32 targetId; // 0x14
 		::System::Collections::Generic::List_1<::System::String*>* supplementPaths; // 0x18
 

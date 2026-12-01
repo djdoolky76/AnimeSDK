@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int IAgeGateErrorDialog_TypeDefinitionIndex = 19725;
+	inline static constexpr unsigned int IAgeGateErrorDialog_TypeDefinitionIndex = 20303;
 
 	class IAgeGateErrorDialog
 	{

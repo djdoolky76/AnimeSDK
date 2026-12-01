@@ -4,9 +4,9 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MONOSTAGEROOTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14E64280)
+#define MONOSTAGEROOTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16ABE390)
 
-inline static constexpr unsigned int MonoStageRootConfig_TypeDefinitionIndex = 77506;
+inline static constexpr unsigned int MonoStageRootConfig_TypeDefinitionIndex = 50943;
 
 class MonoStageRootConfig : public ::UnityEngine::MonoBehaviour
 {

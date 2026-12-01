@@ -8,7 +8,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int LetErrorAssetLoadOperation_1_TypeDefinitionIndex = 8319;
+	inline static constexpr unsigned int LetErrorAssetLoadOperation_1_TypeDefinitionIndex = 8702;
 
 	template <typename T>
 	class LetErrorAssetLoadOperation_1

@@ -4,11 +4,11 @@
 #include "unitysdk/NPCCrowd/Lod/LodLevelOverrideEntry.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_LOD_LODDISTANCEOVERRIDEENTRY_GETENTRY_OFFSET UNITYSDK_OFFSET(0x776A50)
+#define NPCCROWD_LOD_LODDISTANCEOVERRIDEENTRY_GETENTRY_OFFSET UNITYSDK_OFFSET(0x7127C0)
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int LodDistanceOverrideEntry_TypeDefinitionIndex = 69454;
+	inline static constexpr unsigned int LodDistanceOverrideEntry_TypeDefinitionIndex = 39162;
 
 	struct alignas(4) LodDistanceOverrideEntry
 	{

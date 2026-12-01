@@ -8,19 +8,19 @@ namespace System { class Action; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define CONFIGCHESSENTITYDATA_GETCONFIGENTITY_OFFSET UNITYSDK_OFFSET(0x16890880)
-#define CONFIGCHESSENTITYDATA_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x16890580)
-#define CONFIGCHESSENTITYDATA_RELOADFROMFILE_OFFSET UNITYSDK_OFFSET(0x16890670)
-#define CONFIGCHESSENTITYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x16890B10)
+#define CONFIGCHESSENTITYDATA_GETCONFIGENTITY_OFFSET UNITYSDK_OFFSET(0x192DBF80)
+#define CONFIGCHESSENTITYDATA_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x192DBC80)
+#define CONFIGCHESSENTITYDATA_RELOADFROMFILE_OFFSET UNITYSDK_OFFSET(0x192DBD70)
+#define CONFIGCHESSENTITYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x192DC210)
 
-inline static constexpr unsigned int ConfigChessEntityData_TypeDefinitionIndex = 39020;
+inline static constexpr unsigned int ConfigChessEntityData_TypeDefinitionIndex = 80870;
 
 class ConfigChessEntityData : public ::System::Object
 {
 public:
 	static ::MoleMole::ConfigChessEntityMap** StaticGet_config()
 	{
-		return (::MoleMole::ConfigChessEntityMap**)Il2CppClass::FromTypeDefinitionIndex(ConfigChessEntityData_TypeDefinitionIndex)->GetStaticField(0x3A7A0);
+		return (::MoleMole::ConfigChessEntityMap**)Il2CppClass::FromTypeDefinitionIndex(ConfigChessEntityData_TypeDefinitionIndex)->GetStaticField(0x3D7B0);
 	}
 
 	::System::Void _ctor()

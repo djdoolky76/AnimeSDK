@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int ICameraSequenceLinkableTimePoint_TypeDefinitionIndex = 36503;
+	inline static constexpr unsigned int ICameraSequenceLinkableTimePoint_TypeDefinitionIndex = 37421;
 
 	class ICameraSequenceLinkableTimePoint
 	{

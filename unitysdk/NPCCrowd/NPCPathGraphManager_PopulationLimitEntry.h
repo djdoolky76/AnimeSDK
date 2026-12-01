@@ -4,7 +4,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPathGraphManager_PopulationLimitEntry_TypeDefinitionIndex = 71333;
+	inline static constexpr unsigned int NPCPathGraphManager_PopulationLimitEntry_TypeDefinitionIndex = 49062;
 
 	struct alignas(4) NPCPathGraphManager_PopulationLimitEntry
 	{

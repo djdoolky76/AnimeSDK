@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-#define MOLEMOLE_REPELTIPSSHOW_GET_ISBLOCKCENTER_OFFSET UNITYSDK_OFFSET(0x13A05380)
-#define MOLEMOLE_REPELTIPSSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x13A053D0)
-#define MOLEMOLE_REPELTIPSSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x13A05390)
+#define MOLEMOLE_REPELTIPSSHOW_GET_ISBLOCKCENTER_OFFSET UNITYSDK_OFFSET(0x172755D0)
+#define MOLEMOLE_REPELTIPSSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x17275620)
+#define MOLEMOLE_REPELTIPSSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x172755E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RepelTipsShow_TypeDefinitionIndex = 84311;
+	inline static constexpr unsigned int RepelTipsShow_TypeDefinitionIndex = 59386;
 
 	class RepelTipsShow : public ::MoleMole::DisplayMessageBase
 	{

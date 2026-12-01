@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_ASSETSONLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7FA70)
+#define SIRENIX_ODININSPECTOR_ASSETSONLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9170)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int AssetsOnlyAttribute_TypeDefinitionIndex = 7272;
+	inline static constexpr unsigned int AssetsOnlyAttribute_TypeDefinitionIndex = 7277;
 
 	class AssetsOnlyAttribute : public ::System::Attribute
 	{

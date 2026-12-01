@@ -5,18 +5,18 @@
 namespace MoleMole { class UIAbyssEntrancePageController; }
 namespace MoleMole { class UIControllerContextBase; }
 
-#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS53_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B7F3D0)
-#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS53_0__ONCLICKTALENTHANDLE_B__0_OFFSET UNITYSDK_OFFSET(0x19B7F3E0)
+#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS53_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9ED030)
+#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS53_0__ONCLICKTALENTHANDLE_B__0_OFFSET UNITYSDK_OFFSET(0x1B9ED040)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssEntrancePageController___c__DisplayClass53_0_TypeDefinitionIndex = 91006;
+	inline static constexpr unsigned int UIAbyssEntrancePageController___c__DisplayClass53_0_TypeDefinitionIndex = 43665;
 
 	class UIAbyssEntrancePageController___c__DisplayClass53_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIAbyssEntrancePageController* __4__this; // 0x10
-		::MoleMole::UIControllerContextBase* contextBase; // 0x18
+		::MoleMole::UIControllerContextBase* contextBase; // 0x10
+		::MoleMole::UIAbyssEntrancePageController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

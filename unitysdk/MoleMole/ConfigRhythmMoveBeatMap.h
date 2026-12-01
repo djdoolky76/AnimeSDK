@@ -6,11 +6,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGRHYTHMMOVEBEATMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1B949080)
+#define MOLEMOLE_CONFIGRHYTHMMOVEBEATMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1860E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigRhythmMoveBeatMap_TypeDefinitionIndex = 84366;
+	inline static constexpr unsigned int ConfigRhythmMoveBeatMap_TypeDefinitionIndex = 93804;
 
 	class ConfigRhythmMoveBeatMap : public ::MoleMole::SerializedScriptableObjectBase
 	{

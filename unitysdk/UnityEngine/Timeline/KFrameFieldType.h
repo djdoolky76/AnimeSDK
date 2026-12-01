@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int KFrameFieldType_TypeDefinitionIndex = 32379;
+	inline static constexpr unsigned int KFrameFieldType_TypeDefinitionIndex = 33287;
 
 	enum class KFrameFieldType : ::System::Int32
 	{

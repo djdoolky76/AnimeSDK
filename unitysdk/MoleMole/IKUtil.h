@@ -3,12 +3,12 @@
 #include "unitysdk/Sirenix/OdinInspector/SerializedMonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_IKUTIL_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x13EEAC60)
-#define MOLEMOLE_IKUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x13EEADF0)
+#define MOLEMOLE_IKUTIL_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x152FD8B0)
+#define MOLEMOLE_IKUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x152FDA40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int IKUtil_TypeDefinitionIndex = 52702;
+	inline static constexpr unsigned int IKUtil_TypeDefinitionIndex = 64067;
 
 	class IKUtil : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

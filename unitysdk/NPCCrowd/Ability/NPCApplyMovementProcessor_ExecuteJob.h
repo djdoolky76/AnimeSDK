@@ -7,11 +7,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ABILITY_NPCAPPLYMOVEMENTPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6CAB40)
+#define NPCCROWD_ABILITY_NPCAPPLYMOVEMENTPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x73DF10)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCApplyMovementProcessor_ExecuteJob_TypeDefinitionIndex = 87407;
+	inline static constexpr unsigned int NPCApplyMovementProcessor_ExecuteJob_TypeDefinitionIndex = 49680;
 
 	struct alignas(8) NPCApplyMovementProcessor_ExecuteJob
 	{

@@ -4,9 +4,9 @@
 
 namespace System { class String; }
 
-#define GIZMOSAREACREATEPOINTS__CTOR_OFFSET UNITYSDK_OFFSET(0x15B38240)
+#define GIZMOSAREACREATEPOINTS__CTOR_OFFSET UNITYSDK_OFFSET(0x178A6DF0)
 
-inline static constexpr unsigned int GizmosAreaCreatePoints_TypeDefinitionIndex = 62542;
+inline static constexpr unsigned int GizmosAreaCreatePoints_TypeDefinitionIndex = 96882;
 
 class GizmosAreaCreatePoints : public ::GizmosArea
 {

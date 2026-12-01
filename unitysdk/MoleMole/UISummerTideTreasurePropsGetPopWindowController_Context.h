@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISUMMERTIDETREASUREPROPSGETPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x188DC390)
+#define MOLEMOLE_UISUMMERTIDETREASUREPROPSGETPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA910F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasurePropsGetPopWindowController_Context_TypeDefinitionIndex = 81948;
+	inline static constexpr unsigned int UISummerTideTreasurePropsGetPopWindowController_Context_TypeDefinitionIndex = 57955;
 
 	class UISummerTideTreasurePropsGetPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

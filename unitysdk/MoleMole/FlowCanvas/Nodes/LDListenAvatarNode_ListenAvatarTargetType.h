@@ -3,11 +3,11 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDListenAvatarNode_ListenAvatarTargetType_TypeDefinitionIndex = 83359;
+	inline static constexpr unsigned int LDListenAvatarNode_ListenAvatarTargetType_TypeDefinitionIndex = 93890;
 
 	enum class LDListenAvatarNode_ListenAvatarTargetType : ::System::Int32
 	{
-		Avatar = 0,
 		Team = 1,
+		Avatar = 0,
 	};
 }

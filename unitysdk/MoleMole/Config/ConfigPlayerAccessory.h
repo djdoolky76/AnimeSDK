@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class PlayerAccessorySkinData; }
 
-#define MOLEMOLE_CONFIG_CONFIGPLAYERACCESSORY__CTOR_OFFSET UNITYSDK_OFFSET(0x1653DB70)
+#define MOLEMOLE_CONFIG_CONFIGPLAYERACCESSORY__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB1BFD0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPlayerAccessory_TypeDefinitionIndex = 68077;
+	inline static constexpr unsigned int ConfigPlayerAccessory_TypeDefinitionIndex = 68033;
 
 	class ConfigPlayerAccessory : public ::Foundation::MihoyoSerializedScriptableObject
 	{

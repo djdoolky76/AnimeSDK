@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Trigger_3_TypeDefinitionIndex = 8184;
+	inline static constexpr unsigned int Trigger_3_TypeDefinitionIndex = 8126;
 
 	template <typename T1, typename T2, typename T3>
 	class Trigger_3

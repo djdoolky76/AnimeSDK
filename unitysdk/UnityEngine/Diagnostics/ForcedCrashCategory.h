@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Diagnostics
 {
-	inline static constexpr unsigned int ForcedCrashCategory_TypeDefinitionIndex = 6322;
+	inline static constexpr unsigned int ForcedCrashCategory_TypeDefinitionIndex = 6325;
 
 	enum class ForcedCrashCategory : ::System::Int32
 	{

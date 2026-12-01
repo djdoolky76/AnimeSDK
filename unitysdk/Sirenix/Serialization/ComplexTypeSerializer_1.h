@@ -5,7 +5,7 @@ namespace Sirenix::Serialization { class ComplexTypeSerializerCache; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int ComplexTypeSerializer_1_TypeDefinitionIndex = 7553;
+	inline static constexpr unsigned int ComplexTypeSerializer_1_TypeDefinitionIndex = 7558;
 
 	template <typename T>
 	class ComplexTypeSerializer_1

@@ -3,7 +3,7 @@
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int SdfIconType_TypeDefinitionIndex = 7408;
+	inline static constexpr unsigned int SdfIconType_TypeDefinitionIndex = 7413;
 
 	enum class SdfIconType : ::System::Int32
 	{

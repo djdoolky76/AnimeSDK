@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOWORLDLEVELUPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18F85490)
+#define MONOWORLDLEVELUPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12B849E0)
 
-inline static constexpr unsigned int MonoWorldLevelUpConfig_TypeDefinitionIndex = 44211;
+inline static constexpr unsigned int MonoWorldLevelUpConfig_TypeDefinitionIndex = 51314;
 
 class MonoWorldLevelUpConfig : public ::UnityEngine::MonoBehaviour
 {

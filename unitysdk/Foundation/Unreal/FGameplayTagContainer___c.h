@@ -6,24 +6,24 @@
 
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x174635F0)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x17463630)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINER___C__OP_EQUALITY_B__7_0_OFFSET UNITYSDK_OFFSET(0x17463640)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x17FA8870)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x17FA88B0)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINER___C__OP_EQUALITY_B__7_0_OFFSET UNITYSDK_OFFSET(0x17FA88C0)
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FGameplayTagContainer___c_TypeDefinitionIndex = 13623;
+	inline static constexpr unsigned int FGameplayTagContainer___c_TypeDefinitionIndex = 14559;
 
 	class FGameplayTagContainer___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_3<::Foundation::Unreal::FGameplayTag, ::Foundation::Unreal::FGameplayTagContainer, ::System::Boolean>** StaticGet___9__7_0()
 		{
-			return (::System::Func_3<::Foundation::Unreal::FGameplayTag, ::Foundation::Unreal::FGameplayTagContainer, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(FGameplayTagContainer___c_TypeDefinitionIndex)->GetStaticField(0x7A60);
+			return (::System::Func_3<::Foundation::Unreal::FGameplayTag, ::Foundation::Unreal::FGameplayTagContainer, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(FGameplayTagContainer___c_TypeDefinitionIndex)->GetStaticField(0x79B0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(FGameplayTagContainer___c_TypeDefinitionIndex)->GetStaticField(0x7A68);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(FGameplayTagContainer___c_TypeDefinitionIndex)->GetStaticField(0x79B8);
 		}
 
 		static ::System::Void _cctor()

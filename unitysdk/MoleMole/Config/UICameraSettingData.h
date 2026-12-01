@@ -6,11 +6,11 @@
 namespace MoleMole::Config { class UICameraTransformInfo; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_UICAMERASETTINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1279EAC0)
+#define MOLEMOLE_CONFIG_UICAMERASETTINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C159C40)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UICameraSettingData_TypeDefinitionIndex = 56484;
+	inline static constexpr unsigned int UICameraSettingData_TypeDefinitionIndex = 58993;
 
 	class UICameraSettingData : public ::System::Object
 	{

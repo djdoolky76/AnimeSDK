@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int IInputInteraction_1_TypeDefinitionIndex = 31593;
+	inline static constexpr unsigned int IInputInteraction_1_TypeDefinitionIndex = 32501;
 
 	template <typename T>
 	class IInputInteraction_1

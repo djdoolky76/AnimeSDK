@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int AggregateType_TypeDefinitionIndex = 37214;
+	inline static constexpr unsigned int AggregateType_TypeDefinitionIndex = 38132;
 
 	enum class AggregateType : ::System::Int32
 	{

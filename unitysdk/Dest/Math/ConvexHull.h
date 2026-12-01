@@ -6,12 +6,12 @@
 
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define DEST_MATH_CONVEXHULL_CREATE2D_OFFSET UNITYSDK_OFFSET(0x2006C060)
-#define DEST_MATH_CONVEXHULL_CREATE3D_OFFSET UNITYSDK_OFFSET(0x2006C170)
+#define DEST_MATH_CONVEXHULL_CREATE2D_OFFSET UNITYSDK_OFFSET(0x217E9B10)
+#define DEST_MATH_CONVEXHULL_CREATE3D_OFFSET UNITYSDK_OFFSET(0x217E9C20)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int ConvexHull_TypeDefinitionIndex = 34907;
+	inline static constexpr unsigned int ConvexHull_TypeDefinitionIndex = 35815;
 
 	class ConvexHull : public ::System::Object
 	{

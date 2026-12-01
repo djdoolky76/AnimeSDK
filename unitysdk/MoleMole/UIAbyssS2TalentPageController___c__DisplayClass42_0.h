@@ -5,12 +5,12 @@
 
 namespace MoleMole { class UIAbyssS2TalentItemWidgetController; }
 
-#define MOLEMOLE_UIABYSSS2TALENTPAGECONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13A16880)
-#define MOLEMOLE_UIABYSSS2TALENTPAGECONTROLLER___C__DISPLAYCLASS42_0__ONTALENTACTIVEHANDLE_B__1_OFFSET UNITYSDK_OFFSET(0x13A16890)
+#define MOLEMOLE_UIABYSSS2TALENTPAGECONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1868AC30)
+#define MOLEMOLE_UIABYSSS2TALENTPAGECONTROLLER___C__DISPLAYCLASS42_0__ONTALENTACTIVEHANDLE_B__1_OFFSET UNITYSDK_OFFSET(0x1868AC40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2TalentPageController___c__DisplayClass42_0_TypeDefinitionIndex = 79190;
+	inline static constexpr unsigned int UIAbyssS2TalentPageController___c__DisplayClass42_0_TypeDefinitionIndex = 42907;
 
 	class UIAbyssS2TalentPageController___c__DisplayClass42_0 : public ::System::Object
 	{

@@ -7,7 +7,7 @@ namespace ParadoxNotion { template <typename T1, typename T2, typename T3, typen
 
 namespace NodeCanvas::Framework::Internal
 {
-	inline static constexpr unsigned int ReflectedFunction_4_TypeDefinitionIndex = 29623;
+	inline static constexpr unsigned int ReflectedFunction_4_TypeDefinitionIndex = 30321;
 
 	template <typename T1, typename T2, typename T3, typename T4>
 	class ReflectedFunction_4 : public ::NodeCanvas::Framework::Internal::ReflectedFunctionWrapper

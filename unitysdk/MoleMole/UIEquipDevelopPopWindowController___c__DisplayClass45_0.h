@@ -2,25 +2,25 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CAAFLJLCKFI;
-class FOLOGHLENFB;
-class NDGCMMKJPAN;
+class IMFOJFPGCGM;
+class NCADIOKJGCI;
+class OEHDHEMFAIK;
 namespace MoleMole { class UIEquipDevelopPopWindowController; }
 
-#define MOLEMOLE_UIEQUIPDEVELOPPOPWINDOWCONTROLLER___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x184B4560)
-#define MOLEMOLE_UIEQUIPDEVELOPPOPWINDOWCONTROLLER___C__DISPLAYCLASS45_0__REFRESHSTARUPVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x184B4570)
+#define MOLEMOLE_UIEQUIPDEVELOPPOPWINDOWCONTROLLER___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A834BD0)
+#define MOLEMOLE_UIEQUIPDEVELOPPOPWINDOWCONTROLLER___C__DISPLAYCLASS45_0__REFRESHSTARUPVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1A834BE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIEquipDevelopPopWindowController___c__DisplayClass45_0_TypeDefinitionIndex = 43340;
+	inline static constexpr unsigned int UIEquipDevelopPopWindowController___c__DisplayClass45_0_TypeDefinitionIndex = 67919;
 
 	class UIEquipDevelopPopWindowController___c__DisplayClass45_0 : public ::System::Object
 	{
 	public:
-		::FOLOGHLENFB* itemConfig; // 0x10
-		::CAAFLJLCKFI* weaponConfig; // 0x18
-		::MoleMole::UIEquipDevelopPopWindowController* __4__this; // 0x20
-		::NDGCMMKJPAN* serverInfo; // 0x28
+		::MoleMole::UIEquipDevelopPopWindowController* __4__this; // 0x10
+		::NCADIOKJGCI* itemConfig; // 0x18
+		::IMFOJFPGCGM* serverInfo; // 0x20
+		::OEHDHEMFAIK* weaponConfig; // 0x28
 		::System::Int32 maxStar; // 0x30
 
 		::System::Void _ctor()

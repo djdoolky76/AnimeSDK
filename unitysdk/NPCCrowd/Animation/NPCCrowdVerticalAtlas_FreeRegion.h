@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_NPCCROWDVERTICALATLAS_FREEREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x2E4140)
+#define NPCCROWD_ANIMATION_NPCCROWDVERTICALATLAS_FREEREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x30B7E0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdVerticalAtlas_FreeRegion_TypeDefinitionIndex = 76814;
+	inline static constexpr unsigned int NPCCrowdVerticalAtlas_FreeRegion_TypeDefinitionIndex = 68894;
 
 	struct alignas(4) NPCCrowdVerticalAtlas_FreeRegion
 	{

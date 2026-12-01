@@ -6,13 +6,13 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class GameObject; }
 
-#define UNITYENGINE_NAPGAMEOBJECTUTIL_TRAVERSEGAMEOBJECT_1_OFFSET UNITYSDK_OFFSET(0x1D445630)
-#define UNITYENGINE_NAPGAMEOBJECTUTIL_TRAVERSEGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x1D445510)
-#define UNITYENGINE_NAPGAMEOBJECTUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x1D445760)
+#define UNITYENGINE_NAPGAMEOBJECTUTIL_TRAVERSEGAMEOBJECT_1_OFFSET UNITYSDK_OFFSET(0x1E45C9F0)
+#define UNITYENGINE_NAPGAMEOBJECTUTIL_TRAVERSEGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x1E45C8D0)
+#define UNITYENGINE_NAPGAMEOBJECTUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x1E45CB20)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int NapGameObjectUtil_TypeDefinitionIndex = 26200;
+	inline static constexpr unsigned int NapGameObjectUtil_TypeDefinitionIndex = 27303;
 
 	class NapGameObjectUtil : public ::System::Object
 	{

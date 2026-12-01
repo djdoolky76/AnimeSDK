@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMonsterCardSelectionPopWindowController_EDeckChangeType_TypeDefinitionIndex = 86922;
+	inline static constexpr unsigned int UIMonsterCardSelectionPopWindowController_EDeckChangeType_TypeDefinitionIndex = 80138;
 
 	enum class UIMonsterCardSelectionPopWindowController_EDeckChangeType : ::System::Int32
 	{

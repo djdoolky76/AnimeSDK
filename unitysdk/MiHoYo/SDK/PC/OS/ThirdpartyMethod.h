@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int ThirdpartyMethod_TypeDefinitionIndex = 19762;
+	inline static constexpr unsigned int ThirdpartyMethod_TypeDefinitionIndex = 20338;
 
 	enum class ThirdpartyMethod : ::System::Int32
 	{

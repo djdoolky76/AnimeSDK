@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_HOLLOWCAMPTYPECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A76F820)
+#define MOLEMOLE_CONFIG_HOLLOWCAMPTYPECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEAC810)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowCampTypeConfig_TypeDefinitionIndex = 72174;
+	inline static constexpr unsigned int HollowCampTypeConfig_TypeDefinitionIndex = 85554;
 
 	class HollowCampTypeConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

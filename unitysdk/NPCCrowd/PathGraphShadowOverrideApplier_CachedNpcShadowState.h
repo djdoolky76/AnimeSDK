@@ -8,7 +8,7 @@ namespace UnityEngine { class GameObject; }
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int PathGraphShadowOverrideApplier_CachedNpcShadowState_TypeDefinitionIndex = 62251;
+	inline static constexpr unsigned int PathGraphShadowOverrideApplier_CachedNpcShadowState_TypeDefinitionIndex = 51485;
 
 	struct alignas(8) PathGraphShadowOverrideApplier_CachedNpcShadowState
 	{

@@ -6,11 +6,11 @@
 
 namespace Sirenix::OdinInspector { template <typename T> class ValueDropdownList_1; }
 
-#define NPCCROWD_LOD_NPCEXTERNALLODRENDERRULECONFIGSO_RULEENTRY_GETKEYOPTIONS_OFFSET UNITYSDK_OFFSET(0x601B30)
+#define NPCCROWD_LOD_NPCEXTERNALLODRENDERRULECONFIGSO_RULEENTRY_GETKEYOPTIONS_OFFSET UNITYSDK_OFFSET(0x71A910)
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int NPCExternalLodRenderRuleConfigSO_RuleEntry_TypeDefinitionIndex = 51772;
+	inline static constexpr unsigned int NPCExternalLodRenderRuleConfigSO_RuleEntry_TypeDefinitionIndex = 88552;
 
 	struct alignas(4) NPCExternalLodRenderRuleConfigSO_RuleEntry
 	{

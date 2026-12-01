@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIHollowCardItemBtnWidgetController; }
 
-#define MOLEMOLE_UIHOLLOWCARDITEMBTNWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19777A90)
+#define MOLEMOLE_UIHOLLOWCARDITEMBTNWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B1E9A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCardItemBtnWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 74318;
+	inline static constexpr unsigned int UIHollowCardItemBtnWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 64998;
 
 	class UIHollowCardItemBtnWidgetController___c__DisplayClass10_0 : public ::System::Object
 	{

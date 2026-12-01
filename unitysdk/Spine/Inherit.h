@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int Inherit_TypeDefinitionIndex = 32982;
+	inline static constexpr unsigned int Inherit_TypeDefinitionIndex = 33890;
 
 	enum class Inherit : ::System::Int32
 	{

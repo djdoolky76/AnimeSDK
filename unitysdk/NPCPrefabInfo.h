@@ -11,10 +11,10 @@ namespace NPCCrowd::Accessories { class NPCSlotAccessoryInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCPREFABINFO__CTOR_1_OFFSET UNITYSDK_OFFSET(0xE0DA0E0)
-#define NPCPREFABINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xE0D9DF0)
+#define NPCPREFABINFO__CTOR_1_OFFSET UNITYSDK_OFFSET(0x12A568D0)
+#define NPCPREFABINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x12A565E0)
 
-inline static constexpr unsigned int NPCPrefabInfo_TypeDefinitionIndex = 86013;
+inline static constexpr unsigned int NPCPrefabInfo_TypeDefinitionIndex = 51515;
 
 class NPCPrefabInfo : public ::System::Object
 {

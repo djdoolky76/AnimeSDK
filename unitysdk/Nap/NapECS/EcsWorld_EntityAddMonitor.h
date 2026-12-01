@@ -5,12 +5,12 @@
 namespace Nap::NapECS { class EcsEntity; }
 namespace Nap::NapECS { class EcsWorld_EntityComponentMaskMap; }
 
-#define NAP_NAPECS_ECSWORLD_ENTITYADDMONITOR_DISPOSE_OFFSET UNITYSDK_OFFSET(0x85FDB0)
-#define NAP_NAPECS_ECSWORLD_ENTITYADDMONITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x3657B0)
+#define NAP_NAPECS_ECSWORLD_ENTITYADDMONITOR_DISPOSE_OFFSET UNITYSDK_OFFSET(0x8DB7C0)
+#define NAP_NAPECS_ECSWORLD_ENTITYADDMONITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x38E580)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsWorld_EntityAddMonitor_TypeDefinitionIndex = 36020;
+	inline static constexpr unsigned int EcsWorld_EntityAddMonitor_TypeDefinitionIndex = 36901;
 
 	struct alignas(8) EcsWorld_EntityAddMonitor
 	{

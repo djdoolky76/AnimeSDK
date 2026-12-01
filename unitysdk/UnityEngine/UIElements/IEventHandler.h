@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int IEventHandler_TypeDefinitionIndex = 27533;
+	inline static constexpr unsigned int IEventHandler_TypeDefinitionIndex = 28427;
 
 	class IEventHandler
 	{

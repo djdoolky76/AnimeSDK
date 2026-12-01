@@ -6,7 +6,7 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int EventNode_1_TypeDefinitionIndex = 30707;
+	inline static constexpr unsigned int EventNode_1_TypeDefinitionIndex = 31170;
 
 	template <typename T>
 	class EventNode_1 : public ::FlowCanvas::Nodes::EventNode

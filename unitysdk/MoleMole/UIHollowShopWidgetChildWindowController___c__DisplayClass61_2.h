@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GEOMFHNEOID.h"
+#include "unitysdk/FFHCGJNJLBK.h"
 #include "unitysdk/System/Object.h"
 
 namespace UnityEngine { class Animation; }
@@ -9,28 +9,28 @@ namespace UnityEngine::Events { class UnityAction; }
 namespace UnityEngine::UI::Extension { class UIButtonBase; }
 namespace UnityEngine::UI::Extension { class UITabButton; }
 
-#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_2__CTOR_OFFSET UNITYSDK_OFFSET(0x18F2D380)
-#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_2__REALGOTOSHOP_B__0_OFFSET UNITYSDK_OFFSET(0x18F2D390)
-#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_2__REALGOTOSHOP_B__1_OFFSET UNITYSDK_OFFSET(0x18F2D640)
-#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_2__REALGOTOSHOP_B__2_OFFSET UNITYSDK_OFFSET(0x18F2D770)
-#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_2__REALGOTOSHOP_B__3_OFFSET UNITYSDK_OFFSET(0x18F2D480)
+#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1C64EF60)
+#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_2__REALGOTOSHOP_B__0_OFFSET UNITYSDK_OFFSET(0x1C64EF70)
+#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_2__REALGOTOSHOP_B__1_OFFSET UNITYSDK_OFFSET(0x1C64F220)
+#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_2__REALGOTOSHOP_B__2_OFFSET UNITYSDK_OFFSET(0x1C64F350)
+#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_2__REALGOTOSHOP_B__3_OFFSET UNITYSDK_OFFSET(0x1C64F060)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowShopWidgetChildWindowController___c__DisplayClass61_2_TypeDefinitionIndex = 61288;
+	inline static constexpr unsigned int UIHollowShopWidgetChildWindowController___c__DisplayClass61_2_TypeDefinitionIndex = 79262;
 
 	template <typename T1, typename T2>
 	class UIHollowShopWidgetChildWindowController___c__DisplayClass61_2 : public ::System::Object
 	{
 	public:
-		::UnityEngine::UI::Extension::UIButtonBase* realBtn; // 0x10
+		::System::Object* CS___8__locals2; // 0x10
 		::UnityEngine::Transform* tran; // 0x18
-		::UnityEngine::Animation* anim; // 0x20
-		::UnityEngine::UI::Extension::UITabButton* btn; // 0x28
-		::UnityEngine::Events::UnityAction* __9__3; // 0x30
-		::System::Object* CS___8__locals2; // 0x38
-		::GEOMFHNEOID currentPos; // 0x40
-		::System::Int32 cardIndex; // 0x44
+		::UnityEngine::Events::UnityAction* __9__3; // 0x20
+		::UnityEngine::Animation* anim; // 0x28
+		::UnityEngine::UI::Extension::UITabButton* btn; // 0x30
+		::UnityEngine::UI::Extension::UIButtonBase* realBtn; // 0x38
+		::System::Int32 cardIndex; // 0x40
+		::FFHCGJNJLBK currentPos; // 0x44
 
 		::System::Void _ctor()
 		{

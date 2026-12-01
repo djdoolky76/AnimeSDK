@@ -3,13 +3,13 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int Graph_UpdateMode_TypeDefinitionIndex = 30025;
+	inline static constexpr unsigned int Graph_UpdateMode_TypeDefinitionIndex = 30470;
 
 	enum class Graph_UpdateMode : ::System::Int32
 	{
-		FixedUpdate = 2,
-		Manual = 3,
 		LateUpdate = 1,
+		Manual = 3,
 		NormalUpdate = 0,
+		FixedUpdate = 2,
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RectTransform_Axis_TypeDefinitionIndex = 5417;
+	inline static constexpr unsigned int RectTransform_Axis_TypeDefinitionIndex = 5420;
 
 	enum class RectTransform_Axis : ::System::Int32
 	{

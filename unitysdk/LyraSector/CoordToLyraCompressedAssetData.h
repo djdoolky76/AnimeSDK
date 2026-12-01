@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define LYRASECTOR_COORDTOLYRACOMPRESSEDASSETDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C970570)
+#define LYRASECTOR_COORDTOLYRACOMPRESSEDASSETDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB71FE0)
 
 namespace LyraSector
 {
-	inline static constexpr unsigned int CoordToLyraCompressedAssetData_TypeDefinitionIndex = 26703;
+	inline static constexpr unsigned int CoordToLyraCompressedAssetData_TypeDefinitionIndex = 27219;
 
 	class CoordToLyraCompressedAssetData
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController_LightType_TypeDefinitionIndex = 80532;
+	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController_LightType_TypeDefinitionIndex = 82644;
 
 	enum class UIGeneralNewsBubbleRowWidgetController_LightType : ::System::Int32
 	{

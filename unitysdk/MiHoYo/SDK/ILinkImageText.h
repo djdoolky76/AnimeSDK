@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ILinkImageText_TypeDefinitionIndex = 19278;
+	inline static constexpr unsigned int ILinkImageText_TypeDefinitionIndex = 19850;
 
 	class ILinkImageText
 	{

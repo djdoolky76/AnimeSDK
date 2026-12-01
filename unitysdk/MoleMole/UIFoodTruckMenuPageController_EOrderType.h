@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFoodTruckMenuPageController_EOrderType_TypeDefinitionIndex = 75583;
+	inline static constexpr unsigned int UIFoodTruckMenuPageController_EOrderType_TypeDefinitionIndex = 65653;
 
 	enum class UIFoodTruckMenuPageController_EOrderType : ::System::Int32
 	{
-		Normal = 1,
 		McFirst = 2,
 		McDay = 3,
+		Normal = 1,
 	};
 }

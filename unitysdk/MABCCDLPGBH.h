@@ -1,0 +1,108 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ABKAOIHOEKP.h"
+#include "unitysdk/MoleMole/EntityHandle.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+#define MABCCDLPGBH_BALKFNOJPNJ_OFFSET UNITYSDK_OFFSET(0x15A5B2B0)
+#define MABCCDLPGBH_BFLKMOOPPLG_OFFSET UNITYSDK_OFFSET(0x15A5AD20)
+#define MABCCDLPGBH_BHAPLLKBAAE_OFFSET UNITYSDK_OFFSET(0x15A5B0F0)
+#define MABCCDLPGBH_CLIFMKJFCFO_OFFSET UNITYSDK_OFFSET(0x15A5B6B0)
+#define MABCCDLPGBH_FCMCFAJKCED_OFFSET UNITYSDK_OFFSET(0x15A5B370)
+#define MABCCDLPGBH_FKHFAJEMACH_OFFSET UNITYSDK_OFFSET(0x15A5B310)
+#define MABCCDLPGBH_IGBJPLONOJB_OFFSET UNITYSDK_OFFSET(0x15A5AD70)
+#define MABCCDLPGBH_KMBMNEEJDBH_OFFSET UNITYSDK_OFFSET(0x15A5B2A0)
+#define MABCCDLPGBH_MGCPPFPADCN_OFFSET UNITYSDK_OFFSET(0x15A5AA40)
+#define MABCCDLPGBH_MIBNHLDAFNC_OFFSET UNITYSDK_OFFSET(0x15A5A9D0)
+#define MABCCDLPGBH_NJLDKAAPCJM_OFFSET UNITYSDK_OFFSET(0x15A5B490)
+#define MABCCDLPGBH_NNOFHGCNPKE_OFFSET UNITYSDK_OFFSET(0x15A5B3E0)
+#define MABCCDLPGBH_OKFMGBMAPHA_OFFSET UNITYSDK_OFFSET(0x15A5ABD0)
+#define MABCCDLPGBH_PLDMOJNCIBF_OFFSET UNITYSDK_OFFSET(0x15A5B430)
+#define MABCCDLPGBH__CTOR_OFFSET UNITYSDK_OFFSET(0x15A5A9C0)
+
+inline static constexpr unsigned int MABCCDLPGBH_TypeDefinitionIndex = 62562;
+
+class MABCCDLPGBH : public ::System::Object
+{
+public:
+	::MoleMole::EntityHandle OACGFCIFMIA; // 0x10
+	::MoleMole::EntityHandle PMNLDKFNADM; // 0x20
+	::MoleMole::EntityHandle LCABFJDNBKK; // 0x30
+	::ABKAOIHOEKP PKDDLLHBNLB; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MABCCDLPGBH__CTOR_OFFSET))(this);
+	}
+
+	::MABCCDLPGBH* MIBNHLDAFNC(::MoleMole::EntityHandle GKLLGGAELNG)
+	{
+		return ((::MABCCDLPGBH*(*)(::PVOID, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + MABCCDLPGBH_MIBNHLDAFNC_OFFSET))(this, GKLLGGAELNG);
+	}
+
+	::System::Boolean MGCPPFPADCN(::UnityEngine::Vector3& LHCBBLIBCLL)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3&))((::PBYTE)hIl2Cpp + MABCCDLPGBH_MGCPPFPADCN_OFFSET))(this, LHCBBLIBCLL);
+	}
+
+	::System::Boolean BFLKMOOPPLG()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MABCCDLPGBH_BFLKMOOPPLG_OFFSET))(this);
+	}
+
+	::System::Void IGBJPLONOJB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MABCCDLPGBH_IGBJPLONOJB_OFFSET))(this);
+	}
+
+	::System::Void BHAPLLKBAAE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MABCCDLPGBH_BHAPLLKBAAE_OFFSET))(this);
+	}
+
+	::ABKAOIHOEKP KMBMNEEJDBH()
+	{
+		return ((::ABKAOIHOEKP(*)(::PVOID))((::PBYTE)hIl2Cpp + MABCCDLPGBH_KMBMNEEJDBH_OFFSET))(this);
+	}
+
+	::MABCCDLPGBH* BALKFNOJPNJ(::MoleMole::EntityHandle DEIAFNJEOPA)
+	{
+		return ((::MABCCDLPGBH*(*)(::PVOID, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + MABCCDLPGBH_BALKFNOJPNJ_OFFSET))(this, DEIAFNJEOPA);
+	}
+
+	::MoleMole::EntityHandle OKFMGBMAPHA()
+	{
+		return ((::MoleMole::EntityHandle(*)(::PVOID))((::PBYTE)hIl2Cpp + MABCCDLPGBH_OKFMGBMAPHA_OFFSET))(this);
+	}
+
+	::MABCCDLPGBH* FKHFAJEMACH(::MoleMole::EntityHandle JCAEFHNONBE)
+	{
+		return ((::MABCCDLPGBH*(*)(::PVOID, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + MABCCDLPGBH_FKHFAJEMACH_OFFSET))(this, JCAEFHNONBE);
+	}
+
+	static ::MABCCDLPGBH* FCMCFAJKCED()
+	{
+		return ((::MABCCDLPGBH*(*)())((::PBYTE)hIl2Cpp + MABCCDLPGBH_FCMCFAJKCED_OFFSET))();
+	}
+
+	::MABCCDLPGBH* NNOFHGCNPKE(::ABKAOIHOEKP MCLLHLDFDLP)
+	{
+		return ((::MABCCDLPGBH*(*)(::PVOID, ::ABKAOIHOEKP))((::PBYTE)hIl2Cpp + MABCCDLPGBH_NNOFHGCNPKE_OFFSET))(this, MCLLHLDFDLP);
+	}
+
+	::MABCCDLPGBH* PLDMOJNCIBF(::MoleMole::EntityHandle ODLNPKLEJEJ)
+	{
+		return ((::MABCCDLPGBH*(*)(::PVOID, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + MABCCDLPGBH_PLDMOJNCIBF_OFFSET))(this, ODLNPKLEJEJ);
+	}
+
+	::MoleMole::EntityHandle NJLDKAAPCJM()
+	{
+		return ((::MoleMole::EntityHandle(*)(::PVOID))((::PBYTE)hIl2Cpp + MABCCDLPGBH_NJLDKAAPCJM_OFFSET))(this);
+	}
+
+	::MoleMole::EntityHandle CLIFMKJFCFO()
+	{
+		return ((::MoleMole::EntityHandle(*)(::PVOID))((::PBYTE)hIl2Cpp + MABCCDLPGBH_CLIFMKJFCFO_OFFSET))(this);
+	}
+};

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int ISetKey_TypeDefinitionIndex = 39329;
+	inline static constexpr unsigned int ISetKey_TypeDefinitionIndex = 57230;
 
 	class ISetKey
 	{

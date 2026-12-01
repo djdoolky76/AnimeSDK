@@ -3,12 +3,12 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int InstantiateApiType_TypeDefinitionIndex = 8144;
+	inline static constexpr unsigned int InstantiateApiType_TypeDefinitionIndex = 8134;
 
 	enum class InstantiateApiType : ::System::Int32
 	{
-		Sync = 1,
-		None = 0,
 		Async = 2,
+		None = 0,
+		Sync = 1,
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TextureMappingOptions_TypeDefinitionIndex = 37876;
+	inline static constexpr unsigned int TextureMappingOptions_TypeDefinitionIndex = 38794;
 
 	enum class TextureMappingOptions : ::System::Int32
 	{

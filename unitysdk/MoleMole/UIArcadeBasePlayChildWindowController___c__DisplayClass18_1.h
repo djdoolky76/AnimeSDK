@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIARCADEBASEPLAYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__CREATEMINIGAMEWORLD_B__1_OFFSET UNITYSDK_OFFSET(0x19D30BD0)
-#define MOLEMOLE_UIARCADEBASEPLAYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19D30BC0)
+#define MOLEMOLE_UIARCADEBASEPLAYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__CREATEMINIGAMEWORLD_B__1_OFFSET UNITYSDK_OFFSET(0x1CA53B30)
+#define MOLEMOLE_UIARCADEBASEPLAYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA53B20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadeBasePlayChildWindowController___c__DisplayClass18_1_TypeDefinitionIndex = 47397;
+	inline static constexpr unsigned int UIArcadeBasePlayChildWindowController___c__DisplayClass18_1_TypeDefinitionIndex = 70507;
 
 	template <typename T>
 	class UIArcadeBasePlayChildWindowController___c__DisplayClass18_1 : public ::System::Object
 	{
 	public:
 		::System::Object* CS___8__locals1; // 0x10
-		::System::Boolean isMultiPlayer; // 0x18
-		::System::Boolean isSinglePlayerMultipleMode; // 0x19
+		::System::Boolean isSinglePlayerMultipleMode; // 0x18
+		::System::Boolean isMultiPlayer; // 0x19
 
 		::System::Void _ctor()
 		{

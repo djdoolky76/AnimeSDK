@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController_IconPair_TypeDefinitionIndex = 80541;
+	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController_IconPair_TypeDefinitionIndex = 82628;
 
 	struct alignas(8) UIGeneralNewsBubbleRowWidgetController_IconPair
 	{

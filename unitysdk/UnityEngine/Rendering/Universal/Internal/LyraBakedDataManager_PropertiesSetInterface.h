@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int LyraBakedDataManager_PropertiesSetInterface_TypeDefinitionIndex = 26736;
+	inline static constexpr unsigned int LyraBakedDataManager_PropertiesSetInterface_TypeDefinitionIndex = 27287;
 
 	class LyraBakedDataManager_PropertiesSetInterface
 	{

@@ -5,7 +5,7 @@
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int ArchetypeComponentData_1_DisposeJob_TypeDefinitionIndex = 36401;
+	inline static constexpr unsigned int ArchetypeComponentData_1_DisposeJob_TypeDefinitionIndex = 37319;
 
 	template <typename T>
 	struct alignas(8) ArchetypeComponentData_1_DisposeJob

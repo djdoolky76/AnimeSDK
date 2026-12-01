@@ -4,10 +4,10 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/Foundation/AssetRequestHandle.h"
 
-class BOOAPJIDGLO;
-class CMLEOMMLODC;
-class DCKOIEAAEDL;
-class MLPGEJOFJBL;
+class CGHEEKEEDNI;
+class HEGCBOMCPHA;
+class JCHMBNHPMLD;
+class OIMNJGPKBKJ;
 namespace System { class Action; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
@@ -15,45 +15,45 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_ANELNDIHOFN_OFFSET UNITYSDK_OFFSET(0x130DFFF0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_CPDFCDONECK_OFFSET UNITYSDK_OFFSET(0x130DF770)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_DGMLFELCAIO_OFFSET UNITYSDK_OFFSET(0x130DFEE0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_FBCCBMGGKFJ_OFFSET UNITYSDK_OFFSET(0x130DF9A0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_GCMAHCACHFD_OFFSET UNITYSDK_OFFSET(0x130DE540)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_GPANFOGIIEN_OFFSET UNITYSDK_OFFSET(0x130DF420)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_HCMHNNOPPNC_OFFSET UNITYSDK_OFFSET(0x130DF530)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_JPHOLHGCLIK_OFFSET UNITYSDK_OFFSET(0x130DE7E0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_KDAPPHIFMIC_OFFSET UNITYSDK_OFFSET(0x130DFC40)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_MNABKFFGLNN_OFFSET UNITYSDK_OFFSET(0x130DF090)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_PDGEKFAPEFB_OFFSET UNITYSDK_OFFSET(0x130DE2A0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_RESET_OFFSET UNITYSDK_OFFSET(0x130DDE10)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x130DE090)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_BDCJIMJLFGC_OFFSET UNITYSDK_OFFSET(0x1C2ED350)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_BPABFIKNAMI_OFFSET UNITYSDK_OFFSET(0x1C2EE250)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_DCNCIILLINI_OFFSET UNITYSDK_OFFSET(0x1C2EDC00)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_DHKBFODKDOB_OFFSET UNITYSDK_OFFSET(0x1C2EE480)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_DNIPOGDALIA_OFFSET UNITYSDK_OFFSET(0x1C2EE8C0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_FBEHDHDNJCB_OFFSET UNITYSDK_OFFSET(0x1C2EE720)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_HDCBIGEAAOH_OFFSET UNITYSDK_OFFSET(0x1C2ED110)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_JDLOOHNGBFO_OFFSET UNITYSDK_OFFSET(0x1C2EDEA0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_JGFIPEODMAJ_OFFSET UNITYSDK_OFFSET(0x1C2EEC50)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_JOMELIGLOEC_OFFSET UNITYSDK_OFFSET(0x1C2EE830)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_OALFCBHCICA_OFFSET UNITYSDK_OFFSET(0x1C2EE140)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_RESET_OFFSET UNITYSDK_OFFSET(0x1C2ECC80)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C2ECF00)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int HollowChessboardEntityConfigManager_TypeDefinitionIndex = 68707;
+	inline static constexpr unsigned int HollowChessboardEntityConfigManager_TypeDefinitionIndex = 96467;
 
 	class HollowChessboardEntityConfigManager : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MLPGEJOFJBL*>** StaticGet_ADBKEIHJHOI()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::JCHMBNHPMLD*>** StaticGet_JIGKHNMKMEK()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MLPGEJOFJBL*>**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager_TypeDefinitionIndex)->GetStaticField(0x34A80);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::JCHMBNHPMLD*>**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager_TypeDefinitionIndex)->GetStaticField(0x37090);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::CMLEOMMLODC*>** StaticGet_NOGPMAGBBAM()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::OIMNJGPKBKJ*>** StaticGet_IHHHHLGNNII()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::CMLEOMMLODC*>**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager_TypeDefinitionIndex)->GetStaticField(0x34A88);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::OIMNJGPKBKJ*>**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager_TypeDefinitionIndex)->GetStaticField(0x37098);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::DCKOIEAAEDL*>** StaticGet_FFEJEANEBJL()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::HEGCBOMCPHA*>** StaticGet_LCAOLEDFPGH()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::DCKOIEAAEDL*>**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager_TypeDefinitionIndex)->GetStaticField(0x34A90);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::HEGCBOMCPHA*>**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager_TypeDefinitionIndex)->GetStaticField(0x370A0);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::BOOAPJIDGLO*>** StaticGet_HEBNCPHNFKM()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::CGHEEKEEDNI*>** StaticGet_JCJHGMBIOMF()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::BOOAPJIDGLO*>**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager_TypeDefinitionIndex)->GetStaticField(0x34A98);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::CGHEEKEEDNI*>**)Il2CppClass::FromTypeDefinitionIndex(HollowChessboardEntityConfigManager_TypeDefinitionIndex)->GetStaticField(0x370A8);
 		}
-		// static const ::System::String* PLFAHADDDBM; // 0x0
-		// static const ::System::String* EBMPFOLPJAH; // 0x0
+		// static const ::System::String* PKNPFAEGCNB; // 0x0
+		// static const ::System::String* BIPEOGJNLAI; // 0x0
 
 		static ::System::Void _cctor()
 		{
@@ -65,59 +65,59 @@ namespace MoleMole::HollowChessboard
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_RESET_OFFSET))();
 		}
 
-		static ::BOOAPJIDGLO* PDGEKFAPEFB(::System::Int32 NMFFKCDMAMC)
+		static ::System::Collections::Generic::List_1<::JCHMBNHPMLD*>* HDCBIGEAAOH()
 		{
-			return ((::BOOAPJIDGLO*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_PDGEKFAPEFB_OFFSET))(NMFFKCDMAMC);
+			return ((::System::Collections::Generic::List_1<::JCHMBNHPMLD*>*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_HDCBIGEAAOH_OFFSET))();
 		}
 
-		static ::CMLEOMMLODC* GCMAHCACHFD(::System::Int32 NMFFKCDMAMC)
+		static ::System::Boolean BDCJIMJLFGC(::Foundation::AssetPath NKIOEOEEBLF, ::Foundation::AssetRequestHandle& BKEJKCDFKHE)
 		{
-			return ((::CMLEOMMLODC*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_GCMAHCACHFD_OFFSET))(NMFFKCDMAMC);
+			return ((::System::Boolean(*)(::Foundation::AssetPath, ::Foundation::AssetRequestHandle&))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_BDCJIMJLFGC_OFFSET))(NKIOEOEEBLF, BKEJKCDFKHE);
 		}
 
-		static ::System::Boolean JPHOLHGCLIK(::Foundation::AssetPath PJNJFACFJHP, ::Foundation::AssetRequestHandle& FCEIKAIDHPM)
+		static ::HEGCBOMCPHA* DCNCIILLINI(::System::Int32 PNIBDLLBEFK)
 		{
-			return ((::System::Boolean(*)(::Foundation::AssetPath, ::Foundation::AssetRequestHandle&))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_JPHOLHGCLIK_OFFSET))(PJNJFACFJHP, FCEIKAIDHPM);
+			return ((::HEGCBOMCPHA*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_DCNCIILLINI_OFFSET))(PNIBDLLBEFK);
 		}
 
-		static ::System::Void MNABKFFGLNN()
+		static ::CGHEEKEEDNI* JDLOOHNGBFO(::System::Int32 PNIBDLLBEFK)
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_MNABKFFGLNN_OFFSET))();
+			return ((::CGHEEKEEDNI*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_JDLOOHNGBFO_OFFSET))(PNIBDLLBEFK);
 		}
 
-		static ::System::Collections::Generic::List_1<::BOOAPJIDGLO*>* HCMHNNOPPNC()
+		static ::System::Void OALFCBHCICA(::System::Single CMAMOLLCAJB, ::System::Action_1<::System::Single>* HACCGEHBGIM, ::System::Action_1<::System::String*>* PFMDDKMKGOI, ::System::String* BEPHKLCCNAF)
 		{
-			return ((::System::Collections::Generic::List_1<::BOOAPJIDGLO*>*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_HCMHNNOPPNC_OFFSET))();
+			return ((::System::Void(*)(::System::Single, ::System::Action_1<::System::Single>*, ::System::Action_1<::System::String*>*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_OALFCBHCICA_OFFSET))(CMAMOLLCAJB, HACCGEHBGIM, PFMDDKMKGOI, BEPHKLCCNAF);
 		}
 
-		static ::System::Void CPDFCDONECK(::System::Boolean GHOLINNCJCE, ::System::Action* IBNICCGMILF)
+		static ::JCHMBNHPMLD* DHKBFODKDOB(::System::Int32 PNIBDLLBEFK)
 		{
-			return ((::System::Void(*)(::System::Boolean, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_CPDFCDONECK_OFFSET))(GHOLINNCJCE, IBNICCGMILF);
+			return ((::JCHMBNHPMLD*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_DHKBFODKDOB_OFFSET))(PNIBDLLBEFK);
 		}
 
-		static ::MLPGEJOFJBL* FBCCBMGGKFJ(::System::Int32 NMFFKCDMAMC)
+		static ::Il2CppArray<::Foundation::AssetPath>* FBEHDHDNJCB()
 		{
-			return ((::MLPGEJOFJBL*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_FBCCBMGGKFJ_OFFSET))(NMFFKCDMAMC);
+			return ((::Il2CppArray<::Foundation::AssetPath>*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_FBEHDHDNJCB_OFFSET))();
 		}
 
-		static ::DCKOIEAAEDL* KDAPPHIFMIC(::System::Int32 NMFFKCDMAMC)
+		static ::System::Collections::IEnumerator* JOMELIGLOEC(::System::Single CMAMOLLCAJB, ::System::Action_1<::System::Single>* HACCGEHBGIM)
 		{
-			return ((::DCKOIEAAEDL*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_KDAPPHIFMIC_OFFSET))(NMFFKCDMAMC);
+			return ((::System::Collections::IEnumerator*(*)(::System::Single, ::System::Action_1<::System::Single>*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_JOMELIGLOEC_OFFSET))(CMAMOLLCAJB, HACCGEHBGIM);
 		}
 
-		static ::System::Void DGMLFELCAIO(::System::Single HBFKHANEEND, ::System::Action_1<::System::Single>* JOLIEKHCGDJ, ::System::Action_1<::System::String*>* MGAKJHJAGJI, ::System::String* GDGGMIJHAJJ)
+		static ::System::Void BPABFIKNAMI(::System::Boolean JJFLDBGACAE, ::System::Action* CJOMFDLAFLI)
 		{
-			return ((::System::Void(*)(::System::Single, ::System::Action_1<::System::Single>*, ::System::Action_1<::System::String*>*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_DGMLFELCAIO_OFFSET))(HBFKHANEEND, JOLIEKHCGDJ, MGAKJHJAGJI, GDGGMIJHAJJ);
+			return ((::System::Void(*)(::System::Boolean, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_BPABFIKNAMI_OFFSET))(JJFLDBGACAE, CJOMFDLAFLI);
 		}
 
-		static ::System::Collections::IEnumerator* ANELNDIHOFN(::System::Single HBFKHANEEND, ::System::Action_1<::System::Single>* JOLIEKHCGDJ)
+		static ::System::Void DNIPOGDALIA()
 		{
-			return ((::System::Collections::IEnumerator*(*)(::System::Single, ::System::Action_1<::System::Single>*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_ANELNDIHOFN_OFFSET))(HBFKHANEEND, JOLIEKHCGDJ);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_DNIPOGDALIA_OFFSET))();
 		}
 
-		static ::Il2CppArray<::Foundation::AssetPath>* GPANFOGIIEN()
+		static ::OIMNJGPKBKJ* JGFIPEODMAJ(::System::Int32 PNIBDLLBEFK)
 		{
-			return ((::Il2CppArray<::Foundation::AssetPath>*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_GPANFOGIIEN_OFFSET))();
+			return ((::OIMNJGPKBKJ*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCHESSBOARDENTITYCONFIGMANAGER_JGFIPEODMAJ_OFFSET))(PNIBDLLBEFK);
 		}
 	};
 }

@@ -1,0 +1,100 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LLJPPKIGDCN.h"
+#include "unitysdk/FlexBuffers/FlxMap.h"
+#include "unitysdk/FlexBuffers/FlxValue.h"
+
+class DLDPEBOMLKJ;
+class EEDKBBELBEL;
+class HHFJBIHLFKG;
+class LODKMMPEDHL;
+class MCMCOLAGFFI;
+class OGINGNBBIHJ;
+namespace MoleMole::Config { class DynamicFloat; }
+namespace MoleMole::Config { class DynamicInt; }
+namespace System { class Object; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define DJHMPBCOAOP_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0x17071B50)
+#define DJHMPBCOAOP_EKOKEINNKMF_OFFSET UNITYSDK_OFFSET(0x17071AD0)
+#define DJHMPBCOAOP_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x170717E0)
+#define DJHMPBCOAOP_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x17071780)
+#define DJHMPBCOAOP_FROMFLX_OFFSET UNITYSDK_OFFSET(0x17071C60)
+#define DJHMPBCOAOP_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x17071CE0)
+#define DJHMPBCOAOP_IDJNBBKJLLG_OFFSET UNITYSDK_OFFSET(0x170723A0)
+#define DJHMPBCOAOP_IHNGLGGEJPP_OFFSET UNITYSDK_OFFSET(0x17071C50)
+#define DJHMPBCOAOP_OIFOOHMPOKJ_OFFSET UNITYSDK_OFFSET(0x170716E0)
+#define DJHMPBCOAOP_PFPIAAPBPFL_OFFSET UNITYSDK_OFFSET(0x17072500)
+#define DJHMPBCOAOP_PLOOHEBPPKH_OFFSET UNITYSDK_OFFSET(0x170721F0)
+#define DJHMPBCOAOP__CTOR_OFFSET UNITYSDK_OFFSET(0x170721E0)
+
+inline static constexpr unsigned int DJHMPBCOAOP_TypeDefinitionIndex = 71046;
+
+class DJHMPBCOAOP : public ::LLJPPKIGDCN
+{
+public:
+	::MoleMole::Config::DynamicInt* LHHMKAFLDFG; // 0x20
+	::System::Collections::Generic::List_1<::MCMCOLAGFFI*>* BMIDKFMMPAA; // 0x28
+	::MoleMole::Config::DynamicFloat* DDJGHPPCOOF; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DJHMPBCOAOP__CTOR_OFFSET))(this);
+	}
+
+	::HHFJBIHLFKG* OIFOOHMPOKJ(::OGINGNBBIHJ* LFHJOJHLNCF, ::EEDKBBELBEL* FEDKEGKPIPC, ::DLDPEBOMLKJ* BENPLKKMLGC)
+	{
+		return ((::HHFJBIHLFKG*(*)(::PVOID, ::OGINGNBBIHJ*, ::EEDKBBELBEL*, ::DLDPEBOMLKJ*))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_OIFOOHMPOKJ_OFFSET))(this, LFHJOJHLNCF, FEDKEGKPIPC, BENPLKKMLGC);
+	}
+
+	::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+	}
+
+	::System::Void EKOKEINNKMF(::System::Action_1<::System::Object*>* FBOBPCBMJCP)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Action_1<::System::Object*>*))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_EKOKEINNKMF_OFFSET))(this, FBOBPCBMJCP);
+	}
+
+	::LLJPPKIGDCN* DFKGBHLNJNB()
+	{
+		return ((::LLJPPKIGDCN*(*)(::PVOID))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_DFKGBHLNJNB_OFFSET))(this);
+	}
+
+	::System::Int32 IHNGLGGEJPP()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_IHNGLGGEJPP_OFFSET))(this);
+	}
+
+	::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_FROMFLX_OFFSET))(this, HJONGEBNAHE);
+	}
+
+	::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
+	}
+
+	static ::DJHMPBCOAOP* PLOOHEBPPKH(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::DJHMPBCOAOP*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_PLOOHEBPPKH_OFFSET))(EIPIDIJDGME, GNAOALKJCNK);
+	}
+
+	static ::DJHMPBCOAOP* IDJNBBKJLLG(::FlexBuffers::FlxValue HJONGEBNAHE)
+	{
+		return ((::DJHMPBCOAOP*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_IDJNBBKJLLG_OFFSET))(HJONGEBNAHE);
+	}
+
+	::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+	}
+
+	::HHFJBIHLFKG* PFPIAAPBPFL(::OGINGNBBIHJ* JHCNJMPAMGC, ::EEDKBBELBEL* HKHKMBJKEBI, ::DLDPEBOMLKJ* JCDFFNBNOJL)
+	{
+		return ((::HHFJBIHLFKG*(*)(::PVOID, ::OGINGNBBIHJ*, ::EEDKBBELBEL*, ::DLDPEBOMLKJ*))((::PBYTE)hIl2Cpp + DJHMPBCOAOP_PFPIAAPBPFL_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
+	}
+};

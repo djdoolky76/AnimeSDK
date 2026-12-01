@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLOWCANVAS_NODES_INTEGERNOTEQUAL_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D4756E0)
-#define FLOWCANVAS_NODES_INTEGERNOTEQUAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4756F0)
+#define FLOWCANVAS_NODES_INTEGERNOTEQUAL_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F4BE5C0)
+#define FLOWCANVAS_NODES_INTEGERNOTEQUAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4BE5D0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int IntegerNotEqual_TypeDefinitionIndex = 29191;
+	inline static constexpr unsigned int IntegerNotEqual_TypeDefinitionIndex = 30266;
 
 	class IntegerNotEqual
 	{

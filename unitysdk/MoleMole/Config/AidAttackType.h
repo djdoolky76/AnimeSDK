@@ -3,18 +3,18 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AidAttackType_TypeDefinitionIndex = 76084;
+	inline static constexpr unsigned int AidAttackType_TypeDefinitionIndex = 73504;
 
 	enum class AidAttackType : ::System::Int32
 	{
-		CommonAid = 0,
-		ChainAid = 6,
-		BeHitAid = 5,
-		PowerStruggleAid = 8,
 		ParryAid = 1,
-		NoEnergyPerfectSwitchAid = 4,
 		AssaultAid = 2,
+		ChainAid = 6,
 		ZenkovPyroisBlinkAid = 7,
+		NoEnergyPerfectSwitchAid = 4,
+		CommonAid = 0,
+		PowerStruggleAid = 8,
+		BeHitAid = 5,
 		EvadeAid = 3,
 	};
 }

@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace SGF::SEvent
 {
-	inline static constexpr unsigned int DelegateChain_2___c_TypeDefinitionIndex = 8392;
+	inline static constexpr unsigned int DelegateChain_2___c_TypeDefinitionIndex = 8287;
 
 	template <typename T1, typename T2>
 	class DelegateChain_2___c : public ::System::Object

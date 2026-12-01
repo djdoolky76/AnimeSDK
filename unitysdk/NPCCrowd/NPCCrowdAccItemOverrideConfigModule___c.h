@@ -9,29 +9,29 @@ namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class TextAsset; }
 
-#define NPCCROWD_NPCCROWDACCITEMOVERRIDECONFIGMODULE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x105FB2B0)
-#define NPCCROWD_NPCCROWDACCITEMOVERRIDECONFIGMODULE___C__CREATEOP_B__1_0_OFFSET UNITYSDK_OFFSET(0x105FB300)
-#define NPCCROWD_NPCCROWDACCITEMOVERRIDECONFIGMODULE___C__CREATEOP_B__1_1_OFFSET UNITYSDK_OFFSET(0x105FB440)
-#define NPCCROWD_NPCCROWDACCITEMOVERRIDECONFIGMODULE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x105FB2F0)
+#define NPCCROWD_NPCCROWDACCITEMOVERRIDECONFIGMODULE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x120C0930)
+#define NPCCROWD_NPCCROWDACCITEMOVERRIDECONFIGMODULE___C__CREATEOP_B__1_0_OFFSET UNITYSDK_OFFSET(0x120C0980)
+#define NPCCROWD_NPCCROWDACCITEMOVERRIDECONFIGMODULE___C__CREATEOP_B__1_1_OFFSET UNITYSDK_OFFSET(0x120C0AC0)
+#define NPCCROWD_NPCCROWDACCITEMOVERRIDECONFIGMODULE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x120C0970)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdAccItemOverrideConfigModule___c_TypeDefinitionIndex = 61975;
+	inline static constexpr unsigned int NPCCrowdAccItemOverrideConfigModule___c_TypeDefinitionIndex = 55758;
 
 	class NPCCrowdAccItemOverrideConfigModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAccItemOverrideConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x457A0);
-		}
 		static ::System::Func_2<::UnityEngine::TextAsset*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::NPCCrowdMaterialOverrideParamsInfo*>*>** StaticGet___9__1_1()
 		{
-			return (::System::Func_2<::UnityEngine::TextAsset*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::NPCCrowdMaterialOverrideParamsInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAccItemOverrideConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x457A8);
+			return (::System::Func_2<::UnityEngine::TextAsset*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::NPCCrowdMaterialOverrideParamsInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAccItemOverrideConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x45580);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAccItemOverrideConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x45588);
 		}
 		static ::System::Func_1<::Foundation::AssetLoadTask::AssetLoadTask_1<::System::Collections::Generic::Dictionary_2<::System::Int32, ::NPCCrowdMaterialOverrideParamsInfo*>*>*>** StaticGet___9__1_0()
 		{
-			return (::System::Func_1<::Foundation::AssetLoadTask::AssetLoadTask_1<::System::Collections::Generic::Dictionary_2<::System::Int32, ::NPCCrowdMaterialOverrideParamsInfo*>*>*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAccItemOverrideConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x457B0);
+			return (::System::Func_1<::Foundation::AssetLoadTask::AssetLoadTask_1<::System::Collections::Generic::Dictionary_2<::System::Int32, ::NPCCrowdMaterialOverrideParamsInfo*>*>*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAccItemOverrideConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x45590);
 		}
 
 		static ::System::Void _cctor()

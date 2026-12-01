@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICCLOUDV2CONFIG_VOLUMETRICCLOUDPERFORMANCEPROFILE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF94ED0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICCLOUDV2CONFIG_VOLUMETRICCLOUDPERFORMANCEPROFILE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3F6780)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VolumetricCloudV2Config_VolumetricCloudPerformanceProfile_TypeDefinitionIndex = 26424;
+	inline static constexpr unsigned int VolumetricCloudV2Config_VolumetricCloudPerformanceProfile_TypeDefinitionIndex = 27201;
 
 	class VolumetricCloudV2Config_VolumetricCloudPerformanceProfile : public ::System::Object
 	{

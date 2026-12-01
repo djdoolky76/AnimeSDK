@@ -6,12 +6,12 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/PipelineCamera/WorldBasicCameraData.h"
 
-#define PIPELINECAMERA_WORLDBASICCAMERADELTADATA_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x967260)
-#define PIPELINECAMERA_WORLDBASICCAMERADELTADATA_UPDATE_OFFSET UNITYSDK_OFFSET(0x9672C0)
+#define PIPELINECAMERA_WORLDBASICCAMERADELTADATA_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x9EB070)
+#define PIPELINECAMERA_WORLDBASICCAMERADELTADATA_UPDATE_OFFSET UNITYSDK_OFFSET(0x9EB0D0)
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int WorldBasicCameraDeltaData_TypeDefinitionIndex = 36265;
+	inline static constexpr unsigned int WorldBasicCameraDeltaData_TypeDefinitionIndex = 37182;
 
 	struct alignas(8) WorldBasicCameraDeltaData
 	{

@@ -4,12 +4,12 @@
 #include "unitysdk/StateTreeCore/StateTreeExecutionContext.h"
 #include "unitysdk/UnrealTypes/FReadOnlyStructView.h"
 
-#define STATETREEGAMEPLAY_VIRTUALPROXY_STATETREECOMMONCONDITIONBASE_TESTCONDITION_OFFSET UNITYSDK_OFFSET(0x194CA820)
-#define STATETREEGAMEPLAY_VIRTUALPROXY_STATETREECOMMONCONDITIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x194CA8C0)
+#define STATETREEGAMEPLAY_VIRTUALPROXY_STATETREECOMMONCONDITIONBASE_TESTCONDITION_OFFSET UNITYSDK_OFFSET(0x187ACB10)
+#define STATETREEGAMEPLAY_VIRTUALPROXY_STATETREECOMMONCONDITIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x187ACBB0)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int VirtualProxy_StateTreeCommonConditionBase_TypeDefinitionIndex = 48861;
+	inline static constexpr unsigned int VirtualProxy_StateTreeCommonConditionBase_TypeDefinitionIndex = 70576;
 
 	class VirtualProxy_StateTreeCommonConditionBase : public ::StateTreeCore::VirtualProxy_StateTreeConditionBase
 	{

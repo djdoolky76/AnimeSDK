@@ -9,7 +9,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int BatchRendererCullingOutput_TypeDefinitionIndex = 6241;
+	inline static constexpr unsigned int BatchRendererCullingOutput_TypeDefinitionIndex = 6244;
 
 	struct alignas(8) BatchRendererCullingOutput
 	{

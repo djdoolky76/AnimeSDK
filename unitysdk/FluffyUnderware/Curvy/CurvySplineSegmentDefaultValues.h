@@ -3,22 +3,22 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLUFFYUNDERWARE_CURVY_CURVYSPLINESEGMENTDEFAULTVALUES__CCTOR_OFFSET UNITYSDK_OFFSET(0x2006DC20)
+#define FLUFFYUNDERWARE_CURVY_CURVYSPLINESEGMENTDEFAULTVALUES__CCTOR_OFFSET UNITYSDK_OFFSET(0x217EB310)
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvySplineSegmentDefaultValues_TypeDefinitionIndex = 37540;
+	inline static constexpr unsigned int CurvySplineSegmentDefaultValues_TypeDefinitionIndex = 38427;
 
 	class CurvySplineSegmentDefaultValues : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Vector3* StaticGet_HandleOut()
 		{
-			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(CurvySplineSegmentDefaultValues_TypeDefinitionIndex)->GetStaticField(0x9880);
+			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(CurvySplineSegmentDefaultValues_TypeDefinitionIndex)->GetStaticField(0x9F00);
 		}
 		static ::UnityEngine::Vector3* StaticGet_HandleIn()
 		{
-			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(CurvySplineSegmentDefaultValues_TypeDefinitionIndex)->GetStaticField(0x988C);
+			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(CurvySplineSegmentDefaultValues_TypeDefinitionIndex)->GetStaticField(0x9F0C);
 		}
 		// static const ::FluffyUnderware::Curvy::CurvyOrientationSwirl Swirl = 0x0; // 0x0
 		// static const ::System::Boolean SynchronizeTCB = 0x1; // 0x0

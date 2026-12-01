@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Text { class Encoding; }
 
-#define SYSTEM_NET_WEBUTILITY_URLDECODER_ADDBYTE_OFFSET UNITYSDK_OFFSET(0x1EC58F90)
-#define SYSTEM_NET_WEBUTILITY_URLDECODER_ADDCHAR_OFFSET UNITYSDK_OFFSET(0x1EC58EF0)
-#define SYSTEM_NET_WEBUTILITY_URLDECODER_FLUSHBYTES_OFFSET UNITYSDK_OFFSET(0x1EC58E40)
-#define SYSTEM_NET_WEBUTILITY_URLDECODER_GETSTRING_OFFSET UNITYSDK_OFFSET(0x1EC59020)
-#define SYSTEM_NET_WEBUTILITY_URLDECODER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC58EA0)
+#define SYSTEM_NET_WEBUTILITY_URLDECODER_ADDBYTE_OFFSET UNITYSDK_OFFSET(0x203BA770)
+#define SYSTEM_NET_WEBUTILITY_URLDECODER_ADDCHAR_OFFSET UNITYSDK_OFFSET(0x203BA6D0)
+#define SYSTEM_NET_WEBUTILITY_URLDECODER_FLUSHBYTES_OFFSET UNITYSDK_OFFSET(0x203BA620)
+#define SYSTEM_NET_WEBUTILITY_URLDECODER_GETSTRING_OFFSET UNITYSDK_OFFSET(0x203BA800)
+#define SYSTEM_NET_WEBUTILITY_URLDECODER__CTOR_OFFSET UNITYSDK_OFFSET(0x203BA680)
 
 namespace System::Net
 {
@@ -19,11 +19,11 @@ namespace System::Net
 	{
 	public:
 		::System::Text::Encoding* _encoding; // 0x10
-		::Il2CppArray<::System::Char>* _charBuffer; // 0x18
-		::Il2CppArray<::System::Byte>* _byteBuffer; // 0x20
-		::System::Int32 _numBytes; // 0x28
+		::Il2CppArray<::System::Byte>* _byteBuffer; // 0x18
+		::Il2CppArray<::System::Char>* _charBuffer; // 0x20
+		::System::Int32 _numChars; // 0x28
 		::System::Int32 _bufferSize; // 0x2C
-		::System::Int32 _numChars; // 0x30
+		::System::Int32 _numBytes; // 0x30
 
 		::System::Void _ctor(::System::Int32 bufferSize, ::System::Text::Encoding* encoding)
 		{

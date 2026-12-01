@@ -5,7 +5,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Lerped_2_TypeDefinitionIndex = 8960;
+	inline static constexpr unsigned int Lerped_2_TypeDefinitionIndex = 8828;
 
 	template <typename T1, typename T2>
 	struct alignas(8) Lerped_2

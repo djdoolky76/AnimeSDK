@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class JJPDGONFBFB;
+class KGGMHEAKABP;
 namespace MoleMole { class UIPhotoWallSwitchPopWindowController; }
 
-#define MOLEMOLE_UIPHOTOWALLSWITCHPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17D69940)
-#define MOLEMOLE_UIPHOTOWALLSWITCHPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__ONCLICKDELCALLBACK_B__1_OFFSET UNITYSDK_OFFSET(0x17D69A80)
-#define MOLEMOLE_UIPHOTOWALLSWITCHPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__ONCLICKDELCALLBACK_G__ONDEL_0_OFFSET UNITYSDK_OFFSET(0x17D69950)
+#define MOLEMOLE_UIPHOTOWALLSWITCHPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A279300)
+#define MOLEMOLE_UIPHOTOWALLSWITCHPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__ONCLICKDELCALLBACK_B__1_OFFSET UNITYSDK_OFFSET(0x1A279440)
+#define MOLEMOLE_UIPHOTOWALLSWITCHPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__ONCLICKDELCALLBACK_G__ONDEL_0_OFFSET UNITYSDK_OFFSET(0x1A279310)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPhotoWallSwitchPopWindowController___c__DisplayClass18_0_TypeDefinitionIndex = 84744;
+	inline static constexpr unsigned int UIPhotoWallSwitchPopWindowController___c__DisplayClass18_0_TypeDefinitionIndex = 69074;
 
 	class UIPhotoWallSwitchPopWindowController___c__DisplayClass18_0 : public ::System::Object
 	{
 	public:
-		::JJPDGONFBFB* data; // 0x10
-		::MoleMole::UIPhotoWallSwitchPopWindowController* __4__this; // 0x18
+		::MoleMole::UIPhotoWallSwitchPopWindowController* __4__this; // 0x10
+		::KGGMHEAKABP* data; // 0x18
 
 		::System::Void _ctor()
 		{

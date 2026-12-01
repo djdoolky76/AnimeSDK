@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_VFX_VFXEXPRESSIONMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x2006A1F0)
+#define UNITYENGINE_VFX_VFXEXPRESSIONMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x217E7CA0)
 
 namespace UnityEngine::VFX
 {
-	inline static constexpr unsigned int VFXExpressionMesh_TypeDefinitionIndex = 95430;
+	inline static constexpr unsigned int VFXExpressionMesh_TypeDefinitionIndex = 99325;
 
 	class VFXExpressionMesh : public ::System::Object
 	{

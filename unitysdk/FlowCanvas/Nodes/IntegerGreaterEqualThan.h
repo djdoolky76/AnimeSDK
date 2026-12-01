@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLOWCANVAS_NODES_INTEGERGREATEREQUALTHAN_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E9C7970)
-#define FLOWCANVAS_NODES_INTEGERGREATEREQUALTHAN__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C7980)
+#define FLOWCANVAS_NODES_INTEGERGREATEREQUALTHAN_INVOKE_OFFSET UNITYSDK_OFFSET(0x200F7390)
+#define FLOWCANVAS_NODES_INTEGERGREATEREQUALTHAN__CTOR_OFFSET UNITYSDK_OFFSET(0x200F73A0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int IntegerGreaterEqualThan_TypeDefinitionIndex = 29676;
+	inline static constexpr unsigned int IntegerGreaterEqualThan_TypeDefinitionIndex = 30728;
 
 	class IntegerGreaterEqualThan
 	{

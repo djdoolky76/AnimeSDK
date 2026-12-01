@@ -5,7 +5,7 @@
 
 namespace UnityEngine::NAP::Rendering
 {
-	inline static constexpr unsigned int PrepareLightingDataParameter_TypeDefinitionIndex = 6144;
+	inline static constexpr unsigned int PrepareLightingDataParameter_TypeDefinitionIndex = 6147;
 
 	struct alignas(4) PrepareLightingDataParameter
 	{

@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::Math
 {
-	inline static constexpr unsigned int FloatComparison_Operation_TypeDefinitionIndex = 33840;
+	inline static constexpr unsigned int FloatComparison_Operation_TypeDefinitionIndex = 34748;
 
 	enum class FloatComparison_Operation : ::System::Int32
 	{

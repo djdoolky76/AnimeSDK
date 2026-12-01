@@ -9,7 +9,7 @@ namespace System { class Type; }
 namespace System::Reflection { class MethodInfo; }
 namespace System::Reflection { class MonoProperty; }
 
-#define SYSTEM_REFLECTION_MONOPROPERTYINFO_METHOD_0_OFFSET UNITYSDK_OFFSET(0x1E262080)
+#define SYSTEM_REFLECTION_MONOPROPERTYINFO_METHOD_0_OFFSET UNITYSDK_OFFSET(0x1F833AA0)
 
 namespace System::Reflection
 {

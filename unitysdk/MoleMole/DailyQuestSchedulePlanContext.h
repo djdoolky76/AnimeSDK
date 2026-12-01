@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class LHFKDABLFJN;
+class PDGKFIGAJGP;
 
-#define MOLEMOLE_DAILYQUESTSCHEDULEPLANCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8C6270)
+#define MOLEMOLE_DAILYQUESTSCHEDULEPLANCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1FFBD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DailyQuestSchedulePlanContext_TypeDefinitionIndex = 50400;
+	inline static constexpr unsigned int DailyQuestSchedulePlanContext_TypeDefinitionIndex = 69955;
 
 	class DailyQuestSchedulePlanContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::LHFKDABLFJN* Quest; // 0x28
+		::PDGKFIGAJGP* Quest; // 0x28
 
 		::System::Void _ctor()
 		{

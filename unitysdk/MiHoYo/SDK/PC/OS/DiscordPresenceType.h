@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int DiscordPresenceType_TypeDefinitionIndex = 19794;
+	inline static constexpr unsigned int DiscordPresenceType_TypeDefinitionIndex = 20370;
 
 	enum class DiscordPresenceType : ::System::Int32
 	{

@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/EFNDAGBIIPI.h"
+#include "unitysdk/PNPAIBIJNEB.h"
 #include "unitysdk/System/Object.h"
 
-class NHCBIIMKLBK;
+class KOOOIIGCKNH;
 
-#define MOLEMOLE_UISOCIALCIRCLEJOINROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x167C86B0)
+#define MOLEMOLE_UISOCIALCIRCLEJOINROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A208130)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleJoinRowWidgetController_Data_TypeDefinitionIndex = 59989;
+	inline static constexpr unsigned int UISocialCircleJoinRowWidgetController_Data_TypeDefinitionIndex = 61650;
 
 	class UISocialCircleJoinRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::NHCBIIMKLBK* SocialCircleData; // 0x10
-		::EFNDAGBIIPI JoinRowMode; // 0x18
+		::KOOOIIGCKNH* SocialCircleData; // 0x10
+		::PNPAIBIJNEB JoinRowMode; // 0x18
 
 		::System::Void _ctor()
 		{

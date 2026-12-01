@@ -11,12 +11,12 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class ComputeShader; }
 namespace UnityEngine::Profiling { class CustomSampler; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_LENSFLAREOCCLUSIONPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1ECA57B0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_LENSFLAREOCCLUSIONPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA56F0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_LENSFLAREOCCLUSIONPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x203F9770)
+#define UNITYENGINE_NAPRENDERPIPELINE0_LENSFLAREOCCLUSIONPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x203F96B0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int LensFlareOcclusionPass_TypeDefinitionIndex = 5841;
+	inline static constexpr unsigned int LensFlareOcclusionPass_TypeDefinitionIndex = 5844;
 
 	class LensFlareOcclusionPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{

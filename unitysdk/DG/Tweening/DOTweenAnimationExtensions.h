@@ -4,7 +4,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int DOTweenAnimationExtensions_TypeDefinitionIndex = 96762;
+	inline static constexpr unsigned int DOTweenAnimationExtensions_TypeDefinitionIndex = 100833;
 
 	class DOTweenAnimationExtensions : public ::System::Object
 	{

@@ -6,13 +6,13 @@
 namespace NodeCanvas::Framework { class IBlackboard; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_MERGE_GET_MAXINCONNECTIONS_OFFSET UNITYSDK_OFFSET(0x1E405B50)
-#define NODECANVAS_BEHAVIOURTREES_MERGE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1E405B60)
-#define NODECANVAS_BEHAVIOURTREES_MERGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E405CD0)
+#define NODECANVAS_BEHAVIOURTREES_MERGE_GET_MAXINCONNECTIONS_OFFSET UNITYSDK_OFFSET(0x1FA737E0)
+#define NODECANVAS_BEHAVIOURTREES_MERGE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1FA737F0)
+#define NODECANVAS_BEHAVIOURTREES_MERGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA73960)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Merge_TypeDefinitionIndex = 29877;
+	inline static constexpr unsigned int Merge_TypeDefinitionIndex = 31520;
 
 	class Merge : public ::NodeCanvas::BehaviourTrees::BTDecorator
 	{

@@ -5,18 +5,18 @@
 namespace MoleMole { class ConfigGalgameAvatarCameraShake; }
 namespace MoleMole { class ConfigPerformUIShake; }
 
-#define MOLEMOLE_CONFIGGALGAMESHAKEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19B2CF30)
+#define MOLEMOLE_CONFIGGALGAMESHAKEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2908D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigGalgameShakeData_TypeDefinitionIndex = 56235;
+	inline static constexpr unsigned int ConfigGalgameShakeData_TypeDefinitionIndex = 54787;
 
 	class ConfigGalgameShakeData : public ::System::Object
 	{
 	public:
-		::MoleMole::ConfigGalgameAvatarCameraShake* configAvatarCameraShake; // 0x10
-		::MoleMole::ConfigPerformUIShake* configChatShake; // 0x18
-		::MoleMole::ConfigPerformUIShake* configBGShake; // 0x20
+		::MoleMole::ConfigPerformUIShake* configBGShake; // 0x10
+		::MoleMole::ConfigGalgameAvatarCameraShake* configAvatarCameraShake; // 0x18
+		::MoleMole::ConfigPerformUIShake* configChatShake; // 0x20
 		::System::Single TotalDuration; // 0x28
 
 		::System::Void _ctor()

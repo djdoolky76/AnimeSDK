@@ -5,24 +5,24 @@
 namespace MoleMole { class UIWorkbenchMainPageSmallBtnWidgetController_Context; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_UIWORKBENCHMAINPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13B2FAE0)
-#define MOLEMOLE_UIWORKBENCHMAINPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13B2FB20)
-#define MOLEMOLE_UIWORKBENCHMAINPAGECONTROLLER___C__INITAPPICONSDATA_B__25_0_OFFSET UNITYSDK_OFFSET(0x13B2FB30)
+#define MOLEMOLE_UIWORKBENCHMAINPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x172EC720)
+#define MOLEMOLE_UIWORKBENCHMAINPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x172EC760)
+#define MOLEMOLE_UIWORKBENCHMAINPAGECONTROLLER___C__INITAPPICONSDATA_B__25_0_OFFSET UNITYSDK_OFFSET(0x172EC770)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWorkBenchMainPageController___c_TypeDefinitionIndex = 85393;
+	inline static constexpr unsigned int UIWorkBenchMainPageController___c_TypeDefinitionIndex = 42565;
 
 	class UIWorkBenchMainPageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIWorkBenchMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4EC70);
-		}
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__25_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIWorkBenchMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4EC78);
+			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIWorkBenchMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x546A0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIWorkBenchMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x546A8);
 		}
 
 		static ::System::Void _cctor()

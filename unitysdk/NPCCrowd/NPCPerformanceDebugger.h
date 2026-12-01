@@ -5,19 +5,19 @@
 namespace System { class String; }
 namespace System::Text { class StringBuilder; }
 
-#define NPCCROWD_NPCPERFORMANCEDEBUGGER_GETDEBUGSUMMARY_OFFSET UNITYSDK_OFFSET(0x11FC3480)
-#define NPCCROWD_NPCPERFORMANCEDEBUGGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x11FC54A0)
+#define NPCCROWD_NPCPERFORMANCEDEBUGGER_GETDEBUGSUMMARY_OFFSET UNITYSDK_OFFSET(0x1290FE50)
+#define NPCCROWD_NPCPERFORMANCEDEBUGGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x12911E70)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPerformanceDebugger_TypeDefinitionIndex = 88252;
+	inline static constexpr unsigned int NPCPerformanceDebugger_TypeDefinitionIndex = 53474;
 
 	class NPCPerformanceDebugger : public ::System::Object
 	{
 	public:
 		static ::System::Text::StringBuilder** StaticGet__sb()
 		{
-			return (::System::Text::StringBuilder**)Il2CppClass::FromTypeDefinitionIndex(NPCPerformanceDebugger_TypeDefinitionIndex)->GetStaticField(0x51A80);
+			return (::System::Text::StringBuilder**)Il2CppClass::FromTypeDefinitionIndex(NPCPerformanceDebugger_TypeDefinitionIndex)->GetStaticField(0x55400);
 		}
 
 		static ::System::Void _cctor()

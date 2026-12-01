@@ -4,7 +4,7 @@
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int Creator_1_TypeDefinitionIndex = 7080;
+	inline static constexpr unsigned int Creator_1_TypeDefinitionIndex = 7085;
 
 	template <typename T>
 	class Creator_1 : public ::System::MulticastDelegate

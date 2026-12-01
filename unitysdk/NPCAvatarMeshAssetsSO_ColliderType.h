@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NPCAvatarMeshAssetsSO_ColliderType_TypeDefinitionIndex = 48076;
+inline static constexpr unsigned int NPCAvatarMeshAssetsSO_ColliderType_TypeDefinitionIndex = 66622;
 
 enum class NPCAvatarMeshAssetsSO_ColliderType : ::System::Int32
 {

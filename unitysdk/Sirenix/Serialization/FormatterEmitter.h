@@ -6,11 +6,11 @@ namespace Sirenix::Serialization { class IFormatter; }
 namespace Sirenix::Serialization { class ISerializationPolicy; }
 namespace System { class Type; }
 
-#define SIRENIX_SERIALIZATION_FORMATTEREMITTER_GETEMITTEDFORMATTER_OFFSET UNITYSDK_OFFSET(0x1FCD06B0)
+#define SIRENIX_SERIALIZATION_FORMATTEREMITTER_GETEMITTEDFORMATTER_OFFSET UNITYSDK_OFFSET(0x21413D40)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int FormatterEmitter_TypeDefinitionIndex = 7470;
+	inline static constexpr unsigned int FormatterEmitter_TypeDefinitionIndex = 7475;
 
 	class FormatterEmitter : public ::System::Object
 	{

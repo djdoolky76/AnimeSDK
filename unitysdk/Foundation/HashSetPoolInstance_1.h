@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class Stack_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int HashSetPoolInstance_1_TypeDefinitionIndex = 8299;
+	inline static constexpr unsigned int HashSetPoolInstance_1_TypeDefinitionIndex = 8144;
 
 	template <typename T>
 	class HashSetPoolInstance_1 : public ::System::Object

@@ -6,13 +6,13 @@ namespace System { template <typename T1, typename T2, typename T3> class Action
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace UnityEngine { class Animator; }
 
-#define UNITYENGINE_ANIMATORHOOK_INVOKE_ONHOOKANIMATORSETBOOL_OFFSET UNITYSDK_OFFSET(0x20060130)
-#define UNITYENGINE_ANIMATORHOOK_INVOKE_ONHOOKANIMATORSETTRIGGER_OFFSET UNITYSDK_OFFSET(0x200601B0)
-#define UNITYENGINE_ANIMATORHOOK__CTOR_OFFSET UNITYSDK_OFFSET(0x20060220)
+#define UNITYENGINE_ANIMATORHOOK_INVOKE_ONHOOKANIMATORSETBOOL_OFFSET UNITYSDK_OFFSET(0x217DA5C0)
+#define UNITYENGINE_ANIMATORHOOK_INVOKE_ONHOOKANIMATORSETTRIGGER_OFFSET UNITYSDK_OFFSET(0x217DA640)
+#define UNITYENGINE_ANIMATORHOOK__CTOR_OFFSET UNITYSDK_OFFSET(0x217DA6B0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimatorHook_TypeDefinitionIndex = 6623;
+	inline static constexpr unsigned int AnimatorHook_TypeDefinitionIndex = 6626;
 
 	class AnimatorHook : public ::System::Object
 	{

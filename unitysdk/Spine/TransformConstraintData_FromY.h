@@ -5,12 +5,12 @@
 namespace Spine { class BonePose; }
 namespace Spine { class Skeleton; }
 
-#define SPINE_TRANSFORMCONSTRAINTDATA_FROMY_VALUE_OFFSET UNITYSDK_OFFSET(0x1EC16F00)
-#define SPINE_TRANSFORMCONSTRAINTDATA_FROMY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC14410)
+#define SPINE_TRANSFORMCONSTRAINTDATA_FROMY_VALUE_OFFSET UNITYSDK_OFFSET(0x20356FF0)
+#define SPINE_TRANSFORMCONSTRAINTDATA_FROMY__CTOR_OFFSET UNITYSDK_OFFSET(0x20354500)
 
 namespace Spine
 {
-	inline static constexpr unsigned int TransformConstraintData_FromY_TypeDefinitionIndex = 33081;
+	inline static constexpr unsigned int TransformConstraintData_FromY_TypeDefinitionIndex = 33989;
 
 	class TransformConstraintData_FromY : public ::Spine::TransformConstraintData_FromProperty
 	{

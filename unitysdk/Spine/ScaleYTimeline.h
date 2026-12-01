@@ -5,12 +5,12 @@
 
 namespace Spine { class BonePose; }
 
-#define SPINE_SCALEYTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x1EBF1C10)
-#define SPINE_SCALEYTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF1B70)
+#define SPINE_SCALEYTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x20331D00)
+#define SPINE_SCALEYTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x20331C60)
 
 namespace Spine
 {
-	inline static constexpr unsigned int ScaleYTimeline_TypeDefinitionIndex = 32909;
+	inline static constexpr unsigned int ScaleYTimeline_TypeDefinitionIndex = 33817;
 
 	class ScaleYTimeline : public ::Spine::BoneTimeline1
 	{

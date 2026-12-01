@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdMontageManager_MontageSourceInfo_TypeDefinitionIndex = 39855;
+	inline static constexpr unsigned int NPCCrowdMontageManager_MontageSourceInfo_TypeDefinitionIndex = 43360;
 
 	struct alignas(4) NPCCrowdMontageManager_MontageSourceInfo
 	{

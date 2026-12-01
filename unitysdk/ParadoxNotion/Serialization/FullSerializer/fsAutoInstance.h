@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSAUTOINSTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEAEDB0)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSAUTOINSTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4FC2B0)
 
 namespace ParadoxNotion::Serialization::FullSerializer
 {
-	inline static constexpr unsigned int fsAutoInstance_TypeDefinitionIndex = 29250;
+	inline static constexpr unsigned int fsAutoInstance_TypeDefinitionIndex = 31419;
 
 	class fsAutoInstance : public ::System::Attribute
 	{

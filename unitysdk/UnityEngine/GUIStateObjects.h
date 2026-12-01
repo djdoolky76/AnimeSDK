@@ -5,13 +5,13 @@
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define UNITYENGINE_GUISTATEOBJECTS_GETSTATEOBJECT_OFFSET UNITYSDK_OFFSET(0x1E6F46F0)
-#define UNITYENGINE_GUISTATEOBJECTS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E6F48D0)
-#define UNITYENGINE_GUISTATEOBJECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6F48C0)
+#define UNITYENGINE_GUISTATEOBJECTS_GETSTATEOBJECT_OFFSET UNITYSDK_OFFSET(0x1FDCB640)
+#define UNITYENGINE_GUISTATEOBJECTS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDCB820)
+#define UNITYENGINE_GUISTATEOBJECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDCB810)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int GUIStateObjects_TypeDefinitionIndex = 6427;
+	inline static constexpr unsigned int GUIStateObjects_TypeDefinitionIndex = 6430;
 
 	class GUIStateObjects : public ::System::Object
 	{

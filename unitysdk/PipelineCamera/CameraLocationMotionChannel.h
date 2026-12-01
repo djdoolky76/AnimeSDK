@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraLocationMotionChannel_TypeDefinitionIndex = 36306;
+	inline static constexpr unsigned int CameraLocationMotionChannel_TypeDefinitionIndex = 37224;
 
 	enum class CameraLocationMotionChannel : ::System::Int32
 	{

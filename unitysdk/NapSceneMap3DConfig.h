@@ -4,9 +4,9 @@
 
 namespace UnityEngine { class Material; }
 
-#define NAPSCENEMAP3DCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12916410)
+#define NAPSCENEMAP3DCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1412F3B0)
 
-inline static constexpr unsigned int NapSceneMap3DConfig_TypeDefinitionIndex = 38600;
+inline static constexpr unsigned int NapSceneMap3DConfig_TypeDefinitionIndex = 63632;
 
 class NapSceneMap3DConfig : public ::System::Object
 {

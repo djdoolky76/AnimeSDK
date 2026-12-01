@@ -4,7 +4,7 @@
 
 namespace SQLite
 {
-	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass65_0_1_TypeDefinitionIndex = 37117;
+	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass65_0_1_TypeDefinitionIndex = 38035;
 
 	template <typename T>
 	class SQLiteAsyncConnection___c__DisplayClass65_0_1 : public ::System::Object

@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UISuibianTempleMainPageController; }
 
-#define MOLEMOLE_UISUIBIANTEMPLEMAINPAGECONTROLLER___C__DISPLAYCLASS32_0__BINDLOCKDAILY_B__0_OFFSET UNITYSDK_OFFSET(0x166DE280)
-#define MOLEMOLE_UISUIBIANTEMPLEMAINPAGECONTROLLER___C__DISPLAYCLASS32_0__CTOR_OFFSET UNITYSDK_OFFSET(0x166DE270)
+#define MOLEMOLE_UISUIBIANTEMPLEMAINPAGECONTROLLER___C__DISPLAYCLASS32_0__BINDLOCKDAILY_B__0_OFFSET UNITYSDK_OFFSET(0x1A1C0220)
+#define MOLEMOLE_UISUIBIANTEMPLEMAINPAGECONTROLLER___C__DISPLAYCLASS32_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1C0210)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleMainPageController___c__DisplayClass32_0_TypeDefinitionIndex = 42372;
+	inline static constexpr unsigned int UISuibianTempleMainPageController___c__DisplayClass32_0_TypeDefinitionIndex = 95199;
 
 	class UISuibianTempleMainPageController___c__DisplayClass32_0 : public ::System::Object
 	{

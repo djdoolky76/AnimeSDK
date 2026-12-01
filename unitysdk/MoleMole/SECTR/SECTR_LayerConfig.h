@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LBKGMOIKFPG.h"
+#include "unitysdk/FJCNEEFJOLI.h"
 #include "unitysdk/MoleMole/SECTR/SECTR_LayerSizeType.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
@@ -8,11 +8,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SECTR_SECTR_LAYERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x15AD5D30)
+#define MOLEMOLE_SECTR_SECTR_LAYERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17A6F9C0)
 
 namespace MoleMole::SECTR
 {
-	inline static constexpr unsigned int SECTR_LayerConfig_TypeDefinitionIndex = 54056;
+	inline static constexpr unsigned int SECTR_LayerConfig_TypeDefinitionIndex = 50238;
 
 	class SECTR_LayerConfig : public ::System::Object
 	{
@@ -24,7 +24,7 @@ namespace MoleMole::SECTR
 		::MoleMole::SECTR::SECTR_LayerSizeType sectorHeight; // 0x24
 		::System::Int32 loadSize; // 0x28
 		::System::Int32 loadHeight; // 0x2C
-		::LBKGMOIKFPG type; // 0x30
+		::FJCNEEFJOLI type; // 0x30
 		::System::Single hlodDistance; // 0x34
 		::UnityEngine::Vector2 objSize; // 0x38
 		::System::Boolean isPersistence; // 0x40

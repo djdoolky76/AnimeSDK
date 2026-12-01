@@ -4,18 +4,19 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIACTIVITYRHYTHMINTERACTWIDGETCONTROLLER_ANIMSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A31D740)
+#define MOLEMOLE_UIACTIVITYRHYTHMINTERACTWIDGETCONTROLLER_ANIMSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CBB5520)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityRhythmInteractWidgetController_AnimState_TypeDefinitionIndex = 90889;
+	inline static constexpr unsigned int UIActivityRhythmInteractWidgetController_AnimState_TypeDefinitionIndex = 53318;
 
 	class UIActivityRhythmInteractWidgetController_AnimState : public ::System::Object
 	{
 	public:
 		::System::String* clipName; // 0x10
-		::System::Single animSpeed; // 0x18
-		::System::Boolean isPlayingWhenPause; // 0x1C
+		::System::Boolean isPlayingWhenPause; // 0x18
+		::System::Byte _padding0[0x3];
+		::System::Single animSpeed; // 0x1C
 
 		::System::Void _ctor()
 		{

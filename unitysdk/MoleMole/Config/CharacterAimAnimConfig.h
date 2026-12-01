@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_CONFIG_CHARACTERAIMANIMCONFIG_MAKEDEFAULT_OFFSET UNITYSDK_OFFSET(0x16405270)
+#define MOLEMOLE_CONFIG_CHARACTERAIMANIMCONFIG_MAKEDEFAULT_OFFSET UNITYSDK_OFFSET(0x175E5560)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CharacterAimAnimConfig_TypeDefinitionIndex = 83829;
+	inline static constexpr unsigned int CharacterAimAnimConfig_TypeDefinitionIndex = 49194;
 
 	struct alignas(4) CharacterAimAnimConfig
 	{

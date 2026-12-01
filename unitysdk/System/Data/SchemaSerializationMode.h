@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int SchemaSerializationMode_TypeDefinitionIndex = 37335;
+	inline static constexpr unsigned int SchemaSerializationMode_TypeDefinitionIndex = 38253;
 
 	enum class SchemaSerializationMode : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_HIDEININLINEEDITORSATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB80790)
+#define SIRENIX_ODININSPECTOR_HIDEININLINEEDITORSATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9EB0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int HideInInlineEditorsAttribute_TypeDefinitionIndex = 7315;
+	inline static constexpr unsigned int HideInInlineEditorsAttribute_TypeDefinitionIndex = 7320;
 
 	class HideInInlineEditorsAttribute : public ::System::Attribute
 	{

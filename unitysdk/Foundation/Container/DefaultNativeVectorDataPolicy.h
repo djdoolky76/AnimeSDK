@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_CONTAINER_DEFAULTNATIVEVECTORDATAPOLICY_CALCULATECAPACITYFORRESERVE_OFFSET UNITYSDK_OFFSET(0x1F862F90)
+#define FOUNDATION_CONTAINER_DEFAULTNATIVEVECTORDATAPOLICY_CALCULATECAPACITYFORRESERVE_OFFSET UNITYSDK_OFFSET(0x20FA6430)
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int DefaultNativeVectorDataPolicy_TypeDefinitionIndex = 8826;
+	inline static constexpr unsigned int DefaultNativeVectorDataPolicy_TypeDefinitionIndex = 9039;
 
 	class DefaultNativeVectorDataPolicy : public ::System::Object
 	{

@@ -6,11 +6,11 @@
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 #include "unitysdk/UnityEngine/Experimental/AI/NavMeshQuery.h"
 
-#define NPCCROWD_ABILITY_NPCNAVMESHPROCESSOR_EXECUTEQUERYJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x5974F0)
+#define NPCCROWD_ABILITY_NPCNAVMESHPROCESSOR_EXECUTEQUERYJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x59BC20)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCNavmeshProcessor_ExecuteQueryJob_TypeDefinitionIndex = 74541;
+	inline static constexpr unsigned int NPCNavmeshProcessor_ExecuteQueryJob_TypeDefinitionIndex = 90176;
 
 	struct alignas(8) NPCNavmeshProcessor_ExecuteQueryJob
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ProtocolInternalType_TypeDefinitionIndex = 18848;
+	inline static constexpr unsigned int ProtocolInternalType_TypeDefinitionIndex = 19422;
 
 	class ProtocolInternalType : public ::System::Object
 	{

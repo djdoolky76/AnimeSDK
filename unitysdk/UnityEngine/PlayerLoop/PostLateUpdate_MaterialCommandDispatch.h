@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_MaterialCommandDispatch_TypeDefinitionIndex = 5625;
+	inline static constexpr unsigned int PostLateUpdate_MaterialCommandDispatch_TypeDefinitionIndex = 5628;
 
 	struct alignas(4) PostLateUpdate_MaterialCommandDispatch
 	{

@@ -1,0 +1,26 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int AAFDMMNOGHP_TypeDefinitionIndex = 25762;
+
+enum class AAFDMMNOGHP : ::System::Int32
+{
+	AOPAGHKKJKL = 1,
+	PBMJIACGNED = 9,
+	PJGGDGJLENK = 11,
+	FOECHEFDAHN = 7,
+	EMIPDJMIHPF = 5,
+	ANDCMPBILNM = 13,
+	KAFNAAGACIP = 10,
+	GPMMNJDDLID = 6,
+	CJLEBEJIJDP = 8,
+	CHNLPAHLINM = 17,
+	MBFJEOLJBHD = 16,
+	JHJPJIDHGOL = 15,
+	OHKBKDLOPIH = 3,
+	DFEAJNDMKLD = 14,
+	HFBHEOHGCAI = 12,
+	BMKLPKOMHJI = 0,
+	EPFNLBBBCMG = 4,
+	DHBNCLHMPNF = 2,
+};

@@ -1,0 +1,71 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/PIFNPPIMBFF.h"
+
+class AGLAPKDIHHE;
+class DFGABIPGJFE;
+class FJDHFOKIAAH;
+class JDCDCLIMJHK;
+class JLACBMFIHLF;
+class MICEJMKJOLL;
+namespace System { template <typename T> class Action_1; }
+
+#define JAJCOFDDFIH_APNOPDLLKKA_OFFSET UNITYSDK_OFFSET(0x1F4AA1B0)
+#define JAJCOFDDFIH_GDHOAPHLNJN_OFFSET UNITYSDK_OFFSET(0x1F4AA360)
+#define JAJCOFDDFIH_GGNKNGICIIM_OFFSET UNITYSDK_OFFSET(0x1F4AA3B0)
+#define JAJCOFDDFIH_HLCDBPCBDCD_OFFSET UNITYSDK_OFFSET(0x1F4A9DC0)
+#define JAJCOFDDFIH_IECJJMBMDDA_OFFSET UNITYSDK_OFFSET(0x1F4AA2D0)
+#define JAJCOFDDFIH_MKGPILMNMEJ_OFFSET UNITYSDK_OFFSET(0x1F4AA820)
+#define JAJCOFDDFIH_NDIKDKLLHDI_OFFSET UNITYSDK_OFFSET(0x1F4AA490)
+#define JAJCOFDDFIH__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4AA250)
+
+inline static constexpr unsigned int JAJCOFDDFIH_TypeDefinitionIndex = 97307;
+
+class JAJCOFDDFIH : public ::PIFNPPIMBFF
+{
+public:
+	::FJDHFOKIAAH* OLANEHKLFBJ; // 0x28
+	::System::Action_1<::MICEJMKJOLL*>* HPAOAHMOFBJ; // 0x30
+	::JLACBMFIHLF* CGEJFLEDOEI; // 0x38
+	::JDCDCLIMJHK* ENGHFNJALMD; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JAJCOFDDFIH__CTOR_OFFSET))(this);
+	}
+
+	::System::Void HLCDBPCBDCD(::AGLAPKDIHHE* BPCOEFHKJDL)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGLAPKDIHHE*))((::PBYTE)hIl2Cpp + JAJCOFDDFIH_HLCDBPCBDCD_OFFSET))(this, BPCOEFHKJDL);
+	}
+
+	::System::Void APNOPDLLKKA(::System::Single JIFKLPMPILA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + JAJCOFDDFIH_APNOPDLLKKA_OFFSET))(this, JIFKLPMPILA);
+	}
+
+	::System::Void IECJJMBMDDA(::AGLAPKDIHHE* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGLAPKDIHHE*))((::PBYTE)hIl2Cpp + JAJCOFDDFIH_IECJJMBMDDA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void GDHOAPHLNJN(::DFGABIPGJFE* GKLLGGAELNG)
+	{
+		return ((::System::Void(*)(::PVOID, ::DFGABIPGJFE*))((::PBYTE)hIl2Cpp + JAJCOFDDFIH_GDHOAPHLNJN_OFFSET))(this, GKLLGGAELNG);
+	}
+
+	::System::Void GGNKNGICIIM(::MICEJMKJOLL* MDGNKOIMIDJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::MICEJMKJOLL*))((::PBYTE)hIl2Cpp + JAJCOFDDFIH_GGNKNGICIIM_OFFSET))(this, MDGNKOIMIDJ);
+	}
+
+	::System::Void MKGPILMNMEJ(::System::Single JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + JAJCOFDDFIH_MKGPILMNMEJ_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void NDIKDKLLHDI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JAJCOFDDFIH_NDIKDKLLHDI_OFFSET))(this);
+	}
+};

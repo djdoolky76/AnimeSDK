@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int PropertyRefHelpers_IValidator_1_TypeDefinitionIndex = 31096;
+	inline static constexpr unsigned int PropertyRefHelpers_IValidator_1_TypeDefinitionIndex = 32002;
 
 	template <typename T>
 	class PropertyRefHelpers_IValidator_1

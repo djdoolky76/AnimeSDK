@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_SUIBIANTEMPLELEVELUPDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x162F51C0)
+#define MOLEMOLE_SUIBIANTEMPLELEVELUPDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B7860)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SuibianTempleLevelUpDialogContext_TypeDefinitionIndex = 80787;
+	inline static constexpr unsigned int SuibianTempleLevelUpDialogContext_TypeDefinitionIndex = 41397;
 
 	class SuibianTempleLevelUpDialogContext : public ::MoleMole::UIControllerContextBase
 	{

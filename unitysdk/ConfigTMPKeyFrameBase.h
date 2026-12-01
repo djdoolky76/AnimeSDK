@@ -4,9 +4,9 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define CONFIGTMPKEYFRAMEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x123F5680)
+#define CONFIGTMPKEYFRAMEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1703BA60)
 
-inline static constexpr unsigned int ConfigTMPKeyFrameBase_TypeDefinitionIndex = 92378;
+inline static constexpr unsigned int ConfigTMPKeyFrameBase_TypeDefinitionIndex = 89135;
 
 class ConfigTMPKeyFrameBase : public ::System::Object
 {

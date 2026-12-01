@@ -9,7 +9,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int NAP_CharacterInfo_TypeDefinitionIndex = 74031;
+	inline static constexpr unsigned int NAP_CharacterInfo_TypeDefinitionIndex = 56982;
 
 	struct alignas(4) NAP_CharacterInfo
 	{

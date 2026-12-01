@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::MusicGame
 {
-	inline static constexpr unsigned int FLiveHouseLongPressSoundData_TypeDefinitionIndex = 45360;
+	inline static constexpr unsigned int FLiveHouseLongPressSoundData_TypeDefinitionIndex = 92568;
 
 	struct alignas(8) FLiveHouseLongPressSoundData
 	{

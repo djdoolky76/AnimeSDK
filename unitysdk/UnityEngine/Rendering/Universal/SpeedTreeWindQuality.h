@@ -3,14 +3,14 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SpeedTreeWindQuality_TypeDefinitionIndex = 26336;
+	inline static constexpr unsigned int SpeedTreeWindQuality_TypeDefinitionIndex = 26970;
 
 	enum class SpeedTreeWindQuality : ::System::Int32
 	{
-		Better = 3,
-		Fast = 2,
-		None = 0,
-		Best = 4,
 		Fastest = 1,
+		Better = 3,
+		Best = 4,
+		None = 0,
+		Fast = 2,
 	};
 }

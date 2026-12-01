@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TriggerBase_2_Event_TypeDefinitionIndex = 8444;
+	inline static constexpr unsigned int TriggerBase_2_Event_TypeDefinitionIndex = 8014;
 
 	template <typename T1, typename T2>
 	class TriggerBase_2_Event : public ::System::Object

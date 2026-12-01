@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIAbyssRewardTimeLinePopWindowController; }
 
-#define MOLEMOLE_UIABYSSREWARDTIMELINEPOPWINDOWCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14BDF610)
-#define MOLEMOLE_UIABYSSREWARDTIMELINEPOPWINDOWCONTROLLER___C__DISPLAYCLASS42_0__ONCLICKCHANGEBTN_B__0_OFFSET UNITYSDK_OFFSET(0x14BDF620)
+#define MOLEMOLE_UIABYSSREWARDTIMELINEPOPWINDOWCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC8B230)
+#define MOLEMOLE_UIABYSSREWARDTIMELINEPOPWINDOWCONTROLLER___C__DISPLAYCLASS42_0__ONCLICKCHANGEBTN_B__0_OFFSET UNITYSDK_OFFSET(0x1CC8B240)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssRewardTimeLinePopWindowController___c__DisplayClass42_0_TypeDefinitionIndex = 52610;
+	inline static constexpr unsigned int UIAbyssRewardTimeLinePopWindowController___c__DisplayClass42_0_TypeDefinitionIndex = 86311;
 
 	class UIAbyssRewardTimeLinePopWindowController___c__DisplayClass42_0 : public ::System::Object
 	{

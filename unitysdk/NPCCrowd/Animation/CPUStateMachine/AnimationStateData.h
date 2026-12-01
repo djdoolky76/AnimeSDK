@@ -4,11 +4,11 @@
 #include "unitysdk/NPCCrowd/Animation/CPUStateMachine/AnimationData.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_CPUSTATEMACHINE_ANIMATIONSTATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x5D1E80)
+#define NPCCROWD_ANIMATION_CPUSTATEMACHINE_ANIMATIONSTATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x59CCF0)
 
 namespace NPCCrowd::Animation::CPUStateMachine
 {
-	inline static constexpr unsigned int AnimationStateData_TypeDefinitionIndex = 68503;
+	inline static constexpr unsigned int AnimationStateData_TypeDefinitionIndex = 68785;
 
 	struct alignas(4) AnimationStateData
 	{

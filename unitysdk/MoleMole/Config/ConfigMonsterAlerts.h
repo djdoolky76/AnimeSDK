@@ -3,22 +3,22 @@
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
 #include "unitysdk/UnityEngine/LayerMask.h"
 
-class PNDIFMAINIM;
+class FOOFNOGHPCF;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_ONAFTERDESERIALIZE_OFFSET UNITYSDK_OFFSET(0x11E9A610)
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x11E99AB0)
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS__CTOR_OFFSET UNITYSDK_OFFSET(0x11E9B560)
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS___BASE_ONAFTERDESERIALIZE_OFFSET UNITYSDK_OFFSET(0x11E9BBE0)
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS___BASE_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x11E9BBF0)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_ONAFTERDESERIALIZE_OFFSET UNITYSDK_OFFSET(0x13666EB0)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x13666350)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS__CTOR_OFFSET UNITYSDK_OFFSET(0x13667E00)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS___BASE_ONAFTERDESERIALIZE_OFFSET UNITYSDK_OFFSET(0x13668480)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS___BASE_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x13668490)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMonsterAlerts_TypeDefinitionIndex = 85195;
+	inline static constexpr unsigned int ConfigMonsterAlerts_TypeDefinitionIndex = 83157;
 
 	class ConfigMonsterAlerts : public ::Foundation::MihoyoSerializedScriptableObject
 	{
@@ -34,7 +34,7 @@ namespace MoleMole::Config
 		::System::String* ShowAlertUIZoneTag; // 0x90
 		::System::Single MajorAxisLength; // 0x98
 		::System::Single MinorAxisLength; // 0x9C
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::PNDIFMAINIM*>* AlertItemConfigs; // 0xA0
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::FOOFNOGHPCF*>* AlertItemConfigs; // 0xA0
 		::System::Collections::Generic::List_1<::UnityEngine::LayerMask>* ValueInfoList; // 0xA8
 		::System::Collections::Generic::List_1<::System::String*>* ValueInfoList1; // 0xB0
 		::System::Collections::Generic::List_1<::System::String*>* ValueInfoList2; // 0xB8

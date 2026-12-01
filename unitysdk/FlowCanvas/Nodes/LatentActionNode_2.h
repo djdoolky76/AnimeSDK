@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LatentActionNode_2_TypeDefinitionIndex = 29954;
+	inline static constexpr unsigned int LatentActionNode_2_TypeDefinitionIndex = 30384;
 
 	template <typename T1, typename T2>
 	class LatentActionNode_2 : public ::FlowCanvas::Nodes::LatentActionNodeBase

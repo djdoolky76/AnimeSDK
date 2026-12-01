@@ -4,24 +4,24 @@
 
 namespace System { template <typename T> class Predicate_1; }
 
-#define FOUNDATION_UNREAL_GAMEPLAYTAGMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A5AD6B0)
-#define FOUNDATION_UNREAL_GAMEPLAYTAGMANAGER___C__CHECKVALIDGAMEPLAYTAGSIMPLESTRINGVIEW_B__18_0_OFFSET UNITYSDK_OFFSET(0x1A5AD700)
-#define FOUNDATION_UNREAL_GAMEPLAYTAGMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5AD6F0)
+#define FOUNDATION_UNREAL_GAMEPLAYTAGMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x168C4700)
+#define FOUNDATION_UNREAL_GAMEPLAYTAGMANAGER___C__CHECKVALIDGAMEPLAYTAGSIMPLESTRINGVIEW_B__18_0_OFFSET UNITYSDK_OFFSET(0x168C4750)
+#define FOUNDATION_UNREAL_GAMEPLAYTAGMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x168C4740)
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int GameplayTagManager___c_TypeDefinitionIndex = 12588;
+	inline static constexpr unsigned int GameplayTagManager___c_TypeDefinitionIndex = 11976;
 
 	class GameplayTagManager___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(GameplayTagManager___c_TypeDefinitionIndex)->GetStaticField(0x7870);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(GameplayTagManager___c_TypeDefinitionIndex)->GetStaticField(0x7860);
 		}
 		static ::System::Predicate_1<::System::Char>** StaticGet___9__18_0()
 		{
-			return (::System::Predicate_1<::System::Char>**)Il2CppClass::FromTypeDefinitionIndex(GameplayTagManager___c_TypeDefinitionIndex)->GetStaticField(0x7878);
+			return (::System::Predicate_1<::System::Char>**)Il2CppClass::FromTypeDefinitionIndex(GameplayTagManager___c_TypeDefinitionIndex)->GetStaticField(0x7868);
 		}
 
 		static ::System::Void _cctor()

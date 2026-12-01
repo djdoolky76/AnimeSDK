@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITFORENDOFFRAMEPROMISE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF2FD00)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITFORENDOFFRAMEPROMISE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF2FD40)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITFORENDOFFRAMEPROMISE___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x1FF2FD50)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITFORENDOFFRAMEPROMISE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x2169D600)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITFORENDOFFRAMEPROMISE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x2169D640)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITFORENDOFFRAMEPROMISE___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x2169D650)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_WaitForEndOfFramePromise___c_TypeDefinitionIndex = 31303;
+	inline static constexpr unsigned int UniTask_WaitForEndOfFramePromise___c_TypeDefinitionIndex = 32212;
 
 	class UniTask_WaitForEndOfFramePromise___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UniTask_WaitForEndOfFramePromise___c_TypeDefinitionIndex)->GetStaticField(0x28360);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UniTask_WaitForEndOfFramePromise___c_TypeDefinitionIndex)->GetStaticField(0x29750);
 		}
 
 		static ::System::Void _cctor()

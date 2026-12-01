@@ -1,0 +1,75 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KLNELNFHIOL.h"
+
+class ILOPFICPLCN;
+class OACMIDCLNMD;
+
+#define HGNHOCKNPDH_BHKNLJBKEEP_OFFSET UNITYSDK_OFFSET(0x173DFC10)
+#define HGNHOCKNPDH_BPMLDCBFJOI_OFFSET UNITYSDK_OFFSET(0x173DFE00)
+#define HGNHOCKNPDH_CONMCFLKPEK_OFFSET UNITYSDK_OFFSET(0x173DFED0)
+#define HGNHOCKNPDH_DDIGBPNLHBD_OFFSET UNITYSDK_OFFSET(0x173DFDF0)
+#define HGNHOCKNPDH_JCBBAHLFMHA_OFFSET UNITYSDK_OFFSET(0x173DFDE0)
+#define HGNHOCKNPDH_LCFMGNOEFJA_OFFSET UNITYSDK_OFFSET(0x173DFE50)
+#define HGNHOCKNPDH_LIDJBLODFJK_OFFSET UNITYSDK_OFFSET(0x173DFD90)
+#define HGNHOCKNPDH_MJPNJNDNLIE_OFFSET UNITYSDK_OFFSET(0x173DFD10)
+#define HGNHOCKNPDH_PLNJJBGLHKH_OFFSET UNITYSDK_OFFSET(0x173DFC90)
+#define HGNHOCKNPDH__CTOR_OFFSET UNITYSDK_OFFSET(0x173DFBC0)
+
+inline static constexpr unsigned int HGNHOCKNPDH_TypeDefinitionIndex = 93186;
+
+class HGNHOCKNPDH : public ::KLNELNFHIOL
+{
+public:
+	::OACMIDCLNMD* GPLAPGFFCPB; // 0x18
+
+	::System::Void _ctor(::ILOPFICPLCN* LOFNDIACEFJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::ILOPFICPLCN*))((::PBYTE)hIl2Cpp + HGNHOCKNPDH__CTOR_OFFSET))(this, LOFNDIACEFJ);
+	}
+
+	::System::Void BHKNLJBKEEP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGNHOCKNPDH_BHKNLJBKEEP_OFFSET))(this);
+	}
+
+	::System::Void PLNJJBGLHKH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGNHOCKNPDH_PLNJJBGLHKH_OFFSET))(this);
+	}
+
+	::System::Void MJPNJNDNLIE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGNHOCKNPDH_MJPNJNDNLIE_OFFSET))(this);
+	}
+
+	::System::Int32 LIDJBLODFJK()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HGNHOCKNPDH_LIDJBLODFJK_OFFSET))(this);
+	}
+
+	::System::Void JCBBAHLFMHA()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGNHOCKNPDH_JCBBAHLFMHA_OFFSET))(this);
+	}
+
+	::System::Void DDIGBPNLHBD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGNHOCKNPDH_DDIGBPNLHBD_OFFSET))(this);
+	}
+
+	::System::Void BPMLDCBFJOI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGNHOCKNPDH_BPMLDCBFJOI_OFFSET))(this);
+	}
+
+	::System::Void LCFMGNOEFJA()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGNHOCKNPDH_LCFMGNOEFJA_OFFSET))(this);
+	}
+
+	::System::Void CONMCFLKPEK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGNHOCKNPDH_CONMCFLKPEK_OFFSET))(this);
+	}
+};

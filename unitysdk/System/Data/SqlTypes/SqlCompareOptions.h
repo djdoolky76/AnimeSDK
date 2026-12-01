@@ -3,7 +3,7 @@
 
 namespace System::Data::SqlTypes
 {
-	inline static constexpr unsigned int SqlCompareOptions_TypeDefinitionIndex = 37386;
+	inline static constexpr unsigned int SqlCompareOptions_TypeDefinitionIndex = 38304;
 
 	enum class SqlCompareOptions : ::System::Int32
 	{

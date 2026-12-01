@@ -5,18 +5,18 @@
 namespace MoleMole { class UIOngoingTipsWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIONGOINGTIPSWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CLOSECHAT_B__0_OFFSET UNITYSDK_OFFSET(0x1840B410)
-#define MOLEMOLE_UIONGOINGTIPSWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1840B400)
+#define MOLEMOLE_UIONGOINGTIPSWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CLOSECHAT_B__0_OFFSET UNITYSDK_OFFSET(0x1B4CEDB0)
+#define MOLEMOLE_UIONGOINGTIPSWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4CEDA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOngoingTipsWidgetController___c__DisplayClass5_0_TypeDefinitionIndex = 40996;
+	inline static constexpr unsigned int UIOngoingTipsWidgetController___c__DisplayClass5_0_TypeDefinitionIndex = 49358;
 
 	class UIOngoingTipsWidgetController___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIOngoingTipsWidgetController* __4__this; // 0x10
-		::System::Action* onEnd; // 0x18
+		::System::Action* onEnd; // 0x10
+		::MoleMole::UIOngoingTipsWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -4,7 +4,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceRuntimeDataProvider_1_TypeDefinitionIndex = 36508;
+	inline static constexpr unsigned int CameraSequenceRuntimeDataProvider_1_TypeDefinitionIndex = 37426;
 
 	template <typename T>
 	class CameraSequenceRuntimeDataProvider_1 : public ::PipelineCamera::CameraSequence::CameraSequenceRuntimeDataProvider

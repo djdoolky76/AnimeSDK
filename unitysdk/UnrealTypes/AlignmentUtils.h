@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNREALTYPES_ALIGNMENTUTILS_ALIGN_OFFSET UNITYSDK_OFFSET(0x1E29D430)
-#define UNREALTYPES_ALIGNMENTUTILS_ISALIGNED_OFFSET UNITYSDK_OFFSET(0x1E29D440)
-#define UNREALTYPES_ALIGNMENTUTILS_ISPOWEROFTWO_OFFSET UNITYSDK_OFFSET(0x1E29D4F0)
+#define UNREALTYPES_ALIGNMENTUTILS_ALIGN_OFFSET UNITYSDK_OFFSET(0x1F73ACE0)
+#define UNREALTYPES_ALIGNMENTUTILS_ISALIGNED_OFFSET UNITYSDK_OFFSET(0x1F73ACF0)
+#define UNREALTYPES_ALIGNMENTUTILS_ISPOWEROFTWO_OFFSET UNITYSDK_OFFSET(0x1F73ADA0)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int AlignmentUtils_TypeDefinitionIndex = 27720;
+	inline static constexpr unsigned int AlignmentUtils_TypeDefinitionIndex = 28614;
 
 	class AlignmentUtils : public ::System::Object
 	{

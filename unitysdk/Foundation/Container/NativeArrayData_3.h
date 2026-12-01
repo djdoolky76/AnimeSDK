@@ -5,7 +5,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeArrayData_3_TypeDefinitionIndex = 8993;
+	inline static constexpr unsigned int NativeArrayData_3_TypeDefinitionIndex = 8832;
 
 	template <typename T1, typename T2, typename T3>
 	struct alignas(8) NativeArrayData_3

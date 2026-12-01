@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_SUPPRESSINVALIDATTRIBUTEERRORATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB81C30)
+#define SIRENIX_ODININSPECTOR_SUPPRESSINVALIDATTRIBUTEERRORATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DB320)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int SuppressInvalidAttributeErrorAttribute_TypeDefinitionIndex = 7372;
+	inline static constexpr unsigned int SuppressInvalidAttributeErrorAttribute_TypeDefinitionIndex = 7377;
 
 	class SuppressInvalidAttributeErrorAttribute : public ::System::Attribute
 	{

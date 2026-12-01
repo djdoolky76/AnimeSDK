@@ -7,9 +7,9 @@ namespace FluffyUnderware::Curvy { class CurvySpline; }
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define CURVYTRACKREGULARIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x1831AB90)
+#define CURVYTRACKREGULARIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x17BF0520)
 
-inline static constexpr unsigned int CurvyTrackRegularizer_TypeDefinitionIndex = 60987;
+inline static constexpr unsigned int CurvyTrackRegularizer_TypeDefinitionIndex = 94020;
 
 class CurvyTrackRegularizer : public ::UnityEngine::MonoBehaviour
 {

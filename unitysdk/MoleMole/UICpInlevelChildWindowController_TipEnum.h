@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICpInlevelChildWindowController_TipEnum_TypeDefinitionIndex = 96389;
+	inline static constexpr unsigned int UICpInlevelChildWindowController_TipEnum_TypeDefinitionIndex = 100590;
 
 	enum class UICpInlevelChildWindowController_TipEnum : ::System::Int32
 	{
-		Text = 1,
-		Bubble = 2,
 		Score = 0,
+		Bubble = 2,
+		Text = 1,
 	};
 }

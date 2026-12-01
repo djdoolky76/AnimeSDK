@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputControlPath_PathComponentType_TypeDefinitionIndex = 31688;
+	inline static constexpr unsigned int InputControlPath_PathComponentType_TypeDefinitionIndex = 32596;
 
 	enum class InputControlPath_PathComponentType : ::System::Int32
 	{

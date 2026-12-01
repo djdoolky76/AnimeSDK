@@ -3,7 +3,7 @@
 
 namespace DG::Tweening::Plugins::Core
 {
-	inline static constexpr unsigned int ITweenPlugin_TypeDefinitionIndex = 28011;
+	inline static constexpr unsigned int ITweenPlugin_TypeDefinitionIndex = 28907;
 
 	class ITweenPlugin
 	{

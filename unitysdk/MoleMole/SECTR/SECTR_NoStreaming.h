@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_SECTR_SECTR_NOSTREAMING__CTOR_OFFSET UNITYSDK_OFFSET(0x198D1C30)
+#define MOLEMOLE_SECTR_SECTR_NOSTREAMING__CTOR_OFFSET UNITYSDK_OFFSET(0x1B443000)
 
 namespace MoleMole::SECTR
 {
-	inline static constexpr unsigned int SECTR_NoStreaming_TypeDefinitionIndex = 51408;
+	inline static constexpr unsigned int SECTR_NoStreaming_TypeDefinitionIndex = 63677;
 
 	class SECTR_NoStreaming : public ::UnityEngine::MonoBehaviour
 	{

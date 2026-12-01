@@ -4,7 +4,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int TermFeature_TermTagMatched_TypeDefinitionIndex = 65159;
+	inline static constexpr unsigned int TermFeature_TermTagMatched_TypeDefinitionIndex = 89168;
 
 	struct alignas(4) TermFeature_TermTagMatched
 	{

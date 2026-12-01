@@ -4,12 +4,12 @@
 
 namespace UnityEngine::Rendering { class CameraCaptureAction; }
 
-#define UNITYENGINE_RENDERING_CAMERACAPTUREBRIDGE___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D06A3C0)
-#define UNITYENGINE_RENDERING_CAMERACAPTUREBRIDGE___C__DISPLAYCLASS8_0__REMOVECAPTUREACTION_B__0_OFFSET UNITYSDK_OFFSET(0x1D06A3D0)
+#define UNITYENGINE_RENDERING_CAMERACAPTUREBRIDGE___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7191F0)
+#define UNITYENGINE_RENDERING_CAMERACAPTUREBRIDGE___C__DISPLAYCLASS8_0__REMOVECAPTUREACTION_B__0_OFFSET UNITYSDK_OFFSET(0x1E719200)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CameraCaptureBridge___c__DisplayClass8_0_TypeDefinitionIndex = 17882;
+	inline static constexpr unsigned int CameraCaptureBridge___c__DisplayClass8_0_TypeDefinitionIndex = 18313;
 
 	class CameraCaptureBridge___c__DisplayClass8_0 : public ::System::Object
 	{

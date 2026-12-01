@@ -4,18 +4,18 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIBANGBOOMONSTERHUDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2347E0)
+#define MOLEMOLE_UIBANGBOOMONSTERHUDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD78CB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangBooMonsterHUDContext_TypeDefinitionIndex = 42968;
+	inline static constexpr unsigned int UIBangBooMonsterHUDContext_TypeDefinitionIndex = 74954;
 
 	class UIBangBooMonsterHUDContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::UnityEngine::GameObject* Target; // 0x28
-		::System::UInt32 EntityID; // 0x30
-		::System::Single Offset; // 0x34
+		::System::Single Offset; // 0x30
+		::System::UInt32 EntityID; // 0x34
 
 		::System::Void _ctor()
 		{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CameraProperties__m_ShadowCullPlanes_e__FixedBuffer_TypeDefinitionIndex = 6248;
+	inline static constexpr unsigned int CameraProperties__m_ShadowCullPlanes_e__FixedBuffer_TypeDefinitionIndex = 6251;
 
 	struct alignas(4) CameraProperties__m_ShadowCullPlanes_e__FixedBuffer
 	{

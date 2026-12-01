@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TextEditor_DblClickSnapping_TypeDefinitionIndex = 6444;
+	inline static constexpr unsigned int TextEditor_DblClickSnapping_TypeDefinitionIndex = 6447;
 
 	enum class TextEditor_DblClickSnapping : ::System::Byte
 	{

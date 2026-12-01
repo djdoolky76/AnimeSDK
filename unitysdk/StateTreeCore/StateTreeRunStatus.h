@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeRunStatus_TypeDefinitionIndex = 30975;
+	inline static constexpr unsigned int StateTreeRunStatus_TypeDefinitionIndex = 31871;
 
 	enum class StateTreeRunStatus : ::System::Byte
 	{

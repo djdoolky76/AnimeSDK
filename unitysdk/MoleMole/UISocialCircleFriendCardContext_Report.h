@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UISocialCircleFriendCardContext.h"
 
-class MBODLFKOJOP;
+class HGMMCGKEOCK;
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UISOCIALCIRCLEFRIENDCARDCONTEXT_REPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x167C8620)
+#define MOLEMOLE_UISOCIALCIRCLEFRIENDCARDCONTEXT_REPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2080A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleFriendCardContext_Report_TypeDefinitionIndex = 76489;
+	inline static constexpr unsigned int UISocialCircleFriendCardContext_Report_TypeDefinitionIndex = 60886;
 
 	class UISocialCircleFriendCardContext_Report : public ::MoleMole::UISocialCircleFriendCardContext
 	{
 	public:
-		::MBODLFKOJOP* ReportData; // 0x78
-		::System::Func_2<::System::Int32, ::System::Boolean>* OnClickCheckMark; // 0x80
+		::System::Func_2<::System::Int32, ::System::Boolean>* OnClickCheckMark; // 0x78
+		::HGMMCGKEOCK* ReportData; // 0x80
 
 		::System::Void _ctor()
 		{

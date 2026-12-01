@@ -3,7 +3,7 @@
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int SearchFilterOptions_TypeDefinitionIndex = 7409;
+	inline static constexpr unsigned int SearchFilterOptions_TypeDefinitionIndex = 7414;
 
 	enum class SearchFilterOptions : ::System::Int32
 	{

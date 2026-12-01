@@ -1,15 +1,15 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/IFMDDIOEJGI.h"
+#include "unitysdk/ECKKMHGKIKI.h"
 
-#define MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1563D2D0)
-#define MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__ONSHOW_B__3_OFFSET UNITYSDK_OFFSET(0x1563D2E0)
-#define MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__ONSHOW_B__4_OFFSET UNITYSDK_OFFSET(0x1563D320)
+#define MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12B4D700)
+#define MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__ONSHOW_B__3_OFFSET UNITYSDK_OFFSET(0x12B4D710)
+#define MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__ONSHOW_B__4_OFFSET UNITYSDK_OFFSET(0x12B4D750)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVRBossBattlePageController___c__DisplayClass16_0_TypeDefinitionIndex = 63019;
+	inline static constexpr unsigned int UIVRBossBattlePageController___c__DisplayClass16_0_TypeDefinitionIndex = 68905;
 
 	class UIVRBossBattlePageController___c__DisplayClass16_0 : public ::System::Object
 	{
@@ -21,14 +21,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _OnShow_b__3(::IFMDDIOEJGI preview)
+		::System::Boolean _OnShow_b__3(::ECKKMHGKIKI preview)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::IFMDDIOEJGI))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__ONSHOW_B__3_OFFSET))(this, preview);
+			return ((::System::Boolean(*)(::PVOID, ::ECKKMHGKIKI))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__ONSHOW_B__3_OFFSET))(this, preview);
 		}
 
-		::System::Boolean _OnShow_b__4(::IFMDDIOEJGI preview)
+		::System::Boolean _OnShow_b__4(::ECKKMHGKIKI preview)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::IFMDDIOEJGI))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__ONSHOW_B__4_OFFSET))(this, preview);
+			return ((::System::Boolean(*)(::PVOID, ::ECKKMHGKIKI))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVRBOSSBATTLEPAGECONTROLLER___C__DISPLAYCLASS16_0__ONSHOW_B__4_OFFSET))(this, preview);
 		}
 	};
 }

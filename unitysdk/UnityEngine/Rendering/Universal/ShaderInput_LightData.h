@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ShaderInput_LightData_TypeDefinitionIndex = 18300;
+	inline static constexpr unsigned int ShaderInput_LightData_TypeDefinitionIndex = 18871;
 
 	struct alignas(4) ShaderInput_LightData
 	{

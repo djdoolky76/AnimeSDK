@@ -5,11 +5,11 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Texture2D; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SCREENRAINDROPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16E885B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SCREENRAINDROPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12CD2840)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ScreenRainDropConfig_TypeDefinitionIndex = 26799;
+	inline static constexpr unsigned int ScreenRainDropConfig_TypeDefinitionIndex = 27951;
 
 	class ScreenRainDropConfig : public ::System::Object
 	{

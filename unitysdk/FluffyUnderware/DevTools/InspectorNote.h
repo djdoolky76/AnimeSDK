@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_INSPECTORNOTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5EA60)
+#define FLUFFYUNDERWARE_DEVTOOLS_INSPECTORNOTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D7C40)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int InspectorNote_TypeDefinitionIndex = 28433;
+	inline static constexpr unsigned int InspectorNote_TypeDefinitionIndex = 29329;
 
 	class InspectorNote : public ::FluffyUnderware::DevTools::DTVersionedMonoBehaviour
 	{

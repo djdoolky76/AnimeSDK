@@ -7,17 +7,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_GALGAMEARGUENPCENTERACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x11918E40)
+#define MOLEMOLE_GALGAME_GALGAMEARGUENPCENTERACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x16E5A370)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalgameArgueNPCEnterAction_TypeDefinitionIndex = 91954;
+	inline static constexpr unsigned int GalgameArgueNPCEnterAction_TypeDefinitionIndex = 43612;
 
 	class GalgameArgueNPCEnterAction : public ::MoleMole::GalGame::GalGameNPCActionBase
 	{
 	public:
-		::System::String* backgroundKey; // 0x40
-		::System::String* depthTexturePath; // 0x48
+		::System::String* depthTexturePath; // 0x40
+		::System::String* backgroundKey; // 0x48
 		::System::Boolean useMainCityTimeBackGround; // 0x50
 		::System::Byte _padding0[0x3];
 		::MoleMole::GalGame::GalgameFilterType filterType; // 0x54

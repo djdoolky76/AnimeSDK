@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelResultDelayEvent_DelayItem_TypeDefinitionIndex = 76571;
+	inline static constexpr unsigned int UILevelResultDelayEvent_DelayItem_TypeDefinitionIndex = 73438;
 
 	struct alignas(8) UILevelResultDelayEvent_DelayItem
 	{

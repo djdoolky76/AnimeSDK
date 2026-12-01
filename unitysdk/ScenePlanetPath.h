@@ -4,9 +4,9 @@
 
 class ScenePlanetPath_SinglePath;
 
-#define SCENEPLANETPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4448A0)
+#define SCENEPLANETPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x1E45BC70)
 
-inline static constexpr unsigned int ScenePlanetPath_TypeDefinitionIndex = 27218;
+inline static constexpr unsigned int ScenePlanetPath_TypeDefinitionIndex = 27332;
 
 class ScenePlanetPath : public ::UnityEngine::MonoBehaviour
 {

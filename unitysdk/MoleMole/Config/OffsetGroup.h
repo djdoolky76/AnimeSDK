@@ -5,41 +5,41 @@
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class FKNIEPCILLG;
+class LODKMMPEDHL;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_OFFSETGROUP_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1A047870)
-#define MOLEMOLE_CONFIG_OFFSETGROUP_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1A047D60)
-#define MOLEMOLE_CONFIG_OFFSETGROUP_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1A0478D0)
-#define MOLEMOLE_CONFIG_OFFSETGROUP_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1A047DE0)
-#define MOLEMOLE_CONFIG_OFFSETGROUP__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A047750)
-#define MOLEMOLE_CONFIG_OFFSETGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1A047860)
+#define MOLEMOLE_CONFIG_OFFSETGROUP_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x18CC4D10)
+#define MOLEMOLE_CONFIG_OFFSETGROUP_FROMFLX_OFFSET UNITYSDK_OFFSET(0x18CC5200)
+#define MOLEMOLE_CONFIG_OFFSETGROUP_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x18CC4D70)
+#define MOLEMOLE_CONFIG_OFFSETGROUP_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x18CC5280)
+#define MOLEMOLE_CONFIG_OFFSETGROUP__CCTOR_OFFSET UNITYSDK_OFFSET(0x18CC4BF0)
+#define MOLEMOLE_CONFIG_OFFSETGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x18CC4D00)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int OffsetGroup_TypeDefinitionIndex = 48968;
+	inline static constexpr unsigned int OffsetGroup_TypeDefinitionIndex = 46197;
 
 	class OffsetGroup : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::MoleMole::Config::OffsetGroup*>** StaticGet_DEFAULT_GROUPS()
-		{
-			return (::System::Collections::Generic::List_1<::MoleMole::Config::OffsetGroup*>**)Il2CppClass::FromTypeDefinitionIndex(OffsetGroup_TypeDefinitionIndex)->GetStaticField(0x46270);
-		}
 		static ::MoleMole::Config::OffsetGroup** StaticGet_ZERO()
 		{
-			return (::MoleMole::Config::OffsetGroup**)Il2CppClass::FromTypeDefinitionIndex(OffsetGroup_TypeDefinitionIndex)->GetStaticField(0x46278);
+			return (::MoleMole::Config::OffsetGroup**)Il2CppClass::FromTypeDefinitionIndex(OffsetGroup_TypeDefinitionIndex)->GetStaticField(0x442F0);
 		}
-		::UnityEngine::Vector3 AngleOffset; // 0x10
-		::UnityEngine::Vector3 BackupPositionOffset; // 0x1C
-		::System::Boolean IsUseRotationXZ; // 0x28
-		::System::Boolean IsClampOffsetDistance; // 0x29
-		::System::Boolean IsUseRotationY; // 0x2A
+		static ::System::Collections::Generic::List_1<::MoleMole::Config::OffsetGroup*>** StaticGet_DEFAULT_GROUPS()
+		{
+			return (::System::Collections::Generic::List_1<::MoleMole::Config::OffsetGroup*>**)Il2CppClass::FromTypeDefinitionIndex(OffsetGroup_TypeDefinitionIndex)->GetStaticField(0x442F8);
+		}
+		::UnityEngine::Vector3 RandomPositionRange; // 0x10
+		::UnityEngine::Vector3 AngleOffset; // 0x1C
+		::System::Boolean IsClampOffsetDistance; // 0x28
+		::System::Boolean IsUseRotationY; // 0x29
+		::System::Boolean IsUseRotationXZ; // 0x2A
 		::System::Byte _padding0[0x1];
-		::UnityEngine::Vector3 BackupAngleOffset; // 0x2C
-		::UnityEngine::Vector3 PositionOffset; // 0x38
-		::UnityEngine::Vector3 RandomAngleRange; // 0x44
-		::UnityEngine::Vector3 RandomPositionRange; // 0x50
+		::UnityEngine::Vector3 BackupPositionOffset; // 0x2C
+		::UnityEngine::Vector3 RandomAngleRange; // 0x38
+		::UnityEngine::Vector3 PositionOffset; // 0x44
+		::UnityEngine::Vector3 BackupAngleOffset; // 0x50
 
 		static ::System::Void _cctor()
 		{
@@ -51,14 +51,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_OFFSETGROUP__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_OFFSETGROUP_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_OFFSETGROUP_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_OFFSETGROUP_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_OFFSETGROUP_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)

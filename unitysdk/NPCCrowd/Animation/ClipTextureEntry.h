@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
-#define NPCCROWD_ANIMATION_CLIPTEXTUREENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x114C8060)
+#define NPCCROWD_ANIMATION_CLIPTEXTUREENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0xC92DF80)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int ClipTextureEntry_TypeDefinitionIndex = 87647;
+	inline static constexpr unsigned int ClipTextureEntry_TypeDefinitionIndex = 75451;
 
 	class ClipTextureEntry : public ::System::Object
 	{

@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIWidgetController.h"
 
-#define MOLEMOLE_UIURBANMAPPOINTWIDGETCONTROLLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x113665E0)
-#define MOLEMOLE_UIURBANMAPPOINTWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x11366580)
+#define MOLEMOLE_UIURBANMAPPOINTWIDGETCONTROLLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x13F8F060)
+#define MOLEMOLE_UIURBANMAPPOINTWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x13F8F000)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapPointWidgetController_TypeDefinitionIndex = 82190;
+	inline static constexpr unsigned int UIUrbanMapPointWidgetController_TypeDefinitionIndex = 95815;
 
 	class UIUrbanMapPointWidgetController : public ::MoleMole::UIWidgetController
 	{
 	public:
 		static ::System::Boolean* StaticGet_NeedCachePoint()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIUrbanMapPointWidgetController_TypeDefinitionIndex)->GetStaticField(0xEA20);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIUrbanMapPointWidgetController_TypeDefinitionIndex)->GetStaticField(0x101E0);
 		}
 
 		::System::Void _ctor()

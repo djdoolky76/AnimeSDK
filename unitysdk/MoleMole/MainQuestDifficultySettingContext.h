@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/MainQuestDifficultyLevel.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_MAINQUESTDIFFICULTYSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x135A0140)
+#define MOLEMOLE_MAINQUESTDIFFICULTYSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x151241B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MainQuestDifficultySettingContext_TypeDefinitionIndex = 45402;
+	inline static constexpr unsigned int MainQuestDifficultySettingContext_TypeDefinitionIndex = 44389;
 
 	class MainQuestDifficultySettingContext : public ::MoleMole::SystemSettingContextBase
 	{

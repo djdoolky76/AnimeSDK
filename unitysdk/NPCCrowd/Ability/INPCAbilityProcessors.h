@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int INPCAbilityProcessors_TypeDefinitionIndex = 70637;
+	inline static constexpr unsigned int INPCAbilityProcessors_TypeDefinitionIndex = 40987;
 
 	class INPCAbilityProcessors
 	{

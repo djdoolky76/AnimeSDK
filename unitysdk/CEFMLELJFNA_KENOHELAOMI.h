@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class CEFMLELJFNA;
+class HBCPCBDJODE;
+class JOGNOKHBPEL;
+class KFGDCEJOPEF;
+namespace System { class String; }
+
+#define CEFMLELJFNA_KENOHELAOMI_DFCJHHBJMBP_OFFSET UNITYSDK_OFFSET(0x18F563D0)
+#define CEFMLELJFNA_KENOHELAOMI_IBDFHLJDLPE_OFFSET UNITYSDK_OFFSET(0x18F56530)
+#define CEFMLELJFNA_KENOHELAOMI_LMEFABAGOAN_OFFSET UNITYSDK_OFFSET(0x18F56340)
+#define CEFMLELJFNA_KENOHELAOMI__CTOR_OFFSET UNITYSDK_OFFSET(0x18F56330)
+
+inline static constexpr unsigned int CEFMLELJFNA_KENOHELAOMI_TypeDefinitionIndex = 41169;
+
+class CEFMLELJFNA_KENOHELAOMI : public ::System::Object
+{
+public:
+	::HBCPCBDJODE* KLFGMIPHBNG; // 0x10
+	::System::String* OBNIEHHJDBI; // 0x18
+	::CEFMLELJFNA* FNBOEMNMCMG; // 0x20
+	::KFGDCEJOPEF* GDNNCNNHOIB; // 0x28
+	::JOGNOKHBPEL* NDHIOAMFAFK; // 0x30
+	::System::Single HPILIAKKAAI; // 0x38
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CEFMLELJFNA_KENOHELAOMI__CTOR_OFFSET))(this);
+	}
+
+	::System::Void LMEFABAGOAN(::System::UInt32 GJFHHEBPBIF, ::System::UInt32 KCOOENBJFGO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + CEFMLELJFNA_KENOHELAOMI_LMEFABAGOAN_OFFSET))(this, GJFHHEBPBIF, KCOOENBJFGO);
+	}
+
+	::System::Void DFCJHHBJMBP(::System::UInt32 GJFHHEBPBIF, ::System::UInt32 KCOOENBJFGO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + CEFMLELJFNA_KENOHELAOMI_DFCJHHBJMBP_OFFSET))(this, GJFHHEBPBIF, KCOOENBJFGO);
+	}
+
+	::System::Void IBDFHLJDLPE(::System::UInt32 GJFHHEBPBIF)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + CEFMLELJFNA_KENOHELAOMI_IBDFHLJDLPE_OFFSET))(this, GJFHHEBPBIF);
+	}
+};

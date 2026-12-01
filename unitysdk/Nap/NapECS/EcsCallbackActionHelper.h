@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsCallbackActionHelper_TypeDefinitionIndex = 35973;
+	inline static constexpr unsigned int EcsCallbackActionHelper_TypeDefinitionIndex = 36880;
 
 	class EcsCallbackActionHelper : public ::System::Object
 	{

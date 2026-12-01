@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/AIOGGGIHCAE_CIFBPIABDBJ.h"
+#include "unitysdk/MDCBEEEMEFL_NOCGMHGCIKM.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_MONOBASEPERPSTAGE_START_OFFSET UNITYSDK_OFFSET(0x14AF7610)
-#define MOLEMOLE_MONOBASEPERPSTAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x14AF7650)
+#define MOLEMOLE_MONOBASEPERPSTAGE_START_OFFSET UNITYSDK_OFFSET(0x13D1DA70)
+#define MOLEMOLE_MONOBASEPERPSTAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x13D1DAB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoBasePerpStage_TypeDefinitionIndex = 90069;
+	inline static constexpr unsigned int MonoBasePerpStage_TypeDefinitionIndex = 78242;
 
 	class MonoBasePerpStage : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::AIOGGGIHCAE_CIFBPIABDBJ gameType; // 0x18
+		::MDCBEEEMEFL_NOCGMHGCIKM gameType; // 0x18
 		::System::Byte _padding0[0x4];
 		::System::String* bornPosName; // 0x20
 		::System::Boolean IsActLevel; // 0x28

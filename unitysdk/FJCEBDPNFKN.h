@@ -1,0 +1,35 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class GCAMNIEAICL;
+
+#define FJCEBDPNFKN_ACLPELEKBJK_OFFSET UNITYSDK_OFFSET(0x184E8680)
+#define FJCEBDPNFKN_BNGKFJLHMEI_OFFSET UNITYSDK_OFFSET(0x184E85A0)
+#define FJCEBDPNFKN_ELKCEDCAOHN_OFFSET UNITYSDK_OFFSET(0x184E8490)
+#define FJCEBDPNFKN__CTOR_OFFSET UNITYSDK_OFFSET(0x184E83F0)
+
+inline static constexpr unsigned int FJCEBDPNFKN_TypeDefinitionIndex = 90727;
+
+class FJCEBDPNFKN
+{
+public:
+	::System::Void _ctor(::System::Int32 JMKEBFJIHPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + FJCEBDPNFKN__CTOR_OFFSET))(this, JMKEBFJIHPB);
+	}
+
+	::System::Void ELKCEDCAOHN(::GCAMNIEAICL* EBKGGGDEHMD)
+	{
+		return ((::System::Void(*)(::PVOID, ::GCAMNIEAICL*))((::PBYTE)hIl2Cpp + FJCEBDPNFKN_ELKCEDCAOHN_OFFSET))(this, EBKGGGDEHMD);
+	}
+
+	::System::Int32 BNGKFJLHMEI()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FJCEBDPNFKN_BNGKFJLHMEI_OFFSET))(this);
+	}
+
+	::GCAMNIEAICL* ACLPELEKBJK()
+	{
+		return ((::GCAMNIEAICL*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJCEBDPNFKN_ACLPELEKBJK_OFFSET))(this);
+	}
+};

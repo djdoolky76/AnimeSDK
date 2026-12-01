@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FlowCanvas/Nodes/CallableActionNode.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_MARKAREAMONSTERCLEAR_INVOKE_OFFSET UNITYSDK_OFFSET(0x139E0750)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_MARKAREAMONSTERCLEAR__CTOR_OFFSET UNITYSDK_OFFSET(0x139E07E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_MARKAREAMONSTERCLEAR_INVOKE_OFFSET UNITYSDK_OFFSET(0x17250B80)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_MARKAREAMONSTERCLEAR__CTOR_OFFSET UNITYSDK_OFFSET(0x17250C10)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_AbyssS2_MarkAreaMonsterClear_TypeDefinitionIndex = 79241;
+	inline static constexpr unsigned int LD_AbyssS2_MarkAreaMonsterClear_TypeDefinitionIndex = 44703;
 
 	class LD_AbyssS2_MarkAreaMonsterClear : public ::FlowCanvas::Nodes::CallableActionNode
 	{

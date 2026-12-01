@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/BladeIllusionNPCInfo.h"
 #include "unitysdk/Sirenix/OdinInspector/SerializedScriptableObject.h"
 
-#define MOLEMOLE_BLADEILLUSIONNPCGROUPDATASO__CTOR_OFFSET UNITYSDK_OFFSET(0xFA89E60)
+#define MOLEMOLE_BLADEILLUSIONNPCGROUPDATASO__CTOR_OFFSET UNITYSDK_OFFSET(0x125778D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BladeIllusionNPCGroupDataSo_TypeDefinitionIndex = 90091;
+	inline static constexpr unsigned int BladeIllusionNPCGroupDataSo_TypeDefinitionIndex = 66200;
 
 	class BladeIllusionNPCGroupDataSo : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

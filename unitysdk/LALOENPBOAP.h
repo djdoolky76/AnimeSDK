@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class KOGFHPBHJLL;
+class MMBBJPKNCOJ;
+
+#define LALOENPBOAP_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x167FF3C0)
+#define LALOENPBOAP_FFKCBCKHHIO_OFFSET UNITYSDK_OFFSET(0x167FF210)
+#define LALOENPBOAP_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x167FF000)
+#define LALOENPBOAP__CTOR_OFFSET UNITYSDK_OFFSET(0x167FEFF0)
+
+inline static constexpr unsigned int LALOENPBOAP_TypeDefinitionIndex = 72029;
+
+class LALOENPBOAP
+{
+public:
+	::System::Void _ctor(::KOGFHPBHJLL* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KOGFHPBHJLL*))((::PBYTE)hIl2Cpp + LALOENPBOAP__CTOR_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + LALOENPBOAP_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + LALOENPBOAP_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void FFKCBCKHHIO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LALOENPBOAP_FFKCBCKHHIO_OFFSET))(this);
+	}
+};

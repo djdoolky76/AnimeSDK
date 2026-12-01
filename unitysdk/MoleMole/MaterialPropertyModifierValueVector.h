@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MaterialPropertyModifierValueVector_TypeDefinitionIndex = 57723;
+	inline static constexpr unsigned int MaterialPropertyModifierValueVector_TypeDefinitionIndex = 74994;
 
 	struct alignas(4) MaterialPropertyModifierValueVector
 	{

@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DistortionBlitCBuffer_TypeDefinitionIndex = 26150;
+	inline static constexpr unsigned int DistortionBlitCBuffer_TypeDefinitionIndex = 27744;
 
 	struct alignas(4) DistortionBlitCBuffer
 	{

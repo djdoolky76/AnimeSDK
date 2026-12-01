@@ -1,0 +1,84 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LDHGCBKDAMB.h"
+
+class EBHEMJHHCFE;
+class HPDFKAJBNDJ;
+class MBEPEBFDHGC_HDDFEHJDLOC;
+class OKMLDFKFHJA;
+namespace System { class Action; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define FMEDPONKFLA_AEPGMEHNKPI_OFFSET UNITYSDK_OFFSET(0x18EA98B0)
+#define FMEDPONKFLA_CGDHAOILGGA_OFFSET UNITYSDK_OFFSET(0x18EA9720)
+#define FMEDPONKFLA_ELHLDIHJLHE_OFFSET UNITYSDK_OFFSET(0x18EA9BE0)
+#define FMEDPONKFLA_JKCAIIFMMLP_OFFSET UNITYSDK_OFFSET(0x18EA9290)
+#define FMEDPONKFLA_LCMDMMJNKMO_1_OFFSET UNITYSDK_OFFSET(0x18EA9D70)
+#define FMEDPONKFLA_LCMDMMJNKMO_OFFSET UNITYSDK_OFFSET(0x18EA99E0)
+#define FMEDPONKFLA_LGPLDIEGOLJ_OFFSET UNITYSDK_OFFSET(0x18EA9540)
+#define FMEDPONKFLA_LNEGBNPLFHN_OFFSET UNITYSDK_OFFSET(0x18EA9F30)
+#define FMEDPONKFLA_MLBIAEAFAOL_OFFSET UNITYSDK_OFFSET(0x18EA9340)
+#define FMEDPONKFLA_ONSTART_OFFSET UNITYSDK_OFFSET(0x18EA9250)
+#define FMEDPONKFLA__CTOR_OFFSET UNITYSDK_OFFSET(0x18EA9330)
+
+inline static constexpr unsigned int FMEDPONKFLA_TypeDefinitionIndex = 73984;
+
+class FMEDPONKFLA : public ::LDHGCBKDAMB
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FMEDPONKFLA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OnStart()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FMEDPONKFLA_ONSTART_OFFSET))(this);
+	}
+
+	::System::Void JKCAIIFMMLP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FMEDPONKFLA_JKCAIIFMMLP_OFFSET))(this);
+	}
+
+	::System::Void MLBIAEAFAOL(::System::Collections::Generic::List_1<::System::UInt32>* GDCNOAOGHFB, ::System::Action_1<::HPDFKAJBNDJ*>* CHHPHKDPAFL, ::MBEPEBFDHGC_HDDFEHJDLOC* HCJBPBDEPJK)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Action_1<::HPDFKAJBNDJ*>*, ::MBEPEBFDHGC_HDDFEHJDLOC*))((::PBYTE)hIl2Cpp + FMEDPONKFLA_MLBIAEAFAOL_OFFSET))(this, GDCNOAOGHFB, CHHPHKDPAFL, HCJBPBDEPJK);
+	}
+
+	::System::Void LGPLDIEGOLJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FMEDPONKFLA_LGPLDIEGOLJ_OFFSET))(this);
+	}
+
+	::System::Void CGDHAOILGGA(::System::Action* PKEMPOEHCNP, ::MBEPEBFDHGC_HDDFEHJDLOC* HCJBPBDEPJK)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Action*, ::MBEPEBFDHGC_HDDFEHJDLOC*))((::PBYTE)hIl2Cpp + FMEDPONKFLA_CGDHAOILGGA_OFFSET))(this, PKEMPOEHCNP, HCJBPBDEPJK);
+	}
+
+	::System::Void AEPGMEHNKPI(::EBHEMJHHCFE* ICDDDOANOLI)
+	{
+		return ((::System::Void(*)(::PVOID, ::EBHEMJHHCFE*))((::PBYTE)hIl2Cpp + FMEDPONKFLA_AEPGMEHNKPI_OFFSET))(this, ICDDDOANOLI);
+	}
+
+	::System::Void LCMDMMJNKMO(::System::Collections::Generic::List_1<::System::UInt32>* GDCNOAOGHFB, ::System::Action_1<::OKMLDFKFHJA*>* CHHPHKDPAFL, ::MBEPEBFDHGC_HDDFEHJDLOC* HCJBPBDEPJK)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Action_1<::OKMLDFKFHJA*>*, ::MBEPEBFDHGC_HDDFEHJDLOC*))((::PBYTE)hIl2Cpp + FMEDPONKFLA_LCMDMMJNKMO_OFFSET))(this, GDCNOAOGHFB, CHHPHKDPAFL, HCJBPBDEPJK);
+	}
+
+	::System::Void ELHLDIHJLHE(::System::Action* PKEMPOEHCNP, ::MBEPEBFDHGC_HDDFEHJDLOC* HCJBPBDEPJK)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Action*, ::MBEPEBFDHGC_HDDFEHJDLOC*))((::PBYTE)hIl2Cpp + FMEDPONKFLA_ELHLDIHJLHE_OFFSET))(this, PKEMPOEHCNP, HCJBPBDEPJK);
+	}
+
+	::System::Void LCMDMMJNKMO_1(::System::UInt32 KEHKNOGKFGJ, ::System::Action_1<::OKMLDFKFHJA*>* CHHPHKDPAFL, ::MBEPEBFDHGC_HDDFEHJDLOC* HCJBPBDEPJK)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Action_1<::OKMLDFKFHJA*>*, ::MBEPEBFDHGC_HDDFEHJDLOC*))((::PBYTE)hIl2Cpp + FMEDPONKFLA_LCMDMMJNKMO_1_OFFSET))(this, KEHKNOGKFGJ, CHHPHKDPAFL, HCJBPBDEPJK);
+	}
+
+	::System::Void LNEGBNPLFHN(::System::UInt32 COEPJIOCKDK, ::System::Action* PKEMPOEHCNP, ::MBEPEBFDHGC_HDDFEHJDLOC* HCJBPBDEPJK)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Action*, ::MBEPEBFDHGC_HDDFEHJDLOC*))((::PBYTE)hIl2Cpp + FMEDPONKFLA_LNEGBNPLFHN_OFFSET))(this, COEPJIOCKDK, PKEMPOEHCNP, HCJBPBDEPJK);
+	}
+};

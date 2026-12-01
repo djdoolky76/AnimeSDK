@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGDIGIBOOEFFECT_PLAYEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0xFFF18E0)
+#define MOLEMOLE_CONFIGDIGIBOOEFFECT_PLAYEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8E85F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDigibooEffect_PlayEffect_TypeDefinitionIndex = 81398;
+	inline static constexpr unsigned int ConfigDigibooEffect_PlayEffect_TypeDefinitionIndex = 43535;
 
 	class ConfigDigibooEffect_PlayEffect : public ::MoleMole::ConfigDigibooEffect_EffectAction
 	{

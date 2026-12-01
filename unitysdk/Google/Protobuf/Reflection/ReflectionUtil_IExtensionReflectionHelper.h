@@ -3,7 +3,7 @@
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int ReflectionUtil_IExtensionReflectionHelper_TypeDefinitionIndex = 18081;
+	inline static constexpr unsigned int ReflectionUtil_IExtensionReflectionHelper_TypeDefinitionIndex = 18776;
 
 	class ReflectionUtil_IExtensionReflectionHelper
 	{

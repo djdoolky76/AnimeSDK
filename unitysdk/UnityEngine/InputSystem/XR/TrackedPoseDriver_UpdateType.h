@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::XR
 {
-	inline static constexpr unsigned int TrackedPoseDriver_UpdateType_TypeDefinitionIndex = 31788;
+	inline static constexpr unsigned int TrackedPoseDriver_UpdateType_TypeDefinitionIndex = 32696;
 
 	enum class TrackedPoseDriver_UpdateType : ::System::Int32
 	{

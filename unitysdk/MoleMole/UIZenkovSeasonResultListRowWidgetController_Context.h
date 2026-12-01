@@ -5,21 +5,22 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIZENKOVSEASONRESULTLISTROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170D8FA0)
+#define MOLEMOLE_UIZENKOVSEASONRESULTLISTROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193A5B00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovSeasonResultListRowWidgetController_Context_TypeDefinitionIndex = 71007;
+	inline static constexpr unsigned int UIZenkovSeasonResultListRowWidgetController_Context_TypeDefinitionIndex = 54548;
 
 	class UIZenkovSeasonResultListRowWidgetController_Context : public ::System::Object
 	{
 	public:
-		::System::String* BuildingName; // 0x10
-		::Foundation::AssetPath IconPath; // 0x18
-		::System::Int32 MaxLevel; // 0x28
-		::System::Int32 CurrentLevel; // 0x2C
-		::System::Boolean IsLocked; // 0x30
-		::System::Boolean UseTalentFormat; // 0x31
+		::Foundation::AssetPath IconPath; // 0x10
+		::System::String* BuildingName; // 0x20
+		::System::Boolean IsLocked; // 0x28
+		::System::Boolean UseTalentFormat; // 0x29
+		::System::Byte _padding0[0x2];
+		::System::Int32 MaxLevel; // 0x2C
+		::System::Int32 CurrentLevel; // 0x30
 
 		::System::Void _ctor()
 		{

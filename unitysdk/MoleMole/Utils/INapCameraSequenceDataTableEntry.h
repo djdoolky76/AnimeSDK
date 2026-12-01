@@ -3,7 +3,7 @@
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int INapCameraSequenceDataTableEntry_TypeDefinitionIndex = 77036;
+	inline static constexpr unsigned int INapCameraSequenceDataTableEntry_TypeDefinitionIndex = 84179;
 
 	class INapCameraSequenceDataTableEntry
 	{

@@ -10,20 +10,20 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CINEMANPCOFFSETSO_AHAOLEDCGHK_OFFSET UNITYSDK_OFFSET(0xFA9E640)
-#define MOLEMOLE_CINEMANPCOFFSETSO_BBOMJDBNHIC_OFFSET UNITYSDK_OFFSET(0xFA9DDA0)
-#define MOLEMOLE_CINEMANPCOFFSETSO_BPIMJLAIFMC_OFFSET UNITYSDK_OFFSET(0xFA9EAC0)
-#define MOLEMOLE_CINEMANPCOFFSETSO_EBCFEHBPKON_OFFSET UNITYSDK_OFFSET(0xFA9D940)
-#define MOLEMOLE_CINEMANPCOFFSETSO_GET_CAMERADICT_OFFSET UNITYSDK_OFFSET(0xFA9D9C0)
-#define MOLEMOLE_CINEMANPCOFFSETSO_GET_PERFORMERDICT_OFFSET UNITYSDK_OFFSET(0xFA9D9B0)
-#define MOLEMOLE_CINEMANPCOFFSETSO_IGGMMEFBNNH_OFFSET UNITYSDK_OFFSET(0xFA9E8A0)
-#define MOLEMOLE_CINEMANPCOFFSETSO_LAJCOPJAEHM_OFFSET UNITYSDK_OFFSET(0xFA9DAB0)
-#define MOLEMOLE_CINEMANPCOFFSETSO_OMBBFKNAMIO_OFFSET UNITYSDK_OFFSET(0xFA9E430)
-#define MOLEMOLE_CINEMANPCOFFSETSO__CTOR_OFFSET UNITYSDK_OFFSET(0xFA9D9D0)
+#define MOLEMOLE_CINEMANPCOFFSETSO_EMNJNGFNLIE_OFFSET UNITYSDK_OFFSET(0x1258C900)
+#define MOLEMOLE_CINEMANPCOFFSETSO_FDBCNJBFKMI_OFFSET UNITYSDK_OFFSET(0x1258BD60)
+#define MOLEMOLE_CINEMANPCOFFSETSO_GET_CAMERADICT_OFFSET UNITYSDK_OFFSET(0x1258B810)
+#define MOLEMOLE_CINEMANPCOFFSETSO_GET_PERFORMERDICT_OFFSET UNITYSDK_OFFSET(0x1258B800)
+#define MOLEMOLE_CINEMANPCOFFSETSO_GHMCHPMDANM_OFFSET UNITYSDK_OFFSET(0x1258B790)
+#define MOLEMOLE_CINEMANPCOFFSETSO_GJPPAOAAKPF_OFFSET UNITYSDK_OFFSET(0x1258BB00)
+#define MOLEMOLE_CINEMANPCOFFSETSO_GKFFGDJMOME_OFFSET UNITYSDK_OFFSET(0x1258C6E0)
+#define MOLEMOLE_CINEMANPCOFFSETSO_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x1258C050)
+#define MOLEMOLE_CINEMANPCOFFSETSO_NNAJOHNMJCM_OFFSET UNITYSDK_OFFSET(0x1258B900)
+#define MOLEMOLE_CINEMANPCOFFSETSO__CTOR_OFFSET UNITYSDK_OFFSET(0x1258B820)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CinemaNpcOffsetSo_TypeDefinitionIndex = 72051;
+	inline static constexpr unsigned int CinemaNpcOffsetSo_TypeDefinitionIndex = 67366;
 
 	class CinemaNpcOffsetSo : public ::UnityEngine::ScriptableObject
 	{
@@ -37,9 +37,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO__CTOR_OFFSET))(this);
 		}
 
-		::System::String* EBCFEHBPKON()
+		::System::String* GHMCHPMDANM()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_EBCFEHBPKON_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_GHMCHPMDANM_OFFSET))(this);
 		}
 
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::PerformerPositionData*>* get_PerformerDict()
@@ -52,34 +52,34 @@ namespace MoleMole
 			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::CameraPositionData*>*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_GET_CAMERADICT_OFFSET))(this);
 		}
 
-		::MoleMole::PerformerPositionData* LAJCOPJAEHM(::System::Int32 NMPKGJELPFH)
+		::System::Void NNAJOHNMJCM(::System::Int32 LLLPGCLLDOM, ::System::Int32 IDMAGCDCLOC, ::System::String* LOFDDLEGHFI, ::UnityEngine::Vector3 FAMHCMKDHNF, ::UnityEngine::Vector3 GPFCLIJHAMB)
 		{
-			return ((::MoleMole::PerformerPositionData*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_LAJCOPJAEHM_OFFSET))(this, NMPKGJELPFH);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::String*, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_NNAJOHNMJCM_OFFSET))(this, LLLPGCLLDOM, IDMAGCDCLOC, LOFDDLEGHFI, FAMHCMKDHNF, GPFCLIJHAMB);
 		}
 
-		::System::Collections::Generic::List_1<::MoleMole::GameObjectPositionData*>* OMBBFKNAMIO(::System::Int32 NMPKGJELPFH, ::System::Int32 FKMIBGLCHHC)
+		::MoleMole::PerformerPositionData* FDBCNJBFKMI(::System::Int32 LLLPGCLLDOM)
 		{
-			return ((::System::Collections::Generic::List_1<::MoleMole::GameObjectPositionData*>*(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_OMBBFKNAMIO_OFFSET))(this, NMPKGJELPFH, FKMIBGLCHHC);
+			return ((::MoleMole::PerformerPositionData*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_FDBCNJBFKMI_OFFSET))(this, LLLPGCLLDOM);
 		}
 
-		::System::Void BBOMJDBNHIC()
+		::MoleMole::CameraPositionData* GJPPAOAAKPF(::System::Int32 LLLPGCLLDOM, ::System::Int32 IDMAGCDCLOC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_BBOMJDBNHIC_OFFSET))(this);
+			return ((::MoleMole::CameraPositionData*(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_GJPPAOAAKPF_OFFSET))(this, LLLPGCLLDOM, IDMAGCDCLOC);
 		}
 
-		::MoleMole::CameraPositionData* AHAOLEDCGHK(::System::Int32 NMPKGJELPFH, ::System::Int32 FKMIBGLCHHC)
+		::MoleMole::GameObjectPositionData* GKFFGDJMOME(::System::Int32 LLLPGCLLDOM, ::System::Int32 IDMAGCDCLOC, ::System::String* LOFDDLEGHFI)
 		{
-			return ((::MoleMole::CameraPositionData*(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_AHAOLEDCGHK_OFFSET))(this, NMPKGJELPFH, FKMIBGLCHHC);
+			return ((::MoleMole::GameObjectPositionData*(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_GKFFGDJMOME_OFFSET))(this, LLLPGCLLDOM, IDMAGCDCLOC, LOFDDLEGHFI);
 		}
 
-		::MoleMole::GameObjectPositionData* IGGMMEFBNNH(::System::Int32 NMPKGJELPFH, ::System::Int32 FKMIBGLCHHC, ::System::String* IFIKDGDNHFO)
+		::System::Collections::Generic::List_1<::MoleMole::GameObjectPositionData*>* EMNJNGFNLIE(::System::Int32 LLLPGCLLDOM, ::System::Int32 IDMAGCDCLOC)
 		{
-			return ((::MoleMole::GameObjectPositionData*(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_IGGMMEFBNNH_OFFSET))(this, NMPKGJELPFH, FKMIBGLCHHC, IFIKDGDNHFO);
+			return ((::System::Collections::Generic::List_1<::MoleMole::GameObjectPositionData*>*(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_EMNJNGFNLIE_OFFSET))(this, LLLPGCLLDOM, IDMAGCDCLOC);
 		}
 
-		::System::Void BPIMJLAIFMC(::System::Int32 NMPKGJELPFH, ::System::Int32 FKMIBGLCHHC, ::System::String* IFIKDGDNHFO, ::UnityEngine::Vector3 OHOGDOMNHNK, ::UnityEngine::Vector3 BFBELMDIAHI)
+		::System::Void KBMCCJFGBFI()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::String*, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_BPIMJLAIFMC_OFFSET))(this, NMPKGJELPFH, FKMIBGLCHHC, IFIKDGDNHFO, OHOGDOMNHNK, BFBELMDIAHI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMANPCOFFSETSO_KBMCCJFGBFI_OFFSET))(this);
 		}
 	};
 }

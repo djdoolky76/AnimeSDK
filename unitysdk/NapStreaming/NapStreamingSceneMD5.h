@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NAPSTREAMING_NAPSTREAMINGSCENEMD5_CHECKISDEPENDEQUAL_OFFSET UNITYSDK_OFFSET(0x1004D6D0)
-#define NAPSTREAMING_NAPSTREAMINGSCENEMD5__CTOR_OFFSET UNITYSDK_OFFSET(0x1004D8F0)
+#define NAPSTREAMING_NAPSTREAMINGSCENEMD5_CHECKISDEPENDEQUAL_OFFSET UNITYSDK_OFFSET(0x158E45E0)
+#define NAPSTREAMING_NAPSTREAMINGSCENEMD5__CTOR_OFFSET UNITYSDK_OFFSET(0x158E4800)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int NapStreamingSceneMD5_TypeDefinitionIndex = 79316;
+	inline static constexpr unsigned int NapStreamingSceneMD5_TypeDefinitionIndex = 62374;
 
 	class NapStreamingSceneMD5 : public ::System::Object
 	{

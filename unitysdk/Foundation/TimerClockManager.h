@@ -3,12 +3,12 @@
 
 namespace Foundation { class ITimerClock; }
 
-#define FOUNDATION_TIMERCLOCKMANAGER_GET_TIMERCLOCKROOT_OFFSET UNITYSDK_OFFSET(0x1F3A7BB0)
-#define FOUNDATION_TIMERCLOCKMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3A7C30)
+#define FOUNDATION_TIMERCLOCKMANAGER_GET_TIMERCLOCKROOT_OFFSET UNITYSDK_OFFSET(0x20AAE300)
+#define FOUNDATION_TIMERCLOCKMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x20AAE380)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TimerClockManager_TypeDefinitionIndex = 8245;
+	inline static constexpr unsigned int TimerClockManager_TypeDefinitionIndex = 7892;
 
 	class TimerClockManager
 	{

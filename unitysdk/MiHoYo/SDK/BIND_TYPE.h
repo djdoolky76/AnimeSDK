@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int BIND_TYPE_TypeDefinitionIndex = 19352;
+	inline static constexpr unsigned int BIND_TYPE_TypeDefinitionIndex = 19925;
 
 	enum class BIND_TYPE : ::System::Int32
 	{

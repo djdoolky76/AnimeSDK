@@ -12,24 +12,24 @@ namespace Newtonsoft::Json::Utilities { template <typename T1, typename T2> clas
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALBASE_CLEARERRORCONTEXT_OFFSET UNITYSDK_OFFSET(0x1F282970)
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALBASE_GETERRORCONTEXT_OFFSET UNITYSDK_OFFSET(0x1F2828C0)
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALBASE_GET_DEFAULTREFERENCEMAPPINGS_OFFSET UNITYSDK_OFFSET(0x1F282530)
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALBASE_ISERRORHANDLED_OFFSET UNITYSDK_OFFSET(0x1F2829E0)
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F282800)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALBASE_CLEARERRORCONTEXT_OFFSET UNITYSDK_OFFSET(0x209865A0)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALBASE_GETERRORCONTEXT_OFFSET UNITYSDK_OFFSET(0x209864F0)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALBASE_GET_DEFAULTREFERENCEMAPPINGS_OFFSET UNITYSDK_OFFSET(0x20986160)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALBASE_ISERRORHANDLED_OFFSET UNITYSDK_OFFSET(0x20986610)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x20986430)
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int JsonSerializerInternalBase_TypeDefinitionIndex = 7146;
+	inline static constexpr unsigned int JsonSerializerInternalBase_TypeDefinitionIndex = 7151;
 
 	class JsonSerializerInternalBase : public ::System::Object
 	{
 	public:
 		::Newtonsoft::Json::Utilities::BidirectionalDictionary_2<::System::String*, ::System::Object*>* _mappings; // 0x10
 		::Newtonsoft::Json::Serialization::ErrorContext* _currentErrorContext; // 0x18
-		::Newtonsoft::Json::Serialization::JsonSerializerProxy* InternalSerializer; // 0x20
-		::Newtonsoft::Json::Serialization::ITraceWriter* TraceWriter; // 0x28
-		::Newtonsoft::Json::JsonSerializer* Serializer; // 0x30
+		::Newtonsoft::Json::JsonSerializer* Serializer; // 0x20
+		::Newtonsoft::Json::Serialization::JsonSerializerProxy* InternalSerializer; // 0x28
+		::Newtonsoft::Json::Serialization::ITraceWriter* TraceWriter; // 0x30
 
 		::System::Void _ctor(::Newtonsoft::Json::JsonSerializer* serializer)
 		{

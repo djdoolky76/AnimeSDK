@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class ConfigSurfGameItemAction; }
 
-#define MOLEMOLE_CONFIG_SURFGAMEITEMDATAENTRY_ISVALID_OFFSET UNITYSDK_OFFSET(0x7FF610)
+#define MOLEMOLE_CONFIG_SURFGAMEITEMDATAENTRY_ISVALID_OFFSET UNITYSDK_OFFSET(0x889B00)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SurfGameItemDataEntry_TypeDefinitionIndex = 64547;
+	inline static constexpr unsigned int SurfGameItemDataEntry_TypeDefinitionIndex = 64806;
 
 	struct alignas(8) SurfGameItemDataEntry
 	{

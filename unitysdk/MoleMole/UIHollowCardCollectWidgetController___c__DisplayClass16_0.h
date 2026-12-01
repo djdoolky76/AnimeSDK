@@ -6,19 +6,19 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18C73640)
-#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS16_0__INITSORT_B__1_OFFSET UNITYSDK_OFFSET(0x18C73650)
-#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS16_0__INITSORT_B__3_OFFSET UNITYSDK_OFFSET(0x18C73660)
+#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2B4440)
+#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS16_0__INITSORT_B__1_OFFSET UNITYSDK_OFFSET(0x1B2B4450)
+#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS16_0__INITSORT_B__3_OFFSET UNITYSDK_OFFSET(0x1B2B4460)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCardCollectWidgetController___c__DisplayClass16_0_TypeDefinitionIndex = 84546;
+	inline static constexpr unsigned int UIHollowCardCollectWidgetController___c__DisplayClass16_0_TypeDefinitionIndex = 47938;
 
 	class UIHollowCardCollectWidgetController___c__DisplayClass16_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::String*>* genreNameList; // 0x10
-		::System::Collections::Generic::List_1<::System::String*>* CollectedState; // 0x18
+		::System::Collections::Generic::List_1<::System::String*>* CollectedState; // 0x10
+		::System::Collections::Generic::List_1<::System::String*>* genreNameList; // 0x18
 
 		::System::Void _ctor()
 		{

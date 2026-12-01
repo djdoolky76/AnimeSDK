@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PatrolMove_RotationType_TypeDefinitionIndex = 89321;
+	inline static constexpr unsigned int PatrolMove_RotationType_TypeDefinitionIndex = 92227;
 
 	enum class PatrolMove_RotationType : ::System::Int32
 	{
-		Instant = 0,
 		UseRotationSpeed = 1,
+		Instant = 0,
 	};
 }

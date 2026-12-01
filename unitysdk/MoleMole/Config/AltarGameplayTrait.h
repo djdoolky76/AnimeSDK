@@ -1,41 +1,41 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BOBIJAEPFIF.h"
+#include "unitysdk/DFGKBODJPPO.h"
 #include "unitysdk/MoleMole/Config/ConfigViewObjectTraitBase.h"
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class EKHEOJOFLLA;
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
+class LCNOKPIKJGM;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x131C8410)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x131C8510)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x131C8400)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x131C8F20)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x131C8870)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x131C94C0)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x131C8500)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x131C8F80)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x131C88F0)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x131C9330)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x131C8DE0)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_REJECT_OFFSET UNITYSDK_OFFSET(0x131C98D0)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x131C9910)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x131C9920)
-#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x131C9930)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x14514A70)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x14514B70)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x14514A60)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x14515580)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x14514ED0)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x14515B20)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x14514B60)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x145155E0)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x14514F50)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x14515990)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x14515440)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_REJECT_OFFSET UNITYSDK_OFFSET(0x14515F40)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x14515F80)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x14515F90)
+#define MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x14515FA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AltarGameplayTrait_TypeDefinitionIndex = 49670;
+	inline static constexpr unsigned int AltarGameplayTrait_TypeDefinitionIndex = 96772;
 
 	class AltarGameplayTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
 	public:
-		::BOBIJAEPFIF Role; // 0x18
+		::DFGKBODJPPO Role; // 0x18
 		::System::Int32 OwnerGroup; // 0x1C
 		::System::Int32 OwnerVOConfigID; // 0x20
 
@@ -59,9 +59,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -79,24 +79,24 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::AltarGameplayTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::AltarGameplayTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::AltarGameplayTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::AltarGameplayTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::AltarGameplayTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
-		::System::Boolean GenerateComponent(::EKHEOJOFLLA* buildContext)
+		::System::Boolean GenerateComponent(::LCNOKPIKJGM* buildContext)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
 		}
 
 		static ::System::Boolean Reject(::System::String* message)
@@ -104,14 +104,14 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT_REJECT_OFFSET))(message);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 
-		::System::Boolean __base_GenerateComponent(::EKHEOJOFLLA* P0)
+		::System::Boolean __base_GenerateComponent(::LCNOKPIKJGM* P0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ALTARGAMEPLAYTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
 		}
 	};
 }

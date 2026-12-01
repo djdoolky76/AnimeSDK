@@ -1,8 +1,8 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/AssetPath.h"
-#include "unitysdk/MoleMole/UICpScoreTipScriptNew_FLMELHIGJLN.h"
-#include "unitysdk/MoleMole/UICpScoreTipScriptNew_NAPLKAGDFFH.h"
+#include "unitysdk/MoleMole/UICpScoreTipScriptNew_HJDBGDOJMIF.h"
+#include "unitysdk/MoleMole/UICpScoreTipScriptNew_MDGFBEFIPFC.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
 namespace System { class Action; }
@@ -16,23 +16,23 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Sprite; }
 namespace UnityEngine::UI { class Image; }
 
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_AWAKE_OFFSET UNITYSDK_OFFSET(0x1FF96B80)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_INITDATA_OFFSET UNITYSDK_OFFSET(0x1FF980B0)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_JJPMOINJALK_OFFSET UNITYSDK_OFFSET(0x1FF96BD0)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_REFRESH_OFFSET UNITYSDK_OFFSET(0x1FF97C50)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETEXCLAMATIONMARK_OFFSET UNITYSDK_OFFSET(0x1FF98500)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETGLODMARK_OFFSET UNITYSDK_OFFSET(0x1FF98410)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETLOADER_OFFSET UNITYSDK_OFFSET(0x1FF98060)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETNUM_OFFSET UNITYSDK_OFFSET(0x1FF98760)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETPROPSPRITE_OFFSET UNITYSDK_OFFSET(0x1FF98220)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETRIGHTROOTACTIVE_OFFSET UNITYSDK_OFFSET(0x1FF98700)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETSYMBOL_OFFSET UNITYSDK_OFFSET(0x1FF985E0)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_UPDATE_OFFSET UNITYSDK_OFFSET(0x1FF98870)
-#define MOLEMOLE_UICPSCORETIPSCRIPTNEW__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF98970)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_AWAKE_OFFSET UNITYSDK_OFFSET(0x202FBA40)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_FEHFLHJFAAD_OFFSET UNITYSDK_OFFSET(0x202FBA90)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_INITDATA_OFFSET UNITYSDK_OFFSET(0x202FCF70)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_REFRESH_OFFSET UNITYSDK_OFFSET(0x202FCB10)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETEXCLAMATIONMARK_OFFSET UNITYSDK_OFFSET(0x202FD3C0)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETGLODMARK_OFFSET UNITYSDK_OFFSET(0x202FD2D0)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETLOADER_OFFSET UNITYSDK_OFFSET(0x202FCF20)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETNUM_OFFSET UNITYSDK_OFFSET(0x202FD620)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETPROPSPRITE_OFFSET UNITYSDK_OFFSET(0x202FD0E0)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETRIGHTROOTACTIVE_OFFSET UNITYSDK_OFFSET(0x202FD5C0)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETSYMBOL_OFFSET UNITYSDK_OFFSET(0x202FD4A0)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW_UPDATE_OFFSET UNITYSDK_OFFSET(0x202FD730)
+#define MOLEMOLE_UICPSCORETIPSCRIPTNEW__CTOR_OFFSET UNITYSDK_OFFSET(0x202FD830)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICpScoreTipScriptNew_TypeDefinitionIndex = 96410;
+	inline static constexpr unsigned int UICpScoreTipScriptNew_TypeDefinitionIndex = 100581;
 
 	class UICpScoreTipScriptNew : public ::UnityEngine::MonoBehaviour
 	{
@@ -42,16 +42,16 @@ namespace MoleMole
 		::System::Collections::Generic::List_1<::UnityEngine::UI::Image*>* images; // 0x20
 		::System::Boolean hideHeadZero; // 0x28
 		::System::Byte _padding1[0x7];
-		::System::Action* HBJCCJCILAF; // 0x30
-		::System::Action* HOEDHKLENHP; // 0x38
-		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>*>* CNMPDAGEGOD; // 0x40
+		::System::Action* ANHLLDNBJIC; // 0x30
+		::System::Action* DOJHFGPJLIE; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>*>* HDIGPDEPJKJ; // 0x40
 		::System::Collections::Generic::List_1<::System::Int32>* Nums; // 0x48
 		::System::Int32 num; // 0x50
-		::MoleMole::UICpScoreTipScriptNew_NAPLKAGDFFH numType; // 0x54
-		::Il2CppArray<::System::Int32>* MCAEPBJDNAC; // 0x58
+		::MoleMole::UICpScoreTipScriptNew_HJDBGDOJMIF numType; // 0x54
+		::Il2CppArray<::System::Int32>* ALLMKJONDOE; // 0x58
 		::System::Func_2<::Foundation::AssetPath, ::UnityEngine::Sprite*>* loadFunc; // 0x60
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>* BHMLIFIKCEL; // 0x68
-		::System::Boolean JBJFINAFFKO; // 0x70
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>* AGFOIPONPCM; // 0x68
+		::System::Boolean KFCMIHLANGL; // 0x70
 		::System::Byte _padding2[0x7];
 		::Il2CppArray<::UnityEngine::UI::Image*>* symbols; // 0x78
 		::UnityEngine::UI::Image* exclamationMark; // 0x80
@@ -59,12 +59,12 @@ namespace MoleMole
 		::UnityEngine::UI::Image* goldMark; // 0x90
 		::UnityEngine::GameObject* goldMarkRoot; // 0x98
 		::UnityEngine::UI::Image* propSprite; // 0xA0
-		::System::Boolean GIAEPMKCBIB; // 0xA8
+		::System::Boolean MGCHIPOCFEC; // 0xA8
 		::System::Byte _padding3[0x3];
-		::System::Single EKGMLLJEJHM; // 0xAC
-		::System::Int32 BMNOOECPNEJ; // 0xB0
-		::System::Int32 BMIHIHKLHOI; // 0xB4
-		::System::Int32 GELJOLCCNID; // 0xB8
+		::System::Single LMEIBIEJJFK; // 0xAC
+		::System::Int32 FEKLLGFLMFP; // 0xB0
+		::System::Int32 CCJKOLACHAM; // 0xB4
+		::System::Int32 KAODLLIGFPH; // 0xB8
 
 		::System::Void _ctor()
 		{
@@ -76,49 +76,49 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_AWAKE_OFFSET))(this);
 		}
 
-		::System::Void Refresh(::System::Int32 GELJOLCCNID)
+		::System::Void Refresh(::System::Int32 KAODLLIGFPH)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_REFRESH_OFFSET))(this, GELJOLCCNID);
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_REFRESH_OFFSET))(this, KAODLLIGFPH);
 		}
 
-		::MoleMole::UICpScoreTipScriptNew* SetLoader(::System::Func_2<::Foundation::AssetPath, ::UnityEngine::Sprite*>* LDPKKONLKKK)
+		::MoleMole::UICpScoreTipScriptNew* SetLoader(::System::Func_2<::Foundation::AssetPath, ::UnityEngine::Sprite*>* HMKIBEAMGLA)
 		{
-			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::Func_2<::Foundation::AssetPath, ::UnityEngine::Sprite*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETLOADER_OFFSET))(this, LDPKKONLKKK);
+			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::Func_2<::Foundation::AssetPath, ::UnityEngine::Sprite*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETLOADER_OFFSET))(this, HMKIBEAMGLA);
 		}
 
-		::MoleMole::UICpScoreTipScriptNew* InitData(::System::Func_2<::Foundation::AssetPath, ::UnityEngine::Sprite*>* LDPKKONLKKK)
+		::MoleMole::UICpScoreTipScriptNew* InitData(::System::Func_2<::Foundation::AssetPath, ::UnityEngine::Sprite*>* HMKIBEAMGLA)
 		{
-			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::Func_2<::Foundation::AssetPath, ::UnityEngine::Sprite*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_INITDATA_OFFSET))(this, LDPKKONLKKK);
+			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::Func_2<::Foundation::AssetPath, ::UnityEngine::Sprite*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_INITDATA_OFFSET))(this, HMKIBEAMGLA);
 		}
 
-		::MoleMole::UICpScoreTipScriptNew* SetRightRootActive(::System::Boolean EGEGIMGMJHN)
+		::MoleMole::UICpScoreTipScriptNew* SetRightRootActive(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETRIGHTROOTACTIVE_OFFSET))(this, EGEGIMGMJHN);
+			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETRIGHTROOTACTIVE_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::MoleMole::UICpScoreTipScriptNew* SetPropSprite(::System::String* AOOLNBKIHAG)
+		::MoleMole::UICpScoreTipScriptNew* SetPropSprite(::System::String* BJHEMCAHKIE)
 		{
-			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETPROPSPRITE_OFFSET))(this, AOOLNBKIHAG);
+			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETPROPSPRITE_OFFSET))(this, BJHEMCAHKIE);
 		}
 
-		::MoleMole::UICpScoreTipScriptNew* SetGlodMark(::System::Boolean AMGAAHMANDM)
+		::MoleMole::UICpScoreTipScriptNew* SetGlodMark(::System::Boolean MONCHGMGEEA)
 		{
-			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETGLODMARK_OFFSET))(this, AMGAAHMANDM);
+			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETGLODMARK_OFFSET))(this, MONCHGMGEEA);
 		}
 
-		::MoleMole::UICpScoreTipScriptNew* SetExclamationMark(::System::Boolean AMGAAHMANDM)
+		::MoleMole::UICpScoreTipScriptNew* SetExclamationMark(::System::Boolean MONCHGMGEEA)
 		{
-			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETEXCLAMATIONMARK_OFFSET))(this, AMGAAHMANDM);
+			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETEXCLAMATIONMARK_OFFSET))(this, MONCHGMGEEA);
 		}
 
-		::MoleMole::UICpScoreTipScriptNew* SetSymbol(::MoleMole::UICpScoreTipScriptNew_FLMELHIGJLN PDDKHHMPGPA)
+		::MoleMole::UICpScoreTipScriptNew* SetSymbol(::MoleMole::UICpScoreTipScriptNew_MDGFBEFIPFC GLBNDBKKECI)
 		{
-			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::MoleMole::UICpScoreTipScriptNew_FLMELHIGJLN))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETSYMBOL_OFFSET))(this, PDDKHHMPGPA);
+			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::MoleMole::UICpScoreTipScriptNew_MDGFBEFIPFC))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETSYMBOL_OFFSET))(this, GLBNDBKKECI);
 		}
 
-		::MoleMole::UICpScoreTipScriptNew* SetNum(::MoleMole::UICpScoreTipScriptNew_NAPLKAGDFFH CPLIIBLMDAO, ::System::Int32 BIOGEIHKABE)
+		::MoleMole::UICpScoreTipScriptNew* SetNum(::MoleMole::UICpScoreTipScriptNew_HJDBGDOJMIF GPKMAKKPKJA, ::System::Int32 OBJKBCHDNNO)
 		{
-			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::MoleMole::UICpScoreTipScriptNew_NAPLKAGDFFH, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETNUM_OFFSET))(this, CPLIIBLMDAO, BIOGEIHKABE);
+			return ((::MoleMole::UICpScoreTipScriptNew*(*)(::PVOID, ::MoleMole::UICpScoreTipScriptNew_HJDBGDOJMIF, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_SETNUM_OFFSET))(this, GPKMAKKPKJA, OBJKBCHDNNO);
 		}
 
 		::System::Void Update()
@@ -126,9 +126,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_UPDATE_OFFSET))(this);
 		}
 
-		::System::Void JJPMOINJALK()
+		::System::Void FEHFLHJFAAD()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_JJPMOINJALK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICPSCORETIPSCRIPTNEW_FEHFLHJFAAD_OFFSET))(this);
 		}
 	};
 }

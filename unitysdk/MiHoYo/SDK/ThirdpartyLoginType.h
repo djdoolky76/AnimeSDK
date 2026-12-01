@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ThirdpartyLoginType_TypeDefinitionIndex = 19366;
+	inline static constexpr unsigned int ThirdpartyLoginType_TypeDefinitionIndex = 19939;
 
 	enum class ThirdpartyLoginType : ::System::Int32
 	{

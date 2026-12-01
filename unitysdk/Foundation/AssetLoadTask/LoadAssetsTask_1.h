@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int LoadAssetsTask_1_TypeDefinitionIndex = 8387;
+	inline static constexpr unsigned int LoadAssetsTask_1_TypeDefinitionIndex = 7863;
 
 	template <typename T>
 	class LoadAssetsTask_1

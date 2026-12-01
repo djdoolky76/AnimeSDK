@@ -5,9 +5,9 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 
-#define MB_TEXARRAYSLICERENDERERMATPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F1C30)
+#define MB_TEXARRAYSLICERENDERERMATPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x2118A560)
 
-inline static constexpr unsigned int MB_TexArraySliceRendererMatPair_TypeDefinitionIndex = 96141;
+inline static constexpr unsigned int MB_TexArraySliceRendererMatPair_TypeDefinitionIndex = 100187;
 
 class MB_TexArraySliceRendererMatPair : public ::System::Object
 {

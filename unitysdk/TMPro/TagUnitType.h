@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TagUnitType_TypeDefinitionIndex = 37849;
+	inline static constexpr unsigned int TagUnitType_TypeDefinitionIndex = 38767;
 
 	enum class TagUnitType : ::System::Int32
 	{

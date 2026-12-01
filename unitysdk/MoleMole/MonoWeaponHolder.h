@@ -7,12 +7,12 @@ namespace System { class Action; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOWEAPONHOLDER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x135C3A70)
-#define MOLEMOLE_MONOWEAPONHOLDER__CTOR_OFFSET UNITYSDK_OFFSET(0x135C3AC0)
+#define MOLEMOLE_MONOWEAPONHOLDER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x15143F00)
+#define MOLEMOLE_MONOWEAPONHOLDER__CTOR_OFFSET UNITYSDK_OFFSET(0x15143F50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoWeaponHolder_TypeDefinitionIndex = 54739;
+	inline static constexpr unsigned int MonoWeaponHolder_TypeDefinitionIndex = 69969;
 
 	class MonoWeaponHolder : public ::UnityEngine::MonoBehaviour
 	{

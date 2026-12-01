@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_EPICINITEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEC5220)
+#define MIHOYO_SDK_PC_OS_EPICINITEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F854310)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int EpicInitExtension_TypeDefinitionIndex = 19814;
+	inline static constexpr unsigned int EpicInitExtension_TypeDefinitionIndex = 20390;
 
 	class EpicInitExtension : public ::System::Object
 	{

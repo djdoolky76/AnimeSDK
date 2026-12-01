@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_SPAWNRANGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xB2F4850)
+#define NPCCROWD_SPAWNRANGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x108C87D0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int SpawnRangeConfig_TypeDefinitionIndex = 69746;
+	inline static constexpr unsigned int SpawnRangeConfig_TypeDefinitionIndex = 95577;
 
 	class SpawnRangeConfig : public ::System::Object
 	{
@@ -14,6 +14,9 @@ namespace NPCCrowd
 		::System::Single innerRadius; // 0x10
 		::System::Single outerRadius; // 0x14
 		::System::Single height; // 0x18
+		::System::Single frustumInnerRadius; // 0x1C
+		::System::Single frustumOuterRadius; // 0x20
+		::System::Single frustumFOV; // 0x24
 
 		::System::Void _ctor()
 		{

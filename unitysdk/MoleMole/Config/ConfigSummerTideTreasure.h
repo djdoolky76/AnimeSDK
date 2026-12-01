@@ -7,11 +7,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGSUMMERTIDETREASURE__CTOR_OFFSET UNITYSDK_OFFSET(0xFACA4A0)
+#define MOLEMOLE_CONFIG_CONFIGSUMMERTIDETREASURE__CTOR_OFFSET UNITYSDK_OFFSET(0x125BAE10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSummerTideTreasure_TypeDefinitionIndex = 64215;
+	inline static constexpr unsigned int ConfigSummerTideTreasure_TypeDefinitionIndex = 66975;
 
 	class ConfigSummerTideTreasure : public ::Foundation::MihoyoSerializedScriptableObject
 	{

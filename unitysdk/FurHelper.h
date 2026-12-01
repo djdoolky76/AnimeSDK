@@ -13,29 +13,29 @@ namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine::Profiling { class CustomSampler; }
 
-#define FURHELPER_GENERATEINSTANCEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1CEBEB70)
-#define FURHELPER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1CEBC800)
-#define FURHELPER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1CEBC7B0)
-#define FURHELPER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1CEBC060)
-#define FURHELPER_ONINIT_OFFSET UNITYSDK_OFFSET(0x1CEBC380)
-#define FURHELPER_ONWILLRENDEROBJECT_OFFSET UNITYSDK_OFFSET(0x1CEBC890)
-#define FURHELPER_PREPAREBINDCOMPONENT_OFFSET UNITYSDK_OFFSET(0x1CEBE510)
-#define FURHELPER_REBUILDMATPROP_OFFSET UNITYSDK_OFFSET(0x1CEBD610)
-#define FURHELPER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CEBEF80)
-#define FURHELPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1CEBEEB0)
+#define FURHELPER_GENERATEINSTANCEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1E4DE030)
+#define FURHELPER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1E4DBC70)
+#define FURHELPER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1E4DBC20)
+#define FURHELPER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1E4DB4D0)
+#define FURHELPER_ONINIT_OFFSET UNITYSDK_OFFSET(0x1E4DB7F0)
+#define FURHELPER_ONWILLRENDEROBJECT_OFFSET UNITYSDK_OFFSET(0x1E4DBD00)
+#define FURHELPER_PREPAREBINDCOMPONENT_OFFSET UNITYSDK_OFFSET(0x1E4DD9D0)
+#define FURHELPER_REBUILDMATPROP_OFFSET UNITYSDK_OFFSET(0x1E4DCAD0)
+#define FURHELPER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4DE440)
+#define FURHELPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4DE370)
 
-inline static constexpr unsigned int FurHelper_TypeDefinitionIndex = 26965;
+inline static constexpr unsigned int FurHelper_TypeDefinitionIndex = 27768;
 
 class FurHelper : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_FurHelperOnWillRenderObject()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(FurHelper_TypeDefinitionIndex)->GetStaticField(0x248B0);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(FurHelper_TypeDefinitionIndex)->GetStaticField(0x25CA0);
 	}
 	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_FurHelperUpdateMaterial()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(FurHelper_TypeDefinitionIndex)->GetStaticField(0x248B8);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(FurHelper_TypeDefinitionIndex)->GetStaticField(0x25CA8);
 	}
 	::FurHelper_RenderMode furMaterialRenderMode; // 0x18
 	::System::UInt32 furMaterialIndex; // 0x1C

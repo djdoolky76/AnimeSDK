@@ -16,43 +16,43 @@ namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Transform; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM_CLEANUP_OFFSET UNITYSDK_OFFSET(0x108B8B50)
-#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM_GETORTHOPROJECTIONMATRIX_OFFSET UNITYSDK_OFFSET(0x108B91C0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x108B83A0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM_REBUILDMATRICES_OFFSET UNITYSDK_OFFSET(0x108B8F10)
-#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM_RESIZE_OFFSET UNITYSDK_OFFSET(0x108B8940)
-#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x108B9360)
-#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x108B9350)
+#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM_CLEANUP_OFFSET UNITYSDK_OFFSET(0x101C92D0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM_GETORTHOPROJECTIONMATRIX_OFFSET UNITYSDK_OFFSET(0x101C9930)
+#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x101C8B30)
+#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM_REBUILDMATRICES_OFFSET UNITYSDK_OFFSET(0x101C9680)
+#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM_RESIZE_OFFSET UNITYSDK_OFFSET(0x101C90C0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x101C9AD0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_OFFSCREENPARTICLEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x101C9AC0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int OffscreenParticleManager_OffscreenParticleItem_TypeDefinitionIndex = 26846;
+	inline static constexpr unsigned int OffscreenParticleManager_OffscreenParticleItem_TypeDefinitionIndex = 27421;
 
 	class OffscreenParticleManager_OffscreenParticleItem : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Vector3* StaticGet_InstanceOffset()
 		{
-			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(OffscreenParticleManager_OffscreenParticleItem_TypeDefinitionIndex)->GetStaticField(0x7640);
+			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(OffscreenParticleManager_OffscreenParticleItem_TypeDefinitionIndex)->GetStaticField(0x7CA0);
 		}
-		::Il2CppArray<::UnityEngine::ParticleSystem*>* ParticleSystems; // 0x10
-		::UnityEngine::NAPRenderPipeline0::OffscreenParticleManager_DamageParticleItemDesc Desc; // 0x18
+		::System::Collections::Generic::LinkedListNode_1<::System::Object*>* Node; // 0x10
+		::UnityEngine::Animation* Animation; // 0x18
+		::UnityEngine::GameObject* GOInstance; // 0x20
+		::UnityEngine::RenderTexture* RT; // 0x28
+		::System::String* Name; // 0x30
+		::Il2CppArray<::UnityEngine::ParticleSystem*>* ParticleSystems; // 0x38
+		::UnityEngine::NAPRenderPipeline0::AssetPathInSRP AssetPath; // 0x40
+		::Il2CppArray<::UnityEngine::Renderer*>* Renderers; // 0x50
 		::UnityEngine::Transform* Transform; // 0x58
-		::Il2CppArray<::UnityEngine::Renderer*>* Renderers; // 0x60
-		::System::String* Name; // 0x68
-		::System::Collections::Generic::LinkedListNode_1<::System::Object*>* Node; // 0x70
-		::UnityEngine::RenderTexture* RT; // 0x78
-		::UnityEngine::NAPRenderPipeline0::AssetPathInSRP AssetPath; // 0x80
-		::UnityEngine::GameObject* GOInstance; // 0x90
-		::UnityEngine::Animation* Animation; // 0x98
-		::UnityEngine::Matrix4x4 ViewMat; // 0xA0
-		::System::Byte DrawSetId; // 0xE0
-		::System::Boolean IsNew; // 0xE1
-		::System::Boolean IsPath; // 0xE2
+		::UnityEngine::NAPRenderPipeline0::OffscreenParticleManager_DamageParticleItemDesc Desc; // 0x60
+		::UnityEngine::Matrix4x4 ProjMat; // 0xA0
+		::UnityEngine::Bounds ScreenBounds; // 0xE0
+		::System::Int32 StartFrame; // 0xF8
+		::System::Byte DrawSetId; // 0xFC
+		::System::Boolean IsPath; // 0xFD
+		::System::Boolean IsNew; // 0xFE
 		::System::Byte _padding0[0x1];
-		::System::Int32 StartFrame; // 0xE4
-		::UnityEngine::Bounds ScreenBounds; // 0xE8
-		::UnityEngine::Matrix4x4 ProjMat; // 0x100
+		::UnityEngine::Matrix4x4 ViewMat; // 0x100
 
 		::System::Void _ctor()
 		{

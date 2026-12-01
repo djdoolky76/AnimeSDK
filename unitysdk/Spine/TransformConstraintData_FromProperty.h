@@ -4,11 +4,11 @@
 
 namespace Spine { template <typename T> class ExposedList_1; }
 
-#define SPINE_TRANSFORMCONSTRAINTDATA_FROMPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF5F8C0)
+#define SPINE_TRANSFORMCONSTRAINTDATA_FROMPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x216D9B00)
 
 namespace Spine
 {
-	inline static constexpr unsigned int TransformConstraintData_FromProperty_TypeDefinitionIndex = 33075;
+	inline static constexpr unsigned int TransformConstraintData_FromProperty_TypeDefinitionIndex = 33983;
 
 	class TransformConstraintData_FromProperty : public ::System::Object
 	{

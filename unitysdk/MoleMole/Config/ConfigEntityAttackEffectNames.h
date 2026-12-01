@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYATTACKEFFECTNAMES__CTOR_OFFSET UNITYSDK_OFFSET(0xFAC0090)
+#define MOLEMOLE_CONFIG_CONFIGENTITYATTACKEFFECTNAMES__CTOR_OFFSET UNITYSDK_OFFSET(0x125AE4E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityAttackEffectNames_TypeDefinitionIndex = 72164;
+	inline static constexpr unsigned int ConfigEntityAttackEffectNames_TypeDefinitionIndex = 55106;
 
 	class ConfigEntityAttackEffectNames : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityGaussianBlurEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGGAUSSIANBLUREFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x11E904C0)
+#define MOLEMOLE_CONFIG_CONFIGGAUSSIANBLUREFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1365F520)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigGaussianBlurEffects_TypeDefinitionIndex = 69202;
+	inline static constexpr unsigned int ConfigGaussianBlurEffects_TypeDefinitionIndex = 40836;
 
 	class ConfigGaussianBlurEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

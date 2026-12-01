@@ -1,16 +1,16 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/KDJLPLIMPNI.h"
+#include "unitysdk/IANHGIFIFGB.h"
 #include "unitysdk/MoleMole/InputActionDispatchPriority.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_BASEINPUTACTIONEVENTCONFIG_GET_DATATYPE_OFFSET UNITYSDK_OFFSET(0xFA87730)
-#define MOLEMOLE_BASEINPUTACTIONEVENTCONFIG_GET_IGNOREPLATFORMV2_OFFSET UNITYSDK_OFFSET(0xFA87740)
-#define MOLEMOLE_BASEINPUTACTIONEVENTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xFA87750)
+#define MOLEMOLE_BASEINPUTACTIONEVENTCONFIG_GET_DATATYPE_OFFSET UNITYSDK_OFFSET(0x12574A30)
+#define MOLEMOLE_BASEINPUTACTIONEVENTCONFIG_GET_IGNOREPLATFORMV2_OFFSET UNITYSDK_OFFSET(0x12574A40)
+#define MOLEMOLE_BASEINPUTACTIONEVENTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12574A50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BaseInputActionEventConfig_TypeDefinitionIndex = 69419;
+	inline static constexpr unsigned int BaseInputActionEventConfig_TypeDefinitionIndex = 85088;
 
 	class BaseInputActionEventConfig : public ::System::Object
 	{
@@ -24,9 +24,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BASEINPUTACTIONEVENTCONFIG__CTOR_OFFSET))(this);
 		}
 
-		::KDJLPLIMPNI get_dataType()
+		::IANHGIFIFGB get_dataType()
 		{
-			return ((::KDJLPLIMPNI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BASEINPUTACTIONEVENTCONFIG_GET_DATATYPE_OFFSET))(this);
+			return ((::IANHGIFIFGB(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BASEINPUTACTIONEVENTCONFIG_GET_DATATYPE_OFFSET))(this);
 		}
 
 		::System::Boolean get_IgnorePlatformV2()

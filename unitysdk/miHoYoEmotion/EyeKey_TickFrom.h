@@ -3,7 +3,7 @@
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int EyeKey_TickFrom_TypeDefinitionIndex = 38062;
+	inline static constexpr unsigned int EyeKey_TickFrom_TypeDefinitionIndex = 38969;
 
 	enum class EyeKey_TickFrom : ::System::Byte
 	{

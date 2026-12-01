@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleSkinRowWidgetController_ERoleCardType_TypeDefinitionIndex = 63816;
+	inline static constexpr unsigned int UIRoleSkinRowWidgetController_ERoleCardType_TypeDefinitionIndex = 86806;
 
 	enum class UIRoleSkinRowWidgetController_ERoleCardType : ::System::Int32
 	{

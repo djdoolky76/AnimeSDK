@@ -6,11 +6,11 @@ namespace MoleMole::Battle { class AnimatorParamControl; }
 namespace MoleMole::Cameras { class OverShoulderCameraConfig; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGVENTCRAWL__CTOR_OFFSET UNITYSDK_OFFSET(0x1641EDF0)
+#define MOLEMOLE_CONFIG_CONFIGVENTCRAWL__CTOR_OFFSET UNITYSDK_OFFSET(0x176062B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigVentCrawl_TypeDefinitionIndex = 40697;
+	inline static constexpr unsigned int ConfigVentCrawl_TypeDefinitionIndex = 43006;
 
 	class ConfigVentCrawl : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -2,25 +2,25 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGIDAMPAOGK;
+class JKKPCJJIEAM;
 namespace MoleMole { class UIMechBooPrepFreedomWidgetController; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine::UI::Extension { class UITimeWidget; }
 
-#define MOLEMOLE_UIMECHBOOPREPFREEDOMWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186CF670)
-#define MOLEMOLE_UIMECHBOOPREPFREEDOMWIDGETCONTROLLER___C__DISPLAYCLASS5_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x186CF680)
-#define MOLEMOLE_UIMECHBOOPREPFREEDOMWIDGETCONTROLLER___C__DISPLAYCLASS5_0__REFRESHVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x186CF6B0)
+#define MOLEMOLE_UIMECHBOOPREPFREEDOMWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C9F94E0)
+#define MOLEMOLE_UIMECHBOOPREPFREEDOMWIDGETCONTROLLER___C__DISPLAYCLASS5_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1C9F94F0)
+#define MOLEMOLE_UIMECHBOOPREPFREEDOMWIDGETCONTROLLER___C__DISPLAYCLASS5_0__REFRESHVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1C9F9520)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMechBooPrepFreedomWidgetController___c__DisplayClass5_0_TypeDefinitionIndex = 79742;
+	inline static constexpr unsigned int UIMechBooPrepFreedomWidgetController___c__DisplayClass5_0_TypeDefinitionIndex = 60845;
 
 	class UIMechBooPrepFreedomWidgetController___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::HGIDAMPAOGK* levelInfo; // 0x10
-		::MoleMole::UIMechBooPrepFreedomWidgetController* __4__this; // 0x18
-		::System::Action_1<::HGIDAMPAOGK*>* onClickScriptBtn; // 0x20
+		::MoleMole::UIMechBooPrepFreedomWidgetController* __4__this; // 0x10
+		::JKKPCJJIEAM* levelInfo; // 0x18
+		::System::Action_1<::JKKPCJJIEAM*>* onClickScriptBtn; // 0x20
 
 		::System::Void _ctor()
 		{

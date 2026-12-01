@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigDataPriority_TypeDefinitionIndex = 38840;
+	inline static constexpr unsigned int ConfigDataPriority_TypeDefinitionIndex = 95626;
 
 	enum class ConfigDataPriority : ::System::Int32
 	{
+		Character = 0,
 		World = 2,
 		Level = 1,
-		Character = 0,
 	};
 }

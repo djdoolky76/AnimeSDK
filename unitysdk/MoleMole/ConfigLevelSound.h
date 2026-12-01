@@ -8,12 +8,12 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGLEVELSOUND_ONPORTALOBSTRUCTIONPERMETERUPDATED_OFFSET UNITYSDK_OFFSET(0x1654A220)
-#define MOLEMOLE_CONFIGLEVELSOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x1654A3E0)
+#define MOLEMOLE_CONFIGLEVELSOUND_ONPORTALOBSTRUCTIONPERMETERUPDATED_OFFSET UNITYSDK_OFFSET(0x1AB2DA80)
+#define MOLEMOLE_CONFIGLEVELSOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB2DC40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigLevelSound_TypeDefinitionIndex = 84181;
+	inline static constexpr unsigned int ConfigLevelSound_TypeDefinitionIndex = 50037;
 
 	class ConfigLevelSound : public ::Foundation::MihoyoSerializedScriptableObject
 	{

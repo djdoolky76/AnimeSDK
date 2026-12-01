@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int ITraceWriter_TypeDefinitionIndex = 7126;
+	inline static constexpr unsigned int ITraceWriter_TypeDefinitionIndex = 7131;
 
 	class ITraceWriter
 	{

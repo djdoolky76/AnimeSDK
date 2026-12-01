@@ -8,21 +8,21 @@ namespace NPCCrowd::Lod { class INPCCrowdDistanceCheckInterface; }
 namespace NPCCrowd::Lod { class NPCCrowdLODInstance; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define NPCCROWD_LOD_NPCCROWDLODINSTANCE__DELAYUNREGISTERLODREFPOINT_D__24_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x635850)
-#define NPCCROWD_LOD_NPCCROWDLODINSTANCE__DELAYUNREGISTERLODREFPOINT_D__24_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define NPCCROWD_LOD_NPCCROWDLODINSTANCE__DELAYUNREGISTERLODREFPOINT_D__24_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x6D68D0)
+#define NPCCROWD_LOD_NPCCROWDLODINSTANCE__DELAYUNREGISTERLODREFPOINT_D__24_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int NPCCrowdLODInstance__DelayUnRegisterLODRefPoint_d__24_TypeDefinitionIndex = 80424;
+	inline static constexpr unsigned int NPCCrowdLODInstance__DelayUnRegisterLODRefPoint_d__24_TypeDefinitionIndex = 81092;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13, typename T14, typename T15, typename T16, typename T17, typename T18, typename T19, typename T20, typename T21, typename T22, typename T23, typename T24>
 	struct alignas(8) NPCCrowdLODInstance__DelayUnRegisterLODRefPoint_d__24
 	{
 		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskVoidMethodBuilder __t__builder; // 0x10
-		::NPCCrowd::Lod::INPCCrowdDistanceCheckInterface* refPoint; // 0x18
-		::NPCCrowd::Lod::NPCCrowdLODInstance* __4__this; // 0x20
-		::System::Int32 __1__state; // 0x28
-		::Cysharp::Threading::Tasks::YieldAwaitable_Awaiter __u__1; // 0x2C
+		::NPCCrowd::Lod::NPCCrowdLODInstance* __4__this; // 0x18
+		::NPCCrowd::Lod::INPCCrowdDistanceCheckInterface* refPoint; // 0x20
+		::Cysharp::Threading::Tasks::YieldAwaitable_Awaiter __u__1; // 0x28
+		::System::Int32 __1__state; // 0x2C
 
 		::System::Void MoveNext()
 		{

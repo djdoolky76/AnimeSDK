@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIGHOLLOWCHESSBOARDCAMERADRAGSPEEDITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA4F1D0)
+#define MOLEMOLE_CONFIGHOLLOWCHESSBOARDCAMERADRAGSPEEDITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4FB080)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigHollowChessboardCameraDragSpeedItem_TypeDefinitionIndex = 59084;
+	inline static constexpr unsigned int ConfigHollowChessboardCameraDragSpeedItem_TypeDefinitionIndex = 66080;
 
 	class ConfigHollowChessboardCameraDragSpeedItem : public ::System::Object
 	{
 	public:
-		::System::Single MouseDragSpeedRatio; // 0x10
-		::System::Single TouchDragSpeedZPosEffectRatio; // 0x14
-		::System::Single GamepadDragSpeedZPosEffectRatio; // 0x18
-		::System::Single MouseDragSpeedZPosEffectRatio; // 0x1C
-		::System::Single GamepadDragSpeedRatio; // 0x20
-		::System::Single TouchDragSpeedRatio; // 0x24
+		::System::Single TouchDragSpeedZPosEffectRatio; // 0x10
+		::System::Single TouchDragSpeedRatio; // 0x14
+		::System::Single MouseDragSpeedZPosEffectRatio; // 0x18
+		::System::Single GamepadDragSpeedRatio; // 0x1C
+		::System::Single MouseDragSpeedRatio; // 0x20
+		::System::Single GamepadDragSpeedZPosEffectRatio; // 0x24
 
 		::System::Void _ctor()
 		{

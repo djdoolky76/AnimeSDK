@@ -11,28 +11,28 @@ namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 namespace UnityEngine::Rendering::Universal::Internal { class WaterGenPass; }
 
-#define OCEANEDGEFOAMPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1D8AF600)
-#define OCEANEDGEFOAMPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1D8B0000)
-#define OCEANEDGEFOAMPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8B0050)
-#define OCEANEDGEFOAMPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8AF4D0)
-#define OCEANEDGEFOAMPASS___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1D8B00B0)
+#define OCEANEDGEFOAMPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1ED207A0)
+#define OCEANEDGEFOAMPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1ED211A0)
+#define OCEANEDGEFOAMPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED211F0)
+#define OCEANEDGEFOAMPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED20670)
+#define OCEANEDGEFOAMPASS___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1ED21250)
 
-inline static constexpr unsigned int OceanEdgeFoamPass_TypeDefinitionIndex = 26677;
+inline static constexpr unsigned int OceanEdgeFoamPass_TypeDefinitionIndex = 28040;
 
 class OceanEdgeFoamPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 {
 public:
-	static ::System::Int32* StaticGet__OceanEdgeFoamScreenSize()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OceanEdgeFoamPass_TypeDefinitionIndex)->GetStaticField(0x7290);
-	}
 	static ::System::Int32* StaticGet__OceanEdgeFoamMask2()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OceanEdgeFoamPass_TypeDefinitionIndex)->GetStaticField(0x7294);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OceanEdgeFoamPass_TypeDefinitionIndex)->GetStaticField(0x78E0);
 	}
 	static ::System::Int32* StaticGet__OceanEdgeFoamMask()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OceanEdgeFoamPass_TypeDefinitionIndex)->GetStaticField(0x7298);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OceanEdgeFoamPass_TypeDefinitionIndex)->GetStaticField(0x78E4);
+	}
+	static ::System::Int32* StaticGet__OceanEdgeFoamScreenSize()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OceanEdgeFoamPass_TypeDefinitionIndex)->GetStaticField(0x78E8);
 	}
 	// static const ::System::String* k_ProfilerTag; // 0x0
 	::UnityEngine::Rendering::Universal::Internal::WaterGenPass* m_WaterGenPass; // 0xA8

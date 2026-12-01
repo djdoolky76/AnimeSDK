@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SSPRQuality_TypeDefinitionIndex = 5910;
+	inline static constexpr unsigned int SSPRQuality_TypeDefinitionIndex = 5913;
 
 	enum class SSPRQuality : ::System::Int32
 	{

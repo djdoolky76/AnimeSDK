@@ -5,10 +5,10 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define CONFIGCHESSENTITYDATA___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1534ECA0)
-#define CONFIGCHESSENTITYDATA___C__DISPLAYCLASS1_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1534ECB0)
+#define CONFIGCHESSENTITYDATA___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13255050)
+#define CONFIGCHESSENTITYDATA___C__DISPLAYCLASS1_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x13255060)
 
-inline static constexpr unsigned int ConfigChessEntityData___c__DisplayClass1_0_TypeDefinitionIndex = 39021;
+inline static constexpr unsigned int ConfigChessEntityData___c__DisplayClass1_0_TypeDefinitionIndex = 80871;
 
 class ConfigChessEntityData___c__DisplayClass1_0 : public ::System::Object
 {

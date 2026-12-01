@@ -5,18 +5,18 @@
 namespace MoleMole::Battle { class Entity; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOEXCLUSIVEPROPERTYBULLETSHELL_AWAKE_OFFSET UNITYSDK_OFFSET(0x10D3AF70)
-#define MOLEMOLE_MONOEXCLUSIVEPROPERTYBULLETSHELL_REFRESHVIEW_OFFSET UNITYSDK_OFFSET(0x10D3B060)
-#define MOLEMOLE_MONOEXCLUSIVEPROPERTYBULLETSHELL__CTOR_OFFSET UNITYSDK_OFFSET(0x10D3B190)
+#define MOLEMOLE_MONOEXCLUSIVEPROPERTYBULLETSHELL_AWAKE_OFFSET UNITYSDK_OFFSET(0x12AB9120)
+#define MOLEMOLE_MONOEXCLUSIVEPROPERTYBULLETSHELL_REFRESHVIEW_OFFSET UNITYSDK_OFFSET(0x12AB9210)
+#define MOLEMOLE_MONOEXCLUSIVEPROPERTYBULLETSHELL__CTOR_OFFSET UNITYSDK_OFFSET(0x12AB9340)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoExclusivePropertyBulletShell_TypeDefinitionIndex = 68468;
+	inline static constexpr unsigned int MonoExclusivePropertyBulletShell_TypeDefinitionIndex = 45834;
 
 	class MonoExclusivePropertyBulletShell : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::UnityEngine::Transform* HEFEPIGIFFG; // 0x18
+		::UnityEngine::Transform* AEMBIKGIOMG; // 0x18
 
 		::System::Void _ctor()
 		{
@@ -28,9 +28,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEXCLUSIVEPROPERTYBULLETSHELL_AWAKE_OFFSET))(this);
 		}
 
-		::System::Void RefreshView(::System::Single JCLCDJHDJKG, ::System::Single BOHMJNMLAKO, ::MoleMole::Battle::Entity* BFDPPMDEOFF, ::System::Boolean BAIIOPLFFBH)
+		::System::Void RefreshView(::System::Single LPOKCHPHKIK, ::System::Single IJNCBPPLLBB, ::MoleMole::Battle::Entity* BLCJIDCNOJE, ::System::Boolean KJPNAAFOJIC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::MoleMole::Battle::Entity*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEXCLUSIVEPROPERTYBULLETSHELL_REFRESHVIEW_OFFSET))(this, JCLCDJHDJKG, BOHMJNMLAKO, BFDPPMDEOFF, BAIIOPLFFBH);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::MoleMole::Battle::Entity*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEXCLUSIVEPROPERTYBULLETSHELL_REFRESHVIEW_OFFSET))(this, LPOKCHPHKIK, IJNCBPPLLBB, BLCJIDCNOJE, KJPNAAFOJIC);
 		}
 	};
 }

@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Texture; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_BASICWAVES__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA41350)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BASICWAVES__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF66620)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int BasicWaves_TypeDefinitionIndex = 26458;
+	inline static constexpr unsigned int BasicWaves_TypeDefinitionIndex = 26956;
 
 	class BasicWaves : public ::System::Object
 	{

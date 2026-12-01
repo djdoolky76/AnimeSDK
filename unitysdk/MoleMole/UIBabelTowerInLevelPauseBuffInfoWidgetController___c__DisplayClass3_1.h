@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIBABELTOWERINLEVELPAUSEBUFFINFOWIDGETCONTROLLER___C__DISPLAYCLASS3_1__CTOR_OFFSET UNITYSDK_OFFSET(0x15947360)
-#define MOLEMOLE_UIBABELTOWERINLEVELPAUSEBUFFINFOWIDGETCONTROLLER___C__DISPLAYCLASS3_1__REFRESHWIDGET_B__3_OFFSET UNITYSDK_OFFSET(0x15947370)
+#define MOLEMOLE_UIBABELTOWERINLEVELPAUSEBUFFINFOWIDGETCONTROLLER___C__DISPLAYCLASS3_1__CTOR_OFFSET UNITYSDK_OFFSET(0x186C4A60)
+#define MOLEMOLE_UIBABELTOWERINLEVELPAUSEBUFFINFOWIDGETCONTROLLER___C__DISPLAYCLASS3_1__REFRESHWIDGET_B__3_OFFSET UNITYSDK_OFFSET(0x186C4A70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabelTowerInLevelPauseBuffInfoWidgetController___c__DisplayClass3_1_TypeDefinitionIndex = 84819;
+	inline static constexpr unsigned int UIBabelTowerInLevelPauseBuffInfoWidgetController___c__DisplayClass3_1_TypeDefinitionIndex = 59210;
 
 	template <typename T>
 	class UIBabelTowerInLevelPauseBuffInfoWidgetController___c__DisplayClass3_1 : public ::System::Object

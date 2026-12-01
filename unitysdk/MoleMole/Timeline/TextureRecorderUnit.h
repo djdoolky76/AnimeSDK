@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_TIMELINE_TEXTURERECORDERUNIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF324E0)
+#define MOLEMOLE_TIMELINE_TEXTURERECORDERUNIT__CTOR_OFFSET UNITYSDK_OFFSET(0x2169FDE0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int TextureRecorderUnit_TypeDefinitionIndex = 32264;
+	inline static constexpr unsigned int TextureRecorderUnit_TypeDefinitionIndex = 33172;
 
 	class TextureRecorderUnit : public ::MoleMole::Timeline::RecorderUnit
 	{

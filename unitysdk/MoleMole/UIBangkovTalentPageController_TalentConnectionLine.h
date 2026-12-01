@@ -8,24 +8,24 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIBANGKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE_RECREATECURVES_OFFSET UNITYSDK_OFFSET(0x1704B7B0)
-#define MOLEMOLE_UIBANGKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE_SETOPEN_OFFSET UNITYSDK_OFFSET(0x1704BCE0)
-#define MOLEMOLE_UIBANGKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1704B780)
-#define MOLEMOLE_UIBANGKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE__SETOPEN_B__8_0_OFFSET UNITYSDK_OFFSET(0x1704BF50)
+#define MOLEMOLE_UIBANGKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE_RECREATECURVES_OFFSET UNITYSDK_OFFSET(0x1C4C5F60)
+#define MOLEMOLE_UIBANGKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE_SETOPEN_OFFSET UNITYSDK_OFFSET(0x1C4C6490)
+#define MOLEMOLE_UIBANGKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4C5F30)
+#define MOLEMOLE_UIBANGKOVTALENTPAGECONTROLLER_TALENTCONNECTIONLINE__SETOPEN_B__8_0_OFFSET UNITYSDK_OFFSET(0x1C4C6700)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovTalentPageController_TalentConnectionLine_TypeDefinitionIndex = 70307;
+	inline static constexpr unsigned int UIBangkovTalentPageController_TalentConnectionLine_TypeDefinitionIndex = 56483;
 
 	class UIBangkovTalentPageController_TalentConnectionLine : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* _from; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* _segments; // 0x10
 		::ZzzUiCurveGraphic* _drawer; // 0x18
-		::UnityEngine::Transform* _to; // 0x20
-		::System::Collections::Generic::List_1<::System::Object*>* _segments; // 0x28
+		::UnityEngine::Transform* _from; // 0x20
+		::UnityEngine::RectTransform* _root; // 0x28
 		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* _endPoints; // 0x30
-		::UnityEngine::RectTransform* _root; // 0x38
+		::UnityEngine::Transform* _to; // 0x38
 		::System::Boolean _isOpen; // 0x40
 
 		::System::Void _ctor(::UnityEngine::Transform* from, ::UnityEngine::Transform* to, ::UnityEngine::RectTransform* root, ::ZzzUiCurveGraphic* drawer, ::System::Boolean isOpen)

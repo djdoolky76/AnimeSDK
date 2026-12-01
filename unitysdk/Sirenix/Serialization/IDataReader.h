@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int IDataReader_TypeDefinitionIndex = 7433;
+	inline static constexpr unsigned int IDataReader_TypeDefinitionIndex = 7438;
 
 	class IDataReader
 	{

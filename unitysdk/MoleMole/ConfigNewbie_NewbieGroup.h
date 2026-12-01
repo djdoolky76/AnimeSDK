@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGNEWBIE_NEWBIEGROUP_ISMATCH_OFFSET UNITYSDK_OFFSET(0x1B8C0AC0)
-#define MOLEMOLE_CONFIGNEWBIE_NEWBIEGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8C0BA0)
+#define MOLEMOLE_CONFIGNEWBIE_NEWBIEGROUP_ISMATCH_OFFSET UNITYSDK_OFFSET(0x1D1FE180)
+#define MOLEMOLE_CONFIGNEWBIE_NEWBIEGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1FE260)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigNewbie_NewbieGroup_TypeDefinitionIndex = 55937;
+	inline static constexpr unsigned int ConfigNewbie_NewbieGroup_TypeDefinitionIndex = 69608;
 
 	class ConfigNewbie_NewbieGroup : public ::System::Object
 	{

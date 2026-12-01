@@ -26,12 +26,12 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARDCAMERA_GETCAMERASTRETCHV2_OFFSET UNITYSDK_OFFSET(0x1929F3C0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARDCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1929F550)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARDCAMERA_GETCAMERASTRETCHV2_OFFSET UNITYSDK_OFFSET(0x1BC9F490)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARDCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC9F620)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboardCamera_TypeDefinitionIndex = 74973;
+	inline static constexpr unsigned int ConfigHollowChessboardCamera_TypeDefinitionIndex = 92195;
 
 	class ConfigHollowChessboardCamera : public ::Foundation::MihoyoSerializedScriptableObject
 	{

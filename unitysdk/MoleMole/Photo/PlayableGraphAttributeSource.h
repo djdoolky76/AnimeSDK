@@ -3,12 +3,12 @@
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int PlayableGraphAttributeSource_TypeDefinitionIndex = 39108;
+	inline static constexpr unsigned int PlayableGraphAttributeSource_TypeDefinitionIndex = 47515;
 
 	enum class PlayableGraphAttributeSource : ::System::Byte
 	{
 		Curve = 2,
-		Variable = 0,
 		Property = 1,
+		Variable = 0,
 	};
 }

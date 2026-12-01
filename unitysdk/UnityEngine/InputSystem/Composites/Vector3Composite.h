@@ -4,23 +4,23 @@
 #include "unitysdk/UnityEngine/InputSystem/InputBindingCompositeContext.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define UNITYENGINE_INPUTSYSTEM_COMPOSITES_VECTOR3COMPOSITE_READVALUE_OFFSET UNITYSDK_OFFSET(0x1EED0C40)
-#define UNITYENGINE_INPUTSYSTEM_COMPOSITES_VECTOR3COMPOSITE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EED10C0)
+#define UNITYENGINE_INPUTSYSTEM_COMPOSITES_VECTOR3COMPOSITE_READVALUE_OFFSET UNITYSDK_OFFSET(0x205DF210)
+#define UNITYENGINE_INPUTSYSTEM_COMPOSITES_VECTOR3COMPOSITE__CTOR_OFFSET UNITYSDK_OFFSET(0x205DF690)
 
 namespace UnityEngine::InputSystem::Composites
 {
-	inline static constexpr unsigned int Vector3Composite_TypeDefinitionIndex = 32168;
+	inline static constexpr unsigned int Vector3Composite_TypeDefinitionIndex = 33076;
 
 	class Vector3Composite
 	{
 	public:
-		::System::Int32 backward; // 0x10
-		::System::Int32 right; // 0x14
-		::System::Int32 forward; // 0x18
-		::System::Int32 up; // 0x1C
-		::UnityEngine::InputSystem::Composites::Vector3Composite_Mode mode; // 0x20
-		::System::Int32 down; // 0x24
-		::System::Int32 left; // 0x28
+		::System::Int32 forward; // 0x10
+		::System::Int32 backward; // 0x14
+		::System::Int32 right; // 0x18
+		::System::Int32 down; // 0x1C
+		::System::Int32 up; // 0x20
+		::System::Int32 left; // 0x24
+		::UnityEngine::InputSystem::Composites::Vector3Composite_Mode mode; // 0x28
 
 		::System::Void _ctor()
 		{

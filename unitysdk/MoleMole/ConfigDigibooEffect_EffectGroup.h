@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGDIGIBOOEFFECT_EFFECTGROUP_ISMATCH_OFFSET UNITYSDK_OFFSET(0x1B452020)
-#define MOLEMOLE_CONFIGDIGIBOOEFFECT_EFFECTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1B452100)
+#define MOLEMOLE_CONFIGDIGIBOOEFFECT_EFFECTGROUP_ISMATCH_OFFSET UNITYSDK_OFFSET(0x1DCBD740)
+#define MOLEMOLE_CONFIGDIGIBOOEFFECT_EFFECTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCBD820)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDigibooEffect_EffectGroup_TypeDefinitionIndex = 81396;
+	inline static constexpr unsigned int ConfigDigibooEffect_EffectGroup_TypeDefinitionIndex = 43536;
 
 	class ConfigDigibooEffect_EffectGroup : public ::System::Object
 	{

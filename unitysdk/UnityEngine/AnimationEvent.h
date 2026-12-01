@@ -9,13 +9,13 @@ namespace System { class String; }
 namespace UnityEngine { class AnimationState; }
 namespace UnityEngine { class Object; }
 
-#define UNITYENGINE_ANIMATIONEVENT_SET_FUNCTIONNAME_OFFSET UNITYSDK_OFFSET(0x2005A780)
-#define UNITYENGINE_ANIMATIONEVENT_SET_TIME_OFFSET UNITYSDK_OFFSET(0x2005A790)
-#define UNITYENGINE_ANIMATIONEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x2005A720)
+#define UNITYENGINE_ANIMATIONEVENT_SET_FUNCTIONNAME_OFFSET UNITYSDK_OFFSET(0x217D4C00)
+#define UNITYENGINE_ANIMATIONEVENT_SET_TIME_OFFSET UNITYSDK_OFFSET(0x217D4C10)
+#define UNITYENGINE_ANIMATIONEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x217D4BA0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimationEvent_TypeDefinitionIndex = 6668;
+	inline static constexpr unsigned int AnimationEvent_TypeDefinitionIndex = 6671;
 
 	class AnimationEvent : public ::System::Object
 	{

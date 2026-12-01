@@ -5,8 +5,8 @@
 namespace System { class String; }
 namespace System::Xml::Schema { class XmlSchemaAnnotation; }
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAIMPORT_ADDANNOTATION_OFFSET UNITYSDK_OFFSET(0x1F653330)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAIMPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F653320)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAIMPORT_ADDANNOTATION_OFFSET UNITYSDK_OFFSET(0x20D49930)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAIMPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x20D49920)
 
 namespace System::Xml::Schema
 {
@@ -15,8 +15,8 @@ namespace System::Xml::Schema
 	class XmlSchemaImport : public ::System::Xml::Schema::XmlSchemaExternal
 	{
 	public:
-		::System::String* ns; // 0x68
-		::System::Xml::Schema::XmlSchemaAnnotation* annotation; // 0x70
+		::System::Xml::Schema::XmlSchemaAnnotation* annotation; // 0x68
+		::System::String* ns; // 0x70
 
 		::System::Void _ctor()
 		{

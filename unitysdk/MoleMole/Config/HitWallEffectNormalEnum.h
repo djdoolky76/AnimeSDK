@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HitWallEffectNormalEnum_TypeDefinitionIndex = 75778;
+	inline static constexpr unsigned int HitWallEffectNormalEnum_TypeDefinitionIndex = 86211;
 
 	enum class HitWallEffectNormalEnum : ::System::Int32
 	{

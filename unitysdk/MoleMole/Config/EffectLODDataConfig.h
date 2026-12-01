@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class EffectLODDataConfig_LODConfigItem; }
 
-#define MOLEMOLE_CONFIG_EFFECTLODDATACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x190AEEA0)
+#define MOLEMOLE_CONFIG_EFFECTLODDATACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D89AF40)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int EffectLODDataConfig_TypeDefinitionIndex = 92882;
+	inline static constexpr unsigned int EffectLODDataConfig_TypeDefinitionIndex = 78222;
 
 	class EffectLODDataConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

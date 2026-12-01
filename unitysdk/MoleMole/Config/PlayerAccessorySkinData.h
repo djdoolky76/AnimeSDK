@@ -6,13 +6,13 @@ namespace MoleMole::Config { class PlayerAccessoryTabData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA_EDFPDIFGJMJ_OFFSET UNITYSDK_OFFSET(0x1C6E9F80)
-#define MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA_NPAHAPEAPPP_OFFSET UNITYSDK_OFFSET(0x1C6E9DF0)
-#define MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6E9DE0)
+#define MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA_GDLLGIDKGHM_OFFSET UNITYSDK_OFFSET(0x1DA61C70)
+#define MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA_ICLDAIDNKDN_OFFSET UNITYSDK_OFFSET(0x1DA61B70)
+#define MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA61B60)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int PlayerAccessorySkinData_TypeDefinitionIndex = 84929;
+	inline static constexpr unsigned int PlayerAccessorySkinData_TypeDefinitionIndex = 89395;
 
 	class PlayerAccessorySkinData : public ::System::Object
 	{
@@ -28,14 +28,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA__CTOR_OFFSET))(this);
 		}
 
-		::System::Void NPAHAPEAPPP()
+		::System::Boolean ICLDAIDNKDN(::System::Int32 CNEJMJJCLMJ, ::MoleMole::Config::PlayerAccessoryTabData*& FNBDDGINFIM)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA_NPAHAPEAPPP_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::MoleMole::Config::PlayerAccessoryTabData*&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA_ICLDAIDNKDN_OFFSET))(this, CNEJMJJCLMJ, FNBDDGINFIM);
 		}
 
-		::System::Boolean EDFPDIFGJMJ(::System::Int32 ABEFOPGDDBL, ::MoleMole::Config::PlayerAccessoryTabData*& DJCNCELJPOM)
+		::System::Void GDLLGIDKGHM()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::MoleMole::Config::PlayerAccessoryTabData*&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA_EDFPDIFGJMJ_OFFSET))(this, ABEFOPGDDBL, DJCNCELJPOM);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PLAYERACCESSORYSKINDATA_GDLLGIDKGHM_OFFSET))(this);
 		}
 	};
 }

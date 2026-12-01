@@ -3,7 +3,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int INPCAssociatedMemberResolver_TypeDefinitionIndex = 52325;
+	inline static constexpr unsigned int INPCAssociatedMemberResolver_TypeDefinitionIndex = 67685;
 
 	class INPCAssociatedMemberResolver
 	{

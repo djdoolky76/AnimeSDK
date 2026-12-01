@@ -10,56 +10,71 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class MeshRenderer; }
+namespace UnityEngine { class Transform; }
 
-#define OVAATLASPROXY_DISABLEDEBUGMODE_OFFSET UNITYSDK_OFFSET(0x1D8AC940)
-#define OVAATLASPROXY_ENABLEDEBUGMODE_OFFSET UNITYSDK_OFFSET(0x1D8AC460)
-#define OVAATLASPROXY_GENERATE3DMESH_OFFSET UNITYSDK_OFFSET(0x1D8AEC70)
-#define OVAATLASPROXY_GENERATEMESH_OFFSET UNITYSDK_OFFSET(0x1D8ACEB0)
-#define OVAATLASPROXY_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1D8AF060)
-#define OVAATLASPROXY_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1D8AF330)
-#define OVAATLASPROXY_REFRESHPROPERTY_OFFSET UNITYSDK_OFFSET(0x1D8ACB30)
-#define OVAATLASPROXY_START_OFFSET UNITYSDK_OFFSET(0x1D8AF290)
-#define OVAATLASPROXY_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D8AF2E0)
-#define OVAATLASPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8AF400)
-#define OVAATLASPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8AF380)
+#define OVAATLASPROXY_DISABLEDEBUGMODE_OFFSET UNITYSDK_OFFSET(0x1ED1D610)
+#define OVAATLASPROXY_ENABLEDEBUGMODE_OFFSET UNITYSDK_OFFSET(0x1ED1C8D0)
+#define OVAATLASPROXY_ENUMERATEMARKERS_OFFSET UNITYSDK_OFFSET(0x1ED1CB10)
+#define OVAATLASPROXY_GENERATE3DMESH_OFFSET UNITYSDK_OFFSET(0x1ED1FDE0)
+#define OVAATLASPROXY_GENERATEMESH_OFFSET UNITYSDK_OFFSET(0x1ED1DF40)
+#define OVAATLASPROXY_HASPICKERSPHERE_OFFSET UNITYSDK_OFFSET(0x1ED1D930)
+#define OVAATLASPROXY_HIDEPICKERSPHERE_OFFSET UNITYSDK_OFFSET(0x1ED1D800)
+#define OVAATLASPROXY_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1ED201D0)
+#define OVAATLASPROXY_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1ED204A0)
+#define OVAATLASPROXY_REFRESHPROPERTY_OFFSET UNITYSDK_OFFSET(0x1ED1DBC0)
+#define OVAATLASPROXY_SHOWPICKERSPHERE_OFFSET UNITYSDK_OFFSET(0x1ED1D250)
+#define OVAATLASPROXY_START_OFFSET UNITYSDK_OFFSET(0x1ED20400)
+#define OVAATLASPROXY_UPDATE_OFFSET UNITYSDK_OFFSET(0x1ED20450)
+#define OVAATLASPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED20580)
+#define OVAATLASPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED204F0)
 
-inline static constexpr unsigned int OVAAtlasProxy_TypeDefinitionIndex = 26284;
+inline static constexpr unsigned int OVAAtlasProxy_TypeDefinitionIndex = 27373;
 
 class OVAAtlasProxy : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::System::Int32* StaticGet__BaseColor()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x7270);
-	}
-	static ::System::Int32* StaticGet__TextureSheetPrams()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x7274);
-	}
-	static ::System::Int32* StaticGet__EmissionOn()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x7278);
-	}
-	static ::System::Int32* StaticGet__EmissionColor()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x727C);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x78B0);
 	}
 	static ::System::Int32* StaticGet__FrameCount()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x7280);
-	}
-	static ::System::Int32* StaticGet__EmissionPercent()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x7284);
-	}
-	static ::System::Int32* StaticGet__EmissionTex()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x7288);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x78B4);
 	}
 	static ::System::Int32* StaticGet__MainTex()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x728C);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x78B8);
 	}
+	static ::System::Int32* StaticGet__TextureSheetPrams()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x78BC);
+	}
+	static ::System::Int32* StaticGet__RTXBrightness()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x78C0);
+	}
+	static ::System::Int32* StaticGet__EmissionColor()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x78C4);
+	}
+	static ::System::Int32* StaticGet__EmissionOn()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x78C8);
+	}
+	static ::System::Int32* StaticGet__ReadTopToBottom()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x78CC);
+	}
+	static ::System::Int32* StaticGet__EmissionPercent()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x78D0);
+	}
+	static ::System::Int32* StaticGet__EmissionTex()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OVAAtlasProxy_TypeDefinitionIndex)->GetStaticField(0x78D4);
+	}
+	// static const ::System::String* PreviewRootName; // 0x0
+	// static const ::System::Single PickerSize; // 0x0
 	::System::Boolean IsEditorMode; // 0x18
 	::System::Byte _padding0[0x7];
 	::System::Collections::Generic::List_1<::System::Object*>* m_AtlasConfigs; // 0x20
@@ -68,10 +83,12 @@ public:
 	::UnityEngine::Color m_EmissionColor; // 0x34
 	::UnityEngine::Color m_BaseColor; // 0x44
 	::System::Single m_EmissionPercent; // 0x54
-	::UnityEngine::MaterialPropertyBlock* m_PropertyBlock; // 0x58
-	::UnityEngine::MeshRenderer* m_MeshRenderer; // 0x60
-	::Il2CppArray<::UnityEngine::GameObject*>* CG3DMeshes; // 0x68
-	::UnityEngine::Vector3 rotation; // 0x70
+	::System::Single m_RTXBrightness; // 0x58
+	::System::Byte _padding1[0x4];
+	::UnityEngine::MaterialPropertyBlock* m_PropertyBlock; // 0x60
+	::UnityEngine::MeshRenderer* m_MeshRenderer; // 0x68
+	::Il2CppArray<::UnityEngine::GameObject*>* CG3DMeshes; // 0x70
+	::UnityEngine::Vector3 rotation; // 0x78
 
 	::System::Void _ctor()
 	{
@@ -91,6 +108,26 @@ public:
 	::System::Void DisableDebugMode()
 	{
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OVAATLASPROXY_DISABLEDEBUGMODE_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::List_1<::UnityEngine::Transform*>* EnumerateMarkers()
+	{
+		return ((::System::Collections::Generic::List_1<::UnityEngine::Transform*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + OVAATLASPROXY_ENUMERATEMARKERS_OFFSET))(this);
+	}
+
+	::System::Boolean HasPickerSphere()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + OVAATLASPROXY_HASPICKERSPHERE_OFFSET))(this);
+	}
+
+	::System::Void ShowPickerSphere(::UnityEngine::Transform* node)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + OVAATLASPROXY_SHOWPICKERSPHERE_OFFSET))(this, node);
+	}
+
+	::System::Void HidePickerSphere(::UnityEngine::Transform* node)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + OVAATLASPROXY_HIDEPICKERSPHERE_OFFSET))(this, node);
 	}
 
 	::System::Void RefreshProperty()

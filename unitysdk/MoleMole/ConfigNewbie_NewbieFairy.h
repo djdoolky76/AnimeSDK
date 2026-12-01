@@ -6,12 +6,12 @@
 namespace SimpleJSON { class JSONClass; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGNEWBIE_NEWBIEFAIRY_LOADFROMBYTES_OFFSET UNITYSDK_OFFSET(0x85EAC0)
-#define MOLEMOLE_CONFIGNEWBIE_NEWBIEFAIRY_LOADFROMJSON_OFFSET UNITYSDK_OFFSET(0x85EAF0)
+#define MOLEMOLE_CONFIGNEWBIE_NEWBIEFAIRY_LOADFROMBYTES_OFFSET UNITYSDK_OFFSET(0x8D75A0)
+#define MOLEMOLE_CONFIGNEWBIE_NEWBIEFAIRY_LOADFROMJSON_OFFSET UNITYSDK_OFFSET(0x8D75D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigNewbie_NewbieFairy_TypeDefinitionIndex = 55941;
+	inline static constexpr unsigned int ConfigNewbie_NewbieFairy_TypeDefinitionIndex = 69611;
 
 	struct alignas(8) ConfigNewbie_NewbieFairy
 	{

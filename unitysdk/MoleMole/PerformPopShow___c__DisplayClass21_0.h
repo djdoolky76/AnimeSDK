@@ -1,35 +1,35 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DJDDGKFCNAJ_IGOPHLMOGAO.h"
+#include "unitysdk/KFPLIBLCPLG_BILLFDAJGAF.h"
 #include "unitysdk/System/Object.h"
 
-class FPKIFHKCBEK;
+class PJKKEDFPNOG;
 namespace MoleMole { class PerformPopShow; }
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x10D52430)
-#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__0_OFFSET UNITYSDK_OFFSET(0x10D52440)
-#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__10_OFFSET UNITYSDK_OFFSET(0x10D52970)
-#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__2_OFFSET UNITYSDK_OFFSET(0x10D52C40)
-#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__4_OFFSET UNITYSDK_OFFSET(0x10D52CB0)
-#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__5_OFFSET UNITYSDK_OFFSET(0x10D52E90)
-#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__6_OFFSET UNITYSDK_OFFSET(0x10D528D0)
-#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__7_OFFSET UNITYSDK_OFFSET(0x10D52BB0)
+#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12ACFDF0)
+#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__0_OFFSET UNITYSDK_OFFSET(0x12ACFE00)
+#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__10_OFFSET UNITYSDK_OFFSET(0x12AD03C0)
+#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__2_OFFSET UNITYSDK_OFFSET(0x12AD0690)
+#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__4_OFFSET UNITYSDK_OFFSET(0x12AD0700)
+#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__5_OFFSET UNITYSDK_OFFSET(0x12AD08E0)
+#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__6_OFFSET UNITYSDK_OFFSET(0x12AD0320)
+#define MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__7_OFFSET UNITYSDK_OFFSET(0x12AD0600)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PerformPopShow___c__DisplayClass21_0_TypeDefinitionIndex = 82342;
+	inline static constexpr unsigned int PerformPopShow___c__DisplayClass21_0_TypeDefinitionIndex = 42158;
 
 	class PerformPopShow___c__DisplayClass21_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::PerformPopShow* __4__this; // 0x10
-		::System::Action_1<::System::Object*>* __9__6; // 0x18
+		::System::Action_1<::System::Object*>* __9__6; // 0x10
+		::System::Action* __9__7; // 0x18
 		::System::Action* __9__10; // 0x20
-		::System::Action* __9__7; // 0x28
-		::System::Boolean skipFinish; // 0x30
-		::System::Boolean finishChat; // 0x31
+		::MoleMole::PerformPopShow* __4__this; // 0x28
+		::System::Boolean finishChat; // 0x30
+		::System::Boolean skipFinish; // 0x31
 
 		::System::Void _ctor()
 		{
@@ -41,9 +41,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__0_OFFSET))(this);
 		}
 
-		::System::Void _Play_b__6(::DJDDGKFCNAJ_IGOPHLMOGAO _)
+		::System::Void _Play_b__6(::KFPLIBLCPLG_BILLFDAJGAF _)
 		{
-			return ((::System::Void(*)(::PVOID, ::DJDDGKFCNAJ_IGOPHLMOGAO))((::PBYTE)hIl2Cpp + MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__6_OFFSET))(this, _);
+			return ((::System::Void(*)(::PVOID, ::KFPLIBLCPLG_BILLFDAJGAF))((::PBYTE)hIl2Cpp + MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__6_OFFSET))(this, _);
 		}
 
 		::System::Void _Play_b__10()
@@ -66,9 +66,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__4_OFFSET))(this);
 		}
 
-		::System::Void _Play_b__5(::FPKIFHKCBEK* syncData)
+		::System::Void _Play_b__5(::PJKKEDFPNOG* syncData)
 		{
-			return ((::System::Void(*)(::PVOID, ::FPKIFHKCBEK*))((::PBYTE)hIl2Cpp + MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__5_OFFSET))(this, syncData);
+			return ((::System::Void(*)(::PVOID, ::PJKKEDFPNOG*))((::PBYTE)hIl2Cpp + MOLEMOLE_PERFORMPOPSHOW___C__DISPLAYCLASS21_0__PLAY_B__5_OFFSET))(this, syncData);
 		}
 	};
 }

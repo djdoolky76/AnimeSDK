@@ -4,7 +4,7 @@
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int SmoothBezierSurface_1_TypeDefinitionIndex = 9051;
+	inline static constexpr unsigned int SmoothBezierSurface_1_TypeDefinitionIndex = 8964;
 
 	template <typename T>
 	class SmoothBezierSurface_1 : public ::Foundation::Geometry::DefaultSurfaceDimension

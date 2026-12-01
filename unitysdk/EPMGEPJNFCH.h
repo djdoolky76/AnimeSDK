@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DPIOKDHLOJJ.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class BODLFPFNLMB;
+class HMFKLNIKKFM;
+
+#define EPMGEPJNFCH_HBJBALPIHMM_OFFSET UNITYSDK_OFFSET(0x19BAF9F0)
+#define EPMGEPJNFCH_OLCFHLGLOIL_OFFSET UNITYSDK_OFFSET(0x19BAF9E0)
+#define EPMGEPJNFCH_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x19BAF8E0)
+#define EPMGEPJNFCH__CTOR_OFFSET UNITYSDK_OFFSET(0x19BAF990)
+
+inline static constexpr unsigned int EPMGEPJNFCH_TypeDefinitionIndex = 49050;
+
+class EPMGEPJNFCH : public ::DPIOKDHLOJJ
+{
+public:
+	::BODLFPFNLMB* _KHEOELIHJNE_k__BackingField; // 0x50
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPMGEPJNFCH__CTOR_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + EPMGEPJNFCH_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::System::Void OLCFHLGLOIL(::BODLFPFNLMB* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::BODLFPFNLMB*))((::PBYTE)hIl2Cpp + EPMGEPJNFCH_OLCFHLGLOIL_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::BODLFPFNLMB* HBJBALPIHMM()
+	{
+		return ((::BODLFPFNLMB*(*)(::PVOID))((::PBYTE)hIl2Cpp + EPMGEPJNFCH_HBJBALPIHMM_OFFSET))(this);
+	}
+};

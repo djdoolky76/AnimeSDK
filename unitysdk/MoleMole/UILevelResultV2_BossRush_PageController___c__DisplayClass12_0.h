@@ -4,21 +4,21 @@
 
 namespace MoleMole { class UILevelResultV2_BossRush_PageController; }
 
-#define MOLEMOLE_UILEVELRESULTV2_BOSSRUSH_PAGECONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19611500)
-#define MOLEMOLE_UILEVELRESULTV2_BOSSRUSH_PAGECONTROLLER___C__DISPLAYCLASS12_0__REFRESHBOSSRUSHVIEW_B__4_OFFSET UNITYSDK_OFFSET(0x19611510)
-#define MOLEMOLE_UILEVELRESULTV2_BOSSRUSH_PAGECONTROLLER___C__DISPLAYCLASS12_0__REFRESHBOSSRUSHVIEW_G__ONPROGRESS_0_OFFSET UNITYSDK_OFFSET(0x19611760)
+#define MOLEMOLE_UILEVELRESULTV2_BOSSRUSH_PAGECONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C765EB0)
+#define MOLEMOLE_UILEVELRESULTV2_BOSSRUSH_PAGECONTROLLER___C__DISPLAYCLASS12_0__REFRESHBOSSRUSHVIEW_B__4_OFFSET UNITYSDK_OFFSET(0x1C765EC0)
+#define MOLEMOLE_UILEVELRESULTV2_BOSSRUSH_PAGECONTROLLER___C__DISPLAYCLASS12_0__REFRESHBOSSRUSHVIEW_G__ONPROGRESS_0_OFFSET UNITYSDK_OFFSET(0x1C766110)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelResultV2_BossRush_PageController___c__DisplayClass12_0_TypeDefinitionIndex = 81275;
+	inline static constexpr unsigned int UILevelResultV2_BossRush_PageController___c__DisplayClass12_0_TypeDefinitionIndex = 40612;
 
 	class UILevelResultV2_BossRush_PageController___c__DisplayClass12_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UILevelResultV2_BossRush_PageController* __4__this; // 0x10
-		::System::UInt32 curRemain; // 0x18
+		::System::UInt32 curTotal; // 0x18
 		::System::Single timer; // 0x1C
-		::System::UInt32 curTotal; // 0x20
+		::System::UInt32 curRemain; // 0x20
 		::System::Single realExpProgressDuration; // 0x24
 
 		::System::Void _ctor()

@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class DynamicInt; }
 
-#define MOLEMOLE_CONFIG_HITGROUNDWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1A046410)
+#define MOLEMOLE_CONFIG_HITGROUNDWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0x18CC35B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HitGroundWrap_TypeDefinitionIndex = 79693;
+	inline static constexpr unsigned int HitGroundWrap_TypeDefinitionIndex = 65192;
 
 	class HitGroundWrap : public ::System::Object
 	{

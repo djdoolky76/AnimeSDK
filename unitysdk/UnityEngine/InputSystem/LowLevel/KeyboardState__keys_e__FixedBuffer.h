@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int KeyboardState__keys_e__FixedBuffer_TypeDefinitionIndex = 31952;
+	inline static constexpr unsigned int KeyboardState__keys_e__FixedBuffer_TypeDefinitionIndex = 32860;
 
 	struct alignas(4) KeyboardState__keys_e__FixedBuffer
 	{

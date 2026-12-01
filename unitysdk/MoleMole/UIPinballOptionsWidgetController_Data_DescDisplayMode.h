@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballOptionsWidgetController_Data_DescDisplayMode_TypeDefinitionIndex = 72432;
+	inline static constexpr unsigned int UIPinballOptionsWidgetController_Data_DescDisplayMode_TypeDefinitionIndex = 79187;
 
 	enum class UIPinballOptionsWidgetController_Data_DescDisplayMode : ::System::Int32
 	{

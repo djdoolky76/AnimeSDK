@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_IContainer_TypeDefinitionIndex = 17856;
+	inline static constexpr unsigned int DebugUI_IContainer_TypeDefinitionIndex = 18287;
 
 	class DebugUI_IContainer
 	{

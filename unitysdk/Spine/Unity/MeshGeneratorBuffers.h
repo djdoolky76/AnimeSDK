@@ -7,12 +7,12 @@
 
 namespace Spine::Unity { class MeshGenerator; }
 
-#define SPINE_UNITY_MESHGENERATORBUFFERS_GET_UV2BUFFER_OFFSET UNITYSDK_OFFSET(0x996940)
-#define SPINE_UNITY_MESHGENERATORBUFFERS_GET_UV3BUFFER_OFFSET UNITYSDK_OFFSET(0x996990)
+#define SPINE_UNITY_MESHGENERATORBUFFERS_GET_UV2BUFFER_OFFSET UNITYSDK_OFFSET(0xA1BAD0)
+#define SPINE_UNITY_MESHGENERATORBUFFERS_GET_UV3BUFFER_OFFSET UNITYSDK_OFFSET(0xA1BB20)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int MeshGeneratorBuffers_TypeDefinitionIndex = 38190;
+	inline static constexpr unsigned int MeshGeneratorBuffers_TypeDefinitionIndex = 39110;
 
 	struct alignas(8) MeshGeneratorBuffers
 	{

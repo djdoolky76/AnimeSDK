@@ -10,26 +10,26 @@ namespace System { template <typename T1, typename T2, typename T3> class Action
 namespace UnityEngine { class ComputeBuffer; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define UNITYENGINE_MATERIALPROPERTYBLOCKHOOK_INVOKE_ONHOOKMATERIALPROPERTYBLOCKSETCOLOR_OFFSET UNITYSDK_OFFSET(0x1ECA1E40)
-#define UNITYENGINE_MATERIALPROPERTYBLOCKHOOK_INVOKE_ONHOOKMATERIALPROPERTYBLOCKSETCONSTANTBUFFER_OFFSET UNITYSDK_OFFSET(0x1ECA1CC0)
-#define UNITYENGINE_MATERIALPROPERTYBLOCKHOOK_INVOKE_ONHOOKMATERIALPROPERTYBLOCKSETFLOAT_OFFSET UNITYSDK_OFFSET(0x1ECA1D40)
-#define UNITYENGINE_MATERIALPROPERTYBLOCKHOOK_INVOKE_ONHOOKMATERIALPROPERTYBLOCKSETVECTOR_OFFSET UNITYSDK_OFFSET(0x1ECA1DC0)
-#define UNITYENGINE_MATERIALPROPERTYBLOCKHOOK__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA1EC0)
+#define UNITYENGINE_MATERIALPROPERTYBLOCKHOOK_INVOKE_ONHOOKMATERIALPROPERTYBLOCKSETCOLOR_OFFSET UNITYSDK_OFFSET(0x203F5E00)
+#define UNITYENGINE_MATERIALPROPERTYBLOCKHOOK_INVOKE_ONHOOKMATERIALPROPERTYBLOCKSETCONSTANTBUFFER_OFFSET UNITYSDK_OFFSET(0x203F5C80)
+#define UNITYENGINE_MATERIALPROPERTYBLOCKHOOK_INVOKE_ONHOOKMATERIALPROPERTYBLOCKSETFLOAT_OFFSET UNITYSDK_OFFSET(0x203F5D00)
+#define UNITYENGINE_MATERIALPROPERTYBLOCKHOOK_INVOKE_ONHOOKMATERIALPROPERTYBLOCKSETVECTOR_OFFSET UNITYSDK_OFFSET(0x203F5D80)
+#define UNITYENGINE_MATERIALPROPERTYBLOCKHOOK__CTOR_OFFSET UNITYSDK_OFFSET(0x203F5E80)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MaterialPropertyBlockHook_TypeDefinitionIndex = 5350;
+	inline static constexpr unsigned int MaterialPropertyBlockHook_TypeDefinitionIndex = 5352;
 
 	class MaterialPropertyBlockHook : public ::System::Object
 	{
 	public:
-		static ::System::Action_4<::UnityEngine::MaterialPropertyBlock*, ::System::Int32, ::UnityEngine::ComputeBuffer*, ::UnityEngine::Vector2>** StaticGet_onHookSetConstantBuffer()
-		{
-			return (::System::Action_4<::UnityEngine::MaterialPropertyBlock*, ::System::Int32, ::UnityEngine::ComputeBuffer*, ::UnityEngine::Vector2>**)Il2CppClass::FromTypeDefinitionIndex(MaterialPropertyBlockHook_TypeDefinitionIndex)->GetStaticField(0x5420);
-		}
 		static ::System::Action_3<::UnityEngine::MaterialPropertyBlock*, ::System::Int32, ::UnityEngine::Vector4>** StaticGet_onHookSetVector()
 		{
-			return (::System::Action_3<::UnityEngine::MaterialPropertyBlock*, ::System::Int32, ::UnityEngine::Vector4>**)Il2CppClass::FromTypeDefinitionIndex(MaterialPropertyBlockHook_TypeDefinitionIndex)->GetStaticField(0x5428);
+			return (::System::Action_3<::UnityEngine::MaterialPropertyBlock*, ::System::Int32, ::UnityEngine::Vector4>**)Il2CppClass::FromTypeDefinitionIndex(MaterialPropertyBlockHook_TypeDefinitionIndex)->GetStaticField(0x5420);
+		}
+		static ::System::Action_4<::UnityEngine::MaterialPropertyBlock*, ::System::Int32, ::UnityEngine::ComputeBuffer*, ::UnityEngine::Vector2>** StaticGet_onHookSetConstantBuffer()
+		{
+			return (::System::Action_4<::UnityEngine::MaterialPropertyBlock*, ::System::Int32, ::UnityEngine::ComputeBuffer*, ::UnityEngine::Vector2>**)Il2CppClass::FromTypeDefinitionIndex(MaterialPropertyBlockHook_TypeDefinitionIndex)->GetStaticField(0x5428);
 		}
 		static ::System::Action_3<::UnityEngine::MaterialPropertyBlock*, ::System::Int32, ::UnityEngine::Color>** StaticGet_onHookSetColor()
 		{

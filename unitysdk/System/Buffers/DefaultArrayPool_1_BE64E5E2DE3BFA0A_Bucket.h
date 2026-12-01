@@ -5,7 +5,7 @@
 
 namespace System::Buffers
 {
-	inline static constexpr unsigned int DefaultArrayPool_1_BE64E5E2DE3BFA0A_Bucket_TypeDefinitionIndex = 6535;
+	inline static constexpr unsigned int DefaultArrayPool_1_BE64E5E2DE3BFA0A_Bucket_TypeDefinitionIndex = 6538;
 
 	template <typename T>
 	class DefaultArrayPool_1_BE64E5E2DE3BFA0A_Bucket : public ::System::Object

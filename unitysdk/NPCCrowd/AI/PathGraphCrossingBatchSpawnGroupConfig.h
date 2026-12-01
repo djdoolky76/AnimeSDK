@@ -6,11 +6,11 @@
 namespace NPCCrowd::AI { class FeaturePointPathRefList; }
 namespace NPCCrowd::AI { class FeaturePointRef; }
 
-#define NPCCROWD_AI_PATHGRAPHCROSSINGBATCHSPAWNGROUPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x172C0250)
+#define NPCCROWD_AI_PATHGRAPHCROSSINGBATCHSPAWNGROUPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10889EE0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphCrossingBatchSpawnGroupConfig_TypeDefinitionIndex = 53090;
+	inline static constexpr unsigned int PathGraphCrossingBatchSpawnGroupConfig_TypeDefinitionIndex = 61536;
 
 	class PathGraphCrossingBatchSpawnGroupConfig : public ::NPCCrowd::AI::PathGraphSpawnGroupConfig
 	{

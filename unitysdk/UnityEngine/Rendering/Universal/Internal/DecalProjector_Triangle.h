@@ -6,21 +6,21 @@
 
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_TRIANGLE_NEWQUAD_OFFSET UNITYSDK_OFFSET(0x1CED2250)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_TRIANGLE_NEWTRIANGLE_OFFSET UNITYSDK_OFFSET(0x1CED1EE0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_TRIANGLE_SLICE_OFFSET UNITYSDK_OFFSET(0x1CED26B0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_TRIANGLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CED1E80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_TRIANGLE_NEWQUAD_OFFSET UNITYSDK_OFFSET(0x1E4F1F80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_TRIANGLE_NEWTRIANGLE_OFFSET UNITYSDK_OFFSET(0x1E4F1C10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_TRIANGLE_SLICE_OFFSET UNITYSDK_OFFSET(0x1E4F23E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_TRIANGLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4F1BB0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DecalProjector_Triangle_TypeDefinitionIndex = 27189;
+	inline static constexpr unsigned int DecalProjector_Triangle_TypeDefinitionIndex = 27094;
 
 	class DecalProjector_Triangle : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Vector3* StaticGet_cubeSize()
 		{
-			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(DecalProjector_Triangle_TypeDefinitionIndex)->GetStaticField(0x14330);
+			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(DecalProjector_Triangle_TypeDefinitionIndex)->GetStaticField(0x164B0);
 		}
 		::UnityEngine::Rendering::Universal::Internal::DecalProjector_Vertex A; // 0x10
 		::UnityEngine::Rendering::Universal::Internal::DecalProjector_Vertex C; // 0x40

@@ -8,12 +8,12 @@
 
 namespace UnityEngine::NAPRenderPipeline0 { class DrawOverlayPassNativeState; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_DRAWOVERLAYPASS_NATIVEIMPL_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1F76CDB0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_DRAWOVERLAYPASS_NATIVEIMPL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F76CD30)
+#define UNITYENGINE_NAPRENDERPIPELINE0_DRAWOVERLAYPASS_NATIVEIMPL_EXECUTE_OFFSET UNITYSDK_OFFSET(0x20E5EA20)
+#define UNITYENGINE_NAPRENDERPIPELINE0_DRAWOVERLAYPASS_NATIVEIMPL__CTOR_OFFSET UNITYSDK_OFFSET(0x20E5E9A0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int DrawOverlayPass_NativeImpl_TypeDefinitionIndex = 5744;
+	inline static constexpr unsigned int DrawOverlayPass_NativeImpl_TypeDefinitionIndex = 5747;
 
 	class DrawOverlayPass_NativeImpl : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{

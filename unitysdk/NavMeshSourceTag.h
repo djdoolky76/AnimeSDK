@@ -7,24 +7,24 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class Terrain; }
 
-#define NAVMESHSOURCETAG_COLLECT_OFFSET UNITYSDK_OFFSET(0x13A38BF0)
-#define NAVMESHSOURCETAG_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x13A38830)
-#define NAVMESHSOURCETAG_ONENABLE_OFFSET UNITYSDK_OFFSET(0x13A38470)
-#define NAVMESHSOURCETAG__CCTOR_OFFSET UNITYSDK_OFFSET(0x13A394B0)
-#define NAVMESHSOURCETAG__CTOR_OFFSET UNITYSDK_OFFSET(0x13A39460)
+#define NAVMESHSOURCETAG_COLLECT_OFFSET UNITYSDK_OFFSET(0x1487CC40)
+#define NAVMESHSOURCETAG_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1487C880)
+#define NAVMESHSOURCETAG_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1487C4C0)
+#define NAVMESHSOURCETAG__CCTOR_OFFSET UNITYSDK_OFFSET(0x1487D500)
+#define NAVMESHSOURCETAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1487D4B0)
 
-inline static constexpr unsigned int NavMeshSourceTag_TypeDefinitionIndex = 70074;
+inline static constexpr unsigned int NavMeshSourceTag_TypeDefinitionIndex = 59417;
 
 class NavMeshSourceTag : public ::UnityEngine::MonoBehaviour
 {
 public:
-	static ::System::Collections::Generic::List_1<::UnityEngine::MeshFilter*>** StaticGet_m_Meshes()
-	{
-		return (::System::Collections::Generic::List_1<::UnityEngine::MeshFilter*>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSourceTag_TypeDefinitionIndex)->GetStaticField(0x4B140);
-	}
 	static ::System::Collections::Generic::List_1<::UnityEngine::Terrain*>** StaticGet_m_Terrains()
 	{
-		return (::System::Collections::Generic::List_1<::UnityEngine::Terrain*>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSourceTag_TypeDefinitionIndex)->GetStaticField(0x4B148);
+		return (::System::Collections::Generic::List_1<::UnityEngine::Terrain*>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSourceTag_TypeDefinitionIndex)->GetStaticField(0x4A150);
+	}
+	static ::System::Collections::Generic::List_1<::UnityEngine::MeshFilter*>** StaticGet_m_Meshes()
+	{
+		return (::System::Collections::Generic::List_1<::UnityEngine::MeshFilter*>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSourceTag_TypeDefinitionIndex)->GetStaticField(0x4A158);
 	}
 
 	::System::Void _ctor()

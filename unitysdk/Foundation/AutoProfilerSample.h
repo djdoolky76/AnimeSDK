@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Object; }
 
-#define FOUNDATION_AUTOPROFILERSAMPLE_CREATE_OFFSET UNITYSDK_OFFSET(0x1DB02C90)
-#define FOUNDATION_AUTOPROFILERSAMPLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x8D0480)
+#define FOUNDATION_AUTOPROFILERSAMPLE_CREATE_OFFSET UNITYSDK_OFFSET(0x1F0A95D0)
+#define FOUNDATION_AUTOPROFILERSAMPLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x94DD40)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AutoProfilerSample_TypeDefinitionIndex = 8386;
+	inline static constexpr unsigned int AutoProfilerSample_TypeDefinitionIndex = 8352;
 
 	struct alignas(4) AutoProfilerSample
 	{

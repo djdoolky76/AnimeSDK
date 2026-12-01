@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SRPLensFlareBlendMode_TypeDefinitionIndex = 18039;
+	inline static constexpr unsigned int SRPLensFlareBlendMode_TypeDefinitionIndex = 18610;
 
 	enum class SRPLensFlareBlendMode : ::System::Int32
 	{

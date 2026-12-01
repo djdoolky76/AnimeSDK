@@ -3,13 +3,13 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int DynamicArgumentType_TypeDefinitionIndex = 47460;
+	inline static constexpr unsigned int DynamicArgumentType_TypeDefinitionIndex = 71338;
 
 	enum class DynamicArgumentType : ::System::Int32
 	{
-		EINT = 1,
 		EBOOL = 2,
 		EFLOAT = 0,
 		ESTRING = 3,
+		EINT = 1,
 	};
 }

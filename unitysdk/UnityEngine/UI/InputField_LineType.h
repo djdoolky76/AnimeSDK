@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int InputField_LineType_TypeDefinitionIndex = 18380;
+	inline static constexpr unsigned int InputField_LineType_TypeDefinitionIndex = 18952;
 
 	enum class InputField_LineType : ::System::Int32
 	{

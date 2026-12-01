@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int VersionChangeType_TypeDefinitionIndex = 27476;
+	inline static constexpr unsigned int VersionChangeType_TypeDefinitionIndex = 28370;
 
 	enum class VersionChangeType : ::System::Int32
 	{

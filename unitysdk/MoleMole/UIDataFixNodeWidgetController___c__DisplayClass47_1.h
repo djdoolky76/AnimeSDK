@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS47_1__CTOR_OFFSET UNITYSDK_OFFSET(0x191ABB90)
-#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS47_1__SETTERMCOLOR_B__8_OFFSET UNITYSDK_OFFSET(0x191ABC90)
+#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS47_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1B253C50)
+#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS47_1__SETTERMCOLOR_B__8_OFFSET UNITYSDK_OFFSET(0x1B253D40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDataFixNodeWidgetController___c__DisplayClass47_1_TypeDefinitionIndex = 47376;
+	inline static constexpr unsigned int UIDataFixNodeWidgetController___c__DisplayClass47_1_TypeDefinitionIndex = 77914;
 
 	template <typename T>
 	class UIDataFixNodeWidgetController___c__DisplayClass47_1 : public ::System::Object

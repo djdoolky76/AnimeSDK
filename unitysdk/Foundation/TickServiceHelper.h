@@ -4,12 +4,12 @@
 #include "unitysdk/Foundation/TickContext.h"
 #include "unitysdk/Foundation/TickTime.h"
 
-#define FOUNDATION_TICKSERVICEHELPER_GETTIMEHASH_OFFSET UNITYSDK_OFFSET(0x1F865240)
-#define FOUNDATION_TICKSERVICEHELPER_PASS_OFFSET UNITYSDK_OFFSET(0x1F865250)
+#define FOUNDATION_TICKSERVICEHELPER_GETTIMEHASH_OFFSET UNITYSDK_OFFSET(0x20FA86D0)
+#define FOUNDATION_TICKSERVICEHELPER_PASS_OFFSET UNITYSDK_OFFSET(0x20FA86E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickServiceHelper_TypeDefinitionIndex = 9095;
+	inline static constexpr unsigned int TickServiceHelper_TypeDefinitionIndex = 8836;
 
 	class TickServiceHelper : public ::System::Object
 	{

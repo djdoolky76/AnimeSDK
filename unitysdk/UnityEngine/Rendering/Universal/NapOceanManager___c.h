@@ -5,29 +5,29 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CA69580)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA695C0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER___C__UPDATEOCEANFLOATOBJS_B__67_0_OFFSET UNITYSDK_OFFSET(0x1CA695D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER___C__UPDATEOCEANFLOATOBJS_B__67_1_OFFSET UNITYSDK_OFFSET(0x1CA69670)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF90680)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF906C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER___C__UPDATEOCEANFLOATOBJS_B__67_0_OFFSET UNITYSDK_OFFSET(0x1DF906D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER___C__UPDATEOCEANFLOATOBJS_B__67_1_OFFSET UNITYSDK_OFFSET(0x1DF90770)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapOceanManager___c_TypeDefinitionIndex = 27356;
+	inline static constexpr unsigned int NapOceanManager___c_TypeDefinitionIndex = 27130;
 
 	class NapOceanManager___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>** StaticGet___9__67_1()
 		{
-			return (::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager___c_TypeDefinitionIndex)->GetStaticField(0x238D0);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager___c_TypeDefinitionIndex)->GetStaticField(0x238D8);
+			return (::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager___c_TypeDefinitionIndex)->GetStaticField(0x24C00);
 		}
 		static ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>** StaticGet___9__67_0()
 		{
-			return (::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager___c_TypeDefinitionIndex)->GetStaticField(0x238E0);
+			return (::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager___c_TypeDefinitionIndex)->GetStaticField(0x24C08);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager___c_TypeDefinitionIndex)->GetStaticField(0x24C10);
 		}
 
 		static ::System::Void _cctor()

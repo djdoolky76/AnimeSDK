@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IFileHashTask_TypeDefinitionIndex = 52685;
+	inline static constexpr unsigned int IFileHashTask_TypeDefinitionIndex = 84858;
 
 	class IFileHashTask
 	{

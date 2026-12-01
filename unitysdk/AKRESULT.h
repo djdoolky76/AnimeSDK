@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AKRESULT_TypeDefinitionIndex = 33117;
+inline static constexpr unsigned int AKRESULT_TypeDefinitionIndex = 34025;
 
 enum class AKRESULT : ::System::Int32
 {

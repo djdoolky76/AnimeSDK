@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int ITabButtonGroup_TypeDefinitionIndex = 78796;
+	inline static constexpr unsigned int ITabButtonGroup_TypeDefinitionIndex = 85140;
 
 	class ITabButtonGroup
 	{

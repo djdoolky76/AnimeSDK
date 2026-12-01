@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimatorControllerParamResolver_1_TypeDefinitionIndex = 89246;
+	inline static constexpr unsigned int AnimatorControllerParamResolver_1_TypeDefinitionIndex = 91026;
 
 	template <typename T>
 	class AnimatorControllerParamResolver_1 : public ::System::MulticastDelegate

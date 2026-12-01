@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGSHOOTINGGROUNDAIMASSIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1924C9F0)
+#define MOLEMOLE_CONFIG_CONFIGSHOOTINGGROUNDAIMASSIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC340B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigShootingGroundAimAssist_TypeDefinitionIndex = 68719;
+	inline static constexpr unsigned int ConfigShootingGroundAimAssist_TypeDefinitionIndex = 74950;
 
 	class ConfigShootingGroundAimAssist : public ::System::Object
 	{

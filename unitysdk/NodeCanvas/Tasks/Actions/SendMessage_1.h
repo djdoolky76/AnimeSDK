@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int SendMessage_1_TypeDefinitionIndex = 30469;
+	inline static constexpr unsigned int SendMessage_1_TypeDefinitionIndex = 31789;
 
 	template <typename T>
 	class SendMessage_1

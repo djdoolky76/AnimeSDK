@@ -1,0 +1,86 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AIABLGILELJ.h"
+#include "unitysdk/LCCAMOJPNDL.h"
+
+class ECLDIHGENMP;
+class HMHCJHBMNJH;
+class KNNCJLEMCJA;
+namespace System { class String; }
+namespace System { template <typename T> class Func_1; }
+namespace System::Collections { class IEnumerable; }
+
+#define HDOPAODNALP_CHEMDJEOIDN_OFFSET UNITYSDK_OFFSET(0x1E53CB50)
+#define HDOPAODNALP_DAKMPNNHPHN_1_OFFSET UNITYSDK_OFFSET(0x1E53C7D0)
+#define HDOPAODNALP_DAKMPNNHPHN_OFFSET UNITYSDK_OFFSET(0x1E53C6B0)
+#define HDOPAODNALP_GDMFPDPLFFJ_OFFSET UNITYSDK_OFFSET(0x1E53CA20)
+#define HDOPAODNALP_JINDHHBEOKM_1_OFFSET UNITYSDK_OFFSET(0x1E53CB30)
+#define HDOPAODNALP_JINDHHBEOKM_OFFSET UNITYSDK_OFFSET(0x1E53CB20)
+#define HDOPAODNALP_MEAAEGKAPML_OFFSET UNITYSDK_OFFSET(0x1E53C590)
+#define HDOPAODNALP_NPLKNNDFGBN_1_OFFSET UNITYSDK_OFFSET(0x1E53C900)
+#define HDOPAODNALP_OHMIGPNKDAM_OFFSET UNITYSDK_OFFSET(0x1E53CB40)
+#define HDOPAODNALP__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E53C580)
+#define HDOPAODNALP__CTOR_OFFSET UNITYSDK_OFFSET(0x1E53C4B0)
+
+inline static constexpr unsigned int HDOPAODNALP_TypeDefinitionIndex = 35745;
+
+class HDOPAODNALP : public ::LCCAMOJPNDL
+{
+public:
+	::ECLDIHGENMP* JJNIKDKEBDF; // 0x18
+
+	::System::Void _ctor(::ECLDIHGENMP* ACMOGFGLMLK, ::KNNCJLEMCJA* GJHOAKIACJO)
+	{
+		return ((::System::Void(*)(::PVOID, ::ECLDIHGENMP*, ::KNNCJLEMCJA*))((::PBYTE)hIl2Cpp + HDOPAODNALP__CTOR_OFFSET))(this, ACMOGFGLMLK, GJHOAKIACJO);
+	}
+
+	::System::Void _ctor_1(::ECLDIHGENMP* ACMOGFGLMLK)
+	{
+		return ((::System::Void(*)(::PVOID, ::ECLDIHGENMP*))((::PBYTE)hIl2Cpp + HDOPAODNALP__CTOR_1_OFFSET))(this, ACMOGFGLMLK);
+	}
+
+	::System::Void MEAAEGKAPML()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDOPAODNALP_MEAAEGKAPML_OFFSET))(this);
+	}
+
+	::System::Void DAKMPNNHPHN()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDOPAODNALP_DAKMPNNHPHN_OFFSET))(this);
+	}
+
+	::System::Void DAKMPNNHPHN_1(::AIABLGILELJ GCCAJHJKKJI)
+	{
+		return ((::System::Void(*)(::PVOID, ::AIABLGILELJ))((::PBYTE)hIl2Cpp + HDOPAODNALP_DAKMPNNHPHN_1_OFFSET))(this, GCCAJHJKKJI);
+	}
+
+	::HMHCJHBMNJH* NPLKNNDFGBN_1(::System::Func_1<::System::Collections::IEnumerable*>* JFAEHBKMJHC, ::System::String* NEMKIJAJPDC)
+	{
+		return ((::HMHCJHBMNJH*(*)(::PVOID, ::System::Func_1<::System::Collections::IEnumerable*>*, ::System::String*))((::PBYTE)hIl2Cpp + HDOPAODNALP_NPLKNNDFGBN_1_OFFSET))(this, JFAEHBKMJHC, NEMKIJAJPDC);
+	}
+
+	::System::Void GDMFPDPLFFJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDOPAODNALP_GDMFPDPLFFJ_OFFSET))(this);
+	}
+
+	::System::Void JINDHHBEOKM(::AIABLGILELJ JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::AIABLGILELJ))((::PBYTE)hIl2Cpp + HDOPAODNALP_JINDHHBEOKM_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void JINDHHBEOKM_1()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDOPAODNALP_JINDHHBEOKM_1_OFFSET))(this);
+	}
+
+	::System::Void OHMIGPNKDAM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDOPAODNALP_OHMIGPNKDAM_OFFSET))(this);
+	}
+
+	::System::Void CHEMDJEOIDN(::KNNCJLEMCJA* GJHOAKIACJO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KNNCJLEMCJA*))((::PBYTE)hIl2Cpp + HDOPAODNALP_CHEMDJEOIDN_OFFSET))(this, GJHOAKIACJO);
+	}
+};

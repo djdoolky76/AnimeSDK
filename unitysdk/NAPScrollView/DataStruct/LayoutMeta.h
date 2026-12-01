@@ -7,7 +7,7 @@ namespace UnityEngine { class RectOffset; }
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int LayoutMeta_TypeDefinitionIndex = 39628;
+	inline static constexpr unsigned int LayoutMeta_TypeDefinitionIndex = 57701;
 
 	struct alignas(8) LayoutMeta
 	{

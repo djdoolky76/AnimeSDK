@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIQUESTIONSANSWERCARDITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS12_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17D70360)
-#define MOLEMOLE_UIQUESTIONSANSWERCARDITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS12_1__SETTIMES_B__0_OFFSET UNITYSDK_OFFSET(0x17D70370)
+#define MOLEMOLE_UIQUESTIONSANSWERCARDITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS12_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A27FD60)
+#define MOLEMOLE_UIQUESTIONSANSWERCARDITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS12_1__SETTIMES_B__0_OFFSET UNITYSDK_OFFSET(0x1A27FD70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIQuestionsAnswerCardItemRowWidgetController___c__DisplayClass12_1_TypeDefinitionIndex = 58176;
+	inline static constexpr unsigned int UIQuestionsAnswerCardItemRowWidgetController___c__DisplayClass12_1_TypeDefinitionIndex = 48633;
 
 	template <typename T>
 	class UIQuestionsAnswerCardItemRowWidgetController___c__DisplayClass12_1 : public ::System::Object

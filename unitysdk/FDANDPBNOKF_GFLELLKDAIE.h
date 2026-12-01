@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+#define FDANDPBNOKF_GFLELLKDAIE_BCCHMGBPBDH_OFFSET UNITYSDK_OFFSET(0x19A77A60)
+#define FDANDPBNOKF_GFLELLKDAIE_EPGDPKGFLCF_OFFSET UNITYSDK_OFFSET(0x876B30)
+#define FDANDPBNOKF_GFLELLKDAIE_IHFEMHAMIFB_OFFSET UNITYSDK_OFFSET(0x876BA0)
+#define FDANDPBNOKF_GFLELLKDAIE_OBDDCOJGGAO_OFFSET UNITYSDK_OFFSET(0x876BB0)
+
+inline static constexpr unsigned int FDANDPBNOKF_GFLELLKDAIE_TypeDefinitionIndex = 94570;
+
+struct alignas(4) FDANDPBNOKF_GFLELLKDAIE
+{
+	::System::Single KEEAOKKEBJL; // 0x10
+	::System::Single EBCGBJJOGMC; // 0x14
+
+	::System::Boolean EPGDPKGFLCF(::System::Single NBEGCDAHBFN)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + FDANDPBNOKF_GFLELLKDAIE_EPGDPKGFLCF_OFFSET))(this, NBEGCDAHBFN);
+	}
+
+	::System::Boolean IHFEMHAMIFB()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FDANDPBNOKF_GFLELLKDAIE_IHFEMHAMIFB_OFFSET))(this);
+	}
+
+	/*
+	static ::FDANDPBNOKF_GFLELLKDAIE BCCHMGBPBDH()
+	{
+		return ((::FDANDPBNOKF_GFLELLKDAIE(*)())((::PBYTE)hIl2Cpp + FDANDPBNOKF_GFLELLKDAIE_BCCHMGBPBDH_OFFSET))();
+	}
+	*/
+
+	::System::Void OBDDCOJGGAO(::System::Single NBEGCDAHBFN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + FDANDPBNOKF_GFLELLKDAIE_OBDDCOJGGAO_OFFSET))(this, NBEGCDAHBFN);
+	}
+};

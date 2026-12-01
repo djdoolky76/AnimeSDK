@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_OUTPUTSLOTINFO__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1ECC72B0)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_OUTPUTSLOTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC7290)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_OUTPUTSLOTINFO__CTOR_1_OFFSET UNITYSDK_OFFSET(0x2041B2A0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_OUTPUTSLOTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x2041B280)
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int OutputSlotInfo_TypeDefinitionIndex = 37530;
+	inline static constexpr unsigned int OutputSlotInfo_TypeDefinitionIndex = 38516;
 
 	class OutputSlotInfo : public ::FluffyUnderware::Curvy::Generator::SlotInfo
 	{

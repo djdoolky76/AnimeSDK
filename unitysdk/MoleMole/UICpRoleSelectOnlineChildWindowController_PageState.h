@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICpRoleSelectOnlineChildWindowController_PageState_TypeDefinitionIndex = 96484;
+	inline static constexpr unsigned int UICpRoleSelectOnlineChildWindowController_PageState_TypeDefinitionIndex = 100578;
 
 	enum class UICpRoleSelectOnlineChildWindowController_PageState : ::System::Int32
 	{

@@ -5,12 +5,12 @@
 namespace MoleMole { class UIHackInteractPointChildWindowController; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIHACKINTERACTPOINTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x199CA5F0)
-#define MOLEMOLE_UIHACKINTERACTPOINTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS42_0__SETSINGLEPROGRESSVISIBLE_B__0_OFFSET UNITYSDK_OFFSET(0x199CA600)
+#define MOLEMOLE_UIHACKINTERACTPOINTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2963C0)
+#define MOLEMOLE_UIHACKINTERACTPOINTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS42_0__SETSINGLEPROGRESSVISIBLE_B__0_OFFSET UNITYSDK_OFFSET(0x1B2963D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHackInteractPointChildWindowController___c__DisplayClass42_0_TypeDefinitionIndex = 65465;
+	inline static constexpr unsigned int UIHackInteractPointChildWindowController___c__DisplayClass42_0_TypeDefinitionIndex = 95790;
 
 	class UIHackInteractPointChildWindowController___c__DisplayClass42_0 : public ::System::Object
 	{

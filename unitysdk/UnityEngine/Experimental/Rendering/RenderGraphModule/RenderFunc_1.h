@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Experimental::Rendering::RenderGraphModule
 {
-	inline static constexpr unsigned int RenderFunc_1_TypeDefinitionIndex = 17795;
+	inline static constexpr unsigned int RenderFunc_1_TypeDefinitionIndex = 18226;
 
 	template <typename T>
 	class RenderFunc_1 : public ::System::MulticastDelegate

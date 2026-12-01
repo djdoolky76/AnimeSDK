@@ -3,7 +3,7 @@
 
 namespace CriWare::CriMana
 {
-	inline static constexpr unsigned int Player_SetMode_TypeDefinitionIndex = 34606;
+	inline static constexpr unsigned int Player_SetMode_TypeDefinitionIndex = 35514;
 
 	enum class Player_SetMode : ::System::Int32
 	{

@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int EnumAsStringFormatter_1_TypeDefinitionIndex = 30873;
+	inline static constexpr unsigned int EnumAsStringFormatter_1_TypeDefinitionIndex = 31173;
 
 	template <typename T>
 	class EnumAsStringFormatter_1 : public ::System::Object

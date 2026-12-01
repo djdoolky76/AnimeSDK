@@ -7,13 +7,13 @@ namespace Spine { class Event; }
 namespace Spine { class Skeleton; }
 namespace Spine { template <typename T> class ExposedList_1; }
 
-#define SPINE_BONETIMELINE1_APPLY_OFFSET UNITYSDK_OFFSET(0x1F55E770)
-#define SPINE_BONETIMELINE1_GET_BONEINDEX_OFFSET UNITYSDK_OFFSET(0x1F55E760)
-#define SPINE_BONETIMELINE1__CTOR_OFFSET UNITYSDK_OFFSET(0x1F55E6C0)
+#define SPINE_BONETIMELINE1_APPLY_OFFSET UNITYSDK_OFFSET(0x20C50F80)
+#define SPINE_BONETIMELINE1_GET_BONEINDEX_OFFSET UNITYSDK_OFFSET(0x20C50F70)
+#define SPINE_BONETIMELINE1__CTOR_OFFSET UNITYSDK_OFFSET(0x20C50ED0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int BoneTimeline1_TypeDefinitionIndex = 32901;
+	inline static constexpr unsigned int BoneTimeline1_TypeDefinitionIndex = 33809;
 
 	class BoneTimeline1 : public ::Spine::CurveTimeline1
 	{

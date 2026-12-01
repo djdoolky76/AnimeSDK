@@ -7,12 +7,12 @@
 namespace PipelineCamera::CameraSequence { class CameraSequenceEvent; }
 namespace UnityEngine { class GameObject; }
 
-#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_EVENTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x2006FC10)
-#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_EVENTCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x2006FD00)
+#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_EVENTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x217ECFE0)
+#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_EVENTCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x217ED0D0)
 
 namespace PipelineCamera::CameraSequence::Timeline
 {
-	inline static constexpr unsigned int EventClip_TypeDefinitionIndex = 96105;
+	inline static constexpr unsigned int EventClip_TypeDefinitionIndex = 100002;
 
 	class EventClip : public ::UnityEngine::Playables::PlayableAsset
 	{

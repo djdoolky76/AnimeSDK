@@ -6,26 +6,26 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PIPELINECAMERA_CAMERASEQUENCE_COREDATACOLLECTION_GETCONTEXTTYPENAMEDROPDOWN_OFFSET UNITYSDK_OFFSET(0x1F500D30)
-#define PIPELINECAMERA_CAMERASEQUENCE_COREDATACOLLECTION_GETCONTEXTTYPE_OFFSET UNITYSDK_OFFSET(0x1F500DF0)
-#define PIPELINECAMERA_CAMERASEQUENCE_COREDATACOLLECTION__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F500F70)
-#define PIPELINECAMERA_CAMERASEQUENCE_COREDATACOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F500F10)
-#define PIPELINECAMERA_CAMERASEQUENCE_COREDATACOLLECTION___BASE_GETCONTEXTTYPE_OFFSET UNITYSDK_OFFSET(0x1F5010C0)
+#define PIPELINECAMERA_CAMERASEQUENCE_COREDATACOLLECTION_GETCONTEXTTYPENAMEDROPDOWN_OFFSET UNITYSDK_OFFSET(0x20B8AA40)
+#define PIPELINECAMERA_CAMERASEQUENCE_COREDATACOLLECTION_GETCONTEXTTYPE_OFFSET UNITYSDK_OFFSET(0x20B8AB00)
+#define PIPELINECAMERA_CAMERASEQUENCE_COREDATACOLLECTION__CCTOR_OFFSET UNITYSDK_OFFSET(0x20B8AC80)
+#define PIPELINECAMERA_CAMERASEQUENCE_COREDATACOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x20B8AC20)
+#define PIPELINECAMERA_CAMERASEQUENCE_COREDATACOLLECTION___BASE_GETCONTEXTTYPE_OFFSET UNITYSDK_OFFSET(0x20B8ADD0)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CoreDataCollection_TypeDefinitionIndex = 36541;
+	inline static constexpr unsigned int CoreDataCollection_TypeDefinitionIndex = 37459;
 
 	class CoreDataCollection
 	{
 	public:
-		static ::Sirenix::OdinInspector::ValueDropdownList_1<::System::String*>** StaticGet_ContextTypeName()
-		{
-			return (::Sirenix::OdinInspector::ValueDropdownList_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(CoreDataCollection_TypeDefinitionIndex)->GetStaticField(0x2B8E0);
-		}
 		static ::System::Func_2<::System::String*, ::System::Type*>** StaticGet_GetContextTypeByNameDelegate()
 		{
-			return (::System::Func_2<::System::String*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(CoreDataCollection_TypeDefinitionIndex)->GetStaticField(0x2B8E8);
+			return (::System::Func_2<::System::String*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(CoreDataCollection_TypeDefinitionIndex)->GetStaticField(0x2CCC0);
+		}
+		static ::Sirenix::OdinInspector::ValueDropdownList_1<::System::String*>** StaticGet_ContextTypeName()
+		{
+			return (::Sirenix::OdinInspector::ValueDropdownList_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(CoreDataCollection_TypeDefinitionIndex)->GetStaticField(0x2CCC8);
 		}
 		::System::String* contextTypeName; // 0xA8
 

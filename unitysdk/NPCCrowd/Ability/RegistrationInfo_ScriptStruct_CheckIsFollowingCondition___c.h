@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CHECKISFOLLOWINGCONDITION___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x10DB4FD0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CHECKISFOLLOWINGCONDITION___C__CTOR_OFFSET UNITYSDK_OFFSET(0x10DB5010)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CHECKISFOLLOWINGCONDITION___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x10DB5020)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CHECKISFOLLOWINGCONDITION___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x10DB5080)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CHECKISFOLLOWINGCONDITION___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14110CA0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CHECKISFOLLOWINGCONDITION___C__CTOR_OFFSET UNITYSDK_OFFSET(0x14110CE0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CHECKISFOLLOWINGCONDITION___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x14110CF0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CHECKISFOLLOWINGCONDITION___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x14110D50)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_CheckIsFollowingCondition___c_TypeDefinitionIndex = 52409;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_CheckIsFollowingCondition___c_TypeDefinitionIndex = 43689;
 
 	class RegistrationInfo_ScriptStruct_CheckIsFollowingCondition___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_CheckIsFollowingCondition___c_TypeDefinitionIndex)->GetStaticField(0x4C760);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_CheckIsFollowingCondition___c_TypeDefinitionIndex)->GetStaticField(0x4C320);
 		}
 
 		static ::System::Void _cctor()

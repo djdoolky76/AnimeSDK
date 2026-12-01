@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
 
-#define MOLEMOLE_CONFIG_CONFIGSHADERCUSTOMBASEMAP__CTOR_OFFSET UNITYSDK_OFFSET(0xFFE1DB0)
+#define MOLEMOLE_CONFIG_CONFIGSHADERCUSTOMBASEMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8D7D90)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigShaderCustomBaseMap_TypeDefinitionIndex = 80816;
+	inline static constexpr unsigned int ConfigShaderCustomBaseMap_TypeDefinitionIndex = 51995;
 
 	class ConfigShaderCustomBaseMap : public ::Foundation::MihoyoSerializedScriptableObject
 	{

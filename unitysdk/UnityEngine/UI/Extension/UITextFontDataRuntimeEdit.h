@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITYENGINE_UI_EXTENSION_UITEXTFONTDATARUNTIMEEDIT_RESET_OFFSET UNITYSDK_OFFSET(0x859870)
+#define UNITYENGINE_UI_EXTENSION_UITEXTFONTDATARUNTIMEEDIT_RESET_OFFSET UNITYSDK_OFFSET(0xA2AA80)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITextFontDataRuntimeEdit_TypeDefinitionIndex = 50095;
+	inline static constexpr unsigned int UITextFontDataRuntimeEdit_TypeDefinitionIndex = 45893;
 
 	struct alignas(4) UITextFontDataRuntimeEdit
 	{

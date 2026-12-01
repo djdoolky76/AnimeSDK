@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CompareFunction_TypeDefinitionIndex = 6176;
+	inline static constexpr unsigned int CompareFunction_TypeDefinitionIndex = 6179;
 
 	enum class CompareFunction : ::System::Int32
 	{

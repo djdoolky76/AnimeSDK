@@ -3,52 +3,52 @@
 #include "unitysdk/MoleMole/BaseMonoMaterialEffectAttach.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-class PPLBILJNDGF;
+class PNCLLAFBOAG;
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_AMEGHCHMIOD_OFFSET UNITYSDK_OFFSET(0x1193C140)
-#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_NLGHCKOOMPL_OFFSET UNITYSDK_OFFSET(0x1193C6B0)
-#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_ONATTACH_OFFSET UNITYSDK_OFFSET(0x1193C0F0)
-#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1193C6F0)
+#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_CJEACAGHODA_OFFSET UNITYSDK_OFFSET(0x16E83A50)
+#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_OJJJGFLLELB_OFFSET UNITYSDK_OFFSET(0x16E834E0)
+#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_ONATTACH_OFFSET UNITYSDK_OFFSET(0x16E83490)
+#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x16E83A90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMaterialEffectAttachByColorProperty_TypeDefinitionIndex = 86470;
+	inline static constexpr unsigned int MonoMaterialEffectAttachByColorProperty_TypeDefinitionIndex = 88853;
 
 	class MonoMaterialEffectAttachByColorProperty : public ::MoleMole::BaseMonoMaterialEffectAttach
 	{
 	public:
 		::System::String* floatPropertyKey; // 0x20
-		::System::Int32 OLBJHIFBDBO; // 0x28
+		::System::Int32 HHPCILIIBGN; // 0x28
 		::System::Int32 curveIx; // 0x2C
-		::PPLBILJNDGF* LEOKEOFNDLH; // 0x30
-		::UnityEngine::Renderer* BGHMFOCAHKH; // 0x38
+		::PNCLLAFBOAG* OLMKFIMMCAG; // 0x30
+		::UnityEngine::Renderer* AGGJJBJDAHA; // 0x38
 		::System::Int32 _materialIndex; // 0x40
 		::System::Byte _padding0[0x4];
-		::UnityEngine::Material* PPLDAAJLAJH; // 0x48
+		::UnityEngine::Material* HCFGIOHOLKP; // 0x48
 		::System::String* MatName; // 0x50
-		::UnityEngine::Color KJKBCMKPBBA; // 0x58
+		::UnityEngine::Color FIJIAGABNGF; // 0x58
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnAttach(::PPLBILJNDGF* KECKGDFIALJ)
+		::System::Void OnAttach(::PNCLLAFBOAG* GKLLGGAELNG)
 		{
-			return ((::System::Void(*)(::PVOID, ::PPLBILJNDGF*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_ONATTACH_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Void(*)(::PVOID, ::PNCLLAFBOAG*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_ONATTACH_OFFSET))(this, GKLLGGAELNG);
 		}
 
-		::System::Void NLGHCKOOMPL()
+		::System::Void CJEACAGHODA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_NLGHCKOOMPL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_CJEACAGHODA_OFFSET))(this);
 		}
 
-		::System::Void AMEGHCHMIOD(::PPLBILJNDGF* KECKGDFIALJ)
+		::System::Void OJJJGFLLELB(::PNCLLAFBOAG* GKLLGGAELNG)
 		{
-			return ((::System::Void(*)(::PVOID, ::PPLBILJNDGF*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_AMEGHCHMIOD_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Void(*)(::PVOID, ::PNCLLAFBOAG*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYCOLORPROPERTY_OJJJGFLLELB_OFFSET))(this, GKLLGGAELNG);
 		}
 	};
 }

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/GraphicSettingProfileContextBase.h"
 
-#define MOLEMOLE_DPIFACTORPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19B367D0)
+#define MOLEMOLE_DPIFACTORPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C29B3B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DpiFactorProfileContext_TypeDefinitionIndex = 71461;
+	inline static constexpr unsigned int DpiFactorProfileContext_TypeDefinitionIndex = 66679;
 
 	class DpiFactorProfileContext : public ::MoleMole::GraphicSettingProfileContextBase
 	{

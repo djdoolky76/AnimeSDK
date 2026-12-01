@@ -7,20 +7,20 @@ namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIRECYCLEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS59_0__CTOR_OFFSET UNITYSDK_OFFSET(0x166C4670)
-#define MOLEMOLE_UIRECYCLEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS59_0__ONSORTERMARKDELETECLICK_B__0_OFFSET UNITYSDK_OFFSET(0x166C4680)
-#define MOLEMOLE_UIRECYCLEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS59_0__ONSORTERMARKDELETECLICK_B__2_OFFSET UNITYSDK_OFFSET(0x166C4770)
+#define MOLEMOLE_UIRECYCLEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS59_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1A8890)
+#define MOLEMOLE_UIRECYCLEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS59_0__ONSORTERMARKDELETECLICK_B__0_OFFSET UNITYSDK_OFFSET(0x1A1A88A0)
+#define MOLEMOLE_UIRECYCLEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS59_0__ONSORTERMARKDELETECLICK_B__2_OFFSET UNITYSDK_OFFSET(0x1A1A8990)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRecycleDialogPopWindowController___c__DisplayClass59_0_TypeDefinitionIndex = 42933;
+	inline static constexpr unsigned int UIRecycleDialogPopWindowController___c__DisplayClass59_0_TypeDefinitionIndex = 78539;
 
 	class UIRecycleDialogPopWindowController___c__DisplayClass59_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIRecycleDialogPopWindowController* __4__this; // 0x10
+		::System::Action* __9__2; // 0x10
 		::System::Collections::Generic::List_1<::System::UInt32>* equipIDs; // 0x18
-		::System::Action* __9__2; // 0x20
+		::MoleMole::UIRecycleDialogPopWindowController* __4__this; // 0x20
 		::System::Int32 OptType; // 0x28
 
 		::System::Void _ctor()

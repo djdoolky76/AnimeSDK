@@ -3,14 +3,14 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int ENPCCPUAnimatorFlags_TypeDefinitionIndex = 65075;
+	inline static constexpr unsigned int ENPCCPUAnimatorFlags_TypeDefinitionIndex = 68376;
 
 	enum class ENPCCPUAnimatorFlags : ::System::Byte
 	{
-		ControllerMask = 1,
-		IsMoving = 4,
-		None = 0,
 		HasAnimation = 2,
+		None = 0,
+		IsMoving = 4,
 		IsTurning = 8,
+		ControllerMask = 1,
 	};
 }

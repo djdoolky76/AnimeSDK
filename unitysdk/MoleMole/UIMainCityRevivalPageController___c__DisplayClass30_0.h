@@ -5,19 +5,19 @@
 namespace MoleMole { class UIMainCityRevivalPageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19619420)
-#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS30_0__REFRESHMATERIALPROGRESSVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x19619430)
-#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS30_0__REFRESHMATERIALPROGRESSVIEW_B__3_OFFSET UNITYSDK_OFFSET(0x19619490)
+#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C76E830)
+#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS30_0__REFRESHMATERIALPROGRESSVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1C76E840)
+#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS30_0__REFRESHMATERIALPROGRESSVIEW_B__3_OFFSET UNITYSDK_OFFSET(0x1C76E8A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityRevivalPageController___c__DisplayClass30_0_TypeDefinitionIndex = 77937;
+	inline static constexpr unsigned int UIMainCityRevivalPageController___c__DisplayClass30_0_TypeDefinitionIndex = 60944;
 
 	class UIMainCityRevivalPageController___c__DisplayClass30_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIMainCityRevivalPageController* __4__this; // 0x10
-		::System::Action* onDone; // 0x18
+		::System::Action* onDone; // 0x10
+		::MoleMole::UIMainCityRevivalPageController* __4__this; // 0x18
 		::System::Single prvProgress; // 0x20
 		::System::Single curProgress; // 0x24
 

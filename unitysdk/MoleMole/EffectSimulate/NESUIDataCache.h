@@ -10,11 +10,11 @@ namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class MaskableGraphic; }
 
-#define MOLEMOLE_EFFECTSIMULATE_NESUIDATACACHE__CTOR_OFFSET UNITYSDK_OFFSET(0x103E7F40)
+#define MOLEMOLE_EFFECTSIMULATE_NESUIDATACACHE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC627A0)
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int NESUIDataCache_TypeDefinitionIndex = 65860;
+	inline static constexpr unsigned int NESUIDataCache_TypeDefinitionIndex = 78881;
 
 	class NESUIDataCache : public ::MoleMole::EffectSimulate::NESDataCacheBase
 	{

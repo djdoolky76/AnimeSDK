@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIZENKOVALTARBUFFWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18F688E0)
+#define MOLEMOLE_UIZENKOVALTARBUFFWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12B67EA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovAltarBuffWidgetController_Data_TypeDefinitionIndex = 52689;
+	inline static constexpr unsigned int UIZenkovAltarBuffWidgetController_Data_TypeDefinitionIndex = 55756;
 
 	class UIZenkovAltarBuffWidgetController_Data : public ::System::Object
 	{

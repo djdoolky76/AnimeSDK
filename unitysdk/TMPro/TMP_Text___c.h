@@ -5,24 +5,24 @@
 namespace System { template <typename T> class Action_1; }
 namespace TMPro { class TMP_TextInfo; }
 
-#define TMPRO_TMP_TEXT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF39F60)
-#define TMPRO_TMP_TEXT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF39FA0)
-#define TMPRO_TMP_TEXT___C___CTOR_B__622_0_OFFSET UNITYSDK_OFFSET(0x1FF39FB0)
+#define TMPRO_TMP_TEXT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x216A7860)
+#define TMPRO_TMP_TEXT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x216A78A0)
+#define TMPRO_TMP_TEXT___C___CTOR_B__622_0_OFFSET UNITYSDK_OFFSET(0x216A78B0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_Text___c_TypeDefinitionIndex = 37885;
+	inline static constexpr unsigned int TMP_Text___c_TypeDefinitionIndex = 38803;
 
 	class TMP_Text___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::TMPro::TMP_TextInfo*>** StaticGet___9__622_0()
-		{
-			return (::System::Action_1<::TMPro::TMP_TextInfo*>**)Il2CppClass::FromTypeDefinitionIndex(TMP_Text___c_TypeDefinitionIndex)->GetStaticField(0x2D9A0);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(TMP_Text___c_TypeDefinitionIndex)->GetStaticField(0x2D9A8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(TMP_Text___c_TypeDefinitionIndex)->GetStaticField(0x2ED80);
+		}
+		static ::System::Action_1<::TMPro::TMP_TextInfo*>** StaticGet___9__622_0()
+		{
+			return (::System::Action_1<::TMPro::TMP_TextInfo*>**)Il2CppClass::FromTypeDefinitionIndex(TMP_Text___c_TypeDefinitionIndex)->GetStaticField(0x2ED88);
 		}
 
 		static ::System::Void _cctor()

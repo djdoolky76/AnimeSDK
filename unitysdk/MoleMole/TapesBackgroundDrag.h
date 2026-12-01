@@ -6,24 +6,24 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TAPESBACKGROUNDDRAG_FIXDELTA_OFFSET UNITYSDK_OFFSET(0x162F6DB0)
-#define MOLEMOLE_TAPESBACKGROUNDDRAG_FIXWALLPOSITION_OFFSET UNITYSDK_OFFSET(0x162F7140)
-#define MOLEMOLE_TAPESBACKGROUNDDRAG_INITCLAMP_OFFSET UNITYSDK_OFFSET(0x162F6C20)
-#define MOLEMOLE_TAPESBACKGROUNDDRAG_MOVEWALL_OFFSET UNITYSDK_OFFSET(0x162F6EA0)
-#define MOLEMOLE_TAPESBACKGROUNDDRAG_SETDIR_OFFSET UNITYSDK_OFFSET(0x162F6E10)
-#define MOLEMOLE_TAPESBACKGROUNDDRAG__CTOR_OFFSET UNITYSDK_OFFSET(0x162F71E0)
+#define MOLEMOLE_TAPESBACKGROUNDDRAG_FIXDELTA_OFFSET UNITYSDK_OFFSET(0x1B5B7F90)
+#define MOLEMOLE_TAPESBACKGROUNDDRAG_FIXWALLPOSITION_OFFSET UNITYSDK_OFFSET(0x1B5B8320)
+#define MOLEMOLE_TAPESBACKGROUNDDRAG_INITCLAMP_OFFSET UNITYSDK_OFFSET(0x1B5B7E00)
+#define MOLEMOLE_TAPESBACKGROUNDDRAG_MOVEWALL_OFFSET UNITYSDK_OFFSET(0x1B5B8080)
+#define MOLEMOLE_TAPESBACKGROUNDDRAG_SETDIR_OFFSET UNITYSDK_OFFSET(0x1B5B7FF0)
+#define MOLEMOLE_TAPESBACKGROUNDDRAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B83C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TapesBackgroundDrag_TypeDefinitionIndex = 90061;
+	inline static constexpr unsigned int TapesBackgroundDrag_TypeDefinitionIndex = 46375;
 
 	class TapesBackgroundDrag : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* backGroundList; // 0x18
-		::System::Single FKKAIKOEADD; // 0x20
-		::System::Single HLKMKEKGPLM; // 0x24
-		::System::Single EDMOBCAEDHG; // 0x28
+		::System::Single ABALOIEBIID; // 0x20
+		::System::Single DHPHAIBFBDJ; // 0x24
+		::System::Single IKFCEBJBADE; // 0x28
 		::System::Single dragOffset; // 0x2C
 
 		::System::Void _ctor()
@@ -36,24 +36,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TAPESBACKGROUNDDRAG_INITCLAMP_OFFSET))(this);
 		}
 
-		::System::Single FixDelta(::System::Single DAAEHEHLLLD)
+		::System::Single FixDelta(::System::Single DLKFGBDLMKG)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TAPESBACKGROUNDDRAG_FIXDELTA_OFFSET))(this, DAAEHEHLLLD);
+			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TAPESBACKGROUNDDRAG_FIXDELTA_OFFSET))(this, DLKFGBDLMKG);
 		}
 
-		::System::Void SetDir(::System::Single DAAEHEHLLLD)
+		::System::Void SetDir(::System::Single DLKFGBDLMKG)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TAPESBACKGROUNDDRAG_SETDIR_OFFSET))(this, DAAEHEHLLLD);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TAPESBACKGROUNDDRAG_SETDIR_OFFSET))(this, DLKFGBDLMKG);
 		}
 
-		::System::Void MoveWall(::System::Single NACJGIMELBO)
+		::System::Void MoveWall(::System::Single OKAGMODHNCA)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TAPESBACKGROUNDDRAG_MOVEWALL_OFFSET))(this, NACJGIMELBO);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TAPESBACKGROUNDDRAG_MOVEWALL_OFFSET))(this, OKAGMODHNCA);
 		}
 
-		::UnityEngine::Vector3 FixWallPosition(::UnityEngine::Vector3 OHOGDOMNHNK)
+		::UnityEngine::Vector3 FixWallPosition(::UnityEngine::Vector3 FAMHCMKDHNF)
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_TAPESBACKGROUNDDRAG_FIXWALLPOSITION_OFFSET))(this, OHOGDOMNHNK);
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_TAPESBACKGROUNDDRAG_FIXWALLPOSITION_OFFSET))(this, FAMHCMKDHNF);
 		}
 	};
 }

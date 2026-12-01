@@ -6,7 +6,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BehaviorInstance_1_TypeDefinitionIndex = 8920;
+	inline static constexpr unsigned int BehaviorInstance_1_TypeDefinitionIndex = 8922;
 
 	template <typename T>
 	class BehaviorInstance_1 : public ::System::Object

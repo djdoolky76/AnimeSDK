@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputBinding_DisplayStringOptions_TypeDefinitionIndex = 31643;
+	inline static constexpr unsigned int InputBinding_DisplayStringOptions_TypeDefinitionIndex = 32551;
 
 	enum class InputBinding_DisplayStringOptions : ::System::Int32
 	{

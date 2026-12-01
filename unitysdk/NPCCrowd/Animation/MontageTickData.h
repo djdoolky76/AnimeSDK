@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageTickData_TypeDefinitionIndex = 82821;
+	inline static constexpr unsigned int MontageTickData_TypeDefinitionIndex = 71558;
 
 	struct alignas(4) MontageTickData
 	{

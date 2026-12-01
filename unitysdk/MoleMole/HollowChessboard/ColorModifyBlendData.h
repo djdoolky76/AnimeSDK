@@ -9,7 +9,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int ColorModifyBlendData_TypeDefinitionIndex = 78750;
+	inline static constexpr unsigned int ColorModifyBlendData_TypeDefinitionIndex = 90670;
 
 	struct alignas(8) ColorModifyBlendData
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIRABBOSSSWEEPINFODIALOGSUBTABWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15C52900)
+#define MOLEMOLE_UIRABBOSSSWEEPINFODIALOGSUBTABWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x186FD1E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABBossSweepInfoDialogSubTabWidgetController_Context_TypeDefinitionIndex = 82047;
+	inline static constexpr unsigned int UIRABBossSweepInfoDialogSubTabWidgetController_Context_TypeDefinitionIndex = 91548;
 
 	class UIRABBossSweepInfoDialogSubTabWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

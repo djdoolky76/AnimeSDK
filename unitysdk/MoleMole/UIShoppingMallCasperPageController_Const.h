@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIShoppingMallCasperPageController_Const_TypeDefinitionIndex = 60508;
+	inline static constexpr unsigned int UIShoppingMallCasperPageController_Const_TypeDefinitionIndex = 83407;
 
 	class UIShoppingMallCasperPageController_Const : public ::System::Object
 	{

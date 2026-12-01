@@ -11,12 +11,12 @@ namespace MiHoYo::SDK { class ThirdPartyInfoModel; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYO_SDK_ACCOUNTMODEL_GETTOKEN_OFFSET UNITYSDK_OFFSET(0x1D35A890)
-#define MIHOYO_SDK_ACCOUNTMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1D35A8A0)
+#define MIHOYO_SDK_ACCOUNTMODEL_GETTOKEN_OFFSET UNITYSDK_OFFSET(0x1E9599D0)
+#define MIHOYO_SDK_ACCOUNTMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9599E0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AccountModel_TypeDefinitionIndex = 19119;
+	inline static constexpr unsigned int AccountModel_TypeDefinitionIndex = 19693;
 
 	class AccountModel : public ::System::Object
 	{

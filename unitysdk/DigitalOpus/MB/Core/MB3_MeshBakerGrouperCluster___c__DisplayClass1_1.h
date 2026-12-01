@@ -4,12 +4,12 @@
 
 namespace DigitalOpus::MB::Core { class MB3_AgglomerativeClustering_item_s; }
 
-#define DIGITALOPUS_MB_CORE_MB3_MESHBAKERGROUPERCLUSTER___C__DISPLAYCLASS1_1__BUILDCLUSTERS_B__0_OFFSET UNITYSDK_OFFSET(0x1FCA7500)
-#define DIGITALOPUS_MB_CORE_MB3_MESHBAKERGROUPERCLUSTER___C__DISPLAYCLASS1_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA74F0)
+#define DIGITALOPUS_MB_CORE_MB3_MESHBAKERGROUPERCLUSTER___C__DISPLAYCLASS1_1__BUILDCLUSTERS_B__0_OFFSET UNITYSDK_OFFSET(0x213E58D0)
+#define DIGITALOPUS_MB_CORE_MB3_MESHBAKERGROUPERCLUSTER___C__DISPLAYCLASS1_1__CTOR_OFFSET UNITYSDK_OFFSET(0x213E58C0)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_MeshBakerGrouperCluster___c__DisplayClass1_1_TypeDefinitionIndex = 96194;
+	inline static constexpr unsigned int MB3_MeshBakerGrouperCluster___c__DisplayClass1_1_TypeDefinitionIndex = 100240;
 
 	template <typename T>
 	class MB3_MeshBakerGrouperCluster___c__DisplayClass1_1 : public ::System::Object

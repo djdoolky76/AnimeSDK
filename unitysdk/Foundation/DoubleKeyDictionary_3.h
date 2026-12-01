@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Foundation
 {
-	inline static constexpr unsigned int DoubleKeyDictionary_3_TypeDefinitionIndex = 8010;
+	inline static constexpr unsigned int DoubleKeyDictionary_3_TypeDefinitionIndex = 7924;
 
 	template <typename T1, typename T2, typename T3>
 	class DoubleKeyDictionary_3 : public ::System::Object

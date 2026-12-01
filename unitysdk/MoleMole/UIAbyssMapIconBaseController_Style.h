@@ -3,15 +3,15 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssMapIconBaseController_Style_TypeDefinitionIndex = 79684;
+	inline static constexpr unsigned int UIAbyssMapIconBaseController_Style_TypeDefinitionIndex = 43479;
 
 	enum class UIAbyssMapIconBaseController_Style : ::System::Int32
 	{
-		CanNextReach = 0,
-		Lock = 1,
 		Count = 5,
 		Current = 4,
-		Done = 2,
 		Unlock = 3,
+		Done = 2,
+		CanNextReach = 0,
+		Lock = 1,
 	};
 }

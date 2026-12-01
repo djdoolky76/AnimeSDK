@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KILCIIKAGKG.h"
+#include "unitysdk/GNIHOJJEEHC.h"
+#include "unitysdk/JCDIKCJLKNL.h"
+#include "unitysdk/MLJDFMHOGBO.h"
+#include "unitysdk/PEPPPDHFCML.h"
+
+class FLIAIFKGEGI;
+class GBJILJFILAI;
+namespace MoleMole { class UIHollowChessboard3DModelController; }
+
+#define EIKKKPIHKHA_FCMCFAJKCED_OFFSET UNITYSDK_OFFSET(0x16D490E0)
+#define EIKKKPIHKHA_FPDMEIHEOOC_OFFSET UNITYSDK_OFFSET(0x16D48FE0)
+#define EIKKKPIHKHA__CTOR_OFFSET UNITYSDK_OFFSET(0x16D490D0)
+
+inline static constexpr unsigned int EIKKKPIHKHA_TypeDefinitionIndex = 96589;
+
+class EIKKKPIHKHA : public ::KILCIIKAGKG
+{
+public:
+	::MoleMole::UIHollowChessboard3DModelController* KJKEJDAHANN; // 0x10
+	::FLIAIFKGEGI* KBAGFKLLGEN; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EIKKKPIHKHA__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean FPDMEIHEOOC(::GBJILJFILAI* AANMBHABFFE, ::JCDIKCJLKNL& MJHJEBCBBFM, ::GNIHOJJEEHC& KHGPKOONPBI, ::MLJDFMHOGBO& HIJBEAKEBML, ::PEPPPDHFCML& BBGCMENINKO)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::GBJILJFILAI*, ::JCDIKCJLKNL&, ::GNIHOJJEEHC&, ::MLJDFMHOGBO&, ::PEPPPDHFCML&))((::PBYTE)hIl2Cpp + EIKKKPIHKHA_FPDMEIHEOOC_OFFSET))(this, AANMBHABFFE, MJHJEBCBBFM, KHGPKOONPBI, HIJBEAKEBML, BBGCMENINKO);
+	}
+
+	static ::EIKKKPIHKHA* FCMCFAJKCED(::FLIAIFKGEGI* FNDJFGOGKAO)
+	{
+		return ((::EIKKKPIHKHA*(*)(::FLIAIFKGEGI*))((::PBYTE)hIl2Cpp + EIKKKPIHKHA_FCMCFAJKCED_OFFSET))(FNDJFGOGKAO);
+	}
+};

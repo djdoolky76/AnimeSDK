@@ -4,7 +4,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int RBTree_1_NodePath_TypeDefinitionIndex = 37328;
+	inline static constexpr unsigned int RBTree_1_NodePath_TypeDefinitionIndex = 38246;
 
 	template <typename T>
 	struct alignas(4) RBTree_1_NodePath

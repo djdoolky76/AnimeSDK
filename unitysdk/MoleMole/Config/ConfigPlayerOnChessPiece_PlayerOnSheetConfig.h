@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPlayerOnChessPiece_PlayerOnSheetConfig_TypeDefinitionIndex = 84087;
+	inline static constexpr unsigned int ConfigPlayerOnChessPiece_PlayerOnSheetConfig_TypeDefinitionIndex = 61043;
 
 	struct alignas(8) ConfigPlayerOnChessPiece_PlayerOnSheetConfig
 	{

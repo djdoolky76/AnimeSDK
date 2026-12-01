@@ -5,7 +5,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int ReadAccessRequest_1_TypeDefinitionIndex = 35937;
+	inline static constexpr unsigned int ReadAccessRequest_1_TypeDefinitionIndex = 36868;
 
 	template <typename T>
 	class ReadAccessRequest_1 : public ::System::Object

@@ -6,27 +6,27 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define UNITYENGINE_XR_INPUTDEVICES_INVOKECONNECTIONEVENT_OFFSET UNITYSDK_OFFSET(0x1FF6AB40)
-#define UNITYENGINE_XR_INPUTDEVICES__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF6ABF0)
+#define UNITYENGINE_XR_INPUTDEVICES_INVOKECONNECTIONEVENT_OFFSET UNITYSDK_OFFSET(0x216E24D0)
+#define UNITYENGINE_XR_INPUTDEVICES__CTOR_OFFSET UNITYSDK_OFFSET(0x216E2580)
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int InputDevices_TypeDefinitionIndex = 27667;
+	inline static constexpr unsigned int InputDevices_TypeDefinitionIndex = 28561;
 
 	class InputDevices : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::UnityEngine::XR::InputDevice>** StaticGet_deviceDisconnected()
-		{
-			return (::System::Action_1<::UnityEngine::XR::InputDevice>**)Il2CppClass::FromTypeDefinitionIndex(InputDevices_TypeDefinitionIndex)->GetStaticField(0x24E40);
-		}
 		static ::System::Action_1<::UnityEngine::XR::InputDevice>** StaticGet_deviceConfigChanged()
 		{
-			return (::System::Action_1<::UnityEngine::XR::InputDevice>**)Il2CppClass::FromTypeDefinitionIndex(InputDevices_TypeDefinitionIndex)->GetStaticField(0x24E48);
+			return (::System::Action_1<::UnityEngine::XR::InputDevice>**)Il2CppClass::FromTypeDefinitionIndex(InputDevices_TypeDefinitionIndex)->GetStaticField(0x26230);
+		}
+		static ::System::Action_1<::UnityEngine::XR::InputDevice>** StaticGet_deviceDisconnected()
+		{
+			return (::System::Action_1<::UnityEngine::XR::InputDevice>**)Il2CppClass::FromTypeDefinitionIndex(InputDevices_TypeDefinitionIndex)->GetStaticField(0x26238);
 		}
 		static ::System::Action_1<::UnityEngine::XR::InputDevice>** StaticGet_deviceConnected()
 		{
-			return (::System::Action_1<::UnityEngine::XR::InputDevice>**)Il2CppClass::FromTypeDefinitionIndex(InputDevices_TypeDefinitionIndex)->GetStaticField(0x24E50);
+			return (::System::Action_1<::UnityEngine::XR::InputDevice>**)Il2CppClass::FromTypeDefinitionIndex(InputDevices_TypeDefinitionIndex)->GetStaticField(0x26240);
 		}
 
 		::System::Void _ctor()

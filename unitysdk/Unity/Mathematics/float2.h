@@ -6,17 +6,19 @@ namespace System { class IFormatProvider; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define UNITY_MATHEMATICS_FLOAT2_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x940000)
-#define UNITY_MATHEMATICS_FLOAT2_EQUALS_OFFSET UNITYSDK_OFFSET(0x901F10)
-#define UNITY_MATHEMATICS_FLOAT2_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x9400D0)
-#define UNITY_MATHEMATICS_FLOAT2_OP_DIVISION_OFFSET UNITYSDK_OFFSET(0x1EF7F020)
-#define UNITY_MATHEMATICS_FLOAT2_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x9401B0)
-#define UNITY_MATHEMATICS_FLOAT2_TOSTRING_OFFSET UNITYSDK_OFFSET(0x940100)
-#define UNITY_MATHEMATICS_FLOAT2__CTOR_OFFSET UNITYSDK_OFFSET(0x409320)
+#define UNITY_MATHEMATICS_FLOAT2_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x9C3F80)
+#define UNITY_MATHEMATICS_FLOAT2_EQUALS_OFFSET UNITYSDK_OFFSET(0x98A4D0)
+#define UNITY_MATHEMATICS_FLOAT2_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x9C4050)
+#define UNITY_MATHEMATICS_FLOAT2_OP_DIVISION_OFFSET UNITYSDK_OFFSET(0x2061ECF0)
+#define UNITY_MATHEMATICS_FLOAT2_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x2061ECD0)
+#define UNITY_MATHEMATICS_FLOAT2_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x9C4130)
+#define UNITY_MATHEMATICS_FLOAT2_TOSTRING_OFFSET UNITYSDK_OFFSET(0x9C4080)
+#define UNITY_MATHEMATICS_FLOAT2__CTOR_1_OFFSET UNITYSDK_OFFSET(0x9C3F70)
+#define UNITY_MATHEMATICS_FLOAT2__CTOR_OFFSET UNITYSDK_OFFSET(0x42C020)
 
 namespace Unity::Mathematics
 {
-	inline static constexpr unsigned int float2_TypeDefinitionIndex = 32180;
+	inline static constexpr unsigned int float2_TypeDefinitionIndex = 33088;
 
 	struct alignas(4) float2
 	{
@@ -27,6 +29,18 @@ namespace Unity::Mathematics
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITY_MATHEMATICS_FLOAT2__CTOR_OFFSET))(this, x, y);
 		}
+
+		::System::Void _ctor_1(::System::Int32 v)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + UNITY_MATHEMATICS_FLOAT2__CTOR_1_OFFSET))(this, v);
+		}
+
+		/*
+		static ::Unity::Mathematics::float2 op_Implicit(::System::Int32 v)
+		{
+			return ((::Unity::Mathematics::float2(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITY_MATHEMATICS_FLOAT2_OP_IMPLICIT_OFFSET))(v);
+		}
+		*/
 
 		/*
 		static ::Unity::Mathematics::float2 op_Division(::Unity::Mathematics::float2 lhs, ::Unity::Mathematics::float2 rhs)

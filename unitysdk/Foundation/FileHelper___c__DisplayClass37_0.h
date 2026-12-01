@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::IO { class FileInfo; }
 
-#define FOUNDATION_FILEHELPER___C__DISPLAYCLASS37_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF06ED0)
-#define FOUNDATION_FILEHELPER___C__DISPLAYCLASS37_0__DELETEFILESEXCEPT_B__0_OFFSET UNITYSDK_OFFSET(0x1EF06EE0)
+#define FOUNDATION_FILEHELPER___C__DISPLAYCLASS37_0__CTOR_OFFSET UNITYSDK_OFFSET(0x205ABF30)
+#define FOUNDATION_FILEHELPER___C__DISPLAYCLASS37_0__DELETEFILESEXCEPT_B__0_OFFSET UNITYSDK_OFFSET(0x205ABF40)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int FileHelper___c__DisplayClass37_0_TypeDefinitionIndex = 8527;
+	inline static constexpr unsigned int FileHelper___c__DisplayClass37_0_TypeDefinitionIndex = 8592;
 
 	class FileHelper___c__DisplayClass37_0 : public ::System::Object
 	{

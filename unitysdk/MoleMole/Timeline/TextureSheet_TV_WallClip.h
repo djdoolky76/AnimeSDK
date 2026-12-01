@@ -10,23 +10,23 @@ namespace MoleMole::Timeline { class TextureSheet_TV_WallBehaviour; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_AACIIMGJJKM_OFFSET UNITYSDK_OFFSET(0x198E2C60)
-#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x198E2890)
-#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_FFKDBGEPKMP_OFFSET UNITYSDK_OFFSET(0x198E2AA0)
-#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x198E2880)
-#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP__CCTOR_OFFSET UNITYSDK_OFFSET(0x198E2C50)
-#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x198E2BC0)
+#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1B454C50)
+#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_FDBKCMHFBCG_OFFSET UNITYSDK_OFFSET(0x1B455020)
+#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1B454C40)
+#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_NOMOMFNFMCH_OFFSET UNITYSDK_OFFSET(0x1B454E60)
+#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B455010)
+#define MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1B454F80)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int TextureSheet_TV_WallClip_TypeDefinitionIndex = 70358;
+	inline static constexpr unsigned int TextureSheet_TV_WallClip_TypeDefinitionIndex = 65711;
 
 	class TextureSheet_TV_WallClip : public ::UnityEngine::Playables::PlayableAsset
 	{
 	public:
 		static ::System::Boolean* StaticGet_isLoadConfig()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(TextureSheet_TV_WallClip_TypeDefinitionIndex)->GetStaticField(0x12400);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(TextureSheet_TV_WallClip_TypeDefinitionIndex)->GetStaticField(0x12FC0);
 		}
 		::Il2CppArray<::MoleMole::SceneObjectStateWidget*>* walls; // 0x18
 		::System::String* configKey; // 0x20
@@ -49,19 +49,19 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 
-		static ::System::Void AACIIMGJJKM()
+		static ::System::Void FDBKCMHFBCG()
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_AACIIMGJJKM_OFFSET))();
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_FDBKCMHFBCG_OFFSET))();
 		}
 
-		static ::System::Void FFKDBGEPKMP()
+		static ::System::Void NOMOMFNFMCH()
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_FFKDBGEPKMP_OFFSET))();
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TEXTURESHEET_TV_WALLCLIP_NOMOMFNFMCH_OFFSET))();
 		}
 	};
 }

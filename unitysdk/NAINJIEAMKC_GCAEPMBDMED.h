@@ -1,0 +1,23 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int NAINJIEAMKC_GCAEPMBDMED_TypeDefinitionIndex = 81529;
+
+enum class NAINJIEAMKC_GCAEPMBDMED : ::System::Int32
+{
+	PRELOAD_AVATARS = 7,
+	PRELOAD_UI = 4,
+	END_VIDEO = 10,
+	VIEW_OBJECT = 13,
+	PRELOAD_NPC = 5,
+	NAP_STREAMING = 12,
+	LOAD_REAL_ECS = 2,
+	TOTAL = 14,
+	PRELOAD_MONSTERS = 9,
+	PRELOAD_LEVEL_EFFECT = 8,
+	PREPARE_VIDEO = 0,
+	LOGIN_LOADING = 11,
+	PRELOAD_ASSETS = 6,
+	START_VIDEO = 1,
+	LOAD_PERP_STAGE = 3,
+};

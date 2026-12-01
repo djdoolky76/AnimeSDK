@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIFISHINGCONTESTQUESTPAGECONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1AFF9490)
+#define MOLEMOLE_UIFISHINGCONTESTQUESTPAGECONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D37DD20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFishingContestQuestPageController___c__DisplayClass19_0_TypeDefinitionIndex = 47993;
+	inline static constexpr unsigned int UIFishingContestQuestPageController___c__DisplayClass19_0_TypeDefinitionIndex = 48365;
 
 	class UIFishingContestQuestPageController___c__DisplayClass19_0 : public ::System::Object
 	{

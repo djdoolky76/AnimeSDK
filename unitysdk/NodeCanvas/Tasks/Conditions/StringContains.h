@@ -5,19 +5,19 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_CONDITIONS_STRINGCONTAINS_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EF22EB0)
-#define NODECANVAS_TASKS_CONDITIONS_STRINGCONTAINS_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1EF22F20)
-#define NODECANVAS_TASKS_CONDITIONS_STRINGCONTAINS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF22FC0)
+#define NODECANVAS_TASKS_CONDITIONS_STRINGCONTAINS_GET_INFO_OFFSET UNITYSDK_OFFSET(0x205FCF70)
+#define NODECANVAS_TASKS_CONDITIONS_STRINGCONTAINS_ONCHECK_OFFSET UNITYSDK_OFFSET(0x205FCFE0)
+#define NODECANVAS_TASKS_CONDITIONS_STRINGCONTAINS__CTOR_OFFSET UNITYSDK_OFFSET(0x205FD080)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int StringContains_TypeDefinitionIndex = 29698;
+	inline static constexpr unsigned int StringContains_TypeDefinitionIndex = 31207;
 
 	class StringContains : public ::NodeCanvas::Framework::ConditionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::String*>* checkString; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::String*>* targetString; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::System::String*>* targetString; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::String*>* checkString; // 0x68
 
 		::System::Void _ctor()
 		{

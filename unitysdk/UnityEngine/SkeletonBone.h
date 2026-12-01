@@ -8,7 +8,7 @@ namespace System { class String; }
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SkeletonBone_TypeDefinitionIndex = 6649;
+	inline static constexpr unsigned int SkeletonBone_TypeDefinitionIndex = 6652;
 
 	struct alignas(8) SkeletonBone
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/AbyssS2_GenConfigMeta.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_ABYSSS2_DEFAULTMAPGENERATOR___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x177DBA40)
-#define MOLEMOLE_ABYSSS2_DEFAULTMAPGENERATOR___C__DISPLAYCLASS21_0___SORTROUTEPOINTLISTBYFLOOR_B__0_OFFSET UNITYSDK_OFFSET(0x177DBA50)
+#define MOLEMOLE_ABYSSS2_DEFAULTMAPGENERATOR___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14F8A0A0)
+#define MOLEMOLE_ABYSSS2_DEFAULTMAPGENERATOR___C__DISPLAYCLASS21_0___SORTROUTEPOINTLISTBYFLOOR_B__0_OFFSET UNITYSDK_OFFSET(0x14F8A0B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssS2_DefaultMapGenerator___c__DisplayClass21_0_TypeDefinitionIndex = 93067;
+	inline static constexpr unsigned int AbyssS2_DefaultMapGenerator___c__DisplayClass21_0_TypeDefinitionIndex = 82919;
 
 	class AbyssS2_DefaultMapGenerator___c__DisplayClass21_0 : public ::System::Object
 	{

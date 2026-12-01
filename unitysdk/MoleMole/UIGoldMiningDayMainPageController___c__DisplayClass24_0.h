@@ -5,12 +5,12 @@
 namespace MoleMole { class UIGoldMiningDayMainPageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIGOLDMININGDAYMAINPAGECONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18F17A80)
-#define MOLEMOLE_UIGOLDMININGDAYMAINPAGECONTROLLER___C__DISPLAYCLASS24_0__SHOWINVITE_B__0_OFFSET UNITYSDK_OFFSET(0x18F17A90)
+#define MOLEMOLE_UIGOLDMININGDAYMAINPAGECONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x196D3030)
+#define MOLEMOLE_UIGOLDMININGDAYMAINPAGECONTROLLER___C__DISPLAYCLASS24_0__SHOWINVITE_B__0_OFFSET UNITYSDK_OFFSET(0x196D3040)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGoldMiningDayMainPageController___c__DisplayClass24_0_TypeDefinitionIndex = 69631;
+	inline static constexpr unsigned int UIGoldMiningDayMainPageController___c__DisplayClass24_0_TypeDefinitionIndex = 81137;
 
 	class UIGoldMiningDayMainPageController___c__DisplayClass24_0 : public ::System::Object
 	{

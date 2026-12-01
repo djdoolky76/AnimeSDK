@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Timeline/MaterialBaseBehavior.h"
 
-#define MOLEMOLE_TIMELINE_MATERIALRECORDERBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F595000)
+#define MOLEMOLE_TIMELINE_MATERIALRECORDERBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x20C7F500)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int MaterialRecorderBehavior_TypeDefinitionIndex = 32276;
+	inline static constexpr unsigned int MaterialRecorderBehavior_TypeDefinitionIndex = 33184;
 
 	class MaterialRecorderBehavior : public ::MoleMole::Timeline::MaterialBaseBehavior
 	{

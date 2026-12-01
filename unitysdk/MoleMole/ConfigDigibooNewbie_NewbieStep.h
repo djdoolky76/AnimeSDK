@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/IENPMGMDGLK.h"
+#include "unitysdk/KOGENAILDHL.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class ConfigDigibooNewbie_HighLightData; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGDIGIBOONEWBIE_NEWBIESTEP__CTOR_OFFSET UNITYSDK_OFFSET(0x1279FFF0)
+#define MOLEMOLE_CONFIGDIGIBOONEWBIE_NEWBIESTEP__CTOR_OFFSET UNITYSDK_OFFSET(0x1C15B170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDigibooNewbie_NewbieStep_TypeDefinitionIndex = 64908;
+	inline static constexpr unsigned int ConfigDigibooNewbie_NewbieStep_TypeDefinitionIndex = 95013;
 
 	class ConfigDigibooNewbie_NewbieStep : public ::System::Object
 	{
 	public:
 		::System::String* DescKey; // 0x10
-		::IENPMGMDGLK DescAnchor; // 0x18
+		::KOGENAILDHL DescAnchor; // 0x18
 		::System::Single DescOffset; // 0x1C
 		::MoleMole::ConfigDigibooNewbie_HighLightData* HighLightData; // 0x20
 		::System::Boolean ShowMask; // 0x28

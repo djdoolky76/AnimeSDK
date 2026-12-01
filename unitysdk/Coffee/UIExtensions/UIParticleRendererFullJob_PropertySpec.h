@@ -4,7 +4,7 @@
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticleRendererFullJob_PropertySpec_TypeDefinitionIndex = 34420;
+	inline static constexpr unsigned int UIParticleRendererFullJob_PropertySpec_TypeDefinitionIndex = 35328;
 
 	struct alignas(4) UIParticleRendererFullJob_PropertySpec
 	{

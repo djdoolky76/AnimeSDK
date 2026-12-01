@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_ARRAYX_ISIN_2_OFFSET UNITYSDK_OFFSET(0x1D72E7D0)
-#define FOUNDATION_ARRAYX_ISNOTIN_2_OFFSET UNITYSDK_OFFSET(0x1D72E860)
+#define FOUNDATION_ARRAYX_ISIN_2_OFFSET UNITYSDK_OFFSET(0x1EECF5E0)
+#define FOUNDATION_ARRAYX_ISNOTIN_2_OFFSET UNITYSDK_OFFSET(0x1EECF670)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ArrayX_TypeDefinitionIndex = 7983;
+	inline static constexpr unsigned int ArrayX_TypeDefinitionIndex = 8378;
 
 	class ArrayX : public ::System::Object
 	{

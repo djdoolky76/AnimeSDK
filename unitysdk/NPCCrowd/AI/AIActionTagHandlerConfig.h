@@ -7,12 +7,12 @@
 
 namespace Foundation::Unreal { class SerializableGameplayTagContainer; }
 
-#define NPCCROWD_AI_AIACTIONTAGHANDLERCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x67D010)
-#define NPCCROWD_AI_AIACTIONTAGHANDLERCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x67D060)
+#define NPCCROWD_AI_AIACTIONTAGHANDLERCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x4E4B90)
+#define NPCCROWD_AI_AIACTIONTAGHANDLERCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x4E4BE0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionTagHandlerConfig_TypeDefinitionIndex = 42389;
+	inline static constexpr unsigned int AIActionTagHandlerConfig_TypeDefinitionIndex = 58433;
 
 	struct alignas(8) AIActionTagHandlerConfig
 	{

@@ -7,7 +7,7 @@
 #include "unitysdk/NPCCrowd/Animation/MontageSeqFrameRawData.h"
 #include "unitysdk/NPCCrowd/Animation/NPCCrowdFrameKeyManager_SeqFrameRuntimeKey.h"
 
-class COCJHGGDBCA;
+class FCJGEEGPFAC;
 namespace NPCCrowd::Accessories { class NPCAccessory; }
 namespace NPCCrowd::Animation { class NPCCrowdFrameKeyManager_SeqFrameRuntimeState; }
 namespace NPCCrowd::Avatar { class NPCAvatarGOReferenceComponentInfo; }
@@ -18,71 +18,71 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ADDENTITYRUNTIMEKEY_OFFSET UNITYSDK_OFFSET(0x10DC5140)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_APPLYENTITYHIDDENPARTS_OFFSET UNITYSDK_OFFSET(0x10DC6850)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CANCELPENDINGSEQUENCEFRAMEPLAYS_OFFSET UNITYSDK_OFFSET(0x10DC5CE0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CANCELPENDINGSEQUENCEFRAMEPLAY_OFFSET UNITYSDK_OFFSET(0x10DC2F40)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CLEANUPINVALIDENTITIES_OFFSET UNITYSDK_OFFSET(0x10DC1400)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CLEARALLRUNTIMESTATES_OFFSET UNITYSDK_OFFSET(0x10DC1D90)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CONTAINSPARTSNAPSHOT_OFFSET UNITYSDK_OFFSET(0x10DC6C50)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ENQUEUEPENDINGSEQUENCEFRAMEPLAY_OFFSET UNITYSDK_OFFSET(0x10DC53B0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ENSUREAUTOTICKSTATE_OFFSET UNITYSDK_OFFSET(0x10DC5F80)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDACCESSORY_OFFSET UNITYSDK_OFFSET(0x10DC2600)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDPARTINFOBYTYPE_OFFSET UNITYSDK_OFFSET(0x10DC6780)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDPARTINFO_OFFSET UNITYSDK_OFFSET(0x10DC26B0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_GETSCALEDDELTATIME_OFFSET UNITYSDK_OFFSET(0x10DC65D0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_GET_OFFSET UNITYSDK_OFFSET(0x10DC1180)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEENTEREVENT_OFFSET UNITYSDK_OFFSET(0x10DC4180)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEEXITEVENT_OFFSET UNITYSDK_OFFSET(0x10DC45A0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEMONTAGESEQUENCEKEYCOMMANDSTATIC_OFFSET UNITYSDK_OFFSET(0x10DC32B0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEMONTAGESEQUENCEKEYCOMMAND_OFFSET UNITYSDK_OFFSET(0x10DC3380)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLETICKEVENT_OFFSET UNITYSDK_OFFSET(0x10DC4390)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HASTARGETSEQUENCEFRAMECONFIG_OFFSET UNITYSDK_OFFSET(0x10DC2230)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x10DC12F0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ISLODPRELOADFINISHED_OFFSET UNITYSDK_OFFSET(0x10DC5350)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x10DC1CE0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_PREUPDATE_OFFSET UNITYSDK_OFFSET(0x10DC13A0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RELEASEENTITYLAYERRUNTIMESTATES_OFFSET UNITYSDK_OFFSET(0x10DC3DA0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RELEASEENTITYRUNTIMESTATES_OFFSET UNITYSDK_OFFSET(0x10DC36B0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_REMOVEENTITYRUNTIMEKEY_OFFSET UNITYSDK_OFFSET(0x10DC5FE0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RESOLVETARGETGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x10DC2FC0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RESTOREALLHIDDENPARTS_OFFSET UNITYSDK_OFFSET(0x10DC63F0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RESTOREENTITYHIDDENPARTS_OFFSET UNITYSDK_OFFSET(0x10DC6160)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_STOPANDREMOVERUNTIMESTATE_OFFSET UNITYSDK_OFFSET(0x10DC4E10)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TICKPENDINGSEQUENCEFRAMEPLAYS_OFFSET UNITYSDK_OFFSET(0x10DC1620)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATEORDELAYSEQUENCEFRAMEPLAYER_1_OFFSET UNITYSDK_OFFSET(0x10DC49A0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATEORDELAYSEQUENCEFRAMEPLAYER_OFFSET UNITYSDK_OFFSET(0x10DC28C0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATEORREFRESHSEQUENCEFRAMEPLAYERNOW_OFFSET UNITYSDK_OFFSET(0x10DC5880)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATESEQUENCEFRAMEPLAYERNOW_OFFSET UNITYSDK_OFFSET(0x10DC5620)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYENSURERUNTIMESTATE_OFFSET UNITYSDK_OFFSET(0x10DC4790)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYGETNPCCOMPONENT_OFFSET UNITYSDK_OFFSET(0x10DC23C0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYGETSEQUENCEFRAMECLIPDATA_OFFSET UNITYSDK_OFFSET(0x10DC3930)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYPLAYTARGETSEQUENCEFRAME_OFFSET UNITYSDK_OFFSET(0x10DC2780)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYSTOPTARGETSEQUENCEFRAME_OFFSET UNITYSDK_OFFSET(0x10DC2C30)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_UPDATESEQUENCEPARTVISIBILITY_OFFSET UNITYSDK_OFFSET(0x10DC4010)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x10DC6F10)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x10DC6CD0)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER___BASE_INIT_OFFSET UNITYSDK_OFFSET(0x10DC6F70)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x10DC7000)
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER___BASE_PREUPDATE_OFFSET UNITYSDK_OFFSET(0x10DC7090)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ADDENTITYRUNTIMEKEY_OFFSET UNITYSDK_OFFSET(0x14121340)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_APPLYENTITYHIDDENPARTS_OFFSET UNITYSDK_OFFSET(0x14122A60)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CANCELPENDINGSEQUENCEFRAMEPLAYS_OFFSET UNITYSDK_OFFSET(0x14121EF0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CANCELPENDINGSEQUENCEFRAMEPLAY_OFFSET UNITYSDK_OFFSET(0x1411F150)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CLEANUPINVALIDENTITIES_OFFSET UNITYSDK_OFFSET(0x1411D610)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CLEARALLRUNTIMESTATES_OFFSET UNITYSDK_OFFSET(0x1411DFA0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CONTAINSPARTSNAPSHOT_OFFSET UNITYSDK_OFFSET(0x14122E60)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ENQUEUEPENDINGSEQUENCEFRAMEPLAY_OFFSET UNITYSDK_OFFSET(0x141215B0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ENSUREAUTOTICKSTATE_OFFSET UNITYSDK_OFFSET(0x14122190)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDACCESSORY_OFFSET UNITYSDK_OFFSET(0x1411E810)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDPARTINFOBYTYPE_OFFSET UNITYSDK_OFFSET(0x14122990)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDPARTINFO_OFFSET UNITYSDK_OFFSET(0x1411E8C0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_GETSCALEDDELTATIME_OFFSET UNITYSDK_OFFSET(0x141227E0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_GET_OFFSET UNITYSDK_OFFSET(0x1411D380)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEENTEREVENT_OFFSET UNITYSDK_OFFSET(0x14120380)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEEXITEVENT_OFFSET UNITYSDK_OFFSET(0x141207A0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEMONTAGESEQUENCEKEYCOMMANDSTATIC_OFFSET UNITYSDK_OFFSET(0x1411F4C0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEMONTAGESEQUENCEKEYCOMMAND_OFFSET UNITYSDK_OFFSET(0x1411F590)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLETICKEVENT_OFFSET UNITYSDK_OFFSET(0x14120590)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HASTARGETSEQUENCEFRAMECONFIG_OFFSET UNITYSDK_OFFSET(0x1411E440)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x1411D500)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ISLODPRELOADFINISHED_OFFSET UNITYSDK_OFFSET(0x14121550)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1411DEF0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_PREUPDATE_OFFSET UNITYSDK_OFFSET(0x1411D5B0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RELEASEENTITYLAYERRUNTIMESTATES_OFFSET UNITYSDK_OFFSET(0x1411FFA0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RELEASEENTITYRUNTIMESTATES_OFFSET UNITYSDK_OFFSET(0x1411F8C0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_REMOVEENTITYRUNTIMEKEY_OFFSET UNITYSDK_OFFSET(0x141221F0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RESOLVETARGETGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x1411F1D0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RESTOREALLHIDDENPARTS_OFFSET UNITYSDK_OFFSET(0x14122600)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RESTOREENTITYHIDDENPARTS_OFFSET UNITYSDK_OFFSET(0x14122370)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_STOPANDREMOVERUNTIMESTATE_OFFSET UNITYSDK_OFFSET(0x14121010)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TICKPENDINGSEQUENCEFRAMEPLAYS_OFFSET UNITYSDK_OFFSET(0x1411D830)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATEORDELAYSEQUENCEFRAMEPLAYER_1_OFFSET UNITYSDK_OFFSET(0x14120BA0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATEORDELAYSEQUENCEFRAMEPLAYER_OFFSET UNITYSDK_OFFSET(0x1411EAD0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATEORREFRESHSEQUENCEFRAMEPLAYERNOW_OFFSET UNITYSDK_OFFSET(0x14121A80)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATESEQUENCEFRAMEPLAYERNOW_OFFSET UNITYSDK_OFFSET(0x14121820)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYENSURERUNTIMESTATE_OFFSET UNITYSDK_OFFSET(0x14120990)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYGETNPCCOMPONENT_OFFSET UNITYSDK_OFFSET(0x1411E5D0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYGETSEQUENCEFRAMECLIPDATA_OFFSET UNITYSDK_OFFSET(0x1411FB40)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYPLAYTARGETSEQUENCEFRAME_OFFSET UNITYSDK_OFFSET(0x1411E990)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYSTOPTARGETSEQUENCEFRAME_OFFSET UNITYSDK_OFFSET(0x1411EE40)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_UPDATESEQUENCEPARTVISIBILITY_OFFSET UNITYSDK_OFFSET(0x14120210)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x14123120)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x14122EE0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER___BASE_INIT_OFFSET UNITYSDK_OFFSET(0x14123180)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x14123210)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER___BASE_PREUPDATE_OFFSET UNITYSDK_OFFSET(0x141232A0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdFrameKeyManager_TypeDefinitionIndex = 91482;
+	inline static constexpr unsigned int NPCCrowdFrameKeyManager_TypeDefinitionIndex = 79280;
 
 	class NPCCrowdFrameKeyManager : public ::NPCCrowd::NPCCrowdModuleManagerBase
 	{
 	public:
 		static ::System::Action_1<::NPCCrowd::Animation::MontageCommand>** StaticGet_SequenceKeyCommandListener()
 		{
-			return (::System::Action_1<::NPCCrowd::Animation::MontageCommand>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdFrameKeyManager_TypeDefinitionIndex)->GetStaticField(0x4C7E0);
+			return (::System::Action_1<::NPCCrowd::Animation::MontageCommand>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdFrameKeyManager_TypeDefinitionIndex)->GetStaticField(0x4C3B0);
 		}
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _entityPartHideStateMap; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::Object*>*>* _entityRuntimeKeyMap; // 0x20
-		::System::Collections::Generic::List_1<::System::Object*>* _pendingSeqFramePlayRemoveBuffer; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::Object*>*>* _entityRuntimeKeyMap; // 0x18
+		::System::Collections::Generic::List_1<::System::Object*>* _pendingSeqFramePlayRemoveBuffer; // 0x20
+		::System::Collections::Generic::List_1<::System::UInt32>* _entityRemoveBuffer; // 0x28
 		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* _runtimeStateMap; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* _pendingSeqFramePlayMap; // 0x38
-		::System::Collections::Generic::List_1<::System::UInt32>* _entityRemoveBuffer; // 0x40
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _entityPartHideStateMap; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* _pendingSeqFramePlayMap; // 0x40
 
 		::System::Void _ctor()
 		{
@@ -139,19 +139,19 @@ namespace NPCCrowd::Animation
 			return ((::System::Void(*)(::PVOID, ::NPCCrowd::Animation::MontageCommand))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEMONTAGESEQUENCEKEYCOMMAND_OFFSET))(this, command);
 		}
 
-		::System::Boolean TryGetSequenceFrameClipData(::COCJHGGDBCA* npcComp, ::NPCCrowd::Animation::MontageCommand command, ::NPCCrowd::Animation::MontageSeqFrameRawData& clipData, ::System::Single& montagePlaySpeed)
+		::System::Boolean TryGetSequenceFrameClipData(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Animation::MontageCommand command, ::NPCCrowd::Animation::MontageSeqFrameRawData& clipData, ::System::Single& montagePlaySpeed)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*, ::NPCCrowd::Animation::MontageCommand, ::NPCCrowd::Animation::MontageSeqFrameRawData&, ::System::Single&))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYGETSEQUENCEFRAMECLIPDATA_OFFSET))(this, npcComp, command, clipData, montagePlaySpeed);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*, ::NPCCrowd::Animation::MontageCommand, ::NPCCrowd::Animation::MontageSeqFrameRawData&, ::System::Single&))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYGETSEQUENCEFRAMECLIPDATA_OFFSET))(this, npcComp, command, clipData, montagePlaySpeed);
 		}
 
-		::System::Void HandleEnterEvent(::COCJHGGDBCA* npcComp, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey runtimeKey, ::System::Int32 layerIndex, ::NPCCrowd::Animation::MontageSeqFrameRawData clipData, ::System::Single montagePlaySpeed)
+		::System::Void HandleEnterEvent(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey runtimeKey, ::System::Int32 layerIndex, ::NPCCrowd::Animation::MontageSeqFrameRawData clipData, ::System::Single montagePlaySpeed)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey, ::System::Int32, ::NPCCrowd::Animation::MontageSeqFrameRawData, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEENTEREVENT_OFFSET))(this, npcComp, runtimeKey, layerIndex, clipData, montagePlaySpeed);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey, ::System::Int32, ::NPCCrowd::Animation::MontageSeqFrameRawData, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLEENTEREVENT_OFFSET))(this, npcComp, runtimeKey, layerIndex, clipData, montagePlaySpeed);
 		}
 
-		::System::Void HandleTickEvent(::COCJHGGDBCA* npcComp, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey runtimeKey, ::System::Int32 layerIndex, ::NPCCrowd::Animation::MontageSeqFrameRawData clipData, ::System::Single montagePlaySpeed)
+		::System::Void HandleTickEvent(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey runtimeKey, ::System::Int32 layerIndex, ::NPCCrowd::Animation::MontageSeqFrameRawData clipData, ::System::Single montagePlaySpeed)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey, ::System::Int32, ::NPCCrowd::Animation::MontageSeqFrameRawData, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLETICKEVENT_OFFSET))(this, npcComp, runtimeKey, layerIndex, clipData, montagePlaySpeed);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey, ::System::Int32, ::NPCCrowd::Animation::MontageSeqFrameRawData, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_HANDLETICKEVENT_OFFSET))(this, npcComp, runtimeKey, layerIndex, clipData, montagePlaySpeed);
 		}
 
 		::System::Void HandleExitEvent(::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey runtimeKey, ::System::Int32 layerIndex)
@@ -164,14 +164,14 @@ namespace NPCCrowd::Animation
 			return ((::System::Boolean(*)(::PVOID, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeState*&))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYENSURERUNTIMESTATE_OFFSET))(this, runtimeKey, runtimeState);
 		}
 
-		::System::Boolean TryCreateOrDelaySequenceFramePlayer(::COCJHGGDBCA* npcComp, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey runtimeKey, ::System::String* textureSheetKey, ::System::Single playStartTime, ::System::Single playbackSpeed)
+		::System::Boolean TryCreateOrDelaySequenceFramePlayer(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey runtimeKey, ::System::String* textureSheetKey, ::System::Single playStartTime, ::System::Single playbackSpeed)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey, ::System::String*, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATEORDELAYSEQUENCEFRAMEPLAYER_OFFSET))(this, npcComp, runtimeKey, textureSheetKey, playStartTime, playbackSpeed);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey, ::System::String*, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATEORDELAYSEQUENCEFRAMEPLAYER_OFFSET))(this, npcComp, runtimeKey, textureSheetKey, playStartTime, playbackSpeed);
 		}
 
-		::System::Boolean TryCreateOrDelaySequenceFramePlayer_1(::COCJHGGDBCA* npcComp, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey runtimeKey, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeState* runtimeState, ::NPCCrowd::Animation::MontageSeqFrameRawData clipData, ::System::Single playbackSpeed, ::System::Int32 activeLayer)
+		::System::Boolean TryCreateOrDelaySequenceFramePlayer_1(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey runtimeKey, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeState* runtimeState, ::NPCCrowd::Animation::MontageSeqFrameRawData clipData, ::System::Single playbackSpeed, ::System::Int32 activeLayer)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeState*, ::NPCCrowd::Animation::MontageSeqFrameRawData, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATEORDELAYSEQUENCEFRAMEPLAYER_1_OFFSET))(this, npcComp, runtimeKey, runtimeState, clipData, playbackSpeed, activeLayer);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeState*, ::NPCCrowd::Animation::MontageSeqFrameRawData, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATEORDELAYSEQUENCEFRAMEPLAYER_1_OFFSET))(this, npcComp, runtimeKey, runtimeState, clipData, playbackSpeed, activeLayer);
 		}
 
 		::System::Boolean TryCreateOrRefreshSequenceFramePlayerNow(::UnityEngine::GameObject* targetGo, ::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeState* runtimeState, ::System::String* textureSheetKey, ::System::Single playStartTime, ::System::Boolean loop, ::System::Single playbackSpeed)
@@ -184,9 +184,9 @@ namespace NPCCrowd::Animation
 			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::GameObject*, ::System::String*, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYCREATESEQUENCEFRAMEPLAYERNOW_OFFSET))(this, targetGo, textureSheetKey, playStartTime, playbackSpeed);
 		}
 
-		static ::System::Boolean IsLodPreloadFinished(::COCJHGGDBCA* npcComp)
+		static ::System::Boolean IsLodPreloadFinished(::FCJGEEGPFAC* npcComp)
 		{
-			return ((::System::Boolean(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ISLODPRELOADFINISHED_OFFSET))(npcComp);
+			return ((::System::Boolean(*)(::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ISLODPRELOADFINISHED_OFFSET))(npcComp);
 		}
 
 		::System::Void EnqueuePendingSequenceFramePlay(::NPCCrowd::Animation::NPCCrowdFrameKeyManager_SeqFrameRuntimeKey runtimeKey, ::System::String* textureSheetKey, ::System::Single playStartTime, ::System::Single playbackSpeed, ::System::Int32 activeLayer, ::System::Boolean trackRuntimeState, ::System::Boolean loop)
@@ -254,29 +254,29 @@ namespace NPCCrowd::Animation
 			return ((::System::Single(*)())((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_GETSCALEDDELTATIME_OFFSET))();
 		}
 
-		static ::NPCCrowd::Accessories::NPCAccessory* FindAccessory(::COCJHGGDBCA* npcComp, ::System::Int32 accessoryId)
+		static ::NPCCrowd::Accessories::NPCAccessory* FindAccessory(::FCJGEEGPFAC* npcComp, ::System::Int32 accessoryId)
 		{
-			return ((::NPCCrowd::Accessories::NPCAccessory*(*)(::COCJHGGDBCA*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDACCESSORY_OFFSET))(npcComp, accessoryId);
+			return ((::NPCCrowd::Accessories::NPCAccessory*(*)(::FCJGEEGPFAC*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDACCESSORY_OFFSET))(npcComp, accessoryId);
 		}
 
-		static ::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo* FindPartInfo(::COCJHGGDBCA* npcComp, ::System::Int32 partId)
+		static ::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo* FindPartInfo(::FCJGEEGPFAC* npcComp, ::System::Int32 partId)
 		{
-			return ((::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo*(*)(::COCJHGGDBCA*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDPARTINFO_OFFSET))(npcComp, partId);
+			return ((::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo*(*)(::FCJGEEGPFAC*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDPARTINFO_OFFSET))(npcComp, partId);
 		}
 
-		static ::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo* FindPartInfoByType(::COCJHGGDBCA* npcComp, ::ENPCAvatarBodyPart partType)
+		static ::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo* FindPartInfoByType(::FCJGEEGPFAC* npcComp, ::ENPCAvatarBodyPart partType)
 		{
-			return ((::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo*(*)(::COCJHGGDBCA*, ::ENPCAvatarBodyPart))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDPARTINFOBYTYPE_OFFSET))(npcComp, partType);
+			return ((::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo*(*)(::FCJGEEGPFAC*, ::ENPCAvatarBodyPart))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_FINDPARTINFOBYTYPE_OFFSET))(npcComp, partType);
 		}
 
-		::System::Void UpdateSequencePartVisibility(::COCJHGGDBCA* npcComp)
+		::System::Void UpdateSequencePartVisibility(::FCJGEEGPFAC* npcComp)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_UPDATESEQUENCEPARTVISIBILITY_OFFSET))(this, npcComp);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_UPDATESEQUENCEPARTVISIBILITY_OFFSET))(this, npcComp);
 		}
 
-		::System::Void ApplyEntityHiddenParts(::COCJHGGDBCA* npcComp, ::System::Collections::Generic::List_1<::System::Object*>* hideMappings)
+		::System::Void ApplyEntityHiddenParts(::FCJGEEGPFAC* npcComp, ::System::Collections::Generic::List_1<::System::Object*>* hideMappings)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_APPLYENTITYHIDDENPARTS_OFFSET))(this, npcComp, hideMappings);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_APPLYENTITYHIDDENPARTS_OFFSET))(this, npcComp, hideMappings);
 		}
 
 		::System::Void RestoreEntityHiddenParts(::System::UInt32 entityId)
@@ -294,14 +294,14 @@ namespace NPCCrowd::Animation
 			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::System::Object*>*, ::ENPCAvatarBodyPart))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_CONTAINSPARTSNAPSHOT_OFFSET))(snapshots, partType);
 		}
 
-		static ::UnityEngine::GameObject* ResolveTargetGameObject(::COCJHGGDBCA* npcComp, ::NPCCrowd::Animation::MontageSeqFrameTargetType targetType, ::System::Int32 targetId)
+		static ::UnityEngine::GameObject* ResolveTargetGameObject(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Animation::MontageSeqFrameTargetType targetType, ::System::Int32 targetId)
 		{
-			return ((::UnityEngine::GameObject*(*)(::COCJHGGDBCA*, ::NPCCrowd::Animation::MontageSeqFrameTargetType, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RESOLVETARGETGAMEOBJECT_OFFSET))(npcComp, targetType, targetId);
+			return ((::UnityEngine::GameObject*(*)(::FCJGEEGPFAC*, ::NPCCrowd::Animation::MontageSeqFrameTargetType, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_RESOLVETARGETGAMEOBJECT_OFFSET))(npcComp, targetType, targetId);
 		}
 
-		static ::System::Boolean TryGetNpcComponent(::System::UInt32 entityId, ::COCJHGGDBCA*& npcComp)
+		static ::System::Boolean TryGetNpcComponent(::System::UInt32 entityId, ::FCJGEEGPFAC*& npcComp)
 		{
-			return ((::System::Boolean(*)(::System::UInt32, ::COCJHGGDBCA*&))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYGETNPCCOMPONENT_OFFSET))(entityId, npcComp);
+			return ((::System::Boolean(*)(::System::UInt32, ::FCJGEEGPFAC*&))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_TRYGETNPCCOMPONENT_OFFSET))(entityId, npcComp);
 		}
 
 		::System::Void __base_Init()

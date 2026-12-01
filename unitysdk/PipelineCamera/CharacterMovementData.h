@@ -8,7 +8,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CharacterMovementData_TypeDefinitionIndex = 36179;
+	inline static constexpr unsigned int CharacterMovementData_TypeDefinitionIndex = 37096;
 
 	struct alignas(4) CharacterMovementData
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int LevelQuestOperation_TypeDefinitionIndex = 56319;
+	inline static constexpr unsigned int LevelQuestOperation_TypeDefinitionIndex = 48134;
 
 	enum class LevelQuestOperation : ::System::Int32
 	{

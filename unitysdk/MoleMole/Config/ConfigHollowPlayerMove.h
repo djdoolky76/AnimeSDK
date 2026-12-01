@@ -7,41 +7,42 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWPLAYERMOVE_GET_AUTOCANCELLOCALFOLLOW_OFFSET UNITYSDK_OFFSET(0x19B190D0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWPLAYERMOVE_SET_AUTOCANCELLOCALFOLLOW_OFFSET UNITYSDK_OFFSET(0x19B191A0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWPLAYERMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x19B19270)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWPLAYERMOVE_GET_AUTOCANCELLOCALFOLLOW_OFFSET UNITYSDK_OFFSET(0x1333DC40)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWPLAYERMOVE_SET_AUTOCANCELLOCALFOLLOW_OFFSET UNITYSDK_OFFSET(0x1333DD10)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWPLAYERMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1333DDE0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowPlayerMove_TypeDefinitionIndex = 47874;
+	inline static constexpr unsigned int ConfigHollowPlayerMove_TypeDefinitionIndex = 45637;
 
 	class ConfigHollowPlayerMove : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Single>* GlobalFindPathIntervalDic; // 0x10
-		::MoleMole::Config::DirectionStringConfigGroup MoveFailEffectKeyGroup; // 0x18
-		::MoleMole::Config::DirectionStringConfigGroup MoveFailTextureSheetKeyGroupNoMove; // 0x38
-		::System::String* MoveFailStrechKey; // 0x58
-		::MoleMole::Config::DirectionStringConfigGroup MoveFailTextureSheetKeyGroup; // 0x60
-		::System::Int32 MoveFailAudioId; // 0x80
+		::MoleMole::Config::DirectionStringConfigGroup MoveFailTextureSheetKeyGroup; // 0x10
+		::MoleMole::Config::DirectionStringConfigGroup MoveFailEffectKeyGroup; // 0x30
+		::MoleMole::Config::DirectionStringConfigGroup MoveFailTextureSheetKeyGroupNoMove; // 0x50
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Single>* GlobalFindPathIntervalDic; // 0x70
+		::System::String* MoveFailStrechKey; // 0x78
+		::System::Boolean AutoCancelLocalFollowMobile; // 0x80
+		::System::Boolean AllowUnstableGlobalConitinueMove; // 0x81
+		::System::Boolean AutoCancelLocalFollowConsole; // 0x82
+		::System::Byte _padding0[0x1];
 		::System::Single leavingAnimInterval; // 0x84
-		::System::Single pushBoxClickProtectedTimeFirst; // 0x88
-		::System::Single clickProtectedTimeFirst; // 0x8C
-		::System::Single pushBoxClickProtectedTime; // 0x90
-		::System::Int32 MoveFailNoMoveAudioId; // 0x94
-		::System::Boolean StepPathLenCheckToggle; // 0x98
-		::System::Boolean AllowUnstableGlobalConitinueMove; // 0x99
-		::System::Boolean MovePrePerformance; // 0x9A
-		::System::Boolean PlayerMoveUseCenterCamera; // 0x9B
-		::System::Single clickProtectedTime; // 0x9C
-		::UnityEngine::Vector4 CancelLocalFollowZone; // 0xA0
-		::System::Boolean FinishNeedSync; // 0xB0
-		::System::Boolean AutoCancelLocalFollowMobile; // 0xB1
-		::System::Boolean AutoCancelLocalFollowConsole; // 0xB2
-		::System::Boolean MoveV2; // 0xB3
-		::System::Boolean AllowPathTagGlobalConitinueMove; // 0xB4
-		::System::Boolean AutoCancelLocalFollowMobileConsole; // 0xB5
-		::System::Boolean AutoCancelLocalFollowPC; // 0xB6
+		::System::Boolean PlayerMoveUseCenterCamera; // 0x88
+		::System::Boolean AutoCancelLocalFollowMobileConsole; // 0x89
+		::System::Boolean AutoCancelLocalFollowPC; // 0x8A
+		::System::Boolean FinishNeedSync; // 0x8B
+		::System::Single pushBoxClickProtectedTime; // 0x8C
+		::System::Boolean AllowPathTagGlobalConitinueMove; // 0x90
+		::System::Boolean MovePrePerformance; // 0x91
+		::System::Boolean StepPathLenCheckToggle; // 0x92
+		::System::Boolean MoveV2; // 0x93
+		::System::Single pushBoxClickProtectedTimeFirst; // 0x94
+		::UnityEngine::Vector4 CancelLocalFollowZone; // 0x98
+		::System::Int32 MoveFailNoMoveAudioId; // 0xA8
+		::System::Int32 MoveFailAudioId; // 0xAC
+		::System::Single clickProtectedTime; // 0xB0
+		::System::Single clickProtectedTimeFirst; // 0xB4
 
 		::System::Void _ctor()
 		{

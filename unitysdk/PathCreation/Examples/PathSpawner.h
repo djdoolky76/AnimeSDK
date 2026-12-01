@@ -6,12 +6,12 @@ namespace PathCreation { class PathCreator; }
 namespace PathCreation::Examples { class PathFollower; }
 namespace UnityEngine { class Transform; }
 
-#define PATHCREATION_EXAMPLES_PATHSPAWNER_START_OFFSET UNITYSDK_OFFSET(0x1F2332F0)
-#define PATHCREATION_EXAMPLES_PATHSPAWNER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2334B0)
+#define PATHCREATION_EXAMPLES_PATHSPAWNER_START_OFFSET UNITYSDK_OFFSET(0x20935EA0)
+#define PATHCREATION_EXAMPLES_PATHSPAWNER__CTOR_OFFSET UNITYSDK_OFFSET(0x20936060)
 
 namespace PathCreation::Examples
 {
-	inline static constexpr unsigned int PathSpawner_TypeDefinitionIndex = 36129;
+	inline static constexpr unsigned int PathSpawner_TypeDefinitionIndex = 37046;
 
 	class PathSpawner : public ::UnityEngine::MonoBehaviour
 	{

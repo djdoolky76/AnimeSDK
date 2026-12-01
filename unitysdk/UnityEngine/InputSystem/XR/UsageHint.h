@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace UnityEngine::InputSystem::XR
 {
-	inline static constexpr unsigned int UsageHint_TypeDefinitionIndex = 31793;
+	inline static constexpr unsigned int UsageHint_TypeDefinitionIndex = 32701;
 
 	struct alignas(8) UsageHint
 	{

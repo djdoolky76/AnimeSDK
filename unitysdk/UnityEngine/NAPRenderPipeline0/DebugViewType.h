@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int DebugViewType_TypeDefinitionIndex = 5871;
+	inline static constexpr unsigned int DebugViewType_TypeDefinitionIndex = 5874;
 
 	enum class DebugViewType : ::System::Int32
 	{

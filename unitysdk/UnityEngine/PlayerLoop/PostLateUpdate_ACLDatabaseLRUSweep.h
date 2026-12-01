@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_ACLDatabaseLRUSweep_TypeDefinitionIndex = 5676;
+	inline static constexpr unsigned int PostLateUpdate_ACLDatabaseLRUSweep_TypeDefinitionIndex = 5679;
 
 	struct alignas(4) PostLateUpdate_ACLDatabaseLRUSweep
 	{

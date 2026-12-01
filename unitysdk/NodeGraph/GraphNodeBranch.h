@@ -5,12 +5,12 @@
 namespace NodeGraph { class NodeGraphBase; }
 namespace System { class String; }
 
-#define NODEGRAPH_GRAPHNODEBRANCH_GET_NODENAME_OFFSET UNITYSDK_OFFSET(0x114DE380)
-#define NODEGRAPH_GRAPHNODEBRANCH__CTOR_OFFSET UNITYSDK_OFFSET(0x114DE3C0)
+#define NODEGRAPH_GRAPHNODEBRANCH_GET_NODENAME_OFFSET UNITYSDK_OFFSET(0xC94B720)
+#define NODEGRAPH_GRAPHNODEBRANCH__CTOR_OFFSET UNITYSDK_OFFSET(0xC94B760)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphNodeBranch_TypeDefinitionIndex = 74742;
+	inline static constexpr unsigned int GraphNodeBranch_TypeDefinitionIndex = 87667;
 
 	class GraphNodeBranch : public ::NodeGraph::GraphNodeFlow
 	{

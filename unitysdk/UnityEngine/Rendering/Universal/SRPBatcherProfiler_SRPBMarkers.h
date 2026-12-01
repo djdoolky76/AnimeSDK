@@ -3,25 +3,25 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SRPBatcherProfiler_SRPBMarkers_TypeDefinitionIndex = 26631;
+	inline static constexpr unsigned int SRPBatcherProfiler_SRPBMarkers_TypeDefinitionIndex = 27151;
 
 	enum class SRPBatcherProfiler_SRPBMarkers : ::System::Int32
 	{
-		kVolumetricFog = 13,
-		kStdShadowDraw = 1,
-		kSRPSetRenderTarget = 9,
-		kSRPBRenderApplyShader = 7,
-		kStdShadowApplyShader = 6,
-		kRenderIntoDBuffer = 14,
 		kSMAA = 12,
-		kStdRenderDraw = 0,
-		kPrepareBatchRendererGroupNodes = 10,
-		kNAPRenderTransparents = 15,
 		kSRPBRenderDraw = 2,
-		kSRPBShadowApplyShader = 8,
-		kNapBloom = 11,
-		kStdRenderApplyShader = 5,
+		kRenderIntoDBuffer = 14,
 		kSRPBShadowDraw = 3,
+		kNapBloom = 11,
+		kStdShadowApplyShader = 6,
+		kSRPSetRenderTarget = 9,
 		kRenderThreadIdle = 4,
+		kSRPBRenderApplyShader = 7,
+		kStdRenderDraw = 0,
+		kNAPRenderTransparents = 15,
+		kPrepareBatchRendererGroupNodes = 10,
+		kStdRenderApplyShader = 5,
+		kSRPBShadowApplyShader = 8,
+		kStdShadowDraw = 1,
+		kVolumetricFog = 13,
 	};
 }

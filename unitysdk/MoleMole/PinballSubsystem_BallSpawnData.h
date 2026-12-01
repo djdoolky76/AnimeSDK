@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem_BallSpawnData_TypeDefinitionIndex = 56756;
+	inline static constexpr unsigned int PinballSubsystem_BallSpawnData_TypeDefinitionIndex = 69733;
 
 	struct alignas(4) PinballSubsystem_BallSpawnData
 	{

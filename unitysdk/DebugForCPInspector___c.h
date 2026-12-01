@@ -4,19 +4,19 @@
 #include "unitysdk/DebugForCPInspector_BuffInfo.h"
 #include "unitysdk/DebugForCPInspector_EffInfo.h"
 
-#define DEBUGFORCPINSPECTOR___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EB93C60)
-#define DEBUGFORCPINSPECTOR___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB93CA0)
-#define DEBUGFORCPINSPECTOR___C___CCTOR_B__29_0_OFFSET UNITYSDK_OFFSET(0x1EB93CB0)
-#define DEBUGFORCPINSPECTOR___C___CCTOR_B__29_1_OFFSET UNITYSDK_OFFSET(0x1EB93CD0)
+#define DEBUGFORCPINSPECTOR___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x202762C0)
+#define DEBUGFORCPINSPECTOR___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20276300)
+#define DEBUGFORCPINSPECTOR___C___CCTOR_B__29_0_OFFSET UNITYSDK_OFFSET(0x20276310)
+#define DEBUGFORCPINSPECTOR___C___CCTOR_B__29_1_OFFSET UNITYSDK_OFFSET(0x20276330)
 
-inline static constexpr unsigned int DebugForCPInspector___c_TypeDefinitionIndex = 96429;
+inline static constexpr unsigned int DebugForCPInspector___c_TypeDefinitionIndex = 100495;
 
 class DebugForCPInspector___c : public ::System::Object
 {
 public:
 	static ::System::Object** StaticGet___9()
 	{
-		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DebugForCPInspector___c_TypeDefinitionIndex)->GetStaticField(0x52E30);
+		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DebugForCPInspector___c_TypeDefinitionIndex)->GetStaticField(0x568E0);
 	}
 
 	static ::System::Void _cctor()

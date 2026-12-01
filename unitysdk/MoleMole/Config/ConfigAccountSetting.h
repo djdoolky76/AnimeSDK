@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Config/ConfigSubSystemSettingBase.h"
 #include "unitysdk/MoleMole/ESystemSettingType.h"
 
-#define MOLEMOLE_CONFIG_CONFIGACCOUNTSETTING_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x164065A0)
-#define MOLEMOLE_CONFIG_CONFIGACCOUNTSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x164065B0)
+#define MOLEMOLE_CONFIG_CONFIGACCOUNTSETTING_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x175E6890)
+#define MOLEMOLE_CONFIG_CONFIGACCOUNTSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x175E68A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigAccountSetting_TypeDefinitionIndex = 76886;
+	inline static constexpr unsigned int ConfigAccountSetting_TypeDefinitionIndex = 53813;
 
 	class ConfigAccountSetting : public ::MoleMole::Config::ConfigSubSystemSettingBase
 	{

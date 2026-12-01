@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int VisualTreeUpdatePhase_TypeDefinitionIndex = 27501;
+	inline static constexpr unsigned int VisualTreeUpdatePhase_TypeDefinitionIndex = 28395;
 
 	enum class VisualTreeUpdatePhase : ::System::Int32
 	{

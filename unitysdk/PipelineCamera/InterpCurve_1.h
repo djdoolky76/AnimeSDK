@@ -11,7 +11,7 @@ namespace System { class Object; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int InterpCurve_1_TypeDefinitionIndex = 36346;
+	inline static constexpr unsigned int InterpCurve_1_TypeDefinitionIndex = 37264;
 
 	template <typename T>
 	struct alignas(8) InterpCurve_1

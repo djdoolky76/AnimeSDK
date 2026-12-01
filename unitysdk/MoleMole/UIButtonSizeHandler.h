@@ -3,80 +3,80 @@
 #include "unitysdk/MoleMole/ConfigUICommon_Input_ButtonType.h"
 #include "unitysdk/MoleMole/ConfigUICommon_Input_PositionType.h"
 #include "unitysdk/MoleMole/ConfigUICommon_Input_SceneType.h"
-#include "unitysdk/MoleMole/UIButtonSizeHandler_KNILJNGFNCP.h"
-#include "unitysdk/MoleMole/UIButtonSizeHandler_MNJBEPIPEOO.h"
+#include "unitysdk/MoleMole/UIButtonSizeHandler_FDNDNNBOMNL.h"
+#include "unitysdk/MoleMole/UIButtonSizeHandler_INBGMBHHFMJ.h"
 #include "unitysdk/UnityEngine/EventSystems/UIBehaviour.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/MoleMole/ConfigUICommon_Input_MobileButtonPositionInfo.h"
-#include "unitysdk/MoleMole/UIPhysicalPosHandler_BDCIINGEKMH.h"
+#include "unitysdk/MoleMole/UIPhysicalPosHandler_KBCJEKIAHFJ.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
 namespace MoleMole { class ConfigUICommon_Input_ConfigMobilePanelLayout; }
 namespace MoleMole { class UserLocalDataItem_OverrideMobileButtonPanel; }
 namespace UnityEngine { class Canvas; }
 
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_AJLHDDDDNHH_OFFSET UNITYSDK_OFFSET(0x19663A20)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_APPLYLAYOUTRESULT_OFFSET UNITYSDK_OFFSET(0x19664D80)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_APPLYUGUIMINMAX_OFFSET UNITYSDK_OFFSET(0x19664280)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_BMOGOLBNPCF_OFFSET UNITYSDK_OFFSET(0x196660E0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_CALCULATELAYOUT_OFFSET UNITYSDK_OFFSET(0x19662D00)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_DIHEAENGGOC_OFFSET UNITYSDK_OFFSET(0x19665D40)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_DJFLFBMCHLH_OFFSET UNITYSDK_OFFSET(0x19665210)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_EEJLGPENPMA_OFFSET UNITYSDK_OFFSET(0x196658B0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_GETLAYOUTRESULT_OFFSET UNITYSDK_OFFSET(0x19664660)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_GET_ISBUTTONMODE_OFFSET UNITYSDK_OFFSET(0x19662800)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_GHDGDPMONDA_OFFSET UNITYSDK_OFFSET(0x19662850)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_GHNAIJKPLKK_OFFSET UNITYSDK_OFFSET(0x196637A0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_HCIACPPDKGD_OFFSET UNITYSDK_OFFSET(0x19665A40)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_IGCLGNLFMKK_OFFSET UNITYSDK_OFFSET(0x196652B0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_ILHIIDBCNEC_OFFSET UNITYSDK_OFFSET(0x19665BE0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_IMEEHLLLGDJ_OFFSET UNITYSDK_OFFSET(0x19664440)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_INBMNEKNPMA_OFFSET UNITYSDK_OFFSET(0x19663AA0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_INLEAIPJAHP_OFFSET UNITYSDK_OFFSET(0x19664080)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_KCHJPIBHHPP_OFFSET UNITYSDK_OFFSET(0x19663AF0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_KCOMMPBPJEF_OFFSET UNITYSDK_OFFSET(0x19665F40)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_KDOIBCBFBAG_OFFSET UNITYSDK_OFFSET(0x19665220)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_KFJICOHPNJL_OFFSET UNITYSDK_OFFSET(0x19665C70)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_KINAEDGIABH_OFFSET UNITYSDK_OFFSET(0x19665190)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x19662A90)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x19662940)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_ONLATEUPDATE_OFFSET UNITYSDK_OFFSET(0x19662BE0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_PIBOKBGAAIA_OFFSET UNITYSDK_OFFSET(0x19665DA0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_PIOOPLAPDPK_OFFSET UNITYSDK_OFFSET(0x19665A00)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_SETBUTTONSCENEOVERRIDE_OFFSET UNITYSDK_OFFSET(0x196628B0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_SETBUTTONTYPE_OFFSET UNITYSDK_OFFSET(0x196626E0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER_SETSCENETYPE_OFFSET UNITYSDK_OFFSET(0x19662770)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x196651F0)
-#define MOLEMOLE_UIBUTTONSIZEHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x196651A0)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_ALNPHNFEABH_OFFSET UNITYSDK_OFFSET(0x1C44C220)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_APPLYLAYOUTRESULT_OFFSET UNITYSDK_OFFSET(0x1C44AF40)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_APPLYUGUIMINMAX_OFFSET UNITYSDK_OFFSET(0x1C44A440)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_BBFOCACGFLA_OFFSET UNITYSDK_OFFSET(0x1C44BB80)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_CALCULATELAYOUT_OFFSET UNITYSDK_OFFSET(0x1C448FE0)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_CIIHDFEJOAE_OFFSET UNITYSDK_OFFSET(0x1C44A600)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_DBMHLCNLJGE_OFFSET UNITYSDK_OFFSET(0x1C44BFB0)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_EBBGMLEOCHI_OFFSET UNITYSDK_OFFSET(0x1C449A90)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_ECPEONDPGFP_OFFSET UNITYSDK_OFFSET(0x1C44BD70)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_FCNENLNIDIJ_OFFSET UNITYSDK_OFFSET(0x1C448B30)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_GETLAYOUTRESULT_OFFSET UNITYSDK_OFFSET(0x1C44A820)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_GET_ISBUTTONMODE_OFFSET UNITYSDK_OFFSET(0x1C448AE0)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_HGEPJGJAMOO_OFFSET UNITYSDK_OFFSET(0x1C449D30)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_IGHPFCMEOOD_OFFSET UNITYSDK_OFFSET(0x1C44B580)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_KCLAPBBELJP_OFFSET UNITYSDK_OFFSET(0x1C449CB0)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_KOEALHKEBBF_OFFSET UNITYSDK_OFFSET(0x1C44BD20)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_MBBEMCLONGF_OFFSET UNITYSDK_OFFSET(0x1C44BF20)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_MKBPONBKPMF_OFFSET UNITYSDK_OFFSET(0x1C44B3D0)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_MPKFMIMJJKP_OFFSET UNITYSDK_OFFSET(0x1C44BF10)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_NDIPDJLPBIF_OFFSET UNITYSDK_OFFSET(0x1C44BD60)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_NJGMCLFEELH_OFFSET UNITYSDK_OFFSET(0x1C44B430)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_NKNJMMBLJOG_OFFSET UNITYSDK_OFFSET(0x1C449D80)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_ODOLDIFHOBP_OFFSET UNITYSDK_OFFSET(0x1C44C150)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_OFIFJOPCNFK_OFFSET UNITYSDK_OFFSET(0x1C44B350)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1C448D70)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1C448C20)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_ONLATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1C448EC0)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_PIPGMBKPILH_OFFSET UNITYSDK_OFFSET(0x1C44A240)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_SETBUTTONSCENEOVERRIDE_OFFSET UNITYSDK_OFFSET(0x1C448B90)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_SETBUTTONTYPE_OFFSET UNITYSDK_OFFSET(0x1C4489C0)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER_SETSCENETYPE_OFFSET UNITYSDK_OFFSET(0x1C448A50)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C44B3B0)
+#define MOLEMOLE_UIBUTTONSIZEHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C44B360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIButtonSizeHandler_TypeDefinitionIndex = 58802;
+	inline static constexpr unsigned int UIButtonSizeHandler_TypeDefinitionIndex = 44846;
 
 	class UIButtonSizeHandler : public ::UnityEngine::EventSystems::UIBehaviour
 	{
 	public:
-		static ::UnityEngine::Vector2* StaticGet_LGJKBKMCDBI()
+		static ::UnityEngine::Vector2* StaticGet_APDJMDJGHEN()
 		{
-			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(UIButtonSizeHandler_TypeDefinitionIndex)->GetStaticField(0x13550);
+			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(UIButtonSizeHandler_TypeDefinitionIndex)->GetStaticField(0x158F0);
 		}
-		static ::System::Single* StaticGet_GEBOLAMCLOF()
+		static ::System::Single* StaticGet_FCLOKPDIPDI()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIButtonSizeHandler_TypeDefinitionIndex)->GetStaticField(0x13558);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIButtonSizeHandler_TypeDefinitionIndex)->GetStaticField(0x158F8);
 		}
 		::MoleMole::ConfigUICommon_Input_ButtonType _buttonTypeV2; // 0x18
 		::MoleMole::ConfigUICommon_Input_SceneType _sceneTypeV2; // 0x1C
 		::MoleMole::ConfigUICommon_Input_PositionType _positionTypeV2; // 0x20
 		::System::Single _xSize; // 0x24
 		::System::Single _ySize; // 0x28
-		::MoleMole::UIButtonSizeHandler_MNJBEPIPEOO _constraintSizeType; // 0x2C
-		::MoleMole::ConfigUICommon_Input_SceneType NPGKODLFKEM; // 0x30
+		::MoleMole::UIButtonSizeHandler_INBGMBHHFMJ _constraintSizeType; // 0x2C
+		::MoleMole::ConfigUICommon_Input_SceneType OGDLNPKBPDM; // 0x30
 		::System::Byte _padding0[0x4];
-		::UnityEngine::Canvas* LHHCBJMINFM; // 0x38
-		::System::Boolean JJJFLPOLELO; // 0x40
-		::System::Boolean IANHKOLCODN; // 0x41
-		::System::Boolean NHBJNGHHKMC; // 0x42
-		::System::Boolean _ADPHDBHIELK_k__BackingField; // 0x43
+		::UnityEngine::Canvas* INKMAGMCGKN; // 0x38
+		::System::Boolean NNAPELILLNP; // 0x40
+		::System::Boolean DKJMCAELDNI; // 0x41
+		::System::Boolean BBAPDJIDCPK; // 0x42
+		::System::Boolean _EFCCKLKPILL_k__BackingField; // 0x43
 
 		::System::Void _ctor()
 		{
@@ -88,14 +88,14 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER__CCTOR_OFFSET))();
 		}
 
-		::System::Void SetButtonType(::MoleMole::ConfigUICommon_Input_ButtonType DFOLAGMLFPB)
+		::System::Void SetButtonType(::MoleMole::ConfigUICommon_Input_ButtonType JGJDPGGLEJG)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::ConfigUICommon_Input_ButtonType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_SETBUTTONTYPE_OFFSET))(this, DFOLAGMLFPB);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::ConfigUICommon_Input_ButtonType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_SETBUTTONTYPE_OFFSET))(this, JGJDPGGLEJG);
 		}
 
-		::System::Void SetSceneType(::MoleMole::ConfigUICommon_Input_SceneType DAKFBIOBNBN)
+		::System::Void SetSceneType(::MoleMole::ConfigUICommon_Input_SceneType ANJNMCHFCPG)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::ConfigUICommon_Input_SceneType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_SETSCENETYPE_OFFSET))(this, DAKFBIOBNBN);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::ConfigUICommon_Input_SceneType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_SETSCENETYPE_OFFSET))(this, ANJNMCHFCPG);
 		}
 
 		::System::Boolean get_IsButtonMode()
@@ -103,9 +103,9 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_GET_ISBUTTONMODE_OFFSET))(this);
 		}
 
-		::System::Void SetButtonSceneOverride(::MoleMole::ConfigUICommon_Input_SceneType DAKFBIOBNBN)
+		::System::Void SetButtonSceneOverride(::MoleMole::ConfigUICommon_Input_SceneType ANJNMCHFCPG)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::ConfigUICommon_Input_SceneType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_SETBUTTONSCENEOVERRIDE_OFFSET))(this, DAKFBIOBNBN);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::ConfigUICommon_Input_SceneType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_SETBUTTONSCENEOVERRIDE_OFFSET))(this, ANJNMCHFCPG);
 		}
 
 		::System::Void OnEnable()
@@ -128,119 +128,119 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_CALCULATELAYOUT_OFFSET))(this);
 		}
 
-		::MoleMole::UIPhysicalPosHandler_BDCIINGEKMH GetLayoutResult(::System::Single ODDJPOJDPMH)
+		::MoleMole::UIPhysicalPosHandler_KBCJEKIAHFJ GetLayoutResult(::System::Single OPJJOIGDLBO)
 		{
-			return ((::MoleMole::UIPhysicalPosHandler_BDCIINGEKMH(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_GETLAYOUTRESULT_OFFSET))(this, ODDJPOJDPMH);
+			return ((::MoleMole::UIPhysicalPosHandler_KBCJEKIAHFJ(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_GETLAYOUTRESULT_OFFSET))(this, OPJJOIGDLBO);
 		}
 
-		::System::Void ApplyLayoutResult(::MoleMole::UIPhysicalPosHandler_BDCIINGEKMH EKAAIJAKBPM)
+		::System::Void ApplyLayoutResult(::MoleMole::UIPhysicalPosHandler_KBCJEKIAHFJ GMONDHGEFGO)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::UIPhysicalPosHandler_BDCIINGEKMH))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_APPLYLAYOUTRESULT_OFFSET))(this, EKAAIJAKBPM);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIPhysicalPosHandler_KBCJEKIAHFJ))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_APPLYLAYOUTRESULT_OFFSET))(this, GMONDHGEFGO);
 		}
 
-		::System::Void ApplyUguiMinMax(::UnityEngine::Vector2 INADNNOPKDE, ::UnityEngine::Vector2 AHFLBPBELCI)
+		::System::Void ApplyUguiMinMax(::UnityEngine::Vector2 FCCONNDIDLN, ::UnityEngine::Vector2 CEPIHOJGGKA)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_APPLYUGUIMINMAX_OFFSET))(this, INADNNOPKDE, AHFLBPBELCI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_APPLYUGUIMINMAX_OFFSET))(this, FCCONNDIDLN, CEPIHOJGGKA);
 		}
 
-		::System::Boolean DJFLFBMCHLH()
+		::UnityEngine::Canvas* PIPGMBKPILH()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_DJFLFBMCHLH_OFFSET))(this);
+			return ((::UnityEngine::Canvas*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_PIPGMBKPILH_OFFSET))(this);
 		}
 
-		static ::MoleMole::ConfigUICommon_Input_ButtonType AJLHDDDDNHH(::MoleMole::ConfigUICommon_Input_ButtonType PNIBHPIGMME)
+		::UnityEngine::Vector2Int MKBPONBKPMF()
 		{
-			return ((::MoleMole::ConfigUICommon_Input_ButtonType(*)(::MoleMole::ConfigUICommon_Input_ButtonType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_AJLHDDDDNHH_OFFSET))(PNIBHPIGMME);
+			return ((::UnityEngine::Vector2Int(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_MKBPONBKPMF_OFFSET))(this);
 		}
 
-		::MoleMole::ConfigUICommon_Input_MobileButtonPositionInfo KCHJPIBHHPP()
+		::UnityEngine::Vector2 IGHPFCMEOOD()
 		{
-			return ((::MoleMole::ConfigUICommon_Input_MobileButtonPositionInfo(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_KCHJPIBHHPP_OFFSET))(this);
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_IGHPFCMEOOD_OFFSET))(this);
 		}
 
-		::System::Boolean GHNAIJKPLKK()
+		static ::MoleMole::ConfigUICommon_Input_ButtonType HGEPJGJAMOO(::MoleMole::ConfigUICommon_Input_ButtonType MMADKCOACOH)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_GHNAIJKPLKK_OFFSET))(this);
+			return ((::MoleMole::ConfigUICommon_Input_ButtonType(*)(::MoleMole::ConfigUICommon_Input_ButtonType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_HGEPJGJAMOO_OFFSET))(MMADKCOACOH);
 		}
 
-		::UnityEngine::Canvas* INLEAIPJAHP()
+		::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel* BBFOCACGFLA()
 		{
-			return ((::UnityEngine::Canvas*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_INLEAIPJAHP_OFFSET))(this);
+			return ((::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_BBFOCACGFLA_OFFSET))(this);
 		}
 
-		::System::Void KDOIBCBFBAG()
+		::System::Void KOEALHKEBBF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_KDOIBCBFBAG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_KOEALHKEBBF_OFFSET))(this);
 		}
 
-		::UnityEngine::Vector2 IGCLGNLFMKK()
+		::System::Boolean NDIPDJLPBIF()
 		{
-			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_IGCLGNLFMKK_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_NDIPDJLPBIF_OFFSET))(this);
 		}
 
-		::MoleMole::ConfigUICommon_Input_ConfigMobilePanelLayout* EEJLGPENPMA()
+		::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel* ECPEONDPGFP()
 		{
-			return ((::MoleMole::ConfigUICommon_Input_ConfigMobilePanelLayout*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_EEJLGPENPMA_OFFSET))(this);
+			return ((::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_ECPEONDPGFP_OFFSET))(this);
 		}
 
-		::System::Void PIOOPLAPDPK()
+		::System::Void MPKFMIMJJKP(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_PIOOPLAPDPK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_MPKFMIMJJKP_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel* HCIACPPDKGD()
+		::UnityEngine::Vector2 OFIFJOPCNFK()
 		{
-			return ((::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_HCIACPPDKGD_OFFSET))(this);
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_OFIFJOPCNFK_OFFSET))(this);
 		}
 
-		::UnityEngine::Vector2 KINAEDGIABH()
+		::MoleMole::UIButtonSizeHandler_FDNDNNBOMNL FCNENLNIDIJ()
 		{
-			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_KINAEDGIABH_OFFSET))(this);
+			return ((::MoleMole::UIButtonSizeHandler_FDNDNNBOMNL(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_FCNENLNIDIJ_OFFSET))(this);
 		}
 
-		static ::MoleMole::ConfigUICommon_Input_ButtonType INBMNEKNPMA(::MoleMole::ConfigUICommon_Input_ButtonType PNIBHPIGMME)
+		::System::Void MBBEMCLONGF()
 		{
-			return ((::MoleMole::ConfigUICommon_Input_ButtonType(*)(::MoleMole::ConfigUICommon_Input_ButtonType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_INBMNEKNPMA_OFFSET))(PNIBHPIGMME);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_MBBEMCLONGF_OFFSET))(this);
 		}
 
-		::System::Void ILHIIDBCNEC()
+		::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel* DBMHLCNLJGE()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_ILHIIDBCNEC_OFFSET))(this);
+			return ((::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_DBMHLCNLJGE_OFFSET))(this);
 		}
 
-		::System::Single IMEEHLLLGDJ()
+		::System::Int32 ODOLDIFHOBP()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_IMEEHLLLGDJ_OFFSET))(this);
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_ODOLDIFHOBP_OFFSET))(this);
 		}
 
-		::System::Int32 KFJICOHPNJL()
+		::System::Single CIIHDFEJOAE()
 		{
-			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_KFJICOHPNJL_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_CIIHDFEJOAE_OFFSET))(this);
 		}
 
-		::UnityEngine::Vector2Int DIHEAENGGOC()
+		static ::MoleMole::ConfigUICommon_Input_ButtonType KCLAPBBELJP(::MoleMole::ConfigUICommon_Input_ButtonType MMADKCOACOH)
 		{
-			return ((::UnityEngine::Vector2Int(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_DIHEAENGGOC_OFFSET))(this);
+			return ((::MoleMole::ConfigUICommon_Input_ButtonType(*)(::MoleMole::ConfigUICommon_Input_ButtonType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_KCLAPBBELJP_OFFSET))(MMADKCOACOH);
 		}
 
-		::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel* PIBOKBGAAIA()
+		::System::Void ALNPHNFEABH()
 		{
-			return ((::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_PIBOKBGAAIA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_ALNPHNFEABH_OFFSET))(this);
 		}
 
-		::MoleMole::UIButtonSizeHandler_KNILJNGFNCP GHDGDPMONDA()
+		::MoleMole::ConfigUICommon_Input_MobileButtonPositionInfo NKNJMMBLJOG()
 		{
-			return ((::MoleMole::UIButtonSizeHandler_KNILJNGFNCP(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_GHDGDPMONDA_OFFSET))(this);
+			return ((::MoleMole::ConfigUICommon_Input_MobileButtonPositionInfo(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_NKNJMMBLJOG_OFFSET))(this);
 		}
 
-		::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel* KCOMMPBPJEF()
+		::MoleMole::ConfigUICommon_Input_ConfigMobilePanelLayout* NJGMCLFEELH()
 		{
-			return ((::MoleMole::UserLocalDataItem_OverrideMobileButtonPanel*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_KCOMMPBPJEF_OFFSET))(this);
+			return ((::MoleMole::ConfigUICommon_Input_ConfigMobilePanelLayout*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_NJGMCLFEELH_OFFSET))(this);
 		}
 
-		::System::Void BMOGOLBNPCF(::System::Boolean EGEGIMGMJHN)
+		::System::Boolean EBBGMLEOCHI()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_BMOGOLBNPCF_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBUTTONSIZEHANDLER_EBBGMLEOCHI_OFFSET))(this);
 		}
 	};
 }

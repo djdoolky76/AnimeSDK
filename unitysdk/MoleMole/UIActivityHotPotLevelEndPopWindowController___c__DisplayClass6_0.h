@@ -2,27 +2,27 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FFEOMOMFAKP;
-class HHBFOPNELHO;
-class OPCGCFHAMIP;
+class BHLCPIMJBHJ;
+class DEEBKGGBPBD;
+class KDMOBLCANOJ;
 namespace MoleMole { class UIActivityHotPotLevelEndPopWindowController; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIACTIVITYHOTPOTLEVELENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14BFD3D0)
-#define MOLEMOLE_UIACTIVITYHOTPOTLEVELENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS6_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x14BFD3E0)
-#define MOLEMOLE_UIACTIVITYHOTPOTLEVELENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS6_0__ONUIOPEN_B__1_OFFSET UNITYSDK_OFFSET(0x14BFD520)
+#define MOLEMOLE_UIACTIVITYHOTPOTLEVELENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CCA9510)
+#define MOLEMOLE_UIACTIVITYHOTPOTLEVELENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS6_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x1CCA9520)
+#define MOLEMOLE_UIACTIVITYHOTPOTLEVELENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS6_0__ONUIOPEN_B__1_OFFSET UNITYSDK_OFFSET(0x1CCA9660)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotPotLevelEndPopWindowController___c__DisplayClass6_0_TypeDefinitionIndex = 73710;
+	inline static constexpr unsigned int UIActivityHotPotLevelEndPopWindowController___c__DisplayClass6_0_TypeDefinitionIndex = 79569;
 
 	class UIActivityHotPotLevelEndPopWindowController___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::FFEOMOMFAKP* curLevelConfig; // 0x10
-		::HHBFOPNELHO* model; // 0x18
-		::System::Action_1<::OPCGCFHAMIP*>* __9__1; // 0x20
-		::MoleMole::UIActivityHotPotLevelEndPopWindowController* __4__this; // 0x28
+		::System::Action_1<::KDMOBLCANOJ*>* __9__1; // 0x10
+		::MoleMole::UIActivityHotPotLevelEndPopWindowController* __4__this; // 0x18
+		::BHLCPIMJBHJ* model; // 0x20
+		::DEEBKGGBPBD* curLevelConfig; // 0x28
 		::System::Int32 generalLevelID; // 0x30
 		::System::Int32 rankID; // 0x34
 
@@ -36,9 +36,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYHOTPOTLEVELENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS6_0__ONUIOPEN_B__0_OFFSET))(this);
 		}
 
-		::System::Void _OnUIOpen_b__1(::OPCGCFHAMIP* rsp)
+		::System::Void _OnUIOpen_b__1(::KDMOBLCANOJ* rsp)
 		{
-			return ((::System::Void(*)(::PVOID, ::OPCGCFHAMIP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYHOTPOTLEVELENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS6_0__ONUIOPEN_B__1_OFFSET))(this, rsp);
+			return ((::System::Void(*)(::PVOID, ::KDMOBLCANOJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYHOTPOTLEVELENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS6_0__ONUIOPEN_B__1_OFFSET))(this, rsp);
 		}
 	};
 }

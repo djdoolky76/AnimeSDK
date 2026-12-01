@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIChatPlusTimeLinePageController; }
 
-#define MOLEMOLE_UICHATPLUSTIMELINEPAGECONTROLLER___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17056040)
-#define MOLEMOLE_UICHATPLUSTIMELINEPAGECONTROLLER___C__DISPLAYCLASS49_0__PLAYCHATPLUSDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0x17056050)
+#define MOLEMOLE_UICHATPLUSTIMELINEPAGECONTROLLER___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19673AB0)
+#define MOLEMOLE_UICHATPLUSTIMELINEPAGECONTROLLER___C__DISPLAYCLASS49_0__PLAYCHATPLUSDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0x19673AC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIChatPlusTimeLinePageController___c__DisplayClass49_0_TypeDefinitionIndex = 42314;
+	inline static constexpr unsigned int UIChatPlusTimeLinePageController___c__DisplayClass49_0_TypeDefinitionIndex = 68512;
 
 	class UIChatPlusTimeLinePageController___c__DisplayClass49_0 : public ::System::Object
 	{

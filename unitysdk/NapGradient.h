@@ -13,55 +13,55 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define NAPGRADIENT_EVALUATE_OFFSET UNITYSDK_OFFSET(0x15F4D050)
-#define NAPGRADIENT_GET_HDR_OFFSET UNITYSDK_OFFSET(0x15F4D030)
-#define NAPGRADIENT_RENDER_OFFSET UNITYSDK_OFFSET(0x15F4D7E0)
-#define NAPGRADIENT_SET_HDR_OFFSET UNITYSDK_OFFSET(0x15F4D040)
-#define NAPGRADIENT_VALIDATION_OFFSET UNITYSDK_OFFSET(0x15F4D730)
-#define NAPGRADIENT__CCTOR_OFFSET UNITYSDK_OFFSET(0x15F4E760)
-#define NAPGRADIENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x15F4E620)
-#define NAPGRADIENT__CTOR_OFFSET UNITYSDK_OFFSET(0x15F4E220)
+#define NAPGRADIENT_EVALUATE_OFFSET UNITYSDK_OFFSET(0x11F6CEE0)
+#define NAPGRADIENT_GET_HDR_OFFSET UNITYSDK_OFFSET(0x11F6CEC0)
+#define NAPGRADIENT_RENDER_OFFSET UNITYSDK_OFFSET(0x11F6D670)
+#define NAPGRADIENT_SET_HDR_OFFSET UNITYSDK_OFFSET(0x11F6CED0)
+#define NAPGRADIENT_VALIDATION_OFFSET UNITYSDK_OFFSET(0x11F6D5C0)
+#define NAPGRADIENT__CCTOR_OFFSET UNITYSDK_OFFSET(0x11F6E5F0)
+#define NAPGRADIENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x11F6E4B0)
+#define NAPGRADIENT__CTOR_OFFSET UNITYSDK_OFFSET(0x11F6E0B0)
 
-inline static constexpr unsigned int NapGradient_TypeDefinitionIndex = 66519;
+inline static constexpr unsigned int NapGradient_TypeDefinitionIndex = 60179;
 
 class NapGradient : public ::System::Object
 {
 public:
 	static ::Il2CppArray<::UnityEngine::Vector4>** StaticGet_alphas()
 	{
-		return (::Il2CppArray<::UnityEngine::Vector4>**)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x3F820);
+		return (::Il2CppArray<::UnityEngine::Vector4>**)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x42A50);
 	}
 	static ::Il2CppArray<::UnityEngine::Vector4>** StaticGet_colors()
 	{
-		return (::Il2CppArray<::UnityEngine::Vector4>**)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x3F828);
+		return (::Il2CppArray<::UnityEngine::Vector4>**)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x42A58);
 	}
 	static ::System::Int32* StaticGet__ColorKeyCount()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0xEAC0);
-	}
-	static ::System::Int32* StaticGet__Offset()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0xEAC4);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x102D0);
 	}
 	static ::System::Int32* StaticGet__Mode()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0xEAC8);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x102D4);
 	}
-	static ::System::Int32* StaticGet__Scale()
+	static ::System::Int32* StaticGet__Offset()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0xEACC);
-	}
-	static ::System::Int32* StaticGet__AlphaKeys()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0xEAD0);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x102D8);
 	}
 	static ::System::Int32* StaticGet__ColorKeys()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0xEAD4);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x102DC);
 	}
 	static ::System::Int32* StaticGet__AlphaKeyCount()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0xEAD8);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x102E0);
+	}
+	static ::System::Int32* StaticGet__Scale()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x102E4);
+	}
+	static ::System::Int32* StaticGet__AlphaKeys()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGradient_TypeDefinitionIndex)->GetStaticField(0x102E8);
 	}
 	::System::Collections::Generic::List_1<::NapGradientColorKey>* colorKeys; // 0x10
 	::System::Collections::Generic::List_1<::NapGradientAlphaKey>* alphaKeys; // 0x18

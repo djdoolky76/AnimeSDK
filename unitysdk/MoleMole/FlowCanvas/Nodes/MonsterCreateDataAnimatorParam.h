@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int MonsterCreateDataAnimatorParam_TypeDefinitionIndex = 67308;
+	inline static constexpr unsigned int MonsterCreateDataAnimatorParam_TypeDefinitionIndex = 73141;
 
 	struct alignas(8) MonsterCreateDataAnimatorParam
 	{

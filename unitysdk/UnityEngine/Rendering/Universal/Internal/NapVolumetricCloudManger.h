@@ -10,35 +10,35 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 namespace UnityEngine::Rendering::Universal { class VolumetricCloudConfig; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER_BLITVOLUMETRICCLOUD_OFFSET UNITYSDK_OFFSET(0x1C877590)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER_DRAWFALLBACKCLOUD_OFFSET UNITYSDK_OFFSET(0x1C877950)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1C8774A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER_RENDERVOLUMETRICRT_OFFSET UNITYSDK_OFFSET(0x1C877D40)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C87A330)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C877580)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER_BLITVOLUMETRICCLOUD_OFFSET UNITYSDK_OFFSET(0x1DC63300)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER_DRAWFALLBACKCLOUD_OFFSET UNITYSDK_OFFSET(0x1DC636C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1DC63210)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER_RENDERVOLUMETRICRT_OFFSET UNITYSDK_OFFSET(0x1DC63AB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DC660A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPVOLUMETRICCLOUDMANGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC632F0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int NapVolumetricCloudManger_TypeDefinitionIndex = 27390;
+	inline static constexpr unsigned int NapVolumetricCloudManger_TypeDefinitionIndex = 27392;
 
 	class NapVolumetricCloudManger : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Int32>** StaticGet_s_pattern_array0()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapVolumetricCloudManger_TypeDefinitionIndex)->GetStaticField(0x24BE0);
-		}
-		static ::UnityEngine::Rendering::Universal::Internal::NapVolumetricCloudManger** StaticGet_m_Instance()
-		{
-			return (::UnityEngine::Rendering::Universal::Internal::NapVolumetricCloudManger**)Il2CppClass::FromTypeDefinitionIndex(NapVolumetricCloudManger_TypeDefinitionIndex)->GetStaticField(0x24BE8);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapVolumetricCloudManger_TypeDefinitionIndex)->GetStaticField(0x25FC0);
 		}
 		static ::Il2CppArray<::System::Int32>** StaticGet_s_pattern_array1()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapVolumetricCloudManger_TypeDefinitionIndex)->GetStaticField(0x24BF0);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapVolumetricCloudManger_TypeDefinitionIndex)->GetStaticField(0x25FC8);
+		}
+		static ::UnityEngine::Rendering::Universal::Internal::NapVolumetricCloudManger** StaticGet_m_Instance()
+		{
+			return (::UnityEngine::Rendering::Universal::Internal::NapVolumetricCloudManger**)Il2CppClass::FromTypeDefinitionIndex(NapVolumetricCloudManger_TypeDefinitionIndex)->GetStaticField(0x25FD0);
 		}
 		::UnityEngine::Vector2Int targetRes; // 0x10
-		::UnityEngine::Vector2Int traceRes; // 0x18
-		::UnityEngine::Vector2Int ResScaled; // 0x20
+		::UnityEngine::Vector2Int ResScaled; // 0x18
+		::UnityEngine::Vector2Int traceRes; // 0x20
 
 		::System::Void _ctor()
 		{

@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AggregateObject_1_ComponentDependencyBuilder_SubsequentAccessor_TypeDefinitionIndex = 8858;
+	inline static constexpr unsigned int AggregateObject_1_ComponentDependencyBuilder_SubsequentAccessor_TypeDefinitionIndex = 8854;
 
 	template <typename T>
 	struct alignas(8) AggregateObject_1_ComponentDependencyBuilder_SubsequentAccessor

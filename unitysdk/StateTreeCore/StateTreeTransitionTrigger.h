@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeTransitionTrigger_TypeDefinitionIndex = 31122;
+	inline static constexpr unsigned int StateTreeTransitionTrigger_TypeDefinitionIndex = 32031;
 
 	enum class StateTreeTransitionTrigger : ::System::Byte
 	{

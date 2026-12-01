@@ -4,7 +4,7 @@
 
 namespace MoleMole::Vehicle
 {
-	inline static constexpr unsigned int VehicleSensorOutline_TypeDefinitionIndex = 77368;
+	inline static constexpr unsigned int VehicleSensorOutline_TypeDefinitionIndex = 84204;
 
 	struct alignas(4) VehicleSensorOutline
 	{

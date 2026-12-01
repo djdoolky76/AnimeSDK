@@ -4,11 +4,11 @@
 
 namespace NAPScrollView::DataStruct { class LegacyScrollViewAdapter; }
 
-#define NAPSCROLLVIEW_DATASTRUCT_LEGACYSCROLLVIEWPLUGINHOST__CTOR_OFFSET UNITYSDK_OFFSET(0x11579670)
+#define NAPSCROLLVIEW_DATASTRUCT_LEGACYSCROLLVIEWPLUGINHOST__CTOR_OFFSET UNITYSDK_OFFSET(0xF06D500)
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int LegacyScrollViewPluginHost_TypeDefinitionIndex = 39657;
+	inline static constexpr unsigned int LegacyScrollViewPluginHost_TypeDefinitionIndex = 45884;
 
 	class LegacyScrollViewPluginHost : public ::System::Object
 	{

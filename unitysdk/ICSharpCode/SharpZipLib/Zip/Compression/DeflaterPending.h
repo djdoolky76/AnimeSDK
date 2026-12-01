@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ICSharpCode/SharpZipLib/Zip/Compression/PendingBuffer.h"
 
-#define ICSHARPCODE_SHARPZIPLIB_ZIP_COMPRESSION_DEFLATERPENDING__CTOR_OFFSET UNITYSDK_OFFSET(0x2005E970)
+#define ICSHARPCODE_SHARPZIPLIB_ZIP_COMPRESSION_DEFLATERPENDING__CTOR_OFFSET UNITYSDK_OFFSET(0x217D8E00)
 
 namespace ICSharpCode::SharpZipLib::Zip::Compression
 {
-	inline static constexpr unsigned int DeflaterPending_TypeDefinitionIndex = 6843;
+	inline static constexpr unsigned int DeflaterPending_TypeDefinitionIndex = 6846;
 
 	class DeflaterPending : public ::ICSharpCode::SharpZipLib::Zip::Compression::PendingBuffer
 	{

@@ -7,12 +7,12 @@ namespace Spine { class Event; }
 namespace Spine { class Skeleton; }
 namespace Spine { template <typename T> class ExposedList_1; }
 
-#define SPINE_SLIDERMIXTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x1FF0A4B0)
-#define SPINE_SLIDERMIXTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF0A410)
+#define SPINE_SLIDERMIXTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x2167B810)
+#define SPINE_SLIDERMIXTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x2167B770)
 
 namespace Spine
 {
-	inline static constexpr unsigned int SliderMixTimeline_TypeDefinitionIndex = 32943;
+	inline static constexpr unsigned int SliderMixTimeline_TypeDefinitionIndex = 33851;
 
 	class SliderMixTimeline : public ::Spine::ConstraintTimeline1
 	{

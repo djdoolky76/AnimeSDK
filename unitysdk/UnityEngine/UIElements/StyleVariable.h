@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace UnityEngine::UIElements { class StyleSheet; }
 
-#define UNITYENGINE_UIELEMENTS_STYLEVARIABLE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x8BC1D0)
+#define UNITYENGINE_UIELEMENTS_STYLEVARIABLE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x939370)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int StyleVariable_TypeDefinitionIndex = 27628;
+	inline static constexpr unsigned int StyleVariable_TypeDefinitionIndex = 28522;
 
 	struct alignas(8) StyleVariable
 	{

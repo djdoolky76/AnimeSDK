@@ -1,0 +1,78 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IINNDLHGEAO.h"
+
+class EBCLJGKEICM;
+class JCDKDPFBJEG;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+namespace MoleMole { class UIGeneralNewHintWidgetController; }
+template <typename T> class DKHLMKMHCDN_1;
+
+#define PDLBOBGJOAN_KHHNIKGIEAH_BHBIEEIHOPF_OFFSET UNITYSDK_OFFSET(0x1CF18380)
+#define PDLBOBGJOAN_KHHNIKGIEAH_EMKCEGCNOMN_OFFSET UNITYSDK_OFFSET(0x1CF183B0)
+#define PDLBOBGJOAN_KHHNIKGIEAH_GIOAEPOKMHL_OFFSET UNITYSDK_OFFSET(0x1CF183A0)
+#define PDLBOBGJOAN_KHHNIKGIEAH_HGECHAGOGJA_OFFSET UNITYSDK_OFFSET(0x1CF183D0)
+#define PDLBOBGJOAN_KHHNIKGIEAH_KPKBGCJHEOB_OFFSET UNITYSDK_OFFSET(0x1CF183C0)
+#define PDLBOBGJOAN_KHHNIKGIEAH_LNIBOKMGPHN_OFFSET UNITYSDK_OFFSET(0x1CF18390)
+#define PDLBOBGJOAN_KHHNIKGIEAH_PBHNDPLMOKE_OFFSET UNITYSDK_OFFSET(0x1CF18140)
+#define PDLBOBGJOAN_KHHNIKGIEAH_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x1CF17F70)
+#define PDLBOBGJOAN_KHHNIKGIEAH__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF182F0)
+
+inline static constexpr unsigned int PDLBOBGJOAN_KHHNIKGIEAH_TypeDefinitionIndex = 42491;
+
+class PDLBOBGJOAN_KHHNIKGIEAH : public ::IINNDLHGEAO
+{
+public:
+	// static const ::System::String* NILPLHOIKJH; // 0x0
+	// static const ::System::String* PPMKPJDJJED; // 0x0
+	// static const ::System::String* APFFFGLPLGL; // 0x0
+	::JCDKDPFBJEG* _DBELCPKMMOJ_k__BackingField; // 0x28
+	::DKHLMKMHCDN_1<::MoleMole::UIGeneralNewHintWidgetController*>* _HONDAOFLHKH_k__BackingField; // 0x30
+	::EBCLJGKEICM* _NAGMBKKLNJD_k__BackingField; // 0x38
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PDLBOBGJOAN_KHHNIKGIEAH__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + PDLBOBGJOAN_KHHNIKGIEAH_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::System::Void PBHNDPLMOKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PDLBOBGJOAN_KHHNIKGIEAH_PBHNDPLMOKE_OFFSET))(this);
+	}
+
+	::DKHLMKMHCDN_1<::MoleMole::UIGeneralNewHintWidgetController*>* BHBIEEIHOPF()
+	{
+		return ((::DKHLMKMHCDN_1<::MoleMole::UIGeneralNewHintWidgetController*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PDLBOBGJOAN_KHHNIKGIEAH_BHBIEEIHOPF_OFFSET))(this);
+	}
+
+	::JCDKDPFBJEG* LNIBOKMGPHN()
+	{
+		return ((::JCDKDPFBJEG*(*)(::PVOID))((::PBYTE)hIl2Cpp + PDLBOBGJOAN_KHHNIKGIEAH_LNIBOKMGPHN_OFFSET))(this);
+	}
+
+	::System::Void GIOAEPOKMHL(::DKHLMKMHCDN_1<::MoleMole::UIGeneralNewHintWidgetController*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKHLMKMHCDN_1<::MoleMole::UIGeneralNewHintWidgetController*>*))((::PBYTE)hIl2Cpp + PDLBOBGJOAN_KHHNIKGIEAH_GIOAEPOKMHL_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::EBCLJGKEICM* EMKCEGCNOMN()
+	{
+		return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + PDLBOBGJOAN_KHHNIKGIEAH_EMKCEGCNOMN_OFFSET))(this);
+	}
+
+	::System::Void KPKBGCJHEOB(::EBCLJGKEICM* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EBCLJGKEICM*))((::PBYTE)hIl2Cpp + PDLBOBGJOAN_KHHNIKGIEAH_KPKBGCJHEOB_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void HGECHAGOGJA(::JCDKDPFBJEG* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::JCDKDPFBJEG*))((::PBYTE)hIl2Cpp + PDLBOBGJOAN_KHHNIKGIEAH_HGECHAGOGJA_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

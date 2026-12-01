@@ -5,7 +5,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystem_PlaybackState_Collision_TypeDefinitionIndex = 7730;
+	inline static constexpr unsigned int ParticleSystem_PlaybackState_Collision_TypeDefinitionIndex = 7737;
 
 	struct alignas(4) ParticleSystem_PlaybackState_Collision
 	{

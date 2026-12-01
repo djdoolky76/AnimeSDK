@@ -3,15 +3,15 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EArcanaType_TypeDefinitionIndex = 11198;
+	inline static constexpr unsigned int EArcanaType_TypeDefinitionIndex = 9273;
 
 	enum class EArcanaType : ::System::Int16
 	{
-		LiChang = 4,
-		EnumCount = 5,
-		HuoQiu = 2,
-		Invalid = 0,
-		Dun = 1,
 		FanJi = 3,
+		Invalid = 0,
+		HuoQiu = 2,
+		EnumCount = 5,
+		LiChang = 4,
+		Dun = 1,
 	};
 }

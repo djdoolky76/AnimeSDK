@@ -4,12 +4,12 @@
 
 namespace UnityEngine::UI::Extension { class UITableViewCell; }
 
-#define UNITYENGINE_UI_EXTENSION_UITABLEVIEW___C__DISPLAYCLASS79_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D64ACD0)
-#define UNITYENGINE_UI_EXTENSION_UITABLEVIEW___C__DISPLAYCLASS79_0__GETCELLAT_B__0_OFFSET UNITYSDK_OFFSET(0x1D64ACE0)
+#define UNITYENGINE_UI_EXTENSION_UITABLEVIEW___C__DISPLAYCLASS79_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16630E30)
+#define UNITYENGINE_UI_EXTENSION_UITABLEVIEW___C__DISPLAYCLASS79_0__GETCELLAT_B__0_OFFSET UNITYSDK_OFFSET(0x16630E40)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITableView___c__DisplayClass79_0_TypeDefinitionIndex = 79712;
+	inline static constexpr unsigned int UITableView___c__DisplayClass79_0_TypeDefinitionIndex = 79597;
 
 	class UITableView___c__DisplayClass79_0 : public ::System::Object
 	{

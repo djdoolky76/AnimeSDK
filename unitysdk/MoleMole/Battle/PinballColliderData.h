@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int PinballColliderData_TypeDefinitionIndex = 88720;
+	inline static constexpr unsigned int PinballColliderData_TypeDefinitionIndex = 61887;
 
 	struct alignas(8) PinballColliderData
 	{

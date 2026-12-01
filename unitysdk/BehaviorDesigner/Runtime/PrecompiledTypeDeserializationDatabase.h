@@ -7,25 +7,25 @@ namespace BehaviorDesigner::Runtime { class PrecompiledTypeDeserializer; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BEHAVIORDESIGNER_RUNTIME_PRECOMPILEDTYPEDESERIALIZATIONDATABASE_GET_INITIALIZER_OFFSET UNITYSDK_OFFSET(0x1F995230)
-#define BEHAVIORDESIGNER_RUNTIME_PRECOMPILEDTYPEDESERIALIZATIONDATABASE_QUERYTYPEDESERIALIZER_OFFSET UNITYSDK_OFFSET(0x1F9952E0)
-#define BEHAVIORDESIGNER_RUNTIME_PRECOMPILEDTYPEDESERIALIZATIONDATABASE_SET_INITIALIZER_OFFSET UNITYSDK_OFFSET(0x1F995240)
-#define BEHAVIORDESIGNER_RUNTIME_PRECOMPILEDTYPEDESERIALIZATIONDATABASE_WARMUP_OFFSET UNITYSDK_OFFSET(0x1F995250)
+#define BEHAVIORDESIGNER_RUNTIME_PRECOMPILEDTYPEDESERIALIZATIONDATABASE_GET_INITIALIZER_OFFSET UNITYSDK_OFFSET(0x21112730)
+#define BEHAVIORDESIGNER_RUNTIME_PRECOMPILEDTYPEDESERIALIZATIONDATABASE_QUERYTYPEDESERIALIZER_OFFSET UNITYSDK_OFFSET(0x211127E0)
+#define BEHAVIORDESIGNER_RUNTIME_PRECOMPILEDTYPEDESERIALIZATIONDATABASE_SET_INITIALIZER_OFFSET UNITYSDK_OFFSET(0x21112740)
+#define BEHAVIORDESIGNER_RUNTIME_PRECOMPILEDTYPEDESERIALIZATIONDATABASE_WARMUP_OFFSET UNITYSDK_OFFSET(0x21112750)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int PrecompiledTypeDeserializationDatabase_TypeDefinitionIndex = 33443;
+	inline static constexpr unsigned int PrecompiledTypeDeserializationDatabase_TypeDefinitionIndex = 34351;
 
 	class PrecompiledTypeDeserializationDatabase : public ::System::Object
 	{
 	public:
-		static ::BehaviorDesigner::Runtime::PrecompiledTypeDeserializationDatabase_DatabaseInitializer** StaticGet__Initializer_k__BackingField()
-		{
-			return (::BehaviorDesigner::Runtime::PrecompiledTypeDeserializationDatabase_DatabaseInitializer**)Il2CppClass::FromTypeDefinitionIndex(PrecompiledTypeDeserializationDatabase_TypeDefinitionIndex)->GetStaticField(0x29E70);
-		}
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::BehaviorDesigner::Runtime::PrecompiledTypeDeserializer*>** StaticGet__typeDeserializers()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::BehaviorDesigner::Runtime::PrecompiledTypeDeserializer*>**)Il2CppClass::FromTypeDefinitionIndex(PrecompiledTypeDeserializationDatabase_TypeDefinitionIndex)->GetStaticField(0x29E78);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::BehaviorDesigner::Runtime::PrecompiledTypeDeserializer*>**)Il2CppClass::FromTypeDefinitionIndex(PrecompiledTypeDeserializationDatabase_TypeDefinitionIndex)->GetStaticField(0x2B260);
+		}
+		static ::BehaviorDesigner::Runtime::PrecompiledTypeDeserializationDatabase_DatabaseInitializer** StaticGet__Initializer_k__BackingField()
+		{
+			return (::BehaviorDesigner::Runtime::PrecompiledTypeDeserializationDatabase_DatabaseInitializer**)Il2CppClass::FromTypeDefinitionIndex(PrecompiledTypeDeserializationDatabase_TypeDefinitionIndex)->GetStaticField(0x2B268);
 		}
 
 		static ::BehaviorDesigner::Runtime::PrecompiledTypeDeserializationDatabase_DatabaseInitializer* get_Initializer()

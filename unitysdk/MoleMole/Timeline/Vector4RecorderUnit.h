@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_TIMELINE_VECTOR4RECORDERUNIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF32520)
+#define MOLEMOLE_TIMELINE_VECTOR4RECORDERUNIT__CTOR_OFFSET UNITYSDK_OFFSET(0x2169FE20)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int Vector4RecorderUnit_TypeDefinitionIndex = 32265;
+	inline static constexpr unsigned int Vector4RecorderUnit_TypeDefinitionIndex = 33173;
 
 	class Vector4RecorderUnit : public ::MoleMole::Timeline::RecorderUnit
 	{

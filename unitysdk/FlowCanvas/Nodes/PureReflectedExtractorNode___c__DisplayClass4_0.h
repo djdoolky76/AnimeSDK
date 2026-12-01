@@ -5,18 +5,18 @@
 namespace FlowCanvas::Nodes { class PureReflectedExtractorNode; }
 namespace System::Reflection { class MethodInfo; }
 
-#define FLOWCANVAS_NODES_PUREREFLECTEDEXTRACTORNODE___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF87DE0)
-#define FLOWCANVAS_NODES_PUREREFLECTEDEXTRACTORNODE___C__DISPLAYCLASS4_0__GETPORTHANDLER_B__0_OFFSET UNITYSDK_OFFSET(0x1EF87DF0)
+#define FLOWCANVAS_NODES_PUREREFLECTEDEXTRACTORNODE___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x206283C0)
+#define FLOWCANVAS_NODES_PUREREFLECTEDEXTRACTORNODE___C__DISPLAYCLASS4_0__GETPORTHANDLER_B__0_OFFSET UNITYSDK_OFFSET(0x206283D0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int PureReflectedExtractorNode___c__DisplayClass4_0_TypeDefinitionIndex = 29451;
+	inline static constexpr unsigned int PureReflectedExtractorNode___c__DisplayClass4_0_TypeDefinitionIndex = 30357;
 
 	class PureReflectedExtractorNode___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::System::Reflection::MethodInfo* info; // 0x10
-		::FlowCanvas::Nodes::PureReflectedExtractorNode* __4__this; // 0x18
+		::FlowCanvas::Nodes::PureReflectedExtractorNode* __4__this; // 0x10
+		::System::Reflection::MethodInfo* info; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_RealNameActionParam_TypeDefinitionIndex = 20497;
+	inline static constexpr unsigned int PluginUIConstants_RealNameActionParam_TypeDefinitionIndex = 21099;
 
 	class PluginUIConstants_RealNameActionParam : public ::System::Object
 	{

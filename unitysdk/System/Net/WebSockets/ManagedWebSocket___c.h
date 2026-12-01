@@ -7,14 +7,14 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Threading { class TimerCallback; }
 namespace System::Threading::Tasks { class Task; }
 
-#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5146E0)
-#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E514720)
-#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__RECEIVEASYNCPRIVATE_B__60_0_OFFSET UNITYSDK_OFFSET(0x1E514B70)
-#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__SENDFRAMEFALLBACKASYNC_B__55_0_OFFSET UNITYSDK_OFFSET(0x1E514AE0)
-#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__SENDFRAMELOCKACQUIREDNONCANCELABLEASYNC_B__54_0_OFFSET UNITYSDK_OFFSET(0x1E5148B0)
-#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__SENDKEEPALIVEFRAMEASYNC_B__57_0_OFFSET UNITYSDK_OFFSET(0x1E514B40)
-#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C___CTOR_B__37_0_OFFSET UNITYSDK_OFFSET(0x1E514730)
-#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C___CTOR_B__37_1_OFFSET UNITYSDK_OFFSET(0x1E514850)
+#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBDDBC0)
+#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBDDC00)
+#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__RECEIVEASYNCPRIVATE_B__60_0_OFFSET UNITYSDK_OFFSET(0x1FBDE040)
+#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__SENDFRAMEFALLBACKASYNC_B__55_0_OFFSET UNITYSDK_OFFSET(0x1FBDDFB0)
+#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__SENDFRAMELOCKACQUIREDNONCANCELABLEASYNC_B__54_0_OFFSET UNITYSDK_OFFSET(0x1FBDDD80)
+#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C__SENDKEEPALIVEFRAMEASYNC_B__57_0_OFFSET UNITYSDK_OFFSET(0x1FBDE010)
+#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C___CTOR_B__37_0_OFFSET UNITYSDK_OFFSET(0x1FBDDC10)
+#define SYSTEM_NET_WEBSOCKETS_MANAGEDWEBSOCKET___C___CTOR_B__37_1_OFFSET UNITYSDK_OFFSET(0x1FBDDD20)
 
 namespace System::Net::WebSockets
 {
@@ -23,31 +23,31 @@ namespace System::Net::WebSockets
 	class ManagedWebSocket___c : public ::System::Object
 	{
 	public:
+		static ::System::Action_1<::System::Threading::Tasks::Task*>** StaticGet___9__57_0()
+		{
+			return (::System::Action_1<::System::Threading::Tasks::Task*>**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x25E0);
+		}
+		static ::System::Action_1<::System::Object*>** StaticGet___9__37_0()
+		{
+			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x25E8);
+		}
 		static ::System::Threading::TimerCallback** StaticGet___9__37_1()
 		{
-			return (::System::Threading::TimerCallback**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x25E0);
-		}
-		static ::System::Action_2<::System::Threading::Tasks::Task*, ::System::Object*>** StaticGet___9__54_0()
-		{
-			return (::System::Action_2<::System::Threading::Tasks::Task*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x25E8);
-		}
-		static ::System::Action_1<::System::Object*>** StaticGet___9__55_0()
-		{
-			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x25F0);
-		}
-		static ::System::Action_1<::System::Object*>** StaticGet___9__60_0()
-		{
-			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x25F8);
+			return (::System::Threading::TimerCallback**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x25F0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x2600);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x25F8);
 		}
-		static ::System::Action_1<::System::Threading::Tasks::Task*>** StaticGet___9__57_0()
+		static ::System::Action_2<::System::Threading::Tasks::Task*, ::System::Object*>** StaticGet___9__54_0()
 		{
-			return (::System::Action_1<::System::Threading::Tasks::Task*>**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x2608);
+			return (::System::Action_2<::System::Threading::Tasks::Task*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x2600);
 		}
-		static ::System::Action_1<::System::Object*>** StaticGet___9__37_0()
+		static ::System::Action_1<::System::Object*>** StaticGet___9__60_0()
+		{
+			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x2608);
+		}
+		static ::System::Action_1<::System::Object*>** StaticGet___9__55_0()
 		{
 			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ManagedWebSocket___c_TypeDefinitionIndex)->GetStaticField(0x2610);
 		}

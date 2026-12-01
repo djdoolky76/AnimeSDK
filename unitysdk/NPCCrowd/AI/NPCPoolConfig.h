@@ -6,11 +6,11 @@
 namespace NPCCrowd::AI { class CrowdConditionBase; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_NPCPOOLCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xE77F930)
+#define NPCCROWD_AI_NPCPOOLCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11F507D0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int NPCPoolConfig_TypeDefinitionIndex = 51321;
+	inline static constexpr unsigned int NPCPoolConfig_TypeDefinitionIndex = 47562;
 
 	class NPCPoolConfig : public ::System::Object
 	{

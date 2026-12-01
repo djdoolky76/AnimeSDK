@@ -11,14 +11,15 @@
 namespace StateTreeCore { class StateTreeLinker; }
 namespace UnrealTypes { class Struct; }
 
-#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK_ENTERSTATE_OFFSET UNITYSDK_OFFSET(0x1378D760)
-#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK_GETINSTANCEDATATYPE_OFFSET UNITYSDK_OFFSET(0x1378D660)
-#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK_LINK_OFFSET UNITYSDK_OFFSET(0x1378D410)
-#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK__CTOR_OFFSET UNITYSDK_OFFSET(0x1378D8F0)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK_ENTERSTATE_OFFSET UNITYSDK_OFFSET(0x152519C0)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK_EXITSTATE_OFFSET UNITYSDK_OFFSET(0x15251B50)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK_GETINSTANCEDATATYPE_OFFSET UNITYSDK_OFFSET(0x152518C0)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK_LINK_OFFSET UNITYSDK_OFFSET(0x152515F0)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK__CTOR_OFFSET UNITYSDK_OFFSET(0x15252030)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int VirtualProxy_WaitingSlotFindTask_TypeDefinitionIndex = 82903;
+	inline static constexpr unsigned int VirtualProxy_WaitingSlotFindTask_TypeDefinitionIndex = 39818;
 
 	class VirtualProxy_WaitingSlotFindTask : public ::NPCCrowd::Ability::VirtualProxy_StateTreeCrowdTaskBase
 	{
@@ -41,6 +42,11 @@ namespace NPCCrowd::Ability
 		::StateTreeCore::StateTreeRunStatus EnterState(::UnrealTypes::FReadOnlyStructView& self, ::StateTreeCore::StateTreeExecutionContext& context, ::StateTreeCore::StateTreeTransitionResult& transition)
 		{
 			return ((::StateTreeCore::StateTreeRunStatus(*)(::PVOID, ::UnrealTypes::FReadOnlyStructView&, ::StateTreeCore::StateTreeExecutionContext&, ::StateTreeCore::StateTreeTransitionResult&))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK_ENTERSTATE_OFFSET))(this, self, context, transition);
+		}
+
+		::System::Void ExitState(::UnrealTypes::FReadOnlyStructView& self, ::StateTreeCore::StateTreeExecutionContext& context, ::StateTreeCore::StateTreeTransitionResult& transition)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnrealTypes::FReadOnlyStructView&, ::StateTreeCore::StateTreeExecutionContext&, ::StateTreeCore::StateTreeTransitionResult&))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTFINDTASK_EXITSTATE_OFFSET))(this, self, context, transition);
 		}
 	};
 }

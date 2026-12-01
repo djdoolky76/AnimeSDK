@@ -1,24 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/ScrollViewItemWidgetController.h"
-#include "unitysdk/LIBOIKJGAIH.h"
+#include "unitysdk/GFFJFFCMDGN.h"
 
-class BBKHALGJDJO;
+class LKLOEMIKCGA;
 namespace MoleMole { class UIControlReference; }
 namespace MoleMole { class UIRABBossRewardRowWidgetController_Data; }
 namespace System { class Object; }
 
-#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_OGMPOGIHBIK_OFFSET UNITYSDK_OFFSET(0x1907B2C0)
-#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1907AE90)
-#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1907AF30)
-#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_PDKCHDBODJB_OFFSET UNITYSDK_OFFSET(0x1907AFF0)
-#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1907B170)
-#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1907B180)
-#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1907B220)
+#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x1A1A2010)
+#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_KIEMPAOPOEL_OFFSET UNITYSDK_OFFSET(0x1A1A1D40)
+#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1A1A1BE0)
+#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1A1A1C80)
+#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1A1EC0)
+#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1A1A1ED0)
+#define MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1A1A1F70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABBossRewardRowWidgetController_TypeDefinitionIndex = 75226;
+	inline static constexpr unsigned int UIRABBossRewardRowWidgetController_TypeDefinitionIndex = 82591;
 
 	class UIRABBossRewardRowWidgetController : public ::MoleMole::ScrollViewItemWidgetController
 	{
@@ -28,9 +28,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnCreateViewModel(::LIBOIKJGAIH& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
 		{
-			return ((::System::Void(*)(::PVOID, ::LIBOIKJGAIH&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
 		}
 
 		::System::Void OnScrollItemUpdate(::System::Int32 index, ::System::Object* data, ::System::Boolean init)
@@ -38,9 +38,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET))(this, index, data, init);
 		}
 
-		::System::Void __base_OnCreateViewModel(::LIBOIKJGAIH& P0, ::MoleMole::UIControlReference* P1)
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::LIBOIKJGAIH&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
 		}
 
 		::System::Void __base_OnScrollItemUpdate(::System::Int32 P0, ::System::Object* P1, ::System::Boolean P2)
@@ -48,14 +48,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET))(this, P0, P1, P2);
 		}
 
-		::System::Void PDKCHDBODJB(::MoleMole::UIRABBossRewardRowWidgetController_Data* LJBPECKCCEA)
+		::LKLOEMIKCGA* ALEDLFCFHEK()
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::UIRABBossRewardRowWidgetController_Data*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_PDKCHDBODJB_OFFSET))(this, LJBPECKCCEA);
+			return ((::LKLOEMIKCGA*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET))(this);
 		}
 
-		::BBKHALGJDJO* OGMPOGIHBIK()
+		::System::Void KIEMPAOPOEL(::MoleMole::UIRABBossRewardRowWidgetController_Data* PHHDCIKMJBO)
 		{
-			return ((::BBKHALGJDJO*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_OGMPOGIHBIK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIRABBossRewardRowWidgetController_Data*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABBOSSREWARDROWWIDGETCONTROLLER_KIEMPAOPOEL_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

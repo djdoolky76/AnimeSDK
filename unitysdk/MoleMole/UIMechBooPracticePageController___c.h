@@ -6,29 +6,29 @@ namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIMECHBOOPRACTICEPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14C9F8C0)
-#define MOLEMOLE_UIMECHBOOPRACTICEPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x14C9F900)
-#define MOLEMOLE_UIMECHBOOPRACTICEPAGECONTROLLER___C__ONUIOPEN_B__6_0_OFFSET UNITYSDK_OFFSET(0x14C9F910)
-#define MOLEMOLE_UIMECHBOOPRACTICEPAGECONTROLLER___C__ONUIOPEN_B__6_2_OFFSET UNITYSDK_OFFSET(0x14C9F920)
+#define MOLEMOLE_UIMECHBOOPRACTICEPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x157F77A0)
+#define MOLEMOLE_UIMECHBOOPRACTICEPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x157F77E0)
+#define MOLEMOLE_UIMECHBOOPRACTICEPAGECONTROLLER___C__ONUIOPEN_B__6_0_OFFSET UNITYSDK_OFFSET(0x157F77F0)
+#define MOLEMOLE_UIMECHBOOPRACTICEPAGECONTROLLER___C__ONUIOPEN_B__6_2_OFFSET UNITYSDK_OFFSET(0x157F7800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMechBooPracticePageController___c_TypeDefinitionIndex = 62445;
+	inline static constexpr unsigned int UIMechBooPracticePageController___c_TypeDefinitionIndex = 88992;
 
 	class UIMechBooPracticePageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooPracticePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F1E0);
-		}
 		static ::System::Action_1<::UnityEngine::Transform*>** StaticGet___9__6_0()
 		{
-			return (::System::Action_1<::UnityEngine::Transform*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooPracticePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F1E8);
+			return (::System::Action_1<::UnityEngine::Transform*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooPracticePageController___c_TypeDefinitionIndex)->GetStaticField(0x423C0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooPracticePageController___c_TypeDefinitionIndex)->GetStaticField(0x423C8);
 		}
 		static ::System::Action** StaticGet___9__6_2()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooPracticePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F1F0);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooPracticePageController___c_TypeDefinitionIndex)->GetStaticField(0x423D0);
 		}
 
 		static ::System::Void _cctor()

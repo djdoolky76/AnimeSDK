@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CharacterAimSlowType_TypeDefinitionIndex = 53732;
+	inline static constexpr unsigned int CharacterAimSlowType_TypeDefinitionIndex = 41153;
 
 	enum class CharacterAimSlowType : ::System::Int32
 	{
 		Collision = 1,
-		Both = 2,
 		AttachPoint = 0,
+		Both = 2,
 	};
 }

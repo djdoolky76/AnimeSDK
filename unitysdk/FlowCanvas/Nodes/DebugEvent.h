@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FlowCanvas/Nodes/EventNode.h"
 
-#define FLOWCANVAS_NODES_DEBUGEVENT_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1EA56AE0)
-#define FLOWCANVAS_NODES_DEBUGEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA56AF0)
+#define FLOWCANVAS_NODES_DEBUGEVENT_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x201774B0)
+#define FLOWCANVAS_NODES_DEBUGEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x201774C0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int DebugEvent_TypeDefinitionIndex = 29886;
+	inline static constexpr unsigned int DebugEvent_TypeDefinitionIndex = 30068;
 
 	class DebugEvent : public ::FlowCanvas::Nodes::EventNode
 	{

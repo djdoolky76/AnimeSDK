@@ -4,7 +4,7 @@
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int RBDManager_GroupInfo_TypeDefinitionIndex = 26549;
+	inline static constexpr unsigned int RBDManager_GroupInfo_TypeDefinitionIndex = 28251;
 
 	struct alignas(4) RBDManager_GroupInfo
 	{

@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GHCBONEALKD.h"
+#include "unitysdk/ECKCFFFNHAG.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class AnimatorRandomIntConfig; }
@@ -13,28 +13,28 @@ namespace MoleMole { class UIAvatarLightSetting; }
 namespace MoleMole { class UIAvatarSetting; }
 namespace MoleMole { class UIModelBgSetting; }
 
-#define MOLEMOLE_AVATARSHOWSETTING_GETCAMERASETTING_OFFSET UNITYSDK_OFFSET(0x13041E30)
-#define MOLEMOLE_AVATARSHOWSETTING_GETSKINOVERRIDESETTING_OFFSET UNITYSDK_OFFSET(0x13041EF0)
-#define MOLEMOLE_AVATARSHOWSETTING_GET_HASSECONDARYCHARACTER_OFFSET UNITYSDK_OFFSET(0x13041DC0)
-#define MOLEMOLE_AVATARSHOWSETTING_SUPPORTSEDITTARGET_OFFSET UNITYSDK_OFFSET(0x13041DD0)
-#define MOLEMOLE_AVATARSHOWSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x13041D10)
+#define MOLEMOLE_AVATARSHOWSETTING_GETCAMERASETTING_OFFSET UNITYSDK_OFFSET(0x16BCD490)
+#define MOLEMOLE_AVATARSHOWSETTING_GETSKINOVERRIDESETTING_OFFSET UNITYSDK_OFFSET(0x16BCD550)
+#define MOLEMOLE_AVATARSHOWSETTING_GET_HASSECONDARYCHARACTER_OFFSET UNITYSDK_OFFSET(0x16BCD420)
+#define MOLEMOLE_AVATARSHOWSETTING_SUPPORTSEDITTARGET_OFFSET UNITYSDK_OFFSET(0x16BCD430)
+#define MOLEMOLE_AVATARSHOWSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x16BCD370)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AvatarShowSetting_TypeDefinitionIndex = 87944;
+	inline static constexpr unsigned int AvatarShowSetting_TypeDefinitionIndex = 47228;
 
 	class AvatarShowSetting : public ::System::Object
 	{
 	public:
-		::MoleMole::AnimatorRandomIntConfig* AnimatorRandomIntConfigs; // 0x10
+		::MoleMole::UIAvatarAnimatorParamsSetting* AnimatorParamsSetting; // 0x10
 		::MoleMole::UIModelBgSetting* ModelBgSetting; // 0x18
-		::MoleMole::UIAvatarCameraAnimationSetting* AvatarCameraAnimSetting; // 0x20
-		::MoleMole::SkinOverrideShowSettingConfigs* SkinOverrideShowSettingConfigs; // 0x28
-		::MoleMole::UIAvatarCameraSetting* AvatarCameraSetting; // 0x30
-		::MoleMole::UIAvatarAnimatorParamsSetting* AnimatorParamsSetting; // 0x38
-		::MoleMole::SecondaryCharacterShowSetting* SecondaryCharacterShowSetting; // 0x40
-		::MoleMole::UIAvatarLightSetting* AvatarLightSetting; // 0x48
-		::MoleMole::UIAvatarSetting* AvatarSetting; // 0x50
+		::MoleMole::UIAvatarSetting* AvatarSetting; // 0x20
+		::MoleMole::UIAvatarCameraSetting* AvatarCameraSetting; // 0x28
+		::MoleMole::UIAvatarCameraAnimationSetting* AvatarCameraAnimSetting; // 0x30
+		::MoleMole::SecondaryCharacterShowSetting* SecondaryCharacterShowSetting; // 0x38
+		::MoleMole::UIAvatarLightSetting* AvatarLightSetting; // 0x40
+		::MoleMole::SkinOverrideShowSettingConfigs* SkinOverrideShowSettingConfigs; // 0x48
+		::MoleMole::AnimatorRandomIntConfig* AnimatorRandomIntConfigs; // 0x50
 
 		::System::Void _ctor()
 		{
@@ -46,14 +46,14 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AVATARSHOWSETTING_GET_HASSECONDARYCHARACTER_OFFSET))(this);
 		}
 
-		::System::Boolean SupportsEditTarget(::GHCBONEALKD target)
+		::System::Boolean SupportsEditTarget(::ECKCFFFNHAG target)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::GHCBONEALKD))((::PBYTE)hIl2Cpp + MOLEMOLE_AVATARSHOWSETTING_SUPPORTSEDITTARGET_OFFSET))(this, target);
+			return ((::System::Boolean(*)(::PVOID, ::ECKCFFFNHAG))((::PBYTE)hIl2Cpp + MOLEMOLE_AVATARSHOWSETTING_SUPPORTSEDITTARGET_OFFSET))(this, target);
 		}
 
-		::MoleMole::UIAvatarCameraSetting* GetCameraSetting(::GHCBONEALKD target)
+		::MoleMole::UIAvatarCameraSetting* GetCameraSetting(::ECKCFFFNHAG target)
 		{
-			return ((::MoleMole::UIAvatarCameraSetting*(*)(::PVOID, ::GHCBONEALKD))((::PBYTE)hIl2Cpp + MOLEMOLE_AVATARSHOWSETTING_GETCAMERASETTING_OFFSET))(this, target);
+			return ((::MoleMole::UIAvatarCameraSetting*(*)(::PVOID, ::ECKCFFFNHAG))((::PBYTE)hIl2Cpp + MOLEMOLE_AVATARSHOWSETTING_GETCAMERASETTING_OFFSET))(this, target);
 		}
 
 		::MoleMole::AvatarShowSetting* GetSkinOverrideSetting(::System::UInt32 skinID)

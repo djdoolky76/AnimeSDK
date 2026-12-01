@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_IDGENERATOR_IMPL_GENERATE_OFFSET UNITYSDK_OFFSET(0x997D10)
-#define FOUNDATION_IDGENERATOR_IMPL__CTOR_OFFSET UNITYSDK_OFFSET(0x93E140)
+#define FOUNDATION_IDGENERATOR_IMPL_GENERATE_OFFSET UNITYSDK_OFFSET(0xA1CE70)
+#define FOUNDATION_IDGENERATOR_IMPL__CTOR_OFFSET UNITYSDK_OFFSET(0x9BFC00)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IDGenerator_Impl_TypeDefinitionIndex = 9036;
+	inline static constexpr unsigned int IDGenerator_Impl_TypeDefinitionIndex = 9046;
 
 	struct alignas(4) IDGenerator_Impl
 	{

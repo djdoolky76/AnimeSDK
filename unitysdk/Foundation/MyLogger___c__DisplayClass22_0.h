@@ -4,18 +4,18 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB1A570)
-#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS22_0__DRAWARROW_B__0_OFFSET UNITYSDK_OFFSET(0x1DB1A580)
+#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0C1200)
+#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS22_0__DRAWARROW_B__0_OFFSET UNITYSDK_OFFSET(0x1F0C1210)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MyLogger___c__DisplayClass22_0_TypeDefinitionIndex = 8166;
+	inline static constexpr unsigned int MyLogger___c__DisplayClass22_0_TypeDefinitionIndex = 8683;
 
 	class MyLogger___c__DisplayClass22_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::Color color; // 0x10
-		::UnityEngine::Vector3 target; // 0x20
+		::UnityEngine::Vector3 target; // 0x10
+		::UnityEngine::Color color; // 0x1C
 
 		::System::Void _ctor()
 		{

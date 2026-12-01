@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_PC_OS_EPICPRODUCTEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA31670)
+#define MIHOYO_SDK_PC_OS_EPICPRODUCTEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F063E30)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int EpicProductExtension_TypeDefinitionIndex = 19813;
+	inline static constexpr unsigned int EpicProductExtension_TypeDefinitionIndex = 20389;
 
 	class EpicProductExtension : public ::System::Object
 	{

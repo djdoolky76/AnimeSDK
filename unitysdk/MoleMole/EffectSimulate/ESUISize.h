@@ -5,15 +5,15 @@
 namespace MoleMole::EffectSimulate { class Vector2KeyframeCurve; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_EFFECTSIMULATE_ESUISIZE_ALJEEEAPCBH_OFFSET UNITYSDK_OFFSET(0x1BA77B40)
-#define MOLEMOLE_EFFECTSIMULATE_ESUISIZE_LLLIDJKOBEC_OFFSET UNITYSDK_OFFSET(0x1BA77E50)
-#define MOLEMOLE_EFFECTSIMULATE_ESUISIZE_MLOKIDFFEPH_OFFSET UNITYSDK_OFFSET(0x1BA77EF0)
-#define MOLEMOLE_EFFECTSIMULATE_ESUISIZE_PKOOKCIHDHF_OFFSET UNITYSDK_OFFSET(0x1BA77850)
-#define MOLEMOLE_EFFECTSIMULATE_ESUISIZE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA77D00)
+#define MOLEMOLE_EFFECTSIMULATE_ESUISIZE_AOGLMMAELAJ_OFFSET UNITYSDK_OFFSET(0x1D523800)
+#define MOLEMOLE_EFFECTSIMULATE_ESUISIZE_HAGCEADCAHH_OFFSET UNITYSDK_OFFSET(0x1D523810)
+#define MOLEMOLE_EFFECTSIMULATE_ESUISIZE_HFJGHOBBBBN_OFFSET UNITYSDK_OFFSET(0x1D523200)
+#define MOLEMOLE_EFFECTSIMULATE_ESUISIZE_KLNHCLKKOBL_OFFSET UNITYSDK_OFFSET(0x1D5234F0)
+#define MOLEMOLE_EFFECTSIMULATE_ESUISIZE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5236B0)
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int ESUISize_TypeDefinitionIndex = 76614;
+	inline static constexpr unsigned int ESUISize_TypeDefinitionIndex = 59629;
 
 	class ESUISize : public ::MoleMole::EffectSimulate::ESUIBehavior
 	{
@@ -25,24 +25,24 @@ namespace MoleMole::EffectSimulate
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUISIZE__CTOR_OFFSET))(this);
 		}
 
-		::System::Void PKOOKCIHDHF(::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::System::Void HFJGHOBBBBN(::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUISIZE_PKOOKCIHDHF_OFFSET))(this, NJOAJLDJCCJ);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUISIZE_HFJGHOBBBBN_OFFSET))(this, GMMOMGHMCJI);
 		}
 
-		::System::Void ALJEEEAPCBH(::System::Single HIIOCANBKAM)
+		::System::Void KLNHCLKKOBL(::System::Single IANBFFEKMCG)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUISIZE_ALJEEEAPCBH_OFFSET))(this, HIIOCANBKAM);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUISIZE_KLNHCLKKOBL_OFFSET))(this, IANBFFEKMCG);
 		}
 
-		::System::Void LLLIDJKOBEC(::System::Single MIALFKCCCPI)
+		::System::Void AOGLMMAELAJ(::UnityEngine::GameObject* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUISIZE_LLLIDJKOBEC_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUISIZE_AOGLMMAELAJ_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void MLOKIDFFEPH(::UnityEngine::GameObject* MIALFKCCCPI)
+		::System::Void HAGCEADCAHH(::System::Single JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUISIZE_MLOKIDFFEPH_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUISIZE_HAGCEADCAHH_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

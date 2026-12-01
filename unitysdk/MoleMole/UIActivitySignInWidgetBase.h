@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/ScrollViewItemWidgetController.h"
 
-class AOJKLCGGPAK;
-class CJIEIHEDMME;
+class EHKAKHCIPKA;
+class OKDKNEJEKLP;
 
-#define MOLEMOLE_UIACTIVITYSIGNINWIDGETBASE_SETDAYDATA_OFFSET UNITYSDK_OFFSET(0x1A1355D0)
-#define MOLEMOLE_UIACTIVITYSIGNINWIDGETBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1351E0)
+#define MOLEMOLE_UIACTIVITYSIGNINWIDGETBASE_SETDAYDATA_OFFSET UNITYSDK_OFFSET(0x1B17C130)
+#define MOLEMOLE_UIACTIVITYSIGNINWIDGETBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B17BD40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivitySignInWidgetBase_TypeDefinitionIndex = 38907;
+	inline static constexpr unsigned int UIActivitySignInWidgetBase_TypeDefinitionIndex = 41401;
 
 	class UIActivitySignInWidgetBase : public ::MoleMole::ScrollViewItemWidgetController
 	{
@@ -20,9 +20,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYSIGNINWIDGETBASE__CTOR_OFFSET))(this);
 		}
 
-		::System::Void SetDayData(::AOJKLCGGPAK* task, ::CJIEIHEDMME* activityData)
+		::System::Void SetDayData(::OKDKNEJEKLP* task, ::EHKAKHCIPKA* activityData)
 		{
-			return ((::System::Void(*)(::PVOID, ::AOJKLCGGPAK*, ::CJIEIHEDMME*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYSIGNINWIDGETBASE_SETDAYDATA_OFFSET))(this, task, activityData);
+			return ((::System::Void(*)(::PVOID, ::OKDKNEJEKLP*, ::EHKAKHCIPKA*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYSIGNINWIDGETBASE_SETDAYDATA_OFFSET))(this, task, activityData);
 		}
 	};
 }

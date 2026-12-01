@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVHSStorePromoterSelectWidgetController_MoodLevel_TypeDefinitionIndex = 74795;
+	inline static constexpr unsigned int UIVHSStorePromoterSelectWidgetController_MoodLevel_TypeDefinitionIndex = 49450;
 
 	enum class UIVHSStorePromoterSelectWidgetController_MoodLevel : ::System::Int32
 	{

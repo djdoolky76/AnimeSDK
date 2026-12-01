@@ -5,18 +5,18 @@
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IFIX_ADDITIONALBRIDGE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1013C070)
+#define IFIX_ADDITIONALBRIDGE__CCTOR_OFFSET UNITYSDK_OFFSET(0xD0474A0)
 
 namespace IFix
 {
-	inline static constexpr unsigned int AdditionalBridge_TypeDefinitionIndex = 74008;
+	inline static constexpr unsigned int AdditionalBridge_TypeDefinitionIndex = 67447;
 
 	class AdditionalBridge : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::System::Type*>** StaticGet_bridge()
 		{
-			return (::System::Collections::Generic::List_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(AdditionalBridge_TypeDefinitionIndex)->GetStaticField(0x3B2F0);
+			return (::System::Collections::Generic::List_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(AdditionalBridge_TypeDefinitionIndex)->GetStaticField(0x3E0D0);
 		}
 
 		static ::System::Void _cctor()

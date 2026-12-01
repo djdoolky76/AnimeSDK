@@ -4,7 +4,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_Text_UnicodeChar_TypeDefinitionIndex = 37882;
+	inline static constexpr unsigned int TMP_Text_UnicodeChar_TypeDefinitionIndex = 38800;
 
 	struct alignas(4) TMP_Text_UnicodeChar
 	{

@@ -6,7 +6,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LightBakingOutput_TypeDefinitionIndex = 5209;
+	inline static constexpr unsigned int LightBakingOutput_TypeDefinitionIndex = 5210;
 
 	struct alignas(4) LightBakingOutput
 	{

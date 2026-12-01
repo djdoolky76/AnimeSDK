@@ -7,11 +7,11 @@ namespace MoleMole::Comic { class ScreenSplitAnimAudioDataWrapper; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define UNITYENGINE_TIMELINE_COMIC_DATASPLITTER_PAGEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F43D720)
+#define UNITYENGINE_TIMELINE_COMIC_DATASPLITTER_PAGEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x20B0ACC0)
 
 namespace UnityEngine::Timeline::Comic::DataSplitter
 {
-	inline static constexpr unsigned int PageData_TypeDefinitionIndex = 32562;
+	inline static constexpr unsigned int PageData_TypeDefinitionIndex = 33470;
 
 	class PageData : public ::System::Object
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS36_1__BINDADDFRIENDREQUESTBTN_B__5_OFFSET UNITYSDK_OFFSET(0x17837B90)
-#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS36_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17837B80)
+#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS36_1__BINDADDFRIENDREQUESTBTN_B__5_OFFSET UNITYSDK_OFFSET(0x170A4200)
+#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS36_1__CTOR_OFFSET UNITYSDK_OFFSET(0x170A41F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendCardRowWidgetController___c__DisplayClass36_1_TypeDefinitionIndex = 76304;
+	inline static constexpr unsigned int UIFriendCardRowWidgetController___c__DisplayClass36_1_TypeDefinitionIndex = 60292;
 
 	template <typename T>
 	class UIFriendCardRowWidgetController___c__DisplayClass36_1 : public ::System::Object

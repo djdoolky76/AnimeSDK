@@ -8,7 +8,7 @@ namespace System { class String; }
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDPublicVariableGet_1_TypeDefinitionIndex = 40796;
+	inline static constexpr unsigned int LDPublicVariableGet_1_TypeDefinitionIndex = 69239;
 
 	template <typename T>
 	class LDPublicVariableGet_1 : public ::FlowCanvas::Nodes::FlowControlNode

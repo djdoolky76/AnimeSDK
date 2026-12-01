@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Comic/MonoComicEventBase.h"
 
-#define MOLEMOLE_COMIC_MONOCOMICKEYEVENTBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA18910)
+#define MOLEMOLE_COMIC_MONOCOMICKEYEVENTBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x142BAE00)
 
 namespace MoleMole::Comic
 {
-	inline static constexpr unsigned int MonoComicKeyEventBase_TypeDefinitionIndex = 62698;
+	inline static constexpr unsigned int MonoComicKeyEventBase_TypeDefinitionIndex = 89909;
 
 	class MonoComicKeyEventBase : public ::MoleMole::Comic::MonoComicEventBase
 	{

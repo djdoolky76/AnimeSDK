@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DistanceMetric_TypeDefinitionIndex = 6283;
+	inline static constexpr unsigned int DistanceMetric_TypeDefinitionIndex = 6286;
 
 	enum class DistanceMetric : ::System::Int32
 	{

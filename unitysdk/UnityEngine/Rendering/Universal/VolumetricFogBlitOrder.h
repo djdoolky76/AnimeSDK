@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VolumetricFogBlitOrder_TypeDefinitionIndex = 27014;
+	inline static constexpr unsigned int VolumetricFogBlitOrder_TypeDefinitionIndex = 28116;
 
 	enum class VolumetricFogBlitOrder : ::System::Int32
 	{

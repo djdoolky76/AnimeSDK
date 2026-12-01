@@ -15,12 +15,12 @@ namespace MoleMole::Config { class ScopedFrontCameraControlConfigInput; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGDISPLAYCASE_TRYGETCFG_OFFSET UNITYSDK_OFFSET(0x174F8030)
-#define MOLEMOLE_CONFIG_CONFIGDISPLAYCASE__CTOR_OFFSET UNITYSDK_OFFSET(0x174F8210)
+#define MOLEMOLE_CONFIG_CONFIGDISPLAYCASE_TRYGETCFG_OFFSET UNITYSDK_OFFSET(0x1BE9BB90)
+#define MOLEMOLE_CONFIG_CONFIGDISPLAYCASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE9BD70)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigDisplayCase_TypeDefinitionIndex = 73162;
+	inline static constexpr unsigned int ConfigDisplayCase_TypeDefinitionIndex = 58683;
 
 	class ConfigDisplayCase : public ::Foundation::MihoyoSerializedScriptableObject
 	{

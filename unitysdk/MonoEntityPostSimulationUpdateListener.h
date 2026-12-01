@@ -4,10 +4,10 @@
 
 namespace System { class Action; }
 
-#define MONOENTITYPOSTSIMULATIONUPDATELISTENER_POSTSIMULATIONUPDATE_OFFSET UNITYSDK_OFFSET(0xEB3BBA0)
-#define MONOENTITYPOSTSIMULATIONUPDATELISTENER__CTOR_OFFSET UNITYSDK_OFFSET(0xEB3BBF0)
+#define MONOENTITYPOSTSIMULATIONUPDATELISTENER_POSTSIMULATIONUPDATE_OFFSET UNITYSDK_OFFSET(0x10D29C80)
+#define MONOENTITYPOSTSIMULATIONUPDATELISTENER__CTOR_OFFSET UNITYSDK_OFFSET(0x10D29CD0)
 
-inline static constexpr unsigned int MonoEntityPostSimulationUpdateListener_TypeDefinitionIndex = 59574;
+inline static constexpr unsigned int MonoEntityPostSimulationUpdateListener_TypeDefinitionIndex = 86197;
 
 class MonoEntityPostSimulationUpdateListener : public ::UnityEngine::MonoBehaviour
 {

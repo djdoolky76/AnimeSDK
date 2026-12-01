@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RBDDESTRUCTION_FRAGMENTJSONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6F8AE0)
+#define RBDDESTRUCTION_FRAGMENTJSONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE10F0)
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int FragmentJsonData_TypeDefinitionIndex = 27158;
+	inline static constexpr unsigned int FragmentJsonData_TypeDefinitionIndex = 27385;
 
 	class FragmentJsonData : public ::System::Object
 	{

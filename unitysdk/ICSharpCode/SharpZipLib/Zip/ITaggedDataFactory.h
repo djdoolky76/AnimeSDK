@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int ITaggedDataFactory_TypeDefinitionIndex = 6869;
+	inline static constexpr unsigned int ITaggedDataFactory_TypeDefinitionIndex = 6872;
 
 	class ITaggedDataFactory
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define SCENEPROPCOLLIDERSKIPSIGN_REMOVE_OFFSET UNITYSDK_OFFSET(0x1C1F0680)
-#define SCENEPROPCOLLIDERSKIPSIGN__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1F0700)
+#define SCENEPROPCOLLIDERSKIPSIGN_REMOVE_OFFSET UNITYSDK_OFFSET(0x18052CB0)
+#define SCENEPROPCOLLIDERSKIPSIGN__CTOR_OFFSET UNITYSDK_OFFSET(0x18052D30)
 
-inline static constexpr unsigned int ScenePropColliderSkipSign_TypeDefinitionIndex = 43805;
+inline static constexpr unsigned int ScenePropColliderSkipSign_TypeDefinitionIndex = 63110;
 
 class ScenePropColliderSkipSign : public ::UnityEngine::MonoBehaviour
 {

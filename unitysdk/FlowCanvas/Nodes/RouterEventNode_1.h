@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int RouterEventNode_1_TypeDefinitionIndex = 29662;
+	inline static constexpr unsigned int RouterEventNode_1_TypeDefinitionIndex = 31712;
 
 	template <typename T>
 	class RouterEventNode_1 : public ::FlowCanvas::Nodes::EventNode

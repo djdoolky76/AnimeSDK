@@ -4,7 +4,7 @@
 
 namespace System::Numerics
 {
-	inline static constexpr unsigned int DoubleUlong_TypeDefinitionIndex = 6397;
+	inline static constexpr unsigned int DoubleUlong_TypeDefinitionIndex = 6400;
 
 	struct alignas(4) DoubleUlong
 	{

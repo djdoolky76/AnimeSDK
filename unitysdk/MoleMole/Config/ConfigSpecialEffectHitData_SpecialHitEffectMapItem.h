@@ -6,24 +6,24 @@
 #include "unitysdk/MoleMole/Config/CharacterAnimatorStateType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_CONFIGSPECIALEFFECTHITDATA_SPECIALHITEFFECTMAPITEM_MATCHANIMATORSTATE_OFFSET UNITYSDK_OFFSET(0x1653F110)
-#define MOLEMOLE_CONFIG_CONFIGSPECIALEFFECTHITDATA_SPECIALHITEFFECTMAPITEM_MATCH_OFFSET UNITYSDK_OFFSET(0x1653F040)
-#define MOLEMOLE_CONFIG_CONFIGSPECIALEFFECTHITDATA_SPECIALHITEFFECTMAPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1653F160)
+#define MOLEMOLE_CONFIG_CONFIGSPECIALEFFECTHITDATA_SPECIALHITEFFECTMAPITEM_MATCHANIMATORSTATE_OFFSET UNITYSDK_OFFSET(0x1AB1D750)
+#define MOLEMOLE_CONFIG_CONFIGSPECIALEFFECTHITDATA_SPECIALHITEFFECTMAPITEM_MATCH_OFFSET UNITYSDK_OFFSET(0x1AB1D680)
+#define MOLEMOLE_CONFIG_CONFIGSPECIALEFFECTHITDATA_SPECIALHITEFFECTMAPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB1D7A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSpecialEffectHitData_SpecialHitEffectMapItem_TypeDefinitionIndex = 55951;
+	inline static constexpr unsigned int ConfigSpecialEffectHitData_SpecialHitEffectMapItem_TypeDefinitionIndex = 73618;
 
 	class ConfigSpecialEffectHitData_SpecialHitEffectMapItem : public ::System::Object
 	{
 	public:
 		::MoleMole::Config::AnimatorAirHitType specialHitAirHitType; // 0x10
-		::MoleMole::Config::AnimatorHitEffect specialHitEffect; // 0x14
-		::MoleMole::Config::AnimatorGroundHitType attackFrameGroundHitType; // 0x18
-		::MoleMole::Config::CharacterAnimatorStateType animatorState; // 0x1C
+		::MoleMole::Config::AnimatorAirHitType attackFrameAirHitType; // 0x14
+		::MoleMole::Config::CharacterAnimatorStateType animatorState; // 0x18
+		::MoleMole::Config::AnimatorHitEffect attackFrameHitEffect; // 0x1C
 		::MoleMole::Config::AnimatorGroundHitType specialHitGroundHitType; // 0x20
-		::MoleMole::Config::AnimatorHitEffect attackFrameHitEffect; // 0x24
-		::MoleMole::Config::AnimatorAirHitType attackFrameAirHitType; // 0x28
+		::MoleMole::Config::AnimatorGroundHitType attackFrameGroundHitType; // 0x24
+		::MoleMole::Config::AnimatorHitEffect specialHitEffect; // 0x28
 
 		::System::Void _ctor()
 		{

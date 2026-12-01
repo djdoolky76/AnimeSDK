@@ -4,12 +4,12 @@
 
 namespace System { template <typename T> class Func_1; }
 
-#define UNITYENGINE_WAITWHILE_GET_KEEPWAITING_OFFSET UNITYSDK_OFFSET(0x1E65BE70)
-#define UNITYENGINE_WAITWHILE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E65BEC0)
+#define UNITYENGINE_WAITWHILE_GET_KEEPWAITING_OFFSET UNITYSDK_OFFSET(0x1FD72970)
+#define UNITYENGINE_WAITWHILE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD729C0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int WaitWhile_TypeDefinitionIndex = 5380;
+	inline static constexpr unsigned int WaitWhile_TypeDefinitionIndex = 5382;
 
 	class WaitWhile : public ::UnityEngine::CustomYieldInstruction
 	{

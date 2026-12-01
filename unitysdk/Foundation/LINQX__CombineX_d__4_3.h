@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerator
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LINQX__CombineX_d__4_3_TypeDefinitionIndex = 8328;
+	inline static constexpr unsigned int LINQX__CombineX_d__4_3_TypeDefinitionIndex = 8271;
 
 	template <typename T1, typename T2, typename T3>
 	class LINQX__CombineX_d__4_3 : public ::System::Object

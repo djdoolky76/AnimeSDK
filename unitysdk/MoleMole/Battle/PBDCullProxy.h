@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_BATTLE_PBDCULLPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x12756A00)
+#define MOLEMOLE_BATTLE_PBDCULLPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x13E00200)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int PBDCullProxy_TypeDefinitionIndex = 55996;
+	inline static constexpr unsigned int PBDCullProxy_TypeDefinitionIndex = 95557;
 
 	class PBDCullProxy : public ::UnityEngine::MonoBehaviour
 	{

@@ -4,12 +4,12 @@
 
 namespace MoleMole { class SkinOverrideShowSetting; }
 
-#define MOLEMOLE_AVATARSHOWSETTING___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11E59500)
-#define MOLEMOLE_AVATARSHOWSETTING___C__DISPLAYCLASS14_0__GETSKINOVERRIDESETTING_B__0_OFFSET UNITYSDK_OFFSET(0x11E59510)
+#define MOLEMOLE_AVATARSHOWSETTING___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x136272F0)
+#define MOLEMOLE_AVATARSHOWSETTING___C__DISPLAYCLASS14_0__GETSKINOVERRIDESETTING_B__0_OFFSET UNITYSDK_OFFSET(0x13627300)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AvatarShowSetting___c__DisplayClass14_0_TypeDefinitionIndex = 87945;
+	inline static constexpr unsigned int AvatarShowSetting___c__DisplayClass14_0_TypeDefinitionIndex = 47229;
 
 	class AvatarShowSetting___c__DisplayClass14_0 : public ::System::Object
 	{

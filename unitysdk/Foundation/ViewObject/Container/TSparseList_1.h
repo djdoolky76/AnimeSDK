@@ -6,7 +6,7 @@ namespace Foundation::ViewObject::Container { template <typename T> class Simple
 
 namespace Foundation::ViewObject::Container
 {
-	inline static constexpr unsigned int TSparseList_1_TypeDefinitionIndex = 86329;
+	inline static constexpr unsigned int TSparseList_1_TypeDefinitionIndex = 73885;
 
 	template <typename T>
 	class TSparseList_1 : public ::System::Object

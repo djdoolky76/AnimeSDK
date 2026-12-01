@@ -4,7 +4,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int MultiDimArrayUtilities_TypeDefinitionIndex = 6512;
+	inline static constexpr unsigned int MultiDimArrayUtilities_TypeDefinitionIndex = 6515;
 
 	class MultiDimArrayUtilities : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UICONTROLLEROPTIONSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x16EBC3A0)
+#define MOLEMOLE_UICONTROLLEROPTIONSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x19465C40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIControllerOptionSetting_TypeDefinitionIndex = 80313;
+	inline static constexpr unsigned int UIControllerOptionSetting_TypeDefinitionIndex = 52068;
 
 	class UIControllerOptionSetting : public ::UnityEngine::MonoBehaviour
 	{

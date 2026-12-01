@@ -3,20 +3,20 @@
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class UIMainCityRevivalPageController; }
-template <typename T1, typename T2> class ELKFEFPPPFL_2;
+template <typename T1, typename T2> class KCIJJHEEDEC_2;
 
-#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x193A0370)
-#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS27_0__REFRESHVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x193A0380)
+#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x190ECBD0)
+#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS27_0__REFRESHVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x190ECBE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityRevivalPageController___c__DisplayClass27_0_TypeDefinitionIndex = 77938;
+	inline static constexpr unsigned int UIMainCityRevivalPageController___c__DisplayClass27_0_TypeDefinitionIndex = 60941;
 
 	class UIMainCityRevivalPageController___c__DisplayClass27_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIMainCityRevivalPageController* __4__this; // 0x10
-		::ELKFEFPPPFL_2<::System::UInt32, ::System::UInt32>* map; // 0x18
+		::KCIJJHEEDEC_2<::System::UInt32, ::System::UInt32>* map; // 0x18
 
 		::System::Void _ctor()
 		{

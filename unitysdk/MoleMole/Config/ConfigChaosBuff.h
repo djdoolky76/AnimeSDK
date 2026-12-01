@@ -4,17 +4,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGCHAOSBUFF__CTOR_OFFSET UNITYSDK_OFFSET(0x131DF520)
+#define MOLEMOLE_CONFIG_CONFIGCHAOSBUFF__CTOR_OFFSET UNITYSDK_OFFSET(0x1452B990)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigChaosBuff_TypeDefinitionIndex = 62443;
+	inline static constexpr unsigned int ConfigChaosBuff_TypeDefinitionIndex = 42610;
 
 	class ConfigChaosBuff : public ::System::Object
 	{
 	public:
-		::System::String* MaterialPropertyKey; // 0x10
-		::System::String* DamageAudio; // 0x18
+		::System::String* DamageAudio; // 0x10
+		::System::String* MaterialPropertyKey; // 0x18
 		::System::Single ControlTime; // 0x20
 
 		::System::Void _ctor()

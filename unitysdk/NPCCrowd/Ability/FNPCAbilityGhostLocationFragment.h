@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int FNPCAbilityGhostLocationFragment_TypeDefinitionIndex = 53412;
+	inline static constexpr unsigned int FNPCAbilityGhostLocationFragment_TypeDefinitionIndex = 80691;
 
 	struct alignas(4) FNPCAbilityGhostLocationFragment
 	{

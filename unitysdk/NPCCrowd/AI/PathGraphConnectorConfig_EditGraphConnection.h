@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_AI_PATHGRAPHCONNECTORCONFIG_EDITGRAPHCONNECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x11F983C0)
+#define NPCCROWD_AI_PATHGRAPHCONNECTORCONFIG_EDITGRAPHCONNECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x128E5000)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphConnectorConfig_EditGraphConnection_TypeDefinitionIndex = 76705;
+	inline static constexpr unsigned int PathGraphConnectorConfig_EditGraphConnection_TypeDefinitionIndex = 81720;
 
 	class PathGraphConnectorConfig_EditGraphConnection : public ::System::Object
 	{

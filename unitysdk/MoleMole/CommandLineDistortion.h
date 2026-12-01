@@ -4,13 +4,13 @@
 
 namespace MoleMole { class DistortionProfileContext; }
 
-#define MOLEMOLE_COMMANDLINEDISTORTION_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x1908B820)
-#define MOLEMOLE_COMMANDLINEDISTORTION_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x1908B930)
-#define MOLEMOLE_COMMANDLINEDISTORTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1908B8F0)
+#define MOLEMOLE_COMMANDLINEDISTORTION_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x1D8799D0)
+#define MOLEMOLE_COMMANDLINEDISTORTION_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x1D879AE0)
+#define MOLEMOLE_COMMANDLINEDISTORTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D879AA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineDistortion_TypeDefinitionIndex = 75454;
+	inline static constexpr unsigned int CommandLineDistortion_TypeDefinitionIndex = 68563;
 
 	class CommandLineDistortion
 	{
@@ -22,14 +22,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEDISTORTION__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineDistortion* ALEKEEINDAO(::MoleMole::DistortionProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineDistortion* ICBKMNGPBJL(::MoleMole::DistortionProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineDistortion*(*)(::PVOID, ::MoleMole::DistortionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEDISTORTION_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineDistortion*(*)(::PVOID, ::MoleMole::DistortionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEDISTORTION_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::DistortionProfileContext* PMKOMFHNKOE(::MoleMole::DistortionProfileContext* LJBPECKCCEA)
+		::MoleMole::DistortionProfileContext* PEPACCOCMBP(::MoleMole::DistortionProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::DistortionProfileContext*(*)(::PVOID, ::MoleMole::DistortionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEDISTORTION_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::DistortionProfileContext*(*)(::PVOID, ::MoleMole::DistortionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEDISTORTION_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

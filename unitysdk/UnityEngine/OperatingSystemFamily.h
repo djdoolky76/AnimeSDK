@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int OperatingSystemFamily_TypeDefinitionIndex = 5403;
+	inline static constexpr unsigned int OperatingSystemFamily_TypeDefinitionIndex = 5405;
 
 	enum class OperatingSystemFamily : ::System::Int32
 	{

@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BehaviorUtils_TypeDefinitionIndex = 8841;
+	inline static constexpr unsigned int BehaviorUtils_TypeDefinitionIndex = 8755;
 
 	class BehaviorUtils : public ::System::Object
 	{

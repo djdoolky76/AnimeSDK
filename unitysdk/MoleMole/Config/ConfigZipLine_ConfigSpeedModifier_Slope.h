@@ -6,11 +6,11 @@
 namespace MoleMole::Config { class ConfigZipLine_CIntFloatDic; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGSPEEDMODIFIER_SLOPE__CTOR_OFFSET UNITYSDK_OFFSET(0x192AEBD0)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGSPEEDMODIFIER_SLOPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCADD40)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_ConfigSpeedModifier_Slope_TypeDefinitionIndex = 54255;
+	inline static constexpr unsigned int ConfigZipLine_ConfigSpeedModifier_Slope_TypeDefinitionIndex = 64212;
 
 	class ConfigZipLine_ConfigSpeedModifier_Slope : public ::System::Object
 	{

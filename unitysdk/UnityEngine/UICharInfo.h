@@ -5,7 +5,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int UICharInfo_TypeDefinitionIndex = 6379;
+	inline static constexpr unsigned int UICharInfo_TypeDefinitionIndex = 6382;
 
 	struct alignas(4) UICharInfo
 	{

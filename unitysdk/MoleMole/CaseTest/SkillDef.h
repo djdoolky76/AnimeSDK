@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CASETEST_SKILLDEF__CTOR_OFFSET UNITYSDK_OFFSET(0xFFBFE90)
+#define MOLEMOLE_CASETEST_SKILLDEF__CTOR_OFFSET UNITYSDK_OFFSET(0x10865ED0)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int SkillDef_TypeDefinitionIndex = 88506;
+	inline static constexpr unsigned int SkillDef_TypeDefinitionIndex = 95627;
 
 	class SkillDef : public ::System::Object
 	{

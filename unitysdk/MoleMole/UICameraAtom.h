@@ -7,32 +7,32 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MOLEMOLE_UICAMERAATOM_CCGJNPBEKCB_OFFSET UNITYSDK_OFFSET(0x7AA0F0)
-#define MOLEMOLE_UICAMERAATOM_CIBONHMNLEN_OFFSET UNITYSDK_OFFSET(0x1755E590)
-#define MOLEMOLE_UICAMERAATOM_DJNAHLAFGNJ_OFFSET UNITYSDK_OFFSET(0x1755DDC0)
-#define MOLEMOLE_UICAMERAATOM_DPIHOJBBGLA_OFFSET UNITYSDK_OFFSET(0x7AA250)
-#define MOLEMOLE_UICAMERAATOM_EIHNCLBIJFG_OFFSET UNITYSDK_OFFSET(0x1755E300)
-#define MOLEMOLE_UICAMERAATOM_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x7A9F70)
-#define MOLEMOLE_UICAMERAATOM_EQUALS_OFFSET UNITYSDK_OFFSET(0x7A9F40)
-#define MOLEMOLE_UICAMERAATOM_FPIFKGGDGEE_OFFSET UNITYSDK_OFFSET(0x1755DFD0)
-#define MOLEMOLE_UICAMERAATOM_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x7AA060)
-#define MOLEMOLE_UICAMERAATOM_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1755D440)
-#define MOLEMOLE_UICAMERAATOM_GET_FOV_OFFSET UNITYSDK_OFFSET(0x358A70)
-#define MOLEMOLE_UICAMERAATOM_GET_POS_OFFSET UNITYSDK_OFFSET(0x3F2230)
-#define MOLEMOLE_UICAMERAATOM_GET_ROT_OFFSET UNITYSDK_OFFSET(0x3CE930)
-#define MOLEMOLE_UICAMERAATOM_HLBFMAOKADL_OFFSET UNITYSDK_OFFSET(0x7AA220)
-#define MOLEMOLE_UICAMERAATOM_HLPHPBAODIF_OFFSET UNITYSDK_OFFSET(0x7AA2E0)
-#define MOLEMOLE_UICAMERAATOM_INCFIJKMIGG_OFFSET UNITYSDK_OFFSET(0x1755E7F0)
-#define MOLEMOLE_UICAMERAATOM_JGBGPJACDOG_OFFSET UNITYSDK_OFFSET(0x7AA1B0)
-#define MOLEMOLE_UICAMERAATOM_NOGJIJMACNO_OFFSET UNITYSDK_OFFSET(0x1755E270)
-#define MOLEMOLE_UICAMERAATOM_SET_FOV_OFFSET UNITYSDK_OFFSET(0x358800)
-#define MOLEMOLE_UICAMERAATOM_SET_POS_OFFSET UNITYSDK_OFFSET(0x7CB5C0)
-#define MOLEMOLE_UICAMERAATOM_SET_ROT_OFFSET UNITYSDK_OFFSET(0x4255F0)
-#define MOLEMOLE_UICAMERAATOM_TOSTRING_OFFSET UNITYSDK_OFFSET(0x7AA0E0)
+#define MOLEMOLE_UICAMERAATOM_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x889260)
+#define MOLEMOLE_UICAMERAATOM_BDLOHOAHOMB_OFFSET UNITYSDK_OFFSET(0x1BDA34F0)
+#define MOLEMOLE_UICAMERAATOM_BELFCEPPIFD_OFFSET UNITYSDK_OFFSET(0x889390)
+#define MOLEMOLE_UICAMERAATOM_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x889070)
+#define MOLEMOLE_UICAMERAATOM_EQUALS_OFFSET UNITYSDK_OFFSET(0x889040)
+#define MOLEMOLE_UICAMERAATOM_FCJEACJMACP_OFFSET UNITYSDK_OFFSET(0x1BDA38A0)
+#define MOLEMOLE_UICAMERAATOM_GCBMLKHCMPC_OFFSET UNITYSDK_OFFSET(0x1BDA3790)
+#define MOLEMOLE_UICAMERAATOM_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x889160)
+#define MOLEMOLE_UICAMERAATOM_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1BDA2F30)
+#define MOLEMOLE_UICAMERAATOM_GET_FOV_OFFSET UNITYSDK_OFFSET(0x399360)
+#define MOLEMOLE_UICAMERAATOM_GET_POS_OFFSET UNITYSDK_OFFSET(0x404D30)
+#define MOLEMOLE_UICAMERAATOM_GET_ROT_OFFSET UNITYSDK_OFFSET(0x3F62F0)
+#define MOLEMOLE_UICAMERAATOM_ILGJKHHHFCN_OFFSET UNITYSDK_OFFSET(0x8891F0)
+#define MOLEMOLE_UICAMERAATOM_JAAFIFPIPLL_OFFSET UNITYSDK_OFFSET(0x1BDA3C70)
+#define MOLEMOLE_UICAMERAATOM_KFOEDOONLKE_OFFSET UNITYSDK_OFFSET(0x889320)
+#define MOLEMOLE_UICAMERAATOM_ODKAPGLDGDC_OFFSET UNITYSDK_OFFSET(0x1BDA4160)
+#define MOLEMOLE_UICAMERAATOM_OHMOCEHGICI_OFFSET UNITYSDK_OFFSET(0x1BDA3ED0)
+#define MOLEMOLE_UICAMERAATOM_PKAOIKGAMDO_OFFSET UNITYSDK_OFFSET(0x8892F0)
+#define MOLEMOLE_UICAMERAATOM_SET_FOV_OFFSET UNITYSDK_OFFSET(0x399110)
+#define MOLEMOLE_UICAMERAATOM_SET_POS_OFFSET UNITYSDK_OFFSET(0x855FF0)
+#define MOLEMOLE_UICAMERAATOM_SET_ROT_OFFSET UNITYSDK_OFFSET(0x3F6300)
+#define MOLEMOLE_UICAMERAATOM_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8891E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICameraAtom_TypeDefinitionIndex = 76463;
+	inline static constexpr unsigned int UICameraAtom_TypeDefinitionIndex = 88918;
 
 	struct alignas(4) UICameraAtom
 	{
@@ -45,9 +45,9 @@ namespace MoleMole
 			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_GET_FOV_OFFSET))(this);
 		}
 
-		::System::Void set_Fov(::System::Single EGEGIMGMJHN)
+		::System::Void set_Fov(::System::Single HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_SET_FOV_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_SET_FOV_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::UnityEngine::Vector3 get_Pos()
@@ -55,9 +55,9 @@ namespace MoleMole
 			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_GET_POS_OFFSET))(this);
 		}
 
-		::System::Void set_Pos(::UnityEngine::Vector3 EGEGIMGMJHN)
+		::System::Void set_Pos(::UnityEngine::Vector3 HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_SET_POS_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_SET_POS_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::UnityEngine::Quaternion get_Rot()
@@ -65,9 +65,9 @@ namespace MoleMole
 			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_GET_ROT_OFFSET))(this);
 		}
 
-		::System::Void set_Rot(::UnityEngine::Quaternion EGEGIMGMJHN)
+		::System::Void set_Rot(::UnityEngine::Quaternion HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_SET_ROT_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_SET_ROT_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		/*
@@ -78,15 +78,15 @@ namespace MoleMole
 		*/
 
 		/*
-		::System::Boolean Equals(::MoleMole::UICameraAtom LIBPKNHDIGP)
+		::System::Boolean Equals(::MoleMole::UICameraAtom AKKLNKEOECJ)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_EQUALS_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_EQUALS_OFFSET))(this, AKKLNKEOECJ);
 		}
 		*/
 
-		::System::Boolean Equals_1(::System::Object* EIFONLCJOPG)
+		::System::Boolean Equals_1(::System::Object* CCPFNEJPEPE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_EQUALS_1_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_EQUALS_1_OFFSET))(this, CCPFNEJPEPE);
 		}
 
 		::System::Int32 GetHashCode()
@@ -99,73 +99,73 @@ namespace MoleMole
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_TOSTRING_OFFSET))(this);
 		}
 
-		::System::Boolean CCGJNPBEKCB(::UnityEngine::Vector3 OHOGDOMNHNK, ::System::Single IJPJAMNLKBJ)
+		::System::Boolean ILGJKHHHFCN(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_CCGJNPBEKCB_OFFSET))(this, OHOGDOMNHNK, IJPJAMNLKBJ);
-		}
-
-		::System::Boolean JGBGPJACDOG(::System::Object* MIALFKCCCPI)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_JGBGPJACDOG_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_ILGJKHHHFCN_OFFSET))(this, JHCNJMPAMGC);
 		}
 
 		/*
-		::System::Boolean HLBFMAOKADL(::MoleMole::UICameraAtom LIBPKNHDIGP, ::System::Single IJPJAMNLKBJ)
+		static ::MoleMole::UICameraAtom BDLOHOAHOMB(::MoleMole::UICameraAtom PCFDCCAFEGO, ::MoleMole::UICameraAtom MDIDIAOPKEI)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::UICameraAtom, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_HLBFMAOKADL_OFFSET))(this, LIBPKNHDIGP, IJPJAMNLKBJ);
-		}
-		*/
-
-		::System::String* DPIHOJBBGLA()
-		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_DPIHOJBBGLA_OFFSET))(this);
-		}
-
-		::System::Int32 HLPHPBAODIF()
-		{
-			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_HLPHPBAODIF_OFFSET))(this);
-		}
-
-		/*
-		static ::MoleMole::UICameraAtom DJNAHLAFGNJ(::MoleMole::UICameraAtom EJCBEJMGFAJ, ::MoleMole::UICameraAtom EBFCACIEKBC, ::System::Single DHKKKJGDKOG)
-		{
-			return ((::MoleMole::UICameraAtom(*)(::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_DJNAHLAFGNJ_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC, DHKKKJGDKOG);
+			return ((::MoleMole::UICameraAtom(*)(::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_BDLOHOAHOMB_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 		*/
 
 		/*
-		static ::MoleMole::UICameraAtom FPIFKGGDGEE(::MoleMole::UICameraAtom EJCBEJMGFAJ, ::MoleMole::UICameraAtom EBFCACIEKBC)
+		static ::System::Boolean GCBMLKHCMPC(::MoleMole::UICameraAtom PCFDCCAFEGO, ::MoleMole::UICameraAtom MDIDIAOPKEI)
 		{
-			return ((::MoleMole::UICameraAtom(*)(::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_FPIFKGGDGEE_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::System::Boolean(*)(::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_GCBMLKHCMPC_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
+		}
+		*/
+
+		::System::String* BAFJFFOCDAC()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_BAFJFFOCDAC_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean FCJEACJMACP(::MoleMole::UICameraAtom PCFDCCAFEGO, ::MoleMole::UICameraAtom MDIDIAOPKEI)
+		{
+			return ((::System::Boolean(*)(::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_FCJEACJMACP_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 		*/
 
 		/*
-		static ::System::Boolean NOGJIJMACNO(::MoleMole::UICameraAtom EJCBEJMGFAJ, ::MoleMole::UICameraAtom EBFCACIEKBC)
+		::System::Boolean PKAOIKGAMDO(::MoleMole::UICameraAtom AKKLNKEOECJ, ::System::Single NDHFPAICNAB)
 		{
-			return ((::System::Boolean(*)(::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_NOGJIJMACNO_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::UICameraAtom, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_PKAOIKGAMDO_OFFSET))(this, AKKLNKEOECJ, NDHFPAICNAB);
+		}
+		*/
+
+		::System::Int32 KFOEDOONLKE()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_KFOEDOONLKE_OFFSET))(this);
+		}
+
+		/*
+		static ::MoleMole::UICameraAtom JAAFIFPIPLL(::MoleMole::UICameraAtom PCFDCCAFEGO, ::MoleMole::UICameraAtom MDIDIAOPKEI)
+		{
+			return ((::MoleMole::UICameraAtom(*)(::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_JAAFIFPIPLL_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 		*/
 
 		/*
-		static ::MoleMole::UICameraAtom EIHNCLBIJFG(::MoleMole::UICameraAtom EJCBEJMGFAJ, ::System::Single EBFCACIEKBC)
+		static ::MoleMole::UICameraAtom OHMOCEHGICI(::MoleMole::UICameraAtom PCFDCCAFEGO, ::System::Single MDIDIAOPKEI)
 		{
-			return ((::MoleMole::UICameraAtom(*)(::MoleMole::UICameraAtom, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_EIHNCLBIJFG_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::MoleMole::UICameraAtom(*)(::MoleMole::UICameraAtom, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_OHMOCEHGICI_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 		*/
 
 		/*
-		static ::MoleMole::UICameraAtom CIBONHMNLEN(::MoleMole::UICameraAtom EJCBEJMGFAJ, ::MoleMole::UICameraAtom EBFCACIEKBC)
+		static ::MoleMole::UICameraAtom ODKAPGLDGDC(::MoleMole::UICameraAtom PCFDCCAFEGO, ::MoleMole::UICameraAtom MDIDIAOPKEI, ::System::Single PALOCGMBKDB)
 		{
-			return ((::MoleMole::UICameraAtom(*)(::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_CIBONHMNLEN_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::MoleMole::UICameraAtom(*)(::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_ODKAPGLDGDC_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI, PALOCGMBKDB);
 		}
 		*/
 
-		/*
-		static ::System::Boolean INCFIJKMIGG(::MoleMole::UICameraAtom EJCBEJMGFAJ, ::MoleMole::UICameraAtom EBFCACIEKBC)
+		::System::Boolean BELFCEPPIFD(::UnityEngine::Vector3 FAMHCMKDHNF, ::System::Single NDHFPAICNAB)
 		{
-			return ((::System::Boolean(*)(::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_INCFIJKMIGG_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UICAMERAATOM_BELFCEPPIFD_OFFSET))(this, FAMHCMKDHNF, NDHFPAICNAB);
 		}
-		*/
 	};
 }

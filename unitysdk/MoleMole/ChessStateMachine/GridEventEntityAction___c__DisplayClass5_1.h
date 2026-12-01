@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MPKBDIJDMAP;
+class PDJPDMGGCIE;
 
-#define MOLEMOLE_CHESSSTATEMACHINE_GRIDEVENTENTITYACTION___C__DISPLAYCLASS5_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19089A50)
-#define MOLEMOLE_CHESSSTATEMACHINE_GRIDEVENTENTITYACTION___C__DISPLAYCLASS5_1__RUN_B__4_OFFSET UNITYSDK_OFFSET(0x19089A60)
+#define MOLEMOLE_CHESSSTATEMACHINE_GRIDEVENTENTITYACTION___C__DISPLAYCLASS5_1__CTOR_OFFSET UNITYSDK_OFFSET(0x14F9DAE0)
+#define MOLEMOLE_CHESSSTATEMACHINE_GRIDEVENTENTITYACTION___C__DISPLAYCLASS5_1__RUN_B__4_OFFSET UNITYSDK_OFFSET(0x14F9DAF0)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int GridEventEntityAction___c__DisplayClass5_1_TypeDefinitionIndex = 54131;
+	inline static constexpr unsigned int GridEventEntityAction___c__DisplayClass5_1_TypeDefinitionIndex = 78924;
 
 	template <typename T>
 	class GridEventEntityAction___c__DisplayClass5_1 : public ::System::Object
@@ -23,9 +23,9 @@ namespace MoleMole::ChessStateMachine
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_GRIDEVENTENTITYACTION___C__DISPLAYCLASS5_1__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _Run_b__4(::MPKBDIJDMAP* player)
+		::System::Void _Run_b__4(::PDJPDMGGCIE* player)
 		{
-			return ((::System::Void(*)(::PVOID, ::MPKBDIJDMAP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_GRIDEVENTENTITYACTION___C__DISPLAYCLASS5_1__RUN_B__4_OFFSET))(this, player);
+			return ((::System::Void(*)(::PVOID, ::PDJPDMGGCIE*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_GRIDEVENTENTITYACTION___C__DISPLAYCLASS5_1__RUN_B__4_OFFSET))(this, player);
 		}
 	};
 }

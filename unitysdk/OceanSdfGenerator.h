@@ -14,9 +14,9 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine { class Texture2D; }
 
-#define OCEANSDFGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF70940)
+#define OCEANSDFGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3CED30)
 
-inline static constexpr unsigned int OceanSdfGenerator_TypeDefinitionIndex = 26252;
+inline static constexpr unsigned int OceanSdfGenerator_TypeDefinitionIndex = 28138;
 
 class OceanSdfGenerator : public ::UnityEngine::MonoBehaviour
 {

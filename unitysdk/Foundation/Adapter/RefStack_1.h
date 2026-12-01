@@ -5,7 +5,7 @@
 
 namespace Foundation::Adapter
 {
-	inline static constexpr unsigned int RefStack_1_TypeDefinitionIndex = 8971;
+	inline static constexpr unsigned int RefStack_1_TypeDefinitionIndex = 8992;
 
 	template <typename T>
 	struct alignas(8) RefStack_1

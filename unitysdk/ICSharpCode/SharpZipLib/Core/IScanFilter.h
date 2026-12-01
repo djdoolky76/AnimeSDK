@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Core
 {
-	inline static constexpr unsigned int IScanFilter_TypeDefinitionIndex = 6798;
+	inline static constexpr unsigned int IScanFilter_TypeDefinitionIndex = 6801;
 
 	class IScanFilter
 	{

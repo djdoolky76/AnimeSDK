@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeBindableStructSource_TypeDefinitionIndex = 31037;
+	inline static constexpr unsigned int StateTreeBindableStructSource_TypeDefinitionIndex = 31943;
 
 	enum class StateTreeBindableStructSource : ::System::Byte
 	{

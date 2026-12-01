@@ -6,11 +6,11 @@ namespace MoleMole::Config { class AnimatorStateTimeSegment; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINPROGRAMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1193A4E0)
+#define MOLEMOLE_MONOEFFECTPLUGINPROGRAMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16E815F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginProgramConfig_TypeDefinitionIndex = 62686;
+	inline static constexpr unsigned int MonoEffectPluginProgramConfig_TypeDefinitionIndex = 62425;
 
 	class MonoEffectPluginProgramConfig : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

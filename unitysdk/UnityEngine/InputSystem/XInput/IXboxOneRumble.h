@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::XInput
 {
-	inline static constexpr unsigned int IXboxOneRumble_TypeDefinitionIndex = 31809;
+	inline static constexpr unsigned int IXboxOneRumble_TypeDefinitionIndex = 32717;
 
 	class IXboxOneRumble
 	{

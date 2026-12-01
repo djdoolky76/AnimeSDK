@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SceneEffectLod_TypeDefinitionIndex = 27380;
+	inline static constexpr unsigned int SceneEffectLod_TypeDefinitionIndex = 28193;
 
 	enum class SceneEffectLod : ::System::Int32
 	{

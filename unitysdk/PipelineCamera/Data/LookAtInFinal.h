@@ -6,11 +6,11 @@
 
 namespace System { class String; }
 
-#define PIPELINECAMERA_DATA_LOOKATINFINAL_GENERATEFROMTOROTATION_1_OFFSET UNITYSDK_OFFSET(0x1F746A60)
+#define PIPELINECAMERA_DATA_LOOKATINFINAL_GENERATEFROMTOROTATION_1_OFFSET UNITYSDK_OFFSET(0x20D9A020)
 
 namespace PipelineCamera::Data
 {
-	inline static constexpr unsigned int LookAtInFinal_TypeDefinitionIndex = 36440;
+	inline static constexpr unsigned int LookAtInFinal_TypeDefinitionIndex = 37358;
 
 	class LookAtInFinal : public ::System::Object
 	{

@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BMMOIAKIBMC.h"
+#include "unitysdk/BMMOIAKIBMC_INOBNCOPDOM.h"
+#include "unitysdk/DEDICMEGGHP_LJMGGJELNFP.h"
+#include "unitysdk/MoleMole/UICameraAtom.h"
+
+class HFFOKPAKMHL;
+namespace MoleMole::Config { class ConfigHollowCameraEasing; }
+
+#define DEDICMEGGHP_ABNKHLFCOHC_OFFSET UNITYSDK_OFFSET(0x19A0CEF0)
+#define DEDICMEGGHP_CBHAMIFKNDB_OFFSET UNITYSDK_OFFSET(0x19A0CF10)
+#define DEDICMEGGHP_CIAPABEHKCM_OFFSET UNITYSDK_OFFSET(0x19A0CCE0)
+#define DEDICMEGGHP_FFNMGHMCFMO_OFFSET UNITYSDK_OFFSET(0x19A0CCD0)
+#define DEDICMEGGHP_OKBDKDGLHAE_OFFSET UNITYSDK_OFFSET(0x19A0CD60)
+#define DEDICMEGGHP_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x19A0CCF0)
+#define DEDICMEGGHP__CTOR_OFFSET UNITYSDK_OFFSET(0x19A0CEE0)
+
+inline static constexpr unsigned int DEDICMEGGHP_TypeDefinitionIndex = 75255;
+
+class DEDICMEGGHP : public ::BMMOIAKIBMC
+{
+public:
+	::MoleMole::Config::ConfigHollowCameraEasing* GFBECBKFEAB; // 0x78
+	::DEDICMEGGHP_LJMGGJELNFP _KKDOFLFONEO_k__BackingField; // 0x80
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DEDICMEGGHP__CTOR_OFFSET))(this);
+	}
+
+	::BMMOIAKIBMC_INOBNCOPDOM FFNMGHMCFMO()
+	{
+		return ((::BMMOIAKIBMC_INOBNCOPDOM(*)(::PVOID))((::PBYTE)hIl2Cpp + DEDICMEGGHP_FFNMGHMCFMO_OFFSET))(this);
+	}
+
+	::System::Boolean CIAPABEHKCM()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + DEDICMEGGHP_CIAPABEHKCM_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::MoleMole::UICameraAtom DPMCPOFBHOL, ::MoleMole::UICameraAtom LIDHGAKPLJG)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + DEDICMEGGHP_PJOICDKBJKE_OFFSET))(this, DPMCPOFBHOL, LIDHGAKPLJG);
+	}
+
+	::HFFOKPAKMHL* OKBDKDGLHAE(::MoleMole::UICameraAtom DPMCPOFBHOL, ::MoleMole::UICameraAtom LIDHGAKPLJG)
+	{
+		return ((::HFFOKPAKMHL*(*)(::PVOID, ::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + DEDICMEGGHP_OKBDKDGLHAE_OFFSET))(this, DPMCPOFBHOL, LIDHGAKPLJG);
+	}
+
+	::System::Void ABNKHLFCOHC(::DEDICMEGGHP_LJMGGJELNFP HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::DEDICMEGGHP_LJMGGJELNFP))((::PBYTE)hIl2Cpp + DEDICMEGGHP_ABNKHLFCOHC_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::DEDICMEGGHP_LJMGGJELNFP CBHAMIFKNDB()
+	{
+		return ((::DEDICMEGGHP_LJMGGJELNFP(*)(::PVOID))((::PBYTE)hIl2Cpp + DEDICMEGGHP_CBHAMIFKNDB_OFFSET))(this);
+	}
+};

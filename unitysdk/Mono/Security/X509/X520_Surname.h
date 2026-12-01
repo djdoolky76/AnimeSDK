@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Mono/Security/X509/X520_AttributeTypeAndValue.h"
 
-#define MONO_SECURITY_X509_X520_SURNAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDB0450)
+#define MONO_SECURITY_X509_X520_SURNAME__CTOR_OFFSET UNITYSDK_OFFSET(0x215040E0)
 
 namespace Mono::Security::X509
 {

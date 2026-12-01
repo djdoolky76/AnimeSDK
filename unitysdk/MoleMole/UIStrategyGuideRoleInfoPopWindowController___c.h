@@ -4,24 +4,24 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13AFFA90)
-#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13AFFAD0)
-#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLER___C__ONSKILLBTNCLICK_B__37_0_OFFSET UNITYSDK_OFFSET(0x13AFFAE0)
+#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x172BD160)
+#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x172BD1A0)
+#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLER___C__ONSKILLBTNCLICK_B__37_0_OFFSET UNITYSDK_OFFSET(0x172BD1B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuideRoleInfoPopWindowController___c_TypeDefinitionIndex = 63846;
+	inline static constexpr unsigned int UIStrategyGuideRoleInfoPopWindowController___c_TypeDefinitionIndex = 91338;
 
 	class UIStrategyGuideRoleInfoPopWindowController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIStrategyGuideRoleInfoPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4FB90);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIStrategyGuideRoleInfoPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x537E0);
 		}
 		static ::System::Action** StaticGet___9__37_0()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIStrategyGuideRoleInfoPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4FB98);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIStrategyGuideRoleInfoPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x537E8);
 		}
 
 		static ::System::Void _cctor()

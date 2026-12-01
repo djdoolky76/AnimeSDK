@@ -6,12 +6,12 @@
 namespace MoleMole::Battle { class Entity; }
 namespace NPCCrowd::Lod { class INPCCrowdDistanceCheckInterface; }
 
-#define NPCCROWD_AI_NPCCROWDREACTIONMANAGER___C__DISPLAYCLASS24_3__CTOR_OFFSET UNITYSDK_OFFSET(0x11F97F40)
-#define NPCCROWD_AI_NPCCROWDREACTIONMANAGER___C__DISPLAYCLASS24_3__HANDLEEVENTCONFIGSTIMULUSENABLE_B__1_OFFSET UNITYSDK_OFFSET(0x11F97F50)
+#define NPCCROWD_AI_NPCCROWDREACTIONMANAGER___C__DISPLAYCLASS24_3__CTOR_OFFSET UNITYSDK_OFFSET(0x128E4B80)
+#define NPCCROWD_AI_NPCCROWDREACTIONMANAGER___C__DISPLAYCLASS24_3__HANDLEEVENTCONFIGSTIMULUSENABLE_B__1_OFFSET UNITYSDK_OFFSET(0x128E4B90)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int NPCCrowdReactionManager___c__DisplayClass24_3_TypeDefinitionIndex = 74405;
+	inline static constexpr unsigned int NPCCrowdReactionManager___c__DisplayClass24_3_TypeDefinitionIndex = 47346;
 
 	template <typename T1, typename T2, typename T3>
 	class NPCCrowdReactionManager___c__DisplayClass24_3 : public ::System::Object

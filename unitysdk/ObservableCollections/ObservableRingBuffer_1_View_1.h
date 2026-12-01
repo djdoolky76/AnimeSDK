@@ -13,7 +13,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ObservableRingBuffer_1_View_1_TypeDefinitionIndex = 28178;
+	inline static constexpr unsigned int ObservableRingBuffer_1_View_1_TypeDefinitionIndex = 29044;
 
 	template <typename T>
 	class ObservableRingBuffer_1_View_1 : public ::System::Object

@@ -3,7 +3,7 @@
 
 namespace NPCModule::Animation
 {
-	inline static constexpr unsigned int INpcAnimationStateOwner_1_TypeDefinitionIndex = 71063;
+	inline static constexpr unsigned int INpcAnimationStateOwner_1_TypeDefinitionIndex = 48520;
 
 	template <typename T>
 	class INpcAnimationStateOwner_1

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIGENERALTIPSPOPWINDOWCONTROLLER___C__DISPLAYCLASS5_1__APPLYTIMELIMITITEMSELECTION_B__0_OFFSET UNITYSDK_OFFSET(0x175A0650)
-#define MOLEMOLE_UIGENERALTIPSPOPWINDOWCONTROLLER___C__DISPLAYCLASS5_1__CTOR_OFFSET UNITYSDK_OFFSET(0x175A0640)
+#define MOLEMOLE_UIGENERALTIPSPOPWINDOWCONTROLLER___C__DISPLAYCLASS5_1__APPLYTIMELIMITITEMSELECTION_B__0_OFFSET UNITYSDK_OFFSET(0x187E26B0)
+#define MOLEMOLE_UIGENERALTIPSPOPWINDOWCONTROLLER___C__DISPLAYCLASS5_1__CTOR_OFFSET UNITYSDK_OFFSET(0x187E26A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralTipsPopWindowController___c__DisplayClass5_1_TypeDefinitionIndex = 73789;
+	inline static constexpr unsigned int UIGeneralTipsPopWindowController___c__DisplayClass5_1_TypeDefinitionIndex = 96084;
 
 	template <typename T>
 	class UIGeneralTipsPopWindowController___c__DisplayClass5_1 : public ::System::Object

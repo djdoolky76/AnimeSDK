@@ -3,7 +3,7 @@
 
 namespace FlexBuffers
 {
-	inline static constexpr unsigned int IFlexStringInternCache_TypeDefinitionIndex = 6759;
+	inline static constexpr unsigned int IFlexStringInternCache_TypeDefinitionIndex = 6762;
 
 	class IFlexStringInternCache
 	{

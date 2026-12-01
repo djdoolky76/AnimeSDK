@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_IPoseInertializationBoneDeltaData_TypeDefinitionIndex = 81245;
+	inline static constexpr unsigned int AnimationSubManager_IPoseInertializationBoneDeltaData_TypeDefinitionIndex = 84339;
 
 	class AnimationSubManager_IPoseInertializationBoneDeltaData
 	{

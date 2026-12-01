@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int Overflow_TypeDefinitionIndex = 27486;
+	inline static constexpr unsigned int Overflow_TypeDefinitionIndex = 28380;
 
 	enum class Overflow : ::System::Int32
 	{

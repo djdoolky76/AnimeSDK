@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssS2_GenRoutePointAreaConfig_TypeDefinitionIndex = 93060;
+	inline static constexpr unsigned int AbyssS2_GenRoutePointAreaConfig_TypeDefinitionIndex = 82913;
 
 	struct alignas(4) AbyssS2_GenRoutePointAreaConfig
 	{

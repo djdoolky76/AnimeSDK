@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BIPHFLEBDIA.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/GCKKBLDNHBJ.h"
+
+class KCMNMCHENCC;
+
+#define KCMNMCHENCC_PFJECEIFAPA_EEMABMDPFNP_OFFSET UNITYSDK_OFFSET(0x1C98BF70)
+#define KCMNMCHENCC_PFJECEIFAPA_PKCNODFKCPA_OFFSET UNITYSDK_OFFSET(0x1C98BD20)
+#define KCMNMCHENCC_PFJECEIFAPA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C98BD10)
+
+inline static constexpr unsigned int KCMNMCHENCC_PFJECEIFAPA_TypeDefinitionIndex = 62408;
+
+class KCMNMCHENCC_PFJECEIFAPA : public ::System::Object
+{
+public:
+	::BIPHFLEBDIA IODFEGEGHLJ; // 0x10
+	::KCMNMCHENCC* FNBOEMNMCMG; // 0x28
+	::System::Int32 PAOONDCFJDG; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KCMNMCHENCC_PFJECEIFAPA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PKCNODFKCPA(::GCKKBLDNHBJ KDBNHCMKMCK)
+	{
+		return ((::System::Void(*)(::PVOID, ::GCKKBLDNHBJ))((::PBYTE)hIl2Cpp + KCMNMCHENCC_PFJECEIFAPA_PKCNODFKCPA_OFFSET))(this, KDBNHCMKMCK);
+	}
+
+	::System::Void EEMABMDPFNP(::GCKKBLDNHBJ KDBNHCMKMCK)
+	{
+		return ((::System::Void(*)(::PVOID, ::GCKKBLDNHBJ))((::PBYTE)hIl2Cpp + KCMNMCHENCC_PFJECEIFAPA_EEMABMDPFNP_OFFSET))(this, KDBNHCMKMCK);
+	}
+};

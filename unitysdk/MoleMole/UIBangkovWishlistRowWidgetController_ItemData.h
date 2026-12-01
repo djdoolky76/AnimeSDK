@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HJMJOBMIJLD.h"
-#include "unitysdk/OFDKEANKAIL.h"
+#include "unitysdk/DPAAEBMDIFF.h"
+#include "unitysdk/PEPGLPEBAKG.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIBANGKOVWISHLISTROWWIDGETCONTROLLER_ITEMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A24D290)
+#define MOLEMOLE_UIBANGKOVWISHLISTROWWIDGETCONTROLLER_ITEMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD916A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovWishlistRowWidgetController_ItemData_TypeDefinitionIndex = 65565;
+	inline static constexpr unsigned int UIBangkovWishlistRowWidgetController_ItemData_TypeDefinitionIndex = 77043;
 
 	class UIBangkovWishlistRowWidgetController_ItemData : public ::System::Object
 	{
 	public:
-		::HJMJOBMIJLD SrcType; // 0x10
-		::System::UInt32 SrcId; // 0x14
-		::OFDKEANKAIL PlayType; // 0x18
+		::System::UInt32 SrcId; // 0x10
+		::PEPGLPEBAKG PlayType; // 0x14
+		::DPAAEBMDIFF SrcType; // 0x18
 
 		::System::Void _ctor()
 		{

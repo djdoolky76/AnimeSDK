@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_BABELTOWERRANKPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x174BE7B0)
+#define MOLEMOLE_BABELTOWERRANKPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x159E17D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BabeltowerRankPageContext_TypeDefinitionIndex = 45741;
+	inline static constexpr unsigned int BabeltowerRankPageContext_TypeDefinitionIndex = 63888;
 
 	class BabeltowerRankPageContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -20,34 +20,34 @@ namespace System::Net { class EndPoint; }
 namespace System::Net { class IPAddress; }
 namespace System::Net::Sockets { class Socket; }
 
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__ACCEPTASYNC_B__0_0_OFFSET UNITYSDK_OFFSET(0x1D89A0F0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__ACCEPTASYNC_B__0_1_OFFSET UNITYSDK_OFFSET(0x1D89A170)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__ACCEPTASYNC_B__1_0_OFFSET UNITYSDK_OFFSET(0x1D89A290)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__ACCEPTASYNC_B__1_1_OFFSET UNITYSDK_OFFSET(0x1D89A320)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D89A0A0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D89A440)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__2_1_OFFSET UNITYSDK_OFFSET(0x1D89A4C0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__3_0_OFFSET UNITYSDK_OFFSET(0x1D89A5D0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__3_1_OFFSET UNITYSDK_OFFSET(0x1D89A660)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__4_0_OFFSET UNITYSDK_OFFSET(0x1D89A770)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__4_1_OFFSET UNITYSDK_OFFSET(0x1D89A800)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__5_0_OFFSET UNITYSDK_OFFSET(0x1D89A910)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__5_1_OFFSET UNITYSDK_OFFSET(0x1D89A9A0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D89A0E0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEASYNC_B__6_0_OFFSET UNITYSDK_OFFSET(0x1D89AAB0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEASYNC_B__6_1_OFFSET UNITYSDK_OFFSET(0x1D89ABE0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEASYNC_B__7_0_OFFSET UNITYSDK_OFFSET(0x1D89AD50)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEASYNC_B__7_1_OFFSET UNITYSDK_OFFSET(0x1D89AE50)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEFROMASYNC_B__8_0_OFFSET UNITYSDK_OFFSET(0x1D89AFC0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEFROMASYNC_B__8_1_OFFSET UNITYSDK_OFFSET(0x1D89B1B0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEMESSAGEFROMASYNC_B__9_0_OFFSET UNITYSDK_OFFSET(0x1D89B3B0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEMESSAGEFROMASYNC_B__9_1_OFFSET UNITYSDK_OFFSET(0x1D89B580)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDASYNC_B__10_0_OFFSET UNITYSDK_OFFSET(0x1D89B7E0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDASYNC_B__10_1_OFFSET UNITYSDK_OFFSET(0x1D89B910)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDASYNC_B__11_0_OFFSET UNITYSDK_OFFSET(0x1D89BA80)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDASYNC_B__11_1_OFFSET UNITYSDK_OFFSET(0x1D89BB80)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDTOASYNC_B__12_0_OFFSET UNITYSDK_OFFSET(0x1D89BCF0)
-#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDTOASYNC_B__12_1_OFFSET UNITYSDK_OFFSET(0x1D89BDA0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__ACCEPTASYNC_B__0_0_OFFSET UNITYSDK_OFFSET(0x1EF97400)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__ACCEPTASYNC_B__0_1_OFFSET UNITYSDK_OFFSET(0x1EF97480)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__ACCEPTASYNC_B__1_0_OFFSET UNITYSDK_OFFSET(0x1EF975A0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__ACCEPTASYNC_B__1_1_OFFSET UNITYSDK_OFFSET(0x1EF97630)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF973B0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__2_0_OFFSET UNITYSDK_OFFSET(0x1EF97750)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__2_1_OFFSET UNITYSDK_OFFSET(0x1EF977D0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__3_0_OFFSET UNITYSDK_OFFSET(0x1EF978E0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__3_1_OFFSET UNITYSDK_OFFSET(0x1EF97970)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__4_0_OFFSET UNITYSDK_OFFSET(0x1EF97A80)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__4_1_OFFSET UNITYSDK_OFFSET(0x1EF97B10)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__5_0_OFFSET UNITYSDK_OFFSET(0x1EF97C20)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CONNECTASYNC_B__5_1_OFFSET UNITYSDK_OFFSET(0x1EF97CB0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF973F0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEASYNC_B__6_0_OFFSET UNITYSDK_OFFSET(0x1EF97DC0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEASYNC_B__6_1_OFFSET UNITYSDK_OFFSET(0x1EF97EF0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEASYNC_B__7_0_OFFSET UNITYSDK_OFFSET(0x1EF98060)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEASYNC_B__7_1_OFFSET UNITYSDK_OFFSET(0x1EF98160)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEFROMASYNC_B__8_0_OFFSET UNITYSDK_OFFSET(0x1EF982D0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEFROMASYNC_B__8_1_OFFSET UNITYSDK_OFFSET(0x1EF984C0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEMESSAGEFROMASYNC_B__9_0_OFFSET UNITYSDK_OFFSET(0x1EF986C0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__RECEIVEMESSAGEFROMASYNC_B__9_1_OFFSET UNITYSDK_OFFSET(0x1EF98890)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDASYNC_B__10_0_OFFSET UNITYSDK_OFFSET(0x1EF98AF0)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDASYNC_B__10_1_OFFSET UNITYSDK_OFFSET(0x1EF98C20)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDASYNC_B__11_0_OFFSET UNITYSDK_OFFSET(0x1EF98D90)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDASYNC_B__11_1_OFFSET UNITYSDK_OFFSET(0x1EF98E90)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDTOASYNC_B__12_0_OFFSET UNITYSDK_OFFSET(0x1EF99000)
+#define SYSTEM_NET_SOCKETS_SOCKETTASKEXTENSIONS___C__SENDTOASYNC_B__12_1_OFFSET UNITYSDK_OFFSET(0x1EF990B0)
 
 namespace System::Net::Sockets
 {
@@ -56,113 +56,113 @@ namespace System::Net::Sockets
 	class SocketTaskExtensions___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::IAsyncResult*, ::System::Int32>** StaticGet___9__7_1()
+		static ::System::Func_5<::System::Net::Sockets::Socket*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::System::IAsyncResult*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2ED0);
+			return (::System::Func_5<::System::Net::Sockets::Socket*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2ED0);
 		}
-		static ::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__8_0()
+		static ::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::Socket*>** StaticGet___9__1_1()
 		{
-			return (::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2ED8);
+			return (::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::Socket*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2ED8);
+		}
+		static ::System::Func_3<::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__0_0()
+		{
+			return (::System::Func_3<::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2EE0);
 		}
 		static ::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::Socket*>** StaticGet___9__0_1()
 		{
-			return (::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::Socket*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2EE0);
+			return (::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::Socket*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2EE8);
 		}
-		static ::System::Action_1<::System::IAsyncResult*>** StaticGet___9__3_1()
+		static ::System::Func_2<::System::IAsyncResult*, ::System::Int32>** StaticGet___9__6_1()
 		{
-			return (::System::Action_1<::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2EE8);
+			return (::System::Func_2<::System::IAsyncResult*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2EF0);
 		}
-		static ::System::Func_4<::System::Net::EndPoint*, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__2_0()
+		static ::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__8_0()
 		{
-			return (::System::Func_4<::System::Net::EndPoint*, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2EF0);
+			return (::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2EF8);
 		}
-		static ::System::Func_5<::Il2CppArray<::System::Net::IPAddress*>*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__4_0()
+		static ::System::Func_4<::System::ArraySegment_1<::System::Byte>, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__9_0()
 		{
-			return (::System::Func_5<::Il2CppArray<::System::Net::IPAddress*>*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2EF8);
-		}
-		static ::System::Action_1<::System::IAsyncResult*>** StaticGet___9__2_1()
-		{
-			return (::System::Action_1<::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F00);
-		}
-		static ::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::SocketReceiveMessageFromResult>** StaticGet___9__9_1()
-		{
-			return (::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::SocketReceiveMessageFromResult>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F08);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F10);
-		}
-		static ::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__10_0()
-		{
-			return (::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F18);
+			return (::System::Func_4<::System::ArraySegment_1<::System::Byte>, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F00);
 		}
 		static ::System::Action_1<::System::IAsyncResult*>** StaticGet___9__5_1()
 		{
-			return (::System::Action_1<::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F20);
+			return (::System::Action_1<::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F08);
+		}
+		static ::System::Action_1<::System::IAsyncResult*>** StaticGet___9__3_1()
+		{
+			return (::System::Action_1<::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F10);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F18);
+		}
+		static ::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__10_0()
+		{
+			return (::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F20);
 		}
 		static ::System::Action_1<::System::IAsyncResult*>** StaticGet___9__4_1()
 		{
 			return (::System::Action_1<::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F28);
 		}
-		static ::System::Func_5<::System::Collections::Generic::IList_1<::System::ArraySegment_1<::System::Byte>>*, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__11_0()
+		static ::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::SocketReceiveFromResult>** StaticGet___9__8_1()
 		{
-			return (::System::Func_5<::System::Collections::Generic::IList_1<::System::ArraySegment_1<::System::Byte>>*, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F30);
-		}
-		static ::System::Func_5<::System::Net::Sockets::Socket*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__1_0()
-		{
-			return (::System::Func_5<::System::Net::Sockets::Socket*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F38);
-		}
-		static ::System::Func_2<::System::IAsyncResult*, ::System::Int32>** StaticGet___9__12_1()
-		{
-			return (::System::Func_2<::System::IAsyncResult*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F40);
-		}
-		static ::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::Socket*>** StaticGet___9__1_1()
-		{
-			return (::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::Socket*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F48);
-		}
-		static ::System::Func_5<::System::Net::IPAddress*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__3_0()
-		{
-			return (::System::Func_5<::System::Net::IPAddress*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F50);
+			return (::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::SocketReceiveFromResult>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F30);
 		}
 		static ::System::Func_5<::System::String*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__5_0()
 		{
-			return (::System::Func_5<::System::String*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F58);
+			return (::System::Func_5<::System::String*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F38);
 		}
-		static ::System::Func_6<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::Net::EndPoint*, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__12_0()
+		static ::System::Func_2<::System::IAsyncResult*, ::System::Int32>** StaticGet___9__7_1()
 		{
-			return (::System::Func_6<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::Net::EndPoint*, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F60);
-		}
-		static ::System::Func_2<::System::IAsyncResult*, ::System::Int32>** StaticGet___9__6_1()
-		{
-			return (::System::Func_2<::System::IAsyncResult*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F68);
-		}
-		static ::System::Func_4<::System::ArraySegment_1<::System::Byte>, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__9_0()
-		{
-			return (::System::Func_4<::System::ArraySegment_1<::System::Byte>, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F70);
-		}
-		static ::System::Func_5<::System::Collections::Generic::IList_1<::System::ArraySegment_1<::System::Byte>>*, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__7_0()
-		{
-			return (::System::Func_5<::System::Collections::Generic::IList_1<::System::ArraySegment_1<::System::Byte>>*, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F78);
-		}
-		static ::System::Func_2<::System::IAsyncResult*, ::System::Int32>** StaticGet___9__10_1()
-		{
-			return (::System::Func_2<::System::IAsyncResult*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F80);
-		}
-		static ::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__6_0()
-		{
-			return (::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F88);
-		}
-		static ::System::Func_3<::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__0_0()
-		{
-			return (::System::Func_3<::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F90);
-		}
-		static ::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::SocketReceiveFromResult>** StaticGet___9__8_1()
-		{
-			return (::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::SocketReceiveFromResult>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F98);
+			return (::System::Func_2<::System::IAsyncResult*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F40);
 		}
 		static ::System::Func_2<::System::IAsyncResult*, ::System::Int32>** StaticGet___9__11_1()
 		{
-			return (::System::Func_2<::System::IAsyncResult*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2FA0);
+			return (::System::Func_2<::System::IAsyncResult*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F48);
+		}
+		static ::System::Func_6<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::Net::EndPoint*, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__12_0()
+		{
+			return (::System::Func_6<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::Net::EndPoint*, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F50);
+		}
+		static ::System::Func_5<::Il2CppArray<::System::Net::IPAddress*>*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__4_0()
+		{
+			return (::System::Func_5<::Il2CppArray<::System::Net::IPAddress*>*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F58);
+		}
+		static ::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__6_0()
+		{
+			return (::System::Func_5<::System::ArraySegment_1<::System::Byte>, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F60);
+		}
+		static ::System::Func_5<::System::Net::IPAddress*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__3_0()
+		{
+			return (::System::Func_5<::System::Net::IPAddress*, ::System::Int32, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F68);
+		}
+		static ::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::SocketReceiveMessageFromResult>** StaticGet___9__9_1()
+		{
+			return (::System::Func_2<::System::IAsyncResult*, ::System::Net::Sockets::SocketReceiveMessageFromResult>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F70);
+		}
+		static ::System::Func_2<::System::IAsyncResult*, ::System::Int32>** StaticGet___9__12_1()
+		{
+			return (::System::Func_2<::System::IAsyncResult*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F78);
+		}
+		static ::System::Func_5<::System::Collections::Generic::IList_1<::System::ArraySegment_1<::System::Byte>>*, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__11_0()
+		{
+			return (::System::Func_5<::System::Collections::Generic::IList_1<::System::ArraySegment_1<::System::Byte>>*, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F80);
+		}
+		static ::System::Func_2<::System::IAsyncResult*, ::System::Int32>** StaticGet___9__10_1()
+		{
+			return (::System::Func_2<::System::IAsyncResult*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F88);
+		}
+		static ::System::Func_4<::System::Net::EndPoint*, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__2_0()
+		{
+			return (::System::Func_4<::System::Net::EndPoint*, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F90);
+		}
+		static ::System::Action_1<::System::IAsyncResult*>** StaticGet___9__2_1()
+		{
+			return (::System::Action_1<::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2F98);
+		}
+		static ::System::Func_5<::System::Collections::Generic::IList_1<::System::ArraySegment_1<::System::Byte>>*, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__7_0()
+		{
+			return (::System::Func_5<::System::Collections::Generic::IList_1<::System::ArraySegment_1<::System::Byte>>*, ::System::Net::Sockets::SocketFlags, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(SocketTaskExtensions___c_TypeDefinitionIndex)->GetStaticField(0x2FA0);
 		}
 
 		static ::System::Void _cctor()

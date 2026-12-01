@@ -4,23 +4,23 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_BOXCOLLISIONDETECT_ATTACHPATTERNMETHOD_OFFSET UNITYSDK_OFFSET(0xFAB6280)
-#define MOLEMOLE_CONFIG_BOXCOLLISIONDETECT_TOSTRING_OFFSET UNITYSDK_OFFSET(0xFAB6340)
-#define MOLEMOLE_CONFIG_BOXCOLLISIONDETECT__CTOR_OFFSET UNITYSDK_OFFSET(0xFAB63B0)
-#define MOLEMOLE_CONFIG_BOXCOLLISIONDETECT___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0xFAB63D0)
+#define MOLEMOLE_CONFIG_BOXCOLLISIONDETECT_ATTACHPATTERNMETHOD_OFFSET UNITYSDK_OFFSET(0x125A46D0)
+#define MOLEMOLE_CONFIG_BOXCOLLISIONDETECT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x125A4790)
+#define MOLEMOLE_CONFIG_BOXCOLLISIONDETECT__CTOR_OFFSET UNITYSDK_OFFSET(0x125A4800)
+#define MOLEMOLE_CONFIG_BOXCOLLISIONDETECT___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x125A4820)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int BoxCollisionDetect_TypeDefinitionIndex = 70918;
+	inline static constexpr unsigned int BoxCollisionDetect_TypeDefinitionIndex = 79204;
 
 	class BoxCollisionDetect : public ::MoleMole::Config::CollisionDetect
 	{
 	public:
 		::System::String* eHorizontalOff; // 0x80
 		::System::String* eVerticalOff; // 0x88
-		::System::Single height; // 0x90
-		::System::Single width; // 0x94
-		::System::Single distance; // 0x98
+		::System::Single width; // 0x90
+		::System::Single distance; // 0x94
+		::System::Single height; // 0x98
 
 		::System::Void _ctor()
 		{

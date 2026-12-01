@@ -6,7 +6,7 @@ namespace System { template <typename T> class Comparison_1; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int BaseCameraController_2___c_TypeDefinitionIndex = 36161;
+	inline static constexpr unsigned int BaseCameraController_2___c_TypeDefinitionIndex = 37078;
 
 	template <typename T1, typename T2>
 	class BaseCameraController_2___c : public ::System::Object

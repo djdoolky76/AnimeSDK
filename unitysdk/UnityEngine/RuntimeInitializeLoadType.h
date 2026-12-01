@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RuntimeInitializeLoadType_TypeDefinitionIndex = 5358;
+	inline static constexpr unsigned int RuntimeInitializeLoadType_TypeDefinitionIndex = 5360;
 
 	enum class RuntimeInitializeLoadType : ::System::Int32
 	{

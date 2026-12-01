@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOINTERACTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x12877480)
+#define MONOINTERACTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x15FA2310)
 
-inline static constexpr unsigned int MonoInteractParam_TypeDefinitionIndex = 40313;
+inline static constexpr unsigned int MonoInteractParam_TypeDefinitionIndex = 63408;
 
 class MonoInteractParam : public ::UnityEngine::MonoBehaviour
 {

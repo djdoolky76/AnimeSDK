@@ -7,13 +7,13 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::UI::Extension { class UILinearTransition; }
 
-#define MOLEMOLE_MONOLINEARTRANSITION_REFRESH_OFFSET UNITYSDK_OFFSET(0x13EFDCF0)
-#define MOLEMOLE_MONOLINEARTRANSITION_UPDATE_OFFSET UNITYSDK_OFFSET(0x13EFDCA0)
-#define MOLEMOLE_MONOLINEARTRANSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x13EFDFE0)
+#define MOLEMOLE_MONOLINEARTRANSITION_REFRESH_OFFSET UNITYSDK_OFFSET(0x15313410)
+#define MOLEMOLE_MONOLINEARTRANSITION_UPDATE_OFFSET UNITYSDK_OFFSET(0x153133C0)
+#define MOLEMOLE_MONOLINEARTRANSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x15313700)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoLinearTransition_TypeDefinitionIndex = 86747;
+	inline static constexpr unsigned int MonoLinearTransition_TypeDefinitionIndex = 77210;
 
 	class MonoLinearTransition : public ::UnityEngine::MonoBehaviour
 	{

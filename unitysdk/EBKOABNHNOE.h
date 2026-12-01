@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int EBKOABNHNOE_TypeDefinitionIndex = 98603;
+
+enum class EBKOABNHNOE : ::System::Int32
+{
+	BOOCMBJKELL = 20011,
+	OLNMNALNGFO = 20200,
+	OLOELGEEOKJ = 20010,
+	GJNPPECCMPC = 20009,
+	HMMPADCHHGP = 20003,
+	JCLFLJODKAN = 20006,
+	FPFNAPEONOI = 20100,
+	AGBNBLNPIGB = 20012,
+	MGDHLDNPCBE = 20004,
+	OHCOJECPNLI = 20002,
+	FBBKPOGNPLE = 20005,
+	MNFOGAHOMBG = 20001,
+	BJAFCFBNEPM = 20013,
+};

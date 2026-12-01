@@ -7,18 +7,18 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CHARACTERASSISTAIMCONFIG_MOLEMOLE_CONFIG_ICHARACTERASSISTAIMCONFIG_GET_LABEL_OFFSET UNITYSDK_OFFSET(0x1652CFF0)
-#define MOLEMOLE_CONFIG_CHARACTERASSISTAIMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1652D060)
+#define MOLEMOLE_CONFIG_CHARACTERASSISTAIMCONFIG_MOLEMOLE_CONFIG_ICHARACTERASSISTAIMCONFIG_GET_LABEL_OFFSET UNITYSDK_OFFSET(0x1AB0AD20)
+#define MOLEMOLE_CONFIG_CHARACTERASSISTAIMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB0AD90)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CharacterAssistAimConfig_TypeDefinitionIndex = 77921;
+	inline static constexpr unsigned int CharacterAssistAimConfig_TypeDefinitionIndex = 67951;
 
 	class CharacterAssistAimConfig : public ::System::Object
 	{
 	public:
-		::MoleMole::Config::CharacterAimAutoTargeting aimAutoTargeting; // 0x10
-		::MoleMole::Config::CharacterAimSlowdown aimSlowdown; // 0x28
+		::MoleMole::Config::CharacterAimSlowdown aimSlowdown; // 0x10
+		::MoleMole::Config::CharacterAimAutoTargeting aimAutoTargeting; // 0x30
 		::System::String* aimAssistTargetKey; // 0x48
 		::System::Boolean enableMultiSnapPoints; // 0x50
 		::System::Byte _padding0[0x3];

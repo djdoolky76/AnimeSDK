@@ -8,11 +8,11 @@ namespace UnityEngine { class BoxCollider; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define MONOSCENEMAP3DBLOCKDITHERPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x17268710)
-#define MONOSCENEMAP3DBLOCKDITHERPROXY_TRIGGER_OFFSET UNITYSDK_OFFSET(0x17268820)
-#define MONOSCENEMAP3DBLOCKDITHERPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x17268BF0)
+#define MONOSCENEMAP3DBLOCKDITHERPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x14FC6610)
+#define MONOSCENEMAP3DBLOCKDITHERPROXY_TRIGGER_OFFSET UNITYSDK_OFFSET(0x14FC6720)
+#define MONOSCENEMAP3DBLOCKDITHERPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x14FC6AF0)
 
-inline static constexpr unsigned int MonoSceneMap3DBlockDitherProxy_TypeDefinitionIndex = 73073;
+inline static constexpr unsigned int MonoSceneMap3DBlockDitherProxy_TypeDefinitionIndex = 64053;
 
 class MonoSceneMap3DBlockDitherProxy : public ::UnityEngine::MonoBehaviour
 {

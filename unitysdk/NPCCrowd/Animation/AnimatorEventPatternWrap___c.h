@@ -5,24 +5,24 @@
 namespace MoleMole::Config { class AnimatorEvent; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define NPCCROWD_ANIMATION_ANIMATOREVENTPATTERNWRAP___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x10DC0150)
-#define NPCCROWD_ANIMATION_ANIMATOREVENTPATTERNWRAP___C__CTOR_OFFSET UNITYSDK_OFFSET(0x10DC0190)
-#define NPCCROWD_ANIMATION_ANIMATOREVENTPATTERNWRAP___C___CTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x10DC01A0)
+#define NPCCROWD_ANIMATION_ANIMATOREVENTPATTERNWRAP___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1411C330)
+#define NPCCROWD_ANIMATION_ANIMATOREVENTPATTERNWRAP___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1411C370)
+#define NPCCROWD_ANIMATION_ANIMATOREVENTPATTERNWRAP___C___CTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x1411C380)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimatorEventPatternWrap___c_TypeDefinitionIndex = 60573;
+	inline static constexpr unsigned int AnimatorEventPatternWrap___c_TypeDefinitionIndex = 89508;
 
 	class AnimatorEventPatternWrap___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::MoleMole::Config::AnimatorEvent*>** StaticGet___9__4_0()
-		{
-			return (::System::Comparison_1<::MoleMole::Config::AnimatorEvent*>**)Il2CppClass::FromTypeDefinitionIndex(AnimatorEventPatternWrap___c_TypeDefinitionIndex)->GetStaticField(0x4C7D0);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(AnimatorEventPatternWrap___c_TypeDefinitionIndex)->GetStaticField(0x4C7D8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(AnimatorEventPatternWrap___c_TypeDefinitionIndex)->GetStaticField(0x4C3A0);
+		}
+		static ::System::Comparison_1<::MoleMole::Config::AnimatorEvent*>** StaticGet___9__4_0()
+		{
+			return (::System::Comparison_1<::MoleMole::Config::AnimatorEvent*>**)Il2CppClass::FromTypeDefinitionIndex(AnimatorEventPatternWrap___c_TypeDefinitionIndex)->GetStaticField(0x4C3A8);
 		}
 
 		static ::System::Void _cctor()

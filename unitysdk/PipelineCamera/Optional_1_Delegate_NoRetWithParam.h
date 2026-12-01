@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int Optional_1_Delegate_NoRetWithParam_TypeDefinitionIndex = 36353;
+	inline static constexpr unsigned int Optional_1_Delegate_NoRetWithParam_TypeDefinitionIndex = 37271;
 
 	template <typename T>
 	class Optional_1_Delegate_NoRetWithParam : public ::System::MulticastDelegate

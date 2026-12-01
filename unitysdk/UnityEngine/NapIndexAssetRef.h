@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int NapIndexAssetRef_TypeDefinitionIndex = 7690;
+	inline static constexpr unsigned int NapIndexAssetRef_TypeDefinitionIndex = 7695;
 
 	struct alignas(4) NapIndexAssetRef
 	{

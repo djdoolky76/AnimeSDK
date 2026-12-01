@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_EXTENSIONS_ANIMATIONCURVEEXT_VALUEISONE_OFFSET UNITYSDK_OFFSET(0x1ED5A370)
+#define FLUFFYUNDERWARE_DEVTOOLS_EXTENSIONS_ANIMATIONCURVEEXT_VALUEISONE_OFFSET UNITYSDK_OFFSET(0x204D3550)
 
 namespace FluffyUnderware::DevTools::Extensions
 {
-	inline static constexpr unsigned int AnimationCurveExt_TypeDefinitionIndex = 28440;
+	inline static constexpr unsigned int AnimationCurveExt_TypeDefinitionIndex = 29336;
 
 	class AnimationCurveExt : public ::System::Object
 	{

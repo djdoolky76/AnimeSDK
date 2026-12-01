@@ -3,7 +3,7 @@
 
 namespace ParadoxNotion::Serialization
 {
-	inline static constexpr unsigned int GeneralUsage_TypeDefinitionIndex = 30476;
+	inline static constexpr unsigned int GeneralUsage_TypeDefinitionIndex = 31225;
 
 	enum class GeneralUsage : ::System::Int32
 	{

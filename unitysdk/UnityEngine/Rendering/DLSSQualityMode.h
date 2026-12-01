@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DLSSQualityMode_TypeDefinitionIndex = 6149;
+	inline static constexpr unsigned int DLSSQualityMode_TypeDefinitionIndex = 6152;
 
 	enum class DLSSQualityMode : ::System::Int32
 	{

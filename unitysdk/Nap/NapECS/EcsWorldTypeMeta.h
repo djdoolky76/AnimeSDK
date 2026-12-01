@@ -6,7 +6,7 @@ namespace System { class Type; }
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsWorldTypeMeta_TypeDefinitionIndex = 36032;
+	inline static constexpr unsigned int EcsWorldTypeMeta_TypeDefinitionIndex = 36949;
 
 	struct alignas(8) EcsWorldTypeMeta
 	{

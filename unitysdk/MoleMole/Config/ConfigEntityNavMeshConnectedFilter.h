@@ -4,12 +4,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYNAVMESHCONNECTEDFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x11E8E3E0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYNAVMESHCONNECTEDFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x11E8ECA0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYNAVMESHCONNECTEDFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x1365CE30)
+#define MOLEMOLE_CONFIG_CONFIGENTITYNAVMESHCONNECTEDFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1365D6F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityNavMeshConnectedFilter_TypeDefinitionIndex = 69283;
+	inline static constexpr unsigned int ConfigEntityNavMeshConnectedFilter_TypeDefinitionIndex = 43053;
 
 	class ConfigEntityNavMeshConnectedFilter : public ::MoleMole::Config::ConfigEntityFilter
 	{

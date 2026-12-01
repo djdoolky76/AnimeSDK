@@ -3,14 +3,14 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int ENPCInteraction_TypeDefinitionIndex = 15352;
+	inline static constexpr unsigned int ENPCInteraction_TypeDefinitionIndex = 15910;
 
 	enum class ENPCInteraction : ::System::Int16
 	{
-		EnumCount = 5,
-		OnInteract = 2,
 		OnAddInteract = 3,
+		EnumCount = 5,
 		OnEnd = 1,
+		OnInteract = 2,
 		OnStart = 0,
 		OnRemoveInteract = 4,
 	};

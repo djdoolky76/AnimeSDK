@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_ProtocolType_TypeDefinitionIndex = 35263;
+	inline static constexpr unsigned int MHYSDKC_ProtocolType_TypeDefinitionIndex = 36171;
 
 	class MHYSDKC_ProtocolType : public ::System::Object
 	{

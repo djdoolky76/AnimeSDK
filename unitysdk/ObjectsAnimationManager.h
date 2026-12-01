@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HNGFDKLCIBE.h"
+#include "unitysdk/CLANECLGMMO.h"
 #include "unitysdk/MoleMole/NapLevel_MonoSceneAnimationHandler.h"
 
 class ObjectsAnimationByCameraWithKey;
@@ -8,14 +8,14 @@ namespace MoleMole { class SceneObjectCaptureMono; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OBJECTSANIMATIONMANAGER_FINDTARGETBYKEY_OFFSET UNITYSDK_OFFSET(0x16F97A90)
-#define OBJECTSANIMATIONMANAGER_ONSCENEANIMATIONINTERRUPT_OFFSET UNITYSDK_OFFSET(0x16F98190)
-#define OBJECTSANIMATIONMANAGER_ONSCENEANIMATIONPLAY_OFFSET UNITYSDK_OFFSET(0x16F97830)
-#define OBJECTSANIMATIONMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x16F98310)
-#define OBJECTSANIMATIONMANAGER___BASE_ONSCENEANIMATIONINTERRUPT_OFFSET UNITYSDK_OFFSET(0x16F983F0)
-#define OBJECTSANIMATIONMANAGER___BASE_ONSCENEANIMATIONPLAY_OFFSET UNITYSDK_OFFSET(0x16F98480)
+#define OBJECTSANIMATIONMANAGER_FINDTARGETBYKEY_OFFSET UNITYSDK_OFFSET(0x17B5F530)
+#define OBJECTSANIMATIONMANAGER_ONSCENEANIMATIONINTERRUPT_OFFSET UNITYSDK_OFFSET(0x17B5FC30)
+#define OBJECTSANIMATIONMANAGER_ONSCENEANIMATIONPLAY_OFFSET UNITYSDK_OFFSET(0x17B5F360)
+#define OBJECTSANIMATIONMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x17B5FDB0)
+#define OBJECTSANIMATIONMANAGER___BASE_ONSCENEANIMATIONINTERRUPT_OFFSET UNITYSDK_OFFSET(0x17B5FE90)
+#define OBJECTSANIMATIONMANAGER___BASE_ONSCENEANIMATIONPLAY_OFFSET UNITYSDK_OFFSET(0x17B5FF20)
 
-inline static constexpr unsigned int ObjectsAnimationManager_TypeDefinitionIndex = 90411;
+inline static constexpr unsigned int ObjectsAnimationManager_TypeDefinitionIndex = 48667;
 
 class ObjectsAnimationManager : public ::MoleMole::NapLevel_MonoSceneAnimationHandler
 {
@@ -28,14 +28,14 @@ public:
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OBJECTSANIMATIONMANAGER__CTOR_OFFSET))(this);
 	}
 
-	::HNGFDKLCIBE OnSceneAnimationPlay(::System::String* sceneDynamicKey, ::System::Int32 animationStartFrame, ::System::Int32 animationStopFrame, ::System::Boolean isLoop, ::System::Boolean isResume)
+	::CLANECLGMMO OnSceneAnimationPlay(::System::String* sceneDynamicKey, ::System::Int32 animationStartFrame, ::System::Int32 animationStopFrame, ::System::Boolean isLoop, ::System::Boolean isResume)
 	{
-		return ((::HNGFDKLCIBE(*)(::PVOID, ::System::String*, ::System::Int32, ::System::Int32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + OBJECTSANIMATIONMANAGER_ONSCENEANIMATIONPLAY_OFFSET))(this, sceneDynamicKey, animationStartFrame, animationStopFrame, isLoop, isResume);
+		return ((::CLANECLGMMO(*)(::PVOID, ::System::String*, ::System::Int32, ::System::Int32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + OBJECTSANIMATIONMANAGER_ONSCENEANIMATIONPLAY_OFFSET))(this, sceneDynamicKey, animationStartFrame, animationStopFrame, isLoop, isResume);
 	}
 
-	::HNGFDKLCIBE OnSceneAnimationInterrupt(::System::String* sceneDynamicKey)
+	::CLANECLGMMO OnSceneAnimationInterrupt(::System::String* sceneDynamicKey)
 	{
-		return ((::HNGFDKLCIBE(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + OBJECTSANIMATIONMANAGER_ONSCENEANIMATIONINTERRUPT_OFFSET))(this, sceneDynamicKey);
+		return ((::CLANECLGMMO(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + OBJECTSANIMATIONMANAGER_ONSCENEANIMATIONINTERRUPT_OFFSET))(this, sceneDynamicKey);
 	}
 
 	::ObjectsAnimationByCameraWithKey* FindTargetByKey(::System::String* key)
@@ -43,13 +43,13 @@ public:
 		return ((::ObjectsAnimationByCameraWithKey*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + OBJECTSANIMATIONMANAGER_FINDTARGETBYKEY_OFFSET))(this, key);
 	}
 
-	::HNGFDKLCIBE __base_OnSceneAnimationInterrupt(::System::String* P0)
+	::CLANECLGMMO __base_OnSceneAnimationInterrupt(::System::String* P0)
 	{
-		return ((::HNGFDKLCIBE(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + OBJECTSANIMATIONMANAGER___BASE_ONSCENEANIMATIONINTERRUPT_OFFSET))(this, P0);
+		return ((::CLANECLGMMO(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + OBJECTSANIMATIONMANAGER___BASE_ONSCENEANIMATIONINTERRUPT_OFFSET))(this, P0);
 	}
 
-	::HNGFDKLCIBE __base_OnSceneAnimationPlay(::System::String* P0, ::System::Int32 P1, ::System::Int32 P2, ::System::Boolean P3, ::System::Boolean P4)
+	::CLANECLGMMO __base_OnSceneAnimationPlay(::System::String* P0, ::System::Int32 P1, ::System::Int32 P2, ::System::Boolean P3, ::System::Boolean P4)
 	{
-		return ((::HNGFDKLCIBE(*)(::PVOID, ::System::String*, ::System::Int32, ::System::Int32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + OBJECTSANIMATIONMANAGER___BASE_ONSCENEANIMATIONPLAY_OFFSET))(this, P0, P1, P2, P3, P4);
+		return ((::CLANECLGMMO(*)(::PVOID, ::System::String*, ::System::Int32, ::System::Int32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + OBJECTSANIMATIONMANAGER___BASE_ONSCENEANIMATIONPLAY_OFFSET))(this, P0, P1, P2, P3, P4);
 	}
 };

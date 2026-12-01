@@ -10,28 +10,28 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NODEGRAPH_MAINCITY_SWITCHBOOL_ONNODEACTIVE_OFFSET UNITYSDK_OFFSET(0xE0E0960)
-#define NODEGRAPH_MAINCITY_SWITCHBOOL_ONREGISTERPARAM_OFFSET UNITYSDK_OFFSET(0xE0E07B0)
-#define NODEGRAPH_MAINCITY_SWITCHBOOL__CTOR_OFFSET UNITYSDK_OFFSET(0xE0DFB60)
-#define NODEGRAPH_MAINCITY_SWITCHBOOL__ONREGISTERPARAM_B__10_0_OFFSET UNITYSDK_OFFSET(0xE0E0B50)
-#define NODEGRAPH_MAINCITY_SWITCHBOOL__ONREGISTERPARAM_B__10_1_OFFSET UNITYSDK_OFFSET(0xE0E0B80)
-#define NODEGRAPH_MAINCITY_SWITCHBOOL___BASE_ONNODEACTIVE_OFFSET UNITYSDK_OFFSET(0xE0E0BB0)
-#define NODEGRAPH_MAINCITY_SWITCHBOOL___BASE_ONREGISTERPARAM_OFFSET UNITYSDK_OFFSET(0xE0E0BC0)
+#define NODEGRAPH_MAINCITY_SWITCHBOOL_ONNODEACTIVE_OFFSET UNITYSDK_OFFSET(0x12A5B620)
+#define NODEGRAPH_MAINCITY_SWITCHBOOL_ONREGISTERPARAM_OFFSET UNITYSDK_OFFSET(0x12A5B470)
+#define NODEGRAPH_MAINCITY_SWITCHBOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x12A5A820)
+#define NODEGRAPH_MAINCITY_SWITCHBOOL__ONREGISTERPARAM_B__10_0_OFFSET UNITYSDK_OFFSET(0x12A5B810)
+#define NODEGRAPH_MAINCITY_SWITCHBOOL__ONREGISTERPARAM_B__10_1_OFFSET UNITYSDK_OFFSET(0x12A5B840)
+#define NODEGRAPH_MAINCITY_SWITCHBOOL___BASE_ONNODEACTIVE_OFFSET UNITYSDK_OFFSET(0x12A5B870)
+#define NODEGRAPH_MAINCITY_SWITCHBOOL___BASE_ONREGISTERPARAM_OFFSET UNITYSDK_OFFSET(0x12A5B880)
 
 namespace NodeGraph::MainCity
 {
-	inline static constexpr unsigned int SwitchBool_TypeDefinitionIndex = 57771;
+	inline static constexpr unsigned int SwitchBool_TypeDefinitionIndex = 93310;
 
 	class SwitchBool : public ::NodeGraph::GraphNodeFlow
 	{
 	public:
-		::NodeGraph::GraphOutputPort* True; // 0x58
-		::NodeGraph::GraphInputValuePort* IndexValuePort; // 0x60
+		::NodeGraph::GraphOutputPort* Index1; // 0x58
+		::NodeGraph::GraphOutputPort* False; // 0x60
 		::NodeGraph::GraphInputValuePort* ValuePort; // 0x68
-		::NodeGraph::GraphOutputPort* Index2; // 0x70
-		::NodeGraph::GraphOutputPort* Index1; // 0x78
-		::NodeGraph::GraphOutputPort* False; // 0x80
-		::NodeGraph::GraphOutputPort* Index3; // 0x88
+		::NodeGraph::GraphOutputPort* True; // 0x70
+		::NodeGraph::GraphOutputPort* Index2; // 0x78
+		::NodeGraph::GraphOutputPort* Index3; // 0x80
+		::NodeGraph::GraphInputValuePort* IndexValuePort; // 0x88
 		::System::Boolean Value; // 0x90
 		::System::Boolean IndexMode; // 0x91
 

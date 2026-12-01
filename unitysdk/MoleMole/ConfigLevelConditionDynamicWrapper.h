@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class CLFBLCIJPKD_PEPKKBJMJCD;
-class KAJAGPBJADH;
+class FINBKLLLFJO_KDHEKFMLAKA;
+class JBFOBMLAIHI;
 namespace MoleMole::Config { class DynamicInt; }
 namespace MoleMole::Config { class DynamicString; }
 
-#define MOLEMOLE_CONFIGLEVELCONDITIONDYNAMICWRAPPER_CREATE_OFFSET UNITYSDK_OFFSET(0x69D3D0)
+#define MOLEMOLE_CONFIGLEVELCONDITIONDYNAMICWRAPPER_CREATE_OFFSET UNITYSDK_OFFSET(0x818C40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigLevelConditionDynamicWrapper_TypeDefinitionIndex = 70438;
+	inline static constexpr unsigned int ConfigLevelConditionDynamicWrapper_TypeDefinitionIndex = 67875;
 
 	struct alignas(8) ConfigLevelConditionDynamicWrapper
 	{
@@ -22,9 +22,9 @@ namespace MoleMole
 		::MoleMole::Config::DynamicInt* ConditionTemplate; // 0x18
 		::MoleMole::Config::DynamicString* ConditionScriptArgs; // 0x20
 
-		::CLFBLCIJPKD_PEPKKBJMJCD* Create(::KAJAGPBJADH* argMap)
+		::FINBKLLLFJO_KDHEKFMLAKA* Create(::JBFOBMLAIHI* argMap)
 		{
-			return ((::CLFBLCIJPKD_PEPKKBJMJCD*(*)(::PVOID, ::KAJAGPBJADH*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGLEVELCONDITIONDYNAMICWRAPPER_CREATE_OFFSET))(this, argMap);
+			return ((::FINBKLLLFJO_KDHEKFMLAKA*(*)(::PVOID, ::JBFOBMLAIHI*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGLEVELCONDITIONDYNAMICWRAPPER_CREATE_OFFSET))(this, argMap);
 		}
 	};
 }

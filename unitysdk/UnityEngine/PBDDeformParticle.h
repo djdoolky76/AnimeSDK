@@ -5,7 +5,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PBDDeformParticle_TypeDefinitionIndex = 18313;
+	inline static constexpr unsigned int PBDDeformParticle_TypeDefinitionIndex = 18885;
 
 	struct alignas(8) PBDDeformParticle
 	{

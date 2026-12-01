@@ -3,13 +3,13 @@
 
 namespace MoleMole::UI::FlowerShop
 {
-	inline static constexpr unsigned int EFinishJudge_TypeDefinitionIndex = 73335;
+	inline static constexpr unsigned int EFinishJudge_TypeDefinitionIndex = 52330;
 
 	enum class EFinishJudge : ::System::Int32
 	{
-		ExtraChallenge = 8,
 		Success = 2,
 		None = 0,
+		ExtraChallenge = 8,
 		MaxInCome = 4,
 	};
 }

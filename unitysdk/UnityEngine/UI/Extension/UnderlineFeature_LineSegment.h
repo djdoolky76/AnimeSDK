@@ -4,7 +4,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UnderlineFeature_LineSegment_TypeDefinitionIndex = 64286;
+	inline static constexpr unsigned int UnderlineFeature_LineSegment_TypeDefinitionIndex = 55144;
 
 	struct alignas(4) UnderlineFeature_LineSegment
 	{

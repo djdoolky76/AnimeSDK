@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/LayerMask.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDLAYERMASK_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1F5A7250)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDLAYERMASK__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5A7310)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDLAYERMASK_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x20C91750)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDLAYERMASK__CTOR_OFFSET UNITYSDK_OFFSET(0x20C91810)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedLayerMask_TypeDefinitionIndex = 33467;
+	inline static constexpr unsigned int SharedLayerMask_TypeDefinitionIndex = 34375;
 
 	class SharedLayerMask
 	{

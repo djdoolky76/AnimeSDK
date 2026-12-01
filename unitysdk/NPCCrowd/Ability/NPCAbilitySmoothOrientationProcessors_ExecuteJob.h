@@ -7,11 +7,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ABILITY_NPCABILITYSMOOTHORIENTATIONPROCESSORS_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6089B0)
+#define NPCCROWD_ABILITY_NPCABILITYSMOOTHORIENTATIONPROCESSORS_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x648A70)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilitySmoothOrientationProcessors_ExecuteJob_TypeDefinitionIndex = 70660;
+	inline static constexpr unsigned int NPCAbilitySmoothOrientationProcessors_ExecuteJob_TypeDefinitionIndex = 83956;
 
 	struct alignas(8) NPCAbilitySmoothOrientationProcessors_ExecuteJob
 	{

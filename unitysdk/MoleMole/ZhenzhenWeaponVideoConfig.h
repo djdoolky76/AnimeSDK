@@ -7,11 +7,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_ZHENZHENWEAPONVIDEOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13EB2910)
+#define MOLEMOLE_ZHENZHENWEAPONVIDEOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14E70180)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ZhenzhenWeaponVideoConfig_TypeDefinitionIndex = 51145;
+	inline static constexpr unsigned int ZhenzhenWeaponVideoConfig_TypeDefinitionIndex = 80608;
 
 	class ZhenzhenWeaponVideoConfig : public ::System::Object
 	{

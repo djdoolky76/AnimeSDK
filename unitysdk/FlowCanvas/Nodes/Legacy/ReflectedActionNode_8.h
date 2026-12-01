@@ -6,7 +6,7 @@ namespace ParadoxNotion { template <typename T1, typename T2, typename T3, typen
 
 namespace FlowCanvas::Nodes::Legacy
 {
-	inline static constexpr unsigned int ReflectedActionNode_8_TypeDefinitionIndex = 30809;
+	inline static constexpr unsigned int ReflectedActionNode_8_TypeDefinitionIndex = 30536;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8>
 	class ReflectedActionNode_8 : public ::FlowCanvas::Nodes::Legacy::ReflectedMethodNode

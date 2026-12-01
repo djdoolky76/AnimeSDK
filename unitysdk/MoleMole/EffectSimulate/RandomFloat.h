@@ -5,16 +5,16 @@
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class GUIContent; }
 
-#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_GET_CANUSERANDOM_OFFSET UNITYSDK_OFFSET(0x1B90A8D0)
-#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_HFOCKIPFMFG_OFFSET UNITYSDK_OFFSET(0x1B90A9A0)
-#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_LOGMLJPCMEP_OFFSET UNITYSDK_OFFSET(0x1B90AA00)
-#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_MJAKPCAPFNJ_OFFSET UNITYSDK_OFFSET(0x1B90A950)
-#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_SET_CANUSERANDOM_OFFSET UNITYSDK_OFFSET(0x1B90A8E0)
-#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B90A940)
+#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_FINFKDCFCLF_OFFSET UNITYSDK_OFFSET(0x12A78F80)
+#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_GET_CANUSERANDOM_OFFSET UNITYSDK_OFFSET(0x12A78E90)
+#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_GLKCPGJHMPA_OFFSET UNITYSDK_OFFSET(0x12A78F10)
+#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_KFIDOLHPBCF_OFFSET UNITYSDK_OFFSET(0x12A78FE0)
+#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_SET_CANUSERANDOM_OFFSET UNITYSDK_OFFSET(0x12A78EA0)
+#define MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT__CTOR_OFFSET UNITYSDK_OFFSET(0x12A78F00)
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int RandomFloat_TypeDefinitionIndex = 87965;
+	inline static constexpr unsigned int RandomFloat_TypeDefinitionIndex = 63409;
 
 	class RandomFloat : public ::System::Object
 	{
@@ -35,24 +35,24 @@ namespace MoleMole::EffectSimulate
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_GET_CANUSERANDOM_OFFSET))(this);
 		}
 
-		::System::Void set_canUseRandom(::System::Boolean EGEGIMGMJHN)
+		::System::Void set_canUseRandom(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_SET_CANUSERANDOM_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_SET_CANUSERANDOM_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void MJAKPCAPFNJ()
+		::System::Single GLKCPGJHMPA(::System::Single PJLGNNBPPGA)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_MJAKPCAPFNJ_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_GLKCPGJHMPA_OFFSET))(this, PJLGNNBPPGA);
 		}
 
-		::System::Single HFOCKIPFMFG(::System::Single EGEGIMGMJHN, ::UnityEngine::GUIContent* GFKCABHFFEE, ::System::Func_2<::UnityEngine::GUIContent*, ::System::Boolean>* BAOCFOGKBML)
+		::System::Single FINFKDCFCLF(::System::Single HNKPIJBBEMN, ::UnityEngine::GUIContent* GAOKKAEKNOE, ::System::Func_2<::UnityEngine::GUIContent*, ::System::Boolean>* LJHHEBEDJNF)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single, ::UnityEngine::GUIContent*, ::System::Func_2<::UnityEngine::GUIContent*, ::System::Boolean>*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_HFOCKIPFMFG_OFFSET))(this, EGEGIMGMJHN, GFKCABHFFEE, BAOCFOGKBML);
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::UnityEngine::GUIContent*, ::System::Func_2<::UnityEngine::GUIContent*, ::System::Boolean>*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_FINFKDCFCLF_OFFSET))(this, HNKPIJBBEMN, GAOKKAEKNOE, LJHHEBEDJNF);
 		}
 
-		::System::Single LOGMLJPCMEP(::System::Single JBHANCEFNHE)
+		::System::Void KFIDOLHPBCF()
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_LOGMLJPCMEP_OFFSET))(this, JBHANCEFNHE);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_RANDOMFLOAT_KFIDOLHPBCF_OFFSET))(this);
 		}
 	};
 }

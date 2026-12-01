@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_TYPEINFOBOXATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB82F20)
+#define SIRENIX_ODININSPECTOR_TYPEINFOBOXATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DC620)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int TypeInfoBoxAttribute_TypeDefinitionIndex = 7388;
+	inline static constexpr unsigned int TypeInfoBoxAttribute_TypeDefinitionIndex = 7393;
 
 	class TypeInfoBoxAttribute : public ::System::Attribute
 	{

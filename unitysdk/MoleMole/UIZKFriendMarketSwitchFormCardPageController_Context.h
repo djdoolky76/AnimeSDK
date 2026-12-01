@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZKFRIENDMARKETSWITCHFORMCARDPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0xE53CAC0)
+#define MOLEMOLE_UIZKFRIENDMARKETSWITCHFORMCARDPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1738F660)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZKFriendMarketSwitchFormCardPageController_Context_TypeDefinitionIndex = 79553;
+	inline static constexpr unsigned int UIZKFriendMarketSwitchFormCardPageController_Context_TypeDefinitionIndex = 45832;
 
 	class UIZKFriendMarketSwitchFormCardPageController_Context : public ::MoleMole::UIControllerContextBase
 	{

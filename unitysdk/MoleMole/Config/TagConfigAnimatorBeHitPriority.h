@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/Config/AnimatorBeHitTag.h"
 #include "unitysdk/MoleMole/Config/BaseConfigAnimatorBeHitPriority.h"
 
-#define MOLEMOLE_CONFIG_TAGCONFIGANIMATORBEHITPRIORITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA4DAC0)
+#define MOLEMOLE_CONFIG_TAGCONFIGANIMATORBEHITPRIORITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4F7350)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int TagConfigAnimatorBeHitPriority_TypeDefinitionIndex = 92641;
+	inline static constexpr unsigned int TagConfigAnimatorBeHitPriority_TypeDefinitionIndex = 79092;
 
 	class TagConfigAnimatorBeHitPriority : public ::MoleMole::Config::BaseConfigAnimatorBeHitPriority
 	{

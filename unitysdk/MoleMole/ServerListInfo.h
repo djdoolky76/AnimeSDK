@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/OEPFGCNCGKD.h"
+#include "unitysdk/OPOPLCFIAFK.h"
 #include "unitysdk/System/Object.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_SERVERLISTINFO_GETSERVERHOST_OFFSET UNITYSDK_OFFSET(0x198D2030)
-#define MOLEMOLE_SERVERLISTINFO_GETSERVERNAME_OFFSET UNITYSDK_OFFSET(0x198D1FB0)
-#define MOLEMOLE_SERVERLISTINFO_GETSERVERTITLE_OFFSET UNITYSDK_OFFSET(0x198D1FF0)
-#define MOLEMOLE_SERVERLISTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x198D21B0)
+#define MOLEMOLE_SERVERLISTINFO_GETSERVERHOST_OFFSET UNITYSDK_OFFSET(0x1B443460)
+#define MOLEMOLE_SERVERLISTINFO_GETSERVERNAME_OFFSET UNITYSDK_OFFSET(0x1B4433E0)
+#define MOLEMOLE_SERVERLISTINFO_GETSERVERTITLE_OFFSET UNITYSDK_OFFSET(0x1B443420)
+#define MOLEMOLE_SERVERLISTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4435E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ServerListInfo_TypeDefinitionIndex = 79345;
+	inline static constexpr unsigned int ServerListInfo_TypeDefinitionIndex = 39549;
 
 	class ServerListInfo : public ::System::Object
 	{
@@ -36,7 +36,7 @@ namespace MoleMole
 		::System::Int32 port; // 0x78
 		::System::Byte _padding2[0x4];
 		::System::String* noticeRegion; // 0x80
-		::OEPFGCNCGKD Status; // 0x88
+		::OPOPLCFIAFK Status; // 0x88
 
 		::System::Void _ctor()
 		{

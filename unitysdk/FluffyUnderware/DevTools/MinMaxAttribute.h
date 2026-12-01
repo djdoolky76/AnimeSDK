@@ -4,20 +4,20 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_MINMAXATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5EF70)
+#define FLUFFYUNDERWARE_DEVTOOLS_MINMAXATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D8150)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int MinMaxAttribute_TypeDefinitionIndex = 28407;
+	inline static constexpr unsigned int MinMaxAttribute_TypeDefinitionIndex = 29303;
 
 	class MinMaxAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{
 	public:
 		::System::String* MinBoundFieldOrPropertyName; // 0x30
-		::System::String* MaxValueField; // 0x38
-		::System::String* MaxBoundFieldOrPropertyName; // 0x40
-		::System::Single Max; // 0x48
-		::System::Single Min; // 0x4C
+		::System::String* MaxBoundFieldOrPropertyName; // 0x38
+		::System::String* MaxValueField; // 0x40
+		::System::Single Min; // 0x48
+		::System::Single Max; // 0x4C
 
 		::System::Void _ctor(::System::String* maxValueField, ::System::String* label, ::System::String* tooltip)
 		{

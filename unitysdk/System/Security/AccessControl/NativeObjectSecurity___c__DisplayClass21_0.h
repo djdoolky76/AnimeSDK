@@ -6,8 +6,8 @@
 namespace System::Runtime::InteropServices { class SafeHandle; }
 namespace System::Security::AccessControl { class NativeObjectSecurity; }
 
-#define SYSTEM_SECURITY_ACCESSCONTROL_NATIVEOBJECTSECURITY___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E26AE20)
-#define SYSTEM_SECURITY_ACCESSCONTROL_NATIVEOBJECTSECURITY___C__DISPLAYCLASS21_0__INTERNALSET_B__0_OFFSET UNITYSDK_OFFSET(0x1E26AE30)
+#define SYSTEM_SECURITY_ACCESSCONTROL_NATIVEOBJECTSECURITY___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F83C820)
+#define SYSTEM_SECURITY_ACCESSCONTROL_NATIVEOBJECTSECURITY___C__DISPLAYCLASS21_0__INTERNALSET_B__0_OFFSET UNITYSDK_OFFSET(0x1F83C830)
 
 namespace System::Security::AccessControl
 {
@@ -16,8 +16,8 @@ namespace System::Security::AccessControl
 	class NativeObjectSecurity___c__DisplayClass21_0 : public ::System::Object
 	{
 	public:
-		::System::Security::AccessControl::NativeObjectSecurity* __4__this; // 0x10
-		::System::Runtime::InteropServices::SafeHandle* handle; // 0x18
+		::System::Runtime::InteropServices::SafeHandle* handle; // 0x10
+		::System::Security::AccessControl::NativeObjectSecurity* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

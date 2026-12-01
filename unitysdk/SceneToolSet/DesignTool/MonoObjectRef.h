@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define SCENETOOLSET_DESIGNTOOL_MONOOBJECTREF__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2CA400)
+#define SCENETOOLSET_DESIGNTOOL_MONOOBJECTREF__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA9E190)
 
 namespace SceneToolSet::DesignTool
 {
-	inline static constexpr unsigned int MonoObjectRef_TypeDefinitionIndex = 72960;
+	inline static constexpr unsigned int MonoObjectRef_TypeDefinitionIndex = 89457;
 
 	class MonoObjectRef : public ::UnityEngine::MonoBehaviour
 	{

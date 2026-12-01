@@ -5,11 +5,11 @@
 namespace MoleMole::HollowChessboard { class HollowChessboardEffectEventBase; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_HOLLOWCHESSBOARDPARTICLEMODULECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x190B5020)
+#define MOLEMOLE_CONFIG_HOLLOWCHESSBOARDPARTICLEMODULECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8A1130)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowChessboardParticleModuleConfig_TypeDefinitionIndex = 72113;
+	inline static constexpr unsigned int HollowChessboardParticleModuleConfig_TypeDefinitionIndex = 43518;
 
 	class HollowChessboardParticleModuleConfig : public ::System::Object
 	{

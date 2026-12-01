@@ -4,12 +4,12 @@
 
 namespace FluffyUnderware::Curvy::Generator { class CGModule; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CURVYGENERATOR___C__DISPLAYCLASS78_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F76ADE0)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CURVYGENERATOR___C__DISPLAYCLASS78_0__GETMODULEUNIQUEID_B__0_OFFSET UNITYSDK_OFFSET(0x1F76ADF0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CURVYGENERATOR___C__DISPLAYCLASS78_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20E6FBD0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CURVYGENERATOR___C__DISPLAYCLASS78_0__GETMODULEUNIQUEID_B__0_OFFSET UNITYSDK_OFFSET(0x20E6FBE0)
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int CurvyGenerator___c__DisplayClass78_0_TypeDefinitionIndex = 37696;
+	inline static constexpr unsigned int CurvyGenerator___c__DisplayClass78_0_TypeDefinitionIndex = 38618;
 
 	class CurvyGenerator___c__DisplayClass78_0 : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Rendering/Universal/LightOptimizeConfig_CommonOptimizeOption.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/LightOptimizeConfig_FeatureToggleOptimizeOption.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOPTIMIZECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA658A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOPTIMIZECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF8C9A0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LightOptimizeConfig_TypeDefinitionIndex = 27365;
+	inline static constexpr unsigned int LightOptimizeConfig_TypeDefinitionIndex = 27878;
 
 	class LightOptimizeConfig : public ::System::Object
 	{

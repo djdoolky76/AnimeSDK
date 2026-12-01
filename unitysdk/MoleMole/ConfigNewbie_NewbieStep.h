@@ -12,13 +12,13 @@ namespace SimpleJSON { class JSONClass; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGNEWBIE_NEWBIESTEP_LOADFROMBYTES_OFFSET UNITYSDK_OFFSET(0x1A0583F0)
-#define MOLEMOLE_CONFIGNEWBIE_NEWBIESTEP_LOADFROMJSON_OFFSET UNITYSDK_OFFSET(0x1A059BC0)
-#define MOLEMOLE_CONFIGNEWBIE_NEWBIESTEP__CTOR_OFFSET UNITYSDK_OFFSET(0x1A05B600)
+#define MOLEMOLE_CONFIGNEWBIE_NEWBIESTEP_LOADFROMBYTES_OFFSET UNITYSDK_OFFSET(0x195020F0)
+#define MOLEMOLE_CONFIGNEWBIE_NEWBIESTEP_LOADFROMJSON_OFFSET UNITYSDK_OFFSET(0x195038C0)
+#define MOLEMOLE_CONFIGNEWBIE_NEWBIESTEP__CTOR_OFFSET UNITYSDK_OFFSET(0x19505300)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigNewbie_NewbieStep_TypeDefinitionIndex = 55930;
+	inline static constexpr unsigned int ConfigNewbie_NewbieStep_TypeDefinitionIndex = 69603;
 
 	class ConfigNewbie_NewbieStep : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRecommendGroupRowWidgetController_RecommendGroupRowType_TypeDefinitionIndex = 75550;
+	inline static constexpr unsigned int UIRecommendGroupRowWidgetController_RecommendGroupRowType_TypeDefinitionIndex = 84606;
 
 	enum class UIRecommendGroupRowWidgetController_RecommendGroupRowType : ::System::Byte
 	{
-		Recommend_Suit = 0,
 		Recommend_Property = 1,
+		Recommend_Suit = 0,
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int SplineTypes_TypeDefinitionIndex = 35024;
+	inline static constexpr unsigned int SplineTypes_TypeDefinitionIndex = 35932;
 
 	enum class SplineTypes : ::System::Int32
 	{

@@ -5,19 +5,19 @@
 namespace MoleMole { class UIArcadePageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIARCADEPAGECONTROLLER___C__DISPLAYCLASS43_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19D31440)
-#define MOLEMOLE_UIARCADEPAGECONTROLLER___C__DISPLAYCLASS43_0__ENTERSPINNINGTABLEPHASEFROMENTRANCE_B__0_OFFSET UNITYSDK_OFFSET(0x19D31500)
-#define MOLEMOLE_UIARCADEPAGECONTROLLER___C__DISPLAYCLASS43_0__ENTERSPINNINGTABLEPHASEFROMENTRANCE_B__1_OFFSET UNITYSDK_OFFSET(0x19D31450)
+#define MOLEMOLE_UIARCADEPAGECONTROLLER___C__DISPLAYCLASS43_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA54390)
+#define MOLEMOLE_UIARCADEPAGECONTROLLER___C__DISPLAYCLASS43_0__ENTERSPINNINGTABLEPHASEFROMENTRANCE_B__0_OFFSET UNITYSDK_OFFSET(0x1CA54450)
+#define MOLEMOLE_UIARCADEPAGECONTROLLER___C__DISPLAYCLASS43_0__ENTERSPINNINGTABLEPHASEFROMENTRANCE_B__1_OFFSET UNITYSDK_OFFSET(0x1CA543A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadePageController___c__DisplayClass43_0_TypeDefinitionIndex = 64403;
+	inline static constexpr unsigned int UIArcadePageController___c__DisplayClass43_0_TypeDefinitionIndex = 75557;
 
 	class UIArcadePageController___c__DisplayClass43_0 : public ::System::Object
 	{
 	public:
-		::System::Action* finishCB; // 0x10
-		::MoleMole::UIArcadePageController* __4__this; // 0x18
+		::MoleMole::UIArcadePageController* __4__this; // 0x10
+		::System::Action* finishCB; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HackEntrySubSystem_InteractState_TypeDefinitionIndex = 70992;
+	inline static constexpr unsigned int HackEntrySubSystem_InteractState_TypeDefinitionIndex = 53300;
 
 	enum class HackEntrySubSystem_InteractState : ::System::Int32
 	{
-		None = 0,
 		InteractSuccess = 2,
+		None = 0,
 		Interacting = 1,
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int IGraphAssignable_TypeDefinitionIndex = 30777;
+	inline static constexpr unsigned int IGraphAssignable_TypeDefinitionIndex = 30916;
 
 	class IGraphAssignable
 	{

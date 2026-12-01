@@ -4,24 +4,24 @@
 
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIMAINCITYGUIDEITEMWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14C91F00)
-#define MOLEMOLE_UIMAINCITYGUIDEITEMWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x14C91F40)
-#define MOLEMOLE_UIMAINCITYGUIDEITEMWIDGETCONTROLLER___C__ONUIINIT_B__10_0_OFFSET UNITYSDK_OFFSET(0x14C91F50)
+#define MOLEMOLE_UIMAINCITYGUIDEITEMWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x157E9DC0)
+#define MOLEMOLE_UIMAINCITYGUIDEITEMWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x157E9E00)
+#define MOLEMOLE_UIMAINCITYGUIDEITEMWIDGETCONTROLLER___C__ONUIINIT_B__10_0_OFFSET UNITYSDK_OFFSET(0x157E9E10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityGuideItemWidgetController___c_TypeDefinitionIndex = 89630;
+	inline static constexpr unsigned int UIMainCityGuideItemWidgetController___c_TypeDefinitionIndex = 80781;
 
 	class UIMainCityGuideItemWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIMainCityGuideItemWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3F0E0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIMainCityGuideItemWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x422C0);
 		}
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__10_0()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIMainCityGuideItemWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3F0E8);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIMainCityGuideItemWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x422C8);
 		}
 
 		static ::System::Void _cctor()

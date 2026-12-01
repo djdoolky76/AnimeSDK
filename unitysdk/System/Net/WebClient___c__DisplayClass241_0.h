@@ -7,8 +7,8 @@ namespace System::Net { class UploadFileCompletedEventHandler; }
 namespace System::Net { class WebClient; }
 namespace System::Threading::Tasks { template <typename T> class TaskCompletionSource_1; }
 
-#define SYSTEM_NET_WEBCLIENT___C__DISPLAYCLASS241_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CFD6B00)
-#define SYSTEM_NET_WEBCLIENT___C__DISPLAYCLASS241_0__UPLOADFILETASKASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1CFD7E40)
+#define SYSTEM_NET_WEBCLIENT___C__DISPLAYCLASS241_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E631040)
+#define SYSTEM_NET_WEBCLIENT___C__DISPLAYCLASS241_0__UPLOADFILETASKASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1E632380)
 
 namespace System::Net
 {
@@ -18,8 +18,8 @@ namespace System::Net
 	{
 	public:
 		::System::Net::UploadFileCompletedEventHandler* handler; // 0x10
-		::System::Net::WebClient* __4__this; // 0x18
-		::System::Threading::Tasks::TaskCompletionSource_1<::Il2CppArray<::System::Byte>*>* tcs; // 0x20
+		::System::Threading::Tasks::TaskCompletionSource_1<::Il2CppArray<::System::Byte>*>* tcs; // 0x18
+		::System::Net::WebClient* __4__this; // 0x20
 
 		::System::Void _ctor()
 		{

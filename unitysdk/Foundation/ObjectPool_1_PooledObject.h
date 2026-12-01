@@ -6,7 +6,7 @@ namespace Foundation { template <typename T> class ObjectPool_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectPool_1_PooledObject_TypeDefinitionIndex = 8606;
+	inline static constexpr unsigned int ObjectPool_1_PooledObject_TypeDefinitionIndex = 7918;
 
 	template <typename T>
 	struct alignas(8) ObjectPool_1_PooledObject

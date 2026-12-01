@@ -13,11 +13,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIGUIFISHV2__CTOR_OFFSET UNITYSDK_OFFSET(0x1C703920)
+#define MOLEMOLE_CONFIGUIFISHV2__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA7C090)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIFishV2_TypeDefinitionIndex = 54731;
+	inline static constexpr unsigned int ConfigUIFishV2_TypeDefinitionIndex = 57794;
 
 	class ConfigUIFishV2 : public ::Foundation::MihoyoSerializedScriptableObject
 	{

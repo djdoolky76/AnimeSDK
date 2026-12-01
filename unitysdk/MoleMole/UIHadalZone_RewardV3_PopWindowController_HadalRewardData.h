@@ -1,17 +1,17 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/OOLIBLJCPNA.h"
+#include "unitysdk/NLEDKDHAGLO.h"
 #include "unitysdk/System/ValueType.h"
 
-class NOAHNKGLKKG;
+class GJCPMJKKJEC;
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHadalZone_RewardV3_PopWindowController_HadalRewardData_TypeDefinitionIndex = 50239;
+	inline static constexpr unsigned int UIHadalZone_RewardV3_PopWindowController_HadalRewardData_TypeDefinitionIndex = 67179;
 
 	struct alignas(8) UIHadalZone_RewardV3_PopWindowController_HadalRewardData
 	{
-		::NOAHNKGLKKG* ZoneInfoTemplate; // 0x10
-		::OOLIBLJCPNA RatingType; // 0x18
+		::GJCPMJKKJEC* ZoneInfoTemplate; // 0x10
+		::NLEDKDHAGLO RatingType; // 0x18
 	};
 }

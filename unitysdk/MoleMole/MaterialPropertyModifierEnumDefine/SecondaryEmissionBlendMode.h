@@ -3,12 +3,12 @@
 
 namespace MoleMole::MaterialPropertyModifierEnumDefine
 {
-	inline static constexpr unsigned int SecondaryEmissionBlendMode_TypeDefinitionIndex = 79699;
+	inline static constexpr unsigned int SecondaryEmissionBlendMode_TypeDefinitionIndex = 83382;
 
 	enum class SecondaryEmissionBlendMode : ::System::Byte
 	{
+		Normal = 0,
 		MulMask = 2,
 		Mul = 1,
-		Normal = 0,
 	};
 }

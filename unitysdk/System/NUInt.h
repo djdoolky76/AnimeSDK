@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define SYSTEM_NUINT_OP_EXPLICIT_OFFSET UNITYSDK_OFFSET(0x1F420690)
-#define SYSTEM_NUINT_OP_MULTIPLY_OFFSET UNITYSDK_OFFSET(0x1F4206A0)
-#define SYSTEM_NUINT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x358B00)
-#define SYSTEM_NUINT__CTOR_OFFSET UNITYSDK_OFFSET(0x8D8D70)
+#define SYSTEM_NUINT_OP_EXPLICIT_OFFSET UNITYSDK_OFFSET(0x20A89950)
+#define SYSTEM_NUINT_OP_MULTIPLY_OFFSET UNITYSDK_OFFSET(0x20A89960)
+#define SYSTEM_NUINT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x38A6C0)
+#define SYSTEM_NUINT__CTOR_OFFSET UNITYSDK_OFFSET(0x95A0A0)
 
 namespace System
 {
-	inline static constexpr unsigned int NUInt_TypeDefinitionIndex = 6574;
+	inline static constexpr unsigned int NUInt_TypeDefinitionIndex = 6577;
 
 	struct alignas(8) NUInt
 	{

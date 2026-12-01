@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGAVATARANIMATORSTATEFRAMELENDIC__CTOR_OFFSET UNITYSDK_OFFSET(0xFAB7E50)
+#define MOLEMOLE_CONFIG_CONFIGAVATARANIMATORSTATEFRAMELENDIC__CTOR_OFFSET UNITYSDK_OFFSET(0x125A6460)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigAvatarAnimatorStateFrameLenDic_TypeDefinitionIndex = 38246;
+	inline static constexpr unsigned int ConfigAvatarAnimatorStateFrameLenDic_TypeDefinitionIndex = 42425;
 
 	class ConfigAvatarAnimatorStateFrameLenDic : public ::Foundation::MihoyoSerializedScriptableObject
 	{

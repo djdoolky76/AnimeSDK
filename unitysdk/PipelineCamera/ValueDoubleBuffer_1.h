@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int ValueDoubleBuffer_1_TypeDefinitionIndex = 36311;
+	inline static constexpr unsigned int ValueDoubleBuffer_1_TypeDefinitionIndex = 37229;
 
 	template <typename T>
 	struct alignas(8) ValueDoubleBuffer_1

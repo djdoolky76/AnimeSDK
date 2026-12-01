@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_INPUTACTIONTEXTICONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9337F0)
+#define MOLEMOLE_CONFIG_INPUTACTIONTEXTICONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D170310)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int InputActionTextIconConfig_TypeDefinitionIndex = 72161;
+	inline static constexpr unsigned int InputActionTextIconConfig_TypeDefinitionIndex = 44399;
 
 	class InputActionTextIconConfig : public ::System::Object
 	{

@@ -4,7 +4,7 @@
 
 namespace MoleMole::SceneMark
 {
-	inline static constexpr unsigned int SceneMarkData_1_TypeDefinitionIndex = 54623;
+	inline static constexpr unsigned int SceneMarkData_1_TypeDefinitionIndex = 84831;
 
 	template <typename T>
 	class SceneMarkData_1 : public ::MoleMole::SceneMark::SceneMarkDataBase

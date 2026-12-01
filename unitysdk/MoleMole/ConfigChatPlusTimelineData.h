@@ -6,11 +6,11 @@ namespace MoleMole { class ChatPlusTimelineData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGCHATPLUSTIMELINEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1642DA70)
+#define MOLEMOLE_CONFIGCHATPLUSTIMELINEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x17617090)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigChatPlusTimelineData_TypeDefinitionIndex = 41033;
+	inline static constexpr unsigned int ConfigChatPlusTimelineData_TypeDefinitionIndex = 46247;
 
 	class ConfigChatPlusTimelineData : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYOEMOTION_ELEMENTMANAGER_BASESHAPERUNTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x1D58DA20)
+#define MIHOYOEMOTION_ELEMENTMANAGER_BASESHAPERUNTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB76920)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int ElementManager_BaseShapeRuntime_TypeDefinitionIndex = 38043;
+	inline static constexpr unsigned int ElementManager_BaseShapeRuntime_TypeDefinitionIndex = 38921;
 
 	class ElementManager_BaseShapeRuntime : public ::System::Object
 	{

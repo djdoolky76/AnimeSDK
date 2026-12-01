@@ -7,30 +7,30 @@
 namespace Nap::NapECS { class EcsWorld; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NAP_NAPECS_COMPONENTMASKFILTER_ALL_OFFSET UNITYSDK_OFFSET(0x1CDFA850)
-#define NAP_NAPECS_COMPONENTMASKFILTER_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1CDF9200)
-#define NAP_NAPECS_COMPONENTMASKFILTER_GET_BUFFER_OFFSET UNITYSDK_OFFSET(0x1CDF8F90)
-#define NAP_NAPECS_COMPONENTMASKFILTER_GET_CACHEMASK_OFFSET UNITYSDK_OFFSET(0x1CDF8EF0)
-#define NAP_NAPECS_COMPONENTMASKFILTER_ISPASS_OFFSET UNITYSDK_OFFSET(0x1CDF93C0)
-#define NAP_NAPECS_COMPONENTMASKFILTER_ISVALID_OFFSET UNITYSDK_OFFSET(0x1CDFA500)
-#define NAP_NAPECS_COMPONENTMASKFILTER_MARKCACHEDIRTY_OFFSET UNITYSDK_OFFSET(0x1CDF9030)
-#define NAP_NAPECS_COMPONENTMASKFILTER_RESETCACHE_OFFSET UNITYSDK_OFFSET(0x1CDF90C0)
-#define NAP_NAPECS_COMPONENTMASKFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1CDFAD00)
+#define NAP_NAPECS_COMPONENTMASKFILTER_ALL_OFFSET UNITYSDK_OFFSET(0x1E413AE0)
+#define NAP_NAPECS_COMPONENTMASKFILTER_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1E412480)
+#define NAP_NAPECS_COMPONENTMASKFILTER_GET_BUFFER_OFFSET UNITYSDK_OFFSET(0x1E412220)
+#define NAP_NAPECS_COMPONENTMASKFILTER_GET_CACHEMASK_OFFSET UNITYSDK_OFFSET(0x1E412180)
+#define NAP_NAPECS_COMPONENTMASKFILTER_ISPASS_OFFSET UNITYSDK_OFFSET(0x1E412630)
+#define NAP_NAPECS_COMPONENTMASKFILTER_ISVALID_OFFSET UNITYSDK_OFFSET(0x1E413790)
+#define NAP_NAPECS_COMPONENTMASKFILTER_MARKCACHEDIRTY_OFFSET UNITYSDK_OFFSET(0x1E4122C0)
+#define NAP_NAPECS_COMPONENTMASKFILTER_RESETCACHE_OFFSET UNITYSDK_OFFSET(0x1E412340)
+#define NAP_NAPECS_COMPONENTMASKFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E413FB0)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int ComponentMaskFilter_TypeDefinitionIndex = 35979;
+	inline static constexpr unsigned int ComponentMaskFilter_TypeDefinitionIndex = 36850;
 
 	class ComponentMaskFilter : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::Nap::NapECS::ComponentMask>* _cachedComponentMask; // 0x10
-		::System::Collections::Generic::List_1<::Nap::NapECS::ComponentMask>* _buffer; // 0x18
-		::System::Collections::Generic::List_1<::System::Object*>* _complexMasks; // 0x20
+		::System::Collections::Generic::List_1<::System::Object*>* _complexMasks; // 0x18
+		::System::Collections::Generic::List_1<::Nap::NapECS::ComponentMask>* _buffer; // 0x20
 		::Nap::NapECS::EcsWorld* _cachedWorld; // 0x28
-		::Nap::NapECS::ComponentMask _allMask; // 0x30
-		::Nap::NapECS::ComponentMask _noneMask; // 0x70
-		::System::Nullable_1<::System::UInt32> _cachedVersion; // 0xB0
+		::System::Nullable_1<::System::UInt32> _cachedVersion; // 0x30
+		::Nap::NapECS::ComponentMask _noneMask; // 0x38
+		::Nap::NapECS::ComponentMask _allMask; // 0x78
 
 		::System::Void _ctor()
 		{

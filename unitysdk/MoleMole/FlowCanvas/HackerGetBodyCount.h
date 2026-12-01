@@ -3,12 +3,12 @@
 
 namespace MoleMole { class ChessEntity; }
 
-#define MOLEMOLE_FLOWCANVAS_HACKERGETBODYCOUNT_INVOKE_OFFSET UNITYSDK_OFFSET(0x142F3EB0)
-#define MOLEMOLE_FLOWCANVAS_HACKERGETBODYCOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x142F3F60)
+#define MOLEMOLE_FLOWCANVAS_HACKERGETBODYCOUNT_INVOKE_OFFSET UNITYSDK_OFFSET(0x13159C70)
+#define MOLEMOLE_FLOWCANVAS_HACKERGETBODYCOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x13159D20)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int HackerGetBodyCount_TypeDefinitionIndex = 62943;
+	inline static constexpr unsigned int HackerGetBodyCount_TypeDefinitionIndex = 95051;
 
 	class HackerGetBodyCount
 	{

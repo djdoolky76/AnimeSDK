@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LHHIANIHAGI.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+
+#define IABAAADKLKH_KBMCCJFGBFI_1_OFFSET UNITYSDK_OFFSET(0x11B99B90)
+#define IABAAADKLKH_KBMCCJFGBFI_2_OFFSET UNITYSDK_OFFSET(0x11B99BF0)
+#define IABAAADKLKH_KBMCCJFGBFI_3_OFFSET UNITYSDK_OFFSET(0x11B99ED0)
+#define IABAAADKLKH_KBMCCJFGBFI_4_OFFSET UNITYSDK_OFFSET(0x11B9A160)
+#define IABAAADKLKH_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x11B99B30)
+#define IABAAADKLKH__CTOR_OFFSET UNITYSDK_OFFSET(0x11B99B20)
+
+inline static constexpr unsigned int IABAAADKLKH_TypeDefinitionIndex = 81102;
+
+class IABAAADKLKH : public ::System::Object
+{
+public:
+	::System::String* ENHAGBINNFN; // 0x10
+	::LHHIANIHAGI KHLGBBCGAAP; // 0x18
+	::System::Int32 FDICBPPEDDE; // 0x1C
+	::System::Boolean ELHCAKPCMFO; // 0x20
+	::System::Byte _padding0[0x1];
+	::System::UInt16 KAGGFLFJEOM; // 0x22
+	::System::Int32 EEBCJADHNLN; // 0x24
+	::System::Int32 KLBOBNLGOMG; // 0x28
+	::System::Byte _padding1[0x4];
+	::System::Double NOLOMAEHBJD; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IABAAADKLKH__CTOR_OFFSET))(this);
+	}
+
+	::IABAAADKLKH* KBMCCJFGBFI(::LHHIANIHAGI EDLHIBBHHIK, ::System::String* HNKPIJBBEMN)
+	{
+		return ((::IABAAADKLKH*(*)(::PVOID, ::LHHIANIHAGI, ::System::String*))((::PBYTE)hIl2Cpp + IABAAADKLKH_KBMCCJFGBFI_OFFSET))(this, EDLHIBBHHIK, HNKPIJBBEMN);
+	}
+
+	::IABAAADKLKH* KBMCCJFGBFI_1(::System::Double HNKPIJBBEMN)
+	{
+		return ((::IABAAADKLKH*(*)(::PVOID, ::System::Double))((::PBYTE)hIl2Cpp + IABAAADKLKH_KBMCCJFGBFI_1_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::IABAAADKLKH* KBMCCJFGBFI_2(::System::UInt16 PJEMFMAKEBE, ::System::Boolean EDECMEHAMHN)
+	{
+		return ((::IABAAADKLKH*(*)(::PVOID, ::System::UInt16, ::System::Boolean))((::PBYTE)hIl2Cpp + IABAAADKLKH_KBMCCJFGBFI_2_OFFSET))(this, PJEMFMAKEBE, EDECMEHAMHN);
+	}
+
+	::IABAAADKLKH* KBMCCJFGBFI_3(::LHHIANIHAGI EDLHIBBHHIK, ::System::Int32 IIJNBMLCMHG)
+	{
+		return ((::IABAAADKLKH*(*)(::PVOID, ::LHHIANIHAGI, ::System::Int32))((::PBYTE)hIl2Cpp + IABAAADKLKH_KBMCCJFGBFI_3_OFFSET))(this, EDLHIBBHHIK, IIJNBMLCMHG);
+	}
+
+	::IABAAADKLKH* KBMCCJFGBFI_4(::LHHIANIHAGI EDLHIBBHHIK)
+	{
+		return ((::IABAAADKLKH*(*)(::PVOID, ::LHHIANIHAGI))((::PBYTE)hIl2Cpp + IABAAADKLKH_KBMCCJFGBFI_4_OFFSET))(this, EDLHIBBHHIK);
+	}
+};

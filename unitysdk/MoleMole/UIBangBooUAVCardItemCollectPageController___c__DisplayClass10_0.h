@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class AGFBDEFDLAM;
+class BIBDBOIDICL;
 
-#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19185710)
-#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS10_0__INITREWARDBTN_B__0_OFFSET UNITYSDK_OFFSET(0x19185720)
+#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C38FD70)
+#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS10_0__INITREWARDBTN_B__0_OFFSET UNITYSDK_OFFSET(0x1C38FD80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangBooUAVCardItemCollectPageController___c__DisplayClass10_0_TypeDefinitionIndex = 41549;
+	inline static constexpr unsigned int UIBangBooUAVCardItemCollectPageController___c__DisplayClass10_0_TypeDefinitionIndex = 85213;
 
 	class UIBangBooUAVCardItemCollectPageController___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::AGFBDEFDLAM* compBtnData; // 0x10
+		::BIBDBOIDICL* compBtnData; // 0x10
 
 		::System::Void _ctor()
 		{

@@ -6,7 +6,7 @@ namespace Foundation { template <typename T> class IClampedPolicy_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Clamped_1_TypeDefinitionIndex = 8901;
+	inline static constexpr unsigned int Clamped_1_TypeDefinitionIndex = 8993;
 
 	template <typename T>
 	struct alignas(8) Clamped_1

@@ -4,7 +4,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int ConcaveHull2_InnerPoint_TypeDefinitionIndex = 34897;
+	inline static constexpr unsigned int ConcaveHull2_InnerPoint_TypeDefinitionIndex = 35805;
 
 	struct alignas(4) ConcaveHull2_InnerPoint
 	{

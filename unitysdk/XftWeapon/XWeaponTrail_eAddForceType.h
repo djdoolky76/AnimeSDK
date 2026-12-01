@@ -3,7 +3,7 @@
 
 namespace XftWeapon
 {
-	inline static constexpr unsigned int XWeaponTrail_eAddForceType_TypeDefinitionIndex = 37972;
+	inline static constexpr unsigned int XWeaponTrail_eAddForceType_TypeDefinitionIndex = 38891;
 
 	enum class XWeaponTrail_eAddForceType : ::System::Int32
 	{

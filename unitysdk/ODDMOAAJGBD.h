@@ -1,0 +1,27 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class DBCCJGCHHDN;
+class EGIGINPJPDE;
+class INHLMOGDNOI;
+class OKHLCGNENKO;
+
+#define ODDMOAAJGBD_FONGAKIDPBC_OFFSET UNITYSDK_OFFSET(0x206AAD80)
+#define ODDMOAAJGBD_PFOCANCDMJK_OFFSET UNITYSDK_OFFSET(0x206AB030)
+
+inline static constexpr unsigned int ODDMOAAJGBD_TypeDefinitionIndex = 37001;
+
+class ODDMOAAJGBD : public ::System::Object
+{
+public:
+	static ::DBCCJGCHHDN* FONGAKIDPBC(::EGIGINPJPDE* BPCOEFHKJDL)
+	{
+		return ((::DBCCJGCHHDN*(*)(::EGIGINPJPDE*))((::PBYTE)hIl2Cpp + ODDMOAAJGBD_FONGAKIDPBC_OFFSET))(BPCOEFHKJDL);
+	}
+
+	static ::OKHLCGNENKO* PFOCANCDMJK(::INHLMOGDNOI* LLNPFFFGNPE)
+	{
+		return ((::OKHLCGNENKO*(*)(::INHLMOGDNOI*))((::PBYTE)hIl2Cpp + ODDMOAAJGBD_PFOCANCDMJK_OFFSET))(LLNPFFFGNPE);
+	}
+};

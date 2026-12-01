@@ -5,27 +5,27 @@
 #include "unitysdk/System/ValueTuple_3.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/CharacterSimplifyMode.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE_GETTARGET_OFFSET UNITYSDK_OFFSET(0x1D6FD570)
-#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1D6FD290)
-#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE_GETWEIGHT_OFFSET UNITYSDK_OFFSET(0x1D6FCF70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE_START_OFFSET UNITYSDK_OFFSET(0x1D6FCD70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE_STOP_OFFSET UNITYSDK_OFFSET(0x1D6FD0A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D6FD630)
+#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE_GETTARGET_OFFSET UNITYSDK_OFFSET(0x1EBE5BA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1EBE58C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE_GETWEIGHT_OFFSET UNITYSDK_OFFSET(0x1EBE55A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE_START_OFFSET UNITYSDK_OFFSET(0x1EBE53A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE_STOP_OFFSET UNITYSDK_OFFSET(0x1EBE56D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_CHARACTERRENDERINGSIMPLIFYSTATE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBE5C60)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int CharacterRenderingSimplifyState_TypeDefinitionIndex = 27300;
+	inline static constexpr unsigned int CharacterRenderingSimplifyState_TypeDefinitionIndex = 28036;
 
 	class CharacterRenderingSimplifyState : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::ValueTuple_3<::System::Single, ::System::Single, ::System::Single>>** StaticGet_transitionConfig()
-		{
-			return (::Il2CppArray<::System::ValueTuple_3<::System::Single, ::System::Single, ::System::Single>>**)Il2CppClass::FromTypeDefinitionIndex(CharacterRenderingSimplifyState_TypeDefinitionIndex)->GetStaticField(0x247A0);
-		}
 		static ::Il2CppArray<::System::ValueTuple_2<::System::Single, ::System::Single>>** StaticGet_state()
 		{
-			return (::Il2CppArray<::System::ValueTuple_2<::System::Single, ::System::Single>>**)Il2CppClass::FromTypeDefinitionIndex(CharacterRenderingSimplifyState_TypeDefinitionIndex)->GetStaticField(0x247A8);
+			return (::Il2CppArray<::System::ValueTuple_2<::System::Single, ::System::Single>>**)Il2CppClass::FromTypeDefinitionIndex(CharacterRenderingSimplifyState_TypeDefinitionIndex)->GetStaticField(0x25B80);
+		}
+		static ::Il2CppArray<::System::ValueTuple_3<::System::Single, ::System::Single, ::System::Single>>** StaticGet_transitionConfig()
+		{
+			return (::Il2CppArray<::System::ValueTuple_3<::System::Single, ::System::Single, ::System::Single>>**)Il2CppClass::FromTypeDefinitionIndex(CharacterRenderingSimplifyState_TypeDefinitionIndex)->GetStaticField(0x25B88);
 		}
 
 		static ::System::Void _cctor()

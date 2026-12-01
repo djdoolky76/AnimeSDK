@@ -5,15 +5,13 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 
-#define MOLEMOLE_EFFECTSIMULATE_ESGHOST_BDLECFLGBFE_OFFSET UNITYSDK_OFFSET(0x162036B0)
-#define MOLEMOLE_EFFECTSIMULATE_ESGHOST_MLOKIDFFEPH_OFFSET UNITYSDK_OFFSET(0x162039A0)
-#define MOLEMOLE_EFFECTSIMULATE_ESGHOST_PHAEJNPDKCH_OFFSET UNITYSDK_OFFSET(0x162039B0)
-#define MOLEMOLE_EFFECTSIMULATE_ESGHOST_PKOOKCIHDHF_OFFSET UNITYSDK_OFFSET(0x162036F0)
-#define MOLEMOLE_EFFECTSIMULATE_ESGHOST__CTOR_OFFSET UNITYSDK_OFFSET(0x16203930)
+#define MOLEMOLE_EFFECTSIMULATE_ESGHOST_DNIEPINOBJH_OFFSET UNITYSDK_OFFSET(0x1AB37370)
+#define MOLEMOLE_EFFECTSIMULATE_ESGHOST_NAJJOPFANME_OFFSET UNITYSDK_OFFSET(0x1AB372C0)
+#define MOLEMOLE_EFFECTSIMULATE_ESGHOST__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB37300)
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int ESGhost_TypeDefinitionIndex = 52758;
+	inline static constexpr unsigned int ESGhost_TypeDefinitionIndex = 47341;
 
 	class ESGhost : public ::MoleMole::EffectSimulate::ESLoopable
 	{
@@ -28,24 +26,14 @@ namespace MoleMole::EffectSimulate
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESGHOST__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean BDLECFLGBFE()
+		::System::Boolean NAJJOPFANME()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESGHOST_BDLECFLGBFE_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESGHOST_NAJJOPFANME_OFFSET))(this);
 		}
 
-		::System::Void PKOOKCIHDHF(::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::System::Boolean DNIEPINOBJH()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESGHOST_PKOOKCIHDHF_OFFSET))(this, NJOAJLDJCCJ);
-		}
-
-		::System::Void MLOKIDFFEPH(::UnityEngine::GameObject* MIALFKCCCPI)
-		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESGHOST_MLOKIDFFEPH_OFFSET))(this, MIALFKCCCPI);
-		}
-
-		::System::Boolean PHAEJNPDKCH()
-		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESGHOST_PHAEJNPDKCH_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESGHOST_DNIEPINOBJH_OFFSET))(this);
 		}
 	};
 }

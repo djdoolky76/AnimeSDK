@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIWISHLISTSUITITEMWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13E7DED0)
-#define MOLEMOLE_UIWISHLISTSUITITEMWIDGETCONTROLLER___C__DISPLAYCLASS5_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x13E7DEE0)
+#define MOLEMOLE_UIWISHLISTSUITITEMWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A893820)
+#define MOLEMOLE_UIWISHLISTSUITITEMWIDGETCONTROLLER___C__DISPLAYCLASS5_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1A893830)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWishlistSuitItemWidgetController___c__DisplayClass5_0_TypeDefinitionIndex = 83039;
+	inline static constexpr unsigned int UIWishlistSuitItemWidgetController___c__DisplayClass5_0_TypeDefinitionIndex = 74225;
 
 	class UIWishlistSuitItemWidgetController___c__DisplayClass5_0 : public ::System::Object
 	{

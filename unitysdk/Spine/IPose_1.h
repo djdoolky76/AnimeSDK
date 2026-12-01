@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int IPose_1_TypeDefinitionIndex = 32996;
+	inline static constexpr unsigned int IPose_1_TypeDefinitionIndex = 33904;
 
 	template <typename T>
 	class IPose_1

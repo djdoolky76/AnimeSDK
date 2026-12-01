@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIInterKnotPostRowWidgetController; }
 
-#define MOLEMOLE_UIINTERKNOTPOSTROWWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x187EAA90)
+#define MOLEMOLE_UIINTERKNOTPOSTROWWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A630170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotPostRowWidgetController___c__DisplayClass28_0_TypeDefinitionIndex = 63672;
+	inline static constexpr unsigned int UIInterKnotPostRowWidgetController___c__DisplayClass28_0_TypeDefinitionIndex = 52425;
 
 	class UIInterKnotPostRowWidgetController___c__DisplayClass28_0 : public ::System::Object
 	{

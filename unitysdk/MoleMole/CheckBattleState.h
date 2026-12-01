@@ -6,21 +6,20 @@
 
 namespace MoleMole { class SharedGameEntity; }
 
-#define MOLEMOLE_CHECKBATTLESTATE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x19088E10)
-#define MOLEMOLE_CHECKBATTLESTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x19088FE0)
-#define MOLEMOLE_CHECKBATTLESTATE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x19089070)
+#define MOLEMOLE_CHECKBATTLESTATE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14F9CEA0)
+#define MOLEMOLE_CHECKBATTLESTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x14F9D070)
+#define MOLEMOLE_CHECKBATTLESTATE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14F9D100)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CheckBattleState_TypeDefinitionIndex = 79280;
+	inline static constexpr unsigned int CheckBattleState_TypeDefinitionIndex = 56643;
 
 	class CheckBattleState : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{
 	public:
 		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x50
-		::System::Boolean IsEqual; // 0x58
-		::System::Byte _padding0[0x3];
-		::MoleMole::AIBattleState BattleValue; // 0x5C
+		::MoleMole::AIBattleState BattleValue; // 0x58
+		::System::Boolean IsEqual; // 0x5C
 
 		::System::Void _ctor()
 		{

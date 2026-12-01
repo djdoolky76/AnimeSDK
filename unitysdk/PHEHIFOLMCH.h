@@ -1,0 +1,44 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MGEKAMGBCCL.h"
+#include "unitysdk/System/Object.h"
+
+#define PHEHIFOLMCH_KMGGNCNEFEF_OFFSET UNITYSDK_OFFSET(0x1C196C00)
+#define PHEHIFOLMCH_LPGFDKKIMOD_OFFSET UNITYSDK_OFFSET(0x1C196C60)
+#define PHEHIFOLMCH_NKMPIGJAOLF_OFFSET UNITYSDK_OFFSET(0x1C196BD0)
+#define PHEHIFOLMCH_PJMFCKLGOIJ_OFFSET UNITYSDK_OFFSET(0x1C196C40)
+#define PHEHIFOLMCH__CTOR_OFFSET UNITYSDK_OFFSET(0x1C196C30)
+
+inline static constexpr unsigned int PHEHIFOLMCH_TypeDefinitionIndex = 56714;
+
+class PHEHIFOLMCH : public ::System::Object
+{
+public:
+	::MGEKAMGBCCL _ELPHDPOAAGI_k__BackingField; // 0x10
+	::MGEKAMGBCCL _KPEPFPBACDN_k__BackingField; // 0x48
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PHEHIFOLMCH__CTOR_OFFSET))(this);
+	}
+
+	::MGEKAMGBCCL NKMPIGJAOLF()
+	{
+		return ((::MGEKAMGBCCL(*)(::PVOID))((::PBYTE)hIl2Cpp + PHEHIFOLMCH_NKMPIGJAOLF_OFFSET))(this);
+	}
+
+	::MGEKAMGBCCL KMGGNCNEFEF()
+	{
+		return ((::MGEKAMGBCCL(*)(::PVOID))((::PBYTE)hIl2Cpp + PHEHIFOLMCH_KMGGNCNEFEF_OFFSET))(this);
+	}
+
+	::System::Void PJMFCKLGOIJ(::MGEKAMGBCCL HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MGEKAMGBCCL))((::PBYTE)hIl2Cpp + PHEHIFOLMCH_PJMFCKLGOIJ_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void LPGFDKKIMOD(::MGEKAMGBCCL HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MGEKAMGBCCL))((::PBYTE)hIl2Cpp + PHEHIFOLMCH_LPGFDKKIMOD_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

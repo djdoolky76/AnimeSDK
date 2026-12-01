@@ -4,13 +4,13 @@
 
 namespace MoleMole { class LoopSubdivisionProfileContext; }
 
-#define MOLEMOLE_COMMANDLINELOOPSUBDIVISION_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x127606E0)
-#define MOLEMOLE_COMMANDLINELOOPSUBDIVISION_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x12760800)
-#define MOLEMOLE_COMMANDLINELOOPSUBDIVISION__CTOR_OFFSET UNITYSDK_OFFSET(0x127607C0)
+#define MOLEMOLE_COMMANDLINELOOPSUBDIVISION_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x13E0AB80)
+#define MOLEMOLE_COMMANDLINELOOPSUBDIVISION_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x13E0ACA0)
+#define MOLEMOLE_COMMANDLINELOOPSUBDIVISION__CTOR_OFFSET UNITYSDK_OFFSET(0x13E0AC60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineLoopSubdivision_TypeDefinitionIndex = 48774;
+	inline static constexpr unsigned int CommandLineLoopSubdivision_TypeDefinitionIndex = 42846;
 
 	class CommandLineLoopSubdivision
 	{
@@ -23,14 +23,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINELOOPSUBDIVISION__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineLoopSubdivision* ALEKEEINDAO(::MoleMole::LoopSubdivisionProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineLoopSubdivision* ICBKMNGPBJL(::MoleMole::LoopSubdivisionProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineLoopSubdivision*(*)(::PVOID, ::MoleMole::LoopSubdivisionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINELOOPSUBDIVISION_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineLoopSubdivision*(*)(::PVOID, ::MoleMole::LoopSubdivisionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINELOOPSUBDIVISION_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::LoopSubdivisionProfileContext* PMKOMFHNKOE(::MoleMole::LoopSubdivisionProfileContext* LJBPECKCCEA)
+		::MoleMole::LoopSubdivisionProfileContext* PEPACCOCMBP(::MoleMole::LoopSubdivisionProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::LoopSubdivisionProfileContext*(*)(::PVOID, ::MoleMole::LoopSubdivisionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINELOOPSUBDIVISION_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::LoopSubdivisionProfileContext*(*)(::PVOID, ::MoleMole::LoopSubdivisionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINELOOPSUBDIVISION_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

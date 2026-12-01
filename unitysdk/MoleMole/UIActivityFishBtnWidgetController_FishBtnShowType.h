@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityFishBtnWidgetController_FishBtnShowType_TypeDefinitionIndex = 46257;
+	inline static constexpr unsigned int UIActivityFishBtnWidgetController_FishBtnShowType_TypeDefinitionIndex = 90979;
 
 	enum class UIActivityFishBtnWidgetController_FishBtnShowType : ::System::Int32
 	{

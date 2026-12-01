@@ -4,9 +4,9 @@
 
 namespace UnityEngine { class RectTransform; }
 
-#define MONOUIVHSDIALOGPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x17268DD0)
+#define MONOUIVHSDIALOGPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x14FC7520)
 
-inline static constexpr unsigned int MonoUIVHSDialogParam_TypeDefinitionIndex = 49453;
+inline static constexpr unsigned int MonoUIVHSDialogParam_TypeDefinitionIndex = 71662;
 
 class MonoUIVHSDialogParam : public ::UnityEngine::MonoBehaviour
 {

@@ -1,91 +1,91 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GPNHHGBPCGM.h"
+#include "unitysdk/PMLKMDCLHPG.h"
 #include "unitysdk/System/Object.h"
 
-class CFLGDJEMLAF;
+class JBPGCMIAOBI;
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19C83F00)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19C83F40)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONTITLESIZEUPDATED_B__12_0_OFFSET UNITYSDK_OFFSET(0x19C84160)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_10_OFFSET UNITYSDK_OFFSET(0x19C83FF0)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_11_OFFSET UNITYSDK_OFFSET(0x19C84020)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_12_OFFSET UNITYSDK_OFFSET(0x19C84040)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_13_OFFSET UNITYSDK_OFFSET(0x19C84070)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_5_OFFSET UNITYSDK_OFFSET(0x19C83F50)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_6_OFFSET UNITYSDK_OFFSET(0x19C83F80)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_7_OFFSET UNITYSDK_OFFSET(0x19C83FA0)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_8_OFFSET UNITYSDK_OFFSET(0x19C83FD0)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIOPEN_B__4_0_OFFSET UNITYSDK_OFFSET(0x19C84090)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHALLCHECKBTNSTATE_B__11_0_OFFSET UNITYSDK_OFFSET(0x19C84110)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHALLCHECKBTNSTATE_B__11_1_OFFSET UNITYSDK_OFFSET(0x19C84140)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHVIEW_LIST_B__8_0_OFFSET UNITYSDK_OFFSET(0x19C840C0)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18FD66C0)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18FD6700)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONTITLESIZEUPDATED_B__12_0_OFFSET UNITYSDK_OFFSET(0x18FD6920)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_10_OFFSET UNITYSDK_OFFSET(0x18FD67B0)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_11_OFFSET UNITYSDK_OFFSET(0x18FD67E0)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_12_OFFSET UNITYSDK_OFFSET(0x18FD6800)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_13_OFFSET UNITYSDK_OFFSET(0x18FD6830)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_5_OFFSET UNITYSDK_OFFSET(0x18FD6710)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_6_OFFSET UNITYSDK_OFFSET(0x18FD6740)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_7_OFFSET UNITYSDK_OFFSET(0x18FD6760)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_8_OFFSET UNITYSDK_OFFSET(0x18FD6790)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIOPEN_B__4_0_OFFSET UNITYSDK_OFFSET(0x18FD6850)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHALLCHECKBTNSTATE_B__11_0_OFFSET UNITYSDK_OFFSET(0x18FD68D0)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHALLCHECKBTNSTATE_B__11_1_OFFSET UNITYSDK_OFFSET(0x18FD6900)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHVIEW_LIST_B__8_0_OFFSET UNITYSDK_OFFSET(0x18FD6880)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex = 48218;
+	inline static constexpr unsigned int UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex = 42812;
 
 	class UISettingResourceManageDialogPopWindowController___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>** StaticGet___9__11_1()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x45270);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>** StaticGet___9__12_0()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x45278);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>** StaticGet___9__3_10()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x45280);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>** StaticGet___9__11_0()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x45288);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>** StaticGet___9__3_5()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x45290);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Int32>** StaticGet___9__3_6()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x45298);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>** StaticGet___9__3_7()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x452A0);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>** StaticGet___9__3_12()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x452A8);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>** StaticGet___9__4_0()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x452B0);
-		}
-		static ::System::Comparison_1<::CFLGDJEMLAF*>** StaticGet___9__8_0()
-		{
-			return (::System::Comparison_1<::CFLGDJEMLAF*>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x452B8);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Collections::Generic::IEnumerable_1<::GPNHHGBPCGM>*>** StaticGet___9__3_8()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Collections::Generic::IEnumerable_1<::GPNHHGBPCGM>*>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x452C0);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Collections::Generic::IEnumerable_1<::GPNHHGBPCGM>*>** StaticGet___9__3_13()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Collections::Generic::IEnumerable_1<::GPNHHGBPCGM>*>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x452C8);
-		}
-		static ::System::Func_2<::CFLGDJEMLAF*, ::System::Int32>** StaticGet___9__3_11()
-		{
-			return (::System::Func_2<::CFLGDJEMLAF*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x452D0);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x452D8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FA0);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>** StaticGet___9__3_10()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FA8);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Int32>** StaticGet___9__3_6()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FB0);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>** StaticGet___9__4_0()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FB8);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>** StaticGet___9__3_12()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FC0);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>** StaticGet___9__11_0()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FC8);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>** StaticGet___9__11_1()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FD0);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>** StaticGet___9__12_0()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FD8);
+		}
+		static ::System::Comparison_1<::JBPGCMIAOBI*>** StaticGet___9__8_0()
+		{
+			return (::System::Comparison_1<::JBPGCMIAOBI*>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FE0);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Collections::Generic::IEnumerable_1<::PMLKMDCLHPG>*>** StaticGet___9__3_13()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Collections::Generic::IEnumerable_1<::PMLKMDCLHPG>*>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FE8);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Int32>** StaticGet___9__3_11()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FF0);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>** StaticGet___9__3_5()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44FF8);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>** StaticGet___9__3_7()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x45000);
+		}
+		static ::System::Func_2<::JBPGCMIAOBI*, ::System::Collections::Generic::IEnumerable_1<::PMLKMDCLHPG>*>** StaticGet___9__3_8()
+		{
+			return (::System::Func_2<::JBPGCMIAOBI*, ::System::Collections::Generic::IEnumerable_1<::PMLKMDCLHPG>*>**)Il2CppClass::FromTypeDefinitionIndex(UISettingResourceManageDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x45008);
 		}
 
 		static ::System::Void _cctor()
@@ -98,69 +98,69 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _OnUIInit_b__3_5(::CFLGDJEMLAF* itemData)
+		::System::Boolean _OnUIInit_b__3_5(::JBPGCMIAOBI* itemData)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_5_OFFSET))(this, itemData);
+			return ((::System::Boolean(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_5_OFFSET))(this, itemData);
 		}
 
-		::System::Int32 _OnUIInit_b__3_6(::CFLGDJEMLAF* itemData)
+		::System::Int32 _OnUIInit_b__3_6(::JBPGCMIAOBI* itemData)
 		{
-			return ((::System::Int32(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_6_OFFSET))(this, itemData);
+			return ((::System::Int32(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_6_OFFSET))(this, itemData);
 		}
 
-		::System::Boolean _OnUIInit_b__3_7(::CFLGDJEMLAF* itemData)
+		::System::Boolean _OnUIInit_b__3_7(::JBPGCMIAOBI* itemData)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_7_OFFSET))(this, itemData);
+			return ((::System::Boolean(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_7_OFFSET))(this, itemData);
 		}
 
-		::System::Collections::Generic::IEnumerable_1<::GPNHHGBPCGM>* _OnUIInit_b__3_8(::CFLGDJEMLAF* itemData)
+		::System::Collections::Generic::IEnumerable_1<::PMLKMDCLHPG>* _OnUIInit_b__3_8(::JBPGCMIAOBI* itemData)
 		{
-			return ((::System::Collections::Generic::IEnumerable_1<::GPNHHGBPCGM>*(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_8_OFFSET))(this, itemData);
+			return ((::System::Collections::Generic::IEnumerable_1<::PMLKMDCLHPG>*(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_8_OFFSET))(this, itemData);
 		}
 
-		::System::Boolean _OnUIInit_b__3_10(::CFLGDJEMLAF* itemData)
+		::System::Boolean _OnUIInit_b__3_10(::JBPGCMIAOBI* itemData)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_10_OFFSET))(this, itemData);
+			return ((::System::Boolean(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_10_OFFSET))(this, itemData);
 		}
 
-		::System::Int32 _OnUIInit_b__3_11(::CFLGDJEMLAF* itemData)
+		::System::Int32 _OnUIInit_b__3_11(::JBPGCMIAOBI* itemData)
 		{
-			return ((::System::Int32(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_11_OFFSET))(this, itemData);
+			return ((::System::Int32(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_11_OFFSET))(this, itemData);
 		}
 
-		::System::Boolean _OnUIInit_b__3_12(::CFLGDJEMLAF* itemData)
+		::System::Boolean _OnUIInit_b__3_12(::JBPGCMIAOBI* itemData)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_12_OFFSET))(this, itemData);
+			return ((::System::Boolean(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_12_OFFSET))(this, itemData);
 		}
 
-		::System::Collections::Generic::IEnumerable_1<::GPNHHGBPCGM>* _OnUIInit_b__3_13(::CFLGDJEMLAF* itemData)
+		::System::Collections::Generic::IEnumerable_1<::PMLKMDCLHPG>* _OnUIInit_b__3_13(::JBPGCMIAOBI* itemData)
 		{
-			return ((::System::Collections::Generic::IEnumerable_1<::GPNHHGBPCGM>*(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_13_OFFSET))(this, itemData);
+			return ((::System::Collections::Generic::IEnumerable_1<::PMLKMDCLHPG>*(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__3_13_OFFSET))(this, itemData);
 		}
 
-		::System::Boolean _OnUIOpen_b__4_0(::CFLGDJEMLAF* item)
+		::System::Boolean _OnUIOpen_b__4_0(::JBPGCMIAOBI* item)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIOPEN_B__4_0_OFFSET))(this, item);
+			return ((::System::Boolean(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONUIOPEN_B__4_0_OFFSET))(this, item);
 		}
 
-		::System::Int32 _RefreshView_List_b__8_0(::CFLGDJEMLAF* x, ::CFLGDJEMLAF* y)
+		::System::Int32 _RefreshView_List_b__8_0(::JBPGCMIAOBI* x, ::JBPGCMIAOBI* y)
 		{
-			return ((::System::Int32(*)(::PVOID, ::CFLGDJEMLAF*, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHVIEW_LIST_B__8_0_OFFSET))(this, x, y);
+			return ((::System::Int32(*)(::PVOID, ::JBPGCMIAOBI*, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHVIEW_LIST_B__8_0_OFFSET))(this, x, y);
 		}
 
-		::System::Boolean _RefreshAllCheckBtnState_b__11_0(::CFLGDJEMLAF* item)
+		::System::Boolean _RefreshAllCheckBtnState_b__11_0(::JBPGCMIAOBI* item)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHALLCHECKBTNSTATE_B__11_0_OFFSET))(this, item);
+			return ((::System::Boolean(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHALLCHECKBTNSTATE_B__11_0_OFFSET))(this, item);
 		}
 
-		::System::Boolean _RefreshAllCheckBtnState_b__11_1(::CFLGDJEMLAF* item)
+		::System::Boolean _RefreshAllCheckBtnState_b__11_1(::JBPGCMIAOBI* item)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHALLCHECKBTNSTATE_B__11_1_OFFSET))(this, item);
+			return ((::System::Boolean(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__REFRESHALLCHECKBTNSTATE_B__11_1_OFFSET))(this, item);
 		}
 
-		::System::Boolean _OnTitleSizeUpdated_b__12_0(::CFLGDJEMLAF* item)
+		::System::Boolean _OnTitleSizeUpdated_b__12_0(::JBPGCMIAOBI* item)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONTITLESIZEUPDATED_B__12_0_OFFSET))(this, item);
+			return ((::System::Boolean(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__ONTITLESIZEUPDATED_B__12_0_OFFSET))(this, item);
 		}
 	};
 }

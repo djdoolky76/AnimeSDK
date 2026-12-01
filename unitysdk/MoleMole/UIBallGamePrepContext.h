@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIBALLGAMEPREPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19185620)
+#define MOLEMOLE_UIBALLGAMEPREPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C38F870)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGamePrepContext_TypeDefinitionIndex = 45607;
+	inline static constexpr unsigned int UIBallGamePrepContext_TypeDefinitionIndex = 79217;
 
 	class UIBallGamePrepContext : public ::MoleMole::UIControllerContextBase
 	{

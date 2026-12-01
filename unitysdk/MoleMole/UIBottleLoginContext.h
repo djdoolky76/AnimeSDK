@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CJIEIHEDMME;
+class EHKAKHCIPKA;
 
-#define MOLEMOLE_UIBOTTLELOGINCONTEXT_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x159782E0)
-#define MOLEMOLE_UIBOTTLELOGINCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15978330)
-#define MOLEMOLE_UIBOTTLELOGINCONTEXT___BASE_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x15978380)
+#define MOLEMOLE_UIBOTTLELOGINCONTEXT_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x1BF40430)
+#define MOLEMOLE_UIBOTTLELOGINCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF40480)
+#define MOLEMOLE_UIBOTTLELOGINCONTEXT___BASE_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x1BF404D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBottleLoginContext_TypeDefinitionIndex = 47718;
+	inline static constexpr unsigned int UIBottleLoginContext_TypeDefinitionIndex = 73997;
 
 	class UIBottleLoginContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CJIEIHEDMME* activityData; // 0x28
+		::EHKAKHCIPKA* activityData; // 0x28
 		::System::Int32 questSpecificID; // 0x30
 
 		::System::Void _ctor()

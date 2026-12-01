@@ -7,12 +7,12 @@ namespace FlowCanvas { class ValueHandlerObject; }
 namespace System { class String; }
 namespace System { class Type; }
 
-#define FLOWCANVAS_VALUEOUTPUT_CREATEINSTANCE_1_OFFSET UNITYSDK_OFFSET(0x1F2FB200)
-#define FLOWCANVAS_VALUEOUTPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2FB1F0)
+#define FLOWCANVAS_VALUEOUTPUT_CREATEINSTANCE_1_OFFSET UNITYSDK_OFFSET(0x209E5E50)
+#define FLOWCANVAS_VALUEOUTPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x209E5E40)
 
 namespace FlowCanvas
 {
-	inline static constexpr unsigned int ValueOutput_TypeDefinitionIndex = 30860;
+	inline static constexpr unsigned int ValueOutput_TypeDefinitionIndex = 30514;
 
 	class ValueOutput : public ::FlowCanvas::Port
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole::QuickGraph
 {
-	inline static constexpr unsigned int VertexList_1_TypeDefinitionIndex = 28331;
+	inline static constexpr unsigned int VertexList_1_TypeDefinitionIndex = 29224;
 
 	template <typename T>
 	class VertexList_1

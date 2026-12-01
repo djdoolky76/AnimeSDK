@@ -2,21 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class BCPLJJIAKMO;
+class LDOHPOIHFBG;
 
-#define MOLEMOLE_UIACTIVITYHOTPOTFOODITEMRIGHTWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14BFD710)
+#define MOLEMOLE_UIACTIVITYHOTPOTFOODITEMRIGHTWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CCA9850)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotpotFoodItemRightWidgetControllerContext_TypeDefinitionIndex = 73619;
+	inline static constexpr unsigned int UIActivityHotpotFoodItemRightWidgetControllerContext_TypeDefinitionIndex = 45635;
 
 	class UIActivityHotpotFoodItemRightWidgetControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BCPLJJIAKMO* FoodCfg; // 0x28
-		::System::Single BoilRatio; // 0x30
-		::System::Single FoodScore; // 0x34
-		::System::Boolean ShowBoilRoot; // 0x38
+		::LDOHPOIHFBG* FoodCfg; // 0x28
+		::System::Single FoodScore; // 0x30
+		::System::Boolean ShowBoilRoot; // 0x34
+		::System::Byte _padding0[0x3];
+		::System::Single BoilRatio; // 0x38
 
 		::System::Void _ctor()
 		{

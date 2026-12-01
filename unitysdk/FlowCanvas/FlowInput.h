@@ -9,22 +9,22 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define FLOWCANVAS_FLOWINPUT_GET_POINTER_OFFSET UNITYSDK_OFFSET(0x1EBA84C0)
-#define FLOWCANVAS_FLOWINPUT_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x1EBA84E0)
-#define FLOWCANVAS_FLOWINPUT_RECORDCALLINFO_OFFSET UNITYSDK_OFFSET(0x1EBA8510)
-#define FLOWCANVAS_FLOWINPUT_SET_POINTER_OFFSET UNITYSDK_OFFSET(0x1EBA84D0)
-#define FLOWCANVAS_FLOWINPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBA83C0)
+#define FLOWCANVAS_FLOWINPUT_GET_POINTER_OFFSET UNITYSDK_OFFSET(0x202617A0)
+#define FLOWCANVAS_FLOWINPUT_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x202617C0)
+#define FLOWCANVAS_FLOWINPUT_RECORDCALLINFO_OFFSET UNITYSDK_OFFSET(0x202617F0)
+#define FLOWCANVAS_FLOWINPUT_SET_POINTER_OFFSET UNITYSDK_OFFSET(0x202617B0)
+#define FLOWCANVAS_FLOWINPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x202616A0)
 
 namespace FlowCanvas
 {
-	inline static constexpr unsigned int FlowInput_TypeDefinitionIndex = 30417;
+	inline static constexpr unsigned int FlowInput_TypeDefinitionIndex = 30194;
 
 	class FlowInput : public ::FlowCanvas::Port
 	{
 	public:
 		static ::System::Action_2<::FlowCanvas::FlowInput*, ::FlowCanvas::FlowNode*>** StaticGet_OnCall()
 		{
-			return (::System::Action_2<::FlowCanvas::FlowInput*, ::FlowCanvas::FlowNode*>**)Il2CppClass::FromTypeDefinitionIndex(FlowInput_TypeDefinitionIndex)->GetStaticField(0x26190);
+			return (::System::Action_2<::FlowCanvas::FlowInput*, ::FlowCanvas::FlowNode*>**)Il2CppClass::FromTypeDefinitionIndex(FlowInput_TypeDefinitionIndex)->GetStaticField(0x27490);
 		}
 		::FlowCanvas::FlowHandler* _pointer_k__BackingField; // 0x38
 

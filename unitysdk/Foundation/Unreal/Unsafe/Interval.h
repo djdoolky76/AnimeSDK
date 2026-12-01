@@ -4,25 +4,25 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Foundation/Unreal/Interval_1.h"
 
-#define FOUNDATION_UNREAL_UNSAFE_INTERVAL_INCLUSIVE_OFFSET UNITYSDK_OFFSET(0x2000CF00)
-#define FOUNDATION_UNREAL_UNSAFE_INTERVAL_OP_IMPLICIT_1_OFFSET UNITYSDK_OFFSET(0x2000D1D0)
-#define FOUNDATION_UNREAL_UNSAFE_INTERVAL_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x2000CF80)
-#define FOUNDATION_UNREAL_UNSAFE_INTERVAL__CCTOR_OFFSET UNITYSDK_OFFSET(0x2000D430)
-#define FOUNDATION_UNREAL_UNSAFE_INTERVAL__CTOR_OFFSET UNITYSDK_OFFSET(0x3657B0)
+#define FOUNDATION_UNREAL_UNSAFE_INTERVAL_INCLUSIVE_OFFSET UNITYSDK_OFFSET(0x217888D0)
+#define FOUNDATION_UNREAL_UNSAFE_INTERVAL_OP_IMPLICIT_1_OFFSET UNITYSDK_OFFSET(0x21788BA0)
+#define FOUNDATION_UNREAL_UNSAFE_INTERVAL_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x21788950)
+#define FOUNDATION_UNREAL_UNSAFE_INTERVAL__CCTOR_OFFSET UNITYSDK_OFFSET(0x21788E00)
+#define FOUNDATION_UNREAL_UNSAFE_INTERVAL__CTOR_OFFSET UNITYSDK_OFFSET(0x38E580)
 
 namespace Foundation::Unreal::Unsafe
 {
-	inline static constexpr unsigned int Interval_TypeDefinitionIndex = 8904;
+	inline static constexpr unsigned int Interval_TypeDefinitionIndex = 8933;
 
 	struct alignas(4) Interval
 	{
-		static ::Foundation::Unreal::Unsafe::Interval* StaticGet_Empty()
-		{
-			return (::Foundation::Unreal::Unsafe::Interval*)Il2CppClass::FromTypeDefinitionIndex(Interval_TypeDefinitionIndex)->GetStaticField(0x3BF0);
-		}
 		static ::Foundation::Unreal::Unsafe::Interval* StaticGet_All()
 		{
-			return (::Foundation::Unreal::Unsafe::Interval*)Il2CppClass::FromTypeDefinitionIndex(Interval_TypeDefinitionIndex)->GetStaticField(0x3C00);
+			return (::Foundation::Unreal::Unsafe::Interval*)Il2CppClass::FromTypeDefinitionIndex(Interval_TypeDefinitionIndex)->GetStaticField(0x3C40);
+		}
+		static ::Foundation::Unreal::Unsafe::Interval* StaticGet_Empty()
+		{
+			return (::Foundation::Unreal::Unsafe::Interval*)Il2CppClass::FromTypeDefinitionIndex(Interval_TypeDefinitionIndex)->GetStaticField(0x3C50);
 		}
 		::Foundation::Unreal::Unsafe::IntervalBound _lowerBound; // 0x10
 		::Foundation::Unreal::Unsafe::IntervalBound _upperBound; // 0x18

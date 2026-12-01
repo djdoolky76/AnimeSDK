@@ -3,7 +3,7 @@
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphPortDirection_TypeDefinitionIndex = 70174;
+	inline static constexpr unsigned int GraphPortDirection_TypeDefinitionIndex = 50425;
 
 	enum class GraphPortDirection : ::System::Int32
 	{

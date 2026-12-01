@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TextureSheetStruct_TypeDefinitionIndex = 64795;
+	inline static constexpr unsigned int TextureSheetStruct_TypeDefinitionIndex = 74135;
 
 	struct alignas(8) TextureSheetStruct
 	{

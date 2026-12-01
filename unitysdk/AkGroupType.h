@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkGroupType_TypeDefinitionIndex = 33151;
+inline static constexpr unsigned int AkGroupType_TypeDefinitionIndex = 34059;
 
 enum class AkGroupType : ::System::Int32
 {

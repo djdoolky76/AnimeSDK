@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int IConfigChangeBGVideo_TypeDefinitionIndex = 84292;
+	inline static constexpr unsigned int IConfigChangeBGVideo_TypeDefinitionIndex = 68150;
 
 	class IConfigChangeBGVideo
 	{

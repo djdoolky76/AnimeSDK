@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ANIMATION_NPCCROWDMONTAGEMANAGER_SEQUENCEMONTAGECOMMANDSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x137AAE70)
+#define NPCCROWD_ANIMATION_NPCCROWDMONTAGEMANAGER_SEQUENCEMONTAGECOMMANDSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x18A49560)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdMontageManager_SequenceMontageCommandState_TypeDefinitionIndex = 39851;
+	inline static constexpr unsigned int NPCCrowdMontageManager_SequenceMontageCommandState_TypeDefinitionIndex = 43357;
 
 	class NPCCrowdMontageManager_SequenceMontageCommandState : public ::System::Object
 	{

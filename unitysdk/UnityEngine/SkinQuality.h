@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SkinQuality_TypeDefinitionIndex = 5236;
+	inline static constexpr unsigned int SkinQuality_TypeDefinitionIndex = 5237;
 
 	enum class SkinQuality : ::System::Int32
 	{

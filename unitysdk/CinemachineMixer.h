@@ -8,20 +8,20 @@ class CinemachineMixer_MasterDirectorDelegate;
 namespace Cinemachine { class CinemachineBrain; }
 namespace System { class Object; }
 
-#define CINEMACHINEMIXER_GETDELTATIME_OFFSET UNITYSDK_OFFSET(0x1FE952D0)
-#define CINEMACHINEMIXER_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x1FE941F0)
-#define CINEMACHINEMIXER_PREPAREFRAME_OFFSET UNITYSDK_OFFSET(0x1FE94340)
-#define CINEMACHINEMIXER_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x1FE94350)
-#define CINEMACHINEMIXER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE95360)
+#define CINEMACHINEMIXER_GETDELTATIME_OFFSET UNITYSDK_OFFSET(0x21608750)
+#define CINEMACHINEMIXER_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x21607670)
+#define CINEMACHINEMIXER_PREPAREFRAME_OFFSET UNITYSDK_OFFSET(0x216077C0)
+#define CINEMACHINEMIXER_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x216077D0)
+#define CINEMACHINEMIXER__CTOR_OFFSET UNITYSDK_OFFSET(0x216087E0)
 
-inline static constexpr unsigned int CinemachineMixer_TypeDefinitionIndex = 34181;
+inline static constexpr unsigned int CinemachineMixer_TypeDefinitionIndex = 35089;
 
 class CinemachineMixer : public ::UnityEngine::Playables::PlayableBehaviour
 {
 public:
 	static ::CinemachineMixer_MasterDirectorDelegate** StaticGet_GetMasterPlayableDirector()
 	{
-		return (::CinemachineMixer_MasterDirectorDelegate**)Il2CppClass::FromTypeDefinitionIndex(CinemachineMixer_TypeDefinitionIndex)->GetStaticField(0x530E0);
+		return (::CinemachineMixer_MasterDirectorDelegate**)Il2CppClass::FromTypeDefinitionIndex(CinemachineMixer_TypeDefinitionIndex)->GetStaticField(0x56B00);
 	}
 	::Cinemachine::CinemachineBrain* mBrain; // 0x10
 	::System::Boolean mPreviewPlay; // 0x18

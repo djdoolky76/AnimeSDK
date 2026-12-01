@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ADDEBPHFFIF_EGCGFAGAFPD.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/PMIJEGNGJLI_PPJDKOCGIBK.h"
 
-#define MOLEMOLE_UIACTIVITYBATTLEYCLFIGHTINGWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A757600)
+#define MOLEMOLE_UIACTIVITYBATTLEYCLFIGHTINGWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D96FDF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBattleYCLFightingWidgetController_Context_TypeDefinitionIndex = 52741;
+	inline static constexpr unsigned int UIActivityBattleYCLFightingWidgetController_Context_TypeDefinitionIndex = 50174;
 
 	class UIActivityBattleYCLFightingWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Int32 activityID; // 0x28
-		::ADDEBPHFFIF_EGCGFAGAFPD activityBattleType; // 0x2C
+		::PMIJEGNGJLI_PPJDKOCGIBK activityBattleType; // 0x2C
 
 		::System::Void _ctor()
 		{

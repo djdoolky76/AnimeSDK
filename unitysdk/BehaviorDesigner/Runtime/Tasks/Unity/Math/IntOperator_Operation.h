@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::Math
 {
-	inline static constexpr unsigned int IntOperator_Operation_TypeDefinitionIndex = 33848;
+	inline static constexpr unsigned int IntOperator_Operation_TypeDefinitionIndex = 34756;
 
 	enum class IntOperator_Operation : ::System::Int32
 	{

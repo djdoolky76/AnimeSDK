@@ -4,24 +4,24 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_ITEMDATA_ISLOCK_OFFSET UNITYSDK_OFFSET(0x15C68170)
-#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_ITEMDATA_ISOPEN_OFFSET UNITYSDK_OFFSET(0x15C683A0)
-#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_ITEMDATA_SHOWLOCKGENERALTIPS_OFFSET UNITYSDK_OFFSET(0x15C685D0)
-#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_ITEMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15C68650)
+#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_ITEMDATA_ISLOCK_OFFSET UNITYSDK_OFFSET(0x18713130)
+#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_ITEMDATA_ISOPEN_OFFSET UNITYSDK_OFFSET(0x18713360)
+#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_ITEMDATA_SHOWLOCKGENERALTIPS_OFFSET UNITYSDK_OFFSET(0x18713590)
+#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_ITEMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18713620)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRopeCraftsmanQuestPageController_ItemData_TypeDefinitionIndex = 67368;
+	inline static constexpr unsigned int UIRopeCraftsmanQuestPageController_ItemData_TypeDefinitionIndex = 51076;
 
 	class UIRopeCraftsmanQuestPageController_ItemData : public ::System::Object
 	{
 	public:
 		::System::String* TaskDes; // 0x10
-		::System::String* IconPath; // 0x18
-		::System::String* FinishDesc; // 0x20
-		::System::Int32 TableId; // 0x28
-		::System::Int32 QuestID; // 0x2C
-		::System::Int32 GeneralLevelID; // 0x30
+		::System::String* FinishDesc; // 0x18
+		::System::String* IconPath; // 0x20
+		::System::Int32 QuestID; // 0x28
+		::System::Int32 GeneralLevelID; // 0x2C
+		::System::Int32 TableId; // 0x30
 
 		::System::Void _ctor()
 		{

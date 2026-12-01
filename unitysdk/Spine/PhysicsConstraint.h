@@ -7,47 +7,47 @@ namespace Spine { class IConstraint; }
 namespace Spine { class PhysicsConstraintData; }
 namespace Spine { class Skeleton; }
 
-#define SPINE_PHYSICSCONSTRAINT_COPY_OFFSET UNITYSDK_OFFSET(0x1F8BA370)
-#define SPINE_PHYSICSCONSTRAINT_GET_BONE_OFFSET UNITYSDK_OFFSET(0x1F8BB670)
-#define SPINE_PHYSICSCONSTRAINT_GET_ISSOURCEACTIVE_OFFSET UNITYSDK_OFFSET(0x1F8BB640)
-#define SPINE_PHYSICSCONSTRAINT_RESET_OFFSET UNITYSDK_OFFSET(0x1F8BA410)
-#define SPINE_PHYSICSCONSTRAINT_ROTATE_OFFSET UNITYSDK_OFFSET(0x1F8BA4B0)
-#define SPINE_PHYSICSCONSTRAINT_SET_BONE_OFFSET UNITYSDK_OFFSET(0x1F8BB680)
-#define SPINE_PHYSICSCONSTRAINT_SORT_OFFSET UNITYSDK_OFFSET(0x1F8BB5A0)
-#define SPINE_PHYSICSCONSTRAINT_TRANSLATE_OFFSET UNITYSDK_OFFSET(0x1F8BA470)
-#define SPINE_PHYSICSCONSTRAINT_UPDATE_OFFSET UNITYSDK_OFFSET(0x1F8BA5A0)
-#define SPINE_PHYSICSCONSTRAINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F8BA1E0)
+#define SPINE_PHYSICSCONSTRAINT_COPY_OFFSET UNITYSDK_OFFSET(0x2102A990)
+#define SPINE_PHYSICSCONSTRAINT_GET_BONE_OFFSET UNITYSDK_OFFSET(0x2102BCA0)
+#define SPINE_PHYSICSCONSTRAINT_GET_ISSOURCEACTIVE_OFFSET UNITYSDK_OFFSET(0x2102BC70)
+#define SPINE_PHYSICSCONSTRAINT_RESET_OFFSET UNITYSDK_OFFSET(0x2102AA30)
+#define SPINE_PHYSICSCONSTRAINT_ROTATE_OFFSET UNITYSDK_OFFSET(0x2102AAB0)
+#define SPINE_PHYSICSCONSTRAINT_SET_BONE_OFFSET UNITYSDK_OFFSET(0x2102BCB0)
+#define SPINE_PHYSICSCONSTRAINT_SORT_OFFSET UNITYSDK_OFFSET(0x2102BBD0)
+#define SPINE_PHYSICSCONSTRAINT_TRANSLATE_OFFSET UNITYSDK_OFFSET(0x2102AA80)
+#define SPINE_PHYSICSCONSTRAINT_UPDATE_OFFSET UNITYSDK_OFFSET(0x2102AB90)
+#define SPINE_PHYSICSCONSTRAINT__CTOR_OFFSET UNITYSDK_OFFSET(0x2102A800)
 
 namespace Spine
 {
-	inline static constexpr unsigned int PhysicsConstraint_TypeDefinitionIndex = 33040;
+	inline static constexpr unsigned int PhysicsConstraint_TypeDefinitionIndex = 33948;
 
 	class PhysicsConstraint
 	{
 	public:
 		::Spine::BonePose* bone; // 0x38
 		::System::Single uy; // 0x40
-		::System::Single xVelocity; // 0x44
-		::System::Single scaleOffset; // 0x48
-		::System::Single rotateOffset; // 0x4C
-		::System::Single scaleLag; // 0x50
-		::System::Single rotateLag; // 0x54
-		::System::Single ux; // 0x58
-		::System::Single lastTime; // 0x5C
+		::System::Single cy; // 0x44
+		::System::Single yVelocity; // 0x48
+		::System::Single scaleVelocity; // 0x4C
+		::System::Single ux; // 0x50
+		::System::Single yOffset; // 0x54
+		::System::Single cx; // 0x58
+		::System::Single yLag; // 0x5C
 		::System::Single rotateVelocity; // 0x60
-		::System::Single remaining; // 0x64
-		::System::Single yLag; // 0x68
+		::System::Single rotateOffset; // 0x64
+		::System::Single rotateLag; // 0x68
 		::System::Single xOffset; // 0x6C
-		::System::Single cy; // 0x70
-		::System::Single xLag; // 0x74
-		::System::Boolean reset; // 0x78
+		::System::Single xLag; // 0x70
+		::System::Single scaleOffset; // 0x74
+		::System::Single scaleLag; // 0x78
+		::System::Single xVelocity; // 0x7C
+		::System::Boolean reset; // 0x80
 		::System::Byte _padding0[0x3];
-		::System::Single yVelocity; // 0x7C
-		::System::Single scaleVelocity; // 0x80
-		::System::Single ty; // 0x84
-		::System::Single tx; // 0x88
-		::System::Single yOffset; // 0x8C
-		::System::Single cx; // 0x90
+		::System::Single lastTime; // 0x84
+		::System::Single remaining; // 0x88
+		::System::Single tx; // 0x8C
+		::System::Single ty; // 0x90
 
 		::System::Void _ctor(::Spine::PhysicsConstraintData* data, ::Spine::Skeleton* skeleton)
 		{

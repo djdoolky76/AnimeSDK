@@ -3,7 +3,7 @@
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int IFormatterResolver_TypeDefinitionIndex = 30509;
+	inline static constexpr unsigned int IFormatterResolver_TypeDefinitionIndex = 31113;
 
 	class IFormatterResolver
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/DepthOfFieldMode.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_DEPTHOFFIELDMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2822D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DEPTHOFFIELDMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E745520)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int DepthOfFieldModeParameter_TypeDefinitionIndex = 26411;
+	inline static constexpr unsigned int DepthOfFieldModeParameter_TypeDefinitionIndex = 27736;
 
 	class DepthOfFieldModeParameter
 	{

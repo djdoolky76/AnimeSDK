@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_SIMPLEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x180E9AE0)
+#define MOLEMOLE_FLOWCANVAS_SIMPLEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCEF240)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int SimpleItem_TypeDefinitionIndex = 43968;
+	inline static constexpr unsigned int SimpleItem_TypeDefinitionIndex = 73580;
 
 	class SimpleItem : public ::System::Object
 	{

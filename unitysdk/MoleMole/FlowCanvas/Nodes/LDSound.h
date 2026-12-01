@@ -11,27 +11,27 @@ namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSOUND_BEGIN_OFFSET UNITYSDK_OFFSET(0x10414440)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSOUND_GETORCREATEAUDIOEMITTER_OFFSET UNITYSDK_OFFSET(0x104146A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSOUND_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x104142E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x104158A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSOUND__REGISTERPORTS_B__10_0_OFFSET UNITYSDK_OFFSET(0x104158E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSOUND_BEGIN_OFFSET UNITYSDK_OFFSET(0x118514E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSOUND_GETORCREATEAUDIOEMITTER_OFFSET UNITYSDK_OFFSET(0x11851740)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSOUND_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x11851380)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x11852940)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSOUND__REGISTERPORTS_B__10_0_OFFSET UNITYSDK_OFFSET(0x11852980)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSound_TypeDefinitionIndex = 43289;
+	inline static constexpr unsigned int LDSound_TypeDefinitionIndex = 93743;
 
 	class LDSound : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* output; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::String*>* targetAnchor; // 0xB0
-		::System::String* sound; // 0xB8
-		::System::String* soundAction; // 0xC0
-		::FlowCanvas::FlowInput* input; // 0xC8
+		::FlowCanvas::FlowOutput* finishOutput; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::String*>* targetKey; // 0xB0
+		::FlowCanvas::FlowInput* input; // 0xB8
+		::FlowCanvas::FlowOutput* output; // 0xC0
+		::System::String* soundAction; // 0xC8
 		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* targetEntity; // 0xD0
-		::FlowCanvas::ValueInput_1<::System::String*>* targetKey; // 0xD8
-		::FlowCanvas::FlowOutput* finishOutput; // 0xE0
+		::FlowCanvas::ValueInput_1<::System::String*>* targetAnchor; // 0xD8
+		::System::String* sound; // 0xE0
 		::MoleMole::FlowCanvas::Nodes::LDSound_TargetType targetType; // 0xE8
 
 		::System::Void _ctor()

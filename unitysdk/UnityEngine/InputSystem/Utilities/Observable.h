@@ -6,11 +6,11 @@
 namespace System { template <typename T> class IObservable_1; }
 namespace UnityEngine::InputSystem { class InputDevice; }
 
-#define UNITYENGINE_INPUTSYSTEM_UTILITIES_OBSERVABLE_FORDEVICE_OFFSET UNITYSDK_OFFSET(0x1EEDE690)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_OBSERVABLE_FORDEVICE_OFFSET UNITYSDK_OFFSET(0x205ECC40)
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int Observable_TypeDefinitionIndex = 32135;
+	inline static constexpr unsigned int Observable_TypeDefinitionIndex = 33043;
 
 	class Observable : public ::System::Object
 	{

@@ -5,11 +5,11 @@
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UISTRATEGYDETAILPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x182638C0)
+#define MOLEMOLE_UISTRATEGYDETAILPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9AA270)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyDetailPageControllerContext_TypeDefinitionIndex = 68751;
+	inline static constexpr unsigned int UIStrategyDetailPageControllerContext_TypeDefinitionIndex = 48519;
 
 	class UIStrategyDetailPageControllerContext : public ::MoleMole::UIControllerContextBase
 	{
@@ -19,8 +19,8 @@ namespace MoleMole
 		::System::Boolean ShowTeamPanel; // 0x38
 		::System::Boolean IsPreviewMode; // 0x39
 		::System::Byte _padding0[0x2];
-		::System::UInt32 DefaultAvatarId; // 0x3C
-		::System::UInt32 PageAvatarId; // 0x40
+		::System::UInt32 PageAvatarId; // 0x3C
+		::System::UInt32 DefaultAvatarId; // 0x40
 
 		::System::Void _ctor()
 		{

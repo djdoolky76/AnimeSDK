@@ -1,0 +1,73 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NCDBOLPGMJP.h"
+
+class JCDKDPFBJEG;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+namespace UnityEngine { class RectTransform; }
+
+#define JKCMFONBGNK_BGFPIMDONGP_BPDPEJAECCM_OFFSET UNITYSDK_OFFSET(0x1791F3A0)
+#define JKCMFONBGNK_BGFPIMDONGP_CIIMJBFNOKA_OFFSET UNITYSDK_OFFSET(0x1791F2B0)
+#define JKCMFONBGNK_BGFPIMDONGP_HACEFAFLHJG_OFFSET UNITYSDK_OFFSET(0x1791F370)
+#define JKCMFONBGNK_BGFPIMDONGP_HCKAJLAHEEO_OFFSET UNITYSDK_OFFSET(0x1791F360)
+#define JKCMFONBGNK_BGFPIMDONGP_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x1791F2C0)
+#define JKCMFONBGNK_BGFPIMDONGP_JJOBJEJGCCG_OFFSET UNITYSDK_OFFSET(0x1791F380)
+#define JKCMFONBGNK_BGFPIMDONGP_PABFKLJAJLA_OFFSET UNITYSDK_OFFSET(0x1791F390)
+#define JKCMFONBGNK_BGFPIMDONGP_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x1791F1A0)
+#define JKCMFONBGNK_BGFPIMDONGP__CTOR_OFFSET UNITYSDK_OFFSET(0x1791F2A0)
+
+inline static constexpr unsigned int JKCMFONBGNK_BGFPIMDONGP_TypeDefinitionIndex = 69630;
+
+class JKCMFONBGNK_BGFPIMDONGP : public ::NCDBOLPGMJP
+{
+public:
+	::UnityEngine::RectTransform* _CCILLDAOBIP_k__BackingField; // 0x18
+	::JCDKDPFBJEG* _NKAGGJAKGHE_k__BackingField; // 0x20
+	::UnityEngine::RectTransform* _NLIEOEMPGGA_k__BackingField; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JKCMFONBGNK_BGFPIMDONGP__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + JKCMFONBGNK_BGFPIMDONGP_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::UnityEngine::RectTransform* CIIMJBFNOKA()
+	{
+		return ((::UnityEngine::RectTransform*(*)(::PVOID))((::PBYTE)hIl2Cpp + JKCMFONBGNK_BGFPIMDONGP_CIIMJBFNOKA_OFFSET))(this);
+	}
+
+	::System::Void HLFIANNEPJE(::LMFCMMCLHCM* JHCNJMPAMGC, ::MoleMole::UIControlCollection* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + JKCMFONBGNK_BGFPIMDONGP_HLFIANNEPJE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::System::Void HCKAJLAHEEO(::JCDKDPFBJEG* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::JCDKDPFBJEG*))((::PBYTE)hIl2Cpp + JKCMFONBGNK_BGFPIMDONGP_HCKAJLAHEEO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void HACEFAFLHJG(::UnityEngine::RectTransform* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::RectTransform*))((::PBYTE)hIl2Cpp + JKCMFONBGNK_BGFPIMDONGP_HACEFAFLHJG_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::UnityEngine::RectTransform* JJOBJEJGCCG()
+	{
+		return ((::UnityEngine::RectTransform*(*)(::PVOID))((::PBYTE)hIl2Cpp + JKCMFONBGNK_BGFPIMDONGP_JJOBJEJGCCG_OFFSET))(this);
+	}
+
+	::JCDKDPFBJEG* PABFKLJAJLA()
+	{
+		return ((::JCDKDPFBJEG*(*)(::PVOID))((::PBYTE)hIl2Cpp + JKCMFONBGNK_BGFPIMDONGP_PABFKLJAJLA_OFFSET))(this);
+	}
+
+	::System::Void BPDPEJAECCM(::UnityEngine::RectTransform* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::RectTransform*))((::PBYTE)hIl2Cpp + JKCMFONBGNK_BGFPIMDONGP_BPDPEJAECCM_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

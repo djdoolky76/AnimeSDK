@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define WORLDTWISTOVERRIDECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF9D410)
+#define WORLDTWISTOVERRIDECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3FECC0)
 
-inline static constexpr unsigned int WorldTwistOverrideConfig_TypeDefinitionIndex = 27281;
+inline static constexpr unsigned int WorldTwistOverrideConfig_TypeDefinitionIndex = 27056;
 
 class WorldTwistOverrideConfig : public ::UnityEngine::ScriptableObject
 {

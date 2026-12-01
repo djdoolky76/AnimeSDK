@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DPFNHGIBGAJ.h"
+#include "unitysdk/DDEADKLLHDG.h"
 #include "unitysdk/MoleMole/MultiInputKeyData.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
@@ -13,33 +13,33 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Text; }
 
-#define MOLEMOLE_MONOMULTIINPUTKEY_CLEARGENERALKEYPANEL_OFFSET UNITYSDK_OFFSET(0x1A91E300)
-#define MOLEMOLE_MONOMULTIINPUTKEY_DOCOPYRESET_OFFSET UNITYSDK_OFFSET(0x1A91E530)
-#define MOLEMOLE_MONOMULTIINPUTKEY_EGCGONCELJM_OFFSET UNITYSDK_OFFSET(0x1A91E8E0)
-#define MOLEMOLE_MONOMULTIINPUTKEY_GET_PRIORITYLEVEL_OFFSET UNITYSDK_OFFSET(0x1A91C9D0)
-#define MOLEMOLE_MONOMULTIINPUTKEY_GKOADJDFHFH_OFFSET UNITYSDK_OFFSET(0x1A91DD40)
-#define MOLEMOLE_MONOMULTIINPUTKEY_INITGENERALKEYPANEL_OFFSET UNITYSDK_OFFSET(0x1A91C9E0)
-#define MOLEMOLE_MONOMULTIINPUTKEY_KCMOKMLLICF_OFFSET UNITYSDK_OFFSET(0x1A91DB20)
-#define MOLEMOLE_MONOMULTIINPUTKEY_MEKKJEBNOIA_OFFSET UNITYSDK_OFFSET(0x1A91D460)
-#define MOLEMOLE_MONOMULTIINPUTKEY_MKLIBGPJOBL_OFFSET UNITYSDK_OFFSET(0x1A91D6E0)
-#define MOLEMOLE_MONOMULTIINPUTKEY_NDNEICHADIC_OFFSET UNITYSDK_OFFSET(0x1A91CA30)
-#define MOLEMOLE_MONOMULTIINPUTKEY_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1A91E4F0)
-#define MOLEMOLE_MONOMULTIINPUTKEY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1A91E4A0)
-#define MOLEMOLE_MONOMULTIINPUTKEY_REFRESHBINDTEXT_OFFSET UNITYSDK_OFFSET(0x1A91D260)
-#define MOLEMOLE_MONOMULTIINPUTKEY_SETENABLE_OFFSET UNITYSDK_OFFSET(0x1A91DCF0)
-#define MOLEMOLE_MONOMULTIINPUTKEY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A91E730)
-#define MOLEMOLE_MONOMULTIINPUTKEY__CTOR_OFFSET UNITYSDK_OFFSET(0x1A91E5B0)
+#define MOLEMOLE_MONOMULTIINPUTKEY_ADKABMJFLIC_OFFSET UNITYSDK_OFFSET(0x18CF5910)
+#define MOLEMOLE_MONOMULTIINPUTKEY_CHGKCINMNHH_OFFSET UNITYSDK_OFFSET(0x18CF4B50)
+#define MOLEMOLE_MONOMULTIINPUTKEY_CLEARGENERALKEYPANEL_OFFSET UNITYSDK_OFFSET(0x18CF5330)
+#define MOLEMOLE_MONOMULTIINPUTKEY_DOCOPYRESET_OFFSET UNITYSDK_OFFSET(0x18CF5560)
+#define MOLEMOLE_MONOMULTIINPUTKEY_FEOAFEFADHD_OFFSET UNITYSDK_OFFSET(0x18CF4D70)
+#define MOLEMOLE_MONOMULTIINPUTKEY_GET_PRIORITYLEVEL_OFFSET UNITYSDK_OFFSET(0x18CF3B00)
+#define MOLEMOLE_MONOMULTIINPUTKEY_INITGENERALKEYPANEL_OFFSET UNITYSDK_OFFSET(0x18CF3B10)
+#define MOLEMOLE_MONOMULTIINPUTKEY_MKJGLAMMJGP_OFFSET UNITYSDK_OFFSET(0x18CF4490)
+#define MOLEMOLE_MONOMULTIINPUTKEY_NCCNCKIKAKD_OFFSET UNITYSDK_OFFSET(0x18CF4710)
+#define MOLEMOLE_MONOMULTIINPUTKEY_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x18CF5520)
+#define MOLEMOLE_MONOMULTIINPUTKEY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x18CF54D0)
+#define MOLEMOLE_MONOMULTIINPUTKEY_PPHOJMALHBO_OFFSET UNITYSDK_OFFSET(0x18CF3B60)
+#define MOLEMOLE_MONOMULTIINPUTKEY_REFRESHBINDTEXT_OFFSET UNITYSDK_OFFSET(0x18CF4290)
+#define MOLEMOLE_MONOMULTIINPUTKEY_SETENABLE_OFFSET UNITYSDK_OFFSET(0x18CF4D20)
+#define MOLEMOLE_MONOMULTIINPUTKEY__CCTOR_OFFSET UNITYSDK_OFFSET(0x18CF5760)
+#define MOLEMOLE_MONOMULTIINPUTKEY__CTOR_OFFSET UNITYSDK_OFFSET(0x18CF55E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMultiInputKey_TypeDefinitionIndex = 73731;
+	inline static constexpr unsigned int MonoMultiInputKey_TypeDefinitionIndex = 77999;
 
 	class MonoMultiInputKey : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::DPFNHGIBGAJ, ::System::String*>** StaticGet_PILLMHLCEEI()
+		static ::System::Collections::Generic::Dictionary_2<::DDEADKLLHDG, ::System::String*>** StaticGet_LLECLLJFJCD()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::DPFNHGIBGAJ, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(MonoMultiInputKey_TypeDefinitionIndex)->GetStaticField(0x4E960);
+			return (::System::Collections::Generic::Dictionary_2<::DDEADKLLHDG, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(MonoMultiInputKey_TypeDefinitionIndex)->GetStaticField(0x54440);
 		}
 		::System::UInt32 _priorityLevel; // 0x18
 		::System::Byte _padding0[0x4];
@@ -48,12 +48,12 @@ namespace MoleMole
 		::System::Collections::Generic::List_1<::MoleMole::MultiInputKeyData>* MultiInputKeyList; // 0x30
 		::UnityEngine::Transform* GeneralKeyRoot; // 0x38
 		::UnityEngine::UI::Text* LabelText; // 0x40
-		::System::Boolean GMOOEAJDIKL; // 0x48
+		::System::Boolean PCPECNHPGPP; // 0x48
 		::System::Byte _padding1[0x7];
-		::System::String* MFKNGDGIKLN; // 0x50
-		::MoleMole::UIBaseController* GBKDDFANKNN; // 0x58
-		::System::Collections::Generic::List_1<::MoleMole::UIGeneralKeyPanelWidgetController*>* JIODOHGNCGH; // 0x60
-		::System::Collections::Generic::List_1<::MoleMole::UIGeneralCombineWidgetController*>* MKKFLGNDDNN; // 0x68
+		::System::String* EFHAEGOINBF; // 0x50
+		::MoleMole::UIBaseController* BFIGGEMNDLM; // 0x58
+		::System::Collections::Generic::List_1<::MoleMole::UIGeneralKeyPanelWidgetController*>* CLNFKADNEDM; // 0x60
+		::System::Collections::Generic::List_1<::MoleMole::UIGeneralCombineWidgetController*>* CAOHKEAIDIM; // 0x68
 
 		::System::Void _ctor()
 		{
@@ -70,19 +70,19 @@ namespace MoleMole
 			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_GET_PRIORITYLEVEL_OFFSET))(this);
 		}
 
-		::System::Void InitGeneralKeyPanel(::MoleMole::UIBaseController* IOGICFHBJBE)
+		::System::Void InitGeneralKeyPanel(::MoleMole::UIBaseController* JEEBDOMCBMB)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::UIBaseController*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_INITGENERALKEYPANEL_OFFSET))(this, IOGICFHBJBE);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIBaseController*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_INITGENERALKEYPANEL_OFFSET))(this, JEEBDOMCBMB);
 		}
 
-		::System::Void RefreshBindText(::System::Boolean NPPMJEIPMFC)
+		::System::Void RefreshBindText(::System::Boolean PLLKPHJAIAN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_REFRESHBINDTEXT_OFFSET))(this, NPPMJEIPMFC);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_REFRESHBINDTEXT_OFFSET))(this, PLLKPHJAIAN);
 		}
 
-		::System::Void SetEnable(::System::Boolean FBILHHBPEHD)
+		::System::Void SetEnable(::System::Boolean GBKFBFNDLCL)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_SETENABLE_OFFSET))(this, FBILHHBPEHD);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_SETENABLE_OFFSET))(this, GBKFBFNDLCL);
 		}
 
 		::System::Void ClearGeneralKeyPanel()
@@ -105,34 +105,34 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_DOCOPYRESET_OFFSET))(this);
 		}
 
-		::System::String* MKLIBGPJOBL()
+		::System::Void CHGKCINMNHH(::System::String* JIPELPDEIGJ)
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_MKLIBGPJOBL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_CHGKCINMNHH_OFFSET))(this, JIPELPDEIGJ);
 		}
 
-		::System::Void GKOADJDFHFH()
+		::System::Void PPHOJMALHBO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_GKOADJDFHFH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_PPHOJMALHBO_OFFSET))(this);
 		}
 
-		::System::Boolean MEKKJEBNOIA()
+		::System::Boolean MKJGLAMMJGP()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_MEKKJEBNOIA_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_MKJGLAMMJGP_OFFSET))(this);
 		}
 
-		::System::Void KCMOKMLLICF(::System::String* FDIJKPKFMFE)
+		::System::Void FEOAFEFADHD()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_KCMOKMLLICF_OFFSET))(this, FDIJKPKFMFE);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_FEOAFEFADHD_OFFSET))(this);
 		}
 
-		::System::Boolean EGCGONCELJM(::System::Int32 ABHBKFJKINO)
+		::System::Boolean ADKABMJFLIC(::System::Int32 BIOCAHKFBAA)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_EGCGONCELJM_OFFSET))(this, ABHBKFJKINO);
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_ADKABMJFLIC_OFFSET))(this, BIOCAHKFBAA);
 		}
 
-		::System::Void NDNEICHADIC()
+		::System::String* NCCNCKIKAKD()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_NDNEICHADIC_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMULTIINPUTKEY_NCCNCKIKAKD_OFFSET))(this);
 		}
 	};
 }

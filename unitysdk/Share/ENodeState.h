@@ -3,22 +3,22 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int ENodeState_TypeDefinitionIndex = 9351;
+	inline static constexpr unsigned int ENodeState_TypeDefinitionIndex = 16941;
 
 	enum class ENodeState : ::System::Int16
 	{
-		Unstable = 10,
-		EnumCount = 12,
-		BrightenOnlyVisible = 9,
 		Brighten = 6,
-		Finished = 3,
-		Locked = 1,
-		Door = 5,
-		All = 0,
-		Unlocked = 2,
-		Target = 8,
-		Empty = 11,
+		Unstable = 10,
 		Guide = 7,
+		All = 0,
+		Empty = 11,
+		Door = 5,
+		Locked = 1,
+		Unlocked = 2,
+		EnumCount = 12,
 		ShowEvent = 4,
+		Target = 8,
+		BrightenOnlyVisible = 9,
+		Finished = 3,
 	};
 }

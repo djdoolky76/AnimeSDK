@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IFOHGNLIAKH;
+class FNNGPGNPAME;
 namespace MoleMole { class UIZenkovTaskDetailWidgetController; }
 
-#define MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CREATETASKDETAILITEMTIPCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x13B42DA0)
-#define MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13B42D90)
+#define MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CREATETASKDETAILITEMTIPCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x140A4460)
+#define MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x140A4450)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovTaskDetailWidgetController___c__DisplayClass28_0_TypeDefinitionIndex = 92935;
+	inline static constexpr unsigned int UIZenkovTaskDetailWidgetController___c__DisplayClass28_0_TypeDefinitionIndex = 47847;
 
 	class UIZenkovTaskDetailWidgetController___c__DisplayClass28_0 : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _CreateTaskDetailItemTipCallback_b__0(::IFOHGNLIAKH* c)
+		::System::Void _CreateTaskDetailItemTipCallback_b__0(::FNNGPGNPAME* c)
 		{
-			return ((::System::Void(*)(::PVOID, ::IFOHGNLIAKH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CREATETASKDETAILITEMTIPCALLBACK_B__0_OFFSET))(this, c);
+			return ((::System::Void(*)(::PVOID, ::FNNGPGNPAME*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CREATETASKDETAILITEMTIPCALLBACK_B__0_OFFSET))(this, c);
 		}
 	};
 }

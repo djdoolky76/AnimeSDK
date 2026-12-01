@@ -8,13 +8,13 @@
 namespace MoleMole::Timeline { class WwiseStateBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_WWISESTATECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x19D01510)
-#define MOLEMOLE_TIMELINE_WWISESTATECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x19D01500)
-#define MOLEMOLE_TIMELINE_WWISESTATECLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x19D016F0)
+#define MOLEMOLE_TIMELINE_WWISESTATECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1CA23D30)
+#define MOLEMOLE_TIMELINE_WWISESTATECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1CA23D20)
+#define MOLEMOLE_TIMELINE_WWISESTATECLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA23F10)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int WwiseStateClip_TypeDefinitionIndex = 85775;
+	inline static constexpr unsigned int WwiseStateClip_TypeDefinitionIndex = 59751;
 
 	class WwiseStateClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -31,9 +31,9 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESTATECLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESTATECLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESTATECLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 	};
 }

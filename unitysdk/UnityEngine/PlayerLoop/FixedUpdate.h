@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int FixedUpdate_TypeDefinitionIndex = 5575;
+	inline static constexpr unsigned int FixedUpdate_TypeDefinitionIndex = 5578;
 
 	struct alignas(4) FixedUpdate
 	{

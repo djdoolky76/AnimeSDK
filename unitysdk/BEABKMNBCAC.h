@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class IMFOJFPGCGM;
+
+#define BEABKMNBCAC_BCOPPHKDCMO_OFFSET UNITYSDK_OFFSET(0x137399F0)
+#define BEABKMNBCAC_EMMGBBFKENF_OFFSET UNITYSDK_OFFSET(0x13739C50)
+#define BEABKMNBCAC_IBMOPJMLJEA_OFFSET UNITYSDK_OFFSET(0x13739B60)
+
+inline static constexpr unsigned int BEABKMNBCAC_TypeDefinitionIndex = 55387;
+
+class BEABKMNBCAC : public ::System::Object
+{
+public:
+	static ::System::Int32 BCOPPHKDCMO(::IMFOJFPGCGM* HDGCFNOFINN, ::System::Int32 PNKDDOKPMHJ, ::System::Int32 BCGEOGDLLBH)
+	{
+		return ((::System::Int32(*)(::IMFOJFPGCGM*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + BEABKMNBCAC_BCOPPHKDCMO_OFFSET))(HDGCFNOFINN, PNKDDOKPMHJ, BCGEOGDLLBH);
+	}
+
+	static ::System::UInt32 IBMOPJMLJEA(::IMFOJFPGCGM* HDGCFNOFINN, ::System::Int32 BCGEOGDLLBH)
+	{
+		return ((::System::UInt32(*)(::IMFOJFPGCGM*, ::System::Int32))((::PBYTE)hIl2Cpp + BEABKMNBCAC_IBMOPJMLJEA_OFFSET))(HDGCFNOFINN, BCGEOGDLLBH);
+	}
+
+	static ::System::Int32 EMMGBBFKENF(::IMFOJFPGCGM* HDGCFNOFINN, ::System::Int32 OOJJFLLNNJB, ::System::Int32 ODJAIGOFGON, ::System::Int32 BCGEOGDLLBH)
+	{
+		return ((::System::Int32(*)(::IMFOJFPGCGM*, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + BEABKMNBCAC_EMMGBBFKENF_OFFSET))(HDGCFNOFINN, OOJJFLLNNJB, ODJAIGOFGON, BCGEOGDLLBH);
+	}
+};

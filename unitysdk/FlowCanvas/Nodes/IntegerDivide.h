@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLOWCANVAS_NODES_INTEGERDIVIDE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EF4E000)
-#define FLOWCANVAS_NODES_INTEGERDIVIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF4E010)
+#define FLOWCANVAS_NODES_INTEGERDIVIDE_INVOKE_OFFSET UNITYSDK_OFFSET(0x2060E9B0)
+#define FLOWCANVAS_NODES_INTEGERDIVIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x2060E9C0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int IntegerDivide_TypeDefinitionIndex = 30605;
+	inline static constexpr unsigned int IntegerDivide_TypeDefinitionIndex = 31426;
 
 	class IntegerDivide
 	{

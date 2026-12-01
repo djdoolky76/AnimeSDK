@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GPUGrassProxy_GroupBaseData_TypeDefinitionIndex = 26245;
+	inline static constexpr unsigned int GPUGrassProxy_GroupBaseData_TypeDefinitionIndex = 27487;
 
 	struct alignas(4) GPUGrassProxy_GroupBaseData
 	{

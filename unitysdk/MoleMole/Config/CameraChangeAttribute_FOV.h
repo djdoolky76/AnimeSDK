@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CAMERACHANGEATTRIBUTE_FOV__CTOR_OFFSET UNITYSDK_OFFSET(0x190939B0)
+#define MOLEMOLE_CONFIG_CAMERACHANGEATTRIBUTE_FOV__CTOR_OFFSET UNITYSDK_OFFSET(0x1D880060)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CameraChangeAttribute_FOV_TypeDefinitionIndex = 60560;
+	inline static constexpr unsigned int CameraChangeAttribute_FOV_TypeDefinitionIndex = 97092;
 
 	class CameraChangeAttribute_FOV : public ::System::Object
 	{

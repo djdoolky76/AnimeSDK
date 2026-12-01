@@ -3,17 +3,17 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int TerrainMatType_TypeDefinitionIndex = 72784;
+	inline static constexpr unsigned int TerrainMatType_TypeDefinitionIndex = 39964;
 
 	enum class TerrainMatType : ::System::Int32
 	{
-		Grass = 1,
+		Concrete = 0,
+		Default = -1,
 		Sand = 2,
 		Carpet = 6,
-		Default = -1,
-		Concrete = 0,
+		Grass = 1,
 		Water = 3,
-		Wood = 4,
 		Metal = 5,
+		Wood = 4,
 	};
 }

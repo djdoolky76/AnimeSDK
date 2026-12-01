@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIVOLUMEOPENTYPE_SELECT__CTOR_OFFSET UNITYSDK_OFFSET(0x14E30920)
+#define MOLEMOLE_UIVOLUMEOPENTYPE_SELECT__CTOR_OFFSET UNITYSDK_OFFSET(0x176D4FA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVolumeOpenType_Select_TypeDefinitionIndex = 89530;
+	inline static constexpr unsigned int UIVolumeOpenType_Select_TypeDefinitionIndex = 81411;
 
 	class UIVolumeOpenType_Select : public ::MoleMole::UIAvatarShowType
 	{

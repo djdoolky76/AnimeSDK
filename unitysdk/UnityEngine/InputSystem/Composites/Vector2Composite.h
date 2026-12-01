@@ -4,23 +4,23 @@
 #include "unitysdk/UnityEngine/InputSystem/InputBindingCompositeContext.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define UNITYENGINE_INPUTSYSTEM_COMPOSITES_VECTOR2COMPOSITE_EVALUATEMAGNITUDE_OFFSET UNITYSDK_OFFSET(0x1EED0C00)
-#define UNITYENGINE_INPUTSYSTEM_COMPOSITES_VECTOR2COMPOSITE_READVALUE_OFFSET UNITYSDK_OFFSET(0x1EED0920)
-#define UNITYENGINE_INPUTSYSTEM_COMPOSITES_VECTOR2COMPOSITE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EED0C30)
+#define UNITYENGINE_INPUTSYSTEM_COMPOSITES_VECTOR2COMPOSITE_EVALUATEMAGNITUDE_OFFSET UNITYSDK_OFFSET(0x205DF1D0)
+#define UNITYENGINE_INPUTSYSTEM_COMPOSITES_VECTOR2COMPOSITE_READVALUE_OFFSET UNITYSDK_OFFSET(0x205DEEF0)
+#define UNITYENGINE_INPUTSYSTEM_COMPOSITES_VECTOR2COMPOSITE__CTOR_OFFSET UNITYSDK_OFFSET(0x205DF200)
 
 namespace UnityEngine::InputSystem::Composites
 {
-	inline static constexpr unsigned int Vector2Composite_TypeDefinitionIndex = 32166;
+	inline static constexpr unsigned int Vector2Composite_TypeDefinitionIndex = 33074;
 
 	class Vector2Composite
 	{
 	public:
-		::UnityEngine::InputSystem::Composites::Vector2Composite_Mode mode; // 0x10
-		::System::Int32 up; // 0x14
-		::System::Int32 right; // 0x18
-		::System::Boolean normalize; // 0x1C
+		::System::Int32 up; // 0x10
+		::System::Boolean normalize; // 0x14
 		::System::Byte _padding0[0x3];
-		::System::Int32 left; // 0x20
+		::System::Int32 left; // 0x18
+		::UnityEngine::InputSystem::Composites::Vector2Composite_Mode mode; // 0x1C
+		::System::Int32 right; // 0x20
 		::System::Int32 down; // 0x24
 
 		::System::Void _ctor()

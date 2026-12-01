@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_VERTEX_LERP_OFFSET UNITYSDK_OFFSET(0x108C3A10)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_VERTEX__CTOR_OFFSET UNITYSDK_OFFSET(0x63E950)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_VERTEX_LERP_OFFSET UNITYSDK_OFFSET(0x2076A3E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_VERTEX__CTOR_OFFSET UNITYSDK_OFFSET(0x9DF490)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DecalProjector_Vertex_TypeDefinitionIndex = 27192;
+	inline static constexpr unsigned int DecalProjector_Vertex_TypeDefinitionIndex = 27093;
 
 	struct alignas(4) DecalProjector_Vertex
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IANDOOLAALI_DLAAJNDJPLO;
-class IANDOOLAALI_NGKHGAPPFDA;
-class OAEFGCLEHHO;
-class PGPEKBONDHI;
+class CAJPOMFEFDH;
+class MBEPEBFDHGC_HDDFEHJDLOC;
+class MBEPEBFDHGC_HIBGLJIDNBK;
+class OEOGEMCJFMC;
 namespace MoleMole { class UIGachaBtnWidgetContext; }
 namespace MoleMole { class UIGachaBtnWidgetController; }
 namespace MoleMole { class UITokenShowConfig; }
@@ -13,80 +13,80 @@ namespace System { class Action; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Linq { template <typename T1, typename T2> class IGrouping_2; }
 
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__BACKTOMAIN_B__74_0_OFFSET UNITYSDK_OFFSET(0x178396B0)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x17839370)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x178393B0)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DEALOPENTOKENSHOW_B__60_0_OFFSET UNITYSDK_OFFSET(0x17839630)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DOQUICKBUY_G__ENABLESHOWITEM_28_0_OFFSET UNITYSDK_OFFSET(0x17839420)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__ONPAYMENTGACHACHOOSEGROUP_B__31_1_OFFSET UNITYSDK_OFFSET(0x17839610)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__ONSHOW_B__51_0_OFFSET UNITYSDK_OFFSET(0x17839620)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHBANGBOOOPTIONALNAME_B__12_1_OFFSET UNITYSDK_OFFSET(0x178393C0)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_1_OFFSET UNITYSDK_OFFSET(0x17839430)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_2_OFFSET UNITYSDK_OFFSET(0x17839450)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_3_OFFSET UNITYSDK_OFFSET(0x17839520)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_6_OFFSET UNITYSDK_OFFSET(0x17839560)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHAVIEW_B__67_16_OFFSET UNITYSDK_OFFSET(0x17839680)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REQUESTDATAANDREFRESH_B__80_1_OFFSET UNITYSDK_OFFSET(0x17839770)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__SHOWGAMEDIAMONDQUICKBUY_B__27_2_OFFSET UNITYSDK_OFFSET(0x178393D0)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__BACKTOMAIN_B__80_0_OFFSET UNITYSDK_OFFSET(0x170A5D40)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x170A59F0)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x170A5A30)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DEALOPENTOKENSHOW_B__65_0_OFFSET UNITYSDK_OFFSET(0x170A5CC0)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DOQUICKBUY_G__ENABLESHOWITEM_28_0_OFFSET UNITYSDK_OFFSET(0x170A5AB0)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__ONPAYMENTGACHACHOOSEGROUP_B__31_1_OFFSET UNITYSDK_OFFSET(0x170A5CA0)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__ONSHOW_B__56_0_OFFSET UNITYSDK_OFFSET(0x170A5CB0)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHBANGBOOOPTIONALNAME_B__12_1_OFFSET UNITYSDK_OFFSET(0x170A5A40)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_1_OFFSET UNITYSDK_OFFSET(0x170A5AC0)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_2_OFFSET UNITYSDK_OFFSET(0x170A5AE0)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_3_OFFSET UNITYSDK_OFFSET(0x170A5BB0)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_6_OFFSET UNITYSDK_OFFSET(0x170A5BF0)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHAVIEW_B__72_16_OFFSET UNITYSDK_OFFSET(0x170A5D10)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__REQUESTDATAANDREFRESH_B__86_1_OFFSET UNITYSDK_OFFSET(0x170A5E00)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__SHOWGAMEDIAMONDQUICKBUY_B__27_2_OFFSET UNITYSDK_OFFSET(0x170A5A50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaPageController___c_TypeDefinitionIndex = 58548;
+	inline static constexpr unsigned int UIGachaPageController___c_TypeDefinitionIndex = 48936;
 
 	class UIGachaPageController___c : public ::System::Object
 	{
 	public:
-		static ::IANDOOLAALI_NGKHGAPPFDA** StaticGet___9__80_1()
+		static ::System::Func_2<::OEOGEMCJFMC*, ::MoleMole::UIGachaBtnWidgetContext*>** StaticGet___9__29_6()
 		{
-			return (::IANDOOLAALI_NGKHGAPPFDA**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C150);
+			return (::System::Func_2<::OEOGEMCJFMC*, ::MoleMole::UIGachaBtnWidgetContext*>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2A0);
 		}
-		static ::System::Func_2<::PGPEKBONDHI*, ::System::UInt32>** StaticGet___9__29_1()
+		static ::System::Func_2<::System::Int32, ::MoleMole::UITokenShowConfig*>** StaticGet___9__65_0()
 		{
-			return (::System::Func_2<::PGPEKBONDHI*, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C158);
+			return (::System::Func_2<::System::Int32, ::MoleMole::UITokenShowConfig*>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2A8);
 		}
-		static ::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::PGPEKBONDHI*>*, ::System::UInt32>** StaticGet___9__29_2()
+		static ::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::OEOGEMCJFMC*>*, ::Il2CppArray<::OEOGEMCJFMC*>*>** StaticGet___9__29_3()
 		{
-			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::PGPEKBONDHI*>*, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C160);
+			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::OEOGEMCJFMC*>*, ::Il2CppArray<::OEOGEMCJFMC*>*>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2B0);
 		}
-		static ::IANDOOLAALI_NGKHGAPPFDA** StaticGet___9__31_1()
+		static ::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::OEOGEMCJFMC*>*, ::System::UInt32>** StaticGet___9__29_2()
 		{
-			return (::IANDOOLAALI_NGKHGAPPFDA**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C168);
+			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::OEOGEMCJFMC*>*, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2B8);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C170);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2C0);
+		}
+		static ::System::Func_2<::MoleMole::UIGachaBtnWidgetController*, ::System::Boolean>** StaticGet___9__72_16()
+		{
+			return (::System::Func_2<::MoleMole::UIGachaBtnWidgetController*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2C8);
+		}
+		static ::MBEPEBFDHGC_HIBGLJIDNBK** StaticGet___9__56_0()
+		{
+			return (::MBEPEBFDHGC_HIBGLJIDNBK**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2D0);
 		}
 		static ::System::Func_2<::System::UInt32, ::System::Int32>** StaticGet___9__12_1()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C178);
+			return (::System::Func_2<::System::UInt32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2D8);
 		}
-		static ::System::Func_2<::PGPEKBONDHI*, ::MoleMole::UIGachaBtnWidgetContext*>** StaticGet___9__29_6()
+		static ::System::Func_2<::OEOGEMCJFMC*, ::System::UInt32>** StaticGet___9__29_1()
 		{
-			return (::System::Func_2<::PGPEKBONDHI*, ::MoleMole::UIGachaBtnWidgetContext*>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C180);
+			return (::System::Func_2<::OEOGEMCJFMC*, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2E0);
 		}
-		static ::IANDOOLAALI_DLAAJNDJPLO** StaticGet___9__51_0()
+		static ::System::Action** StaticGet___9__80_0()
 		{
-			return (::IANDOOLAALI_DLAAJNDJPLO**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C188);
-		}
-		static ::System::Func_2<::System::Int32, ::MoleMole::UITokenShowConfig*>** StaticGet___9__60_0()
-		{
-			return (::System::Func_2<::System::Int32, ::MoleMole::UITokenShowConfig*>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C190);
-		}
-		static ::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::PGPEKBONDHI*>*, ::Il2CppArray<::PGPEKBONDHI*>*>** StaticGet___9__29_3()
-		{
-			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::PGPEKBONDHI*>*, ::Il2CppArray<::PGPEKBONDHI*>*>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C198);
-		}
-		static ::System::Func_2<::MoleMole::UIGachaBtnWidgetController*, ::System::Boolean>** StaticGet___9__67_16()
-		{
-			return (::System::Func_2<::MoleMole::UIGachaBtnWidgetController*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C1A0);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2E8);
 		}
 		static ::System::Action** StaticGet___9__27_2()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C1A8);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2F0);
 		}
-		static ::System::Action** StaticGet___9__74_0()
+		static ::MBEPEBFDHGC_HDDFEHJDLOC** StaticGet___9__31_1()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C1B0);
+			return (::MBEPEBFDHGC_HDDFEHJDLOC**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F2F8);
+		}
+		static ::MBEPEBFDHGC_HDDFEHJDLOC** StaticGet___9__86_1()
+		{
+			return (::MBEPEBFDHGC_HDDFEHJDLOC**)Il2CppClass::FromTypeDefinitionIndex(UIGachaPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F300);
 		}
 
 		static ::System::Void _cctor()
@@ -114,54 +114,54 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__DOQUICKBUY_G__ENABLESHOWITEM_28_0_OFFSET))(this);
 		}
 
-		::System::UInt32 _RefreshGachaTabs_b__29_1(::PGPEKBONDHI* gacha)
+		::System::UInt32 _RefreshGachaTabs_b__29_1(::OEOGEMCJFMC* gacha)
 		{
-			return ((::System::UInt32(*)(::PVOID, ::PGPEKBONDHI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_1_OFFSET))(this, gacha);
+			return ((::System::UInt32(*)(::PVOID, ::OEOGEMCJFMC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_1_OFFSET))(this, gacha);
 		}
 
-		::System::UInt32 _RefreshGachaTabs_b__29_2(::System::Linq::IGrouping_2<::System::UInt32, ::PGPEKBONDHI*>* group)
+		::System::UInt32 _RefreshGachaTabs_b__29_2(::System::Linq::IGrouping_2<::System::UInt32, ::OEOGEMCJFMC*>* group)
 		{
-			return ((::System::UInt32(*)(::PVOID, ::System::Linq::IGrouping_2<::System::UInt32, ::PGPEKBONDHI*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_2_OFFSET))(this, group);
+			return ((::System::UInt32(*)(::PVOID, ::System::Linq::IGrouping_2<::System::UInt32, ::OEOGEMCJFMC*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_2_OFFSET))(this, group);
 		}
 
-		::Il2CppArray<::PGPEKBONDHI*>* _RefreshGachaTabs_b__29_3(::System::Linq::IGrouping_2<::System::UInt32, ::PGPEKBONDHI*>* group)
+		::Il2CppArray<::OEOGEMCJFMC*>* _RefreshGachaTabs_b__29_3(::System::Linq::IGrouping_2<::System::UInt32, ::OEOGEMCJFMC*>* group)
 		{
-			return ((::Il2CppArray<::PGPEKBONDHI*>*(*)(::PVOID, ::System::Linq::IGrouping_2<::System::UInt32, ::PGPEKBONDHI*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_3_OFFSET))(this, group);
+			return ((::Il2CppArray<::OEOGEMCJFMC*>*(*)(::PVOID, ::System::Linq::IGrouping_2<::System::UInt32, ::OEOGEMCJFMC*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_3_OFFSET))(this, group);
 		}
 
-		::MoleMole::UIGachaBtnWidgetContext* _RefreshGachaTabs_b__29_6(::PGPEKBONDHI* g)
+		::MoleMole::UIGachaBtnWidgetContext* _RefreshGachaTabs_b__29_6(::OEOGEMCJFMC* g)
 		{
-			return ((::MoleMole::UIGachaBtnWidgetContext*(*)(::PVOID, ::PGPEKBONDHI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_6_OFFSET))(this, g);
+			return ((::MoleMole::UIGachaBtnWidgetContext*(*)(::PVOID, ::OEOGEMCJFMC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHATABS_B__29_6_OFFSET))(this, g);
 		}
 
-		::System::Void _OnPaymentGachaChooseGroup_b__31_1(::OAEFGCLEHHO* errMsg)
+		::System::Void _OnPaymentGachaChooseGroup_b__31_1(::CAJPOMFEFDH* errMsg)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__ONPAYMENTGACHACHOOSEGROUP_B__31_1_OFFSET))(this, errMsg);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__ONPAYMENTGACHACHOOSEGROUP_B__31_1_OFFSET))(this, errMsg);
 		}
 
-		::System::Void _OnShow_b__51_0(::OAEFGCLEHHO* msg)
+		::System::Void _OnShow_b__56_0(::CAJPOMFEFDH* msg)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__ONSHOW_B__51_0_OFFSET))(this, msg);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__ONSHOW_B__56_0_OFFSET))(this, msg);
 		}
 
-		::MoleMole::UITokenShowConfig* _DealOpenTokenShow_b__60_0(::System::Int32 itemID)
+		::MoleMole::UITokenShowConfig* _DealOpenTokenShow_b__65_0(::System::Int32 itemID)
 		{
-			return ((::MoleMole::UITokenShowConfig*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__DEALOPENTOKENSHOW_B__60_0_OFFSET))(this, itemID);
+			return ((::MoleMole::UITokenShowConfig*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__DEALOPENTOKENSHOW_B__65_0_OFFSET))(this, itemID);
 		}
 
-		::System::Boolean _RefreshGachaView_b__67_16(::MoleMole::UIGachaBtnWidgetController* t)
+		::System::Boolean _RefreshGachaView_b__72_16(::MoleMole::UIGachaBtnWidgetController* t)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::UIGachaBtnWidgetController*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHAVIEW_B__67_16_OFFSET))(this, t);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::UIGachaBtnWidgetController*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REFRESHGACHAVIEW_B__72_16_OFFSET))(this, t);
 		}
 
-		::System::Void _BackToMain_b__74_0()
+		::System::Void _BackToMain_b__80_0()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__BACKTOMAIN_B__74_0_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__BACKTOMAIN_B__80_0_OFFSET))(this);
 		}
 
-		::System::Void _RequestDataAndRefresh_b__80_1(::OAEFGCLEHHO* errMsg)
+		::System::Void _RequestDataAndRefresh_b__86_1(::CAJPOMFEFDH* errMsg)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REQUESTDATAANDREFRESH_B__80_1_OFFSET))(this, errMsg);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__REQUESTDATAANDREFRESH_B__86_1_OFFSET))(this, errMsg);
 		}
 	};
 }

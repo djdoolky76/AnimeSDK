@@ -3,7 +3,7 @@
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int IReadOnlyObservableDictionary_2_TypeDefinitionIndex = 28127;
+	inline static constexpr unsigned int IReadOnlyObservableDictionary_2_TypeDefinitionIndex = 29100;
 
 	template <typename T1, typename T2>
 	class IReadOnlyObservableDictionary_2

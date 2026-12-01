@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FMFAMPOOKKC.h"
+#include "unitysdk/ANCDAPPMEHC.h"
 #include "unitysdk/MoleMole/Battle/PinballAbilityReference.h"
 #include "unitysdk/System/ValueType.h"
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int PinballContactData_TypeDefinitionIndex = 47792;
+	inline static constexpr unsigned int PinballContactData_TypeDefinitionIndex = 64367;
 
 	struct alignas(8) PinballContactData
 	{
@@ -17,6 +17,6 @@ namespace MoleMole::Battle
 		::MoleMole::Battle::PinballAbilityReference InitialLaunchAbility; // 0x40
 		::MoleMole::Battle::PinballAbilityReference PaddleEjectAbility; // 0x50
 		::Il2CppArray<::MoleMole::Battle::PinballAbilityReference>* ExtraPaddleEjectAbilities; // 0x60
-		::FMFAMPOOKKC CollisionFlags; // 0x68
+		::ANCDAPPMEHC CollisionFlags; // 0x68
 	};
 }

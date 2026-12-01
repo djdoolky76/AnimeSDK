@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int DictionaryList_2_TypeDefinitionIndex = 36028;
+	inline static constexpr unsigned int DictionaryList_2_TypeDefinitionIndex = 36872;
 
 	template <typename T1, typename T2>
 	class DictionaryList_2 : public ::System::Object

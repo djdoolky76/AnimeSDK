@@ -3,7 +3,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int LogBehaviour_TypeDefinitionIndex = 27974;
+	inline static constexpr unsigned int LogBehaviour_TypeDefinitionIndex = 28870;
 
 	enum class LogBehaviour : ::System::Int32
 	{

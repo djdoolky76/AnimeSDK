@@ -7,22 +7,22 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETOFFSETPOSITION_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x142FC5B0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETOFFSETPOSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x142FC6E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETOFFSETPOSITION__REGISTERPORTS_B__4_0_OFFSET UNITYSDK_OFFSET(0x142FC740)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETOFFSETPOSITION__REGISTERPORTS_B__4_1_OFFSET UNITYSDK_OFFSET(0x142FC890)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETOFFSETPOSITION_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x131630A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETOFFSETPOSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x131631D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETOFFSETPOSITION__REGISTERPORTS_B__4_0_OFFSET UNITYSDK_OFFSET(0x13163230)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETOFFSETPOSITION__REGISTERPORTS_B__4_1_OFFSET UNITYSDK_OFFSET(0x13163380)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDGetOffsetPosition_TypeDefinitionIndex = 43139;
+	inline static constexpr unsigned int LDGetOffsetPosition_TypeDefinitionIndex = 79384;
 
 	class LDGetOffsetPosition : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
 		::FlowCanvas::FlowOutput* _output; // 0xA8
 		::FlowCanvas::ValueInput_1<::UnityEngine::Vector3>* inputV3; // 0xB0
-		::UnityEngine::Vector3 offset; // 0xB8
-		::UnityEngine::Vector3 _final; // 0xC4
+		::UnityEngine::Vector3 _final; // 0xB8
+		::UnityEngine::Vector3 offset; // 0xC4
 
 		::System::Void _ctor()
 		{

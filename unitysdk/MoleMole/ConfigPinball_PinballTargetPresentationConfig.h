@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGPINBALL_PINBALLTARGETPRESENTATIONCONFIG_SHOWSTARGETPRESENTATION_OFFSET UNITYSDK_OFFSET(0x1A05C9B0)
-#define MOLEMOLE_CONFIGPINBALL_PINBALLTARGETPRESENTATIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A05BBD0)
+#define MOLEMOLE_CONFIGPINBALL_PINBALLTARGETPRESENTATIONCONFIG_SHOWSTARGETPRESENTATION_OFFSET UNITYSDK_OFFSET(0x19506890)
+#define MOLEMOLE_CONFIGPINBALL_PINBALLTARGETPRESENTATIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19505950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigPinball_PinballTargetPresentationConfig_TypeDefinitionIndex = 92186;
+	inline static constexpr unsigned int ConfigPinball_PinballTargetPresentationConfig_TypeDefinitionIndex = 75286;
 
 	class ConfigPinball_PinballTargetPresentationConfig : public ::System::Object
 	{

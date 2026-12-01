@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_MONOGUIDEUIBASECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x15AC2230)
+#define MOLEMOLE_MONOGUIDEUIBASECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x131B1800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoGuideUIBaseConfig_TypeDefinitionIndex = 44243;
+	inline static constexpr unsigned int MonoGuideUIBaseConfig_TypeDefinitionIndex = 82555;
 
 	class MonoGuideUIBaseConfig : public ::UnityEngine::MonoBehaviour
 	{

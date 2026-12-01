@@ -4,7 +4,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int PerformanceSetting_TypeDefinitionIndex = 69017;
+	inline static constexpr unsigned int PerformanceSetting_TypeDefinitionIndex = 62957;
 
 	struct alignas(4) PerformanceSetting
 	{

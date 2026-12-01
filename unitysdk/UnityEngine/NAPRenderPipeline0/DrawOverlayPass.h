@@ -14,19 +14,18 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_DRAWOVERLAYPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1F024530)
-#define UNITYENGINE_NAPRENDERPIPELINE0_DRAWOVERLAYPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F024120)
+#define UNITYENGINE_NAPRENDERPIPELINE0_DRAWOVERLAYPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x206AFDA0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_DRAWOVERLAYPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x206AF960)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int DrawOverlayPass_TypeDefinitionIndex = 5838;
+	inline static constexpr unsigned int DrawOverlayPass_TypeDefinitionIndex = 5841;
 
 	class DrawOverlayPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
 		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xA8
 		::UnityEngine::Rendering::FilteringSettings m_FilteringSettings; // 0xB0
-		::System::Byte _padding0[0x4];
 		::System::Collections::Generic::List_1<::UnityEngine::Rendering::ShaderTagId>* m_TransparentShaderTagIdList; // 0xD0
 		::UnityEngine::Rendering::RenderStateBlock m_RenderStateBlock; // 0xD8
 

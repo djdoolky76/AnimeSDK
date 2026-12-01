@@ -7,37 +7,37 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define PIPLINEMANAGER_CACHERENDERERS_OFFSET UNITYSDK_OFFSET(0x1D63B900)
-#define PIPLINEMANAGER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1D63B870)
-#define PIPLINEMANAGER_REFRESHRENDERERS_OFFSET UNITYSDK_OFFSET(0x1D63C3C0)
-#define PIPLINEMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D63BFA0)
-#define PIPLINEMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D63C470)
-#define PIPLINEMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D63C410)
+#define PIPLINEMANAGER_CACHERENDERERS_OFFSET UNITYSDK_OFFSET(0x16620C00)
+#define PIPLINEMANAGER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16620B70)
+#define PIPLINEMANAGER_REFRESHRENDERERS_OFFSET UNITYSDK_OFFSET(0x166216C0)
+#define PIPLINEMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x166212A0)
+#define PIPLINEMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x16621770)
+#define PIPLINEMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x16621710)
 
-inline static constexpr unsigned int PiplineManager_TypeDefinitionIndex = 45297;
+inline static constexpr unsigned int PiplineManager_TypeDefinitionIndex = 65634;
 
 class PiplineManager : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::System::String** StaticGet_TargetShaderName()
 	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(PiplineManager_TypeDefinitionIndex)->GetStaticField(0x4B2F0);
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(PiplineManager_TypeDefinitionIndex)->GetStaticField(0x4A4B0);
 	}
 	static ::System::Int32* StaticGet_EffectRadiusID()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(PiplineManager_TypeDefinitionIndex)->GetStaticField(0x11670);
-	}
-	static ::System::Int32* StaticGet_DisplacementStrengthID()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(PiplineManager_TypeDefinitionIndex)->GetStaticField(0x11674);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(PiplineManager_TypeDefinitionIndex)->GetStaticField(0x12240);
 	}
 	static ::System::Int32* StaticGet_RadiusFixID()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(PiplineManager_TypeDefinitionIndex)->GetStaticField(0x11678);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(PiplineManager_TypeDefinitionIndex)->GetStaticField(0x12244);
+	}
+	static ::System::Int32* StaticGet_DisplacementStrengthID()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(PiplineManager_TypeDefinitionIndex)->GetStaticField(0x12248);
 	}
 	static ::System::Int32* StaticGet_CharacterPosID()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(PiplineManager_TypeDefinitionIndex)->GetStaticField(0x1167C);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(PiplineManager_TypeDefinitionIndex)->GetStaticField(0x1224C);
 	}
 	::UnityEngine::GameObject* characterProxy; // 0x18
 	::System::Single effectRadius; // 0x20

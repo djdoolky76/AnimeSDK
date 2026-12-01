@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIACTIVITYEXCHANGEDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13F3D680)
+#define MOLEMOLE_UIACTIVITYEXCHANGEDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4A4F10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityExchangeDialogContext_TypeDefinitionIndex = 91187;
+	inline static constexpr unsigned int UIActivityExchangeDialogContext_TypeDefinitionIndex = 90503;
 
 	class UIActivityExchangeDialogContext : public ::MoleMole::UIControllerContextBase
 	{

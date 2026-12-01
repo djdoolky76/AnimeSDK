@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int DTValueClamping_TypeDefinitionIndex = 28417;
+	inline static constexpr unsigned int DTValueClamping_TypeDefinitionIndex = 29313;
 
 	enum class DTValueClamping : ::System::Int32
 	{

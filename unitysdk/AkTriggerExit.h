@@ -5,10 +5,10 @@
 namespace UnityEngine { class Collider; }
 namespace UnityEngine { class GameObject; }
 
-#define AKTRIGGEREXIT_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0x1F0758C0)
-#define AKTRIGGEREXIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F075A80)
+#define AKTRIGGEREXIT_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0x20714760)
+#define AKTRIGGEREXIT__CTOR_OFFSET UNITYSDK_OFFSET(0x20714920)
 
-inline static constexpr unsigned int AkTriggerExit_TypeDefinitionIndex = 33370;
+inline static constexpr unsigned int AkTriggerExit_TypeDefinitionIndex = 34278;
 
 class AkTriggerExit : public ::AkTriggerBase
 {

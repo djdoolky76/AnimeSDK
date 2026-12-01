@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TextureFormat_TypeDefinitionIndex = 5241;
+	inline static constexpr unsigned int TextureFormat_TypeDefinitionIndex = 5242;
 
 	enum class TextureFormat : ::System::Int32
 	{

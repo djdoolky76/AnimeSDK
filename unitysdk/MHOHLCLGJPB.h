@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/OGDKLPOEAHG_JMFMNLDAHMJ.h"
+#include "unitysdk/System/Object.h"
+
+class MHOHLCLGJPB_DCJMBHEKPFO;
+class NAIFJENEBPK;
+namespace UnityEngine { class Animation; }
+
+#define MHOHLCLGJPB_AJPCLGAALIG_OFFSET UNITYSDK_OFFSET(0x14266530)
+#define MHOHLCLGJPB_CIMGJNBCKKP_OFFSET UNITYSDK_OFFSET(0x14266A90)
+#define MHOHLCLGJPB_GEFCEGGHJDB_OFFSET UNITYSDK_OFFSET(0x142665B0)
+#define MHOHLCLGJPB_HBFBEMGDKAA_OFFSET UNITYSDK_OFFSET(0x14266860)
+#define MHOHLCLGJPB_JPNGJEPEHHO_OFFSET UNITYSDK_OFFSET(0x14266280)
+#define MHOHLCLGJPB__CTOR_OFFSET UNITYSDK_OFFSET(0x14266090)
+
+inline static constexpr unsigned int MHOHLCLGJPB_TypeDefinitionIndex = 51855;
+
+class MHOHLCLGJPB : public ::System::Object
+{
+public:
+	::NAIFJENEBPK* APGGMPNGNMD; // 0x10
+	::MHOHLCLGJPB_DCJMBHEKPFO* DLFGDMDHCBH; // 0x18
+	::UnityEngine::Animation* CCNOBFCCIAP; // 0x20
+	::OGDKLPOEAHG_JMFMNLDAHMJ BHJLJGMEEHA; // 0x28
+
+	::System::Void _ctor(::UnityEngine::Animation* DJIKCNHOJJC, ::MHOHLCLGJPB_DCJMBHEKPFO* DGAHCAEMAEN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Animation*, ::MHOHLCLGJPB_DCJMBHEKPFO*))((::PBYTE)hIl2Cpp + MHOHLCLGJPB__CTOR_OFFSET))(this, DJIKCNHOJJC, DGAHCAEMAEN);
+	}
+
+	::System::Single JPNGJEPEHHO(::OGDKLPOEAHG_JMFMNLDAHMJ IDGMAHKMEDA)
+	{
+		return ((::System::Single(*)(::PVOID, ::OGDKLPOEAHG_JMFMNLDAHMJ))((::PBYTE)hIl2Cpp + MHOHLCLGJPB_JPNGJEPEHHO_OFFSET))(this, IDGMAHKMEDA);
+	}
+
+	::System::Void AJPCLGAALIG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MHOHLCLGJPB_AJPCLGAALIG_OFFSET))(this);
+	}
+
+	::System::Void GEFCEGGHJDB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MHOHLCLGJPB_GEFCEGGHJDB_OFFSET))(this);
+	}
+
+	::System::Void HBFBEMGDKAA(::OGDKLPOEAHG_JMFMNLDAHMJ IDGMAHKMEDA)
+	{
+		return ((::System::Void(*)(::PVOID, ::OGDKLPOEAHG_JMFMNLDAHMJ))((::PBYTE)hIl2Cpp + MHOHLCLGJPB_HBFBEMGDKAA_OFFSET))(this, IDGMAHKMEDA);
+	}
+
+	::System::Void CIMGJNBCKKP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MHOHLCLGJPB_CIMGJNBCKKP_OFFSET))(this);
+	}
+};

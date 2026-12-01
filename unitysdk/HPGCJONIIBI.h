@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MDCBEEEMEFL.h"
+
+class AFMAIJLAAMH;
+namespace System { class String; }
+
+#define HPGCJONIIBI_AENMGKIKGGH_OFFSET UNITYSDK_OFFSET(0x18B23E80)
+#define HPGCJONIIBI_AGKNCCKDOOJ_OFFSET UNITYSDK_OFFSET(0x18B24020)
+#define HPGCJONIIBI_BLEEDLBBLGM_OFFSET UNITYSDK_OFFSET(0x18B23DC0)
+#define HPGCJONIIBI_CPFBOFGPPNO_OFFSET UNITYSDK_OFFSET(0x18B23F70)
+#define HPGCJONIIBI_DOGFGIEAOBN_OFFSET UNITYSDK_OFFSET(0x18B240C0)
+#define HPGCJONIIBI_EADMCMEFFIM_OFFSET UNITYSDK_OFFSET(0x18B23E30)
+#define HPGCJONIIBI_EHBKABBONCB_OFFSET UNITYSDK_OFFSET(0x18B24030)
+#define HPGCJONIIBI__CTOR_OFFSET UNITYSDK_OFFSET(0x18B23FC0)
+
+inline static constexpr unsigned int HPGCJONIIBI_TypeDefinitionIndex = 79881;
+
+class HPGCJONIIBI : public ::MDCBEEEMEFL
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HPGCJONIIBI__CTOR_OFFSET))(this);
+	}
+
+	::System::String* BLEEDLBBLGM()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HPGCJONIIBI_BLEEDLBBLGM_OFFSET))(this);
+	}
+
+	::System::Int32 EADMCMEFFIM()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HPGCJONIIBI_EADMCMEFFIM_OFFSET))(this);
+	}
+
+	::AFMAIJLAAMH* AENMGKIKGGH()
+	{
+		return ((::AFMAIJLAAMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + HPGCJONIIBI_AENMGKIKGGH_OFFSET))(this);
+	}
+
+	::System::Void CPFBOFGPPNO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HPGCJONIIBI_CPFBOFGPPNO_OFFSET))(this);
+	}
+
+	::System::Void AGKNCCKDOOJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HPGCJONIIBI_AGKNCCKDOOJ_OFFSET))(this);
+	}
+
+	::System::Int32 EHBKABBONCB()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HPGCJONIIBI_EHBKABBONCB_OFFSET))(this);
+	}
+
+	::AFMAIJLAAMH* DOGFGIEAOBN()
+	{
+		return ((::AFMAIJLAAMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + HPGCJONIIBI_DOGFGIEAOBN_OFFSET))(this);
+	}
+};

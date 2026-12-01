@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotPotStrategyWidgetController_OnHotpotLevelSelectData_TypeDefinitionIndex = 78811;
+	inline static constexpr unsigned int UIActivityHotPotStrategyWidgetController_OnHotpotLevelSelectData_TypeDefinitionIndex = 50839;
 
 	struct alignas(4) UIActivityHotPotStrategyWidgetController_OnHotpotLevelSelectData
 	{

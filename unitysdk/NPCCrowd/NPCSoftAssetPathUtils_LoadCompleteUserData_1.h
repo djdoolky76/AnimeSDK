@@ -8,7 +8,7 @@ namespace UnityEngine { class Object; }
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSoftAssetPathUtils_LoadCompleteUserData_1_TypeDefinitionIndex = 69509;
+	inline static constexpr unsigned int NPCSoftAssetPathUtils_LoadCompleteUserData_1_TypeDefinitionIndex = 60516;
 
 	template <typename T>
 	class NPCSoftAssetPathUtils_LoadCompleteUserData_1 : public ::System::Object

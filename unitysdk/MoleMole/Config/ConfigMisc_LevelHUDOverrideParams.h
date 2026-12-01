@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMisc_LevelHUDOverrideParams_TypeDefinitionIndex = 92047;
+	inline static constexpr unsigned int ConfigMisc_LevelHUDOverrideParams_TypeDefinitionIndex = 86676;
 
 	struct alignas(8) ConfigMisc_LevelHUDOverrideParams
 	{

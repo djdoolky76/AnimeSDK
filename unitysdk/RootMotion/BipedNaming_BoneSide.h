@@ -3,12 +3,12 @@
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int BipedNaming_BoneSide_TypeDefinitionIndex = 36908;
+	inline static constexpr unsigned int BipedNaming_BoneSide_TypeDefinitionIndex = 37875;
 
 	enum class BipedNaming_BoneSide : ::System::Int32
 	{
-		Right = 2,
 		Left = 1,
+		Right = 2,
 		Center = 0,
 	};
 }

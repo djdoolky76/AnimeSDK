@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CJIEIHEDMME;
+class EHKAKHCIPKA;
 
-#define MOLEMOLE_UIACTIVITYABYSSZEROCOMPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1631D670)
+#define MOLEMOLE_UIACTIVITYABYSSZEROCOMPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5DE610)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityAbyssZeroCompContext_TypeDefinitionIndex = 58117;
+	inline static constexpr unsigned int UIActivityAbyssZeroCompContext_TypeDefinitionIndex = 85067;
 
 	class UIActivityAbyssZeroCompContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CJIEIHEDMME* activityData; // 0x28
+		::EHKAKHCIPKA* activityData; // 0x28
 
 		::System::Void _ctor()
 		{

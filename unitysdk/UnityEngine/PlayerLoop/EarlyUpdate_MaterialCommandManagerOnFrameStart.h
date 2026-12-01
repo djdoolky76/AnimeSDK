@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_MaterialCommandManagerOnFrameStart_TypeDefinitionIndex = 5558;
+	inline static constexpr unsigned int EarlyUpdate_MaterialCommandManagerOnFrameStart_TypeDefinitionIndex = 5561;
 
 	struct alignas(4) EarlyUpdate_MaterialCommandManagerOnFrameStart
 	{

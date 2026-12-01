@@ -1,0 +1,28 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/OKGECAEPIAJ.h"
+#include "unitysdk/System/Object.h"
+
+class PGDCEPOGNID_NKHGDLLMHPG_HGNMCJPLHND;
+
+#define PGDCEPOGNID_NKHGDLLMHPG_MGLIJENBBNO_GHAEBLEJKMB_OFFSET UNITYSDK_OFFSET(0x18773740)
+#define PGDCEPOGNID_NKHGDLLMHPG_MGLIJENBBNO__CTOR_OFFSET UNITYSDK_OFFSET(0x18773730)
+
+inline static constexpr unsigned int PGDCEPOGNID_NKHGDLLMHPG_MGLIJENBBNO_TypeDefinitionIndex = 46816;
+
+class PGDCEPOGNID_NKHGDLLMHPG_MGLIJENBBNO : public ::System::Object
+{
+public:
+	::PGDCEPOGNID_NKHGDLLMHPG_HGNMCJPLHND* JOKIHLJDNPP; // 0x10
+	::OKGECAEPIAJ PHFOIJLHDFN; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PGDCEPOGNID_NKHGDLLMHPG_MGLIJENBBNO__CTOR_OFFSET))(this);
+	}
+
+	::System::Void GHAEBLEJKMB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PGDCEPOGNID_NKHGDLLMHPG_MGLIJENBBNO_GHAEBLEJKMB_OFFSET))(this);
+	}
+};

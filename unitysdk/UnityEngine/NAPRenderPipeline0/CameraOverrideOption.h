@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int CameraOverrideOption_TypeDefinitionIndex = 5876;
+	inline static constexpr unsigned int CameraOverrideOption_TypeDefinitionIndex = 5879;
 
 	enum class CameraOverrideOption : ::System::Int32
 	{

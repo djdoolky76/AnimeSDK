@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/NMODLDMFAKN.h"
+#include "unitysdk/HDABNIHBKHK.h"
 #include "unitysdk/System/ValueType.h"
 
 namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SMapGroupMemberStateExConfig_TypeDefinitionIndex = 91891;
+	inline static constexpr unsigned int SMapGroupMemberStateExConfig_TypeDefinitionIndex = 71729;
 
 	struct alignas(8) SMapGroupMemberStateExConfig
 	{
@@ -15,6 +15,6 @@ namespace MoleMole
 		::System::Int32 MemberId; // 0x14
 		::System::String* StateName; // 0x18
 		::System::Int32 StateValue; // 0x20
-		::NMODLDMFAKN Operator; // 0x24
+		::HDABNIHBKHK Operator; // 0x24
 	};
 }

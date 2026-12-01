@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphNodeExtensions___c__DisplayClass6_0_2_TypeDefinitionIndex = 7889;
+	inline static constexpr unsigned int AssetLoadGraphNodeExtensions___c__DisplayClass6_0_2_TypeDefinitionIndex = 8404;
 
 	template <typename T1, typename T2>
 	class AssetLoadGraphNodeExtensions___c__DisplayClass6_0_2 : public ::System::Object

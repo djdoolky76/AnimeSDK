@@ -9,7 +9,7 @@
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int ColorModifyInfo_TypeDefinitionIndex = 67060;
+	inline static constexpr unsigned int ColorModifyInfo_TypeDefinitionIndex = 56219;
 
 	struct alignas(8) ColorModifyInfo
 	{

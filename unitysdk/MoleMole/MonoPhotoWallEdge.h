@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONOPHOTOWALLEDGE__CTOR_OFFSET UNITYSDK_OFFSET(0x135BF450)
+#define MOLEMOLE_MONOPHOTOWALLEDGE__CTOR_OFFSET UNITYSDK_OFFSET(0x15140570)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoPhotoWallEdge_TypeDefinitionIndex = 64544;
+	inline static constexpr unsigned int MonoPhotoWallEdge_TypeDefinitionIndex = 70944;
 
 	class MonoPhotoWallEdge : public ::UnityEngine::MonoBehaviour
 	{

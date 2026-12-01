@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int CameraType_TypeDefinitionIndex = 5217;
+	inline static constexpr unsigned int CameraType_TypeDefinitionIndex = 5218;
 
 	enum class CameraType : ::System::Int32
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/FlowCanvas/Nodes/TargetUIOperation.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHANDLETARGETUINODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1190D730)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHANDLETARGETUINODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1190D890)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHANDLETARGETUINODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x16E4C060)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHANDLETARGETUINODE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E4C1C0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDHandleTargetUINode_TypeDefinitionIndex = 89156;
+	inline static constexpr unsigned int LDHandleTargetUINode_TypeDefinitionIndex = 51015;
 
 	class LDHandleTargetUINode
 	{

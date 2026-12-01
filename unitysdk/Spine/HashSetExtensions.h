@@ -4,7 +4,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int HashSetExtensions_TypeDefinitionIndex = 32953;
+	inline static constexpr unsigned int HashSetExtensions_TypeDefinitionIndex = 33861;
 
 	class HashSetExtensions : public ::System::Object
 	{

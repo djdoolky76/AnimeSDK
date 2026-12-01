@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IGLJOLFFECE.h"
+#include "unitysdk/EDGJKMNFCAM.h"
+
+class CANEHIHMEGI;
+class MFMJJPPCBLI;
+namespace System { class Object; }
+
+#define FOHEBCKMCBL_DPIGDNJEMDP_OFFSET UNITYSDK_OFFSET(0x177F3A50)
+#define FOHEBCKMCBL_EQUALS_OFFSET UNITYSDK_OFFSET(0x177F3960)
+#define FOHEBCKMCBL_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x177F3A40)
+#define FOHEBCKMCBL_ODCLHGHKJOJ_OFFSET UNITYSDK_OFFSET(0x177F3B50)
+#define FOHEBCKMCBL_PAHJGAJIPPK_1_OFFSET UNITYSDK_OFFSET(0x177F3A10)
+#define FOHEBCKMCBL_PAHJGAJIPPK_OFFSET UNITYSDK_OFFSET(0x177F3AD0)
+#define FOHEBCKMCBL__CTOR_OFFSET UNITYSDK_OFFSET(0x177F3950)
+
+inline static constexpr unsigned int FOHEBCKMCBL_TypeDefinitionIndex = 15197;
+
+class FOHEBCKMCBL : public ::IGLJOLFFECE
+{
+public:
+	::System::Void _ctor(::EDGJKMNFCAM PHHDCIKMJBO, ::MFMJJPPCBLI* HCKFGMGHFLF)
+	{
+		return ((::System::Void(*)(::PVOID, ::EDGJKMNFCAM, ::MFMJJPPCBLI*))((::PBYTE)hIl2Cpp + FOHEBCKMCBL__CTOR_OFFSET))(this, PHHDCIKMJBO, HCKFGMGHFLF);
+	}
+
+	::System::Boolean Equals(::System::Object* CCPFNEJPEPE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + FOHEBCKMCBL_EQUALS_OFFSET))(this, CCPFNEJPEPE);
+	}
+
+	::System::Int32 GetHashCode()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FOHEBCKMCBL_GETHASHCODE_OFFSET))(this);
+	}
+
+	::System::Boolean DPIGDNJEMDP(::CANEHIHMEGI* AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::CANEHIHMEGI*))((::PBYTE)hIl2Cpp + FOHEBCKMCBL_DPIGDNJEMDP_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Int32 ODCLHGHKJOJ()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FOHEBCKMCBL_ODCLHGHKJOJ_OFFSET))(this);
+	}
+
+	::System::Boolean PAHJGAJIPPK(::CANEHIHMEGI* AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::CANEHIHMEGI*))((::PBYTE)hIl2Cpp + FOHEBCKMCBL_PAHJGAJIPPK_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Boolean PAHJGAJIPPK_1(::FOHEBCKMCBL* AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::FOHEBCKMCBL*))((::PBYTE)hIl2Cpp + FOHEBCKMCBL_PAHJGAJIPPK_1_OFFSET))(this, AKKLNKEOECJ);
+	}
+};

@@ -4,12 +4,12 @@
 #include "unitysdk/MoleMole/Config/ConfigGlobalSoundActionIndexEntry.h"
 #include "unitysdk/Foundation/AssetPath.h"
 
-#define MOLEMOLE_CONFIG_CONFIGGLOBALSOUNDACTIONINDEX_GET_INDEXASSETPATH_OFFSET UNITYSDK_OFFSET(0x1BA2CB90)
-#define MOLEMOLE_CONFIG_CONFIGGLOBALSOUNDACTIONINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA2CBE0)
+#define MOLEMOLE_CONFIG_CONFIGGLOBALSOUNDACTIONINDEX_GET_INDEXASSETPATH_OFFSET UNITYSDK_OFFSET(0x1D4D7230)
+#define MOLEMOLE_CONFIG_CONFIGGLOBALSOUNDACTIONINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4D7280)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigGlobalSoundActionIndex_TypeDefinitionIndex = 57486;
+	inline static constexpr unsigned int ConfigGlobalSoundActionIndex_TypeDefinitionIndex = 67686;
 
 	class ConfigGlobalSoundActionIndex : public ::Foundation::MihoyoSerializedScriptableObject
 	{

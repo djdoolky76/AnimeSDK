@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class MBHOGLGMFEM;
-class NHPPHFMEHCK;
+class AHALJIEHPLB;
+class HCEDLFBGCFN;
 
-#define MOLEMOLE_UIGROCERYCHILDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x184D6DE0)
+#define MOLEMOLE_UIGROCERYCHILDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A85A3A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGroceryChildContext_TypeDefinitionIndex = 51285;
+	inline static constexpr unsigned int UIGroceryChildContext_TypeDefinitionIndex = 68122;
 
 	class UIGroceryChildContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::NHPPHFMEHCK* ShopEntity; // 0x28
-		::MBHOGLGMFEM* StoreData; // 0x30
+		::AHALJIEHPLB* ShopEntity; // 0x28
+		::HCEDLFBGCFN* StoreData; // 0x30
 
 		::System::Void _ctor()
 		{

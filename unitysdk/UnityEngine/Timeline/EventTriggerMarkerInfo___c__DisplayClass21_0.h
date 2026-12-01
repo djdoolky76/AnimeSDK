@@ -5,12 +5,12 @@
 namespace UnityEngine::Timeline { class ComicEventBase; }
 namespace UnityEngine::Timeline { class EventTriggerMarker; }
 
-#define UNITYENGINE_TIMELINE_EVENTTRIGGERMARKERINFO___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD79F30)
-#define UNITYENGINE_TIMELINE_EVENTTRIGGERMARKERINFO___C__DISPLAYCLASS21_0__SETREF_B__0_OFFSET UNITYSDK_OFFSET(0x1FD79F40)
+#define UNITYENGINE_TIMELINE_EVENTTRIGGERMARKERINFO___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x214BF6E0)
+#define UNITYENGINE_TIMELINE_EVENTTRIGGERMARKERINFO___C__DISPLAYCLASS21_0__SETREF_B__0_OFFSET UNITYSDK_OFFSET(0x214BF6F0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int EventTriggerMarkerInfo___c__DisplayClass21_0_TypeDefinitionIndex = 32405;
+	inline static constexpr unsigned int EventTriggerMarkerInfo___c__DisplayClass21_0_TypeDefinitionIndex = 33313;
 
 	class EventTriggerMarkerInfo___c__DisplayClass21_0 : public ::System::Object
 	{

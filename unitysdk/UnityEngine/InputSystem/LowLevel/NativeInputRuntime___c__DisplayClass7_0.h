@@ -5,12 +5,12 @@
 
 namespace UnityEngine::InputSystem::LowLevel { class InputUpdateDelegate; }
 
-#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_NATIVEINPUTRUNTIME___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5F2220)
-#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_NATIVEINPUTRUNTIME___C__DISPLAYCLASS7_0__SET_ONUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x1F5F2230)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_NATIVEINPUTRUNTIME___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20CD96C0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_NATIVEINPUTRUNTIME___C__DISPLAYCLASS7_0__SET_ONUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x20CD96D0)
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int NativeInputRuntime___c__DisplayClass7_0_TypeDefinitionIndex = 32007;
+	inline static constexpr unsigned int NativeInputRuntime___c__DisplayClass7_0_TypeDefinitionIndex = 32915;
 
 	class NativeInputRuntime___c__DisplayClass7_0 : public ::System::Object
 	{

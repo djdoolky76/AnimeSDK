@@ -4,11 +4,11 @@
 
 namespace NodeGraph { class NodeGraphBase; }
 
-#define NODEGRAPH_GRAPHNODEFLOW__CTOR_OFFSET UNITYSDK_OFFSET(0x114DE570)
+#define NODEGRAPH_GRAPHNODEFLOW__CTOR_OFFSET UNITYSDK_OFFSET(0xC94B910)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphNodeFlow_TypeDefinitionIndex = 82804;
+	inline static constexpr unsigned int GraphNodeFlow_TypeDefinitionIndex = 67971;
 
 	class GraphNodeFlow : public ::NodeGraph::GraphNodeBase
 	{

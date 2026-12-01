@@ -5,18 +5,18 @@
 namespace MoleMole::Config { class ConfigHollowChessboard_Rotate; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ROTATE___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B18AE0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ROTATE___C__DISPLAYCLASS4_0__RUN_B__0_OFFSET UNITYSDK_OFFSET(0x19B18AF0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ROTATE___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1333D650)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_ROTATE___C__DISPLAYCLASS4_0__RUN_B__0_OFFSET UNITYSDK_OFFSET(0x1333D660)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_Rotate___c__DisplayClass4_0_TypeDefinitionIndex = 46360;
+	inline static constexpr unsigned int ConfigHollowChessboard_Rotate___c__DisplayClass4_0_TypeDefinitionIndex = 88360;
 
 	class ConfigHollowChessboard_Rotate___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Object*>* endCallback; // 0x10
-		::MoleMole::Config::ConfigHollowChessboard_Rotate* __4__this; // 0x18
+		::MoleMole::Config::ConfigHollowChessboard_Rotate* __4__this; // 0x10
+		::System::Action_1<::System::Object*>* endCallback; // 0x18
 
 		::System::Void _ctor()
 		{

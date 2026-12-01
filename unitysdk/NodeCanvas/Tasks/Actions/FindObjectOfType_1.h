@@ -7,7 +7,7 @@ namespace UnityEngine { class GameObject; }
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int FindObjectOfType_1_TypeDefinitionIndex = 29349;
+	inline static constexpr unsigned int FindObjectOfType_1_TypeDefinitionIndex = 31833;
 
 	template <typename T>
 	class FindObjectOfType_1 : public ::NodeCanvas::Framework::ActionTask

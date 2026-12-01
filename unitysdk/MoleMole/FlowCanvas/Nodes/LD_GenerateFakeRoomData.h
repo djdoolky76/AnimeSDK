@@ -6,19 +6,19 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_GENERATEFAKEROOMDATA_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x139E30C0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_GENERATEFAKEROOMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x139E31B0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_GENERATEFAKEROOMDATA__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x139E31F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_GENERATEFAKEROOMDATA_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x172535A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_GENERATEFAKEROOMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x17253690)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_GENERATEFAKEROOMDATA__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x172536D0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_GenerateFakeRoomData_TypeDefinitionIndex = 58879;
+	inline static constexpr unsigned int LD_GenerateFakeRoomData_TypeDefinitionIndex = 71765;
 
 	class LD_GenerateFakeRoomData : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* _output; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Int32>* rootID; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::Int32>* rootID; // 0xA8
+		::FlowCanvas::FlowOutput* _output; // 0xB0
 
 		::System::Void _ctor()
 		{

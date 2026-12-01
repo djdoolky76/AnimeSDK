@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MONO_SECURITY_PKCS7_820FF13D373237A3_OID__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A1890)
+#define MONO_SECURITY_PKCS7_820FF13D373237A3_OID__CTOR_OFFSET UNITYSDK_OFFSET(0x200D1260)
 
 namespace Mono::Security
 {

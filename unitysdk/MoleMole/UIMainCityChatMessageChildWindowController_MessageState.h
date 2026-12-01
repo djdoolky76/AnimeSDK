@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityChatMessageChildWindowController_MessageState_TypeDefinitionIndex = 86633;
+	inline static constexpr unsigned int UIMainCityChatMessageChildWindowController_MessageState_TypeDefinitionIndex = 44230;
 
 	enum class UIMainCityChatMessageChildWindowController_MessageState : ::System::Int32
 	{

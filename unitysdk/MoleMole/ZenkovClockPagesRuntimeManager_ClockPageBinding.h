@@ -7,11 +7,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_ZENKOVCLOCKPAGESRUNTIMEMANAGER_CLOCKPAGEBINDING__CTOR_OFFSET UNITYSDK_OFFSET(0x1CEC0B70)
+#define MOLEMOLE_ZENKOVCLOCKPAGESRUNTIMEMANAGER_CLOCKPAGEBINDING__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4E01F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ZenkovClockPagesRuntimeManager_ClockPageBinding_TypeDefinitionIndex = 26598;
+	inline static constexpr unsigned int ZenkovClockPagesRuntimeManager_ClockPageBinding_TypeDefinitionIndex = 28153;
 
 	class ZenkovClockPagesRuntimeManager_ClockPageBinding : public ::System::Object
 	{

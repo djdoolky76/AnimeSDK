@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class ALGKMLLALFG;
+class IDOALOFCBFG;
 
-#define MOLEMOLE_UIHOLLOWEVENTWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A293060)
+#define MOLEMOLE_UIHOLLOWEVENTWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA7D220)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowEventWidgetContext_TypeDefinitionIndex = 60944;
+	inline static constexpr unsigned int UIHollowEventWidgetContext_TypeDefinitionIndex = 50319;
 
 	class UIHollowEventWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::ALGKMLLALFG* graph; // 0x28
+		::IDOALOFCBFG* graph; // 0x28
 
-		::System::Void _ctor(::ALGKMLLALFG* graph)
+		::System::Void _ctor(::IDOALOFCBFG* graph)
 		{
-			return ((::System::Void(*)(::PVOID, ::ALGKMLLALFG*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWEVENTWIDGETCONTEXT__CTOR_OFFSET))(this, graph);
+			return ((::System::Void(*)(::PVOID, ::IDOALOFCBFG*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWEVENTWIDGETCONTEXT__CTOR_OFFSET))(this, graph);
 		}
 	};
 }

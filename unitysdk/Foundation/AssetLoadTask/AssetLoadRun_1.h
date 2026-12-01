@@ -7,6 +7,7 @@
 #include "unitysdk/System/Object.h"
 
 namespace Foundation::AssetLoadTask { class IAssetLoadTaskObserver; }
+namespace Foundation::AssetLoadTask { class IAssetLoadTaskResourceObserver; }
 namespace Foundation::AssetLoadTask { template <typename T> class AssetLoadOperation_1; }
 namespace System { class Exception; }
 namespace System { class String; }
@@ -17,7 +18,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadRun_1_TypeDefinitionIndex = 8498;
+	inline static constexpr unsigned int AssetLoadRun_1_TypeDefinitionIndex = 8688;
 
 	template <typename T>
 	class AssetLoadRun_1 : public ::System::Object
@@ -33,6 +34,7 @@ namespace Foundation::AssetLoadTask
 		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* _runNodes; // 0x0
 		::System::Action_1<::Foundation::AssetLoadTask::AssetLoadRunHandle_1<T>>* _completeCallback; // 0x0
 		::Foundation::AssetLoadTask::IAssetLoadTaskObserver* _observer; // 0x0
+		::Foundation::AssetLoadTask::IAssetLoadTaskResourceObserver* _resourceObserver; // 0x0
 		::System::Int32 _runId; // 0x0
 		::System::Int32 _nextOperationId; // 0x0
 		::System::Int32 _trackedHandleCount; // 0x0

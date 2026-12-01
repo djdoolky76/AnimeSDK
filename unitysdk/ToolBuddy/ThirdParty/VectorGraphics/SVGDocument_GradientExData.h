@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/ToolBuddy/ThirdParty/VectorGraphics/Matrix2D.h"
 
-#define TOOLBUDDY_THIRDPARTY_VECTORGRAPHICS_SVGDOCUMENT_GRADIENTEXDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE8A4D0)
+#define TOOLBUDDY_THIRDPARTY_VECTORGRAPHICS_SVGDOCUMENT_GRADIENTEXDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F42BD30)
 
 namespace ToolBuddy::ThirdParty::VectorGraphics
 {
-	inline static constexpr unsigned int SVGDocument_GradientExData_TypeDefinitionIndex = 31182;
+	inline static constexpr unsigned int SVGDocument_GradientExData_TypeDefinitionIndex = 32091;
 
 	class SVGDocument_GradientExData : public ::System::Object
 	{

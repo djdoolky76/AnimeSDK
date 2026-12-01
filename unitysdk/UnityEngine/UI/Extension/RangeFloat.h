@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UI_EXTENSION_RANGEFLOAT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F1C4020)
-#define UNITYENGINE_UI_EXTENSION_RANGEFLOAT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1C3FE0)
+#define UNITYENGINE_UI_EXTENSION_RANGEFLOAT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FFA83C0)
+#define UNITYENGINE_UI_EXTENSION_RANGEFLOAT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA8380)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int RangeFloat_TypeDefinitionIndex = 57302;
+	inline static constexpr unsigned int RangeFloat_TypeDefinitionIndex = 83853;
 
 	class RangeFloat
 	{

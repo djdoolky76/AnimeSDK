@@ -3,7 +3,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int GetDictionaryItem_1_TypeDefinitionIndex = 30327;
+	inline static constexpr unsigned int GetDictionaryItem_1_TypeDefinitionIndex = 31017;
 
 	template <typename T>
 	class GetDictionaryItem_1

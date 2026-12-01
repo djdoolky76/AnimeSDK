@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int DictionaryPool_2___c_TypeDefinitionIndex = 8613;
+	inline static constexpr unsigned int DictionaryPool_2___c_TypeDefinitionIndex = 8091;
 
 	template <typename T1, typename T2>
 	class DictionaryPool_2___c : public ::System::Object

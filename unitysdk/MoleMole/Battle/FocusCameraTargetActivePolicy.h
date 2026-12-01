@@ -3,12 +3,12 @@
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int FocusCameraTargetActivePolicy_TypeDefinitionIndex = 91179;
+	inline static constexpr unsigned int FocusCameraTargetActivePolicy_TypeDefinitionIndex = 47117;
 
 	enum class FocusCameraTargetActivePolicy : ::System::Int32
 	{
-		ByRadius2D = 1,
-		Always = 2,
 		None = 0,
+		Always = 2,
+		ByRadius2D = 1,
 	};
 }

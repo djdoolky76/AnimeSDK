@@ -5,13 +5,13 @@
 
 namespace UnityEngine::Rendering::Universal { class WeatherConfigScriptableObject; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTE_WEATHERCONFIGOVERRIDEDATA_GETISVALID_OFFSET UNITYSDK_OFFSET(0x1E17BEF0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTE_WEATHERCONFIGOVERRIDEDATA_SETISVALID_OFFSET UNITYSDK_OFFSET(0x1E17BEA0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTE_WEATHERCONFIGOVERRIDEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E17BF30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTE_WEATHERCONFIGOVERRIDEDATA_GETISVALID_OFFSET UNITYSDK_OFFSET(0x1F6E72F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTE_WEATHERCONFIGOVERRIDEDATA_SETISVALID_OFFSET UNITYSDK_OFFSET(0x1F6E72A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTE_WEATHERCONFIGOVERRIDEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E7330)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VisualEnvironmentE_WeatherConfigOverrideData_TypeDefinitionIndex = 26364;
+	inline static constexpr unsigned int VisualEnvironmentE_WeatherConfigOverrideData_TypeDefinitionIndex = 28018;
 
 	class VisualEnvironmentE_WeatherConfigOverrideData : public ::System::Object
 	{
@@ -20,8 +20,8 @@ namespace UnityEngine::Rendering::Universal
 		::System::Single weight; // 0x18
 		::System::Boolean isValid; // 0x1C
 		::System::Byte _padding0[0x3];
-		::System::Int32 priority; // 0x20
-		::UnityEngine::Rendering::Universal::VisualEnvironmentE_WeatherConfigDataType dataType; // 0x24
+		::UnityEngine::Rendering::Universal::VisualEnvironmentE_WeatherConfigDataType dataType; // 0x20
+		::System::Int32 priority; // 0x24
 
 		::System::Void _ctor(::UnityEngine::Rendering::Universal::WeatherConfigScriptableObject* so, ::System::Single w, ::System::Int32 p, ::UnityEngine::Rendering::Universal::VisualEnvironmentE_WeatherConfigDataType type)
 		{

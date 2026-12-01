@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Spine/Interpolation_BounceOutInterpolation.h"
 
-#define SPINE_INTERPOLATION_BOUNCEININTERPOLATION_APPLY_OFFSET UNITYSDK_OFFSET(0x1FA192E0)
-#define SPINE_INTERPOLATION_BOUNCEININTERPOLATION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FA192D0)
-#define SPINE_INTERPOLATION_BOUNCEININTERPOLATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA192C0)
+#define SPINE_INTERPOLATION_BOUNCEININTERPOLATION_APPLY_OFFSET UNITYSDK_OFFSET(0x211A39D0)
+#define SPINE_INTERPOLATION_BOUNCEININTERPOLATION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x211A39C0)
+#define SPINE_INTERPOLATION_BOUNCEININTERPOLATION__CTOR_OFFSET UNITYSDK_OFFSET(0x211A39B0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Interpolation_BounceInInterpolation_TypeDefinitionIndex = 33030;
+	inline static constexpr unsigned int Interpolation_BounceInInterpolation_TypeDefinitionIndex = 33938;
 
 	class Interpolation_BounceInInterpolation : public ::Spine::Interpolation_BounceOutInterpolation
 	{

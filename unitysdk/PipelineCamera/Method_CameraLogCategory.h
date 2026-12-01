@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int Method_CameraLogCategory_TypeDefinitionIndex = 36151;
+	inline static constexpr unsigned int Method_CameraLogCategory_TypeDefinitionIndex = 37068;
 
 	enum class Method_CameraLogCategory : ::System::Int32
 	{

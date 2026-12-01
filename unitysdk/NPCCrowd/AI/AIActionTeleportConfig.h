@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define NPCCROWD_AI_AIACTIONTELEPORTCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x5907D0)
-#define NPCCROWD_AI_AIACTIONTELEPORTCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x590820)
+#define NPCCROWD_AI_AIACTIONTELEPORTCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x7456A0)
+#define NPCCROWD_AI_AIACTIONTELEPORTCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x7456F0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionTeleportConfig_TypeDefinitionIndex = 87300;
+	inline static constexpr unsigned int AIActionTeleportConfig_TypeDefinitionIndex = 39772;
 
 	struct alignas(4) AIActionTeleportConfig
 	{

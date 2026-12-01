@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int ReferenceDoubleBuffer_1_TypeDefinitionIndex = 36310;
+	inline static constexpr unsigned int ReferenceDoubleBuffer_1_TypeDefinitionIndex = 37228;
 
 	template <typename T>
 	class ReferenceDoubleBuffer_1 : public ::System::Object

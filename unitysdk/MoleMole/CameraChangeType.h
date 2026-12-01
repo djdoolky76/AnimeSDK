@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CAMERACHANGETYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x13047B40)
+#define MOLEMOLE_CAMERACHANGETYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x16BD4D30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraChangeType_TypeDefinitionIndex = 38405;
+	inline static constexpr unsigned int CameraChangeType_TypeDefinitionIndex = 72396;
 
 	class CameraChangeType : public ::System::Object
 	{

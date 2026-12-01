@@ -8,7 +8,7 @@ namespace UnityEngine { class NapAnimator; }
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCAnimationLib___c__DisplayClass11_0_TypeDefinitionIndex = 80915;
+	inline static constexpr unsigned int NPCAnimationLib___c__DisplayClass11_0_TypeDefinitionIndex = 91948;
 
 	struct alignas(8) NPCAnimationLib___c__DisplayClass11_0
 	{

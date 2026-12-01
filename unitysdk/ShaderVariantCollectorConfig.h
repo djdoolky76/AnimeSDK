@@ -4,9 +4,9 @@
 
 namespace System { class String; }
 
-#define SHADERVARIANTCOLLECTORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x200723A0)
+#define SHADERVARIANTCOLLECTORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x217EF770)
 
-inline static constexpr unsigned int ShaderVariantCollectorConfig_TypeDefinitionIndex = 37159;
+inline static constexpr unsigned int ShaderVariantCollectorConfig_TypeDefinitionIndex = 38077;
 
 class ShaderVariantCollectorConfig : public ::UnityEngine::ScriptableObject
 {

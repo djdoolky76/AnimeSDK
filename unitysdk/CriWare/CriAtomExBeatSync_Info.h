@@ -4,7 +4,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExBeatSync_Info_TypeDefinitionIndex = 34471;
+	inline static constexpr unsigned int CriAtomExBeatSync_Info_TypeDefinitionIndex = 35379;
 
 	struct alignas(4) CriAtomExBeatSync_Info
 	{

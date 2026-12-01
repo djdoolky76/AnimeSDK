@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_MONOSOULHOUNDPROPICONANIMCONFIG_SOULHOUNDPROPICONANIMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x162639F0)
+#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_MONOSOULHOUNDPROPICONANIMCONFIG_SOULHOUNDPROPICONANIMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13458D50)
 
 namespace MoleMole::MiniGame::TartarusHounds
 {
-	inline static constexpr unsigned int MonoSoulHoundPropIconAnimConfig_SoulHoundPropIconAnimConfig_TypeDefinitionIndex = 90388;
+	inline static constexpr unsigned int MonoSoulHoundPropIconAnimConfig_SoulHoundPropIconAnimConfig_TypeDefinitionIndex = 94779;
 
 	class MonoSoulHoundPropIconAnimConfig_SoulHoundPropIconAnimConfig : public ::System::Object
 	{

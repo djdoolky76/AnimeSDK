@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS133_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15D4CBE0)
-#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS133_0__TRYSHOWPROFRESSIONLACKWEAPONTIP_B__3_OFFSET UNITYSDK_OFFSET(0x15D4CBF0)
+#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS133_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B7B0B90)
+#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS133_0__TRYSHOWPROFRESSIONLACKWEAPONTIP_B__3_OFFSET UNITYSDK_OFFSET(0x1B7B0BA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController___c__DisplayClass133_0_TypeDefinitionIndex = 40808;
+	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController___c__DisplayClass133_0_TypeDefinitionIndex = 69877;
 
 	class UIRoleEquipReplaceWidgetController___c__DisplayClass133_0 : public ::System::Object
 	{

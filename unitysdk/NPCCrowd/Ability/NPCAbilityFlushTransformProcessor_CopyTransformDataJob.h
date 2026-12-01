@@ -4,11 +4,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ABILITY_NPCABILITYFLUSHTRANSFORMPROCESSOR_COPYTRANSFORMDATAJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x631C70)
+#define NPCCROWD_ABILITY_NPCABILITYFLUSHTRANSFORMPROCESSOR_COPYTRANSFORMDATAJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x71DEB0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityFlushTransformProcessor_CopyTransformDataJob_TypeDefinitionIndex = 57536;
+	inline static constexpr unsigned int NPCAbilityFlushTransformProcessor_CopyTransformDataJob_TypeDefinitionIndex = 50972;
 
 	struct alignas(8) NPCAbilityFlushTransformProcessor_CopyTransformDataJob
 	{

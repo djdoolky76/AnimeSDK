@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class OMCMBOPJCAO;
+class FBBEBGMNMIK;
 
-#define MOLEMOLE_UIRABGACHAROWWIDGETCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x168E3AC0)
-#define MOLEMOLE_UIRABGACHAROWWIDGETCONTROLLER___C__DISPLAYCLASS14_0__ONMULTIPLEPULLSBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x168E3AD0)
+#define MOLEMOLE_UIRABGACHAROWWIDGETCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A04BF00)
+#define MOLEMOLE_UIRABGACHAROWWIDGETCONTROLLER___C__DISPLAYCLASS14_0__ONMULTIPLEPULLSBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x1A04BF10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABGachaRowWidgetController___c__DisplayClass14_0_TypeDefinitionIndex = 54801;
+	inline static constexpr unsigned int UIRABGachaRowWidgetController___c__DisplayClass14_0_TypeDefinitionIndex = 76508;
 
 	class UIRABGachaRowWidgetController___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::OMCMBOPJCAO* poolCfg; // 0x10
+		::FBBEBGMNMIK* poolCfg; // 0x10
 
 		::System::Void _ctor()
 		{

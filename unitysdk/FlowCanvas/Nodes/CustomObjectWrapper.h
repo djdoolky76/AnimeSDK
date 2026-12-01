@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FlowCanvas/FlowNode.h"
 
-#define FLOWCANVAS_NODES_CUSTOMOBJECTWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF14400)
+#define FLOWCANVAS_NODES_CUSTOMOBJECTWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x205EE4B0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CustomObjectWrapper_TypeDefinitionIndex = 29790;
+	inline static constexpr unsigned int CustomObjectWrapper_TypeDefinitionIndex = 31114;
 
 	class CustomObjectWrapper : public ::FlowCanvas::FlowNode
 	{

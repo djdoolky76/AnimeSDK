@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RenderTextureFormat_TypeDefinitionIndex = 5243;
+	inline static constexpr unsigned int RenderTextureFormat_TypeDefinitionIndex = 5244;
 
 	enum class RenderTextureFormat : ::System::Int32
 	{

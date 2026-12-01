@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class JMIGPHLOLAJ;
+class FOFBHJFDJGP;
 namespace MoleMole::ChessStateMachine { class GridMoveAction; }
 namespace System { class Action; }
 
-#define MOLEMOLE_CHESSSTATEMACHINE_GRIDMOVEACTION___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12759980)
-#define MOLEMOLE_CHESSSTATEMACHINE_GRIDMOVEACTION___C__DISPLAYCLASS4_0__RUN_B__0_OFFSET UNITYSDK_OFFSET(0x12759990)
+#define MOLEMOLE_CHESSSTATEMACHINE_GRIDMOVEACTION___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13E028A0)
+#define MOLEMOLE_CHESSSTATEMACHINE_GRIDMOVEACTION___C__DISPLAYCLASS4_0__RUN_B__0_OFFSET UNITYSDK_OFFSET(0x13E028B0)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int GridMoveAction___c__DisplayClass4_0_TypeDefinitionIndex = 67540;
+	inline static constexpr unsigned int GridMoveAction___c__DisplayClass4_0_TypeDefinitionIndex = 77172;
 
 	class GridMoveAction___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::JMIGPHLOLAJ* data; // 0x10
+		::FOFBHJFDJGP* data; // 0x10
 		::System::Action* __9__0; // 0x18
 		::MoleMole::ChessStateMachine::GridMoveAction* __4__this; // 0x20
 

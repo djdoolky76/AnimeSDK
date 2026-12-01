@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int PropertyBagMissingEnum_TypeDefinitionIndex = 27848;
+	inline static constexpr unsigned int PropertyBagMissingEnum_TypeDefinitionIndex = 28744;
 
 	enum class PropertyBagMissingEnum : ::System::Byte
 	{

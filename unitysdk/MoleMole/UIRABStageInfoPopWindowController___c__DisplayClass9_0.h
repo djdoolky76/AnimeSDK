@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIRABStageInfoPopWindowController; }
 
-#define MOLEMOLE_UIRABSTAGEINFOPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18EE5C80)
-#define MOLEMOLE_UIRABSTAGEINFOPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__ONUIOPEN_G__ONAFTERREFRESH_0_OFFSET UNITYSDK_OFFSET(0x18EE5C90)
+#define MOLEMOLE_UIRABSTAGEINFOPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5E8F00)
+#define MOLEMOLE_UIRABSTAGEINFOPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__ONUIOPEN_G__ONAFTERREFRESH_0_OFFSET UNITYSDK_OFFSET(0x1A5E8F10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABStageInfoPopWindowController___c__DisplayClass9_0_TypeDefinitionIndex = 52420;
+	inline static constexpr unsigned int UIRABStageInfoPopWindowController___c__DisplayClass9_0_TypeDefinitionIndex = 40748;
 
 	class UIRABStageInfoPopWindowController___c__DisplayClass9_0 : public ::System::Object
 	{

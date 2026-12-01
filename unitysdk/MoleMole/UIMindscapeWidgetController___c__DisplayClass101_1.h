@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UserLocalDataItem; }
 
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___C__DISPLAYCLASS101_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17C776A0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___C__DISPLAYCLASS101_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18663D40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMindscapeWidgetController___c__DisplayClass101_1_TypeDefinitionIndex = 40357;
+	inline static constexpr unsigned int UIMindscapeWidgetController___c__DisplayClass101_1_TypeDefinitionIndex = 73380;
 
 	template <typename T>
 	class UIMindscapeWidgetController___c__DisplayClass101_1 : public ::System::Object

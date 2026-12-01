@@ -7,22 +7,22 @@ namespace MoleMole { class UITape3DModelController; }
 namespace MoleMole { class UITapesGroup3DModelController; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1718C1D0)
-#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS40_0__PERFORMANCEEXPAND_G__GETOFFSET_0_OFFSET UNITYSDK_OFFSET(0x1718C1E0)
+#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1982DDB0)
+#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS40_0__PERFORMANCEEXPAND_G__GETOFFSET_0_OFFSET UNITYSDK_OFFSET(0x1982DDC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITapesGroup3DModelController___c__DisplayClass40_0_TypeDefinitionIndex = 84907;
+	inline static constexpr unsigned int UITapesGroup3DModelController___c__DisplayClass40_0_TypeDefinitionIndex = 62922;
 
 	class UITapesGroup3DModelController___c__DisplayClass40_0 : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::UITape3DModelController*>* tapes; // 0x10
 		::MoleMole::UITapesGroup3DModelController* __4__this; // 0x18
-		::System::Int32 finishCount; // 0x20
-		::UnityEngine::Vector3 centerTapeLocalPosition; // 0x24
-		::System::Single speed; // 0x30
-		::System::Int32 totalNum; // 0x34
+		::System::Single speed; // 0x20
+		::System::Int32 totalNum; // 0x24
+		::UnityEngine::Vector3 centerTapeLocalPosition; // 0x28
+		::System::Int32 finishCount; // 0x34
 
 		::System::Void _ctor()
 		{

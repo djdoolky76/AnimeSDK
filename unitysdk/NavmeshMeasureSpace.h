@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define NAVMESHMEASURESPACE_DRAWCIRCLE_OFFSET UNITYSDK_OFFSET(0x1FF7EB90)
-#define NAVMESHMEASURESPACE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1FF7ED70)
-#define NAVMESHMEASURESPACE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF7EFB0)
+#define NAVMESHMEASURESPACE_DRAWCIRCLE_OFFSET UNITYSDK_OFFSET(0x216F3AC0)
+#define NAVMESHMEASURESPACE_UPDATE_OFFSET UNITYSDK_OFFSET(0x216F3CA0)
+#define NAVMESHMEASURESPACE__CTOR_OFFSET UNITYSDK_OFFSET(0x216F3EE0)
 
-inline static constexpr unsigned int NavmeshMeasureSpace_TypeDefinitionIndex = 96679;
+inline static constexpr unsigned int NavmeshMeasureSpace_TypeDefinitionIndex = 100725;
 
 class NavmeshMeasureSpace : public ::UnityEngine::MonoBehaviour
 {

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int StyleValueKeyword_TypeDefinitionIndex = 27626;
+	inline static constexpr unsigned int StyleValueKeyword_TypeDefinitionIndex = 28520;
 
 	enum class StyleValueKeyword : ::System::Int32
 	{

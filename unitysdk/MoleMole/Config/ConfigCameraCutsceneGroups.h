@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGCAMERACUTSCENEGROUPS__CTOR_OFFSET UNITYSDK_OFFSET(0x11E89710)
+#define MOLEMOLE_CONFIG_CONFIGCAMERACUTSCENEGROUPS__CTOR_OFFSET UNITYSDK_OFFSET(0x136586A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCameraCutsceneGroups_TypeDefinitionIndex = 69838;
+	inline static constexpr unsigned int ConfigCameraCutsceneGroups_TypeDefinitionIndex = 71704;
 
 	class ConfigCameraCutsceneGroups : public ::Foundation::MihoyoSerializedScriptableObject
 	{

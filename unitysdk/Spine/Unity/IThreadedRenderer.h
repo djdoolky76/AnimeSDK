@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int IThreadedRenderer_TypeDefinitionIndex = 38185;
+	inline static constexpr unsigned int IThreadedRenderer_TypeDefinitionIndex = 39105;
 
 	class IThreadedRenderer
 	{

@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGFOCUSCAMERAENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x16411010)
+#define MOLEMOLE_CONFIG_CONFIGFOCUSCAMERAENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x175F0E60)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigFocusCameraEntry_TypeDefinitionIndex = 50368;
+	inline static constexpr unsigned int ConfigFocusCameraEntry_TypeDefinitionIndex = 76498;
 
 	class ConfigFocusCameraEntry : public ::System::Object
 	{

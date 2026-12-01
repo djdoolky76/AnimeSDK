@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGCOOPVFXCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18B91E60)
+#define MOLEMOLE_CONFIG_CONFIGCOOPVFXCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18CA1300)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCoopVFXConfig_TypeDefinitionIndex = 80800;
+	inline static constexpr unsigned int ConfigCoopVFXConfig_TypeDefinitionIndex = 52000;
 
 	class ConfigCoopVFXConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

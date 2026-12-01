@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGLOCKTARGETS_KEYVALUEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xFFD6390)
+#define MOLEMOLE_CONFIG_CONFIGLOCKTARGETS_KEYVALUEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8CC000)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigLockTargets_KeyValueInfo_TypeDefinitionIndex = 80886;
+	inline static constexpr unsigned int ConfigLockTargets_KeyValueInfo_TypeDefinitionIndex = 79231;
 
 	class ConfigLockTargets_KeyValueInfo : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIHOLLOWWATERFLOWFISHINGWIDGETCONTROLLER_HOLLOWWATERFLOWPERCENTTIPSINITINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x17869AC0)
+#define MOLEMOLE_UIHOLLOWWATERFLOWFISHINGWIDGETCONTROLLER_HOLLOWWATERFLOWPERCENTTIPSINITINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x170DD170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowWaterFlowFishingWidgetController_HollowWaterFlowPercentTipsInitInfo_TypeDefinitionIndex = 82512;
+	inline static constexpr unsigned int UIHollowWaterFlowFishingWidgetController_HollowWaterFlowPercentTipsInitInfo_TypeDefinitionIndex = 75496;
 
 	class UIHollowWaterFlowFishingWidgetController_HollowWaterFlowPercentTipsInitInfo : public ::System::Object
 	{

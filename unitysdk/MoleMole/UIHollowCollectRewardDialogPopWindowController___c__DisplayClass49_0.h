@@ -3,11 +3,11 @@
 #include "unitysdk/Share/ENotificationBadgeType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIHOLLOWCOLLECTREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1785FD60)
+#define MOLEMOLE_UIHOLLOWCOLLECTREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170D3340)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCollectRewardDialogPopWindowController___c__DisplayClass49_0_TypeDefinitionIndex = 53144;
+	inline static constexpr unsigned int UIHollowCollectRewardDialogPopWindowController___c__DisplayClass49_0_TypeDefinitionIndex = 73307;
 
 	class UIHollowCollectRewardDialogPopWindowController___c__DisplayClass49_0 : public ::System::Object
 	{

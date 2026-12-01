@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class AEHKLMCJGBI;
+class EHKAKHCIPKA;
+class OKDKNEJEKLP;
+
+#define MIMIBKNJAOD_CHGOANJOLMC_OFFSET UNITYSDK_OFFSET(0x15D69B60)
+#define MIMIBKNJAOD_EOPFOEDMEGD_OFFSET UNITYSDK_OFFSET(0x15D698A0)
+#define MIMIBKNJAOD_HGCMHGPJAOM_OFFSET UNITYSDK_OFFSET(0x15D695E0)
+
+inline static constexpr unsigned int MIMIBKNJAOD_TypeDefinitionIndex = 96321;
+
+class MIMIBKNJAOD : public ::System::Object
+{
+public:
+	static ::AEHKLMCJGBI* HGCMHGPJAOM(::System::Int32 JPDJDMDLIGI, ::System::Boolean NFGCAMMCCJO)
+	{
+		return ((::AEHKLMCJGBI*(*)(::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIMIBKNJAOD_HGCMHGPJAOM_OFFSET))(JPDJDMDLIGI, NFGCAMMCCJO);
+	}
+
+	static ::AEHKLMCJGBI* EOPFOEDMEGD(::System::Int32 JPDJDMDLIGI, ::System::Boolean NFGCAMMCCJO)
+	{
+		return ((::AEHKLMCJGBI*(*)(::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MIMIBKNJAOD_EOPFOEDMEGD_OFFSET))(JPDJDMDLIGI, NFGCAMMCCJO);
+	}
+
+	static ::System::Boolean CHGOANJOLMC(::EHKAKHCIPKA* KNLDGENADKF, ::OKDKNEJEKLP* KPABMAGOHMB)
+	{
+		return ((::System::Boolean(*)(::EHKAKHCIPKA*, ::OKDKNEJEKLP*))((::PBYTE)hIl2Cpp + MIMIBKNJAOD_CHGOANJOLMC_OFFSET))(KNLDGENADKF, KPABMAGOHMB);
+	}
+};

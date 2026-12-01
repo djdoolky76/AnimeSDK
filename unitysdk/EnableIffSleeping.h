@@ -5,11 +5,11 @@
 namespace UnityEngine { class Behaviour; }
 namespace UnityEngine { class Rigidbody; }
 
-#define ENABLEIFFSLEEPING_START_OFFSET UNITYSDK_OFFSET(0x169B5850)
-#define ENABLEIFFSLEEPING_UPDATE_OFFSET UNITYSDK_OFFSET(0x169B5920)
-#define ENABLEIFFSLEEPING__CTOR_OFFSET UNITYSDK_OFFSET(0x169B5C20)
+#define ENABLEIFFSLEEPING_START_OFFSET UNITYSDK_OFFSET(0x156F30D0)
+#define ENABLEIFFSLEEPING_UPDATE_OFFSET UNITYSDK_OFFSET(0x156F31A0)
+#define ENABLEIFFSLEEPING__CTOR_OFFSET UNITYSDK_OFFSET(0x156F34A0)
 
-inline static constexpr unsigned int EnableIffSleeping_TypeDefinitionIndex = 54606;
+inline static constexpr unsigned int EnableIffSleeping_TypeDefinitionIndex = 89142;
 
 class EnableIffSleeping : public ::UnityEngine::MonoBehaviour
 {

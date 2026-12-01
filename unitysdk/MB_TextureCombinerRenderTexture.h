@@ -18,35 +18,35 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine { class Texture2D; }
 
-#define MB_TEXTURECOMBINERRENDERTEXTURE_CONVERTNORMALFORMATFROMUNITY_TOSTANDARD_OFFSET UNITYSDK_OFFSET(0x1F1E0E40)
-#define MB_TEXTURECOMBINERRENDERTEXTURE_CONVERTRENDERTEXTURETOTEXTURE2D_OFFSET UNITYSDK_OFFSET(0x1F1E0620)
-#define MB_TEXTURECOMBINERRENDERTEXTURE_COPYSCALEDANDTILEDTOATLAS_OFFSET UNITYSDK_OFFSET(0x1F1DF6A0)
-#define MB_TEXTURECOMBINERRENDERTEXTURE_DORENDERATLAS_OFFSET UNITYSDK_OFFSET(0x1F1DDAB0)
-#define MB_TEXTURECOMBINERRENDERTEXTURE_ONRENDEROBJECT_OFFSET UNITYSDK_OFFSET(0x1F1DE520)
-#define MB_TEXTURECOMBINERRENDERTEXTURE_YISFLIPPED_OFFSET UNITYSDK_OFFSET(0x1F1DF5C0)
-#define MB_TEXTURECOMBINERRENDERTEXTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1E0F20)
-#define MB_TEXTURECOMBINERRENDERTEXTURE__PRINTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1F1E0AE0)
+#define MB_TEXTURECOMBINERRENDERTEXTURE_CONVERTNORMALFORMATFROMUNITY_TOSTANDARD_OFFSET UNITYSDK_OFFSET(0x208CF580)
+#define MB_TEXTURECOMBINERRENDERTEXTURE_CONVERTRENDERTEXTURETOTEXTURE2D_OFFSET UNITYSDK_OFFSET(0x208CED60)
+#define MB_TEXTURECOMBINERRENDERTEXTURE_COPYSCALEDANDTILEDTOATLAS_OFFSET UNITYSDK_OFFSET(0x208CDDE0)
+#define MB_TEXTURECOMBINERRENDERTEXTURE_DORENDERATLAS_OFFSET UNITYSDK_OFFSET(0x208CC1F0)
+#define MB_TEXTURECOMBINERRENDERTEXTURE_ONRENDEROBJECT_OFFSET UNITYSDK_OFFSET(0x208CCC60)
+#define MB_TEXTURECOMBINERRENDERTEXTURE_YISFLIPPED_OFFSET UNITYSDK_OFFSET(0x208CDD00)
+#define MB_TEXTURECOMBINERRENDERTEXTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x208CF660)
+#define MB_TEXTURECOMBINERRENDERTEXTURE__PRINTTEXTURE_OFFSET UNITYSDK_OFFSET(0x208CF220)
 
-inline static constexpr unsigned int MB_TextureCombinerRenderTexture_TypeDefinitionIndex = 96178;
+inline static constexpr unsigned int MB_TextureCombinerRenderTexture_TypeDefinitionIndex = 100224;
 
 class MB_TextureCombinerRenderTexture : public ::System::Object
 {
 public:
-	::UnityEngine::Material* mat; // 0x10
-	::UnityEngine::Camera* myCamera; // 0x18
-	::DigitalOpus::MB::Core::MB3_TextureCombinerNonTextureProperties* _resultMaterialTextureBlender; // 0x20
-	::Il2CppArray<::UnityEngine::Rect>* rs; // 0x28
-	::UnityEngine::RenderTexture* _destinationTexture; // 0x30
-	::DigitalOpus::MB::Core::ShaderTextureProperty* _texPropertyName; // 0x38
-	::UnityEngine::Texture2D* targTex; // 0x40
-	::System::Collections::Generic::List_1<::DigitalOpus::MB::Core::MB_TexSet*>* textureSets; // 0x48
-	::System::Int32 _padding; // 0x50
-	::System::Boolean _doRenderAtlas; // 0x54
-	::System::Boolean _fixOutOfBoundsUVs; // 0x55
-	::System::Boolean _isNormalMap; // 0x56
+	::UnityEngine::RenderTexture* _destinationTexture; // 0x10
+	::DigitalOpus::MB::Core::ShaderTextureProperty* _texPropertyName; // 0x18
+	::UnityEngine::Camera* myCamera; // 0x20
+	::UnityEngine::Material* mat; // 0x28
+	::System::Collections::Generic::List_1<::DigitalOpus::MB::Core::MB_TexSet*>* textureSets; // 0x30
+	::DigitalOpus::MB::Core::MB3_TextureCombinerNonTextureProperties* _resultMaterialTextureBlender; // 0x38
+	::Il2CppArray<::UnityEngine::Rect>* rs; // 0x40
+	::UnityEngine::Texture2D* targTex; // 0x48
+	::DigitalOpus::MB::Core::MB2_LogLevel LOG_LEVEL; // 0x50
+	::System::Int32 indexOfTexSetToRender; // 0x54
+	::System::Boolean _fixOutOfBoundsUVs; // 0x58
+	::System::Boolean _isNormalMap; // 0x59
+	::System::Boolean _doRenderAtlas; // 0x5A
 	::System::Byte _padding0[0x1];
-	::DigitalOpus::MB::Core::MB2_LogLevel LOG_LEVEL; // 0x58
-	::System::Int32 indexOfTexSetToRender; // 0x5C
+	::System::Int32 _padding; // 0x5C
 
 	::System::Void _ctor()
 	{

@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDBOOL_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1FDE2970)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDBOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDE2A30)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDBOOL_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x21543690)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDBOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x21543750)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedBool_TypeDefinitionIndex = 33458;
+	inline static constexpr unsigned int SharedBool_TypeDefinitionIndex = 34366;
 
 	class SharedBool
 	{

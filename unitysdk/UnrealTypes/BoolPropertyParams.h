@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/PropertyParamsBase.h"
 
-#define UNREALTYPES_BOOLPROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E29E300)
+#define UNREALTYPES_BOOLPROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F73BC50)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int BoolPropertyParams_TypeDefinitionIndex = 27780;
+	inline static constexpr unsigned int BoolPropertyParams_TypeDefinitionIndex = 28674;
 
 	class BoolPropertyParams : public ::UnrealTypes::PropertyParamsBase
 	{

@@ -1,34 +1,34 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FNPMDGGFBBE.h"
+#include "unitysdk/HEHJBIEEEMO.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class DEGIHKLKKFG;
-class GIEMFJONNKB;
-class NKJLHJMFGGD;
+class BOHMOIFJHBJ;
+class FOEOJOHJAHE;
+class KGKELIIDICO;
 namespace System { class Action; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIGENERALFILTERPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x180AB630)
+#define MOLEMOLE_UIGENERALFILTERPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1941C700)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralFilterPopContext_TypeDefinitionIndex = 81510;
+	inline static constexpr unsigned int UIGeneralFilterPopContext_TypeDefinitionIndex = 49116;
 
 	class UIGeneralFilterPopContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::GIEMFJONNKB*>* ToggleInfos; // 0x28
-		::System::Action* onOpen; // 0x30
-		::NKJLHJMFGGD* sortData; // 0x38
-		::System::Action_1<::System::Int32>* onDeleteClick; // 0x40
-		::System::Action* onChanged; // 0x48
-		::DEGIHKLKKFG* filterInstance; // 0x50
+		::System::Action* onOpen; // 0x28
+		::System::Action* onChanged; // 0x30
+		::System::Action* onWindowFadeout; // 0x38
+		::FOEOJOHJAHE* filterInstance; // 0x40
+		::System::Collections::Generic::List_1<::KGKELIIDICO*>* ToggleInfos; // 0x48
+		::System::Action_1<::System::Int32>* onDeleteClick; // 0x50
 		::System::String* advancedFilterSubTitle; // 0x58
-		::System::Action* onWindowFadeout; // 0x60
-		::FNPMDGGFBBE showType; // 0x68
+		::BOHMOIFJHBJ* sortData; // 0x60
+		::HEHJBIEEEMO showType; // 0x68
 		::System::Boolean showForceSetOwnToggle; // 0x6C
 
 		::System::Void _ctor()

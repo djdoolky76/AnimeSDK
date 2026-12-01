@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__DISPLAYCLASS151_0__COMPARERENDERERVISIBILITY_B__0_OFFSET UNITYSDK_OFFSET(0x1CA69300)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__DISPLAYCLASS151_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA692F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__DISPLAYCLASS151_0__COMPARERENDERERVISIBILITY_B__0_OFFSET UNITYSDK_OFFSET(0x1DF90400)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS___C__DISPLAYCLASS151_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF903F0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapNREHarness___c__DisplayClass151_0_TypeDefinitionIndex = 26854;
+	inline static constexpr unsigned int NapNREHarness___c__DisplayClass151_0_TypeDefinitionIndex = 28209;
 
 	class NapNREHarness___c__DisplayClass151_0 : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 class MatAnimation;
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_UIBANGBOOLEVELUPWIDGETCONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1983FA60)
-#define MOLEMOLE_UIBANGBOOLEVELUPWIDGETCONTROLLER___C__DISPLAYCLASS30_0__ONMATITEMCHANGED_B__0_OFFSET UNITYSDK_OFFSET(0x1983FA70)
+#define MOLEMOLE_UIBANGBOOLEVELUPWIDGETCONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE2C340)
+#define MOLEMOLE_UIBANGBOOLEVELUPWIDGETCONTROLLER___C__DISPLAYCLASS30_0__ONMATITEMCHANGED_B__0_OFFSET UNITYSDK_OFFSET(0x1BE2C350)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooLevelUpWidgetController___c__DisplayClass30_0_TypeDefinitionIndex = 59768;
+	inline static constexpr unsigned int UIBangbooLevelUpWidgetController___c__DisplayClass30_0_TypeDefinitionIndex = 62675;
 
 	class UIBangbooLevelUpWidgetController___c__DisplayClass30_0 : public ::System::Object
 	{

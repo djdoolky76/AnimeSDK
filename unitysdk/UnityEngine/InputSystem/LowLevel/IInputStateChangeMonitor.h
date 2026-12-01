@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int IInputStateChangeMonitor_TypeDefinitionIndex = 32011;
+	inline static constexpr unsigned int IInputStateChangeMonitor_TypeDefinitionIndex = 32919;
 
 	class IInputStateChangeMonitor
 	{

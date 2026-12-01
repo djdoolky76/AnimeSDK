@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARDPERFORMID__CTOR_OFFSET UNITYSDK_OFFSET(0x11E941D0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARDPERFORMID__CTOR_OFFSET UNITYSDK_OFFSET(0x13660940)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboardPerformID_TypeDefinitionIndex = 39105;
+	inline static constexpr unsigned int ConfigHollowChessboardPerformID_TypeDefinitionIndex = 63728;
 
 	class ConfigHollowChessboardPerformID : public ::Foundation::MihoyoSerializedScriptableObject
 	{

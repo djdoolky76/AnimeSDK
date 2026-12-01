@@ -4,19 +4,18 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UINEWBIEGUIDEGETBETTERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17D53DF0)
+#define MOLEMOLE_UINEWBIEGUIDEGETBETTERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A261330)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewbieGuideGetBetterContext_TypeDefinitionIndex = 60661;
+	inline static constexpr unsigned int UINewbieGuideGetBetterContext_TypeDefinitionIndex = 86934;
 
 	class UINewbieGuideGetBetterContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::String* overrideTitleTextKey; // 0x28
-		::System::Boolean hideTab; // 0x30
-		::System::Byte _padding0[0x3];
-		::System::Int32 selectTab; // 0x34
+		::System::Int32 selectTab; // 0x30
+		::System::Boolean hideTab; // 0x34
 
 		::System::Void _ctor()
 		{

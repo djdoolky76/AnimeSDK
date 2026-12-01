@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityFilterLogic_EntityFilterLogic_TypeDefinitionIndex = 82432;
+	inline static constexpr unsigned int ConfigEntityFilterLogic_EntityFilterLogic_TypeDefinitionIndex = 54448;
 
 	enum class ConfigEntityFilterLogic_EntityFilterLogic : ::System::Int32
 	{

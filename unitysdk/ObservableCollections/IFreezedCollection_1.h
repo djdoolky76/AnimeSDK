@@ -3,7 +3,7 @@
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int IFreezedCollection_1_TypeDefinitionIndex = 28225;
+	inline static constexpr unsigned int IFreezedCollection_1_TypeDefinitionIndex = 29032;
 
 	template <typename T>
 	class IFreezedCollection_1

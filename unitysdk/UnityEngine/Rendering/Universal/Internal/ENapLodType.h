@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int ENapLodType_TypeDefinitionIndex = 26344;
+	inline static constexpr unsigned int ENapLodType_TypeDefinitionIndex = 27256;
 
 	enum class ENapLodType : ::System::Int32
 	{

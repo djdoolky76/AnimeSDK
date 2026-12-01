@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFoodQteActivityMainPageController_ELevelResult_TypeDefinitionIndex = 52105;
+	inline static constexpr unsigned int UIFoodQteActivityMainPageController_ELevelResult_TypeDefinitionIndex = 70822;
 
 	enum class UIFoodQteActivityMainPageController_ELevelResult : ::System::Int32
 	{

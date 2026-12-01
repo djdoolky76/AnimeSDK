@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_EXTENSIONS_COLOREXT_TOHTML_OFFSET UNITYSDK_OFFSET(0x1ED5A4A0)
+#define FLUFFYUNDERWARE_DEVTOOLS_EXTENSIONS_COLOREXT_TOHTML_OFFSET UNITYSDK_OFFSET(0x204D3680)
 
 namespace FluffyUnderware::DevTools::Extensions
 {
-	inline static constexpr unsigned int ColorExt_TypeDefinitionIndex = 28448;
+	inline static constexpr unsigned int ColorExt_TypeDefinitionIndex = 29344;
 
 	class ColorExt : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_XXHASH_COMPUTEHASH64_OFFSET UNITYSDK_OFFSET(0x1E65CE30)
-#define UNITYENGINE_XXHASH__CTOR_OFFSET UNITYSDK_OFFSET(0x1E65CE40)
+#define UNITYENGINE_XXHASH_COMPUTEHASH64_OFFSET UNITYSDK_OFFSET(0x1FD73930)
+#define UNITYENGINE_XXHASH__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD73940)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int xxHash_TypeDefinitionIndex = 5284;
+	inline static constexpr unsigned int xxHash_TypeDefinitionIndex = 5285;
 
 	class xxHash : public ::System::Object
 	{

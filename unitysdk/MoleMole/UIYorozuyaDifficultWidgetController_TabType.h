@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaDifficultWidgetController_TabType_TypeDefinitionIndex = 81802;
+	inline static constexpr unsigned int UIYorozuyaDifficultWidgetController_TabType_TypeDefinitionIndex = 48828;
 
 	enum class UIYorozuyaDifficultWidgetController_TabType : ::System::Int32
 	{

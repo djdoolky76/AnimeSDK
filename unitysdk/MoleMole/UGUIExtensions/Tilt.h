@@ -4,12 +4,12 @@
 
 namespace UnityEngine::UI { class VertexHelper; }
 
-#define MOLEMOLE_UGUIEXTENSIONS_TILT_MODIFYMESH_OFFSET UNITYSDK_OFFSET(0x162FD2E0)
-#define MOLEMOLE_UGUIEXTENSIONS_TILT__CTOR_OFFSET UNITYSDK_OFFSET(0x162FD230)
+#define MOLEMOLE_UGUIEXTENSIONS_TILT_MODIFYMESH_OFFSET UNITYSDK_OFFSET(0x1B5BE7C0)
+#define MOLEMOLE_UGUIEXTENSIONS_TILT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5BE710)
 
 namespace MoleMole::UGUIExtensions
 {
-	inline static constexpr unsigned int Tilt_TypeDefinitionIndex = 49334;
+	inline static constexpr unsigned int Tilt_TypeDefinitionIndex = 41994;
 
 	class Tilt : public ::UnityEngine::UI::BaseMeshEffect
 	{
@@ -22,9 +22,9 @@ namespace MoleMole::UGUIExtensions
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_TILT__CTOR_OFFSET))(this);
 		}
 
-		::System::Void ModifyMesh(::UnityEngine::UI::VertexHelper* KKHICLCLGDM)
+		::System::Void ModifyMesh(::UnityEngine::UI::VertexHelper* DCBLDHOEKCO)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::VertexHelper*))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_TILT_MODIFYMESH_OFFSET))(this, KKHICLCLGDM);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::VertexHelper*))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_TILT_MODIFYMESH_OFFSET))(this, DCBLDHOEKCO);
 		}
 	};
 }

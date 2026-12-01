@@ -4,25 +4,25 @@
 
 namespace System { class String; }
 
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORSERIALIZEREQUESTHANDLE_ISVALID_OFFSET UNITYSDK_OFFSET(0x98E250)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORSERIALIZEREQUESTHANDLE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x98E2A0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORSERIALIZEREQUESTHANDLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8F4730)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORSERIALIZEREQUESTHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x98E1E0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORSERIALIZEREQUESTHANDLE___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x98E2B0)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORSERIALIZEREQUESTHANDLE_ISVALID_OFFSET UNITYSDK_OFFSET(0xA137B0)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORSERIALIZEREQUESTHANDLE_TOSTRING_OFFSET UNITYSDK_OFFSET(0xA13800)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORSERIALIZEREQUESTHANDLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x2106C4D0)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORSERIALIZEREQUESTHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0xA13740)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER_BEHAVIORSERIALIZEREQUESTHANDLE___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0xA13810)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int BehaviorManager_BehaviorSerializeRequestHandle_TypeDefinitionIndex = 33402;
+	inline static constexpr unsigned int BehaviorManager_BehaviorSerializeRequestHandle_TypeDefinitionIndex = 34310;
 
 	struct alignas(4) BehaviorManager_BehaviorSerializeRequestHandle
 	{
-		static ::System::UInt32* StaticGet_IDG()
-		{
-			return (::System::UInt32*)Il2CppClass::FromTypeDefinitionIndex(BehaviorManager_BehaviorSerializeRequestHandle_TypeDefinitionIndex)->GetStaticField(0x8640);
-		}
 		static ::BehaviorDesigner::Runtime::BehaviorManager_BehaviorSerializeRequestHandle* StaticGet_EmptyHandle()
 		{
-			return (::BehaviorDesigner::Runtime::BehaviorManager_BehaviorSerializeRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(BehaviorManager_BehaviorSerializeRequestHandle_TypeDefinitionIndex)->GetStaticField(0x8644);
+			return (::BehaviorDesigner::Runtime::BehaviorManager_BehaviorSerializeRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(BehaviorManager_BehaviorSerializeRequestHandle_TypeDefinitionIndex)->GetStaticField(0x8CC0);
+		}
+		static ::System::UInt32* StaticGet_IDG()
+		{
+			return (::System::UInt32*)Il2CppClass::FromTypeDefinitionIndex(BehaviorManager_BehaviorSerializeRequestHandle_TypeDefinitionIndex)->GetStaticField(0x8CC8);
 		}
 		::System::UInt32 HandleID; // 0x10
 		::System::UInt32 EntityID; // 0x14

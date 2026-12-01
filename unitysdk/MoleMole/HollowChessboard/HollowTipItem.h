@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWTIPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x130E0080)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWTIPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2EF1F0)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int HollowTipItem_TypeDefinitionIndex = 88767;
+	inline static constexpr unsigned int HollowTipItem_TypeDefinitionIndex = 51919;
 
 	class HollowTipItem : public ::System::Object
 	{

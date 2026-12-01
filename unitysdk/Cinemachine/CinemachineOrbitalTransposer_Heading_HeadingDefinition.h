@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineOrbitalTransposer_Heading_HeadingDefinition_TypeDefinitionIndex = 34256;
+	inline static constexpr unsigned int CinemachineOrbitalTransposer_Heading_HeadingDefinition_TypeDefinitionIndex = 35164;
 
 	enum class CinemachineOrbitalTransposer_Heading_HeadingDefinition : ::System::Int32
 	{

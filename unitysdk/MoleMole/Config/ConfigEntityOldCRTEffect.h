@@ -10,29 +10,29 @@ namespace System { class String; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT_GETFADE_OFFSET UNITYSDK_OFFSET(0x11E8F010)
-#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT_GETPATTERN_OFFSET UNITYSDK_OFFSET(0x11E8EEA0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT_GETSCANLINEBRIGHTNESS_OFFSET UNITYSDK_OFFSET(0x11E8EF90)
-#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT_GETTILING_OFFSET UNITYSDK_OFFSET(0x11E8EF10)
-#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT_GET_PATTERN_OFFSET UNITYSDK_OFFSET(0x11E8ECB0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x11E8F090)
+#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT_GETFADE_OFFSET UNITYSDK_OFFSET(0x1365DA60)
+#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT_GETPATTERN_OFFSET UNITYSDK_OFFSET(0x1365D8F0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT_GETSCANLINEBRIGHTNESS_OFFSET UNITYSDK_OFFSET(0x1365D9E0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT_GETTILING_OFFSET UNITYSDK_OFFSET(0x1365D960)
+#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT_GET_PATTERN_OFFSET UNITYSDK_OFFSET(0x1365D700)
+#define MOLEMOLE_CONFIG_CONFIGENTITYOLDCRTEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1365DAE0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityOldCRTEffect_TypeDefinitionIndex = 64945;
+	inline static constexpr unsigned int ConfigEntityOldCRTEffect_TypeDefinitionIndex = 47007;
 
 	class ConfigEntityOldCRTEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::UnityEngine::Texture2D* _pattern; // 0x40
-		::MoleMole::Config::ScreenEffectVector2* tiling; // 0x48
+		::MoleMole::Config::ScreenEffectVector2* tiling; // 0x40
+		::MoleMole::Config::ScreenEffectFloat* scanlineBrightness; // 0x48
 		::MoleMole::Config::ScreenEffectFloat* fade; // 0x50
-		::MoleMole::Config::ScreenEffectFloat* scanlineBrightness; // 0x58
-		::System::String* patternPath; // 0x60
-		::MoleMole::Config::ScreenEffectFieldHandleType fadeHandleType; // 0x68
-		::MoleMole::Config::ScreenEffectFieldHandleType patternHandleType; // 0x6C
-		::MoleMole::Config::ScreenEffectFieldHandleType scanlineBrightnessHandleType; // 0x70
-		::MoleMole::Config::ScreenEffectFieldHandleType tilingHandleType; // 0x74
+		::System::String* patternPath; // 0x58
+		::UnityEngine::Texture2D* _pattern; // 0x60
+		::MoleMole::Config::ScreenEffectFieldHandleType tilingHandleType; // 0x68
+		::MoleMole::Config::ScreenEffectFieldHandleType scanlineBrightnessHandleType; // 0x6C
+		::MoleMole::Config::ScreenEffectFieldHandleType fadeHandleType; // 0x70
+		::MoleMole::Config::ScreenEffectFieldHandleType patternHandleType; // 0x74
 
 		::System::Void _ctor()
 		{

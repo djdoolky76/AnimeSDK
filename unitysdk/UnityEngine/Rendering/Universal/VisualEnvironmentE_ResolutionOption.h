@@ -3,13 +3,13 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VisualEnvironmentE_ResolutionOption_TypeDefinitionIndex = 26357;
+	inline static constexpr unsigned int VisualEnvironmentE_ResolutionOption_TypeDefinitionIndex = 28016;
 
 	enum class VisualEnvironmentE_ResolutionOption : ::System::Int32
 	{
-		Medium = 512,
-		Low = 256,
-		High = 1024,
 		Ultra = 2048,
+		Medium = 512,
+		High = 1024,
+		Low = 256,
 	};
 }

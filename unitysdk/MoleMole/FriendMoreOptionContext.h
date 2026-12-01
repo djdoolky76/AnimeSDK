@@ -1,28 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BDEHNBMOHMG.h"
-#include "unitysdk/IBAHIJOBGBG.h"
+#include "unitysdk/AOHDBLJGOLB.h"
+#include "unitysdk/KFPLPDFKCCA.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class FBHPDPBIGPK;
+class ANBNOOBJMOD;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_FRIENDMOREOPTIONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14AE8EC0)
+#define MOLEMOLE_FRIENDMOREOPTIONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13D11E00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FriendMoreOptionContext_TypeDefinitionIndex = 44415;
+	inline static constexpr unsigned int FriendMoreOptionContext_TypeDefinitionIndex = 42209;
 
 	class FriendMoreOptionContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::FBHPDPBIGPK* info; // 0x28
-		::System::Collections::Generic::List_1<::BDEHNBMOHMG>* extraReportTypes; // 0x30
-		::UnityEngine::Events::UnityAction* overrideReportBtnAction; // 0x38
-		::System::Boolean isRealPlayer; // 0x40
-		::System::Byte _padding0[0x3];
-		::IBAHIJOBGBG DisplayType; // 0x44
+		::UnityEngine::Events::UnityAction* overrideReportBtnAction; // 0x28
+		::ANBNOOBJMOD* info; // 0x30
+		::System::Collections::Generic::List_1<::KFPLPDFKCCA>* extraReportTypes; // 0x38
+		::AOHDBLJGOLB DisplayType; // 0x40
+		::System::Boolean isRealPlayer; // 0x44
 
 		::System::Void _ctor()
 		{

@@ -6,7 +6,7 @@ namespace Spine { class AtlasPage; }
 
 namespace Spine::Unity::AttachmentTools
 {
-	inline static constexpr unsigned int AtlasUtilities_BlendModeAtlasPages_TypeDefinitionIndex = 38232;
+	inline static constexpr unsigned int AtlasUtilities_BlendModeAtlasPages_TypeDefinitionIndex = 39152;
 
 	struct alignas(8) AtlasUtilities_BlendModeAtlasPages
 	{

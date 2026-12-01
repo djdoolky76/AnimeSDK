@@ -6,29 +6,29 @@
 
 namespace UnityEngine { class Transform; }
 
-#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_CHECKFORCHANGES_OFFSET UNITYSDK_OFFSET(0x1FBAF610)
-#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_GET_HASCHANGED_OFFSET UNITYSDK_OFFSET(0x1FBB2AA0)
-#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_HAVEGLOBALCOORDINATESCHANGED_OFFSET UNITYSDK_OFFSET(0x1FBB2B90)
-#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_MARKCURRENTTRANSFORMASCHECKED_OFFSET UNITYSDK_OFFSET(0x1FBB2AC0)
-#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_RESETMONITORING_OFFSET UNITYSDK_OFFSET(0x1FBB02C0)
-#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_SET_HASCHANGED_OFFSET UNITYSDK_OFFSET(0x1FBB2AB0)
-#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBAE590)
+#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_CHECKFORCHANGES_OFFSET UNITYSDK_OFFSET(0x21300D10)
+#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_GET_HASCHANGED_OFFSET UNITYSDK_OFFSET(0x213041A0)
+#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_HAVEGLOBALCOORDINATESCHANGED_OFFSET UNITYSDK_OFFSET(0x21304290)
+#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_MARKCURRENTTRANSFORMASCHECKED_OFFSET UNITYSDK_OFFSET(0x213041C0)
+#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_RESETMONITORING_OFFSET UNITYSDK_OFFSET(0x213019C0)
+#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR_SET_HASCHANGED_OFFSET UNITYSDK_OFFSET(0x213041B0)
+#define FLUFFYUNDERWARE_CURVY_TRANSFORMMONITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x212FFC90)
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int TransformMonitor_TypeDefinitionIndex = 37520;
+	inline static constexpr unsigned int TransformMonitor_TypeDefinitionIndex = 38534;
 
 	class TransformMonitor : public ::System::Object
 	{
 	public:
 		::UnityEngine::Transform* transform; // 0x10
-		::System::Boolean _HasChanged_k__BackingField; // 0x18
-		::System::Boolean monitorPosition; // 0x19
-		::System::Boolean monitorScale; // 0x1A
-		::System::Boolean monitorRotation; // 0x1B
-		::UnityEngine::Quaternion lastCheckedRotation; // 0x1C
-		::UnityEngine::Vector3 lastCheckedPosition; // 0x2C
-		::UnityEngine::Vector3 lastCheckedScale; // 0x38
+		::UnityEngine::Quaternion lastCheckedRotation; // 0x18
+		::System::Boolean monitorRotation; // 0x28
+		::System::Boolean _HasChanged_k__BackingField; // 0x29
+		::System::Boolean monitorScale; // 0x2A
+		::System::Boolean monitorPosition; // 0x2B
+		::UnityEngine::Vector3 lastCheckedScale; // 0x2C
+		::UnityEngine::Vector3 lastCheckedPosition; // 0x38
 
 		::System::Void _ctor(::UnityEngine::Transform* transformToTrack, ::System::Boolean monitorPosition, ::System::Boolean monitorRotation, ::System::Boolean monitorScale)
 		{

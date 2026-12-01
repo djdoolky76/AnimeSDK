@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssS2_IMapGenerator_TypeDefinitionIndex = 93057;
+	inline static constexpr unsigned int AbyssS2_IMapGenerator_TypeDefinitionIndex = 82920;
 
 	class AbyssS2_IMapGenerator
 	{

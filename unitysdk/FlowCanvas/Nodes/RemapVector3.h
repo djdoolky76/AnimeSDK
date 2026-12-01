@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_REMAPVECTOR3_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E7ABB80)
-#define FLOWCANVAS_NODES_REMAPVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7ABC30)
+#define FLOWCANVAS_NODES_REMAPVECTOR3_INVOKE_OFFSET UNITYSDK_OFFSET(0x1FECB320)
+#define FLOWCANVAS_NODES_REMAPVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x1FECB3D0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int RemapVector3_TypeDefinitionIndex = 30359;
+	inline static constexpr unsigned int RemapVector3_TypeDefinitionIndex = 30198;
 
 	class RemapVector3
 	{

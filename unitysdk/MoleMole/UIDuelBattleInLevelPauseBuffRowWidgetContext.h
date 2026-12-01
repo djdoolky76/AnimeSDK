@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIDUELBATTLEINLEVELPAUSEBUFFROWWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1757F540)
+#define MOLEMOLE_UIDUELBATTLEINLEVELPAUSEBUFFROWWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187BF550)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDuelBattleInLevelPauseBuffRowWidgetContext_TypeDefinitionIndex = 74423;
+	inline static constexpr unsigned int UIDuelBattleInLevelPauseBuffRowWidgetContext_TypeDefinitionIndex = 59994;
 
 	class UIDuelBattleInLevelPauseBuffRowWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* Name; // 0x28
-		::System::String* Description; // 0x30
-		::System::String* IconPath; // 0x38
+		::System::String* IconPath; // 0x28
+		::System::String* Name; // 0x30
+		::System::String* Description; // 0x38
 		::System::Int32 Count; // 0x40
 
 		::System::Void _ctor()

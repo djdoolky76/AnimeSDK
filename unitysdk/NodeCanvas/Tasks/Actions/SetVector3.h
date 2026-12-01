@@ -7,19 +7,19 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_SETVECTOR3_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EF6BD70)
-#define NODECANVAS_TASKS_ACTIONS_SETVECTOR3_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF6C090)
-#define NODECANVAS_TASKS_ACTIONS_SETVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF6C2D0)
+#define NODECANVAS_TASKS_ACTIONS_SETVECTOR3_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1FE41CA0)
+#define NODECANVAS_TASKS_ACTIONS_SETVECTOR3_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1FE41FC0)
+#define NODECANVAS_TASKS_ACTIONS_SETVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE42200)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int SetVector3_TypeDefinitionIndex = 29322;
+	inline static constexpr unsigned int SetVector3_TypeDefinitionIndex = 30624;
 
 	class SetVector3 : public ::NodeCanvas::Framework::ActionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* valueA; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* valueB; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* valueB; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* valueA; // 0x68
 		::ParadoxNotion::OperationMethod operation; // 0x70
 		::System::Boolean perSecond; // 0x74
 

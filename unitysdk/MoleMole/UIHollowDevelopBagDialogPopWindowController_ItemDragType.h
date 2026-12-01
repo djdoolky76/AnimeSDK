@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowDevelopBagDialogPopWindowController_ItemDragType_TypeDefinitionIndex = 91655;
+	inline static constexpr unsigned int UIHollowDevelopBagDialogPopWindowController_ItemDragType_TypeDefinitionIndex = 53695;
 
 	enum class UIHollowDevelopBagDialogPopWindowController_ItemDragType : ::System::Byte
 	{

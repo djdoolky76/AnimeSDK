@@ -4,11 +4,13 @@
 
 namespace UnityEngine { class Canvas; }
 
-#define UIGLOBALALPHA_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1C2CB9C0)
-#define UIGLOBALALPHA_START_OFFSET UNITYSDK_OFFSET(0x1C2CB930)
-#define UIGLOBALALPHA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2CBA70)
+#define UIGLOBALALPHA_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1CA9F890)
+#define UIGLOBALALPHA_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1CA9F740)
+#define UIGLOBALALPHA_ONLATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1CA9F9E0)
+#define UIGLOBALALPHA_START_OFFSET UNITYSDK_OFFSET(0x1CA9F6B0)
+#define UIGLOBALALPHA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA9FA90)
 
-inline static constexpr unsigned int UIGlobalAlpha_TypeDefinitionIndex = 64844;
+inline static constexpr unsigned int UIGlobalAlpha_TypeDefinitionIndex = 84233;
 
 class UIGlobalAlpha : public ::UnityEngine::MonoBehaviour
 {
@@ -16,6 +18,7 @@ public:
 	::System::Single alpha; // 0x18
 	::System::Single lastAlpha; // 0x1C
 	::UnityEngine::Canvas* m_RootCanvas; // 0x20
+	::System::Boolean _initialized; // 0x28
 
 	::System::Void _ctor()
 	{
@@ -27,8 +30,18 @@ public:
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UIGLOBALALPHA_START_OFFSET))(this);
 	}
 
-	::System::Void LateUpdate()
+	::System::Void OnEnable()
 	{
-		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UIGLOBALALPHA_LATEUPDATE_OFFSET))(this);
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UIGLOBALALPHA_ONENABLE_OFFSET))(this);
+	}
+
+	::System::Void OnDisable()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UIGLOBALALPHA_ONDISABLE_OFFSET))(this);
+	}
+
+	::System::Void OnLateUpdate()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UIGLOBALALPHA_ONLATEUPDATE_OFFSET))(this);
 	}
 };

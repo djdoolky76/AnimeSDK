@@ -6,20 +6,20 @@ namespace MoleMole { class UIGeneralNewsBubbleRowWidgetController; }
 namespace MoleMole { class UIGeneralNewsBubbleWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIGENERALNEWSBUBBLEWIDGETCONTROLLER___C__DISPLAYCLASS53_0__CTOR_OFFSET UNITYSDK_OFFSET(0x166C08A0)
-#define MOLEMOLE_UIGENERALNEWSBUBBLEWIDGETCONTROLLER___C__DISPLAYCLASS53_0__FINISHBUBBLEGROUP_B__0_OFFSET UNITYSDK_OFFSET(0x166C08B0)
-#define MOLEMOLE_UIGENERALNEWSBUBBLEWIDGETCONTROLLER___C__DISPLAYCLASS53_0__FINISHBUBBLEGROUP_B__1_OFFSET UNITYSDK_OFFSET(0x166C0980)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEWIDGETCONTROLLER___C__DISPLAYCLASS53_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1855CC90)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEWIDGETCONTROLLER___C__DISPLAYCLASS53_0__FINISHBUBBLEGROUP_B__0_OFFSET UNITYSDK_OFFSET(0x1855CCA0)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEWIDGETCONTROLLER___C__DISPLAYCLASS53_0__FINISHBUBBLEGROUP_B__1_OFFSET UNITYSDK_OFFSET(0x1855CD70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleWidgetController___c__DisplayClass53_0_TypeDefinitionIndex = 69187;
+	inline static constexpr unsigned int UIGeneralNewsBubbleWidgetController___c__DisplayClass53_0_TypeDefinitionIndex = 93431;
 
 	class UIGeneralNewsBubbleWidgetController___c__DisplayClass53_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIGeneralNewsBubbleWidgetController* __4__this; // 0x10
+		::System::Action* __9__1; // 0x10
 		::MoleMole::UIGeneralNewsBubbleRowWidgetController* ctrl; // 0x18
-		::System::Action* __9__1; // 0x20
+		::MoleMole::UIGeneralNewsBubbleWidgetController* __4__this; // 0x20
 
 		::System::Void _ctor()
 		{

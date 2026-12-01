@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class OIFFHDLKJIF;
+class BHEPPOAHPFH;
 
-#define MOLEMOLE_INTERKNOTPLAYERPOSTQUESTROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x180F2710)
+#define MOLEMOLE_INTERKNOTPLAYERPOSTQUESTROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD3F220)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int InterKnotPlayerPostQuestRowContext_TypeDefinitionIndex = 75796;
+	inline static constexpr unsigned int InterKnotPlayerPostQuestRowContext_TypeDefinitionIndex = 80110;
 
 	class InterKnotPlayerPostQuestRowContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::OIFFHDLKJIF* Quest; // 0x28
+		::BHEPPOAHPFH* Quest; // 0x28
 
 		::System::Void _ctor()
 		{

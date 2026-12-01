@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int MetadataValue_TypeDefinitionIndex = 6237;
+	inline static constexpr unsigned int MetadataValue_TypeDefinitionIndex = 6240;
 
 	struct alignas(4) MetadataValue
 	{

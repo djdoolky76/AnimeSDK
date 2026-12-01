@@ -5,11 +5,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/MoleMole/Vector2Int.h"
 
-#define MOLEMOLE_CONFIGRHYTHMMOVEBEATMAP_BEATMAP_BEATITEM_GET_POSITION_OFFSET UNITYSDK_OFFSET(0x404C40)
+#define MOLEMOLE_CONFIGRHYTHMMOVEBEATMAP_BEATMAP_BEATITEM_GET_POSITION_OFFSET UNITYSDK_OFFSET(0x40CD20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigRhythmMoveBeatMap_BeatMap_BeatItem_TypeDefinitionIndex = 84370;
+	inline static constexpr unsigned int ConfigRhythmMoveBeatMap_BeatMap_BeatItem_TypeDefinitionIndex = 93807;
 
 	struct alignas(4) ConfigRhythmMoveBeatMap_BeatMap_BeatItem
 	{

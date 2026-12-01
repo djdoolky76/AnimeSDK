@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS36_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18EC7F30)
+#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS36_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5CA360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOverlordFeastServePageController___c__DisplayClass36_1_TypeDefinitionIndex = 66419;
+	inline static constexpr unsigned int UIOverlordFeastServePageController___c__DisplayClass36_1_TypeDefinitionIndex = 93506;
 
 	template <typename T>
 	class UIOverlordFeastServePageController___c__DisplayClass36_1 : public ::System::Object

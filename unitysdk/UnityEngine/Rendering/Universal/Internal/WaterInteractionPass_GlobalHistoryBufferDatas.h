@@ -5,12 +5,12 @@
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_GLOBALHISTORYBUFFERDATAS_RELEASE_OFFSET UNITYSDK_OFFSET(0x1CA65420)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_GLOBALHISTORYBUFFERDATAS__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA65670)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_GLOBALHISTORYBUFFERDATAS_RELEASE_OFFSET UNITYSDK_OFFSET(0x1DF8C520)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_GLOBALHISTORYBUFFERDATAS__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF8C770)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int WaterInteractionPass_GlobalHistoryBufferDatas_TypeDefinitionIndex = 26637;
+	inline static constexpr unsigned int WaterInteractionPass_GlobalHistoryBufferDatas_TypeDefinitionIndex = 27585;
 
 	class WaterInteractionPass_GlobalHistoryBufferDatas : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define FOUNDATION_EXTENSION___C__DISPLAYCLASS296_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F918AA0)
-#define FOUNDATION_EXTENSION___C__DISPLAYCLASS296_0__SETBLENDIN_B__0_OFFSET UNITYSDK_OFFSET(0x1F918AB0)
+#define FOUNDATION_EXTENSION___C__DISPLAYCLASS296_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2107C210)
+#define FOUNDATION_EXTENSION___C__DISPLAYCLASS296_0__SETBLENDIN_B__0_OFFSET UNITYSDK_OFFSET(0x2107C220)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Extension___c__DisplayClass296_0_TypeDefinitionIndex = 8914;
+	inline static constexpr unsigned int Extension___c__DisplayClass296_0_TypeDefinitionIndex = 9006;
 
 	class Extension___c__DisplayClass296_0 : public ::System::Object
 	{

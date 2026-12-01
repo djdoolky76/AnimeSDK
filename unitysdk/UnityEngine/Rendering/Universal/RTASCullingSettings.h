@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_RTASCULLINGSETTINGS_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1CEDD4D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_RTASCULLINGSETTINGS_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1E4FD220)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int RTASCullingSettings_TypeDefinitionIndex = 26905;
+	inline static constexpr unsigned int RTASCullingSettings_TypeDefinitionIndex = 27320;
 
 	struct alignas(4) RTASCullingSettings
 	{
@@ -16,11 +16,6 @@ namespace UnityEngine::Rendering::Universal
 		::System::Single distanceCullingDynamicGeometryDistance; // 0x18
 		::System::Single distanceCullingCullOutScale; // 0x1C
 		::System::Single distanceCullingCullInScale; // 0x20
-		::System::Boolean screenCoverageCullingEnable; // 0x24
-		::System::Byte _padding1[0x3];
-		::System::Single screenCoverageCullingMinCoverage; // 0x28
-		::System::Single screenCoverageCullingDynamicGeometryMinCoverage; // 0x2C
-		::System::Single screenCoverageCullingCullInScale; // 0x30
 
 		/*
 		static ::UnityEngine::Rendering::Universal::RTASCullingSettings Default()

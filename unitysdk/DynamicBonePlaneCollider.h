@@ -3,11 +3,11 @@
 #include "unitysdk/DynamicBoneColliderBase.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define DYNAMICBONEPLANECOLLIDER_COLLIDE_OFFSET UNITYSDK_OFFSET(0x1F9A9040)
-#define DYNAMICBONEPLANECOLLIDER_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1F9A9030)
-#define DYNAMICBONEPLANECOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A9420)
+#define DYNAMICBONEPLANECOLLIDER_COLLIDE_OFFSET UNITYSDK_OFFSET(0x2112F440)
+#define DYNAMICBONEPLANECOLLIDER_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x2112F430)
+#define DYNAMICBONEPLANECOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x2112F820)
 
-inline static constexpr unsigned int DynamicBonePlaneCollider_TypeDefinitionIndex = 34862;
+inline static constexpr unsigned int DynamicBonePlaneCollider_TypeDefinitionIndex = 35770;
 
 class DynamicBonePlaneCollider : public ::DynamicBoneColliderBase
 {

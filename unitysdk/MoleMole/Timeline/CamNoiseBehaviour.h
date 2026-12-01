@@ -5,11 +5,11 @@
 namespace Cinemachine { class NoiseSettings; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_TIMELINE_CAMNOISEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x13F160F0)
+#define MOLEMOLE_TIMELINE_CAMNOISEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1C479BC0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int CamNoiseBehaviour_TypeDefinitionIndex = 85161;
+	inline static constexpr unsigned int CamNoiseBehaviour_TypeDefinitionIndex = 88554;
 
 	class CamNoiseBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class BPHGNMNLLHF;
+class OMAEGAOCBAK;
 
-#define MOLEMOLE_UISTRATEGYGUIDESKILLUPDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x164AB5E0)
+#define MOLEMOLE_UISTRATEGYGUIDESKILLUPDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x182EE610)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuideSkillUpDialogContext_TypeDefinitionIndex = 71337;
+	inline static constexpr unsigned int UIStrategyGuideSkillUpDialogContext_TypeDefinitionIndex = 86227;
 
 	class UIStrategyGuideSkillUpDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BPHGNMNLLHF* AvatarData; // 0x28
+		::OMAEGAOCBAK* AvatarData; // 0x28
 		::System::UInt32 AvatarID; // 0x30
 
 		::System::Void _ctor()

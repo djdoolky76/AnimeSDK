@@ -6,11 +6,11 @@ namespace MoleMole { class CardOptionBgColor; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CARDOPTIONCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x131C2670)
+#define MOLEMOLE_CARDOPTIONCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1450AD90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CardOptionConfigs_TypeDefinitionIndex = 79165;
+	inline static constexpr unsigned int CardOptionConfigs_TypeDefinitionIndex = 62325;
 
 	class CardOptionConfigs : public ::System::Object
 	{

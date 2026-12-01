@@ -6,22 +6,22 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_SETLEVELCONDITIONTARGETNUM_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1357A740)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_SETLEVELCONDITIONTARGETNUM__CTOR_OFFSET UNITYSDK_OFFSET(0x1357A8B0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_SETLEVELCONDITIONTARGETNUM__REGISTERPORTS_B__4_0_OFFSET UNITYSDK_OFFSET(0x1357A8F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_SETLEVELCONDITIONTARGETNUM__REGISTERPORTS_B__4_1_OFFSET UNITYSDK_OFFSET(0x1357AFA0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_SETLEVELCONDITIONTARGETNUM_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x150FB320)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_SETLEVELCONDITIONTARGETNUM__CTOR_OFFSET UNITYSDK_OFFSET(0x150FB490)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_SETLEVELCONDITIONTARGETNUM__REGISTERPORTS_B__4_0_OFFSET UNITYSDK_OFFSET(0x150FB4D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_SETLEVELCONDITIONTARGETNUM__REGISTERPORTS_B__4_1_OFFSET UNITYSDK_OFFSET(0x150FBB80)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_SetLevelConditionTargetNum_TypeDefinitionIndex = 78778;
+	inline static constexpr unsigned int LD_SetLevelConditionTargetNum_TypeDefinitionIndex = 71507;
 
 	class LD_SetLevelConditionTargetNum : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Int32>* _levelConditionID; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Single>* _levelConditionDuration; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::Int32>* _levelConditionNum; // 0xB8
-		::FlowCanvas::FlowOutput* _flowOutput; // 0xC0
+		::FlowCanvas::FlowOutput* _flowOutput; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Int32>* _levelConditionNum; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::Single>* _levelConditionDuration; // 0xB8
+		::FlowCanvas::ValueInput_1<::System::Int32>* _levelConditionID; // 0xC0
 
 		::System::Void _ctor()
 		{

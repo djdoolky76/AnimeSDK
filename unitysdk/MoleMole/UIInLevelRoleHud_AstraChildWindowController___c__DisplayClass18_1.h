@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIINLEVELROLEHUD_ASTRACHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1937BF60)
-#define MOLEMOLE_UIINLEVELROLEHUD_ASTRACHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__HANDLECUSTOMPROPERTY_B__0_OFFSET UNITYSDK_OFFSET(0x1937BF70)
+#define MOLEMOLE_UIINLEVELROLEHUD_ASTRACHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1C68E8A0)
+#define MOLEMOLE_UIINLEVELROLEHUD_ASTRACHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__HANDLECUSTOMPROPERTY_B__0_OFFSET UNITYSDK_OFFSET(0x1C68E8B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelRoleHud_AstraChildWindowController___c__DisplayClass18_1_TypeDefinitionIndex = 85036;
+	inline static constexpr unsigned int UIInLevelRoleHud_AstraChildWindowController___c__DisplayClass18_1_TypeDefinitionIndex = 60925;
 
 	template <typename T>
 	class UIInLevelRoleHud_AstraChildWindowController___c__DisplayClass18_1 : public ::System::Object

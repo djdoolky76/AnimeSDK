@@ -1,0 +1,48 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class AIHEJENFEOH;
+
+#define HEBAFGCONAG_AAMOBCGLPOM_OFFSET UNITYSDK_OFFSET(0x201D4870)
+#define HEBAFGCONAG_EKFBGFOKFGA_OFFSET UNITYSDK_OFFSET(0x201D4C50)
+#define HEBAFGCONAG_FBPOEEJFKFE_OFFSET UNITYSDK_OFFSET(0x201D4540)
+#define HEBAFGCONAG_FJGANCCGNAF_OFFSET UNITYSDK_OFFSET(0x201D4F80)
+#define HEBAFGCONAG_HIFBIGKLBEI_OFFSET UNITYSDK_OFFSET(0x201D1390)
+#define HEBAFGCONAG_OMNBGPBFLBI_OFFSET UNITYSDK_OFFSET(0x201D4210)
+
+inline static constexpr unsigned int HEBAFGCONAG_TypeDefinitionIndex = 98525;
+
+class HEBAFGCONAG : public ::System::Object
+{
+public:
+	static ::System::Boolean OMNBGPBFLBI(::AIHEJENFEOH* MEAFEOAPDPC, ::System::Int32 KFBFBKJBIOH, ::System::Int32 ABBOCMLEJCJ, ::System::Boolean JKFBGMBBKPP)
+	{
+		return ((::System::Boolean(*)(::AIHEJENFEOH*, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + HEBAFGCONAG_OMNBGPBFLBI_OFFSET))(MEAFEOAPDPC, KFBFBKJBIOH, ABBOCMLEJCJ, JKFBGMBBKPP);
+	}
+
+	static ::System::Boolean FBPOEEJFKFE(::AIHEJENFEOH* MEAFEOAPDPC, ::System::Int32 LODGKPNOLLI, ::System::Int32 FLLIKPGNAEF, ::System::Boolean JKFBGMBBKPP)
+	{
+		return ((::System::Boolean(*)(::AIHEJENFEOH*, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + HEBAFGCONAG_FBPOEEJFKFE_OFFSET))(MEAFEOAPDPC, LODGKPNOLLI, FLLIKPGNAEF, JKFBGMBBKPP);
+	}
+
+	static ::System::Boolean AAMOBCGLPOM(::AIHEJENFEOH* MEAFEOAPDPC, ::System::Boolean JKFBGMBBKPP)
+	{
+		return ((::System::Boolean(*)(::AIHEJENFEOH*, ::System::Boolean))((::PBYTE)hIl2Cpp + HEBAFGCONAG_AAMOBCGLPOM_OFFSET))(MEAFEOAPDPC, JKFBGMBBKPP);
+	}
+
+	static ::System::Boolean EKFBGFOKFGA(::AIHEJENFEOH* MEAFEOAPDPC, ::System::Int32 DEBMBHCALBB, ::System::Boolean JKFBGMBBKPP)
+	{
+		return ((::System::Boolean(*)(::AIHEJENFEOH*, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + HEBAFGCONAG_EKFBGFOKFGA_OFFSET))(MEAFEOAPDPC, DEBMBHCALBB, JKFBGMBBKPP);
+	}
+
+	static ::System::Boolean FJGANCCGNAF(::AIHEJENFEOH* MEAFEOAPDPC, ::System::Int32 DICAEFHJCJB, ::System::Boolean JKFBGMBBKPP)
+	{
+		return ((::System::Boolean(*)(::AIHEJENFEOH*, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + HEBAFGCONAG_FJGANCCGNAF_OFFSET))(MEAFEOAPDPC, DICAEFHJCJB, JKFBGMBBKPP);
+	}
+
+	static ::System::Int32 HIFBIGKLBEI(::AIHEJENFEOH* MEAFEOAPDPC)
+	{
+		return ((::System::Int32(*)(::AIHEJENFEOH*))((::PBYTE)hIl2Cpp + HEBAFGCONAG_HIFBIGKLBEI_OFFSET))(MEAFEOAPDPC);
+	}
+};

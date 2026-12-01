@@ -3,13 +3,13 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Rect.h"
 
-#define MOLEMOLE_DEVICEADAPTDATA_OGNKHKDMLLJ_OFFSET UNITYSDK_OFFSET(0x1A06B6E0)
-#define MOLEMOLE_DEVICEADAPTDATA_PGGGEHPAGBE_OFFSET UNITYSDK_OFFSET(0x1A06B650)
-#define MOLEMOLE_DEVICEADAPTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A06B600)
+#define MOLEMOLE_DEVICEADAPTDATA_CENNBBEDHMB_OFFSET UNITYSDK_OFFSET(0x19514CF0)
+#define MOLEMOLE_DEVICEADAPTDATA_GBHDCHGIFDJ_OFFSET UNITYSDK_OFFSET(0x19514C60)
+#define MOLEMOLE_DEVICEADAPTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19514C10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DeviceAdaptData_TypeDefinitionIndex = 41763;
+	inline static constexpr unsigned int DeviceAdaptData_TypeDefinitionIndex = 90883;
 
 	class DeviceAdaptData : public ::System::Object
 	{
@@ -28,14 +28,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_DEVICEADAPTDATA__CTOR_OFFSET))(this);
 		}
 
-		::System::Single PGGGEHPAGBE()
+		::System::Single GBHDCHGIFDJ()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_DEVICEADAPTDATA_PGGGEHPAGBE_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_DEVICEADAPTDATA_GBHDCHGIFDJ_OFFSET))(this);
 		}
 
-		::System::Single OGNKHKDMLLJ()
+		::System::Single CENNBBEDHMB()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_DEVICEADAPTDATA_OGNKHKDMLLJ_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_DEVICEADAPTDATA_CENNBBEDHMB_OFFSET))(this);
 		}
 	};
 }

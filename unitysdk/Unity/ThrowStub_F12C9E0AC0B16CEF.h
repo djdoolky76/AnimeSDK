@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ObjectDisposedException.h"
 
-#define UNITY_THROWSTUB_F12C9E0AC0B16CEF_THROWNOTSUPPORTEDEXCEPTION_OFFSET UNITYSDK_OFFSET(0x1EAF7F40)
+#define UNITY_THROWSTUB_F12C9E0AC0B16CEF_THROWNOTSUPPORTEDEXCEPTION_OFFSET UNITYSDK_OFFSET(0x201FA830)
 
 namespace Unity
 {
-	inline static constexpr unsigned int ThrowStub_F12C9E0AC0B16CEF_TypeDefinitionIndex = 26122;
+	inline static constexpr unsigned int ThrowStub_F12C9E0AC0B16CEF_TypeDefinitionIndex = 26948;
 
 	class ThrowStub_F12C9E0AC0B16CEF : public ::System::ObjectDisposedException
 	{

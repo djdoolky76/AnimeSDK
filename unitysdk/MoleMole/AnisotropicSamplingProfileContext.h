@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/GraphicSettingProfileContextBase.h"
 #include "unitysdk/MoleMole/NapAnisotropicSamplingType.h"
 
-#define MOLEMOLE_ANISOTROPICSAMPLINGPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0xFA856C0)
+#define MOLEMOLE_ANISOTROPICSAMPLINGPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x125715A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AnisotropicSamplingProfileContext_TypeDefinitionIndex = 90402;
+	inline static constexpr unsigned int AnisotropicSamplingProfileContext_TypeDefinitionIndex = 47868;
 
 	class AnisotropicSamplingProfileContext : public ::MoleMole::GraphicSettingProfileContextBase
 	{

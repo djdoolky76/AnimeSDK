@@ -5,27 +5,27 @@
 #include "unitysdk/Foundation/Unreal/FGameplayTagContainer.h"
 #include "unitysdk/Foundation/Unreal/FGameplayTagQueryExpression.h"
 
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY_BUILDQUERY_OFFSET UNITYSDK_OFFSET(0x15A7E120)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY_BUILD_OFFSET UNITYSDK_OFFSET(0x15A7DB00)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY_GETTAGFROMINDEX_OFFSET UNITYSDK_OFFSET(0x15A7E200)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY_GETTOKEN_OFFSET UNITYSDK_OFFSET(0x15A7E1B0)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY_MATCHES_OFFSET UNITYSDK_OFFSET(0x15A7DAD0)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY__CCTOR_OFFSET UNITYSDK_OFFSET(0x15A7E2A0)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY__CTOR_OFFSET UNITYSDK_OFFSET(0x15A7E280)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY_BUILDQUERY_OFFSET UNITYSDK_OFFSET(0x152B5070)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY_BUILD_OFFSET UNITYSDK_OFFSET(0x152B4A50)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY_GETTAGFROMINDEX_OFFSET UNITYSDK_OFFSET(0x152B5150)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY_GETTOKEN_OFFSET UNITYSDK_OFFSET(0x152B5100)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY_MATCHES_OFFSET UNITYSDK_OFFSET(0x152B4A20)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY__CCTOR_OFFSET UNITYSDK_OFFSET(0x152B51F0)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGQUERY__CTOR_OFFSET UNITYSDK_OFFSET(0x152B51D0)
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FGameplayTagQuery_TypeDefinitionIndex = 15861;
+	inline static constexpr unsigned int FGameplayTagQuery_TypeDefinitionIndex = 14322;
 
 	class FGameplayTagQuery : public ::System::Object
 	{
 	public:
 		static ::Foundation::Unreal::FGameplayTagQuery** StaticGet_Empty()
 		{
-			return (::Foundation::Unreal::FGameplayTagQuery**)Il2CppClass::FromTypeDefinitionIndex(FGameplayTagQuery_TypeDefinitionIndex)->GetStaticField(0x7920);
+			return (::Foundation::Unreal::FGameplayTagQuery**)Il2CppClass::FromTypeDefinitionIndex(FGameplayTagQuery_TypeDefinitionIndex)->GetStaticField(0x78A0);
 		}
-		::Il2CppArray<::Foundation::Unreal::FGameplayTag>* TagDictionary; // 0x10
-		::Il2CppArray<::System::Byte>* QueryTokenStream; // 0x18
+		::Il2CppArray<::System::Byte>* QueryTokenStream; // 0x10
+		::Il2CppArray<::Foundation::Unreal::FGameplayTag>* TagDictionary; // 0x18
 
 		::System::Void _ctor()
 		{

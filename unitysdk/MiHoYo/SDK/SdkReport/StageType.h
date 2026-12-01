@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::SdkReport
 {
-	inline static constexpr unsigned int StageType_TypeDefinitionIndex = 35661;
+	inline static constexpr unsigned int StageType_TypeDefinitionIndex = 36576;
 
 	enum class StageType : ::System::Int32
 	{

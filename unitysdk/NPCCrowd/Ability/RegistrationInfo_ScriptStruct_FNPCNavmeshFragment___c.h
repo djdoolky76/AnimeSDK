@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCNAVMESHFRAGMENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xE0C3EF0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCNAVMESHFRAGMENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0xE0C3F30)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCNAVMESHFRAGMENT___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xE0C3F40)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCNAVMESHFRAGMENT___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xE0C3FA0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCNAVMESHFRAGMENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x12A406E0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCNAVMESHFRAGMENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x12A40720)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCNAVMESHFRAGMENT___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x12A40730)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCNAVMESHFRAGMENT___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x12A40790)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_FNPCNavmeshFragment___c_TypeDefinitionIndex = 49491;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_FNPCNavmeshFragment___c_TypeDefinitionIndex = 82464;
 
 	class RegistrationInfo_ScriptStruct_FNPCNavmeshFragment___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_FNPCNavmeshFragment___c_TypeDefinitionIndex)->GetStaticField(0x35CA0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_FNPCNavmeshFragment___c_TypeDefinitionIndex)->GetStaticField(0x38190);
 		}
 
 		static ::System::Void _cctor()

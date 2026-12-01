@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDROWWIDGETCONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1138FE70)
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDROWWIDGETCONTROLLER___C__DISPLAYCLASS30_0__REFRESHREWARDITEMS_B__0_OFFSET UNITYSDK_OFFSET(0x1138FE80)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDROWWIDGETCONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13FBA0E0)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDROWWIDGETCONTROLLER___C__DISPLAYCLASS30_0__REFRESHREWARDITEMS_B__0_OFFSET UNITYSDK_OFFSET(0x13FBA0F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovDelegateBoardRowWidgetController___c__DisplayClass30_0_TypeDefinitionIndex = 65372;
+	inline static constexpr unsigned int UIZenkovDelegateBoardRowWidgetController___c__DisplayClass30_0_TypeDefinitionIndex = 76644;
 
 	class UIZenkovDelegateBoardRowWidgetController___c__DisplayClass30_0 : public ::System::Object
 	{

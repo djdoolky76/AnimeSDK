@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AvatarIKHint_TypeDefinitionIndex = 6626;
+	inline static constexpr unsigned int AvatarIKHint_TypeDefinitionIndex = 6629;
 
 	enum class AvatarIKHint : ::System::Int32
 	{

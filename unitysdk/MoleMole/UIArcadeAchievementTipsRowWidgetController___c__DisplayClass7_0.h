@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIArcadeAchievementTipsRowWidgetController; }
 
-#define MOLEMOLE_UIARCADEACHIEVEMENTTIPSROWWIDGETCONTROLLER___C__DISPLAYCLASS7_0__AFTERFADEOUT_B__0_OFFSET UNITYSDK_OFFSET(0x19642110)
-#define MOLEMOLE_UIARCADEACHIEVEMENTTIPSROWWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19642100)
+#define MOLEMOLE_UIARCADEACHIEVEMENTTIPSROWWIDGETCONTROLLER___C__DISPLAYCLASS7_0__AFTERFADEOUT_B__0_OFFSET UNITYSDK_OFFSET(0x1C4210F0)
+#define MOLEMOLE_UIARCADEACHIEVEMENTTIPSROWWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4210E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadeAchievementTipsRowWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 91715;
+	inline static constexpr unsigned int UIArcadeAchievementTipsRowWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 78844;
 
 	class UIArcadeAchievementTipsRowWidgetController___c__DisplayClass7_0 : public ::System::Object
 	{

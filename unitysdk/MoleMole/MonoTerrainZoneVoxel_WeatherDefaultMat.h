@@ -4,11 +4,11 @@
 #include "unitysdk/MoleMole/Config/WeatherType.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_WEATHERDEFAULTMAT_GET_TERRAINMATTYPE_OFFSET UNITYSDK_OFFSET(0x3CFEE0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_WEATHERDEFAULTMAT_GET_TERRAINMATTYPE_OFFSET UNITYSDK_OFFSET(0x4052D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoTerrainZoneVoxel_WeatherDefaultMat_TypeDefinitionIndex = 63478;
+	inline static constexpr unsigned int MonoTerrainZoneVoxel_WeatherDefaultMat_TypeDefinitionIndex = 86812;
 
 	struct alignas(4) MonoTerrainZoneVoxel_WeatherDefaultMat
 	{

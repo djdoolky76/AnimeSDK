@@ -4,12 +4,12 @@
 
 namespace UnityEngine::NAPRenderPipeline0 { class ConsoleVariableBool; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_TEXTURESTREAMINGPARAMS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F02A920)
-#define UNITYENGINE_NAPRENDERPIPELINE0_TEXTURESTREAMINGPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F02A910)
+#define UNITYENGINE_NAPRENDERPIPELINE0_TEXTURESTREAMINGPARAMS__CCTOR_OFFSET UNITYSDK_OFFSET(0x206B6190)
+#define UNITYENGINE_NAPRENDERPIPELINE0_TEXTURESTREAMINGPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x206B6180)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int TextureStreamingParams_TypeDefinitionIndex = 6037;
+	inline static constexpr unsigned int TextureStreamingParams_TypeDefinitionIndex = 6040;
 
 	class TextureStreamingParams : public ::System::Object
 	{

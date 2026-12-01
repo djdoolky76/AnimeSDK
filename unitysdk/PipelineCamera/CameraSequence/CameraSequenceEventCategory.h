@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceEventCategory_TypeDefinitionIndex = 36486;
+	inline static constexpr unsigned int CameraSequenceEventCategory_TypeDefinitionIndex = 37404;
 
 	enum class CameraSequenceEventCategory : ::System::Int32
 	{

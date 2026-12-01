@@ -2,20 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISWITCHTEAMBATTLEACTIVITYLEVELINFODIALOGPAGECONTROLLER_CONTEXT_GET_QUESTID_OFFSET UNITYSDK_OFFSET(0x12BEF8E0)
-#define MOLEMOLE_UISWITCHTEAMBATTLEACTIVITYLEVELINFODIALOGPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12BEF970)
+#define MOLEMOLE_UISWITCHTEAMBATTLEACTIVITYLEVELINFODIALOGPAGECONTROLLER_CONTEXT_GET_QUESTID_OFFSET UNITYSDK_OFFSET(0x13E20C00)
+#define MOLEMOLE_UISWITCHTEAMBATTLEACTIVITYLEVELINFODIALOGPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13E20C90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISwitchTeamBattleActivityLevelInfoDialogPageController_Context_TypeDefinitionIndex = 39286;
+	inline static constexpr unsigned int UISwitchTeamBattleActivityLevelInfoDialogPageController_Context_TypeDefinitionIndex = 39537;
 
 	class UISwitchTeamBattleActivityLevelInfoDialogPageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Boolean noNeedDarkAnimOnBack; // 0x28
-		::System::Byte _padding0[0x3];
-		::System::Int32 generalLevelId; // 0x2C
-		::System::Int32 activityId; // 0x30
+		::System::Int32 generalLevelId; // 0x28
+		::System::Int32 activityId; // 0x2C
+		::System::Boolean noNeedDarkAnimOnBack; // 0x30
 
 		::System::Void _ctor()
 		{

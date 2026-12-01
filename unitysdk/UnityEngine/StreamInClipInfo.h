@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int StreamInClipInfo_TypeDefinitionIndex = 6622;
+	inline static constexpr unsigned int StreamInClipInfo_TypeDefinitionIndex = 6625;
 
 	struct alignas(8) StreamInClipInfo
 	{

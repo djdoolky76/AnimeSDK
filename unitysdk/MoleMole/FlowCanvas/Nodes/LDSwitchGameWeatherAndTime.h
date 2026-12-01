@@ -8,22 +8,22 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHGAMEWEATHERANDTIME_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x14307D70)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHGAMEWEATHERANDTIME_START_OFFSET UNITYSDK_OFFSET(0x14307ED0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHGAMEWEATHERANDTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x14308250)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHGAMEWEATHERANDTIME__REGISTERPORTS_B__4_0_OFFSET UNITYSDK_OFFSET(0x14308290)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHGAMEWEATHERANDTIME_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1316E9F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHGAMEWEATHERANDTIME_START_OFFSET UNITYSDK_OFFSET(0x1316EB50)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHGAMEWEATHERANDTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x1316EF30)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHGAMEWEATHERANDTIME__REGISTERPORTS_B__4_0_OFFSET UNITYSDK_OFFSET(0x1316EF70)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSwitchGameWeatherAndTime_TypeDefinitionIndex = 52854;
+	inline static constexpr unsigned int LDSwitchGameWeatherAndTime_TypeDefinitionIndex = 54851;
 
 	class LDSwitchGameWeatherAndTime : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::MoleMole::Config::TimePeriodType>* sceneTimeInput; // 0xA8
-		::FlowCanvas::FlowOutput* Output; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::Boolean>* immediatelyChangeInput; // 0xB8
-		::FlowCanvas::ValueInput_1<::MoleMole::Config::WeatherType>* sceneWeatherInput; // 0xC0
+		::FlowCanvas::ValueInput_1<::System::Boolean>* immediatelyChangeInput; // 0xA8
+		::FlowCanvas::ValueInput_1<::MoleMole::Config::WeatherType>* sceneWeatherInput; // 0xB0
+		::FlowCanvas::ValueInput_1<::MoleMole::Config::TimePeriodType>* sceneTimeInput; // 0xB8
+		::FlowCanvas::FlowOutput* Output; // 0xC0
 
 		::System::Void _ctor()
 		{

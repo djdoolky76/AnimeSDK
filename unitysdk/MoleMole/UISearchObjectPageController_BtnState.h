@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISearchObjectPageController_BtnState_TypeDefinitionIndex = 66340;
+	inline static constexpr unsigned int UISearchObjectPageController_BtnState_TypeDefinitionIndex = 91883;
 
 	enum class UISearchObjectPageController_BtnState : ::System::Int32
 	{

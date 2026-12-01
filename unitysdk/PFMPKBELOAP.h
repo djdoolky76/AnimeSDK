@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class CADHNBKMJAL;
+class CHAEEDHOBLD;
+class EAJJNEBMLAK;
+class HPPGOMKNMPL;
+
+#define PFMPKBELOAP_AIPAIBCOPCH_OFFSET UNITYSDK_OFFSET(0x1B8C0AA0)
+#define PFMPKBELOAP_HHOPHCOPGAN_OFFSET UNITYSDK_OFFSET(0x1B8C0A90)
+#define PFMPKBELOAP_PDPMJOPKFFB_OFFSET UNITYSDK_OFFSET(0x1B8C0AB0)
+#define PFMPKBELOAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8C0AC0)
+
+inline static constexpr unsigned int PFMPKBELOAP_TypeDefinitionIndex = 62482;
+
+class PFMPKBELOAP : public ::System::Object
+{
+public:
+	::EAJJNEBMLAK* _EPFEIOPOLKE_k__BackingField; // 0x10
+	::HPPGOMKNMPL* _KAMACCDBKEE_k__BackingField; // 0x18
+	::CADHNBKMJAL* _ABKGPCDNOIN_k__BackingField; // 0x20
+
+	::System::Void _ctor(::CHAEEDHOBLD* ILPOHPBJDIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::CHAEEDHOBLD*))((::PBYTE)hIl2Cpp + PFMPKBELOAP__CTOR_OFFSET))(this, ILPOHPBJDIE);
+	}
+
+	::CADHNBKMJAL* HHOPHCOPGAN()
+	{
+		return ((::CADHNBKMJAL*(*)(::PVOID))((::PBYTE)hIl2Cpp + PFMPKBELOAP_HHOPHCOPGAN_OFFSET))(this);
+	}
+
+	::HPPGOMKNMPL* AIPAIBCOPCH()
+	{
+		return ((::HPPGOMKNMPL*(*)(::PVOID))((::PBYTE)hIl2Cpp + PFMPKBELOAP_AIPAIBCOPCH_OFFSET))(this);
+	}
+
+	::EAJJNEBMLAK* PDPMJOPKFFB()
+	{
+		return ((::EAJJNEBMLAK*(*)(::PVOID))((::PBYTE)hIl2Cpp + PFMPKBELOAP_PDPMJOPKFFB_OFFSET))(this);
+	}
+};

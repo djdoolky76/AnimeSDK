@@ -7,7 +7,7 @@ namespace System::Xml::Schema { class XdrBuilder_XdrBeginChildFunction; }
 namespace System::Xml::Schema { class XdrBuilder_XdrEndChildFunction; }
 namespace System::Xml::Schema { class XdrBuilder_XdrInitFunction; }
 
-#define SYSTEM_XML_SCHEMA_XDRBUILDER_XDRENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F402D80)
+#define SYSTEM_XML_SCHEMA_XDRBUILDER_XDRENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x20AF1CE0)
 
 namespace System::Xml::Schema
 {
@@ -17,9 +17,9 @@ namespace System::Xml::Schema
 	{
 	public:
 		::System::Xml::Schema::XdrBuilder_XdrInitFunction* _InitFunc; // 0x10
-		::Il2CppArray<::System::Int32>* _NextStates; // 0x18
+		::System::Xml::Schema::XdrBuilder_XdrEndChildFunction* _EndChildFunc; // 0x18
 		::System::Xml::Schema::XdrBuilder_XdrBeginChildFunction* _BeginChildFunc; // 0x20
-		::System::Xml::Schema::XdrBuilder_XdrEndChildFunction* _EndChildFunc; // 0x28
+		::Il2CppArray<::System::Int32>* _NextStates; // 0x28
 		::Il2CppArray<::System::Object*>* _Attributes; // 0x30
 		::System::Boolean _AllowText; // 0x38
 		::System::Byte _padding0[0x3];

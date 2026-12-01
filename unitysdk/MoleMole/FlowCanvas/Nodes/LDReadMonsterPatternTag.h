@@ -4,12 +4,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDREADMONSTERPATTERNTAG_INVOKE_OFFSET UNITYSDK_OFFSET(0x180DEAE0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDREADMONSTERPATTERNTAG__CTOR_OFFSET UNITYSDK_OFFSET(0x180DEBE0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDREADMONSTERPATTERNTAG_INVOKE_OFFSET UNITYSDK_OFFSET(0x1BCE3D10)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDREADMONSTERPATTERNTAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCE3E10)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDReadMonsterPatternTag_TypeDefinitionIndex = 70346;
+	inline static constexpr unsigned int LDReadMonsterPatternTag_TypeDefinitionIndex = 95964;
 
 	class LDReadMonsterPatternTag
 	{

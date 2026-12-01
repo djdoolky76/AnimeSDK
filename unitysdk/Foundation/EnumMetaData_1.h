@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Foundation
 {
-	inline static constexpr unsigned int EnumMetaData_1_TypeDefinitionIndex = 9053;
+	inline static constexpr unsigned int EnumMetaData_1_TypeDefinitionIndex = 9064;
 
 	template <typename T>
 	class EnumMetaData_1 : public ::System::Object

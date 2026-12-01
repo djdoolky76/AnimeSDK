@@ -3,12 +3,12 @@
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int NodeGraphVariables_NodeGraphVariablesScope_TypeDefinitionIndex = 40619;
+	inline static constexpr unsigned int NodeGraphVariables_NodeGraphVariablesScope_TypeDefinitionIndex = 41173;
 
 	enum class NodeGraphVariables_NodeGraphVariablesScope : ::System::Int32
 	{
 		Local = 0,
-		Global = 2,
 		Root = 1,
+		Global = 2,
 	};
 }

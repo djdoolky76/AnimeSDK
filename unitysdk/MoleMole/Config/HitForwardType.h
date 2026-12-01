@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HitForwardType_TypeDefinitionIndex = 68136;
+	inline static constexpr unsigned int HitForwardType_TypeDefinitionIndex = 70671;
 
 	enum class HitForwardType : ::System::Int32
 	{

@@ -8,12 +8,12 @@ namespace System { class IAsyncResult; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define CONFFILELOADER_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1FBD8D00)
-#define CONFFILELOADER_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1FBD8D30)
-#define CONFFILELOADER_INVOKE_OFFSET UNITYSDK_OFFSET(0x1FBD87E0)
-#define CONFFILELOADER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBD87D0)
+#define CONFFILELOADER_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x2102D7D0)
+#define CONFFILELOADER_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x2102D800)
+#define CONFFILELOADER_INVOKE_OFFSET UNITYSDK_OFFSET(0x2102D2B0)
+#define CONFFILELOADER__CTOR_OFFSET UNITYSDK_OFFSET(0x2102D2A0)
 
-inline static constexpr unsigned int ConfFileLoader_TypeDefinitionIndex = 28915;
+inline static constexpr unsigned int ConfFileLoader_TypeDefinitionIndex = 29808;
 
 class ConfFileLoader : public ::System::MulticastDelegate
 {

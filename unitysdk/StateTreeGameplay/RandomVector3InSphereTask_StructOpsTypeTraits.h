@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/StructOpsTraitsBase.h"
 
-#define STATETREEGAMEPLAY_RANDOMVECTOR3INSPHERETASK_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x194CA3A0)
-#define STATETREEGAMEPLAY_RANDOMVECTOR3INSPHERETASK_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x194CA3B0)
+#define STATETREEGAMEPLAY_RANDOMVECTOR3INSPHERETASK_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x187AC400)
+#define STATETREEGAMEPLAY_RANDOMVECTOR3INSPHERETASK_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x187AC410)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int RandomVector3InSphereTask_StructOpsTypeTraits_TypeDefinitionIndex = 79521;
+	inline static constexpr unsigned int RandomVector3InSphereTask_StructOpsTypeTraits_TypeDefinitionIndex = 52204;
 
 	class RandomVector3InSphereTask_StructOpsTypeTraits : public ::UnrealTypes::StructOpsTraitsBase
 	{

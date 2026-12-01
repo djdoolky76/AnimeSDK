@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int BuffAttackPropertType_TypeDefinitionIndex = 48543;
+	inline static constexpr unsigned int BuffAttackPropertType_TypeDefinitionIndex = 86392;
 
 	enum class BuffAttackPropertType : ::System::Int32
 	{
 		HitType = 2,
-		SpecialType = 1,
 		DamageType = 0,
+		SpecialType = 1,
 	};
 }

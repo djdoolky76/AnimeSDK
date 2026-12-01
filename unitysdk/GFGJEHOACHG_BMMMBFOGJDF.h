@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GFGJEHOACHG_KJIFFNICDDJ.h"
+#include "unitysdk/System/ValueType.h"
+
+#define GFGJEHOACHG_BMMMBFOGJDF_BGMKLALLGEO_1_OFFSET UNITYSDK_OFFSET(0x17C84330)
+#define GFGJEHOACHG_BMMMBFOGJDF_BGMKLALLGEO_OFFSET UNITYSDK_OFFSET(0x17C842C0)
+#define GFGJEHOACHG_BMMMBFOGJDF__CCTOR_OFFSET UNITYSDK_OFFSET(0x17C842A0)
+
+inline static constexpr unsigned int GFGJEHOACHG_BMMMBFOGJDF_TypeDefinitionIndex = 79440;
+
+struct alignas(8) GFGJEHOACHG_BMMMBFOGJDF
+{
+	static ::GFGJEHOACHG_BMMMBFOGJDF* StaticGet_PAJFIBDFCFJ()
+	{
+		return (::GFGJEHOACHG_BMMMBFOGJDF*)Il2CppClass::FromTypeDefinitionIndex(GFGJEHOACHG_BMMMBFOGJDF_TypeDefinitionIndex)->GetStaticField(0x51C70);
+	}
+	::GFGJEHOACHG_KJIFFNICDDJ KHLGBBCGAAP; // 0x10
+	::System::Byte _padding0[0x4];
+	::System::UInt64 HBNEJNMAJCH; // 0x18
+	::Il2CppArray<::System::Byte>* CJFLKJBAPMD; // 0x20
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + GFGJEHOACHG_BMMMBFOGJDF__CCTOR_OFFSET))();
+	}
+
+	/*
+	static ::GFGJEHOACHG_BMMMBFOGJDF BGMKLALLGEO(::Il2CppArray<::System::Byte>* GJAIDBBKNBF)
+	{
+		return ((::GFGJEHOACHG_BMMMBFOGJDF(*)(::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + GFGJEHOACHG_BMMMBFOGJDF_BGMKLALLGEO_OFFSET))(GJAIDBBKNBF);
+	}
+	*/
+
+	/*
+	static ::GFGJEHOACHG_BMMMBFOGJDF BGMKLALLGEO_1(::System::UInt64 GJAIDBBKNBF)
+	{
+		return ((::GFGJEHOACHG_BMMMBFOGJDF(*)(::System::UInt64))((::PBYTE)hIl2Cpp + GFGJEHOACHG_BMMMBFOGJDF_BGMKLALLGEO_1_OFFSET))(GJAIDBBKNBF);
+	}
+	*/
+};

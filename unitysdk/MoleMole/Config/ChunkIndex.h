@@ -4,22 +4,22 @@
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class FKNIEPCILLG;
+class LODKMMPEDHL;
 namespace MoleMole::Config { class IndexChunkRef; }
 namespace MoleMole::Config { class IndexFileRef; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CHUNKINDEX_DPIHOJBBGLA_OFFSET UNITYSDK_OFFSET(0x19295760)
-#define MOLEMOLE_CONFIG_CHUNKINDEX_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x192954C0)
-#define MOLEMOLE_CONFIG_CHUNKINDEX_FROMFLX_OFFSET UNITYSDK_OFFSET(0x19295110)
-#define MOLEMOLE_CONFIG_CHUNKINDEX_IAEALJJMOKA_OFFSET UNITYSDK_OFFSET(0x19295520)
-#define MOLEMOLE_CONFIG_CHUNKINDEX_PDHKICNJNGG_OFFSET UNITYSDK_OFFSET(0x19295190)
-#define MOLEMOLE_CONFIG_CHUNKINDEX_TOSTRING_OFFSET UNITYSDK_OFFSET(0x19294D30)
-#define MOLEMOLE_CONFIG_CHUNKINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x19295750)
+#define MOLEMOLE_CONFIG_CHUNKINDEX_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x1BC952C0)
+#define MOLEMOLE_CONFIG_CHUNKINDEX_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x1BC95080)
+#define MOLEMOLE_CONFIG_CHUNKINDEX_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BC95020)
+#define MOLEMOLE_CONFIG_CHUNKINDEX_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1BC94C70)
+#define MOLEMOLE_CONFIG_CHUNKINDEX_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x1BC94CF0)
+#define MOLEMOLE_CONFIG_CHUNKINDEX_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1BC94890)
+#define MOLEMOLE_CONFIG_CHUNKINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC952B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ChunkIndex_TypeDefinitionIndex = 81309;
+	inline static constexpr unsigned int ChunkIndex_TypeDefinitionIndex = 91853;
 
 	class ChunkIndex : public ::System::Object
 	{
@@ -37,29 +37,29 @@ namespace MoleMole::Config
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_TOSTRING_OFFSET))(this);
 		}
 
-		::System::Boolean FromFlx(::FlexBuffers::FlxValue HHIJHDFHPOI)
+		::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_FROMFLX_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_FROMFLX_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_FROMBINARY_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 
-		::System::String* DPIHOJBBGLA()
+		::System::String* BAFJFFOCDAC()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_DPIHOJBBGLA_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_BAFJFFOCDAC_OFFSET))(this);
 		}
 
-		::System::Boolean PDHKICNJNGG(::FlexBuffers::FlxMap HHIJHDFHPOI)
+		::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_PDHKICNJNGG_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean IAEALJJMOKA(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_IAEALJJMOKA_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHUNKINDEX_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 	};
 }

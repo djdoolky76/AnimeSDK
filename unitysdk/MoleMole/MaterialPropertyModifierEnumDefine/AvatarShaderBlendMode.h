@@ -3,7 +3,7 @@
 
 namespace MoleMole::MaterialPropertyModifierEnumDefine
 {
-	inline static constexpr unsigned int AvatarShaderBlendMode_TypeDefinitionIndex = 75464;
+	inline static constexpr unsigned int AvatarShaderBlendMode_TypeDefinitionIndex = 47235;
 
 	enum class AvatarShaderBlendMode : ::System::Byte
 	{

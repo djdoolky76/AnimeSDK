@@ -3,22 +3,21 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-class BFNKBDEHDIB;
+class ACHDFNHKJBG;
 
-#define MOLEMOLE_UIACTIVITYAVATARAWAKENITEMWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13F35B90)
+#define MOLEMOLE_UIACTIVITYAVATARAWAKENITEMWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C49D170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityAvatarAwakenItemWidgetControllerContext_TypeDefinitionIndex = 71814;
+	inline static constexpr unsigned int UIActivityAvatarAwakenItemWidgetControllerContext_TypeDefinitionIndex = 61513;
 
 	class UIActivityAvatarAwakenItemWidgetControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BFNKBDEHDIB* TutorialCfg; // 0x28
-		::BFNKBDEHDIB* Cfg; // 0x30
-		::System::Boolean IsFocused; // 0x38
-		::System::Byte _padding0[0x3];
-		::UnityEngine::Color Color; // 0x3C
+		::ACHDFNHKJBG* TutorialCfg; // 0x28
+		::ACHDFNHKJBG* Cfg; // 0x30
+		::UnityEngine::Color Color; // 0x38
+		::System::Boolean IsFocused; // 0x48
 
 		::System::Void _ctor()
 		{

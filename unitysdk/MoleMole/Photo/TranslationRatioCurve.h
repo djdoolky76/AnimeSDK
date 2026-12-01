@@ -3,8 +3,8 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/Foundation/NativeMemoryRequestHandle.h"
-#include "unitysdk/NJAHGGHILMB.h"
-#include "unitysdk/PMBCHGNJMKF.h"
+#include "unitysdk/GEGKBEKBOJN.h"
+#include "unitysdk/PJEBBLODEGP.h"
 #include "unitysdk/System/ReadOnlySpan_1_F48FB86071006F3E.h"
 #include "unitysdk/System/Span_1_9011FAD97750D224.h"
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
@@ -15,14 +15,14 @@ namespace MoleMole::Photo { class Skeleton; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Animator; }
 
-#define MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_CREATE_OFFSET UNITYSDK_OFFSET(0x15AD1010)
-#define MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_GET_DYNAMICMEMORYCOUNT_OFFSET UNITYSDK_OFFSET(0x15AD1740)
-#define MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_REQUEST_OFFSET UNITYSDK_OFFSET(0x15AD1750)
-#define MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x15AD1890)
+#define MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_CREATE_OFFSET UNITYSDK_OFFSET(0x17A6AAB0)
+#define MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_GET_DYNAMICMEMORYCOUNT_OFFSET UNITYSDK_OFFSET(0x17A6B1E0)
+#define MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_REQUEST_OFFSET UNITYSDK_OFFSET(0x17A6B1F0)
+#define MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x17A6B330)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int TranslationRatioCurve_TypeDefinitionIndex = 39619;
+	inline static constexpr unsigned int TranslationRatioCurve_TypeDefinitionIndex = 42207;
 
 	class TranslationRatioCurve : public ::System::Object
 	{
@@ -37,9 +37,9 @@ namespace MoleMole::Photo
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE__CTOR_OFFSET))(this);
 		}
 
-		::NJAHGGHILMB Create(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::Animator* ICAAMDMMDDJ, ::PMBCHGNJMKF& AAOCANGHBDG, ::Foundation::NativeMemory* HOMNNKAIOHF, ::System::ReadOnlySpan_1_F48FB86071006F3E<::Foundation::NativeMemoryRequestHandle> BBCMGINHDNK)
+		::PJEBBLODEGP Create(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::Animator* OMAKEFHEICM, ::GEGKBEKBOJN& JFOCNGJBBPF, ::Foundation::NativeMemory* MHJNJEMEPHH, ::System::ReadOnlySpan_1_F48FB86071006F3E<::Foundation::NativeMemoryRequestHandle> MDFAPBGMKPJ)
 		{
-			return ((::NJAHGGHILMB(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::Animator*, ::PMBCHGNJMKF&, ::Foundation::NativeMemory*, ::System::ReadOnlySpan_1_F48FB86071006F3E<::Foundation::NativeMemoryRequestHandle>))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_CREATE_OFFSET))(this, MHPNGBGGMMN, ICAAMDMMDDJ, AAOCANGHBDG, HOMNNKAIOHF, BBCMGINHDNK);
+			return ((::PJEBBLODEGP(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::Animator*, ::GEGKBEKBOJN&, ::Foundation::NativeMemory*, ::System::ReadOnlySpan_1_F48FB86071006F3E<::Foundation::NativeMemoryRequestHandle>))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_CREATE_OFFSET))(this, EEMMJIIDEIO, OMAKEFHEICM, JFOCNGJBBPF, MHJNJEMEPHH, MDFAPBGMKPJ);
 		}
 
 		::System::Int32 get_DynamicMemoryCount()
@@ -47,9 +47,9 @@ namespace MoleMole::Photo
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_GET_DYNAMICMEMORYCOUNT_OFFSET))(this);
 		}
 
-		::System::Void Request(::UnityEngine::Animator* ICAAMDMMDDJ, ::MoleMole::Photo::Skeleton* NEGDIIDKGIA, ::Foundation::NativeMemoryBuilder* GENNIFDPOAM, ::System::Span_1_9011FAD97750D224<::Foundation::NativeMemoryRequestHandle> AJMCCOEAIFE)
+		::System::Void Request(::UnityEngine::Animator* OMAKEFHEICM, ::MoleMole::Photo::Skeleton* CCFKLDBOFHO, ::Foundation::NativeMemoryBuilder* EGCKBJEDPEB, ::System::Span_1_9011FAD97750D224<::Foundation::NativeMemoryRequestHandle> KFDENPFLIEI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Animator*, ::MoleMole::Photo::Skeleton*, ::Foundation::NativeMemoryBuilder*, ::System::Span_1_9011FAD97750D224<::Foundation::NativeMemoryRequestHandle>))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_REQUEST_OFFSET))(this, ICAAMDMMDDJ, NEGDIIDKGIA, GENNIFDPOAM, AJMCCOEAIFE);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Animator*, ::MoleMole::Photo::Skeleton*, ::Foundation::NativeMemoryBuilder*, ::System::Span_1_9011FAD97750D224<::Foundation::NativeMemoryRequestHandle>))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_TRANSLATIONRATIOCURVE_REQUEST_OFFSET))(this, OMAKEFHEICM, CCFKLDBOFHO, EGCKBJEDPEB, KFDENPFLIEI);
 		}
 	};
 }

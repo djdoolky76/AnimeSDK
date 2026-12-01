@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NLHPDODBBBK.h"
+#include "unitysdk/System/Object.h"
+
+class CDPDIGIMILA;
+class NCADIOKJGCI;
+class NGJAIKMBGIP;
+class NPMDJLIFFLE;
+namespace MoleMole::Battle { class Entity; }
+namespace System { class String; }
+
+#define ANFOLBLHGHP_CDJHJHAKLKO_OFFSET UNITYSDK_OFFSET(0x15195280)
+#define ANFOLBLHGHP_LDJHGJHOBIK_OFFSET UNITYSDK_OFFSET(0x15194AA0)
+#define ANFOLBLHGHP_LMNKBIIGLLI_OFFSET UNITYSDK_OFFSET(0x15194B00)
+#define ANFOLBLHGHP_PFJPPIHAMMJ_OFFSET UNITYSDK_OFFSET(0x15194D10)
+
+inline static constexpr unsigned int ANFOLBLHGHP_TypeDefinitionIndex = 79967;
+
+class ANFOLBLHGHP : public ::System::Object
+{
+public:
+	static ::System::Boolean LDJHGJHOBIK(::CDPDIGIMILA* KFBPOGANABI)
+	{
+		return ((::System::Boolean(*)(::CDPDIGIMILA*))((::PBYTE)hIl2Cpp + ANFOLBLHGHP_LDJHGJHOBIK_OFFSET))(KFBPOGANABI);
+	}
+
+	static ::System::String* LMNKBIIGLLI(::CDPDIGIMILA* KFBPOGANABI, ::System::Int32 CPHJOACCOKO, ::NCADIOKJGCI* BDNAPEFCBKE, ::NLHPDODBBBK PFAJIJLOCEI)
+	{
+		return ((::System::String*(*)(::CDPDIGIMILA*, ::System::Int32, ::NCADIOKJGCI*, ::NLHPDODBBBK))((::PBYTE)hIl2Cpp + ANFOLBLHGHP_LMNKBIIGLLI_OFFSET))(KFBPOGANABI, CPHJOACCOKO, BDNAPEFCBKE, PFAJIJLOCEI);
+	}
+
+	static ::System::Void PFJPPIHAMMJ(::NPMDJLIFFLE* OFBIHBJCLGD, ::CDPDIGIMILA* KFBPOGANABI, ::NGJAIKMBGIP* OPGCMDMEFMG)
+	{
+		return ((::System::Void(*)(::NPMDJLIFFLE*, ::CDPDIGIMILA*, ::NGJAIKMBGIP*))((::PBYTE)hIl2Cpp + ANFOLBLHGHP_PFJPPIHAMMJ_OFFSET))(OFBIHBJCLGD, KFBPOGANABI, OPGCMDMEFMG);
+	}
+
+	static ::System::Void CDJHJHAKLKO(::MoleMole::Battle::Entity* GKLLGGAELNG, ::System::Boolean HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::MoleMole::Battle::Entity*, ::System::Boolean))((::PBYTE)hIl2Cpp + ANFOLBLHGHP_CDJHJHAKLKO_OFFSET))(GKLLGGAELNG, HNKPIJBBEMN);
+	}
+};

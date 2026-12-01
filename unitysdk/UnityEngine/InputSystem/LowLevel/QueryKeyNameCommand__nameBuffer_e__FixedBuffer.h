@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int QueryKeyNameCommand__nameBuffer_e__FixedBuffer_TypeDefinitionIndex = 31926;
+	inline static constexpr unsigned int QueryKeyNameCommand__nameBuffer_e__FixedBuffer_TypeDefinitionIndex = 32834;
 
 	struct alignas(4) QueryKeyNameCommand__nameBuffer_e__FixedBuffer
 	{

@@ -3,7 +3,7 @@
 
 namespace System
 {
-	inline static constexpr unsigned int ExceptionArgument_5B2944D05171D0B3_TypeDefinitionIndex = 6558;
+	inline static constexpr unsigned int ExceptionArgument_5B2944D05171D0B3_TypeDefinitionIndex = 6561;
 
 	enum class ExceptionArgument_5B2944D05171D0B3 : ::System::Int32
 	{

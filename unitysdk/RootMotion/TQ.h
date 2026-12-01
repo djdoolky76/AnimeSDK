@@ -4,18 +4,18 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define ROOTMOTION_TQ__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F7070B0)
-#define ROOTMOTION_TQ__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7070A0)
+#define ROOTMOTION_TQ__CTOR_1_OFFSET UNITYSDK_OFFSET(0x20E15600)
+#define ROOTMOTION_TQ__CTOR_OFFSET UNITYSDK_OFFSET(0x20E155F0)
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int TQ_TypeDefinitionIndex = 36834;
+	inline static constexpr unsigned int TQ_TypeDefinitionIndex = 37764;
 
 	class TQ : public ::System::Object
 	{
 	public:
-		::UnityEngine::Quaternion q; // 0x10
-		::UnityEngine::Vector3 t; // 0x20
+		::UnityEngine::Vector3 t; // 0x10
+		::UnityEngine::Quaternion q; // 0x1C
 
 		::System::Void _ctor()
 		{

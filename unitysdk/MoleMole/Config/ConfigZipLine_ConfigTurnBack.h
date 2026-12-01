@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGTURNBACK__CTOR_OFFSET UNITYSDK_OFFSET(0x19B22530)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGTURNBACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1C285DA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_ConfigTurnBack_TypeDefinitionIndex = 54262;
+	inline static constexpr unsigned int ConfigZipLine_ConfigTurnBack_TypeDefinitionIndex = 64208;
 
 	class ConfigZipLine_ConfigTurnBack : public ::System::Object
 	{

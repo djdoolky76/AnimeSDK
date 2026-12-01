@@ -7,7 +7,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int CSharpNapRenderEntityGPUData_TypeDefinitionIndex = 27175;
+	inline static constexpr unsigned int CSharpNapRenderEntityGPUData_TypeDefinitionIndex = 27323;
 
 	struct alignas(4) CSharpNapRenderEntityGPUData
 	{

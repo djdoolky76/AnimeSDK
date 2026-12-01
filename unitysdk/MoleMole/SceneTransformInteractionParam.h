@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SCENETRANSFORMINTERACTIONPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1249DA90)
+#define MOLEMOLE_SCENETRANSFORMINTERACTIONPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x14813AC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SceneTransformInteractionParam_TypeDefinitionIndex = 86054;
+	inline static constexpr unsigned int SceneTransformInteractionParam_TypeDefinitionIndex = 64500;
 
 	class SceneTransformInteractionParam : public ::MoleMole::InteractionSpecialParamBase
 	{

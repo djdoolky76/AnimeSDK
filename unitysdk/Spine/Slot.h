@@ -5,14 +5,14 @@ namespace Spine { class Bone; }
 namespace Spine { class Skeleton; }
 namespace Spine { class SlotData; }
 
-#define SPINE_SLOT_GET_BONE_OFFSET UNITYSDK_OFFSET(0x1FF61DA0)
-#define SPINE_SLOT_SETUPPOSE_OFFSET UNITYSDK_OFFSET(0x1FF61A10)
-#define SPINE_SLOT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FF61B90)
-#define SPINE_SLOT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF61810)
+#define SPINE_SLOT_GET_BONE_OFFSET UNITYSDK_OFFSET(0x216DBFE0)
+#define SPINE_SLOT_SETUPPOSE_OFFSET UNITYSDK_OFFSET(0x216DBC50)
+#define SPINE_SLOT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x216DBDD0)
+#define SPINE_SLOT__CTOR_OFFSET UNITYSDK_OFFSET(0x216DBA50)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Slot_TypeDefinitionIndex = 33069;
+	inline static constexpr unsigned int Slot_TypeDefinitionIndex = 33977;
 
 	class Slot
 	{

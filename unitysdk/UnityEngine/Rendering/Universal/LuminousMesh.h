@@ -6,12 +6,12 @@
 
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_LUMINOUSMESH_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1D707810)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LUMINOUSMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x1D707910)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LUMINOUSMESH_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1EBF06C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LUMINOUSMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF07C0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LuminousMesh_TypeDefinitionIndex = 26991;
+	inline static constexpr unsigned int LuminousMesh_TypeDefinitionIndex = 27000;
 
 	class LuminousMesh : public ::UnityEngine::MonoBehaviour
 	{

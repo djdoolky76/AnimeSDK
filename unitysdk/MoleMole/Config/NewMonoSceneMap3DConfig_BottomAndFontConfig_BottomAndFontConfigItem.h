@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int NewMonoSceneMap3DConfig_BottomAndFontConfig_BottomAndFontConfigItem_TypeDefinitionIndex = 45124;
+	inline static constexpr unsigned int NewMonoSceneMap3DConfig_BottomAndFontConfig_BottomAndFontConfigItem_TypeDefinitionIndex = 84039;
 
 	struct alignas(8) NewMonoSceneMap3DConfig_BottomAndFontConfig_BottomAndFontConfigItem
 	{

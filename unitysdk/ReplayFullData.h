@@ -7,11 +7,11 @@ class ReplayCheckpoint;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define REPLAYFULLDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1CEB66A0)
-#define REPLAYFULLDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CEB02F0)
-#define REPLAYFULLDATA___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1CEB66F0)
+#define REPLAYFULLDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E560D10)
+#define REPLAYFULLDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E535CF0)
+#define REPLAYFULLDATA___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E560D60)
 
-inline static constexpr unsigned int ReplayFullData_TypeDefinitionIndex = 34719;
+inline static constexpr unsigned int ReplayFullData_TypeDefinitionIndex = 35751;
 
 class ReplayFullData : public ::System::Object
 {

@@ -4,11 +4,11 @@
 
 namespace System { class Type; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_SRPUSERCLASSREGISTRATION__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0DB080)
+#define UNITYENGINE_NAPRENDERPIPELINE0_SRPUSERCLASSREGISTRATION__CCTOR_OFFSET UNITYSDK_OFFSET(0x2078C0E0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SRPUserClassRegistration_TypeDefinitionIndex = 6049;
+	inline static constexpr unsigned int SRPUserClassRegistration_TypeDefinitionIndex = 6052;
 
 	class SRPUserClassRegistration : public ::System::Object
 	{

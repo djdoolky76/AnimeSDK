@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIINTERKNOTNEWSDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17F84D40)
+#define MOLEMOLE_UIINTERKNOTNEWSDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD47720)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotNewsDialogContext_TypeDefinitionIndex = 58346;
+	inline static constexpr unsigned int UIInterKnotNewsDialogContext_TypeDefinitionIndex = 63196;
 
 	class UIInterKnotNewsDialogContext : public ::MoleMole::UIControllerContextBase
 	{

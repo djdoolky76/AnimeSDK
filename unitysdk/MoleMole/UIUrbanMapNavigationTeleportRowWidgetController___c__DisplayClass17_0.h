@@ -2,29 +2,29 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class LLNGENGKNCN;
+class LOJJOHIHACI;
 namespace MoleMole { class UIUrbanMapNavigationTeleportRowWidgetController; }
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x185E59A0)
-#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS17_0__DOTELEPORTMAINCITY_B__0_OFFSET UNITYSDK_OFFSET(0x185E59B0)
-#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS17_0__DOTELEPORTMAINCITY_B__1_OFFSET UNITYSDK_OFFSET(0x185E59F0)
-#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS17_0__DOTELEPORTMAINCITY_B__2_OFFSET UNITYSDK_OFFSET(0x185E5AC0)
+#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A499510)
+#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS17_0__DOTELEPORTMAINCITY_B__0_OFFSET UNITYSDK_OFFSET(0x1A499520)
+#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS17_0__DOTELEPORTMAINCITY_B__1_OFFSET UNITYSDK_OFFSET(0x1A499560)
+#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS17_0__DOTELEPORTMAINCITY_B__2_OFFSET UNITYSDK_OFFSET(0x1A499630)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapNavigationTeleportRowWidgetController___c__DisplayClass17_0_TypeDefinitionIndex = 93001;
+	inline static constexpr unsigned int UIUrbanMapNavigationTeleportRowWidgetController___c__DisplayClass17_0_TypeDefinitionIndex = 71213;
 
 	class UIUrbanMapNavigationTeleportRowWidgetController___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
-		::System::Action* __9__2; // 0x10
-		::System::String* teleportAudioKey; // 0x18
-		::LLNGENGKNCN* teleportTemplate; // 0x20
-		::MoleMole::UIUrbanMapNavigationTeleportRowWidgetController* __4__this; // 0x28
-		::System::Boolean menusReady; // 0x30
-		::System::Boolean dialogReady; // 0x31
+		::LOJJOHIHACI* teleportTemplate; // 0x10
+		::MoleMole::UIUrbanMapNavigationTeleportRowWidgetController* __4__this; // 0x18
+		::System::Action* __9__2; // 0x20
+		::System::String* teleportAudioKey; // 0x28
+		::System::Boolean dialogReady; // 0x30
+		::System::Boolean menusReady; // 0x31
 
 		::System::Void _ctor()
 		{

@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class Texture2D; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_DETAILLAYERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x108BF1E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DETAILLAYERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x101CF930)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int DetailLayerConfig_TypeDefinitionIndex = 27403;
+	inline static constexpr unsigned int DetailLayerConfig_TypeDefinitionIndex = 27825;
 
 	class DetailLayerConfig : public ::System::Object
 	{

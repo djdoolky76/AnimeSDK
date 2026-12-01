@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int Graph_SetVariable_Formatter_1_TypeDefinitionIndex = 30588;
+	inline static constexpr unsigned int Graph_SetVariable_Formatter_1_TypeDefinitionIndex = 30367;
 
 	template <typename T>
 	class Graph_SetVariable_Formatter_1 : public ::System::Object

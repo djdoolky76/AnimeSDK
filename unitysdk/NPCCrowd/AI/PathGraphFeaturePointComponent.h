@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NPCCrowd/AI/PathGraphConfigComponent.h"
 
-#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0xE0B9DB0)
+#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x12A361D0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphFeaturePointComponent_TypeDefinitionIndex = 39161;
+	inline static constexpr unsigned int PathGraphFeaturePointComponent_TypeDefinitionIndex = 85992;
 
 	class PathGraphFeaturePointComponent : public ::NPCCrowd::AI::PathGraphConfigComponent
 	{

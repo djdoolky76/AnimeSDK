@@ -4,7 +4,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int Variable_1___c__DisplayClass26_2_TypeDefinitionIndex = 29836;
+	inline static constexpr unsigned int Variable_1___c__DisplayClass26_2_TypeDefinitionIndex = 30286;
 
 	template <typename T1, typename T2>
 	class Variable_1___c__DisplayClass26_2 : public ::System::Object

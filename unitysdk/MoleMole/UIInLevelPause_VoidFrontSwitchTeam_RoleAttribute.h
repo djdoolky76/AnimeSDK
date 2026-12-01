@@ -1,0 +1,81 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIInLevelPauseRoleAttributeInfoWidgetController.h"
+
+namespace MoleMole { class UIControllerContextBase; }
+namespace MoleMole { class UIGeneralDynamicTipsPopWindowController; }
+namespace MoleMole::Battle { class Entity; }
+
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_BMPIBMMCALK_OFFSET UNITYSDK_OFFSET(0x1C67EDF0)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_GETAVATAR_OFFSET UNITYSDK_OFFSET(0x1C67E750)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_INITROLEBTN_OFFSET UNITYSDK_OFFSET(0x1C67D910)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_JOEHBHKGGGO_OFFSET UNITYSDK_OFFSET(0x1C67EE00)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_LMIEIONHBIG_OFFSET UNITYSDK_OFFSET(0x1C67F210)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1C67D6D0)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C67ECA0)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE___BASE_GETAVATAR_OFFSET UNITYSDK_OFFSET(0x1C67ED00)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE___BASE_INITROLEBTN_OFFSET UNITYSDK_OFFSET(0x1C67EDD0)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1C67EDE0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIInLevelPause_VoidFrontSwitchTeam_RoleAttribute_TypeDefinitionIndex = 61355;
+
+	class UIInLevelPause_VoidFrontSwitchTeam_RoleAttribute : public ::MoleMole::UIInLevelPauseRoleAttributeInfoWidgetController
+	{
+	public:
+		::System::Int32 ECODACHNIIO; // 0x2E8
+		::System::Byte _padding0[0x4];
+		::MoleMole::UIGeneralDynamicTipsPopWindowController* LIDNLCDBFMI; // 0x2F0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnUIOpen(::MoleMole::UIControllerContextBase* openCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_ONUIOPEN_OFFSET))(this, openCtrlContext);
+		}
+
+		::System::Void InitRoleBtn()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_INITROLEBTN_OFFSET))(this);
+		}
+
+		::MoleMole::Battle::Entity* GetAvatar(::System::UInt32 avatarId)
+		{
+			return ((::MoleMole::Battle::Entity*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_GETAVATAR_OFFSET))(this, avatarId);
+		}
+
+		::MoleMole::Battle::Entity* __base_GetAvatar(::System::UInt32 P0)
+		{
+			return ((::MoleMole::Battle::Entity*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE___BASE_GETAVATAR_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_InitRoleBtn()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE___BASE_INITROLEBTN_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIOpen(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE___BASE_ONUIOPEN_OFFSET))(this, P0);
+		}
+
+		::System::Void BMPIBMMCALK(::System::Int32 FNAFPLLBPPB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_BMPIBMMCALK_OFFSET))(this, FNAFPLLBPPB);
+		}
+
+		::System::Void JOEHBHKGGGO()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_JOEHBHKGGGO_OFFSET))(this);
+		}
+
+		::System::Void LMIEIONHBIG(::System::Int32 BIOCAHKFBAA, ::System::Boolean CNHPNNIPGFI)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_ROLEATTRIBUTE_LMIEIONHBIG_OFFSET))(this, BIOCAHKFBAA, CNHPNNIPGFI);
+		}
+	};
+}

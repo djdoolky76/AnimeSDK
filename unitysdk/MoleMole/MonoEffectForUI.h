@@ -6,17 +6,17 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class ParticleSystem; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_MONOEFFECTFORUI_AWAKE_OFFSET UNITYSDK_OFFSET(0x10D38D70)
-#define MOLEMOLE_MONOEFFECTFORUI_CHODOMMIIGB_OFFSET UNITYSDK_OFFSET(0x10D38E70)
-#define MOLEMOLE_MONOEFFECTFORUI_GET_PARTICLESYS_OFFSET UNITYSDK_OFFSET(0x10D38C90)
-#define MOLEMOLE_MONOEFFECTFORUI_GET_RENDERERS_OFFSET UNITYSDK_OFFSET(0x10D38BB0)
-#define MOLEMOLE_MONOEFFECTFORUI_UPDATEALPHA_OFFSET UNITYSDK_OFFSET(0x10D394A0)
-#define MOLEMOLE_MONOEFFECTFORUI_UPDATE_OFFSET UNITYSDK_OFFSET(0x10D38E20)
-#define MOLEMOLE_MONOEFFECTFORUI__CTOR_OFFSET UNITYSDK_OFFSET(0x10D39910)
+#define MOLEMOLE_MONOEFFECTFORUI_AWAKE_OFFSET UNITYSDK_OFFSET(0x12AB69E0)
+#define MOLEMOLE_MONOEFFECTFORUI_BOFFLDHBELN_OFFSET UNITYSDK_OFFSET(0x12AB6AE0)
+#define MOLEMOLE_MONOEFFECTFORUI_GET_PARTICLESYS_OFFSET UNITYSDK_OFFSET(0x12AB6900)
+#define MOLEMOLE_MONOEFFECTFORUI_GET_RENDERERS_OFFSET UNITYSDK_OFFSET(0x12AB6820)
+#define MOLEMOLE_MONOEFFECTFORUI_UPDATEALPHA_OFFSET UNITYSDK_OFFSET(0x12AB7110)
+#define MOLEMOLE_MONOEFFECTFORUI_UPDATE_OFFSET UNITYSDK_OFFSET(0x12AB6A90)
+#define MOLEMOLE_MONOEFFECTFORUI__CTOR_OFFSET UNITYSDK_OFFSET(0x12AB7580)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectForUI_TypeDefinitionIndex = 62257;
+	inline static constexpr unsigned int MonoEffectForUI_TypeDefinitionIndex = 41502;
 
 	class MonoEffectForUI : public ::UnityEngine::MonoBehaviour
 	{
@@ -25,13 +25,13 @@ namespace MoleMole
 		::System::Boolean useAlphaControl; // 0x19
 		::System::Byte _padding0[0x2];
 		::System::Single alpha; // 0x1C
-		::System::Int32 CJMPPONDJLP; // 0x20
-		::System::Int32 CCFEKJKKOPB; // 0x24
-		::System::Single IHABGNDCCEA; // 0x28
+		::System::Int32 GMGBPLLKMAN; // 0x20
+		::System::Int32 FEBJIAGALPH; // 0x24
+		::System::Single DHDCNJIKLJA; // 0x28
 		::System::Byte _padding1[0x4];
-		::UnityEngine::MaterialPropertyBlock* JLFIMLIGEKF; // 0x30
-		::Il2CppArray<::UnityEngine::Renderer*>* MIBMIBAMHDE; // 0x38
-		::Il2CppArray<::UnityEngine::ParticleSystem*>* MHJLEMPAGKO; // 0x40
+		::UnityEngine::MaterialPropertyBlock* HIKHIIBNFKD; // 0x30
+		::Il2CppArray<::UnityEngine::Renderer*>* BHOPMEMLMEI; // 0x38
+		::Il2CppArray<::UnityEngine::ParticleSystem*>* BKJAHGMKHOG; // 0x40
 
 		::System::Void _ctor()
 		{
@@ -63,9 +63,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTFORUI_UPDATEALPHA_OFFSET))(this);
 		}
 
-		::System::Void CHODOMMIIGB()
+		::System::Void BOFFLDHBELN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTFORUI_CHODOMMIIGB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTFORUI_BOFFLDHBELN_OFFSET))(this);
 		}
 	};
 }

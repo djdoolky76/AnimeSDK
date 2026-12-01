@@ -3,7 +3,7 @@
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int DictionaryDisplayOptions_TypeDefinitionIndex = 7399;
+	inline static constexpr unsigned int DictionaryDisplayOptions_TypeDefinitionIndex = 7404;
 
 	enum class DictionaryDisplayOptions : ::System::Int32
 	{

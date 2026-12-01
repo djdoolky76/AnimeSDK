@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int Update_DirectorUpdate_TypeDefinitionIndex = 5602;
+	inline static constexpr unsigned int Update_DirectorUpdate_TypeDefinitionIndex = 5605;
 
 	struct alignas(4) Update_DirectorUpdate
 	{

@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIBallGameMainPageController; }
 
-#define MOLEMOLE_UIBALLGAMEMAINPAGECONTROLLER___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFAD8A0)
-#define MOLEMOLE_UIBALLGAMEMAINPAGECONTROLLER___C__DISPLAYCLASS25_0__ONBALLPITINLEVELTRIGGERNEWBIE_B__0_OFFSET UNITYSDK_OFFSET(0x1EFAD8B0)
+#define MOLEMOLE_UIBALLGAMEMAINPAGECONTROLLER___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x216B54A0)
+#define MOLEMOLE_UIBALLGAMEMAINPAGECONTROLLER___C__DISPLAYCLASS25_0__ONBALLPITINLEVELTRIGGERNEWBIE_B__0_OFFSET UNITYSDK_OFFSET(0x216B54B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameMainPageController___c__DisplayClass25_0_TypeDefinitionIndex = 95141;
+	inline static constexpr unsigned int UIBallGameMainPageController___c__DisplayClass25_0_TypeDefinitionIndex = 98887;
 
 	class UIBallGameMainPageController___c__DisplayClass25_0 : public ::System::Object
 	{

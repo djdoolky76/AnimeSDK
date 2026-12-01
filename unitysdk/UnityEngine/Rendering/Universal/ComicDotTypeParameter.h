@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/ComicDotType.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_COMICDOTTYPEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1591E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_COMICDOTTYPEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C3EB0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ComicDotTypeParameter_TypeDefinitionIndex = 26413;
+	inline static constexpr unsigned int ComicDotTypeParameter_TypeDefinitionIndex = 26965;
 
 	class ComicDotTypeParameter
 	{

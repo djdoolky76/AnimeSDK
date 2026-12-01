@@ -5,13 +5,13 @@ namespace NodeCanvas::BehaviourTrees { class BehaviourTree; }
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_SWITCHBEHAVIOURTREE_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EDCF290)
-#define NODECANVAS_TASKS_ACTIONS_SWITCHBEHAVIOURTREE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EDCF300)
-#define NODECANVAS_TASKS_ACTIONS_SWITCHBEHAVIOURTREE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDCF430)
+#define NODECANVAS_TASKS_ACTIONS_SWITCHBEHAVIOURTREE_GET_INFO_OFFSET UNITYSDK_OFFSET(0x204FC0C0)
+#define NODECANVAS_TASKS_ACTIONS_SWITCHBEHAVIOURTREE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x204FC130)
+#define NODECANVAS_TASKS_ACTIONS_SWITCHBEHAVIOURTREE__CTOR_OFFSET UNITYSDK_OFFSET(0x204FC260)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int SwitchBehaviourTree_TypeDefinitionIndex = 30649;
+	inline static constexpr unsigned int SwitchBehaviourTree_TypeDefinitionIndex = 31759;
 
 	class SwitchBehaviourTree
 	{

@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MonoUITableScrollV2_ScrollParams_SelectAlignType_TypeDefinitionIndex = 40126;
+inline static constexpr unsigned int MonoUITableScrollV2_ScrollParams_SelectAlignType_TypeDefinitionIndex = 41694;
 
 enum class MonoUITableScrollV2_ScrollParams_SelectAlignType : ::System::Int32
 {
-	Start = 4,
 	CustomRange = 3,
-	End = 5,
-	Visible = 1,
-	None = 0,
+	Start = 4,
 	Center = 2,
+	End = 5,
+	None = 0,
+	Visible = 1,
 };

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int IRendererSortingFudge_TypeDefinitionIndex = 5255;
+	inline static constexpr unsigned int IRendererSortingFudge_TypeDefinitionIndex = 5256;
 
 	class IRendererSortingFudge
 	{

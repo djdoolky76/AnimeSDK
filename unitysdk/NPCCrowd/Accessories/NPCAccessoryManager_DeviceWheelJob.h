@@ -7,11 +7,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER_DEVICEWHEELJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x634370)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER_DEVICEWHEELJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6D4EB0)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryManager_DeviceWheelJob_TypeDefinitionIndex = 52996;
+	inline static constexpr unsigned int NPCAccessoryManager_DeviceWheelJob_TypeDefinitionIndex = 60286;
 
 	struct alignas(8) NPCAccessoryManager_DeviceWheelJob
 	{

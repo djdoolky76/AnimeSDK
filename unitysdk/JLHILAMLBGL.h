@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HGLAOCIPGAH_LCGIEHEHFHD.h"
+
+class EEDKBBELBEL;
+class HGLAOCIPGAH;
+class NPMDJLIFFLE;
+namespace MoleMole::Battle { class Entity; }
+
+#define JLHILAMLBGL_COOGBFAIECB_OFFSET UNITYSDK_OFFSET(0x17922BB0)
+#define JLHILAMLBGL_INCCCDJNING_OFFSET UNITYSDK_OFFSET(0x179229A0)
+#define JLHILAMLBGL_OJJJGFLLELB_OFFSET UNITYSDK_OFFSET(0x17922920)
+#define JLHILAMLBGL__CTOR_OFFSET UNITYSDK_OFFSET(0x17922BF0)
+
+inline static constexpr unsigned int JLHILAMLBGL_TypeDefinitionIndex = 60297;
+
+class JLHILAMLBGL
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JLHILAMLBGL__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OJJJGFLLELB(::HGLAOCIPGAH* MFIFOOLBMEB, ::MoleMole::Battle::Entity* AKKLNKEOECJ, ::HGLAOCIPGAH_LCGIEHEHFHD& DCHDJBDAIPN, ::MoleMole::Battle::Entity* MKBNOGBFFMD, ::EEDKBBELBEL* FEDKEGKPIPC)
+	{
+		return ((::System::Void(*)(::PVOID, ::HGLAOCIPGAH*, ::MoleMole::Battle::Entity*, ::HGLAOCIPGAH_LCGIEHEHFHD&, ::MoleMole::Battle::Entity*, ::EEDKBBELBEL*))((::PBYTE)hIl2Cpp + JLHILAMLBGL_OJJJGFLLELB_OFFSET))(this, MFIFOOLBMEB, AKKLNKEOECJ, DCHDJBDAIPN, MKBNOGBFFMD, FEDKEGKPIPC);
+	}
+
+	::System::Void INCCCDJNING(::NPMDJLIFFLE* OFBIHBJCLGD, ::HGLAOCIPGAH* MFIFOOLBMEB, ::System::Single JIFKLPMPILA)
+	{
+		return ((::System::Void(*)(::PVOID, ::NPMDJLIFFLE*, ::HGLAOCIPGAH*, ::System::Single))((::PBYTE)hIl2Cpp + JLHILAMLBGL_INCCCDJNING_OFFSET))(this, OFBIHBJCLGD, MFIFOOLBMEB, JIFKLPMPILA);
+	}
+
+	::System::Void COOGBFAIECB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JLHILAMLBGL_COOGBFAIECB_OFFSET))(this);
+	}
+};

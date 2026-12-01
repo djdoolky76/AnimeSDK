@@ -1,0 +1,44 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FAMHABAOAKA.h"
+#include "unitysdk/FIECHLBILEF.h"
+
+class IDAKIEACBJE;
+class IPEFKBMJPCD;
+
+#define EMFEEGMEHEI_AHLMPHKKKDA_OFFSET UNITYSDK_OFFSET(0x1621A790)
+#define EMFEEGMEHEI_BKEPPFPPMAK_OFFSET UNITYSDK_OFFSET(0x1621A7B0)
+#define EMFEEGMEHEI_LBDCAHAANIJ_OFFSET UNITYSDK_OFFSET(0x1621A780)
+#define EMFEEGMEHEI_PBICAPMPJIA_OFFSET UNITYSDK_OFFSET(0x1621AAC0)
+#define EMFEEGMEHEI__CTOR_OFFSET UNITYSDK_OFFSET(0x1621A7A0)
+
+inline static constexpr unsigned int EMFEEGMEHEI_TypeDefinitionIndex = 66068;
+
+class EMFEEGMEHEI : public ::FIECHLBILEF
+{
+public:
+	::System::Void _ctor(::IDAKIEACBJE* KLFOMICBCJC)
+	{
+		return ((::System::Void(*)(::PVOID, ::IDAKIEACBJE*))((::PBYTE)hIl2Cpp + EMFEEGMEHEI__CTOR_OFFSET))(this, KLFOMICBCJC);
+	}
+
+	::FAMHABAOAKA LBDCAHAANIJ()
+	{
+		return ((::FAMHABAOAKA(*)(::PVOID))((::PBYTE)hIl2Cpp + EMFEEGMEHEI_LBDCAHAANIJ_OFFSET))(this);
+	}
+
+	::System::Int32 AHLMPHKKKDA()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + EMFEEGMEHEI_AHLMPHKKKDA_OFFSET))(this);
+	}
+
+	::System::Void BKEPPFPPMAK(::System::Int32 NIEIPEBHNHB, ::System::Int32 CPGCABNKJOD)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + EMFEEGMEHEI_BKEPPFPPMAK_OFFSET))(this, NIEIPEBHNHB, CPGCABNKJOD);
+	}
+
+	::System::Int32 PBICAPMPJIA(::IPEFKBMJPCD* FAKOBNJCFFK)
+	{
+		return ((::System::Int32(*)(::PVOID, ::IPEFKBMJPCD*))((::PBYTE)hIl2Cpp + EMFEEGMEHEI_PBICAPMPJIA_OFFSET))(this, FAKOBNJCFFK);
+	}
+};

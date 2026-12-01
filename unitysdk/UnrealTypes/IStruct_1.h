@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int IStruct_1_TypeDefinitionIndex = 27724;
+	inline static constexpr unsigned int IStruct_1_TypeDefinitionIndex = 28618;
 
 	template <typename T>
 	class IStruct_1

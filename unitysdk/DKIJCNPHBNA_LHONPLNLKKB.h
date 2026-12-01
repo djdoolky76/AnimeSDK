@@ -1,0 +1,76 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class DKIJCNPHBNA;
+class DKIJCNPHBNA_NNJNNCKDPEK;
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+
+#define DKIJCNPHBNA_LHONPLNLKKB_HHBLAFINICP_OFFSET UNITYSDK_OFFSET(0x17073F60)
+#define DKIJCNPHBNA_LHONPLNLKKB_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x17073F70)
+#define DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_MOLEMOLE_AUDIO_AUDIOMUSICMODULE_MUSICEVENTSTATE__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x17074170)
+#define DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_MOLEMOLE_AUDIO_AUDIOMUSICMODULE_MUSICEVENTSTATE__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x17074100)
+#define DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x170741F0)
+#define DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x17074160)
+#define DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x17074110)
+#define DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17073F40)
+#define DKIJCNPHBNA_LHONPLNLKKB__CTOR_OFFSET UNITYSDK_OFFSET(0x17073F20)
+
+inline static constexpr unsigned int DKIJCNPHBNA_LHONPLNLKKB_TypeDefinitionIndex = 82297;
+
+class DKIJCNPHBNA_LHONPLNLKKB : public ::System::Object
+{
+public:
+	::System::Object* OOLEGOBOPHC; // 0x10
+	::System::Byte _padding0[0x20];
+	::DKIJCNPHBNA* FNBOEMNMCMG; // 0x38
+	::DKIJCNPHBNA_NNJNNCKDPEK* JDGPOCBBICN; // 0x40
+	::System::Int32 KDJCFDLEBCI; // 0x48
+	::System::Int32 MKKFGKAKCJO; // 0x4C
+
+	::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + DKIJCNPHBNA_LHONPLNLKKB__CTOR_OFFSET))(this, MKKFGKAKCJO);
+	}
+
+	::System::Void System_IDisposable_Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean MoveNext()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + DKIJCNPHBNA_LHONPLNLKKB_MOVENEXT_OFFSET))(this);
+	}
+
+	::DKIJCNPHBNA_NNJNNCKDPEK* System_Collections_Generic_IEnumerator_MoleMole_Audio_AudioMusicModule_MusicEventState__get_Current()
+	{
+		return ((::DKIJCNPHBNA_NNJNNCKDPEK*(*)(::PVOID))((::PBYTE)hIl2Cpp + DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_MOLEMOLE_AUDIO_AUDIOMUSICMODULE_MUSICEVENTSTATE__GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Void System_Collections_IEnumerator_Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_IEnumerator_get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::IEnumerator_1<::System::Object*>* System_Collections_Generic_IEnumerable_MoleMole_Audio_AudioMusicModule_MusicEventState__GetEnumerator()
+	{
+		return ((::System::Collections::Generic::IEnumerator_1<::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_MOLEMOLE_AUDIO_AUDIOMUSICMODULE_MUSICEVENTSTATE__GETENUMERATOR_OFFSET))(this);
+	}
+
+	::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+	{
+		return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + DKIJCNPHBNA_LHONPLNLKKB_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+	}
+
+	::System::Void HHBLAFINICP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DKIJCNPHBNA_LHONPLNLKKB_HHBLAFINICP_OFFSET))(this);
+	}
+};

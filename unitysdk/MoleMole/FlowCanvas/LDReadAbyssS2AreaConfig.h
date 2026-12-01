@@ -3,12 +3,12 @@
 
 namespace MoleMole::FlatBuffers::Config { class AbyssS2AreaConfigTemplate; }
 
-#define MOLEMOLE_FLOWCANVAS_LDREADABYSSS2AREACONFIG_INVOKE_OFFSET UNITYSDK_OFFSET(0x1A7BB370)
-#define MOLEMOLE_FLOWCANVAS_LDREADABYSSS2AREACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7BB4A0)
+#define MOLEMOLE_FLOWCANVAS_LDREADABYSSS2AREACONFIG_INVOKE_OFFSET UNITYSDK_OFFSET(0x152D4170)
+#define MOLEMOLE_FLOWCANVAS_LDREADABYSSS2AREACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x152D42A0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int LDReadAbyssS2AreaConfig_TypeDefinitionIndex = 71973;
+	inline static constexpr unsigned int LDReadAbyssS2AreaConfig_TypeDefinitionIndex = 72049;
 
 	class LDReadAbyssS2AreaConfig
 	{

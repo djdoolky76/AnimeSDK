@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CJIEIHEDMME;
+class EHKAKHCIPKA;
 
-#define MOLEMOLE_UIZENKOVZEROMARKETREWARDCOMPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1671D650)
+#define MOLEMOLE_UIZENKOVZEROMARKETREWARDCOMPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14FBAC30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovZeroMarketRewardCompContext_TypeDefinitionIndex = 69693;
+	inline static constexpr unsigned int UIZenkovZeroMarketRewardCompContext_TypeDefinitionIndex = 66545;
 
 	class UIZenkovZeroMarketRewardCompContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CJIEIHEDMME* activityData; // 0x28
+		::EHKAKHCIPKA* activityData; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::TextCore::LowLevel
 {
-	inline static constexpr unsigned int FontFeatureLookupFlags_TypeDefinitionIndex = 32591;
+	inline static constexpr unsigned int FontFeatureLookupFlags_TypeDefinitionIndex = 33499;
 
 	enum class FontFeatureLookupFlags : ::System::Int32
 	{

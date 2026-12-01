@@ -6,24 +6,24 @@
 namespace DG::Tweening { class Sequence; }
 namespace UnityEngine { class Rigidbody; }
 
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS34_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFC49A0)
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS34_0__DOJUMP_B__0_OFFSET UNITYSDK_OFFSET(0x1FFC49B0)
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS34_0__DOJUMP_B__1_OFFSET UNITYSDK_OFFSET(0x1FFC4A00)
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS34_0__DOJUMP_B__2_OFFSET UNITYSDK_OFFSET(0x1FFC4BB0)
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS34_0__DOJUMP_B__3_OFFSET UNITYSDK_OFFSET(0x1FFC4C00)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS34_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2173EDA0)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS34_0__DOJUMP_B__0_OFFSET UNITYSDK_OFFSET(0x2173EDB0)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS34_0__DOJUMP_B__1_OFFSET UNITYSDK_OFFSET(0x2173EE00)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS34_0__DOJUMP_B__2_OFFSET UNITYSDK_OFFSET(0x2173EFB0)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS34_0__DOJUMP_B__3_OFFSET UNITYSDK_OFFSET(0x2173F000)
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int ShortcutExtensions___c__DisplayClass34_0_TypeDefinitionIndex = 27928;
+	inline static constexpr unsigned int ShortcutExtensions___c__DisplayClass34_0_TypeDefinitionIndex = 28824;
 
 	class ShortcutExtensions___c__DisplayClass34_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::Rigidbody* target; // 0x10
-		::DG::Tweening::Sequence* s; // 0x18
-		::UnityEngine::Vector3 endValue; // 0x20
-		::System::Single offsetY; // 0x2C
-		::System::Single startPosY; // 0x30
+		::DG::Tweening::Sequence* s; // 0x10
+		::UnityEngine::Rigidbody* target; // 0x18
+		::System::Single startPosY; // 0x20
+		::UnityEngine::Vector3 endValue; // 0x24
+		::System::Single offsetY; // 0x30
 		::System::Boolean offsetYSet; // 0x34
 
 		::System::Void _ctor()

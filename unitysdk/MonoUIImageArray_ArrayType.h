@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MonoUIImageArray_ArrayType_TypeDefinitionIndex = 57858;
+inline static constexpr unsigned int MonoUIImageArray_ArrayType_TypeDefinitionIndex = 85754;
 
 enum class MonoUIImageArray_ArrayType : ::System::Int32
 {
-	Edge = 0,
 	Circle = 1,
+	Edge = 0,
 };

@@ -6,25 +6,25 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine::Rendering::Universal { class FlagWindController; }
 namespace UnityEngine::Rendering::Universal { class SingleWeatherConfigWind; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_FLAGWINDMANAGER_ADDWINDPROXY_OFFSET UNITYSDK_OFFSET(0x1E1594E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FLAGWINDMANAGER_APPLYWIND_OFFSET UNITYSDK_OFFSET(0x1E1599C0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FLAGWINDMANAGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1E159320)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FLAGWINDMANAGER_REMOVEWINDPROXY_OFFSET UNITYSDK_OFFSET(0x1E1597E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FLAGWINDMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E159450)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FLAGWINDMANAGER_ADDWINDPROXY_OFFSET UNITYSDK_OFFSET(0x1F6C41B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FLAGWINDMANAGER_APPLYWIND_OFFSET UNITYSDK_OFFSET(0x1F6C4690)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FLAGWINDMANAGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1F6C3FF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FLAGWINDMANAGER_REMOVEWINDPROXY_OFFSET UNITYSDK_OFFSET(0x1F6C44B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FLAGWINDMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C4120)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int FlagWindManager_TypeDefinitionIndex = 26923;
+	inline static constexpr unsigned int FlagWindManager_TypeDefinitionIndex = 28038;
 
 	class FlagWindManager : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Rendering::Universal::FlagWindManager** StaticGet__instance()
 		{
-			return (::UnityEngine::Rendering::Universal::FlagWindManager**)Il2CppClass::FromTypeDefinitionIndex(FlagWindManager_TypeDefinitionIndex)->GetStaticField(0x23E10);
+			return (::UnityEngine::Rendering::Universal::FlagWindManager**)Il2CppClass::FromTypeDefinitionIndex(FlagWindManager_TypeDefinitionIndex)->GetStaticField(0x25170);
 		}
-		::UnityEngine::Rendering::Universal::SingleWeatherConfigWind* m_CurrentWindConfig; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Rendering::Universal::FlagWindController*>* windProxySet; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Rendering::Universal::FlagWindController*>* windProxySet; // 0x10
+		::UnityEngine::Rendering::Universal::SingleWeatherConfigWind* m_CurrentWindConfig; // 0x18
 		::System::Single preFixedTime; // 0x20
 
 		::System::Void _ctor()

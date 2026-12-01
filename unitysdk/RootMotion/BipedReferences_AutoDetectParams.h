@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define ROOTMOTION_BIPEDREFERENCES_AUTODETECTPARAMS_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1F25DEE0)
-#define ROOTMOTION_BIPEDREFERENCES_AUTODETECTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x43DB60)
+#define ROOTMOTION_BIPEDREFERENCES_AUTODETECTPARAMS_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x20961B10)
+#define ROOTMOTION_BIPEDREFERENCES_AUTODETECTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x416D30)
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int BipedReferences_AutoDetectParams_TypeDefinitionIndex = 36879;
+	inline static constexpr unsigned int BipedReferences_AutoDetectParams_TypeDefinitionIndex = 37767;
 
 	struct alignas(4) BipedReferences_AutoDetectParams
 	{

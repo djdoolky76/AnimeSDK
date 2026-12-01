@@ -7,11 +7,11 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Sprite; }
 
-#define MOLEMOLE_UIHADALZONE_LAYERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18C61540)
+#define MOLEMOLE_UIHADALZONE_LAYERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18572CA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHadalZone_LayerConfig_TypeDefinitionIndex = 82593;
+	inline static constexpr unsigned int UIHadalZone_LayerConfig_TypeDefinitionIndex = 48440;
 
 	class UIHadalZone_LayerConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

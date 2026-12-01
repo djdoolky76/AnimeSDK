@@ -5,7 +5,7 @@
 
 namespace ObservableCollections::Internal
 {
-	inline static constexpr unsigned int CloneCollectionWrapper_1_TypeDefinitionIndex = 28175;
+	inline static constexpr unsigned int CloneCollectionWrapper_1_TypeDefinitionIndex = 29143;
 
 	template <typename T>
 	struct alignas(8) CloneCollectionWrapper_1

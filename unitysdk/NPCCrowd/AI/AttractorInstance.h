@@ -9,12 +9,12 @@
 namespace NPCCrowd::AI { class AttractorTemplate; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPCCROWD_AI_ATTRACTORINSTANCE_GETREALDEFINITION_OFFSET UNITYSDK_OFFSET(0x106904D0)
-#define NPCCROWD_AI_ATTRACTORINSTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x106906D0)
+#define NPCCROWD_AI_ATTRACTORINSTANCE_GETREALDEFINITION_OFFSET UNITYSDK_OFFSET(0x117ECA00)
+#define NPCCROWD_AI_ATTRACTORINSTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x117ECC10)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AttractorInstance_TypeDefinitionIndex = 47681;
+	inline static constexpr unsigned int AttractorInstance_TypeDefinitionIndex = 70012;
 
 	class AttractorInstance : public ::System::Object
 	{
@@ -22,8 +22,8 @@ namespace NPCCrowd::AI
 		::System::Int32 instanceId; // 0x10
 		::System::Int32 viewObjectId; // 0x14
 		::NPCCrowd::AI::AttractorTemplateRefItem templateRefItem; // 0x18
-		::UnityEngine::Vector3 position; // 0xA0
-		::UnityEngine::Quaternion rotation; // 0xAC
+		::UnityEngine::Vector3 position; // 0x98
+		::UnityEngine::Quaternion rotation; // 0xA4
 
 		::System::Void _ctor()
 		{

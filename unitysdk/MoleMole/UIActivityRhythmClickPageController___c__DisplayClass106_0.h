@@ -6,13 +6,13 @@ namespace MoleMole { class UIActivityRhythmClickPageController; }
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14BFF4C0)
-#define MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__PLAYBANGBOOEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0x14BFF4D0)
-#define MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__PLAYBANGBOOEFFECT_B__1_OFFSET UNITYSDK_OFFSET(0x14BFF570)
+#define MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CCAB670)
+#define MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__PLAYREACHRANKEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0x1CCAB680)
+#define MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__PLAYREACHRANKEFFECT_B__1_OFFSET UNITYSDK_OFFSET(0x1CCAB720)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityRhythmClickPageController___c__DisplayClass106_0_TypeDefinitionIndex = 87897;
+	inline static constexpr unsigned int UIActivityRhythmClickPageController___c__DisplayClass106_0_TypeDefinitionIndex = 68546;
 
 	class UIActivityRhythmClickPageController___c__DisplayClass106_0 : public ::System::Object
 	{
@@ -25,14 +25,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _PlayBangbooEffect_b__0(::MoleMole::Battle::Entity* effEntity)
+		::System::Void _PlayReachRankEffect_b__0(::MoleMole::Battle::Entity* effEntity)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__PLAYBANGBOOEFFECT_B__0_OFFSET))(this, effEntity);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__PLAYREACHRANKEFFECT_B__0_OFFSET))(this, effEntity);
 		}
 
-		::System::Void _PlayBangbooEffect_b__1(::MoleMole::Battle::Entity* effEntity)
+		::System::Void _PlayReachRankEffect_b__1(::MoleMole::Battle::Entity* effEntity)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__PLAYBANGBOOEFFECT_B__1_OFFSET))(this, effEntity);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYRHYTHMCLICKPAGECONTROLLER___C__DISPLAYCLASS106_0__PLAYREACHRANKEFFECT_B__1_OFFSET))(this, effEntity);
 		}
 	};
 }

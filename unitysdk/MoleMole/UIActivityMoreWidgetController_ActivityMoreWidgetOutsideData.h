@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/KHOGENJCAEJ.h"
+#include "unitysdk/FHPLPHNPCEA.h"
 
-#define MOLEMOLE_UIACTIVITYMOREWIDGETCONTROLLER_ACTIVITYMOREWIDGETOUTSIDEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A20EDB0)
+#define MOLEMOLE_UIACTIVITYMOREWIDGETCONTROLLER_ACTIVITYMOREWIDGETOUTSIDEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5F9B00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityMoreWidgetController_ActivityMoreWidgetOutsideData_TypeDefinitionIndex = 84124;
+	inline static constexpr unsigned int UIActivityMoreWidgetController_ActivityMoreWidgetOutsideData_TypeDefinitionIndex = 61433;
 
-	class UIActivityMoreWidgetController_ActivityMoreWidgetOutsideData : public ::KHOGENJCAEJ
+	class UIActivityMoreWidgetController_ActivityMoreWidgetOutsideData : public ::FHPLPHNPCEA
 	{
 	public:
 		::System::Int32 RoleIndex; // 0x10

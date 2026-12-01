@@ -6,27 +6,27 @@
 namespace DG::Tweening { class Sequence; }
 namespace UnityEngine { class Rigidbody2D; }
 
-#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20043210)
-#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__DOJUMP_B__0_OFFSET UNITYSDK_OFFSET(0x20043660)
-#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__DOJUMP_B__1_OFFSET UNITYSDK_OFFSET(0x200436A0)
-#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__DOJUMP_B__2_OFFSET UNITYSDK_OFFSET(0x200436D0)
-#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__DOJUMP_B__3_OFFSET UNITYSDK_OFFSET(0x20043830)
-#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__DOJUMP_B__4_OFFSET UNITYSDK_OFFSET(0x20043870)
+#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x217BC880)
+#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__DOJUMP_B__0_OFFSET UNITYSDK_OFFSET(0x217BCCC0)
+#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__DOJUMP_B__1_OFFSET UNITYSDK_OFFSET(0x217BCD00)
+#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__DOJUMP_B__2_OFFSET UNITYSDK_OFFSET(0x217BCD30)
+#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__DOJUMP_B__3_OFFSET UNITYSDK_OFFSET(0x217BCE90)
+#define DG_TWEENING_SHORTCUTEXTENSIONS43___C__DISPLAYCLASS9_0__DOJUMP_B__4_OFFSET UNITYSDK_OFFSET(0x217BCED0)
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int ShortcutExtensions43___c__DisplayClass9_0_TypeDefinitionIndex = 34635;
+	inline static constexpr unsigned int ShortcutExtensions43___c__DisplayClass9_0_TypeDefinitionIndex = 35543;
 
 	class ShortcutExtensions43___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
 		::UnityEngine::Rigidbody2D* target; // 0x10
 		::DG::Tweening::Sequence* s; // 0x18
-		::System::Single offsetY; // 0x20
-		::UnityEngine::Vector2 endValue; // 0x24
-		::System::Boolean offsetYSet; // 0x2C
+		::System::Boolean offsetYSet; // 0x20
 		::System::Byte _padding0[0x3];
-		::System::Single startPosY; // 0x30
+		::System::Single offsetY; // 0x24
+		::System::Single startPosY; // 0x28
+		::UnityEngine::Vector2 endValue; // 0x2C
 
 		::System::Void _ctor()
 		{

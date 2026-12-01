@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIBallGameOptionsDialogPopWindowController; }
 
-#define MOLEMOLE_UIBALLGAMEOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EECA450)
-#define MOLEMOLE_UIBALLGAMEOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_0__ONUIINIT_B__4_OFFSET UNITYSDK_OFFSET(0x1EECA460)
+#define MOLEMOLE_UIBALLGAMEOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x214038A0)
+#define MOLEMOLE_UIBALLGAMEOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_0__ONUIINIT_B__4_OFFSET UNITYSDK_OFFSET(0x214038B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameOptionsDialogPopWindowController___c__DisplayClass13_0_TypeDefinitionIndex = 94922;
+	inline static constexpr unsigned int UIBallGameOptionsDialogPopWindowController___c__DisplayClass13_0_TypeDefinitionIndex = 98967;
 
 	class UIBallGameOptionsDialogPopWindowController___c__DisplayClass13_0 : public ::System::Object
 	{

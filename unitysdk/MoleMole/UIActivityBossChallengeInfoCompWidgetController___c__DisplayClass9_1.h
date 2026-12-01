@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CALIGLPABNP;
+class IEAIGMHOHFH;
 
-#define MOLEMOLE_UIACTIVITYBOSSCHALLENGEINFOCOMPWIDGETCONTROLLER___C__DISPLAYCLASS9_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A11D6A0)
-#define MOLEMOLE_UIACTIVITYBOSSCHALLENGEINFOCOMPWIDGETCONTROLLER___C__DISPLAYCLASS9_1__REFRESHBOSSINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1A11D6B0)
+#define MOLEMOLE_UIACTIVITYBOSSCHALLENGEINFOCOMPWIDGETCONTROLLER___C__DISPLAYCLASS9_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1B1639C0)
+#define MOLEMOLE_UIACTIVITYBOSSCHALLENGEINFOCOMPWIDGETCONTROLLER___C__DISPLAYCLASS9_1__REFRESHBOSSINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1B1639D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBossChallengeInfoCompWidgetController___c__DisplayClass9_1_TypeDefinitionIndex = 48448;
+	inline static constexpr unsigned int UIActivityBossChallengeInfoCompWidgetController___c__DisplayClass9_1_TypeDefinitionIndex = 49973;
 
 	template <typename T>
 	class UIActivityBossChallengeInfoCompWidgetController___c__DisplayClass9_1 : public ::System::Object
 	{
 	public:
 		::System::Object* CS___8__locals1; // 0x10
-		::CALIGLPABNP* cardMonster; // 0x18
+		::IEAIGMHOHFH* cardMonster; // 0x18
 
 		::System::Void _ctor()
 		{

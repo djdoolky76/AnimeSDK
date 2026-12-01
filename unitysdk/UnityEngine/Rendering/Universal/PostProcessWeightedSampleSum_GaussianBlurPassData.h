@@ -1,6 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/Experimental/Rendering/GraphicsFormat.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/PP_Quality.h"
 #include "unitysdk/UnityEngine/Rendering/RenderTargetIdentifier.h"
 #include "unitysdk/UnityEngine/Vector2.h"
@@ -9,7 +10,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int PostProcessWeightedSampleSum_GaussianBlurPassData_TypeDefinitionIndex = 26442;
+	inline static constexpr unsigned int PostProcessWeightedSampleSum_GaussianBlurPassData_TypeDefinitionIndex = 27999;
 
 	struct alignas(4) PostProcessWeightedSampleSum_GaussianBlurPassData
 	{
@@ -23,5 +24,6 @@ namespace UnityEngine::Rendering::Universal
 		::UnityEngine::Vector4 tintColor; // 0x98
 		::UnityEngine::Vector2 CrossCenterWeight; // 0xA8
 		::UnityEngine::Rendering::Universal::PP_Quality sampleQuality; // 0xB0
+		::UnityEngine::Experimental::Rendering::GraphicsFormat intermediateFormat; // 0xB4
 	};
 }

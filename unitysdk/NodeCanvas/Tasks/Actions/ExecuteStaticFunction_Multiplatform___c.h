@@ -5,24 +5,24 @@
 namespace NodeCanvas::Framework::Internal { class BBObjectParameter; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define NODECANVAS_TASKS_ACTIONS_EXECUTESTATICFUNCTION_MULTIPLATFORM___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D490280)
-#define NODECANVAS_TASKS_ACTIONS_EXECUTESTATICFUNCTION_MULTIPLATFORM___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4902C0)
-#define NODECANVAS_TASKS_ACTIONS_EXECUTESTATICFUNCTION_MULTIPLATFORM___C__ONEXECUTE_B__9_0_OFFSET UNITYSDK_OFFSET(0x1D4902D0)
+#define NODECANVAS_TASKS_ACTIONS_EXECUTESTATICFUNCTION_MULTIPLATFORM___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4D91A0)
+#define NODECANVAS_TASKS_ACTIONS_EXECUTESTATICFUNCTION_MULTIPLATFORM___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D91E0)
+#define NODECANVAS_TASKS_ACTIONS_EXECUTESTATICFUNCTION_MULTIPLATFORM___C__ONEXECUTE_B__9_0_OFFSET UNITYSDK_OFFSET(0x1F4D91F0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int ExecuteStaticFunction_Multiplatform___c_TypeDefinitionIndex = 30129;
+	inline static constexpr unsigned int ExecuteStaticFunction_Multiplatform___c_TypeDefinitionIndex = 31769;
 
 	class ExecuteStaticFunction_Multiplatform___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::NodeCanvas::Framework::Internal::BBObjectParameter*, ::System::Object*>** StaticGet___9__9_0()
 		{
-			return (::System::Func_2<::NodeCanvas::Framework::Internal::BBObjectParameter*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ExecuteStaticFunction_Multiplatform___c_TypeDefinitionIndex)->GetStaticField(0x264B0);
+			return (::System::Func_2<::NodeCanvas::Framework::Internal::BBObjectParameter*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ExecuteStaticFunction_Multiplatform___c_TypeDefinitionIndex)->GetStaticField(0x277B0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ExecuteStaticFunction_Multiplatform___c_TypeDefinitionIndex)->GetStaticField(0x264B8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ExecuteStaticFunction_Multiplatform___c_TypeDefinitionIndex)->GetStaticField(0x277B8);
 		}
 
 		static ::System::Void _cctor()

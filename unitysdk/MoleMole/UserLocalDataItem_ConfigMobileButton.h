@@ -4,12 +4,12 @@
 #include "unitysdk/MoleMole/ConfigUICommon_Input_PositionType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_USERLOCALDATAITEM_CONFIGMOBILEBUTTON_DGNAAPGKIPL_OFFSET UNITYSDK_OFFSET(0x170DCA80)
-#define MOLEMOLE_USERLOCALDATAITEM_CONFIGMOBILEBUTTON__CTOR_OFFSET UNITYSDK_OFFSET(0x170DCA70)
+#define MOLEMOLE_USERLOCALDATAITEM_CONFIGMOBILEBUTTON_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0x193A97C0)
+#define MOLEMOLE_USERLOCALDATAITEM_CONFIGMOBILEBUTTON__CTOR_OFFSET UNITYSDK_OFFSET(0x193A97B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UserLocalDataItem_ConfigMobileButton_TypeDefinitionIndex = 89796;
+	inline static constexpr unsigned int UserLocalDataItem_ConfigMobileButton_TypeDefinitionIndex = 46283;
 
 	class UserLocalDataItem_ConfigMobileButton : public ::System::Object
 	{
@@ -25,9 +25,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_CONFIGMOBILEBUTTON__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::UserLocalDataItem_ConfigMobileButton* DGNAAPGKIPL()
+		::MoleMole::UserLocalDataItem_ConfigMobileButton* DFKGBHLNJNB()
 		{
-			return ((::MoleMole::UserLocalDataItem_ConfigMobileButton*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_CONFIGMOBILEBUTTON_DGNAAPGKIPL_OFFSET))(this);
+			return ((::MoleMole::UserLocalDataItem_ConfigMobileButton*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_USERLOCALDATAITEM_CONFIGMOBILEBUTTON_DFKGBHLNJNB_OFFSET))(this);
 		}
 	};
 }

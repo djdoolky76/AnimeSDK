@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Config/ConfigSubSystemSettingBase.h"
 #include "unitysdk/MoleMole/ESystemSettingType.h"
 
-#define MOLEMOLE_CONFIG_CONFIGCLOUDGRAPHICSETTING_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x131DF870)
-#define MOLEMOLE_CONFIG_CONFIGCLOUDGRAPHICSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x131DF880)
+#define MOLEMOLE_CONFIG_CONFIGCLOUDGRAPHICSETTING_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x1452BCE0)
+#define MOLEMOLE_CONFIG_CONFIGCLOUDGRAPHICSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1452BCF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCloudGraphicSetting_TypeDefinitionIndex = 85208;
+	inline static constexpr unsigned int ConfigCloudGraphicSetting_TypeDefinitionIndex = 96441;
 
 	class ConfigCloudGraphicSetting : public ::MoleMole::Config::ConfigSubSystemSettingBase
 	{

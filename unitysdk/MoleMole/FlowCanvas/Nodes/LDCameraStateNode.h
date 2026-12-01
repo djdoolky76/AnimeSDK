@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCAMERASTATENODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x12B339B0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCAMERASTATENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x12B33D80)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCAMERASTATENODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x14EE2FF0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCAMERASTATENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x14EE33C0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDCameraStateNode_TypeDefinitionIndex = 47986;
+	inline static constexpr unsigned int LDCameraStateNode_TypeDefinitionIndex = 52610;
 
 	class LDCameraStateNode
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int FocusCameraTargetPolicy_TypeDefinitionIndex = 90828;
+	inline static constexpr unsigned int FocusCameraTargetPolicy_TypeDefinitionIndex = 50105;
 
 	enum class FocusCameraTargetPolicy : ::System::Int32
 	{

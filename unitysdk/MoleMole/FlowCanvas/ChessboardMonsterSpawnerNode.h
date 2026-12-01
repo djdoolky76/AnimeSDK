@@ -4,7 +4,7 @@
 #include "unitysdk/MoleMole/HollowChessboard/HollowCell.h"
 #include "unitysdk/FlowCanvas/Flow.h"
 
-class ECFFPHMHOBO;
+class KOFMOOLDJDC;
 namespace FlowCanvas { class FlowInput; }
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
@@ -12,58 +12,59 @@ namespace FlowCanvas { template <typename T> class ValueOutput_1; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_ADVANCEINTERNAL_OFFSET UNITYSDK_OFFSET(0x12B2FF30)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_ADVANCE_OFFSET UNITYSDK_OFFSET(0x12B2FD20)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_PAUSE_OFFSET UNITYSDK_OFFSET(0x12B2FC40)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x12B2F170)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_RESUME_OFFSET UNITYSDK_OFFSET(0x12B2FCB0)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_START_OFFSET UNITYSDK_OFFSET(0x12B2F600)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x12B303A0)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_0_OFFSET UNITYSDK_OFFSET(0x12B303E0)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_1_OFFSET UNITYSDK_OFFSET(0x12B30410)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_2_OFFSET UNITYSDK_OFFSET(0x12B304A0)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_3_OFFSET UNITYSDK_OFFSET(0x12B30530)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_4_OFFSET UNITYSDK_OFFSET(0x12B30540)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_5_OFFSET UNITYSDK_OFFSET(0x12B30550)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_6_OFFSET UNITYSDK_OFFSET(0x12B30620)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_7_OFFSET UNITYSDK_OFFSET(0x12B30630)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_8_OFFSET UNITYSDK_OFFSET(0x12B30640)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_ADVANCEINTERNAL_OFFSET UNITYSDK_OFFSET(0x14EDF570)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_ADVANCE_OFFSET UNITYSDK_OFFSET(0x14EDF360)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_PAUSE_OFFSET UNITYSDK_OFFSET(0x14EDF280)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x14EDE7B0)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_RESUME_OFFSET UNITYSDK_OFFSET(0x14EDF2F0)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE_START_OFFSET UNITYSDK_OFFSET(0x14EDEC40)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x14EDF9E0)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_0_OFFSET UNITYSDK_OFFSET(0x14EDFA20)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_1_OFFSET UNITYSDK_OFFSET(0x14EDFA50)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_2_OFFSET UNITYSDK_OFFSET(0x14EDFAE0)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_3_OFFSET UNITYSDK_OFFSET(0x14EDFB70)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_4_OFFSET UNITYSDK_OFFSET(0x14EDFB80)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_5_OFFSET UNITYSDK_OFFSET(0x14EDFB90)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_6_OFFSET UNITYSDK_OFFSET(0x14EDFC60)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_7_OFFSET UNITYSDK_OFFSET(0x14EDFC70)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDMONSTERSPAWNERNODE__REGISTERPORTS_B__0_8_OFFSET UNITYSDK_OFFSET(0x14EDFC80)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessboardMonsterSpawnerNode_TypeDefinitionIndex = 46983;
+	inline static constexpr unsigned int ChessboardMonsterSpawnerNode_TypeDefinitionIndex = 75416;
 
 	class ChessboardMonsterSpawnerNode : public ::FlowCanvas::FlowNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Int32>* _feverGroupId; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>*>* _cellMap; // 0xB0
-		::FlowCanvas::FlowOutput* _update; // 0xB8
-		::FlowCanvas::ValueInput_1<::System::String*>* _groupIndex; // 0xC0
-		::System::Collections::Generic::List_1<::System::UInt32>* cacheSpawnerEntityList; // 0xC8
-		::ECFFPHMHOBO* _hoverSpawner; // 0xD0
-		::FlowCanvas::FlowOutput* _then; // 0xD8
-		::FlowCanvas::FlowInput* _start; // 0xE0
-		::FlowCanvas::ValueOutput_1<::System::Collections::Generic::List_1<::System::Int32>*>* _TokenList; // 0xE8
-		::System::Collections::Generic::List_1<::System::Int32>* _tokenList; // 0xF0
-		::System::String* _spawnSignalValue; // 0xF8
-		::FlowCanvas::FlowOutput* _finish; // 0x100
-		::FlowCanvas::ValueOutput_1<::System::Collections::Generic::List_1<::System::UInt32>*>* _spawnerEntityList; // 0x108
-		::FlowCanvas::ValueOutput_1<::System::Int32>* _curFrame; // 0x110
-		::FlowCanvas::ValueOutput_1<::System::String*>* _spawnSignal; // 0x118
-		::FlowCanvas::FlowInput* _pause; // 0x120
-		::FlowCanvas::ValueInput_1<::System::Boolean>* _hever; // 0x128
-		::FlowCanvas::FlowInput* _resume; // 0x130
-		::FlowCanvas::ValueOutput_1<::System::Int32>* _totalFrame; // 0x138
-		::ECFFPHMHOBO* _spawner; // 0x140
-		::FlowCanvas::ValueInput_1<::System::Int32>* _peedRatio; // 0x148
-		::FlowCanvas::FlowInput* _advance; // 0x150
-		::FlowCanvas::ValueInput_1<::System::Int32>* _groupId; // 0x158
+		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>*>* _cellMap; // 0xA8
+		::FlowCanvas::ValueOutput_1<::System::Int32>* _totalFrame; // 0xB0
+		::System::Collections::Generic::List_1<::System::Int32>* _tokenList; // 0xB8
+		::FlowCanvas::FlowInput* _advance; // 0xC0
+		::FlowCanvas::FlowOutput* _update; // 0xC8
+		::FlowCanvas::ValueOutput_1<::System::String*>* _spawnSignal; // 0xD0
+		::FlowCanvas::FlowInput* _pause; // 0xD8
+		::FlowCanvas::ValueInput_1<::System::Int32>* _feverGroupId; // 0xE0
+		::FlowCanvas::FlowOutput* _then; // 0xE8
+		::FlowCanvas::FlowInput* _start; // 0xF0
+		::System::Collections::Generic::List_1<::System::UInt32>* cacheSpawnerEntityList; // 0xF8
+		::FlowCanvas::ValueOutput_1<::System::Int32>* _curFrame; // 0x100
+		::FlowCanvas::ValueInput_1<::System::Int32>* _groupId; // 0x108
+		::FlowCanvas::FlowInput* _resume; // 0x110
+		::KOFMOOLDJDC* _spawner; // 0x118
+		::FlowCanvas::ValueInput_1<::System::Int32>* _peedRatio; // 0x120
+		::KOFMOOLDJDC* _hoverSpawner; // 0x128
+		::FlowCanvas::FlowOutput* _finish; // 0x130
+		::FlowCanvas::ValueOutput_1<::System::Collections::Generic::List_1<::System::UInt32>*>* _spawnerEntityList; // 0x138
+		::FlowCanvas::ValueOutput_1<::System::Collections::Generic::List_1<::System::Int32>*>* _TokenList; // 0x140
+		::System::String* _spawnSignalValue; // 0x148
+		::FlowCanvas::ValueInput_1<::System::String*>* _groupIndex; // 0x150
+		::FlowCanvas::ValueInput_1<::System::Boolean>* _hever; // 0x158
 		::System::Int32 _curTime; // 0x160
-		::System::Int32 _curFrameInternal; // 0x164
-		::System::Boolean start; // 0x168
-		::System::Boolean pause; // 0x169
-		::System::Boolean finish; // 0x16A
+		::System::Boolean start; // 0x164
+		::System::Boolean finish; // 0x165
+		::System::Boolean pause; // 0x166
+		::System::Byte _padding0[0x1];
+		::System::Int32 _curFrameInternal; // 0x168
 
 		::System::Void _ctor()
 		{

@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPrivateMessagePopWindowController_TabIndex_TypeDefinitionIndex = 70161;
+	inline static constexpr unsigned int UIPrivateMessagePopWindowController_TabIndex_TypeDefinitionIndex = 67891;
 
 	enum class UIPrivateMessagePopWindowController_TabIndex : ::System::Int32
 	{
-		Invalid = -1,
-		Group = 2,
-		Personal = 1,
 		Contact = 0,
+		Invalid = -1,
+		Personal = 1,
+		Group = 2,
 	};
 }

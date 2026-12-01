@@ -3,32 +3,32 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/Action.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 
-class DKPJAEANAPO;
-class GEIHCPAOKKK;
+class MNAAEEIBKEJ;
+class NPMDJLIFFLE;
 namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole::Battle { class Entity; }
 namespace MoleMole::Battle { class MonoSteerCamera; }
 
-#define MOLEMOLE_STEERCAMERAUPDATE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1311AA30)
-#define MOLEMOLE_STEERCAMERAUPDATE_ONSTART_OFFSET UNITYSDK_OFFSET(0x1311ACA0)
-#define MOLEMOLE_STEERCAMERAUPDATE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1311B160)
-#define MOLEMOLE_STEERCAMERAUPDATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1311B1B0)
-#define MOLEMOLE_STEERCAMERAUPDATE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1311B250)
-#define MOLEMOLE_STEERCAMERAUPDATE___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x1311B2E0)
-#define MOLEMOLE_STEERCAMERAUPDATE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1311B370)
+#define MOLEMOLE_STEERCAMERAUPDATE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17D62530)
+#define MOLEMOLE_STEERCAMERAUPDATE_ONSTART_OFFSET UNITYSDK_OFFSET(0x17D627A0)
+#define MOLEMOLE_STEERCAMERAUPDATE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17D62C60)
+#define MOLEMOLE_STEERCAMERAUPDATE__CTOR_OFFSET UNITYSDK_OFFSET(0x17D62CB0)
+#define MOLEMOLE_STEERCAMERAUPDATE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17D62D50)
+#define MOLEMOLE_STEERCAMERAUPDATE___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x17D62DE0)
+#define MOLEMOLE_STEERCAMERAUPDATE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17D62E70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SteerCameraUpdate_TypeDefinitionIndex = 58877;
+	inline static constexpr unsigned int SteerCameraUpdate_TypeDefinitionIndex = 70528;
 
 	class SteerCameraUpdate : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::DKPJAEANAPO* steerComponent; // 0x58
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x60
-		::MoleMole::Battle::Entity* ownerEntity; // 0x68
-		::GEIHCPAOKKK* modelComponent; // 0x70
-		::MoleMole::Battle::MonoSteerCamera* monoSteer; // 0x78
+		::MoleMole::Battle::MonoSteerCamera* monoSteer; // 0x58
+		::NPMDJLIFFLE* modelComponent; // 0x60
+		::MNAAEEIBKEJ* steerComponent; // 0x68
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x70
+		::MoleMole::Battle::Entity* ownerEntity; // 0x78
 		::System::Boolean Enable; // 0x80
 
 		::System::Void _ctor()

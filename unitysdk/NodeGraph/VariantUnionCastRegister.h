@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NODEGRAPH_VARIANTUNIONCASTREGISTER__CCTOR_OFFSET UNITYSDK_OFFSET(0xEEBA950)
+#define NODEGRAPH_VARIANTUNIONCASTREGISTER__CCTOR_OFFSET UNITYSDK_OFFSET(0x150240E0)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int VariantUnionCastRegister_TypeDefinitionIndex = 74415;
+	inline static constexpr unsigned int VariantUnionCastRegister_TypeDefinitionIndex = 63297;
 
 	class VariantUnionCastRegister : public ::System::Object
 	{

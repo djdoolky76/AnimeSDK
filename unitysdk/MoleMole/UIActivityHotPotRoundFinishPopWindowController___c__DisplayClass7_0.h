@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIActivityHotPotRoundFinishPopWindowController; }
 
-#define MOLEMOLE_UIACTIVITYHOTPOTROUNDFINISHPOPWINDOWCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A122770)
-#define MOLEMOLE_UIACTIVITYHOTPOTROUNDFINISHPOPWINDOWCONTROLLER___C__DISPLAYCLASS7_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1A122780)
+#define MOLEMOLE_UIACTIVITYHOTPOTROUNDFINISHPOPWINDOWCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B168CA0)
+#define MOLEMOLE_UIACTIVITYHOTPOTROUNDFINISHPOPWINDOWCONTROLLER___C__DISPLAYCLASS7_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1B168CB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotPotRoundFinishPopWindowController___c__DisplayClass7_0_TypeDefinitionIndex = 52198;
+	inline static constexpr unsigned int UIActivityHotPotRoundFinishPopWindowController___c__DisplayClass7_0_TypeDefinitionIndex = 44511;
 
 	class UIActivityHotPotRoundFinishPopWindowController___c__DisplayClass7_0 : public ::System::Object
 	{

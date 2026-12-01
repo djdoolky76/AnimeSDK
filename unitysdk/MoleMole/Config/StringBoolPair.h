@@ -4,41 +4,41 @@
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class FKNIEPCILLG;
+class LODKMMPEDHL;
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_STRINGBOOLPAIR_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x80CD30)
-#define MOLEMOLE_CONFIG_STRINGBOOLPAIR_FROMFLX_OFFSET UNITYSDK_OFFSET(0x80CCA0)
-#define MOLEMOLE_CONFIG_STRINGBOOLPAIR_IAEALJJMOKA_OFFSET UNITYSDK_OFFSET(0x80CDC0)
-#define MOLEMOLE_CONFIG_STRINGBOOLPAIR_PDHKICNJNGG_OFFSET UNITYSDK_OFFSET(0x80CD90)
+#define MOLEMOLE_CONFIG_STRINGBOOLPAIR_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x8CC770)
+#define MOLEMOLE_CONFIG_STRINGBOOLPAIR_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x8CC710)
+#define MOLEMOLE_CONFIG_STRINGBOOLPAIR_FROMFLX_OFFSET UNITYSDK_OFFSET(0x8CC680)
+#define MOLEMOLE_CONFIG_STRINGBOOLPAIR_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x8CC780)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int StringBoolPair_TypeDefinitionIndex = 41473;
+	inline static constexpr unsigned int StringBoolPair_TypeDefinitionIndex = 60511;
 
 	struct alignas(8) StringBoolPair
 	{
 		::System::String* Key; // 0x10
 		::System::Boolean Value; // 0x18
 
-		::System::Boolean FromFlx(::FlexBuffers::FlxValue HHIJHDFHPOI)
+		::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STRINGBOOLPAIR_FROMFLX_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STRINGBOOLPAIR_FROMFLX_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STRINGBOOLPAIR_FROMBINARY_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STRINGBOOLPAIR_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 
-		::System::Boolean PDHKICNJNGG(::FlexBuffers::FlxMap HHIJHDFHPOI)
+		::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STRINGBOOLPAIR_PDHKICNJNGG_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STRINGBOOLPAIR_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 
-		::System::Boolean IAEALJJMOKA(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STRINGBOOLPAIR_IAEALJJMOKA_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_STRINGBOOLPAIR_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
 		}
 	};
 }

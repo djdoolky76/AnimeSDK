@@ -8,13 +8,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGUIICONMOUNT_TRYGETMOUNTCONFIG_1_OFFSET UNITYSDK_OFFSET(0x1B8C5E70)
-#define MOLEMOLE_CONFIGUIICONMOUNT_TRYGETMOUNTCONFIG_OFFSET UNITYSDK_OFFSET(0x1B8C5D50)
-#define MOLEMOLE_CONFIGUIICONMOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8C60A0)
+#define MOLEMOLE_CONFIGUIICONMOUNT_TRYGETMOUNTCONFIG_1_OFFSET UNITYSDK_OFFSET(0x1D1FF7D0)
+#define MOLEMOLE_CONFIGUIICONMOUNT_TRYGETMOUNTCONFIG_OFFSET UNITYSDK_OFFSET(0x1D1FF6B0)
+#define MOLEMOLE_CONFIGUIICONMOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1FFA00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIIconMount_TypeDefinitionIndex = 56837;
+	inline static constexpr unsigned int ConfigUIIconMount_TypeDefinitionIndex = 65795;
 
 	class ConfigUIIconMount : public ::Foundation::MihoyoSerializedScriptableObject
 	{

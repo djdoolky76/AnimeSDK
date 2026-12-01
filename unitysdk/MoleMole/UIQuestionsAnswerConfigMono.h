@@ -10,14 +10,14 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Gradient; }
 
-#define MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_GET_SPECIALNPCCAMERAOFFSETDIC_OFFSET UNITYSDK_OFFSET(0x168DCC60)
-#define MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_GET_SPECIALNPCEMOJIPOSDIC_OFFSET UNITYSDK_OFFSET(0x168DCEA0)
-#define MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_SET_SPECIALNPCCAMERAOFFSETDIC_OFFSET UNITYSDK_OFFSET(0x168DCE90)
-#define MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO__CTOR_OFFSET UNITYSDK_OFFSET(0x168DD0E0)
+#define MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_GET_SPECIALNPCCAMERAOFFSETDIC_OFFSET UNITYSDK_OFFSET(0x1A045BF0)
+#define MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_GET_SPECIALNPCEMOJIPOSDIC_OFFSET UNITYSDK_OFFSET(0x1A045E30)
+#define MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_SET_SPECIALNPCCAMERAOFFSETDIC_OFFSET UNITYSDK_OFFSET(0x1A045E20)
+#define MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO__CTOR_OFFSET UNITYSDK_OFFSET(0x1A046070)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIQuestionsAnswerConfigMono_TypeDefinitionIndex = 61850;
+	inline static constexpr unsigned int UIQuestionsAnswerConfigMono_TypeDefinitionIndex = 58157;
 
 	class UIQuestionsAnswerConfigMono : public ::UnityEngine::MonoBehaviour
 	{
@@ -41,7 +41,7 @@ namespace MoleMole
 		::System::Single Fov; // 0x9C
 		::System::Single NpcCameraOffset; // 0xA0
 		::System::Byte _padding2[0x4];
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* KGMGJOEFDEO; // 0xA8
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* EPPKNJBHKJP; // 0xA8
 		::System::Collections::Generic::List_1<::System::Object*>* SpecialNpcCameraOffsetList; // 0xB0
 		::MoleMole::Cameras::CameraTrackBlending* Blending; // 0xB8
 		::System::String* NoisePath; // 0xC0
@@ -55,7 +55,7 @@ namespace MoleMole
 		::System::Single DoubleScoreTweenFirstTime; // 0xE4
 		::System::Single DoubleScoreTweenStayTime; // 0xE8
 		::System::Single DoubleScoreTweenSecoiindTime; // 0xEC
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector3>* DFMOCBJFGCD; // 0xF0
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector3>* PEJGEHFANEF; // 0xF0
 		::System::Collections::Generic::List_1<::System::Object*>* SpecialNpcEmojiPosList; // 0xF8
 		::UnityEngine::Gradient* TextColorGradient; // 0x100
 		::System::Single TextColorDuration; // 0x108
@@ -70,9 +70,9 @@ namespace MoleMole
 			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_GET_SPECIALNPCCAMERAOFFSETDIC_OFFSET))(this);
 		}
 
-		::System::Void set_SpecialNpcCameraOffsetDic(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* EGEGIMGMJHN)
+		::System::Void set_SpecialNpcCameraOffsetDic(::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_SET_SPECIALNPCCAMERAOFFSETDIC_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_SET_SPECIALNPCCAMERAOFFSETDIC_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector3>* get_SpecialNpcEmojiPosDic()

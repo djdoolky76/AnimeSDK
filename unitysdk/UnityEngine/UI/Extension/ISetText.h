@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int ISetText_TypeDefinitionIndex = 53725;
+	inline static constexpr unsigned int ISetText_TypeDefinitionIndex = 65413;
 
 	class ISetText
 	{

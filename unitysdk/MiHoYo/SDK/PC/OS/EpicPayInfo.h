@@ -5,11 +5,11 @@
 namespace MiHoYo::SDK { class JSONNode; }
 namespace MiHoYo::SDK::PC::OS { class ProductData; }
 
-#define MIHOYO_SDK_PC_OS_EPICPAYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1D506B00)
+#define MIHOYO_SDK_PC_OS_EPICPAYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB13120)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int EpicPayInfo_TypeDefinitionIndex = 19818;
+	inline static constexpr unsigned int EpicPayInfo_TypeDefinitionIndex = 20394;
 
 	class EpicPayInfo : public ::System::Object
 	{

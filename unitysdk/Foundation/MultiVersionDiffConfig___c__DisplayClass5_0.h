@@ -7,18 +7,18 @@ namespace Foundation { class MultiVersionInfo_HandleAssetPathDelegate; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define FOUNDATION_MULTIVERSIONDIFFCONFIG___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3FBEB0)
-#define FOUNDATION_MULTIVERSIONDIFFCONFIG___C__DISPLAYCLASS5_0__GETALLOTHERVERSIONPATHS_B__0_OFFSET UNITYSDK_OFFSET(0x1F3FBEC0)
+#define FOUNDATION_MULTIVERSIONDIFFCONFIG___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20A153C0)
+#define FOUNDATION_MULTIVERSIONDIFFCONFIG___C__DISPLAYCLASS5_0__GETALLOTHERVERSIONPATHS_B__0_OFFSET UNITYSDK_OFFSET(0x20A153D0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MultiVersionDiffConfig___c__DisplayClass5_0_TypeDefinitionIndex = 7979;
+	inline static constexpr unsigned int MultiVersionDiffConfig___c__DisplayClass5_0_TypeDefinitionIndex = 8654;
 
 	class MultiVersionDiffConfig___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::HashSet_1<::System::String*>* result; // 0x10
-		::Foundation::MultiVersionInfo_HandleAssetPathDelegate* __9__0; // 0x18
+		::Foundation::MultiVersionInfo_HandleAssetPathDelegate* __9__0; // 0x10
+		::System::Collections::Generic::HashSet_1<::System::String*>* result; // 0x18
 		::Foundation::MultiVer currentType; // 0x20
 
 		::System::Void _ctor()

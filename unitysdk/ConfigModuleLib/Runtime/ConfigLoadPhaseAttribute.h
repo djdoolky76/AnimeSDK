@@ -3,12 +3,12 @@
 #include "unitysdk/ConfigModuleLib/Runtime/LoadPhase.h"
 #include "unitysdk/System/Attribute.h"
 
-#define CONFIGMODULELIB_RUNTIME_CONFIGLOADPHASEATTRIBUTE_GET_PHASE_OFFSET UNITYSDK_OFFSET(0x1F7D2CF0)
-#define CONFIGMODULELIB_RUNTIME_CONFIGLOADPHASEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D2D00)
+#define CONFIGMODULELIB_RUNTIME_CONFIGLOADPHASEATTRIBUTE_GET_PHASE_OFFSET UNITYSDK_OFFSET(0x210CA220)
+#define CONFIGMODULELIB_RUNTIME_CONFIGLOADPHASEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x210CA230)
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int ConfigLoadPhaseAttribute_TypeDefinitionIndex = 8308;
+	inline static constexpr unsigned int ConfigLoadPhaseAttribute_TypeDefinitionIndex = 8480;
 
 	class ConfigLoadPhaseAttribute : public ::System::Attribute
 	{

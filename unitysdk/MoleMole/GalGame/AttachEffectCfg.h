@@ -1,16 +1,16 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LODHICFDGFO.h"
+#include "unitysdk/IKGDNEIHDBP.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_ATTACHEFFECTCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x13EE0F30)
+#define MOLEMOLE_GALGAME_ATTACHEFFECTCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x152F5190)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int AttachEffectCfg_TypeDefinitionIndex = 42496;
+	inline static constexpr unsigned int AttachEffectCfg_TypeDefinitionIndex = 65905;
 
 	class AttachEffectCfg : public ::System::Object
 	{
@@ -23,7 +23,7 @@ namespace MoleMole::GalGame
 		::System::String* AttachPiontName; // 0x30
 		::System::String* ConfigPosRotKey; // 0x38
 		::UnityEngine::Vector3 EffectScale; // 0x40
-		::LODHICFDGFO AttachPointRotation; // 0x4C
+		::IKGDNEIHDBP AttachPointRotation; // 0x4C
 
 		::System::Void _ctor()
 		{

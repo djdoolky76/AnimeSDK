@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define IFIX_INJECTSKIPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E432F50)
+#define IFIX_INJECTSKIPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A06E0)
 
 namespace IFix
 {
-	inline static constexpr unsigned int InjectSkipAttribute_TypeDefinitionIndex = 6922;
+	inline static constexpr unsigned int InjectSkipAttribute_TypeDefinitionIndex = 6925;
 
 	class InjectSkipAttribute : public ::System::Attribute
 	{

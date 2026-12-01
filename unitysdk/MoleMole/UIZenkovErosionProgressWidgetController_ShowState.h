@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovErosionProgressWidgetController_ShowState_TypeDefinitionIndex = 62631;
+	inline static constexpr unsigned int UIZenkovErosionProgressWidgetController_ShowState_TypeDefinitionIndex = 76954;
 
 	enum class UIZenkovErosionProgressWidgetController_ShowState : ::System::Int32
 	{

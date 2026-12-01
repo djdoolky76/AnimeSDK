@@ -5,18 +5,18 @@
 namespace MoleMole { class ShoppingMallBaseContextBase; }
 namespace MoleMole { class UIControllerContextBase; }
 
-#define MOLEMOLE_UISHOPPINGMALLRIGHTBASECONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x18261440)
-#define MOLEMOLE_UISHOPPINGMALLRIGHTBASECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x18261680)
-#define MOLEMOLE_UISHOPPINGMALLRIGHTBASECONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x182616E0)
+#define MOLEMOLE_UISHOPPINGMALLRIGHTBASECONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1B9A7DF0)
+#define MOLEMOLE_UISHOPPINGMALLRIGHTBASECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9A8030)
+#define MOLEMOLE_UISHOPPINGMALLRIGHTBASECONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1B9A8090)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIShoppingMallRightBaseController_TypeDefinitionIndex = 61683;
+	inline static constexpr unsigned int UIShoppingMallRightBaseController_TypeDefinitionIndex = 43083;
 
 	class UIShoppingMallRightBaseController : public ::MoleMole::UIWidgetController
 	{
 	public:
-		::MoleMole::ShoppingMallBaseContextBase* DNHMPMEMPHJ; // 0x2C8
+		::MoleMole::ShoppingMallBaseContextBase* PIHJBPNEGFD; // 0x2B8
 
 		::System::Void _ctor()
 		{

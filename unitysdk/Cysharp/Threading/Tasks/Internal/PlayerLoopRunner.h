@@ -8,27 +8,27 @@ namespace Cysharp::Threading::Tasks::Internal { template <typename T> class Mini
 namespace System { class Exception; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_INTERNAL_PLAYERLOOPRUNNER_ADDACTION_OFFSET UNITYSDK_OFFSET(0x1FF2D070)
-#define CYSHARP_THREADING_TASKS_INTERNAL_PLAYERLOOPRUNNER_RUNCORE_OFFSET UNITYSDK_OFFSET(0x1FF2D3A0)
-#define CYSHARP_THREADING_TASKS_INTERNAL_PLAYERLOOPRUNNER_RUN_OFFSET UNITYSDK_OFFSET(0x1FF2D390)
-#define CYSHARP_THREADING_TASKS_INTERNAL_PLAYERLOOPRUNNER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF2CE90)
+#define CYSHARP_THREADING_TASKS_INTERNAL_PLAYERLOOPRUNNER_ADDACTION_OFFSET UNITYSDK_OFFSET(0x2169A950)
+#define CYSHARP_THREADING_TASKS_INTERNAL_PLAYERLOOPRUNNER_RUNCORE_OFFSET UNITYSDK_OFFSET(0x2169AC80)
+#define CYSHARP_THREADING_TASKS_INTERNAL_PLAYERLOOPRUNNER_RUN_OFFSET UNITYSDK_OFFSET(0x2169AC70)
+#define CYSHARP_THREADING_TASKS_INTERNAL_PLAYERLOOPRUNNER__CTOR_OFFSET UNITYSDK_OFFSET(0x2169A770)
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int PlayerLoopRunner_TypeDefinitionIndex = 31545;
+	inline static constexpr unsigned int PlayerLoopRunner_TypeDefinitionIndex = 32453;
 
 	class PlayerLoopRunner : public ::System::Object
 	{
 	public:
 		::System::Object* arrayLock; // 0x10
-		::System::Object* runningAndQueueLock; // 0x18
-		::Il2CppArray<::Cysharp::Threading::Tasks::IPlayerLoopItem*>* loopItems; // 0x20
-		::System::Action_1<::System::Exception*>* unhandledExceptionCallback; // 0x28
-		::Cysharp::Threading::Tasks::Internal::MinimumQueue_1<::Cysharp::Threading::Tasks::IPlayerLoopItem*>* waitQueue; // 0x30
-		::System::Boolean running; // 0x38
+		::System::Action_1<::System::Exception*>* unhandledExceptionCallback; // 0x18
+		::System::Object* runningAndQueueLock; // 0x20
+		::Cysharp::Threading::Tasks::Internal::MinimumQueue_1<::Cysharp::Threading::Tasks::IPlayerLoopItem*>* waitQueue; // 0x28
+		::Il2CppArray<::Cysharp::Threading::Tasks::IPlayerLoopItem*>* loopItems; // 0x30
+		::Cysharp::Threading::Tasks::PlayerLoopTiming timing; // 0x38
+		::System::Boolean running; // 0x3C
 		::System::Byte _padding0[0x3];
-		::System::Int32 tail; // 0x3C
-		::Cysharp::Threading::Tasks::PlayerLoopTiming timing; // 0x40
+		::System::Int32 tail; // 0x40
 
 		::System::Void _ctor(::Cysharp::Threading::Tasks::PlayerLoopTiming timing)
 		{

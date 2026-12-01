@@ -4,12 +4,14 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC_UPDATE_OFFSET UNITYSDK_OFFSET(0x1218A3A0)
-#define MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC__CTOR_OFFSET UNITYSDK_OFFSET(0x1218A860)
+#define MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x12794C80)
+#define MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC_ONENABLE_OFFSET UNITYSDK_OFFSET(0x12794B30)
+#define MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x12794DD0)
+#define MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC__CTOR_OFFSET UNITYSDK_OFFSET(0x12795290)
 
 namespace MoleMole::Audio
 {
-	inline static constexpr unsigned int MonoSoundScene_DistanceToRTPC_TypeDefinitionIndex = 91114;
+	inline static constexpr unsigned int MonoSoundScene_DistanceToRTPC_TypeDefinitionIndex = 42748;
 
 	class MonoSoundScene_DistanceToRTPC : public ::UnityEngine::MonoBehaviour
 	{
@@ -24,9 +26,19 @@ namespace MoleMole::Audio
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC__CTOR_OFFSET))(this);
 		}
 
-		::System::Void Update()
+		::System::Void OnEnable()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC_UPDATE_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC_ONENABLE_OFFSET))(this);
+		}
+
+		::System::Void OnDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC_ONDISABLE_OFFSET))(this);
+		}
+
+		::System::Void OnUpdate()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSOUNDSCENE_DISTANCETORTPC_ONUPDATE_OFFSET))(this);
 		}
 	};
 }

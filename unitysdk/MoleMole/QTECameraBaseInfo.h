@@ -4,22 +4,22 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_QTECAMERABASEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x18953330)
+#define MOLEMOLE_QTECAMERABASEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1475AEC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int QTECameraBaseInfo_TypeDefinitionIndex = 70914;
+	inline static constexpr unsigned int QTECameraBaseInfo_TypeDefinitionIndex = 96423;
 
 	class QTECameraBaseInfo : public ::System::Object
 	{
 	public:
-		::System::String* stretchKey; // 0x10
+		::System::String* zoomKey; // 0x10
 		::System::String* TimeSlowKey; // 0x18
-		::System::String* zoomKey; // 0x20
-		::System::Single overrideStretchRadiusRatio; // 0x28
-		::System::Boolean isOverrideStretchRadiusRatio; // 0x2C
-		::System::Boolean isOverrideCameraY; // 0x2D
+		::System::String* stretchKey; // 0x20
+		::System::Boolean isOverrideStretchRadiusRatio; // 0x28
+		::System::Boolean isOverrideCameraY; // 0x29
 		::System::Byte _padding0[0x2];
+		::System::Single overrideStretchRadiusRatio; // 0x2C
 		::System::Single overrideStretchCameraY; // 0x30
 
 		::System::Void _ctor()

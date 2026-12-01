@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIMainStoryPageController; }
 
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18814910)
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS40_0__SHOWTAPEDECKINFO_G__SHOWDECKINFO_0_OFFSET UNITYSDK_OFFSET(0x18814920)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A65A3F0)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS40_0__SHOWTAPEDECKINFO_G__SHOWDECKINFO_0_OFFSET UNITYSDK_OFFSET(0x1A65A400)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass40_0_TypeDefinitionIndex = 60185;
+	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass40_0_TypeDefinitionIndex = 92748;
 
 	class UIMainStoryPageController___c__DisplayClass40_0 : public ::System::Object
 	{

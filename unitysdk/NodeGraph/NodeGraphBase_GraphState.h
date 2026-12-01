@@ -3,7 +3,7 @@
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int NodeGraphBase_GraphState_TypeDefinitionIndex = 52048;
+	inline static constexpr unsigned int NodeGraphBase_GraphState_TypeDefinitionIndex = 67182;
 
 	enum class NodeGraphBase_GraphState : ::System::Int32
 	{

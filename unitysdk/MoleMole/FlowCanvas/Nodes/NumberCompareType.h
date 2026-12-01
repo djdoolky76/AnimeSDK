@@ -3,14 +3,14 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int NumberCompareType_TypeDefinitionIndex = 66387;
+	inline static constexpr unsigned int NumberCompareType_TypeDefinitionIndex = 54000;
 
 	enum class NumberCompareType : ::System::Int32
 	{
-		GreaterEqual = 1,
-		Less = 3,
 		LessEqual = 4,
 		Equal = 2,
+		Less = 3,
 		Greater = 0,
+		GreaterEqual = 1,
 	};
 }

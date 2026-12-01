@@ -2,59 +2,60 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/ShoppingMallBaseContextBase.h"
 
-class LGINJIKKBJA;
-class NBDLJECLJJO;
+class BGOAALCJNBA;
+class EBCLJGKEICM;
+class IBPFCIAIPLH;
 namespace MoleMole { class MonoGamepadRegion; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::UI::Extension { class UITimeWidget; }
 
-#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CLOUDBTN_OFFSET UNITYSDK_OFFSET(0x13119B60)
-#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CLOUDRECT_OFFSET UNITYSDK_OFFSET(0x13119BA0)
-#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CLOUDTIMER_OFFSET UNITYSDK_OFFSET(0x13119B80)
-#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CUSTOMERBTN_OFFSET UNITYSDK_OFFSET(0x13119B40)
-#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CLOUDBTN_OFFSET UNITYSDK_OFFSET(0x13119B70)
-#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CLOUDRECT_OFFSET UNITYSDK_OFFSET(0x13119BB0)
-#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CLOUDTIMER_OFFSET UNITYSDK_OFFSET(0x13119B90)
-#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CUSTOMERBTN_OFFSET UNITYSDK_OFFSET(0x13119B50)
-#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13119BC0)
+#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CLOUDBTN_OFFSET UNITYSDK_OFFSET(0x17D5F7F0)
+#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CLOUDRECT_OFFSET UNITYSDK_OFFSET(0x17D5F830)
+#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CLOUDTIMER_OFFSET UNITYSDK_OFFSET(0x17D5F810)
+#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CUSTOMERBTN_OFFSET UNITYSDK_OFFSET(0x17D5F7D0)
+#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CLOUDBTN_OFFSET UNITYSDK_OFFSET(0x17D5F800)
+#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CLOUDRECT_OFFSET UNITYSDK_OFFSET(0x17D5F840)
+#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CLOUDTIMER_OFFSET UNITYSDK_OFFSET(0x17D5F820)
+#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CUSTOMERBTN_OFFSET UNITYSDK_OFFSET(0x17D5F7E0)
+#define MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17D5F850)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ShoppingMallRechargeV2Context_TypeDefinitionIndex = 74930;
+	inline static constexpr unsigned int ShoppingMallRechargeV2Context_TypeDefinitionIndex = 40364;
 
 	class ShoppingMallRechargeV2Context : public ::MoleMole::ShoppingMallBaseContextBase
 	{
 	public:
-		::UnityEngine::RectTransform* _CloudRect_k__BackingField; // 0x58
-		::LGINJIKKBJA* _CloudBtn_k__BackingField; // 0x60
-		::UnityEngine::UI::Extension::UITimeWidget* _CloudTimer_k__BackingField; // 0x68
-		::LGINJIKKBJA* _CustomerBtn_k__BackingField; // 0x70
+		::EBCLJGKEICM* _CustomerBtn_k__BackingField; // 0x60
+		::EBCLJGKEICM* _CloudBtn_k__BackingField; // 0x68
+		::UnityEngine::UI::Extension::UITimeWidget* _CloudTimer_k__BackingField; // 0x70
+		::UnityEngine::RectTransform* _CloudRect_k__BackingField; // 0x78
 
-		::System::Void _ctor(::System::Collections::Generic::List_1<::NBDLJECLJJO*>* goods, ::MoleMole::MonoGamepadRegion* region, ::System::Action_1<::System::Int32>* onClick, ::LGINJIKKBJA* customerBtn, ::UnityEngine::UI::Extension::UITimeWidget* cloudTimer, ::LGINJIKKBJA* cloudBtn, ::UnityEngine::RectTransform* cloudRect)
+		::System::Void _ctor(::BGOAALCJNBA* tabData, ::System::Collections::Generic::List_1<::IBPFCIAIPLH*>* goods, ::MoleMole::MonoGamepadRegion* region, ::System::Action_1<::System::Int32>* onClick, ::EBCLJGKEICM* customerBtn, ::UnityEngine::UI::Extension::UITimeWidget* cloudTimer, ::EBCLJGKEICM* cloudBtn, ::UnityEngine::RectTransform* cloudRect)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::NBDLJECLJJO*>*, ::MoleMole::MonoGamepadRegion*, ::System::Action_1<::System::Int32>*, ::LGINJIKKBJA*, ::UnityEngine::UI::Extension::UITimeWidget*, ::LGINJIKKBJA*, ::UnityEngine::RectTransform*))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT__CTOR_OFFSET))(this, goods, region, onClick, customerBtn, cloudTimer, cloudBtn, cloudRect);
+			return ((::System::Void(*)(::PVOID, ::BGOAALCJNBA*, ::System::Collections::Generic::List_1<::IBPFCIAIPLH*>*, ::MoleMole::MonoGamepadRegion*, ::System::Action_1<::System::Int32>*, ::EBCLJGKEICM*, ::UnityEngine::UI::Extension::UITimeWidget*, ::EBCLJGKEICM*, ::UnityEngine::RectTransform*))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT__CTOR_OFFSET))(this, tabData, goods, region, onClick, customerBtn, cloudTimer, cloudBtn, cloudRect);
 		}
 
-		::LGINJIKKBJA* get_CustomerBtn()
+		::EBCLJGKEICM* get_CustomerBtn()
 		{
-			return ((::LGINJIKKBJA*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CUSTOMERBTN_OFFSET))(this);
+			return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CUSTOMERBTN_OFFSET))(this);
 		}
 
-		::System::Void set_CustomerBtn(::LGINJIKKBJA* value)
+		::System::Void set_CustomerBtn(::EBCLJGKEICM* value)
 		{
-			return ((::System::Void(*)(::PVOID, ::LGINJIKKBJA*))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CUSTOMERBTN_OFFSET))(this, value);
+			return ((::System::Void(*)(::PVOID, ::EBCLJGKEICM*))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CUSTOMERBTN_OFFSET))(this, value);
 		}
 
-		::LGINJIKKBJA* get_CloudBtn()
+		::EBCLJGKEICM* get_CloudBtn()
 		{
-			return ((::LGINJIKKBJA*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CLOUDBTN_OFFSET))(this);
+			return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_GET_CLOUDBTN_OFFSET))(this);
 		}
 
-		::System::Void set_CloudBtn(::LGINJIKKBJA* value)
+		::System::Void set_CloudBtn(::EBCLJGKEICM* value)
 		{
-			return ((::System::Void(*)(::PVOID, ::LGINJIKKBJA*))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CLOUDBTN_OFFSET))(this, value);
+			return ((::System::Void(*)(::PVOID, ::EBCLJGKEICM*))((::PBYTE)hIl2Cpp + MOLEMOLE_SHOPPINGMALLRECHARGEV2CONTEXT_SET_CLOUDBTN_OFFSET))(this, value);
 		}
 
 		::UnityEngine::UI::Extension::UITimeWidget* get_CloudTimer()

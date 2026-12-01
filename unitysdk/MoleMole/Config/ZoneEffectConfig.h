@@ -7,11 +7,11 @@ namespace MoleMole::Config { class ConfigPosRot; }
 namespace MoleMole::Config { class EffectAutoDynamicValue; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_ZONEEFFECTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA4E1E0)
+#define MOLEMOLE_CONFIG_ZONEEFFECTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4F9B40)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ZoneEffectConfig_TypeDefinitionIndex = 43650;
+	inline static constexpr unsigned int ZoneEffectConfig_TypeDefinitionIndex = 47698;
 
 	class ZoneEffectConfig : public ::System::Object
 	{
@@ -20,8 +20,9 @@ namespace MoleMole::Config
 		::MoleMole::Config::EffectAutoDynamicValue* EffectAutoDynamic; // 0x18
 		::MoleMole::Config::ConfigPosRot* EffectConfigPosRot; // 0x20
 		::System::String* AttachPointName; // 0x28
-		::UnityEngine::Vector3 OverrideScale; // 0x30
-		::System::Boolean EntityDeathHideEffect; // 0x3C
+		::System::Boolean EntityDeathHideEffect; // 0x30
+		::System::Byte _padding0[0x3];
+		::UnityEngine::Vector3 OverrideScale; // 0x34
 
 		::System::Void _ctor()
 		{

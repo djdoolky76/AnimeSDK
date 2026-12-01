@@ -1,0 +1,96 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWindowController.h"
+#include "unitysdk/OLIJFPDENGI.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class GNLCHHHDLID;
+class JKIDLJBNHDA;
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole { class UIControllerContextBase; }
+namespace System { class EventArgs; }
+
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x19498EC0)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_CMHBJNGOLBD_OFFSET UNITYSDK_OFFSET(0x19499990)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_EEHGFBDDAEN_OFFSET UNITYSDK_OFFSET(0x19498F30)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_GET_WINDOWTYPE_OFFSET UNITYSDK_OFFSET(0x19498C40)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_GLFIIBMEDIG_OFFSET UNITYSDK_OFFSET(0x194995E0)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_MAENIJGJGHN_OFFSET UNITYSDK_OFFSET(0x194996C0)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_OBJKCLLHGCA_OFFSET UNITYSDK_OFFSET(0x194998E0)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x19498C50)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x19498CF0)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x194994A0)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x194994B0)
+#define MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x19499550)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIHSRTacticsRewardPageController_TypeDefinitionIndex = 72438;
+
+	class UIHSRTacticsRewardPageController : public ::MoleMole::UIWindowController
+	{
+	public:
+		// static const ::System::Int32 MainItemId = 0x1D1; // 0x0
+		// static const ::System::Int32 CollectItemId = 0x434A91; // 0x0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::OLIJFPDENGI get_windowType()
+		{
+			return ((::OLIJFPDENGI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_GET_WINDOWTYPE_OFFSET))(this);
+		}
+
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+		}
+
+		::System::Void OnUIOpen(::MoleMole::UIControllerContextBase* openCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_ONUIOPEN_OFFSET))(this, openCtrlContext);
+		}
+
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+		}
+
+		::System::Void __base_OnUIOpen(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER___BASE_ONUIOPEN_OFFSET))(this, P0);
+		}
+
+		::JKIDLJBNHDA* GLFIIBMEDIG()
+		{
+			return ((::JKIDLJBNHDA*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_GLFIIBMEDIG_OFFSET))(this);
+		}
+
+		::GNLCHHHDLID* ALEDLFCFHEK()
+		{
+			return ((::GNLCHHHDLID*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_ALEDLFCFHEK_OFFSET))(this);
+		}
+
+		::System::Void MAENIJGJGHN()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_MAENIJGJGHN_OFFSET))(this);
+		}
+
+		::System::Void OBJKCLLHGCA(::System::Int32 BIOCAHKFBAA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_OBJKCLLHGCA_OFFSET))(this, BIOCAHKFBAA);
+		}
+
+		::System::Void EEHGFBDDAEN()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_EEHGFBDDAEN_OFFSET))(this);
+		}
+
+		::System::Void CMHBJNGOLBD(::System::EventArgs* JKPKOLGAMFD)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSREWARDPAGECONTROLLER_CMHBJNGOLBD_OFFSET))(this, JKPKOLGAMFD);
+		}
+	};
+}

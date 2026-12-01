@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ENPCAvatarHandItem_TypeDefinitionIndex = 45806;
+inline static constexpr unsigned int ENPCAvatarHandItem_TypeDefinitionIndex = 46725;
 
 enum class ENPCAvatarHandItem : ::System::Int32
 {
-	Phone = 0,
 	CoffeeCup = 1,
+	Phone = 0,
 };

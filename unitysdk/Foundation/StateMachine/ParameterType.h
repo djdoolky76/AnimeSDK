@@ -3,15 +3,15 @@
 
 namespace Foundation::StateMachine
 {
-	inline static constexpr unsigned int ParameterType_TypeDefinitionIndex = 8983;
+	inline static constexpr unsigned int ParameterType_TypeDefinitionIndex = 8960;
 
 	enum class ParameterType : ::System::Byte
 	{
-		Max = 10,
 		Bool = 4,
+		Max = 10,
+		None = 0,
+		Float = 1,
 		Trigger = 9,
 		Int = 3,
-		Float = 1,
-		None = 0,
 	};
 }

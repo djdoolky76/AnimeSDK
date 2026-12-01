@@ -7,19 +7,19 @@ namespace MiHoYo::SDK { class UGCInterface; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F158260)
-#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS14_0__HTTPPOSTCARRYTOKEN_B__0_OFFSET UNITYSDK_OFFSET(0x1F158270)
-#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS14_0__HTTPPOSTCARRYTOKEN_B__1_OFFSET UNITYSDK_OFFSET(0x1F158300)
+#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2082A3C0)
+#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS14_0__HTTPPOSTCARRYTOKEN_B__0_OFFSET UNITYSDK_OFFSET(0x2082A3D0)
+#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS14_0__HTTPPOSTCARRYTOKEN_B__1_OFFSET UNITYSDK_OFFSET(0x2082A460)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UGCInterface___c__DisplayClass14_0_TypeDefinitionIndex = 35463;
+	inline static constexpr unsigned int UGCInterface___c__DisplayClass14_0_TypeDefinitionIndex = 36371;
 
 	class UGCInterface___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::System::String* strTaskId; // 0x10
-		::System::Action_1<::System::Object*>* callback; // 0x18
+		::System::Action_1<::System::Object*>* callback; // 0x10
+		::System::String* strTaskId; // 0x18
 		::MiHoYo::SDK::UGCInterface* __4__this; // 0x20
 		::System::Action_1<::System::Object*>* tokenFailedCallback; // 0x28
 

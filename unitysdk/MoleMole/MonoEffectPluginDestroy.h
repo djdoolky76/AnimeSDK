@@ -7,13 +7,13 @@ namespace MoleMole::Config { class AnimatorStateTimeSegment; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINDESTROY_GET_ANIMATORLAYERSTATEDICT_OFFSET UNITYSDK_OFFSET(0x16267440)
-#define MOLEMOLE_MONOEFFECTPLUGINDESTROY_ISVALID_OFFSET UNITYSDK_OFFSET(0x162674A0)
-#define MOLEMOLE_MONOEFFECTPLUGINDESTROY__CTOR_OFFSET UNITYSDK_OFFSET(0x16267580)
+#define MOLEMOLE_MONOEFFECTPLUGINDESTROY_GET_ANIMATORLAYERSTATEDICT_OFFSET UNITYSDK_OFFSET(0x1345CDF0)
+#define MOLEMOLE_MONOEFFECTPLUGINDESTROY_ISVALID_OFFSET UNITYSDK_OFFSET(0x1345CE50)
+#define MOLEMOLE_MONOEFFECTPLUGINDESTROY__CTOR_OFFSET UNITYSDK_OFFSET(0x1345CF30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginDestroy_TypeDefinitionIndex = 38344;
+	inline static constexpr unsigned int MonoEffectPluginDestroy_TypeDefinitionIndex = 90860;
 
 	class MonoEffectPluginDestroy : public ::MoleMole::MonoEffectSerializedPluginBase
 	{

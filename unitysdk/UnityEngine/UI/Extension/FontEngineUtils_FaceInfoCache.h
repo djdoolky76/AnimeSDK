@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_UI_EXTENSION_FONTENGINEUTILS_FACEINFOCACHE_SCALETOSIZE_OFFSET UNITYSDK_OFFSET(0x7E18C0)
+#define UNITYENGINE_UI_EXTENSION_FONTENGINEUTILS_FACEINFOCACHE_SCALETOSIZE_OFFSET UNITYSDK_OFFSET(0x851090)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int FontEngineUtils_FaceInfoCache_TypeDefinitionIndex = 89450;
+	inline static constexpr unsigned int FontEngineUtils_FaceInfoCache_TypeDefinitionIndex = 86997;
 
 	struct alignas(8) FontEngineUtils_FaceInfoCache
 	{

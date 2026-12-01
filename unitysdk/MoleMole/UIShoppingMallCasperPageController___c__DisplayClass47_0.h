@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class LHIPCHKEHME;
+class OFNLNLCGLBN;
 
-#define MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS47_0__CHECKGOODHINT_B__0_OFFSET UNITYSDK_OFFSET(0x1889EFC0)
-#define MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1889EFB0)
+#define MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS47_0__CHECKGOODHINT_B__0_OFFSET UNITYSDK_OFFSET(0x1AA52C00)
+#define MOLEMOLE_UISHOPPINGMALLCASPERPAGECONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA52BF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIShoppingMallCasperPageController___c__DisplayClass47_0_TypeDefinitionIndex = 60509;
+	inline static constexpr unsigned int UIShoppingMallCasperPageController___c__DisplayClass47_0_TypeDefinitionIndex = 83418;
 
 	class UIShoppingMallCasperPageController___c__DisplayClass47_0 : public ::System::Object
 	{
 	public:
-		::LHIPCHKEHME* data; // 0x10
+		::OFNLNLCGLBN* data; // 0x10
 
 		::System::Void _ctor()
 		{

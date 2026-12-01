@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/StructOpsTraitsBase.h"
 
-#define STATETREECORE_STATETREETRANSITIONSOURCE_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x2003B5F0)
-#define STATETREECORE_STATETREETRANSITIONSOURCE_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x2003B600)
+#define STATETREECORE_STATETREETRANSITIONSOURCE_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x21701000)
+#define STATETREECORE_STATETREETRANSITIONSOURCE_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x21701010)
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeTransitionSource_StructOpsTypeTraits_TypeDefinitionIndex = 30991;
+	inline static constexpr unsigned int StateTreeTransitionSource_StructOpsTypeTraits_TypeDefinitionIndex = 31887;
 
 	class StateTreeTransitionSource_StructOpsTypeTraits : public ::UnrealTypes::StructOpsTraitsBase
 	{

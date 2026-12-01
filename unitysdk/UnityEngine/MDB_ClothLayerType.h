@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MDB_ClothLayerType_TypeDefinitionIndex = 37953;
+	inline static constexpr unsigned int MDB_ClothLayerType_TypeDefinitionIndex = 38871;
 
 	enum class MDB_ClothLayerType : ::System::Int32
 	{

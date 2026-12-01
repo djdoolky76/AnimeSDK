@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/IJLOGHOHAGG.h"
-#include "unitysdk/MoleMole/GamepadHintKeyConfig_NINNGNBJEEG.h"
+#include "unitysdk/EKGHOFHOKBL.h"
+#include "unitysdk/MoleMole/GamepadHintKeyConfig_HJFFOKIEDLE.h"
 #include "unitysdk/MoleMole/GamepadNavTargetConfig.h"
 #include "unitysdk/MoleMole/InputLogicEventType.h"
 #include "unitysdk/MoleMole/SpecialGamepadInputHintType.h"
@@ -14,11 +14,11 @@ namespace UnityEngine::UI::Extension { class UIButtonBase; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GamepadHintKeyConfig_TypeDefinitionIndex = 60848;
+	inline static constexpr unsigned int GamepadHintKeyConfig_TypeDefinitionIndex = 73450;
 
 	struct alignas(8) GamepadHintKeyConfig
 	{
-		::MoleMole::GamepadHintKeyConfig_NINNGNBJEEG keyPanelInsertPosition; // 0x10
+		::MoleMole::GamepadHintKeyConfig_HJFFOKIEDLE keyPanelInsertPosition; // 0x10
 		::MoleMole::SpecialGamepadInputHintType specialGamepadInputHint; // 0x14
 		::MoleMole::InputLogicEventType logicEvent; // 0x18
 		::System::Byte _padding0[0x4];
@@ -36,7 +36,7 @@ namespace MoleMole
 		::System::Boolean isLockScInCn; // 0x50
 		::System::Byte _padding3[0x7];
 		::MoleMole::GamepadNavTargetConfig canNavigateToModuleConfig; // 0x58
-		::IJLOGHOHAGG targetModuleHintCheckType; // 0x68
+		::EKGHOFHOKBL targetModuleHintCheckType; // 0x68
 		::System::Boolean hideHintWhenCanNotNavigateTo; // 0x6C
 	};
 }

@@ -12,15 +12,15 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections { class IEnumerator; }
 namespace UnityEngine { class Coroutine; }
 
-#define MOLEMOLE_MONODYNAMICOBJECTVOXEL_BKJIIIKLPDM_OFFSET UNITYSDK_OFFSET(0x15ABB580)
-#define MOLEMOLE_MONODYNAMICOBJECTVOXEL_IMCKCDKGAGO_OFFSET UNITYSDK_OFFSET(0x15ABB7F0)
-#define MOLEMOLE_MONODYNAMICOBJECTVOXEL_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x15ABB610)
-#define MOLEMOLE_MONODYNAMICOBJECTVOXEL_ONENABLE_OFFSET UNITYSDK_OFFSET(0x15ABB410)
-#define MOLEMOLE_MONODYNAMICOBJECTVOXEL__CTOR_OFFSET UNITYSDK_OFFSET(0x15ABB7A0)
+#define MOLEMOLE_MONODYNAMICOBJECTVOXEL_EJLIBNKKMNI_OFFSET UNITYSDK_OFFSET(0x131A2390)
+#define MOLEMOLE_MONODYNAMICOBJECTVOXEL_KDGNLKEMLCN_OFFSET UNITYSDK_OFFSET(0x131A2600)
+#define MOLEMOLE_MONODYNAMICOBJECTVOXEL_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x131A2420)
+#define MOLEMOLE_MONODYNAMICOBJECTVOXEL_ONENABLE_OFFSET UNITYSDK_OFFSET(0x131A2220)
+#define MOLEMOLE_MONODYNAMICOBJECTVOXEL__CTOR_OFFSET UNITYSDK_OFFSET(0x131A25B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoDynamicObjectVoxel_TypeDefinitionIndex = 78974;
+	inline static constexpr unsigned int MonoDynamicObjectVoxel_TypeDefinitionIndex = 46043;
 
 	class MonoDynamicObjectVoxel : public ::UnityEngine::MonoBehaviour
 	{
@@ -33,7 +33,7 @@ namespace MoleMole
 		::UnityEngine::Vector3 voxelMax; // 0x40
 		::UnityEngine::Vector2 voxelPrecision; // 0x4C
 		::System::Byte _padding1[0x4];
-		::UnityEngine::Coroutine* EBEOCGEJIEE; // 0x58
+		::UnityEngine::Coroutine* DEMCPEHOGEP; // 0x58
 
 		::System::Void _ctor()
 		{
@@ -50,14 +50,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODYNAMICOBJECTVOXEL_ONDISABLE_OFFSET))(this);
 		}
 
-		::System::Void IMCKCDKGAGO(::MoleMole::MonoTerrainZoneVoxel* JEFOHGLJGMI)
+		::System::Void KDGNLKEMLCN(::MoleMole::MonoTerrainZoneVoxel* OGLPOGNHINB)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoTerrainZoneVoxel*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODYNAMICOBJECTVOXEL_IMCKCDKGAGO_OFFSET))(this, JEFOHGLJGMI);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoTerrainZoneVoxel*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODYNAMICOBJECTVOXEL_KDGNLKEMLCN_OFFSET))(this, OGLPOGNHINB);
 		}
 
-		::System::Collections::IEnumerator* BKJIIIKLPDM(::System::Action_1<::MoleMole::MonoTerrainZoneVoxel*>* EJGDHCIBCJH)
+		::System::Collections::IEnumerator* EJLIBNKKMNI(::System::Action_1<::MoleMole::MonoTerrainZoneVoxel*>* FBOBPCBMJCP)
 		{
-			return ((::System::Collections::IEnumerator*(*)(::PVOID, ::System::Action_1<::MoleMole::MonoTerrainZoneVoxel*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODYNAMICOBJECTVOXEL_BKJIIIKLPDM_OFFSET))(this, EJGDHCIBCJH);
+			return ((::System::Collections::IEnumerator*(*)(::PVOID, ::System::Action_1<::MoleMole::MonoTerrainZoneVoxel*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODYNAMICOBJECTVOXEL_EJLIBNKKMNI_OFFSET))(this, FBOBPCBMJCP);
 		}
 	};
 }

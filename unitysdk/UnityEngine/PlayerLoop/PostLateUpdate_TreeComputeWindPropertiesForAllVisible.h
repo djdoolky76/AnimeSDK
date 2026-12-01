@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_TreeComputeWindPropertiesForAllVisible_TypeDefinitionIndex = 5634;
+	inline static constexpr unsigned int PostLateUpdate_TreeComputeWindPropertiesForAllVisible_TypeDefinitionIndex = 5637;
 
 	struct alignas(4) PostLateUpdate_TreeComputeWindPropertiesForAllVisible
 	{

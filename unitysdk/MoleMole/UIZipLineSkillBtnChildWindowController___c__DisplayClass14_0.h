@@ -4,19 +4,19 @@
 
 namespace MoleMole { class UIZipLineSkillBtnChildWindowController; }
 
-#define MOLEMOLE_UIZIPLINESKILLBTNCHILDWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CLOSECOMMONBUTTON_B__0_OFFSET UNITYSDK_OFFSET(0x170DC3F0)
-#define MOLEMOLE_UIZIPLINESKILLBTNCHILDWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170DC3E0)
+#define MOLEMOLE_UIZIPLINESKILLBTNCHILDWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CLOSECOMMONBUTTON_B__0_OFFSET UNITYSDK_OFFSET(0x193A9140)
+#define MOLEMOLE_UIZIPLINESKILLBTNCHILDWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x193A9130)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZipLineSkillBtnChildWindowController___c__DisplayClass14_0_TypeDefinitionIndex = 74324;
+	inline static constexpr unsigned int UIZipLineSkillBtnChildWindowController___c__DisplayClass14_0_TypeDefinitionIndex = 62243;
 
 	class UIZipLineSkillBtnChildWindowController___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIZipLineSkillBtnChildWindowController* __4__this; // 0x10
-		::System::Boolean checkCache; // 0x18
-		::System::Boolean ignoreAnim; // 0x19
+		::System::Boolean ignoreAnim; // 0x18
+		::System::Boolean checkCache; // 0x19
 
 		::System::Void _ctor()
 		{

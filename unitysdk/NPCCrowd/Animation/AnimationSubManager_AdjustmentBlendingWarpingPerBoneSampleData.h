@@ -5,18 +5,18 @@
 
 namespace System { class Object; }
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ADJUSTMENTBLENDINGWARPINGPERBONESAMPLEDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x10DB7E10)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ADJUSTMENTBLENDINGWARPINGPERBONESAMPLEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x651AC0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ADJUSTMENTBLENDINGWARPINGPERBONESAMPLEDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x14113FF0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ADJUSTMENTBLENDINGWARPINGPERBONESAMPLEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x78B530)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AdjustmentBlendingWarpingPerBoneSampleData_TypeDefinitionIndex = 81250;
+	inline static constexpr unsigned int AnimationSubManager_AdjustmentBlendingWarpingPerBoneSampleData_TypeDefinitionIndex = 84424;
 
 	struct alignas(8) AnimationSubManager_AdjustmentBlendingWarpingPerBoneSampleData
 	{
 		static ::NPCCrowd::Animation::AnimationSubManager_AdjustmentBlendingWarpingPerBoneSampleData* StaticGet_Default()
 		{
-			return (::NPCCrowd::Animation::AnimationSubManager_AdjustmentBlendingWarpingPerBoneSampleData*)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_AdjustmentBlendingWarpingPerBoneSampleData_TypeDefinitionIndex)->GetStaticField(0x106E0);
+			return (::NPCCrowd::Animation::AnimationSubManager_AdjustmentBlendingWarpingPerBoneSampleData*)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_AdjustmentBlendingWarpingPerBoneSampleData_TypeDefinitionIndex)->GetStaticField(0x12A00);
 		}
 		::UnityEngine::NapTransformData Transform; // 0x10
 		::System::Object* CurveRatio; // 0x40

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int NapAnimator_PlayModeEnum_TypeDefinitionIndex = 6662;
+	inline static constexpr unsigned int NapAnimator_PlayModeEnum_TypeDefinitionIndex = 6665;
 
 	enum class NapAnimator_PlayModeEnum : ::System::Int32
 	{

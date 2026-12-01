@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_SECONDFOGCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1CF042E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_SECONDFOGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF045C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_SECONDFOGCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1E525150)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_SECONDFOGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E525430)
 
 namespace UnityEngine::Rendering::Universal::WeatherSystem
 {
-	inline static constexpr unsigned int SecondFogConfig_TypeDefinitionIndex = 26874;
+	inline static constexpr unsigned int SecondFogConfig_TypeDefinitionIndex = 27189;
 
 	class SecondFogConfig
 	{

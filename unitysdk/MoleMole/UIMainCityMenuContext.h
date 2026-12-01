@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIMAINCITYMENUCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1939F5F0)
+#define MOLEMOLE_UIMAINCITYMENUCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x190EBE50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMenuContext_TypeDefinitionIndex = 92583;
+	inline static constexpr unsigned int UIMainCityMenuContext_TypeDefinitionIndex = 52838;
 
 	class UIMainCityMenuContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Int32 PostGirlID; // 0x28
-		::System::Boolean SelectOnly; // 0x2C
-		::System::Boolean ShowPostGirlSelect; // 0x2D
+		::System::Boolean ShowPostGirlSelect; // 0x2C
+		::System::Boolean SelectOnly; // 0x2D
 
 		::System::Void _ctor()
 		{

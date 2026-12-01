@@ -3,12 +3,12 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EByEventCountType_TypeDefinitionIndex = 13655;
+	inline static constexpr unsigned int EByEventCountType_TypeDefinitionIndex = 15390;
 
 	enum class EByEventCountType : ::System::Int16
 	{
-		NodeType = 2,
 		Tag = 1,
+		NodeType = 2,
 		EventID = 3,
 	};
 }

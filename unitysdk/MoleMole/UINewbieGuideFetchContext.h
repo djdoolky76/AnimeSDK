@@ -4,17 +4,17 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UINEWBIEGUIDEFETCHCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x147E3250)
+#define MOLEMOLE_UINEWBIEGUIDEFETCHCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x181F97C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewbieGuideFetchContext_TypeDefinitionIndex = 84126;
+	inline static constexpr unsigned int UINewbieGuideFetchContext_TypeDefinitionIndex = 65895;
 
 	class UINewbieGuideFetchContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action* fetchCallback; // 0x28
-		::System::Action* cancelCallback; // 0x30
+		::System::Action* cancelCallback; // 0x28
+		::System::Action* fetchCallback; // 0x30
 		::System::Int32 avatarID; // 0x38
 
 		::System::Void _ctor()

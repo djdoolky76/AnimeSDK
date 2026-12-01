@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int HideFlags_TypeDefinitionIndex = 5371;
+	inline static constexpr unsigned int HideFlags_TypeDefinitionIndex = 5373;
 
 	enum class HideFlags : ::System::Int32
 	{

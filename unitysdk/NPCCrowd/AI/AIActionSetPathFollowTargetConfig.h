@@ -3,12 +3,12 @@
 #include "unitysdk/NPCCrowd/AI/BaseActionConfig.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_AI_AIACTIONSETPATHFOLLOWTARGETCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x5A4810)
-#define NPCCROWD_AI_AIACTIONSETPATHFOLLOWTARGETCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x5A4860)
+#define NPCCROWD_AI_AIACTIONSETPATHFOLLOWTARGETCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x70F960)
+#define NPCCROWD_AI_AIACTIONSETPATHFOLLOWTARGETCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x70F9B0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionSetPathFollowTargetConfig_TypeDefinitionIndex = 76641;
+	inline static constexpr unsigned int AIActionSetPathFollowTargetConfig_TypeDefinitionIndex = 49668;
 
 	struct alignas(4) AIActionSetPathFollowTargetConfig
 	{

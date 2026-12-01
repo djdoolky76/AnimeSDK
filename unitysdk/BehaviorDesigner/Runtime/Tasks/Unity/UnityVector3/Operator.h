@@ -6,22 +6,22 @@
 
 namespace BehaviorDesigner::Runtime { class SharedVector3; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR3_OPERATOR_ONRESET_OFFSET UNITYSDK_OFFSET(0x1F9A2E60)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR3_OPERATOR_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1F9A29F0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR3_OPERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A2ED0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR3_OPERATOR___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1F9A2F60)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR3_OPERATOR___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1F9A2FA0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR3_OPERATOR_ONRESET_OFFSET UNITYSDK_OFFSET(0x21120370)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR3_OPERATOR_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x2111FF00)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR3_OPERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x211203E0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR3_OPERATOR___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x21120470)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYVECTOR3_OPERATOR___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x211204B0)
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::UnityVector3
 {
-	inline static constexpr unsigned int Operator_TypeDefinitionIndex = 33584;
+	inline static constexpr unsigned int Operator_TypeDefinitionIndex = 34492;
 
 	class Operator : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedVector3* firstVector3; // 0x58
-		::BehaviorDesigner::Runtime::SharedVector3* storeResult; // 0x60
-		::BehaviorDesigner::Runtime::SharedVector3* secondVector3; // 0x68
+		::BehaviorDesigner::Runtime::SharedVector3* storeResult; // 0x58
+		::BehaviorDesigner::Runtime::SharedVector3* secondVector3; // 0x60
+		::BehaviorDesigner::Runtime::SharedVector3* firstVector3; // 0x68
 		::BehaviorDesigner::Runtime::Tasks::Unity::UnityVector3::Operator_Operation operation; // 0x70
 
 		::System::Void _ctor()

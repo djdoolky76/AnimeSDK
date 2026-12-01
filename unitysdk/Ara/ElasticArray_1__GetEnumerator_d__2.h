@@ -6,7 +6,7 @@ namespace Ara { template <typename T> class ElasticArray_1; }
 
 namespace Ara
 {
-	inline static constexpr unsigned int ElasticArray_1__GetEnumerator_d__2_TypeDefinitionIndex = 33111;
+	inline static constexpr unsigned int ElasticArray_1__GetEnumerator_d__2_TypeDefinitionIndex = 34019;
 
 	template <typename T1, typename T2>
 	class ElasticArray_1__GetEnumerator_d__2 : public ::System::Object

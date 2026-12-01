@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int IFieldVariant_TypeDefinitionIndex = 27753;
+	inline static constexpr unsigned int IFieldVariant_TypeDefinitionIndex = 28647;
 
 	class IFieldVariant
 	{

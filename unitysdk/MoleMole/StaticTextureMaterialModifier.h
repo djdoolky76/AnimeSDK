@@ -1,23 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LGBIMGEFJCE.h"
+#include "unitysdk/CFEGNBAOJOH.h"
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-class MOELDGPPDPM;
+class FMNFIBPJCPA;
 namespace MoleMole { class MonoRenderHandler; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_JFPIGHKJHPO_OFFSET UNITYSDK_OFFSET(0x783EE0)
-#define MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_MFLAMFHHBEP_OFFSET UNITYSDK_OFFSET(0x783F30)
-#define MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_NMBJIKEJKCK_OFFSET UNITYSDK_OFFSET(0x783ED0)
-#define MOLEMOLE_STATICTEXTUREMATERIALMODIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x783EA0)
+#define MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_HAICBGJDCMB_OFFSET UNITYSDK_OFFSET(0x883B10)
+#define MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_IJNEKAEFMLE_OFFSET UNITYSDK_OFFSET(0x883B20)
+#define MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_PKABCHKJOBF_OFFSET UNITYSDK_OFFSET(0x883B70)
+#define MOLEMOLE_STATICTEXTUREMATERIALMODIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x883AE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int StaticTextureMaterialModifier_TypeDefinitionIndex = 59838;
+	inline static constexpr unsigned int StaticTextureMaterialModifier_TypeDefinitionIndex = 90269;
 
 	struct alignas(8) StaticTextureMaterialModifier
 	{
@@ -31,24 +31,24 @@ namespace MoleMole
 		::UnityEngine::Vector2 tilling; // 0x2C
 		::UnityEngine::Vector2 offset; // 0x34
 
-		::System::Void _ctor(::System::String* BGJOPBCCMOC)
+		::System::Void _ctor(::System::String* MHHECCPBKIE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICTEXTUREMATERIALMODIFIER__CTOR_OFFSET))(this, BGJOPBCCMOC);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICTEXTUREMATERIALMODIFIER__CTOR_OFFSET))(this, MHHECCPBKIE);
 		}
 
-		::MOELDGPPDPM* NMBJIKEJKCK(::LGBIMGEFJCE MDLHJONGOPK, ::MoleMole::MonoRenderHandler* AOKHOHCJNFJ)
+		::FMNFIBPJCPA* HAICBGJDCMB(::CFEGNBAOJOH AFGEEPFCAAK, ::MoleMole::MonoRenderHandler* AHNPJOCMLEI)
 		{
-			return ((::MOELDGPPDPM*(*)(::PVOID, ::LGBIMGEFJCE, ::MoleMole::MonoRenderHandler*))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_NMBJIKEJKCK_OFFSET))(this, MDLHJONGOPK, AOKHOHCJNFJ);
+			return ((::FMNFIBPJCPA*(*)(::PVOID, ::CFEGNBAOJOH, ::MoleMole::MonoRenderHandler*))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_HAICBGJDCMB_OFFSET))(this, AFGEEPFCAAK, AHNPJOCMLEI);
 		}
 
-		::System::Collections::Generic::List_1<::System::String*>* JFPIGHKJHPO()
+		::System::Collections::Generic::List_1<::System::String*>* IJNEKAEFMLE()
 		{
-			return ((::System::Collections::Generic::List_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_JFPIGHKJHPO_OFFSET))(this);
+			return ((::System::Collections::Generic::List_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_IJNEKAEFMLE_OFFSET))(this);
 		}
 
-		::System::String* MFLAMFHHBEP()
+		::System::String* PKABCHKJOBF()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_MFLAMFHHBEP_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICTEXTUREMATERIALMODIFIER_PKABCHKJOBF_OFFSET))(this);
 		}
 	};
 }

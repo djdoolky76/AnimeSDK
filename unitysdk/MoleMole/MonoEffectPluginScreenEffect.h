@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINSCREENEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x180FE5B0)
+#define MOLEMOLE_MONOEFFECTPLUGINSCREENEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD504A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginScreenEffect_TypeDefinitionIndex = 54461;
+	inline static constexpr unsigned int MonoEffectPluginScreenEffect_TypeDefinitionIndex = 63152;
 
 	class MonoEffectPluginScreenEffect : public ::MoleMole::MonoEffectPluginBase
 	{

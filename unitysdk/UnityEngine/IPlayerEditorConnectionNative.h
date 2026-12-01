@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int IPlayerEditorConnectionNative_TypeDefinitionIndex = 5310;
+	inline static constexpr unsigned int IPlayerEditorConnectionNative_TypeDefinitionIndex = 5311;
 
 	class IPlayerEditorConnectionNative
 	{

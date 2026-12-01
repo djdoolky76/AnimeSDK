@@ -3,11 +3,11 @@
 #include "unitysdk/Nap/NapECS/ComponentMask.h"
 #include "unitysdk/Nap/NapECS/EcsEntity.h"
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x139EB5F0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1725C5B0)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int HollowEntity_TypeDefinitionIndex = 42720;
+	inline static constexpr unsigned int HollowEntity_TypeDefinitionIndex = 92606;
 
 	class HollowEntity : public ::Nap::NapECS::EcsEntity
 	{

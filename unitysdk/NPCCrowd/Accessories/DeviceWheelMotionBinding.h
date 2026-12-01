@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int DeviceWheelMotionBinding_TypeDefinitionIndex = 70550;
+	inline static constexpr unsigned int DeviceWheelMotionBinding_TypeDefinitionIndex = 79543;
 
 	struct alignas(4) DeviceWheelMotionBinding
 	{

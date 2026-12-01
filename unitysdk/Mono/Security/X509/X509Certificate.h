@@ -11,18 +11,18 @@ namespace System::Runtime::Serialization { class SerializationInfo; }
 namespace System::Security::Cryptography { class DSA; }
 namespace System::Security::Cryptography { class RSA; }
 
-#define MONO_SECURITY_X509_X509CERTIFICATE_GETOBJECTDATA_OFFSET UNITYSDK_OFFSET(0x1E254D30)
-#define MONO_SECURITY_X509_X509CERTIFICATE_GETUNSIGNEDBIGINTEGER_OFFSET UNITYSDK_OFFSET(0x1E254440)
-#define MONO_SECURITY_X509_X509CERTIFICATE_GET_DSA_OFFSET UNITYSDK_OFFSET(0x1E2544D0)
-#define MONO_SECURITY_X509_X509CERTIFICATE_GET_KEYALGORITHMPARAMETERS_OFFSET UNITYSDK_OFFSET(0x1E2547A0)
-#define MONO_SECURITY_X509_X509CERTIFICATE_GET_PUBLICKEY_OFFSET UNITYSDK_OFFSET(0x1E2548A0)
-#define MONO_SECURITY_X509_X509CERTIFICATE_GET_RAWDATA_OFFSET UNITYSDK_OFFSET(0x1E254B20)
-#define MONO_SECURITY_X509_X509CERTIFICATE_GET_RSA_OFFSET UNITYSDK_OFFSET(0x1E2549A0)
-#define MONO_SECURITY_X509_X509CERTIFICATE_GET_SERIALNUMBER_OFFSET UNITYSDK_OFFSET(0x1E254C20)
-#define MONO_SECURITY_X509_X509CERTIFICATE_PARSE_OFFSET UNITYSDK_OFFSET(0x1E253840)
-#define MONO_SECURITY_X509_X509CERTIFICATE_PEM_OFFSET UNITYSDK_OFFSET(0x1E254250)
-#define MONO_SECURITY_X509_X509CERTIFICATE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E254E90)
-#define MONO_SECURITY_X509_X509CERTIFICATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E254130)
+#define MONO_SECURITY_X509_X509CERTIFICATE_GETOBJECTDATA_OFFSET UNITYSDK_OFFSET(0x1F826750)
+#define MONO_SECURITY_X509_X509CERTIFICATE_GETUNSIGNEDBIGINTEGER_OFFSET UNITYSDK_OFFSET(0x1F825E70)
+#define MONO_SECURITY_X509_X509CERTIFICATE_GET_DSA_OFFSET UNITYSDK_OFFSET(0x1F825F00)
+#define MONO_SECURITY_X509_X509CERTIFICATE_GET_KEYALGORITHMPARAMETERS_OFFSET UNITYSDK_OFFSET(0x1F8261D0)
+#define MONO_SECURITY_X509_X509CERTIFICATE_GET_PUBLICKEY_OFFSET UNITYSDK_OFFSET(0x1F8262D0)
+#define MONO_SECURITY_X509_X509CERTIFICATE_GET_RAWDATA_OFFSET UNITYSDK_OFFSET(0x1F826550)
+#define MONO_SECURITY_X509_X509CERTIFICATE_GET_RSA_OFFSET UNITYSDK_OFFSET(0x1F8263D0)
+#define MONO_SECURITY_X509_X509CERTIFICATE_GET_SERIALNUMBER_OFFSET UNITYSDK_OFFSET(0x1F826650)
+#define MONO_SECURITY_X509_X509CERTIFICATE_PARSE_OFFSET UNITYSDK_OFFSET(0x1F825270)
+#define MONO_SECURITY_X509_X509CERTIFICATE_PEM_OFFSET UNITYSDK_OFFSET(0x1F825C80)
+#define MONO_SECURITY_X509_X509CERTIFICATE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8268B0)
+#define MONO_SECURITY_X509_X509CERTIFICATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F825B60)
 
 namespace Mono::Security::X509
 {
@@ -35,28 +35,27 @@ namespace Mono::Security::X509
 		{
 			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(X509Certificate_TypeDefinitionIndex)->GetStaticField(0x9A0);
 		}
-		::Il2CppArray<::System::Byte>* m_publickey; // 0x10
-		::Il2CppArray<::System::Byte>* m_signaturealgoparams; // 0x18
-		::Il2CppArray<::System::Byte>* issuerUniqueID; // 0x20
-		::Mono::Security::ASN1* decoder; // 0x28
-		::Il2CppArray<::System::Byte>* m_keyalgoparams; // 0x30
-		::Mono::Security::X509::X509ExtensionCollection* extensions; // 0x38
-		::Mono::Security::ASN1* issuer; // 0x40
-		::System::String* m_keyalgo; // 0x48
-		::System::Security::Cryptography::DSA* _dsa; // 0x50
-		::Il2CppArray<::System::Byte>* m_encodedcert; // 0x58
-		::System::String* m_subject; // 0x60
-		::Il2CppArray<::System::Byte>* subjectUniqueID; // 0x68
+		::System::Security::Cryptography::DSA* _dsa; // 0x10
+		::Il2CppArray<::System::Byte>* serialnumber; // 0x18
+		::System::String* m_subject; // 0x20
+		::Il2CppArray<::System::Byte>* m_signaturealgoparams; // 0x28
+		::Il2CppArray<::System::Byte>* issuerUniqueID; // 0x30
+		::Il2CppArray<::System::Byte>* m_keyalgoparams; // 0x38
+		::Il2CppArray<::System::Byte>* m_publickey; // 0x40
+		::Il2CppArray<::System::Byte>* subjectUniqueID; // 0x48
+		::Mono::Security::X509::X509ExtensionCollection* extensions; // 0x50
+		::Mono::Security::ASN1* decoder; // 0x58
+		::Il2CppArray<::System::Byte>* m_encodedcert; // 0x60
+		::System::String* m_keyalgo; // 0x68
 		::System::Security::Cryptography::RSA* _rsa; // 0x70
-		::System::String* m_issuername; // 0x78
-		::Mono::Security::ASN1* subject; // 0x80
-		::Il2CppArray<::System::Byte>* serialnumber; // 0x88
-		::System::String* m_signaturealgo; // 0x90
-		::Il2CppArray<::System::Byte>* signature; // 0x98
-		::System::Int32 version; // 0xA0
-		::System::Byte _padding0[0x4];
-		::System::DateTime m_until; // 0xA8
-		::System::DateTime m_from; // 0xB0
+		::System::String* m_signaturealgo; // 0x78
+		::Il2CppArray<::System::Byte>* signature; // 0x80
+		::Mono::Security::ASN1* subject; // 0x88
+		::Mono::Security::ASN1* issuer; // 0x90
+		::System::String* m_issuername; // 0x98
+		::System::DateTime m_until; // 0xA0
+		::System::DateTime m_from; // 0xA8
+		::System::Int32 version; // 0xB0
 
 		::System::Void _ctor(::Il2CppArray<::System::Byte>* data)
 		{

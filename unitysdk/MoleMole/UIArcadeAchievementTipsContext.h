@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIARCADEACHIEVEMENTTIPSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x198330E0)
+#define MOLEMOLE_UIARCADEACHIEVEMENTTIPSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE1F9B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadeAchievementTipsContext_TypeDefinitionIndex = 59166;
+	inline static constexpr unsigned int UIArcadeAchievementTipsContext_TypeDefinitionIndex = 42550;
 
 	class UIArcadeAchievementTipsContext : public ::MoleMole::UIControllerContextBase
 	{

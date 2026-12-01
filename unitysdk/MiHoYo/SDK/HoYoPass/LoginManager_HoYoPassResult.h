@@ -6,18 +6,18 @@
 namespace MiHoYo::SDK { class JSONNode; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER_HOYOPASSRESULT_FROMJSONSTRING_OFFSET UNITYSDK_OFFSET(0x1CE32010)
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER_HOYOPASSRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE323E0)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER_HOYOPASSRESULT_FROMJSONSTRING_OFFSET UNITYSDK_OFFSET(0x1E570610)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER_HOYOPASSRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E5709E0)
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int LoginManager_HoYoPassResult_TypeDefinitionIndex = 19563;
+	inline static constexpr unsigned int LoginManager_HoYoPassResult_TypeDefinitionIndex = 20138;
 
 	class LoginManager_HoYoPassResult : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::JSONNode* data; // 0x10
-		::System::String* msg; // 0x18
+		::System::String* msg; // 0x10
+		::MiHoYo::SDK::JSONNode* data; // 0x18
 		::MiHoYo::SDK::HoYoPass::HoYoPassSDK_ErrorCode ret; // 0x20
 
 		::System::Void _ctor()

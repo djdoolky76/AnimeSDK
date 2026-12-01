@@ -4,24 +4,24 @@
 
 namespace System { class Action; }
 
-#define CODE_LOGIC_CANVAS_LEVELDESIGN_BANGBOODRONE_LD_BANGBOODREAM_LOADNEXTAREA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1534EC30)
-#define CODE_LOGIC_CANVAS_LEVELDESIGN_BANGBOODRONE_LD_BANGBOODREAM_LOADNEXTAREA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1534EC70)
-#define CODE_LOGIC_CANVAS_LEVELDESIGN_BANGBOODRONE_LD_BANGBOODREAM_LOADNEXTAREA___C__ONEVENTFROMANYONE_B__10_0_OFFSET UNITYSDK_OFFSET(0x1534EC80)
+#define CODE_LOGIC_CANVAS_LEVELDESIGN_BANGBOODRONE_LD_BANGBOODREAM_LOADNEXTAREA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13254CE0)
+#define CODE_LOGIC_CANVAS_LEVELDESIGN_BANGBOODRONE_LD_BANGBOODREAM_LOADNEXTAREA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13254D20)
+#define CODE_LOGIC_CANVAS_LEVELDESIGN_BANGBOODRONE_LD_BANGBOODREAM_LOADNEXTAREA___C__ONEVENTFROMANYONE_B__10_0_OFFSET UNITYSDK_OFFSET(0x13254D30)
 
 namespace Code::Logic::Canvas::LevelDesign::BangbooDrone
 {
-	inline static constexpr unsigned int LD_BangbooDream_LoadNextArea___c_TypeDefinitionIndex = 74306;
+	inline static constexpr unsigned int LD_BangbooDream_LoadNextArea___c_TypeDefinitionIndex = 81036;
 
 	class LD_BangbooDream_LoadNextArea___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(LD_BangbooDream_LoadNextArea___c_TypeDefinitionIndex)->GetStaticField(0x3A790);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(LD_BangbooDream_LoadNextArea___c_TypeDefinitionIndex)->GetStaticField(0x3D7A0);
 		}
 		static ::System::Action** StaticGet___9__10_0()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(LD_BangbooDream_LoadNextArea___c_TypeDefinitionIndex)->GetStaticField(0x3A798);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(LD_BangbooDream_LoadNextArea___c_TypeDefinitionIndex)->GetStaticField(0x3D7A8);
 		}
 
 		static ::System::Void _cctor()

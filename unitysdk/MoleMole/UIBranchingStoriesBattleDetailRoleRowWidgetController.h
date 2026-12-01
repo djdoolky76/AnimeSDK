@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/ScrollViewItemWidgetController.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class PMHIJKALCGJ;
+namespace MoleMole { class UIControlReference; }
+namespace System { class Object; }
+
+#define MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x1BA45B60)
+#define MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1BA459A0)
+#define MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1BA45BD0)
+#define MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER_ONSETDATA_OFFSET UNITYSDK_OFFSET(0x1BA45A40)
+#define MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA45D50)
+#define MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1BA45D60)
+#define MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1BA45E00)
+#define MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER___BASE_ONSETDATA_OFFSET UNITYSDK_OFFSET(0x1BA45EA0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIBranchingStoriesBattleDetailRoleRowWidgetController_TypeDefinitionIndex = 71978;
+
+	class UIBranchingStoriesBattleDetailRoleRowWidgetController : public ::MoleMole::ScrollViewItemWidgetController
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+		}
+
+		::System::Void OnSetData(::System::Object* data)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER_ONSETDATA_OFFSET))(this, data);
+		}
+
+		::System::Void OnScrollItemUpdate(::System::Int32 index, ::System::Object* data, ::System::Boolean init)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET))(this, index, data, init);
+		}
+
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+		}
+
+		::System::Void __base_OnScrollItemUpdate(::System::Int32 P0, ::System::Object* P1, ::System::Boolean P2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET))(this, P0, P1, P2);
+		}
+
+		::System::Void __base_OnSetData(::System::Object* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER___BASE_ONSETDATA_OFFSET))(this, P0);
+		}
+
+		::PMHIJKALCGJ* ALEDLFCFHEK()
+		{
+			return ((::PMHIJKALCGJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBATTLEDETAILROLEROWWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET))(this);
+		}
+	};
+}

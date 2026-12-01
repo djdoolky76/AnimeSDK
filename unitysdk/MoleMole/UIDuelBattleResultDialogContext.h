@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UILevelResultPageContext; }
 
-#define MOLEMOLE_UIDUELBATTLERESULTDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AFF1660)
+#define MOLEMOLE_UIDUELBATTLERESULTDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D374D90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDuelBattleResultDialogContext_TypeDefinitionIndex = 84193;
+	inline static constexpr unsigned int UIDuelBattleResultDialogContext_TypeDefinitionIndex = 74448;
 
 	class UIDuelBattleResultDialogContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -4,7 +4,7 @@
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int Utilities_GetWriterBytesAction_1_TypeDefinitionIndex = 30252;
+	inline static constexpr unsigned int Utilities_GetWriterBytesAction_1_TypeDefinitionIndex = 31177;
 
 	template <typename T>
 	class Utilities_GetWriterBytesAction_1 : public ::System::MulticastDelegate

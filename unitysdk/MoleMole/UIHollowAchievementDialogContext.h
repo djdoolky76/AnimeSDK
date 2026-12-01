@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIHOLLOWACHIEVEMENTDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16EFA280)
+#define MOLEMOLE_UIHOLLOWACHIEVEMENTDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19E5BF80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowAchievementDialogContext_TypeDefinitionIndex = 60962;
+	inline static constexpr unsigned int UIHollowAchievementDialogContext_TypeDefinitionIndex = 94876;
 
 	class UIHollowAchievementDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::HGAJKHIMKJP*>* cardList; // 0x28
-		::System::Collections::Generic::List_1<::HGAJKHIMKJP*>* blessList; // 0x30
+		::System::Collections::Generic::List_1<::LLCDNGJDBDO*>* cardList; // 0x28
+		::System::Collections::Generic::List_1<::LLCDNGJDBDO*>* blessList; // 0x30
 		::System::Int32 startIndex; // 0x38
 		::System::Boolean isArpeggio; // 0x3C
 		::System::Boolean isInHollow; // 0x3D

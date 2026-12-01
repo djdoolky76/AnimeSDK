@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Sprite; }
 
-#define MIHOYO_SDK_UI_CHANNELICONIMAGE_AWAKE_OFFSET UNITYSDK_OFFSET(0x1D3882B0)
-#define MIHOYO_SDK_UI_CHANNELICONIMAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D388700)
+#define MIHOYO_SDK_UI_CHANNELICONIMAGE_AWAKE_OFFSET UNITYSDK_OFFSET(0x1E987700)
+#define MIHOYO_SDK_UI_CHANNELICONIMAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E987B50)
 
 namespace MiHoYo::SDK::UI
 {
-	inline static constexpr unsigned int ChannelIconImage_TypeDefinitionIndex = 19659;
+	inline static constexpr unsigned int ChannelIconImage_TypeDefinitionIndex = 20235;
 
 	class ChannelIconImage : public ::UnityEngine::MonoBehaviour
 	{

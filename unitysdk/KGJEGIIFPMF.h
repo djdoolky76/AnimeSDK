@@ -1,0 +1,89 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NDBGKBBPBHK.h"
+#include "unitysdk/POHFHEDEPIP.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+
+namespace UnityEngine { class RectTransform; }
+template <typename T> class GANPOKIFOBM_1;
+
+#define KGJEGIIFPMF_BAAAJPHONDL_OFFSET UNITYSDK_OFFSET(0x19EFE310)
+#define KGJEGIIFPMF_BDIPNCMOGFN_OFFSET UNITYSDK_OFFSET(0x19EFE590)
+#define KGJEGIIFPMF_CBNHNCLIKDE_OFFSET UNITYSDK_OFFSET(0x19EFE6F0)
+#define KGJEGIIFPMF_CMCDKFIHFGB_OFFSET UNITYSDK_OFFSET(0x19EFE760)
+#define KGJEGIIFPMF_DJHMJLLENBP_OFFSET UNITYSDK_OFFSET(0x19EFE4F0)
+#define KGJEGIIFPMF_ECFCHHHJCOI_OFFSET UNITYSDK_OFFSET(0x19EFE490)
+#define KGJEGIIFPMF_IIMLHOGHFEL_OFFSET UNITYSDK_OFFSET(0x19EFE770)
+#define KGJEGIIFPMF_INFFDFMCNFC_OFFSET UNITYSDK_OFFSET(0x19EFE6E0)
+#define KGJEGIIFPMF_KCKBCNFPGCM_OFFSET UNITYSDK_OFFSET(0x19EFE750)
+#define KGJEGIIFPMF_KOGINABEBLF_OFFSET UNITYSDK_OFFSET(0x19EFE620)
+#define KGJEGIIFPMF_PNNIEINPGNH_OFFSET UNITYSDK_OFFSET(0x19EFE4E0)
+#define KGJEGIIFPMF__CTOR_OFFSET UNITYSDK_OFFSET(0x19EFE700)
+
+inline static constexpr unsigned int KGJEGIIFPMF_TypeDefinitionIndex = 57969;
+
+class KGJEGIIFPMF
+{
+public:
+	::GANPOKIFOBM_1<::POHFHEDEPIP>* HPCDBAFOKGA; // 0x230
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 BAAAJPHONDL()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_BAAAJPHONDL_OFFSET))(this);
+	}
+
+	::UnityEngine::Vector2 ECFCHHHJCOI()
+	{
+		return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_ECFCHHHJCOI_OFFSET))(this);
+	}
+
+	::System::Boolean PNNIEINPGNH()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_PNNIEINPGNH_OFFSET))(this);
+	}
+
+	::System::Boolean DJHMJLLENBP()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_DJHMJLLENBP_OFFSET))(this);
+	}
+
+	::UnityEngine::RectTransform* BDIPNCMOGFN()
+	{
+		return ((::UnityEngine::RectTransform*(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_BDIPNCMOGFN_OFFSET))(this);
+	}
+
+	::GANPOKIFOBM_1<::POHFHEDEPIP>* KOGINABEBLF()
+	{
+		return ((::GANPOKIFOBM_1<::POHFHEDEPIP>*(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_KOGINABEBLF_OFFSET))(this);
+	}
+
+	::NDBGKBBPBHK INFFDFMCNFC()
+	{
+		return ((::NDBGKBBPBHK(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_INFFDFMCNFC_OFFSET))(this);
+	}
+
+	::System::Single CBNHNCLIKDE()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_CBNHNCLIKDE_OFFSET))(this);
+	}
+
+	::UnityEngine::Vector2 KCKBCNFPGCM()
+	{
+		return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_KCKBCNFPGCM_OFFSET))(this);
+	}
+
+	::System::Int32 CMCDKFIHFGB()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_CMCDKFIHFGB_OFFSET))(this);
+	}
+
+	::POHFHEDEPIP IIMLHOGHFEL()
+	{
+		return ((::POHFHEDEPIP(*)(::PVOID))((::PBYTE)hIl2Cpp + KGJEGIIFPMF_IIMLHOGHFEL_OFFSET))(this);
+	}
+};

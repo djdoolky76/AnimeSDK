@@ -19,44 +19,43 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1F0825C0)
-#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1F084EB0)
-#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1F084F10)
-#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1F084EC0)
-#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1F0825B0)
-#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0825A0)
+#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x207346E0)
+#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x20736FA0)
+#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x20737000)
+#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x20736FB0)
+#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x207346D0)
+#define DIGITALOPUS_MB_CORE_MB_TEXTUREARRAYS___CREATEATLASESCOROUTINESINGLERESULTMATERIAL_D__6__CTOR_OFFSET UNITYSDK_OFFSET(0x207346C0)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB_TextureArrays___CreateAtlasesCoroutineSingleResultMaterial_d__6_TypeDefinitionIndex = 96373;
+	inline static constexpr unsigned int MB_TextureArrays___CreateAtlasesCoroutineSingleResultMaterial_d__6_TypeDefinitionIndex = 100419;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6>
 	class MB_TextureArrays___CreateAtlasesCoroutineSingleResultMaterial_d__6 : public ::System::Object
 	{
 	public:
-		::DigitalOpus::MB::Core::MB2_EditorMethodsInterface* editorMethods; // 0x10
-		::Il2CppArray<::MB_TextureArrayFormatSet*>* textureArrayOutputFormats; // 0x18
-		::System::Object* __2__current; // 0x20
-		::MB_MultiMaterialTexArray* resMatConfig; // 0x28
-		::MB_TextureArrayResultMaterial* bakedMatsAndSlicesResMat; // 0x30
-		::System::Collections::Generic::List_1<::System::Object*>* _generatedTemporaryAtlases_5__3; // 0x38
-		::System::Collections::Generic::List_1<::System::String*>* texPropNamesToIgnore; // 0x40
-		::MB_AtlasesAndRects* _sliceAtlasesAndRectOutput_5__8; // 0x48
-		::System::Collections::Generic::List_1<::MB_TexArraySliceRendererMatPair*>* _srcMatAndObjPairs_5__6; // 0x50
-		::DigitalOpus::MB::Core::MB3_TextureCombiner* combiner; // 0x58
-		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* objsToMesh; // 0x60
-		::DigitalOpus::MB::Core::MB3_TextureCombiner_CombineTexturesIntoAtlasesCoroutineResult* _coroutineResult2_5__7; // 0x68
-		::System::Collections::Generic::List_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>* customShaderProperties; // 0x70
-		::System::Collections::Generic::List_1<::MB_TexArraySlice*>* _slicesConfig_5__4; // 0x78
-		::DigitalOpus::MB::Core::MB3_TextureCombiner_CreateAtlasesCoroutineResult* coroutineResult; // 0x80
-		::DigitalOpus::MB::Core::ProgressUpdateDelegate* progressInfo; // 0x88
-		::System::Int32 _sliceIdx_5__5; // 0x90
-		::System::Int32 __1__state; // 0x94
-		::System::Boolean saveAtlasesAsAssets; // 0x98
-		::System::Byte _padding0[0x3];
-		::DigitalOpus::MB::Core::MB2_LogLevel _LOG_LEVEL_5__2; // 0x9C
-		::System::Int32 resMatIdx; // 0xA0
-		::System::Single maxTimePerFrame; // 0xA4
+		::System::Collections::Generic::List_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>* customShaderProperties; // 0x10
+		::MB_TextureArrayResultMaterial* bakedMatsAndSlicesResMat; // 0x18
+		::DigitalOpus::MB::Core::ProgressUpdateDelegate* progressInfo; // 0x20
+		::MB_AtlasesAndRects* _sliceAtlasesAndRectOutput_5__8; // 0x28
+		::MB_MultiMaterialTexArray* resMatConfig; // 0x30
+		::DigitalOpus::MB::Core::MB3_TextureCombiner* combiner; // 0x38
+		::DigitalOpus::MB::Core::MB2_EditorMethodsInterface* editorMethods; // 0x40
+		::System::Object* __2__current; // 0x48
+		::Il2CppArray<::MB_TextureArrayFormatSet*>* textureArrayOutputFormats; // 0x50
+		::System::Collections::Generic::List_1<::System::String*>* texPropNamesToIgnore; // 0x58
+		::DigitalOpus::MB::Core::MB3_TextureCombiner_CreateAtlasesCoroutineResult* coroutineResult; // 0x60
+		::System::Collections::Generic::List_1<::System::Object*>* _generatedTemporaryAtlases_5__3; // 0x68
+		::System::Collections::Generic::List_1<::MB_TexArraySlice*>* _slicesConfig_5__4; // 0x70
+		::DigitalOpus::MB::Core::MB3_TextureCombiner_CombineTexturesIntoAtlasesCoroutineResult* _coroutineResult2_5__7; // 0x78
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* objsToMesh; // 0x80
+		::System::Collections::Generic::List_1<::MB_TexArraySliceRendererMatPair*>* _srcMatAndObjPairs_5__6; // 0x88
+		::DigitalOpus::MB::Core::MB2_LogLevel _LOG_LEVEL_5__2; // 0x90
+		::System::Single maxTimePerFrame; // 0x94
+		::System::Int32 __1__state; // 0x98
+		::System::Int32 resMatIdx; // 0x9C
+		::System::Int32 _sliceIdx_5__5; // 0xA0
+		::System::Boolean saveAtlasesAsAssets; // 0xA4
 
 		::System::Void _ctor(::System::Int32 __1__state)
 		{

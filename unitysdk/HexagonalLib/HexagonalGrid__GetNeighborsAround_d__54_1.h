@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerator
 
 namespace HexagonalLib
 {
-	inline static constexpr unsigned int HexagonalGrid__GetNeighborsAround_d__54_1_TypeDefinitionIndex = 28719;
+	inline static constexpr unsigned int HexagonalGrid__GetNeighborsAround_d__54_1_TypeDefinitionIndex = 29927;
 
 	template <typename T>
 	class HexagonalGrid__GetNeighborsAround_d__54_1 : public ::System::Object

@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectPoolThreadSafe_1_ObjectHandler_1_TypeDefinitionIndex = 8111;
+	inline static constexpr unsigned int ObjectPoolThreadSafe_1_ObjectHandler_1_TypeDefinitionIndex = 8154;
 
 	template <typename T>
 	struct alignas(8) ObjectPoolThreadSafe_1_ObjectHandler_1

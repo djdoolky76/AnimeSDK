@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int MaterialDebugMode_TypeDefinitionIndex = 5911;
+	inline static constexpr unsigned int MaterialDebugMode_TypeDefinitionIndex = 5914;
 
 	enum class MaterialDebugMode : ::System::Int32
 	{

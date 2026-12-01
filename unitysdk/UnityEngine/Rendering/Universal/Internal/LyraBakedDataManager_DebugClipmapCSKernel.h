@@ -3,14 +3,14 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int LyraBakedDataManager_DebugClipmapCSKernel_TypeDefinitionIndex = 26746;
+	inline static constexpr unsigned int LyraBakedDataManager_DebugClipmapCSKernel_TypeDefinitionIndex = 27291;
 
 	enum class LyraBakedDataManager_DebugClipmapCSKernel : ::System::Int32
 	{
-		kInitSceneVoxelVisualizationBuffer = 0,
+		kMinKernelCount = 10,
 		kDiffSceneVoxelClipmap = 3,
 		kUnpackSectorSceneVoxelForDebug = 1,
-		kMinKernelCount = 10,
+		kInitSceneVoxelVisualizationBuffer = 0,
 		kFullCompressSceneVoxelClipmap = 2,
 		kClearVoxelVisualizationIndirectDrawBuffer = 9,
 	};

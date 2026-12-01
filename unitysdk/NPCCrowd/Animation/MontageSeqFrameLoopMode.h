@@ -3,11 +3,11 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageSeqFrameLoopMode_TypeDefinitionIndex = 86641;
+	inline static constexpr unsigned int MontageSeqFrameLoopMode_TypeDefinitionIndex = 74065;
 
 	enum class MontageSeqFrameLoopMode : ::System::Byte
 	{
-		Once = 1,
 		Loop = 0,
+		Once = 1,
 	};
 }

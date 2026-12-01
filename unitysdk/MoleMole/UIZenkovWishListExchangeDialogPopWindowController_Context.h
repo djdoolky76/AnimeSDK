@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZENKOVWISHLISTEXCHANGEDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12C14000)
+#define MOLEMOLE_UIZENKOVWISHLISTEXCHANGEDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13E4D740)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovWishListExchangeDialogPopWindowController_Context_TypeDefinitionIndex = 59439;
+	inline static constexpr unsigned int UIZenkovWishListExchangeDialogPopWindowController_Context_TypeDefinitionIndex = 44803;
 
 	class UIZenkovWishListExchangeDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

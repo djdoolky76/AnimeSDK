@@ -4,12 +4,12 @@
 #include "unitysdk/StateTreeCore/StateTreeExecutionContext.h"
 #include "unitysdk/UnrealTypes/FReadOnlyStructView.h"
 
-#define NPCCROWD_ABILITY_VIRTUALPROXY_STATETREECROWDCONDITIONBASE_TESTCONDITION_OFFSET UNITYSDK_OFFSET(0xB2D1670)
-#define NPCCROWD_ABILITY_VIRTUALPROXY_STATETREECROWDCONDITIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0xB2D1660)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_STATETREECROWDCONDITIONBASE_TESTCONDITION_OFFSET UNITYSDK_OFFSET(0x108A4780)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_STATETREECROWDCONDITIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x108A4770)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int VirtualProxy_StateTreeCrowdConditionBase_TypeDefinitionIndex = 64041;
+	inline static constexpr unsigned int VirtualProxy_StateTreeCrowdConditionBase_TypeDefinitionIndex = 56667;
 
 	class VirtualProxy_StateTreeCrowdConditionBase : public ::StateTreeCore::VirtualProxy_StateTreeConditionBase
 	{

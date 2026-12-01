@@ -3,21 +3,21 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleInfoSkillChildWindowController_SubViewType_TypeDefinitionIndex = 89364;
+	inline static constexpr unsigned int UIRoleInfoSkillChildWindowController_SubViewType_TypeDefinitionIndex = 93308;
 
 	enum class UIRoleInfoSkillChildWindowController_SubViewType : ::System::Int32
 	{
-		TabBtns = 3,
-		SelectedMode = 11,
+		LevelUpButton = 8,
+		Backgrounds = 9,
+		Detail = 5,
 		DetailTitle = 4,
 		ItemsList = 7,
-		Backgrounds = 9,
-		LevelUpButton = 8,
+		SelectedMode = 11,
+		TabBtns = 3,
 		EnumCount = 10,
+		RecommendBtn = 2,
 		TutorialBtn = 1,
 		AwakeBtn = 0,
 		Attribute = 6,
-		RecommendBtn = 2,
-		Detail = 5,
 	};
 }

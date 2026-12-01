@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int INodeReference_TypeDefinitionIndex = 30828;
+	inline static constexpr unsigned int INodeReference_TypeDefinitionIndex = 30854;
 
 	class INodeReference
 	{

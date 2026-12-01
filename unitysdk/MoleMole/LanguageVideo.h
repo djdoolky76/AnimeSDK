@@ -6,11 +6,11 @@
 namespace MoleMole { class ConfigVideo; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_LANGUAGEVIDEO__CTOR_OFFSET UNITYSDK_OFFSET(0x1A90BA60)
+#define MOLEMOLE_LANGUAGEVIDEO__CTOR_OFFSET UNITYSDK_OFFSET(0x18CE2550)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LanguageVideo_TypeDefinitionIndex = 59715;
+	inline static constexpr unsigned int LanguageVideo_TypeDefinitionIndex = 90878;
 
 	class LanguageVideo : public ::System::Object
 	{

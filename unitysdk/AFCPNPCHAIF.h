@@ -1,0 +1,54 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NBLENHIIEKO.h"
+
+class EHLNPLGKJNK;
+class NIFJNBKJJEF;
+class OJGCEIIFNNP;
+namespace System { class Object; }
+
+#define AFCPNPCHAIF_DCBODJPOFAA_OFFSET UNITYSDK_OFFSET(0x15168050)
+#define AFCPNPCHAIF_EKDGKIDBANN_OFFSET UNITYSDK_OFFSET(0x15168080)
+#define AFCPNPCHAIF_LBEMDJJAGNE_OFFSET UNITYSDK_OFFSET(0x15167E80)
+#define AFCPNPCHAIF_LKCCEIPEIAD_OFFSET UNITYSDK_OFFSET(0x15168060)
+#define AFCPNPCHAIF_MMAPFEFHGCC_OFFSET UNITYSDK_OFFSET(0x15168070)
+#define AFCPNPCHAIF__CTOR_OFFSET UNITYSDK_OFFSET(0x15168040)
+
+inline static constexpr unsigned int AFCPNPCHAIF_TypeDefinitionIndex = 83262;
+
+class AFCPNPCHAIF : public ::NBLENHIIEKO
+{
+public:
+	::EHLNPLGKJNK* _GJPNLGFANKG_k__BackingField; // 0x10
+	::OJGCEIIFNNP* _MFKKNCHGPIM_k__BackingField; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCPNPCHAIF__CTOR_OFFSET))(this);
+	}
+
+	::NIFJNBKJJEF* LBEMDJJAGNE(::Il2CppArray<::System::Object*>* HMJHJIICPOM)
+	{
+		return ((::NIFJNBKJJEF*(*)(::PVOID, ::Il2CppArray<::System::Object*>*))((::PBYTE)hIl2Cpp + AFCPNPCHAIF_LBEMDJJAGNE_OFFSET))(this, HMJHJIICPOM);
+	}
+
+	::System::Void DCBODJPOFAA(::EHLNPLGKJNK* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EHLNPLGKJNK*))((::PBYTE)hIl2Cpp + AFCPNPCHAIF_DCBODJPOFAA_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::EHLNPLGKJNK* LKCCEIPEIAD()
+	{
+		return ((::EHLNPLGKJNK*(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCPNPCHAIF_LKCCEIPEIAD_OFFSET))(this);
+	}
+
+	::System::Void MMAPFEFHGCC(::OJGCEIIFNNP* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OJGCEIIFNNP*))((::PBYTE)hIl2Cpp + AFCPNPCHAIF_MMAPFEFHGCC_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::OJGCEIIFNNP* EKDGKIDBANN()
+	{
+		return ((::OJGCEIIFNNP*(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCPNPCHAIF_EKDGKIDBANN_OFFSET))(this);
+	}
+};

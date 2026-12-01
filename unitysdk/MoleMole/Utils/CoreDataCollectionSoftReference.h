@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_UTILS_COREDATACOLLECTIONSOFTREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0xE5444A0)
+#define MOLEMOLE_UTILS_COREDATACOLLECTIONSOFTREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x17398F60)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int CoreDataCollectionSoftReference_TypeDefinitionIndex = 90474;
+	inline static constexpr unsigned int CoreDataCollectionSoftReference_TypeDefinitionIndex = 42903;
 
 	class CoreDataCollectionSoftReference
 	{

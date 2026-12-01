@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FOUNDATION_VERSIONFILEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB30AA0)
+#define FOUNDATION_VERSIONFILEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0D7730)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int VersionFileInfo_TypeDefinitionIndex = 8018;
+	inline static constexpr unsigned int VersionFileInfo_TypeDefinitionIndex = 8461;
 
 	class VersionFileInfo : public ::System::Object
 	{

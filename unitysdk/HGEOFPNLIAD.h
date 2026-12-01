@@ -1,0 +1,107 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FDCDLJJINGH.h"
+#include "unitysdk/System/Object.h"
+
+class MFMJJPPCBLI;
+
+#define HGEOFPNLIAD_DAGMBDGMOFO_OFFSET UNITYSDK_OFFSET(0x169410B0)
+#define HGEOFPNLIAD_DEJAHGEBLEO_OFFSET UNITYSDK_OFFSET(0x169417E0)
+#define HGEOFPNLIAD_DJOBENINBLG_OFFSET UNITYSDK_OFFSET(0x16941470)
+#define HGEOFPNLIAD_GKHIHANBGGL_OFFSET UNITYSDK_OFFSET(0x16941330)
+#define HGEOFPNLIAD_HEJHAGHBFNO_OFFSET UNITYSDK_OFFSET(0x169410A0)
+#define HGEOFPNLIAD_IGFDPJGBDIP_OFFSET UNITYSDK_OFFSET(0x169411F0)
+#define HGEOFPNLIAD_JKHKIGAJAMC_OFFSET UNITYSDK_OFFSET(0x169416A0)
+#define HGEOFPNLIAD_KPPBODFKOGM_OFFSET UNITYSDK_OFFSET(0x16940F60)
+#define HGEOFPNLIAD_LHFANFEPJHL_OFFSET UNITYSDK_OFFSET(0x16940E10)
+#define HGEOFPNLIAD_MCLJDDDAOOO_OFFSET UNITYSDK_OFFSET(0x16941560)
+#define HGEOFPNLIAD_OCNJGKKBFEM_OFFSET UNITYSDK_OFFSET(0x16940E20)
+#define HGEOFPNLIAD_OKHJEHPLIMO_OFFSET UNITYSDK_OFFSET(0x16940CD0)
+#define HGEOFPNLIAD__CTOR_OFFSET UNITYSDK_OFFSET(0x16940CC0)
+
+inline static constexpr unsigned int HGEOFPNLIAD_TypeDefinitionIndex = 17345;
+
+class HGEOFPNLIAD : public ::System::Object
+{
+public:
+	::MFMJJPPCBLI* GBBGOOHABJA; // 0x10
+	::FDCDLJJINGH PCKGGOHFLAO; // 0x18
+	::System::Boolean _NHGDANABGNJ_k__BackingField; // 0x28
+	::System::Byte FAENICJPIJI; // 0x29
+	::System::Byte IBBLKMJBGBE; // 0x2A
+	::System::Byte NALJFKDIGOE; // 0x2B
+	::System::Int32 HDGDNHAAAAC; // 0x2C
+	::System::Int32 JMACADGHCGH; // 0x30
+	::System::Int32 EDCBBEGOPLG; // 0x34
+	::System::Int32 JLEBBJEKPKE; // 0x38
+	::System::Int32 DFJPEKAJFLM; // 0x3C
+	::System::Int32 GNKAMCDLMPN; // 0x40
+	::System::Int32 LLKKKECODOM; // 0x44
+	::System::Int32 NJFCINNOBLA; // 0x48
+	::System::Int32 HMJMMPEEFNJ; // 0x4C
+
+	::System::Void _ctor(::FDCDLJJINGH PHHDCIKMJBO, ::MFMJJPPCBLI* HCKFGMGHFLF)
+	{
+		return ((::System::Void(*)(::PVOID, ::FDCDLJJINGH, ::MFMJJPPCBLI*))((::PBYTE)hIl2Cpp + HGEOFPNLIAD__CTOR_OFFSET))(this, PHHDCIKMJBO, HCKFGMGHFLF);
+	}
+
+	::System::Int32 OKHJEHPLIMO()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_OKHJEHPLIMO_OFFSET))(this);
+	}
+
+	::System::Boolean LHFANFEPJHL()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_LHFANFEPJHL_OFFSET))(this);
+	}
+
+	::System::Int32 OCNJGKKBFEM()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_OCNJGKKBFEM_OFFSET))(this);
+	}
+
+	::System::Int32 KPPBODFKOGM()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_KPPBODFKOGM_OFFSET))(this);
+	}
+
+	::System::Void HEJHAGHBFNO(::System::Boolean HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_HEJHAGHBFNO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Int32 DAGMBDGMOFO()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_DAGMBDGMOFO_OFFSET))(this);
+	}
+
+	::System::Int32 IGFDPJGBDIP()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_IGFDPJGBDIP_OFFSET))(this);
+	}
+
+	::System::Int32 GKHIHANBGGL()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_GKHIHANBGGL_OFFSET))(this);
+	}
+
+	::System::Void DJOBENINBLG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_DJOBENINBLG_OFFSET))(this);
+	}
+
+	::System::Int32 MCLJDDDAOOO()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_MCLJDDDAOOO_OFFSET))(this);
+	}
+
+	::System::Int32 JKHKIGAJAMC()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_JKHKIGAJAMC_OFFSET))(this);
+	}
+
+	::System::Int32 DEJAHGEBLEO()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEOFPNLIAD_DEJAHGEBLEO_OFFSET))(this);
+	}
+};

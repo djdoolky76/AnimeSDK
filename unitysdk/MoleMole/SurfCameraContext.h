@@ -6,11 +6,11 @@
 
 namespace MoleMole::Config { class ConfigSurfVehicle; }
 
-#define MOLEMOLE_SURFCAMERACONTEXT_RESET_OFFSET UNITYSDK_OFFSET(0x715C80)
+#define MOLEMOLE_SURFCAMERACONTEXT_RESET_OFFSET UNITYSDK_OFFSET(0x81D130)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SurfCameraContext_TypeDefinitionIndex = 40997;
+	inline static constexpr unsigned int SurfCameraContext_TypeDefinitionIndex = 72014;
 
 	struct alignas(4) SurfCameraContext
 	{

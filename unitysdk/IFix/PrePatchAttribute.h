@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define IFIX_PREPATCHATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E432F90)
+#define IFIX_PREPATCHATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A0720)
 
 namespace IFix
 {
-	inline static constexpr unsigned int PrePatchAttribute_TypeDefinitionIndex = 6924;
+	inline static constexpr unsigned int PrePatchAttribute_TypeDefinitionIndex = 6927;
 
 	class PrePatchAttribute : public ::System::Attribute
 	{

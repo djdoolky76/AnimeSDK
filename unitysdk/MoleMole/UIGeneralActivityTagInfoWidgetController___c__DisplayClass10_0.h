@@ -6,18 +6,18 @@ namespace MoleMole { class UIGeneralActivityTagInfoWidgetController; }
 namespace System { class Action; }
 namespace UnityEngine::UI::Extension { class UITimeWidget; }
 
-#define MOLEMOLE_UIGENERALACTIVITYTAGINFOWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x166B44A0)
-#define MOLEMOLE_UIGENERALACTIVITYTAGINFOWIDGETCONTROLLER___C__DISPLAYCLASS10_0__REFRESHTIMEINFO_B__0_OFFSET UNITYSDK_OFFSET(0x166B44B0)
+#define MOLEMOLE_UIGENERALACTIVITYTAGINFOWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18550530)
+#define MOLEMOLE_UIGENERALACTIVITYTAGINFOWIDGETCONTROLLER___C__DISPLAYCLASS10_0__REFRESHTIMEINFO_B__0_OFFSET UNITYSDK_OFFSET(0x18550540)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralActivityTagInfoWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 76458;
+	inline static constexpr unsigned int UIGeneralActivityTagInfoWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 81467;
 
 	class UIGeneralActivityTagInfoWidgetController___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::System::Action* endCallback; // 0x10
-		::MoleMole::UIGeneralActivityTagInfoWidgetController* __4__this; // 0x18
+		::MoleMole::UIGeneralActivityTagInfoWidgetController* __4__this; // 0x10
+		::System::Action* endCallback; // 0x18
 
 		::System::Void _ctor()
 		{

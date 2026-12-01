@@ -3,7 +3,7 @@
 
 namespace UnityEngine::SceneManagement
 {
-	inline static constexpr unsigned int LoadSceneMode_TypeDefinitionIndex = 5521;
+	inline static constexpr unsigned int LoadSceneMode_TypeDefinitionIndex = 5524;
 
 	enum class LoadSceneMode : ::System::Int32
 	{

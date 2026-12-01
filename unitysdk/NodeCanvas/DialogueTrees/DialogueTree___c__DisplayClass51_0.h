@@ -5,12 +5,12 @@
 namespace NodeCanvas::DialogueTrees { class DialogueTree_ActorParameter; }
 namespace System { class String; }
 
-#define NODECANVAS_DIALOGUETREES_DIALOGUETREE___C__DISPLAYCLASS51_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B3910)
-#define NODECANVAS_DIALOGUETREES_DIALOGUETREE___C__DISPLAYCLASS51_0__SETACTORREFERENCE_B__0_OFFSET UNITYSDK_OFFSET(0x1E7B3920)
+#define NODECANVAS_DIALOGUETREES_DIALOGUETREE___C__DISPLAYCLASS51_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FED30C0)
+#define NODECANVAS_DIALOGUETREES_DIALOGUETREE___C__DISPLAYCLASS51_0__SETACTORREFERENCE_B__0_OFFSET UNITYSDK_OFFSET(0x1FED30D0)
 
 namespace NodeCanvas::DialogueTrees
 {
-	inline static constexpr unsigned int DialogueTree___c__DisplayClass51_0_TypeDefinitionIndex = 30487;
+	inline static constexpr unsigned int DialogueTree___c__DisplayClass51_0_TypeDefinitionIndex = 30556;
 
 	class DialogueTree___c__DisplayClass51_0 : public ::System::Object
 	{

@@ -5,11 +5,11 @@
 namespace BehaviorDesigner::Runtime { class SharedVariable; }
 namespace System { class String; }
 
-#define BEHAVIORDESIGNER_RUNTIME_GENERICVARIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFE060)
+#define BEHAVIORDESIGNER_RUNTIME_GENERICVARIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x202009B0)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int GenericVariable_TypeDefinitionIndex = 33464;
+	inline static constexpr unsigned int GenericVariable_TypeDefinitionIndex = 34372;
 
 	class GenericVariable : public ::System::Object
 	{

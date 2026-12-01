@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_PhoneRegisterActionParam_TypeDefinitionIndex = 35854;
+	inline static constexpr unsigned int UIConstants_PhoneRegisterActionParam_TypeDefinitionIndex = 36769;
 
 	class UIConstants_PhoneRegisterActionParam : public ::System::Object
 	{

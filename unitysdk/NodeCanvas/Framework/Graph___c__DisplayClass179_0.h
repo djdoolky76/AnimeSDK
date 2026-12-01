@@ -5,12 +5,12 @@
 
 namespace NodeCanvas::Framework { class Graph; }
 
-#define NODECANVAS_FRAMEWORK_GRAPH___C__DISPLAYCLASS179_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF54F80)
-#define NODECANVAS_FRAMEWORK_GRAPH___C__DISPLAYCLASS179_0__LOADOVERWRITE_B__0_OFFSET UNITYSDK_OFFSET(0x1EF54F90)
+#define NODECANVAS_FRAMEWORK_GRAPH___C__DISPLAYCLASS179_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20615930)
+#define NODECANVAS_FRAMEWORK_GRAPH___C__DISPLAYCLASS179_0__LOADOVERWRITE_B__0_OFFSET UNITYSDK_OFFSET(0x20615940)
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int Graph___c__DisplayClass179_0_TypeDefinitionIndex = 30027;
+	inline static constexpr unsigned int Graph___c__DisplayClass179_0_TypeDefinitionIndex = 30480;
 
 	class Graph___c__DisplayClass179_0 : public ::System::Object
 	{

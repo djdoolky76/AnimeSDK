@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JNHGEEOLJKL.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/PPPCOEPIBHN.h"
 
-#define MOLEMOLE_UICAMPIDLEPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x180677A0)
+#define MOLEMOLE_UICAMPIDLEPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193D9440)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICampIdlePageControllerContext_TypeDefinitionIndex = 67114;
+	inline static constexpr unsigned int UICampIdlePageControllerContext_TypeDefinitionIndex = 44623;
 
 	class UICampIdlePageControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Int32 initNodeID; // 0x28
-		::JNHGEEOLJKL playType; // 0x2C
+		::PPPCOEPIBHN playType; // 0x28
+		::System::Int32 initNodeID; // 0x2C
 
 		::System::Void _ctor()
 		{

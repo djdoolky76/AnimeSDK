@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int _PrivateImplementationDetails__C10A47635B6CC0B8___StaticArrayInitTypeSize_24_TypeDefinitionIndex = 31234;
+inline static constexpr unsigned int _PrivateImplementationDetails__C10A47635B6CC0B8___StaticArrayInitTypeSize_24_TypeDefinitionIndex = 32143;
 
 struct alignas(4) _PrivateImplementationDetails__C10A47635B6CC0B8___StaticArrayInitTypeSize_24
 {

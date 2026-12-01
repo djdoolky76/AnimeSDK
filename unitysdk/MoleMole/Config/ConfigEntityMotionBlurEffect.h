@@ -8,33 +8,33 @@
 
 namespace MoleMole::Config { class ScreenEffectFloat; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETCLAMP_OFFSET UNITYSDK_OFFSET(0xFAC0340)
-#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETDIRECTION_OFFSET UNITYSDK_OFFSET(0xFAC01E0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0xFAC00F0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETMODE_OFFSET UNITYSDK_OFFSET(0xFAC0170)
-#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETMOTIONVECTORBLENDRADIUS_OFFSET UNITYSDK_OFFSET(0xFAC0250)
-#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETQUALITY_OFFSET UNITYSDK_OFFSET(0xFAC02D0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0xFAC03C0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETCLAMP_OFFSET UNITYSDK_OFFSET(0x125AE790)
+#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETDIRECTION_OFFSET UNITYSDK_OFFSET(0x125AE630)
+#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x125AE540)
+#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETMODE_OFFSET UNITYSDK_OFFSET(0x125AE5C0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETMOTIONVECTORBLENDRADIUS_OFFSET UNITYSDK_OFFSET(0x125AE6A0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT_GETQUALITY_OFFSET UNITYSDK_OFFSET(0x125AE720)
+#define MOLEMOLE_CONFIG_CONFIGENTITYMOTIONBLUREFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x125AE810)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityMotionBlurEffect_TypeDefinitionIndex = 88244;
+	inline static constexpr unsigned int ConfigEntityMotionBlurEffect_TypeDefinitionIndex = 78078;
 
 	class ConfigEntityMotionBlurEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
 		::MoleMole::Config::ScreenEffectFloat* motionVectorBlendRadius; // 0x40
-		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x48
-		::MoleMole::Config::ScreenEffectFloat* clamp; // 0x50
-		::UnityEngine::NAPRenderPipeline0::MotionBlurMode mode; // 0x58
-		::MoleMole::Config::ScreenEffectFieldHandleType modeHandleType; // 0x5C
-		::UnityEngine::NAPRenderPipeline0::MotionBlurQuality quality; // 0x60
+		::MoleMole::Config::ScreenEffectFloat* clamp; // 0x48
+		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x50
+		::MoleMole::Config::ScreenEffectFieldHandleType qualityHandleType; // 0x58
+		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x5C
+		::MoleMole::Config::ScreenEffectFieldHandleType directionHandleType; // 0x60
 		::UnityEngine::NAPRenderPipeline0::MotionBlurDirection direction; // 0x64
-		::MoleMole::Config::ScreenEffectFieldHandleType clampHandleType; // 0x68
-		::MoleMole::Config::ScreenEffectFieldHandleType directionHandleType; // 0x6C
-		::MoleMole::Config::ScreenEffectFieldHandleType qualityHandleType; // 0x70
-		::MoleMole::Config::ScreenEffectFieldHandleType motionVectorBlendRadiusHandleType; // 0x74
-		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x78
+		::MoleMole::Config::ScreenEffectFieldHandleType modeHandleType; // 0x68
+		::MoleMole::Config::ScreenEffectFieldHandleType clampHandleType; // 0x6C
+		::UnityEngine::NAPRenderPipeline0::MotionBlurQuality quality; // 0x70
+		::UnityEngine::NAPRenderPipeline0::MotionBlurMode mode; // 0x74
+		::MoleMole::Config::ScreenEffectFieldHandleType motionVectorBlendRadiusHandleType; // 0x78
 
 		::System::Void _ctor()
 		{

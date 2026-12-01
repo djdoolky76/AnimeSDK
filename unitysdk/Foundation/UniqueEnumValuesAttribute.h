@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define FOUNDATION_UNIQUEENUMVALUESATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3A7DC0)
+#define FOUNDATION_UNIQUEENUMVALUESATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20AAE510)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int UniqueEnumValuesAttribute_TypeDefinitionIndex = 7875;
+	inline static constexpr unsigned int UniqueEnumValuesAttribute_TypeDefinitionIndex = 7830;
 
 	class UniqueEnumValuesAttribute : public ::System::Attribute
 	{

@@ -2,25 +2,25 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-class AMODCFDGAKB;
+class MCIFKNCBKEI;
 
-#define MOLEMOLE_ITEMDEPRECATEDDIALOGMESSAGE_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x1246A7E0)
-#define MOLEMOLE_ITEMDEPRECATEDDIALOGMESSAGE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x1246A820)
-#define MOLEMOLE_ITEMDEPRECATEDDIALOGMESSAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1246A7F0)
+#define MOLEMOLE_ITEMDEPRECATEDDIALOGMESSAGE_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x147E2E50)
+#define MOLEMOLE_ITEMDEPRECATEDDIALOGMESSAGE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x147E2E90)
+#define MOLEMOLE_ITEMDEPRECATEDDIALOGMESSAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x147E2E60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ItemDeprecatedDialogMessage_TypeDefinitionIndex = 83781;
+	inline static constexpr unsigned int ItemDeprecatedDialogMessage_TypeDefinitionIndex = 66396;
 
 	class ItemDeprecatedDialogMessage : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::AMODCFDGAKB* _oldItem; // 0x28
-		::AMODCFDGAKB* _newItem; // 0x30
+		::MCIFKNCBKEI* _oldItem; // 0x28
+		::MCIFKNCBKEI* _newItem; // 0x30
 
-		::System::Void _ctor(::AMODCFDGAKB* oldItem, ::AMODCFDGAKB* newItem)
+		::System::Void _ctor(::MCIFKNCBKEI* oldItem, ::MCIFKNCBKEI* newItem)
 		{
-			return ((::System::Void(*)(::PVOID, ::AMODCFDGAKB*, ::AMODCFDGAKB*))((::PBYTE)hIl2Cpp + MOLEMOLE_ITEMDEPRECATEDDIALOGMESSAGE__CTOR_OFFSET))(this, oldItem, newItem);
+			return ((::System::Void(*)(::PVOID, ::MCIFKNCBKEI*, ::MCIFKNCBKEI*))((::PBYTE)hIl2Cpp + MOLEMOLE_ITEMDEPRECATEDDIALOGMESSAGE__CTOR_OFFSET))(this, oldItem, newItem);
 		}
 
 		::System::Int32 get_Priority()

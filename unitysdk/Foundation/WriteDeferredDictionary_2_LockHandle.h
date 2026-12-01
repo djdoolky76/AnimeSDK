@@ -6,7 +6,7 @@ namespace Foundation { template <typename T1, typename T2> class WriteDeferredDi
 
 namespace Foundation
 {
-	inline static constexpr unsigned int WriteDeferredDictionary_2_LockHandle_TypeDefinitionIndex = 8692;
+	inline static constexpr unsigned int WriteDeferredDictionary_2_LockHandle_TypeDefinitionIndex = 8631;
 
 	template <typename T1, typename T2>
 	struct alignas(8) WriteDeferredDictionary_2_LockHandle

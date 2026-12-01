@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPBatch
 {
-	inline static constexpr unsigned int BatchItemValueType_TypeDefinitionIndex = 6138;
+	inline static constexpr unsigned int BatchItemValueType_TypeDefinitionIndex = 6141;
 
 	enum class BatchItemValueType : ::System::Int32
 	{

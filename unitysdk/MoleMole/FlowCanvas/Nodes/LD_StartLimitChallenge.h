@@ -3,7 +3,7 @@
 #include "unitysdk/FlowCanvas/Nodes/FlowControlNode.h"
 #include "unitysdk/FlowCanvas/Flow.h"
 
-class DKEHFMFJLDE;
+class LJAKMLJHPDJ;
 namespace FlowCanvas { class FlowInput; }
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
@@ -11,51 +11,51 @@ namespace FlowCanvas { template <typename T> class ValueOutput_1; }
 namespace MoleMole::Battle { class ChallengeSubTypeItem; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONFINISH_OFFSET UNITYSDK_OFFSET(0x1041F2A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONFORCESUCCESSFINISH_OFFSET UNITYSDK_OFFSET(0x1041F370)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONPAUSE_OFFSET UNITYSDK_OFFSET(0x1041F440)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONRESUME_OFFSET UNITYSDK_OFFSET(0x1041F4C0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONSETSUBITEMPROGRESS_OFFSET UNITYSDK_OFFSET(0x1041F540)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONSTART_OFFSET UNITYSDK_OFFSET(0x1041EC80)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1041E7D0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1041F6D0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE__REGISTERPORTS_B__25_0_OFFSET UNITYSDK_OFFSET(0x1041F7D0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE__REGISTERPORTS_B__25_1_OFFSET UNITYSDK_OFFSET(0x1041F7E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE__REGISTERPORTS_B__25_2_OFFSET UNITYSDK_OFFSET(0x1041F7F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE__REGISTERPORTS_B__25_3_OFFSET UNITYSDK_OFFSET(0x1041F8A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONFINISH_OFFSET UNITYSDK_OFFSET(0x1185C480)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONFORCESUCCESSFINISH_OFFSET UNITYSDK_OFFSET(0x1185C550)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONPAUSE_OFFSET UNITYSDK_OFFSET(0x1185C620)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONRESUME_OFFSET UNITYSDK_OFFSET(0x1185C6A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONSETSUBITEMPROGRESS_OFFSET UNITYSDK_OFFSET(0x1185C720)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_ONSTART_OFFSET UNITYSDK_OFFSET(0x1185BE40)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1185B990)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1185C8B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE__REGISTERPORTS_B__25_0_OFFSET UNITYSDK_OFFSET(0x1185C9B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE__REGISTERPORTS_B__25_1_OFFSET UNITYSDK_OFFSET(0x1185C9C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE__REGISTERPORTS_B__25_2_OFFSET UNITYSDK_OFFSET(0x1185C9D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTLIMITCHALLENGE__REGISTERPORTS_B__25_3_OFFSET UNITYSDK_OFFSET(0x1185CA80)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_StartLimitChallenge_TypeDefinitionIndex = 50737;
+	inline static constexpr unsigned int LD_StartLimitChallenge_TypeDefinitionIndex = 52076;
 
 	class LD_StartLimitChallenge : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* FinishOutput; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Boolean>* ReadFromServer; // 0xB0
-		::MoleMole::Battle::ChallengeSubTypeItem* _challengeSubTypeItem; // 0xB8
-		::FlowCanvas::FlowOutput* StartOutput; // 0xC0
-		::FlowCanvas::FlowInput* Resume; // 0xC8
-		::FlowCanvas::FlowOutput* UpdateOutput; // 0xD0
-		::FlowCanvas::ValueInput_1<::System::Boolean>* IsUseItem; // 0xD8
-		::MoleMole::Battle::ChallengeSubTypeItem* _lastSuccessChallengeSubTypeItem; // 0xE0
-		::FlowCanvas::FlowOutput* SubSuccessOutput; // 0xE8
-		::FlowCanvas::FlowInput* DoFinish; // 0xF0
-		::FlowCanvas::ValueInput_1<::System::Int32>* ChallengeID; // 0xF8
-		::DKEHFMFJLDE* challengeItem; // 0x100
-		::FlowCanvas::ValueInput_1<::System::Boolean>* DisableTaimeScale; // 0x108
-		::FlowCanvas::ValueOutput_1<::System::Single>* TimeLeft; // 0x110
-		::FlowCanvas::FlowOutput* Out; // 0x118
-		::FlowCanvas::ValueOutput_1<::System::Single>* NormalizedTime; // 0x120
-		::FlowCanvas::FlowOutput* FailOutput; // 0x128
+		::MoleMole::Battle::ChallengeSubTypeItem* _lastSuccessChallengeSubTypeItem; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Boolean>* IsUseItem; // 0xB0
+		::FlowCanvas::FlowOutput* Out; // 0xB8
+		::FlowCanvas::ValueOutput_1<::System::Single>* TimeLeft; // 0xC0
+		::FlowCanvas::ValueInput_1<::System::Int32>* inputSubItemOffsetProgress; // 0xC8
+		::FlowCanvas::FlowInput* ForceSuccessFinish; // 0xD0
+		::FlowCanvas::ValueOutput_1<::System::Single>* NormalizedTime; // 0xD8
+		::FlowCanvas::FlowOutput* FailOutput; // 0xE0
+		::FlowCanvas::FlowInput* DoFinish; // 0xE8
+		::FlowCanvas::ValueInput_1<::System::Boolean>* DisableTaimeScale; // 0xF0
+		::FlowCanvas::FlowOutput* SubSuccessOutput; // 0xF8
+		::FlowCanvas::FlowOutput* FinishOutput; // 0x100
+		::FlowCanvas::ValueInput_1<::System::Boolean>* ReadFromServer; // 0x108
+		::MoleMole::Battle::ChallengeSubTypeItem* _challengeSubTypeItem; // 0x110
+		::FlowCanvas::FlowOutput* UpdateOutput; // 0x118
+		::FlowCanvas::FlowInput* Pause; // 0x120
+		::FlowCanvas::FlowInput* Start; // 0x128
 		::FlowCanvas::ValueInput_1<::System::Single>* TotalTime; // 0x130
 		::FlowCanvas::FlowInput* DoSetSubItemProgress; // 0x138
-		::FlowCanvas::FlowInput* Pause; // 0x140
-		::System::Collections::Generic::HashSet_1<::MoleMole::Battle::ChallengeSubTypeItem*>* _sucessSubTypeItems; // 0x148
-		::FlowCanvas::ValueInput_1<::System::Int32>* inputSubItemOffsetProgress; // 0x150
-		::FlowCanvas::ValueInput_1<::System::Boolean>* SubSuccessTriggerSelfSuccess; // 0x158
-		::FlowCanvas::FlowInput* Start; // 0x160
-		::FlowCanvas::FlowInput* ForceSuccessFinish; // 0x168
+		::FlowCanvas::ValueInput_1<::System::Int32>* ChallengeID; // 0x140
+		::FlowCanvas::ValueInput_1<::System::Boolean>* SubSuccessTriggerSelfSuccess; // 0x148
+		::System::Collections::Generic::HashSet_1<::MoleMole::Battle::ChallengeSubTypeItem*>* _sucessSubTypeItems; // 0x150
+		::LJAKMLJHPDJ* challengeItem; // 0x158
+		::FlowCanvas::FlowOutput* StartOutput; // 0x160
+		::FlowCanvas::FlowInput* Resume; // 0x168
 		::System::Int32 _challengeIDVar; // 0x170
 
 		::System::Void _ctor()

@@ -4,12 +4,12 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIBANGKOVSPLITPOPWINDOWCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19FAA7C0)
-#define MOLEMOLE_UIBANGKOVSPLITPOPWINDOWCONTROLLER___C__DISPLAYCLASS21_0__ONCONFIRM_B__0_OFFSET UNITYSDK_OFFSET(0x19FAA7D0)
+#define MOLEMOLE_UIBANGKOVSPLITPOPWINDOWCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C004CE0)
+#define MOLEMOLE_UIBANGKOVSPLITPOPWINDOWCONTROLLER___C__DISPLAYCLASS21_0__ONCONFIRM_B__0_OFFSET UNITYSDK_OFFSET(0x1C004CF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovSplitPopWindowController___c__DisplayClass21_0_TypeDefinitionIndex = 90479;
+	inline static constexpr unsigned int UIBangkovSplitPopWindowController___c__DisplayClass21_0_TypeDefinitionIndex = 41799;
 
 	class UIBangkovSplitPopWindowController___c__DisplayClass21_0 : public ::System::Object
 	{

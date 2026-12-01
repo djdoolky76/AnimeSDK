@@ -4,7 +4,7 @@
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int AllocatorManager_BlockHandle_TypeDefinitionIndex = 18008;
+	inline static constexpr unsigned int AllocatorManager_BlockHandle_TypeDefinitionIndex = 18568;
 
 	struct alignas(4) AllocatorManager_BlockHandle
 	{

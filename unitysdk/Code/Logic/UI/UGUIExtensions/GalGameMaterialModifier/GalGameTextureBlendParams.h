@@ -1,16 +1,16 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/PFCMPLCMKBH.h"
+#include "unitysdk/BDLHKPGJGBB.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
 namespace UnityEngine { class Texture2D; }
 
-#define CODE_LOGIC_UI_UGUIEXTENSIONS_GALGAMEMATERIALMODIFIER_GALGAMETEXTUREBLENDPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x16890140)
+#define CODE_LOGIC_UI_UGUIEXTENSIONS_GALGAMEMATERIALMODIFIER_GALGAMETEXTUREBLENDPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x192DB7F0)
 
 namespace Code::Logic::UI::UGUIExtensions::GalGameMaterialModifier
 {
-	inline static constexpr unsigned int GalGameTextureBlendParams_TypeDefinitionIndex = 73992;
+	inline static constexpr unsigned int GalGameTextureBlendParams_TypeDefinitionIndex = 94045;
 
 	class GalGameTextureBlendParams : public ::System::Object
 	{
@@ -20,7 +20,7 @@ namespace Code::Logic::UI::UGUIExtensions::GalGameMaterialModifier
 		::UnityEngine::Color textureColor; // 0x14
 		::System::Byte _padding1[0x4];
 		::UnityEngine::Texture2D* textureBlendTex; // 0x28
-		::PFCMPLCMKBH textureBlendMode; // 0x30
+		::BDLHKPGJGBB textureBlendMode; // 0x30
 
 		::System::Void _ctor()
 		{

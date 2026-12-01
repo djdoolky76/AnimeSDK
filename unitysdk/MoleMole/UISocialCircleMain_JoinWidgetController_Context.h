@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISOCIALCIRCLEMAIN_JOINWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15D63FD0)
+#define MOLEMOLE_UISOCIALCIRCLEMAIN_JOINWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16640030)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleMain_JoinWidgetController_Context_TypeDefinitionIndex = 42244;
+	inline static constexpr unsigned int UISocialCircleMain_JoinWidgetController_Context_TypeDefinitionIndex = 88587;
 
 	class UISocialCircleMain_JoinWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZENKOVSHAREROLEICONWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18C16090)
+#define MOLEMOLE_UIZENKOVSHAREROLEICONWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B1AB540)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovShareRoleIconWidgetController_Context_TypeDefinitionIndex = 76475;
+	inline static constexpr unsigned int UIZenkovShareRoleIconWidgetController_Context_TypeDefinitionIndex = 41961;
 
 	class UIZenkovShareRoleIconWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

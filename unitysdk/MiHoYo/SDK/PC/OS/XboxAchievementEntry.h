@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXACHIEVEMENTENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEC79D0)
+#define MIHOYO_SDK_PC_OS_XBOXACHIEVEMENTENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F856AB0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxAchievementEntry_TypeDefinitionIndex = 19973;
+	inline static constexpr unsigned int XboxAchievementEntry_TypeDefinitionIndex = 20539;
 
 	class XboxAchievementEntry : public ::System::Object
 	{

@@ -8,23 +8,23 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISENTITYALIVE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1465E340)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISENTITYALIVE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1465E210)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISENTITYALIVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1465E690)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISENTITYALIVE__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x1465E6D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISENTITYALIVE_INVOKE_OFFSET UNITYSDK_OFFSET(0x164763B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISENTITYALIVE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x16476280)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISENTITYALIVE__CTOR_OFFSET UNITYSDK_OFFSET(0x16476700)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISENTITYALIVE__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x16476740)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDIsEntityAlive_TypeDefinitionIndex = 84003;
+	inline static constexpr unsigned int LDIsEntityAlive_TypeDefinitionIndex = 64000;
 
 	class LDIsEntityAlive : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowInput* input; // 0xA8
-		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* inputValue; // 0xB0
-		::FlowCanvas::FlowOutput* output; // 0xB8
-		::FlowCanvas::FlowOutput* trueOutput; // 0xC0
-		::FlowCanvas::FlowOutput* falseOutput; // 0xC8
+		::FlowCanvas::FlowOutput* output; // 0xA8
+		::FlowCanvas::FlowOutput* falseOutput; // 0xB0
+		::FlowCanvas::FlowOutput* trueOutput; // 0xB8
+		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* inputValue; // 0xC0
+		::FlowCanvas::FlowInput* input; // 0xC8
 
 		::System::Void _ctor()
 		{

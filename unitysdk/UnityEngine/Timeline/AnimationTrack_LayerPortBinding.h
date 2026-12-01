@@ -6,7 +6,7 @@ namespace UnityEngine::Timeline { class AnimationTrack; }
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int AnimationTrack_LayerPortBinding_TypeDefinitionIndex = 32343;
+	inline static constexpr unsigned int AnimationTrack_LayerPortBinding_TypeDefinitionIndex = 33251;
 
 	struct alignas(8) AnimationTrack_LayerPortBinding
 	{

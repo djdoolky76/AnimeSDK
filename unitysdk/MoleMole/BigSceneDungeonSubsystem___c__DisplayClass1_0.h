@@ -4,12 +4,12 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_BIGSCENEDUNGEONSUBSYSTEM___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11E67EE0)
-#define MOLEMOLE_BIGSCENEDUNGEONSUBSYSTEM___C__DISPLAYCLASS1_0__ENTERSCENEPERFORM_B__0_OFFSET UNITYSDK_OFFSET(0x11E67EF0)
+#define MOLEMOLE_BIGSCENEDUNGEONSUBSYSTEM___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1363A3E0)
+#define MOLEMOLE_BIGSCENEDUNGEONSUBSYSTEM___C__DISPLAYCLASS1_0__ENTERSCENEPERFORM_B__0_OFFSET UNITYSDK_OFFSET(0x1363A3F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BigSceneDungeonSubsystem___c__DisplayClass1_0_TypeDefinitionIndex = 71860;
+	inline static constexpr unsigned int BigSceneDungeonSubsystem___c__DisplayClass1_0_TypeDefinitionIndex = 42754;
 
 	class BigSceneDungeonSubsystem___c__DisplayClass1_0 : public ::System::Object
 	{

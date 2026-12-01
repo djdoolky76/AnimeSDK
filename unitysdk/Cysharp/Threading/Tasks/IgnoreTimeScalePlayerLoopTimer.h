@@ -9,20 +9,20 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_IGNORETIMESCALEPLAYERLOOPTIMER_MOVENEXTCORE_OFFSET UNITYSDK_OFFSET(0x20015B20)
-#define CYSHARP_THREADING_TASKS_IGNORETIMESCALEPLAYERLOOPTIMER_RESETCORE_OFFSET UNITYSDK_OFFSET(0x20015A20)
-#define CYSHARP_THREADING_TASKS_IGNORETIMESCALEPLAYERLOOPTIMER__CTOR_OFFSET UNITYSDK_OFFSET(0x200159D0)
+#define CYSHARP_THREADING_TASKS_IGNORETIMESCALEPLAYERLOOPTIMER_MOVENEXTCORE_OFFSET UNITYSDK_OFFSET(0x217927D0)
+#define CYSHARP_THREADING_TASKS_IGNORETIMESCALEPLAYERLOOPTIMER_RESETCORE_OFFSET UNITYSDK_OFFSET(0x217926D0)
+#define CYSHARP_THREADING_TASKS_IGNORETIMESCALEPLAYERLOOPTIMER__CTOR_OFFSET UNITYSDK_OFFSET(0x21792670)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int IgnoreTimeScalePlayerLoopTimer_TypeDefinitionIndex = 31289;
+	inline static constexpr unsigned int IgnoreTimeScalePlayerLoopTimer_TypeDefinitionIndex = 32198;
 
 	class IgnoreTimeScalePlayerLoopTimer : public ::Cysharp::Threading::Tasks::PlayerLoopTimer
 	{
 	public:
-		::System::Single interval; // 0x30
+		::System::Single elapsed; // 0x30
 		::System::Int32 initialFrame; // 0x34
-		::System::Single elapsed; // 0x38
+		::System::Single interval; // 0x38
 
 		::System::Void _ctor(::System::TimeSpan interval, ::System::Boolean periodic, ::Cysharp::Threading::Tasks::PlayerLoopTiming playerLoopTiming, ::System::Threading::CancellationToken cancellationToken, ::System::Action_1<::System::Object*>* timerCallback, ::System::Object* state)
 		{

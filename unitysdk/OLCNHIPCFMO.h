@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/OLCNHIPCFMO_JOJKLAKPOHC.h"
+#include "unitysdk/System/Object.h"
+
+class HJBJCPPDAKK_ANGDEIANHMF;
+
+#define OLCNHIPCFMO_BCFBOPNEHLI_OFFSET UNITYSDK_OFFSET(0x14156240)
+#define OLCNHIPCFMO_DFDJMIFHNMN_OFFSET UNITYSDK_OFFSET(0x141566D0)
+#define OLCNHIPCFMO_GOIHIBDOBGA_OFFSET UNITYSDK_OFFSET(0x14155720)
+#define OLCNHIPCFMO_MCCCCANIOHA_OFFSET UNITYSDK_OFFSET(0x14156DB0)
+#define OLCNHIPCFMO_MGJFGMDMHHG_OFFSET UNITYSDK_OFFSET(0x14156C00)
+#define OLCNHIPCFMO_OECEGBCLLPA_OFFSET UNITYSDK_OFFSET(0x14155D00)
+#define OLCNHIPCFMO_ONDEOHLIPOH_OFFSET UNITYSDK_OFFSET(0x14157160)
+
+inline static constexpr unsigned int OLCNHIPCFMO_TypeDefinitionIndex = 86180;
+
+class OLCNHIPCFMO : public ::System::Object
+{
+public:
+	// static const ::System::Int32 KADIHDGLGJG = 0x1; // 0x0
+
+	static ::System::Void GOIHIBDOBGA()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + OLCNHIPCFMO_GOIHIBDOBGA_OFFSET))();
+	}
+
+	static ::System::Boolean OECEGBCLLPA(::System::Int32 LLOOFEFAFLC)
+	{
+		return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + OLCNHIPCFMO_OECEGBCLLPA_OFFSET))(LLOOFEFAFLC);
+	}
+
+	static ::System::Void BCFBOPNEHLI()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + OLCNHIPCFMO_BCFBOPNEHLI_OFFSET))();
+	}
+
+	static ::System::Void DFDJMIFHNMN()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + OLCNHIPCFMO_DFDJMIFHNMN_OFFSET))();
+	}
+
+	static ::OLCNHIPCFMO_JOJKLAKPOHC MGJFGMDMHHG(::HJBJCPPDAKK_ANGDEIANHMF* BJEECKFPCIG)
+	{
+		return ((::OLCNHIPCFMO_JOJKLAKPOHC(*)(::HJBJCPPDAKK_ANGDEIANHMF*))((::PBYTE)hIl2Cpp + OLCNHIPCFMO_MGJFGMDMHHG_OFFSET))(BJEECKFPCIG);
+	}
+
+	static ::System::Void MCCCCANIOHA()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + OLCNHIPCFMO_MCCCCANIOHA_OFFSET))();
+	}
+
+	static ::System::Void ONDEOHLIPOH(::System::Int32 LLOOFEFAFLC)
+	{
+		return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + OLCNHIPCFMO_ONDEOHLIPOH_OFFSET))(LLOOFEFAFLC);
+	}
+};

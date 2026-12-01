@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class GDCLGFPAMDH;
+class DJIBBKGJAGB;
 namespace System { class Action; }
 
-#define MOLEMOLE_SUMMERTIDETREASURERESULTDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18120B40)
+#define MOLEMOLE_SUMMERTIDETREASURERESULTDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD75590)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SummerTideTreasureResultDialogContext_TypeDefinitionIndex = 51039;
+	inline static constexpr unsigned int SummerTideTreasureResultDialogContext_TypeDefinitionIndex = 67805;
 
 	class SummerTideTreasureResultDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action* OnExitBattleAction; // 0x28
-		::GDCLGFPAMDH* DungeonDoneNotify; // 0x30
+		::DJIBBKGJAGB* DungeonDoneNotify; // 0x28
+		::System::Action* OnExitBattleAction; // 0x30
 
 		::System::Void _ctor()
 		{

@@ -1,0 +1,92 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BLDMLBBFJHO.h"
+#include "unitysdk/GDHLBGKOAMC.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+
+class EGIGINPJPDE;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define FJJIHAMCOOL_CJNNEEGCDGC_OFFSET UNITYSDK_OFFSET(0x215AF230)
+#define FJJIHAMCOOL_DKDIGHOEOPI_OFFSET UNITYSDK_OFFSET(0x215AF5C0)
+#define FJJIHAMCOOL_FIIPCNLDMOJ_OFFSET UNITYSDK_OFFSET(0x215AF3F0)
+#define FJJIHAMCOOL_KHBOICMGPKA_OFFSET UNITYSDK_OFFSET(0x215AF3A0)
+#define FJJIHAMCOOL_KNJIPAKKCNC_OFFSET UNITYSDK_OFFSET(0x215AF870)
+#define FJJIHAMCOOL_LPOFPDKMLLN_OFFSET UNITYSDK_OFFSET(0x215AF3E0)
+#define FJJIHAMCOOL_MJPNJNDNLIE_OFFSET UNITYSDK_OFFSET(0x215AF7F0)
+#define FJJIHAMCOOL_MMMLHIPMAOG_OFFSET UNITYSDK_OFFSET(0x215AF460)
+#define FJJIHAMCOOL_NNLEAMOKBDA_OFFSET UNITYSDK_OFFSET(0x215AF350)
+#define FJJIHAMCOOL_OPPKEIOJPLP_OFFSET UNITYSDK_OFFSET(0x215AF4C0)
+#define FJJIHAMCOOL_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x215AF1E0)
+#define FJJIHAMCOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x215AF2A0)
+
+inline static constexpr unsigned int FJJIHAMCOOL_TypeDefinitionIndex = 100451;
+
+class FJJIHAMCOOL : public ::BLDMLBBFJHO
+{
+public:
+	::System::Collections::Generic::List_1<::GDHLBGKOAMC>* FOKFICEEPGN; // 0x18
+	::System::Boolean BMJJDIHGOFP; // 0x20
+	::System::Byte _padding0[0x3];
+	::UnityEngine::Vector2 _LLHIFPPKDMB_k__BackingField; // 0x24
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJJIHAMCOOL__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::EGIGINPJPDE* BPCOEFHKJDL)
+	{
+		return ((::System::Void(*)(::PVOID, ::EGIGINPJPDE*))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_PJOICDKBJKE_OFFSET))(this, BPCOEFHKJDL);
+	}
+
+	::System::Void CJNNEEGCDGC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_CJNNEEGCDGC_OFFSET))(this);
+	}
+
+	::System::Void NNLEAMOKBDA(::UnityEngine::Vector2 DLKFGBDLMKG)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_NNLEAMOKBDA_OFFSET))(this, DLKFGBDLMKG);
+	}
+
+	::UnityEngine::Vector2 KHBOICMGPKA()
+	{
+		return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_KHBOICMGPKA_OFFSET))(this);
+	}
+
+	::System::Void LPOFPDKMLLN(::UnityEngine::Vector2 HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_LPOFPDKMLLN_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Boolean FIIPCNLDMOJ(::GDHLBGKOAMC LCCNONCOAFF, ::GDHLBGKOAMC BGPOFELNBDB)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::GDHLBGKOAMC, ::GDHLBGKOAMC))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_FIIPCNLDMOJ_OFFSET))(this, LCCNONCOAFF, BGPOFELNBDB);
+	}
+
+	::UnityEngine::Vector2 MMMLHIPMAOG(::GDHLBGKOAMC MEIFNEALMDK)
+	{
+		return ((::UnityEngine::Vector2(*)(::PVOID, ::GDHLBGKOAMC))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_MMMLHIPMAOG_OFFSET))(this, MEIFNEALMDK);
+	}
+
+	::System::Void OPPKEIOJPLP(::GDHLBGKOAMC FDGBMMMEJOC)
+	{
+		return ((::System::Void(*)(::PVOID, ::GDHLBGKOAMC))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_OPPKEIOJPLP_OFFSET))(this, FDGBMMMEJOC);
+	}
+
+	::UnityEngine::Vector2 DKDIGHOEOPI(::GDHLBGKOAMC LCCNONCOAFF, ::GDHLBGKOAMC BGPOFELNBDB)
+	{
+		return ((::UnityEngine::Vector2(*)(::PVOID, ::GDHLBGKOAMC, ::GDHLBGKOAMC))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_DKDIGHOEOPI_OFFSET))(this, LCCNONCOAFF, BGPOFELNBDB);
+	}
+
+	::System::Void MJPNJNDNLIE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_MJPNJNDNLIE_OFFSET))(this);
+	}
+
+	::UnityEngine::Vector2 KNJIPAKKCNC()
+	{
+		return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + FJJIHAMCOOL_KNJIPAKKCNC_OFFSET))(this);
+	}
+};

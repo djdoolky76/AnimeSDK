@@ -10,41 +10,41 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MODELPARTROOT_APEDDJHPLFF_OFFSET UNITYSDK_OFFSET(0x130E52E0)
-#define MOLEMOLE_MODELPARTROOT_AWAKE_OFFSET UNITYSDK_OFFSET(0x130E4530)
-#define MOLEMOLE_MODELPARTROOT_CHANGEPARTPATHS_OFFSET UNITYSDK_OFFSET(0x130E4AE0)
-#define MOLEMOLE_MODELPARTROOT_DPCIAGJJANP_OFFSET UNITYSDK_OFFSET(0x130E4D70)
-#define MOLEMOLE_MODELPARTROOT_EFOLBGIBJHA_OFFSET UNITYSDK_OFFSET(0x130E5EA0)
-#define MOLEMOLE_MODELPARTROOT_EOEIJDLCENG_OFFSET UNITYSDK_OFFSET(0x130E54A0)
-#define MOLEMOLE_MODELPARTROOT_GET_BONEDICT_OFFSET UNITYSDK_OFFSET(0x130E4510)
-#define MOLEMOLE_MODELPARTROOT_GET_FINALPATHS_OFFSET UNITYSDK_OFFSET(0x130E4520)
-#define MOLEMOLE_MODELPARTROOT_GKLBGENLCAK_OFFSET UNITYSDK_OFFSET(0x130E5D20)
-#define MOLEMOLE_MODELPARTROOT_GKPNIGPOPCJ_OFFSET UNITYSDK_OFFSET(0x130E5C40)
-#define MOLEMOLE_MODELPARTROOT_GNKDMDLOLBF_OFFSET UNITYSDK_OFFSET(0x130E53C0)
-#define MOLEMOLE_MODELPARTROOT_HGJINIMECIL_OFFSET UNITYSDK_OFFSET(0x130E5040)
-#define MOLEMOLE_MODELPARTROOT_JNBNFCDIKDK_OFFSET UNITYSDK_OFFSET(0x130E63A0)
-#define MOLEMOLE_MODELPARTROOT_MMBGMEKJJAO_OFFSET UNITYSDK_OFFSET(0x130E4CB0)
-#define MOLEMOLE_MODELPARTROOT_OIMPBDKAAOC_OFFSET UNITYSDK_OFFSET(0x130E6130)
-#define MOLEMOLE_MODELPARTROOT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x130E4A80)
-#define MOLEMOLE_MODELPARTROOT_ONFFEBEHGCD_OFFSET UNITYSDK_OFFSET(0x130E56C0)
-#define MOLEMOLE_MODELPARTROOT_ONOBJINNIMI_OFFSET UNITYSDK_OFFSET(0x130E6330)
-#define MOLEMOLE_MODELPARTROOT__CTOR_OFFSET UNITYSDK_OFFSET(0x130E4FF0)
+#define MOLEMOLE_MODELPARTROOT_ABMMIICALEI_OFFSET UNITYSDK_OFFSET(0x17D2ED20)
+#define MOLEMOLE_MODELPARTROOT_AHLINNEOMOO_OFFSET UNITYSDK_OFFSET(0x17D2F8F0)
+#define MOLEMOLE_MODELPARTROOT_AWAKE_OFFSET UNITYSDK_OFFSET(0x17D2DAA0)
+#define MOLEMOLE_MODELPARTROOT_BAEMCCPCMCF_OFFSET UNITYSDK_OFFSET(0x17D2ECB0)
+#define MOLEMOLE_MODELPARTROOT_CHANGEPARTPATHS_OFFSET UNITYSDK_OFFSET(0x17D2E050)
+#define MOLEMOLE_MODELPARTROOT_EDBHFJIPANP_OFFSET UNITYSDK_OFFSET(0x17D2FB10)
+#define MOLEMOLE_MODELPARTROOT_EFDOICBLJNB_OFFSET UNITYSDK_OFFSET(0x17D2F000)
+#define MOLEMOLE_MODELPARTROOT_EFMLEMNAGNN_OFFSET UNITYSDK_OFFSET(0x17D2F290)
+#define MOLEMOLE_MODELPARTROOT_FGNNAFJIIEE_OFFSET UNITYSDK_OFFSET(0x17D2E2E0)
+#define MOLEMOLE_MODELPARTROOT_GET_BONEDICT_OFFSET UNITYSDK_OFFSET(0x17D2DA80)
+#define MOLEMOLE_MODELPARTROOT_GET_FINALPATHS_OFFSET UNITYSDK_OFFSET(0x17D2DA90)
+#define MOLEMOLE_MODELPARTROOT_GODKOMOGBEI_OFFSET UNITYSDK_OFFSET(0x17D2E850)
+#define MOLEMOLE_MODELPARTROOT_IABBMIJFAGB_OFFSET UNITYSDK_OFFSET(0x17D2E220)
+#define MOLEMOLE_MODELPARTROOT_MJMPLBKMNDN_OFFSET UNITYSDK_OFFSET(0x17D2E5B0)
+#define MOLEMOLE_MODELPARTROOT_MMBNJPAPIBG_OFFSET UNITYSDK_OFFSET(0x17D2F810)
+#define MOLEMOLE_MODELPARTROOT_ODPPPNDONOE_OFFSET UNITYSDK_OFFSET(0x17D2EB30)
+#define MOLEMOLE_MODELPARTROOT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x17D2DFF0)
+#define MOLEMOLE_MODELPARTROOT_PLEAABGOMND_OFFSET UNITYSDK_OFFSET(0x17D2E930)
+#define MOLEMOLE_MODELPARTROOT__CTOR_OFFSET UNITYSDK_OFFSET(0x17D2E560)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ModelPartRoot_TypeDefinitionIndex = 77978;
+	inline static constexpr unsigned int ModelPartRoot_TypeDefinitionIndex = 49072;
 
 	class ModelPartRoot : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		::UnityEngine::Transform* rootBone; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Transform*>* EDBFNHIHECD; // 0x20
-		::System::Collections::Generic::List_1<::Foundation::AssetPath>* OJEFPFGBJJM; // 0x28
-		::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>* FCPHIIAPLLN; // 0x30
-		::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>* FKFOPICGPAN; // 0x38
-		::System::Boolean PMDELOOPADE; // 0x40
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Transform*>* FKEKIHLILIF; // 0x20
+		::System::Collections::Generic::List_1<::Foundation::AssetPath>* GBHIAHGNOMD; // 0x28
+		::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>* FIAJCKLDAKB; // 0x30
+		::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>* EGOAIJEFACE; // 0x38
+		::System::Boolean OOIPNLJAAHN; // 0x40
 		::System::Byte _padding0[0x7];
-		::System::Collections::Generic::List_1<::System::Action_1<::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*>*>* JJKJFMPJPAE; // 0x48
+		::System::Collections::Generic::List_1<::System::Action_1<::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*>*>* EMLMEKGFMMK; // 0x48
 
 		::System::Void _ctor()
 		{
@@ -71,74 +71,74 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Void ChangePartPaths(::System::Collections::Generic::List_1<::Foundation::AssetPath>* JIFNFNAPKBO, ::System::Action_1<::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*>* EJGDHCIBCJH, ::System::Boolean EBAJLMBGMFE)
+		::System::Void ChangePartPaths(::System::Collections::Generic::List_1<::Foundation::AssetPath>* NODLNCNMJKP, ::System::Action_1<::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*>* FBOBPCBMJCP, ::System::Boolean CGPLGGDOKPK)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::Foundation::AssetPath>*, ::System::Action_1<::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_CHANGEPARTPATHS_OFFSET))(this, JIFNFNAPKBO, EJGDHCIBCJH, EBAJLMBGMFE);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::Foundation::AssetPath>*, ::System::Action_1<::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_CHANGEPARTPATHS_OFFSET))(this, NODLNCNMJKP, FBOBPCBMJCP, CGPLGGDOKPK);
 		}
 
-		::System::Void HGJINIMECIL()
+		::System::Void MJMPLBKMNDN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_HGJINIMECIL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_MJMPLBKMNDN_OFFSET))(this);
 		}
 
-		::System::Void GNKDMDLOLBF()
+		::System::Void PLEAABGOMND(::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>* AFEAOGAOBMJ)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_GNKDMDLOLBF_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_PLEAABGOMND_OFFSET))(this, AFEAOGAOBMJ);
 		}
 
-		::System::Collections::Generic::List_1<::System::Action_1<::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*>*>* MMBGMEKJJAO()
+		::System::Void FGNNAFJIIEE(::System::Boolean CGPLGGDOKPK, ::System::Int32 HNPAMPBCMKC)
 		{
-			return ((::System::Collections::Generic::List_1<::System::Action_1<::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*>*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_MMBGMEKJJAO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_FGNNAFJIIEE_OFFSET))(this, CGPLGGDOKPK, HNPAMPBCMKC);
 		}
 
-		::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>* APEDDJHPLFF()
+		::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>* MMBNJPAPIBG()
 		{
-			return ((::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_APEDDJHPLFF_OFFSET))(this);
+			return ((::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_MMBNJPAPIBG_OFFSET))(this);
 		}
 
-		::System::Void EOEIJDLCENG()
+		::System::Void EFMLEMNAGNN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_EOEIJDLCENG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_EFMLEMNAGNN_OFFSET))(this);
 		}
 
-		::System::Void ONFFEBEHGCD()
+		::System::Void AHLINNEOMOO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_ONFFEBEHGCD_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_AHLINNEOMOO_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>* GKPNIGPOPCJ()
+		::System::Void ODPPPNDONOE(::Foundation::AssetPath GFHIGMFALEB, ::UnityEngine::GameObject* JEPOOIFOLPK)
 		{
-			return ((::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_GKPNIGPOPCJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::Foundation::AssetPath, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_ODPPPNDONOE_OFFSET))(this, GFHIGMFALEB, JEPOOIFOLPK);
 		}
 
-		::System::Void GKLBGENLCAK(::Foundation::AssetPath OIIHCACKLHD, ::UnityEngine::GameObject* DDCKPCOODAM)
+		::System::Void ABMMIICALEI()
 		{
-			return ((::System::Void(*)(::PVOID, ::Foundation::AssetPath, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_GKLBGENLCAK_OFFSET))(this, OIIHCACKLHD, DDCKPCOODAM);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_ABMMIICALEI_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::Foundation::AssetPath>* EFOLBGIBJHA()
+		::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>* GODKOMOGBEI()
 		{
-			return ((::System::Collections::Generic::List_1<::Foundation::AssetPath>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_EFOLBGIBJHA_OFFSET))(this);
+			return ((::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_GODKOMOGBEI_OFFSET))(this);
 		}
 
-		::System::Void OIMPBDKAAOC(::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>* GLGCAAPINNH)
+		::System::Void EDBHFJIPANP()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_OIMPBDKAAOC_OFFSET))(this, GLGCAAPINNH);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_EDBHFJIPANP_OFFSET))(this);
 		}
 
-		::System::Void DPCIAGJJANP(::System::Boolean EBAJLMBGMFE, ::System::Int32 BLCLDOCEPCC)
+		::System::Collections::Generic::List_1<::Foundation::AssetPath>* EFDOICBLJNB()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_DPCIAGJJANP_OFFSET))(this, EBAJLMBGMFE, BLCLDOCEPCC);
+			return ((::System::Collections::Generic::List_1<::Foundation::AssetPath>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_EFDOICBLJNB_OFFSET))(this);
 		}
 
-		::System::Void ONOBJINNIMI()
+		::System::Void BAEMCCPCMCF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_ONOBJINNIMI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_BAEMCCPCMCF_OFFSET))(this);
 		}
 
-		::System::Void JNBNFCDIKDK()
+		::System::Collections::Generic::List_1<::System::Action_1<::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*>*>* IABBMIJFAGB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_JNBNFCDIKDK_OFFSET))(this);
+			return ((::System::Collections::Generic::List_1<::System::Action_1<::System::Collections::Generic::Dictionary_2<::Foundation::AssetPath, ::UnityEngine::GameObject*>*>*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MODELPARTROOT_IABBMIJFAGB_OFFSET))(this);
 		}
 	};
 }

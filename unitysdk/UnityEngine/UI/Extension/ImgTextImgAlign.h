@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int ImgTextImgAlign_TypeDefinitionIndex = 81833;
+	inline static constexpr unsigned int ImgTextImgAlign_TypeDefinitionIndex = 93686;
 
 	enum class ImgTextImgAlign : ::System::Int32
 	{

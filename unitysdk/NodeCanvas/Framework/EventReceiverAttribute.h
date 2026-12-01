@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define NODECANVAS_FRAMEWORK_EVENTRECEIVERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9D2AD0)
+#define NODECANVAS_FRAMEWORK_EVENTRECEIVERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x201024E0)
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int EventReceiverAttribute_TypeDefinitionIndex = 30407;
+	inline static constexpr unsigned int EventReceiverAttribute_TypeDefinitionIndex = 30879;
 
 	class EventReceiverAttribute : public ::System::Attribute
 	{

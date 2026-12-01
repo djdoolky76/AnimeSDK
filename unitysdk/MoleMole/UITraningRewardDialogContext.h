@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UITRANINGREWARDDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x164CB9D0)
+#define MOLEMOLE_UITRANINGREWARDDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1830E6B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITraningRewardDialogContext_TypeDefinitionIndex = 74521;
+	inline static constexpr unsigned int UITraningRewardDialogContext_TypeDefinitionIndex = 60164;
 
 	class UITraningRewardDialogContext : public ::MoleMole::UIControllerContextBase
 	{

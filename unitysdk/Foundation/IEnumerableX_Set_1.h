@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class IEqualityCo
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IEnumerableX_Set_1_TypeDefinitionIndex = 8107;
+	inline static constexpr unsigned int IEnumerableX_Set_1_TypeDefinitionIndex = 8231;
 
 	template <typename T>
 	class IEnumerableX_Set_1 : public ::System::Object

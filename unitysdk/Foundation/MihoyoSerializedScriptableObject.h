@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Sirenix/OdinInspector/SerializedScriptableObject.h"
 
-#define FOUNDATION_MIHOYOSERIALIZEDSCRIPTABLEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3FBCC0)
+#define FOUNDATION_MIHOYOSERIALIZEDSCRIPTABLEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x20A151D0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MihoyoSerializedScriptableObject_TypeDefinitionIndex = 7923;
+	inline static constexpr unsigned int MihoyoSerializedScriptableObject_TypeDefinitionIndex = 8174;
 
 	class MihoyoSerializedScriptableObject : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

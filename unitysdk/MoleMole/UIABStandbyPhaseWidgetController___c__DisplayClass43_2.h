@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIABSTANDBYPHASEWIDGETCONTROLLER___C__DISPLAYCLASS43_2__BINDVIEW_B__12_OFFSET UNITYSDK_OFFSET(0x18831A30)
-#define MOLEMOLE_UIABSTANDBYPHASEWIDGETCONTROLLER___C__DISPLAYCLASS43_2__CTOR_OFFSET UNITYSDK_OFFSET(0x18831A20)
+#define MOLEMOLE_UIABSTANDBYPHASEWIDGETCONTROLLER___C__DISPLAYCLASS43_2__BINDVIEW_B__12_OFFSET UNITYSDK_OFFSET(0x1B0CF860)
+#define MOLEMOLE_UIABSTANDBYPHASEWIDGETCONTROLLER___C__DISPLAYCLASS43_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0CF850)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIABStandbyPhaseWidgetController___c__DisplayClass43_2_TypeDefinitionIndex = 50747;
+	inline static constexpr unsigned int UIABStandbyPhaseWidgetController___c__DisplayClass43_2_TypeDefinitionIndex = 96742;
 
 	template <typename T1, typename T2>
 	class UIABStandbyPhaseWidgetController___c__DisplayClass43_2 : public ::System::Object

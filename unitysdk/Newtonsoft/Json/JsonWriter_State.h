@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int JsonWriter_State_TypeDefinitionIndex = 7027;
+	inline static constexpr unsigned int JsonWriter_State_TypeDefinitionIndex = 7032;
 
 	enum class JsonWriter_State : ::System::Int32
 	{

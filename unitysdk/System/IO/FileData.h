@@ -6,7 +6,7 @@
 
 namespace System { class String; }
 
-#define SYSTEM_IO_FILEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1DADEA40)
+#define SYSTEM_IO_FILEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1D5400)
 
 namespace System::IO
 {

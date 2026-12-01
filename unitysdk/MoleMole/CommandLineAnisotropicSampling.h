@@ -5,13 +5,13 @@
 
 namespace MoleMole { class AnisotropicSamplingProfileContext; }
 
-#define MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x11E71F40)
-#define MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x11E72050)
-#define MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING__CTOR_OFFSET UNITYSDK_OFFSET(0x11E72010)
+#define MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x13642310)
+#define MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x13642420)
+#define MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING__CTOR_OFFSET UNITYSDK_OFFSET(0x136423E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineAnisotropicSampling_TypeDefinitionIndex = 44565;
+	inline static constexpr unsigned int CommandLineAnisotropicSampling_TypeDefinitionIndex = 69835;
 
 	class CommandLineAnisotropicSampling
 	{
@@ -23,14 +23,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineAnisotropicSampling* ALEKEEINDAO(::MoleMole::AnisotropicSamplingProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineAnisotropicSampling* ICBKMNGPBJL(::MoleMole::AnisotropicSamplingProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineAnisotropicSampling*(*)(::PVOID, ::MoleMole::AnisotropicSamplingProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineAnisotropicSampling*(*)(::PVOID, ::MoleMole::AnisotropicSamplingProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::AnisotropicSamplingProfileContext* PMKOMFHNKOE(::MoleMole::AnisotropicSamplingProfileContext* LJBPECKCCEA)
+		::MoleMole::AnisotropicSamplingProfileContext* PEPACCOCMBP(::MoleMole::AnisotropicSamplingProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::AnisotropicSamplingProfileContext*(*)(::PVOID, ::MoleMole::AnisotropicSamplingProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::AnisotropicSamplingProfileContext*(*)(::PVOID, ::MoleMole::AnisotropicSamplingProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEANISOTROPICSAMPLING_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

@@ -3,13 +3,13 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdModuleMainSystem_EModulePreloadPhase_TypeDefinitionIndex = 66622;
+	inline static constexpr unsigned int NPCCrowdModuleMainSystem_EModulePreloadPhase_TypeDefinitionIndex = 83921;
 
 	enum class NPCCrowdModuleMainSystem_EModulePreloadPhase : ::System::Int32
 	{
-		None = 0,
-		PreloadAssetFinished = 2,
-		PreloadEnd = 3,
 		StartPreloadAsset = 1,
+		PreloadAssetFinished = 2,
+		None = 0,
+		PreloadEnd = 3,
 	};
 }

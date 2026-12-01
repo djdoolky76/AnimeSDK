@@ -6,11 +6,11 @@ namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class TextItalicAdobeStyle; }
 
-#define MOLEMOLE_UICPSCORETIPSCRIPT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB70730)
+#define MOLEMOLE_UICPSCORETIPSCRIPT__CTOR_OFFSET UNITYSDK_OFFSET(0x21594110)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICpScoreTipScript_TypeDefinitionIndex = 96435;
+	inline static constexpr unsigned int UICpScoreTipScript_TypeDefinitionIndex = 100541;
 
 	class UICpScoreTipScript : public ::UnityEngine::MonoBehaviour
 	{

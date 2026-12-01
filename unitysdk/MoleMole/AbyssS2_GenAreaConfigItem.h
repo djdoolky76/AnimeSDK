@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssS2_GenAreaConfigItem_TypeDefinitionIndex = 93059;
+	inline static constexpr unsigned int AbyssS2_GenAreaConfigItem_TypeDefinitionIndex = 82914;
 
 	struct alignas(4) AbyssS2_GenAreaConfigItem
 	{

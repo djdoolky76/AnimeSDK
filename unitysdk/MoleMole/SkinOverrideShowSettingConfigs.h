@@ -5,12 +5,12 @@
 namespace MoleMole { class SkinOverrideShowSetting; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_SKINOVERRIDESHOWSETTINGCONFIGS_SAVEOVERRIDESHOWSETTINGCONFIG_OFFSET UNITYSDK_OFFSET(0x146AC860)
-#define MOLEMOLE_SKINOVERRIDESHOWSETTINGCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x146AC7E0)
+#define MOLEMOLE_SKINOVERRIDESHOWSETTINGCONFIGS_SAVEOVERRIDESHOWSETTINGCONFIG_OFFSET UNITYSDK_OFFSET(0x1C4D9D40)
+#define MOLEMOLE_SKINOVERRIDESHOWSETTINGCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4D9CC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SkinOverrideShowSettingConfigs_TypeDefinitionIndex = 64714;
+	inline static constexpr unsigned int SkinOverrideShowSettingConfigs_TypeDefinitionIndex = 96529;
 
 	class SkinOverrideShowSettingConfigs : public ::System::Object
 	{

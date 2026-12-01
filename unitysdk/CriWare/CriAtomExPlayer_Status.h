@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExPlayer_Status_TypeDefinitionIndex = 34498;
+	inline static constexpr unsigned int CriAtomExPlayer_Status_TypeDefinitionIndex = 35406;
 
 	enum class CriAtomExPlayer_Status : ::System::Int32
 	{

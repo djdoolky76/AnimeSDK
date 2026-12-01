@@ -26,131 +26,131 @@ namespace System::Reflection { class Assembly; }
 namespace System::Reflection { class MemberInfo; }
 namespace UnityEngine { class Object; }
 
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_APPLYPREFABMODIFICATIONS_OFFSET UNITYSDK_OFFSET(0x1F3CE5F0)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_CALCULATEODINWILLSERIALIZE_OFFSET UNITYSDK_OFFSET(0x1F3C6260)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_CREATEDEFAULTUNITYINITIALIZEDOBJECT_1_OFFSET UNITYSDK_OFFSET(0x1F3D2210)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_CREATEDEFAULTUNITYINITIALIZEDOBJECT_OFFSET UNITYSDK_OFFSET(0x1F3D2030)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEPREFABMODIFICATIONS_OFFSET UNITYSDK_OFFSET(0x1F3D0BF0)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEUNITYOBJECT_1_OFFSET UNITYSDK_OFFSET(0x1F3CAFF0)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEUNITYOBJECT_2_OFFSET UNITYSDK_OFFSET(0x1F3CFF90)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEUNITYOBJECT_3_OFFSET UNITYSDK_OFFSET(0x1F3CD150)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEUNITYOBJECT_4_OFFSET UNITYSDK_OFFSET(0x1F3CE8C0)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEUNITYOBJECT_OFFSET UNITYSDK_OFFSET(0x1F3CAE20)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETCACHEDUNITYMEMBERGETTER_OFFSET UNITYSDK_OFFSET(0x1F3CA770)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETCACHEDUNITYMEMBERSETTER_OFFSET UNITYSDK_OFFSET(0x1F3D0380)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETCACHEDUNITYREADER_OFFSET UNITYSDK_OFFSET(0x1F3D0110)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETCACHEDUNITYWRITER_OFFSET UNITYSDK_OFFSET(0x1F3C9940)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETODINWILLSERIALIZEMEMBERS_2_OFFSET UNITYSDK_OFFSET(0x1F3C5810)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETODINWILLSERIALIZEMEMBERS_OFFSET UNITYSDK_OFFSET(0x1F3C5790)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETSTRINGFROMSTREAMANDRESET_OFFSET UNITYSDK_OFFSET(0x1F3D0A60)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GUESSIFUNITYWILLSERIALIZEPRIVATE_1_OFFSET UNITYSDK_OFFSET(0x1F3C6E40)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GUESSIFUNITYWILLSERIALIZEPRIVATE_OFFSET UNITYSDK_OFFSET(0x1F3C67B0)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GUESSIFUNITYWILLSERIALIZE_1_OFFSET UNITYSDK_OFFSET(0x1F3C6B50)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GUESSIFUNITYWILLSERIALIZE_OFFSET UNITYSDK_OFFSET(0x1F3C64C0)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_ODINWILLSERIALIZE_OFFSET UNITYSDK_OFFSET(0x1F3C5910)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_1_OFFSET UNITYSDK_OFFSET(0x1F3C9610)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_2_OFFSET UNITYSDK_OFFSET(0x1F3C9780)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_3_OFFSET UNITYSDK_OFFSET(0x1F3C98A0)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_4_OFFSET UNITYSDK_OFFSET(0x1F3C7F30)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_5_OFFSET UNITYSDK_OFFSET(0x1F3CA700)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_6_OFFSET UNITYSDK_OFFSET(0x1F3C9B90)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_OFFSET UNITYSDK_OFFSET(0x1F3C7910)
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3D2940)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_APPLYPREFABMODIFICATIONS_OFFSET UNITYSDK_OFFSET(0x20A99CF0)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_CALCULATEODINWILLSERIALIZE_OFFSET UNITYSDK_OFFSET(0x20A91960)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_CREATEDEFAULTUNITYINITIALIZEDOBJECT_1_OFFSET UNITYSDK_OFFSET(0x20A9D910)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_CREATEDEFAULTUNITYINITIALIZEDOBJECT_OFFSET UNITYSDK_OFFSET(0x20A9D730)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEPREFABMODIFICATIONS_OFFSET UNITYSDK_OFFSET(0x20A9C2F0)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEUNITYOBJECT_1_OFFSET UNITYSDK_OFFSET(0x20A966F0)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEUNITYOBJECT_2_OFFSET UNITYSDK_OFFSET(0x20A9B690)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEUNITYOBJECT_3_OFFSET UNITYSDK_OFFSET(0x20A98850)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEUNITYOBJECT_4_OFFSET UNITYSDK_OFFSET(0x20A99FC0)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_DESERIALIZEUNITYOBJECT_OFFSET UNITYSDK_OFFSET(0x20A96520)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETCACHEDUNITYMEMBERGETTER_OFFSET UNITYSDK_OFFSET(0x20A95E70)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETCACHEDUNITYMEMBERSETTER_OFFSET UNITYSDK_OFFSET(0x20A9BA80)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETCACHEDUNITYREADER_OFFSET UNITYSDK_OFFSET(0x20A9B810)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETCACHEDUNITYWRITER_OFFSET UNITYSDK_OFFSET(0x20A95040)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETODINWILLSERIALIZEMEMBERS_2_OFFSET UNITYSDK_OFFSET(0x20A90F10)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETODINWILLSERIALIZEMEMBERS_OFFSET UNITYSDK_OFFSET(0x20A90E90)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GETSTRINGFROMSTREAMANDRESET_OFFSET UNITYSDK_OFFSET(0x20A9C160)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GUESSIFUNITYWILLSERIALIZEPRIVATE_1_OFFSET UNITYSDK_OFFSET(0x20A92540)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GUESSIFUNITYWILLSERIALIZEPRIVATE_OFFSET UNITYSDK_OFFSET(0x20A91EB0)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GUESSIFUNITYWILLSERIALIZE_1_OFFSET UNITYSDK_OFFSET(0x20A92250)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_GUESSIFUNITYWILLSERIALIZE_OFFSET UNITYSDK_OFFSET(0x20A91BC0)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_ODINWILLSERIALIZE_OFFSET UNITYSDK_OFFSET(0x20A91010)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_1_OFFSET UNITYSDK_OFFSET(0x20A94D10)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_2_OFFSET UNITYSDK_OFFSET(0x20A94E80)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_3_OFFSET UNITYSDK_OFFSET(0x20A94FA0)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_4_OFFSET UNITYSDK_OFFSET(0x20A93630)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_5_OFFSET UNITYSDK_OFFSET(0x20A95E00)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_6_OFFSET UNITYSDK_OFFSET(0x20A95290)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_SERIALIZEUNITYOBJECT_OFFSET UNITYSDK_OFFSET(0x20A93010)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x20A9E040)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int UnitySerializationUtility_TypeDefinitionIndex = 7614;
+	inline static constexpr unsigned int UnitySerializationUtility_TypeDefinitionIndex = 7619;
 
 	class UnitySerializationUtility : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>** StaticGet_OdinWillSerializeCache_EverythingPolicy()
+		static ::Sirenix::Serialization::ISerializationPolicy** StaticGet_EverythingPolicy()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x62F0);
+			return (::Sirenix::Serialization::ISerializationPolicy**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x62F0);
 		}
-		static ::System::Reflection::Assembly** StaticGet_HashSet_Assembly()
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Boolean>** StaticGet_UnityWillSerializeTypesCache()
 		{
-			return (::System::Reflection::Assembly**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x62F8);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::Sirenix::Serialization::ISerializationPolicy*, ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>*>** StaticGet_OdinWillSerializeCache_CustomPolicies()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::Sirenix::Serialization::ISerializationPolicy*, ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6300);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::Sirenix::Serialization::Utilities::WeakValueSetter*>** StaticGet_UnityMemberSetters()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::Sirenix::Serialization::Utilities::WeakValueSetter*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6308);
-		}
-		static ::System::Reflection::Assembly** StaticGet_String_Assembly()
-		{
-			return (::System::Reflection::Assembly**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6310);
-		}
-		static ::System::Action_1<::System::Type*>** StaticGet_OnEndSerializeTypeViaReflection()
-		{
-			return (::System::Action_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6318);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>** StaticGet_OdinWillSerializeCache_StrictPolicy()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6320);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::String*>** StaticGet_UnityNeverSerializesTypeNames()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6328);
-		}
-		static ::System::Reflection::Assembly** StaticGet_LinkedList_Assembly()
-		{
-			return (::System::Reflection::Assembly**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6330);
-		}
-		static ::System::Action_1<::System::Type*>** StaticGet_OnEndDeserializeTypeViaReflection()
-		{
-			return (::System::Action_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6338);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x62F8);
 		}
 		static ::Sirenix::Serialization::ISerializationPolicy** StaticGet_UnityPolicy()
 		{
-			return (::Sirenix::Serialization::ISerializationPolicy**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6340);
+			return (::Sirenix::Serialization::ISerializationPolicy**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6300);
+		}
+		static ::System::Action_1<::System::Type*>** StaticGet_OnEndDeserializeTypeViaReflection()
+		{
+			return (::System::Action_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6308);
+		}
+		static ::System::Reflection::Assembly** StaticGet_HashSet_Assembly()
+		{
+			return (::System::Reflection::Assembly**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6310);
+		}
+		static ::System::Reflection::Assembly** StaticGet_LinkedList_Assembly()
+		{
+			return (::System::Reflection::Assembly**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6318);
+		}
+		static ::System::Action_1<::System::Type*>** StaticGet_OnEndSerializeTypeViaReflection()
+		{
+			return (::System::Action_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6320);
+		}
+		static ::System::Reflection::Assembly** StaticGet_String_Assembly()
+		{
+			return (::System::Reflection::Assembly**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6328);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>** StaticGet_OdinWillSerializeCache_EverythingPolicy()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6330);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::Sirenix::Serialization::Utilities::WeakValueSetter*>** StaticGet_UnityMemberSetters()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::Sirenix::Serialization::Utilities::WeakValueSetter*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6338);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::Type*>** StaticGet_UnityNeverSerializesTypes()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6340);
 		}
 		static ::System::Type** StaticGet_SerializeReferenceAttributeType()
 		{
 			return (::System::Type**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6348);
 		}
-		static ::System::Collections::Generic::HashSet_1<::System::Type*>** StaticGet_UnityNeverSerializesTypes()
+		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>** StaticGet_OdinWillSerializeCache_StrictPolicy()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6350);
+			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6350);
 		}
-		static ::System::Action_1<::System::Type*>** StaticGet_OnBeginDeserializeTypeViaReflection()
+		static ::System::Collections::Generic::Dictionary_2<::Sirenix::Serialization::ISerializationPolicy*, ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>*>** StaticGet_OdinWillSerializeCache_CustomPolicies()
 		{
-			return (::System::Action_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6358);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>** StaticGet_OdinWillSerializeCache_UnityPolicy()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6360);
+			return (::System::Collections::Generic::Dictionary_2<::Sirenix::Serialization::ISerializationPolicy*, ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6358);
 		}
 		static ::System::Action_1<::System::Type*>** StaticGet_OnBeginSerializeTypeViaReflection()
 		{
-			return (::System::Action_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6368);
+			return (::System::Action_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6360);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Boolean>** StaticGet_UnityWillSerializeMembersCache()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6368);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>** StaticGet_OdinWillSerializeCache_UnityPolicy()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6370);
 		}
 		static ::Sirenix::Serialization::ISerializationPolicy** StaticGet_StrictPolicy()
 		{
-			return (::Sirenix::Serialization::ISerializationPolicy**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6370);
-		}
-		static ::Sirenix::Serialization::ISerializationPolicy** StaticGet_EverythingPolicy()
-		{
 			return (::Sirenix::Serialization::ISerializationPolicy**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6378);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Boolean>** StaticGet_UnityWillSerializeTypesCache()
+		static ::System::Action_1<::System::Type*>** StaticGet_OnBeginDeserializeTypeViaReflection()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6380);
+			return (::System::Action_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6380);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::Sirenix::Serialization::Utilities::WeakValueGetter*>** StaticGet_UnityMemberGetters()
 		{
 			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::Sirenix::Serialization::Utilities::WeakValueGetter*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6388);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Boolean>** StaticGet_UnityWillSerializeMembersCache()
+		static ::System::Collections::Generic::HashSet_1<::System::String*>** StaticGet_UnityNeverSerializesTypeNames()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6390);
+			return (::System::Collections::Generic::HashSet_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x6390);
 		}
 		static ::System::Boolean* StaticGet_WatchReflectBehaviour()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x32A0);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UnitySerializationUtility_TypeDefinitionIndex)->GetStaticField(0x32B0);
 		}
 
 		static ::System::Void _cctor()

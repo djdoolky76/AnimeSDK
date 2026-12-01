@@ -4,20 +4,20 @@
 
 namespace MoleMole { class UIZenkovTrashcandaPopWindowController; }
 
-#define MOLEMOLE_UIZENKOVTRASHCANDAPOPWINDOWCONTROLLER___C__DISPLAYCLASS29_0__ANIMATEPROGRESSTO_B__0_OFFSET UNITYSDK_OFFSET(0x13EAE6E0)
-#define MOLEMOLE_UIZENKOVTRASHCANDAPOPWINDOWCONTROLLER___C__DISPLAYCLASS29_0__ANIMATEPROGRESSTO_B__1_OFFSET UNITYSDK_OFFSET(0x13EAE770)
-#define MOLEMOLE_UIZENKOVTRASHCANDAPOPWINDOWCONTROLLER___C__DISPLAYCLASS29_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13EAE6D0)
+#define MOLEMOLE_UIZENKOVTRASHCANDAPOPWINDOWCONTROLLER___C__DISPLAYCLASS29_0__ANIMATEPROGRESSTO_B__0_OFFSET UNITYSDK_OFFSET(0x1A8C2E00)
+#define MOLEMOLE_UIZENKOVTRASHCANDAPOPWINDOWCONTROLLER___C__DISPLAYCLASS29_0__ANIMATEPROGRESSTO_B__1_OFFSET UNITYSDK_OFFSET(0x1A8C2E90)
+#define MOLEMOLE_UIZENKOVTRASHCANDAPOPWINDOWCONTROLLER___C__DISPLAYCLASS29_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8C2DF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovTrashcandaPopWindowController___c__DisplayClass29_0_TypeDefinitionIndex = 86433;
+	inline static constexpr unsigned int UIZenkovTrashcandaPopWindowController___c__DisplayClass29_0_TypeDefinitionIndex = 69677;
 
 	class UIZenkovTrashcandaPopWindowController___c__DisplayClass29_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIZenkovTrashcandaPopWindowController* __4__this; // 0x10
-		::System::Single timer; // 0x18
-		::System::Single toProgress; // 0x1C
+		::System::Single toProgress; // 0x18
+		::System::Single timer; // 0x1C
 		::System::Single fromProgress; // 0x20
 
 		::System::Void _ctor()

@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_UIHOLLOWCARDITEMBTNWIDGETCONTROLLER___C__DISPLAYCLASS10_2__CTOR_OFFSET UNITYSDK_OFFSET(0x19777B50)
-#define MOLEMOLE_UIHOLLOWCARDITEMBTNWIDGETCONTROLLER___C__DISPLAYCLASS10_2__REFRESHMUTE_B__1_OFFSET UNITYSDK_OFFSET(0x19777B60)
+#define MOLEMOLE_UIHOLLOWCARDITEMBTNWIDGETCONTROLLER___C__DISPLAYCLASS10_2__CTOR_OFFSET UNITYSDK_OFFSET(0x19B1EA60)
+#define MOLEMOLE_UIHOLLOWCARDITEMBTNWIDGETCONTROLLER___C__DISPLAYCLASS10_2__REFRESHMUTE_B__1_OFFSET UNITYSDK_OFFSET(0x19B1EA70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCardItemBtnWidgetController___c__DisplayClass10_2_TypeDefinitionIndex = 74317;
+	inline static constexpr unsigned int UIHollowCardItemBtnWidgetController___c__DisplayClass10_2_TypeDefinitionIndex = 64997;
 
 	template <typename T1, typename T2>
 	class UIHollowCardItemBtnWidgetController___c__DisplayClass10_2 : public ::System::Object

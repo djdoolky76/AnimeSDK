@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IEnumerableX_TypeDefinitionIndex = 8106;
+	inline static constexpr unsigned int IEnumerableX_TypeDefinitionIndex = 8230;
 
 	class IEnumerableX : public ::System::Object
 	{

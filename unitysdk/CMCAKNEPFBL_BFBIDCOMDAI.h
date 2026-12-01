@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class CMCAKNEPFBL;
+
+#define CMCAKNEPFBL_BFBIDCOMDAI_BBACANGHNGL_OFFSET UNITYSDK_OFFSET(0x196220B0)
+#define CMCAKNEPFBL_BFBIDCOMDAI_DBOMFIBLPJJ_OFFSET UNITYSDK_OFFSET(0x196222E0)
+#define CMCAKNEPFBL_BFBIDCOMDAI_JPIJEBNKIKD_OFFSET UNITYSDK_OFFSET(0x19622100)
+#define CMCAKNEPFBL_BFBIDCOMDAI_OJEIGHCABOF_OFFSET UNITYSDK_OFFSET(0x19621F20)
+#define CMCAKNEPFBL_BFBIDCOMDAI__CTOR_OFFSET UNITYSDK_OFFSET(0x19621F10)
+
+inline static constexpr unsigned int CMCAKNEPFBL_BFBIDCOMDAI_TypeDefinitionIndex = 68250;
+
+class CMCAKNEPFBL_BFBIDCOMDAI : public ::System::Object
+{
+public:
+	::CMCAKNEPFBL* FNBOEMNMCMG; // 0x10
+	::System::Int32 PAOONDCFJDG; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CMCAKNEPFBL_BFBIDCOMDAI__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OJEIGHCABOF()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CMCAKNEPFBL_BFBIDCOMDAI_OJEIGHCABOF_OFFSET))(this);
+	}
+
+	::System::Void BBACANGHNGL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CMCAKNEPFBL_BFBIDCOMDAI_BBACANGHNGL_OFFSET))(this);
+	}
+
+	::System::Void DBOMFIBLPJJ(::System::Int32 IGDADEKCFMG)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + CMCAKNEPFBL_BFBIDCOMDAI_DBOMFIBLPJJ_OFFSET))(this, IGDADEKCFMG);
+	}
+
+	::System::Void JPIJEBNKIKD(::System::Int32 IGDADEKCFMG)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + CMCAKNEPFBL_BFBIDCOMDAI_JPIJEBNKIKD_OFFSET))(this, IGDADEKCFMG);
+	}
+};

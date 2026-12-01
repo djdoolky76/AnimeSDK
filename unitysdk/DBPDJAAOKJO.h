@@ -1,0 +1,27 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/KANKABENOGA.h"
+#include "unitysdk/LHNPLGGLIJC.h"
+
+class AMCHAFOBFAD;
+
+#define DBPDJAAOKJO_ANBIPJJHPEB_OFFSET UNITYSDK_OFFSET(0x956610)
+#define DBPDJAAOKJO_NFOAFHJCKNB_OFFSET UNITYSDK_OFFSET(0x956600)
+
+inline static constexpr unsigned int DBPDJAAOKJO_TypeDefinitionIndex = 98029;
+
+struct alignas(4) DBPDJAAOKJO
+{
+	// static const ::System::Single NNLPIPKDDMF; // 0x0
+
+	::System::Boolean NFOAFHJCKNB(::AMCHAFOBFAD* NGNKHCBGBGD, ::KANKABENOGA& IPLFPALKGGO, ::LHNPLGGLIJC& DFAEJKIBHIJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::AMCHAFOBFAD*, ::KANKABENOGA&, ::LHNPLGGLIJC&))((::PBYTE)hIl2Cpp + DBPDJAAOKJO_NFOAFHJCKNB_OFFSET))(this, NGNKHCBGBGD, IPLFPALKGGO, DFAEJKIBHIJ);
+	}
+
+	::System::Boolean ANBIPJJHPEB(::AMCHAFOBFAD* NGNKHCBGBGD, ::KANKABENOGA& IPLFPALKGGO, ::LHNPLGGLIJC& DFAEJKIBHIJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::AMCHAFOBFAD*, ::KANKABENOGA&, ::LHNPLGGLIJC&))((::PBYTE)hIl2Cpp + DBPDJAAOKJO_ANBIPJJHPEB_OFFSET))(this, NGNKHCBGBGD, IPLFPALKGGO, DFAEJKIBHIJ);
+	}
+};

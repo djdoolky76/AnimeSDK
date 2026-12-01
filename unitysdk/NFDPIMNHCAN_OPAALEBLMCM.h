@@ -1,0 +1,109 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/Foundation/AssetPath.h"
+
+class HMFKLNIKKFM;
+class NFDPIMNHCAN;
+namespace System { class String; }
+namespace System::Collections { class IEnumerable; }
+
+#define NFDPIMNHCAN_OPAALEBLMCM_ANMEECBHOMD_OFFSET UNITYSDK_OFFSET(0x16AE5010)
+#define NFDPIMNHCAN_OPAALEBLMCM_ANPEFPMJMEP_OFFSET UNITYSDK_OFFSET(0x16AE5690)
+#define NFDPIMNHCAN_OPAALEBLMCM_AOKPPLMEABL_OFFSET UNITYSDK_OFFSET(0x16AE54F0)
+#define NFDPIMNHCAN_OPAALEBLMCM_FDENCEGPHAH_OFFSET UNITYSDK_OFFSET(0x16AE6640)
+#define NFDPIMNHCAN_OPAALEBLMCM_FKNCDBEKBAC_OFFSET UNITYSDK_OFFSET(0x16AE64B0)
+#define NFDPIMNHCAN_OPAALEBLMCM_GAGFBOJDBMH_OFFSET UNITYSDK_OFFSET(0x16AE55E0)
+#define NFDPIMNHCAN_OPAALEBLMCM_HMJMMPJNPKF_OFFSET UNITYSDK_OFFSET(0x16AE6320)
+#define NFDPIMNHCAN_OPAALEBLMCM_HOGFGANIGOA_OFFSET UNITYSDK_OFFSET(0x16AE5410)
+#define NFDPIMNHCAN_OPAALEBLMCM_NCEMKOBMLGP_OFFSET UNITYSDK_OFFSET(0x16AE6810)
+#define NFDPIMNHCAN_OPAALEBLMCM_NKBCECBHJCM_OFFSET UNITYSDK_OFFSET(0x16AE68B0)
+#define NFDPIMNHCAN_OPAALEBLMCM_OEBMLKKDHNC_OFFSET UNITYSDK_OFFSET(0x16AE66F0)
+#define NFDPIMNHCAN_OPAALEBLMCM_OFGHHEPMCLK_OFFSET UNITYSDK_OFFSET(0x16AE5780)
+#define NFDPIMNHCAN_OPAALEBLMCM_PECJNMCLBJE_OFFSET UNITYSDK_OFFSET(0x16AE6A60)
+#define NFDPIMNHCAN_OPAALEBLMCM_PNOLHCMIOBI_OFFSET UNITYSDK_OFFSET(0x16AE5F10)
+#define NFDPIMNHCAN_OPAALEBLMCM__CTOR_OFFSET UNITYSDK_OFFSET(0x16AE5000)
+
+inline static constexpr unsigned int NFDPIMNHCAN_OPAALEBLMCM_TypeDefinitionIndex = 40918;
+
+class NFDPIMNHCAN_OPAALEBLMCM : public ::System::Object
+{
+public:
+	::NFDPIMNHCAN* FNBOEMNMCMG; // 0x10
+	::HMFKLNIKKFM* JDNCPNEKEGN; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM__CTOR_OFFSET))(this);
+	}
+
+	::System::Collections::IEnumerable* ANMEECBHOMD()
+	{
+		return ((::System::Collections::IEnumerable*(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_ANMEECBHOMD_OFFSET))(this);
+	}
+
+	::System::Boolean HOGFGANIGOA()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_HOGFGANIGOA_OFFSET))(this);
+	}
+
+	::System::Boolean AOKPPLMEABL()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_AOKPPLMEABL_OFFSET))(this);
+	}
+
+	::System::Boolean GAGFBOJDBMH()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_GAGFBOJDBMH_OFFSET))(this);
+	}
+
+	::System::Boolean ANPEFPMJMEP()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_ANPEFPMJMEP_OFFSET))(this);
+	}
+
+	::System::Boolean OFGHHEPMCLK()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_OFGHHEPMCLK_OFFSET))(this);
+	}
+
+	::System::Collections::IEnumerable* PNOLHCMIOBI()
+	{
+		return ((::System::Collections::IEnumerable*(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_PNOLHCMIOBI_OFFSET))(this);
+	}
+
+	::System::Boolean HMJMMPJNPKF()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_HMJMMPJNPKF_OFFSET))(this);
+	}
+
+	::System::String* FKNCDBEKBAC()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_FKNCDBEKBAC_OFFSET))(this);
+	}
+
+	::Foundation::AssetPath FDENCEGPHAH()
+	{
+		return ((::Foundation::AssetPath(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_FDENCEGPHAH_OFFSET))(this);
+	}
+
+	::System::Int32 OEBMLKKDHNC(::System::Int32 FNAFPLLBPPB)
+	{
+		return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_OEBMLKKDHNC_OFFSET))(this, FNAFPLLBPPB);
+	}
+
+	::System::String* NCEMKOBMLGP()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_NCEMKOBMLGP_OFFSET))(this);
+	}
+
+	::System::String* NKBCECBHJCM()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_NKBCECBHJCM_OFFSET))(this);
+	}
+
+	::System::Boolean PECJNMCLBJE()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NFDPIMNHCAN_OPAALEBLMCM_PECJNMCLBJE_OFFSET))(this);
+	}
+};

@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EMainCityQuestScriptExecType_TypeDefinitionIndex = 10717;
+	inline static constexpr unsigned int EMainCityQuestScriptExecType_TypeDefinitionIndex = 13495;
 
 	enum class EMainCityQuestScriptExecType : ::System::Int16
 	{

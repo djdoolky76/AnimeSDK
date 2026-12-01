@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int IThirdPartyOAuthDialog_TypeDefinitionIndex = 19737;
+	inline static constexpr unsigned int IThirdPartyOAuthDialog_TypeDefinitionIndex = 20315;
 
 	class IThirdPartyOAuthDialog
 	{

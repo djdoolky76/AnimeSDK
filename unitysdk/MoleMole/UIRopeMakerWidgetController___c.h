@@ -4,24 +4,24 @@
 
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIROPEMAKERWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18893620)
-#define MOLEMOLE_UIROPEMAKERWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18893660)
-#define MOLEMOLE_UIROPEMAKERWIDGETCONTROLLER___C__ONUIINIT_B__2_0_OFFSET UNITYSDK_OFFSET(0x18893670)
+#define MOLEMOLE_UIROPEMAKERWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1AA470E0)
+#define MOLEMOLE_UIROPEMAKERWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA47120)
+#define MOLEMOLE_UIROPEMAKERWIDGETCONTROLLER___C__ONUIINIT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1AA47130)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRopeMakerWidgetController___c_TypeDefinitionIndex = 90213;
+	inline static constexpr unsigned int UIRopeMakerWidgetController___c_TypeDefinitionIndex = 70544;
 
 	class UIRopeMakerWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIRopeMakerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4DAA0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIRopeMakerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4E580);
 		}
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__2_0()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIRopeMakerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4DAA8);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIRopeMakerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4E588);
 		}
 
 		static ::System::Void _cctor()

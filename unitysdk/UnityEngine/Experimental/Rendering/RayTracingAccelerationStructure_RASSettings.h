@@ -6,7 +6,7 @@
 
 namespace UnityEngine::Experimental::Rendering
 {
-	inline static constexpr unsigned int RayTracingAccelerationStructure_RASSettings_TypeDefinitionIndex = 6358;
+	inline static constexpr unsigned int RayTracingAccelerationStructure_RASSettings_TypeDefinitionIndex = 6361;
 
 	struct alignas(4) RayTracingAccelerationStructure_RASSettings
 	{

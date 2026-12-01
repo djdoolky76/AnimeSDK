@@ -4,12 +4,12 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define NPCCROWD_AI_AIACTIONROOTROTATECONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x680560)
-#define NPCCROWD_AI_AIACTIONROOTROTATECONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x6805B0)
+#define NPCCROWD_AI_AIACTIONROOTROTATECONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x5C7BB0)
+#define NPCCROWD_AI_AIACTIONROOTROTATECONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x5C7C00)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionRootRotateConfig_TypeDefinitionIndex = 71812;
+	inline static constexpr unsigned int AIActionRootRotateConfig_TypeDefinitionIndex = 84817;
 
 	struct alignas(4) AIActionRootRotateConfig
 	{

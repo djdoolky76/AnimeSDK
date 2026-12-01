@@ -7,7 +7,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LINQX__GenerateX_d__1_1_TypeDefinitionIndex = 8331;
+	inline static constexpr unsigned int LINQX__GenerateX_d__1_1_TypeDefinitionIndex = 8274;
 
 	template <typename T>
 	class LINQX__GenerateX_d__1_1 : public ::System::Object

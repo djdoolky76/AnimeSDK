@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int GraphicsPSOConsumerClass_TypeDefinitionIndex = 6217;
+	inline static constexpr unsigned int GraphicsPSOConsumerClass_TypeDefinitionIndex = 6220;
 
 	enum class GraphicsPSOConsumerClass : ::System::Int32
 	{

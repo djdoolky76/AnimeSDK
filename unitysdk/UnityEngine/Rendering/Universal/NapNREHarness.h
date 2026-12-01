@@ -18,367 +18,367 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine::Rendering::Universal { class NapNREHarness_POSSortSnapshot; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_BEGINLIGHTINPUTCAPTURE_OFFSET UNITYSDK_OFFSET(0x16E62040)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_BEGINPOSSORTCAPTURE_OFFSET UNITYSDK_OFFSET(0x16E6F2A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTURELIGHTINPUTS_OFFSET UNITYSDK_OFFSET(0x16E62C80)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTUREPOSSORTEARLYEXIT_OFFSET UNITYSDK_OFFSET(0x16E6F4A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTUREPOSSORT_OFFSET UNITYSDK_OFFSET(0x16E6F6C0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTURERENDERERVISIBILITYBATCH_OFFSET UNITYSDK_OFFSET(0x16E795D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTURERENDERERVISIBILITY_OFFSET UNITYSDK_OFFSET(0x16E74910)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTUREVISIBILITY_OFFSET UNITYSDK_OFFSET(0x16E60950)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREFAILEDATLAS_OFFSET UNITYSDK_OFFSET(0x16E6E570)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREFINALVISIBLEPOS_OFFSET UNITYSDK_OFFSET(0x16E6B7E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPARELIGHTINPUTS_OFFSET UNITYSDK_OFFSET(0x16E63390)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREMONOPOSREGISTRY_OFFSET UNITYSDK_OFFSET(0x16E6A560)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPARENAPCB_OFFSET UNITYSDK_OFFSET(0x16E676F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREPEROBJECTSHADOWSETTINGS_OFFSET UNITYSDK_OFFSET(0x16E67050)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREPOSSORT_OFFSET UNITYSDK_OFFSET(0x16E71780)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREREGISTRY_OFFSET UNITYSDK_OFFSET(0x16E5F790)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPARERENDERERVISIBILITYBATCHONLY_OFFSET UNITYSDK_OFFSET(0x16E799B0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPARERENDERERVISIBILITY_OFFSET UNITYSDK_OFFSET(0x16E75350)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREVISIBILITY_OFFSET UNITYSDK_OFFSET(0x16E60C70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CULLRESULTNAME_OFFSET UNITYSDK_OFFSET(0x16E70B90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_DUMPPOSSORTLIST_OFFSET UNITYSDK_OFFSET(0x16E70C90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ENCODEMANAGEDINPUT_OFFSET UNITYSDK_OFFSET(0x16E62210)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ENSURECAPACITY_1_OFFSET UNITYSDK_OFFSET(0x16E65BD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ENSURECAPACITY_2_OFFSET UNITYSDK_OFFSET(0x16E747D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ENSURECAPACITY_3_OFFSET UNITYSDK_OFFSET(0x16E74870)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ENSURECAPACITY_OFFSET UNITYSDK_OFFSET(0x16E65B30)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_EXITREASONNAME_OFFSET UNITYSDK_OFFSET(0x16E703D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FILLENTITYNAMEMAP_OFFSET UNITYSDK_OFFSET(0x16E6E080)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FLOATSEQUAL_OFFSET UNITYSDK_OFFSET(0x16E631E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FORMATMANAGEDKEY_OFFSET UNITYSDK_OFFSET(0x16E78DE0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FORMATNATIVERV_OFFSET UNITYSDK_OFFSET(0x16E79160)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FORMATPOSKEY_OFFSET UNITYSDK_OFFSET(0x16E6D840)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FORMATPOSSORTKEY_OFFSET UNITYSDK_OFFSET(0x16E70500)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_GETAMBIENTLIGHTSOURCELABEL_OFFSET UNITYSDK_OFFSET(0x16E66F20)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_GETINDICATEDAMBIENTLIGHTCOUNT_OFFSET UNITYSDK_OFFSET(0x16E66C00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_GET_HARNESS_OFFSET UNITYSDK_OFFSET(0x16E5E920)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ISADDLIGHTFORWARDSLOT_OFFSET UNITYSDK_OFFSET(0x16E66820)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ISHEADBONEDEPENDENTSLOT_OFFSET UNITYSDK_OFFSET(0x16E66890)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ISMATRIXSLOT_OFFSET UNITYSDK_OFFSET(0x16E63340)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_LOGHARNESSSTATECHANGE_OFFSET UNITYSDK_OFFSET(0x16E5EC60)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_NAPCBCOMPONENTSKIPPED_OFFSET UNITYSDK_OFFSET(0x16E666F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_NAPCBSLOTLABEL_OFFSET UNITYSDK_OFFSET(0x16E668E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_NAPCBSLOTSKIPPED_OFFSET UNITYSDK_OFFSET(0x16E666A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_PROBEENTITYLAYOUT_OFFSET UNITYSDK_OFFSET(0x16E5EE00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_PROBEMONOLAYOUT_OFFSET UNITYSDK_OFFSET(0x16E5F370)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_REFRESH_OFFSET UNITYSDK_OFFSET(0x16E5E980)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RENDERERKEY_OFFSET UNITYSDK_OFFSET(0x16E752E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RESETNATIVEBACKENDSTATE_OFFSET UNITYSDK_OFFSET(0x16E5EBD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RESOLVEROOTNAME_OFFSET UNITYSDK_OFFSET(0x16E65C70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RUNLAYOUTPROBE_OFFSET UNITYSDK_OFFSET(0x16E5EAC0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_TRUNCATE_OFFSET UNITYSDK_OFFSET(0x16E7A9F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_TYPENAME_OFFSET UNITYSDK_OFFSET(0x16E6A4D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS__CCTOR_OFFSET UNITYSDK_OFFSET(0x16E7AB00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS__COMPARELIGHTINPUTS_G__VALIDATEPARTITION_45_0_OFFSET UNITYSDK_OFFSET(0x16E66060)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_BEGINLIGHTINPUTCAPTURE_OFFSET UNITYSDK_OFFSET(0x12CAC2F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_BEGINPOSSORTCAPTURE_OFFSET UNITYSDK_OFFSET(0x12CB9560)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTURELIGHTINPUTS_OFFSET UNITYSDK_OFFSET(0x12CACF30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTUREPOSSORTEARLYEXIT_OFFSET UNITYSDK_OFFSET(0x12CB9760)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTUREPOSSORT_OFFSET UNITYSDK_OFFSET(0x12CB9980)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTURERENDERERVISIBILITYBATCH_OFFSET UNITYSDK_OFFSET(0x12CC38A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTURERENDERERVISIBILITY_OFFSET UNITYSDK_OFFSET(0x12CBEBD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CAPTUREVISIBILITY_OFFSET UNITYSDK_OFFSET(0x12CAAC00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREFAILEDATLAS_OFFSET UNITYSDK_OFFSET(0x12CB8830)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREFINALVISIBLEPOS_OFFSET UNITYSDK_OFFSET(0x12CB5A90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPARELIGHTINPUTS_OFFSET UNITYSDK_OFFSET(0x12CAD640)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREMONOPOSREGISTRY_OFFSET UNITYSDK_OFFSET(0x12CB4810)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPARENAPCB_OFFSET UNITYSDK_OFFSET(0x12CB19A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREPEROBJECTSHADOWSETTINGS_OFFSET UNITYSDK_OFFSET(0x12CB1300)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREPOSSORT_OFFSET UNITYSDK_OFFSET(0x12CBBA40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREREGISTRY_OFFSET UNITYSDK_OFFSET(0x12CA9A40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPARERENDERERVISIBILITYBATCHONLY_OFFSET UNITYSDK_OFFSET(0x12CC3C80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPARERENDERERVISIBILITY_OFFSET UNITYSDK_OFFSET(0x12CBF620)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_COMPAREVISIBILITY_OFFSET UNITYSDK_OFFSET(0x12CAAF20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_CULLRESULTNAME_OFFSET UNITYSDK_OFFSET(0x12CBAE50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_DUMPPOSSORTLIST_OFFSET UNITYSDK_OFFSET(0x12CBAF50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ENCODEMANAGEDINPUT_OFFSET UNITYSDK_OFFSET(0x12CAC4C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ENSURECAPACITY_1_OFFSET UNITYSDK_OFFSET(0x12CAFE80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ENSURECAPACITY_2_OFFSET UNITYSDK_OFFSET(0x12CBEA90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ENSURECAPACITY_3_OFFSET UNITYSDK_OFFSET(0x12CBEB30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ENSURECAPACITY_OFFSET UNITYSDK_OFFSET(0x12CAFDE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_EXITREASONNAME_OFFSET UNITYSDK_OFFSET(0x12CBA690)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FILLENTITYNAMEMAP_OFFSET UNITYSDK_OFFSET(0x12CB8340)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FLOATSEQUAL_OFFSET UNITYSDK_OFFSET(0x12CAD490)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FORMATMANAGEDKEY_OFFSET UNITYSDK_OFFSET(0x12CC30B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FORMATNATIVERV_OFFSET UNITYSDK_OFFSET(0x12CC3430)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FORMATPOSKEY_OFFSET UNITYSDK_OFFSET(0x12CB7B00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_FORMATPOSSORTKEY_OFFSET UNITYSDK_OFFSET(0x12CBA7C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_GETAMBIENTLIGHTSOURCELABEL_OFFSET UNITYSDK_OFFSET(0x12CB11D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_GETINDICATEDAMBIENTLIGHTCOUNT_OFFSET UNITYSDK_OFFSET(0x12CB0EB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_GET_HARNESS_OFFSET UNITYSDK_OFFSET(0x12CA8BB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ISADDLIGHTFORWARDSLOT_OFFSET UNITYSDK_OFFSET(0x12CB0AD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ISHEADBONEDEPENDENTSLOT_OFFSET UNITYSDK_OFFSET(0x12CB0B40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_ISMATRIXSLOT_OFFSET UNITYSDK_OFFSET(0x12CAD5F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_LOGHARNESSSTATECHANGE_OFFSET UNITYSDK_OFFSET(0x12CA8EF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_NAPCBCOMPONENTSKIPPED_OFFSET UNITYSDK_OFFSET(0x12CB09A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_NAPCBSLOTLABEL_OFFSET UNITYSDK_OFFSET(0x12CB0B90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_NAPCBSLOTSKIPPED_OFFSET UNITYSDK_OFFSET(0x12CB0950)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_PROBEENTITYLAYOUT_OFFSET UNITYSDK_OFFSET(0x12CA9090)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_PROBEMONOLAYOUT_OFFSET UNITYSDK_OFFSET(0x12CA9620)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_REFRESH_OFFSET UNITYSDK_OFFSET(0x12CA8C10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RENDERERKEY_OFFSET UNITYSDK_OFFSET(0x12CBF5B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RESETNATIVEBACKENDSTATE_OFFSET UNITYSDK_OFFSET(0x12CA8E60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RESOLVEROOTNAME_OFFSET UNITYSDK_OFFSET(0x12CAFF20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RUNLAYOUTPROBE_OFFSET UNITYSDK_OFFSET(0x12CA8D50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_TRUNCATE_OFFSET UNITYSDK_OFFSET(0x12CC4CC0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_TYPENAME_OFFSET UNITYSDK_OFFSET(0x12CB4780)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS__CCTOR_OFFSET UNITYSDK_OFFSET(0x12CC4DD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS__COMPARELIGHTINPUTS_G__VALIDATEPARTITION_45_0_OFFSET UNITYSDK_OFFSET(0x12CB0310)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapNREHarness_TypeDefinitionIndex = 26851;
+	inline static constexpr unsigned int NapNREHarness_TypeDefinitionIndex = 28203;
 
 	class NapNREHarness : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>** StaticGet_s_POSSortNativeValues()
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeEntityIDs()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x224E0);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_NapCBNativeRootIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x224E8);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_LightNativeInts()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x224F0);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_PosNativeKeys()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x224F8);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_LightManagedIndexByRoot()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22500);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_FailedAtlasNativeKeys()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22508);
-		}
-		static ::Il2CppArray<::System::Single>** StaticGet_s_NapCBNativeData()
-		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22510);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>** StaticGet_s_POSSortManagedIndex()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22518);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeFadeTargets()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22520);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>** StaticGet_s_PosNativeValues()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22528);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_FailedAtlasNativeTypes()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22530);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_s_MonoNativeIDs()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22538);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_POSSortNativeKeys()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22540);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_FailedAtlasNativeEntityIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22548);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVNativeRendererIndices()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22550);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_NapCBManagedIndicatedAmbientCountByRoot()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22558);
-		}
-		static ::System::String** StaticGet_s_PosManagedDuplicateText()
-		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22560);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVCamMeta()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22568);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_NapCBManagedIndexByRoot()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22570);
-		}
-		static ::Il2CppArray<::System::String*>** StaticGet_AddLightPropNames()
-		{
-			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22578);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int64, ::System::Int32>** StaticGet_s_RVNativeByKey()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int64, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22580);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_s_RendererBatchByCamera()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22588);
-		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_s_RVNativeQueryResults()
-		{
-			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22590);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVNativeRootIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22598);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeCullResults()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225A0);
-		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_s_RVNativeQueryValid()
-		{
-			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225A8);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_s_MonoManagedIDs()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225B0);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_LightNativeBlend()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225B8);
-		}
-		static ::Il2CppArray<::System::String*>** StaticGet_LightInputFloatNames()
-		{
-			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225C0);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>** StaticGet_s_POSSortNativeIndex()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225C8);
-		}
-		static ::Il2CppArray<::System::Single>** StaticGet_s_POSSortNativeSortPriorities()
-		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225D0);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVNativeQueryIndices()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225D8);
-		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_s_RVNativeVisibleFlags()
-		{
-			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225E0);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_FailedAtlasNativeRootIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225E8);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVBatchRendererIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225F0);
-		}
-		static ::Il2CppArray<::System::String*>** StaticGet_LightInputIntNames()
-		{
-			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x225F8);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::System::Int32>*>** StaticGet_s_DispatchByCamera()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22600);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeMeta()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22608);
-		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_s_RVBatchVisibleFlags()
-		{
-			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22610);
-		}
-		static ::Il2CppArray<::System::Single>** StaticGet_s_LightNativeFloats()
-		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22618);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_LightNativeIndexByRoot()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22620);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_PosNativeRootIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22628);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeRootIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22630);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_PosManagedKeys()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22638);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_s_NapCBPosVisibleRoots()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22640);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_PosNativeTypes()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22648);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_POSSortManagedKeys()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22650);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_LightNativeRootIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22658);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23800);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_s_POSSortByCamera()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22660);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativePriorities()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22668);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_RegistryPriNative()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22670);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>** StaticGet_s_PosNameByRootId()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22678);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_s_RendererVisibilityByCamera()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22680);
-		}
-		static ::Il2CppArray<::System::Int64>** StaticGet_s_RVBatchHandles()
-		{
-			return (::Il2CppArray<::System::Int64>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22688);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_MonoNativeComponentIDsTmp()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22690);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_MonoComponentRootByID()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22698);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeEntityIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226A0);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_s_LightInputByCamera()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226A8);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_FailedAtlasManagedKeys()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226B0);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>** StaticGet_s_POSSortManagedValues()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226B8);
-		}
-		static ::System::String** StaticGet_s_PosNativeDuplicateText()
-		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226C0);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_PosNativeEntityIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226C8);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_MonoNativeRootIDsTmp()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226D0);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_RegistryPriManaged()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226D8);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_PosNativeCullResults()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226E0);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_NapCBNativeIndexByRoot()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226E8);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeTypes()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226F0);
-		}
-		static ::Il2CppArray<::System::Single>** StaticGet_s_POSSortNativeAlphas()
-		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x226F8);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVNativeRendererIDs()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22700);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23808);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::Int64, ::System::Int32>** StaticGet_s_RVManagedByKey()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int64, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22708);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int64, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23810);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_LightNativeIndexByRoot()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23818);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeFadeTargets()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23820);
+		}
+		static ::Il2CppArray<::System::Byte>** StaticGet_s_RVNativeVisibleFlags()
+		{
+			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23828);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_FailedAtlasNativeKeys()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23830);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int64, ::System::Int32>** StaticGet_s_RVNativeByKey()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int64, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23838);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_FailedAtlasNativeTypes()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23840);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_LightNativeBlend()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23848);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_MonoNativeComponentIDsTmp()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23850);
+		}
+		static ::Il2CppArray<::System::Byte>** StaticGet_s_RVNativeQueryValid()
+		{
+			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23858);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativePriorities()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23860);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::System::Int32>*>** StaticGet_s_DispatchByCamera()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23868);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_PosNativeEntityIDs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23870);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeRootIDs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23878);
+		}
+		static ::Il2CppArray<::System::Byte>** StaticGet_s_RVBatchVisibleFlags()
+		{
+			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23880);
+		}
+		static ::Il2CppArray<::System::Single>** StaticGet_s_NapCBNativeData()
+		{
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23888);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_s_MonoNativeIDs()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23890);
+		}
+		static ::Il2CppArray<::System::String*>** StaticGet_LightInputFloatNames()
+		{
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23898);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>** StaticGet_s_POSSortNativeIndex()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238A0);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_FailedAtlasNativeRootIDs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238A8);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>** StaticGet_s_POSSortManagedIndex()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238B0);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_NapCBNativeRootIDs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238B8);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeCullResults()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238C0);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_NapCBNativeIndexByRoot()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238C8);
+		}
+		static ::Il2CppArray<::System::Single>** StaticGet_s_POSSortNativeAlphas()
+		{
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238D0);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_MonoNativeRootIDsTmp()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238D8);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVBatchRendererIDs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238E0);
+		}
+		static ::Il2CppArray<::System::Byte>** StaticGet_s_RVNativeQueryResults()
+		{
+			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238E8);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_s_MonoManagedIDs()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238F0);
+		}
+		static ::Il2CppArray<::System::Single>** StaticGet_s_POSSortNativeSortPriorities()
+		{
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x238F8);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_PosNativeRootIDs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23900);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>** StaticGet_s_POSSortManagedValues()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23908);
+		}
+		static ::Il2CppArray<::System::String*>** StaticGet_AddLightPropNames()
+		{
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23910);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeTypes()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23918);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_s_RendererVisibilityByCamera()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23920);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_s_LightInputByCamera()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23928);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_s_RendererBatchByCamera()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23930);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_POSSortNativeMeta()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23938);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_RegistryPriNative()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23940);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_NapCBManagedIndicatedAmbientCountByRoot()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23948);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_NapCBManagedIndexByRoot()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23950);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_FailedAtlasNativeEntityIDs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23958);
+		}
+		static ::Il2CppArray<::System::String*>** StaticGet_LightInputIntNames()
+		{
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23960);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_s_NapCBPosVisibleRoots()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23968);
+		}
+		static ::System::String** StaticGet_s_PosManagedDuplicateText()
+		{
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23970);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_POSSortManagedKeys()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23978);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_FailedAtlasManagedKeys()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23980);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_LightNativeRootIDs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23988);
+		}
+		static ::Il2CppArray<::System::Int64>** StaticGet_s_RVBatchHandles()
+		{
+			return (::Il2CppArray<::System::Int64>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23990);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>** StaticGet_s_PosNativeValues()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23998);
+		}
+		static ::System::String** StaticGet_s_PosNativeDuplicateText()
+		{
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239A0);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVNativeRendererIDs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239A8);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_MonoComponentRootByID()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239B0);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVNativeQueryIndices()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239B8);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_LightNativeInts()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239C0);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVCamMeta()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239C8);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_PosManagedKeys()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239D0);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVNativeRendererIndices()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239D8);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_PosNativeTypes()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239E0);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>** StaticGet_s_POSSortNativeValues()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239E8);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>** StaticGet_s_PosNameByRootId()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239F0);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_LightManagedIndexByRoot()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x239F8);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_PosNativeKeys()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23A00);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_PosNativeCullResults()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23A08);
+		}
+		static ::System::Collections::Generic::HashSet_1<::System::Object*>** StaticGet_s_POSSortNativeKeys()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23A10);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_RVNativeRootIDs()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23A18);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_s_RegistryPriManaged()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23A20);
 		}
 		static ::Il2CppArray<::System::Int64>** StaticGet_s_RVNativeHandles()
 		{
-			return (::Il2CppArray<::System::Int64>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x22710);
+			return (::Il2CppArray<::System::Int64>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23A28);
 		}
-		static ::System::Nullable_1<::System::Boolean>* StaticGet_s_LayoutProbePassed()
+		static ::Il2CppArray<::System::Single>** StaticGet_s_LightNativeFloats()
 		{
-			return (::System::Nullable_1<::System::Boolean>*)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x5280);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x23A30);
 		}
 		static ::System::Boolean* StaticGet_s_StartGame()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x5282);
-		}
-		static ::System::Boolean* StaticGet_s_Harness()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x5283);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x5820);
 		}
 		static ::System::Boolean* StaticGet_s_LastLogged()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x5284);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x5821);
+		}
+		static ::System::Nullable_1<::System::Boolean>* StaticGet_s_LayoutProbePassed()
+		{
+			return (::System::Nullable_1<::System::Boolean>*)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x5822);
+		}
+		static ::System::Boolean* StaticGet_s_Harness()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapNREHarness_TypeDefinitionIndex)->GetStaticField(0x5824);
 		}
 		// static const ::System::Byte B = 0x1; // 0x0
 		// static const ::System::Byte b = 0x0; // 0x0

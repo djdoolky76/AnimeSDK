@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class CNIBCECACOJ;
+class GPEDCBEAOCJ;
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigPointScoreCalacutor_TypeDefinitionIndex = 88782;
+	inline static constexpr unsigned int ConfigPointScoreCalacutor_TypeDefinitionIndex = 40250;
 
 	struct alignas(8) ConfigPointScoreCalacutor
 	{
-		::CNIBCECACOJ* Calculate; // 0x10
+		::GPEDCBEAOCJ* Calculate; // 0x10
 	};
 }

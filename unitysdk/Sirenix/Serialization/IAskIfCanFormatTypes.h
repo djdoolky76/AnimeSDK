@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int IAskIfCanFormatTypes_TypeDefinitionIndex = 7522;
+	inline static constexpr unsigned int IAskIfCanFormatTypes_TypeDefinitionIndex = 7527;
 
 	class IAskIfCanFormatTypes
 	{

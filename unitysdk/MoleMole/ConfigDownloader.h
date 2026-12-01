@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIGDOWNLOADER__CTOR_OFFSET UNITYSDK_OFFSET(0x1642DB60)
+#define MOLEMOLE_CONFIGDOWNLOADER__CTOR_OFFSET UNITYSDK_OFFSET(0x17617180)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDownloader_TypeDefinitionIndex = 42963;
+	inline static constexpr unsigned int ConfigDownloader_TypeDefinitionIndex = 61543;
 
 	class ConfigDownloader : public ::System::Object
 	{

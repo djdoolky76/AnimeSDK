@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELPERMISSIONREASON__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8F5A10)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELPERMISSIONREASON__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFBC040)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelPermissionReason_TypeDefinitionIndex = 19990;
+	inline static constexpr unsigned int HoYoChannelPermissionReason_TypeDefinitionIndex = 20556;
 
 	class HoYoChannelPermissionReason : public ::System::Object
 	{

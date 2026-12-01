@@ -1,0 +1,106 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ADMDKMIIEMH.h"
+#include "unitysdk/ADMDKMIIEMH_GCFPEIEOHIK.h"
+
+class ABGPKBHLJGO;
+class CGOKHJANACP;
+class NLKNPILIMMJ;
+namespace MoleMole { class UIFashionStoreGameKeyOnTrailWidgetController; }
+namespace MoleMole { class UIFashionStoreGamePageController; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define CBPLELBOKCL_CCFLJGOADHO_OFFSET UNITYSDK_OFFSET(0x18F48EC0)
+#define CBPLELBOKCL_CIMGJNBCKKP_OFFSET UNITYSDK_OFFSET(0x18F48CC0)
+#define CBPLELBOKCL_DFPLNBCEOLB_OFFSET UNITYSDK_OFFSET(0x18F48AA0)
+#define CBPLELBOKCL_DMNIOLOFGJL_OFFSET UNITYSDK_OFFSET(0x18F48C40)
+#define CBPLELBOKCL_DNAKANBNPNB_OFFSET UNITYSDK_OFFSET(0x18F48FA0)
+#define CBPLELBOKCL_DNAKCFCFDIB_OFFSET UNITYSDK_OFFSET(0x18F491F0)
+#define CBPLELBOKCL_HHNLOAKIPGB_OFFSET UNITYSDK_OFFSET(0x18F49160)
+#define CBPLELBOKCL_IHEGJMEMDOB_OFFSET UNITYSDK_OFFSET(0x18F48A50)
+#define CBPLELBOKCL_IKJKOKLHINL_OFFSET UNITYSDK_OFFSET(0x18F490C0)
+#define CBPLELBOKCL_KCCCAPBGDLI_OFFSET UNITYSDK_OFFSET(0x18F48F10)
+#define CBPLELBOKCL_LHNHHEDFPIK_OFFSET UNITYSDK_OFFSET(0x18F49030)
+#define CBPLELBOKCL_LNGEAACMLEP_OFFSET UNITYSDK_OFFSET(0x18F48D20)
+#define CBPLELBOKCL_PIIDNNCLBIM_OFFSET UNITYSDK_OFFSET(0x18F48E00)
+#define CBPLELBOKCL__CTOR_OFFSET UNITYSDK_OFFSET(0x18F48A30)
+
+inline static constexpr unsigned int CBPLELBOKCL_TypeDefinitionIndex = 64091;
+
+class CBPLELBOKCL : public ::ADMDKMIIEMH
+{
+public:
+	::CGOKHJANACP* LGDBIMFIPDH; // 0x48
+	::System::Boolean IIBABAPJOEF; // 0x50
+	::System::Boolean CNDLAAMOHPJ; // 0x51
+
+	::System::Void _ctor(::MoleMole::UIFashionStoreGamePageController* DCFGPKLKLCF, ::NLKNPILIMMJ* OGKLOGEONGL, ::ABGPKBHLJGO* MFCBJBEBDIH, ::System::Collections::Generic::List_1<::MoleMole::UIFashionStoreGameKeyOnTrailWidgetController*>* IJOHECBOIGD)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::UIFashionStoreGamePageController*, ::NLKNPILIMMJ*, ::ABGPKBHLJGO*, ::System::Collections::Generic::List_1<::MoleMole::UIFashionStoreGameKeyOnTrailWidgetController*>*))((::PBYTE)hIl2Cpp + CBPLELBOKCL__CTOR_OFFSET))(this, DCFGPKLKLCF, OGKLOGEONGL, MFCBJBEBDIH, IJOHECBOIGD);
+	}
+
+	::ADMDKMIIEMH_GCFPEIEOHIK IHEGJMEMDOB()
+	{
+		return ((::ADMDKMIIEMH_GCFPEIEOHIK(*)(::PVOID))((::PBYTE)hIl2Cpp + CBPLELBOKCL_IHEGJMEMDOB_OFFSET))(this);
+	}
+
+	::System::Void DFPLNBCEOLB(::ADMDKMIIEMH* MCBONAIJDFE)
+	{
+		return ((::System::Void(*)(::PVOID, ::ADMDKMIIEMH*))((::PBYTE)hIl2Cpp + CBPLELBOKCL_DFPLNBCEOLB_OFFSET))(this, MCBONAIJDFE);
+	}
+
+	::System::Void DMNIOLOFGJL(::ADMDKMIIEMH* NPNHHANBACG)
+	{
+		return ((::System::Void(*)(::PVOID, ::ADMDKMIIEMH*))((::PBYTE)hIl2Cpp + CBPLELBOKCL_DMNIOLOFGJL_OFFSET))(this, NPNHHANBACG);
+	}
+
+	::System::Void CIMGJNBCKKP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CBPLELBOKCL_CIMGJNBCKKP_OFFSET))(this);
+	}
+
+	::ADMDKMIIEMH* LNGEAACMLEP()
+	{
+		return ((::ADMDKMIIEMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + CBPLELBOKCL_LNGEAACMLEP_OFFSET))(this);
+	}
+
+	::System::Void PIIDNNCLBIM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CBPLELBOKCL_PIIDNNCLBIM_OFFSET))(this);
+	}
+
+	::ADMDKMIIEMH_GCFPEIEOHIK KCCCAPBGDLI()
+	{
+		return ((::ADMDKMIIEMH_GCFPEIEOHIK(*)(::PVOID))((::PBYTE)hIl2Cpp + CBPLELBOKCL_KCCCAPBGDLI_OFFSET))(this);
+	}
+
+	::System::Void DNAKANBNPNB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CBPLELBOKCL_DNAKANBNPNB_OFFSET))(this);
+	}
+
+	::System::Void LHNHHEDFPIK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CBPLELBOKCL_LHNHHEDFPIK_OFFSET))(this);
+	}
+
+	::System::Void IKJKOKLHINL(::ADMDKMIIEMH* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::ADMDKMIIEMH*))((::PBYTE)hIl2Cpp + CBPLELBOKCL_IKJKOKLHINL_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void HHNLOAKIPGB(::ADMDKMIIEMH* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::ADMDKMIIEMH*))((::PBYTE)hIl2Cpp + CBPLELBOKCL_HHNLOAKIPGB_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::ADMDKMIIEMH* DNAKCFCFDIB()
+	{
+		return ((::ADMDKMIIEMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + CBPLELBOKCL_DNAKCFCFDIB_OFFSET))(this);
+	}
+
+	::System::Boolean CCFLJGOADHO()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CBPLELBOKCL_CCFLJGOADHO_OFFSET))(this);
+	}
+};

@@ -9,12 +9,12 @@ namespace MoleMole::GalGame { class GalGameDynamicPictureDisplayAction; }
 namespace MoleMole::GalGame { class GalGamePictureDisplayAction; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIGALGAMEPAGECONTROLLER_IMGEXCHANGECONFIG_FROMDYNAMICPICTUREACTION_OFFSET UNITYSDK_OFFSET(0x19C278B0)
-#define MOLEMOLE_UIGALGAMEPAGECONTROLLER_IMGEXCHANGECONFIG_FROMPICTUREACTION_OFFSET UNITYSDK_OFFSET(0x19C27800)
+#define MOLEMOLE_UIGALGAMEPAGECONTROLLER_IMGEXCHANGECONFIG_FROMDYNAMICPICTUREACTION_OFFSET UNITYSDK_OFFSET(0x1BE6D990)
+#define MOLEMOLE_UIGALGAMEPAGECONTROLLER_IMGEXCHANGECONFIG_FROMPICTUREACTION_OFFSET UNITYSDK_OFFSET(0x1BE6D8E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGalgamePageController_ImgExchangeConfig_TypeDefinitionIndex = 44791;
+	inline static constexpr unsigned int UIGalgamePageController_ImgExchangeConfig_TypeDefinitionIndex = 88744;
 
 	struct alignas(8) UIGalgamePageController_ImgExchangeConfig
 	{

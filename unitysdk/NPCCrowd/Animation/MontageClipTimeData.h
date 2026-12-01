@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_MONTAGECLIPTIMEDATA_GETDURATION_OFFSET UNITYSDK_OFFSET(0x5D2060)
-#define NPCCROWD_ANIMATION_MONTAGECLIPTIMEDATA_GETSAFESPEED_OFFSET UNITYSDK_OFFSET(0x5D20C0)
+#define NPCCROWD_ANIMATION_MONTAGECLIPTIMEDATA_GETDURATION_OFFSET UNITYSDK_OFFSET(0x59CED0)
+#define NPCCROWD_ANIMATION_MONTAGECLIPTIMEDATA_GETSAFESPEED_OFFSET UNITYSDK_OFFSET(0x59CF30)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageClipTimeData_TypeDefinitionIndex = 48058;
+	inline static constexpr unsigned int MontageClipTimeData_TypeDefinitionIndex = 56507;
 
 	struct alignas(4) MontageClipTimeData
 	{

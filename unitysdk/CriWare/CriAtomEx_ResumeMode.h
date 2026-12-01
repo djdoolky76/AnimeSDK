@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_ResumeMode_TypeDefinitionIndex = 34455;
+	inline static constexpr unsigned int CriAtomEx_ResumeMode_TypeDefinitionIndex = 35363;
 
 	enum class CriAtomEx_ResumeMode : ::System::Int32
 	{

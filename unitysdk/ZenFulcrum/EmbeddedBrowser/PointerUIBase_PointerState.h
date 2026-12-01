@@ -7,7 +7,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int PointerUIBase_PointerState_TypeDefinitionIndex = 32758;
+	inline static constexpr unsigned int PointerUIBase_PointerState_TypeDefinitionIndex = 33666;
 
 	struct alignas(4) PointerUIBase_PointerState
 	{

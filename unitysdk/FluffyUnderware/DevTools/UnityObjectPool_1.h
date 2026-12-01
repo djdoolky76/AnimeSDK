@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int UnityObjectPool_1_TypeDefinitionIndex = 28437;
+	inline static constexpr unsigned int UnityObjectPool_1_TypeDefinitionIndex = 29333;
 
 	template <typename T>
 	class UnityObjectPool_1 : public ::FluffyUnderware::DevTools::DTVersionedMonoBehaviour

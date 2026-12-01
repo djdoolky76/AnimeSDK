@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_SCREENPLAYER_FLIPBOOKUTILS_GETFLIPBOOKMATERIALINDEX_OFFSET UNITYSDK_OFFSET(0x162EE0B0)
-#define MOLEMOLE_SCREENPLAYER_FLIPBOOKUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x162EEBD0)
+#define MOLEMOLE_SCREENPLAYER_FLIPBOOKUTILS_GETFLIPBOOKMATERIALINDEX_OFFSET UNITYSDK_OFFSET(0x1B5AF4C0)
+#define MOLEMOLE_SCREENPLAYER_FLIPBOOKUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5AFFE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ScreenPlayer_FlipbookUtils_TypeDefinitionIndex = 60555;
+	inline static constexpr unsigned int ScreenPlayer_FlipbookUtils_TypeDefinitionIndex = 69797;
 
 	class ScreenPlayer_FlipbookUtils : public ::UnityEngine::MonoBehaviour
 	{
@@ -19,9 +19,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_FLIPBOOKUTILS__CTOR_OFFSET))(this);
 		}
 
-		static ::System::Int32 GetFlipbookMaterialIndex(::UnityEngine::Renderer* OCFHGOGFGPE)
+		static ::System::Int32 GetFlipbookMaterialIndex(::UnityEngine::Renderer* IAGGGPHODLN)
 		{
-			return ((::System::Int32(*)(::UnityEngine::Renderer*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_FLIPBOOKUTILS_GETFLIPBOOKMATERIALINDEX_OFFSET))(OCFHGOGFGPE);
+			return ((::System::Int32(*)(::UnityEngine::Renderer*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_FLIPBOOKUTILS_GETFLIPBOOKMATERIALINDEX_OFFSET))(IAGGGPHODLN);
 		}
 	};
 }

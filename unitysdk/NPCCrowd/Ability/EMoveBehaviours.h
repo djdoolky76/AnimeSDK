@@ -3,12 +3,12 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int EMoveBehaviours_TypeDefinitionIndex = 69873;
+	inline static constexpr unsigned int EMoveBehaviours_TypeDefinitionIndex = 67815;
 
 	enum class EMoveBehaviours : ::System::Int32
 	{
-		FollowQueue = 1,
 		None = 0,
 		WaitingSlot = 2,
+		FollowQueue = 1,
 	};
 }

@@ -5,12 +5,12 @@ namespace ParadoxNotion::Serialization::FullSerializer { class fsData; }
 namespace System { class Object; }
 namespace System { class Type; }
 
-#define NODECANVAS_FRAMEWORK_INTERNAL_FSBBPARAMETERPROCESSOR_ONBEFOREDESERIALIZEAFTERINSTANCECREATION_OFFSET UNITYSDK_OFFSET(0x1D48E3D0)
-#define NODECANVAS_FRAMEWORK_INTERNAL_FSBBPARAMETERPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1D48E7C0)
+#define NODECANVAS_FRAMEWORK_INTERNAL_FSBBPARAMETERPROCESSOR_ONBEFOREDESERIALIZEAFTERINSTANCECREATION_OFFSET UNITYSDK_OFFSET(0x1F4D72C0)
+#define NODECANVAS_FRAMEWORK_INTERNAL_FSBBPARAMETERPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D76B0)
 
 namespace NodeCanvas::Framework::Internal
 {
-	inline static constexpr unsigned int fsBBParameterProcessor_TypeDefinitionIndex = 30178;
+	inline static constexpr unsigned int fsBBParameterProcessor_TypeDefinitionIndex = 31456;
 
 	class fsBBParameterProcessor
 	{

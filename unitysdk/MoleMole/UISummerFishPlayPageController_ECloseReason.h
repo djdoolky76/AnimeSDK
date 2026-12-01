@@ -3,14 +3,14 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerFishPlayPageController_ECloseReason_TypeDefinitionIndex = 64781;
+	inline static constexpr unsigned int UISummerFishPlayPageController_ECloseReason_TypeDefinitionIndex = 85311;
 
 	enum class UISummerFishPlayPageController_ECloseReason : ::System::Int32
 	{
 		Timeout = 2,
-		FinishFish = 1,
+		ManualClose = 0,
 		AutoFishEnd = 4,
 		AutoFishBack = 3,
-		ManualClose = 0,
+		FinishFish = 1,
 	};
 }

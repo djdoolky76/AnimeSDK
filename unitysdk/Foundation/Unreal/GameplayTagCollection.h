@@ -8,13 +8,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_UNREAL_GAMEPLAYTAGCOLLECTION_COLLECT_OFFSET UNITYSDK_OFFSET(0x174637C0)
-#define FOUNDATION_UNREAL_GAMEPLAYTAGCOLLECTION_GETFORMATTOSERIALIZEAS_OFFSET UNITYSDK_OFFSET(0x174637B0)
-#define FOUNDATION_UNREAL_GAMEPLAYTAGCOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x17463820)
+#define FOUNDATION_UNREAL_GAMEPLAYTAGCOLLECTION_COLLECT_OFFSET UNITYSDK_OFFSET(0x17FA8A40)
+#define FOUNDATION_UNREAL_GAMEPLAYTAGCOLLECTION_GETFORMATTOSERIALIZEAS_OFFSET UNITYSDK_OFFSET(0x17FA8A30)
+#define FOUNDATION_UNREAL_GAMEPLAYTAGCOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x17FA8AA0)
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int GameplayTagCollection_TypeDefinitionIndex = 17575;
+	inline static constexpr unsigned int GameplayTagCollection_TypeDefinitionIndex = 10242;
 
 	class GameplayTagCollection : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

@@ -3,36 +3,36 @@
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int InterpolationMode_TypeDefinitionIndex = 36868;
+	inline static constexpr unsigned int InterpolationMode_TypeDefinitionIndex = 37718;
 
 	enum class InterpolationMode : ::System::Int32
 	{
-		BackInCubic = 25,
+		InElasticBig = 10,
+		InQuadratic = 7,
+		OutCubic = 15,
+		InOutQuintic = 2,
+		OutElasticSmall = 19,
+		OutInQuartic = 17,
+		BackInQuartic = 26,
+		InOutSine = 3,
+		OutBackQuartic = 24,
+		InOutCubic = 1,
+		OutQuintic = 13,
+		OutElasticBig = 20,
+		InQuintic = 4,
+		OutQuartic = 14,
 		OutBackCubic = 23,
 		InCubic = 6,
-		OutQuintic = 13,
+		OutSine = 21,
+		InElastic = 8,
+		BackInCubic = 25,
+		OutBack = 22,
 		None = 0,
-		InElasticBig = 10,
+		InSine = 11,
+		OutElastic = 18,
 		InQuartic = 5,
 		OutInCubic = 16,
-		BackInQuartic = 26,
-		OutBack = 22,
-		OutElasticSmall = 19,
-		InSine = 11,
-		InOutCubic = 1,
 		InElasticSmall = 9,
-		OutCubic = 15,
-		InQuadratic = 7,
-		OutElasticBig = 20,
-		InOutQuintic = 2,
-		OutInQuartic = 17,
-		InOutSine = 3,
 		InBack = 12,
-		OutQuartic = 14,
-		OutElastic = 18,
-		InQuintic = 4,
-		OutSine = 21,
-		OutBackQuartic = 24,
-		InElastic = 8,
 	};
 }

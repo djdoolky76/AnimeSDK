@@ -1,0 +1,68 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class IDOALOFCBFG;
+class KOGFHPBHJLL;
+class MMBBJPKNCOJ;
+namespace MoleMole { class UIHollowChessboard3DModelController; }
+
+#define CPHILOGIAEG_APNOPDLLKKA_OFFSET UNITYSDK_OFFSET(0x16F6C430)
+#define CPHILOGIAEG_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x16F6C7E0)
+#define CPHILOGIAEG_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x16F6BC40)
+#define CPHILOGIAEG_IGDCEDFOCBJ_OFFSET UNITYSDK_OFFSET(0x16F6C750)
+#define CPHILOGIAEG_MHGIDGOENNI_OFFSET UNITYSDK_OFFSET(0x16F6C670)
+#define CPHILOGIAEG_MKGPILMNMEJ_OFFSET UNITYSDK_OFFSET(0x16F6C6C0)
+#define CPHILOGIAEG_OLDCBGGGNCD_OFFSET UNITYSDK_OFFSET(0x16F6C3C0)
+#define CPHILOGIAEG__CTOR_OFFSET UNITYSDK_OFFSET(0x16F6BC30)
+
+inline static constexpr unsigned int CPHILOGIAEG_TypeDefinitionIndex = 76823;
+
+class CPHILOGIAEG
+{
+public:
+	::MoleMole::UIHollowChessboard3DModelController* DCFGPKLKLCF; // 0x30
+	::IDOALOFCBFG* MBPGAGMIHLG; // 0x38
+	::System::Int32 PLCAOCGACCO; // 0x40
+	::System::Single JCNPBHNNIJB; // 0x44
+	::System::Int32 JDCFPPMIJAM; // 0x48
+
+	::System::Void _ctor(::KOGFHPBHJLL* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KOGFHPBHJLL*))((::PBYTE)hIl2Cpp + CPHILOGIAEG__CTOR_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + CPHILOGIAEG_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void OLDCBGGGNCD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CPHILOGIAEG_OLDCBGGGNCD_OFFSET))(this);
+	}
+
+	::System::Void APNOPDLLKKA(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + CPHILOGIAEG_APNOPDLLKKA_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void MHGIDGOENNI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CPHILOGIAEG_MHGIDGOENNI_OFFSET))(this);
+	}
+
+	::System::Void MKGPILMNMEJ(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + CPHILOGIAEG_MKGPILMNMEJ_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void IGDCEDFOCBJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CPHILOGIAEG_IGDCEDFOCBJ_OFFSET))(this);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + CPHILOGIAEG_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

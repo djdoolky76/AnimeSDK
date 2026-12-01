@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLUFFYUNDERWARE_CURVY_CURVYCONTROLPOINTEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F69A770)
+#define FLUFFYUNDERWARE_CURVY_CURVYCONTROLPOINTEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x20D760F0)
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvyControlPointEvent_TypeDefinitionIndex = 37625;
+	inline static constexpr unsigned int CurvyControlPointEvent_TypeDefinitionIndex = 38366;
 
 	class CurvyControlPointEvent
 	{

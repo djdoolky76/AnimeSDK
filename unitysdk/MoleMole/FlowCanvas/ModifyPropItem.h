@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/Config/BaseProperty.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_FLOWCANVAS_MODIFYPROPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8E2350)
+#define MOLEMOLE_FLOWCANVAS_MODIFYPROPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1B91B730)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ModifyPropItem_TypeDefinitionIndex = 91944;
+	inline static constexpr unsigned int ModifyPropItem_TypeDefinitionIndex = 84951;
 
 	class ModifyPropItem : public ::System::Object
 	{

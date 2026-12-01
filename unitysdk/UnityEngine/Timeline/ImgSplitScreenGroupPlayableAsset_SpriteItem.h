@@ -6,11 +6,11 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Sprite; }
 
-#define UNITYENGINE_TIMELINE_IMGSPLITSCREENGROUPPLAYABLEASSET_SPRITEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF328F0)
+#define UNITYENGINE_TIMELINE_IMGSPLITSCREENGROUPPLAYABLEASSET_SPRITEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x216A01F0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ImgSplitScreenGroupPlayableAsset_SpriteItem_TypeDefinitionIndex = 32435;
+	inline static constexpr unsigned int ImgSplitScreenGroupPlayableAsset_SpriteItem_TypeDefinitionIndex = 33343;
 
 	class ImgSplitScreenGroupPlayableAsset_SpriteItem : public ::System::Object
 	{

@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CharacterHUDInfo_TypeDefinitionIndex = 82707;
+	inline static constexpr unsigned int CharacterHUDInfo_TypeDefinitionIndex = 78498;
 
 	struct alignas(4) CharacterHUDInfo
 	{

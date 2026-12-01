@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemScalingMode_TypeDefinitionIndex = 7763;
+	inline static constexpr unsigned int ParticleSystemScalingMode_TypeDefinitionIndex = 7770;
 
 	enum class ParticleSystemScalingMode : ::System::Int32
 	{

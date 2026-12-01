@@ -6,21 +6,21 @@
 namespace FlowCanvas { class FlowInput; }
 namespace FlowCanvas { class FlowOutput; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISSTORYMODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1A8E9210)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISSTORYMODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8E92F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDISSTORYMODE__REGISTERPORTS_B__4_0_OFFSET UNITYSDK_OFFSET(0x1A8E9330)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISSTORYMODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1B9228C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISSTORYMODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9229A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDISSTORYMODE__REGISTERPORTS_B__4_0_OFFSET UNITYSDK_OFFSET(0x1B9229E0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDIsStoryMode_TypeDefinitionIndex = 83286;
+	inline static constexpr unsigned int LDIsStoryMode_TypeDefinitionIndex = 54631;
 
 	class LDIsStoryMode : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
 		::FlowCanvas::FlowOutput* trueOutput; // 0xA8
-		::FlowCanvas::FlowOutput* falseOutput; // 0xB0
-		::FlowCanvas::FlowOutput* output; // 0xB8
-		::FlowCanvas::FlowInput* input; // 0xC0
+		::FlowCanvas::FlowOutput* output; // 0xB0
+		::FlowCanvas::FlowInput* input; // 0xB8
+		::FlowCanvas::FlowOutput* falseOutput; // 0xC0
 
 		::System::Void _ctor()
 		{

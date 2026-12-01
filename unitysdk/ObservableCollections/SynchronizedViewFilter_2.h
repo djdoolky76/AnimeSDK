@@ -10,7 +10,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int SynchronizedViewFilter_2_TypeDefinitionIndex = 28339;
+	inline static constexpr unsigned int SynchronizedViewFilter_2_TypeDefinitionIndex = 28952;
 
 	template <typename T1, typename T2>
 	class SynchronizedViewFilter_2 : public ::System::Object

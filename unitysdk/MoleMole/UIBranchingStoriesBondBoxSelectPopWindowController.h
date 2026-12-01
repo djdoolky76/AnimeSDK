@@ -1,0 +1,80 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWindowController.h"
+#include "unitysdk/OLIJFPDENGI.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class BBEEFDBGOBP;
+namespace MoleMole { class UIBaseController; }
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole { class UIControllerContextBase; }
+
+#define MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x1BE370C0)
+#define MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_GET_WINDOWTYPE_OFFSET UNITYSDK_OFFSET(0x1BE36E60)
+#define MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1BE36E70)
+#define MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1BE37130)
+#define MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1BE36F10)
+#define MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_TRYSHOWPENDING_OFFSET UNITYSDK_OFFSET(0x1BE368E0)
+#define MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE371E0)
+#define MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1BE371F0)
+#define MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1BE37290)
+#define MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1BE372A0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIBranchingStoriesBondBoxSelectPopWindowController_TypeDefinitionIndex = 80133;
+
+	class UIBranchingStoriesBondBoxSelectPopWindowController : public ::MoleMole::UIWindowController
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void TryShowPending(::System::Int32 seasonId, ::MoleMole::UIBaseController* owner)
+		{
+			return ((::System::Void(*)(::System::Int32, ::MoleMole::UIBaseController*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_TRYSHOWPENDING_OFFSET))(seasonId, owner);
+		}
+
+		::OLIJFPDENGI get_windowType()
+		{
+			return ((::OLIJFPDENGI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_GET_WINDOWTYPE_OFFSET))(this);
+		}
+
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+		}
+
+		::System::Void OnUIOpen(::MoleMole::UIControllerContextBase* openCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_ONUIOPEN_OFFSET))(this, openCtrlContext);
+		}
+
+		::System::Void OnShow(::MoleMole::UIControllerContextBase* showCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_ONSHOW_OFFSET))(this, showCtrlContext);
+		}
+
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+		}
+
+		::System::Void __base_OnShow(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER___BASE_ONSHOW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnUIOpen(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER___BASE_ONUIOPEN_OFFSET))(this, P0);
+		}
+
+		::BBEEFDBGOBP* ALEDLFCFHEK()
+		{
+			return ((::BBEEFDBGOBP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESBONDBOXSELECTPOPWINDOWCONTROLLER_ALEDLFCFHEK_OFFSET))(this);
+		}
+	};
+}

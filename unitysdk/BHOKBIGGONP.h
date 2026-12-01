@@ -1,0 +1,64 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DOPFIFPGIAO.h"
+#include "unitysdk/MNAGDKLJNFF.h"
+
+class GPIMOHKHHAA;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define BHOKBIGGONP_DJBHENCDKPF_OFFSET UNITYSDK_OFFSET(0x114E5EF0)
+#define BHOKBIGGONP_HECBCMNKOGG_OFFSET UNITYSDK_OFFSET(0x114E6300)
+#define BHOKBIGGONP_HOIDLFJDHAG_OFFSET UNITYSDK_OFFSET(0x114E5FD0)
+#define BHOKBIGGONP_KIMLDNNMOEA_OFFSET UNITYSDK_OFFSET(0x114E6290)
+#define BHOKBIGGONP_LPMPIAIFHPC_OFFSET UNITYSDK_OFFSET(0x114E6230)
+#define BHOKBIGGONP_MGJDDPFMGBC_OFFSET UNITYSDK_OFFSET(0x114E65B0)
+#define BHOKBIGGONP_OBLPGDNDGPK_OFFSET UNITYSDK_OFFSET(0x114E6140)
+#define BHOKBIGGONP__CTOR_OFFSET UNITYSDK_OFFSET(0x114E5E90)
+
+inline static constexpr unsigned int BHOKBIGGONP_TypeDefinitionIndex = 41569;
+
+class BHOKBIGGONP : public ::MNAGDKLJNFF
+{
+public:
+	::System::Collections::Generic::List_1<::System::Int32>* EDIDDKKFEDB; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BHOKBIGGONP__CTOR_OFFSET))(this);
+	}
+
+	static ::GPIMOHKHHAA* DJBHENCDKPF()
+	{
+		return ((::GPIMOHKHHAA*(*)())((::PBYTE)hIl2Cpp + BHOKBIGGONP_DJBHENCDKPF_OFFSET))();
+	}
+
+	::System::Void OBLPGDNDGPK(::System::Int32 LOGLKAEPNIM)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + BHOKBIGGONP_OBLPGDNDGPK_OFFSET))(this, LOGLKAEPNIM);
+	}
+
+	::System::Void LPMPIAIFHPC(::System::Int32 LOGLKAEPNIM)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + BHOKBIGGONP_LPMPIAIFHPC_OFFSET))(this, LOGLKAEPNIM);
+	}
+
+	::System::Void KIMLDNNMOEA(::DOPFIFPGIAO KPOPDIGMIKN)
+	{
+		return ((::System::Void(*)(::PVOID, ::DOPFIFPGIAO))((::PBYTE)hIl2Cpp + BHOKBIGGONP_KIMLDNNMOEA_OFFSET))(this, KPOPDIGMIKN);
+	}
+
+	::System::Void MGJDDPFMGBC(::DOPFIFPGIAO KPOPDIGMIKN)
+	{
+		return ((::System::Void(*)(::PVOID, ::DOPFIFPGIAO))((::PBYTE)hIl2Cpp + BHOKBIGGONP_MGJDDPFMGBC_OFFSET))(this, KPOPDIGMIKN);
+	}
+
+	::GPIMOHKHHAA* HOIDLFJDHAG()
+	{
+		return ((::GPIMOHKHHAA*(*)(::PVOID))((::PBYTE)hIl2Cpp + BHOKBIGGONP_HOIDLFJDHAG_OFFSET))(this);
+	}
+
+	::GPIMOHKHHAA* HECBCMNKOGG(::DOPFIFPGIAO KPOPDIGMIKN)
+	{
+		return ((::GPIMOHKHHAA*(*)(::PVOID, ::DOPFIFPGIAO))((::PBYTE)hIl2Cpp + BHOKBIGGONP_HECBCMNKOGG_OFFSET))(this, KPOPDIGMIKN);
+	}
+};

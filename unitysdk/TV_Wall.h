@@ -5,10 +5,10 @@
 class ScreenPlayData;
 namespace System { class String; }
 
-#define TV_WALL_GETSHOWDATA_OFFSET UNITYSDK_OFFSET(0x1F1C17E0)
-#define TV_WALL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1C1880)
+#define TV_WALL_GETSHOWDATA_OFFSET UNITYSDK_OFFSET(0x1FFA5AE0)
+#define TV_WALL__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA5B80)
 
-inline static constexpr unsigned int TV_Wall_TypeDefinitionIndex = 46434;
+inline static constexpr unsigned int TV_Wall_TypeDefinitionIndex = 39927;
 
 class TV_Wall : public ::System::Object
 {

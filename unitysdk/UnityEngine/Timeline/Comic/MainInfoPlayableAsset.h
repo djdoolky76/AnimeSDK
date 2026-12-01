@@ -12,13 +12,13 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineAsset; }
 
-#define UNITYENGINE_TIMELINE_COMIC_MAININFOPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1F6E22F0)
-#define UNITYENGINE_TIMELINE_COMIC_MAININFOPLAYABLEASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1F6E23A0)
-#define UNITYENGINE_TIMELINE_COMIC_MAININFOPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E23B0)
+#define UNITYENGINE_TIMELINE_COMIC_MAININFOPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x20DF0930)
+#define UNITYENGINE_TIMELINE_COMIC_MAININFOPLAYABLEASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x20DF09E0)
+#define UNITYENGINE_TIMELINE_COMIC_MAININFOPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x20DF09F0)
 
 namespace UnityEngine::Timeline::Comic
 {
-	inline static constexpr unsigned int MainInfoPlayableAsset_TypeDefinitionIndex = 32548;
+	inline static constexpr unsigned int MainInfoPlayableAsset_TypeDefinitionIndex = 33456;
 
 	class MainInfoPlayableAsset : public ::UnityEngine::Playables::PlayableAsset
 	{

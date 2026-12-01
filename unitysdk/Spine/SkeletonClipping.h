@@ -8,38 +8,38 @@ namespace Spine { class Slot; }
 namespace Spine { class Triangulator; }
 namespace Spine { template <typename T> class ExposedList_1; }
 
-#define SPINE_SKELETONCLIPPING_CLIPEND_1_OFFSET UNITYSDK_OFFSET(0x1FAB82B0)
-#define SPINE_SKELETONCLIPPING_CLIPEND_OFFSET UNITYSDK_OFFSET(0x1FAB8240)
-#define SPINE_SKELETONCLIPPING_CLIPINVERSE_OFFSET UNITYSDK_OFFSET(0x1FAB8F90)
-#define SPINE_SKELETONCLIPPING_CLIPSTART_OFFSET UNITYSDK_OFFSET(0x1FAB7450)
-#define SPINE_SKELETONCLIPPING_CLIPTRIANGLES_1_OFFSET UNITYSDK_OFFSET(0x1FABAE30)
-#define SPINE_SKELETONCLIPPING_CLIPTRIANGLES_OFFSET UNITYSDK_OFFSET(0x1FAB8300)
-#define SPINE_SKELETONCLIPPING_CLIP_OFFSET UNITYSDK_OFFSET(0x1FABA190)
-#define SPINE_SKELETONCLIPPING_GET_CLIPPEDTRIANGLES_OFFSET UNITYSDK_OFFSET(0x1FAB7420)
-#define SPINE_SKELETONCLIPPING_GET_CLIPPEDUVS_OFFSET UNITYSDK_OFFSET(0x1FAB7430)
-#define SPINE_SKELETONCLIPPING_GET_CLIPPEDVERTICES_OFFSET UNITYSDK_OFFSET(0x1FAB7410)
-#define SPINE_SKELETONCLIPPING_GET_ISCLIPPING_OFFSET UNITYSDK_OFFSET(0x1FAB7440)
-#define SPINE_SKELETONCLIPPING_MAKECLOCKWISE_OFFSET UNITYSDK_OFFSET(0x1FAB7780)
-#define SPINE_SKELETONCLIPPING_MAKECONVEX_OFFSET UNITYSDK_OFFSET(0x1FAB7AA0)
-#define SPINE_SKELETONCLIPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x1FABC400)
+#define SPINE_SKELETONCLIPPING_CLIPEND_1_OFFSET UNITYSDK_OFFSET(0x2121B370)
+#define SPINE_SKELETONCLIPPING_CLIPEND_OFFSET UNITYSDK_OFFSET(0x2121B300)
+#define SPINE_SKELETONCLIPPING_CLIPINVERSE_OFFSET UNITYSDK_OFFSET(0x2121C050)
+#define SPINE_SKELETONCLIPPING_CLIPSTART_OFFSET UNITYSDK_OFFSET(0x2121A510)
+#define SPINE_SKELETONCLIPPING_CLIPTRIANGLES_1_OFFSET UNITYSDK_OFFSET(0x2121DF00)
+#define SPINE_SKELETONCLIPPING_CLIPTRIANGLES_OFFSET UNITYSDK_OFFSET(0x2121B3C0)
+#define SPINE_SKELETONCLIPPING_CLIP_OFFSET UNITYSDK_OFFSET(0x2121D250)
+#define SPINE_SKELETONCLIPPING_GET_CLIPPEDTRIANGLES_OFFSET UNITYSDK_OFFSET(0x2121A4E0)
+#define SPINE_SKELETONCLIPPING_GET_CLIPPEDUVS_OFFSET UNITYSDK_OFFSET(0x2121A4F0)
+#define SPINE_SKELETONCLIPPING_GET_CLIPPEDVERTICES_OFFSET UNITYSDK_OFFSET(0x2121A4D0)
+#define SPINE_SKELETONCLIPPING_GET_ISCLIPPING_OFFSET UNITYSDK_OFFSET(0x2121A500)
+#define SPINE_SKELETONCLIPPING_MAKECLOCKWISE_OFFSET UNITYSDK_OFFSET(0x2121A840)
+#define SPINE_SKELETONCLIPPING_MAKECONVEX_OFFSET UNITYSDK_OFFSET(0x2121AB60)
+#define SPINE_SKELETONCLIPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x2121F4D0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int SkeletonClipping_TypeDefinitionIndex = 33057;
+	inline static constexpr unsigned int SkeletonClipping_TypeDefinitionIndex = 33965;
 
 	class SkeletonClipping : public ::System::Object
 	{
 	public:
-		::Spine::ExposedList_1<::System::Single>* clippingPolygon; // 0x10
+		::Spine::ClippingAttachment* clipAttachment; // 0x10
 		::Spine::ExposedList_1<::Spine::ExposedList_1<::System::Single>*>* clippingPolygons; // 0x18
-		::Spine::ExposedList_1<::System::Single>* inverseVertices; // 0x20
-		::Spine::ClippingAttachment* clipAttachment; // 0x28
+		::Spine::ExposedList_1<::System::Single>* scratch; // 0x20
+		::Spine::ExposedList_1<::System::Single>* clippedVertices; // 0x28
 		::Spine::ExposedList_1<::System::Single>* clipOutput; // 0x30
-		::Spine::ExposedList_1<::System::Single>* clippedVertices; // 0x38
-		::Spine::ExposedList_1<::System::Int32>* clippedTriangles; // 0x40
-		::Spine::ExposedList_1<::System::Single>* clippedUVs; // 0x48
-		::Spine::Triangulator* triangulator; // 0x50
-		::Spine::ExposedList_1<::System::Single>* scratch; // 0x58
+		::Spine::ExposedList_1<::System::Single>* clippedUVs; // 0x38
+		::Spine::ExposedList_1<::System::Single>* inverseVertices; // 0x40
+		::Spine::ExposedList_1<::System::Single>* clippingPolygon; // 0x48
+		::Spine::ExposedList_1<::System::Int32>* clippedTriangles; // 0x50
+		::Spine::Triangulator* triangulator; // 0x58
 		::System::Boolean inverse; // 0x60
 
 		::System::Void _ctor()

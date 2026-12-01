@@ -4,17 +4,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIBANGBOOMICROWEBMESSAGEROWWIDGETCONTROLLER_ROWDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19FA4510)
+#define MOLEMOLE_UIBANGBOOMICROWEBMESSAGEROWWIDGETCONTROLLER_ROWDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BFFEAA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooMicroWebMessageRowWidgetController_RowData_TypeDefinitionIndex = 61635;
+	inline static constexpr unsigned int UIBangbooMicroWebMessageRowWidgetController_RowData_TypeDefinitionIndex = 53881;
 
 	class UIBangbooMicroWebMessageRowWidgetController_RowData : public ::System::Object
 	{
 	public:
-		::System::String* AnswerKey; // 0x10
-		::System::String* NameKey; // 0x18
+		::System::String* NameKey; // 0x10
+		::System::String* AnswerKey; // 0x18
 		::System::String* HeadIconPath; // 0x20
 		::System::Int32 FloorIndex; // 0x28
 

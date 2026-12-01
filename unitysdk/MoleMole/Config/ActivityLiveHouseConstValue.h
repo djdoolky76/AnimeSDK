@@ -6,11 +6,11 @@
 namespace MoleMole { class ActivityLivehouseRhythmBeatmapConfig; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_ACTIVITYLIVEHOUSECONSTVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x11A55CC0)
+#define MOLEMOLE_CONFIG_ACTIVITYLIVEHOUSECONSTVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x12355580)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ActivityLiveHouseConstValue_TypeDefinitionIndex = 72656;
+	inline static constexpr unsigned int ActivityLiveHouseConstValue_TypeDefinitionIndex = 56727;
 
 	class ActivityLiveHouseConstValue : public ::System::Object
 	{

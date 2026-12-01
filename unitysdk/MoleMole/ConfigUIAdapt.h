@@ -14,28 +14,28 @@ namespace MoleMole { class GlobalPaddingData; }
 namespace MoleMole { class UIAdaptData; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGUIADAPT_FIND_OFFSET UNITYSDK_OFFSET(0x1B949160)
-#define MOLEMOLE_CONFIGUIADAPT_MATCHSCREENPROFILE_1_OFFSET UNITYSDK_OFFSET(0x1B949410)
-#define MOLEMOLE_CONFIGUIADAPT_MATCHSCREENPROFILE_OFFSET UNITYSDK_OFFSET(0x1B949360)
-#define MOLEMOLE_CONFIGUIADAPT_RESOLVEDEVICEADAPTDATA_OFFSET UNITYSDK_OFFSET(0x1B949210)
-#define MOLEMOLE_CONFIGUIADAPT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B949840)
-#define MOLEMOLE_CONFIGUIADAPT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B949560)
-#define MOLEMOLE_CONFIGUIADAPT__FIND_B__1_0_OFFSET UNITYSDK_OFFSET(0x1B9498A0)
+#define MOLEMOLE_CONFIGUIADAPT_FIND_OFFSET UNITYSDK_OFFSET(0x1D1861C0)
+#define MOLEMOLE_CONFIGUIADAPT_MATCHSCREENPROFILE_1_OFFSET UNITYSDK_OFFSET(0x1D186470)
+#define MOLEMOLE_CONFIGUIADAPT_MATCHSCREENPROFILE_OFFSET UNITYSDK_OFFSET(0x1D1863C0)
+#define MOLEMOLE_CONFIGUIADAPT_RESOLVEDEVICEADAPTDATA_OFFSET UNITYSDK_OFFSET(0x1D186270)
+#define MOLEMOLE_CONFIGUIADAPT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D1868A0)
+#define MOLEMOLE_CONFIGUIADAPT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1865C0)
+#define MOLEMOLE_CONFIGUIADAPT__FIND_B__1_0_OFFSET UNITYSDK_OFFSET(0x1D186900)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIAdapt_TypeDefinitionIndex = 70673;
+	inline static constexpr unsigned int ConfigUIAdapt_TypeDefinitionIndex = 47045;
 
 	class ConfigUIAdapt : public ::Foundation::MihoyoSerializedScriptableObject
 	{
 	public:
 		static ::MoleMole::UIAdaptData** StaticGet_CodeDefaultUIAdaptData()
 		{
-			return (::MoleMole::UIAdaptData**)Il2CppClass::FromTypeDefinitionIndex(ConfigUIAdapt_TypeDefinitionIndex)->GetStaticField(0x434B0);
+			return (::MoleMole::UIAdaptData**)Il2CppClass::FromTypeDefinitionIndex(ConfigUIAdapt_TypeDefinitionIndex)->GetStaticField(0x3A7F0);
 		}
 		static ::System::Boolean* StaticGet_ForceNonAdapt()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigUIAdapt_TypeDefinitionIndex)->GetStaticField(0xF7D0);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigUIAdapt_TypeDefinitionIndex)->GetStaticField(0xD7D0);
 		}
 		::MoleMole::GlobalPaddingData* DefaultGlobalPaddingData; // 0x58
 		::System::String* CurrentDeviceModel; // 0x60

@@ -5,12 +5,12 @@
 namespace NodeCanvas::Framework { class Connection; }
 namespace NodeCanvas::Framework { class Node; }
 
-#define NODECANVAS_FRAMEWORK_NODE___C__DISPLAYCLASS114_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB88080)
-#define NODECANVAS_FRAMEWORK_NODE___C__DISPLAYCLASS114_0__ISPARENTOF_B__0_OFFSET UNITYSDK_OFFSET(0x1EB88090)
+#define NODECANVAS_FRAMEWORK_NODE___C__DISPLAYCLASS114_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2025AEE0)
+#define NODECANVAS_FRAMEWORK_NODE___C__DISPLAYCLASS114_0__ISPARENTOF_B__0_OFFSET UNITYSDK_OFFSET(0x2025AEF0)
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int Node___c__DisplayClass114_0_TypeDefinitionIndex = 29490;
+	inline static constexpr unsigned int Node___c__DisplayClass114_0_TypeDefinitionIndex = 31681;
 
 	class Node___c__DisplayClass114_0 : public ::System::Object
 	{

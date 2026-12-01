@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class NOAHNKGLKKG;
+class GJCPMJKKJEC;
 namespace MoleMole { class UIHadalZone_LayerItemRowV2WidgetController; }
 
-#define MOLEMOLE_UIHADALZONE_LAYERITEMROWV2WIDGETCONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x184DBF90)
-#define MOLEMOLE_UIHADALZONE_LAYERITEMROWV2WIDGETCONTROLLER___C__DISPLAYCLASS24_0___UPDATESTATELAYERINFO_B__0_OFFSET UNITYSDK_OFFSET(0x184DBFA0)
+#define MOLEMOLE_UIHADALZONE_LAYERITEMROWV2WIDGETCONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19A9D620)
+#define MOLEMOLE_UIHADALZONE_LAYERITEMROWV2WIDGETCONTROLLER___C__DISPLAYCLASS24_0___UPDATESTATELAYERINFO_B__0_OFFSET UNITYSDK_OFFSET(0x19A9D630)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHadalZone_LayerItemRowV2WidgetController___c__DisplayClass24_0_TypeDefinitionIndex = 65584;
+	inline static constexpr unsigned int UIHadalZone_LayerItemRowV2WidgetController___c__DisplayClass24_0_TypeDefinitionIndex = 66250;
 
 	class UIHadalZone_LayerItemRowV2WidgetController___c__DisplayClass24_0 : public ::System::Object
 	{
 	public:
-		::NOAHNKGLKKG* infoTemplate; // 0x10
+		::GJCPMJKKJEC* infoTemplate; // 0x10
 		::MoleMole::UIHadalZone_LayerItemRowV2WidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()

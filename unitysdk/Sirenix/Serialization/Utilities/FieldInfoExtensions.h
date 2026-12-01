@@ -4,12 +4,12 @@
 
 namespace System::Reflection { class FieldInfo; }
 
-#define SIRENIX_SERIALIZATION_UTILITIES_FIELDINFOEXTENSIONS_DEALIASFIELD_OFFSET UNITYSDK_OFFSET(0x1FF88190)
-#define SIRENIX_SERIALIZATION_UTILITIES_FIELDINFOEXTENSIONS_ISALIASFIELD_OFFSET UNITYSDK_OFFSET(0x1FF88140)
+#define SIRENIX_SERIALIZATION_UTILITIES_FIELDINFOEXTENSIONS_DEALIASFIELD_OFFSET UNITYSDK_OFFSET(0x216FD0C0)
+#define SIRENIX_SERIALIZATION_UTILITIES_FIELDINFOEXTENSIONS_ISALIASFIELD_OFFSET UNITYSDK_OFFSET(0x216FD070)
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int FieldInfoExtensions_TypeDefinitionIndex = 7626;
+	inline static constexpr unsigned int FieldInfoExtensions_TypeDefinitionIndex = 7631;
 
 	class FieldInfoExtensions : public ::System::Object
 	{

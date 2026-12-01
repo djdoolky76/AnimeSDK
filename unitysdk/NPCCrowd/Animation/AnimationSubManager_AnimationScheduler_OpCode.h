@@ -3,12 +3,12 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_OpCode_TypeDefinitionIndex = 81197;
+	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_OpCode_TypeDefinitionIndex = 84347;
 
 	enum class AnimationSubManager_AnimationScheduler_OpCode : ::System::Byte
 	{
-		Dispatch = 1,
-		Complete = 2,
 		Process = 0,
+		Complete = 2,
+		Dispatch = 1,
 	};
 }

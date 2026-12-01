@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ISerializationCallbackReceiver_TypeDefinitionIndex = 5386;
+	inline static constexpr unsigned int ISerializationCallbackReceiver_TypeDefinitionIndex = 5388;
 
 	class ISerializationCallbackReceiver
 	{

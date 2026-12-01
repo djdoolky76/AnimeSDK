@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int JsonReader_State_TypeDefinitionIndex = 7015;
+	inline static constexpr unsigned int JsonReader_State_TypeDefinitionIndex = 7020;
 
 	enum class JsonReader_State : ::System::Int32
 	{

@@ -6,19 +6,19 @@
 
 namespace System { class Object; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_CUBELIGHTBAKEONLY_INITPROXYCONFIGS_OFFSET UNITYSDK_OFFSET(0x108BEF00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_CUBELIGHTBAKEONLY__CTOR_OFFSET UNITYSDK_OFFSET(0x108BF160)
+#define UNITYENGINE_RENDERING_UNIVERSAL_CUBELIGHTBAKEONLY_INITPROXYCONFIGS_OFFSET UNITYSDK_OFFSET(0x101CF650)
+#define UNITYENGINE_RENDERING_UNIVERSAL_CUBELIGHTBAKEONLY__CTOR_OFFSET UNITYSDK_OFFSET(0x101CF8B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int CubeLightBakeOnly_TypeDefinitionIndex = 27343;
+	inline static constexpr unsigned int CubeLightBakeOnly_TypeDefinitionIndex = 27351;
 
 	class CubeLightBakeOnly : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		static ::Il2CppArray<::System::Object*>** StaticGet_s_LightProxyConfigs()
 		{
-			return (::Il2CppArray<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(CubeLightBakeOnly_TypeDefinitionIndex)->GetStaticField(0x24AC0);
+			return (::Il2CppArray<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(CubeLightBakeOnly_TypeDefinitionIndex)->GetStaticField(0x25EA0);
 		}
 		::Il2CppArray<::System::Object*>* lightProxies; // 0x18
 		::UnityEngine::Vector3 m_Size; // 0x20

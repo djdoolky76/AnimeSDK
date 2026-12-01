@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define DIGITALOPUS_MB_CORE_ATLASPADDING__CTOR_1_OFFSET UNITYSDK_OFFSET(0x997F40)
-#define DIGITALOPUS_MB_CORE_ATLASPADDING__CTOR_OFFSET UNITYSDK_OFFSET(0x47D4F0)
+#define DIGITALOPUS_MB_CORE_ATLASPADDING__CTOR_1_OFFSET UNITYSDK_OFFSET(0xA1D330)
+#define DIGITALOPUS_MB_CORE_ATLASPADDING__CTOR_OFFSET UNITYSDK_OFFSET(0x5F6520)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int AtlasPadding_TypeDefinitionIndex = 96293;
+	inline static constexpr unsigned int AtlasPadding_TypeDefinitionIndex = 100339;
 
 	struct alignas(4) AtlasPadding
 	{

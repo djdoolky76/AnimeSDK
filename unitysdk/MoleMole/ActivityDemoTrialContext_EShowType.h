@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityDemoTrialContext_EShowType_TypeDefinitionIndex = 66820;
+	inline static constexpr unsigned int ActivityDemoTrialContext_EShowType_TypeDefinitionIndex = 80909;
 
 	enum class ActivityDemoTrialContext_EShowType : ::System::Int32
 	{

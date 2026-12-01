@@ -4,7 +4,7 @@
 
 namespace Foundation::ViewObject::Container
 {
-	inline static constexpr unsigned int TSparseList_1_FDataType_TypeDefinitionIndex = 86331;
+	inline static constexpr unsigned int TSparseList_1_FDataType_TypeDefinitionIndex = 73890;
 
 	template <typename T>
 	struct alignas(8) TSparseList_1_FDataType

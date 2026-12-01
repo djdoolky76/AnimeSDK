@@ -5,17 +5,17 @@
 namespace NodeCanvas::Framework::Internal { class BBObjectParameter; }
 namespace System { class String; }
 
-#define CHECKENUMFLAG_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EF132E0)
-#define CHECKENUMFLAG_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1EF13350)
-#define CHECKENUMFLAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF13440)
+#define CHECKENUMFLAG_GET_INFO_OFFSET UNITYSDK_OFFSET(0x205ED390)
+#define CHECKENUMFLAG_ONCHECK_OFFSET UNITYSDK_OFFSET(0x205ED400)
+#define CHECKENUMFLAG__CTOR_OFFSET UNITYSDK_OFFSET(0x205ED4F0)
 
-inline static constexpr unsigned int CheckEnumFlag_TypeDefinitionIndex = 30492;
+inline static constexpr unsigned int CheckEnumFlag_TypeDefinitionIndex = 31258;
 
 class CheckEnumFlag : public ::NodeCanvas::Framework::ConditionTask
 {
 public:
-	::NodeCanvas::Framework::Internal::BBObjectParameter* Flag; // 0x60
-	::NodeCanvas::Framework::Internal::BBObjectParameter* Variable; // 0x68
+	::NodeCanvas::Framework::Internal::BBObjectParameter* Variable; // 0x60
+	::NodeCanvas::Framework::Internal::BBObjectParameter* Flag; // 0x68
 
 	::System::Void _ctor()
 	{

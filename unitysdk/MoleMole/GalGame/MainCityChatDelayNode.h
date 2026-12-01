@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/GalGame/MainCityChatPlayableNodeBase.h"
 
-class BAPNBOCDBHM;
+class EDBJOFOBBIC;
 namespace MoleMole { class UIBaseChatPlayController; }
 namespace MoleMole { class UIMainCityChatPlayContext; }
 
-#define MOLEMOLE_GALGAME_MAINCITYCHATDELAYNODE_INSTANTIATE_OFFSET UNITYSDK_OFFSET(0x130DB3B0)
-#define MOLEMOLE_GALGAME_MAINCITYCHATDELAYNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x130DB3A0)
+#define MOLEMOLE_GALGAME_MAINCITYCHATDELAYNODE_INSTANTIATE_OFFSET UNITYSDK_OFFSET(0x1C2E9370)
+#define MOLEMOLE_GALGAME_MAINCITYCHATDELAYNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2E9360)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int MainCityChatDelayNode_TypeDefinitionIndex = 92600;
+	inline static constexpr unsigned int MainCityChatDelayNode_TypeDefinitionIndex = 40792;
 
 	class MainCityChatDelayNode : public ::MoleMole::GalGame::MainCityChatPlayableNodeBase
 	{
@@ -23,9 +23,9 @@ namespace MoleMole::GalGame
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATDELAYNODE__CTOR_OFFSET))(this);
 		}
 
-		::BAPNBOCDBHM* Instantiate(::MoleMole::UIBaseChatPlayController* controller, ::MoleMole::UIMainCityChatPlayContext* context)
+		::EDBJOFOBBIC* Instantiate(::MoleMole::UIBaseChatPlayController* controller, ::MoleMole::UIMainCityChatPlayContext* context)
 		{
-			return ((::BAPNBOCDBHM*(*)(::PVOID, ::MoleMole::UIBaseChatPlayController*, ::MoleMole::UIMainCityChatPlayContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATDELAYNODE_INSTANTIATE_OFFSET))(this, controller, context);
+			return ((::EDBJOFOBBIC*(*)(::PVOID, ::MoleMole::UIBaseChatPlayController*, ::MoleMole::UIMainCityChatPlayContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATDELAYNODE_INSTANTIATE_OFFSET))(this, controller, context);
 		}
 	};
 }

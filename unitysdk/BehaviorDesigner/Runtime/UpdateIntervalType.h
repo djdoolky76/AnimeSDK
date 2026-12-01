@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int UpdateIntervalType_TypeDefinitionIndex = 33416;
+	inline static constexpr unsigned int UpdateIntervalType_TypeDefinitionIndex = 34324;
 
 	enum class UpdateIntervalType : ::System::Int32
 	{

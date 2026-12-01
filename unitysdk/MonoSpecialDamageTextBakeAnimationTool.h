@@ -10,11 +10,11 @@ namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class ParticleSystem; }
 namespace UnityEngine { class Transform; }
 
-#define MONOSPECIALDAMAGETEXTBAKEANIMATIONTOOL_RESET_OFFSET UNITYSDK_OFFSET(0x12878170)
-#define MONOSPECIALDAMAGETEXTBAKEANIMATIONTOOL_SETCURVE_OFFSET UNITYSDK_OFFSET(0x12878750)
-#define MONOSPECIALDAMAGETEXTBAKEANIMATIONTOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x12878810)
+#define MONOSPECIALDAMAGETEXTBAKEANIMATIONTOOL_RESET_OFFSET UNITYSDK_OFFSET(0x15FA3000)
+#define MONOSPECIALDAMAGETEXTBAKEANIMATIONTOOL_SETCURVE_OFFSET UNITYSDK_OFFSET(0x15FA35E0)
+#define MONOSPECIALDAMAGETEXTBAKEANIMATIONTOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x15FA36A0)
 
-inline static constexpr unsigned int MonoSpecialDamageTextBakeAnimationTool_TypeDefinitionIndex = 92588;
+inline static constexpr unsigned int MonoSpecialDamageTextBakeAnimationTool_TypeDefinitionIndex = 66501;
 
 class MonoSpecialDamageTextBakeAnimationTool : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 {

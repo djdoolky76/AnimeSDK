@@ -4,12 +4,12 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIINTERKNOTPERSONALWIDGETCONTROLLER___C__DISPLAYCLASS6_0__BINDCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x182EB150)
-#define MOLEMOLE_UIINTERKNOTPERSONALWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x182EB140)
+#define MOLEMOLE_UIINTERKNOTPERSONALWIDGETCONTROLLER___C__DISPLAYCLASS6_0__BINDCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1B7617E0)
+#define MOLEMOLE_UIINTERKNOTPERSONALWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B7617D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotPersonalWidgetController___c__DisplayClass6_0_TypeDefinitionIndex = 42104;
+	inline static constexpr unsigned int UIInterKnotPersonalWidgetController___c__DisplayClass6_0_TypeDefinitionIndex = 70575;
 
 	class UIInterKnotPersonalWidgetController___c__DisplayClass6_0 : public ::System::Object
 	{

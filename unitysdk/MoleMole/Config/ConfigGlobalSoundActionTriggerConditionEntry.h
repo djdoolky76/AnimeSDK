@@ -5,11 +5,11 @@
 namespace MoleMole::Config { class ISoundActionTriggerCondition; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGGLOBALSOUNDACTIONTRIGGERCONDITIONENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1B91F2A0)
+#define MOLEMOLE_CONFIG_CONFIGGLOBALSOUNDACTIONTRIGGERCONDITIONENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D163400)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigGlobalSoundActionTriggerConditionEntry_TypeDefinitionIndex = 62969;
+	inline static constexpr unsigned int ConfigGlobalSoundActionTriggerConditionEntry_TypeDefinitionIndex = 69853;
 
 	class ConfigGlobalSoundActionTriggerConditionEntry : public ::System::Object
 	{

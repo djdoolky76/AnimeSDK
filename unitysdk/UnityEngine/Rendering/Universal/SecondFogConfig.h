@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SECONDFOGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F91FAB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SECONDFOGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x207748A0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SecondFogConfig_TypeDefinitionIndex = 26978;
+	inline static constexpr unsigned int SecondFogConfig_TypeDefinitionIndex = 27330;
 
 	class SecondFogConfig : public ::System::Object
 	{

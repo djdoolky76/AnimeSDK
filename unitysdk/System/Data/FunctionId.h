@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int FunctionId_TypeDefinitionIndex = 37306;
+	inline static constexpr unsigned int FunctionId_TypeDefinitionIndex = 38224;
 
 	enum class FunctionId : ::System::Int32
 	{

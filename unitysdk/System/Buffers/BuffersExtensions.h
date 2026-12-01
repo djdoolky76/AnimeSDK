@@ -4,7 +4,7 @@
 
 namespace System::Buffers
 {
-	inline static constexpr unsigned int BuffersExtensions_TypeDefinitionIndex = 6583;
+	inline static constexpr unsigned int BuffersExtensions_TypeDefinitionIndex = 6586;
 
 	class BuffersExtensions : public ::System::Object
 	{

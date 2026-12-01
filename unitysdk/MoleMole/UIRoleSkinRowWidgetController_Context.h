@@ -3,21 +3,21 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/MoleMole/UIRoleSkinRowWidgetController_ERoleCardType.h"
 
-class PNIHGNDLMIN;
+class GBMDGBOCCGA;
 
-#define MOLEMOLE_UIROLESKINROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17BE6630)
+#define MOLEMOLE_UIROLESKINROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FD3900)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleSkinRowWidgetController_Context_TypeDefinitionIndex = 63817;
+	inline static constexpr unsigned int UIRoleSkinRowWidgetController_Context_TypeDefinitionIndex = 86807;
 
 	class UIRoleSkinRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::PNIHGNDLMIN* data; // 0x28
+		::GBMDGBOCCGA* data; // 0x28
 		::MoleMole::UIRoleSkinRowWidgetController_ERoleCardType roleCardType; // 0x30
-		::System::Boolean isGetMethodPreview; // 0x34
-		::System::Boolean isAvatarObtained; // 0x35
+		::System::Boolean isAvatarObtained; // 0x34
+		::System::Boolean isGetMethodPreview; // 0x35
 
 		::System::Void _ctor()
 		{

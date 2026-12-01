@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class EMPEGMEDAHH;
+class BIDKJGMFNJE;
 namespace MoleMole { class UIABStandbyPhaseWidgetController; }
 
-#define MOLEMOLE_UIABSTANDBYPHASEWIDGETCONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15AFC330)
+#define MOLEMOLE_UIABSTANDBYPHASEWIDGETCONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17A96430)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIABStandbyPhaseWidgetController___c__DisplayClass47_0_TypeDefinitionIndex = 50745;
+	inline static constexpr unsigned int UIABStandbyPhaseWidgetController___c__DisplayClass47_0_TypeDefinitionIndex = 96743;
 
 	class UIABStandbyPhaseWidgetController___c__DisplayClass47_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIABStandbyPhaseWidgetController* __4__this; // 0x10
-		::EMPEGMEDAHH* data; // 0x18
+		::BIDKJGMFNJE* data; // 0x18
 
 		::System::Void _ctor()
 		{

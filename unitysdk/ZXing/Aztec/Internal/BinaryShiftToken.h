@@ -5,19 +5,19 @@
 namespace System { class String; }
 namespace ZXing::Common { class BitArray; }
 
-#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN_APPENDTO_OFFSET UNITYSDK_OFFSET(0x1C2F5700)
-#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1C2F5990)
-#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2F5680)
+#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN_APPENDTO_OFFSET UNITYSDK_OFFSET(0x1D7950D0)
+#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D795360)
+#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN__CTOR_OFFSET UNITYSDK_OFFSET(0x1D795050)
 
 namespace ZXing::Aztec::Internal
 {
-	inline static constexpr unsigned int BinaryShiftToken_TypeDefinitionIndex = 18684;
+	inline static constexpr unsigned int BinaryShiftToken_TypeDefinitionIndex = 19256;
 
 	class BinaryShiftToken : public ::ZXing::Aztec::Internal::Token
 	{
 	public:
-		::System::Int16 binaryShiftStart; // 0x18
-		::System::Int16 binaryShiftByteCount; // 0x1A
+		::System::Int16 binaryShiftByteCount; // 0x18
+		::System::Int16 binaryShiftStart; // 0x1A
 
 		::System::Void _ctor(::ZXing::Aztec::Internal::Token* previous, ::System::Int32 binaryShiftStart, ::System::Int32 binaryShiftByteCount)
 		{

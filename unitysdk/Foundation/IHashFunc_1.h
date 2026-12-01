@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IHashFunc_1_TypeDefinitionIndex = 8761;
+	inline static constexpr unsigned int IHashFunc_1_TypeDefinitionIndex = 9141;
 
 	template <typename T>
 	class IHashFunc_1

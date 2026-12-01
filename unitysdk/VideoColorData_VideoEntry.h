@@ -6,7 +6,7 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-inline static constexpr unsigned int VideoColorData_VideoEntry_TypeDefinitionIndex = 41485;
+inline static constexpr unsigned int VideoColorData_VideoEntry_TypeDefinitionIndex = 96141;
 
 struct alignas(8) VideoColorData_VideoEntry
 {

@@ -9,12 +9,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CONFIGMAINCITYOBJECT_GETCONFIG_OFFSET UNITYSDK_OFFSET(0x13281FC0)
-#define CONFIGMAINCITYOBJECT_GETLIMITAREA_OFFSET UNITYSDK_OFFSET(0x13281E40)
-#define CONFIGMAINCITYOBJECT_GETTRAFFICTIMELOOP_OFFSET UNITYSDK_OFFSET(0x132820A0)
-#define CONFIGMAINCITYOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x132820E0)
+#define CONFIGMAINCITYOBJECT_GETCONFIG_OFFSET UNITYSDK_OFFSET(0x18B79F90)
+#define CONFIGMAINCITYOBJECT_GETLIMITAREA_OFFSET UNITYSDK_OFFSET(0x18B79E10)
+#define CONFIGMAINCITYOBJECT_GETTRAFFICTIMELOOP_OFFSET UNITYSDK_OFFSET(0x18B7A070)
+#define CONFIGMAINCITYOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x18B7A0B0)
 
-inline static constexpr unsigned int ConfigMainCityObject_TypeDefinitionIndex = 62139;
+inline static constexpr unsigned int ConfigMainCityObject_TypeDefinitionIndex = 65917;
 
 class ConfigMainCityObject : public ::Foundation::MihoyoSerializedScriptableObject
 {

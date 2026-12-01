@@ -6,24 +6,24 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Reflection { class ParameterInfo; }
 
-#define PARADOXNOTION_SERIALIZATION_SERIALIZEDCONSTRUCTORINFO___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EDD2FB0)
-#define PARADOXNOTION_SERIALIZATION_SERIALIZEDCONSTRUCTORINFO___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDD2FF0)
-#define PARADOXNOTION_SERIALIZATION_SERIALIZEDCONSTRUCTORINFO___C__UNITYENGINE_ISERIALIZATIONCALLBACKRECEIVER_ONBEFORESERIALIZE_B__10_0_OFFSET UNITYSDK_OFFSET(0x1EDD3000)
+#define PARADOXNOTION_SERIALIZATION_SERIALIZEDCONSTRUCTORINFO___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x204FFDE0)
+#define PARADOXNOTION_SERIALIZATION_SERIALIZEDCONSTRUCTORINFO___C__CTOR_OFFSET UNITYSDK_OFFSET(0x204FFE20)
+#define PARADOXNOTION_SERIALIZATION_SERIALIZEDCONSTRUCTORINFO___C__UNITYENGINE_ISERIALIZATIONCALLBACKRECEIVER_ONBEFORESERIALIZE_B__10_0_OFFSET UNITYSDK_OFFSET(0x204FFE30)
 
 namespace ParadoxNotion::Serialization
 {
-	inline static constexpr unsigned int SerializedConstructorInfo___c_TypeDefinitionIndex = 29261;
+	inline static constexpr unsigned int SerializedConstructorInfo___c_TypeDefinitionIndex = 30240;
 
 	class SerializedConstructorInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Reflection::ParameterInfo*, ::System::String*>** StaticGet___9__10_0()
-		{
-			return (::System::Func_2<::System::Reflection::ParameterInfo*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(SerializedConstructorInfo___c_TypeDefinitionIndex)->GetStaticField(0x26A00);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SerializedConstructorInfo___c_TypeDefinitionIndex)->GetStaticField(0x26A08);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SerializedConstructorInfo___c_TypeDefinitionIndex)->GetStaticField(0x287F0);
+		}
+		static ::System::Func_2<::System::Reflection::ParameterInfo*, ::System::String*>** StaticGet___9__10_0()
+		{
+			return (::System::Func_2<::System::Reflection::ParameterInfo*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(SerializedConstructorInfo___c_TypeDefinitionIndex)->GetStaticField(0x287F8);
 		}
 
 		static ::System::Void _cctor()

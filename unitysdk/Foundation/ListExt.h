@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ListExt_TypeDefinitionIndex = 8378;
+	inline static constexpr unsigned int ListExt_TypeDefinitionIndex = 8719;
 
 	class ListExt : public ::System::Object
 	{

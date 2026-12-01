@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 
-#define MOLEMOLE_UIACTIVITYRETURNGIFTPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1885DCC0)
-#define MOLEMOLE_UIACTIVITYRETURNGIFTPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__SHOWREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x1885DCD0)
+#define MOLEMOLE_UIACTIVITYRETURNGIFTPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0FBA70)
+#define MOLEMOLE_UIACTIVITYRETURNGIFTPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__SHOWREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x1B0FBA80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityReturnGiftPopWindowController___c__DisplayClass14_0_TypeDefinitionIndex = 45766;
+	inline static constexpr unsigned int UIActivityReturnGiftPopWindowController___c__DisplayClass14_0_TypeDefinitionIndex = 67266;
 
 	class UIActivityReturnGiftPopWindowController___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::HGAJKHIMKJP* item; // 0x10
+		::LLCDNGJDBDO* item; // 0x10
 
 		::System::Void _ctor()
 		{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define SPEEDTREEPERFDISPLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x1108AAB0)
+#define SPEEDTREEPERFDISPLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0xDD3DBA0)
 
-inline static constexpr unsigned int SpeedTreePerfDisplayer_TypeDefinitionIndex = 96763;
+inline static constexpr unsigned int SpeedTreePerfDisplayer_TypeDefinitionIndex = 100843;
 
 class SpeedTreePerfDisplayer : public ::UnityEngine::MonoBehaviour
 {

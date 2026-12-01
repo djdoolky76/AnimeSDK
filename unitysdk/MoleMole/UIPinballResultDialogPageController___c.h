@@ -5,24 +5,24 @@
 namespace MoleMole { class UIPinballResultDialogPageController_SettleStatCandidate; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_UIPINBALLRESULTDIALOGPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x17BB94A0)
-#define MOLEMOLE_UIPINBALLRESULTDIALOGPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x17BB94E0)
-#define MOLEMOLE_UIPINBALLRESULTDIALOGPAGECONTROLLER___C__SELECTCANDIDATESBYPRIORITY_B__26_0_OFFSET UNITYSDK_OFFSET(0x17BB94F0)
+#define MOLEMOLE_UIPINBALLRESULTDIALOGPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18FA4270)
+#define MOLEMOLE_UIPINBALLRESULTDIALOGPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18FA42B0)
+#define MOLEMOLE_UIPINBALLRESULTDIALOGPAGECONTROLLER___C__SELECTCANDIDATESBYPRIORITY_B__26_0_OFFSET UNITYSDK_OFFSET(0x18FA42C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballResultDialogPageController___c_TypeDefinitionIndex = 84420;
+	inline static constexpr unsigned int UIPinballResultDialogPageController___c_TypeDefinitionIndex = 91679;
 
 	class UIPinballResultDialogPageController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIPinballResultDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x39030);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIPinballResultDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C1E0);
 		}
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__26_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIPinballResultDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x39038);
+			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIPinballResultDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C1E8);
 		}
 
 		static ::System::Void _cctor()

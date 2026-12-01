@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int SynchronisationStageFlags_TypeDefinitionIndex = 6212;
+	inline static constexpr unsigned int SynchronisationStageFlags_TypeDefinitionIndex = 6215;
 
 	enum class SynchronisationStageFlags : ::System::Int32
 	{

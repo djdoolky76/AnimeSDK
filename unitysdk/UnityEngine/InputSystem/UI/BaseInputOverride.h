@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_INPUTSYSTEM_UI_BASEINPUTOVERRIDE_GET_COMPOSITIONSTRING_OFFSET UNITYSDK_OFFSET(0x1FC21A20)
-#define UNITYENGINE_INPUTSYSTEM_UI_BASEINPUTOVERRIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC21A30)
+#define UNITYENGINE_INPUTSYSTEM_UI_BASEINPUTOVERRIDE_GET_COMPOSITIONSTRING_OFFSET UNITYSDK_OFFSET(0x21364E70)
+#define UNITYENGINE_INPUTSYSTEM_UI_BASEINPUTOVERRIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x21364E80)
 
 namespace UnityEngine::InputSystem::UI
 {
-	inline static constexpr unsigned int BaseInputOverride_TypeDefinitionIndex = 31831;
+	inline static constexpr unsigned int BaseInputOverride_TypeDefinitionIndex = 32739;
 
 	class BaseInputOverride : public ::UnityEngine::EventSystems::BaseInput
 	{

@@ -6,7 +6,7 @@
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int XRDisplaySubsystem_XRRenderPass_TypeDefinitionIndex = 27669;
+	inline static constexpr unsigned int XRDisplaySubsystem_XRRenderPass_TypeDefinitionIndex = 28563;
 
 	struct alignas(4) XRDisplaySubsystem_XRRenderPass
 	{

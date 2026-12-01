@@ -5,12 +5,12 @@
 namespace MoleMole { class UIHollowCardOptionsDialogPopWindowController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIHOLLOWCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x199E2BA0)
-#define MOLEMOLE_UIHOLLOWCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS27_0__PLAYFADEOUTANDCLOSE_B__0_OFFSET UNITYSDK_OFFSET(0x199E5000)
+#define MOLEMOLE_UIHOLLOWCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCF6050)
+#define MOLEMOLE_UIHOLLOWCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS27_0__PLAYFADEOUTANDCLOSE_B__0_OFFSET UNITYSDK_OFFSET(0x1BCF84D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCardOptionsDialogPopWindowController___c__DisplayClass27_0_TypeDefinitionIndex = 70960;
+	inline static constexpr unsigned int UIHollowCardOptionsDialogPopWindowController___c__DisplayClass27_0_TypeDefinitionIndex = 82391;
 
 	class UIHollowCardOptionsDialogPopWindowController___c__DisplayClass27_0 : public ::System::Object
 	{

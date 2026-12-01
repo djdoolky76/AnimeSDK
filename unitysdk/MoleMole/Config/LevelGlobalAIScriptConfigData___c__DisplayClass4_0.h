@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_LEVELGLOBALAISCRIPTCONFIGDATA___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8B33C0)
-#define MOLEMOLE_CONFIG_LEVELGLOBALAISCRIPTCONFIGDATA___C__DISPLAYCLASS4_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1B8B33D0)
+#define MOLEMOLE_CONFIG_LEVELGLOBALAISCRIPTCONFIGDATA___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1EF3C0)
+#define MOLEMOLE_CONFIG_LEVELGLOBALAISCRIPTCONFIGDATA___C__DISPLAYCLASS4_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1D1EF3D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LevelGlobalAIScriptConfigData___c__DisplayClass4_0_TypeDefinitionIndex = 86522;
+	inline static constexpr unsigned int LevelGlobalAIScriptConfigData___c__DisplayClass4_0_TypeDefinitionIndex = 58789;
 
 	class LevelGlobalAIScriptConfigData___c__DisplayClass4_0 : public ::System::Object
 	{

@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int TermData_TypeDefinitionIndex = 60110;
+	inline static constexpr unsigned int TermData_TypeDefinitionIndex = 94135;
 
 	struct alignas(8) TermData
 	{

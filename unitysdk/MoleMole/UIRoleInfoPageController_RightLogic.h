@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleInfoPageController_RightLogic_TypeDefinitionIndex = 52900;
+	inline static constexpr unsigned int UIRoleInfoPageController_RightLogic_TypeDefinitionIndex = 88823;
 
 	enum class UIRoleInfoPageController_RightLogic : ::System::Int32
 	{

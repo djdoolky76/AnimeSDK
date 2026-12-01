@@ -4,12 +4,12 @@
 
 namespace miHoYoEmotion { class ClipShapeCurveCell; }
 
-#define MIHOYOEMOTION_CLIPSHAPECURVEGRP_GETLENGTH_OFFSET UNITYSDK_OFFSET(0x1D587430)
-#define MIHOYOEMOTION_CLIPSHAPECURVEGRP__CTOR_OFFSET UNITYSDK_OFFSET(0x1D587AA0)
+#define MIHOYOEMOTION_CLIPSHAPECURVEGRP_GETLENGTH_OFFSET UNITYSDK_OFFSET(0x1EB70330)
+#define MIHOYOEMOTION_CLIPSHAPECURVEGRP__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB709A0)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int ClipShapeCurveGrp_TypeDefinitionIndex = 38058;
+	inline static constexpr unsigned int ClipShapeCurveGrp_TypeDefinitionIndex = 38963;
 
 	class ClipShapeCurveGrp : public ::System::Object
 	{

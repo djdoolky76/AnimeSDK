@@ -4,21 +4,21 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMAINSTORYTASKONDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19048350)
+#define MOLEMOLE_UIMAINSTORYTASKONDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19EA2070)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainStoryTaskOnDialogContext_TypeDefinitionIndex = 81062;
+	inline static constexpr unsigned int UIMainStoryTaskOnDialogContext_TypeDefinitionIndex = 57511;
 
 	class UIMainStoryTaskOnDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Action* callback; // 0x28
-		::System::Boolean beginPerform; // 0x30
-		::System::Boolean hasPlotPlay; // 0x31
+		::System::Int32 questid; // 0x30
+		::System::Boolean beginPerform; // 0x34
+		::System::Boolean hasPlotPlay; // 0x35
 		::System::Byte _padding0[0x2];
-		::System::Int32 tipid; // 0x34
-		::System::Int32 questid; // 0x38
+		::System::Int32 tipid; // 0x38
 
 		::System::Void _ctor()
 		{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define ARA_ARATRAIL_CURVEFRAME_TRANSPORT_OFFSET UNITYSDK_OFFSET(0x9912B0)
-#define ARA_ARATRAIL_CURVEFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x79ECE0)
+#define ARA_ARATRAIL_CURVEFRAME_TRANSPORT_OFFSET UNITYSDK_OFFSET(0xA16C80)
+#define ARA_ARATRAIL_CURVEFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x74A7F0)
 
 namespace Ara
 {
-	inline static constexpr unsigned int AraTrail_CurveFrame_TypeDefinitionIndex = 33108;
+	inline static constexpr unsigned int AraTrail_CurveFrame_TypeDefinitionIndex = 34016;
 
 	struct alignas(4) AraTrail_CurveFrame
 	{

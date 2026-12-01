@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HCBFNKIPOPJ;
+class KPKOHBLGLEO;
 namespace MoleMole { class UIHandBookZeroWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIHANDBOOKZEROWIDGETCONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17859A70)
-#define MOLEMOLE_UIHANDBOOKZEROWIDGETCONTROLLER___C__DISPLAYCLASS19_0__REFRESHREDEEM_B__0_OFFSET UNITYSDK_OFFSET(0x1785B130)
-#define MOLEMOLE_UIHANDBOOKZEROWIDGETCONTROLLER___C__DISPLAYCLASS19_0__REFRESHREDEEM_B__2_OFFSET UNITYSDK_OFFSET(0x1785B5C0)
+#define MOLEMOLE_UIHANDBOOKZEROWIDGETCONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170CD750)
+#define MOLEMOLE_UIHANDBOOKZEROWIDGETCONTROLLER___C__DISPLAYCLASS19_0__REFRESHREDEEM_B__0_OFFSET UNITYSDK_OFFSET(0x170CE6C0)
+#define MOLEMOLE_UIHANDBOOKZEROWIDGETCONTROLLER___C__DISPLAYCLASS19_0__REFRESHREDEEM_B__2_OFFSET UNITYSDK_OFFSET(0x170CEB60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookZeroWidgetController___c__DisplayClass19_0_TypeDefinitionIndex = 43838;
+	inline static constexpr unsigned int UIHandBookZeroWidgetController___c__DisplayClass19_0_TypeDefinitionIndex = 95367;
 
 	class UIHandBookZeroWidgetController___c__DisplayClass19_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIHandBookZeroWidgetController* __4__this; // 0x10
-		::System::Action* __9__2; // 0x18
-		::HCBFNKIPOPJ* shopModel; // 0x20
+		::System::Action* __9__2; // 0x10
+		::MoleMole::UIHandBookZeroWidgetController* __4__this; // 0x18
+		::KPKOHBLGLEO* shopModel; // 0x20
 
 		::System::Void _ctor()
 		{

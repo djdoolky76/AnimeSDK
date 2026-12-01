@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/UIPinballPauseCommandWidgetController_BallShowType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIPINBALLPAUSECOMMANDWIDGETCONTROLLER_PINBALLPAUSEBALLTABDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1798C1A0)
+#define MOLEMOLE_UIPINBALLPAUSECOMMANDWIDGETCONTROLLER_PINBALLPAUSEBALLTABDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x17289D90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballPauseCommandWidgetController_PinballPauseBallTabData_TypeDefinitionIndex = 83162;
+	inline static constexpr unsigned int UIPinballPauseCommandWidgetController_PinballPauseBallTabData_TypeDefinitionIndex = 40007;
 
 	class UIPinballPauseCommandWidgetController_PinballPauseBallTabData : public ::System::Object
 	{

@@ -1,17 +1,17 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/APHAADOHNOF.h"
 #include "unitysdk/FluffyUnderware/Curvy/CurvyMetadataBase.h"
-#include "unitysdk/JMKDJOBGEKA.h"
 
-#define MOLEMOLE_CURVEMOVEMETA_AKANIDACAFA_OFFSET UNITYSDK_OFFSET(0x118F7720)
-#define MOLEMOLE_CURVEMOVEMETA_GET_IGNOREINCURVEMOVE_OFFSET UNITYSDK_OFFSET(0x118F75E0)
-#define MOLEMOLE_CURVEMOVEMETA_GET_REVERTORIENTATIONAXIS_OFFSET UNITYSDK_OFFSET(0x118F75F0)
-#define MOLEMOLE_CURVEMOVEMETA_JBMGCPKJCPB_OFFSET UNITYSDK_OFFSET(0x118F7680)
-#define MOLEMOLE_CURVEMOVEMETA__CTOR_OFFSET UNITYSDK_OFFSET(0x118F76D0)
+#define MOLEMOLE_CURVEMOVEMETA_GET_IGNOREINCURVEMOVE_OFFSET UNITYSDK_OFFSET(0x16E37940)
+#define MOLEMOLE_CURVEMOVEMETA_GET_REVERTORIENTATIONAXIS_OFFSET UNITYSDK_OFFSET(0x16E37950)
+#define MOLEMOLE_CURVEMOVEMETA_JNCIJJCDLPE_OFFSET UNITYSDK_OFFSET(0x16E37A80)
+#define MOLEMOLE_CURVEMOVEMETA_MGNDKLGKOCN_OFFSET UNITYSDK_OFFSET(0x16E379E0)
+#define MOLEMOLE_CURVEMOVEMETA__CTOR_OFFSET UNITYSDK_OFFSET(0x16E37A30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CurveMoveMeta_TypeDefinitionIndex = 43966;
+	inline static constexpr unsigned int CurveMoveMeta_TypeDefinitionIndex = 78253;
 
 	class CurveMoveMeta : public ::FluffyUnderware::Curvy::CurvyMetadataBase
 	{
@@ -19,7 +19,7 @@ namespace MoleMole
 		::System::Boolean _ignoreInCurveMove; // 0x30
 		::System::Boolean _revertOrientationAxis; // 0x31
 		::System::Byte _padding0[0x2];
-		::JMKDJOBGEKA _connectionOrientationMode; // 0x34
+		::APHAADOHNOF _connectionOrientationMode; // 0x34
 
 		::System::Void _ctor()
 		{
@@ -36,14 +36,14 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CURVEMOVEMETA_GET_REVERTORIENTATIONAXIS_OFFSET))(this);
 		}
 
-		::JMKDJOBGEKA JBMGCPKJCPB()
+		::APHAADOHNOF MGNDKLGKOCN()
 		{
-			return ((::JMKDJOBGEKA(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CURVEMOVEMETA_JBMGCPKJCPB_OFFSET))(this);
+			return ((::APHAADOHNOF(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CURVEMOVEMETA_MGNDKLGKOCN_OFFSET))(this);
 		}
 
-		::System::Void AKANIDACAFA(::JMKDJOBGEKA EGEGIMGMJHN)
+		::System::Void JNCIJJCDLPE(::APHAADOHNOF HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::JMKDJOBGEKA))((::PBYTE)hIl2Cpp + MOLEMOLE_CURVEMOVEMETA_AKANIDACAFA_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::APHAADOHNOF))((::PBYTE)hIl2Cpp + MOLEMOLE_CURVEMOVEMETA_JNCIJJCDLPE_OFFSET))(this, HNKPIJBBEMN);
 		}
 	};
 }

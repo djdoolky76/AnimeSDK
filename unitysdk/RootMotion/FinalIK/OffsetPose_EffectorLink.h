@@ -7,12 +7,12 @@
 
 namespace RootMotion::FinalIK { class IKSolverFullBodyBiped; }
 
-#define ROOTMOTION_FINALIK_OFFSETPOSE_EFFECTORLINK_APPLY_OFFSET UNITYSDK_OFFSET(0x1FC4E0B0)
-#define ROOTMOTION_FINALIK_OFFSETPOSE_EFFECTORLINK__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4E550)
+#define ROOTMOTION_FINALIK_OFFSETPOSE_EFFECTORLINK_APPLY_OFFSET UNITYSDK_OFFSET(0x21393360)
+#define ROOTMOTION_FINALIK_OFFSETPOSE_EFFECTORLINK__CTOR_OFFSET UNITYSDK_OFFSET(0x21393800)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int OffsetPose_EffectorLink_TypeDefinitionIndex = 36807;
+	inline static constexpr unsigned int OffsetPose_EffectorLink_TypeDefinitionIndex = 37808;
 
 	class OffsetPose_EffectorLink : public ::System::Object
 	{

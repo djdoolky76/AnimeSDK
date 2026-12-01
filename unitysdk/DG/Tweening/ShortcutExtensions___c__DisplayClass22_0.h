@@ -5,19 +5,19 @@
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20058720)
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS22_0__DOFLOAT_B__0_OFFSET UNITYSDK_OFFSET(0x20058730)
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS22_0__DOFLOAT_B__1_OFFSET UNITYSDK_OFFSET(0x20058770)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x217D2AC0)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS22_0__DOFLOAT_B__0_OFFSET UNITYSDK_OFFSET(0x217D2AD0)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS22_0__DOFLOAT_B__1_OFFSET UNITYSDK_OFFSET(0x217D2B10)
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int ShortcutExtensions___c__DisplayClass22_0_TypeDefinitionIndex = 27916;
+	inline static constexpr unsigned int ShortcutExtensions___c__DisplayClass22_0_TypeDefinitionIndex = 28812;
 
 	class ShortcutExtensions___c__DisplayClass22_0 : public ::System::Object
 	{
 	public:
-		::System::String* property; // 0x10
-		::UnityEngine::Material* target; // 0x18
+		::UnityEngine::Material* target; // 0x10
+		::System::String* property; // 0x18
 
 		::System::Void _ctor()
 		{

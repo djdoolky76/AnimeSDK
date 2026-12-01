@@ -1,0 +1,28 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FINBKLLLFJO_BFLGLJLJHLH.h"
+
+#define FINBKLLLFJO_PIIJELEJDMG_ABGLLPLGDCC_OFFSET UNITYSDK_OFFSET(0x17ECFA00)
+#define FINBKLLLFJO_PIIJELEJDMG_BMNLNCEPPHL_OFFSET UNITYSDK_OFFSET(0x17ECF880)
+#define FINBKLLLFJO_PIIJELEJDMG__CTOR_OFFSET UNITYSDK_OFFSET(0x17ECF970)
+
+inline static constexpr unsigned int FINBKLLLFJO_PIIJELEJDMG_TypeDefinitionIndex = 72680;
+
+class FINBKLLLFJO_PIIJELEJDMG : public ::FINBKLLLFJO_BFLGLJLJHLH
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_PIIJELEJDMG__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 BMNLNCEPPHL()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_PIIJELEJDMG_BMNLNCEPPHL_OFFSET))(this);
+	}
+
+	::System::Int32 ABGLLPLGDCC()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_PIIJELEJDMG_ABGLLPLGDCC_OFFSET))(this);
+	}
+};

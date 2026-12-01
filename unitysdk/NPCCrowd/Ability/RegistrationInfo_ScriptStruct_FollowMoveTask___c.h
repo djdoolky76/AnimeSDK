@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FOLLOWMOVETASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x115B5B30)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FOLLOWMOVETASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x115B5B70)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FOLLOWMOVETASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x115B5B80)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FOLLOWMOVETASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x115B5BE0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FOLLOWMOVETASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xF098000)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FOLLOWMOVETASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0xF098040)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FOLLOWMOVETASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xF098050)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FOLLOWMOVETASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xF0980B0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_FollowMoveTask___c_TypeDefinitionIndex = 63072;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_FollowMoveTask___c_TypeDefinitionIndex = 96110;
 
 	class RegistrationInfo_ScriptStruct_FollowMoveTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_FollowMoveTask___c_TypeDefinitionIndex)->GetStaticField(0x35CC0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_FollowMoveTask___c_TypeDefinitionIndex)->GetStaticField(0x381B0);
 		}
 
 		static ::System::Void _cctor()

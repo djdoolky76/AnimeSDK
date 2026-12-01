@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_TIMELINE_MONOSYNCTRANSFORM_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x181276C0)
-#define MOLEMOLE_TIMELINE_MONOSYNCTRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x18127A90)
+#define MOLEMOLE_TIMELINE_MONOSYNCTRANSFORM_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1AD7C100)
+#define MOLEMOLE_TIMELINE_MONOSYNCTRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD7C4D0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int MonoSyncTransform_TypeDefinitionIndex = 47917;
+	inline static constexpr unsigned int MonoSyncTransform_TypeDefinitionIndex = 88863;
 
 	class MonoSyncTransform : public ::UnityEngine::MonoBehaviour
 	{

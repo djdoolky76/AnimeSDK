@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_MINATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1ED5EF50)
-#define FLUFFYUNDERWARE_DEVTOOLS_MINATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5EF30)
+#define FLUFFYUNDERWARE_DEVTOOLS_MINATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x204D8130)
+#define FLUFFYUNDERWARE_DEVTOOLS_MINATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D8110)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int MinAttribute_TypeDefinitionIndex = 28403;
+	inline static constexpr unsigned int MinAttribute_TypeDefinitionIndex = 29299;
 
 	class MinAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{

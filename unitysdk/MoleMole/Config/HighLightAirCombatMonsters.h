@@ -6,11 +6,11 @@ namespace MoleMole::Config { class HighLightAirCombatMonster; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_HIGHLIGHTAIRCOMBATMONSTERS__CTOR_OFFSET UNITYSDK_OFFSET(0x190B4E70)
+#define MOLEMOLE_CONFIG_HIGHLIGHTAIRCOMBATMONSTERS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8A0F80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HighLightAirCombatMonsters_TypeDefinitionIndex = 72876;
+	inline static constexpr unsigned int HighLightAirCombatMonsters_TypeDefinitionIndex = 52616;
 
 	class HighLightAirCombatMonsters : public ::System::Object
 	{

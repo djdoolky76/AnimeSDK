@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_TAGSTRINGPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x10D222A0)
+#define MOLEMOLE_GALGAME_TAGSTRINGPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x12A9C660)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int TagStringPair_TypeDefinitionIndex = 50752;
+	inline static constexpr unsigned int TagStringPair_TypeDefinitionIndex = 74878;
 
 	class TagStringPair : public ::System::Object
 	{

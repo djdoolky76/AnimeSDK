@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int ExtendedUnixData_Flags_TypeDefinitionIndex = 6867;
+	inline static constexpr unsigned int ExtendedUnixData_Flags_TypeDefinitionIndex = 6870;
 
 	enum class ExtendedUnixData_Flags : ::System::Byte
 	{

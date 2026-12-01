@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWPATHICONTEXTUREID__CTOR_OFFSET UNITYSDK_OFFSET(0x1653B9D0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWPATHICONTEXTUREID__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB19D50)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowPathIconTextureID_TypeDefinitionIndex = 83879;
+	inline static constexpr unsigned int ConfigHollowPathIconTextureID_TypeDefinitionIndex = 76893;
 
 	class ConfigHollowPathIconTextureID : public ::Foundation::MihoyoSerializedScriptableObject
 	{

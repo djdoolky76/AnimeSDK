@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/HollowChessboard/HollowCell.h"
 
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDPLAYSOUNDBYCELL_INVOKE_OFFSET UNITYSDK_OFFSET(0x11905350)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDPLAYSOUNDBYCELL__CTOR_OFFSET UNITYSDK_OFFSET(0x11905430)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDPLAYSOUNDBYCELL_INVOKE_OFFSET UNITYSDK_OFFSET(0x16E44790)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDPLAYSOUNDBYCELL__CTOR_OFFSET UNITYSDK_OFFSET(0x16E44870)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessboardPlaySoundByCell_TypeDefinitionIndex = 77461;
+	inline static constexpr unsigned int ChessboardPlaySoundByCell_TypeDefinitionIndex = 93222;
 
 	class ChessboardPlaySoundByCell
 	{

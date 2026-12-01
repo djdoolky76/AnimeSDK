@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HIIDPCHKCAD.h"
+#include "unitysdk/System/Object.h"
+
+class HDLGPNONMGA_KJHLFIPLGCP;
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+
+#define HDLGPNONMGA_OABCJKPKFNH_CNLEMKKCBJC_OFFSET UNITYSDK_OFFSET(0x168825B0)
+#define HDLGPNONMGA_OABCJKPKFNH_DLCFPAGEACK_OFFSET UNITYSDK_OFFSET(0x16882400)
+#define HDLGPNONMGA_OABCJKPKFNH_FKDELDJGKLH_OFFSET UNITYSDK_OFFSET(0x16880D40)
+#define HDLGPNONMGA_OABCJKPKFNH_HCJOFJCCDGP_OFFSET UNITYSDK_OFFSET(0x168826D0)
+#define HDLGPNONMGA_OABCJKPKFNH_PNHFJMLBKGM_OFFSET UNITYSDK_OFFSET(0x16882710)
+#define HDLGPNONMGA_OABCJKPKFNH__CTOR_OFFSET UNITYSDK_OFFSET(0x16880CA0)
+
+inline static constexpr unsigned int HDLGPNONMGA_OABCJKPKFNH_TypeDefinitionIndex = 56897;
+
+class HDLGPNONMGA_OABCJKPKFNH : public ::System::Object
+{
+public:
+	::System::Collections::Generic::Dictionary_2<::HIIDPCHKCAD, ::System::Object*>* BHJNHCCBJJC; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDLGPNONMGA_OABCJKPKFNH__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean CNLEMKKCBJC(::HIIDPCHKCAD DHAGOBNLJOD, ::HDLGPNONMGA_KJHLFIPLGCP*& EAOHBFMCCEG)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::HIIDPCHKCAD, ::HDLGPNONMGA_KJHLFIPLGCP*&))((::PBYTE)hIl2Cpp + HDLGPNONMGA_OABCJKPKFNH_CNLEMKKCBJC_OFFSET))(this, DHAGOBNLJOD, EAOHBFMCCEG);
+	}
+
+	::System::Void DLCFPAGEACK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDLGPNONMGA_OABCJKPKFNH_DLCFPAGEACK_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::Dictionary_2<::HIIDPCHKCAD, ::System::Object*>* HCJOFJCCDGP()
+	{
+		return ((::System::Collections::Generic::Dictionary_2<::HIIDPCHKCAD, ::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + HDLGPNONMGA_OABCJKPKFNH_HCJOFJCCDGP_OFFSET))(this);
+	}
+
+	::HDLGPNONMGA_KJHLFIPLGCP* PNHFJMLBKGM(::HIIDPCHKCAD GJAIDBBKNBF)
+	{
+		return ((::HDLGPNONMGA_KJHLFIPLGCP*(*)(::PVOID, ::HIIDPCHKCAD))((::PBYTE)hIl2Cpp + HDLGPNONMGA_OABCJKPKFNH_PNHFJMLBKGM_OFFSET))(this, GJAIDBBKNBF);
+	}
+
+	::System::Void FKDELDJGKLH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDLGPNONMGA_OABCJKPKFNH_FKDELDJGKLH_OFFSET))(this);
+	}
+};

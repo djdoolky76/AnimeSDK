@@ -11,24 +11,24 @@ namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace MoleMole { class ChessEntity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDSETENTITYHEIGHTNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x146559A0)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDSETENTITYHEIGHTNODE_START_OFFSET UNITYSDK_OFFSET(0x14655AC0)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDSETENTITYHEIGHTNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x14656950)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDSETENTITYHEIGHTNODE__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x14656A10)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDSETENTITYHEIGHTNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1646D630)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDSETENTITYHEIGHTNODE_START_OFFSET UNITYSDK_OFFSET(0x1646D750)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDSETENTITYHEIGHTNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1646E5E0)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDSETENTITYHEIGHTNODE__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x1646E6A0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessBoardSetEntityHeightNode_TypeDefinitionIndex = 40722;
+	inline static constexpr unsigned int ChessBoardSetEntityHeightNode_TypeDefinitionIndex = 75210;
 
 	class ChessBoardSetEntityHeightNode : public ::FlowCanvas::FlowNode
 	{
 	public:
 		::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>* tmpCells; // 0xA8
 		::FlowCanvas::FlowOutput* output; // 0xB0
-		::FlowCanvas::FlowInput* input; // 0xB8
-		::FlowCanvas::ValueInput_1<::Share::GridDir>* targetDir; // 0xC0
-		::FlowCanvas::ValueInput_1<::MoleMole::ChessEntity*>* entity; // 0xC8
-		::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>* nextCells; // 0xD0
+		::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>* nextCells; // 0xB8
+		::FlowCanvas::ValueInput_1<::MoleMole::ChessEntity*>* entity; // 0xC0
+		::FlowCanvas::FlowInput* input; // 0xC8
+		::FlowCanvas::ValueInput_1<::Share::GridDir>* targetDir; // 0xD0
 
 		::System::Void _ctor()
 		{

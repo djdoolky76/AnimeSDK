@@ -6,30 +6,30 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_EQUALS_OFFSET UNITYSDK_OFFSET(0x945230)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x945240)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_ALLFALSE_OFFSET UNITYSDK_OFFSET(0x9450A0)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_ALLTRUE_OFFSET UNITYSDK_OFFSET(0x945110)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_CAPACITY_OFFSET UNITYSDK_OFFSET(0x64EB80)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_HUMANIZEDDATA_OFFSET UNITYSDK_OFFSET(0x945180)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x945190)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_HLPHPBAODIF_OFFSET UNITYSDK_OFFSET(0x9453A0)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_INCFIJKMIGG_OFFSET UNITYSDK_OFFSET(0x1EFCB900)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_JGBGPJACDOG_OFFSET UNITYSDK_OFFSET(0x945320)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_JKJDNOPEDHM_OFFSET UNITYSDK_OFFSET(0x1EFCB850)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_KANJMAFLMLJ_OFFSET UNITYSDK_OFFSET(0x1EFCBA30)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_LOHFJOLEFBB_OFFSET UNITYSDK_OFFSET(0x1EFCBAE0)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_MIDBCOKBMME_OFFSET UNITYSDK_OFFSET(0x1EFCBB70)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_NCKJGABJLNF_OFFSET UNITYSDK_OFFSET(0x945390)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_NOGJIJMACNO_OFFSET UNITYSDK_OFFSET(0x1EFCB9A0)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_SET_ITEM_OFFSET UNITYSDK_OFFSET(0x945220)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFCA8E0)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CTOR_1_OFFSET UNITYSDK_OFFSET(0x64ED20)
-#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CTOR_OFFSET UNITYSDK_OFFSET(0x3FD6C0)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_CAMEOHMDAGE_OFFSET UNITYSDK_OFFSET(0x20F672B0)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_EQUALS_OFFSET UNITYSDK_OFFSET(0xA0F780)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_FCJEACJMACP_OFFSET UNITYSDK_OFFSET(0x20F67360)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_FKJJDABIPDM_OFFSET UNITYSDK_OFFSET(0x20F673F0)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GCBMLKHCMPC_OFFSET UNITYSDK_OFFSET(0x20F67810)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xA0F790)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_ALLFALSE_OFFSET UNITYSDK_OFFSET(0xA0F5F0)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_ALLTRUE_OFFSET UNITYSDK_OFFSET(0xA0F660)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_CAPACITY_OFFSET UNITYSDK_OFFSET(0x747E90)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_HUMANIZEDDATA_OFFSET UNITYSDK_OFFSET(0xA0F6D0)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_ITEM_OFFSET UNITYSDK_OFFSET(0xA0F6E0)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_HDBFEDHCMMJ_OFFSET UNITYSDK_OFFSET(0xA0F8E0)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_ILGJKHHHFCN_OFFSET UNITYSDK_OFFSET(0xA0F8F0)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_KFOEDOONLKE_OFFSET UNITYSDK_OFFSET(0xA0F870)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_KMEKHNBNBGD_OFFSET UNITYSDK_OFFSET(0x20F674A0)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_NBFODHDKANE_OFFSET UNITYSDK_OFFSET(0x20F671C0)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_SET_ITEM_OFFSET UNITYSDK_OFFSET(0xA0F770)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CCTOR_OFFSET UNITYSDK_OFFSET(0x20F66520)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CTOR_1_OFFSET UNITYSDK_OFFSET(0x748030)
+#define MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CTOR_OFFSET UNITYSDK_OFFSET(0x4688A0)
 
 namespace MoleMole::Arcade::CoreBase
 {
-	inline static constexpr unsigned int ComponentMask_TypeDefinitionIndex = 28886;
+	inline static constexpr unsigned int ComponentMask_TypeDefinitionIndex = 29730;
 
 	struct alignas(4) ComponentMask
 	{
@@ -43,14 +43,14 @@ namespace MoleMole::Arcade::CoreBase
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CCTOR_OFFSET))();
 		}
 
-		::System::Void _ctor(::System::UInt64 LIEKINHMLHP, ::System::UInt64 OLFMMFHOMDM, ::System::UInt64 FIIIJDHEFHL, ::System::UInt64 NPOGMOABPFP)
+		::System::Void _ctor(::System::UInt64 HHKGHACLIFF, ::System::UInt64 MGHCNIFHCLJ, ::System::UInt64 BKHACDDHJCJ, ::System::UInt64 EJBHAMNFILI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::UInt64, ::System::UInt64, ::System::UInt64))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CTOR_OFFSET))(this, LIEKINHMLHP, OLFMMFHOMDM, FIIIJDHEFHL, NPOGMOABPFP);
+			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::UInt64, ::System::UInt64, ::System::UInt64))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CTOR_OFFSET))(this, HHKGHACLIFF, MGHCNIFHCLJ, BKHACDDHJCJ, EJBHAMNFILI);
 		}
 
-		::System::Void _ctor_1(::System::Collections::Generic::IEnumerable_1<::System::UInt32>* MIDFLDFGIIO)
+		::System::Void _ctor_1(::System::Collections::Generic::IEnumerable_1<::System::UInt32>* CLEAILPKINI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IEnumerable_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CTOR_1_OFFSET))(this, MIDFLDFGIIO);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IEnumerable_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK__CTOR_1_OFFSET))(this, CLEAILPKINI);
 		}
 
 		::System::UInt32 get_capacity()
@@ -73,19 +73,19 @@ namespace MoleMole::Arcade::CoreBase
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_HUMANIZEDDATA_OFFSET))(this);
 		}
 
-		::System::Boolean get_Item(::System::UInt32 ABHBKFJKINO)
+		::System::Boolean get_Item(::System::UInt32 BIOCAHKFBAA)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_ITEM_OFFSET))(this, ABHBKFJKINO);
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GET_ITEM_OFFSET))(this, BIOCAHKFBAA);
 		}
 
-		::System::Void set_Item(::System::UInt32 ABHBKFJKINO, ::System::Boolean EGEGIMGMJHN)
+		::System::Void set_Item(::System::UInt32 BIOCAHKFBAA, ::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_SET_ITEM_OFFSET))(this, ABHBKFJKINO, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_SET_ITEM_OFFSET))(this, BIOCAHKFBAA, HNKPIJBBEMN);
 		}
 
-		::System::Boolean Equals(::System::Object* EIFONLCJOPG)
+		::System::Boolean Equals(::System::Object* CCPFNEJPEPE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_EQUALS_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_EQUALS_OFFSET))(this, CCPFNEJPEPE);
 		}
 
 		::System::Int32 GetHashCode()
@@ -93,59 +93,59 @@ namespace MoleMole::Arcade::CoreBase
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GETHASHCODE_OFFSET))(this);
 		}
 
-		::System::Boolean JGBGPJACDOG(::System::Object* MIALFKCCCPI)
+		/*
+		static ::MoleMole::Arcade::CoreBase::ComponentMask NBFODHDKANE(::MoleMole::Arcade::CoreBase::ComponentMask PCFDCCAFEGO)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_JGBGPJACDOG_OFFSET))(this, MIALFKCCCPI);
+			return ((::MoleMole::Arcade::CoreBase::ComponentMask(*)(::MoleMole::Arcade::CoreBase::ComponentMask))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_NBFODHDKANE_OFFSET))(PCFDCCAFEGO);
 		}
+		*/
 
-		::System::UInt32 NCKJGABJLNF()
+		::System::Int32 KFOEDOONLKE()
 		{
-			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_NCKJGABJLNF_OFFSET))(this);
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_KFOEDOONLKE_OFFSET))(this);
 		}
 
 		/*
-		static ::MoleMole::Arcade::CoreBase::ComponentMask JKJDNOPEDHM(::MoleMole::Arcade::CoreBase::ComponentMask EJCBEJMGFAJ, ::MoleMole::Arcade::CoreBase::ComponentMask EBFCACIEKBC)
+		static ::MoleMole::Arcade::CoreBase::ComponentMask CAMEOHMDAGE(::MoleMole::Arcade::CoreBase::ComponentMask PCFDCCAFEGO, ::MoleMole::Arcade::CoreBase::ComponentMask MDIDIAOPKEI)
 		{
-			return ((::MoleMole::Arcade::CoreBase::ComponentMask(*)(::MoleMole::Arcade::CoreBase::ComponentMask, ::MoleMole::Arcade::CoreBase::ComponentMask))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_JKJDNOPEDHM_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::MoleMole::Arcade::CoreBase::ComponentMask(*)(::MoleMole::Arcade::CoreBase::ComponentMask, ::MoleMole::Arcade::CoreBase::ComponentMask))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_CAMEOHMDAGE_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 		*/
 
 		/*
-		static ::System::Boolean INCFIJKMIGG(::MoleMole::Arcade::CoreBase::ComponentMask EJCBEJMGFAJ, ::MoleMole::Arcade::CoreBase::ComponentMask EBFCACIEKBC)
+		static ::System::Boolean FCJEACJMACP(::MoleMole::Arcade::CoreBase::ComponentMask PCFDCCAFEGO, ::MoleMole::Arcade::CoreBase::ComponentMask MDIDIAOPKEI)
 		{
-			return ((::System::Boolean(*)(::MoleMole::Arcade::CoreBase::ComponentMask, ::MoleMole::Arcade::CoreBase::ComponentMask))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_INCFIJKMIGG_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::System::Boolean(*)(::MoleMole::Arcade::CoreBase::ComponentMask, ::MoleMole::Arcade::CoreBase::ComponentMask))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_FCJEACJMACP_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 		*/
 
 		/*
-		static ::System::Boolean NOGJIJMACNO(::MoleMole::Arcade::CoreBase::ComponentMask EJCBEJMGFAJ, ::MoleMole::Arcade::CoreBase::ComponentMask EBFCACIEKBC)
+		static ::MoleMole::Arcade::CoreBase::ComponentMask FKJJDABIPDM(::MoleMole::Arcade::CoreBase::ComponentMask PCFDCCAFEGO, ::MoleMole::Arcade::CoreBase::ComponentMask MDIDIAOPKEI)
 		{
-			return ((::System::Boolean(*)(::MoleMole::Arcade::CoreBase::ComponentMask, ::MoleMole::Arcade::CoreBase::ComponentMask))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_NOGJIJMACNO_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::MoleMole::Arcade::CoreBase::ComponentMask(*)(::MoleMole::Arcade::CoreBase::ComponentMask, ::MoleMole::Arcade::CoreBase::ComponentMask))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_FKJJDABIPDM_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 		*/
+
+		static ::System::UInt32 KMEKHNBNBGD(::System::UInt64 HNKPIJBBEMN)
+		{
+			return ((::System::UInt32(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_KMEKHNBNBGD_OFFSET))(HNKPIJBBEMN);
+		}
+
+		::System::UInt32 HDBFEDHCMMJ()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_HDBFEDHCMMJ_OFFSET))(this);
+		}
+
+		::System::Boolean ILGJKHHHFCN(::System::Object* JHCNJMPAMGC)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_ILGJKHHHFCN_OFFSET))(this, JHCNJMPAMGC);
+		}
 
 		/*
-		static ::MoleMole::Arcade::CoreBase::ComponentMask KANJMAFLMLJ(::MoleMole::Arcade::CoreBase::ComponentMask EJCBEJMGFAJ, ::MoleMole::Arcade::CoreBase::ComponentMask EBFCACIEKBC)
+		static ::System::Boolean GCBMLKHCMPC(::MoleMole::Arcade::CoreBase::ComponentMask PCFDCCAFEGO, ::MoleMole::Arcade::CoreBase::ComponentMask MDIDIAOPKEI)
 		{
-			return ((::MoleMole::Arcade::CoreBase::ComponentMask(*)(::MoleMole::Arcade::CoreBase::ComponentMask, ::MoleMole::Arcade::CoreBase::ComponentMask))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_KANJMAFLMLJ_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::System::Boolean(*)(::MoleMole::Arcade::CoreBase::ComponentMask, ::MoleMole::Arcade::CoreBase::ComponentMask))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_GCBMLKHCMPC_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 		*/
-
-		/*
-		static ::MoleMole::Arcade::CoreBase::ComponentMask LOHFJOLEFBB(::MoleMole::Arcade::CoreBase::ComponentMask EJCBEJMGFAJ)
-		{
-			return ((::MoleMole::Arcade::CoreBase::ComponentMask(*)(::MoleMole::Arcade::CoreBase::ComponentMask))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_LOHFJOLEFBB_OFFSET))(EJCBEJMGFAJ);
-		}
-		*/
-
-		static ::System::UInt32 MIDBCOKBMME(::System::UInt64 EGEGIMGMJHN)
-		{
-			return ((::System::UInt32(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_MIDBCOKBMME_OFFSET))(EGEGIMGMJHN);
-		}
-
-		::System::Int32 HLPHPBAODIF()
-		{
-			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_COREBASE_COMPONENTMASK_HLPHPBAODIF_OFFSET))(this);
-		}
 	};
 }

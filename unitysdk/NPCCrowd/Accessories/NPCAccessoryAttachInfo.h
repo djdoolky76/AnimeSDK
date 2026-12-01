@@ -3,11 +3,11 @@
 #include "unitysdk/NPCCrowd/Accessories/FTransformConfig.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYATTACHINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x10694E90)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYATTACHINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x117F1620)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryAttachInfo_TypeDefinitionIndex = 70425;
+	inline static constexpr unsigned int NPCAccessoryAttachInfo_TypeDefinitionIndex = 94111;
 
 	class NPCAccessoryAttachInfo : public ::System::Object
 	{

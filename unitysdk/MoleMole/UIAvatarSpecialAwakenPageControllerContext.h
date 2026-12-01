@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class BPHGNMNLLHF;
+class OMAEGAOCBAK;
 
-#define MOLEMOLE_UIAVATARSPECIALAWAKENPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0EEFF0)
+#define MOLEMOLE_UIAVATARSPECIALAWAKENPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C66FE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAvatarSpecialAwakenPageControllerContext_TypeDefinitionIndex = 90105;
+	inline static constexpr unsigned int UIAvatarSpecialAwakenPageControllerContext_TypeDefinitionIndex = 68851;
 
 	class UIAvatarSpecialAwakenPageControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BPHGNMNLLHF* AvatarData; // 0x28
+		::OMAEGAOCBAK* AvatarData; // 0x28
 		::System::Boolean CanOperateAwake; // 0x30
 
 		::System::Void _ctor()

@@ -5,11 +5,11 @@
 namespace MoleMole { class UIForbiddenAreaTalentPointWidgetController; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define MOLEMOLE_UIFORBIDDENAREATALENTPOINTWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x184BF8C0)
+#define MOLEMOLE_UIFORBIDDENAREATALENTPOINTWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8401B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIForbiddenAreaTalentPointWidgetContext_TypeDefinitionIndex = 57903;
+	inline static constexpr unsigned int UIForbiddenAreaTalentPointWidgetContext_TypeDefinitionIndex = 67409;
 
 	class UIForbiddenAreaTalentPointWidgetContext : public ::MoleMole::UIControllerContextBase
 	{

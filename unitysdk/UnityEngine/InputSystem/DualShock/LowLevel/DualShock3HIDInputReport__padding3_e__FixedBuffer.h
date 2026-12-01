@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::DualShock::LowLevel
 {
-	inline static constexpr unsigned int DualShock3HIDInputReport__padding3_e__FixedBuffer_TypeDefinitionIndex = 31905;
+	inline static constexpr unsigned int DualShock3HIDInputReport__padding3_e__FixedBuffer_TypeDefinitionIndex = 32813;
 
 	struct alignas(4) DualShock3HIDInputReport__padding3_e__FixedBuffer
 	{

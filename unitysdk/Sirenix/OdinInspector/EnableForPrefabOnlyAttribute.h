@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_ENABLEFORPREFABONLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB80140)
+#define SIRENIX_ODININSPECTOR_ENABLEFORPREFABONLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9860)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int EnableForPrefabOnlyAttribute_TypeDefinitionIndex = 7301;
+	inline static constexpr unsigned int EnableForPrefabOnlyAttribute_TypeDefinitionIndex = 7306;
 
 	class EnableForPrefabOnlyAttribute : public ::System::Attribute
 	{

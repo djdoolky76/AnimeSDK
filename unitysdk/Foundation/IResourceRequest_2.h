@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IResourceRequest_2_TypeDefinitionIndex = 9009;
+	inline static constexpr unsigned int IResourceRequest_2_TypeDefinitionIndex = 8909;
 
 	template <typename T1, typename T2>
 	class IResourceRequest_2

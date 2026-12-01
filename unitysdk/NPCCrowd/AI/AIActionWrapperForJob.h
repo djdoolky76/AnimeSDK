@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionWrapperForJob_TypeDefinitionIndex = 92878;
+	inline static constexpr unsigned int AIActionWrapperForJob_TypeDefinitionIndex = 61279;
 
 	struct alignas(4) AIActionWrapperForJob
 	{

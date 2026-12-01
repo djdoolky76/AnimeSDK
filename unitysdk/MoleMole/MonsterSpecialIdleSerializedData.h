@@ -4,11 +4,11 @@
 
 namespace MoleMole { class MonsterSpecialIdleEntry; }
 
-#define MOLEMOLE_MONSTERSPECIALIDLESERIALIZEDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14B0F4B0)
+#define MOLEMOLE_MONSTERSPECIALIDLESERIALIZEDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13D35680)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonsterSpecialIdleSerializedData_TypeDefinitionIndex = 48388;
+	inline static constexpr unsigned int MonsterSpecialIdleSerializedData_TypeDefinitionIndex = 94300;
 
 	class MonsterSpecialIdleSerializedData : public ::System::Object
 	{
@@ -17,9 +17,9 @@ namespace MoleMole
 		::System::Byte _padding0[0x4];
 		::MoleMole::MonsterSpecialIdleEntry* Entry; // 0x18
 
-		::System::Void _ctor(::System::Int32 MEHIKNLAGJF, ::MoleMole::MonsterSpecialIdleEntry* AAIJGGIEOGK)
+		::System::Void _ctor(::System::Int32 OLHDGHOFCKA, ::MoleMole::MonsterSpecialIdleEntry* HFEKEOAHPJP)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::MoleMole::MonsterSpecialIdleEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONSTERSPECIALIDLESERIALIZEDDATA__CTOR_OFFSET))(this, MEHIKNLAGJF, AAIJGGIEOGK);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::MoleMole::MonsterSpecialIdleEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONSTERSPECIALIDLESERIALIZEDDATA__CTOR_OFFSET))(this, OLHDGHOFCKA, HFEKEOAHPJP);
 		}
 	};
 }

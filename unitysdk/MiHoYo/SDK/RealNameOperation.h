@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int RealNameOperation_TypeDefinitionIndex = 19350;
+	inline static constexpr unsigned int RealNameOperation_TypeDefinitionIndex = 19923;
 
 	enum class RealNameOperation : ::System::Int32
 	{

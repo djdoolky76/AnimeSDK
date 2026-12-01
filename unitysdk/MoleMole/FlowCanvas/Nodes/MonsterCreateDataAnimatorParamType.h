@@ -3,12 +3,12 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int MonsterCreateDataAnimatorParamType_TypeDefinitionIndex = 57334;
+	inline static constexpr unsigned int MonsterCreateDataAnimatorParamType_TypeDefinitionIndex = 66912;
 
 	enum class MonsterCreateDataAnimatorParamType : ::System::Int32
 	{
-		Bool = 0,
 		Trigger = 1,
+		Bool = 0,
 		Float = 3,
 		Int = 2,
 	};

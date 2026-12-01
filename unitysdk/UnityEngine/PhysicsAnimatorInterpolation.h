@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PhysicsAnimatorInterpolation_TypeDefinitionIndex = 7789;
+	inline static constexpr unsigned int PhysicsAnimatorInterpolation_TypeDefinitionIndex = 7796;
 
 	enum class PhysicsAnimatorInterpolation : ::System::Int32
 	{

@@ -6,12 +6,12 @@ namespace MoleMole::Config { class ConfigSlideRopeLockCamera; }
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x127832C0)
-#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA___C__DISPLAYCLASS4_0__RELOADFROMFILE_B__0_OFFSET UNITYSDK_OFFSET(0x127832D0)
+#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C13D810)
+#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA___C__DISPLAYCLASS4_0__RELOADFROMFILE_B__0_OFFSET UNITYSDK_OFFSET(0x1C13D820)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSlideRopeLockCamera___c__DisplayClass4_0_TypeDefinitionIndex = 50769;
+	inline static constexpr unsigned int ConfigSlideRopeLockCamera___c__DisplayClass4_0_TypeDefinitionIndex = 72018;
 
 	class ConfigSlideRopeLockCamera___c__DisplayClass4_0 : public ::System::Object
 	{

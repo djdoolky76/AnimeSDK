@@ -4,21 +4,21 @@
 
 namespace System { class Object; }
 
-#define FOUNDATION_FBEHAVIORHANDLE_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x9084B0)
-#define FOUNDATION_FBEHAVIORHANDLE_EQUALS_OFFSET UNITYSDK_OFFSET(0x7B4840)
-#define FOUNDATION_FBEHAVIORHANDLE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x908520)
-#define FOUNDATION_FBEHAVIORHANDLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5F8F90)
-#define FOUNDATION_FBEHAVIORHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x3CEE90)
+#define FOUNDATION_FBEHAVIORHANDLE_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x98E380)
+#define FOUNDATION_FBEHAVIORHANDLE_EQUALS_OFFSET UNITYSDK_OFFSET(0x7C25B0)
+#define FOUNDATION_FBEHAVIORHANDLE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x98E3F0)
+#define FOUNDATION_FBEHAVIORHANDLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCAD1B0)
+#define FOUNDATION_FBEHAVIORHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x40B460)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int FBehaviorHandle_TypeDefinitionIndex = 9100;
+	inline static constexpr unsigned int FBehaviorHandle_TypeDefinitionIndex = 8986;
 
 	struct alignas(4) FBehaviorHandle
 	{
 		static ::Foundation::FBehaviorHandle* StaticGet_Invalid()
 		{
-			return (::Foundation::FBehaviorHandle*)Il2CppClass::FromTypeDefinitionIndex(FBehaviorHandle_TypeDefinitionIndex)->GetStaticField(0x3D80);
+			return (::Foundation::FBehaviorHandle*)Il2CppClass::FromTypeDefinitionIndex(FBehaviorHandle_TypeDefinitionIndex)->GetStaticField(0x3DD0);
 		}
 		::System::Int16 Index; // 0x10
 		::System::UInt16 Version; // 0x12

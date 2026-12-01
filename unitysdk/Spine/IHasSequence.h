@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int IHasSequence_TypeDefinitionIndex = 32971;
+	inline static constexpr unsigned int IHasSequence_TypeDefinitionIndex = 33879;
 
 	class IHasSequence
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SQLITE_STOREASTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED01560)
+#define SQLITE_STOREASTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2047B420)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int StoreAsTextAttribute_TypeDefinitionIndex = 37052;
+	inline static constexpr unsigned int StoreAsTextAttribute_TypeDefinitionIndex = 37970;
 
 	class StoreAsTextAttribute : public ::System::Attribute
 	{

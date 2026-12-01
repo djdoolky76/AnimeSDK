@@ -16,11 +16,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGETHEREYES__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA2BF20)
+#define MOLEMOLE_CONFIG_CONFIGETHEREYES__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4D6250)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEtherEyes_TypeDefinitionIndex = 62946;
+	inline static constexpr unsigned int ConfigEtherEyes_TypeDefinitionIndex = 96535;
 
 	class ConfigEtherEyes : public ::Foundation::MihoyoSerializedScriptableObject
 	{

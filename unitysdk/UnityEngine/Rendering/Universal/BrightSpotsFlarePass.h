@@ -9,6 +9,7 @@
 #include "unitysdk/UnityEngine/Rendering/ScriptableRenderContext.h"
 
 class WeatherConfig;
+namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class ComputeBuffer; }
 namespace UnityEngine { class ComputeShader; }
@@ -16,86 +17,90 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLAREPASS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1D17EB70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLAREPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1D17D990)
-#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLAREPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1D17D1F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLAREPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D17EBF0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLAREPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D17CF00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLAREPASS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E7E1650)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLAREPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E7E0440)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLAREPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1E7DFCA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLAREPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E7E16D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLAREPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DF9B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int BrightSpotsFlarePass_TypeDefinitionIndex = 26786;
+	inline static constexpr unsigned int BrightSpotsFlarePass_TypeDefinitionIndex = 27980;
 
 	class BrightSpotsFlarePass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
+		static ::Il2CppArray<::System::Object*>** StaticGet__paramsArray()
+		{
+			return (::Il2CppArray<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x258D0);
+		}
 		static ::Il2CppArray<::System::UInt32>** StaticGet_k_DefaultDrawArgs()
 		{
-			return (::Il2CppArray<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x244F0);
+			return (::Il2CppArray<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x258D8);
 		}
 		static ::System::Int32* StaticGet__FlareScreenSize()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6AA0);
-		}
-		static ::System::Int32* StaticGet__SourceTexture()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6AA4);
-		}
-		static ::System::Int32* StaticGet__FlareParamsBuffer()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6AA8);
-		}
-		static ::System::Int32* StaticGet__BrightPoints()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6AAC);
-		}
-		static ::System::Int32* StaticGet__Opacity()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6AB0);
-		}
-		static ::System::Int32* StaticGet__MaxSize()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6AB4);
-		}
-		static ::System::Int32* StaticGet__MinSize()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6AB8);
-		}
-		static ::System::Int32* StaticGet__WidthRatio()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6ABC);
-		}
-		static ::System::Int32* StaticGet__DrawArgsBuffer()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6AC0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x7090);
 		}
 		static ::System::Int32* StaticGet__FlareTexture()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6AC4);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x7094);
+		}
+		static ::System::Int32* StaticGet__Opacity()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x7098);
+		}
+		static ::System::Int32* StaticGet__BrightPoints()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x709C);
+		}
+		static ::System::Int32* StaticGet__WidthRatio()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x70A0);
+		}
+		static ::System::Int32* StaticGet__FlareParamsBuffer()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x70A4);
+		}
+		static ::System::Int32* StaticGet__SourceTexture()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x70A8);
+		}
+		static ::System::Int32* StaticGet__MinSize()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x70AC);
 		}
 		static ::System::Int32* StaticGet__FlareSourceTex()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x6AC8);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x70B0);
+		}
+		static ::System::Int32* StaticGet__MaxSize()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x70B4);
+		}
+		static ::System::Int32* StaticGet__DrawArgsBuffer()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlarePass_TypeDefinitionIndex)->GetStaticField(0x70B8);
 		}
 		// static const ::System::String* k_ProfilerTag; // 0x0
-		::UnityEngine::ComputeBuffer* brightPoints; // 0xA8
-		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* profilingSampler; // 0xB0
-		::System::Collections::Generic::List_1<::UnityEngine::Rendering::ShaderTagId>* m_ShaderTagIdList; // 0xB8
-		::UnityEngine::ComputeBuffer* drawArgsBuffer; // 0xC0
-		::UnityEngine::ComputeShader* findBrightsComputeShader; // 0xC8
-		::UnityEngine::Material* drawFlareMat; // 0xD0
-		::UnityEngine::Texture2D* flareTexture; // 0xD8
-		::UnityEngine::ComputeBuffer* flareParamsBuffer; // 0xE0
-		::System::Int32 groupSizeX; // 0xE8
-		::System::Single opacity; // 0xEC
-		::UnityEngine::Rendering::RenderTargetIdentifier cameraColorIdent; // 0xF0
-		::System::Single luminanceThreshold; // 0x118
-		::System::Int32 groupSizeY; // 0x11C
-		::System::Int32 verticalGridCount; // 0x120
-		::System::Single minSize; // 0x124
-		::System::Int32 findBrightsKernel; // 0x128
-		::System::Single maxSize; // 0x12C
-		::UnityEngine::Rendering::RenderTargetIdentifier cameraDepthIdent; // 0x130
+		::UnityEngine::ComputeShader* findBrightsComputeShader; // 0xA8
+		::UnityEngine::Material* drawFlareMat; // 0xB0
+		::UnityEngine::ComputeBuffer* drawArgsBuffer; // 0xB8
+		::UnityEngine::ComputeBuffer* flareParamsBuffer; // 0xC0
+		::UnityEngine::ComputeBuffer* brightPoints; // 0xC8
+		::System::Collections::Generic::List_1<::UnityEngine::Rendering::ShaderTagId>* m_ShaderTagIdList; // 0xD0
+		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* profilingSampler; // 0xD8
+		::UnityEngine::Texture2D* flareTexture; // 0xE0
+		::UnityEngine::Rendering::RenderTargetIdentifier cameraColorIdent; // 0xE8
+		::System::Int32 verticalGridCount; // 0x110
+		::System::Int32 findBrightsKernel; // 0x114
+		::UnityEngine::Rendering::RenderTargetIdentifier cameraDepthIdent; // 0x118
+		::System::Single minSize; // 0x140
+		::System::Int32 groupSizeX; // 0x144
+		::System::Single luminanceThreshold; // 0x148
+		::System::Single maxSize; // 0x14C
+		::System::Single opacity; // 0x150
+		::System::Int32 groupSizeY; // 0x154
 
 		::System::Void _ctor(::UnityEngine::NAPRenderPipeline0::RenderPassEvent evt, ::UnityEngine::ComputeShader* findBrightsCompute, ::UnityEngine::Material* flareMaterial)
 		{

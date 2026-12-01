@@ -3,11 +3,11 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int MaskShape_TypeDefinitionIndex = 27037;
+	inline static constexpr unsigned int MaskShape_TypeDefinitionIndex = 27969;
 
 	enum class MaskShape : ::System::UInt32
 	{
-		Ellipsoid = 1,
 		OBB = 0,
+		Ellipsoid = 1,
 	};
 }

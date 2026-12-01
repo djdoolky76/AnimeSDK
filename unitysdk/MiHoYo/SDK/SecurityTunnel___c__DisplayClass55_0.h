@@ -6,12 +6,12 @@ namespace MiHoYo::SDK { class SecurityTunnel; }
 namespace MiHoYo::SDK { class SecurityTunnel_Packet; }
 namespace System::Timers { class ElapsedEventArgs; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS55_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EE8CF50)
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS55_0__SAFEENQUEUECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1EE8CF60)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS55_0__CTOR_OFFSET UNITYSDK_OFFSET(0x205CD230)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS55_0__SAFEENQUEUECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x205CD240)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass55_0_TypeDefinitionIndex = 35447;
+	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass55_0_TypeDefinitionIndex = 36355;
 
 	class SecurityTunnel___c__DisplayClass55_0 : public ::System::Object
 	{

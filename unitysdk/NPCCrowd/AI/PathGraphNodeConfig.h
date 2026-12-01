@@ -3,12 +3,12 @@
 #include "unitysdk/NPCCrowd/AI/PathGraphNodeConfig_NodeType.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_AI_PATHGRAPHNODECONFIG_GET_NODEINDEX_OFFSET UNITYSDK_OFFSET(0xE77FA00)
-#define NPCCROWD_AI_PATHGRAPHNODECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xE77F9F0)
+#define NPCCROWD_AI_PATHGRAPHNODECONFIG_GET_NODEINDEX_OFFSET UNITYSDK_OFFSET(0x11F508A0)
+#define NPCCROWD_AI_PATHGRAPHNODECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11F50890)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphNodeConfig_TypeDefinitionIndex = 47218;
+	inline static constexpr unsigned int PathGraphNodeConfig_TypeDefinitionIndex = 56956;
 
 	class PathGraphNodeConfig : public ::System::Object
 	{

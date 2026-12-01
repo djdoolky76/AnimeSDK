@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_UIITEMREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x186AFE00)
+#define MOLEMOLE_UIITEMREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C9DABB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIItemReference_TypeDefinitionIndex = 72048;
+	inline static constexpr unsigned int UIItemReference_TypeDefinitionIndex = 61778;
 
 	class UIItemReference : public ::UnityEngine::MonoBehaviour
 	{

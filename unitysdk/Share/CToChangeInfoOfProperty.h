@@ -2,22 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SHARE_CTOCHANGEINFOOFPROPERTY_GET_CURVALUE_OFFSET UNITYSDK_OFFSET(0x1FD7F620)
-#define SHARE_CTOCHANGEINFOOFPROPERTY_GET_PROPERTYTYPE_OFFSET UNITYSDK_OFFSET(0x1FD7F610)
-#define SHARE_CTOCHANGEINFOOFPROPERTY_GET_TOADDVALUE_OFFSET UNITYSDK_OFFSET(0x1FD7F630)
-#define SHARE_CTOCHANGEINFOOFPROPERTY_SET_TOADDVALUE_OFFSET UNITYSDK_OFFSET(0x1FD7F640)
-#define SHARE_CTOCHANGEINFOOFPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD7F650)
+#define SHARE_CTOCHANGEINFOOFPROPERTY_GET_CURVALUE_OFFSET UNITYSDK_OFFSET(0x1D564BB0)
+#define SHARE_CTOCHANGEINFOOFPROPERTY_GET_PROPERTYTYPE_OFFSET UNITYSDK_OFFSET(0x1D564BA0)
+#define SHARE_CTOCHANGEINFOOFPROPERTY_GET_TOADDVALUE_OFFSET UNITYSDK_OFFSET(0x1D564BC0)
+#define SHARE_CTOCHANGEINFOOFPROPERTY_SET_TOADDVALUE_OFFSET UNITYSDK_OFFSET(0x1D564BD0)
+#define SHARE_CTOCHANGEINFOOFPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D564BE0)
 
 namespace Share
 {
-	inline static constexpr unsigned int CToChangeInfoOfProperty_TypeDefinitionIndex = 10950;
+	inline static constexpr unsigned int CToChangeInfoOfProperty_TypeDefinitionIndex = 10227;
 
 	class CToChangeInfoOfProperty : public ::System::Object
 	{
 	public:
-		::System::Int32 _ToAddValue_k__BackingField; // 0x10
+		::System::UInt16 _PropertyType_k__BackingField; // 0x10
+		::System::Byte _padding0[0x2];
 		::System::Int32 _CurValue_k__BackingField; // 0x14
-		::System::UInt16 _PropertyType_k__BackingField; // 0x18
+		::System::Int32 _ToAddValue_k__BackingField; // 0x18
 
 		::System::Void _ctor(::System::UInt16 dwPropertyType, ::System::Int32 dwCurValue, ::System::Int32 dwToAddValue)
 		{

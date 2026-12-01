@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BDBPOGPNCBP;
-class CALIGLPABNP;
+class EPLCEHENCID;
+class IEAIGMHOHFH;
 namespace MoleMole { class UIActivityBossChallengeHardInfoWidgetController; }
 
-#define MOLEMOLE_UIACTIVITYBOSSCHALLENGEHARDINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14BECA90)
-#define MOLEMOLE_UIACTIVITYBOSSCHALLENGEHARDINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__REFRESHBOSSCARD_B__0_OFFSET UNITYSDK_OFFSET(0x14BECAA0)
+#define MOLEMOLE_UIACTIVITYBOSSCHALLENGEHARDINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC982B0)
+#define MOLEMOLE_UIACTIVITYBOSSCHALLENGEHARDINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__REFRESHBOSSCARD_B__0_OFFSET UNITYSDK_OFFSET(0x1CC982C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBossChallengeHardInfoWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 85764;
+	inline static constexpr unsigned int UIActivityBossChallengeHardInfoWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 72243;
 
 	class UIActivityBossChallengeHardInfoWidgetController___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::CALIGLPABNP* bossMonster; // 0x10
-		::MoleMole::UIActivityBossChallengeHardInfoWidgetController* __4__this; // 0x18
-		::BDBPOGPNCBP* layerInfo; // 0x20
+		::EPLCEHENCID* layerInfo; // 0x10
+		::IEAIGMHOHFH* bossMonster; // 0x18
+		::MoleMole::UIActivityBossChallengeHardInfoWidgetController* __4__this; // 0x20
 		::System::Int32 roomID; // 0x28
 
 		::System::Void _ctor()

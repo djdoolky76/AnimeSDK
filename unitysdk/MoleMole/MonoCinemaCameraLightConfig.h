@@ -6,11 +6,11 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_MONOCINEMACAMERALIGHTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A9161A0)
+#define MOLEMOLE_MONOCINEMACAMERALIGHTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18CEC7A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoCinemaCameraLightConfig_TypeDefinitionIndex = 49921;
+	inline static constexpr unsigned int MonoCinemaCameraLightConfig_TypeDefinitionIndex = 48046;
 
 	class MonoCinemaCameraLightConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

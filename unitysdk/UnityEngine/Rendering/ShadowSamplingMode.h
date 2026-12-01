@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ShadowSamplingMode_TypeDefinitionIndex = 6203;
+	inline static constexpr unsigned int ShadowSamplingMode_TypeDefinitionIndex = 6206;
 
 	enum class ShadowSamplingMode : ::System::Int32
 	{

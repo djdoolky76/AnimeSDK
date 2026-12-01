@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSurfExtraEffect_TypeDefinitionIndex = 85952;
+	inline static constexpr unsigned int ConfigSurfExtraEffect_TypeDefinitionIndex = 76179;
 
 	struct alignas(4) ConfigSurfExtraEffect
 	{

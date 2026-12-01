@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JGGGPPLICEA.h"
+#include "unitysdk/LFEOAMNHOLJ.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_BOSSCHALLENGEHISTORYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0xFFB5920)
+#define MOLEMOLE_BOSSCHALLENGEHISTORYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1085AE90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BossChallengeHistoryContext_TypeDefinitionIndex = 62314;
+	inline static constexpr unsigned int BossChallengeHistoryContext_TypeDefinitionIndex = 79975;
 
 	class BossChallengeHistoryContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JGGGPPLICEA InitialPlayType; // 0x28
+		::LFEOAMNHOLJ InitialPlayType; // 0x28
 
 		::System::Void _ctor()
 		{

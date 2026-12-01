@@ -3,12 +3,12 @@
 #include "unitysdk/System/Attribute.h"
 #include "unitysdk/Unity/IL2CPP/CompilerServices/Il2CppHideMetadataTypes.h"
 
-#define UNITY_IL2CPP_COMPILERSERVICES_IL2CPPHIDEMETADATAATTRIBUTE_GET_TYPES_OFFSET UNITYSDK_OFFSET(0x1E432FB0)
-#define UNITY_IL2CPP_COMPILERSERVICES_IL2CPPHIDEMETADATAATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E432FC0)
+#define UNITY_IL2CPP_COMPILERSERVICES_IL2CPPHIDEMETADATAATTRIBUTE_GET_TYPES_OFFSET UNITYSDK_OFFSET(0x1F9A0740)
+#define UNITY_IL2CPP_COMPILERSERVICES_IL2CPPHIDEMETADATAATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A0750)
 
 namespace Unity::IL2CPP::CompilerServices
 {
-	inline static constexpr unsigned int Il2CppHideMetadataAttribute_TypeDefinitionIndex = 6918;
+	inline static constexpr unsigned int Il2CppHideMetadataAttribute_TypeDefinitionIndex = 6921;
 
 	class Il2CppHideMetadataAttribute : public ::System::Attribute
 	{

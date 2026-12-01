@@ -9,28 +9,28 @@ namespace System { class String; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x19B16290)
-#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN_GETRESPONSE_OFFSET UNITYSDK_OFFSET(0x19B16310)
-#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN_GETTEXTURE_OFFSET UNITYSDK_OFFSET(0x19B16580)
-#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN_GETTYPE_OFFSET UNITYSDK_OFFSET(0x19B16220)
-#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN_GET_TEXTURE_OFFSET UNITYSDK_OFFSET(0x19B16390)
-#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN__CTOR_OFFSET UNITYSDK_OFFSET(0x19B165F0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x1333B220)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN_GETRESPONSE_OFFSET UNITYSDK_OFFSET(0x1333B2A0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN_GETTEXTURE_OFFSET UNITYSDK_OFFSET(0x1333B510)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN_GETTYPE_OFFSET UNITYSDK_OFFSET(0x1333B1B0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN_GET_TEXTURE_OFFSET UNITYSDK_OFFSET(0x1333B320)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAIN__CTOR_OFFSET UNITYSDK_OFFSET(0x1333B580)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityFilmGrain_TypeDefinitionIndex = 79465;
+	inline static constexpr unsigned int ConfigEntityFilmGrain_TypeDefinitionIndex = 42845;
 
 	class ConfigEntityFilmGrain : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::System::String* texturePath; // 0x40
-		::UnityEngine::Texture2D* _texture; // 0x48
-		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x50
-		::MoleMole::Config::ScreenEffectFloat* response; // 0x58
-		::UnityEngine::Rendering::Universal::FilmGrainLookup type; // 0x60
-		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x64
+		::UnityEngine::Texture2D* _texture; // 0x40
+		::System::String* texturePath; // 0x48
+		::MoleMole::Config::ScreenEffectFloat* response; // 0x50
+		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x58
+		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x60
+		::MoleMole::Config::ScreenEffectFieldHandleType responseHandleType; // 0x64
 		::MoleMole::Config::ScreenEffectFieldHandleType textureHandleType; // 0x68
-		::MoleMole::Config::ScreenEffectFieldHandleType responseHandleType; // 0x6C
+		::UnityEngine::Rendering::Universal::FilmGrainLookup type; // 0x6C
 		::MoleMole::Config::ScreenEffectFieldHandleType typeHandleType; // 0x70
 
 		::System::Void _ctor()

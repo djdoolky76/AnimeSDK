@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define ICSHARPCODE_SHARPZIPLIB_CORE_WINDOWSPATHUTILS_DROPPATHROOT_OFFSET UNITYSDK_OFFSET(0x1FC8B1A0)
-#define ICSHARPCODE_SHARPZIPLIB_CORE_WINDOWSPATHUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC8B190)
+#define ICSHARPCODE_SHARPZIPLIB_CORE_WINDOWSPATHUTILS_DROPPATHROOT_OFFSET UNITYSDK_OFFSET(0x213C9560)
+#define ICSHARPCODE_SHARPZIPLIB_CORE_WINDOWSPATHUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x213C9550)
 
 namespace ICSharpCode::SharpZipLib::Core
 {
-	inline static constexpr unsigned int WindowsPathUtils_TypeDefinitionIndex = 6804;
+	inline static constexpr unsigned int WindowsPathUtils_TypeDefinitionIndex = 6807;
 
 	class WindowsPathUtils : public ::System::Object
 	{

@@ -7,9 +7,9 @@ class SceneObjectTrafficLightConfig_SideWalk_Traffic;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define SCENEOBJECTTRAFFICLIGHTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A808A40)
+#define SCENEOBJECTTRAFFICLIGHTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1313E9D0)
 
-inline static constexpr unsigned int SceneObjectTrafficLightConfig_TypeDefinitionIndex = 87323;
+inline static constexpr unsigned int SceneObjectTrafficLightConfig_TypeDefinitionIndex = 45195;
 
 class SceneObjectTrafficLightConfig : public ::System::Object
 {

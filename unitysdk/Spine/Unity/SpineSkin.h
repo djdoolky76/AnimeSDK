@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SPINE_UNITY_SPINESKIN__CTOR_OFFSET UNITYSDK_OFFSET(0x2002AFD0)
+#define SPINE_UNITY_SPINESKIN__CTOR_OFFSET UNITYSDK_OFFSET(0x217A7590)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SpineSkin_TypeDefinitionIndex = 38208;
+	inline static constexpr unsigned int SpineSkin_TypeDefinitionIndex = 39128;
 
 	class SpineSkin : public ::Spine::Unity::SpineAttributeBase
 	{

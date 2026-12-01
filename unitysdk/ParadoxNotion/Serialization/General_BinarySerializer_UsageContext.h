@@ -6,20 +6,20 @@ namespace MessagePack { class GraphMemoryStreamBufferWriter; }
 namespace MessagePack { class IFormatterResolver; }
 namespace MessagePack { class MessagePackSerializerOptions; }
 
-#define PARADOXNOTION_SERIALIZATION_GENERAL_BINARYSERIALIZER_USAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB8E270)
+#define PARADOXNOTION_SERIALIZATION_GENERAL_BINARYSERIALIZER_USAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x202610A0)
 
 namespace ParadoxNotion::Serialization
 {
-	inline static constexpr unsigned int General_BinarySerializer_UsageContext_TypeDefinitionIndex = 29975;
+	inline static constexpr unsigned int General_BinarySerializer_UsageContext_TypeDefinitionIndex = 30620;
 
 	class General_BinarySerializer_UsageContext : public ::System::Object
 	{
 	public:
-		::MessagePack::GraphMemoryStreamBufferWriter* BufferWriter; // 0x10
-		::MessagePack::IFormatterResolver* DeserializeResolver; // 0x18
-		::MessagePack::MessagePackSerializerOptions* DeserializeOption; // 0x20
-		::MessagePack::MessagePackSerializerOptions* SerializeOption; // 0x28
-		::MessagePack::IFormatterResolver* SerializeResolver; // 0x30
+		::MessagePack::MessagePackSerializerOptions* SerializeOption; // 0x10
+		::MessagePack::MessagePackSerializerOptions* DeserializeOption; // 0x18
+		::MessagePack::IFormatterResolver* SerializeResolver; // 0x20
+		::MessagePack::GraphMemoryStreamBufferWriter* BufferWriter; // 0x28
+		::MessagePack::IFormatterResolver* DeserializeResolver; // 0x30
 		::System::Boolean IsInit; // 0x38
 
 		::System::Void _ctor()

@@ -4,7 +4,7 @@
 
 namespace Unity::Collections::LowLevel::Unsafe
 {
-	inline static constexpr unsigned int UnsafeHashMap_2_ParallelWriter_TypeDefinitionIndex = 18035;
+	inline static constexpr unsigned int UnsafeHashMap_2_ParallelWriter_TypeDefinitionIndex = 18595;
 
 	template <typename T1, typename T2>
 	struct alignas(8) UnsafeHashMap_2_ParallelWriter

@@ -3,16 +3,16 @@
 #include "unitysdk/MoleMole/Vehicle/VehicleControlInput.h"
 #include "unitysdk/System/Object.h"
 
-class ENGKPGFGGLM;
+class HJHDHIOGGAI;
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE_JDLEEAJLKLE_OFFSET UNITYSDK_OFFSET(0x12FC4D40)
-#define MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE_OMLDDNKEJAD_OFFSET UNITYSDK_OFFSET(0x12FC4C40)
-#define MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x12FC4C30)
+#define MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE_AJGIJDJGIJM_OFFSET UNITYSDK_OFFSET(0x17201E60)
+#define MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE_IHFJIJKHHDM_OFFSET UNITYSDK_OFFSET(0x17202080)
+#define MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x17201E50)
 
 namespace MoleMole::Vehicle
 {
-	inline static constexpr unsigned int VehicleInputHandle_TypeDefinitionIndex = 77543;
+	inline static constexpr unsigned int VehicleInputHandle_TypeDefinitionIndex = 95019;
 
 	class VehicleInputHandle : public ::System::Object
 	{
@@ -24,14 +24,14 @@ namespace MoleMole::Vehicle
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OMLDDNKEJAD(::ENGKPGFGGLM* FFNKDGGHBPP, ::MoleMole::Battle::Entity* KECKGDFIALJ)
+		::System::Void AJGIJDJGIJM(::MoleMole::Vehicle::VehicleControlInput& DNDEDPBHDOD, ::System::Single DGDPODNFMMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::ENGKPGFGGLM*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE_OMLDDNKEJAD_OFFSET))(this, FFNKDGGHBPP, KECKGDFIALJ);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Vehicle::VehicleControlInput&, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE_AJGIJDJGIJM_OFFSET))(this, DNDEDPBHDOD, DGDPODNFMMN);
 		}
 
-		::System::Void JDLEEAJLKLE(::MoleMole::Vehicle::VehicleControlInput& HLFFCMIFFIB, ::System::Single HMKLMNDFGJB)
+		::System::Void IHFJIJKHHDM(::HJHDHIOGGAI* CKIBKCOOHPF, ::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Vehicle::VehicleControlInput&, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE_JDLEEAJLKLE_OFFSET))(this, HLFFCMIFFIB, HMKLMNDFGJB);
+			return ((::System::Void(*)(::PVOID, ::HJHDHIOGGAI*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEINPUTHANDLE_IHFJIJKHHDM_OFFSET))(this, CKIBKCOOHPF, GKLLGGAELNG);
 		}
 	};
 }

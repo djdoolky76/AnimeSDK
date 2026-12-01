@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorZoneHitWallEffect_RayMethod_TypeDefinitionIndex = 47854;
+	inline static constexpr unsigned int AnimatorZoneHitWallEffect_RayMethod_TypeDefinitionIndex = 64618;
 
 	enum class AnimatorZoneHitWallEffect_RayMethod : ::System::Int32
 	{

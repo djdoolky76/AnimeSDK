@@ -2,37 +2,37 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class PPGKAHKNJIP;
+class JPFJDMBPGNP;
 namespace MoleMole { class UIFlowerMainListWidgetController_Data; }
 namespace MoleMole { class UIFlowerMain_RightWidgetController; }
 
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x189317C0)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__REFRESHSCROLLVIEWDATA_B__0_OFFSET UNITYSDK_OFFSET(0x189317D0)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__REFRESHSCROLLVIEWDATA_B__1_OFFSET UNITYSDK_OFFSET(0x18931980)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6D0C30)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__REFRESHSCROLLVIEWDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1C6D0C40)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__REFRESHSCROLLVIEWDATA_B__1_OFFSET UNITYSDK_OFFSET(0x1C6D0DF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFlowerMain_RightWidgetController___c__DisplayClass21_0_TypeDefinitionIndex = 46869;
+	inline static constexpr unsigned int UIFlowerMain_RightWidgetController___c__DisplayClass21_0_TypeDefinitionIndex = 50415;
 
 	class UIFlowerMain_RightWidgetController___c__DisplayClass21_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIFlowerMain_RightWidgetController* __4__this; // 0x10
-		::PPGKAHKNJIP* currentSelectFlowerFeatureData; // 0x18
+		::JPFJDMBPGNP* currentSelectFlowerFeatureData; // 0x10
+		::MoleMole::UIFlowerMain_RightWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _RefreshScrollViewData_b__0(::PPGKAHKNJIP* flowerData)
+		::System::Boolean _RefreshScrollViewData_b__0(::JPFJDMBPGNP* flowerData)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::PPGKAHKNJIP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__REFRESHSCROLLVIEWDATA_B__0_OFFSET))(this, flowerData);
+			return ((::System::Boolean(*)(::PVOID, ::JPFJDMBPGNP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__REFRESHSCROLLVIEWDATA_B__0_OFFSET))(this, flowerData);
 		}
 
-		::MoleMole::UIFlowerMainListWidgetController_Data* _RefreshScrollViewData_b__1(::PPGKAHKNJIP* flowerData)
+		::MoleMole::UIFlowerMainListWidgetController_Data* _RefreshScrollViewData_b__1(::JPFJDMBPGNP* flowerData)
 		{
-			return ((::MoleMole::UIFlowerMainListWidgetController_Data*(*)(::PVOID, ::PPGKAHKNJIP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__REFRESHSCROLLVIEWDATA_B__1_OFFSET))(this, flowerData);
+			return ((::MoleMole::UIFlowerMainListWidgetController_Data*(*)(::PVOID, ::JPFJDMBPGNP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS21_0__REFRESHSCROLLVIEWDATA_B__1_OFFSET))(this, flowerData);
 		}
 	};
 }

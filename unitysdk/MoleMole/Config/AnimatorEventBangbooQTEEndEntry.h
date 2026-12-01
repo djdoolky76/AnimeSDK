@@ -4,12 +4,12 @@
 
 namespace MoleMole::Config { class AnimatorEvent; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTBANGBOOQTEENDENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x11E72850)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTBANGBOOQTEENDENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x11E728D0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTBANGBOOQTEENDENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x13642C20)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTBANGBOOQTEENDENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x13642CA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventBangbooQTEEndEntry_TypeDefinitionIndex = 60049;
+	inline static constexpr unsigned int AnimatorEventBangbooQTEEndEntry_TypeDefinitionIndex = 68043;
 
 	class AnimatorEventBangbooQTEEndEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{

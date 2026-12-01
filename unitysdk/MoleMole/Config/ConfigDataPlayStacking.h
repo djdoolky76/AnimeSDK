@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigDataPlayStacking_TypeDefinitionIndex = 49297;
+	inline static constexpr unsigned int ConfigDataPlayStacking_TypeDefinitionIndex = 39703;
 
 	enum class ConfigDataPlayStacking : ::System::Int32
 	{

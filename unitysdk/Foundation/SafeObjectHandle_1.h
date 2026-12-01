@@ -6,7 +6,7 @@ namespace Foundation { template <typename T> class SafeObject_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SafeObjectHandle_1_TypeDefinitionIndex = 8585;
+	inline static constexpr unsigned int SafeObjectHandle_1_TypeDefinitionIndex = 7875;
 
 	template <typename T>
 	struct alignas(8) SafeObjectHandle_1

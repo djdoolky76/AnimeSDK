@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ParadoxNotion/Animation/EaseType.h"
 
-#define FLOWCANVAS_NODES_LERPFLOAT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E9C7A00)
-#define FLOWCANVAS_NODES_LERPFLOAT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C7B40)
+#define FLOWCANVAS_NODES_LERPFLOAT_INVOKE_OFFSET UNITYSDK_OFFSET(0x200F7420)
+#define FLOWCANVAS_NODES_LERPFLOAT__CTOR_OFFSET UNITYSDK_OFFSET(0x200F7560)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LerpFloat_TypeDefinitionIndex = 30177;
+	inline static constexpr unsigned int LerpFloat_TypeDefinitionIndex = 30963;
 
 	class LerpFloat
 	{

@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeInstanceObjectWrapper_TypeDefinitionIndex = 31009;
+	inline static constexpr unsigned int StateTreeInstanceObjectWrapper_TypeDefinitionIndex = 31905;
 
 	struct alignas(8) StateTreeInstanceObjectWrapper
 	{

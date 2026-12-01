@@ -5,11 +5,11 @@
 namespace MoleMole { class UIGeneralBubbleChatChildWindowController; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_MONOUIINTERACTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x14B08030)
+#define MOLEMOLE_MONOUIINTERACTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x13D2E150)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUIInteractGroup_TypeDefinitionIndex = 48023;
+	inline static constexpr unsigned int MonoUIInteractGroup_TypeDefinitionIndex = 70189;
 
 	class MonoUIInteractGroup : public ::UnityEngine::MonoBehaviour
 	{

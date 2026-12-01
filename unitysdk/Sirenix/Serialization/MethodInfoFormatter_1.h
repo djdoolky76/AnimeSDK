@@ -7,7 +7,7 @@ namespace System { class Type; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int MethodInfoFormatter_1_TypeDefinitionIndex = 7480;
+	inline static constexpr unsigned int MethodInfoFormatter_1_TypeDefinitionIndex = 7485;
 
 	template <typename T>
 	class MethodInfoFormatter_1

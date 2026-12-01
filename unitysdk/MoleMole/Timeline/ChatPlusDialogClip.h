@@ -8,15 +8,15 @@
 namespace MoleMole::Timeline { class ChatPlusDialogBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x15AD8A60)
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x15AD8A50)
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_JPDKEPKOMPP_OFFSET UNITYSDK_OFFSET(0x15AD8DB0)
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_KOPLHACOBFC_OFFSET UNITYSDK_OFFSET(0x15AD8CD0)
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x15AD8E10)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_BCBOAAJEADC_OFFSET UNITYSDK_OFFSET(0x17A72CB0)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x17A72A40)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_GAANDEJJDPK_OFFSET UNITYSDK_OFFSET(0x17A72D90)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x17A72A30)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x17A72DF0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int ChatPlusDialogClip_TypeDefinitionIndex = 53914;
+	inline static constexpr unsigned int ChatPlusDialogClip_TypeDefinitionIndex = 55496;
 
 	class ChatPlusDialogClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -36,19 +36,19 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 
-		::System::Boolean KOPLHACOBFC()
+		::System::Boolean BCBOAAJEADC()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_KOPLHACOBFC_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_BCBOAAJEADC_OFFSET))(this);
 		}
 
-		::System::Boolean JPDKEPKOMPP()
+		::System::Boolean GAANDEJJDPK()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_JPDKEPKOMPP_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGCLIP_GAANDEJJDPK_OFFSET))(this);
 		}
 	};
 }

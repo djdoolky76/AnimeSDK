@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputRemoting_MessageType_TypeDefinitionIndex = 31711;
+	inline static constexpr unsigned int InputRemoting_MessageType_TypeDefinitionIndex = 32619;
 
 	enum class InputRemoting_MessageType : ::System::Int32
 	{

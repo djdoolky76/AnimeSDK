@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIRABLEVELTABBTNWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FF4B40)
+#define MOLEMOLE_UIRABLEVELTABBTNWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x184027F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABLevelTabBtnWidgetController_Context_TypeDefinitionIndex = 41556;
+	inline static constexpr unsigned int UIRABLevelTabBtnWidgetController_Context_TypeDefinitionIndex = 61185;
 
 	class UIRABLevelTabBtnWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGDEBUGSOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA4E410)
+#define MOLEMOLE_CONFIGDEBUGSOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4FA4C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDebugSound_TypeDefinitionIndex = 48670;
+	inline static constexpr unsigned int ConfigDebugSound_TypeDefinitionIndex = 80510;
 
 	class ConfigDebugSound : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITYENGINE_UIELEMENTS_UIR_BMPALLOC__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5C51F0)
+#define UNITYENGINE_UIELEMENTS_UIR_BMPALLOC__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC798D0)
 
 namespace UnityEngine::UIElements::UIR
 {
-	inline static constexpr unsigned int BMPAlloc_TypeDefinitionIndex = 27633;
+	inline static constexpr unsigned int BMPAlloc_TypeDefinitionIndex = 28527;
 
 	struct alignas(4) BMPAlloc
 	{
 		static ::UnityEngine::UIElements::UIR::BMPAlloc* StaticGet_Invalid()
 		{
-			return (::UnityEngine::UIElements::UIR::BMPAlloc*)Il2CppClass::FromTypeDefinitionIndex(BMPAlloc_TypeDefinitionIndex)->GetStaticField(0x7B60);
+			return (::UnityEngine::UIElements::UIR::BMPAlloc*)Il2CppClass::FromTypeDefinitionIndex(BMPAlloc_TypeDefinitionIndex)->GetStaticField(0x81D0);
 		}
 		::System::Int32 page; // 0x10
 		::System::UInt16 pageLine; // 0x14

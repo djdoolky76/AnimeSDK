@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelCallbackType_TypeDefinitionIndex = 19877;
+	inline static constexpr unsigned int HoYoChannelCallbackType_TypeDefinitionIndex = 20443;
 
 	enum class HoYoChannelCallbackType : ::System::Int32
 	{

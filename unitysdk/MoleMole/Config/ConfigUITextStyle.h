@@ -8,11 +8,11 @@ namespace MoleMole::Config { class UITextStyleRule; }
 namespace MoleMole::Config { class UITextStyleTemplate; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGUITEXTSTYLE__CTOR_OFFSET UNITYSDK_OFFSET(0x165400F0)
+#define MOLEMOLE_CONFIG_CONFIGUITEXTSTYLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB1E140)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigUITextStyle_TypeDefinitionIndex = 72406;
+	inline static constexpr unsigned int ConfigUITextStyle_TypeDefinitionIndex = 73118;
 
 	class ConfigUITextStyle : public ::Foundation::MihoyoSerializedScriptableObject
 	{

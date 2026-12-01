@@ -4,11 +4,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIBIRTHEDITCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19845320)
+#define MOLEMOLE_UIBIRTHEDITCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE332E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBirthEditContext_TypeDefinitionIndex = 65500;
+	inline static constexpr unsigned int UIBirthEditContext_TypeDefinitionIndex = 62929;
 
 	class UIBirthEditContext : public ::MoleMole::UIControllerContextBase
 	{

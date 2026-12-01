@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITION___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xE1C1DF0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITION___C__CTOR_OFFSET UNITYSDK_OFFSET(0xE1C1E30)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITION___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xE1C1E40)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITION___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xE1C1EA0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITION___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xE566450)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITION___C__CTOR_OFFSET UNITYSDK_OFFSET(0xE566490)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITION___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xE5664A0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITION___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xE566500)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_AttractorCandidateCondition___c_TypeDefinitionIndex = 73370;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_AttractorCandidateCondition___c_TypeDefinitionIndex = 88989;
 
 	class RegistrationInfo_ScriptStruct_AttractorCandidateCondition___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_AttractorCandidateCondition___c_TypeDefinitionIndex)->GetStaticField(0x475E0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_AttractorCandidateCondition___c_TypeDefinitionIndex)->GetStaticField(0x4FF40);
 		}
 
 		static ::System::Void _cctor()

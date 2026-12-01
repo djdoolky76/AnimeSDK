@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IGameService_TypeDefinitionIndex = 8752;
+	inline static constexpr unsigned int IGameService_TypeDefinitionIndex = 8883;
 
 	class IGameService
 	{

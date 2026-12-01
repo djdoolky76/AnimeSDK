@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsComponentDataAccess_TypeDefinitionIndex = 36046;
+	inline static constexpr unsigned int EcsComponentDataAccess_TypeDefinitionIndex = 36871;
 
 	class EcsComponentDataAccess : public ::System::Object
 	{

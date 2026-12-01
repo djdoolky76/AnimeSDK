@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Config/TerrainMatType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_MONOTERRAINZONE3D_GETTERRAINMATTYPE_OFFSET UNITYSDK_OFFSET(0x15AC4B20)
-#define MOLEMOLE_MONOTERRAINZONE3D__CTOR_OFFSET UNITYSDK_OFFSET(0x15AC4B80)
+#define MOLEMOLE_MONOTERRAINZONE3D_GETTERRAINMATTYPE_OFFSET UNITYSDK_OFFSET(0x131B4190)
+#define MOLEMOLE_MONOTERRAINZONE3D__CTOR_OFFSET UNITYSDK_OFFSET(0x131B41F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoTerrainZone3D_TypeDefinitionIndex = 55559;
+	inline static constexpr unsigned int MonoTerrainZone3D_TypeDefinitionIndex = 48514;
 
 	class MonoTerrainZone3D
 	{
@@ -21,9 +21,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONE3D__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::Config::TerrainMatType GetTerrainMatType(::UnityEngine::Vector3 CKPGOKHECCH)
+		::MoleMole::Config::TerrainMatType GetTerrainMatType(::UnityEngine::Vector3 LHCBBLIBCLL)
 		{
-			return ((::MoleMole::Config::TerrainMatType(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONE3D_GETTERRAINMATTYPE_OFFSET))(this, CKPGOKHECCH);
+			return ((::MoleMole::Config::TerrainMatType(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONE3D_GETTERRAINMATTYPE_OFFSET))(this, LHCBBLIBCLL);
 		}
 	};
 }

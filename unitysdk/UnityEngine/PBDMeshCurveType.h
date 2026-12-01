@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PBDMeshCurveType_TypeDefinitionIndex = 18306;
+	inline static constexpr unsigned int PBDMeshCurveType_TypeDefinitionIndex = 18877;
 
 	enum class PBDMeshCurveType : ::System::Int32
 	{

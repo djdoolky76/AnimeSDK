@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/ConfigUIBaseActionNode.h"
 
-class ADCIIHIOAMH;
+class GJACGENHMPJ;
 
-#define MOLEMOLE_CONFIG_CONFIGBIGTVMINIGAMESWITCHNODE_GETUIANIMATIONNODE_OFFSET UNITYSDK_OFFSET(0x19B13B00)
-#define MOLEMOLE_CONFIG_CONFIGBIGTVMINIGAMESWITCHNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x19B13BC0)
+#define MOLEMOLE_CONFIG_CONFIGBIGTVMINIGAMESWITCHNODE_GETUIANIMATIONNODE_OFFSET UNITYSDK_OFFSET(0x13338010)
+#define MOLEMOLE_CONFIG_CONFIGBIGTVMINIGAMESWITCHNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x133380D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigBigTVMinigameSwitchNode_TypeDefinitionIndex = 81732;
+	inline static constexpr unsigned int ConfigBigTVMinigameSwitchNode_TypeDefinitionIndex = 74610;
 
 	class ConfigBigTVMinigameSwitchNode : public ::MoleMole::Config::ConfigUIBaseActionNode
 	{
@@ -21,9 +21,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGBIGTVMINIGAMESWITCHNODE__CTOR_OFFSET))(this);
 		}
 
-		::ADCIIHIOAMH* GetUIAnimationNode()
+		::GJACGENHMPJ* GetUIAnimationNode()
 		{
-			return ((::ADCIIHIOAMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGBIGTVMINIGAMESWITCHNODE_GETUIANIMATIONNODE_OFFSET))(this);
+			return ((::GJACGENHMPJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGBIGTVMINIGAMESWITCHNODE_GETUIANIMATIONNODE_OFFSET))(this);
 		}
 	};
 }

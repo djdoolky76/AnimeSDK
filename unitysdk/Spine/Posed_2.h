@@ -4,7 +4,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int Posed_2_TypeDefinitionIndex = 33045;
+	inline static constexpr unsigned int Posed_2_TypeDefinitionIndex = 33953;
 
 	template <typename T1, typename T2>
 	class Posed_2 : public ::System::Object

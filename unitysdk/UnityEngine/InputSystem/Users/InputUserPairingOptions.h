@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::Users
 {
-	inline static constexpr unsigned int InputUserPairingOptions_TypeDefinitionIndex = 31829;
+	inline static constexpr unsigned int InputUserPairingOptions_TypeDefinitionIndex = 32737;
 
 	enum class InputUserPairingOptions : ::System::Int32
 	{

@@ -6,12 +6,12 @@ namespace MoleMole { class ComicImgStyle; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_COMICIMGSTYLECONFIG_CLONE_OFFSET UNITYSDK_OFFSET(0x20022EB0)
-#define MOLEMOLE_COMICIMGSTYLECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x20022F10)
+#define MOLEMOLE_COMICIMGSTYLECONFIG_CLONE_OFFSET UNITYSDK_OFFSET(0x2179F450)
+#define MOLEMOLE_COMICIMGSTYLECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x2179F4B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicImgStyleConfig_TypeDefinitionIndex = 32216;
+	inline static constexpr unsigned int ComicImgStyleConfig_TypeDefinitionIndex = 33124;
 
 	class ComicImgStyleConfig : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

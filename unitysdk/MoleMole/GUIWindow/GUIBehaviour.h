@@ -4,20 +4,20 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_GUIWINDOW_GUIBEHAVIOUR_GET_INS_OFFSET UNITYSDK_OFFSET(0x14AE8F20)
-#define MOLEMOLE_GUIWINDOW_GUIBEHAVIOUR_ONGUI_OFFSET UNITYSDK_OFFSET(0x14AE9170)
-#define MOLEMOLE_GUIWINDOW_GUIBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x14AE91C0)
+#define MOLEMOLE_GUIWINDOW_GUIBEHAVIOUR_GET_INS_OFFSET UNITYSDK_OFFSET(0x13D11E60)
+#define MOLEMOLE_GUIWINDOW_GUIBEHAVIOUR_ONGUI_OFFSET UNITYSDK_OFFSET(0x13D120B0)
+#define MOLEMOLE_GUIWINDOW_GUIBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x13D12100)
 
 namespace MoleMole::GUIWindow
 {
-	inline static constexpr unsigned int GUIBehaviour_TypeDefinitionIndex = 74957;
+	inline static constexpr unsigned int GUIBehaviour_TypeDefinitionIndex = 89127;
 
 	class GUIBehaviour : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::MoleMole::GUIWindow::GUIBehaviour** StaticGet_PMKINFHDLFD()
+		static ::MoleMole::GUIWindow::GUIBehaviour** StaticGet_HHFPBLEODDO()
 		{
-			return (::MoleMole::GUIWindow::GUIBehaviour**)Il2CppClass::FromTypeDefinitionIndex(GUIBehaviour_TypeDefinitionIndex)->GetStaticField(0x48790);
+			return (::MoleMole::GUIWindow::GUIBehaviour**)Il2CppClass::FromTypeDefinitionIndex(GUIBehaviour_TypeDefinitionIndex)->GetStaticField(0x46F90);
 		}
 		::System::Action* onGUI; // 0x18
 

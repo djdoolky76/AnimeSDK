@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int MonoLightObjectProxy_ControlType_TypeDefinitionIndex = 27312;
+	inline static constexpr unsigned int MonoLightObjectProxy_ControlType_TypeDefinitionIndex = 28195;
 
 	enum class MonoLightObjectProxy_ControlType : ::System::Int32
 	{

@@ -5,11 +5,11 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UICONTROLLEREXTENSIONEMPTYGOLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1598D120)
+#define MOLEMOLE_UICONTROLLEREXTENSIONEMPTYGOLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF56670)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIControllerExtensionEmptyGoList_TypeDefinitionIndex = 69884;
+	inline static constexpr unsigned int UIControllerExtensionEmptyGoList_TypeDefinitionIndex = 50642;
 
 	class UIControllerExtensionEmptyGoList : public ::UnityEngine::MonoBehaviour
 	{

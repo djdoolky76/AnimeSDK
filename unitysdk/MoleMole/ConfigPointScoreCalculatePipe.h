@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/ConfigPointScoreCalacutor.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/LHCGANEGALN.h"
+#include "unitysdk/BIPHFLEBDIA.h"
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGPOINTSCORECALCULATEPIPE_LLCPLICBCCF_OFFSET UNITYSDK_OFFSET(0x180C9B60)
-#define MOLEMOLE_CONFIGPOINTSCORECALCULATEPIPE__CTOR_OFFSET UNITYSDK_OFFSET(0x180C9B50)
+#define MOLEMOLE_CONFIGPOINTSCORECALCULATEPIPE_OKCNLFFGBLO_OFFSET UNITYSDK_OFFSET(0x1BCCEE30)
+#define MOLEMOLE_CONFIGPOINTSCORECALCULATEPIPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCCEE20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigPointScoreCalculatePipe_TypeDefinitionIndex = 75385;
+	inline static constexpr unsigned int ConfigPointScoreCalculatePipe_TypeDefinitionIndex = 48901;
 
 	class ConfigPointScoreCalculatePipe : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGPOINTSCORECALCULATEPIPE__CTOR_OFFSET))(this);
 		}
 
-		::System::Void LLCPLICBCCF(::LHCGANEGALN& AAOCANGHBDG)
+		::System::Void OKCNLFFGBLO(::BIPHFLEBDIA& JFOCNGJBBPF)
 		{
-			return ((::System::Void(*)(::PVOID, ::LHCGANEGALN&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGPOINTSCORECALCULATEPIPE_LLCPLICBCCF_OFFSET))(this, AAOCANGHBDG);
+			return ((::System::Void(*)(::PVOID, ::BIPHFLEBDIA&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGPOINTSCORECALCULATEPIPE_OKCNLFFGBLO_OFFSET))(this, JFOCNGJBBPF);
 		}
 	};
 }

@@ -7,19 +7,19 @@ namespace BinaryTracingFramework::Serialize { class ISerializableObject; }
 namespace System { template <typename T> class Action_1; }
 namespace System::IO { class Stream; }
 
-#define BINARYTRACINGFRAMEWORK_SERIALIZE_READLINKER_INIT_OFFSET UNITYSDK_OFFSET(0x1FA36C90)
-#define BINARYTRACINGFRAMEWORK_SERIALIZE_READLINKER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1FA36DC0)
-#define BINARYTRACINGFRAMEWORK_SERIALIZE_READLINKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA36EC0)
+#define BINARYTRACINGFRAMEWORK_SERIALIZE_READLINKER_INIT_OFFSET UNITYSDK_OFFSET(0x211C8B90)
+#define BINARYTRACINGFRAMEWORK_SERIALIZE_READLINKER_UPDATE_OFFSET UNITYSDK_OFFSET(0x211C8CC0)
+#define BINARYTRACINGFRAMEWORK_SERIALIZE_READLINKER__CTOR_OFFSET UNITYSDK_OFFSET(0x211C8DC0)
 
 namespace BinaryTracingFramework::Serialize
 {
-	inline static constexpr unsigned int ReadLinker_TypeDefinitionIndex = 34163;
+	inline static constexpr unsigned int ReadLinker_TypeDefinitionIndex = 35071;
 
 	class ReadLinker : public ::System::Object
 	{
 	public:
-		::System::Action_1<::BinaryTracingFramework::Serialize::ISerializableObject*>* _onBlockRead; // 0x10
-		::System::IO::Stream* _readStream; // 0x18
+		::System::IO::Stream* _readStream; // 0x10
+		::System::Action_1<::BinaryTracingFramework::Serialize::ISerializableObject*>* _onBlockRead; // 0x18
 		::BinaryTracingFramework::Serialize::BinaryReadArchive* _readArchive; // 0x20
 
 		::System::Void _ctor()

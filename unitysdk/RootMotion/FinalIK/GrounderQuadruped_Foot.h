@@ -7,11 +7,11 @@ namespace RootMotion::FinalIK { class Grounding_Leg; }
 namespace RootMotion::FinalIK { class IKSolver; }
 namespace UnityEngine { class Transform; }
 
-#define ROOTMOTION_FINALIK_GROUNDERQUADRUPED_FOOT__CTOR_OFFSET UNITYSDK_OFFSET(0x9ADFF0)
+#define ROOTMOTION_FINALIK_GROUNDERQUADRUPED_FOOT__CTOR_OFFSET UNITYSDK_OFFSET(0xA33330)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int GrounderQuadruped_Foot_TypeDefinitionIndex = 36942;
+	inline static constexpr unsigned int GrounderQuadruped_Foot_TypeDefinitionIndex = 37716;
 
 	struct alignas(8) GrounderQuadruped_Foot
 	{

@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeStateSelectionBehavior_TypeDefinitionIndex = 31121;
+	inline static constexpr unsigned int StateTreeStateSelectionBehavior_TypeDefinitionIndex = 32030;
 
 	enum class StateTreeStateSelectionBehavior : ::System::Byte
 	{

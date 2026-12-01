@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ENGIHJAPLFE.h"
+
+class FNCAJPKKGHO;
+
+#define EAFFJILEMKP_PNNALJKHILM_AENMIMGCODO_OFFSET UNITYSDK_OFFSET(0x13B0DF60)
+#define EAFFJILEMKP_PNNALJKHILM_DGDABHABCMP_OFFSET UNITYSDK_OFFSET(0x13B0DFA0)
+#define EAFFJILEMKP_PNNALJKHILM_MJPNJNDNLIE_OFFSET UNITYSDK_OFFSET(0x13B0E380)
+#define EAFFJILEMKP_PNNALJKHILM_NNGNJADBOHP_OFFSET UNITYSDK_OFFSET(0x13B0E2F0)
+#define EAFFJILEMKP_PNNALJKHILM__CTOR_OFFSET UNITYSDK_OFFSET(0x13B0E2B0)
+
+inline static constexpr unsigned int EAFFJILEMKP_PNNALJKHILM_TypeDefinitionIndex = 44809;
+
+class EAFFJILEMKP_PNNALJKHILM : public ::ENGIHJAPLFE
+{
+public:
+	::FNCAJPKKGHO* IKJLLKLPLGA; // 0x40
+	::System::Single NJDHJNHINPA; // 0x48
+	::System::Single NHNMOMHGBAF; // 0x4C
+	::System::Boolean PPMHOFKCCIF; // 0x50
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EAFFJILEMKP_PNNALJKHILM__CTOR_OFFSET))(this);
+	}
+
+	::System::Void AENMIMGCODO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EAFFJILEMKP_PNNALJKHILM_AENMIMGCODO_OFFSET))(this);
+	}
+
+	::System::Void DGDABHABCMP(::System::Single HILCHFMJCHO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + EAFFJILEMKP_PNNALJKHILM_DGDABHABCMP_OFFSET))(this, HILCHFMJCHO);
+	}
+
+	::System::Void NNGNJADBOHP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EAFFJILEMKP_PNNALJKHILM_NNGNJADBOHP_OFFSET))(this);
+	}
+
+	::System::Void MJPNJNDNLIE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EAFFJILEMKP_PNNALJKHILM_MJPNJNDNLIE_OFFSET))(this);
+	}
+};

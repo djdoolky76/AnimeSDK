@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int OAuthType_TypeDefinitionIndex = 20561;
+	inline static constexpr unsigned int OAuthType_TypeDefinitionIndex = 21163;
 
 	enum class OAuthType : ::System::Int32
 	{

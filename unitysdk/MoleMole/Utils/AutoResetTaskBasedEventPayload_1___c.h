@@ -7,7 +7,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int AutoResetTaskBasedEventPayload_1___c_TypeDefinitionIndex = 70413;
+	inline static constexpr unsigned int AutoResetTaskBasedEventPayload_1___c_TypeDefinitionIndex = 42979;
 
 	template <typename T>
 	class AutoResetTaskBasedEventPayload_1___c : public ::System::Object

@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/ConfigDynamicValue.h"
-#include "unitysdk/DPKOIBEFPAO.h"
+#include "unitysdk/MEPCLABEJOI.h"
 
-#define MOLEMOLE_CONFIG_CONFIGDYNAMICVALUEEMPTY_TOUNIONVALUE_OFFSET UNITYSDK_OFFSET(0x16532790)
-#define MOLEMOLE_CONFIG_CONFIGDYNAMICVALUEEMPTY__CTOR_OFFSET UNITYSDK_OFFSET(0x16532830)
+#define MOLEMOLE_CONFIG_CONFIGDYNAMICVALUEEMPTY_TOUNIONVALUE_OFFSET UNITYSDK_OFFSET(0x1AB0E830)
+#define MOLEMOLE_CONFIG_CONFIGDYNAMICVALUEEMPTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB0E8D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigDynamicValueEmpty_TypeDefinitionIndex = 83482;
+	inline static constexpr unsigned int ConfigDynamicValueEmpty_TypeDefinitionIndex = 88517;
 
 	class ConfigDynamicValueEmpty : public ::MoleMole::Config::ConfigDynamicValue
 	{
@@ -18,9 +18,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDYNAMICVALUEEMPTY__CTOR_OFFSET))(this);
 		}
 
-		::DPKOIBEFPAO ToUnionValue()
+		::MEPCLABEJOI ToUnionValue()
 		{
-			return ((::DPKOIBEFPAO(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDYNAMICVALUEEMPTY_TOUNIONVALUE_OFFSET))(this);
+			return ((::MEPCLABEJOI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDYNAMICVALUEEMPTY_TOUNIONVALUE_OFFSET))(this);
 		}
 	};
 }

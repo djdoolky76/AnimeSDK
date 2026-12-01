@@ -2,25 +2,29 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZENKOVSHOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13B42CF0)
+#define MOLEMOLE_UIZENKOVSHOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x140A4360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovShopContext_TypeDefinitionIndex = 84662;
+	inline static constexpr unsigned int UIZenkovShopContext_TypeDefinitionIndex = 77610;
 
 	class UIZenkovShopContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
+		// static const ::System::Int32 JAIL_DEALER_SHOP_ID = 0x0; // 0x0
 		// static const ::System::Int32 BASE_TAB = 0x0; // 0x0
 		// static const ::System::Int32 LIMIT_TAB = 0x1; // 0x0
 		// static const ::System::Int32 SPECIAL_ITEM_TAB = 0x2; // 0x0
-		::System::Int32 SelectGoodsId; // 0x28
-		::System::Int32 PageId; // 0x2C
-		::System::Int32 DefaultShopTabID; // 0x30
-		::System::Int32 ShopID; // 0x34
-		::System::Boolean HideAllTabHint; // 0x38
+		// static const ::System::Int32 BITCOIN_TAB = 0xDC761; // 0x0
+		::System::Int32 PageId; // 0x28
+		::System::Int32 SingleShopId; // 0x2C
+		::System::Int32 SelectItemId; // 0x30
+		::System::Boolean HideAllTabHint; // 0x34
 		::System::Byte _padding0[0x3];
-		::System::Int32 SelectItemId; // 0x3C
+		::System::Int32 ShopID; // 0x38
+		::System::Int32 DefaultShopTabID; // 0x3C
+		::System::Int32 SelectGoodsId; // 0x40
+		::System::UInt32 DungeonShopUid; // 0x44
 
 		::System::Void _ctor()
 		{

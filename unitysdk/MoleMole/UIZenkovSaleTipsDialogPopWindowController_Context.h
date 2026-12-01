@@ -2,21 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class FMHDMLBDIJC;
+class OFIKNGFFHBL;
 namespace System { class Action; }
+namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIZENKOVSALETIPSDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18F6E360)
+#define MOLEMOLE_UIZENKOVSALETIPSDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12B6E4C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovSaleTipsDialogPopWindowController_Context_TypeDefinitionIndex = 86464;
+	inline static constexpr unsigned int UIZenkovSaleTipsDialogPopWindowController_Context_TypeDefinitionIndex = 46676;
 
 	class UIZenkovSaleTipsDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Action* OnSellSuccess; // 0x28
-		::System::Collections::Generic::List_1<::FMHDMLBDIJC*>* SaleIndexList; // 0x30
+		::System::Collections::Generic::List_1<::OFIKNGFFHBL*>* SaleIndexList; // 0x30
+		::System::String* TitleTextKey; // 0x38
 
 		::System::Void _ctor()
 		{

@@ -6,12 +6,12 @@
 namespace MoleMole { class TurnBattleUnitBase; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTURNBASEDQUERYTURNBATTLEUNITS_INVOKE_OFFSET UNITYSDK_OFFSET(0x14665530)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTURNBASEDQUERYTURNBATTLEUNITS__CTOR_OFFSET UNITYSDK_OFFSET(0x146656C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTURNBASEDQUERYTURNBATTLEUNITS_INVOKE_OFFSET UNITYSDK_OFFSET(0x1647D6A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTURNBASEDQUERYTURNBATTLEUNITS__CTOR_OFFSET UNITYSDK_OFFSET(0x1647D8A0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDTurnBasedQueryTurnBattleUnits_TypeDefinitionIndex = 75183;
+	inline static constexpr unsigned int LDTurnBasedQueryTurnBattleUnits_TypeDefinitionIndex = 69184;
 
 	class LDTurnBasedQueryTurnBattleUnits
 	{

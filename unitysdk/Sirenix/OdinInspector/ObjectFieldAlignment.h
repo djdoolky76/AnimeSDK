@@ -3,7 +3,7 @@
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ObjectFieldAlignment_TypeDefinitionIndex = 7406;
+	inline static constexpr unsigned int ObjectFieldAlignment_TypeDefinitionIndex = 7411;
 
 	enum class ObjectFieldAlignment : ::System::Int32
 	{

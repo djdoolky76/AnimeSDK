@@ -5,14 +5,14 @@
 #include "unitysdk/MoleMole/MonoSubZone3D.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_MONOTERRAINSUBZONE3D_CONTAINS_OFFSET UNITYSDK_OFFSET(0x12B82500)
-#define MOLEMOLE_MONOTERRAINSUBZONE3D_HHKHBBNDFIB_OFFSET UNITYSDK_OFFSET(0x12B82740)
-#define MOLEMOLE_MONOTERRAINSUBZONE3D_NLLAKGCDDKB_OFFSET UNITYSDK_OFFSET(0x12B82590)
-#define MOLEMOLE_MONOTERRAINSUBZONE3D__CTOR_OFFSET UNITYSDK_OFFSET(0x12B826E0)
+#define MOLEMOLE_MONOTERRAINSUBZONE3D_CKOOCJKJCCA_OFFSET UNITYSDK_OFFSET(0x1B42B330)
+#define MOLEMOLE_MONOTERRAINSUBZONE3D_CONTAINS_OFFSET UNITYSDK_OFFSET(0x1B42B2A0)
+#define MOLEMOLE_MONOTERRAINSUBZONE3D_GOMOFCKHMKJ_OFFSET UNITYSDK_OFFSET(0x1B42B540)
+#define MOLEMOLE_MONOTERRAINSUBZONE3D__CTOR_OFFSET UNITYSDK_OFFSET(0x1B42B4E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoTerrainSubZone3D_TypeDefinitionIndex = 64429;
+	inline static constexpr unsigned int MonoTerrainSubZone3D_TypeDefinitionIndex = 68373;
 
 	class MonoTerrainSubZone3D : public ::MoleMole::MonoSubZone3D
 	{
@@ -27,19 +27,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINSUBZONE3D__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean Contains(::UnityEngine::Vector3 CKPGOKHECCH)
+		::System::Boolean Contains(::UnityEngine::Vector3 LHCBBLIBCLL)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINSUBZONE3D_CONTAINS_OFFSET))(this, CKPGOKHECCH);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINSUBZONE3D_CONTAINS_OFFSET))(this, LHCBBLIBCLL);
 		}
 
-		::System::Boolean NLLAKGCDDKB()
+		::System::Boolean GOMOFCKHMKJ(::UnityEngine::Vector3 JHCNJMPAMGC)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINSUBZONE3D_NLLAKGCDDKB_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINSUBZONE3D_GOMOFCKHMKJ_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Boolean HHKHBBNDFIB(::UnityEngine::Vector3 MIALFKCCCPI)
+		::System::Boolean CKOOCJKJCCA()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINSUBZONE3D_HHKHBBNDFIB_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINSUBZONE3D_CKOOCJKJCCA_OFFSET))(this);
 		}
 	};
 }

@@ -5,11 +5,11 @@
 class MonoUITableScrollV2;
 namespace NAPScrollView::DataStruct { class IScrollViewAdapter; }
 
-#define NAPSCROLLVIEW_DATASTRUCT_SCROLLVIEWADAPTERFACTORY_CREATE_OFFSET UNITYSDK_OFFSET(0x120F0F00)
+#define NAPSCROLLVIEW_DATASTRUCT_SCROLLVIEWADAPTERFACTORY_CREATE_OFFSET UNITYSDK_OFFSET(0x12E12110)
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int ScrollViewAdapterFactory_TypeDefinitionIndex = 62526;
+	inline static constexpr unsigned int ScrollViewAdapterFactory_TypeDefinitionIndex = 78648;
 
 	class ScrollViewAdapterFactory : public ::System::Object
 	{

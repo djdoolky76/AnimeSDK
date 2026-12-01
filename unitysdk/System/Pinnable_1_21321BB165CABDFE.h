@@ -4,7 +4,7 @@
 
 namespace System
 {
-	inline static constexpr unsigned int Pinnable_1_21321BB165CABDFE_TypeDefinitionIndex = 6575;
+	inline static constexpr unsigned int Pinnable_1_21321BB165CABDFE_TypeDefinitionIndex = 6578;
 
 	template <typename T>
 	class Pinnable_1_21321BB165CABDFE : public ::System::Object

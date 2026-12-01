@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectManager_InternalGroupStateRequest_TypeDefinitionIndex = 66680;
+	inline static constexpr unsigned int ViewObjectManager_InternalGroupStateRequest_TypeDefinitionIndex = 55195;
 
 	struct alignas(8) ViewObjectManager_InternalGroupStateRequest
 	{

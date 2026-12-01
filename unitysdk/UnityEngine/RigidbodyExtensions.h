@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class Rigidbody; }
 
-#define UNITYENGINE_RIGIDBODYEXTENSIONS_HANDLECONSTRAINTS_OFFSET UNITYSDK_OFFSET(0x1C681360)
+#define UNITYENGINE_RIGIDBODYEXTENSIONS_HANDLECONSTRAINTS_OFFSET UNITYSDK_OFFSET(0x2083F070)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RigidbodyExtensions_TypeDefinitionIndex = 92205;
+	inline static constexpr unsigned int RigidbodyExtensions_TypeDefinitionIndex = 53225;
 
 	class RigidbodyExtensions : public ::System::Object
 	{

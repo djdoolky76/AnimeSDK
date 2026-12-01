@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/MarkerTrack.h"
 
-#define UNITYENGINE_TIMELINE_SIGNALTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD901B0)
+#define UNITYENGINE_TIMELINE_SIGNALTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x214D8500)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int SignalTrack_TypeDefinitionIndex = 32461;
+	inline static constexpr unsigned int SignalTrack_TypeDefinitionIndex = 33369;
 
 	class SignalTrack : public ::UnityEngine::Timeline::MarkerTrack
 	{

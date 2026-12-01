@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MKGCHDENMOA;
+class PPBGGEFHEFK;
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UISOCIALCIRCLEMAINTAGWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18262560)
+#define MOLEMOLE_UISOCIALCIRCLEMAINTAGWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9A8F10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleMainTagWidgetController_Data_TypeDefinitionIndex = 55257;
+	inline static constexpr unsigned int UISocialCircleMainTagWidgetController_Data_TypeDefinitionIndex = 78388;
 
 	class UISocialCircleMainTagWidgetController_Data : public ::System::Object
 	{
 	public:
 		::System::Action_1<::System::Object*>* OnClick; // 0x10
-		::MKGCHDENMOA* templateExt; // 0x18
+		::PPBGGEFHEFK* templateExt; // 0x18
 
 		::System::Void _ctor()
 		{

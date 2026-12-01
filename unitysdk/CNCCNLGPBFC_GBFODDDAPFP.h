@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DLALFADNLLJ.h"
+#include "unitysdk/KKKFCGGNJNH.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/LIBGPLPMICJ.h"
+#include "unitysdk/PALLMGMPBEL.h"
+
+class FJDHFOKIAAH;
+class FJIKMLIKGED;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define CNCCNLGPBFC_GBFODDDAPFP_EOLIAFKKCGE_OFFSET UNITYSDK_OFFSET(0x1E819D70)
+#define CNCCNLGPBFC_GBFODDDAPFP_KINJHHCFDBL_OFFSET UNITYSDK_OFFSET(0x1E819C40)
+#define CNCCNLGPBFC_GBFODDDAPFP_ODENODLGFMM_OFFSET UNITYSDK_OFFSET(0x1E819A90)
+#define CNCCNLGPBFC_GBFODDDAPFP_PJKNADKLGGG_OFFSET UNITYSDK_OFFSET(0x1E819B10)
+#define CNCCNLGPBFC_GBFODDDAPFP__CTOR_OFFSET UNITYSDK_OFFSET(0x1E819A80)
+
+inline static constexpr unsigned int CNCCNLGPBFC_GBFODDDAPFP_TypeDefinitionIndex = 97388;
+
+class CNCCNLGPBFC_GBFODDDAPFP : public ::System::Object
+{
+public:
+	::System::Collections::Generic::List_1<::System::Int32>* FAMNJHEJCGK; // 0x10
+	::FJDHFOKIAAH* BPCOEFHKJDL; // 0x18
+	::Il2CppArray<::DLALFADNLLJ>* IKJAAIHNMDF; // 0x20
+	::System::Int32 FCHPBPKCNHO; // 0x28
+	::KKKFCGGNJNH FNCGLCPLDJH; // 0x2C
+	::System::Int32 EEAIDMLFMIM; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CNCCNLGPBFC_GBFODDDAPFP__CTOR_OFFSET))(this);
+	}
+
+	::System::Void ODENODLGFMM(::PALLMGMPBEL FEJGHKDKIIL)
+	{
+		return ((::System::Void(*)(::PVOID, ::PALLMGMPBEL))((::PBYTE)hIl2Cpp + CNCCNLGPBFC_GBFODDDAPFP_ODENODLGFMM_OFFSET))(this, FEJGHKDKIIL);
+	}
+
+	::FJIKMLIKGED* PJKNADKLGGG()
+	{
+		return ((::FJIKMLIKGED*(*)(::PVOID))((::PBYTE)hIl2Cpp + CNCCNLGPBFC_GBFODDDAPFP_PJKNADKLGGG_OFFSET))(this);
+	}
+
+	::FJIKMLIKGED* KINJHHCFDBL()
+	{
+		return ((::FJIKMLIKGED*(*)(::PVOID))((::PBYTE)hIl2Cpp + CNCCNLGPBFC_GBFODDDAPFP_KINJHHCFDBL_OFFSET))(this);
+	}
+
+	::System::Void EOLIAFKKCGE(::LIBGPLPMICJ FEJGHKDKIIL)
+	{
+		return ((::System::Void(*)(::PVOID, ::LIBGPLPMICJ))((::PBYTE)hIl2Cpp + CNCCNLGPBFC_GBFODDDAPFP_EOLIAFKKCGE_OFFSET))(this, FEJGHKDKIIL);
+	}
+};

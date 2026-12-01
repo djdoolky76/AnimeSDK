@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define SIRENIX_ODININSPECTOR_ODINREGISTERATTRIBUTEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB81060)
-#define SIRENIX_ODININSPECTOR_ODINREGISTERATTRIBUTEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB81040)
+#define SIRENIX_ODININSPECTOR_ODINREGISTERATTRIBUTEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212DA770)
+#define SIRENIX_ODININSPECTOR_ODINREGISTERATTRIBUTEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DA750)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int OdinRegisterAttributeAttribute_TypeDefinitionIndex = 7407;
+	inline static constexpr unsigned int OdinRegisterAttributeAttribute_TypeDefinitionIndex = 7412;
 
 	class OdinRegisterAttributeAttribute : public ::System::Attribute
 	{

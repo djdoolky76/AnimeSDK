@@ -5,12 +5,12 @@
 namespace MoleMole { class UIHollowMainPageController; }
 namespace MoleMole { class UIHollowMainPageController_AddHollowPopWindowEvent; }
 
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS220_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17C38800)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS220_0__ONADDHOLLOWPOPWINDOW_B__0_OFFSET UNITYSDK_OFFSET(0x17C38810)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS220_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18814240)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS220_0__ONADDHOLLOWPOPWINDOW_B__0_OFFSET UNITYSDK_OFFSET(0x18814250)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainPageController___c__DisplayClass220_0_TypeDefinitionIndex = 84603;
+	inline static constexpr unsigned int UIHollowMainPageController___c__DisplayClass220_0_TypeDefinitionIndex = 71901;
 
 	class UIHollowMainPageController___c__DisplayClass220_0 : public ::System::Object
 	{

@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int FreezedDictionary_2_TypeDefinitionIndex = 28086;
+	inline static constexpr unsigned int FreezedDictionary_2_TypeDefinitionIndex = 29008;
 
 	template <typename T1, typename T2>
 	class FreezedDictionary_2 : public ::System::Object

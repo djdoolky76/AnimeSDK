@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NAPSCROLLVIEW_DATASTRUCT_EMPTYRUNTIMEMUTATIONSERVICE_SET_ENABLED_OFFSET UNITYSDK_OFFSET(0x13C22340)
-#define NAPSCROLLVIEW_DATASTRUCT_EMPTYRUNTIMEMUTATIONSERVICE__CTOR_OFFSET UNITYSDK_OFFSET(0x13C22350)
+#define NAPSCROLLVIEW_DATASTRUCT_EMPTYRUNTIMEMUTATIONSERVICE_SET_ENABLED_OFFSET UNITYSDK_OFFSET(0x161743A0)
+#define NAPSCROLLVIEW_DATASTRUCT_EMPTYRUNTIMEMUTATIONSERVICE__CTOR_OFFSET UNITYSDK_OFFSET(0x161743B0)
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int EmptyRuntimeMutationService_TypeDefinitionIndex = 72730;
+	inline static constexpr unsigned int EmptyRuntimeMutationService_TypeDefinitionIndex = 94192;
 
 	class EmptyRuntimeMutationService : public ::System::Object
 	{

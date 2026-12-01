@@ -4,20 +4,19 @@
 
 namespace MoleMole::Config { class AnimatorEvent; }
 
-#define MOLEMOLE_CONFIG_ACTIVEDODGEDUMMYENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x18B82DE0)
-#define MOLEMOLE_CONFIG_ACTIVEDODGEDUMMYENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x18B82E60)
+#define MOLEMOLE_CONFIG_ACTIVEDODGEDUMMYENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x18C90F50)
+#define MOLEMOLE_CONFIG_ACTIVEDODGEDUMMYENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x18C90FD0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ActiveDodgeDummyEntry_TypeDefinitionIndex = 93249;
+	inline static constexpr unsigned int ActiveDodgeDummyEntry_TypeDefinitionIndex = 73636;
 
 	class ActiveDodgeDummyEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{
 	public:
-		::System::Boolean EnableDodge; // 0x58
-		::System::Boolean IsOverrideDuration; // 0x59
-		::System::Byte _padding0[0x2];
-		::System::Single OverrideDuration; // 0x5C
+		::System::Single OverrideDuration; // 0x58
+		::System::Boolean EnableDodge; // 0x5C
+		::System::Boolean IsOverrideDuration; // 0x5D
 
 		::System::Void _ctor()
 		{

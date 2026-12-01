@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_XRUpdate_TypeDefinitionIndex = 5563;
+	inline static constexpr unsigned int EarlyUpdate_XRUpdate_TypeDefinitionIndex = 5566;
 
 	struct alignas(4) EarlyUpdate_XRUpdate
 	{

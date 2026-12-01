@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/HollowUseItemOperateType.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_HOLLOWUSEITEMOPERATETYPESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14670E20)
+#define MOLEMOLE_HOLLOWUSEITEMOPERATETYPESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1648C420)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HollowUseItemOperateTypeSettingContext_TypeDefinitionIndex = 56207;
+	inline static constexpr unsigned int HollowUseItemOperateTypeSettingContext_TypeDefinitionIndex = 45240;
 
 	class HollowUseItemOperateTypeSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

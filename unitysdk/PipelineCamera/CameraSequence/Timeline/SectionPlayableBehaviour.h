@@ -6,12 +6,12 @@
 
 namespace PipelineCamera::CameraSequence::Timeline { class SectionClip; }
 
-#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_SECTIONPLAYABLEBEHAVIOUR_ONBEHAVIOURPAUSE_OFFSET UNITYSDK_OFFSET(0x2006FFA0)
-#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_SECTIONPLAYABLEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x2006FFB0)
+#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_SECTIONPLAYABLEBEHAVIOUR_ONBEHAVIOURPAUSE_OFFSET UNITYSDK_OFFSET(0x217ED370)
+#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_SECTIONPLAYABLEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x217ED380)
 
 namespace PipelineCamera::CameraSequence::Timeline
 {
-	inline static constexpr unsigned int SectionPlayableBehaviour_TypeDefinitionIndex = 96108;
+	inline static constexpr unsigned int SectionPlayableBehaviour_TypeDefinitionIndex = 100005;
 
 	class SectionPlayableBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

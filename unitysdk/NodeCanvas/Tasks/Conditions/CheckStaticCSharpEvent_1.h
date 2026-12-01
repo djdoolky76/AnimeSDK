@@ -7,7 +7,7 @@ namespace System { class Type; }
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CheckStaticCSharpEvent_1_TypeDefinitionIndex = 29385;
+	inline static constexpr unsigned int CheckStaticCSharpEvent_1_TypeDefinitionIndex = 30119;
 
 	template <typename T>
 	class CheckStaticCSharpEvent_1 : public ::System::Object

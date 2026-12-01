@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_CONFIG_CONFIGSHADERCUSTOMFOGMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6D7250)
+#define MOLEMOLE_CONFIG_CONFIGSHADERCUSTOMFOGMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA4D1F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigShaderCustomFogMap_TypeDefinitionIndex = 41214;
+	inline static constexpr unsigned int ConfigShaderCustomFogMap_TypeDefinitionIndex = 58461;
 
 	class ConfigShaderCustomFogMap
 	{

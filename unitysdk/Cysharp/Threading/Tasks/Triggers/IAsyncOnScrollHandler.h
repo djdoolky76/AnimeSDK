@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnScrollHandler_TypeDefinitionIndex = 31531;
+	inline static constexpr unsigned int IAsyncOnScrollHandler_TypeDefinitionIndex = 32439;
 
 	class IAsyncOnScrollHandler
 	{

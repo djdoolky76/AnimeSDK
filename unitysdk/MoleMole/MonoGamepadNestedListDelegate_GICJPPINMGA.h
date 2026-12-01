@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/MonoGamepadNestedListDelegate_GICJPPINMGA_IFOHGFECLOO.h"
+#include "unitysdk/MoleMole/MonoGamepadNestedListDelegate_LPIOEMEMPNB.h"
+#include "unitysdk/System/Nullable_1.h"
+
+#define MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_GICJPPINMGA_BLJKAGMFCKG_OFFSET UNITYSDK_OFFSET(0x18CEE6F0)
+#define MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_GICJPPINMGA_EDEGAGPLPDG_OFFSET UNITYSDK_OFFSET(0x18CEE790)
+#define MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_GICJPPINMGA_HDOCEHGEKHK_OFFSET UNITYSDK_OFFSET(0x18CEE550)
+#define MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_GICJPPINMGA_NEBAEDLNIJI_OFFSET UNITYSDK_OFFSET(0x18CEE830)
+#define MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_GICJPPINMGA__CTOR_OFFSET UNITYSDK_OFFSET(0x18CEE820)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int MonoGamepadNestedListDelegate_GICJPPINMGA_TypeDefinitionIndex = 91253;
+
+	class MonoGamepadNestedListDelegate_GICJPPINMGA : public ::MoleMole::MonoGamepadNestedListDelegate_LPIOEMEMPNB
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_GICJPPINMGA__CTOR_OFFSET))(this);
+		}
+
+		::System::Nullable_1<::System::Boolean> HDOCEHGEKHK()
+		{
+			return ((::System::Nullable_1<::System::Boolean>(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_GICJPPINMGA_HDOCEHGEKHK_OFFSET))(this);
+		}
+
+		::System::Void BLJKAGMFCKG()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_GICJPPINMGA_BLJKAGMFCKG_OFFSET))(this);
+		}
+
+		::System::Void EDEGAGPLPDG(::MoleMole::MonoGamepadNestedListDelegate_GICJPPINMGA_IFOHGFECLOO HNKPIJBBEMN)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadNestedListDelegate_GICJPPINMGA_IFOHGFECLOO))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_GICJPPINMGA_EDEGAGPLPDG_OFFSET))(this, HNKPIJBBEMN);
+		}
+
+		::MoleMole::MonoGamepadNestedListDelegate_GICJPPINMGA_IFOHGFECLOO NEBAEDLNIJI()
+		{
+			return ((::MoleMole::MonoGamepadNestedListDelegate_GICJPPINMGA_IFOHGFECLOO(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_GICJPPINMGA_NEBAEDLNIJI_OFFSET))(this);
+		}
+	};
+}

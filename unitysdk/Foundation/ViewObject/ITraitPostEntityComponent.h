@@ -3,7 +3,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ITraitPostEntityComponent_TypeDefinitionIndex = 52625;
+	inline static constexpr unsigned int ITraitPostEntityComponent_TypeDefinitionIndex = 70077;
 
 	class ITraitPostEntityComponent
 	{

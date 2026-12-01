@@ -6,7 +6,7 @@ namespace System { class Action; }
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int AotHelper___c__3_2_TypeDefinitionIndex = 7043;
+	inline static constexpr unsigned int AotHelper___c__3_2_TypeDefinitionIndex = 7048;
 
 	template <typename T1, typename T2>
 	class AotHelper___c__3_2 : public ::System::Object

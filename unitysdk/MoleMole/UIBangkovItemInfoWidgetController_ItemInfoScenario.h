@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovItemInfoWidgetController_ItemInfoScenario_TypeDefinitionIndex = 69219;
+	inline static constexpr unsigned int UIBangkovItemInfoWidgetController_ItemInfoScenario_TypeDefinitionIndex = 47878;
 
 	enum class UIBangkovItemInfoWidgetController_ItemInfoScenario : ::System::Int32
 	{
-		InGame = 0,
-		OutGame = 1,
 		OnlyInfo = 2,
+		OutGame = 1,
+		InGame = 0,
 	};
 }

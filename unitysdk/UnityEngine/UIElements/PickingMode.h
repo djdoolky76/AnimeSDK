@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int PickingMode_TypeDefinitionIndex = 27494;
+	inline static constexpr unsigned int PickingMode_TypeDefinitionIndex = 28388;
 
 	enum class PickingMode : ::System::Int32
 	{

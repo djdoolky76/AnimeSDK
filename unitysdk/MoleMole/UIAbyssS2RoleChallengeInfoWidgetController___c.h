@@ -2,28 +2,28 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BKPEEBMCNPD;
-class HGAJKHIMKJP;
+class JJGJADPMBOD;
+class LLCDNGJDBDO;
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIABYSSS2ROLECHALLENGEINFOWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13F33880)
-#define MOLEMOLE_UIABYSSS2ROLECHALLENGEINFOWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13F338C0)
-#define MOLEMOLE_UIABYSSS2ROLECHALLENGEINFOWIDGETCONTROLLER___C__ONBUILDBTNCLICK_B__6_0_OFFSET UNITYSDK_OFFSET(0x13F338D0)
+#define MOLEMOLE_UIABYSSS2ROLECHALLENGEINFOWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C49AE40)
+#define MOLEMOLE_UIABYSSS2ROLECHALLENGEINFOWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1C49AE80)
+#define MOLEMOLE_UIABYSSS2ROLECHALLENGEINFOWIDGETCONTROLLER___C__ONBUILDBTNCLICK_B__6_0_OFFSET UNITYSDK_OFFSET(0x1C49AE90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2RoleChallengeInfoWidgetController___c_TypeDefinitionIndex = 60251;
+	inline static constexpr unsigned int UIAbyssS2RoleChallengeInfoWidgetController___c_TypeDefinitionIndex = 83509;
 
 	class UIAbyssS2RoleChallengeInfoWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIAbyssS2RoleChallengeInfoWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4AA90);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIAbyssS2RoleChallengeInfoWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49A00);
 		}
-		static ::System::Func_2<::BKPEEBMCNPD*, ::HGAJKHIMKJP*>** StaticGet___9__6_0()
+		static ::System::Func_2<::JJGJADPMBOD*, ::LLCDNGJDBDO*>** StaticGet___9__6_0()
 		{
-			return (::System::Func_2<::BKPEEBMCNPD*, ::HGAJKHIMKJP*>**)Il2CppClass::FromTypeDefinitionIndex(UIAbyssS2RoleChallengeInfoWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4AA98);
+			return (::System::Func_2<::JJGJADPMBOD*, ::LLCDNGJDBDO*>**)Il2CppClass::FromTypeDefinitionIndex(UIAbyssS2RoleChallengeInfoWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49A08);
 		}
 
 		static ::System::Void _cctor()
@@ -36,9 +36,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSS2ROLECHALLENGEINFOWIDGETCONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::HGAJKHIMKJP* _OnBuildBtnClick_b__6_0(::BKPEEBMCNPD* x)
+		::LLCDNGJDBDO* _OnBuildBtnClick_b__6_0(::JJGJADPMBOD* x)
 		{
-			return ((::HGAJKHIMKJP*(*)(::PVOID, ::BKPEEBMCNPD*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSS2ROLECHALLENGEINFOWIDGETCONTROLLER___C__ONBUILDBTNCLICK_B__6_0_OFFSET))(this, x);
+			return ((::LLCDNGJDBDO*(*)(::PVOID, ::JJGJADPMBOD*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSS2ROLECHALLENGEINFOWIDGETCONTROLLER___C__ONBUILDBTNCLICK_B__6_0_OFFSET))(this, x);
 		}
 	};
 }

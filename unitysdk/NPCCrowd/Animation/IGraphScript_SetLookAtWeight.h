@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int IGraphScript_SetLookAtWeight_TypeDefinitionIndex = 52528;
+	inline static constexpr unsigned int IGraphScript_SetLookAtWeight_TypeDefinitionIndex = 51641;
 
 	class IGraphScript_SetLookAtWeight
 	{

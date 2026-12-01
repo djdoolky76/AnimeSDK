@@ -7,20 +7,20 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_CONFIG_CAMERACHANGEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x19B113B0)
+#define MOLEMOLE_CONFIG_CAMERACHANGEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x13334CD0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CameraChangeAttribute_TypeDefinitionIndex = 91199;
+	inline static constexpr unsigned int CameraChangeAttribute_TypeDefinitionIndex = 49874;
 
 	class CameraChangeAttribute : public ::System::Object
 	{
 	public:
-		::UnityEngine::AnimationCurve* curve; // 0x10
-		::UnityEngine::GameObject* target_go; // 0x18
+		::UnityEngine::GameObject* target_go; // 0x10
+		::UnityEngine::AnimationCurve* curve; // 0x18
 		::UnityEngine::Vector3 target_pos; // 0x20
-		::UnityEngine::Vector3 offset; // 0x2C
-		::MoleMole::Config::CameraTargetType TargetType; // 0x38
+		::MoleMole::Config::CameraTargetType TargetType; // 0x2C
+		::UnityEngine::Vector3 offset; // 0x30
 
 		::System::Void _ctor()
 		{

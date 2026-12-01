@@ -7,9 +7,9 @@
 class ParticleBaseDataType;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PARTICLESDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D440790)
+#define PARTICLESDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E457B60)
 
-inline static constexpr unsigned int ParticlesData_TypeDefinitionIndex = 26687;
+inline static constexpr unsigned int ParticlesData_TypeDefinitionIndex = 27715;
 
 class ParticlesData : public ::System::Object
 {

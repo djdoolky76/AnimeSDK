@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SurfVehicleExtraEffectFlags_TypeDefinitionIndex = 84336;
+	inline static constexpr unsigned int SurfVehicleExtraEffectFlags_TypeDefinitionIndex = 89502;
 
 	enum class SurfVehicleExtraEffectFlags : ::System::Int32
 	{
-		BuffProlong = 2,
 		DebuffImmune = 1,
+		BuffProlong = 2,
 		None = 0,
 	};
 }

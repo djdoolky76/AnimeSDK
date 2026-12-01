@@ -8,7 +8,7 @@ namespace System { class String; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadOperation_1_TypeDefinitionIndex = 8225;
+	inline static constexpr unsigned int AssetLoadOperation_1_TypeDefinitionIndex = 7974;
 
 	template <typename T>
 	class AssetLoadOperation_1 : public ::System::Object

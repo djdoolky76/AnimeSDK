@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CJIEIHEDMME;
-class OJDJMBBAIKJ;
+class CMHHGGAFNNK;
+class EHKAKHCIPKA;
 
-#define MOLEMOLE_UIACTIVITYCOMPTASKOVACONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A75AAF0)
+#define MOLEMOLE_UIACTIVITYCOMPTASKOVACONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D973260)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityCompTaskOvaContext_TypeDefinitionIndex = 61609;
+	inline static constexpr unsigned int UIActivityCompTaskOvaContext_TypeDefinitionIndex = 94145;
 
 	class UIActivityCompTaskOvaContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::OJDJMBBAIKJ* ovaTaskHandler; // 0x28
-		::CJIEIHEDMME* activityData; // 0x30
+		::EHKAKHCIPKA* activityData; // 0x28
+		::CMHHGGAFNNK* ovaTaskHandler; // 0x30
 
 		::System::Void _ctor()
 		{

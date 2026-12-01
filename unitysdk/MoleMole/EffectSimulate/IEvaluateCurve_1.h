@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DOKAEIFDNED.h"
+#include "unitysdk/JBHEMDEMOBO.h"
 #include "unitysdk/MoleMole/EffectSimulate/IEvaluateCurve.h"
-#include "unitysdk/MoleMole/EffectSimulate/IEvaluateCurve_PJMIAACBBLO.h"
+#include "unitysdk/MoleMole/EffectSimulate/IEvaluateCurve_HGPEFKCMAPP.h"
 
 namespace MoleMole::EffectSimulate { template <typename T> class IEvaluateCurve_1; }
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int IEvaluateCurve_1_TypeDefinitionIndex = 87968;
+	inline static constexpr unsigned int IEvaluateCurve_1_TypeDefinitionIndex = 63998;
 
 	template <typename T>
 	class IEvaluateCurve_1 : public ::MoleMole::EffectSimulate::IEvaluateCurve
@@ -18,8 +18,8 @@ namespace MoleMole::EffectSimulate
 		{
 			return (T*)Il2CppClass::FromTypeDefinitionIndex(IEvaluateCurve_1_TypeDefinitionIndex)->GetStaticField(0x0);
 		}
-		::DOKAEIFDNED blendMode; // 0x0
-		::MoleMole::EffectSimulate::IEvaluateCurve_PJMIAACBBLO fadeOutCurveStrategy; // 0x0
+		::JBHEMDEMOBO blendMode; // 0x0
+		::MoleMole::EffectSimulate::IEvaluateCurve_HGPEFKCMAPP fadeOutCurveStrategy; // 0x0
 		::System::Boolean forceNoLerpWhenEnterFadeOut; // 0x0
 		::MoleMole::EffectSimulate::IEvaluateCurve_1<T>* m_stPre; // 0x0
 		::MoleMole::EffectSimulate::IEvaluateCurve_1<T>* m_stNext; // 0x0

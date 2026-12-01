@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int LoginMethod_TypeDefinitionIndex = 19758;
+	inline static constexpr unsigned int LoginMethod_TypeDefinitionIndex = 20334;
 
 	enum class LoginMethod : ::System::Int32
 	{

@@ -6,25 +6,26 @@
 
 namespace UnityEngine { class AnimationClip; }
 
-#define NPCCROWD_ANIMATION_ANIMATIONSTATE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x11F9D6D0)
-#define NPCCROWD_ANIMATION_ANIMATIONSTATE_GETTIME_OFFSET UNITYSDK_OFFSET(0x11F9D630)
-#define NPCCROWD_ANIMATION_ANIMATIONSTATE_SETTARGETWEIGHT_OFFSET UNITYSDK_OFFSET(0x11F9D400)
-#define NPCCROWD_ANIMATION_ANIMATIONSTATE_SETTIME_OFFSET UNITYSDK_OFFSET(0x11F9D570)
-#define NPCCROWD_ANIMATION_ANIMATIONSTATE_UPDATE_OFFSET UNITYSDK_OFFSET(0x11F9D4A0)
-#define NPCCROWD_ANIMATION_ANIMATIONSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x11F9D3C0)
+#define NPCCROWD_ANIMATION_ANIMATIONSTATE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x128EA380)
+#define NPCCROWD_ANIMATION_ANIMATIONSTATE_GETTIME_OFFSET UNITYSDK_OFFSET(0x128EA2E0)
+#define NPCCROWD_ANIMATION_ANIMATIONSTATE_SETTARGETWEIGHT_OFFSET UNITYSDK_OFFSET(0x128EA0B0)
+#define NPCCROWD_ANIMATION_ANIMATIONSTATE_SETTIME_OFFSET UNITYSDK_OFFSET(0x128EA220)
+#define NPCCROWD_ANIMATION_ANIMATIONSTATE_UPDATE_OFFSET UNITYSDK_OFFSET(0x128EA150)
+#define NPCCROWD_ANIMATION_ANIMATIONSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x128EA070)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationState_TypeDefinitionIndex = 88577;
+	inline static constexpr unsigned int AnimationState_TypeDefinitionIndex = 55447;
 
 	class AnimationState : public ::System::Object
 	{
 	public:
-		::UnityEngine::Playables::PlayableGraph graph; // 0x10
-		::UnityEngine::Playables::Playable playable; // 0x20
-		::System::Single fadeSpeed; // 0x30
-		::System::Single targetWeight; // 0x34
-		::System::Single weight; // 0x38
+		::UnityEngine::Playables::Playable playable; // 0x10
+		::System::Single fadeSpeed; // 0x20
+		::System::Single targetWeight; // 0x24
+		::System::Single weight; // 0x28
+		::System::Byte _padding0[0x4];
+		::UnityEngine::Playables::PlayableGraph graph; // 0x30
 
 		::System::Void _ctor(::UnityEngine::Playables::PlayableGraph graph, ::UnityEngine::AnimationClip* clip)
 		{

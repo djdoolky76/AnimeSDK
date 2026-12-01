@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UITitleSelectDialogPopWindowController; }
 
-#define MOLEMOLE_UITITLESELECTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x188E41F0)
-#define MOLEMOLE_UITITLESELECTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__SWITCHUSINGRECOMMENDBTNSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x188E79B0)
+#define MOLEMOLE_UITITLESELECTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x171B71C0)
+#define MOLEMOLE_UITITLESELECTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__SWITCHUSINGRECOMMENDBTNSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x171BAB90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITitleSelectDialogPopWindowController___c__DisplayClass20_0_TypeDefinitionIndex = 79087;
+	inline static constexpr unsigned int UITitleSelectDialogPopWindowController___c__DisplayClass20_0_TypeDefinitionIndex = 74713;
 
 	class UITitleSelectDialogPopWindowController___c__DisplayClass20_0 : public ::System::Object
 	{

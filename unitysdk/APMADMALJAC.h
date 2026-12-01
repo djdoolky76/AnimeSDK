@@ -1,0 +1,170 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DLFBAGHOPGE.h"
+#include "unitysdk/AJLCDOCAEBP.h"
+#include "unitysdk/FFMENOHDHLE.h"
+
+class DMGNHBPLJBO;
+class GIGOCLAKDMF;
+class JGBLDDBEOBC;
+class KJMICOIAAND;
+class LHGFAMEAMLA;
+namespace System { class Object; }
+namespace System { class String; }
+template <typename T> class GNLPHIKEIML_1;
+template <typename T> class NPJKFCGGJMO_1;
+
+#define APMADMALJAC_ADPEMCFCJCO_OFFSET UNITYSDK_OFFSET(0xE443150)
+#define APMADMALJAC_BLCGJEODCKJ_1_OFFSET UNITYSDK_OFFSET(0xE442C70)
+#define APMADMALJAC_BLCGJEODCKJ_OFFSET UNITYSDK_OFFSET(0xE442BE0)
+#define APMADMALJAC_CBBPNIDAHEP_OFFSET UNITYSDK_OFFSET(0xE442B20)
+#define APMADMALJAC_CEPAOGEELIO_OFFSET UNITYSDK_OFFSET(0xE442ED0)
+#define APMADMALJAC_DCLLNLJGPHM_OFFSET UNITYSDK_OFFSET(0xE442720)
+#define APMADMALJAC_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0xE4426B0)
+#define APMADMALJAC_EQUALS_1_OFFSET UNITYSDK_OFFSET(0xE442960)
+#define APMADMALJAC_EQUALS_OFFSET UNITYSDK_OFFSET(0xE4428B0)
+#define APMADMALJAC_FIELECDBCPJ_OFFSET UNITYSDK_OFFSET(0xE442CA0)
+#define APMADMALJAC_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xE4429D0)
+#define APMADMALJAC_GJAAJMCLLDH_OFFSET UNITYSDK_OFFSET(0xE442D40)
+#define APMADMALJAC_INLFFMJIKHP_OFFSET UNITYSDK_OFFSET(0xE442650)
+#define APMADMALJAC_JHCNDBAICCL_OFFSET UNITYSDK_OFFSET(0xE443020)
+#define APMADMALJAC_JPKJBCBPBCH_OFFSET UNITYSDK_OFFSET(0xE442640)
+#define APMADMALJAC_METHOD_22_OFFSET UNITYSDK_OFFSET(0xE443160)
+#define APMADMALJAC_MJDFHICMDMG_OFFSET UNITYSDK_OFFSET(0xE442B50)
+#define APMADMALJAC_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0xE442E30)
+#define APMADMALJAC_ONGDOJLHKJC_OFFSET UNITYSDK_OFFSET(0xE4430C0)
+#define APMADMALJAC_PCACIGABLPF_OFFSET UNITYSDK_OFFSET(0xE442DD0)
+#define APMADMALJAC_TOSTRING_OFFSET UNITYSDK_OFFSET(0xE442AA0)
+#define APMADMALJAC__CCTOR_OFFSET UNITYSDK_OFFSET(0xE442F10)
+#define APMADMALJAC__CTOR_OFFSET UNITYSDK_OFFSET(0xE442660)
+
+inline static constexpr unsigned int APMADMALJAC_TypeDefinitionIndex = 23101;
+
+class APMADMALJAC : public ::DLFBAGHOPGE
+{
+public:
+	static ::NPJKFCGGJMO_1<::KJMICOIAAND*>** StaticGet_HBOLKDOHLOF()
+	{
+		return (::NPJKFCGGJMO_1<::KJMICOIAAND*>**)Il2CppClass::FromTypeDefinitionIndex(APMADMALJAC_TypeDefinitionIndex)->GetStaticField(0x18200);
+	}
+	static ::JGBLDDBEOBC** StaticGet_AOMOCJBBICJ()
+	{
+		return (::JGBLDDBEOBC**)Il2CppClass::FromTypeDefinitionIndex(APMADMALJAC_TypeDefinitionIndex)->GetStaticField(0x18208);
+	}
+	::GNLPHIKEIML_1<::KJMICOIAAND*>* OCPJJLFBDGK; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + APMADMALJAC__CCTOR_OFFSET))();
+	}
+
+	::System::UInt16 JPKJBCBPBCH()
+	{
+		return ((::System::UInt16(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_JPKJBCBPBCH_OFFSET))(this);
+	}
+
+	::GIGOCLAKDMF* INLFFMJIKHP()
+	{
+		return ((::GIGOCLAKDMF*(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_INLFFMJIKHP_OFFSET))(this);
+	}
+
+	::APMADMALJAC* DFKGBHLNJNB()
+	{
+		return ((::APMADMALJAC*(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_DFKGBHLNJNB_OFFSET))(this);
+	}
+
+	::System::Boolean Equals(::System::Object* AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + APMADMALJAC_EQUALS_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Boolean Equals_1(::APMADMALJAC* AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::APMADMALJAC*))((::PBYTE)hIl2Cpp + APMADMALJAC_EQUALS_1_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Int32 GetHashCode()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_GETHASHCODE_OFFSET))(this);
+	}
+
+	::System::String* ToString()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_TOSTRING_OFFSET))(this);
+	}
+
+	::System::Void CBBPNIDAHEP(::DMGNHBPLJBO* KFDENPFLIEI)
+	{
+		return ((::System::Void(*)(::PVOID, ::DMGNHBPLJBO*))((::PBYTE)hIl2Cpp + APMADMALJAC_CBBPNIDAHEP_OFFSET))(this, KFDENPFLIEI);
+	}
+
+	::System::Int32 MJDFHICMDMG()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_MJDFHICMDMG_OFFSET))(this);
+	}
+
+	::System::Void BLCGJEODCKJ(::APMADMALJAC* AKKLNKEOECJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::APMADMALJAC*))((::PBYTE)hIl2Cpp + APMADMALJAC_BLCGJEODCKJ_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Void BLCGJEODCKJ_1(::LHGFAMEAMLA* DNDEDPBHDOD)
+	{
+		return ((::System::Void(*)(::PVOID, ::LHGFAMEAMLA*))((::PBYTE)hIl2Cpp + APMADMALJAC_BLCGJEODCKJ_1_OFFSET))(this, DNDEDPBHDOD);
+	}
+
+	::System::Void FIELECDBCPJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_FIELECDBCPJ_OFFSET))(this);
+	}
+
+	::System::Void GJAAJMCLLDH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_GJAAJMCLLDH_OFFSET))(this);
+	}
+
+	::System::Void PCACIGABLPF(::System::Boolean HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + APMADMALJAC_PCACIGABLPF_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void OCBKAGJIFII()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_OCBKAGJIFII_OFFSET))(this);
+	}
+
+	::System::Void CEPAOGEELIO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_CEPAOGEELIO_OFFSET))(this);
+	}
+
+	::System::Void DCLLNLJGPHM(::APMADMALJAC* AKKLNKEOECJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::APMADMALJAC*))((::PBYTE)hIl2Cpp + APMADMALJAC_DCLLNLJGPHM_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Void JHCNDBAICCL(::FFMENOHDHLE& DNDEDPBHDOD)
+	{
+		return ((::System::Void(*)(::PVOID, ::FFMENOHDHLE&))((::PBYTE)hIl2Cpp + APMADMALJAC_JHCNDBAICCL_OFFSET))(this, DNDEDPBHDOD);
+	}
+
+	::System::Void ONGDOJLHKJC(::AJLCDOCAEBP& KFDENPFLIEI)
+	{
+		return ((::System::Void(*)(::PVOID, ::AJLCDOCAEBP&))((::PBYTE)hIl2Cpp + APMADMALJAC_ONGDOJLHKJC_OFFSET))(this, KFDENPFLIEI);
+	}
+
+	::GNLPHIKEIML_1<::KJMICOIAAND*>* ADPEMCFCJCO()
+	{
+		return ((::GNLPHIKEIML_1<::KJMICOIAAND*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + APMADMALJAC_ADPEMCFCJCO_OFFSET))(this);
+	}
+
+	static ::APMADMALJAC* Method_22()
+	{
+		return ((::APMADMALJAC*(*)())((::PBYTE)hIl2Cpp + APMADMALJAC_METHOD_22_OFFSET))();
+	}
+};

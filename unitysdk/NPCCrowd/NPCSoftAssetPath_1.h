@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSoftAssetPath_1_TypeDefinitionIndex = 52607;
+	inline static constexpr unsigned int NPCSoftAssetPath_1_TypeDefinitionIndex = 63376;
 
 	template <typename T>
 	class NPCSoftAssetPath_1 : public ::System::Object

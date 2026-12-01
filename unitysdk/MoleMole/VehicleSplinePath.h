@@ -4,11 +4,11 @@
 
 namespace MoleMole { class VehicleSplineSegment; }
 
-#define MOLEMOLE_VEHICLESPLINEPATH__CTOR_OFFSET UNITYSDK_OFFSET(0xEB37B40)
+#define MOLEMOLE_VEHICLESPLINEPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x10D25960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int VehicleSplinePath_TypeDefinitionIndex = 89652;
+	inline static constexpr unsigned int VehicleSplinePath_TypeDefinitionIndex = 50984;
 
 	class VehicleSplinePath : public ::UnityEngine::MonoBehaviour
 	{

@@ -6,12 +6,12 @@
 #include "unitysdk/Foundation/FixedArray1_1.h"
 #include "unitysdk/Foundation/NativeTempMemoryBuilder3.h"
 
-#define FOUNDATION_NATIVETEMPMEMORYBUILDER2_REQUESTINTERNAL_OFFSET UNITYSDK_OFFSET(0x9A6800)
-#define FOUNDATION_NATIVETEMPMEMORYBUILDER2__CTOR_OFFSET UNITYSDK_OFFSET(0x9A6740)
+#define FOUNDATION_NATIVETEMPMEMORYBUILDER2_REQUESTINTERNAL_OFFSET UNITYSDK_OFFSET(0xA2C450)
+#define FOUNDATION_NATIVETEMPMEMORYBUILDER2__CTOR_OFFSET UNITYSDK_OFFSET(0xA2C390)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NativeTempMemoryBuilder2_TypeDefinitionIndex = 8730;
+	inline static constexpr unsigned int NativeTempMemoryBuilder2_TypeDefinitionIndex = 9014;
 
 	struct alignas(8) NativeTempMemoryBuilder2
 	{

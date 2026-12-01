@@ -6,12 +6,12 @@
 namespace MoleMole::Config { class ConfigMonsterAlertTrait; }
 namespace System { class String; }
 
-#define MOLEMOLE_BATTLE_MONSTERALERTINITPARAMS__CTOR_1_OFFSET UNITYSDK_OFFSET(0x6FF7F0)
-#define MOLEMOLE_BATTLE_MONSTERALERTINITPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x6FF780)
+#define MOLEMOLE_BATTLE_MONSTERALERTINITPARAMS__CTOR_1_OFFSET UNITYSDK_OFFSET(0x7A6900)
+#define MOLEMOLE_BATTLE_MONSTERALERTINITPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x7A6890)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int MonsterAlertInitParams_TypeDefinitionIndex = 89295;
+	inline static constexpr unsigned int MonsterAlertInitParams_TypeDefinitionIndex = 41573;
 
 	struct alignas(8) MonsterAlertInitParams
 	{

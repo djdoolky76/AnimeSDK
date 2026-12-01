@@ -4,24 +4,24 @@
 
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIDAILYQUESTDOUBLEWEEKBINGOROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1800B710)
-#define MOLEMOLE_UIDAILYQUESTDOUBLEWEEKBINGOROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1800B750)
-#define MOLEMOLE_UIDAILYQUESTDOUBLEWEEKBINGOROWWIDGETCONTROLLER___C__INITVIEW_B__6_0_OFFSET UNITYSDK_OFFSET(0x1800B760)
+#define MOLEMOLE_UIDAILYQUESTDOUBLEWEEKBINGOROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A9FA0F0)
+#define MOLEMOLE_UIDAILYQUESTDOUBLEWEEKBINGOROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A9FA130)
+#define MOLEMOLE_UIDAILYQUESTDOUBLEWEEKBINGOROWWIDGETCONTROLLER___C__INITVIEW_B__6_0_OFFSET UNITYSDK_OFFSET(0x1A9FA140)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDailyQuestDoubleWeekBingoRowWidgetController___c_TypeDefinitionIndex = 39667;
+	inline static constexpr unsigned int UIDailyQuestDoubleWeekBingoRowWidgetController___c_TypeDefinitionIndex = 66835;
 
 	class UIDailyQuestDoubleWeekBingoRowWidgetController___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIDailyQuestDoubleWeekBingoRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x48980);
-		}
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__6_0()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIDailyQuestDoubleWeekBingoRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x48988);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIDailyQuestDoubleWeekBingoRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x471C0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIDailyQuestDoubleWeekBingoRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x471C8);
 		}
 
 		static ::System::Void _cctor()

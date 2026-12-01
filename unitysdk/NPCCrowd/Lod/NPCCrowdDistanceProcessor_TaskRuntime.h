@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int NPCCrowdDistanceProcessor_TaskRuntime_TypeDefinitionIndex = 77009;
+	inline static constexpr unsigned int NPCCrowdDistanceProcessor_TaskRuntime_TypeDefinitionIndex = 67935;
 
 	struct alignas(4) NPCCrowdDistanceProcessor_TaskRuntime
 	{

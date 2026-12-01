@@ -4,7 +4,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineClearShot_Pair_TypeDefinitionIndex = 34197;
+	inline static constexpr unsigned int CinemachineClearShot_Pair_TypeDefinitionIndex = 35105;
 
 	struct alignas(4) CinemachineClearShot_Pair
 	{

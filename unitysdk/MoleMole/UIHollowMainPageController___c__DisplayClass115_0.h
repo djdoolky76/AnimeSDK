@@ -2,28 +2,28 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class PNJDGHBEMLK;
+class FNCAJPKKGHO;
 namespace MoleMole { class UIHollowMainPageController; }
 namespace MoleMole::Config { class ConfigChessboardPlayStartPerform; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS115_0__CTOR_OFFSET UNITYSDK_OFFSET(0x178647E0)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS115_0__SHOWSTARTPERFORMANCE_B__0_OFFSET UNITYSDK_OFFSET(0x178647F0)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS115_0__SHOWSTARTPERFORMANCE_B__2_OFFSET UNITYSDK_OFFSET(0x17864A70)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS115_0__SHOWSTARTPERFORMANCE_B__3_OFFSET UNITYSDK_OFFSET(0x17864A20)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS115_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170D7D80)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS115_0__SHOWSTARTPERFORMANCE_B__0_OFFSET UNITYSDK_OFFSET(0x170D7D90)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS115_0__SHOWSTARTPERFORMANCE_B__2_OFFSET UNITYSDK_OFFSET(0x170D8010)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS115_0__SHOWSTARTPERFORMANCE_B__3_OFFSET UNITYSDK_OFFSET(0x170D7FC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainPageController___c__DisplayClass115_0_TypeDefinitionIndex = 84637;
+	inline static constexpr unsigned int UIHollowMainPageController___c__DisplayClass115_0_TypeDefinitionIndex = 71921;
 
 	class UIHollowMainPageController___c__DisplayClass115_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::Config::ConfigChessboardPlayStartPerform* config; // 0x10
-		::System::Action* endCB; // 0x18
-		::System::Action* __9__3; // 0x20
-		::PNJDGHBEMLK* pieceCtrl; // 0x28
-		::MoleMole::UIHollowMainPageController* __4__this; // 0x30
+		::MoleMole::UIHollowMainPageController* __4__this; // 0x18
+		::System::Action* endCB; // 0x20
+		::FNCAJPKKGHO* pieceCtrl; // 0x28
+		::System::Action* __9__3; // 0x30
 
 		::System::Void _ctor()
 		{

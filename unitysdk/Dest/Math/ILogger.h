@@ -3,7 +3,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int ILogger_TypeDefinitionIndex = 34967;
+	inline static constexpr unsigned int ILogger_TypeDefinitionIndex = 35875;
 
 	class ILogger
 	{

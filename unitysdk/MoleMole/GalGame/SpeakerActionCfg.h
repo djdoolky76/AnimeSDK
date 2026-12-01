@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_SPEAKERACTIONCFG_USESUBID_OFFSET UNITYSDK_OFFSET(0x1357E1A0)
-#define MOLEMOLE_GALGAME_SPEAKERACTIONCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x1357E210)
+#define MOLEMOLE_GALGAME_SPEAKERACTIONCFG_USESUBID_OFFSET UNITYSDK_OFFSET(0x15101290)
+#define MOLEMOLE_GALGAME_SPEAKERACTIONCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x15101300)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int SpeakerActionCfg_TypeDefinitionIndex = 62984;
+	inline static constexpr unsigned int SpeakerActionCfg_TypeDefinitionIndex = 65422;
 
 	class SpeakerActionCfg : public ::System::Object
 	{

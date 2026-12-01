@@ -3,12 +3,12 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int ETextFontBrushOption_TypeDefinitionIndex = 52404;
+	inline static constexpr unsigned int ETextFontBrushOption_TypeDefinitionIndex = 83804;
 
 	enum class ETextFontBrushOption : ::System::Int32
 	{
-		ForceOff = 2,
 		ForceOn = 1,
 		ByConfig = 0,
+		ForceOff = 2,
 	};
 }

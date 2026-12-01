@@ -3,7 +3,6 @@
 #include "unitysdk/NPCCrowd/Ability/VirtualProxy_StateTreeCrowdTaskBase.h"
 #include "unitysdk/StateTreeCore/StateTreeRunStatus.h"
 #include "unitysdk/StateTreeCore/StateTreeExecutionContext.h"
-#include "unitysdk/StateTreeCore/StateTreeTransitionResult.h"
 #include "unitysdk/UnrealTypes/FReadOnlyStructView.h"
 #include "unitysdk/UnrealTypes/FStructView.h"
 #include "unitysdk/UnrealTypes/TObjectHandle_1.h"
@@ -11,15 +10,14 @@
 namespace StateTreeCore { class StateTreeLinker; }
 namespace UnrealTypes { class Struct; }
 
-#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK_EXITSTATE_OFFSET UNITYSDK_OFFSET(0xFD249C0)
-#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK_GETINSTANCEDATATYPE_OFFSET UNITYSDK_OFFSET(0xFD24960)
-#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK_LINK_OFFSET UNITYSDK_OFFSET(0xFD248F0)
-#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK_TICK_OFFSET UNITYSDK_OFFSET(0xFD24A30)
-#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK__CTOR_OFFSET UNITYSDK_OFFSET(0xFD24AB0)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK_GETINSTANCEDATATYPE_OFFSET UNITYSDK_OFFSET(0x12036080)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK_LINK_OFFSET UNITYSDK_OFFSET(0x12036010)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK_TICK_OFFSET UNITYSDK_OFFSET(0x120360E0)
+#define NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK__CTOR_OFFSET UNITYSDK_OFFSET(0x12036160)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int VirtualProxy_WaitingSlotUseTask_TypeDefinitionIndex = 62595;
+	inline static constexpr unsigned int VirtualProxy_WaitingSlotUseTask_TypeDefinitionIndex = 64892;
 
 	class VirtualProxy_WaitingSlotUseTask : public ::NPCCrowd::Ability::VirtualProxy_StateTreeCrowdTaskBase
 	{
@@ -37,11 +35,6 @@ namespace NPCCrowd::Ability
 		::UnrealTypes::TObjectHandle_1<::UnrealTypes::Struct*> GetInstanceDataType(::UnrealTypes::FReadOnlyStructView& self)
 		{
 			return ((::UnrealTypes::TObjectHandle_1<::UnrealTypes::Struct*>(*)(::PVOID, ::UnrealTypes::FReadOnlyStructView&))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK_GETINSTANCEDATATYPE_OFFSET))(this, self);
-		}
-
-		::System::Void ExitState(::UnrealTypes::FReadOnlyStructView& self, ::StateTreeCore::StateTreeExecutionContext& context, ::StateTreeCore::StateTreeTransitionResult& transition)
-		{
-			return ((::System::Void(*)(::PVOID, ::UnrealTypes::FReadOnlyStructView&, ::StateTreeCore::StateTreeExecutionContext&, ::StateTreeCore::StateTreeTransitionResult&))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_VIRTUALPROXY_WAITINGSLOTUSETASK_EXITSTATE_OFFSET))(this, self, context, transition);
 		}
 
 		::StateTreeCore::StateTreeRunStatus Tick(::UnrealTypes::FReadOnlyStructView& self, ::StateTreeCore::StateTreeExecutionContext& context, ::System::Single deltaTime)

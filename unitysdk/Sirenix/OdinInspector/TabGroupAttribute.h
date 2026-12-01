@@ -8,31 +8,30 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x1FB81DE0)
-#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE_SIRENIX_ODININSPECTOR_INTERNAL_ISUBGROUPPROVIDERATTRIBUTE_GETSUBGROUPATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x1FB81FB0)
-#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE_SIRENIX_ODININSPECTOR_INTERNAL_ISUBGROUPPROVIDERATTRIBUTE_REPATHMEMBERATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1FB82320)
-#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB81CA0)
-#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1FB81DB0)
-#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB81C40)
+#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x212DB4D0)
+#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE_SIRENIX_ODININSPECTOR_INTERNAL_ISUBGROUPPROVIDERATTRIBUTE_GETSUBGROUPATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x212DB6A0)
+#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE_SIRENIX_ODININSPECTOR_INTERNAL_ISUBGROUPPROVIDERATTRIBUTE_REPATHMEMBERATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x212DBA10)
+#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212DB390)
+#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x212DB4A0)
+#define SIRENIX_ODININSPECTOR_TABGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DB330)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int TabGroupAttribute_TypeDefinitionIndex = 7373;
+	inline static constexpr unsigned int TabGroupAttribute_TypeDefinitionIndex = 7378;
 
 	class TabGroupAttribute : public ::Sirenix::OdinInspector::PropertyGroupAttribute
 	{
 	public:
 		// static const ::System::String* DEFAULT_NAME; // 0x0
-		::System::String* TabName; // 0x30
-		::System::String* TextColor; // 0x38
+		::System::String* TabId; // 0x30
+		::System::String* TabName; // 0x38
 		::System::Collections::Generic::List_1<::Sirenix::OdinInspector::TabGroupAttribute*>* Tabs; // 0x40
-		::System::String* TabId; // 0x48
-		::System::Boolean HideTabGroupIfTabGroupOnlyHasOneTab; // 0x50
-		::System::Boolean UseFixedHeight; // 0x51
-		::System::Boolean Paddingless; // 0x52
-		::System::Byte _padding0[0x1];
+		::System::String* TextColor; // 0x48
+		::Sirenix::OdinInspector::SdfIconType Icon; // 0x50
 		::Sirenix::OdinInspector::TabLayouting TabLayouting; // 0x54
-		::Sirenix::OdinInspector::SdfIconType Icon; // 0x58
+		::System::Boolean UseFixedHeight; // 0x58
+		::System::Boolean Paddingless; // 0x59
+		::System::Boolean HideTabGroupIfTabGroupOnlyHasOneTab; // 0x5A
 
 		::System::Void _ctor(::System::String* tab, ::System::Boolean useFixedHeight, ::System::Single order)
 		{

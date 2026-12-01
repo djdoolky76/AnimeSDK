@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIHOLLOWCHESSPIECERESULT3DMODELCONTROLLER___C__DISPLAYCLASS17_2__BLINK_B__1_OFFSET UNITYSDK_OFFSET(0x187CA340)
-#define MOLEMOLE_UIHOLLOWCHESSPIECERESULT3DMODELCONTROLLER___C__DISPLAYCLASS17_2__CTOR_OFFSET UNITYSDK_OFFSET(0x187CA330)
+#define MOLEMOLE_UIHOLLOWCHESSPIECERESULT3DMODELCONTROLLER___C__DISPLAYCLASS17_2__BLINK_B__1_OFFSET UNITYSDK_OFFSET(0x1A60BDC0)
+#define MOLEMOLE_UIHOLLOWCHESSPIECERESULT3DMODELCONTROLLER___C__DISPLAYCLASS17_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1A60BDB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowChessPieceResult3DModelController___c__DisplayClass17_2_TypeDefinitionIndex = 55194;
+	inline static constexpr unsigned int UIHollowChessPieceResult3DModelController___c__DisplayClass17_2_TypeDefinitionIndex = 71100;
 
 	template <typename T1, typename T2>
 	class UIHollowChessPieceResult3DModelController___c__DisplayClass17_2 : public ::System::Object

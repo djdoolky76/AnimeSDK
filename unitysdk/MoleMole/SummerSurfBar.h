@@ -1,35 +1,35 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GMFAKIPCDED.h"
 #include "unitysdk/MoleMole/UIWindowController.h"
+#include "unitysdk/OLIJFPDENGI.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
 namespace MoleMole { class UIControllerContextBase; }
 namespace UnityEngine { class CanvasGroup; }
 
-#define MOLEMOLE_SUMMERSURFBAR_GET_WINDOWTYPE_OFFSET UNITYSDK_OFFSET(0x1C0BF2A0)
-#define MOLEMOLE_SUMMERSURFBAR_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1C0BF530)
-#define MOLEMOLE_SUMMERSURFBAR_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1C0BF2B0)
-#define MOLEMOLE_SUMMERSURFBAR_SETPERCENT_OFFSET UNITYSDK_OFFSET(0x1C0BF460)
-#define MOLEMOLE_SUMMERSURFBAR__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C0BFA90)
-#define MOLEMOLE_SUMMERSURFBAR__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0BFA80)
-#define MOLEMOLE_SUMMERSURFBAR___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1C0BFAD0)
+#define MOLEMOLE_SUMMERSURFBAR_GET_WINDOWTYPE_OFFSET UNITYSDK_OFFSET(0x118A4FE0)
+#define MOLEMOLE_SUMMERSURFBAR_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x118A5270)
+#define MOLEMOLE_SUMMERSURFBAR_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x118A4FF0)
+#define MOLEMOLE_SUMMERSURFBAR_SETPERCENT_OFFSET UNITYSDK_OFFSET(0x118A51A0)
+#define MOLEMOLE_SUMMERSURFBAR__CCTOR_OFFSET UNITYSDK_OFFSET(0x118A56E0)
+#define MOLEMOLE_SUMMERSURFBAR__CTOR_OFFSET UNITYSDK_OFFSET(0x118A56D0)
+#define MOLEMOLE_SUMMERSURFBAR___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x118A5720)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SummerSurfBar_TypeDefinitionIndex = 88207;
+	inline static constexpr unsigned int SummerSurfBar_TypeDefinitionIndex = 94673;
 
 	class SummerSurfBar : public ::MoleMole::UIWindowController
 	{
 	public:
-		static ::System::Int32* StaticGet_LAPCLNOGIML()
+		static ::System::Int32* StaticGet_FGNJKBCNFAK()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SummerSurfBar_TypeDefinitionIndex)->GetStaticField(0xDCB0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SummerSurfBar_TypeDefinitionIndex)->GetStaticField(0xF1E0);
 		}
-		::UnityEngine::Vector2 KIJEOOMELGM; // 0x320
-		::UnityEngine::CanvasGroup* HAEHJMCNKJB; // 0x328
-		::System::UInt32 LEOKEOFNDLH; // 0x330
-		::System::Single HHGILNNMNAK; // 0x334
+		::UnityEngine::Vector2 PPHHNBNKMOA; // 0x318
+		::UnityEngine::CanvasGroup* CDOMKGIHNKN; // 0x320
+		::System::UInt32 OLMKFIMMCAG; // 0x328
+		::System::Single OPOFDMMLMAN; // 0x32C
 
 		::System::Void _ctor()
 		{
@@ -41,9 +41,9 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSURFBAR__CCTOR_OFFSET))();
 		}
 
-		::GMFAKIPCDED get_windowType()
+		::OLIJFPDENGI get_windowType()
 		{
-			return ((::GMFAKIPCDED(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSURFBAR_GET_WINDOWTYPE_OFFSET))(this);
+			return ((::OLIJFPDENGI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSURFBAR_GET_WINDOWTYPE_OFFSET))(this);
 		}
 
 		::System::Void OnUIOpen(::MoleMole::UIControllerContextBase* baseContext)

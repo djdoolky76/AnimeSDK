@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputBindingComposite_1_TypeDefinitionIndex = 31649;
+	inline static constexpr unsigned int InputBindingComposite_1_TypeDefinitionIndex = 32557;
 
 	template <typename T>
 	class InputBindingComposite_1 : public ::UnityEngine::InputSystem::InputBindingComposite

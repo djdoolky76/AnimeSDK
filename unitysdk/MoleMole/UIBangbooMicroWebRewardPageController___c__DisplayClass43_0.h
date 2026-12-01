@@ -4,23 +4,24 @@
 
 namespace MoleMole { class UIBangbooMicroWebRewardPageController; }
 
-#define MOLEMOLE_UIBANGBOOMICROWEBREWARDPAGECONTROLLER___C__DISPLAYCLASS43_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1965C860)
-#define MOLEMOLE_UIBANGBOOMICROWEBREWARDPAGECONTROLLER___C__DISPLAYCLASS43_0__PLAYEXPLEVELUPANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x1965C870)
-#define MOLEMOLE_UIBANGBOOMICROWEBREWARDPAGECONTROLLER___C__DISPLAYCLASS43_0__PLAYEXPLEVELUPANIMATION_B__1_OFFSET UNITYSDK_OFFSET(0x1965C8A0)
+#define MOLEMOLE_UIBANGBOOMICROWEBREWARDPAGECONTROLLER___C__DISPLAYCLASS43_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4401B0)
+#define MOLEMOLE_UIBANGBOOMICROWEBREWARDPAGECONTROLLER___C__DISPLAYCLASS43_0__PLAYEXPLEVELUPANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x1C4401C0)
+#define MOLEMOLE_UIBANGBOOMICROWEBREWARDPAGECONTROLLER___C__DISPLAYCLASS43_0__PLAYEXPLEVELUPANIMATION_B__1_OFFSET UNITYSDK_OFFSET(0x1C4401F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooMicroWebRewardPageController___c__DisplayClass43_0_TypeDefinitionIndex = 70473;
+	inline static constexpr unsigned int UIBangbooMicroWebRewardPageController___c__DisplayClass43_0_TypeDefinitionIndex = 71597;
 
 	class UIBangbooMicroWebRewardPageController___c__DisplayClass43_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIBangbooMicroWebRewardPageController* __4__this; // 0x10
-		::System::Int32 newExp; // 0x18
+		::System::Boolean reachMaxLevel; // 0x18
+		::System::Byte _padding0[0x3];
 		::System::Single newRatio; // 0x1C
-		::System::Int32 oldLevel; // 0x20
-		::System::Int32 newLevel; // 0x24
-		::System::Boolean reachMaxLevel; // 0x28
+		::System::Int32 newLevel; // 0x20
+		::System::Int32 oldLevel; // 0x24
+		::System::Int32 newExp; // 0x28
 
 		::System::Void _ctor()
 		{

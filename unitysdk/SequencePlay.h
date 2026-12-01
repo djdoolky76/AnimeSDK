@@ -6,9 +6,9 @@
 class ScreenPlayData;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SEQUENCEPLAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC3B50)
+#define SEQUENCEPLAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F971170)
 
-inline static constexpr unsigned int SequencePlay_TypeDefinitionIndex = 76100;
+inline static constexpr unsigned int SequencePlay_TypeDefinitionIndex = 47087;
 
 class SequencePlay : public ::System::Object
 {

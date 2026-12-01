@@ -6,30 +6,30 @@
 namespace MoleMole::Config { class ScreenEffectBool; }
 namespace MoleMole::Config { class ScreenEffectFloat; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT_GETCANBEDISABLEDBYGLOBALCONFIG_OFFSET UNITYSDK_OFFSET(0x19B17280)
-#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT_GETDOWNSCALEFACTOR_OFFSET UNITYSDK_OFFSET(0x19B17080)
-#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT_GETRADIUS_OFFSET UNITYSDK_OFFSET(0x19B17100)
-#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT_GETSAMPLECOUNTMAIN_OFFSET UNITYSDK_OFFSET(0x19B17180)
-#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT_GETSTANDARDDEVIATION_OFFSET UNITYSDK_OFFSET(0x19B17200)
-#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x19B17300)
+#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT_GETCANBEDISABLEDBYGLOBALCONFIG_OFFSET UNITYSDK_OFFSET(0x1333C210)
+#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT_GETDOWNSCALEFACTOR_OFFSET UNITYSDK_OFFSET(0x1333C010)
+#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT_GETRADIUS_OFFSET UNITYSDK_OFFSET(0x1333C090)
+#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT_GETSAMPLECOUNTMAIN_OFFSET UNITYSDK_OFFSET(0x1333C110)
+#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT_GETSTANDARDDEVIATION_OFFSET UNITYSDK_OFFSET(0x1333C190)
+#define MOLEMOLE_CONFIG_CONFIGENTITYPARTIALBLUREFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1333C290)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityPartialBlurEffect_TypeDefinitionIndex = 44322;
+	inline static constexpr unsigned int ConfigEntityPartialBlurEffect_TypeDefinitionIndex = 57852;
 
 	class ConfigEntityPartialBlurEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
 		::MoleMole::Config::ScreenEffectFloat* radius; // 0x40
-		::MoleMole::Config::ScreenEffectFloat* downScaleFactor; // 0x48
-		::MoleMole::Config::ScreenEffectBool* canBeDisabledByGlobalConfig; // 0x50
-		::MoleMole::Config::ScreenEffectFloat* sampleCountMain; // 0x58
-		::MoleMole::Config::ScreenEffectFloat* standardDeviation; // 0x60
-		::MoleMole::Config::ScreenEffectFieldHandleType downScaleFactorHandleType; // 0x68
-		::MoleMole::Config::ScreenEffectFieldHandleType radiusHandleType; // 0x6C
-		::MoleMole::Config::ScreenEffectFieldHandleType canBeDisabledByGlobalConfigHandleType; // 0x70
-		::MoleMole::Config::ScreenEffectFieldHandleType sampleCountMainHandleType; // 0x74
-		::MoleMole::Config::ScreenEffectFieldHandleType standardDeviationHandleType; // 0x78
+		::MoleMole::Config::ScreenEffectFloat* sampleCountMain; // 0x48
+		::MoleMole::Config::ScreenEffectFloat* standardDeviation; // 0x50
+		::MoleMole::Config::ScreenEffectFloat* downScaleFactor; // 0x58
+		::MoleMole::Config::ScreenEffectBool* canBeDisabledByGlobalConfig; // 0x60
+		::MoleMole::Config::ScreenEffectFieldHandleType radiusHandleType; // 0x68
+		::MoleMole::Config::ScreenEffectFieldHandleType sampleCountMainHandleType; // 0x6C
+		::MoleMole::Config::ScreenEffectFieldHandleType downScaleFactorHandleType; // 0x70
+		::MoleMole::Config::ScreenEffectFieldHandleType standardDeviationHandleType; // 0x74
+		::MoleMole::Config::ScreenEffectFieldHandleType canBeDisabledByGlobalConfigHandleType; // 0x78
 
 		::System::Void _ctor()
 		{

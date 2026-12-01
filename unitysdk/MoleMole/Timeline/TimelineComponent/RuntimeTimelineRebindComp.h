@@ -15,34 +15,38 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::Playables { class PlayableDirector; }
 
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_CLEAR_OFFSET UNITYSDK_OFFSET(0x162F9D90)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_GETROOTTRANSFORM_OFFSET UNITYSDK_OFFSET(0x162FA9D0)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_GETSEAMLESSGAMEOBJECTS_OFFSET UNITYSDK_OFFSET(0x162FB410)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_GET_PDCOMP_OFFSET UNITYSDK_OFFSET(0x162F9CB0)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_ONENABLE_OFFSET UNITYSDK_OFFSET(0x162FB460)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_REBINDNONSEAMLESS_OFFSET UNITYSDK_OFFSET(0x162F9FE0)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_REBINDSEAMLESS_1_OFFSET UNITYSDK_OFFSET(0x162FACD0)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_REBINDSEAMLESS_OFFSET UNITYSDK_OFFSET(0x162FAB50)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_SETOVERRIDEROOT_OFFSET UNITYSDK_OFFSET(0x162F9D40)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP__CTOR_OFFSET UNITYSDK_OFFSET(0x162FB510)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_APPLYOVERRIDEROOTTOTARGETS_1_OFFSET UNITYSDK_OFFSET(0x1B5BAEF0)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_APPLYOVERRIDEROOTTOTARGETS_OFFSET UNITYSDK_OFFSET(0x1B5BAE90)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_CLEAR_OFFSET UNITYSDK_OFFSET(0x1B5BB2F0)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_GETROOTTRANSFORM_OFFSET UNITYSDK_OFFSET(0x1B5BBBD0)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_GETSEAMLESSGAMEOBJECTS_OFFSET UNITYSDK_OFFSET(0x1B5BC610)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_GET_PDCOMP_OFFSET UNITYSDK_OFFSET(0x1B5BADB0)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1B5BC660)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_REBINDNONSEAMLESS_OFFSET UNITYSDK_OFFSET(0x1B5BB540)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_REBINDSEAMLESS_1_OFFSET UNITYSDK_OFFSET(0x1B5BBED0)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_REBINDSEAMLESS_OFFSET UNITYSDK_OFFSET(0x1B5BBD50)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_SETOVERRIDEROOT_OFFSET UNITYSDK_OFFSET(0x1B5BAE40)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5BC710)
 
 namespace MoleMole::Timeline::TimelineComponent
 {
-	inline static constexpr unsigned int RuntimeTimelineRebindComp_TypeDefinitionIndex = 42522;
+	inline static constexpr unsigned int RuntimeTimelineRebindComp_TypeDefinitionIndex = 66860;
 
 	class RuntimeTimelineRebindComp : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{
 	public:
 		::UnityEngine::Transform* overrideRoot; // 0x58
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::SeamlessTrackBindInfo*>*>* SeamlessTrackBindInfos; // 0x60
-		::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::TrackBindInfo*>* TrackBindInfos; // 0x68
-		::System::Boolean NewBind; // 0x70
+		::System::Boolean IsRebindRoot; // 0x60
 		::System::Byte _padding0[0x7];
-		::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::NormalSyncReferenceInfo*>* NormalSyncReferenceInfos; // 0x78
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::SyncReferenceInfo*>*>* TagMapToSyncReferenceInfos; // 0x80
-		::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::NoSeamlessBaseReferenceCompInfo*>* NewNormalSyncReferenceInfos; // 0x88
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::SeamlessBaseReferenceCompInfo*>*>* NewTagMapToSyncReferenceInfos; // 0x90
-		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* cacheSeamlessGameObjects; // 0x98
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::SeamlessTrackBindInfo*>*>* SeamlessTrackBindInfos; // 0x68
+		::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::TrackBindInfo*>* TrackBindInfos; // 0x70
+		::System::Boolean NewBind; // 0x78
+		::System::Byte _padding1[0x7];
+		::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::NormalSyncReferenceInfo*>* NormalSyncReferenceInfos; // 0x80
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::SyncReferenceInfo*>*>* TagMapToSyncReferenceInfos; // 0x88
+		::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::NoSeamlessBaseReferenceCompInfo*>* NewNormalSyncReferenceInfos; // 0x90
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TimelineComponent::SeamlessBaseReferenceCompInfo*>*>* NewTagMapToSyncReferenceInfos; // 0x98
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* cacheSeamlessGameObjects; // 0xA0
 
 		::System::Void _ctor()
 		{
@@ -57,6 +61,11 @@ namespace MoleMole::Timeline::TimelineComponent
 		::System::Void SetOverrideRoot(::UnityEngine::Transform* root)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_SETOVERRIDEROOT_OFFSET))(this, root);
+		}
+
+		::System::Void ApplyOverrideRootToTargets()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_APPLYOVERRIDEROOTTOTARGETS_OFFSET))(this);
 		}
 
 		::System::Void Clear()
@@ -87,6 +96,11 @@ namespace MoleMole::Timeline::TimelineComponent
 		::System::Void OnEnable()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_ONENABLE_OFFSET))(this);
+		}
+
+		::System::Void ApplyOverrideRootToTargets_1(::UnityEngine::Transform* current)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TIMELINECOMPONENT_RUNTIMETIMELINEREBINDCOMP_APPLYOVERRIDEROOTTOTARGETS_1_OFFSET))(this, current);
 		}
 
 		::UnityEngine::Transform* GetRootTransform()

@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelSkillButtonZiplineChangeChildWindowController_Mode_TypeDefinitionIndex = 55095;
+	inline static constexpr unsigned int UIInLevelSkillButtonZiplineChangeChildWindowController_Mode_TypeDefinitionIndex = 95272;
 
 	enum class UIInLevelSkillButtonZiplineChangeChildWindowController_Mode : ::System::Int32
 	{

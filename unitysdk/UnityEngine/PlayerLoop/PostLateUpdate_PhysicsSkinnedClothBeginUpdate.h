@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_PhysicsSkinnedClothBeginUpdate_TypeDefinitionIndex = 5670;
+	inline static constexpr unsigned int PostLateUpdate_PhysicsSkinnedClothBeginUpdate_TypeDefinitionIndex = 5673;
 
 	struct alignas(4) PostLateUpdate_PhysicsSkinnedClothBeginUpdate
 	{

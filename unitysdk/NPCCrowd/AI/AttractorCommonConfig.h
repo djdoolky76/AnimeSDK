@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AttractorCommonConfig_TypeDefinitionIndex = 64952;
+	inline static constexpr unsigned int AttractorCommonConfig_TypeDefinitionIndex = 97084;
 
 	struct alignas(4) AttractorCommonConfig
 	{

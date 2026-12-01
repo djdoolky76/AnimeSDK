@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int PointerEventData_InputButton_TypeDefinitionIndex = 18515;
+	inline static constexpr unsigned int PointerEventData_InputButton_TypeDefinitionIndex = 19087;
 
 	enum class PointerEventData_InputButton : ::System::Int32
 	{

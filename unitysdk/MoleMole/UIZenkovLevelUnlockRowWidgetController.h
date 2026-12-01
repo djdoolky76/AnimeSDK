@@ -1,24 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/ScrollViewItemWidgetController.h"
-#include "unitysdk/LIBOIKJGAIH.h"
+#include "unitysdk/GFFJFFCMDGN.h"
 
-class DGFHNBHHCNI;
+class DNKLIGJICPI;
 namespace MoleMole { class UIControlReference; }
 namespace MoleMole { class UIZenkovLevelUnlockRowWidgetController_Data; }
 namespace System { class Object; }
 
-#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_OGMPOGIHBIK_OFFSET UNITYSDK_OFFSET(0x1057A9B0)
-#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1057A580)
-#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1057A620)
-#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_PDKCHDBODJB_OFFSET UNITYSDK_OFFSET(0x1057A6E0)
-#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1057A860)
-#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1057A870)
-#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1057A910)
+#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x16693D50)
+#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_KIEMPAOPOEL_OFFSET UNITYSDK_OFFSET(0x16693A80)
+#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x16693920)
+#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x166939C0)
+#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x16693C00)
+#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x16693C10)
+#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x16693CB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovLevelUnlockRowWidgetController_TypeDefinitionIndex = 78450;
+	inline static constexpr unsigned int UIZenkovLevelUnlockRowWidgetController_TypeDefinitionIndex = 65570;
 
 	class UIZenkovLevelUnlockRowWidgetController : public ::MoleMole::ScrollViewItemWidgetController
 	{
@@ -28,9 +28,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnCreateViewModel(::LIBOIKJGAIH& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
 		{
-			return ((::System::Void(*)(::PVOID, ::LIBOIKJGAIH&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
 		}
 
 		::System::Void OnScrollItemUpdate(::System::Int32 index, ::System::Object* data, ::System::Boolean init)
@@ -38,9 +38,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET))(this, index, data, init);
 		}
 
-		::System::Void __base_OnCreateViewModel(::LIBOIKJGAIH& P0, ::MoleMole::UIControlReference* P1)
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::LIBOIKJGAIH&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
 		}
 
 		::System::Void __base_OnScrollItemUpdate(::System::Int32 P0, ::System::Object* P1, ::System::Boolean P2)
@@ -48,14 +48,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET))(this, P0, P1, P2);
 		}
 
-		::System::Void PDKCHDBODJB(::MoleMole::UIZenkovLevelUnlockRowWidgetController_Data* LJBPECKCCEA)
+		::DNKLIGJICPI* ALEDLFCFHEK()
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::UIZenkovLevelUnlockRowWidgetController_Data*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_PDKCHDBODJB_OFFSET))(this, LJBPECKCCEA);
+			return ((::DNKLIGJICPI*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET))(this);
 		}
 
-		::DGFHNBHHCNI* OGMPOGIHBIK()
+		::System::Void KIEMPAOPOEL(::MoleMole::UIZenkovLevelUnlockRowWidgetController_Data* PHHDCIKMJBO)
 		{
-			return ((::DGFHNBHHCNI*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_OGMPOGIHBIK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIZenkovLevelUnlockRowWidgetController_Data*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_KIEMPAOPOEL_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

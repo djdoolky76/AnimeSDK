@@ -8,7 +8,7 @@ namespace System { template <typename T1, typename T2, typename T3> class Action
 
 namespace SQLite
 {
-	inline static constexpr unsigned int SQLiteCommand__ExecuteDeferredQuery_d__12_1_TypeDefinitionIndex = 37068;
+	inline static constexpr unsigned int SQLiteCommand__ExecuteDeferredQuery_d__12_1_TypeDefinitionIndex = 37986;
 
 	template <typename T>
 	class SQLiteCommand__ExecuteDeferredQuery_d__12_1 : public ::System::Object

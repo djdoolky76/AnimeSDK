@@ -5,11 +5,11 @@
 namespace MoleMole { class DeviceAdaptData; }
 namespace System { class String; }
 
-#define MOLEMOLE_DEVICESCREENADAPTPROFILE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8C62D0)
+#define MOLEMOLE_DEVICESCREENADAPTPROFILE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1FFC30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DeviceScreenAdaptProfile_TypeDefinitionIndex = 41648;
+	inline static constexpr unsigned int DeviceScreenAdaptProfile_TypeDefinitionIndex = 53722;
 
 	class DeviceScreenAdaptProfile : public ::System::Object
 	{

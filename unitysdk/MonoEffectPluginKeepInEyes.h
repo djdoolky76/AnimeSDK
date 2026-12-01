@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOEFFECTPLUGINKEEPINEYES_START_OFFSET UNITYSDK_OFFSET(0x110826F0)
-#define MONOEFFECTPLUGINKEEPINEYES_UPDATE_OFFSET UNITYSDK_OFFSET(0x110827C0)
-#define MONOEFFECTPLUGINKEEPINEYES__CTOR_OFFSET UNITYSDK_OFFSET(0x11082B50)
+#define MONOEFFECTPLUGINKEEPINEYES_START_OFFSET UNITYSDK_OFFSET(0xDD357E0)
+#define MONOEFFECTPLUGINKEEPINEYES_UPDATE_OFFSET UNITYSDK_OFFSET(0xDD358B0)
+#define MONOEFFECTPLUGINKEEPINEYES__CTOR_OFFSET UNITYSDK_OFFSET(0xDD35C40)
 
-inline static constexpr unsigned int MonoEffectPluginKeepInEyes_TypeDefinitionIndex = 96777;
+inline static constexpr unsigned int MonoEffectPluginKeepInEyes_TypeDefinitionIndex = 100797;
 
 class MonoEffectPluginKeepInEyes : public ::UnityEngine::MonoBehaviour
 {

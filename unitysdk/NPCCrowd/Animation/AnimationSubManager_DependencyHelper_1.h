@@ -6,7 +6,7 @@ namespace NPCCrowd::Animation { class AnimationSubManager_AnimationScheduler; }
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_DependencyHelper_1_TypeDefinitionIndex = 81180;
+	inline static constexpr unsigned int AnimationSubManager_DependencyHelper_1_TypeDefinitionIndex = 84400;
 
 	template <typename T>
 	struct alignas(8) AnimationSubManager_DependencyHelper_1

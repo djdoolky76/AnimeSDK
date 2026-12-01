@@ -3,12 +3,12 @@
 
 namespace System { class Object; }
 
-#define FLOWCANVAS_NODES_ISNULL_INVOKE_OFFSET UNITYSDK_OFFSET(0x125BB430)
-#define FLOWCANVAS_NODES_ISNULL__CTOR_OFFSET UNITYSDK_OFFSET(0x125BB480)
+#define FLOWCANVAS_NODES_ISNULL_INVOKE_OFFSET UNITYSDK_OFFSET(0x198883F0)
+#define FLOWCANVAS_NODES_ISNULL__CTOR_OFFSET UNITYSDK_OFFSET(0x19888440)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int IsNull_TypeDefinitionIndex = 54912;
+	inline static constexpr unsigned int IsNull_TypeDefinitionIndex = 59578;
 
 	class IsNull
 	{

@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_DICTIONARYX_PUSHTOLIST_OFFSET UNITYSDK_OFFSET(0x1D736F90)
+#define FOUNDATION_DICTIONARYX_PUSHTOLIST_OFFSET UNITYSDK_OFFSET(0x1EED8100)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int DictionaryX_TypeDefinitionIndex = 8101;
+	inline static constexpr unsigned int DictionaryX_TypeDefinitionIndex = 8546;
 
 	class DictionaryX : public ::System::Object
 	{

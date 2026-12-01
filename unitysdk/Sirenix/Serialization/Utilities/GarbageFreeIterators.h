@@ -4,7 +4,7 @@
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int GarbageFreeIterators_TypeDefinitionIndex = 7627;
+	inline static constexpr unsigned int GarbageFreeIterators_TypeDefinitionIndex = 7632;
 
 	class GarbageFreeIterators : public ::System::Object
 	{

@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYSECONDSTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D646F90)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYSECONDSTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D646FD0)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYSECONDSTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D646FE0)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYSECONDSTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x1D647040)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYSECONDSTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1662C1E0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYSECONDSTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1662C220)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYSECONDSTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x1662C230)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYSECONDSTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x1662C290)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_DelaySecondsTask___c_TypeDefinitionIndex = 83589;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_DelaySecondsTask___c_TypeDefinitionIndex = 92334;
 
 	class RegistrationInfo_ScriptStruct_DelaySecondsTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DelaySecondsTask___c_TypeDefinitionIndex)->GetStaticField(0x4B380);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DelaySecondsTask___c_TypeDefinitionIndex)->GetStaticField(0x4A540);
 		}
 
 		static ::System::Void _cctor()

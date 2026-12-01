@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Dual_2_TypeDefinitionIndex = 8982;
+	inline static constexpr unsigned int Dual_2_TypeDefinitionIndex = 8757;
 
 	template <typename T1, typename T2>
 	struct alignas(8) Dual_2

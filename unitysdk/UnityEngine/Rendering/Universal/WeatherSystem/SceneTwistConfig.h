@@ -5,12 +5,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Texture; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_SCENETWISTCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1C880E20)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_SCENETWISTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C881250)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_SCENETWISTCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1DC6D3A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_SCENETWISTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC6D7D0)
 
 namespace UnityEngine::Rendering::Universal::WeatherSystem
 {
-	inline static constexpr unsigned int SceneTwistConfig_TypeDefinitionIndex = 26519;
+	inline static constexpr unsigned int SceneTwistConfig_TypeDefinitionIndex = 27921;
 
 	class SceneTwistConfig
 	{

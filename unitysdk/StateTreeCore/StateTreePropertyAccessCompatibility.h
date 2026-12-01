@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreePropertyAccessCompatibility_TypeDefinitionIndex = 31058;
+	inline static constexpr unsigned int StateTreePropertyAccessCompatibility_TypeDefinitionIndex = 31964;
 
 	enum class StateTreePropertyAccessCompatibility : ::System::Int32
 	{

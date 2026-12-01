@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int ManagedListJobWrapper_1_TypeDefinitionIndex = 27697;
+	inline static constexpr unsigned int ManagedListJobWrapper_1_TypeDefinitionIndex = 28590;
 
 	template <typename T>
 	class ManagedListJobWrapper_1

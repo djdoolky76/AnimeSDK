@@ -9,11 +9,11 @@ namespace MoleMole::Config { class ConfigTriDiceAnimationCurveGroup; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGUITRIDICEORACLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA43B40)
+#define MOLEMOLE_CONFIG_CONFIGUITRIDICEORACLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4EDFF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigUITriDiceOracle_TypeDefinitionIndex = 60520;
+	inline static constexpr unsigned int ConfigUITriDiceOracle_TypeDefinitionIndex = 80731;
 
 	class ConfigUITriDiceOracle : public ::Foundation::MihoyoSerializedScriptableObject
 	{

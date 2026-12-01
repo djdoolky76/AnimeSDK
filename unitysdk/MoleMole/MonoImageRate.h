@@ -5,13 +5,13 @@
 namespace MoleMole { class MonoScoreStar; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOIMAGERATE_SETSTAR_OFFSET UNITYSDK_OFFSET(0x14699220)
-#define MOLEMOLE_MONOIMAGERATE_SETTOTALSTAR_OFFSET UNITYSDK_OFFSET(0x146993E0)
-#define MOLEMOLE_MONOIMAGERATE__CTOR_OFFSET UNITYSDK_OFFSET(0x14699500)
+#define MOLEMOLE_MONOIMAGERATE_SETSTAR_OFFSET UNITYSDK_OFFSET(0x164B4660)
+#define MOLEMOLE_MONOIMAGERATE_SETTOTALSTAR_OFFSET UNITYSDK_OFFSET(0x164B4820)
+#define MOLEMOLE_MONOIMAGERATE__CTOR_OFFSET UNITYSDK_OFFSET(0x164B4940)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoImageRate_TypeDefinitionIndex = 90340;
+	inline static constexpr unsigned int MonoImageRate_TypeDefinitionIndex = 45448;
 
 	class MonoImageRate : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

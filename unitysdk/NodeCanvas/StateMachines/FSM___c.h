@@ -7,34 +7,34 @@ namespace NodeCanvas::Framework { class Node; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define NODECANVAS_STATEMACHINES_FSM___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA659C0)
-#define NODECANVAS_STATEMACHINES_FSM___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA65A00)
-#define NODECANVAS_STATEMACHINES_FSM___C__GETSTATENAMES_B__46_0_OFFSET UNITYSDK_OFFSET(0x1EA65AE0)
-#define NODECANVAS_STATEMACHINES_FSM___C__GETSTATENAMES_B__46_1_OFFSET UNITYSDK_OFFSET(0x1EA65B50)
-#define NODECANVAS_STATEMACHINES_FSM___C__ONGRAPHUPDATE_B__42_0_OFFSET UNITYSDK_OFFSET(0x1EA65A10)
+#define NODECANVAS_STATEMACHINES_FSM___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20186380)
+#define NODECANVAS_STATEMACHINES_FSM___C__CTOR_OFFSET UNITYSDK_OFFSET(0x201863C0)
+#define NODECANVAS_STATEMACHINES_FSM___C__GETSTATENAMES_B__46_0_OFFSET UNITYSDK_OFFSET(0x201864A0)
+#define NODECANVAS_STATEMACHINES_FSM___C__GETSTATENAMES_B__46_1_OFFSET UNITYSDK_OFFSET(0x20186510)
+#define NODECANVAS_STATEMACHINES_FSM___C__ONGRAPHUPDATE_B__42_0_OFFSET UNITYSDK_OFFSET(0x201863D0)
 
 namespace NodeCanvas::StateMachines
 {
-	inline static constexpr unsigned int FSM___c_TypeDefinitionIndex = 30426;
+	inline static constexpr unsigned int FSM___c_TypeDefinitionIndex = 31647;
 
 	class FSM___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::NodeCanvas::Framework::Node*, ::System::Boolean>** StaticGet___9__46_0()
-		{
-			return (::System::Func_2<::NodeCanvas::Framework::Node*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(FSM___c_TypeDefinitionIndex)->GetStaticField(0x26D60);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(FSM___c_TypeDefinitionIndex)->GetStaticField(0x26D68);
-		}
 		static ::System::Func_2<::NodeCanvas::Framework::IUpdatable*, ::System::Boolean>** StaticGet___9__42_0()
 		{
-			return (::System::Func_2<::NodeCanvas::Framework::IUpdatable*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(FSM___c_TypeDefinitionIndex)->GetStaticField(0x26D70);
+			return (::System::Func_2<::NodeCanvas::Framework::IUpdatable*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(FSM___c_TypeDefinitionIndex)->GetStaticField(0x28070);
+		}
+		static ::System::Func_2<::NodeCanvas::Framework::Node*, ::System::Boolean>** StaticGet___9__46_0()
+		{
+			return (::System::Func_2<::NodeCanvas::Framework::Node*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(FSM___c_TypeDefinitionIndex)->GetStaticField(0x28078);
 		}
 		static ::System::Func_2<::NodeCanvas::Framework::Node*, ::System::String*>** StaticGet___9__46_1()
 		{
-			return (::System::Func_2<::NodeCanvas::Framework::Node*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(FSM___c_TypeDefinitionIndex)->GetStaticField(0x26D78);
+			return (::System::Func_2<::NodeCanvas::Framework::Node*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(FSM___c_TypeDefinitionIndex)->GetStaticField(0x28080);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(FSM___c_TypeDefinitionIndex)->GetStaticField(0x28088);
 		}
 
 		static ::System::Void _cctor()

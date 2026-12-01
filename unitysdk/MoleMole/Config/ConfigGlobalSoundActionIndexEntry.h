@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigGlobalSoundActionIndexEntry_TypeDefinitionIndex = 38816;
+	inline static constexpr unsigned int ConfigGlobalSoundActionIndexEntry_TypeDefinitionIndex = 83776;
 
 	struct alignas(8) ConfigGlobalSoundActionIndexEntry
 	{

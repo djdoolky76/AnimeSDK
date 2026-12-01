@@ -3,12 +3,12 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int EViewObjectComponentFlags_TypeDefinitionIndex = 54037;
+	inline static constexpr unsigned int EViewObjectComponentFlags_TypeDefinitionIndex = 86198;
 
 	enum class EViewObjectComponentFlags : ::System::Int32
 	{
 		Enabled = 4,
-		CustomDestroy = 16,
 		Detaching = 32,
+		CustomDestroy = 16,
 	};
 }

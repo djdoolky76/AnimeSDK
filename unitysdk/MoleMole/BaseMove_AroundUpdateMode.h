@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BaseMove_AroundUpdateMode_TypeDefinitionIndex = 68892;
+	inline static constexpr unsigned int BaseMove_AroundUpdateMode_TypeDefinitionIndex = 89655;
 
 	enum class BaseMove_AroundUpdateMode : ::System::Int32
 	{
-		Always = 0,
 		OnStart = 1,
+		Always = 0,
 	};
 }

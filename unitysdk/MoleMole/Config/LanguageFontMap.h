@@ -9,7 +9,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LanguageFontMap_TypeDefinitionIndex = 69546;
+	inline static constexpr unsigned int LanguageFontMap_TypeDefinitionIndex = 84641;
 
 	struct alignas(8) LanguageFontMap
 	{

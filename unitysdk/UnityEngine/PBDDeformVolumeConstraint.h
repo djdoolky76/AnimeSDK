@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PBDDeformVolumeConstraint_TypeDefinitionIndex = 18316;
+	inline static constexpr unsigned int PBDDeformVolumeConstraint_TypeDefinitionIndex = 18888;
 
 	struct alignas(4) PBDDeformVolumeConstraint
 	{

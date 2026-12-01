@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class GGIFOKDPDNG;
+class PEAGKFNEMCH;
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UISUMMERTIDETREASURESELLPREPAREROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1562FA80)
+#define MOLEMOLE_UISUMMERTIDETREASURESELLPREPAREROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12B402E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureSellPrepareRowWidgetController_Data_TypeDefinitionIndex = 55972;
+	inline static constexpr unsigned int UISummerTideTreasureSellPrepareRowWidgetController_Data_TypeDefinitionIndex = 63910;
 
 	class UISummerTideTreasureSellPrepareRowWidgetController_Data : public ::System::Object
 	{
 	public:
 		::System::Func_2<::System::Object*, ::System::Boolean>* IsSelect; // 0x10
-		::GGIFOKDPDNG* Config; // 0x18
-		::System::Action_1<::System::Object*>* OnClick; // 0x20
-		::System::Func_2<::System::Object*, ::System::Boolean>* CanSelect; // 0x28
+		::System::Action_1<::System::Object*>* OnClick; // 0x18
+		::System::Func_2<::System::Object*, ::System::Boolean>* CanSelect; // 0x20
+		::PEAGKFNEMCH* Config; // 0x28
 
 		::System::Void _ctor()
 		{

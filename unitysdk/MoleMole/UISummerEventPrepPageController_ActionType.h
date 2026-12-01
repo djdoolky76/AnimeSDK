@@ -3,18 +3,18 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerEventPrepPageController_ActionType_TypeDefinitionIndex = 39408;
+	inline static constexpr unsigned int UISummerEventPrepPageController_ActionType_TypeDefinitionIndex = 92430;
 
 	enum class UISummerEventPrepPageController_ActionType : ::System::Int32
 	{
-		Surf = 3,
+		Alice = 4,
+		Shot = 1,
+		Reward = 6,
+		Aquarium = 2,
 		SkinReward = 8,
+		Surf = 3,
+		Yuzuha = 5,
 		TimeReward = 9,
 		MainTask = 7,
-		Yuzuha = 5,
-		Shot = 1,
-		Alice = 4,
-		Aquarium = 2,
-		Reward = 6,
 	};
 }

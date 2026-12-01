@@ -5,18 +5,18 @@
 namespace MoleMole { class UIMissionTipsContainerWidgetController; }
 namespace MoleMole { class UIMissionTipsContainerWidgetController_MissionTipData; }
 
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18EADBB0)
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS14_0__REFRESHPARTNERDATEFREEMODETIP_B__0_OFFSET UNITYSDK_OFFSET(0x18EADBC0)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5B05A0)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS14_0__REFRESHPARTNERDATEFREEMODETIP_B__0_OFFSET UNITYSDK_OFFSET(0x1A5B05B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMissionTipsContainerWidgetController___c__DisplayClass14_0_TypeDefinitionIndex = 77597;
+	inline static constexpr unsigned int UIMissionTipsContainerWidgetController___c__DisplayClass14_0_TypeDefinitionIndex = 58885;
 
 	class UIMissionTipsContainerWidgetController___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIMissionTipsContainerWidgetController_MissionTipData* missionTipData; // 0x10
-		::MoleMole::UIMissionTipsContainerWidgetController* __4__this; // 0x18
+		::MoleMole::UIMissionTipsContainerWidgetController* __4__this; // 0x10
+		::MoleMole::UIMissionTipsContainerWidgetController_MissionTipData* missionTipData; // 0x18
 
 		::System::Void _ctor()
 		{

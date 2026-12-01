@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAllroundGeneralTutorialPopWindowController_LogicDelegate_EContentTab_TypeDefinitionIndex = 70952;
+	inline static constexpr unsigned int UIAllroundGeneralTutorialPopWindowController_LogicDelegate_EContentTab_TypeDefinitionIndex = 86637;
 
 	enum class UIAllroundGeneralTutorialPopWindowController_LogicDelegate_EContentTab : ::System::Int32
 	{

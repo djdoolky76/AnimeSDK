@@ -4,11 +4,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMAINPLOTRANKDIALOGPOPWINDOWCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x193A51D0)
+#define MOLEMOLE_UIMAINPLOTRANKDIALOGPOPWINDOWCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x190F3610)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainPlotRankDialogPopWindowController_PanelData_TypeDefinitionIndex = 73836;
+	inline static constexpr unsigned int UIMainPlotRankDialogPopWindowController_PanelData_TypeDefinitionIndex = 91973;
 
 	class UIMainPlotRankDialogPopWindowController_PanelData : public ::MoleMole::UIControllerContextBase
 	{

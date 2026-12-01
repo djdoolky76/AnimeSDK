@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/GalGame/ArgueGeneralUIState.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_GALGAME_ARGUEGENERALUISTATECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10D1E190)
+#define MOLEMOLE_GALGAME_ARGUEGENERALUISTATECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12A97110)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int ArgueGeneralUIStateConfig_TypeDefinitionIndex = 76142;
+	inline static constexpr unsigned int ArgueGeneralUIStateConfig_TypeDefinitionIndex = 56120;
 
 	class ArgueGeneralUIStateConfig : public ::System::Object
 	{

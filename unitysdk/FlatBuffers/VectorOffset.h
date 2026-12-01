@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FLATBUFFERS_VECTOROFFSET__CTOR_OFFSET UNITYSDK_OFFSET(0x359150)
+#define FLATBUFFERS_VECTOROFFSET__CTOR_OFFSET UNITYSDK_OFFSET(0x38C830)
 
 namespace FlatBuffers
 {
-	inline static constexpr unsigned int VectorOffset_TypeDefinitionIndex = 6742;
+	inline static constexpr unsigned int VectorOffset_TypeDefinitionIndex = 6745;
 
 	struct alignas(4) VectorOffset
 	{

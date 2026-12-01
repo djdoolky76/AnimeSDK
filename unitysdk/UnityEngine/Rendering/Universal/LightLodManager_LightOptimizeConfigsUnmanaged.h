@@ -3,12 +3,12 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/LightLodManager_LightOptimizeConfigUnmanaged.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTLODMANAGER_LIGHTOPTIMIZECONFIGSUNMANAGED_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x858550)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTLODMANAGER_LIGHTOPTIMIZECONFIGSUNMANAGED_SET_ITEM_OFFSET UNITYSDK_OFFSET(0x858560)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTLODMANAGER_LIGHTOPTIMIZECONFIGSUNMANAGED_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x8CF320)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTLODMANAGER_LIGHTOPTIMIZECONFIGSUNMANAGED_SET_ITEM_OFFSET UNITYSDK_OFFSET(0x8CF330)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LightLodManager_LightOptimizeConfigsUnmanaged_TypeDefinitionIndex = 27230;
+	inline static constexpr unsigned int LightLodManager_LightOptimizeConfigsUnmanaged_TypeDefinitionIndex = 27803;
 
 	struct alignas(4) LightLodManager_LightOptimizeConfigsUnmanaged
 	{

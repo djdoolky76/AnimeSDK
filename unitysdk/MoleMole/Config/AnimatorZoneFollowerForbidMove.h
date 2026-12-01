@@ -3,18 +3,18 @@
 #include "unitysdk/MoleMole/Config/AnimatorZone.h"
 #include "unitysdk/UnityEngine/AnimatorStateInfo.h"
 
-class PKMJPMFCNBK;
+class LNPHFPJPOHO;
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x174EEAF0)
-#define MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x174EEB60)
-#define MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x174EEBD0)
-#define MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE___BASE_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x174EEBE0)
-#define MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE___BASE_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x174EEC90)
+#define MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x1BE8E970)
+#define MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x1BE8E9E0)
+#define MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE8EA50)
+#define MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE___BASE_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x1BE8EA60)
+#define MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE___BASE_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x1BE8EB10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorZoneFollowerForbidMove_TypeDefinitionIndex = 48748;
+	inline static constexpr unsigned int AnimatorZoneFollowerForbidMove_TypeDefinitionIndex = 77391;
 
 	class AnimatorZoneFollowerForbidMove : public ::MoleMole::Config::AnimatorZone
 	{
@@ -24,24 +24,24 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnZoneEnter(::MoleMole::Battle::Entity* entity, ::UnityEngine::AnimatorStateInfo& curStateInfo, ::PKMJPMFCNBK* zoneInfo, ::System::Single deltaTime)
+		::System::Void OnZoneEnter(::MoleMole::Battle::Entity* entity, ::UnityEngine::AnimatorStateInfo& curStateInfo, ::LNPHFPJPOHO* zoneInfo, ::System::Single deltaTime)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE_ONZONEENTER_OFFSET))(this, entity, curStateInfo, zoneInfo, deltaTime);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE_ONZONEENTER_OFFSET))(this, entity, curStateInfo, zoneInfo, deltaTime);
 		}
 
-		::System::Void OnZoneExit(::MoleMole::Battle::Entity* entity, ::System::Single stateNormalizedTime, ::PKMJPMFCNBK* zoneInfo, ::System::Single deltaTime)
+		::System::Void OnZoneExit(::MoleMole::Battle::Entity* entity, ::System::Single stateNormalizedTime, ::LNPHFPJPOHO* zoneInfo, ::System::Single deltaTime)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE_ONZONEEXIT_OFFSET))(this, entity, stateNormalizedTime, zoneInfo, deltaTime);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE_ONZONEEXIT_OFFSET))(this, entity, stateNormalizedTime, zoneInfo, deltaTime);
 		}
 
-		::System::Void __base_OnZoneEnter(::MoleMole::Battle::Entity* P0, ::UnityEngine::AnimatorStateInfo& P1, ::PKMJPMFCNBK* P2, ::System::Single P3)
+		::System::Void __base_OnZoneEnter(::MoleMole::Battle::Entity* P0, ::UnityEngine::AnimatorStateInfo& P1, ::LNPHFPJPOHO* P2, ::System::Single P3)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE___BASE_ONZONEENTER_OFFSET))(this, P0, P1, P2, P3);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE___BASE_ONZONEENTER_OFFSET))(this, P0, P1, P2, P3);
 		}
 
-		::System::Void __base_OnZoneExit(::MoleMole::Battle::Entity* P0, ::System::Single P1, ::PKMJPMFCNBK* P2, ::System::Single P3)
+		::System::Void __base_OnZoneExit(::MoleMole::Battle::Entity* P0, ::System::Single P1, ::LNPHFPJPOHO* P2, ::System::Single P3)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE___BASE_ONZONEEXIT_OFFSET))(this, P0, P1, P2, P3);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEFOLLOWERFORBIDMOVE___BASE_ONZONEEXIT_OFFSET))(this, P0, P1, P2, P3);
 		}
 	};
 }

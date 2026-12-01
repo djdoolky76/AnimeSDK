@@ -7,11 +7,11 @@ namespace MoleMole { class UrbanMapMeshHeightInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_URBANMAPMESHLAYERINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x13EB03A0)
+#define MOLEMOLE_URBANMAPMESHLAYERINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x14E6DA70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UrbanMapMeshLayerInfo_TypeDefinitionIndex = 67843;
+	inline static constexpr unsigned int UrbanMapMeshLayerInfo_TypeDefinitionIndex = 69268;
 
 	class UrbanMapMeshLayerInfo : public ::System::Object
 	{

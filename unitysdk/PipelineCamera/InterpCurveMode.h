@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int InterpCurveMode_TypeDefinitionIndex = 36344;
+	inline static constexpr unsigned int InterpCurveMode_TypeDefinitionIndex = 37262;
 
 	enum class InterpCurveMode : ::System::Byte
 	{

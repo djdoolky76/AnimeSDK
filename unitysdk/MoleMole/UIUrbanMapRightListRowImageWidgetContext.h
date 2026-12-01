@@ -5,17 +5,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIURBANMAPRIGHTLISTROWIMAGEWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13BD1900)
+#define MOLEMOLE_UIURBANMAPRIGHTLISTROWIMAGEWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16D7C130)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapRightListRowImageWidgetContext_TypeDefinitionIndex = 48426;
+	inline static constexpr unsigned int UIUrbanMapRightListRowImageWidgetContext_TypeDefinitionIndex = 58227;
 
 	class UIUrbanMapRightListRowImageWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* Title; // 0x28
-		::Foundation::AssetPath Icon; // 0x30
+		::Foundation::AssetPath Icon; // 0x28
+		::System::String* Title; // 0x38
 		::System::Int64 TimeCountDown; // 0x40
 
 		::System::Void _ctor()

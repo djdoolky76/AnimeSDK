@@ -1,0 +1,74 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class TextureFrameScreenPlayData;
+namespace MoleMole { class IVideoPlayer; }
+namespace MoleMole { class ScreenPlayer; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class Transform; }
+
+#define MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_CDENEKINJPK_OFFSET UNITYSDK_OFFSET(0x164B95D0)
+#define MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_EDBCNNNPDBA_OFFSET UNITYSDK_OFFSET(0x164B9D60)
+#define MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_JIDFBJJCFDF_OFFSET UNITYSDK_OFFSET(0x164B9610)
+#define MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x164B9BA0)
+#define MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_KFIODJGOPLA_OFFSET UNITYSDK_OFFSET(0x164BA280)
+#define MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_MEHFLLDCOKG_OFFSET UNITYSDK_OFFSET(0x164B9E60)
+#define MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_NBKJJDCPCPM_OFFSET UNITYSDK_OFFSET(0x164B9DF0)
+#define MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD__CTOR_OFFSET UNITYSDK_OFFSET(0x164B95C0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int MonoZhenzhenWeaponVideoScreenPlayer_FKBNDBCNADD_TypeDefinitionIndex = 76658;
+
+	class MonoZhenzhenWeaponVideoScreenPlayer_FKBNDBCNADD : public ::System::Object
+	{
+	public:
+		::System::Collections::Generic::List_1<::UnityEngine::Transform*>* LLOILOEOFPM; // 0x10
+		::UnityEngine::Transform* NKGNAPBKLOE; // 0x18
+		::TextureFrameScreenPlayData* GCCNJEMEOKI; // 0x20
+		::MoleMole::ScreenPlayer* CLIBGLEMJFE; // 0x28
+		::System::String* EOPNCEEMEBP; // 0x30
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD__CTOR_OFFSET))(this);
+		}
+
+		::System::Void CDENEKINJPK(::MoleMole::IVideoPlayer* ODLNPKLEJEJ)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::IVideoPlayer*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_CDENEKINJPK_OFFSET))(this, ODLNPKLEJEJ);
+		}
+
+		::System::Void JIDFBJJCFDF(::UnityEngine::Transform* PENADKMHHOH, ::UnityEngine::Transform* LMADHOPEOLB)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_JIDFBJJCFDF_OFFSET))(this, PENADKMHHOH, LMADHOPEOLB);
+		}
+
+		::System::Void KBMCCJFGBFI()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_KBMCCJFGBFI_OFFSET))(this);
+		}
+
+		::System::Void EDBCNNNPDBA()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_EDBCNNNPDBA_OFFSET))(this);
+		}
+
+		::System::Void NBKJJDCPCPM()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_NBKJJDCPCPM_OFFSET))(this);
+		}
+
+		::System::Void MEHFLLDCOKG(::UnityEngine::Transform* LMADHOPEOLB)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_MEHFLLDCOKG_OFFSET))(this, LMADHOPEOLB);
+		}
+
+		::System::Void KFIODJGOPLA()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZHENZHENWEAPONVIDEOSCREENPLAYER_FKBNDBCNADD_KFIODJGOPLA_OFFSET))(this);
+		}
+	};
+}

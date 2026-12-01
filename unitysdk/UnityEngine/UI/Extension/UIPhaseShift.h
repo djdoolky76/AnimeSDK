@@ -10,112 +10,112 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine::UI { class Graphic; }
 
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_GETMODIFIEDMATERIALPOST_OFFSET UNITYSDK_OFFSET(0x1C2E6380)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_GETMODIFIEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1C2E5E00)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_GET_GRAPHIC_OFFSET UNITYSDK_OFFSET(0x1C2E56A0)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_MODIFIERSORTORDER_OFFSET UNITYSDK_OFFSET(0x1C2E6840)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1C2E5A40)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_ONDIDAPPLYANIMATIONPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1C2E5D40)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1C2E5990)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1C2E58E0)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_SETDIRTY_OFFSET UNITYSDK_OFFSET(0x1C2E5870)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C2E6930)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2E6880)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1C2E6D40)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT___BASE_ONDIDAPPLYANIMATIONPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1C2E6DD0)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT___BASE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1C2E6E60)
-#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT___BASE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1C2E6EF0)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_GETMODIFIEDMATERIALPOST_OFFSET UNITYSDK_OFFSET(0x1CABDE40)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_GETMODIFIEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1CABD8C0)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_GET_GRAPHIC_OFFSET UNITYSDK_OFFSET(0x1CABD160)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_MODIFIERSORTORDER_OFFSET UNITYSDK_OFFSET(0x1CABE300)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1CABD500)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_ONDIDAPPLYANIMATIONPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1CABD800)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1CABD450)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1CABD3A0)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT_SETDIRTY_OFFSET UNITYSDK_OFFSET(0x1CABD330)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CABE3F0)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CABE340)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1CABE800)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT___BASE_ONDIDAPPLYANIMATIONPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1CABE890)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT___BASE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1CABE920)
+#define UNITYENGINE_UI_EXTENSION_UIPHASESHIFT___BASE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1CABE9B0)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UIPhaseShift_TypeDefinitionIndex = 55696;
+	inline static constexpr unsigned int UIPhaseShift_TypeDefinitionIndex = 44324;
 
 	class UIPhaseShift : public ::UnityEngine::EventSystems::UIBehaviour
 	{
 	public:
-		static ::System::Collections::IEnumerable** StaticGet_MaskChannels()
-		{
-			return (::System::Collections::IEnumerable**)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x4FE90);
-		}
 		static ::System::Collections::IEnumerable** StaticGet_SeparationModes()
 		{
-			return (::System::Collections::IEnumerable**)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x4FE98);
-		}
-		static ::System::Collections::IEnumerable** StaticGet_ColorModes()
-		{
-			return (::System::Collections::IEnumerable**)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x4FEA0);
+			return (::System::Collections::IEnumerable**)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x53AE0);
 		}
 		static ::System::Collections::IEnumerable** StaticGet_BlendModes()
 		{
-			return (::System::Collections::IEnumerable**)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x4FEA8);
+			return (::System::Collections::IEnumerable**)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x53AE8);
 		}
-		static ::System::Int32* StaticGet_MapWhiteTo()
+		static ::System::Collections::IEnumerable** StaticGet_ColorModes()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13000);
+			return (::System::Collections::IEnumerable**)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x53AF0);
 		}
-		static ::System::Int32* StaticGet_MapBlackTo()
+		static ::System::Collections::IEnumerable** StaticGet_MaskChannels()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13004);
-		}
-		static ::System::Int32* StaticGet_ChromaticMaskChannel()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13008);
+			return (::System::Collections::IEnumerable**)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x53AF8);
 		}
 		static ::System::Int32* StaticGet_ChromaticSeparationMode()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x1300C);
-		}
-		static ::System::Int32* StaticGet_SeparationDirR()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13010);
-		}
-		static ::System::Int32* StaticGet_ChromaticShiftB()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13014);
-		}
-		static ::System::Int32* StaticGet_Tint()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13018);
-		}
-		static ::System::Int32* StaticGet_ChromaticCenter()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x1301C);
-		}
-		static ::System::Int32* StaticGet_ChromaticShiftR()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13020);
-		}
-		static ::System::Int32* StaticGet_ChromaticDistance()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13024);
-		}
-		static ::System::Int32* StaticGet_DstFactor()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13028);
-		}
-		static ::System::Int32* StaticGet_CmySplit()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x1302C);
-		}
-		static ::System::Int32* StaticGet_ChromaticPower()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13030);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14F80);
 		}
 		static ::System::Int32* StaticGet_ChromaticMaskTex()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13034);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14F84);
 		}
-		static ::System::Int32* StaticGet_SeparationDirG()
+		static ::System::Int32* StaticGet_ChromaticDistance()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13038);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14F88);
 		}
-		static ::System::Int32* StaticGet_SeparationDirB()
+		static ::System::Int32* StaticGet_ChromaticCenter()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x1303C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14F8C);
+		}
+		static ::System::Int32* StaticGet_ChromaticShiftR()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14F90);
+		}
+		static ::System::Int32* StaticGet_ChromaticShiftB()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14F94);
+		}
+		static ::System::Int32* StaticGet_ChromaticMaskChannel()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14F98);
+		}
+		static ::System::Int32* StaticGet_ChromaticPower()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14F9C);
+		}
+		static ::System::Int32* StaticGet_MapBlackTo()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14FA0);
 		}
 		static ::System::Int32* StaticGet_ChromaticShiftG()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x13040);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14FA4);
+		}
+		static ::System::Int32* StaticGet_MapWhiteTo()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14FA8);
+		}
+		static ::System::Int32* StaticGet_CmySplit()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14FAC);
+		}
+		static ::System::Int32* StaticGet_Tint()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14FB0);
+		}
+		static ::System::Int32* StaticGet_SeparationDirG()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14FB4);
+		}
+		static ::System::Int32* StaticGet_SeparationDirR()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14FB8);
+		}
+		static ::System::Int32* StaticGet_SeparationDirB()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14FBC);
+		}
+		static ::System::Int32* StaticGet_DstFactor()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPhaseShift_TypeDefinitionIndex)->GetStaticField(0x14FC0);
 		}
 		// static const ::System::String* UIPhaseShiftMatPath; // 0x0
 		::UnityEngine::Color mapBlackTo; // 0x18

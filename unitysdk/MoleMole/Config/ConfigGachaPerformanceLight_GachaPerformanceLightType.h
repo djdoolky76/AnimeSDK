@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigGachaPerformanceLight_GachaPerformanceLightType_TypeDefinitionIndex = 59986;
+	inline static constexpr unsigned int ConfigGachaPerformanceLight_GachaPerformanceLightType_TypeDefinitionIndex = 67864;
 
 	enum class ConfigGachaPerformanceLight_GachaPerformanceLightType : ::System::Int32
 	{

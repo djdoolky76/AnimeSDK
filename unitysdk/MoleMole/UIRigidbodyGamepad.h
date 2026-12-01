@@ -9,41 +9,41 @@
 
 namespace MoleMole { class UIRigidbody; }
 
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_DIHCGHDHPJP_OFFSET UNITYSDK_OFFSET(0x14803B20)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_FNNGPEIIPNC_OFFSET UNITYSDK_OFFSET(0x148035B0)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_GCMIFBNEFCJ_OFFSET UNITYSDK_OFFSET(0x14804BA0)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_GET_UIRIGIDBODY_OFFSET UNITYSDK_OFFSET(0x148033E0)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_HCIFAAODNFK_OFFSET UNITYSDK_OFFSET(0x14803960)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_HEDKEJGHLJK_OFFSET UNITYSDK_OFFSET(0x14804AF0)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_IDDBBFMNJMP_OFFSET UNITYSDK_OFFSET(0x14803790)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_KMKNDCPHIHC_OFFSET UNITYSDK_OFFSET(0x14804AE0)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_LJCOLAGLNCC_OFFSET UNITYSDK_OFFSET(0x14804C50)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_LLBDDDHHBGN_OFFSET UNITYSDK_OFFSET(0x14804CE0)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD_MBCEBFOBHAM_OFFSET UNITYSDK_OFFSET(0x14804800)
-#define MOLEMOLE_UIRIGIDBODYGAMEPAD__CTOR_OFFSET UNITYSDK_OFFSET(0x14804A00)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_ADPMPBCICFE_OFFSET UNITYSDK_OFFSET(0x182192C0)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_CEIHBBFFGFM_OFFSET UNITYSDK_OFFSET(0x1821A580)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_CMAKNCFMEKO_OFFSET UNITYSDK_OFFSET(0x1821A630)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_ECIKKJHNBIJ_OFFSET UNITYSDK_OFFSET(0x1821A160)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_FOHGEOEKJKB_OFFSET UNITYSDK_OFFSET(0x182190F0)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_GET_UIRIGIDBODY_OFFSET UNITYSDK_OFFSET(0x18218D40)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_HIHLKINOMOF_OFFSET UNITYSDK_OFFSET(0x1821A640)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_KDNLBNEDKEC_OFFSET UNITYSDK_OFFSET(0x1821A440)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_KLBOCADNENK_OFFSET UNITYSDK_OFFSET(0x18218F10)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_OFPLOLGNGJL_OFFSET UNITYSDK_OFFSET(0x1821A4F0)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD_PPHPFGEBHAG_OFFSET UNITYSDK_OFFSET(0x18219480)
+#define MOLEMOLE_UIRIGIDBODYGAMEPAD__CTOR_OFFSET UNITYSDK_OFFSET(0x1821A360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRigidbodyGamepad_TypeDefinitionIndex = 50784;
+	inline static constexpr unsigned int UIRigidbodyGamepad_TypeDefinitionIndex = 71820;
 
 	class UIRigidbodyGamepad : public ::MoleMole::MonoGamepadModule
 	{
 	public:
-		::MoleMole::UIRigidbody* EJOIEAIMHMB; // 0xF0
-		::MoleMole::InputLogicEventType ClickEvent; // 0xF8
-		::MoleMole::InputLogicEventType DragEvent; // 0xFC
-		::System::Single DragSpeed; // 0x100
-		::System::Boolean ScreenAdpter; // 0x104
+		::MoleMole::UIRigidbody* LCPOBPFEKHP; // 0xF8
+		::MoleMole::InputLogicEventType ClickEvent; // 0x100
+		::MoleMole::InputLogicEventType DragEvent; // 0x104
+		::System::Single DragSpeed; // 0x108
+		::System::Boolean ScreenAdpter; // 0x10C
 		::System::Byte _padding0[0x3];
-		::System::Single DragMaxRadius; // 0x108
-		::System::Boolean EnableGyroGravity; // 0x10C
+		::System::Single DragMaxRadius; // 0x110
+		::System::Boolean EnableGyroGravity; // 0x114
 		::System::Byte _padding1[0x3];
-		::UnityEngine::Vector2 JCEGAIAIMMB; // 0x110
-		::UnityEngine::Vector2 BELEHOINMFC; // 0x118
-		::System::Nullable_1<::System::Int32> BECCLNOBJNC; // 0x120
-		::System::Boolean MIENEHBEAPF; // 0x128
+		::UnityEngine::Vector2 IDNBOPFPOCL; // 0x118
+		::UnityEngine::Vector2 PKHFIOBBECP; // 0x120
+		::System::Nullable_1<::System::Int32> LLEEFKKJPBD; // 0x128
+		::System::Boolean GHANKMDCDAA; // 0x130
 		::System::Byte _padding2[0x7];
-		::Il2CppArray<::UnityEngine::Vector3>* MLBJNGDKAPN; // 0x130
+		::Il2CppArray<::UnityEngine::Vector3>* CEPJHAOOBFN; // 0x138
 
 		::System::Void _ctor()
 		{
@@ -55,54 +55,54 @@ namespace MoleMole
 			return ((::MoleMole::UIRigidbody*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_GET_UIRIGIDBODY_OFFSET))(this);
 		}
 
-		::System::Void FNNGPEIIPNC()
+		::System::Void KLBOCADNENK()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_FNNGPEIIPNC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_KLBOCADNENK_OFFSET))(this);
 		}
 
-		::System::Void IDDBBFMNJMP(::System::Boolean MNDGBAGHIBF, ::System::Boolean GHGCCMKDIPO)
+		::System::Void FOHGEOEKJKB(::System::Boolean PJPBOHLAFDB, ::System::Boolean FDECNPCMKLO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_IDDBBFMNJMP_OFFSET))(this, MNDGBAGHIBF, GHGCCMKDIPO);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_FOHGEOEKJKB_OFFSET))(this, PJPBOHLAFDB, FDECNPCMKLO);
 		}
 
-		::System::Void HCIFAAODNFK()
+		::System::Void ADPMPBCICFE()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_HCIFAAODNFK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_ADPMPBCICFE_OFFSET))(this);
 		}
 
-		::System::Boolean DIHCGHDHPJP(::MoleMole::InputActionEvent PKBLAMDICKB)
+		::System::Boolean PPHPFGEBHAG(::MoleMole::InputActionEvent LKJHCNNEONL)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_DIHCGHDHPJP_OFFSET))(this, PKBLAMDICKB);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_PPHPFGEBHAG_OFFSET))(this, LKJHCNNEONL);
 		}
 
-		::System::Void MBCEBFOBHAM()
+		::System::Void ECIKKJHNBIJ()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_MBCEBFOBHAM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_ECIKKJHNBIJ_OFFSET))(this);
 		}
 
-		::System::Void KMKNDCPHIHC()
+		::System::Boolean KDNLBNEDKEC(::MoleMole::InputActionEvent JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_KMKNDCPHIHC_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_KDNLBNEDKEC_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Boolean HEDKEJGHLJK(::MoleMole::InputActionEvent MIALFKCCCPI)
+		::System::Void OFPLOLGNGJL()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_HEDKEJGHLJK_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_OFPLOLGNGJL_OFFSET))(this);
 		}
 
-		::System::Void GCMIFBNEFCJ()
+		::System::Void CEIHBBFFGFM()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_GCMIFBNEFCJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_CEIHBBFFGFM_OFFSET))(this);
 		}
 
-		::System::Void LJCOLAGLNCC()
+		::System::Void CMAKNCFMEKO(::System::Boolean JHCNJMPAMGC, ::System::Boolean HKHKMBJKEBI)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_LJCOLAGLNCC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_CMAKNCFMEKO_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 
-		::System::Void LLBDDDHHBGN(::System::Boolean MIALFKCCCPI, ::System::Boolean KMGKAIDEIBA)
+		::System::Void HIHLKINOMOF()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_LLBDDDHHBGN_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIGIDBODYGAMEPAD_HIHLKINOMOF_OFFSET))(this);
 		}
 	};
 }

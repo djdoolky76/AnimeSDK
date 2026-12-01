@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkMIDICcTypes_TypeDefinitionIndex = 33157;
+inline static constexpr unsigned int AkMIDICcTypes_TypeDefinitionIndex = 34065;
 
 enum class AkMIDICcTypes : ::System::Int32
 {

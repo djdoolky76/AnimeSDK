@@ -11,12 +11,12 @@ namespace System::Runtime::Remoting::Lifetime { class ILease; }
 namespace System::Runtime::Remoting::Lifetime { class Lease; }
 namespace System::Runtime::Remoting::Messaging { class IMessageSink; }
 
-#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY_ATTACHSERVEROBJECT_OFFSET UNITYSDK_OFFSET(0x1CC3ED20)
-#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY_CREATEOBJREF_OFFSET UNITYSDK_OFFSET(0x1CC3D1F0)
-#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY_DISPOSESERVEROBJECT_OFFSET UNITYSDK_OFFSET(0x1CC3F300)
-#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY_ONLIFETIMEEXPIRED_OFFSET UNITYSDK_OFFSET(0x1CC3F2B0)
-#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY_STARTTRACKINGLIFETIME_OFFSET UNITYSDK_OFFSET(0x1CC3D030)
-#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC3F2A0)
+#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY_ATTACHSERVEROBJECT_OFFSET UNITYSDK_OFFSET(0x1E39D680)
+#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY_CREATEOBJREF_OFFSET UNITYSDK_OFFSET(0x1E39BB50)
+#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY_DISPOSESERVEROBJECT_OFFSET UNITYSDK_OFFSET(0x1E39DC60)
+#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY_ONLIFETIMEEXPIRED_OFFSET UNITYSDK_OFFSET(0x1E39DC10)
+#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY_STARTTRACKINGLIFETIME_OFFSET UNITYSDK_OFFSET(0x1E39B990)
+#define SYSTEM_RUNTIME_REMOTING_SERVERIDENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E39DC00)
 
 namespace System::Runtime::Remoting
 {
@@ -25,11 +25,11 @@ namespace System::Runtime::Remoting
 	class ServerIdentity : public ::System::Runtime::Remoting::Identity
 	{
 	public:
-		::System::Runtime::Remoting::Lifetime::Lease* _lease; // 0x48
-		::System::Type* _objectType; // 0x50
+		::System::MarshalByRefObject* _serverObject; // 0x48
+		::System::Runtime::Remoting::Lifetime::Lease* _lease; // 0x50
 		::System::Runtime::Remoting::Messaging::IMessageSink* _serverSink; // 0x58
-		::System::Runtime::Remoting::Contexts::Context* _context; // 0x60
-		::System::MarshalByRefObject* _serverObject; // 0x68
+		::System::Type* _objectType; // 0x60
+		::System::Runtime::Remoting::Contexts::Context* _context; // 0x68
 
 		::System::Void _ctor(::System::String* objectUri, ::System::Runtime::Remoting::Contexts::Context* context, ::System::Type* objectType)
 		{

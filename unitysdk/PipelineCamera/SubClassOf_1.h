@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int SubClassOf_1_TypeDefinitionIndex = 36368;
+	inline static constexpr unsigned int SubClassOf_1_TypeDefinitionIndex = 37286;
 
 	template <typename T>
 	class SubClassOf_1 : public ::PipelineCamera::SerializableTypeClass

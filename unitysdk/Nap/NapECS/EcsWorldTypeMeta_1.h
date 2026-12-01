@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsWorldTypeMeta_1_TypeDefinitionIndex = 35921;
+	inline static constexpr unsigned int EcsWorldTypeMeta_1_TypeDefinitionIndex = 36927;
 
 	template <typename T>
 	class EcsWorldTypeMeta_1 : public ::System::Object

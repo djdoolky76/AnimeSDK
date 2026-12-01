@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIRABGACHAITEMROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14CBFA20)
+#define MOLEMOLE_UIRABGACHAITEMROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x158182B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABGachaItemRowWidgetController_Data_TypeDefinitionIndex = 82918;
+	inline static constexpr unsigned int UIRABGachaItemRowWidgetController_Data_TypeDefinitionIndex = 74549;
 
 	class UIRABGachaItemRowWidgetController_Data : public ::System::Object
 	{

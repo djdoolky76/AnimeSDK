@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVideoshopSuitItemWidgetController_VideoshopSuitItemData_TypeDefinitionIndex = 54558;
+	inline static constexpr unsigned int UIVideoshopSuitItemWidgetController_VideoshopSuitItemData_TypeDefinitionIndex = 71850;
 
 	struct alignas(4) UIVideoshopSuitItemWidgetController_VideoshopSuitItemData
 	{

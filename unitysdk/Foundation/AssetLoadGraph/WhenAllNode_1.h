@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int WhenAllNode_1_TypeDefinitionIndex = 8635;
+	inline static constexpr unsigned int WhenAllNode_1_TypeDefinitionIndex = 8495;
 
 	template <typename T>
 	class WhenAllNode_1

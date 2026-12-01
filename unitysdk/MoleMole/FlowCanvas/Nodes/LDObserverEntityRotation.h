@@ -8,26 +8,26 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDOBSERVERENTITYROTATION_ONCOMPLETEDCALLBACK_OFFSET UNITYSDK_OFFSET(0x139DC7E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDOBSERVERENTITYROTATION_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x139DBD40)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDOBSERVERENTITYROTATION_START_OFFSET UNITYSDK_OFFSET(0x139DBFC0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDOBSERVERENTITYROTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x139DC8F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDOBSERVERENTITYROTATION_ONCOMPLETEDCALLBACK_OFFSET UNITYSDK_OFFSET(0x1724CA60)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDOBSERVERENTITYROTATION_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1724BFC0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDOBSERVERENTITYROTATION_START_OFFSET UNITYSDK_OFFSET(0x1724C240)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDOBSERVERENTITYROTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1724CB70)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDObserverEntityRotation_TypeDefinitionIndex = 55008;
+	inline static constexpr unsigned int LDObserverEntityRotation_TypeDefinitionIndex = 82760;
 
 	class LDObserverEntityRotation : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Boolean>* listenAxisX; // 0xA8
-		::FlowCanvas::ValueInput_1<::UnityEngine::Vector3>* targetValueInput; // 0xB0
-		::FlowCanvas::FlowOutput* OnAbort; // 0xB8
-		::FlowCanvas::FlowOutput* OnComplete; // 0xC0
-		::FlowCanvas::ValueInput_1<::MoleMole::EntityHandle>* entity; // 0xC8
-		::FlowCanvas::ValueInput_1<::System::Single>* precision; // 0xD0
-		::FlowCanvas::ValueInput_1<::System::Boolean>* listenAxisY; // 0xD8
-		::FlowCanvas::ValueInput_1<::System::Boolean>* listenAxisZ; // 0xE0
+		::FlowCanvas::FlowOutput* OnComplete; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Single>* precision; // 0xB0
+		::FlowCanvas::ValueInput_1<::MoleMole::EntityHandle>* entity; // 0xB8
+		::FlowCanvas::ValueInput_1<::UnityEngine::Vector3>* targetValueInput; // 0xC0
+		::FlowCanvas::ValueInput_1<::System::Boolean>* listenAxisX; // 0xC8
+		::FlowCanvas::ValueInput_1<::System::Boolean>* listenAxisZ; // 0xD0
+		::FlowCanvas::FlowOutput* OnAbort; // 0xD8
+		::FlowCanvas::ValueInput_1<::System::Boolean>* listenAxisY; // 0xE0
 		::System::Int32 taskHandle; // 0xE8
 
 		::System::Void _ctor()

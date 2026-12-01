@@ -5,32 +5,32 @@
 namespace System { class String; }
 namespace UnityEngine::UI { class Text; }
 
-#define MOLEMOLE_MONOPHYSFPSINDICATOR_HJDBIJDJLJK_1_OFFSET UNITYSDK_OFFSET(0x1469B640)
-#define MOLEMOLE_MONOPHYSFPSINDICATOR_HJDBIJDJLJK_OFFSET UNITYSDK_OFFSET(0x1469B5F0)
-#define MOLEMOLE_MONOPHYSFPSINDICATOR_START_OFFSET UNITYSDK_OFFSET(0x1469AF70)
-#define MOLEMOLE_MONOPHYSFPSINDICATOR_UPDATE_OFFSET UNITYSDK_OFFSET(0x1469B170)
-#define MOLEMOLE_MONOPHYSFPSINDICATOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x1469B5E0)
-#define MOLEMOLE_MONOPHYSFPSINDICATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1469B550)
+#define MOLEMOLE_MONOPHYSFPSINDICATOR_JFEBDCGEBFP_1_OFFSET UNITYSDK_OFFSET(0x164B65B0)
+#define MOLEMOLE_MONOPHYSFPSINDICATOR_JFEBDCGEBFP_OFFSET UNITYSDK_OFFSET(0x164B6560)
+#define MOLEMOLE_MONOPHYSFPSINDICATOR_START_OFFSET UNITYSDK_OFFSET(0x164B5EE0)
+#define MOLEMOLE_MONOPHYSFPSINDICATOR_UPDATE_OFFSET UNITYSDK_OFFSET(0x164B60E0)
+#define MOLEMOLE_MONOPHYSFPSINDICATOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x164B6550)
+#define MOLEMOLE_MONOPHYSFPSINDICATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x164B64C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoPhysFPSIndicator_TypeDefinitionIndex = 77003;
+	inline static constexpr unsigned int MonoPhysFPSIndicator_TypeDefinitionIndex = 60110;
 
 	class MonoPhysFPSIndicator : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		static ::System::Boolean* StaticGet_CollectAndroidPssMemory()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MonoPhysFPSIndicator_TypeDefinitionIndex)->GetStaticField(0x14420);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MonoPhysFPSIndicator_TypeDefinitionIndex)->GetStaticField(0x16540);
 		}
 		::System::Single updateInterval; // 0x18
 		::System::Single fps; // 0x1C
-		::System::Single JPIHKNPJKPH; // 0x20
-		::System::Int32 PBKKBEKPPPK; // 0x24
-		::System::Single OPOFPMMNPGO; // 0x28
-		::System::Int32 NAHBOKJECKM; // 0x2C
-		::UnityEngine::UI::Text* HEOFBENDNID; // 0x30
-		::Il2CppArray<::System::UInt64>* KOKGOJPFDEP; // 0x38
+		::System::Single HFHDJBBMPMH; // 0x20
+		::System::Int32 AKDHPNNKNDC; // 0x24
+		::System::Single KNGNPCIMLIG; // 0x28
+		::System::Int32 NPNCAMEIELC; // 0x2C
+		::UnityEngine::UI::Text* OIMLPPMIEAL; // 0x30
+		::Il2CppArray<::System::UInt64>* HOFDFHDNFHA; // 0x38
 
 		::System::Void _ctor()
 		{
@@ -52,14 +52,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOPHYSFPSINDICATOR_UPDATE_OFFSET))(this);
 		}
 
-		static ::System::String* HJDBIJDJLJK(::System::UInt64 EEDDICPIOCN)
+		static ::System::String* JFEBDCGEBFP(::System::UInt64 DGLDPDOBKLN)
 		{
-			return ((::System::String*(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOPHYSFPSINDICATOR_HJDBIJDJLJK_OFFSET))(EEDDICPIOCN);
+			return ((::System::String*(*)(::System::UInt64))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOPHYSFPSINDICATOR_JFEBDCGEBFP_OFFSET))(DGLDPDOBKLN);
 		}
 
-		static ::System::String* HJDBIJDJLJK_1(::System::Int64 EEDDICPIOCN)
+		static ::System::String* JFEBDCGEBFP_1(::System::Int64 DGLDPDOBKLN)
 		{
-			return ((::System::String*(*)(::System::Int64))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOPHYSFPSINDICATOR_HJDBIJDJLJK_1_OFFSET))(EEDDICPIOCN);
+			return ((::System::String*(*)(::System::Int64))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOPHYSFPSINDICATOR_JFEBDCGEBFP_1_OFFSET))(DGLDPDOBKLN);
 		}
 	};
 }

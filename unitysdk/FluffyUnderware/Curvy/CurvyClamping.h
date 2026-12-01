@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvyClamping_TypeDefinitionIndex = 37685;
+	inline static constexpr unsigned int CurvyClamping_TypeDefinitionIndex = 38441;
 
 	enum class CurvyClamping : ::System::Int32
 	{

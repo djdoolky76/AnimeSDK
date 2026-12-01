@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_VECTOR3SUBTRACT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EF88250)
-#define FLOWCANVAS_NODES_VECTOR3SUBTRACT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF88280)
+#define FLOWCANVAS_NODES_VECTOR3SUBTRACT_INVOKE_OFFSET UNITYSDK_OFFSET(0x20628830)
+#define FLOWCANVAS_NODES_VECTOR3SUBTRACT__CTOR_OFFSET UNITYSDK_OFFSET(0x20628860)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int Vector3Subtract_TypeDefinitionIndex = 30683;
+	inline static constexpr unsigned int Vector3Subtract_TypeDefinitionIndex = 31481;
 
 	class Vector3Subtract
 	{

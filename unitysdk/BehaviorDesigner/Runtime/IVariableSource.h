@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int IVariableSource_TypeDefinitionIndex = 33426;
+	inline static constexpr unsigned int IVariableSource_TypeDefinitionIndex = 34334;
 
 	class IVariableSource
 	{

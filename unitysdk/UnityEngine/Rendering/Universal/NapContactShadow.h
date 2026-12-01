@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/NapContactShadow_NativeSRP.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCONTACTSHADOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1D28F420)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCONTACTSHADOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1E754560)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapContactShadow_TypeDefinitionIndex = 27059;
+	inline static constexpr unsigned int NapContactShadow_TypeDefinitionIndex = 27266;
 
 	class NapContactShadow : public ::UnityEngine::NAPRenderPipeline0::NapContactShadow_NativeSRP
 	{

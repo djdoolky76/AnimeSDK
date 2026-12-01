@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class PPDNMFONAEH;
+class EOKMBNIIBAP;
 
-#define MOLEMOLE_COINBRUSHINGWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x192242F0)
+#define MOLEMOLE_COINBRUSHINGWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1493C170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CoinBrushingWidgetContext_TypeDefinitionIndex = 45437;
+	inline static constexpr unsigned int CoinBrushingWidgetContext_TypeDefinitionIndex = 95913;
 
 	class CoinBrushingWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::PPDNMFONAEH* EntryData; // 0x28
+		::EOKMBNIIBAP* EntryData; // 0x28
 
 		::System::Void _ctor()
 		{

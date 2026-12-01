@@ -5,20 +5,20 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BIGTVMOVEFIREEFFECT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1929EF20)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BIGTVMOVEFIREEFFECT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1929EF60)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BIGTVMOVEFIREEFFECT___C___CCTOR_B__12_0_OFFSET UNITYSDK_OFFSET(0x1929EF70)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BIGTVMOVEFIREEFFECT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1BC9EFF0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BIGTVMOVEFIREEFFECT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC9F030)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BIGTVMOVEFIREEFFECT___C___CCTOR_B__12_0_OFFSET UNITYSDK_OFFSET(0x1BC9F040)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_BigTVMoveFireEffect___c_TypeDefinitionIndex = 46342;
+	inline static constexpr unsigned int ConfigHollowChessboard_BigTVMoveFireEffect___c_TypeDefinitionIndex = 88349;
 
 	class ConfigHollowChessboard_BigTVMoveFireEffect___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ConfigHollowChessboard_BigTVMoveFireEffect___c_TypeDefinitionIndex)->GetStaticField(0x3E970);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ConfigHollowChessboard_BigTVMoveFireEffect___c_TypeDefinitionIndex)->GetStaticField(0x41AB0);
 		}
 
 		static ::System::Void _cctor()

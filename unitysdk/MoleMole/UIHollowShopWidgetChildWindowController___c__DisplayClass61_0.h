@@ -8,18 +8,18 @@ namespace System { template <typename T1, typename T2, typename T3> class Action
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI::Extension { class UITabButtonGroup; }
 
-#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18F2D360)
+#define MOLEMOLE_UIHOLLOWSHOPWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS61_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C64EF40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowShopWidgetChildWindowController___c__DisplayClass61_0_TypeDefinitionIndex = 61291;
+	inline static constexpr unsigned int UIHollowShopWidgetChildWindowController___c__DisplayClass61_0_TypeDefinitionIndex = 79272;
 
 	class UIHollowShopWidgetChildWindowController___c__DisplayClass61_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIHollowShopWidgetChildWindowController* __4__this; // 0x10
-		::UnityEngine::UI::Extension::UITabButtonGroup* group; // 0x18
-		::System::Action_3<::UnityEngine::Transform*, ::System::Int32, ::System::Action*>* callback; // 0x20
+		::System::Action_3<::UnityEngine::Transform*, ::System::Int32, ::System::Action*>* callback; // 0x10
+		::MoleMole::UIHollowShopWidgetChildWindowController* __4__this; // 0x18
+		::UnityEngine::UI::Extension::UITabButtonGroup* group; // 0x20
 
 		::System::Void _ctor()
 		{

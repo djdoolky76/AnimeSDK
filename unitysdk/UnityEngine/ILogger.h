@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ILogger_TypeDefinitionIndex = 5289;
+	inline static constexpr unsigned int ILogger_TypeDefinitionIndex = 5290;
 
 	class ILogger
 	{

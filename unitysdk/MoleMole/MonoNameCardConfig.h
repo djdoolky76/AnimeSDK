@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MONONAMECARDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11940EC0)
+#define MOLEMOLE_MONONAMECARDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16E88260)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoNameCardConfig_TypeDefinitionIndex = 83923;
+	inline static constexpr unsigned int MonoNameCardConfig_TypeDefinitionIndex = 80892;
 
 	class MonoNameCardConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace ClipperLib
 {
-	inline static constexpr unsigned int JoinType_TypeDefinitionIndex = 32871;
+	inline static constexpr unsigned int JoinType_TypeDefinitionIndex = 33779;
 
 	enum class JoinType : ::System::Int32
 	{

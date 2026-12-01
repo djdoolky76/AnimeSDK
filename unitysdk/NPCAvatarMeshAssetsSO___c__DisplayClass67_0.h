@@ -4,10 +4,10 @@
 
 class NPCAvatarMeshAssetsSO_FNPCAvatarLodMeshAssets;
 
-#define NPCAVATARMESHASSETSSO___C__DISPLAYCLASS67_0__ADDMESHASSETS_B__0_OFFSET UNITYSDK_OFFSET(0x114B3210)
-#define NPCAVATARMESHASSETSSO___C__DISPLAYCLASS67_0__CTOR_OFFSET UNITYSDK_OFFSET(0x114B3200)
+#define NPCAVATARMESHASSETSSO___C__DISPLAYCLASS67_0__ADDMESHASSETS_B__0_OFFSET UNITYSDK_OFFSET(0xC918FB0)
+#define NPCAVATARMESHASSETSSO___C__DISPLAYCLASS67_0__CTOR_OFFSET UNITYSDK_OFFSET(0xC918FA0)
 
-inline static constexpr unsigned int NPCAvatarMeshAssetsSO___c__DisplayClass67_0_TypeDefinitionIndex = 48082;
+inline static constexpr unsigned int NPCAvatarMeshAssetsSO___c__DisplayClass67_0_TypeDefinitionIndex = 66620;
 
 class NPCAvatarMeshAssetsSO___c__DisplayClass67_0 : public ::System::Object
 {

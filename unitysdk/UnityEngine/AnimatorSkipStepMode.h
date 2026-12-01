@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimatorSkipStepMode_TypeDefinitionIndex = 6634;
+	inline static constexpr unsigned int AnimatorSkipStepMode_TypeDefinitionIndex = 6637;
 
 	enum class AnimatorSkipStepMode : ::System::Int32
 	{

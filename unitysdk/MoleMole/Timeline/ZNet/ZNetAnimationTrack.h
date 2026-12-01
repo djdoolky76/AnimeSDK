@@ -4,11 +4,11 @@
 
 namespace UnityEngine::Timeline { class TrackAsset; }
 
-#define MOLEMOLE_TIMELINE_ZNET_ZNETANIMATIONTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0E6A10)
+#define MOLEMOLE_TIMELINE_ZNET_ZNETANIMATIONTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1DDDDC10)
 
 namespace MoleMole::Timeline::ZNet
 {
-	inline static constexpr unsigned int ZNetAnimationTrack_TypeDefinitionIndex = 83503;
+	inline static constexpr unsigned int ZNetAnimationTrack_TypeDefinitionIndex = 50979;
 
 	class ZNetAnimationTrack : public ::UnityEngine::Timeline::AnimationTrack
 	{

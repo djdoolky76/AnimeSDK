@@ -7,12 +7,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGTARGETVALUES_GETALLTARGETVALUEKEYS_OFFSET UNITYSDK_OFFSET(0x11EA2340)
-#define MOLEMOLE_CONFIG_CONFIGTARGETVALUES__CTOR_OFFSET UNITYSDK_OFFSET(0x11EA2530)
+#define MOLEMOLE_CONFIG_CONFIGTARGETVALUES_GETALLTARGETVALUEKEYS_OFFSET UNITYSDK_OFFSET(0x1DCAFFF0)
+#define MOLEMOLE_CONFIG_CONFIGTARGETVALUES__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB01E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigTargetValues_TypeDefinitionIndex = 70756;
+	inline static constexpr unsigned int ConfigTargetValues_TypeDefinitionIndex = 70780;
 
 	class ConfigTargetValues : public ::Foundation::MihoyoSerializedScriptableObject
 	{

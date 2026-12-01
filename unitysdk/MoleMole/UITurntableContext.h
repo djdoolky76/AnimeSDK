@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UITURNTABLECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12BFF730)
+#define MOLEMOLE_UITURNTABLECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13E32990)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITurntableContext_TypeDefinitionIndex = 86118;
+	inline static constexpr unsigned int UITurntableContext_TypeDefinitionIndex = 64880;
 
 	class UITurntableContext : public ::MoleMole::UIControllerContextBase
 	{

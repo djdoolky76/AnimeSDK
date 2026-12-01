@@ -12,26 +12,26 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 
-#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_CLEARDATA_OFFSET UNITYSDK_OFFSET(0x1FC30900)
-#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_GETMATERIALKEY_OFFSET UNITYSDK_OFFSET(0x1FC32C90)
-#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_RECORDERFRAMEINFO_OFFSET UNITYSDK_OFFSET(0x1FC30A30)
-#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_RECORDERFRAME_OFFSET UNITYSDK_OFFSET(0x1FC30A00)
-#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_SETINSTANCEMATERIAL_OFFSET UNITYSDK_OFFSET(0x1FC31AA0)
-#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_SETMATERIALPROPERTYBLOCK_OFFSET UNITYSDK_OFFSET(0x1FC31350)
-#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_UPDATEINSTANCEMATERIAL_OFFSET UNITYSDK_OFFSET(0x1FC319E0)
-#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC32D50)
+#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_CLEARDATA_OFFSET UNITYSDK_OFFSET(0x21375BB0)
+#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_GETMATERIALKEY_OFFSET UNITYSDK_OFFSET(0x21377F40)
+#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_RECORDERFRAMEINFO_OFFSET UNITYSDK_OFFSET(0x21375CE0)
+#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_RECORDERFRAME_OFFSET UNITYSDK_OFFSET(0x21375CB0)
+#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_SETINSTANCEMATERIAL_OFFSET UNITYSDK_OFFSET(0x21376D50)
+#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_SETMATERIALPROPERTYBLOCK_OFFSET UNITYSDK_OFFSET(0x21376600)
+#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER_UPDATEINSTANCEMATERIAL_OFFSET UNITYSDK_OFFSET(0x21376C90)
+#define MOLEMOLE_TIMELINE_SOURCEFRAMERECORDER__CTOR_OFFSET UNITYSDK_OFFSET(0x21378000)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int SourceFrameRecorder_TypeDefinitionIndex = 32271;
+	inline static constexpr unsigned int SourceFrameRecorder_TypeDefinitionIndex = 33179;
 
 	class SourceFrameRecorder : public ::System::Object
 	{
 	public:
 		// static const ::System::String* MaterialFrameKey; // 0x0
-		::System::Collections::Generic::List_1<::System::Int32>* propertyIDs; // 0x10
-		::System::Collections::Generic::List_1<::MoleMole::Timeline::ColorRecorderUnit*>* recorderUnitCs; // 0x18
-		::System::Collections::Generic::List_1<::MoleMole::Timeline::TextureRecorderUnit*>* recorderUnitTs; // 0x20
+		::System::Collections::Generic::List_1<::MoleMole::Timeline::ColorRecorderUnit*>* recorderUnitCs; // 0x10
+		::System::Collections::Generic::List_1<::MoleMole::Timeline::TextureRecorderUnit*>* recorderUnitTs; // 0x18
+		::System::Collections::Generic::List_1<::System::Int32>* propertyIDs; // 0x20
 		::System::Collections::Generic::List_1<::MoleMole::Timeline::Vector4RecorderUnit*>* recorderUnitV4s; // 0x28
 		::System::Collections::Generic::List_1<::MoleMole::Timeline::FloatRecorderUnit*>* recorderUnitFs; // 0x30
 		::System::Double frameTime; // 0x38

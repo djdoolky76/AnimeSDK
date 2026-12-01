@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ExcelConfigUtil_TypeDefinitionIndex = 7877;
+	inline static constexpr unsigned int ExcelConfigUtil_TypeDefinitionIndex = 8281;
 
 	class ExcelConfigUtil : public ::System::Object
 	{

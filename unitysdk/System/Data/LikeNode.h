@@ -9,13 +9,13 @@ namespace System::Data { class DataRow; }
 namespace System::Data { class DataTable; }
 namespace System::Data { class ExpressionNode; }
 
-#define SYSTEM_DATA_LIKENODE_ANALYZEPATTERN_OFFSET UNITYSDK_OFFSET(0x1EFE3890)
-#define SYSTEM_DATA_LIKENODE_EVAL_OFFSET UNITYSDK_OFFSET(0x1EFE3160)
-#define SYSTEM_DATA_LIKENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFE24B0)
+#define SYSTEM_DATA_LIKENODE_ANALYZEPATTERN_OFFSET UNITYSDK_OFFSET(0x2065BBA0)
+#define SYSTEM_DATA_LIKENODE_EVAL_OFFSET UNITYSDK_OFFSET(0x2065B470)
+#define SYSTEM_DATA_LIKENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x2065A7C0)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int LikeNode_TypeDefinitionIndex = 37291;
+	inline static constexpr unsigned int LikeNode_TypeDefinitionIndex = 38209;
 
 	class LikeNode : public ::System::Data::BinaryNode
 	{

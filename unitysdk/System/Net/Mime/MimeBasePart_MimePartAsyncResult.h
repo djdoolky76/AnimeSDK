@@ -6,7 +6,7 @@ namespace System { class AsyncCallback; }
 namespace System { class Object; }
 namespace System::Net::Mime { class MimeBasePart; }
 
-#define SYSTEM_NET_MIME_MIMEBASEPART_MIMEPARTASYNCRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC52310)
+#define SYSTEM_NET_MIME_MIMEBASEPART_MIMEPARTASYNCRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x203B3B00)
 
 namespace System::Net::Mime
 {

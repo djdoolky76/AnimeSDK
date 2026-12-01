@@ -4,7 +4,7 @@
 
 namespace FlowCanvas
 {
-	inline static constexpr unsigned int ValueHandler_1_TypeDefinitionIndex = 29380;
+	inline static constexpr unsigned int ValueHandler_1_TypeDefinitionIndex = 31649;
 
 	template <typename T>
 	class ValueHandler_1 : public ::System::MulticastDelegate

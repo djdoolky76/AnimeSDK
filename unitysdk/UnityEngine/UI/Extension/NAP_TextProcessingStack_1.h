@@ -4,7 +4,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int NAP_TextProcessingStack_1_TypeDefinitionIndex = 81109;
+	inline static constexpr unsigned int NAP_TextProcessingStack_1_TypeDefinitionIndex = 39670;
 
 	template <typename T>
 	struct alignas(8) NAP_TextProcessingStack_1

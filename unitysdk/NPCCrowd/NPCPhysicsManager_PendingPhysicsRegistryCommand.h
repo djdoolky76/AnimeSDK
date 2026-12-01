@@ -5,11 +5,11 @@
 
 namespace NPCCrowd::Ability { class NPCAbility; }
 
-#define NPCCROWD_NPCPHYSICSMANAGER_PENDINGPHYSICSREGISTRYCOMMAND__CTOR_OFFSET UNITYSDK_OFFSET(0x36F120)
+#define NPCCROWD_NPCPHYSICSMANAGER_PENDINGPHYSICSREGISTRYCOMMAND__CTOR_OFFSET UNITYSDK_OFFSET(0x38A570)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPhysicsManager_PendingPhysicsRegistryCommand_TypeDefinitionIndex = 67733;
+	inline static constexpr unsigned int NPCPhysicsManager_PendingPhysicsRegistryCommand_TypeDefinitionIndex = 53991;
 
 	struct alignas(8) NPCPhysicsManager_PendingPhysicsRegistryCommand
 	{

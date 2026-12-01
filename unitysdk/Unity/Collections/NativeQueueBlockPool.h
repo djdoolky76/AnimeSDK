@@ -4,19 +4,19 @@
 
 namespace System { class EventArgs; }
 
-#define UNITY_COLLECTIONS_NATIVEQUEUEBLOCKPOOL_GET_QUEUEBLOCKPOOL_OFFSET UNITYSDK_OFFSET(0x2000E5D0)
-#define UNITY_COLLECTIONS_NATIVEQUEUEBLOCKPOOL_ONDOMAINUNLOAD_OFFSET UNITYSDK_OFFSET(0x2000E790)
+#define UNITY_COLLECTIONS_NATIVEQUEUEBLOCKPOOL_GET_QUEUEBLOCKPOOL_OFFSET UNITYSDK_OFFSET(0x21789FA0)
+#define UNITY_COLLECTIONS_NATIVEQUEUEBLOCKPOOL_ONDOMAINUNLOAD_OFFSET UNITYSDK_OFFSET(0x2178A160)
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int NativeQueueBlockPool_TypeDefinitionIndex = 18024;
+	inline static constexpr unsigned int NativeQueueBlockPool_TypeDefinitionIndex = 18584;
 
 	class NativeQueueBlockPool : public ::System::Object
 	{
 	public:
 		static ::PVOID* StaticGet_pData()
 		{
-			return (::PVOID*)Il2CppClass::FromTypeDefinitionIndex(NativeQueueBlockPool_TypeDefinitionIndex)->GetStaticField(0x4110);
+			return (::PVOID*)Il2CppClass::FromTypeDefinitionIndex(NativeQueueBlockPool_TypeDefinitionIndex)->GetStaticField(0x44B0);
 		}
 
 		static ::PVOID get_QueueBlockPool()

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int PassType_TypeDefinitionIndex = 6187;
+	inline static constexpr unsigned int PassType_TypeDefinitionIndex = 6190;
 
 	enum class PassType : ::System::Int32
 	{

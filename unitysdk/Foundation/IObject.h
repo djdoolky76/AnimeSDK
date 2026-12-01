@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IObject_TypeDefinitionIndex = 8845;
+	inline static constexpr unsigned int IObject_TypeDefinitionIndex = 9068;
 
 	class IObject
 	{

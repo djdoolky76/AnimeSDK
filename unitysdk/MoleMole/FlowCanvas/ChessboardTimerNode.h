@@ -8,40 +8,40 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace FlowCanvas { template <typename T> class ValueOutput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE_ADVANCE_OFFSET UNITYSDK_OFFSET(0x10D08E50)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x10D089C0)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE_RESETCOUNT_OFFSET UNITYSDK_OFFSET(0x10D08CA0)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE_START_OFFSET UNITYSDK_OFFSET(0x10D08CF0)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE_STOP_OFFSET UNITYSDK_OFFSET(0x10D08C00)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x10D08FC0)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__REGISTERPORTS_B__14_0_OFFSET UNITYSDK_OFFSET(0x10D09000)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__REGISTERPORTS_B__14_1_OFFSET UNITYSDK_OFFSET(0x10D09030)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__REGISTERPORTS_B__14_2_OFFSET UNITYSDK_OFFSET(0x10D09060)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__REGISTERPORTS_B__14_3_OFFSET UNITYSDK_OFFSET(0x10D09090)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__REGISTERPORTS_B__14_4_OFFSET UNITYSDK_OFFSET(0x10D090A0)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE_ADVANCE_OFFSET UNITYSDK_OFFSET(0x12A819E0)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x12A81530)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE_RESETCOUNT_OFFSET UNITYSDK_OFFSET(0x12A81820)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE_START_OFFSET UNITYSDK_OFFSET(0x12A81880)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE_STOP_OFFSET UNITYSDK_OFFSET(0x12A81770)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x12A81B50)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__REGISTERPORTS_B__14_0_OFFSET UNITYSDK_OFFSET(0x12A81B90)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__REGISTERPORTS_B__14_1_OFFSET UNITYSDK_OFFSET(0x12A81BC0)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__REGISTERPORTS_B__14_2_OFFSET UNITYSDK_OFFSET(0x12A81BF0)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__REGISTERPORTS_B__14_3_OFFSET UNITYSDK_OFFSET(0x12A81C20)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDTIMERNODE__REGISTERPORTS_B__14_4_OFFSET UNITYSDK_OFFSET(0x12A81C30)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessboardTimerNode_TypeDefinitionIndex = 76272;
+	inline static constexpr unsigned int ChessboardTimerNode_TypeDefinitionIndex = 48380;
 
 	class ChessboardTimerNode : public ::MoleMole::FlowCanvas::ChessboardFlowNode
 	{
 	public:
 		::FlowCanvas::FlowOutput* _then; // 0xA8
-		::FlowCanvas::ValueOutput_1<::System::Single>* _totalTime; // 0xB0
-		::FlowCanvas::FlowInput* _stop; // 0xB8
-		::FlowCanvas::FlowOutput* _finish; // 0xC0
-		::FlowCanvas::ValueOutput_1<::System::Single>* _leftTime; // 0xC8
-		::FlowCanvas::FlowOutput* _update; // 0xD0
+		::FlowCanvas::FlowOutput* _update; // 0xB0
+		::FlowCanvas::FlowInput* _pause; // 0xB8
+		::FlowCanvas::ValueOutput_1<::System::Single>* _leftTime; // 0xC0
+		::FlowCanvas::FlowInput* _resume; // 0xC8
+		::FlowCanvas::FlowInput* _start; // 0xD0
 		::FlowCanvas::ValueInput_1<::System::Single>* _inTotalTime; // 0xD8
 		::FlowCanvas::FlowInput* _advance; // 0xE0
-		::FlowCanvas::FlowInput* _pause; // 0xE8
-		::FlowCanvas::FlowInput* _resume; // 0xF0
-		::FlowCanvas::FlowInput* _start; // 0xF8
-		::System::Boolean inCounting; // 0x100
+		::FlowCanvas::ValueOutput_1<::System::Single>* _totalTime; // 0xE8
+		::FlowCanvas::FlowOutput* _finish; // 0xF0
+		::FlowCanvas::FlowInput* _stop; // 0xF8
+		::System::Single _leftTimeValue; // 0x100
+		::System::Boolean inCounting; // 0x104
 		::System::Byte _padding0[0x3];
-		::System::Single _totalTimeValue; // 0x104
-		::System::Single _leftTimeValue; // 0x108
+		::System::Single _totalTimeValue; // 0x108
 
 		::System::Void _ctor()
 		{

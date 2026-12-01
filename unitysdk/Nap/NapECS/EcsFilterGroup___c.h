@@ -4,20 +4,20 @@
 
 namespace Nap::NapECS { class EcsComponent; }
 
-#define NAP_NAPECS_ECSFILTERGROUP___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CE0CE20)
-#define NAP_NAPECS_ECSFILTERGROUP___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE0CE60)
-#define NAP_NAPECS_ECSFILTERGROUP___C___CCTOR_B__17_0_OFFSET UNITYSDK_OFFSET(0x1CE0CE70)
+#define NAP_NAPECS_ECSFILTERGROUP___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4269E0)
+#define NAP_NAPECS_ECSFILTERGROUP___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E426A20)
+#define NAP_NAPECS_ECSFILTERGROUP___C___CCTOR_B__17_0_OFFSET UNITYSDK_OFFSET(0x1E426A30)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsFilterGroup___c_TypeDefinitionIndex = 35939;
+	inline static constexpr unsigned int EcsFilterGroup___c_TypeDefinitionIndex = 36915;
 
 	class EcsFilterGroup___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(EcsFilterGroup___c_TypeDefinitionIndex)->GetStaticField(0x2B730);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(EcsFilterGroup___c_TypeDefinitionIndex)->GetStaticField(0x2CB10);
 		}
 
 		static ::System::Void _cctor()

@@ -9,9 +9,9 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MONOUIFOCUSINPUTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x12FC5FE0)
+#define MONOUIFOCUSINPUTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x17203220)
 
-inline static constexpr unsigned int MonoUIFocusInputGroup_TypeDefinitionIndex = 41960;
+inline static constexpr unsigned int MonoUIFocusInputGroup_TypeDefinitionIndex = 46937;
 
 class MonoUIFocusInputGroup : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 {

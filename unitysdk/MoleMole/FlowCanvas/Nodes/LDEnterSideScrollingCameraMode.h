@@ -3,12 +3,12 @@
 
 namespace MoleMole::Cameras { class SideScrollingCameraRuntimeParam; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDENTERSIDESCROLLINGCAMERAMODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x130C6F30)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDENTERSIDESCROLLINGCAMERAMODE__CTOR_OFFSET UNITYSDK_OFFSET(0x130C7050)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDENTERSIDESCROLLINGCAMERAMODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1C2D3580)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDENTERSIDESCROLLINGCAMERAMODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2D36A0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDEnterSideScrollingCameraMode_TypeDefinitionIndex = 89593;
+	inline static constexpr unsigned int LDEnterSideScrollingCameraMode_TypeDefinitionIndex = 70480;
 
 	class LDEnterSideScrollingCameraMode
 	{

@@ -5,13 +5,13 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB7F960)
-#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7F9A0)
-#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE___C__SET_PATHS_B__12_0_OFFSET UNITYSDK_OFFSET(0x1FB7F9B0)
+#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x212D9060)
+#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x212D90A0)
+#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE___C__SET_PATHS_B__12_0_OFFSET UNITYSDK_OFFSET(0x212D90B0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int AssetSelectorAttribute___c_TypeDefinitionIndex = 7271;
+	inline static constexpr unsigned int AssetSelectorAttribute___c_TypeDefinitionIndex = 7276;
 
 	class AssetSelectorAttribute___c : public ::System::Object
 	{

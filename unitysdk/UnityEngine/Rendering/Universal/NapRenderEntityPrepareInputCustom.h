@@ -7,7 +7,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapRenderEntityPrepareInputCustom_TypeDefinitionIndex = 26776;
+	inline static constexpr unsigned int NapRenderEntityPrepareInputCustom_TypeDefinitionIndex = 28026;
 
 	struct alignas(4) NapRenderEntityPrepareInputCustom
 	{

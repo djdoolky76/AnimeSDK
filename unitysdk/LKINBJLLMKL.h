@@ -1,0 +1,107 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HMFKLNIKKFM.h"
+
+class EBCLJGKEICM;
+class FBHGBBPGIDE;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine::UI { class Text; }
+
+#define LKINBJLLMKL_ABILFPBAOBK_OFFSET UNITYSDK_OFFSET(0x136024E0)
+#define LKINBJLLMKL_AOAIBIIPAEI_OFFSET UNITYSDK_OFFSET(0x13602510)
+#define LKINBJLLMKL_APACJNJCAKA_OFFSET UNITYSDK_OFFSET(0x13602560)
+#define LKINBJLLMKL_BLLFAOECIDA_OFFSET UNITYSDK_OFFSET(0x13602500)
+#define LKINBJLLMKL_CIHGBCFAKDJ_OFFSET UNITYSDK_OFFSET(0x13602540)
+#define LKINBJLLMKL_HMBKKCENOBN_OFFSET UNITYSDK_OFFSET(0x136024F0)
+#define LKINBJLLMKL_HPAMJAHAMHG_OFFSET UNITYSDK_OFFSET(0x13602550)
+#define LKINBJLLMKL_JAAPNBLHPHM_OFFSET UNITYSDK_OFFSET(0x13602530)
+#define LKINBJLLMKL_MNFBLGMHDBM_OFFSET UNITYSDK_OFFSET(0x136024D0)
+#define LKINBJLLMKL_OBACOPBPOBJ_OFFSET UNITYSDK_OFFSET(0x13602520)
+#define LKINBJLLMKL_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x13602110)
+#define LKINBJLLMKL_PBHNDPLMOKE_OFFSET UNITYSDK_OFFSET(0x136021D0)
+#define LKINBJLLMKL_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x13601F30)
+#define LKINBJLLMKL__CTOR_OFFSET UNITYSDK_OFFSET(0x13602440)
+
+inline static constexpr unsigned int LKINBJLLMKL_TypeDefinitionIndex = 81793;
+
+class LKINBJLLMKL : public ::HMFKLNIKKFM
+{
+public:
+	::UnityEngine::UI::Text* _CFLFGFFEMBM_k__BackingField; // 0x28
+	::FBHGBBPGIDE* _EKDEAAFCHKO_k__BackingField; // 0x30
+	::EBCLJGKEICM* _LEKHFOPBCHG_k__BackingField; // 0x38
+	::FBHGBBPGIDE* _MNIFJHKIALN_k__BackingField; // 0x40
+	::UnityEngine::GameObject* _KAEDLIPMAIC_k__BackingField; // 0x48
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LKINBJLLMKL__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + LKINBJLLMKL_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::FBHGBBPGIDE* MNFBLGMHDBM()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + LKINBJLLMKL_MNFBLGMHDBM_OFFSET))(this);
+	}
+
+	::System::Void ABILFPBAOBK(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + LKINBJLLMKL_ABILFPBAOBK_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void HMBKKCENOBN(::UnityEngine::UI::Text* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::Text*))((::PBYTE)hIl2Cpp + LKINBJLLMKL_HMBKKCENOBN_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void PBHNDPLMOKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LKINBJLLMKL_PBHNDPLMOKE_OFFSET))(this);
+	}
+
+	::EBCLJGKEICM* BLLFAOECIDA()
+	{
+		return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + LKINBJLLMKL_BLLFAOECIDA_OFFSET))(this);
+	}
+
+	::System::Void AOAIBIIPAEI(::EBCLJGKEICM* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EBCLJGKEICM*))((::PBYTE)hIl2Cpp + LKINBJLLMKL_AOAIBIIPAEI_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void OBACOPBPOBJ(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + LKINBJLLMKL_OBACOPBPOBJ_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void JAAPNBLHPHM(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + LKINBJLLMKL_JAAPNBLHPHM_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::UnityEngine::UI::Text* CIHGBCFAKDJ()
+	{
+		return ((::UnityEngine::UI::Text*(*)(::PVOID))((::PBYTE)hIl2Cpp + LKINBJLLMKL_CIHGBCFAKDJ_OFFSET))(this);
+	}
+
+	::FBHGBBPGIDE* HPAMJAHAMHG()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + LKINBJLLMKL_HPAMJAHAMHG_OFFSET))(this);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LKINBJLLMKL_OOMHGIGLFKE_OFFSET))(this);
+	}
+
+	::UnityEngine::GameObject* APACJNJCAKA()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + LKINBJLLMKL_APACJNJCAKA_OFFSET))(this);
+	}
+};

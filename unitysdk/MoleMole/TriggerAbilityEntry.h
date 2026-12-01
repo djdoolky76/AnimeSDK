@@ -7,22 +7,22 @@ namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_TRIGGERABILITYENTRY_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17E7DB30)
-#define MOLEMOLE_TRIGGERABILITYENTRY_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17E7DCC0)
-#define MOLEMOLE_TRIGGERABILITYENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x17E7E000)
-#define MOLEMOLE_TRIGGERABILITYENTRY___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17E7E090)
-#define MOLEMOLE_TRIGGERABILITYENTRY___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17E7E120)
+#define MOLEMOLE_TRIGGERABILITYENTRY_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17D77A60)
+#define MOLEMOLE_TRIGGERABILITYENTRY_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17D77BF0)
+#define MOLEMOLE_TRIGGERABILITYENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x17D77F30)
+#define MOLEMOLE_TRIGGERABILITYENTRY___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17D77FC0)
+#define MOLEMOLE_TRIGGERABILITYENTRY___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17D78050)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TriggerAbilityEntry_TypeDefinitionIndex = 91431;
+	inline static constexpr unsigned int TriggerAbilityEntry_TypeDefinitionIndex = 61094;
 
 	class TriggerAbilityEntry : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::System::String* AbilityName; // 0x58
-		::MoleMole::Battle::Entity* ownerEntity; // 0x60
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x68
+		::MoleMole::Battle::Entity* ownerEntity; // 0x58
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x60
+		::System::String* AbilityName; // 0x68
 		::System::Boolean InstantTrigger; // 0x70
 
 		::System::Void _ctor()

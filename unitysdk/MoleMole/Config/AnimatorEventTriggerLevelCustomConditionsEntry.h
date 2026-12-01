@@ -4,12 +4,12 @@
 
 namespace MoleMole::Config { class AnimatorEvent; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTTRIGGERLEVELCUSTOMCONDITIONSENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x174EB620)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTTRIGGERLEVELCUSTOMCONDITIONSENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x174EB6A0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTTRIGGERLEVELCUSTOMCONDITIONSENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x1BE8C660)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTTRIGGERLEVELCUSTOMCONDITIONSENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE8C6E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventTriggerLevelCustomConditionsEntry_TypeDefinitionIndex = 89423;
+	inline static constexpr unsigned int AnimatorEventTriggerLevelCustomConditionsEntry_TypeDefinitionIndex = 92936;
 
 	class AnimatorEventTriggerLevelCustomConditionsEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{

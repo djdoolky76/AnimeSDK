@@ -6,11 +6,11 @@
 namespace MoleMole::Cameras { class OverShoulderCameraConfig; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_HACKERDRONECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x164278E0)
+#define MOLEMOLE_CONFIG_HACKERDRONECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1760FA10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HackerDroneConfig_TypeDefinitionIndex = 55685;
+	inline static constexpr unsigned int HackerDroneConfig_TypeDefinitionIndex = 47440;
 
 	class HackerDroneConfig : public ::System::Object
 	{

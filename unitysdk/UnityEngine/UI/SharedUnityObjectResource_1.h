@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int SharedUnityObjectResource_1_TypeDefinitionIndex = 65489;
+	inline static constexpr unsigned int SharedUnityObjectResource_1_TypeDefinitionIndex = 90642;
 
 	template <typename T>
 	struct alignas(8) SharedUnityObjectResource_1

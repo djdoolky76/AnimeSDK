@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/Capsule.h"
 #include "unitysdk/Character.h"
 #include "unitysdk/CullingSphereAnchor.h"
 #include "unitysdk/MonoRenderEntity_DecalResolution.h"
+#include "unitysdk/NapFire/NapFireSkinnedCapsuleCollider_Capsule.h"
 #include "unitysdk/System/ValueTuple_2.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/NapCapsuleAoNodeBinding.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/GraphicSettings_EDamageDecalQuality.h"
@@ -12,6 +12,7 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/Vector4.h"
+#include "unitysdk/Capsule.h"
 #include "unitysdk/UnityEngine/Matrix4x4.h"
 
 class DamageDecalConfig;
@@ -35,97 +36,101 @@ namespace UnityEngine::Profiling { class CustomSampler; }
 namespace UnityEngine::Rendering::Universal { class ForwardRendererData; }
 namespace UnityEngine::Rendering::Universal { class UniversalRenderPipelineAsset; }
 
-#define MONORENDERENTITY_APPLYNATIVEBACKEND_OFFSET UNITYSDK_OFFSET(0x1CEC1C90)
-#define MONORENDERENTITY_AWAKE_OFFSET UNITYSDK_OFFSET(0x1CEC2F00)
-#define MONORENDERENTITY_CHECKDAMAGEDECALQUALITY_OFFSET UNITYSDK_OFFSET(0x1CEC38A0)
-#define MONORENDERENTITY_CLEANUPDECAL_OFFSET UNITYSDK_OFFSET(0x1CEC3370)
-#define MONORENDERENTITY_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1CEC4D10)
-#define MONORENDERENTITY_CLEARDIRECTIONOVERRIDELIGHT_OFFSET UNITYSDK_OFFSET(0x1CEC1500)
-#define MONORENDERENTITY_COLLIDERTOCAPSULE_OFFSET UNITYSDK_OFFSET(0x1CEC57E0)
-#define MONORENDERENTITY_CREATENATIVEOBJECT_OFFSET UNITYSDK_OFFSET(0x1CEC1B00)
-#define MONORENDERENTITY_CREATERANDOMZROTATIONMATRIX_OFFSET UNITYSDK_OFFSET(0x1CEC6DF0)
-#define MONORENDERENTITY_DESTROYNATIVEOBJECT_OFFSET UNITYSDK_OFFSET(0x1CEC1C40)
-#define MONORENDERENTITY_DISABLEGLOBALDAMAGEDECAL_OFFSET UNITYSDK_OFFSET(0x1CEC8950)
-#define MONORENDERENTITY_FIREDAMAGEDECAL_OFFSET UNITYSDK_OFFSET(0x1CEC86D0)
-#define MONORENDERENTITY_FORCEREFRESH_OFFSET UNITYSDK_OFFSET(0x1CEC50E0)
-#define MONORENDERENTITY_GETCELLINDEX_OFFSET UNITYSDK_OFFSET(0x1CEC7660)
-#define MONORENDERENTITY_GET_ACTUALCONTROLLINGENTITY_OFFSET UNITYSDK_OFFSET(0x1CEC19C0)
-#define MONORENDERENTITY_GET_DIRECTIONOVERRIDELIGHT_OFFSET UNITYSDK_OFFSET(0x1CEC1130)
-#define MONORENDERENTITY_GET_NATIVEHANDLE_OFFSET UNITYSDK_OFFSET(0x1CEC1AF0)
-#define MONORENDERENTITY_GET_USENATIVEBACKEND_OFFSET UNITYSDK_OFFSET(0x1CEC1550)
-#define MONORENDERENTITY_GET_USENREHARNESS_OFFSET UNITYSDK_OFFSET(0x1CEC1600)
-#define MONORENDERENTITY_INITGUNEYES_OFFSET UNITYSDK_OFFSET(0x1CEC3AD0)
-#define MONORENDERENTITY_INITIALIZEDAMAGEDECALINFO_OFFSET UNITYSDK_OFFSET(0x1CEC5E10)
-#define MONORENDERENTITY_KILLCELL_OFFSET UNITYSDK_OFFSET(0x1CEC7410)
-#define MONORENDERENTITY_ONCUSTOMLIGHTDIRECTIONCHANGED_OFFSET UNITYSDK_OFFSET(0x1CEC16B0)
-#define MONORENDERENTITY_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1CEC4E70)
-#define MONORENDERENTITY_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1CEC0E10)
-#define MONORENDERENTITY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1CEC0C00)
-#define MONORENDERENTITY_ONLIGHTWEIGHTACTIVE_OFFSET UNITYSDK_OFFSET(0x1CEC1030)
-#define MONORENDERENTITY_ONLIGHTWEIGHTDEACTIVE_OFFSET UNITYSDK_OFFSET(0x1CEC1090)
-#define MONORENDERENTITY_ONREALDISABLE_OFFSET UNITYSDK_OFFSET(0x1CEC0ED0)
-#define MONORENDERENTITY_ONREALENABLE_OFFSET UNITYSDK_OFFSET(0x1CEC0CC0)
-#define MONORENDERENTITY_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1CEC3660)
-#define MONORENDERENTITY_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1CEC32F0)
-#define MONORENDERENTITY_PEROBJECTSHADOWFADEWITHHEIGHT_OFFSET UNITYSDK_OFFSET(0x1CEC93A0)
-#define MONORENDERENTITY_RECALCULATECAPSULEAOARRAYS_OFFSET UNITYSDK_OFFSET(0x1CEC29B0)
-#define MONORENDERENTITY_RECOVERGLOBALDAMAGEDECAL_OFFSET UNITYSDK_OFFSET(0x1CEC8D80)
-#define MONORENDERENTITY_REFRESHIMPL_OFFSET UNITYSDK_OFFSET(0x1CEC5040)
-#define MONORENDERENTITY_REFRESH_OFFSET UNITYSDK_OFFSET(0x1CEC4FF0)
-#define MONORENDERENTITY_REGISTERENTITYFORCG_OFFSET UNITYSDK_OFFSET(0x1CEC3610)
-#define MONORENDERENTITY_REGISTERENTITY_OFFSET UNITYSDK_OFFSET(0x1CEC2F50)
-#define MONORENDERENTITY_RESETRENDERERSHADOWCASTER_OFFSET UNITYSDK_OFFSET(0x1CEC9220)
-#define MONORENDERENTITY_SELFUPDATE_OFFSET UNITYSDK_OFFSET(0x1CEC5130)
-#define MONORENDERENTITY_SETDIRECTIONOVERRIDELIGHT_OFFSET UNITYSDK_OFFSET(0x1CEC1140)
-#define MONORENDERENTITY_SETGUNEYEMATERIAL_OFFSET UNITYSDK_OFFSET(0x1CEC9920)
-#define MONORENDERENTITY_SETUPNATIVE_OFFSET UNITYSDK_OFFSET(0x1CEC1F50)
-#define MONORENDERENTITY_SHUFFLEOVERLAYINDEX_OFFSET UNITYSDK_OFFSET(0x1CEC82B0)
-#define MONORENDERENTITY_SPAWNDECAL_OFFSET UNITYSDK_OFFSET(0x1CEC7040)
-#define MONORENDERENTITY_SYNCDIRECTIONOVERRIDELIGHTINSTANCEIDTONATIVE_OFFSET UNITYSDK_OFFSET(0x1CEC1190)
-#define MONORENDERENTITY_SYNCWITHMONORENDERENTITYBUTTON_OFFSET UNITYSDK_OFFSET(0x1CEC10F0)
-#define MONORENDERENTITY_UPDATECELLSTATE_OFFSET UNITYSDK_OFFSET(0x1CEC36C0)
-#define MONORENDERENTITY_UPDATEMONSTERMATERIALPARAMETERS_OFFSET UNITYSDK_OFFSET(0x1CEC7700)
-#define MONORENDERENTITY_UPDATENATIVEPEROBJECTSHADOWRESOLVEALPHA_OFFSET UNITYSDK_OFFSET(0x1CEC1760)
-#define MONORENDERENTITY_VALIDATEENTITYVISIBILITYUPDATE_OFFSET UNITYSDK_OFFSET(0x1CEC3A30)
-#define MONORENDERENTITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CECA360)
-#define MONORENDERENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1CEC9F10)
+#define MONORENDERENTITY_APPLYNATIVEBACKEND_OFFSET UNITYSDK_OFFSET(0x1E4E1310)
+#define MONORENDERENTITY_AWAKE_OFFSET UNITYSDK_OFFSET(0x1E4E2610)
+#define MONORENDERENTITY_CHECKDAMAGEDECALQUALITY_OFFSET UNITYSDK_OFFSET(0x1E4E2FF0)
+#define MONORENDERENTITY_CLEANUPDECAL_OFFSET UNITYSDK_OFFSET(0x1E4E2A80)
+#define MONORENDERENTITY_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1E4E44D0)
+#define MONORENDERENTITY_CLEARDIRECTIONOVERRIDELIGHT_OFFSET UNITYSDK_OFFSET(0x1E4E0B80)
+#define MONORENDERENTITY_COLLIDERTOCAPSULE_OFFSET UNITYSDK_OFFSET(0x1E4E4F90)
+#define MONORENDERENTITY_CREATENATIVEOBJECT_OFFSET UNITYSDK_OFFSET(0x1E4E1180)
+#define MONORENDERENTITY_CREATERANDOMZROTATIONMATRIX_OFFSET UNITYSDK_OFFSET(0x1E4E6910)
+#define MONORENDERENTITY_DESTROYNATIVEOBJECT_OFFSET UNITYSDK_OFFSET(0x1E4E12C0)
+#define MONORENDERENTITY_DISABLEGLOBALDAMAGEDECAL_OFFSET UNITYSDK_OFFSET(0x1E4E8480)
+#define MONORENDERENTITY_FIREDAMAGEDECAL_OFFSET UNITYSDK_OFFSET(0x1E4E8200)
+#define MONORENDERENTITY_FORCEREFRESH_OFFSET UNITYSDK_OFFSET(0x1E4E48A0)
+#define MONORENDERENTITY_GETACTIVECAPSULESETINDEX_OFFSET UNITYSDK_OFFSET(0x1E4E5690)
+#define MONORENDERENTITY_GETCELLINDEX_OFFSET UNITYSDK_OFFSET(0x1E4E7180)
+#define MONORENDERENTITY_GET_ACTUALCONTROLLINGENTITY_OFFSET UNITYSDK_OFFSET(0x1E4E1040)
+#define MONORENDERENTITY_GET_DIRECTIONOVERRIDELIGHT_OFFSET UNITYSDK_OFFSET(0x1E4E07B0)
+#define MONORENDERENTITY_GET_NATIVEHANDLE_OFFSET UNITYSDK_OFFSET(0x1E4E1170)
+#define MONORENDERENTITY_GET_USENATIVEBACKEND_OFFSET UNITYSDK_OFFSET(0x1E4E0BD0)
+#define MONORENDERENTITY_GET_USENREHARNESS_OFFSET UNITYSDK_OFFSET(0x1E4E0C80)
+#define MONORENDERENTITY_INITGUNEYES_OFFSET UNITYSDK_OFFSET(0x1E4E3290)
+#define MONORENDERENTITY_INITIALIZEDAMAGEDECALINFO_OFFSET UNITYSDK_OFFSET(0x1E4E5930)
+#define MONORENDERENTITY_ISRENDERERSHOWN_OFFSET UNITYSDK_OFFSET(0x1E4E57A0)
+#define MONORENDERENTITY_KILLCELL_OFFSET UNITYSDK_OFFSET(0x1E4E6F30)
+#define MONORENDERENTITY_ONCUSTOMLIGHTDIRECTIONCHANGED_OFFSET UNITYSDK_OFFSET(0x1E4E0D30)
+#define MONORENDERENTITY_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1E4E4630)
+#define MONORENDERENTITY_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1E4E0490)
+#define MONORENDERENTITY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1E4E0280)
+#define MONORENDERENTITY_ONLIGHTWEIGHTACTIVE_OFFSET UNITYSDK_OFFSET(0x1E4E06B0)
+#define MONORENDERENTITY_ONLIGHTWEIGHTDEACTIVE_OFFSET UNITYSDK_OFFSET(0x1E4E0710)
+#define MONORENDERENTITY_ONREALDISABLE_OFFSET UNITYSDK_OFFSET(0x1E4E0550)
+#define MONORENDERENTITY_ONREALENABLE_OFFSET UNITYSDK_OFFSET(0x1E4E0340)
+#define MONORENDERENTITY_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1E4E2D70)
+#define MONORENDERENTITY_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1E4E2A00)
+#define MONORENDERENTITY_PEROBJECTSHADOWFADEWITHHEIGHT_OFFSET UNITYSDK_OFFSET(0x1E4E8ED0)
+#define MONORENDERENTITY_RECALCULATECAPSULEAOARRAYS_OFFSET UNITYSDK_OFFSET(0x1E4E2080)
+#define MONORENDERENTITY_RECOVERGLOBALDAMAGEDECAL_OFFSET UNITYSDK_OFFSET(0x1E4E88B0)
+#define MONORENDERENTITY_REFRESHIMPL_OFFSET UNITYSDK_OFFSET(0x1E4E4800)
+#define MONORENDERENTITY_REFRESH_OFFSET UNITYSDK_OFFSET(0x1E4E47B0)
+#define MONORENDERENTITY_REGISTERENTITYFORCG_OFFSET UNITYSDK_OFFSET(0x1E4E2D20)
+#define MONORENDERENTITY_REGISTERENTITY_OFFSET UNITYSDK_OFFSET(0x1E4E2660)
+#define MONORENDERENTITY_RESETRENDERERSHADOWCASTER_OFFSET UNITYSDK_OFFSET(0x1E4E8D50)
+#define MONORENDERENTITY_RESOLVEACTIVECAPSULEELEMENTS_OFFSET UNITYSDK_OFFSET(0x1E4E55C0)
+#define MONORENDERENTITY_SELFUPDATE_OFFSET UNITYSDK_OFFSET(0x1E4E48F0)
+#define MONORENDERENTITY_SETDIRECTIONOVERRIDELIGHT_OFFSET UNITYSDK_OFFSET(0x1E4E07C0)
+#define MONORENDERENTITY_SETGUNEYEMATERIAL_OFFSET UNITYSDK_OFFSET(0x1E4E9450)
+#define MONORENDERENTITY_SETUPNATIVE_OFFSET UNITYSDK_OFFSET(0x1E4E15D0)
+#define MONORENDERENTITY_SHUFFLEOVERLAYINDEX_OFFSET UNITYSDK_OFFSET(0x1E4E7DD0)
+#define MONORENDERENTITY_SPAWNDECAL_OFFSET UNITYSDK_OFFSET(0x1E4E6B60)
+#define MONORENDERENTITY_SYNCDIRECTIONOVERRIDELIGHTINSTANCEIDTONATIVE_OFFSET UNITYSDK_OFFSET(0x1E4E0810)
+#define MONORENDERENTITY_SYNCWITHMONORENDERENTITYBUTTON_OFFSET UNITYSDK_OFFSET(0x1E4E0770)
+#define MONORENDERENTITY_UPDATECELLSTATE_OFFSET UNITYSDK_OFFSET(0x1E4E2E10)
+#define MONORENDERENTITY_UPDATEMONSTERMATERIALPARAMETERS_OFFSET UNITYSDK_OFFSET(0x1E4E7220)
+#define MONORENDERENTITY_UPDATENATIVEPEROBJECTSHADOWRESOLVEALPHA_OFFSET UNITYSDK_OFFSET(0x1E4E0DE0)
+#define MONORENDERENTITY_VALIDATECAPSULESETUPDATE_OFFSET UNITYSDK_OFFSET(0x1E4E3220)
+#define MONORENDERENTITY_VALIDATEENTITYVISIBILITYUPDATE_OFFSET UNITYSDK_OFFSET(0x1E4E3180)
+#define MONORENDERENTITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4E9EF0)
+#define MONORENDERENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4E9A40)
 
-inline static constexpr unsigned int MonoRenderEntity_TypeDefinitionIndex = 27212;
+inline static constexpr unsigned int MonoRenderEntity_TypeDefinitionIndex = 27828;
 
 class MonoRenderEntity : public ::UnityEngine::MonoBehaviour
 {
 public:
-	static ::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Object*>** StaticGet_DamageDecalTargetsInfo()
-	{
-		return (::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x248E0);
-	}
-	static ::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::System::Int32>>** StaticGet_cachedPairs()
-	{
-		return (::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::System::Int32>>**)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x248E8);
-	}
 	static ::UnityEngine::Profiling::CustomSampler** StaticGet_sampler_InitGunEyes()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x248F0);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x25CD0);
 	}
 	static ::UnityEngine::Profiling::CustomSampler** StaticGet_sampler_InitializeDamageDecalInfo()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x248F8);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x25CD8);
 	}
 	static ::UnityEngine::Profiling::CustomSampler** StaticGet_sampler_RecalculateCapsuleAOArrays()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x24900);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x25CE0);
 	}
-	static ::System::Boolean* StaticGet_modelReceiveDecal()
+	static ::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Object*>** StaticGet_DamageDecalTargetsInfo()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x7190);
+		return (::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x25CE8);
 	}
-	static ::System::Boolean* StaticGet_enableDamageDecalPerformanceTest()
+	static ::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::System::Int32>>** StaticGet_cachedPairs()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x7191);
+		return (::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::System::Int32>>**)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x25CF0);
 	}
 	static ::System::Int32* StaticGet_defaultDamageDecalLevel()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x7194);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x77B0);
+	}
+	static ::System::Boolean* StaticGet_modelReceiveDecal()
+	{
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x77B4);
+	}
+	static ::System::Boolean* StaticGet_enableDamageDecalPerformanceTest()
+	{
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MonoRenderEntity_TypeDefinitionIndex)->GetStaticField(0x77B5);
 	}
 	// static const ::System::Single DECAL_KILL_INTERVAL; // 0x0
 	::System::Boolean syncWithMonoRenderEntity; // 0x18
@@ -203,66 +208,70 @@ public:
 	::NapRenderEntity* NapRenderEntity; // 0x148
 	::System::IntPtr m_NativeHandle; // 0x150
 	::Il2CppArray<::UnityEngine::NAPRenderPipeline0::NapCapsuleAoNodeBinding>* elements; // 0x158
-	::System::Single capsuleAORadius; // 0x160
-	::System::Byte _padding13[0x4];
-	::Il2CppArray<::Capsule>* Capsules; // 0x168
-	::Character thisChar; // 0x170
-	::System::Int32 Index; // 0x18C
-	::System::Int32 _DamageDecalInfo; // 0x190
-	::System::Int32 _DamageDecalInfo2; // 0x194
-	::System::Int32 _DamageDecalEmissionColor; // 0x198
-	::System::Int32 _DamageDecalKillIndex; // 0x19C
-	::System::Int32 _DecalFadeDistance; // 0x1A0
-	::System::Int32 _DecalUVSet; // 0x1A4
-	::System::Int32 _CellSize; // 0x1A8
-	::System::Int32 _DecalProjectionNormal; // 0x1AC
-	::System::Int32 _IsHit; // 0x1B0
-	::System::Int32 _DamageDecalArray; // 0x1B4
-	::System::Boolean enableDamageDecal; // 0x1B8
+	::System::Boolean useMultipleCapsuleSets; // 0x160
+	::System::Byte _padding13[0x7];
+	::System::Collections::Generic::List_1<::System::Object*>* multipleCapsuleSetsList; // 0x168
+	::Il2CppArray<::UnityEngine::NAPRenderPipeline0::NapCapsuleAoNodeBinding>* activeCapsuleElements; // 0x170
+	::System::Int32 activeCapsuleSetIndex; // 0x178
+	::System::Single capsuleAORadius; // 0x17C
+	::Il2CppArray<::NapFire::NapFireSkinnedCapsuleCollider_Capsule>* Capsules; // 0x180
+	::Character thisChar; // 0x188
+	::System::Int32 Index; // 0x1A4
+	::System::Int32 _DamageDecalInfo; // 0x1A8
+	::System::Int32 _DamageDecalInfo2; // 0x1AC
+	::System::Int32 _DamageDecalEmissionColor; // 0x1B0
+	::System::Int32 _DamageDecalKillIndex; // 0x1B4
+	::System::Int32 _DecalFadeDistance; // 0x1B8
+	::System::Int32 _DecalUVSet; // 0x1BC
+	::System::Int32 _CellSize; // 0x1C0
+	::System::Int32 _DecalProjectionNormal; // 0x1C4
+	::System::Int32 _IsHit; // 0x1C8
+	::System::Int32 _DamageDecalArray; // 0x1CC
+	::System::Boolean enableDamageDecal; // 0x1D0
 	::System::Byte _padding14[0x3];
-	::MonoRenderEntity_DecalResolution decalResolution; // 0x1BC
-	::System::Collections::Generic::List_1<::UnityEngine::SkinnedMeshRenderer*>* decalModelList; // 0x1C0
-	::System::Collections::Generic::List_1<::System::Object*>* decalUVList; // 0x1C8
-	::System::Single decalWidthFactor; // 0x1D0
-	::System::Single decalHeightFactor; // 0x1D4
-	::System::Single decalDepthFactor; // 0x1D8
-	::System::Single decalLifetimeFactor; // 0x1DC
-	::System::Boolean decalUseCustomColor; // 0x1E0
+	::MonoRenderEntity_DecalResolution decalResolution; // 0x1D4
+	::System::Collections::Generic::List_1<::UnityEngine::SkinnedMeshRenderer*>* decalModelList; // 0x1D8
+	::System::Collections::Generic::List_1<::System::Object*>* decalUVList; // 0x1E0
+	::System::Single decalWidthFactor; // 0x1E8
+	::System::Single decalHeightFactor; // 0x1EC
+	::System::Single decalDepthFactor; // 0x1F0
+	::System::Single decalLifetimeFactor; // 0x1F4
+	::System::Boolean decalUseCustomColor; // 0x1F8
 	::System::Byte _padding15[0x3];
-	::UnityEngine::Color decalDamageColor; // 0x1E4
-	::System::Single decalFadeDistance; // 0x1F4
-	::UnityEngine::Rendering::Universal::UniversalRenderPipelineAsset* pipelineAsset; // 0x1F8
-	::UnityEngine::Rendering::Universal::ForwardRendererData* forwardRendererData; // 0x200
-	::Il2CppArray<::DamageDecalConfig*>* decalConfigs; // 0x208
-	::Il2CppArray<::UnityEngine::SkinnedMeshRenderer*>* skinnedMeshRenderers; // 0x210
-	::System::Collections::Generic::List_1<::UnityEngine::MaterialPropertyBlock*>* matBlocks; // 0x218
-	::System::Int32 decalTypeCount; // 0x220
-	::System::Int32 currentDecalCount; // 0x224
-	::System::Int32 decalCellIndex; // 0x228
+	::UnityEngine::Color decalDamageColor; // 0x1FC
+	::System::Single decalFadeDistance; // 0x20C
+	::UnityEngine::Rendering::Universal::UniversalRenderPipelineAsset* pipelineAsset; // 0x210
+	::UnityEngine::Rendering::Universal::ForwardRendererData* forwardRendererData; // 0x218
+	::Il2CppArray<::DamageDecalConfig*>* decalConfigs; // 0x220
+	::Il2CppArray<::UnityEngine::SkinnedMeshRenderer*>* skinnedMeshRenderers; // 0x228
+	::System::Collections::Generic::List_1<::UnityEngine::MaterialPropertyBlock*>* matBlocks; // 0x230
+	::System::Int32 decalTypeCount; // 0x238
+	::System::Int32 currentDecalCount; // 0x23C
+	::System::Int32 decalCellIndex; // 0x240
 	::System::Byte _padding16[0x4];
-	::System::Collections::BitArray* decalCellOccupied; // 0x230
-	::System::Int32 maxDecals; // 0x238
-	::System::Int32 decalKillThreshold; // 0x23C
-	::System::Int32 decalCellSize; // 0x240
-	::System::Single decalWidth; // 0x244
-	::System::Single decalHeight; // 0x248
-	::System::Single decalDepth; // 0x24C
-	::System::Boolean finishDrawDecalLUT; // 0x250
+	::System::Collections::BitArray* decalCellOccupied; // 0x248
+	::System::Int32 maxDecals; // 0x250
+	::System::Int32 decalKillThreshold; // 0x254
+	::System::Int32 decalCellSize; // 0x258
+	::System::Single decalWidth; // 0x25C
+	::System::Single decalHeight; // 0x260
+	::System::Single decalDepth; // 0x264
+	::System::Boolean finishDrawDecalLUT; // 0x268
 	::System::Byte _padding17[0x7];
-	::Il2CppArray<::System::Single>* decalCellLifeTime; // 0x258
-	::Il2CppArray<::System::Single>* decalCellKillTime; // 0x260
-	::Il2CppArray<::UnityEngine::Color>* decalCellEmissionColor; // 0x268
-	::System::Boolean decalFinishInit; // 0x270
+	::Il2CppArray<::System::Single>* decalCellLifeTime; // 0x270
+	::Il2CppArray<::System::Single>* decalCellKillTime; // 0x278
+	::Il2CppArray<::UnityEngine::Color>* decalCellEmissionColor; // 0x280
+	::System::Boolean decalFinishInit; // 0x288
 	::System::Byte _padding18[0x7];
-	::UnityEngine::Material* decalMaterial; // 0x278
-	::Il2CppArray<::System::Int32>* decalCellOverlayIndex; // 0x280
-	::MonoRenderEntity_MonsterDecalInfo* decalTargetInfo; // 0x288
-	::UnityEngine::RenderTexture* decalDilationLUT; // 0x290
-	::Il2CppArray<::UnityEngine::Vector4>* damageDecalInfoData; // 0x298
-	::Il2CppArray<::UnityEngine::Vector4>* damageDecalInfoData2; // 0x2A0
-	::Il2CppArray<::System::Single>* damageDecalAngle; // 0x2A8
-	::UnityEngine::Rendering::Universal::GraphicSettings_EDamageDecalQuality damageDecalQuality; // 0x2B0
-	::System::Boolean napRenderEntityVisible; // 0x2B4
+	::UnityEngine::Material* decalMaterial; // 0x290
+	::Il2CppArray<::System::Int32>* decalCellOverlayIndex; // 0x298
+	::MonoRenderEntity_MonsterDecalInfo* decalTargetInfo; // 0x2A0
+	::UnityEngine::RenderTexture* decalDilationLUT; // 0x2A8
+	::Il2CppArray<::UnityEngine::Vector4>* damageDecalInfoData; // 0x2B0
+	::Il2CppArray<::UnityEngine::Vector4>* damageDecalInfoData2; // 0x2B8
+	::Il2CppArray<::System::Single>* damageDecalAngle; // 0x2C0
+	::UnityEngine::Rendering::Universal::GraphicSettings_EDamageDecalQuality damageDecalQuality; // 0x2C8
+	::System::Boolean napRenderEntityVisible; // 0x2CC
 
 	::System::Void _ctor()
 	{
@@ -444,6 +453,21 @@ public:
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONORENDERENTITY_RECALCULATECAPSULEAOARRAYS_OFFSET))(this);
 	}
 
+	::Il2CppArray<::UnityEngine::NAPRenderPipeline0::NapCapsuleAoNodeBinding>* ResolveActiveCapsuleElements()
+	{
+		return ((::Il2CppArray<::UnityEngine::NAPRenderPipeline0::NapCapsuleAoNodeBinding>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MONORENDERENTITY_RESOLVEACTIVECAPSULEELEMENTS_OFFSET))(this);
+	}
+
+	::System::Int32 GetActiveCapsuleSetIndex()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MONORENDERENTITY_GETACTIVECAPSULESETINDEX_OFFSET))(this);
+	}
+
+	static ::System::Boolean IsRendererShown(::UnityEngine::Renderer* r)
+	{
+		return ((::System::Boolean(*)(::UnityEngine::Renderer*))((::PBYTE)hIl2Cpp + MONORENDERENTITY_ISRENDERERSHOWN_OFFSET))(r);
+	}
+
 	::System::Void CheckDamageDecalQuality()
 	{
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONORENDERENTITY_CHECKDAMAGEDECALQUALITY_OFFSET))(this);
@@ -512,6 +536,11 @@ public:
 	::System::Void ValidateEntityVisibilityUpdate()
 	{
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONORENDERENTITY_VALIDATEENTITYVISIBILITYUPDATE_OFFSET))(this);
+	}
+
+	::System::Void ValidateCapsuleSetUpdate()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MONORENDERENTITY_VALIDATECAPSULESETUPDATE_OFFSET))(this);
 	}
 
 	::System::Void ResetRendererShadowCaster()

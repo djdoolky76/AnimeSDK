@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int GraphOwner_EnableAction_TypeDefinitionIndex = 29421;
+	inline static constexpr unsigned int GraphOwner_EnableAction_TypeDefinitionIndex = 31031;
 
 	enum class GraphOwner_EnableAction : ::System::Int32
 	{

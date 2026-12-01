@@ -5,12 +5,12 @@
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPUSHLEVELPERFORMCAMERAFOCUSTARGET_INVOKE_OFFSET UNITYSDK_OFFSET(0x12B3B300)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPUSHLEVELPERFORMCAMERAFOCUSTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x12B3B490)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPUSHLEVELPERFORMCAMERAFOCUSTARGET_INVOKE_OFFSET UNITYSDK_OFFSET(0x14EEAAD0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPUSHLEVELPERFORMCAMERAFOCUSTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x14EEAC60)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDPushLevelPerformCameraFocusTarget_TypeDefinitionIndex = 47524;
+	inline static constexpr unsigned int LDPushLevelPerformCameraFocusTarget_TypeDefinitionIndex = 86119;
 
 	class LDPushLevelPerformCameraFocusTarget
 	{

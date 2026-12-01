@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MobileTouchRumbleDevice_TypeDefinitionIndex = 38487;
+	inline static constexpr unsigned int MobileTouchRumbleDevice_TypeDefinitionIndex = 80305;
 
 	enum class MobileTouchRumbleDevice : ::System::Int32
 	{
-		Auto = 0,
-		OnlyGamepad = 2,
 		OnlyCellphone = 1,
+		OnlyGamepad = 2,
+		Auto = 0,
 	};
 }

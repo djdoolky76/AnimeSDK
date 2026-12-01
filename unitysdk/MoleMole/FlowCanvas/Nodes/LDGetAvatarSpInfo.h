@@ -3,12 +3,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETAVATARSPINFO_INVOKE_OFFSET UNITYSDK_OFFSET(0x135691F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETAVATARSPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x135695F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETAVATARSPINFO_INVOKE_OFFSET UNITYSDK_OFFSET(0x150E9310)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETAVATARSPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x150E9F90)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDGetAvatarSpInfo_TypeDefinitionIndex = 74746;
+	inline static constexpr unsigned int LDGetAvatarSpInfo_TypeDefinitionIndex = 60801;
 
 	class LDGetAvatarSpInfo
 	{

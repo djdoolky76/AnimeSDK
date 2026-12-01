@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int IDecalSystem_TypeDefinitionIndex = 5922;
+	inline static constexpr unsigned int IDecalSystem_TypeDefinitionIndex = 5925;
 
 	class IDecalSystem
 	{

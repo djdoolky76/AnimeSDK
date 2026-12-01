@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_SERIALIZATIONCACHE_SET_ENABLELAZYCREATE_OFFSET UNITYSDK_OFFSET(0x1ECAEB30)
+#define UNITYENGINE_SERIALIZATIONCACHE_SET_ENABLELAZYCREATE_OFFSET UNITYSDK_OFFSET(0x20402B00)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SerializationCache_TypeDefinitionIndex = 5388;
+	inline static constexpr unsigned int SerializationCache_TypeDefinitionIndex = 5390;
 
 	class SerializationCache : public ::System::Object
 	{

@@ -4,7 +4,7 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int AMLegIK_FootIkResult_TypeDefinitionIndex = 57185;
+inline static constexpr unsigned int AMLegIK_FootIkResult_TypeDefinitionIndex = 62702;
 
 struct alignas(4) AMLegIK_FootIkResult
 {

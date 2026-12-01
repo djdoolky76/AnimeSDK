@@ -10,7 +10,7 @@ namespace System::Reflection { class Assembly; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int SubClassOf_1___c_TypeDefinitionIndex = 36369;
+	inline static constexpr unsigned int SubClassOf_1___c_TypeDefinitionIndex = 37287;
 
 	template <typename T>
 	class SubClassOf_1___c : public ::System::Object

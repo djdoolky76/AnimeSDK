@@ -3,7 +3,7 @@
 
 namespace BinaryTracingFramework::Serialize
 {
-	inline static constexpr unsigned int ISerializableObject_TypeDefinitionIndex = 34156;
+	inline static constexpr unsigned int ISerializableObject_TypeDefinitionIndex = 35064;
 
 	class ISerializableObject
 	{

@@ -4,7 +4,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExSequencer_TypeDefinitionIndex = 34466;
+	inline static constexpr unsigned int CriAtomExSequencer_TypeDefinitionIndex = 35374;
 
 	class CriAtomExSequencer : public ::System::Object
 	{

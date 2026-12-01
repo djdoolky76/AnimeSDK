@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-class BPNGLLLIMDC;
+class EAOOEDEMJAA;
 namespace MoleMole { class NotificationBadge; }
 namespace System { class String; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::UI::Extension { class UILocalizationText; }
 
-#define MOLEMOLE_UIABYSSLIMBOANIMONO_AWAKE_OFFSET UNITYSDK_OFFSET(0x17E84E30)
-#define MOLEMOLE_UIABYSSLIMBOANIMONO_GET_MODEL_OFFSET UNITYSDK_OFFSET(0x17E850F0)
-#define MOLEMOLE_UIABYSSLIMBOANIMONO_PLAYUNLOCKANI_OFFSET UNITYSDK_OFFSET(0x17E85200)
-#define MOLEMOLE_UIABYSSLIMBOANIMONO_SETAFKUNLOCKSTATE_OFFSET UNITYSDK_OFFSET(0x17E853D0)
-#define MOLEMOLE_UIABYSSLIMBOANIMONO_SETNAMETEXT_OFFSET UNITYSDK_OFFSET(0x17E84CB0)
-#define MOLEMOLE_UIABYSSLIMBOANIMONO_SETUNLOCKSTATE_OFFSET UNITYSDK_OFFSET(0x17E852E0)
-#define MOLEMOLE_UIABYSSLIMBOANIMONO__CTOR_OFFSET UNITYSDK_OFFSET(0x17E85930)
+#define MOLEMOLE_UIABYSSLIMBOANIMONO_AWAKE_OFFSET UNITYSDK_OFFSET(0x17D7E580)
+#define MOLEMOLE_UIABYSSLIMBOANIMONO_GET_MODEL_OFFSET UNITYSDK_OFFSET(0x17D7E840)
+#define MOLEMOLE_UIABYSSLIMBOANIMONO_PLAYUNLOCKANI_OFFSET UNITYSDK_OFFSET(0x17D7E950)
+#define MOLEMOLE_UIABYSSLIMBOANIMONO_SETAFKUNLOCKSTATE_OFFSET UNITYSDK_OFFSET(0x17D7EB20)
+#define MOLEMOLE_UIABYSSLIMBOANIMONO_SETNAMETEXT_OFFSET UNITYSDK_OFFSET(0x17D7E400)
+#define MOLEMOLE_UIABYSSLIMBOANIMONO_SETUNLOCKSTATE_OFFSET UNITYSDK_OFFSET(0x17D7EA30)
+#define MOLEMOLE_UIABYSSLIMBOANIMONO__CTOR_OFFSET UNITYSDK_OFFSET(0x17D7F080)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssLimboAniMono_TypeDefinitionIndex = 54958;
+	inline static constexpr unsigned int UIAbyssLimboAniMono_TypeDefinitionIndex = 41550;
 
 	class UIAbyssLimboAniMono : public ::UnityEngine::MonoBehaviour
 	{
@@ -35,17 +35,17 @@ namespace MoleMole
 		::UnityEngine::GameObject* VXRoot2; // 0x48
 		::UnityEngine::UI::Extension::UILocalizationText* NameText; // 0x50
 		::MoleMole::NotificationBadge* Popup; // 0x58
-		::UnityEngine::Animation* FDHKBJIFIEO; // 0x60
-		::BPNGLLLIMDC* PJIMHAAOKLF; // 0x68
+		::UnityEngine::Animation* EOECCIJJAFE; // 0x60
+		::EAOOEDEMJAA* PCPOGDADFMD; // 0x68
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO__CTOR_OFFSET))(this);
 		}
 
-		::System::Void SetNameText(::System::String* HIAIKHDFCLN)
+		::System::Void SetNameText(::System::String* NEMKIJAJPDC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO_SETNAMETEXT_OFFSET))(this, HIAIKHDFCLN);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO_SETNAMETEXT_OFFSET))(this, NEMKIJAJPDC);
 		}
 
 		::System::Void Awake()
@@ -53,9 +53,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO_AWAKE_OFFSET))(this);
 		}
 
-		::BPNGLLLIMDC* get_Model()
+		::EAOOEDEMJAA* get_Model()
 		{
-			return ((::BPNGLLLIMDC*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO_GET_MODEL_OFFSET))(this);
+			return ((::EAOOEDEMJAA*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO_GET_MODEL_OFFSET))(this);
 		}
 
 		::System::Single PlayUnlockAni()
@@ -63,14 +63,14 @@ namespace MoleMole
 			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO_PLAYUNLOCKANI_OFFSET))(this);
 		}
 
-		::System::Void SetUnLockState(::System::Single FOIKIGDJLKN)
+		::System::Void SetUnLockState(::System::Single ALNOCOGKAHE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO_SETUNLOCKSTATE_OFFSET))(this, FOIKIGDJLKN);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO_SETUNLOCKSTATE_OFFSET))(this, ALNOCOGKAHE);
 		}
 
-		::System::Void SetAfkUnlockState(::System::Boolean AJCMAAHCOMP)
+		::System::Void SetAfkUnlockState(::System::Boolean COMEDMNGJKH)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO_SETAFKUNLOCKSTATE_OFFSET))(this, AJCMAAHCOMP);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSLIMBOANIMONO_SETAFKUNLOCKSTATE_OFFSET))(this, COMEDMNGJKH);
 		}
 	};
 }

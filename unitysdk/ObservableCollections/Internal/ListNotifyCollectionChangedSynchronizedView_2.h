@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace ObservableCollections::Internal
 {
-	inline static constexpr unsigned int ListNotifyCollectionChangedSynchronizedView_2_TypeDefinitionIndex = 28182;
+	inline static constexpr unsigned int ListNotifyCollectionChangedSynchronizedView_2_TypeDefinitionIndex = 29012;
 
 	template <typename T1, typename T2>
 	class ListNotifyCollectionChangedSynchronizedView_2

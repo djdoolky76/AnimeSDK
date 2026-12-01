@@ -4,7 +4,7 @@
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphNodeRuntime_1_TypeDefinitionIndex = 8388;
+	inline static constexpr unsigned int AssetLoadGraphNodeRuntime_1_TypeDefinitionIndex = 8718;
 
 	template <typename T>
 	class AssetLoadGraphNodeRuntime_1 : public ::Foundation::AssetLoadGraph::AssetLoadGraphNodeRuntime

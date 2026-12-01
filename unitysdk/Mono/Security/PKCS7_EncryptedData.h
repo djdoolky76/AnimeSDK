@@ -5,9 +5,9 @@
 namespace Mono::Security { class ASN1; }
 namespace Mono::Security { class PKCS7_ContentInfo; }
 
-#define MONO_SECURITY_PKCS7_ENCRYPTEDDATA_GET_ENCRYPTEDCONTENT_OFFSET UNITYSDK_OFFSET(0x1E3874E0)
-#define MONO_SECURITY_PKCS7_ENCRYPTEDDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E387150)
-#define MONO_SECURITY_PKCS7_ENCRYPTEDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E387140)
+#define MONO_SECURITY_PKCS7_ENCRYPTEDDATA_GET_ENCRYPTEDCONTENT_OFFSET UNITYSDK_OFFSET(0x1F90F890)
+#define MONO_SECURITY_PKCS7_ENCRYPTEDDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F90F500)
+#define MONO_SECURITY_PKCS7_ENCRYPTEDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F90F4F0)
 
 namespace Mono::Security
 {
@@ -16,8 +16,8 @@ namespace Mono::Security
 	class PKCS7_EncryptedData : public ::System::Object
 	{
 	public:
-		::Mono::Security::PKCS7_ContentInfo* _encryptionAlgorithm; // 0x10
-		::Il2CppArray<::System::Byte>* _encrypted; // 0x18
+		::Il2CppArray<::System::Byte>* _encrypted; // 0x10
+		::Mono::Security::PKCS7_ContentInfo* _encryptionAlgorithm; // 0x18
 		::Mono::Security::PKCS7_ContentInfo* _content; // 0x20
 		::System::Byte _version; // 0x28
 

@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SIRENIX_UTILITIES_UNITYVERSION_ENSURELOADED_OFFSET UNITYSDK_OFFSET(0x1F664610)
-#define SIRENIX_UTILITIES_UNITYVERSION_ISVERSIONORGREATER_OFFSET UNITYSDK_OFFSET(0x1F664620)
-#define SIRENIX_UTILITIES_UNITYVERSION__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F664270)
+#define SIRENIX_UTILITIES_UNITYVERSION_ENSURELOADED_OFFSET UNITYSDK_OFFSET(0x20D5AC30)
+#define SIRENIX_UTILITIES_UNITYVERSION_ISVERSIONORGREATER_OFFSET UNITYSDK_OFFSET(0x20D5AC40)
+#define SIRENIX_UTILITIES_UNITYVERSION__CCTOR_OFFSET UNITYSDK_OFFSET(0x20D5A890)
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int UnityVersion_TypeDefinitionIndex = 6524;
+	inline static constexpr unsigned int UnityVersion_TypeDefinitionIndex = 6527;
 
 	class UnityVersion : public ::System::Object
 	{
 	public:
 		static ::System::Int32* StaticGet_Major()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UnityVersion_TypeDefinitionIndex)->GetStaticField(0x3060);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UnityVersion_TypeDefinitionIndex)->GetStaticField(0x3080);
 		}
 		static ::System::Int32* StaticGet_Minor()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UnityVersion_TypeDefinitionIndex)->GetStaticField(0x3064);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UnityVersion_TypeDefinitionIndex)->GetStaticField(0x3084);
 		}
 
 		static ::System::Void _cctor()

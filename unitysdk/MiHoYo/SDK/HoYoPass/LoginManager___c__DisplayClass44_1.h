@@ -4,20 +4,20 @@
 
 namespace MiHoYo::SDK::UI::OS { class IAlertDialog; }
 
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS44_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4A03E0)
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS44_1__ONHOYOPASSREACTIVATE_B__1_OFFSET UNITYSDK_OFFSET(0x1D4A03F0)
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS44_1__ONHOYOPASSREACTIVATE_B__2_OFFSET UNITYSDK_OFFSET(0x1D4A0520)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS44_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB95200)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS44_1__ONHOYOPASSREACTIVATE_B__1_OFFSET UNITYSDK_OFFSET(0x1EB95210)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS44_1__ONHOYOPASSREACTIVATE_B__2_OFFSET UNITYSDK_OFFSET(0x1EB95340)
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass44_1_TypeDefinitionIndex = 19576;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass44_1_TypeDefinitionIndex = 20151;
 
 	template <typename T>
 	class LoginManager___c__DisplayClass44_1 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::UI::OS::IAlertDialog* alertDialog; // 0x10
-		::System::Object* CS___8__locals1; // 0x18
+		::System::Object* CS___8__locals1; // 0x10
+		::MiHoYo::SDK::UI::OS::IAlertDialog* alertDialog; // 0x18
 
 		::System::Void _ctor()
 		{

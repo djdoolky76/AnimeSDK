@@ -4,7 +4,7 @@
 
 namespace PipeSplineDeformation
 {
-	inline static constexpr unsigned int PipeInstanceData_TypeDefinitionIndex = 27151;
+	inline static constexpr unsigned int PipeInstanceData_TypeDefinitionIndex = 27120;
 
 	struct alignas(4) PipeInstanceData
 	{

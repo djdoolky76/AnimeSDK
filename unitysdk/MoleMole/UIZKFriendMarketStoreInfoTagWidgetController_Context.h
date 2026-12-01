@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZKFRIENDMARKETSTOREINFOTAGWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12FA22D0)
+#define MOLEMOLE_UIZKFRIENDMARKETSTOREINFOTAGWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x171D8970)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZKFriendMarketStoreInfoTagWidgetController_Context_TypeDefinitionIndex = 90573;
+	inline static constexpr unsigned int UIZKFriendMarketStoreInfoTagWidgetController_Context_TypeDefinitionIndex = 84836;
 
 	class UIZKFriendMarketStoreInfoTagWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

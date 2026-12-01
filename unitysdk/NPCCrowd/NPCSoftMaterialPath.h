@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/AssetPath.h"
 
-#define NPCCROWD_NPCSOFTMATERIALPATH__CTOR_1_OFFSET UNITYSDK_OFFSET(0xF1597D0)
-#define NPCCROWD_NPCSOFTMATERIALPATH__CTOR_OFFSET UNITYSDK_OFFSET(0xF1597B0)
+#define NPCCROWD_NPCSOFTMATERIALPATH__CTOR_1_OFFSET UNITYSDK_OFFSET(0xE59EE30)
+#define NPCCROWD_NPCSOFTMATERIALPATH__CTOR_OFFSET UNITYSDK_OFFSET(0xE59EE10)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSoftMaterialPath_TypeDefinitionIndex = 44359;
+	inline static constexpr unsigned int NPCSoftMaterialPath_TypeDefinitionIndex = 42476;
 
 	class NPCSoftMaterialPath
 	{

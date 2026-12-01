@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SQLITE_BASETABLEQUERY__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECEF190)
+#define SQLITE_BASETABLEQUERY__CTOR_OFFSET UNITYSDK_OFFSET(0x20469040)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int BaseTableQuery_TypeDefinitionIndex = 37079;
+	inline static constexpr unsigned int BaseTableQuery_TypeDefinitionIndex = 37997;
 
 	class BaseTableQuery : public ::System::Object
 	{

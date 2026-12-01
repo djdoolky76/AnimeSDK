@@ -6,11 +6,11 @@ namespace BehaviorDesigner::Runtime { class FieldSerializationData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKSERIALIZATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5DF060)
+#define BEHAVIORDESIGNER_RUNTIME_TASKSERIALIZATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x20CC64E0)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int TaskSerializationData_TypeDefinitionIndex = 33446;
+	inline static constexpr unsigned int TaskSerializationData_TypeDefinitionIndex = 34354;
 
 	class TaskSerializationData : public ::System::Object
 	{

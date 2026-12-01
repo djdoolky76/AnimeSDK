@@ -7,11 +7,15 @@
 #include "unitysdk/Unity/Collections/NativeList_1.h"
 #include "unitysdk/Unity/Jobs/JobHandle.h"
 #include "unitysdk/NPCCrowd/Lod/ConditionData.h"
+#include "unitysdk/NPCCrowd/FrustumConditionData.h"
 #include "unitysdk/NPCCrowd/NPCCrowdSpawnManager_CrowdPoolKey.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class COCJHGGDBCA;
+class FCJGEEGPFAC;
 namespace MoleMole::Battle { class Entity; }
+namespace NPCCrowd { class INPCCrowdFrustumObserverInterface; }
+namespace NPCCrowd { class INPCCrowdFrustumPositionInterface; }
+namespace NPCCrowd { class NPCCrowdFrustumManager_NpcCrowdFrustumCheck; }
 namespace NPCCrowd { class NPCCrowdSpawnManager_SpawnedNpcInfo; }
 namespace NPCCrowd { class NPCIDGeneratorInt; }
 namespace NPCCrowd { class NPCPathGraphManager; }
@@ -30,162 +34,172 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class IComparer_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ADDROADCROWDENTITY_OFFSET UNITYSDK_OFFSET(0x14F35170)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ADDSPAWNEDNPC_OFFSET UNITYSDK_OFFSET(0x14F38400)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_APPLYLIGHTMODERECYCLESTATE_OFFSET UNITYSDK_OFFSET(0x14F33ED0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_APPLYLIGHTMODEREUSESTATE_OFFSET UNITYSDK_OFFSET(0x14F33330)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_APPLYNPCLIMITRATIO_OFFSET UNITYSDK_OFFSET(0x14F35490)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_BEGINPOINTJOBREADPHASE_OFFSET UNITYSDK_OFFSET(0x14F3BF90)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_CHECKDESPAWN_OFFSET UNITYSDK_OFFSET(0x14F378A0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_CHECKSPAWNINFODESPAWN_OFFSET UNITYSDK_OFFSET(0x14F396E0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_CHECKSPAWN_OFFSET UNITYSDK_OFFSET(0x14F38080)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_CLEARPOOLONSECTIONCHANGE_OFFSET UNITYSDK_OFFSET(0x14F32800)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_CLEAR_OFFSET UNITYSDK_OFFSET(0x14F364A0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_COMPLETEPOINTJOB_OFFSET UNITYSDK_OFFSET(0x14F37650)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_DEBUGSPAWNNPCATPLAYERPOSITION_OFFSET UNITYSDK_OFFSET(0x14F3AB80)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_DELAYDESPAWNENTITY_OFFSET UNITYSDK_OFFSET(0x14F39070)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_DESPAWNFARTHEST_1_OFFSET UNITYSDK_OFFSET(0x14F391B0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_DESPAWNFARTHEST_OFFSET UNITYSDK_OFFSET(0x14F39150)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_DISTANCECALLBACK_OFFSET UNITYSDK_OFFSET(0x14F3A200)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ENABLESPAWN_OFFSET UNITYSDK_OFFSET(0x14F35620)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ENSURESPAWNEDARRAYCAPACITY_OFFSET UNITYSDK_OFFSET(0x14F3C070)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_EVICTLEASTRECENTLYUSEDPOOL_OFFSET UNITYSDK_OFFSET(0x14F34220)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_FORCEDESTROYPOOLEDENTITY_OFFSET UNITYSDK_OFFSET(0x14F33790)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETSPAWNCOUNT_OFFSET UNITYSDK_OFFSET(0x14F38360)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETSPAWNINFO_OFFSET UNITYSDK_OFFSET(0x14F38250)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETSPAWNPOINTSBYPATH_OFFSET UNITYSDK_OFFSET(0x14F3BEB0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x14F3BDA0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETSPAWNRANGECONFIG_OFFSET UNITYSDK_OFFSET(0x14F39D50)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETVALIDSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x14F38750)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_GET_CURRENTCROWDCOUNT_OFFSET UNITYSDK_OFFSET(0x14F35430)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_GET_OFFSET UNITYSDK_OFFSET(0x14F352B0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x14F35C90)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ISDELAYDESPAWNPATHNODE_OFFSET UNITYSDK_OFFSET(0x14F39BB0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ISPOOLOPTIMIZATIONENABLED_OFFSET UNITYSDK_OFFSET(0x14F32700)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ISREPEATABLEAVATARID_OFFSET UNITYSDK_OFFSET(0x14F331D0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ISVALIDPOOLEDNPC_OFFSET UNITYSDK_OFFSET(0x14F33290)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_MERGEPOINTVALIDRESULTS_OFFSET UNITYSDK_OFFSET(0x14F37750)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ONCROWDENTITYADD_OFFSET UNITYSDK_OFFSET(0x14F3A0A0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ONCROWDENTITYREMOVE_OFFSET UNITYSDK_OFFSET(0x14F34BF0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x14F35FC0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ONPATHLIMITCHANGED_OFFSET UNITYSDK_OFFSET(0x14F39ED0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_ONPRELOADFINISHED_OFFSET UNITYSDK_OFFSET(0x14F357F0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_PRELOADASSETS_OFFSET UNITYSDK_OFFSET(0x14F356B0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_PREUPDATE_OFFSET UNITYSDK_OFFSET(0x14F36BA0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_REFRESHDELAYDESPAWNPATHNODECACHE_OFFSET UNITYSDK_OFFSET(0x14F35E10)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_REFRESHPOOLOPTIMIZATIONSWITCH_OFFSET UNITYSDK_OFFSET(0x14F32750)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_REGISTERATTRACTORSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x14F3B0C0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_REGISTERPATHSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x14F3B300)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_REGISTERSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x14F3B560)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_RELEASEPOPULATIONUSAGE_OFFSET UNITYSDK_OFFSET(0x14F34E10)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_REMOVEENTITYFROMPOOLBYKEY_OFFSET UNITYSDK_OFFSET(0x14F34680)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_REMOVEENTITYFROMPOOLONENTITYREMOVE_OFFSET UNITYSDK_OFFSET(0x14F345C0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_REMOVEROADCROWDENTITY_OFFSET UNITYSDK_OFFSET(0x14F34F50)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_RESETFADESTATE_OFFSET UNITYSDK_OFFSET(0x14F35080)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_RESETPATHGRAPHSTATEFORRECYCLE_OFFSET UNITYSDK_OFFSET(0x14F34A40)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_SETABILITYUSINGSTATE_OFFSET UNITYSDK_OFFSET(0x14F348C0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_SETSPAWNPOINTBLOCKED_OFFSET UNITYSDK_OFFSET(0x14F3BC60)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_SHOULDQUEUEFADEFOROUTRANGE_OFFSET UNITYSDK_OFFSET(0x14F39AB0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_SHOULDTICK_OFFSET UNITYSDK_OFFSET(0x14F35530)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_SPAWNINITNPC_OFFSET UNITYSDK_OFFSET(0x14F3A4B0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_SPAWNNPC_OFFSET UNITYSDK_OFFSET(0x14F38940)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_STARTFADE_OFFSET UNITYSDK_OFFSET(0x14F38DD0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYACQUIREPOOLEDCROWDENTITY_OFFSET UNITYSDK_OFFSET(0x14F32E10)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYGETSPAWNNPCINFO_OFFSET UNITYSDK_OFFSET(0x14F3A0F0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYQUEUEFADE_OFFSET UNITYSDK_OFFSET(0x14F39980)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYRECYCLETOPOOLLIGHTMODE_OFFSET UNITYSDK_OFFSET(0x14F33B20)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYSPAWNNPC_OFFSET UNITYSDK_OFFSET(0x14F39C20)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_UNREGISTERPATHSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x14F3BAC0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_UNREGISTERSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x14F3B800)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEDESPAWN_OFFSET UNITYSDK_OFFSET(0x14F37060)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEGLOBALPERCENTPOINTWEIGHTS_OFFSET UNITYSDK_OFFSET(0x14F37CB0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEPOINTVALID_OFFSET UNITYSDK_OFFSET(0x14F36D10)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x14F374D0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_WAIT_OFFSET UNITYSDK_OFFSET(0x14F34550)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x14F3C710)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x14F3C1C0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_INIT_OFFSET UNITYSDK_OFFSET(0x14F3C790)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x14F3C820)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_ONPRELOADFINISHED_OFFSET UNITYSDK_OFFSET(0x14F3C8B0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_PREUPDATE_OFFSET UNITYSDK_OFFSET(0x14F3C940)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_SHOULDTICK_OFFSET UNITYSDK_OFFSET(0x14F3C9E0)
-#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_UPDATE_OFFSET UNITYSDK_OFFSET(0x14F3CA70)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ADDROADCROWDENTITY_OFFSET UNITYSDK_OFFSET(0x18A56810)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ADDSPAWNEDNPC_OFFSET UNITYSDK_OFFSET(0x18A59D20)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_APPLYLIGHTMODERECYCLESTATE_OFFSET UNITYSDK_OFFSET(0x18A55390)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_APPLYLIGHTMODEREUSESTATE_OFFSET UNITYSDK_OFFSET(0x18A54680)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_APPLYNPCLIMITRATIO_OFFSET UNITYSDK_OFFSET(0x18A56B50)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_BEGINPOINTJOBREADPHASE_OFFSET UNITYSDK_OFFSET(0x18A5E140)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_CHECKDESPAWN_OFFSET UNITYSDK_OFFSET(0x18A591E0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_CHECKSPAWNINFODESPAWN_OFFSET UNITYSDK_OFFSET(0x18A5B270)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_CHECKSPAWN_OFFSET UNITYSDK_OFFSET(0x18A599D0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_CLEARPOOLONSECTIONCHANGE_OFFSET UNITYSDK_OFFSET(0x18A53B60)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_CLEAR_OFFSET UNITYSDK_OFFSET(0x18A57B60)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_COMPLETEPOINTJOB_OFFSET UNITYSDK_OFFSET(0x18A58F80)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_DEBUGSPAWNNPCATPLAYERPOSITION_OFFSET UNITYSDK_OFFSET(0x18A5CCC0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_DELAYDESPAWNENTITY_OFFSET UNITYSDK_OFFSET(0x18A5AB50)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_DESPAWNFARTHEST_1_OFFSET UNITYSDK_OFFSET(0x18A5ACA0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_DESPAWNFARTHEST_OFFSET UNITYSDK_OFFSET(0x18A5AC40)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_DISTANCECALLBACK_OFFSET UNITYSDK_OFFSET(0x18A5BD80)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ENABLESPAWN_OFFSET UNITYSDK_OFFSET(0x18A56CE0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ENSURESPAWNEDARRAYCAPACITY_OFFSET UNITYSDK_OFFSET(0x18A5E210)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_EVICTLEASTRECENTLYUSEDPOOL_OFFSET UNITYSDK_OFFSET(0x18A55830)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_FORCEDESTROYPOOLEDENTITY_OFFSET UNITYSDK_OFFSET(0x18A54C60)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_FRUSTUMCALLBACK_OFFSET UNITYSDK_OFFSET(0x18A5C250)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETSPAWNCOUNT_OFFSET UNITYSDK_OFFSET(0x18A59C80)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETSPAWNINFO_OFFSET UNITYSDK_OFFSET(0x18A59B70)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETSPAWNPOINTSBYPATH_OFFSET UNITYSDK_OFFSET(0x18A5E060)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x18A5DF50)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETSPAWNRANGECONFIG_OFFSET UNITYSDK_OFFSET(0x18A5B8D0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_GETVALIDSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x18A5A070)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_GET_CURRENTCROWDCOUNT_OFFSET UNITYSDK_OFFSET(0x18A56AF0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_GET_OFFSET UNITYSDK_OFFSET(0x18A56970)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_GET_SPAWNPOINTTIME_OFFSET UNITYSDK_OFFSET(0x18A56950)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x18A57350)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ISDELAYDESPAWNPATHNODE_OFFSET UNITYSDK_OFFSET(0x18A5B730)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ISPOOLOPTIMIZATIONENABLED_OFFSET UNITYSDK_OFFSET(0x18A53A60)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ISREPEATABLEAVATARID_OFFSET UNITYSDK_OFFSET(0x18A54520)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ISVALIDPOOLEDNPC_OFFSET UNITYSDK_OFFSET(0x18A545E0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_MERGEPOINTVALIDRESULTS_OFFSET UNITYSDK_OFFSET(0x18A59080)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ONCROWDENTITYADD_OFFSET UNITYSDK_OFFSET(0x18A5BC20)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ONCROWDENTITYREMOVE_OFFSET UNITYSDK_OFFSET(0x18A56210)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x18A576B0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ONPATHLIMITCHANGED_OFFSET UNITYSDK_OFFSET(0x18A5BA50)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_ONPRELOADFINISHED_OFFSET UNITYSDK_OFFSET(0x18A56EB0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_PRELOADASSETS_OFFSET UNITYSDK_OFFSET(0x18A56D70)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_PREUPDATE_OFFSET UNITYSDK_OFFSET(0x18A58270)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_REFRESHDELAYDESPAWNPATHNODECACHE_OFFSET UNITYSDK_OFFSET(0x18A57500)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_REFRESHPOOLOPTIMIZATIONSWITCH_OFFSET UNITYSDK_OFFSET(0x18A53AB0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_REGISTERATTRACTORSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x18A5D290)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_REGISTERPATHSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x18A5D4E0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_REGISTERSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x18A5D740)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_RELEASEPOPULATIONUSAGE_OFFSET UNITYSDK_OFFSET(0x18A564B0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_REMOVEENTITYFROMPOOLBYKEY_OFFSET UNITYSDK_OFFSET(0x18A55C90)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_REMOVEENTITYFROMPOOLONENTITYREMOVE_OFFSET UNITYSDK_OFFSET(0x18A55BD0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_REMOVEROADCROWDENTITY_OFFSET UNITYSDK_OFFSET(0x18A565F0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_RESETFADESTATE_OFFSET UNITYSDK_OFFSET(0x18A56720)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_RESETPATHGRAPHSTATEFORRECYCLE_OFFSET UNITYSDK_OFFSET(0x18A56050)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_SETABILITYUSINGSTATE_OFFSET UNITYSDK_OFFSET(0x18A55ED0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_SETSPAWNPOINTBLOCKED_OFFSET UNITYSDK_OFFSET(0x18A5DE00)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_SET_SPAWNPOINTTIME_OFFSET UNITYSDK_OFFSET(0x18A56960)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_SHOULDQUEUEFADEFOROUTRANGE_OFFSET UNITYSDK_OFFSET(0x18A5B630)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_SHOULDTICK_OFFSET UNITYSDK_OFFSET(0x18A56BF0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_SPAWNINITNPC_OFFSET UNITYSDK_OFFSET(0x18A5C3E0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_SPAWNNPC_OFFSET UNITYSDK_OFFSET(0x18A5A260)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_STARTFADE_OFFSET UNITYSDK_OFFSET(0x18A5A8B0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYACQUIREPOOLEDCROWDENTITY_OFFSET UNITYSDK_OFFSET(0x18A54170)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYGETDEFAULTSPAWNOUTERRADIUS_OFFSET UNITYSDK_OFFSET(0x18A5D200)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYGETSPAWNNPCINFO_OFFSET UNITYSDK_OFFSET(0x18A5BC70)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYQUEUEFADE_OFFSET UNITYSDK_OFFSET(0x18A5B500)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYRECYCLETOPOOLLIGHTMODE_OFFSET UNITYSDK_OFFSET(0x18A54FF0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_TRYSPAWNNPC_OFFSET UNITYSDK_OFFSET(0x18A5B7A0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_UNREGISTERPATHSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x18A5DC60)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_UNREGISTERSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x18A5D9F0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEDESPAWN_OFFSET UNITYSDK_OFFSET(0x18A58800)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEGLOBALPERCENTPOINTWEIGHTS_OFFSET UNITYSDK_OFFSET(0x18A595F0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEOUTRANGE_OFFSET UNITYSDK_OFFSET(0x18A5C000)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEPOINTVALID_OFFSET UNITYSDK_OFFSET(0x18A584B0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x18A58D40)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_WAIT_OFFSET UNITYSDK_OFFSET(0x18A55B60)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x18A5E8E0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x18A5E360)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_INIT_OFFSET UNITYSDK_OFFSET(0x18A5E960)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x18A5E9F0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_ONPRELOADFINISHED_OFFSET UNITYSDK_OFFSET(0x18A5EA80)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_PREUPDATE_OFFSET UNITYSDK_OFFSET(0x18A5EB10)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_SHOULDTICK_OFFSET UNITYSDK_OFFSET(0x18A5EBB0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER___BASE_UPDATE_OFFSET UNITYSDK_OFFSET(0x18A5EC40)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdSpawnManager_TypeDefinitionIndex = 43256;
+	inline static constexpr unsigned int NPCCrowdSpawnManager_TypeDefinitionIndex = 65591;
 
 	class NPCCrowdSpawnManager : public ::NPCCrowd::NPCCrowdModuleManagerBase
 	{
 	public:
+		static ::Foundation::AssetRequestHandle* StaticGet__configAssetRequest()
+		{
+			return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x47B60);
+		}
 		static ::System::String** StaticGet_SpawnConfigPath()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x49100);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x47B80);
 		}
 		static ::System::Collections::Generic::IComparer_1<::System::Object*>** StaticGet_s_farthestDespawnCandidateComparer()
 		{
-			return (::System::Collections::Generic::IComparer_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x49108);
-		}
-		static ::Foundation::AssetRequestHandle* StaticGet__configAssetRequest()
-		{
-			return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x49110);
-		}
-		static ::System::Single* StaticGet_GlobalSpawnInterval()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x110D0);
+			return (::System::Collections::Generic::IComparer_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x47B88);
 		}
 		static ::System::Single* StaticGet_NPCLimitRatio()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x110D4);
-		}
-		static ::System::Boolean* StaticGet_DebugSpawnAtPlayerOnInit()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x110D8);
-		}
-		static ::System::Boolean* StaticGet_enableSpawn()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x110D9);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x119B0);
 		}
 		static ::System::Boolean* StaticGet_SpawnPointNoLimit()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x110DA);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x119B4);
+		}
+		static ::System::Boolean* StaticGet_enableSpawn()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x119B5);
+		}
+		static ::System::Boolean* StaticGet_DebugSpawnAtPlayerOnInit()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x119B6);
+		}
+		static ::System::Single* StaticGet_GlobalSpawnInterval()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdSpawnManager_TypeDefinitionIndex)->GetStaticField(0x119B8);
 		}
 		// static const ::System::String* FadeDitherKey; // 0x0
 		// static const ::System::Int32 MAX_NPCCROWD_COUNT = 0xFA; // 0x0
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::NPCCrowd::NPCSpawnPointRuntime*>* allSpawnPointRuntimes; // 0x18
-		::System::Collections::Generic::HashSet_1<::System::Int32>* _delayDespawnPathNodeIDSet; // 0x20
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* delayDespawnIDs; // 0x28
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::NPCCrowd::NPCSpawnPointRuntime*>*>* _pathID2SpawnPoints; // 0x30
-		::NPCCrowd::Lod::NPCCrowdDistanceManager_NpcCrowdDistanceCheck* distanceCallback; // 0x38
-		::System::Collections::Generic::List_1<::System::Object*>* _emptyPoolKeysCache; // 0x40
-		::System::Collections::Generic::List_1<::NPCCrowd::NPCSpawnPointRuntime*>* validNPCSpawnPoints; // 0x48
-		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Single>* _poolKeyLastUsedTime; // 0x50
-		::System::Collections::Generic::List_1<::System::Object*>* _farthestDespawnCandidates; // 0x58
-		::NPCCrowd::NPCIDGeneratorInt* IDGen; // 0x60
-		::System::Collections::Generic::List_1<::System::Object*>* delayFadeIDs; // 0x68
-		::System::Collections::Generic::List_1<::NPCCrowd::NPCSpawnPointRuntime*>* allSpawnPointRuntimesCache; // 0x70
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _spawnedNpcListCache; // 0x78
-		::MoleMole::Config::CharacterFadeDitheringDataV2 ditherData; // 0x80
-		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Collections::Generic::List_1<::COCJHGGDBCA*>*>* _crowdEntityPool; // 0xA8
-		::NPCCrowd::NPCPathGraphManager* _pointJobReadPathGraphManager; // 0xB0
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* entityID2Handler; // 0xB8
-		::NPCCrowd::NPCSpawnConfigSO* _configSO; // 0xC0
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _spawnedNpcList; // 0xC8
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* _pooledStateTreeIndexBackup; // 0xD0
-		::Unity::Jobs::JobHandle _despawnJobHandle; // 0xD8
-		::System::Single validPointWeight; // 0xE8
-		::System::Byte _padding0[0x4];
-		::Unity::Collections::NativeList_1<::System::Int32> spawnPointValidIndices; // 0xF0
-		::System::Byte _padding1[0x8];
-		::System::Boolean _isPoolOptimizationEnabled; // 0x100
-		::System::Byte _padding2[0x3];
-		::System::Single _spawnTimer; // 0x104
-		::Unity::Jobs::JobHandle _pointJobHandle; // 0x108
-		::Unity::Collections::NativeArray_1<::System::UInt32> _spawnedNpcArray; // 0x118
+		// static const ::System::Single CheckCD; // 0x0
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* entityID2FrustumHandler; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* _pooledStateTreeIndexBackup; // 0x20
+		::System::Collections::Generic::List_1<::System::Object*>* delayFadeIDs; // 0x28
+		::System::Collections::Generic::HashSet_1<::System::Int32>* _delayDespawnPathNodeIDSet; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Collections::Generic::List_1<::FCJGEEGPFAC*>*>* _crowdEntityPool; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Single>* _poolKeyLastUsedTime; // 0x40
+		::System::Collections::Generic::List_1<::System::Object*>* _farthestDespawnCandidates; // 0x48
+		::NPCCrowd::NPCPathGraphManager* _pointJobReadPathGraphManager; // 0x50
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _spawnedNpcList; // 0x58
+		::System::Collections::Generic::List_1<::System::Object*>* _emptyPoolKeysCache; // 0x60
+		::MoleMole::Config::CharacterFadeDitheringDataV2 ditherData; // 0x68
+		::NPCCrowd::Lod::NPCCrowdDistanceManager_NpcCrowdDistanceCheck* distanceCallback; // 0x90
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* entityID2DistanceHandler; // 0x98
+		::System::Collections::Generic::List_1<::NPCCrowd::NPCSpawnPointRuntime*>* validNPCSpawnPoints; // 0xA0
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _spawnedNpcListCache; // 0xA8
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::NPCCrowd::NPCSpawnPointRuntime*>*>* _pathID2SpawnPoints; // 0xB0
+		::NPCCrowd::NPCIDGeneratorInt* IDGen; // 0xB8
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* delayDespawnIDs; // 0xC0
+		::System::Collections::Generic::List_1<::NPCCrowd::NPCSpawnPointRuntime*>* allSpawnPointRuntimesCache; // 0xC8
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::NPCCrowd::NPCSpawnPointRuntime*>* allSpawnPointRuntimes; // 0xD0
+		::NPCCrowd::NPCCrowdFrustumManager_NpcCrowdFrustumCheck* frustumCallback; // 0xD8
+		::NPCCrowd::NPCSpawnConfigSO* _configSO; // 0xE0
+		::Unity::Collections::NativeArray_1<::System::Int32> spawnPointKey; // 0xE8
+		::System::Byte _padding0[0x8];
+		::System::Single validPointWeight; // 0xF8
+		::System::Boolean _pointValidUpdatedThisFrame; // 0xFC
+		::System::Boolean _isPoolOptimizationEnabled; // 0xFD
+		::System::Byte _padding1[0x2];
+		::System::Double _SpawnPointTime_k__BackingField; // 0x100
+		::Unity::Jobs::JobHandle _despawnJobHandle; // 0x108
+		::System::Single _spawnTimer; // 0x118
+		::System::Byte _padding2[0x4];
+		::Unity::Collections::NativeArray_1<::System::Int32> _spawnedPathNodeIDArray; // 0x120
 		::System::Byte _padding3[0x8];
-		::Unity::Collections::NativeArray_1<::System::Int32> spawnPointKey; // 0x128
+		::Unity::Jobs::JobHandle _pointJobHandle; // 0x130
+		::Unity::Collections::NativeList_1<::System::Int32> spawnPointValidIndices; // 0x140
 		::System::Byte _padding4[0x8];
-		::Unity::Collections::NativeArray_1<::System::Int32> _spawnedPathNodeIDArray; // 0x138
+		::Unity::Collections::NativeArray_1<::System::UInt32> _spawnedNpcArray; // 0x150
 
 		::System::Void _ctor()
 		{
@@ -207,14 +221,14 @@ namespace NPCCrowd
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_REFRESHPOOLOPTIMIZATIONSWITCH_OFFSET))(this);
 		}
 
-		::System::Boolean TryAcquirePooledCrowdEntity(::System::Int32 tagID, ::System::Int32 avatarID, ::COCJHGGDBCA*& npcComp, ::System::Int32 populationID, ::System::Boolean onlyRepeatable)
+		::System::Boolean TryAcquirePooledCrowdEntity(::System::Int32 tagID, ::System::Int32 avatarID, ::FCJGEEGPFAC*& npcComp, ::System::Int32 populationID, ::System::Boolean onlyRepeatable)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32, ::COCJHGGDBCA*&, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_TRYACQUIREPOOLEDCROWDENTITY_OFFSET))(this, tagID, avatarID, npcComp, populationID, onlyRepeatable);
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32, ::FCJGEEGPFAC*&, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_TRYACQUIREPOOLEDCROWDENTITY_OFFSET))(this, tagID, avatarID, npcComp, populationID, onlyRepeatable);
 		}
 
-		::System::Boolean TryRecycleToPoolLightMode(::COCJHGGDBCA* npcComp, ::System::Boolean onlyRepeatable)
+		::System::Boolean TryRecycleToPoolLightMode(::FCJGEEGPFAC* npcComp, ::System::Boolean onlyRepeatable)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_TRYRECYCLETOPOOLLIGHTMODE_OFFSET))(this, npcComp, onlyRepeatable);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_TRYRECYCLETOPOOLLIGHTMODE_OFFSET))(this, npcComp, onlyRepeatable);
 		}
 
 		::System::Void ClearPoolOnSectionChange()
@@ -222,9 +236,9 @@ namespace NPCCrowd
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_CLEARPOOLONSECTIONCHANGE_OFFSET))(this);
 		}
 
-		::System::Void RemoveEntityFromPoolOnEntityRemove(::COCJHGGDBCA* npcCmp)
+		::System::Void RemoveEntityFromPoolOnEntityRemove(::FCJGEEGPFAC* npcCmp)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_REMOVEENTITYFROMPOOLONENTITYREMOVE_OFFSET))(this, npcCmp);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_REMOVEENTITYFROMPOOLONENTITYREMOVE_OFFSET))(this, npcCmp);
 		}
 
 		::System::Boolean RemoveEntityFromPoolByKey(::NPCCrowd::NPCCrowdSpawnManager_CrowdPoolKey key, ::System::UInt32 entityID)
@@ -242,39 +256,39 @@ namespace NPCCrowd
 			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_ISREPEATABLEAVATARID_OFFSET))(avatarID);
 		}
 
-		static ::System::Boolean IsValidPooledNpc(::COCJHGGDBCA* npcComp)
+		static ::System::Boolean IsValidPooledNpc(::FCJGEEGPFAC* npcComp)
 		{
-			return ((::System::Boolean(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_ISVALIDPOOLEDNPC_OFFSET))(npcComp);
+			return ((::System::Boolean(*)(::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_ISVALIDPOOLEDNPC_OFFSET))(npcComp);
 		}
 
-		::System::Boolean ApplyLightModeRecycleState(::COCJHGGDBCA* npcComp)
+		::System::Boolean ApplyLightModeRecycleState(::FCJGEEGPFAC* npcComp)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_APPLYLIGHTMODERECYCLESTATE_OFFSET))(this, npcComp);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_APPLYLIGHTMODERECYCLESTATE_OFFSET))(this, npcComp);
 		}
 
-		::System::Boolean ApplyLightModeReuseState(::COCJHGGDBCA* npcComp, ::System::Int32 populationID, ::System::Int32 avatarID)
+		::System::Boolean ApplyLightModeReuseState(::FCJGEEGPFAC* npcComp, ::System::Int32 populationID, ::System::Int32 avatarID)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_APPLYLIGHTMODEREUSESTATE_OFFSET))(this, npcComp, populationID, avatarID);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_APPLYLIGHTMODEREUSESTATE_OFFSET))(this, npcComp, populationID, avatarID);
 		}
 
-		::System::Boolean SetAbilityUsingState(::COCJHGGDBCA* npcComp, ::System::Boolean isUsing)
+		::System::Boolean SetAbilityUsingState(::FCJGEEGPFAC* npcComp, ::System::Boolean isUsing)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_SETABILITYUSINGSTATE_OFFSET))(this, npcComp, isUsing);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_SETABILITYUSINGSTATE_OFFSET))(this, npcComp, isUsing);
 		}
 
-		static ::System::Void ReleasePopulationUsage(::COCJHGGDBCA* npcComp)
+		static ::System::Void ReleasePopulationUsage(::FCJGEEGPFAC* npcComp)
 		{
-			return ((::System::Void(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_RELEASEPOPULATIONUSAGE_OFFSET))(npcComp);
+			return ((::System::Void(*)(::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_RELEASEPOPULATIONUSAGE_OFFSET))(npcComp);
 		}
 
-		static ::System::Void ResetFadeState(::COCJHGGDBCA* npcComp)
+		static ::System::Void ResetFadeState(::FCJGEEGPFAC* npcComp)
 		{
-			return ((::System::Void(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_RESETFADESTATE_OFFSET))(npcComp);
+			return ((::System::Void(*)(::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_RESETFADESTATE_OFFSET))(npcComp);
 		}
 
-		static ::System::Void ResetPathGraphStateForRecycle(::COCJHGGDBCA* npcComp)
+		static ::System::Void ResetPathGraphStateForRecycle(::FCJGEEGPFAC* npcComp)
 		{
-			return ((::System::Void(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_RESETPATHGRAPHSTATEFORRECYCLE_OFFSET))(npcComp);
+			return ((::System::Void(*)(::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_RESETPATHGRAPHSTATEFORRECYCLE_OFFSET))(npcComp);
 		}
 
 		static ::System::Void RemoveRoadCrowdEntity(::MoleMole::Battle::Entity* entity)
@@ -287,9 +301,19 @@ namespace NPCCrowd
 			return ((::System::Void(*)(::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_ADDROADCROWDENTITY_OFFSET))(entity);
 		}
 
-		::System::Void ForceDestroyPooledEntity(::COCJHGGDBCA* npcComp)
+		::System::Void ForceDestroyPooledEntity(::FCJGEEGPFAC* npcComp)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_FORCEDESTROYPOOLEDENTITY_OFFSET))(this, npcComp);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_FORCEDESTROYPOOLEDENTITY_OFFSET))(this, npcComp);
+		}
+
+		::System::Double get_SpawnPointTime()
+		{
+			return ((::System::Double(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_GET_SPAWNPOINTTIME_OFFSET))(this);
+		}
+
+		::System::Void set_SpawnPointTime(::System::Double value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Double))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_SET_SPAWNPOINTTIME_OFFSET))(this, value);
 		}
 
 		static ::NPCCrowd::NPCCrowdSpawnManager* Get()
@@ -362,9 +386,9 @@ namespace NPCCrowd
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_ADDSPAWNEDNPC_OFFSET))(this, entityID);
 		}
 
-		::System::Void CheckSpawn()
+		::System::Boolean CheckSpawn()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_CHECKSPAWN_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_CHECKSPAWN_OFFSET))(this);
 		}
 
 		::System::Void CheckDespawn(::System::Single deltaTime)
@@ -422,14 +446,14 @@ namespace NPCCrowd
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_ONPATHLIMITCHANGED_OFFSET))(this, pathID, limit);
 		}
 
-		::System::Void OnCrowdEntityAdd(::COCJHGGDBCA* npcCmp)
+		::System::Void OnCrowdEntityAdd(::FCJGEEGPFAC* npcCmp)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_ONCROWDENTITYADD_OFFSET))(this, npcCmp);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_ONCROWDENTITYADD_OFFSET))(this, npcCmp);
 		}
 
-		::System::Void OnCrowdEntityRemove(::COCJHGGDBCA* npcCmp)
+		::System::Void OnCrowdEntityRemove(::FCJGEEGPFAC* npcCmp)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_ONCROWDENTITYREMOVE_OFFSET))(this, npcCmp);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_ONCROWDENTITYREMOVE_OFFSET))(this, npcCmp);
 		}
 
 		::System::Boolean TryGetSpawnNPCInfo(::System::UInt32 entityID, ::NPCCrowd::NPCCrowdSpawnManager_SpawnedNpcInfo*& spawnedNpcInfo)
@@ -442,6 +466,16 @@ namespace NPCCrowd
 			return ((::System::Void(*)(::PVOID, ::NPCCrowd::Lod::ConditionData, ::System::Boolean, ::NPCCrowd::Lod::INPCCrowdDistanceCheckInterface*, ::NPCCrowd::Lod::INPCCrowdDistanceCheckInterface*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_DISTANCECALLBACK_OFFSET))(this, conditionData, greater, p1, p2);
 		}
 
+		::System::Void FrustumCallback(::NPCCrowd::FrustumConditionData conditionData, ::System::Boolean outside, ::NPCCrowd::INPCCrowdFrustumObserverInterface* observer, ::NPCCrowd::INPCCrowdFrustumPositionInterface* target)
+		{
+			return ((::System::Void(*)(::PVOID, ::NPCCrowd::FrustumConditionData, ::System::Boolean, ::NPCCrowd::INPCCrowdFrustumObserverInterface*, ::NPCCrowd::INPCCrowdFrustumPositionInterface*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_FRUSTUMCALLBACK_OFFSET))(this, conditionData, outside, observer, target);
+		}
+
+		::System::Void UpdateOutRange(::NPCCrowd::NPCCrowdSpawnManager_SpawnedNpcInfo* info)
+		{
+			return ((::System::Void(*)(::PVOID, ::NPCCrowd::NPCCrowdSpawnManager_SpawnedNpcInfo*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEOUTRANGE_OFFSET))(this, info);
+		}
+
 		::System::Void SpawnInitNPC()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_SPAWNINITNPC_OFFSET))(this);
@@ -450,6 +484,11 @@ namespace NPCCrowd
 		::System::Void DebugSpawnNPCAtPlayerPosition(::UnityEngine::Vector3 playerPos)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_DEBUGSPAWNNPCATPLAYERPOSITION_OFFSET))(this, playerPos);
+		}
+
+		::System::Boolean TryGetDefaultSpawnOuterRadius(::System::Single& outerRadius)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Single&))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_TRYGETDEFAULTSPAWNOUTERRADIUS_OFFSET))(this, outerRadius);
 		}
 
 		::NPCCrowd::SpawnRangeConfig* GetSpawnRangeConfig(::System::Int32 graphID)
@@ -512,9 +551,9 @@ namespace NPCCrowd
 			return ((::System::Void(*)(::PVOID, ::NPCCrowd::NPCSpawnPointRuntime*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_UNREGISTERPATHSPAWNPOINT_OFFSET))(this, runtime);
 		}
 
-		::System::Void UpdatePointValid(::System::Single deltaTime)
+		::System::Void UpdatePointValid()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEPOINTVALID_OFFSET))(this, deltaTime);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEPOINTVALID_OFFSET))(this);
 		}
 
 		::System::Void MergePointValidResults()

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_IMONOMODELSHAPEELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x119259D0)
+#define MOLEMOLE_IMONOMODELSHAPEELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x16E6BE00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int IMonoModelShapeElement_TypeDefinitionIndex = 86016;
+	inline static constexpr unsigned int IMonoModelShapeElement_TypeDefinitionIndex = 77942;
 
 	class IMonoModelShapeElement : public ::System::Object
 	{

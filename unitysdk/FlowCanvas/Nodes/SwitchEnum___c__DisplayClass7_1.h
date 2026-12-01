@@ -7,19 +7,19 @@ namespace FlowCanvas { class FlowOutput; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FLOWCANVAS_NODES_SWITCHENUM___C__DISPLAYCLASS7_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF4F1B0)
-#define FLOWCANVAS_NODES_SWITCHENUM___C__DISPLAYCLASS7_1__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1EF4F1C0)
+#define FLOWCANVAS_NODES_SWITCHENUM___C__DISPLAYCLASS7_1__CTOR_OFFSET UNITYSDK_OFFSET(0x2060FB60)
+#define FLOWCANVAS_NODES_SWITCHENUM___C__DISPLAYCLASS7_1__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x2060FB70)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SwitchEnum___c__DisplayClass7_1_TypeDefinitionIndex = 29657;
+	inline static constexpr unsigned int SwitchEnum___c__DisplayClass7_1_TypeDefinitionIndex = 31261;
 
 	template <typename T>
 	class SwitchEnum___c__DisplayClass7_1 : public ::System::Object
 	{
 	public:
-		::System::Object* CS___8__locals1; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::FlowCanvas::FlowOutput*>* cases; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::FlowCanvas::FlowOutput*>* cases; // 0x10
+		::System::Object* CS___8__locals1; // 0x18
 
 		::System::Void _ctor()
 		{

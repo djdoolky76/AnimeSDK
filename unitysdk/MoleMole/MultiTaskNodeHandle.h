@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class NPCBBDGEGPM;
+class LPGMMJKJPBB;
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MultiTaskNodeHandle_TypeDefinitionIndex = 73158;
+	inline static constexpr unsigned int MultiTaskNodeHandle_TypeDefinitionIndex = 66406;
 
 	struct alignas(8) MultiTaskNodeHandle
 	{
-		::NPCBBDGEGPM* node; // 0x10
+		::LPGMMJKJPBB* node; // 0x10
 	};
 }

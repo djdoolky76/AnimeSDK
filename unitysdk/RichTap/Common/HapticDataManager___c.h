@@ -5,24 +5,24 @@
 namespace RichTap::Common { class HapticDataModel; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RICHTAP_COMMON_HAPTICDATAMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F61B8E0)
-#define RICHTAP_COMMON_HAPTICDATAMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F61B920)
-#define RICHTAP_COMMON_HAPTICDATAMANAGER___C__DECIDEREALPLAYBACK_B__5_0_OFFSET UNITYSDK_OFFSET(0x1F61B930)
+#define RICHTAP_COMMON_HAPTICDATAMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20D20750)
+#define RICHTAP_COMMON_HAPTICDATAMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20D20790)
+#define RICHTAP_COMMON_HAPTICDATAMANAGER___C__DECIDEREALPLAYBACK_B__5_0_OFFSET UNITYSDK_OFFSET(0x20D207A0)
 
 namespace RichTap::Common
 {
-	inline static constexpr unsigned int HapticDataManager___c_TypeDefinitionIndex = 36763;
+	inline static constexpr unsigned int HapticDataManager___c_TypeDefinitionIndex = 37681;
 
 	class HapticDataManager___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RichTap::Common::HapticDataModel*>** StaticGet___9__5_0()
-		{
-			return (::System::Comparison_1<::RichTap::Common::HapticDataModel*>**)Il2CppClass::FromTypeDefinitionIndex(HapticDataManager___c_TypeDefinitionIndex)->GetStaticField(0x2BAA0);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HapticDataManager___c_TypeDefinitionIndex)->GetStaticField(0x2BAA8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HapticDataManager___c_TypeDefinitionIndex)->GetStaticField(0x2CE80);
+		}
+		static ::System::Comparison_1<::RichTap::Common::HapticDataModel*>** StaticGet___9__5_0()
+		{
+			return (::System::Comparison_1<::RichTap::Common::HapticDataModel*>**)Il2CppClass::FromTypeDefinitionIndex(HapticDataManager___c_TypeDefinitionIndex)->GetStaticField(0x2CE88);
 		}
 
 		static ::System::Void _cctor()

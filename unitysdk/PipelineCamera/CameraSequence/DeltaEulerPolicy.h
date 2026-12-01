@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define PIPELINECAMERA_CAMERASEQUENCE_DELTAEULERPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x1C78C250)
+#define PIPELINECAMERA_CAMERASEQUENCE_DELTAEULERPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x1DD712C0)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int DeltaEulerPolicy_TypeDefinitionIndex = 36574;
+	inline static constexpr unsigned int DeltaEulerPolicy_TypeDefinitionIndex = 37492;
 
 	class DeltaEulerPolicy
 	{

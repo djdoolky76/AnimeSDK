@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class JFLHGHFBNGJ;
+class BNEMDCMPICB;
 namespace System { class Action; }
 
-#define MOLEMOLE_UIGENERALACHIEVEMENTTIPSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x199B7B40)
+#define MOLEMOLE_UIGENERALACHIEVEMENTTIPSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B280CB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralAchievementTipsContext_TypeDefinitionIndex = 76572;
+	inline static constexpr unsigned int UIGeneralAchievementTipsContext_TypeDefinitionIndex = 93340;
 
 	class UIGeneralAchievementTipsContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JFLHGHFBNGJ* AchievementData; // 0x28
+		::BNEMDCMPICB* AchievementData; // 0x28
 		::System::Action* onClose; // 0x30
 
 		::System::Void _ctor()

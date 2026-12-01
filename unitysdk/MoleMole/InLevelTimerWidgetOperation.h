@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int InLevelTimerWidgetOperation_TypeDefinitionIndex = 40381;
+	inline static constexpr unsigned int InLevelTimerWidgetOperation_TypeDefinitionIndex = 92653;
 
 	enum class InLevelTimerWidgetOperation : ::System::Int32
 	{

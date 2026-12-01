@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int LoggingPolicy_TypeDefinitionIndex = 6553;
+	inline static constexpr unsigned int LoggingPolicy_TypeDefinitionIndex = 6556;
 
 	enum class LoggingPolicy : ::System::Int32
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/OffscreenParticleManager_DamageParticlePrefabArg.h"
 #include "unitysdk/UnityEngine/Bounds.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_DAMAGEPARTICLEITEMDESC_EQUALSWITHOUTFRAMINDEX_OFFSET UNITYSDK_OFFSET(0x850450)
+#define UNITYENGINE_NAPRENDERPIPELINE0_OFFSCREENPARTICLEMANAGER_DAMAGEPARTICLEITEMDESC_EQUALSWITHOUTFRAMINDEX_OFFSET UNITYSDK_OFFSET(0x8C6ED0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int OffscreenParticleManager_DamageParticleItemDesc_TypeDefinitionIndex = 26847;
+	inline static constexpr unsigned int OffscreenParticleManager_DamageParticleItemDesc_TypeDefinitionIndex = 27422;
 
 	struct alignas(4) OffscreenParticleManager_DamageParticleItemDesc
 	{

@@ -4,19 +4,19 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x1929F890)
+#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC9F960)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigLevelResultPerform_TypeDefinitionIndex = 70375;
+	inline static constexpr unsigned int ConfigLevelResultPerform_TypeDefinitionIndex = 49690;
 
 	class ConfigLevelResultPerform : public ::System::Object
 	{
 	public:
-		::System::String* LoopVideoUrl; // 0x10
+		::System::String* EndVideoUrl; // 0x10
 		::System::String* StartVideoUrl; // 0x18
 		::System::String* ScriptableAnimation; // 0x20
-		::System::String* EndVideoUrl; // 0x28
+		::System::String* LoopVideoUrl; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/MoleMole/UICameraAtom.h"
+
+class GONKFOODKFC;
+class MNDAKMEJEHE_FABDMHHBPGH;
+
+#define MNDAKMEJEHE_FABDMHHBPGH_HJDGKBAJJHM_EPMHEAIKHPJ_OFFSET UNITYSDK_OFFSET(0x123280F0)
+#define MNDAKMEJEHE_FABDMHHBPGH_HJDGKBAJJHM_IJLKGCBCPGG_OFFSET UNITYSDK_OFFSET(0x12328440)
+#define MNDAKMEJEHE_FABDMHHBPGH_HJDGKBAJJHM_LLDOJDONJEA_OFFSET UNITYSDK_OFFSET(0x12328150)
+#define MNDAKMEJEHE_FABDMHHBPGH_HJDGKBAJJHM__CTOR_OFFSET UNITYSDK_OFFSET(0x123280E0)
+
+inline static constexpr unsigned int MNDAKMEJEHE_FABDMHHBPGH_HJDGKBAJJHM_TypeDefinitionIndex = 91475;
+
+class MNDAKMEJEHE_FABDMHHBPGH_HJDGKBAJJHM : public ::System::Object
+{
+public:
+	::GONKFOODKFC* MNAIIOAIGFO; // 0x10
+	::MNDAKMEJEHE_FABDMHHBPGH* FNBOEMNMCMG; // 0x18
+	::UnityEngine::Vector3 MBCFFKICDCG; // 0x20
+	::System::Single PICACBHEPEJ; // 0x2C
+	::System::Boolean DMPHDBOFKDH; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_HJDGKBAJJHM__CTOR_OFFSET))(this);
+	}
+
+	::System::Void EPMHEAIKHPJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_HJDGKBAJJHM_EPMHEAIKHPJ_OFFSET))(this);
+	}
+
+	::System::Void LLDOJDONJEA(::MoleMole::UICameraAtom IOOOELEGPDL)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::UICameraAtom))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_HJDGKBAJJHM_LLDOJDONJEA_OFFSET))(this, IOOOELEGPDL);
+	}
+
+	::System::Void IJLKGCBCPGG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_HJDGKBAJJHM_IJLKGCBCPGG_OFFSET))(this);
+	}
+};

@@ -6,11 +6,11 @@ namespace MoleMole { class UITokenShowConfig; }
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIGENERALTOKENCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x180B8340)
+#define MOLEMOLE_UIGENERALTOKENCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1942A650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralTokenContext_TypeDefinitionIndex = 72443;
+	inline static constexpr unsigned int UIGeneralTokenContext_TypeDefinitionIndex = 80719;
 
 	class UIGeneralTokenContext : public ::MoleMole::UIControllerContextBase
 	{

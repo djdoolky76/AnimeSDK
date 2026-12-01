@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define FOLLOWCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF7C9E0)
+#define FOLLOWCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x216F1910)
 
-inline static constexpr unsigned int FollowCamera_TypeDefinitionIndex = 96676;
+inline static constexpr unsigned int FollowCamera_TypeDefinitionIndex = 100717;
 
 class FollowCamera : public ::UnityEngine::MonoBehaviour
 {

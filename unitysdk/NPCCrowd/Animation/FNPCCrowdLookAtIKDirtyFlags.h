@@ -3,12 +3,12 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int FNPCCrowdLookAtIKDirtyFlags_TypeDefinitionIndex = 91083;
+	inline static constexpr unsigned int FNPCCrowdLookAtIKDirtyFlags_TypeDefinitionIndex = 58429;
 
 	enum class FNPCCrowdLookAtIKDirtyFlags : ::System::Int32
 	{
-		StaticConfig = 1,
-		None = 0,
 		Control = 2,
+		None = 0,
+		StaticConfig = 1,
 	};
 }

@@ -6,11 +6,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_STAGEANCHORDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0938B0)
+#define MOLEMOLE_STAGEANCHORDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4DFDB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int StageAnchorData_TypeDefinitionIndex = 70651;
+	inline static constexpr unsigned int StageAnchorData_TypeDefinitionIndex = 87728;
 
 	class StageAnchorData : public ::System::Object
 	{

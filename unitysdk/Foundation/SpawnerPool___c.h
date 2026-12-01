@@ -5,24 +5,24 @@
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class GameObject; }
 
-#define FOUNDATION_SPAWNERPOOL___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EE97840)
-#define FOUNDATION_SPAWNERPOOL___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EE97880)
-#define FOUNDATION_SPAWNERPOOL___C__GETACTIVESPAWNS_B__12_0_OFFSET UNITYSDK_OFFSET(0x1EE97890)
+#define FOUNDATION_SPAWNERPOOL___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x2071B940)
+#define FOUNDATION_SPAWNERPOOL___C__CTOR_OFFSET UNITYSDK_OFFSET(0x2071B980)
+#define FOUNDATION_SPAWNERPOOL___C__GETACTIVESPAWNS_B__12_0_OFFSET UNITYSDK_OFFSET(0x2071B990)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SpawnerPool___c_TypeDefinitionIndex = 8668;
+	inline static constexpr unsigned int SpawnerPool___c_TypeDefinitionIndex = 8310;
 
 	class SpawnerPool___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::GameObject*, ::System::Boolean>** StaticGet___9__12_0()
-		{
-			return (::System::Func_2<::UnityEngine::GameObject*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(SpawnerPool___c_TypeDefinitionIndex)->GetStaticField(0x6BD0);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SpawnerPool___c_TypeDefinitionIndex)->GetStaticField(0x6BD8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SpawnerPool___c_TypeDefinitionIndex)->GetStaticField(0x6AD0);
+		}
+		static ::System::Func_2<::UnityEngine::GameObject*, ::System::Boolean>** StaticGet___9__12_0()
+		{
+			return (::System::Func_2<::UnityEngine::GameObject*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(SpawnerPool___c_TypeDefinitionIndex)->GetStaticField(0x6AD8);
 		}
 
 		static ::System::Void _cctor()

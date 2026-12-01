@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Linq::JsonPath
 {
-	inline static constexpr unsigned int QueryOperator_TypeDefinitionIndex = 7222;
+	inline static constexpr unsigned int QueryOperator_TypeDefinitionIndex = 7227;
 
 	enum class QueryOperator : ::System::Int32
 	{

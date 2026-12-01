@@ -6,12 +6,12 @@ namespace MoleMole { class UIRopeCraftsmanQuestPageController_ItemData; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_PANELDATA_GETITEMDATABYINDEX_OFFSET UNITYSDK_OFFSET(0x18EEF330)
-#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18EEF3B0)
+#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_PANELDATA_GETITEMDATABYINDEX_OFFSET UNITYSDK_OFFSET(0x1A5F4620)
+#define MOLEMOLE_UIROPECRAFTSMANQUESTPAGECONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5F46A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRopeCraftsmanQuestPageController_PanelData_TypeDefinitionIndex = 67367;
+	inline static constexpr unsigned int UIRopeCraftsmanQuestPageController_PanelData_TypeDefinitionIndex = 51075;
 
 	class UIRopeCraftsmanQuestPageController_PanelData : public ::MoleMole::UIControllerContextBase
 	{

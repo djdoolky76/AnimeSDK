@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_UIELEMENTS_STYLEVALUEFUNCTIONEXTENSION_TOUSSSTRING_OFFSET UNITYSDK_OFFSET(0x1D5BED40)
+#define UNITYENGINE_UIELEMENTS_STYLEVALUEFUNCTIONEXTENSION_TOUSSSTRING_OFFSET UNITYSDK_OFFSET(0x1EC73420)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int StyleValueFunctionExtension_TypeDefinitionIndex = 27624;
+	inline static constexpr unsigned int StyleValueFunctionExtension_TypeDefinitionIndex = 28518;
 
 	class StyleValueFunctionExtension : public ::System::Object
 	{

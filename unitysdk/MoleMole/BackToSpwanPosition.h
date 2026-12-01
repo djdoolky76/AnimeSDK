@@ -3,30 +3,30 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/Action.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 
-class EIMHGJELHGN;
+class GHABGNEMJHA;
 namespace BehaviorDesigner::Runtime { class SharedInt; }
 namespace BehaviorDesigner::Runtime { class SharedString; }
 namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_BACKTOSPWANPOSITION_ONAWAKE_OFFSET UNITYSDK_OFFSET(0xFA87340)
-#define MOLEMOLE_BACKTOSPWANPOSITION_ONUPDATE_OFFSET UNITYSDK_OFFSET(0xFA87500)
-#define MOLEMOLE_BACKTOSPWANPOSITION__CTOR_OFFSET UNITYSDK_OFFSET(0xFA87560)
-#define MOLEMOLE_BACKTOSPWANPOSITION___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0xFA87610)
-#define MOLEMOLE_BACKTOSPWANPOSITION___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0xFA876A0)
+#define MOLEMOLE_BACKTOSPWANPOSITION_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x12574640)
+#define MOLEMOLE_BACKTOSPWANPOSITION_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x12574800)
+#define MOLEMOLE_BACKTOSPWANPOSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x12574860)
+#define MOLEMOLE_BACKTOSPWANPOSITION___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x12574910)
+#define MOLEMOLE_BACKTOSPWANPOSITION___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x125749A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BackToSpwanPosition_TypeDefinitionIndex = 92783;
+	inline static constexpr unsigned int BackToSpwanPosition_TypeDefinitionIndex = 61426;
 
 	class BackToSpwanPosition : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x58
-		::BehaviorDesigner::Runtime::SharedInt* intValue; // 0x60
-		::MoleMole::Battle::Entity* ownerEntity; // 0x68
+		::MoleMole::Battle::Entity* ownerEntity; // 0x58
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x60
+		::BehaviorDesigner::Runtime::SharedInt* intValue; // 0x68
 		::BehaviorDesigner::Runtime::SharedString* paramaterName; // 0x70
-		::EIMHGJELHGN* aiComponent; // 0x78
+		::GHABGNEMJHA* aiComponent; // 0x78
 		::System::Single MinDistance; // 0x80
 		::System::Single RotateSpeed; // 0x84
 		::System::Single OffBattleStayTime; // 0x88

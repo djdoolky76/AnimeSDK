@@ -6,13 +6,13 @@ namespace CriWare { class CriFsBinder; }
 namespace CriWare { class CriFsLoadFileRequest; }
 namespace System { class String; }
 
-#define CRIWARE_CRIFSUTILITY_CRIWAREFC241AA7_OFFSET UNITYSDK_OFFSET(0x20059990)
-#define CRIWARE_CRIFSUTILITY_LOADFILE_OFFSET UNITYSDK_OFFSET(0x20059830)
-#define CRIWARE_CRIFSUTILITY_SETUSERAGENTSTRING_OFFSET UNITYSDK_OFFSET(0x200598F0)
+#define CRIWARE_CRIFSUTILITY_CRIWAREFC241AA7_OFFSET UNITYSDK_OFFSET(0x217D3D30)
+#define CRIWARE_CRIFSUTILITY_LOADFILE_OFFSET UNITYSDK_OFFSET(0x217D3BD0)
+#define CRIWARE_CRIFSUTILITY_SETUSERAGENTSTRING_OFFSET UNITYSDK_OFFSET(0x217D3C90)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriFsUtility_TypeDefinitionIndex = 34518;
+	inline static constexpr unsigned int CriFsUtility_TypeDefinitionIndex = 35426;
 
 	class CriFsUtility : public ::System::Object
 	{

@@ -11,10 +11,10 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace miHoYoEmotion { class BaseShapeData; }
 namespace miHoYoEmotion { class EmotionSetData; }
 
-#define NPCAVATAREMOTIONPARAMSSO_UNLOADASSETS_OFFSET UNITYSDK_OFFSET(0xED50A20)
-#define NPCAVATAREMOTIONPARAMSSO__CTOR_OFFSET UNITYSDK_OFFSET(0xED50A90)
+#define NPCAVATAREMOTIONPARAMSSO_UNLOADASSETS_OFFSET UNITYSDK_OFFSET(0x1359F1F0)
+#define NPCAVATAREMOTIONPARAMSSO__CTOR_OFFSET UNITYSDK_OFFSET(0x1359F260)
 
-inline static constexpr unsigned int NPCAvatarEmotionParamsSO_TypeDefinitionIndex = 50126;
+inline static constexpr unsigned int NPCAvatarEmotionParamsSO_TypeDefinitionIndex = 51560;
 
 class NPCAvatarEmotionParamsSO : public ::UnityEngine::ScriptableObject
 {

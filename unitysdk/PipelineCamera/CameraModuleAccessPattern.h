@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraModuleAccessPattern_TypeDefinitionIndex = 36214;
+	inline static constexpr unsigned int CameraModuleAccessPattern_TypeDefinitionIndex = 37131;
 
 	enum class CameraModuleAccessPattern : ::System::Int32
 	{

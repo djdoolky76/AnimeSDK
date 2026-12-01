@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int RelayValueInput_1_TypeDefinitionIndex = 29475;
+	inline static constexpr unsigned int RelayValueInput_1_TypeDefinitionIndex = 30684;
 
 	template <typename T>
 	class RelayValueInput_1 : public ::FlowCanvas::Nodes::RelayValueInputBase

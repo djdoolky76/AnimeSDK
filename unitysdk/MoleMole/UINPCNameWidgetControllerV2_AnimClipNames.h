@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINPCNameWidgetControllerV2_AnimClipNames_TypeDefinitionIndex = 40240;
+	inline static constexpr unsigned int UINPCNameWidgetControllerV2_AnimClipNames_TypeDefinitionIndex = 81199;
 
 	class UINPCNameWidgetControllerV2_AnimClipNames : public ::System::Object
 	{

@@ -1,24 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JMIGPHLOLAJ_IHOPGDCAGIB.h"
+#include "unitysdk/FOFBHJFDJGP_KFPPMPDOFKN.h"
 #include "unitysdk/System/Object.h"
 
-class JMIGPHLOLAJ;
+class FOFBHJFDJGP;
 namespace MoleMole::ChessStateMachine { class GridMoveAction; }
 
-#define MOLEMOLE_CHESSSTATEMACHINE_GRIDMOVEACTION___C__DISPLAYCLASS7_0__ANIMATEDCHESSBOARDSWITCH_B__0_OFFSET UNITYSDK_OFFSET(0x127599E0)
-#define MOLEMOLE_CHESSSTATEMACHINE_GRIDMOVEACTION___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x127599D0)
+#define MOLEMOLE_CHESSSTATEMACHINE_GRIDMOVEACTION___C__DISPLAYCLASS7_0__ANIMATEDCHESSBOARDSWITCH_B__0_OFFSET UNITYSDK_OFFSET(0x13E02900)
+#define MOLEMOLE_CHESSSTATEMACHINE_GRIDMOVEACTION___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13E028F0)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int GridMoveAction___c__DisplayClass7_0_TypeDefinitionIndex = 67543;
+	inline static constexpr unsigned int GridMoveAction___c__DisplayClass7_0_TypeDefinitionIndex = 77170;
 
 	class GridMoveAction___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::ChessStateMachine::GridMoveAction* __4__this; // 0x10
-		::JMIGPHLOLAJ* data; // 0x18
-		::JMIGPHLOLAJ_IHOPGDCAGIB targetRenderType; // 0x20
+		::FOFBHJFDJGP* data; // 0x18
+		::FOFBHJFDJGP_KFPPMPDOFKN targetRenderType; // 0x20
 
 		::System::Void _ctor()
 		{

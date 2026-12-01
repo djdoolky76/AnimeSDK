@@ -7,7 +7,7 @@ namespace UnityEngine { class RenderTexture; }
 
 namespace PostProcess::MKGlow
 {
-	inline static constexpr unsigned int RenderTarget_TypeDefinitionIndex = 26260;
+	inline static constexpr unsigned int RenderTarget_TypeDefinitionIndex = 28060;
 
 	struct alignas(8) RenderTarget
 	{

@@ -3,23 +3,23 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LanguageType_TypeDefinitionIndex = 40961;
+	inline static constexpr unsigned int LanguageType_TypeDefinitionIndex = 53114;
 
 	enum class LanguageType : ::System::Int32
 	{
 		LanguageRu = 8,
-		LanguageVn = 12,
 		LanguageNone = 0,
-		LanguageTc = 3,
-		LanguageFr = 4,
-		LanguageEs = 6,
-		LanguageId = 13,
-		LanguageTh = 11,
-		LanguageDe = 5,
-		LanguageEn = 1,
-		LanguageSc = 2,
-		LanguagePt = 7,
 		LanguageJp = 9,
+		LanguageEn = 1,
+		LanguageVn = 12,
+		LanguageId = 13,
+		LanguageTc = 3,
+		LanguageEs = 6,
+		LanguageDe = 5,
 		LanguageKr = 10,
+		LanguageFr = 4,
+		LanguagePt = 7,
+		LanguageSc = 2,
+		LanguageTh = 11,
 	};
 }

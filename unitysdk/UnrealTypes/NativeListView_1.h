@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int NativeListView_1_TypeDefinitionIndex = 27707;
+	inline static constexpr unsigned int NativeListView_1_TypeDefinitionIndex = 28600;
 
 	template <typename T>
 	struct alignas(8) NativeListView_1

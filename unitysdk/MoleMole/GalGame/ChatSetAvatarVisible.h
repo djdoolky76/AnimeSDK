@@ -3,12 +3,12 @@
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int ChatSetAvatarVisible_TypeDefinitionIndex = 51619;
+	inline static constexpr unsigned int ChatSetAvatarVisible_TypeDefinitionIndex = 81758;
 
 	enum class ChatSetAvatarVisible : ::System::Int32
 	{
-		Visible = 2,
-		Hide = 1,
 		None = 0,
+		Hide = 1,
+		Visible = 2,
 	};
 }

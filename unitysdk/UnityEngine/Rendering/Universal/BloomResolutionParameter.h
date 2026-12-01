@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/BloomResolution.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_BLOOMRESOLUTIONPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x108B97F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BLOOMRESOLUTIONPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x101C9F60)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int BloomResolutionParameter_TypeDefinitionIndex = 27357;
+	inline static constexpr unsigned int BloomResolutionParameter_TypeDefinitionIndex = 27463;
 
 	class BloomResolutionParameter
 	{

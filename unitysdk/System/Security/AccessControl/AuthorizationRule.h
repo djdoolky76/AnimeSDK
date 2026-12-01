@@ -6,8 +6,8 @@
 
 namespace System::Security::Principal { class IdentityReference; }
 
-#define SYSTEM_SECURITY_ACCESSCONTROL_AUTHORIZATIONRULE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D2D16A0)
-#define SYSTEM_SECURITY_ACCESSCONTROL_AUTHORIZATIONRULE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2D1800)
+#define SYSTEM_SECURITY_ACCESSCONTROL_AUTHORIZATIONRULE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E9F4EE0)
+#define SYSTEM_SECURITY_ACCESSCONTROL_AUTHORIZATIONRULE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F5040)
 
 namespace System::Security::AccessControl
 {
@@ -17,11 +17,11 @@ namespace System::Security::AccessControl
 	{
 	public:
 		::System::Security::Principal::IdentityReference* identity; // 0x10
-		::System::Security::AccessControl::InheritanceFlags inheritanceFlags; // 0x18
+		::System::Int32 accessMask; // 0x18
 		::System::Security::AccessControl::PropagationFlags propagationFlags; // 0x1C
 		::System::Boolean isInherited; // 0x20
 		::System::Byte _padding0[0x3];
-		::System::Int32 accessMask; // 0x24
+		::System::Security::AccessControl::InheritanceFlags inheritanceFlags; // 0x24
 
 		::System::Void _ctor()
 		{

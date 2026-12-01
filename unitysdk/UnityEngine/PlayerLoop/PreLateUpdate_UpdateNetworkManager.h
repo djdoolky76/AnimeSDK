@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PreLateUpdate_UpdateNetworkManager_TypeDefinitionIndex = 5613;
+	inline static constexpr unsigned int PreLateUpdate_UpdateNetworkManager_TypeDefinitionIndex = 5616;
 
 	struct alignas(4) PreLateUpdate_UpdateNetworkManager
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 #include "unitysdk/System/AttributeTargets.h"
 
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_SET_ALLOWMULTIPLE_OFFSET UNITYSDK_OFFSET(0x1E4817D0)
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_SET_INHERITED_OFFSET UNITYSDK_OFFSET(0x1E4817E0)
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4817F0)
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4817C0)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_SET_ALLOWMULTIPLE_OFFSET UNITYSDK_OFFSET(0x1FAF01A0)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_SET_INHERITED_OFFSET UNITYSDK_OFFSET(0x1FAF01B0)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAF01C0)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF0190)
 
 namespace System
 {
@@ -19,10 +19,9 @@ namespace System
 		{
 			return (::System::AttributeUsageAttribute**)Il2CppClass::FromTypeDefinitionIndex(AttributeUsageAttribute_TypeDefinitionIndex)->GetStaticField(0x1310);
 		}
-		::System::Boolean m_allowMultiple; // 0x10
-		::System::Boolean m_inherited; // 0x11
-		::System::Byte _padding0[0x2];
-		::System::AttributeTargets m_attributeTarget; // 0x14
+		::System::AttributeTargets m_attributeTarget; // 0x10
+		::System::Boolean m_inherited; // 0x14
+		::System::Boolean m_allowMultiple; // 0x15
 
 		::System::Void _ctor(::System::AttributeTargets validOn)
 		{

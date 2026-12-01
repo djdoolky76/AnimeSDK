@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIGALGAMEARGUEHPPANELWIDGETCONTROLLER_ARGUEHPPANELPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x184C8A10)
+#define MOLEMOLE_UIGALGAMEARGUEHPPANELWIDGETCONTROLLER_ARGUEHPPANELPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8492D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGalgameArgueHPPanelWidgetController_ArgueHPPanelParam_TypeDefinitionIndex = 81008;
+	inline static constexpr unsigned int UIGalgameArgueHPPanelWidgetController_ArgueHPPanelParam_TypeDefinitionIndex = 77343;
 
 	class UIGalgameArgueHPPanelWidgetController_ArgueHPPanelParam : public ::System::Object
 	{

@@ -18,49 +18,49 @@ namespace StateTreeCore { class StateTreeSchema; }
 namespace System::Threading { template <typename T> class ThreadLocal_1; }
 namespace UnrealTypes { template <typename T> class ManagedStruct_1; }
 
-#define STATETREECORE_STATETREE_CONSTRUCTINTERNAL_OFFSET UNITYSDK_OFFSET(0x1FDFBEA0)
-#define STATETREECORE_STATETREE_DISPOSEGENIMPL_OFFSET UNITYSDK_OFFSET(0x1FDFBF20)
-#define STATETREECORE_STATETREE_DISPOSEINTERNAL_OFFSET UNITYSDK_OFFSET(0x1FDFC0E0)
-#define STATETREECORE_STATETREE_DISPOSEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1FDFC140)
-#define STATETREECORE_STATETREE_GETSHAREDINSTANCEDATA_OFFSET UNITYSDK_OFFSET(0x1FDF9BB0)
-#define STATETREECORE_STATETREE_GETSTATEFROMHANDLE_OFFSET UNITYSDK_OFFSET(0x1FDF9C10)
-#define STATETREECORE_STATETREE_GET_ISREADYTORUN_OFFSET UNITYSDK_OFFSET(0x1FDF9B90)
-#define STATETREECORE_STATETREE_INITIALIZEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1FDFBBE0)
-#define STATETREECORE_STATETREE_LINK_OFFSET UNITYSDK_OFFSET(0x1FDF9C90)
-#define STATETREECORE_STATETREE_PATCHBINDINGS_OFFSET UNITYSDK_OFFSET(0x1FDFA000)
-#define STATETREECORE_STATETREE_RESETLINKED_OFFSET UNITYSDK_OFFSET(0x1FDF9FF0)
-#define STATETREECORE_STATETREE__CONSTRUCTINTERNAL_B__26_0_OFFSET UNITYSDK_OFFSET(0x1FDFC2B0)
-#define STATETREECORE_STATETREE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDFBB50)
+#define STATETREECORE_STATETREE_CONSTRUCTINTERNAL_OFFSET UNITYSDK_OFFSET(0x21557AA0)
+#define STATETREECORE_STATETREE_DISPOSEGENIMPL_OFFSET UNITYSDK_OFFSET(0x21557B20)
+#define STATETREECORE_STATETREE_DISPOSEINTERNAL_OFFSET UNITYSDK_OFFSET(0x21557DB0)
+#define STATETREECORE_STATETREE_DISPOSEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x21557E10)
+#define STATETREECORE_STATETREE_GETSHAREDINSTANCEDATA_OFFSET UNITYSDK_OFFSET(0x21555A60)
+#define STATETREECORE_STATETREE_GETSTATEFROMHANDLE_OFFSET UNITYSDK_OFFSET(0x21555AC0)
+#define STATETREECORE_STATETREE_GET_ISREADYTORUN_OFFSET UNITYSDK_OFFSET(0x21555A40)
+#define STATETREECORE_STATETREE_INITIALIZEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x215577E0)
+#define STATETREECORE_STATETREE_LINK_OFFSET UNITYSDK_OFFSET(0x21555B40)
+#define STATETREECORE_STATETREE_PATCHBINDINGS_OFFSET UNITYSDK_OFFSET(0x21555F00)
+#define STATETREECORE_STATETREE_RESETLINKED_OFFSET UNITYSDK_OFFSET(0x21555EF0)
+#define STATETREECORE_STATETREE__CONSTRUCTINTERNAL_B__26_0_OFFSET UNITYSDK_OFFSET(0x21558050)
+#define STATETREECORE_STATETREE__CTOR_OFFSET UNITYSDK_OFFSET(0x21557750)
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTree_TypeDefinitionIndex = 30955;
+	inline static constexpr unsigned int StateTree_TypeDefinitionIndex = 31851;
 
 	class StateTree : public ::UnrealTypes::Object
 	{
 	public:
 		::StateTreeCore::StateTreeSchema* Schema; // 0x38
 		::System::Threading::ThreadLocal_1<::UnrealTypes::ManagedStruct_1<::StateTreeCore::StateTreeInstanceData>*>* _perThreadSharedInstanceData; // 0x40
-		::UnrealTypes::NativeStructList_1<::StateTreeCore::CompactStateTreeTransition> Transitions; // 0x48
+		::StateTreeCore::StateTreeInstanceData DefaultInstanceData; // 0x48
+		::UnrealTypes::FInstancedPropertyBag Parameters; // 0x58
+		::UnrealTypes::NativeStructList_1<::StateTreeCore::StateTreeExternalDataDesc> ContextDataDescs; // 0x70
 		::System::Byte _padding0[0x10];
-		::System::Boolean HasGlobalTransitionTasks; // 0x60
-		::System::Boolean _isLinked; // 0x61
-		::System::UInt16 NumContextData; // 0x62
-		::System::UInt16 NumGlobalInstanceData; // 0x64
-		::System::Byte _padding1[0x2];
-		::UnrealTypes::NativeStructList_1<::StateTreeCore::StateTreeExternalDataDesc> ExternalDataDescs; // 0x68
-		::System::Byte _padding2[0x10];
-		::System::UInt16 GlobalTasksBegin; // 0x80
-		::System::UInt16 GlobalTasksNum; // 0x82
-		::System::Byte _padding3[0x4];
-		::UnrealTypes::FInstancedStructContainer Nodes; // 0x88
-		::UnrealTypes::NativeStructList_1<::StateTreeCore::StateTreeExternalDataDesc> ContextDataDescs; // 0xA0
+		::StateTreeCore::StateTreePropertyBindings PropertyBindings; // 0x88
+		::UnrealTypes::NativeStructList_1<::StateTreeCore::CompactStateTreeState> States; // 0x138
+		::System::Byte _padding1[0x10];
+		::StateTreeCore::StateTreeInstanceData SharedInstanceData; // 0x150
+		::System::UInt16 NumContextData; // 0x160
+		::System::UInt16 NumGlobalInstanceData; // 0x162
+		::System::UInt16 GlobalTasksBegin; // 0x164
+		::System::Byte _padding2[0x2];
+		::UnrealTypes::NativeStructList_1<::StateTreeCore::CompactStateTreeTransition> Transitions; // 0x168
+		::System::Byte _padding3[0x10];
+		::UnrealTypes::FInstancedStructContainer Nodes; // 0x180
+		::UnrealTypes::NativeStructList_1<::StateTreeCore::StateTreeExternalDataDesc> ExternalDataDescs; // 0x198
 		::System::Byte _padding4[0x10];
-		::StateTreeCore::StateTreeInstanceData SharedInstanceData; // 0xB8
-		::StateTreeCore::StateTreePropertyBindings PropertyBindings; // 0x178
-		::StateTreeCore::StateTreeInstanceData DefaultInstanceData; // 0x228
-		::UnrealTypes::FInstancedPropertyBag Parameters; // 0x2E8
-		::UnrealTypes::NativeStructList_1<::StateTreeCore::CompactStateTreeState> States; // 0x300
+		::System::UInt16 GlobalTasksNum; // 0x1B0
+		::System::Boolean HasGlobalTransitionTasks; // 0x1B2
+		::System::Boolean _isLinked; // 0x1B3
 
 		::System::Void _ctor(::UnrealTypes::FObjectInitializer& initializer)
 		{

@@ -6,7 +6,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int VREffectsCBuffer_TypeDefinitionIndex = 26924;
+	inline static constexpr unsigned int VREffectsCBuffer_TypeDefinitionIndex = 27170;
 
 	struct alignas(4) VREffectsCBuffer
 	{
@@ -56,7 +56,11 @@ namespace UnityEngine::Rendering::Universal::Internal
 		::UnityEngine::Vector4 _DistanceDistortionColorizationParams2; // 0x2F0
 		::UnityEngine::Vector4 _DistanceDistortionColorizationParams3; // 0x300
 		::UnityEngine::Vector4 _DistanceDistortionColorizationParams4; // 0x310
-		::UnityEngine::Vector4 _SpotParams1; // 0x320
-		::UnityEngine::Vector4 _SpotParams2; // 0x330
+		::UnityEngine::Vector4 _BlockDistortionParams; // 0x320
+		::UnityEngine::Vector4 _BlockDistortionTextureST; // 0x330
+		::UnityEngine::Vector4 _DistortionSourceOffsets01; // 0x340
+		::UnityEngine::Vector4 _DistortionSourceOffsets23; // 0x350
+		::UnityEngine::Vector4 _SpotParams1; // 0x360
+		::UnityEngine::Vector4 _SpotParams2; // 0x370
 	};
 }

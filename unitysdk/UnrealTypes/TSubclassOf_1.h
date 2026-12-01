@@ -7,7 +7,7 @@ namespace UnrealTypes { class Class; }
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int TSubclassOf_1_TypeDefinitionIndex = 27826;
+	inline static constexpr unsigned int TSubclassOf_1_TypeDefinitionIndex = 28720;
 
 	template <typename T>
 	struct alignas(8) TSubclassOf_1

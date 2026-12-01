@@ -8,9 +8,9 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCAVATARAUDIOASSETSSO__CTOR_OFFSET UNITYSDK_OFFSET(0x10DB0B30)
+#define NPCAVATARAUDIOASSETSSO__CTOR_OFFSET UNITYSDK_OFFSET(0x1410C520)
 
-inline static constexpr unsigned int NPCAvatarAudioAssetsSO_TypeDefinitionIndex = 66618;
+inline static constexpr unsigned int NPCAvatarAudioAssetsSO_TypeDefinitionIndex = 85886;
 
 class NPCAvatarAudioAssetsSO : public ::Sirenix::OdinInspector::SerializedScriptableObject
 {

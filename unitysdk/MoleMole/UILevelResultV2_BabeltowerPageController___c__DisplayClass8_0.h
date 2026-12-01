@@ -4,12 +4,12 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UILEVELRESULTV2_BABELTOWERPAGECONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x173F6030)
-#define MOLEMOLE_UILEVELRESULTV2_BABELTOWERPAGECONTROLLER___C__DISPLAYCLASS8_0__NEEDSHOWCHEATING_B__0_OFFSET UNITYSDK_OFFSET(0x173F6040)
+#define MOLEMOLE_UILEVELRESULTV2_BABELTOWERPAGECONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19DFB290)
+#define MOLEMOLE_UILEVELRESULTV2_BABELTOWERPAGECONTROLLER___C__DISPLAYCLASS8_0__NEEDSHOWCHEATING_B__0_OFFSET UNITYSDK_OFFSET(0x19DFB2A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelResultV2_BabeltowerPageController___c__DisplayClass8_0_TypeDefinitionIndex = 62723;
+	inline static constexpr unsigned int UILevelResultV2_BabeltowerPageController___c__DisplayClass8_0_TypeDefinitionIndex = 42009;
 
 	class UILevelResultV2_BabeltowerPageController___c__DisplayClass8_0 : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 
 namespace UnrealTypes { class Property; }
 
-#define STATETREECORE_PROPERTYREFHELPERS_INT64VALIDATOR_ISVALID_OFFSET UNITYSDK_OFFSET(0x9B8A00)
+#define STATETREECORE_PROPERTYREFHELPERS_INT64VALIDATOR_ISVALID_OFFSET UNITYSDK_OFFSET(0xA3DEA0)
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int PropertyRefHelpers_Int64Validator_TypeDefinitionIndex = 31100;
+	inline static constexpr unsigned int PropertyRefHelpers_Int64Validator_TypeDefinitionIndex = 32006;
 
 	struct alignas(4) PropertyRefHelpers_Int64Validator
 	{

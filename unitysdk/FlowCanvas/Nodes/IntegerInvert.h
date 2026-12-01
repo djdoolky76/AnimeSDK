@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLOWCANVAS_NODES_INTEGERINVERT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E9C79A0)
-#define FLOWCANVAS_NODES_INTEGERINVERT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C79B0)
+#define FLOWCANVAS_NODES_INTEGERINVERT_INVOKE_OFFSET UNITYSDK_OFFSET(0x200F73C0)
+#define FLOWCANVAS_NODES_INTEGERINVERT__CTOR_OFFSET UNITYSDK_OFFSET(0x200F73D0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int IntegerInvert_TypeDefinitionIndex = 30076;
+	inline static constexpr unsigned int IntegerInvert_TypeDefinitionIndex = 31600;
 
 	class IntegerInvert
 	{

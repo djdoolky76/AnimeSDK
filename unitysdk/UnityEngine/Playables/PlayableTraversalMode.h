@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Playables
 {
-	inline static constexpr unsigned int PlayableTraversalMode_TypeDefinitionIndex = 6310;
+	inline static constexpr unsigned int PlayableTraversalMode_TypeDefinitionIndex = 6313;
 
 	enum class PlayableTraversalMode : ::System::Int32
 	{

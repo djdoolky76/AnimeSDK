@@ -5,12 +5,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CINEMACHINE_CONFINEROVEN_POLYGONSOLUTION_GET_ISEMPTY_OFFSET UNITYSDK_OFFSET(0x3D5A00)
-#define CINEMACHINE_CONFINEROVEN_POLYGONSOLUTION_STATECHANGED_OFFSET UNITYSDK_OFFSET(0x9AB080)
+#define CINEMACHINE_CONFINEROVEN_POLYGONSOLUTION_GET_ISEMPTY_OFFSET UNITYSDK_OFFSET(0x466C00)
+#define CINEMACHINE_CONFINEROVEN_POLYGONSOLUTION_STATECHANGED_OFFSET UNITYSDK_OFFSET(0xA2FE50)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int ConfinerOven_PolygonSolution_TypeDefinitionIndex = 34317;
+	inline static constexpr unsigned int ConfinerOven_PolygonSolution_TypeDefinitionIndex = 35225;
 
 	struct alignas(8) ConfinerOven_PolygonSolution
 	{

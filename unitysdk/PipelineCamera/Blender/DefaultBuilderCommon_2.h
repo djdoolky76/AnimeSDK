@@ -9,7 +9,7 @@ namespace System { class String; }
 
 namespace PipelineCamera::Blender
 {
-	inline static constexpr unsigned int DefaultBuilderCommon_2_TypeDefinitionIndex = 36649;
+	inline static constexpr unsigned int DefaultBuilderCommon_2_TypeDefinitionIndex = 37567;
 
 	template <typename T1, typename T2>
 	struct alignas(8) DefaultBuilderCommon_2

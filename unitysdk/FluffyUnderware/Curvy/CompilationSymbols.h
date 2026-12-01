@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CompilationSymbols_TypeDefinitionIndex = 37628;
+	inline static constexpr unsigned int CompilationSymbols_TypeDefinitionIndex = 38535;
 
 	class CompilationSymbols : public ::System::Object
 	{

@@ -1,17 +1,17 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/MonoEffectPluginBase.h"
-#include "unitysdk/MoleMole/MonoEffectPluginFade_IDLBGNHLMND.h"
+#include "unitysdk/MoleMole/MonoEffectPluginFade_BPAAKPAFALC.h"
 
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINFADE__CTOR_OFFSET UNITYSDK_OFFSET(0x14AFC1C0)
+#define MOLEMOLE_MONOEFFECTPLUGINFADE__CTOR_OFFSET UNITYSDK_OFFSET(0x13D21CB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginFade_TypeDefinitionIndex = 78164;
+	inline static constexpr unsigned int MonoEffectPluginFade_TypeDefinitionIndex = 42698;
 
 	class MonoEffectPluginFade : public ::MoleMole::MonoEffectPluginBase
 	{
@@ -29,7 +29,7 @@ namespace MoleMole
 		::System::Boolean IsDetachFollowWhenFade; // 0x44
 		::System::Byte _padding2[0x3];
 		::System::Collections::Generic::List_1<::System::String*>* fadeOutEffectList; // 0x48
-		::MoleMole::MonoEffectPluginFade_IDLBGNHLMND FadeKind; // 0x50
+		::MoleMole::MonoEffectPluginFade_BPAAKPAFALC FadeKind; // 0x50
 		::System::Boolean AffectByOwnerCollider; // 0x51
 
 		::System::Void _ctor()

@@ -3,11 +3,11 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageClipType_TypeDefinitionIndex = 39380;
+	inline static constexpr unsigned int MontageClipType_TypeDefinitionIndex = 58090;
 
 	enum class MontageClipType : ::System::Byte
 	{
-		SequenceKey = 1,
 		Animation = 0,
+		SequenceKey = 1,
 	};
 }

@@ -2,20 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIHOLLOWMAINBOTTOMWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17864560)
+#define MOLEMOLE_UIHOLLOWMAINBOTTOMWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170D7B00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainBottomWidgetContext_TypeDefinitionIndex = 39446;
+	inline static constexpr unsigned int UIHollowMainBottomWidgetContext_TypeDefinitionIndex = 49543;
 
 	class UIHollowMainBottomWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Boolean TopUI; // 0x28
-		::System::Boolean DontPlaySound; // 0x29
-		::System::Byte _padding0[0x2];
+		::System::Single StanimaValue; // 0x28
 		::System::Single PunishOverloadFadeOutTime; // 0x2C
-		::System::Single StanimaValue; // 0x30
+		::System::Boolean TopUI; // 0x30
+		::System::Boolean DontPlaySound; // 0x31
 
 		::System::Void _ctor()
 		{

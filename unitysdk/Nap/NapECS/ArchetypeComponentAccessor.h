@@ -6,12 +6,12 @@
 
 namespace Nap::NapECS { class EcsWorld; }
 
-#define NAP_NAPECS_ARCHETYPECOMPONENTACCESSOR_ENTERCRITICALSECTION_OFFSET UNITYSDK_OFFSET(0x85EE80)
-#define NAP_NAPECS_ARCHETYPECOMPONENTACCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x85EDF0)
+#define NAP_NAPECS_ARCHETYPECOMPONENTACCESSOR_ENTERCRITICALSECTION_OFFSET UNITYSDK_OFFSET(0x8DA890)
+#define NAP_NAPECS_ARCHETYPECOMPONENTACCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x8DA800)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int ArchetypeComponentAccessor_TypeDefinitionIndex = 36038;
+	inline static constexpr unsigned int ArchetypeComponentAccessor_TypeDefinitionIndex = 36867;
 
 	struct alignas(8) ArchetypeComponentAccessor
 	{

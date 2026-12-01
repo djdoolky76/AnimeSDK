@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class RectTransform; }
 
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS103_2__CTOR_OFFSET UNITYSDK_OFFSET(0x173CE6C0)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS103_2__CTOR_OFFSET UNITYSDK_OFFSET(0x19184360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass103_2_TypeDefinitionIndex = 80568;
+	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass103_2_TypeDefinitionIndex = 82664;
 
 	template <typename T1, typename T2>
 	class UIGeneralNewsBubbleRowWidgetController___c__DisplayClass103_2 : public ::System::Object

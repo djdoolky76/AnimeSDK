@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ListExtension_TypeDefinitionIndex = 26534;
+	inline static constexpr unsigned int ListExtension_TypeDefinitionIndex = 28149;
 
 	class ListExtension : public ::System::Object
 	{

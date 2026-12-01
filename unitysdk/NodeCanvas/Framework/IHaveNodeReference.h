@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int IHaveNodeReference_TypeDefinitionIndex = 30543;
+	inline static constexpr unsigned int IHaveNodeReference_TypeDefinitionIndex = 30438;
 
 	class IHaveNodeReference
 	{

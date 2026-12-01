@@ -4,9 +4,9 @@
 
 namespace System::Reflection { class FieldInfo; }
 
-#define BINARYDESERIALIZATION_OBJECTFIELDMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5B3970)
+#define BINARYDESERIALIZATION_OBJECTFIELDMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x20C9DE70)
 
-inline static constexpr unsigned int BinaryDeserialization_ObjectFieldMap_TypeDefinitionIndex = 33391;
+inline static constexpr unsigned int BinaryDeserialization_ObjectFieldMap_TypeDefinitionIndex = 34299;
 
 class BinaryDeserialization_ObjectFieldMap : public ::System::Object
 {

@@ -6,24 +6,24 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define NODECANVAS_TASKS_ACTIONS_GETALLCHILDGAMEOBJECTS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBB6CD0)
-#define NODECANVAS_TASKS_ACTIONS_GETALLCHILDGAMEOBJECTS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB6D10)
-#define NODECANVAS_TASKS_ACTIONS_GETALLCHILDGAMEOBJECTS___C__ONEXECUTE_B__4_0_OFFSET UNITYSDK_OFFSET(0x1EBB6D20)
+#define NODECANVAS_TASKS_ACTIONS_GETALLCHILDGAMEOBJECTS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x2026FFA0)
+#define NODECANVAS_TASKS_ACTIONS_GETALLCHILDGAMEOBJECTS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x2026FFE0)
+#define NODECANVAS_TASKS_ACTIONS_GETALLCHILDGAMEOBJECTS___C__ONEXECUTE_B__4_0_OFFSET UNITYSDK_OFFSET(0x2026FFF0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int GetAllChildGameObjects___c_TypeDefinitionIndex = 30164;
+	inline static constexpr unsigned int GetAllChildGameObjects___c_TypeDefinitionIndex = 31060;
 
 	class GetAllChildGameObjects___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::Transform*, ::UnityEngine::GameObject*>** StaticGet___9__4_0()
-		{
-			return (::System::Func_2<::UnityEngine::Transform*, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(GetAllChildGameObjects___c_TypeDefinitionIndex)->GetStaticField(0x26010);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(GetAllChildGameObjects___c_TypeDefinitionIndex)->GetStaticField(0x26018);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(GetAllChildGameObjects___c_TypeDefinitionIndex)->GetStaticField(0x27400);
+		}
+		static ::System::Func_2<::UnityEngine::Transform*, ::UnityEngine::GameObject*>** StaticGet___9__4_0()
+		{
+			return (::System::Func_2<::UnityEngine::Transform*, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(GetAllChildGameObjects___c_TypeDefinitionIndex)->GetStaticField(0x27408);
 		}
 
 		static ::System::Void _cctor()

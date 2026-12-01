@@ -5,7 +5,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriStructMemory_1_TypeDefinitionIndex = 34451;
+	inline static constexpr unsigned int CriStructMemory_1_TypeDefinitionIndex = 35359;
 
 	template <typename T>
 	class CriStructMemory_1 : public ::System::Object

@@ -1,0 +1,35 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class GBAKCPPOCKF;
+
+#define OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK_COMPARE_OFFSET UNITYSDK_OFFSET(0x14D26F40)
+#define OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK__CCTOR_OFFSET UNITYSDK_OFFSET(0x14D26FD0)
+#define OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK__CTOR_OFFSET UNITYSDK_OFFSET(0x14D26FC0)
+
+inline static constexpr unsigned int OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK_TypeDefinitionIndex = 42627;
+
+class OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK : public ::System::Object
+{
+public:
+	static ::OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK** StaticGet_CCEECIOJPNO()
+	{
+		return (::OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK**)Il2CppClass::FromTypeDefinitionIndex(OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK_TypeDefinitionIndex)->GetStaticField(0x38710);
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK__CCTOR_OFFSET))();
+	}
+
+	::System::Int32 Compare(::GBAKCPPOCKF* CLNKAKKJGIA, ::GBAKCPPOCKF* NOIBMFMJHLC)
+	{
+		return ((::System::Int32(*)(::PVOID, ::GBAKCPPOCKF*, ::GBAKCPPOCKF*))((::PBYTE)hIl2Cpp + OHNNNBAIANO_DICIBPJFFOC_AOECKBJKJKK_COMPARE_OFFSET))(this, CLNKAKKJGIA, NOIBMFMJHLC);
+	}
+};

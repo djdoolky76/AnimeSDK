@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::CompilerServices
 {
-	inline static constexpr unsigned int IStateMachineRunnerPromise_TypeDefinitionIndex = 31562;
+	inline static constexpr unsigned int IStateMachineRunnerPromise_TypeDefinitionIndex = 32470;
 
 	class IStateMachineRunnerPromise
 	{

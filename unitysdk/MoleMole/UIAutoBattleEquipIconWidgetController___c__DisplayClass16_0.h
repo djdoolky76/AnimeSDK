@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BAMCLBBFMBD;
+class MKNBDFOIGGK;
 namespace MoleMole { class UIAutoBattleEquipIconWidgetController; }
 
-#define MOLEMOLE_UIAUTOBATTLEEQUIPICONWIDGETCONTROLLER___C__DISPLAYCLASS16_0__BINDITEMDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1886CA30)
-#define MOLEMOLE_UIAUTOBATTLEEQUIPICONWIDGETCONTROLLER___C__DISPLAYCLASS16_0__BINDITEMDATA_B__1_OFFSET UNITYSDK_OFFSET(0x1886CB40)
-#define MOLEMOLE_UIAUTOBATTLEEQUIPICONWIDGETCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1886CA20)
+#define MOLEMOLE_UIAUTOBATTLEEQUIPICONWIDGETCONTROLLER___C__DISPLAYCLASS16_0__BINDITEMDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1B10B730)
+#define MOLEMOLE_UIAUTOBATTLEEQUIPICONWIDGETCONTROLLER___C__DISPLAYCLASS16_0__BINDITEMDATA_B__1_OFFSET UNITYSDK_OFFSET(0x1B10B840)
+#define MOLEMOLE_UIAUTOBATTLEEQUIPICONWIDGETCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B10B720)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAutoBattleEquipIconWidgetController___c__DisplayClass16_0_TypeDefinitionIndex = 42591;
+	inline static constexpr unsigned int UIAutoBattleEquipIconWidgetController___c__DisplayClass16_0_TypeDefinitionIndex = 49262;
 
 	class UIAutoBattleEquipIconWidgetController___c__DisplayClass16_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIAutoBattleEquipIconWidgetController* __4__this; // 0x10
-		::BAMCLBBFMBD* itemData; // 0x18
+		::MKNBDFOIGGK* itemData; // 0x10
+		::MoleMole::UIAutoBattleEquipIconWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

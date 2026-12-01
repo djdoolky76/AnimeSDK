@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SingletonDisposable_1_TypeDefinitionIndex = 8197;
+	inline static constexpr unsigned int SingletonDisposable_1_TypeDefinitionIndex = 7914;
 
 	template <typename T>
 	class SingletonDisposable_1 : public ::System::Object

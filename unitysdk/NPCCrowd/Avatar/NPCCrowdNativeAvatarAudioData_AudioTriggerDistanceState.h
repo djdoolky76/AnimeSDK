@@ -6,7 +6,7 @@ namespace NPCCrowd::Ability { class NPCAbility; }
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int NPCCrowdNativeAvatarAudioData_AudioTriggerDistanceState_TypeDefinitionIndex = 79157;
+	inline static constexpr unsigned int NPCCrowdNativeAvatarAudioData_AudioTriggerDistanceState_TypeDefinitionIndex = 87541;
 
 	struct alignas(8) NPCCrowdNativeAvatarAudioData_AudioTriggerDistanceState
 	{

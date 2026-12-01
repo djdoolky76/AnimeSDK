@@ -5,17 +5,17 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_POSEWRITEBACKPROCESSOR_PARALLELJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x594B30)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_POSEWRITEBACKPROCESSOR_PARALLELJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x5ECC10)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_PoseWriteBackProcessor_ParallelJob_TypeDefinitionIndex = 81206;
+	inline static constexpr unsigned int AnimationSubManager_PoseWriteBackProcessor_ParallelJob_TypeDefinitionIndex = 84438;
 
 	struct alignas(4) AnimationSubManager_PoseWriteBackProcessor_ParallelJob
 	{
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_s_sources()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_PoseWriteBackProcessor_ParallelJob_TypeDefinitionIndex)->GetStaticField(0x42780);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_PoseWriteBackProcessor_ParallelJob_TypeDefinitionIndex)->GetStaticField(0x52990);
 		}
 		::System::Int32 frameCount; // 0x10
 

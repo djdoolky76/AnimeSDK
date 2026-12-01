@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class IGGOILOHOCP_BACKCCCHJJI;
+
+#define LGGOINOLHGP_AOCGBIEIAIK_FAGKKHAKAKE_OFFSET UNITYSDK_OFFSET(0x12657860)
+#define LGGOINOLHGP_AOCGBIEIAIK_GPDGEJCBLPJ_OFFSET UNITYSDK_OFFSET(0x126578D0)
+#define LGGOINOLHGP_AOCGBIEIAIK__CTOR_OFFSET UNITYSDK_OFFSET(0x12657850)
+
+inline static constexpr unsigned int LGGOINOLHGP_AOCGBIEIAIK_TypeDefinitionIndex = 60629;
+
+class LGGOINOLHGP_AOCGBIEIAIK : public ::System::Object
+{
+public:
+	::System::Int32 NPEBDKCKMOI; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LGGOINOLHGP_AOCGBIEIAIK__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean FAGKKHAKAKE(::IGGOILOHOCP_BACKCCCHJJI* NLIGAOIEMNM)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::IGGOILOHOCP_BACKCCCHJJI*))((::PBYTE)hIl2Cpp + LGGOINOLHGP_AOCGBIEIAIK_FAGKKHAKAKE_OFFSET))(this, NLIGAOIEMNM);
+	}
+
+	::System::Boolean GPDGEJCBLPJ(::IGGOILOHOCP_BACKCCCHJJI* NLIGAOIEMNM)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::IGGOILOHOCP_BACKCCCHJJI*))((::PBYTE)hIl2Cpp + LGGOINOLHGP_AOCGBIEIAIK_GPDGEJCBLPJ_OFFSET))(this, NLIGAOIEMNM);
+	}
+};

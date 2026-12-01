@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int CGBoundsGroup_DistributionModeEnum_TypeDefinitionIndex = 37682;
+	inline static constexpr unsigned int CGBoundsGroup_DistributionModeEnum_TypeDefinitionIndex = 38447;
 
 	enum class CGBoundsGroup_DistributionModeEnum : ::System::Int32
 	{

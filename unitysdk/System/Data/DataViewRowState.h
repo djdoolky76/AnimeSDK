@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int DataViewRowState_TypeDefinitionIndex = 37282;
+	inline static constexpr unsigned int DataViewRowState_TypeDefinitionIndex = 38200;
 
 	enum class DataViewRowState : ::System::Int32
 	{

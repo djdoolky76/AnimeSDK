@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int IWinAgeGateParentalConsentSentDialog_TypeDefinitionIndex = 19715;
+	inline static constexpr unsigned int IWinAgeGateParentalConsentSentDialog_TypeDefinitionIndex = 20292;
 
 	class IWinAgeGateParentalConsentSentDialog
 	{

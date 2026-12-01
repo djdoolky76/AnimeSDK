@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SKINANIMATIONMAPCONFIG___C__DISPLAYCLASS3_0__ADDCOLLECT_B__0_OFFSET UNITYSDK_OFFSET(0x189635C0)
-#define MOLEMOLE_SKINANIMATIONMAPCONFIG___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x189635B0)
+#define MOLEMOLE_SKINANIMATIONMAPCONFIG___C__DISPLAYCLASS3_0__ADDCOLLECT_B__0_OFFSET UNITYSDK_OFFSET(0x1476B850)
+#define MOLEMOLE_SKINANIMATIONMAPCONFIG___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1476B840)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SkinAnimationMapConfig___c__DisplayClass3_0_TypeDefinitionIndex = 79419;
+	inline static constexpr unsigned int SkinAnimationMapConfig___c__DisplayClass3_0_TypeDefinitionIndex = 95904;
 
 	class SkinAnimationMapConfig___c__DisplayClass3_0 : public ::System::Object
 	{

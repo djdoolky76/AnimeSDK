@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/EKNFMPDKLNG_IDIKMOBIEMI.h"
+
+class EKNFMPDKLNG_LJBDLIBIEMK;
+
+#define EKNFMPDKLNG_GMOLALLHGDA_COMPARE_OFFSET UNITYSDK_OFFSET(0x14466430)
+#define EKNFMPDKLNG_GMOLALLHGDA__CCTOR_OFFSET UNITYSDK_OFFSET(0x144664E0)
+#define EKNFMPDKLNG_GMOLALLHGDA__CTOR_OFFSET UNITYSDK_OFFSET(0x144664A0)
+
+inline static constexpr unsigned int EKNFMPDKLNG_GMOLALLHGDA_TypeDefinitionIndex = 89386;
+
+class EKNFMPDKLNG_GMOLALLHGDA : public ::System::Object
+{
+public:
+	static ::EKNFMPDKLNG_GMOLALLHGDA** StaticGet_CCEECIOJPNO()
+	{
+		return (::EKNFMPDKLNG_GMOLALLHGDA**)Il2CppClass::FromTypeDefinitionIndex(EKNFMPDKLNG_GMOLALLHGDA_TypeDefinitionIndex)->GetStaticField(0x333E0);
+	}
+	::EKNFMPDKLNG_LJBDLIBIEMK* PJFPEAECIKP; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EKNFMPDKLNG_GMOLALLHGDA__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + EKNFMPDKLNG_GMOLALLHGDA__CCTOR_OFFSET))();
+	}
+
+	::System::Int32 Compare(::EKNFMPDKLNG_IDIKMOBIEMI CLNKAKKJGIA, ::EKNFMPDKLNG_IDIKMOBIEMI NOIBMFMJHLC)
+	{
+		return ((::System::Int32(*)(::PVOID, ::EKNFMPDKLNG_IDIKMOBIEMI, ::EKNFMPDKLNG_IDIKMOBIEMI))((::PBYTE)hIl2Cpp + EKNFMPDKLNG_GMOLALLHGDA_COMPARE_OFFSET))(this, CLNKAKKJGIA, NOIBMFMJHLC);
+	}
+};

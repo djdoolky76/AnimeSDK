@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ContextMenu_TypeDefinitionIndex = 5329;
+	inline static constexpr unsigned int ContextMenu_TypeDefinitionIndex = 5330;
 
 	class ContextMenu : public ::System::Attribute
 	{

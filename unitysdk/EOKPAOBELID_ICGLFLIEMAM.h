@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class EJPCFNBDFHJ;
+class OAPMDKDJGCH;
+namespace System { class String; }
+
+#define EOKPAOBELID_ICGLFLIEMAM_GBBDCLHJFHF_OFFSET UNITYSDK_OFFSET(0x171A8610)
+#define EOKPAOBELID_ICGLFLIEMAM_GCBMHJMICIP_OFFSET UNITYSDK_OFFSET(0x171A8670)
+#define EOKPAOBELID_ICGLFLIEMAM_JBAGKODFCLP_OFFSET UNITYSDK_OFFSET(0x171A84D0)
+#define EOKPAOBELID_ICGLFLIEMAM_OFENGKONPIK_OFFSET UNITYSDK_OFFSET(0x171A8530)
+#define EOKPAOBELID_ICGLFLIEMAM__CTOR_OFFSET UNITYSDK_OFFSET(0x171A84C0)
+
+inline static constexpr unsigned int EOKPAOBELID_ICGLFLIEMAM_TypeDefinitionIndex = 39629;
+
+class EOKPAOBELID_ICGLFLIEMAM : public ::System::Object
+{
+public:
+	::EJPCFNBDFHJ* LCNOEBGCOGG; // 0x10
+	::System::Boolean FPNBCLMDONO; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EOKPAOBELID_ICGLFLIEMAM__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean JBAGKODFCLP()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EOKPAOBELID_ICGLFLIEMAM_JBAGKODFCLP_OFFSET))(this);
+	}
+
+	::System::Int32 OFENGKONPIK()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + EOKPAOBELID_ICGLFLIEMAM_OFENGKONPIK_OFFSET))(this);
+	}
+
+	::OAPMDKDJGCH* GBBDCLHJFHF()
+	{
+		return ((::OAPMDKDJGCH*(*)(::PVOID))((::PBYTE)hIl2Cpp + EOKPAOBELID_ICGLFLIEMAM_GBBDCLHJFHF_OFFSET))(this);
+	}
+
+	::System::String* GCBMHJMICIP()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + EOKPAOBELID_ICGLFLIEMAM_GCBMHJMICIP_OFFSET))(this);
+	}
+};

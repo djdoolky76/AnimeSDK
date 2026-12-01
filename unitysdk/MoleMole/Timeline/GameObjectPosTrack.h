@@ -7,12 +7,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define MOLEMOLE_TIMELINE_GAMEOBJECTPOSTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1FC30700)
-#define MOLEMOLE_TIMELINE_GAMEOBJECTPOSTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC308A0)
+#define MOLEMOLE_TIMELINE_GAMEOBJECTPOSTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x213759B0)
+#define MOLEMOLE_TIMELINE_GAMEOBJECTPOSTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x21375B50)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int GameObjectPosTrack_TypeDefinitionIndex = 32305;
+	inline static constexpr unsigned int GameObjectPosTrack_TypeDefinitionIndex = 33213;
 
 	class GameObjectPosTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

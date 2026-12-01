@@ -4,12 +4,12 @@
 
 namespace System { class Type; }
 
-#define PARADOXNOTION_DESIGN_PROTECTEDSINGLETONATTRIBUTE_MATCHGRAPH_OFFSET UNITYSDK_OFFSET(0x1E9D84E0)
-#define PARADOXNOTION_DESIGN_PROTECTEDSINGLETONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9D84D0)
+#define PARADOXNOTION_DESIGN_PROTECTEDSINGLETONATTRIBUTE_MATCHGRAPH_OFFSET UNITYSDK_OFFSET(0x20107F00)
+#define PARADOXNOTION_DESIGN_PROTECTEDSINGLETONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20107EF0)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int ProtectedSingletonAttribute_TypeDefinitionIndex = 29769;
+	inline static constexpr unsigned int ProtectedSingletonAttribute_TypeDefinitionIndex = 31288;
 
 	class ProtectedSingletonAttribute : public ::System::Attribute
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MESHDECIMATOR_ALGORITHMS_FASTQUADRICMESHSIMPLIFICATION_REF_SET_OFFSET UNITYSDK_OFFSET(0x2E4140)
+#define MESHDECIMATOR_ALGORITHMS_FASTQUADRICMESHSIMPLIFICATION_REF_SET_OFFSET UNITYSDK_OFFSET(0x30B7E0)
 
 namespace MeshDecimator::Algorithms
 {
-	inline static constexpr unsigned int FastQuadricMeshSimplification_Ref_TypeDefinitionIndex = 35068;
+	inline static constexpr unsigned int FastQuadricMeshSimplification_Ref_TypeDefinitionIndex = 35976;
 
 	struct alignas(4) FastQuadricMeshSimplification_Ref
 	{

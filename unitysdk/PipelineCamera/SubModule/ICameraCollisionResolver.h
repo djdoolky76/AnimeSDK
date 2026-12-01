@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::SubModule
 {
-	inline static constexpr unsigned int ICameraCollisionResolver_TypeDefinitionIndex = 36680;
+	inline static constexpr unsigned int ICameraCollisionResolver_TypeDefinitionIndex = 37598;
 
 	class ICameraCollisionResolver
 	{

@@ -7,12 +7,12 @@ namespace MiHoYo::SDK::Win { class ComboManager; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS39_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C49FF80)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS39_0__LOGOUT_B__0_OFFSET UNITYSDK_OFFSET(0x1C49FF90)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS39_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D65C340)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS39_0__LOGOUT_B__0_OFFSET UNITYSDK_OFFSET(0x1D65C350)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass39_0_TypeDefinitionIndex = 20722;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass39_0_TypeDefinitionIndex = 21316;
 
 	class ComboManager___c__DisplayClass39_0 : public ::System::Object
 	{

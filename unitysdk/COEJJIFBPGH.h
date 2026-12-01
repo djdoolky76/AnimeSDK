@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class JMOBEEGOAEP;
+class KLAALPHACFG;
+class MDCBEEEMEFL;
+class NCKJIGLPMOH;
+
+#define COEJJIFBPGH_AOMOFJPKLFK_OFFSET UNITYSDK_OFFSET(0x142D9C60)
+
+inline static constexpr unsigned int COEJJIFBPGH_TypeDefinitionIndex = 90478;
+
+class COEJJIFBPGH : public ::System::Object
+{
+public:
+	static ::JMOBEEGOAEP* AOMOFJPKLFK(::NCKJIGLPMOH* GGLLCCFPOIF, ::MDCBEEEMEFL* PJBOJKIENJC, ::KLAALPHACFG* ALFFGEODAHM)
+	{
+		return ((::JMOBEEGOAEP*(*)(::NCKJIGLPMOH*, ::MDCBEEEMEFL*, ::KLAALPHACFG*))((::PBYTE)hIl2Cpp + COEJJIFBPGH_AOMOFJPKLFK_OFFSET))(GGLLCCFPOIF, PJBOJKIENJC, ALFFGEODAHM);
+	}
+};

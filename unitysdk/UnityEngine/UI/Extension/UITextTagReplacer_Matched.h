@@ -4,7 +4,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITextTagReplacer_Matched_TypeDefinitionIndex = 45818;
+	inline static constexpr unsigned int UITextTagReplacer_Matched_TypeDefinitionIndex = 94962;
 
 	struct alignas(4) UITextTagReplacer_Matched
 	{

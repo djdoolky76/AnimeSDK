@@ -6,7 +6,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int NapCapsuleAoLightData_TypeDefinitionIndex = 5939;
+	inline static constexpr unsigned int NapCapsuleAoLightData_TypeDefinitionIndex = 5942;
 
 	struct alignas(4) NapCapsuleAoLightData
 	{

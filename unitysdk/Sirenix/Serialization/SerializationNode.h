@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int SerializationNode_TypeDefinitionIndex = 7439;
+	inline static constexpr unsigned int SerializationNode_TypeDefinitionIndex = 7444;
 
 	struct alignas(8) SerializationNode
 	{

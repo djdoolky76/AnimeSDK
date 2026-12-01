@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define VFXVOLUMETRICSHADOWSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1AA730)
+#define VFXVOLUMETRICSHADOWSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1E80EE70)
 
-inline static constexpr unsigned int VfxVolumetricShadowSystem_TypeDefinitionIndex = 26352;
+inline static constexpr unsigned int VfxVolumetricShadowSystem_TypeDefinitionIndex = 28281;
 
 class VfxVolumetricShadowSystem : public ::System::Object
 {

@@ -6,12 +6,12 @@
 namespace UnityEngine { class Texture2D; }
 namespace miHoYoEmotion { class FrameShapeManager_FrameBinding; }
 
-#define MIHOYOEMOTION_FRAMESHAPEMANAGER_FRAMESHAPERUNTIME_APPLY_OFFSET UNITYSDK_OFFSET(0x1D59DA30)
-#define MIHOYOEMOTION_FRAMESHAPEMANAGER_FRAMESHAPERUNTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x1D59F910)
+#define MIHOYOEMOTION_FRAMESHAPEMANAGER_FRAMESHAPERUNTIME_APPLY_OFFSET UNITYSDK_OFFSET(0x1EB87240)
+#define MIHOYOEMOTION_FRAMESHAPEMANAGER_FRAMESHAPERUNTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB89070)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int FrameShapeManager_FrameShapeRuntime_TypeDefinitionIndex = 38020;
+	inline static constexpr unsigned int FrameShapeManager_FrameShapeRuntime_TypeDefinitionIndex = 38907;
 
 	class FrameShapeManager_FrameShapeRuntime : public ::miHoYoEmotion::ElementManager_BaseShapeRuntime
 	{

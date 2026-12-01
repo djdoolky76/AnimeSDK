@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGWANDERMOVE_CONFIGWANDERMOVEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x19251250)
+#define MOLEMOLE_CONFIG_CONFIGWANDERMOVE_CONFIGWANDERMOVEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC39070)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigWanderMove_ConfigWanderMoveEntry_TypeDefinitionIndex = 86395;
+	inline static constexpr unsigned int ConfigWanderMove_ConfigWanderMoveEntry_TypeDefinitionIndex = 48464;
 
 	class ConfigWanderMove_ConfigWanderMoveEntry : public ::System::Object
 	{

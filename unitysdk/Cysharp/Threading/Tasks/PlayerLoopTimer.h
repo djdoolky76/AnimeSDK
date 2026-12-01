@@ -8,26 +8,26 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER_CREATE_OFFSET UNITYSDK_OFFSET(0x1FF2DE40)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER_CYSHARP_THREADING_TASKS_IPLAYERLOOPITEM_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1FF2E080)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1FF2E070)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER_RESTART_OFFSET UNITYSDK_OFFSET(0x1FF2DFC0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER_STARTNEW_OFFSET UNITYSDK_OFFSET(0x1FF2DF80)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF2DE20)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER_CREATE_OFFSET UNITYSDK_OFFSET(0x2169B720)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER_CYSHARP_THREADING_TASKS_IPLAYERLOOPITEM_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x2169B960)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x2169B950)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER_RESTART_OFFSET UNITYSDK_OFFSET(0x2169B8A0)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER_STARTNEW_OFFSET UNITYSDK_OFFSET(0x2169B860)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPTIMER__CTOR_OFFSET UNITYSDK_OFFSET(0x2169B700)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int PlayerLoopTimer_TypeDefinitionIndex = 31287;
+	inline static constexpr unsigned int PlayerLoopTimer_TypeDefinitionIndex = 32196;
 
 	class PlayerLoopTimer : public ::System::Object
 	{
 	public:
-		::System::Threading::CancellationToken cancellationToken; // 0x10
+		::System::Object* state; // 0x10
 		::System::Action_1<::System::Object*>* timerCallback; // 0x18
-		::System::Object* state; // 0x20
+		::System::Threading::CancellationToken cancellationToken; // 0x20
 		::System::Boolean isDisposed; // 0x28
-		::System::Boolean isRunning; // 0x29
-		::System::Boolean tryStop; // 0x2A
+		::System::Boolean tryStop; // 0x29
+		::System::Boolean isRunning; // 0x2A
 		::System::Boolean periodic; // 0x2B
 		::Cysharp::Threading::Tasks::PlayerLoopTiming playerLoopTiming; // 0x2C
 

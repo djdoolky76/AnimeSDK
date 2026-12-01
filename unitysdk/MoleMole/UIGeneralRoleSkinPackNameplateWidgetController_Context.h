@@ -1,21 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/InputLogicEventType.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class LDPGEIMEPPD;
-class NBDLJECLJJO;
+class HNPBCOHDFCI;
+class IBPFCIAIPLH;
 
-#define MOLEMOLE_UIGENERALROLESKINPACKNAMEPLATEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1759FC10)
+#define MOLEMOLE_UIGENERALROLESKINPACKNAMEPLATEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187E1C70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralRoleSkinPackNameplateWidgetController_Context_TypeDefinitionIndex = 87774;
+	inline static constexpr unsigned int UIGeneralRoleSkinPackNameplateWidgetController_Context_TypeDefinitionIndex = 76865;
 
 	class UIGeneralRoleSkinPackNameplateWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::LDPGEIMEPPD* RecommendPageData; // 0x28
-		::NBDLJECLJJO* GoodsData; // 0x30
+		::HNPBCOHDFCI* RecommendPageData; // 0x28
+		::IBPFCIAIPLH* GoodsData; // 0x30
+		::MoleMole::InputLogicEventType ConsoleKey; // 0x38
 
 		::System::Void _ctor()
 		{

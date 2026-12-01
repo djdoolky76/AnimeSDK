@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapNREHarness_PosSnapshotValue_TypeDefinitionIndex = 26860;
+	inline static constexpr unsigned int NapNREHarness_PosSnapshotValue_TypeDefinitionIndex = 28211;
 
 	struct alignas(4) NapNREHarness_PosSnapshotValue
 	{

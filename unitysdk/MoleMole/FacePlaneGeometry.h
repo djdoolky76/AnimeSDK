@@ -6,11 +6,11 @@
 
 namespace MoleMole { class ContourXZ; }
 
-#define MOLEMOLE_FACEPLANEGEOMETRY__CTOR_OFFSET UNITYSDK_OFFSET(0x180D1410)
+#define MOLEMOLE_FACEPLANEGEOMETRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCD62E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FacePlaneGeometry_TypeDefinitionIndex = 59264;
+	inline static constexpr unsigned int FacePlaneGeometry_TypeDefinitionIndex = 84182;
 
 	class FacePlaneGeometry : public ::System::Object
 	{

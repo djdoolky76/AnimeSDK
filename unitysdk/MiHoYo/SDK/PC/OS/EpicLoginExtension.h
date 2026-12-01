@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_EPICLOGINEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC6B7E0)
+#define MIHOYO_SDK_PC_OS_EPICLOGINEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2AA690)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int EpicLoginExtension_TypeDefinitionIndex = 19812;
+	inline static constexpr unsigned int EpicLoginExtension_TypeDefinitionIndex = 20388;
 
 	class EpicLoginExtension : public ::System::Object
 	{

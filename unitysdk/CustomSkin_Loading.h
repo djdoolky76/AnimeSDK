@@ -4,19 +4,19 @@
 
 namespace MoleMole { class UIReconnectingPopWindowController; }
 
-#define CUSTOMSKIN_LOADING_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1831B7D0)
-#define CUSTOMSKIN_LOADING_ONCLOSE_OFFSET UNITYSDK_OFFSET(0x1831BA20)
-#define CUSTOMSKIN_LOADING_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1831B990)
-#define CUSTOMSKIN_LOADING__CTOR_OFFSET UNITYSDK_OFFSET(0x1831B900)
+#define CUSTOMSKIN_LOADING_INSTANCE_OFFSET UNITYSDK_OFFSET(0x17BF1160)
+#define CUSTOMSKIN_LOADING_ONCLOSE_OFFSET UNITYSDK_OFFSET(0x17BF13B0)
+#define CUSTOMSKIN_LOADING_ONSHOW_OFFSET UNITYSDK_OFFSET(0x17BF1320)
+#define CUSTOMSKIN_LOADING__CTOR_OFFSET UNITYSDK_OFFSET(0x17BF1290)
 
-inline static constexpr unsigned int CustomSkin_Loading_TypeDefinitionIndex = 61026;
+inline static constexpr unsigned int CustomSkin_Loading_TypeDefinitionIndex = 50080;
 
 class CustomSkin_Loading : public ::MiHoYo::SDK::PluginUI::MiHoYoSDKUIContainer
 {
 public:
 	static ::CustomSkin_Loading** StaticGet__instance()
 	{
-		return (::CustomSkin_Loading**)Il2CppClass::FromTypeDefinitionIndex(CustomSkin_Loading_TypeDefinitionIndex)->GetStaticField(0x51D20);
+		return (::CustomSkin_Loading**)Il2CppClass::FromTypeDefinitionIndex(CustomSkin_Loading_TypeDefinitionIndex)->GetStaticField(0x504B0);
 	}
 	// static const ::System::String* ActiveMaskTag_CustomSkin_Loading; // 0x0
 	::MoleMole::UIReconnectingPopWindowController* reconnect; // 0x18

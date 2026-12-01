@@ -6,11 +6,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_PATHGRAPHCONNECTORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x172C01C0)
+#define NPCCROWD_AI_PATHGRAPHCONNECTORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10889E50)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphConnectorConfig_TypeDefinitionIndex = 76702;
+	inline static constexpr unsigned int PathGraphConnectorConfig_TypeDefinitionIndex = 81717;
 
 	class PathGraphConnectorConfig : public ::NPCCrowd::AI::PathGraphNodeConfig
 	{

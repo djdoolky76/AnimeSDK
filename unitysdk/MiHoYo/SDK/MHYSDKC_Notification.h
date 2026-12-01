@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Notification_TypeDefinitionIndex = 35246;
+	inline static constexpr unsigned int MHYSDKC_Notification_TypeDefinitionIndex = 36154;
 
 	class MHYSDKC_Notification : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace System::ComponentModel { class ITypeDescriptorContext; }
 
-#define SYSTEM_DATA_DATATABLETYPECONVERTER_GETPROPERTIESSUPPORTED_OFFSET UNITYSDK_OFFSET(0x1EE0EFB0)
-#define SYSTEM_DATA_DATATABLETYPECONVERTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EE0EF40)
+#define SYSTEM_DATA_DATATABLETYPECONVERTER_GETPROPERTIESSUPPORTED_OFFSET UNITYSDK_OFFSET(0x20541600)
+#define SYSTEM_DATA_DATATABLETYPECONVERTER__CTOR_OFFSET UNITYSDK_OFFSET(0x20541590)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int DataTableTypeConverter_TypeDefinitionIndex = 37276;
+	inline static constexpr unsigned int DataTableTypeConverter_TypeDefinitionIndex = 38194;
 
 	class DataTableTypeConverter : public ::System::ComponentModel::ReferenceConverter
 	{

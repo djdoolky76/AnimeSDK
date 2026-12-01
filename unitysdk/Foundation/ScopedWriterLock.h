@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ScopedWriterLock_TypeDefinitionIndex = 8869;
+	inline static constexpr unsigned int ScopedWriterLock_TypeDefinitionIndex = 8874;
 
 	class ScopedWriterLock : public ::System::Object
 	{

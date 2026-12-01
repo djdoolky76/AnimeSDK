@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int IUITextMeshModifier_TypeDefinitionIndex = 51328;
+	inline static constexpr unsigned int IUITextMeshModifier_TypeDefinitionIndex = 74116;
 
 	class IUITextMeshModifier
 	{

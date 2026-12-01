@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int RangeInt_TypeDefinitionIndex = 69447;
+	inline static constexpr unsigned int RangeInt_TypeDefinitionIndex = 45809;
 
 	struct alignas(4) RangeInt
 	{

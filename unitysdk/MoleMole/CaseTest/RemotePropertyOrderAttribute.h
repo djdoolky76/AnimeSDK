@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MOLEMOLE_CASETEST_REMOTEPROPERTYORDERATTRIBUTE_GET_ORDER_OFFSET UNITYSDK_OFFSET(0x11A53DD0)
-#define MOLEMOLE_CASETEST_REMOTEPROPERTYORDERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x11A53DE0)
+#define MOLEMOLE_CASETEST_REMOTEPROPERTYORDERATTRIBUTE_GET_ORDER_OFFSET UNITYSDK_OFFSET(0x12353A30)
+#define MOLEMOLE_CASETEST_REMOTEPROPERTYORDERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x12353A40)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int RemotePropertyOrderAttribute_TypeDefinitionIndex = 75352;
+	inline static constexpr unsigned int RemotePropertyOrderAttribute_TypeDefinitionIndex = 69513;
 
 	class RemotePropertyOrderAttribute : public ::System::Attribute
 	{

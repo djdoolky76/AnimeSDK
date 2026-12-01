@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IBOOCJIDPKK_ODFNBEKEJME.h"
+#include "unitysdk/LFDJPGCNDLG.h"
+#include "unitysdk/IHGHELNCJFN.h"
+#include "unitysdk/System/ReadOnlySpan_1_F48FB86071006F3E.h"
+
+class MFMJJPPCBLI;
+namespace System { class String; }
+
+#define IBOOCJIDPKK_DFLINGOAILH_OFFSET UNITYSDK_OFFSET(0x16371D30)
+#define IBOOCJIDPKK_HCGMKDCEJDB_OFFSET UNITYSDK_OFFSET(0x16371CD0)
+#define IBOOCJIDPKK_IJCBKABMAAI_OFFSET UNITYSDK_OFFSET(0x16371D80)
+#define IBOOCJIDPKK_IPCLLNIDNMI_OFFSET UNITYSDK_OFFSET(0x16370720)
+#define IBOOCJIDPKK_KHFGMLANFOC_OFFSET UNITYSDK_OFFSET(0x16371C80)
+#define IBOOCJIDPKK_MMMPILHLACE_OFFSET UNITYSDK_OFFSET(0x16371B50)
+#define IBOOCJIDPKK_MNIPPNDFFDI_OFFSET UNITYSDK_OFFSET(0x16371A00)
+#define IBOOCJIDPKK__CTOR_OFFSET UNITYSDK_OFFSET(0x16370710)
+
+inline static constexpr unsigned int IBOOCJIDPKK_TypeDefinitionIndex = 16687;
+
+class IBOOCJIDPKK : public ::LFDJPGCNDLG
+{
+public:
+	::IBOOCJIDPKK_ODFNBEKEJME BPKKGPCKGNH; // 0xE8
+
+	::System::Void _ctor(::IHGHELNCJFN PHHDCIKMJBO, ::MFMJJPPCBLI* HCKFGMGHFLF)
+	{
+		return ((::System::Void(*)(::PVOID, ::IHGHELNCJFN, ::MFMJJPPCBLI*))((::PBYTE)hIl2Cpp + IBOOCJIDPKK__CTOR_OFFSET))(this, PHHDCIKMJBO, HCKFGMGHFLF);
+	}
+
+	static ::System::Void IPCLLNIDNMI(::System::String* AONNLBOJDED, ::IBOOCJIDPKK_ODFNBEKEJME& FCENKHCCIBN)
+	{
+		return ((::System::Void(*)(::System::String*, ::IBOOCJIDPKK_ODFNBEKEJME&))((::PBYTE)hIl2Cpp + IBOOCJIDPKK_IPCLLNIDNMI_OFFSET))(AONNLBOJDED, FCENKHCCIBN);
+	}
+
+	::System::Single KHFGMLANFOC()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + IBOOCJIDPKK_KHFGMLANFOC_OFFSET))(this);
+	}
+
+	::System::Single DFLINGOAILH()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + IBOOCJIDPKK_DFLINGOAILH_OFFSET))(this);
+	}
+
+	::IBOOCJIDPKK_ODFNBEKEJME HCGMKDCEJDB()
+	{
+		return ((::IBOOCJIDPKK_ODFNBEKEJME(*)(::PVOID))((::PBYTE)hIl2Cpp + IBOOCJIDPKK_HCGMKDCEJDB_OFFSET))(this);
+	}
+
+	static ::System::Boolean MMMPILHLACE(::System::ReadOnlySpan_1_F48FB86071006F3E<::System::Char>& GMDFPPPNGLF, ::System::String* AONNLBOJDED)
+	{
+		return ((::System::Boolean(*)(::System::ReadOnlySpan_1_F48FB86071006F3E<::System::Char>&, ::System::String*))((::PBYTE)hIl2Cpp + IBOOCJIDPKK_MMMPILHLACE_OFFSET))(GMDFPPPNGLF, AONNLBOJDED);
+	}
+
+	::System::Single IJCBKABMAAI()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + IBOOCJIDPKK_IJCBKABMAAI_OFFSET))(this);
+	}
+
+	static ::System::Single MNIPPNDFFDI(::System::ReadOnlySpan_1_F48FB86071006F3E<::System::Char>& GMDFPPPNGLF)
+	{
+		return ((::System::Single(*)(::System::ReadOnlySpan_1_F48FB86071006F3E<::System::Char>&))((::PBYTE)hIl2Cpp + IBOOCJIDPKK_MNIPPNDFFDI_OFFSET))(GMDFPPPNGLF);
+	}
+};

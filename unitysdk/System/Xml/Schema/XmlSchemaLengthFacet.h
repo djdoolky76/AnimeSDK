@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Xml/Schema/XmlSchemaNumericFacet.h"
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMALENGTHFACET__CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB12C0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMALENGTHFACET__CTOR_OFFSET UNITYSDK_OFFSET(0x201B3F80)
 
 namespace System::Xml::Schema
 {

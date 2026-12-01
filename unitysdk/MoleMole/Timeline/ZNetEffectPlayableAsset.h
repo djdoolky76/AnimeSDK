@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/Timeline/ZNetEffectPlayableAsset_BFCNFDIGEDK.h"
+#include "unitysdk/MoleMole/Timeline/ZNetEffectPlayableAsset_IKMACOAJILB.h"
 #include "unitysdk/UnityEngine/Playables/PlayableAsset.h"
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 #include "unitysdk/UnityEngine/Timeline/ActivationControlPlayable_PostPlaybackState.h"
@@ -8,14 +8,15 @@
 #include "unitysdk/UnityEngine/ExposedReference_1.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 
-class DJAHFGLKCIJ;
-class JGNFGDHCNLN;
-class KAOHIFFJNFF;
+class EGLBKFEFBAH;
+class FIDJEAJAIFB;
+class NFAKMNHFDFN;
 namespace MoleMole::Config { class AnimatorEventEffectEntry; }
 namespace MoleMole::Config { class EffectAutoDynamicValue; }
 namespace MoleMole::Timeline { class ZNetEffectPlayableAsset_AbilityScriptParm; }
 namespace MoleMole::Timeline { class ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower; }
 namespace MoleMole::Timeline { class ZNetEffectPlayableAsset_FollowControl; }
+namespace MoleMole::Timeline { class ZNetEffectPlayableAsset_VOSeqConfig; }
 namespace SimpleJSON { class JSONNode; }
 namespace Sirenix::OdinInspector { template <typename T> class ValueDropdownList_1; }
 namespace System { class Object; }
@@ -35,88 +36,92 @@ namespace UnityEngine::Timeline { class IPropertyCollector; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 namespace UnityEngine::Timeline { class TrackAsset; }
 
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_AAHEFLCOINE_OFFSET UNITYSDK_OFFSET(0x15AF9930)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ACKBIEPOLOA_OFFSET UNITYSDK_OFFSET(0x15AF7940)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ADDOLJJEPMP_OFFSET UNITYSDK_OFFSET(0x15AF7E60)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_AMLLPABJJEC_OFFSET UNITYSDK_OFFSET(0x15AF65E0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ANNGMPCAOFH_OFFSET UNITYSDK_OFFSET(0x15AF6CA0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_BEMBIANKABF_OFFSET UNITYSDK_OFFSET(0x15AF7AA0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_BMJCOHANHJP_OFFSET UNITYSDK_OFFSET(0x15AF27C0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x15AF2AF0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_DFEPDCMILFB_1_OFFSET UNITYSDK_OFFSET(0x15AF46A0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_DFEPDCMILFB_OFFSET UNITYSDK_OFFSET(0x15AF9E40)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_DGBFKIKKFLD_OFFSET UNITYSDK_OFFSET(0x15AF8E20)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFECJKOFFOD_OFFSET UNITYSDK_OFFSET(0x15AFA180)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EGKKOFJEJOL_OFFSET UNITYSDK_OFFSET(0x15AF82F0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EIJGBLAJLPG_OFFSET UNITYSDK_OFFSET(0x15AFA310)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_FJMKBFFAAHM_OFFSET UNITYSDK_OFFSET(0x15AF5CA0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GATHERPROPERTIES_OFFSET UNITYSDK_OFFSET(0x15AF16C0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GCECOHPFALI_OFFSET UNITYSDK_OFFSET(0x15AF8DD0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CANSHOWINTAG_OFFSET UNITYSDK_OFFSET(0x15AF2AD0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x15AF1670)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CONTROLLINGDIRECTORS_OFFSET UNITYSDK_OFFSET(0x15AF15C0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CONTROLLINGPARTICLES_OFFSET UNITYSDK_OFFSET(0x15AF15E0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_DURATION_OFFSET UNITYSDK_OFFSET(0x15AF1660)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GIGODNLKEPO_OFFSET UNITYSDK_OFFSET(0x15AF47D0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HBECPDGHJKN_OFFSET UNITYSDK_OFFSET(0x15AF6A60)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HBJBDNMNHEO_OFFSET UNITYSDK_OFFSET(0x15AF7FC0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HCJPCDIHDBK_OFFSET UNITYSDK_OFFSET(0x15AF8CF0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HNFCMMFDOOO_OFFSET UNITYSDK_OFFSET(0x15AF6820)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IAAOMBHMDHP_OFFSET UNITYSDK_OFFSET(0x15AF5650)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IKFDJMFFIFF_OFFSET UNITYSDK_OFFSET(0x15AF8890)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_JDJCAOABOFO_OFFSET UNITYSDK_OFFSET(0x15AF8730)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KBMIHDBLMAC_OFFSET UNITYSDK_OFFSET(0x15AF8550)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KMNMMFEJBDO_OFFSET UNITYSDK_OFFSET(0x15AF60E0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LAELEKEOJLG_OFFSET UNITYSDK_OFFSET(0x15AF7BE0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LHOHAAAELGG_OFFSET UNITYSDK_OFFSET(0x15AF8800)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LIIJAPNNDGP_OFFSET UNITYSDK_OFFSET(0x15AF79C0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LJGAJCILAHG_OFFSET UNITYSDK_OFFSET(0x15AF7B40)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LMDFMJDJHDM_OFFSET UNITYSDK_OFFSET(0x15AF8BD0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_MCFGPGCJMLB_OFFSET UNITYSDK_OFFSET(0x15AF9B10)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_MEEGKBDFKDO_OFFSET UNITYSDK_OFFSET(0x15AF2730)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_NPOIGPKBKNM_OFFSET UNITYSDK_OFFSET(0x15AFA120)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OAOBDCICAOI_1_OFFSET UNITYSDK_OFFSET(0x15AF70D0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OAOBDCICAOI_OFFSET UNITYSDK_OFFSET(0x15AF8920)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OJAFBPCEOMM_OFFSET UNITYSDK_OFFSET(0x15AF9A10)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OKJCHFGIKBH_OFFSET UNITYSDK_OFFSET(0x15AF7B80)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ONENABLE_OFFSET UNITYSDK_OFFSET(0x15AF1600)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PCBPPFKBLEB_OFFSET UNITYSDK_OFFSET(0x15AF54D0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PCLHNPCKJOP_OFFSET UNITYSDK_OFFSET(0x15AF7EB0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PFNGHCBHCFI_OFFSET UNITYSDK_OFFSET(0x15AFA420)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PICPMGFOIDL_OFFSET UNITYSDK_OFFSET(0x15AF5C10)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PLNLDJGKDPE_OFFSET UNITYSDK_OFFSET(0x15AF7F70)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CANSHOWINTAG_OFFSET UNITYSDK_OFFSET(0x15AF2AE0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CONTROLLINGDIRECTORS_OFFSET UNITYSDK_OFFSET(0x15AF15D0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CONTROLLINGPARTICLES_OFFSET UNITYSDK_OFFSET(0x15AF15F0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET__CCTOR_OFFSET UNITYSDK_OFFSET(0x15AF7570)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x15AF72E0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_AFJBNOHPNHM_1_OFFSET UNITYSDK_OFFSET(0x17A90DE0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_AFJBNOHPNHM_OFFSET UNITYSDK_OFFSET(0x17A938F0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_AGKHACDGDKN_OFFSET UNITYSDK_OFFSET(0x17A8E4E0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_APNOPDLLKKA_OFFSET UNITYSDK_OFFSET(0x17A93F20)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_CFAADJODIFC_OFFSET UNITYSDK_OFFSET(0x17A93DC0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_CNBNHPKENEF_OFFSET UNITYSDK_OFFSET(0x17A92400)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x17A8C800)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_DJLJBPGNPNL_OFFSET UNITYSDK_OFFSET(0x17A91940)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_DLIOILJAJPI_OFFSET UNITYSDK_OFFSET(0x17A93BA0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ECGIIHNLKMI_OFFSET UNITYSDK_OFFSET(0x17A909B0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFMCPGCHMDO_OFFSET UNITYSDK_OFFSET(0x17A93E40)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_FFGHNNHJDAA_OFFSET UNITYSDK_OFFSET(0x17A91BF0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_FOBCHDOKOBI_OFFSET UNITYSDK_OFFSET(0x17A8F9B0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GATHERPROPERTIES_OFFSET UNITYSDK_OFFSET(0x17A8B3B0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GDDGOJCGFMA_OFFSET UNITYSDK_OFFSET(0x17A92210)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CANSHOWINTAG_OFFSET UNITYSDK_OFFSET(0x17A8C7E0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x17A8B360)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CONTROLLINGDIRECTORS_OFFSET UNITYSDK_OFFSET(0x17A8B2B0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CONTROLLINGPARTICLES_OFFSET UNITYSDK_OFFSET(0x17A8B2D0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_DURATION_OFFSET UNITYSDK_OFFSET(0x17A8B350)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_ISVOSEQCONTEXT_OFFSET UNITYSDK_OFFSET(0x17A8C7C0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HDKCAAOBPEF_OFFSET UNITYSDK_OFFSET(0x17A94570)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HEKHNPEKGDD_OFFSET UNITYSDK_OFFSET(0x17A90530)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HNMPCBELOEO_OFFSET UNITYSDK_OFFSET(0x17A8F1E0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HOEOGHNLDDF_OFFSET UNITYSDK_OFFSET(0x17A8FDF0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IFDBPPLMHEE_OFFSET UNITYSDK_OFFSET(0x17A92C90)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IHDKHCOGEBD_OFFSET UNITYSDK_OFFSET(0x17A92170)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IHMPACJMDFN_OFFSET UNITYSDK_OFFSET(0x17A93F80)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_JEEGLECMCKM_OFFSET UNITYSDK_OFFSET(0x17A8F360)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_JFPIHNKAIFA_OFFSET UNITYSDK_OFFSET(0x17A92DE0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_JKMGLEBPMON_OFFSET UNITYSDK_OFFSET(0x17A94460)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KCBCDDJHBFM_OFFSET UNITYSDK_OFFSET(0x17A93C30)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KDNOCFEJDBB_OFFSET UNITYSDK_OFFSET(0x17A91DD0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KLMMHPCNNMM_1_OFFSET UNITYSDK_OFFSET(0x17A91660)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KLMMHPCNNMM_OFFSET UNITYSDK_OFFSET(0x17A8E3B0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LBPJHFBJAFF_OFFSET UNITYSDK_OFFSET(0x17A94520)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LIAJKKNKAIP_OFFSET UNITYSDK_OFFSET(0x17A92680)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LINPHKPHLCO_OFFSET UNITYSDK_OFFSET(0x17A92B80)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LKODPLKABFP_OFFSET UNITYSDK_OFFSET(0x17A8F920)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_MLMAMDPKGGP_OFFSET UNITYSDK_OFFSET(0x17A91990)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_NBBGEIGNGFL_OFFSET UNITYSDK_OFFSET(0x17A8C420)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_NLFIJHJONKI_OFFSET UNITYSDK_OFFSET(0x17A902F0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OAJGHEJNILF_OFFSET UNITYSDK_OFFSET(0x17A8C4B0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OBFDKACBBGA_OFFSET UNITYSDK_OFFSET(0x17A94380)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ODNLMDFLHGB_OFFSET UNITYSDK_OFFSET(0x17A942B0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OLDKLLLPAJF_OFFSET UNITYSDK_OFFSET(0x17A90770)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ONENABLE_OFFSET UNITYSDK_OFFSET(0x17A8B2F0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PCIOLEBCGAC_OFFSET UNITYSDK_OFFSET(0x17A92A60)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PDECJHDHLBK_OFFSET UNITYSDK_OFFSET(0x17A92320)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PELDPBCFPEJ_OFFSET UNITYSDK_OFFSET(0x17A92D90)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PGGBOHJCECL_OFFSET UNITYSDK_OFFSET(0x17A92A00)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PJHPPKABKDG_OFFSET UNITYSDK_OFFSET(0x17A922A0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_POFMOMODJHF_OFFSET UNITYSDK_OFFSET(0x17A91E40)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CANSHOWINTAG_OFFSET UNITYSDK_OFFSET(0x17A8C7F0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CONTROLLINGDIRECTORS_OFFSET UNITYSDK_OFFSET(0x17A8B2C0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CONTROLLINGPARTICLES_OFFSET UNITYSDK_OFFSET(0x17A8B2E0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_ISVOSEQCONTEXT_OFFSET UNITYSDK_OFFSET(0x17A8C7D0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET__CCTOR_OFFSET UNITYSDK_OFFSET(0x17A91290)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x17A90FF0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int ZNetEffectPlayableAsset_TypeDefinitionIndex = 56686;
+	inline static constexpr unsigned int ZNetEffectPlayableAsset_TypeDefinitionIndex = 50021;
 
 	class ZNetEffectPlayableAsset : public ::UnityEngine::Playables::PlayableAsset
 	{
 	public:
-		static ::System::Collections::Generic::HashSet_1<::UnityEngine::GameObject*>** StaticGet_s_CreatedPrefabs()
-		{
-			return (::System::Collections::Generic::HashSet_1<::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(ZNetEffectPlayableAsset_TypeDefinitionIndex)->GetStaticField(0x4F930);
-		}
-		static ::System::Collections::Generic::List_1<::UnityEngine::ParticleSystem*>** StaticGet_k_EmptyParticlesList()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(ZNetEffectPlayableAsset_TypeDefinitionIndex)->GetStaticField(0x4F938);
-		}
-		static ::System::Collections::Generic::HashSet_1<::UnityEngine::Playables::PlayableDirector*>** StaticGet_s_ProcessedDirectors()
-		{
-			return (::System::Collections::Generic::HashSet_1<::UnityEngine::Playables::PlayableDirector*>**)Il2CppClass::FromTypeDefinitionIndex(ZNetEffectPlayableAsset_TypeDefinitionIndex)->GetStaticField(0x4F940);
-		}
 		static ::Sirenix::OdinInspector::ValueDropdownList_1<::System::Object*>** StaticGet_OnExportTableTypeDropdown()
 		{
-			return (::Sirenix::OdinInspector::ValueDropdownList_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ZNetEffectPlayableAsset_TypeDefinitionIndex)->GetStaticField(0x4F948);
+			return (::Sirenix::OdinInspector::ValueDropdownList_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ZNetEffectPlayableAsset_TypeDefinitionIndex)->GetStaticField(0x535D0);
 		}
 		static ::System::Collections::Generic::List_1<::UnityEngine::Playables::PlayableDirector*>** StaticGet_k_EmptyDirectorsList()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Playables::PlayableDirector*>**)Il2CppClass::FromTypeDefinitionIndex(ZNetEffectPlayableAsset_TypeDefinitionIndex)->GetStaticField(0x4F950);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Playables::PlayableDirector*>**)Il2CppClass::FromTypeDefinitionIndex(ZNetEffectPlayableAsset_TypeDefinitionIndex)->GetStaticField(0x535D8);
+		}
+		static ::System::Collections::Generic::List_1<::UnityEngine::ParticleSystem*>** StaticGet_k_EmptyParticlesList()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(ZNetEffectPlayableAsset_TypeDefinitionIndex)->GetStaticField(0x535E0);
+		}
+		static ::System::Collections::Generic::HashSet_1<::UnityEngine::GameObject*>** StaticGet_s_CreatedPrefabs()
+		{
+			return (::System::Collections::Generic::HashSet_1<::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(ZNetEffectPlayableAsset_TypeDefinitionIndex)->GetStaticField(0x535E8);
+		}
+		static ::System::Collections::Generic::HashSet_1<::UnityEngine::Playables::PlayableDirector*>** StaticGet_s_ProcessedDirectors()
+		{
+			return (::System::Collections::Generic::HashSet_1<::UnityEngine::Playables::PlayableDirector*>**)Il2CppClass::FromTypeDefinitionIndex(ZNetEffectPlayableAsset_TypeDefinitionIndex)->GetStaticField(0x535F0);
 		}
 		// static const ::System::Int32 k_MaxRandInt = 0x2710; // 0x0
 		// static const ::System::String* PREVIEW_GROUP_STR; // 0x0
@@ -139,33 +144,35 @@ namespace MoleMole::Timeline
 		::System::Boolean m_SupportLoop; // 0x60
 		::System::Boolean _controllingDirectors_k__BackingField; // 0x61
 		::System::Boolean _controllingParticles_k__BackingField; // 0x62
-		::System::Byte _padding2[0x5];
-		::System::String* guid_Editor; // 0x68
-		::JGNFGDHCNLN* template_; // 0x70
-		::UnityEngine::ExposedReference_1<::UnityEngine::Transform*> bindingTransform; // 0x78
+		::System::Boolean _IsVOSeqContext_k__BackingField; // 0x63
+		::System::Byte _padding2[0x4];
+		::MoleMole::Timeline::ZNetEffectPlayableAsset_VOSeqConfig* voSeqConfig; // 0x68
+		::System::String* guid_Editor; // 0x70
+		::FIDJEAJAIFB* template_; // 0x78
+		::UnityEngine::ExposedReference_1<::UnityEngine::Transform*> bindingTransform; // 0x80
 		::System::Byte _padding3[0x8];
-		::System::String* bindingPath; // 0x88
-		::UnityEngine::Timeline::TimelineClip* clip; // 0x90
-		::UnityEngine::Timeline::TrackAsset* trackAsset; // 0x98
-		::UnityEngine::GameObject* goCtx; // 0xA0
-		::UnityEngine::Playables::PlayableGraph graph; // 0xA8
-		::System::Boolean controlScale; // 0xB8
+		::System::String* bindingPath; // 0x90
+		::UnityEngine::Timeline::TimelineClip* clip; // 0x98
+		::UnityEngine::Timeline::TrackAsset* trackAsset; // 0xA0
+		::UnityEngine::GameObject* goCtx; // 0xA8
+		::UnityEngine::Playables::PlayableGraph graph; // 0xB0
+		::System::Boolean controlScale; // 0xC0
 		::System::Byte _padding4[0x3];
-		::System::Single timeScale; // 0xBC
-		::System::Int32 previewLayerOverride; // 0xC0
-		::MoleMole::Timeline::ZNetEffectPlayableAsset_BFCNFDIGEDK exportTableType; // 0xC4
-		::System::Collections::Generic::List_1<::System::Int32>* animatorZoneTags; // 0xC8
-		::System::Collections::Generic::List_1<::System::String*>* animatorZoneTags_strVer; // 0xD0
-		::System::Collections::Generic::List_1<::System::String*>* animatorZoneTagsBlackList; // 0xD8
-		::System::Boolean _CanShowInTag_k__BackingField; // 0xE0
+		::System::Single timeScale; // 0xC4
+		::System::Int32 previewLayerOverride; // 0xC8
+		::MoleMole::Timeline::ZNetEffectPlayableAsset_IKMACOAJILB exportTableType; // 0xCC
+		::System::Collections::Generic::List_1<::System::Int32>* animatorZoneTags; // 0xD0
+		::System::Collections::Generic::List_1<::System::String*>* animatorZoneTags_strVer; // 0xD8
+		::System::Collections::Generic::List_1<::System::String*>* animatorZoneTagsBlackList; // 0xE0
+		::System::Boolean _CanShowInTag_k__BackingField; // 0xE8
 		::System::Byte _padding5[0x7];
-		::MoleMole::Timeline::ZNetEffectPlayableAsset_FollowControl* followControl; // 0xE8
-		::System::Boolean hasAbilityData; // 0xF0
+		::MoleMole::Timeline::ZNetEffectPlayableAsset_FollowControl* followControl; // 0xF0
+		::System::Boolean hasAbilityData; // 0xF8
 		::System::Byte _padding6[0x7];
-		::MoleMole::Timeline::ZNetEffectPlayableAsset_AbilityScriptParm* abiltyData; // 0xF8
-		::System::Boolean amcEndClear; // 0x100
+		::MoleMole::Timeline::ZNetEffectPlayableAsset_AbilityScriptParm* abiltyData; // 0x100
+		::System::Boolean amcEndClear; // 0x108
 		::System::Byte _padding7[0x3];
-		::System::Int32 previewBeginFadeOutFrame; // 0x104
+		::System::Int32 previewBeginFadeOutFrame; // 0x10C
 
 		::System::Void _ctor()
 		{
@@ -182,9 +189,9 @@ namespace MoleMole::Timeline
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CONTROLLINGDIRECTORS_OFFSET))(this);
 		}
 
-		::System::Void set_controllingDirectors(::System::Boolean EGEGIMGMJHN)
+		::System::Void set_controllingDirectors(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CONTROLLINGDIRECTORS_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CONTROLLINGDIRECTORS_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Boolean get_controllingParticles()
@@ -192,9 +199,9 @@ namespace MoleMole::Timeline
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CONTROLLINGPARTICLES_OFFSET))(this);
 		}
 
-		::System::Void set_controllingParticles(::System::Boolean EGEGIMGMJHN)
+		::System::Void set_controllingParticles(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CONTROLLINGPARTICLES_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CONTROLLINGPARTICLES_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Void OnEnable()
@@ -212,9 +219,19 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::System::Void GatherProperties(::UnityEngine::Playables::PlayableDirector* GALAOBFOBFA, ::UnityEngine::Timeline::IPropertyCollector* BHNDKLNKKNK)
+		::System::Void GatherProperties(::UnityEngine::Playables::PlayableDirector* HDOJKFHBFPM, ::UnityEngine::Timeline::IPropertyCollector* KKIHHPPINGM)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::PlayableDirector*, ::UnityEngine::Timeline::IPropertyCollector*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GATHERPROPERTIES_OFFSET))(this, GALAOBFOBFA, BHNDKLNKKNK);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::PlayableDirector*, ::UnityEngine::Timeline::IPropertyCollector*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GATHERPROPERTIES_OFFSET))(this, HDOJKFHBFPM, KKIHHPPINGM);
+		}
+
+		::System::Boolean get_IsVOSeqContext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_ISVOSEQCONTEXT_OFFSET))(this);
+		}
+
+		::System::Void set_IsVOSeqContext(::System::Boolean HNKPIJBBEMN)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_ISVOSEQCONTEXT_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Boolean get_CanShowInTag()
@@ -222,224 +239,234 @@ namespace MoleMole::Timeline
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GET_CANSHOWINTAG_OFFSET))(this);
 		}
 
-		::System::Void set_CanShowInTag(::System::Boolean EGEGIMGMJHN)
+		::System::Void set_CanShowInTag(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CANSHOWINTAG_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_SET_CANSHOWINTAG_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, NJOAJLDJCCJ);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, GMMOMGHMCJI);
 		}
 
-		::System::Void GIGODNLKEPO(::System::Collections::Generic::IList_1<::UnityEngine::Playables::PlayableDirector*>* LIGJKJBKCNO, ::System::Collections::Generic::IList_1<::UnityEngine::ParticleSystem*>* AHJDAFMMALM)
+		::System::Collections::Generic::IList_1<::UnityEngine::ParticleSystem*>* KLMMHPCNNMM(::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IList_1<::UnityEngine::Playables::PlayableDirector*>*, ::System::Collections::Generic::IList_1<::UnityEngine::ParticleSystem*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GIGODNLKEPO_OFFSET))(this, LIGJKJBKCNO, AHJDAFMMALM);
+			return ((::System::Collections::Generic::IList_1<::UnityEngine::ParticleSystem*>*(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KLMMHPCNNMM_OFFSET))(this, GMMOMGHMCJI);
 		}
 
-		::DJAHFGLKCIJ* ACKBIEPOLOA()
+		static ::System::Void FOBCHDOKOBI(::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>* JMMNGMIOIGB, ::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* CPOAHLPMFDF, ::UnityEngine::Transform* GFFLLHHCKCB)
 		{
-			return ((::DJAHFGLKCIJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ACKBIEPOLOA_OFFSET))(this);
+			return ((::System::Void(*)(::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_FOBCHDOKOBI_OFFSET))(JMMNGMIOIGB, EEMMJIIDEIO, CPOAHLPMFDF, GFFLLHHCKCB);
 		}
 
-		::System::Boolean LIIJAPNNDGP()
+		::System::Void DJLJBPGNPNL()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LIIJAPNNDGP_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_DJLJBPGNPNL_OFFSET))(this);
 		}
 
-		::System::Boolean LJGAJCILAHG()
+		::System::Void OAJGHEJNILF(::UnityEngine::Playables::PlayableDirector* HDOJKFHBFPM, ::UnityEngine::Timeline::IPropertyCollector* KKIHHPPINGM)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LJGAJCILAHG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::PlayableDirector*, ::UnityEngine::Timeline::IPropertyCollector*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OAJGHEJNILF_OFFSET))(this, HDOJKFHBFPM, KKIHHPPINGM);
 		}
 
-		static ::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>* PICPMGFOIDL(::UnityEngine::GameObject* IAPKABMDJNF)
+		::System::Void NLFIJHJONKI(::UnityEngine::GameObject* KIMOCAHAKOB, ::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* CPOAHLPMFDF)
 		{
-			return ((::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>*(*)(::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PICPMGFOIDL_OFFSET))(IAPKABMDJNF);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_NLFIJHJONKI_OFFSET))(this, KIMOCAHAKOB, EEMMJIIDEIO, CPOAHLPMFDF);
 		}
 
-		::System::Boolean OKJCHFGIKBH()
+		::System::Void HEKHNPEKGDD(::UnityEngine::GameObject* KIMOCAHAKOB, ::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* CPOAHLPMFDF)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OKJCHFGIKBH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HEKHNPEKGDD_OFFSET))(this, KIMOCAHAKOB, EEMMJIIDEIO, CPOAHLPMFDF);
 		}
 
-		::System::Void ADDOLJJEPMP(::MoleMole::Config::AnimatorEventEffectEntry* NFFNEFLKPDG)
+		::System::Boolean MLMAMDPKGGP(::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEffectEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ADDOLJJEPMP_OFFSET))(this, NFFNEFLKPDG);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_MLMAMDPKGGP_OFFSET))(this, GMMOMGHMCJI);
 		}
 
-		::System::Void PLNLDJGKDPE(::DJAHFGLKCIJ* OEFMLHOPIAN)
+		::System::Int32 KDNOCFEJDBB()
 		{
-			return ((::System::Void(*)(::PVOID, ::DJAHFGLKCIJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PLNLDJGKDPE_OFFSET))(this, OEFMLHOPIAN);
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KDNOCFEJDBB_OFFSET))(this);
 		}
 
-		::UnityEngine::GameObject* BEMBIANKABF()
+		::System::Void POFMOMODJHF()
 		{
-			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_BEMBIANKABF_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_POFMOMODJHF_OFFSET))(this);
 		}
 
-		::System::Void HBJBDNMNHEO()
+		::UnityEngine::GameObject* IHDKHCOGEBD()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HBJBDNMNHEO_OFFSET))(this);
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IHDKHCOGEBD_OFFSET))(this);
 		}
 
-		static ::System::Void FJMKBFFAAHM(::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>* ACHKMJKCPFL, ::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* PCIPDLEGOJN, ::UnityEngine::Transform* GHNIMIANFBF)
+		::SimpleJSON::JSONNode* GDDGOJCGFMA(::NFAKMNHFDFN* CKCFJJJHGEC)
 		{
-			return ((::System::Void(*)(::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_FJMKBFFAAHM_OFFSET))(ACHKMJKCPFL, MHPNGBGGMMN, PCIPDLEGOJN, GHNIMIANFBF);
+			return ((::SimpleJSON::JSONNode*(*)(::PVOID, ::NFAKMNHFDFN*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GDDGOJCGFMA_OFFSET))(this, CKCFJJJHGEC);
 		}
 
-		::System::Void KMNMMFEJBDO(::UnityEngine::GameObject* MHHIBHLEKHO, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::ParticleSystem*>* AHJDAFMMALM, ::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* PCIPDLEGOJN)
+		::System::String* PJHPPKABKDG(::System::String*& PHJBFEMGDEP)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::ParticleSystem*>*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KMNMMFEJBDO_OFFSET))(this, MHHIBHLEKHO, AHJDAFMMALM, MHPNGBGGMMN, PCIPDLEGOJN);
+			return ((::System::String*(*)(::PVOID, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PJHPPKABKDG_OFFSET))(this, PHJBFEMGDEP);
 		}
 
-		::System::Boolean EGKKOFJEJOL(::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::System::Void PDECJHDHLBK()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EGKKOFJEJOL_OFFSET))(this, NJOAJLDJCCJ);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PDECJHDHLBK_OFFSET))(this);
 		}
 
-		::System::Void LAELEKEOJLG()
+		::System::Boolean LIAJKKNKAIP()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LAELEKEOJLG_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LIAJKKNKAIP_OFFSET))(this);
 		}
 
-		::System::Void HNFCMMFDOOO(::UnityEngine::GameObject* MHHIBHLEKHO, ::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* PCIPDLEGOJN)
+		::System::Void HOEOGHNLDDF(::UnityEngine::GameObject* KIMOCAHAKOB, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::ParticleSystem*>* NKJKGLFMEFO, ::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* CPOAHLPMFDF)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HNFCMMFDOOO_OFFSET))(this, MHHIBHLEKHO, MHPNGBGGMMN, PCIPDLEGOJN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::ParticleSystem*>*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HOEOGHNLDDF_OFFSET))(this, KIMOCAHAKOB, NKJKGLFMEFO, EEMMJIIDEIO, CPOAHLPMFDF);
 		}
 
-		::System::Void JDJCAOABOFO(::MoleMole::Config::AnimatorEventEffectEntry* NFFNEFLKPDG)
+		::System::Void PGGBOHJCECL()
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEffectEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_JDJCAOABOFO_OFFSET))(this, NFFNEFLKPDG);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PGGBOHJCECL_OFFSET))(this);
 		}
 
-		::MoleMole::Config::EffectAutoDynamicValue* LHOHAAAELGG()
+		static ::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>* NBBGEIGNGFL(::UnityEngine::GameObject* FLMBHOFPEPN)
 		{
-			return ((::MoleMole::Config::EffectAutoDynamicValue*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LHOHAAAELGG_OFFSET))(this);
+			return ((::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>*(*)(::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_NBBGEIGNGFL_OFFSET))(FLMBHOFPEPN);
 		}
 
-		::UnityEngine::AnimationClip* KBMIHDBLMAC(::UnityEngine::GameObject* NJOAJLDJCCJ)
+		static ::System::Void PCIOLEBCGAC(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::Playables::Playable GLNMAIKDJLI, ::UnityEngine::Playables::Playable BCHJBMHGNIM, ::System::Int32 KPKBGLKKGII)
 		{
-			return ((::UnityEngine::AnimationClip*(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KBMIHDBLMAC_OFFSET))(this, NJOAJLDJCCJ);
+			return ((::System::Void(*)(::UnityEngine::Playables::PlayableGraph, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::Playable, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PCIOLEBCGAC_OFFSET))(EEMMJIIDEIO, GLNMAIKDJLI, BCHJBMHGNIM, KPKBGLKKGII);
 		}
 
-		::SimpleJSON::JSONNode* IKFDJMFFIFF(::KAOHIFFJNFF* OMCEPIKBLPO)
+		static ::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>* LKODPLKABFP(::UnityEngine::GameObject* FLMBHOFPEPN)
 		{
-			return ((::SimpleJSON::JSONNode*(*)(::PVOID, ::KAOHIFFJNFF*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IKFDJMFFIFF_OFFSET))(this, OMCEPIKBLPO);
+			return ((::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>*(*)(::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LKODPLKABFP_OFFSET))(FLMBHOFPEPN);
 		}
 
-		static ::UnityEngine::Playables::Playable OAOBDCICAOI(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* EOCLCFNBBAP)
+		::NFAKMNHFDFN* LINPHKPHLCO(::EGLBKFEFBAH* NJGPCKMKKIO, ::System::Single HPILIAKKAAI)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OAOBDCICAOI_OFFSET))(MHPNGBGGMMN, EOCLCFNBBAP);
+			return ((::NFAKMNHFDFN*(*)(::PVOID, ::EGLBKFEFBAH*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LINPHKPHLCO_OFFSET))(this, NJGPCKMKKIO, HPILIAKKAAI);
 		}
 
-		::System::Void HCJPCDIHDBK()
+		::System::Void IFDBPPLMHEE(::MoleMole::Config::AnimatorEventEffectEntry* MGGDCJKMBEP)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HCJPCDIHDBK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEffectEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IFDBPPLMHEE_OFFSET))(this, MGGDCJKMBEP);
 		}
 
-		::System::Void HBECPDGHJKN(::UnityEngine::GameObject* MHHIBHLEKHO, ::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* PCIPDLEGOJN)
+		::SimpleJSON::JSONNode* JFPIHNKAIFA(::EGLBKFEFBAH* NJGPCKMKKIO)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HBECPDGHJKN_OFFSET))(this, MHHIBHLEKHO, MHPNGBGGMMN, PCIPDLEGOJN);
+			return ((::SimpleJSON::JSONNode*(*)(::PVOID, ::EGLBKFEFBAH*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_JFPIHNKAIFA_OFFSET))(this, NJGPCKMKKIO);
 		}
 
-		::System::Void AMLLPABJJEC(::UnityEngine::GameObject* MHHIBHLEKHO, ::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* PCIPDLEGOJN)
+		::System::Void JEEGLECMCKM(::System::Collections::Generic::IEnumerable_1<::UnityEngine::Playables::PlayableDirector*>* BHIEEODEDHM, ::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* CPOAHLPMFDF, ::System::Boolean NABMHGLBHGP)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_AMLLPABJJEC_OFFSET))(this, MHHIBHLEKHO, MHPNGBGGMMN, PCIPDLEGOJN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::Playables::PlayableDirector*>*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_JEEGLECMCKM_OFFSET))(this, BHIEEODEDHM, EEMMJIIDEIO, CPOAHLPMFDF, NABMHGLBHGP);
 		}
 
-		::System::Void GCECOHPFALI()
+		::System::Void OLDKLLLPAJF(::UnityEngine::GameObject* KIMOCAHAKOB, ::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* CPOAHLPMFDF)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_GCECOHPFALI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OLDKLLLPAJF_OFFSET))(this, KIMOCAHAKOB, EEMMJIIDEIO, CPOAHLPMFDF);
 		}
 
-		::SimpleJSON::JSONNode* DGBFKIKKFLD(::DJAHFGLKCIJ* OEFMLHOPIAN)
+		static ::System::Void ECGIIHNLKMI(::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>* JMMNGMIOIGB, ::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* CPOAHLPMFDF)
 		{
-			return ((::SimpleJSON::JSONNode*(*)(::PVOID, ::DJAHFGLKCIJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_DGBFKIKKFLD_OFFSET))(this, OEFMLHOPIAN);
+			return ((::System::Void(*)(::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ECGIIHNLKMI_OFFSET))(JMMNGMIOIGB, EEMMJIIDEIO, CPOAHLPMFDF);
 		}
 
-		::System::Boolean AAHEFLCOINE()
+		static ::UnityEngine::Playables::Playable AFJBNOHPNHM(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* OGFGEFLBPNE)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_AAHEFLCOINE_OFFSET))(this);
+			return ((::UnityEngine::Playables::Playable(*)(::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_AFJBNOHPNHM_OFFSET))(EEMMJIIDEIO, OGFGEFLBPNE);
 		}
 
-		::System::Void OJAFBPCEOMM(::MoleMole::Config::AnimatorEventEffectEntry* NFFNEFLKPDG)
+		::MoleMole::Config::EffectAutoDynamicValue* DLIOILJAJPI()
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEffectEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OJAFBPCEOMM_OFFSET))(this, NFFNEFLKPDG);
+			return ((::MoleMole::Config::EffectAutoDynamicValue*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_DLIOILJAJPI_OFFSET))(this);
 		}
 
-		::System::Void IAAOMBHMDHP(::System::Collections::Generic::IEnumerable_1<::UnityEngine::Playables::PlayableDirector*>* LIGJKJBKCNO, ::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* PCIPDLEGOJN, ::System::Boolean OMHMAGDHHBA)
+		::UnityEngine::AnimationClip* FFGHNNHJDAA(::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::Playables::PlayableDirector*>*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IAAOMBHMDHP_OFFSET))(this, LIGJKJBKCNO, MHPNGBGGMMN, PCIPDLEGOJN, OMHMAGDHHBA);
+			return ((::UnityEngine::AnimationClip*(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_FFGHNNHJDAA_OFFSET))(this, GMMOMGHMCJI);
 		}
 
-		static ::System::Void LMDFMJDJHDM(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::Playables::Playable FMMONKDPKFN, ::UnityEngine::Playables::Playable HKOFGPMIFHB, ::System::Int32 EAECOJGEGFP)
+		::System::String* KCBCDDJHBFM(::System::Single HPILIAKKAAI)
 		{
-			return ((::System::Void(*)(::UnityEngine::Playables::PlayableGraph, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::Playable, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LMDFMJDJHDM_OFFSET))(MHPNGBGGMMN, FMMONKDPKFN, HKOFGPMIFHB, EAECOJGEGFP);
+			return ((::System::String*(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KCBCDDJHBFM_OFFSET))(this, HPILIAKKAAI);
 		}
 
-		::System::Void MCFGPGCJMLB(::MoleMole::Config::AnimatorEventEffectEntry* NFFNEFLKPDG)
+		::System::Void AGKHACDGDKN(::System::Collections::Generic::IList_1<::UnityEngine::Playables::PlayableDirector*>* BHIEEODEDHM, ::System::Collections::Generic::IList_1<::UnityEngine::ParticleSystem*>* NKJKGLFMEFO)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEffectEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_MCFGPGCJMLB_OFFSET))(this, NFFNEFLKPDG);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IList_1<::UnityEngine::Playables::PlayableDirector*>*, ::System::Collections::Generic::IList_1<::UnityEngine::ParticleSystem*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_AGKHACDGDKN_OFFSET))(this, BHIEEODEDHM, NKJKGLFMEFO);
 		}
 
-		static ::System::Void DFEPDCMILFB(::UnityEngine::Transform* IMLLDOHDCNC, ::System::Collections::Generic::ICollection_1<::UnityEngine::ParticleSystem*>* NIGDMPCPILP)
+		::System::Boolean EFMCPGCHMDO()
 		{
-			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Collections::Generic::ICollection_1<::UnityEngine::ParticleSystem*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_DFEPDCMILFB_OFFSET))(IMLLDOHDCNC, NIGDMPCPILP);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFMCPGCHMDO_OFFSET))(this);
 		}
 
-		::System::Void PCLHNPCKJOP(::MoleMole::Config::AnimatorEventEffectEntry* NFFNEFLKPDG)
+		::System::Boolean APNOPDLLKKA()
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEffectEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PCLHNPCKJOP_OFFSET))(this, NFFNEFLKPDG);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_APNOPDLLKKA_OFFSET))(this);
 		}
 
-		static ::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>* MEEGKBDFKDO(::UnityEngine::GameObject* IAPKABMDJNF)
+		::System::Void IHMPACJMDFN(::MoleMole::Config::AnimatorEventEffectEntry* MGGDCJKMBEP)
 		{
-			return ((::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>*(*)(::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_MEEGKBDFKDO_OFFSET))(IAPKABMDJNF);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEffectEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IHMPACJMDFN_OFFSET))(this, MGGDCJKMBEP);
 		}
 
-		::System::Void NPOIGPKBKNM()
+		::System::Boolean OBFDKACBBGA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_NPOIGPKBKNM_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OBFDKACBBGA_OFFSET))(this);
 		}
 
-		::System::Void BMJCOHANHJP(::UnityEngine::Playables::PlayableDirector* GALAOBFOBFA, ::UnityEngine::Timeline::IPropertyCollector* BHNDKLNKKNK)
+		::System::Void JKMGLEBPMON(::MoleMole::Config::AnimatorEventEffectEntry* MGGDCJKMBEP)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::PlayableDirector*, ::UnityEngine::Timeline::IPropertyCollector*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_BMJCOHANHJP_OFFSET))(this, GALAOBFOBFA, BHNDKLNKKNK);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEffectEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_JKMGLEBPMON_OFFSET))(this, MGGDCJKMBEP);
 		}
 
-		static ::System::Void ANNGMPCAOFH(::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>* ACHKMJKCPFL, ::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* PCIPDLEGOJN)
+		::System::Void LBPJHFBJAFF(::EGLBKFEFBAH* NJGPCKMKKIO)
 		{
-			return ((::System::Void(*)(::System::Collections::Generic::IEnumerable_1<::UnityEngine::MonoBehaviour*>*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ANNGMPCAOFH_OFFSET))(ACHKMJKCPFL, MHPNGBGGMMN, PCIPDLEGOJN);
+			return ((::System::Void(*)(::PVOID, ::EGLBKFEFBAH*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_LBPJHFBJAFF_OFFSET))(this, NJGPCKMKKIO);
 		}
 
-		::System::Void PCBPPFKBLEB(::UnityEngine::GameObject* IAPKABMDJNF, ::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* PCIPDLEGOJN)
+		::System::Void HNMPCBELOEO(::UnityEngine::GameObject* FLMBHOFPEPN, ::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* CPOAHLPMFDF)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PCBPPFKBLEB_OFFSET))(this, IAPKABMDJNF, MHPNGBGGMMN, PCIPDLEGOJN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HNMPCBELOEO_OFFSET))(this, FLMBHOFPEPN, EEMMJIIDEIO, CPOAHLPMFDF);
 		}
 
-		::System::String* EFECJKOFFOD(::System::Single CIIPCCLOHLH)
+		static ::System::Void KLMMHPCNNMM_1(::UnityEngine::Transform* FMFNCMCILOL, ::System::Collections::Generic::ICollection_1<::UnityEngine::ParticleSystem*>* IHJDANHEKHA)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFECJKOFFOD_OFFSET))(this, CIIPCCLOHLH);
+			return ((::System::Void(*)(::UnityEngine::Transform*, ::System::Collections::Generic::ICollection_1<::UnityEngine::ParticleSystem*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_KLMMHPCNNMM_1_OFFSET))(FMFNCMCILOL, IHJDANHEKHA);
 		}
 
-		::KAOHIFFJNFF* EIJGBLAJLPG(::DJAHFGLKCIJ* OEFMLHOPIAN, ::System::Single CIIPCCLOHLH)
+		static ::UnityEngine::Playables::Playable AFJBNOHPNHM_1(::UnityEngine::Playables::Playable BCHJBMHGNIM, ::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* OGFGEFLBPNE)
 		{
-			return ((::KAOHIFFJNFF*(*)(::PVOID, ::DJAHFGLKCIJ*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EIJGBLAJLPG_OFFSET))(this, OEFMLHOPIAN, CIIPCCLOHLH);
+			return ((::UnityEngine::Playables::Playable(*)(::UnityEngine::Playables::Playable, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_AFJBNOHPNHM_1_OFFSET))(BCHJBMHGNIM, EEMMJIIDEIO, OGFGEFLBPNE);
 		}
 
-		::System::String* PFNGHCBHCFI(::System::String*& CIOAFOKNMJC)
+		::System::Void PELDPBCFPEJ(::MoleMole::Config::AnimatorEventEffectEntry* MGGDCJKMBEP)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PFNGHCBHCFI_OFFSET))(this, CIOAFOKNMJC);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEffectEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_PELDPBCFPEJ_OFFSET))(this, MGGDCJKMBEP);
 		}
 
-		::System::Collections::Generic::IList_1<::UnityEngine::ParticleSystem*>* DFEPDCMILFB_1(::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::System::Boolean HDKCAAOBPEF()
 		{
-			return ((::System::Collections::Generic::IList_1<::UnityEngine::ParticleSystem*>*(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_DFEPDCMILFB_1_OFFSET))(this, NJOAJLDJCCJ);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_HDKCAAOBPEF_OFFSET))(this);
 		}
 
-		static ::UnityEngine::Playables::Playable OAOBDCICAOI_1(::UnityEngine::Playables::Playable HKOFGPMIFHB, ::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>* EOCLCFNBBAP)
+		::System::Void ODNLMDFLHGB(::MoleMole::Config::AnimatorEventEffectEntry* MGGDCJKMBEP)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::UnityEngine::Playables::Playable, ::UnityEngine::Playables::PlayableGraph, ::System::Collections::Generic::List_1<::UnityEngine::Playables::Playable>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_OAOBDCICAOI_1_OFFSET))(HKOFGPMIFHB, MHPNGBGGMMN, EOCLCFNBBAP);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEffectEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_ODNLMDFLHGB_OFFSET))(this, MGGDCJKMBEP);
+		}
+
+		::EGLBKFEFBAH* CFAADJODIFC()
+		{
+			return ((::EGLBKFEFBAH*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_CFAADJODIFC_OFFSET))(this);
+		}
+
+		::System::Void CNBNHPKENEF()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_CNBNHPKENEF_OFFSET))(this);
 		}
 	};
 }

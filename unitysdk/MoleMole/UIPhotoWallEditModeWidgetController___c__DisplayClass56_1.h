@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_UIPHOTOWALLEDITMODEWIDGETCONTROLLER___C__DISPLAYCLASS56_1__CTOR_OFFSET UNITYSDK_OFFSET(0x14CB37D0)
-#define MOLEMOLE_UIPHOTOWALLEDITMODEWIDGETCONTROLLER___C__DISPLAYCLASS56_1__ONSELECTCHILD_B__0_OFFSET UNITYSDK_OFFSET(0x14CB37E0)
+#define MOLEMOLE_UIPHOTOWALLEDITMODEWIDGETCONTROLLER___C__DISPLAYCLASS56_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1580AB80)
+#define MOLEMOLE_UIPHOTOWALLEDITMODEWIDGETCONTROLLER___C__DISPLAYCLASS56_1__ONSELECTCHILD_B__0_OFFSET UNITYSDK_OFFSET(0x1580AB90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPhotoWallEditModeWidgetController___c__DisplayClass56_1_TypeDefinitionIndex = 54002;
+	inline static constexpr unsigned int UIPhotoWallEditModeWidgetController___c__DisplayClass56_1_TypeDefinitionIndex = 50295;
 
 	template <typename T>
 	class UIPhotoWallEditModeWidgetController___c__DisplayClass56_1 : public ::System::Object

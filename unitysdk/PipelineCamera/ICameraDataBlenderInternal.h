@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int ICameraDataBlenderInternal_TypeDefinitionIndex = 36245;
+	inline static constexpr unsigned int ICameraDataBlenderInternal_TypeDefinitionIndex = 37162;
 
 	class ICameraDataBlenderInternal
 	{

@@ -4,48 +4,48 @@
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 
-class NBCBDFCMEAK;
+class EAHBOIEFBHA;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_WWISESWITCHTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x1A0B9190)
-#define MOLEMOLE_TIMELINE_WWISESWITCHTRACK_DFBHNIGIMPO_OFFSET UNITYSDK_OFFSET(0x1A0B9560)
-#define MOLEMOLE_TIMELINE_WWISESWITCHTRACK_JGJPMNIKFEB_OFFSET UNITYSDK_OFFSET(0x1A0B93A0)
-#define MOLEMOLE_TIMELINE_WWISESWITCHTRACK_LGAGFNHGIGH_OFFSET UNITYSDK_OFFSET(0x1A0B9750)
-#define MOLEMOLE_TIMELINE_WWISESWITCHTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0B92F0)
+#define MOLEMOLE_TIMELINE_WWISESWITCHTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x1C5075B0)
+#define MOLEMOLE_TIMELINE_WWISESWITCHTRACK_DJMDFKBAEPA_OFFSET UNITYSDK_OFFSET(0x1C507970)
+#define MOLEMOLE_TIMELINE_WWISESWITCHTRACK_IMCKPDEGIGJ_OFFSET UNITYSDK_OFFSET(0x1C507B60)
+#define MOLEMOLE_TIMELINE_WWISESWITCHTRACK_NJJAOAHFNJG_OFFSET UNITYSDK_OFFSET(0x1C5077C0)
+#define MOLEMOLE_TIMELINE_WWISESWITCHTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1C507710)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int WwiseSwitchTrack_TypeDefinitionIndex = 57226;
+	inline static constexpr unsigned int WwiseSwitchTrack_TypeDefinitionIndex = 40853;
 
 	class WwiseSwitchTrack : public ::UnityEngine::Timeline::TrackAsset
 	{
 	public:
-		::System::Collections::Generic::List_1<::NBCBDFCMEAK*>* paramList; // 0xB0
+		::System::Collections::Generic::List_1<::EAHBOIEFBHA*>* paramList; // 0xB0
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESWITCHTRACK__CTOR_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreateTrackMixer(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* NJOAJLDJCCJ, ::System::Int32 BMHCCJPEFPI)
+		::UnityEngine::Playables::Playable CreateTrackMixer(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* GMMOMGHMCJI, ::System::Int32 KBPFFPAINDC)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESWITCHTRACK_CREATETRACKMIXER_OFFSET))(this, MHPNGBGGMMN, NJOAJLDJCCJ, BMHCCJPEFPI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESWITCHTRACK_CREATETRACKMIXER_OFFSET))(this, EEMMJIIDEIO, GMMOMGHMCJI, KBPFFPAINDC);
 		}
 
-		::System::Void JGJPMNIKFEB()
+		::System::Void NJJAOAHFNJG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESWITCHTRACK_JGJPMNIKFEB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESWITCHTRACK_NJJAOAHFNJG_OFFSET))(this);
 		}
 
-		::System::Void DFBHNIGIMPO()
+		::System::Void DJMDFKBAEPA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESWITCHTRACK_DFBHNIGIMPO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESWITCHTRACK_DJMDFKBAEPA_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable LGAGFNHGIGH(::UnityEngine::Playables::PlayableGraph MIALFKCCCPI, ::UnityEngine::GameObject* KMGKAIDEIBA, ::System::Int32 FDHMCIFPNCK)
+		::UnityEngine::Playables::Playable IMCKPDEGIGJ(::UnityEngine::Playables::PlayableGraph JHCNJMPAMGC, ::UnityEngine::GameObject* HKHKMBJKEBI, ::System::Int32 JCDFFNBNOJL)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESWITCHTRACK_LGAGFNHGIGH_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA, FDHMCIFPNCK);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISESWITCHTRACK_IMCKPDEGIGJ_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
 		}
 	};
 }

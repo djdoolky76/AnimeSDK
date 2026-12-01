@@ -1,22 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnrealTypes/TStrongObjectHandle_1.h"
 #include "unitysdk/UnrealTypes/TObjectHandle_1.h"
 
 namespace UnrealTypes { class ScriptStruct; }
 
-#define UNREALTYPES_FINSTANCEDSTRUCTCONTAINER_FITEM_GET_ENDOFFSET_OFFSET UNITYSDK_OFFSET(0x8ED290)
-#define UNREALTYPES_FINSTANCEDSTRUCTCONTAINER_FITEM_GET_MINALIGNMENT_OFFSET UNITYSDK_OFFSET(0x8ED180)
-#define UNREALTYPES_FINSTANCEDSTRUCTCONTAINER_FITEM_GET_STRUCTURESIZE_OFFSET UNITYSDK_OFFSET(0x8ED050)
-#define UNREALTYPES_FINSTANCEDSTRUCTCONTAINER_FITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x2E4140)
+#define UNREALTYPES_FINSTANCEDSTRUCTCONTAINER_FITEM_GET_ENDOFFSET_OFFSET UNITYSDK_OFFSET(0x9690F0)
+#define UNREALTYPES_FINSTANCEDSTRUCTCONTAINER_FITEM_GET_MINALIGNMENT_OFFSET UNITYSDK_OFFSET(0x9690A0)
+#define UNREALTYPES_FINSTANCEDSTRUCTCONTAINER_FITEM_GET_STRUCTURESIZE_OFFSET UNITYSDK_OFFSET(0x969040)
+#define UNREALTYPES_FINSTANCEDSTRUCTCONTAINER_FITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x969150)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int FInstancedStructContainer_FItem_TypeDefinitionIndex = 27832;
+	inline static constexpr unsigned int FInstancedStructContainer_FItem_TypeDefinitionIndex = 28728;
 
 	struct alignas(8) FInstancedStructContainer_FItem
 	{
-		::UnrealTypes::TObjectHandle_1<::UnrealTypes::ScriptStruct*> ScriptStruct; // 0x10
+		::UnrealTypes::TStrongObjectHandle_1<::UnrealTypes::ScriptStruct*> ScriptStruct; // 0x10
 		::System::Int32 Offset; // 0x14
 
 		::System::Void _ctor(::UnrealTypes::TObjectHandle_1<::UnrealTypes::ScriptStruct*> scriptStruct, ::System::Int32 offset)

@@ -4,7 +4,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int MatPropertySetting_TypeDefinitionIndex = 63387;
+	inline static constexpr unsigned int MatPropertySetting_TypeDefinitionIndex = 49101;
 
 	struct alignas(4) MatPropertySetting
 	{

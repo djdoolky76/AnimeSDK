@@ -6,16 +6,16 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_HMFCFBCMFAK_OFFSET UNITYSDK_OFFSET(0x162FBD10)
-#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_MOONNIIOGKP_OFFSET UNITYSDK_OFFSET(0x162FBD20)
-#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0x162FBA80)
-#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_ONGRAPHSTART_OFFSET UNITYSDK_OFFSET(0x162FBA30)
-#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_OOAHGAEBCJH_OFFSET UNITYSDK_OFFSET(0x162FBB10)
-#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x162FBD00)
+#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_IPCNMJJCGIP_OFFSET UNITYSDK_OFFSET(0x1B5BCD10)
+#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_KOMCOGDOCMB_OFFSET UNITYSDK_OFFSET(0x1B5BCF20)
+#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0x1B5BCC80)
+#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_ONGRAPHSTART_OFFSET UNITYSDK_OFFSET(0x1B5BCC30)
+#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_PILAHAEGEGF_OFFSET UNITYSDK_OFFSET(0x1B5BCF10)
+#define MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5BCF00)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int WwiseMusicBehaviour_TypeDefinitionIndex = 40211;
+	inline static constexpr unsigned int WwiseMusicBehaviour_TypeDefinitionIndex = 54626;
 
 	class WwiseMusicBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{
@@ -27,29 +27,29 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnGraphStart(::UnityEngine::Playables::Playable HKOFGPMIFHB)
+		::System::Void OnGraphStart(::UnityEngine::Playables::Playable BCHJBMHGNIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_ONGRAPHSTART_OFFSET))(this, HKOFGPMIFHB);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_ONGRAPHSTART_OFFSET))(this, BCHJBMHGNIM);
 		}
 
-		::System::Void OnBehaviourPlay(::UnityEngine::Playables::Playable HKOFGPMIFHB, ::UnityEngine::Playables::FrameData HMMMOCJAEOA)
+		::System::Void OnBehaviourPlay(::UnityEngine::Playables::Playable BCHJBMHGNIM, ::UnityEngine::Playables::FrameData FCHGCOHPANN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET))(this, HKOFGPMIFHB, HMMMOCJAEOA);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET))(this, BCHJBMHGNIM, FCHGCOHPANN);
 		}
 
-		::System::Void HMFCFBCMFAK(::UnityEngine::Playables::Playable MIALFKCCCPI, ::UnityEngine::Playables::FrameData KMGKAIDEIBA)
+		::System::Void IPCNMJJCGIP()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_HMFCFBCMFAK_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_IPCNMJJCGIP_OFFSET))(this);
 		}
 
-		::System::Void OOAHGAEBCJH()
+		::System::Void PILAHAEGEGF(::UnityEngine::Playables::Playable JHCNJMPAMGC, ::UnityEngine::Playables::FrameData HKHKMBJKEBI)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_OOAHGAEBCJH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_PILAHAEGEGF_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 
-		::System::Void MOONNIIOGKP(::UnityEngine::Playables::Playable MIALFKCCCPI)
+		::System::Void KOMCOGDOCMB(::UnityEngine::Playables::Playable JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_MOONNIIOGKP_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICBEHAVIOUR_KOMCOGDOCMB_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

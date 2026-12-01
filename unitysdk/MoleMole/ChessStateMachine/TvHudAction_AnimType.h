@@ -3,7 +3,7 @@
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int TvHudAction_AnimType_TypeDefinitionIndex = 61241;
+	inline static constexpr unsigned int TvHudAction_AnimType_TypeDefinitionIndex = 90492;
 
 	enum class TvHudAction_AnimType : ::System::Int32
 	{

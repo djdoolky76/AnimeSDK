@@ -6,12 +6,12 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_ACCESSOR_WEATHERVOXELDATA_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x6EE050)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_ACCESSOR_WEATHERVOXELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x6EE0A0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_ACCESSOR_WEATHERVOXELDATA_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x8827E0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_ACCESSOR_WEATHERVOXELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x882830)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoTerrainZoneVoxel_Accessor_WeatherVoxelData_TypeDefinitionIndex = 75243;
+	inline static constexpr unsigned int MonoTerrainZoneVoxel_Accessor_WeatherVoxelData_TypeDefinitionIndex = 74853;
 
 	struct alignas(8) MonoTerrainZoneVoxel_Accessor_WeatherVoxelData
 	{
@@ -20,9 +20,9 @@ namespace MoleMole
 		::System::String* weatherPrefabPath; // 0x18
 		::UnityEngine::GameObject* weatherObject; // 0x20
 
-		::System::Void _ctor(::System::String* CJBJONJDOLI, ::MoleMole::Config::WeatherType ALPANKAJAGK)
+		::System::Void _ctor(::System::String* PNMFOKAHPHG, ::MoleMole::Config::WeatherType PKFFCPMDIIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::MoleMole::Config::WeatherType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_ACCESSOR_WEATHERVOXELDATA__CTOR_OFFSET))(this, CJBJONJDOLI, ALPANKAJAGK);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::MoleMole::Config::WeatherType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_ACCESSOR_WEATHERVOXELDATA__CTOR_OFFSET))(this, PNMFOKAHPHG, PKFFCPMDIIM);
 		}
 
 		::System::Boolean get_IsValid()

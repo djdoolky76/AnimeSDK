@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OCTREE_MATHEXTENSIONS_CLAMP_OFFSET UNITYSDK_OFFSET(0x172EC190)
+#define OCTREE_MATHEXTENSIONS_CLAMP_OFFSET UNITYSDK_OFFSET(0x116DBC90)
 
 namespace Octree
 {
-	inline static constexpr unsigned int MathExtensions_TypeDefinitionIndex = 66971;
+	inline static constexpr unsigned int MathExtensions_TypeDefinitionIndex = 51274;
 
 	class MathExtensions : public ::System::Object
 	{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Experimental::Rendering::Universal::LibTessDotNet
 {
-	inline static constexpr unsigned int Dict_1_LessOrEqual_TypeDefinitionIndex = 26766;
+	inline static constexpr unsigned int Dict_1_LessOrEqual_TypeDefinitionIndex = 27867;
 
 	template <typename T>
 	class Dict_1_LessOrEqual : public ::System::MulticastDelegate

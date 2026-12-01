@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvySplineSegment_Extension_TypeDefinitionIndex = 37589;
+	inline static constexpr unsigned int CurvySplineSegment_Extension_TypeDefinitionIndex = 38512;
 
 	class CurvySplineSegment_Extension : public ::System::Object
 	{

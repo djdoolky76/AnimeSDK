@@ -5,12 +5,12 @@
 
 namespace FluffyUnderware::Curvy::Generator::Modules { class CreateMesh; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_CREATEMESH___C__DISPLAYCLASS123_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD35340)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_CREATEMESH___C__DISPLAYCLASS123_0__UPDATECOLLIDERS_B__0_OFFSET UNITYSDK_OFFSET(0x1FD35350)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_CREATEMESH___C__DISPLAYCLASS123_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2145EC10)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_CREATEMESH___C__DISPLAYCLASS123_0__UPDATECOLLIDERS_B__0_OFFSET UNITYSDK_OFFSET(0x2145EC20)
 
 namespace FluffyUnderware::Curvy::Generator::Modules
 {
-	inline static constexpr unsigned int CreateMesh___c__DisplayClass123_0_TypeDefinitionIndex = 37663;
+	inline static constexpr unsigned int CreateMesh___c__DisplayClass123_0_TypeDefinitionIndex = 38456;
 
 	class CreateMesh___c__DisplayClass123_0 : public ::System::Object
 	{

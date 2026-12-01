@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoLevelResultPageConfig_DelayType_TypeDefinitionIndex = 76913;
+	inline static constexpr unsigned int MonoLevelResultPageConfig_DelayType_TypeDefinitionIndex = 73964;
 
 	enum class MonoLevelResultPageConfig_DelayType : ::System::Int32
 	{

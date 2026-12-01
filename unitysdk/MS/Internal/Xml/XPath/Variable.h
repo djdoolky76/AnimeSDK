@@ -6,9 +6,9 @@
 
 namespace System { class String; }
 
-#define MS_INTERNAL_XML_XPATH_VARIABLE_GET_RETURNTYPE_OFFSET UNITYSDK_OFFSET(0x1DFC9560)
-#define MS_INTERNAL_XML_XPATH_VARIABLE_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x1DFC9550)
-#define MS_INTERNAL_XML_XPATH_VARIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DFC9540)
+#define MS_INTERNAL_XML_XPATH_VARIABLE_GET_RETURNTYPE_OFFSET UNITYSDK_OFFSET(0x1F5B5630)
+#define MS_INTERNAL_XML_XPATH_VARIABLE_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x1F5B5620)
+#define MS_INTERNAL_XML_XPATH_VARIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5B5610)
 
 namespace MS::Internal::Xml::XPath
 {
@@ -17,8 +17,8 @@ namespace MS::Internal::Xml::XPath
 	class Variable : public ::MS::Internal::Xml::XPath::AstNode
 	{
 	public:
-		::System::String* prefix; // 0x10
-		::System::String* localname; // 0x18
+		::System::String* localname; // 0x10
+		::System::String* prefix; // 0x18
 
 		::System::Void _ctor(::System::String* name, ::System::String* prefix)
 		{

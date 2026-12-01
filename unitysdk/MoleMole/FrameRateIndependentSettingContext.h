@@ -5,19 +5,19 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FRAMERATEINDEPENDENTSETTINGCONTEXT_ISSHOWONUIINNER_OFFSET UNITYSDK_OFFSET(0x162C7D20)
-#define MOLEMOLE_FRAMERATEINDEPENDENTSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x162C80B0)
-#define MOLEMOLE_FRAMERATEINDEPENDENTSETTINGCONTEXT___BASE_ISSHOWONUIINNER_OFFSET UNITYSDK_OFFSET(0x162C80D0)
+#define MOLEMOLE_FRAMERATEINDEPENDENTSETTINGCONTEXT_ISSHOWONUIINNER_OFFSET UNITYSDK_OFFSET(0x19540740)
+#define MOLEMOLE_FRAMERATEINDEPENDENTSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19540AD0)
+#define MOLEMOLE_FRAMERATEINDEPENDENTSETTINGCONTEXT___BASE_ISSHOWONUIINNER_OFFSET UNITYSDK_OFFSET(0x19540AF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FrameRateIndependentSettingContext_TypeDefinitionIndex = 71355;
+	inline static constexpr unsigned int FrameRateIndependentSettingContext_TypeDefinitionIndex = 64935;
 
 	class FrameRateIndependentSettingContext : public ::MoleMole::SystemSettingContextBase
 	{
 	public:
-		::System::String* QualityKey; // 0x28
-		::System::Collections::Generic::List_1<::System::String*>* ShowOnUIQualityKeyList; // 0x30
+		::System::Collections::Generic::List_1<::System::String*>* ShowOnUIQualityKeyList; // 0x28
+		::System::String* QualityKey; // 0x30
 		::System::Int32 FrameRate; // 0x38
 
 		::System::Void _ctor()

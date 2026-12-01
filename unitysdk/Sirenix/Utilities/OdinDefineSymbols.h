@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SIRENIX_UTILITIES_ODINDEFINESYMBOLS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F65F4E0)
+#define SIRENIX_UTILITIES_ODINDEFINESYMBOLS__CTOR_OFFSET UNITYSDK_OFFSET(0x20D55B00)
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int OdinDefineSymbols_TypeDefinitionIndex = 6513;
+	inline static constexpr unsigned int OdinDefineSymbols_TypeDefinitionIndex = 6516;
 
 	class OdinDefineSymbols : public ::System::Object
 	{

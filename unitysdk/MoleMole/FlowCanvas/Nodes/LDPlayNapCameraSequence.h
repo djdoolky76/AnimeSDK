@@ -12,32 +12,32 @@ namespace MoleMole::Utils { class INapCameraSequenceDataTableEntry; }
 namespace MoleMole::Utils { class NapCameraSequence; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE_DO_OFFSET UNITYSDK_OFFSET(0x12451ED0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x12451C70)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x12452700)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE__REGISTERPORTS_B__12_0_OFFSET UNITYSDK_OFFSET(0x12452740)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE__REGISTERPORTS_B__12_1_OFFSET UNITYSDK_OFFSET(0x12452FC0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE__REGISTERPORTS_B__12_2_OFFSET UNITYSDK_OFFSET(0x12452FD0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE_DO_OFFSET UNITYSDK_OFFSET(0x147C9F80)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x147C9D20)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x147CA7B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE__REGISTERPORTS_B__12_0_OFFSET UNITYSDK_OFFSET(0x147CA7F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE__REGISTERPORTS_B__12_1_OFFSET UNITYSDK_OFFSET(0x147CB070)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYNAPCAMERASEQUENCE__REGISTERPORTS_B__12_2_OFFSET UNITYSDK_OFFSET(0x147CB080)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDPlayNapCameraSequence_TypeDefinitionIndex = 59609;
+	inline static constexpr unsigned int LDPlayNapCameraSequence_TypeDefinitionIndex = 79043;
 
 	class LDPlayNapCameraSequence : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Single>* _playRate; // 0xA8
-		::FlowCanvas::FlowInput* _in; // 0xB0
-		::FlowCanvas::FlowOutput* _onFailed; // 0xB8
-		::FlowCanvas::ValueInput_1<::MoleMole::Utils::NapCameraSequence*>* _sequence; // 0xC0
+		::FlowCanvas::ValueInput_1<::System::String*>* _section; // 0xA8
+		::FlowCanvas::FlowOutput* _out; // 0xB0
+		::System::String* _failureMessage; // 0xB8
+		::FlowCanvas::FlowInput* _in; // 0xC0
 		::FlowCanvas::ValueInput_1<::MoleMole::Utils::INapCameraSequenceDataTableEntry*>* _config; // 0xC8
-		::FlowCanvas::ValueInput_1<::System::Single>* _timeOut; // 0xD0
-		::System::String* _failureMessage; // 0xD8
+		::FlowCanvas::FlowOutput* _onFailed; // 0xD0
+		::FlowCanvas::ValueInput_1<::MoleMole::Utils::NapCameraSequence*>* _sequence; // 0xD8
 		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* _instigator; // 0xE0
-		::MoleMole::FlowCanvas::Nodes::NapCameraSequenceHandle _handle; // 0xE8
-		::FlowCanvas::FlowOutput* _out; // 0xF8
-		::FlowCanvas::ValueInput_1<::System::String*>* _section; // 0x100
-		::FlowCanvas::FlowOutput* _onStop; // 0x108
+		::FlowCanvas::FlowOutput* _onStop; // 0xE8
+		::FlowCanvas::ValueInput_1<::System::Single>* _playRate; // 0xF0
+		::MoleMole::FlowCanvas::Nodes::NapCameraSequenceHandle _handle; // 0xF8
+		::FlowCanvas::ValueInput_1<::System::Single>* _timeOut; // 0x108
 
 		::System::Void _ctor()
 		{

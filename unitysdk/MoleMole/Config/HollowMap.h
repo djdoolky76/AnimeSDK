@@ -7,11 +7,11 @@ namespace MoleMole::Config { class HollowPosConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_HOLLOWMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1278F710)
+#define MOLEMOLE_CONFIG_HOLLOWMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1C14A300)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowMap_TypeDefinitionIndex = 38914;
+	inline static constexpr unsigned int HollowMap_TypeDefinitionIndex = 80957;
 
 	class HollowMap : public ::System::Object
 	{

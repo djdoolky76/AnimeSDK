@@ -5,34 +5,34 @@
 namespace System { class Action; }
 namespace System { template <typename T> class Func_1; }
 
-#define MOLEMOLE_UIBANGKOVHANDINPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A14EF40)
-#define MOLEMOLE_UIBANGKOVHANDINPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A14EF80)
-#define MOLEMOLE_UIBANGKOVHANDINPOPWINDOWCONTROLLER___C__ONCLICKADDWISHLISTBTN_B__14_1_OFFSET UNITYSDK_OFFSET(0x1A14EFA0)
-#define MOLEMOLE_UIBANGKOVHANDINPOPWINDOWCONTROLLER___C__ONCLICKADDWISHLISTBTN_B__14_3_OFFSET UNITYSDK_OFFSET(0x1A14EFB0)
-#define MOLEMOLE_UIBANGKOVHANDINPOPWINDOWCONTROLLER___C__OPENBANGKOVITEMINFOFROMWISHLISTICON_B__10_1_OFFSET UNITYSDK_OFFSET(0x1A14EF90)
+#define MOLEMOLE_UIBANGKOVHANDINPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A9DC350)
+#define MOLEMOLE_UIBANGKOVHANDINPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A9DC390)
+#define MOLEMOLE_UIBANGKOVHANDINPOPWINDOWCONTROLLER___C__ONCLICKADDWISHLISTBTN_B__14_1_OFFSET UNITYSDK_OFFSET(0x1A9DC3B0)
+#define MOLEMOLE_UIBANGKOVHANDINPOPWINDOWCONTROLLER___C__ONCLICKADDWISHLISTBTN_B__14_3_OFFSET UNITYSDK_OFFSET(0x1A9DC3C0)
+#define MOLEMOLE_UIBANGKOVHANDINPOPWINDOWCONTROLLER___C__OPENBANGKOVITEMINFOFROMWISHLISTICON_B__10_1_OFFSET UNITYSDK_OFFSET(0x1A9DC3A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangKovHandInPopWindowController___c_TypeDefinitionIndex = 58007;
+	inline static constexpr unsigned int UIBangKovHandInPopWindowController___c_TypeDefinitionIndex = 96289;
 
 	class UIBangKovHandInPopWindowController___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__14_1()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIBangKovHandInPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x48910);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIBangKovHandInPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x47130);
 		}
 		static ::System::Action** StaticGet___9__14_3()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIBangKovHandInPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x48918);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIBangKovHandInPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x47138);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIBangKovHandInPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x48920);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIBangKovHandInPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x47140);
 		}
 		static ::System::Func_1<::System::Boolean>** StaticGet___9__10_1()
 		{
-			return (::System::Func_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIBangKovHandInPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x48928);
+			return (::System::Func_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIBangKovHandInPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x47148);
 		}
 
 		static ::System::Void _cctor()

@@ -5,12 +5,12 @@
 
 namespace MoleMole { class ConfigBuddyAvatarShowSettings; }
 
-#define MOLEMOLE_CONFIGUIAVATARSHOWDATA___C__DISPLAYCLASS15_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1C703200)
-#define MOLEMOLE_CONFIGUIAVATARSHOWDATA___C__DISPLAYCLASS15_1__REBUILDUIBUDDYSHOWSETTINGDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1C703210)
+#define MOLEMOLE_CONFIGUIAVATARSHOWDATA___C__DISPLAYCLASS15_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA7A980)
+#define MOLEMOLE_CONFIGUIAVATARSHOWDATA___C__DISPLAYCLASS15_1__REBUILDUIBUDDYSHOWSETTINGDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1DA7A990)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIAvatarShowData___c__DisplayClass15_1_TypeDefinitionIndex = 75164;
+	inline static constexpr unsigned int ConfigUIAvatarShowData___c__DisplayClass15_1_TypeDefinitionIndex = 74765;
 
 	template <typename T>
 	class ConfigUIAvatarShowData___c__DisplayClass15_1 : public ::System::Object

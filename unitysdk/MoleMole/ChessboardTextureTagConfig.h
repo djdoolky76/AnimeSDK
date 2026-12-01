@@ -6,11 +6,11 @@ namespace Foundation::Unreal { class SerializableGameplayTagContainer; }
 namespace MoleMole { class TextureSheetTagEntry; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CHESSBOARDTEXTURETAGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xFA9D930)
+#define MOLEMOLE_CHESSBOARDTEXTURETAGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1258B780)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ChessboardTextureTagConfig_TypeDefinitionIndex = 63488;
+	inline static constexpr unsigned int ChessboardTextureTagConfig_TypeDefinitionIndex = 54724;
 
 	class ChessboardTextureTagConfig : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 #include "unitysdk/NPCCrowd/AI/TimePeriodTypeFlag.h"
 #include "unitysdk/NPCCrowd/AI/ConditionContext.h"
 
-#define NPCCROWD_AI_CROWDTIMECONDITION_CHECK_OFFSET UNITYSDK_OFFSET(0xE1B0D30)
-#define NPCCROWD_AI_CROWDTIMECONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0xE1B0D20)
+#define NPCCROWD_AI_CROWDTIMECONDITION_CHECK_OFFSET UNITYSDK_OFFSET(0xE555FE0)
+#define NPCCROWD_AI_CROWDTIMECONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0xE555FD0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int CrowdTimeCondition_TypeDefinitionIndex = 72096;
+	inline static constexpr unsigned int CrowdTimeCondition_TypeDefinitionIndex = 87384;
 
 	class CrowdTimeCondition : public ::NPCCrowd::AI::CrowdConditionBase
 	{

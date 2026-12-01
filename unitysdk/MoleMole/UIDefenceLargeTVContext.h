@@ -2,20 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIDEFENCELARGETVCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x184AA0E0)
+#define MOLEMOLE_UIDEFENCELARGETVCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A82A780)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDefenceLargeTVContext_TypeDefinitionIndex = 43549;
+	inline static constexpr unsigned int UIDefenceLargeTVContext_TypeDefinitionIndex = 71712;
 
 	class UIDefenceLargeTVContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Boolean ShowNumber; // 0x28
-		::System::Boolean isLeftJustify; // 0x29
-		::System::Boolean needFlush; // 0x2A
-		::System::Byte _padding0[0x1];
-		::System::Int32 initPercent; // 0x2C
+		::System::Int32 initPercent; // 0x28
+		::System::Boolean isLeftJustify; // 0x2C
+		::System::Boolean ShowNumber; // 0x2D
+		::System::Boolean needFlush; // 0x2E
 
 		::System::Void _ctor()
 		{

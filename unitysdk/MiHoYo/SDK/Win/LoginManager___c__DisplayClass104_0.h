@@ -9,20 +9,20 @@ namespace MiHoYo::SDK::Win { class LoginManager; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS104_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D869860)
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS104_0__REGISTERACCOUNT_B__0_OFFSET UNITYSDK_OFFSET(0x1D869870)
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS104_0__REGISTERACCOUNT_B__1_OFFSET UNITYSDK_OFFSET(0x1D869EC0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS104_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF32490)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS104_0__REGISTERACCOUNT_B__0_OFFSET UNITYSDK_OFFSET(0x1EF324A0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS104_0__REGISTERACCOUNT_B__1_OFFSET UNITYSDK_OFFSET(0x1EF32AF0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass104_0_TypeDefinitionIndex = 20757;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass104_0_TypeDefinitionIndex = 21351;
 
 	class LoginManager___c__DisplayClass104_0 : public ::System::Object
 	{
 	public:
-		::System::Action_2<::System::String*, ::System::Boolean>* customCallback; // 0x10
-		::MiHoYo::SDK::Web* web; // 0x18
-		::MiHoYo::SDK::Win::LoginManager* __4__this; // 0x20
+		::MiHoYo::SDK::Win::LoginManager* __4__this; // 0x10
+		::System::Action_2<::System::String*, ::System::Boolean>* customCallback; // 0x18
+		::MiHoYo::SDK::Web* web; // 0x20
 
 		::System::Void _ctor()
 		{

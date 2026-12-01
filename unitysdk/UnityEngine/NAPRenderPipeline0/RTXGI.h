@@ -17,187 +17,187 @@ namespace UnityEngine::NAPRenderPipeline0 { template <typename T> class ConsoleO
 namespace UnityEngine::NAPRenderPipeline0 { template <typename T> class ConsoleVariableT_1; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E64A7E0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GETCVARIDCHECKED_OFFSET UNITYSDK_OFFSET(0x1E649950)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GETDEFAULTRAYBUDGET_OFFSET UNITYSDK_OFFSET(0x1E64A600)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GETDEFAULTRESOLUTIONSCALE_OFFSET UNITYSDK_OFFSET(0x1E64A5E0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGIADDLOCALLIGHTMAXDIST_OFFSET UNITYSDK_OFFSET(0x1E649D80)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGIADDLOCALLIGHTMINDIST_OFFSET UNITYSDK_OFFSET(0x1E649CF0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGIBOOST_OFFSET UNITYSDK_OFFSET(0x1E649AB0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGIQUALITYPRESET_OFFSET UNITYSDK_OFFSET(0x1E649980)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGISKYDIFFUSESCALE_OFFSET UNITYSDK_OFFSET(0x1E649BD0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGISKYSPECULARSCALE_OFFSET UNITYSDK_OFFSET(0x1E649C60)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGISPECBOOST_OFFSET UNITYSDK_OFFSET(0x1E649B40)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_ISRTXBUFFERVALID_OFFSET UNITYSDK_OFFSET(0x1E64A7B0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_RELEASEOUTSCOPEGLOBALTEXTURES_OFFSET UNITYSDK_OFFSET(0x1E6541C0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_RESETTOPRESET_OFFSET UNITYSDK_OFFSET(0x1E64A620)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_RTXGIENABLED_OFFSET UNITYSDK_OFFSET(0x1E649E10)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_SET_RTXGIQUALITYPRESET_OFFSET UNITYSDK_OFFSET(0x1E649A10)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_TRIMRTXGIENABLEDSTATE_OFFSET UNITYSDK_OFFSET(0x1E64A1B0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_UPDATERTXGIENABLEDSTATE_OFFSET UNITYSDK_OFFSET(0x1E649F20)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E654330)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6542E0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1FD612C0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GETCVARIDCHECKED_OFFSET UNITYSDK_OFFSET(0x1FD60430)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GETDEFAULTRAYBUDGET_OFFSET UNITYSDK_OFFSET(0x1FD610E0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GETDEFAULTRESOLUTIONSCALE_OFFSET UNITYSDK_OFFSET(0x1FD610C0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGIADDLOCALLIGHTMAXDIST_OFFSET UNITYSDK_OFFSET(0x1FD60860)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGIADDLOCALLIGHTMINDIST_OFFSET UNITYSDK_OFFSET(0x1FD607D0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGIBOOST_OFFSET UNITYSDK_OFFSET(0x1FD60590)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGIQUALITYPRESET_OFFSET UNITYSDK_OFFSET(0x1FD60460)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGISKYDIFFUSESCALE_OFFSET UNITYSDK_OFFSET(0x1FD606B0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGISKYSPECULARSCALE_OFFSET UNITYSDK_OFFSET(0x1FD60740)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_GET_RTXGISPECBOOST_OFFSET UNITYSDK_OFFSET(0x1FD60620)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_ISRTXBUFFERVALID_OFFSET UNITYSDK_OFFSET(0x1FD61290)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_RELEASEOUTSCOPEGLOBALTEXTURES_OFFSET UNITYSDK_OFFSET(0x1FD6ACA0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_RESETTOPRESET_OFFSET UNITYSDK_OFFSET(0x1FD61100)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_RTXGIENABLED_OFFSET UNITYSDK_OFFSET(0x1FD608F0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_SET_RTXGIQUALITYPRESET_OFFSET UNITYSDK_OFFSET(0x1FD604F0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_TRIMRTXGIENABLEDSTATE_OFFSET UNITYSDK_OFFSET(0x1FD60C90)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI_UPDATERTXGIENABLEDSTATE_OFFSET UNITYSDK_OFFSET(0x1FD60A00)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD6AE10)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RTXGI__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD6ADC0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int RTXGI_TypeDefinitionIndex = 5802;
+	inline static constexpr unsigned int RTXGI_TypeDefinitionIndex = 5805;
 
 	class RTXGI : public ::UnityEngine::NAPRenderPipeline0::RTXRenderer
 	{
 	public:
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIResponseSpeed()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4F80);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIResolutionScale()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4F88);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGISplitSpecThreshold()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4F90);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>** StaticGet_RTXGIVisualizeMode()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4F98);
-		}
-		static ::UnityEngine::Material** StaticGet_rtxgiMat()
-		{
-			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FA0);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIApplyGIInPass()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FA8);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIDisableMultiBounce()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FB0);
-		}
 		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIRaySort()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FB8);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIMicroAO()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FC0);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4F80);
 		}
 		static ::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>** StaticGet_RTXGIMetallicLut()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FC8);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4F88);
 		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIDISSSReshade()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>** StaticGet_RTXGIVisualizeMode()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FD0);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIShadingTraceShadow()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FD8);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>** StaticGet_RTXGIMultiBounceAlbedoLut()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FE0);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIFloatBufferFormat()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FE8);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4F90);
 		}
 		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIAddLocallightDelta()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FF0);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIDISSSRT()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FF8);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4F98);
 		}
 		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIAddLocallightScale()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5000);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_EnableRTXGI()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5008);
-		}
-		static ::System::Collections::Generic::HashSet_1<::UnityEngine::Camera*>** StaticGet_s_RTXGIEnabledCameras()
-		{
-			return (::System::Collections::Generic::HashSet_1<::UnityEngine::Camera*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5010);
-		}
-		static ::System::Collections::Generic::List_1<::UnityEngine::Camera*>** StaticGet_s_RTXGIEnabledCamerasToRemove()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Camera*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5018);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>** StaticGet_RTXGIRoughnessLut()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5020);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIRayBudget()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5028);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIMultiBounceScale()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5030);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>** StaticGet_RTXGIHighQualityShader()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5038);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIGPUPageFault()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5040);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>** StaticGet_RTXGISubstepNum()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5048);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FA0);
 		}
 		static ::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>** StaticGet_RTXGILut()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5050);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FA8);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_EnableRTXGI()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FB0);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGISplitSpecThreshold()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FB8);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIRayBudget()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FC0);
 		}
 		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIGPUHang()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5058);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FC8);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>** StaticGet_RTXGIRoughnessLut()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FD0);
+		}
+		static ::System::Collections::Generic::List_1<::UnityEngine::Camera*>** StaticGet_s_RTXGIEnabledCamerasToRemove()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::Camera*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FD8);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIDISSSRT()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FE0);
 		}
 		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>** StaticGet_RTXGIRaySortPassNum()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5060);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FE8);
 		}
-		static ::System::Boolean* StaticGet_GPUCrashDiagnosticsEnabled()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIMicroAO()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28A0);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FF0);
 		}
-		static ::System::Boolean* StaticGet_s_LastEnableRTXGIValueWithoutCamera()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIApplyGIInPass()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28A1);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x4FF8);
 		}
-		static ::System::Boolean* StaticGet_s_bHasOutScopeTexture()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIResolutionScale()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28A2);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5000);
 		}
-		static ::System::Int32* StaticGet_s_RTXGIEnabledCamerasTrimFrame()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIDisableMultiBounce()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28A4);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5008);
 		}
-		static ::System::Int32* StaticGet_EnableForwardGBufferId()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>** StaticGet_RTXGISubstepNum()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28A8);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5010);
 		}
-		static ::System::Int32* StaticGet_s_RTXGIAddLocallightMinDistId()
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIDISSSReshade()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28AC);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5018);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIResponseSpeed()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5020);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIGPUPageFault()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5028);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>** StaticGet_RTXGIHighQualityShader()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5030);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>** StaticGet_RTXGIMultiBounceScale()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5038);
+		}
+		static ::UnityEngine::Material** StaticGet_rtxgiMat()
+		{
+			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5040);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIShadingTraceShadow()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5048);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_RTXGIFloatBufferFormat()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5050);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>** StaticGet_RTXGIMultiBounceAlbedoLut()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleObjectT_1<::UnityEngine::Texture*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5058);
+		}
+		static ::System::Collections::Generic::HashSet_1<::UnityEngine::Camera*>** StaticGet_s_RTXGIEnabledCameras()
+		{
+			return (::System::Collections::Generic::HashSet_1<::UnityEngine::Camera*>**)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x5060);
 		}
 		static ::System::Int32* StaticGet_s_RTXGIAddLocallightMaxDistId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28B0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28A0);
 		}
-		static ::System::Int32* StaticGet_s_RTXGISkyDiffuseScaleId()
+		static ::System::Boolean* StaticGet_GPUCrashDiagnosticsEnabled()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28B4);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28A4);
+		}
+		static ::System::Boolean* StaticGet_s_bHasOutScopeTexture()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28A5);
+		}
+		static ::System::Boolean* StaticGet_s_LastEnableRTXGIValueWithoutCamera()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28A6);
 		}
 		static ::System::Int32* StaticGet_s_RTXGIBoostId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28B8);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28A8);
+		}
+		static ::System::Int32* StaticGet_EnableForwardGBufferId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28AC);
+		}
+		static ::System::Int32* StaticGet_s_RTXGISkyDiffuseScaleId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28B0);
+		}
+		static ::System::Int32* StaticGet_s_RTXGIAddLocallightMinDistId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28B4);
 		}
 		static ::System::Int32* StaticGet_s_RTXGISpecBoostId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28B8);
+		}
+		static ::System::Int32* StaticGet_s_RTXGISkySpecularScaleId()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28BC);
 		}
@@ -205,7 +205,7 @@ namespace UnityEngine::NAPRenderPipeline0
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28C0);
 		}
-		static ::System::Int32* StaticGet_s_RTXGISkySpecularScaleId()
+		static ::System::Int32* StaticGet_s_RTXGIEnabledCamerasTrimFrame()
 		{
 			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RTXGI_TypeDefinitionIndex)->GetStaticField(0x28C4);
 		}

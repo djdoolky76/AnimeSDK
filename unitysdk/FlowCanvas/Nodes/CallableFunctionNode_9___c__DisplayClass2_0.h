@@ -8,7 +8,7 @@ namespace FlowCanvas::Nodes { template <typename T1, typename T2, typename T3, t
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CallableFunctionNode_9___c__DisplayClass2_0_TypeDefinitionIndex = 29483;
+	inline static constexpr unsigned int CallableFunctionNode_9___c__DisplayClass2_0_TypeDefinitionIndex = 30765;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9>
 	class CallableFunctionNode_9___c__DisplayClass2_0 : public ::System::Object

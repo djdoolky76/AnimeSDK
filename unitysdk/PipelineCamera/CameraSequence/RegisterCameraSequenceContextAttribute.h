@@ -5,19 +5,19 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define PIPELINECAMERA_CAMERASEQUENCE_REGISTERCAMERASEQUENCECONTEXTATTRIBUTE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C78CC10)
-#define PIPELINECAMERA_CAMERASEQUENCE_REGISTERCAMERASEQUENCECONTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C78CB10)
+#define PIPELINECAMERA_CAMERASEQUENCE_REGISTERCAMERASEQUENCECONTEXTATTRIBUTE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DD71C80)
+#define PIPELINECAMERA_CAMERASEQUENCE_REGISTERCAMERASEQUENCECONTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DD71B80)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int RegisterCameraSequenceContextAttribute_TypeDefinitionIndex = 36601;
+	inline static constexpr unsigned int RegisterCameraSequenceContextAttribute_TypeDefinitionIndex = 37519;
 
 	class RegisterCameraSequenceContextAttribute : public ::System::Attribute
 	{
 	public:
 		static ::System::Type** StaticGet_ContextType()
 		{
-			return (::System::Type**)Il2CppClass::FromTypeDefinitionIndex(RegisterCameraSequenceContextAttribute_TypeDefinitionIndex)->GetStaticField(0x2B950);
+			return (::System::Type**)Il2CppClass::FromTypeDefinitionIndex(RegisterCameraSequenceContextAttribute_TypeDefinitionIndex)->GetStaticField(0x2CD30);
 		}
 		::System::String* TypeName; // 0x10
 

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int ActionEvent__m_ValueData_e__FixedBuffer_TypeDefinitionIndex = 31968;
+	inline static constexpr unsigned int ActionEvent__m_ValueData_e__FixedBuffer_TypeDefinitionIndex = 32876;
 
 	struct alignas(4) ActionEvent__m_ValueData_e__FixedBuffer
 	{

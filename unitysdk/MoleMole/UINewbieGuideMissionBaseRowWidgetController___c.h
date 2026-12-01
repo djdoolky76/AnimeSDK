@@ -4,24 +4,24 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UINEWBIEGUIDEMISSIONBASEROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x17C8A710)
-#define MOLEMOLE_UINEWBIEGUIDEMISSIONBASEROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x17C8A750)
-#define MOLEMOLE_UINEWBIEGUIDEMISSIONBASEROWWIDGETCONTROLLER___C__REFRESHVIEWDATA_B__8_1_OFFSET UNITYSDK_OFFSET(0x17C8A760)
+#define MOLEMOLE_UINEWBIEGUIDEMISSIONBASEROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18677750)
+#define MOLEMOLE_UINEWBIEGUIDEMISSIONBASEROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18677790)
+#define MOLEMOLE_UINEWBIEGUIDEMISSIONBASEROWWIDGETCONTROLLER___C__REFRESHVIEWDATA_B__8_1_OFFSET UNITYSDK_OFFSET(0x186777A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewbieGuideMissionBaseRowWidgetController___c_TypeDefinitionIndex = 49947;
+	inline static constexpr unsigned int UINewbieGuideMissionBaseRowWidgetController___c_TypeDefinitionIndex = 96604;
 
 	class UINewbieGuideMissionBaseRowWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__8_1()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UINewbieGuideMissionBaseRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3F230);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UINewbieGuideMissionBaseRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x42410);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UINewbieGuideMissionBaseRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3F238);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UINewbieGuideMissionBaseRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x42418);
 		}
 
 		static ::System::Void _cctor()

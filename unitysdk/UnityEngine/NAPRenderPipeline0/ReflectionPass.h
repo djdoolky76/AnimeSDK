@@ -18,15 +18,15 @@ namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_REFLECTIONPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1F026C90)
-#define UNITYENGINE_NAPRENDERPIPELINE0_REFLECTIONPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1F025A30)
-#define UNITYENGINE_NAPRENDERPIPELINE0_REFLECTIONPASS_RENDERPLANARREFLECTIONCUBECORRECTED_OFFSET UNITYSDK_OFFSET(0x1F025B80)
-#define UNITYENGINE_NAPRENDERPIPELINE0_REFLECTIONPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1F025A00)
-#define UNITYENGINE_NAPRENDERPIPELINE0_REFLECTIONPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F025820)
+#define UNITYENGINE_NAPRENDERPIPELINE0_REFLECTIONPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x206B2510)
+#define UNITYENGINE_NAPRENDERPIPELINE0_REFLECTIONPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x206B12B0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_REFLECTIONPASS_RENDERPLANARREFLECTIONCUBECORRECTED_OFFSET UNITYSDK_OFFSET(0x206B1400)
+#define UNITYENGINE_NAPRENDERPIPELINE0_REFLECTIONPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x206B1280)
+#define UNITYENGINE_NAPRENDERPIPELINE0_REFLECTIONPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x206B1090)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ReflectionPass_TypeDefinitionIndex = 5846;
+	inline static constexpr unsigned int ReflectionPass_TypeDefinitionIndex = 5849;
 
 	class ReflectionPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
@@ -34,12 +34,11 @@ namespace UnityEngine::NAPRenderPipeline0
 		::UnityEngine::Vector3 m_ReflectionPlanePos; // 0xA8
 		::UnityEngine::Vector3 m_ReflectionPlaneNormal; // 0xB4
 		::UnityEngine::Rendering::FilteringSettings m_FilterSetting; // 0xC0
-		::System::Byte _padding0[0x4];
 		::System::Collections::Generic::List_1<::UnityEngine::NAPRenderPipeline0::MirrorData>* m_MirrorArrayDataForCPU; // 0xE0
 		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xE8
 		::System::Int32 m_LodSteps; // 0xF0
 		::UnityEngine::RenderTextureDescriptor m_TargetDescriptorForArray; // 0xF4
-		::System::Byte _padding1[0x4];
+		::System::Byte _padding0[0x4];
 		::UnityEngine::RenderTexture* m_ReflectionTexArray; // 0x130
 		::UnityEngine::Vector2Int preTextureSize; // 0x138
 		::UnityEngine::Experimental::Rendering::GraphicsFormat preTextureFormat; // 0x140

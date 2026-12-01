@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputActionAsset_WriteFileJson_TypeDefinitionIndex = 31599;
+	inline static constexpr unsigned int InputActionAsset_WriteFileJson_TypeDefinitionIndex = 32507;
 
 	struct alignas(8) InputActionAsset_WriteFileJson
 	{

@@ -8,19 +8,19 @@ namespace UnityEngine::NAPRenderPipeline0 { class ClampedFloatParameter; }
 namespace UnityEngine::NAPRenderPipeline0 { class LayerMaskParameter; }
 namespace UnityEngine::Rendering::Universal { class ScreenSpacePlanarReflection_RenderLayerMaskParameter; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SCREENSPACEPLANARREFLECTION__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C87E5A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_SCREENSPACEPLANARREFLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1C87E300)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SCREENSPACEPLANARREFLECTION__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DC6AB10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SCREENSPACEPLANARREFLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC6A870)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ScreenSpacePlanarReflection_TypeDefinitionIndex = 27082;
+	inline static constexpr unsigned int ScreenSpacePlanarReflection_TypeDefinitionIndex = 27849;
 
 	class ScreenSpacePlanarReflection : public ::UnityEngine::NAPRenderPipeline0::ScreenSpacePlanarReflection_NativeSRP
 	{
 	public:
 		static ::UnityEngine::LayerMask* StaticGet_s_DisablePlanarReflectionMask()
 		{
-			return (::UnityEngine::LayerMask*)Il2CppClass::FromTypeDefinitionIndex(ScreenSpacePlanarReflection_TypeDefinitionIndex)->GetStaticField(0x6350);
+			return (::UnityEngine::LayerMask*)Il2CppClass::FromTypeDefinitionIndex(ScreenSpacePlanarReflection_TypeDefinitionIndex)->GetStaticField(0x6900);
 		}
 		::UnityEngine::NAPRenderPipeline0::BoolParameter* mirrorReflectionOverride; // 0x58
 		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* planarReflectionBlurAmount; // 0x60

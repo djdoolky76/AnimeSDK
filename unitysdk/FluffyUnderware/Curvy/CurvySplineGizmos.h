@@ -3,22 +3,22 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvySplineGizmos_TypeDefinitionIndex = 37675;
+	inline static constexpr unsigned int CurvySplineGizmos_TypeDefinitionIndex = 38608;
 
 	enum class CurvySplineGizmos : ::System::Int32
 	{
-		Bounds = 128,
-		Orientation = 16,
-		Metadata = 64,
-		Curve = 2,
-		Labels = 32,
-		TFs = 256,
-		All = 65535,
-		Tangents = 8,
-		None = 0,
-		OrientationAnchors = 1024,
-		Approximation = 4,
-		Connections = 1,
 		RelativeDistances = 512,
+		None = 0,
+		TFs = 256,
+		Orientation = 16,
+		OrientationAnchors = 1024,
+		Curve = 2,
+		Bounds = 128,
+		Labels = 32,
+		Approximation = 4,
+		Metadata = 64,
+		Tangents = 8,
+		Connections = 1,
+		All = 65535,
 	};
 }

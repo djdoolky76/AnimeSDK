@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Sirenix/OdinInspector/SerializedMonoBehaviour.h"
 
-class GHICACFMBNP;
+class EMKOOGNPMFI;
 namespace Cinemachine { class CinemachineVirtualCamera; }
 namespace MoleMole::Config { class ConfigCameraNoise; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Camera; }
 
-#define MOLEMOLE_MONOLOGINCAMERANOISE_AWAKE_OFFSET UNITYSDK_OFFSET(0x14B00000)
-#define MOLEMOLE_MONOLOGINCAMERANOISE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x14B00160)
-#define MOLEMOLE_MONOLOGINCAMERANOISE_STARTNOISE_OFFSET UNITYSDK_OFFSET(0x14AFFDA0)
-#define MOLEMOLE_MONOLOGINCAMERANOISE_TICK_OFFSET UNITYSDK_OFFSET(0x14B00400)
-#define MOLEMOLE_MONOLOGINCAMERANOISE__CTOR_OFFSET UNITYSDK_OFFSET(0x14B00A40)
+#define MOLEMOLE_MONOLOGINCAMERANOISE_AWAKE_OFFSET UNITYSDK_OFFSET(0x13D25940)
+#define MOLEMOLE_MONOLOGINCAMERANOISE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x13D25AA0)
+#define MOLEMOLE_MONOLOGINCAMERANOISE_STARTNOISE_OFFSET UNITYSDK_OFFSET(0x13D256E0)
+#define MOLEMOLE_MONOLOGINCAMERANOISE_TICK_OFFSET UNITYSDK_OFFSET(0x13D25D40)
+#define MOLEMOLE_MONOLOGINCAMERANOISE__CTOR_OFFSET UNITYSDK_OFFSET(0x13D26380)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoLoginCameraNoise_TypeDefinitionIndex = 89680;
+	inline static constexpr unsigned int MonoLoginCameraNoise_TypeDefinitionIndex = 57989;
 
 	class MonoLoginCameraNoise : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{
@@ -27,7 +27,7 @@ namespace MoleMole
 		::System::Single noiseBlendDuration; // 0x6C
 		::UnityEngine::AnimationCurve* noiseBlendSpeedCurve; // 0x70
 		::UnityEngine::Camera* _mainCam; // 0x78
-		::GHICACFMBNP* _cameraClipPost; // 0x80
+		::EMKOOGNPMFI* _cameraClipPost; // 0x80
 
 		::System::Void _ctor()
 		{

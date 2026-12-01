@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Rendering/Universal/VisualEnvironmentE_Quality.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LIGHTSHAFTCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1D721D00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LIGHTSHAFTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D721F40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LIGHTSHAFTCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1EC0C250)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LIGHTSHAFTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC0C490)
 
 namespace UnityEngine::Rendering::Universal::WeatherSystem
 {
-	inline static constexpr unsigned int LightShaftConfig_TypeDefinitionIndex = 26487;
+	inline static constexpr unsigned int LightShaftConfig_TypeDefinitionIndex = 27795;
 
 	class LightShaftConfig
 	{

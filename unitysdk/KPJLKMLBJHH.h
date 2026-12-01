@@ -1,0 +1,274 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HMFKLNIKKFM.h"
+
+class FBHGBBPGIDE;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+namespace UnityEngine { class GameObject; }
+
+#define KPJLKMLBJHH_AGOMJDBNCEC_OFFSET UNITYSDK_OFFSET(0x14AF6900)
+#define KPJLKMLBJHH_ANHJECKBHAG_OFFSET UNITYSDK_OFFSET(0x14AF67C0)
+#define KPJLKMLBJHH_BHCDIOMNKPL_OFFSET UNITYSDK_OFFSET(0x14AF68A0)
+#define KPJLKMLBJHH_BHMGPKDHJPP_OFFSET UNITYSDK_OFFSET(0x14AF6840)
+#define KPJLKMLBJHH_BIDMHMLCHPL_OFFSET UNITYSDK_OFFSET(0x14AF67E0)
+#define KPJLKMLBJHH_BLEMDOMELGB_OFFSET UNITYSDK_OFFSET(0x14AF68F0)
+#define KPJLKMLBJHH_BNFKIIOALHO_OFFSET UNITYSDK_OFFSET(0x14AF67D0)
+#define KPJLKMLBJHH_CDDKFEBKMJP_OFFSET UNITYSDK_OFFSET(0x14AF68C0)
+#define KPJLKMLBJHH_CNMNPKNJJGK_OFFSET UNITYSDK_OFFSET(0x14AF6980)
+#define KPJLKMLBJHH_DOPPEGDPOJK_OFFSET UNITYSDK_OFFSET(0x14AF6950)
+#define KPJLKMLBJHH_EBAHNGIBCFC_OFFSET UNITYSDK_OFFSET(0x14AF6920)
+#define KPJLKMLBJHH_EDACGNNIHMD_OFFSET UNITYSDK_OFFSET(0x14AF6960)
+#define KPJLKMLBJHH_EGBNCMCIJBP_OFFSET UNITYSDK_OFFSET(0x14AF6790)
+#define KPJLKMLBJHH_EHLKFDNDOHC_OFFSET UNITYSDK_OFFSET(0x14AF6800)
+#define KPJLKMLBJHH_ENOAFODFPJD_OFFSET UNITYSDK_OFFSET(0x14AF6890)
+#define KPJLKMLBJHH_FGEFINBILMB_OFFSET UNITYSDK_OFFSET(0x14AF67F0)
+#define KPJLKMLBJHH_GCCGEHCCOAD_OFFSET UNITYSDK_OFFSET(0x14AF6880)
+#define KPJLKMLBJHH_GFFIEAMAKEI_OFFSET UNITYSDK_OFFSET(0x14AF68E0)
+#define KPJLKMLBJHH_GLEDPFNOLHO_OFFSET UNITYSDK_OFFSET(0x14AF6770)
+#define KPJLKMLBJHH_HBNLFFLAGPF_OFFSET UNITYSDK_OFFSET(0x14AF6910)
+#define KPJLKMLBJHH_HPEBPKMJGLA_OFFSET UNITYSDK_OFFSET(0x14AF68D0)
+#define KPJLKMLBJHH_IBCNHPBPIAA_OFFSET UNITYSDK_OFFSET(0x14AF6820)
+#define KPJLKMLBJHH_IHBCGFEFLGK_OFFSET UNITYSDK_OFFSET(0x14AF6870)
+#define KPJLKMLBJHH_IMNKOANLLJB_OFFSET UNITYSDK_OFFSET(0x14AF6940)
+#define KPJLKMLBJHH_JBFEJKBNLNO_OFFSET UNITYSDK_OFFSET(0x14AF6780)
+#define KPJLKMLBJHH_JJHOMNCLDND_OFFSET UNITYSDK_OFFSET(0x14AF68B0)
+#define KPJLKMLBJHH_KDCDLOCDJCP_OFFSET UNITYSDK_OFFSET(0x14AF6860)
+#define KPJLKMLBJHH_LJBBBFHAFJB_OFFSET UNITYSDK_OFFSET(0x14AF6970)
+#define KPJLKMLBJHH_LKJBDGJJNIL_OFFSET UNITYSDK_OFFSET(0x14AF6930)
+#define KPJLKMLBJHH_MFENFLKIKBJ_OFFSET UNITYSDK_OFFSET(0x14AF69A0)
+#define KPJLKMLBJHH_MLPHONEELDH_OFFSET UNITYSDK_OFFSET(0x14AF6830)
+#define KPJLKMLBJHH_NNLEIIPCIDM_OFFSET UNITYSDK_OFFSET(0x14AF6810)
+#define KPJLKMLBJHH_OEHJFLAINIO_OFFSET UNITYSDK_OFFSET(0x14AF6850)
+#define KPJLKMLBJHH_OGCPEJDJIBE_OFFSET UNITYSDK_OFFSET(0x14AF67B0)
+#define KPJLKMLBJHH_ONMMMLJHCAI_OFFSET UNITYSDK_OFFSET(0x14AF6990)
+#define KPJLKMLBJHH_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x14AF5DC0)
+#define KPJLKMLBJHH_PBHNDPLMOKE_OFFSET UNITYSDK_OFFSET(0x14AF5F40)
+#define KPJLKMLBJHH_PFGAJPDKHMB_OFFSET UNITYSDK_OFFSET(0x14AF67A0)
+#define KPJLKMLBJHH_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x14AF5A80)
+#define KPJLKMLBJHH__CTOR_OFFSET UNITYSDK_OFFSET(0x14AF66E0)
+
+inline static constexpr unsigned int KPJLKMLBJHH_TypeDefinitionIndex = 79553;
+
+class KPJLKMLBJHH : public ::HMFKLNIKKFM
+{
+public:
+	::UnityEngine::GameObject* _OACIEKLBMOO_k__BackingField; // 0x28
+	::UnityEngine::GameObject* _HPACBGENAOI_k__BackingField; // 0x30
+	::FBHGBBPGIDE* _HJKENBBDCAD_k__BackingField; // 0x38
+	::UnityEngine::GameObject* _ICOMDDCDAHM_k__BackingField; // 0x40
+	::UnityEngine::GameObject* _KPIENCKLKPE_k__BackingField; // 0x48
+	::UnityEngine::GameObject* _OHPALMIMMEE_k__BackingField; // 0x50
+	::FBHGBBPGIDE* _GOMNCPABCDG_k__BackingField; // 0x58
+	::FBHGBBPGIDE* _FCCLBKOMFFM_k__BackingField; // 0x60
+	::FBHGBBPGIDE* _PDMOFHOHCOK_k__BackingField; // 0x68
+	::FBHGBBPGIDE* _FPEOFJNBOGL_k__BackingField; // 0x70
+	::UnityEngine::GameObject* _FJPIMMHDIIN_k__BackingField; // 0x78
+	::UnityEngine::GameObject* _HNLDKEBJIOC_k__BackingField; // 0x80
+	::UnityEngine::GameObject* _PLFFGOAAJBF_k__BackingField; // 0x88
+	::UnityEngine::GameObject* _BIFFODBHGGO_k__BackingField; // 0x90
+	::FBHGBBPGIDE* _AIALODCGIKL_k__BackingField; // 0x98
+	::UnityEngine::GameObject* _NGAAPFJIIBC_k__BackingField; // 0xA0
+	::FBHGBBPGIDE* _CGOHNADNBKM_k__BackingField; // 0xA8
+	::FBHGBBPGIDE* _ECNMLBACBDA_k__BackingField; // 0xB0
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::System::Void GLEDPFNOLHO(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_GLEDPFNOLHO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void JBFEJKBNLNO(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_JBFEJKBNLNO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void EGBNCMCIJBP(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_EGBNCMCIJBP_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::FBHGBBPGIDE* PFGAJPDKHMB()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_PFGAJPDKHMB_OFFSET))(this);
+	}
+
+	::FBHGBBPGIDE* OGCPEJDJIBE()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_OGCPEJDJIBE_OFFSET))(this);
+	}
+
+	::System::Void ANHJECKBHAG(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_ANHJECKBHAG_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void BNFKIIOALHO(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_BNFKIIOALHO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::UnityEngine::GameObject* BIDMHMLCHPL()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_BIDMHMLCHPL_OFFSET))(this);
+	}
+
+	::System::Void FGEFINBILMB(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_FGEFINBILMB_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::FBHGBBPGIDE* EHLKFDNDOHC()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_EHLKFDNDOHC_OFFSET))(this);
+	}
+
+	::FBHGBBPGIDE* NNLEIIPCIDM()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_NNLEIIPCIDM_OFFSET))(this);
+	}
+
+	::UnityEngine::GameObject* IBCNHPBPIAA()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_IBCNHPBPIAA_OFFSET))(this);
+	}
+
+	::System::Void MLPHONEELDH(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_MLPHONEELDH_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void BHMGPKDHJPP(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_BHMGPKDHJPP_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void PBHNDPLMOKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_PBHNDPLMOKE_OFFSET))(this);
+	}
+
+	::System::Void OEHJFLAINIO(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_OEHJFLAINIO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void KDCDLOCDJCP(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_KDCDLOCDJCP_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void IHBCGFEFLGK(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_IHBCGFEFLGK_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void GCCGEHCCOAD(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_GCCGEHCCOAD_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::UnityEngine::GameObject* ENOAFODFPJD()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_ENOAFODFPJD_OFFSET))(this);
+	}
+
+	::UnityEngine::GameObject* BHCDIOMNKPL()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_BHCDIOMNKPL_OFFSET))(this);
+	}
+
+	::System::Void JJHOMNCLDND(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_JJHOMNCLDND_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::UnityEngine::GameObject* CDDKFEBKMJP()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_CDDKFEBKMJP_OFFSET))(this);
+	}
+
+	::UnityEngine::GameObject* HPEBPKMJGLA()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_HPEBPKMJGLA_OFFSET))(this);
+	}
+
+	::FBHGBBPGIDE* GFFIEAMAKEI()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_GFFIEAMAKEI_OFFSET))(this);
+	}
+
+	::UnityEngine::GameObject* BLEMDOMELGB()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_BLEMDOMELGB_OFFSET))(this);
+	}
+
+	::FBHGBBPGIDE* AGOMJDBNCEC()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_AGOMJDBNCEC_OFFSET))(this);
+	}
+
+	::System::Void HBNLFFLAGPF(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_HBNLFFLAGPF_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::FBHGBBPGIDE* EBAHNGIBCFC()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_EBAHNGIBCFC_OFFSET))(this);
+	}
+
+	::UnityEngine::GameObject* LKJBDGJJNIL()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_LKJBDGJJNIL_OFFSET))(this);
+	}
+
+	::System::Void IMNKOANLLJB(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_IMNKOANLLJB_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::UnityEngine::GameObject* DOPPEGDPOJK()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_DOPPEGDPOJK_OFFSET))(this);
+	}
+
+	::System::Void EDACGNNIHMD(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_EDACGNNIHMD_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_OOMHGIGLFKE_OFFSET))(this);
+	}
+
+	::System::Void LJBBBFHAFJB(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_LJBBBFHAFJB_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void CNMNPKNJJGK(::UnityEngine::GameObject* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_CNMNPKNJJGK_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::FBHGBBPGIDE* ONMMMLJHCAI()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_ONMMMLJHCAI_OFFSET))(this);
+	}
+
+	::UnityEngine::GameObject* MFENFLKIKBJ()
+	{
+		return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + KPJLKMLBJHH_MFENFLKIKBJ_OFFSET))(this);
+	}
+};

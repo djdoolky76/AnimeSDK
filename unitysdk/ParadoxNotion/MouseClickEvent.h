@@ -3,7 +3,7 @@
 
 namespace ParadoxNotion
 {
-	inline static constexpr unsigned int MouseClickEvent_TypeDefinitionIndex = 30537;
+	inline static constexpr unsigned int MouseClickEvent_TypeDefinitionIndex = 30459;
 
 	enum class MouseClickEvent : ::System::Int32
 	{

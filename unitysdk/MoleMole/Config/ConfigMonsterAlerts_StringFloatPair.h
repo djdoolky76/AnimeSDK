@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_STRINGFLOATPAIR__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1A032760)
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_STRINGFLOATPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x1A032750)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_STRINGFLOATPAIR__CTOR_1_OFFSET UNITYSDK_OFFSET(0x18CAC510)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_STRINGFLOATPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x18CAC500)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMonsterAlerts_StringFloatPair_TypeDefinitionIndex = 85201;
+	inline static constexpr unsigned int ConfigMonsterAlerts_StringFloatPair_TypeDefinitionIndex = 83158;
 
 	class ConfigMonsterAlerts_StringFloatPair : public ::System::Object
 	{

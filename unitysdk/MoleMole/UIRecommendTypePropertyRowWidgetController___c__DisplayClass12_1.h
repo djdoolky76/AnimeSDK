@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIRECOMMENDTYPEPROPERTYROWWIDGETCONTROLLER___C__DISPLAYCLASS12_1__CTOR_OFFSET UNITYSDK_OFFSET(0x166C45F0)
-#define MOLEMOLE_UIRECOMMENDTYPEPROPERTYROWWIDGETCONTROLLER___C__DISPLAYCLASS12_1__REFRESHVIEW_B__3_OFFSET UNITYSDK_OFFSET(0x166C4600)
+#define MOLEMOLE_UIRECOMMENDTYPEPROPERTYROWWIDGETCONTROLLER___C__DISPLAYCLASS12_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1A8810)
+#define MOLEMOLE_UIRECOMMENDTYPEPROPERTYROWWIDGETCONTROLLER___C__DISPLAYCLASS12_1__REFRESHVIEW_B__3_OFFSET UNITYSDK_OFFSET(0x1A1A8820)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRecommendTypePropertyRowWidgetController___c__DisplayClass12_1_TypeDefinitionIndex = 88974;
+	inline static constexpr unsigned int UIRecommendTypePropertyRowWidgetController___c__DisplayClass12_1_TypeDefinitionIndex = 50507;
 
 	template <typename T>
 	class UIRecommendTypePropertyRowWidgetController___c__DisplayClass12_1 : public ::System::Object

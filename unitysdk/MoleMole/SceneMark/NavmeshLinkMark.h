@@ -3,11 +3,11 @@
 
 namespace UnityEngine::AI { class NavMeshLink; }
 
-#define MOLEMOLE_SCENEMARK_NAVMESHLINKMARK__CTOR_OFFSET UNITYSDK_OFFSET(0x181101F0)
+#define MOLEMOLE_SCENEMARK_NAVMESHLINKMARK__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD64AD0)
 
 namespace MoleMole::SceneMark
 {
-	inline static constexpr unsigned int NavmeshLinkMark_TypeDefinitionIndex = 91847;
+	inline static constexpr unsigned int NavmeshLinkMark_TypeDefinitionIndex = 83644;
 
 	class NavmeshLinkMark
 	{

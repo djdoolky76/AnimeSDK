@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONODIGIBOOMAINPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x135B6210)
+#define MOLEMOLE_MONODIGIBOOMAINPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1513A590)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoDigibooMainParam_TypeDefinitionIndex = 67464;
+	inline static constexpr unsigned int MonoDigibooMainParam_TypeDefinitionIndex = 39926;
 
 	class MonoDigibooMainParam : public ::UnityEngine::MonoBehaviour
 	{

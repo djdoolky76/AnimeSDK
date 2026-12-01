@@ -4,24 +4,24 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIGENERALNEWHINTWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x16EE75E0)
-#define MOLEMOLE_UIGENERALNEWHINTWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x16EE7620)
-#define MOLEMOLE_UIGENERALNEWHINTWIDGETCONTROLLER___C__ENABLENEW_B__13_0_OFFSET UNITYSDK_OFFSET(0x16EE7630)
+#define MOLEMOLE_UIGENERALNEWHINTWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1948FD00)
+#define MOLEMOLE_UIGENERALNEWHINTWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1948FD40)
+#define MOLEMOLE_UIGENERALNEWHINTWIDGETCONTROLLER___C__ENABLENEW_B__13_0_OFFSET UNITYSDK_OFFSET(0x1948FD50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewHintWidgetController___c_TypeDefinitionIndex = 43109;
+	inline static constexpr unsigned int UIGeneralNewHintWidgetController___c_TypeDefinitionIndex = 39935;
 
 	class UIGeneralNewHintWidgetController___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIGeneralNewHintWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44EB0);
-		}
 		static ::System::Action** StaticGet___9__13_0()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIGeneralNewHintWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44EB8);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIGeneralNewHintWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44BE0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIGeneralNewHintWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44BE8);
 		}
 
 		static ::System::Void _cctor()

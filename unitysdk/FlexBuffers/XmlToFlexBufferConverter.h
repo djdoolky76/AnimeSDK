@@ -6,12 +6,12 @@ namespace FlexBuffers { class FlexBuffer; }
 namespace System { class String; }
 namespace System::Xml { class XmlNode; }
 
-#define FLEXBUFFERS_XMLTOFLEXBUFFERCONVERTER_CONVERT_OFFSET UNITYSDK_OFFSET(0x1ECD99C0)
-#define FLEXBUFFERS_XMLTOFLEXBUFFERCONVERTER_PROCESS_OFFSET UNITYSDK_OFFSET(0x1ECD9BC0)
+#define FLEXBUFFERS_XMLTOFLEXBUFFERCONVERTER_CONVERT_OFFSET UNITYSDK_OFFSET(0x2042D9B0)
+#define FLEXBUFFERS_XMLTOFLEXBUFFERCONVERTER_PROCESS_OFFSET UNITYSDK_OFFSET(0x2042DBB0)
 
 namespace FlexBuffers
 {
-	inline static constexpr unsigned int XmlToFlexBufferConverter_TypeDefinitionIndex = 6773;
+	inline static constexpr unsigned int XmlToFlexBufferConverter_TypeDefinitionIndex = 6776;
 
 	class XmlToFlexBufferConverter : public ::System::Object
 	{

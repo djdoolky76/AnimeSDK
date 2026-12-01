@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define SRDYNAMICSCALE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1108AA20)
-#define SRDYNAMICSCALE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1108A9E0)
-#define SRDYNAMICSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x1108AA60)
+#define SRDYNAMICSCALE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xDD3DB10)
+#define SRDYNAMICSCALE_ONENABLE_OFFSET UNITYSDK_OFFSET(0xDD3DAD0)
+#define SRDYNAMICSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0xDD3DB50)
 
-inline static constexpr unsigned int SRDynamicScale_TypeDefinitionIndex = 96755;
+inline static constexpr unsigned int SRDynamicScale_TypeDefinitionIndex = 100801;
 
 class SRDynamicScale : public ::UnityEngine::MonoBehaviour
 {

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int ConnectionChangeType_TypeDefinitionIndex = 27659;
+	inline static constexpr unsigned int ConnectionChangeType_TypeDefinitionIndex = 28553;
 
 	enum class ConnectionChangeType : ::System::UInt32
 	{

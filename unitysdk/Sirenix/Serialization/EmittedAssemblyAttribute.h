@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_SERIALIZATION_EMITTEDASSEMBLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F38DCD0)
+#define SIRENIX_SERIALIZATION_EMITTEDASSEMBLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20A3EEB0)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int EmittedAssemblyAttribute_TypeDefinitionIndex = 7515;
+	inline static constexpr unsigned int EmittedAssemblyAttribute_TypeDefinitionIndex = 7520;
 
 	class EmittedAssemblyAttribute : public ::System::Attribute
 	{

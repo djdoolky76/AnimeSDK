@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LightShadows_TypeDefinitionIndex = 5222;
+	inline static constexpr unsigned int LightShadows_TypeDefinitionIndex = 5223;
 
 	enum class LightShadows : ::System::Int32
 	{

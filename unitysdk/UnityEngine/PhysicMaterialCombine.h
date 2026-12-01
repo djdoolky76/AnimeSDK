@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PhysicMaterialCombine_TypeDefinitionIndex = 7791;
+	inline static constexpr unsigned int PhysicMaterialCombine_TypeDefinitionIndex = 7798;
 
 	enum class PhysicMaterialCombine : ::System::Int32
 	{

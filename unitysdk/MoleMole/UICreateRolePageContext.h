@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class HIDPAPFBACC;
+class FKHBGEGAOLO;
 
-#define MOLEMOLE_UICREATEROLEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x191A6ED0)
+#define MOLEMOLE_UICREATEROLEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B24EF80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICreateRolePageContext_TypeDefinitionIndex = 89009;
+	inline static constexpr unsigned int UICreateRolePageContext_TypeDefinitionIndex = 39320;
 
 	class UICreateRolePageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::HIDPAPFBACC* procedureConfig; // 0x28
+		::FKHBGEGAOLO* procedureConfig; // 0x28
 
 		::System::Void _ctor()
 		{

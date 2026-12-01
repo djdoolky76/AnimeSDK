@@ -6,7 +6,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Ray2Box2Intr_TypeDefinitionIndex = 34921;
+	inline static constexpr unsigned int Ray2Box2Intr_TypeDefinitionIndex = 35829;
 
 	struct alignas(4) Ray2Box2Intr
 	{

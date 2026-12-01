@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class KBDGKAJPALP;
+class FJDHFOKIAAH;
 namespace System { class String; }
 
-#define MOLEMOLE_ARCADE_BALLPIT_BALLGAMERESULTENDDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2F8050)
+#define MOLEMOLE_ARCADE_BALLPIT_BALLGAMERESULTENDDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E840CE0)
 
 namespace MoleMole::Arcade::BallPit
 {
-	inline static constexpr unsigned int BallGameResultEndDialogContext_TypeDefinitionIndex = 93743;
+	inline static constexpr unsigned int BallGameResultEndDialogContext_TypeDefinitionIndex = 98111;
 
 	class BallGameResultEndDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::KBDGKAJPALP* world; // 0x28
+		::FJDHFOKIAAH* world; // 0x28
 		::System::String* RankStr; // 0x30
 		::System::Boolean IsSuccess; // 0x38
 		::System::Byte _padding0[0x3];

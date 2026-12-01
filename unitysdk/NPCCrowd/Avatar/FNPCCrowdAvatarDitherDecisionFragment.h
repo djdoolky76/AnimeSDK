@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int FNPCCrowdAvatarDitherDecisionFragment_TypeDefinitionIndex = 81758;
+	inline static constexpr unsigned int FNPCCrowdAvatarDitherDecisionFragment_TypeDefinitionIndex = 90372;
 
 	struct alignas(4) FNPCCrowdAvatarDitherDecisionFragment
 	{
@@ -13,5 +13,6 @@ namespace NPCCrowd::Avatar
 		::System::Byte _padding0[0x3];
 		::NPCCrowd::Avatar::FNPCCrowdAvatarDitherCommandFlags Flags; // 0x14
 		::System::Boolean NewCollisionDither; // 0x18
+		::System::Boolean NewChatDither; // 0x19
 	};
 }

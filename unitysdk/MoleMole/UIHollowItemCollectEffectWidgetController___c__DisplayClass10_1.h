@@ -5,14 +5,14 @@
 
 namespace UnityEngine { class ParticleSystem; }
 
-#define MOLEMOLE_UIHOLLOWITEMCOLLECTEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A40A450)
-#define MOLEMOLE_UIHOLLOWITEMCOLLECTEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__SETPATH_B__5_OFFSET UNITYSDK_OFFSET(0x1A40A520)
-#define MOLEMOLE_UIHOLLOWITEMCOLLECTEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__SETPATH_B__6_OFFSET UNITYSDK_OFFSET(0x1A40A530)
-#define MOLEMOLE_UIHOLLOWITEMCOLLECTEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__SETPATH_B__8_OFFSET UNITYSDK_OFFSET(0x1A40A540)
+#define MOLEMOLE_UIHOLLOWITEMCOLLECTEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1C22C990)
+#define MOLEMOLE_UIHOLLOWITEMCOLLECTEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__SETPATH_B__5_OFFSET UNITYSDK_OFFSET(0x1C22CA60)
+#define MOLEMOLE_UIHOLLOWITEMCOLLECTEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__SETPATH_B__6_OFFSET UNITYSDK_OFFSET(0x1C22CA70)
+#define MOLEMOLE_UIHOLLOWITEMCOLLECTEFFECTWIDGETCONTROLLER___C__DISPLAYCLASS10_1__SETPATH_B__8_OFFSET UNITYSDK_OFFSET(0x1C22CA80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowItemCollectEffectWidgetController___c__DisplayClass10_1_TypeDefinitionIndex = 62774;
+	inline static constexpr unsigned int UIHollowItemCollectEffectWidgetController___c__DisplayClass10_1_TypeDefinitionIndex = 63084;
 
 	template <typename T>
 	class UIHollowItemCollectEffectWidgetController___c__DisplayClass10_1 : public ::System::Object
@@ -20,8 +20,8 @@ namespace MoleMole
 	public:
 		::System::Object* CS___8__locals1; // 0x10
 		::UnityEngine::ParticleSystem* effect; // 0x18
-		::MoleMole::ItemCollectEffectType effectType; // 0x20
-		::System::Single timerForEnd; // 0x24
+		::System::Single timerForEnd; // 0x20
+		::MoleMole::ItemCollectEffectType effectType; // 0x24
 
 		::System::Void _ctor()
 		{

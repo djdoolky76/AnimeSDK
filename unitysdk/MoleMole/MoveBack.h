@@ -7,23 +7,23 @@
 namespace MoleMole { class SharedGameEntity; }
 namespace System { class String; }
 
-#define MOLEMOLE_MOVEBACK_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14BB0510)
-#define MOLEMOLE_MOVEBACK__CTOR_OFFSET UNITYSDK_OFFSET(0x14BB0560)
-#define MOLEMOLE_MOVEBACK___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14BB05F0)
+#define MOLEMOLE_MOVEBACK_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x18D0FD90)
+#define MOLEMOLE_MOVEBACK__CTOR_OFFSET UNITYSDK_OFFSET(0x18D0FDE0)
+#define MOLEMOLE_MOVEBACK___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x18D0FE70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MoveBack_TypeDefinitionIndex = 80382;
+	inline static constexpr unsigned int MoveBack_TypeDefinitionIndex = 92215;
 
 	class MoveBack : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::System::String* TargetAnchorName; // 0x58
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x60
-		::System::Single RotateSpeed; // 0x68
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x58
+		::System::String* TargetAnchorName; // 0x60
+		::System::Single MinDistance; // 0x68
 		::MoleMole::AIMoveTargetType Type; // 0x6C
-		::System::Single MinDistance; // 0x70
-		::System::Single MoveTime; // 0x74
+		::System::Single MoveTime; // 0x70
+		::System::Single RotateSpeed; // 0x74
 
 		::System::Void _ctor()
 		{

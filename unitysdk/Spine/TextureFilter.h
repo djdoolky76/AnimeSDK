@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int TextureFilter_TypeDefinitionIndex = 32960;
+	inline static constexpr unsigned int TextureFilter_TypeDefinitionIndex = 33868;
 
 	enum class TextureFilter : ::System::Int32
 	{

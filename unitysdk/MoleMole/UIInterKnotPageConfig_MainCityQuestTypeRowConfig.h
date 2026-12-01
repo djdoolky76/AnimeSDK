@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define MOLEMOLE_UIINTERKNOTPAGECONFIG_MAINCITYQUESTTYPEROWCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x197A83E0)
+#define MOLEMOLE_UIINTERKNOTPAGECONFIG_MAINCITYQUESTTYPEROWCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19B4FD10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotPageConfig_MainCityQuestTypeRowConfig_TypeDefinitionIndex = 39732;
+	inline static constexpr unsigned int UIInterKnotPageConfig_MainCityQuestTypeRowConfig_TypeDefinitionIndex = 95999;
 
 	class UIInterKnotPageConfig_MainCityQuestTypeRowConfig : public ::System::Object
 	{

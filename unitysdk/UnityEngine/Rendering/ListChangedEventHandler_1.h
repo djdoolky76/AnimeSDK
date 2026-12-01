@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ListChangedEventHandler_1_TypeDefinitionIndex = 17826;
+	inline static constexpr unsigned int ListChangedEventHandler_1_TypeDefinitionIndex = 18257;
 
 	template <typename T>
 	class ListChangedEventHandler_1 : public ::System::MulticastDelegate

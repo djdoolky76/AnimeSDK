@@ -4,11 +4,11 @@
 
 namespace System { class Type; }
 
-#define NODECANVAS_FRAMEWORK_DROPREFERENCETYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEA7C30)
+#define NODECANVAS_FRAMEWORK_DROPREFERENCETYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4F5130)
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int DropReferenceType_TypeDefinitionIndex = 30892;
+	inline static constexpr unsigned int DropReferenceType_TypeDefinitionIndex = 31790;
 
 	class DropReferenceType : public ::System::Attribute
 	{

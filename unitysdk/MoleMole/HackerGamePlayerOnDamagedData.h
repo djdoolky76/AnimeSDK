@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HackerGamePlayerOnDamagedData_TypeDefinitionIndex = 44014;
+	inline static constexpr unsigned int HackerGamePlayerOnDamagedData_TypeDefinitionIndex = 62175;
 
 	struct alignas(4) HackerGamePlayerOnDamagedData
 	{

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int HoYoPassSDK_TokenType_TypeDefinitionIndex = 19544;
+	inline static constexpr unsigned int HoYoPassSDK_TokenType_TypeDefinitionIndex = 20118;
 
 	enum class HoYoPassSDK_TokenType : ::System::Int32
 	{

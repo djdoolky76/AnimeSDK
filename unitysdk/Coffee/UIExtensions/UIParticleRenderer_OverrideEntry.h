@@ -5,11 +5,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define COFFEE_UIEXTENSIONS_UIPARTICLERENDERER_OVERRIDEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1F0670)
+#define COFFEE_UIEXTENSIONS_UIPARTICLERENDERER_OVERRIDEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F79EE50)
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticleRenderer_OverrideEntry_TypeDefinitionIndex = 34410;
+	inline static constexpr unsigned int UIParticleRenderer_OverrideEntry_TypeDefinitionIndex = 35318;
 
 	class UIParticleRenderer_OverrideEntry : public ::System::Object
 	{

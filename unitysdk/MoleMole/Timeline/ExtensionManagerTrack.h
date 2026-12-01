@@ -3,7 +3,7 @@
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int ExtensionManagerTrack_TypeDefinitionIndex = 32310;
+	inline static constexpr unsigned int ExtensionManagerTrack_TypeDefinitionIndex = 33218;
 
 	class ExtensionManagerTrack
 	{

@@ -5,7 +5,7 @@
 
 namespace PipelineCamera::Module
 {
-	inline static constexpr unsigned int DefaultFollowInitializerConfig_TypeDefinitionIndex = 36655;
+	inline static constexpr unsigned int DefaultFollowInitializerConfig_TypeDefinitionIndex = 37573;
 
 	struct alignas(4) DefaultFollowInitializerConfig
 	{

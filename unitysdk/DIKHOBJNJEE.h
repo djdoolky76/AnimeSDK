@@ -1,0 +1,158 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DPIOKDHLOJJ.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class DCCLGFJGIAA;
+class HMFKLNIKKFM;
+class NAIFJENEBPK;
+namespace MoleMole { class UIControllerContextBase; }
+namespace System { template <typename T> class Action_1; }
+template <typename T> class GANPOKIFOBM_1;
+template <typename T> class OFFOKECEPFF_1;
+
+#define DIKHOBJNJEE_ADKNNJDGHCI_OFFSET UNITYSDK_OFFSET(0x1326EF50)
+#define DIKHOBJNJEE_ALPIPAKILLK_OFFSET UNITYSDK_OFFSET(0x1326EE50)
+#define DIKHOBJNJEE_CFFHIMNCBMO_OFFSET UNITYSDK_OFFSET(0x1326E3C0)
+#define DIKHOBJNJEE_DGOPHPDMBAJ_OFFSET UNITYSDK_OFFSET(0x1326EFA0)
+#define DIKHOBJNJEE_DLOMAAEBOLH_OFFSET UNITYSDK_OFFSET(0x1326EB10)
+#define DIKHOBJNJEE_EBKNDCDKOGD_OFFSET UNITYSDK_OFFSET(0x1326E9E0)
+#define DIKHOBJNJEE_FOFCLNHAMAJ_OFFSET UNITYSDK_OFFSET(0x1326EEE0)
+#define DIKHOBJNJEE_GKJOFJPLHIB_OFFSET UNITYSDK_OFFSET(0x1326F1A0)
+#define DIKHOBJNJEE_GMIAHNHDJIE_OFFSET UNITYSDK_OFFSET(0x1326EDB0)
+#define DIKHOBJNJEE_GMOPMGMFPEB_OFFSET UNITYSDK_OFFSET(0x1326EB90)
+#define DIKHOBJNJEE_ILAKFFFGLIM_OFFSET UNITYSDK_OFFSET(0x1326E880)
+#define DIKHOBJNJEE_KAJDEIEEGNA_OFFSET UNITYSDK_OFFSET(0x1326ED80)
+#define DIKHOBJNJEE_LCJGPMGJBCO_OFFSET UNITYSDK_OFFSET(0x1326E530)
+#define DIKHOBJNJEE_LEBGCHDCIFG_OFFSET UNITYSDK_OFFSET(0x1326EAB0)
+#define DIKHOBJNJEE_LMJDMMFGBCH_OFFSET UNITYSDK_OFFSET(0x1326F0C0)
+#define DIKHOBJNJEE_NEJBIFPNGHM_OFFSET UNITYSDK_OFFSET(0x1326F190)
+#define DIKHOBJNJEE_NPMKKNOLEGM_OFFSET UNITYSDK_OFFSET(0x1326F030)
+#define DIKHOBJNJEE_OBEMDDHHDMM_OFFSET UNITYSDK_OFFSET(0x1326EF00)
+#define DIKHOBJNJEE_OCCLGPGGIAO_OFFSET UNITYSDK_OFFSET(0x1326EDC0)
+#define DIKHOBJNJEE_OCFBEPKMADP_OFFSET UNITYSDK_OFFSET(0x1326EAC0)
+#define DIKHOBJNJEE_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x1326E270)
+#define DIKHOBJNJEE__CTOR_OFFSET UNITYSDK_OFFSET(0x1326EA50)
+
+inline static constexpr unsigned int DIKHOBJNJEE_TypeDefinitionIndex = 72731;
+
+class DIKHOBJNJEE : public ::DPIOKDHLOJJ
+{
+public:
+	::DCCLGFJGIAA* IHMLACBIOKB; // 0x50
+	::NAIFJENEBPK* APGGMPNGNMD; // 0x58
+	::OFFOKECEPFF_1<::System::Int32>* _EHGEJLLEMHO_k__BackingField; // 0x60
+	::GANPOKIFOBM_1<::System::Boolean>* _FGCMMEFOFNH_k__BackingField; // 0x68
+	::System::Action_1<::System::Int32>* PHAFJNINAHF; // 0x70
+	::System::Int32 NLKDLNMEPAE; // 0x78
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE__CTOR_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::System::Void CFFHIMNCBMO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_CFFHIMNCBMO_OFFSET))(this);
+	}
+
+	::System::Void LCJGPMGJBCO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_LCJGPMGJBCO_OFFSET))(this);
+	}
+
+	::System::Void ILAKFFFGLIM(::MoleMole::UIControllerContextBase* LKHMEAFDPLL)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_ILAKFFFGLIM_OFFSET))(this, LKHMEAFDPLL);
+	}
+
+	::System::Void EBKNDCDKOGD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_EBKNDCDKOGD_OFFSET))(this);
+	}
+
+	::System::Void LEBGCHDCIFG(::OFFOKECEPFF_1<::System::Int32>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::System::Int32>*))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_LEBGCHDCIFG_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void OCFBEPKMADP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_OCFBEPKMADP_OFFSET))(this);
+	}
+
+	::System::Void DLOMAAEBOLH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_DLOMAAEBOLH_OFFSET))(this);
+	}
+
+	::System::Boolean GMOPMGMFPEB()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_GMOPMGMFPEB_OFFSET))(this);
+	}
+
+	::System::Boolean KAJDEIEEGNA()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_KAJDEIEEGNA_OFFSET))(this);
+	}
+
+	::System::Void GMIAHNHDJIE(::GANPOKIFOBM_1<::System::Boolean>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GANPOKIFOBM_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_GMIAHNHDJIE_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void OCCLGPGGIAO(::MoleMole::UIControllerContextBase* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_OCCLGPGGIAO_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void ALPIPAKILLK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_ALPIPAKILLK_OFFSET))(this);
+	}
+
+	::System::Boolean FOFCLNHAMAJ()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_FOFCLNHAMAJ_OFFSET))(this);
+	}
+
+	::System::Void OBEMDDHHDMM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_OBEMDDHHDMM_OFFSET))(this);
+	}
+
+	::System::Void ADKNNJDGHCI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_ADKNNJDGHCI_OFFSET))(this);
+	}
+
+	::System::Void DGOPHPDMBAJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_DGOPHPDMBAJ_OFFSET))(this);
+	}
+
+	::System::Void NPMKKNOLEGM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_NPMKKNOLEGM_OFFSET))(this);
+	}
+
+	::System::Void LMJDMMFGBCH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_LMJDMMFGBCH_OFFSET))(this);
+	}
+
+	::OFFOKECEPFF_1<::System::Int32>* NEJBIFPNGHM()
+	{
+		return ((::OFFOKECEPFF_1<::System::Int32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_NEJBIFPNGHM_OFFSET))(this);
+	}
+
+	::GANPOKIFOBM_1<::System::Boolean>* GKJOFJPLHIB()
+	{
+		return ((::GANPOKIFOBM_1<::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + DIKHOBJNJEE_GKJOFJPLHIB_OFFSET))(this);
+	}
+};

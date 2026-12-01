@@ -3,11 +3,11 @@
 #include "unitysdk/NPCCrowd/AI/PathGraphExitPointComponent_ExitStyle.h"
 #include "unitysdk/NPCCrowd/AI/PathGraphFeaturePointComponent.h"
 
-#define NPCCROWD_AI_PATHGRAPHEXITPOINTCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0xFD1E630)
+#define NPCCROWD_AI_PATHGRAPHEXITPOINTCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1202FAD0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphExitPointComponent_TypeDefinitionIndex = 58662;
+	inline static constexpr unsigned int PathGraphExitPointComponent_TypeDefinitionIndex = 90552;
 
 	class PathGraphExitPointComponent : public ::NPCCrowd::AI::PathGraphFeaturePointComponent
 	{

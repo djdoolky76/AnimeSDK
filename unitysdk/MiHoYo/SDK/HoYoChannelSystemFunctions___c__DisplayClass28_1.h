@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::PC::OS { class HoYoChannelShowProfileCardResult; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_HOYOCHANNELSYSTEMFUNCTIONS___C__DISPLAYCLASS28_1__CLEANUPTIMEDOUTCALLBACKS_B__1_OFFSET UNITYSDK_OFFSET(0x1EB268A0)
-#define MIHOYO_SDK_HOYOCHANNELSYSTEMFUNCTIONS___C__DISPLAYCLASS28_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB26890)
+#define MIHOYO_SDK_HOYOCHANNELSYSTEMFUNCTIONS___C__DISPLAYCLASS28_1__CLEANUPTIMEDOUTCALLBACKS_B__1_OFFSET UNITYSDK_OFFSET(0x20229240)
+#define MIHOYO_SDK_HOYOCHANNELSYSTEMFUNCTIONS___C__DISPLAYCLASS28_1__CTOR_OFFSET UNITYSDK_OFFSET(0x20229230)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelSystemFunctions___c__DisplayClass28_1_TypeDefinitionIndex = 35589;
+	inline static constexpr unsigned int HoYoChannelSystemFunctions___c__DisplayClass28_1_TypeDefinitionIndex = 36498;
 
 	template <typename T>
 	class HoYoChannelSystemFunctions___c__DisplayClass28_1 : public ::System::Object

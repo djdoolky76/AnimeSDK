@@ -1,33 +1,33 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/CFEIPKBDEMM_MKBEAGOEMBN.h"
-#include "unitysdk/FAKODLEPJOA.h"
+#include "unitysdk/CCOOAGBGKNH_NMBJKILJKPI.h"
+#include "unitysdk/GCKKPEHFDNL.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_CAMERACUTSCENESHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x1219F8A0)
-#define MOLEMOLE_CAMERACUTSCENESHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x1219F980)
-#define MOLEMOLE_CAMERACUTSCENESHOW__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1219F900)
-#define MOLEMOLE_CAMERACUTSCENESHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1219F8B0)
+#define MOLEMOLE_CAMERACUTSCENESHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x127AD140)
+#define MOLEMOLE_CAMERACUTSCENESHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x127AD220)
+#define MOLEMOLE_CAMERACUTSCENESHOW__CTOR_1_OFFSET UNITYSDK_OFFSET(0x127AD1A0)
+#define MOLEMOLE_CAMERACUTSCENESHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x127AD150)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraCutSceneShow_TypeDefinitionIndex = 50230;
+	inline static constexpr unsigned int CameraCutSceneShow_TypeDefinitionIndex = 44007;
 
 	class CameraCutSceneShow : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::CFEIPKBDEMM_MKBEAGOEMBN _ccsParam; // 0x28
+		::CCOOAGBGKNH_NMBJKILJKPI _ccsParam; // 0x28
 
-		::System::Void _ctor(::CFEIPKBDEMM_MKBEAGOEMBN ccsParam, ::FAKODLEPJOA matchPage)
+		::System::Void _ctor(::CCOOAGBGKNH_NMBJKILJKPI ccsParam, ::GCKKPEHFDNL matchPage)
 		{
-			return ((::System::Void(*)(::PVOID, ::CFEIPKBDEMM_MKBEAGOEMBN, ::FAKODLEPJOA))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERACUTSCENESHOW__CTOR_OFFSET))(this, ccsParam, matchPage);
+			return ((::System::Void(*)(::PVOID, ::CCOOAGBGKNH_NMBJKILJKPI, ::GCKKPEHFDNL))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERACUTSCENESHOW__CTOR_OFFSET))(this, ccsParam, matchPage);
 		}
 
-		::System::Void _ctor_1(::System::String* cutSceneName, ::FAKODLEPJOA matchPage)
+		::System::Void _ctor_1(::System::String* cutSceneName, ::GCKKPEHFDNL matchPage)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::FAKODLEPJOA))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERACUTSCENESHOW__CTOR_1_OFFSET))(this, cutSceneName, matchPage);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::GCKKPEHFDNL))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERACUTSCENESHOW__CTOR_1_OFFSET))(this, cutSceneName, matchPage);
 		}
 
 		::System::Int32 get_Priority()

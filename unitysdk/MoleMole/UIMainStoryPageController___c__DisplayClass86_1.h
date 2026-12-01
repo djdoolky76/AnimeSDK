@@ -4,12 +4,12 @@
 
 class MonoUILoopText;
 
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS86_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19046E20)
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS86_1__REFRESHPERSONALLEFTVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x19046E30)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS86_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19EA0B30)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS86_1__REFRESHPERSONALLEFTVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x19EA0B40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass86_1_TypeDefinitionIndex = 60167;
+	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass86_1_TypeDefinitionIndex = 92753;
 
 	template <typename T>
 	class UIMainStoryPageController___c__DisplayClass86_1 : public ::System::Object

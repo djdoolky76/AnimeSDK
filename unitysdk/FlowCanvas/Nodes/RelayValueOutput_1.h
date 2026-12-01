@@ -8,7 +8,7 @@ namespace System { template <typename T> class WeakReference_1; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int RelayValueOutput_1_TypeDefinitionIndex = 30845;
+	inline static constexpr unsigned int RelayValueOutput_1_TypeDefinitionIndex = 30947;
 
 	template <typename T>
 	class RelayValueOutput_1 : public ::FlowCanvas::Nodes::RelayValueOutputBase

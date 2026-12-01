@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int IArchetypeComponent_TypeDefinitionIndex = 36387;
+	inline static constexpr unsigned int IArchetypeComponent_TypeDefinitionIndex = 37305;
 
 	class IArchetypeComponent
 	{

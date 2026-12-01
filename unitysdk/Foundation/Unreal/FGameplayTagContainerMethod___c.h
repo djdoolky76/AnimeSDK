@@ -3,20 +3,20 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/Foundation/Unreal/FGameplayTag.h"
 
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINERMETHOD___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x152C6FD0)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINERMETHOD___C__CTOR_OFFSET UNITYSDK_OFFSET(0x152C7010)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINERMETHOD___C___CCTOR_B__21_0_OFFSET UNITYSDK_OFFSET(0x152C7020)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINERMETHOD___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x145BE5C0)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINERMETHOD___C__CTOR_OFFSET UNITYSDK_OFFSET(0x145BE600)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGCONTAINERMETHOD___C___CCTOR_B__21_0_OFFSET UNITYSDK_OFFSET(0x145BE610)
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FGameplayTagContainerMethod___c_TypeDefinitionIndex = 11585;
+	inline static constexpr unsigned int FGameplayTagContainerMethod___c_TypeDefinitionIndex = 16777;
 
 	class FGameplayTagContainerMethod___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(FGameplayTagContainerMethod___c_TypeDefinitionIndex)->GetStaticField(0x77D0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(FGameplayTagContainerMethod___c_TypeDefinitionIndex)->GetStaticField(0x7750);
 		}
 
 		static ::System::Void _cctor()

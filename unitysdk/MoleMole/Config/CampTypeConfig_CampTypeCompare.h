@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Config/CampType.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_CONFIG_CAMPTYPECONFIG_CAMPTYPECOMPARE_EQUALS_OFFSET UNITYSDK_OFFSET(0x6AD5D0)
-#define MOLEMOLE_CONFIG_CAMPTYPECONFIG_CAMPTYPECOMPARE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x6AD630)
+#define MOLEMOLE_CONFIG_CAMPTYPECONFIG_CAMPTYPECOMPARE_EQUALS_OFFSET UNITYSDK_OFFSET(0x897F60)
+#define MOLEMOLE_CONFIG_CAMPTYPECONFIG_CAMPTYPECOMPARE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x897FC0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CampTypeConfig_CampTypeCompare_TypeDefinitionIndex = 55035;
+	inline static constexpr unsigned int CampTypeConfig_CampTypeCompare_TypeDefinitionIndex = 85097;
 
 	struct alignas(4) CampTypeConfig_CampTypeCompare
 	{

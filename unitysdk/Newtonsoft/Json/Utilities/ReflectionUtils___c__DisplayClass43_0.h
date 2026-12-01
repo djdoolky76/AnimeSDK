@@ -6,18 +6,18 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Reflection { class MethodInfo; }
 
-#define NEWTONSOFT_JSON_UTILITIES_REFLECTIONUTILS___C__DISPLAYCLASS43_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FAE0450)
-#define NEWTONSOFT_JSON_UTILITIES_REFLECTIONUTILS___C__DISPLAYCLASS43_0__ISMETHODOVERRIDDEN_B__0_OFFSET UNITYSDK_OFFSET(0x1FAE0460)
+#define NEWTONSOFT_JSON_UTILITIES_REFLECTIONUTILS___C__DISPLAYCLASS43_0__CTOR_OFFSET UNITYSDK_OFFSET(0x21243A60)
+#define NEWTONSOFT_JSON_UTILITIES_REFLECTIONUTILS___C__DISPLAYCLASS43_0__ISMETHODOVERRIDDEN_B__0_OFFSET UNITYSDK_OFFSET(0x21243A70)
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int ReflectionUtils___c__DisplayClass43_0_TypeDefinitionIndex = 7093;
+	inline static constexpr unsigned int ReflectionUtils___c__DisplayClass43_0_TypeDefinitionIndex = 7098;
 
 	class ReflectionUtils___c__DisplayClass43_0 : public ::System::Object
 	{
 	public:
-		::System::String* method; // 0x10
-		::System::Type* methodDeclaringType; // 0x18
+		::System::Type* methodDeclaringType; // 0x10
+		::System::String* method; // 0x18
 
 		::System::Void _ctor()
 		{

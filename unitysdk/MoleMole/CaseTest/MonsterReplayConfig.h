@@ -6,12 +6,12 @@ namespace MoleMole::CaseTest { class SkillDef; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CASETEST_MONSTERREPLAYCONFIG_GETALLSKILLSETTING_OFFSET UNITYSDK_OFFSET(0x1079DA10)
-#define MOLEMOLE_CASETEST_MONSTERREPLAYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1079DDF0)
+#define MOLEMOLE_CASETEST_MONSTERREPLAYCONFIG_GETALLSKILLSETTING_OFFSET UNITYSDK_OFFSET(0x1331F1B0)
+#define MOLEMOLE_CASETEST_MONSTERREPLAYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1331F590)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int MonsterReplayConfig_TypeDefinitionIndex = 92390;
+	inline static constexpr unsigned int MonsterReplayConfig_TypeDefinitionIndex = 63492;
 
 	class MonsterReplayConfig : public ::System::Object
 	{

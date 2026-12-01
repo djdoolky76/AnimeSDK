@@ -4,25 +4,25 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 #include "unitysdk/MoleMole/Config/BuddyFightModeType.h"
 
-class DCAPDHHFBNN;
+class AMMKIHDDCGH;
 namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CHECKBUDDYFIGHTMODE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x19089680)
-#define MOLEMOLE_CHECKBUDDYFIGHTMODE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x19089840)
-#define MOLEMOLE_CHECKBUDDYFIGHTMODE__CTOR_OFFSET UNITYSDK_OFFSET(0x190898A0)
-#define MOLEMOLE_CHECKBUDDYFIGHTMODE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x19089930)
-#define MOLEMOLE_CHECKBUDDYFIGHTMODE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x190899C0)
+#define MOLEMOLE_CHECKBUDDYFIGHTMODE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x14F9D710)
+#define MOLEMOLE_CHECKBUDDYFIGHTMODE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14F9D8D0)
+#define MOLEMOLE_CHECKBUDDYFIGHTMODE__CTOR_OFFSET UNITYSDK_OFFSET(0x14F9D930)
+#define MOLEMOLE_CHECKBUDDYFIGHTMODE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x14F9D9C0)
+#define MOLEMOLE_CHECKBUDDYFIGHTMODE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14F9DA50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CheckBuddyFightMode_TypeDefinitionIndex = 48392;
+	inline static constexpr unsigned int CheckBuddyFightMode_TypeDefinitionIndex = 73933;
 
 	class CheckBuddyFightMode : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{
 	public:
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x50
-		::DCAPDHHFBNN* _buddyFightModeComponent; // 0x58
+		::AMMKIHDDCGH* _buddyFightModeComponent; // 0x50
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x58
 		::MoleMole::Battle::Entity* _ownerEntity; // 0x60
 		::MoleMole::Config::BuddyFightModeType TargetFightMode; // 0x68
 

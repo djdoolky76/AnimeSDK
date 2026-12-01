@@ -5,24 +5,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIBACKENDRELICCOLLECTWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x15949310)
-#define MOLEMOLE_UIBACKENDRELICCOLLECTWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x15949350)
-#define MOLEMOLE_UIBACKENDRELICCOLLECTWIDGETCONTROLLER___C__INITSORT_B__4_0_OFFSET UNITYSDK_OFFSET(0x15949360)
+#define MOLEMOLE_UIBACKENDRELICCOLLECTWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x186C6940)
+#define MOLEMOLE_UIBACKENDRELICCOLLECTWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x186C6980)
+#define MOLEMOLE_UIBACKENDRELICCOLLECTWIDGETCONTROLLER___C__INITSORT_B__4_0_OFFSET UNITYSDK_OFFSET(0x186C6990)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBackendRelicCollectWidgetController___c_TypeDefinitionIndex = 59301;
+	inline static constexpr unsigned int UIBackendRelicCollectWidgetController___c_TypeDefinitionIndex = 62624;
 
 	class UIBackendRelicCollectWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIBackendRelicCollectWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44D90);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIBackendRelicCollectWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44AB0);
 		}
 		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIBackendRelicCollectWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44D98);
+			return (::System::Func_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIBackendRelicCollectWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44AB8);
 		}
 
 		static ::System::Void _cctor()

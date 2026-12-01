@@ -3,14 +3,14 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianProductionRightWidgetController_UnableReason_TypeDefinitionIndex = 61880;
+	inline static constexpr unsigned int UISuibianProductionRightWidgetController_UnableReason_TypeDefinitionIndex = 42829;
 
 	enum class UISuibianProductionRightWidgetController_UnableReason : ::System::Int32
 	{
-		BuddyEnergyNotEnough = 2,
-		NeedBuddy = 1,
-		None = 0,
 		UnResearch = 4,
+		NeedBuddy = 1,
 		MaterialNotEnough = 3,
+		None = 0,
+		BuddyEnergyNotEnough = 2,
 	};
 }

@@ -9,12 +9,12 @@ namespace System::IO { class Stream; }
 namespace System::Net { class HttpWebRequest; }
 namespace System::Net { class WebHeaderCollection; }
 
-#define SYSTEM_NET_WEBCONNECTIONDATA_GET_READSTATE_OFFSET UNITYSDK_OFFSET(0x1CBF6130)
-#define SYSTEM_NET_WEBCONNECTIONDATA_GET_REQUEST_OFFSET UNITYSDK_OFFSET(0x1CBF6110)
-#define SYSTEM_NET_WEBCONNECTIONDATA_SET_READSTATE_OFFSET UNITYSDK_OFFSET(0x1CBF6140)
-#define SYSTEM_NET_WEBCONNECTIONDATA_SET_REQUEST_OFFSET UNITYSDK_OFFSET(0x1CBF6120)
-#define SYSTEM_NET_WEBCONNECTIONDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1CBF6100)
-#define SYSTEM_NET_WEBCONNECTIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CBF60F0)
+#define SYSTEM_NET_WEBCONNECTIONDATA_GET_READSTATE_OFFSET UNITYSDK_OFFSET(0x1E354A90)
+#define SYSTEM_NET_WEBCONNECTIONDATA_GET_REQUEST_OFFSET UNITYSDK_OFFSET(0x1E354A70)
+#define SYSTEM_NET_WEBCONNECTIONDATA_SET_READSTATE_OFFSET UNITYSDK_OFFSET(0x1E354AA0)
+#define SYSTEM_NET_WEBCONNECTIONDATA_SET_REQUEST_OFFSET UNITYSDK_OFFSET(0x1E354A80)
+#define SYSTEM_NET_WEBCONNECTIONDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E354A60)
+#define SYSTEM_NET_WEBCONNECTIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E354A50)
 
 namespace System::Net
 {
@@ -24,10 +24,10 @@ namespace System::Net
 	{
 	public:
 		::System::IO::Stream* stream; // 0x10
-		::Il2CppArray<::System::String*>* Challenge; // 0x18
+		::System::Version* ProxyVersion; // 0x18
 		::System::Version* Version; // 0x20
-		::System::Version* ProxyVersion; // 0x28
-		::System::Net::HttpWebRequest* _request; // 0x30
+		::System::Net::HttpWebRequest* _request; // 0x28
+		::Il2CppArray<::System::String*>* Challenge; // 0x30
 		::System::Net::WebHeaderCollection* Headers; // 0x38
 		::System::String* StatusDescription; // 0x40
 		::System::Int32 StatusCode; // 0x48

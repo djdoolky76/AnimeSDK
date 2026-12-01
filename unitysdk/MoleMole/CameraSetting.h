@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_CAMERASETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x11E689E0)
+#define MOLEMOLE_CAMERASETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1363B870)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraSetting_TypeDefinitionIndex = 58711;
+	inline static constexpr unsigned int CameraSetting_TypeDefinitionIndex = 53221;
 
 	class CameraSetting : public ::System::Object
 	{

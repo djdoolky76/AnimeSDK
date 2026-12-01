@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int Initialization_SynchronizeInputs_TypeDefinitionIndex = 5534;
+	inline static constexpr unsigned int Initialization_SynchronizeInputs_TypeDefinitionIndex = 5537;
 
 	struct alignas(4) Initialization_SynchronizeInputs
 	{

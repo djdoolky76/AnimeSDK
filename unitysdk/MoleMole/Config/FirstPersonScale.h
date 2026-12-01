@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_FIRSTPERSONSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x16543310)
+#define MOLEMOLE_CONFIG_FIRSTPERSONSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB23740)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int FirstPersonScale_TypeDefinitionIndex = 59485;
+	inline static constexpr unsigned int FirstPersonScale_TypeDefinitionIndex = 60555;
 
 	class FirstPersonScale : public ::System::Object
 	{
@@ -17,8 +17,10 @@ namespace MoleMole::Config
 		::System::Single Fov_Change_Per; // 0x1C
 		::System::Single Pitch; // 0x20
 		::System::Single Yaw; // 0x24
-		::System::Single MoveX; // 0x28
-		::System::Single MoveY; // 0x2C
+		::System::Single Roll; // 0x28
+		::System::Single MoveX; // 0x2C
+		::System::Single MoveY; // 0x30
+		::System::Single UpDownHeightSensitivity; // 0x34
 
 		::System::Void _ctor()
 		{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITYENGINE_UI_EXTENSION_TERMID_GET_ID_OFFSET UNITYSDK_OFFSET(0x359320)
-#define UNITYENGINE_UI_EXTENSION_TERMID__CTOR_OFFSET UNITYSDK_OFFSET(0x359150)
+#define UNITYENGINE_UI_EXTENSION_TERMID_GET_ID_OFFSET UNITYSDK_OFFSET(0x38C9A0)
+#define UNITYENGINE_UI_EXTENSION_TERMID__CTOR_OFFSET UNITYSDK_OFFSET(0x38C830)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int TermID_TypeDefinitionIndex = 83097;
+	inline static constexpr unsigned int TermID_TypeDefinitionIndex = 54860;
 
 	struct alignas(4) TermID
 	{

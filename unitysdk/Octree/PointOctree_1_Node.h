@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Octree
 {
-	inline static constexpr unsigned int PointOctree_1_Node_TypeDefinitionIndex = 66463;
+	inline static constexpr unsigned int PointOctree_1_Node_TypeDefinitionIndex = 94501;
 
 	template <typename T>
 	struct alignas(8) PointOctree_1_Node

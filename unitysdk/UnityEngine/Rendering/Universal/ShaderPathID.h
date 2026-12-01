@@ -3,18 +3,18 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ShaderPathID_TypeDefinitionIndex = 27120;
+	inline static constexpr unsigned int ShaderPathID_TypeDefinitionIndex = 27656;
 
 	enum class ShaderPathID : ::System::Int32
 	{
-		ParticlesLit = 4,
 		Count = 8,
-		BakedLit = 7,
-		ParticlesSimpleLit = 5,
 		TerrainLit = 3,
-		Unlit = 2,
+		ParticlesUnlit = 6,
 		SimpleLit = 1,
 		Lit = 0,
-		ParticlesUnlit = 6,
+		Unlit = 2,
+		BakedLit = 7,
+		ParticlesLit = 4,
+		ParticlesSimpleLit = 5,
 	};
 }

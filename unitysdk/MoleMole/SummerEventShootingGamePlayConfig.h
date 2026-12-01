@@ -9,11 +9,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_SUMMEREVENTSHOOTINGGAMEPLAYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1311C180)
+#define MOLEMOLE_SUMMEREVENTSHOOTINGGAMEPLAYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17D63C80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SummerEventShootingGamePlayConfig_TypeDefinitionIndex = 48070;
+	inline static constexpr unsigned int SummerEventShootingGamePlayConfig_TypeDefinitionIndex = 75718;
 
 	class SummerEventShootingGamePlayConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

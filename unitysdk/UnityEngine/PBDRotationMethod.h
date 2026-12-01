@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PBDRotationMethod_TypeDefinitionIndex = 18304;
+	inline static constexpr unsigned int PBDRotationMethod_TypeDefinitionIndex = 18875;
 
 	enum class PBDRotationMethod : ::System::Int32
 	{

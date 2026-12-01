@@ -4,7 +4,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeConstants_TypeDefinitionIndex = 31117;
+	inline static constexpr unsigned int StateTreeConstants_TypeDefinitionIndex = 32026;
 
 	class StateTreeConstants : public ::System::Object
 	{

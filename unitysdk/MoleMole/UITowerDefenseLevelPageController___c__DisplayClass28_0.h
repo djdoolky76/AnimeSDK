@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class PIDHOLGGLAC;
+class AFIJCBEIPGO;
 namespace MoleMole { class UITowerDefenseLevelPageController; }
 
-#define MOLEMOLE_UITOWERDEFENSELEVELPAGECONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13BBCC60)
-#define MOLEMOLE_UITOWERDEFENSELEVELPAGECONTROLLER___C__DISPLAYCLASS28_0__REFRESHLEVELLIST_B__0_OFFSET UNITYSDK_OFFSET(0x13BBCC70)
+#define MOLEMOLE_UITOWERDEFENSELEVELPAGECONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18752750)
+#define MOLEMOLE_UITOWERDEFENSELEVELPAGECONTROLLER___C__DISPLAYCLASS28_0__REFRESHLEVELLIST_B__0_OFFSET UNITYSDK_OFFSET(0x18752760)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITowerDefenseLevelPageController___c__DisplayClass28_0_TypeDefinitionIndex = 45983;
+	inline static constexpr unsigned int UITowerDefenseLevelPageController___c__DisplayClass28_0_TypeDefinitionIndex = 42681;
 
 	class UITowerDefenseLevelPageController___c__DisplayClass28_0 : public ::System::Object
 	{
 	public:
-		::PIDHOLGGLAC* template_; // 0x10
-		::MoleMole::UITowerDefenseLevelPageController* __4__this; // 0x18
+		::MoleMole::UITowerDefenseLevelPageController* __4__this; // 0x10
+		::AFIJCBEIPGO* template_; // 0x18
 
 		::System::Void _ctor()
 		{

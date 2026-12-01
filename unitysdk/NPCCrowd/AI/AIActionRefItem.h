@@ -4,11 +4,11 @@
 
 namespace NPCCrowd::AI { class IAIActionConfig; }
 
-#define NPCCROWD_AI_AIACTIONREFITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x105D2540)
+#define NPCCROWD_AI_AIACTIONREFITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x12097550)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionRefItem_TypeDefinitionIndex = 45691;
+	inline static constexpr unsigned int AIActionRefItem_TypeDefinitionIndex = 86927;
 
 	class AIActionRefItem : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 namespace MoleMole::Config { class UISpecialNumGroup; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_STRINGUISPECIALNUM_GET_OFFSET UNITYSDK_OFFSET(0x1279E950)
-#define MOLEMOLE_CONFIG_STRINGUISPECIALNUM__CTOR_OFFSET UNITYSDK_OFFSET(0x12783290)
+#define MOLEMOLE_CONFIG_STRINGUISPECIALNUM_GET_OFFSET UNITYSDK_OFFSET(0x1C159AD0)
+#define MOLEMOLE_CONFIG_STRINGUISPECIALNUM__CTOR_OFFSET UNITYSDK_OFFSET(0x1C13D7E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int StringUISpecialNum_TypeDefinitionIndex = 39081;
+	inline static constexpr unsigned int StringUISpecialNum_TypeDefinitionIndex = 66291;
 
 	class StringUISpecialNum : public ::MoleMole::Config::BaseObjectUISpecialNum
 	{

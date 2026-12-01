@@ -4,7 +4,7 @@
 
 namespace LyraSector
 {
-	inline static constexpr unsigned int LyraBuildData_TypeDefinitionIndex = 26335;
+	inline static constexpr unsigned int LyraBuildData_TypeDefinitionIndex = 27054;
 
 	class LyraBuildData : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int GraphDictionaryFormatter_2_TypeDefinitionIndex = 29161;
+	inline static constexpr unsigned int GraphDictionaryFormatter_2_TypeDefinitionIndex = 31075;
 
 	template <typename T1, typename T2>
 	class GraphDictionaryFormatter_2

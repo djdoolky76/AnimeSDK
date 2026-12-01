@@ -6,28 +6,28 @@
 #include "unitysdk/System/NumberBuffer.h"
 #include "unitysdk/System/Span_1_9011FAD97750D224.h"
 
-#define SYSTEM_BUFFERS_TEXT_UTF8FORMATTER_TRYFORMATDECIMALE_OFFSET UNITYSDK_OFFSET(0x1F41D780)
-#define SYSTEM_BUFFERS_TEXT_UTF8FORMATTER_TRYFORMATDECIMALF_OFFSET UNITYSDK_OFFSET(0x1F41D140)
-#define SYSTEM_BUFFERS_TEXT_UTF8FORMATTER_TRYFORMATDECIMALG_OFFSET UNITYSDK_OFFSET(0x1F41C730)
-#define SYSTEM_BUFFERS_TEXT_UTF8FORMATTER_TRYFORMAT_OFFSET UNITYSDK_OFFSET(0x1F41B8C0)
-#define SYSTEM_BUFFERS_TEXT_UTF8FORMATTER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F41DFE0)
+#define SYSTEM_BUFFERS_TEXT_UTF8FORMATTER_TRYFORMATDECIMALE_OFFSET UNITYSDK_OFFSET(0x20A86A40)
+#define SYSTEM_BUFFERS_TEXT_UTF8FORMATTER_TRYFORMATDECIMALF_OFFSET UNITYSDK_OFFSET(0x20A86400)
+#define SYSTEM_BUFFERS_TEXT_UTF8FORMATTER_TRYFORMATDECIMALG_OFFSET UNITYSDK_OFFSET(0x20A859F0)
+#define SYSTEM_BUFFERS_TEXT_UTF8FORMATTER_TRYFORMAT_OFFSET UNITYSDK_OFFSET(0x20A84B80)
+#define SYSTEM_BUFFERS_TEXT_UTF8FORMATTER__CCTOR_OFFSET UNITYSDK_OFFSET(0x20A872A0)
 
 namespace System::Buffers::Text
 {
-	inline static constexpr unsigned int Utf8Formatter_TypeDefinitionIndex = 6596;
+	inline static constexpr unsigned int Utf8Formatter_TypeDefinitionIndex = 6599;
 
 	class Utf8Formatter : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::UInt32>** StaticGet_DayAbbreviationsLowercase()
+		static ::Il2CppArray<::System::UInt32>** StaticGet_MonthAbbreviationsLowercase()
 		{
 			return (::Il2CppArray<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(Utf8Formatter_TypeDefinitionIndex)->GetStaticField(0x59D0);
 		}
-		static ::Il2CppArray<::System::UInt32>** StaticGet_MonthAbbreviationsLowercase()
+		static ::Il2CppArray<::System::UInt32>** StaticGet_MonthAbbreviations()
 		{
 			return (::Il2CppArray<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(Utf8Formatter_TypeDefinitionIndex)->GetStaticField(0x59D8);
 		}
-		static ::Il2CppArray<::System::UInt32>** StaticGet_MonthAbbreviations()
+		static ::Il2CppArray<::System::UInt32>** StaticGet_DayAbbreviationsLowercase()
 		{
 			return (::Il2CppArray<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(Utf8Formatter_TypeDefinitionIndex)->GetStaticField(0x59E0);
 		}

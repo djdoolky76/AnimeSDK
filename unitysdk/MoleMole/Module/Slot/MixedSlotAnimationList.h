@@ -5,12 +5,12 @@
 namespace MoleMole::Module::Slot { class MixedSlotAnimation; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MODULE_SLOT_MIXEDSLOTANIMATIONLIST_SETUP_OFFSET UNITYSDK_OFFSET(0x135B04D0)
-#define MOLEMOLE_MODULE_SLOT_MIXEDSLOTANIMATIONLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x135B06D0)
+#define MOLEMOLE_MODULE_SLOT_MIXEDSLOTANIMATIONLIST_SETUP_OFFSET UNITYSDK_OFFSET(0x15134BB0)
+#define MOLEMOLE_MODULE_SLOT_MIXEDSLOTANIMATIONLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x15134DB0)
 
 namespace MoleMole::Module::Slot
 {
-	inline static constexpr unsigned int MixedSlotAnimationList_TypeDefinitionIndex = 75004;
+	inline static constexpr unsigned int MixedSlotAnimationList_TypeDefinitionIndex = 95343;
 
 	class MixedSlotAnimationList : public ::UnityEngine::MonoBehaviour
 	{
@@ -28,7 +28,7 @@ namespace MoleMole::Module::Slot
 		::MoleMole::Module::Slot::MixedSlotAnimation* Slot11Config; // 0x68
 		::MoleMole::Module::Slot::MixedSlotAnimation* Slot12Config; // 0x70
 		::MoleMole::Module::Slot::MixedSlotAnimation* Slot13Config; // 0x78
-		::System::Collections::Generic::List_1<::MoleMole::Module::Slot::MixedSlotAnimation*>* HKHIDEAKNNE; // 0x80
+		::System::Collections::Generic::List_1<::MoleMole::Module::Slot::MixedSlotAnimation*>* NBBAMGKMKGB; // 0x80
 
 		::System::Void _ctor()
 		{

@@ -10,21 +10,21 @@ namespace MoleMole::Config { class RaycastHitWallEffectConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_BATTLE_BULLETHOLECONFIGOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x12756550)
+#define MOLEMOLE_BATTLE_BULLETHOLECONFIGOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x13DFFD50)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int BulletHoleConfigObject_TypeDefinitionIndex = 74074;
+	inline static constexpr unsigned int BulletHoleConfigObject_TypeDefinitionIndex = 73298;
 
 	class BulletHoleConfigObject : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::MoleMole::Config::EffectTimeSegmentConfig*>* EffectSegmentList; // 0x10
-		::MoleMole::Config::RaycastHitWallEffectConfig* rayConfig; // 0x18
+		::MoleMole::Config::RaycastHitWallEffectConfig* rayConfig; // 0x10
+		::System::Collections::Generic::List_1<::MoleMole::Config::EffectTimeSegmentConfig*>* EffectSegmentList; // 0x18
 		::System::String* OverrideShakeKey; // 0x20
 		::MoleMole::Battle::BulletHoleUpdateStrategy posUpdateStrategy; // 0x28
-		::MoleMole::BulletDamageDecalType CharacterDecalType; // 0x2C
-		::MoleMole::Battle::DebugColor debugColor; // 0x30
+		::MoleMole::Battle::DebugColor debugColor; // 0x2C
+		::MoleMole::BulletDamageDecalType CharacterDecalType; // 0x4C
 
 		::System::Void _ctor()
 		{

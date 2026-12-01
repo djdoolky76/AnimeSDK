@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnCanvasGroupChangedHandler_TypeDefinitionIndex = 31413;
+	inline static constexpr unsigned int IAsyncOnCanvasGroupChangedHandler_TypeDefinitionIndex = 32321;
 
 	class IAsyncOnCanvasGroupChangedHandler
 	{

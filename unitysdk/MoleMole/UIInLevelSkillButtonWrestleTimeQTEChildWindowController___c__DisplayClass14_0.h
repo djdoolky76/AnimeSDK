@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class GCIMMDDIFBJ;
+class JCDKDPFBJEG;
 
-#define MOLEMOLE_UIINLEVELSKILLBUTTONWRESTLETIMEQTECHILDWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x175F3050)
-#define MOLEMOLE_UIINLEVELSKILLBUTTONWRESTLETIMEQTECHILDWINDOWCONTROLLER___C__DISPLAYCLASS14_0__PLAYSUCCESSCIRCLEANIM_B__0_OFFSET UNITYSDK_OFFSET(0x175F3060)
+#define MOLEMOLE_UIINLEVELSKILLBUTTONWRESTLETIMEQTECHILDWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A79DC80)
+#define MOLEMOLE_UIINLEVELSKILLBUTTONWRESTLETIMEQTECHILDWINDOWCONTROLLER___C__DISPLAYCLASS14_0__PLAYSUCCESSCIRCLEANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1A79DC90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelSkillButtonWrestleTimeQTEChildWindowController___c__DisplayClass14_0_TypeDefinitionIndex = 86392;
+	inline static constexpr unsigned int UIInLevelSkillButtonWrestleTimeQTEChildWindowController___c__DisplayClass14_0_TypeDefinitionIndex = 57690;
 
 	class UIInLevelSkillButtonWrestleTimeQTEChildWindowController___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::GCIMMDDIFBJ* anim; // 0x10
+		::JCDKDPFBJEG* anim; // 0x10
 
 		::System::Void _ctor()
 		{

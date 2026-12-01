@@ -4,24 +4,24 @@
 
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_TIMELINE_MATERIALCOMPRECORDERINFO___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6DBC30)
-#define MOLEMOLE_TIMELINE_MATERIALCOMPRECORDERINFO___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6DBC70)
-#define MOLEMOLE_TIMELINE_MATERIALCOMPRECORDERINFO___C__GETFRAMETIMES_B__36_0_OFFSET UNITYSDK_OFFSET(0x1F6DBC80)
+#define MOLEMOLE_TIMELINE_MATERIALCOMPRECORDERINFO___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20DEA270)
+#define MOLEMOLE_TIMELINE_MATERIALCOMPRECORDERINFO___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20DEA2B0)
+#define MOLEMOLE_TIMELINE_MATERIALCOMPRECORDERINFO___C__GETFRAMETIMES_B__36_0_OFFSET UNITYSDK_OFFSET(0x20DEA2C0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int MaterialCompRecorderInfo___c_TypeDefinitionIndex = 32256;
+	inline static constexpr unsigned int MaterialCompRecorderInfo___c_TypeDefinitionIndex = 33164;
 
 	class MaterialCompRecorderInfo___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(MaterialCompRecorderInfo___c_TypeDefinitionIndex)->GetStaticField(0x28EE0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(MaterialCompRecorderInfo___c_TypeDefinitionIndex)->GetStaticField(0x2A2D0);
 		}
 		static ::System::Comparison_1<::System::Double>** StaticGet___9__36_0()
 		{
-			return (::System::Comparison_1<::System::Double>**)Il2CppClass::FromTypeDefinitionIndex(MaterialCompRecorderInfo___c_TypeDefinitionIndex)->GetStaticField(0x28EE8);
+			return (::System::Comparison_1<::System::Double>**)Il2CppClass::FromTypeDefinitionIndex(MaterialCompRecorderInfo___c_TypeDefinitionIndex)->GetStaticField(0x2A2D8);
 		}
 
 		static ::System::Void _cctor()

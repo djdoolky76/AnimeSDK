@@ -3,12 +3,12 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int EAIActionTagHandlerSource_TypeDefinitionIndex = 54639;
+	inline static constexpr unsigned int EAIActionTagHandlerSource_TypeDefinitionIndex = 67989;
 
 	enum class EAIActionTagHandlerSource : ::System::Byte
 	{
-		PathMask = 1,
 		TagAction = 2,
 		Unknown = 0,
+		PathMask = 1,
 	};
 }

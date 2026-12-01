@@ -1,5 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/NAPRenderPipeline0/ESupportedGIType.h"
 #include "unitysdk/UnityEngine/Bounds.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
@@ -15,18 +16,18 @@ namespace UnityEngine::Rendering::Universal { class WeatherGroupScriptableObject
 namespace UnityEngine::Rendering::Universal::WeatherSystem { class LocalWeatherSubVolume; }
 namespace UnityEngine::Rendering::Universal::WeatherSystem { class LocalWeatherVolumeContext; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_GETVALIDLOCALVOLUMECONTEXT_OFFSET UNITYSDK_OFFSET(0x1CF03850)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_GET_CAMERAISINVOLUME_OFFSET UNITYSDK_OFFSET(0x1CF03390)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x1CF033A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1CF036D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1CF03640)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1CF033B0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_REFRESHLINKEDOBJECTSTATE_OFFSET UNITYSDK_OFFSET(0x1CF03480)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF04180)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_GETVALIDLOCALVOLUMECONTEXT_OFFSET UNITYSDK_OFFSET(0x1E5246A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_GET_CAMERAISINVOLUME_OFFSET UNITYSDK_OFFSET(0x1E5241E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x1E5241F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1E524520)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1E524490)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1E524200)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME_REFRESHLINKEDOBJECTSTATE_OFFSET UNITYSDK_OFFSET(0x1E5242D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_LOCALWEATHERVOLUME__CTOR_OFFSET UNITYSDK_OFFSET(0x1E524FF0)
 
 namespace UnityEngine::Rendering::Universal::WeatherSystem
 {
-	inline static constexpr unsigned int LocalWeatherVolume_TypeDefinitionIndex = 27182;
+	inline static constexpr unsigned int LocalWeatherVolume_TypeDefinitionIndex = 27766;
 
 	class LocalWeatherVolume : public ::UnityEngine::MonoBehaviour
 	{
@@ -50,17 +51,20 @@ namespace UnityEngine::Rendering::Universal::WeatherSystem
 		::System::Byte _padding3[0x4];
 		::UnityEngine::Texture* rainHeightMap; // 0x60
 		::UnityEngine::Vector4 rainHeightMapParams; // 0x68
-		::System::Boolean cameraIsInVolume; // 0x78
+		::System::Boolean overrideGlobalSupportedGIType; // 0x78
 		::System::Byte _padding4[0x3];
-		::System::Single weight; // 0x7C
-		::System::Single preWeight; // 0x80
-		::System::Byte _padding5[0x4];
-		::UnityEngine::Rendering::Universal::WeatherConfigScriptableObject* cachedWeatherConfig; // 0x88
-		::System::Int32 cachedLayer; // 0x90
-		::UnityEngine::Bounds defaultBoundBox; // 0x94
-		::UnityEngine::Vector3 preCameraPos; // 0xAC
-		::UnityEngine::Rendering::Universal::WeatherConfigScriptableObject* preWeatherConfig; // 0xB8
-		::UnityEngine::Rendering::Universal::WeatherSystem::LocalWeatherVolumeContext* m_CachedVolumeContext; // 0xC0
+		::UnityEngine::NAPRenderPipeline0::ESupportedGIType supportedGIType; // 0x7C
+		::System::Boolean cameraIsInVolume; // 0x80
+		::System::Byte _padding5[0x3];
+		::System::Single weight; // 0x84
+		::System::Single preWeight; // 0x88
+		::System::Byte _padding6[0x4];
+		::UnityEngine::Rendering::Universal::WeatherConfigScriptableObject* cachedWeatherConfig; // 0x90
+		::System::Int32 cachedLayer; // 0x98
+		::UnityEngine::Bounds defaultBoundBox; // 0x9C
+		::UnityEngine::Vector3 preCameraPos; // 0xB4
+		::UnityEngine::Rendering::Universal::WeatherConfigScriptableObject* preWeatherConfig; // 0xC0
+		::UnityEngine::Rendering::Universal::WeatherSystem::LocalWeatherVolumeContext* m_CachedVolumeContext; // 0xC8
 
 		::System::Void _ctor()
 		{

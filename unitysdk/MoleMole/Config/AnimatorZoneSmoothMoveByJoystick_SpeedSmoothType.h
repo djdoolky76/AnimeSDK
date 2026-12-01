@@ -3,14 +3,14 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorZoneSmoothMoveByJoystick_SpeedSmoothType_TypeDefinitionIndex = 52829;
+	inline static constexpr unsigned int AnimatorZoneSmoothMoveByJoystick_SpeedSmoothType_TypeDefinitionIndex = 51423;
 
 	enum class AnimatorZoneSmoothMoveByJoystick_SpeedSmoothType : ::System::Int32
 	{
-		SpringDamp = 4,
-		None = 0,
-		Instant = 1,
-		Fixed = 2,
 		Lerp = 3,
+		SpringDamp = 4,
+		Instant = 1,
+		None = 0,
+		Fixed = 2,
 	};
 }

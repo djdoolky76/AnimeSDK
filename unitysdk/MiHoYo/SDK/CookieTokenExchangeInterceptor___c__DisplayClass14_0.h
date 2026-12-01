@@ -4,12 +4,12 @@
 
 namespace MiHoYo::SDK { class MiHoYoSDKWebViewManager; }
 
-#define MIHOYO_SDK_COOKIETOKENEXCHANGEINTERCEPTOR___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA59290)
-#define MIHOYO_SDK_COOKIETOKENEXCHANGEINTERCEPTOR___C__DISPLAYCLASS14_0__SCHEDULECLEARANDCONSUMEFLAG_B__0_OFFSET UNITYSDK_OFFSET(0x1FA592A0)
+#define MIHOYO_SDK_COOKIETOKENEXCHANGEINTERCEPTOR___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x211D60A0)
+#define MIHOYO_SDK_COOKIETOKENEXCHANGEINTERCEPTOR___C__DISPLAYCLASS14_0__SCHEDULECLEARANDCONSUMEFLAG_B__0_OFFSET UNITYSDK_OFFSET(0x211D60B0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int CookieTokenExchangeInterceptor___c__DisplayClass14_0_TypeDefinitionIndex = 35642;
+	inline static constexpr unsigned int CookieTokenExchangeInterceptor___c__DisplayClass14_0_TypeDefinitionIndex = 36557;
 
 	class CookieTokenExchangeInterceptor___c__DisplayClass14_0 : public ::System::Object
 	{

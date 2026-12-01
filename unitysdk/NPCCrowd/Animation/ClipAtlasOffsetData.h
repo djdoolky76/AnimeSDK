@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_CLIPATLASOFFSETDATA_EQUALS_OFFSET UNITYSDK_OFFSET(0x633470)
-#define NPCCROWD_ANIMATION_CLIPATLASOFFSETDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x105F3E40)
+#define NPCCROWD_ANIMATION_CLIPATLASOFFSETDATA_EQUALS_OFFSET UNITYSDK_OFFSET(0x71F8A0)
+#define NPCCROWD_ANIMATION_CLIPATLASOFFSETDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x120B9270)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int ClipAtlasOffsetData_TypeDefinitionIndex = 77290;
+	inline static constexpr unsigned int ClipAtlasOffsetData_TypeDefinitionIndex = 92986;
 
 	struct alignas(4) ClipAtlasOffsetData
 	{
 		static ::NPCCrowd::Animation::ClipAtlasOffsetData* StaticGet_Unloaded()
 		{
-			return (::NPCCrowd::Animation::ClipAtlasOffsetData*)Il2CppClass::FromTypeDefinitionIndex(ClipAtlasOffsetData_TypeDefinitionIndex)->GetStaticField(0xDE70);
+			return (::NPCCrowd::Animation::ClipAtlasOffsetData*)Il2CppClass::FromTypeDefinitionIndex(ClipAtlasOffsetData_TypeDefinitionIndex)->GetStaticField(0xF5F0);
 		}
 		::System::Int32 clipStartFrame; // 0x10
 		::System::Int32 atlasOffsetX; // 0x14

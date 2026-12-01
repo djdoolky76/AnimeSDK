@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB2_ValidationLevel_TypeDefinitionIndex = 96223;
+	inline static constexpr unsigned int MB2_ValidationLevel_TypeDefinitionIndex = 100269;
 
 	enum class MB2_ValidationLevel : ::System::Int32
 	{

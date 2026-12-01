@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/BehaviorReference.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_BEHAVIORTREEREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD0DE20)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_BEHAVIORTREEREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x2143EA50)
 
 namespace BehaviorDesigner::Runtime::Tasks
 {
-	inline static constexpr unsigned int BehaviorTreeReference_TypeDefinitionIndex = 33517;
+	inline static constexpr unsigned int BehaviorTreeReference_TypeDefinitionIndex = 34425;
 
 	class BehaviorTreeReference : public ::BehaviorDesigner::Runtime::Tasks::BehaviorReference
 	{

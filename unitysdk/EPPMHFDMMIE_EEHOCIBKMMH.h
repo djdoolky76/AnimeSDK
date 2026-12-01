@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NCDBOLPGMJP.h"
+
+class JCDKDPFBJEG;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIAutoBattleEquipIconWidgetController; }
+namespace MoleMole { class UIControlCollection; }
+template <typename T> class DKHLMKMHCDN_1;
+
+#define EPPMHFDMMIE_EEHOCIBKMMH_BFDDBAJDIJF_OFFSET UNITYSDK_OFFSET(0x12F39DF0)
+#define EPPMHFDMMIE_EEHOCIBKMMH_BLDPMHBAJON_OFFSET UNITYSDK_OFFSET(0x12F39D40)
+#define EPPMHFDMMIE_EEHOCIBKMMH_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x12F39D50)
+#define EPPMHFDMMIE_EEHOCIBKMMH_IKEEEOJDOLH_OFFSET UNITYSDK_OFFSET(0x12F39E10)
+#define EPPMHFDMMIE_EEHOCIBKMMH_IPDIJGHMBEM_OFFSET UNITYSDK_OFFSET(0x12F39E00)
+#define EPPMHFDMMIE_EEHOCIBKMMH_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x12F39CB0)
+#define EPPMHFDMMIE_EEHOCIBKMMH_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x12F39B30)
+#define EPPMHFDMMIE_EEHOCIBKMMH__CTOR_OFFSET UNITYSDK_OFFSET(0x12F39D30)
+
+inline static constexpr unsigned int EPPMHFDMMIE_EEHOCIBKMMH_TypeDefinitionIndex = 67136;
+
+class EPPMHFDMMIE_EEHOCIBKMMH : public ::NCDBOLPGMJP
+{
+public:
+	::JCDKDPFBJEG* _OFGPJEKADJN_k__BackingField; // 0x18
+	::DKHLMKMHCDN_1<::MoleMole::UIAutoBattleEquipIconWidgetController*>* _EEBFOEOLOIM_k__BackingField; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPPMHFDMMIE_EEHOCIBKMMH__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + EPPMHFDMMIE_EEHOCIBKMMH_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::System::Void BLDPMHBAJON(::JCDKDPFBJEG* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::JCDKDPFBJEG*))((::PBYTE)hIl2Cpp + EPPMHFDMMIE_EEHOCIBKMMH_BLDPMHBAJON_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void HLFIANNEPJE(::LMFCMMCLHCM* JHCNJMPAMGC, ::MoleMole::UIControlCollection* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + EPPMHFDMMIE_EEHOCIBKMMH_HLFIANNEPJE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::System::Void BFDDBAJDIJF(::DKHLMKMHCDN_1<::MoleMole::UIAutoBattleEquipIconWidgetController*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKHLMKMHCDN_1<::MoleMole::UIAutoBattleEquipIconWidgetController*>*))((::PBYTE)hIl2Cpp + EPPMHFDMMIE_EEHOCIBKMMH_BFDDBAJDIJF_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::DKHLMKMHCDN_1<::MoleMole::UIAutoBattleEquipIconWidgetController*>* IPDIJGHMBEM()
+	{
+		return ((::DKHLMKMHCDN_1<::MoleMole::UIAutoBattleEquipIconWidgetController*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + EPPMHFDMMIE_EEHOCIBKMMH_IPDIJGHMBEM_OFFSET))(this);
+	}
+
+	::JCDKDPFBJEG* IKEEEOJDOLH()
+	{
+		return ((::JCDKDPFBJEG*(*)(::PVOID))((::PBYTE)hIl2Cpp + EPPMHFDMMIE_EEHOCIBKMMH_IKEEEOJDOLH_OFFSET))(this);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPPMHFDMMIE_EEHOCIBKMMH_OOMHGIGLFKE_OFFSET))(this);
+	}
+};

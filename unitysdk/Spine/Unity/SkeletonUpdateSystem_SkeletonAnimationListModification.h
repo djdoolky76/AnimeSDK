@@ -7,7 +7,7 @@ namespace Spine::Unity { class SkeletonAnimationBase; }
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SkeletonUpdateSystem_SkeletonAnimationListModification_TypeDefinitionIndex = 38215;
+	inline static constexpr unsigned int SkeletonUpdateSystem_SkeletonAnimationListModification_TypeDefinitionIndex = 39135;
 
 	struct alignas(8) SkeletonUpdateSystem_SkeletonAnimationListModification
 	{

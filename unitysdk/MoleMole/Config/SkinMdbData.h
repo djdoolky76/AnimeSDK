@@ -5,11 +5,11 @@
 namespace MoleMole::Config { class SkinMdbDataOfRenderer; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_SKINMDBDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xFFED940)
+#define MOLEMOLE_CONFIG_SKINMDBDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8E67D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SkinMdbData_TypeDefinitionIndex = 76628;
+	inline static constexpr unsigned int SkinMdbData_TypeDefinitionIndex = 75243;
 
 	class SkinMdbData : public ::System::Object
 	{

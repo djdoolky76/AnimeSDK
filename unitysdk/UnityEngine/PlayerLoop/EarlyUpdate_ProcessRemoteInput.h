@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_ProcessRemoteInput_TypeDefinitionIndex = 5562;
+	inline static constexpr unsigned int EarlyUpdate_ProcessRemoteInput_TypeDefinitionIndex = 5565;
 
 	struct alignas(4) EarlyUpdate_ProcessRemoteInput
 	{

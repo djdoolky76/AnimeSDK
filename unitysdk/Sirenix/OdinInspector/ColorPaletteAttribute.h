@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_COLORPALETTEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB7FF10)
-#define SIRENIX_ODININSPECTOR_COLORPALETTEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7FF00)
+#define SIRENIX_ODININSPECTOR_COLORPALETTEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212D9630)
+#define SIRENIX_ODININSPECTOR_COLORPALETTEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9620)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ColorPaletteAttribute_TypeDefinitionIndex = 7278;
+	inline static constexpr unsigned int ColorPaletteAttribute_TypeDefinitionIndex = 7283;
 
 	class ColorPaletteAttribute : public ::System::Attribute
 	{

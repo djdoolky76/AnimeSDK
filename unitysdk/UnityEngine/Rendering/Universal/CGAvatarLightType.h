@@ -3,12 +3,12 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int CGAvatarLightType_TypeDefinitionIndex = 27256;
+	inline static constexpr unsigned int CGAvatarLightType_TypeDefinitionIndex = 28280;
 
 	enum class CGAvatarLightType : ::System::UInt32
 	{
-		NoGradient = 1,
-		AttenuationOnly = 2,
 		Gradient = 0,
+		AttenuationOnly = 2,
+		NoGradient = 1,
 	};
 }

@@ -1,0 +1,81 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DPIOKDHLOJJ.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class HMFKLNIKKFM;
+class OFENPLEEMLL;
+namespace MoleMole { class UITabBtn03RowWidgetController; }
+template <typename T> class DKHLMKMHCDN_1;
+template <typename T> class OFFOKECEPFF_1;
+
+#define HNKJDIACOAM_ALPIPAKILLK_OFFSET UNITYSDK_OFFSET(0x1C715C00)
+#define HNKJDIACOAM_CBKACONHBPC_OFFSET UNITYSDK_OFFSET(0x1C715C90)
+#define HNKJDIACOAM_CFFHIMNCBMO_OFFSET UNITYSDK_OFFSET(0x1C715570)
+#define HNKJDIACOAM_JHGJLEABILH_OFFSET UNITYSDK_OFFSET(0x1C7158E0)
+#define HNKJDIACOAM_KIEMPAOPOEL_OFFSET UNITYSDK_OFFSET(0x1C715A30)
+#define HNKJDIACOAM_LCJGPMGJBCO_OFFSET UNITYSDK_OFFSET(0x1C7155F0)
+#define HNKJDIACOAM_NOFKLBPAOKO_OFFSET UNITYSDK_OFFSET(0x1C715A20)
+#define HNKJDIACOAM_NPMKKNOLEGM_OFFSET UNITYSDK_OFFSET(0x1C715990)
+#define HNKJDIACOAM_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x1C715340)
+#define HNKJDIACOAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1C715890)
+
+inline static constexpr unsigned int HNKJDIACOAM_TypeDefinitionIndex = 42762;
+
+class HNKJDIACOAM : public ::DPIOKDHLOJJ
+{
+public:
+	::MoleMole::UITabBtn03RowWidgetController* MJOFNOBFGIG; // 0x50
+	::OFFOKECEPFF_1<::OFENPLEEMLL*>* _ACLOFJLBIPM_k__BackingField; // 0x58
+	::DKHLMKMHCDN_1<::MoleMole::UITabBtn03RowWidgetController*>* FHOAJHHGMMJ; // 0x60
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HNKJDIACOAM__CTOR_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + HNKJDIACOAM_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::System::Void CFFHIMNCBMO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HNKJDIACOAM_CFFHIMNCBMO_OFFSET))(this);
+	}
+
+	::System::Void LCJGPMGJBCO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HNKJDIACOAM_LCJGPMGJBCO_OFFSET))(this);
+	}
+
+	::System::Void JHGJLEABILH(::System::Boolean JHJHKGKICBB)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HNKJDIACOAM_JHGJLEABILH_OFFSET))(this, JHJHKGKICBB);
+	}
+
+	::System::Void NPMKKNOLEGM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HNKJDIACOAM_NPMKKNOLEGM_OFFSET))(this);
+	}
+
+	::System::Void NOFKLBPAOKO(::OFFOKECEPFF_1<::OFENPLEEMLL*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::OFENPLEEMLL*>*))((::PBYTE)hIl2Cpp + HNKJDIACOAM_NOFKLBPAOKO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void KIEMPAOPOEL(::OFENPLEEMLL* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFENPLEEMLL*))((::PBYTE)hIl2Cpp + HNKJDIACOAM_KIEMPAOPOEL_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void ALPIPAKILLK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HNKJDIACOAM_ALPIPAKILLK_OFFSET))(this);
+	}
+
+	::OFFOKECEPFF_1<::OFENPLEEMLL*>* CBKACONHBPC()
+	{
+		return ((::OFFOKECEPFF_1<::OFENPLEEMLL*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + HNKJDIACOAM_CBKACONHBPC_OFFSET))(this);
+	}
+};

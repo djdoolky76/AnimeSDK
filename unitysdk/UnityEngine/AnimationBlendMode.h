@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimationBlendMode_TypeDefinitionIndex = 6671;
+	inline static constexpr unsigned int AnimationBlendMode_TypeDefinitionIndex = 6674;
 
 	enum class AnimationBlendMode : ::System::Int32
 	{

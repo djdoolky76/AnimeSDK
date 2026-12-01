@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NDJMLGEEHAC.h"
+
+class KJJCPLMEJBJ;
+class NCADIOKJGCI;
+template <typename T> class GOCCJOEPPPC_1;
+template <typename T> class IIIGKKAOMKB_1;
+
+#define HOPAGHBLINB_KHJGFJDIDAK_HLEFLCIOPHE_OFFSET UNITYSDK_OFFSET(0x19CF2F90)
+#define HOPAGHBLINB_KHJGFJDIDAK_MBLEHIEHCOF_OFFSET UNITYSDK_OFFSET(0x19CF2C90)
+#define HOPAGHBLINB_KHJGFJDIDAK_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x19CF2B50)
+#define HOPAGHBLINB_KHJGFJDIDAK__CTOR_OFFSET UNITYSDK_OFFSET(0x19CF2C80)
+
+inline static constexpr unsigned int HOPAGHBLINB_KHJGFJDIDAK_TypeDefinitionIndex = 49326;
+
+class HOPAGHBLINB_KHJGFJDIDAK : public ::NDJMLGEEHAC
+{
+public:
+	::IIIGKKAOMKB_1<::System::Int32>* DGHDPIEIHKM; // 0x88
+	::GOCCJOEPPPC_1<::NCADIOKJGCI*>* FIBECBBJPNP; // 0x90
+	::GOCCJOEPPPC_1<::KJJCPLMEJBJ*>* PLENGGNLFKD; // 0x98
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOPAGHBLINB_KHJGFJDIDAK__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OnCreateProperty()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOPAGHBLINB_KHJGFJDIDAK_ONCREATEPROPERTY_OFFSET))(this);
+	}
+
+	::System::Void MBLEHIEHCOF(::System::Int32 ONFHHJELJBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HOPAGHBLINB_KHJGFJDIDAK_MBLEHIEHCOF_OFFSET))(this, ONFHHJELJBN);
+	}
+
+	::System::Int32 HLEFLCIOPHE()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HOPAGHBLINB_KHJGFJDIDAK_HLEFLCIOPHE_OFFSET))(this);
+	}
+};

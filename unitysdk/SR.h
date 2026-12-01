@@ -4,8 +4,8 @@
 
 namespace System { class String; }
 
-#define SR_FORMAT_1_OFFSET UNITYSDK_OFFSET(0x1D1ABD30)
-#define SR_FORMAT_OFFSET UNITYSDK_OFFSET(0x1D1ABCE0)
+#define SR_FORMAT_1_OFFSET UNITYSDK_OFFSET(0x1E8D3670)
+#define SR_FORMAT_OFFSET UNITYSDK_OFFSET(0x1E8D3620)
 
 inline static constexpr unsigned int SR_TypeDefinitionIndex = 2;
 

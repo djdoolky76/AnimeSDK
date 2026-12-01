@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_MONTAGECLIPDATAINDEX_ISVALID_OFFSET UNITYSDK_OFFSET(0x60E0B0)
+#define NPCCROWD_ANIMATION_MONTAGECLIPDATAINDEX_ISVALID_OFFSET UNITYSDK_OFFSET(0x64E170)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageClipDataIndex_TypeDefinitionIndex = 87881;
+	inline static constexpr unsigned int MontageClipDataIndex_TypeDefinitionIndex = 68516;
 
 	struct alignas(4) MontageClipDataIndex
 	{

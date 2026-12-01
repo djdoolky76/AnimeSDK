@@ -5,18 +5,18 @@
 namespace MoleMole { class UIGeneralTipsPopWindowController; }
 namespace MoleMole { class UIUrbanMapNavigationTeleportRowWidgetController; }
 
-#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13E76520)
-#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_B__3_OFFSET UNITYSDK_OFFSET(0x13E76530)
+#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A88BFF0)
+#define MOLEMOLE_UIURBANMAPNAVIGATIONTELEPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_B__3_OFFSET UNITYSDK_OFFSET(0x1A88C000)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapNavigationTeleportRowWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 93000;
+	inline static constexpr unsigned int UIUrbanMapNavigationTeleportRowWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 71217;
 
 	class UIUrbanMapNavigationTeleportRowWidgetController___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIUrbanMapNavigationTeleportRowWidgetController* __4__this; // 0x10
-		::MoleMole::UIGeneralTipsPopWindowController* tipController; // 0x18
+		::MoleMole::UIGeneralTipsPopWindowController* tipController; // 0x10
+		::MoleMole::UIUrbanMapNavigationTeleportRowWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

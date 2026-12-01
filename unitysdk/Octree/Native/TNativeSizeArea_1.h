@@ -5,7 +5,7 @@
 
 namespace Octree::Native
 {
-	inline static constexpr unsigned int TNativeSizeArea_1_TypeDefinitionIndex = 88779;
+	inline static constexpr unsigned int TNativeSizeArea_1_TypeDefinitionIndex = 47677;
 
 	template <typename T>
 	struct alignas(8) TNativeSizeArea_1

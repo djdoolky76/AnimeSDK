@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYOEMOTION_EMOTIONSETDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5953C0)
+#define MIHOYOEMOTION_EMOTIONSETDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB7E730)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int EmotionSetData_TypeDefinitionIndex = 38047;
+	inline static constexpr unsigned int EmotionSetData_TypeDefinitionIndex = 38982;
 
 	class EmotionSetData : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

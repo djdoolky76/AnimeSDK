@@ -10,11 +10,11 @@ namespace MoleMole::Config { class IAimModeCameraConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CHARACTERAIMMODECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19095280)
+#define MOLEMOLE_CONFIG_CHARACTERAIMMODECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D880070)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CharacterAimModeConfig_TypeDefinitionIndex = 47763;
+	inline static constexpr unsigned int CharacterAimModeConfig_TypeDefinitionIndex = 43509;
 
 	class CharacterAimModeConfig : public ::System::Object
 	{

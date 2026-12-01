@@ -3,12 +3,12 @@
 
 namespace MoleMole::MaterialPropertyModifierEnumDefine
 {
-	inline static constexpr unsigned int MatCapBlendMode_TypeDefinitionIndex = 45716;
+	inline static constexpr unsigned int MatCapBlendMode_TypeDefinitionIndex = 80412;
 
 	enum class MatCapBlendMode : ::System::Byte
 	{
-		Overlay = 2,
 		Add = 1,
+		Overlay = 2,
 		AlphaBlended = 0,
 	};
 }

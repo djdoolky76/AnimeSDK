@@ -4,12 +4,12 @@
 
 namespace MoleMole { class MonoGamepadScrollView; }
 
-#define MOLEMOLE_UIAUTOBATTLEPVEROWWIDGETCONTROLLER___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A13F990)
-#define MOLEMOLE_UIAUTOBATTLEPVEROWWIDGETCONTROLLER___C__DISPLAYCLASS3_0__ONUIINIT_B__0_OFFSET UNITYSDK_OFFSET(0x1A13F9A0)
+#define MOLEMOLE_UIAUTOBATTLEPVEROWWIDGETCONTROLLER___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B187D70)
+#define MOLEMOLE_UIAUTOBATTLEPVEROWWIDGETCONTROLLER___C__DISPLAYCLASS3_0__ONUIINIT_B__0_OFFSET UNITYSDK_OFFSET(0x1B187D80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAutoBattlePVERowWidgetController___c__DisplayClass3_0_TypeDefinitionIndex = 77421;
+	inline static constexpr unsigned int UIAutoBattlePVERowWidgetController___c__DisplayClass3_0_TypeDefinitionIndex = 61911;
 
 	class UIAutoBattlePVERowWidgetController___c__DisplayClass3_0 : public ::System::Object
 	{

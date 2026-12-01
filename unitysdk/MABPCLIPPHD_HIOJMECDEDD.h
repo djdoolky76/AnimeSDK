@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BIBFCODMFNO;
+class FELMBOMOFOK;
+class GIGOCLAKDMF;
+class JOLBMLIPGJM;
+
+#define MABPCLIPPHD_HIOJMECDEDD_BLFAGGDJACK_OFFSET UNITYSDK_OFFSET(0x216C94B0)
+#define MABPCLIPPHD_HIOJMECDEDD__CTOR_OFFSET UNITYSDK_OFFSET(0x216C8830)
+
+inline static constexpr unsigned int MABPCLIPPHD_HIOJMECDEDD_TypeDefinitionIndex = 18761;
+
+class MABPCLIPPHD_HIOJMECDEDD : public ::System::Object
+{
+public:
+	::Il2CppArray<::FELMBOMOFOK*>* LDLHNKGJODF; // 0x10
+	::GIGOCLAKDMF* BCEPDKEODDN; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MABPCLIPPHD_HIOJMECDEDD__CTOR_OFFSET))(this);
+	}
+
+	::JOLBMLIPGJM* BLFAGGDJACK(::BIBFCODMFNO* ECDBGLGGMBF, ::System::Int32 FNAFPLLBPPB)
+	{
+		return ((::JOLBMLIPGJM*(*)(::PVOID, ::BIBFCODMFNO*, ::System::Int32))((::PBYTE)hIl2Cpp + MABPCLIPPHD_HIOJMECDEDD_BLFAGGDJACK_OFFSET))(this, ECDBGLGGMBF, FNAFPLLBPPB);
+	}
+};

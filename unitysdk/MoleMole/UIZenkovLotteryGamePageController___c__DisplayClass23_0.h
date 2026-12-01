@@ -5,11 +5,11 @@
 namespace MoleMole { class UIZenkovLotteryGamePageController; }
 namespace UnityEngine { class RectTransform; }
 
-#define MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13B3FC80)
+#define MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x140A11C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovLotteryGamePageController___c__DisplayClass23_0_TypeDefinitionIndex = 57268;
+	inline static constexpr unsigned int UIZenkovLotteryGamePageController___c__DisplayClass23_0_TypeDefinitionIndex = 53256;
 
 	class UIZenkovLotteryGamePageController___c__DisplayClass23_0 : public ::System::Object
 	{

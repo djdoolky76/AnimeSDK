@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimatorTickState_TypeDefinitionIndex = 6630;
+	inline static constexpr unsigned int AnimatorTickState_TypeDefinitionIndex = 6633;
 
 	enum class AnimatorTickState : ::System::Int32
 	{

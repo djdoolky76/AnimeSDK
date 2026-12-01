@@ -2,64 +2,64 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace MoleMole { class UIHollowMainPageController_CardChangeInfo; }
 namespace System { class Action; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__CARDCHANGEANIMREADY_B__381_0_OFFSET UNITYSDK_OFFSET(0x187CB600)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x187CB040)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x187CB080)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__ENTERHOLLOWAFTERBATTLENORMAL_B__53_1_OFFSET UNITYSDK_OFFSET(0x187CB090)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__INITCARDSLOT_B__343_0_OFFSET UNITYSDK_OFFSET(0x187CB500)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__ONHOLLOWAVATARCHANGED_B__136_0_OFFSET UNITYSDK_OFFSET(0x187CB4E0)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__OPENTASKINFO_B__386_0_OFFSET UNITYSDK_OFFSET(0x187CB750)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__PREPAREENTERBATTLE_B__120_2_OFFSET UNITYSDK_OFFSET(0x187CB280)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__PREPAREENTERBATTLE_B__120_3_OFFSET UNITYSDK_OFFSET(0x187CB160)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__REGISTERNOTYFEVENTS_B__179_19_OFFSET UNITYSDK_OFFSET(0x187CB4F0)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__CARDCHANGEANIMREADY_B__381_0_OFFSET UNITYSDK_OFFSET(0x1A60D020)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A60CA50)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A60CA90)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__ENTERHOLLOWAFTERBATTLENORMAL_B__53_1_OFFSET UNITYSDK_OFFSET(0x1A60CAA0)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__INITCARDSLOT_B__343_0_OFFSET UNITYSDK_OFFSET(0x1A60CF20)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__ONHOLLOWAVATARCHANGED_B__136_0_OFFSET UNITYSDK_OFFSET(0x1A60CF00)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__OPENTASKINFO_B__386_0_OFFSET UNITYSDK_OFFSET(0x1A60D190)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__PREPAREENTERBATTLE_B__120_2_OFFSET UNITYSDK_OFFSET(0x1A60CC90)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__PREPAREENTERBATTLE_B__120_3_OFFSET UNITYSDK_OFFSET(0x1A60CB70)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__REGISTERNOTYFEVENTS_B__179_19_OFFSET UNITYSDK_OFFSET(0x1A60CF10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainPageController___c_TypeDefinitionIndex = 84619;
+	inline static constexpr unsigned int UIHollowMainPageController___c_TypeDefinitionIndex = 71893;
 
 	class UIHollowMainPageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::System::UInt32>** StaticGet___9__136_0()
+		static ::System::Action** StaticGet___9__120_2()
 		{
-			return (::System::Comparison_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x47050);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4FAE0);
+		}
+		static ::System::Comparison_1<::LLCDNGJDBDO*>** StaticGet___9__343_0()
+		{
+			return (::System::Comparison_1<::LLCDNGJDBDO*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4FAE8);
 		}
 		static ::System::Action** StaticGet___9__53_1()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x47058);
-		}
-		static ::System::Action** StaticGet___9__179_19()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x47060);
-		}
-		static ::System::Comparison_1<::HGAJKHIMKJP*>** StaticGet___9__343_0()
-		{
-			return (::System::Comparison_1<::HGAJKHIMKJP*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x47068);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4FAF0);
 		}
 		static ::System::Action** StaticGet___9__386_0()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x47070);
-		}
-		static ::System::Action** StaticGet___9__120_2()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x47078);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x47080);
-		}
-		static ::System::Comparison_1<::System::Object*>** StaticGet___9__381_0()
-		{
-			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x47088);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4FAF8);
 		}
 		static ::System::Action** StaticGet___9__120_3()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x47090);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4FB00);
+		}
+		static ::System::Comparison_1<::System::UInt32>** StaticGet___9__136_0()
+		{
+			return (::System::Comparison_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4FB08);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4FB10);
+		}
+		static ::System::Action** StaticGet___9__179_19()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4FB18);
+		}
+		static ::System::Comparison_1<::System::Object*>** StaticGet___9__381_0()
+		{
+			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowMainPageController___c_TypeDefinitionIndex)->GetStaticField(0x4FB20);
 		}
 
 		static ::System::Void _cctor()
@@ -97,9 +97,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__REGISTERNOTYFEVENTS_B__179_19_OFFSET))(this);
 		}
 
-		::System::Int32 _InitCardSlot_b__343_0(::HGAJKHIMKJP* a, ::HGAJKHIMKJP* b)
+		::System::Int32 _InitCardSlot_b__343_0(::LLCDNGJDBDO* a, ::LLCDNGJDBDO* b)
 		{
-			return ((::System::Int32(*)(::PVOID, ::HGAJKHIMKJP*, ::HGAJKHIMKJP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__INITCARDSLOT_B__343_0_OFFSET))(this, a, b);
+			return ((::System::Int32(*)(::PVOID, ::LLCDNGJDBDO*, ::LLCDNGJDBDO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__INITCARDSLOT_B__343_0_OFFSET))(this, a, b);
 		}
 
 		::System::Int32 _CardChangeAnimReady_b__381_0(::MoleMole::UIHollowMainPageController_CardChangeInfo* a, ::MoleMole::UIHollowMainPageController_CardChangeInfo* b)

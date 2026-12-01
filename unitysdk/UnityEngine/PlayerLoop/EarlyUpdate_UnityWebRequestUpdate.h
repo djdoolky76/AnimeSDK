@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_UnityWebRequestUpdate_TypeDefinitionIndex = 5543;
+	inline static constexpr unsigned int EarlyUpdate_UnityWebRequestUpdate_TypeDefinitionIndex = 5546;
 
 	struct alignas(4) EarlyUpdate_UnityWebRequestUpdate
 	{

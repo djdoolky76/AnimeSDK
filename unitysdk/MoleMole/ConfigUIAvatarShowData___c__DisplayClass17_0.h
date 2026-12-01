@@ -4,11 +4,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_CONFIGUIAVATARSHOWDATA___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A77AA50)
+#define MOLEMOLE_CONFIGUIAVATARSHOWDATA___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEB4A20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIAvatarShowData___c__DisplayClass17_0_TypeDefinitionIndex = 75153;
+	inline static constexpr unsigned int ConfigUIAvatarShowData___c__DisplayClass17_0_TypeDefinitionIndex = 74770;
 
 	class ConfigUIAvatarShowData___c__DisplayClass17_0 : public ::System::Object
 	{

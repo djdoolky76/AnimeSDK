@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BOGHMNOJHMP.h"
+
+class EGKNBPCAMAB;
+
+#define EABOLJCOABN_GNKOMIEMKDG_OFFSET UNITYSDK_OFFSET(0x1443A220)
+#define EABOLJCOABN_HLIHOGJDOGJ_OFFSET UNITYSDK_OFFSET(0x1443A290)
+#define EABOLJCOABN_JOCICBPFDDI_OFFSET UNITYSDK_OFFSET(0x1443A210)
+#define EABOLJCOABN__CTOR_OFFSET UNITYSDK_OFFSET(0x1443A200)
+
+inline static constexpr unsigned int EABOLJCOABN_TypeDefinitionIndex = 58818;
+
+class EABOLJCOABN : public ::BOGHMNOJHMP
+{
+public:
+	::EGKNBPCAMAB* _HBDPEGNNMDM_k__BackingField; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EABOLJCOABN__CTOR_OFFSET))(this);
+	}
+
+	::EGKNBPCAMAB* JOCICBPFDDI()
+	{
+		return ((::EGKNBPCAMAB*(*)(::PVOID))((::PBYTE)hIl2Cpp + EABOLJCOABN_JOCICBPFDDI_OFFSET))(this);
+	}
+
+	static ::EABOLJCOABN* GNKOMIEMKDG()
+	{
+		return ((::EABOLJCOABN*(*)())((::PBYTE)hIl2Cpp + EABOLJCOABN_GNKOMIEMKDG_OFFSET))();
+	}
+
+	::System::Void HLIHOGJDOGJ(::EGKNBPCAMAB* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EGKNBPCAMAB*))((::PBYTE)hIl2Cpp + EABOLJCOABN_HLIHOGJDOGJ_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

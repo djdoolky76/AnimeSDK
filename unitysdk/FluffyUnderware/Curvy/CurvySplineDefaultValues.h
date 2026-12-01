@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvySplineDefaultValues_TypeDefinitionIndex = 37484;
+	inline static constexpr unsigned int CurvySplineDefaultValues_TypeDefinitionIndex = 38438;
 
 	class CurvySplineDefaultValues : public ::System::Object
 	{

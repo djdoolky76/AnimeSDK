@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FOLOGHLENFB;
+class NCADIOKJGCI;
 namespace MoleMole { class UIWishlistMainPageController; }
 
-#define MOLEMOLE_UIWISHLISTMAINPAGECONTROLLER___C__DISPLAYCLASS39_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12F99EF0)
-#define MOLEMOLE_UIWISHLISTMAINPAGECONTROLLER___C__DISPLAYCLASS39_0__SHOWSKILLCORELITTLEPROCESS_B__0_OFFSET UNITYSDK_OFFSET(0x12F99F00)
-#define MOLEMOLE_UIWISHLISTMAINPAGECONTROLLER___C__DISPLAYCLASS39_0__SHOWSKILLCORELITTLEPROCESS_B__1_OFFSET UNITYSDK_OFFSET(0x12F99F50)
+#define MOLEMOLE_UIWISHLISTMAINPAGECONTROLLER___C__DISPLAYCLASS39_0__CTOR_OFFSET UNITYSDK_OFFSET(0x171D0490)
+#define MOLEMOLE_UIWISHLISTMAINPAGECONTROLLER___C__DISPLAYCLASS39_0__SHOWSKILLCORELITTLEPROCESS_B__0_OFFSET UNITYSDK_OFFSET(0x171D04A0)
+#define MOLEMOLE_UIWISHLISTMAINPAGECONTROLLER___C__DISPLAYCLASS39_0__SHOWSKILLCORELITTLEPROCESS_B__1_OFFSET UNITYSDK_OFFSET(0x171D04F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWishlistMainPageController___c__DisplayClass39_0_TypeDefinitionIndex = 45184;
+	inline static constexpr unsigned int UIWishlistMainPageController___c__DisplayClass39_0_TypeDefinitionIndex = 96162;
 
 	class UIWishlistMainPageController___c__DisplayClass39_0 : public ::System::Object
 	{
 	public:
-		::FOLOGHLENFB* itemConfig; // 0x10
+		::NCADIOKJGCI* itemConfig; // 0x10
 		::MoleMole::UIWishlistMainPageController* __4__this; // 0x18
 
 		::System::Void _ctor()

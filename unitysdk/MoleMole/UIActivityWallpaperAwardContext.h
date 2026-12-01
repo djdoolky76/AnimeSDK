@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CJIEIHEDMME;
+class EHKAKHCIPKA;
 namespace System { class String; }
 
-#define MOLEMOLE_UIACTIVITYWALLPAPERAWARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1963ED20)
+#define MOLEMOLE_UIACTIVITYWALLPAPERAWARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C41DC50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityWallpaperAwardContext_TypeDefinitionIndex = 86134;
+	inline static constexpr unsigned int UIActivityWallpaperAwardContext_TypeDefinitionIndex = 94429;
 
 	class UIActivityWallpaperAwardContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* VideoPath; // 0x28
-		::CJIEIHEDMME* activityData; // 0x30
+		::EHKAKHCIPKA* activityData; // 0x28
+		::System::String* VideoPath; // 0x30
 		::System::Int32 OverrideTaskIndex; // 0x38
 		::System::Boolean HideReward; // 0x3C
 

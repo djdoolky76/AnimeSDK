@@ -6,10 +6,10 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MB3_BATCHPREFABBAKER_CREATESOURCEANDRESULTPREFABINSTANCES_OFFSET UNITYSDK_OFFSET(0x1FFF94C0)
-#define MB3_BATCHPREFABBAKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFF9530)
+#define MB3_BATCHPREFABBAKER_CREATESOURCEANDRESULTPREFABINSTANCES_OFFSET UNITYSDK_OFFSET(0x21775F50)
+#define MB3_BATCHPREFABBAKER__CTOR_OFFSET UNITYSDK_OFFSET(0x21775FC0)
 
-inline static constexpr unsigned int MB3_BatchPrefabBaker_TypeDefinitionIndex = 96155;
+inline static constexpr unsigned int MB3_BatchPrefabBaker_TypeDefinitionIndex = 100201;
 
 class MB3_BatchPrefabBaker : public ::UnityEngine::MonoBehaviour
 {

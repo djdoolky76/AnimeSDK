@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int HollowEntityPredictMove_CollisionType_TypeDefinitionIndex = 86166;
+	inline static constexpr unsigned int HollowEntityPredictMove_CollisionType_TypeDefinitionIndex = 54512;
 
 	enum class HollowEntityPredictMove_CollisionType : ::System::Int32
 	{

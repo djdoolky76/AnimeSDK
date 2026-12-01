@@ -6,7 +6,7 @@
 
 namespace NPCCrowd::Animation::Job
 {
-	inline static constexpr unsigned int FullBodyIKJob_EffectorHandle_TypeDefinitionIndex = 88184;
+	inline static constexpr unsigned int FullBodyIKJob_EffectorHandle_TypeDefinitionIndex = 53642;
 
 	struct alignas(4) FullBodyIKJob_EffectorHandle
 	{

@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::HoYoPass { class LoginManager; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS67_0__CHANNELLOGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1CACFEE0)
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS67_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CACFED0)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS67_0__CHANNELLOGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1E0FB080)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS67_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E0FB070)
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass67_0_TypeDefinitionIndex = 19591;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass67_0_TypeDefinitionIndex = 20166;
 
 	class LoginManager___c__DisplayClass67_0 : public ::System::Object
 	{

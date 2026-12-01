@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_CAMERAS_VNOISEPARAMS_LODCKPOCHBN_OFFSET UNITYSDK_OFFSET(0x7D8FB0)
-#define MOLEMOLE_CAMERAS_VNOISEPARAMS_MKHBJMODDFB_OFFSET UNITYSDK_OFFSET(0x7D9080)
+#define MOLEMOLE_CAMERAS_VNOISEPARAMS_BJENOIIFLIG_OFFSET UNITYSDK_OFFSET(0x7C7820)
+#define MOLEMOLE_CAMERAS_VNOISEPARAMS_ENKHCFHCNKB_OFFSET UNITYSDK_OFFSET(0x7C78E0)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int VNoiseParams_TypeDefinitionIndex = 62624;
+	inline static constexpr unsigned int VNoiseParams_TypeDefinitionIndex = 75939;
 
 	struct alignas(4) VNoiseParams
 	{
@@ -15,14 +15,14 @@ namespace MoleMole::Cameras
 		::System::Single Amplitude; // 0x14
 		::System::Single RandomAmplitude; // 0x18
 
-		::System::Single LODCKPOCHBN(::System::Single FNIOPKPHDEH, ::System::Single AFBKFHHGMBE)
+		::System::Single BJENOIIFLIG(::System::Single NBEGCDAHBFN, ::System::Single LNNALKBNHHB)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VNOISEPARAMS_LODCKPOCHBN_OFFSET))(this, FNIOPKPHDEH, AFBKFHHGMBE);
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VNOISEPARAMS_BJENOIIFLIG_OFFSET))(this, NBEGCDAHBFN, LNNALKBNHHB);
 		}
 
-		::System::Single MKHBJMODDFB(::System::Single FNIOPKPHDEH, ::System::Single AFBKFHHGMBE)
+		::System::Single ENKHCFHCNKB(::System::Single NBEGCDAHBFN, ::System::Single LNNALKBNHHB)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VNOISEPARAMS_MKHBJMODDFB_OFFSET))(this, FNIOPKPHDEH, AFBKFHHGMBE);
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VNOISEPARAMS_ENKHCFHCNKB_OFFSET))(this, NBEGCDAHBFN, LNNALKBNHHB);
 		}
 	};
 }

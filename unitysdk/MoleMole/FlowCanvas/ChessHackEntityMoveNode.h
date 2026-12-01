@@ -17,33 +17,33 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_CONVERTGRIDDIRTODIR_OFFSET UNITYSDK_OFFSET(0x146579D0)
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_GETPREDICTIONCELL_OFFSET UNITYSDK_OFFSET(0x146578B0)
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_MOVEHACKENTITY_OFFSET UNITYSDK_OFFSET(0x146571B0)
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x14656D00)
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_SOLVECOLLISION_OFFSET UNITYSDK_OFFSET(0x14657E40)
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_START_OFFSET UNITYSDK_OFFSET(0x14656ED0)
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_STEPMOVE_OFFSET UNITYSDK_OFFSET(0x14657AA0)
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x146590B0)
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE__REGISTERPORTS_B__9_0_OFFSET UNITYSDK_OFFSET(0x146591C0)
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE__REGISTERPORTS_B__9_1_OFFSET UNITYSDK_OFFSET(0x146591F0)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_CONVERTGRIDDIRTODIR_OFFSET UNITYSDK_OFFSET(0x1646F6F0)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_GETPREDICTIONCELL_OFFSET UNITYSDK_OFFSET(0x1646F5D0)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_MOVEHACKENTITY_OFFSET UNITYSDK_OFFSET(0x1646EE40)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1646E990)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_SOLVECOLLISION_OFFSET UNITYSDK_OFFSET(0x1646FB60)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_START_OFFSET UNITYSDK_OFFSET(0x1646EB60)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE_STEPMOVE_OFFSET UNITYSDK_OFFSET(0x1646F7C0)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x16470DD0)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE__REGISTERPORTS_B__9_0_OFFSET UNITYSDK_OFFSET(0x16470EE0)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKENTITYMOVENODE__REGISTERPORTS_B__9_1_OFFSET UNITYSDK_OFFSET(0x16470F10)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessHackEntityMoveNode_TypeDefinitionIndex = 55184;
+	inline static constexpr unsigned int ChessHackEntityMoveNode_TypeDefinitionIndex = 85085;
 
 	class ChessHackEntityMoveNode : public ::MoleMole::FlowCanvas::ChessboardFlowNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* _out; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::String*>* _moveSound; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::Int32>* _mainEntity; // 0xB8
-		::FlowCanvas::ValueInput_1<::MoleMole::ChessEntityCollection*>* _collection; // 0xC0
+		::FlowCanvas::ValueInput_1<::System::Int32>* _mainEntity; // 0xA8
+		::FlowCanvas::FlowOutput* _out; // 0xB0
+		::FlowCanvas::ValueInput_1<::MoleMole::ChessEntityCollection*>* _collection; // 0xB8
+		::FlowCanvas::ValueInput_1<::System::String*>* _moveSound; // 0xC0
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _moveInfoEntries; // 0xC8
-		::FlowCanvas::ValueOutput_1<::System::Boolean>* _result; // 0xD0
-		::FlowCanvas::FlowInput* _in; // 0xD8
-		::FlowCanvas::ValueInput_1<::Share::GridDir>* _dir; // 0xE0
-		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>*>* _boundList; // 0xE8
+		::FlowCanvas::FlowInput* _in; // 0xD0
+		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>*>* _boundList; // 0xD8
+		::FlowCanvas::ValueOutput_1<::System::Boolean>* _result; // 0xE0
+		::FlowCanvas::ValueInput_1<::Share::GridDir>* _dir; // 0xE8
 		::System::Boolean cacheSuccess; // 0xF0
 
 		::System::Void _ctor()

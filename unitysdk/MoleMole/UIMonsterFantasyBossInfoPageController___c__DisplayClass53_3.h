@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class GFHOCGNJKEF;
+class CGOOEOCFGAD;
 
-#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS53_3__BUILDCLIENTMONSTERINFO_B__6_OFFSET UNITYSDK_OFFSET(0x17C86F30)
-#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS53_3__CTOR_OFFSET UNITYSDK_OFFSET(0x17C861B0)
+#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS53_3__BUILDCLIENTMONSTERINFO_B__6_OFFSET UNITYSDK_OFFSET(0x18673F70)
+#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS53_3__CTOR_OFFSET UNITYSDK_OFFSET(0x186734F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMonsterFantasyBossInfoPageController___c__DisplayClass53_3_TypeDefinitionIndex = 59122;
+	inline static constexpr unsigned int UIMonsterFantasyBossInfoPageController___c__DisplayClass53_3_TypeDefinitionIndex = 86437;
 
 	template <typename T1, typename T2, typename T3>
 	class UIMonsterFantasyBossInfoPageController___c__DisplayClass53_3 : public ::System::Object
@@ -23,9 +23,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS53_3__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _BuildClientMonsterInfo_b__6(::GFHOCGNJKEF* x)
+		::System::Boolean _BuildClientMonsterInfo_b__6(::CGOOEOCFGAD* x)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::GFHOCGNJKEF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS53_3__BUILDCLIENTMONSTERINFO_B__6_OFFSET))(this, x);
+			return ((::System::Boolean(*)(::PVOID, ::CGOOEOCFGAD*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS53_3__BUILDCLIENTMONSTERINFO_B__6_OFFSET))(this, x);
 		}
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ButtonStyle_TypeDefinitionIndex = 7276;
+	inline static constexpr unsigned int ButtonStyle_TypeDefinitionIndex = 7281;
 
 	enum class ButtonStyle : ::System::Int32
 	{

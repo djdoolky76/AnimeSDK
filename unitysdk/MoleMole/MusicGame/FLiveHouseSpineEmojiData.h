@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MUSICGAME_FLIVEHOUSESPINEEMOJIDATA_ISNULLOREMPTY_OFFSET UNITYSDK_OFFSET(0x724070)
-#define MOLEMOLE_MUSICGAME_FLIVEHOUSESPINEEMOJIDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x13F094F0)
+#define MOLEMOLE_MUSICGAME_FLIVEHOUSESPINEEMOJIDATA_ISNULLOREMPTY_OFFSET UNITYSDK_OFFSET(0x7D51C0)
+#define MOLEMOLE_MUSICGAME_FLIVEHOUSESPINEEMOJIDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x1531EA90)
 
 namespace MoleMole::MusicGame
 {
-	inline static constexpr unsigned int FLiveHouseSpineEmojiData_TypeDefinitionIndex = 55120;
+	inline static constexpr unsigned int FLiveHouseSpineEmojiData_TypeDefinitionIndex = 90420;
 
 	struct alignas(8) FLiveHouseSpineEmojiData
 	{
 		static ::MoleMole::MusicGame::FLiveHouseSpineEmojiData* StaticGet_Empty()
 		{
-			return (::MoleMole::MusicGame::FLiveHouseSpineEmojiData*)Il2CppClass::FromTypeDefinitionIndex(FLiveHouseSpineEmojiData_TypeDefinitionIndex)->GetStaticField(0x53140);
+			return (::MoleMole::MusicGame::FLiveHouseSpineEmojiData*)Il2CppClass::FromTypeDefinitionIndex(FLiveHouseSpineEmojiData_TypeDefinitionIndex)->GetStaticField(0x56BB0);
 		}
 		::System::Single duration; // 0x10
 		::System::Byte _padding0[0x4];

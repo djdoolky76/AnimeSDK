@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_TerrainUpdate_TypeDefinitionIndex = 5574;
+	inline static constexpr unsigned int EarlyUpdate_TerrainUpdate_TypeDefinitionIndex = 5577;
 
 	struct alignas(4) EarlyUpdate_TerrainUpdate
 	{

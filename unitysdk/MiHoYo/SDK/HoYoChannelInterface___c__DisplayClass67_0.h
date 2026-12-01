@@ -6,18 +6,18 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelAuthTokenResult; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS67_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F8DFB60)
-#define MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS67_0__ONAUTHTOKENCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1F8DFB70)
+#define MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS67_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20FF8690)
+#define MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS67_0__ONAUTHTOKENCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x20FF86A0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelInterface___c__DisplayClass67_0_TypeDefinitionIndex = 35550;
+	inline static constexpr unsigned int HoYoChannelInterface___c__DisplayClass67_0_TypeDefinitionIndex = 36459;
 
 	class HoYoChannelInterface___c__DisplayClass67_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelAuthTokenResult*>* callback; // 0x10
-		::System::String* jsonResponse; // 0x18
+		::System::String* jsonResponse; // 0x10
+		::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelAuthTokenResult*>* callback; // 0x18
 		::System::Int32 resultCode; // 0x20
 
 		::System::Void _ctor()

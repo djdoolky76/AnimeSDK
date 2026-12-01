@@ -6,11 +6,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGONGOINGTYPEDURATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x16418C30)
+#define MOLEMOLE_CONFIG_CONFIGONGOINGTYPEDURATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x175FFC30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigOnGoingTypeDurationData_TypeDefinitionIndex = 80462;
+	inline static constexpr unsigned int ConfigOnGoingTypeDurationData_TypeDefinitionIndex = 92075;
 
 	class ConfigOnGoingTypeDurationData : public ::MoleMole::SerializedScriptableObjectBase
 	{

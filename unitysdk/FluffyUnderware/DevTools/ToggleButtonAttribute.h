@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_TOGGLEBUTTONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED62CB0)
+#define FLUFFYUNDERWARE_DEVTOOLS_TOGGLEBUTTONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204DBEA0)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int ToggleButtonAttribute_TypeDefinitionIndex = 28398;
+	inline static constexpr unsigned int ToggleButtonAttribute_TypeDefinitionIndex = 29294;
 
 	class ToggleButtonAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{

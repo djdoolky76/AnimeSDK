@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONOSCROLLXLOOP_AWAKE_OFFSET UNITYSDK_OFFSET(0x13EFF280)
-#define MOLEMOLE_MONOSCROLLXLOOP_UPDATE_OFFSET UNITYSDK_OFFSET(0x13EFF2D0)
-#define MOLEMOLE_MONOSCROLLXLOOP__CTOR_OFFSET UNITYSDK_OFFSET(0x13EFF3F0)
+#define MOLEMOLE_MONOSCROLLXLOOP_AWAKE_OFFSET UNITYSDK_OFFSET(0x15314A90)
+#define MOLEMOLE_MONOSCROLLXLOOP_UPDATE_OFFSET UNITYSDK_OFFSET(0x15314AE0)
+#define MOLEMOLE_MONOSCROLLXLOOP__CTOR_OFFSET UNITYSDK_OFFSET(0x15314C00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoScrollXLoop_TypeDefinitionIndex = 82151;
+	inline static constexpr unsigned int MonoScrollXLoop_TypeDefinitionIndex = 42252;
 
 	class MonoScrollXLoop : public ::UnityEngine::MonoBehaviour
 	{

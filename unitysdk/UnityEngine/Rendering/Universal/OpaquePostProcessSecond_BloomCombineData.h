@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_BLOOMCOMBINEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8D3B30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_BLOOMCOMBINEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED44090)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int OpaquePostProcessSecond_BloomCombineData_TypeDefinitionIndex = 26312;
+	inline static constexpr unsigned int OpaquePostProcessSecond_BloomCombineData_TypeDefinitionIndex = 27917;
 
 	class OpaquePostProcessSecond_BloomCombineData : public ::System::Object
 	{

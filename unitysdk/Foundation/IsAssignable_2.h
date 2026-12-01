@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IsAssignable_2_TypeDefinitionIndex = 8794;
+	inline static constexpr unsigned int IsAssignable_2_TypeDefinitionIndex = 8733;
 
 	template <typename T1, typename T2>
 	class IsAssignable_2 : public ::System::Object

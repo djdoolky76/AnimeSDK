@@ -4,7 +4,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int PropertyRefHelpers_StructValidator_1_TypeDefinitionIndex = 31104;
+	inline static constexpr unsigned int PropertyRefHelpers_StructValidator_1_TypeDefinitionIndex = 32010;
 
 	template <typename T>
 	struct alignas(4) PropertyRefHelpers_StructValidator_1

@@ -7,22 +7,22 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class Camera; }
 namespace UnityEngine { class RenderTexture; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE_CAPTURE_OFFSET UNITYSDK_OFFSET(0x1D70AAC0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE_GETCAPTURERT_OFFSET UNITYSDK_OFFSET(0x1D70B0A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE_RELEASECAPTURE_OFFSET UNITYSDK_OFFSET(0x1D70AE90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D70B200)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D70B140)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE_CAPTURE_OFFSET UNITYSDK_OFFSET(0x1EBF3980)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE_GETCAPTURERT_OFFSET UNITYSDK_OFFSET(0x1EBF3F60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE_RELEASECAPTURE_OFFSET UNITYSDK_OFFSET(0x1EBF3D50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBF40C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF4000)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapCapture_TypeDefinitionIndex = 26173;
+	inline static constexpr unsigned int NapCapture_TypeDefinitionIndex = 27502;
 
 	class NapCapture : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Rendering::Universal::NapCapture** StaticGet_instance()
 		{
-			return (::UnityEngine::Rendering::Universal::NapCapture**)Il2CppClass::FromTypeDefinitionIndex(NapCapture_TypeDefinitionIndex)->GetStaticField(0x247E0);
+			return (::UnityEngine::Rendering::Universal::NapCapture**)Il2CppClass::FromTypeDefinitionIndex(NapCapture_TypeDefinitionIndex)->GetStaticField(0x25BC0);
 		}
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* captures; // 0x10
 

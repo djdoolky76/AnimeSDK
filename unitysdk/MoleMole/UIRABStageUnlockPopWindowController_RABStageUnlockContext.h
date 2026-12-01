@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIRABSTAGEUNLOCKPOPWINDOWCONTROLLER_RABSTAGEUNLOCKCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x167AC7A0)
+#define MOLEMOLE_UIRABSTAGEUNLOCKPOPWINDOWCONTROLLER_RABSTAGEUNLOCKCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1EBA90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABStageUnlockPopWindowController_RABStageUnlockContext_TypeDefinitionIndex = 46212;
+	inline static constexpr unsigned int UIRABStageUnlockPopWindowController_RABStageUnlockContext_TypeDefinitionIndex = 56022;
 
 	class UIRABStageUnlockPopWindowController_RABStageUnlockContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Int32 FromStageID; // 0x28
-		::System::Int32 ToStageID; // 0x2C
+		::System::Int32 ToStageID; // 0x28
+		::System::Int32 FromStageID; // 0x2C
 
 		::System::Void _ctor()
 		{

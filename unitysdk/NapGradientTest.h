@@ -4,10 +4,10 @@
 
 class NapGradient;
 
-#define NAPGRADIENTTEST_VALIDATION_OFFSET UNITYSDK_OFFSET(0x10604BC0)
-#define NAPGRADIENTTEST__CTOR_OFFSET UNITYSDK_OFFSET(0x10604C10)
+#define NAPGRADIENTTEST_VALIDATION_OFFSET UNITYSDK_OFFSET(0x120C6920)
+#define NAPGRADIENTTEST__CTOR_OFFSET UNITYSDK_OFFSET(0x120C6970)
 
-inline static constexpr unsigned int NapGradientTest_TypeDefinitionIndex = 85122;
+inline static constexpr unsigned int NapGradientTest_TypeDefinitionIndex = 61506;
 
 class NapGradientTest : public ::UnityEngine::MonoBehaviour
 {

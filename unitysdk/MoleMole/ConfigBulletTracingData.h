@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGBULLETTRACINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1279FF10)
+#define MOLEMOLE_CONFIGBULLETTRACINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C15B090)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigBulletTracingData_TypeDefinitionIndex = 87214;
+	inline static constexpr unsigned int ConfigBulletTracingData_TypeDefinitionIndex = 64040;
 
 	class ConfigBulletTracingData : public ::Foundation::MihoyoSerializedScriptableObject
 	{

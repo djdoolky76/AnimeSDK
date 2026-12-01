@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IWriterLock_TypeDefinitionIndex = 8770;
+	inline static constexpr unsigned int IWriterLock_TypeDefinitionIndex = 9067;
 
 	class IWriterLock
 	{

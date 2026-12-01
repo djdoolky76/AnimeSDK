@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Spine/Interpolation_ElasticInterpolation.h"
 
-#define SPINE_INTERPOLATION_ELASTICOUTINTERPOLATION_APPLY_OFFSET UNITYSDK_OFFSET(0x1FA193E0)
-#define SPINE_INTERPOLATION_ELASTICOUTINTERPOLATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA19320)
+#define SPINE_INTERPOLATION_ELASTICOUTINTERPOLATION_APPLY_OFFSET UNITYSDK_OFFSET(0x211A3AD0)
+#define SPINE_INTERPOLATION_ELASTICOUTINTERPOLATION__CTOR_OFFSET UNITYSDK_OFFSET(0x211A3A10)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Interpolation_ElasticOutInterpolation_TypeDefinitionIndex = 33024;
+	inline static constexpr unsigned int Interpolation_ElasticOutInterpolation_TypeDefinitionIndex = 33932;
 
 	class Interpolation_ElasticOutInterpolation : public ::Spine::Interpolation_ElasticInterpolation
 	{

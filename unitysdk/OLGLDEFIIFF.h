@@ -1,0 +1,100 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LLJPPKIGDCN.h"
+#include "unitysdk/FlexBuffers/FlxMap.h"
+#include "unitysdk/FlexBuffers/FlxValue.h"
+
+class DLDPEBOMLKJ;
+class EEDKBBELBEL;
+class HHFJBIHLFKG;
+class LODKMMPEDHL;
+class MCMCOLAGFFI;
+class OGINGNBBIHJ;
+class PDANDJNJEIL;
+namespace MoleMole::Config { class DynamicFloat; }
+namespace System { class Object; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define OLGLDEFIIFF_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0x19271B20)
+#define OLGLDEFIIFF_EKOKEINNKMF_OFFSET UNITYSDK_OFFSET(0x19271AA0)
+#define OLGLDEFIIFF_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x19271780)
+#define OLGLDEFIIFF_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x19271720)
+#define OLGLDEFIIFF_FROMFLX_OFFSET UNITYSDK_OFFSET(0x19271C30)
+#define OLGLDEFIIFF_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x19271CB0)
+#define OLGLDEFIIFF_IDJNBBKJLLG_OFFSET UNITYSDK_OFFSET(0x192722B0)
+#define OLGLDEFIIFF_IHNGLGGEJPP_OFFSET UNITYSDK_OFFSET(0x19271C20)
+#define OLGLDEFIIFF_OIFOOHMPOKJ_OFFSET UNITYSDK_OFFSET(0x19271680)
+#define OLGLDEFIIFF_PFPIAAPBPFL_OFFSET UNITYSDK_OFFSET(0x19272210)
+#define OLGLDEFIIFF_PLOOHEBPPKH_OFFSET UNITYSDK_OFFSET(0x19272410)
+#define OLGLDEFIIFF__CTOR_OFFSET UNITYSDK_OFFSET(0x19272200)
+
+inline static constexpr unsigned int OLGLDEFIIFF_TypeDefinitionIndex = 45336;
+
+class OLGLDEFIIFF : public ::LLJPPKIGDCN
+{
+public:
+	::PDANDJNJEIL* GGFGMBKDKAP; // 0x20
+	::System::Collections::Generic::List_1<::MCMCOLAGFFI*>* DEIGDHAHEJJ; // 0x28
+	::MoleMole::Config::DynamicFloat* MHMJOJJMNAC; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OLGLDEFIIFF__CTOR_OFFSET))(this);
+	}
+
+	::HHFJBIHLFKG* OIFOOHMPOKJ(::OGINGNBBIHJ* LFHJOJHLNCF, ::EEDKBBELBEL* FEDKEGKPIPC, ::DLDPEBOMLKJ* BENPLKKMLGC)
+	{
+		return ((::HHFJBIHLFKG*(*)(::PVOID, ::OGINGNBBIHJ*, ::EEDKBBELBEL*, ::DLDPEBOMLKJ*))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_OIFOOHMPOKJ_OFFSET))(this, LFHJOJHLNCF, FEDKEGKPIPC, BENPLKKMLGC);
+	}
+
+	::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+	}
+
+	::System::Void EKOKEINNKMF(::System::Action_1<::System::Object*>* FBOBPCBMJCP)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Action_1<::System::Object*>*))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_EKOKEINNKMF_OFFSET))(this, FBOBPCBMJCP);
+	}
+
+	::LLJPPKIGDCN* DFKGBHLNJNB()
+	{
+		return ((::LLJPPKIGDCN*(*)(::PVOID))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_DFKGBHLNJNB_OFFSET))(this);
+	}
+
+	::System::Int32 IHNGLGGEJPP()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_IHNGLGGEJPP_OFFSET))(this);
+	}
+
+	::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_FROMFLX_OFFSET))(this, HJONGEBNAHE);
+	}
+
+	::HHFJBIHLFKG* PFPIAAPBPFL(::OGINGNBBIHJ* JHCNJMPAMGC, ::EEDKBBELBEL* HKHKMBJKEBI, ::DLDPEBOMLKJ* JCDFFNBNOJL)
+	{
+		return ((::HHFJBIHLFKG*(*)(::PVOID, ::OGINGNBBIHJ*, ::EEDKBBELBEL*, ::DLDPEBOMLKJ*))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_PFPIAAPBPFL_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
+	}
+
+	::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
+	}
+
+	::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+	}
+
+	static ::OLGLDEFIIFF* IDJNBBKJLLG(::FlexBuffers::FlxValue HJONGEBNAHE)
+	{
+		return ((::OLGLDEFIIFF*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_IDJNBBKJLLG_OFFSET))(HJONGEBNAHE);
+	}
+
+	static ::OLGLDEFIIFF* PLOOHEBPPKH(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::OLGLDEFIIFF*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + OLGLDEFIIFF_PLOOHEBPPKH_OFFSET))(EIPIDIJDGME, GNAOALKJCNK);
+	}
+};

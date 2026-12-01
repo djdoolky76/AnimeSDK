@@ -4,19 +4,19 @@
 #include "unitysdk/Foundation/BitSet256.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_STATEMACHINE_TRANSITION_CHECK_OFFSET UNITYSDK_OFFSET(0x9B7040)
-#define FOUNDATION_STATEMACHINE_TRANSITION__CCTOR_OFFSET UNITYSDK_OFFSET(0x2000CC50)
-#define FOUNDATION_STATEMACHINE_TRANSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x9B7020)
+#define FOUNDATION_STATEMACHINE_TRANSITION_CHECK_OFFSET UNITYSDK_OFFSET(0xA3CAB0)
+#define FOUNDATION_STATEMACHINE_TRANSITION__CCTOR_OFFSET UNITYSDK_OFFSET(0x21788620)
+#define FOUNDATION_STATEMACHINE_TRANSITION__CTOR_OFFSET UNITYSDK_OFFSET(0xA3CA90)
 
 namespace Foundation::StateMachine
 {
-	inline static constexpr unsigned int Transition_TypeDefinitionIndex = 8837;
+	inline static constexpr unsigned int Transition_TypeDefinitionIndex = 8881;
 
 	struct alignas(4) Transition
 	{
 		static ::Foundation::StateMachine::Transition* StaticGet_Invalid()
 		{
-			return (::Foundation::StateMachine::Transition*)Il2CppClass::FromTypeDefinitionIndex(Transition_TypeDefinitionIndex)->GetStaticField(0x3BB0);
+			return (::Foundation::StateMachine::Transition*)Il2CppClass::FromTypeDefinitionIndex(Transition_TypeDefinitionIndex)->GetStaticField(0x3C00);
 		}
 		::Foundation::BitSet256 _condition; // 0x10
 		::Foundation::StateMachine::StateId _destination; // 0x30

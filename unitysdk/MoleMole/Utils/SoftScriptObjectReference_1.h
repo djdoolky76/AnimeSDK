@@ -4,7 +4,7 @@
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int SoftScriptObjectReference_1_TypeDefinitionIndex = 68335;
+	inline static constexpr unsigned int SoftScriptObjectReference_1_TypeDefinitionIndex = 55497;
 
 	template <typename T>
 	class SoftScriptObjectReference_1 : public ::MoleMole::Utils::SoftScriptObjectReference

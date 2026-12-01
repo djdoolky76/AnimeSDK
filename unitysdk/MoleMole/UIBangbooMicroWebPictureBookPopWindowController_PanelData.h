@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIBANGBOOMICROWEBPICTUREBOOKPOPWINDOWCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19BC0C10)
+#define MOLEMOLE_UIBANGBOOMICROWEBPICTUREBOOKPOPWINDOWCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA306D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooMicroWebPictureBookPopWindowController_PanelData_TypeDefinitionIndex = 51604;
+	inline static constexpr unsigned int UIBangbooMicroWebPictureBookPopWindowController_PanelData_TypeDefinitionIndex = 56764;
 
 	class UIBangbooMicroWebPictureBookPopWindowController_PanelData : public ::MoleMole::UIControllerContextBase
 	{

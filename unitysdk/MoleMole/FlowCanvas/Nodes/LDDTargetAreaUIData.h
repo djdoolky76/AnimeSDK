@@ -5,7 +5,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDDTargetAreaUIData_TypeDefinitionIndex = 50574;
+	inline static constexpr unsigned int LDDTargetAreaUIData_TypeDefinitionIndex = 74207;
 
 	struct alignas(4) LDDTargetAreaUIData
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CopyTextureSupport_TypeDefinitionIndex = 6207;
+	inline static constexpr unsigned int CopyTextureSupport_TypeDefinitionIndex = 6210;
 
 	enum class CopyTextureSupport : ::System::Int32
 	{

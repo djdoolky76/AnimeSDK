@@ -6,16 +6,16 @@
 class RunStateDataModule;
 namespace MoleMole::Config { class ConfigEntityRunStates; }
 
-#define RUNSTATEDATAMODULE___C__DISPLAYCLASS4_0__CREATEITEMLOADOP_B__0_OFFSET UNITYSDK_OFFSET(0x1C2C9F40)
-#define RUNSTATEDATAMODULE___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2C9F30)
+#define RUNSTATEDATAMODULE___C__DISPLAYCLASS4_0__CREATEITEMLOADOP_B__0_OFFSET UNITYSDK_OFFSET(0x1CA9DCD0)
+#define RUNSTATEDATAMODULE___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA9DCC0)
 
-inline static constexpr unsigned int RunStateDataModule___c__DisplayClass4_0_TypeDefinitionIndex = 66024;
+inline static constexpr unsigned int RunStateDataModule___c__DisplayClass4_0_TypeDefinitionIndex = 53315;
 
 class RunStateDataModule___c__DisplayClass4_0 : public ::System::Object
 {
 public:
-	::RunStateDataModule* __4__this; // 0x10
-	::Foundation::AssetPath path; // 0x18
+	::Foundation::AssetPath path; // 0x10
+	::RunStateDataModule* __4__this; // 0x20
 
 	::System::Void _ctor()
 	{

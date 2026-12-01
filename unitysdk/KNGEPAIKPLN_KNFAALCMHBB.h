@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class KNGEPAIKPLN;
+namespace MoleMole { class LogicMessageBase; }
+
+#define KNGEPAIKPLN_KNFAALCMHBB_EALKANEHEDK_OFFSET UNITYSDK_OFFSET(0x17F48D20)
+#define KNGEPAIKPLN_KNFAALCMHBB_INCCCDJNING_OFFSET UNITYSDK_OFFSET(0x17F48520)
+#define KNGEPAIKPLN_KNFAALCMHBB_JDJDCIOIOOG_OFFSET UNITYSDK_OFFSET(0x17F48D70)
+#define KNGEPAIKPLN_KNFAALCMHBB_NOKAMBKOBDK_OFFSET UNITYSDK_OFFSET(0x17F48340)
+#define KNGEPAIKPLN_KNFAALCMHBB__CTOR_OFFSET UNITYSDK_OFFSET(0x17F48300)
+
+inline static constexpr unsigned int KNGEPAIKPLN_KNFAALCMHBB_TypeDefinitionIndex = 54143;
+
+class KNGEPAIKPLN_KNFAALCMHBB
+{
+public:
+	::System::Void _ctor(::KNGEPAIKPLN* KEMGANFMKKI)
+	{
+		return ((::System::Void(*)(::PVOID, ::KNGEPAIKPLN*))((::PBYTE)hIl2Cpp + KNGEPAIKPLN_KNFAALCMHBB__CTOR_OFFSET))(this, KEMGANFMKKI);
+	}
+
+	::System::Void NOKAMBKOBDK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNGEPAIKPLN_KNFAALCMHBB_NOKAMBKOBDK_OFFSET))(this);
+	}
+
+	::System::Int32 INCCCDJNING(::System::Boolean FHKCCIANJOD)
+	{
+		return ((::System::Int32(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + KNGEPAIKPLN_KNFAALCMHBB_INCCCDJNING_OFFSET))(this, FHKCCIANJOD);
+	}
+
+	::System::Void EALKANEHEDK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNGEPAIKPLN_KNFAALCMHBB_EALKANEHEDK_OFFSET))(this);
+	}
+
+	::System::Void JDJDCIOIOOG(::MoleMole::LogicMessageBase* AAKFEJCAOIN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::LogicMessageBase*))((::PBYTE)hIl2Cpp + KNGEPAIKPLN_KNFAALCMHBB_JDJDCIOIOOG_OFFSET))(this, AAKFEJCAOIN);
+	}
+};

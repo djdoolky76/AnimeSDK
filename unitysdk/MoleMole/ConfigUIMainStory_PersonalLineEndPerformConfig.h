@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIGUIMAINSTORY_PERSONALLINEENDPERFORMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B949F20)
+#define MOLEMOLE_CONFIGUIMAINSTORY_PERSONALLINEENDPERFORMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D188E30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIMainStory_PersonalLineEndPerformConfig_TypeDefinitionIndex = 68144;
+	inline static constexpr unsigned int ConfigUIMainStory_PersonalLineEndPerformConfig_TypeDefinitionIndex = 64412;
 
 	class ConfigUIMainStory_PersonalLineEndPerformConfig : public ::System::Object
 	{

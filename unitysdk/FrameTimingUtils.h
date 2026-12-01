@@ -4,10 +4,10 @@
 
 namespace System { class String; }
 
-#define FRAMETIMINGUTILS_END_OFFSET UNITYSDK_OFFSET(0x1411D450)
-#define FRAMETIMINGUTILS_START_OFFSET UNITYSDK_OFFSET(0x1411D3F0)
+#define FRAMETIMINGUTILS_END_OFFSET UNITYSDK_OFFSET(0x1BFE0640)
+#define FRAMETIMINGUTILS_START_OFFSET UNITYSDK_OFFSET(0x1BFE05E0)
 
-inline static constexpr unsigned int FrameTimingUtils_TypeDefinitionIndex = 83895;
+inline static constexpr unsigned int FrameTimingUtils_TypeDefinitionIndex = 82761;
 
 class FrameTimingUtils : public ::System::Object
 {

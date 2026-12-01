@@ -4,7 +4,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int HashSetPool_1___c_TypeDefinitionIndex = 5982;
+	inline static constexpr unsigned int HashSetPool_1___c_TypeDefinitionIndex = 5985;
 
 	template <typename T>
 	class HashSetPool_1___c : public ::System::Object

@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIHOUSERHYTHMENTRANCEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1786CF70)
+#define MOLEMOLE_UIHOUSERHYTHMENTRANCEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170E0640)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHouseRhythmEntrancePageController_Context_TypeDefinitionIndex = 56661;
+	inline static constexpr unsigned int UIHouseRhythmEntrancePageController_Context_TypeDefinitionIndex = 65070;
 
 	class UIHouseRhythmEntrancePageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Boolean OpenBySettlement; // 0x28
-		::System::Boolean IsMain; // 0x29
+		::System::Boolean IsMain; // 0x28
+		::System::Boolean OpenBySettlement; // 0x29
 
 		::System::Void _ctor()
 		{

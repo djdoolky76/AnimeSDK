@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_CONFIG_RUBYDEFAULTPARAMS_OIOCDLMKFHN_OFFSET UNITYSDK_OFFSET(0x1925F0C0)
+#define MOLEMOLE_CONFIG_RUBYDEFAULTPARAMS_OFOMMODJPGB_OFFSET UNITYSDK_OFFSET(0x1CC482F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int RubyDefaultParams_TypeDefinitionIndex = 92105;
+	inline static constexpr unsigned int RubyDefaultParams_TypeDefinitionIndex = 65599;
 
 	struct alignas(4) RubyDefaultParams
 	{
@@ -16,9 +16,9 @@ namespace MoleMole::Config
 		::System::Single rubyHeightOffsetRatio; // 0x14
 
 		/*
-		static ::MoleMole::Config::RubyDefaultParams OIOCDLMKFHN()
+		static ::MoleMole::Config::RubyDefaultParams OFOMMODJPGB()
 		{
-			return ((::MoleMole::Config::RubyDefaultParams(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_RUBYDEFAULTPARAMS_OIOCDLMKFHN_OFFSET))();
+			return ((::MoleMole::Config::RubyDefaultParams(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_RUBYDEFAULTPARAMS_OFOMMODJPGB_OFFSET))();
 		}
 		*/
 	};

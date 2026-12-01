@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::SdkReport
 {
-	inline static constexpr unsigned int EventType_TypeDefinitionIndex = 35660;
+	inline static constexpr unsigned int EventType_TypeDefinitionIndex = 36575;
 
 	enum class EventType : ::System::Int32
 	{

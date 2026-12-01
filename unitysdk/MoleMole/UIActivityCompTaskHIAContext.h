@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class ALODAJDBHPE;
+class PHMCFLPHJCL;
 
-#define MOLEMOLE_UIACTIVITYCOMPTASKHIACONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x198FFB40)
+#define MOLEMOLE_UIACTIVITYCOMPTASKHIACONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B472400)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityCompTaskHIAContext_TypeDefinitionIndex = 76839;
+	inline static constexpr unsigned int UIActivityCompTaskHIAContext_TypeDefinitionIndex = 75694;
 
 	class UIActivityCompTaskHIAContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::ALODAJDBHPE* hiaTaskhandler; // 0x28
+		::PHMCFLPHJCL* hiaTaskhandler; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/Span_1_9011FAD97750D224.h"
 
-#define FOUNDATION_GEOMETRY_BEZIERDETAIL_BERNSTEIN_OFFSET UNITYSDK_OFFSET(0x2003B630)
-#define FOUNDATION_GEOMETRY_BEZIERDETAIL_BREAKPARAM_OFFSET UNITYSDK_OFFSET(0x2003B720)
+#define FOUNDATION_GEOMETRY_BEZIERDETAIL_BERNSTEIN_OFFSET UNITYSDK_OFFSET(0x217B5500)
+#define FOUNDATION_GEOMETRY_BEZIERDETAIL_BREAKPARAM_OFFSET UNITYSDK_OFFSET(0x217B55F0)
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int BezierDetail_TypeDefinitionIndex = 8790;
+	inline static constexpr unsigned int BezierDetail_TypeDefinitionIndex = 8773;
 
 	class BezierDetail : public ::System::Object
 	{

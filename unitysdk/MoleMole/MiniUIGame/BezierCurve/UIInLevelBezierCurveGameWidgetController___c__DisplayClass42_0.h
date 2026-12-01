@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HDAHILBOJEC.h"
+#include "unitysdk/CHLBFNHEBBH.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole::MiniUIGame::BezierCurve { class UIMissionPointWidgetController; }
 
-#define MOLEMOLE_MINIUIGAME_BEZIERCURVE_UIINLEVELBEZIERCURVEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CONTAINSMISSIONPOINT_B__0_OFFSET UNITYSDK_OFFSET(0x135ADAF0)
-#define MOLEMOLE_MINIUIGAME_BEZIERCURVE_UIINLEVELBEZIERCURVEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x135ADAE0)
+#define MOLEMOLE_MINIUIGAME_BEZIERCURVE_UIINLEVELBEZIERCURVEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CONTAINSMISSIONPOINT_B__0_OFFSET UNITYSDK_OFFSET(0x15132320)
+#define MOLEMOLE_MINIUIGAME_BEZIERCURVE_UIINLEVELBEZIERCURVEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15132310)
 
 namespace MoleMole::MiniUIGame::BezierCurve
 {
-	inline static constexpr unsigned int UIInLevelBezierCurveGameWidgetController___c__DisplayClass42_0_TypeDefinitionIndex = 83643;
+	inline static constexpr unsigned int UIInLevelBezierCurveGameWidgetController___c__DisplayClass42_0_TypeDefinitionIndex = 45472;
 
 	class UIInLevelBezierCurveGameWidgetController___c__DisplayClass42_0 : public ::System::Object
 	{
 	public:
-		::HDAHILBOJEC type; // 0x10
+		::CHLBFNHEBBH type; // 0x10
 
 		::System::Void _ctor()
 		{

@@ -3,71 +3,71 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/MoleMole/UIRABInLevelBottomWidgetController_SFilterKeyText.h"
 
-class JJOKKBDDGNN;
-class MJLKNCNAKCP;
+class AFGDBOGFOOB;
+class PNPAIJPGIMG;
 namespace System { class String; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x166C2EC0)
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x166C2F00)
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_0_OFFSET UNITYSDK_OFFSET(0x166C2F10)
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_1_OFFSET UNITYSDK_OFFSET(0x166C2F60)
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_2_OFFSET UNITYSDK_OFFSET(0x166C2F70)
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_3_OFFSET UNITYSDK_OFFSET(0x166C2F80)
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_5_OFFSET UNITYSDK_OFFSET(0x166C3210)
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_6_OFFSET UNITYSDK_OFFSET(0x166C3220)
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_8_OFFSET UNITYSDK_OFFSET(0x166C34B0)
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_9_OFFSET UNITYSDK_OFFSET(0x166C34C0)
-#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__ONSTARTBTNCLICK_B__52_0_OFFSET UNITYSDK_OFFSET(0x166C3680)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A1A70E0)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1A7120)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_0_OFFSET UNITYSDK_OFFSET(0x1A1A7130)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_1_OFFSET UNITYSDK_OFFSET(0x1A1A7180)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_2_OFFSET UNITYSDK_OFFSET(0x1A1A7190)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_3_OFFSET UNITYSDK_OFFSET(0x1A1A71A0)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_5_OFFSET UNITYSDK_OFFSET(0x1A1A7430)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_6_OFFSET UNITYSDK_OFFSET(0x1A1A7440)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_8_OFFSET UNITYSDK_OFFSET(0x1A1A76D0)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_9_OFFSET UNITYSDK_OFFSET(0x1A1A76E0)
+#define MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__ONSTARTBTNCLICK_B__52_0_OFFSET UNITYSDK_OFFSET(0x1A1A78A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex = 82898;
+	inline static constexpr unsigned int UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex = 52244;
 
 	class UIRABInLevelBottomWidgetController___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Object*, ::System::String*>** StaticGet___9__43_2()
+		static ::System::Func_3<::AFGDBOGFOOB*, ::System::Object*, ::System::Boolean>** StaticGet___9__43_3()
 		{
-			return (::System::Func_2<::System::Object*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4ACD0);
-		}
-		static ::System::Func_3<::JJOKKBDDGNN*, ::System::Object*, ::System::Boolean>** StaticGet___9__43_3()
-		{
-			return (::System::Func_3<::JJOKKBDDGNN*, ::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4ACD8);
-		}
-		static ::System::Func_3<::JJOKKBDDGNN*, ::System::Object*, ::System::Boolean>** StaticGet___9__43_6()
-		{
-			return (::System::Func_3<::JJOKKBDDGNN*, ::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4ACE0);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4ACE8);
-		}
-		static ::System::Comparison_1<::MJLKNCNAKCP*>** StaticGet___9__43_0()
-		{
-			return (::System::Comparison_1<::MJLKNCNAKCP*>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4ACF0);
-		}
-		static ::System::Func_2<::System::Object*, ::System::String*>** StaticGet___9__43_1()
-		{
-			return (::System::Func_2<::System::Object*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4ACF8);
+			return (::System::Func_3<::AFGDBOGFOOB*, ::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49C50);
 		}
 		static ::System::Func_2<::System::Object*, ::System::String*>** StaticGet___9__43_8()
 		{
-			return (::System::Func_2<::System::Object*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4AD00);
+			return (::System::Func_2<::System::Object*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49C58);
 		}
-		static ::System::Func_3<::JJOKKBDDGNN*, ::System::Object*, ::System::Boolean>** StaticGet___9__43_9()
+		static ::System::Func_3<::AFGDBOGFOOB*, ::System::Object*, ::System::Boolean>** StaticGet___9__43_6()
 		{
-			return (::System::Func_3<::JJOKKBDDGNN*, ::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4AD08);
+			return (::System::Func_3<::AFGDBOGFOOB*, ::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49C60);
 		}
-		static ::System::Func_2<::JJOKKBDDGNN*, ::System::Boolean>** StaticGet___9__52_0()
+		static ::System::Func_2<::AFGDBOGFOOB*, ::System::Boolean>** StaticGet___9__52_0()
 		{
-			return (::System::Func_2<::JJOKKBDDGNN*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4AD10);
+			return (::System::Func_2<::AFGDBOGFOOB*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49C68);
+		}
+		static ::System::Comparison_1<::PNPAIJPGIMG*>** StaticGet___9__43_0()
+		{
+			return (::System::Comparison_1<::PNPAIJPGIMG*>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49C70);
+		}
+		static ::System::Func_2<::System::Object*, ::System::String*>** StaticGet___9__43_2()
+		{
+			return (::System::Func_2<::System::Object*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49C78);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49C80);
+		}
+		static ::System::Func_2<::System::Object*, ::System::String*>** StaticGet___9__43_1()
+		{
+			return (::System::Func_2<::System::Object*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49C88);
 		}
 		static ::System::Func_2<::System::Object*, ::System::String*>** StaticGet___9__43_5()
 		{
-			return (::System::Func_2<::System::Object*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4AD18);
+			return (::System::Func_2<::System::Object*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49C90);
+		}
+		static ::System::Func_3<::AFGDBOGFOOB*, ::System::Object*, ::System::Boolean>** StaticGet___9__43_9()
+		{
+			return (::System::Func_3<::AFGDBOGFOOB*, ::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIRABInLevelBottomWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x49C98);
 		}
 
 		static ::System::Void _cctor()
@@ -80,9 +80,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Int32 _InitSortFilter_b__43_0(::MJLKNCNAKCP* a, ::MJLKNCNAKCP* b)
+		::System::Int32 _InitSortFilter_b__43_0(::PNPAIJPGIMG* a, ::PNPAIJPGIMG* b)
 		{
-			return ((::System::Int32(*)(::PVOID, ::MJLKNCNAKCP*, ::MJLKNCNAKCP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_0_OFFSET))(this, a, b);
+			return ((::System::Int32(*)(::PVOID, ::PNPAIJPGIMG*, ::PNPAIJPGIMG*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_0_OFFSET))(this, a, b);
 		}
 
 		::System::String* _InitSortFilter_b__43_1(::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText sub)
@@ -95,9 +95,9 @@ namespace MoleMole
 			return ((::System::String*(*)(::PVOID, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_2_OFFSET))(this, sub);
 		}
 
-		::System::Boolean _InitSortFilter_b__43_3(::JJOKKBDDGNN* slot, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText filter)
+		::System::Boolean _InitSortFilter_b__43_3(::AFGDBOGFOOB* slot, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText filter)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::JJOKKBDDGNN*, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_3_OFFSET))(this, slot, filter);
+			return ((::System::Boolean(*)(::PVOID, ::AFGDBOGFOOB*, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_3_OFFSET))(this, slot, filter);
 		}
 
 		::System::String* _InitSortFilter_b__43_5(::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText sub)
@@ -105,9 +105,9 @@ namespace MoleMole
 			return ((::System::String*(*)(::PVOID, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_5_OFFSET))(this, sub);
 		}
 
-		::System::Boolean _InitSortFilter_b__43_6(::JJOKKBDDGNN* slot, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText filter)
+		::System::Boolean _InitSortFilter_b__43_6(::AFGDBOGFOOB* slot, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText filter)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::JJOKKBDDGNN*, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_6_OFFSET))(this, slot, filter);
+			return ((::System::Boolean(*)(::PVOID, ::AFGDBOGFOOB*, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_6_OFFSET))(this, slot, filter);
 		}
 
 		::System::String* _InitSortFilter_b__43_8(::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText sub)
@@ -115,14 +115,14 @@ namespace MoleMole
 			return ((::System::String*(*)(::PVOID, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_8_OFFSET))(this, sub);
 		}
 
-		::System::Boolean _InitSortFilter_b__43_9(::JJOKKBDDGNN* slot, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText filter)
+		::System::Boolean _InitSortFilter_b__43_9(::AFGDBOGFOOB* slot, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText filter)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::JJOKKBDDGNN*, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_9_OFFSET))(this, slot, filter);
+			return ((::System::Boolean(*)(::PVOID, ::AFGDBOGFOOB*, ::MoleMole::UIRABInLevelBottomWidgetController_SFilterKeyText))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__INITSORTFILTER_B__43_9_OFFSET))(this, slot, filter);
 		}
 
-		::System::Boolean _OnStartBtnClick_b__52_0(::JJOKKBDDGNN* s)
+		::System::Boolean _OnStartBtnClick_b__52_0(::AFGDBOGFOOB* s)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::JJOKKBDDGNN*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__ONSTARTBTNCLICK_B__52_0_OFFSET))(this, s);
+			return ((::System::Boolean(*)(::PVOID, ::AFGDBOGFOOB*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABINLEVELBOTTOMWIDGETCONTROLLER___C__ONSTARTBTNCLICK_B__52_0_OFFSET))(this, s);
 		}
 	};
 }

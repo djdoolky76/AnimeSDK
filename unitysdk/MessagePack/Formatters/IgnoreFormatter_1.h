@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int IgnoreFormatter_1_TypeDefinitionIndex = 30808;
+	inline static constexpr unsigned int IgnoreFormatter_1_TypeDefinitionIndex = 30062;
 
 	template <typename T>
 	class IgnoreFormatter_1 : public ::System::Object

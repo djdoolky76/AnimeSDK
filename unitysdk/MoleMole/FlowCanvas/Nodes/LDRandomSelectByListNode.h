@@ -4,12 +4,12 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDRANDOMSELECTBYLISTNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x10D14160)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDRANDOMSELECTBYLISTNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x10D14400)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDRANDOMSELECTBYLISTNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x12A8CE30)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDRANDOMSELECTBYLISTNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x12A8D0D0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDRandomSelectByListNode_TypeDefinitionIndex = 48123;
+	inline static constexpr unsigned int LDRandomSelectByListNode_TypeDefinitionIndex = 46451;
 
 	class LDRandomSelectByListNode
 	{

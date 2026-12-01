@@ -4,11 +4,11 @@
 #include "unitysdk/MoleMole/ComprehensiveAttack_ForceExitStatusType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_COMPREHENSIVEATTACK_FORCEEXITSETTINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18B82DD0)
+#define MOLEMOLE_COMPREHENSIVEATTACK_FORCEEXITSETTINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18C90F40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComprehensiveAttack_ForceExitSettingData_TypeDefinitionIndex = 74995;
+	inline static constexpr unsigned int ComprehensiveAttack_ForceExitSettingData_TypeDefinitionIndex = 69325;
 
 	class ComprehensiveAttack_ForceExitSettingData : public ::System::Object
 	{

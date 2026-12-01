@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int TouchFlags_TypeDefinitionIndex = 31962;
+	inline static constexpr unsigned int TouchFlags_TypeDefinitionIndex = 32870;
 
 	enum class TouchFlags : ::System::Byte
 	{

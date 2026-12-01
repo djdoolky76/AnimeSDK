@@ -2,8 +2,8 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/UI/Extension/UITextFeatureBase.h"
 
-class GJDLKFAMLAC;
-class GJDLKFAMLAC_KOBHCOPIIBJ;
+class ANGDGHALPMF;
+class ANGDGHALPMF_PCJMCPHOHMC;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
@@ -11,49 +11,49 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Text { class StringBuilder; }
 namespace UnityEngine::UI::Extension { class ITermDataProvider; }
 
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_APPENDTERMREPLACEMENT_OFFSET UNITYSDK_OFFSET(0x1D20BE60)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_COLLECTTERMMATCHES_OFFSET UNITYSDK_OFFSET(0x1D20B2E0)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_COLLECTTERMMATCHTOKEN_OFFSET UNITYSDK_OFFSET(0x1D20C660)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_CONTAINSTERMTAGS_OFFSET UNITYSDK_OFFSET(0x1D20AC40)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_DETECTSCONTENT_OFFSET UNITYSDK_OFFSET(0x1D20B580)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_ENSUREMATCHERS_OFFSET UNITYSDK_OFFSET(0x1D20AB20)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_FINDPAIREDRIGHTINDEX_OFFSET UNITYSDK_OFFSET(0x1D20C5B0)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_GET_DATAPROVIDER_OFFSET UNITYSDK_OFFSET(0x1D20AA60)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_GET_PREPROCESSORDER_OFFSET UNITYSDK_OFFSET(0x1D20B570)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_PREPROCESS_OFFSET UNITYSDK_OFFSET(0x1D20B610)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_REPLACETERMS_OFFSET UNITYSDK_OFFSET(0x1D20BA70)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_SET_DATAPROVIDER_OFFSET UNITYSDK_OFFSET(0x1D20AAC0)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_TRYGETFIRSTLINKID_1_OFFSET UNITYSDK_OFFSET(0x1D20AF10)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_TRYGETFIRSTLINKID_OFFSET UNITYSDK_OFFSET(0x1D20AD00)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D20C870)
-#define UNITYENGINE_UI_EXTENSION_TERMFEATURE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D20C850)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_APPENDTERMREPLACEMENT_OFFSET UNITYSDK_OFFSET(0x1D0F7590)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_COLLECTTERMMATCHES_OFFSET UNITYSDK_OFFSET(0x1D0F6A10)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_COLLECTTERMMATCHTOKEN_OFFSET UNITYSDK_OFFSET(0x1D0F7D90)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_CONTAINSTERMTAGS_OFFSET UNITYSDK_OFFSET(0x1D0F6370)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_DETECTSCONTENT_OFFSET UNITYSDK_OFFSET(0x1D0F6CB0)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_ENSUREMATCHERS_OFFSET UNITYSDK_OFFSET(0x1D0F6250)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_FINDPAIREDRIGHTINDEX_OFFSET UNITYSDK_OFFSET(0x1D0F7CE0)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_GET_DATAPROVIDER_OFFSET UNITYSDK_OFFSET(0x1D0F6190)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_GET_PREPROCESSORDER_OFFSET UNITYSDK_OFFSET(0x1D0F6CA0)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_PREPROCESS_OFFSET UNITYSDK_OFFSET(0x1D0F6D40)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_REPLACETERMS_OFFSET UNITYSDK_OFFSET(0x1D0F71A0)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_SET_DATAPROVIDER_OFFSET UNITYSDK_OFFSET(0x1D0F61F0)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_TRYGETFIRSTLINKID_1_OFFSET UNITYSDK_OFFSET(0x1D0F6640)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE_TRYGETFIRSTLINKID_OFFSET UNITYSDK_OFFSET(0x1D0F6430)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D0F7FA0)
+#define UNITYENGINE_UI_EXTENSION_TERMFEATURE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D0F7F80)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int TermFeature_TypeDefinitionIndex = 65158;
+	inline static constexpr unsigned int TermFeature_TypeDefinitionIndex = 89167;
 
 	class TermFeature : public ::UnityEngine::UI::Extension::UITextFeatureBase
 	{
 	public:
-		static ::System::String** StaticGet__termPrefix()
-		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(TermFeature_TypeDefinitionIndex)->GetStaticField(0x3A130);
-		}
-		static ::GJDLKFAMLAC_KOBHCOPIIBJ** StaticGet__collectTermMatchToken()
-		{
-			return (::GJDLKFAMLAC_KOBHCOPIIBJ**)Il2CppClass::FromTypeDefinitionIndex(TermFeature_TypeDefinitionIndex)->GetStaticField(0x3A138);
-		}
-		static ::GJDLKFAMLAC** StaticGet__termMatchers()
-		{
-			return (::GJDLKFAMLAC**)Il2CppClass::FromTypeDefinitionIndex(TermFeature_TypeDefinitionIndex)->GetStaticField(0x3A140);
-		}
 		static ::System::String** StaticGet__termRightTag()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(TermFeature_TypeDefinitionIndex)->GetStaticField(0x3A148);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(TermFeature_TypeDefinitionIndex)->GetStaticField(0x3D290);
 		}
 		static ::UnityEngine::UI::Extension::ITermDataProvider** StaticGet__DataProvider_k__BackingField()
 		{
-			return (::UnityEngine::UI::Extension::ITermDataProvider**)Il2CppClass::FromTypeDefinitionIndex(TermFeature_TypeDefinitionIndex)->GetStaticField(0x3A150);
+			return (::UnityEngine::UI::Extension::ITermDataProvider**)Il2CppClass::FromTypeDefinitionIndex(TermFeature_TypeDefinitionIndex)->GetStaticField(0x3D298);
+		}
+		static ::ANGDGHALPMF_PCJMCPHOHMC** StaticGet__collectTermMatchToken()
+		{
+			return (::ANGDGHALPMF_PCJMCPHOHMC**)Il2CppClass::FromTypeDefinitionIndex(TermFeature_TypeDefinitionIndex)->GetStaticField(0x3D2A0);
+		}
+		static ::System::String** StaticGet__termPrefix()
+		{
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(TermFeature_TypeDefinitionIndex)->GetStaticField(0x3D2A8);
+		}
+		static ::ANGDGHALPMF** StaticGet__termMatchers()
+		{
+			return (::ANGDGHALPMF**)Il2CppClass::FromTypeDefinitionIndex(TermFeature_TypeDefinitionIndex)->GetStaticField(0x3D2B0);
 		}
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__termMatchBuffer()
 		{
@@ -82,9 +82,9 @@ namespace UnityEngine::UI::Extension
 			return ((::System::Void(*)(::UnityEngine::UI::Extension::ITermDataProvider*))((::PBYTE)hIl2Cpp + UNITYENGINE_UI_EXTENSION_TERMFEATURE_SET_DATAPROVIDER_OFFSET))(value);
 		}
 
-		static ::GJDLKFAMLAC* EnsureMatchers()
+		static ::ANGDGHALPMF* EnsureMatchers()
 		{
-			return ((::GJDLKFAMLAC*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_UI_EXTENSION_TERMFEATURE_ENSUREMATCHERS_OFFSET))();
+			return ((::ANGDGHALPMF*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_UI_EXTENSION_TERMFEATURE_ENSUREMATCHERS_OFFSET))();
 		}
 
 		static ::System::Boolean ContainsTermTags(::System::String* text)

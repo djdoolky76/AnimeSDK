@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_CallCameraEffect_CallType_TypeDefinitionIndex = 83201;
+	inline static constexpr unsigned int LD_CallCameraEffect_CallType_TypeDefinitionIndex = 63581;
 
 	enum class LD_CallCameraEffect_CallType : ::System::Int32
 	{

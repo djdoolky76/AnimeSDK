@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config::DisplayCase
 {
-	inline static constexpr unsigned int DisplayBoundsCfgData_TypeDefinitionIndex = 48295;
+	inline static constexpr unsigned int DisplayBoundsCfgData_TypeDefinitionIndex = 80396;
 
 	struct alignas(4) DisplayBoundsCfgData
 	{

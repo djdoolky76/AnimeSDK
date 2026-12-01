@@ -4,21 +4,21 @@
 #include "unitysdk/MoleMole/UICpInfoChildWindowController_UITagInfo.h"
 #include "unitysdk/MoleMole/UICpInfoChildWindowController_UIViewInfo.h"
 
-#define MOLEMOLE_UICPINFOCHILDWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF96AC0)
-#define MOLEMOLE_UICPINFOCHILDWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF96B00)
-#define MOLEMOLE_UICPINFOCHILDWINDOWCONTROLLER___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1FF96B10)
-#define MOLEMOLE_UICPINFOCHILDWINDOWCONTROLLER___C___CCTOR_B__53_1_OFFSET UNITYSDK_OFFSET(0x1FF96B30)
+#define MOLEMOLE_UICPINFOCHILDWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x202FB980)
+#define MOLEMOLE_UICPINFOCHILDWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x202FB9C0)
+#define MOLEMOLE_UICPINFOCHILDWINDOWCONTROLLER___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x202FB9D0)
+#define MOLEMOLE_UICPINFOCHILDWINDOWCONTROLLER___C___CCTOR_B__53_1_OFFSET UNITYSDK_OFFSET(0x202FB9F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICpInfoChildWindowController___c_TypeDefinitionIndex = 96557;
+	inline static constexpr unsigned int UICpInfoChildWindowController___c_TypeDefinitionIndex = 100507;
 
 	class UICpInfoChildWindowController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UICpInfoChildWindowController___c_TypeDefinitionIndex)->GetStaticField(0x52DC0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UICpInfoChildWindowController___c_TypeDefinitionIndex)->GetStaticField(0x567B0);
 		}
 
 		static ::System::Void _cctor()

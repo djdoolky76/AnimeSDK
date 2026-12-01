@@ -5,11 +5,11 @@
 namespace PipelineCamera::Demo::Pipeline { class DemoFollowPipelineSetting; }
 namespace UnityEngine { class Transform; }
 
-#define PIPELINECAMERA_DEMO_PIPELINE_DEMOFOLLOWPIPELINECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F66D0)
+#define PIPELINECAMERA_DEMO_PIPELINE_DEMOFOLLOWPIPELINECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x209E0F50)
 
 namespace PipelineCamera::Demo::Pipeline
 {
-	inline static constexpr unsigned int DemoFollowPipelineConfig_TypeDefinitionIndex = 36432;
+	inline static constexpr unsigned int DemoFollowPipelineConfig_TypeDefinitionIndex = 37350;
 
 	class DemoFollowPipelineConfig : public ::System::Object
 	{

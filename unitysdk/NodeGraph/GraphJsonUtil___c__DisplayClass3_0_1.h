@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphJsonUtil___c__DisplayClass3_0_1_TypeDefinitionIndex = 90675;
+	inline static constexpr unsigned int GraphJsonUtil___c__DisplayClass3_0_1_TypeDefinitionIndex = 77219;
 
 	template <typename T>
 	struct alignas(8) GraphJsonUtil___c__DisplayClass3_0_1

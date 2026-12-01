@@ -5,12 +5,12 @@
 namespace MoleMole::Config { class AnimatorEvent; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTBLACKSCREENENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x131CA880)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTBLACKSCREENENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x131CA910)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTBLACKSCREENENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x14516EF0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTBLACKSCREENENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x14516F80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventBlackScreenEntry_TypeDefinitionIndex = 59165;
+	inline static constexpr unsigned int AnimatorEventBlackScreenEntry_TypeDefinitionIndex = 48192;
 
 	class AnimatorEventBlackScreenEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{

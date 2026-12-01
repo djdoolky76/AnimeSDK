@@ -3,12 +3,12 @@
 
 namespace System { class String; }
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDSTRING_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1FC12740)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDSTRING__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC12800)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDSTRING_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x21355BA0)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDSTRING__CTOR_OFFSET UNITYSDK_OFFSET(0x21355C60)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedString_TypeDefinitionIndex = 33475;
+	inline static constexpr unsigned int SharedString_TypeDefinitionIndex = 34383;
 
 	class SharedString
 	{

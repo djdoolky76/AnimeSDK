@@ -1,0 +1,92 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWidgetController.h"
+
+class FEHGOLCJJEH;
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole { class UIControllerContextBase; }
+namespace System { class Object; }
+
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ICONPDNCBJN_OFFSET UNITYSDK_OFFSET(0x1C0B3450)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1C0B3490)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ONSETDATA_OFFSET UNITYSDK_OFFSET(0x1C0B35A0)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1C0B3520)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1C0B3340)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1C0B33A0)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0B3B20)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1C0B3B80)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER___BASE_ONSETDATA_OFFSET UNITYSDK_OFFSET(0x1C0B3C10)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1C0B3CA0)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1C0B3D30)
+#define MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1C0B3DC0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIHsrTacticsAchievementWidgetController_TypeDefinitionIndex = 68154;
+
+	class UIHsrTacticsAchievementWidgetController : public ::MoleMole::UIWidgetController
+	{
+	public:
+		::FEHGOLCJJEH* _view; // 0x2B8
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void OnUIOpen(::MoleMole::UIControllerContextBase* openCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ONUIOPEN_OFFSET))(this, openCtrlContext);
+		}
+
+		::System::Void OnCreateView(::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ONCREATEVIEW_OFFSET))(this, controlReference);
+		}
+
+		::System::Void OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void OnSetData(::System::Object* data)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ONSETDATA_OFFSET))(this, data);
+		}
+
+		::System::Void __base_OnCreateView(::MoleMole::UIControlReference* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnSetData(::System::Object* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER___BASE_ONSETDATA_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIOpen(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER___BASE_ONUIOPEN_OFFSET))(this, P0);
+		}
+
+		::System::Void ICONPDNCBJN()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACHIEVEMENTWIDGETCONTROLLER_ICONPDNCBJN_OFFSET))(this);
+		}
+	};
+}

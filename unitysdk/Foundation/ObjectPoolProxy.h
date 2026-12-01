@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectPoolProxy_TypeDefinitionIndex = 8151;
+	inline static constexpr unsigned int ObjectPoolProxy_TypeDefinitionIndex = 7838;
 
 	class ObjectPoolProxy
 	{

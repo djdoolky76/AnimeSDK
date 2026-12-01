@@ -4,13 +4,13 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Cysharp/Threading/Tasks/YieldAwaitable_Awaiter.h"
 
-#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE_GETAWAITER_OFFSET UNITYSDK_OFFSET(0x359320)
-#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE_TOUNITASK_OFFSET UNITYSDK_OFFSET(0x9B2360)
-#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x359150)
+#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE_GETAWAITER_OFFSET UNITYSDK_OFFSET(0x38C9A0)
+#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE_TOUNITASK_OFFSET UNITYSDK_OFFSET(0xA37FF0)
+#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x38C830)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int YieldAwaitable_TypeDefinitionIndex = 31336;
+	inline static constexpr unsigned int YieldAwaitable_TypeDefinitionIndex = 32245;
 
 	struct alignas(4) YieldAwaitable
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Xml/IncrementalReadDecoder.h"
 
-#define SYSTEM_XML_BINHEXDECODER_DECODE_1_OFFSET UNITYSDK_OFFSET(0x1F0429A0)
-#define SYSTEM_XML_BINHEXDECODER_DECODE_2_OFFSET UNITYSDK_OFFSET(0x1F042730)
-#define SYSTEM_XML_BINHEXDECODER_DECODE_OFFSET UNITYSDK_OFFSET(0x1F042530)
-#define SYSTEM_XML_BINHEXDECODER_GET_ISFULL_OFFSET UNITYSDK_OFFSET(0x1F042520)
-#define SYSTEM_XML_BINHEXDECODER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F042B80)
+#define SYSTEM_XML_BINHEXDECODER_DECODE_1_OFFSET UNITYSDK_OFFSET(0x206E1710)
+#define SYSTEM_XML_BINHEXDECODER_DECODE_2_OFFSET UNITYSDK_OFFSET(0x206E14A0)
+#define SYSTEM_XML_BINHEXDECODER_DECODE_OFFSET UNITYSDK_OFFSET(0x206E12A0)
+#define SYSTEM_XML_BINHEXDECODER_GET_ISFULL_OFFSET UNITYSDK_OFFSET(0x206E1290)
+#define SYSTEM_XML_BINHEXDECODER__CTOR_OFFSET UNITYSDK_OFFSET(0x206E18F0)
 
 namespace System::Xml
 {
@@ -16,10 +16,11 @@ namespace System::Xml
 	{
 	public:
 		::Il2CppArray<::System::Byte>* buffer; // 0x10
-		::System::Int32 curIndex; // 0x18
-		::System::Int32 endIndex; // 0x1C
-		::System::Byte cachedHalfByte; // 0x20
-		::System::Boolean hasHalfByteCached; // 0x21
+		::System::Int32 endIndex; // 0x18
+		::System::Boolean hasHalfByteCached; // 0x1C
+		::System::Byte cachedHalfByte; // 0x1D
+		::System::Byte _padding0[0x2];
+		::System::Int32 curIndex; // 0x20
 
 		::System::Void _ctor()
 		{

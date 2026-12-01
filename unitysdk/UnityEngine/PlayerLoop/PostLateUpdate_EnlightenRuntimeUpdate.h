@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_EnlightenRuntimeUpdate_TypeDefinitionIndex = 5641;
+	inline static constexpr unsigned int PostLateUpdate_EnlightenRuntimeUpdate_TypeDefinitionIndex = 5644;
 
 	struct alignas(4) PostLateUpdate_EnlightenRuntimeUpdate
 	{

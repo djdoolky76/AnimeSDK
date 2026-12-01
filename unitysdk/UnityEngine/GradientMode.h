@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int GradientMode_TypeDefinitionIndex = 5298;
+	inline static constexpr unsigned int GradientMode_TypeDefinitionIndex = 5299;
 
 	enum class GradientMode : ::System::Int32
 	{

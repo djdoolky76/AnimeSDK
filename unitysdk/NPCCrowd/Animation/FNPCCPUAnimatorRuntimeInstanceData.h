@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int FNPCCPUAnimatorRuntimeInstanceData_TypeDefinitionIndex = 47063;
+	inline static constexpr unsigned int FNPCCPUAnimatorRuntimeInstanceData_TypeDefinitionIndex = 77076;
 
 	struct alignas(4) FNPCCPUAnimatorRuntimeInstanceData
 	{

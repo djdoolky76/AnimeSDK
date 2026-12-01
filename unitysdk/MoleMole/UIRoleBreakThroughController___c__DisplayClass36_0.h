@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CCLLIEJENHM;
-class FKOGJPBGILO;
+class MBPNFGONMOF;
+class ONKABMHKBPD;
 namespace MoleMole { class UIRoleBreakThroughController; }
 
-#define MOLEMOLE_UIROLEBREAKTHROUGHCONTROLLER___C__DISPLAYCLASS36_0__CTOR_OFFSET UNITYSDK_OFFSET(0x168F11C0)
-#define MOLEMOLE_UIROLEBREAKTHROUGHCONTROLLER___C__DISPLAYCLASS36_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x168F11D0)
+#define MOLEMOLE_UIROLEBREAKTHROUGHCONTROLLER___C__DISPLAYCLASS36_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A05C410)
+#define MOLEMOLE_UIROLEBREAKTHROUGHCONTROLLER___C__DISPLAYCLASS36_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1A05C420)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleBreakThroughController___c__DisplayClass36_0_TypeDefinitionIndex = 52844;
+	inline static constexpr unsigned int UIRoleBreakThroughController___c__DisplayClass36_0_TypeDefinitionIndex = 73314;
 
 	class UIRoleBreakThroughController___c__DisplayClass36_0 : public ::System::Object
 	{
 	public:
-		::FKOGJPBGILO* advCurLvTempalte; // 0x10
-		::MoleMole::UIRoleBreakThroughController* __4__this; // 0x18
-		::CCLLIEJENHM* serverInfo; // 0x20
-		::FKOGJPBGILO* advNextLvTemplate; // 0x28
+		::MBPNFGONMOF* advNextLvTemplate; // 0x10
+		::MBPNFGONMOF* advCurLvTempalte; // 0x18
+		::MoleMole::UIRoleBreakThroughController* __4__this; // 0x20
+		::ONKABMHKBPD* serverInfo; // 0x28
 
 		::System::Void _ctor()
 		{

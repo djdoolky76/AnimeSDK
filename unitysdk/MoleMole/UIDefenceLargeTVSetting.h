@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_UIDEFENCELARGETVSETTING_BELEHBMNFDG_OFFSET UNITYSDK_OFFSET(0x1807C880)
-#define MOLEMOLE_UIDEFENCELARGETVSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1807C670)
+#define MOLEMOLE_UIDEFENCELARGETVSETTING_KPOADNGDPHM_OFFSET UNITYSDK_OFFSET(0x193EF050)
+#define MOLEMOLE_UIDEFENCELARGETVSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x193EEE40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDefenceLargeTVSetting_TypeDefinitionIndex = 63137;
+	inline static constexpr unsigned int UIDefenceLargeTVSetting_TypeDefinitionIndex = 88285;
 
 	class UIDefenceLargeTVSetting : public ::UnityEngine::MonoBehaviour
 	{
@@ -31,9 +31,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDEFENCELARGETVSETTING__CTOR_OFFSET))(this);
 		}
 
-		::System::Void BELEHBMNFDG()
+		::System::Void KPOADNGDPHM()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDEFENCELARGETVSETTING_BELEHBMNFDG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDEFENCELARGETVSETTING_KPOADNGDPHM_OFFSET))(this);
 		}
 	};
 }

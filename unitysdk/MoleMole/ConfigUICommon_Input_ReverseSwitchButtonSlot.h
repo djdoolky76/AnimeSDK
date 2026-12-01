@@ -4,11 +4,11 @@
 #include "unitysdk/MoleMole/ConfigUICommon_Input_PositionType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIGUICOMMON_INPUT_REVERSESWITCHBUTTONSLOT__CTOR_OFFSET UNITYSDK_OFFSET(0x142CEA80)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_REVERSESWITCHBUTTONSLOT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C166100)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICommon_Input_ReverseSwitchButtonSlot_TypeDefinitionIndex = 84703;
+	inline static constexpr unsigned int ConfigUICommon_Input_ReverseSwitchButtonSlot_TypeDefinitionIndex = 62937;
 
 	class ConfigUICommon_Input_ReverseSwitchButtonSlot : public ::System::Object
 	{

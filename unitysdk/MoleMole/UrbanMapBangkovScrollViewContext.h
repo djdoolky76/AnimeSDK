@@ -5,11 +5,11 @@
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define MOLEMOLE_URBANMAPBANGKOVSCROLLVIEWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18F75F90)
+#define MOLEMOLE_URBANMAPBANGKOVSCROLLVIEWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12B76D50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UrbanMapBangkovScrollViewContext_TypeDefinitionIndex = 70970;
+	inline static constexpr unsigned int UrbanMapBangkovScrollViewContext_TypeDefinitionIndex = 68599;
 
 	class UrbanMapBangkovScrollViewContext : public ::MoleMole::UIControllerContextBase
 	{
@@ -17,8 +17,8 @@ namespace MoleMole
 		::System::Action_3<::System::Boolean, ::System::Boolean, ::System::Action_2<::System::Boolean, ::System::Boolean>*>* OnSetExpand; // 0x28
 		::System::Single OtherHeight; // 0x30
 		::System::Int32 InitIndex; // 0x34
-		::System::Boolean DefaultExpand; // 0x38
-		::System::Boolean EnableExpand; // 0x39
+		::System::Boolean EnableExpand; // 0x38
+		::System::Boolean DefaultExpand; // 0x39
 
 		::System::Void _ctor()
 		{

@@ -10,19 +10,19 @@ namespace UnityEngine { class Collider; }
 namespace UnityEngine { class Collision; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_MONOLEVELTRIGGERACTION_ADPHACKJAOE_OFFSET UNITYSDK_OFFSET(0x139F6DF0)
-#define MOLEMOLE_MONOLEVELTRIGGERACTION_KHLHEDNPCOD_OFFSET UNITYSDK_OFFSET(0x139F69A0)
-#define MOLEMOLE_MONOLEVELTRIGGERACTION_NMPCNANMPJH_OFFSET UNITYSDK_OFFSET(0x139F6840)
-#define MOLEMOLE_MONOLEVELTRIGGERACTION_ONCOLLISIONENTER_OFFSET UNITYSDK_OFFSET(0x139F6A80)
-#define MOLEMOLE_MONOLEVELTRIGGERACTION_ONCOLLISIONEXIT_OFFSET UNITYSDK_OFFSET(0x139F6AF0)
-#define MOLEMOLE_MONOLEVELTRIGGERACTION_ONENABLE_OFFSET UNITYSDK_OFFSET(0x139F6B60)
-#define MOLEMOLE_MONOLEVELTRIGGERACTION_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x139F67D0)
-#define MOLEMOLE_MONOLEVELTRIGGERACTION_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0x139F6930)
-#define MOLEMOLE_MONOLEVELTRIGGERACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x139F6BA0)
+#define MOLEMOLE_MONOLEVELTRIGGERACTION_ENJCADOLHOI_OFFSET UNITYSDK_OFFSET(0x17266DE0)
+#define MOLEMOLE_MONOLEVELTRIGGERACTION_KDDMFADJDCK_OFFSET UNITYSDK_OFFSET(0x17266F40)
+#define MOLEMOLE_MONOLEVELTRIGGERACTION_MDBPPDPNHFB_OFFSET UNITYSDK_OFFSET(0x17267390)
+#define MOLEMOLE_MONOLEVELTRIGGERACTION_ONCOLLISIONENTER_OFFSET UNITYSDK_OFFSET(0x17267020)
+#define MOLEMOLE_MONOLEVELTRIGGERACTION_ONCOLLISIONEXIT_OFFSET UNITYSDK_OFFSET(0x17267090)
+#define MOLEMOLE_MONOLEVELTRIGGERACTION_ONENABLE_OFFSET UNITYSDK_OFFSET(0x17267100)
+#define MOLEMOLE_MONOLEVELTRIGGERACTION_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x17266D70)
+#define MOLEMOLE_MONOLEVELTRIGGERACTION_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0x17266ED0)
+#define MOLEMOLE_MONOLEVELTRIGGERACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x17267140)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoLevelTriggerAction_TypeDefinitionIndex = 53625;
+	inline static constexpr unsigned int MonoLevelTriggerAction_TypeDefinitionIndex = 76279;
 
 	class MonoLevelTriggerAction : public ::UnityEngine::MonoBehaviour
 	{
@@ -36,31 +36,31 @@ namespace MoleMole
 		::System::Byte _padding1[0x3];
 		::MoleMole::MonoLevelTriggerAction_ActionSettings m_OnObjectEnter; // 0x38
 		::MoleMole::MonoLevelTriggerAction_ActionSettings m_OnObjectExit; // 0x60
-		::System::Collections::Generic::HashSet_1<::UnityEngine::GameObject*>* EEFKPABEIFF; // 0x88
+		::System::Collections::Generic::HashSet_1<::UnityEngine::GameObject*>* CLHCBDJKOBF; // 0x88
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnTriggerEnter(::UnityEngine::Collider* LIBPKNHDIGP)
+		::System::Void OnTriggerEnter(::UnityEngine::Collider* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ONTRIGGERENTER_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ONTRIGGERENTER_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		::System::Void OnTriggerExit(::UnityEngine::Collider* LIBPKNHDIGP)
+		::System::Void OnTriggerExit(::UnityEngine::Collider* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ONTRIGGEREXIT_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ONTRIGGEREXIT_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		::System::Void OnCollisionEnter(::UnityEngine::Collision* LIBPKNHDIGP)
+		::System::Void OnCollisionEnter(::UnityEngine::Collision* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collision*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ONCOLLISIONENTER_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collision*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ONCOLLISIONENTER_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		::System::Void OnCollisionExit(::UnityEngine::Collision* LIBPKNHDIGP)
+		::System::Void OnCollisionExit(::UnityEngine::Collision* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collision*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ONCOLLISIONEXIT_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collision*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ONCOLLISIONEXIT_OFFSET))(this, AKKLNKEOECJ);
 		}
 
 		::System::Void OnEnable()
@@ -68,19 +68,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ONENABLE_OFFSET))(this);
 		}
 
-		::System::Boolean ADPHACKJAOE(::UnityEngine::GameObject* LIBPKNHDIGP)
+		::System::Boolean MDBPPDPNHFB(::UnityEngine::GameObject* AKKLNKEOECJ)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ADPHACKJAOE_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_MDBPPDPNHFB_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		::System::Void NMPCNANMPJH(::UnityEngine::GameObject* LIBPKNHDIGP)
+		::System::Void ENJCADOLHOI(::UnityEngine::GameObject* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_NMPCNANMPJH_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_ENJCADOLHOI_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		::System::Void KHLHEDNPCOD(::UnityEngine::GameObject* LIBPKNHDIGP)
+		::System::Void KDDMFADJDCK(::UnityEngine::GameObject* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_KHLHEDNPCOD_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELTRIGGERACTION_KDDMFADJDCK_OFFSET))(this, AKKLNKEOECJ);
 		}
 	};
 }

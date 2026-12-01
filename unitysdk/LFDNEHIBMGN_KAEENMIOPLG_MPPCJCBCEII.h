@@ -1,0 +1,28 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class LFDNEHIBMGN_KAEENMIOPLG;
+class OBKFMNHJDAC;
+
+#define LFDNEHIBMGN_KAEENMIOPLG_MPPCJCBCEII_DFBKAPEGKCG_OFFSET UNITYSDK_OFFSET(0x183C65C0)
+#define LFDNEHIBMGN_KAEENMIOPLG_MPPCJCBCEII__CTOR_OFFSET UNITYSDK_OFFSET(0x183C65B0)
+
+inline static constexpr unsigned int LFDNEHIBMGN_KAEENMIOPLG_MPPCJCBCEII_TypeDefinitionIndex = 87243;
+
+class LFDNEHIBMGN_KAEENMIOPLG_MPPCJCBCEII : public ::System::Object
+{
+public:
+	::LFDNEHIBMGN_KAEENMIOPLG* FNBOEMNMCMG; // 0x10
+	::OBKFMNHJDAC* EABOFIEFIDM; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LFDNEHIBMGN_KAEENMIOPLG_MPPCJCBCEII__CTOR_OFFSET))(this);
+	}
+
+	::System::Void DFBKAPEGKCG(::System::Boolean LJCMNCLDIBP)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + LFDNEHIBMGN_KAEENMIOPLG_MPPCJCBCEII_DFBKAPEGKCG_OFFSET))(this, LJCMNCLDIBP);
+	}
+};

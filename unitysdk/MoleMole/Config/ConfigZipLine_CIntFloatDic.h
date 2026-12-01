@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Collections/Generic/KeyValuePair_2.h"
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CINTFLOATDIC_FINDBYRANGE_OFFSET UNITYSDK_OFFSET(0xFACB680)
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CINTFLOATDIC__CTOR_OFFSET UNITYSDK_OFFSET(0xFACBA40)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CINTFLOATDIC_FINDBYRANGE_OFFSET UNITYSDK_OFFSET(0x125BBCD0)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CINTFLOATDIC__CTOR_OFFSET UNITYSDK_OFFSET(0x125BC090)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_CIntFloatDic_TypeDefinitionIndex = 54266;
+	inline static constexpr unsigned int ConfigZipLine_CIntFloatDic_TypeDefinitionIndex = 64231;
 
 	class ConfigZipLine_CIntFloatDic
 	{

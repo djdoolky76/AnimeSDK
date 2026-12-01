@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleWidgetController_SlotLockType_TypeDefinitionIndex = 69188;
+	inline static constexpr unsigned int UIGeneralNewsBubbleWidgetController_SlotLockType_TypeDefinitionIndex = 93435;
 
 	enum class UIGeneralNewsBubbleWidgetController_SlotLockType : ::System::Int32
 	{

@@ -6,11 +6,11 @@
 namespace NPCCrowd::AI { class AttractorTemplate; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_ATTRACTORTEMPLATEASSETSO__CTOR_OFFSET UNITYSDK_OFFSET(0x115B2BF0)
+#define NPCCROWD_AI_ATTRACTORTEMPLATEASSETSO__CTOR_OFFSET UNITYSDK_OFFSET(0xF0946C0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AttractorTemplateAssetSO_TypeDefinitionIndex = 82351;
+	inline static constexpr unsigned int AttractorTemplateAssetSO_TypeDefinitionIndex = 78273;
 
 	class AttractorTemplateAssetSO : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

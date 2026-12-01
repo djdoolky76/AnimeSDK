@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int BatchCullingOutputDrawCommands_TypeDefinitionIndex = 6236;
+	inline static constexpr unsigned int BatchCullingOutputDrawCommands_TypeDefinitionIndex = 6239;
 
 	struct alignas(8) BatchCullingOutputDrawCommands
 	{

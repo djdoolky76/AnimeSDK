@@ -7,23 +7,23 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_MONOMOVINGWALLPLATFORMINFO_AWAKE_OFFSET UNITYSDK_OFFSET(0x10D42470)
-#define MOLEMOLE_MONOMOVINGWALLPLATFORMINFO_GETBOUNDS_OFFSET UNITYSDK_OFFSET(0x10D42510)
-#define MOLEMOLE_MONOMOVINGWALLPLATFORMINFO_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x10D424C0)
-#define MOLEMOLE_MONOMOVINGWALLPLATFORMINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x10D42900)
+#define MOLEMOLE_MONOMOVINGWALLPLATFORMINFO_AWAKE_OFFSET UNITYSDK_OFFSET(0x12AC0190)
+#define MOLEMOLE_MONOMOVINGWALLPLATFORMINFO_GETBOUNDS_OFFSET UNITYSDK_OFFSET(0x12AC0230)
+#define MOLEMOLE_MONOMOVINGWALLPLATFORMINFO_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x12AC01E0)
+#define MOLEMOLE_MONOMOVINGWALLPLATFORMINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x12AC0620)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMovingWallPlatformInfo_TypeDefinitionIndex = 73507;
+	inline static constexpr unsigned int MonoMovingWallPlatformInfo_TypeDefinitionIndex = 66121;
 
 	class MonoMovingWallPlatformInfo : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Boolean* StaticGet_OPHDPIGKNFO()
+		static ::System::Boolean* StaticGet_LEGPCOJFHDC()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MonoMovingWallPlatformInfo_TypeDefinitionIndex)->GetStaticField(0xCC80);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MonoMovingWallPlatformInfo_TypeDefinitionIndex)->GetStaticField(0xDC80);
 		}
-		::System::Boolean AFOCIGADEIJ; // 0x18
+		::System::Boolean DBPMCEEKNGN; // 0x18
 		::System::Byte _padding0[0x7];
 		::UnityEngine::GameObject* platformRoot; // 0x20
 		::UnityEngine::Vector2 levelGridPrecision; // 0x28

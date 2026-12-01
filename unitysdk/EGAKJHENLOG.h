@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/HFGBCOODCJD.h"
+#include "unitysdk/JOOBOAOACPN.h"
+
+class PAKIGLJBHDI;
+namespace System { class String; }
+
+#define EGAKJHENLOG_ADEIBOOJINL_OFFSET UNITYSDK_OFFSET(0x19A36890)
+#define EGAKJHENLOG_BLEDNKJGAKM_OFFSET UNITYSDK_OFFSET(0x19A36610)
+#define EGAKJHENLOG_LFDPCPHFIJC_OFFSET UNITYSDK_OFFSET(0x19A368E0)
+#define EGAKJHENLOG_MCEDLIOFFHB_OFFSET UNITYSDK_OFFSET(0x19A36590)
+
+inline static constexpr unsigned int EGAKJHENLOG_TypeDefinitionIndex = 66323;
+
+class EGAKJHENLOG : public ::System::Object
+{
+public:
+	static ::JOOBOAOACPN MCEDLIOFFHB(::PAKIGLJBHDI* GLLNKPPCFHE)
+	{
+		return ((::JOOBOAOACPN(*)(::PAKIGLJBHDI*))((::PBYTE)hIl2Cpp + EGAKJHENLOG_MCEDLIOFFHB_OFFSET))(GLLNKPPCFHE);
+	}
+
+	static ::HFGBCOODCJD BLEDNKJGAKM(::PAKIGLJBHDI* GLLNKPPCFHE)
+	{
+		return ((::HFGBCOODCJD(*)(::PAKIGLJBHDI*))((::PBYTE)hIl2Cpp + EGAKJHENLOG_BLEDNKJGAKM_OFFSET))(GLLNKPPCFHE);
+	}
+
+	static ::System::Boolean ADEIBOOJINL(::PAKIGLJBHDI* GLLNKPPCFHE)
+	{
+		return ((::System::Boolean(*)(::PAKIGLJBHDI*))((::PBYTE)hIl2Cpp + EGAKJHENLOG_ADEIBOOJINL_OFFSET))(GLLNKPPCFHE);
+	}
+
+	static ::System::String* LFDPCPHFIJC(::PAKIGLJBHDI* GLLNKPPCFHE, ::System::String* BFLIHGPEOEO, ::System::String* FGNLMHCAFKC)
+	{
+		return ((::System::String*(*)(::PAKIGLJBHDI*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + EGAKJHENLOG_LFDPCPHFIJC_OFFSET))(GLLNKPPCFHE, BFLIHGPEOEO, FGNLMHCAFKC);
+	}
+};

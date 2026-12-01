@@ -5,10 +5,10 @@
 namespace MoleMole { class ConfigChessEntityMap; }
 namespace System { class Action; }
 
-#define CONFIGCHESSENTITYDATA___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1534ED20)
-#define CONFIGCHESSENTITYDATA___C__DISPLAYCLASS2_0__RELOADFROMFILE_B__0_OFFSET UNITYSDK_OFFSET(0x1534ED30)
+#define CONFIGCHESSENTITYDATA___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x132550D0)
+#define CONFIGCHESSENTITYDATA___C__DISPLAYCLASS2_0__RELOADFROMFILE_B__0_OFFSET UNITYSDK_OFFSET(0x132550E0)
 
-inline static constexpr unsigned int ConfigChessEntityData___c__DisplayClass2_0_TypeDefinitionIndex = 39022;
+inline static constexpr unsigned int ConfigChessEntityData___c__DisplayClass2_0_TypeDefinitionIndex = 80872;
 
 class ConfigChessEntityData___c__DisplayClass2_0 : public ::System::Object
 {

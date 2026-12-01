@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Foundation::ViewObject::Container
 {
-	inline static constexpr unsigned int ComponentContainer_1_TypeDefinitionIndex = 66113;
+	inline static constexpr unsigned int ComponentContainer_1_TypeDefinitionIndex = 74972;
 
 	template <typename T>
 	class ComponentContainer_1 : public ::System::Object

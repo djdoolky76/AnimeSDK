@@ -5,12 +5,12 @@
 namespace MoleMole { class UIInLevelRamielCrosshairChildWindowController; }
 namespace MoleMole::Battle { class HighLightAirCombatSubSystem; }
 
-#define MOLEMOLE_BATTLE_HIGHLIGHTAIRCOMBATSUBSYSTEM___C__DISPLAYCLASS18_0__CLOSECROSSHAIRWINDOW_B__0_OFFSET UNITYSDK_OFFSET(0x19219AB0)
-#define MOLEMOLE_BATTLE_HIGHLIGHTAIRCOMBATSUBSYSTEM___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19219AA0)
+#define MOLEMOLE_BATTLE_HIGHLIGHTAIRCOMBATSUBSYSTEM___C__DISPLAYCLASS18_0__CLOSECROSSHAIRWINDOW_B__0_OFFSET UNITYSDK_OFFSET(0x14931360)
+#define MOLEMOLE_BATTLE_HIGHLIGHTAIRCOMBATSUBSYSTEM___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14931350)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int HighLightAirCombatSubSystem___c__DisplayClass18_0_TypeDefinitionIndex = 83427;
+	inline static constexpr unsigned int HighLightAirCombatSubSystem___c__DisplayClass18_0_TypeDefinitionIndex = 43172;
 
 	class HighLightAirCombatSubSystem___c__DisplayClass18_0 : public ::System::Object
 	{

@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FINBKLLLFJO_DAPGBFNCJGP.h"
+
+#define FINBKLLLFJO_EEHOOMCCEOA_ABGLLPLGDCC_OFFSET UNITYSDK_OFFSET(0x1BFC7930)
+#define FINBKLLLFJO_EEHOOMCCEOA_BMNLNCEPPHL_OFFSET UNITYSDK_OFFSET(0x1BFC78C0)
+#define FINBKLLLFJO_EEHOOMCCEOA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BFC78B0)
+
+inline static constexpr unsigned int FINBKLLLFJO_EEHOOMCCEOA_TypeDefinitionIndex = 72708;
+
+class FINBKLLLFJO_EEHOOMCCEOA : public ::FINBKLLLFJO_DAPGBFNCJGP
+{
+public:
+	::System::Int32 PHEBDBOHEEA; // 0x30
+
+	::System::Void _ctor(::System::Int32 IBOCKOEFICG)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + FINBKLLLFJO_EEHOOMCCEOA__CTOR_OFFSET))(this, IBOCKOEFICG);
+	}
+
+	::System::Int32 BMNLNCEPPHL()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_EEHOOMCCEOA_BMNLNCEPPHL_OFFSET))(this);
+	}
+
+	::System::Int32 ABGLLPLGDCC()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_EEHOOMCCEOA_ABGLLPLGDCC_OFFSET))(this);
+	}
+};

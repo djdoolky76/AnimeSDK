@@ -7,12 +7,12 @@ namespace MoleMole::Battle { class Entity; }
 namespace MoleMole::FlowCanvas::Nodes { class LDSpawnBuddyNode; }
 namespace System::Collections { class IEnumerator; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSPAWNBUDDYNODE___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x10415910)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSPAWNBUDDYNODE___C__DISPLAYCLASS23_0___SETBUDDYPOS_DEPRECATED_G___DELAYSET_0_OFFSET UNITYSDK_OFFSET(0x10415920)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSPAWNBUDDYNODE___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x118529B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSPAWNBUDDYNODE___C__DISPLAYCLASS23_0___SETBUDDYPOS_DEPRECATED_G___DELAYSET_0_OFFSET UNITYSDK_OFFSET(0x118529C0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSpawnBuddyNode___c__DisplayClass23_0_TypeDefinitionIndex = 64901;
+	inline static constexpr unsigned int LDSpawnBuddyNode___c__DisplayClass23_0_TypeDefinitionIndex = 93285;
 
 	class LDSpawnBuddyNode___c__DisplayClass23_0 : public ::System::Object
 	{

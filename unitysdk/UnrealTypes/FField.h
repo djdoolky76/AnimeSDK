@@ -8,25 +8,26 @@ namespace UnrealTypes { class FieldClass; }
 namespace UnrealTypes { class IFieldVariant; }
 namespace UnrealTypes { class Property; }
 
-#define UNREALTYPES_FFIELD_ADDCPPPROPERTY_OFFSET UNITYSDK_OFFSET(0x1E2A1CC0)
-#define UNREALTYPES_FFIELD_DISPOSEINTERNAL_OFFSET UNITYSDK_OFFSET(0x1E2A1CB0)
-#define UNREALTYPES_FFIELD_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x1E2A1CA0)
-#define UNREALTYPES_FFIELD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E29D6B0)
-#define UNREALTYPES_FFIELD_FINALIZE_OFFSET UNITYSDK_OFFSET(0x1E2A1C30)
-#define UNREALTYPES_FFIELD_GET_FNAME_OFFSET UNITYSDK_OFFSET(0x1E2A1B40)
-#define UNREALTYPES_FFIELD__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E2A1BF0)
-#define UNREALTYPES_FFIELD__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2A1B50)
+#define UNREALTYPES_FFIELD_ADDCPPPROPERTY_OFFSET UNITYSDK_OFFSET(0x1F73F4B0)
+#define UNREALTYPES_FFIELD_DISPOSEINTERNAL_OFFSET UNITYSDK_OFFSET(0x1F73F4A0)
+#define UNREALTYPES_FFIELD_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x1F73F490)
+#define UNREALTYPES_FFIELD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1F73AF60)
+#define UNREALTYPES_FFIELD_FINALIZE_OFFSET UNITYSDK_OFFSET(0x1F73F420)
+#define UNREALTYPES_FFIELD_GET_FNAME_OFFSET UNITYSDK_OFFSET(0x1F73F2E0)
+#define UNREALTYPES_FFIELD_GET_USEWEAKREFERENCE_OFFSET UNITYSDK_OFFSET(0x1F73F2F0)
+#define UNREALTYPES_FFIELD__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F73F3E0)
+#define UNREALTYPES_FFIELD__CTOR_OFFSET UNITYSDK_OFFSET(0x1F73F340)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int FField_TypeDefinitionIndex = 27754;
+	inline static constexpr unsigned int FField_TypeDefinitionIndex = 28648;
 
 	class FField : public ::System::Object
 	{
 	public:
-		::System::String* Name; // 0x10
-		::UnrealTypes::FieldClass* ClassPrivate; // 0x18
-		::UnrealTypes::FField* Next; // 0x20
+		::UnrealTypes::FieldClass* ClassPrivate; // 0x10
+		::UnrealTypes::FField* Next; // 0x18
+		::System::String* Name; // 0x20
 		::UnrealTypes::IFieldVariant* Owner; // 0x28
 		::Foundation::Unreal::FName NamePrivate; // 0x30
 
@@ -43,6 +44,11 @@ namespace UnrealTypes
 		::Foundation::Unreal::FName get_FName()
 		{
 			return ((::Foundation::Unreal::FName(*)(::PVOID))((::PBYTE)hIl2Cpp + UNREALTYPES_FFIELD_GET_FNAME_OFFSET))(this);
+		}
+
+		::System::Boolean get_UseWeakReference()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNREALTYPES_FFIELD_GET_USEWEAKREFERENCE_OFFSET))(this);
 		}
 
 		::System::Void Finalize()

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_RIBBONCONTROLPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x14B16720)
+#define MOLEMOLE_RIBBONCONTROLPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x13D3CA80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RibbonControlPoint_TypeDefinitionIndex = 69331;
+	inline static constexpr unsigned int RibbonControlPoint_TypeDefinitionIndex = 44088;
 
 	class RibbonControlPoint : public ::System::Object
 	{

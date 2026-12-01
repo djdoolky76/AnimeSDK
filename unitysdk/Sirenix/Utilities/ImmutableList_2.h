@@ -4,7 +4,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int ImmutableList_2_TypeDefinitionIndex = 6507;
+	inline static constexpr unsigned int ImmutableList_2_TypeDefinitionIndex = 6510;
 
 	template <typename T1, typename T2>
 	class ImmutableList_2 : public ::System::Object

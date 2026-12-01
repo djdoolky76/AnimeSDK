@@ -8,25 +8,25 @@ namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace MoleMole { class UIBubbleTips; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTIPUPDATE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x10D17FB0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTIPUPDATE__CTOR_OFFSET UNITYSDK_OFFSET(0x10D18460)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTIPUPDATE__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x10D184C0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTIPUPDATE__REGISTERPORTS_B__6_1_OFFSET UNITYSDK_OFFSET(0x10D186B0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTIPUPDATE__UPDATETIP_OFFSET UNITYSDK_OFFSET(0x10D180E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTIPUPDATE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x12A90E00)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTIPUPDATE__CTOR_OFFSET UNITYSDK_OFFSET(0x12A912C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTIPUPDATE__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x12A91320)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTIPUPDATE__REGISTERPORTS_B__6_1_OFFSET UNITYSDK_OFFSET(0x12A91510)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTIPUPDATE__UPDATETIP_OFFSET UNITYSDK_OFFSET(0x12A90F30)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDShowTipUpdate_TypeDefinitionIndex = 65354;
+	inline static constexpr unsigned int LDShowTipUpdate_TypeDefinitionIndex = 86796;
 
 	class LDShowTipUpdate : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::System::String* _cacheStringParam; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::String*>* tipParam; // 0xB0
-		::FlowCanvas::ValueInput_1<::MoleMole::UIBubbleTips*>* bubbleInput; // 0xB8
-		::FlowCanvas::FlowOutput* output; // 0xC0
+		::FlowCanvas::ValueInput_1<::MoleMole::UIBubbleTips*>* bubbleInput; // 0xA8
+		::System::String* _cacheStringParam; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::String*>* tipParam; // 0xB8
+		::System::String* _cacheString; // 0xC0
 		::FlowCanvas::ValueInput_1<::System::Int32>* tipID; // 0xC8
-		::System::String* _cacheString; // 0xD0
+		::FlowCanvas::FlowOutput* output; // 0xD0
 
 		::System::Void _ctor()
 		{

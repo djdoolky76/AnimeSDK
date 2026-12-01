@@ -4,20 +4,20 @@
 
 namespace System { class String; }
 
-#define LOGINCUSTOMSKIN_GETELEMENT_OFFSET UNITYSDK_OFFSET(0x14D57D10)
-#define LOGINCUSTOMSKIN_INSTANCE_OFFSET UNITYSDK_OFFSET(0x14D57AD0)
-#define LOGINCUSTOMSKIN_ONCLOSE_OFFSET UNITYSDK_OFFSET(0x14D57C90)
-#define LOGINCUSTOMSKIN_ONSHOW_OFFSET UNITYSDK_OFFSET(0x14D57CD0)
-#define LOGINCUSTOMSKIN__CTOR_OFFSET UNITYSDK_OFFSET(0x14D57C00)
+#define LOGINCUSTOMSKIN_GETELEMENT_OFFSET UNITYSDK_OFFSET(0x15DB7070)
+#define LOGINCUSTOMSKIN_INSTANCE_OFFSET UNITYSDK_OFFSET(0x15DB6E30)
+#define LOGINCUSTOMSKIN_ONCLOSE_OFFSET UNITYSDK_OFFSET(0x15DB6FF0)
+#define LOGINCUSTOMSKIN_ONSHOW_OFFSET UNITYSDK_OFFSET(0x15DB7030)
+#define LOGINCUSTOMSKIN__CTOR_OFFSET UNITYSDK_OFFSET(0x15DB6F60)
 
-inline static constexpr unsigned int LoginCustomSkin_TypeDefinitionIndex = 90947;
+inline static constexpr unsigned int LoginCustomSkin_TypeDefinitionIndex = 42720;
 
 class LoginCustomSkin : public ::MiHoYo::SDK::PluginUI::MiHoYoSDKUIContainer
 {
 public:
 	static ::LoginCustomSkin** StaticGet__instance()
 	{
-		return (::LoginCustomSkin**)Il2CppClass::FromTypeDefinitionIndex(LoginCustomSkin_TypeDefinitionIndex)->GetStaticField(0x4E730);
+		return (::LoginCustomSkin**)Il2CppClass::FromTypeDefinitionIndex(LoginCustomSkin_TypeDefinitionIndex)->GetStaticField(0x542C0);
 	}
 
 	::System::Void _ctor()

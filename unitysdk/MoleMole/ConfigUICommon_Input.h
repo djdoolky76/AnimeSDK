@@ -15,30 +15,31 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETALLBUTTONTYPES_OFFSET UNITYSDK_OFFSET(0x118F6560)
-#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETALLPANELTYPES_OFFSET UNITYSDK_OFFSET(0x118F5EF0)
-#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETDEFAULTPANELTYPE_1_OFFSET UNITYSDK_OFFSET(0x118F5370)
-#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETDEFAULTPANELTYPE_OFFSET UNITYSDK_OFFSET(0x118F50D0)
-#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETMOBILEPANELLAYOUT_OFFSET UNITYSDK_OFFSET(0x118F59E0)
-#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETPOSITIONINFO_OFFSET UNITYSDK_OFFSET(0x118F4890)
-#define MOLEMOLE_CONFIGUICOMMON_INPUT_ONREVERSESWITCHVALUECHANGED_OFFSET UNITYSDK_OFFSET(0x118F4800)
-#define MOLEMOLE_CONFIGUICOMMON_INPUT__CCTOR_OFFSET UNITYSDK_OFFSET(0x118F6FE0)
-#define MOLEMOLE_CONFIGUICOMMON_INPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x118F6A60)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETALLBUTTONTYPES_OFFSET UNITYSDK_OFFSET(0x16E368F0)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETALLPANELTYPES_OFFSET UNITYSDK_OFFSET(0x16E36280)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETDEFAULTPANELTYPE_1_OFFSET UNITYSDK_OFFSET(0x16E35700)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETDEFAULTPANELTYPE_OFFSET UNITYSDK_OFFSET(0x16E35460)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETMOBILEPANELLAYOUT_OFFSET UNITYSDK_OFFSET(0x16E35D70)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETPOSITIONINFO_OFFSET UNITYSDK_OFFSET(0x16E34C20)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_GETREVERSESWITCHPRESETINDEX_OFFSET UNITYSDK_OFFSET(0x16E34AC0)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_ONREVERSESWITCHVALUECHANGED_OFFSET UNITYSDK_OFFSET(0x16E34B90)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT__CCTOR_OFFSET UNITYSDK_OFFSET(0x16E37370)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x16E36DF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICommon_Input_TypeDefinitionIndex = 84691;
+	inline static constexpr unsigned int ConfigUICommon_Input_TypeDefinitionIndex = 62931;
 
 	class ConfigUICommon_Input : public ::Foundation::MihoyoSerializedScriptableObject
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__buttonTypesCache()
-		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigUICommon_Input_TypeDefinitionIndex)->GetStaticField(0x516C0);
-		}
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__panelTypesCache()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigUICommon_Input_TypeDefinitionIndex)->GetStaticField(0x516C8);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigUICommon_Input_TypeDefinitionIndex)->GetStaticField(0x55060);
+		}
+		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__buttonTypesCache()
+		{
+			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigUICommon_Input_TypeDefinitionIndex)->GetStaticField(0x55068);
 		}
 		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* ConfigMobileButtonScenes; // 0x58
 		::System::Single reverseSwitchJoystickAnchor; // 0x60
@@ -58,6 +59,11 @@ namespace MoleMole
 		static ::System::Void _cctor()
 		{
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGUICOMMON_INPUT__CCTOR_OFFSET))();
+		}
+
+		static ::System::Int32 GetReverseSwitchPresetIndex(::Il2CppArray<::System::Object*>* presets, ::System::Boolean reverseOnLeft)
+		{
+			return ((::System::Int32(*)(::Il2CppArray<::System::Object*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGUICOMMON_INPUT_GETREVERSESWITCHPRESETINDEX_OFFSET))(presets, reverseOnLeft);
 		}
 
 		::System::Void OnReverseSwitchValueChanged()

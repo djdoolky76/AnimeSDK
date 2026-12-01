@@ -4,12 +4,12 @@
 
 namespace FlowCanvas { class ValueInput; }
 
-#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDFIELDNODE___C__DISPLAYCLASS0_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AA680)
-#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDFIELDNODE___C__DISPLAYCLASS0_2__REGISTERPORTS_B__1_OFFSET UNITYSDK_OFFSET(0x1E7AA690)
+#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDFIELDNODE___C__DISPLAYCLASS0_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEC9E20)
+#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDFIELDNODE___C__DISPLAYCLASS0_2__REGISTERPORTS_B__1_OFFSET UNITYSDK_OFFSET(0x1FEC9E30)
 
 namespace FlowCanvas::Nodes::Legacy
 {
-	inline static constexpr unsigned int PureReflectedFieldNode___c__DisplayClass0_2_TypeDefinitionIndex = 30702;
+	inline static constexpr unsigned int PureReflectedFieldNode___c__DisplayClass0_2_TypeDefinitionIndex = 31383;
 
 	template <typename T1, typename T2>
 	class PureReflectedFieldNode___c__DisplayClass0_2 : public ::System::Object

@@ -4,18 +4,18 @@
 
 namespace MoleMole { class UIHollowMainBottomWidgetController; }
 
-#define MOLEMOLE_UIHOLLOWMAINBOTTOMWIDGETCONTROLLER___C__DISPLAYCLASS83_0__CTOR_OFFSET UNITYSDK_OFFSET(0x183A9250)
+#define MOLEMOLE_UIHOLLOWMAINBOTTOMWIDGETCONTROLLER___C__DISPLAYCLASS83_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7520D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainBottomWidgetController___c__DisplayClass83_0_TypeDefinitionIndex = 43705;
+	inline static constexpr unsigned int UIHollowMainBottomWidgetController___c__DisplayClass83_0_TypeDefinitionIndex = 71319;
 
 	class UIHollowMainBottomWidgetController___c__DisplayClass83_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIHollowMainBottomWidgetController* __4__this; // 0x10
-		::System::Int32 index; // 0x18
-		::System::UInt32 newUid; // 0x1C
+		::System::UInt32 newUid; // 0x18
+		::System::Int32 index; // 0x1C
 
 		::System::Void _ctor()
 		{

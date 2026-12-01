@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class KOGFHPBHJLL;
+class MMBBJPKNCOJ;
+
+#define IPPOHOMIGOP_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x160BF8D0)
+#define IPPOHOMIGOP_GPCHFNNMIGL_OFFSET UNITYSDK_OFFSET(0x160BF880)
+#define IPPOHOMIGOP_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x160BF510)
+#define IPPOHOMIGOP__CTOR_OFFSET UNITYSDK_OFFSET(0x160BF500)
+
+inline static constexpr unsigned int IPPOHOMIGOP_TypeDefinitionIndex = 96513;
+
+class IPPOHOMIGOP
+{
+public:
+	::System::Void _ctor(::KOGFHPBHJLL* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KOGFHPBHJLL*))((::PBYTE)hIl2Cpp + IPPOHOMIGOP__CTOR_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + IPPOHOMIGOP_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void GPCHFNNMIGL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IPPOHOMIGOP_GPCHFNNMIGL_OFFSET))(this);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + IPPOHOMIGOP_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MIHOYO_TOOLKIT_CGTOOLKIT_DOUBLESTRING_REPLACE_OFFSET UNITYSDK_OFFSET(0x163D4F80)
-#define MIHOYO_TOOLKIT_CGTOOLKIT_DOUBLESTRING__CTOR_OFFSET UNITYSDK_OFFSET(0x163D4F70)
+#define MIHOYO_TOOLKIT_CGTOOLKIT_DOUBLESTRING_REPLACE_OFFSET UNITYSDK_OFFSET(0x14E11F80)
+#define MIHOYO_TOOLKIT_CGTOOLKIT_DOUBLESTRING__CTOR_OFFSET UNITYSDK_OFFSET(0x14E11F70)
 
 namespace MiHoYo::ToolKit::CGToolKit
 {
-	inline static constexpr unsigned int DoubleString_TypeDefinitionIndex = 85780;
+	inline static constexpr unsigned int DoubleString_TypeDefinitionIndex = 54254;
 
 	class DoubleString : public ::System::Object
 	{

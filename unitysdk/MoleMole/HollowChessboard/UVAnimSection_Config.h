@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_UVANIMSECTION_CONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13596180)
+#define MOLEMOLE_HOLLOWCHESSBOARD_UVANIMSECTION_CONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1511A090)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int UVAnimSection_Config_TypeDefinitionIndex = 44046;
+	inline static constexpr unsigned int UVAnimSection_Config_TypeDefinitionIndex = 92149;
 
 	class UVAnimSection_Config : public ::System::Object
 	{

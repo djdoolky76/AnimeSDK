@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define VOLUMETRICCLOUDBLOCKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3850A0)
+#define VOLUMETRICCLOUDBLOCKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7896A0)
 
-inline static constexpr unsigned int VolumetricCloudBlocker_TypeDefinitionIndex = 26439;
+inline static constexpr unsigned int VolumetricCloudBlocker_TypeDefinitionIndex = 27338;
 
 class VolumetricCloudBlocker : public ::UnityEngine::MonoBehaviour
 {

@@ -4,20 +4,20 @@
 
 namespace System { class String; }
 
-#define NPCCROWD_FNPCATTACHPOINTNAMEHANDLE_ISINVALID_OFFSET UNITYSDK_OFFSET(0x74C580)
-#define NPCCROWD_FNPCATTACHPOINTNAMEHANDLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x14F324B0)
-#define NPCCROWD_FNPCATTACHPOINTNAMEHANDLE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x359150)
-#define NPCCROWD_FNPCATTACHPOINTNAMEHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x74C4E0)
+#define NPCCROWD_FNPCATTACHPOINTNAMEHANDLE_ISINVALID_OFFSET UNITYSDK_OFFSET(0x854270)
+#define NPCCROWD_FNPCATTACHPOINTNAMEHANDLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x18A50AA0)
+#define NPCCROWD_FNPCATTACHPOINTNAMEHANDLE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x38C830)
+#define NPCCROWD_FNPCATTACHPOINTNAMEHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x8541D0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int FNPCAttachPointNameHandle_TypeDefinitionIndex = 39484;
+	inline static constexpr unsigned int FNPCAttachPointNameHandle_TypeDefinitionIndex = 72620;
 
 	struct alignas(4) FNPCAttachPointNameHandle
 	{
 		static ::System::Int32* StaticGet_INVALID_ID()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(FNPCAttachPointNameHandle_TypeDefinitionIndex)->GetStaticField(0x110C0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(FNPCAttachPointNameHandle_TypeDefinitionIndex)->GetStaticField(0x11990);
 		}
 		::System::Int32 NameHashID; // 0x10
 

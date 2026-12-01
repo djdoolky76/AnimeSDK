@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DynamicResUpscaleFilter_TypeDefinitionIndex = 17823;
+	inline static constexpr unsigned int DynamicResUpscaleFilter_TypeDefinitionIndex = 18254;
 
 	enum class DynamicResUpscaleFilter : ::System::Byte
 	{

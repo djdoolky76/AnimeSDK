@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIWEAKPANELWIDGETWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170B1390)
+#define MOLEMOLE_UIWEAKPANELWIDGETWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19372660)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWeakPanelWidgetWidgetController_Context_TypeDefinitionIndex = 40501;
+	inline static constexpr unsigned int UIWeakPanelWidgetWidgetController_Context_TypeDefinitionIndex = 69963;
 
 	class UIWeakPanelWidgetWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

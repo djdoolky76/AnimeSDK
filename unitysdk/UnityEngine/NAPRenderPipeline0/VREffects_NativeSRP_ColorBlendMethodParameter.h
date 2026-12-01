@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/VREffects_NativeSRP_ColorBlendMethod.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_VREFFECTS_NATIVESRP_COLORBLENDMETHODPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEFE630)
+#define UNITYENGINE_NAPRENDERPIPELINE0_VREFFECTS_NATIVESRP_COLORBLENDMETHODPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x205DD520)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int VREffects_NativeSRP_ColorBlendMethodParameter_TypeDefinitionIndex = 6127;
+	inline static constexpr unsigned int VREffects_NativeSRP_ColorBlendMethodParameter_TypeDefinitionIndex = 6130;
 
 	class VREffects_NativeSRP_ColorBlendMethodParameter
 	{

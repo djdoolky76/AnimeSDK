@@ -5,24 +5,24 @@
 
 namespace System { template <typename T> class Comparison_1; }
 
-#define MIHOYOEMOTION_STOPSHAPEDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5A3F80)
-#define MIHOYOEMOTION_STOPSHAPEDATA___C__CLEAR_B__3_0_OFFSET UNITYSDK_OFFSET(0x1D5A3FD0)
-#define MIHOYOEMOTION_STOPSHAPEDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A3FC0)
+#define MIHOYOEMOTION_STOPSHAPEDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EB8D980)
+#define MIHOYOEMOTION_STOPSHAPEDATA___C__CLEAR_B__3_0_OFFSET UNITYSDK_OFFSET(0x1EB8D9D0)
+#define MIHOYOEMOTION_STOPSHAPEDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB8D9C0)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int StopShapeData___c_TypeDefinitionIndex = 37996;
+	inline static constexpr unsigned int StopShapeData___c_TypeDefinitionIndex = 38978;
 
 	class StopShapeData___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(StopShapeData___c_TypeDefinitionIndex)->GetStaticField(0x2DC60);
-		}
 		static ::System::Comparison_1<::miHoYoEmotion::BlendShapeData>** StaticGet___9__3_0()
 		{
-			return (::System::Comparison_1<::miHoYoEmotion::BlendShapeData>**)Il2CppClass::FromTypeDefinitionIndex(StopShapeData___c_TypeDefinitionIndex)->GetStaticField(0x2DC68);
+			return (::System::Comparison_1<::miHoYoEmotion::BlendShapeData>**)Il2CppClass::FromTypeDefinitionIndex(StopShapeData___c_TypeDefinitionIndex)->GetStaticField(0x2F040);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(StopShapeData___c_TypeDefinitionIndex)->GetStaticField(0x2F048);
 		}
 
 		static ::System::Void _cctor()

@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int VOPerformSubSystem_RefAction_1_TypeDefinitionIndex = 76195;
+	inline static constexpr unsigned int VOPerformSubSystem_RefAction_1_TypeDefinitionIndex = 92721;
 
 	template <typename T>
 	class VOPerformSubSystem_RefAction_1 : public ::System::MulticastDelegate

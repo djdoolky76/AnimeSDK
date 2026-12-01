@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Photo/FPlayableGraphAnimatorControllerParam.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/GGBNFBKJAAH.h"
+#include "unitysdk/LDLOHMKACBF.h"
 #include "unitysdk/UnityEngine/Animations/AnimatorControllerPlayable.h"
 
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHANIMATORCONTROLLERVECTOR3PARAMETER_ONHFHGMLPHP_OFFSET UNITYSDK_OFFSET(0x12B85BC0)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHANIMATORCONTROLLERVECTOR3PARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x12B85BB0)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHANIMATORCONTROLLERVECTOR3PARAMETER_JABGNABJJLC_OFFSET UNITYSDK_OFFSET(0x1B4393B0)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHANIMATORCONTROLLERVECTOR3PARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4393A0)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int PlayableGraphAnimatorControllerVector3Parameter_TypeDefinitionIndex = 67085;
+	inline static constexpr unsigned int PlayableGraphAnimatorControllerVector3Parameter_TypeDefinitionIndex = 57818;
 
 	class PlayableGraphAnimatorControllerVector3Parameter : public ::System::Object
 	{
@@ -24,9 +24,9 @@ namespace MoleMole::Photo
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHANIMATORCONTROLLERVECTOR3PARAMETER__CTOR_OFFSET))(this);
 		}
 
-		::GGBNFBKJAAH ONHFHGMLPHP(::UnityEngine::Animations::AnimatorControllerPlayable NCIMBHDKIJM)
+		::LDLOHMKACBF JABGNABJJLC(::UnityEngine::Animations::AnimatorControllerPlayable KALKEPJLGIN)
 		{
-			return ((::GGBNFBKJAAH(*)(::PVOID, ::UnityEngine::Animations::AnimatorControllerPlayable))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHANIMATORCONTROLLERVECTOR3PARAMETER_ONHFHGMLPHP_OFFSET))(this, NCIMBHDKIJM);
+			return ((::LDLOHMKACBF(*)(::PVOID, ::UnityEngine::Animations::AnimatorControllerPlayable))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHANIMATORCONTROLLERVECTOR3PARAMETER_JABGNABJJLC_OFFSET))(this, KALKEPJLGIN);
 		}
 	};
 }

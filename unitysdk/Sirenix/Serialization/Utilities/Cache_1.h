@@ -4,7 +4,7 @@
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int Cache_1_TypeDefinitionIndex = 7646;
+	inline static constexpr unsigned int Cache_1_TypeDefinitionIndex = 7651;
 
 	template <typename T>
 	class Cache_1 : public ::System::Object

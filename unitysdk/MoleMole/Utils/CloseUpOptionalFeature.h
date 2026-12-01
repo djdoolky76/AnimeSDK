@@ -3,11 +3,11 @@
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int CloseUpOptionalFeature_TypeDefinitionIndex = 83134;
+	inline static constexpr unsigned int CloseUpOptionalFeature_TypeDefinitionIndex = 75972;
 
 	enum class CloseUpOptionalFeature : ::System::Int32
 	{
-		SyncActionCameraRotation = 1,
 		None = 0,
+		SyncActionCameraRotation = 1,
 	};
 }

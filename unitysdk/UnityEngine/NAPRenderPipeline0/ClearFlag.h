@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ClearFlag_TypeDefinitionIndex = 5912;
+	inline static constexpr unsigned int ClearFlag_TypeDefinitionIndex = 5915;
 
 	enum class ClearFlag : ::System::Int32
 	{

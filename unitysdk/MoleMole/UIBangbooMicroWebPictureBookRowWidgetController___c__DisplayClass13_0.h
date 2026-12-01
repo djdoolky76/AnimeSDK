@@ -5,12 +5,12 @@
 namespace MoleMole { class UIBangbooMicroWebPictureBookRowWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIBANGBOOMICROWEBPICTUREBOOKROWWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19186EE0)
-#define MOLEMOLE_UIBANGBOOMICROWEBPICTUREBOOKROWWIDGETCONTROLLER___C__DISPLAYCLASS13_0__PLAYEMPTYINANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x19186EF0)
+#define MOLEMOLE_UIBANGBOOMICROWEBPICTUREBOOKROWWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C391540)
+#define MOLEMOLE_UIBANGBOOMICROWEBPICTUREBOOKROWWIDGETCONTROLLER___C__DISPLAYCLASS13_0__PLAYEMPTYINANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x1C391550)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooMicroWebPictureBookRowWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 74225;
+	inline static constexpr unsigned int UIBangbooMicroWebPictureBookRowWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 62418;
 
 	class UIBangbooMicroWebPictureBookRowWidgetController___c__DisplayClass13_0 : public ::System::Object
 	{

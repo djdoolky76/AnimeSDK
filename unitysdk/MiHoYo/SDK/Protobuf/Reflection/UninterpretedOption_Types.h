@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int UninterpretedOption_Types_TypeDefinitionIndex = 28586;
+	inline static constexpr unsigned int UninterpretedOption_Types_TypeDefinitionIndex = 29482;
 
 	class UninterpretedOption_Types : public ::System::Object
 	{

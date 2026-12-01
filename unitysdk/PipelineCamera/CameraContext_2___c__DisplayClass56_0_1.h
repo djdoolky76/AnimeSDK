@@ -8,7 +8,7 @@ namespace System { template <typename T> class WeakReference_1; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraContext_2___c__DisplayClass56_0_1_TypeDefinitionIndex = 36149;
+	inline static constexpr unsigned int CameraContext_2___c__DisplayClass56_0_1_TypeDefinitionIndex = 37066;
 
 	template <typename T1, typename T2>
 	class CameraContext_2___c__DisplayClass56_0_1 : public ::System::Object

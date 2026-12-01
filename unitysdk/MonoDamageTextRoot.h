@@ -7,10 +7,10 @@ namespace System { class String; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define MONODAMAGETEXTROOT_START_OFFSET UNITYSDK_OFFSET(0x12C1DF20)
-#define MONODAMAGETEXTROOT__CTOR_OFFSET UNITYSDK_OFFSET(0x12C1E060)
+#define MONODAMAGETEXTROOT_START_OFFSET UNITYSDK_OFFSET(0x13E59700)
+#define MONODAMAGETEXTROOT__CTOR_OFFSET UNITYSDK_OFFSET(0x13E59840)
 
-inline static constexpr unsigned int MonoDamageTextRoot_TypeDefinitionIndex = 45340;
+inline static constexpr unsigned int MonoDamageTextRoot_TypeDefinitionIndex = 78034;
 
 class MonoDamageTextRoot : public ::UnityEngine::MonoBehaviour
 {

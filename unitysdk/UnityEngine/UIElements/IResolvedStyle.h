@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int IResolvedStyle_TypeDefinitionIndex = 27599;
+	inline static constexpr unsigned int IResolvedStyle_TypeDefinitionIndex = 28493;
 
 	class IResolvedStyle
 	{

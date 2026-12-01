@@ -7,12 +7,12 @@
 #include "unitysdk/UnityEngine/Rendering/Universal/CachedGrassRenderItemData.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_GPUGRASSINSTANCEDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x8E10A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_GPUGRASSINSTANCEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x8E0FF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_GPUGRASSINSTANCEDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x9640E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_GPUGRASSINSTANCEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x964030)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GPUGrassInstanceData_TypeDefinitionIndex = 26639;
+	inline static constexpr unsigned int GPUGrassInstanceData_TypeDefinitionIndex = 28062;
 
 	struct alignas(4) GPUGrassInstanceData
 	{

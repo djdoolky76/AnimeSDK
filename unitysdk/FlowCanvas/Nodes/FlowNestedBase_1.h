@@ -8,7 +8,7 @@ namespace UnityEngine { class Component; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int FlowNestedBase_1_TypeDefinitionIndex = 30249;
+	inline static constexpr unsigned int FlowNestedBase_1_TypeDefinitionIndex = 31565;
 
 	template <typename T>
 	class FlowNestedBase_1

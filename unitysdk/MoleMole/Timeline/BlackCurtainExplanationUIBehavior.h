@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_TIMELINE_BLACKCURTAINEXPLANATIONUIBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x131284E0)
+#define MOLEMOLE_TIMELINE_BLACKCURTAINEXPLANATIONUIBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x17D6F540)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int BlackCurtainExplanationUIBehavior_TypeDefinitionIndex = 87124;
+	inline static constexpr unsigned int BlackCurtainExplanationUIBehavior_TypeDefinitionIndex = 80212;
 
 	class BlackCurtainExplanationUIBehavior : public ::UnityEngine::Playables::PlayableBehaviour
 	{

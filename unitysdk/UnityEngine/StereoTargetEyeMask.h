@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int StereoTargetEyeMask_TypeDefinitionIndex = 5216;
+	inline static constexpr unsigned int StereoTargetEyeMask_TypeDefinitionIndex = 5217;
 
 	enum class StereoTargetEyeMask : ::System::Int32
 	{

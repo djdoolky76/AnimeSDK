@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LINQX_TypeDefinitionIndex = 8324;
+	inline static constexpr unsigned int LINQX_TypeDefinitionIndex = 8270;
 
 	class LINQX : public ::System::Object
 	{

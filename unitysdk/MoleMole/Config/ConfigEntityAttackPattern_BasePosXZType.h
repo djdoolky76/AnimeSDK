@@ -3,11 +3,11 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityAttackPattern_BasePosXZType_TypeDefinitionIndex = 52063;
+	inline static constexpr unsigned int ConfigEntityAttackPattern_BasePosXZType_TypeDefinitionIndex = 60487;
 
 	enum class ConfigEntityAttackPattern_BasePosXZType : ::System::Int32
 	{
-		AttachPoint = 1,
 		EntityTransform = 0,
+		AttachPoint = 1,
 	};
 }

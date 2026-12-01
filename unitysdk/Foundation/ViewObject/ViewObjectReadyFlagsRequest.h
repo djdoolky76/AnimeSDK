@@ -3,11 +3,11 @@
 #include "unitysdk/Foundation/ViewObject/EViewObjectComponentFeatureEvent.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_VIEWOBJECT_VIEWOBJECTREADYFLAGSREQUEST_EQUALS_OFFSET UNITYSDK_OFFSET(0x772B80)
+#define FOUNDATION_VIEWOBJECT_VIEWOBJECTREADYFLAGSREQUEST_EQUALS_OFFSET UNITYSDK_OFFSET(0x77FFD0)
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectReadyFlagsRequest_TypeDefinitionIndex = 88846;
+	inline static constexpr unsigned int ViewObjectReadyFlagsRequest_TypeDefinitionIndex = 80845;
 
 	struct alignas(4) ViewObjectReadyFlagsRequest
 	{

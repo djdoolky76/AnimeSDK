@@ -3,11 +3,11 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int IgnoreSource_TypeDefinitionIndex = 26622;
+	inline static constexpr unsigned int IgnoreSource_TypeDefinitionIndex = 27794;
 
 	enum class IgnoreSource : ::System::Int32
 	{
-		NapLightMap = 0,
 		StreamingUI = 1,
+		NapLightMap = 0,
 	};
 }

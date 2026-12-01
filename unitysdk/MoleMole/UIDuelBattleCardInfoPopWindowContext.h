@@ -5,11 +5,11 @@
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIDUELBATTLECARDINFOPOPWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1892E980)
+#define MOLEMOLE_UIDUELBATTLECARDINFOPOPWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6CDDE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDuelBattleCardInfoPopWindowContext_TypeDefinitionIndex = 92693;
+	inline static constexpr unsigned int UIDuelBattleCardInfoPopWindowContext_TypeDefinitionIndex = 46591;
 
 	class UIDuelBattleCardInfoPopWindowContext : public ::MoleMole::UIControllerContextBase
 	{

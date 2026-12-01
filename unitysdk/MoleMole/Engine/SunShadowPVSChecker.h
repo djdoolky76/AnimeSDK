@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSCHECKER_UPDATE_OFFSET UNITYSDK_OFFSET(0x19B68980)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSCHECKER__CTOR_OFFSET UNITYSDK_OFFSET(0x19B68D50)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSCHECKER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1C2CD950)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSCHECKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2CDD20)
 
 namespace MoleMole::Engine
 {
-	inline static constexpr unsigned int SunShadowPVSChecker_TypeDefinitionIndex = 42690;
+	inline static constexpr unsigned int SunShadowPVSChecker_TypeDefinitionIndex = 48666;
 
 	class SunShadowPVSChecker : public ::UnityEngine::MonoBehaviour
 	{

@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityUnsharpMaskEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYUNSHARPMASKEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x12772A40)
+#define MOLEMOLE_CONFIG_CONFIGENTITYUNSHARPMASKEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C128B20)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityUnsharpMaskEffects_TypeDefinitionIndex = 55054;
+	inline static constexpr unsigned int ConfigEntityUnsharpMaskEffects_TypeDefinitionIndex = 50303;
 
 	class ConfigEntityUnsharpMaskEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

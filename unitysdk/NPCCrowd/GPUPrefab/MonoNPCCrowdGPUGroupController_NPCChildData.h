@@ -12,7 +12,7 @@ namespace UnityEngine { class Transform; }
 
 namespace NPCCrowd::GPUPrefab
 {
-	inline static constexpr unsigned int MonoNPCCrowdGPUGroupController_NPCChildData_TypeDefinitionIndex = 39092;
+	inline static constexpr unsigned int MonoNPCCrowdGPUGroupController_NPCChildData_TypeDefinitionIndex = 90717;
 
 	struct alignas(8) MonoNPCCrowdGPUGroupController_NPCChildData
 	{

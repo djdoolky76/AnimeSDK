@@ -3,7 +3,7 @@
 
 namespace ParadoxNotion::Serialization::FullSerializer
 {
-	inline static constexpr unsigned int ISerializationCollector_TypeDefinitionIndex = 30131;
+	inline static constexpr unsigned int ISerializationCollector_TypeDefinitionIndex = 31591;
 
 	class ISerializationCollector
 	{

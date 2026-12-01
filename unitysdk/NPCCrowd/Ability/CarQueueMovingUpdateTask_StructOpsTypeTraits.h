@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/StructOpsTraitsBase.h"
 
-#define NPCCROWD_ABILITY_CARQUEUEMOVINGUPDATETASK_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x115B4310)
-#define NPCCROWD_ABILITY_CARQUEUEMOVINGUPDATETASK_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x115B4320)
+#define NPCCROWD_ABILITY_CARQUEUEMOVINGUPDATETASK_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0xF0968A0)
+#define NPCCROWD_ABILITY_CARQUEUEMOVINGUPDATETASK_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0xF0968B0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int CarQueueMovingUpdateTask_StructOpsTypeTraits_TypeDefinitionIndex = 56227;
+	inline static constexpr unsigned int CarQueueMovingUpdateTask_StructOpsTypeTraits_TypeDefinitionIndex = 53149;
 
 	class CarQueueMovingUpdateTask_StructOpsTypeTraits : public ::UnrealTypes::StructOpsTraitsBase
 	{

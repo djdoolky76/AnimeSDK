@@ -3,11 +3,11 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int EViewObjectInstanceSource_TypeDefinitionIndex = 69403;
+	inline static constexpr unsigned int EViewObjectInstanceSource_TypeDefinitionIndex = 65056;
 
 	enum class EViewObjectInstanceSource : ::System::Int32
 	{
-		Server = 0,
 		LocalGenericGroup = 1,
+		Server = 0,
 	};
 }

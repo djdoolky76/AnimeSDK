@@ -5,7 +5,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int BoneOverrideData_TypeDefinitionIndex = 6641;
+	inline static constexpr unsigned int BoneOverrideData_TypeDefinitionIndex = 6644;
 
 	struct alignas(4) BoneOverrideData
 	{

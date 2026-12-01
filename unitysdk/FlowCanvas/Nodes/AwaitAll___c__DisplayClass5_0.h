@@ -5,12 +5,12 @@
 
 namespace FlowCanvas::Nodes { class AwaitAll; }
 
-#define FLOWCANVAS_NODES_AWAITALL___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F8420)
-#define FLOWCANVAS_NODES_AWAITALL___C__DISPLAYCLASS5_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1F2F8430)
+#define FLOWCANVAS_NODES_AWAITALL___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x209E3070)
+#define FLOWCANVAS_NODES_AWAITALL___C__DISPLAYCLASS5_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x209E3080)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int AwaitAll___c__DisplayClass5_0_TypeDefinitionIndex = 30385;
+	inline static constexpr unsigned int AwaitAll___c__DisplayClass5_0_TypeDefinitionIndex = 30852;
 
 	class AwaitAll___c__DisplayClass5_0 : public ::System::Object
 	{

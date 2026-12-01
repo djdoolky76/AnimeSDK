@@ -6,7 +6,7 @@ namespace Foundation { template <typename T> class TickFunction_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickSequencer_1_Unit_TypeDefinitionIndex = 8801;
+	inline static constexpr unsigned int TickSequencer_1_Unit_TypeDefinitionIndex = 8920;
 
 	template <typename T>
 	struct alignas(8) TickSequencer_1_Unit

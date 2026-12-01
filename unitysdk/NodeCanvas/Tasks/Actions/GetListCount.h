@@ -6,19 +6,19 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 namespace System::Collections { class IList; }
 
-#define NODECANVAS_TASKS_ACTIONS_GETLISTCOUNT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1DEA9700)
-#define NODECANVAS_TASKS_ACTIONS_GETLISTCOUNT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1DEA9770)
-#define NODECANVAS_TASKS_ACTIONS_GETLISTCOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEA98C0)
+#define NODECANVAS_TASKS_ACTIONS_GETLISTCOUNT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1F4F6C00)
+#define NODECANVAS_TASKS_ACTIONS_GETLISTCOUNT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1F4F6C70)
+#define NODECANVAS_TASKS_ACTIONS_GETLISTCOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4F6DC0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int GetListCount_TypeDefinitionIndex = 29496;
+	inline static constexpr unsigned int GetListCount_TypeDefinitionIndex = 31099;
 
 	class GetListCount : public ::NodeCanvas::Framework::ActionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::Collections::IList*>* targetList; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* saveAs; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* saveAs; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::Collections::IList*>* targetList; // 0x68
 
 		::System::Void _ctor()
 		{

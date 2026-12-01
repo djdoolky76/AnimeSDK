@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int DTMessageType_TypeDefinitionIndex = 28394;
+	inline static constexpr unsigned int DTMessageType_TypeDefinitionIndex = 29290;
 
 	enum class DTMessageType : ::System::Int32
 	{

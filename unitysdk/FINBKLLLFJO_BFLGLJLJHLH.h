@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FINBKLLLFJO_OMBMALMBMGH.h"
+
+class HJHDHIOGGAI;
+namespace MoleMole::Battle { class Entity; }
+namespace System { class Object; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define FINBKLLLFJO_BFLGLJLJHLH_AOMOFJPKLFK_1_OFFSET UNITYSDK_OFFSET(0x17BA5E40)
+#define FINBKLLLFJO_BFLGLJLJHLH_AOMOFJPKLFK_OFFSET UNITYSDK_OFFSET(0x17BA5D90)
+#define FINBKLLLFJO_BFLGLJLJHLH_DAKCFEFBGFD_OFFSET UNITYSDK_OFFSET(0x17BA6320)
+#define FINBKLLLFJO_BFLGLJLJHLH_MDGFJCDGEOP_OFFSET UNITYSDK_OFFSET(0x17BA6190)
+#define FINBKLLLFJO_BFLGLJLJHLH_OEDKJGMCKHA_OFFSET UNITYSDK_OFFSET(0x17BA6020)
+#define FINBKLLLFJO_BFLGLJLJHLH__CTOR_OFFSET UNITYSDK_OFFSET(0x17BA5D00)
+
+inline static constexpr unsigned int FINBKLLLFJO_BFLGLJLJHLH_TypeDefinitionIndex = 72688;
+
+class FINBKLLLFJO_BFLGLJLJHLH : public ::FINBKLLLFJO_OMBMALMBMGH
+{
+public:
+	::System::Collections::Generic::List_1<::System::Object*>* IENLBFJLPPA; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BFLGLJLJHLH__CTOR_OFFSET))(this);
+	}
+
+	::FINBKLLLFJO_BFLGLJLJHLH* AOMOFJPKLFK(::FINBKLLLFJO_OMBMALMBMGH* KBHDKLKEMOO)
+	{
+		return ((::FINBKLLLFJO_BFLGLJLJHLH*(*)(::PVOID, ::FINBKLLLFJO_OMBMALMBMGH*))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BFLGLJLJHLH_AOMOFJPKLFK_OFFSET))(this, KBHDKLKEMOO);
+	}
+
+	::FINBKLLLFJO_BFLGLJLJHLH* AOMOFJPKLFK_1(::System::Collections::Generic::List_1<::System::Object*>* GGJAAEEENEB)
+	{
+		return ((::FINBKLLLFJO_BFLGLJLJHLH*(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BFLGLJLJHLH_AOMOFJPKLFK_1_OFFSET))(this, GGJAAEEENEB);
+	}
+
+	::System::Void OEDKJGMCKHA(::HJHDHIOGGAI* CKIBKCOOHPF, ::MoleMole::Battle::Entity* GKLLGGAELNG)
+	{
+		return ((::System::Void(*)(::PVOID, ::HJHDHIOGGAI*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BFLGLJLJHLH_OEDKJGMCKHA_OFFSET))(this, CKIBKCOOHPF, GKLLGGAELNG);
+	}
+
+	::System::Void MDGFJCDGEOP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BFLGLJLJHLH_MDGFJCDGEOP_OFFSET))(this);
+	}
+
+	::System::Void DAKCFEFBGFD(::HJHDHIOGGAI* JHCNJMPAMGC, ::MoleMole::Battle::Entity* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::HJHDHIOGGAI*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BFLGLJLJHLH_DAKCFEFBGFD_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+};

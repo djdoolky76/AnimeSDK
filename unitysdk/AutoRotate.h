@@ -3,10 +3,10 @@
 #include "unitysdk/RootMotion/Axis.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define AUTOROTATE_UPDATE_OFFSET UNITYSDK_OFFSET(0x18222810)
-#define AUTOROTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x18222A20)
+#define AUTOROTATE_UPDATE_OFFSET UNITYSDK_OFFSET(0x13A9FCA0)
+#define AUTOROTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x13A9FEB0)
 
-inline static constexpr unsigned int AutoRotate_TypeDefinitionIndex = 49108;
+inline static constexpr unsigned int AutoRotate_TypeDefinitionIndex = 91233;
 
 class AutoRotate : public ::UnityEngine::MonoBehaviour
 {

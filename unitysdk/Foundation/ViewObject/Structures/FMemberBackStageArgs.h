@@ -5,7 +5,7 @@
 
 namespace Foundation::ViewObject::Structures
 {
-	inline static constexpr unsigned int FMemberBackStageArgs_TypeDefinitionIndex = 57026;
+	inline static constexpr unsigned int FMemberBackStageArgs_TypeDefinitionIndex = 92199;
 
 	struct alignas(4) FMemberBackStageArgs
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_SRPGLOBALPARAMETERS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E5463F0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_SRPGLOBALPARAMETERS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB9E6A0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SRPGlobalParameters_TypeDefinitionIndex = 6044;
+	inline static constexpr unsigned int SRPGlobalParameters_TypeDefinitionIndex = 6047;
 
 	class SRPGlobalParameters : public ::System::Object
 	{

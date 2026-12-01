@@ -5,18 +5,18 @@
 namespace MoleMole { class UIBaseController; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIZKFRIENDMARKETTASKDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS35_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18BEDB00)
-#define MOLEMOLE_UIZKFRIENDMARKETTASKDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS35_0__JUMPTOTASKACCESS_B__0_OFFSET UNITYSDK_OFFSET(0x18BEDB10)
+#define MOLEMOLE_UIZKFRIENDMARKETTASKDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS35_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A243BD0)
+#define MOLEMOLE_UIZKFRIENDMARKETTASKDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS35_0__JUMPTOTASKACCESS_B__0_OFFSET UNITYSDK_OFFSET(0x1A243BE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZKFriendMarketTaskDialogPopWindowController___c__DisplayClass35_0_TypeDefinitionIndex = 54030;
+	inline static constexpr unsigned int UIZKFriendMarketTaskDialogPopWindowController___c__DisplayClass35_0_TypeDefinitionIndex = 65883;
 
 	class UIZKFriendMarketTaskDialogPopWindowController___c__DisplayClass35_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIBaseController* ownerController; // 0x10
-		::System::Action_1<::System::Boolean>* __9__0; // 0x18
+		::System::Action_1<::System::Boolean>* __9__0; // 0x10
+		::MoleMole::UIBaseController* ownerController; // 0x18
 
 		::System::Void _ctor()
 		{

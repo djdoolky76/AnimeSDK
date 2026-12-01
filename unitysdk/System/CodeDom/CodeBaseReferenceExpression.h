@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/CodeDom/CodeExpression.h"
 
-#define SYSTEM_CODEDOM_CODEBASEREFERENCEEXPRESSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC47670)
+#define SYSTEM_CODEDOM_CODEBASEREFERENCEEXPRESSION__CTOR_OFFSET UNITYSDK_OFFSET(0x203A8E60)
 
 namespace System::CodeDom
 {

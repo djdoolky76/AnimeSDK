@@ -3,13 +3,13 @@
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int AccessoryFollowSource_TypeDefinitionIndex = 88453;
+	inline static constexpr unsigned int AccessoryFollowSource_TypeDefinitionIndex = 56660;
 
 	enum class AccessoryFollowSource : ::System::Byte
 	{
-		CpuPose = 1,
 		StaticPose = 2,
 		GpuShader = 3,
+		CpuPose = 1,
 		Disabled = 0,
 	};
 }

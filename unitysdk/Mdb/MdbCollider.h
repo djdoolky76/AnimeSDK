@@ -5,13 +5,13 @@
 
 namespace System { class String; }
 
-#define MDB_MDBCOLLIDER_COPYPARAMETERS_OFFSET UNITYSDK_OFFSET(0x1107F6F0)
-#define MDB_MDBCOLLIDER_GETTYPENAME_OFFSET UNITYSDK_OFFSET(0x1107F760)
-#define MDB_MDBCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1107F7D0)
+#define MDB_MDBCOLLIDER_COPYPARAMETERS_OFFSET UNITYSDK_OFFSET(0xDD1FC20)
+#define MDB_MDBCOLLIDER_GETTYPENAME_OFFSET UNITYSDK_OFFSET(0xDD1FC90)
+#define MDB_MDBCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0xDD1FD00)
 
 namespace Mdb
 {
-	inline static constexpr unsigned int MdbCollider_TypeDefinitionIndex = 96785;
+	inline static constexpr unsigned int MdbCollider_TypeDefinitionIndex = 100842;
 
 	class MdbCollider : public ::UnityEngine::MonoBehaviour
 	{

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_STRINGIDWRAPPER_INTERNAL_CREATE_OFFSET UNITYSDK_OFFSET(0x2006F9C0)
-#define UNITYENGINE_STRINGIDWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x9C4740)
+#define UNITYENGINE_STRINGIDWRAPPER_INTERNAL_CREATE_OFFSET UNITYSDK_OFFSET(0x217ECD90)
+#define UNITYENGINE_STRINGIDWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0xA49470)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int StringIDWrapper_TypeDefinitionIndex = 37948;
+	inline static constexpr unsigned int StringIDWrapper_TypeDefinitionIndex = 38866;
 
 	struct alignas(4) StringIDWrapper
 	{

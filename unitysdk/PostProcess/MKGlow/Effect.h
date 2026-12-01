@@ -29,151 +29,151 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Texture; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define POSTPROCESS_MKGLOW_EFFECT_AFTERCOMPOSITECLEANUP_OFFSET UNITYSDK_OFFSET(0x1C8367B0)
-#define POSTPROCESS_MKGLOW_EFFECT_ANGLETODIRECTION_OFFSET UNITYSDK_OFFSET(0x1C834DC0)
-#define POSTPROCESS_MKGLOW_EFFECT_ATTACHCARGBUFFERTOCOMPUTEKERNEL_OFFSET UNITYSDK_OFFSET(0x1C8351A0)
-#define POSTPROCESS_MKGLOW_EFFECT_BEGINPROFILESAMPLE_OFFSET UNITYSDK_OFFSET(0x1C82CA20)
-#define POSTPROCESS_MKGLOW_EFFECT_BUILD_OFFSET UNITYSDK_OFFSET(0x1C82CB00)
-#define POSTPROCESS_MKGLOW_EFFECT_CHECKFEATURESUPPORT_OFFSET UNITYSDK_OFFSET(0x1C82C820)
-#define POSTPROCESS_MKGLOW_EFFECT_COMPOSITE_OFFSET UNITYSDK_OFFSET(0x1C833E60)
-#define POSTPROCESS_MKGLOW_EFFECT_CONVERTGAMMAVALUE_1_OFFSET UNITYSDK_OFFSET(0x1C8349F0)
-#define POSTPROCESS_MKGLOW_EFFECT_CONVERTGAMMAVALUE_OFFSET UNITYSDK_OFFSET(0x1C8347D0)
-#define POSTPROCESS_MKGLOW_EFFECT_DISABLEDEBUGKEYWORDS_OFFSET UNITYSDK_OFFSET(0x1C836700)
-#define POSTPROCESS_MKGLOW_EFFECT_DISABLERENDERKEYWORDS_OFFSET UNITYSDK_OFFSET(0x1C835CD0)
-#define POSTPROCESS_MKGLOW_EFFECT_DISABLE_OFFSET UNITYSDK_OFFSET(0x1C82A850)
-#define POSTPROCESS_MKGLOW_EFFECT_DOWNSAMPLE_OFFSET UNITYSDK_OFFSET(0x1C8323B0)
-#define POSTPROCESS_MKGLOW_EFFECT_DRAW_OFFSET UNITYSDK_OFFSET(0x1C836270)
-#define POSTPROCESS_MKGLOW_EFFECT_ENABLE_OFFSET UNITYSDK_OFFSET(0x1C82A600)
-#define POSTPROCESS_MKGLOW_EFFECT_ENDPROFILESAMPLE_OFFSET UNITYSDK_OFFSET(0x1C82CA90)
-#define POSTPROCESS_MKGLOW_EFFECT_FINALIZE_OFFSET UNITYSDK_OFFSET(0x1C82A840)
-#define POSTPROCESS_MKGLOW_EFFECT_GET_CURRENTRENDERINDEX_OFFSET UNITYSDK_OFFSET(0x1C829850)
-#define POSTPROCESS_MKGLOW_EFFECT_GET_RENDERTEXTUREFORMAT_OFFSET UNITYSDK_OFFSET(0x1C829860)
-#define POSTPROCESS_MKGLOW_EFFECT_GET_SELECTIVEGLOWCAMERAOBJECT_OFFSET UNITYSDK_OFFSET(0x1C82C1F0)
-#define POSTPROCESS_MKGLOW_EFFECT_GET_SELECTIVEGLOWCAMERA_OFFSET UNITYSDK_OFFSET(0x1C82C430)
-#define POSTPROCESS_MKGLOW_EFFECT_GET_SOURCEFRAMEBUFFER_OFFSET UNITYSDK_OFFSET(0x1C829770)
-#define POSTPROCESS_MKGLOW_EFFECT_PREPAREDRAW_1_OFFSET UNITYSDK_OFFSET(0x1C835D80)
-#define POSTPROCESS_MKGLOW_EFFECT_PREPAREDRAW_OFFSET UNITYSDK_OFFSET(0x1C8358F0)
-#define POSTPROCESS_MKGLOW_EFFECT_PREPARESCATTERING_OFFSET UNITYSDK_OFFSET(0x1C82A900)
-#define POSTPROCESS_MKGLOW_EFFECT_PRESAMPLE_OFFSET UNITYSDK_OFFSET(0x1C831AD0)
-#define POSTPROCESS_MKGLOW_EFFECT_SETFLOAT_OFFSET UNITYSDK_OFFSET(0x1C834580)
-#define POSTPROCESS_MKGLOW_EFFECT_SETKEYWORD_OFFSET UNITYSDK_OFFSET(0x1C834E50)
-#define POSTPROCESS_MKGLOW_EFFECT_SETRENDERPRIORITY_OFFSET UNITYSDK_OFFSET(0x1C835B40)
-#define POSTPROCESS_MKGLOW_EFFECT_SETTEXTURE_1_OFFSET UNITYSDK_OFFSET(0x1C835620)
-#define POSTPROCESS_MKGLOW_EFFECT_SETTEXTURE_OFFSET UNITYSDK_OFFSET(0x1C835370)
-#define POSTPROCESS_MKGLOW_EFFECT_SETUPSELECTIVEGLOWCAMERA_OFFSET UNITYSDK_OFFSET(0x1C82C660)
-#define POSTPROCESS_MKGLOW_EFFECT_SETVECTOR_1_OFFSET UNITYSDK_OFFSET(0x1C834890)
-#define POSTPROCESS_MKGLOW_EFFECT_SETVECTOR_2_OFFSET UNITYSDK_OFFSET(0x1C834470)
-#define POSTPROCESS_MKGLOW_EFFECT_SETVECTOR_OFFSET UNITYSDK_OFFSET(0x1C834660)
-#define POSTPROCESS_MKGLOW_EFFECT_UPDATECOMPUTESHADERTHREADGROUPS_OFFSET UNITYSDK_OFFSET(0x1C834FC0)
-#define POSTPROCESS_MKGLOW_EFFECT_UPDATECONSTANTBUFFERS_OFFSET UNITYSDK_OFFSET(0x1C82D570)
-#define POSTPROCESS_MKGLOW_EFFECT_UPDATERENDERBUFFERS_OFFSET UNITYSDK_OFFSET(0x1C82AA10)
-#define POSTPROCESS_MKGLOW_EFFECT_UPDATERENDERINDEX_1_OFFSET UNITYSDK_OFFSET(0x1C835110)
-#define POSTPROCESS_MKGLOW_EFFECT_UPDATERENDERINDEX_OFFSET UNITYSDK_OFFSET(0x1C8350C0)
-#define POSTPROCESS_MKGLOW_EFFECT_UPSAMPLE_OFFSET UNITYSDK_OFFSET(0x1C833060)
-#define POSTPROCESS_MKGLOW_EFFECT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C836910)
-#define POSTPROCESS_MKGLOW_EFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C829870)
+#define POSTPROCESS_MKGLOW_EFFECT_AFTERCOMPOSITECLEANUP_OFFSET UNITYSDK_OFFSET(0x1DC1CE80)
+#define POSTPROCESS_MKGLOW_EFFECT_ANGLETODIRECTION_OFFSET UNITYSDK_OFFSET(0x1DC1B480)
+#define POSTPROCESS_MKGLOW_EFFECT_ATTACHCARGBUFFERTOCOMPUTEKERNEL_OFFSET UNITYSDK_OFFSET(0x1DC1B860)
+#define POSTPROCESS_MKGLOW_EFFECT_BEGINPROFILESAMPLE_OFFSET UNITYSDK_OFFSET(0x1DC13090)
+#define POSTPROCESS_MKGLOW_EFFECT_BUILD_OFFSET UNITYSDK_OFFSET(0x1DC13170)
+#define POSTPROCESS_MKGLOW_EFFECT_CHECKFEATURESUPPORT_OFFSET UNITYSDK_OFFSET(0x1DC12E90)
+#define POSTPROCESS_MKGLOW_EFFECT_COMPOSITE_OFFSET UNITYSDK_OFFSET(0x1DC1A520)
+#define POSTPROCESS_MKGLOW_EFFECT_CONVERTGAMMAVALUE_1_OFFSET UNITYSDK_OFFSET(0x1DC1B0B0)
+#define POSTPROCESS_MKGLOW_EFFECT_CONVERTGAMMAVALUE_OFFSET UNITYSDK_OFFSET(0x1DC1AE90)
+#define POSTPROCESS_MKGLOW_EFFECT_DISABLEDEBUGKEYWORDS_OFFSET UNITYSDK_OFFSET(0x1DC1CDD0)
+#define POSTPROCESS_MKGLOW_EFFECT_DISABLERENDERKEYWORDS_OFFSET UNITYSDK_OFFSET(0x1DC1C390)
+#define POSTPROCESS_MKGLOW_EFFECT_DISABLE_OFFSET UNITYSDK_OFFSET(0x1DC10EC0)
+#define POSTPROCESS_MKGLOW_EFFECT_DOWNSAMPLE_OFFSET UNITYSDK_OFFSET(0x1DC18A30)
+#define POSTPROCESS_MKGLOW_EFFECT_DRAW_OFFSET UNITYSDK_OFFSET(0x1DC1C930)
+#define POSTPROCESS_MKGLOW_EFFECT_ENABLE_OFFSET UNITYSDK_OFFSET(0x1DC10C60)
+#define POSTPROCESS_MKGLOW_EFFECT_ENDPROFILESAMPLE_OFFSET UNITYSDK_OFFSET(0x1DC13100)
+#define POSTPROCESS_MKGLOW_EFFECT_FINALIZE_OFFSET UNITYSDK_OFFSET(0x1DC10EB0)
+#define POSTPROCESS_MKGLOW_EFFECT_GET_CURRENTRENDERINDEX_OFFSET UNITYSDK_OFFSET(0x1DC0FEB0)
+#define POSTPROCESS_MKGLOW_EFFECT_GET_RENDERTEXTUREFORMAT_OFFSET UNITYSDK_OFFSET(0x1DC0FEC0)
+#define POSTPROCESS_MKGLOW_EFFECT_GET_SELECTIVEGLOWCAMERAOBJECT_OFFSET UNITYSDK_OFFSET(0x1DC12860)
+#define POSTPROCESS_MKGLOW_EFFECT_GET_SELECTIVEGLOWCAMERA_OFFSET UNITYSDK_OFFSET(0x1DC12AA0)
+#define POSTPROCESS_MKGLOW_EFFECT_GET_SOURCEFRAMEBUFFER_OFFSET UNITYSDK_OFFSET(0x1DC0FDD0)
+#define POSTPROCESS_MKGLOW_EFFECT_PREPAREDRAW_1_OFFSET UNITYSDK_OFFSET(0x1DC1C440)
+#define POSTPROCESS_MKGLOW_EFFECT_PREPAREDRAW_OFFSET UNITYSDK_OFFSET(0x1DC1BFB0)
+#define POSTPROCESS_MKGLOW_EFFECT_PREPARESCATTERING_OFFSET UNITYSDK_OFFSET(0x1DC10F70)
+#define POSTPROCESS_MKGLOW_EFFECT_PRESAMPLE_OFFSET UNITYSDK_OFFSET(0x1DC18150)
+#define POSTPROCESS_MKGLOW_EFFECT_SETFLOAT_OFFSET UNITYSDK_OFFSET(0x1DC1AC40)
+#define POSTPROCESS_MKGLOW_EFFECT_SETKEYWORD_OFFSET UNITYSDK_OFFSET(0x1DC1B510)
+#define POSTPROCESS_MKGLOW_EFFECT_SETRENDERPRIORITY_OFFSET UNITYSDK_OFFSET(0x1DC1C200)
+#define POSTPROCESS_MKGLOW_EFFECT_SETTEXTURE_1_OFFSET UNITYSDK_OFFSET(0x1DC1BCE0)
+#define POSTPROCESS_MKGLOW_EFFECT_SETTEXTURE_OFFSET UNITYSDK_OFFSET(0x1DC1BA30)
+#define POSTPROCESS_MKGLOW_EFFECT_SETUPSELECTIVEGLOWCAMERA_OFFSET UNITYSDK_OFFSET(0x1DC12CD0)
+#define POSTPROCESS_MKGLOW_EFFECT_SETVECTOR_1_OFFSET UNITYSDK_OFFSET(0x1DC1AF50)
+#define POSTPROCESS_MKGLOW_EFFECT_SETVECTOR_2_OFFSET UNITYSDK_OFFSET(0x1DC1AB30)
+#define POSTPROCESS_MKGLOW_EFFECT_SETVECTOR_OFFSET UNITYSDK_OFFSET(0x1DC1AD20)
+#define POSTPROCESS_MKGLOW_EFFECT_UPDATECOMPUTESHADERTHREADGROUPS_OFFSET UNITYSDK_OFFSET(0x1DC1B680)
+#define POSTPROCESS_MKGLOW_EFFECT_UPDATECONSTANTBUFFERS_OFFSET UNITYSDK_OFFSET(0x1DC13BF0)
+#define POSTPROCESS_MKGLOW_EFFECT_UPDATERENDERBUFFERS_OFFSET UNITYSDK_OFFSET(0x1DC11080)
+#define POSTPROCESS_MKGLOW_EFFECT_UPDATERENDERINDEX_1_OFFSET UNITYSDK_OFFSET(0x1DC1B7D0)
+#define POSTPROCESS_MKGLOW_EFFECT_UPDATERENDERINDEX_OFFSET UNITYSDK_OFFSET(0x1DC1B780)
+#define POSTPROCESS_MKGLOW_EFFECT_UPSAMPLE_OFFSET UNITYSDK_OFFSET(0x1DC19710)
+#define POSTPROCESS_MKGLOW_EFFECT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DC1CFE0)
+#define POSTPROCESS_MKGLOW_EFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC0FED0)
 
 namespace PostProcess::MKGlow
 {
-	inline static constexpr unsigned int Effect_TypeDefinitionIndex = 26490;
+	inline static constexpr unsigned int Effect_TypeDefinitionIndex = 27164;
 
 	class Effect : public ::System::Object
 	{
 	public:
 		static ::PostProcess::MKGlow::MKGlowResources** StaticGet__resources()
 		{
-			return (::PostProcess::MKGlow::MKGlowResources**)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x24B40);
-		}
-		static ::System::String** StaticGet__selectiveGlowCameraObjectName()
-		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x24B48);
+			return (::PostProcess::MKGlow::MKGlowResources**)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x25F20);
 		}
 		static ::System::String** StaticGet__selectiveReplacementTag()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x24B50);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x25F28);
 		}
-		static ::System::Single* StaticGet_naturalIntensityMult()
+		static ::System::String** StaticGet__selectiveGlowCameraObjectName()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7710);
-		}
-		static ::System::Int32* StaticGet__glareIterationsBase()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7714);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x25F30);
 		}
 		static ::PostProcess::MKGlow::RenderDimension* StaticGet__directComputeSize()
 		{
-			return (::PostProcess::MKGlow::RenderDimension*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7718);
+			return (::PostProcess::MKGlow::RenderDimension*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7D70);
 		}
 		static ::UnityEngine::Vector2* StaticGet__referenceResolution()
 		{
-			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7720);
+			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7D78);
+		}
+		static ::System::Single* StaticGet_naturalIntensityMult()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7D80);
 		}
 		static ::System::Single* StaticGet__referenceAspectRatio()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7728);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7D84);
 		}
 		static ::System::Int32* StaticGet__cArgBufferSize()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x772C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7D88);
 		}
 		static ::UnityEngine::Vector2* StaticGet__selectiveWorkflowThreshold()
 		{
-			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7730);
+			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7D8C);
 		}
-		::PostProcess::MKGlow::MipBuffer* _bloomUpsampleBuffer; // 0x10
-		::System::Collections::Generic::List_1<::PostProcess::MKGlow::RenderTarget>* _renderTargetsBundle; // 0x18
-		::PostProcess::MKGlow::MipBuffer* _glareDownsampleBuffer3; // 0x20
-		::UnityEngine::GameObject* _selectiveGlowCameraObject; // 0x28
-		::UnityEngine::Material* _renderMaterialNoGeometry; // 0x30
-		::PostProcess::MKGlow::MipBuffer* _glareUpsampleBuffer2; // 0x38
-		::PostProcess::MKGlow::MipBuffer* _glareUpsampleBuffer3; // 0x40
-		::Il2CppArray<::PostProcess::MKGlow::MipBuffer*>* packedGlareDownsampleBuffers; // 0x48
-		::PostProcess::MKGlow::RenderTarget _selectiveRenderTarget; // 0x50
-		::Il2CppArray<::System::Object*>* _shaderKeywords; // 0x88
-		::UnityEngine::ComputeBuffer* _cArgsComputeBuffer; // 0x90
-		::UnityEngine::Rendering::CommandBuffer* _commandBuffer; // 0x98
-		::PostProcess::MKGlow::MipBuffer* _glareDownsampleBuffer1; // 0xA0
-		::PostProcess::MKGlow::MipBuffer* _lensFlareDownsampleBuffer; // 0xA8
-		::UnityEngine::Camera* _renderingCamera; // 0xB0
-		::PostProcess::MKGlow::MipBuffer* _glareUpsampleBuffer1; // 0xB8
-		::Il2CppArray<::PostProcess::MKGlow::RenderContext*>* _sourceContext; // 0xC0
-		::System::Collections::Generic::List_1<::System::Object*>* _renderKeywordsBundle; // 0xC8
-		::PostProcess::MKGlow::RenderTarget _sourceFrameBuffer; // 0xD0
-		::PostProcess::MKGlow::ICameraData* _cameraData; // 0x108
-		::PostProcess::MKGlow::MipBuffer* _lensFlareUpsampleBuffer; // 0x110
-		::PostProcess::MKGlow::MipBuffer* _bloomDownsampleBuffer; // 0x118
-		::Il2CppArray<::System::Single>* _cArgArray; // 0x120
-		::Il2CppArray<::PostProcess::MKGlow::MipBuffer*>* packedGlareupsampleBuffers; // 0x128
-		::UnityEngine::Material* _renderMaterialGeometry; // 0x130
-		::Il2CppArray<::PostProcess::MKGlow::RenderContext*>* _renderContext; // 0x138
-		::PostProcess::MKGlow::RenderContext* _selectiveRenderContext; // 0x140
-		::Il2CppArray<::UnityEngine::Vector2>* glareAngles; // 0x148
-		::PostProcess::MKGlow::RenderTarget _destinationFrameBuffer; // 0x150
-		::PostProcess::MKGlow::MipBuffer* _glareDownsampleBuffer2; // 0x188
-		::PostProcess::MKGlow::ISettings* _settings; // 0x190
-		::PostProcess::MKGlow::MipBuffer* _glareUpsampleBuffer0; // 0x198
-		::UnityEngine::Camera* _selectiveGlowCamera; // 0x1A0
-		::PostProcess::MKGlow::MipBuffer* _glareDownsampleBuffer0; // 0x1A8
-		::System::Boolean _useLensSurface; // 0x1B0
-		::System::Boolean _useComputeShaders; // 0x1B1
+		static ::System::Int32* StaticGet__glareIterationsBase()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Effect_TypeDefinitionIndex)->GetStaticField(0x7D94);
+		}
+		::PostProcess::MKGlow::RenderTarget _selectiveRenderTarget; // 0x10
+		::PostProcess::MKGlow::MipBuffer* _glareDownsampleBuffer3; // 0x48
+		::PostProcess::MKGlow::MipBuffer* _glareDownsampleBuffer2; // 0x50
+		::UnityEngine::GameObject* _selectiveGlowCameraObject; // 0x58
+		::PostProcess::MKGlow::MipBuffer* _glareUpsampleBuffer2; // 0x60
+		::PostProcess::MKGlow::MipBuffer* _glareDownsampleBuffer1; // 0x68
+		::PostProcess::MKGlow::MipBuffer* _glareUpsampleBuffer0; // 0x70
+		::PostProcess::MKGlow::RenderTarget _destinationFrameBuffer; // 0x78
+		::Il2CppArray<::PostProcess::MKGlow::MipBuffer*>* packedGlareupsampleBuffers; // 0xB0
+		::PostProcess::MKGlow::MipBuffer* _lensFlareDownsampleBuffer; // 0xB8
+		::UnityEngine::Camera* _selectiveGlowCamera; // 0xC0
+		::Il2CppArray<::PostProcess::MKGlow::RenderContext*>* _renderContext; // 0xC8
+		::UnityEngine::Material* _renderMaterialGeometry; // 0xD0
+		::PostProcess::MKGlow::MipBuffer* _glareUpsampleBuffer3; // 0xD8
+		::System::Collections::Generic::List_1<::System::Object*>* _renderKeywordsBundle; // 0xE0
+		::PostProcess::MKGlow::RenderContext* _selectiveRenderContext; // 0xE8
+		::Il2CppArray<::System::Object*>* _shaderKeywords; // 0xF0
+		::UnityEngine::Camera* _renderingCamera; // 0xF8
+		::System::Collections::Generic::List_1<::PostProcess::MKGlow::RenderTarget>* _renderTargetsBundle; // 0x100
+		::Il2CppArray<::PostProcess::MKGlow::RenderContext*>* _sourceContext; // 0x108
+		::UnityEngine::ComputeBuffer* _cArgsComputeBuffer; // 0x110
+		::PostProcess::MKGlow::MipBuffer* _bloomUpsampleBuffer; // 0x118
+		::UnityEngine::Rendering::CommandBuffer* _commandBuffer; // 0x120
+		::PostProcess::MKGlow::RenderTarget _sourceFrameBuffer; // 0x128
+		::PostProcess::MKGlow::MipBuffer* _bloomDownsampleBuffer; // 0x160
+		::PostProcess::MKGlow::ISettings* _settings; // 0x168
+		::PostProcess::MKGlow::MipBuffer* _glareDownsampleBuffer0; // 0x170
+		::Il2CppArray<::UnityEngine::Vector2>* glareAngles; // 0x178
+		::PostProcess::MKGlow::MipBuffer* _lensFlareUpsampleBuffer; // 0x180
+		::PostProcess::MKGlow::MipBuffer* _glareUpsampleBuffer1; // 0x188
+		::Il2CppArray<::PostProcess::MKGlow::MipBuffer*>* packedGlareDownsampleBuffers; // 0x190
+		::PostProcess::MKGlow::ICameraData* _cameraData; // 0x198
+		::UnityEngine::Material* _renderMaterialNoGeometry; // 0x1A0
+		::Il2CppArray<::System::Single>* _cArgArray; // 0x1A8
+		::System::Int32 _currentRenderIndex; // 0x1B0
+		::System::Single bloomUpsampleSpread; // 0x1B4
+		::System::Boolean _useGlare; // 0x1B8
+		::System::Boolean _useGeometryShaders; // 0x1B9
 		::System::Byte _padding0[0x2];
-		::PostProcess::MKGlow::DebugView _debugView; // 0x1B4
-		::System::Single _lensFlareUpsampleSpread; // 0x1B8
-		::System::Int32 _minIterations; // 0x1BC
-		::System::Boolean _useGlare; // 0x1C0
-		::System::Boolean _finalBlit; // 0x1C1
-		::System::Boolean _useLensFlare; // 0x1C2
-		::System::Boolean _useGeometryShaders; // 0x1C3
-		::PostProcess::MKGlow::ComputeShaderVariants_KeywordState computeShaderFeatures; // 0x1C4
-		::System::Single _glareScatteringMult; // 0x1DC
-		::PostProcess::MKGlow::RenderDimension _computeThreadGroups; // 0x1E0
-		::UnityEngine::RenderTextureFormat _renderTextureFormat; // 0x1E8
-		::System::Int32 _lensFlareIterations; // 0x1EC
-		::UnityEngine::Vector2 _resolutionScale; // 0x1F0
-		::System::Int32 _bloomIterations; // 0x1F8
-		::System::Int32 _currentRenderIndex; // 0x1FC
-		::System::Int32 _glareIterations; // 0x200
-		::System::Single bloomUpsampleSpread; // 0x204
+		::System::Int32 _glareIterations; // 0x1BC
+		::UnityEngine::Vector2 _resolutionScale; // 0x1C0
+		::System::Int32 _bloomIterations; // 0x1C8
+		::UnityEngine::RenderTextureFormat _renderTextureFormat; // 0x1CC
+		::System::Int32 _minIterations; // 0x1D0
+		::System::Single _lensFlareUpsampleSpread; // 0x1D4
+		::System::Int32 _lensFlareIterations; // 0x1D8
+		::PostProcess::MKGlow::RenderDimension _computeThreadGroups; // 0x1DC
+		::System::Single _glareScatteringMult; // 0x1E4
+		::PostProcess::MKGlow::ComputeShaderVariants_KeywordState computeShaderFeatures; // 0x1E8
+		::PostProcess::MKGlow::DebugView _debugView; // 0x200
+		::System::Boolean _useComputeShaders; // 0x204
+		::System::Boolean _useLensSurface; // 0x205
+		::System::Boolean _finalBlit; // 0x206
+		::System::Boolean _useLensFlare; // 0x207
 
 		::System::Void _ctor()
 		{

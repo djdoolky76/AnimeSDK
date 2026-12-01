@@ -8,7 +8,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int GenericPooledComponent_1_TypeDefinitionIndex = 36005;
+	inline static constexpr unsigned int GenericPooledComponent_1_TypeDefinitionIndex = 36952;
 
 	template <typename T>
 	class GenericPooledComponent_1 : public ::System::Object

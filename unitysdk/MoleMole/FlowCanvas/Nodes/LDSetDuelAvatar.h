@@ -3,12 +3,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETDUELAVATAR_INVOKE_OFFSET UNITYSDK_OFFSET(0x139DF760)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETDUELAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x139DF8A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETDUELAVATAR_INVOKE_OFFSET UNITYSDK_OFFSET(0x1724FB20)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETDUELAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x1724FCD0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSetDuelAvatar_TypeDefinitionIndex = 43916;
+	inline static constexpr unsigned int LDSetDuelAvatar_TypeDefinitionIndex = 63490;
 
 	class LDSetDuelAvatar
 	{

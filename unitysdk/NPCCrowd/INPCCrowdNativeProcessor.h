@@ -3,7 +3,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int INPCCrowdNativeProcessor_TypeDefinitionIndex = 46259;
+	inline static constexpr unsigned int INPCCrowdNativeProcessor_TypeDefinitionIndex = 96830;
 
 	class INPCCrowdNativeProcessor
 	{

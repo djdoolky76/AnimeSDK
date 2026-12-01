@@ -5,12 +5,12 @@
 
 namespace NPCCrowd::AI { class AIActionRefItem; }
 
-#define NPCCROWD_AI_REACTIONCONFIGWRAPPER_INITDATA_OFFSET UNITYSDK_OFFSET(0x6807C0)
-#define NPCCROWD_AI_REACTIONCONFIGWRAPPER_RELEASEDATA_OFFSET UNITYSDK_OFFSET(0x6807D0)
+#define NPCCROWD_AI_REACTIONCONFIGWRAPPER_INITDATA_OFFSET UNITYSDK_OFFSET(0x5C8300)
+#define NPCCROWD_AI_REACTIONCONFIGWRAPPER_RELEASEDATA_OFFSET UNITYSDK_OFFSET(0x5C8310)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int ReactionConfigWrapper_TypeDefinitionIndex = 44837;
+	inline static constexpr unsigned int ReactionConfigWrapper_TypeDefinitionIndex = 41927;
 
 	struct alignas(8) ReactionConfigWrapper
 	{

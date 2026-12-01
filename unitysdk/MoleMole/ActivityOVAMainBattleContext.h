@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class PPDNMFONAEH;
+class EOKMBNIIBAP;
 
-#define MOLEMOLE_ACTIVITYOVAMAINBATTLECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18B6C7A0)
+#define MOLEMOLE_ACTIVITYOVAMAINBATTLECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18C70FE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityOVAMainBattleContext_TypeDefinitionIndex = 79987;
+	inline static constexpr unsigned int ActivityOVAMainBattleContext_TypeDefinitionIndex = 41948;
 
 	class ActivityOVAMainBattleContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::PPDNMFONAEH* BattleEntryData; // 0x28
+		::EOKMBNIIBAP* BattleEntryData; // 0x28
 		::System::Int32 focusQuest; // 0x30
 
 		::System::Void _ctor()

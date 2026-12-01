@@ -4,12 +4,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_NPCPROTOTYPENAVMESHOBSTACLEDATA_GMGMBLCOHNK_OFFSET UNITYSDK_OFFSET(0x10D4B470)
-#define MOLEMOLE_NPCPROTOTYPENAVMESHOBSTACLEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10D4B460)
+#define MOLEMOLE_NPCPROTOTYPENAVMESHOBSTACLEDATA_LLMMMOJNBCP_OFFSET UNITYSDK_OFFSET(0x12AC8DB0)
+#define MOLEMOLE_NPCPROTOTYPENAVMESHOBSTACLEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12AC8DA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int NpcPrototypeNavMeshObstacleData_TypeDefinitionIndex = 79583;
+	inline static constexpr unsigned int NpcPrototypeNavMeshObstacleData_TypeDefinitionIndex = 79782;
 
 	class NpcPrototypeNavMeshObstacleData : public ::System::Object
 	{
@@ -21,9 +21,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NPCPROTOTYPENAVMESHOBSTACLEDATA__CTOR_OFFSET))(this);
 		}
 
-		::System::Void GMGMBLCOHNK(::MoleMole::Battle::Entity* KECKGDFIALJ)
+		::System::Void LLMMMOJNBCP(::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_NPCPROTOTYPENAVMESHOBSTACLEDATA_GMGMBLCOHNK_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_NPCPROTOTYPENAVMESHOBSTACLEDATA_LLMMMOJNBCP_OFFSET))(this, GKLLGGAELNG);
 		}
 	};
 }

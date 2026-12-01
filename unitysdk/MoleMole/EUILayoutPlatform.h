@@ -3,14 +3,14 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EUILayoutPlatform_TypeDefinitionIndex = 74050;
+	inline static constexpr unsigned int EUILayoutPlatform_TypeDefinitionIndex = 54409;
 
 	enum class EUILayoutPlatform : ::System::Int32
 	{
-		Console = 3,
-		PC = 2,
-		None = 0,
-		MobileConsole = 4,
 		Mobile = 1,
+		None = 0,
+		Console = 3,
+		MobileConsole = 4,
+		PC = 2,
 	};
 }

@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowResultInfoRowNewWidgetController_RowData_TypeDefinitionIndex = 46509;
+	inline static constexpr unsigned int UIHollowResultInfoRowNewWidgetController_RowData_TypeDefinitionIndex = 42122;
 
 	struct alignas(8) UIHollowResultInfoRowNewWidgetController_RowData
 	{

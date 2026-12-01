@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigCameraZoom; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGCAMERAZOOMS__CTOR_OFFSET UNITYSDK_OFFSET(0x164083D0)
+#define MOLEMOLE_CONFIG_CONFIGCAMERAZOOMS__CTOR_OFFSET UNITYSDK_OFFSET(0x175E7760)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCameraZooms_TypeDefinitionIndex = 74215;
+	inline static constexpr unsigned int ConfigCameraZooms_TypeDefinitionIndex = 95897;
 
 	class ConfigCameraZooms : public ::Foundation::MihoyoSerializedScriptableObject
 	{

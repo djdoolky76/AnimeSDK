@@ -3,12 +3,12 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int ELightTriggerAnimationType_TypeDefinitionIndex = 27329;
+	inline static constexpr unsigned int ELightTriggerAnimationType_TypeDefinitionIndex = 26960;
 
 	enum class ELightTriggerAnimationType : ::System::Int32
 	{
-		SparkAnimation = 0,
 		NoneAnimation = 1,
+		SparkAnimation = 0,
 		LinearAnimation = 2,
 	};
 }

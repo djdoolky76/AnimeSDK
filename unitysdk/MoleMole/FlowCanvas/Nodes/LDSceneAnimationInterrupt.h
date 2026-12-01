@@ -7,19 +7,19 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONINTERRUPT_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x16239560)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONINTERRUPT__CTOR_OFFSET UNITYSDK_OFFSET(0x16239650)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONINTERRUPT__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x16239690)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONINTERRUPT_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1342B3A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONINTERRUPT__CTOR_OFFSET UNITYSDK_OFFSET(0x1342B490)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSCENEANIMATIONINTERRUPT__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x1342B4D0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSceneAnimationInterrupt_TypeDefinitionIndex = 84287;
+	inline static constexpr unsigned int LDSceneAnimationInterrupt_TypeDefinitionIndex = 86654;
 
 	class LDSceneAnimationInterrupt : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* output; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::String*>* SceneDynamicKey; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::String*>* SceneDynamicKey; // 0xA8
+		::FlowCanvas::FlowOutput* output; // 0xB0
 
 		::System::Void _ctor()
 		{

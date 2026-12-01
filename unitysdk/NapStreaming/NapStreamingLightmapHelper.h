@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define NAPSTREAMING_NAPSTREAMINGLIGHTMAPHELPER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xE0DD750)
-#define NAPSTREAMING_NAPSTREAMINGLIGHTMAPHELPER__CTOR_OFFSET UNITYSDK_OFFSET(0xE0DD940)
+#define NAPSTREAMING_NAPSTREAMINGLIGHTMAPHELPER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x12A58410)
+#define NAPSTREAMING_NAPSTREAMINGLIGHTMAPHELPER__CTOR_OFFSET UNITYSDK_OFFSET(0x12A58600)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int NapStreamingLightmapHelper_TypeDefinitionIndex = 71170;
+	inline static constexpr unsigned int NapStreamingLightmapHelper_TypeDefinitionIndex = 58134;
 
 	class NapStreamingLightmapHelper : public ::UnityEngine::MonoBehaviour
 	{

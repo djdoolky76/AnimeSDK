@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class KOGFHPBHJLL;
+class MMBBJPKNCOJ;
+
+#define EFLPMAJDPIK_CIJPJALOHJG_OFFSET UNITYSDK_OFFSET(0x19B81910)
+#define EFLPMAJDPIK_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x19B81920)
+#define EFLPMAJDPIK_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x19B81420)
+#define EFLPMAJDPIK__CTOR_OFFSET UNITYSDK_OFFSET(0x19B81410)
+
+inline static constexpr unsigned int EFLPMAJDPIK_TypeDefinitionIndex = 39466;
+
+class EFLPMAJDPIK
+{
+public:
+	::System::Void _ctor(::KOGFHPBHJLL* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KOGFHPBHJLL*))((::PBYTE)hIl2Cpp + EFLPMAJDPIK__CTOR_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + EFLPMAJDPIK_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void CIJPJALOHJG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EFLPMAJDPIK_CIJPJALOHJG_OFFSET))(this);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + EFLPMAJDPIK_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

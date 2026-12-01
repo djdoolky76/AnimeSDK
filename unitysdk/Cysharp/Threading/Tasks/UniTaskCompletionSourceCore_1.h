@@ -7,7 +7,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskCompletionSourceCore_1_TypeDefinitionIndex = 31349;
+	inline static constexpr unsigned int UniTaskCompletionSourceCore_1_TypeDefinitionIndex = 32258;
 
 	template <typename T>
 	struct alignas(8) UniTaskCompletionSourceCore_1

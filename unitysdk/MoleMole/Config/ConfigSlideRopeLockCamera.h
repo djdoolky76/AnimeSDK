@@ -8,22 +8,22 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA_GETCONFIG_OFFSET UNITYSDK_OFFSET(0x16419710)
-#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x1641A120)
-#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA_RELOADFROMFILE_OFFSET UNITYSDK_OFFSET(0x16419A70)
-#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA__CCTOR_OFFSET UNITYSDK_OFFSET(0x1641A310)
-#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1641A230)
+#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA_GETCONFIG_OFFSET UNITYSDK_OFFSET(0x17600710)
+#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x17601120)
+#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA_RELOADFROMFILE_OFFSET UNITYSDK_OFFSET(0x17600A70)
+#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA__CCTOR_OFFSET UNITYSDK_OFFSET(0x17601310)
+#define MOLEMOLE_CONFIG_CONFIGSLIDEROPELOCKCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x17601230)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSlideRopeLockCamera_TypeDefinitionIndex = 50768;
+	inline static constexpr unsigned int ConfigSlideRopeLockCamera_TypeDefinitionIndex = 72017;
 
 	class ConfigSlideRopeLockCamera : public ::Foundation::MihoyoSerializedScriptableObject
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Config::SlideRopeCameraLockConfig*>** StaticGet__dicRuntimeCameraConfig()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Config::SlideRopeCameraLockConfig*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigSlideRopeLockCamera_TypeDefinitionIndex)->GetStaticField(0x44AC0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Config::SlideRopeCameraLockConfig*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigSlideRopeLockCamera_TypeDefinitionIndex)->GetStaticField(0x44830);
 		}
 		// static const ::System::String* DEFAULT_KEY; // 0x0
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Config::SlideRopeCameraLockConfig*>* DicCameraConfig; // 0x58

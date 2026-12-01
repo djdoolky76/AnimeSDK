@@ -1,0 +1,97 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/Foundation/AssetPath.h"
+#include "unitysdk/UnityEngine/Color.h"
+
+class CHJLJHKGOFN;
+class UIControllerExtensionData;
+namespace System { class String; }
+
+#define CHJLJHKGOFN_ALNJECFNNAP_APJONNKOKME_OFFSET UNITYSDK_OFFSET(0x174C5610)
+#define CHJLJHKGOFN_ALNJECFNNAP_BFBBAKNCHHG_OFFSET UNITYSDK_OFFSET(0x174C5500)
+#define CHJLJHKGOFN_ALNJECFNNAP_CAJDIGLFNAB_OFFSET UNITYSDK_OFFSET(0x174C5150)
+#define CHJLJHKGOFN_ALNJECFNNAP_CEPAOHNPAPC_OFFSET UNITYSDK_OFFSET(0x174C5970)
+#define CHJLJHKGOFN_ALNJECFNNAP_DOFPGGDNPOD_OFFSET UNITYSDK_OFFSET(0x174C5B70)
+#define CHJLJHKGOFN_ALNJECFNNAP_EIBPCNHKOGD_OFFSET UNITYSDK_OFFSET(0x174C5250)
+#define CHJLJHKGOFN_ALNJECFNNAP_HMNDDJNDAKL_OFFSET UNITYSDK_OFFSET(0x174C4F10)
+#define CHJLJHKGOFN_ALNJECFNNAP_ILKCFEAMAOJ_OFFSET UNITYSDK_OFFSET(0x174C5710)
+#define CHJLJHKGOFN_ALNJECFNNAP_JDOIDHPENCD_OFFSET UNITYSDK_OFFSET(0x174C5A70)
+#define CHJLJHKGOFN_ALNJECFNNAP_LCDBBMANCBM_OFFSET UNITYSDK_OFFSET(0x174C5380)
+#define CHJLJHKGOFN_ALNJECFNNAP_MDOHKIOLDIJ_OFFSET UNITYSDK_OFFSET(0x174C5870)
+#define CHJLJHKGOFN_ALNJECFNNAP_MNJMJPNGIBE_OFFSET UNITYSDK_OFFSET(0x174C5020)
+#define CHJLJHKGOFN_ALNJECFNNAP__CTOR_OFFSET UNITYSDK_OFFSET(0x174C4D70)
+
+inline static constexpr unsigned int CHJLJHKGOFN_ALNJECFNNAP_TypeDefinitionIndex = 83078;
+
+class CHJLJHKGOFN_ALNJECFNNAP : public ::System::Object
+{
+public:
+	::UIControllerExtensionData* JIIPLHGCLLA; // 0x10
+	::CHJLJHKGOFN* FNBOEMNMCMG; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean HMNDDJNDAKL()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_HMNDDJNDAKL_OFFSET))(this);
+	}
+
+	::System::String* MNJMJPNGIBE()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_MNJMJPNGIBE_OFFSET))(this);
+	}
+
+	::System::String* CAJDIGLFNAB()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_CAJDIGLFNAB_OFFSET))(this);
+	}
+
+	::System::String* EIBPCNHKOGD()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_EIBPCNHKOGD_OFFSET))(this);
+	}
+
+	::System::Boolean LCDBBMANCBM()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_LCDBBMANCBM_OFFSET))(this);
+	}
+
+	::System::Boolean BFBBAKNCHHG()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_BFBBAKNCHHG_OFFSET))(this);
+	}
+
+	::System::Boolean APJONNKOKME()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_APJONNKOKME_OFFSET))(this);
+	}
+
+	::UnityEngine::Color ILKCFEAMAOJ()
+	{
+		return ((::UnityEngine::Color(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_ILKCFEAMAOJ_OFFSET))(this);
+	}
+
+	::System::Void MDOHKIOLDIJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_MDOHKIOLDIJ_OFFSET))(this);
+	}
+
+	::System::String* CEPAOHNPAPC()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_CEPAOHNPAPC_OFFSET))(this);
+	}
+
+	::System::Boolean JDOIDHPENCD()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_JDOIDHPENCD_OFFSET))(this);
+	}
+
+	::Foundation::AssetPath DOFPGGDNPOD()
+	{
+		return ((::Foundation::AssetPath(*)(::PVOID))((::PBYTE)hIl2Cpp + CHJLJHKGOFN_ALNJECFNNAP_DOFPGGDNPOD_OFFSET))(this);
+	}
+};

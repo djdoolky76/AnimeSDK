@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectPoolOfT_1_ObjectHandler_1_TypeDefinitionIndex = 8608;
+	inline static constexpr unsigned int ObjectPoolOfT_1_ObjectHandler_1_TypeDefinitionIndex = 7881;
 
 	template <typename T>
 	struct alignas(8) ObjectPoolOfT_1_ObjectHandler_1

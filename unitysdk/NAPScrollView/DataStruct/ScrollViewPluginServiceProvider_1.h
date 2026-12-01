@@ -11,7 +11,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int ScrollViewPluginServiceProvider_1_TypeDefinitionIndex = 63805;
+	inline static constexpr unsigned int ScrollViewPluginServiceProvider_1_TypeDefinitionIndex = 94727;
 
 	template <typename T>
 	class ScrollViewPluginServiceProvider_1 : public ::System::Object

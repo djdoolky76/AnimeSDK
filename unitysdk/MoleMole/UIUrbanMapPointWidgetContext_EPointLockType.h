@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapPointWidgetContext_EPointLockType_TypeDefinitionIndex = 67849;
+	inline static constexpr unsigned int UIUrbanMapPointWidgetContext_EPointLockType_TypeDefinitionIndex = 65392;
 
 	enum class UIUrbanMapPointWidgetContext_EPointLockType : ::System::Int32
 	{
-		Hide = 1,
-		DisableClick = 2,
 		EnableClick = 0,
+		DisableClick = 2,
+		Hide = 1,
 	};
 }

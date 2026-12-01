@@ -5,9 +5,9 @@
 namespace MoleMole { class IVideoPlayer; }
 namespace System { template <typename T> class Action_1; }
 
-#define VIDEOSCREENPLAYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CB75120)
+#define VIDEOSCREENPLAYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x2152C090)
 
-inline static constexpr unsigned int VideoScreenPlayData_TypeDefinitionIndex = 62315;
+inline static constexpr unsigned int VideoScreenPlayData_TypeDefinitionIndex = 50004;
 
 class VideoScreenPlayData : public ::ScreenPlayData
 {

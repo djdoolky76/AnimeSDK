@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CANOPECPHCD;
+class JMKGGGJMFAE;
 
-#define MOLEMOLE_UIRABDEPOSITORYLIBRARYROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14CBF9D0)
+#define MOLEMOLE_UIRABDEPOSITORYLIBRARYROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15818260)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABDepositoryLibraryRowWidgetController_Context_TypeDefinitionIndex = 89696;
+	inline static constexpr unsigned int UIRABDepositoryLibraryRowWidgetController_Context_TypeDefinitionIndex = 72380;
 
 	class UIRABDepositoryLibraryRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CANOPECPHCD* FactorData; // 0x28
+		::JMKGGGJMFAE* FactorData; // 0x28
 
 		::System::Void _ctor()
 		{

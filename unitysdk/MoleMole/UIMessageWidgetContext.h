@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIMESSAGEWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x147D39A0)
+#define MOLEMOLE_UIMESSAGEWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x181EA320)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMessageWidgetContext_TypeDefinitionIndex = 76312;
+	inline static constexpr unsigned int UIMessageWidgetContext_TypeDefinitionIndex = 87985;
 
 	class UIMessageWidgetContext : public ::MoleMole::UIControllerContextBase
 	{

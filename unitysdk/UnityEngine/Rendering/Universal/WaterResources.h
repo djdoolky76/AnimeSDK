@@ -6,11 +6,11 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class Texture2D; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERRESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1D721C20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERRESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC0C170)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int WaterResources_TypeDefinitionIndex = 26918;
+	inline static constexpr unsigned int WaterResources_TypeDefinitionIndex = 27447;
 
 	class WaterResources : public ::UnityEngine::ScriptableObject
 	{

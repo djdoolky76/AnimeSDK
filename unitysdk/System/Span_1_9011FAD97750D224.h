@@ -6,7 +6,7 @@ namespace System { template <typename T> class Pinnable_1_21321BB165CABDFE; }
 
 namespace System
 {
-	inline static constexpr unsigned int Span_1_9011FAD97750D224_TypeDefinitionIndex = 6567;
+	inline static constexpr unsigned int Span_1_9011FAD97750D224_TypeDefinitionIndex = 6570;
 
 	template <typename T>
 	struct alignas(8) Span_1_9011FAD97750D224

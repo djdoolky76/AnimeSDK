@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LINQX__UseLINQDisposibleX_d__5_1_TypeDefinitionIndex = 8329;
+	inline static constexpr unsigned int LINQX__UseLINQDisposibleX_d__5_1_TypeDefinitionIndex = 8275;
 
 	template <typename T>
 	class LINQX__UseLINQDisposibleX_d__5_1 : public ::System::Object

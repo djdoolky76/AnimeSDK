@@ -4,7 +4,7 @@
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int ValueGetter_2_TypeDefinitionIndex = 7652;
+	inline static constexpr unsigned int ValueGetter_2_TypeDefinitionIndex = 7657;
 
 	template <typename T1, typename T2>
 	class ValueGetter_2 : public ::System::MulticastDelegate

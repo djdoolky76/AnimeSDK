@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGUIHACKERGAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1A781610)
+#define MOLEMOLE_CONFIGUIHACKERGAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEBB400)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIHackerGame_TypeDefinitionIndex = 42966;
+	inline static constexpr unsigned int ConfigUIHackerGame_TypeDefinitionIndex = 91068;
 
 	class ConfigUIHackerGame : public ::Foundation::MihoyoSerializedScriptableObject
 	{

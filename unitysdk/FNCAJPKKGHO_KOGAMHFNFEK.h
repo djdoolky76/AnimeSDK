@@ -1,0 +1,35 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class PBAJAFPPBLN;
+
+#define FNCAJPKKGHO_KOGAMHFNFEK_LNGEAACMLEP_OFFSET UNITYSDK_OFFSET(0x15CF0840)
+#define FNCAJPKKGHO_KOGAMHFNFEK__CTOR_OFFSET UNITYSDK_OFFSET(0x15CF06F0)
+
+inline static constexpr unsigned int FNCAJPKKGHO_KOGAMHFNFEK_TypeDefinitionIndex = 58024;
+
+class FNCAJPKKGHO_KOGAMHFNFEK : public ::System::Object
+{
+public:
+	::PBAJAFPPBLN* CCCKGEDPJMG; // 0x10
+	::PBAJAFPPBLN* ININFDFOFGC; // 0x18
+	::PBAJAFPPBLN* LPAJBNFPIGB; // 0x20
+	::PBAJAFPPBLN* JPDODDEKPJF; // 0x28
+	::PBAJAFPPBLN* CGDEDKCOECA; // 0x30
+	::PBAJAFPPBLN* EIHFDCJAGKP; // 0x38
+	::PBAJAFPPBLN* KPFHDJPEKCN; // 0x40
+	::PBAJAFPPBLN* KMHBOBEHFKB; // 0x48
+	::PBAJAFPPBLN* CJHJJCHHHLK; // 0x50
+	::PBAJAFPPBLN* JKBIGLGMMKP; // 0x58
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FNCAJPKKGHO_KOGAMHFNFEK__CTOR_OFFSET))(this);
+	}
+
+	::System::Void LNGEAACMLEP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FNCAJPKKGHO_KOGAMHFNFEK_LNGEAACMLEP_OFFSET))(this);
+	}
+};

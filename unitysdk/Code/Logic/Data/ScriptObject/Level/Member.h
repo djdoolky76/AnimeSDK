@@ -5,11 +5,11 @@
 
 namespace Code::Logic::Data::ScriptObject::Level { class MoveCoordinate; }
 
-#define CODE_LOGIC_DATA_SCRIPTOBJECT_LEVEL_MEMBER__CTOR_OFFSET UNITYSDK_OFFSET(0x19A25C30)
+#define CODE_LOGIC_DATA_SCRIPTOBJECT_LEVEL_MEMBER__CTOR_OFFSET UNITYSDK_OFFSET(0x1299B630)
 
 namespace Code::Logic::Data::ScriptObject::Level
 {
-	inline static constexpr unsigned int Member_TypeDefinitionIndex = 60311;
+	inline static constexpr unsigned int Member_TypeDefinitionIndex = 69459;
 
 	class Member : public ::System::Object
 	{

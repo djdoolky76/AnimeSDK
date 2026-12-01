@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTFINDTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xE10B5F0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTFINDTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0xE10B630)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTFINDTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xE10B640)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTFINDTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xE10B6A0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTFINDTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xFBFEB40)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTFINDTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0xFBFEB80)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTFINDTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xFBFEB90)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTFINDTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xFBFEBF0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_WaitingSlotFindTask___c_TypeDefinitionIndex = 45384;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_WaitingSlotFindTask___c_TypeDefinitionIndex = 54946;
 
 	class RegistrationInfo_ScriptStruct_WaitingSlotFindTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_WaitingSlotFindTask___c_TypeDefinitionIndex)->GetStaticField(0x42730);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_WaitingSlotFindTask___c_TypeDefinitionIndex)->GetStaticField(0x453F0);
 		}
 
 		static ::System::Void _cctor()

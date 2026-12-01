@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FOUNDATION_VIEWOBJECT_VIEWOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x10ED7940)
+#define FOUNDATION_VIEWOBJECT_VIEWOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C7E7870)
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObject_TypeDefinitionIndex = 45110;
+	inline static constexpr unsigned int ViewObject_TypeDefinitionIndex = 89819;
 
 	class ViewObject
 	{

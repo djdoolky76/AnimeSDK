@@ -6,7 +6,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PBDGenerateBonePositionResult_TypeDefinitionIndex = 18311;
+	inline static constexpr unsigned int PBDGenerateBonePositionResult_TypeDefinitionIndex = 18883;
 
 	struct alignas(8) PBDGenerateBonePositionResult
 	{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int NavMeshBuildDebugSettings_TypeDefinitionIndex = 27432;
+	inline static constexpr unsigned int NavMeshBuildDebugSettings_TypeDefinitionIndex = 28326;
 
 	struct alignas(4) NavMeshBuildDebugSettings
 	{

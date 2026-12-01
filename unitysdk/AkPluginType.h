@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkPluginType_TypeDefinitionIndex = 33185;
+inline static constexpr unsigned int AkPluginType_TypeDefinitionIndex = 34093;
 
 enum class AkPluginType : ::System::Int32
 {

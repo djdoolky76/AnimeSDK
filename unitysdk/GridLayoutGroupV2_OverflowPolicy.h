@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GridLayoutGroupV2_OverflowPolicy_TypeDefinitionIndex = 49542;
+inline static constexpr unsigned int GridLayoutGroupV2_OverflowPolicy_TypeDefinitionIndex = 40766;
 
 enum class GridLayoutGroupV2_OverflowPolicy : ::System::Int32
 {

@@ -3,7 +3,7 @@
 
 namespace DG::Tweening::Core
 {
-	inline static constexpr unsigned int TweenManager_CapacityIncreaseMode_TypeDefinitionIndex = 28036;
+	inline static constexpr unsigned int TweenManager_CapacityIncreaseMode_TypeDefinitionIndex = 28932;
 
 	enum class TweenManager_CapacityIncreaseMode : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int ENpcPerfromType_TypeDefinitionIndex = 13685;
+	inline static constexpr unsigned int ENpcPerfromType_TypeDefinitionIndex = 16741;
 
 	enum class ENpcPerfromType : ::System::Int16
 	{
-		Chat = 1,
 		Log = 2,
+		Chat = 1,
 	};
 }

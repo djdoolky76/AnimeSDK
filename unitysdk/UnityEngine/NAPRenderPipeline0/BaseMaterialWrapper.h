@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Material; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_BASEMATERIALWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED9B210)
+#define UNITYENGINE_NAPRENDERPIPELINE0_BASEMATERIALWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x203EB350)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int BaseMaterialWrapper_TypeDefinitionIndex = 6008;
+	inline static constexpr unsigned int BaseMaterialWrapper_TypeDefinitionIndex = 6011;
 
 	class BaseMaterialWrapper : public ::System::Object
 	{

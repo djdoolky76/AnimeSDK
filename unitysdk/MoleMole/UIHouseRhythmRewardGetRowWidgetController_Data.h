@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class ODLBEJANMEG;
+class PGDCEPOGNID;
 
-#define MOLEMOLE_UIHOUSERHYTHMREWARDGETROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x196C9320)
+#define MOLEMOLE_UIHOUSERHYTHMREWARDGETROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19992010)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHouseRhythmRewardGetRowWidgetController_Data_TypeDefinitionIndex = 51079;
+	inline static constexpr unsigned int UIHouseRhythmRewardGetRowWidgetController_Data_TypeDefinitionIndex = 55465;
 
 	class UIHouseRhythmRewardGetRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::ODLBEJANMEG* AccessData; // 0x10
+		::PGDCEPOGNID* AccessData; // 0x10
 
 		::System::Void _ctor()
 		{

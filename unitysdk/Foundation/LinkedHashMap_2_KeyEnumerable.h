@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class LinkedList_
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LinkedHashMap_2_KeyEnumerable_TypeDefinitionIndex = 8240;
+	inline static constexpr unsigned int LinkedHashMap_2_KeyEnumerable_TypeDefinitionIndex = 8204;
 
 	template <typename T1, typename T2>
 	struct alignas(8) LinkedHashMap_2_KeyEnumerable

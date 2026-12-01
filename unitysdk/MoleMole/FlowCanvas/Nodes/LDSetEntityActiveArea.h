@@ -9,20 +9,20 @@ namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETENTITYACTIVEAREA_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x180DFEA0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETENTITYACTIVEAREA_START_OFFSET UNITYSDK_OFFSET(0x180DFFB0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETENTITYACTIVEAREA__CTOR_OFFSET UNITYSDK_OFFSET(0x180E05F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETENTITYACTIVEAREA_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1BCE50D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETENTITYACTIVEAREA_START_OFFSET UNITYSDK_OFFSET(0x1BCE51E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETENTITYACTIVEAREA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCE5820)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSetEntityActiveArea_TypeDefinitionIndex = 59730;
+	inline static constexpr unsigned int LDSetEntityActiveArea_TypeDefinitionIndex = 67414;
 
 	class LDSetEntityActiveArea : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::MoleMole::EntityHandle>* handleInput; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::System::String*>*>* areaIDInput; // 0xB0
-		::FlowCanvas::FlowOutput* flowOut; // 0xB8
+		::FlowCanvas::FlowOutput* flowOut; // 0xA8
+		::FlowCanvas::ValueInput_1<::MoleMole::EntityHandle>* handleInput; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::System::String*>*>* areaIDInput; // 0xB8
 
 		::System::Void _ctor()
 		{

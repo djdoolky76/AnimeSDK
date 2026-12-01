@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_EFFECTFORUISCALE_GETDURATION_OFFSET UNITYSDK_OFFSET(0x1B8C6BD0)
-#define MOLEMOLE_EFFECTFORUISCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8C6C20)
+#define MOLEMOLE_EFFECTFORUISCALE_GETDURATION_OFFSET UNITYSDK_OFFSET(0x1D200540)
+#define MOLEMOLE_EFFECTFORUISCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D200590)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EffectForUIScale_TypeDefinitionIndex = 64929;
+	inline static constexpr unsigned int EffectForUIScale_TypeDefinitionIndex = 47384;
 
 	class EffectForUIScale : public ::UnityEngine::MonoBehaviour
 	{

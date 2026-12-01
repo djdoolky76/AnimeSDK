@@ -5,9 +5,9 @@
 class NPCEmotionClipConfig;
 class NPCEmotionEffectConfig;
 
-#define NPCEMOTIONCONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0xE129130)
+#define NPCEMOTIONCONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0xFC1CD40)
 
-inline static constexpr unsigned int NPCEmotionConfigSO_TypeDefinitionIndex = 92545;
+inline static constexpr unsigned int NPCEmotionConfigSO_TypeDefinitionIndex = 94298;
 
 class NPCEmotionConfigSO : public ::UnityEngine::ScriptableObject
 {

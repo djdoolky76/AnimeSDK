@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class KOGFHPBHJLL;
+class MMBBJPKNCOJ;
+
+#define BLJPHJFPDLC_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x18348330)
+#define BLJPHJFPDLC_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x18347D10)
+#define BLJPHJFPDLC__CTOR_OFFSET UNITYSDK_OFFSET(0x18347D00)
+
+inline static constexpr unsigned int BLJPHJFPDLC_TypeDefinitionIndex = 45145;
+
+class BLJPHJFPDLC
+{
+public:
+	::System::Void _ctor(::KOGFHPBHJLL* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KOGFHPBHJLL*))((::PBYTE)hIl2Cpp + BLJPHJFPDLC__CTOR_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + BLJPHJFPDLC_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + BLJPHJFPDLC_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

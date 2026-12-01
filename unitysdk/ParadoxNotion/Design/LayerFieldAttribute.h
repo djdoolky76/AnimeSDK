@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ParadoxNotion/Design/DrawerAttribute.h"
 
-#define PARADOXNOTION_DESIGN_LAYERFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5EAB30)
+#define PARADOXNOTION_DESIGN_LAYERFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9F500)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int LayerFieldAttribute_TypeDefinitionIndex = 29739;
+	inline static constexpr unsigned int LayerFieldAttribute_TypeDefinitionIndex = 30494;
 
 	class LayerFieldAttribute : public ::ParadoxNotion::Design::DrawerAttribute
 	{

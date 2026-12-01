@@ -5,7 +5,7 @@
 namespace System::Collections { class ArrayList; }
 namespace System::Xml { class XmlQualifiedName; }
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMASUBSTITUTIONGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1E5CEF30)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMASUBSTITUTIONGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC62C10)
 
 namespace System::Xml::Schema
 {

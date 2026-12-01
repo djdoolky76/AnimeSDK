@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BGKBACMKBCL;
+class DCHIIEKEPDG;
 namespace MoleMole { class UIGroceryActivityPageController; }
 
-#define MOLEMOLE_UIGROCERYACTIVITYPAGECONTROLLER___C__DISPLAYCLASS31_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18C59850)
-#define MOLEMOLE_UIGROCERYACTIVITYPAGECONTROLLER___C__DISPLAYCLASS31_0__ONCLICKSUBMITBTN_B__0_OFFSET UNITYSDK_OFFSET(0x18C59860)
+#define MOLEMOLE_UIGROCERYACTIVITYPAGECONTROLLER___C__DISPLAYCLASS31_0__CTOR_OFFSET UNITYSDK_OFFSET(0x185696C0)
+#define MOLEMOLE_UIGROCERYACTIVITYPAGECONTROLLER___C__DISPLAYCLASS31_0__ONCLICKSUBMITBTN_B__0_OFFSET UNITYSDK_OFFSET(0x185696D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGroceryActivityPageController___c__DisplayClass31_0_TypeDefinitionIndex = 51759;
+	inline static constexpr unsigned int UIGroceryActivityPageController___c__DisplayClass31_0_TypeDefinitionIndex = 59502;
 
 	class UIGroceryActivityPageController___c__DisplayClass31_0 : public ::System::Object
 	{
 	public:
-		::BGKBACMKBCL* nowExchangeContent; // 0x10
+		::DCHIIEKEPDG* nowExchangeContent; // 0x10
 		::MoleMole::UIGroceryActivityPageController* __4__this; // 0x18
 
 		::System::Void _ctor()

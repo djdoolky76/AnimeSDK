@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/EAIMICMGPKM.h"
+
+#define JNCOHMIFLBF_LMKIPCOOOEI_EAADNCHNEPB_OFFSET UNITYSDK_OFFSET(0x1C92CDD0)
+#define JNCOHMIFLBF_LMKIPCOOOEI_LGJPEDAJFGN_1_OFFSET UNITYSDK_OFFSET(0x1C92CB70)
+#define JNCOHMIFLBF_LMKIPCOOOEI_LGJPEDAJFGN_2_OFFSET UNITYSDK_OFFSET(0x1C92CD70)
+#define JNCOHMIFLBF_LMKIPCOOOEI_LGJPEDAJFGN_OFFSET UNITYSDK_OFFSET(0x1C92CC30)
+#define JNCOHMIFLBF_LMKIPCOOOEI_OHFKNAEDKHG_OFFSET UNITYSDK_OFFSET(0x1C92C990)
+#define JNCOHMIFLBF_LMKIPCOOOEI__CTOR_OFFSET UNITYSDK_OFFSET(0x88F530)
+
+inline static constexpr unsigned int JNCOHMIFLBF_LMKIPCOOOEI_TypeDefinitionIndex = 44700;
+
+struct alignas(4) JNCOHMIFLBF_LMKIPCOOOEI
+{
+	::UnityEngine::Vector2 KOPMCDDPBEM; // 0x10
+	::UnityEngine::Vector2 HHDGGNCIHBA; // 0x18
+	::UnityEngine::Vector3 KJCACKGPKJB; // 0x20
+	::System::Single JDLBFFDANLE; // 0x2C
+
+	::System::Void _ctor(::UnityEngine::Vector2 HPMKCCHNIMA, ::UnityEngine::Vector2 KOLCCAEPMLA, ::UnityEngine::Vector3 NHMAGAIEOOO, ::System::Single KMDGLOELNBA)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + JNCOHMIFLBF_LMKIPCOOOEI__CTOR_OFFSET))(this, HPMKCCHNIMA, KOLCCAEPMLA, NHMAGAIEOOO, KMDGLOELNBA);
+	}
+
+	/*
+	static ::System::Boolean OHFKNAEDKHG(::EAIMICMGPKM& BNCDDAGHDLB, ::JNCOHMIFLBF_LMKIPCOOOEI& EODBFBCGLEH)
+	{
+		return ((::System::Boolean(*)(::EAIMICMGPKM&, ::JNCOHMIFLBF_LMKIPCOOOEI&))((::PBYTE)hIl2Cpp + JNCOHMIFLBF_LMKIPCOOOEI_OHFKNAEDKHG_OFFSET))(BNCDDAGHDLB, EODBFBCGLEH);
+	}
+	*/
+
+	static ::System::Boolean LGJPEDAJFGN(::UnityEngine::Vector3 HNKPIJBBEMN)
+	{
+		return ((::System::Boolean(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + JNCOHMIFLBF_LMKIPCOOOEI_LGJPEDAJFGN_OFFSET))(HNKPIJBBEMN);
+	}
+
+	static ::System::Boolean LGJPEDAJFGN_1(::UnityEngine::Vector2 HNKPIJBBEMN)
+	{
+		return ((::System::Boolean(*)(::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + JNCOHMIFLBF_LMKIPCOOOEI_LGJPEDAJFGN_1_OFFSET))(HNKPIJBBEMN);
+	}
+
+	static ::System::Boolean LGJPEDAJFGN_2(::System::Single HNKPIJBBEMN)
+	{
+		return ((::System::Boolean(*)(::System::Single))((::PBYTE)hIl2Cpp + JNCOHMIFLBF_LMKIPCOOOEI_LGJPEDAJFGN_2_OFFSET))(HNKPIJBBEMN);
+	}
+
+	/*
+	static ::JNCOHMIFLBF_LMKIPCOOOEI EAADNCHNEPB(::JNCOHMIFLBF_LMKIPCOOOEI& KNIJMGMHKNA, ::JNCOHMIFLBF_LMKIPCOOOEI& GPMPDIGCOMM, ::System::Single MKGFMOECJJN)
+	{
+		return ((::JNCOHMIFLBF_LMKIPCOOOEI(*)(::JNCOHMIFLBF_LMKIPCOOOEI&, ::JNCOHMIFLBF_LMKIPCOOOEI&, ::System::Single))((::PBYTE)hIl2Cpp + JNCOHMIFLBF_LMKIPCOOOEI_EAADNCHNEPB_OFFSET))(KNIJMGMHKNA, GPMPDIGCOMM, MKGFMOECJJN);
+	}
+	*/
+};

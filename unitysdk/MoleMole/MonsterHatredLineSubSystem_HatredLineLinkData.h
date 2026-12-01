@@ -4,31 +4,30 @@
 #include "unitysdk/MoleMole/MonsterHatredLineSubSystem_HatredLineState.h"
 #include "unitysdk/System/Object.h"
 
-class CAPAFILOMGC;
-class GEIHCPAOKKK;
+class MKPBONFLAJL;
+class NPMDJLIFFLE;
 class ScreenSpaceSplineRenderer;
 namespace System { class String; }
 
-#define MOLEMOLE_MONSTERHATREDLINESUBSYSTEM_HATREDLINELINKDATA_CLEAR_OFFSET UNITYSDK_OFFSET(0x13F09170)
-#define MOLEMOLE_MONSTERHATREDLINESUBSYSTEM_HATREDLINELINKDATA_LINKTOWTARGET_OFFSET UNITYSDK_OFFSET(0x13F08BB0)
-#define MOLEMOLE_MONSTERHATREDLINESUBSYSTEM_HATREDLINELINKDATA_UNLINK_OFFSET UNITYSDK_OFFSET(0x13F08FD0)
-#define MOLEMOLE_MONSTERHATREDLINESUBSYSTEM_HATREDLINELINKDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13F09220)
+#define MOLEMOLE_MONSTERHATREDLINESUBSYSTEM_HATREDLINELINKDATA_CLEAR_OFFSET UNITYSDK_OFFSET(0x1531E700)
+#define MOLEMOLE_MONSTERHATREDLINESUBSYSTEM_HATREDLINELINKDATA_LINKTOWTARGET_OFFSET UNITYSDK_OFFSET(0x1531E180)
+#define MOLEMOLE_MONSTERHATREDLINESUBSYSTEM_HATREDLINELINKDATA_UNLINK_OFFSET UNITYSDK_OFFSET(0x1531E560)
+#define MOLEMOLE_MONSTERHATREDLINESUBSYSTEM_HATREDLINELINKDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1531E7B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonsterHatredLineSubSystem_HatredLineLinkData_TypeDefinitionIndex = 57916;
+	inline static constexpr unsigned int MonsterHatredLineSubSystem_HatredLineLinkData_TypeDefinitionIndex = 69078;
 
 	class MonsterHatredLineSubSystem_HatredLineLinkData : public ::System::Object
 	{
 	public:
-		::ScreenSpaceSplineRenderer* linkedSplineRenderer; // 0x10
-		::MoleMole::EntityHandle SourceEntity; // 0x18
-		::MoleMole::EntityHandle TargetEntity; // 0x28
-		::GEIHCPAOKKK* sourceCharacterModelComponent; // 0x38
-		::CAPAFILOMGC* attackTargetComponent; // 0x40
-		::System::Boolean assetLoaded; // 0x48
-		::System::Byte _padding0[0x3];
-		::MoleMole::MonsterHatredLineSubSystem_HatredLineState currentHatredLineState; // 0x4C
+		::MoleMole::EntityHandle SourceEntity; // 0x10
+		::MoleMole::EntityHandle TargetEntity; // 0x20
+		::ScreenSpaceSplineRenderer* linkedSplineRenderer; // 0x30
+		::NPMDJLIFFLE* sourceCharacterModelComponent; // 0x38
+		::MKPBONFLAJL* attackTargetComponent; // 0x40
+		::MoleMole::MonsterHatredLineSubSystem_HatredLineState currentHatredLineState; // 0x48
+		::System::Boolean assetLoaded; // 0x4C
 
 		::System::Void _ctor()
 		{

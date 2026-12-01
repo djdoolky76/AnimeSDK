@@ -7,11 +7,11 @@
 namespace MoleMole::Config { class BuffAttackProperty; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_BUFFVARIANTELEMENTATTACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1922F210)
+#define MOLEMOLE_CONFIG_BUFFVARIANTELEMENTATTACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC14380)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int BuffVariantElementAttack_TypeDefinitionIndex = 76466;
+	inline static constexpr unsigned int BuffVariantElementAttack_TypeDefinitionIndex = 71998;
 
 	class BuffVariantElementAttack : public ::System::Object
 	{

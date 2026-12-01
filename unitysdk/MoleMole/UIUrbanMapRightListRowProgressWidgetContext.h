@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIURBANMAPRIGHTLISTROWPROGRESSWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x11366660)
+#define MOLEMOLE_UIURBANMAPRIGHTLISTROWPROGRESSWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13F8F0E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapRightListRowProgressWidgetContext_TypeDefinitionIndex = 48906;
+	inline static constexpr unsigned int UIUrbanMapRightListRowProgressWidgetContext_TypeDefinitionIndex = 63972;
 
 	class UIUrbanMapRightListRowProgressWidgetContext : public ::MoleMole::UIControllerContextBase
 	{

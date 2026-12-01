@@ -3,15 +3,15 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int MonsterFunctionType_TypeDefinitionIndex = 86043;
+	inline static constexpr unsigned int MonsterFunctionType_TypeDefinitionIndex = 73797;
 
 	enum class MonsterFunctionType : ::System::Int32
 	{
-		NPC = 3,
 		Other = 0,
-		Trap = 5,
 		Monster = 1,
-		Destruction = 2,
 		Summoned = 4,
+		Trap = 5,
+		NPC = 3,
+		Destruction = 2,
 	};
 }

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISUMMERTIDETREASUREMAINPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C9C870)
+#define MOLEMOLE_UISUMMERTIDETREASUREMAINPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FEF030)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureMainPageContext_TypeDefinitionIndex = 77451;
+	inline static constexpr unsigned int UISummerTideTreasureMainPageContext_TypeDefinitionIndex = 45836;
 
 	class UISummerTideTreasureMainPageContext : public ::MoleMole::UIControllerContextBase
 	{

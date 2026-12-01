@@ -5,10 +5,10 @@
 
 namespace UnityEngine { class Renderer; }
 
-#define NPCAVATARUTILS___C__DISPLAYCLASS41_0__CTOR_OFFSET UNITYSDK_OFFSET(0xE5A4170)
-#define NPCAVATARUTILS___C__DISPLAYCLASS41_0__OVERRIDEPARTRENDERERMATERIAL_B__0_OFFSET UNITYSDK_OFFSET(0xE5A4180)
+#define NPCAVATARUTILS___C__DISPLAYCLASS41_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11F0B910)
+#define NPCAVATARUTILS___C__DISPLAYCLASS41_0__OVERRIDEPARTRENDERERMATERIAL_B__0_OFFSET UNITYSDK_OFFSET(0x11F0B920)
 
-inline static constexpr unsigned int NPCAvatarUtils___c__DisplayClass41_0_TypeDefinitionIndex = 47755;
+inline static constexpr unsigned int NPCAvatarUtils___c__DisplayClass41_0_TypeDefinitionIndex = 96384;
 
 class NPCAvatarUtils___c__DisplayClass41_0 : public ::System::Object
 {

@@ -4,11 +4,11 @@
 
 namespace System::Data { class DataRow; }
 
-#define SYSTEM_DATA_DATATABLENEWROWEVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5A3330)
+#define SYSTEM_DATA_DATATABLENEWROWEVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x20C8D830)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int DataTableNewRowEventArgs_TypeDefinitionIndex = 37273;
+	inline static constexpr unsigned int DataTableNewRowEventArgs_TypeDefinitionIndex = 38191;
 
 	class DataTableNewRowEventArgs : public ::System::EventArgs
 	{

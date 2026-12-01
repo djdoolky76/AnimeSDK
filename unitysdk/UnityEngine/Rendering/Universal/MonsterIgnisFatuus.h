@@ -10,11 +10,11 @@ namespace UnityEngine::NAPRenderPipeline0 { class TextureParameter; }
 namespace UnityEngine::NAPRenderPipeline0 { class Vector2Parameter; }
 namespace UnityEngine::Rendering::Universal { class BlendModesParameter; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_MONSTERIGNISFATUUS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA50050)
+#define UNITYENGINE_RENDERING_UNIVERSAL_MONSTERIGNISFATUUS__CTOR_OFFSET UNITYSDK_OFFSET(0x20026060)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int MonsterIgnisFatuus_TypeDefinitionIndex = 26802;
+	inline static constexpr unsigned int MonsterIgnisFatuus_TypeDefinitionIndex = 27038;
 
 	class MonsterIgnisFatuus : public ::UnityEngine::NAPRenderPipeline0::VolumeComponent
 	{

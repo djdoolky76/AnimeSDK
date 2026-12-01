@@ -4,7 +4,7 @@
 
 namespace ParadoxNotion::Serialization
 {
-	inline static constexpr unsigned int fsRecoveryProcessor_2_TypeDefinitionIndex = 30073;
+	inline static constexpr unsigned int fsRecoveryProcessor_2_TypeDefinitionIndex = 30938;
 
 	template <typename T1, typename T2>
 	class fsRecoveryProcessor_2 : public ::ParadoxNotion::Serialization::FullSerializer::fsObjectProcessor

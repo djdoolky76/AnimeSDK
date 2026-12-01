@@ -7,43 +7,43 @@ namespace System { class String; }
 namespace System::Collections { class IEnumerator; }
 namespace UnityEngine::Events { template <typename T> class UnityAction_1; }
 
-#define RICHTAP_COMMON_HAPTICDATAMODEL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1F61B9F0)
-#define RICHTAP_COMMON_HAPTICDATAMODEL_NOTIFYPLAYCOMPLETE_OFFSET UNITYSDK_OFFSET(0x1F61C0B0)
-#define RICHTAP_COMMON_HAPTICDATAMODEL_PLAYCOROUTINE_OFFSET UNITYSDK_OFFSET(0x1F61BEE0)
-#define RICHTAP_COMMON_HAPTICDATAMODEL_RELEASECOROUTINE_OFFSET UNITYSDK_OFFSET(0x1F61BA20)
-#define RICHTAP_COMMON_HAPTICDATAMODEL_STARTREALPLAY_OFFSET UNITYSDK_OFFSET(0x1F61AED0)
-#define RICHTAP_COMMON_HAPTICDATAMODEL_STARTVIRTUALPLAY_OFFSET UNITYSDK_OFFSET(0x1F61BCB0)
-#define RICHTAP_COMMON_HAPTICDATAMODEL_STOPREALPLAY_OFFSET UNITYSDK_OFFSET(0x1F61AC10)
-#define RICHTAP_COMMON_HAPTICDATAMODEL_STOPVIRTUALPLAY_OFFSET UNITYSDK_OFFSET(0x1F61B760)
-#define RICHTAP_COMMON_HAPTICDATAMODEL_UPDATELOOPPARAMS_OFFSET UNITYSDK_OFFSET(0x1F61C2F0)
-#define RICHTAP_COMMON_HAPTICDATAMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F61C300)
+#define RICHTAP_COMMON_HAPTICDATAMODEL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x20D20860)
+#define RICHTAP_COMMON_HAPTICDATAMODEL_NOTIFYPLAYCOMPLETE_OFFSET UNITYSDK_OFFSET(0x20D20F20)
+#define RICHTAP_COMMON_HAPTICDATAMODEL_PLAYCOROUTINE_OFFSET UNITYSDK_OFFSET(0x20D20D50)
+#define RICHTAP_COMMON_HAPTICDATAMODEL_RELEASECOROUTINE_OFFSET UNITYSDK_OFFSET(0x20D20890)
+#define RICHTAP_COMMON_HAPTICDATAMODEL_STARTREALPLAY_OFFSET UNITYSDK_OFFSET(0x20D1FD40)
+#define RICHTAP_COMMON_HAPTICDATAMODEL_STARTVIRTUALPLAY_OFFSET UNITYSDK_OFFSET(0x20D20B20)
+#define RICHTAP_COMMON_HAPTICDATAMODEL_STOPREALPLAY_OFFSET UNITYSDK_OFFSET(0x20D1FA80)
+#define RICHTAP_COMMON_HAPTICDATAMODEL_STOPVIRTUALPLAY_OFFSET UNITYSDK_OFFSET(0x20D205D0)
+#define RICHTAP_COMMON_HAPTICDATAMODEL_UPDATELOOPPARAMS_OFFSET UNITYSDK_OFFSET(0x20D21160)
+#define RICHTAP_COMMON_HAPTICDATAMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x20D21170)
 
 namespace RichTap::Common
 {
-	inline static constexpr unsigned int HapticDataModel_TypeDefinitionIndex = 36764;
+	inline static constexpr unsigned int HapticDataModel_TypeDefinitionIndex = 37682;
 
 	class HapticDataModel : public ::System::Object
 	{
 	public:
-		::UnityEngine::Events::UnityAction_1<::System::Boolean>* VirtualPlayCompleted; // 0x10
-		::UnityEngine::Events::UnityAction_1<::System::Boolean>* RealPlayCompleted; // 0x18
+		::System::String* heData; // 0x10
+		::UnityEngine::Events::UnityAction_1<::System::Boolean>* VirtualPlayCompleted; // 0x18
 		::System::String* identifier; // 0x20
-		::System::String* heData; // 0x28
-		::System::String* uuid; // 0x30
-		::System::String* name; // 0x38
-		::System::Int32 playId; // 0x40
-		::System::Int32 amplitude; // 0x44
-		::System::Int32 currentLoopNum; // 0x48
-		::System::Int32 frequency; // 0x4C
-		::System::Int32 loop; // 0x50
-		::System::Int32 startOffset; // 0x54
-		::System::Int32 interval; // 0x58
-		::System::Int32 prebakeId; // 0x5C
-		::System::Int32 priority; // 0x60
-		::System::Int32 duration; // 0x64
-		::System::Int64 startTime; // 0x68
-		::System::Int32 insertionIndex; // 0x70
-		::RichTap::Types::FXPlayType type; // 0x74
+		::System::String* uuid; // 0x28
+		::System::String* name; // 0x30
+		::UnityEngine::Events::UnityAction_1<::System::Boolean>* RealPlayCompleted; // 0x38
+		::System::Int32 insertionIndex; // 0x40
+		::System::Int32 priority; // 0x44
+		::System::Int32 duration; // 0x48
+		::System::Int32 amplitude; // 0x4C
+		::System::Int32 currentLoopNum; // 0x50
+		::System::Int32 prebakeId; // 0x54
+		::System::Int64 startTime; // 0x58
+		::System::Int32 startOffset; // 0x60
+		::RichTap::Types::FXPlayType type; // 0x64
+		::System::Int32 playId; // 0x68
+		::System::Int32 interval; // 0x6C
+		::System::Int32 frequency; // 0x70
+		::System::Int32 loop; // 0x74
 
 		::System::Void _ctor()
 		{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/EventSystems/UIBehaviour.h"
 
-#define UNITYENGINE_UI_EXTENSION_UITEXTPLUGINBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A81F950)
+#define UNITYENGINE_UI_EXTENSION_UITEXTPLUGINBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x20D15020)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITextPluginBase_TypeDefinitionIndex = 77668;
+	inline static constexpr unsigned int UITextPluginBase_TypeDefinitionIndex = 81458;
 
 	class UITextPluginBase : public ::UnityEngine::EventSystems::UIBehaviour
 	{

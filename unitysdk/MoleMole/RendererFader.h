@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_RENDERERFADER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14BC0790)
-#define MOLEMOLE_RENDERERFADER__CTOR_OFFSET UNITYSDK_OFFSET(0x14BC07F0)
+#define MOLEMOLE_RENDERERFADER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x18D20590)
+#define MOLEMOLE_RENDERERFADER__CTOR_OFFSET UNITYSDK_OFFSET(0x18D205F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RendererFader_TypeDefinitionIndex = 43373;
+	inline static constexpr unsigned int RendererFader_TypeDefinitionIndex = 95719;
 
 	class RendererFader : public ::System::Object
 	{

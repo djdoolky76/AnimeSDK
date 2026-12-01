@@ -4,24 +4,24 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_UNITASK_WHENANYPROMISE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20030D70)
-#define CYSHARP_THREADING_TASKS_UNITASK_WHENANYPROMISE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20030DB0)
-#define CYSHARP_THREADING_TASKS_UNITASK_WHENANYPROMISE___C___CTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x20030DC0)
+#define CYSHARP_THREADING_TASKS_UNITASK_WHENANYPROMISE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x217AD310)
+#define CYSHARP_THREADING_TASKS_UNITASK_WHENANYPROMISE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x217AD350)
+#define CYSHARP_THREADING_TASKS_UNITASK_WHENANYPROMISE___C___CTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x217AD360)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_WhenAnyPromise___c_TypeDefinitionIndex = 31328;
+	inline static constexpr unsigned int UniTask_WhenAnyPromise___c_TypeDefinitionIndex = 32237;
 
 	class UniTask_WhenAnyPromise___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UniTask_WhenAnyPromise___c_TypeDefinitionIndex)->GetStaticField(0x280E0);
-		}
 		static ::System::Action_1<::System::Object*>** StaticGet___9__2_0()
 		{
-			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UniTask_WhenAnyPromise___c_TypeDefinitionIndex)->GetStaticField(0x280E8);
+			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UniTask_WhenAnyPromise___c_TypeDefinitionIndex)->GetStaticField(0x294D0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UniTask_WhenAnyPromise___c_TypeDefinitionIndex)->GetStaticField(0x294D8);
 		}
 
 		static ::System::Void _cctor()

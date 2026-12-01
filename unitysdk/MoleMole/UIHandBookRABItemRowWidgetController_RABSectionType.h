@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookRABItemRowWidgetController_RABSectionType_TypeDefinitionIndex = 60896;
+	inline static constexpr unsigned int UIHandBookRABItemRowWidgetController_RABSectionType_TypeDefinitionIndex = 76604;
 
 	enum class UIHandBookRABItemRowWidgetController_RABSectionType : ::System::Int32
 	{
-		Tower = 1,
 		TrainingLevel = 0,
+		Tower = 1,
 		BossChallenge = 2,
 	};
 }

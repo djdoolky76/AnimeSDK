@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/LMLIAOFOAOP.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
-#include "unitysdk/OPPKNDHKKHN.h"
 
-class BPHGNMNLLHF;
+class OMAEGAOCBAK;
 
-#define MOLEMOLE_UIROLESKILLLEVELUPPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x188935D0)
+#define MOLEMOLE_UIROLESKILLLEVELUPPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA47090)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleSkillLevelUpPopContext_TypeDefinitionIndex = 47809;
+	inline static constexpr unsigned int UIRoleSkillLevelUpPopContext_TypeDefinitionIndex = 59084;
 
 	class UIRoleSkillLevelUpPopContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BPHGNMNLLHF* avatar; // 0x28
-		::OPPKNDHKKHN skill; // 0x30
+		::OMAEGAOCBAK* avatar; // 0x28
+		::LMLIAOFOAOP skill; // 0x30
 
 		::System::Void _ctor()
 		{

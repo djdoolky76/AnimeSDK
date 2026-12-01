@@ -6,9 +6,9 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-#include "unitysdk/MBGJEDODLED.h"
+#include "unitysdk/ADLNJOHIOGD.h"
 
-class CIFCJFHMGBB;
+class IMFDMNPCEPF;
 namespace MoleMole::Battle { class Entity; }
 namespace MoleMole::Vehicle { class VehicleCollider; }
 namespace MoleMole::Vehicle { class VehicleConfig; }
@@ -18,30 +18,30 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class Rigidbody; }
 
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_BBOMJDBNHIC_OFFSET UNITYSDK_OFFSET(0x13C10B90)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_CGPIBDBDKCB_OFFSET UNITYSDK_OFFSET(0x13C11C00)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_ENTERVOLUME_OFFSET UNITYSDK_OFFSET(0x13C11F10)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_EXCLUDESOUNDOBJECT_OFFSET UNITYSDK_OFFSET(0x13C12050)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_EXITVOLUME_OFFSET UNITYSDK_OFFSET(0x13C11FC0)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_GETHITCOUNT_OFFSET UNITYSDK_OFFSET(0x13C10AC0)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_GET_HITCOUNT_OFFSET UNITYSDK_OFFSET(0x13C10A60)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_GET_PREVIEW_OFFSET UNITYSDK_OFFSET(0x13C10830)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_GET_VEHICLEUNIT_OFFSET UNITYSDK_OFFSET(0x13C10B20)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_INITENTITY_OFFSET UNITYSDK_OFFSET(0x13C117F0)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x13C11530)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_NDOHLBDCEIF_OFFSET UNITYSDK_OFFSET(0x13C109B0)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_ONTIMESCALECHANGED_OFFSET UNITYSDK_OFFSET(0x13C122A0)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x13C117A0)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_OVERRIDEMAXSPEED_OFFSET UNITYSDK_OFFSET(0x13C12110)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_STARTRUN_OFFSET UNITYSDK_OFFSET(0x13C11E10)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_START_OFFSET UNITYSDK_OFFSET(0x13C10B30)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_TRYGETVEHICLECOMPONENT_OFFSET UNITYSDK_OFFSET(0x13C12560)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO_UPDATE_OFFSET UNITYSDK_OFFSET(0x13C10D60)
-#define MOLEMOLE_VEHICLE_VEHICLEMONO__CTOR_OFFSET UNITYSDK_OFFSET(0x13C12660)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_ENTERVOLUME_OFFSET UNITYSDK_OFFSET(0x16DDA080)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_EXCLUDESOUNDOBJECT_OFFSET UNITYSDK_OFFSET(0x16DDA1C0)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_EXITVOLUME_OFFSET UNITYSDK_OFFSET(0x16DDA130)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_GETHITCOUNT_OFFSET UNITYSDK_OFFSET(0x16DD8B10)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_GET_HITCOUNT_OFFSET UNITYSDK_OFFSET(0x16DD8AB0)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_GET_PREVIEW_OFFSET UNITYSDK_OFFSET(0x16DD8880)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_GET_VEHICLEUNIT_OFFSET UNITYSDK_OFFSET(0x16DD8B70)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_INITENTITY_OFFSET UNITYSDK_OFFSET(0x16DD9840)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_JKBJGFGDPEM_OFFSET UNITYSDK_OFFSET(0x16DD8A00)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x16DD8BE0)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x16DD9580)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_ODLMIIEDGBB_OFFSET UNITYSDK_OFFSET(0x16DD9C50)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_ONTIMESCALECHANGED_OFFSET UNITYSDK_OFFSET(0x16DDA410)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x16DD97F0)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_OVERRIDEMAXSPEED_OFFSET UNITYSDK_OFFSET(0x16DDA280)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_STARTRUN_OFFSET UNITYSDK_OFFSET(0x16DD9F80)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_START_OFFSET UNITYSDK_OFFSET(0x16DD8B80)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_TRYGETVEHICLECOMPONENT_OFFSET UNITYSDK_OFFSET(0x16DDA6D0)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO_UPDATE_OFFSET UNITYSDK_OFFSET(0x16DD8DB0)
+#define MOLEMOLE_VEHICLE_VEHICLEMONO__CTOR_OFFSET UNITYSDK_OFFSET(0x16DDA7D0)
 
 namespace MoleMole::Vehicle
 {
-	inline static constexpr unsigned int VehicleMono_TypeDefinitionIndex = 85356;
+	inline static constexpr unsigned int VehicleMono_TypeDefinitionIndex = 95345;
 
 	class VehicleMono : public ::UnityEngine::MonoBehaviour
 	{
@@ -64,12 +64,12 @@ namespace MoleMole::Vehicle
 		::MoleMole::Vehicle::VehicleModelNodes modelNodes; // 0x70
 		::MoleMole::Vehicle::VehicleConfig* config; // 0x80
 		::Il2CppArray<::System::Object*>* AnimatorStateLength; // 0x88
-		::CIFCJFHMGBB* CCOAIBFOFPE; // 0x90
-		::System::Boolean MLDANCGPKPG; // 0x98
+		::IMFDMNPCEPF* FCNELHKAFJB; // 0x90
+		::System::Boolean HCLKJIKNOGN; // 0x98
 		::System::Byte _padding3[0x3];
-		::UnityEngine::Vector3 KIJEOOMELGM; // 0x9C
-		::System::Collections::Generic::HashSet_1<::MoleMole::Vehicle::VehicleCollider*>* APMOHLLCCIA; // 0xA8
-		::Il2CppArray<::UnityEngine::Rigidbody*>* FIMDPDJNGNA; // 0xB0
+		::UnityEngine::Vector3 PPHHNBNKMOA; // 0x9C
+		::System::Collections::Generic::HashSet_1<::MoleMole::Vehicle::VehicleCollider*>* IELGOKMGHCE; // 0xA8
+		::Il2CppArray<::UnityEngine::Rigidbody*>* AJAJHCNIAOI; // 0xB0
 		::System::Boolean _isStarted; // 0xB8
 
 		::System::Void _ctor()
@@ -77,9 +77,9 @@ namespace MoleMole::Vehicle
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO__CTOR_OFFSET))(this);
 		}
 
-		::CIFCJFHMGBB* get_Preview()
+		::IMFDMNPCEPF* get_Preview()
 		{
-			return ((::CIFCJFHMGBB*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_GET_PREVIEW_OFFSET))(this);
+			return ((::IMFDMNPCEPF*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_GET_PREVIEW_OFFSET))(this);
 		}
 
 		::System::Int32 get_HitCount()
@@ -87,9 +87,9 @@ namespace MoleMole::Vehicle
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_GET_HITCOUNT_OFFSET))(this);
 		}
 
-		::CIFCJFHMGBB* get_VehicleUnit()
+		::IMFDMNPCEPF* get_VehicleUnit()
 		{
-			return ((::CIFCJFHMGBB*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_GET_VEHICLEUNIT_OFFSET))(this);
+			return ((::IMFDMNPCEPF*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_GET_VEHICLEUNIT_OFFSET))(this);
 		}
 
 		::System::Void Start()
@@ -112,9 +112,9 @@ namespace MoleMole::Vehicle
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_ONVALIDATE_OFFSET))(this);
 		}
 
-		::System::Void InitEntity(::MoleMole::Battle::Entity* KECKGDFIALJ)
+		::System::Void InitEntity(::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_INITENTITY_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_INITENTITY_OFFSET))(this, GKLLGGAELNG);
 		}
 
 		::System::Void StartRun()
@@ -122,34 +122,34 @@ namespace MoleMole::Vehicle
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_STARTRUN_OFFSET))(this);
 		}
 
-		::System::Void EnterVolume(::MoleMole::Vehicle::VehicleCollider* GFLADDDFLAC)
+		::System::Void EnterVolume(::MoleMole::Vehicle::VehicleCollider* GDCJOIACDBH)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Vehicle::VehicleCollider*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_ENTERVOLUME_OFFSET))(this, GFLADDDFLAC);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Vehicle::VehicleCollider*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_ENTERVOLUME_OFFSET))(this, GDCJOIACDBH);
 		}
 
-		::System::Void ExitVolume(::MoleMole::Vehicle::VehicleCollider* GFLADDDFLAC)
+		::System::Void ExitVolume(::MoleMole::Vehicle::VehicleCollider* GDCJOIACDBH)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Vehicle::VehicleCollider*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_EXITVOLUME_OFFSET))(this, GFLADDDFLAC);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Vehicle::VehicleCollider*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_EXITVOLUME_OFFSET))(this, GDCJOIACDBH);
 		}
 
-		::System::Void ExcludeSoundObject(::MoleMole::Vehicle::VehicleCollider* CHIFPJGLFPK)
+		::System::Void ExcludeSoundObject(::MoleMole::Vehicle::VehicleCollider* FGMKBHDGAJM)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Vehicle::VehicleCollider*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_EXCLUDESOUNDOBJECT_OFFSET))(this, CHIFPJGLFPK);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Vehicle::VehicleCollider*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_EXCLUDESOUNDOBJECT_OFFSET))(this, FGMKBHDGAJM);
 		}
 
-		::System::Void OverrideMaxSpeed(::System::Single ENONGEJAKOP, ::System::Single KLOAMEFPJJJ)
+		::System::Void OverrideMaxSpeed(::System::Single MADNIEGBBDF, ::System::Single FEOADIHDHKO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_OVERRIDEMAXSPEED_OFFSET))(this, ENONGEJAKOP, KLOAMEFPJJJ);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_OVERRIDEMAXSPEED_OFFSET))(this, MADNIEGBBDF, FEOADIHDHKO);
 		}
 
-		::System::Void OnTimeScaleChanged(::System::Single CAOPDAMCNCN)
+		::System::Void OnTimeScaleChanged(::System::Single GKLKFKFMECH)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_ONTIMESCALECHANGED_OFFSET))(this, CAOPDAMCNCN);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_ONTIMESCALECHANGED_OFFSET))(this, GKLKFKFMECH);
 		}
 
-		static ::MoleMole::Vehicle::VehicleMono* TryGetVehicleComponent(::MoleMole::Battle::Entity* KECKGDFIALJ)
+		static ::MoleMole::Vehicle::VehicleMono* TryGetVehicleComponent(::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::MoleMole::Vehicle::VehicleMono*(*)(::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_TRYGETVEHICLECOMPONENT_OFFSET))(KECKGDFIALJ);
+			return ((::MoleMole::Vehicle::VehicleMono*(*)(::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_TRYGETVEHICLECOMPONENT_OFFSET))(GKLLGGAELNG);
 		}
 
 		::System::Int32 GetHitCount()
@@ -157,19 +157,19 @@ namespace MoleMole::Vehicle
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_GETHITCOUNT_OFFSET))(this);
 		}
 
-		::System::Void CGPIBDBDKCB()
+		::System::Void ODLMIIEDGBB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_CGPIBDBDKCB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_ODLMIIEDGBB_OFFSET))(this);
 		}
 
-		::System::Void BBOMJDBNHIC()
+		::System::Void KBMCCJFGBFI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_BBOMJDBNHIC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_KBMCCJFGBFI_OFFSET))(this);
 		}
 
-		::MBGJEDODLED NDOHLBDCEIF()
+		::ADLNJOHIOGD JKBJGFGDPEM()
 		{
-			return ((::MBGJEDODLED(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_NDOHLBDCEIF_OFFSET))(this);
+			return ((::ADLNJOHIOGD(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLEMONO_JKBJGFGDPEM_OFFSET))(this);
 		}
 	};
 }

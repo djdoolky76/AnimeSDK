@@ -10,22 +10,22 @@ namespace NodeCanvas::Framework::Internal { class BBObjectParameter; }
 namespace System::Collections { class IList; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_ITERATOR_GET_LIST_OFFSET UNITYSDK_OFFSET(0x1E9D1560)
-#define NODECANVAS_BEHAVIOURTREES_ITERATOR_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1E9D15C0)
-#define NODECANVAS_BEHAVIOURTREES_ITERATOR_ONRESET_OFFSET UNITYSDK_OFFSET(0x1E9D1D60)
-#define NODECANVAS_BEHAVIOURTREES_ITERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9D1D80)
+#define NODECANVAS_BEHAVIOURTREES_ITERATOR_GET_LIST_OFFSET UNITYSDK_OFFSET(0x20100F90)
+#define NODECANVAS_BEHAVIOURTREES_ITERATOR_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x20100FE0)
+#define NODECANVAS_BEHAVIOURTREES_ITERATOR_ONRESET_OFFSET UNITYSDK_OFFSET(0x20101770)
+#define NODECANVAS_BEHAVIOURTREES_ITERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x20101790)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Iterator_TypeDefinitionIndex = 29966;
+	inline static constexpr unsigned int Iterator_TypeDefinitionIndex = 30461;
 
 	class Iterator : public ::NodeCanvas::BehaviourTrees::BTDecorator
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* maxIteration; // 0x78
-		::NodeCanvas::Framework::BBParameter_1<::System::Collections::IList*>* targetList; // 0x80
-		::NodeCanvas::Framework::Internal::BBObjectParameter* current; // 0x88
-		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* storeIndex; // 0x90
+		::NodeCanvas::Framework::BBParameter_1<::System::Collections::IList*>* targetList; // 0x78
+		::NodeCanvas::Framework::Internal::BBObjectParameter* current; // 0x80
+		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* storeIndex; // 0x88
+		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* maxIteration; // 0x90
 		::System::Int32 currentIndex; // 0x98
 		::System::Boolean resetIndex; // 0x9C
 		::System::Byte _padding0[0x3];

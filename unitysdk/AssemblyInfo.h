@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ASSEMBLYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF79C70)
+#define ASSEMBLYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x216EEBA0)
 
-inline static constexpr unsigned int AssemblyInfo_TypeDefinitionIndex = 96137;
+inline static constexpr unsigned int AssemblyInfo_TypeDefinitionIndex = 100183;
 
 class AssemblyInfo : public ::System::Object
 {

@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_OFFSETPOSITION___C__DISPLAYCLASS10_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7696C0)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_OFFSETPOSITION___C__DISPLAYCLASS10_1__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0x1A7696D0)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_OFFSETPOSITION___C__DISPLAYCLASS10_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEA6340)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_OFFSETPOSITION___C__DISPLAYCLASS10_1__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0x1BEA6350)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSoundAction_OffsetPosition___c__DisplayClass10_1_TypeDefinitionIndex = 71217;
+	inline static constexpr unsigned int ConfigSoundAction_OffsetPosition___c__DisplayClass10_1_TypeDefinitionIndex = 66459;
 
 	template <typename T>
 	class ConfigSoundAction_OffsetPosition___c__DisplayClass10_1 : public ::System::Object

@@ -4,12 +4,12 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UISUUMEREVENTRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15630D00)
-#define MOLEMOLE_UISUUMEREVENTRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS10_0__REGISTEREXIT_B__0_OFFSET UNITYSDK_OFFSET(0x15630D10)
+#define MOLEMOLE_UISUUMEREVENTRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12B41610)
+#define MOLEMOLE_UISUUMEREVENTRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS10_0__REGISTEREXIT_B__0_OFFSET UNITYSDK_OFFSET(0x12B41620)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuumerEventResultPopWindowController___c__DisplayClass10_0_TypeDefinitionIndex = 66300;
+	inline static constexpr unsigned int UISuumerEventResultPopWindowController___c__DisplayClass10_0_TypeDefinitionIndex = 81672;
 
 	class UISuumerEventResultPopWindowController___c__DisplayClass10_0 : public ::System::Object
 	{

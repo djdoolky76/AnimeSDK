@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define SPINE_UNITY_SKELETONGRAPHICCUSTOMMATERIALS_SLOTMATERIALOVERRIDE_EQUALS_OFFSET UNITYSDK_OFFSET(0x9C13E0)
+#define SPINE_UNITY_SKELETONGRAPHICCUSTOMMATERIALS_SLOTMATERIALOVERRIDE_EQUALS_OFFSET UNITYSDK_OFFSET(0xA460D0)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SkeletonGraphicCustomMaterials_SlotMaterialOverride_TypeDefinitionIndex = 38156;
+	inline static constexpr unsigned int SkeletonGraphicCustomMaterials_SlotMaterialOverride_TypeDefinitionIndex = 39076;
 
 	struct alignas(8) SkeletonGraphicCustomMaterials_SlotMaterialOverride
 	{

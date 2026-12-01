@@ -7,12 +7,12 @@ namespace UnityEngine { class Canvas; }
 namespace UnityEngine::UI { class Graphic; }
 namespace UnityEngine::UI { class GraphicRaycaster; }
 
-#define UNITYENGINE_UI_GRAPHICRAYCASTTARGETCACHEDATA_GETKEY_OFFSET UNITYSDK_OFFSET(0x939A20)
-#define UNITYENGINE_UI_GRAPHICRAYCASTTARGETCACHEDATA_UPDATECACHE_OFFSET UNITYSDK_OFFSET(0x939A70)
+#define UNITYENGINE_UI_GRAPHICRAYCASTTARGETCACHEDATA_GETKEY_OFFSET UNITYSDK_OFFSET(0x9BDA60)
+#define UNITYENGINE_UI_GRAPHICRAYCASTTARGETCACHEDATA_UPDATECACHE_OFFSET UNITYSDK_OFFSET(0x9BDAB0)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int GraphicRaycastTargetCacheData_TypeDefinitionIndex = 18371;
+	inline static constexpr unsigned int GraphicRaycastTargetCacheData_TypeDefinitionIndex = 18943;
 
 	struct alignas(8) GraphicRaycastTargetCacheData
 	{

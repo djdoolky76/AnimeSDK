@@ -7,12 +7,12 @@
 namespace MoleMole { class UISwitchTeamInFightQTEButtonChildWindowController; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define MOLEMOLE_UISWITCHTEAMINFIGHTQTEBUTTONCHILDWINDOWCONTROLLER__PLAYSHOWANIMATION_D__13_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x7CDEB0)
-#define MOLEMOLE_UISWITCHTEAMINFIGHTQTEBUTTONCHILDWINDOWCONTROLLER__PLAYSHOWANIMATION_D__13_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define MOLEMOLE_UISWITCHTEAMINFIGHTQTEBUTTONCHILDWINDOWCONTROLLER__PLAYSHOWANIMATION_D__13_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x87BB60)
+#define MOLEMOLE_UISWITCHTEAMINFIGHTQTEBUTTONCHILDWINDOWCONTROLLER__PLAYSHOWANIMATION_D__13_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISwitchTeamInFightQTEButtonChildWindowController__PlayShowAnimation_d__13_TypeDefinitionIndex = 74799;
+	inline static constexpr unsigned int UISwitchTeamInFightQTEButtonChildWindowController__PlayShowAnimation_d__13_TypeDefinitionIndex = 93263;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13>
 	struct alignas(8) UISwitchTeamInFightQTEButtonChildWindowController__PlayShowAnimation_d__13

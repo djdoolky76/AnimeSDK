@@ -7,85 +7,85 @@ namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 namespace UnityEngine::UI::Extension { class UIImgText; }
 
-#define MOLEMOLE_IMGTEXTPARSERBASE_JADNONIJFPP_OFFSET UNITYSDK_OFFSET(0x180EFF40)
-#define MOLEMOLE_IMGTEXTPARSERBASE_JIMGPANJFAD_OFFSET UNITYSDK_OFFSET(0x180EF4F0)
-#define MOLEMOLE_IMGTEXTPARSERBASE_LIPEGBMCMJE_OFFSET UNITYSDK_OFFSET(0x180EFEA0)
-#define MOLEMOLE_IMGTEXTPARSERBASE_NALHONEIFEO_OFFSET UNITYSDK_OFFSET(0x180EFE00)
-#define MOLEMOLE_IMGTEXTPARSERBASE_SETCOLOR_OFFSET UNITYSDK_OFFSET(0x180EF350)
-#define MOLEMOLE_IMGTEXTPARSERBASE_SETKEY_OFFSET UNITYSDK_OFFSET(0x180EF770)
-#define MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTFUNCNOTCLEARFUNC_OFFSET UNITYSDK_OFFSET(0x180EF830)
-#define MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTFUNC_OFFSET UNITYSDK_OFFSET(0x180EF6B0)
-#define MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTNOTCLEARFUNC_OFFSET UNITYSDK_OFFSET(0x180EFC10)
-#define MOLEMOLE_IMGTEXTPARSERBASE_SETTEXT_OFFSET UNITYSDK_OFFSET(0x180EFA20)
-#define MOLEMOLE_IMGTEXTPARSERBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x180EFE50)
+#define MOLEMOLE_IMGTEXTPARSERBASE_APAJNHCDALG_OFFSET UNITYSDK_OFFSET(0x1AD3CA60)
+#define MOLEMOLE_IMGTEXTPARSERBASE_DNPEKOKKIPB_OFFSET UNITYSDK_OFFSET(0x1AD3C9F0)
+#define MOLEMOLE_IMGTEXTPARSERBASE_FGBDLJNBHFN_OFFSET UNITYSDK_OFFSET(0x1AD3C950)
+#define MOLEMOLE_IMGTEXTPARSERBASE_HHAHCOJKKNG_OFFSET UNITYSDK_OFFSET(0x1AD3C040)
+#define MOLEMOLE_IMGTEXTPARSERBASE_SETCOLOR_OFFSET UNITYSDK_OFFSET(0x1AD3BEA0)
+#define MOLEMOLE_IMGTEXTPARSERBASE_SETKEY_OFFSET UNITYSDK_OFFSET(0x1AD3C2C0)
+#define MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTFUNCNOTCLEARFUNC_OFFSET UNITYSDK_OFFSET(0x1AD3C380)
+#define MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTFUNC_OFFSET UNITYSDK_OFFSET(0x1AD3C200)
+#define MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTNOTCLEARFUNC_OFFSET UNITYSDK_OFFSET(0x1AD3C760)
+#define MOLEMOLE_IMGTEXTPARSERBASE_SETTEXT_OFFSET UNITYSDK_OFFSET(0x1AD3C570)
+#define MOLEMOLE_IMGTEXTPARSERBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD3C9A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ImgTextParserBase_TypeDefinitionIndex = 55325;
+	inline static constexpr unsigned int ImgTextParserBase_TypeDefinitionIndex = 51034;
 
 	class ImgTextParserBase : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		::System::String* oriText; // 0x18
-		::UnityEngine::UI::Extension::UIImgText* OOEHPMOECMP; // 0x20
-		::System::Boolean MLOAECNLPCH; // 0x28
+		::UnityEngine::UI::Extension::UIImgText* HCIHIAOGJLC; // 0x20
+		::System::Boolean DABEFLEPENJ; // 0x28
 		::System::Byte _padding0[0x7];
-		::System::Func_1<::System::String*>* EKPEIIMOMIB; // 0x30
-		::System::String* NAFJLOEDKEC; // 0x38
+		::System::Func_1<::System::String*>* ONECIOJBILJ; // 0x30
+		::System::String* FPLIEHFIEFG; // 0x38
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE__CTOR_OFFSET))(this);
 		}
 
-		::System::Void SetColor(::UnityEngine::Color JBBFCGAMDHI)
+		::System::Void SetColor(::UnityEngine::Color FMPOIEBNLFK)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETCOLOR_OFFSET))(this, JBBFCGAMDHI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETCOLOR_OFFSET))(this, FMPOIEBNLFK);
 		}
 
-		::System::Void SetTextFunc(::System::Func_1<::System::String*>* HLCNFMGDBPI)
+		::System::Void SetTextFunc(::System::Func_1<::System::String*>* LHIIPOCBFOC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Func_1<::System::String*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTFUNC_OFFSET))(this, HLCNFMGDBPI);
+			return ((::System::Void(*)(::PVOID, ::System::Func_1<::System::String*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTFUNC_OFFSET))(this, LHIIPOCBFOC);
 		}
 
-		::System::Void SetKey(::System::String* MCOHLHMKLIP)
+		::System::Void SetKey(::System::String* GJAIDBBKNBF)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETKEY_OFFSET))(this, MCOHLHMKLIP);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETKEY_OFFSET))(this, GJAIDBBKNBF);
 		}
 
-		::System::Void SetTextFuncNotClearFunc(::System::Func_1<::System::String*>* HLCNFMGDBPI, ::System::Boolean NPPMJEIPMFC)
+		::System::Void SetTextFuncNotClearFunc(::System::Func_1<::System::String*>* LHIIPOCBFOC, ::System::Boolean PLLKPHJAIAN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Func_1<::System::String*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTFUNCNOTCLEARFUNC_OFFSET))(this, HLCNFMGDBPI, NPPMJEIPMFC);
+			return ((::System::Void(*)(::PVOID, ::System::Func_1<::System::String*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTFUNCNOTCLEARFUNC_OFFSET))(this, LHIIPOCBFOC, PLLKPHJAIAN);
 		}
 
-		::System::Void SetText(::System::String* FCCLIEJAKLI, ::System::Boolean NPPMJEIPMFC)
+		::System::Void SetText(::System::String* KGCEBLMAJAJ, ::System::Boolean PLLKPHJAIAN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETTEXT_OFFSET))(this, FCCLIEJAKLI, NPPMJEIPMFC);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETTEXT_OFFSET))(this, KGCEBLMAJAJ, PLLKPHJAIAN);
 		}
 
-		::System::Void SetTextNotClearFunc(::System::String* FCCLIEJAKLI, ::System::Boolean NPPMJEIPMFC)
+		::System::Void SetTextNotClearFunc(::System::String* KGCEBLMAJAJ, ::System::Boolean PLLKPHJAIAN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTNOTCLEARFUNC_OFFSET))(this, FCCLIEJAKLI, NPPMJEIPMFC);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_SETTEXTNOTCLEARFUNC_OFFSET))(this, KGCEBLMAJAJ, PLLKPHJAIAN);
 		}
 
-		::System::String* NALHONEIFEO(::System::String* FCCLIEJAKLI)
+		::System::String* FGBDLJNBHFN(::System::String* KGCEBLMAJAJ)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_NALHONEIFEO_OFFSET))(this, FCCLIEJAKLI);
+			return ((::System::String*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_FGBDLJNBHFN_OFFSET))(this, KGCEBLMAJAJ);
 		}
 
-		::System::String* LIPEGBMCMJE()
+		::System::String* DNPEKOKKIPB()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_LIPEGBMCMJE_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_DNPEKOKKIPB_OFFSET))(this);
 		}
 
-		::System::String* JADNONIJFPP()
+		::UnityEngine::UI::Extension::UIImgText* HHAHCOJKKNG()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_JADNONIJFPP_OFFSET))(this);
+			return ((::UnityEngine::UI::Extension::UIImgText*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_HHAHCOJKKNG_OFFSET))(this);
 		}
 
-		::UnityEngine::UI::Extension::UIImgText* JIMGPANJFAD()
+		::System::String* APAJNHCDALG()
 		{
-			return ((::UnityEngine::UI::Extension::UIImgText*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_JIMGPANJFAD_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMGTEXTPARSERBASE_APAJNHCDALG_OFFSET))(this);
 		}
 	};
 }

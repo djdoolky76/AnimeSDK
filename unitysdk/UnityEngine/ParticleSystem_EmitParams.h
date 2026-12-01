@@ -5,7 +5,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystem_EmitParams_TypeDefinitionIndex = 7722;
+	inline static constexpr unsigned int ParticleSystem_EmitParams_TypeDefinitionIndex = 7729;
 
 	struct alignas(4) ParticleSystem_EmitParams
 	{

@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int BlendShapeSampleData_TypeDefinitionIndex = 83153;
+	inline static constexpr unsigned int BlendShapeSampleData_TypeDefinitionIndex = 79547;
 
 	struct alignas(4) BlendShapeSampleData
 	{

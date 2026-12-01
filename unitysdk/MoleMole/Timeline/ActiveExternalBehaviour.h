@@ -5,13 +5,13 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 
-#define MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR_MOONNIIOGKP_OFFSET UNITYSDK_OFFSET(0x14BCBAD0)
-#define MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR_ONGRAPHSTART_OFFSET UNITYSDK_OFFSET(0x14BCBA60)
-#define MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x14BCBAB0)
+#define MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR_KOMCOGDOCMB_OFFSET UNITYSDK_OFFSET(0x18D2BAA0)
+#define MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR_ONGRAPHSTART_OFFSET UNITYSDK_OFFSET(0x18D2BA30)
+#define MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x18D2BA80)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int ActiveExternalBehaviour_TypeDefinitionIndex = 42861;
+	inline static constexpr unsigned int ActiveExternalBehaviour_TypeDefinitionIndex = 67125;
 
 	class ActiveExternalBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{
@@ -24,14 +24,14 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnGraphStart(::UnityEngine::Playables::Playable HKOFGPMIFHB)
+		::System::Void OnGraphStart(::UnityEngine::Playables::Playable BCHJBMHGNIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR_ONGRAPHSTART_OFFSET))(this, HKOFGPMIFHB);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR_ONGRAPHSTART_OFFSET))(this, BCHJBMHGNIM);
 		}
 
-		::System::Void MOONNIIOGKP(::UnityEngine::Playables::Playable MIALFKCCCPI)
+		::System::Void KOMCOGDOCMB(::UnityEngine::Playables::Playable JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR_MOONNIIOGKP_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ACTIVEEXTERNALBEHAVIOUR_KOMCOGDOCMB_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

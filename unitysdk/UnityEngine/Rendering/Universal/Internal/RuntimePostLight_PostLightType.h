@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int RuntimePostLight_PostLightType_TypeDefinitionIndex = 26480;
+	inline static constexpr unsigned int RuntimePostLight_PostLightType_TypeDefinitionIndex = 27588;
 
 	enum class RuntimePostLight_PostLightType : ::System::Int32
 	{

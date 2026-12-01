@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FTRANSFORMFRAGMENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x10694550)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FTRANSFORMFRAGMENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x10694590)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FTRANSFORMFRAGMENT___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x106945A0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FTRANSFORMFRAGMENT___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x10694600)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FTRANSFORMFRAGMENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x117F0AE0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FTRANSFORMFRAGMENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x117F0B20)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FTRANSFORMFRAGMENT___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x117F0B30)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FTRANSFORMFRAGMENT___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x117F0B90)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_FTransformFragment___c_TypeDefinitionIndex = 55128;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_FTransformFragment___c_TypeDefinitionIndex = 51085;
 
 	class RegistrationInfo_ScriptStruct_FTransformFragment___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_FTransformFragment___c_TypeDefinitionIndex)->GetStaticField(0x39A70);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_FTransformFragment___c_TypeDefinitionIndex)->GetStaticField(0x3C850);
 		}
 
 		static ::System::Void _cctor()

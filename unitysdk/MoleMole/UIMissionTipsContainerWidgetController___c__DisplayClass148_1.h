@@ -5,35 +5,35 @@
 namespace MoleMole { class UIMissionTipsRowWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17B84000)
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__PLAYZENKOVTIP_B__1_OFFSET UNITYSDK_OFFSET(0x17B84010)
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__PLAYZENKOVTIP_B__2_OFFSET UNITYSDK_OFFSET(0x17B84120)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18858CF0)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__PLAYHDDHANGTIP_B__2_OFFSET UNITYSDK_OFFSET(0x18858D00)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__PLAYHDDHANGTIP_B__3_OFFSET UNITYSDK_OFFSET(0x18858E10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMissionTipsContainerWidgetController___c__DisplayClass148_1_TypeDefinitionIndex = 77619;
+	inline static constexpr unsigned int UIMissionTipsContainerWidgetController___c__DisplayClass148_1_TypeDefinitionIndex = 58868;
 
 	template <typename T>
 	class UIMissionTipsContainerWidgetController___c__DisplayClass148_1 : public ::System::Object
 	{
 	public:
-		::System::Object* CS___8__locals1; // 0x10
-		::MoleMole::UIMissionTipsRowWidgetController* oldTips; // 0x18
-		::System::Action* __9__2; // 0x20
+		::System::Action* __9__3; // 0x10
+		::System::Object* CS___8__locals1; // 0x18
+		::MoleMole::UIMissionTipsRowWidgetController* oldTips; // 0x20
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _PlayZenkovTip_b__1()
+		::System::Void _PlayHDDHangTip_b__2()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__PLAYZENKOVTIP_B__1_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__PLAYHDDHANGTIP_B__2_OFFSET))(this);
 		}
 
-		::System::Void _PlayZenkovTip_b__2()
+		::System::Void _PlayHDDHangTip_b__3()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__PLAYZENKOVTIP_B__2_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS148_1__PLAYHDDHANGTIP_B__3_OFFSET))(this);
 		}
 	};
 }

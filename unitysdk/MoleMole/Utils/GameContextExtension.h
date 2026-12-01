@@ -4,7 +4,7 @@
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int GameContextExtension_TypeDefinitionIndex = 90977;
+	inline static constexpr unsigned int GameContextExtension_TypeDefinitionIndex = 65197;
 
 	class GameContextExtension : public ::System::Object
 	{

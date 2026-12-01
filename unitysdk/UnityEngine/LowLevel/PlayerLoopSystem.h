@@ -7,7 +7,7 @@ namespace UnityEngine::LowLevel { class PlayerLoopSystem_UpdateFunction; }
 
 namespace UnityEngine::LowLevel
 {
-	inline static constexpr unsigned int PlayerLoopSystem_TypeDefinitionIndex = 5526;
+	inline static constexpr unsigned int PlayerLoopSystem_TypeDefinitionIndex = 5529;
 
 	struct alignas(8) PlayerLoopSystem
 	{

@@ -5,24 +5,25 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_MECANIMPLAYANIMATION_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EBB6ED0)
-#define NODECANVAS_TASKS_ACTIONS_MECANIMPLAYANIMATION_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EBB6F30)
-#define NODECANVAS_TASKS_ACTIONS_MECANIMPLAYANIMATION_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1EBB7100)
-#define NODECANVAS_TASKS_ACTIONS_MECANIMPLAYANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB72C0)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMPLAYANIMATION_GET_INFO_OFFSET UNITYSDK_OFFSET(0x202701A0)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMPLAYANIMATION_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x20270200)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMPLAYANIMATION_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x202703D0)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMPLAYANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x20270580)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int MecanimPlayAnimation_TypeDefinitionIndex = 29937;
+	inline static constexpr unsigned int MecanimPlayAnimation_TypeDefinitionIndex = 30662;
 
 	class MecanimPlayAnimation
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::String*>* stateName; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* layerIndex; // 0x68
-		::UnityEngine::AnimatorStateInfo stateInfo; // 0x70
-		::System::Single transitTime; // 0x98
-		::System::Boolean played; // 0x9C
-		::System::Boolean waitUntilFinish; // 0x9D
+		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* layerIndex; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::String*>* stateName; // 0x68
+		::System::Single transitTime; // 0x70
+		::System::Boolean waitUntilFinish; // 0x74
+		::System::Boolean played; // 0x75
+		::System::Byte _padding0[0x2];
+		::UnityEngine::AnimatorStateInfo stateInfo; // 0x78
 
 		::System::Void _ctor()
 		{

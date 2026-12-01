@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageTransitionConfig_TypeDefinitionIndex = 42567;
+	inline static constexpr unsigned int MontageTransitionConfig_TypeDefinitionIndex = 70892;
 
 	struct alignas(4) MontageTransitionConfig
 	{

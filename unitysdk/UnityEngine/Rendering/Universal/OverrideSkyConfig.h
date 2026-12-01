@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDESKYCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1D1A7B10)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDESKYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1A7BD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDESKYCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1E80C1F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDESKYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E80C2B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int OverrideSkyConfig_TypeDefinitionIndex = 26396;
+	inline static constexpr unsigned int OverrideSkyConfig_TypeDefinitionIndex = 27941;
 
 	class OverrideSkyConfig
 	{

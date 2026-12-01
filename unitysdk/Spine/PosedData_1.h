@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace Spine
 {
-	inline static constexpr unsigned int PosedData_1_TypeDefinitionIndex = 33049;
+	inline static constexpr unsigned int PosedData_1_TypeDefinitionIndex = 33957;
 
 	template <typename T>
 	class PosedData_1 : public ::System::Object

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIAVATARANIMATIONSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1964DC00)
+#define MOLEMOLE_UIAVATARANIMATIONSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1C42CA90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAvatarAnimationSetting_TypeDefinitionIndex = 55618;
+	inline static constexpr unsigned int UIAvatarAnimationSetting_TypeDefinitionIndex = 81669;
 
 	class UIAvatarAnimationSetting : public ::System::Object
 	{

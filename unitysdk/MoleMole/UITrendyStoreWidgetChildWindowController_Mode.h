@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITrendyStoreWidgetChildWindowController_Mode_TypeDefinitionIndex = 65388;
+	inline static constexpr unsigned int UITrendyStoreWidgetChildWindowController_Mode_TypeDefinitionIndex = 95087;
 
 	enum class UITrendyStoreWidgetChildWindowController_Mode : ::System::Int32
 	{
-		WeaponShop = 2,
-		Other = 0,
 		Preview = 1,
+		Other = 0,
+		WeaponShop = 2,
 	};
 }

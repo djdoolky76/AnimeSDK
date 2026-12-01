@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_UpdateAllSkinnedMeshes_TypeDefinitionIndex = 5642;
+	inline static constexpr unsigned int PostLateUpdate_UpdateAllSkinnedMeshes_TypeDefinitionIndex = 5645;
 
 	struct alignas(4) PostLateUpdate_UpdateAllSkinnedMeshes
 	{

@@ -5,8 +5,8 @@
 
 namespace System::Runtime::Serialization { class SerializationInfo; }
 
-#define SYSTEM_ACCESSVIOLATIONEXCEPTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E6C9810)
-#define SYSTEM_ACCESSVIOLATIONEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6C9750)
+#define SYSTEM_ACCESSVIOLATIONEXCEPTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FE13EB0)
+#define SYSTEM_ACCESSVIOLATIONEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE13DF0)
 
 namespace System
 {
@@ -15,9 +15,10 @@ namespace System
 	class AccessViolationException : public ::System::SystemException
 	{
 	public:
-		::System::IntPtr _target; // 0x88
-		::System::IntPtr _ip; // 0x90
-		::System::Int32 _accessType; // 0x98
+		::System::IntPtr _ip; // 0x88
+		::System::Int32 _accessType; // 0x90
+		::System::Byte _padding0[0x4];
+		::System::IntPtr _target; // 0x98
 
 		::System::Void _ctor()
 		{

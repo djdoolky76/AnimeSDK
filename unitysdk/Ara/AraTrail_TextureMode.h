@@ -3,7 +3,7 @@
 
 namespace Ara
 {
-	inline static constexpr unsigned int AraTrail_TextureMode_TypeDefinitionIndex = 33107;
+	inline static constexpr unsigned int AraTrail_TextureMode_TypeDefinitionIndex = 34015;
 
 	enum class AraTrail_TextureMode : ::System::Int32
 	{

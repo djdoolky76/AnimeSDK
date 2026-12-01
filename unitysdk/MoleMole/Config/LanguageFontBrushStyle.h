@@ -7,26 +7,26 @@
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_FBBNDKEKAIC_OFFSET UNITYSDK_OFFSET(0x1925A790)
-#define MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_GGCPNABGGGP_OFFSET UNITYSDK_OFFSET(0x1925A8B0)
-#define MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_IPCCLDHEBKI_OFFSET UNITYSDK_OFFSET(0x1925A590)
-#define MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1925A530)
-#define MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1925A420)
+#define MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_GOPHFIMGLCP_OFFSET UNITYSDK_OFFSET(0x1CC41C10)
+#define MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_NPAGLNMJCGI_OFFSET UNITYSDK_OFFSET(0x1CC41E10)
+#define MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_NPJKFEGDFMC_OFFSET UNITYSDK_OFFSET(0x1CC41F30)
+#define MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CC41BB0)
+#define MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC41AA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LanguageFontBrushStyle_TypeDefinitionIndex = 54420;
+	inline static constexpr unsigned int LanguageFontBrushStyle_TypeDefinitionIndex = 76091;
 
 	class LanguageFontBrushStyle : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::MoleMole::Config::LanguageSizeFontBrushStyle>** StaticGet_Empty()
 		{
-			return (::Il2CppArray<::MoleMole::Config::LanguageSizeFontBrushStyle>**)Il2CppClass::FromTypeDefinitionIndex(LanguageFontBrushStyle_TypeDefinitionIndex)->GetStaticField(0x3BE00);
+			return (::Il2CppArray<::MoleMole::Config::LanguageSizeFontBrushStyle>**)Il2CppClass::FromTypeDefinitionIndex(LanguageFontBrushStyle_TypeDefinitionIndex)->GetStaticField(0x3EED0);
 		}
 		static ::System::ValueTuple_2<::System::Single, ::System::Single>* StaticGet_DefaultStyle()
 		{
-			return (::System::ValueTuple_2<::System::Single, ::System::Single>*)Il2CppClass::FromTypeDefinitionIndex(LanguageFontBrushStyle_TypeDefinitionIndex)->GetStaticField(0xDB50);
+			return (::System::ValueTuple_2<::System::Single, ::System::Single>*)Il2CppClass::FromTypeDefinitionIndex(LanguageFontBrushStyle_TypeDefinitionIndex)->GetStaticField(0xF060);
 		}
 		::Il2CppArray<::MoleMole::LanguageType>* fontBrushEnabledLanguages; // 0x10
 		::Il2CppArray<::MoleMole::Config::LanguageSizeFontBrushStyle>* sizeStyles; // 0x18
@@ -45,19 +45,19 @@ namespace MoleMole::Config
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE__CCTOR_OFFSET))();
 		}
 
-		::System::ValueTuple_2<::System::Single, ::System::Single> IPCCLDHEBKI(::System::Int32 PPJMNMAPCGG)
+		::System::ValueTuple_2<::System::Single, ::System::Single> GOPHFIMGLCP(::System::Int32 EOOLHIIPJNH)
 		{
-			return ((::System::ValueTuple_2<::System::Single, ::System::Single>(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_IPCCLDHEBKI_OFFSET))(this, PPJMNMAPCGG);
+			return ((::System::ValueTuple_2<::System::Single, ::System::Single>(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_GOPHFIMGLCP_OFFSET))(this, EOOLHIIPJNH);
 		}
 
-		::System::Void FBBNDKEKAIC()
+		::System::Void NPAGLNMJCGI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_FBBNDKEKAIC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_NPAGLNMJCGI_OFFSET))(this);
 		}
 
-		::System::Boolean GGCPNABGGGP(::MoleMole::LanguageType DMKBGJMJELN)
+		::System::Boolean NPJKFEGDFMC(::MoleMole::LanguageType AHOIOMFNLAC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::LanguageType))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_GGCPNABGGGP_OFFSET))(this, DMKBGJMJELN);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::LanguageType))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_LANGUAGEFONTBRUSHSTYLE_NPJKFEGDFMC_OFFSET))(this, AHOIOMFNLAC);
 		}
 	};
 }

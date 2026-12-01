@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIHADALZONE_BGVIDEOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18387260)
+#define MOLEMOLE_UIHADALZONE_BGVIDEOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF94BD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHadalZone_BgVideoConfig_TypeDefinitionIndex = 49354;
+	inline static constexpr unsigned int UIHadalZone_BgVideoConfig_TypeDefinitionIndex = 92910;
 
 	class UIHadalZone_BgVideoConfig : public ::UnityEngine::MonoBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int IWebViewLoadInterceptor_TypeDefinitionIndex = 35644;
+	inline static constexpr unsigned int IWebViewLoadInterceptor_TypeDefinitionIndex = 36559;
 
 	class IWebViewLoadInterceptor
 	{

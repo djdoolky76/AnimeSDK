@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define SGF_SEVENT_STRINGPROCESSORCHAIN__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA88F00)
+#define SGF_SEVENT_STRINGPROCESSORCHAIN__CTOR_OFFSET UNITYSDK_OFFSET(0x201721F0)
 
 namespace SGF::SEvent
 {
-	inline static constexpr unsigned int StringProcessorChain_TypeDefinitionIndex = 8416;
+	inline static constexpr unsigned int StringProcessorChain_TypeDefinitionIndex = 8130;
 
 	class StringProcessorChain
 	{

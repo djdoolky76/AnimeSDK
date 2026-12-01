@@ -6,50 +6,50 @@
 #include "unitysdk/Cysharp/Threading/Tasks/UniTask.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class ENGKPGFGGLM;
-class FAMLNPCANNH;
-class JHNEKILCCAA;
-class MNKAABDAOKL;
-class PLCEHIEOIBA;
-class POHOEABNNII;
+class FBODOIOEDCE;
+class FMHCEPEBFEC;
+class HJHDHIOGGAI;
+class JEOABAFAOBN;
+class LBCBINPCFGP;
+class PIMIEDJKAPI;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_GETBUILDER_OFFSET UNITYSDK_OFFSET(0x14B0F4E0)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_GET_PLATFORMBOUNDS_OFFSET UNITYSDK_OFFSET(0x14B0F4C0)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x14B0F7E0)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x14B0F570)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_ONENTITYREADY_OFFSET UNITYSDK_OFFSET(0x14B0FEE0)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_ONEVENTFROMANYONE_OFFSET UNITYSDK_OFFSET(0x14B0FE20)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_ONRESET_OFFSET UNITYSDK_OFFSET(0x14B0F780)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14B10220)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_REGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x14B0FB90)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_TRYGETNEXTCONTEXT_OFFSET UNITYSDK_OFFSET(0x14B11020)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_UPDATEMOVINGWALLCONTEXT_OFFSET UNITYSDK_OFFSET(0x14B10170)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_UPDATEMOVINGWALLS_OFFSET UNITYSDK_OFFSET(0x14B10DA0)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM_UPDATEWALLBUILDERS_OFFSET UNITYSDK_OFFSET(0x14B10270)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x14B11380)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x14B113A0)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_ONEVENTFROMANYONE_OFFSET UNITYSDK_OFFSET(0x14B11430)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14B114C0)
-#define MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_REGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x14B11550)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_GETBUILDER_OFFSET UNITYSDK_OFFSET(0x13D356B0)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_GET_PLATFORMBOUNDS_OFFSET UNITYSDK_OFFSET(0x13D35690)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x13D359F0)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13D35740)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_ONENTITYREADY_OFFSET UNITYSDK_OFFSET(0x13D36120)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_ONEVENTFROMANYONE_OFFSET UNITYSDK_OFFSET(0x13D36060)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_ONRESET_OFFSET UNITYSDK_OFFSET(0x13D35950)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x13D36460)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_REGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x13D35DD0)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_TRYGETNEXTCONTEXT_OFFSET UNITYSDK_OFFSET(0x13D37290)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_UPDATEMOVINGWALLCONTEXT_OFFSET UNITYSDK_OFFSET(0x13D363B0)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_UPDATEMOVINGWALLS_OFFSET UNITYSDK_OFFSET(0x13D36FE0)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM_UPDATEWALLBUILDERS_OFFSET UNITYSDK_OFFSET(0x13D364B0)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x13D375F0)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13D37610)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_ONEVENTFROMANYONE_OFFSET UNITYSDK_OFFSET(0x13D376A0)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x13D37730)
+#define MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_REGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x13D377C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MovingWallSubsystem_TypeDefinitionIndex = 40930;
+	inline static constexpr unsigned int MovingWallSubsystem_TypeDefinitionIndex = 84167;
 
 	class MovingWallSubsystem
 	{
 	public:
-		::System::Collections::Generic::List_1<::JHNEKILCCAA*>* _contents; // 0x10
-		::System::Collections::Generic::List_1<::FAMLNPCANNH*>* _movingWalls; // 0x18
-		::System::Collections::Generic::List_1<::POHOEABNNII*>* _wallBuilders; // 0x20
+		::System::Collections::Generic::List_1<::PIMIEDJKAPI*>* _wallBuilders; // 0x10
+		::System::Collections::Generic::List_1<::LBCBINPCFGP*>* _movingWalls; // 0x18
+		::System::Collections::Generic::List_1<::JEOABAFAOBN*>* _contents; // 0x20
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* _entityIDToBuildIndex; // 0x28
-		::System::Int32 _buildIndex; // 0x30
-		::MoleMole::Vector2Int _baseSlotCount; // 0x34
-		::UnityEngine::Vector2 _basePrecision; // 0x3C
+		::System::Int32 _baseMaxHeightIndex; // 0x30
+		::UnityEngine::Vector2 _basePrecision; // 0x34
+		::MoleMole::Vector2Int _baseSlotCount; // 0x3C
 		::UnityEngine::Bounds _platformBounds; // 0x44
-		::System::Int32 _baseMaxHeightIndex; // 0x5C
+		::System::Int32 _buildIndex; // 0x5C
 
 		::System::Void _ctor()
 		{
@@ -61,9 +61,9 @@ namespace MoleMole
 			return ((::UnityEngine::Bounds(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_GET_PLATFORMBOUNDS_OFFSET))(this);
 		}
 
-		::POHOEABNNII* GetBuilder(::System::Int32 index)
+		::PIMIEDJKAPI* GetBuilder(::System::Int32 index)
 		{
-			return ((::POHOEABNNII*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_GETBUILDER_OFFSET))(this, index);
+			return ((::PIMIEDJKAPI*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_GETBUILDER_OFFSET))(this, index);
 		}
 
 		::System::Void OnAwake()
@@ -76,9 +76,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_ONRESET_OFFSET))(this);
 		}
 
-		::System::Void Initialize(::PLCEHIEOIBA* notify)
+		::System::Void Initialize(::FBODOIOEDCE* notify)
 		{
-			return ((::System::Void(*)(::PVOID, ::PLCEHIEOIBA*))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_INITIALIZE_OFFSET))(this, notify);
+			return ((::System::Void(*)(::PVOID, ::FBODOIOEDCE*))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_INITIALIZE_OFFSET))(this, notify);
 		}
 
 		::System::Void RegisterEventSystemCallBack()
@@ -86,19 +86,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_REGISTEREVENTSYSTEMCALLBACK_OFFSET))(this);
 		}
 
-		::System::Void OnEventFromAnyone(::ENGKPGFGGLM* evt)
+		::System::Void OnEventFromAnyone(::HJHDHIOGGAI* evt)
 		{
-			return ((::System::Void(*)(::PVOID, ::ENGKPGFGGLM*))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_ONEVENTFROMANYONE_OFFSET))(this, evt);
+			return ((::System::Void(*)(::PVOID, ::HJHDHIOGGAI*))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_ONEVENTFROMANYONE_OFFSET))(this, evt);
 		}
 
-		::System::Void OnEntityReady(::MNKAABDAOKL* evt)
+		::System::Void OnEntityReady(::FMHCEPEBFEC* evt)
 		{
-			return ((::System::Void(*)(::PVOID, ::MNKAABDAOKL*))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_ONENTITYREADY_OFFSET))(this, evt);
+			return ((::System::Void(*)(::PVOID, ::FMHCEPEBFEC*))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_ONENTITYREADY_OFFSET))(this, evt);
 		}
 
-		static ::Cysharp::Threading::Tasks::UniTask UpdateMovingWallContext(::System::UInt32 entityID, ::JHNEKILCCAA* ctx)
+		static ::Cysharp::Threading::Tasks::UniTask UpdateMovingWallContext(::System::UInt32 entityID, ::JEOABAFAOBN* ctx)
 		{
-			return ((::Cysharp::Threading::Tasks::UniTask(*)(::System::UInt32, ::JHNEKILCCAA*))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_UPDATEMOVINGWALLCONTEXT_OFFSET))(entityID, ctx);
+			return ((::Cysharp::Threading::Tasks::UniTask(*)(::System::UInt32, ::JEOABAFAOBN*))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_UPDATEMOVINGWALLCONTEXT_OFFSET))(entityID, ctx);
 		}
 
 		::System::Void OnUpdate()
@@ -116,9 +116,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_UPDATEWALLBUILDERS_OFFSET))(this);
 		}
 
-		::System::Boolean TryGetNextContext(::UnityEngine::Vector3 position, ::JHNEKILCCAA*& context, ::System::Single& distance)
+		::System::Boolean TryGetNextContext(::UnityEngine::Vector3 position, ::JEOABAFAOBN*& context, ::System::Single& distance)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::JHNEKILCCAA*&, ::System::Single&))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_TRYGETNEXTCONTEXT_OFFSET))(this, position, context, distance);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::JEOABAFAOBN*&, ::System::Single&))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM_TRYGETNEXTCONTEXT_OFFSET))(this, position, context, distance);
 		}
 
 		::System::Void __base_OnAwake()
@@ -126,9 +126,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_ONAWAKE_OFFSET))(this);
 		}
 
-		::System::Void __base_OnEventFromAnyone(::ENGKPGFGGLM* P0)
+		::System::Void __base_OnEventFromAnyone(::HJHDHIOGGAI* P0)
 		{
-			return ((::System::Void(*)(::PVOID, ::ENGKPGFGGLM*))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_ONEVENTFROMANYONE_OFFSET))(this, P0);
+			return ((::System::Void(*)(::PVOID, ::HJHDHIOGGAI*))((::PBYTE)hIl2Cpp + MOLEMOLE_MOVINGWALLSUBSYSTEM___BASE_ONEVENTFROMANYONE_OFFSET))(this, P0);
 		}
 
 		::System::Void __base_OnUpdate()

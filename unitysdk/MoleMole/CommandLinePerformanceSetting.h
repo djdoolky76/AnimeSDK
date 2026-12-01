@@ -25,13 +25,13 @@
 namespace MoleMole { class PerformanceSettingProfile; }
 namespace System { class Object; }
 
-#define MOLEMOLE_COMMANDLINEPERFORMANCESETTING_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x165161A0)
-#define MOLEMOLE_COMMANDLINEPERFORMANCESETTING_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x16516DD0)
-#define MOLEMOLE_COMMANDLINEPERFORMANCESETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x16516D90)
+#define MOLEMOLE_COMMANDLINEPERFORMANCESETTING_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x1AAF79C0)
+#define MOLEMOLE_COMMANDLINEPERFORMANCESETTING_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x1AAF8620)
+#define MOLEMOLE_COMMANDLINEPERFORMANCESETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1AAF85E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLinePerformanceSetting_TypeDefinitionIndex = 59841;
+	inline static constexpr unsigned int CommandLinePerformanceSetting_TypeDefinitionIndex = 71583;
 
 	class CommandLinePerformanceSetting
 	{
@@ -155,6 +155,7 @@ namespace MoleMole
 		::System::Nullable_1<::System::Boolean> disableParallaxMapForDecal; // 0x2E4
 		::System::Nullable_1<::System::Single> SceneFurLayerCountScale; // 0x2E8
 		::System::Nullable_1<::System::Boolean> enableSceneV2RainRipple; // 0x2F0
+		::System::Nullable_1<::System::Boolean> enableNapFire; // 0x2F2
 		::System::Nullable_1<::System::Int32> SceneMaxFurLayer; // 0x2F4
 		::System::Nullable_1<::System::Int32> gpuGrassMeshLodBias; // 0x2FC
 		::System::Nullable_1<::System::Single> gpuGrassDistanceCullingBias; // 0x304
@@ -176,14 +177,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEPERFORMANCESETTING__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLinePerformanceSetting* ALEKEEINDAO(::MoleMole::PerformanceSettingProfile* LJBPECKCCEA)
+		::MoleMole::CommandLinePerformanceSetting* ICBKMNGPBJL(::MoleMole::PerformanceSettingProfile* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLinePerformanceSetting*(*)(::PVOID, ::MoleMole::PerformanceSettingProfile*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEPERFORMANCESETTING_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLinePerformanceSetting*(*)(::PVOID, ::MoleMole::PerformanceSettingProfile*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEPERFORMANCESETTING_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::PerformanceSettingProfile* PMKOMFHNKOE(::MoleMole::PerformanceSettingProfile* LJBPECKCCEA)
+		::MoleMole::PerformanceSettingProfile* PEPACCOCMBP(::MoleMole::PerformanceSettingProfile* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::PerformanceSettingProfile*(*)(::PVOID, ::MoleMole::PerformanceSettingProfile*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEPERFORMANCESETTING_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::PerformanceSettingProfile*(*)(::PVOID, ::MoleMole::PerformanceSettingProfile*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEPERFORMANCESETTING_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

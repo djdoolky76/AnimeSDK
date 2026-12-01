@@ -3,12 +3,12 @@
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryManager_AccessoryRenderState_TypeDefinitionIndex = 52991;
+	inline static constexpr unsigned int NPCAccessoryManager_AccessoryRenderState_TypeDefinitionIndex = 60277;
 
 	enum class NPCAccessoryManager_AccessoryRenderState : ::System::Byte
 	{
+		Color = 1,
 		Hidden = 0,
 		Simple = 2,
-		Color = 1,
 	};
 }

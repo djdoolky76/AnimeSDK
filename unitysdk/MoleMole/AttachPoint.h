@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_ATTACHPOINT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x11A35860)
-#define MOLEMOLE_ATTACHPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x11A35840)
+#define MOLEMOLE_ATTACHPOINT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x12334380)
+#define MOLEMOLE_ATTACHPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x12334360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AttachPoint_TypeDefinitionIndex = 67974;
+	inline static constexpr unsigned int AttachPoint_TypeDefinitionIndex = 79482;
 
 	class AttachPoint : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ATTACHPOINT__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _ctor_1(::System::String* HIAIKHDFCLN, ::UnityEngine::Transform* LNEEMAGIHLB)
+		::System::Void _ctor_1(::System::String* NEMKIJAJPDC, ::UnityEngine::Transform* PNMMNDFPELC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_ATTACHPOINT__CTOR_1_OFFSET))(this, HIAIKHDFCLN, LNEEMAGIHLB);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_ATTACHPOINT__CTOR_1_OFFSET))(this, NEMKIJAJPDC, PNMMNDFPELC);
 		}
 	};
 }

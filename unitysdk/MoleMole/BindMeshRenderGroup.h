@@ -9,15 +9,15 @@ namespace UnityEngine { class Collider; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_BINDMESHRENDERGROUP_CLINGMNJFOC_OFFSET UNITYSDK_OFFSET(0x1219F000)
-#define MOLEMOLE_BINDMESHRENDERGROUP_GETBINDMESHRENDERERS_OFFSET UNITYSDK_OFFSET(0x1219EB60)
-#define MOLEMOLE_BINDMESHRENDERGROUP_GETMATERIALSLISTBYRENDERS_OFFSET UNITYSDK_OFFSET(0x1219EBA0)
-#define MOLEMOLE_BINDMESHRENDERGROUP_GETOVERRIDERDITHERKEY_OFFSET UNITYSDK_OFFSET(0x1219EB20)
-#define MOLEMOLE_BINDMESHRENDERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1219EFF0)
+#define MOLEMOLE_BINDMESHRENDERGROUP_GETBINDMESHRENDERERS_OFFSET UNITYSDK_OFFSET(0x127AC820)
+#define MOLEMOLE_BINDMESHRENDERGROUP_GETMATERIALSLISTBYRENDERS_OFFSET UNITYSDK_OFFSET(0x127AC860)
+#define MOLEMOLE_BINDMESHRENDERGROUP_GETOVERRIDERDITHERKEY_OFFSET UNITYSDK_OFFSET(0x127AC7E0)
+#define MOLEMOLE_BINDMESHRENDERGROUP_IKJAACIPHDF_OFFSET UNITYSDK_OFFSET(0x127ACCC0)
+#define MOLEMOLE_BINDMESHRENDERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x127ACCB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BindMeshRenderGroup_TypeDefinitionIndex = 79667;
+	inline static constexpr unsigned int BindMeshRenderGroup_TypeDefinitionIndex = 92689;
 
 	class BindMeshRenderGroup : public ::System::Object
 	{
@@ -43,14 +43,14 @@ namespace MoleMole
 			return ((::Il2CppArray<::UnityEngine::Renderer*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BINDMESHRENDERGROUP_GETBINDMESHRENDERERS_OFFSET))(this);
 		}
 
-		::System::Void GetMaterialsListByRenders(::System::Int32 EALOBKIJLND, ::System::Collections::Generic::List_1<::UnityEngine::Material*>* DJLOKMMLFJC)
+		::System::Void GetMaterialsListByRenders(::System::Int32 LDGNKOBEMAC, ::System::Collections::Generic::List_1<::UnityEngine::Material*>* EFLDMFCPIEJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Collections::Generic::List_1<::UnityEngine::Material*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_BINDMESHRENDERGROUP_GETMATERIALSLISTBYRENDERS_OFFSET))(this, EALOBKIJLND, DJLOKMMLFJC);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Collections::Generic::List_1<::UnityEngine::Material*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_BINDMESHRENDERGROUP_GETMATERIALSLISTBYRENDERS_OFFSET))(this, LDGNKOBEMAC, EFLDMFCPIEJ);
 		}
 
-		::System::Void CLINGMNJFOC()
+		::System::Void IKJAACIPHDF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BINDMESHRENDERGROUP_CLINGMNJFOC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BINDMESHRENDERGROUP_IKJAACIPHDF_OFFSET))(this);
 		}
 	};
 }

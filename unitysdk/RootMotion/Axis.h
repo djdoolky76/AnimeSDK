@@ -3,7 +3,7 @@
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int Axis_TypeDefinitionIndex = 36952;
+	inline static constexpr unsigned int Axis_TypeDefinitionIndex = 37916;
 
 	enum class Axis : ::System::Int32
 	{

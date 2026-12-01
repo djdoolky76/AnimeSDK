@@ -6,21 +6,21 @@
 
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define MONOMOVABLEPLANARREFLECTIONPROXY_CHECKTRIGGERINPROXY_OFFSET UNITYSDK_OFFSET(0x1C8252D0)
-#define MONOMOVABLEPLANARREFLECTIONPROXY_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1C825820)
-#define MONOMOVABLEPLANARREFLECTIONPROXY_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x1C8258D0)
-#define MONOMOVABLEPLANARREFLECTIONPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1C825740)
-#define MONOMOVABLEPLANARREFLECTIONPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C825A70)
-#define MONOMOVABLEPLANARREFLECTIONPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1C825A20)
+#define MONOMOVABLEPLANARREFLECTIONPROXY_CHECKTRIGGERINPROXY_OFFSET UNITYSDK_OFFSET(0x1DC0B940)
+#define MONOMOVABLEPLANARREFLECTIONPROXY_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1DC0BE90)
+#define MONOMOVABLEPLANARREFLECTIONPROXY_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x1DC0BF40)
+#define MONOMOVABLEPLANARREFLECTIONPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1DC0BDB0)
+#define MONOMOVABLEPLANARREFLECTIONPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DC0C0E0)
+#define MONOMOVABLEPLANARREFLECTIONPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC0C090)
 
-inline static constexpr unsigned int MonoMovablePlanarReflectionProxy_TypeDefinitionIndex = 26692;
+inline static constexpr unsigned int MonoMovablePlanarReflectionProxy_TypeDefinitionIndex = 28092;
 
 class MonoMovablePlanarReflectionProxy : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::System::Collections::Generic::HashSet_1<::MonoMovablePlanarReflectionProxy*>** StaticGet_s_ProxyList()
 	{
-		return (::System::Collections::Generic::HashSet_1<::MonoMovablePlanarReflectionProxy*>**)Il2CppClass::FromTypeDefinitionIndex(MonoMovablePlanarReflectionProxy_TypeDefinitionIndex)->GetStaticField(0x24B30);
+		return (::System::Collections::Generic::HashSet_1<::MonoMovablePlanarReflectionProxy*>**)Il2CppClass::FromTypeDefinitionIndex(MonoMovablePlanarReflectionProxy_TypeDefinitionIndex)->GetStaticField(0x25F10);
 	}
 	::UnityEngine::Bounds m_BoundsOS; // 0x18
 

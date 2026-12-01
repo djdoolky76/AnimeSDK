@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define URPEULERVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D272100)
+#define URPEULERVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E735360)
 
-inline static constexpr unsigned int URPEulerValue_TypeDefinitionIndex = 26224;
+inline static constexpr unsigned int URPEulerValue_TypeDefinitionIndex = 27603;
 
 class URPEulerValue : public ::UnityEngine::PropertyAttribute
 {

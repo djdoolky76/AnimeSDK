@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IBehaviorBlender_1_TypeDefinitionIndex = 9089;
+	inline static constexpr unsigned int IBehaviorBlender_1_TypeDefinitionIndex = 8936;
 
 	template <typename T>
 	class IBehaviorBlender_1

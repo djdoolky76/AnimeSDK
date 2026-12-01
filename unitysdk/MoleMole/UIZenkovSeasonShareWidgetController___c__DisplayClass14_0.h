@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class EBLNGJPDFMC;
+class OJANAIIIHLA;
 namespace MoleMole { class UIZenkovSeasonShareWidgetController; }
 
-#define MOLEMOLE_UIZENKOVSEASONSHAREWIDGETCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18C16000)
-#define MOLEMOLE_UIZENKOVSEASONSHAREWIDGETCONTROLLER___C__DISPLAYCLASS14_0__SETUPSHARECONTENT_B__0_OFFSET UNITYSDK_OFFSET(0x18C16010)
+#define MOLEMOLE_UIZENKOVSEASONSHAREWIDGETCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B1AB4B0)
+#define MOLEMOLE_UIZENKOVSEASONSHAREWIDGETCONTROLLER___C__DISPLAYCLASS14_0__SETUPSHARECONTENT_B__0_OFFSET UNITYSDK_OFFSET(0x1B1AB4C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovSeasonShareWidgetController___c__DisplayClass14_0_TypeDefinitionIndex = 40255;
+	inline static constexpr unsigned int UIZenkovSeasonShareWidgetController___c__DisplayClass14_0_TypeDefinitionIndex = 57126;
 
 	class UIZenkovSeasonShareWidgetController___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::EBLNGJPDFMC* data; // 0x10
-		::MoleMole::UIZenkovSeasonShareWidgetController* __4__this; // 0x18
+		::MoleMole::UIZenkovSeasonShareWidgetController* __4__this; // 0x10
+		::OJANAIIIHLA* data; // 0x18
 
 		::System::Void _ctor()
 		{

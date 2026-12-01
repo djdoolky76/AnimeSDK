@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Yoga
 {
-	inline static constexpr unsigned int YogaMeasureMode_TypeDefinitionIndex = 27454;
+	inline static constexpr unsigned int YogaMeasureMode_TypeDefinitionIndex = 28348;
 
 	enum class YogaMeasureMode : ::System::Int32
 	{

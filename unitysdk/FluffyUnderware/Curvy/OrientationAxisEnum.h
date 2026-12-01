@@ -3,15 +3,15 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int OrientationAxisEnum_TypeDefinitionIndex = 37464;
+	inline static constexpr unsigned int OrientationAxisEnum_TypeDefinitionIndex = 38439;
 
 	enum class OrientationAxisEnum : ::System::Int32
 	{
-		Down = 1,
 		Left = 4,
 		Up = 0,
+		Down = 1,
+		Right = 5,
 		Backward = 3,
 		Forward = 2,
-		Right = 5,
 	};
 }

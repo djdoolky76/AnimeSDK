@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/InputSystem/Utilities/FourCC.h"
 
-#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_GYROSCOPESTATE_GET_FORMAT_OFFSET UNITYSDK_OFFSET(0x93AB90)
-#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_GYROSCOPESTATE_GET_KFORMAT_OFFSET UNITYSDK_OFFSET(0x1EE6EC70)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_GYROSCOPESTATE_GET_FORMAT_OFFSET UNITYSDK_OFFSET(0x9BF7F0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_GYROSCOPESTATE_GET_KFORMAT_OFFSET UNITYSDK_OFFSET(0x2059BC30)
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int GyroscopeState_TypeDefinitionIndex = 31958;
+	inline static constexpr unsigned int GyroscopeState_TypeDefinitionIndex = 32866;
 
 	struct alignas(4) GyroscopeState
 	{

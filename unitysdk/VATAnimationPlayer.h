@@ -6,21 +6,21 @@ namespace System { class Object; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define VATANIMATIONPLAYER_APPLYFRAMETORENDERERS_OFFSET UNITYSDK_OFFSET(0x1BA15310)
-#define VATANIMATIONPLAYER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1BA15100)
-#define VATANIMATIONPLAYER_PLAYANIMATION_OFFSET UNITYSDK_OFFSET(0x1BA15210)
-#define VATANIMATIONPLAYER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1BA15620)
-#define VATANIMATIONPLAYER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1BA15800)
-#define VATANIMATIONPLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA15760)
+#define VATANIMATIONPLAYER_APPLYFRAMETORENDERERS_OFFSET UNITYSDK_OFFSET(0x21630140)
+#define VATANIMATIONPLAYER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x2162FF30)
+#define VATANIMATIONPLAYER_PLAYANIMATION_OFFSET UNITYSDK_OFFSET(0x21630040)
+#define VATANIMATIONPLAYER_UPDATE_OFFSET UNITYSDK_OFFSET(0x21630450)
+#define VATANIMATIONPLAYER__CCTOR_OFFSET UNITYSDK_OFFSET(0x21630630)
+#define VATANIMATIONPLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x21630590)
 
-inline static constexpr unsigned int VATAnimationPlayer_TypeDefinitionIndex = 87365;
+inline static constexpr unsigned int VATAnimationPlayer_TypeDefinitionIndex = 55556;
 
 class VATAnimationPlayer : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 {
 public:
 	static ::System::Int32* StaticGet__Frame()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VATAnimationPlayer_TypeDefinitionIndex)->GetStaticField(0x12BC0);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VATAnimationPlayer_TypeDefinitionIndex)->GetStaticField(0x156A0);
 	}
 	::System::Boolean useUnifiedSpeed; // 0x58
 	::System::Byte _padding0[0x3];

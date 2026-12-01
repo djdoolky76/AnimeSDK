@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectArrayPool_TypeDefinitionIndex = 7949;
+	inline static constexpr unsigned int ObjectArrayPool_TypeDefinitionIndex = 8582;
 
 	class ObjectArrayPool : public ::System::Object
 	{

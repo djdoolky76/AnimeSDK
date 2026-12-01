@@ -6,12 +6,12 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelPrivilegeResult; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA732F0)
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES___C__DISPLAYCLASS11_0__ONRESOLVEPRIVILEGECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1FA73300)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x211962D0)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES___C__DISPLAYCLASS11_0__ONRESOLVEPRIVILEGECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x211962E0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelOnlineServices___c__DisplayClass11_0_TypeDefinitionIndex = 35564;
+	inline static constexpr unsigned int HoYoChannelOnlineServices___c__DisplayClass11_0_TypeDefinitionIndex = 36473;
 
 	class HoYoChannelOnlineServices___c__DisplayClass11_0 : public ::System::Object
 	{

@@ -5,22 +5,22 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class CLPEHLLCADI;
+class CIBGHECBBMA;
 
-#define MOLEMOLE_MONOEFFECTCONTRLLERMODULE_ENDSHAPE_SAMPLEPOINT_OFFSET UNITYSDK_OFFSET(0x62BD90)
+#define MOLEMOLE_MONOEFFECTCONTRLLERMODULE_ENDSHAPE_SAMPLEPOINT_OFFSET UNITYSDK_OFFSET(0x6D6FC0)
 
 namespace MoleMole::MonoEffectContrllerModule
 {
-	inline static constexpr unsigned int EndShape_TypeDefinitionIndex = 71550;
+	inline static constexpr unsigned int EndShape_TypeDefinitionIndex = 90854;
 
 	struct alignas(4) EndShape
 	{
 		::MoleMole::MonoEffectContrllerModule::EndShapeType ShapeType; // 0x10
 		::MoleMole::MonoEffectContrllerModule::EndShape_Circle Circle; // 0x14
 
-		::UnityEngine::Vector3 SamplePoint(::CLPEHLLCADI* randomGenerator)
+		::UnityEngine::Vector3 SamplePoint(::CIBGHECBBMA* randomGenerator)
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::CLPEHLLCADI*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTCONTRLLERMODULE_ENDSHAPE_SAMPLEPOINT_OFFSET))(this, randomGenerator);
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::CIBGHECBBMA*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTCONTRLLERMODULE_ENDSHAPE_SAMPLEPOINT_OFFSET))(this, randomGenerator);
 		}
 	};
 }

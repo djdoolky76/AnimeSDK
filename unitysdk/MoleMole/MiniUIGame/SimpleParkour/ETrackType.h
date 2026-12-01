@@ -3,7 +3,7 @@
 
 namespace MoleMole::MiniUIGame::SimpleParkour
 {
-	inline static constexpr unsigned int ETrackType_TypeDefinitionIndex = 85013;
+	inline static constexpr unsigned int ETrackType_TypeDefinitionIndex = 87246;
 
 	enum class ETrackType : ::System::Int32
 	{

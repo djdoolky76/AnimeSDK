@@ -3,7 +3,7 @@
 #include "unitysdk/System/Security/Permissions/SecurityAction.h"
 #include "unitysdk/System/Security/Permissions/SecurityAttribute.h"
 
-#define SYSTEM_SECURITY_PERMISSIONS_CODEACCESSSECURITYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3A5040)
+#define SYSTEM_SECURITY_PERMISSIONS_CODEACCESSSECURITYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F92D3E0)
 
 namespace System::Security::Permissions
 {

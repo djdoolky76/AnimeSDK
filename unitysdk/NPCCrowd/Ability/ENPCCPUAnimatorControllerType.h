@@ -3,13 +3,13 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int ENPCCPUAnimatorControllerType_TypeDefinitionIndex = 78891;
+	inline static constexpr unsigned int ENPCCPUAnimatorControllerType_TypeDefinitionIndex = 40606;
 
 	enum class ENPCCPUAnimatorControllerType : ::System::Byte
 	{
-		StateMachine = 1,
 		PathFollow = 0,
 		Bits = 1,
+		StateMachine = 1,
 		Mask = 1,
 	};
 }

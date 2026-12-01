@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_EventName_TypeDefinitionIndex = 20469;
+	inline static constexpr unsigned int PluginUIConstants_EventName_TypeDefinitionIndex = 21071;
 
 	class PluginUIConstants_EventName : public ::System::Object
 	{
@@ -55,7 +55,6 @@ namespace MiHoYo::SDK::PluginUI
 		// static const ::System::String* LOGIN_OVERSEA_ACCOUNT_LIST_LOGOUT_CONFIRM; // 0x0
 		// static const ::System::String* OVERSEA_CONSENT_BANNER_PRIVACY; // 0x0
 		// static const ::System::String* OVERSEA_CONSENT_BANNER_MANAGE_PREFERENCES; // 0x0
-		// static const ::System::String* LOGIN_OVERSEA_GOOGLE_PC_AUTH; // 0x0
 		// static const ::System::String* WEBVIEW; // 0x0
 	};
 }

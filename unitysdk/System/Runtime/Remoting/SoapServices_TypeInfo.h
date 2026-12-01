@@ -4,7 +4,7 @@
 
 namespace System::Collections { class Hashtable; }
 
-#define SYSTEM_RUNTIME_REMOTING_SOAPSERVICES_TYPEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2CE660)
+#define SYSTEM_RUNTIME_REMOTING_SOAPSERVICES_TYPEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F1E90)
 
 namespace System::Runtime::Remoting
 {
@@ -13,8 +13,8 @@ namespace System::Runtime::Remoting
 	class SoapServices_TypeInfo : public ::System::Object
 	{
 	public:
-		::System::Collections::Hashtable* Attributes; // 0x10
-		::System::Collections::Hashtable* Elements; // 0x18
+		::System::Collections::Hashtable* Elements; // 0x10
+		::System::Collections::Hashtable* Attributes; // 0x18
 
 		::System::Void _ctor()
 		{

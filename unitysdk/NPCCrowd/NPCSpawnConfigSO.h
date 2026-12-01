@@ -6,11 +6,11 @@ namespace NPCCrowd { class GraphSpawnRangeConfig; }
 namespace NPCCrowd { class SpawnRangeConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_NPCSPAWNCONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0xE126400)
+#define NPCCROWD_NPCSPAWNCONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0xFC19FD0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSpawnConfigSO_TypeDefinitionIndex = 43751;
+	inline static constexpr unsigned int NPCSpawnConfigSO_TypeDefinitionIndex = 96768;
 
 	class NPCSpawnConfigSO : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

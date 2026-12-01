@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FMHDMLBDIJC;
+class OFIKNGFFHBL;
 namespace MoleMole { class UIBangkovItemInfoWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS74_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A351420)
-#define MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS74_0__ONCLICKSPLIT_B__0_OFFSET UNITYSDK_OFFSET(0x1A351430)
-#define MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS74_0__ONCLICKSPLIT_B__1_OFFSET UNITYSDK_OFFSET(0x1A351640)
+#define MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS74_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CBE6980)
+#define MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS74_0__ONCLICKSPLIT_B__0_OFFSET UNITYSDK_OFFSET(0x1CBE6990)
+#define MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS74_0__ONCLICKSPLIT_B__1_OFFSET UNITYSDK_OFFSET(0x1CBE6B90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovItemInfoWidgetController___c__DisplayClass74_0_TypeDefinitionIndex = 69216;
+	inline static constexpr unsigned int UIBangkovItemInfoWidgetController___c__DisplayClass74_0_TypeDefinitionIndex = 47875;
 
 	class UIBangkovItemInfoWidgetController___c__DisplayClass74_0 : public ::System::Object
 	{
 	public:
-		::FMHDMLBDIJC* target; // 0x10
+		::OFIKNGFFHBL* target; // 0x10
 		::MoleMole::UIBangkovItemInfoWidgetController* __4__this; // 0x18
 		::System::Action* __9__1; // 0x20
 		::System::Int32 maxSplitNum; // 0x28

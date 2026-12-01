@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeSelectionFallback_TypeDefinitionIndex = 31131;
+	inline static constexpr unsigned int StateTreeSelectionFallback_TypeDefinitionIndex = 32040;
 
 	enum class StateTreeSelectionFallback : ::System::Byte
 	{

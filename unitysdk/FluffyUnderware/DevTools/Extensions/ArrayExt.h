@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::DevTools::Extensions
 {
-	inline static constexpr unsigned int ArrayExt_TypeDefinitionIndex = 28453;
+	inline static constexpr unsigned int ArrayExt_TypeDefinitionIndex = 29349;
 
 	class ArrayExt : public ::System::Object
 	{

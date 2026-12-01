@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+#include "unitysdk/System/Object.h"
+
+class HPJKMAGHPPF;
+class OEEFGGLNPFE_JAFHDEEMBPA;
+
+#define OEEFGGLNPFE_CIKCCLNGKPP_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x14D0D5A0)
+#define OEEFGGLNPFE_CIKCCLNGKPP_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_SINGLE__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x14D0DD10)
+#define OEEFGGLNPFE_CIKCCLNGKPP_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x14D0DD70)
+#define OEEFGGLNPFE_CIKCCLNGKPP_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x14D0DD20)
+#define OEEFGGLNPFE_CIKCCLNGKPP_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14D0D590)
+#define OEEFGGLNPFE_CIKCCLNGKPP__CTOR_OFFSET UNITYSDK_OFFSET(0x14D0D580)
+
+inline static constexpr unsigned int OEEFGGLNPFE_CIKCCLNGKPP_TypeDefinitionIndex = 79989;
+
+class OEEFGGLNPFE_CIKCCLNGKPP : public ::System::Object
+{
+public:
+	::HPJKMAGHPPF* KJOLMHCEHHM; // 0x10
+	::OEEFGGLNPFE_JAFHDEEMBPA* EDBMOELCMKG; // 0x18
+	::EFMNFHEMMBN AADBGMDGJPB; // 0x20
+	::System::Single JDGPOCBBICN; // 0x48
+	::System::Int32 MKKFGKAKCJO; // 0x4C
+	::System::Int32 CNDDLMEJBGK; // 0x50
+
+	::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + OEEFGGLNPFE_CIKCCLNGKPP__CTOR_OFFSET))(this, MKKFGKAKCJO);
+	}
+
+	::System::Void System_IDisposable_Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEEFGGLNPFE_CIKCCLNGKPP_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean MoveNext()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + OEEFGGLNPFE_CIKCCLNGKPP_MOVENEXT_OFFSET))(this);
+	}
+
+	::System::Single System_Collections_Generic_IEnumerator_System_Single__get_Current()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + OEEFGGLNPFE_CIKCCLNGKPP_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_SINGLE__GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Void System_Collections_IEnumerator_Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEEFGGLNPFE_CIKCCLNGKPP_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_IEnumerator_get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + OEEFGGLNPFE_CIKCCLNGKPP_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+	}
+};

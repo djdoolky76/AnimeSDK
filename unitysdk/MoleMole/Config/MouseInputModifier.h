@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_CONFIG_MOUSEINPUTMODIFIER_MAKEDEFAULT_OFFSET UNITYSDK_OFFSET(0x1B8B34F0)
+#define MOLEMOLE_CONFIG_MOUSEINPUTMODIFIER_MAKEDEFAULT_OFFSET UNITYSDK_OFFSET(0x1D1EF4F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int MouseInputModifier_TypeDefinitionIndex = 49165;
+	inline static constexpr unsigned int MouseInputModifier_TypeDefinitionIndex = 56440;
 
 	struct alignas(4) MouseInputModifier
 	{

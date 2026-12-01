@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIMINISCAPEMAPPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17629C50)
+#define MOLEMOLE_UIMINISCAPEMAPPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18852A40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMiniscapeMapPageController_Context_TypeDefinitionIndex = 52174;
+	inline static constexpr unsigned int UIMiniscapeMapPageController_Context_TypeDefinitionIndex = 92663;
 
 	class UIMiniscapeMapPageController_Context : public ::MoleMole::UIControllerContextBase
 	{

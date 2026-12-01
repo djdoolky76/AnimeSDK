@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPlayerAccessoryPageController_ScrollviewState_TypeDefinitionIndex = 43422;
+	inline static constexpr unsigned int UIPlayerAccessoryPageController_ScrollviewState_TypeDefinitionIndex = 90400;
 
 	enum class UIPlayerAccessoryPageController_ScrollviewState : ::System::Int32
 	{
-		NotEmpty = 2,
-		None = 0,
 		Empty = 1,
+		None = 0,
+		NotEmpty = 2,
 	};
 }

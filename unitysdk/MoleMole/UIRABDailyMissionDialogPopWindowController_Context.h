@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIRABDAILYMISSIONDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15D3CAA0)
+#define MOLEMOLE_UIRABDAILYMISSIONDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B7A19B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABDailyMissionDialogPopWindowController_Context_TypeDefinitionIndex = 87005;
+	inline static constexpr unsigned int UIRABDailyMissionDialogPopWindowController_Context_TypeDefinitionIndex = 75869;
 
 	class UIRABDailyMissionDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

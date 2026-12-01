@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Xml/Schema/XmlSchemaIdentityConstraint.h"
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAUNIQUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F653550)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAUNIQUE__CTOR_OFFSET UNITYSDK_OFFSET(0x20D49B50)
 
 namespace System::Xml::Schema
 {

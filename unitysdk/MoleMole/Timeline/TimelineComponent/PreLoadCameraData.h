@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_PRELOADCAMERADATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x14BD88E0)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_PRELOADCAMERADATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14BD88C0)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_PRELOADCAMERADATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1CC84370)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_PRELOADCAMERADATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC84350)
 
 namespace MoleMole::Timeline::TimelineComponent
 {
-	inline static constexpr unsigned int PreLoadCameraData_TypeDefinitionIndex = 57308;
+	inline static constexpr unsigned int PreLoadCameraData_TypeDefinitionIndex = 47085;
 
 	class PreLoadCameraData : public ::System::Object
 	{

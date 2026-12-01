@@ -7,11 +7,11 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define MONONOTRELATEGAMELOGIC_DYNAMICCARPLATEASSETCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x170EB770)
+#define MONONOTRELATEGAMELOGIC_DYNAMICCARPLATEASSETCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x193B9CA0)
 
 namespace MonoNotRelateGameLogic
 {
-	inline static constexpr unsigned int DynamicCarPlateAssetCfg_TypeDefinitionIndex = 84687;
+	inline static constexpr unsigned int DynamicCarPlateAssetCfg_TypeDefinitionIndex = 52337;
 
 	class DynamicCarPlateAssetCfg : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

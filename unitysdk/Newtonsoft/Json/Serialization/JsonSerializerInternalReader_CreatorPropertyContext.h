@@ -6,21 +6,22 @@
 namespace Newtonsoft::Json::Serialization { class JsonProperty; }
 namespace System { class String; }
 
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALREADER_CREATORPROPERTYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FADF6E0)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONSERIALIZERINTERNALREADER_CREATORPROPERTYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x21242CF0)
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int JsonSerializerInternalReader_CreatorPropertyContext_TypeDefinitionIndex = 7150;
+	inline static constexpr unsigned int JsonSerializerInternalReader_CreatorPropertyContext_TypeDefinitionIndex = 7155;
 
 	class JsonSerializerInternalReader_CreatorPropertyContext : public ::System::Object
 	{
 	public:
-		::System::String* Name; // 0x10
+		::Newtonsoft::Json::Serialization::JsonProperty* Property; // 0x10
 		::System::Object* Value; // 0x18
-		::Newtonsoft::Json::Serialization::JsonProperty* Property; // 0x20
-		::Newtonsoft::Json::Serialization::JsonProperty* ConstructorProperty; // 0x28
-		::System::Nullable_1<::System::Object*> Presence; // 0x30
-		::System::Boolean Used; // 0x38
+		::Newtonsoft::Json::Serialization::JsonProperty* ConstructorProperty; // 0x20
+		::System::String* Name; // 0x28
+		::System::Boolean Used; // 0x30
+		::System::Byte _padding0[0x3];
+		::System::Nullable_1<::System::Object*> Presence; // 0x34
 
 		::System::Void _ctor()
 		{

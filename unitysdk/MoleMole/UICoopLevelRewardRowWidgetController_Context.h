@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class GLAGJHKADAN;
+class EPBOHGKDBNM;
 
-#define MOLEMOLE_UICOOPLEVELREWARDROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19852770)
+#define MOLEMOLE_UICOOPLEVELREWARDROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE40000)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopLevelRewardRowWidgetController_Context_TypeDefinitionIndex = 49930;
+	inline static constexpr unsigned int UICoopLevelRewardRowWidgetController_Context_TypeDefinitionIndex = 80454;
 
 	class UICoopLevelRewardRowWidgetController_Context : public ::System::Object
 	{
 	public:
-		::GLAGJHKADAN* Cfg; // 0x10
+		::EPBOHGKDBNM* Cfg; // 0x10
 
 		::System::Void _ctor()
 		{

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_MINVALUEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB81020)
-#define SIRENIX_ODININSPECTOR_MINVALUEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB81010)
+#define SIRENIX_ODININSPECTOR_MINVALUEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212DA730)
+#define SIRENIX_ODININSPECTOR_MINVALUEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DA720)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int MinValueAttribute_TypeDefinitionIndex = 7340;
+	inline static constexpr unsigned int MinValueAttribute_TypeDefinitionIndex = 7345;
 
 	class MinValueAttribute : public ::System::Attribute
 	{

@@ -3,11 +3,11 @@
 
 namespace FluffyUnderware::Curvy::Controllers
 {
-	inline static constexpr unsigned int MovementDirection_TypeDefinitionIndex = 37714;
+	inline static constexpr unsigned int MovementDirection_TypeDefinitionIndex = 38387;
 
 	enum class MovementDirection : ::System::Int32
 	{
-		Backward = 1,
 		Forward = 0,
+		Backward = 1,
 	};
 }

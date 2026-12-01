@@ -3,7 +3,7 @@
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int ValueOrCurveType_TypeDefinitionIndex = 92411;
+	inline static constexpr unsigned int ValueOrCurveType_TypeDefinitionIndex = 43555;
 
 	enum class ValueOrCurveType : ::System::Int32
 	{

@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class MAAEMAHHFLI;
+class IEDDCMFNKEF;
 
-#define MOLEMOLE_UIZENKOVMISSIONICONROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170D4290)
+#define MOLEMOLE_UIZENKOVMISSIONICONROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193A0730)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovMissionIconRowWidgetController_Context_TypeDefinitionIndex = 48297;
+	inline static constexpr unsigned int UIZenkovMissionIconRowWidgetController_Context_TypeDefinitionIndex = 92138;
 
 	class UIZenkovMissionIconRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::MAAEMAHHFLI* EventInfo; // 0x28
+		::IEDDCMFNKEF* EventInfo; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -6,12 +6,12 @@ namespace MoleMole { class TimelineData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGTIMELINEDATA_OPENSHOWTEXTSCANTOOL_OFFSET UNITYSDK_OFFSET(0x118F4640)
-#define MOLEMOLE_CONFIGTIMELINEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x118F46D0)
+#define MOLEMOLE_CONFIGTIMELINEDATA_OPENSHOWTEXTSCANTOOL_OFFSET UNITYSDK_OFFSET(0x16E34900)
+#define MOLEMOLE_CONFIGTIMELINEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x16E34990)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigTimelineData_TypeDefinitionIndex = 91377;
+	inline static constexpr unsigned int ConfigTimelineData_TypeDefinitionIndex = 62257;
 
 	class ConfigTimelineData : public ::Foundation::MihoyoSerializedScriptableObject
 	{

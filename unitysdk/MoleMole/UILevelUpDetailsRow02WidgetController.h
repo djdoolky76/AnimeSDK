@@ -2,36 +2,36 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/ScrollViewItemWidgetController.h"
 
-class NKAFHDNBAJN;
+class ABFDNNONIEL;
 namespace MoleMole { class UIControlReference; }
 namespace MoleMole { class UIItemIconBtnSmallWidgetController; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
-template <typename T> class MEKABAIJMNM_1;
+template <typename T> class DKHLMKMHCDN_1;
 
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_KKJCBHLIDDL_OFFSET UNITYSDK_OFFSET(0x17F8C1C0)
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_NDJGMHACKGJ_OFFSET UNITYSDK_OFFSET(0x17F8C7C0)
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x17F8BBC0)
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x17F8BD40)
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x17F8BC50)
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x17F8BB60)
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x17F8C480)
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x17F8C570)
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x17F8C600)
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x17F8C6A0)
-#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x17F8C730)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_AHLCLINKHIM_OFFSET UNITYSDK_OFFSET(0x1BD4F3B0)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_MPHHDNJPCJC_OFFSET UNITYSDK_OFFSET(0x1BD4EDB0)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1BD4E7B0)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1BD4E930)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1BD4E840)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1BD4E750)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD4F070)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1BD4F160)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1BD4F1F0)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1BD4F290)
+#define MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1BD4F320)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelUpDetailsRow02WidgetController_TypeDefinitionIndex = 55662;
+	inline static constexpr unsigned int UILevelUpDetailsRow02WidgetController_TypeDefinitionIndex = 71121;
 
 	class UILevelUpDetailsRow02WidgetController : public ::MoleMole::ScrollViewItemWidgetController
 	{
 	public:
-		::NKAFHDNBAJN* _view; // 0x2F8
-		::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* JEMGKNPHNLN; // 0x300
-		::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* MHHAHNBHECH; // 0x308
+		::ABFDNNONIEL* _view; // 0x2E8
+		::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* GLMGGJMIJGM; // 0x2F0
+		::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* FMCJOLOECEI; // 0x2F8
 
 		::System::Void _ctor()
 		{
@@ -78,14 +78,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER___BASE_ONUIINIT_OFFSET))(this);
 		}
 
-		::MoleMole::UIItemIconBtnSmallWidgetController* NDJGMHACKGJ(::MEKABAIJMNM_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* KLOOKFMCDMG, ::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* LALLLNDBNIG, ::System::Int32 HPEMFJDOAKL)
+		::System::Void MPHHDNJPCJC(::System::Collections::Generic::List_1<::DKHLMKMHCDN_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*>* LNEKLIJNKPE, ::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* ANNACMNDAHE, ::System::Collections::Generic::IReadOnlyList_1<::System::Object*>* MIEOMLFJFOO)
 		{
-			return ((::MoleMole::UIItemIconBtnSmallWidgetController*(*)(::PVOID, ::MEKABAIJMNM_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*, ::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_NDJGMHACKGJ_OFFSET))(this, KLOOKFMCDMG, LALLLNDBNIG, HPEMFJDOAKL);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::DKHLMKMHCDN_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*>*, ::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*, ::System::Collections::Generic::IReadOnlyList_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_MPHHDNJPCJC_OFFSET))(this, LNEKLIJNKPE, ANNACMNDAHE, MIEOMLFJFOO);
 		}
 
-		::System::Void KKJCBHLIDDL(::System::Collections::Generic::List_1<::MEKABAIJMNM_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*>* ACKLLJFMLHL, ::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* LALLLNDBNIG, ::System::Collections::Generic::IReadOnlyList_1<::System::Object*>* BNFJGHMLGID)
+		::MoleMole::UIItemIconBtnSmallWidgetController* AHLCLINKHIM(::DKHLMKMHCDN_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* OINGNNAIINC, ::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* ANNACMNDAHE, ::System::Int32 KOHODCIHOCM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::MEKABAIJMNM_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*>*, ::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*, ::System::Collections::Generic::IReadOnlyList_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_KKJCBHLIDDL_OFFSET))(this, ACKLLJFMLHL, LALLLNDBNIG, BNFJGHMLGID);
+			return ((::MoleMole::UIItemIconBtnSmallWidgetController*(*)(::PVOID, ::DKHLMKMHCDN_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*, ::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELUPDETAILSROW02WIDGETCONTROLLER_AHLCLINKHIM_OFFSET))(this, OINGNNAIINC, ANNACMNDAHE, KOHODCIHOCM);
 		}
 	};
 }

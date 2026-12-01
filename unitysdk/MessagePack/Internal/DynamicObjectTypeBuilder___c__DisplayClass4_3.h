@@ -6,12 +6,12 @@ namespace MessagePack::Internal { class ObjectSerializationInfo_EmittableMember;
 namespace System { class Action; }
 namespace System::Reflection::Emit { class ILGenerator; }
 
-#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS4_3__BUILDFORMATTERTODYNAMICMETHOD_B__6_OFFSET UNITYSDK_OFFSET(0x1EA5E9B0)
-#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS4_3__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5E9A0)
+#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS4_3__BUILDFORMATTERTODYNAMICMETHOD_B__6_OFFSET UNITYSDK_OFFSET(0x2017F370)
+#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS4_3__CTOR_OFFSET UNITYSDK_OFFSET(0x2017F360)
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int DynamicObjectTypeBuilder___c__DisplayClass4_3_TypeDefinitionIndex = 30624;
+	inline static constexpr unsigned int DynamicObjectTypeBuilder___c__DisplayClass4_3_TypeDefinitionIndex = 31716;
 
 	template <typename T1, typename T2, typename T3>
 	class DynamicObjectTypeBuilder___c__DisplayClass4_3 : public ::System::Object

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int CameraClearFlags_TypeDefinitionIndex = 5230;
+	inline static constexpr unsigned int CameraClearFlags_TypeDefinitionIndex = 5231;
 
 	enum class CameraClearFlags : ::System::Int32
 	{

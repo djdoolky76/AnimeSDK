@@ -3,7 +3,7 @@
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int GraphBufferWriter_MODE_TypeDefinitionIndex = 30728;
+	inline static constexpr unsigned int GraphBufferWriter_MODE_TypeDefinitionIndex = 31695;
 
 	enum class GraphBufferWriter_MODE : ::System::Int32
 	{

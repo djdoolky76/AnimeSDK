@@ -8,7 +8,7 @@ namespace System { class String; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CustomEvent_1_TypeDefinitionIndex = 30274;
+	inline static constexpr unsigned int CustomEvent_1_TypeDefinitionIndex = 30391;
 
 	template <typename T>
 	class CustomEvent_1

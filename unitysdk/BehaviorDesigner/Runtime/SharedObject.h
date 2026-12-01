@@ -3,12 +3,12 @@
 
 namespace UnityEngine { class Object; }
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDOBJECT_OP_EXPLICIT_OFFSET UNITYSDK_OFFSET(0x1FD0D9A0)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD0DA60)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDOBJECT_OP_EXPLICIT_OFFSET UNITYSDK_OFFSET(0x2143E5D0)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x2143E690)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedObject_TypeDefinitionIndex = 33471;
+	inline static constexpr unsigned int SharedObject_TypeDefinitionIndex = 34379;
 
 	class SharedObject
 	{

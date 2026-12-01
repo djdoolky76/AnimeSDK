@@ -7,7 +7,7 @@ namespace UnityEngine::NAPRenderPipeline0 { template <typename T> class TProfili
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int TProfilingSampler_1_TypeDefinitionIndex = 5986;
+	inline static constexpr unsigned int TProfilingSampler_1_TypeDefinitionIndex = 5989;
 
 	template <typename T>
 	class TProfilingSampler_1 : public ::UnityEngine::NAPRenderPipeline0::ProfilingSampler

@@ -4,7 +4,7 @@
 
 namespace MoleMole::Comic::Data
 {
-	inline static constexpr unsigned int DataConfig_TypeDefinitionIndex = 32233;
+	inline static constexpr unsigned int DataConfig_TypeDefinitionIndex = 33141;
 
 	class DataConfig : public ::System::Object
 	{

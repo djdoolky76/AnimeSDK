@@ -5,12 +5,12 @@
 namespace MoleMole { class UIRABHudWidgetController; }
 namespace UnityEngine { class Camera; }
 
-#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15C54580)
-#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__DISPLAYCLASS27_0__UPDATEHUDRENDERORDER_B__0_OFFSET UNITYSDK_OFFSET(0x15C54590)
+#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186FEE50)
+#define MOLEMOLE_UIRABINLEVELBATTLEWIDGETCONTROLLER___C__DISPLAYCLASS27_0__UPDATEHUDRENDERORDER_B__0_OFFSET UNITYSDK_OFFSET(0x186FEE60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABInLevelBattleWidgetController___c__DisplayClass27_0_TypeDefinitionIndex = 71071;
+	inline static constexpr unsigned int UIRABInLevelBattleWidgetController___c__DisplayClass27_0_TypeDefinitionIndex = 78839;
 
 	class UIRABInLevelBattleWidgetController___c__DisplayClass27_0 : public ::System::Object
 	{

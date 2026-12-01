@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_ITEMICONTWEENCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x180F2A70)
+#define MOLEMOLE_ITEMICONTWEENCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD42A90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ItemIconTweenConfig_TypeDefinitionIndex = 87872;
+	inline static constexpr unsigned int ItemIconTweenConfig_TypeDefinitionIndex = 48701;
 
 	class ItemIconTweenConfig : public ::System::Object
 	{

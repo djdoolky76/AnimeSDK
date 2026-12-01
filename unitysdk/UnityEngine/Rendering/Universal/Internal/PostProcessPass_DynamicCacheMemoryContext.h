@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/CameraData.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/Internal/PostProcessPass_PostProcessContext.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_POSTPROCESSPASS_DYNAMICCACHEMEMORYCONTEXT_INIT_OFFSET UNITYSDK_OFFSET(0x8E16E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_POSTPROCESSPASS_DYNAMICCACHEMEMORYCONTEXT_INIT_OFFSET UNITYSDK_OFFSET(0x964720)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int PostProcessPass_DynamicCacheMemoryContext_TypeDefinitionIndex = 26471;
+	inline static constexpr unsigned int PostProcessPass_DynamicCacheMemoryContext_TypeDefinitionIndex = 28236;
 
 	struct alignas(8) PostProcessPass_DynamicCacheMemoryContext
 	{

@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 
-#define MOLEMOLE_TWEENQUATERNION_DFJPMOOOLHM_OFFSET UNITYSDK_OFFSET(0x162FD110)
-#define MOLEMOLE_TWEENQUATERNION_FKMOKFNLFOA_OFFSET UNITYSDK_OFFSET(0x162FD060)
-#define MOLEMOLE_TWEENQUATERNION_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x162FCFE0)
-#define MOLEMOLE_TWEENQUATERNION_PECPJKGEJKM_OFFSET UNITYSDK_OFFSET(0x162FD220)
-#define MOLEMOLE_TWEENQUATERNION_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x162FCFF0)
-#define MOLEMOLE_TWEENQUATERNION__CTOR_OFFSET UNITYSDK_OFFSET(0x162FD210)
+#define MOLEMOLE_TWEENQUATERNION_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x1B5BE1E0)
+#define MOLEMOLE_TWEENQUATERNION_HGIHKAMDCAO_OFFSET UNITYSDK_OFFSET(0x1B5BE310)
+#define MOLEMOLE_TWEENQUATERNION_INOFMBJIAOP_OFFSET UNITYSDK_OFFSET(0x1B5BE260)
+#define MOLEMOLE_TWEENQUATERNION_IPDPOPIHHBE_OFFSET UNITYSDK_OFFSET(0x1B5BE420)
+#define MOLEMOLE_TWEENQUATERNION_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x1B5BE1F0)
+#define MOLEMOLE_TWEENQUATERNION__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5BE410)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TweenQuaternion_TypeDefinitionIndex = 39945;
+	inline static constexpr unsigned int TweenQuaternion_TypeDefinitionIndex = 87296;
 
 	class TweenQuaternion
 	{
 	public:
 		::System::Boolean isLocal; // 0xA8
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Quaternion HHGILNNMNAK; // 0xAC
-		::UnityEngine::Quaternion IHEKJELGJKI; // 0xBC
+		::UnityEngine::Quaternion OPOFDMMLMAN; // 0xAC
+		::UnityEngine::Quaternion BLBDCGGGCKN; // 0xBC
 
 		::System::Void _ctor()
 		{
@@ -31,24 +31,24 @@ namespace MoleMole
 			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TWEENQUATERNION_GET_VALUE_OFFSET))(this);
 		}
 
-		::System::Void set_value(::UnityEngine::Quaternion EGEGIMGMJHN)
+		::System::Void set_value(::UnityEngine::Quaternion HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MOLEMOLE_TWEENQUATERNION_SET_VALUE_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MOLEMOLE_TWEENQUATERNION_SET_VALUE_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void DFJPMOOOLHM(::System::Single CKELPHPMECF, ::System::Boolean GNFAABJPKPN)
+		::System::Void HGIHKAMDCAO(::System::Single IJCLPBEMDIC, ::System::Boolean AGFMLEPEOGP)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TWEENQUATERNION_DFJPMOOOLHM_OFFSET))(this, CKELPHPMECF, GNFAABJPKPN);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TWEENQUATERNION_HGIHKAMDCAO_OFFSET))(this, IJCLPBEMDIC, AGFMLEPEOGP);
 		}
 
-		::System::Void FKMOKFNLFOA(::UnityEngine::Quaternion BFBELMDIAHI)
+		::System::Void IPDPOPIHHBE(::UnityEngine::Quaternion JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MOLEMOLE_TWEENQUATERNION_FKMOKFNLFOA_OFFSET))(this, BFBELMDIAHI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MOLEMOLE_TWEENQUATERNION_IPDPOPIHHBE_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void PECPJKGEJKM(::UnityEngine::Quaternion MIALFKCCCPI)
+		::System::Void INOFMBJIAOP(::UnityEngine::Quaternion GPFCLIJHAMB)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MOLEMOLE_TWEENQUATERNION_PECPJKGEJKM_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + MOLEMOLE_TWEENQUATERNION_INOFMBJIAOP_OFFSET))(this, GPFCLIJHAMB);
 		}
 	};
 }

@@ -2,23 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class FOAAPOIKKMA;
-class MIFPBGCMINO;
+class GOFKNNKPGPC;
+class IANKHDLGAEI;
 
-#define MOLEMOLE_UISOCIALCIRCLENEWSROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x182630B0)
+#define MOLEMOLE_UISOCIALCIRCLENEWSROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9A9A60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleNewsRowContext_TypeDefinitionIndex = 57274;
+	inline static constexpr unsigned int UISocialCircleNewsRowContext_TypeDefinitionIndex = 40165;
 
 	class UISocialCircleNewsRowContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::MIFPBGCMINO* LogData; // 0x28
-		::FOAAPOIKKMA* NewsData; // 0x30
-		::System::Boolean IsTimeTitle; // 0x38
-		::System::Byte _padding0[0x3];
-		::System::Int32 Day; // 0x3C
+		::IANKHDLGAEI* NewsData; // 0x28
+		::GOFKNNKPGPC* LogData; // 0x30
+		::System::Int32 Day; // 0x38
+		::System::Boolean IsTimeTitle; // 0x3C
 
 		::System::Void _ctor()
 		{

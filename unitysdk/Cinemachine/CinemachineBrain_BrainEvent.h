@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CINEMACHINE_CINEMACHINEBRAIN_BRAINEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF887E0)
+#define CINEMACHINE_CINEMACHINEBRAIN_BRAINEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x216FD710)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineBrain_BrainEvent_TypeDefinitionIndex = 34192;
+	inline static constexpr unsigned int CinemachineBrain_BrainEvent_TypeDefinitionIndex = 35100;
 
 	class CinemachineBrain_BrainEvent
 	{

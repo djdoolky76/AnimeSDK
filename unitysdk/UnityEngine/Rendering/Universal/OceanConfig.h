@@ -12,19 +12,19 @@ namespace UnityEngine { class Cubemap; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Texture2D; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_OCEANCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C9C3360)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OCEANCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C9C3170)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OCEANCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBC8770)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OCEANCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DBC8580)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int OceanConfig_TypeDefinitionIndex = 27048;
+	inline static constexpr unsigned int OceanConfig_TypeDefinitionIndex = 27997;
 
 	class OceanConfig : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_CoastlineCopyFieldNames()
 		{
-			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(OceanConfig_TypeDefinitionIndex)->GetStaticField(0x24420);
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(OceanConfig_TypeDefinitionIndex)->GetStaticField(0x257E0);
 		}
 		::System::Boolean Enabled; // 0x10
 		::System::Boolean Interactable; // 0x11

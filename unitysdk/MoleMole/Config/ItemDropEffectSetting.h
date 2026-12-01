@@ -8,11 +8,11 @@ namespace MoleMole::Config { class ConfigPosRot; }
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_ITEMDROPEFFECTSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x16428FC0)
+#define MOLEMOLE_CONFIG_ITEMDROPEFFECTSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x17612250)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ItemDropEffectSetting_TypeDefinitionIndex = 39163;
+	inline static constexpr unsigned int ItemDropEffectSetting_TypeDefinitionIndex = 50932;
 
 	class ItemDropEffectSetting : public ::System::Object
 	{

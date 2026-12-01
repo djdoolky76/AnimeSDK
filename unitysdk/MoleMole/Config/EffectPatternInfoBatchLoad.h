@@ -5,11 +5,11 @@
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_EFFECTPATTERNINFOBATCHLOAD__CTOR_OFFSET UNITYSDK_OFFSET(0x19B22D10)
+#define MOLEMOLE_CONFIG_EFFECTPATTERNINFOBATCHLOAD__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2860F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int EffectPatternInfoBatchLoad_TypeDefinitionIndex = 82474;
+	inline static constexpr unsigned int EffectPatternInfoBatchLoad_TypeDefinitionIndex = 48621;
 
 	class EffectPatternInfoBatchLoad : public ::Foundation::MihoyoSerializedScriptableObject
 	{

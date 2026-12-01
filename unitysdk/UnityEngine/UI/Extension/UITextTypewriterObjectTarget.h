@@ -7,7 +7,7 @@ namespace UnityEngine { class RectTransform; }
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITextTypewriterObjectTarget_TypeDefinitionIndex = 67932;
+	inline static constexpr unsigned int UITextTypewriterObjectTarget_TypeDefinitionIndex = 91879;
 
 	struct alignas(8) UITextTypewriterObjectTarget
 	{

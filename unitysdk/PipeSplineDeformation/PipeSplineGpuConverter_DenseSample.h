@@ -5,7 +5,7 @@
 
 namespace PipeSplineDeformation
 {
-	inline static constexpr unsigned int PipeSplineGpuConverter_DenseSample_TypeDefinitionIndex = 26499;
+	inline static constexpr unsigned int PipeSplineGpuConverter_DenseSample_TypeDefinitionIndex = 27856;
 
 	struct alignas(4) PipeSplineGpuConverter_DenseSample
 	{

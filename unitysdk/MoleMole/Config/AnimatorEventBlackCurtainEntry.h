@@ -6,12 +6,12 @@ namespace MoleMole::Config { class AnimatorEvent; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTBLACKCURTAINENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x174EAAC0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTBLACKCURTAINENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x174EABD0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTBLACKCURTAINENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x1BE8BB00)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTBLACKCURTAINENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE8BC10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventBlackCurtainEntry_TypeDefinitionIndex = 57282;
+	inline static constexpr unsigned int AnimatorEventBlackCurtainEntry_TypeDefinitionIndex = 68349;
 
 	class AnimatorEventBlackCurtainEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{

@@ -5,12 +5,12 @@
 
 namespace FlowCanvas::Nodes { class XORMerge; }
 
-#define FLOWCANVAS_NODES_XORMERGE___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF179F0)
-#define FLOWCANVAS_NODES_XORMERGE___C__DISPLAYCLASS4_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1EF17A00)
+#define FLOWCANVAS_NODES_XORMERGE___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x205F1AA0)
+#define FLOWCANVAS_NODES_XORMERGE___C__DISPLAYCLASS4_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x205F1AB0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int XORMerge___c__DisplayClass4_0_TypeDefinitionIndex = 29347;
+	inline static constexpr unsigned int XORMerge___c__DisplayClass4_0_TypeDefinitionIndex = 30131;
 
 	class XORMerge___c__DisplayClass4_0 : public ::System::Object
 	{

@@ -3,17 +3,17 @@
 #include "unitysdk/System/Threading/CancellationToken.h"
 #include "unitysdk/System/Object.h"
 
-class CFMGIKJLMBJ;
-class HKNDDPEJAKF;
+class CABLNCKLPOP;
+class LHBJBALOCAD;
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_VIEWOBJECT_DONJON_EXITDONJONUTILS___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x132422A0)
-#define FOUNDATION_VIEWOBJECT_DONJON_EXITDONJONUTILS___C__DISPLAYCLASS3_0__REQUESTBIGSCENEDUNGEONEND_B__0_OFFSET UNITYSDK_OFFSET(0x132422B0)
+#define FOUNDATION_VIEWOBJECT_DONJON_EXITDONJONUTILS___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1777B500)
+#define FOUNDATION_VIEWOBJECT_DONJON_EXITDONJONUTILS___C__DISPLAYCLASS3_0__REQUESTBIGSCENEDUNGEONEND_B__0_OFFSET UNITYSDK_OFFSET(0x1777B510)
 
 namespace Foundation::ViewObject::Donjon
 {
-	inline static constexpr unsigned int ExitDonjonUtils___c__DisplayClass3_0_TypeDefinitionIndex = 43276;
+	inline static constexpr unsigned int ExitDonjonUtils___c__DisplayClass3_0_TypeDefinitionIndex = 39920;
 
 	class ExitDonjonUtils___c__DisplayClass3_0 : public ::System::Object
 	{
@@ -27,9 +27,9 @@ namespace Foundation::ViewObject::Donjon
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FOUNDATION_VIEWOBJECT_DONJON_EXITDONJONUTILS___C__DISPLAYCLASS3_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _RequestBigSceneDungeonEnd_b__0(::HKNDDPEJAKF* rsp, ::System::Collections::Generic::List_1<::CFMGIKJLMBJ*>* ntfs)
+		::System::Void _RequestBigSceneDungeonEnd_b__0(::CABLNCKLPOP* rsp, ::System::Collections::Generic::List_1<::LHBJBALOCAD*>* ntfs)
 		{
-			return ((::System::Void(*)(::PVOID, ::HKNDDPEJAKF*, ::System::Collections::Generic::List_1<::CFMGIKJLMBJ*>*))((::PBYTE)hIl2Cpp + FOUNDATION_VIEWOBJECT_DONJON_EXITDONJONUTILS___C__DISPLAYCLASS3_0__REQUESTBIGSCENEDUNGEONEND_B__0_OFFSET))(this, rsp, ntfs);
+			return ((::System::Void(*)(::PVOID, ::CABLNCKLPOP*, ::System::Collections::Generic::List_1<::LHBJBALOCAD*>*))((::PBYTE)hIl2Cpp + FOUNDATION_VIEWOBJECT_DONJON_EXITDONJONUTILS___C__DISPLAYCLASS3_0__REQUESTBIGSCENEDUNGEONEND_B__0_OFFSET))(this, rsp, ntfs);
 		}
 	};
 }

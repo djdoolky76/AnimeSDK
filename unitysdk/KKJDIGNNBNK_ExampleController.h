@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWindowController.h"
+#include "unitysdk/OCMLJFHFPGB.h"
+
+class HJHDHIOGGAI;
+class KKJDIGNNBNK;
+
+#define KKJDIGNNBNK_EXAMPLECONTROLLER_GET_COMPONENTCLASSIDS_OFFSET UNITYSDK_OFFSET(0x17E7D5F0)
+#define KKJDIGNNBNK_EXAMPLECONTROLLER_GET_EVENTSMASK_OFFSET UNITYSDK_OFFSET(0x17E7D5C0)
+#define KKJDIGNNBNK_EXAMPLECONTROLLER_MGEDMDHBADK_OFFSET UNITYSDK_OFFSET(0x17E7D7E0)
+#define KKJDIGNNBNK_EXAMPLECONTROLLER_ONEVENT_OFFSET UNITYSDK_OFFSET(0x17E7D600)
+#define KKJDIGNNBNK_EXAMPLECONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x17E7D650)
+#define KKJDIGNNBNK_EXAMPLECONTROLLER_PKOAEMHKFGA_OFFSET UNITYSDK_OFFSET(0x17E7D770)
+#define KKJDIGNNBNK_EXAMPLECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x17E7D7C0)
+#define KKJDIGNNBNK_EXAMPLECONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x17E7D7D0)
+
+inline static constexpr unsigned int KKJDIGNNBNK_ExampleController_TypeDefinitionIndex = 52134;
+
+class KKJDIGNNBNK_ExampleController : public ::MoleMole::UIWindowController
+{
+public:
+	::OCMLJFHFPGB _eventsMask; // 0x318
+	::Il2CppArray<::System::Int32>* MICAOHFEPDO; // 0x358
+	::KKJDIGNNBNK* DDDBLHKLDNO; // 0x360
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KKJDIGNNBNK_EXAMPLECONTROLLER__CTOR_OFFSET))(this);
+	}
+
+	::OCMLJFHFPGB get_EventsMask()
+	{
+		return ((::OCMLJFHFPGB(*)(::PVOID))((::PBYTE)hIl2Cpp + KKJDIGNNBNK_EXAMPLECONTROLLER_GET_EVENTSMASK_OFFSET))(this);
+	}
+
+	::Il2CppArray<::System::Int32>* get_ComponentClassIds()
+	{
+		return ((::Il2CppArray<::System::Int32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + KKJDIGNNBNK_EXAMPLECONTROLLER_GET_COMPONENTCLASSIDS_OFFSET))(this);
+	}
+
+	::System::Void OnEvent(::HJHDHIOGGAI* evt)
+	{
+		return ((::System::Void(*)(::PVOID, ::HJHDHIOGGAI*))((::PBYTE)hIl2Cpp + KKJDIGNNBNK_EXAMPLECONTROLLER_ONEVENT_OFFSET))(this, evt);
+	}
+
+	::System::Void OnUIInit()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KKJDIGNNBNK_EXAMPLECONTROLLER_ONUIINIT_OFFSET))(this);
+	}
+
+	::System::Void __base_OnUIInit()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KKJDIGNNBNK_EXAMPLECONTROLLER___BASE_ONUIINIT_OFFSET))(this);
+	}
+
+	::System::Void PKOAEMHKFGA()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KKJDIGNNBNK_EXAMPLECONTROLLER_PKOAEMHKFGA_OFFSET))(this);
+	}
+
+	::System::Void MGEDMDHBADK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KKJDIGNNBNK_EXAMPLECONTROLLER_MGEDMDHBADK_OFFSET))(this);
+	}
+};

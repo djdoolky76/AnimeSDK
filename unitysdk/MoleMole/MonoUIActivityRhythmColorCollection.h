@@ -6,12 +6,12 @@
 namespace MoleMole { class MonoUIColorCollection; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_MONOUIACTIVITYRHYTHMCOLORCOLLECTION_SETDISKCOLOR_OFFSET UNITYSDK_OFFSET(0x10D43200)
-#define MOLEMOLE_MONOUIACTIVITYRHYTHMCOLORCOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x10D43310)
+#define MOLEMOLE_MONOUIACTIVITYRHYTHMCOLORCOLLECTION_SETDISKCOLOR_OFFSET UNITYSDK_OFFSET(0x12AC0FF0)
+#define MOLEMOLE_MONOUIACTIVITYRHYTHMCOLORCOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x12AC1100)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUIActivityRhythmColorCollection_TypeDefinitionIndex = 70392;
+	inline static constexpr unsigned int MonoUIActivityRhythmColorCollection_TypeDefinitionIndex = 94005;
 
 	class MonoUIActivityRhythmColorCollection : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

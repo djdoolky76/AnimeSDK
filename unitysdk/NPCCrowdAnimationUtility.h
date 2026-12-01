@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Jobs/TransformAccessArray.h"
 
-#define NPCCROWDANIMATIONUTILITY_RESIZETRANSFORMACCESSARRAY_OFFSET UNITYSDK_OFFSET(0xB2F4860)
-#define NPCCROWDANIMATIONUTILITY__CTOR_OFFSET UNITYSDK_OFFSET(0xB2F49F0)
+#define NPCCROWDANIMATIONUTILITY_RESIZETRANSFORMACCESSARRAY_OFFSET UNITYSDK_OFFSET(0x108C87F0)
+#define NPCCROWDANIMATIONUTILITY__CTOR_OFFSET UNITYSDK_OFFSET(0x108C8980)
 
-inline static constexpr unsigned int NPCCrowdAnimationUtility_TypeDefinitionIndex = 91813;
+inline static constexpr unsigned int NPCCrowdAnimationUtility_TypeDefinitionIndex = 45565;
 
 class NPCCrowdAnimationUtility : public ::System::Object
 {

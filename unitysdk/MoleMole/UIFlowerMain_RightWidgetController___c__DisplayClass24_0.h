@@ -5,12 +5,12 @@
 namespace MoleMole { class UIFlowerMainListWidgetController_Data; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16ECEE30)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS24_0__INITFILTER_B__9_OFFSET UNITYSDK_OFFSET(0x16ECEE40)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19478550)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__DISPLAYCLASS24_0__INITFILTER_B__9_OFFSET UNITYSDK_OFFSET(0x19478560)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFlowerMain_RightWidgetController___c__DisplayClass24_0_TypeDefinitionIndex = 46866;
+	inline static constexpr unsigned int UIFlowerMain_RightWidgetController___c__DisplayClass24_0_TypeDefinitionIndex = 50413;
 
 	class UIFlowerMain_RightWidgetController___c__DisplayClass24_0 : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINESUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1B92EF30)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINESUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D16EC80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLineSubSystem_TypeDefinitionIndex = 83882;
+	inline static constexpr unsigned int ConfigZipLineSubSystem_TypeDefinitionIndex = 87843;
 
 	class ConfigZipLineSubSystem : public ::Foundation::MihoyoSerializedScriptableObject
 	{

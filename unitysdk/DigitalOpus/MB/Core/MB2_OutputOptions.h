@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB2_OutputOptions_TypeDefinitionIndex = 96219;
+	inline static constexpr unsigned int MB2_OutputOptions_TypeDefinitionIndex = 100265;
 
 	enum class MB2_OutputOptions : ::System::Int32
 	{

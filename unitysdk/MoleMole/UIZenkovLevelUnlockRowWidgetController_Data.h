@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0xE53DF50)
+#define MOLEMOLE_UIZENKOVLEVELUNLOCKROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x17390350)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovLevelUnlockRowWidgetController_Data_TypeDefinitionIndex = 78451;
+	inline static constexpr unsigned int UIZenkovLevelUnlockRowWidgetController_Data_TypeDefinitionIndex = 65571;
 
 	class UIZenkovLevelUnlockRowWidgetController_Data : public ::System::Object
 	{

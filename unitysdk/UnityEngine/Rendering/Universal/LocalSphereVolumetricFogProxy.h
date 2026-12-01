@@ -4,34 +4,34 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_LOCALSPHEREVOLUMETRICFOGPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1EA4F850)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LOCALSPHEREVOLUMETRICFOGPROXY_REFRESHMPB_OFFSET UNITYSDK_OFFSET(0x1EA4F8A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LOCALSPHEREVOLUMETRICFOGPROXY_START_OFFSET UNITYSDK_OFFSET(0x1EA4FBD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LOCALSPHEREVOLUMETRICFOGPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA4FCA0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LOCALSPHEREVOLUMETRICFOGPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4FC20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LOCALSPHEREVOLUMETRICFOGPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x20025860)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LOCALSPHEREVOLUMETRICFOGPROXY_REFRESHMPB_OFFSET UNITYSDK_OFFSET(0x200258B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LOCALSPHEREVOLUMETRICFOGPROXY_START_OFFSET UNITYSDK_OFFSET(0x20025BE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LOCALSPHEREVOLUMETRICFOGPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x20025CB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LOCALSPHEREVOLUMETRICFOGPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x20025C30)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LocalSphereVolumetricFogProxy_TypeDefinitionIndex = 26347;
+	inline static constexpr unsigned int LocalSphereVolumetricFogProxy_TypeDefinitionIndex = 27428;
 
 	class LocalSphereVolumetricFogProxy : public ::UnityEngine::MonoBehaviour
 	{
 	public:
+		static ::System::Int32* StaticGet__LocalSphereFogFadeRanges()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LocalSphereVolumetricFogProxy_TypeDefinitionIndex)->GetStaticField(0x6610);
+		}
 		static ::System::Int32* StaticGet__FogScatterColor()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LocalSphereVolumetricFogProxy_TypeDefinitionIndex)->GetStaticField(0x6060);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LocalSphereVolumetricFogProxy_TypeDefinitionIndex)->GetStaticField(0x6614);
 		}
 		static ::System::Int32* StaticGet__LocalSphereFogParams1()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LocalSphereVolumetricFogProxy_TypeDefinitionIndex)->GetStaticField(0x6064);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LocalSphereVolumetricFogProxy_TypeDefinitionIndex)->GetStaticField(0x6618);
 		}
 		static ::System::Int32* StaticGet__LocalSphereFogFadeFlags()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LocalSphereVolumetricFogProxy_TypeDefinitionIndex)->GetStaticField(0x6068);
-		}
-		static ::System::Int32* StaticGet__LocalSphereFogFadeRanges()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LocalSphereVolumetricFogProxy_TypeDefinitionIndex)->GetStaticField(0x606C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LocalSphereVolumetricFogProxy_TypeDefinitionIndex)->GetStaticField(0x661C);
 		}
 		::UnityEngine::Color fogScatterColor; // 0x18
 		::System::Single fadePow; // 0x28

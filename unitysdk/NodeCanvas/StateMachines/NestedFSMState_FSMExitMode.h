@@ -3,11 +3,11 @@
 
 namespace NodeCanvas::StateMachines
 {
-	inline static constexpr unsigned int NestedFSMState_FSMExitMode_TypeDefinitionIndex = 30579;
+	inline static constexpr unsigned int NestedFSMState_FSMExitMode_TypeDefinitionIndex = 31291;
 
 	enum class NestedFSMState_FSMExitMode : ::System::Int32
 	{
-		PauseAndResume = 1,
 		StopAndRestart = 0,
+		PauseAndResume = 1,
 	};
 }

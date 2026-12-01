@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLOWCANVAS_NODES_FLOATDIVIDE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1DE97940)
-#define FLOWCANVAS_NODES_FLOATDIVIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE97950)
+#define FLOWCANVAS_NODES_FLOATDIVIDE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F4E4E40)
+#define FLOWCANVAS_NODES_FLOATDIVIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E4E50)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int FloatDivide_TypeDefinitionIndex = 29763;
+	inline static constexpr unsigned int FloatDivide_TypeDefinitionIndex = 30724;
 
 	class FloatDivide
 	{

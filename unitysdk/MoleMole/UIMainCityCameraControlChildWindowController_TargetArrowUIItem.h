@@ -8,17 +8,17 @@ namespace MoleMole { class UIGeneralTargetArrowWidgetController; }
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIMAINCITYCAMERACONTROLCHILDWINDOWCONTROLLER_TARGETARROWUIITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x183E5270)
+#define MOLEMOLE_UIMAINCITYCAMERACONTROLCHILDWINDOWCONTROLLER_TARGETARROWUIITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4A8650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityCameraControlChildWindowController_TargetArrowUIItem_TypeDefinitionIndex = 80710;
+	inline static constexpr unsigned int UIMainCityCameraControlChildWindowController_TargetArrowUIItem_TypeDefinitionIndex = 54925;
 
 	class UIMainCityCameraControlChildWindowController_TargetArrowUIItem : public ::System::Object
 	{
 	public:
-		::MoleMole::UIGeneralTargetArrowWidgetController* widget; // 0x10
-		::UnityEngine::Transform* targetTransform; // 0x18
+		::UnityEngine::Transform* targetTransform; // 0x10
+		::MoleMole::UIGeneralTargetArrowWidgetController* widget; // 0x18
 		::System::String* key; // 0x20
 		::MoleMole::UIMainCityCameraControlChildWindowController_TargetArrowUIItem_State state; // 0x28
 		::UnityEngine::Vector3 offset; // 0x2C

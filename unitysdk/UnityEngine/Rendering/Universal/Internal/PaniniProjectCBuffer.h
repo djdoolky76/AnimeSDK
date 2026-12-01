@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int PaniniProjectCBuffer_TypeDefinitionIndex = 27094;
+	inline static constexpr unsigned int PaniniProjectCBuffer_TypeDefinitionIndex = 27260;
 
 	struct alignas(4) PaniniProjectCBuffer
 	{

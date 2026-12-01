@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_EPICPURCHASEEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D506B10)
+#define MIHOYO_SDK_PC_OS_EPICPURCHASEEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB13130)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int EpicPurchaseExtension_TypeDefinitionIndex = 19810;
+	inline static constexpr unsigned int EpicPurchaseExtension_TypeDefinitionIndex = 20386;
 
 	class EpicPurchaseExtension : public ::System::Object
 	{

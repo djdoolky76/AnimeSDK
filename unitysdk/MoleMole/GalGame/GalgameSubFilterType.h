@@ -3,7 +3,7 @@
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalgameSubFilterType_TypeDefinitionIndex = 39102;
+	inline static constexpr unsigned int GalgameSubFilterType_TypeDefinitionIndex = 50252;
 
 	enum class GalgameSubFilterType : ::System::Int32
 	{

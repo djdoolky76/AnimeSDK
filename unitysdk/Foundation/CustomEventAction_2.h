@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int CustomEventAction_2_TypeDefinitionIndex = 7833;
+	inline static constexpr unsigned int CustomEventAction_2_TypeDefinitionIndex = 7902;
 
 	template <typename T1, typename T2>
 	class CustomEventAction_2 : public ::Foundation::AbstractCustomEvent

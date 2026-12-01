@@ -12,13 +12,14 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class CALIGLPABNP;
-class EGOJNNIFDJJ;
-class EKHEOJOFLLA;
-class EOLDCFLNKHC;
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
-class OJGOIAPCKBN;
+class BDKCNHEEMHL;
+class BFAELJJHGPK;
+class HPABMHIGJKF;
+class IEAIGMHOHFH;
+class LCNOKPIKJGM;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
+class MMOPEGONCLP;
 namespace MoleMole::Config { class NpcAccessoryVoConfig; }
 namespace MoleMole::Config { class NpcMontageConfig; }
 namespace System { class Object; }
@@ -27,88 +28,91 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Animator; }
 
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_BUILDENTITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0xFFDC870)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0xFFD96B0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_CREATECROWDNPC_OFFSET UNITYSDK_OFFSET(0xFFDF010)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_CREATENORMALNPC_OFFSET UNITYSDK_OFFSET(0xFFDEBD0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0xFFD97B0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0xFFD9620)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0xFFDBCE0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0xFFDA570)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0xFFDC790)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETANIMATIONRANDOMSTARTTIMERANGE_OFFSET UNITYSDK_OFFSET(0xFFDF960)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0xFFD97A0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETOMITLEVEL_OFFSET UNITYSDK_OFFSET(0xFFDE760)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INITCROWDNPCANIMATION_OFFSET UNITYSDK_OFFSET(0xFFDFA10)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INITCROWDNPCCOLLIDER_OFFSET UNITYSDK_OFFSET(0xFFE0530)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INITNORMALNPCANIMATION_OFFSET UNITYSDK_OFFSET(0xFFE11E0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INITNPCNAME_OFFSET UNITYSDK_OFFSET(0xFFE0260)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0xFFDBD40)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0xFFDA5F0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_ONCUSTOMSETENABLE_OFFSET UNITYSDK_OFFSET(0xFFE1050)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_ONPOSTENTITYDISSOCIATE_OFFSET UNITYSDK_OFFSET(0xFFE1920)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_ONPOSTENTITYREADY_OFFSET UNITYSDK_OFFSET(0xFFE0B30)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0xFFDC600)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0xFFDBBA0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_POSTPROCESSENTITY_OFFSET UNITYSDK_OFFSET(0xFFDF650)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_RANDOMLOOPSTATENORMALIZEDTIMEASYNC_OFFSET UNITYSDK_OFFSET(0xFFE18B0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_REGISTERNORMALNPCPERCEPTIONTARGET_OFFSET UNITYSDK_OFFSET(0xFFE0DE0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_SETPARAMETER_OFFSET UNITYSDK_OFFSET(0xFFE1670)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_TRYGETNPCPERFTAG_OFFSET UNITYSDK_OFFSET(0xFFDE890)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_TRYRENAMESERVERNPCROOTGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0xFFE05E0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT__CCTOR_OFFSET UNITYSDK_OFFSET(0xFFE19F0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0xFFE19E0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT__INITNPCONENABLE_OFFSET UNITYSDK_OFFSET(0xFFE0C30)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0xFFE1A10)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0xFFE1A20)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_BUILDENTITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0x1B8D3CB0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1B8CF320)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_CREATECROWDNPC_OFFSET UNITYSDK_OFFSET(0x1B8D5000)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_CREATENORMALNPC_OFFSET UNITYSDK_OFFSET(0x1B8D4B80)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1B8CF420)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1B8CF290)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1B8D1B70)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1B8D02E0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1B8D2660)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETANIMATIONRANDOMSTARTTIMERANGE_OFFSET UNITYSDK_OFFSET(0x1B8D5930)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETEFFECTIVENPCID_OFFSET UNITYSDK_OFFSET(0x1B8D2780)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1B8CF410)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETOMITLEVEL_OFFSET UNITYSDK_OFFSET(0x1B8D4710)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INITCROWDNPCANIMATION_OFFSET UNITYSDK_OFFSET(0x1B8D59E0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INITCROWDNPCCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1B8D64F0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INITNORMALNPCANIMATION_OFFSET UNITYSDK_OFFSET(0x1B8D71A0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INITNPCNAME_OFFSET UNITYSDK_OFFSET(0x1B8D6220)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1B8D1BD0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1B8D0360)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_ISCROWDNPC_OFFSET UNITYSDK_OFFSET(0x1B8D3B90)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_ONCUSTOMSETENABLE_OFFSET UNITYSDK_OFFSET(0x1B8D7000)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_ONPOSTENTITYDISSOCIATE_OFFSET UNITYSDK_OFFSET(0x1B8D7900)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_ONPOSTENTITYREADY_OFFSET UNITYSDK_OFFSET(0x1B8D6B00)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1B8D24D0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1B8D1A30)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_POSTPROCESSENTITY_OFFSET UNITYSDK_OFFSET(0x1B8D5640)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_RANDOMLOOPSTATENORMALIZEDTIMEASYNC_OFFSET UNITYSDK_OFFSET(0x1B8D7880)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_REGISTERNORMALNPCPERCEPTIONTARGET_OFFSET UNITYSDK_OFFSET(0x1B8D6D90)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_SETPARAMETER_OFFSET UNITYSDK_OFFSET(0x1B8D7640)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_TRYGETNPCPERFTAG_OFFSET UNITYSDK_OFFSET(0x1B8D4840)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_TRYRENAMESERVERNPCROOTGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x1B8D65A0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B8D79D0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8D79C0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT__INITNPCONENABLE_OFFSET UNITYSDK_OFFSET(0x1B8D6C00)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1B8D79F0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1B8D7A00)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigNpcSubTrait_TypeDefinitionIndex = 62237;
+	inline static constexpr unsigned int ConfigNpcSubTrait_TypeDefinitionIndex = 63504;
 
 	class ConfigNpcSubTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
 	public:
 		static ::MoleMole::PerformanceSettingProfile_ENPCOmitLevel* StaticGet_debugSimulateOmitLevel()
 		{
-			return (::MoleMole::PerformanceSettingProfile_ENPCOmitLevel*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x12900);
-		}
-		static ::System::Boolean* StaticGet_debugCullAll()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x12904);
-		}
-		static ::System::Boolean* StaticGet_debugPrintCullVo()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x12905);
+			return (::MoleMole::PerformanceSettingProfile_ENPCOmitLevel*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x152C0);
 		}
 		static ::System::Boolean* StaticGet_debugUseDynamicUnloadPriority()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x12906);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x152C4);
+		}
+		static ::System::Boolean* StaticGet_debugPrintCullVo()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x152C5);
 		}
 		static ::System::Boolean* StaticGet_debugOverrideOmitLevel()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x12907);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x152C6);
+		}
+		static ::System::Boolean* StaticGet_debugCullAll()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x152C7);
 		}
 		static ::System::Boolean* StaticGet_enablePlatformCull()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x12908);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait_TypeDefinitionIndex)->GetStaticField(0x152C8);
 		}
-		::System::Collections::Generic::List_1<::MoleMole::Config::NpcAccessoryVoConfig*>* AccessoryList; // 0x18
-		::System::String* Name; // 0x20
-		::System::String* ColliderKey; // 0x28
-		::System::Collections::Generic::List_1<::MoleMole::Config::NpcMontageConfig*>* MontageConfigs; // 0x30
-		::System::Single RandomStartTimeRangeMax; // 0x38
-		::System::Boolean CustomRandomStartTimeRange; // 0x3C
-		::System::Boolean DisableFadeInOut; // 0x3D
-		::System::Byte _padding0[0x2];
-		::System::Int32 NpcID; // 0x40
-		::System::Single RandomStartTimeRangeMin; // 0x44
-		::System::Boolean IsUsePlayerSkin; // 0x48
-		::System::Boolean InitEntityDisable; // 0x49
-		::System::Boolean EnableAnimationStateMachine; // 0x4A
-		::System::Boolean ActionRandomStartTime; // 0x4B
-		::System::Int32 DynamicUnloadPriority; // 0x4C
-		::System::Int32 ActionID; // 0x50
+		::System::String* Name; // 0x18
+		::System::String* ColliderKey; // 0x20
+		::System::Collections::Generic::List_1<::MoleMole::Config::NpcMontageConfig*>* MontageConfigs; // 0x28
+		::System::Collections::Generic::List_1<::MoleMole::Config::NpcAccessoryVoConfig*>* AccessoryList; // 0x30
+		::System::Int32 NpcID; // 0x38
+		::System::Int32 DynamicUnloadPriority; // 0x3C
+		::System::Boolean InitEntityDisable; // 0x40
+		::System::Boolean EnableAnimationStateMachine; // 0x41
+		::System::Boolean EnableCrowdDistanceCulling; // 0x42
+		::System::Boolean DisableFadeInOut; // 0x43
+		::System::Boolean IsUsePlayerSkin; // 0x44
+		::System::Boolean CustomRandomStartTimeRange; // 0x45
+		::System::Boolean ActionRandomStartTime; // 0x46
+		::System::Byte _padding0[0x1];
+		::System::Int32 ActionID; // 0x48
+		::System::Single RandomStartTimeRangeMax; // 0x4C
+		::System::Single RandomStartTimeRangeMin; // 0x50
 
 		::System::Void _ctor()
 		{
@@ -135,9 +139,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -155,24 +159,34 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::ConfigNpcSubTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::ConfigNpcSubTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::ConfigNpcSubTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::ConfigNpcSubTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::ConfigNpcSubTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
-		::System::Boolean GenerateComponent(::EKHEOJOFLLA* buildContext)
+		::System::Boolean GenerateComponent(::LCNOKPIKJGM* buildContext)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
+		}
+
+		static ::System::Boolean IsCrowdNpc(::System::Int32 npcId)
+		{
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_ISCROWDNPC_OFFSET))(npcId);
+		}
+
+		::System::Int32 GetEffectiveNpcId(::BFAELJJHGPK* serverInfo)
+		{
+			return ((::System::Int32(*)(::PVOID, ::BFAELJJHGPK*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETEFFECTIVENPCID_OFFSET))(this, serverInfo);
 		}
 
 		::System::Boolean BuildEntityComponent(::Foundation::ViewObject::EntityBuildContext& buildContext)
@@ -185,14 +199,14 @@ namespace MoleMole::Config
 			return ((::MoleMole::PerformanceSettingProfile_ENPCOmitLevel(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETOMITLEVEL_OFFSET))();
 		}
 
-		static ::System::Boolean CreateCrowdNpc(::Foundation::ViewObject::EntityBuildContext& buildContext, ::System::Int32 npcID, ::OJGOIAPCKBN* npcTemplate, ::CALIGLPABNP* monsterTemplate, ::UnityEngine::Vector3 bornPosition, ::UnityEngine::Quaternion bornQuaternion, ::System::Boolean disableFadeInOut, ::System::Collections::Generic::List_1<::MoleMole::Config::NpcAccessoryVoConfig*>* accessoryVoConfigList)
+		static ::System::Boolean CreateCrowdNpc(::Foundation::ViewObject::EntityBuildContext& buildContext, ::System::Int32 npcID, ::HPABMHIGJKF* npcTemplate, ::IEAIGMHOHFH* monsterTemplate, ::UnityEngine::Vector3 bornPosition, ::UnityEngine::Quaternion bornQuaternion, ::System::Boolean disableFadeInOut, ::System::Collections::Generic::List_1<::MoleMole::Config::NpcAccessoryVoConfig*>* accessoryVoConfigList)
 		{
-			return ((::System::Boolean(*)(::Foundation::ViewObject::EntityBuildContext&, ::System::Int32, ::OJGOIAPCKBN*, ::CALIGLPABNP*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::System::Boolean, ::System::Collections::Generic::List_1<::MoleMole::Config::NpcAccessoryVoConfig*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_CREATECROWDNPC_OFFSET))(buildContext, npcID, npcTemplate, monsterTemplate, bornPosition, bornQuaternion, disableFadeInOut, accessoryVoConfigList);
+			return ((::System::Boolean(*)(::Foundation::ViewObject::EntityBuildContext&, ::System::Int32, ::HPABMHIGJKF*, ::IEAIGMHOHFH*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::System::Boolean, ::System::Collections::Generic::List_1<::MoleMole::Config::NpcAccessoryVoConfig*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_CREATECROWDNPC_OFFSET))(buildContext, npcID, npcTemplate, monsterTemplate, bornPosition, bornQuaternion, disableFadeInOut, accessoryVoConfigList);
 		}
 
-		static ::System::Boolean CreateNormalNpc(::Foundation::ViewObject::EntityBuildContext& buildContext, ::System::Int32 npcID, ::CALIGLPABNP* monsterTemplate, ::UnityEngine::Vector3 bornPosition, ::UnityEngine::Quaternion bornQuaternion, ::System::Boolean disableFadeInOut)
+		static ::System::Boolean CreateNormalNpc(::Foundation::ViewObject::EntityBuildContext& buildContext, ::System::Int32 npcID, ::IEAIGMHOHFH* monsterTemplate, ::UnityEngine::Vector3 bornPosition, ::UnityEngine::Quaternion bornQuaternion, ::System::Boolean disableFadeInOut)
 		{
-			return ((::System::Boolean(*)(::Foundation::ViewObject::EntityBuildContext&, ::System::Int32, ::CALIGLPABNP*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_CREATENORMALNPC_OFFSET))(buildContext, npcID, monsterTemplate, bornPosition, bornQuaternion, disableFadeInOut);
+			return ((::System::Boolean(*)(::Foundation::ViewObject::EntityBuildContext&, ::System::Int32, ::IEAIGMHOHFH*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_CREATENORMALNPC_OFFSET))(buildContext, npcID, monsterTemplate, bornPosition, bornQuaternion, disableFadeInOut);
 		}
 
 		::System::Void PostProcessEntity(::MoleMole::EntityHandle entityHandle)
@@ -260,9 +274,9 @@ namespace MoleMole::Config
 			return ((::System::ValueTuple_2<::System::Single, ::System::Single>(*)(::System::Boolean, ::System::Boolean, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_GETANIMATIONRANDOMSTARTTIMERANGE_OFFSET))(randomStart, customRange, rangeMin, rangeMax);
 		}
 
-		static ::EOLDCFLNKHC* TryGetNpcPerfTag(::Foundation::ViewObject::ViewObjectHandle memberHandle, ::EGOJNNIFDJJ* memberComp)
+		static ::BDKCNHEEMHL* TryGetNpcPerfTag(::Foundation::ViewObject::ViewObjectHandle memberHandle, ::MMOPEGONCLP* memberComp)
 		{
-			return ((::EOLDCFLNKHC*(*)(::Foundation::ViewObject::ViewObjectHandle, ::EGOJNNIFDJJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_TRYGETNPCPERFTAG_OFFSET))(memberHandle, memberComp);
+			return ((::BDKCNHEEMHL*(*)(::Foundation::ViewObject::ViewObjectHandle, ::MMOPEGONCLP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_TRYGETNPCPERFTAG_OFFSET))(memberHandle, memberComp);
 		}
 
 		::System::Void OnPostEntityDissociate(::MoleMole::EntityHandle entityHandle)
@@ -270,14 +284,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT_ONPOSTENTITYDISSOCIATE_OFFSET))(this, entityHandle);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 
-		::System::Boolean __base_GenerateComponent(::EKHEOJOFLLA* P0)
+		::System::Boolean __base_GenerateComponent(::LCNOKPIKJGM* P0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
 		}
 	};
 }

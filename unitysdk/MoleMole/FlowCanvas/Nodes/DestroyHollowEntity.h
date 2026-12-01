@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_DESTROYHOLLOWENTITY_INVOKE_OFFSET UNITYSDK_OFFSET(0x1B4AABA0)
-#define MOLEMOLE_FLOWCANVAS_NODES_DESTROYHOLLOWENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4AAD10)
+#define MOLEMOLE_FLOWCANVAS_NODES_DESTROYHOLLOWENTITY_INVOKE_OFFSET UNITYSDK_OFFSET(0x13CF5700)
+#define MOLEMOLE_FLOWCANVAS_NODES_DESTROYHOLLOWENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x13CF5930)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int DestroyHollowEntity_TypeDefinitionIndex = 87405;
+	inline static constexpr unsigned int DestroyHollowEntity_TypeDefinitionIndex = 40466;
 
 	class DestroyHollowEntity
 	{

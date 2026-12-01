@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class AGLAPKDIHHE;
+class LNDMHMPEIBC;
+
+#define HOCAEGOMPEF_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x20ADA080)
+#define HOCAEGOMPEF_KNGCGJHLJLB_OFFSET UNITYSDK_OFFSET(0x20ADA0F0)
+#define HOCAEGOMPEF_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x20ADC6D0)
+#define HOCAEGOMPEF__CTOR_OFFSET UNITYSDK_OFFSET(0x20ADC740)
+
+inline static constexpr unsigned int HOCAEGOMPEF_TypeDefinitionIndex = 29887;
+
+class HOCAEGOMPEF : public ::System::Object
+{
+public:
+	::AGLAPKDIHHE* AFHLHMJNDLP; // 0x10
+	::LNDMHMPEIBC* MMCMHNKFKNI; // 0x18
+	::AGLAPKDIHHE* ALFKAENENEM; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOCAEGOMPEF__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OCBKAGJIFII()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOCAEGOMPEF_OCBKAGJIFII_OFFSET))(this);
+	}
+
+	::System::Void KNGCGJHLJLB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOCAEGOMPEF_KNGCGJHLJLB_OFFSET))(this);
+	}
+
+	::HOCAEGOMPEF* KBMCCJFGBFI(::AGLAPKDIHHE* OJPIHHCBGEA, ::AGLAPKDIHHE* IHEOKKINOOE, ::LNDMHMPEIBC* OFEELLAKHGG)
+	{
+		return ((::HOCAEGOMPEF*(*)(::PVOID, ::AGLAPKDIHHE*, ::AGLAPKDIHHE*, ::LNDMHMPEIBC*))((::PBYTE)hIl2Cpp + HOCAEGOMPEF_KBMCCJFGBFI_OFFSET))(this, OJPIHHCBGEA, IHEOKKINOOE, OFEELLAKHGG);
+	}
+};

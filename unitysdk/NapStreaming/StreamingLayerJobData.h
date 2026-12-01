@@ -5,14 +5,15 @@
 
 namespace NapStreaming { class NapStreamingData_StreamingLayerData; }
 
-#define NAPSTREAMING_STREAMINGLAYERJOBDATA_ISVALID_OFFSET UNITYSDK_OFFSET(0x6EA2E0)
-#define NAPSTREAMING_STREAMINGLAYERJOBDATA_UPDATEREALDISTANCE_OFFSET UNITYSDK_OFFSET(0x6EA3A0)
-#define NAPSTREAMING_STREAMINGLAYERJOBDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x6EA350)
-#define NAPSTREAMING_STREAMINGLAYERJOBDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x6EA330)
+#define NAPSTREAMING_STREAMINGLAYERJOBDATA_ISVALID_OFFSET UNITYSDK_OFFSET(0x78C250)
+#define NAPSTREAMING_STREAMINGLAYERJOBDATA_UPDATEREALDISTANCE_1_OFFSET UNITYSDK_OFFSET(0x78C320)
+#define NAPSTREAMING_STREAMINGLAYERJOBDATA_UPDATEREALDISTANCE_OFFSET UNITYSDK_OFFSET(0x78C310)
+#define NAPSTREAMING_STREAMINGLAYERJOBDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x78C2C0)
+#define NAPSTREAMING_STREAMINGLAYERJOBDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x78C2A0)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int StreamingLayerJobData_TypeDefinitionIndex = 47234;
+	inline static constexpr unsigned int StreamingLayerJobData_TypeDefinitionIndex = 41493;
 
 	struct alignas(4) StreamingLayerJobData
 	{
@@ -44,6 +45,11 @@ namespace NapStreaming
 		::System::Void UpdateRealDistance(::System::Single coefficient, ::System::Boolean isViewPort, ::System::Single preloadDistance)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Boolean, ::System::Single))((::PBYTE)hIl2Cpp + NAPSTREAMING_STREAMINGLAYERJOBDATA_UPDATEREALDISTANCE_OFFSET))(this, coefficient, isViewPort, preloadDistance);
+		}
+
+		::System::Void UpdateRealDistance_1(::System::Single coefficient, ::System::Boolean isViewPort, ::System::Single preloadDistance, ::System::Single hlodCoefficient)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Boolean, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + NAPSTREAMING_STREAMINGLAYERJOBDATA_UPDATEREALDISTANCE_1_OFFSET))(this, coefficient, isViewPort, preloadDistance, hlodCoefficient);
 		}
 	};
 }

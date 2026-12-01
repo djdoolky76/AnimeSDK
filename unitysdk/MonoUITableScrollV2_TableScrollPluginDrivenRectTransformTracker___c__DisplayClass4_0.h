@@ -5,7 +5,7 @@
 class MonoUITableScrollV2_TableScrollPluginDrivenRectTransformTracker;
 namespace UnityEngine { class RectTransform; }
 
-inline static constexpr unsigned int MonoUITableScrollV2_TableScrollPluginDrivenRectTransformTracker___c__DisplayClass4_0_TypeDefinitionIndex = 40086;
+inline static constexpr unsigned int MonoUITableScrollV2_TableScrollPluginDrivenRectTransformTracker___c__DisplayClass4_0_TypeDefinitionIndex = 41740;
 
 struct alignas(8) MonoUITableScrollV2_TableScrollPluginDrivenRectTransformTracker___c__DisplayClass4_0
 {

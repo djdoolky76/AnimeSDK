@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::Curvy::ThirdParty::LibTessDotNet
 {
-	inline static constexpr unsigned int ElementType_TypeDefinitionIndex = 28481;
+	inline static constexpr unsigned int ElementType_TypeDefinitionIndex = 29377;
 
 	enum class ElementType : ::System::Int32
 	{

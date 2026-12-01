@@ -5,13 +5,13 @@
 
 namespace MoleMole { class GlobalIlluminationProfileContext; }
 
-#define MOLEMOLE_COMMANDLINEGLOBALILLUMINATION_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x131C5A70)
-#define MOLEMOLE_COMMANDLINEGLOBALILLUMINATION_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x131C5B80)
-#define MOLEMOLE_COMMANDLINEGLOBALILLUMINATION__CTOR_OFFSET UNITYSDK_OFFSET(0x131C5B40)
+#define MOLEMOLE_COMMANDLINEGLOBALILLUMINATION_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x1450E130)
+#define MOLEMOLE_COMMANDLINEGLOBALILLUMINATION_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x1450E240)
+#define MOLEMOLE_COMMANDLINEGLOBALILLUMINATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1450E200)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineGlobalIllumination_TypeDefinitionIndex = 66617;
+	inline static constexpr unsigned int CommandLineGlobalIllumination_TypeDefinitionIndex = 64723;
 
 	class CommandLineGlobalIllumination
 	{
@@ -23,14 +23,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEGLOBALILLUMINATION__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineGlobalIllumination* ALEKEEINDAO(::MoleMole::GlobalIlluminationProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineGlobalIllumination* ICBKMNGPBJL(::MoleMole::GlobalIlluminationProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineGlobalIllumination*(*)(::PVOID, ::MoleMole::GlobalIlluminationProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEGLOBALILLUMINATION_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineGlobalIllumination*(*)(::PVOID, ::MoleMole::GlobalIlluminationProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEGLOBALILLUMINATION_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::GlobalIlluminationProfileContext* PMKOMFHNKOE(::MoleMole::GlobalIlluminationProfileContext* LJBPECKCCEA)
+		::MoleMole::GlobalIlluminationProfileContext* PEPACCOCMBP(::MoleMole::GlobalIlluminationProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::GlobalIlluminationProfileContext*(*)(::PVOID, ::MoleMole::GlobalIlluminationProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEGLOBALILLUMINATION_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::GlobalIlluminationProfileContext*(*)(::PVOID, ::MoleMole::GlobalIlluminationProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEGLOBALILLUMINATION_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

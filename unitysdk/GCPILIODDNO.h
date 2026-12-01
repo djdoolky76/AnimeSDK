@@ -1,0 +1,99 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LLJPPKIGDCN.h"
+#include "unitysdk/FlexBuffers/FlxMap.h"
+#include "unitysdk/FlexBuffers/FlxValue.h"
+
+class DLDPEBOMLKJ;
+class EEDKBBELBEL;
+class HHFJBIHLFKG;
+class LODKMMPEDHL;
+class MCMCOLAGFFI;
+class OGINGNBBIHJ;
+namespace MoleMole::Config { class DynamicString; }
+namespace System { class Object; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define GCPILIODDNO_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0x1389B330)
+#define GCPILIODDNO_EKOKEINNKMF_OFFSET UNITYSDK_OFFSET(0x1389B2B0)
+#define GCPILIODDNO_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x1389AF80)
+#define GCPILIODDNO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1389AF20)
+#define GCPILIODDNO_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1389B440)
+#define GCPILIODDNO_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x1389B4C0)
+#define GCPILIODDNO_IDJNBBKJLLG_OFFSET UNITYSDK_OFFSET(0x1389BA80)
+#define GCPILIODDNO_IHNGLGGEJPP_OFFSET UNITYSDK_OFFSET(0x1389B430)
+#define GCPILIODDNO_OIFOOHMPOKJ_OFFSET UNITYSDK_OFFSET(0x1389AE80)
+#define GCPILIODDNO_PFPIAAPBPFL_OFFSET UNITYSDK_OFFSET(0x1389B9E0)
+#define GCPILIODDNO_PLOOHEBPPKH_OFFSET UNITYSDK_OFFSET(0x1389BBE0)
+#define GCPILIODDNO__CTOR_OFFSET UNITYSDK_OFFSET(0x1389B9D0)
+
+inline static constexpr unsigned int GCPILIODDNO_TypeDefinitionIndex = 50336;
+
+class GCPILIODDNO : public ::LLJPPKIGDCN
+{
+public:
+	::System::Collections::Generic::List_1<::MCMCOLAGFFI*>* PPJEBJHECEI; // 0x20
+	::System::Collections::Generic::List_1<::MCMCOLAGFFI*>* IHOENJCEHGF; // 0x28
+	::MoleMole::Config::DynamicString* CGFFBDFOPMB; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GCPILIODDNO__CTOR_OFFSET))(this);
+	}
+
+	::HHFJBIHLFKG* OIFOOHMPOKJ(::OGINGNBBIHJ* LFHJOJHLNCF, ::EEDKBBELBEL* FEDKEGKPIPC, ::DLDPEBOMLKJ* BENPLKKMLGC)
+	{
+		return ((::HHFJBIHLFKG*(*)(::PVOID, ::OGINGNBBIHJ*, ::EEDKBBELBEL*, ::DLDPEBOMLKJ*))((::PBYTE)hIl2Cpp + GCPILIODDNO_OIFOOHMPOKJ_OFFSET))(this, LFHJOJHLNCF, FEDKEGKPIPC, BENPLKKMLGC);
+	}
+
+	::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + GCPILIODDNO_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+	}
+
+	::System::Void EKOKEINNKMF(::System::Action_1<::System::Object*>* FBOBPCBMJCP)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Action_1<::System::Object*>*))((::PBYTE)hIl2Cpp + GCPILIODDNO_EKOKEINNKMF_OFFSET))(this, FBOBPCBMJCP);
+	}
+
+	::LLJPPKIGDCN* DFKGBHLNJNB()
+	{
+		return ((::LLJPPKIGDCN*(*)(::PVOID))((::PBYTE)hIl2Cpp + GCPILIODDNO_DFKGBHLNJNB_OFFSET))(this);
+	}
+
+	::System::Int32 IHNGLGGEJPP()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + GCPILIODDNO_IHNGLGGEJPP_OFFSET))(this);
+	}
+
+	::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + GCPILIODDNO_FROMFLX_OFFSET))(this, HJONGEBNAHE);
+	}
+
+	::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + GCPILIODDNO_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
+	}
+
+	::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + GCPILIODDNO_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+	}
+
+	::HHFJBIHLFKG* PFPIAAPBPFL(::OGINGNBBIHJ* JHCNJMPAMGC, ::EEDKBBELBEL* HKHKMBJKEBI, ::DLDPEBOMLKJ* JCDFFNBNOJL)
+	{
+		return ((::HHFJBIHLFKG*(*)(::PVOID, ::OGINGNBBIHJ*, ::EEDKBBELBEL*, ::DLDPEBOMLKJ*))((::PBYTE)hIl2Cpp + GCPILIODDNO_PFPIAAPBPFL_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
+	}
+
+	static ::GCPILIODDNO* IDJNBBKJLLG(::FlexBuffers::FlxValue HJONGEBNAHE)
+	{
+		return ((::GCPILIODDNO*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + GCPILIODDNO_IDJNBBKJLLG_OFFSET))(HJONGEBNAHE);
+	}
+
+	static ::GCPILIODDNO* PLOOHEBPPKH(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::GCPILIODDNO*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + GCPILIODDNO_PLOOHEBPPKH_OFFSET))(EIPIDIJDGME, GNAOALKJCNK);
+	}
+};

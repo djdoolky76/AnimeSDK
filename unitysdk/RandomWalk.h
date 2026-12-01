@@ -4,11 +4,11 @@
 
 namespace UnityEngine::AI { class NavMeshAgent; }
 
-#define RANDOMWALK_START_OFFSET UNITYSDK_OFFSET(0x1374C8E0)
-#define RANDOMWALK_UPDATE_OFFSET UNITYSDK_OFFSET(0x1374C9B0)
-#define RANDOMWALK__CTOR_OFFSET UNITYSDK_OFFSET(0x1374CAB0)
+#define RANDOMWALK_START_OFFSET UNITYSDK_OFFSET(0x153C4910)
+#define RANDOMWALK_UPDATE_OFFSET UNITYSDK_OFFSET(0x153C49E0)
+#define RANDOMWALK__CTOR_OFFSET UNITYSDK_OFFSET(0x153C4AE0)
 
-inline static constexpr unsigned int RandomWalk_TypeDefinitionIndex = 75090;
+inline static constexpr unsigned int RandomWalk_TypeDefinitionIndex = 56717;
 
 class RandomWalk : public ::UnityEngine::MonoBehaviour
 {

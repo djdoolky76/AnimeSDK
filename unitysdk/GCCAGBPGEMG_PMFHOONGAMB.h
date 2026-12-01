@@ -1,0 +1,99 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class GCCAGBPGEMG;
+class GCCAGBPGEMG_FGEMKCMEPHO;
+namespace System { class String; }
+namespace UnityEngine { class RenderTexture; }
+namespace UnityEngine::Events { class UnityAction; }
+
+#define GCCAGBPGEMG_PMFHOONGAMB_CKKCCIHBEMH_OFFSET UNITYSDK_OFFSET(0x1682CAD0)
+#define GCCAGBPGEMG_PMFHOONGAMB_DPKGGNJDCEE_OFFSET UNITYSDK_OFFSET(0x1682CF40)
+#define GCCAGBPGEMG_PMFHOONGAMB_GKPCOMNNLLD_OFFSET UNITYSDK_OFFSET(0x1682B830)
+#define GCCAGBPGEMG_PMFHOONGAMB_HEJLEPBLDFI_OFFSET UNITYSDK_OFFSET(0x1682BF40)
+#define GCCAGBPGEMG_PMFHOONGAMB_KCIONFJAPBG_OFFSET UNITYSDK_OFFSET(0x1682BEE0)
+#define GCCAGBPGEMG_PMFHOONGAMB_MLHBEKFMCBO_OFFSET UNITYSDK_OFFSET(0x1682B710)
+#define GCCAGBPGEMG_PMFHOONGAMB_OJOHGDOENDG_OFFSET UNITYSDK_OFFSET(0x1682D0E0)
+#define GCCAGBPGEMG_PMFHOONGAMB_PEFEFAMGDAN_OFFSET UNITYSDK_OFFSET(0x1682C890)
+#define GCCAGBPGEMG_PMFHOONGAMB_PGCPNHAJAHJ_OFFSET UNITYSDK_OFFSET(0x1682C900)
+#define GCCAGBPGEMG_PMFHOONGAMB_PGIPNALPDPK_OFFSET UNITYSDK_OFFSET(0x1682B610)
+#define GCCAGBPGEMG_PMFHOONGAMB_PINLCPFCCBA_OFFSET UNITYSDK_OFFSET(0x1682BDA0)
+#define GCCAGBPGEMG_PMFHOONGAMB_PMJFNOPPGEN_OFFSET UNITYSDK_OFFSET(0x1682BE70)
+#define GCCAGBPGEMG_PMFHOONGAMB__CTOR_OFFSET UNITYSDK_OFFSET(0x1682B600)
+
+inline static constexpr unsigned int GCCAGBPGEMG_PMFHOONGAMB_TypeDefinitionIndex = 81393;
+
+class GCCAGBPGEMG_PMFHOONGAMB : public ::System::Object
+{
+public:
+	::GCCAGBPGEMG* FNBOEMNMCMG; // 0x10
+	::UnityEngine::Events::UnityAction* IFIJLOOABNI; // 0x18
+	::UnityEngine::Events::UnityAction* PHDKMPIAPFO; // 0x20
+	::GCCAGBPGEMG_FGEMKCMEPHO* HOKHFLNCJHK; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean PGIPNALPDPK()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_PGIPNALPDPK_OFFSET))(this);
+	}
+
+	::System::Boolean MLHBEKFMCBO()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_MLHBEKFMCBO_OFFSET))(this);
+	}
+
+	::System::String* GKPCOMNNLLD()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_GKPCOMNNLLD_OFFSET))(this);
+	}
+
+	::System::Void PINLCPFCCBA()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_PINLCPFCCBA_OFFSET))(this);
+	}
+
+	::UnityEngine::Events::UnityAction* PMJFNOPPGEN()
+	{
+		return ((::UnityEngine::Events::UnityAction*(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_PMJFNOPPGEN_OFFSET))(this);
+	}
+
+	::UnityEngine::RenderTexture* KCIONFJAPBG()
+	{
+		return ((::UnityEngine::RenderTexture*(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_KCIONFJAPBG_OFFSET))(this);
+	}
+
+	::System::Void HEJLEPBLDFI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_HEJLEPBLDFI_OFFSET))(this);
+	}
+
+	::UnityEngine::Events::UnityAction* PEFEFAMGDAN()
+	{
+		return ((::UnityEngine::Events::UnityAction*(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_PEFEFAMGDAN_OFFSET))(this);
+	}
+
+	::System::Void PGCPNHAJAHJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_PGCPNHAJAHJ_OFFSET))(this);
+	}
+
+	::System::Single CKKCCIHBEMH()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_CKKCCIHBEMH_OFFSET))(this);
+	}
+
+	::System::String* DPKGGNJDCEE()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_DPKGGNJDCEE_OFFSET))(this);
+	}
+
+	::System::Single OJOHGDOENDG()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCAGBPGEMG_PMFHOONGAMB_OJOHGDOENDG_OFFSET))(this);
+	}
+};

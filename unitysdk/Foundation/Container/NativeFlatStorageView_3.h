@@ -4,7 +4,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeFlatStorageView_3_TypeDefinitionIndex = 9098;
+	inline static constexpr unsigned int NativeFlatStorageView_3_TypeDefinitionIndex = 9084;
 
 	template <typename T1, typename T2, typename T3>
 	struct alignas(8) NativeFlatStorageView_3

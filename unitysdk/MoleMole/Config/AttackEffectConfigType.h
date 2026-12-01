@@ -3,11 +3,11 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AttackEffectConfigType_TypeDefinitionIndex = 54215;
+	inline static constexpr unsigned int AttackEffectConfigType_TypeDefinitionIndex = 45885;
 
 	enum class AttackEffectConfigType : ::System::Int32
 	{
-		Standard = 1,
 		Custom = 0,
+		Standard = 1,
 	};
 }

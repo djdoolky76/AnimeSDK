@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/GeneralTopTipShow.h"
 
-class PBJKEMDGJFN;
+class AENGMFJAEAF;
 
-#define MOLEMOLE_BANGKOVQUESTTOPTIPSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x163DA880)
-#define MOLEMOLE_BANGKOVQUESTTOPTIPSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x163DA860)
-#define MOLEMOLE_BANGKOVQUESTTOPTIPSHOW___BASE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x163DAA40)
+#define MOLEMOLE_BANGKOVQUESTTOPTIPSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x14E17A60)
+#define MOLEMOLE_BANGKOVQUESTTOPTIPSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x14E17A40)
+#define MOLEMOLE_BANGKOVQUESTTOPTIPSHOW___BASE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x14E17C20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BangkovQuestTopTipShow_TypeDefinitionIndex = 40609;
+	inline static constexpr unsigned int BangkovQuestTopTipShow_TypeDefinitionIndex = 66599;
 
 	class BangkovQuestTopTipShow : public ::MoleMole::GeneralTopTipShow
 	{
 	public:
-		::PBJKEMDGJFN* _context; // 0x30
+		::AENGMFJAEAF* _context; // 0x30
 
-		::System::Void _ctor(::PBJKEMDGJFN* context)
+		::System::Void _ctor(::AENGMFJAEAF* context)
 		{
-			return ((::System::Void(*)(::PVOID, ::PBJKEMDGJFN*))((::PBYTE)hIl2Cpp + MOLEMOLE_BANGKOVQUESTTOPTIPSHOW__CTOR_OFFSET))(this, context);
+			return ((::System::Void(*)(::PVOID, ::AENGMFJAEAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_BANGKOVQUESTTOPTIPSHOW__CTOR_OFFSET))(this, context);
 		}
 
 		::System::Void OnProcess()

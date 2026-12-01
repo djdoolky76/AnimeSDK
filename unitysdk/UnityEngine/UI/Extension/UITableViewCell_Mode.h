@@ -3,13 +3,13 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITableViewCell_Mode_TypeDefinitionIndex = 54522;
+	inline static constexpr unsigned int UITableViewCell_Mode_TypeDefinitionIndex = 68119;
 
 	enum class UITableViewCell_Mode : ::System::Int32
 	{
-		CalcEvery = 2,
 		CalcOnce = 1,
 		NoCalc = 3,
+		CalcEvery = 2,
 		Fixed = 0,
 	};
 }

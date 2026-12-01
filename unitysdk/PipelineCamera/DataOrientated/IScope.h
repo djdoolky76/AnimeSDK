@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int IScope_TypeDefinitionIndex = 36408;
+	inline static constexpr unsigned int IScope_TypeDefinitionIndex = 37326;
 
 	class IScope
 	{

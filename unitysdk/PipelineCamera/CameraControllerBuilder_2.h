@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraControllerBuilder_2_TypeDefinitionIndex = 36162;
+	inline static constexpr unsigned int CameraControllerBuilder_2_TypeDefinitionIndex = 37079;
 
 	template <typename T1, typename T2>
 	class CameraControllerBuilder_2 : public ::System::Object

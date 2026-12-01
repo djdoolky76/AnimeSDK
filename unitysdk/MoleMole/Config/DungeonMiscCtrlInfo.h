@@ -1,26 +1,26 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LBIHODCHCPC.h"
+#include "unitysdk/FBGKFCOKNOJ.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class FKNIEPCILLG;
+class LODKMMPEDHL;
 
-#define MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0xFACD6A0)
-#define MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_FROMFLX_OFFSET UNITYSDK_OFFSET(0xFACD290)
-#define MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_IAEALJJMOKA_OFFSET UNITYSDK_OFFSET(0xFACD700)
-#define MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_PDHKICNJNGG_OFFSET UNITYSDK_OFFSET(0xFACD310)
-#define MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xFACD930)
+#define MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x125BDD50)
+#define MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x125BDCF0)
+#define MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_FROMFLX_OFFSET UNITYSDK_OFFSET(0x125BD8E0)
+#define MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x125BD960)
+#define MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x125BDF80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int DungeonMiscCtrlInfo_TypeDefinitionIndex = 69281;
+	inline static constexpr unsigned int DungeonMiscCtrlInfo_TypeDefinitionIndex = 77821;
 
 	class DungeonMiscCtrlInfo : public ::System::Object
 	{
 	public:
-		::LBIHODCHCPC CtrlType; // 0x10
+		::FBGKFCOKNOJ CtrlType; // 0x10
 		::System::Boolean EnableCtrl; // 0x14
 
 		::System::Void _ctor()
@@ -28,24 +28,24 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean FromFlx(::FlexBuffers::FlxValue HHIJHDFHPOI)
+		::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_FROMFLX_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_FROMFLX_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_FROMBINARY_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 
-		::System::Boolean IAEALJJMOKA(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_IAEALJJMOKA_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean PDHKICNJNGG(::FlexBuffers::FlxMap HHIJHDFHPOI)
+		::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_PDHKICNJNGG_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DUNGEONMISCCTRLINFO_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 	};
 }

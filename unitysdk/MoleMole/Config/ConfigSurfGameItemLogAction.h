@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMLOGACTION_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1B92CE50)
-#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMLOGACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1B92CE90)
+#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMLOGACTION_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1D16CFC0)
+#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMLOGACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D16D000)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSurfGameItemLogAction_TypeDefinitionIndex = 47366;
+	inline static constexpr unsigned int ConfigSurfGameItemLogAction_TypeDefinitionIndex = 58718;
 
 	class ConfigSurfGameItemLogAction : public ::MoleMole::Config::ConfigSurfGameItemAction
 	{

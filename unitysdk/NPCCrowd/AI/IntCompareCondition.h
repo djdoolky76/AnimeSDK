@@ -4,12 +4,12 @@
 #include "unitysdk/NPCCrowd/AI/IntValueGetterType.h"
 #include "unitysdk/NPCCrowd/AI/ConditionContext.h"
 
-#define NPCCROWD_AI_INTCOMPARECONDITION_CHECK_OFFSET UNITYSDK_OFFSET(0xEE722D0)
-#define NPCCROWD_AI_INTCOMPARECONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0xEE722C0)
+#define NPCCROWD_AI_INTCOMPARECONDITION_CHECK_OFFSET UNITYSDK_OFFSET(0x11F155C0)
+#define NPCCROWD_AI_INTCOMPARECONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0x11F155B0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int IntCompareCondition_TypeDefinitionIndex = 87122;
+	inline static constexpr unsigned int IntCompareCondition_TypeDefinitionIndex = 81682;
 
 	class IntCompareCondition : public ::NPCCrowd::AI::CompareCondition
 	{

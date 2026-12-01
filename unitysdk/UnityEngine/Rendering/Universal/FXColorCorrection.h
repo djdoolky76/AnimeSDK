@@ -18,14 +18,14 @@ namespace UnityEngine::Rendering::Universal { class FXColorCorrection_GradientPa
 namespace UnityEngine::Rendering::Universal { class FXColorCorrection_SaturationLutMaskModeParameter; }
 namespace UnityEngine::Rendering::Universal { class FXColorCorrection_WeatherConfigScriptableObjectParameter; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_GET_WEATHERCONFIGWEIGHT_OFFSET UNITYSDK_OFFSET(0x1CA42020)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_ISLUTWITHMASKACTIVE_OFFSET UNITYSDK_OFFSET(0x1CA42080)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_VALIDATELUT_OFFSET UNITYSDK_OFFSET(0x1CA42130)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA422C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_GET_WEATHERCONFIGWEIGHT_OFFSET UNITYSDK_OFFSET(0x1DF685E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_ISLUTWITHMASKACTIVE_OFFSET UNITYSDK_OFFSET(0x1DF68640)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_VALIDATELUT_OFFSET UNITYSDK_OFFSET(0x1DF686F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF68880)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int FXColorCorrection_TypeDefinitionIndex = 27257;
+	inline static constexpr unsigned int FXColorCorrection_TypeDefinitionIndex = 27566;
 
 	class FXColorCorrection : public ::UnityEngine::NAPRenderPipeline0::FXColorCorrection_NativeSRP
 	{
@@ -54,65 +54,67 @@ namespace UnityEngine::Rendering::Universal
 		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* sceneSpecialPPSSaturationRampValue3; // 0x1C0
 		::UnityEngine::NAPRenderPipeline0::BoolParameter* applySaturationLutToUberPost; // 0x1C8
 		::UnityEngine::Rendering::Universal::FXColorCorrection_SaturationLutMaskModeParameter* saturationLutMaskMode; // 0x1D0
-		::UnityEngine::NAPRenderPipeline0::MinFloatParameter* sceneSpecialPPSIgnoreRidus; // 0x1D8
-		::UnityEngine::NAPRenderPipeline0::MinFloatParameter* sceneSpecialPPSRadiusAlphaPow; // 0x1E0
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* sceneSpecialPPSEmissionColor; // 0x1E8
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* sceneSpecialSkySaturation; // 0x1F0
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* useLutWithMask; // 0x1F8
-		::UnityEngine::Rendering::Universal::FXColorCorrection_FxMaskLutModeParameter* lutWithMaskMode; // 0x200
-		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* clipPlaneForLut; // 0x208
-		::UnityEngine::NAPRenderPipeline0::FloatParameter* clipPlaneLutExposureMulti; // 0x210
-		::UnityEngine::NAPRenderPipeline0::TextureParameter* lutWithMaskTex; // 0x218
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* lutWithMaskContribution; // 0x220
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* enableLocalLightControl; // 0x228
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* localLightIntensityMultiplier; // 0x230
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* localFogIntensity; // 0x238
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* indirectSpecularIntensity; // 0x240
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* enableLightShaft; // 0x248
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* lightShaftThreshold; // 0x250
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* lightShaftIntensity; // 0x258
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* lightShaftColorClamp; // 0x260
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* lightShaftColor; // 0x268
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* lightShaftLength; // 0x270
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* lightShaftFadeLength; // 0x278
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* lightShaftBlur; // 0x280
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* lightShaftUseCustomCenter; // 0x288
-		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* lightShaftCustomCenter; // 0x290
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* fxLightShaftMaskOn; // 0x298
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* lightShaftIgnoreSceneDepthMask; // 0x2A0
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* ForceUseMsaa; // 0x2A8
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* toneColorOffset; // 0x2B0
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* toneColorIntensity; // 0x2B8
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* overrideWeatherConfig; // 0x2C0
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* rainDropColor; // 0x2C8
-		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* wetnessNoiseClamp; // 0x2D0
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* rainDropSplashColor; // 0x2D8
-		::UnityEngine::NAPRenderPipeline0::ClampedIntParameter* rainDropSplashCount; // 0x2E0
-		::UnityEngine::NAPRenderPipeline0::FloatParameter* distanceFogStart; // 0x2E8
-		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* fogHorizontalGradient; // 0x2F0
-		::UnityEngine::NAPRenderPipeline0::FloatParameter* heightFogHeight; // 0x2F8
-		::UnityEngine::NAPRenderPipeline0::FloatParameter* heightFogStart; // 0x300
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* volumetricFogColor; // 0x308
-		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* skyVerticalGradient; // 0x310
-		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* skyHorizontalGradient; // 0x318
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* skyHorizontalHeight; // 0x320
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* skyHorizontalOffset; // 0x328
-		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* skyCloudHorizontalGradient; // 0x330
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* sunDiscColor; // 0x338
-		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* layer1MiddleCloudGradient; // 0x340
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* layer1CloudAroundSunColor; // 0x348
-		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* layer2MiddleCloudGradient; // 0x350
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* layer2CloudAroundSunColor; // 0x358
-		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* layer3MiddleCloudGradient; // 0x360
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* layer3CloudAroundSunColor; // 0x368
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* sceneLutContribution; // 0x370
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* ambientSkyColor; // 0x378
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* ambientEquatorColor; // 0x380
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* ambientGroundColor; // 0x388
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* overrideWeatherGIConfig; // 0x390
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* skyColor; // 0x398
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* middleColor; // 0x3A0
-		::UnityEngine::NAPRenderPipeline0::ColorParameter* groundColor; // 0x3A8
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* appliyFxCCInSRGB; // 0x1D8
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* invertIntensity; // 0x1E0
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* toneColorOffset; // 0x1E8
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* toneColorIntensity; // 0x1F0
+		::UnityEngine::NAPRenderPipeline0::MinFloatParameter* sceneSpecialPPSIgnoreRidus; // 0x1F8
+		::UnityEngine::NAPRenderPipeline0::MinFloatParameter* sceneSpecialPPSRadiusAlphaPow; // 0x200
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* sceneSpecialPPSEmissionColor; // 0x208
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* sceneSpecialSkySaturation; // 0x210
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* useLutWithMask; // 0x218
+		::UnityEngine::Rendering::Universal::FXColorCorrection_FxMaskLutModeParameter* lutWithMaskMode; // 0x220
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* clipPlaneForLut; // 0x228
+		::UnityEngine::NAPRenderPipeline0::FloatParameter* clipPlaneLutExposureMulti; // 0x230
+		::UnityEngine::NAPRenderPipeline0::TextureParameter* lutWithMaskTex; // 0x238
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* lutWithMaskContribution; // 0x240
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* enableLocalLightControl; // 0x248
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* localLightIntensityMultiplier; // 0x250
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* localFogIntensity; // 0x258
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* indirectSpecularIntensity; // 0x260
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* enableLightShaft; // 0x268
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* lightShaftThreshold; // 0x270
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* lightShaftIntensity; // 0x278
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* lightShaftColorClamp; // 0x280
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* lightShaftColor; // 0x288
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* lightShaftLength; // 0x290
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* lightShaftFadeLength; // 0x298
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* lightShaftBlur; // 0x2A0
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* lightShaftUseCustomCenter; // 0x2A8
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* lightShaftCustomCenter; // 0x2B0
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* fxLightShaftMaskOn; // 0x2B8
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* lightShaftIgnoreSceneDepthMask; // 0x2C0
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* ForceUseMsaa; // 0x2C8
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* overrideWeatherConfig; // 0x2D0
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* rainDropColor; // 0x2D8
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* wetnessNoiseClamp; // 0x2E0
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* rainDropSplashColor; // 0x2E8
+		::UnityEngine::NAPRenderPipeline0::ClampedIntParameter* rainDropSplashCount; // 0x2F0
+		::UnityEngine::NAPRenderPipeline0::FloatParameter* distanceFogStart; // 0x2F8
+		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* fogHorizontalGradient; // 0x300
+		::UnityEngine::NAPRenderPipeline0::FloatParameter* heightFogHeight; // 0x308
+		::UnityEngine::NAPRenderPipeline0::FloatParameter* heightFogStart; // 0x310
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* volumetricFogColor; // 0x318
+		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* skyVerticalGradient; // 0x320
+		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* skyHorizontalGradient; // 0x328
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* skyHorizontalHeight; // 0x330
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* skyHorizontalOffset; // 0x338
+		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* skyCloudHorizontalGradient; // 0x340
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* sunDiscColor; // 0x348
+		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* layer1MiddleCloudGradient; // 0x350
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* layer1CloudAroundSunColor; // 0x358
+		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* layer2MiddleCloudGradient; // 0x360
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* layer2CloudAroundSunColor; // 0x368
+		::UnityEngine::Rendering::Universal::FXColorCorrection_GradientParameter* layer3MiddleCloudGradient; // 0x370
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* layer3CloudAroundSunColor; // 0x378
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* sceneLutContribution; // 0x380
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* ambientSkyColor; // 0x388
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* ambientEquatorColor; // 0x390
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* ambientGroundColor; // 0x398
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* overrideWeatherGIConfig; // 0x3A0
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* skyColor; // 0x3A8
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* middleColor; // 0x3B0
+		::UnityEngine::NAPRenderPipeline0::ColorParameter* groundColor; // 0x3B8
 
 		::System::Void _ctor()
 		{

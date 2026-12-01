@@ -4,11 +4,11 @@
 
 namespace MiHoYo::SDK::PC::OS { class XboxRecentPlayerEntry; }
 
-#define MIHOYO_SDK_PC_OS_XBOXRECENTPLAYERSPARAMEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4B05D0)
+#define MIHOYO_SDK_PC_OS_XBOXRECENTPLAYERSPARAMEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBA5420)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxRecentPlayersParamExtension_TypeDefinitionIndex = 19972;
+	inline static constexpr unsigned int XboxRecentPlayersParamExtension_TypeDefinitionIndex = 20538;
 
 	class XboxRecentPlayersParamExtension : public ::System::Object
 	{

@@ -5,10 +5,10 @@
 class ScreenPlayData;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define COMPUTERGROUP_GETSCREENDATA_OFFSET UNITYSDK_OFFSET(0x13E1F120)
-#define COMPUTERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x13E1F200)
+#define COMPUTERGROUP_GETSCREENDATA_OFFSET UNITYSDK_OFFSET(0x1AE4CBB0)
+#define COMPUTERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1AE4CC90)
 
-inline static constexpr unsigned int ComputerGroup_TypeDefinitionIndex = 82968;
+inline static constexpr unsigned int ComputerGroup_TypeDefinitionIndex = 74195;
 
 class ComputerGroup : public ::System::Object
 {

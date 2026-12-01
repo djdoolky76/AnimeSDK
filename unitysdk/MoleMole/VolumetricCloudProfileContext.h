@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/GraphicSettingProfileContextBase.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/VolumetricFogQuality.h"
 
-#define MOLEMOLE_VOLUMETRICCLOUDPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170DDC40)
+#define MOLEMOLE_VOLUMETRICCLOUDPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193AAEA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int VolumetricCloudProfileContext_TypeDefinitionIndex = 66989;
+	inline static constexpr unsigned int VolumetricCloudProfileContext_TypeDefinitionIndex = 93082;
 
 	class VolumetricCloudProfileContext : public ::MoleMole::GraphicSettingProfileContextBase
 	{

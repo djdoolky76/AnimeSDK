@@ -1,24 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JDOLCBBOINH.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/OANOMDCDOIK.h"
 
 namespace System { template <typename T> class Func_1; }
 
-#define MOLEMOLE_UIURBANMAPTIPSWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x113671D0)
+#define MOLEMOLE_UIURBANMAPTIPSWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13F8FBE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapTipsWidgetContext_TypeDefinitionIndex = 76920;
+	inline static constexpr unsigned int UIUrbanMapTipsWidgetContext_TypeDefinitionIndex = 39167;
 
 	class UIUrbanMapTipsWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Func_1<::System::Boolean>* IsMuteClick; // 0x28
 		::System::Int32 MapAreaId; // 0x30
-		::System::Boolean NetFlag; // 0x34
-		::System::Byte _padding0[0x3];
-		::JDOLCBBOINH SectionOrFloor; // 0x38
+		::OANOMDCDOIK SectionOrFloor; // 0x34
+		::System::Boolean NetFlag; // 0x3C
 
 		::System::Void _ctor()
 		{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MONOSLIDINGGROUND__CTOR_OFFSET UNITYSDK_OFFSET(0x13109860)
+#define MOLEMOLE_MONOSLIDINGGROUND__CTOR_OFFSET UNITYSDK_OFFSET(0x17D4F7A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoSlidingGround_TypeDefinitionIndex = 83758;
+	inline static constexpr unsigned int MonoSlidingGround_TypeDefinitionIndex = 97137;
 
 	class MonoSlidingGround : public ::UnityEngine::MonoBehaviour
 	{

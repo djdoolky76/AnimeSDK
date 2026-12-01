@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class ACBLBNHAHFH;
+class NLIHOEHICEJ;
+namespace System { class String; }
+
+#define ACBLBNHAHFH_BGIILBPNJFC_CAIGEKNCMMI_OFFSET UNITYSDK_OFFSET(0x1B392F80)
+#define ACBLBNHAHFH_BGIILBPNJFC_DBNJGDJOLCD_OFFSET UNITYSDK_OFFSET(0x1B392F10)
+#define ACBLBNHAHFH_BGIILBPNJFC_DDOGFILEDNB_OFFSET UNITYSDK_OFFSET(0x1B392AE0)
+#define ACBLBNHAHFH_BGIILBPNJFC_DKHEDPOAFHI_OFFSET UNITYSDK_OFFSET(0x1B392DF0)
+#define ACBLBNHAHFH_BGIILBPNJFC_GPOCMGGCCEH_OFFSET UNITYSDK_OFFSET(0x1B393090)
+#define ACBLBNHAHFH_BGIILBPNJFC_NOMNEHDEFDA_OFFSET UNITYSDK_OFFSET(0x1B392C10)
+#define ACBLBNHAHFH_BGIILBPNJFC__CTOR_OFFSET UNITYSDK_OFFSET(0x1B3925A0)
+
+inline static constexpr unsigned int ACBLBNHAHFH_BGIILBPNJFC_TypeDefinitionIndex = 50788;
+
+class ACBLBNHAHFH_BGIILBPNJFC : public ::System::Object
+{
+public:
+	::NLIHOEHICEJ* HFPALBLPPOO; // 0x10
+	::ACBLBNHAHFH* FNBOEMNMCMG; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ACBLBNHAHFH_BGIILBPNJFC__CTOR_OFFSET))(this);
+	}
+
+	::System::String* DDOGFILEDNB()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + ACBLBNHAHFH_BGIILBPNJFC_DDOGFILEDNB_OFFSET))(this);
+	}
+
+	::System::Int64 NOMNEHDEFDA()
+	{
+		return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + ACBLBNHAHFH_BGIILBPNJFC_NOMNEHDEFDA_OFFSET))(this);
+	}
+
+	::System::String* DKHEDPOAFHI()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + ACBLBNHAHFH_BGIILBPNJFC_DKHEDPOAFHI_OFFSET))(this);
+	}
+
+	::System::String* DBNJGDJOLCD()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + ACBLBNHAHFH_BGIILBPNJFC_DBNJGDJOLCD_OFFSET))(this);
+	}
+
+	::System::Int32 CAIGEKNCMMI()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + ACBLBNHAHFH_BGIILBPNJFC_CAIGEKNCMMI_OFFSET))(this);
+	}
+
+	::System::String* GPOCMGGCCEH()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + ACBLBNHAHFH_BGIILBPNJFC_GPOCMGGCCEH_OFFSET))(this);
+	}
+};

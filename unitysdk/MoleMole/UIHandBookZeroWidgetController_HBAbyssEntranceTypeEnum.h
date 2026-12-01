@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookZeroWidgetController_HBAbyssEntranceTypeEnum_TypeDefinitionIndex = 43837;
+	inline static constexpr unsigned int UIHandBookZeroWidgetController_HBAbyssEntranceTypeEnum_TypeDefinitionIndex = 95366;
 
 	enum class UIHandBookZeroWidgetController_HBAbyssEntranceTypeEnum : ::System::Int32
 	{
-		ToAbyssEvent = 4,
 		ToAbyssS2 = 1,
-		ToAbyss = 3,
+		ToAbyssEvent = 4,
 		ToArpeggio = 2,
+		ToAbyss = 3,
 	};
 }

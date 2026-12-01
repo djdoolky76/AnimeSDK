@@ -5,19 +5,19 @@
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIOVERLORDFEASTNEWTIPSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1840C200)
+#define MOLEMOLE_UIOVERLORDFEASTNEWTIPSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4CFB50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOverlordFeastNewTipsContext_TypeDefinitionIndex = 77340;
+	inline static constexpr unsigned int UIOverlordFeastNewTipsContext_TypeDefinitionIndex = 70517;
 
 	class UIOverlordFeastNewTipsContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Int32>* TodoQuests; // 0x28
+		::System::Collections::Generic::List_1<::System::Int32>* Devs; // 0x28
 		::System::Collections::Generic::List_1<::System::Int32>* UnlockedHiddenGuests; // 0x30
 		::System::Action* OnCloseWithoutJump; // 0x38
-		::System::Collections::Generic::List_1<::System::Int32>* Devs; // 0x40
+		::System::Collections::Generic::List_1<::System::Int32>* TodoQuests; // 0x40
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int ITag_TypeDefinitionIndex = 36385;
+	inline static constexpr unsigned int ITag_TypeDefinitionIndex = 37303;
 
 	class ITag
 	{

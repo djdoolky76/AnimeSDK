@@ -7,21 +7,21 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T> class Func_1; }
 
-#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTCONTRACTRESOLVER___C__DISPLAYCLASS38_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1F11ECB0)
-#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTCONTRACTRESOLVER___C__DISPLAYCLASS38_1__SETEXTENSIONDATADELEGATES_B__0_OFFSET UNITYSDK_OFFSET(0x1F11ECC0)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTCONTRACTRESOLVER___C__DISPLAYCLASS38_1__CTOR_OFFSET UNITYSDK_OFFSET(0x207ED900)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTCONTRACTRESOLVER___C__DISPLAYCLASS38_1__SETEXTENSIONDATADELEGATES_B__0_OFFSET UNITYSDK_OFFSET(0x207ED910)
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int DefaultContractResolver___c__DisplayClass38_1_TypeDefinitionIndex = 7113;
+	inline static constexpr unsigned int DefaultContractResolver___c__DisplayClass38_1_TypeDefinitionIndex = 7118;
 
 	template <typename T>
 	class DefaultContractResolver___c__DisplayClass38_1 : public ::System::Object
 	{
 	public:
-		::System::Action_2<::System::Object*, ::System::Object*>* setExtensionDataDictionary; // 0x10
+		::System::Object* CS___8__locals1; // 0x10
 		::Newtonsoft::Json::Utilities::MethodCall_2<::System::Object*, ::System::Object*>* setExtensionDataDictionaryValue; // 0x18
 		::System::Func_1<::System::Object*>* createExtensionDataDictionary; // 0x20
-		::System::Object* CS___8__locals1; // 0x28
+		::System::Action_2<::System::Object*, ::System::Object*>* setExtensionDataDictionary; // 0x28
 
 		::System::Void _ctor()
 		{

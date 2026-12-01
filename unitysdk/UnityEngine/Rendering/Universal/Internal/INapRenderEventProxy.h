@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int INapRenderEventProxy_TypeDefinitionIndex = 27363;
+	inline static constexpr unsigned int INapRenderEventProxy_TypeDefinitionIndex = 27118;
 
 	class INapRenderEventProxy
 	{

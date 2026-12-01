@@ -5,12 +5,12 @@
 namespace ZenFulcrum::EmbeddedBrowser { class Browser_JSCallback; }
 namespace ZenFulcrum::EmbeddedBrowser { class JSONNode; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS226_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE4D5F0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS226_0__REGISTERFUNCTION_B__0_OFFSET UNITYSDK_OFFSET(0x1FE4D600)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS226_0__CTOR_OFFSET UNITYSDK_OFFSET(0x215B7190)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS226_0__REGISTERFUNCTION_B__0_OFFSET UNITYSDK_OFFSET(0x215B71A0)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Browser___c__DisplayClass226_0_TypeDefinitionIndex = 32630;
+	inline static constexpr unsigned int Browser___c__DisplayClass226_0_TypeDefinitionIndex = 33538;
 
 	class Browser___c__DisplayClass226_0 : public ::System::Object
 	{

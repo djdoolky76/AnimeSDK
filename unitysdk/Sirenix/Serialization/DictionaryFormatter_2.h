@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class IEqualityCo
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int DictionaryFormatter_2_TypeDefinitionIndex = 7465;
+	inline static constexpr unsigned int DictionaryFormatter_2_TypeDefinitionIndex = 7470;
 
 	template <typename T1, typename T2>
 	class DictionaryFormatter_2

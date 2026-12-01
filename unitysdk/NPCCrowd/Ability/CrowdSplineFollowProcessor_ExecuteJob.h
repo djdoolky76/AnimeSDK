@@ -6,11 +6,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ABILITY_CROWDSPLINEFOLLOWPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6311C0)
+#define NPCCROWD_ABILITY_CROWDSPLINEFOLLOWPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x71D400)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int CrowdSplineFollowProcessor_ExecuteJob_TypeDefinitionIndex = 83554;
+	inline static constexpr unsigned int CrowdSplineFollowProcessor_ExecuteJob_TypeDefinitionIndex = 78873;
 
 	struct alignas(8) CrowdSplineFollowProcessor_ExecuteJob
 	{

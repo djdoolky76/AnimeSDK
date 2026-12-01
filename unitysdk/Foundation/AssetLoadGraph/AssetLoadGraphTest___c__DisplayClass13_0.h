@@ -7,12 +7,12 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class TextAsset; }
 
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3DA6D0)
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS13_0__RUNLOADASSETSFAILFAST_B__0_OFFSET UNITYSDK_OFFSET(0x1F3DA6E0)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20F3A920)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS13_0__RUNLOADASSETSFAILFAST_B__0_OFFSET UNITYSDK_OFFSET(0x20F3A930)
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass13_0_TypeDefinitionIndex = 8214;
+	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass13_0_TypeDefinitionIndex = 7933;
 
 	class AssetLoadGraphTest___c__DisplayClass13_0 : public ::System::Object
 	{

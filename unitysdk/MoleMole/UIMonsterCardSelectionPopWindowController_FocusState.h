@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMonsterCardSelectionPopWindowController_FocusState_TypeDefinitionIndex = 86924;
+	inline static constexpr unsigned int UIMonsterCardSelectionPopWindowController_FocusState_TypeDefinitionIndex = 80139;
 
 	enum class UIMonsterCardSelectionPopWindowController_FocusState : ::System::Int32
 	{

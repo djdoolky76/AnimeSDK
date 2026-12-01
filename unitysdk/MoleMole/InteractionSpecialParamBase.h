@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_INTERACTIONSPECIALPARAMBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x11926180)
+#define MOLEMOLE_INTERACTIONSPECIALPARAMBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E6C660)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int InteractionSpecialParamBase_TypeDefinitionIndex = 39908;
+	inline static constexpr unsigned int InteractionSpecialParamBase_TypeDefinitionIndex = 49750;
 
 	class InteractionSpecialParamBase : public ::System::Object
 	{

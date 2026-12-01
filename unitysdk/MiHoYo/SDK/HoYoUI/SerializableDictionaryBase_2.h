@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace MiHoYo::SDK::HoYoUI
 {
-	inline static constexpr unsigned int SerializableDictionaryBase_2_TypeDefinitionIndex = 35759;
+	inline static constexpr unsigned int SerializableDictionaryBase_2_TypeDefinitionIndex = 36674;
 
 	template <typename T1, typename T2>
 	class SerializableDictionaryBase_2 : public ::MiHoYo::SDK::HoYoUI::SerializableDictionaryBase

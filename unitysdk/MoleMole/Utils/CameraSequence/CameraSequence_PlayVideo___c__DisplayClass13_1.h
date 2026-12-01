@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIFullScreenVideoV2PopInNormalWindowController; }
 
-#define MOLEMOLE_UTILS_CAMERASEQUENCE_CAMERASEQUENCE_PLAYVIDEO___C__DISPLAYCLASS13_1__CTOR_OFFSET UNITYSDK_OFFSET(0x12C1C6F0)
+#define MOLEMOLE_UTILS_CAMERASEQUENCE_CAMERASEQUENCE_PLAYVIDEO___C__DISPLAYCLASS13_1__CTOR_OFFSET UNITYSDK_OFFSET(0x13E582C0)
 
 namespace MoleMole::Utils::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequence_PlayVideo___c__DisplayClass13_1_TypeDefinitionIndex = 90139;
+	inline static constexpr unsigned int CameraSequence_PlayVideo___c__DisplayClass13_1_TypeDefinitionIndex = 67003;
 
 	template <typename T>
 	class CameraSequence_PlayVideo___c__DisplayClass13_1 : public ::System::Object

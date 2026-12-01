@@ -6,11 +6,11 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_TIMELINE_BUBBLEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD79D10)
+#define UNITYENGINE_TIMELINE_BUBBLEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x214BF4C0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int BubbleInfo_TypeDefinitionIndex = 32389;
+	inline static constexpr unsigned int BubbleInfo_TypeDefinitionIndex = 33297;
 
 	class BubbleInfo : public ::System::Object
 	{

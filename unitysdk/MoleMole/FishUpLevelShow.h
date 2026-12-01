@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-class HJFOMLOOGBE;
+class ALNPKAGNPKG;
 
-#define MOLEMOLE_FISHUPLEVELSHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x11903A00)
-#define MOLEMOLE_FISHUPLEVELSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x11903A90)
-#define MOLEMOLE_FISHUPLEVELSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x11903A10)
+#define MOLEMOLE_FISHUPLEVELSHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x16E42D80)
+#define MOLEMOLE_FISHUPLEVELSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x16E42E10)
+#define MOLEMOLE_FISHUPLEVELSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x16E42D90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FishUpLevelShow_TypeDefinitionIndex = 65953;
+	inline static constexpr unsigned int FishUpLevelShow_TypeDefinitionIndex = 91703;
 
 	class FishUpLevelShow : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::System::Void _ctor(::HJFOMLOOGBE* context)
+		::System::Void _ctor(::ALNPKAGNPKG* context)
 		{
-			return ((::System::Void(*)(::PVOID, ::HJFOMLOOGBE*))((::PBYTE)hIl2Cpp + MOLEMOLE_FISHUPLEVELSHOW__CTOR_OFFSET))(this, context);
+			return ((::System::Void(*)(::PVOID, ::ALNPKAGNPKG*))((::PBYTE)hIl2Cpp + MOLEMOLE_FISHUPLEVELSHOW__CTOR_OFFSET))(this, context);
 		}
 
 		::System::Int32 get_Priority()

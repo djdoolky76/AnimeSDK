@@ -5,11 +5,11 @@
 namespace MoleMole { class TalentTreeItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIABYSSTALENTTREE__CTOR_OFFSET UNITYSDK_OFFSET(0x1898E0F0)
+#define MOLEMOLE_UIABYSSTALENTTREE__CTOR_OFFSET UNITYSDK_OFFSET(0x14794B30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssTalentTree_TypeDefinitionIndex = 60004;
+	inline static constexpr unsigned int UIAbyssTalentTree_TypeDefinitionIndex = 78438;
 
 	class UIAbyssTalentTree : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

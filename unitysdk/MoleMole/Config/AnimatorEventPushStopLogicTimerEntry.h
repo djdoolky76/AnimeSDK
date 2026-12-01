@@ -5,12 +5,12 @@
 namespace MoleMole::Config { class AnimatorEvent; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTPUSHSTOPLOGICTIMERENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x11E735A0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTPUSHSTOPLOGICTIMERENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x11E73620)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTPUSHSTOPLOGICTIMERENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x13643970)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTPUSHSTOPLOGICTIMERENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x136439F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventPushStopLogicTimerEntry_TypeDefinitionIndex = 66815;
+	inline static constexpr unsigned int AnimatorEventPushStopLogicTimerEntry_TypeDefinitionIndex = 94495;
 
 	class AnimatorEventPushStopLogicTimerEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{

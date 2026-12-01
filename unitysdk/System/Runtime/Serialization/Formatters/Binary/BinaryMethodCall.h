@@ -7,8 +7,8 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Runtime::Serialization::Formatters::Binary { class __BinaryWriter; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODCALL_WRITE_OFFSET UNITYSDK_OFFSET(0x1E0EE3F0)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODCALL__CTOR_OFFSET UNITYSDK_OFFSET(0x1E0EE680)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODCALL_WRITE_OFFSET UNITYSDK_OFFSET(0x1F6B0160)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODCALL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B03F0)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -17,11 +17,11 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	class BinaryMethodCall : public ::System::Object
 	{
 	public:
-		::System::String* typeName; // 0x10
-		::System::Object* callContext; // 0x18
+		::System::Object* callContext; // 0x10
+		::Il2CppArray<::System::Type*>* argTypes; // 0x18
 		::System::String* methodName; // 0x20
-		::Il2CppArray<::System::Type*>* argTypes; // 0x28
-		::Il2CppArray<::System::Object*>* args; // 0x30
+		::Il2CppArray<::System::Object*>* args; // 0x28
+		::System::String* typeName; // 0x30
 		::System::Boolean bArgsPrimitive; // 0x38
 		::System::Byte _padding0[0x3];
 		::System::Runtime::Serialization::Formatters::Binary::MessageEnum messageEnum; // 0x3C

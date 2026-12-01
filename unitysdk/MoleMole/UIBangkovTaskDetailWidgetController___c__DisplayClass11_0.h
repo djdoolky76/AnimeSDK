@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IFOHGNLIAKH;
+class FNNGPGNPAME;
 namespace MoleMole { class UIBangkovTaskDetailWidgetController; }
 
-#define MOLEMOLE_UIBANGKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS11_0__APPLYBANGKOVBAGONLYINFOTIPTOWISHLIST_B__0_OFFSET UNITYSDK_OFFSET(0x19BCA2E0)
-#define MOLEMOLE_UIBANGKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19BCA2D0)
+#define MOLEMOLE_UIBANGKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS11_0__APPLYBANGKOVBAGONLYINFOTIPTOWISHLIST_B__0_OFFSET UNITYSDK_OFFSET(0x1BA39D00)
+#define MOLEMOLE_UIBANGKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA39CF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovTaskDetailWidgetController___c__DisplayClass11_0_TypeDefinitionIndex = 77681;
+	inline static constexpr unsigned int UIBangkovTaskDetailWidgetController___c__DisplayClass11_0_TypeDefinitionIndex = 74908;
 
 	class UIBangkovTaskDetailWidgetController___c__DisplayClass11_0 : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBANGKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _ApplyBangkovBagOnlyInfoTipToWishList_b__0(::IFOHGNLIAKH* ctrl)
+		::System::Void _ApplyBangkovBagOnlyInfoTipToWishList_b__0(::FNNGPGNPAME* ctrl)
 		{
-			return ((::System::Void(*)(::PVOID, ::IFOHGNLIAKH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBANGKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS11_0__APPLYBANGKOVBAGONLYINFOTIPTOWISHLIST_B__0_OFFSET))(this, ctrl);
+			return ((::System::Void(*)(::PVOID, ::FNNGPGNPAME*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBANGKOVTASKDETAILWIDGETCONTROLLER___C__DISPLAYCLASS11_0__APPLYBANGKOVBAGONLYINFOTIPTOWISHLIST_B__0_OFFSET))(this, ctrl);
 		}
 	};
 }

@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIAVATARLIGHTCHANGESETTINGS_ONCONFIGCHANGED_OFFSET UNITYSDK_OFFSET(0x7F6D80)
+#define MOLEMOLE_UIAVATARLIGHTCHANGESETTINGS_ONCONFIGCHANGED_OFFSET UNITYSDK_OFFSET(0x893230)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAvatarLightChangeSettings_TypeDefinitionIndex = 42396;
+	inline static constexpr unsigned int UIAvatarLightChangeSettings_TypeDefinitionIndex = 94289;
 
 	struct alignas(8) UIAvatarLightChangeSettings
 	{

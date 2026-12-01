@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/ConfigPageCamera.h"
 
-#define MOLEMOLE_CONFIG_MAINSTORYCONFIGPAGECAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x190B59E0)
+#define MOLEMOLE_CONFIG_MAINSTORYCONFIGPAGECAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8A1B10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int MainStoryConfigPageCamera_TypeDefinitionIndex = 72315;
+	inline static constexpr unsigned int MainStoryConfigPageCamera_TypeDefinitionIndex = 46877;
 
 	class MainStoryConfigPageCamera : public ::MoleMole::Config::ConfigPageCamera
 	{

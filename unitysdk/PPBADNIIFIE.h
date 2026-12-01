@@ -1,0 +1,19 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+class CAFEGFNNNGP;
+class CAFEGFNNNGP_DBPEPABGBFD;
+class FILMLFHCAPK;
+
+#define PPBADNIIFIE_DBDIKBOGEAK_OFFSET UNITYSDK_OFFSET(0x1E191130)
+
+inline static constexpr unsigned int PPBADNIIFIE_TypeDefinitionIndex = 79111;
+
+struct alignas(4) PPBADNIIFIE
+{
+	static ::CAFEGFNNNGP_DBPEPABGBFD* DBDIKBOGEAK(::CAFEGFNNNGP* FIPCNPJKEEB, ::FILMLFHCAPK*& CDAAIFNAIMO)
+	{
+		return ((::CAFEGFNNNGP_DBPEPABGBFD*(*)(::CAFEGFNNNGP*, ::FILMLFHCAPK*&))((::PBYTE)hIl2Cpp + PPBADNIIFIE_DBDIKBOGEAK_OFFSET))(FIPCNPJKEEB, CDAAIFNAIMO);
+	}
+};

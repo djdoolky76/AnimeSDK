@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JLEKMHHGMEM.h"
+#include "unitysdk/KMAAANKHHHI.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONO2DMAPDATA_GETICONSCALE_OFFSET UNITYSDK_OFFSET(0x15AB9CF0)
-#define MOLEMOLE_MONO2DMAPDATA_GETPOS_OFFSET UNITYSDK_OFFSET(0x15AB99F0)
-#define MOLEMOLE_MONO2DMAPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15ABA000)
+#define MOLEMOLE_MONO2DMAPDATA_GETICONSCALE_OFFSET UNITYSDK_OFFSET(0x131A10C0)
+#define MOLEMOLE_MONO2DMAPDATA_GETPOS_OFFSET UNITYSDK_OFFSET(0x131A0DC0)
+#define MOLEMOLE_MONO2DMAPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x131A13D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int Mono2dMapData_TypeDefinitionIndex = 75759;
+	inline static constexpr unsigned int Mono2dMapData_TypeDefinitionIndex = 91501;
 
 	class Mono2dMapData : public ::UnityEngine::MonoBehaviour
 	{
@@ -31,14 +31,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONO2DMAPDATA__CTOR_OFFSET))(this);
 		}
 
-		::UnityEngine::Vector2 GetPos(::JLEKMHHGMEM OBNIAHNMHPF, ::System::Int32 MGMDLMBEDJF)
+		::UnityEngine::Vector2 GetPos(::KMAAANKHHHI EDLHIBBHHIK, ::System::Int32 NPEBDKCKMOI)
 		{
-			return ((::UnityEngine::Vector2(*)(::PVOID, ::JLEKMHHGMEM, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONO2DMAPDATA_GETPOS_OFFSET))(this, OBNIAHNMHPF, MGMDLMBEDJF);
+			return ((::UnityEngine::Vector2(*)(::PVOID, ::KMAAANKHHHI, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONO2DMAPDATA_GETPOS_OFFSET))(this, EDLHIBBHHIK, NPEBDKCKMOI);
 		}
 
-		::System::Single GetIconScale(::JLEKMHHGMEM OBNIAHNMHPF, ::System::Int32 MGMDLMBEDJF)
+		::System::Single GetIconScale(::KMAAANKHHHI EDLHIBBHHIK, ::System::Int32 NPEBDKCKMOI)
 		{
-			return ((::System::Single(*)(::PVOID, ::JLEKMHHGMEM, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONO2DMAPDATA_GETICONSCALE_OFFSET))(this, OBNIAHNMHPF, MGMDLMBEDJF);
+			return ((::System::Single(*)(::PVOID, ::KMAAANKHHHI, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONO2DMAPDATA_GETICONSCALE_OFFSET))(this, EDLHIBBHHIK, NPEBDKCKMOI);
 		}
 	};
 }

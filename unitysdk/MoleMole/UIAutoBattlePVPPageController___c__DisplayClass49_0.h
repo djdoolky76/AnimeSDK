@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIAutoBattlePVPPageController; }
 
-#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17EAC500)
-#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS49_0__SETFRIENDSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x17EAC510)
+#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B323D20)
+#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS49_0__SETFRIENDSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x1B323D30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAutoBattlePVPPageController___c__DisplayClass49_0_TypeDefinitionIndex = 62976;
+	inline static constexpr unsigned int UIAutoBattlePVPPageController___c__DisplayClass49_0_TypeDefinitionIndex = 51143;
 
 	class UIAutoBattlePVPPageController___c__DisplayClass49_0 : public ::System::Object
 	{

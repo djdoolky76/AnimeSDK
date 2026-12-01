@@ -4,11 +4,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIGACHAOPTAPANELWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AFFD0D0)
+#define MOLEMOLE_UIGACHAOPTAPANELWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D381960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaOptAPanelWidgetController_Context_TypeDefinitionIndex = 41678;
+	inline static constexpr unsigned int UIGachaOptAPanelWidgetController_Context_TypeDefinitionIndex = 70589;
 
 	class UIGachaOptAPanelWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

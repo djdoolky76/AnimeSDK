@@ -5,12 +5,12 @@
 namespace MoleMole { class UIControllerContextBase; }
 namespace MoleMole { class UIWindowController; }
 
-#define MOLEMOLE_CONFIGUICOMMON_UIPAGE_STREAMINGPAUSECONFIGGAMELOGIC_ISNOPAUSE_OFFSET UNITYSDK_OFFSET(0x1BA5CB20)
-#define MOLEMOLE_CONFIGUICOMMON_UIPAGE_STREAMINGPAUSECONFIGGAMELOGIC__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA5CB80)
+#define MOLEMOLE_CONFIGUICOMMON_UIPAGE_STREAMINGPAUSECONFIGGAMELOGIC_ISNOPAUSE_OFFSET UNITYSDK_OFFSET(0x1D508540)
+#define MOLEMOLE_CONFIGUICOMMON_UIPAGE_STREAMINGPAUSECONFIGGAMELOGIC__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5085A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICommon_UIPage_StreamingPauseConfigGameLogic_TypeDefinitionIndex = 74894;
+	inline static constexpr unsigned int ConfigUICommon_UIPage_StreamingPauseConfigGameLogic_TypeDefinitionIndex = 61890;
 
 	class ConfigUICommon_UIPage_StreamingPauseConfigGameLogic : public ::MoleMole::ConfigUICommon_UIPage_StreamingPagePauseGameLogic
 	{

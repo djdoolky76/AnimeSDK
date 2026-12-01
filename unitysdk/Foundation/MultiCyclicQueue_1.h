@@ -6,7 +6,7 @@ namespace Foundation { template <typename T> class ExposedList_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MultiCyclicQueue_1_TypeDefinitionIndex = 8358;
+	inline static constexpr unsigned int MultiCyclicQueue_1_TypeDefinitionIndex = 7960;
 
 	template <typename T>
 	class MultiCyclicQueue_1 : public ::System::Object

@@ -5,7 +5,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Edge2_TypeDefinitionIndex = 34999;
+	inline static constexpr unsigned int Edge2_TypeDefinitionIndex = 35907;
 
 	struct alignas(4) Edge2
 	{

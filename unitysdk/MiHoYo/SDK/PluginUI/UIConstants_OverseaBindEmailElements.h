@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_OverseaBindEmailElements_TypeDefinitionIndex = 35891;
+	inline static constexpr unsigned int UIConstants_OverseaBindEmailElements_TypeDefinitionIndex = 36806;
 
 	class UIConstants_OverseaBindEmailElements : public ::System::Object
 	{

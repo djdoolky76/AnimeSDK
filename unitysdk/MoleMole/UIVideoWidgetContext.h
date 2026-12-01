@@ -1,76 +1,76 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GONOONNMCJF.h"
-#include "unitysdk/KIDNJHBOEBC.h"
+#include "unitysdk/JOFDJMDIAOO.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/PMJKNAGGDND.h"
 #include "unitysdk/UnityEngine/UI/AspectRatioFitter_AspectMode.h"
 
-class ALAFHBOENMO;
-class FBKGMECMMNI;
-class PKKKFJAONDG;
+class KLDFADCPIKE;
+class NPLHHKCFFJG;
+class PLKHJPLMHIG;
 namespace MoleMole { class UIVideoWidgetController; }
 namespace System { class Action; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine::Video { class VideoClip; }
 
-#define MOLEMOLE_UIVIDEOWIDGETCONTEXT_GET_ACCELERATION_OFFSET UNITYSDK_OFFSET(0x170A5B50)
-#define MOLEMOLE_UIVIDEOWIDGETCONTEXT_GET_VIDEOSKIP_OFFSET UNITYSDK_OFFSET(0x170A5B70)
-#define MOLEMOLE_UIVIDEOWIDGETCONTEXT_SET_ACCELERATION_OFFSET UNITYSDK_OFFSET(0x170A5B60)
-#define MOLEMOLE_UIVIDEOWIDGETCONTEXT_SET_VIDEOSKIP_OFFSET UNITYSDK_OFFSET(0x170A5B80)
-#define MOLEMOLE_UIVIDEOWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170A5B90)
+#define MOLEMOLE_UIVIDEOWIDGETCONTEXT_GET_ACCELERATION_OFFSET UNITYSDK_OFFSET(0x19366DD0)
+#define MOLEMOLE_UIVIDEOWIDGETCONTEXT_GET_VIDEOSKIP_OFFSET UNITYSDK_OFFSET(0x19366DF0)
+#define MOLEMOLE_UIVIDEOWIDGETCONTEXT_SET_ACCELERATION_OFFSET UNITYSDK_OFFSET(0x19366DE0)
+#define MOLEMOLE_UIVIDEOWIDGETCONTEXT_SET_VIDEOSKIP_OFFSET UNITYSDK_OFFSET(0x19366E00)
+#define MOLEMOLE_UIVIDEOWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19366E10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVideoWidgetContext_TypeDefinitionIndex = 85400;
+	inline static constexpr unsigned int UIVideoWidgetContext_TypeDefinitionIndex = 83287;
 
 	class UIVideoWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::ALAFHBOENMO* performTemplate; // 0x28
-		::System::Action* OnPlayEnd; // 0x30
-		::System::Action* OnRealPlay; // 0x38
-		::FBKGMECMMNI* _Acceleration_k__BackingField; // 0x40
-		::System::String* relativeUrl; // 0x48
-		::System::Action* OnSetPlayData; // 0x50
-		::System::Action* OnVideoDestroy; // 0x58
-		::System::Action* OnSkip; // 0x60
-		::System::Action_1<::MoleMole::UIVideoWidgetController*>* OnVideoPrepare; // 0x68
-		::System::String* audioTimeline; // 0x70
-		::UnityEngine::Video::VideoClip* clip; // 0x78
-		::PKKKFJAONDG* _VideoSkip_k__BackingField; // 0x80
-		::KIDNJHBOEBC fadeMode; // 0x88
-		::GONOONNMCJF endMode; // 0x8C
-		::System::Single screenHeightOffset; // 0x90
-		::UnityEngine::UI::AspectRatioFitter_AspectMode aspectMode; // 0x94
-		::System::Boolean isAutoPlayByPrepare; // 0x98
-		::System::Boolean isPlayOnAwake; // 0x99
-		::System::Boolean autoSetPlayMix; // 0x9A
-		::System::Boolean IsSkip; // 0x9B
+		::System::Action* OnSetPlayData; // 0x28
+		::UnityEngine::Video::VideoClip* clip; // 0x30
+		::PLKHJPLMHIG* _VideoSkip_k__BackingField; // 0x38
+		::KLDFADCPIKE* _Acceleration_k__BackingField; // 0x40
+		::System::Action* OnPlayEnd; // 0x48
+		::System::Action* OnVideoDestroy; // 0x50
+		::System::String* audioTimeline; // 0x58
+		::System::Action_1<::MoleMole::UIVideoWidgetController*>* OnVideoPrepare; // 0x60
+		::System::Action* OnRealPlay; // 0x68
+		::System::Action* OnSkip; // 0x70
+		::NPLHHKCFFJG* performTemplate; // 0x78
+		::System::String* relativeUrl; // 0x80
+		::JOFDJMDIAOO fadeMode; // 0x88
+		::System::Single screenHeightOffset; // 0x8C
+		::System::Boolean isAutoPlayByPrepare; // 0x90
+		::System::Boolean isPlayOnAwake; // 0x91
+		::System::Boolean autoSetPlayMix; // 0x92
+		::System::Boolean IsSkip; // 0x93
+		::PMJKNAGGDND endMode; // 0x94
+		::UnityEngine::UI::AspectRatioFitter_AspectMode aspectMode; // 0x98
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVIDEOWIDGETCONTEXT__CTOR_OFFSET))(this);
 		}
 
-		::FBKGMECMMNI* get_Acceleration()
+		::KLDFADCPIKE* get_Acceleration()
 		{
-			return ((::FBKGMECMMNI*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVIDEOWIDGETCONTEXT_GET_ACCELERATION_OFFSET))(this);
+			return ((::KLDFADCPIKE*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVIDEOWIDGETCONTEXT_GET_ACCELERATION_OFFSET))(this);
 		}
 
-		::System::Void set_Acceleration(::FBKGMECMMNI* value)
+		::System::Void set_Acceleration(::KLDFADCPIKE* value)
 		{
-			return ((::System::Void(*)(::PVOID, ::FBKGMECMMNI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVIDEOWIDGETCONTEXT_SET_ACCELERATION_OFFSET))(this, value);
+			return ((::System::Void(*)(::PVOID, ::KLDFADCPIKE*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVIDEOWIDGETCONTEXT_SET_ACCELERATION_OFFSET))(this, value);
 		}
 
-		::PKKKFJAONDG* get_VideoSkip()
+		::PLKHJPLMHIG* get_VideoSkip()
 		{
-			return ((::PKKKFJAONDG*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVIDEOWIDGETCONTEXT_GET_VIDEOSKIP_OFFSET))(this);
+			return ((::PLKHJPLMHIG*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVIDEOWIDGETCONTEXT_GET_VIDEOSKIP_OFFSET))(this);
 		}
 
-		::System::Void set_VideoSkip(::PKKKFJAONDG* value)
+		::System::Void set_VideoSkip(::PLKHJPLMHIG* value)
 		{
-			return ((::System::Void(*)(::PVOID, ::PKKKFJAONDG*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVIDEOWIDGETCONTEXT_SET_VIDEOSKIP_OFFSET))(this, value);
+			return ((::System::Void(*)(::PVOID, ::PLKHJPLMHIG*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVIDEOWIDGETCONTEXT_SET_VIDEOSKIP_OFFSET))(this, value);
 		}
 	};
 }

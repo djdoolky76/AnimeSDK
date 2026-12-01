@@ -12,25 +12,25 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Shader; }
 namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKDITHERPASS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E37BF30)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKDITHERPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E37C050)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKDITHERPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E37C680)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKDITHERPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E37BC20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKDITHERPASS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1F77EFF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKDITHERPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1F77F110)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKDITHERPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F77F740)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKDITHERPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F77ECE0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int ReactiveMaskDitherPass_TypeDefinitionIndex = 27113;
+	inline static constexpr unsigned int ReactiveMaskDitherPass_TypeDefinitionIndex = 27018;
 
 	class ReactiveMaskDitherPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
 		static ::System::Int32* StaticGet__ReactiveValue()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ReactiveMaskDitherPass_TypeDefinitionIndex)->GetStaticField(0x65C0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ReactiveMaskDitherPass_TypeDefinitionIndex)->GetStaticField(0x6B70);
 		}
 		::System::String* m_ProfilerTag; // 0xA8
-		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xB0
-		::UnityEngine::Material* m_Material; // 0xB8
+		::UnityEngine::Material* m_Material; // 0xB0
+		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xB8
 		::System::Boolean m_WarnedMissingShader; // 0xC0
 
 		::System::Void _ctor(::System::String* profilerTag, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::NAPRenderPipeline0::RenderPassEvent>* renderPassEventConfig, ::UnityEngine::Shader* shader)

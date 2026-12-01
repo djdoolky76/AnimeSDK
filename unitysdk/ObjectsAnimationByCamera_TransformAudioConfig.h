@@ -4,9 +4,9 @@
 
 namespace System { class String; }
 
-#define OBJECTSANIMATIONBYCAMERA_TRANSFORMAUDIOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7D5780)
+#define OBJECTSANIMATIONBYCAMERA_TRANSFORMAUDIOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x15913610)
 
-inline static constexpr unsigned int ObjectsAnimationByCamera_TransformAudioConfig_TypeDefinitionIndex = 38917;
+inline static constexpr unsigned int ObjectsAnimationByCamera_TransformAudioConfig_TypeDefinitionIndex = 91008;
 
 class ObjectsAnimationByCamera_TransformAudioConfig : public ::System::Object
 {

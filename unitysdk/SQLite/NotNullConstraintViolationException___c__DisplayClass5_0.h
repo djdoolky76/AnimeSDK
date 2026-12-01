@@ -4,12 +4,12 @@
 
 namespace SQLite { class TableMapping_Column; }
 
-#define SQLITE_NOTNULLCONSTRAINTVIOLATIONEXCEPTION___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF0160)
-#define SQLITE_NOTNULLCONSTRAINTVIOLATIONEXCEPTION___C__DISPLAYCLASS5_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x1ECF0410)
+#define SQLITE_NOTNULLCONSTRAINTVIOLATIONEXCEPTION___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2046A010)
+#define SQLITE_NOTNULLCONSTRAINTVIOLATIONEXCEPTION___C__DISPLAYCLASS5_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x2046A2C0)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int NotNullConstraintViolationException___c__DisplayClass5_0_TypeDefinitionIndex = 37023;
+	inline static constexpr unsigned int NotNullConstraintViolationException___c__DisplayClass5_0_TypeDefinitionIndex = 37941;
 
 	class NotNullConstraintViolationException___c__DisplayClass5_0 : public ::System::Object
 	{

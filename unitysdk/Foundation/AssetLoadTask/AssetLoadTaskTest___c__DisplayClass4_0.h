@@ -6,12 +6,12 @@
 namespace Foundation::AssetLoadTask { template <typename T> class AssetLoadTask_1; }
 namespace UnityEngine { class TextAsset; }
 
-#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS4_0__CASE2_CHAINWITHLET_B__0_OFFSET UNITYSDK_OFFSET(0x1F3EA8E0)
-#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3EA8D0)
+#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS4_0__CASE2_CHAINWITHLET_B__0_OFFSET UNITYSDK_OFFSET(0x20A03DF0)
+#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20A03DE0)
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadTaskTest___c__DisplayClass4_0_TypeDefinitionIndex = 8125;
+	inline static constexpr unsigned int AssetLoadTaskTest___c__DisplayClass4_0_TypeDefinitionIndex = 8366;
 
 	class AssetLoadTaskTest___c__DisplayClass4_0 : public ::System::Object
 	{

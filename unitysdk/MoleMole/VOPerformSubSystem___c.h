@@ -1,36 +1,36 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/CKMMPOGHDFI.h"
-#include "unitysdk/JOHNONOOOCH.h"
+#include "unitysdk/CFLNEEPEEAD.h"
+#include "unitysdk/EEPIMPHKHCB.h"
 #include "unitysdk/MoleMole/VOPerformSubSystem_CurtainSetInfo.h"
 
-class NLANCPLMPLB;
+class IFIJBOOGJLE;
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_VOPERFORMSUBSYSTEM___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x120A7B50)
-#define MOLEMOLE_VOPERFORMSUBSYSTEM___C__CTOR_OFFSET UNITYSDK_OFFSET(0x120A7B90)
-#define MOLEMOLE_VOPERFORMSUBSYSTEM___C___OPERATENPCENTITYNAMEBYENTITY_B__71_0_OFFSET UNITYSDK_OFFSET(0x120A7BC0)
-#define MOLEMOLE_VOPERFORMSUBSYSTEM___C___REFRESHBLACKCURTAIN_B__36_0_OFFSET UNITYSDK_OFFSET(0x120A7BA0)
+#define MOLEMOLE_VOPERFORMSUBSYSTEM___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x12DCE120)
+#define MOLEMOLE_VOPERFORMSUBSYSTEM___C__CTOR_OFFSET UNITYSDK_OFFSET(0x12DCE160)
+#define MOLEMOLE_VOPERFORMSUBSYSTEM___C___OPERATENPCENTITYNAMEBYENTITY_B__53_0_OFFSET UNITYSDK_OFFSET(0x12DCE170)
+#define MOLEMOLE_VOPERFORMSUBSYSTEM___C___REFRESHBLACKCURTAIN_B__96_0_OFFSET UNITYSDK_OFFSET(0x12DCE1A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int VOPerformSubSystem___c_TypeDefinitionIndex = 76204;
+	inline static constexpr unsigned int VOPerformSubSystem___c_TypeDefinitionIndex = 92717;
 
 	class VOPerformSubSystem___c : public ::System::Object
 	{
 	public:
-		static ::NLANCPLMPLB** StaticGet___9__71_0()
+		static ::IFIJBOOGJLE** StaticGet___9__53_0()
 		{
-			return (::NLANCPLMPLB**)Il2CppClass::FromTypeDefinitionIndex(VOPerformSubSystem___c_TypeDefinitionIndex)->GetStaticField(0x393D0);
-		}
-		static ::System::Comparison_1<::System::Object*>** StaticGet___9__36_0()
-		{
-			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(VOPerformSubSystem___c_TypeDefinitionIndex)->GetStaticField(0x393D8);
+			return (::IFIJBOOGJLE**)Il2CppClass::FromTypeDefinitionIndex(VOPerformSubSystem___c_TypeDefinitionIndex)->GetStaticField(0x3C570);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(VOPerformSubSystem___c_TypeDefinitionIndex)->GetStaticField(0x393E0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(VOPerformSubSystem___c_TypeDefinitionIndex)->GetStaticField(0x3C578);
+		}
+		static ::System::Comparison_1<::System::Object*>** StaticGet___9__96_0()
+		{
+			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(VOPerformSubSystem___c_TypeDefinitionIndex)->GetStaticField(0x3C580);
 		}
 
 		static ::System::Void _cctor()
@@ -43,14 +43,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VOPERFORMSUBSYSTEM___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Int32 __RefreshBlackCurtain_b__36_0(::MoleMole::VOPerformSubSystem_CurtainSetInfo l, ::MoleMole::VOPerformSubSystem_CurtainSetInfo r)
+		::EEPIMPHKHCB __OperateNpcEntityNameByEntity_b__53_0(::CFLNEEPEEAD& target)
 		{
-			return ((::System::Int32(*)(::PVOID, ::MoleMole::VOPerformSubSystem_CurtainSetInfo, ::MoleMole::VOPerformSubSystem_CurtainSetInfo))((::PBYTE)hIl2Cpp + MOLEMOLE_VOPERFORMSUBSYSTEM___C___REFRESHBLACKCURTAIN_B__36_0_OFFSET))(this, l, r);
+			return ((::EEPIMPHKHCB(*)(::PVOID, ::CFLNEEPEEAD&))((::PBYTE)hIl2Cpp + MOLEMOLE_VOPERFORMSUBSYSTEM___C___OPERATENPCENTITYNAMEBYENTITY_B__53_0_OFFSET))(this, target);
 		}
 
-		::JOHNONOOOCH __OperateNpcEntityNameByEntity_b__71_0(::CKMMPOGHDFI& target)
+		::System::Int32 __RefreshBlackCurtain_b__96_0(::MoleMole::VOPerformSubSystem_CurtainSetInfo l, ::MoleMole::VOPerformSubSystem_CurtainSetInfo r)
 		{
-			return ((::JOHNONOOOCH(*)(::PVOID, ::CKMMPOGHDFI&))((::PBYTE)hIl2Cpp + MOLEMOLE_VOPERFORMSUBSYSTEM___C___OPERATENPCENTITYNAMEBYENTITY_B__71_0_OFFSET))(this, target);
+			return ((::System::Int32(*)(::PVOID, ::MoleMole::VOPerformSubSystem_CurtainSetInfo, ::MoleMole::VOPerformSubSystem_CurtainSetInfo))((::PBYTE)hIl2Cpp + MOLEMOLE_VOPERFORMSUBSYSTEM___C___REFRESHBLACKCURTAIN_B__96_0_OFFSET))(this, l, r);
 		}
 	};
 }

@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_NUMERICS_HASHING_HASHHELPERS_29EAD41FF6D5099B_COMBINE_OFFSET UNITYSDK_OFFSET(0x20073030)
-#define SYSTEM_NUMERICS_HASHING_HASHHELPERS_29EAD41FF6D5099B__CCTOR_OFFSET UNITYSDK_OFFSET(0x20073040)
+#define SYSTEM_NUMERICS_HASHING_HASHHELPERS_29EAD41FF6D5099B_COMBINE_OFFSET UNITYSDK_OFFSET(0x217F02C0)
+#define SYSTEM_NUMERICS_HASHING_HASHHELPERS_29EAD41FF6D5099B__CCTOR_OFFSET UNITYSDK_OFFSET(0x217F02D0)
 
 namespace System::Numerics::Hashing
 {
-	inline static constexpr unsigned int HashHelpers_29EAD41FF6D5099B_TypeDefinitionIndex = 6543;
+	inline static constexpr unsigned int HashHelpers_29EAD41FF6D5099B_TypeDefinitionIndex = 6546;
 
 	class HashHelpers_29EAD41FF6D5099B : public ::System::Object
 	{
 	public:
 		static ::System::Int32* StaticGet_RandomSeed()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(HashHelpers_29EAD41FF6D5099B_TypeDefinitionIndex)->GetStaticField(0x3070);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(HashHelpers_29EAD41FF6D5099B_TypeDefinitionIndex)->GetStaticField(0x3090);
 		}
 
 		static ::System::Void _cctor()

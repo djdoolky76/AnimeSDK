@@ -5,9 +5,9 @@
 
 namespace Foundation::Unreal { class SerializableGameplayTag; }
 
-#define NPCAVATARMESHASSETSSO_FPATHGRAPHPOINTREGIONTYPEMASKTAGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13178B40)
+#define NPCAVATARMESHASSETSSO_FPATHGRAPHPOINTREGIONTYPEMASKTAGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xFBE21F0)
 
-inline static constexpr unsigned int NPCAvatarMeshAssetsSO_FPathGraphPointRegionTypeMaskTagConfig_TypeDefinitionIndex = 48078;
+inline static constexpr unsigned int NPCAvatarMeshAssetsSO_FPathGraphPointRegionTypeMaskTagConfig_TypeDefinitionIndex = 66625;
 
 class NPCAvatarMeshAssetsSO_FPathGraphPointRegionTypeMaskTagConfig : public ::System::Object
 {

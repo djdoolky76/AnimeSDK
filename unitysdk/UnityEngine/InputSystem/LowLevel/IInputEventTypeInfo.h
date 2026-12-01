@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int IInputEventTypeInfo_TypeDefinitionIndex = 31974;
+	inline static constexpr unsigned int IInputEventTypeInfo_TypeDefinitionIndex = 32882;
 
 	class IInputEventTypeInfo
 	{

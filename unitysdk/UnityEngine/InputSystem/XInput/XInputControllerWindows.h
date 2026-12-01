@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/InputSystem/XInput/XInputController.h"
 
-#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLERWINDOWS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EE36540)
+#define UNITYENGINE_INPUTSYSTEM_XINPUT_XINPUTCONTROLLERWINDOWS__CTOR_OFFSET UNITYSDK_OFFSET(0x20568BC0)
 
 namespace UnityEngine::InputSystem::XInput
 {
-	inline static constexpr unsigned int XInputControllerWindows_TypeDefinitionIndex = 31815;
+	inline static constexpr unsigned int XInputControllerWindows_TypeDefinitionIndex = 32723;
 
 	class XInputControllerWindows : public ::UnityEngine::InputSystem::XInput::XInputController
 	{

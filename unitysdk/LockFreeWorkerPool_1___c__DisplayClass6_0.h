@@ -4,7 +4,7 @@
 
 template <typename T> class LockFreeWorkerPool_1;
 
-inline static constexpr unsigned int LockFreeWorkerPool_1___c__DisplayClass6_0_TypeDefinitionIndex = 38088;
+inline static constexpr unsigned int LockFreeWorkerPool_1___c__DisplayClass6_0_TypeDefinitionIndex = 39008;
 
 template <typename T>
 class LockFreeWorkerPool_1___c__DisplayClass6_0 : public ::System::Object

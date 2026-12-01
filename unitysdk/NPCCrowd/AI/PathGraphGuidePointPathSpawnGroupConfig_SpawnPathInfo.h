@@ -5,11 +5,11 @@
 namespace NPCCrowd::AI { class FeaturePointPathRef; }
 namespace NPCCrowd::AI { class FeaturePointRef; }
 
-#define NPCCROWD_AI_PATHGRAPHGUIDEPOINTPATHSPAWNGROUPCONFIG_SPAWNPATHINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xE0B9EF0)
+#define NPCCROWD_AI_PATHGRAPHGUIDEPOINTPATHSPAWNGROUPCONFIG_SPAWNPATHINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x12A36310)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphGuidePointPathSpawnGroupConfig_SpawnPathInfo_TypeDefinitionIndex = 86168;
+	inline static constexpr unsigned int PathGraphGuidePointPathSpawnGroupConfig_SpawnPathInfo_TypeDefinitionIndex = 94010;
 
 	class PathGraphGuidePointPathSpawnGroupConfig_SpawnPathInfo : public ::System::Object
 	{

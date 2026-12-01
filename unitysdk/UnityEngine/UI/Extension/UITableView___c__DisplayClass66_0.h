@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/UI/Extension/UITableView_Data.h"
 
-#define UNITYENGINE_UI_EXTENSION_UITABLEVIEW___C__DISPLAYCLASS66_0__CTOR_OFFSET UNITYSDK_OFFSET(0x194D2730)
-#define UNITYENGINE_UI_EXTENSION_UITABLEVIEW___C__DISPLAYCLASS66_0__REMOVEDATA_B__0_OFFSET UNITYSDK_OFFSET(0x194D2740)
+#define UNITYENGINE_UI_EXTENSION_UITABLEVIEW___C__DISPLAYCLASS66_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20DAA880)
+#define UNITYENGINE_UI_EXTENSION_UITABLEVIEW___C__DISPLAYCLASS66_0__REMOVEDATA_B__0_OFFSET UNITYSDK_OFFSET(0x20DAA890)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITableView___c__DisplayClass66_0_TypeDefinitionIndex = 79719;
+	inline static constexpr unsigned int UITableView___c__DisplayClass66_0_TypeDefinitionIndex = 79600;
 
 	class UITableView___c__DisplayClass66_0 : public ::System::Object
 	{

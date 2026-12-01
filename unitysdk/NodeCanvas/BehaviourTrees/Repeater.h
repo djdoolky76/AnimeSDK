@@ -9,13 +9,13 @@ namespace NodeCanvas::Framework { class IBlackboard; }
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_REPEATER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EDCBB20)
-#define NODECANVAS_BEHAVIOURTREES_REPEATER_ONRESET_OFFSET UNITYSDK_OFFSET(0x1EDCBDC0)
-#define NODECANVAS_BEHAVIOURTREES_REPEATER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDCBDD0)
+#define NODECANVAS_BEHAVIOURTREES_REPEATER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x204F8940)
+#define NODECANVAS_BEHAVIOURTREES_REPEATER_ONRESET_OFFSET UNITYSDK_OFFSET(0x204F8BE0)
+#define NODECANVAS_BEHAVIOURTREES_REPEATER__CTOR_OFFSET UNITYSDK_OFFSET(0x204F8BF0)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Repeater_TypeDefinitionIndex = 29391;
+	inline static constexpr unsigned int Repeater_TypeDefinitionIndex = 31442;
 
 	class Repeater : public ::NodeCanvas::BehaviourTrees::BTDecorator
 	{

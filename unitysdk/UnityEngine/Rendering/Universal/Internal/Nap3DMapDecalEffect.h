@@ -7,46 +7,46 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAP3DMAPDECALEFFECT_DECALAREADATATOARRAY_OFFSET UNITYSDK_OFFSET(0x1D44F170)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAP3DMAPDECALEFFECT_SETDECALEFFECTSOFF_OFFSET UNITYSDK_OFFSET(0x1D44F800)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAP3DMAPDECALEFFECT_UPDATEDECALPARAMS_OFFSET UNITYSDK_OFFSET(0x1D44FAC0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAP3DMAPDECALEFFECT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D450070)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAP3DMAPDECALEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D44FF10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAP3DMAPDECALEFFECT_DECALAREADATATOARRAY_OFFSET UNITYSDK_OFFSET(0x1E466540)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAP3DMAPDECALEFFECT_SETDECALEFFECTSOFF_OFFSET UNITYSDK_OFFSET(0x1E466BD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAP3DMAPDECALEFFECT_UPDATEDECALPARAMS_OFFSET UNITYSDK_OFFSET(0x1E466E90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAP3DMAPDECALEFFECT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E467440)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAP3DMAPDECALEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4672E0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int Nap3DMapDecalEffect_TypeDefinitionIndex = 27282;
+	inline static constexpr unsigned int Nap3DMapDecalEffect_TypeDefinitionIndex = 27044;
 
 	class Nap3DMapDecalEffect : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Int32* StaticGet_DecalAreaParams0()
+		static ::System::Int32* StaticGet_DecalAreaParams1()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7480);
-		}
-		static ::System::Int32* StaticGet_DecalStyleFillColors()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7484);
-		}
-		static ::System::Int32* StaticGet_DecalAreaParams3()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7488);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7AD0);
 		}
 		static ::System::Int32* StaticGet_DecalStyleLineColors()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x748C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7AD4);
 		}
-		static ::System::Int32* StaticGet_DecalAreaParams1()
+		static ::System::Int32* StaticGet_DecalAreaParams3()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7490);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7AD8);
 		}
 		static ::System::Int32* StaticGet_DecalAreaCount()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7494);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7ADC);
 		}
 		static ::System::Int32* StaticGet_DecalAreaParams2()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7498);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7AE0);
+		}
+		static ::System::Int32* StaticGet_DecalStyleFillColors()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7AE4);
+		}
+		static ::System::Int32* StaticGet_DecalAreaParams0()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(Nap3DMapDecalEffect_TypeDefinitionIndex)->GetStaticField(0x7AE8);
 		}
 		// static const ::System::String* DecalEffectKeyword; // 0x0
 		// static const ::System::Int32 k_MaxDataCount = 0x40; // 0x0

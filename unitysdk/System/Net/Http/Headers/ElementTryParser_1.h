@@ -4,7 +4,7 @@
 
 namespace System::Net::Http::Headers
 {
-	inline static constexpr unsigned int ElementTryParser_1_TypeDefinitionIndex = 26069;
+	inline static constexpr unsigned int ElementTryParser_1_TypeDefinitionIndex = 26895;
 
 	template <typename T>
 	class ElementTryParser_1 : public ::System::MulticastDelegate

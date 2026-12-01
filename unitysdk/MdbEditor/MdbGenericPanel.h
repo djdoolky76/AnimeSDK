@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MDBEDITOR_MDBGENERICPANEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1107F880)
+#define MDBEDITOR_MDBGENERICPANEL__CTOR_OFFSET UNITYSDK_OFFSET(0xDD1FDB0)
 
 namespace MdbEditor
 {
-	inline static constexpr unsigned int MdbGenericPanel_TypeDefinitionIndex = 96756;
+	inline static constexpr unsigned int MdbGenericPanel_TypeDefinitionIndex = 100800;
 
 	class MdbGenericPanel : public ::UnityEngine::MonoBehaviour
 	{

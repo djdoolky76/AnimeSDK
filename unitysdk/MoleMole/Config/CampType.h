@@ -3,15 +3,16 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CampType_TypeDefinitionIndex = 68050;
+	inline static constexpr unsigned int CampType_TypeDefinitionIndex = 76695;
 
 	enum class CampType : ::System::Int32
 	{
-		TeamNeutral = 3,
+		Unknow = 999,
+		TeamEvil_2 = 6,
+		TeamKind = 4,
 		TeamMember = 5,
 		TeamEvil = 1,
-		Unknow = 999,
-		TeamKind = 4,
+		TeamNeutral = 3,
 		TeamGood = 2,
 	};
 }

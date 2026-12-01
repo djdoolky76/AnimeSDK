@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int FBehaviorInstanceTime_TypeDefinitionIndex = 8765;
+	inline static constexpr unsigned int FBehaviorInstanceTime_TypeDefinitionIndex = 9058;
 
 	struct alignas(4) FBehaviorInstanceTime
 	{

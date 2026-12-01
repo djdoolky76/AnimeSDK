@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LinkedHashMap_2_ValueEnumerator_TypeDefinitionIndex = 8238;
+	inline static constexpr unsigned int LinkedHashMap_2_ValueEnumerator_TypeDefinitionIndex = 8205;
 
 	template <typename T1, typename T2>
 	struct alignas(8) LinkedHashMap_2_ValueEnumerator

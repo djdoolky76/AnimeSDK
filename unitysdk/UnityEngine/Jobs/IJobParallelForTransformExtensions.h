@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Jobs
 {
-	inline static constexpr unsigned int IJobParallelForTransformExtensions_TypeDefinitionIndex = 5446;
+	inline static constexpr unsigned int IJobParallelForTransformExtensions_TypeDefinitionIndex = 5449;
 
 	class IJobParallelForTransformExtensions : public ::System::Object
 	{

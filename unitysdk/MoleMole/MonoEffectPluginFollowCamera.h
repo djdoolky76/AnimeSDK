@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINFOLLOWCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x135B85E0)
+#define MOLEMOLE_MONOEFFECTPLUGINFOLLOWCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1513B620)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginFollowCamera_TypeDefinitionIndex = 62703;
+	inline static constexpr unsigned int MonoEffectPluginFollowCamera_TypeDefinitionIndex = 55326;
 
 	class MonoEffectPluginFollowCamera : public ::UnityEngine::MonoBehaviour
 	{

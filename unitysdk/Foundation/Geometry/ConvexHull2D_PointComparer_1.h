@@ -4,7 +4,7 @@
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int ConvexHull2D_PointComparer_1_TypeDefinitionIndex = 9062;
+	inline static constexpr unsigned int ConvexHull2D_PointComparer_1_TypeDefinitionIndex = 9101;
 
 	template <typename T>
 	struct alignas(8) ConvexHull2D_PointComparer_1

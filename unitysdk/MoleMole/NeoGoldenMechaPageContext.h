@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class DAGJADOGKFB;
+class OLNGOFECBLF;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_NEOGOLDENMECHAPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14BB3400)
+#define MOLEMOLE_NEOGOLDENMECHAPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18D12C90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int NeoGoldenMechaPageContext_TypeDefinitionIndex = 71552;
+	inline static constexpr unsigned int NeoGoldenMechaPageContext_TypeDefinitionIndex = 90487;
 
 	class NeoGoldenMechaPageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::DAGJADOGKFB*>* AllLevelGroups; // 0x28
+		::System::Collections::Generic::List_1<::OLNGOFECBLF*>* AllLevelGroups; // 0x28
 
 		::System::Void _ctor()
 		{

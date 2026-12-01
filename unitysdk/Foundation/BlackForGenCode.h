@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define FOUNDATION_BLACKFORGENCODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3EDE20)
+#define FOUNDATION_BLACKFORGENCODE__CTOR_OFFSET UNITYSDK_OFFSET(0x20A07330)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BlackForGenCode_TypeDefinitionIndex = 7916;
+	inline static constexpr unsigned int BlackForGenCode_TypeDefinitionIndex = 7921;
 
 	class BlackForGenCode : public ::System::Attribute
 	{

@@ -1,0 +1,83 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/Config/ConfigDecorBase.h"
+#include "unitysdk/FlexBuffers/FlxMap.h"
+#include "unitysdk/FlexBuffers/FlxValue.h"
+
+class LODKMMPEDHL;
+namespace System { class Object; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+
+#define MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0x18CA28C0)
+#define MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_EKOKEINNKMF_OFFSET UNITYSDK_OFFSET(0x18CA2850)
+#define MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x18CA2E20)
+#define MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x18CA2DC0)
+#define MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_FROMFLX_OFFSET UNITYSDK_OFFSET(0x18CA29D0)
+#define MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x18CA2A50)
+#define MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_IDJNBBKJLLG_OFFSET UNITYSDK_OFFSET(0x18CA3220)
+#define MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_IHNGLGGEJPP_OFFSET UNITYSDK_OFFSET(0x18CA29C0)
+#define MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_PLOOHEBPPKH_OFFSET UNITYSDK_OFFSET(0x18CA3070)
+#define MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR__CTOR_OFFSET UNITYSDK_OFFSET(0x18CA3060)
+
+namespace MoleMole::Config
+{
+	inline static constexpr unsigned int ConfigDungeonSimpleWeatherDecor_TypeDefinitionIndex = 96177;
+
+	class ConfigDungeonSimpleWeatherDecor : public ::MoleMole::Config::ConfigDecorBase
+	{
+	public:
+		::System::String* TimePeriod; // 0x18
+		::System::String* Weather; // 0x20
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR__CTOR_OFFSET))(this);
+		}
+
+		::System::Void EKOKEINNKMF(::System::Action_1<::System::Object*>* FBOBPCBMJCP)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_EKOKEINNKMF_OFFSET))(this, FBOBPCBMJCP);
+		}
+
+		::MoleMole::Config::ConfigDecorBase* DFKGBHLNJNB()
+		{
+			return ((::MoleMole::Config::ConfigDecorBase*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_DFKGBHLNJNB_OFFSET))(this);
+		}
+
+		::System::Int32 IHNGLGGEJPP()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_IHNGLGGEJPP_OFFSET))(this);
+		}
+
+		::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_FROMFLX_OFFSET))(this, HJONGEBNAHE);
+		}
+
+		::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+		}
+
+		static ::MoleMole::Config::ConfigDungeonSimpleWeatherDecor* PLOOHEBPPKH(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+		{
+			return ((::MoleMole::Config::ConfigDungeonSimpleWeatherDecor*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_PLOOHEBPPKH_OFFSET))(EIPIDIJDGME, GNAOALKJCNK);
+		}
+
+		::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+		}
+
+		static ::MoleMole::Config::ConfigDungeonSimpleWeatherDecor* IDJNBBKJLLG(::FlexBuffers::FlxValue HJONGEBNAHE)
+		{
+			return ((::MoleMole::Config::ConfigDungeonSimpleWeatherDecor*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_IDJNBBKJLLG_OFFSET))(HJONGEBNAHE);
+		}
+
+		::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGDUNGEONSIMPLEWEATHERDECOR_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
+		}
+	};
+}

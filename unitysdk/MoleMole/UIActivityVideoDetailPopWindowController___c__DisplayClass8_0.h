@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class DGDNKBFMHME;
+class LOGKGHOKKFF;
 namespace MoleMole { class UIActivityVideoDetailPopWindowController; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIACTIVITYVIDEODETAILPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19D2DB30)
-#define MOLEMOLE_UIACTIVITYVIDEODETAILPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__PLAYVIDEOFROMSTART_B__1_OFFSET UNITYSDK_OFFSET(0x19D2DC90)
+#define MOLEMOLE_UIACTIVITYVIDEODETAILPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA509F0)
+#define MOLEMOLE_UIACTIVITYVIDEODETAILPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__PLAYVIDEOFROMSTART_B__1_OFFSET UNITYSDK_OFFSET(0x1CA50B50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityVideoDetailPopWindowController___c__DisplayClass8_0_TypeDefinitionIndex = 62115;
+	inline static constexpr unsigned int UIActivityVideoDetailPopWindowController___c__DisplayClass8_0_TypeDefinitionIndex = 68602;
 
 	class UIActivityVideoDetailPopWindowController___c__DisplayClass8_0 : public ::System::Object
 	{
@@ -24,9 +24,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYVIDEODETAILPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _PlayVideoFromStart_b__1(::DGDNKBFMHME* helper)
+		::System::Void _PlayVideoFromStart_b__1(::LOGKGHOKKFF* helper)
 		{
-			return ((::System::Void(*)(::PVOID, ::DGDNKBFMHME*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYVIDEODETAILPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__PLAYVIDEOFROMSTART_B__1_OFFSET))(this, helper);
+			return ((::System::Void(*)(::PVOID, ::LOGKGHOKKFF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYVIDEODETAILPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__PLAYVIDEOFROMSTART_B__1_OFFSET))(this, helper);
 		}
 	};
 }

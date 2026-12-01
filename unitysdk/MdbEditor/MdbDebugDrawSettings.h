@@ -5,11 +5,11 @@
 
 namespace MdbEditor { class MdbDebugDrawConstrains; }
 
-#define MDBEDITOR_MDBDEBUGDRAWSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1107F8E0)
+#define MDBEDITOR_MDBDEBUGDRAWSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0xDD1FE10)
 
 namespace MdbEditor
 {
-	inline static constexpr unsigned int MdbDebugDrawSettings_TypeDefinitionIndex = 96768;
+	inline static constexpr unsigned int MdbDebugDrawSettings_TypeDefinitionIndex = 100838;
 
 	class MdbDebugDrawSettings : public ::System::Object
 	{

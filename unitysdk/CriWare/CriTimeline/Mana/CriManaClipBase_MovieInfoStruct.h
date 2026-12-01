@@ -5,7 +5,7 @@
 
 namespace CriWare::CriTimeline::Mana
 {
-	inline static constexpr unsigned int CriManaClipBase_MovieInfoStruct_TypeDefinitionIndex = 34581;
+	inline static constexpr unsigned int CriManaClipBase_MovieInfoStruct_TypeDefinitionIndex = 35489;
 
 	struct alignas(4) CriManaClipBase_MovieInfoStruct
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int StencilOp_TypeDefinitionIndex = 6179;
+	inline static constexpr unsigned int StencilOp_TypeDefinitionIndex = 6182;
 
 	enum class StencilOp : ::System::Int32
 	{

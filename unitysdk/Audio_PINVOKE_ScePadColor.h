@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int Audio_PINVOKE_ScePadColor_TypeDefinitionIndex = 38676;
+inline static constexpr unsigned int Audio_PINVOKE_ScePadColor_TypeDefinitionIndex = 97008;
 
 struct alignas(4) Audio_PINVOKE_ScePadColor
 {

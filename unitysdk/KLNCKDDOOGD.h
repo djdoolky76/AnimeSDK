@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DPIOKDHLOJJ.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class AEMGNMNLFAJ;
+class HMFKLNIKKFM;
+class JCDKDPFBJEG;
+namespace System { class String; }
+template <typename T> class PGMHFOFPNIN_1;
+
+#define KLNCKDDOOGD_DHJPMBKDCDP_OFFSET UNITYSDK_OFFSET(0x183A4D00)
+#define KLNCKDDOOGD_DPIIFIMLLKN_OFFSET UNITYSDK_OFFSET(0x183A4C70)
+#define KLNCKDDOOGD_HLLOAEEKHMK_OFFSET UNITYSDK_OFFSET(0x183A4AB0)
+#define KLNCKDDOOGD_IOPKJBFNFEI_OFFSET UNITYSDK_OFFSET(0x183A4D80)
+#define KLNCKDDOOGD_NGBGGNKAAIL_OFFSET UNITYSDK_OFFSET(0x183A49D0)
+#define KLNCKDDOOGD_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x183A46B0)
+#define KLNCKDDOOGD__CTOR_OFFSET UNITYSDK_OFFSET(0x183A4980)
+
+inline static constexpr unsigned int KLNCKDDOOGD_TypeDefinitionIndex = 61189;
+
+class KLNCKDDOOGD : public ::DPIOKDHLOJJ
+{
+public:
+	::PGMHFOFPNIN_1<::AEMGNMNLFAJ*>* FLIBMDJDOBO; // 0x50
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KLNCKDDOOGD__CTOR_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + KLNCKDDOOGD_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::JCDKDPFBJEG* NGBGGNKAAIL()
+	{
+		return ((::JCDKDPFBJEG*(*)(::PVOID))((::PBYTE)hIl2Cpp + KLNCKDDOOGD_NGBGGNKAAIL_OFFSET))(this);
+	}
+
+	::System::Void HLLOAEEKHMK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KLNCKDDOOGD_HLLOAEEKHMK_OFFSET))(this);
+	}
+
+	::System::Void DPIIFIMLLKN(::AEMGNMNLFAJ* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::AEMGNMNLFAJ*))((::PBYTE)hIl2Cpp + KLNCKDDOOGD_DPIIFIMLLKN_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Int32 DHJPMBKDCDP()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + KLNCKDDOOGD_DHJPMBKDCDP_OFFSET))(this);
+	}
+
+	::System::String* IOPKJBFNFEI()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + KLNCKDDOOGD_IOPKJBFNFEI_OFFSET))(this);
+	}
+};

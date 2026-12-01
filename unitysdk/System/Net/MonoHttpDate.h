@@ -5,9 +5,9 @@
 
 namespace System { class String; }
 
-#define SYSTEM_NET_MONOHTTPDATE_PARSE_OFFSET UNITYSDK_OFFSET(0x1CFC1D20)
-#define SYSTEM_NET_MONOHTTPDATE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CFC1E80)
-#define SYSTEM_NET_MONOHTTPDATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CFC1E70)
+#define SYSTEM_NET_MONOHTTPDATE_PARSE_OFFSET UNITYSDK_OFFSET(0x1E61C1B0)
+#define SYSTEM_NET_MONOHTTPDATE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E61C310)
+#define SYSTEM_NET_MONOHTTPDATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E61C300)
 
 namespace System::Net
 {
@@ -16,17 +16,17 @@ namespace System::Net
 	class MonoHttpDate : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_rfc1123_date()
+		static ::Il2CppArray<::System::String*>** StaticGet_formats()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(MonoHttpDate_TypeDefinitionIndex)->GetStaticField(0x3790);
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(MonoHttpDate_TypeDefinitionIndex)->GetStaticField(0x3790);
 		}
 		static ::System::String** StaticGet_rfc850_date()
 		{
 			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(MonoHttpDate_TypeDefinitionIndex)->GetStaticField(0x3798);
 		}
-		static ::Il2CppArray<::System::String*>** StaticGet_formats()
+		static ::System::String** StaticGet_rfc1123_date()
 		{
-			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(MonoHttpDate_TypeDefinitionIndex)->GetStaticField(0x37A0);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(MonoHttpDate_TypeDefinitionIndex)->GetStaticField(0x37A0);
 		}
 		static ::System::String** StaticGet_asctime_date()
 		{

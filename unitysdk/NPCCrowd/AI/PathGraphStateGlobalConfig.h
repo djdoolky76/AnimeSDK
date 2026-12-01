@@ -5,11 +5,11 @@
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPCCROWD_AI_PATHGRAPHSTATEGLOBALCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x114B4420)
+#define NPCCROWD_AI_PATHGRAPHSTATEGLOBALCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xC91A190)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphStateGlobalConfig_TypeDefinitionIndex = 82186;
+	inline static constexpr unsigned int PathGraphStateGlobalConfig_TypeDefinitionIndex = 66522;
 
 	class PathGraphStateGlobalConfig : public ::System::Object
 	{

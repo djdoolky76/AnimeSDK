@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define PIPELINECAMERA_CAMERADEBUGDRAWLINES3D___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E842AD0)
-#define PIPELINECAMERA_CAMERADEBUGDRAWLINES3D___C__DISPLAYCLASS4_0__DRAW_B__0_OFFSET UNITYSDK_OFFSET(0x1E842AE0)
+#define PIPELINECAMERA_CAMERADEBUGDRAWLINES3D___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF575B0)
+#define PIPELINECAMERA_CAMERADEBUGDRAWLINES3D___C__DISPLAYCLASS4_0__DRAW_B__0_OFFSET UNITYSDK_OFFSET(0x1FF575C0)
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraDebugDrawLines3D___c__DisplayClass4_0_TypeDefinitionIndex = 36295;
+	inline static constexpr unsigned int CameraDebugDrawLines3D___c__DisplayClass4_0_TypeDefinitionIndex = 37213;
 
 	class CameraDebugDrawLines3D___c__DisplayClass4_0 : public ::System::Object
 	{

@@ -3,14 +3,14 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SetTargetValue_SelectTargeting_TypeDefinitionIndex = 87582;
+	inline static constexpr unsigned int SetTargetValue_SelectTargeting_TypeDefinitionIndex = 44870;
 
 	enum class SetTargetValue_SelectTargeting : ::System::Int32
 	{
-		SelectTarget = 3,
-		LocalAvatar = 4,
-		AllNeutral = 2,
 		AllEnemy = 0,
+		LocalAvatar = 4,
 		AllAllied = 1,
+		SelectTarget = 3,
+		AllNeutral = 2,
 	};
 }

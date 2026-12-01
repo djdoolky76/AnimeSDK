@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define LITJSON_JSONNONSERIALIZEDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF0EDE0)
+#define LITJSON_JSONNONSERIALIZEDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x205B3ED0)
 
 namespace LitJson
 {
-	inline static constexpr unsigned int JsonNonSerializedAttribute_TypeDefinitionIndex = 8395;
+	inline static constexpr unsigned int JsonNonSerializedAttribute_TypeDefinitionIndex = 8210;
 
 	class JsonNonSerializedAttribute : public ::System::Attribute
 	{

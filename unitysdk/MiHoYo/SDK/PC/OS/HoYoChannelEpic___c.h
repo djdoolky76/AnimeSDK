@@ -5,24 +5,24 @@
 namespace MiHoYo::SDK { class NetworkResponseModel; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DEC5530)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__CHECKENTITLEMENTS_B__23_1_OFFSET UNITYSDK_OFFSET(0x1DEC5580)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEC5570)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F854620)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__CHECKENTITLEMENTS_B__23_1_OFFSET UNITYSDK_OFFSET(0x1F854670)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F854660)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelEpic___c_TypeDefinitionIndex = 19808;
+	inline static constexpr unsigned int HoYoChannelEpic___c_TypeDefinitionIndex = 20384;
 
 	class HoYoChannelEpic___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HoYoChannelEpic___c_TypeDefinitionIndex)->GetStaticField(0xAEC0);
-		}
 		static ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>** StaticGet___9__23_1()
 		{
-			return (::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>**)Il2CppClass::FromTypeDefinitionIndex(HoYoChannelEpic___c_TypeDefinitionIndex)->GetStaticField(0xAEC8);
+			return (::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>**)Il2CppClass::FromTypeDefinitionIndex(HoYoChannelEpic___c_TypeDefinitionIndex)->GetStaticField(0xB1F0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HoYoChannelEpic___c_TypeDefinitionIndex)->GetStaticField(0xB1F8);
 		}
 
 		static ::System::Void _cctor()

@@ -5,8 +5,8 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define SYSTEM_RUNTIME_REMOTING_TYPEINFO_GET_TYPENAME_OFFSET UNITYSDK_OFFSET(0x1D1BDDA0)
-#define SYSTEM_RUNTIME_REMOTING_TYPEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1BCE90)
+#define SYSTEM_RUNTIME_REMOTING_TYPEINFO_GET_TYPENAME_OFFSET UNITYSDK_OFFSET(0x1E8E5760)
+#define SYSTEM_RUNTIME_REMOTING_TYPEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E4850)
 
 namespace System::Runtime::Remoting
 {
@@ -16,8 +16,8 @@ namespace System::Runtime::Remoting
 	{
 	public:
 		::System::String* serverType; // 0x10
-		::Il2CppArray<::System::String*>* serverHierarchy; // 0x18
-		::Il2CppArray<::System::String*>* interfacesImplemented; // 0x20
+		::Il2CppArray<::System::String*>* interfacesImplemented; // 0x18
+		::Il2CppArray<::System::String*>* serverHierarchy; // 0x20
 
 		::System::Void _ctor(::System::Type* type)
 		{

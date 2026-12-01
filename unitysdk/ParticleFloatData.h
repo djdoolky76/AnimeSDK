@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ParticleBaseDataType.h"
 
-#define PARTICLEFLOATDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF72A80)
+#define PARTICLEFLOATDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3D0E70)
 
-inline static constexpr unsigned int ParticleFloatData_TypeDefinitionIndex = 27130;
+inline static constexpr unsigned int ParticleFloatData_TypeDefinitionIndex = 28268;
 
 class ParticleFloatData : public ::ParticleBaseDataType
 {

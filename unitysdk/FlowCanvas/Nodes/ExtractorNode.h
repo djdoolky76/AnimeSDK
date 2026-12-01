@@ -5,19 +5,19 @@
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FLOWCANVAS_NODES_EXTRACTORNODE_GETEXTRACTORTYPE_OFFSET UNITYSDK_OFFSET(0x1EB7CB20)
-#define FLOWCANVAS_NODES_EXTRACTORNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB7D150)
+#define FLOWCANVAS_NODES_EXTRACTORNODE_GETEXTRACTORTYPE_OFFSET UNITYSDK_OFFSET(0x2024F960)
+#define FLOWCANVAS_NODES_EXTRACTORNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x2024FF90)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractorNode_TypeDefinitionIndex = 29840;
+	inline static constexpr unsigned int ExtractorNode_TypeDefinitionIndex = 31089;
 
 	class ExtractorNode : public ::FlowCanvas::Nodes::SimplexNode
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Type*>** StaticGet__extractors()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(ExtractorNode_TypeDefinitionIndex)->GetStaticField(0x27250);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(ExtractorNode_TypeDefinitionIndex)->GetStaticField(0x28100);
 		}
 
 		::System::Void _ctor()

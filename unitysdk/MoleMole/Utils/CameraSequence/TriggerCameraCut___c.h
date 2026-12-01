@@ -4,20 +4,20 @@
 
 namespace Cinemachine { class CinemachineBrain; }
 
-#define MOLEMOLE_UTILS_CAMERASEQUENCE_TRIGGERCAMERACUT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1058C6D0)
-#define MOLEMOLE_UTILS_CAMERASEQUENCE_TRIGGERCAMERACUT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1058C710)
-#define MOLEMOLE_UTILS_CAMERASEQUENCE_TRIGGERCAMERACUT___C___CCTOR_B__3_0_OFFSET UNITYSDK_OFFSET(0x1058C720)
+#define MOLEMOLE_UTILS_CAMERASEQUENCE_TRIGGERCAMERACUT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1379E7C0)
+#define MOLEMOLE_UTILS_CAMERASEQUENCE_TRIGGERCAMERACUT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1379E800)
+#define MOLEMOLE_UTILS_CAMERASEQUENCE_TRIGGERCAMERACUT___C___CCTOR_B__3_0_OFFSET UNITYSDK_OFFSET(0x1379E810)
 
 namespace MoleMole::Utils::CameraSequence
 {
-	inline static constexpr unsigned int TriggerCameraCut___c_TypeDefinitionIndex = 82914;
+	inline static constexpr unsigned int TriggerCameraCut___c_TypeDefinitionIndex = 96692;
 
 	class TriggerCameraCut___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(TriggerCameraCut___c_TypeDefinitionIndex)->GetStaticField(0x42420);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(TriggerCameraCut___c_TypeDefinitionIndex)->GetStaticField(0x47760);
 		}
 
 		static ::System::Void _cctor()

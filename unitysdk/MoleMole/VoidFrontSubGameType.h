@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int VoidFrontSubGameType_TypeDefinitionIndex = 83306;
+	inline static constexpr unsigned int VoidFrontSubGameType_TypeDefinitionIndex = 57266;
 
 	enum class VoidFrontSubGameType : ::System::Int32
 	{
-		SmallLevel = 2,
-		None = 0,
 		Main = 1,
+		SmallLevel = 2,
 		BuffLevel = 3,
+		None = 0,
 	};
 }

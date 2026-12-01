@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MixedLightingMode_TypeDefinitionIndex = 5224;
+	inline static constexpr unsigned int MixedLightingMode_TypeDefinitionIndex = 5225;
 
 	enum class MixedLightingMode : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::Curvy::Controllers
 {
-	inline static constexpr unsigned int UITextSplineController_IGlyph_TypeDefinitionIndex = 37495;
+	inline static constexpr unsigned int UITextSplineController_IGlyph_TypeDefinitionIndex = 38637;
 
 	class UITextSplineController_IGlyph
 	{

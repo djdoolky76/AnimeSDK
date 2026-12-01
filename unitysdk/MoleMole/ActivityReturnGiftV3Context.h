@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_ACTIVITYRETURNGIFTV3CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13041580)
+#define MOLEMOLE_ACTIVITYRETURNGIFTV3CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16BCC7B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityReturnGiftV3Context_TypeDefinitionIndex = 63628;
+	inline static constexpr unsigned int ActivityReturnGiftV3Context_TypeDefinitionIndex = 61461;
 
 	class ActivityReturnGiftV3Context : public ::MoleMole::UIControllerContextBase
 	{

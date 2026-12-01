@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int FieldIteratorUtils_TypeDefinitionIndex = 27757;
+	inline static constexpr unsigned int FieldIteratorUtils_TypeDefinitionIndex = 28651;
 
 	class FieldIteratorUtils : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ShadowResolution_TypeDefinitionIndex = 5228;
+	inline static constexpr unsigned int ShadowResolution_TypeDefinitionIndex = 5229;
 
 	enum class ShadowResolution : ::System::Int32
 	{

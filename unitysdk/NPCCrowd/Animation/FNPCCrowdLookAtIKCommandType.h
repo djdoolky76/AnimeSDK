@@ -3,11 +3,11 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int FNPCCrowdLookAtIKCommandType_TypeDefinitionIndex = 87045;
+	inline static constexpr unsigned int FNPCCrowdLookAtIKCommandType_TypeDefinitionIndex = 55645;
 
 	enum class FNPCCrowdLookAtIKCommandType : ::System::Byte
 	{
-		ClearTarget = 0,
 		ResolveTarget = 1,
+		ClearTarget = 0,
 	};
 }

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnrealTypes/StructFlags.h"
 
-#define UNREALTYPES_STRUCTFLAGSEXTENSIONS_HASANYFLAGS_OFFSET UNITYSDK_OFFSET(0x1E2B6D00)
+#define UNREALTYPES_STRUCTFLAGSEXTENSIONS_HASANYFLAGS_OFFSET UNITYSDK_OFFSET(0x1F7549F0)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int StructFlagsExtensions_TypeDefinitionIndex = 27735;
+	inline static constexpr unsigned int StructFlagsExtensions_TypeDefinitionIndex = 28629;
 
 	class StructFlagsExtensions : public ::System::Object
 	{

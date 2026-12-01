@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::HID
 {
-	inline static constexpr unsigned int HID_HIDReportType_TypeDefinitionIndex = 31858;
+	inline static constexpr unsigned int HID_HIDReportType_TypeDefinitionIndex = 32766;
 
 	enum class HID_HIDReportType : ::System::Int32
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_DTVERSIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED59FA0)
+#define FLUFFYUNDERWARE_DEVTOOLS_DTVERSIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D3180)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int DTVersionAttribute_TypeDefinitionIndex = 28384;
+	inline static constexpr unsigned int DTVersionAttribute_TypeDefinitionIndex = 29280;
 
 	class DTVersionAttribute : public ::System::Attribute
 	{

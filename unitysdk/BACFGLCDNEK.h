@@ -1,0 +1,99 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BABPNLBKIEJ.h"
+#include "unitysdk/BCJFLANOEHC.h"
+#include "unitysdk/DNFJIMDNOAL.h"
+#include "unitysdk/PFHKEJOIFEO.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class ACKAFFHCMIN;
+class CKBHOHICLIF;
+class HDCOOHEBMDI;
+class JDGHLAHAEKE;
+namespace Foundation { template <typename T> class AggregateObject_1; }
+namespace System { class Action; }
+
+#define BACFGLCDNEK_CGMNNHCBLBD_OFFSET UNITYSDK_OFFSET(0x146E7BA0)
+#define BACFGLCDNEK_EGBEGGHMKPA_OFFSET UNITYSDK_OFFSET(0x146E7C30)
+#define BACFGLCDNEK_IEOEBJFKOME_OFFSET UNITYSDK_OFFSET(0x146E7A80)
+#define BACFGLCDNEK_KEEAOKKEBJL_OFFSET UNITYSDK_OFFSET(0x146E74A0)
+#define BACFGLCDNEK_LEOGNIIJJIA_OFFSET UNITYSDK_OFFSET(0x146E7ED0)
+#define BACFGLCDNEK_MHPACIPADJO_OFFSET UNITYSDK_OFFSET(0x146E7A30)
+#define BACFGLCDNEK_NDDFDMOLELJ_OFFSET UNITYSDK_OFFSET(0x146E7F60)
+#define BACFGLCDNEK_NLIMNIOGCEM_OFFSET UNITYSDK_OFFSET(0x146E7050)
+#define BACFGLCDNEK_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x146E7D80)
+#define BACFGLCDNEK_ONINITIALIZED_OFFSET UNITYSDK_OFFSET(0x146E7070)
+#define BACFGLCDNEK_PCHHGHDONHN_OFFSET UNITYSDK_OFFSET(0x146E7CC0)
+#define BACFGLCDNEK__CTOR_OFFSET UNITYSDK_OFFSET(0x146E7B90)
+
+inline static constexpr unsigned int BACFGLCDNEK_TypeDefinitionIndex = 70427;
+
+class BACFGLCDNEK : public ::PFHKEJOIFEO
+{
+public:
+	::BABPNLBKIEJ JIMDCFBJJMM; // 0x10
+	::DNFJIMDNOAL FFBIDKOOKFO; // 0x20
+	::JDGHLAHAEKE* APNIMOPCBAP; // 0x80
+	::System::Action* DFDIFIHOIMO; // 0x88
+	::UnityEngine::Vector3 KJHNIEGGKDI; // 0x90
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BACFGLCDNEK__CTOR_OFFSET))(this);
+	}
+
+	::UnityEngine::Vector3 NLIMNIOGCEM()
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + BACFGLCDNEK_NLIMNIOGCEM_OFFSET))(this);
+	}
+
+	::System::Void OnInitialized(::Foundation::AggregateObject_1<::BCJFLANOEHC>* EMEINFLFMHL)
+	{
+		return ((::System::Void(*)(::PVOID, ::Foundation::AggregateObject_1<::BCJFLANOEHC>*))((::PBYTE)hIl2Cpp + BACFGLCDNEK_ONINITIALIZED_OFFSET))(this, EMEINFLFMHL);
+	}
+
+	::System::Void KEEAOKKEBJL(::HDCOOHEBMDI* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::HDCOOHEBMDI*))((::PBYTE)hIl2Cpp + BACFGLCDNEK_KEEAOKKEBJL_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void MHPACIPADJO(::ACKAFFHCMIN* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::ACKAFFHCMIN*))((::PBYTE)hIl2Cpp + BACFGLCDNEK_MHPACIPADJO_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void IEOEBJFKOME(::CKBHOHICLIF* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::CKBHOHICLIF*))((::PBYTE)hIl2Cpp + BACFGLCDNEK_IEOEBJFKOME_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void CGMNNHCBLBD(::ACKAFFHCMIN* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::ACKAFFHCMIN*))((::PBYTE)hIl2Cpp + BACFGLCDNEK_CGMNNHCBLBD_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void EGBEGGHMKPA(::HDCOOHEBMDI* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::HDCOOHEBMDI*))((::PBYTE)hIl2Cpp + BACFGLCDNEK_EGBEGGHMKPA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::UnityEngine::Vector3 PCHHGHDONHN()
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + BACFGLCDNEK_PCHHGHDONHN_OFFSET))(this);
+	}
+
+	::System::Void OCBKAGJIFII()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BACFGLCDNEK_OCBKAGJIFII_OFFSET))(this);
+	}
+
+	::System::Void LEOGNIIJJIA(::CKBHOHICLIF* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::CKBHOHICLIF*))((::PBYTE)hIl2Cpp + BACFGLCDNEK_LEOGNIIJJIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void NDDFDMOLELJ(::Foundation::AggregateObject_1<::BCJFLANOEHC>* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::Foundation::AggregateObject_1<::BCJFLANOEHC>*))((::PBYTE)hIl2Cpp + BACFGLCDNEK_NDDFDMOLELJ_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

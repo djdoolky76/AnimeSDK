@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDisplayCasePageController_Mode_TypeDefinitionIndex = 45645;
+	inline static constexpr unsigned int UIDisplayCasePageController_Mode_TypeDefinitionIndex = 71611;
 
 	enum class UIDisplayCasePageController_Mode : ::System::Int32
 	{

@@ -8,7 +8,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSurfVisualAudio_TypeDefinitionIndex = 77997;
+	inline static constexpr unsigned int ConfigSurfVisualAudio_TypeDefinitionIndex = 68086;
 
 	struct alignas(8) ConfigSurfVisualAudio
 	{

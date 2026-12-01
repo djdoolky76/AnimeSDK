@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DLCLCDFPIEE.h"
 #include "unitysdk/MoleMole/Config/CharacterSize.h"
 #include "unitysdk/MoleMole/Config/ConfigEntityAnimEventProtection.h"
 #include "unitysdk/MoleMole/Config/InlevelCameraState.h"
 #include "unitysdk/MoleMole/AttackType.h"
 #include "unitysdk/MoleMole/CharacterScriptConfigBase.h"
+#include "unitysdk/PJHOMELIADM.h"
 
 namespace MoleMole { class AnimatorBlendData; }
 namespace MoleMole { class SkillCharacterAnimatorZoneData; }
@@ -24,32 +24,32 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_CLEAN_OFFSET UNITYSDK_OFFSET(0x1A719980)
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GETSHORTDISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x1A7199E0)
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GET_ANIMATORZONEGROUP_OFFSET UNITYSDK_OFFSET(0x1A719C90)
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GET_EVENTPATTERNCONFIGS_OFFSET UNITYSDK_OFFSET(0x1A719ED0)
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GET_LINKEDANIMEVENTSOBJECT_OFFSET UNITYSDK_OFFSET(0x1A71A610)
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GET_LINKEDANIMEVENTS_OFFSET UNITYSDK_OFFSET(0x1A71A490)
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GET_STATELENGTHCONFIG_OFFSET UNITYSDK_OFFSET(0x1A719A70)
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1A71A200)
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A71A970)
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A71A790)
-#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG___BASE_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1A71A980)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_CLEAN_OFFSET UNITYSDK_OFFSET(0x1D927A40)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GETSHORTDISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x1D927AA0)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GET_ANIMATORZONEGROUP_OFFSET UNITYSDK_OFFSET(0x1D927D50)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GET_EVENTPATTERNCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D927F90)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GET_LINKEDANIMEVENTSOBJECT_OFFSET UNITYSDK_OFFSET(0x1D9286D0)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GET_LINKEDANIMEVENTS_OFFSET UNITYSDK_OFFSET(0x1D928550)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_GET_STATELENGTHCONFIG_OFFSET UNITYSDK_OFFSET(0x1D927B30)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D9282C0)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D928A30)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D928850)
+#define MOLEMOLE_SKILLCHARACTERSCRIPTCONFIG___BASE_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D928A40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SkillCharacterScriptConfig_TypeDefinitionIndex = 48143;
+	inline static constexpr unsigned int SkillCharacterScriptConfig_TypeDefinitionIndex = 96949;
 
 	class SkillCharacterScriptConfig : public ::MoleMole::CharacterScriptConfigBase
 	{
 	public:
 		static ::System::Boolean* StaticGet_S_False()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SkillCharacterScriptConfig_TypeDefinitionIndex)->GetStaticField(0xE8A0);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SkillCharacterScriptConfig_TypeDefinitionIndex)->GetStaticField(0x10020);
 		}
 		static ::System::Boolean* StaticGet__hideOldAnimEvents()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SkillCharacterScriptConfig_TypeDefinitionIndex)->GetStaticField(0xE8A1);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SkillCharacterScriptConfig_TypeDefinitionIndex)->GetStaticField(0x10021);
 		}
 		::System::String* displayName; // 0x110
 		::System::Boolean IsBossLockState; // 0x118
@@ -74,7 +74,7 @@ namespace MoleMole
 		::MoleMole::AttackType leaveFarType; // 0x164
 		::System::Boolean EnableBlendMove; // 0x168
 		::System::Byte _padding4[0x3];
-		::DLCLCDFPIEE MoveType; // 0x16C
+		::PJHOMELIADM MoveType; // 0x16C
 		::System::Single BlendSpeed; // 0x170
 		::System::Byte _padding5[0x4];
 		::MoleMole::AnimatorBlendData* BlendData; // 0x178

@@ -5,12 +5,12 @@
 namespace SQLite { class SQLiteConnectionWithLock; }
 namespace System::Collections { class IEnumerable; }
 
-#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS77_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF46D0)
-#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS77_0__INSERTALLASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1ECF99D0)
+#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS77_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2046E580)
+#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS77_0__INSERTALLASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x20473880)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass77_0_TypeDefinitionIndex = 37129;
+	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass77_0_TypeDefinitionIndex = 38047;
 
 	class SQLiteAsyncConnection___c__DisplayClass77_0 : public ::System::Object
 	{

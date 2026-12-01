@@ -4,12 +4,12 @@
 
 namespace System::Threading { class ReaderWriterLockSlim; }
 
-#define FOUNDATION_READSLIMLOCKSCOPE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x972160)
-#define FOUNDATION_READSLIMLOCKSCOPE__CTOR_OFFSET UNITYSDK_OFFSET(0x972110)
+#define FOUNDATION_READSLIMLOCKSCOPE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xA0F530)
+#define FOUNDATION_READSLIMLOCKSCOPE__CTOR_OFFSET UNITYSDK_OFFSET(0xA0F4E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ReadSlimLockScope_TypeDefinitionIndex = 8006;
+	inline static constexpr unsigned int ReadSlimLockScope_TypeDefinitionIndex = 8455;
 
 	struct alignas(8) ReadSlimLockScope
 	{

@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int IPathProvider_TypeDefinitionIndex = 37627;
+	inline static constexpr unsigned int IPathProvider_TypeDefinitionIndex = 38507;
 
 	class IPathProvider
 	{

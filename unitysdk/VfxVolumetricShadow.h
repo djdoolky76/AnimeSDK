@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define VFXVOLUMETRICSHADOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA7FC40)
+#define VFXVOLUMETRICSHADOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1DFA7240)
 
-inline static constexpr unsigned int VfxVolumetricShadow_TypeDefinitionIndex = 27279;
+inline static constexpr unsigned int VfxVolumetricShadow_TypeDefinitionIndex = 27645;
 
 class VfxVolumetricShadow : public ::UnityEngine::MonoBehaviour
 {

@@ -1,0 +1,90 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NBIEPGAMFPK_EGEEONCFOBC.h"
+#include "unitysdk/System/ValueType.h"
+
+class DPIOKDHLOJJ;
+class NBIEPGAMFPK;
+namespace System { class Object; }
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+
+#define NBIEPGAMFPK_ANNFAKPGGEO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x749920)
+#define NBIEPGAMFPK_ANNFAKPGGEO_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x406D10)
+#define NBIEPGAMFPK_ANNFAKPGGEO_IEPMNKNIKKE_OFFSET UNITYSDK_OFFSET(0x749A30)
+#define NBIEPGAMFPK_ANNFAKPGGEO_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x749960)
+#define NBIEPGAMFPK_ANNFAKPGGEO_NCNLMFAPGAP_OFFSET UNITYSDK_OFFSET(0x749AA0)
+#define NBIEPGAMFPK_ANNFAKPGGEO_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x749BA0)
+#define NBIEPGAMFPK_ANNFAKPGGEO_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_MOLEMOLE_PROPERTYPROXY_SPROVIDEDPROPERTY__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x749A10)
+#define NBIEPGAMFPK_ANNFAKPGGEO_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x749A20)
+#define NBIEPGAMFPK_ANNFAKPGGEO_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x749970)
+#define NBIEPGAMFPK_ANNFAKPGGEO_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x749A00)
+#define NBIEPGAMFPK_ANNFAKPGGEO__CTOR_OFFSET UNITYSDK_OFFSET(0x7498D0)
+
+inline static constexpr unsigned int NBIEPGAMFPK_ANNFAKPGGEO_TypeDefinitionIndex = 73416;
+
+struct alignas(8) NBIEPGAMFPK_ANNFAKPGGEO
+{
+	::NBIEPGAMFPK* FJMKJNLDGLJ; // 0x10
+	::System::Int32 BIOCAHKFBAA; // 0x18
+	::System::Byte _padding0[0x4];
+	::NBIEPGAMFPK_EGEEONCFOBC GCEIEJJHKGD; // 0x20
+	::DPIOKDHLOJJ* FIPIJIAHGDH; // 0x40
+
+	::System::Void _ctor(::NBIEPGAMFPK* FJMKJNLDGLJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::NBIEPGAMFPK*))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO__CTOR_OFFSET))(this, FJMKJNLDGLJ);
+	}
+
+	::System::Void Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean MoveNext()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO_MOVENEXT_OFFSET))(this);
+	}
+
+	::NBIEPGAMFPK_EGEEONCFOBC get_Current()
+	{
+		return ((::NBIEPGAMFPK_EGEEONCFOBC(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO_GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_IEnumerator_get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Void System_Collections_IEnumerator_Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::IEnumerator_1<::System::Object*>* System_Collections_Generic_IEnumerable_MoleMole_PropertyProxy_SProvidedProperty__GetEnumerator()
+	{
+		return ((::System::Collections::Generic::IEnumerator_1<::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_MOLEMOLE_PROPERTYPROXY_SPROVIDEDPROPERTY__GETENUMERATOR_OFFSET))(this);
+	}
+
+	::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+	{
+		return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+	}
+
+	/*
+	::NBIEPGAMFPK_ANNFAKPGGEO IEPMNKNIKKE()
+	{
+		return ((::NBIEPGAMFPK_ANNFAKPGGEO(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO_IEPMNKNIKKE_OFFSET))(this);
+	}
+	*/
+
+	::System::Boolean NCNLMFAPGAP()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO_NCNLMFAPGAP_OFFSET))(this);
+	}
+
+	::System::Void OCBKAGJIFII()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_ANNFAKPGGEO_OCBKAGJIFII_OFFSET))(this);
+	}
+};

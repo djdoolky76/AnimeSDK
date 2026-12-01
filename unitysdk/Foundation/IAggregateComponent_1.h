@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IAggregateComponent_1_TypeDefinitionIndex = 8729;
+	inline static constexpr unsigned int IAggregateComponent_1_TypeDefinitionIndex = 8904;
 
 	template <typename T>
 	class IAggregateComponent_1

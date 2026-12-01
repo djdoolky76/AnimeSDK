@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_CAMERAORBIT__CTOR_OFFSET UNITYSDK_OFFSET(0x409320)
+#define MOLEMOLE_CAMERAORBIT__CTOR_OFFSET UNITYSDK_OFFSET(0x42C020)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraOrbit_TypeDefinitionIndex = 73121;
+	inline static constexpr unsigned int CameraOrbit_TypeDefinitionIndex = 91434;
 
 	struct alignas(4) CameraOrbit
 	{

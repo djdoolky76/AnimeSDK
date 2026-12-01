@@ -4,7 +4,7 @@
 #include "unitysdk/System/Collections/Generic/KeyValuePair_2.h"
 #include "unitysdk/System/Object.h"
 
-class FOBKFEMNJBH;
+class EDGBIFNHEDF;
 namespace System { class Action; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
@@ -13,84 +13,84 @@ namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Predicate_1; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x168EED50)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x168EED90)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__GETCURLEVELPLAYERLEVELIDS_B__286_0_OFFSET UNITYSDK_OFFSET(0x168EEF40)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__146_0_OFFSET UNITYSDK_OFFSET(0x168EEDF0)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__146_1_OFFSET UNITYSDK_OFFSET(0x168EEE00)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__146_2_OFFSET UNITYSDK_OFFSET(0x168EEE10)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYTIMELINE_B__148_2_OFFSET UNITYSDK_OFFSET(0x168EEE20)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__POPRESULTPAGE_B__332_0_OFFSET UNITYSDK_OFFSET(0x168EEF70)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__POPRESULTPAGE_B__332_1_OFFSET UNITYSDK_OFFSET(0x168EEF80)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__40_0_OFFSET UNITYSDK_OFFSET(0x168EEDA0)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__40_1_OFFSET UNITYSDK_OFFSET(0x168EEDD0)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__40_2_OFFSET UNITYSDK_OFFSET(0x168EEDE0)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__273_0_OFFSET UNITYSDK_OFFSET(0x168EEE30)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__273_1_OFFSET UNITYSDK_OFFSET(0x168EEEA0)
-#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__273_2_OFFSET UNITYSDK_OFFSET(0x168EEED0)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A058F70)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A058FB0)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__GETCURLEVELPLAYERLEVELIDS_B__298_0_OFFSET UNITYSDK_OFFSET(0x1A059160)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__158_0_OFFSET UNITYSDK_OFFSET(0x1A059010)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__158_1_OFFSET UNITYSDK_OFFSET(0x1A059020)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__158_2_OFFSET UNITYSDK_OFFSET(0x1A059030)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYTIMELINE_B__160_2_OFFSET UNITYSDK_OFFSET(0x1A059040)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__POPRESULTPAGE_B__344_0_OFFSET UNITYSDK_OFFSET(0x1A059190)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__POPRESULTPAGE_B__344_1_OFFSET UNITYSDK_OFFSET(0x1A0591A0)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__42_0_OFFSET UNITYSDK_OFFSET(0x1A058FC0)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__42_1_OFFSET UNITYSDK_OFFSET(0x1A058FF0)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__42_2_OFFSET UNITYSDK_OFFSET(0x1A059000)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__285_0_OFFSET UNITYSDK_OFFSET(0x1A059050)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__285_1_OFFSET UNITYSDK_OFFSET(0x1A0590C0)
+#define MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__285_2_OFFSET UNITYSDK_OFFSET(0x1A0590F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRidusGotBooPageController___c_TypeDefinitionIndex = 45880;
+	inline static constexpr unsigned int UIRidusGotBooPageController___c_TypeDefinitionIndex = 83607;
 
 	class UIRidusGotBooPageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::UnityEngine::Transform*>** StaticGet___9__146_0()
+		static ::System::Converter_2<::System::String*, ::System::Int32>** StaticGet___9__298_0()
 		{
-			return (::System::Action_1<::UnityEngine::Transform*>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39040);
+			return (::System::Converter_2<::System::String*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C1F0);
 		}
-		static ::System::Func_2<::FOBKFEMNJBH*, ::System::Int32>** StaticGet___9__273_1()
+		static ::System::Converter_2<::System::String*, ::System::Int32>** StaticGet___9__42_0()
 		{
-			return (::System::Func_2<::FOBKFEMNJBH*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39048);
+			return (::System::Converter_2<::System::String*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C1F8);
 		}
-		static ::System::Action** StaticGet___9__146_1()
+		static ::System::Action** StaticGet___9__158_1()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39050);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C200);
 		}
-		static ::System::Predicate_1<::System::Int32>** StaticGet___9__40_1()
+		static ::System::Func_2<::EDGBIFNHEDF*, ::System::Int32>** StaticGet___9__285_1()
 		{
-			return (::System::Predicate_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39058);
+			return (::System::Func_2<::EDGBIFNHEDF*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C208);
 		}
-		static ::System::Converter_2<::System::String*, ::System::Int32>** StaticGet___9__40_0()
+		static ::System::Converter_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>, ::System::Int32>** StaticGet___9__344_1()
 		{
-			return (::System::Converter_2<::System::String*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39060);
+			return (::System::Converter_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C210);
 		}
-		static ::System::Predicate_1<::FOBKFEMNJBH*>** StaticGet___9__273_2()
+		static ::System::Predicate_1<::System::Int32>** StaticGet___9__42_1()
 		{
-			return (::System::Predicate_1<::FOBKFEMNJBH*>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39068);
+			return (::System::Predicate_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C218);
 		}
-		static ::System::Action** StaticGet___9__146_2()
+		static ::System::Action** StaticGet___9__158_2()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39070);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C220);
 		}
-		static ::System::Converter_2<::System::Int32, ::System::Object*>** StaticGet___9__40_2()
+		static ::System::Predicate_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>>** StaticGet___9__344_0()
 		{
-			return (::System::Converter_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39078);
+			return (::System::Predicate_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C228);
 		}
-		static ::System::Action** StaticGet___9__148_2()
+		static ::System::Predicate_1<::EDGBIFNHEDF*>** StaticGet___9__285_2()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39080);
+			return (::System::Predicate_1<::EDGBIFNHEDF*>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C230);
 		}
-		static ::System::Predicate_1<::FOBKFEMNJBH*>** StaticGet___9__273_0()
+		static ::System::Converter_2<::System::Int32, ::System::Object*>** StaticGet___9__42_2()
 		{
-			return (::System::Predicate_1<::FOBKFEMNJBH*>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39088);
+			return (::System::Converter_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C238);
+		}
+		static ::System::Action_1<::UnityEngine::Transform*>** StaticGet___9__158_0()
+		{
+			return (::System::Action_1<::UnityEngine::Transform*>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C240);
+		}
+		static ::System::Action** StaticGet___9__160_2()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C248);
+		}
+		static ::System::Predicate_1<::EDGBIFNHEDF*>** StaticGet___9__285_0()
+		{
+			return (::System::Predicate_1<::EDGBIFNHEDF*>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C250);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39090);
-		}
-		static ::System::Predicate_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>>** StaticGet___9__332_0()
-		{
-			return (::System::Predicate_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x39098);
-		}
-		static ::System::Converter_2<::System::String*, ::System::Int32>** StaticGet___9__286_0()
-		{
-			return (::System::Converter_2<::System::String*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x390A0);
-		}
-		static ::System::Converter_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>, ::System::Int32>** StaticGet___9__332_1()
-		{
-			return (::System::Converter_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x390A8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C258);
 		}
 
 		static ::System::Void _cctor()
@@ -103,69 +103,69 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Int32 _ResetFeverTargetKey_b__40_0(::System::String* x)
+		::System::Int32 _ResetFeverTargetKey_b__42_0(::System::String* x)
 		{
-			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__40_0_OFFSET))(this, x);
+			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__42_0_OFFSET))(this, x);
 		}
 
-		::System::Boolean _ResetFeverTargetKey_b__40_1(::System::Int32 x)
+		::System::Boolean _ResetFeverTargetKey_b__42_1(::System::Int32 x)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__40_1_OFFSET))(this, x);
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__42_1_OFFSET))(this, x);
 		}
 
-		::MoleMole::UIRidusGotBooPageController_KeyPosition _ResetFeverTargetKey_b__40_2(::System::Int32 x)
+		::MoleMole::UIRidusGotBooPageController_KeyPosition _ResetFeverTargetKey_b__42_2(::System::Int32 x)
 		{
-			return ((::MoleMole::UIRidusGotBooPageController_KeyPosition(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__40_2_OFFSET))(this, x);
+			return ((::MoleMole::UIRidusGotBooPageController_KeyPosition(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__RESETFEVERTARGETKEY_B__42_2_OFFSET))(this, x);
 		}
 
-		::System::Void _PlayEnvTimeline_b__146_0(::UnityEngine::Transform* tr)
+		::System::Void _PlayEnvTimeline_b__158_0(::UnityEngine::Transform* tr)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__146_0_OFFSET))(this, tr);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__158_0_OFFSET))(this, tr);
 		}
 
-		::System::Void _PlayEnvTimeline_b__146_1()
+		::System::Void _PlayEnvTimeline_b__158_1()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__146_1_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__158_1_OFFSET))(this);
 		}
 
-		::System::Void _PlayEnvTimeline_b__146_2()
+		::System::Void _PlayEnvTimeline_b__158_2()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__146_2_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYENVTIMELINE_B__158_2_OFFSET))(this);
 		}
 
-		::System::Void _PlayTimeline_b__148_2()
+		::System::Void _PlayTimeline_b__160_2()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYTIMELINE_B__148_2_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__PLAYTIMELINE_B__160_2_OFFSET))(this);
 		}
 
-		::System::Boolean _SetupPassiveSkills_b__273_0(::FOBKFEMNJBH* x)
+		::System::Boolean _SetupPassiveSkills_b__285_0(::EDGBIFNHEDF* x)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FOBKFEMNJBH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__273_0_OFFSET))(this, x);
+			return ((::System::Boolean(*)(::PVOID, ::EDGBIFNHEDF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__285_0_OFFSET))(this, x);
 		}
 
-		::System::Int32 _SetupPassiveSkills_b__273_1(::FOBKFEMNJBH* x)
+		::System::Int32 _SetupPassiveSkills_b__285_1(::EDGBIFNHEDF* x)
 		{
-			return ((::System::Int32(*)(::PVOID, ::FOBKFEMNJBH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__273_1_OFFSET))(this, x);
+			return ((::System::Int32(*)(::PVOID, ::EDGBIFNHEDF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__285_1_OFFSET))(this, x);
 		}
 
-		::System::Boolean _SetupPassiveSkills_b__273_2(::FOBKFEMNJBH* x)
+		::System::Boolean _SetupPassiveSkills_b__285_2(::EDGBIFNHEDF* x)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FOBKFEMNJBH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__273_2_OFFSET))(this, x);
+			return ((::System::Boolean(*)(::PVOID, ::EDGBIFNHEDF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__SETUPPASSIVESKILLS_B__285_2_OFFSET))(this, x);
 		}
 
-		::System::Int32 _GetCurLevelPlayerLevelIDs_b__286_0(::System::String* x)
+		::System::Int32 _GetCurLevelPlayerLevelIDs_b__298_0(::System::String* x)
 		{
-			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__GETCURLEVELPLAYERLEVELIDS_B__286_0_OFFSET))(this, x);
+			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__GETCURLEVELPLAYERLEVELIDS_B__298_0_OFFSET))(this, x);
 		}
 
-		::System::Boolean _PopResultPage_b__332_0(::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean> x)
+		::System::Boolean _PopResultPage_b__344_0(::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean> x)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__POPRESULTPAGE_B__332_0_OFFSET))(this, x);
+			return ((::System::Boolean(*)(::PVOID, ::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__POPRESULTPAGE_B__344_0_OFFSET))(this, x);
 		}
 
-		::System::Int32 _PopResultPage_b__332_1(::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean> x)
+		::System::Int32 _PopResultPage_b__344_1(::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean> x)
 		{
-			return ((::System::Int32(*)(::PVOID, ::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__POPRESULTPAGE_B__332_1_OFFSET))(this, x);
+			return ((::System::Int32(*)(::PVOID, ::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRIDUSGOTBOOPAGECONTROLLER___C__POPRESULTPAGE_B__344_1_OFFSET))(this, x);
 		}
 	};
 }

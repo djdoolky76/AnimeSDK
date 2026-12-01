@@ -5,17 +5,17 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define SIRENIX_SERIALIZATION_BINDTYPENAMETOTYPEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F38C280)
+#define SIRENIX_SERIALIZATION_BINDTYPENAMETOTYPEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20A3D480)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int BindTypeNameToTypeAttribute_TypeDefinitionIndex = 7511;
+	inline static constexpr unsigned int BindTypeNameToTypeAttribute_TypeDefinitionIndex = 7516;
 
 	class BindTypeNameToTypeAttribute : public ::System::Attribute
 	{
 	public:
-		::System::String* OldTypeName; // 0x10
-		::System::Type* NewType; // 0x18
+		::System::Type* NewType; // 0x10
+		::System::String* OldTypeName; // 0x18
 
 		::System::Void _ctor(::System::String* oldFullTypeName, ::System::Type* newType)
 		{

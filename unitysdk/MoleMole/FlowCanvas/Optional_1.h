@@ -4,7 +4,7 @@
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int Optional_1_TypeDefinitionIndex = 71010;
+	inline static constexpr unsigned int Optional_1_TypeDefinitionIndex = 42734;
 
 	template <typename T>
 	struct alignas(8) Optional_1

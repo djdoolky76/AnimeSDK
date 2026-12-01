@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HOCAEGOMPEF.h"
+
+class AGLAPKDIHHE;
+class LNDMHMPEIBC;
+namespace System { class String; }
+
+#define CGHONFHPHBC_AANAMELGNFJ_BFGBIOEGNFA_OFFSET UNITYSDK_OFFSET(0x207AD310)
+#define CGHONFHPHBC_AANAMELGNFJ_FDCMJMEBOLD_OFFSET UNITYSDK_OFFSET(0x207ADC10)
+#define CGHONFHPHBC_AANAMELGNFJ__CTOR_OFFSET UNITYSDK_OFFSET(0x207ADCA0)
+
+inline static constexpr unsigned int CGHONFHPHBC_AANAMELGNFJ_TypeDefinitionIndex = 98957;
+
+class CGHONFHPHBC_AANAMELGNFJ : public ::HOCAEGOMPEF
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CGHONFHPHBC_AANAMELGNFJ__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BFGBIOEGNFA(::AGLAPKDIHHE* OJPIHHCBGEA, ::AGLAPKDIHHE* IHEOKKINOOE, ::LNDMHMPEIBC* OFEELLAKHGG)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGLAPKDIHHE*, ::AGLAPKDIHHE*, ::LNDMHMPEIBC*))((::PBYTE)hIl2Cpp + CGHONFHPHBC_AANAMELGNFJ_BFGBIOEGNFA_OFFSET))(this, OJPIHHCBGEA, IHEOKKINOOE, OFEELLAKHGG);
+	}
+
+	static ::System::Void FDCMJMEBOLD(::System::String* GJAIDBBKNBF)
+	{
+		return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + CGHONFHPHBC_AANAMELGNFJ_FDCMJMEBOLD_OFFSET))(GJAIDBBKNBF);
+	}
+};

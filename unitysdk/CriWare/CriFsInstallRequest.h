@@ -4,20 +4,20 @@
 
 namespace System { class String; }
 
-#define CRIWARE_CRIFSINSTALLREQUEST_SET_DESTINATIONPATH_OFFSET UNITYSDK_OFFSET(0x200597E0)
-#define CRIWARE_CRIFSINSTALLREQUEST_SET_PROGRESS_OFFSET UNITYSDK_OFFSET(0x200597F0)
-#define CRIWARE_CRIFSINSTALLREQUEST_SET_SOURCEPATH_OFFSET UNITYSDK_OFFSET(0x200597D0)
-#define CRIWARE_CRIFSINSTALLREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0x20059800)
+#define CRIWARE_CRIFSINSTALLREQUEST_SET_DESTINATIONPATH_OFFSET UNITYSDK_OFFSET(0x217D3B80)
+#define CRIWARE_CRIFSINSTALLREQUEST_SET_PROGRESS_OFFSET UNITYSDK_OFFSET(0x217D3B90)
+#define CRIWARE_CRIFSINSTALLREQUEST_SET_SOURCEPATH_OFFSET UNITYSDK_OFFSET(0x217D3B70)
+#define CRIWARE_CRIFSINSTALLREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0x217D3BA0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriFsInstallRequest_TypeDefinitionIndex = 34513;
+	inline static constexpr unsigned int CriFsInstallRequest_TypeDefinitionIndex = 35421;
 
 	class CriFsInstallRequest : public ::CriWare::CriFsRequest
 	{
 	public:
-		::System::String* _destinationPath_k__BackingField; // 0x38
-		::System::String* _sourcePath_k__BackingField; // 0x40
+		::System::String* _sourcePath_k__BackingField; // 0x38
+		::System::String* _destinationPath_k__BackingField; // 0x40
 		::System::Single _progress_k__BackingField; // 0x48
 
 		::System::Void _ctor()

@@ -4,29 +4,30 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 #include "unitysdk/MoleMole/AttackType.h"
 
-class NBNJNBOMFOJ;
+class MLIENBJJJCM;
 namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CHECKAIATTACKTYPE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x131C2D60)
-#define MOLEMOLE_CHECKAIATTACKTYPE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x131C2F50)
-#define MOLEMOLE_CHECKAIATTACKTYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x131C3160)
-#define MOLEMOLE_CHECKAIATTACKTYPE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x131C3200)
-#define MOLEMOLE_CHECKAIATTACKTYPE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x131C3290)
+#define MOLEMOLE_CHECKAIATTACKTYPE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1450B480)
+#define MOLEMOLE_CHECKAIATTACKTYPE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1450B670)
+#define MOLEMOLE_CHECKAIATTACKTYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1450B880)
+#define MOLEMOLE_CHECKAIATTACKTYPE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1450B920)
+#define MOLEMOLE_CHECKAIATTACKTYPE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1450B9B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CheckAIAttackType_TypeDefinitionIndex = 88266;
+	inline static constexpr unsigned int CheckAIAttackType_TypeDefinitionIndex = 97088;
 
 	class CheckAIAttackType : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{
 	public:
-		::MoleMole::Battle::Entity* _ownerEntity; // 0x50
-		::NBNJNBOMFOJ* _levelAIComponent; // 0x58
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x60
-		::MoleMole::AttackType AttackType; // 0x68
-		::System::Boolean IsEqual; // 0x6C
-		::System::Boolean IsSelf; // 0x6D
+		::MLIENBJJJCM* _levelAIComponent; // 0x50
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x58
+		::MoleMole::Battle::Entity* _ownerEntity; // 0x60
+		::System::Boolean IsEqual; // 0x68
+		::System::Boolean IsSelf; // 0x69
+		::System::Byte _padding0[0x2];
+		::MoleMole::AttackType AttackType; // 0x6C
 
 		::System::Void _ctor()
 		{

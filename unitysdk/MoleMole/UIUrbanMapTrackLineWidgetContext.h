@@ -1,81 +1,86 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DJCHCMEFPIF.h"
-#include "unitysdk/LGOHCKHPJBN.h"
+#include "unitysdk/EFGPOLHKDPG.h"
+#include "unitysdk/GDFACCLFDIE.h"
 #include "unitysdk/MoleMole/Config/GuidePoint_AutoGenStrategy.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/Unity/Profiling/ProfilerMarker.h"
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/Cysharp/Threading/Tasks/UniTask_1.h"
 
-class LKMLFIAKFOO;
-class PPAAHJMDPAO;
+class FAJMPCJJGKO;
+class FEFBGDKAOMI;
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_ASYNCCALCPATH_OFFSET UNITYSDK_OFFSET(0x185EAA60)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_CALCPATH_ASYNC_OFFSET UNITYSDK_OFFSET(0x185E9010)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_CANCELASYNCQUERY_OFFSET UNITYSDK_OFFSET(0x185EABC0)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_CANREACHDIRECTLY_OFFSET UNITYSDK_OFFSET(0x185EAD80)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_CUTLINEINQUESTCIRCLEAREA_OFFSET UNITYSDK_OFFSET(0x185E9280)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x185E9860)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_EQUALS_OFFSET UNITYSDK_OFFSET(0x185E94F0)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETBIGSCENENAVMESHPATHRESULT_ASYNC_OFFSET UNITYSDK_OFFSET(0x185EA2F0)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETBIGSCENETRACKPOINTSDATA_OFFSET UNITYSDK_OFFSET(0x185E9EB0)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETGROUNDPOS_OFFSET UNITYSDK_OFFSET(0x185EAC30)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETMAINCITYTARGETPOS_OFFSET UNITYSDK_OFFSET(0x185EA810)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETPOINTSONRADARHUD_OFFSET UNITYSDK_OFFSET(0x185E98D0)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETTRACKTARGETWORLDPOSITIONINBIGSCENE_OFFSET UNITYSDK_OFFSET(0x185E9FC0)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETWORLDPOINTSINBIGSCENE_NAVMESHCALC_ASYNC_OFFSET UNITYSDK_OFFSET(0x185E9170)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETWORLDPOINTSINMAINCITY_ASYNC_OFFSET UNITYSDK_OFFSET(0x185E8F00)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GET_MAPMODEL_OFFSET UNITYSDK_OFFSET(0x185E87B0)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GET_USEASYNCTRACKLINE_OFFSET UNITYSDK_OFFSET(0x185E8790)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_REFRESHPOINTSINBIGSCENE_OFFSET UNITYSDK_OFFSET(0x185E9CB0)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_REFRESHPOINTSINMAINCITY_OFFSET UNITYSDK_OFFSET(0x185E9AB0)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_SAMPLEPOSITIONGRADUALLY_OFFSET UNITYSDK_OFFSET(0x185EA440)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_SETQUERYCOMPLETED_OFFSET UNITYSDK_OFFSET(0x185EAA10)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT__ASYNCCALCPATH_B__34_0_OFFSET UNITYSDK_OFFSET(0x185EAF80)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT__CCTOR_OFFSET UNITYSDK_OFFSET(0x185EAE50)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x185E8880)
-#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT___BASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x185EAFB0)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_ASYNCCALCPATH_OFFSET UNITYSDK_OFFSET(0x1A49F3F0)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_CALCPATH_ASYNC_OFFSET UNITYSDK_OFFSET(0x1A49D9B0)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_CANCELASYNCQUERY_OFFSET UNITYSDK_OFFSET(0x1A49F550)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_CANREACHDIRECTLY_OFFSET UNITYSDK_OFFSET(0x1A49F710)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_CUTLINEINQUESTCIRCLEAREA_OFFSET UNITYSDK_OFFSET(0x1A49DC10)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1A49E200)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_EQUALS_OFFSET UNITYSDK_OFFSET(0x1A49DE80)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETBIGSCENENAVMESHPATHRESULT_ASYNC_OFFSET UNITYSDK_OFFSET(0x1A49EC80)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETBIGSCENETRACKPOINTSDATA_OFFSET UNITYSDK_OFFSET(0x1A49E850)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETGROUNDPOS_OFFSET UNITYSDK_OFFSET(0x1A49F5C0)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETMAINCITYTARGETPOS_OFFSET UNITYSDK_OFFSET(0x1A49F1A0)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETPOINTSONRADARHUD_OFFSET UNITYSDK_OFFSET(0x1A49E270)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETTRACKTARGETWORLDPOSITIONINBIGSCENE_OFFSET UNITYSDK_OFFSET(0x1A49E960)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETWORLDPOINTSINBIGSCENE_NAVMESHCALC_ASYNC_OFFSET UNITYSDK_OFFSET(0x1A49DAF0)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETWORLDPOINTSINMAINCITY_ASYNC_OFFSET UNITYSDK_OFFSET(0x1A49D8A0)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GET_MAPMODEL_OFFSET UNITYSDK_OFFSET(0x1A49D180)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GET_USEASYNCTRACKLINE_OFFSET UNITYSDK_OFFSET(0x1A49D160)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_REFRESHPOINTSINBIGSCENE_OFFSET UNITYSDK_OFFSET(0x1A49E650)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_REFRESHPOINTSINMAINCITY_OFFSET UNITYSDK_OFFSET(0x1A49E450)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_SAMPLEPOSITIONGRADUALLY_OFFSET UNITYSDK_OFFSET(0x1A49EDD0)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_SETQUERYCOMPLETED_OFFSET UNITYSDK_OFFSET(0x1A49F3A0)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT__ASYNCCALCPATH_B__35_0_OFFSET UNITYSDK_OFFSET(0x1A49F920)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A49F7E0)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A49D250)
+#define MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT___BASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x1A49F950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapTrackLineWidgetContext_TypeDefinitionIndex = 52010;
+	inline static constexpr unsigned int UIUrbanMapTrackLineWidgetContext_TypeDefinitionIndex = 50265;
 
 	class UIUrbanMapTrackLineWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::System::Single>** StaticGet_m_sampleDistanceList()
-		{
-			return (::System::Collections::Generic::List_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(UIUrbanMapTrackLineWidgetContext_TypeDefinitionIndex)->GetStaticField(0x39200);
-		}
 		static ::System::Collections::Generic::List_1<::System::Single>** StaticGet_m_sampleVerticalToleranceList()
 		{
-			return (::System::Collections::Generic::List_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(UIUrbanMapTrackLineWidgetContext_TypeDefinitionIndex)->GetStaticField(0x39208);
+			return (::System::Collections::Generic::List_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(UIUrbanMapTrackLineWidgetContext_TypeDefinitionIndex)->GetStaticField(0x3C3D0);
+		}
+		static ::System::Collections::Generic::List_1<::System::Single>** StaticGet_m_sampleDistanceList()
+		{
+			return (::System::Collections::Generic::List_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(UIUrbanMapTrackLineWidgetContext_TypeDefinitionIndex)->GetStaticField(0x3C3D8);
+		}
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_s_UniTaskCallback_5ED50506_L591_P21554()
+		{
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(UIUrbanMapTrackLineWidgetContext_TypeDefinitionIndex)->GetStaticField(0xDFF0);
 		}
 		::System::Collections::Generic::List_1<::UnityEngine::Vector2>* _pointsOnRadarHud; // 0x28
-		::PPAAHJMDPAO* QueryWrapper; // 0x30
-		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* CachedBigSceneWorldPoints; // 0x38
-		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* CachedMainCityWorldPoints; // 0x40
-		::MoleMole::Config::GuidePoint_AutoGenStrategy _splitStrategy; // 0x48
-		::DJCHCMEFPIF TrackTarget; // 0x98
-		::UnityEngine::Vector3 ExternalTargetPos; // 0xB0
-		::UnityEngine::Vector3 PlayerPosition; // 0xBC
-		::UnityEngine::Vector3 _afterMappedDestinationPos; // 0xC8
-		::LGOHCKHPJBN MapConvertData; // 0xD4
-		::UnityEngine::Vector3 _beforeMappedDestinationPos; // 0x10C
-		::System::Boolean UseExternalTargetPos; // 0x118
-		::System::Boolean QueryCompleted; // 0x119
-		::System::Boolean IsCancelled; // 0x11A
+		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* CachedBigSceneWorldPoints; // 0x30
+		::FEFBGDKAOMI* QueryWrapper; // 0x38
+		::MoleMole::Config::GuidePoint_AutoGenStrategy _splitStrategy; // 0x40
+		::GDFACCLFDIE TrackTarget; // 0x90
+		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* CachedMainCityWorldPoints; // 0xA8
+		::UnityEngine::Vector3 _beforeMappedDestinationPos; // 0xB0
+		::EFGPOLHKDPG MapConvertData; // 0xBC
+		::System::Int32 defaultAreaMask; // 0xF4
+		::UnityEngine::Vector3 ExternalTargetPos; // 0xF8
+		::System::Boolean QueryCompleted; // 0x104
+		::System::Boolean UseExternalTargetPos; // 0x105
+		::System::Boolean IsCancelled; // 0x106
 		::System::Byte _padding0[0x1];
-		::System::Int32 defaultAreaMask; // 0x11C
-		::UnityEngine::Color Color; // 0x120
+		::UnityEngine::Color Color; // 0x108
+		::UnityEngine::Vector3 PlayerPosition; // 0x118
+		::UnityEngine::Vector3 _afterMappedDestinationPos; // 0x124
 
-		::System::Void _ctor(::DJCHCMEFPIF trackTarget, ::LGOHCKHPJBN mapConvertData, ::UnityEngine::Color color, ::UnityEngine::Vector3 playerPosition, ::System::Boolean needCache, ::UnityEngine::Vector3 externalTargetPos, ::System::Boolean useOverridePos)
+		::System::Void _ctor(::GDFACCLFDIE trackTarget, ::EFGPOLHKDPG mapConvertData, ::UnityEngine::Color color, ::UnityEngine::Vector3 playerPosition, ::System::Boolean needCache, ::UnityEngine::Vector3 externalTargetPos, ::System::Boolean useOverridePos)
 		{
-			return ((::System::Void(*)(::PVOID, ::DJCHCMEFPIF, ::LGOHCKHPJBN, ::UnityEngine::Color, ::UnityEngine::Vector3, ::System::Boolean, ::UnityEngine::Vector3, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT__CTOR_OFFSET))(this, trackTarget, mapConvertData, color, playerPosition, needCache, externalTargetPos, useOverridePos);
+			return ((::System::Void(*)(::PVOID, ::GDFACCLFDIE, ::EFGPOLHKDPG, ::UnityEngine::Color, ::UnityEngine::Vector3, ::System::Boolean, ::UnityEngine::Vector3, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT__CTOR_OFFSET))(this, trackTarget, mapConvertData, color, playerPosition, needCache, externalTargetPos, useOverridePos);
 		}
 
 		static ::System::Void _cctor()
@@ -138,9 +143,9 @@ namespace MoleMole
 			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GETTRACKTARGETWORLDPOSITIONINBIGSCENE_OFFSET))(this);
 		}
 
-		::LKMLFIAKFOO* get_MapModel()
+		::FAJMPCJJGKO* get_MapModel()
 		{
-			return ((::LKMLFIAKFOO*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GET_MAPMODEL_OFFSET))(this);
+			return ((::FAJMPCJJGKO*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_GET_MAPMODEL_OFFSET))(this);
 		}
 
 		::System::Void RefreshPointsInMainCity(::UnityEngine::Vector3 playerPosVal)
@@ -188,9 +193,9 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT_CANREACHDIRECTLY_OFFSET))(this, from, to);
 		}
 
-		::System::Boolean _AsyncCalcPath_b__34_0()
+		::System::Boolean _AsyncCalcPath_b__35_0()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT__ASYNCCALCPATH_B__34_0_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIURBANMAPTRACKLINEWIDGETCONTEXT__ASYNCCALCPATH_B__35_0_OFFSET))(this);
 		}
 
 		::System::Boolean __base_Equals(::System::Object* P0)

@@ -8,7 +8,7 @@ namespace PipelineCamera::SubModule { class OnCameraCollisionResolvedDelegate; }
 
 namespace PipelineCamera::SubModule
 {
-	inline static constexpr unsigned int DefaultCollisionResolver_2_TypeDefinitionIndex = 36683;
+	inline static constexpr unsigned int DefaultCollisionResolver_2_TypeDefinitionIndex = 37601;
 
 	template <typename T1, typename T2>
 	class DefaultCollisionResolver_2 : public ::System::Object

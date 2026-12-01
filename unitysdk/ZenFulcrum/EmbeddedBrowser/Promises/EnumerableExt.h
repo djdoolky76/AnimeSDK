@@ -4,7 +4,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser::Promises
 {
-	inline static constexpr unsigned int EnumerableExt_TypeDefinitionIndex = 32858;
+	inline static constexpr unsigned int EnumerableExt_TypeDefinitionIndex = 33766;
 
 	class EnumerableExt : public ::System::Object
 	{

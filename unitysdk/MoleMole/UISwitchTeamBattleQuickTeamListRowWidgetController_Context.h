@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISWITCHTEAMBATTLEQUICKTEAMLISTROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14E076B0)
+#define MOLEMOLE_UISWITCHTEAMBATTLEQUICKTEAMLISTROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x176ABE00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISwitchTeamBattleQuickTeamListRowWidgetController_Context_TypeDefinitionIndex = 61969;
+	inline static constexpr unsigned int UISwitchTeamBattleQuickTeamListRowWidgetController_Context_TypeDefinitionIndex = 95215;
 
 	class UISwitchTeamBattleQuickTeamListRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

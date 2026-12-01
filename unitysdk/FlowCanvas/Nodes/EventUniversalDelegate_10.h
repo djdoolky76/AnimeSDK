@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int EventUniversalDelegate_10_TypeDefinitionIndex = 30207;
+	inline static constexpr unsigned int EventUniversalDelegate_10_TypeDefinitionIndex = 30890;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10>
 	class EventUniversalDelegate_10 : public ::System::MulticastDelegate

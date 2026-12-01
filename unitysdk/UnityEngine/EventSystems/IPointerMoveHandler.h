@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int IPointerMoveHandler_TypeDefinitionIndex = 18518;
+	inline static constexpr unsigned int IPointerMoveHandler_TypeDefinitionIndex = 19090;
 
 	class IPointerMoveHandler
 	{

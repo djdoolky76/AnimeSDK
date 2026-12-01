@@ -6,12 +6,12 @@
 namespace MoleMole { class UnitSKinAnimationConfigMap; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_SKINMAPANIMATIONCLIPDATA_GETFORMATTOSERIALIZEAS_OFFSET UNITYSDK_OFFSET(0x198D2560)
-#define MOLEMOLE_SKINMAPANIMATIONCLIPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x198D25B0)
+#define MOLEMOLE_SKINMAPANIMATIONCLIPDATA_GETFORMATTOSERIALIZEAS_OFFSET UNITYSDK_OFFSET(0x1B4439A0)
+#define MOLEMOLE_SKINMAPANIMATIONCLIPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4439F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SkinMapAnimationClipData_TypeDefinitionIndex = 81449;
+	inline static constexpr unsigned int SkinMapAnimationClipData_TypeDefinitionIndex = 57261;
 
 	class SkinMapAnimationClipData : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -4,7 +4,7 @@
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int NapAnimationJobConfig_1_TypeDefinitionIndex = 68257;
+	inline static constexpr unsigned int NapAnimationJobConfig_1_TypeDefinitionIndex = 56566;
 
 	template <typename T>
 	class NapAnimationJobConfig_1 : public ::System::Object

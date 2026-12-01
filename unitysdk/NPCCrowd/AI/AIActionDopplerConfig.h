@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define NPCCROWD_AI_AIACTIONDOPPLERCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x5A6D40)
-#define NPCCROWD_AI_AIACTIONDOPPLERCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x5A6D90)
+#define NPCCROWD_AI_AIACTIONDOPPLERCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x7109A0)
+#define NPCCROWD_AI_AIACTIONDOPPLERCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x7109F0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionDopplerConfig_TypeDefinitionIndex = 81740;
+	inline static constexpr unsigned int AIActionDopplerConfig_TypeDefinitionIndex = 62620;
 
 	struct alignas(8) AIActionDopplerConfig
 	{

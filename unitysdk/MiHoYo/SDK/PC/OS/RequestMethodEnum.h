@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int RequestMethodEnum_TypeDefinitionIndex = 19761;
+	inline static constexpr unsigned int RequestMethodEnum_TypeDefinitionIndex = 20337;
 
 	enum class RequestMethodEnum : ::System::Int32
 	{

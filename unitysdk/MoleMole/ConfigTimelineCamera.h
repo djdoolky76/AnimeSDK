@@ -7,12 +7,12 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGTIMELINECAMERA_GETFORMATTOSERIALIZEAS_OFFSET UNITYSDK_OFFSET(0x19B349E0)
-#define MOLEMOLE_CONFIGTIMELINECAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x19B34AF0)
+#define MOLEMOLE_CONFIGTIMELINECAMERA_GETFORMATTOSERIALIZEAS_OFFSET UNITYSDK_OFFSET(0x1C298FC0)
+#define MOLEMOLE_CONFIGTIMELINECAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2990D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigTimelineCamera_TypeDefinitionIndex = 53648;
+	inline static constexpr unsigned int ConfigTimelineCamera_TypeDefinitionIndex = 44797;
 
 	class ConfigTimelineCamera : public ::Foundation::MihoyoSerializedScriptableObject
 	{

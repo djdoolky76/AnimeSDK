@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FluffyUnderware/DevTools/DTRegionAttribute.h"
 
-#define FLUFFYUNDERWARE_DEVTOOLS_FLOATREGIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5E890)
+#define FLUFFYUNDERWARE_DEVTOOLS_FLOATREGIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D7A70)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int FloatRegionAttribute_TypeDefinitionIndex = 28414;
+	inline static constexpr unsigned int FloatRegionAttribute_TypeDefinitionIndex = 29310;
 
 	class FloatRegionAttribute : public ::FluffyUnderware::DevTools::DTRegionAttribute
 	{

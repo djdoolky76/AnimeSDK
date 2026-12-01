@@ -6,7 +6,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MihoyoSerializedSOAssetProxy___c__DisplayClass6_0_1_TypeDefinitionIndex = 8686;
+	inline static constexpr unsigned int MihoyoSerializedSOAssetProxy___c__DisplayClass6_0_1_TypeDefinitionIndex = 8588;
 
 	template <typename T>
 	class MihoyoSerializedSOAssetProxy___c__DisplayClass6_0_1 : public ::System::Object

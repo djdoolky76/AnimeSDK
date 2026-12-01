@@ -3,15 +3,15 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int ENPCAnimationAvatarMaskType_TypeDefinitionIndex = 50956;
+	inline static constexpr unsigned int ENPCAnimationAvatarMaskType_TypeDefinitionIndex = 44067;
 
 	enum class ENPCAnimationAvatarMaskType : ::System::Int32
 	{
-		Size = 4,
-		MaskType1 = 1,
-		None = 0,
-		MaskType3 = 3,
-		MaskType2 = 2,
 		MaskType4 = 4,
+		Size = 4,
+		MaskType3 = 3,
+		MaskType1 = 1,
+		MaskType2 = 2,
+		None = 0,
 	};
 }

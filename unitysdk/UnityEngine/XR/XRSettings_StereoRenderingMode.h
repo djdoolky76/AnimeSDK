@@ -3,7 +3,7 @@
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int XRSettings_StereoRenderingMode_TypeDefinitionIndex = 9121;
+	inline static constexpr unsigned int XRSettings_StereoRenderingMode_TypeDefinitionIndex = 9145;
 
 	enum class XRSettings_StereoRenderingMode : ::System::Int32
 	{

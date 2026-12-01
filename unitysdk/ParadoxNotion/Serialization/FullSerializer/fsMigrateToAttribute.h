@@ -4,11 +4,11 @@
 
 namespace System { class Type; }
 
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSMIGRATETOATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF5C7A0)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSMIGRATETOATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2061D130)
 
 namespace ParadoxNotion::Serialization::FullSerializer
 {
-	inline static constexpr unsigned int fsMigrateToAttribute_TypeDefinitionIndex = 30366;
+	inline static constexpr unsigned int fsMigrateToAttribute_TypeDefinitionIndex = 30587;
 
 	class fsMigrateToAttribute : public ::System::Attribute
 	{

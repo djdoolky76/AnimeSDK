@@ -6,7 +6,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionRuntime_RootRotateActionRuntimeData_TypeDefinitionIndex = 79348;
+	inline static constexpr unsigned int AIActionRuntime_RootRotateActionRuntimeData_TypeDefinitionIndex = 40772;
 
 	struct alignas(4) AIActionRuntime_RootRotateActionRuntimeData
 	{

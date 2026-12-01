@@ -10,7 +10,7 @@ namespace System { class Object; }
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeSparseArrayView_2_TypeDefinitionIndex = 9055;
+	inline static constexpr unsigned int NativeSparseArrayView_2_TypeDefinitionIndex = 8928;
 
 	template <typename T1, typename T2>
 	struct alignas(8) NativeSparseArrayView_2

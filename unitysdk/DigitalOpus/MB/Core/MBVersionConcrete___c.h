@@ -5,34 +5,34 @@
 namespace DigitalOpus::MB::Core { class ShaderTextureProperty; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define DIGITALOPUS_MB_CORE_MBVERSIONCONCRETE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFF8C20)
-#define DIGITALOPUS_MB_CORE_MBVERSIONCONCRETE___C__COLLECTPROPERTYNAMES_B__27_0_OFFSET UNITYSDK_OFFSET(0x1FFF8C70)
-#define DIGITALOPUS_MB_CORE_MBVERSIONCONCRETE___C__COLLECTPROPERTYNAMES_B__27_1_OFFSET UNITYSDK_OFFSET(0x1FFF8D10)
-#define DIGITALOPUS_MB_CORE_MBVERSIONCONCRETE___C__COLLECTPROPERTYNAMES_B__27_2_OFFSET UNITYSDK_OFFSET(0x1FFF8DB0)
-#define DIGITALOPUS_MB_CORE_MBVERSIONCONCRETE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFF8C60)
+#define DIGITALOPUS_MB_CORE_MBVERSIONCONCRETE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x217756B0)
+#define DIGITALOPUS_MB_CORE_MBVERSIONCONCRETE___C__COLLECTPROPERTYNAMES_B__27_0_OFFSET UNITYSDK_OFFSET(0x21775700)
+#define DIGITALOPUS_MB_CORE_MBVERSIONCONCRETE___C__COLLECTPROPERTYNAMES_B__27_1_OFFSET UNITYSDK_OFFSET(0x217757A0)
+#define DIGITALOPUS_MB_CORE_MBVERSIONCONCRETE___C__COLLECTPROPERTYNAMES_B__27_2_OFFSET UNITYSDK_OFFSET(0x21775840)
+#define DIGITALOPUS_MB_CORE_MBVERSIONCONCRETE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x217756F0)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MBVersionConcrete___c_TypeDefinitionIndex = 96184;
+	inline static constexpr unsigned int MBVersionConcrete___c_TypeDefinitionIndex = 100230;
 
 	class MBVersionConcrete___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(MBVersionConcrete___c_TypeDefinitionIndex)->GetStaticField(0x52D60);
-		}
-		static ::System::Predicate_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>** StaticGet___9__27_1()
-		{
-			return (::System::Predicate_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>**)Il2CppClass::FromTypeDefinitionIndex(MBVersionConcrete___c_TypeDefinitionIndex)->GetStaticField(0x52D68);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(MBVersionConcrete___c_TypeDefinitionIndex)->GetStaticField(0x56750);
 		}
 		static ::System::Predicate_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>** StaticGet___9__27_0()
 		{
-			return (::System::Predicate_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>**)Il2CppClass::FromTypeDefinitionIndex(MBVersionConcrete___c_TypeDefinitionIndex)->GetStaticField(0x52D70);
+			return (::System::Predicate_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>**)Il2CppClass::FromTypeDefinitionIndex(MBVersionConcrete___c_TypeDefinitionIndex)->GetStaticField(0x56758);
 		}
 		static ::System::Predicate_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>** StaticGet___9__27_2()
 		{
-			return (::System::Predicate_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>**)Il2CppClass::FromTypeDefinitionIndex(MBVersionConcrete___c_TypeDefinitionIndex)->GetStaticField(0x52D78);
+			return (::System::Predicate_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>**)Il2CppClass::FromTypeDefinitionIndex(MBVersionConcrete___c_TypeDefinitionIndex)->GetStaticField(0x56760);
+		}
+		static ::System::Predicate_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>** StaticGet___9__27_1()
+		{
+			return (::System::Predicate_1<::DigitalOpus::MB::Core::ShaderTextureProperty*>**)Il2CppClass::FromTypeDefinitionIndex(MBVersionConcrete___c_TypeDefinitionIndex)->GetStaticField(0x56768);
 		}
 
 		static ::System::Void _cctor()

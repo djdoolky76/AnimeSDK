@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UITabBtnRoleRowContext.h"
 
-#define MOLEMOLE_UITABBTNBUDDYROLEROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x167E7CE0)
+#define MOLEMOLE_UITABBTNBUDDYROLEROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2280F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITabBtnBuddyRoleRowContext_TypeDefinitionIndex = 88774;
+	inline static constexpr unsigned int UITabBtnBuddyRoleRowContext_TypeDefinitionIndex = 73171;
 
 	class UITabBtnBuddyRoleRowContext : public ::MoleMole::UITabBtnRoleRowContext
 	{

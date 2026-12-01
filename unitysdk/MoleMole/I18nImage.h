@@ -8,7 +8,7 @@ namespace UnityEngine { class Texture2D; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int I18nImage_TypeDefinitionIndex = 64241;
+	inline static constexpr unsigned int I18nImage_TypeDefinitionIndex = 58631;
 
 	struct alignas(8) I18nImage
 	{

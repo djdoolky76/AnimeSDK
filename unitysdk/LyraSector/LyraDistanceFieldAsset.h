@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/LyraSector/LyraAssetData.h"
 
-#define LYRASECTOR_LYRADISTANCEFIELDASSET_SETOFFSET_OFFSET UNITYSDK_OFFSET(0x1D6EE270)
-#define LYRASECTOR_LYRADISTANCEFIELDASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6EE210)
+#define LYRASECTOR_LYRADISTANCEFIELDASSET_SETOFFSET_OFFSET UNITYSDK_OFFSET(0x1EBD6880)
+#define LYRASECTOR_LYRADISTANCEFIELDASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD6820)
 
 namespace LyraSector
 {
-	inline static constexpr unsigned int LyraDistanceFieldAsset_TypeDefinitionIndex = 27298;
+	inline static constexpr unsigned int LyraDistanceFieldAsset_TypeDefinitionIndex = 27949;
 
 	class LyraDistanceFieldAsset : public ::LyraSector::LyraAssetData
 	{

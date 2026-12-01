@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_ExecuteGameCenterCallbacks_TypeDefinitionIndex = 5667;
+	inline static constexpr unsigned int PostLateUpdate_ExecuteGameCenterCallbacks_TypeDefinitionIndex = 5670;
 
 	struct alignas(4) PostLateUpdate_ExecuteGameCenterCallbacks
 	{

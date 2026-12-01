@@ -6,7 +6,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int SoftScriptObjectReference_1___c__DisplayClass2_0_TypeDefinitionIndex = 68336;
+	inline static constexpr unsigned int SoftScriptObjectReference_1___c__DisplayClass2_0_TypeDefinitionIndex = 55498;
 
 	template <typename T>
 	class SoftScriptObjectReference_1___c__DisplayClass2_0 : public ::System::Object

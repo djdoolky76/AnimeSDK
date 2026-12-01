@@ -6,22 +6,22 @@ namespace Nap::NapECS { class EcsComponent; }
 namespace Nap::NapECS { class EcsIdGenerator; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NAP_NAPECS_ECSCOMPONENTGROUP_ADD_OFFSET UNITYSDK_OFFSET(0x1CE029B0)
-#define NAP_NAPECS_ECSCOMPONENTGROUP_DESTROY_OFFSET UNITYSDK_OFFSET(0x1CE03C30)
-#define NAP_NAPECS_ECSCOMPONENTGROUP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1CE03D10)
-#define NAP_NAPECS_ECSCOMPONENTGROUP_REMOVE_1_OFFSET UNITYSDK_OFFSET(0x1CE03BC0)
-#define NAP_NAPECS_ECSCOMPONENTGROUP_REMOVE_OFFSET UNITYSDK_OFFSET(0x1CE03B60)
-#define NAP_NAPECS_ECSCOMPONENTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE03AA0)
+#define NAP_NAPECS_ECSCOMPONENTGROUP_ADD_OFFSET UNITYSDK_OFFSET(0x1E41BE30)
+#define NAP_NAPECS_ECSCOMPONENTGROUP_DESTROY_OFFSET UNITYSDK_OFFSET(0x1E41D0C0)
+#define NAP_NAPECS_ECSCOMPONENTGROUP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E41D190)
+#define NAP_NAPECS_ECSCOMPONENTGROUP_REMOVE_1_OFFSET UNITYSDK_OFFSET(0x1E41D050)
+#define NAP_NAPECS_ECSCOMPONENTGROUP_REMOVE_OFFSET UNITYSDK_OFFSET(0x1E41CFF0)
+#define NAP_NAPECS_ECSCOMPONENTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1E41CF30)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsComponentGroup_TypeDefinitionIndex = 35984;
+	inline static constexpr unsigned int EcsComponentGroup_TypeDefinitionIndex = 36937;
 
 	class EcsComponentGroup : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::Nap::NapECS::EcsComponent*>* componentList; // 0x10
-		::Nap::NapECS::EcsIdGenerator* componentIdGenerator; // 0x18
+		::Nap::NapECS::EcsIdGenerator* componentIdGenerator; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::Nap::NapECS::EcsComponent*>* componentList; // 0x18
 
 		::System::Void _ctor()
 		{

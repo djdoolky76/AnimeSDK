@@ -5,8 +5,9 @@
 #include "unitysdk/MoleMole/Battle/NPCSinglePlayableAnimLayer.h"
 #include "unitysdk/NPCCrowd/Ability/EMontagePriorityLayer.h"
 #include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
 
-class COCJHGGDBCA;
+class FCJGEEGPFAC;
 class NPCEmotionEffectConfig;
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
@@ -15,70 +16,72 @@ namespace UnityEngine { class AvatarMask; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_ACQUIREFACIALASSETS_OFFSET UNITYSDK_OFFSET(0x114CC120)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_CREATEEMOTIONEFFECT_OFFSET UNITYSDK_OFFSET(0x114CE970)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_CREATE_OFFSET UNITYSDK_OFFSET(0x114CADF0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_DESTROYEFFECTCONTAINER_OFFSET UNITYSDK_OFFSET(0x114CB440)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_DESTROYEMOTIONEFFECT_OFFSET UNITYSDK_OFFSET(0x114CB300)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x114CB1B0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_ENSUREREGISTERCROWDMANAGERTICK_OFFSET UNITYSDK_OFFSET(0x114CB8C0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_GETEMOTIONEFFECTCONFIGREF_OFFSET UNITYSDK_OFFSET(0x114CAEE0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_GETORCREATEEFFECTCONTAINER_OFFSET UNITYSDK_OFFSET(0x114CE0F0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_GETSLOTTRANSFORM_OFFSET UNITYSDK_OFFSET(0x114CE6B0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_GET_EFFECTCONTAINERPREFAB_OFFSET UNITYSDK_OFFSET(0x114CDF20)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_NEEDREGISTERTICK_OFFSET UNITYSDK_OFFSET(0x114CB0C0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYANIMATIONCLIP_CROWD_OFFSET UNITYSDK_OFFSET(0x114CC620)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYANIMATIONCLIP_NORMAL_OFFSET UNITYSDK_OFFSET(0x114CC710)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYANIMATIONCLIP_OFFSET UNITYSDK_OFFSET(0x114CC430)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYBLINKCLIP_CROWD_OFFSET UNITYSDK_OFFSET(0x114CD960)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYBLINKCLIP_NORMAL_OFFSET UNITYSDK_OFFSET(0x114CDA50)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYBLINKCLIP_OFFSET UNITYSDK_OFFSET(0x114CD3E0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYEMOTIONCLIP_OFFSET UNITYSDK_OFFSET(0x114CCF70)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYEMOTIONEFFECT_OFFSET UNITYSDK_OFFSET(0x114CF250)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_RELEASEEFFECTCONTAINERPREFAB_OFFSET UNITYSDK_OFFSET(0x114CB630)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_RESETBLINKINGTIMER_OFFSET UNITYSDK_OFFSET(0x114CD390)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_RESETBLINKTIMER_OFFSET UNITYSDK_OFFSET(0x114CD2C0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_RESTARTBLINKINGTIMER_OFFSET UNITYSDK_OFFSET(0x114CD310)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_RESTARTBLINKTIMER_OFFSET UNITYSDK_OFFSET(0x114CD260)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STARTBLINK_OFFSET UNITYSDK_OFFSET(0x114CD000)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPANIMATIONCLIP_CROWD_OFFSET UNITYSDK_OFFSET(0x114CCC50)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPANIMATIONCLIP_NORMAL_OFFSET UNITYSDK_OFFSET(0x114CCEB0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPANIMATIONCLIP_OFFSET UNITYSDK_OFFSET(0x114CCD00)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINKCLIP_CROWD_OFFSET UNITYSDK_OFFSET(0x114CDDA0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINKCLIP_NORMAL_OFFSET UNITYSDK_OFFSET(0x114CDE60)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINKCLIP_OFFSET UNITYSDK_OFFSET(0x114CD7B0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINK_OFFSET UNITYSDK_OFFSET(0x114CD1A0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPEMOTIONCLIP_OFFSET UNITYSDK_OFFSET(0x114CD150)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_TICKBLINK_OFFSET UNITYSDK_OFFSET(0x114CBA00)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_TICKEFFECTDISTANCE_OFFSET UNITYSDK_OFFSET(0x114CBAF0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_TRYREGISTERSINGLECLIPMONTAGEACTION_OFFSET UNITYSDK_OFFSET(0x114CCA60)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_UNREGISTERTICK_OFFSET UNITYSDK_OFFSET(0x114CB7E0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0x114CB990)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL__CCTOR_OFFSET UNITYSDK_OFFSET(0x114CF3E0)
-#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL__CTOR_OFFSET UNITYSDK_OFFSET(0x114CF3C0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_ACQUIREFACIALASSETS_OFFSET UNITYSDK_OFFSET(0xC932070)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_CREATEEMOTIONEFFECTEX_OFFSET UNITYSDK_OFFSET(0xC935220)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_CREATEEMOTIONEFFECT_OFFSET UNITYSDK_OFFSET(0xC9348E0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_CREATE_OFFSET UNITYSDK_OFFSET(0xC930D10)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_DESTROYEFFECTCONTAINER_OFFSET UNITYSDK_OFFSET(0xC931370)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_DESTROYEMOTIONEFFECT_OFFSET UNITYSDK_OFFSET(0xC931230)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC9310E0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_ENSUREREGISTERCROWDMANAGERTICK_OFFSET UNITYSDK_OFFSET(0xC9317F0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_GETEMOTIONEFFECTCONFIGREF_OFFSET UNITYSDK_OFFSET(0xC930E10)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_GETORCREATEEFFECTCONTAINER_OFFSET UNITYSDK_OFFSET(0xC934060)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_GETSLOTTRANSFORM_OFFSET UNITYSDK_OFFSET(0xC934620)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_GET_EFFECTCONTAINERPREFAB_OFFSET UNITYSDK_OFFSET(0xC933E90)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_NEEDREGISTERTICK_OFFSET UNITYSDK_OFFSET(0xC930FF0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYANIMATIONCLIP_CROWD_OFFSET UNITYSDK_OFFSET(0xC932580)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYANIMATIONCLIP_NORMAL_OFFSET UNITYSDK_OFFSET(0xC932670)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYANIMATIONCLIP_OFFSET UNITYSDK_OFFSET(0xC932390)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYBLINKCLIP_CROWD_OFFSET UNITYSDK_OFFSET(0xC9338D0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYBLINKCLIP_NORMAL_OFFSET UNITYSDK_OFFSET(0xC9339C0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYBLINKCLIP_OFFSET UNITYSDK_OFFSET(0xC933350)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYEMOTIONCLIP_OFFSET UNITYSDK_OFFSET(0xC932ED0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYEMOTIONEFFECTEX_OFFSET UNITYSDK_OFFSET(0xC935D20)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYEMOTIONEFFECT_OFFSET UNITYSDK_OFFSET(0xC935BB0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_RELEASEEFFECTCONTAINERPREFAB_OFFSET UNITYSDK_OFFSET(0xC931560)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_RESETBLINKINGTIMER_OFFSET UNITYSDK_OFFSET(0xC933300)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_RESETBLINKTIMER_OFFSET UNITYSDK_OFFSET(0xC933230)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_RESTARTBLINKINGTIMER_OFFSET UNITYSDK_OFFSET(0xC933280)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_RESTARTBLINKTIMER_OFFSET UNITYSDK_OFFSET(0xC9331D0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STARTBLINK_OFFSET UNITYSDK_OFFSET(0xC932F60)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPANIMATIONCLIP_CROWD_OFFSET UNITYSDK_OFFSET(0xC932BB0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPANIMATIONCLIP_NORMAL_OFFSET UNITYSDK_OFFSET(0xC932E10)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPANIMATIONCLIP_OFFSET UNITYSDK_OFFSET(0xC932C60)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINKCLIP_CROWD_OFFSET UNITYSDK_OFFSET(0xC933D10)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINKCLIP_NORMAL_OFFSET UNITYSDK_OFFSET(0xC933DD0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINKCLIP_OFFSET UNITYSDK_OFFSET(0xC933720)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINK_OFFSET UNITYSDK_OFFSET(0xC933110)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPEMOTIONCLIP_OFFSET UNITYSDK_OFFSET(0xC9330C0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_TICKBLINK_OFFSET UNITYSDK_OFFSET(0xC931940)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_TICKEFFECTDISTANCE_OFFSET UNITYSDK_OFFSET(0xC931A40)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_TRYREGISTERSINGLECLIPMONTAGEACTION_OFFSET UNITYSDK_OFFSET(0xC9329C0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_UNREGISTERTICK_OFFSET UNITYSDK_OFFSET(0xC931710)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0xC9318C0)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL__CCTOR_OFFSET UNITYSDK_OFFSET(0xC935F30)
+#define NPCCROWD_AVATAR_NPCEMOTIONCONTROL__CTOR_OFFSET UNITYSDK_OFFSET(0xC935F00)
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int NPCEmotionControl_TypeDefinitionIndex = 78676;
+	inline static constexpr unsigned int NPCEmotionControl_TypeDefinitionIndex = 57537;
 
 	class NPCEmotionControl : public ::System::Object
 	{
 	public:
 		static ::Foundation::AssetPath* StaticGet_EffectContainerPrefabPath()
 		{
-			return (::Foundation::AssetPath*)Il2CppClass::FromTypeDefinitionIndex(NPCEmotionControl_TypeDefinitionIndex)->GetStaticField(0x4FD50);
+			return (::Foundation::AssetPath*)Il2CppClass::FromTypeDefinitionIndex(NPCEmotionControl_TypeDefinitionIndex)->GetStaticField(0x53930);
 		}
 		static ::System::Single* StaticGet_EffectThresholdDistance()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCEmotionControl_TypeDefinitionIndex)->GetStaticField(0x12FE0);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCEmotionControl_TypeDefinitionIndex)->GetStaticField(0x14E80);
 		}
 		static ::System::Single* StaticGet_EffectGlobalScale()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCEmotionControl_TypeDefinitionIndex)->GetStaticField(0x12FE4);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCEmotionControl_TypeDefinitionIndex)->GetStaticField(0x14E84);
 		}
 		static ::System::Single* StaticGet_EffectMaxDistance()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCEmotionControl_TypeDefinitionIndex)->GetStaticField(0x12FE8);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCEmotionControl_TypeDefinitionIndex)->GetStaticField(0x14E88);
 		}
 		// static const ::System::Int32 InvalidActionHandler = -0x1; // 0x0
 		// static const ::MoleMole::Battle::NPCSinglePlayableAnimLayer FacialClipTrackLayer = 0x2; // 0x0
@@ -88,25 +91,26 @@ namespace NPCCrowd::Avatar
 		// static const ::System::Single MinBlinkInterval; // 0x0
 		// static const ::System::Single MaxBlinkInterval; // 0x0
 		// static const ::System::Single DefaultBlinkDuration; // 0x0
-		::MoleMole::Battle::Entity* _effectEntity; // 0x10
+		::UnityEngine::AvatarMask* _facialMask; // 0x10
 		::System::String* _currentFacialKey; // 0x18
-		::UnityEngine::GameObject* _effectContainerPrefab; // 0x20
-		::UnityEngine::GameObject* _effectContainer; // 0x28
-		::NPCEmotionEffectConfig* _effectConfig; // 0x30
-		::UnityEngine::AnimationClip* _blinkClip; // 0x38
-		::MoleMole::Battle::Entity* _ownerEntity; // 0x40
-		::Foundation::AssetRequestHandle _effectContainerPrefabHandle; // 0x48
-		::UnityEngine::AvatarMask* _facialMask; // 0x68
-		::UnityEngine::AnimationClip* _facialClip; // 0x70
-		::System::Int32 _blinkAnimationID; // 0x78
-		::System::Int32 _facialActionHandler; // 0x7C
-		::System::Boolean _tickRegistered; // 0x80
-		::System::Boolean _needRegisterTick; // 0x81
-		::System::Byte _padding0[0x2];
-		::System::Int32 _facialAnimationID; // 0x84
-		::System::Int32 _blinkActionHandler; // 0x88
-		::System::Single _blinkTimer; // 0x8C
-		::System::Single _blinkingTimer; // 0x90
+		::UnityEngine::AnimationClip* _blinkClip; // 0x20
+		::Foundation::AssetRequestHandle _effectContainerPrefabHandle; // 0x28
+		::UnityEngine::GameObject* _effectContainer; // 0x48
+		::UnityEngine::AnimationClip* _facialClip; // 0x50
+		::NPCEmotionEffectConfig* _effectConfig; // 0x58
+		::MoleMole::Battle::Entity* _ownerEntity; // 0x60
+		::MoleMole::Battle::Entity* _effectEntity; // 0x68
+		::UnityEngine::GameObject* _effectContainerPrefab; // 0x70
+		::System::Int32 _facialActionHandler; // 0x78
+		::System::Int32 _facialAnimationID; // 0x7C
+		::System::Boolean _needRegisterTick; // 0x80
+		::System::Boolean AutoScaleEffectByDistance; // 0x81
+		::System::Boolean _tickRegistered; // 0x82
+		::System::Byte _padding0[0x1];
+		::System::Int32 _blinkAnimationID; // 0x84
+		::System::Single _blinkingTimer; // 0x88
+		::System::Int32 _blinkActionHandler; // 0x8C
+		::System::Single _blinkTimer; // 0x90
 
 		::System::Void _ctor()
 		{
@@ -163,14 +167,14 @@ namespace NPCCrowd::Avatar
 			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AvatarMask*, ::UnityEngine::AnimationClip*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYANIMATIONCLIP_OFFSET))(this, ownerEntity, avatar, clip, animationID);
 		}
 
-		static ::System::Boolean TryRegisterSingleClipMontageAction(::COCJHGGDBCA* npcComponent, ::System::Int32 animationID, ::MoleMole::Battle::NPCSinglePlayableAnimLayer clipTrackLayer, ::NPCCrowd::Ability::EMontagePriorityLayer montageLayer, ::System::Single duration, ::System::Int32& actionHandler)
+		static ::System::Boolean TryRegisterSingleClipMontageAction(::FCJGEEGPFAC* npcComponent, ::System::Int32 animationID, ::MoleMole::Battle::NPCSinglePlayableAnimLayer clipTrackLayer, ::NPCCrowd::Ability::EMontagePriorityLayer montageLayer, ::System::Single duration, ::System::Int32& actionHandler)
 		{
-			return ((::System::Boolean(*)(::COCJHGGDBCA*, ::System::Int32, ::MoleMole::Battle::NPCSinglePlayableAnimLayer, ::NPCCrowd::Ability::EMontagePriorityLayer, ::System::Single, ::System::Int32&))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_TRYREGISTERSINGLECLIPMONTAGEACTION_OFFSET))(npcComponent, animationID, clipTrackLayer, montageLayer, duration, actionHandler);
+			return ((::System::Boolean(*)(::FCJGEEGPFAC*, ::System::Int32, ::MoleMole::Battle::NPCSinglePlayableAnimLayer, ::NPCCrowd::Ability::EMontagePriorityLayer, ::System::Single, ::System::Int32&))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_TRYREGISTERSINGLECLIPMONTAGEACTION_OFFSET))(npcComponent, animationID, clipTrackLayer, montageLayer, duration, actionHandler);
 		}
 
-		::System::Boolean PlayAnimationClip_Crowd(::COCJHGGDBCA* npcComponent, ::System::Int32 animationID)
+		::System::Boolean PlayAnimationClip_Crowd(::FCJGEEGPFAC* npcComponent, ::System::Int32 animationID)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYANIMATIONCLIP_CROWD_OFFSET))(this, npcComponent, animationID);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYANIMATIONCLIP_CROWD_OFFSET))(this, npcComponent, animationID);
 		}
 
 		::System::Boolean PlayAnimationClip_Normal(::MoleMole::Battle::Entity* ownerEntity, ::UnityEngine::AvatarMask* avatar, ::UnityEngine::AnimationClip* clip)
@@ -183,9 +187,9 @@ namespace NPCCrowd::Avatar
 			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPANIMATIONCLIP_OFFSET))(this, ownerEntity);
 		}
 
-		::System::Void StopAnimationClip_Crowd(::COCJHGGDBCA* npcComponent)
+		::System::Void StopAnimationClip_Crowd(::FCJGEEGPFAC* npcComponent)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPANIMATIONCLIP_CROWD_OFFSET))(this, npcComponent);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPANIMATIONCLIP_CROWD_OFFSET))(this, npcComponent);
 		}
 
 		::System::Void StopAnimationClip_Normal(::MoleMole::Battle::Entity* ownerEntity)
@@ -233,9 +237,9 @@ namespace NPCCrowd::Avatar
 			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AvatarMask*, ::UnityEngine::AnimationClip*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYBLINKCLIP_OFFSET))(this, ownerEntity, avatar, clip, animationID);
 		}
 
-		::System::Boolean PlayBlinkClip_Crowd(::COCJHGGDBCA* npcComponent, ::System::Int32 animationID)
+		::System::Boolean PlayBlinkClip_Crowd(::FCJGEEGPFAC* npcComponent, ::System::Int32 animationID)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYBLINKCLIP_CROWD_OFFSET))(this, npcComponent, animationID);
+			return ((::System::Boolean(*)(::PVOID, ::FCJGEEGPFAC*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYBLINKCLIP_CROWD_OFFSET))(this, npcComponent, animationID);
 		}
 
 		::System::Boolean PlayBlinkClip_Normal(::MoleMole::Battle::Entity* ownerEntity, ::UnityEngine::AvatarMask* avatar, ::UnityEngine::AnimationClip* clip)
@@ -258,9 +262,9 @@ namespace NPCCrowd::Avatar
 			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINKCLIP_OFFSET))(this, ownerEntity);
 		}
 
-		::System::Void StopBlinkClip_Crowd(::COCJHGGDBCA* npcComponent)
+		::System::Void StopBlinkClip_Crowd(::FCJGEEGPFAC* npcComponent)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINKCLIP_CROWD_OFFSET))(this, npcComponent);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_STOPBLINKCLIP_CROWD_OFFSET))(this, npcComponent);
 		}
 
 		::System::Void StopBlinkClip_Normal(::MoleMole::Battle::Entity* ownerEntity)
@@ -298,6 +302,11 @@ namespace NPCCrowd::Avatar
 			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_CREATEEMOTIONEFFECT_OFFSET))(this, effectKey);
 		}
 
+		::System::Void CreateEmotionEffectEx(::System::String* effectKey, ::UnityEngine::Vector3 additionalOffset, ::UnityEngine::Vector3 additionalScale)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_CREATEEMOTIONEFFECTEX_OFFSET))(this, effectKey, additionalOffset, additionalScale);
+		}
+
 		::System::Void DestroyEmotionEffect()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_DESTROYEMOTIONEFFECT_OFFSET))(this);
@@ -311,6 +320,11 @@ namespace NPCCrowd::Avatar
 		::System::Void PlayEmotionEffect(::System::String* facialKey)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYEMOTIONEFFECT_OFFSET))(this, facialKey);
+		}
+
+		::System::Void PlayEmotionEffectEx(::System::String* facialKey, ::UnityEngine::Vector3 additionalOffset, ::UnityEngine::Vector3 additionalScale)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCEMOTIONCONTROL_PLAYEMOTIONEFFECTEX_OFFSET))(this, facialKey, additionalOffset, additionalScale);
 		}
 	};
 }

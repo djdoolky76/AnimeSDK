@@ -4,7 +4,7 @@
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int AttributeTargetFlags_TypeDefinitionIndex = 7397;
+	inline static constexpr unsigned int AttributeTargetFlags_TypeDefinitionIndex = 7402;
 
 	class AttributeTargetFlags : public ::System::Object
 	{

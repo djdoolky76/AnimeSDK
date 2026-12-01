@@ -6,11 +6,11 @@
 namespace DG::Tweening { class Tween; }
 namespace UnityEngine::Events { class UnityEvent; }
 
-#define DG_TWEENING_CORE_ABSANIMATIONCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF8B2B0)
+#define DG_TWEENING_CORE_ABSANIMATIONCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x217024B0)
 
 namespace DG::Tweening::Core
 {
-	inline static constexpr unsigned int ABSAnimationComponent_TypeDefinitionIndex = 34689;
+	inline static constexpr unsigned int ABSAnimationComponent_TypeDefinitionIndex = 35597;
 
 	class ABSAnimationComponent : public ::UnityEngine::MonoBehaviour
 	{

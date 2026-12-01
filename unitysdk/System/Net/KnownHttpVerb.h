@@ -5,10 +5,10 @@
 namespace System { class String; }
 namespace System::Collections::Specialized { class ListDictionary; }
 
-#define SYSTEM_NET_KNOWNHTTPVERB_EQUALS_OFFSET UNITYSDK_OFFSET(0x1DD41DA0)
-#define SYSTEM_NET_KNOWNHTTPVERB_PARSE_OFFSET UNITYSDK_OFFSET(0x1DD41DE0)
-#define SYSTEM_NET_KNOWNHTTPVERB__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DD41AC0)
-#define SYSTEM_NET_KNOWNHTTPVERB__CTOR_OFFSET UNITYSDK_OFFSET(0x1DD41AA0)
+#define SYSTEM_NET_KNOWNHTTPVERB_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F35B970)
+#define SYSTEM_NET_KNOWNHTTPVERB_PARSE_OFFSET UNITYSDK_OFFSET(0x1F35B9B0)
+#define SYSTEM_NET_KNOWNHTTPVERB__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F35B690)
+#define SYSTEM_NET_KNOWNHTTPVERB__CTOR_OFFSET UNITYSDK_OFFSET(0x1F35B670)
 
 namespace System::Net
 {
@@ -17,39 +17,39 @@ namespace System::Net
 	class KnownHttpVerb : public ::System::Object
 	{
 	public:
-		static ::System::Net::KnownHttpVerb** StaticGet_Put()
+		static ::System::Net::KnownHttpVerb** StaticGet_Get()
 		{
 			return (::System::Net::KnownHttpVerb**)Il2CppClass::FromTypeDefinitionIndex(KnownHttpVerb_TypeDefinitionIndex)->GetStaticField(0x2970);
 		}
-		static ::System::Collections::Specialized::ListDictionary** StaticGet_NamedHeaders()
-		{
-			return (::System::Collections::Specialized::ListDictionary**)Il2CppClass::FromTypeDefinitionIndex(KnownHttpVerb_TypeDefinitionIndex)->GetStaticField(0x2978);
-		}
 		static ::System::Net::KnownHttpVerb** StaticGet_Post()
+		{
+			return (::System::Net::KnownHttpVerb**)Il2CppClass::FromTypeDefinitionIndex(KnownHttpVerb_TypeDefinitionIndex)->GetStaticField(0x2978);
+		}
+		static ::System::Net::KnownHttpVerb** StaticGet_Put()
 		{
 			return (::System::Net::KnownHttpVerb**)Il2CppClass::FromTypeDefinitionIndex(KnownHttpVerb_TypeDefinitionIndex)->GetStaticField(0x2980);
 		}
-		static ::System::Net::KnownHttpVerb** StaticGet_Head()
+		static ::System::Net::KnownHttpVerb** StaticGet_MkCol()
 		{
 			return (::System::Net::KnownHttpVerb**)Il2CppClass::FromTypeDefinitionIndex(KnownHttpVerb_TypeDefinitionIndex)->GetStaticField(0x2988);
 		}
-		static ::System::Net::KnownHttpVerb** StaticGet_Connect()
+		static ::System::Net::KnownHttpVerb** StaticGet_Head()
 		{
 			return (::System::Net::KnownHttpVerb**)Il2CppClass::FromTypeDefinitionIndex(KnownHttpVerb_TypeDefinitionIndex)->GetStaticField(0x2990);
 		}
-		static ::System::Net::KnownHttpVerb** StaticGet_MkCol()
+		static ::System::Net::KnownHttpVerb** StaticGet_Connect()
 		{
 			return (::System::Net::KnownHttpVerb**)Il2CppClass::FromTypeDefinitionIndex(KnownHttpVerb_TypeDefinitionIndex)->GetStaticField(0x2998);
 		}
-		static ::System::Net::KnownHttpVerb** StaticGet_Get()
+		static ::System::Collections::Specialized::ListDictionary** StaticGet_NamedHeaders()
 		{
-			return (::System::Net::KnownHttpVerb**)Il2CppClass::FromTypeDefinitionIndex(KnownHttpVerb_TypeDefinitionIndex)->GetStaticField(0x29A0);
+			return (::System::Collections::Specialized::ListDictionary**)Il2CppClass::FromTypeDefinitionIndex(KnownHttpVerb_TypeDefinitionIndex)->GetStaticField(0x29A0);
 		}
 		::System::String* Name; // 0x10
-		::System::Boolean ContentBodyNotAllowed; // 0x18
-		::System::Boolean ConnectRequest; // 0x19
-		::System::Boolean ExpectNoContentResponse; // 0x1A
-		::System::Boolean RequireContentBody; // 0x1B
+		::System::Boolean ExpectNoContentResponse; // 0x18
+		::System::Boolean ContentBodyNotAllowed; // 0x19
+		::System::Boolean RequireContentBody; // 0x1A
+		::System::Boolean ConnectRequest; // 0x1B
 
 		::System::Void _ctor(::System::String* name, ::System::Boolean requireContentBody, ::System::Boolean contentBodyNotAllowed, ::System::Boolean connectRequest, ::System::Boolean expectNoContentResponse)
 		{

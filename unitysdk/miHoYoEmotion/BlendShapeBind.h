@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYOEMOTION_BLENDSHAPEBIND__CTOR_OFFSET UNITYSDK_OFFSET(0x1D579300)
+#define MIHOYOEMOTION_BLENDSHAPEBIND__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB62230)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int BlendShapeBind_TypeDefinitionIndex = 38014;
+	inline static constexpr unsigned int BlendShapeBind_TypeDefinitionIndex = 38971;
 
 	class BlendShapeBind : public ::System::Object
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NodeGraph/GraphNodeFlow.h"
-#include "unitysdk/PAMPOBIPLCE.h"
+#include "unitysdk/PFGAMMFBDPA.h"
 
 namespace NodeGraph { class NodeGraphBase; }
 namespace SimpleJSON { class JSONNode; }
@@ -9,21 +9,21 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NODEGRAPH_MAINCITY_DISPATCHEVENT_ONNODEACTIVE_OFFSET UNITYSDK_OFFSET(0x1004FB10)
-#define NODEGRAPH_MAINCITY_DISPATCHEVENT_ONREGISTERPARAM_OFFSET UNITYSDK_OFFSET(0x1004F9E0)
-#define NODEGRAPH_MAINCITY_DISPATCHEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1004F830)
-#define NODEGRAPH_MAINCITY_DISPATCHEVENT__ONREGISTERPARAM_B__2_0_OFFSET UNITYSDK_OFFSET(0x1004FC40)
-#define NODEGRAPH_MAINCITY_DISPATCHEVENT___BASE_ONNODEACTIVE_OFFSET UNITYSDK_OFFSET(0x1004FD00)
-#define NODEGRAPH_MAINCITY_DISPATCHEVENT___BASE_ONREGISTERPARAM_OFFSET UNITYSDK_OFFSET(0x1004FD10)
+#define NODEGRAPH_MAINCITY_DISPATCHEVENT_ONNODEACTIVE_OFFSET UNITYSDK_OFFSET(0x158E6A20)
+#define NODEGRAPH_MAINCITY_DISPATCHEVENT_ONREGISTERPARAM_OFFSET UNITYSDK_OFFSET(0x158E68F0)
+#define NODEGRAPH_MAINCITY_DISPATCHEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x158E6740)
+#define NODEGRAPH_MAINCITY_DISPATCHEVENT__ONREGISTERPARAM_B__2_0_OFFSET UNITYSDK_OFFSET(0x158E6B50)
+#define NODEGRAPH_MAINCITY_DISPATCHEVENT___BASE_ONNODEACTIVE_OFFSET UNITYSDK_OFFSET(0x158E6C10)
+#define NODEGRAPH_MAINCITY_DISPATCHEVENT___BASE_ONREGISTERPARAM_OFFSET UNITYSDK_OFFSET(0x158E6C20)
 
 namespace NodeGraph::MainCity
 {
-	inline static constexpr unsigned int DispatchEvent_TypeDefinitionIndex = 40606;
+	inline static constexpr unsigned int DispatchEvent_TypeDefinitionIndex = 42152;
 
 	class DispatchEvent : public ::NodeGraph::GraphNodeFlow
 	{
 	public:
-		::PAMPOBIPLCE eventType; // 0x58
+		::PFGAMMFBDPA eventType; // 0x58
 
 		::System::Void _ctor(::NodeGraph::NodeGraphBase* nodeGraphBase)
 		{

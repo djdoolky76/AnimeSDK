@@ -8,11 +8,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGSYSTEMSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1641E3A0)
+#define MOLEMOLE_CONFIG_CONFIGSYSTEMSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x17605C80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSystemSetting_TypeDefinitionIndex = 68647;
+	inline static constexpr unsigned int ConfigSystemSetting_TypeDefinitionIndex = 90944;
 
 	class ConfigSystemSetting : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -5,12 +5,12 @@
 class NapRenderer;
 namespace UnityEngine { class Renderer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_MONORENDERENTITYWRAPPER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C87DA50)
-#define UNITYENGINE_RENDERING_UNIVERSAL_MONORENDERENTITYWRAPPER___C__DISPLAYCLASS5_0__GETNAPRENDERER_B__0_OFFSET UNITYSDK_OFFSET(0x1C87DA60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_MONORENDERENTITYWRAPPER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC697C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_MONORENDERENTITYWRAPPER___C__DISPLAYCLASS5_0__GETNAPRENDERER_B__0_OFFSET UNITYSDK_OFFSET(0x1DC697D0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int MonoRenderEntityWrapper___c__DisplayClass5_0_TypeDefinitionIndex = 26719;
+	inline static constexpr unsigned int MonoRenderEntityWrapper___c__DisplayClass5_0_TypeDefinitionIndex = 27378;
 
 	class MonoRenderEntityWrapper___c__DisplayClass5_0 : public ::System::Object
 	{

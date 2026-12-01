@@ -3,7 +3,7 @@
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int BaseMarker_POST_TYPE_TypeDefinitionIndex = 38056;
+	inline static constexpr unsigned int BaseMarker_POST_TYPE_TypeDefinitionIndex = 38915;
 
 	enum class BaseMarker_POST_TYPE : ::System::Int32
 	{

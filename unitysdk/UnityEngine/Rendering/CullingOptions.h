@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CullingOptions_TypeDefinitionIndex = 6251;
+	inline static constexpr unsigned int CullingOptions_TypeDefinitionIndex = 6254;
 
 	enum class CullingOptions : ::System::Int32
 	{

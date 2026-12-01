@@ -4,12 +4,12 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDGAMEOBJECTLIST_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1F9CD7A0)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDGAMEOBJECTLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CD860)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDGAMEOBJECTLIST_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x2115C2A0)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDGAMEOBJECTLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x2115C360)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedGameObjectList_TypeDefinitionIndex = 33463;
+	inline static constexpr unsigned int SharedGameObjectList_TypeDefinitionIndex = 34371;
 
 	class SharedGameObjectList
 	{

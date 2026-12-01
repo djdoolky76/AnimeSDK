@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityAnimEventProtection_TypeDefinitionIndex = 55734;
+	inline static constexpr unsigned int ConfigEntityAnimEventProtection_TypeDefinitionIndex = 52274;
 
 	struct alignas(8) ConfigEntityAnimEventProtection
 	{

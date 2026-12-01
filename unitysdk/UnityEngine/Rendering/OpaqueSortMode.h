@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int OpaqueSortMode_TypeDefinitionIndex = 6171;
+	inline static constexpr unsigned int OpaqueSortMode_TypeDefinitionIndex = 6174;
 
 	enum class OpaqueSortMode : ::System::Int32
 	{

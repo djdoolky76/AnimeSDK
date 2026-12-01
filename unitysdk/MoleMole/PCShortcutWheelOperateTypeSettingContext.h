@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/PCShortcutWheelOperateType.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_PCSHORTCUTWHEELOPERATETYPESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1810EB20)
+#define MOLEMOLE_PCSHORTCUTWHEELOPERATETYPESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD62FD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PCShortcutWheelOperateTypeSettingContext_TypeDefinitionIndex = 48581;
+	inline static constexpr unsigned int PCShortcutWheelOperateTypeSettingContext_TypeDefinitionIndex = 92383;
 
 	class PCShortcutWheelOperateTypeSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

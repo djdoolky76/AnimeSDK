@@ -21,179 +21,179 @@ namespace UnityEngine::Rendering::Universal { class DeferredReflectionProbe; }
 namespace UnityEngine::Rendering::Universal { class SingleWeatherConfigWater; }
 namespace UnityEngine::Rendering::Universal { class WaterRippleTrigger; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_APPLYREFLECTIONSOURCESELECTION_OFFSET UNITYSDK_OFFSET(0x1D8DA070)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_BAKEGI_OFFSET UNITYSDK_OFFSET(0x1D8DB4B0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_BINDTRAILEVENTS_OFFSET UNITYSDK_OFFSET(0x1D8DA230)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1D8DAE50)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_EVALUATEPROBEWEIGHT_OFFSET UNITYSDK_OFFSET(0x1D8DC2A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1D8D6950)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1D8DB350)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1D8DADC0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1D8DA7A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1D8DB3E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_REFRESHSERIALIZEDREFLECTIONPROBEINDEX_OFFSET UNITYSDK_OFFSET(0x1D8DAA20)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_REGISTERRIPPLETRIGGER_OFFSET UNITYSDK_OFFSET(0x1D8D6C70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_TRYGETMAXWEIGHTPROBE_OFFSET UNITYSDK_OFFSET(0x1D8DBB90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_UNREGISTERRIPPLETRIGGER_OFFSET UNITYSDK_OFFSET(0x1D8D6D50)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_UPDATEGLOBALMPBDATA_OFFSET UNITYSDK_OFFSET(0x1D8D6E00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_UPDATEMATERIAL_OFFSET UNITYSDK_OFFSET(0x1D8D85D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8DC4B0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8DC400)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_APPLYREFLECTIONSOURCESELECTION_OFFSET UNITYSDK_OFFSET(0x1ED4C020)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_BAKEGI_OFFSET UNITYSDK_OFFSET(0x1ED4D460)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_BINDTRAILEVENTS_OFFSET UNITYSDK_OFFSET(0x1ED4C1E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1ED4CE00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_EVALUATEPROBEWEIGHT_OFFSET UNITYSDK_OFFSET(0x1ED4E250)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1ED48900)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1ED4D300)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1ED4CD70)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1ED4C750)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1ED4D390)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_REFRESHSERIALIZEDREFLECTIONPROBEINDEX_OFFSET UNITYSDK_OFFSET(0x1ED4C9D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_REGISTERRIPPLETRIGGER_OFFSET UNITYSDK_OFFSET(0x1ED48C20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_TRYGETMAXWEIGHTPROBE_OFFSET UNITYSDK_OFFSET(0x1ED4DB40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_UNREGISTERRIPPLETRIGGER_OFFSET UNITYSDK_OFFSET(0x1ED48D00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_UPDATEGLOBALMPBDATA_OFFSET UNITYSDK_OFFSET(0x1ED48DB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY_UPDATEMATERIAL_OFFSET UNITYSDK_OFFSET(0x1ED4A580)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED4E460)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED4E3B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int WaterProxy_TypeDefinitionIndex = 26135;
+	inline static constexpr unsigned int WaterProxy_TypeDefinitionIndex = 27177;
 
 	class WaterProxy : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::UnityEngine::MaterialPropertyBlock** StaticGet_s_GlobalMPB()
+		static ::UnityEngine::ComputeBuffer** StaticGet_s_GlobalWaveBuffer()
 		{
-			return (::UnityEngine::MaterialPropertyBlock**)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x249E0);
-		}
-		static ::UnityEngine::Rendering::Universal::WaterProxy** StaticGet__instance()
-		{
-			return (::UnityEngine::Rendering::Universal::WaterProxy**)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x249E8);
+			return (::UnityEngine::ComputeBuffer**)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x25DD0);
 		}
 		static ::System::Collections::Generic::HashSet_1<::UnityEngine::Rendering::Universal::WaterRippleTrigger*>** StaticGet_rippleTriggers()
 		{
-			return (::System::Collections::Generic::HashSet_1<::UnityEngine::Rendering::Universal::WaterRippleTrigger*>**)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x249F0);
+			return (::System::Collections::Generic::HashSet_1<::UnityEngine::Rendering::Universal::WaterRippleTrigger*>**)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x25DD8);
 		}
 		static ::UnityEngine::Cubemap** StaticGet_s_GlobalCubeRef()
 		{
-			return (::UnityEngine::Cubemap**)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x249F8);
+			return (::UnityEngine::Cubemap**)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x25DE0);
 		}
-		static ::UnityEngine::ComputeBuffer** StaticGet_s_GlobalWaveBuffer()
+		static ::UnityEngine::Rendering::Universal::WaterProxy** StaticGet__instance()
 		{
-			return (::UnityEngine::ComputeBuffer**)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x24A00);
+			return (::UnityEngine::Rendering::Universal::WaterProxy**)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x25DE8);
 		}
-		static ::System::Int32* StaticGet__WaterSSSParams()
+		static ::UnityEngine::MaterialPropertyBlock** StaticGet_s_GlobalMPB()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73A0);
-		}
-		static ::System::Int32* StaticGet_InvViewProjection()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73A4);
-		}
-		static ::System::Int32* StaticGet_WaterDepthMap()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73A8);
+			return (::UnityEngine::MaterialPropertyBlock**)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x25DF0);
 		}
 		static ::System::Int32* StaticGet__TrailEventData()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73AC);
-		}
-		static ::System::Int32* StaticGet__RTXReflectionScale()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73B0);
-		}
-		static ::System::Int32* StaticGet_FoamMap()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73B4);
-		}
-		static ::System::Boolean* StaticGet_s_HasCustomReflectionCubemap()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73B8);
-		}
-		static ::System::Int32* StaticGet_WaveData()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73BC);
-		}
-		static ::System::Int32* StaticGet_CameraRoll()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73C0);
-		}
-		static ::System::Int32* StaticGet_CausticsProjection()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73C4);
-		}
-		static ::System::Int32* StaticGet__WaveParams()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73C8);
-		}
-		static ::System::Int32* StaticGet__CubeProxyPosAndWeight()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73CC);
-		}
-		static ::System::Int32* StaticGet__CubemapTexture()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73D0);
-		}
-		static ::System::Int32* StaticGet__WaveDataBuffer()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73D4);
-		}
-		static ::System::Int32* StaticGet_s_ReflectionProbeIndex()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73D8);
-		}
-		static ::System::Int32* StaticGet__ReflectionProbeIndex()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73DC);
-		}
-		static ::System::Int32* StaticGet__TrailEventShapeParams()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73E0);
-		}
-		static ::System::Int32* StaticGet_SurfaceMap()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73E4);
-		}
-		static ::System::Int32* StaticGet_DepthCamZParams()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73E8);
-		}
-		static ::System::Int32* StaticGet__AbsorptionScatteringRamp()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73EC);
-		}
-		static ::System::Int32* StaticGet__RippleCount()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73F0);
-		}
-		static ::System::Int32* StaticGet__UseCubemapArrayReflection()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73F4);
-		}
-		static ::System::Int32* StaticGet__CubeProxyExtensionAndBlend()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73F8);
-		}
-		static ::System::Int32* StaticGet__LerpValue()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x73FC);
-		}
-		static ::System::Int32* StaticGet__RippleData()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7400);
-		}
-		static ::System::Int32* StaticGet__AbsorptionScatteringRamp2()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7404);
-		}
-		static ::System::Int32* StaticGet__TrailEventCutoffParams()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7408);
-		}
-		static ::System::Int32* StaticGet__CubemapTexture2()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x740C);
-		}
-		static ::System::Int32* StaticGet__TrailEventFoamParams()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7410);
-		}
-		static ::System::Int32* StaticGet__TrailEventCount()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7414);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x79F0);
 		}
 		static ::System::Int32* StaticGet__TrailEventRippleParams()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7418);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x79F4);
+		}
+		static ::System::Int32* StaticGet_s_ReflectionProbeIndex()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x79F8);
+		}
+		static ::System::Boolean* StaticGet_s_HasCustomReflectionCubemap()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x79FC);
+		}
+		static ::System::Int32* StaticGet__TrailEventShapeParams()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A00);
+		}
+		static ::System::Int32* StaticGet__RippleCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A04);
+		}
+		static ::System::Int32* StaticGet__AbsorptionScatteringRamp2()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A08);
+		}
+		static ::System::Int32* StaticGet_InvViewProjection()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A0C);
+		}
+		static ::System::Int32* StaticGet_WaterDepthMap()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A10);
+		}
+		static ::System::Int32* StaticGet__WaveParams()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A14);
+		}
+		static ::System::Int32* StaticGet__CubemapTexture()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A18);
+		}
+		static ::System::Int32* StaticGet__RTXReflectionScale()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A1C);
+		}
+		static ::System::Int32* StaticGet_DepthCamZParams()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A20);
+		}
+		static ::System::Int32* StaticGet__TrailEventCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A24);
+		}
+		static ::System::Int32* StaticGet_SurfaceMap()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A28);
+		}
+		static ::System::Int32* StaticGet__TrailEventFoamParams()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A2C);
+		}
+		static ::System::Int32* StaticGet__CubeProxyPosAndWeight()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A30);
+		}
+		static ::System::Int32* StaticGet__RippleData()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A34);
+		}
+		static ::System::Int32* StaticGet__ReflectionProbeIndex()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A38);
+		}
+		static ::System::Int32* StaticGet_CameraRoll()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A3C);
 		}
 		static ::System::Int32* StaticGet__WaveCount()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x741C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A40);
+		}
+		static ::System::Int32* StaticGet__UseCubemapArrayReflection()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A44);
+		}
+		static ::System::Int32* StaticGet__TrailEventCutoffParams()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A48);
+		}
+		static ::System::Int32* StaticGet__AbsorptionScatteringRamp()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A4C);
+		}
+		static ::System::Int32* StaticGet__CubeProxyExtensionAndBlend()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A50);
+		}
+		static ::System::Int32* StaticGet_FoamMap()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A54);
+		}
+		static ::System::Int32* StaticGet__CubemapTexture2()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A58);
+		}
+		static ::System::Int32* StaticGet__LerpValue()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A5C);
+		}
+		static ::System::Int32* StaticGet__WaveDataBuffer()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A60);
+		}
+		static ::System::Int32* StaticGet_CausticsProjection()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A64);
+		}
+		static ::System::Int32* StaticGet__WaterSSSParams()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A68);
+		}
+		static ::System::Int32* StaticGet_WaveData()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WaterProxy_TypeDefinitionIndex)->GetStaticField(0x7A6C);
 		}
 		// static const ::System::Int32 MaxTrailEventCount = 0x64; // 0x0
 		::UnityEngine::Rendering::Universal::SingleWeatherConfigWater* localWaterConfig; // 0x18

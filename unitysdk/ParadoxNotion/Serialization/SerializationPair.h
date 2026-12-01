@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Object; }
 
-#define PARADOXNOTION_SERIALIZATION_SERIALIZATIONPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F304B80)
+#define PARADOXNOTION_SERIALIZATION_SERIALIZATIONPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x209EF7C0)
 
 namespace ParadoxNotion::Serialization
 {
-	inline static constexpr unsigned int SerializationPair_TypeDefinitionIndex = 30770;
+	inline static constexpr unsigned int SerializationPair_TypeDefinitionIndex = 31626;
 
 	class SerializationPair : public ::System::Object
 	{

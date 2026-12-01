@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BFJIMHBAHBI.h"
+#include "unitysdk/IJKGIPJJLLD.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class JJOKKBDDGNN;
+class AFGDBOGFOOB;
 namespace UnityEngine { class Canvas; }
 
-#define MOLEMOLE_UIRABHUDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15D3CAF0)
+#define MOLEMOLE_UIRABHUDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B7A1A00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABHudContext_TypeDefinitionIndex = 58724;
+	inline static constexpr unsigned int UIRABHudContext_TypeDefinitionIndex = 79142;
 
 	class UIRABHudContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BFJIMHBAHBI hudData; // 0x28
-		::JJOKKBDDGNN* slot; // 0x48
+		::AFGDBOGFOOB* slot; // 0x28
+		::IJKGIPJJLLD hudData; // 0x30
 		::UnityEngine::Canvas* root; // 0x50
 
 		::System::Void _ctor()

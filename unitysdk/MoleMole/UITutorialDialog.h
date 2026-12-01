@@ -1,37 +1,37 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FAKODLEPJOA.h"
+#include "unitysdk/GCKKPEHFDNL.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-class KGMDCDKMBEJ_HKEFCDFAGCF;
+class JKOMHMBMLBH_MJBLHBPNCPO;
 namespace System { class Action; }
 
-#define MOLEMOLE_UITUTORIALDIALOG_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x12BFF780)
-#define MOLEMOLE_UITUTORIALDIALOG_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x12BFF860)
-#define MOLEMOLE_UITUTORIALDIALOG__CTOR_1_OFFSET UNITYSDK_OFFSET(0x12BFF7E0)
-#define MOLEMOLE_UITUTORIALDIALOG__CTOR_OFFSET UNITYSDK_OFFSET(0x12BFF790)
+#define MOLEMOLE_UITUTORIALDIALOG_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x13E329E0)
+#define MOLEMOLE_UITUTORIALDIALOG_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x13E32AC0)
+#define MOLEMOLE_UITUTORIALDIALOG__CTOR_1_OFFSET UNITYSDK_OFFSET(0x13E32A40)
+#define MOLEMOLE_UITUTORIALDIALOG__CTOR_OFFSET UNITYSDK_OFFSET(0x13E329F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITutorialDialog_TypeDefinitionIndex = 53539;
+	inline static constexpr unsigned int UITutorialDialog_TypeDefinitionIndex = 87547;
 
 	class UITutorialDialog : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::System::Action* callback; // 0x28
-		::KGMDCDKMBEJ_HKEFCDFAGCF* popupGroupData; // 0x30
-		::System::Boolean _isLoaded; // 0x38
-		::System::Boolean CanCloseOnlyReachEnd; // 0x39
-		::System::Boolean isPreload; // 0x3A
+		::JKOMHMBMLBH_MJBLHBPNCPO* popupGroupData; // 0x28
+		::System::Action* callback; // 0x30
+		::System::Boolean isPreload; // 0x38
+		::System::Boolean _isLoaded; // 0x39
+		::System::Boolean CanCloseOnlyReachEnd; // 0x3A
 
-		::System::Void _ctor(::KGMDCDKMBEJ_HKEFCDFAGCF* popupGroupData, ::System::Action* callback)
+		::System::Void _ctor(::JKOMHMBMLBH_MJBLHBPNCPO* popupGroupData, ::System::Action* callback)
 		{
-			return ((::System::Void(*)(::PVOID, ::KGMDCDKMBEJ_HKEFCDFAGCF*, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITUTORIALDIALOG__CTOR_OFFSET))(this, popupGroupData, callback);
+			return ((::System::Void(*)(::PVOID, ::JKOMHMBMLBH_MJBLHBPNCPO*, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_UITUTORIALDIALOG__CTOR_OFFSET))(this, popupGroupData, callback);
 		}
 
-		::System::Void _ctor_1(::System::Int32 id, ::System::Action* callback, ::FAKODLEPJOA page)
+		::System::Void _ctor_1(::System::Int32 id, ::System::Action* callback, ::GCKKPEHFDNL page)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action*, ::FAKODLEPJOA))((::PBYTE)hIl2Cpp + MOLEMOLE_UITUTORIALDIALOG__CTOR_1_OFFSET))(this, id, callback, page);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action*, ::GCKKPEHFDNL))((::PBYTE)hIl2Cpp + MOLEMOLE_UITUTORIALDIALOG__CTOR_1_OFFSET))(this, id, callback, page);
 		}
 
 		::System::Int32 get_Priority()

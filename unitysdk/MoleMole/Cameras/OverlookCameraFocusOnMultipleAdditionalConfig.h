@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/AJHOFBEJLDE.h"
+#include "unitysdk/NHLHCFIBGFG.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CAMERAS_OVERLOOKCAMERAFOCUSONMULTIPLEADDITIONALCONFIG_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x121A10F0)
-#define MOLEMOLE_CAMERAS_OVERLOOKCAMERAFOCUSONMULTIPLEADDITIONALCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x121A1210)
+#define MOLEMOLE_CAMERAS_OVERLOOKCAMERAFOCUSONMULTIPLEADDITIONALCONFIG_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x127AE850)
+#define MOLEMOLE_CAMERAS_OVERLOOKCAMERAFOCUSONMULTIPLEADDITIONALCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x127AE970)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int OverlookCameraFocusOnMultipleAdditionalConfig_TypeDefinitionIndex = 87218;
+	inline static constexpr unsigned int OverlookCameraFocusOnMultipleAdditionalConfig_TypeDefinitionIndex = 64101;
 
 	class OverlookCameraFocusOnMultipleAdditionalConfig : public ::System::Object
 	{
@@ -22,7 +22,7 @@ namespace MoleMole::Cameras
 		::System::Single maxHorizontalOffset; // 0x24
 		::System::Single maxVerticalOffset; // 0x28
 		::System::Single damping; // 0x2C
-		::AJHOFBEJLDE frameMode; // 0x30
+		::NHLHCFIBGFG frameMode; // 0x30
 		::System::Single additionalWeight; // 0x34
 		::System::Single maxDeltaYaw; // 0x38
 

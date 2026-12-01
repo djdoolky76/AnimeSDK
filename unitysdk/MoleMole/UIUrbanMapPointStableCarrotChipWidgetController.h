@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_UIURBANMAPPOINTSTABLECARROTCHIPWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x14E207E0)
+#define MOLEMOLE_UIURBANMAPPOINTSTABLECARROTCHIPWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x176C43A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapPointStableCarrotChipWidgetController_TypeDefinitionIndex = 46673;
+	inline static constexpr unsigned int UIUrbanMapPointStableCarrotChipWidgetController_TypeDefinitionIndex = 92363;
 
 	class UIUrbanMapPointStableCarrotChipWidgetController
 	{

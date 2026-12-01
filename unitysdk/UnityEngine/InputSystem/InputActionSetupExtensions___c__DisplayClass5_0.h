@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/InputSystem/InputBinding.h"
 
-#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONSETUPEXTENSIONS___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2C560)
-#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONSETUPEXTENSIONS___C__DISPLAYCLASS5_0__REMOVEACTION_B__0_OFFSET UNITYSDK_OFFSET(0x1EE2C570)
+#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONSETUPEXTENSIONS___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2055EBE0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONSETUPEXTENSIONS___C__DISPLAYCLASS5_0__REMOVEACTION_B__0_OFFSET UNITYSDK_OFFSET(0x2055EBF0)
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputActionSetupExtensions___c__DisplayClass5_0_TypeDefinitionIndex = 31629;
+	inline static constexpr unsigned int InputActionSetupExtensions___c__DisplayClass5_0_TypeDefinitionIndex = 32537;
 
 	class InputActionSetupExtensions___c__DisplayClass5_0 : public ::System::Object
 	{

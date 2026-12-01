@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ICameraCacheData_TypeDefinitionIndex = 5917;
+	inline static constexpr unsigned int ICameraCacheData_TypeDefinitionIndex = 5920;
 
 	class ICameraCacheData
 	{

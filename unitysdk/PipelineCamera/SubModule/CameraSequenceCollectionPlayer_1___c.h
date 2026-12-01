@@ -10,7 +10,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace PipelineCamera::SubModule
 {
-	inline static constexpr unsigned int CameraSequenceCollectionPlayer_1___c_TypeDefinitionIndex = 36691;
+	inline static constexpr unsigned int CameraSequenceCollectionPlayer_1___c_TypeDefinitionIndex = 37609;
 
 	template <typename T>
 	class CameraSequenceCollectionPlayer_1___c : public ::System::Object

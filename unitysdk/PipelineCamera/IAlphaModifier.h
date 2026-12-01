@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int IAlphaModifier_TypeDefinitionIndex = 36334;
+	inline static constexpr unsigned int IAlphaModifier_TypeDefinitionIndex = 37252;
 
 	class IAlphaModifier
 	{

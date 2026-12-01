@@ -3,28 +3,28 @@
 #include "unitysdk/MoleMole/Level/RatingType.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class GADAMOACKNE;
+class EOIDEOHJLFN;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLERCONTEXT_BUILD_OFFSET UNITYSDK_OFFSET(0x167B3B00)
-#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x167B39E0)
+#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLERCONTEXT_BUILD_OFFSET UNITYSDK_OFFSET(0x1A1F25D0)
+#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1F24B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRidusGotBooResultPageControllerContext_TypeDefinitionIndex = 87745;
+	inline static constexpr unsigned int UIRidusGotBooResultPageControllerContext_TypeDefinitionIndex = 82891;
 
 	class UIRidusGotBooResultPageControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::GADAMOACKNE*>* Challenges; // 0x28
+		::System::Collections::Generic::List_1<::EOIDEOHJLFN*>* Challenges; // 0x28
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>* CurLevelTaskFinishedDict; // 0x30
-		::System::String* NpcPotrait; // 0x38
-		::System::String* NpcName; // 0x40
-		::MoleMole::Level::RatingType RatingType; // 0x48
+		::System::String* NpcName; // 0x38
+		::System::String* NpcPotrait; // 0x40
+		::System::Int32 MyScore; // 0x48
 		::System::Int32 NpcScore; // 0x4C
-		::System::Int32 MyScore; // 0x50
+		::MoleMole::Level::RatingType RatingType; // 0x50
 
 		::System::Void _ctor()
 		{

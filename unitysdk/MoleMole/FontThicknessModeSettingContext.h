@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/FontThicknessMode.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_FONTTHICKNESSMODESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x130D8EF0)
+#define MOLEMOLE_FONTTHICKNESSMODESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2E5E20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FontThicknessModeSettingContext_TypeDefinitionIndex = 92817;
+	inline static constexpr unsigned int FontThicknessModeSettingContext_TypeDefinitionIndex = 67228;
 
 	class FontThicknessModeSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

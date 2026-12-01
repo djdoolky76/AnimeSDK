@@ -1,0 +1,97 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LLJPPKIGDCN.h"
+#include "unitysdk/FlexBuffers/FlxMap.h"
+#include "unitysdk/FlexBuffers/FlxValue.h"
+
+class DLDPEBOMLKJ;
+class EEDKBBELBEL;
+class HHFJBIHLFKG;
+class LODKMMPEDHL;
+class MCMCOLAGFFI;
+class OGINGNBBIHJ;
+namespace System { class Object; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define JIGIBELLDAE_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0x1471A090)
+#define JIGIBELLDAE_EKOKEINNKMF_OFFSET UNITYSDK_OFFSET(0x1471A020)
+#define JIGIBELLDAE_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x14719CE0)
+#define JIGIBELLDAE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x14719C80)
+#define JIGIBELLDAE_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1471A1A0)
+#define JIGIBELLDAE_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x1471A220)
+#define JIGIBELLDAE_IDJNBBKJLLG_OFFSET UNITYSDK_OFFSET(0x1471A800)
+#define JIGIBELLDAE_IHNGLGGEJPP_OFFSET UNITYSDK_OFFSET(0x1471A190)
+#define JIGIBELLDAE_OIFOOHMPOKJ_OFFSET UNITYSDK_OFFSET(0x14719BE0)
+#define JIGIBELLDAE_PFPIAAPBPFL_OFFSET UNITYSDK_OFFSET(0x1471A5B0)
+#define JIGIBELLDAE_PLOOHEBPPKH_OFFSET UNITYSDK_OFFSET(0x1471A650)
+#define JIGIBELLDAE__CTOR_OFFSET UNITYSDK_OFFSET(0x1471A5A0)
+
+inline static constexpr unsigned int JIGIBELLDAE_TypeDefinitionIndex = 96404;
+
+class JIGIBELLDAE : public ::LLJPPKIGDCN
+{
+public:
+	::System::Collections::Generic::List_1<::System::Int32>* NAPJJDLKBIG; // 0x20
+	::System::Collections::Generic::List_1<::MCMCOLAGFFI*>* CJIKEGBLECK; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JIGIBELLDAE__CTOR_OFFSET))(this);
+	}
+
+	::HHFJBIHLFKG* OIFOOHMPOKJ(::OGINGNBBIHJ* LFHJOJHLNCF, ::EEDKBBELBEL* FEDKEGKPIPC, ::DLDPEBOMLKJ* BENPLKKMLGC)
+	{
+		return ((::HHFJBIHLFKG*(*)(::PVOID, ::OGINGNBBIHJ*, ::EEDKBBELBEL*, ::DLDPEBOMLKJ*))((::PBYTE)hIl2Cpp + JIGIBELLDAE_OIFOOHMPOKJ_OFFSET))(this, LFHJOJHLNCF, FEDKEGKPIPC, BENPLKKMLGC);
+	}
+
+	::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + JIGIBELLDAE_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+	}
+
+	::System::Void EKOKEINNKMF(::System::Action_1<::System::Object*>* FBOBPCBMJCP)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Action_1<::System::Object*>*))((::PBYTE)hIl2Cpp + JIGIBELLDAE_EKOKEINNKMF_OFFSET))(this, FBOBPCBMJCP);
+	}
+
+	::LLJPPKIGDCN* DFKGBHLNJNB()
+	{
+		return ((::LLJPPKIGDCN*(*)(::PVOID))((::PBYTE)hIl2Cpp + JIGIBELLDAE_DFKGBHLNJNB_OFFSET))(this);
+	}
+
+	::System::Int32 IHNGLGGEJPP()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + JIGIBELLDAE_IHNGLGGEJPP_OFFSET))(this);
+	}
+
+	::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + JIGIBELLDAE_FROMFLX_OFFSET))(this, HJONGEBNAHE);
+	}
+
+	::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + JIGIBELLDAE_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
+	}
+
+	::HHFJBIHLFKG* PFPIAAPBPFL(::OGINGNBBIHJ* JHCNJMPAMGC, ::EEDKBBELBEL* HKHKMBJKEBI, ::DLDPEBOMLKJ* JCDFFNBNOJL)
+	{
+		return ((::HHFJBIHLFKG*(*)(::PVOID, ::OGINGNBBIHJ*, ::EEDKBBELBEL*, ::DLDPEBOMLKJ*))((::PBYTE)hIl2Cpp + JIGIBELLDAE_PFPIAAPBPFL_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
+	}
+
+	::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + JIGIBELLDAE_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
+	}
+
+	static ::JIGIBELLDAE* PLOOHEBPPKH(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
+	{
+		return ((::JIGIBELLDAE*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + JIGIBELLDAE_PLOOHEBPPKH_OFFSET))(EIPIDIJDGME, GNAOALKJCNK);
+	}
+
+	static ::JIGIBELLDAE* IDJNBBKJLLG(::FlexBuffers::FlxValue HJONGEBNAHE)
+	{
+		return ((::JIGIBELLDAE*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + JIGIBELLDAE_IDJNBBKJLLG_OFFSET))(HJONGEBNAHE);
+	}
+};

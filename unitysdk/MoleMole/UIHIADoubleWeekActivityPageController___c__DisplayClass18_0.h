@@ -6,17 +6,17 @@
 namespace MoleMole { class UIHIADoubleWeekActivityPageController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPAGECONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18386500)
+#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPAGECONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF938B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHIADoubleWeekActivityPageController___c__DisplayClass18_0_TypeDefinitionIndex = 55979;
+	inline static constexpr unsigned int UIHIADoubleWeekActivityPageController___c__DisplayClass18_0_TypeDefinitionIndex = 44645;
 
 	class UIHIADoubleWeekActivityPageController___c__DisplayClass18_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIHIADoubleWeekActivityPageController* __4__this; // 0x10
-		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::System::Int32>>* convertToBingoList; // 0x18
+		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::System::Int32>>* convertToBingoList; // 0x10
+		::MoleMole::UIHIADoubleWeekActivityPageController* __4__this; // 0x18
 		::System::Boolean isPlayedFinalBingoShow; // 0x20
 
 		::System::Void _ctor()

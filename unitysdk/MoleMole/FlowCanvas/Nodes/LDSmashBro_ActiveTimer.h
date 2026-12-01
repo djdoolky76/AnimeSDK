@@ -7,19 +7,19 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSMASHBRO_ACTIVETIMER_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x10413FD0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSMASHBRO_ACTIVETIMER__CTOR_OFFSET UNITYSDK_OFFSET(0x104140C0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSMASHBRO_ACTIVETIMER__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x10414100)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSMASHBRO_ACTIVETIMER_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x11851010)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSMASHBRO_ACTIVETIMER__CTOR_OFFSET UNITYSDK_OFFSET(0x11851100)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSMASHBRO_ACTIVETIMER__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x11851140)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSmashBro_ActiveTimer_TypeDefinitionIndex = 85445;
+	inline static constexpr unsigned int LDSmashBro_ActiveTimer_TypeDefinitionIndex = 77879;
 
 	class LDSmashBro_ActiveTimer : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::String*>* _timerKey; // 0xA8
-		::FlowCanvas::FlowOutput* _output; // 0xB0
+		::FlowCanvas::FlowOutput* _output; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::String*>* _timerKey; // 0xB0
 
 		::System::Void _ctor()
 		{

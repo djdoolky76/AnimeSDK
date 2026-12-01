@@ -1,10 +1,16 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/AKRESULT.h"
+#include "unitysdk/Audio_PINVOKE_AkPckQueryScope.h"
+#include "unitysdk/Audio_PINVOKE_AkPckQueryStatus.h"
 #include "unitysdk/Audio_PINVOKE_ScePadControllerBusType.h"
 #include "unitysdk/Audio_PINVOKE_ScePadControllerType.h"
 #include "unitysdk/Audio_PINVOKE_ScePadVibrationMode.h"
 #include "unitysdk/System/Object.h"
+#include "unitysdk/Audio_PINVOKE_FlydigiDeviceInterfaceData.h"
+#include "unitysdk/Audio_PINVOKE_FlydigiGripQueryResult.h"
+#include "unitysdk/Audio_PINVOKE_FlydigiHidAttributes.h"
+#include "unitysdk/Audio_PINVOKE_FlydigiHidCaps.h"
 #include "unitysdk/Audio_PINVOKE_GlobalStats.h"
 #include "unitysdk/Audio_PINVOKE_ScePadColor.h"
 #include "unitysdk/Audio_PINVOKE_ScePadContainerIdInfo.h"
@@ -12,44 +18,76 @@
 #include "unitysdk/Audio_PINVOKE_ScePadJackState.h"
 #include "unitysdk/Audio_PINVOKE_ScePadVibrationParam.h"
 #include "unitysdk/Audio_PINVOKE_ScePadVolumeGain.h"
+#include "unitysdk/System/Guid.h"
 
+namespace Microsoft::Win32::SafeHandles { class SafeFileHandle; }
 namespace System { class String; }
+namespace System::Text { class UTF8Encoding; }
 
-#define AUDIO_PINVOKE_AKMETER_POLLKWEIGHTEDPOWER_OFFSET UNITYSDK_OFFSET(0x12D12B80)
-#define AUDIO_PINVOKE_AKMETER_POLLPEAKPERCHANNEL_OFFSET UNITYSDK_OFFSET(0x12D12A70)
-#define AUDIO_PINVOKE_AKMETER_POLLPEAK_OFFSET UNITYSDK_OFFSET(0x12D129F0)
-#define AUDIO_PINVOKE_AKMETER_POLLRMS_OFFSET UNITYSDK_OFFSET(0x12D12B00)
-#define AUDIO_PINVOKE_AKMETER_REGISTER_OFFSET UNITYSDK_OFFSET(0x12D128F0)
-#define AUDIO_PINVOKE_AKMETER_RESET_OFFSET UNITYSDK_OFFSET(0x12D12C00)
-#define AUDIO_PINVOKE_AKMETER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x12D12970)
-#define AUDIO_PINVOKE_GETGLOBALSTATS_OFFSET UNITYSDK_OFFSET(0x12D12870)
-#define AUDIO_PINVOKE_GETMODULEHANDLE_OFFSET UNITYSDK_OFFSET(0x12D12D10)
-#define AUDIO_PINVOKE_GETPADERROR_OFFSET UNITYSDK_OFFSET(0x12D139E0)
-#define AUDIO_PINVOKE_NAP_GETAUDIOBUFFER_OFFSET UNITYSDK_OFFSET(0x12D12C80)
-#define AUDIO_PINVOKE_SCEPADCLOSE_OFFSET UNITYSDK_OFFSET(0x12D13110)
-#define AUDIO_PINVOKE_SCEPADGETCONTAINERIDINFORMATION_OFFSET UNITYSDK_OFFSET(0x12D13540)
-#define AUDIO_PINVOKE_SCEPADGETCONTROLLERBUSTYPE_OFFSET UNITYSDK_OFFSET(0x12D13860)
-#define AUDIO_PINVOKE_SCEPADGETCONTROLLERTYPE_OFFSET UNITYSDK_OFFSET(0x12D134C0)
-#define AUDIO_PINVOKE_SCEPADGETHANDLE_OFFSET UNITYSDK_OFFSET(0x12D13080)
-#define AUDIO_PINVOKE_SCEPADGETJACKSTATE_OFFSET UNITYSDK_OFFSET(0x12D13290)
-#define AUDIO_PINVOKE_SCEPADINIT3_OFFSET UNITYSDK_OFFSET(0x12D12E60)
-#define AUDIO_PINVOKE_SCEPADINIT_OFFSET UNITYSDK_OFFSET(0x12D12DE0)
-#define AUDIO_PINVOKE_SCEPADISCONTROLLERUPDATEREQUIRED_OFFSET UNITYSDK_OFFSET(0x12D137E0)
-#define AUDIO_PINVOKE_SCEPADOPEN_OFFSET UNITYSDK_OFFSET(0x12D12FF0)
-#define AUDIO_PINVOKE_SCEPADRESETLIGHTBAR_OFFSET UNITYSDK_OFFSET(0x12D13440)
-#define AUDIO_PINVOKE_SCEPADSETAUDIOOUTPATH_OFFSET UNITYSDK_OFFSET(0x12D13190)
-#define AUDIO_PINVOKE_SCEPADSETLIGHTBAR_OFFSET UNITYSDK_OFFSET(0x12D133C0)
-#define AUDIO_PINVOKE_SCEPADSETVIBRATIONMODE_OFFSET UNITYSDK_OFFSET(0x12D13960)
-#define AUDIO_PINVOKE_SCEPADSETVIBRATION_OFFSET UNITYSDK_OFFSET(0x12D138E0)
-#define AUDIO_PINVOKE_SCEPADSETVOLUMEGAIN_OFFSET UNITYSDK_OFFSET(0x12D13210)
-#define AUDIO_PINVOKE_SCEPADTERMINATE_OFFSET UNITYSDK_OFFSET(0x12D12F70)
-#define AUDIO_PINVOKE__CTOR_OFFSET UNITYSDK_OFFSET(0x12D13AE0)
+#define AUDIO_PINVOKE_AKMETER_POLLKWEIGHTEDPOWER_OFFSET UNITYSDK_OFFSET(0x17DB63D0)
+#define AUDIO_PINVOKE_AKMETER_POLLPEAKPERCHANNEL_OFFSET UNITYSDK_OFFSET(0x17DB62C0)
+#define AUDIO_PINVOKE_AKMETER_POLLPEAK_OFFSET UNITYSDK_OFFSET(0x17DB6240)
+#define AUDIO_PINVOKE_AKMETER_POLLRMS_OFFSET UNITYSDK_OFFSET(0x17DB6350)
+#define AUDIO_PINVOKE_AKMETER_REGISTER_OFFSET UNITYSDK_OFFSET(0x17DB6140)
+#define AUDIO_PINVOKE_AKMETER_RESET_OFFSET UNITYSDK_OFFSET(0x17DB6450)
+#define AUDIO_PINVOKE_AKMETER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x17DB61C0)
+#define AUDIO_PINVOKE_AKPCK_GETEXTERNALQUERYAPIVERSIONNATIVE_OFFSET UNITYSDK_OFFSET(0x17DB64D0)
+#define AUDIO_PINVOKE_AKPCK_GETEXTERNALQUERYAPIVERSION_OFFSET UNITYSDK_OFFSET(0x17DB6610)
+#define AUDIO_PINVOKE_AKPCK_QUERYEXTERNALV1NATIVE_OFFSET UNITYSDK_OFFSET(0x17DB6550)
+#define AUDIO_PINVOKE_AKPCK_QUERYEXTERNALV1_1_OFFSET UNITYSDK_OFFSET(0x17DB6950)
+#define AUDIO_PINVOKE_AKPCK_QUERYEXTERNALV1_OFFSET UNITYSDK_OFFSET(0x17DB6700)
+#define AUDIO_PINVOKE_CREATEFILEW_OFFSET UNITYSDK_OFFSET(0x17DB6F60)
+#define AUDIO_PINVOKE_FINDSINGLEFLYDIGIVENDORPATH_OFFSET UNITYSDK_OFFSET(0x17DB8650)
+#define AUDIO_PINVOKE_FREELIBRARY_OFFSET UNITYSDK_OFFSET(0x17DB7570)
+#define AUDIO_PINVOKE_GETGLOBALSTATS_OFFSET UNITYSDK_OFFSET(0x17DB60C0)
+#define AUDIO_PINVOKE_GETMODULEHANDLEEXW_OFFSET UNITYSDK_OFFSET(0x17DB73F0)
+#define AUDIO_PINVOKE_GETMODULEHANDLE_OFFSET UNITYSDK_OFFSET(0x17DBA6B0)
+#define AUDIO_PINVOKE_GETPADERROR_OFFSET UNITYSDK_OFFSET(0x17DBB380)
+#define AUDIO_PINVOKE_GETPROCADDRESS_OFFSET UNITYSDK_OFFSET(0x17DB74D0)
+#define AUDIO_PINVOKE_HIDD_FREEPREPARSEDDATA_OFFSET UNITYSDK_OFFSET(0x17DB7270)
+#define AUDIO_PINVOKE_HIDD_GETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x17DB70D0)
+#define AUDIO_PINVOKE_HIDD_GETHIDGUID_OFFSET UNITYSDK_OFFSET(0x17DB6BA0)
+#define AUDIO_PINVOKE_HIDD_GETPREPARSEDDATA_OFFSET UNITYSDK_OFFSET(0x17DB71A0)
+#define AUDIO_PINVOKE_HIDP_GETCAPS_OFFSET UNITYSDK_OFFSET(0x17DB72F0)
+#define AUDIO_PINVOKE_NAP_GETAUDIOBUFFER_OFFSET UNITYSDK_OFFSET(0x17DBA620)
+#define AUDIO_PINVOKE_QUERYSINGLEFLYDIGIGRIP_OFFSET UNITYSDK_OFFSET(0x17DB75F0)
+#define AUDIO_PINVOKE_SCEPADCLOSE_OFFSET UNITYSDK_OFFSET(0x17DBAAB0)
+#define AUDIO_PINVOKE_SCEPADGETCONTAINERIDINFORMATION_OFFSET UNITYSDK_OFFSET(0x17DBAEE0)
+#define AUDIO_PINVOKE_SCEPADGETCONTROLLERBUSTYPE_OFFSET UNITYSDK_OFFSET(0x17DBB200)
+#define AUDIO_PINVOKE_SCEPADGETCONTROLLERTYPE_OFFSET UNITYSDK_OFFSET(0x17DBAE60)
+#define AUDIO_PINVOKE_SCEPADGETHANDLE_OFFSET UNITYSDK_OFFSET(0x17DBAA20)
+#define AUDIO_PINVOKE_SCEPADGETJACKSTATE_OFFSET UNITYSDK_OFFSET(0x17DBAC30)
+#define AUDIO_PINVOKE_SCEPADINIT3_OFFSET UNITYSDK_OFFSET(0x17DBA800)
+#define AUDIO_PINVOKE_SCEPADINIT_OFFSET UNITYSDK_OFFSET(0x17DBA780)
+#define AUDIO_PINVOKE_SCEPADISCONTROLLERUPDATEREQUIRED_OFFSET UNITYSDK_OFFSET(0x17DBB180)
+#define AUDIO_PINVOKE_SCEPADOPEN_OFFSET UNITYSDK_OFFSET(0x17DBA990)
+#define AUDIO_PINVOKE_SCEPADRESETLIGHTBAR_OFFSET UNITYSDK_OFFSET(0x17DBADE0)
+#define AUDIO_PINVOKE_SCEPADSETAUDIOOUTPATH_OFFSET UNITYSDK_OFFSET(0x17DBAB30)
+#define AUDIO_PINVOKE_SCEPADSETLIGHTBAR_OFFSET UNITYSDK_OFFSET(0x17DBAD60)
+#define AUDIO_PINVOKE_SCEPADSETVIBRATIONMODE_OFFSET UNITYSDK_OFFSET(0x17DBB300)
+#define AUDIO_PINVOKE_SCEPADSETVIBRATION_OFFSET UNITYSDK_OFFSET(0x17DBB280)
+#define AUDIO_PINVOKE_SCEPADSETVOLUMEGAIN_OFFSET UNITYSDK_OFFSET(0x17DBABB0)
+#define AUDIO_PINVOKE_SCEPADTERMINATE_OFFSET UNITYSDK_OFFSET(0x17DBA910)
+#define AUDIO_PINVOKE_SETUPDIDESTROYDEVICEINFOLIST_OFFSET UNITYSDK_OFFSET(0x17DB6EE0)
+#define AUDIO_PINVOKE_SETUPDIENUMDEVICEINTERFACES_OFFSET UNITYSDK_OFFSET(0x17DB6CF0)
+#define AUDIO_PINVOKE_SETUPDIGETCLASSDEVSW_OFFSET UNITYSDK_OFFSET(0x17DB6C20)
+#define AUDIO_PINVOKE_SETUPDIGETDEVICEINTERFACEDETAILW_OFFSET UNITYSDK_OFFSET(0x17DB6DE0)
+#define AUDIO_PINVOKE__CCTOR_OFFSET UNITYSDK_OFFSET(0x17DBB490)
+#define AUDIO_PINVOKE__CTOR_OFFSET UNITYSDK_OFFSET(0x17DBB480)
 
-inline static constexpr unsigned int Audio_PINVOKE_TypeDefinitionIndex = 38664;
+inline static constexpr unsigned int Audio_PINVOKE_TypeDefinitionIndex = 96990;
 
 class Audio_PINVOKE : public ::System::Object
 {
 public:
+	static ::System::Object** StaticGet_FlydigiQueryLock()
+	{
+		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(Audio_PINVOKE_TypeDefinitionIndex)->GetStaticField(0x4ED00);
+	}
+	static ::System::Text::UTF8Encoding** StaticGet_AkPckStrictUtf8()
+	{
+		return (::System::Text::UTF8Encoding**)Il2CppClass::FromTypeDefinitionIndex(Audio_PINVOKE_TypeDefinitionIndex)->GetStaticField(0x4ED08);
+	}
 	// static const ::System::String* AkSoundEngineDll_Path; // 0x0
 	// static const ::System::Int32 AkMeter_MaxChannels = 0xC; // 0x0
 	// static const ::System::Int32 AkMeter_MaxSlots = 0x10; // 0x0
@@ -57,6 +95,11 @@ public:
 	::System::Void _ctor()
 	{
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + AUDIO_PINVOKE__CCTOR_OFFSET))();
 	}
 
 	static ::System::Void GetGlobalStats(::Audio_PINVOKE_GlobalStats& out_status)
@@ -97,6 +140,106 @@ public:
 	static ::System::Void AkMeter_Reset()
 	{
 		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_AKMETER_RESET_OFFSET))();
+	}
+
+	static ::System::UInt32 AkPck_GetExternalQueryApiVersionNative()
+	{
+		return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_AKPCK_GETEXTERNALQUERYAPIVERSIONNATIVE_OFFSET))();
+	}
+
+	static ::Audio_PINVOKE_AkPckQueryStatus AkPck_QueryExternalV1Native(::Il2CppArray<::System::Byte>* externalPathUtf8, ::System::UInt32 externalPathByteCount, ::Audio_PINVOKE_AkPckQueryScope scope, ::System::UInt32 packageId, ::System::UInt32& outResolvedPackageId, ::System::UInt64& outExternalFileId)
+	{
+		return ((::Audio_PINVOKE_AkPckQueryStatus(*)(::Il2CppArray<::System::Byte>*, ::System::UInt32, ::Audio_PINVOKE_AkPckQueryScope, ::System::UInt32, ::System::UInt32&, ::System::UInt64&))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_AKPCK_QUERYEXTERNALV1NATIVE_OFFSET))(externalPathUtf8, externalPathByteCount, scope, packageId, outResolvedPackageId, outExternalFileId);
+	}
+
+	static ::System::UInt32 AkPck_GetExternalQueryApiVersion()
+	{
+		return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_AKPCK_GETEXTERNALQUERYAPIVERSION_OFFSET))();
+	}
+
+	static ::Audio_PINVOKE_AkPckQueryStatus AkPck_QueryExternalV1(::Il2CppArray<::System::Byte>* externalPathUtf8, ::System::UInt32 externalPathByteCount, ::Audio_PINVOKE_AkPckQueryScope scope, ::System::UInt32 packageId, ::System::UInt32& outResolvedPackageId, ::System::UInt64& outExternalFileId)
+	{
+		return ((::Audio_PINVOKE_AkPckQueryStatus(*)(::Il2CppArray<::System::Byte>*, ::System::UInt32, ::Audio_PINVOKE_AkPckQueryScope, ::System::UInt32, ::System::UInt32&, ::System::UInt64&))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_AKPCK_QUERYEXTERNALV1_OFFSET))(externalPathUtf8, externalPathByteCount, scope, packageId, outResolvedPackageId, outExternalFileId);
+	}
+
+	static ::Audio_PINVOKE_AkPckQueryStatus AkPck_QueryExternalV1_1(::System::String* externalPath, ::Audio_PINVOKE_AkPckQueryScope scope, ::System::UInt32 packageId, ::System::UInt32& outResolvedPackageId, ::System::UInt64& outExternalFileId)
+	{
+		return ((::Audio_PINVOKE_AkPckQueryStatus(*)(::System::String*, ::Audio_PINVOKE_AkPckQueryScope, ::System::UInt32, ::System::UInt32&, ::System::UInt64&))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_AKPCK_QUERYEXTERNALV1_1_OFFSET))(externalPath, scope, packageId, outResolvedPackageId, outExternalFileId);
+	}
+
+	static ::System::Void HidD_GetHidGuid(::System::Guid& guid)
+	{
+		return ((::System::Void(*)(::System::Guid&))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_HIDD_GETHIDGUID_OFFSET))(guid);
+	}
+
+	static ::System::IntPtr SetupDiGetClassDevsW(::System::Guid& guid, ::System::IntPtr enumerator, ::System::IntPtr parent, ::System::UInt32 flags)
+	{
+		return ((::System::IntPtr(*)(::System::Guid&, ::System::IntPtr, ::System::IntPtr, ::System::UInt32))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_SETUPDIGETCLASSDEVSW_OFFSET))(guid, enumerator, parent, flags);
+	}
+
+	static ::System::Boolean SetupDiEnumDeviceInterfaces(::System::IntPtr set, ::System::IntPtr device, ::System::Guid& guid, ::System::UInt32 index, ::Audio_PINVOKE_FlydigiDeviceInterfaceData& data)
+	{
+		return ((::System::Boolean(*)(::System::IntPtr, ::System::IntPtr, ::System::Guid&, ::System::UInt32, ::Audio_PINVOKE_FlydigiDeviceInterfaceData&))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_SETUPDIENUMDEVICEINTERFACES_OFFSET))(set, device, guid, index, data);
+	}
+
+	static ::System::Boolean SetupDiGetDeviceInterfaceDetailW(::System::IntPtr set, ::Audio_PINVOKE_FlydigiDeviceInterfaceData& data, ::System::IntPtr detail, ::System::UInt32 size, ::System::UInt32& requiredSize, ::System::IntPtr device)
+	{
+		return ((::System::Boolean(*)(::System::IntPtr, ::Audio_PINVOKE_FlydigiDeviceInterfaceData&, ::System::IntPtr, ::System::UInt32, ::System::UInt32&, ::System::IntPtr))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_SETUPDIGETDEVICEINTERFACEDETAILW_OFFSET))(set, data, detail, size, requiredSize, device);
+	}
+
+	static ::System::Boolean SetupDiDestroyDeviceInfoList(::System::IntPtr set)
+	{
+		return ((::System::Boolean(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_SETUPDIDESTROYDEVICEINFOLIST_OFFSET))(set);
+	}
+
+	static ::Microsoft::Win32::SafeHandles::SafeFileHandle* CreateFileW(::System::String* path, ::System::UInt32 access, ::System::UInt32 share, ::System::IntPtr security, ::System::UInt32 creation, ::System::UInt32 flags, ::System::IntPtr template_)
+	{
+		return ((::Microsoft::Win32::SafeHandles::SafeFileHandle*(*)(::System::String*, ::System::UInt32, ::System::UInt32, ::System::IntPtr, ::System::UInt32, ::System::UInt32, ::System::IntPtr))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_CREATEFILEW_OFFSET))(path, access, share, security, creation, flags, template_);
+	}
+
+	static ::System::Boolean HidD_GetAttributes(::Microsoft::Win32::SafeHandles::SafeFileHandle* handle, ::Audio_PINVOKE_FlydigiHidAttributes& attributes)
+	{
+		return ((::System::Boolean(*)(::Microsoft::Win32::SafeHandles::SafeFileHandle*, ::Audio_PINVOKE_FlydigiHidAttributes&))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_HIDD_GETATTRIBUTES_OFFSET))(handle, attributes);
+	}
+
+	static ::System::Boolean HidD_GetPreparsedData(::Microsoft::Win32::SafeHandles::SafeFileHandle* handle, ::System::IntPtr& data)
+	{
+		return ((::System::Boolean(*)(::Microsoft::Win32::SafeHandles::SafeFileHandle*, ::System::IntPtr&))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_HIDD_GETPREPARSEDDATA_OFFSET))(handle, data);
+	}
+
+	static ::System::Boolean HidD_FreePreparsedData(::System::IntPtr data)
+	{
+		return ((::System::Boolean(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_HIDD_FREEPREPARSEDDATA_OFFSET))(data);
+	}
+
+	static ::System::Int32 HidP_GetCaps(::System::IntPtr data, ::Audio_PINVOKE_FlydigiHidCaps& caps)
+	{
+		return ((::System::Int32(*)(::System::IntPtr, ::Audio_PINVOKE_FlydigiHidCaps&))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_HIDP_GETCAPS_OFFSET))(data, caps);
+	}
+
+	static ::System::Boolean GetModuleHandleExW(::System::UInt32 flags, ::System::String* name, ::System::IntPtr& module)
+	{
+		return ((::System::Boolean(*)(::System::UInt32, ::System::String*, ::System::IntPtr&))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_GETMODULEHANDLEEXW_OFFSET))(flags, name, module);
+	}
+
+	static ::System::IntPtr GetProcAddress(::System::IntPtr module, ::System::String* name)
+	{
+		return ((::System::IntPtr(*)(::System::IntPtr, ::System::String*))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_GETPROCADDRESS_OFFSET))(module, name);
+	}
+
+	static ::System::Boolean FreeLibrary(::System::IntPtr module)
+	{
+		return ((::System::Boolean(*)(::System::IntPtr))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_FREELIBRARY_OFFSET))(module);
+	}
+
+	static ::Audio_PINVOKE_FlydigiGripQueryResult QuerySingleFlydigiGrip(::System::String* cachedPath, ::System::Int32 cachedSupported)
+	{
+		return ((::Audio_PINVOKE_FlydigiGripQueryResult(*)(::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_QUERYSINGLEFLYDIGIGRIP_OFFSET))(cachedPath, cachedSupported);
+	}
+
+	static ::System::String* FindSingleFlydigiVendorPath()
+	{
+		return ((::System::String*(*)())((::PBYTE)hIl2Cpp + AUDIO_PINVOKE_FINDSINGLEFLYDIGIVENDORPATH_OFFSET))();
 	}
 
 	static ::System::Void NAP_GetAudioBuffer(::Il2CppArray<::System::Single>* out_fSamplesData, ::System::UInt32 in_uStartIndex, ::System::UInt32 in_uSize)

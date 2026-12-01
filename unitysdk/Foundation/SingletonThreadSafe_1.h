@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SingletonThreadSafe_1_TypeDefinitionIndex = 7857;
+	inline static constexpr unsigned int SingletonThreadSafe_1_TypeDefinitionIndex = 8567;
 
 	template <typename T>
 	class SingletonThreadSafe_1 : public ::System::Object

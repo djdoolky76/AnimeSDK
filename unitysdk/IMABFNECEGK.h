@@ -1,0 +1,88 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BAHHAALPBIE.h"
+#include "unitysdk/BOJAPGEJOHM.h"
+#include "unitysdk/JNHPOBLCAMA.h"
+#include "unitysdk/System/Object.h"
+
+class MFMJJPPCBLI;
+
+#define IMABFNECEGK_BEOIBHELIGK_OFFSET UNITYSDK_OFFSET(0x17C2E0B0)
+#define IMABFNECEGK_DJOBENINBLG_OFFSET UNITYSDK_OFFSET(0x17C2DFB0)
+#define IMABFNECEGK_HEJHAGHBFNO_OFFSET UNITYSDK_OFFSET(0x17C2E1F0)
+#define IMABFNECEGK_IDFJHMFMOKD_OFFSET UNITYSDK_OFFSET(0x17C2E350)
+#define IMABFNECEGK_JAGILJGKNIP_OFFSET UNITYSDK_OFFSET(0x17C2E610)
+#define IMABFNECEGK_LHFANFEPJHL_OFFSET UNITYSDK_OFFSET(0x17C2E0A0)
+#define IMABFNECEGK_NEJAPCOBKPO_OFFSET UNITYSDK_OFFSET(0x17C2E760)
+#define IMABFNECEGK_NNFAOLLKLBH_OFFSET UNITYSDK_OFFSET(0x17C2E200)
+#define IMABFNECEGK_NOCDNEHLJOP_OFFSET UNITYSDK_OFFSET(0x17C2E4B0)
+#define IMABFNECEGK__CTOR_OFFSET UNITYSDK_OFFSET(0x17C2DFA0)
+
+inline static constexpr unsigned int IMABFNECEGK_TypeDefinitionIndex = 15397;
+
+class IMABFNECEGK : public ::System::Object
+{
+public:
+	::MFMJJPPCBLI* GBBGOOHABJA; // 0x10
+	::JNHPOBLCAMA PCKGGOHFLAO; // 0x18
+	::BOJAPGEJOHM LEJNCBDPMGO; // 0x28
+	::System::Int32 GLDOLOCDGIB; // 0x2C
+	::System::Single IHEIOCBBNNE; // 0x30
+	::BAHHAALPBIE LFMGGDLOOHO; // 0x34
+	::System::Int32 HLKMEFENEPO; // 0x38
+	::System::Byte FAENICJPIJI; // 0x3C
+	::System::Byte IBBLKMJBGBE; // 0x3D
+	::System::Boolean _NHGDANABGNJ_k__BackingField; // 0x3E
+	::System::Byte _padding0[0x1];
+	::System::Single JEPBPFFHPMM; // 0x40
+
+	::System::Void _ctor(::JNHPOBLCAMA PHHDCIKMJBO, ::MFMJJPPCBLI* HCKFGMGHFLF)
+	{
+		return ((::System::Void(*)(::PVOID, ::JNHPOBLCAMA, ::MFMJJPPCBLI*))((::PBYTE)hIl2Cpp + IMABFNECEGK__CTOR_OFFSET))(this, PHHDCIKMJBO, HCKFGMGHFLF);
+	}
+
+	::System::Void DJOBENINBLG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IMABFNECEGK_DJOBENINBLG_OFFSET))(this);
+	}
+
+	::System::Boolean LHFANFEPJHL()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + IMABFNECEGK_LHFANFEPJHL_OFFSET))(this);
+	}
+
+	::System::Int32 BEOIBHELIGK()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + IMABFNECEGK_BEOIBHELIGK_OFFSET))(this);
+	}
+
+	::System::Void HEJHAGHBFNO(::System::Boolean HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + IMABFNECEGK_HEJHAGHBFNO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::BAHHAALPBIE NNFAOLLKLBH()
+	{
+		return ((::BAHHAALPBIE(*)(::PVOID))((::PBYTE)hIl2Cpp + IMABFNECEGK_NNFAOLLKLBH_OFFSET))(this);
+	}
+
+	::System::Single IDFJHMFMOKD()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + IMABFNECEGK_IDFJHMFMOKD_OFFSET))(this);
+	}
+
+	::System::Single NOCDNEHLJOP()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + IMABFNECEGK_NOCDNEHLJOP_OFFSET))(this);
+	}
+
+	::BOJAPGEJOHM JAGILJGKNIP()
+	{
+		return ((::BOJAPGEJOHM(*)(::PVOID))((::PBYTE)hIl2Cpp + IMABFNECEGK_JAGILJGKNIP_OFFSET))(this);
+	}
+
+	::System::Int32 NEJAPCOBKPO()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + IMABFNECEGK_NEJAPCOBKPO_OFFSET))(this);
+	}
+};

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_MHYSECURITY_DECRYPTBUFFER_OFFSET UNITYSDK_OFFSET(0x20073250)
+#define UNITYENGINE_MHYSECURITY_DECRYPTBUFFER_OFFSET UNITYSDK_OFFSET(0x217F04E0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MhySecurity_TypeDefinitionIndex = 37960;
+	inline static constexpr unsigned int MhySecurity_TypeDefinitionIndex = 38879;
 
 	class MhySecurity : public ::System::Object
 	{

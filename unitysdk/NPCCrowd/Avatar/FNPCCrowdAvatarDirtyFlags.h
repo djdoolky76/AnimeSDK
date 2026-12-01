@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int FNPCCrowdAvatarDirtyFlags_TypeDefinitionIndex = 64103;
+	inline static constexpr unsigned int FNPCCrowdAvatarDirtyFlags_TypeDefinitionIndex = 40126;
 
 	enum class FNPCCrowdAvatarDirtyFlags : ::System::Int32
 	{

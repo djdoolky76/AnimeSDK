@@ -5,12 +5,12 @@
 
 class NapGradient;
 
-#define MOLEMOLE_CONFIG_SCREENEFFECTCOLOR_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1642AF50)
-#define MOLEMOLE_CONFIG_SCREENEFFECTCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1642B010)
+#define MOLEMOLE_CONFIG_SCREENEFFECTCOLOR_GETVALUE_OFFSET UNITYSDK_OFFSET(0x17614C30)
+#define MOLEMOLE_CONFIG_SCREENEFFECTCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x17614CF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ScreenEffectColor_TypeDefinitionIndex = 51838;
+	inline static constexpr unsigned int ScreenEffectColor_TypeDefinitionIndex = 47168;
 
 	class ScreenEffectColor : public ::System::Object
 	{

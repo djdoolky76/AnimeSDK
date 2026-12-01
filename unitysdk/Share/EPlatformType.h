@@ -3,27 +3,27 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EPlatformType_TypeDefinitionIndex = 17747;
+	inline static constexpr unsigned int EPlatformType_TypeDefinitionIndex = 12947;
 
 	enum class EPlatformType : ::System::Int32
 	{
-		Sony = 6,
-		Android = 2,
-		Xbox = 26,
-		WEB = 4,
-		EnumCount = 31,
-		Unknown = 0,
-		PS5 = 11,
-		Xbox_HELD = 30,
-		PC = 3,
+		CloudMacOS = 13,
 		WAP = 5,
+		Unknown = 0,
+		PC = 3,
+		CloudIOS = 10,
 		Xbox_PC = 29,
 		IOS = 1,
-		CloudMacOS = 13,
-		Nintendo = 7,
-		CloudAndroid = 8,
+		Android = 2,
+		WEB = 4,
+		Xbox_HELD = 30,
 		CloudPC = 9,
+		Sony = 6,
+		PS5 = 11,
+		EnumCount = 31,
+		Xbox = 26,
+		Nintendo = 7,
 		MacOS = 12,
-		CloudIOS = 10,
+		CloudAndroid = 8,
 	};
 }

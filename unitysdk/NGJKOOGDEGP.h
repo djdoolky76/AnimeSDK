@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HMFKLNIKKFM.h"
+
+class EBCLJGKEICM;
+class FBHGBBPGIDE;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+
+#define NGJKOOGDEGP_DHBMIDNOGKN_OFFSET UNITYSDK_OFFSET(0x14EB1F10)
+#define NGJKOOGDEGP_EDJMJLILIKG_OFFSET UNITYSDK_OFFSET(0x14EB1F20)
+#define NGJKOOGDEGP_JKMJGELDGDE_OFFSET UNITYSDK_OFFSET(0x14EB1F00)
+#define NGJKOOGDEGP_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x14EB1C80)
+#define NGJKOOGDEGP_PBHNDPLMOKE_OFFSET UNITYSDK_OFFSET(0x14EB1D20)
+#define NGJKOOGDEGP_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x14EB1AF0)
+#define NGJKOOGDEGP_PLFFGKPPKJH_OFFSET UNITYSDK_OFFSET(0x14EB1EF0)
+#define NGJKOOGDEGP__CTOR_OFFSET UNITYSDK_OFFSET(0x14EB1E60)
+
+inline static constexpr unsigned int NGJKOOGDEGP_TypeDefinitionIndex = 96297;
+
+class NGJKOOGDEGP : public ::HMFKLNIKKFM
+{
+public:
+	::FBHGBBPGIDE* _LPNFJDDIADJ_k__BackingField; // 0x28
+	::EBCLJGKEICM* _KPJALDHJBOB_k__BackingField; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NGJKOOGDEGP__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + NGJKOOGDEGP_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::System::Void PLFFGKPPKJH(::EBCLJGKEICM* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EBCLJGKEICM*))((::PBYTE)hIl2Cpp + NGJKOOGDEGP_PLFFGKPPKJH_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void PBHNDPLMOKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NGJKOOGDEGP_PBHNDPLMOKE_OFFSET))(this);
+	}
+
+	::System::Void JKMJGELDGDE(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + NGJKOOGDEGP_JKMJGELDGDE_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::FBHGBBPGIDE* DHBMIDNOGKN()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + NGJKOOGDEGP_DHBMIDNOGKN_OFFSET))(this);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NGJKOOGDEGP_OOMHGIGLFKE_OFFSET))(this);
+	}
+
+	::EBCLJGKEICM* EDJMJLILIKG()
+	{
+		return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + NGJKOOGDEGP_EDJMJLILIKG_OFFSET))(this);
+	}
+};

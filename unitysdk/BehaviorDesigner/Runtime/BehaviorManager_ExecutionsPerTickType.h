@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int BehaviorManager_ExecutionsPerTickType_TypeDefinitionIndex = 33405;
+	inline static constexpr unsigned int BehaviorManager_ExecutionsPerTickType_TypeDefinitionIndex = 34313;
 
 	enum class BehaviorManager_ExecutionsPerTickType : ::System::Int32
 	{

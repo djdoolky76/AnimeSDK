@@ -1,0 +1,68 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MLKFJODKNAM.h"
+
+class EGIGINPJPDE;
+class HDEAOMLFJEA;
+namespace System { class String; }
+
+#define CMEPLAHHGIH_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x210D6950)
+#define CMEPLAHHGIH_DLGOKOMPEAO_OFFSET UNITYSDK_OFFSET(0x210D6990)
+#define CMEPLAHHGIH_JGIHONEPIEC_OFFSET UNITYSDK_OFFSET(0x210D6B70)
+#define CMEPLAHHGIH_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x210D6A50)
+#define CMEPLAHHGIH_MOKEFKECMFN_OFFSET UNITYSDK_OFFSET(0x210D6AB0)
+#define CMEPLAHHGIH_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x210D64A0)
+#define CMEPLAHHGIH_TOSTRING_OFFSET UNITYSDK_OFFSET(0x210D6550)
+#define CMEPLAHHGIH__CTOR_OFFSET UNITYSDK_OFFSET(0x210D6940)
+
+inline static constexpr unsigned int CMEPLAHHGIH_TypeDefinitionIndex = 29983;
+
+class CMEPLAHHGIH : public ::MLKFJODKNAM
+{
+public:
+	::EGIGINPJPDE* MLPEIDNHAKF; // 0x10
+	::System::Int32 ECJCMEENNLM; // 0x18
+	::System::Int32 MAIHFMOONFM; // 0x1C
+	::System::UInt32 FLOMHGJHHJJ; // 0x20
+	::System::UInt32 EIACNEEOOMD; // 0x24
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CMEPLAHHGIH__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OCBKAGJIFII()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CMEPLAHHGIH_OCBKAGJIFII_OFFSET))(this);
+	}
+
+	::System::String* ToString()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + CMEPLAHHGIH_TOSTRING_OFFSET))(this);
+	}
+
+	::System::String* BAFJFFOCDAC()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + CMEPLAHHGIH_BAFJFFOCDAC_OFFSET))(this);
+	}
+
+	::HDEAOMLFJEA* DLGOKOMPEAO()
+	{
+		return ((::HDEAOMLFJEA*(*)(::PVOID))((::PBYTE)hIl2Cpp + CMEPLAHHGIH_DLGOKOMPEAO_OFFSET))(this);
+	}
+
+	::System::Void KBMCCJFGBFI(::EGIGINPJPDE* BPCOEFHKJDL, ::System::Int32 HJCGMCBJIIM, ::System::Int32 LJJNCFEIFJC)
+	{
+		return ((::System::Void(*)(::PVOID, ::EGIGINPJPDE*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CMEPLAHHGIH_KBMCCJFGBFI_OFFSET))(this, BPCOEFHKJDL, HJCGMCBJIIM, LJJNCFEIFJC);
+	}
+
+	::HDEAOMLFJEA* MOKEFKECMFN()
+	{
+		return ((::HDEAOMLFJEA*(*)(::PVOID))((::PBYTE)hIl2Cpp + CMEPLAHHGIH_MOKEFKECMFN_OFFSET))(this);
+	}
+
+	::System::Void JGIHONEPIEC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CMEPLAHHGIH_JGIHONEPIEC_OFFSET))(this);
+	}
+};

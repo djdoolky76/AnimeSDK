@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CGRuntimeUnitLoadType_TypeDefinitionIndex = 53621;
+	inline static constexpr unsigned int CGRuntimeUnitLoadType_TypeDefinitionIndex = 73970;
 
 	enum class CGRuntimeUnitLoadType : ::System::Int32
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_EnvType_TypeDefinitionIndex = 35215;
+	inline static constexpr unsigned int MHYSDKC_EnvType_TypeDefinitionIndex = 36123;
 
 	class MHYSDKC_EnvType : public ::System::Object
 	{

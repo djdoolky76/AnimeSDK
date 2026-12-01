@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int LockFreeSPSCQueue_1_TypeDefinitionIndex = 38081;
+inline static constexpr unsigned int LockFreeSPSCQueue_1_TypeDefinitionIndex = 39001;
 
 template <typename T>
 class LockFreeSPSCQueue_1 : public ::System::Object

@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraSubModuleContainer_1_ItemBlendInfo_TypeDefinitionIndex = 36196;
+	inline static constexpr unsigned int CameraSubModuleContainer_1_ItemBlendInfo_TypeDefinitionIndex = 37113;
 
 	enum class CameraSubModuleContainer_1_ItemBlendInfo : ::System::Byte
 	{

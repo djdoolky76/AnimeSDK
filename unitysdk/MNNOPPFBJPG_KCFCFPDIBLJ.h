@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NCDBOLPGMJP.h"
+
+class FBHGBBPGIDE;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+namespace UnityEngine::UI::Extension { class UILocalizationText; }
+
+#define MNNOPPFBJPG_KCFCFPDIBLJ_HCHMCEKBHAJ_OFFSET UNITYSDK_OFFSET(0x16BBDED0)
+#define MNNOPPFBJPG_KCFCFPDIBLJ_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x16BBDF00)
+#define MNNOPPFBJPG_KCFCFPDIBLJ_HOLFHHAHIKE_OFFSET UNITYSDK_OFFSET(0x16BBDEC0)
+#define MNNOPPFBJPG_KCFCFPDIBLJ_LKCAOAIGCEE_OFFSET UNITYSDK_OFFSET(0x16BBDEE0)
+#define MNNOPPFBJPG_KCFCFPDIBLJ_LPPFECDMLHM_OFFSET UNITYSDK_OFFSET(0x16BBDEF0)
+#define MNNOPPFBJPG_KCFCFPDIBLJ_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x16BBDDF0)
+#define MNNOPPFBJPG_KCFCFPDIBLJ_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x16BBDCA0)
+#define MNNOPPFBJPG_KCFCFPDIBLJ__CTOR_OFFSET UNITYSDK_OFFSET(0x16BBDEB0)
+
+inline static constexpr unsigned int MNNOPPFBJPG_KCFCFPDIBLJ_TypeDefinitionIndex = 85335;
+
+class MNNOPPFBJPG_KCFCFPDIBLJ : public ::NCDBOLPGMJP
+{
+public:
+	::FBHGBBPGIDE* _LFKNBPOCFDD_k__BackingField; // 0x18
+	::UnityEngine::UI::Extension::UILocalizationText* _FKGDDNCOMDN_k__BackingField; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNNOPPFBJPG_KCFCFPDIBLJ__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + MNNOPPFBJPG_KCFCFPDIBLJ_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::FBHGBBPGIDE* HOLFHHAHIKE()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + MNNOPPFBJPG_KCFCFPDIBLJ_HOLFHHAHIKE_OFFSET))(this);
+	}
+
+	::System::Void HCHMCEKBHAJ(::UnityEngine::UI::Extension::UILocalizationText* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::Extension::UILocalizationText*))((::PBYTE)hIl2Cpp + MNNOPPFBJPG_KCFCFPDIBLJ_HCHMCEKBHAJ_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::UnityEngine::UI::Extension::UILocalizationText* LKCAOAIGCEE()
+	{
+		return ((::UnityEngine::UI::Extension::UILocalizationText*(*)(::PVOID))((::PBYTE)hIl2Cpp + MNNOPPFBJPG_KCFCFPDIBLJ_LKCAOAIGCEE_OFFSET))(this);
+	}
+
+	::System::Void LPPFECDMLHM(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + MNNOPPFBJPG_KCFCFPDIBLJ_LPPFECDMLHM_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void HLFIANNEPJE(::LMFCMMCLHCM* JHCNJMPAMGC, ::MoleMole::UIControlCollection* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + MNNOPPFBJPG_KCFCFPDIBLJ_HLFIANNEPJE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNNOPPFBJPG_KCFCFPDIBLJ_OOMHGIGLFKE_OFFSET))(this);
+	}
+};

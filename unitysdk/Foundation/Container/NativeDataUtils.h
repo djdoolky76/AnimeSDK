@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_CONTAINER_NATIVEDATAUTILS_ENSURECACHELINELENGTH_OFFSET UNITYSDK_OFFSET(0x1FBA0B70)
+#define FOUNDATION_CONTAINER_NATIVEDATAUTILS_ENSURECACHELINELENGTH_OFFSET UNITYSDK_OFFSET(0x212F7060)
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeDataUtils_TypeDefinitionIndex = 8890;
+	inline static constexpr unsigned int NativeDataUtils_TypeDefinitionIndex = 8834;
 
 	class NativeDataUtils : public ::System::Object
 	{

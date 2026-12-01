@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/FishCameraConfig.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_FISHFREECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14655690)
+#define MOLEMOLE_FISHFREECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1646D320)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FishFreeCameraConfig_TypeDefinitionIndex = 43804;
+	inline static constexpr unsigned int FishFreeCameraConfig_TypeDefinitionIndex = 39507;
 
 	class FishFreeCameraConfig : public ::System::Object
 	{

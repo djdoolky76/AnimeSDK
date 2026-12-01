@@ -3,11 +3,11 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LatentActionNodeBase_InvocationMode_TypeDefinitionIndex = 30724;
+	inline static constexpr unsigned int LatentActionNodeBase_InvocationMode_TypeDefinitionIndex = 30148;
 
 	enum class LatentActionNodeBase_InvocationMode : ::System::Int32
 	{
-		FilterCalls = 1,
 		QueueCalls = 0,
+		FilterCalls = 1,
 	};
 }

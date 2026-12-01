@@ -7,7 +7,7 @@ namespace MessagePack::Internal { template <typename T> class AnonymousSerialize
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int AnonymousSerializableFormatter_1_TypeDefinitionIndex = 30872;
+	inline static constexpr unsigned int AnonymousSerializableFormatter_1_TypeDefinitionIndex = 30970;
 
 	template <typename T>
 	class AnonymousSerializableFormatter_1 : public ::System::Object

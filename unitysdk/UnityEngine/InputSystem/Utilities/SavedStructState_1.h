@@ -6,7 +6,7 @@ namespace System { class Action; }
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int SavedStructState_1_TypeDefinitionIndex = 32151;
+	inline static constexpr unsigned int SavedStructState_1_TypeDefinitionIndex = 33059;
 
 	template <typename T>
 	class SavedStructState_1 : public ::System::Object

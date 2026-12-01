@@ -4,12 +4,12 @@
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPOPDISABLEDYNAMICTARGETVALUENODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x12B3B0D0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPOPDISABLEDYNAMICTARGETVALUENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x12B3B180)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPOPDISABLEDYNAMICTARGETVALUENODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x14EEA830)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPOPDISABLEDYNAMICTARGETVALUENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x14EEA8E0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDPopDisableDynamicTargetValueNode_TypeDefinitionIndex = 69332;
+	inline static constexpr unsigned int LDPopDisableDynamicTargetValueNode_TypeDefinitionIndex = 54412;
 
 	class LDPopDisableDynamicTargetValueNode
 	{

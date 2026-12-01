@@ -3,15 +3,15 @@
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int StateTreeConditionCompareOperator_TypeDefinitionIndex = 51401;
+	inline static constexpr unsigned int StateTreeConditionCompareOperator_TypeDefinitionIndex = 59318;
 
 	enum class StateTreeConditionCompareOperator : ::System::Byte
 	{
-		LessOrEqual = 1,
-		Equal = 2,
-		GreaterOrEqual = 4,
-		NotEqual = 3,
 		Less = 0,
+		LessOrEqual = 1,
+		NotEqual = 3,
+		GreaterOrEqual = 4,
+		Equal = 2,
 		Greater = 5,
 	};
 }

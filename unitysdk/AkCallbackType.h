@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkCallbackType_TypeDefinitionIndex = 33133;
+inline static constexpr unsigned int AkCallbackType_TypeDefinitionIndex = 34041;
 
 enum class AkCallbackType : ::System::Int32
 {

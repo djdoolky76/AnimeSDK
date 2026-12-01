@@ -3,15 +3,19 @@
 #include "unitysdk/Map3DLiftRenderer_ELiftType.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/Foundation/AssetPath.h"
 
 namespace System { class String; }
 
-#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x12C1FE50)
-#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO_EQUALS_OFFSET UNITYSDK_OFFSET(0x12BF7CB0)
-#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x12C1FF40)
-#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO___BASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x12C1FF50)
+#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x13E5AA20)
+#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO_EQUALS_OFFSET UNITYSDK_OFFSET(0x13E5A930)
+#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO_GET_ICONGETTER_OFFSET UNITYSDK_OFFSET(0x13E5AB50)
+#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO_GET_POS1GETTER_OFFSET UNITYSDK_OFFSET(0x13E5AB10)
+#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO_GET_POS2GETTER_OFFSET UNITYSDK_OFFSET(0x13E5AB30)
+#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x13E5AB80)
+#define MONOSCENEMAP3DCONFIG_LIFTPOSINFO___BASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x13E5AB90)
 
-inline static constexpr unsigned int MonoSceneMap3DConfig_LiftPosInfo_TypeDefinitionIndex = 71258;
+inline static constexpr unsigned int MonoSceneMap3DConfig_LiftPosInfo_TypeDefinitionIndex = 65507;
 
 class MonoSceneMap3DConfig_LiftPosInfo : public ::System::Object
 {
@@ -36,6 +40,21 @@ public:
 	::System::Boolean Equals_1(::System::Object* obj)
 	{
 		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MONOSCENEMAP3DCONFIG_LIFTPOSINFO_EQUALS_1_OFFSET))(this, obj);
+	}
+
+	::UnityEngine::Vector3 get_Pos1Getter()
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MONOSCENEMAP3DCONFIG_LIFTPOSINFO_GET_POS1GETTER_OFFSET))(this);
+	}
+
+	::UnityEngine::Vector3 get_Pos2Getter()
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MONOSCENEMAP3DCONFIG_LIFTPOSINFO_GET_POS2GETTER_OFFSET))(this);
+	}
+
+	::Foundation::AssetPath get_IconGetter()
+	{
+		return ((::Foundation::AssetPath(*)(::PVOID))((::PBYTE)hIl2Cpp + MONOSCENEMAP3DCONFIG_LIFTPOSINFO_GET_ICONGETTER_OFFSET))(this);
 	}
 
 	::System::Boolean __base_Equals(::System::Object* P0)

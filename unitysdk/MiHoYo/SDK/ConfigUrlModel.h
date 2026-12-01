@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_CONFIGURLMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC58D80)
+#define MIHOYO_SDK_CONFIGURLMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1E297C10)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConfigUrlModel_TypeDefinitionIndex = 19150;
+	inline static constexpr unsigned int ConfigUrlModel_TypeDefinitionIndex = 19724;
 
 	class ConfigUrlModel : public ::System::Object
 	{
@@ -143,83 +143,83 @@ namespace MiHoYo::SDK
 		::System::String* adyenDirectPayUrl; // 0x408
 		::System::String* globalPaymentWebpageUrl; // 0x410
 		::System::String* thirdPrivacy; // 0x418
-		::System::String* googleOAuthResult; // 0x420
-		::System::String* googleOAuthInfo; // 0x428
-		::System::String* googleOAuthCallback; // 0x430
-		::System::String* googleQueryGoods; // 0x438
-		::System::String* googleOAuthHelp; // 0x440
-		::System::String* getExtList; // 0x448
-		::System::String* getFp; // 0x450
-		::System::String* getCurrencyAndCountryByIP; // 0x458
-		::System::String* listPriceTierV2; // 0x460
-		::System::String* userAgreementURL; // 0x468
-		::System::String* privacyPolicyURL; // 0x470
-		::System::String* minorsPolicyURL; // 0x478
-		::System::String* thirdPrivacyURL; // 0x480
-		::System::String* userCenterURL; // 0x488
-		::System::String* logoutURL; // 0x490
-		::System::String* bbsUserAgreementUrl; // 0x498
-		::System::String* bbsPrivacyAgreementUrl; // 0x4A0
-		::System::String* ugcAgreementUrl; // 0x4A8
-		::System::String* ugcAgreementUrlOS; // 0x4B0
-		::System::String* compareUGCProtocolVersion; // 0x4B8
-		::System::String* checkV2; // 0x4C0
-		::System::String* tokenV2; // 0x4C8
-		::System::String* timeNow; // 0x4D0
-		::System::String* listPayPlatV2; // 0x4D8
-		::System::String* payPlatQRCodeURL; // 0x4E0
-		::System::String* payPlatH5URL; // 0x4E8
-		::System::String* checkoutV2; // 0x4F0
-		::System::String* watermark; // 0x4F8
-		::System::String* psBindingWebPageUrlCN; // 0x500
-		::System::String* psGetBindTicketCN; // 0x508
-		::System::String* psVeiryBindTicketCN; // 0x510
-		::System::String* psGetMobileCaptchaCN; // 0x518
-		::System::String* psVerifyMobileCaptchaCN; // 0x520
-		::System::String* psCheckReactivateInfoCN; // 0x528
-		::System::String* psReactivateAccountCN; // 0x530
-		::System::String* psBindMobileByTicketCN; // 0x538
-		::System::String* psBindingWebPageUrlOS; // 0x540
-		::System::String* psCreateActionTicketOS; // 0x548
-		::System::String* psGetBindTicketInfoOS; // 0x550
-		::System::String* psGetEmailCaptchaOS; // 0x558
-		::System::String* psVerifyEmailCaptchaOS; // 0x560
-		::System::String* psLoginByActionTicketOS; // 0x568
-		::System::String* psReactivateAccountOS; // 0x570
-		::System::String* psGetServerByRegionOS; // 0x578
-		::System::String* psGetUserServerListOS; // 0x580
-		::System::String* psBindThirdPartyOS; // 0x588
-		::System::String* consoleBindingWebPageUrlOS; // 0x590
-		::System::String* createActionTicketOS; // 0x598
-		::System::String* getActionTicketInfoOS; // 0x5A0
-		::System::String* verifyActionTicketOS; // 0x5A8
-		::System::String* appLoginByEmailCaptchaOS; // 0x5B0
-		::System::String* reactivateAccountOS; // 0x5B8
-		::System::String* bindThirdPartyOS; // 0x5C0
-		::System::String* retrieveToken; // 0x5C8
-		::System::String* syncFriendListOS; // 0x5D0
-		::System::String* getCrossTokenUrlBySToken; // 0x5D8
-		::System::String* accountPlatLoginByThirdparty; // 0x5E0
-		::System::String* appLoginByThirdParty; // 0x5E8
-		::System::String* accountPlatBindRealName; // 0x5F0
-		::System::String* accountPlatUserCenter; // 0x5F8
-		::System::String* accountPlatcreateCrossLoginToken; // 0x600
-		::System::String* sdkPassportDomainOS; // 0x608
-		::System::String* createActionTicketByToken; // 0x610
-		::System::String* discordPresenceData; // 0x618
-		::System::String* sdkPassportWebDomainOS; // 0x620
-		::System::String* ageGateLoadTicket; // 0x628
-		::System::String* ageGateUpdateTicket; // 0x630
-		::System::String* ageGateResendEmail; // 0x638
-		::System::String* ageGateRequestParentConsent; // 0x640
-		::System::String* ageGatePreOrderValidation; // 0x648
-		::System::String* mmtUrlV2; // 0x650
-		::System::String* bindEmailOS; // 0x658
-		::System::String* createActionTicketBySTokenOS; // 0x660
-		::System::String* channelBindingWebPageUrlOS; // 0x668
-		::System::String* passportGetConfig; // 0x670
-		::System::String* getVoiceToken; // 0x678
-		::System::String* enterRoom; // 0x680
+		::System::String* getExtList; // 0x420
+		::System::String* getFp; // 0x428
+		::System::String* getCurrencyAndCountryByIP; // 0x430
+		::System::String* listPriceTierV2; // 0x438
+		::System::String* userAgreementURL; // 0x440
+		::System::String* privacyPolicyURL; // 0x448
+		::System::String* minorsPolicyURL; // 0x450
+		::System::String* thirdPrivacyURL; // 0x458
+		::System::String* userCenterURL; // 0x460
+		::System::String* logoutURL; // 0x468
+		::System::String* bbsUserAgreementUrl; // 0x470
+		::System::String* bbsPrivacyAgreementUrl; // 0x478
+		::System::String* ugcAgreementUrl; // 0x480
+		::System::String* ugcAgreementUrlOS; // 0x488
+		::System::String* compareUGCProtocolVersion; // 0x490
+		::System::String* checkV2; // 0x498
+		::System::String* tokenV2; // 0x4A0
+		::System::String* timeNow; // 0x4A8
+		::System::String* listPayPlatV2; // 0x4B0
+		::System::String* payPlatQRCodeURL; // 0x4B8
+		::System::String* payPlatH5URL; // 0x4C0
+		::System::String* checkoutV2; // 0x4C8
+		::System::String* watermark; // 0x4D0
+		::System::String* psBindingWebPageUrlCN; // 0x4D8
+		::System::String* psGetBindTicketCN; // 0x4E0
+		::System::String* psVeiryBindTicketCN; // 0x4E8
+		::System::String* psGetMobileCaptchaCN; // 0x4F0
+		::System::String* psVerifyMobileCaptchaCN; // 0x4F8
+		::System::String* psCheckReactivateInfoCN; // 0x500
+		::System::String* psReactivateAccountCN; // 0x508
+		::System::String* psBindMobileByTicketCN; // 0x510
+		::System::String* psBindingWebPageUrlOS; // 0x518
+		::System::String* psCreateActionTicketOS; // 0x520
+		::System::String* psGetBindTicketInfoOS; // 0x528
+		::System::String* psGetEmailCaptchaOS; // 0x530
+		::System::String* psVerifyEmailCaptchaOS; // 0x538
+		::System::String* psLoginByActionTicketOS; // 0x540
+		::System::String* psReactivateAccountOS; // 0x548
+		::System::String* psGetServerByRegionOS; // 0x550
+		::System::String* psGetUserServerListOS; // 0x558
+		::System::String* psBindThirdPartyOS; // 0x560
+		::System::String* consoleBindingWebPageUrlOS; // 0x568
+		::System::String* createActionTicketOS; // 0x570
+		::System::String* getActionTicketInfoOS; // 0x578
+		::System::String* verifyActionTicketOS; // 0x580
+		::System::String* appLoginByEmailCaptchaOS; // 0x588
+		::System::String* reactivateAccountOS; // 0x590
+		::System::String* bindThirdPartyOS; // 0x598
+		::System::String* retrieveToken; // 0x5A0
+		::System::String* syncFriendListOS; // 0x5A8
+		::System::String* getCrossTokenUrlBySToken; // 0x5B0
+		::System::String* accountPlatLoginByThirdparty; // 0x5B8
+		::System::String* appLoginByThirdParty; // 0x5C0
+		::System::String* accountPlatBindRealName; // 0x5C8
+		::System::String* accountPlatUserCenter; // 0x5D0
+		::System::String* accountPlatcreateCrossLoginToken; // 0x5D8
+		::System::String* sdkPassportDomainOS; // 0x5E0
+		::System::String* createActionTicketByToken; // 0x5E8
+		::System::String* discordPresenceData; // 0x5F0
+		::System::String* sdkPassportWebDomainOS; // 0x5F8
+		::System::String* ageGateLoadTicket; // 0x600
+		::System::String* ageGateUpdateTicket; // 0x608
+		::System::String* ageGateResendEmail; // 0x610
+		::System::String* ageGateRequestParentConsent; // 0x618
+		::System::String* ageGatePreOrderValidation; // 0x620
+		::System::String* ageGateCreateAssuranceTicket; // 0x628
+		::System::String* ageGateSendAssuranceEmail; // 0x630
+		::System::String* mmtUrlV2; // 0x638
+		::System::String* bindEmailOS; // 0x640
+		::System::String* createActionTicketBySTokenOS; // 0x648
+		::System::String* channelBindingWebPageUrlOS; // 0x650
+		::System::String* passportGetConfig; // 0x658
+		::System::String* getVoiceToken; // 0x660
+		::System::String* enterRoom; // 0x668
+		::System::String* translate; // 0x670
+		::System::String* translateConfig; // 0x678
+		::System::String* machineTranslate; // 0x680
 		::System::String* checkDeviceLimit; // 0x688
 		::System::String* bindDevice; // 0x690
 

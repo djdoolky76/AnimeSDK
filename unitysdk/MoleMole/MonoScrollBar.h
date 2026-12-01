@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONOSCROLLBAR_SETVISIBLE_OFFSET UNITYSDK_OFFSET(0x1469CC80)
-#define MOLEMOLE_MONOSCROLLBAR__CTOR_OFFSET UNITYSDK_OFFSET(0x1469CCF0)
+#define MOLEMOLE_MONOSCROLLBAR_SETVISIBLE_OFFSET UNITYSDK_OFFSET(0x164B7B70)
+#define MOLEMOLE_MONOSCROLLBAR__CTOR_OFFSET UNITYSDK_OFFSET(0x164B7BE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoScrollBar_TypeDefinitionIndex = 74282;
+	inline static constexpr unsigned int MonoScrollBar_TypeDefinitionIndex = 83343;
 
 	class MonoScrollBar : public ::UnityEngine::MonoBehaviour
 	{
@@ -17,9 +17,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBAR__CTOR_OFFSET))(this);
 		}
 
-		::System::Void SetVisible(::System::Boolean NNJLDLIHINN)
+		::System::Void SetVisible(::System::Boolean BBBBADHKIJJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBAR_SETVISIBLE_OFFSET))(this, NNJLDLIHINN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBAR_SETVISIBLE_OFFSET))(this, BBBBADHKIJJ);
 		}
 	};
 }

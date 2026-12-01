@@ -1,28 +1,28 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FMHIFCLDOAM.h"
-#include "unitysdk/HLGGOFJIBHM.h"
-#include "unitysdk/MLAPANAKCML.h"
+#include "unitysdk/BHMOFGHJMFB.h"
+#include "unitysdk/FPGDIOIJLEM.h"
+#include "unitysdk/HCLNMBPDJGM.h"
+#include "unitysdk/HIEJHGMGHKM.h"
+#include "unitysdk/KFCBBNFNGJE.h"
+#include "unitysdk/MKDIIHNGJGA.h"
 #include "unitysdk/MoleMole/InputLogicEventType.h"
 #include "unitysdk/MoleMole/MonoGamepadModule.h"
-#include "unitysdk/MoleMole/MonoGamepadVirtualCursor_OOABFKDMAAA.h"
-#include "unitysdk/OABGFGIBPHL.h"
-#include "unitysdk/OKPFOMOALJK.h"
-#include "unitysdk/PPNEHKEDMBK.h"
+#include "unitysdk/MoleMole/MonoGamepadVirtualCursor_AKKKDFGFONN.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/MoleMole/InputActionEvent.h"
 
-class GGPBCCEOONG;
-class LGMMGPPLLHN;
+class IDHAGIBFMLP;
+class PLLOHNADMHJ;
 namespace MoleMole { class MonoGamepadSelectable; }
+namespace MoleMole { class MonoGamepadVirtualCursor_BJPLGNAPDPG; }
 namespace MoleMole { class MonoGamepadVirtualCursor_CCursorTransitionParam; }
 namespace MoleMole { class MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam; }
-namespace MoleMole { class MonoGamepadVirtualCursor_GKOMHIKLIAL; }
-namespace MoleMole { class MonoGamepadVirtualCursor_HKJAOAAIJAH; }
-namespace MoleMole { class MonoGamepadVirtualCursor_NLOHLMCCMKH; }
-namespace MoleMole { class MonoGamepadVirtualCursor_OILGIJNNPCI; }
-namespace MoleMole { class MonoGamepadVirtualCursor_OOMOKMCIMHP; }
+namespace MoleMole { class MonoGamepadVirtualCursor_EJOFFLKPLDK; }
+namespace MoleMole { class MonoGamepadVirtualCursor_LMOCMNAGJMP; }
+namespace MoleMole { class MonoGamepadVirtualCursor_PFENIONDHJE; }
+namespace MoleMole { class MonoGamepadVirtualCursor_PKHKPFHELME; }
 namespace System { class Action; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
@@ -37,133 +37,133 @@ namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Graphic; }
 
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_ACLACPPNLBO_OFFSET UNITYSDK_OFFSET(0x14698960)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_AILAEAKKNMI_OFFSET UNITYSDK_OFFSET(0x146976F0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_AMJOKPEJDCH_OFFSET UNITYSDK_OFFSET(0x14697D10)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_AOLBOBMIECN_OFFSET UNITYSDK_OFFSET(0x14697120)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_DICGBNHLALG_OFFSET UNITYSDK_OFFSET(0x14697750)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_DIHCGHDHPJP_OFFSET UNITYSDK_OFFSET(0x14693630)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_EGLEIPIDDEB_OFFSET UNITYSDK_OFFSET(0x146940D0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_EHDMEKGNDPM_OFFSET UNITYSDK_OFFSET(0x14695980)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FHCCBMPHBHJ_OFFSET UNITYSDK_OFFSET(0x146979B0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FIJCPOACEEF_OFFSET UNITYSDK_OFFSET(0x14698160)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FMLLCFINFDB_OFFSET UNITYSDK_OFFSET(0x14695370)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FNNGPEIIPNC_OFFSET UNITYSDK_OFFSET(0x14692CF0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GCMIFBNEFCJ_OFFSET UNITYSDK_OFFSET(0x14697C60)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GET_CURRENTCURSORSCREENPOS_OFFSET UNITYSDK_OFFSET(0x14690EE0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GET_CURRENTSELECTABLE_OFFSET UNITYSDK_OFFSET(0x14690ED0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GET_SCROLLVIEWWRAPPER_OFFSET UNITYSDK_OFFSET(0x14690C80)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GFMAJJCMDNB_OFFSET UNITYSDK_OFFSET(0x146980D0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GJLPOKHMOJI_OFFSET UNITYSDK_OFFSET(0x14699190)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GOFJJEFCFPO_OFFSET UNITYSDK_OFFSET(0x14691690)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HDLGEDBNEIP_OFFSET UNITYSDK_OFFSET(0x146935D0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HEDKEJGHLJK_OFFSET UNITYSDK_OFFSET(0x14697BB0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HOLJCCGECNF_OFFSET UNITYSDK_OFFSET(0x14691FC0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HPOKDICDKAA_OFFSET UNITYSDK_OFFSET(0x146981F0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IDDBBFMNJMP_OFFSET UNITYSDK_OFFSET(0x14693020)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IGAOCOLMELL_OFFSET UNITYSDK_OFFSET(0x14693340)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IKMOMLCKEHG_OFFSET UNITYSDK_OFFSET(0x14694A70)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IMHDDPANAMJ_OFFSET UNITYSDK_OFFSET(0x14698CE0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_ISRAYSEGMENTINTERSECT_OFFSET UNITYSDK_OFFSET(0x14695C60)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_JEADPKGPBCF_OFFSET UNITYSDK_OFFSET(0x14697D60)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KHGMJKKFELJ_OFFSET UNITYSDK_OFFSET(0x14696350)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KJLKHOPODEA_OFFSET UNITYSDK_OFFSET(0x146910B0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KMKNDCPHIHC_OFFSET UNITYSDK_OFFSET(0x14698950)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LGFCOIEAKLH_OFFSET UNITYSDK_OFFSET(0x14691DB0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LLBDDDHHBGN_OFFSET UNITYSDK_OFFSET(0x14697740)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MANUALREFRESHALLSELECTSTATE_OFFSET UNITYSDK_OFFSET(0x146958F0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MANUALRESETPOS_OFFSET UNITYSDK_OFFSET(0x14692F60)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MBCEBFOBHAM_OFFSET UNITYSDK_OFFSET(0x14694330)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_NEFHNCBMFIJ_OFFSET UNITYSDK_OFFSET(0x14698910)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OCNPOBKIHIO_OFFSET UNITYSDK_OFFSET(0x14692E40)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OHBDDFOLDDD_OFFSET UNITYSDK_OFFSET(0x14691320)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OJEHIOPHDBK_OFFSET UNITYSDK_OFFSET(0x14694220)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OKAKGIJONEG_OFFSET UNITYSDK_OFFSET(0x14691A10)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OLAOMPEMNOK_OFFSET UNITYSDK_OFFSET(0x146914E0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_PGNPHKCPCNE_OFFSET UNITYSDK_OFFSET(0x14692EB0)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETCURSORTOSELECTBLE_OFFSET UNITYSDK_OFFSET(0x14694D20)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETHIDECURSORSTATEANDLOCKSELECT_OFFSET UNITYSDK_OFFSET(0x14691C00)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETHIDECURSORSTATE_OFFSET UNITYSDK_OFFSET(0x14691E10)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETLOCKSELECT_OFFSET UNITYSDK_OFFSET(0x14694170)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SET_SCROLLVIEWWRAPPER_OFFSET UNITYSDK_OFFSET(0x14690C90)
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x14695FD0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_AJCAKHDJEGB_OFFSET UNITYSDK_OFFSET(0x164ADAF0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_CEIHBBFFGFM_OFFSET UNITYSDK_OFFSET(0x164B33F0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_CMAKNCFMEKO_OFFSET UNITYSDK_OFFSET(0x164B3C20)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_DIHKJMGPLHJ_OFFSET UNITYSDK_OFFSET(0x164B01C0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_ECIKKJHNBIJ_OFFSET UNITYSDK_OFFSET(0x164AEFF0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FBDDMGADIGG_OFFSET UNITYSDK_OFFSET(0x164AE000)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FBHBPONPHCP_OFFSET UNITYSDK_OFFSET(0x164ACAA0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FBLDCNILKJI_OFFSET UNITYSDK_OFFSET(0x164B3B90)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FOHGEOEKJKB_OFFSET UNITYSDK_OFFSET(0x164ADCD0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GET_CURRENTCURSORSCREENPOS_OFFSET UNITYSDK_OFFSET(0x164ABBD0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GET_CURRENTSELECTABLE_OFFSET UNITYSDK_OFFSET(0x164ABBC0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GET_SCROLLVIEWWRAPPER_OFFSET UNITYSDK_OFFSET(0x164AB970)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GKPGBBAOFBH_OFFSET UNITYSDK_OFFSET(0x164B1900)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GNFEEPEOEGO_OFFSET UNITYSDK_OFFSET(0x164B07D0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HALIOKEBGHF_OFFSET UNITYSDK_OFFSET(0x164AC380)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HIHLKINOMOF_OFFSET UNITYSDK_OFFSET(0x164B2F30)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IAMCNAPKOPA_OFFSET UNITYSDK_OFFSET(0x164AE290)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IPJFHLMFKOF_OFFSET UNITYSDK_OFFSET(0x164AC010)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_ISRAYSEGMENTINTERSECT_OFFSET UNITYSDK_OFFSET(0x164B0AB0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_JGJFPKICEJH_OFFSET UNITYSDK_OFFSET(0x164AC1D0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_JINKMOMEJNO_OFFSET UNITYSDK_OFFSET(0x164ACCB0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KDNLBNEDKEC_OFFSET UNITYSDK_OFFSET(0x164B44D0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KGAHEAIPNMD_OFFSET UNITYSDK_OFFSET(0x164ABDA0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KLBOCADNENK_OFFSET UNITYSDK_OFFSET(0x164AD9A0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LAFLOJLDKKP_OFFSET UNITYSDK_OFFSET(0x164B2A40)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LIIALGLPOFA_OFFSET UNITYSDK_OFFSET(0x164B2AD0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LJFIJMCBDEA_OFFSET UNITYSDK_OFFSET(0x164B18C0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LJIFKAJIDJM_OFFSET UNITYSDK_OFFSET(0x164AED90)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LMFGLKIMHNO_OFFSET UNITYSDK_OFFSET(0x164B3B40)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LMIKPDDDEKF_OFFSET UNITYSDK_OFFSET(0x164ADB60)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MANUALREFRESHALLSELECTSTATE_OFFSET UNITYSDK_OFFSET(0x164B0740)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MANUALRESETPOS_OFFSET UNITYSDK_OFFSET(0x164ADC10)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MEANONAMDBE_OFFSET UNITYSDK_OFFSET(0x164AEEE0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MFMJPCAHMNE_OFFSET UNITYSDK_OFFSET(0x164B1C70)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MPHCPJBIIMC_OFFSET UNITYSDK_OFFSET(0x164AF8C0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_NFFIOEINBBA_OFFSET UNITYSDK_OFFSET(0x164B34A0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_NIOFFKALKEK_OFFSET UNITYSDK_OFFSET(0x164B2F40)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_NODBKFPDDGK_OFFSET UNITYSDK_OFFSET(0x164B3AB0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OKFKJIAFBEH_OFFSET UNITYSDK_OFFSET(0x164B3A60)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OKFNCCLDBBH_OFFSET UNITYSDK_OFFSET(0x164B11A0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_ONABMDBNEEC_OFFSET UNITYSDK_OFFSET(0x164AC700)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_PFKDJGJDGFI_OFFSET UNITYSDK_OFFSET(0x164B3C30)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_POBJNIFPFEH_OFFSET UNITYSDK_OFFSET(0x164B2D30)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_PPHPFGEBHAG_OFFSET UNITYSDK_OFFSET(0x164AE2F0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETCURSORTOSELECTBLE_OFFSET UNITYSDK_OFFSET(0x164AFB70)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETHIDECURSORSTATEANDLOCKSELECT_OFFSET UNITYSDK_OFFSET(0x164AC8F0)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETHIDECURSORSTATE_OFFSET UNITYSDK_OFFSET(0x164ACB00)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETLOCKSELECT_OFFSET UNITYSDK_OFFSET(0x164AEE30)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SET_SCROLLVIEWWRAPPER_OFFSET UNITYSDK_OFFSET(0x164AB980)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x164B0E20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoGamepadVirtualCursor_TypeDefinitionIndex = 59843;
+	inline static constexpr unsigned int MonoGamepadVirtualCursor_TypeDefinitionIndex = 53071;
 
 	class MonoGamepadVirtualCursor : public ::MoleMole::MonoGamepadModule
 	{
 	public:
-		::UnityEngine::GameObject* CursorGa; // 0xF0
-		::UnityEngine::RectTransform* Viewport; // 0xF8
-		::PPNEHKEDMBK ItemType; // 0x100
+		::UnityEngine::GameObject* CursorGa; // 0xF8
+		::UnityEngine::RectTransform* Viewport; // 0x100
+		::FPGDIOIJLEM ItemType; // 0x108
 		::System::Byte _padding0[0x4];
-		::UnityEngine::RectTransform* ItemRoot; // 0x108
-		::UnityEngine::Component* ScrollView; // 0x110
-		::System::Single Speed; // 0x118
-		::HLGGOFJIBHM MoveMode; // 0x11C
-		::OKPFOMOALJK AlignType; // 0x120
-		::System::Single NearAlignDistance; // 0x124
-		::System::Single AlignSpeed; // 0x128
-		::FMHIFCLDOAM PriorityMode; // 0x12C
-		::System::Single CheckEdgeHorizontal; // 0x130
-		::System::Single CheckEdgeVertical; // 0x134
-		::System::Single MoveSpeed; // 0x138
-		::System::Boolean DirectMove; // 0x13C
-		::System::Boolean DirectMoveThenMoveCursor; // 0x13D
-		::System::Boolean CanHideCursorMode; // 0x13E
-		::System::Boolean LockSelectMode; // 0x13F
-		::System::Single LockSelectModeMinSpeed; // 0x140
-		::System::Single LockSelectModeMaxDis; // 0x144
-		::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam* CursorTransitionParam; // 0x148
-		::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam* SelectTransitionParam; // 0x150
-		::System::Boolean GetSelectableInChildren; // 0x158
+		::UnityEngine::RectTransform* ItemRoot; // 0x110
+		::UnityEngine::Component* ScrollView; // 0x118
+		::System::Single Speed; // 0x120
+		::KFCBBNFNGJE MoveMode; // 0x124
+		::HCLNMBPDJGM AlignType; // 0x128
+		::System::Single NearAlignDistance; // 0x12C
+		::System::Single AlignSpeed; // 0x130
+		::MKDIIHNGJGA PriorityMode; // 0x134
+		::System::Single CheckEdgeHorizontal; // 0x138
+		::System::Single CheckEdgeVertical; // 0x13C
+		::System::Single MoveSpeed; // 0x140
+		::System::Boolean DirectMove; // 0x144
+		::System::Boolean DirectMoveThenMoveCursor; // 0x145
+		::System::Boolean CanHideCursorMode; // 0x146
+		::System::Boolean LockSelectMode; // 0x147
+		::System::Single LockSelectModeMinSpeed; // 0x148
+		::System::Single LockSelectModeMaxDis; // 0x14C
+		::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam* CursorTransitionParam; // 0x150
+		::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam* SelectTransitionParam; // 0x158
+		::System::Boolean GetSelectableInChildren; // 0x160
 		::System::Byte _padding1[0x3];
-		::OABGFGIBPHL ResetMode; // 0x15C
-		::MoleMole::InputLogicEventType AxisEvent; // 0x160
-		::MoleMole::InputLogicEventType UpEvent; // 0x164
-		::MoleMole::InputLogicEventType DownEvent; // 0x168
-		::MoleMole::InputLogicEventType LeftEvent; // 0x16C
-		::MoleMole::InputLogicEventType RightEvent; // 0x170
-		::MoleMole::InputLogicEventType ClickItemEvent; // 0x174
-		::MoleMole::InputLogicEventType HideCursorEvent; // 0x178
-		::MoleMole::InputLogicEventType ReshowCursorEvent; // 0x17C
-		::MoleMole::MonoGamepadVirtualCursor_NLOHLMCCMKH* CustomGetItemPosFunc; // 0x180
-		::MoleMole::MonoGamepadVirtualCursor_GKOMHIKLIAL* CustomCollectAllItemFunc; // 0x188
-		::System::Func_3<::System::Object*, ::System::Object*, ::System::Int32>* CustomCompareSelectItemFunc; // 0x190
-		::MoleMole::MonoGamepadVirtualCursor_OOMOKMCIMHP* CustomSetItemSelectStateFunc; // 0x198
-		::System::Action* CustomOnSelectEmptyFunc; // 0x1A0
-		::System::Action_1<::System::Object*>* CustomUpdateCurrentSelectFunc; // 0x1A8
-		::System::Func_2<::UnityEngine::Vector3, ::UnityEngine::Vector3>* CustomConvertCursorPosFunc; // 0x1B0
-		::System::Func_2<::UnityEngine::Vector3, ::UnityEngine::Vector3>* CustomUIPosFunc; // 0x1B8
-		::System::Action_2<::System::Object*, ::System::Single>* CustomAutoMoveToFunc; // 0x1C0
-		::System::Func_3<::System::Object*, ::System::Single, ::System::Boolean>* CustomCheckRaycastItem; // 0x1C8
-		::MoleMole::MonoGamepadVirtualCursor_HKJAOAAIJAH* CustomCheckEdgeFunc; // 0x1D0
-		::MoleMole::MonoGamepadVirtualCursor_OILGIJNNPCI* CustomOnClickItemFunc; // 0x1D8
-		::System::Boolean IBJPJNIGPJK; // 0x1E0
-		::System::Boolean KJDDJAELOOF; // 0x1E1
+		::BHMOFGHJMFB ResetMode; // 0x164
+		::MoleMole::InputLogicEventType AxisEvent; // 0x168
+		::MoleMole::InputLogicEventType UpEvent; // 0x16C
+		::MoleMole::InputLogicEventType DownEvent; // 0x170
+		::MoleMole::InputLogicEventType LeftEvent; // 0x174
+		::MoleMole::InputLogicEventType RightEvent; // 0x178
+		::MoleMole::InputLogicEventType ClickItemEvent; // 0x17C
+		::MoleMole::InputLogicEventType HideCursorEvent; // 0x180
+		::MoleMole::InputLogicEventType ReshowCursorEvent; // 0x184
+		::MoleMole::MonoGamepadVirtualCursor_BJPLGNAPDPG* CustomGetItemPosFunc; // 0x188
+		::MoleMole::MonoGamepadVirtualCursor_EJOFFLKPLDK* CustomCollectAllItemFunc; // 0x190
+		::System::Func_3<::System::Object*, ::System::Object*, ::System::Int32>* CustomCompareSelectItemFunc; // 0x198
+		::MoleMole::MonoGamepadVirtualCursor_LMOCMNAGJMP* CustomSetItemSelectStateFunc; // 0x1A0
+		::System::Action* CustomOnSelectEmptyFunc; // 0x1A8
+		::System::Action_1<::System::Object*>* CustomUpdateCurrentSelectFunc; // 0x1B0
+		::System::Func_2<::UnityEngine::Vector3, ::UnityEngine::Vector3>* CustomConvertCursorPosFunc; // 0x1B8
+		::System::Func_2<::UnityEngine::Vector3, ::UnityEngine::Vector3>* CustomUIPosFunc; // 0x1C0
+		::System::Action_2<::System::Object*, ::System::Single>* CustomAutoMoveToFunc; // 0x1C8
+		::System::Func_3<::System::Object*, ::System::Single, ::System::Boolean>* CustomCheckRaycastItem; // 0x1D0
+		::MoleMole::MonoGamepadVirtualCursor_PKHKPFHELME* CustomCheckEdgeFunc; // 0x1D8
+		::MoleMole::MonoGamepadVirtualCursor_PFENIONDHJE* CustomOnClickItemFunc; // 0x1E0
+		::System::Boolean AKNMKDMCMGK; // 0x1E8
+		::System::Boolean PBEACBCDPFK; // 0x1E9
 		::System::Byte _padding2[0x2];
-		::MLAPANAKCML FJMBAAJPPFN; // 0x1E4
-		::UnityEngine::RectTransform* CKLEKIIIBHK; // 0x1E8
-		::UnityEngine::UI::Graphic* OLHHEEJEIDH; // 0x1F0
-		::UnityEngine::Animation* OJFIEKNGCAB; // 0x1F8
-		::UnityEngine::Vector2 BDDFHBFEEDD; // 0x200
-		::UnityEngine::Vector2 GEPMMDKBFDH; // 0x208
-		::System::Single IFJGADNIHLF; // 0x210
-		::UnityEngine::Vector2 LGKPNJLFEOJ; // 0x214
-		::UnityEngine::Vector2 KIGAHMHLICD; // 0x21C
-		::UnityEngine::Vector2 ALGJNFBEEEF; // 0x224
+		::HIEJHGMGHKM JMLILJCIOOO; // 0x1EC
+		::UnityEngine::RectTransform* LGFHMEODGFA; // 0x1F0
+		::UnityEngine::UI::Graphic* KNGOHHKAFCO; // 0x1F8
+		::UnityEngine::Animation* ENMGDHHDHAB; // 0x200
+		::UnityEngine::Vector2 JNNCFNHNHDI; // 0x208
+		::UnityEngine::Vector2 PIJAANFNDIB; // 0x210
+		::System::Single LFEPPAEPENJ; // 0x218
+		::UnityEngine::Vector2 IJBLBFNKIJJ; // 0x21C
+		::UnityEngine::Vector2 DOKBBGIBKGG; // 0x224
+		::UnityEngine::Vector2 MOEEONOKNIL; // 0x22C
 		::System::Byte _padding3[0x4];
-		::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA KBGJADOODBP; // 0x230
-		::UnityEngine::Vector2 FAEECDEOOCA; // 0x290
-		::Il2CppArray<::UnityEngine::Vector2>* IALECNJMOOO; // 0x298
-		::Il2CppArray<::UnityEngine::Vector2>* KALNNMIEONH; // 0x2A0
-		::System::Single DAADPADHJIL; // 0x2A8
-		::System::Single MMNBHKEJKPC; // 0x2AC
-		::System::Boolean CJINICFKJGN; // 0x2B0
+		::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN MNIANIKPDCE; // 0x238
+		::UnityEngine::Vector2 JIPHPBBOPNM; // 0x298
+		::Il2CppArray<::UnityEngine::Vector2>* IGPAINHCFAF; // 0x2A0
+		::Il2CppArray<::UnityEngine::Vector2>* HFKFCKMMNAN; // 0x2A8
+		::System::Single PDFPKIHHNOP; // 0x2B0
+		::System::Single GNIPOGCEODK; // 0x2B4
+		::System::Boolean EBLOMEBLEDM; // 0x2B8
 		::System::Byte _padding4[0x7];
-		::Il2CppArray<::UnityEngine::Vector3>* OPENGAEMFCB; // 0x2B8
+		::Il2CppArray<::UnityEngine::Vector3>* CJKAJKKBGKB; // 0x2C0
 
 		::System::Void _ctor()
 		{
@@ -175,14 +175,14 @@ namespace MoleMole
 			return ((::UnityEngine::Component*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GET_SCROLLVIEWWRAPPER_OFFSET))(this);
 		}
 
-		::System::Void set_ScrollViewWrapper(::UnityEngine::Component* EGEGIMGMJHN)
+		::System::Void set_ScrollViewWrapper(::UnityEngine::Component* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Component*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SET_SCROLLVIEWWRAPPER_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Component*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SET_SCROLLVIEWWRAPPER_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::LGMMGPPLLHN* get_CurrentSelectable()
+		::PLLOHNADMHJ* get_CurrentSelectable()
 		{
-			return ((::LGMMGPPLLHN*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GET_CURRENTSELECTABLE_OFFSET))(this);
+			return ((::PLLOHNADMHJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GET_CURRENTSELECTABLE_OFFSET))(this);
 		}
 
 		::UnityEngine::Vector2 get_CurrentCursorScreenPos()
@@ -190,14 +190,14 @@ namespace MoleMole
 			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GET_CURRENTCURSORSCREENPOS_OFFSET))(this);
 		}
 
-		::System::Boolean KJLKHOPODEA()
+		::System::Boolean KGAHEAIPNMD()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KJLKHOPODEA_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KGAHEAIPNMD_OFFSET))(this);
 		}
 
-		::System::Void OHBDDFOLDDD()
+		::System::Void IPJFHLMFKOF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OHBDDFOLDDD_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IPJFHLMFKOF_OFFSET))(this);
 		}
 
 		::System::Void SetHideCursorStateAndLockSelect()
@@ -205,14 +205,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETHIDECURSORSTATEANDLOCKSELECT_OFFSET))(this);
 		}
 
-		::System::Void SetHideCursorState(::System::Boolean FPFKJNCINEM)
+		::System::Void SetHideCursorState(::System::Boolean DOLBJNGFOKM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETHIDECURSORSTATE_OFFSET))(this, FPFKJNCINEM);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETHIDECURSORSTATE_OFFSET))(this, DOLBJNGFOKM);
 		}
 
-		::System::Void FNNGPEIIPNC()
+		::System::Void KLBOCADNENK()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FNNGPEIIPNC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KLBOCADNENK_OFFSET))(this);
 		}
 
 		::System::Void ManualResetPos()
@@ -220,199 +220,199 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MANUALRESETPOS_OFFSET))(this);
 		}
 
-		::System::Void IDDBBFMNJMP(::System::Boolean MNDGBAGHIBF, ::System::Boolean GHGCCMKDIPO)
+		::System::Void FOHGEOEKJKB(::System::Boolean PJPBOHLAFDB, ::System::Boolean FDECNPCMKLO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IDDBBFMNJMP_OFFSET))(this, MNDGBAGHIBF, GHGCCMKDIPO);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FOHGEOEKJKB_OFFSET))(this, PJPBOHLAFDB, FDECNPCMKLO);
 		}
 
-		::System::Boolean DIHCGHDHPJP(::MoleMole::InputActionEvent PKBLAMDICKB)
+		::System::Boolean PPHPFGEBHAG(::MoleMole::InputActionEvent LKJHCNNEONL)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_DIHCGHDHPJP_OFFSET))(this, PKBLAMDICKB);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_PPHPFGEBHAG_OFFSET))(this, LKJHCNNEONL);
 		}
 
-		::System::Void SetLockSelect(::MLAPANAKCML FCPCLIJNDLA, ::System::Boolean PAKOBHFGLEE)
+		::System::Void SetLockSelect(::HIEJHGMGHKM GCCAJHJKKJI, ::System::Boolean HNKMDIBPIII)
 		{
-			return ((::System::Void(*)(::PVOID, ::MLAPANAKCML, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETLOCKSELECT_OFFSET))(this, FCPCLIJNDLA, PAKOBHFGLEE);
+			return ((::System::Void(*)(::PVOID, ::HIEJHGMGHKM, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETLOCKSELECT_OFFSET))(this, GCCAJHJKKJI, HNKMDIBPIII);
 		}
 
-		::System::Void MBCEBFOBHAM()
+		::System::Void ECIKKJHNBIJ()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MBCEBFOBHAM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_ECIKKJHNBIJ_OFFSET))(this);
 		}
 
-		::System::Void SetCursorToSelectble(::LGMMGPPLLHN* ECMGJGNOMJJ)
+		::System::Void SetCursorToSelectble(::PLLOHNADMHJ* PFFENGCPDCJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::LGMMGPPLLHN*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETCURSORTOSELECTBLE_OFFSET))(this, ECMGJGNOMJJ);
+			return ((::System::Void(*)(::PVOID, ::PLLOHNADMHJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_SETCURSORTOSELECTBLE_OFFSET))(this, PFFENGCPDCJ);
 		}
 
-		::System::Void ManualRefreshAllSelectState(::System::Boolean NPPMJEIPMFC)
+		::System::Void ManualRefreshAllSelectState(::System::Boolean PLLKPHJAIAN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MANUALREFRESHALLSELECTSTATE_OFFSET))(this, NPPMJEIPMFC);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MANUALREFRESHALLSELECTSTATE_OFFSET))(this, PLLKPHJAIAN);
 		}
 
-		::MoleMole::MonoGamepadSelectable* EHDMEKGNDPM(::UnityEngine::Transform* LNEEMAGIHLB)
+		::MoleMole::MonoGamepadSelectable* GNFEEPEOEGO(::UnityEngine::Transform* PNMMNDFPELC)
 		{
-			return ((::MoleMole::MonoGamepadSelectable*(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_EHDMEKGNDPM_OFFSET))(this, LNEEMAGIHLB);
+			return ((::MoleMole::MonoGamepadSelectable*(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GNFEEPEOEGO_OFFSET))(this, PNMMNDFPELC);
 		}
 
-		::System::Boolean IsRaySegmentIntersect(::UnityEngine::Vector2 HEAJMIGHEHG, ::UnityEngine::Vector2 DAAEHEHLLLD, ::UnityEngine::Vector2 EJCBEJMGFAJ, ::UnityEngine::Vector2 EBFCACIEKBC, ::UnityEngine::Vector2& OPMPKFEHOBM)
+		::System::Boolean IsRaySegmentIntersect(::UnityEngine::Vector2 HNCJDLDAJNM, ::UnityEngine::Vector2 DLKFGBDLMKG, ::UnityEngine::Vector2 PCFDCCAFEGO, ::UnityEngine::Vector2 MDIDIAOPKEI, ::UnityEngine::Vector2& JOMFADIEDAC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_ISRAYSEGMENTINTERSECT_OFFSET))(this, HEAJMIGHEHG, DAAEHEHLLLD, EJCBEJMGFAJ, EBFCACIEKBC, OPMPKFEHOBM);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_ISRAYSEGMENTINTERSECT_OFFSET))(this, HNCJDLDAJNM, DLKFGBDLMKG, PCFDCCAFEGO, MDIDIAOPKEI, JOMFADIEDAC);
 		}
 
-		::System::Void IGAOCOLMELL(::LGMMGPPLLHN* ECMGJGNOMJJ, ::System::Boolean CFCGDNFGANM, ::System::Boolean NPPMJEIPMFC)
+		::UnityEngine::Vector2 OKFNCCLDBBH(::UnityEngine::Vector2 LCDMDBPLHLN, ::UnityEngine::Vector2 AJGEIPNHMJD, ::UnityEngine::Vector2 ACGONPJHHAB)
 		{
-			return ((::System::Void(*)(::PVOID, ::LGMMGPPLLHN*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IGAOCOLMELL_OFFSET))(this, ECMGJGNOMJJ, CFCGDNFGANM, NPPMJEIPMFC);
+			return ((::UnityEngine::Vector2(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OKFNCCLDBBH_OFFSET))(this, LCDMDBPLHLN, AJGEIPNHMJD, ACGONPJHHAB);
 		}
 
-		::System::Void PGNPHKCPCNE(::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam* CNFJPNDBMAA, ::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam* FDOPBPMKMIG, ::System::Boolean NPPMJEIPMFC)
+		::System::Void MPHCPJBIIMC(::UnityEngine::Vector2 LHCBBLIBCLL, ::System::Boolean BAKMHKGLMOL)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam*, ::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_PGNPHKCPCNE_OFFSET))(this, CNFJPNDBMAA, FDOPBPMKMIG, NPPMJEIPMFC);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MPHCPJBIIMC_OFFSET))(this, LHCBBLIBCLL, BAKMHKGLMOL);
 		}
 
-		::System::Void LLBDDDHHBGN(::System::Boolean MIALFKCCCPI, ::System::Boolean KMGKAIDEIBA)
+		::System::Int32 GKPGBBAOFBH(::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN CLNKAKKJGIA, ::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN NOIBMFMJHLC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LLBDDDHHBGN_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Int32(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN, ::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GKPGBBAOFBH_OFFSET))(this, CLNKAKKJGIA, NOIBMFMJHLC);
 		}
 
-		::System::Void IKMOMLCKEHG(::UnityEngine::Vector2 CKPGOKHECCH, ::System::Boolean HKJAKFAJJLK)
+		::System::Boolean MFMJPCAHMNE(::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam* PDJLNLCEKJN, ::System::Boolean PLLKPHJAIAN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IKMOMLCKEHG_OFFSET))(this, CKPGOKHECCH, HKJAKFAJJLK);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MFMJPCAHMNE_OFFSET))(this, PDJLNLCEKJN, PLLKPHJAIAN);
 		}
 
-		::System::Void LGFCOIEAKLH(::System::Boolean FIPHFGHNNBE)
+		::System::Boolean LAFLOJLDKKP()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LGFCOIEAKLH_OFFSET))(this, FIPHFGHNNBE);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LAFLOJLDKKP_OFFSET))(this);
 		}
 
-		::System::Void AILAEAKKNMI(::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam* FDOPBPMKMIG)
+		::System::Void JGJFPKICEJH(::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_AILAEAKKNMI_OFFSET))(this, FDOPBPMKMIG);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_JGJFPKICEJH_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void OLAOMPEMNOK(::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA EGEGIMGMJHN)
+		::System::Void HIHLKINOMOF()
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OLAOMPEMNOK_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HIHLKINOMOF_OFFSET))(this);
 		}
 
-		::System::Void FHCCBMPHBHJ(::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam* FDOPBPMKMIG, ::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA ECMGJGNOMJJ)
+		::System::Void JINKMOMEJNO(::System::Boolean PLLKPHJAIAN)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam*, ::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FHCCBMPHBHJ_OFFSET))(this, FDOPBPMKMIG, ECMGJGNOMJJ);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_JINKMOMEJNO_OFFSET))(this, PLLKPHJAIAN);
 		}
 
-		::UnityEngine::Vector2 EGLEIPIDDEB(::UnityEngine::Vector2 HBEKKMCBGBK, ::System::Single IAKPGBCAAKM)
+		::System::Void HALIOKEBGHF()
 		{
-			return ((::UnityEngine::Vector2(*)(::PVOID, ::UnityEngine::Vector2, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_EGLEIPIDDEB_OFFSET))(this, HBEKKMCBGBK, IAKPGBCAAKM);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HALIOKEBGHF_OFFSET))(this);
 		}
 
-		::System::Boolean HEDKEJGHLJK(::MoleMole::InputActionEvent MIALFKCCCPI)
+		::System::Void IAMCNAPKOPA()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HEDKEJGHLJK_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IAMCNAPKOPA_OFFSET))(this);
 		}
 
-		::System::Void GCMIFBNEFCJ()
+		::IDHAGIBFMLP* LJFIJMCBDEA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GCMIFBNEFCJ_OFFSET))(this);
+			return ((::IDHAGIBFMLP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LJFIJMCBDEA_OFFSET))(this);
 		}
 
-		::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA AMJOKPEJDCH()
+		::System::Void CEIHBBFFGFM()
 		{
-			return ((::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_AMJOKPEJDCH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_CEIHBBFFGFM_OFFSET))(this);
 		}
 
-		::System::Int32 JEADPKGPBCF(::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA HAAEBCOBKFF, ::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA BFMMEICFNCD)
+		::System::Void LMIKPDDDEKF(::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam* PDJLNLCEKJN, ::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam* HEKBPOCGBGG, ::System::Boolean PLLKPHJAIAN)
 		{
-			return ((::System::Int32(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA, ::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_JEADPKGPBCF_OFFSET))(this, HAAEBCOBKFF, BFMMEICFNCD);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam*, ::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LMIKPDDDEKF_OFFSET))(this, PDJLNLCEKJN, HEKBPOCGBGG, PLLKPHJAIAN);
 		}
 
-		::System::Void GOFJJEFCFPO()
+		::MoleMole::MonoGamepadSelectable* NODBKFPDDGK(::UnityEngine::Transform* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GOFJJEFCFPO_OFFSET))(this);
+			return ((::MoleMole::MonoGamepadSelectable*(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_NODBKFPDDGK_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Boolean GFMAJJCMDNB()
+		::System::Void OKFKJIAFBEH(::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam* HEKBPOCGBGG)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GFMAJJCMDNB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OKFKJIAFBEH_OFFSET))(this, HEKBPOCGBGG);
 		}
 
-		::System::Void OKAKGIJONEG()
+		::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN LMFGLKIMHNO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OKAKGIJONEG_OFFSET))(this);
+			return ((::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LMFGLKIMHNO_OFFSET))(this);
 		}
 
-		::MoleMole::MonoGamepadSelectable* FIJCPOACEEF(::UnityEngine::Transform* MIALFKCCCPI)
+		::System::Void FBLDCNILKJI()
 		{
-			return ((::MoleMole::MonoGamepadSelectable*(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FIJCPOACEEF_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FBLDCNILKJI_OFFSET))(this);
 		}
 
-		::UnityEngine::Vector2 HPOKDICDKAA(::UnityEngine::Vector2 LFLJMBPFLDI, ::UnityEngine::Vector2 HBEKKMCBGBK, ::UnityEngine::Vector2 GFDNLIBCJDM)
+		::System::Void FBDDMGADIGG(::PLLOHNADMHJ* PFFENGCPDCJ, ::System::Boolean PABJDPLIDDG, ::System::Boolean PLLKPHJAIAN)
 		{
-			return ((::UnityEngine::Vector2(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HPOKDICDKAA_OFFSET))(this, LFLJMBPFLDI, HBEKKMCBGBK, GFDNLIBCJDM);
+			return ((::System::Void(*)(::PVOID, ::PLLOHNADMHJ*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FBDDMGADIGG_OFFSET))(this, PFFENGCPDCJ, PABJDPLIDDG, PLLKPHJAIAN);
 		}
 
-		::System::Void KMKNDCPHIHC()
+		::System::Void MEANONAMDBE(::UnityEngine::Vector2 AJGEIPNHMJD, ::System::Boolean BAKMHKGLMOL, ::UnityEngine::Vector2 DFAGPDKEHCL)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KMKNDCPHIHC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2, ::System::Boolean, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_MEANONAMDBE_OFFSET))(this, AJGEIPNHMJD, BAKMHKGLMOL, DFAGPDKEHCL);
 		}
 
-		::System::Void FMLLCFINFDB(::System::Collections::Generic::List_1<::System::Object*>* IDKNEIEMPAP)
+		::System::Void POBJNIFPFEH(::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam* HEKBPOCGBGG, ::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN PFFENGCPDCJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FMLLCFINFDB_OFFSET))(this, IDKNEIEMPAP);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam*, ::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_POBJNIFPFEH_OFFSET))(this, HEKBPOCGBGG, PFFENGCPDCJ);
 		}
 
-		::System::Boolean ACLACPPNLBO(::UnityEngine::Transform* LNEEMAGIHLB, ::MoleMole::MonoGamepadSelectable* ECMGJGNOMJJ)
+		::System::Void FBHBPONPHCP(::System::Boolean HFNJIODCBFM)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Transform*, ::MoleMole::MonoGamepadSelectable*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_ACLACPPNLBO_OFFSET))(this, LNEEMAGIHLB, ECMGJGNOMJJ);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_FBHBPONPHCP_OFFSET))(this, HFNJIODCBFM);
 		}
 
-		::System::Boolean IMHDDPANAMJ(::UnityEngine::Vector2 CKPGOKHECCH, ::UnityEngine::Vector2 DGPEPKDNABL, ::UnityEngine::Vector2 NPPGNJCIGJC, ::UnityEngine::Vector2 IJOHADBJEJD, ::UnityEngine::Vector2 FMDAPKKIHJJ)
+		::System::Void CMAKNCFMEKO(::System::Boolean JHCNJMPAMGC, ::System::Boolean HKHKMBJKEBI)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_IMHDDPANAMJ_OFFSET))(this, CKPGOKHECCH, DGPEPKDNABL, NPPGNJCIGJC, IJOHADBJEJD, FMDAPKKIHJJ);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_CMAKNCFMEKO_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 
-		::GGPBCCEOONG* NEFHNCBMFIJ()
+		::System::Void AJCAKHDJEGB()
 		{
-			return ((::GGPBCCEOONG*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_NEFHNCBMFIJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_AJCAKHDJEGB_OFFSET))(this);
 		}
 
-		::System::Boolean KHGMJKKFELJ(::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam* CNFJPNDBMAA, ::System::Boolean NPPMJEIPMFC)
+		::UnityEngine::Vector2 LJIFKAJIDJM(::UnityEngine::Vector2 AJGEIPNHMJD, ::System::Single OBGNHPKGLKP)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KHGMJKKFELJ_OFFSET))(this, CNFJPNDBMAA, NPPMJEIPMFC);
+			return ((::UnityEngine::Vector2(*)(::PVOID, ::UnityEngine::Vector2, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LJIFKAJIDJM_OFFSET))(this, AJGEIPNHMJD, OBGNHPKGLKP);
 		}
 
-		::System::Void OCNPOBKIHIO()
+		::System::Void NFFIOEINBBA(::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam* PDJLNLCEKJN)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OCNPOBKIHIO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_NFFIOEINBBA_OFFSET))(this, PDJLNLCEKJN);
 		}
 
-		::System::Void HDLGEDBNEIP()
+		::System::Void ONABMDBNEEC()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HDLGEDBNEIP_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_ONABMDBNEEC_OFFSET))(this);
 		}
 
-		::System::Void DICGBNHLALG(::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam* FDOPBPMKMIG, ::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA ECMGJGNOMJJ)
+		::System::Boolean PFKDJGJDGFI(::UnityEngine::Transform* PNMMNDFPELC, ::MoleMole::MonoGamepadSelectable* PFFENGCPDCJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam*, ::MoleMole::MonoGamepadVirtualCursor_OOABFKDMAAA))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_DICGBNHLALG_OFFSET))(this, FDOPBPMKMIG, ECMGJGNOMJJ);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Transform*, ::MoleMole::MonoGamepadSelectable*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_PFKDJGJDGFI_OFFSET))(this, PNMMNDFPELC, PFFENGCPDCJ);
 		}
 
-		::System::Void GJLPOKHMOJI()
+		::System::Void DIHKJMGPLHJ(::System::Collections::Generic::List_1<::System::Object*>* IGIMENAAABB)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_GJLPOKHMOJI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_DIHKJMGPLHJ_OFFSET))(this, IGIMENAAABB);
 		}
 
-		::System::Void HOLJCCGECNF(::System::Boolean NPPMJEIPMFC)
+		::System::Boolean NIOFFKALKEK(::UnityEngine::Vector2 LHCBBLIBCLL, ::UnityEngine::Vector2 EDNMPDAPPPK, ::UnityEngine::Vector2 BHHLJGJDFPP, ::UnityEngine::Vector2 POEEHIEMALP, ::UnityEngine::Vector2 NKKCCENNFKD)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_HOLJCCGECNF_OFFSET))(this, NPPMJEIPMFC);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_NIOFFKALKEK_OFFSET))(this, LHCBBLIBCLL, EDNMPDAPPPK, BHHLJGJDFPP, POEEHIEMALP, NKKCCENNFKD);
 		}
 
-		::System::Void OJEHIOPHDBK(::UnityEngine::Vector2 HBEKKMCBGBK, ::System::Boolean HKJAKFAJJLK, ::UnityEngine::Vector2 BHFAGMPDIGJ)
+		::System::Void LIIALGLPOFA(::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam* HEKBPOCGBGG, ::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN PFFENGCPDCJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2, ::System::Boolean, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_OJEHIOPHDBK_OFFSET))(this, HBEKKMCBGBK, HKJAKFAJJLK, BHFAGMPDIGJ);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CIMonoGamepadSelectableTransitionParam*, ::MoleMole::MonoGamepadVirtualCursor_AKKKDFGFONN))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_LIIALGLPOFA_OFFSET))(this, HEKBPOCGBGG, PFFENGCPDCJ);
 		}
 
-		::System::Void AOLBOBMIECN(::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam* CNFJPNDBMAA)
+		::System::Boolean KDNLBNEDKEC(::MoleMole::InputActionEvent JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadVirtualCursor_CCursorTransitionParam*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_AOLBOBMIECN_OFFSET))(this, CNFJPNDBMAA);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_KDNLBNEDKEC_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

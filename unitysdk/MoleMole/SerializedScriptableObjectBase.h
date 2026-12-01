@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
 
-#define MOLEMOLE_SERIALIZEDSCRIPTABLEOBJECTBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x18118FA0)
+#define MOLEMOLE_SERIALIZEDSCRIPTABLEOBJECTBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD6D9C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SerializedScriptableObjectBase_TypeDefinitionIndex = 89199;
+	inline static constexpr unsigned int SerializedScriptableObjectBase_TypeDefinitionIndex = 80507;
 
 	class SerializedScriptableObjectBase : public ::Foundation::MihoyoSerializedScriptableObject
 	{

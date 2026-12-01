@@ -5,10 +5,10 @@
 
 class ParticlesData;
 
-#define PERFRAMEDATA_GET_PARTICLESCOUNT_OFFSET UNITYSDK_OFFSET(0x108B7D90)
-#define PERFRAMEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x108B7F00)
+#define PERFRAMEDATA_GET_PARTICLESCOUNT_OFFSET UNITYSDK_OFFSET(0x101C6940)
+#define PERFRAMEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x101C6AB0)
 
-inline static constexpr unsigned int PerFrameData_TypeDefinitionIndex = 27285;
+inline static constexpr unsigned int PerFrameData_TypeDefinitionIndex = 27182;
 
 class PerFrameData : public ::System::Object
 {

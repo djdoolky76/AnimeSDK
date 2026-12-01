@@ -5,12 +5,12 @@
 namespace MoleMole { class UIGoldMiningDayRewardPageController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIGOLDMININGDAYREWARDPAGECONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18F17B50)
-#define MOLEMOLE_UIGOLDMININGDAYREWARDPAGECONTROLLER___C__DISPLAYCLASS11_0__ONALLRECEIVEBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x18F17B60)
+#define MOLEMOLE_UIGOLDMININGDAYREWARDPAGECONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x196D3100)
+#define MOLEMOLE_UIGOLDMININGDAYREWARDPAGECONTROLLER___C__DISPLAYCLASS11_0__ONALLRECEIVEBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x196D3110)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGoldMiningDayRewardPageController___c__DisplayClass11_0_TypeDefinitionIndex = 52429;
+	inline static constexpr unsigned int UIGoldMiningDayRewardPageController___c__DisplayClass11_0_TypeDefinitionIndex = 44766;
 
 	class UIGoldMiningDayRewardPageController___c__DisplayClass11_0 : public ::System::Object
 	{

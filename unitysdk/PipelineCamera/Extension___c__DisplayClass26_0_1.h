@@ -5,7 +5,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int Extension___c__DisplayClass26_0_1_TypeDefinitionIndex = 36237;
+	inline static constexpr unsigned int Extension___c__DisplayClass26_0_1_TypeDefinitionIndex = 37154;
 
 	template <typename T>
 	class Extension___c__DisplayClass26_0_1 : public ::System::Object

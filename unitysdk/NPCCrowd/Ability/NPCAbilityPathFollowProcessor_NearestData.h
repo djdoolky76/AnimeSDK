@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityPathFollowProcessor_NearestData_TypeDefinitionIndex = 84143;
+	inline static constexpr unsigned int NPCAbilityPathFollowProcessor_NearestData_TypeDefinitionIndex = 42146;
 
 	struct alignas(4) NPCAbilityPathFollowProcessor_NearestData
 	{

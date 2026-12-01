@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define MOLEMOLE_TIMELINE_URPTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0B8D60)
+#define MOLEMOLE_TIMELINE_URPTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1C507180)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int URPTrack_TypeDefinitionIndex = 90249;
+	inline static constexpr unsigned int URPTrack_TypeDefinitionIndex = 58537;
 
 	class URPTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

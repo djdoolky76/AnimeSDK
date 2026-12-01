@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ICGJKOBCLPH.h"
+#include "unitysdk/CMLHKKEJAAB.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIGENERALITEMGETDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18940C10)
+#define MOLEMOLE_UIGENERALITEMGETDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6E5A00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralItemGetDialogContext_TypeDefinitionIndex = 62934;
+	inline static constexpr unsigned int UIGeneralItemGetDialogContext_TypeDefinitionIndex = 83791;
 
 	class UIGeneralItemGetDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Int32 ItemId; // 0x28
-		::ICGJKOBCLPH DialogType; // 0x2C
+		::CMLHKKEJAAB DialogType; // 0x2C
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ScreenOrientation_TypeDefinitionIndex = 5238;
+	inline static constexpr unsigned int ScreenOrientation_TypeDefinitionIndex = 5239;
 
 	enum class ScreenOrientation : ::System::Int32
 	{

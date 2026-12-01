@@ -3,14 +3,14 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CharacterSize_TypeDefinitionIndex = 45784;
+	inline static constexpr unsigned int CharacterSize_TypeDefinitionIndex = 62134;
 
 	enum class CharacterSize : ::System::Int32
 	{
-		Middle = 2,
-		Small = 1,
 		Gigantic = 4,
-		Large = 3,
+		Small = 1,
+		Middle = 2,
 		Tiny = 0,
+		Large = 3,
 	};
 }

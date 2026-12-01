@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MonoUIAnimScroll_ItemDragType_TypeDefinitionIndex = 65049;
+inline static constexpr unsigned int MonoUIAnimScroll_ItemDragType_TypeDefinitionIndex = 87787;
 
 enum class MonoUIAnimScroll_ItemDragType : ::System::Byte
 {

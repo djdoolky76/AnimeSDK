@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_AccountListLoginAccountIcons_TypeDefinitionIndex = 35876;
+	inline static constexpr unsigned int UIConstants_AccountListLoginAccountIcons_TypeDefinitionIndex = 36791;
 
 	class UIConstants_AccountListLoginAccountIcons : public ::System::Object
 	{

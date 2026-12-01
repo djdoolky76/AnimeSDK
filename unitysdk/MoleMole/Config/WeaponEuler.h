@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int WeaponEuler_TypeDefinitionIndex = 40960;
+	inline static constexpr unsigned int WeaponEuler_TypeDefinitionIndex = 70593;
 
 	struct alignas(4) WeaponEuler
 	{

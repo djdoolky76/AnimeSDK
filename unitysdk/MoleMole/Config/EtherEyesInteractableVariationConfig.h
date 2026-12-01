@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_ETHEREYESINTERACTABLEVARIATIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xFACDCF0)
+#define MOLEMOLE_CONFIG_ETHEREYESINTERACTABLEVARIATIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x125BE340)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int EtherEyesInteractableVariationConfig_TypeDefinitionIndex = 53091;
+	inline static constexpr unsigned int EtherEyesInteractableVariationConfig_TypeDefinitionIndex = 50312;
 
 	class EtherEyesInteractableVariationConfig : public ::System::Object
 	{
 	public:
-		::System::Single materialTilingFactor; // 0x10
-		::System::Single particleAmountFactor; // 0x14
-		::System::Single normalParticleAmountFactor; // 0x18
-		::System::Single particleScaleFactor; // 0x1C
-		::System::Single normalParticleScaleFactor; // 0x20
+		::System::Single normalParticleScaleFactor; // 0x10
+		::System::Single particleScaleFactor; // 0x14
+		::System::Single particleAmountFactor; // 0x18
+		::System::Single materialTilingFactor; // 0x1C
+		::System::Single normalParticleAmountFactor; // 0x20
 
 		::System::Void _ctor()
 		{

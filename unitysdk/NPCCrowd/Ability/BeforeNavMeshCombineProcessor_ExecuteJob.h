@@ -23,11 +23,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ABILITY_BEFORENAVMESHCOMBINEPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x596B80)
+#define NPCCROWD_ABILITY_BEFORENAVMESHCOMBINEPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x59B290)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int BeforeNavMeshCombineProcessor_ExecuteJob_TypeDefinitionIndex = 74390;
+	inline static constexpr unsigned int BeforeNavMeshCombineProcessor_ExecuteJob_TypeDefinitionIndex = 40515;
 
 	struct alignas(8) BeforeNavMeshCombineProcessor_ExecuteJob
 	{

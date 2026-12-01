@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int GeneratedCodeInfo_Types_TypeDefinitionIndex = 28596;
+	inline static constexpr unsigned int GeneratedCodeInfo_Types_TypeDefinitionIndex = 29492;
 
 	class GeneratedCodeInfo_Types : public ::System::Object
 	{

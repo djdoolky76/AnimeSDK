@@ -5,24 +5,24 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CAMERAS_CAMERADELAYMOVEDATABLENDDEFINITION_CREATESTANDARDCURVES_OFFSET UNITYSDK_OFFSET(0x6C3FB0)
-#define MOLEMOLE_CAMERAS_CAMERADELAYMOVEDATABLENDDEFINITION_GET_BLENDCURVE_OFFSET UNITYSDK_OFFSET(0x6C3FC0)
-#define MOLEMOLE_CAMERAS_CAMERADELAYMOVEDATABLENDDEFINITION__CCTOR_OFFSET UNITYSDK_OFFSET(0x11E69350)
-#define MOLEMOLE_CAMERAS_CAMERADELAYMOVEDATABLENDDEFINITION__CTOR_OFFSET UNITYSDK_OFFSET(0x6C3F90)
+#define MOLEMOLE_CAMERAS_CAMERADELAYMOVEDATABLENDDEFINITION_CREATESTANDARDCURVES_OFFSET UNITYSDK_OFFSET(0x770090)
+#define MOLEMOLE_CAMERAS_CAMERADELAYMOVEDATABLENDDEFINITION_GET_BLENDCURVE_OFFSET UNITYSDK_OFFSET(0x7700A0)
+#define MOLEMOLE_CAMERAS_CAMERADELAYMOVEDATABLENDDEFINITION__CCTOR_OFFSET UNITYSDK_OFFSET(0x1363C1E0)
+#define MOLEMOLE_CAMERAS_CAMERADELAYMOVEDATABLENDDEFINITION__CTOR_OFFSET UNITYSDK_OFFSET(0x770070)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int CameraDelayMoveDataBlendDefinition_TypeDefinitionIndex = 51572;
+	inline static constexpr unsigned int CameraDelayMoveDataBlendDefinition_TypeDefinitionIndex = 66384;
 
 	struct alignas(8) CameraDelayMoveDataBlendDefinition
 	{
-		static ::MoleMole::Cameras::CameraDelayMoveDataBlendDefinition* StaticGet_DefaultBlendDefinition()
-		{
-			return (::MoleMole::Cameras::CameraDelayMoveDataBlendDefinition*)Il2CppClass::FromTypeDefinitionIndex(CameraDelayMoveDataBlendDefinition_TypeDefinitionIndex)->GetStaticField(0x44A10);
-		}
 		static ::Il2CppArray<::UnityEngine::AnimationCurve*>** StaticGet_sStandardCurves()
 		{
-			return (::Il2CppArray<::UnityEngine::AnimationCurve*>**)Il2CppClass::FromTypeDefinitionIndex(CameraDelayMoveDataBlendDefinition_TypeDefinitionIndex)->GetStaticField(0x44A28);
+			return (::Il2CppArray<::UnityEngine::AnimationCurve*>**)Il2CppClass::FromTypeDefinitionIndex(CameraDelayMoveDataBlendDefinition_TypeDefinitionIndex)->GetStaticField(0x446F0);
+		}
+		static ::MoleMole::Cameras::CameraDelayMoveDataBlendDefinition* StaticGet_DefaultBlendDefinition()
+		{
+			return (::MoleMole::Cameras::CameraDelayMoveDataBlendDefinition*)Il2CppClass::FromTypeDefinitionIndex(CameraDelayMoveDataBlendDefinition_TypeDefinitionIndex)->GetStaticField(0x446F8);
 		}
 		::MoleMole::Cameras::CameraDelayMoveDataBlendDefinition_Style m_Style; // 0x10
 		::System::Single m_Time; // 0x14

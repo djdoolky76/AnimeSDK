@@ -10,11 +10,11 @@ namespace MoleMole::Config { class ConfigSideScrollingCamera; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGSIDESCROLLINGLEVEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1A03C1F0)
+#define MOLEMOLE_CONFIG_CONFIGSIDESCROLLINGLEVEL__CTOR_OFFSET UNITYSDK_OFFSET(0x18CB7470)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSideScrollingLevel_TypeDefinitionIndex = 70248;
+	inline static constexpr unsigned int ConfigSideScrollingLevel_TypeDefinitionIndex = 86151;
 
 	class ConfigSideScrollingLevel : public ::Foundation::MihoyoSerializedScriptableObject
 	{

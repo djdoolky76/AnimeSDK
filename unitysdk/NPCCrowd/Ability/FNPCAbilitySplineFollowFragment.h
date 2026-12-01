@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ABILITY_FNPCABILITYSPLINEFOLLOWFRAGMENT_GET_ENABLE_OFFSET UNITYSDK_OFFSET(0x3583D0)
-#define NPCCROWD_ABILITY_FNPCABILITYSPLINEFOLLOWFRAGMENT_SETENABLE_OFFSET UNITYSDK_OFFSET(0x591650)
+#define NPCCROWD_ABILITY_FNPCABILITYSPLINEFOLLOWFRAGMENT_GET_ENABLE_OFFSET UNITYSDK_OFFSET(0x398D50)
+#define NPCCROWD_ABILITY_FNPCABILITYSPLINEFOLLOWFRAGMENT_SETENABLE_OFFSET UNITYSDK_OFFSET(0x746490)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int FNPCAbilitySplineFollowFragment_TypeDefinitionIndex = 72209;
+	inline static constexpr unsigned int FNPCAbilitySplineFollowFragment_TypeDefinitionIndex = 68888;
 
 	struct alignas(4) FNPCAbilitySplineFollowFragment
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ENPCAvatarExtAttachedItem_TypeDefinitionIndex = 80141;
+inline static constexpr unsigned int ENPCAvatarExtAttachedItem_TypeDefinitionIndex = 91617;
 
 enum class ENPCAvatarExtAttachedItem : ::System::Int32
 {

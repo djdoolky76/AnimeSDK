@@ -3,7 +3,7 @@
 
 namespace Foundation::DataStructures
 {
-	inline static constexpr unsigned int IWellKnownStringEqualityComparer_TypeDefinitionIndex = 8516;
+	inline static constexpr unsigned int IWellKnownStringEqualityComparer_TypeDefinitionIndex = 8178;
 
 	class IWellKnownStringEqualityComparer
 	{

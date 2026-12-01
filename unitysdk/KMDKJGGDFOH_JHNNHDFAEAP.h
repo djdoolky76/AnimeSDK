@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class IGGOILOHOCP_BACKCCCHJJI;
+
+#define KMDKJGGDFOH_JHNNHDFAEAP_HDFLFOILEKI_OFFSET UNITYSDK_OFFSET(0x1A6ED0B0)
+#define KMDKJGGDFOH_JHNNHDFAEAP_PDNDDNALHIG_OFFSET UNITYSDK_OFFSET(0x1A6ECFF0)
+#define KMDKJGGDFOH_JHNNHDFAEAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1A6ECFE0)
+
+inline static constexpr unsigned int KMDKJGGDFOH_JHNNHDFAEAP_TypeDefinitionIndex = 52829;
+
+class KMDKJGGDFOH_JHNNHDFAEAP : public ::System::Object
+{
+public:
+	::System::Int32 CHECOHPJJCI; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KMDKJGGDFOH_JHNNHDFAEAP__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean PDNDDNALHIG(::IGGOILOHOCP_BACKCCCHJJI* EAHHFJCEMID)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::IGGOILOHOCP_BACKCCCHJJI*))((::PBYTE)hIl2Cpp + KMDKJGGDFOH_JHNNHDFAEAP_PDNDDNALHIG_OFFSET))(this, EAHHFJCEMID);
+	}
+
+	::System::Boolean HDFLFOILEKI(::IGGOILOHOCP_BACKCCCHJJI* EAHHFJCEMID)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::IGGOILOHOCP_BACKCCCHJJI*))((::PBYTE)hIl2Cpp + KMDKJGGDFOH_JHNNHDFAEAP_HDFLFOILEKI_OFFSET))(this, EAHHFJCEMID);
+	}
+};

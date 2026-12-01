@@ -5,11 +5,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIRECYCLEDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15D45280)
+#define MOLEMOLE_UIRECYCLEDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B7AA100)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRecycleDialogContext_TypeDefinitionIndex = 90560;
+	inline static constexpr unsigned int UIRecycleDialogContext_TypeDefinitionIndex = 47329;
 
 	class UIRecycleDialogContext : public ::MoleMole::UIControllerContextBase
 	{

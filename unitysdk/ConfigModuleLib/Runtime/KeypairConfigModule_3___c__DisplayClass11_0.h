@@ -10,7 +10,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int KeypairConfigModule_3___c__DisplayClass11_0_TypeDefinitionIndex = 7882;
+	inline static constexpr unsigned int KeypairConfigModule_3___c__DisplayClass11_0_TypeDefinitionIndex = 8147;
 
 	template <typename T1, typename T2, typename T3>
 	class KeypairConfigModule_3___c__DisplayClass11_0 : public ::System::Object

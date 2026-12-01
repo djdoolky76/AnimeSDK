@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkAudioAPI_TypeDefinitionIndex = 33203;
+inline static constexpr unsigned int AkAudioAPI_TypeDefinitionIndex = 34111;
 
 enum class AkAudioAPI : ::System::Int32
 {

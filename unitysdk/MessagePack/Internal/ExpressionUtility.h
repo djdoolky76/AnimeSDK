@@ -7,12 +7,12 @@ namespace System::Linq::Expressions { class LambdaExpression; }
 namespace System::Linq::Expressions { template <typename T> class Expression_1; }
 namespace System::Reflection { class MethodInfo; }
 
-#define MESSAGEPACK_INTERNAL_EXPRESSIONUTILITY_GETMETHODINFOCORE_OFFSET UNITYSDK_OFFSET(0x1DE9E9A0)
-#define MESSAGEPACK_INTERNAL_EXPRESSIONUTILITY_GETMETHODINFO_1_OFFSET UNITYSDK_OFFSET(0x1DE9EA40)
+#define MESSAGEPACK_INTERNAL_EXPRESSIONUTILITY_GETMETHODINFOCORE_OFFSET UNITYSDK_OFFSET(0x1F4EBEA0)
+#define MESSAGEPACK_INTERNAL_EXPRESSIONUTILITY_GETMETHODINFO_1_OFFSET UNITYSDK_OFFSET(0x1F4EBF40)
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int ExpressionUtility_TypeDefinitionIndex = 30189;
+	inline static constexpr unsigned int ExpressionUtility_TypeDefinitionIndex = 30659;
 
 	class ExpressionUtility : public ::System::Object
 	{

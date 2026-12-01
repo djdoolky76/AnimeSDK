@@ -3,7 +3,7 @@
 
 namespace ParadoxNotion
 {
-	inline static constexpr unsigned int ButtonKeys_TypeDefinitionIndex = 30243;
+	inline static constexpr unsigned int ButtonKeys_TypeDefinitionIndex = 30735;
 
 	enum class ButtonKeys : ::System::Int32
 	{

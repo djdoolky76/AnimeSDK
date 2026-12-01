@@ -8,23 +8,23 @@ namespace MoleMole { class UIHollowMainPageController; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::UI { class Image; }
 
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER_CARDSLOT_REFRESHMUTE_OFFSET UNITYSDK_OFFSET(0x18F2B7C0)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER_CARDSLOT_SETCARD_OFFSET UNITYSDK_OFFSET(0x18F2B6A0)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER_CARDSLOT_SETEMPTY_OFFSET UNITYSDK_OFFSET(0x18F2B620)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER_CARDSLOT_SETSCALE_OFFSET UNITYSDK_OFFSET(0x18F2B730)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER_CARDSLOT__CTOR_OFFSET UNITYSDK_OFFSET(0x18F2B470)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER_CARDSLOT_REFRESHMUTE_OFFSET UNITYSDK_OFFSET(0x1C64D380)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER_CARDSLOT_SETCARD_OFFSET UNITYSDK_OFFSET(0x1C64D260)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER_CARDSLOT_SETEMPTY_OFFSET UNITYSDK_OFFSET(0x1C64D1E0)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER_CARDSLOT_SETSCALE_OFFSET UNITYSDK_OFFSET(0x1C64D2F0)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER_CARDSLOT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C64D030)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainPageController_CardSlot_TypeDefinitionIndex = 84631;
+	inline static constexpr unsigned int UIHollowMainPageController_CardSlot_TypeDefinitionIndex = 71885;
 
 	class UIHollowMainPageController_CardSlot : public ::System::Object
 	{
 	public:
-		::MoleMole::UIHollowMainPageController* page; // 0x10
-		::UnityEngine::RectTransform* transform; // 0x18
-		::UnityEngine::UI::Image* cardImg; // 0x20
-		::MoleMole::UIHollowCardItemBtnWidgetController* ctrl; // 0x28
+		::MoleMole::UIHollowCardItemBtnWidgetController* ctrl; // 0x10
+		::MoleMole::UIHollowMainPageController* page; // 0x18
+		::UnityEngine::RectTransform* transform; // 0x20
+		::UnityEngine::UI::Image* cardImg; // 0x28
 		::System::Int32 itemid; // 0x30
 
 		::System::Void _ctor(::System::Int32 itemid, ::UnityEngine::RectTransform* transform, ::MoleMole::UIHollowMainPageController* page)

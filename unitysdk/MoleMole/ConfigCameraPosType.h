@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigCameraPosType_TypeDefinitionIndex = 85828;
+	inline static constexpr unsigned int ConfigCameraPosType_TypeDefinitionIndex = 80130;
 
 	enum class ConfigCameraPosType : ::System::Int32
 	{
+		LocalPos = 1,
 		SpecialCamera = 2,
 		WorldPos = 0,
-		LocalPos = 1,
 	};
 }

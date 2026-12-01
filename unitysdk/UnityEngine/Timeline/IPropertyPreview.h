@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int IPropertyPreview_TypeDefinitionIndex = 32524;
+	inline static constexpr unsigned int IPropertyPreview_TypeDefinitionIndex = 33432;
 
 	class IPropertyPreview
 	{

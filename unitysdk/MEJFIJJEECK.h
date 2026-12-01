@@ -1,0 +1,76 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JOOBPEFKFEF.h"
+
+class HGMOKPGFINB;
+class OPNKAKIIGKE;
+namespace MoleMole { class UIBaseController; }
+
+#define MEJFIJJEECK_ADDLJEBJNJJ_OFFSET UNITYSDK_OFFSET(0x1D365870)
+#define MEJFIJJEECK_BBGEIKONFPI_OFFSET UNITYSDK_OFFSET(0x1D365A90)
+#define MEJFIJJEECK_CGMNICEHHLM_OFFSET UNITYSDK_OFFSET(0x1D365A30)
+#define MEJFIJJEECK_DDJPFPHACCL_OFFSET UNITYSDK_OFFSET(0x1D365A80)
+#define MEJFIJJEECK_HLCLOLGAJFC_OFFSET UNITYSDK_OFFSET(0x1D3657B0)
+#define MEJFIJJEECK_HMBFINGGIFD_OFFSET UNITYSDK_OFFSET(0x1D365830)
+#define MEJFIJJEECK_JPKMICHJBOC_OFFSET UNITYSDK_OFFSET(0x1D365BD0)
+#define MEJFIJJEECK_LCKOCAHFOEH_OFFSET UNITYSDK_OFFSET(0x1D365B20)
+#define MEJFIJJEECK_MJKOGBPEPEI_OFFSET UNITYSDK_OFFSET(0x1D365B40)
+#define MEJFIJJEECK__CTOR_OFFSET UNITYSDK_OFFSET(0x1D365A70)
+
+inline static constexpr unsigned int MEJFIJJEECK_TypeDefinitionIndex = 86421;
+
+class MEJFIJJEECK : public ::JOOBPEFKFEF
+{
+public:
+	::OPNKAKIIGKE* EGJECNMMFDM; // 0x88
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MEJFIJJEECK__CTOR_OFFSET))(this);
+	}
+
+	::System::Void HLCLOLGAJFC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MEJFIJJEECK_HLCLOLGAJFC_OFFSET))(this);
+	}
+
+	::System::Void HMBFINGGIFD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MEJFIJJEECK_HMBFINGGIFD_OFFSET))(this);
+	}
+
+	::HGMOKPGFINB* ADDLJEBJNJJ()
+	{
+		return ((::HGMOKPGFINB*(*)(::PVOID))((::PBYTE)hIl2Cpp + MEJFIJJEECK_ADDLJEBJNJJ_OFFSET))(this);
+	}
+
+	::System::Void CGMNICEHHLM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MEJFIJJEECK_CGMNICEHHLM_OFFSET))(this);
+	}
+
+	::HGMOKPGFINB* DDJPFPHACCL()
+	{
+		return ((::HGMOKPGFINB*(*)(::PVOID))((::PBYTE)hIl2Cpp + MEJFIJJEECK_DDJPFPHACCL_OFFSET))(this);
+	}
+
+	::System::Void BBGEIKONFPI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MEJFIJJEECK_BBGEIKONFPI_OFFSET))(this);
+	}
+
+	::MoleMole::UIBaseController* LCKOCAHFOEH()
+	{
+		return ((::MoleMole::UIBaseController*(*)(::PVOID))((::PBYTE)hIl2Cpp + MEJFIJJEECK_LCKOCAHFOEH_OFFSET))(this);
+	}
+
+	::System::Void MJKOGBPEPEI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MEJFIJJEECK_MJKOGBPEPEI_OFFSET))(this);
+	}
+
+	::System::Void JPKMICHJBOC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MEJFIJJEECK_JPKMICHJBOC_OFFSET))(this);
+	}
+};

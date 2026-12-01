@@ -6,7 +6,7 @@ namespace System::Reflection { class MethodInfo; }
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int UnityEventEx_1_TypeDefinitionIndex = 28382;
+	inline static constexpr unsigned int UnityEventEx_1_TypeDefinitionIndex = 29278;
 
 	template <typename T>
 	class UnityEventEx_1

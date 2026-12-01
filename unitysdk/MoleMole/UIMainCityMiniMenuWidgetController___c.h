@@ -5,24 +5,24 @@
 namespace MoleMole { class UIGeneralNewsBubbleRowWidgetController; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIMAINCITYMINIMENUWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19043AE0)
-#define MOLEMOLE_UIMAINCITYMINIMENUWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19043B20)
-#define MOLEMOLE_UIMAINCITYMINIMENUWIDGETCONTROLLER___C__HASFAIRY_B__55_0_OFFSET UNITYSDK_OFFSET(0x19043B30)
+#define MOLEMOLE_UIMAINCITYMINIMENUWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19E9D8E0)
+#define MOLEMOLE_UIMAINCITYMINIMENUWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19E9D920)
+#define MOLEMOLE_UIMAINCITYMINIMENUWIDGETCONTROLLER___C__HASFAIRY_B__55_0_OFFSET UNITYSDK_OFFSET(0x19E9D930)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMiniMenuWidgetController___c_TypeDefinitionIndex = 68969;
+	inline static constexpr unsigned int UIMainCityMiniMenuWidgetController___c_TypeDefinitionIndex = 42199;
 
 	class UIMainCityMiniMenuWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::MoleMole::UIGeneralNewsBubbleRowWidgetController*, ::System::Boolean>** StaticGet___9__55_0()
 		{
-			return (::System::Func_2<::MoleMole::UIGeneralNewsBubbleRowWidgetController*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIMainCityMiniMenuWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4C4B0);
+			return (::System::Func_2<::MoleMole::UIGeneralNewsBubbleRowWidgetController*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIMainCityMiniMenuWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BF90);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIMainCityMiniMenuWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4C4B8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIMainCityMiniMenuWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4BF98);
 		}
 
 		static ::System::Void _cctor()

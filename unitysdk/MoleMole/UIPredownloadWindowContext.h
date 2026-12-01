@@ -4,11 +4,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIPREDOWNLOADWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x186EE700)
+#define MOLEMOLE_UIPREDOWNLOADWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18AAB650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPredownloadWindowContext_TypeDefinitionIndex = 38791;
+	inline static constexpr unsigned int UIPredownloadWindowContext_TypeDefinitionIndex = 97132;
 
 	class UIPredownloadWindowContext : public ::MoleMole::UIControllerContextBase
 	{

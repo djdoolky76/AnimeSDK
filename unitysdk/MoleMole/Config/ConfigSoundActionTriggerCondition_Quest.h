@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class EIOKLKEJAME;
+class FJOCMCHCHEP;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_QUEST_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1A768EA0)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_QUEST_GET_INSPECTORLABEL_OFFSET UNITYSDK_OFFSET(0x1A768E60)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_QUEST__CTOR_OFFSET UNITYSDK_OFFSET(0x1A769240)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_QUEST_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1BEA5E20)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_QUEST_GET_INSPECTORLABEL_OFFSET UNITYSDK_OFFSET(0x1BEA5DE0)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_QUEST__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEA61C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSoundActionTriggerCondition_Quest_TypeDefinitionIndex = 70017;
+	inline static constexpr unsigned int ConfigSoundActionTriggerCondition_Quest_TypeDefinitionIndex = 76067;
 
 	class ConfigSoundActionTriggerCondition_Quest : public ::System::Object
 	{
@@ -29,9 +29,9 @@ namespace MoleMole::Config
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_QUEST_GET_INSPECTORLABEL_OFFSET))(this);
 		}
 
-		::System::Boolean Evaluate(::EIOKLKEJAME* context)
+		::System::Boolean Evaluate(::FJOCMCHCHEP* context)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EIOKLKEJAME*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_QUEST_EVALUATE_OFFSET))(this, context);
+			return ((::System::Boolean(*)(::PVOID, ::FJOCMCHCHEP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_QUEST_EVALUATE_OFFSET))(this, context);
 		}
 	};
 }

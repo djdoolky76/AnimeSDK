@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Camera_TypeDefinitionIndex = 35211;
+	inline static constexpr unsigned int MHYSDKC_Camera_TypeDefinitionIndex = 36119;
 
 	class MHYSDKC_Camera : public ::System::Object
 	{

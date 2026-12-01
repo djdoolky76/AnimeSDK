@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class KHCMGKKBMNH;
+
+#define EPFLLEJAAFO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1BAE3050)
+#define EPFLLEJAAFO_FBJAEFIDKAG_OFFSET UNITYSDK_OFFSET(0x1BAE2DF0)
+#define EPFLLEJAAFO_FCMCFAJKCED_OFFSET UNITYSDK_OFFSET(0x1BAE3100)
+#define EPFLLEJAAFO_IOKCHACEOPN_OFFSET UNITYSDK_OFFSET(0x1BAE30A0)
+#define EPFLLEJAAFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1BAE3090)
+
+inline static constexpr unsigned int EPFLLEJAAFO_TypeDefinitionIndex = 65147;
+
+class EPFLLEJAAFO : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPFLLEJAAFO__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 FBJAEFIDKAG(::KHCMGKKBMNH*& IJEHCGFPEAD, ::KHCMGKKBMNH*& JMHODHHDJBF)
+	{
+		return ((::System::Int32(*)(::PVOID, ::KHCMGKKBMNH*&, ::KHCMGKKBMNH*&))((::PBYTE)hIl2Cpp + EPFLLEJAAFO_FBJAEFIDKAG_OFFSET))(this, IJEHCGFPEAD, JMHODHHDJBF);
+	}
+
+	::System::Void Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPFLLEJAAFO_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Int32 IOKCHACEOPN(::KHCMGKKBMNH*& IJEHCGFPEAD, ::KHCMGKKBMNH*& JMHODHHDJBF)
+	{
+		return ((::System::Int32(*)(::PVOID, ::KHCMGKKBMNH*&, ::KHCMGKKBMNH*&))((::PBYTE)hIl2Cpp + EPFLLEJAAFO_IOKCHACEOPN_OFFSET))(this, IJEHCGFPEAD, JMHODHHDJBF);
+	}
+
+	static ::EPFLLEJAAFO* FCMCFAJKCED()
+	{
+		return ((::EPFLLEJAAFO*(*)())((::PBYTE)hIl2Cpp + EPFLLEJAAFO_FCMCFAJKCED_OFFSET))();
+	}
+};

@@ -4,17 +4,17 @@
 #include "unitysdk/NPCCrowd/Animation/AnimationSubManager_TwoBonesIKControl.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_IKCONTROLDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0xF144540)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_IKCONTROLDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0xE58AA30)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_IKControlData_TypeDefinitionIndex = 81146;
+	inline static constexpr unsigned int AnimationSubManager_IKControlData_TypeDefinitionIndex = 84386;
 
 	struct alignas(4) AnimationSubManager_IKControlData
 	{
 		static ::NPCCrowd::Animation::AnimationSubManager_IKControlData* StaticGet_Default()
 		{
-			return (::NPCCrowd::Animation::AnimationSubManager_IKControlData*)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_IKControlData_TypeDefinitionIndex)->GetStaticField(0xB7B0);
+			return (::NPCCrowd::Animation::AnimationSubManager_IKControlData*)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_IKControlData_TypeDefinitionIndex)->GetStaticField(0xC1B0);
 		}
 		::NPCCrowd::Animation::AnimationSubManager_LookAtIKControl LookAt; // 0x10
 		::NPCCrowd::Animation::AnimationSubManager_TwoBonesIKControl LeftHand; // 0x48

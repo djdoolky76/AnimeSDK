@@ -6,12 +6,12 @@
 namespace System { class String; }
 namespace ToolBuddy::ThirdParty::VectorGraphics { class SVGPropertySheet; }
 
-#define TOOLBUDDY_THIRDPARTY_VECTORGRAPHICS_SVGSTYLESHEET___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE8CB70)
-#define TOOLBUDDY_THIRDPARTY_VECTORGRAPHICS_SVGSTYLESHEET___C__DISPLAYCLASS3_0__SET_ITEM_B__0_OFFSET UNITYSDK_OFFSET(0x1DE8CC50)
+#define TOOLBUDDY_THIRDPARTY_VECTORGRAPHICS_SVGSTYLESHEET___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F42E3F0)
+#define TOOLBUDDY_THIRDPARTY_VECTORGRAPHICS_SVGSTYLESHEET___C__DISPLAYCLASS3_0__SET_ITEM_B__0_OFFSET UNITYSDK_OFFSET(0x1F42E4D0)
 
 namespace ToolBuddy::ThirdParty::VectorGraphics
 {
-	inline static constexpr unsigned int SVGStyleSheet___c__DisplayClass3_0_TypeDefinitionIndex = 31205;
+	inline static constexpr unsigned int SVGStyleSheet___c__DisplayClass3_0_TypeDefinitionIndex = 32114;
 
 	class SVGStyleSheet___c__DisplayClass3_0 : public ::System::Object
 	{

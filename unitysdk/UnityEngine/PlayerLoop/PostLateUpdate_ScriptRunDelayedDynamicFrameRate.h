@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_ScriptRunDelayedDynamicFrameRate_TypeDefinitionIndex = 5631;
+	inline static constexpr unsigned int PostLateUpdate_ScriptRunDelayedDynamicFrameRate_TypeDefinitionIndex = 5634;
 
 	struct alignas(4) PostLateUpdate_ScriptRunDelayedDynamicFrameRate
 	{

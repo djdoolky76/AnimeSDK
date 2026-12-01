@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIBaseAnimator.h"
 
-#define MOLEMOLE_UIAVATARANIMATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1964DC10)
+#define MOLEMOLE_UIAVATARANIMATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1C42CAA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAvatarAnimator_TypeDefinitionIndex = 83151;
+	inline static constexpr unsigned int UIAvatarAnimator_TypeDefinitionIndex = 60873;
 
 	class UIAvatarAnimator : public ::MoleMole::UIBaseAnimator
 	{

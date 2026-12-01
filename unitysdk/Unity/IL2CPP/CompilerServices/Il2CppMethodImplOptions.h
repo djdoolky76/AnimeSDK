@@ -3,7 +3,7 @@
 
 namespace Unity::IL2CPP::CompilerServices
 {
-	inline static constexpr unsigned int Il2CppMethodImplOptions_TypeDefinitionIndex = 6914;
+	inline static constexpr unsigned int Il2CppMethodImplOptions_TypeDefinitionIndex = 6917;
 
 	enum class Il2CppMethodImplOptions : ::System::Int32
 	{

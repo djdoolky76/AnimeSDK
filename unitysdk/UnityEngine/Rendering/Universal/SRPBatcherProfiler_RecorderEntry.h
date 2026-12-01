@@ -5,18 +5,18 @@
 namespace System { class String; }
 namespace UnityEngine::Profiling { class Recorder; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SRPBATCHERPROFILER_RECORDERENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F48D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SRPBATCHERPROFILER_RECORDERENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFCE6B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SRPBatcherProfiler_RecorderEntry_TypeDefinitionIndex = 26632;
+	inline static constexpr unsigned int SRPBatcherProfiler_RecorderEntry_TypeDefinitionIndex = 27150;
 
 	class SRPBatcherProfiler_RecorderEntry : public ::System::Object
 	{
 	public:
 		::UnityEngine::Profiling::Recorder* recorder; // 0x10
-		::System::String* name; // 0x18
-		::System::String* oldName; // 0x20
+		::System::String* oldName; // 0x18
+		::System::String* name; // 0x20
 		::System::Int32 callCount; // 0x28
 		::System::Single accTime; // 0x2C
 

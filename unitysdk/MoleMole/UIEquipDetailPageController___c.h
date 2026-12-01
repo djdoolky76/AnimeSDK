@@ -4,24 +4,24 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIEQUIPDETAILPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1706AB50)
-#define MOLEMOLE_UIEQUIPDETAILPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1706AB90)
-#define MOLEMOLE_UIEQUIPDETAILPAGECONTROLLER___C__ONMAINBTNCLICKED_B__52_0_OFFSET UNITYSDK_OFFSET(0x1706ABA0)
+#define MOLEMOLE_UIEQUIPDETAILPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19687870)
+#define MOLEMOLE_UIEQUIPDETAILPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x196878B0)
+#define MOLEMOLE_UIEQUIPDETAILPAGECONTROLLER___C__ONMAINBTNCLICKED_B__52_0_OFFSET UNITYSDK_OFFSET(0x196878C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIEquipDetailPageController___c_TypeDefinitionIndex = 46301;
+	inline static constexpr unsigned int UIEquipDetailPageController___c_TypeDefinitionIndex = 86411;
 
 	class UIEquipDetailPageController___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__52_0()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIEquipDetailPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AB20);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIEquipDetailPageController___c_TypeDefinitionIndex)->GetStaticField(0x49AD0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIEquipDetailPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AB28);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIEquipDetailPageController___c_TypeDefinitionIndex)->GetStaticField(0x49AD8);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimMoveState_TypeDefinitionIndex = 81751;
+	inline static constexpr unsigned int AnimMoveState_TypeDefinitionIndex = 75691;
 
 	enum class AnimMoveState : ::System::Int32
 	{

@@ -8,22 +8,22 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT_GETCONFIG_OFFSET UNITYSDK_OFFSET(0x131E55E0)
-#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x131E5FF0)
-#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT_RELOADFROMFILE_OFFSET UNITYSDK_OFFSET(0x131E5940)
-#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT__CCTOR_OFFSET UNITYSDK_OFFSET(0x131E61E0)
-#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT__CTOR_OFFSET UNITYSDK_OFFSET(0x131E6100)
+#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT_GETCONFIG_OFFSET UNITYSDK_OFFSET(0x145327C0)
+#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x145331D0)
+#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT_RELOADFROMFILE_OFFSET UNITYSDK_OFFSET(0x14532B20)
+#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT__CCTOR_OFFSET UNITYSDK_OFFSET(0x145333C0)
+#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT__CTOR_OFFSET UNITYSDK_OFFSET(0x145332E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHighLightAirCombat_TypeDefinitionIndex = 60828;
+	inline static constexpr unsigned int ConfigHighLightAirCombat_TypeDefinitionIndex = 47019;
 
 	class ConfigHighLightAirCombat : public ::Foundation::MihoyoSerializedScriptableObject
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Config::HighLightAirCombatConfig*>** StaticGet__dicRuntimeHighLightAirCombatConfigs()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Config::HighLightAirCombatConfig*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigHighLightAirCombat_TypeDefinitionIndex)->GetStaticField(0x41A40);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Config::HighLightAirCombatConfig*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigHighLightAirCombat_TypeDefinitionIndex)->GetStaticField(0x4B9B0);
 		}
 		// static const ::System::String* DEFAULT_KEY; // 0x0
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Config::HighLightAirCombatConfig*>* DicHighLightAirCombatConfigs; // 0x58

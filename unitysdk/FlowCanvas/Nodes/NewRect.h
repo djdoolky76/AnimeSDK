@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rect.h"
 
-#define FLOWCANVAS_NODES_NEWRECT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F2F92C0)
-#define FLOWCANVAS_NODES_NEWRECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F92F0)
+#define FLOWCANVAS_NODES_NEWRECT_INVOKE_OFFSET UNITYSDK_OFFSET(0x209E3F10)
+#define FLOWCANVAS_NODES_NEWRECT__CTOR_OFFSET UNITYSDK_OFFSET(0x209E3F40)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int NewRect_TypeDefinitionIndex = 30611;
+	inline static constexpr unsigned int NewRect_TypeDefinitionIndex = 30251;
 
 	class NewRect
 	{

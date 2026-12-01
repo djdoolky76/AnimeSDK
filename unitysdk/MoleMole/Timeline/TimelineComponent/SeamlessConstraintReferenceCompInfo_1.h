@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace MoleMole::Timeline::TimelineComponent
 {
-	inline static constexpr unsigned int SeamlessConstraintReferenceCompInfo_1_TypeDefinitionIndex = 44291;
+	inline static constexpr unsigned int SeamlessConstraintReferenceCompInfo_1_TypeDefinitionIndex = 67258;
 
 	template <typename T>
 	class SeamlessConstraintReferenceCompInfo_1 : public ::MoleMole::Timeline::TimelineComponent::SeamlessBaseReferenceCompInfo

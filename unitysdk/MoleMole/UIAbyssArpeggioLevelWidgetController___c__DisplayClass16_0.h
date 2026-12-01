@@ -2,29 +2,29 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class AJPMAGNBPNF;
+class DLODBCOOBCM;
 namespace MoleMole { class UIAbyssArpeggioLevelWidgetController; }
 namespace System { class Action; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIABYSSARPEGGIOLEVELWIDGETCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A111950)
-#define MOLEMOLE_UIABYSSARPEGGIOLEVELWIDGETCONTROLLER___C__DISPLAYCLASS16_0__REFRESHSWEEPBTN_B__0_OFFSET UNITYSDK_OFFSET(0x1A111960)
-#define MOLEMOLE_UIABYSSARPEGGIOLEVELWIDGETCONTROLLER___C__DISPLAYCLASS16_0__REFRESHSWEEPBTN_B__1_OFFSET UNITYSDK_OFFSET(0x1A112190)
-#define MOLEMOLE_UIABYSSARPEGGIOLEVELWIDGETCONTROLLER___C__DISPLAYCLASS16_0__REFRESHSWEEPBTN_B__2_OFFSET UNITYSDK_OFFSET(0x1A1122F0)
-#define MOLEMOLE_UIABYSSARPEGGIOLEVELWIDGETCONTROLLER___C__DISPLAYCLASS16_0__REFRESHSWEEPBTN_B__3_OFFSET UNITYSDK_OFFSET(0x1A1123A0)
+#define MOLEMOLE_UIABYSSARPEGGIOLEVELWIDGETCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B157CC0)
+#define MOLEMOLE_UIABYSSARPEGGIOLEVELWIDGETCONTROLLER___C__DISPLAYCLASS16_0__REFRESHSWEEPBTN_B__0_OFFSET UNITYSDK_OFFSET(0x1B157CD0)
+#define MOLEMOLE_UIABYSSARPEGGIOLEVELWIDGETCONTROLLER___C__DISPLAYCLASS16_0__REFRESHSWEEPBTN_B__1_OFFSET UNITYSDK_OFFSET(0x1B158500)
+#define MOLEMOLE_UIABYSSARPEGGIOLEVELWIDGETCONTROLLER___C__DISPLAYCLASS16_0__REFRESHSWEEPBTN_B__2_OFFSET UNITYSDK_OFFSET(0x1B158660)
+#define MOLEMOLE_UIABYSSARPEGGIOLEVELWIDGETCONTROLLER___C__DISPLAYCLASS16_0__REFRESHSWEEPBTN_B__3_OFFSET UNITYSDK_OFFSET(0x1B158710)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssArpeggioLevelWidgetController___c__DisplayClass16_0_TypeDefinitionIndex = 49337;
+	inline static constexpr unsigned int UIAbyssArpeggioLevelWidgetController___c__DisplayClass16_0_TypeDefinitionIndex = 84247;
 
 	class UIAbyssArpeggioLevelWidgetController___c__DisplayClass16_0 : public ::System::Object
 	{
 	public:
-		::System::Action* __9__2; // 0x10
-		::UnityEngine::Events::UnityAction* __9__1; // 0x18
-		::MoleMole::UIAbyssArpeggioLevelWidgetController* __4__this; // 0x20
-		::System::Action* __9__3; // 0x28
-		::AJPMAGNBPNF* _levelCfg; // 0x30
+		::MoleMole::UIAbyssArpeggioLevelWidgetController* __4__this; // 0x10
+		::System::Action* __9__3; // 0x18
+		::System::Action* __9__2; // 0x20
+		::DLODBCOOBCM* _levelCfg; // 0x28
+		::UnityEngine::Events::UnityAction* __9__1; // 0x30
 		::System::Int32 itemCount; // 0x38
 		::System::Boolean canSweep; // 0x3C
 		::System::Byte _padding0[0x3];

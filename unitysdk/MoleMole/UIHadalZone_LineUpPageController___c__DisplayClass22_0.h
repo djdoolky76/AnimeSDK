@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class NOAHNKGLKKG;
+class GJCPMJKKJEC;
 
-#define MOLEMOLE_UIHADALZONE_LINEUPPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x175B3FF0)
-#define MOLEMOLE_UIHADALZONE_LINEUPPAGECONTROLLER___C__DISPLAYCLASS22_0___REFRESHLAYER_B__0_OFFSET UNITYSDK_OFFSET(0x175B4000)
+#define MOLEMOLE_UIHADALZONE_LINEUPPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x187FC600)
+#define MOLEMOLE_UIHADALZONE_LINEUPPAGECONTROLLER___C__DISPLAYCLASS22_0___REFRESHLAYER_B__0_OFFSET UNITYSDK_OFFSET(0x187FC610)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHadalZone_LineUpPageController___c__DisplayClass22_0_TypeDefinitionIndex = 68384;
+	inline static constexpr unsigned int UIHadalZone_LineUpPageController___c__DisplayClass22_0_TypeDefinitionIndex = 56201;
 
 	class UIHadalZone_LineUpPageController___c__DisplayClass22_0 : public ::System::Object
 	{
@@ -21,9 +21,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHADALZONE_LINEUPPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean __RefreshLayer_b__0(::NOAHNKGLKKG* t)
+		::System::Boolean __RefreshLayer_b__0(::GJCPMJKKJEC* t)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::NOAHNKGLKKG*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHADALZONE_LINEUPPAGECONTROLLER___C__DISPLAYCLASS22_0___REFRESHLAYER_B__0_OFFSET))(this, t);
+			return ((::System::Boolean(*)(::PVOID, ::GJCPMJKKJEC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHADALZONE_LINEUPPAGECONTROLLER___C__DISPLAYCLASS22_0___REFRESHLAYER_B__0_OFFSET))(this, t);
 		}
 	};
 }

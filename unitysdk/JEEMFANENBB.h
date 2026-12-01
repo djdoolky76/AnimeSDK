@@ -1,0 +1,110 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HIAEIBFEPPL.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace System { class String; }
+template <typename T> class PALBHFKANAL_1;
+
+#define JEEMFANENBB_BHFHBKGLGOL_OFFSET UNITYSDK_OFFSET(0x14D92490)
+#define JEEMFANENBB_BNAEBGCGAEL_OFFSET UNITYSDK_OFFSET(0x14D92C80)
+#define JEEMFANENBB_HFAABEPLHOP_OFFSET UNITYSDK_OFFSET(0x14D928D0)
+#define JEEMFANENBB_HIGAODEDBOA_OFFSET UNITYSDK_OFFSET(0x14D92930)
+#define JEEMFANENBB_HMLHHEILJEN_OFFSET UNITYSDK_OFFSET(0x14D92940)
+#define JEEMFANENBB_HONMFHMFLJF_OFFSET UNITYSDK_OFFSET(0x14D928F0)
+#define JEEMFANENBB_JHDFCEFDEPM_OFFSET UNITYSDK_OFFSET(0x14D928E0)
+#define JEEMFANENBB_JMBDFKAAJLC_OFFSET UNITYSDK_OFFSET(0x14D92920)
+#define JEEMFANENBB_JOLOPGFCFFD_OFFSET UNITYSDK_OFFSET(0x14D92970)
+#define JEEMFANENBB_KNENGJDOLOD_OFFSET UNITYSDK_OFFSET(0x14D92960)
+#define JEEMFANENBB_LBIHHJDOOHF_OFFSET UNITYSDK_OFFSET(0x14D92950)
+#define JEEMFANENBB_MCHBGJJECPA_OFFSET UNITYSDK_OFFSET(0x14D92910)
+#define JEEMFANENBB_MHPFNPHCAAN_OFFSET UNITYSDK_OFFSET(0x14D92900)
+#define JEEMFANENBB__CTOR_OFFSET UNITYSDK_OFFSET(0x14D92980)
+
+inline static constexpr unsigned int JEEMFANENBB_TypeDefinitionIndex = 76423;
+
+class JEEMFANENBB : public ::HIAEIBFEPPL
+{
+public:
+	::PALBHFKANAL_1<::System::Single>* LKLGMOLIDOO; // 0x28
+	::PALBHFKANAL_1<::System::Single>* KALFNFFKFIK; // 0x30
+	::PALBHFKANAL_1<::System::Single>* CECNHIHKDCF; // 0x38
+	::PALBHFKANAL_1<::System::Single>* FMOODAHCAPM; // 0x40
+	::PALBHFKANAL_1<::System::Single>* BNOHFKKCEOH; // 0x48
+	::PALBHFKANAL_1<::UnityEngine::Vector3>* PECBGJDJKIG; // 0x50
+	::PALBHFKANAL_1<::System::Single>* EFPCOEKOGNJ; // 0x58
+	::PALBHFKANAL_1<::System::Single>* HACCGKFLJFP; // 0x60
+	::PALBHFKANAL_1<::System::String*>* HCEEEIAPPND; // 0x68
+	::PALBHFKANAL_1<::System::Single>* PCFMCAGLKMD; // 0x70
+	::PALBHFKANAL_1<::UnityEngine::Vector3>* NEDPOEEMEGD; // 0x78
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BHFHBKGLGOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_BHFHBKGLGOL_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::UnityEngine::Vector3>* HFAABEPLHOP()
+	{
+		return ((::PALBHFKANAL_1<::UnityEngine::Vector3>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_HFAABEPLHOP_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::System::Single>* JHDFCEFDEPM()
+	{
+		return ((::PALBHFKANAL_1<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_JHDFCEFDEPM_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::UnityEngine::Vector3>* HONMFHMFLJF()
+	{
+		return ((::PALBHFKANAL_1<::UnityEngine::Vector3>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_HONMFHMFLJF_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::System::Single>* MHPFNPHCAAN()
+	{
+		return ((::PALBHFKANAL_1<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_MHPFNPHCAAN_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::System::Single>* MCHBGJJECPA()
+	{
+		return ((::PALBHFKANAL_1<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_MCHBGJJECPA_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::System::Single>* JMBDFKAAJLC()
+	{
+		return ((::PALBHFKANAL_1<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_JMBDFKAAJLC_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::System::Single>* HIGAODEDBOA()
+	{
+		return ((::PALBHFKANAL_1<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_HIGAODEDBOA_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::System::Single>* HMLHHEILJEN()
+	{
+		return ((::PALBHFKANAL_1<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_HMLHHEILJEN_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::System::String*>* LBIHHJDOOHF()
+	{
+		return ((::PALBHFKANAL_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_LBIHHJDOOHF_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::System::Single>* KNENGJDOLOD()
+	{
+		return ((::PALBHFKANAL_1<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_KNENGJDOLOD_OFFSET))(this);
+	}
+
+	::PALBHFKANAL_1<::System::Single>* JOLOPGFCFFD()
+	{
+		return ((::PALBHFKANAL_1<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_JOLOPGFCFFD_OFFSET))(this);
+	}
+
+	::System::Void BNAEBGCGAEL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEMFANENBB_BNAEBGCGAEL_OFFSET))(this);
+	}
+};

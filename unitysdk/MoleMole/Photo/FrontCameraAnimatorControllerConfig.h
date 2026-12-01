@@ -4,11 +4,11 @@
 
 namespace MoleMole::Photo { class PlayableGraphAnimatorControllerBool; }
 
-#define MOLEMOLE_PHOTO_FRONTCAMERAANIMATORCONTROLLERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14BBCF70)
+#define MOLEMOLE_PHOTO_FRONTCAMERAANIMATORCONTROLLERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18D1CD50)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int FrontCameraAnimatorControllerConfig_TypeDefinitionIndex = 60592;
+	inline static constexpr unsigned int FrontCameraAnimatorControllerConfig_TypeDefinitionIndex = 64189;
 
 	class FrontCameraAnimatorControllerConfig : public ::MoleMole::Photo::PlayableGraphAnimatorControllerConfig
 	{

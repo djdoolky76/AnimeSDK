@@ -3,7 +3,7 @@
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int IGraphConnection_TypeDefinitionIndex = 40159;
+	inline static constexpr unsigned int IGraphConnection_TypeDefinitionIndex = 76491;
 
 	class IGraphConnection
 	{

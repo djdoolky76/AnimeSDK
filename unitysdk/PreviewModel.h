@@ -6,9 +6,9 @@ namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Rendering::Universal { class VisualEnvironmentE; }
 
-#define PREVIEWMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD6B7A0)
+#define PREVIEWMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x214AB320)
 
-inline static constexpr unsigned int PreviewModel_TypeDefinitionIndex = 36708;
+inline static constexpr unsigned int PreviewModel_TypeDefinitionIndex = 37626;
 
 class PreviewModel : public ::UnityEngine::MonoBehaviour
 {

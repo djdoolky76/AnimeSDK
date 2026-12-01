@@ -5,39 +5,39 @@
 
 namespace UnityEngine::NAPRenderPipeline0 { class TextureCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETBLUE_OFFSET UNITYSDK_OFFSET(0x12772040)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETGREEN_OFFSET UNITYSDK_OFFSET(0x12771FD0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETHUEVSHUE_OFFSET UNITYSDK_OFFSET(0x127720B0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETHUEVSSAT_OFFSET UNITYSDK_OFFSET(0x12772120)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETLUMVSSAT_OFFSET UNITYSDK_OFFSET(0x12772200)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETMASTER_OFFSET UNITYSDK_OFFSET(0x12771EF0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETRED_OFFSET UNITYSDK_OFFSET(0x12771F60)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETSATVSSAT_OFFSET UNITYSDK_OFFSET(0x12772190)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x12772270)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETBLUE_OFFSET UNITYSDK_OFFSET(0x1C127020)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETGREEN_OFFSET UNITYSDK_OFFSET(0x1C126FB0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETHUEVSHUE_OFFSET UNITYSDK_OFFSET(0x1C127090)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETHUEVSSAT_OFFSET UNITYSDK_OFFSET(0x1C127100)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETLUMVSSAT_OFFSET UNITYSDK_OFFSET(0x1C1271E0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETMASTER_OFFSET UNITYSDK_OFFSET(0x1C126ED0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETRED_OFFSET UNITYSDK_OFFSET(0x1C126F40)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT_GETSATVSSAT_OFFSET UNITYSDK_OFFSET(0x1C127170)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C127250)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityColorCurvesEffect_TypeDefinitionIndex = 86895;
+	inline static constexpr unsigned int ConfigEntityColorCurvesEffect_TypeDefinitionIndex = 79944;
 
 	class ConfigEntityColorCurvesEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::UnityEngine::NAPRenderPipeline0::TextureCurve* lumVsSat; // 0x40
-		::UnityEngine::NAPRenderPipeline0::TextureCurve* satVsSat; // 0x48
+		::UnityEngine::NAPRenderPipeline0::TextureCurve* hueVsHue; // 0x40
+		::UnityEngine::NAPRenderPipeline0::TextureCurve* blue; // 0x48
 		::UnityEngine::NAPRenderPipeline0::TextureCurve* red; // 0x50
-		::UnityEngine::NAPRenderPipeline0::TextureCurve* blue; // 0x58
-		::UnityEngine::NAPRenderPipeline0::TextureCurve* master; // 0x60
-		::UnityEngine::NAPRenderPipeline0::TextureCurve* green; // 0x68
-		::UnityEngine::NAPRenderPipeline0::TextureCurve* hueVsSat; // 0x70
-		::UnityEngine::NAPRenderPipeline0::TextureCurve* hueVsHue; // 0x78
-		::MoleMole::Config::ScreenEffectFieldHandleType lumVsSatHandleType; // 0x80
-		::MoleMole::Config::ScreenEffectFieldHandleType satVsSatHandleType; // 0x84
-		::MoleMole::Config::ScreenEffectFieldHandleType redHandleType; // 0x88
-		::MoleMole::Config::ScreenEffectFieldHandleType blueHandleType; // 0x8C
-		::MoleMole::Config::ScreenEffectFieldHandleType greenHandleType; // 0x90
-		::MoleMole::Config::ScreenEffectFieldHandleType hueVsSatHandleType; // 0x94
-		::MoleMole::Config::ScreenEffectFieldHandleType masterHandleType; // 0x98
-		::MoleMole::Config::ScreenEffectFieldHandleType hueVsHueHandleType; // 0x9C
+		::UnityEngine::NAPRenderPipeline0::TextureCurve* master; // 0x58
+		::UnityEngine::NAPRenderPipeline0::TextureCurve* green; // 0x60
+		::UnityEngine::NAPRenderPipeline0::TextureCurve* satVsSat; // 0x68
+		::UnityEngine::NAPRenderPipeline0::TextureCurve* lumVsSat; // 0x70
+		::UnityEngine::NAPRenderPipeline0::TextureCurve* hueVsSat; // 0x78
+		::MoleMole::Config::ScreenEffectFieldHandleType greenHandleType; // 0x80
+		::MoleMole::Config::ScreenEffectFieldHandleType masterHandleType; // 0x84
+		::MoleMole::Config::ScreenEffectFieldHandleType blueHandleType; // 0x88
+		::MoleMole::Config::ScreenEffectFieldHandleType hueVsSatHandleType; // 0x8C
+		::MoleMole::Config::ScreenEffectFieldHandleType lumVsSatHandleType; // 0x90
+		::MoleMole::Config::ScreenEffectFieldHandleType satVsSatHandleType; // 0x94
+		::MoleMole::Config::ScreenEffectFieldHandleType hueVsHueHandleType; // 0x98
+		::MoleMole::Config::ScreenEffectFieldHandleType redHandleType; // 0x9C
 
 		::System::Void _ctor()
 		{

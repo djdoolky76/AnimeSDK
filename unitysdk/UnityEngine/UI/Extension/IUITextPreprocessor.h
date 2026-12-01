@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int IUITextPreprocessor_TypeDefinitionIndex = 42232;
+	inline static constexpr unsigned int IUITextPreprocessor_TypeDefinitionIndex = 49774;
 
 	class IUITextPreprocessor
 	{

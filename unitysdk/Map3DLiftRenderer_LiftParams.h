@@ -4,7 +4,7 @@
 
 namespace UnityEngine { class Material; }
 
-inline static constexpr unsigned int Map3DLiftRenderer_LiftParams_TypeDefinitionIndex = 83980;
+inline static constexpr unsigned int Map3DLiftRenderer_LiftParams_TypeDefinitionIndex = 68951;
 
 struct alignas(8) Map3DLiftRenderer_LiftParams
 {

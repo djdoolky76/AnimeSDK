@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int DefaultCameraShakeChannel_TypeDefinitionIndex = 36639;
+	inline static constexpr unsigned int DefaultCameraShakeChannel_TypeDefinitionIndex = 37557;
 
 	enum class DefaultCameraShakeChannel : ::System::Int32
 	{

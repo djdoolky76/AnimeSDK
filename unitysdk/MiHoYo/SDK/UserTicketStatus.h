@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UserTicketStatus_TypeDefinitionIndex = 18817;
+	inline static constexpr unsigned int UserTicketStatus_TypeDefinitionIndex = 19389;
 
 	enum class UserTicketStatus : ::System::Int32
 	{

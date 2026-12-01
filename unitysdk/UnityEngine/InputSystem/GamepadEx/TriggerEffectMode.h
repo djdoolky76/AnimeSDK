@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::GamepadEx
 {
-	inline static constexpr unsigned int TriggerEffectMode_TypeDefinitionIndex = 37739;
+	inline static constexpr unsigned int TriggerEffectMode_TypeDefinitionIndex = 38657;
 
 	enum class TriggerEffectMode : ::System::Int32
 	{

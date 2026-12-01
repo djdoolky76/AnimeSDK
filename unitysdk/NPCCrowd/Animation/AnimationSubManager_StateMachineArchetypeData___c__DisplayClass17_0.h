@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/NPCCrowd/Animation/AnimatorControllerParameterInfo.h"
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_STATEMACHINEARCHETYPEDATA___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0xEE9A960)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_STATEMACHINEARCHETYPEDATA___C__DISPLAYCLASS17_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0xEE9A970)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_STATEMACHINEARCHETYPEDATA___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15002ED0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_STATEMACHINEARCHETYPEDATA___C__DISPLAYCLASS17_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x15002EE0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_StateMachineArchetypeData___c__DisplayClass17_0_TypeDefinitionIndex = 81225;
+	inline static constexpr unsigned int AnimationSubManager_StateMachineArchetypeData___c__DisplayClass17_0_TypeDefinitionIndex = 84391;
 
 	class AnimationSubManager_StateMachineArchetypeData___c__DisplayClass17_0 : public ::System::Object
 	{

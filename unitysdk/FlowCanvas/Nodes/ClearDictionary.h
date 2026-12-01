@@ -3,12 +3,12 @@
 
 namespace System::Collections { class IDictionary; }
 
-#define FLOWCANVAS_NODES_CLEARDICTIONARY_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EF86BD0)
-#define FLOWCANVAS_NODES_CLEARDICTIONARY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF86CA0)
+#define FLOWCANVAS_NODES_CLEARDICTIONARY_INVOKE_OFFSET UNITYSDK_OFFSET(0x206271B0)
+#define FLOWCANVAS_NODES_CLEARDICTIONARY__CTOR_OFFSET UNITYSDK_OFFSET(0x20627280)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ClearDictionary_TypeDefinitionIndex = 29474;
+	inline static constexpr unsigned int ClearDictionary_TypeDefinitionIndex = 31705;
 
 	class ClearDictionary
 	{

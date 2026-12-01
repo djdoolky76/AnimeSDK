@@ -3,16 +3,16 @@
 #include "unitysdk/MoleMole/Config/BaseProperty.h"
 #include "unitysdk/MoleMole/Config/TargetValueModuleBase.h"
 
-class DIAEPBNFKBO;
+class MFGAHCEBGLE;
 namespace MoleMole::Battle { class Entity; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_BUDDYTOWERDEFENSEPROPERTYMODULE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x190935F0)
-#define MOLEMOLE_CONFIG_BUDDYTOWERDEFENSEPROPERTYMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x19093720)
+#define MOLEMOLE_CONFIG_BUDDYTOWERDEFENSEPROPERTYMODULE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1D87FD20)
+#define MOLEMOLE_CONFIG_BUDDYTOWERDEFENSEPROPERTYMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D87FE90)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int BuddyTowerDefensePropertyModule_TypeDefinitionIndex = 87660;
+	inline static constexpr unsigned int BuddyTowerDefensePropertyModule_TypeDefinitionIndex = 87983;
 
 	class BuddyTowerDefensePropertyModule : public ::MoleMole::Config::TargetValueModuleBase
 	{
@@ -25,9 +25,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_BUDDYTOWERDEFENSEPROPERTYMODULE__CTOR_OFFSET))(this);
 		}
 
-		::System::Single Evaluate(::System::Single selfToTargetDistance, ::DIAEPBNFKBO* targetDataComponent, ::MoleMole::Battle::Entity* selfEntity)
+		::System::Single Evaluate(::System::Single selfToTargetDistance, ::MFGAHCEBGLE* targetDataComponent, ::MoleMole::Battle::Entity* selfEntity)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single, ::DIAEPBNFKBO*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_BUDDYTOWERDEFENSEPROPERTYMODULE_EVALUATE_OFFSET))(this, selfToTargetDistance, targetDataComponent, selfEntity);
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::MFGAHCEBGLE*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_BUDDYTOWERDEFENSEPROPERTYMODULE_EVALUATE_OFFSET))(this, selfToTargetDistance, targetDataComponent, selfEntity);
 		}
 	};
 }

@@ -3,12 +3,12 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ParticleInstancingBatchCount_TypeDefinitionIndex = 26236;
+	inline static constexpr unsigned int ParticleInstancingBatchCount_TypeDefinitionIndex = 26996;
 
 	enum class ParticleInstancingBatchCount : ::System::Int32
 	{
+		Low = 50,
 		Middle = 150,
 		High = 250,
-		Low = 50,
 	};
 }

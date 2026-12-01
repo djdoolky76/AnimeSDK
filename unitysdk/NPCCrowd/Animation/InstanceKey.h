@@ -5,12 +5,12 @@
 
 namespace System { class Object; }
 
-#define NPCCROWD_ANIMATION_INSTANCEKEY_EQUALS_OFFSET UNITYSDK_OFFSET(0x6352E0)
-#define NPCCROWD_ANIMATION_INSTANCEKEY___BASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x6352F0)
+#define NPCCROWD_ANIMATION_INSTANCEKEY_EQUALS_OFFSET UNITYSDK_OFFSET(0x6D6360)
+#define NPCCROWD_ANIMATION_INSTANCEKEY___BASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x6D6370)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int InstanceKey_TypeDefinitionIndex = 85706;
+	inline static constexpr unsigned int InstanceKey_TypeDefinitionIndex = 46486;
 
 	struct alignas(4) InstanceKey
 	{

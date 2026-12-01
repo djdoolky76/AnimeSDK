@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDINACTIVEALLAREABLOCK_INVOKE_OFFSET UNITYSDK_OFFSET(0x1A7BFF70)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDINACTIVEALLAREABLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7C00F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDINACTIVEALLAREABLOCK_INVOKE_OFFSET UNITYSDK_OFFSET(0x152D8EA0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDINACTIVEALLAREABLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x152D9080)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDInactiveAllAreaBlock_TypeDefinitionIndex = 79620;
+	inline static constexpr unsigned int LDInactiveAllAreaBlock_TypeDefinitionIndex = 46350;
 
 	class LDInactiveAllAreaBlock
 	{

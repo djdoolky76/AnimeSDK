@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Sirenix/OdinInspector/SerializedScriptableObject.h"
 
-class KDFLIGIPBGD;
+class HFDFJGFJOII;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CHESSSTATEMACHINE_CHESSSMPATHMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x121A20C0)
+#define MOLEMOLE_CHESSSTATEMACHINE_CHESSSMPATHMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x127AFC90)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int ChessSMPathMap_TypeDefinitionIndex = 60087;
+	inline static constexpr unsigned int ChessSMPathMap_TypeDefinitionIndex = 44636;
 
 	class ChessSMPathMap : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::KDFLIGIPBGD*>* smPaths; // 0x58
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::HFDFJGFJOII*>* smPaths; // 0x58
 
 		::System::Void _ctor()
 		{

@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelSwitchBtnPanelChildWindowController_DragType_TypeDefinitionIndex = 71878;
+	inline static constexpr unsigned int UIInLevelSwitchBtnPanelChildWindowController_DragType_TypeDefinitionIndex = 75462;
 
 	enum class UIInLevelSwitchBtnPanelChildWindowController_DragType : ::System::Int32
 	{
 		DragByEdge = 1,
-		DragByStartPoint = 2,
 		NoDragable = 0,
+		DragByStartPoint = 2,
 	};
 }

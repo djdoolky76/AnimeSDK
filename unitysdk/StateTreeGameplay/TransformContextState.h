@@ -5,7 +5,7 @@
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int TransformContextState_TypeDefinitionIndex = 54983;
+	inline static constexpr unsigned int TransformContextState_TypeDefinitionIndex = 77507;
 
 	struct alignas(4) TransformContextState
 	{

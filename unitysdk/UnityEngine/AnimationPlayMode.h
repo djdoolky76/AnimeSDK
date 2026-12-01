@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimationPlayMode_TypeDefinitionIndex = 6672;
+	inline static constexpr unsigned int AnimationPlayMode_TypeDefinitionIndex = 6675;
 
 	enum class AnimationPlayMode : ::System::Int32
 	{

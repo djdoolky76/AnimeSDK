@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FBHPDPBIGPK;
+class ANBNOOBJMOD;
 
-#define MOLEMOLE_UIFRIENDCHATCOMMONINFOUIWIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x184BFC10)
-#define MOLEMOLE_UIFRIENDCHATCOMMONINFOUIWIDGETCONTROLLER___C__DISPLAYCLASS15_0__INITSELFICONBTN_B__0_OFFSET UNITYSDK_OFFSET(0x184BFC20)
+#define MOLEMOLE_UIFRIENDCHATCOMMONINFOUIWIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A840500)
+#define MOLEMOLE_UIFRIENDCHATCOMMONINFOUIWIDGETCONTROLLER___C__DISPLAYCLASS15_0__INITSELFICONBTN_B__0_OFFSET UNITYSDK_OFFSET(0x1A840510)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendChatCommonInfoUIWidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 50716;
+	inline static constexpr unsigned int UIFriendChatCommonInfoUIWidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 95724;
 
 	class UIFriendChatCommonInfoUIWidgetController___c__DisplayClass15_0 : public ::System::Object
 	{
 	public:
-		::FBHPDPBIGPK* brief; // 0x10
+		::ANBNOOBJMOD* brief; // 0x10
 
 		::System::Void _ctor()
 		{

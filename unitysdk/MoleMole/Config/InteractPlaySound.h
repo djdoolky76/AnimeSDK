@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/HollowInteractEffectImpBase.h"
 
-class PJGJHHPJEKD;
+class NPINFAKOAIG;
 
-#define MOLEMOLE_CONFIG_INTERACTPLAYSOUND_ONINTERACTINTERNAL_OFFSET UNITYSDK_OFFSET(0x19B24620)
-#define MOLEMOLE_CONFIG_INTERACTPLAYSOUND_ONSTOP_OFFSET UNITYSDK_OFFSET(0x19B245D0)
-#define MOLEMOLE_CONFIG_INTERACTPLAYSOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x19B247A0)
+#define MOLEMOLE_CONFIG_INTERACTPLAYSOUND_ONINTERACTINTERNAL_OFFSET UNITYSDK_OFFSET(0x1C287A00)
+#define MOLEMOLE_CONFIG_INTERACTPLAYSOUND_ONSTOP_OFFSET UNITYSDK_OFFSET(0x1C2879B0)
+#define MOLEMOLE_CONFIG_INTERACTPLAYSOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x1C287B80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int InteractPlaySound_TypeDefinitionIndex = 53014;
+	inline static constexpr unsigned int InteractPlaySound_TypeDefinitionIndex = 82462;
 
 	class InteractPlaySound : public ::MoleMole::Config::HollowInteractEffectImpBase
 	{
@@ -22,14 +22,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INTERACTPLAYSOUND__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnStop(::PJGJHHPJEKD* context)
+		::System::Void OnStop(::NPINFAKOAIG* context)
 		{
-			return ((::System::Void(*)(::PVOID, ::PJGJHHPJEKD*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INTERACTPLAYSOUND_ONSTOP_OFFSET))(this, context);
+			return ((::System::Void(*)(::PVOID, ::NPINFAKOAIG*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INTERACTPLAYSOUND_ONSTOP_OFFSET))(this, context);
 		}
 
-		::System::Void OnInteractInternal(::PJGJHHPJEKD* context)
+		::System::Void OnInteractInternal(::NPINFAKOAIG* context)
 		{
-			return ((::System::Void(*)(::PVOID, ::PJGJHHPJEKD*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INTERACTPLAYSOUND_ONINTERACTINTERNAL_OFFSET))(this, context);
+			return ((::System::Void(*)(::PVOID, ::NPINFAKOAIG*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INTERACTPLAYSOUND_ONINTERACTINTERNAL_OFFSET))(this, context);
 		}
 	};
 }

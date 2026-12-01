@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IKCFHPCIPMH.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+
+class DKCKLFPAHEL;
+class KLEAOGNADDK;
+template <typename T> class PALBHFKANAL_1;
+
+#define LGDEPNDMKJJ_BHFHBKGLGOL_OFFSET UNITYSDK_OFFSET(0x183C99C0)
+#define LGDEPNDMKJJ_BNAEBGCGAEL_OFFSET UNITYSDK_OFFSET(0x183CA720)
+#define LGDEPNDMKJJ_JACLADOPDJL_OFFSET UNITYSDK_OFFSET(0x183C9870)
+#define LGDEPNDMKJJ_LNNGJAIFIPB_OFFSET UNITYSDK_OFFSET(0x183C9C90)
+#define LGDEPNDMKJJ_PDNGCECNDCF_OFFSET UNITYSDK_OFFSET(0x183CA730)
+#define LGDEPNDMKJJ__CTOR_OFFSET UNITYSDK_OFFSET(0x183CA420)
+
+inline static constexpr unsigned int LGDEPNDMKJJ_TypeDefinitionIndex = 46904;
+
+class LGDEPNDMKJJ : public ::IKCFHPCIPMH
+{
+public:
+	::KLEAOGNADDK* FMCDEKAKLCC; // 0x28
+	::PALBHFKANAL_1<::System::Int32>* MHDOKFLPDJC; // 0x30
+	::PALBHFKANAL_1<::System::Int32>* FBOBJNGLOJM; // 0x38
+	::PALBHFKANAL_1<::System::Boolean>* OEEFMKNCDLJ; // 0x40
+	::KLEAOGNADDK* ADFDCJJNPFP; // 0x48
+	::KLEAOGNADDK* OKIGIENMBCN; // 0x50
+	::KLEAOGNADDK* IGBDPPAFMDO; // 0x58
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LGDEPNDMKJJ__CTOR_OFFSET))(this);
+	}
+
+	::System::Void JACLADOPDJL(::DKCKLFPAHEL* EHBFHJGNBCB)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKCKLFPAHEL*))((::PBYTE)hIl2Cpp + LGDEPNDMKJJ_JACLADOPDJL_OFFSET))(this, EHBFHJGNBCB);
+	}
+
+	::System::Void BHFHBKGLGOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LGDEPNDMKJJ_BHFHBKGLGOL_OFFSET))(this);
+	}
+
+	::System::Void LNNGJAIFIPB(::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + LGDEPNDMKJJ_LNNGJAIFIPB_OFFSET))(this, AADBGMDGJPB);
+	}
+
+	::System::Void BNAEBGCGAEL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LGDEPNDMKJJ_BNAEBGCGAEL_OFFSET))(this);
+	}
+
+	::System::Void PDNGCECNDCF(::DKCKLFPAHEL* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKCKLFPAHEL*))((::PBYTE)hIl2Cpp + LGDEPNDMKJJ_PDNGCECNDCF_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

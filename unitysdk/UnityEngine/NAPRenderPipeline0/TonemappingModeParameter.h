@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/TonemappingMode.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_TONEMAPPINGMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7714F0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_TONEMAPPINGMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x20E63320)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int TonemappingModeParameter_TypeDefinitionIndex = 6075;
+	inline static constexpr unsigned int TonemappingModeParameter_TypeDefinitionIndex = 6078;
 
 	class TonemappingModeParameter
 	{

@@ -7,13 +7,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGENTERCOLLISIONCHECK_GET_TAGIDS_OFFSET UNITYSDK_OFFSET(0x1C6DD5B0)
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGENTERCOLLISIONCHECK_ONVALUECHANGED_TAG_OFFSET UNITYSDK_OFFSET(0x1C6DD6F0)
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGENTERCOLLISIONCHECK__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6DD760)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGENTERCOLLISIONCHECK_GET_TAGIDS_OFFSET UNITYSDK_OFFSET(0x1DA54B20)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGENTERCOLLISIONCHECK_ONVALUECHANGED_TAG_OFFSET UNITYSDK_OFFSET(0x1DA54C60)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGENTERCOLLISIONCHECK__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA54CD0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_ConfigEnterCollisionCheck_TypeDefinitionIndex = 54280;
+	inline static constexpr unsigned int ConfigZipLine_ConfigEnterCollisionCheck_TypeDefinitionIndex = 64215;
 
 	class ConfigZipLine_ConfigEnterCollisionCheck : public ::System::Object
 	{

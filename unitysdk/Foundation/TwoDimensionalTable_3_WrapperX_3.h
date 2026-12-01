@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TwoDimensionalTable_3_WrapperX_3_TypeDefinitionIndex = 8477;
+	inline static constexpr unsigned int TwoDimensionalTable_3_WrapperX_3_TypeDefinitionIndex = 8419;
 
 	template <typename T1, typename T2, typename T3>
 	class TwoDimensionalTable_3_WrapperX_3 : public ::System::Object

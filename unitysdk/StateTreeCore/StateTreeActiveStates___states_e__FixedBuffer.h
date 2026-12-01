@@ -4,7 +4,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeActiveStates___states_e__FixedBuffer_TypeDefinitionIndex = 30988;
+	inline static constexpr unsigned int StateTreeActiveStates___states_e__FixedBuffer_TypeDefinitionIndex = 31884;
 
 	struct alignas(4) StateTreeActiveStates___states_e__FixedBuffer
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputControl_ControlFlags_TypeDefinitionIndex = 31674;
+	inline static constexpr unsigned int InputControl_ControlFlags_TypeDefinitionIndex = 32582;
 
 	enum class InputControl_ControlFlags : ::System::Int32
 	{

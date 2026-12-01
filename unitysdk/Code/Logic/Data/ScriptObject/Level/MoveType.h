@@ -3,12 +3,12 @@
 
 namespace Code::Logic::Data::ScriptObject::Level
 {
-	inline static constexpr unsigned int MoveType_TypeDefinitionIndex = 81063;
+	inline static constexpr unsigned int MoveType_TypeDefinitionIndex = 80557;
 
 	enum class MoveType : ::System::Int32
 	{
+		None = 0,
 		Once = 2,
 		Loop = 1,
-		None = 0,
 	};
 }

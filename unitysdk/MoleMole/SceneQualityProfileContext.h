@@ -4,18 +4,18 @@
 #include "unitysdk/MoleMole/SceneQualityLevel.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/SceneEffectQuality.h"
 
-#define MOLEMOLE_SCENEQUALITYPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18958770)
+#define MOLEMOLE_SCENEQUALITYPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14760530)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SceneQualityProfileContext_TypeDefinitionIndex = 43866;
+	inline static constexpr unsigned int SceneQualityProfileContext_TypeDefinitionIndex = 76711;
 
 	class SceneQualityProfileContext : public ::MoleMole::GraphicSettingProfileContextBase
 	{
 	public:
-		::UnityEngine::Rendering::Universal::SceneEffectQuality SceneEffectQuality; // 0x18
+		::MoleMole::SceneQualityLevel Quality; // 0x18
 		::System::Single SceneEffectCullingDistance; // 0x1C
-		::MoleMole::SceneQualityLevel Quality; // 0x20
+		::UnityEngine::Rendering::Universal::SceneEffectQuality SceneEffectQuality; // 0x20
 
 		::System::Void _ctor()
 		{

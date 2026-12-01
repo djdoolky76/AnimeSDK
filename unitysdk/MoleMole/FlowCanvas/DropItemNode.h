@@ -4,12 +4,12 @@
 namespace MoleMole::FlowCanvas { class SimpleItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_DROPITEMNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x13563910)
-#define MOLEMOLE_FLOWCANVAS_DROPITEMNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x13563960)
+#define MOLEMOLE_FLOWCANVAS_DROPITEMNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D5258C0)
+#define MOLEMOLE_FLOWCANVAS_DROPITEMNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D525910)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int DropItemNode_TypeDefinitionIndex = 89160;
+	inline static constexpr unsigned int DropItemNode_TypeDefinitionIndex = 51958;
 
 	class DropItemNode
 	{

@@ -14,7 +14,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace PipelineCamera::SubModule
 {
-	inline static constexpr unsigned int PivotLocationDamper_1_TypeDefinitionIndex = 36687;
+	inline static constexpr unsigned int PivotLocationDamper_1_TypeDefinitionIndex = 37605;
 
 	template <typename T>
 	class PivotLocationDamper_1 : public ::System::Object

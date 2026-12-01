@@ -5,23 +5,23 @@
 namespace UnrealTypes { class Enum; }
 namespace UnrealTypes { class EnumParams; }
 
-#define STATETREECORE_REGISTRATIONINFO_ENUM_STATETREEDATASOURCETYPE_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x20017880)
-#define STATETREECORE_REGISTRATIONINFO_ENUM_STATETREEDATASOURCETYPE__CCTOR_OFFSET UNITYSDK_OFFSET(0x20017770)
+#define STATETREECORE_REGISTRATIONINFO_ENUM_STATETREEDATASOURCETYPE_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x21773990)
+#define STATETREECORE_REGISTRATIONINFO_ENUM_STATETREEDATASOURCETYPE__CCTOR_OFFSET UNITYSDK_OFFSET(0x21773880)
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int RegistrationInfo_Enum_StateTreeDataSourceType_TypeDefinitionIndex = 31148;
+	inline static constexpr unsigned int RegistrationInfo_Enum_StateTreeDataSourceType_TypeDefinitionIndex = 32057;
 
 	class RegistrationInfo_Enum_StateTreeDataSourceType : public ::System::Object
 	{
 	public:
 		static ::UnrealTypes::Enum** StaticGet_Enum()
 		{
-			return (::UnrealTypes::Enum**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Enum_StateTreeDataSourceType_TypeDefinitionIndex)->GetStaticField(0x27490);
+			return (::UnrealTypes::Enum**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Enum_StateTreeDataSourceType_TypeDefinitionIndex)->GetStaticField(0x28880);
 		}
 		static ::UnrealTypes::EnumParams** StaticGet_EnumParams()
 		{
-			return (::UnrealTypes::EnumParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Enum_StateTreeDataSourceType_TypeDefinitionIndex)->GetStaticField(0x27498);
+			return (::UnrealTypes::EnumParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Enum_StateTreeDataSourceType_TypeDefinitionIndex)->GetStaticField(0x28888);
 		}
 
 		static ::System::Void _cctor()

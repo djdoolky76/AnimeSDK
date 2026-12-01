@@ -3,18 +3,18 @@
 #include "unitysdk/MoleMole/Config/DamageElementType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_CONFIGVARIANTELEMENTOVERRIDEBUFF__CTOR_OFFSET UNITYSDK_OFFSET(0x11EA3030)
+#define MOLEMOLE_CONFIG_CONFIGVARIANTELEMENTOVERRIDEBUFF__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB0CE0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigVariantElementOverrideBuff_TypeDefinitionIndex = 38794;
+	inline static constexpr unsigned int ConfigVariantElementOverrideBuff_TypeDefinitionIndex = 52835;
 
 	class ConfigVariantElementOverrideBuff : public ::System::Object
 	{
 	public:
 		::MoleMole::Config::DamageElementType ElementType; // 0x10
-		::System::Int32 OriginalBuffId; // 0x14
-		::System::Int32 OverrideBuffId; // 0x18
+		::System::Int32 OverrideBuffId; // 0x14
+		::System::Int32 OriginalBuffId; // 0x18
 
 		::System::Void _ctor()
 		{

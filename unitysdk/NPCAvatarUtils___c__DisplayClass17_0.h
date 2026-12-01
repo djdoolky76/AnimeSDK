@@ -4,10 +4,10 @@
 
 namespace Cysharp::Threading::Tasks { class UniTaskCompletionSource; }
 
-#define NPCAVATARUTILS___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0xE1B00B0)
-#define NPCAVATARUTILS___C__DISPLAYCLASS17_0__RENDERERFADEOPERATIONASYNC_G__ONTASKCALL_0_OFFSET UNITYSDK_OFFSET(0xE1B00C0)
+#define NPCAVATARUTILS___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0xE554DA0)
+#define NPCAVATARUTILS___C__DISPLAYCLASS17_0__RENDERERFADEOPERATIONASYNC_G__ONTASKCALL_0_OFFSET UNITYSDK_OFFSET(0xE554DB0)
 
-inline static constexpr unsigned int NPCAvatarUtils___c__DisplayClass17_0_TypeDefinitionIndex = 47744;
+inline static constexpr unsigned int NPCAvatarUtils___c__DisplayClass17_0_TypeDefinitionIndex = 96387;
 
 class NPCAvatarUtils___c__DisplayClass17_0 : public ::System::Object
 {

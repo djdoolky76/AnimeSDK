@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+#include "unitysdk/System/Object.h"
+
+#define HILBAOBGFIM_CKKKMOMFKIG_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x18C164C0)
+#define HILBAOBGFIM_CKKKMOMFKIG_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_SINGLE__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x18C16640)
+#define HILBAOBGFIM_CKKKMOMFKIG_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x18C166A0)
+#define HILBAOBGFIM_CKKKMOMFKIG_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x18C16650)
+#define HILBAOBGFIM_CKKKMOMFKIG_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x18C164B0)
+#define HILBAOBGFIM_CKKKMOMFKIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18C164A0)
+
+inline static constexpr unsigned int HILBAOBGFIM_CKKKMOMFKIG_TypeDefinitionIndex = 48237;
+
+class HILBAOBGFIM_CKKKMOMFKIG : public ::System::Object
+{
+public:
+	::EFMNFHEMMBN AADBGMDGJPB; // 0x10
+	::System::Int32 MKKFGKAKCJO; // 0x38
+	::System::Single JDGPOCBBICN; // 0x3C
+
+	::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HILBAOBGFIM_CKKKMOMFKIG__CTOR_OFFSET))(this, MKKFGKAKCJO);
+	}
+
+	::System::Void System_IDisposable_Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HILBAOBGFIM_CKKKMOMFKIG_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean MoveNext()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HILBAOBGFIM_CKKKMOMFKIG_MOVENEXT_OFFSET))(this);
+	}
+
+	::System::Single System_Collections_Generic_IEnumerator_System_Single__get_Current()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + HILBAOBGFIM_CKKKMOMFKIG_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_SINGLE__GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Void System_Collections_IEnumerator_Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HILBAOBGFIM_CKKKMOMFKIG_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_IEnumerator_get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + HILBAOBGFIM_CKKKMOMFKIG_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+	}
+};

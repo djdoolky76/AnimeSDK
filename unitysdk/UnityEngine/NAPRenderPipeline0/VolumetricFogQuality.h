@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int VolumetricFogQuality_TypeDefinitionIndex = 5899;
+	inline static constexpr unsigned int VolumetricFogQuality_TypeDefinitionIndex = 5902;
 
 	enum class VolumetricFogQuality : ::System::Int32
 	{

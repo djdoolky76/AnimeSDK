@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIAvatarLightSetting; }
 
-#define MOLEMOLE_LIGHTOVERRIDESHOWSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x14AF0F00)
+#define MOLEMOLE_LIGHTOVERRIDESHOWSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x13D182E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LightOverrideShowSetting_TypeDefinitionIndex = 70389;
+	inline static constexpr unsigned int LightOverrideShowSetting_TypeDefinitionIndex = 73333;
 
 	class LightOverrideShowSetting : public ::System::Object
 	{

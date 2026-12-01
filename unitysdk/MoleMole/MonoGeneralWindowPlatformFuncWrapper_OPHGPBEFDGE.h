@@ -1,0 +1,35 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class IACDMKFJNCH;
+
+#define MOLEMOLE_MONOGENERALWINDOWPLATFORMFUNCWRAPPER_OPHGPBEFDGE_ECDPPEJIIMC_OFFSET UNITYSDK_OFFSET(0x17266890)
+#define MOLEMOLE_MONOGENERALWINDOWPLATFORMFUNCWRAPPER_OPHGPBEFDGE_KCLGAPEABKF_OFFSET UNITYSDK_OFFSET(0x172668F0)
+#define MOLEMOLE_MONOGENERALWINDOWPLATFORMFUNCWRAPPER_OPHGPBEFDGE__CTOR_OFFSET UNITYSDK_OFFSET(0x17266880)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int MonoGeneralWindowPlatformFuncWrapper_OPHGPBEFDGE_TypeDefinitionIndex = 95801;
+
+	class MonoGeneralWindowPlatformFuncWrapper_OPHGPBEFDGE : public ::System::Object
+	{
+	public:
+		::IACDMKFJNCH* HFPALBLPPOO; // 0x10
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGENERALWINDOWPLATFORMFUNCWRAPPER_OPHGPBEFDGE__CTOR_OFFSET))(this);
+		}
+
+		::System::Void ECDPPEJIIMC()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGENERALWINDOWPLATFORMFUNCWRAPPER_OPHGPBEFDGE_ECDPPEJIIMC_OFFSET))(this);
+		}
+
+		::System::Void KCLGAPEABKF()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGENERALWINDOWPLATFORMFUNCWRAPPER_OPHGPBEFDGE_KCLGAPEABKF_OFFSET))(this);
+		}
+	};
+}

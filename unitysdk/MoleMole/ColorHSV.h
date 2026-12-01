@@ -1,28 +1,28 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
-#include "unitysdk/MoleMole/ColorHSV_CBPFINCLIAK.h"
+#include "unitysdk/MoleMole/ColorHSV_EKMBHHPHLDP.h"
 #include "unitysdk/UnityEngine/Color.h"
 
 namespace System { class Object; }
 
-#define MOLEMOLE_COLORHSV_CIBONHMNLEN_OFFSET UNITYSDK_OFFSET(0x19224BD0)
-#define MOLEMOLE_COLORHSV_EQUALS_OFFSET UNITYSDK_OFFSET(0x7DC390)
-#define MOLEMOLE_COLORHSV_FPIFKGGDGEE_OFFSET UNITYSDK_OFFSET(0x192244D0)
-#define MOLEMOLE_COLORHSV_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x7DC490)
-#define MOLEMOLE_COLORHSV_HLPHPBAODIF_OFFSET UNITYSDK_OFFSET(0x7DC530)
-#define MOLEMOLE_COLORHSV_INCFIJKMIGG_OFFSET UNITYSDK_OFFSET(0x19224B50)
-#define MOLEMOLE_COLORHSV_JCIODAGLLGB_OFFSET UNITYSDK_OFFSET(0x19224670)
-#define MOLEMOLE_COLORHSV_JGBGPJACDOG_OFFSET UNITYSDK_OFFSET(0x7DC5A0)
-#define MOLEMOLE_COLORHSV_JPPEEOLOGGP_OFFSET UNITYSDK_OFFSET(0x19224820)
-#define MOLEMOLE_COLORHSV_NCPOIJABFOA_OFFSET UNITYSDK_OFFSET(0x192245C0)
-#define MOLEMOLE_COLORHSV_NOGJIJMACNO_OFFSET UNITYSDK_OFFSET(0x19224AA0)
-#define MOLEMOLE_COLORHSV__CTOR_1_OFFSET UNITYSDK_OFFSET(0x7DC360)
-#define MOLEMOLE_COLORHSV__CTOR_OFFSET UNITYSDK_OFFSET(0x6069B0)
+#define MOLEMOLE_COLORHSV_BDLOHOAHOMB_OFFSET UNITYSDK_OFFSET(0x1493C780)
+#define MOLEMOLE_COLORHSV_BGMKLALLGEO_OFFSET UNITYSDK_OFFSET(0x1493C9D0)
+#define MOLEMOLE_COLORHSV_EQUALS_OFFSET UNITYSDK_OFFSET(0x7B6120)
+#define MOLEMOLE_COLORHSV_FCJEACJMACP_OFFSET UNITYSDK_OFFSET(0x1493C8C0)
+#define MOLEMOLE_COLORHSV_GCBMLKHCMPC_OFFSET UNITYSDK_OFFSET(0x1493C700)
+#define MOLEMOLE_COLORHSV_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x7B6220)
+#define MOLEMOLE_COLORHSV_HGNEECBEHOO_OFFSET UNITYSDK_OFFSET(0x1493C550)
+#define MOLEMOLE_COLORHSV_ILGJKHHHFCN_OFFSET UNITYSDK_OFFSET(0x7B62C0)
+#define MOLEMOLE_COLORHSV_JAAFIFPIPLL_OFFSET UNITYSDK_OFFSET(0x1493C350)
+#define MOLEMOLE_COLORHSV_KFOEDOONLKE_OFFSET UNITYSDK_OFFSET(0x7B6330)
+#define MOLEMOLE_COLORHSV_MLMINOPNIFF_OFFSET UNITYSDK_OFFSET(0x1493C810)
+#define MOLEMOLE_COLORHSV__CTOR_1_OFFSET UNITYSDK_OFFSET(0x7B60F0)
+#define MOLEMOLE_COLORHSV__CTOR_OFFSET UNITYSDK_OFFSET(0x5B9200)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ColorHSV_TypeDefinitionIndex = 60315;
+	inline static constexpr unsigned int ColorHSV_TypeDefinitionIndex = 51826;
 
 	struct alignas(4) ColorHSV
 	{
@@ -30,19 +30,19 @@ namespace MoleMole
 		::System::Single s; // 0x14
 		::System::Single v; // 0x18
 
-		::System::Void _ctor(::System::Single DMIAICJPPDL, ::System::Single EMIKCAHJLGB, ::System::Single HFMHOELKCAJ)
+		::System::Void _ctor(::System::Single OIHIBNMFEMG, ::System::Single AONNLBOJDED, ::System::Single ONFHHJELJBN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV__CTOR_OFFSET))(this, DMIAICJPPDL, EMIKCAHJLGB, HFMHOELKCAJ);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV__CTOR_OFFSET))(this, OIHIBNMFEMG, AONNLBOJDED, ONFHHJELJBN);
 		}
 
-		::System::Void _ctor_1(::UnityEngine::Color JBBFCGAMDHI)
+		::System::Void _ctor_1(::UnityEngine::Color FMPOIEBNLFK)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV__CTOR_1_OFFSET))(this, JBBFCGAMDHI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV__CTOR_1_OFFSET))(this, FMPOIEBNLFK);
 		}
 
-		::System::Boolean Equals(::System::Object* EIFONLCJOPG)
+		::System::Boolean Equals(::System::Object* CCPFNEJPEPE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_EQUALS_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_EQUALS_OFFSET))(this, CCPFNEJPEPE);
 		}
 
 		::System::Int32 GetHashCode()
@@ -51,61 +51,61 @@ namespace MoleMole
 		}
 
 		/*
-		static ::MoleMole::ColorHSV_CBPFINCLIAK FPIFKGGDGEE(::MoleMole::ColorHSV& FFKBEGIHIGG, ::MoleMole::ColorHSV& CKADGLGJJAB)
+		static ::MoleMole::ColorHSV JAAFIFPIPLL(::MoleMole::ColorHSV& BIEMAHMEEOM, ::MoleMole::ColorHSV_EKMBHHPHLDP& KHENOEGPMPK)
 		{
-			return ((::MoleMole::ColorHSV_CBPFINCLIAK(*)(::MoleMole::ColorHSV&, ::MoleMole::ColorHSV&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_FPIFKGGDGEE_OFFSET))(FFKBEGIHIGG, CKADGLGJJAB);
+			return ((::MoleMole::ColorHSV(*)(::MoleMole::ColorHSV&, ::MoleMole::ColorHSV_EKMBHHPHLDP&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_JAAFIFPIPLL_OFFSET))(BIEMAHMEEOM, KHENOEGPMPK);
 		}
 		*/
 
-		::System::Int32 HLPHPBAODIF()
+		::System::Boolean ILGJKHHHFCN(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_HLPHPBAODIF_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_ILGJKHHHFCN_OFFSET))(this, JHCNJMPAMGC);
 		}
 
 		/*
-		static ::MoleMole::ColorHSV NCPOIJABFOA(::MoleMole::ColorHSV& EJCBEJMGFAJ, ::MoleMole::ColorHSV& EBFCACIEKBC, ::System::Single IMLLDOHDCNC)
+		static ::UnityEngine::Color HGNEECBEHOO(::MoleMole::ColorHSV& OJOKBHJOPHL)
 		{
-			return ((::MoleMole::ColorHSV(*)(::MoleMole::ColorHSV&, ::MoleMole::ColorHSV&, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_NCPOIJABFOA_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC, IMLLDOHDCNC);
-		}
-		*/
-
-		/*
-		static ::UnityEngine::Color JCIODAGLLGB(::MoleMole::ColorHSV& NDEHKILJFHA)
-		{
-			return ((::UnityEngine::Color(*)(::MoleMole::ColorHSV&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_JCIODAGLLGB_OFFSET))(NDEHKILJFHA);
+			return ((::UnityEngine::Color(*)(::MoleMole::ColorHSV&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_HGNEECBEHOO_OFFSET))(OJOKBHJOPHL);
 		}
 		*/
 
 		/*
-		static ::MoleMole::ColorHSV JPPEEOLOGGP(::UnityEngine::Color& JBBFCGAMDHI)
+		static ::System::Boolean GCBMLKHCMPC(::MoleMole::ColorHSV& BIEMAHMEEOM, ::MoleMole::ColorHSV& KHENOEGPMPK)
 		{
-			return ((::MoleMole::ColorHSV(*)(::UnityEngine::Color&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_JPPEEOLOGGP_OFFSET))(JBBFCGAMDHI);
-		}
-		*/
-
-		::System::Boolean JGBGPJACDOG(::System::Object* MIALFKCCCPI)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_JGBGPJACDOG_OFFSET))(this, MIALFKCCCPI);
-		}
-
-		/*
-		static ::System::Boolean NOGJIJMACNO(::MoleMole::ColorHSV& FFKBEGIHIGG, ::MoleMole::ColorHSV& CKADGLGJJAB)
-		{
-			return ((::System::Boolean(*)(::MoleMole::ColorHSV&, ::MoleMole::ColorHSV&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_NOGJIJMACNO_OFFSET))(FFKBEGIHIGG, CKADGLGJJAB);
+			return ((::System::Boolean(*)(::MoleMole::ColorHSV&, ::MoleMole::ColorHSV&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_GCBMLKHCMPC_OFFSET))(BIEMAHMEEOM, KHENOEGPMPK);
 		}
 		*/
 
 		/*
-		static ::MoleMole::ColorHSV CIBONHMNLEN(::MoleMole::ColorHSV& FFKBEGIHIGG, ::MoleMole::ColorHSV_CBPFINCLIAK& CKADGLGJJAB)
+		static ::MoleMole::ColorHSV_EKMBHHPHLDP BDLOHOAHOMB(::MoleMole::ColorHSV& BIEMAHMEEOM, ::MoleMole::ColorHSV& KHENOEGPMPK)
 		{
-			return ((::MoleMole::ColorHSV(*)(::MoleMole::ColorHSV&, ::MoleMole::ColorHSV_CBPFINCLIAK&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_CIBONHMNLEN_OFFSET))(FFKBEGIHIGG, CKADGLGJJAB);
+			return ((::MoleMole::ColorHSV_EKMBHHPHLDP(*)(::MoleMole::ColorHSV&, ::MoleMole::ColorHSV&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_BDLOHOAHOMB_OFFSET))(BIEMAHMEEOM, KHENOEGPMPK);
 		}
 		*/
 
 		/*
-		static ::System::Boolean INCFIJKMIGG(::MoleMole::ColorHSV& FFKBEGIHIGG, ::MoleMole::ColorHSV& CKADGLGJJAB)
+		static ::MoleMole::ColorHSV MLMINOPNIFF(::MoleMole::ColorHSV& PCFDCCAFEGO, ::MoleMole::ColorHSV& MDIDIAOPKEI, ::System::Single FMFNCMCILOL)
 		{
-			return ((::System::Boolean(*)(::MoleMole::ColorHSV&, ::MoleMole::ColorHSV&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_INCFIJKMIGG_OFFSET))(FFKBEGIHIGG, CKADGLGJJAB);
+			return ((::MoleMole::ColorHSV(*)(::MoleMole::ColorHSV&, ::MoleMole::ColorHSV&, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_MLMINOPNIFF_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI, FMFNCMCILOL);
+		}
+		*/
+
+		/*
+		static ::System::Boolean FCJEACJMACP(::MoleMole::ColorHSV& BIEMAHMEEOM, ::MoleMole::ColorHSV& KHENOEGPMPK)
+		{
+			return ((::System::Boolean(*)(::MoleMole::ColorHSV&, ::MoleMole::ColorHSV&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_FCJEACJMACP_OFFSET))(BIEMAHMEEOM, KHENOEGPMPK);
+		}
+		*/
+
+		::System::Int32 KFOEDOONLKE()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_KFOEDOONLKE_OFFSET))(this);
+		}
+
+		/*
+		static ::MoleMole::ColorHSV BGMKLALLGEO(::UnityEngine::Color& FMPOIEBNLFK)
+		{
+			return ((::MoleMole::ColorHSV(*)(::UnityEngine::Color&))((::PBYTE)hIl2Cpp + MOLEMOLE_COLORHSV_BGMKLALLGEO_OFFSET))(FMPOIEBNLFK);
 		}
 		*/
 	};

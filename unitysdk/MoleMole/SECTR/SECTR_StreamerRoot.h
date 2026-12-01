@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_SECTR_SECTR_STREAMERROOT__CTOR_OFFSET UNITYSDK_OFFSET(0x1044D6D0)
+#define MOLEMOLE_SECTR_SECTR_STREAMERROOT__CTOR_OFFSET UNITYSDK_OFFSET(0x1189E2F0)
 
 namespace MoleMole::SECTR
 {
-	inline static constexpr unsigned int SECTR_StreamerRoot_TypeDefinitionIndex = 67132;
+	inline static constexpr unsigned int SECTR_StreamerRoot_TypeDefinitionIndex = 77766;
 
 	class SECTR_StreamerRoot : public ::UnityEngine::MonoBehaviour
 	{

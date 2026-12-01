@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LevelShootGameConfig_WaveType_TypeDefinitionIndex = 40519;
+	inline static constexpr unsigned int LevelShootGameConfig_WaveType_TypeDefinitionIndex = 82032;
 
 	enum class LevelShootGameConfig_WaveType : ::System::Int32
 	{

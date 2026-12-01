@@ -6,24 +6,24 @@
 
 namespace MoleMole { class ConfigUICoopTeam3D_CameraConfig; }
 
-#define MOLEMOLE_CONFIGUICOOPTEAM3D_AVATARCONFIG_GETPOSITIONBYSLOTINDEX_OFFSET UNITYSDK_OFFSET(0x190C5F10)
-#define MOLEMOLE_CONFIGUICOOPTEAM3D_AVATARCONFIG_GETYROTATIONBYSLOTINDEX_OFFSET UNITYSDK_OFFSET(0x190C5EA0)
-#define MOLEMOLE_CONFIGUICOOPTEAM3D_AVATARCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x190C5FA0)
+#define MOLEMOLE_CONFIGUICOOPTEAM3D_AVATARCONFIG_GETPOSITIONBYSLOTINDEX_OFFSET UNITYSDK_OFFSET(0x1D8AF9E0)
+#define MOLEMOLE_CONFIGUICOOPTEAM3D_AVATARCONFIG_GETYROTATIONBYSLOTINDEX_OFFSET UNITYSDK_OFFSET(0x1D8AF970)
+#define MOLEMOLE_CONFIGUICOOPTEAM3D_AVATARCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8AFA70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICoopTeam3D_AvatarConfig_TypeDefinitionIndex = 54376;
+	inline static constexpr unsigned int ConfigUICoopTeam3D_AvatarConfig_TypeDefinitionIndex = 49752;
 
 	class ConfigUICoopTeam3D_AvatarConfig : public ::System::Object
 	{
 	public:
 		::MoleMole::ConfigUICoopTeam3D_CameraConfig* cameraConfig; // 0x10
-		::System::Single yRotationRight; // 0x18
-		::UnityEngine::Vector3 PositionRight; // 0x1C
-		::System::Single yRotationMiddle; // 0x28
-		::UnityEngine::Vector3 PositionMiddle; // 0x2C
-		::System::Single yRotationLeft; // 0x38
-		::UnityEngine::Vector3 PositionLeft; // 0x3C
+		::UnityEngine::Vector3 PositionLeft; // 0x18
+		::UnityEngine::Vector3 PositionRight; // 0x24
+		::UnityEngine::Vector3 PositionMiddle; // 0x30
+		::System::Single yRotationLeft; // 0x3C
+		::System::Single yRotationMiddle; // 0x40
+		::System::Single yRotationRight; // 0x44
 		::MoleMole::ConfigUICoopTeam3D_CameraConfigEnum eCameraConfigEnum; // 0x48
 
 		::System::Void _ctor()

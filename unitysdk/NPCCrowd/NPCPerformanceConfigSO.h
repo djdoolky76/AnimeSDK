@@ -10,12 +10,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_NPCPERFORMANCECONFIGSO_GET_CULLPRIORITYSLIDERLABEL_OFFSET UNITYSDK_OFFSET(0x15FB5170)
-#define NPCCROWD_NPCPERFORMANCECONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0x15FB51B0)
+#define NPCCROWD_NPCPERFORMANCECONFIGSO_GET_CULLPRIORITYSLIDERLABEL_OFFSET UNITYSDK_OFFSET(0x136A4130)
+#define NPCCROWD_NPCPERFORMANCECONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0x136A4170)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPerformanceConfigSO_TypeDefinitionIndex = 65136;
+	inline static constexpr unsigned int NPCPerformanceConfigSO_TypeDefinitionIndex = 77711;
 
 	class NPCPerformanceConfigSO : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

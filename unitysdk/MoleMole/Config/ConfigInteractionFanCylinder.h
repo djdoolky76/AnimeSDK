@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigInteractionFanCylinder_TypeDefinitionIndex = 66396;
+	inline static constexpr unsigned int ConfigInteractionFanCylinder_TypeDefinitionIndex = 94022;
 
 	struct alignas(4) ConfigInteractionFanCylinder
 	{

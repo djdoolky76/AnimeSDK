@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int WallColliderLayerType_TypeDefinitionIndex = 45323;
+	inline static constexpr unsigned int WallColliderLayerType_TypeDefinitionIndex = 56014;
 
 	enum class WallColliderLayerType : ::System::Int32
 	{
-		EntityCollisionWallCharacter = 1,
-		EntityCollisionWallMonster = 2,
 		Default = 0,
+		EntityCollisionWallMonster = 2,
+		EntityCollisionWallCharacter = 1,
 	};
 }

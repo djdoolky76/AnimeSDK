@@ -7,11 +7,11 @@
 
 namespace NapStreaming { class NapStreamingData_StreamingGridData; }
 
-#define NAPSTREAMING_STREAMINGGRIDJOBDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x74C860)
+#define NAPSTREAMING_STREAMINGGRIDJOBDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x854500)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int StreamingGridJobData_TypeDefinitionIndex = 81509;
+	inline static constexpr unsigned int StreamingGridJobData_TypeDefinitionIndex = 59051;
 
 	struct alignas(4) StreamingGridJobData
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ReflectionProbeRefreshMode_TypeDefinitionIndex = 6201;
+	inline static constexpr unsigned int ReflectionProbeRefreshMode_TypeDefinitionIndex = 6204;
 
 	enum class ReflectionProbeRefreshMode : ::System::Int32
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define AKUTILITIES_FIXSLASHES_1_OFFSET UNITYSDK_OFFSET(0x1FEAF9C0)
-#define AKUTILITIES_FIXSLASHES_OFFSET UNITYSDK_OFFSET(0x1FEAF7B0)
-#define AKUTILITIES__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEAF9F0)
+#define AKUTILITIES_FIXSLASHES_1_OFFSET UNITYSDK_OFFSET(0x2161F800)
+#define AKUTILITIES_FIXSLASHES_OFFSET UNITYSDK_OFFSET(0x2161F5F0)
+#define AKUTILITIES__CTOR_OFFSET UNITYSDK_OFFSET(0x2161F830)
 
-inline static constexpr unsigned int AkUtilities_TypeDefinitionIndex = 33257;
+inline static constexpr unsigned int AkUtilities_TypeDefinitionIndex = 34165;
 
 class AkUtilities : public ::System::Object
 {

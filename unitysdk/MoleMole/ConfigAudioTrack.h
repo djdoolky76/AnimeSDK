@@ -6,12 +6,12 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGAUDIOTRACK_RUNTIMERELOAD_OFFSET UNITYSDK_OFFSET(0x1A04F330)
-#define MOLEMOLE_CONFIGAUDIOTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1A04F4F0)
+#define MOLEMOLE_CONFIGAUDIOTRACK_RUNTIMERELOAD_OFFSET UNITYSDK_OFFSET(0x194F83A0)
+#define MOLEMOLE_CONFIGAUDIOTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x194F8560)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigAudioTrack_TypeDefinitionIndex = 79299;
+	inline static constexpr unsigned int ConfigAudioTrack_TypeDefinitionIndex = 83391;
 
 	class ConfigAudioTrack : public ::Foundation::MihoyoSerializedScriptableObject
 	{

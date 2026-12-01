@@ -5,11 +5,11 @@
 namespace MoleMole::Project::Config { class EnemyWaveInformTemplateExt; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTURNBASEDGETENEMYMONSTERLIST_ELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x3F28E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTURNBASEDGETENEMYMONSTERLIST_ELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x404ED0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDTurnBasedGetEnemyMonsterList_Element_TypeDefinitionIndex = 50301;
+	inline static constexpr unsigned int LDTurnBasedGetEnemyMonsterList_Element_TypeDefinitionIndex = 46429;
 
 	struct alignas(8) LDTurnBasedGetEnemyMonsterList_Element
 	{

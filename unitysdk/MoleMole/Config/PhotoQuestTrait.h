@@ -4,32 +4,32 @@
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class EKHEOJOFLLA;
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
+class LCNOKPIKJGM;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x165448E0)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x165449E0)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x16544890)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x16544F30)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x16544B80)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x165453C0)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x165449D0)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x16544F90)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x16544C00)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x16545230)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x16544DF0)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x16545460)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x16545470)
-#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x16545480)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1AB25500)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1AB25600)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1AB254B0)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1AB25B50)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1AB257A0)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1AB25FE0)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1AB255F0)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1AB25BB0)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1AB25820)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1AB25E50)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1AB25A10)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB26080)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1AB26090)
+#define MOLEMOLE_CONFIG_PHOTOQUESTTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1AB260A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int PhotoQuestTrait_TypeDefinitionIndex = 48932;
+	inline static constexpr unsigned int PhotoQuestTrait_TypeDefinitionIndex = 40835;
 
 	class PhotoQuestTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
@@ -56,9 +56,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -76,34 +76,34 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::PhotoQuestTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::PhotoQuestTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::PhotoQuestTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::PhotoQuestTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::PhotoQuestTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
-		::System::Boolean GenerateComponent(::EKHEOJOFLLA* buildContext)
+		::System::Boolean GenerateComponent(::LCNOKPIKJGM* buildContext)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 
-		::System::Boolean __base_GenerateComponent(::EKHEOJOFLLA* P0)
+		::System::Boolean __base_GenerateComponent(::LCNOKPIKJGM* P0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PHOTOQUESTTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
 		}
 	};
 }

@@ -5,19 +5,19 @@
 
 namespace System { class Type; }
 
-#define UNITYENGINE_INPUTSYSTEM_INPUTPROCESSOR_GETVALUETYPEFROMTYPE_OFFSET UNITYSDK_OFFSET(0x1F4E7310)
-#define UNITYENGINE_INPUTSYSTEM_INPUTPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E76D0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTPROCESSOR_GETVALUETYPEFROMTYPE_OFFSET UNITYSDK_OFFSET(0x20BE50F0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x20BE54B0)
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputProcessor_TypeDefinitionIndex = 31694;
+	inline static constexpr unsigned int InputProcessor_TypeDefinitionIndex = 32602;
 
 	class InputProcessor : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::InputSystem::Utilities::TypeTable* StaticGet_s_Processors()
 		{
-			return (::UnityEngine::InputSystem::Utilities::TypeTable*)Il2CppClass::FromTypeDefinitionIndex(InputProcessor_TypeDefinitionIndex)->GetStaticField(0x28EB0);
+			return (::UnityEngine::InputSystem::Utilities::TypeTable*)Il2CppClass::FromTypeDefinitionIndex(InputProcessor_TypeDefinitionIndex)->GetStaticField(0x2A2A0);
 		}
 
 		::System::Void _ctor()

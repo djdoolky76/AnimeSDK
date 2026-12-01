@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIGALGAMEARGUEHPWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x180A2090)
+#define MOLEMOLE_UIGALGAMEARGUEHPWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19414190)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGalgameArgueHPWidgetController_Context_TypeDefinitionIndex = 38526;
+	inline static constexpr unsigned int UIGalgameArgueHPWidgetController_Context_TypeDefinitionIndex = 83134;
 
 	class UIGalgameArgueHPWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

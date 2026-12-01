@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections { class IEnumerable; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_WEIGHTEDPERFORMINGITEM_GETPERFORMLISTVALUEDROPDOWN_OFFSET UNITYSDK_OFFSET(0x6C4430)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_WEIGHTEDPERFORMINGITEM_GETPERFORMLISTVALUEDROPDOWN_OFFSET UNITYSDK_OFFSET(0x770510)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_WeightedPerformingItem_TypeDefinitionIndex = 46310;
+	inline static constexpr unsigned int ConfigHollowChessboard_WeightedPerformingItem_TypeDefinitionIndex = 88338;
 
 	struct alignas(8) ConfigHollowChessboard_WeightedPerformingItem
 	{

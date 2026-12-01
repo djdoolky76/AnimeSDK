@@ -4,7 +4,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int NAP_LineInfo_TypeDefinitionIndex = 60534;
+	inline static constexpr unsigned int NAP_LineInfo_TypeDefinitionIndex = 46678;
 
 	struct alignas(4) NAP_LineInfo
 	{

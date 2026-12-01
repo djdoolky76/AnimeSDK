@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int ScaleYMode_TypeDefinitionIndex = 32988;
+	inline static constexpr unsigned int ScaleYMode_TypeDefinitionIndex = 33896;
 
 	enum class ScaleYMode : ::System::Int32
 	{

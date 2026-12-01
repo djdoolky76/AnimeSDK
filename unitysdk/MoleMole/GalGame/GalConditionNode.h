@@ -7,12 +7,12 @@ namespace MoleMole::GalGame { class BranchItem; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_GALGAME_GALCONDITIONNODE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x139E4B80)
-#define MOLEMOLE_GALGAME_GALCONDITIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x139E4B40)
+#define MOLEMOLE_GALGAME_GALCONDITIONNODE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x17255330)
+#define MOLEMOLE_GALGAME_GALCONDITIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x172552F0)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalConditionNode_TypeDefinitionIndex = 47635;
+	inline static constexpr unsigned int GalConditionNode_TypeDefinitionIndex = 83875;
 
 	class GalConditionNode : public ::MoleMole::GalGame::GalPlayableNodeBase
 	{

@@ -5,23 +5,23 @@
 namespace UnrealTypes { class Enum; }
 namespace UnrealTypes { class EnumParams; }
 
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_ENUM_STATETREECONDITIONCOMPAREOPERATOR_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1E19ED10)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_ENUM_STATETREECONDITIONCOMPAREOPERATOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E19EC00)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_ENUM_STATETREECONDITIONCOMPAREOPERATOR_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1F70A4B0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_ENUM_STATETREECONDITIONCOMPAREOPERATOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F70A3A0)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int RegistrationInfo_Enum_StateTreeConditionCompareOperator_TypeDefinitionIndex = 57306;
+	inline static constexpr unsigned int RegistrationInfo_Enum_StateTreeConditionCompareOperator_TypeDefinitionIndex = 44992;
 
 	class RegistrationInfo_Enum_StateTreeConditionCompareOperator : public ::System::Object
 	{
 	public:
-		static ::UnrealTypes::EnumParams** StaticGet_EnumParams()
-		{
-			return (::UnrealTypes::EnumParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Enum_StateTreeConditionCompareOperator_TypeDefinitionIndex)->GetStaticField(0x49470);
-		}
 		static ::UnrealTypes::Enum** StaticGet_Enum()
 		{
-			return (::UnrealTypes::Enum**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Enum_StateTreeConditionCompareOperator_TypeDefinitionIndex)->GetStaticField(0x49478);
+			return (::UnrealTypes::Enum**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Enum_StateTreeConditionCompareOperator_TypeDefinitionIndex)->GetStaticField(0x47EF0);
+		}
+		static ::UnrealTypes::EnumParams** StaticGet_EnumParams()
+		{
+			return (::UnrealTypes::EnumParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Enum_StateTreeConditionCompareOperator_TypeDefinitionIndex)->GetStaticField(0x47EF8);
 		}
 
 		static ::System::Void _cctor()

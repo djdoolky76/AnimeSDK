@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int Graph_ReflectedExtractor_Formatter_1_TypeDefinitionIndex = 30205;
+	inline static constexpr unsigned int Graph_ReflectedExtractor_Formatter_1_TypeDefinitionIndex = 30172;
 
 	template <typename T>
 	class Graph_ReflectedExtractor_Formatter_1 : public ::System::Object

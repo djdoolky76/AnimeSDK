@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Nullable_1.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/FDJDJKFDACG.h"
+#include "unitysdk/KOHEPENPGIP.h"
 
-#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS114_0__CTOR_OFFSET UNITYSDK_OFFSET(0x167B5530)
-#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS114_0__RESETFILTERSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x167B5540)
+#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS114_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1F41A0)
+#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS114_0__RESETFILTERSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x1A1F41B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController___c__DisplayClass114_0_TypeDefinitionIndex = 40811;
+	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController___c__DisplayClass114_0_TypeDefinitionIndex = 69874;
 
 	class UIRoleEquipReplaceWidgetController___c__DisplayClass114_0 : public ::System::Object
 	{
@@ -21,9 +21,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS114_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _ResetFilterState_b__0(::FDJDJKFDACG s)
+		::System::Boolean _ResetFilterState_b__0(::KOHEPENPGIP s)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FDJDJKFDACG))((::PBYTE)hIl2Cpp + MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS114_0__RESETFILTERSTATE_B__0_OFFSET))(this, s);
+			return ((::System::Boolean(*)(::PVOID, ::KOHEPENPGIP))((::PBYTE)hIl2Cpp + MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS114_0__RESETFILTERSTATE_B__0_OFFSET))(this, s);
 		}
 	};
 }

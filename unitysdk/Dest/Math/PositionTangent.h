@@ -5,7 +5,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int PositionTangent_TypeDefinitionIndex = 35026;
+	inline static constexpr unsigned int PositionTangent_TypeDefinitionIndex = 35934;
 
 	struct alignas(4) PositionTangent
 	{

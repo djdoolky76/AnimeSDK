@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 
-#define MOLEMOLE_UIGENERALPURCHASEPOPWINDOWCONTROLLER___C__DISPLAYCLASS56_1__CTOR_OFFSET UNITYSDK_OFFSET(0x16EEA6C0)
-#define MOLEMOLE_UIGENERALPURCHASEPOPWINDOWCONTROLLER___C__DISPLAYCLASS56_1__DOPURCHASE_B__1_OFFSET UNITYSDK_OFFSET(0x16EEA6D0)
+#define MOLEMOLE_UIGENERALPURCHASEPOPWINDOWCONTROLLER___C__DISPLAYCLASS56_1__CTOR_OFFSET UNITYSDK_OFFSET(0x194925F0)
+#define MOLEMOLE_UIGENERALPURCHASEPOPWINDOWCONTROLLER___C__DISPLAYCLASS56_1__DOPURCHASE_B__1_OFFSET UNITYSDK_OFFSET(0x19492600)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralPurchasePopWindowController___c__DisplayClass56_1_TypeDefinitionIndex = 56609;
+	inline static constexpr unsigned int UIGeneralPurchasePopWindowController___c__DisplayClass56_1_TypeDefinitionIndex = 48452;
 
 	template <typename T>
 	class UIGeneralPurchasePopWindowController___c__DisplayClass56_1 : public ::System::Object
@@ -22,9 +22,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGENERALPURCHASEPOPWINDOWCONTROLLER___C__DISPLAYCLASS56_1__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _DoPurchase_b__1(::HGAJKHIMKJP* x)
+		::System::Boolean _DoPurchase_b__1(::LLCDNGJDBDO* x)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::HGAJKHIMKJP*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGENERALPURCHASEPOPWINDOWCONTROLLER___C__DISPLAYCLASS56_1__DOPURCHASE_B__1_OFFSET))(this, x);
+			return ((::System::Boolean(*)(::PVOID, ::LLCDNGJDBDO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGENERALPURCHASEPOPWINDOWCONTROLLER___C__DISPLAYCLASS56_1__DOPURCHASE_B__1_OFFSET))(this, x);
 		}
 	};
 }

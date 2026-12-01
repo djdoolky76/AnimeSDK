@@ -6,9 +6,9 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define SCENEOBJECTSVISIBILITYMANAGER_VISIBILITYGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1E19BB70)
+#define SCENEOBJECTSVISIBILITYMANAGER_VISIBILITYGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7076C0)
 
-inline static constexpr unsigned int SceneObjectsVisibilityManager_VisibilityGroup_TypeDefinitionIndex = 88420;
+inline static constexpr unsigned int SceneObjectsVisibilityManager_VisibilityGroup_TypeDefinitionIndex = 43326;
 
 class SceneObjectsVisibilityManager_VisibilityGroup : public ::System::Object
 {

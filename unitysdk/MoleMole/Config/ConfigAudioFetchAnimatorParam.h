@@ -6,19 +6,19 @@
 namespace System { class String; }
 namespace UnityEngine { class Animator; }
 
-#define MOLEMOLE_CONFIG_CONFIGAUDIOFETCHANIMATORPARAM_FETCHANIMATORPARM_OFFSET UNITYSDK_OFFSET(0x1276F830)
-#define MOLEMOLE_CONFIG_CONFIGAUDIOFETCHANIMATORPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1276F910)
+#define MOLEMOLE_CONFIG_CONFIGAUDIOFETCHANIMATORPARAM_FETCHANIMATORPARM_OFFSET UNITYSDK_OFFSET(0x1C123200)
+#define MOLEMOLE_CONFIG_CONFIGAUDIOFETCHANIMATORPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1232E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigAudioFetchAnimatorParam_TypeDefinitionIndex = 48290;
+	inline static constexpr unsigned int ConfigAudioFetchAnimatorParam_TypeDefinitionIndex = 90513;
 
 	class ConfigAudioFetchAnimatorParam : public ::System::Object
 	{
 	public:
 		::System::String* animatorParamName; // 0x10
-		::MoleMole::Config::ConfigAudioFetchAnimatorParam_AnimatorParamType animatorParamType; // 0x18
-		::System::Int32 animatorParamHash; // 0x1C
+		::System::Int32 animatorParamHash; // 0x18
+		::MoleMole::Config::ConfigAudioFetchAnimatorParam_AnimatorParamType animatorParamType; // 0x1C
 
 		::System::Void _ctor()
 		{

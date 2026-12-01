@@ -5,22 +5,22 @@
 class ParticlesData;
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PERFRAMEDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D4407A0)
-#define PERFRAMEDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4407E0)
-#define PERFRAMEDATA___C__GET_PARTICLESCOUNT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D4407F0)
+#define PERFRAMEDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E457B70)
+#define PERFRAMEDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E457BB0)
+#define PERFRAMEDATA___C__GET_PARTICLESCOUNT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1E457BC0)
 
-inline static constexpr unsigned int PerFrameData___c_TypeDefinitionIndex = 27286;
+inline static constexpr unsigned int PerFrameData___c_TypeDefinitionIndex = 27183;
 
 class PerFrameData___c : public ::System::Object
 {
 public:
-	static ::System::Func_2<::ParticlesData*, ::System::Int32>** StaticGet___9__2_0()
-	{
-		return (::System::Func_2<::ParticlesData*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(PerFrameData___c_TypeDefinitionIndex)->GetStaticField(0x24A40);
-	}
 	static ::System::Object** StaticGet___9()
 	{
-		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(PerFrameData___c_TypeDefinitionIndex)->GetStaticField(0x24A48);
+		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(PerFrameData___c_TypeDefinitionIndex)->GetStaticField(0x25E20);
+	}
+	static ::System::Func_2<::ParticlesData*, ::System::Int32>** StaticGet___9__2_0()
+	{
+		return (::System::Func_2<::ParticlesData*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(PerFrameData___c_TypeDefinitionIndex)->GetStaticField(0x25E28);
 	}
 
 	static ::System::Void _cctor()

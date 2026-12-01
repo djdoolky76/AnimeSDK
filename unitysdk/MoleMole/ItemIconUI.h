@@ -6,11 +6,11 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class Text; }
 
-#define MOLEMOLE_ITEMICONUI__CTOR_OFFSET UNITYSDK_OFFSET(0x11926190)
+#define MOLEMOLE_ITEMICONUI__CTOR_OFFSET UNITYSDK_OFFSET(0x16E6C670)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ItemIconUI_TypeDefinitionIndex = 86156;
+	inline static constexpr unsigned int ItemIconUI_TypeDefinitionIndex = 52267;
 
 	class ItemIconUI : public ::System::Object
 	{

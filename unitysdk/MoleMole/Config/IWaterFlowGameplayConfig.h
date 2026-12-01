@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int IWaterFlowGameplayConfig_TypeDefinitionIndex = 42394;
+	inline static constexpr unsigned int IWaterFlowGameplayConfig_TypeDefinitionIndex = 76486;
 
 	class IWaterFlowGameplayConfig
 	{

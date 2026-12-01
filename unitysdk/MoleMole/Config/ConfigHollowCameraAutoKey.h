@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
-#include "unitysdk/MHOIKLKNAKI.h"
+#include "unitysdk/HCFLPIHBJJK.h"
 
 namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAAUTOKEY_GETHOLLOWCAMERAKEY_OFFSET UNITYSDK_OFFSET(0xFFD4800)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAAUTOKEY__CTOR_OFFSET UNITYSDK_OFFSET(0xFFD4A00)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAAUTOKEY_GETHOLLOWCAMERAKEY_OFFSET UNITYSDK_OFFSET(0x108808B0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAAUTOKEY__CTOR_OFFSET UNITYSDK_OFFSET(0x10880AB0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowCameraAutoKey_TypeDefinitionIndex = 72653;
+	inline static constexpr unsigned int ConfigHollowCameraAutoKey_TypeDefinitionIndex = 80705;
 
 	class ConfigHollowCameraAutoKey : public ::Foundation::MihoyoSerializedScriptableObject
 	{
@@ -29,9 +29,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAAUTOKEY__CTOR_OFFSET))(this);
 		}
 
-		::System::String* GetHollowCameraKey(::MHOIKLKNAKI type, ::System::Single horizontalOffset, ::System::Single verticalOffset)
+		::System::String* GetHollowCameraKey(::HCFLPIHBJJK type, ::System::Single horizontalOffset, ::System::Single verticalOffset)
 		{
-			return ((::System::String*(*)(::PVOID, ::MHOIKLKNAKI, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAAUTOKEY_GETHOLLOWCAMERAKEY_OFFSET))(this, type, horizontalOffset, verticalOffset);
+			return ((::System::String*(*)(::PVOID, ::HCFLPIHBJJK, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAAUTOKEY_GETHOLLOWCAMERAKEY_OFFSET))(this, type, horizontalOffset, verticalOffset);
 		}
 	};
 }

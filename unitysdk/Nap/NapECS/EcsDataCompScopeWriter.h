@@ -4,12 +4,12 @@
 
 namespace Nap::NapECS { class EcsEntity; }
 
-#define NAP_NAPECS_ECSDATACOMPSCOPEWRITER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x85FD40)
-#define NAP_NAPECS_ECSDATACOMPSCOPEWRITER__CTOR_OFFSET UNITYSDK_OFFSET(0x85FD30)
+#define NAP_NAPECS_ECSDATACOMPSCOPEWRITER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x8DB750)
+#define NAP_NAPECS_ECSDATACOMPSCOPEWRITER__CTOR_OFFSET UNITYSDK_OFFSET(0x8DB740)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsDataCompScopeWriter_TypeDefinitionIndex = 36044;
+	inline static constexpr unsigned int EcsDataCompScopeWriter_TypeDefinitionIndex = 36837;
 
 	struct alignas(8) EcsDataCompScopeWriter
 	{

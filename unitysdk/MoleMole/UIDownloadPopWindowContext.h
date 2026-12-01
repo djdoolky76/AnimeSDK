@@ -6,11 +6,11 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIDOWNLOADPOPWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1807D750)
+#define MOLEMOLE_UIDOWNLOADPOPWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193EFF10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDownloadPopWindowContext_TypeDefinitionIndex = 58928;
+	inline static constexpr unsigned int UIDownloadPopWindowContext_TypeDefinitionIndex = 50456;
 
 	class UIDownloadPopWindowContext : public ::MoleMole::UIControllerContextBase
 	{

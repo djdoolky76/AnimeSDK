@@ -4,11 +4,11 @@
 
 namespace MoleMole::LevelPerform { class DirectKillShakeSetting; }
 
-#define MOLEMOLE_LEVELPERFORM_DIRECTKILLADDITIONSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x14AF0EB0)
+#define MOLEMOLE_LEVELPERFORM_DIRECTKILLADDITIONSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x13D18290)
 
 namespace MoleMole::LevelPerform
 {
-	inline static constexpr unsigned int DirectKillAdditionSetting_TypeDefinitionIndex = 48006;
+	inline static constexpr unsigned int DirectKillAdditionSetting_TypeDefinitionIndex = 62778;
 
 	class DirectKillAdditionSetting : public ::System::Object
 	{

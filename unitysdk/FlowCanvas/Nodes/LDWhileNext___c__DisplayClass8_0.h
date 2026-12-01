@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FLOWCANVAS_NODES_LDWHILENEXT___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1411C850)
-#define FLOWCANVAS_NODES_LDWHILENEXT___C__DISPLAYCLASS8_0__DOWHILE_B__0_OFFSET UNITYSDK_OFFSET(0x1411C860)
+#define FLOWCANVAS_NODES_LDWHILENEXT___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BFDF630)
+#define FLOWCANVAS_NODES_LDWHILENEXT___C__DISPLAYCLASS8_0__DOWHILE_B__0_OFFSET UNITYSDK_OFFSET(0x1BFDF640)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDWhileNext___c__DisplayClass8_0_TypeDefinitionIndex = 54653;
+	inline static constexpr unsigned int LDWhileNext___c__DisplayClass8_0_TypeDefinitionIndex = 74394;
 
 	class LDWhileNext___c__DisplayClass8_0 : public ::System::Object
 	{

@@ -3,18 +3,18 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int DamageElementType_TypeDefinitionIndex = 81313;
+	inline static constexpr unsigned int DamageElementType_TypeDefinitionIndex = 43049;
 
 	enum class DamageElementType : ::System::Int32
 	{
-		Ice = 202,
-		ElementAll = 210,
-		Fire = 201,
-		Elec = 203,
-		Wind = 204,
 		Physics = 200,
-		Ether = 205,
 		Lumen = 300,
+		Ice = 202,
+		Ether = 205,
 		None = 0,
+		Fire = 201,
+		Wind = 204,
+		ElementAll = 210,
+		Elec = 203,
 	};
 }

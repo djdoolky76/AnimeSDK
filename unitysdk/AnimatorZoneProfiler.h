@@ -6,45 +6,45 @@
 namespace System { class String; }
 namespace System::Text { class StringBuilder; }
 
-#define ANIMATORZONEPROFILER_BEGIN_OFFSET UNITYSDK_OFFSET(0x12675CA0)
-#define ANIMATORZONEPROFILER_CLEAR_OFFSET UNITYSDK_OFFSET(0x12676990)
-#define ANIMATORZONEPROFILER_END_OFFSET UNITYSDK_OFFSET(0x12676230)
-#define ANIMATORZONEPROFILER_ENSURECAPACITY_OFFSET UNITYSDK_OFFSET(0x12675980)
-#define ANIMATORZONEPROFILER_GETSHORTPREFABNAME_OFFSET UNITYSDK_OFFSET(0x126767D0)
-#define ANIMATORZONEPROFILER_GET_USEANIMATORZONEPROFILER_OFFSET UNITYSDK_OFFSET(0x12676B20)
-#define ANIMATORZONEPROFILER_SAVEDATATOFILE_OFFSET UNITYSDK_OFFSET(0x12676BE0)
-#define ANIMATORZONEPROFILER_SCOPE_OFFSET UNITYSDK_OFFSET(0x12676880)
-#define ANIMATORZONEPROFILER_SET_USEANIMATORZONEPROFILER_OFFSET UNITYSDK_OFFSET(0x12676B80)
-#define ANIMATORZONEPROFILER__CCTOR_OFFSET UNITYSDK_OFFSET(0x12677E10)
+#define ANIMATORZONEPROFILER_BEGIN_OFFSET UNITYSDK_OFFSET(0x1383B8A0)
+#define ANIMATORZONEPROFILER_CLEAR_OFFSET UNITYSDK_OFFSET(0x1383C590)
+#define ANIMATORZONEPROFILER_END_OFFSET UNITYSDK_OFFSET(0x1383BE30)
+#define ANIMATORZONEPROFILER_ENSURECAPACITY_OFFSET UNITYSDK_OFFSET(0x1383B580)
+#define ANIMATORZONEPROFILER_GETSHORTPREFABNAME_OFFSET UNITYSDK_OFFSET(0x1383C3D0)
+#define ANIMATORZONEPROFILER_GET_USEANIMATORZONEPROFILER_OFFSET UNITYSDK_OFFSET(0x1383C720)
+#define ANIMATORZONEPROFILER_SAVEDATATOFILE_OFFSET UNITYSDK_OFFSET(0x1383C7E0)
+#define ANIMATORZONEPROFILER_SCOPE_OFFSET UNITYSDK_OFFSET(0x1383C480)
+#define ANIMATORZONEPROFILER_SET_USEANIMATORZONEPROFILER_OFFSET UNITYSDK_OFFSET(0x1383C780)
+#define ANIMATORZONEPROFILER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1383DA10)
 
-inline static constexpr unsigned int AnimatorZoneProfiler_TypeDefinitionIndex = 38396;
+inline static constexpr unsigned int AnimatorZoneProfiler_TypeDefinitionIndex = 93160;
 
 class AnimatorZoneProfiler : public ::System::Object
 {
 public:
-	static ::Il2CppArray<::System::Object*>** StaticGet__rows()
-	{
-		return (::Il2CppArray<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0x30B30);
-	}
 	static ::System::Object** StaticGet__rowsLock()
 	{
-		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0x30B38);
+		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0x31180);
 	}
-	static ::System::Single* StaticGet_SkipSmallCostThreshold()
+	static ::Il2CppArray<::System::Object*>** StaticGet__rows()
 	{
-		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0xA4E0);
+		return (::Il2CppArray<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0x31188);
 	}
 	static ::System::Int32* StaticGet__rowCount()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0xA4E4);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0xAA80);
+	}
+	static ::System::Single* StaticGet_SkipSmallCostThreshold()
+	{
+		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0xAA84);
 	}
 	static ::System::Boolean* StaticGet_AutoSaveWhenReplay()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0xA4E8);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0xAA88);
 	}
 	static ::System::Boolean* StaticGet__useAnimatorZoneProfiler()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0xA4E9);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(AnimatorZoneProfiler_TypeDefinitionIndex)->GetStaticField(0xAA89);
 	}
 	static ::System::Text::StringBuilder** StaticGet__scratch()
 	{

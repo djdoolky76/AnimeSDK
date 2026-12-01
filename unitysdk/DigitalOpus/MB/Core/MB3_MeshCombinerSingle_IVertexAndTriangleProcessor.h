@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_MeshCombinerSingle_IVertexAndTriangleProcessor_TypeDefinitionIndex = 96263;
+	inline static constexpr unsigned int MB3_MeshCombinerSingle_IVertexAndTriangleProcessor_TypeDefinitionIndex = 100309;
 
 	class MB3_MeshCombinerSingle_IVertexAndTriangleProcessor
 	{

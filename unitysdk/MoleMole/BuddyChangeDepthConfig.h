@@ -5,19 +5,19 @@
 namespace MoleMole { class BuddyDepthConfig; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_BUDDYCHANGEDEPTHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1219F820)
+#define MOLEMOLE_BUDDYCHANGEDEPTHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x127AD0C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BuddyChangeDepthConfig_TypeDefinitionIndex = 64263;
+	inline static constexpr unsigned int BuddyChangeDepthConfig_TypeDefinitionIndex = 90996;
 
 	class BuddyChangeDepthConfig : public ::System::Object
 	{
 	public:
-		::MoleMole::BuddyDepthConfig* far; // 0x10
-		::MoleMole::BuddyDepthConfig* near; // 0x18
-		::UnityEngine::AnimationCurve* curve; // 0x20
-		::UnityEngine::AnimationCurve* curve_nearForFar; // 0x28
+		::UnityEngine::AnimationCurve* curve_nearForFar; // 0x10
+		::MoleMole::BuddyDepthConfig* far; // 0x18
+		::MoleMole::BuddyDepthConfig* near; // 0x20
+		::UnityEngine::AnimationCurve* curve; // 0x28
 		::System::Single changeTime_nearForFar; // 0x30
 		::System::Single changeTime; // 0x34
 

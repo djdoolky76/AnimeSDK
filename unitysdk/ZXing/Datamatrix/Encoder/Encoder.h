@@ -3,7 +3,7 @@
 
 namespace ZXing::Datamatrix::Encoder
 {
-	inline static constexpr unsigned int Encoder_TypeDefinitionIndex = 18596;
+	inline static constexpr unsigned int Encoder_TypeDefinitionIndex = 19168;
 
 	class Encoder
 	{

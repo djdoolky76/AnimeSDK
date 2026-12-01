@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int IWinAccountBindingDialog_TypeDefinitionIndex = 19719;
+	inline static constexpr unsigned int IWinAccountBindingDialog_TypeDefinitionIndex = 20297;
 
 	class IWinAccountBindingDialog
 	{

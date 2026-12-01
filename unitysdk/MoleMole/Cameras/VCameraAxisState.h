@@ -1,23 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LCONDDIBFNC.h"
+#include "unitysdk/ICIHFEJGNBM.h"
 #include "unitysdk/System/ValueType.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_APIGOJIPLOL_OFFSET UNITYSDK_OFFSET(0x6D5330)
-#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_GET_CURRENTSPEED_OFFSET UNITYSDK_OFFSET(0x6D52C0)
-#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_GGANBFAPGFB_OFFSET UNITYSDK_OFFSET(0x6D5350)
-#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_IKPJFEINGKN_OFFSET UNITYSDK_OFFSET(0x6D5340)
-#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_KLIPMGFMJEJ_OFFSET UNITYSDK_OFFSET(0x6D5440)
-#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_NPOLNFDBOOD_OFFSET UNITYSDK_OFFSET(0x6D5360)
-#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_OKJCHFGIKBH_OFFSET UNITYSDK_OFFSET(0x6D53B0)
-#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_OMPNEADPGOA_OFFSET UNITYSDK_OFFSET(0x6D5450)
-#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x6D52D0)
+#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_APNOPDLLKKA_OFFSET UNITYSDK_OFFSET(0x73CB70)
+#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_ENMHNGLMDKD_OFFSET UNITYSDK_OFFSET(0x73CA80)
+#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_GCGDGDLMDCE_OFFSET UNITYSDK_OFFSET(0x73CAF0)
+#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_GET_CURRENTSPEED_OFFSET UNITYSDK_OFFSET(0x73C9F0)
+#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_LFLNAFDLBFG_OFFSET UNITYSDK_OFFSET(0x73CA70)
+#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_MCCDKDFGCBF_OFFSET UNITYSDK_OFFSET(0x73CA60)
+#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_MPPHOBAKPLJ_OFFSET UNITYSDK_OFFSET(0x73CA90)
+#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x73CAA0)
+#define MOLEMOLE_CAMERAS_VCAMERAAXISSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x73CA00)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int VCameraAxisState_TypeDefinitionIndex = 65213;
+	inline static constexpr unsigned int VCameraAxisState_TypeDefinitionIndex = 57881;
 
 	struct alignas(4) VCameraAxisState
 	{
@@ -32,11 +32,11 @@ namespace MoleMole::Cameras
 		::System::Boolean m_Wrap; // 0x2C
 		::System::Byte _padding1[0x3];
 		::System::Single mCurrentSpeed; // 0x30
-		::LCONDDIBFNC _vCameraAxisType; // 0x34
+		::ICIHFEJGNBM _vCameraAxisType; // 0x34
 
-		::System::Void _ctor(::System::Single FBCNNPLFAAG, ::System::Single GOKEGHENOGP, ::System::Boolean HCOKBKFECIC, ::System::Single ENONGEJAKOP, ::System::Single NKAJIJCGBDO, ::System::Single OLAIKCEEABF, ::System::String* HIAIKHDFCLN, ::System::Boolean LDOAABMMOOF, ::LCONDDIBFNC ANNLHEDMCGK)
+		::System::Void _ctor(::System::Single MLDKJGPIENO, ::System::Single NEHCFJOIMHL, ::System::Boolean MHBPOAFKHJI, ::System::Single MADNIEGBBDF, ::System::Single BKMDNGGFDEN, ::System::Single CPCAKNFEHDE, ::System::String* NEMKIJAJPDC, ::System::Boolean OMCPHLADEKE, ::ICIHFEJGNBM JHFMNDHJIFB)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Boolean, ::System::Single, ::System::Single, ::System::Single, ::System::String*, ::System::Boolean, ::LCONDDIBFNC))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE__CTOR_OFFSET))(this, FBCNNPLFAAG, GOKEGHENOGP, HCOKBKFECIC, ENONGEJAKOP, NKAJIJCGBDO, OLAIKCEEABF, HIAIKHDFCLN, LDOAABMMOOF, ANNLHEDMCGK);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Boolean, ::System::Single, ::System::Single, ::System::Single, ::System::String*, ::System::Boolean, ::ICIHFEJGNBM))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE__CTOR_OFFSET))(this, MLDKJGPIENO, NEHCFJOIMHL, MHBPOAFKHJI, MADNIEGBBDF, BKMDNGGFDEN, CPCAKNFEHDE, NEMKIJAJPDC, OMCPHLADEKE, JHFMNDHJIFB);
 		}
 
 		::System::Single get_CurrentSpeed()
@@ -44,39 +44,39 @@ namespace MoleMole::Cameras
 			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_GET_CURRENTSPEED_OFFSET))(this);
 		}
 
-		::System::Single APIGOJIPLOL()
+		::System::Single MCCDKDFGCBF()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_APIGOJIPLOL_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_MCCDKDFGCBF_OFFSET))(this);
 		}
 
-		::System::Single IKPJFEINGKN()
+		::System::Single LFLNAFDLBFG()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_IKPJFEINGKN_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_LFLNAFDLBFG_OFFSET))(this);
 		}
 
-		::System::Boolean GGANBFAPGFB(::System::Single HLFFCMIFFIB, ::System::Single PMNLNNGEIFM)
+		::System::Boolean ENMHNGLMDKD(::System::Single DNDEDPBHDOD, ::System::Single JIFKLPMPILA)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_GGANBFAPGFB_OFFSET))(this, HLFFCMIFFIB, PMNLNNGEIFM);
+			return ((::System::Boolean(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_ENMHNGLMDKD_OFFSET))(this, DNDEDPBHDOD, JIFKLPMPILA);
 		}
 
-		::System::Void NPOLNFDBOOD()
+		::System::Single MPPHOBAKPLJ()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_NPOLNFDBOOD_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_MPPHOBAKPLJ_OFFSET))(this);
 		}
 
-		::System::Boolean OKJCHFGIKBH(::System::Single PMNLNNGEIFM, ::System::Single BAGLLCBFGED)
+		::System::Void OCBKAGJIFII()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_OKJCHFGIKBH_OFFSET))(this, PMNLNNGEIFM, BAGLLCBFGED);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_OCBKAGJIFII_OFFSET))(this);
 		}
 
-		::System::Single KLIPMGFMJEJ()
+		::System::Single GCGDGDLMDCE()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_KLIPMGFMJEJ_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_GCGDGDLMDCE_OFFSET))(this);
 		}
 
-		::System::Single OMPNEADPGOA()
+		::System::Boolean APNOPDLLKKA(::System::Single JIFKLPMPILA, ::System::Single DKGGFJDJOFI)
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_OMPNEADPGOA_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_VCAMERAAXISSTATE_APNOPDLLKKA_OFFSET))(this, JIFKLPMPILA, DKGGFJDJOFI);
 		}
 	};
 }

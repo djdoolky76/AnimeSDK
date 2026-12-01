@@ -1,0 +1,46 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FLOACIELCLB.h"
+#include "unitysdk/FPODJEKEIMK.h"
+#include "unitysdk/BMEEHJMEJHI.h"
+#include "unitysdk/JBDIGMDLACF.h"
+#include "unitysdk/MEPCLABEJOI.h"
+
+namespace System { class Object; }
+
+#define IPNLDNPGAAN_FIBCIFGCPGB_OFFSET UNITYSDK_OFFSET(0x19C1FAF0)
+#define IPNLDNPGAAN_HOBELFEHLNB_OFFSET UNITYSDK_OFFSET(0x19C1F690)
+#define IPNLDNPGAAN_IGBJPLONOJB_1_OFFSET UNITYSDK_OFFSET(0x19C1F7D0)
+#define IPNLDNPGAAN_IGBJPLONOJB_2_OFFSET UNITYSDK_OFFSET(0x19C1F890)
+#define IPNLDNPGAAN__CTOR_OFFSET UNITYSDK_OFFSET(0x19C1F680)
+
+inline static constexpr unsigned int IPNLDNPGAAN_TypeDefinitionIndex = 74215;
+
+class IPNLDNPGAAN : public ::FLOACIELCLB
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IPNLDNPGAAN__CTOR_OFFSET))(this);
+	}
+
+	::System::Void HOBELFEHLNB(::System::Int32 NDPCGAOIKGD, ::BMEEHJMEJHI& JJBDHCABOFN, ::System::Object* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32, ::BMEEHJMEJHI&, ::System::Object*))((::PBYTE)hIl2Cpp + IPNLDNPGAAN_HOBELFEHLNB_OFFSET))(this, NDPCGAOIKGD, JJBDHCABOFN, HNKPIJBBEMN);
+	}
+
+	::System::Void IGBJPLONOJB_1(::System::Int32 NDPCGAOIKGD, ::BMEEHJMEJHI& JJBDHCABOFN, ::MEPCLABEJOI HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32, ::BMEEHJMEJHI&, ::MEPCLABEJOI))((::PBYTE)hIl2Cpp + IPNLDNPGAAN_IGBJPLONOJB_1_OFFSET))(this, NDPCGAOIKGD, JJBDHCABOFN, HNKPIJBBEMN);
+	}
+
+	::System::Void IGBJPLONOJB_2(::System::Int32 NDPCGAOIKGD, ::BMEEHJMEJHI& JJBDHCABOFN, ::JBDIGMDLACF HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32, ::BMEEHJMEJHI&, ::JBDIGMDLACF))((::PBYTE)hIl2Cpp + IPNLDNPGAAN_IGBJPLONOJB_2_OFFSET))(this, NDPCGAOIKGD, JJBDHCABOFN, HNKPIJBBEMN);
+	}
+
+	::System::Boolean FIBCIFGCPGB(::System::Int32 NDPCGAOIKGD, ::FPODJEKEIMK& EDLHIBBHHIK)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::FPODJEKEIMK&))((::PBYTE)hIl2Cpp + IPNLDNPGAAN_FIBCIFGCPGB_OFFSET))(this, NDPCGAOIKGD, EDLHIBBHHIK);
+	}
+};

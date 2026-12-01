@@ -6,10 +6,10 @@ class NapMaterial;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Texture2D; }
 
-#define NAPRENDERENTITY_MATCAPINFO_INIT_OFFSET UNITYSDK_OFFSET(0x8E0F30)
-#define NAPRENDERENTITY_MATCAPINFO_RELEASE_OFFSET UNITYSDK_OFFSET(0x8E0F40)
+#define NAPRENDERENTITY_MATCAPINFO_INIT_OFFSET UNITYSDK_OFFSET(0x963F70)
+#define NAPRENDERENTITY_MATCAPINFO_RELEASE_OFFSET UNITYSDK_OFFSET(0x963F80)
 
-inline static constexpr unsigned int NapRenderEntity_MatCapInfo_TypeDefinitionIndex = 27387;
+inline static constexpr unsigned int NapRenderEntity_MatCapInfo_TypeDefinitionIndex = 28135;
 
 struct alignas(8) NapRenderEntity_MatCapInfo
 {

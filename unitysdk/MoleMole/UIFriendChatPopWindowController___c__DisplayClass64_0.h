@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIFriendChatPopWindowController; }
 
-#define MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER___C__DISPLAYCLASS64_0__CTOR_OFFSET UNITYSDK_OFFSET(0x166B01F0)
+#define MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER___C__DISPLAYCLASS64_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1854C8C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendChatPopWindowController___c__DisplayClass64_0_TypeDefinitionIndex = 77441;
+	inline static constexpr unsigned int UIFriendChatPopWindowController___c__DisplayClass64_0_TypeDefinitionIndex = 44503;
 
 	class UIFriendChatPopWindowController___c__DisplayClass64_0 : public ::System::Object
 	{

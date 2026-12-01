@@ -5,19 +5,19 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINSORTDECALSIMPLE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x124748B0)
-#define MOLEMOLE_MONOEFFECTPLUGINSORTDECALSIMPLE_START_OFFSET UNITYSDK_OFFSET(0x12474200)
-#define MOLEMOLE_MONOEFFECTPLUGINSORTDECALSIMPLE__CTOR_OFFSET UNITYSDK_OFFSET(0x12474B40)
+#define MOLEMOLE_MONOEFFECTPLUGINSORTDECALSIMPLE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x147EB840)
+#define MOLEMOLE_MONOEFFECTPLUGINSORTDECALSIMPLE_START_OFFSET UNITYSDK_OFFSET(0x147EB190)
+#define MOLEMOLE_MONOEFFECTPLUGINSORTDECALSIMPLE__CTOR_OFFSET UNITYSDK_OFFSET(0x147EBAD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginSortDecalSimple_TypeDefinitionIndex = 65360;
+	inline static constexpr unsigned int MonoEffectPluginSortDecalSimple_TypeDefinitionIndex = 78425;
 
 	class MonoEffectPluginSortDecalSimple : public ::MoleMole::MonoEffectPluginBase
 	{
 	public:
-		// static const ::System::String* BGKHHCFGKPI; // 0x0
-		::System::Collections::Generic::List_1<::UnityEngine::Material*>* FPHDFOLHPCD; // 0x18
+		// static const ::System::String* JCOGCAPIKGJ; // 0x0
+		::System::Collections::Generic::List_1<::UnityEngine::Material*>* POOMJDKOKGO; // 0x18
 
 		::System::Void _ctor()
 		{

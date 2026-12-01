@@ -4,7 +4,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int Flags_TypeDefinitionIndex = 6495;
+	inline static constexpr unsigned int Flags_TypeDefinitionIndex = 6498;
 
 	class Flags : public ::System::Object
 	{

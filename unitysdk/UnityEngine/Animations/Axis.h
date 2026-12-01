@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Animations
 {
-	inline static constexpr unsigned int Axis_TypeDefinitionIndex = 6702;
+	inline static constexpr unsigned int Axis_TypeDefinitionIndex = 6705;
 
 	enum class Axis : ::System::Int32
 	{

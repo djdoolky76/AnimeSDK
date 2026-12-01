@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CommandBufferExecutionFlags_TypeDefinitionIndex = 6210;
+	inline static constexpr unsigned int CommandBufferExecutionFlags_TypeDefinitionIndex = 6213;
 
 	enum class CommandBufferExecutionFlags : ::System::Int32
 	{

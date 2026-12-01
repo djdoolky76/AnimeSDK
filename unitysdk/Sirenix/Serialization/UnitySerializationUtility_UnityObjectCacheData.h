@@ -6,11 +6,11 @@ namespace Sirenix::Serialization { class IUnityGeneratedFormatter; }
 namespace System { class Type; }
 namespace UnityEngine { class Object; }
 
-#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_UNITYOBJECTCACHEDATA_GET_OFFSET UNITYSDK_OFFSET(0x971760)
+#define SIRENIX_SERIALIZATION_UNITYSERIALIZATIONUTILITY_UNITYOBJECTCACHEDATA_GET_OFFSET UNITYSDK_OFFSET(0x9F36A0)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int UnitySerializationUtility_UnityObjectCacheData_TypeDefinitionIndex = 7616;
+	inline static constexpr unsigned int UnitySerializationUtility_UnityObjectCacheData_TypeDefinitionIndex = 7621;
 
 	struct alignas(8) UnitySerializationUtility_UnityObjectCacheData
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_XR_HASHCODEHELPER_COMBINE_OFFSET UNITYSDK_OFFSET(0x1FF6AA20)
+#define UNITYENGINE_XR_HASHCODEHELPER_COMBINE_OFFSET UNITYSDK_OFFSET(0x216E23B0)
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int HashCodeHelper_TypeDefinitionIndex = 27676;
+	inline static constexpr unsigned int HashCodeHelper_TypeDefinitionIndex = 28570;
 
 	class HashCodeHelper : public ::System::Object
 	{

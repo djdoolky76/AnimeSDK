@@ -7,12 +7,12 @@ namespace MiHoYo::SDK::Windows::OS::Channel { class DiscordManager; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4B0DD0)
-#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS22_0__INVOKEDISCORDSETPRESENCE_B__0_OFFSET UNITYSDK_OFFSET(0x1C4B0DE0)
+#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D66D830)
+#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS22_0__INVOKEDISCORDSETPRESENCE_B__0_OFFSET UNITYSDK_OFFSET(0x1D66D840)
 
 namespace MiHoYo::SDK::Windows::OS::Channel
 {
-	inline static constexpr unsigned int DiscordManager___c__DisplayClass22_0_TypeDefinitionIndex = 19637;
+	inline static constexpr unsigned int DiscordManager___c__DisplayClass22_0_TypeDefinitionIndex = 20211;
 
 	class DiscordManager___c__DisplayClass22_0 : public ::System::Object
 	{

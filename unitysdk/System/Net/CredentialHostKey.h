@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SYSTEM_NET_CREDENTIALHOSTKEY_EQUALS_OFFSET UNITYSDK_OFFSET(0x1CFC0A40)
-#define SYSTEM_NET_CREDENTIALHOSTKEY_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1CFC08C0)
-#define SYSTEM_NET_CREDENTIALHOSTKEY_MATCH_OFFSET UNITYSDK_OFFSET(0x1CFC0860)
-#define SYSTEM_NET_CREDENTIALHOSTKEY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1CFC0AE0)
-#define SYSTEM_NET_CREDENTIALHOSTKEY__CTOR_OFFSET UNITYSDK_OFFSET(0x1CFC0850)
+#define SYSTEM_NET_CREDENTIALHOSTKEY_EQUALS_OFFSET UNITYSDK_OFFSET(0x1E61AED0)
+#define SYSTEM_NET_CREDENTIALHOSTKEY_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1E61AD50)
+#define SYSTEM_NET_CREDENTIALHOSTKEY_MATCH_OFFSET UNITYSDK_OFFSET(0x1E61ACF0)
+#define SYSTEM_NET_CREDENTIALHOSTKEY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E61AF70)
+#define SYSTEM_NET_CREDENTIALHOSTKEY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E61ACE0)
 
 namespace System::Net
 {
@@ -17,12 +17,12 @@ namespace System::Net
 	class CredentialHostKey : public ::System::Object
 	{
 	public:
-		::System::String* AuthenticationType; // 0x10
-		::System::String* Host; // 0x18
+		::System::String* Host; // 0x10
+		::System::String* AuthenticationType; // 0x18
 		::System::Boolean m_ComputedHashCode; // 0x20
 		::System::Byte _padding0[0x3];
-		::System::Int32 m_HashCode; // 0x24
-		::System::Int32 Port; // 0x28
+		::System::Int32 Port; // 0x24
+		::System::Int32 m_HashCode; // 0x28
 
 		::System::Void _ctor(::System::String* host, ::System::Int32 port, ::System::String* authenticationType)
 		{

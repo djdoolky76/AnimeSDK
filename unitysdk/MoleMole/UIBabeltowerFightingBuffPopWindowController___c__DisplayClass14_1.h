@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18878230)
-#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_1__REFRESHBUFFSET_B__1_OFFSET UNITYSDK_OFFSET(0x18878240)
+#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1B114400)
+#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_1__REFRESHBUFFSET_B__1_OFFSET UNITYSDK_OFFSET(0x1B114410)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabeltowerFightingBuffPopWindowController___c__DisplayClass14_1_TypeDefinitionIndex = 54055;
+	inline static constexpr unsigned int UIBabeltowerFightingBuffPopWindowController___c__DisplayClass14_1_TypeDefinitionIndex = 61071;
 
 	template <typename T>
 	class UIBabeltowerFightingBuffPopWindowController___c__DisplayClass14_1 : public ::System::Object

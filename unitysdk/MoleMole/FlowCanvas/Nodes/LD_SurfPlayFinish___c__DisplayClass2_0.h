@@ -5,12 +5,12 @@
 
 namespace MoleMole::FlowCanvas::Nodes { class LD_SurfPlayFinish; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_SURFPLAYFINISH___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1357BC70)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_SURFPLAYFINISH___C__DISPLAYCLASS2_0__START_B__0_OFFSET UNITYSDK_OFFSET(0x1357BC80)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_SURFPLAYFINISH___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x150FC8E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_SURFPLAYFINISH___C__DISPLAYCLASS2_0__START_B__0_OFFSET UNITYSDK_OFFSET(0x150FC8F0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_SurfPlayFinish___c__DisplayClass2_0_TypeDefinitionIndex = 80520;
+	inline static constexpr unsigned int LD_SurfPlayFinish___c__DisplayClass2_0_TypeDefinitionIndex = 69205;
 
 	class LD_SurfPlayFinish___c__DisplayClass2_0 : public ::System::Object
 	{

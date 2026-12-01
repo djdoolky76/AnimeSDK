@@ -3,11 +3,11 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvyPositionMode_TypeDefinitionIndex = 37659;
+	inline static constexpr unsigned int CurvyPositionMode_TypeDefinitionIndex = 38465;
 
 	enum class CurvyPositionMode : ::System::Int32
 	{
-		Relative = 0,
 		WorldUnits = 1,
+		Relative = 0,
 	};
 }

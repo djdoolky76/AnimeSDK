@@ -4,7 +4,7 @@
 
 namespace System::Net::Http::Headers
 {
-	inline static constexpr unsigned int HashCodeCalculator_TypeDefinitionIndex = 26074;
+	inline static constexpr unsigned int HashCodeCalculator_TypeDefinitionIndex = 26900;
 
 	class HashCodeCalculator : public ::System::Object
 	{

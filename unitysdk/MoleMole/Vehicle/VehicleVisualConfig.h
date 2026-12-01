@@ -9,7 +9,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Vehicle
 {
-	inline static constexpr unsigned int VehicleVisualConfig_TypeDefinitionIndex = 57365;
+	inline static constexpr unsigned int VehicleVisualConfig_TypeDefinitionIndex = 50588;
 
 	struct alignas(8) VehicleVisualConfig
 	{

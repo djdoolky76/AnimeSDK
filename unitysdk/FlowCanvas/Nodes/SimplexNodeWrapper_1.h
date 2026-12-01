@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SimplexNodeWrapper_1_TypeDefinitionIndex = 30760;
+	inline static constexpr unsigned int SimplexNodeWrapper_1_TypeDefinitionIndex = 30527;
 
 	template <typename T>
 	class SimplexNodeWrapper_1 : public ::FlowCanvas::Nodes::SimplexNodeWrapper

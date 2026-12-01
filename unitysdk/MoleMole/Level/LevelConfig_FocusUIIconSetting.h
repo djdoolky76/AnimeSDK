@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_LEVEL_LEVELCONFIG_FOCUSUIICONSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x139ED810)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_FOCUSUIICONSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1725E070)
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int LevelConfig_FocusUIIconSetting_TypeDefinitionIndex = 40485;
+	inline static constexpr unsigned int LevelConfig_FocusUIIconSetting_TypeDefinitionIndex = 93146;
 
 	class LevelConfig_FocusUIIconSetting : public ::System::Object
 	{

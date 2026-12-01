@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define ROOTMOTION_FINALIK_ROTATIONLIMITPOLYGONAL_LIMITPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B77D0)
+#define ROOTMOTION_FINALIK_ROTATIONLIMITPOLYGONAL_LIMITPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x20D97A20)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int RotationLimitPolygonal_LimitPoint_TypeDefinitionIndex = 36793;
+	inline static constexpr unsigned int RotationLimitPolygonal_LimitPoint_TypeDefinitionIndex = 37914;
 
 	class RotationLimitPolygonal_LimitPoint : public ::System::Object
 	{

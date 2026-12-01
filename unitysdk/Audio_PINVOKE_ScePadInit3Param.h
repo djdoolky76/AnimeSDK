@@ -3,7 +3,7 @@
 #include "unitysdk/Audio_PINVOKE_ScePadSupportBusType.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int Audio_PINVOKE_ScePadInit3Param_TypeDefinitionIndex = 38679;
+inline static constexpr unsigned int Audio_PINVOKE_ScePadInit3Param_TypeDefinitionIndex = 96995;
 
 struct alignas(8) Audio_PINVOKE_ScePadInit3Param
 {

@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::StateMachines
 {
-	inline static constexpr unsigned int IStateCallbackReceiver_TypeDefinitionIndex = 29630;
+	inline static constexpr unsigned int IStateCallbackReceiver_TypeDefinitionIndex = 31046;
 
 	class IStateCallbackReceiver
 	{

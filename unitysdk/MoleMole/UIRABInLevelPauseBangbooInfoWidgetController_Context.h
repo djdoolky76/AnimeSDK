@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIRABINLEVELPAUSEBANGBOOINFOWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FF4AF0)
+#define MOLEMOLE_UIRABINLEVELPAUSEBANGBOOINFOWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x184027A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABInLevelPauseBangbooInfoWidgetController_Context_TypeDefinitionIndex = 58977;
+	inline static constexpr unsigned int UIRABInLevelPauseBangbooInfoWidgetController_Context_TypeDefinitionIndex = 83629;
 
 	class UIRABInLevelPauseBangbooInfoWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

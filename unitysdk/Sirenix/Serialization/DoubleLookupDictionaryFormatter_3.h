@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int DoubleLookupDictionaryFormatter_3_TypeDefinitionIndex = 7466;
+	inline static constexpr unsigned int DoubleLookupDictionaryFormatter_3_TypeDefinitionIndex = 7471;
 
 	template <typename T1, typename T2, typename T3>
 	class DoubleLookupDictionaryFormatter_3

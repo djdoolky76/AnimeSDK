@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define PIPELINECAMERA_CAMERASEQUENCE_FRAMEPIVOTDATAINCORE__CTOR_OFFSET UNITYSDK_OFFSET(0x9660C0)
+#define PIPELINECAMERA_CAMERASEQUENCE_FRAMEPIVOTDATAINCORE__CTOR_OFFSET UNITYSDK_OFFSET(0x9E9ED0)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int FramePivotDataInCore_TypeDefinitionIndex = 36644;
+	inline static constexpr unsigned int FramePivotDataInCore_TypeDefinitionIndex = 37562;
 
 	struct alignas(4) FramePivotDataInCore
 	{

@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOFISHPOLEDUMMY__CTOR_OFFSET UNITYSDK_OFFSET(0x162696C0)
+#define MOLEMOLE_MONOFISHPOLEDUMMY__CTOR_OFFSET UNITYSDK_OFFSET(0x1345F010)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoFishPoleDummy_TypeDefinitionIndex = 89150;
+	inline static constexpr unsigned int MonoFishPoleDummy_TypeDefinitionIndex = 63052;
 
 	class MonoFishPoleDummy : public ::UnityEngine::MonoBehaviour
 	{

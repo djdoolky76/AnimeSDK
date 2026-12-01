@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class EOJLPBEILMB;
+class FOHEEBDNMED;
 
-#define MOLEMOLE_UICINEMACOLLECTPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18D41C60)
+#define MOLEMOLE_UICINEMACOLLECTPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C96F00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICinemaCollectPageContext_TypeDefinitionIndex = 38864;
+	inline static constexpr unsigned int UICinemaCollectPageContext_TypeDefinitionIndex = 91960;
 
 	class UICinemaCollectPageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::EOJLPBEILMB* collectHandler; // 0x28
+		::FOHEEBDNMED* collectHandler; // 0x28
 
 		::System::Void _ctor()
 		{

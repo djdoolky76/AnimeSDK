@@ -4,20 +4,21 @@
 
 namespace MoleMole { class UIWishlistMainPageController; }
 
-#define MOLEMOLE_UIWISHLISTMAINPAGECONTROLLER___C__DISPLAYCLASS60_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170B36F0)
-#define MOLEMOLE_UIWISHLISTMAINPAGECONTROLLER___C__DISPLAYCLASS60_0__GOTOROLEINFO_B__0_OFFSET UNITYSDK_OFFSET(0x170B3700)
+#define MOLEMOLE_UIWISHLISTMAINPAGECONTROLLER___C__DISPLAYCLASS60_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19374970)
+#define MOLEMOLE_UIWISHLISTMAINPAGECONTROLLER___C__DISPLAYCLASS60_0__GOTOROLEINFO_B__0_OFFSET UNITYSDK_OFFSET(0x19374980)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWishlistMainPageController___c__DisplayClass60_0_TypeDefinitionIndex = 45177;
+	inline static constexpr unsigned int UIWishlistMainPageController___c__DisplayClass60_0_TypeDefinitionIndex = 96166;
 
 	class UIWishlistMainPageController___c__DisplayClass60_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIWishlistMainPageController* __4__this; // 0x10
-		::System::Int32 autoTabIndex; // 0x18
-		::System::Boolean forceClickEquip; // 0x1C
-		::System::Boolean forceClickWeapon; // 0x1D
+		::System::Boolean forceClickEquip; // 0x18
+		::System::Boolean forceClickWeapon; // 0x19
+		::System::Byte _padding0[0x2];
+		::System::Int32 autoTabIndex; // 0x1C
 
 		::System::Void _ctor()
 		{

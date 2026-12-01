@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RenderTextureReadWrite_TypeDefinitionIndex = 5247;
+	inline static constexpr unsigned int RenderTextureReadWrite_TypeDefinitionIndex = 5248;
 
 	enum class RenderTextureReadWrite : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDApplyDataToGameVariable_DataType_TypeDefinitionIndex = 89112;
+	inline static constexpr unsigned int LDApplyDataToGameVariable_DataType_TypeDefinitionIndex = 45346;
 
 	enum class LDApplyDataToGameVariable_DataType : ::System::Int32
 	{

@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MIKOMFIBMBN.h"
+#include "unitysdk/GILMMOMHFOJ.h"
 #include "unitysdk/System/Object.h"
 
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIFADECONFIG_GGMFFJMCJLI_OFFSET UNITYSDK_OFFSET(0x18086740)
-#define MOLEMOLE_UIFADECONFIG_NFOADICFMBL_OFFSET UNITYSDK_OFFSET(0x180865C0)
-#define MOLEMOLE_UIFADECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x180865B0)
+#define MOLEMOLE_UIFADECONFIG_BEELHPCLOBN_OFFSET UNITYSDK_OFFSET(0x193F8950)
+#define MOLEMOLE_UIFADECONFIG_DOONHMIOKPI_OFFSET UNITYSDK_OFFSET(0x193F87D0)
+#define MOLEMOLE_UIFADECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x193F87C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFadeConfig_TypeDefinitionIndex = 58906;
+	inline static constexpr unsigned int UIFadeConfig_TypeDefinitionIndex = 53127;
 
 	class UIFadeConfig : public ::System::Object
 	{
@@ -30,14 +30,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFADECONFIG__CTOR_OFFSET))(this);
 		}
 
-		::System::String* NFOADICFMBL(::MIKOMFIBMBN KIAGKPDIDDH)
+		::System::String* DOONHMIOKPI(::GILMMOMHFOJ CGHIFLPNBPN)
 		{
-			return ((::System::String*(*)(::PVOID, ::MIKOMFIBMBN))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFADECONFIG_NFOADICFMBL_OFFSET))(this, KIAGKPDIDDH);
+			return ((::System::String*(*)(::PVOID, ::GILMMOMHFOJ))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFADECONFIG_DOONHMIOKPI_OFFSET))(this, CGHIFLPNBPN);
 		}
 
-		::System::String* GGMFFJMCJLI(::MIKOMFIBMBN KDEHMPGOCEP)
+		::System::String* BEELHPCLOBN(::GILMMOMHFOJ KNIJMGMHKNA)
 		{
-			return ((::System::String*(*)(::PVOID, ::MIKOMFIBMBN))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFADECONFIG_GGMFFJMCJLI_OFFSET))(this, KDEHMPGOCEP);
+			return ((::System::String*(*)(::PVOID, ::GILMMOMHFOJ))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFADECONFIG_BEELHPCLOBN_OFFSET))(this, KNIJMGMHKNA);
 		}
 	};
 }

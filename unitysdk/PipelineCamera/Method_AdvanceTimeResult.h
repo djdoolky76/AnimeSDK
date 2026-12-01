@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int Method_AdvanceTimeResult_TypeDefinitionIndex = 36152;
+	inline static constexpr unsigned int Method_AdvanceTimeResult_TypeDefinitionIndex = 37069;
 
 	enum class Method_AdvanceTimeResult : ::System::Int32
 	{

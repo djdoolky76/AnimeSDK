@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MdbEditor/MdbGenericPanel.h"
 
-#define MDBEDITOR_MDBCOMPPANEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1107F830)
+#define MDBEDITOR_MDBCOMPPANEL__CTOR_OFFSET UNITYSDK_OFFSET(0xDD1FD60)
 
 namespace MdbEditor
 {
-	inline static constexpr unsigned int MdbCompPanel_TypeDefinitionIndex = 96779;
+	inline static constexpr unsigned int MdbCompPanel_TypeDefinitionIndex = 100850;
 
 	class MdbCompPanel : public ::MdbEditor::MdbGenericPanel
 	{

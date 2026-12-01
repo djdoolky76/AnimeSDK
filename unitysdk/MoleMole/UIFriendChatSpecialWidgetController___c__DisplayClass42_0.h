@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class KCEGEPBLFEF;
-class OPIBJJIMIFC;
+class HNFJJFLHIHL;
+class IIBFLFHJMID;
 namespace MoleMole { class UIFriendChatSpecialWidgetController; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18E343F0)
-#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS42_0__PROCESSFORUMPOSTDATA_B__0_OFFSET UNITYSDK_OFFSET(0x18E34400)
+#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C067D40)
+#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS42_0__PROCESSFORUMPOSTDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1C067D50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendChatSpecialWidgetController___c__DisplayClass42_0_TypeDefinitionIndex = 87418;
+	inline static constexpr unsigned int UIFriendChatSpecialWidgetController___c__DisplayClass42_0_TypeDefinitionIndex = 66470;
 
 	class UIFriendChatSpecialWidgetController___c__DisplayClass42_0 : public ::System::Object
 	{
 	public:
-		::KCEGEPBLFEF* forumPost; // 0x10
+		::IIBFLFHJMID* forumPost; // 0x10
 		::MoleMole::UIFriendChatSpecialWidgetController* __4__this; // 0x18
 		::System::Action_1<::System::Object*>* onSuccess; // 0x20
 
@@ -26,9 +26,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _ProcessForumPostData_b__0(::OPIBJJIMIFC* postData)
+		::System::Void _ProcessForumPostData_b__0(::HNFJJFLHIHL* postData)
 		{
-			return ((::System::Void(*)(::PVOID, ::OPIBJJIMIFC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS42_0__PROCESSFORUMPOSTDATA_B__0_OFFSET))(this, postData);
+			return ((::System::Void(*)(::PVOID, ::HNFJJFLHIHL*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS42_0__PROCESSFORUMPOSTDATA_B__0_OFFSET))(this, postData);
 		}
 	};
 }

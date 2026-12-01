@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_PHOTO_SCOPEDFRONTCAMERACONTROLMOTIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13A02B50)
+#define MOLEMOLE_PHOTO_SCOPEDFRONTCAMERACONTROLMOTIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17272580)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int ScopedFrontCameraControlMotionConfig_TypeDefinitionIndex = 65082;
+	inline static constexpr unsigned int ScopedFrontCameraControlMotionConfig_TypeDefinitionIndex = 43703;
 
 	class ScopedFrontCameraControlMotionConfig : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int Operator_TypeDefinitionIndex = 6481;
+	inline static constexpr unsigned int Operator_TypeDefinitionIndex = 6484;
 
 	enum class Operator : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int ConcurrentBagFormatter_1_TypeDefinitionIndex = 30657;
+	inline static constexpr unsigned int ConcurrentBagFormatter_1_TypeDefinitionIndex = 31106;
 
 	template <typename T>
 	class ConcurrentBagFormatter_1

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int LyraBakedDataManager_SceneVoxelVisualizer_PackedSceneVoxelVisualizationCubeInfo_TypeDefinitionIndex = 26735;
+	inline static constexpr unsigned int LyraBakedDataManager_SceneVoxelVisualizer_PackedSceneVoxelVisualizationCubeInfo_TypeDefinitionIndex = 27283;
 
 	struct alignas(8) LyraBakedDataManager_SceneVoxelVisualizer_PackedSceneVoxelVisualizationCubeInfo
 	{

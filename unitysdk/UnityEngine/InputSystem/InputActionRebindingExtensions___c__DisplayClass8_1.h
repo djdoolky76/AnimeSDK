@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONREBINDINGEXTENSIONS___C__DISPLAYCLASS8_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1F56D3D0)
-#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONREBINDINGEXTENSIONS___C__DISPLAYCLASS8_1__GETBINDINGDISPLAYSTRING_B__0_OFFSET UNITYSDK_OFFSET(0x1F56D3E0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONREBINDINGEXTENSIONS___C__DISPLAYCLASS8_1__CTOR_OFFSET UNITYSDK_OFFSET(0x20C48DD0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONREBINDINGEXTENSIONS___C__DISPLAYCLASS8_1__GETBINDINGDISPLAYSTRING_B__0_OFFSET UNITYSDK_OFFSET(0x20C48DE0)
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputActionRebindingExtensions___c__DisplayClass8_1_TypeDefinitionIndex = 31623;
+	inline static constexpr unsigned int InputActionRebindingExtensions___c__DisplayClass8_1_TypeDefinitionIndex = 32531;
 
 	template <typename T>
 	class InputActionRebindingExtensions___c__DisplayClass8_1 : public ::System::Object

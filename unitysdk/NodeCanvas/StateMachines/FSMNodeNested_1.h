@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace NodeCanvas::StateMachines
 {
-	inline static constexpr unsigned int FSMNodeNested_1_TypeDefinitionIndex = 30761;
+	inline static constexpr unsigned int FSMNodeNested_1_TypeDefinitionIndex = 30052;
 
 	template <typename T>
 	class FSMNodeNested_1 : public ::NodeCanvas::StateMachines::FSMNode

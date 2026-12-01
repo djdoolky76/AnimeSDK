@@ -4,12 +4,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CONFIG_CONFIGTARGETFORWARDWITHSELFTOTARGETANGLEFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x1A03E9F0)
-#define MOLEMOLE_CONFIG_CONFIGTARGETFORWARDWITHSELFTOTARGETANGLEFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1A03EFC0)
+#define MOLEMOLE_CONFIG_CONFIGTARGETFORWARDWITHSELFTOTARGETANGLEFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x18CBB060)
+#define MOLEMOLE_CONFIG_CONFIGTARGETFORWARDWITHSELFTOTARGETANGLEFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x18CBB630)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigTargetForwardWithSelfToTargetAngleFilter_TypeDefinitionIndex = 61897;
+	inline static constexpr unsigned int ConfigTargetForwardWithSelfToTargetAngleFilter_TypeDefinitionIndex = 53915;
 
 	class ConfigTargetForwardWithSelfToTargetAngleFilter : public ::MoleMole::Config::ConfigEntityFilter
 	{

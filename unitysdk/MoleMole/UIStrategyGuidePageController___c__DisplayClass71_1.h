@@ -5,12 +5,12 @@
 namespace MoleMole { class UIStrategyGuidePageController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS71_1__CTOR_OFFSET UNITYSDK_OFFSET(0x13AFF240)
-#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS71_1__REFRESHRECOMMENDTEAMPANEL_B__1_OFFSET UNITYSDK_OFFSET(0x13AFF250)
+#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS71_1__CTOR_OFFSET UNITYSDK_OFFSET(0x172BC940)
+#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS71_1__REFRESHRECOMMENDTEAMPANEL_B__1_OFFSET UNITYSDK_OFFSET(0x172BC950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuidePageController___c__DisplayClass71_1_TypeDefinitionIndex = 52247;
+	inline static constexpr unsigned int UIStrategyGuidePageController___c__DisplayClass71_1_TypeDefinitionIndex = 48642;
 
 	template <typename T>
 	class UIStrategyGuidePageController___c__DisplayClass71_1 : public ::System::Object

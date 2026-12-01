@@ -1,0 +1,97 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWindowController.h"
+#include "unitysdk/OLIJFPDENGI.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class BDJBOJLFNJA;
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole { class UIControllerContextBase; }
+
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x1C4D5290)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_GET_WINDOWTYPE_OFFSET UNITYSDK_OFFSET(0x1C4D4F50)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1C4D4F60)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ONHIDE_OFFSET UNITYSDK_OFFSET(0x1C4D53B0)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1C4D5300)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ONUICLOSE_OFFSET UNITYSDK_OFFSET(0x1C4D5470)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1C4D5000)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4D5570)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1C4D5580)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER___BASE_ONHIDE_OFFSET UNITYSDK_OFFSET(0x1C4D5620)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1C4D56B0)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER___BASE_ONUICLOSE_OFFSET UNITYSDK_OFFSET(0x1C4D56C0)
+#define MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1C4D5780)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIBranchingStoriesGuildPageController_TypeDefinitionIndex = 51862;
+
+	class UIBranchingStoriesGuildPageController : public ::MoleMole::UIWindowController
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::OLIJFPDENGI get_windowType()
+		{
+			return ((::OLIJFPDENGI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_GET_WINDOWTYPE_OFFSET))(this);
+		}
+
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+		}
+
+		::System::Void OnUIOpen(::MoleMole::UIControllerContextBase* openCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ONUIOPEN_OFFSET))(this, openCtrlContext);
+		}
+
+		::System::Void OnShow(::MoleMole::UIControllerContextBase* showCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ONSHOW_OFFSET))(this, showCtrlContext);
+		}
+
+		::System::Void OnHide()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ONHIDE_OFFSET))(this);
+		}
+
+		::System::Void OnUIClose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ONUICLOSE_OFFSET))(this);
+		}
+
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+		}
+
+		::System::Void __base_OnHide()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER___BASE_ONHIDE_OFFSET))(this);
+		}
+
+		::System::Void __base_OnShow(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER___BASE_ONSHOW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnUIClose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER___BASE_ONUICLOSE_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIOpen(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER___BASE_ONUIOPEN_OFFSET))(this, P0);
+		}
+
+		::BDJBOJLFNJA* ALEDLFCFHEK()
+		{
+			return ((::BDJBOJLFNJA*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBRANCHINGSTORIESGUILDPAGECONTROLLER_ALEDLFCFHEK_OFFSET))(this);
+		}
+	};
+}

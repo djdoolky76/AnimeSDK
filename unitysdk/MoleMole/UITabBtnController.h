@@ -4,17 +4,17 @@
 
 namespace UnityEngine::UI::Extension { class UITabButton; }
 
-#define MOLEMOLE_UITABBTNCONTROLLER_GET_TABBUTTON_OFFSET UNITYSDK_OFFSET(0x13BBB540)
-#define MOLEMOLE_UITABBTNCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x13BBB550)
+#define MOLEMOLE_UITABBTNCONTROLLER_GET_TABBUTTON_OFFSET UNITYSDK_OFFSET(0x18750FC0)
+#define MOLEMOLE_UITABBTNCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x18750FD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITabBtnController_TypeDefinitionIndex = 87753;
+	inline static constexpr unsigned int UITabBtnController_TypeDefinitionIndex = 95092;
 
 	class UITabBtnController : public ::MoleMole::UIWidgetController
 	{
 	public:
-		::UnityEngine::UI::Extension::UITabButton* _AIEMNMPMELA_k__BackingField; // 0x2C8
+		::UnityEngine::UI::Extension::UITabButton* _BKADCNOJMJF_k__BackingField; // 0x2B8
 
 		::System::Void _ctor()
 		{

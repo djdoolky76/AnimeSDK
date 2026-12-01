@@ -5,18 +5,18 @@
 namespace Foundation { class MyLogger; }
 namespace UnityEngine { class Transform; }
 
-#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS29_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D741540)
-#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS29_0__DRAWSKELETON_B__0_OFFSET UNITYSDK_OFFSET(0x1D741550)
+#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS29_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEE2D80)
+#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS29_0__DRAWSKELETON_B__0_OFFSET UNITYSDK_OFFSET(0x1EEE2D90)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MyLogger___c__DisplayClass29_0_TypeDefinitionIndex = 8162;
+	inline static constexpr unsigned int MyLogger___c__DisplayClass29_0_TypeDefinitionIndex = 8678;
 
 	class MyLogger___c__DisplayClass29_0 : public ::System::Object
 	{
 	public:
-		::Foundation::MyLogger* __4__this; // 0x10
-		::UnityEngine::Transform* transform; // 0x18
+		::UnityEngine::Transform* transform; // 0x10
+		::Foundation::MyLogger* __4__this; // 0x18
 		::System::Boolean drawTransforms; // 0x20
 
 		::System::Void _ctor()

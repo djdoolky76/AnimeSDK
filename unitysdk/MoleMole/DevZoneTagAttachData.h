@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_DEVZONETAGATTACHDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CD16A60)
+#define MOLEMOLE_DEVZONETAGATTACHDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1B7C00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DevZoneTagAttachData_TypeDefinitionIndex = 93277;
+	inline static constexpr unsigned int DevZoneTagAttachData_TypeDefinitionIndex = 97179;
 
 	class DevZoneTagAttachData : public ::System::Object
 	{

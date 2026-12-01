@@ -3,7 +3,7 @@
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int IConfigHollowChessboardBehavior_TypeDefinitionIndex = 53693;
+	inline static constexpr unsigned int IConfigHollowChessboardBehavior_TypeDefinitionIndex = 46804;
 
 	class IConfigHollowChessboardBehavior
 	{

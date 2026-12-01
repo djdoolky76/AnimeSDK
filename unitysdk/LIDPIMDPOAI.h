@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JAIDAAPFAGC.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+
+class CBLMHFEDBMB;
+class DKCKLFPAHEL;
+class KLEAOGNADDK;
+template <typename T> class KELKHOPINGK_1;
+template <typename T> class PALBHFKANAL_1;
+
+#define LIDPIMDPOAI_BHFHBKGLGOL_OFFSET UNITYSDK_OFFSET(0x14DBD5A0)
+#define LIDPIMDPOAI_BNAEBGCGAEL_OFFSET UNITYSDK_OFFSET(0x14DBDB20)
+#define LIDPIMDPOAI_JACLADOPDJL_OFFSET UNITYSDK_OFFSET(0x14DBD450)
+#define LIDPIMDPOAI_LNNGJAIFIPB_OFFSET UNITYSDK_OFFSET(0x14DBD7A0)
+#define LIDPIMDPOAI_PDNGCECNDCF_OFFSET UNITYSDK_OFFSET(0x14DBDBB0)
+#define LIDPIMDPOAI__CTOR_OFFSET UNITYSDK_OFFSET(0x14DBD950)
+
+inline static constexpr unsigned int LIDPIMDPOAI_TypeDefinitionIndex = 44103;
+
+class LIDPIMDPOAI : public ::JAIDAAPFAGC
+{
+public:
+	::KLEAOGNADDK* OAMICMDDDGN; // 0x18
+	::KELKHOPINGK_1<::System::Boolean>* KPMMMAFIKAG; // 0x20
+	::KLEAOGNADDK* OKPKGIEDBPI; // 0x28
+	::CBLMHFEDBMB* IKCDBHBGBNL; // 0x30
+	::PALBHFKANAL_1<::System::Boolean>* CGFAGLDKOJI; // 0x38
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LIDPIMDPOAI__CTOR_OFFSET))(this);
+	}
+
+	::System::Void JACLADOPDJL(::DKCKLFPAHEL* EHBFHJGNBCB)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKCKLFPAHEL*))((::PBYTE)hIl2Cpp + LIDPIMDPOAI_JACLADOPDJL_OFFSET))(this, EHBFHJGNBCB);
+	}
+
+	::System::Void BHFHBKGLGOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LIDPIMDPOAI_BHFHBKGLGOL_OFFSET))(this);
+	}
+
+	::System::Void LNNGJAIFIPB(::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + LIDPIMDPOAI_LNNGJAIFIPB_OFFSET))(this, AADBGMDGJPB);
+	}
+
+	::System::Void BNAEBGCGAEL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LIDPIMDPOAI_BNAEBGCGAEL_OFFSET))(this);
+	}
+
+	::System::Void PDNGCECNDCF(::DKCKLFPAHEL* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKCKLFPAHEL*))((::PBYTE)hIl2Cpp + LIDPIMDPOAI_PDNGCECNDCF_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

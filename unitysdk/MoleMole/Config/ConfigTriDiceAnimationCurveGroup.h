@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGTRIDICEANIMATIONCURVEGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1641E890)
+#define MOLEMOLE_CONFIG_CONFIGTRIDICEANIMATIONCURVEGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x17606170)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigTriDiceAnimationCurveGroup_TypeDefinitionIndex = 80918;
+	inline static constexpr unsigned int ConfigTriDiceAnimationCurveGroup_TypeDefinitionIndex = 86225;
 
 	class ConfigTriDiceAnimationCurveGroup : public ::System::Object
 	{

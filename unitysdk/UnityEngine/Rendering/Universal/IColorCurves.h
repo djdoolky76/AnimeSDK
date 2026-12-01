@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int IColorCurves_TypeDefinitionIndex = 26405;
+	inline static constexpr unsigned int IColorCurves_TypeDefinitionIndex = 27315;
 
 	class IColorCurves
 	{

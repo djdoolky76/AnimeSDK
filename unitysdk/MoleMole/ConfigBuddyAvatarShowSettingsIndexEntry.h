@@ -6,7 +6,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigBuddyAvatarShowSettingsIndexEntry_TypeDefinitionIndex = 60865;
+	inline static constexpr unsigned int ConfigBuddyAvatarShowSettingsIndexEntry_TypeDefinitionIndex = 59585;
 
 	struct alignas(4) ConfigBuddyAvatarShowSettingsIndexEntry
 	{

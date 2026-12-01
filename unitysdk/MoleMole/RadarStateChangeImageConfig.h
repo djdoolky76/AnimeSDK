@@ -8,11 +8,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_RADARSTATECHANGEIMAGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x146A8F80)
+#define MOLEMOLE_RADARSTATECHANGEIMAGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4D64F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RadarStateChangeImageConfig_TypeDefinitionIndex = 50288;
+	inline static constexpr unsigned int RadarStateChangeImageConfig_TypeDefinitionIndex = 61606;
 
 	class RadarStateChangeImageConfig : public ::System::Object
 	{

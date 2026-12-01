@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowInteractEffectImp_TypeDefinitionIndex = 75073;
+	inline static constexpr unsigned int ConfigHollowInteractEffectImp_TypeDefinitionIndex = 68966;
 
 	class ConfigHollowInteractEffectImp
 	{

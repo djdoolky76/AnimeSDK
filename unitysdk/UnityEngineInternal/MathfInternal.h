@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITYENGINEINTERNAL_MATHFINTERNAL__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EDA4330)
+#define UNITYENGINEINTERNAL_MATHFINTERNAL__CCTOR_OFFSET UNITYSDK_OFFSET(0x203F4B70)
 
 namespace UnityEngineInternal
 {
@@ -10,17 +10,17 @@ namespace UnityEngineInternal
 
 	struct alignas(4) MathfInternal
 	{
-		static ::System::Single* StaticGet_FloatMinDenormal()
+		static ::System::Single* StaticGet_FloatMinNormal()
 		{
 			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(MathfInternal_TypeDefinitionIndex)->GetStaticField(0x2550);
 		}
+		static ::System::Single* StaticGet_FloatMinDenormal()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(MathfInternal_TypeDefinitionIndex)->GetStaticField(0x2554);
+		}
 		static ::System::Boolean* StaticGet_IsFlushToZeroEnabled()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MathfInternal_TypeDefinitionIndex)->GetStaticField(0x2554);
-		}
-		static ::System::Single* StaticGet_FloatMinNormal()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(MathfInternal_TypeDefinitionIndex)->GetStaticField(0x2558);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MathfInternal_TypeDefinitionIndex)->GetStaticField(0x2558);
 		}
 
 		static ::System::Void _cctor()

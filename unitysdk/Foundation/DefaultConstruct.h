@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int DefaultConstruct_TypeDefinitionIndex = 8847;
+	inline static constexpr unsigned int DefaultConstruct_TypeDefinitionIndex = 8731;
 
 	enum class DefaultConstruct : ::System::Int32
 	{

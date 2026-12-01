@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2HeatRowWidgetController_PointRootState_TypeDefinitionIndex = 57873;
+	inline static constexpr unsigned int UIAbyssS2HeatRowWidgetController_PointRootState_TypeDefinitionIndex = 61775;
 
 	enum class UIAbyssS2HeatRowWidgetController_PointRootState : ::System::Int32
 	{
-		UnSelected = 1,
-		Selected = 2,
 		Locked = 0,
+		Selected = 2,
+		UnSelected = 1,
 	};
 }

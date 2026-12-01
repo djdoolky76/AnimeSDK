@@ -5,20 +5,20 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_DTPROPERTYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED52070)
+#define FLUFFYUNDERWARE_DEVTOOLS_DTPROPERTYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204CB250)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int DTPropertyAttribute_TypeDefinitionIndex = 28396;
+	inline static constexpr unsigned int DTPropertyAttribute_TypeDefinitionIndex = 29292;
 
 	class DTPropertyAttribute : public ::UnityEngine::PropertyAttribute
 	{
 	public:
-		::System::String* Label; // 0x10
-		::System::String* Color; // 0x18
-		::System::String* Tooltip; // 0x20
-		::FluffyUnderware::DevTools::AttributeOptionsFlags Options; // 0x28
-		::System::Int32 Precision; // 0x2C
+		::System::String* Color; // 0x10
+		::System::String* Tooltip; // 0x18
+		::System::String* Label; // 0x20
+		::System::Int32 Precision; // 0x28
+		::FluffyUnderware::DevTools::AttributeOptionsFlags Options; // 0x2C
 
 		::System::Void _ctor(::System::String* label, ::System::String* tooltip)
 		{

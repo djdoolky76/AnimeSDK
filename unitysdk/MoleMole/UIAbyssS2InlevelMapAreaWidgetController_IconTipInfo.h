@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIABYSSS2INLEVELMAPAREAWIDGETCONTROLLER_ICONTIPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x13A14EE0)
+#define MOLEMOLE_UIABYSSS2INLEVELMAPAREAWIDGETCONTROLLER_ICONTIPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x172871A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2InlevelMapAreaWidgetController_IconTipInfo_TypeDefinitionIndex = 66880;
+	inline static constexpr unsigned int UIAbyssS2InlevelMapAreaWidgetController_IconTipInfo_TypeDefinitionIndex = 43540;
 
 	class UIAbyssS2InlevelMapAreaWidgetController_IconTipInfo : public ::System::Object
 	{

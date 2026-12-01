@@ -3,11 +3,11 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int ETimeEventGroupMethod_TypeDefinitionIndex = 12472;
+	inline static constexpr unsigned int ETimeEventGroupMethod_TypeDefinitionIndex = 11033;
 
 	enum class ETimeEventGroupMethod : ::System::Int16
 	{
-		AllOfEvent = 1,
 		RandomEvent = 0,
+		AllOfEvent = 1,
 	};
 }

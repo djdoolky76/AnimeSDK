@@ -4,11 +4,11 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UISUMMERTIDETREASURESELLINGMINIBUFFROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x167DC5C0)
+#define MOLEMOLE_UISUMMERTIDETREASURESELLINGMINIBUFFROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A21CAD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureSellingMiniBuffRowWidgetController_Context_TypeDefinitionIndex = 92792;
+	inline static constexpr unsigned int UISummerTideTreasureSellingMiniBuffRowWidgetController_Context_TypeDefinitionIndex = 85882;
 
 	class UISummerTideTreasureSellingMiniBuffRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

@@ -4,7 +4,7 @@
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ObservableCollectionsExtensions_TypeDefinitionIndex = 28081;
+	inline static constexpr unsigned int ObservableCollectionsExtensions_TypeDefinitionIndex = 29227;
 
 	class ObservableCollectionsExtensions : public ::System::Object
 	{

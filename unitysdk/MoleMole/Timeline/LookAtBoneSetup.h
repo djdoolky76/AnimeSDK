@@ -6,11 +6,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_TIMELINE_LOOKATBONESETUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0C4750)
+#define MOLEMOLE_TIMELINE_LOOKATBONESETUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1DDBBA60)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int LookAtBoneSetup_TypeDefinitionIndex = 71343;
+	inline static constexpr unsigned int LookAtBoneSetup_TypeDefinitionIndex = 51979;
 
 	class LookAtBoneSetup : public ::System::Object
 	{

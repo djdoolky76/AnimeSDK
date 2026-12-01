@@ -4,24 +4,24 @@
 
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19FA3750)
-#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19FA3790)
-#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__ONUIINIT_B__8_0_OFFSET UNITYSDK_OFFSET(0x19FA37A0)
+#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1BFFDCE0)
+#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1BFFDD20)
+#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__ONUIINIT_B__8_0_OFFSET UNITYSDK_OFFSET(0x1BFFDD30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangBooUAVCardItemCollectPageController___c_TypeDefinitionIndex = 41546;
+	inline static constexpr unsigned int UIBangBooUAVCardItemCollectPageController___c_TypeDefinitionIndex = 85211;
 
 	class UIBangBooUAVCardItemCollectPageController___c : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__8_0()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIBangBooUAVCardItemCollectPageController___c_TypeDefinitionIndex)->GetStaticField(0x38C80);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIBangBooUAVCardItemCollectPageController___c_TypeDefinitionIndex)->GetStaticField(0x3BDA0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIBangBooUAVCardItemCollectPageController___c_TypeDefinitionIndex)->GetStaticField(0x38C88);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIBangBooUAVCardItemCollectPageController___c_TypeDefinitionIndex)->GetStaticField(0x3BDA8);
 		}
 
 		static ::System::Void _cctor()

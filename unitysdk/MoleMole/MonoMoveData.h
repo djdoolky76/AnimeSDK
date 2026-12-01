@@ -4,11 +4,11 @@
 
 namespace MoleMole::Battle { class CurveMoveComponent_Config; }
 
-#define MOLEMOLE_MONOMOVEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13108240)
+#define MOLEMOLE_MONOMOVEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x17D4DA20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMoveData_TypeDefinitionIndex = 76932;
+	inline static constexpr unsigned int MonoMoveData_TypeDefinitionIndex = 69315;
 
 	class MonoMoveData : public ::UnityEngine::MonoBehaviour
 	{

@@ -7,7 +7,7 @@ namespace UnityEngine::UI::Extension { class UITimeWidget; }
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITimeWidgetParam_TypeDefinitionIndex = 54585;
+	inline static constexpr unsigned int UITimeWidgetParam_TypeDefinitionIndex = 87294;
 
 	struct alignas(8) UITimeWidgetParam
 	{

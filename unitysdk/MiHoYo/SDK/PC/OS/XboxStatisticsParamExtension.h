@@ -5,11 +5,11 @@
 namespace MiHoYo::SDK::PC::OS { class XboxStatisticUpdateEntry; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXSTATISTICSPARAMEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEC79E0)
+#define MIHOYO_SDK_PC_OS_XBOXSTATISTICSPARAMEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F856AC0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxStatisticsParamExtension_TypeDefinitionIndex = 19968;
+	inline static constexpr unsigned int XboxStatisticsParamExtension_TypeDefinitionIndex = 20534;
 
 	class XboxStatisticsParamExtension : public ::System::Object
 	{

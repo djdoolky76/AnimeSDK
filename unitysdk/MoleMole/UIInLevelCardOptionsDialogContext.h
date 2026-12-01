@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIHollowCardOptionsDialogContext.h"
 
-class CBIHNLNIPAM;
+class FEJNLJMOACH;
 
-#define MOLEMOLE_UIINLEVELCARDOPTIONSDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187D82B0)
+#define MOLEMOLE_UIINLEVELCARDOPTIONSDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A61A320)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelCardOptionsDialogContext_TypeDefinitionIndex = 55949;
+	inline static constexpr unsigned int UIInLevelCardOptionsDialogContext_TypeDefinitionIndex = 51254;
 
 	class UIInLevelCardOptionsDialogContext : public ::MoleMole::UIHollowCardOptionsDialogContext
 	{
 	public:
-		::CBIHNLNIPAM* InLevelOptionsCardChoiceData; // 0xE0
+		::FEJNLJMOACH* InLevelOptionsCardChoiceData; // 0xE0
 
 		::System::Void _ctor()
 		{

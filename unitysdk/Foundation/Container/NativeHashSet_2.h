@@ -8,7 +8,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeHashSet_2_TypeDefinitionIndex = 8830;
+	inline static constexpr unsigned int NativeHashSet_2_TypeDefinitionIndex = 8839;
 
 	template <typename T1, typename T2>
 	struct alignas(8) NativeHashSet_2

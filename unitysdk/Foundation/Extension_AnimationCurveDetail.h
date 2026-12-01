@@ -5,11 +5,11 @@
 
 namespace Foundation { class Extension_AnimationCurveDetail_IKeyFrameInterval; }
 
-#define FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_CREATEINTERVAL_OFFSET UNITYSDK_OFFSET(0x1FEB3CA0)
+#define FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_CREATEINTERVAL_OFFSET UNITYSDK_OFFSET(0x21623AE0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Extension_AnimationCurveDetail_TypeDefinitionIndex = 8907;
+	inline static constexpr unsigned int Extension_AnimationCurveDetail_TypeDefinitionIndex = 9007;
 
 	class Extension_AnimationCurveDetail : public ::System::Object
 	{

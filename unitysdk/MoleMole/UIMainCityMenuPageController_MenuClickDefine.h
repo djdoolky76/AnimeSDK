@@ -3,25 +3,25 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMenuPageController_MenuClickDefine_TypeDefinitionIndex = 73307;
+	inline static constexpr unsigned int UIMainCityMenuPageController_MenuClickDefine_TypeDefinitionIndex = 66391;
 
 	enum class UIMainCityMenuPageController_MenuClickDefine : ::System::Int32
 	{
-		PlayerInfo = 1,
-		Shop = 10,
-		Notice = 15,
-		Gacha = 12,
-		Intro = 13,
-		Mail = 14,
-		Setting = 3,
-		None = 0,
 		Role = 9,
-		PrivateMessage = 4,
-		Inventory = 8,
+		PlayerInfo = 1,
+		HandBook = 5,
+		Mail = 14,
 		Yorozuya = 7,
 		More = 2,
+		Intro = 13,
 		BattlePass = 11,
-		HandBook = 5,
+		Gacha = 12,
 		Achievement = 6,
+		None = 0,
+		Setting = 3,
+		Shop = 10,
+		Notice = 15,
+		PrivateMessage = 4,
+		Inventory = 8,
 	};
 }

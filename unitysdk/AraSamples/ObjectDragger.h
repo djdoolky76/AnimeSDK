@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define ARASAMPLES_OBJECTDRAGGER_ONMOUSEDOWN_OFFSET UNITYSDK_OFFSET(0x1F9FA590)
-#define ARASAMPLES_OBJECTDRAGGER_ONMOUSEDRAG_OFFSET UNITYSDK_OFFSET(0x1F9FA7B0)
-#define ARASAMPLES_OBJECTDRAGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9FA8D0)
+#define ARASAMPLES_OBJECTDRAGGER_ONMOUSEDOWN_OFFSET UNITYSDK_OFFSET(0x21192EC0)
+#define ARASAMPLES_OBJECTDRAGGER_ONMOUSEDRAG_OFFSET UNITYSDK_OFFSET(0x211930E0)
+#define ARASAMPLES_OBJECTDRAGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x21193200)
 
 namespace AraSamples
 {
-	inline static constexpr unsigned int ObjectDragger_TypeDefinitionIndex = 33099;
+	inline static constexpr unsigned int ObjectDragger_TypeDefinitionIndex = 34007;
 
 	class ObjectDragger : public ::UnityEngine::MonoBehaviour
 	{

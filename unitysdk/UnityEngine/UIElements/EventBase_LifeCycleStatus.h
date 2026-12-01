@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int EventBase_LifeCycleStatus_TypeDefinitionIndex = 27526;
+	inline static constexpr unsigned int EventBase_LifeCycleStatus_TypeDefinitionIndex = 28420;
 
 	enum class EventBase_LifeCycleStatus : ::System::Int32
 	{

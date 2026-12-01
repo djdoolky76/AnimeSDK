@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/AssetPath.h"
 
-#define NPCCROWD_NPCSOFTGAMEOBJECTPATH__CTOR_1_OFFSET UNITYSDK_OFFSET(0xF159790)
-#define NPCCROWD_NPCSOFTGAMEOBJECTPATH__CTOR_OFFSET UNITYSDK_OFFSET(0xF159770)
+#define NPCCROWD_NPCSOFTGAMEOBJECTPATH__CTOR_1_OFFSET UNITYSDK_OFFSET(0xE59EDF0)
+#define NPCCROWD_NPCSOFTGAMEOBJECTPATH__CTOR_OFFSET UNITYSDK_OFFSET(0xE59EDD0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSoftGameObjectPath_TypeDefinitionIndex = 40716;
+	inline static constexpr unsigned int NPCSoftGameObjectPath_TypeDefinitionIndex = 53162;
 
 	class NPCSoftGameObjectPath
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Cloud_TypeDefinitionIndex = 35195;
+	inline static constexpr unsigned int MHYSDKC_Cloud_TypeDefinitionIndex = 36103;
 
 	class MHYSDKC_Cloud : public ::System::Object
 	{

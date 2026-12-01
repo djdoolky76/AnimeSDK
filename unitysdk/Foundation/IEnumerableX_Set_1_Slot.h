@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IEnumerableX_Set_1_Slot_TypeDefinitionIndex = 8108;
+	inline static constexpr unsigned int IEnumerableX_Set_1_Slot_TypeDefinitionIndex = 8232;
 
 	template <typename T>
 	struct alignas(8) IEnumerableX_Set_1_Slot

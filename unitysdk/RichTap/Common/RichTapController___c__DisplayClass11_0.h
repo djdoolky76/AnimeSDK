@@ -4,12 +4,12 @@
 
 namespace RichTap::Common { class HapticDataModel; }
 
-#define RICHTAP_COMMON_RICHTAPCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F61CCE0)
-#define RICHTAP_COMMON_RICHTAPCONTROLLER___C__DISPLAYCLASS11_0__PLAY_B__0_OFFSET UNITYSDK_OFFSET(0x1F61E640)
+#define RICHTAP_COMMON_RICHTAPCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20D21B50)
+#define RICHTAP_COMMON_RICHTAPCONTROLLER___C__DISPLAYCLASS11_0__PLAY_B__0_OFFSET UNITYSDK_OFFSET(0x20D234B0)
 
 namespace RichTap::Common
 {
-	inline static constexpr unsigned int RichTapController___c__DisplayClass11_0_TypeDefinitionIndex = 36771;
+	inline static constexpr unsigned int RichTapController___c__DisplayClass11_0_TypeDefinitionIndex = 37689;
 
 	class RichTapController___c__DisplayClass11_0 : public ::System::Object
 	{

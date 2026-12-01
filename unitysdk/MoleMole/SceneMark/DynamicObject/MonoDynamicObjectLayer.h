@@ -3,21 +3,21 @@
 #include "unitysdk/MoleMole/GameplayTag.h"
 #include "unitysdk/Sirenix/OdinInspector/SerializedMonoBehaviour.h"
 
-class FHNLCIIHLIH;
+class BHNGOIEBJKK;
 namespace MoleMole::SceneMark { class SerializeableDynamicObject; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_FINDALLDYNAMICOBJECT_OFFSET UNITYSDK_OFFSET(0x189583C0)
-#define MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_FINDDYNAMICOBJECT_OFFSET UNITYSDK_OFFSET(0x189582B0)
-#define MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_GETLAYERNAME_OFFSET UNITYSDK_OFFSET(0x18958610)
-#define MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_SETACTIVE_OFFSET UNITYSDK_OFFSET(0x18958480)
-#define MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x18958690)
+#define MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_FINDALLDYNAMICOBJECT_OFFSET UNITYSDK_OFFSET(0x14760180)
+#define MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_FINDDYNAMICOBJECT_OFFSET UNITYSDK_OFFSET(0x14760070)
+#define MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_GETLAYERNAME_OFFSET UNITYSDK_OFFSET(0x147603D0)
+#define MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_SETACTIVE_OFFSET UNITYSDK_OFFSET(0x14760240)
+#define MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x14760450)
 
 namespace MoleMole::SceneMark::DynamicObject
 {
-	inline static constexpr unsigned int MonoDynamicObjectLayer_TypeDefinitionIndex = 70830;
+	inline static constexpr unsigned int MonoDynamicObjectLayer_TypeDefinitionIndex = 61905;
 
 	class MonoDynamicObjectLayer : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{
@@ -29,14 +29,14 @@ namespace MoleMole::SceneMark::DynamicObject
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER__CTOR_OFFSET))(this);
 		}
 
-		::FHNLCIIHLIH* FindDynamicObject(::MoleMole::GameplayTag tag)
+		::BHNGOIEBJKK* FindDynamicObject(::MoleMole::GameplayTag tag)
 		{
-			return ((::FHNLCIIHLIH*(*)(::PVOID, ::MoleMole::GameplayTag))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_FINDDYNAMICOBJECT_OFFSET))(this, tag);
+			return ((::BHNGOIEBJKK*(*)(::PVOID, ::MoleMole::GameplayTag))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_FINDDYNAMICOBJECT_OFFSET))(this, tag);
 		}
 
-		::System::Boolean FindAllDynamicObject(::MoleMole::GameplayTag tag, ::System::Collections::Generic::List_1<::FHNLCIIHLIH*>* OutList)
+		::System::Boolean FindAllDynamicObject(::MoleMole::GameplayTag tag, ::System::Collections::Generic::List_1<::BHNGOIEBJKK*>* OutList)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::GameplayTag, ::System::Collections::Generic::List_1<::FHNLCIIHLIH*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_FINDALLDYNAMICOBJECT_OFFSET))(this, tag, OutList);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::GameplayTag, ::System::Collections::Generic::List_1<::BHNGOIEBJKK*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEMARK_DYNAMICOBJECT_MONODYNAMICOBJECTLAYER_FINDALLDYNAMICOBJECT_OFFSET))(this, tag, OutList);
 		}
 
 		::System::Void SetActive(::System::Boolean value)

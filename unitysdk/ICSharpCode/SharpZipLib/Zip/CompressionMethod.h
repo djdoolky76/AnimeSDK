@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int CompressionMethod_TypeDefinitionIndex = 6854;
+	inline static constexpr unsigned int CompressionMethod_TypeDefinitionIndex = 6857;
 
 	enum class CompressionMethod : ::System::Int32
 	{

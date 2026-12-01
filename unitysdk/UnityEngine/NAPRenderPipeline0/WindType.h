@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int WindType_TypeDefinitionIndex = 5883;
+	inline static constexpr unsigned int WindType_TypeDefinitionIndex = 5886;
 
 	enum class WindType : ::System::Int32
 	{

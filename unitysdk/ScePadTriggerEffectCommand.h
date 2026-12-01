@@ -4,7 +4,7 @@
 #include "unitysdk/ScePadTriggerEffectMode.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int ScePadTriggerEffectCommand_TypeDefinitionIndex = 60409;
+inline static constexpr unsigned int ScePadTriggerEffectCommand_TypeDefinitionIndex = 88156;
 
 struct alignas(8) ScePadTriggerEffectCommand
 {

@@ -1,0 +1,62 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWidgetController.h"
+
+class HPNGHHGBIIF;
+class PGDCEPOGNID;
+namespace MoleMole { class UIControlReference; }
+
+#define MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER_GOBDCOCBLEH_OFFSET UNITYSDK_OFFSET(0x15F7B3C0)
+#define MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x15F7B060)
+#define MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x15F7B1C0)
+#define MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER_SETJUMPACCESSDATA_OFFSET UNITYSDK_OFFSET(0x15F7B100)
+#define MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x15F7B240)
+#define MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x15F7B2A0)
+#define MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x15F7B330)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIZenkovMiningAccessWidgetController_TypeDefinitionIndex = 95182;
+
+	class UIZenkovMiningAccessWidgetController : public ::MoleMole::UIWidgetController
+	{
+	public:
+		::HPNGHHGBIIF* CLFCIFEKCGA; // 0x2B8
+		::PGDCEPOGNID* FHFNKGDDNCP; // 0x2C0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnCreateView(::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER_ONCREATEVIEW_OFFSET))(this, controlReference);
+		}
+
+		::System::Void SetJumpAccessData(::PGDCEPOGNID* data)
+		{
+			return ((::System::Void(*)(::PVOID, ::PGDCEPOGNID*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER_SETJUMPACCESSDATA_OFFSET))(this, data);
+		}
+
+		::System::Void OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void __base_OnCreateView(::MoleMole::UIControlReference* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void GOBDCOCBLEH()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGACCESSWIDGETCONTROLLER_GOBDCOCBLEH_OFFSET))(this);
+		}
+	};
+}

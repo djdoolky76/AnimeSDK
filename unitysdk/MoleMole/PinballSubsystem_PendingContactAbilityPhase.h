@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem_PendingContactAbilityPhase_TypeDefinitionIndex = 56735;
+	inline static constexpr unsigned int PinballSubsystem_PendingContactAbilityPhase_TypeDefinitionIndex = 69724;
 
 	enum class PinballSubsystem_PendingContactAbilityPhase : ::System::Byte
 	{
-		Exit = 1,
 		Enter = 0,
-		TriggerEnter = 3,
+		Exit = 1,
 		PaddleEject = 2,
+		TriggerEnter = 3,
 	};
 }

@@ -7,18 +7,18 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTSETANIMATORCONTROLLERPARAMSENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x11E73CA0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTSETANIMATORCONTROLLERPARAMSENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x11E73D20)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTSETANIMATORCONTROLLERPARAMSENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x13644070)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTSETANIMATORCONTROLLERPARAMSENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x136440F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventSetAnimatorControllerParamsEntry_TypeDefinitionIndex = 53038;
+	inline static constexpr unsigned int AnimatorEventSetAnimatorControllerParamsEntry_TypeDefinitionIndex = 94846;
 
 	class AnimatorEventSetAnimatorControllerParamsEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Boolean>* BoolParams; // 0x58
-		::System::Collections::Generic::List_1<::System::String*>* TriggerParams; // 0x60
+		::System::Collections::Generic::List_1<::System::String*>* TriggerParams; // 0x58
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Boolean>* BoolParams; // 0x60
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* IntParams; // 0x68
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Single>* FloatParams; // 0x70
 

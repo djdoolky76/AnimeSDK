@@ -6,17 +6,17 @@
 
 namespace System { class Object; }
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ADJUSTMENTBLENDINGMOTIONTARGET__CCTOR_OFFSET UNITYSDK_OFFSET(0xFD266C0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ADJUSTMENTBLENDINGMOTIONTARGET__CCTOR_OFFSET UNITYSDK_OFFSET(0x12037D30)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AdjustmentBlendingMotionTarget_TypeDefinitionIndex = 81154;
+	inline static constexpr unsigned int AnimationSubManager_AdjustmentBlendingMotionTarget_TypeDefinitionIndex = 84392;
 
 	struct alignas(8) AnimationSubManager_AdjustmentBlendingMotionTarget
 	{
 		static ::NPCCrowd::Animation::AnimationSubManager_AdjustmentBlendingMotionTarget* StaticGet_Default()
 		{
-			return (::NPCCrowd::Animation::AnimationSubManager_AdjustmentBlendingMotionTarget*)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_AdjustmentBlendingMotionTarget_TypeDefinitionIndex)->GetStaticField(0xBD40);
+			return (::NPCCrowd::Animation::AnimationSubManager_AdjustmentBlendingMotionTarget*)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_AdjustmentBlendingMotionTarget_TypeDefinitionIndex)->GetStaticField(0xC740);
 		}
 		::UnityEngine::NapTransformData GlobalTarget; // 0x10
 		::System::Single DeltaAngle; // 0x40

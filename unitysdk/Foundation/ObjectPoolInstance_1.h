@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class Stack_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectPoolInstance_1_TypeDefinitionIndex = 8385;
+	inline static constexpr unsigned int ObjectPoolInstance_1_TypeDefinitionIndex = 8344;
 
 	template <typename T>
 	class ObjectPoolInstance_1 : public ::System::Object

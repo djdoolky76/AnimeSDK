@@ -7,29 +7,29 @@ class AkRoomPortal;
 class AkSurfaceReflector;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AKROOMMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x1FE41550)
-#define AKROOMMANAGER_REGISTERPORTALUPDATE_OFFSET UNITYSDK_OFFSET(0x1FE41B50)
-#define AKROOMMANAGER_REGISTERPORTAL_OFFSET UNITYSDK_OFFSET(0x1FE41770)
-#define AKROOMMANAGER_REGISTERREFLECTOR_OFFSET UNITYSDK_OFFSET(0x1FE41960)
-#define AKROOMMANAGER_REGISTERROOMUPDATE_OFFSET UNITYSDK_OFFSET(0x1FE41C50)
-#define AKROOMMANAGER_TERMINATE_OFFSET UNITYSDK_OFFSET(0x1FE41750)
-#define AKROOMMANAGER_UNREGISTERPORTAL_OFFSET UNITYSDK_OFFSET(0x1FE418B0)
-#define AKROOMMANAGER_UNREGISTERREFLECTOR_OFFSET UNITYSDK_OFFSET(0x1FE41AA0)
-#define AKROOMMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1FE41F70)
-#define AKROOMMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE415D0)
+#define AKROOMMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x215A3180)
+#define AKROOMMANAGER_REGISTERPORTALUPDATE_OFFSET UNITYSDK_OFFSET(0x215A3780)
+#define AKROOMMANAGER_REGISTERPORTAL_OFFSET UNITYSDK_OFFSET(0x215A33A0)
+#define AKROOMMANAGER_REGISTERREFLECTOR_OFFSET UNITYSDK_OFFSET(0x215A3590)
+#define AKROOMMANAGER_REGISTERROOMUPDATE_OFFSET UNITYSDK_OFFSET(0x215A3880)
+#define AKROOMMANAGER_TERMINATE_OFFSET UNITYSDK_OFFSET(0x215A3380)
+#define AKROOMMANAGER_UNREGISTERPORTAL_OFFSET UNITYSDK_OFFSET(0x215A34E0)
+#define AKROOMMANAGER_UNREGISTERREFLECTOR_OFFSET UNITYSDK_OFFSET(0x215A36D0)
+#define AKROOMMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x215A3BA0)
+#define AKROOMMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x215A3200)
 
-inline static constexpr unsigned int AkRoomManager_TypeDefinitionIndex = 33255;
+inline static constexpr unsigned int AkRoomManager_TypeDefinitionIndex = 34163;
 
 class AkRoomManager : public ::System::Object
 {
 public:
 	static ::AkRoomManager** StaticGet_m_Instance()
 	{
-		return (::AkRoomManager**)Il2CppClass::FromTypeDefinitionIndex(AkRoomManager_TypeDefinitionIndex)->GetStaticField(0x29E10);
+		return (::AkRoomManager**)Il2CppClass::FromTypeDefinitionIndex(AkRoomManager_TypeDefinitionIndex)->GetStaticField(0x2B200);
 	}
 	::System::Collections::Generic::List_1<::AkRoomPortal*>* m_Portals; // 0x10
-	::System::Collections::Generic::List_1<::AkRoomPortal*>* m_PortalsToUpdate; // 0x18
-	::System::Collections::Generic::List_1<::AkSurfaceReflector*>* m_ReflectorsToUpdate; // 0x20
+	::System::Collections::Generic::List_1<::AkSurfaceReflector*>* m_ReflectorsToUpdate; // 0x18
+	::System::Collections::Generic::List_1<::AkRoomPortal*>* m_PortalsToUpdate; // 0x20
 	::System::Collections::Generic::List_1<::AkSurfaceReflector*>* m_Reflectors; // 0x28
 
 	::System::Void _ctor()

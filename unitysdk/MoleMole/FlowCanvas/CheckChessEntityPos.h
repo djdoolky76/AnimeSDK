@@ -3,12 +3,12 @@
 
 namespace MoleMole { class ChessEntity; }
 
-#define MOLEMOLE_FLOWCANVAS_CHECKCHESSENTITYPOS_INVOKE_OFFSET UNITYSDK_OFFSET(0x13562930)
-#define MOLEMOLE_FLOWCANVAS_CHECKCHESSENTITYPOS__CTOR_OFFSET UNITYSDK_OFFSET(0x135629E0)
+#define MOLEMOLE_FLOWCANVAS_CHECKCHESSENTITYPOS_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D5248E0)
+#define MOLEMOLE_FLOWCANVAS_CHECKCHESSENTITYPOS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D524990)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int CheckChessEntityPos_TypeDefinitionIndex = 82990;
+	inline static constexpr unsigned int CheckChessEntityPos_TypeDefinitionIndex = 54637;
 
 	class CheckChessEntityPos
 	{

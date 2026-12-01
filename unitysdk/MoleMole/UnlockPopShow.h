@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/LogicMessageBase.h"
 
-#define MOLEMOLE_UNLOCKPOPSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x13EB02B0)
-#define MOLEMOLE_UNLOCKPOPSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x13EB0290)
+#define MOLEMOLE_UNLOCKPOPSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x14E6D980)
+#define MOLEMOLE_UNLOCKPOPSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x14E6D960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UnlockPopShow_TypeDefinitionIndex = 49546;
+	inline static constexpr unsigned int UnlockPopShow_TypeDefinitionIndex = 71354;
 
 	class UnlockPopShow : public ::MoleMole::LogicMessageBase
 	{

@@ -6,19 +6,19 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPCCROWD_AI_AIACTIONRANDOMBUBBLECHATCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x6CA4A0)
-#define NPCCROWD_AI_AIACTIONRANDOMBUBBLECHATCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x6CA4F0)
-#define NPCCROWD_AI_AIACTIONRANDOMBUBBLECHATCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x11F90D60)
+#define NPCCROWD_AI_AIACTIONRANDOMBUBBLECHATCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x73D770)
+#define NPCCROWD_AI_AIACTIONRANDOMBUBBLECHATCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x73D7C0)
+#define NPCCROWD_AI_AIACTIONRANDOMBUBBLECHATCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x128DDDD0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionRandomBubbleChatConfig_TypeDefinitionIndex = 53015;
+	inline static constexpr unsigned int AIActionRandomBubbleChatConfig_TypeDefinitionIndex = 46362;
 
 	struct alignas(8) AIActionRandomBubbleChatConfig
 	{
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>** StaticGet_Speakers()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(AIActionRandomBubbleChatConfig_TypeDefinitionIndex)->GetStaticField(0x39960);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(AIActionRandomBubbleChatConfig_TypeDefinitionIndex)->GetStaticField(0x3C740);
 		}
 		// static const ::System::String* SpeakerA; // 0x0
 		// static const ::System::String* SpeakerB; // 0x0

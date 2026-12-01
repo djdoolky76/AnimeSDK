@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMaskSlider_AnimStyle_TypeDefinitionIndex = 62472;
+	inline static constexpr unsigned int MonoMaskSlider_AnimStyle_TypeDefinitionIndex = 74967;
 
 	enum class MonoMaskSlider_AnimStyle : ::System::Int32
 	{
-		CustomControl = 1,
 		FullSpreadThenLoop = 0,
+		CustomControl = 1,
 	};
 }

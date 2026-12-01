@@ -4,7 +4,7 @@
 
 namespace MoleMole::DataStructures::Common
 {
-	inline static constexpr unsigned int Optional_1_TypeDefinitionIndex = 28186;
+	inline static constexpr unsigned int Optional_1_TypeDefinitionIndex = 28950;
 
 	template <typename T>
 	class Optional_1 : public ::System::Object

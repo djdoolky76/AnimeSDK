@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_ScanConfirmLoginElements_TypeDefinitionIndex = 20495;
+	inline static constexpr unsigned int PluginUIConstants_ScanConfirmLoginElements_TypeDefinitionIndex = 21097;
 
 	class PluginUIConstants_ScanConfirmLoginElements : public ::System::Object
 	{

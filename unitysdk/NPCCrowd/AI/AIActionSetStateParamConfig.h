@@ -5,12 +5,12 @@
 #include "unitysdk/NPCCrowd/Animation/NPCUnionAnimatorManager_NPCAnimationStateParams.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_AI_AIACTIONSETSTATEPARAMCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x630A20)
-#define NPCCROWD_AI_AIACTIONSETSTATEPARAMCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x630A70)
+#define NPCCROWD_AI_AIACTIONSETSTATEPARAMCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x71CC50)
+#define NPCCROWD_AI_AIACTIONSETSTATEPARAMCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x71CCA0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionSetStateParamConfig_TypeDefinitionIndex = 85304;
+	inline static constexpr unsigned int AIActionSetStateParamConfig_TypeDefinitionIndex = 43106;
 
 	struct alignas(4) AIActionSetStateParamConfig
 	{

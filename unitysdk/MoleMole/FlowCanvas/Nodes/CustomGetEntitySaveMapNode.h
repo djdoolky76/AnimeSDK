@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_CUSTOMGETENTITYSAVEMAPNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x12B33490)
+#define MOLEMOLE_FLOWCANVAS_NODES_CUSTOMGETENTITYSAVEMAPNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x14EE2AD0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CustomGetEntitySaveMapNode_TypeDefinitionIndex = 63775;
+	inline static constexpr unsigned int CustomGetEntitySaveMapNode_TypeDefinitionIndex = 64201;
 
 	class CustomGetEntitySaveMapNode
 	{

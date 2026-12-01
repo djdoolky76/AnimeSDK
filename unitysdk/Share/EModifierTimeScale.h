@@ -3,12 +3,12 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EModifierTimeScale_TypeDefinitionIndex = 10198;
+	inline static constexpr unsigned int EModifierTimeScale_TypeDefinitionIndex = 14332;
 
 	enum class EModifierTimeScale : ::System::Int16
 	{
-		Owner = 0,
 		Level = 2,
 		Caster = 1,
+		Owner = 0,
 	};
 }

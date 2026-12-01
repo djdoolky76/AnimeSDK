@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGDYNAMICACCESSORYCHILDTRANSFORMINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xFFD1F10)
+#define MOLEMOLE_CONFIG_CONFIGDYNAMICACCESSORYCHILDTRANSFORMINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1087DA90)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigDynamicAccessoryChildTransformInfo_TypeDefinitionIndex = 85622;
+	inline static constexpr unsigned int ConfigDynamicAccessoryChildTransformInfo_TypeDefinitionIndex = 40988;
 
 	class ConfigDynamicAccessoryChildTransformInfo : public ::System::Object
 	{

@@ -8,11 +8,11 @@ namespace MoleMole { class UrbanMapIconSize; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGUINEWMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7817F0)
+#define MOLEMOLE_CONFIGUINEWMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEBB5E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUINewMap_TypeDefinitionIndex = 61867;
+	inline static constexpr unsigned int ConfigUINewMap_TypeDefinitionIndex = 60542;
 
 	class ConfigUINewMap : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define CLIPPERLIB_INTRECT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x90BF00)
-#define CLIPPERLIB_INTRECT__CTOR_OFFSET UNITYSDK_OFFSET(0x3FD6C0)
+#define CLIPPERLIB_INTRECT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x991830)
+#define CLIPPERLIB_INTRECT__CTOR_OFFSET UNITYSDK_OFFSET(0x4688A0)
 
 namespace ClipperLib
 {
-	inline static constexpr unsigned int IntRect_TypeDefinitionIndex = 32867;
+	inline static constexpr unsigned int IntRect_TypeDefinitionIndex = 33775;
 
 	struct alignas(4) IntRect
 	{

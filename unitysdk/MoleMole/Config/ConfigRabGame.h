@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGRABGAME__CTOR_OFFSET UNITYSDK_OFFSET(0x12782BA0)
+#define MOLEMOLE_CONFIG_CONFIGRABGAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1C13D3F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigRabGame_TypeDefinitionIndex = 76266;
+	inline static constexpr unsigned int ConfigRabGame_TypeDefinitionIndex = 70603;
 
 	class ConfigRabGame : public ::Foundation::MihoyoSerializedScriptableObject
 	{

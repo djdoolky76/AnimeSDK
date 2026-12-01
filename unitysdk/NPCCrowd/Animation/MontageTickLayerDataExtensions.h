@@ -4,11 +4,11 @@
 #include "unitysdk/NPCCrowd/Animation/MontageTickData.h"
 #include "unitysdk/NPCCrowd/Animation/MontageTickLayerData.h"
 
-#define NPCCROWD_ANIMATION_MONTAGETICKLAYERDATAEXTENSIONS_GETLAYERMONTAGEDATAREF_OFFSET UNITYSDK_OFFSET(0x11FB11D0)
+#define NPCCROWD_ANIMATION_MONTAGETICKLAYERDATAEXTENSIONS_GETLAYERMONTAGEDATAREF_OFFSET UNITYSDK_OFFSET(0x128FDE80)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageTickLayerDataExtensions_TypeDefinitionIndex = 49091;
+	inline static constexpr unsigned int MontageTickLayerDataExtensions_TypeDefinitionIndex = 69665;
 
 	class MontageTickLayerDataExtensions : public ::System::Object
 	{

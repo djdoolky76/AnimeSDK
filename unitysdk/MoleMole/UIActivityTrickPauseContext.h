@@ -1,24 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GGIJACLPPIN.h"
+#include "unitysdk/EGKHPMAOENF.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class HDGDGHMDJLK;
+class HNNGKMOFKHF;
 class MonoUITableScrollV2;
 
-#define MOLEMOLE_UIACTIVITYTRICKPAUSECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x191616D0)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C36AC20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityTrickPauseContext_TypeDefinitionIndex = 38489;
+	inline static constexpr unsigned int UIActivityTrickPauseContext_TypeDefinitionIndex = 90249;
 
 	class UIActivityTrickPauseContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::HDGDGHMDJLK* TrickData; // 0x28
+		::HNNGKMOFKHF* TrickData; // 0x28
 		::MonoUITableScrollV2* BindScrollView; // 0x30
-		::System::Int32 QuestID; // 0x38
-		::GGIJACLPPIN ActivityTrickType; // 0x3C
+		::EGKHPMAOENF ActivityTrickType; // 0x38
+		::System::Int32 QuestID; // 0x3C
 
 		::System::Void _ctor()
 		{

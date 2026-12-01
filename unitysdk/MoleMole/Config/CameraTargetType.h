@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CameraTargetType_TypeDefinitionIndex = 56139;
+	inline static constexpr unsigned int CameraTargetType_TypeDefinitionIndex = 49597;
 
 	enum class CameraTargetType : ::System::Int32
 	{
-		GameObject = 0,
 		SomeDir = 2,
 		SomePosition = 1,
+		GameObject = 0,
 	};
 }

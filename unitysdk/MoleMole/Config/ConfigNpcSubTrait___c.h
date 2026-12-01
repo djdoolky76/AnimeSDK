@@ -1,29 +1,29 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/CKMMPOGHDFI.h"
-#include "unitysdk/JOHNONOOOCH.h"
+#include "unitysdk/CFLNEEPEEAD.h"
+#include "unitysdk/EEPIMPHKHCB.h"
 
-class NLANCPLMPLB;
+class IFIJBOOGJLE;
 
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19B1BCD0)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19B1BD10)
-#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___C__INITNPCNAME_B__38_0_OFFSET UNITYSDK_OFFSET(0x19B1BD20)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x133408C0)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13340900)
+#define MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___C__INITNPCNAME_B__41_0_OFFSET UNITYSDK_OFFSET(0x13340910)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigNpcSubTrait___c_TypeDefinitionIndex = 62238;
+	inline static constexpr unsigned int ConfigNpcSubTrait___c_TypeDefinitionIndex = 63506;
 
 	class ConfigNpcSubTrait___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait___c_TypeDefinitionIndex)->GetStaticField(0x34830);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait___c_TypeDefinitionIndex)->GetStaticField(0x36E50);
 		}
-		static ::NLANCPLMPLB** StaticGet___9__38_0()
+		static ::IFIJBOOGJLE** StaticGet___9__41_0()
 		{
-			return (::NLANCPLMPLB**)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait___c_TypeDefinitionIndex)->GetStaticField(0x34838);
+			return (::IFIJBOOGJLE**)Il2CppClass::FromTypeDefinitionIndex(ConfigNpcSubTrait___c_TypeDefinitionIndex)->GetStaticField(0x36E58);
 		}
 
 		static ::System::Void _cctor()
@@ -36,9 +36,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___C__CTOR_OFFSET))(this);
 		}
 
-		::JOHNONOOOCH _InitNpcName_b__38_0(::CKMMPOGHDFI& target)
+		::EEPIMPHKHCB _InitNpcName_b__41_0(::CFLNEEPEEAD& target)
 		{
-			return ((::JOHNONOOOCH(*)(::PVOID, ::CKMMPOGHDFI&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___C__INITNPCNAME_B__38_0_OFFSET))(this, target);
+			return ((::EEPIMPHKHCB(*)(::PVOID, ::CFLNEEPEEAD&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGNPCSUBTRAIT___C__INITNPCNAME_B__41_0_OFFSET))(this, target);
 		}
 	};
 }

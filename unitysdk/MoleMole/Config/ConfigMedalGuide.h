@@ -4,7 +4,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMedalGuide_TypeDefinitionIndex = 40647;
+	inline static constexpr unsigned int ConfigMedalGuide_TypeDefinitionIndex = 49457;
 
 	struct alignas(4) ConfigMedalGuide
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_AI_EVENTSTIMULUSITEM__CTOR_OFFSET UNITYSDK_OFFSET(0xE77E4F0)
+#define NPCCROWD_AI_EVENTSTIMULUSITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x11F4F270)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int EventStimulusItem_TypeDefinitionIndex = 92348;
+	inline static constexpr unsigned int EventStimulusItem_TypeDefinitionIndex = 96898;
 
 	class EventStimulusItem : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CONFIG_CONFIGTARGETPERFECTSWITCHAIDTRIGGERFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x1641E660)
-#define MOLEMOLE_CONFIG_CONFIGTARGETPERFECTSWITCHAIDTRIGGERFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1641E880)
+#define MOLEMOLE_CONFIG_CONFIGTARGETPERFECTSWITCHAIDTRIGGERFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x17605F40)
+#define MOLEMOLE_CONFIG_CONFIGTARGETPERFECTSWITCHAIDTRIGGERFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x17606160)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigTargetPerfectSwitchAidTriggerFilter_TypeDefinitionIndex = 43282;
+	inline static constexpr unsigned int ConfigTargetPerfectSwitchAidTriggerFilter_TypeDefinitionIndex = 96713;
 
 	class ConfigTargetPerfectSwitchAidTriggerFilter : public ::MoleMole::Config::ConfigEntityFilter
 	{

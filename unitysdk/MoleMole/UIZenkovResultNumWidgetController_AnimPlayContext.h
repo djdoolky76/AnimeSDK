@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovResultNumWidgetController_AnimPlayContext_TypeDefinitionIndex = 57408;
+	inline static constexpr unsigned int UIZenkovResultNumWidgetController_AnimPlayContext_TypeDefinitionIndex = 77587;
 
 	struct alignas(4) UIZenkovResultNumWidgetController_AnimPlayContext
 	{

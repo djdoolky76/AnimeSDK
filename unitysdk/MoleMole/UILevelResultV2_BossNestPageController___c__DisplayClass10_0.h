@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UILEVELRESULTV2_BOSSNESTPAGECONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x173F6860)
-#define MOLEMOLE_UILEVELRESULTV2_BOSSNESTPAGECONTROLLER___C__DISPLAYCLASS10_0__INITCARD_B__0_OFFSET UNITYSDK_OFFSET(0x173F6870)
+#define MOLEMOLE_UILEVELRESULTV2_BOSSNESTPAGECONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19DFBAC0)
+#define MOLEMOLE_UILEVELRESULTV2_BOSSNESTPAGECONTROLLER___C__DISPLAYCLASS10_0__INITCARD_B__0_OFFSET UNITYSDK_OFFSET(0x19DFBAD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelResultV2_BossNestPageController___c__DisplayClass10_0_TypeDefinitionIndex = 86978;
+	inline static constexpr unsigned int UILevelResultV2_BossNestPageController___c__DisplayClass10_0_TypeDefinitionIndex = 50913;
 
 	class UILevelResultV2_BossNestPageController___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::HGAJKHIMKJP*>* cardList; // 0x10
+		::System::Collections::Generic::List_1<::LLCDNGJDBDO*>* cardList; // 0x10
 
 		::System::Void _ctor()
 		{

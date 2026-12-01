@@ -5,22 +5,22 @@
 namespace MoleMole { class UIBabeltowerFightingBuffPopWindowController; }
 namespace MoleMole::Project::Config { class BabelFloorInfoTemplateExt; }
 
-#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18877CF0)
-#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__REFRESHBUFFSET_B__2_OFFSET UNITYSDK_OFFSET(0x18877F40)
-#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__REFRESHBUFFSET_G__OPENMONSTER_3_OFFSET UNITYSDK_OFFSET(0x18877F50)
-#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__REFRESHBUFFSET_G__REFRESHMONSTER_0_OFFSET UNITYSDK_OFFSET(0x18877D00)
+#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B113EC0)
+#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__REFRESHBUFFSET_B__2_OFFSET UNITYSDK_OFFSET(0x1B114110)
+#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__REFRESHBUFFSET_G__OPENMONSTER_3_OFFSET UNITYSDK_OFFSET(0x1B114120)
+#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__REFRESHBUFFSET_G__REFRESHMONSTER_0_OFFSET UNITYSDK_OFFSET(0x1B113ED0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabeltowerFightingBuffPopWindowController___c__DisplayClass14_0_TypeDefinitionIndex = 54054;
+	inline static constexpr unsigned int UIBabeltowerFightingBuffPopWindowController___c__DisplayClass14_0_TypeDefinitionIndex = 61072;
 
 	class UIBabeltowerFightingBuffPopWindowController___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIBabeltowerFightingBuffPopWindowController* __4__this; // 0x10
-		::MoleMole::Project::Config::BabelFloorInfoTemplateExt* floorTemplate; // 0x18
-		::System::UInt32 currentFloor; // 0x20
-		::System::Int32 cardsetid; // 0x24
+		::MoleMole::Project::Config::BabelFloorInfoTemplateExt* floorTemplate; // 0x10
+		::MoleMole::UIBabeltowerFightingBuffPopWindowController* __4__this; // 0x18
+		::System::Int32 cardsetid; // 0x20
+		::System::UInt32 currentFloor; // 0x24
 
 		::System::Void _ctor()
 		{

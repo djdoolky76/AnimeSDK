@@ -3,7 +3,7 @@
 
 namespace DG::Tweening::Core::Enums
 {
-	inline static constexpr unsigned int FilterType_TypeDefinitionIndex = 28039;
+	inline static constexpr unsigned int FilterType_TypeDefinitionIndex = 28935;
 
 	enum class FilterType : ::System::Int32
 	{

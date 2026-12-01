@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AIAnimatorParamType_TypeDefinitionIndex = 67669;
+	inline static constexpr unsigned int AIAnimatorParamType_TypeDefinitionIndex = 54835;
 
 	enum class AIAnimatorParamType : ::System::Int32
 	{
 		Float = 0,
-		Bool = 2,
 		Trigger = 3,
 		Int = 1,
+		Bool = 2,
 	};
 }

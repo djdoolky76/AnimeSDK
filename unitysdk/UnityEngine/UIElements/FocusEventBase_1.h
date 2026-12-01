@@ -7,7 +7,7 @@ namespace UnityEngine::UIElements { class Focusable; }
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int FocusEventBase_1_TypeDefinitionIndex = 27535;
+	inline static constexpr unsigned int FocusEventBase_1_TypeDefinitionIndex = 28429;
 
 	template <typename T>
 	class FocusEventBase_1

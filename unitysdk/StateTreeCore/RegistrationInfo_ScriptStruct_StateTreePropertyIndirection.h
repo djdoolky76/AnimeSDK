@@ -10,51 +10,51 @@ namespace UnrealTypes { class StructParams; }
 namespace UnrealTypes { class UInt16PropertyParams; }
 namespace UnrealTypes { class UInt8PropertyParams; }
 
-#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYINDIRECTION_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x2003C8C0)
-#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYINDIRECTION__CCTOR_OFFSET UNITYSDK_OFFSET(0x2003C090)
+#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYINDIRECTION_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x2170DEB0)
+#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYINDIRECTION__CCTOR_OFFSET UNITYSDK_OFFSET(0x2170D670)
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex = 31075;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex = 31981;
 
 	class RegistrationInfo_ScriptStruct_StateTreePropertyIndirection : public ::System::Object
 	{
 	public:
-		static ::UnrealTypes::UInt8PropertyParams** StaticGet_Property_Type_Underlying()
+		static ::UnrealTypes::StructParams** StaticGet_StructParams()
 		{
-			return (::UnrealTypes::UInt8PropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x27D60);
+			return (::UnrealTypes::StructParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x29130);
 		}
 		static ::UnrealTypes::EnumPropertyParams** StaticGet_Property_Type()
 		{
-			return (::UnrealTypes::EnumPropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x27D68);
-		}
-		static ::UnrealTypes::UInt16PropertyParams** StaticGet_Property_NextIndex()
-		{
-			return (::UnrealTypes::UInt16PropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x27D70);
-		}
-		static ::UnrealTypes::UInt16PropertyParams** StaticGet_Property_Offset()
-		{
-			return (::UnrealTypes::UInt16PropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x27D78);
-		}
-		static ::UnrealTypes::ObjectPropertyParams** StaticGet_Property_InstanceStruct()
-		{
-			return (::UnrealTypes::ObjectPropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x27D80);
+			return (::UnrealTypes::EnumPropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x29138);
 		}
 		static ::UnrealTypes::UInt16PropertyParams** StaticGet_Property_ArrayIndex()
 		{
-			return (::UnrealTypes::UInt16PropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x27D88);
+			return (::UnrealTypes::UInt16PropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x29140);
 		}
 		static ::Il2CppArray<::UnrealTypes::PropertyParamsBase*>** StaticGet_Properties()
 		{
-			return (::Il2CppArray<::UnrealTypes::PropertyParamsBase*>**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x27D90);
+			return (::Il2CppArray<::UnrealTypes::PropertyParamsBase*>**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x29148);
+		}
+		static ::UnrealTypes::UInt8PropertyParams** StaticGet_Property_Type_Underlying()
+		{
+			return (::UnrealTypes::UInt8PropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x29150);
+		}
+		static ::UnrealTypes::UInt16PropertyParams** StaticGet_Property_NextIndex()
+		{
+			return (::UnrealTypes::UInt16PropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x29158);
+		}
+		static ::UnrealTypes::UInt16PropertyParams** StaticGet_Property_Offset()
+		{
+			return (::UnrealTypes::UInt16PropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x29160);
 		}
 		static ::UnrealTypes::ScriptStruct** StaticGet_ScriptStruct()
 		{
-			return (::UnrealTypes::ScriptStruct**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x27D98);
+			return (::UnrealTypes::ScriptStruct**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x29168);
 		}
-		static ::UnrealTypes::StructParams** StaticGet_StructParams()
+		static ::UnrealTypes::ObjectPropertyParams** StaticGet_Property_InstanceStruct()
 		{
-			return (::UnrealTypes::StructParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x27DA0);
+			return (::UnrealTypes::ObjectPropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyIndirection_TypeDefinitionIndex)->GetStaticField(0x29170);
 		}
 
 		static ::System::Void _cctor()

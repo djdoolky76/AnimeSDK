@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int IMeshModifier_TypeDefinitionIndex = 18488;
+	inline static constexpr unsigned int IMeshModifier_TypeDefinitionIndex = 19060;
 
 	class IMeshModifier
 	{

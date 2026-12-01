@@ -25,11 +25,11 @@ namespace MoleMole::Config { class ConfigZipLine_TransitionMode_FixedTargetPoint
 namespace MoleMole::Config { class ConfigZipLine_TransitionMode_FloatTargetPoint; }
 namespace MoleMole::Config { class ConfigZipLine_TransitionMode_PredicateTargetPoint; }
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B92E890)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D16E5E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_TypeDefinitionIndex = 54254;
+	inline static constexpr unsigned int ConfigZipLine_TypeDefinitionIndex = 64203;
 
 	class ConfigZipLine : public ::Foundation::MihoyoSerializedScriptableObject
 	{

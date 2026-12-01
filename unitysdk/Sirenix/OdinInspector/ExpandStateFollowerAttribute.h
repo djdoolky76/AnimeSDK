@@ -4,12 +4,12 @@
 
 namespace System { class Type; }
 
-#define SIRENIX_ODININSPECTOR_EXPANDSTATEFOLLOWERATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB801D0)
-#define SIRENIX_ODININSPECTOR_EXPANDSTATEFOLLOWERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB801C0)
+#define SIRENIX_ODININSPECTOR_EXPANDSTATEFOLLOWERATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212D98F0)
+#define SIRENIX_ODININSPECTOR_EXPANDSTATEFOLLOWERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D98E0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ExpandStateFollowerAttribute_TypeDefinitionIndex = 7306;
+	inline static constexpr unsigned int ExpandStateFollowerAttribute_TypeDefinitionIndex = 7311;
 
 	class ExpandStateFollowerAttribute : public ::System::Attribute
 	{

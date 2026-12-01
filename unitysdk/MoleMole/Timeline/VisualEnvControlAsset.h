@@ -16,31 +16,31 @@ namespace System::Reflection { class FieldInfo; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x18829F30)
-#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_GET_FOGUSEOLDVERSION_OFFSET UNITYSDK_OFFSET(0x18829ED0)
-#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_HFJBDMGMBLB_OFFSET UNITYSDK_OFFSET(0x1882A580)
-#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_SET_FOGUSEOLDVERSION_OFFSET UNITYSDK_OFFSET(0x18829EE0)
-#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET__CCTOR_OFFSET UNITYSDK_OFFSET(0x1882A570)
-#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1882A3F0)
+#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_AFOPDBHANMJ_OFFSET UNITYSDK_OFFSET(0x1B0C8020)
+#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1B0C79D0)
+#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_GET_FOGUSEOLDVERSION_OFFSET UNITYSDK_OFFSET(0x1B0C7970)
+#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_SET_FOGUSEOLDVERSION_OFFSET UNITYSDK_OFFSET(0x1B0C7980)
+#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B0C8010)
+#define MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0C7E90)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int VisualEnvControlAsset_TypeDefinitionIndex = 50200;
+	inline static constexpr unsigned int VisualEnvControlAsset_TypeDefinitionIndex = 79141;
 
 	class VisualEnvControlAsset : public ::UnityEngine::Playables::PlayableAsset
 	{
 	public:
+		static ::System::Collections::Generic::List_1<::System::Reflection::FieldInfo*>** StaticGet_selfFields()
+		{
+			return (::System::Collections::Generic::List_1<::System::Reflection::FieldInfo*>**)Il2CppClass::FromTypeDefinitionIndex(VisualEnvControlAsset_TypeDefinitionIndex)->GetStaticField(0x56B90);
+		}
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::FieldInfo*>** StaticGet_weatherFieldsDic()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::FieldInfo*>**)Il2CppClass::FromTypeDefinitionIndex(VisualEnvControlAsset_TypeDefinitionIndex)->GetStaticField(0x530F0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::FieldInfo*>**)Il2CppClass::FromTypeDefinitionIndex(VisualEnvControlAsset_TypeDefinitionIndex)->GetStaticField(0x56B98);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::FieldInfo*>** StaticGet_behaviorFieldDic()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::FieldInfo*>**)Il2CppClass::FromTypeDefinitionIndex(VisualEnvControlAsset_TypeDefinitionIndex)->GetStaticField(0x530F8);
-		}
-		static ::System::Collections::Generic::List_1<::System::Reflection::FieldInfo*>** StaticGet_selfFields()
-		{
-			return (::System::Collections::Generic::List_1<::System::Reflection::FieldInfo*>**)Il2CppClass::FromTypeDefinitionIndex(VisualEnvControlAsset_TypeDefinitionIndex)->GetStaticField(0x53100);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::FieldInfo*>**)Il2CppClass::FromTypeDefinitionIndex(VisualEnvControlAsset_TypeDefinitionIndex)->GetStaticField(0x56BA0);
 		}
 		::System::Boolean UnInit; // 0x18
 		::System::Boolean fogUseNewVerion; // 0x19
@@ -126,19 +126,19 @@ namespace MoleMole::Timeline
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_GET_FOGUSEOLDVERSION_OFFSET))(this);
 		}
 
-		::System::Void set_fogUseOldVersion(::System::Boolean EGEGIMGMJHN)
+		::System::Void set_fogUseOldVersion(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_SET_FOGUSEOLDVERSION_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_SET_FOGUSEOLDVERSION_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, NJOAJLDJCCJ);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, GMMOMGHMCJI);
 		}
 
-		::System::Void HFJBDMGMBLB(::WeatherConfig* HMOGPGGAJLO)
+		::System::Void AFOPDBHANMJ(::WeatherConfig* FDMACLAGMKN)
 		{
-			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_HFJBDMGMBLB_OFFSET))(this, HMOGPGGAJLO);
+			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCONTROLASSET_AFOPDBHANMJ_OFFSET))(this, FDMACLAGMKN);
 		}
 	};
 }

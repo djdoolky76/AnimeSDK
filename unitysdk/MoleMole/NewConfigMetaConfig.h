@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_NEWCONFIGMETACONFIG_GET_GRAPHICSETTINGPATH_OFFSET UNITYSDK_OFFSET(0x13112B20)
-#define MOLEMOLE_NEWCONFIGMETACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13112C70)
+#define MOLEMOLE_NEWCONFIGMETACONFIG_GET_GRAPHICSETTINGPATH_OFFSET UNITYSDK_OFFSET(0x17D58710)
+#define MOLEMOLE_NEWCONFIGMETACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17D58860)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int NewConfigMetaConfig_TypeDefinitionIndex = 42689;
+	inline static constexpr unsigned int NewConfigMetaConfig_TypeDefinitionIndex = 48080;
 
 	class NewConfigMetaConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{
@@ -186,55 +186,57 @@ namespace MoleMole
 		::Foundation::AssetPath ConfigShootingGroundPath; // 0xAB8
 		::Foundation::AssetPath ConfigSurfMiniGamePath; // 0xAC8
 		::Foundation::AssetPath ConfigFlowerShopActivityPath; // 0xAD8
-		::Foundation::AssetPath UIMainPageBuddiesShowConfigPath; // 0xAE8
-		::Foundation::AssetPath UIMainPageSkinShowConfigPath; // 0xAF8
-		::Foundation::AssetPath UIMainPageShowConfigPath; // 0xB08
-		::Foundation::AssetPath AvatarScriptAndAnimOverrideDataPath; // 0xB18
-		::Foundation::AssetPath ConfigNpcPrototypePath; // 0xB28
-		::Foundation::AssetPath ConfigUINewMapPath; // 0xB38
-		::Foundation::AssetPath ConfigPlayerAccessoryPath; // 0xB48
-		::Foundation::AssetPath MonsterAlertsPath; // 0xB58
-		::Foundation::AssetPath ConfigStealthMonsterPath; // 0xB68
-		::Foundation::AssetPath DitherConfigSeparatePath; // 0xB78
-		::Foundation::AssetPath ConfigTempleLevelUpPath; // 0xB88
-		::Foundation::AssetPath SummerEventMonsterSpawnConfigPath; // 0xB98
-		::Foundation::AssetPath MonsterMappingConfigPath; // 0xBA8
-		::Foundation::AssetPath MonsterSpecialIdleConfigPath; // 0xBB8
-		::Foundation::AssetPath SlidingConfigPath; // 0xBC8
-		::Foundation::AssetPath MovingWallConfigPath; // 0xBD8
-		::Foundation::AssetPath HackerDroneConfigPath; // 0xBE8
-		::Foundation::AssetPath GoalPathConfigPath; // 0xBF8
-		::Foundation::AssetPath OverlayOutlineCollectionConfigPath; // 0xC08
-		::Foundation::AssetPath SummerEventShootingGameplayConfigPath; // 0xC18
-		::Foundation::AssetPath ConfigPlayerAccessoryEffectDataPath; // 0xC28
-		::Foundation::AssetPath triDiceOracleConfigPath; // 0xC38
-		::Foundation::AssetPath ConfigViewObjectEntityDitherPath; // 0xC48
-		::Foundation::AssetPath ConfigViewObjectMiscPath; // 0xC58
-		::Foundation::AssetPath ConfigSkinPreviewPath; // 0xC68
-		::Foundation::AssetPath ConfigSkinMdbPath; // 0xC78
-		::Foundation::AssetPath ConfigAutoBattleAccessoryEffectDataPath; // 0xC88
-		::Foundation::AssetPath ConfigActivityRhythmClickBeatmapPath; // 0xC98
-		::Foundation::AssetPath ConfigOnGoingTypeDurationDataPath; // 0xCA8
-		::Foundation::AssetPath ConfigScaleCameraZPath; // 0xCB8
-		::Foundation::AssetPath ConfigTurnBaseBattlePath; // 0xCC8
-		::Foundation::AssetPath multiplayerConfigUIPath; // 0xCD8
-		::Foundation::AssetPath TeleportSelectionsPath; // 0xCE8
-		::Foundation::AssetPath ConfigUICoopTeam3dPath; // 0xCF8
-		::Foundation::AssetPath DynamicAccessoriesPath; // 0xD08
-		::Foundation::AssetPath ConfigHackPath; // 0xD18
-		::Foundation::AssetPath ConfigWanderMovePath; // 0xD28
-		::Foundation::AssetPath ConfigPinballPath; // 0xD38
-		::Foundation::AssetPath ConfigHackControllablePath; // 0xD48
-		::Foundation::AssetPath ConfigTimelineCameraPath; // 0xD58
-		::Foundation::AssetPath MaterialPropertyModifierBatchLoadPath; // 0xD68
-		::Foundation::AssetPath MaterialPropertyModifierKeyBelongMapPath; // 0xD78
-		::Foundation::AssetPath TimelineDataExtraTargetMapPath; // 0xD88
-		::Foundation::AssetPath SwitchTeamActivityFilePath; // 0xD98
-		::Foundation::AssetPath ConfigBubbleGroupPath; // 0xDA8
-		::Foundation::AssetPath ConfigGroupRegistryPath; // 0xDB8
-		::Foundation::AssetPath GraphInteractGlobalConfigPath; // 0xDC8
-		::Foundation::AssetPath ConfigDigibooNewbiePath; // 0xDD8
-		::Foundation::AssetPath ConfigDigibooEffectPath; // 0xDE8
+		::Foundation::AssetPath ConfigHSRTacticsActivityPath; // 0xAE8
+		::Foundation::AssetPath UIMainPageBuddiesShowConfigPath; // 0xAF8
+		::Foundation::AssetPath UIMainPageSkinShowConfigPath; // 0xB08
+		::Foundation::AssetPath UIMainPageShowConfigPath; // 0xB18
+		::Foundation::AssetPath AvatarScriptAndAnimOverrideDataPath; // 0xB28
+		::Foundation::AssetPath ConfigNpcPrototypePath; // 0xB38
+		::Foundation::AssetPath ConfigUINewMapPath; // 0xB48
+		::Foundation::AssetPath ConfigPlayerAccessoryPath; // 0xB58
+		::Foundation::AssetPath MonsterAlertsPath; // 0xB68
+		::Foundation::AssetPath ConfigStealthMonsterPath; // 0xB78
+		::Foundation::AssetPath DitherConfigSeparatePath; // 0xB88
+		::Foundation::AssetPath ConfigTempleLevelUpPath; // 0xB98
+		::Foundation::AssetPath SummerEventMonsterSpawnConfigPath; // 0xBA8
+		::Foundation::AssetPath MonsterMappingConfigPath; // 0xBB8
+		::Foundation::AssetPath MonsterSpecialIdleConfigPath; // 0xBC8
+		::Foundation::AssetPath SlidingConfigPath; // 0xBD8
+		::Foundation::AssetPath MovingWallConfigPath; // 0xBE8
+		::Foundation::AssetPath HackerDroneConfigPath; // 0xBF8
+		::Foundation::AssetPath GoalPathConfigPath; // 0xC08
+		::Foundation::AssetPath OverlayOutlineCollectionConfigPath; // 0xC18
+		::Foundation::AssetPath SummerEventShootingGameplayConfigPath; // 0xC28
+		::Foundation::AssetPath ConfigPlayerAccessoryEffectDataPath; // 0xC38
+		::Foundation::AssetPath triDiceOracleConfigPath; // 0xC48
+		::Foundation::AssetPath ConfigViewObjectEntityDitherPath; // 0xC58
+		::Foundation::AssetPath ConfigViewObjectMiscPath; // 0xC68
+		::Foundation::AssetPath ConfigSkinPreviewPath; // 0xC78
+		::Foundation::AssetPath ConfigSkinMdbPath; // 0xC88
+		::Foundation::AssetPath ConfigAutoBattleAccessoryEffectDataPath; // 0xC98
+		::Foundation::AssetPath ConfigActivityRhythmClickBeatmapPath; // 0xCA8
+		::Foundation::AssetPath ConfigOnGoingTypeDurationDataPath; // 0xCB8
+		::Foundation::AssetPath ConfigScaleCameraZPath; // 0xCC8
+		::Foundation::AssetPath ConfigTurnBaseBattlePath; // 0xCD8
+		::Foundation::AssetPath ConfigHadalTarotCardPath; // 0xCE8
+		::Foundation::AssetPath multiplayerConfigUIPath; // 0xCF8
+		::Foundation::AssetPath TeleportSelectionsPath; // 0xD08
+		::Foundation::AssetPath ConfigUICoopTeam3dPath; // 0xD18
+		::Foundation::AssetPath DynamicAccessoriesPath; // 0xD28
+		::Foundation::AssetPath ConfigHackPath; // 0xD38
+		::Foundation::AssetPath ConfigWanderMovePath; // 0xD48
+		::Foundation::AssetPath ConfigPinballPath; // 0xD58
+		::Foundation::AssetPath ConfigHackControllablePath; // 0xD68
+		::Foundation::AssetPath ConfigTimelineCameraPath; // 0xD78
+		::Foundation::AssetPath MaterialPropertyModifierBatchLoadPath; // 0xD88
+		::Foundation::AssetPath MaterialPropertyModifierKeyBelongMapPath; // 0xD98
+		::Foundation::AssetPath TimelineDataExtraTargetMapPath; // 0xDA8
+		::Foundation::AssetPath SwitchTeamActivityFilePath; // 0xDB8
+		::Foundation::AssetPath ConfigBubbleGroupPath; // 0xDC8
+		::Foundation::AssetPath ConfigGroupRegistryPath; // 0xDD8
+		::Foundation::AssetPath GraphInteractGlobalConfigPath; // 0xDE8
+		::Foundation::AssetPath ConfigDigibooNewbiePath; // 0xDF8
+		::Foundation::AssetPath ConfigDigibooEffectPath; // 0xE08
 
 		::System::Void _ctor()
 		{

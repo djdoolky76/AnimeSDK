@@ -3,67 +3,67 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/Foundation/FpsRecord.h"
 
-#define FOUNDATION_FPSCALCUTILITY_BEGINRECORDFPS_OFFSET UNITYSDK_OFFSET(0x1DB18140)
-#define FOUNDATION_FPSCALCUTILITY_ENDRECORDFPS_OFFSET UNITYSDK_OFFSET(0x1DB181F0)
-#define FOUNDATION_FPSCALCUTILITY_GETRECORDFPS_OFFSET UNITYSDK_OFFSET(0x1DB18380)
-#define FOUNDATION_FPSCALCUTILITY_UPDATE_OFFSET UNITYSDK_OFFSET(0x1DB184D0)
-#define FOUNDATION_FPSCALCUTILITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB18930)
-#define FOUNDATION_FPSCALCUTILITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB18920)
+#define FOUNDATION_FPSCALCUTILITY_BEGINRECORDFPS_OFFSET UNITYSDK_OFFSET(0x1F0BEDE0)
+#define FOUNDATION_FPSCALCUTILITY_ENDRECORDFPS_OFFSET UNITYSDK_OFFSET(0x1F0BEE90)
+#define FOUNDATION_FPSCALCUTILITY_GETRECORDFPS_OFFSET UNITYSDK_OFFSET(0x1F0BF010)
+#define FOUNDATION_FPSCALCUTILITY_UPDATE_OFFSET UNITYSDK_OFFSET(0x1F0BF160)
+#define FOUNDATION_FPSCALCUTILITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0BF5D0)
+#define FOUNDATION_FPSCALCUTILITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0BF5C0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int FpsCalcUtility_TypeDefinitionIndex = 7826;
+	inline static constexpr unsigned int FpsCalcUtility_TypeDefinitionIndex = 8336;
 
 	class FpsCalcUtility : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Single>** StaticGet__lastIntervals()
 		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x6E00);
-		}
-		static ::System::Single* StaticGet_fps()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36B0);
-		}
-		static ::System::Boolean* StaticGet__isRecording()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36B4);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x6D20);
 		}
 		static ::System::Single* StaticGet__timeleft()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36B8);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x3680);
 		}
-		static ::System::Int32* StaticGet__jankCount()
+		static ::System::Single* StaticGet_fps()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36BC);
-		}
-		static ::System::Single* StaticGet__minFps()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36C0);
-		}
-		static ::System::Int32* StaticGet__frames()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36C4);
-		}
-		static ::System::Single* StaticGet__time()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36C8);
-		}
-		static ::System::Single* StaticGet__maxFps()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36CC);
-		}
-		static ::System::Single* StaticGet_updateInterval()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36D0);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x3684);
 		}
 		static ::System::Single* StaticGet__recordTotalFps()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36D4);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x3688);
+		}
+		static ::System::Single* StaticGet__maxFps()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x368C);
+		}
+		static ::System::Single* StaticGet__time()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x3690);
+		}
+		static ::System::Boolean* StaticGet__isRecording()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x3694);
+		}
+		static ::System::Single* StaticGet__minFps()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x3698);
+		}
+		static ::System::Int32* StaticGet__jankCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x369C);
 		}
 		static ::System::Int32* StaticGet__recordCount()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36D8);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36A0);
+		}
+		static ::System::Int32* StaticGet__frames()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36A4);
+		}
+		static ::System::Single* StaticGet_updateInterval()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FpsCalcUtility_TypeDefinitionIndex)->GetStaticField(0x36A8);
 		}
 
 		::System::Void _ctor()

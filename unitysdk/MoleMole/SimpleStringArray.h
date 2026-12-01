@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SIMPLESTRINGARRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1A719920)
+#define MOLEMOLE_SIMPLESTRINGARRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D9279E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SimpleStringArray_TypeDefinitionIndex = 74413;
+	inline static constexpr unsigned int SimpleStringArray_TypeDefinitionIndex = 51186;
 
 	class SimpleStringArray : public ::Foundation::MihoyoSerializedScriptableObject
 	{

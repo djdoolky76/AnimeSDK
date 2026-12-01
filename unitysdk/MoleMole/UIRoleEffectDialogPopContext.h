@@ -2,18 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class JDEGKAENALE;
+class BNKEDBDOFEN;
+namespace System { class String; }
 
-#define MOLEMOLE_UIROLEEFFECTDIALOGPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x166C9D30)
+#define MOLEMOLE_UIROLEEFFECTDIALOGPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1AD030)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleEffectDialogPopContext_TypeDefinitionIndex = 65330;
+	inline static constexpr unsigned int UIRoleEffectDialogPopContext_TypeDefinitionIndex = 83401;
 
 	class UIRoleEffectDialogPopContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JDEGKAENALE* info; // 0x28
+		::System::String* SubtitleTextKey; // 0x28
+		::BNKEDBDOFEN* info; // 0x30
 
 		::System::Void _ctor()
 		{

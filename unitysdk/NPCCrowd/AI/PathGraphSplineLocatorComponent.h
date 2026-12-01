@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NPCCrowd/AI/PathGraphFreePositionLocatorComponent.h"
 
-#define NPCCROWD_AI_PATHGRAPHSPLINELOCATORCOMPONENT_GET_NEARESTSPLINENODEINDEX_OFFSET UNITYSDK_OFFSET(0xED55780)
-#define NPCCROWD_AI_PATHGRAPHSPLINELOCATORCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0xED55790)
+#define NPCCROWD_AI_PATHGRAPHSPLINELOCATORCOMPONENT_GET_NEARESTSPLINENODEINDEX_OFFSET UNITYSDK_OFFSET(0x135A4080)
+#define NPCCROWD_AI_PATHGRAPHSPLINELOCATORCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x135A4090)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphSplineLocatorComponent_TypeDefinitionIndex = 44491;
+	inline static constexpr unsigned int PathGraphSplineLocatorComponent_TypeDefinitionIndex = 91932;
 
 	class PathGraphSplineLocatorComponent : public ::NPCCrowd::AI::PathGraphFreePositionLocatorComponent
 	{

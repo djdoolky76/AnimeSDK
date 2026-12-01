@@ -1,0 +1,54 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/PMCCJGDOGGN.h"
+
+class FEFNEDMDEKD;
+
+#define OCDOOJHOCJG_FAHPOPGEIJF_OFFSET UNITYSDK_OFFSET(0x20AEC360)
+#define OCDOOJHOCJG_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x20AEC2D0)
+#define OCDOOJHOCJG_LBBIIDAFMLM_OFFSET UNITYSDK_OFFSET(0x20AEC1B0)
+#define OCDOOJHOCJG_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x20AEC170)
+#define OCDOOJHOCJG_PKBFKEOLKMJ_OFFSET UNITYSDK_OFFSET(0x20AEC3F0)
+#define OCDOOJHOCJG_POLALEFBFPL_OFFSET UNITYSDK_OFFSET(0x20AEC200)
+#define OCDOOJHOCJG__CTOR_OFFSET UNITYSDK_OFFSET(0x20AEC2C0)
+
+inline static constexpr unsigned int OCDOOJHOCJG_TypeDefinitionIndex = 29671;
+
+class OCDOOJHOCJG : public ::PMCCJGDOGGN
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OCDOOJHOCJG__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OCDOOJHOCJG_PJOICDKBJKE_OFFSET))(this);
+	}
+
+	::System::Void LBBIIDAFMLM(::FEFNEDMDEKD* LBAFKCEPDEL)
+	{
+		return ((::System::Void(*)(::PVOID, ::FEFNEDMDEKD*))((::PBYTE)hIl2Cpp + OCDOOJHOCJG_LBBIIDAFMLM_OFFSET))(this, LBAFKCEPDEL);
+	}
+
+	::System::Void POLALEFBFPL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OCDOOJHOCJG_POLALEFBFPL_OFFSET))(this);
+	}
+
+	::System::Void HLFIANNEPJE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OCDOOJHOCJG_HLFIANNEPJE_OFFSET))(this);
+	}
+
+	::System::Void FAHPOPGEIJF(::FEFNEDMDEKD* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::FEFNEDMDEKD*))((::PBYTE)hIl2Cpp + OCDOOJHOCJG_FAHPOPGEIJF_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void PKBFKEOLKMJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OCDOOJHOCJG_PKBFKEOLKMJ_OFFSET))(this);
+	}
+};

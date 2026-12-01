@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
-#define MOLEMOLE_CONFIGUICOMMON_INPUT_CONFIGMOBILEPANELLAYOUT_ONVALUECHANGED_OFFSET UNITYSDK_OFFSET(0xFFF5E90)
-#define MOLEMOLE_CONFIGUICOMMON_INPUT_CONFIGMOBILEPANELLAYOUT__CTOR_OFFSET UNITYSDK_OFFSET(0xFFF5F20)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_CONFIGMOBILEPANELLAYOUT_ONVALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1B8F2350)
+#define MOLEMOLE_CONFIGUICOMMON_INPUT_CONFIGMOBILEPANELLAYOUT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8F23E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICommon_Input_ConfigMobilePanelLayout_TypeDefinitionIndex = 84699;
+	inline static constexpr unsigned int ConfigUICommon_Input_ConfigMobilePanelLayout_TypeDefinitionIndex = 62933;
 
 	class ConfigUICommon_Input_ConfigMobilePanelLayout : public ::System::Object
 	{

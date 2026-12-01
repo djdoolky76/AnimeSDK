@@ -5,12 +5,12 @@
 namespace MoleMole { class TweenFov; }
 namespace MoleMole { class UIGeneral3DModelDialogPopWindowController; }
 
-#define MOLEMOLE_UIGENERAL3DMODELDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS75_0__CTOR_OFFSET UNITYSDK_OFFSET(0x173C8C40)
-#define MOLEMOLE_UIGENERAL3DMODELDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS75_0__ONCLICKRESET_B__0_OFFSET UNITYSDK_OFFSET(0x173C8C50)
+#define MOLEMOLE_UIGENERAL3DMODELDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS75_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1917E8D0)
+#define MOLEMOLE_UIGENERAL3DMODELDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS75_0__ONCLICKRESET_B__0_OFFSET UNITYSDK_OFFSET(0x1917E8E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneral3DModelDialogPopWindowController___c__DisplayClass75_0_TypeDefinitionIndex = 58180;
+	inline static constexpr unsigned int UIGeneral3DModelDialogPopWindowController___c__DisplayClass75_0_TypeDefinitionIndex = 51572;
 
 	class UIGeneral3DModelDialogPopWindowController___c__DisplayClass75_0 : public ::System::Object
 	{

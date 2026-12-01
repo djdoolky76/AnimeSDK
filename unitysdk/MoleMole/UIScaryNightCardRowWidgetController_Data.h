@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UISCARYNIGHTCARDROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14CCD890)
+#define MOLEMOLE_UISCARYNIGHTCARDROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x158259A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightCardRowWidgetController_Data_TypeDefinitionIndex = 70843;
+	inline static constexpr unsigned int UIScaryNightCardRowWidgetController_Data_TypeDefinitionIndex = 80313;
 
 	class UIScaryNightCardRowWidgetController_Data : public ::System::Object
 	{

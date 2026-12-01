@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+#define ICHBNAELJMF_HFFIGALPDLA_IOBHNKOBHIN_OFFSET UNITYSDK_OFFSET(0x855A40)
+#define ICHBNAELJMF_HFFIGALPDLA_JPCCGPPKOJD_OFFSET UNITYSDK_OFFSET(0x18B37C50)
+#define ICHBNAELJMF_HFFIGALPDLA__CTOR_OFFSET UNITYSDK_OFFSET(0x855A20)
+
+inline static constexpr unsigned int ICHBNAELJMF_HFFIGALPDLA_TypeDefinitionIndex = 46343;
+
+struct alignas(4) ICHBNAELJMF_HFFIGALPDLA
+{
+	::System::Int32 OIIKFPGEBLC; // 0x10
+	::System::Int32 DKPNLCNOMPH; // 0x14
+	::System::Int32 BDHFLNLALDA; // 0x18
+	::System::Single HBHDPCIEOJO; // 0x1C
+	::System::Boolean HCEHGMLFIBD; // 0x20
+
+	::System::Void _ctor(::System::Int32 LLOOFEFAFLC, ::System::Int32 PAOONDCFJDG, ::System::Int32 EAPIOCPOBAL, ::System::Single MANMCLLEHMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + ICHBNAELJMF_HFFIGALPDLA__CTOR_OFFSET))(this, LLOOFEFAFLC, PAOONDCFJDG, EAPIOCPOBAL, MANMCLLEHMN);
+	}
+
+	/*
+	::System::Boolean IOBHNKOBHIN(::ICHBNAELJMF_HFFIGALPDLA& AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::ICHBNAELJMF_HFFIGALPDLA&))((::PBYTE)hIl2Cpp + ICHBNAELJMF_HFFIGALPDLA_IOBHNKOBHIN_OFFSET))(this, AKKLNKEOECJ);
+	}
+	*/
+
+	/*
+	static ::ICHBNAELJMF_HFFIGALPDLA JPCCGPPKOJD(::System::Int32 LLOOFEFAFLC)
+	{
+		return ((::ICHBNAELJMF_HFFIGALPDLA(*)(::System::Int32))((::PBYTE)hIl2Cpp + ICHBNAELJMF_HFFIGALPDLA_JPCCGPPKOJD_OFFSET))(LLOOFEFAFLC);
+	}
+	*/
+};

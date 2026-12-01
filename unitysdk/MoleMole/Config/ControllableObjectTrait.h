@@ -1,43 +1,42 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/APAEIGKBNHL.h"
 #include "unitysdk/MoleMole/Config/ConfigViewObjectTraitBase.h"
+#include "unitysdk/PHMONICNFEJ.h"
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 #include "unitysdk/Foundation/ViewObject/EntityBuildContext.h"
 
-class EKHEOJOFLLA;
-class FKNIEPCILLG;
-class MCILJDNCFHA;
-class OHDHAGLCAEB;
+class LCNOKPIKJGM;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_BUILDENTITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0x1278B5D0)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x127883C0)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x127884C0)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x12788330)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1278AB30)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x12789280)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1278B460)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x127884B0)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1278AB90)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x12789300)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1278B2D0)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1278A9F0)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1278B680)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1278B690)
-#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1278B6A0)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_BUILDENTITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0x1C145E80)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1C142C60)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1C142D60)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1C142BD0)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1C1453F0)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1C143B40)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1C145D20)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1C142D50)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1C145450)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1C143BC0)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1C145B90)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1C1452B0)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C145FB0)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1C145FC0)
+#define MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1C145FD0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ControllableObjectTrait_TypeDefinitionIndex = 73517;
+	inline static constexpr unsigned int ControllableObjectTrait_TypeDefinitionIndex = 64200;
 
 	class ControllableObjectTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
 	public:
-		::APAEIGKBNHL ControllableObjectType; // 0x18
+		::PHMONICNFEJ ControllableObjectType; // 0x18
 		::System::Boolean UseBlackFadeBackToAvatar; // 0x1C
 		::System::Boolean DisableActiveExit; // 0x1D
 		::System::Byte _padding0[0x2];
@@ -57,7 +56,6 @@ namespace MoleMole::Config
 		::System::Boolean EnableExitDistanceStreamingCheck; // 0x60
 		::System::Byte _padding3[0x3];
 		::System::Single ExitBlackFadeDistance; // 0x64
-		::MCILJDNCFHA* voCameraHackObjectComponent; // 0x68
 
 		::System::Void _ctor()
 		{
@@ -79,9 +77,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -99,24 +97,24 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::ControllableObjectTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::ControllableObjectTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::ControllableObjectTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::ControllableObjectTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::ControllableObjectTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
-		::System::Boolean GenerateComponent(::EKHEOJOFLLA* buildContext)
+		::System::Boolean GenerateComponent(::LCNOKPIKJGM* buildContext)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
 		}
 
 		::System::Boolean BuildEntityComponent(::Foundation::ViewObject::EntityBuildContext& buildContext)
@@ -124,14 +122,14 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::PVOID, ::Foundation::ViewObject::EntityBuildContext&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT_BUILDENTITYCOMPONENT_OFFSET))(this, buildContext);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 
-		::System::Boolean __base_GenerateComponent(::EKHEOJOFLLA* P0)
+		::System::Boolean __base_GenerateComponent(::LCNOKPIKJGM* P0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONTROLLABLEOBJECTTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
 		}
 	};
 }

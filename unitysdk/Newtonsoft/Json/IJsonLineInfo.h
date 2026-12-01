@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int IJsonLineInfo_TypeDefinitionIndex = 6998;
+	inline static constexpr unsigned int IJsonLineInfo_TypeDefinitionIndex = 7003;
 
 	class IJsonLineInfo
 	{

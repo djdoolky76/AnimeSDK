@@ -4,18 +4,18 @@
 #include "unitysdk/MoleMole/FlowCanvas/Nodes/LDSetInLevelStateGroup_StateGroupEnum.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETINLEVELSTATEGROUP_STATEGROUPKEYVALUE_CLONE_OFFSET UNITYSDK_OFFSET(0x16239DC0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETINLEVELSTATEGROUP_STATEGROUPKEYVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x16239E50)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETINLEVELSTATEGROUP_STATEGROUPKEYVALUE_CLONE_OFFSET UNITYSDK_OFFSET(0x1342BC00)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETINLEVELSTATEGROUP_STATEGROUPKEYVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1342BC90)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSetInLevelStateGroup_StateGroupKeyValue_TypeDefinitionIndex = 91804;
+	inline static constexpr unsigned int LDSetInLevelStateGroup_StateGroupKeyValue_TypeDefinitionIndex = 64833;
 
 	class LDSetInLevelStateGroup_StateGroupKeyValue : public ::System::Object
 	{
 	public:
-		::MoleMole::FlowCanvas::Nodes::LDSetInLevelStateGroup_StateGroupEnum StateGroup; // 0x10
-		::MoleMole::FlowCanvas::Nodes::LDSetInLevelStateGroup_InLevelStateEnum State; // 0x14
+		::MoleMole::FlowCanvas::Nodes::LDSetInLevelStateGroup_InLevelStateEnum State; // 0x10
+		::MoleMole::FlowCanvas::Nodes::LDSetInLevelStateGroup_StateGroupEnum StateGroup; // 0x14
 
 		::System::Void _ctor()
 		{

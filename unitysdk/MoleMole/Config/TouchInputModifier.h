@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_CONFIG_TOUCHINPUTMODIFIER_MAKEDEFAULT_OFFSET UNITYSDK_OFFSET(0x1A772430)
+#define MOLEMOLE_CONFIG_TOUCHINPUTMODIFIER_MAKEDEFAULT_OFFSET UNITYSDK_OFFSET(0x1BEAFB50)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int TouchInputModifier_TypeDefinitionIndex = 64587;
+	inline static constexpr unsigned int TouchInputModifier_TypeDefinitionIndex = 46876;
 
 	struct alignas(4) TouchInputModifier
 	{

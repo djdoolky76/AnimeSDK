@@ -7,7 +7,7 @@ namespace Foundation::AssetLoadGraph { template <typename T> class LetAsyncNode_
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int LetAsyncNodeRuntime_1_TypeDefinitionIndex = 7972;
+	inline static constexpr unsigned int LetAsyncNodeRuntime_1_TypeDefinitionIndex = 8208;
 
 	template <typename T>
 	class LetAsyncNodeRuntime_1

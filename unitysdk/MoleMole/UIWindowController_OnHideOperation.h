@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWindowController_OnHideOperation_TypeDefinitionIndex = 47249;
+	inline static constexpr unsigned int UIWindowController_OnHideOperation_TypeDefinitionIndex = 82449;
 
 	enum class UIWindowController_OnHideOperation : ::System::Int32
 	{

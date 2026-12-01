@@ -7,7 +7,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int ProceduralAnimFixedParam_TypeDefinitionIndex = 65923;
+	inline static constexpr unsigned int ProceduralAnimFixedParam_TypeDefinitionIndex = 53686;
 
 	struct alignas(8) ProceduralAnimFixedParam
 	{

@@ -6,19 +6,19 @@ namespace MoleMole { class UIBubbleTips; }
 namespace MoleMole { class UIGeneralNewsBubbleRowWidgetController; }
 namespace UnityEngine { class RectTransform; }
 
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS94_0__CTOR_OFFSET UNITYSDK_OFFSET(0x199BAE70)
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS94_0__UPDATETEXTCALLBACK_B__4_OFFSET UNITYSDK_OFFSET(0x199BAE80)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS94_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B283CE0)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS94_0__UPDATETEXTCALLBACK_B__4_OFFSET UNITYSDK_OFFSET(0x1B283CF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass94_0_TypeDefinitionIndex = 80539;
+	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass94_0_TypeDefinitionIndex = 82633;
 
 	class UIGeneralNewsBubbleRowWidgetController___c__DisplayClass94_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::RectTransform* root; // 0x10
+		::MoleMole::UIGeneralNewsBubbleRowWidgetController* __4__this; // 0x10
 		::MoleMole::UIBubbleTips* bubbleTips; // 0x18
-		::MoleMole::UIGeneralNewsBubbleRowWidgetController* __4__this; // 0x20
+		::UnityEngine::RectTransform* root; // 0x20
 
 		::System::Void _ctor()
 		{

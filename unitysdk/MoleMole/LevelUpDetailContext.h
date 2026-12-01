@@ -1,28 +1,28 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/AOJCBOPABKB.h"
-#include "unitysdk/CBJMEIMMCDG.h"
+#include "unitysdk/IKJLHNEIKOO.h"
+#include "unitysdk/LMLIAOFOAOP.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
-#include "unitysdk/OPPKNDHKKHN.h"
+#include "unitysdk/NCAHKGFLBEF.h"
 
-class BKGKJNHLCKC;
+class JFPLNBDEDBL;
 
-#define MOLEMOLE_LEVELUPDETAILCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16262380)
+#define MOLEMOLE_LEVELUPDETAILCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13456F00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LevelUpDetailContext_TypeDefinitionIndex = 50880;
+	inline static constexpr unsigned int LevelUpDetailContext_TypeDefinitionIndex = 66794;
 
 	class LevelUpDetailContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BKGKJNHLCKC* battleBuddyData; // 0x28
-		::OPPKNDHKKHN skillViewMode; // 0x30
-		::System::UInt32 weaponUid; // 0x40
-		::AOJCBOPABKB worldLevelPopupKind; // 0x44
+		::LMLIAOFOAOP skillViewMode; // 0x28
+		::JFPLNBDEDBL* battleBuddyData; // 0x38
+		::IKJLHNEIKOO worldLevelPopupKind; // 0x40
+		::System::Int32 avatarId; // 0x44
 		::System::Int32 worldLevelPopupGroupId; // 0x48
-		::System::Int32 avatarId; // 0x4C
-		::CBJMEIMMCDG levelUpType; // 0x50
+		::System::UInt32 weaponUid; // 0x4C
+		::NCAHKGFLBEF levelUpType; // 0x50
 
 		::System::Void _ctor()
 		{

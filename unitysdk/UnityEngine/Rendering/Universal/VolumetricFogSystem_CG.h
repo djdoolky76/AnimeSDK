@@ -13,31 +13,31 @@ namespace UnityEngine::NAPRenderPipeline0 { class IWeatherConfig; }
 namespace UnityEngine::NAPRenderPipeline0 { template <typename T> class DynamicArray_1; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG_DRAWPOSTLIGHTEFFECTFOREFFECT_OFFSET UNITYSDK_OFFSET(0x1F921550)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG_DRAWPOSTLIGHTEFFECTFOROPAQUEOBJECT_OFFSET UNITYSDK_OFFSET(0x1F922A00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG_DRAWPUNCTUALLIGHTVOLUMETRICFOG_OFFSET UNITYSDK_OFFSET(0x1F9242F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F926480)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG___BASE_DRAWPOSTLIGHTEFFECTFOREFFECT_OFFSET UNITYSDK_OFFSET(0x1F9264D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG___BASE_DRAWPOSTLIGHTEFFECTFOROPAQUEOBJECT_OFFSET UNITYSDK_OFFSET(0x1F9264E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG___BASE_DRAWPUNCTUALLIGHTVOLUMETRICFOG_OFFSET UNITYSDK_OFFSET(0x1F9264F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG_DRAWPOSTLIGHTEFFECTFOREFFECT_OFFSET UNITYSDK_OFFSET(0x20777920)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG_DRAWPOSTLIGHTEFFECTFOROPAQUEOBJECT_OFFSET UNITYSDK_OFFSET(0x20778DD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG_DRAWPUNCTUALLIGHTVOLUMETRICFOG_OFFSET UNITYSDK_OFFSET(0x2077AA10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG__CTOR_OFFSET UNITYSDK_OFFSET(0x2077CBA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG___BASE_DRAWPOSTLIGHTEFFECTFOREFFECT_OFFSET UNITYSDK_OFFSET(0x2077CBF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG___BASE_DRAWPOSTLIGHTEFFECTFOROPAQUEOBJECT_OFFSET UNITYSDK_OFFSET(0x2077CC00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VOLUMETRICFOGSYSTEM_CG___BASE_DRAWPUNCTUALLIGHTVOLUMETRICFOG_OFFSET UNITYSDK_OFFSET(0x2077CC10)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VolumetricFogSystem_CG_TypeDefinitionIndex = 27154;
+	inline static constexpr unsigned int VolumetricFogSystem_CG_TypeDefinitionIndex = 28288;
 
 	class VolumetricFogSystem_CG : public ::UnityEngine::NAPRenderPipeline0::VolumetricFogSystem_Base
 	{
 	public:
-		static ::UnityEngine::Shader** StaticGet_s_ShaderCGVolumetricFog()
-		{
-			return (::UnityEngine::Shader**)Il2CppClass::FromTypeDefinitionIndex(VolumetricFogSystem_CG_TypeDefinitionIndex)->GetStaticField(0x24B20);
-		}
 		static ::UnityEngine::Material** StaticGet_s_MaterialCGVolumetricFog()
 		{
-			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(VolumetricFogSystem_CG_TypeDefinitionIndex)->GetStaticField(0x24B28);
+			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(VolumetricFogSystem_CG_TypeDefinitionIndex)->GetStaticField(0x25F00);
 		}
-		::UnityEngine::Material* postLightLutMat; // 0x68
-		::UnityEngine::MaterialPropertyBlock* postLightPropertyBlock; // 0x70
+		static ::UnityEngine::Shader** StaticGet_s_ShaderCGVolumetricFog()
+		{
+			return (::UnityEngine::Shader**)Il2CppClass::FromTypeDefinitionIndex(VolumetricFogSystem_CG_TypeDefinitionIndex)->GetStaticField(0x25F08);
+		}
+		::UnityEngine::MaterialPropertyBlock* postLightPropertyBlock; // 0x68
+		::UnityEngine::Material* postLightLutMat; // 0x70
 		::UnityEngine::Material* postLightMat; // 0x78
 		::System::Int32 _SpecialControlParams; // 0x80
 

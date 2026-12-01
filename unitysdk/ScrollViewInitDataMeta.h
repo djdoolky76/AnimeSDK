@@ -4,9 +4,9 @@
 
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 
-#define SCROLLVIEWINITDATAMETA__CTOR_OFFSET UNITYSDK_OFFSET(0x1374CBB0)
+#define SCROLLVIEWINITDATAMETA__CTOR_OFFSET UNITYSDK_OFFSET(0x153C4BE0)
 
-inline static constexpr unsigned int ScrollViewInitDataMeta_TypeDefinitionIndex = 89244;
+inline static constexpr unsigned int ScrollViewInitDataMeta_TypeDefinitionIndex = 47688;
 
 class ScrollViewInitDataMeta : public ::System::Object
 {

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::GamepadEx
 {
-	inline static constexpr unsigned int TriggerEffectWeaponParam_TypeDefinitionIndex = 37743;
+	inline static constexpr unsigned int TriggerEffectWeaponParam_TypeDefinitionIndex = 38661;
 
 	struct alignas(4) TriggerEffectWeaponParam
 	{

@@ -5,11 +5,11 @@
 namespace MoleMole { class CameraShotData; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGCAMERACUTSCENES_KEYVALUEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA272A0)
+#define MOLEMOLE_CONFIG_CONFIGCAMERACUTSCENES_KEYVALUEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4D1E00)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCameraCutscenes_KeyValueInfo_TypeDefinitionIndex = 90122;
+	inline static constexpr unsigned int ConfigCameraCutscenes_KeyValueInfo_TypeDefinitionIndex = 65671;
 
 	class ConfigCameraCutscenes_KeyValueInfo : public ::System::Object
 	{

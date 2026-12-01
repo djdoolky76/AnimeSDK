@@ -5,11 +5,11 @@
 
 namespace RootMotion::FinalIK { class VRIKCalibrator_CalibrationData_Target; }
 
-#define ROOTMOTION_FINALIK_VRIKCALIBRATOR_CALIBRATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F826B20)
+#define ROOTMOTION_FINALIK_VRIKCALIBRATOR_CALIBRATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x20F5E0D0)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int VRIKCalibrator_CalibrationData_TypeDefinitionIndex = 36870;
+	inline static constexpr unsigned int VRIKCalibrator_CalibrationData_TypeDefinitionIndex = 37699;
 
 	class VRIKCalibrator_CalibrationData : public ::System::Object
 	{

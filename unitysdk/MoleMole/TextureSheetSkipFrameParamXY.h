@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_TEXTURESHEETSKIPFRAMEPARAMXY__CTOR_OFFSET UNITYSDK_OFFSET(0x131228B0)
+#define MOLEMOLE_TEXTURESHEETSKIPFRAMEPARAMXY__CTOR_OFFSET UNITYSDK_OFFSET(0x17D69A40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TextureSheetSkipFrameParamXY_TypeDefinitionIndex = 67195;
+	inline static constexpr unsigned int TextureSheetSkipFrameParamXY_TypeDefinitionIndex = 67350;
 
 	class TextureSheetSkipFrameParamXY : public ::System::Object
 	{

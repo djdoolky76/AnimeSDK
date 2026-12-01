@@ -5,7 +5,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AggregateComponentAssignableInterfaceCache_2_TypeDefinitionIndex = 8743;
+	inline static constexpr unsigned int AggregateComponentAssignableInterfaceCache_2_TypeDefinitionIndex = 8805;
 
 	template <typename T1, typename T2>
 	class AggregateComponentAssignableInterfaceCache_2 : public ::System::Object

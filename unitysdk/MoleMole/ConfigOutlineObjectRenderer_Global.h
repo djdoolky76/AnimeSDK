@@ -7,12 +7,12 @@ namespace MoleMole::DataStructures::Common { class OptionalColor; }
 namespace MoleMole::DataStructures::Common { class OptionalFloat; }
 namespace UnityEngine::Rendering::Universal::Internal { class OutlineObjectRenderer; }
 
-#define MOLEMOLE_CONFIGOUTLINEOBJECTRENDERER_GLOBAL_JLIMOLHLFAK_OFFSET UNITYSDK_OFFSET(0x103E3830)
-#define MOLEMOLE_CONFIGOUTLINEOBJECTRENDERER_GLOBAL__CTOR_OFFSET UNITYSDK_OFFSET(0x103E3700)
+#define MOLEMOLE_CONFIGOUTLINEOBJECTRENDERER_GLOBAL_FHCPOAENJDB_OFFSET UNITYSDK_OFFSET(0x1CC5A450)
+#define MOLEMOLE_CONFIGOUTLINEOBJECTRENDERER_GLOBAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC5A320)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigOutlineObjectRenderer_Global_TypeDefinitionIndex = 49648;
+	inline static constexpr unsigned int ConfigOutlineObjectRenderer_Global_TypeDefinitionIndex = 74668;
 
 	class ConfigOutlineObjectRenderer_Global : public ::System::Object
 	{
@@ -29,9 +29,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGOUTLINEOBJECTRENDERER_GLOBAL__CTOR_OFFSET))(this);
 		}
 
-		::System::Void JLIMOLHLFAK(::UnityEngine::Rendering::Universal::Internal::OutlineObjectRenderer* GAEIPOICOLD)
+		::System::Void FHCPOAENJDB(::UnityEngine::Rendering::Universal::Internal::OutlineObjectRenderer* COFIPMEOLEJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::Internal::OutlineObjectRenderer*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGOUTLINEOBJECTRENDERER_GLOBAL_JLIMOLHLFAK_OFFSET))(this, GAEIPOICOLD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::Internal::OutlineObjectRenderer*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGOUTLINEOBJECTRENDERER_GLOBAL_FHCPOAENJDB_OFFSET))(this, COFIPMEOLEJ);
 		}
 	};
 }

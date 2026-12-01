@@ -7,12 +7,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationClip; }
 
-#define MOLEMOLE_SKINANIMATIONMAPCONFIG_ADDCOLLECT_OFFSET UNITYSDK_OFFSET(0x15AD6E60)
-#define MOLEMOLE_SKINANIMATIONMAPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x15AD6DD0)
+#define MOLEMOLE_SKINANIMATIONMAPCONFIG_ADDCOLLECT_OFFSET UNITYSDK_OFFSET(0x17A70890)
+#define MOLEMOLE_SKINANIMATIONMAPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17A70800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SkinAnimationMapConfig_TypeDefinitionIndex = 79418;
+	inline static constexpr unsigned int SkinAnimationMapConfig_TypeDefinitionIndex = 95903;
 
 	class SkinAnimationMapConfig : public ::System::Object
 	{

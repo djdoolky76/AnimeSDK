@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int InterpCurvePoint_1_TypeDefinitionIndex = 36345;
+	inline static constexpr unsigned int InterpCurvePoint_1_TypeDefinitionIndex = 37263;
 
 	template <typename T>
 	struct alignas(8) InterpCurvePoint_1

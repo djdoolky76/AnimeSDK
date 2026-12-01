@@ -7,7 +7,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int DrawRainDropParams_TypeDefinitionIndex = 5946;
+	inline static constexpr unsigned int DrawRainDropParams_TypeDefinitionIndex = 5949;
 
 	struct alignas(4) DrawRainDropParams
 	{

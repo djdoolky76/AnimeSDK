@@ -4,7 +4,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_ListPool_1___c_TypeDefinitionIndex = 37835;
+	inline static constexpr unsigned int TMP_ListPool_1___c_TypeDefinitionIndex = 38753;
 
 	template <typename T>
 	class TMP_ListPool_1___c : public ::System::Object

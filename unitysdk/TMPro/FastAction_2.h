@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class LinkedList_
 
 namespace TMPro
 {
-	inline static constexpr unsigned int FastAction_2_TypeDefinitionIndex = 37760;
+	inline static constexpr unsigned int FastAction_2_TypeDefinitionIndex = 38678;
 
 	template <typename T1, typename T2>
 	class FastAction_2 : public ::System::Object

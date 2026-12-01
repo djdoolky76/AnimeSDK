@@ -1,0 +1,183 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWindowController.h"
+#include "unitysdk/OLIJFPDENGI.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+#include "unitysdk/MoleMole/InputActionEvent.h"
+
+class IBNFLNHBEDN;
+namespace MoleMole { class MonoGamepadModule; }
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole { class UIControllerContextBase; }
+
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x1939CA00)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_BINFFELICLD_OFFSET UNITYSDK_OFFSET(0x1939D980)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_GET_WINDOWTYPE_OFFSET UNITYSDK_OFFSET(0x1939C6C0)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1939C760)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONGAMEPADMODULEIGNORESETFOCUS_OFFSET UNITYSDK_OFFSET(0x1939D050)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONHIDE_OFFSET UNITYSDK_OFFSET(0x1939D130)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONLAYOUTPLATFORMCHANGED_OFFSET UNITYSDK_OFFSET(0x1939D380)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONPREINPUTACTION_OFFSET UNITYSDK_OFFSET(0x1939CD60)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1939CA70)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1939D1E0)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1939C6D0)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1939C800)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1939D280)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_TRYOVERRIDESELECTONFOCUS_OFFSET UNITYSDK_OFFSET(0x1939CF70)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_TRYOVERRIDESHOULDIGNOREITEM_OFFSET UNITYSDK_OFFSET(0x1939CE90)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1939D460)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1939D470)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONGAMEPADMODULEIGNORESETFOCUS_OFFSET UNITYSDK_OFFSET(0x1939D510)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONHIDE_OFFSET UNITYSDK_OFFSET(0x1939D5B0)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONLAYOUTPLATFORMCHANGED_OFFSET UNITYSDK_OFFSET(0x1939D640)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONPREINPUTACTION_OFFSET UNITYSDK_OFFSET(0x1939D6D0)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1939D780)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1939D790)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1939D7A0)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1939D7B0)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_TRYOVERRIDESELECTONFOCUS_OFFSET UNITYSDK_OFFSET(0x1939D840)
+#define MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_TRYOVERRIDESHOULDIGNOREITEM_OFFSET UNITYSDK_OFFSET(0x1939D8E0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIZenkovMiningMainPageController_TypeDefinitionIndex = 88003;
+
+	class UIZenkovMiningMainPageController : public ::MoleMole::UIWindowController
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::OLIJFPDENGI get_windowType()
+		{
+			return ((::OLIJFPDENGI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_GET_WINDOWTYPE_OFFSET))(this);
+		}
+
+		::System::Void OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+		}
+
+		::System::Void OnUIOpen(::MoleMole::UIControllerContextBase* openCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONUIOPEN_OFFSET))(this, openCtrlContext);
+		}
+
+		::System::Void OnShow(::MoleMole::UIControllerContextBase* showCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONSHOW_OFFSET))(this, showCtrlContext);
+		}
+
+		::System::Boolean OnPreInputAction(::MoleMole::InputActionEvent inputAction)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONPREINPUTACTION_OFFSET))(this, inputAction);
+		}
+
+		::System::Boolean TryOverrideShouldIgnoreItem(::MoleMole::MonoGamepadModule* gamepadModule, ::System::Int32 selectIndex)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_TRYOVERRIDESHOULDIGNOREITEM_OFFSET))(this, gamepadModule, selectIndex);
+		}
+
+		::System::Boolean TryOverrideSelectOnFocus(::MoleMole::MonoGamepadModule* gamepadModule, ::System::Int32& selectIndex)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::System::Int32&))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_TRYOVERRIDESELECTONFOCUS_OFFSET))(this, gamepadModule, selectIndex);
+		}
+
+		::System::Boolean OnGamepadModuleIgnoreSetFocus(::MoleMole::MonoGamepadModule* gamepadModule, ::System::Boolean focus)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONGAMEPADMODULEIGNORESETFOCUS_OFFSET))(this, gamepadModule, focus);
+		}
+
+		::System::Void OnHide()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONHIDE_OFFSET))(this);
+		}
+
+		::System::Void OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void OnUpdate(::System::Single dt)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONUPDATE_OFFSET))(this, dt);
+		}
+
+		::System::Void OnLayoutPlatformChanged()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ONLAYOUTPLATFORMCHANGED_OFFSET))(this);
+		}
+
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+		}
+
+		::System::Boolean __base_OnGamepadModuleIgnoreSetFocus(::MoleMole::MonoGamepadModule* P0, ::System::Boolean P1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONGAMEPADMODULEIGNORESETFOCUS_OFFSET))(this, P0, P1);
+		}
+
+		::System::Void __base_OnHide()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONHIDE_OFFSET))(this);
+		}
+
+		::System::Void __base_OnLayoutPlatformChanged()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONLAYOUTPLATFORMCHANGED_OFFSET))(this);
+		}
+
+		::System::Boolean __base_OnPreInputAction(::MoleMole::InputActionEvent P0)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputActionEvent))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONPREINPUTACTION_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnShow(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONSHOW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIOpen(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_ONUIOPEN_OFFSET))(this, P0);
+		}
+
+		::System::Boolean __base_TryOverrideSelectOnFocus(::MoleMole::MonoGamepadModule* P0, ::System::Int32& P1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::System::Int32&))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_TRYOVERRIDESELECTONFOCUS_OFFSET))(this, P0, P1);
+		}
+
+		::System::Boolean __base_TryOverrideShouldIgnoreItem(::MoleMole::MonoGamepadModule* P0, ::System::Int32 P1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::MonoGamepadModule*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER___BASE_TRYOVERRIDESHOULDIGNOREITEM_OFFSET))(this, P0, P1);
+		}
+
+		::System::Void BINFFELICLD(::System::Int32 LCEPGOEFNCI)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_BINFFELICLD_OFFSET))(this, LCEPGOEFNCI);
+		}
+
+		::IBNFLNHBEDN* ALEDLFCFHEK()
+		{
+			return ((::IBNFLNHBEDN*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVMININGMAINPAGECONTROLLER_ALEDLFCFHEK_OFFSET))(this);
+		}
+	};
+}

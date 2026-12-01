@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class JFAAKJNJMBE;
+class EBNKFBEHECF;
 
-#define MOLEMOLE_UIMAINCITYMENUPAGECONTROLLER___C__DISPLAYCLASS59_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17F96E90)
-#define MOLEMOLE_UIMAINCITYMENUPAGECONTROLLER___C__DISPLAYCLASS59_0__ONOPENBATTLEPASS_B__0_OFFSET UNITYSDK_OFFSET(0x17F96EA0)
+#define MOLEMOLE_UIMAINCITYMENUPAGECONTROLLER___C__DISPLAYCLASS59_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD58B70)
+#define MOLEMOLE_UIMAINCITYMENUPAGECONTROLLER___C__DISPLAYCLASS59_0__ONOPENBATTLEPASS_B__0_OFFSET UNITYSDK_OFFSET(0x1BD58B80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMenuPageController___c__DisplayClass59_0_TypeDefinitionIndex = 73306;
+	inline static constexpr unsigned int UIMainCityMenuPageController___c__DisplayClass59_0_TypeDefinitionIndex = 66388;
 
 	class UIMainCityMenuPageController___c__DisplayClass59_0 : public ::System::Object
 	{
 	public:
-		::JFAAKJNJMBE* battlePassModel; // 0x10
+		::EBNKFBEHECF* battlePassModel; // 0x10
 
 		::System::Void _ctor()
 		{

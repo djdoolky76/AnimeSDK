@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int AsyncRequestNativeArrayData_TypeDefinitionIndex = 6147;
+	inline static constexpr unsigned int AsyncRequestNativeArrayData_TypeDefinitionIndex = 6150;
 
 	struct alignas(8) AsyncRequestNativeArrayData
 	{

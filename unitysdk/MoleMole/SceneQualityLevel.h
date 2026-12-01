@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SceneQualityLevel_TypeDefinitionIndex = 40038;
+	inline static constexpr unsigned int SceneQualityLevel_TypeDefinitionIndex = 61877;
 
 	enum class SceneQualityLevel : ::System::Int32
 	{

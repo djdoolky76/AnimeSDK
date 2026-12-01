@@ -3,9 +3,9 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MONOEFFECTPARTICLEGUIDELINE_GUIDELINESEGMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x7A29B0)
+#define MONOEFFECTPARTICLEGUIDELINE_GUIDELINESEGMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x7C7A40)
 
-inline static constexpr unsigned int MonoEffectParticleGuideLine_GuideLineSegment_TypeDefinitionIndex = 91133;
+inline static constexpr unsigned int MonoEffectParticleGuideLine_GuideLineSegment_TypeDefinitionIndex = 41646;
 
 struct alignas(4) MonoEffectParticleGuideLine_GuideLineSegment
 {

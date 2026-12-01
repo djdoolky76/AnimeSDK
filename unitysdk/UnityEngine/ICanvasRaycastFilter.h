@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ICanvasRaycastFilter_TypeDefinitionIndex = 17958;
+	inline static constexpr unsigned int ICanvasRaycastFilter_TypeDefinitionIndex = 18395;
 
 	class ICanvasRaycastFilter
 	{

@@ -3,11 +3,11 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ScanMaskType_TypeDefinitionIndex = 26281;
+	inline static constexpr unsigned int ScanMaskType_TypeDefinitionIndex = 28101;
 
 	enum class ScanMaskType : ::System::Int32
 	{
-		WorldSpace = 1,
 		Screen = 0,
+		WorldSpace = 1,
 	};
 }

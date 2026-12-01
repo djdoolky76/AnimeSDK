@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace Octree
 {
-	inline static constexpr unsigned int PointOctree_1_OctChildNode_TypeDefinitionIndex = 66466;
+	inline static constexpr unsigned int PointOctree_1_OctChildNode_TypeDefinitionIndex = 94500;
 
 	template <typename T>
 	struct alignas(8) PointOctree_1_OctChildNode

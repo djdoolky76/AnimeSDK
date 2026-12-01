@@ -5,24 +5,24 @@
 namespace System { template <typename T> class Func_1; }
 namespace UnityEngine { class Material; }
 
-#define FLUFFYUNDERWARE_CURVY_COMPONENTS_CURVYGLRENDERER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F242360)
-#define FLUFFYUNDERWARE_CURVY_COMPONENTS_CURVYGLRENDERER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2423A0)
-#define FLUFFYUNDERWARE_CURVY_COMPONENTS_CURVYGLRENDERER___C___CTOR_B__10_0_OFFSET UNITYSDK_OFFSET(0x1F2423B0)
+#define FLUFFYUNDERWARE_CURVY_COMPONENTS_CURVYGLRENDERER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20940170)
+#define FLUFFYUNDERWARE_CURVY_COMPONENTS_CURVYGLRENDERER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x209401B0)
+#define FLUFFYUNDERWARE_CURVY_COMPONENTS_CURVYGLRENDERER___C___CTOR_B__10_0_OFFSET UNITYSDK_OFFSET(0x209401C0)
 
 namespace FluffyUnderware::Curvy::Components
 {
-	inline static constexpr unsigned int CurvyGLRenderer___c_TypeDefinitionIndex = 37684;
+	inline static constexpr unsigned int CurvyGLRenderer___c_TypeDefinitionIndex = 38453;
 
 	class CurvyGLRenderer___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_1<::UnityEngine::Material*>** StaticGet___9__10_0()
-		{
-			return (::System::Func_1<::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(CurvyGLRenderer___c_TypeDefinitionIndex)->GetStaticField(0x2C240);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CurvyGLRenderer___c_TypeDefinitionIndex)->GetStaticField(0x2C248);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CurvyGLRenderer___c_TypeDefinitionIndex)->GetStaticField(0x2D620);
+		}
+		static ::System::Func_1<::UnityEngine::Material*>** StaticGet___9__10_0()
+		{
+			return (::System::Func_1<::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(CurvyGLRenderer___c_TypeDefinitionIndex)->GetStaticField(0x2D628);
 		}
 
 		static ::System::Void _cctor()

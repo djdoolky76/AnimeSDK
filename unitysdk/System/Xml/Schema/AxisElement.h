@@ -6,10 +6,10 @@ namespace System { class String; }
 namespace System::Xml::Schema { class DoubleLinkAxis; }
 namespace System::Xml::Schema { class ForwardAxis; }
 
-#define SYSTEM_XML_SCHEMA_AXISELEMENT_MOVETOCHILD_OFFSET UNITYSDK_OFFSET(0x1F4003D0)
-#define SYSTEM_XML_SCHEMA_AXISELEMENT_MOVETOPARENT_OFFSET UNITYSDK_OFFSET(0x1F4002C0)
-#define SYSTEM_XML_SCHEMA_AXISELEMENT_SETDEPTH_OFFSET UNITYSDK_OFFSET(0x1F4002B0)
-#define SYSTEM_XML_SCHEMA_AXISELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F400290)
+#define SYSTEM_XML_SCHEMA_AXISELEMENT_MOVETOCHILD_OFFSET UNITYSDK_OFFSET(0x20AEF2E0)
+#define SYSTEM_XML_SCHEMA_AXISELEMENT_MOVETOPARENT_OFFSET UNITYSDK_OFFSET(0x20AEF1D0)
+#define SYSTEM_XML_SCHEMA_AXISELEMENT_SETDEPTH_OFFSET UNITYSDK_OFFSET(0x20AEF1C0)
+#define SYSTEM_XML_SCHEMA_AXISELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x20AEF1A0)
 
 namespace System::Xml::Schema
 {
@@ -21,8 +21,8 @@ namespace System::Xml::Schema
 		::System::Xml::Schema::DoubleLinkAxis* curNode; // 0x10
 		::System::Boolean isMatch; // 0x18
 		::System::Byte _padding0[0x3];
-		::System::Int32 rootDepth; // 0x1C
-		::System::Int32 curDepth; // 0x20
+		::System::Int32 curDepth; // 0x1C
+		::System::Int32 rootDepth; // 0x20
 
 		::System::Void _ctor(::System::Xml::Schema::DoubleLinkAxis* node, ::System::Int32 depth)
 		{

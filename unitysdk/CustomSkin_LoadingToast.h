@@ -3,19 +3,19 @@
 #include "unitysdk/Foundation/Coroutine/CoroutineHandle.h"
 #include "unitysdk/MiHoYo/SDK/PluginUI/MiHoYoSDKUIContainer.h"
 
-#define CUSTOMSKIN_LOADINGTOAST_INSTANCE_OFFSET UNITYSDK_OFFSET(0x19A25D20)
-#define CUSTOMSKIN_LOADINGTOAST_ONCLOSE_OFFSET UNITYSDK_OFFSET(0x19A26250)
-#define CUSTOMSKIN_LOADINGTOAST_ONSHOW_OFFSET UNITYSDK_OFFSET(0x19A25FC0)
-#define CUSTOMSKIN_LOADINGTOAST__CTOR_OFFSET UNITYSDK_OFFSET(0x19A25EC0)
+#define CUSTOMSKIN_LOADINGTOAST_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1299B720)
+#define CUSTOMSKIN_LOADINGTOAST_ONCLOSE_OFFSET UNITYSDK_OFFSET(0x1299BC50)
+#define CUSTOMSKIN_LOADINGTOAST_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1299B9C0)
+#define CUSTOMSKIN_LOADINGTOAST__CTOR_OFFSET UNITYSDK_OFFSET(0x1299B8C0)
 
-inline static constexpr unsigned int CustomSkin_LoadingToast_TypeDefinitionIndex = 48623;
+inline static constexpr unsigned int CustomSkin_LoadingToast_TypeDefinitionIndex = 64803;
 
 class CustomSkin_LoadingToast : public ::MiHoYo::SDK::PluginUI::MiHoYoSDKUIContainer
 {
 public:
 	static ::CustomSkin_LoadingToast** StaticGet__instance()
 	{
-		return (::CustomSkin_LoadingToast**)Il2CppClass::FromTypeDefinitionIndex(CustomSkin_LoadingToast_TypeDefinitionIndex)->GetStaticField(0x371A0);
+		return (::CustomSkin_LoadingToast**)Il2CppClass::FromTypeDefinitionIndex(CustomSkin_LoadingToast_TypeDefinitionIndex)->GetStaticField(0x39C40);
 	}
 	// static const ::System::String* BlockTagCustomPUILoadingToast; // 0x0
 	::Foundation::Coroutine::CoroutineHandle blockHandle; // 0x18

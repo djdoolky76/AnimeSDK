@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int CursorLockMode_TypeDefinitionIndex = 5286;
+	inline static constexpr unsigned int CursorLockMode_TypeDefinitionIndex = 5287;
 
 	enum class CursorLockMode : ::System::Int32
 	{

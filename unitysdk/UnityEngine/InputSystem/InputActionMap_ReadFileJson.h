@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace UnityEngine::InputSystem { class InputActionMap; }
 
-#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONMAP_READFILEJSON_TOMAPS_OFFSET UNITYSDK_OFFSET(0x97CC90)
+#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONMAP_READFILEJSON_TOMAPS_OFFSET UNITYSDK_OFFSET(0xA00CA0)
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputActionMap_ReadFileJson_TypeDefinitionIndex = 31614;
+	inline static constexpr unsigned int InputActionMap_ReadFileJson_TypeDefinitionIndex = 32522;
 
 	struct alignas(8) InputActionMap_ReadFileJson
 	{

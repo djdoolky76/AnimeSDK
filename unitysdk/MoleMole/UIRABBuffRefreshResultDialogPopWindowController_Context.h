@@ -2,29 +2,29 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class DCFKHKBLIMA;
+class AEBADJPENNG;
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MOLEMOLE_UIRABBUFFREFRESHRESULTDIALOGPOPWINDOWCONTROLLER_CONTEXT_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x14CBECA0)
-#define MOLEMOLE_UIRABBUFFREFRESHRESULTDIALOGPOPWINDOWCONTROLLER_CONTEXT_EQUALS_OFFSET UNITYSDK_OFFSET(0x14CBEBE0)
-#define MOLEMOLE_UIRABBUFFREFRESHRESULTDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14CBED90)
-#define MOLEMOLE_UIRABBUFFREFRESHRESULTDIALOGPOPWINDOWCONTROLLER_CONTEXT___BASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x14CBEDE0)
+#define MOLEMOLE_UIRABBUFFREFRESHRESULTDIALOGPOPWINDOWCONTROLLER_CONTEXT_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x15817510)
+#define MOLEMOLE_UIRABBUFFREFRESHRESULTDIALOGPOPWINDOWCONTROLLER_CONTEXT_EQUALS_OFFSET UNITYSDK_OFFSET(0x15817450)
+#define MOLEMOLE_UIRABBUFFREFRESHRESULTDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15817600)
+#define MOLEMOLE_UIRABBUFFREFRESHRESULTDIALOGPOPWINDOWCONTROLLER_CONTEXT___BASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x15817650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABBuffRefreshResultDialogPopWindowController_Context_TypeDefinitionIndex = 76124;
+	inline static constexpr unsigned int UIRABBuffRefreshResultDialogPopWindowController_Context_TypeDefinitionIndex = 81516;
 
 	class UIRABBuffRefreshResultDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action* OnConfirm; // 0x28
-		::DCFKHKBLIMA* BuddyData; // 0x30
-		::System::Int32 OldFactorId; // 0x38
-		::System::Int32 ItemId; // 0x3C
-		::System::Int32 NewFactorId; // 0x40
-		::System::Int32 FactorIndex; // 0x44
-		::System::Int32 FactorType; // 0x48
+		::AEBADJPENNG* BuddyData; // 0x28
+		::System::Action* OnConfirm; // 0x30
+		::System::Int32 NewFactorId; // 0x38
+		::System::Int32 FactorType; // 0x3C
+		::System::Int32 FactorIndex; // 0x40
+		::System::Int32 ItemId; // 0x44
+		::System::Int32 OldFactorId; // 0x48
 
 		::System::Void _ctor()
 		{

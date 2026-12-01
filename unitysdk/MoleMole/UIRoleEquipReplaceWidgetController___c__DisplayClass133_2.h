@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIGeneralTipsPopWindowController; }
 
-#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS133_2__CTOR_OFFSET UNITYSDK_OFFSET(0x15D4CED0)
-#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS133_2__TRYSHOWPROFRESSIONLACKWEAPONTIP_B__5_OFFSET UNITYSDK_OFFSET(0x15D4CEE0)
+#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS133_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1B7B0EA0)
+#define MOLEMOLE_UIROLEEQUIPREPLACEWIDGETCONTROLLER___C__DISPLAYCLASS133_2__TRYSHOWPROFRESSIONLACKWEAPONTIP_B__5_OFFSET UNITYSDK_OFFSET(0x1B7B0EB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController___c__DisplayClass133_2_TypeDefinitionIndex = 40810;
+	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController___c__DisplayClass133_2_TypeDefinitionIndex = 69871;
 
 	template <typename T1, typename T2>
 	class UIRoleEquipReplaceWidgetController___c__DisplayClass133_2 : public ::System::Object

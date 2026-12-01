@@ -5,18 +5,18 @@
 namespace MoleMole { class UIBuffListItemRowWidgetController; }
 namespace MoleMole { class UIBuffListItemRowWidgetController_BuffListItemData; }
 
-#define MOLEMOLE_UIBUFFLISTITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17EDC9F0)
-#define MOLEMOLE_UIBUFFLISTITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS10_0__ONSCROLLITEMUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x17EDCA00)
+#define MOLEMOLE_UIBUFFLISTITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B357910)
+#define MOLEMOLE_UIBUFFLISTITEMROWWIDGETCONTROLLER___C__DISPLAYCLASS10_0__ONSCROLLITEMUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x1B357920)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBuffListItemRowWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 63963;
+	inline static constexpr unsigned int UIBuffListItemRowWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 74758;
 
 	class UIBuffListItemRowWidgetController___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIBuffListItemRowWidgetController_BuffListItemData* _data; // 0x10
-		::MoleMole::UIBuffListItemRowWidgetController* __4__this; // 0x18
+		::MoleMole::UIBuffListItemRowWidgetController* __4__this; // 0x10
+		::MoleMole::UIBuffListItemRowWidgetController_BuffListItemData* _data; // 0x18
 
 		::System::Void _ctor()
 		{

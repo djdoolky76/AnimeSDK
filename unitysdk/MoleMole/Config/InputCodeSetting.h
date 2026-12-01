@@ -6,18 +6,18 @@ namespace MoleMole::Config { class GamepadInputCodeSetting; }
 namespace MoleMole::Config { class KeyboardInputCodeSetting; }
 namespace MoleMole::Config { class MouseInputCodeSetting; }
 
-#define MOLEMOLE_CONFIG_INPUTCODESETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1A76F920)
+#define MOLEMOLE_CONFIG_INPUTCODESETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEAC910)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int InputCodeSetting_TypeDefinitionIndex = 62806;
+	inline static constexpr unsigned int InputCodeSetting_TypeDefinitionIndex = 75070;
 
 	class InputCodeSetting : public ::System::Object
 	{
 	public:
-		::MoleMole::Config::MouseInputCodeSetting* MouseInputSetting; // 0x10
-		::MoleMole::Config::GamepadInputCodeSetting* GamepadInputSetting; // 0x18
-		::MoleMole::Config::KeyboardInputCodeSetting* KeyboardInputSetting; // 0x20
+		::MoleMole::Config::GamepadInputCodeSetting* GamepadInputSetting; // 0x10
+		::MoleMole::Config::KeyboardInputCodeSetting* KeyboardInputSetting; // 0x18
+		::MoleMole::Config::MouseInputCodeSetting* MouseInputSetting; // 0x20
 
 		::System::Void _ctor()
 		{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_PhoneLoginElements_TypeDefinitionIndex = 20481;
+	inline static constexpr unsigned int PluginUIConstants_PhoneLoginElements_TypeDefinitionIndex = 21083;
 
 	class PluginUIConstants_PhoneLoginElements : public ::System::Object
 	{

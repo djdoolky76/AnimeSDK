@@ -6,12 +6,12 @@
 
 namespace UnityEngine { class TextAsset; }
 
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3DA4E0)
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS12_0__RUNFAILUREKEEPSLOADED_B__0_OFFSET UNITYSDK_OFFSET(0x1F3DA4F0)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20F3A730)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS12_0__RUNFAILUREKEEPSLOADED_B__0_OFFSET UNITYSDK_OFFSET(0x20F3A740)
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass12_0_TypeDefinitionIndex = 8202;
+	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass12_0_TypeDefinitionIndex = 7938;
 
 	class AssetLoadGraphTest___c__DisplayClass12_0 : public ::System::Object
 	{

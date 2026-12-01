@@ -7,35 +7,35 @@
 namespace MoleMole::Config { class ScreenEffectFloat; }
 namespace MoleMole::Config { class ScreenEffectVector4; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETHIGHLIGHTSEND_OFFSET UNITYSDK_OFFSET(0x1BA2BDA0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETHIGHLIGHTSSTART_OFFSET UNITYSDK_OFFSET(0x1BA2BD20)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETHIGHLIGHTS_OFFSET UNITYSDK_OFFSET(0x1BA2BB80)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETMIDTONES_OFFSET UNITYSDK_OFFSET(0x1BA2BAE0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETSHADOWSEND_OFFSET UNITYSDK_OFFSET(0x1BA2BCA0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETSHADOWSSTART_OFFSET UNITYSDK_OFFSET(0x1BA2BC20)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETSHADOWS_OFFSET UNITYSDK_OFFSET(0x1BA2BA40)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA2BE20)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETHIGHLIGHTSEND_OFFSET UNITYSDK_OFFSET(0x1D4D60D0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETHIGHLIGHTSSTART_OFFSET UNITYSDK_OFFSET(0x1D4D6050)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETHIGHLIGHTS_OFFSET UNITYSDK_OFFSET(0x1D4D5EB0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETMIDTONES_OFFSET UNITYSDK_OFFSET(0x1D4D5E10)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETSHADOWSEND_OFFSET UNITYSDK_OFFSET(0x1D4D5FD0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETSHADOWSSTART_OFFSET UNITYSDK_OFFSET(0x1D4D5F50)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT_GETSHADOWS_OFFSET UNITYSDK_OFFSET(0x1D4D5D70)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4D6150)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityShadowsMidtonesHighlightsEffect_TypeDefinitionIndex = 70582;
+	inline static constexpr unsigned int ConfigEntityShadowsMidtonesHighlightsEffect_TypeDefinitionIndex = 84524;
 
 	class ConfigEntityShadowsMidtonesHighlightsEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectVector4* shadows; // 0x40
-		::MoleMole::Config::ScreenEffectFloat* highlightsStart; // 0x48
+		::MoleMole::Config::ScreenEffectVector4* midtones; // 0x40
+		::MoleMole::Config::ScreenEffectFloat* highlightsEnd; // 0x48
 		::MoleMole::Config::ScreenEffectVector4* highlights; // 0x50
-		::MoleMole::Config::ScreenEffectVector4* midtones; // 0x58
-		::MoleMole::Config::ScreenEffectFloat* shadowsEnd; // 0x60
-		::MoleMole::Config::ScreenEffectFloat* highlightsEnd; // 0x68
-		::MoleMole::Config::ScreenEffectFloat* shadowsStart; // 0x70
-		::MoleMole::Config::ScreenEffectFieldHandleType shadowsEndHandleType; // 0x78
-		::MoleMole::Config::ScreenEffectFieldHandleType shadowsStartHandleType; // 0x7C
-		::MoleMole::Config::ScreenEffectFieldHandleType shadowsHandleType; // 0x80
-		::MoleMole::Config::ScreenEffectFieldHandleType highlightsStartHandleType; // 0x84
+		::MoleMole::Config::ScreenEffectVector4* shadows; // 0x58
+		::MoleMole::Config::ScreenEffectFloat* shadowsStart; // 0x60
+		::MoleMole::Config::ScreenEffectFloat* shadowsEnd; // 0x68
+		::MoleMole::Config::ScreenEffectFloat* highlightsStart; // 0x70
+		::MoleMole::Config::ScreenEffectFieldHandleType shadowsHandleType; // 0x78
+		::MoleMole::Config::ScreenEffectFieldHandleType shadowsEndHandleType; // 0x7C
+		::MoleMole::Config::ScreenEffectFieldHandleType shadowsStartHandleType; // 0x80
+		::MoleMole::Config::ScreenEffectFieldHandleType midtonesHandleType; // 0x84
 		::MoleMole::Config::ScreenEffectFieldHandleType highlightsEndHandleType; // 0x88
-		::MoleMole::Config::ScreenEffectFieldHandleType midtonesHandleType; // 0x8C
+		::MoleMole::Config::ScreenEffectFieldHandleType highlightsStartHandleType; // 0x8C
 		::MoleMole::Config::ScreenEffectFieldHandleType highlightsHandleType; // 0x90
 
 		::System::Void _ctor()

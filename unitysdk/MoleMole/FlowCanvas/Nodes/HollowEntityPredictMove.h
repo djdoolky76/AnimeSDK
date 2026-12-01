@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/HollowChessboard/HollowEntityMoveComponent_MoveCmd.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWENTITYPREDICTMOVE_INVOKE_OFFSET UNITYSDK_OFFSET(0x139D3420)
-#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWENTITYPREDICTMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x139D38D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWENTITYPREDICTMOVE_INVOKE_OFFSET UNITYSDK_OFFSET(0x17243400)
+#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWENTITYPREDICTMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x17243960)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int HollowEntityPredictMove_TypeDefinitionIndex = 86164;
+	inline static constexpr unsigned int HollowEntityPredictMove_TypeDefinitionIndex = 54510;
 
 	class HollowEntityPredictMove
 	{

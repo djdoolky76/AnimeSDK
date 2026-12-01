@@ -3,25 +3,25 @@
 #include "unitysdk/Foundation/AssetRequestHandle.h"
 #include "unitysdk/System/Object.h"
 
-#define DAMAGETEXTLOADER_INIT_OFFSET UNITYSDK_OFFSET(0x132AA7D0)
-#define DAMAGETEXTLOADER__CTOR_OFFSET UNITYSDK_OFFSET(0x132AAED0)
+#define DAMAGETEXTLOADER_INIT_OFFSET UNITYSDK_OFFSET(0x1C573290)
+#define DAMAGETEXTLOADER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C573990)
 
-inline static constexpr unsigned int DamageTextLoader_TypeDefinitionIndex = 55217;
+inline static constexpr unsigned int DamageTextLoader_TypeDefinitionIndex = 80742;
 
 class DamageTextLoader : public ::System::Object
 {
 public:
 	static ::Foundation::AssetRequestHandle* StaticGet_fontHandle2()
 	{
-		return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(DamageTextLoader_TypeDefinitionIndex)->GetStaticField(0x499A0);
-	}
-	static ::Foundation::AssetRequestHandle* StaticGet_prefabHandle()
-	{
-		return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(DamageTextLoader_TypeDefinitionIndex)->GetStaticField(0x499C0);
+		return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(DamageTextLoader_TypeDefinitionIndex)->GetStaticField(0x48540);
 	}
 	static ::Foundation::AssetRequestHandle* StaticGet_fontHandle()
 	{
-		return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(DamageTextLoader_TypeDefinitionIndex)->GetStaticField(0x499E0);
+		return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(DamageTextLoader_TypeDefinitionIndex)->GetStaticField(0x48560);
+	}
+	static ::Foundation::AssetRequestHandle* StaticGet_prefabHandle()
+	{
+		return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(DamageTextLoader_TypeDefinitionIndex)->GetStaticField(0x48580);
 	}
 
 	::System::Void _ctor()

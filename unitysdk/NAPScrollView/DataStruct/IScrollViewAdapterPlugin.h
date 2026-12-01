@@ -3,7 +3,7 @@
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int IScrollViewAdapterPlugin_TypeDefinitionIndex = 79107;
+	inline static constexpr unsigned int IScrollViewAdapterPlugin_TypeDefinitionIndex = 93902;
 
 	class IScrollViewAdapterPlugin
 	{

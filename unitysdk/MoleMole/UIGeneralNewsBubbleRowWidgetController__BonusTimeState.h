@@ -3,15 +3,15 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController__BonusTimeState_TypeDefinitionIndex = 80551;
+	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController__BonusTimeState_TypeDefinitionIndex = 82647;
 
 	enum class UIGeneralNewsBubbleRowWidgetController__BonusTimeState : ::System::Int32
 	{
-		BlinkWait = 5,
-		Blinking = 4,
+		BlinkRestart = 3,
+		IsShowing = 1,
 		Ready = 0,
 		IsDoFadeOut = 2,
-		IsShowing = 1,
-		BlinkRestart = 3,
+		Blinking = 4,
+		BlinkWait = 5,
 	};
 }

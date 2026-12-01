@@ -5,7 +5,7 @@
 
 namespace BinaryTracingFramework::Serialize
 {
-	inline static constexpr unsigned int TypeTrait_1_TypeDefinitionIndex = 34166;
+	inline static constexpr unsigned int TypeTrait_1_TypeDefinitionIndex = 35074;
 
 	template <typename T>
 	class TypeTrait_1 : public ::System::Object

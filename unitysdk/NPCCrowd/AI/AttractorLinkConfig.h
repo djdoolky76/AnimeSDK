@@ -5,11 +5,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_ATTRACTORLINKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10DB0D10)
+#define NPCCROWD_AI_ATTRACTORLINKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1410C700)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AttractorLinkConfig_TypeDefinitionIndex = 56334;
+	inline static constexpr unsigned int AttractorLinkConfig_TypeDefinitionIndex = 46382;
 
 	class AttractorLinkConfig : public ::System::Object
 	{

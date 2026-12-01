@@ -3,9 +3,9 @@
 #include "unitysdk/ENPCAvatarBodyPart.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCAVATARMESHASSETSSO_SEQUENCEFRAMEHIDEPARTMAPPING__CTOR_OFFSET UNITYSDK_OFFSET(0xE0B6080)
+#define NPCAVATARMESHASSETSSO_SEQUENCEFRAMEHIDEPARTMAPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x12A33300)
 
-inline static constexpr unsigned int NPCAvatarMeshAssetsSO_SequenceFrameHidePartMapping_TypeDefinitionIndex = 48084;
+inline static constexpr unsigned int NPCAvatarMeshAssetsSO_SequenceFrameHidePartMapping_TypeDefinitionIndex = 66635;
 
 class NPCAvatarMeshAssetsSO_SequenceFrameHidePartMapping : public ::System::Object
 {

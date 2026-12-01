@@ -3,12 +3,12 @@
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int AsistantCameraEffect_EType_TypeDefinitionIndex = 72838;
+	inline static constexpr unsigned int AsistantCameraEffect_EType_TypeDefinitionIndex = 79183;
 
 	enum class AsistantCameraEffect_EType : ::System::Int32
 	{
-		INT = 2,
 		FLOAT = 1,
+		INT = 2,
 		TEXTURE = 3,
 	};
 }

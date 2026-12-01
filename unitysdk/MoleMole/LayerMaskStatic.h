@@ -5,359 +5,359 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_LAYERMASKSTATIC_EEHOAOGOHFI_OFFSET UNITYSDK_OFFSET(0x1432FFF0)
-#define MOLEMOLE_LAYERMASKSTATIC_HEKKAMGFPCP_OFFSET UNITYSDK_OFFSET(0x1432FB50)
-#define MOLEMOLE_LAYERMASKSTATIC_INITLAYERMASKSTATIC_OFFSET UNITYSDK_OFFSET(0x1432F5D0)
-#define MOLEMOLE_LAYERMASKSTATIC_PMCFANKHIIP_OFFSET UNITYSDK_OFFSET(0x1432F980)
-#define MOLEMOLE_LAYERMASKSTATIC__CCTOR_OFFSET UNITYSDK_OFFSET(0x1432FC50)
-#define MOLEMOLE_LAYERMASKSTATIC__CTOR_OFFSET UNITYSDK_OFFSET(0x1432FC40)
+#define MOLEMOLE_LAYERMASKSTATIC_INITLAYERMASKSTATIC_OFFSET UNITYSDK_OFFSET(0x131990E0)
+#define MOLEMOLE_LAYERMASKSTATIC_JPJJBJCLDMA_OFFSET UNITYSDK_OFFSET(0x13199B00)
+#define MOLEMOLE_LAYERMASKSTATIC_PCGMEPANPMG_OFFSET UNITYSDK_OFFSET(0x13199660)
+#define MOLEMOLE_LAYERMASKSTATIC_PICHJBNMEMI_OFFSET UNITYSDK_OFFSET(0x13199490)
+#define MOLEMOLE_LAYERMASKSTATIC__CCTOR_OFFSET UNITYSDK_OFFSET(0x13199760)
+#define MOLEMOLE_LAYERMASKSTATIC__CTOR_OFFSET UNITYSDK_OFFSET(0x13199750)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LayerMaskStatic_TypeDefinitionIndex = 51628;
+	inline static constexpr unsigned int LayerMaskStatic_TypeDefinitionIndex = 78256;
 
 	class LayerMaskStatic : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_AFLOAANAEAA()
+		static ::System::String** StaticGet_BKGKIMENGJF()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC00);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32DF0);
 		}
-		static ::System::String** StaticGet_EKLLNEIPEGP()
+		static ::System::String** StaticGet_FANIPOJPIKI()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC08);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32DF8);
 		}
-		static ::System::String** StaticGet_HLMGKDDFCIC()
+		static ::System::String** StaticGet_CGHAJOPJBBI()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC10);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E00);
 		}
-		static ::System::String** StaticGet_DGKKGNEOMFF()
+		static ::System::String** StaticGet_OIHHOMKPNMO()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC18);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E08);
 		}
-		static ::System::String** StaticGet_KPLMJLIEACN()
+		static ::System::String** StaticGet_EGFGAAOAJCF()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC20);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E10);
 		}
-		static ::System::String** StaticGet_DJIFHEBGJPP()
+		static ::System::String** StaticGet_BCBNNMKCGIP()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC28);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E18);
 		}
-		static ::System::String** StaticGet_BEDLJOKBHNA()
+		static ::System::String** StaticGet_LPGOIIGLMLB()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC30);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E20);
 		}
-		static ::System::String** StaticGet_LJOIHLDNOFO()
+		static ::System::String** StaticGet_BHCKKCKOFBA()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC38);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E28);
 		}
-		static ::System::String** StaticGet_LBNKBKBBOKL()
+		static ::System::String** StaticGet_NIHOFIBMCEM()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC40);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E30);
 		}
-		static ::System::String** StaticGet_KEONLLIHFEB()
+		static ::System::String** StaticGet_GNCHACDHKIC()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC48);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E38);
 		}
-		static ::System::String** StaticGet_BLEHCBGGKNE()
+		static ::System::String** StaticGet_CLPDBHMBGBF()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC50);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E40);
 		}
-		static ::System::String** StaticGet_GOHOMCFNPNB()
+		static ::System::String** StaticGet_COMPHENGIHD()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC58);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E48);
 		}
-		static ::System::String** StaticGet_ACJBJLGAGAO()
+		static ::System::String** StaticGet_POAOMLLNIIK()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC60);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E50);
 		}
-		static ::System::String** StaticGet_PHKHPGEGLDA()
+		static ::System::String** StaticGet_AGAIKMAPJKN()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC68);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E58);
 		}
-		static ::System::String** StaticGet_AFHLDIAJINL()
+		static ::System::String** StaticGet_IOGFCNJLLFM()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC70);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E60);
 		}
-		static ::System::String** StaticGet_KHENAHOFKJM()
+		static ::System::String** StaticGet_IPPEGADNIBH()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC78);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E68);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_BJFDHMAPNOJ()
+		static ::System::String** StaticGet_NJIICCAOKNH()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC80);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E70);
 		}
-		static ::System::String** StaticGet_MBEOECAHCHA()
+		static ::System::String** StaticGet_FJGJFKFGJMH()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC88);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E78);
 		}
-		static ::System::String** StaticGet_AKFPBCEKLAM()
+		static ::System::String** StaticGet_OFCABGLAKHL()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC90);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E80);
 		}
-		static ::System::String** StaticGet_KAMCCFGMIJB()
+		static ::System::String** StaticGet_HHLMOKDBCFK()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FC98);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E88);
 		}
-		static ::System::String** StaticGet_NNONBMFJDPK()
+		static ::System::String** StaticGet_BJJODBHNMOL()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCA0);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E90);
 		}
-		static ::System::String** StaticGet_FDGINHGKAAO()
+		static ::System::String** StaticGet_EBFJNILADDP()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCA8);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32E98);
 		}
-		static ::System::String** StaticGet_NJDAHPODIPM()
+		static ::System::String** StaticGet_BLNEKKNBGBP()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCB0);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32EA0);
 		}
-		static ::System::String** StaticGet_KCMCECAECKC()
+		static ::System::String** StaticGet_BKFNNPIHPJD()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCB8);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32EA8);
 		}
-		static ::System::String** StaticGet_DGADBJOJFEL()
+		static ::System::String** StaticGet_JONNBKJEDCN()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCC0);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32EB0);
 		}
-		static ::System::String** StaticGet_OJMFAHAEBKE()
+		static ::System::String** StaticGet_AODKKDEJCMB()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCC8);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32EB8);
 		}
-		static ::System::String** StaticGet_GLINDPEHOBJ()
+		static ::System::String** StaticGet_NPBKIFFDDFJ()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCD0);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32EC0);
 		}
-		static ::System::String** StaticGet_NBIKECHEOPI()
+		static ::System::String** StaticGet_AMKCGGOJIKM()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCD8);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32EC8);
 		}
-		static ::System::String** StaticGet_EHEEDKEEIKK()
+		static ::System::String** StaticGet_OCJDBPMEPDM()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCE0);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32ED0);
 		}
-		static ::System::String** StaticGet_DEPCLBHGAAD()
+		static ::System::String** StaticGet_HJEEEMCMAHO()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCE8);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32ED8);
 		}
-		static ::System::String** StaticGet_DHDNPLKGEKA()
+		static ::System::String** StaticGet_FINCPIPPHHE()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCF0);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32EE0);
 		}
-		static ::System::String** StaticGet_EHMKHLAEBME()
+		static ::System::String** StaticGet_DALNNJFDIJO()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FCF8);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32EE8);
 		}
-		static ::System::String** StaticGet_ALGJJKJNLBN()
+		static ::System::String** StaticGet_KOAALNIMOKE()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD00);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32EF0);
 		}
-		static ::System::String** StaticGet_IBHCNAEPPNO()
+		static ::System::String** StaticGet_MKENHOKPANK()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD08);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32EF8);
 		}
-		static ::System::String** StaticGet_KKPDIGKBNEG()
+		static ::System::String** StaticGet_HEGMCCIGDGA()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD10);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F00);
 		}
-		static ::System::String** StaticGet_HEMGDDKDNOI()
+		static ::System::String** StaticGet_KFPLHBBCEGB()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD18);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F08);
 		}
-		static ::System::String** StaticGet_DFIOBOEAKCC()
+		static ::System::String** StaticGet_FKHLPHDCHKJ()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD20);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F10);
 		}
-		static ::System::String** StaticGet_MHKOEHBLANJ()
+		static ::System::String** StaticGet_ONBIKODEHPC()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD28);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F18);
 		}
-		static ::System::String** StaticGet_AFKGKHHDANL()
+		static ::System::String** StaticGet_LJLPENNBIFD()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD30);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F20);
 		}
-		static ::System::String** StaticGet_BEKCEFMIHGD()
+		static ::System::String** StaticGet_KKNBHDFJLBL()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD38);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F28);
 		}
-		static ::System::String** StaticGet_CONNFBMIEND()
+		static ::System::String** StaticGet_OPDOAEGIDOI()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD40);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F30);
 		}
-		static ::System::String** StaticGet_NADNFAFHIBM()
+		static ::System::String** StaticGet_BMAKAOOFBPJ()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD48);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F38);
 		}
-		static ::System::String** StaticGet_PIKIFGIMMJD()
+		static ::System::String** StaticGet_JDAOAHGMIAN()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD50);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F40);
 		}
-		static ::System::String** StaticGet_HBHEBHEJKAO()
+		static ::System::String** StaticGet_HNNOCBLAAIB()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD58);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F48);
 		}
-		static ::System::String** StaticGet_EIFCCHFEGPK()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>** StaticGet_LJHFHNKIEEI()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD60);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F50);
 		}
-		static ::System::String** StaticGet_MJBDAFLOMEC()
+		static ::System::String** StaticGet_GCEPEMLKIGA()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD68);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F58);
 		}
-		static ::System::String** StaticGet_CAEBEDMMCKN()
+		static ::System::String** StaticGet_EOLKBBGJGKN()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD70);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F60);
 		}
-		static ::System::String** StaticGet_HMGMIKDOJDM()
+		static ::System::String** StaticGet_NHAGKEEJEHG()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD78);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F68);
 		}
-		static ::System::String** StaticGet_MNAANMADLOC()
+		static ::System::String** StaticGet_EHCGCMKNFOL()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD80);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F70);
 		}
-		static ::System::String** StaticGet_BMNAOGFDFHI()
+		static ::System::String** StaticGet_KCLKJLAKIMM()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD88);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F78);
 		}
-		static ::System::String** StaticGet_GPCOIMIHODM()
+		static ::System::String** StaticGet_DAFJIHPHEFM()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x2FD90);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0x32F80);
 		}
-		static ::System::Int32* StaticGet_MJNIGDMFMMI()
+		static ::System::Int32* StaticGet_LOBFGDKLCIG()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA3F0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAE90);
 		}
-		static ::System::Int32* StaticGet_IDMMNCAPBIJ()
+		static ::System::Int32* StaticGet_JIAFJMJAAPL()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA3F4);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAE94);
 		}
-		static ::System::Int32* StaticGet_LFLMGJNCAKM()
+		static ::System::Int32* StaticGet_GKPDLNAECAM()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA3F8);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAE98);
 		}
-		static ::System::Int32* StaticGet_AGKBIKNDKBP()
+		static ::System::Int32* StaticGet_BJLMNHNOFNM()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA3FC);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAE9C);
 		}
-		static ::System::Int32* StaticGet_MFPIIJGAKML()
+		static ::System::Int32* StaticGet_KBEHFGDOMAB()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA400);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEA0);
 		}
-		static ::System::Int32* StaticGet_AFAMBLDGMIL()
+		static ::System::Int32* StaticGet_GJLFPBKHALK()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA404);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEA4);
 		}
-		static ::System::Int32* StaticGet_GLAENKPDAMJ()
+		static ::System::Int32* StaticGet_GPHBCDOFOKH()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA408);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEA8);
 		}
-		static ::System::Int32* StaticGet_FOFKFILBHNI()
+		static ::System::Int32* StaticGet_OPNDLFEDNNF()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA40C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEAC);
 		}
-		static ::System::Int32* StaticGet_EJODLPFCAIG()
+		static ::System::Int32* StaticGet_EIGGEAIHACA()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA410);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEB0);
 		}
-		static ::System::Int32* StaticGet_PHDDKDPFJOB()
+		static ::System::Int32* StaticGet_GOOMHPMDOJH()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA414);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEB4);
 		}
-		static ::System::Int32* StaticGet_PEJKAGDLBBM()
+		static ::System::Int32* StaticGet_MOBNCMHECFA()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA418);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEB8);
 		}
-		static ::System::Int32* StaticGet_NKFHCJJHFPE()
+		static ::System::Int32* StaticGet_NLDAEPBJKLD()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA41C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEBC);
 		}
-		static ::System::Int32* StaticGet_KDIDOGEHKGK()
+		static ::System::Int32* StaticGet_GAIDKPCPMDN()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA420);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEC0);
 		}
-		static ::System::Int32* StaticGet_OADIMIAEOBA()
+		static ::System::Int32* StaticGet_DLCCCMCKKLN()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA424);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEC4);
 		}
-		static ::System::Int32* StaticGet_PIMFJNOKMMG()
+		static ::System::Int32* StaticGet_BIHPFJLPEPF()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA428);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEC8);
 		}
-		static ::System::Int32* StaticGet_KAFNEKGNGOA()
+		static ::System::Int32* StaticGet_ABMGKFMPOLJ()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA42C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAECC);
 		}
-		static ::System::Int32* StaticGet_CGDDFKMHDHJ()
+		static ::System::Int32* StaticGet_AKFBJBBOPKI()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA430);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAED0);
 		}
-		static ::System::Int32* StaticGet_CAPAIMMFMGD()
+		static ::System::Int32* StaticGet_NIIIMNEGDKI()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA434);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAED4);
 		}
-		static ::System::Int32* StaticGet_KFBDBPJINOH()
+		static ::System::Int32* StaticGet_OFMCDLLEJFO()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA438);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAED8);
 		}
-		static ::System::Int32* StaticGet_FKKMJGHMJEC()
+		static ::System::Int32* StaticGet_PHBLFFBBFOB()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA43C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEDC);
 		}
-		static ::System::Int32* StaticGet_EPMAGFBCDAI()
+		static ::System::Int32* StaticGet_EEHPONIHJMA()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA440);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEE0);
 		}
-		static ::System::Int32* StaticGet_DPNLKKAJGGD()
+		static ::System::Int32* StaticGet_JLDHMCJOJMH()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA444);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEE4);
 		}
-		static ::System::Int32* StaticGet_BCEIKLBKNGK()
+		static ::System::Int32* StaticGet_AKHAANOBOEG()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA448);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEE8);
 		}
-		static ::System::Int32* StaticGet_GEAFHBJMFOK()
+		static ::System::Int32* StaticGet_PNIJBDGGFGA()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA44C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEEC);
 		}
-		static ::System::Int32* StaticGet_ICMPIBGJAIB()
+		static ::System::Int32* StaticGet_DBCDFJAOODI()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA450);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEF0);
 		}
-		static ::System::Int32* StaticGet_FNNBLDMGDFB()
+		static ::System::Boolean* StaticGet_NJAGFECPJIA()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA454);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEF4);
 		}
-		static ::System::Int32* StaticGet_GOLJEKBMPAN()
+		static ::System::Int32* StaticGet_LJOFFBJLIAI()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA458);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEF8);
 		}
-		static ::System::Int32* StaticGet_PIALNGMOAGC()
+		static ::System::Int32* StaticGet_KJMELOADHFP()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA45C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAEFC);
 		}
-		static ::System::Int32* StaticGet_GMFLPMADALG()
+		static ::System::Int32* StaticGet_PCNLAHNLCGE()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA460);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAF00);
 		}
-		static ::System::Int32* StaticGet_KNCFDIHAFFN()
+		static ::System::Int32* StaticGet_BPPEOIMEACJ()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA464);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAF04);
 		}
-		static ::System::Int32* StaticGet_JOGHLFDBMJN()
+		static ::System::Int32* StaticGet_IJGIGDPMMBI()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA468);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAF08);
 		}
-		static ::System::Int32* StaticGet_BCHLNGNJNFG()
+		static ::System::Int32* StaticGet_PEKIDPALNIP()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA46C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAF0C);
 		}
-		static ::System::Int32* StaticGet_HDKPCFHPOAC()
+		static ::System::Int32* StaticGet_IEJKOFDIJNF()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA470);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAF10);
 		}
-		static ::System::Boolean* StaticGet_OPBKOMFFJJJ()
+		static ::System::Int32* StaticGet_GMALEADEADI()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xA474);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LayerMaskStatic_TypeDefinitionIndex)->GetStaticField(0xAF14);
 		}
 
 		::System::Void _ctor()
@@ -375,19 +375,19 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_LAYERMASKSTATIC_INITLAYERMASKSTATIC_OFFSET))();
 		}
 
-		static ::System::Void HEKKAMGFPCP()
+		static ::System::Int32 JPJJBJCLDMA(::System::Int32 IDHKCLCPPFK)
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_LAYERMASKSTATIC_HEKKAMGFPCP_OFFSET))();
+			return ((::System::Int32(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_LAYERMASKSTATIC_JPJJBJCLDMA_OFFSET))(IDHKCLCPPFK);
 		}
 
-		static ::System::Void PMCFANKHIIP()
+		static ::System::Void PCGMEPANPMG()
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_LAYERMASKSTATIC_PMCFANKHIIP_OFFSET))();
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_LAYERMASKSTATIC_PCGMEPANPMG_OFFSET))();
 		}
 
-		static ::System::Int32 EEHOAOGOHFI(::System::Int32 KMOHKCADPNA)
+		static ::System::Void PICHJBNMEMI()
 		{
-			return ((::System::Int32(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_LAYERMASKSTATIC_EEHOAOGOHFI_OFFSET))(KMOHKCADPNA);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_LAYERMASKSTATIC_PICHJBNMEMI_OFFSET))();
 		}
 	};
 }

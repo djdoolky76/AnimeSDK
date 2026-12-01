@@ -4,7 +4,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ComponentListExtensions_TypeDefinitionIndex = 79923;
+	inline static constexpr unsigned int ComponentListExtensions_TypeDefinitionIndex = 94661;
 
 	class ComponentListExtensions : public ::System::Object
 	{

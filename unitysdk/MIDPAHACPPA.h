@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/MEPCLABEJOI.h"
+
+class CKBHOPLOFDN;
+class KKFNMICDABM;
+class NDDNCJCKAIP;
+namespace System { class String; }
+
+#define MIDPAHACPPA_ACBKPNKFNFP_OFFSET UNITYSDK_OFFSET(0x14F5A160)
+#define MIDPAHACPPA_CLGJDFILACJ_OFFSET UNITYSDK_OFFSET(0x14F59E50)
+#define MIDPAHACPPA_FGJPPLDCEFE_OFFSET UNITYSDK_OFFSET(0x14F59F90)
+#define MIDPAHACPPA__CTOR_OFFSET UNITYSDK_OFFSET(0x14F59DF0)
+
+inline static constexpr unsigned int MIDPAHACPPA_TypeDefinitionIndex = 87079;
+
+class MIDPAHACPPA : public ::System::Object
+{
+public:
+	::CKBHOPLOFDN* CKBOMHMGDEE; // 0x10
+
+	::System::Void _ctor(::NDDNCJCKAIP* KLFOMICBCJC)
+	{
+		return ((::System::Void(*)(::PVOID, ::NDDNCJCKAIP*))((::PBYTE)hIl2Cpp + MIDPAHACPPA__CTOR_OFFSET))(this, KLFOMICBCJC);
+	}
+
+	::MEPCLABEJOI CLGJDFILACJ(::KKFNMICDABM* JFAIBMOINAE)
+	{
+		return ((::MEPCLABEJOI(*)(::PVOID, ::KKFNMICDABM*))((::PBYTE)hIl2Cpp + MIDPAHACPPA_CLGJDFILACJ_OFFSET))(this, JFAIBMOINAE);
+	}
+
+	::MEPCLABEJOI FGJPPLDCEFE(::System::String* AJCHMCJNAIO)
+	{
+		return ((::MEPCLABEJOI(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIDPAHACPPA_FGJPPLDCEFE_OFFSET))(this, AJCHMCJNAIO);
+	}
+
+	::KKFNMICDABM* ACBKPNKFNFP(::System::String* AJCHMCJNAIO)
+	{
+		return ((::KKFNMICDABM*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIDPAHACPPA_ACBKPNKFNFP_OFFSET))(this, AJCHMCJNAIO);
+	}
+};

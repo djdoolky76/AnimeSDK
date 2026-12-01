@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/System/Nullable_1.h"
 
-#define MOLEMOLE_UIWORKBENCHTRUSTDEGREEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13B2FC30)
+#define MOLEMOLE_UIWORKBENCHTRUSTDEGREEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x172EC870)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWorkBenchTrustDegreePageController_Context_TypeDefinitionIndex = 42267;
+	inline static constexpr unsigned int UIWorkBenchTrustDegreePageController_Context_TypeDefinitionIndex = 49938;
 
 	class UIWorkBenchTrustDegreePageController_Context : public ::MoleMole::UIControllerContextBase
 	{

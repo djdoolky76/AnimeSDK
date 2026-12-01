@@ -3,12 +3,12 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int DistanceDistortionBlendMode_TypeDefinitionIndex = 26433;
+	inline static constexpr unsigned int DistanceDistortionBlendMode_TypeDefinitionIndex = 28082;
 
 	enum class DistanceDistortionBlendMode : ::System::Int32
 	{
-		Add = 1,
-		Multiply = 2,
 		Blend = 0,
+		Multiply = 2,
+		Add = 1,
 	};
 }

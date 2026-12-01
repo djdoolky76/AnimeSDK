@@ -4,18 +4,18 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_UIAVATARSETTINGDEFAULT__CTOR_OFFSET UNITYSDK_OFFSET(0x19BB0C00)
+#define MOLEMOLE_UIAVATARSETTINGDEFAULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA208A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAvatarSettingDefault_TypeDefinitionIndex = 66127;
+	inline static constexpr unsigned int UIAvatarSettingDefault_TypeDefinitionIndex = 50587;
 
 	class UIAvatarSettingDefault : public ::System::Object
 	{
 	public:
-		::UnityEngine::Vector2 UIAvatarPosOffset; // 0x10
-		::UnityEngine::Vector3 AvatarRot; // 0x18
-		::UnityEngine::Vector3 AvatarPos; // 0x24
+		::UnityEngine::Vector3 AvatarPos; // 0x10
+		::UnityEngine::Vector3 AvatarRot; // 0x1C
+		::UnityEngine::Vector2 UIAvatarPosOffset; // 0x28
 
 		::System::Void _ctor()
 		{

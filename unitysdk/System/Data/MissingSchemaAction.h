@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int MissingSchemaAction_TypeDefinitionIndex = 37319;
+	inline static constexpr unsigned int MissingSchemaAction_TypeDefinitionIndex = 38237;
 
 	enum class MissingSchemaAction : ::System::Int32
 	{

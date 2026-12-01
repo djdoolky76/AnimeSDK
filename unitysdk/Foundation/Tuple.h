@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Tuple_TypeDefinitionIndex = 7898;
+	inline static constexpr unsigned int Tuple_TypeDefinitionIndex = 7876;
 
 	class Tuple : public ::System::Object
 	{

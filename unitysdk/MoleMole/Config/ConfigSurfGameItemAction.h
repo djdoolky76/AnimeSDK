@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MBDIFFENBJO;
+class JADAJOCMMJB;
 
-#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMACTION_EXECUTE_1_OFFSET UNITYSDK_OFFSET(0x1653F470)
-#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1653F4D0)
+#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMACTION_EXECUTE_1_OFFSET UNITYSDK_OFFSET(0x1AB1D7B0)
+#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB1D810)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSurfGameItemAction_TypeDefinitionIndex = 40755;
+	inline static constexpr unsigned int ConfigSurfGameItemAction_TypeDefinitionIndex = 69282;
 
 	class ConfigSurfGameItemAction : public ::System::Object
 	{
@@ -19,9 +19,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMACTION__CTOR_OFFSET))(this);
 		}
 
-		::System::Void Execute_1(::MBDIFFENBJO* source)
+		::System::Void Execute_1(::JADAJOCMMJB* source)
 		{
-			return ((::System::Void(*)(::PVOID, ::MBDIFFENBJO*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMACTION_EXECUTE_1_OFFSET))(this, source);
+			return ((::System::Void(*)(::PVOID, ::JADAJOCMMJB*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMACTION_EXECUTE_1_OFFSET))(this, source);
 		}
 	};
 }

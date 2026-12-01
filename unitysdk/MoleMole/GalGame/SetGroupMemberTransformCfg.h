@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_SETGROUPMEMBERTRANSFORMCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8F7BB0)
+#define MOLEMOLE_GALGAME_SETGROUPMEMBERTRANSFORMCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B932B70)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int SetGroupMemberTransformCfg_TypeDefinitionIndex = 72669;
+	inline static constexpr unsigned int SetGroupMemberTransformCfg_TypeDefinitionIndex = 79759;
 
 	class SetGroupMemberTransformCfg : public ::System::Object
 	{

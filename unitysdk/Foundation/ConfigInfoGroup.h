@@ -6,11 +6,11 @@ namespace Foundation { class ConfigInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FOUNDATION_CONFIGINFOGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3DBD20)
+#define FOUNDATION_CONFIGINFOGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x20F3BF70)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ConfigInfoGroup_TypeDefinitionIndex = 8028;
+	inline static constexpr unsigned int ConfigInfoGroup_TypeDefinitionIndex = 8605;
 
 	class ConfigInfoGroup : public ::System::Object
 	{

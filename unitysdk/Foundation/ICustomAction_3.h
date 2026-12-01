@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ICustomAction_3_TypeDefinitionIndex = 8092;
+	inline static constexpr unsigned int ICustomAction_3_TypeDefinitionIndex = 8606;
 
 	template <typename T1, typename T2, typename T3>
 	class ICustomAction_3

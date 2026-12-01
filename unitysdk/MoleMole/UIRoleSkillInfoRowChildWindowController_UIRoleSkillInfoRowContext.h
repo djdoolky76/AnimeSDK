@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIROLESKILLINFOROWCHILDWINDOWCONTROLLER_UIROLESKILLINFOROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x179AD900)
+#define MOLEMOLE_UIROLESKILLINFOROWCHILDWINDOWCONTROLLER_UIROLESKILLINFOROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x172AFDC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleSkillInfoRowChildWindowController_UIRoleSkillInfoRowContext_TypeDefinitionIndex = 72170;
+	inline static constexpr unsigned int UIRoleSkillInfoRowChildWindowController_UIRoleSkillInfoRowContext_TypeDefinitionIndex = 43242;
 
 	class UIRoleSkillInfoRowChildWindowController_UIRoleSkillInfoRowContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -3,7 +3,7 @@
 
 namespace DG::Tweening::Core::Enums
 {
-	inline static constexpr unsigned int UpdateMode_TypeDefinitionIndex = 28043;
+	inline static constexpr unsigned int UpdateMode_TypeDefinitionIndex = 28939;
 
 	enum class UpdateMode : ::System::Int32
 	{

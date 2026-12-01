@@ -5,119 +5,119 @@
 
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_ADDLOOKATACTIVE_OFFSET UNITYSDK_OFFSET(0xE0BE6B0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_BEGINDRAIN_OFFSET UNITYSDK_OFFSET(0xE0BEC10)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_CLEARMANAGEDSTATE_OFFSET UNITYSDK_OFFSET(0xE0BD850)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_COPYLOOKATACTIVE_OFFSET UNITYSDK_OFFSET(0xE0BEAB0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_DISCARDPENDING_OFFSET UNITYSDK_OFFSET(0xE0BFA90)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE0BD550)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_DRAINANDCOUNT_OFFSET UNITYSDK_OFFSET(0xE0C0550)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_ENQUEUEANIMATION_OFFSET UNITYSDK_OFFSET(0xE0BE210)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_ENQUEUELOD_OFFSET UNITYSDK_OFFSET(0xE0BE360)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_ENQUEUELOOKATONESHOT_OFFSET UNITYSDK_OFFSET(0xE0BE800)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_ENQUEUETRANSFORMRELATED_OFFSET UNITYSDK_OFFSET(0xE0BE0C0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_HASPENDINGNATIVEWRITER_OFFSET UNITYSDK_OFFSET(0xE0BCC60)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_ISCREATED_OFFSET UNITYSDK_OFFSET(0xE0BCBA0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTANIMATIONRAWCOUNT_OFFSET UNITYSDK_OFFSET(0xE0BCEA0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTANIMATIONUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0xE0BCF60)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTLODRAWCOUNT_OFFSET UNITYSDK_OFFSET(0xE0BD020)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTLODUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0xE0BD0E0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTLOOKATRAWCOUNT_OFFSET UNITYSDK_OFFSET(0xE0BD1A0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTLOOKATUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0xE0BD260)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTTRANSFORMRAWCOUNT_OFFSET UNITYSDK_OFFSET(0xE0BCD20)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTTRANSFORMUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0xE0BCDE0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xE0BD320)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_MARKNATIVEWRITERSCHEDULED_OFFSET UNITYSDK_OFFSET(0xE0BDFF0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_MERGEANDCLEAR_OFFSET UNITYSDK_OFFSET(0xE0BF950)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_REMOVEENTITY_OFFSET UNITYSDK_OFFSET(0xE0BE950)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SETLOOKATTARGET_OFFSET UNITYSDK_OFFSET(0xE0BE4B0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_HASPENDINGNATIVEWRITER_OFFSET UNITYSDK_OFFSET(0xE0BCCC0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_ISCREATED_OFFSET UNITYSDK_OFFSET(0xE0BCC00)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTANIMATIONRAWCOUNT_OFFSET UNITYSDK_OFFSET(0xE0BCF00)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTANIMATIONUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0xE0BCFC0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTLODRAWCOUNT_OFFSET UNITYSDK_OFFSET(0xE0BD080)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTLODUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0xE0BD140)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTLOOKATRAWCOUNT_OFFSET UNITYSDK_OFFSET(0xE0BD200)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTLOOKATUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0xE0BD2C0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTTRANSFORMRAWCOUNT_OFFSET UNITYSDK_OFFSET(0xE0BCD80)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTTRANSFORMUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0xE0BCE40)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_TRYGETPARALLELWRITERS_OFFSET UNITYSDK_OFFSET(0xE0BDE80)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER__CCTOR_OFFSET UNITYSDK_OFFSET(0xE0C05D0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_ADDLOOKATACTIVE_OFFSET UNITYSDK_OFFSET(0x12A3AAB0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_BEGINDRAIN_OFFSET UNITYSDK_OFFSET(0x12A3B010)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_CLEARMANAGEDSTATE_OFFSET UNITYSDK_OFFSET(0x12A39C50)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_COPYLOOKATACTIVE_OFFSET UNITYSDK_OFFSET(0x12A3AEB0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_DISCARDPENDING_OFFSET UNITYSDK_OFFSET(0x12A3BE90)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x12A39950)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_DRAINANDCOUNT_OFFSET UNITYSDK_OFFSET(0x12A3C950)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_ENQUEUEANIMATION_OFFSET UNITYSDK_OFFSET(0x12A3A610)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_ENQUEUELOD_OFFSET UNITYSDK_OFFSET(0x12A3A760)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_ENQUEUELOOKATONESHOT_OFFSET UNITYSDK_OFFSET(0x12A3AC00)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_ENQUEUETRANSFORMRELATED_OFFSET UNITYSDK_OFFSET(0x12A3A4C0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_HASPENDINGNATIVEWRITER_OFFSET UNITYSDK_OFFSET(0x12A39060)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_ISCREATED_OFFSET UNITYSDK_OFFSET(0x12A38FA0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTANIMATIONRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x12A392A0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTANIMATIONUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0x12A39360)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTLODRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x12A39420)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTLODUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0x12A394E0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTLOOKATRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x12A395A0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTLOOKATUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0x12A39660)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTTRANSFORMRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x12A39120)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_GET_LASTTRANSFORMUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0x12A391E0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x12A39720)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_MARKNATIVEWRITERSCHEDULED_OFFSET UNITYSDK_OFFSET(0x12A3A3F0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_MERGEANDCLEAR_OFFSET UNITYSDK_OFFSET(0x12A3BD50)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_REMOVEENTITY_OFFSET UNITYSDK_OFFSET(0x12A3AD50)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SETLOOKATTARGET_OFFSET UNITYSDK_OFFSET(0x12A3A8B0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_HASPENDINGNATIVEWRITER_OFFSET UNITYSDK_OFFSET(0x12A390C0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_ISCREATED_OFFSET UNITYSDK_OFFSET(0x12A39000)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTANIMATIONRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x12A39300)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTANIMATIONUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0x12A393C0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTLODRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x12A39480)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTLODUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0x12A39540)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTLOOKATRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x12A39600)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTLOOKATUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0x12A396C0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTTRANSFORMRAWCOUNT_OFFSET UNITYSDK_OFFSET(0x12A39180)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_SET_LASTTRANSFORMUNIQUECOUNT_OFFSET UNITYSDK_OFFSET(0x12A39240)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER_TRYGETPARALLELWRITERS_OFFSET UNITYSDK_OFFSET(0x12A3A280)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTDIRTYTRACKER__CCTOR_OFFSET UNITYSDK_OFFSET(0x12A3C9D0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int AnimationCollectDirtyTracker_TypeDefinitionIndex = 73021;
+	inline static constexpr unsigned int AnimationCollectDirtyTracker_TypeDefinitionIndex = 88851;
 
 	class AnimationCollectDirtyTracker : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_LookAtOneShot()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x47AA0);
-		}
 		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_LookAtActive()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x47AA8);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_TransformMain()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x47AB0);
-		}
-		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_Lod()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x47AB8);
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x50200);
 		}
 		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_AnimationMain()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x47AC0);
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x50208);
 		}
-		static ::System::Int32* StaticGet__LastAnimationRawCount_k__BackingField()
+		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_TransformMain()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x10840);
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x50210);
 		}
-		static ::System::Int32* StaticGet__LastLookAtUniqueCount_k__BackingField()
+		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_LookAtOneShot()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x10844);
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x50218);
 		}
-		static ::System::Int32* StaticGet__LastLodRawCount_k__BackingField()
+		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_Lod()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x10848);
-		}
-		static ::System::Int32* StaticGet__LastLookAtRawCount_k__BackingField()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x1084C);
-		}
-		static ::System::Int32* StaticGet__LastTransformRawCount_k__BackingField()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x10850);
-		}
-		static ::Unity::Collections::NativeQueue_1<::System::UInt32>* StaticGet__animationQueue()
-		{
-			return (::Unity::Collections::NativeQueue_1<::System::UInt32>*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x10858);
-		}
-		static ::Unity::Collections::NativeQueue_1<::System::UInt32>* StaticGet__transformQueue()
-		{
-			return (::Unity::Collections::NativeQueue_1<::System::UInt32>*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x10870);
-		}
-		static ::System::Boolean* StaticGet__IsCreated_k__BackingField()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x10888);
-		}
-		static ::System::Boolean* StaticGet__HasPendingNativeWriter_k__BackingField()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x10889);
-		}
-		static ::System::Int32* StaticGet__LastLodUniqueCount_k__BackingField()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x1088C);
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x50220);
 		}
 		static ::System::Int32* StaticGet__LastAnimationUniqueCount_k__BackingField()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x10890);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x13910);
+		}
+		static ::System::Int32* StaticGet__LastLodRawCount_k__BackingField()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x13914);
+		}
+		static ::Unity::Collections::NativeQueue_1<::System::UInt32>* StaticGet__animationQueue()
+		{
+			return (::Unity::Collections::NativeQueue_1<::System::UInt32>*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x13918);
+		}
+		static ::System::Int32* StaticGet__LastAnimationRawCount_k__BackingField()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x13930);
 		}
 		static ::System::Int32* StaticGet__LastTransformUniqueCount_k__BackingField()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x10894);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x13934);
+		}
+		static ::System::Int32* StaticGet__LastLodUniqueCount_k__BackingField()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x13938);
+		}
+		static ::System::Boolean* StaticGet__IsCreated_k__BackingField()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x1393C);
+		}
+		static ::System::Boolean* StaticGet__HasPendingNativeWriter_k__BackingField()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x1393D);
+		}
+		static ::Unity::Collections::NativeQueue_1<::System::UInt32>* StaticGet__transformQueue()
+		{
+			return (::Unity::Collections::NativeQueue_1<::System::UInt32>*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x13940);
+		}
+		static ::System::Int32* StaticGet__LastLookAtRawCount_k__BackingField()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x13958);
+		}
+		static ::System::Int32* StaticGet__LastLookAtUniqueCount_k__BackingField()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x1395C);
+		}
+		static ::System::Int32* StaticGet__LastTransformRawCount_k__BackingField()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(AnimationCollectDirtyTracker_TypeDefinitionIndex)->GetStaticField(0x13960);
 		}
 
 		static ::System::Void _cctor()

@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int ComitDotCBuffer_TypeDefinitionIndex = 26183;
+	inline static constexpr unsigned int ComitDotCBuffer_TypeDefinitionIndex = 26985;
 
 	struct alignas(4) ComitDotCBuffer
 	{

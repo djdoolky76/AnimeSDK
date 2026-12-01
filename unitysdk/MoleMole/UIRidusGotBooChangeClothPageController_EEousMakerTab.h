@@ -3,14 +3,14 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRidusGotBooChangeClothPageController_EEousMakerTab_TypeDefinitionIndex = 63001;
+	inline static constexpr unsigned int UIRidusGotBooChangeClothPageController_EEousMakerTab_TypeDefinitionIndex = 48391;
 
 	enum class UIRidusGotBooChangeClothPageController_EEousMakerTab : ::System::Int32
 	{
-		PlayerAni = 1,
+		None = -1,
 		Max = 3,
+		PlayerAni = 1,
 		Clothing = 0,
 		PassiveSkill = 2,
-		None = -1,
 	};
 }

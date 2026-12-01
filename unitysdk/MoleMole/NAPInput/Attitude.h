@@ -5,15 +5,15 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_NAPINPUT_ATTITUDE_ANPBCLAFCJB_OFFSET UNITYSDK_OFFSET(0x10446350)
-#define MOLEMOLE_NAPINPUT_ATTITUDE_CGMNBICLFEI_OFFSET UNITYSDK_OFFSET(0x10445D90)
-#define MOLEMOLE_NAPINPUT_ATTITUDE_GDCDIIOAKLI_OFFSET UNITYSDK_OFFSET(0x104463E0)
-#define MOLEMOLE_NAPINPUT_ATTITUDE_GET_EMPTY_OFFSET UNITYSDK_OFFSET(0x10445D10)
-#define MOLEMOLE_NAPINPUT_ATTITUDE_NHNKBNCHMKP_OFFSET UNITYSDK_OFFSET(0x10445E20)
+#define MOLEMOLE_NAPINPUT_ATTITUDE_AAJFPGMKOPB_OFFSET UNITYSDK_OFFSET(0x11896CC0)
+#define MOLEMOLE_NAPINPUT_ATTITUDE_EELCKFIIJAK_OFFSET UNITYSDK_OFFSET(0x11897280)
+#define MOLEMOLE_NAPINPUT_ATTITUDE_GET_EMPTY_OFFSET UNITYSDK_OFFSET(0x11896C40)
+#define MOLEMOLE_NAPINPUT_ATTITUDE_MOHPJLPINGF_OFFSET UNITYSDK_OFFSET(0x11896D50)
+#define MOLEMOLE_NAPINPUT_ATTITUDE_OOEFFNHLOAH_OFFSET UNITYSDK_OFFSET(0x11897700)
 
 namespace MoleMole::NAPInput
 {
-	inline static constexpr unsigned int Attitude_TypeDefinitionIndex = 62601;
+	inline static constexpr unsigned int Attitude_TypeDefinitionIndex = 45000;
 
 	struct alignas(4) Attitude
 	{
@@ -28,30 +28,30 @@ namespace MoleMole::NAPInput
 		*/
 
 		/*
-		static ::MoleMole::NAPInput::Attitude CGMNBICLFEI(::MoleMole::NAPInput::Attitude& PADJNMGMGHO, ::MoleMole::NAPInput::Attitude& KDEHMPGOCEP, ::Foundation::SpaceType HMPAJDGFNLH)
+		static ::MoleMole::NAPInput::Attitude AAJFPGMKOPB(::MoleMole::NAPInput::Attitude& GPMPDIGCOMM, ::MoleMole::NAPInput::Attitude& KNIJMGMHKNA, ::Foundation::SpaceType OFJGFGLCCAF)
 		{
-			return ((::MoleMole::NAPInput::Attitude(*)(::MoleMole::NAPInput::Attitude&, ::MoleMole::NAPInput::Attitude&, ::Foundation::SpaceType))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPINPUT_ATTITUDE_CGMNBICLFEI_OFFSET))(PADJNMGMGHO, KDEHMPGOCEP, HMPAJDGFNLH);
+			return ((::MoleMole::NAPInput::Attitude(*)(::MoleMole::NAPInput::Attitude&, ::MoleMole::NAPInput::Attitude&, ::Foundation::SpaceType))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPINPUT_ATTITUDE_AAJFPGMKOPB_OFFSET))(GPMPDIGCOMM, KNIJMGMHKNA, OFJGFGLCCAF);
 		}
 		*/
 
 		/*
-		static ::MoleMole::NAPInput::Attitude NHNKBNCHMKP(::MoleMole::NAPInput::Attitude& KDEHMPGOCEP, ::MoleMole::NAPInput::Attitude& PADJNMGMGHO, ::Foundation::SpaceType HMPAJDGFNLH)
+		static ::MoleMole::NAPInput::Attitude EELCKFIIJAK(::MoleMole::NAPInput::Attitude& MHKJHPKDFBG, ::MoleMole::NAPInput::Attitude& DPIMBMCHBIO, ::Foundation::SpaceType OFJGFGLCCAF)
 		{
-			return ((::MoleMole::NAPInput::Attitude(*)(::MoleMole::NAPInput::Attitude&, ::MoleMole::NAPInput::Attitude&, ::Foundation::SpaceType))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPINPUT_ATTITUDE_NHNKBNCHMKP_OFFSET))(KDEHMPGOCEP, PADJNMGMGHO, HMPAJDGFNLH);
+			return ((::MoleMole::NAPInput::Attitude(*)(::MoleMole::NAPInput::Attitude&, ::MoleMole::NAPInput::Attitude&, ::Foundation::SpaceType))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPINPUT_ATTITUDE_EELCKFIIJAK_OFFSET))(MHKJHPKDFBG, DPIMBMCHBIO, OFJGFGLCCAF);
 		}
 		*/
 
 		/*
-		static ::MoleMole::NAPInput::Attitude ANPBCLAFCJB(::MoleMole::NAPInput::Attitude& EHPJNLMOPAL, ::MoleMole::NAPInput::Attitude& PAHDPPPMJIK, ::Foundation::SpaceType HMPAJDGFNLH)
+		static ::MoleMole::NAPInput::Attitude OOEFFNHLOAH(::MoleMole::NAPInput::Attitude& MHKJHPKDFBG, ::MoleMole::NAPInput::Attitude& DPIMBMCHBIO, ::Foundation::SpaceType OFJGFGLCCAF)
 		{
-			return ((::MoleMole::NAPInput::Attitude(*)(::MoleMole::NAPInput::Attitude&, ::MoleMole::NAPInput::Attitude&, ::Foundation::SpaceType))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPINPUT_ATTITUDE_ANPBCLAFCJB_OFFSET))(EHPJNLMOPAL, PAHDPPPMJIK, HMPAJDGFNLH);
+			return ((::MoleMole::NAPInput::Attitude(*)(::MoleMole::NAPInput::Attitude&, ::MoleMole::NAPInput::Attitude&, ::Foundation::SpaceType))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPINPUT_ATTITUDE_OOEFFNHLOAH_OFFSET))(MHKJHPKDFBG, DPIMBMCHBIO, OFJGFGLCCAF);
 		}
 		*/
 
 		/*
-		static ::MoleMole::NAPInput::Attitude GDCDIIOAKLI(::MoleMole::NAPInput::Attitude& EHPJNLMOPAL, ::MoleMole::NAPInput::Attitude& PAHDPPPMJIK, ::Foundation::SpaceType HMPAJDGFNLH)
+		static ::MoleMole::NAPInput::Attitude MOHPJLPINGF(::MoleMole::NAPInput::Attitude& KNIJMGMHKNA, ::MoleMole::NAPInput::Attitude& GPMPDIGCOMM, ::Foundation::SpaceType OFJGFGLCCAF)
 		{
-			return ((::MoleMole::NAPInput::Attitude(*)(::MoleMole::NAPInput::Attitude&, ::MoleMole::NAPInput::Attitude&, ::Foundation::SpaceType))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPINPUT_ATTITUDE_GDCDIIOAKLI_OFFSET))(EHPJNLMOPAL, PAHDPPPMJIK, HMPAJDGFNLH);
+			return ((::MoleMole::NAPInput::Attitude(*)(::MoleMole::NAPInput::Attitude&, ::MoleMole::NAPInput::Attitude&, ::Foundation::SpaceType))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPINPUT_ATTITUDE_MOHPJLPINGF_OFFSET))(KNIJMGMHKNA, GPMPDIGCOMM, OFJGFGLCCAF);
 		}
 		*/
 	};

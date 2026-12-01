@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityMonsterIgnisFatuusEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYMONSTERIGNISFATUUSEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x11E8E220)
+#define MOLEMOLE_CONFIG_CONFIGENTITYMONSTERIGNISFATUUSEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1365CC70)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityMonsterIgnisFatuusEffects_TypeDefinitionIndex = 72860;
+	inline static constexpr unsigned int ConfigEntityMonsterIgnisFatuusEffects_TypeDefinitionIndex = 63121;
 
 	class ConfigEntityMonsterIgnisFatuusEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

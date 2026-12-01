@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_EXITPERFORM_EXITPERFORMEVENT_GET_CUREVENTNAME_OFFSET UNITYSDK_OFFSET(0x14655150)
-#define MOLEMOLE_EXITPERFORM_EXITPERFORMEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x14655210)
+#define MOLEMOLE_EXITPERFORM_EXITPERFORMEVENT_GET_CUREVENTNAME_OFFSET UNITYSDK_OFFSET(0x1646CAE0)
+#define MOLEMOLE_EXITPERFORM_EXITPERFORMEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1646CBA0)
 
 namespace MoleMole::ExitPerform
 {
-	inline static constexpr unsigned int ExitPerformEvent_TypeDefinitionIndex = 92183;
+	inline static constexpr unsigned int ExitPerformEvent_TypeDefinitionIndex = 44314;
 
 	class ExitPerformEvent : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int MessageItemType_TypeDefinitionIndex = 12474;
+	inline static constexpr unsigned int MessageItemType_TypeDefinitionIndex = 14441;
 
 	enum class MessageItemType : ::System::Int32
 	{

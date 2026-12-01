@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/WeightedMode.h"
 
-#define MOLEMOLE_TIMELINE_SERIALIZEKEYFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0B46C0)
+#define MOLEMOLE_TIMELINE_SERIALIZEKEYFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1C502A70)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int SerializeKeyframe_TypeDefinitionIndex = 38587;
+	inline static constexpr unsigned int SerializeKeyframe_TypeDefinitionIndex = 96579;
 
 	class SerializeKeyframe : public ::System::Object
 	{

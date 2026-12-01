@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define SYSTEM_SECURITY_PRINCIPAL_WELLKNOWNACCOUNT_LOOKUPBYNAME_OFFSET UNITYSDK_OFFSET(0x1CC48140)
-#define SYSTEM_SECURITY_PRINCIPAL_WELLKNOWNACCOUNT_LOOKUPBYSDDLFORM_OFFSET UNITYSDK_OFFSET(0x1CC48280)
-#define SYSTEM_SECURITY_PRINCIPAL_WELLKNOWNACCOUNT_LOOKUPBYSID_OFFSET UNITYSDK_OFFSET(0x1CC48000)
-#define SYSTEM_SECURITY_PRINCIPAL_WELLKNOWNACCOUNT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CC483D0)
-#define SYSTEM_SECURITY_PRINCIPAL_WELLKNOWNACCOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC483C0)
+#define SYSTEM_SECURITY_PRINCIPAL_WELLKNOWNACCOUNT_LOOKUPBYNAME_OFFSET UNITYSDK_OFFSET(0x1E3A6AA0)
+#define SYSTEM_SECURITY_PRINCIPAL_WELLKNOWNACCOUNT_LOOKUPBYSDDLFORM_OFFSET UNITYSDK_OFFSET(0x1E3A6BE0)
+#define SYSTEM_SECURITY_PRINCIPAL_WELLKNOWNACCOUNT_LOOKUPBYSID_OFFSET UNITYSDK_OFFSET(0x1E3A6960)
+#define SYSTEM_SECURITY_PRINCIPAL_WELLKNOWNACCOUNT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3A6D30)
+#define SYSTEM_SECURITY_PRINCIPAL_WELLKNOWNACCOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3A6D20)
 
 namespace System::Security::Principal
 {
@@ -23,12 +23,11 @@ namespace System::Security::Principal
 			return (::Il2CppArray<::System::Security::Principal::WellKnownAccount*>**)Il2CppClass::FromTypeDefinitionIndex(WellKnownAccount_TypeDefinitionIndex)->GetStaticField(0x1570);
 		}
 		::System::String* _SddlForm_k__BackingField; // 0x10
-		::System::String* _Name_k__BackingField; // 0x18
-		::System::String* _Sid_k__BackingField; // 0x20
-		::System::String* _Rid_k__BackingField; // 0x28
-		::System::Boolean _IsAbsolute_k__BackingField; // 0x30
-		::System::Byte _padding0[0x3];
-		::System::Security::Principal::WellKnownSidType _WellKnownValue_k__BackingField; // 0x34
+		::System::String* _Rid_k__BackingField; // 0x18
+		::System::String* _Name_k__BackingField; // 0x20
+		::System::String* _Sid_k__BackingField; // 0x28
+		::System::Security::Principal::WellKnownSidType _WellKnownValue_k__BackingField; // 0x30
+		::System::Boolean _IsAbsolute_k__BackingField; // 0x34
 
 		::System::Void _ctor()
 		{

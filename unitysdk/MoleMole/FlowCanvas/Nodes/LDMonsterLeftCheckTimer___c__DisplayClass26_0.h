@@ -5,18 +5,18 @@
 
 namespace MoleMole::FlowCanvas::Nodes { class LDMonsterLeftCheckTimer; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDMONSTERLEFTCHECKTIMER___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x10D134F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDMONSTERLEFTCHECKTIMER___C__DISPLAYCLASS26_0__INTERNALCOROUTINE_B__0_OFFSET UNITYSDK_OFFSET(0x10D13500)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDMONSTERLEFTCHECKTIMER___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12A8C160)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDMONSTERLEFTCHECKTIMER___C__DISPLAYCLASS26_0__INTERNALCOROUTINE_B__0_OFFSET UNITYSDK_OFFSET(0x12A8C170)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDMonsterLeftCheckTimer___c__DisplayClass26_0_TypeDefinitionIndex = 86630;
+	inline static constexpr unsigned int LDMonsterLeftCheckTimer___c__DisplayClass26_0_TypeDefinitionIndex = 87363;
 
 	class LDMonsterLeftCheckTimer___c__DisplayClass26_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::FlowCanvas::Nodes::LDMonsterLeftCheckTimer* __4__this; // 0x10
-		::FlowCanvas::Flow f; // 0x18
+		::FlowCanvas::Flow f; // 0x10
+		::MoleMole::FlowCanvas::Nodes::LDMonsterLeftCheckTimer* __4__this; // 0x38
 
 		::System::Void _ctor()
 		{

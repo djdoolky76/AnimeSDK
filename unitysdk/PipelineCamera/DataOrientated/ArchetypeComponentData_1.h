@@ -8,7 +8,7 @@ namespace System { class Object; }
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int ArchetypeComponentData_1_TypeDefinitionIndex = 36400;
+	inline static constexpr unsigned int ArchetypeComponentData_1_TypeDefinitionIndex = 37318;
 
 	template <typename T>
 	struct alignas(8) ArchetypeComponentData_1

@@ -3,12 +3,12 @@
 
 namespace System::Collections { class IList; }
 
-#define FLOWCANVAS_NODES_CLEARLIST_INVOKE_OFFSET UNITYSDK_OFFSET(0x1DE96FA0)
-#define FLOWCANVAS_NODES_CLEARLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE97070)
+#define FLOWCANVAS_NODES_CLEARLIST_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F4E44A0)
+#define FLOWCANVAS_NODES_CLEARLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E4570)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ClearList_TypeDefinitionIndex = 30686;
+	inline static constexpr unsigned int ClearList_TypeDefinitionIndex = 30232;
 
 	class ClearList
 	{

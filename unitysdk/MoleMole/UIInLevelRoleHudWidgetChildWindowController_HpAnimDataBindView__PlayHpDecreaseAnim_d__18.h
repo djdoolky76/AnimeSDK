@@ -7,12 +7,12 @@ namespace MoleMole { class UIInLevelRoleHudWidgetChildWindowController_HpAnimDat
 namespace System { class Object; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define MOLEMOLE_UIINLEVELROLEHUDWIDGETCHILDWINDOWCONTROLLER_HPANIMDATABINDVIEW__PLAYHPDECREASEANIM_D__18_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x7E9850)
-#define MOLEMOLE_UIINLEVELROLEHUDWIDGETCHILDWINDOWCONTROLLER_HPANIMDATABINDVIEW__PLAYHPDECREASEANIM_D__18_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define MOLEMOLE_UIINLEVELROLEHUDWIDGETCHILDWINDOWCONTROLLER_HPANIMDATABINDVIEW__PLAYHPDECREASEANIM_D__18_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x889C10)
+#define MOLEMOLE_UIINLEVELROLEHUDWIDGETCHILDWINDOWCONTROLLER_HPANIMDATABINDVIEW__PLAYHPDECREASEANIM_D__18_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelRoleHudWidgetChildWindowController_HpAnimDataBindView__PlayHpDecreaseAnim_d__18_TypeDefinitionIndex = 44455;
+	inline static constexpr unsigned int UIInLevelRoleHudWidgetChildWindowController_HpAnimDataBindView__PlayHpDecreaseAnim_d__18_TypeDefinitionIndex = 44434;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13, typename T14, typename T15, typename T16, typename T17, typename T18>
 	struct alignas(8) UIInLevelRoleHudWidgetChildWindowController_HpAnimDataBindView__PlayHpDecreaseAnim_d__18

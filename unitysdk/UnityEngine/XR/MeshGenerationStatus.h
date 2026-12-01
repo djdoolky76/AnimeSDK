@@ -3,7 +3,7 @@
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int MeshGenerationStatus_TypeDefinitionIndex = 27675;
+	inline static constexpr unsigned int MeshGenerationStatus_TypeDefinitionIndex = 28569;
 
 	enum class MeshGenerationStatus : ::System::Int32
 	{

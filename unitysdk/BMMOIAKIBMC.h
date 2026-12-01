@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DFMEBNHHCDP.h"
+#include "unitysdk/MGEKAMGBCCL.h"
+#include "unitysdk/MoleMole/UICameraAtom.h"
+#include "unitysdk/System/Object.h"
+
+class CGKHKPFHPAE;
+class FFAMPOCOKKA;
+class HFFOKPAKMHL;
+class LLDEIMMECIO;
+
+#define BMMOIAKIBMC_DOMHAGGCLBP_OFFSET UNITYSDK_OFFSET(0x16AA2180)
+#define BMMOIAKIBMC_HGDPNOPDLEB_OFFSET UNITYSDK_OFFSET(0x16AA24B0)
+#define BMMOIAKIBMC_IOHIOPCDCBF_OFFSET UNITYSDK_OFFSET(0x16AA2300)
+#define BMMOIAKIBMC_JNKGPKKGAGE_OFFSET UNITYSDK_OFFSET(0x16AA2190)
+#define BMMOIAKIBMC_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x16AA2680)
+#define BMMOIAKIBMC__CTOR_OFFSET UNITYSDK_OFFSET(0x16AA2670)
+
+inline static constexpr unsigned int BMMOIAKIBMC_TypeDefinitionIndex = 42732;
+
+class BMMOIAKIBMC : public ::System::Object
+{
+public:
+	::HFFOKPAKMHL* DEPMIOPBBDN; // 0x10
+	::LLDEIMMECIO* LDDMCOBEGOF; // 0x18
+	::MoleMole::UICameraAtom HPIOJBKMDEE; // 0x20
+	::MGEKAMGBCCL MINPFGLNNJC; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BMMOIAKIBMC__CTOR_OFFSET))(this);
+	}
+
+	::DFMEBNHHCDP DOMHAGGCLBP()
+	{
+		return ((::DFMEBNHHCDP(*)(::PVOID))((::PBYTE)hIl2Cpp + BMMOIAKIBMC_DOMHAGGCLBP_OFFSET))(this);
+	}
+
+	::CGKHKPFHPAE* JNKGPKKGAGE(::MGEKAMGBCCL BCHICEFAALO)
+	{
+		return ((::CGKHKPFHPAE*(*)(::PVOID, ::MGEKAMGBCCL))((::PBYTE)hIl2Cpp + BMMOIAKIBMC_JNKGPKKGAGE_OFFSET))(this, BCHICEFAALO);
+	}
+
+	::System::Void IOHIOPCDCBF(::CGKHKPFHPAE* DIFMLICNKEM)
+	{
+		return ((::System::Void(*)(::PVOID, ::CGKHKPFHPAE*))((::PBYTE)hIl2Cpp + BMMOIAKIBMC_IOHIOPCDCBF_OFFSET))(this, DIFMLICNKEM);
+	}
+
+	::System::Boolean HGDPNOPDLEB(::System::Single JIFKLPMPILA, ::System::Single BPKIIIDFJAN, ::MoleMole::UICameraAtom LIDHGAKPLJG, ::MoleMole::UICameraAtom HCBPNBALCGF, ::MGEKAMGBCCL& KFDENPFLIEI)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Single, ::System::Single, ::MoleMole::UICameraAtom, ::MoleMole::UICameraAtom, ::MGEKAMGBCCL&))((::PBYTE)hIl2Cpp + BMMOIAKIBMC_HGDPNOPDLEB_OFFSET))(this, JIFKLPMPILA, BPKIIIDFJAN, LIDHGAKPLJG, HCBPNBALCGF, KFDENPFLIEI);
+	}
+
+	::System::Void KBMCCJFGBFI(::FFAMPOCOKKA* DIFMLICNKEM)
+	{
+		return ((::System::Void(*)(::PVOID, ::FFAMPOCOKKA*))((::PBYTE)hIl2Cpp + BMMOIAKIBMC_KBMCCJFGBFI_OFFSET))(this, DIFMLICNKEM);
+	}
+};

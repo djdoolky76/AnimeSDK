@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int EasingFunc_TypeDefinitionIndex = 36335;
+	inline static constexpr unsigned int EasingFunc_TypeDefinitionIndex = 37253;
 
 	enum class EasingFunc : ::System::Int32
 	{

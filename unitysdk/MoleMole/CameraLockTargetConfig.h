@@ -7,11 +7,11 @@ namespace MoleMole { class CameraModuleLockRotateData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CAMERALOCKTARGETCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xFFB74B0)
+#define MOLEMOLE_CAMERALOCKTARGETCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1085CB50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraLockTargetConfig_TypeDefinitionIndex = 44624;
+	inline static constexpr unsigned int CameraLockTargetConfig_TypeDefinitionIndex = 68002;
 
 	class CameraLockTargetConfig : public ::System::Object
 	{

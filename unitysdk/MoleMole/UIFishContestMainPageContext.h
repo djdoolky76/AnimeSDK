@@ -5,11 +5,11 @@
 namespace System { template <typename T> class Action_1; }
 namespace System::Threading { class CancellationTokenSource; }
 
-#define MOLEMOLE_UIFISHCONTESTMAINPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17588BD0)
+#define MOLEMOLE_UIFISHCONTESTMAINPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187C8B60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFishContestMainPageContext_TypeDefinitionIndex = 78773;
+	inline static constexpr unsigned int UIFishContestMainPageContext_TypeDefinitionIndex = 65864;
 
 	class UIFishContestMainPageContext : public ::MoleMole::UIControllerContextBase
 	{

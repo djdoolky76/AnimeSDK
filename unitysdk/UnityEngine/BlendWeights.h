@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int BlendWeights_TypeDefinitionIndex = 5233;
+	inline static constexpr unsigned int BlendWeights_TypeDefinitionIndex = 5234;
 
 	enum class BlendWeights : ::System::Int32
 	{

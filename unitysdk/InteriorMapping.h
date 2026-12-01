@@ -12,48 +12,48 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class Shader; }
 
-#define INTERIORMAPPING_APPLYLOD_OFFSET UNITYSDK_OFFSET(0x1FFEF160)
-#define INTERIORMAPPING_APPLYMATERIALPROPS_OFFSET UNITYSDK_OFFSET(0x1FFEF9E0)
-#define INTERIORMAPPING_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1FFEEC40)
-#define INTERIORMAPPING_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1FFF0FD0)
-#define INTERIORMAPPING_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1FFEF020)
-#define INTERIORMAPPING_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FFF10F0)
-#define INTERIORMAPPING_START_OFFSET UNITYSDK_OFFSET(0x1FFEDF80)
-#define INTERIORMAPPING__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFF1A90)
-#define INTERIORMAPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFF17F0)
+#define INTERIORMAPPING_APPLYLOD_OFFSET UNITYSDK_OFFSET(0x21769D00)
+#define INTERIORMAPPING_APPLYMATERIALPROPS_OFFSET UNITYSDK_OFFSET(0x2176A580)
+#define INTERIORMAPPING_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x217697E0)
+#define INTERIORMAPPING_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x2176BB70)
+#define INTERIORMAPPING_ONENABLE_OFFSET UNITYSDK_OFFSET(0x21769BC0)
+#define INTERIORMAPPING_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x2176BC90)
+#define INTERIORMAPPING_START_OFFSET UNITYSDK_OFFSET(0x21768B20)
+#define INTERIORMAPPING__CCTOR_OFFSET UNITYSDK_OFFSET(0x2176C630)
+#define INTERIORMAPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x2176C390)
 
-inline static constexpr unsigned int InteriorMapping_TypeDefinitionIndex = 34874;
+inline static constexpr unsigned int InteriorMapping_TypeDefinitionIndex = 35782;
 
 class InteriorMapping : public ::UnityEngine::MonoBehaviour
 {
 public:
-	static ::System::Int32* StaticGet_s_RoomMetallicGlossMap()
+	static ::System::Int32* StaticGet_s_RoomParams()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x8A20);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x90A0);
 	}
 	static ::System::Int32* StaticGet_s_LODFadeDistance()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x8A24);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x90A4);
 	}
 	static ::System::Int32* StaticGet_s_LODFadeFromDistance()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x8A28);
-	}
-	static ::System::Int32* StaticGet_s_RoomTextures()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x8A2C);
-	}
-	static ::System::Int32* StaticGet_s_RoomParams()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x8A30);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x90A8);
 	}
 	static ::System::Int32* StaticGet_s_RoomBumpMap()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x8A34);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x90AC);
 	}
 	static ::System::Int32* StaticGet_s_RoomNightTextures()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x8A38);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x90B0);
+	}
+	static ::System::Int32* StaticGet_s_RoomMetallicGlossMap()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x90B4);
+	}
+	static ::System::Int32* StaticGet_s_RoomTextures()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(InteriorMapping_TypeDefinitionIndex)->GetStaticField(0x90B8);
 	}
 	::System::Int32 level; // 0x18
 	::System::Single LOD0FadeFromDistance; // 0x1C

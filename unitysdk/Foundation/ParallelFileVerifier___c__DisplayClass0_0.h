@@ -5,12 +5,12 @@
 namespace Foundation { class ParallelFileVerifier; }
 namespace Foundation { class ParallelFileVerifier_FileInfoCheckResult; }
 
-#define FOUNDATION_PARALLELFILEVERIFIER___C__DISPLAYCLASS0_0__CTOR_OFFSET UNITYSDK_OFFSET(0x142C0A80)
-#define FOUNDATION_PARALLELFILEVERIFIER___C__DISPLAYCLASS0_0__DOSLICE_CHECKFINISHRESULT_B__0_OFFSET UNITYSDK_OFFSET(0x142C0A90)
+#define FOUNDATION_PARALLELFILEVERIFIER___C__DISPLAYCLASS0_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13B75280)
+#define FOUNDATION_PARALLELFILEVERIFIER___C__DISPLAYCLASS0_0__DOSLICE_CHECKFINISHRESULT_B__0_OFFSET UNITYSDK_OFFSET(0x13B75290)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ParallelFileVerifier___c__DisplayClass0_0_TypeDefinitionIndex = 50674;
+	inline static constexpr unsigned int ParallelFileVerifier___c__DisplayClass0_0_TypeDefinitionIndex = 87958;
 
 	class ParallelFileVerifier___c__DisplayClass0_0 : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS55_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4C3A00)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS55_1__GETREALNAMEURL_B__0_OFFSET UNITYSDK_OFFSET(0x1D4C3A10)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS55_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB6E70)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS55_1__GETREALNAMEURL_B__0_OFFSET UNITYSDK_OFFSET(0x1EBB6E80)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass55_1_TypeDefinitionIndex = 20729;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass55_1_TypeDefinitionIndex = 21323;
 
 	template <typename T>
 	class ComboManager___c__DisplayClass55_1 : public ::System::Object

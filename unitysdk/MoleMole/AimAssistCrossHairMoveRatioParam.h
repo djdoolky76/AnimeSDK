@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AimAssistCrossHairMoveRatioParam_TypeDefinitionIndex = 86614;
+	inline static constexpr unsigned int AimAssistCrossHairMoveRatioParam_TypeDefinitionIndex = 92882;
 
 	struct alignas(4) AimAssistCrossHairMoveRatioParam
 	{

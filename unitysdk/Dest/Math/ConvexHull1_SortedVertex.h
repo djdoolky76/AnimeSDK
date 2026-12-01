@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DEST_MATH_CONVEXHULL1_SORTEDVERTEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD64020)
+#define DEST_MATH_CONVEXHULL1_SORTEDVERTEX__CTOR_OFFSET UNITYSDK_OFFSET(0x214A3BA0)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int ConvexHull1_SortedVertex_TypeDefinitionIndex = 34900;
+	inline static constexpr unsigned int ConvexHull1_SortedVertex_TypeDefinitionIndex = 35808;
 
 	class ConvexHull1_SortedVertex : public ::System::Object
 	{
 	public:
-		::System::Single Value; // 0x10
-		::System::Int32 Index; // 0x14
+		::System::Int32 Index; // 0x10
+		::System::Single Value; // 0x14
 
 		::System::Void _ctor()
 		{

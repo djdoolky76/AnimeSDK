@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class DPHPCHPDJPB;
+class OHJPNALDFCE;
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDENTERBANGBOOADJUSTMENTCAMERA___C__DISPLAYCLASS0_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4AF7E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDENTERBANGBOOADJUSTMENTCAMERA___C__DISPLAYCLASS0_0__INVOKE_B__0_OFFSET UNITYSDK_OFFSET(0x1B4AF7F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDENTERBANGBOOADJUSTMENTCAMERA___C__DISPLAYCLASS0_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13CFA580)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDENTERBANGBOOADJUSTMENTCAMERA___C__DISPLAYCLASS0_0__INVOKE_B__0_OFFSET UNITYSDK_OFFSET(0x13CFA590)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDEnterBangbooAdjustmentCamera___c__DisplayClass0_0_TypeDefinitionIndex = 88699;
+	inline static constexpr unsigned int LDEnterBangbooAdjustmentCamera___c__DisplayClass0_0_TypeDefinitionIndex = 54870;
 
 	class LDEnterBangbooAdjustmentCamera___c__DisplayClass0_0 : public ::System::Object
 	{
 	public:
-		::DPHPCHPDJPB* manager; // 0x10
+		::OHJPNALDFCE* manager; // 0x10
 
 		::System::Void _ctor()
 		{

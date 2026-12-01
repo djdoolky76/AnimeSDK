@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Rect.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define FLOWCANVAS_NODES_EXTRACTRECT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E7AA580)
-#define FLOWCANVAS_NODES_EXTRACTRECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AA600)
+#define FLOWCANVAS_NODES_EXTRACTRECT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1FEC9D20)
+#define FLOWCANVAS_NODES_EXTRACTRECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEC9DA0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractRect_TypeDefinitionIndex = 29965;
+	inline static constexpr unsigned int ExtractRect_TypeDefinitionIndex = 30969;
 
 	class ExtractRect
 	{

@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IClampFunc_1_TypeDefinitionIndex = 8833;
+	inline static constexpr unsigned int IClampFunc_1_TypeDefinitionIndex = 8902;
 
 	template <typename T>
 	class IClampFunc_1

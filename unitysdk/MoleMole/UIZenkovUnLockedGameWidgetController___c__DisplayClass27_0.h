@@ -4,12 +4,12 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIZENKOVUNLOCKEDGAMEWIDGETCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18F748B0)
-#define MOLEMOLE_UIZENKOVUNLOCKEDGAMEWIDGETCONTROLLER___C__DISPLAYCLASS27_0__SHOWHITRESULT_B__0_OFFSET UNITYSDK_OFFSET(0x18F753C0)
+#define MOLEMOLE_UIZENKOVUNLOCKEDGAMEWIDGETCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12B754F0)
+#define MOLEMOLE_UIZENKOVUNLOCKEDGAMEWIDGETCONTROLLER___C__DISPLAYCLASS27_0__SHOWHITRESULT_B__0_OFFSET UNITYSDK_OFFSET(0x12B76000)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovUnLockedGameWidgetController___c__DisplayClass27_0_TypeDefinitionIndex = 41670;
+	inline static constexpr unsigned int UIZenkovUnLockedGameWidgetController___c__DisplayClass27_0_TypeDefinitionIndex = 62802;
 
 	class UIZenkovUnLockedGameWidgetController___c__DisplayClass27_0 : public ::System::Object
 	{

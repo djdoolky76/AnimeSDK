@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int MonoDeviceNumberPlate_Handle_TypeDefinitionIndex = 74734;
+	inline static constexpr unsigned int MonoDeviceNumberPlate_Handle_TypeDefinitionIndex = 61293;
 
 	struct alignas(4) MonoDeviceNumberPlate_Handle
 	{

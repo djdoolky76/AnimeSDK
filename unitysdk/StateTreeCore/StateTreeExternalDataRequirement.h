@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeExternalDataRequirement_TypeDefinitionIndex = 31138;
+	inline static constexpr unsigned int StateTreeExternalDataRequirement_TypeDefinitionIndex = 32047;
 
 	enum class StateTreeExternalDataRequirement : ::System::Byte
 	{

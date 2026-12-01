@@ -1,89 +1,185 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ABHKBJFNJNO.h"
-#include "unitysdk/AGMBKJCEJMN.h"
-#include "unitysdk/BMKIGGIHIOA.h"
-#include "unitysdk/CADBODHLKKJ.h"
-#include "unitysdk/HJHKEDBIPPK.h"
+#include "unitysdk/FBGBMJOGMKH.h"
+#include "unitysdk/LACDBELJLHP.h"
+#include "unitysdk/LBHMCNBBDJG.h"
+#include "unitysdk/MoleMole/FlowCanvas/Nodes/LDLevelEndNode_LevelEndPerformType.h"
 #include "unitysdk/MoleMole/Level/RatingType.h"
+#include "unitysdk/MoleMole/HadalSettlementSubsystem_HadalPostSettlementAction.h"
+#include "unitysdk/MoleMole/HadalSettlementSubsystem_SettlementPhase.h"
 #include "unitysdk/System/Nullable_1.h"
 
-class BFDPHPKLIID;
-class EDOKGCBMFKB;
-class EKABGIOPGGF;
-class FCNECNPCJPO;
-class GINHAMIGDNA;
-class HDBIKLMCCCK;
-class HONELGHKKEC;
-class KJFCNACELEB;
-class LJPJIMHIFIP;
-class PJNHLNABMDA;
+class AGNEIAEDJAK;
+class AKLGHPMENAL;
+class CMIIFPHJMEJ;
+class DGDGCIIGGCO;
+class DJIBBKGJAGB;
+class ENIDGAPGBJO;
+class FNMGOODDBBO;
+class IAPKJEGAJEK;
+class MNNCKOFOFOH;
+class OJFFHEJFHKL;
 namespace MoleMole { class HadalCountDownSubsystem; }
 namespace System { class Action; }
 namespace System { class EventArgs; }
-namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ADDBATTLERANKRECORDS_OFFSET UNITYSDK_OFFSET(0x13595330)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ADD_SETTLEMENTPERFORMFINISHED_OFFSET UNITYSDK_OFFSET(0x135917A0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ADD_SETTLEMENTPERFORMSTARTED_OFFSET UNITYSDK_OFFSET(0x135916A0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDENDBIGSCENEDUNGEONREQUEST_OFFSET UNITYSDK_OFFSET(0x135954F0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDHADALFIGHTRESULT_OFFSET UNITYSDK_OFFSET(0x13593C30)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDROOMSETTLEMENTREQUEST_OFFSET UNITYSDK_OFFSET(0x13594120)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_CAPTUREBATTLESTATISTICS_OFFSET UNITYSDK_OFFSET(0x135951C0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_CREATESETTLEMENTBEHAVIOURS_OFFSET UNITYSDK_OFFSET(0x13593030)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_EXECUTEPOSTSETTLEMENTACTION_OFFSET UNITYSDK_OFFSET(0x13592370)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLBATTLERANKDETAIL_OFFSET UNITYSDK_OFFSET(0x13594D60)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCHALLENGERESULTS_OFFSET UNITYSDK_OFFSET(0x135947B0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCOMMONBATTLEFIELDS_OFFSET UNITYSDK_OFFSET(0x13594470)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCONDITIONSTATISTICS_OFFSET UNITYSDK_OFFSET(0x13594590)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLFIGHTITEMS_OFFSET UNITYSDK_OFFSET(0x13594FD0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLFINISHEDQUESTS_OFFSET UNITYSDK_OFFSET(0x13594B00)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_GET_ISFIGHTING_OFFSET UNITYSDK_OFFSET(0x13591690)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ISCURRENTPRESENTATION_OFFSET UNITYSDK_OFFSET(0x135932B0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ONFOURCURTAINPERFORMFINISHED_OFFSET UNITYSDK_OFFSET(0x13593310)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ONFOURCURTAINPERFORMSTARTED_OFFSET UNITYSDK_OFFSET(0x135931D0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ONHADALSETTINGUPDATED_OFFSET UNITYSDK_OFFSET(0x13591D40)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_PREPARELEGACYRESULTPAGECONTEXT_OFFSET UNITYSDK_OFFSET(0x13593520)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x135918A0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REMOVE_SETTLEMENTPERFORMFINISHED_OFFSET UNITYSDK_OFFSET(0x13591820)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REMOVE_SETTLEMENTPERFORMSTARTED_OFFSET UNITYSDK_OFFSET(0x13591720)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTACTIONFROMRESULT_OFFSET UNITYSDK_OFFSET(0x13595720)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTDUNGEONSETTLEMENT_OFFSET UNITYSDK_OFFSET(0x13592730)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTEXIT_OFFSET UNITYSDK_OFFSET(0x13592000)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTPOSTSETTLEMENTACTION_OFFSET UNITYSDK_OFFSET(0x13591E30)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTREBEGIN_OFFSET UNITYSDK_OFFSET(0x13591DE0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTRESULTBACKGROUND_OFFSET UNITYSDK_OFFSET(0x13593400)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_RESOLVERANK_OFFSET UNITYSDK_OFFSET(0x135934A0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_SENDROOMSETTLEMENT_OFFSET UNITYSDK_OFFSET(0x13594290)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYBEGINSETTLEMENT_OFFSET UNITYSDK_OFFSET(0x13592E90)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYBUILDSETTLEMENTDATA_OFFSET UNITYSDK_OFFSET(0x13592B20)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYGIVEUPANDTHEN_OFFSET UNITYSDK_OFFSET(0x13592050)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYPREPARESETTLEMENT_OFFSET UNITYSDK_OFFSET(0x135923E0)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYRESOLVEHADALBATTLEID_OFFSET UNITYSDK_OFFSET(0x13592900)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_UNREGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x13591B70)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x13595920)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM___BASE_REGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x13595940)
-#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM___BASE_UNREGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x135959D0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ADDBATTLERANKRECORDS_OFFSET UNITYSDK_OFFSET(0x151177E0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BEGINDUNGEONEND_OFFSET UNITYSDK_OFFSET(0x15118EB0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDENDBIGSCENEDUNGEONREQUEST_OFFSET UNITYSDK_OFFSET(0x151179A0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDHADALFIGHTRESULT_OFFSET UNITYSDK_OFFSET(0x15115F40)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDROOMSETTLEMENTREQUEST_OFFSET UNITYSDK_OFFSET(0x15116420)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDSETTLEMENTDATA_OFFSET UNITYSDK_OFFSET(0x151157A0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_CAPTUREBATTLESTATISTICS_OFFSET UNITYSDK_OFFSET(0x151174D0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_CLEANUPTIMEOUTPRESENTATION_OFFSET UNITYSDK_OFFSET(0x151180D0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_DECORATEDUNGEONENDRESULT_OFFSET UNITYSDK_OFFSET(0x151191B0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_EXECUTEPOSTSETTLEMENTACTION_OFFSET UNITYSDK_OFFSET(0x151189F0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLBATTLERANKDETAIL_OFFSET UNITYSDK_OFFSET(0x15117060)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCHALLENGERESULTS_OFFSET UNITYSDK_OFFSET(0x15116AB0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCOMMONBATTLEFIELDS_OFFSET UNITYSDK_OFFSET(0x15116770)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCONDITIONSTATISTICS_OFFSET UNITYSDK_OFFSET(0x15116890)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLDUNGEONENDREQUEST_OFFSET UNITYSDK_OFFSET(0x15119010)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLFIGHTITEMS_OFFSET UNITYSDK_OFFSET(0x151172D0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLFINISHEDQUESTS_OFFSET UNITYSDK_OFFSET(0x15116E00)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLOFFLINEVERIFYVALUE_OFFSET UNITYSDK_OFFSET(0x15117640)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_GET_ISFIGHTING_OFFSET UNITYSDK_OFFSET(0x15117BF0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_GET_ISWAITINGFORTIMEOUT_OFFSET UNITYSDK_OFFSET(0x15117C00)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_GET_SETTLEMENTDATA_OFFSET UNITYSDK_OFFSET(0x15117BD0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ONHADALSETTINGUPDATED_OFFSET UNITYSDK_OFFSET(0x15118170)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x15117C10)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTDUNGEONSETTLEMENT_OFFSET UNITYSDK_OFFSET(0x15115D60)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTEXIT_OFFSET UNITYSDK_OFFSET(0x151183E0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTPOSTSETTLEMENTACTION_OFFSET UNITYSDK_OFFSET(0x15118260)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTREBEGIN_OFFSET UNITYSDK_OFFSET(0x15118210)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_RESOLVERANK_OFFSET UNITYSDK_OFFSET(0x15115AB0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_SENDROOMSETTLEMENT_OFFSET UNITYSDK_OFFSET(0x15116590)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_SET_SETTLEMENTDATA_OFFSET UNITYSDK_OFFSET(0x15117BE0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYBEGINTIMEOUTPERFORM_OFFSET UNITYSDK_OFFSET(0x151192A0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYCOMPLETETIMEOUTANDTHEN_OFFSET UNITYSDK_OFFSET(0x15118430)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYGIVEUPANDTHEN_OFFSET UNITYSDK_OFFSET(0x151186C0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYPREPARESETTLEMENT_OFFSET UNITYSDK_OFFSET(0x15118A70)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYRESOLVEHADALBATTLEID_OFFSET UNITYSDK_OFFSET(0x15115B30)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_UNREGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x15117F00)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x151197B0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM___BASE_REGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x151197D0)
+#define MOLEMOLE_HADALSETTLEMENTSUBSYSTEM___BASE_UNREGISTEREVENTSYSTEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x15119860)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HadalSettlementSubsystem_TypeDefinitionIndex = 50538;
+	inline static constexpr unsigned int HadalSettlementSubsystem_TypeDefinitionIndex = 79554;
 
 	class HadalSettlementSubsystem
 	{
 	public:
-		::LJPJIMHIFIP* _context; // 0x10
-		::System::Action_1<::KJFCNACELEB*>* SettlementPerformStarted; // 0x18
-		::PJNHLNABMDA* _presentationData; // 0x20
-		::MoleMole::HadalCountDownSubsystem* _countDownSubsystem; // 0x28
-		::System::Action_1<::KJFCNACELEB*>* SettlementPerformFinished; // 0x30
-		::ABHKBJFNJNO _phase; // 0x38
-		::System::Boolean _graphicSettingsChanged; // 0x3C
+		::FNMGOODDBBO* _SettlementData_k__BackingField; // 0x10
+		::ENIDGAPGBJO* _context; // 0x18
+		::AGNEIAEDJAK* _timeoutDungeonRequest; // 0x20
+		::IAPKJEGAJEK* _timeoutRoomRequest; // 0x28
+		::DGDGCIIGGCO* _dungeonEndFightResult; // 0x30
+		::MoleMole::HadalCountDownSubsystem* _countDownSubsystem; // 0x38
+		::MoleMole::HadalSettlementSubsystem_SettlementPhase _phase; // 0x40
+		::System::Boolean _graphicSettingsChanged; // 0x44
+		::System::Byte _padding0[0x3];
+		::System::Int32 _dungeonEndBattleId; // 0x48
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM__CTOR_OFFSET))(this);
+		}
+
+		::FNMGOODDBBO* BuildSettlementData(::ENIDGAPGBJO* context, ::LACDBELJLHP reason, ::System::Boolean success, ::MoleMole::FlowCanvas::Nodes::LDLevelEndNode_LevelEndPerformType performType)
+		{
+			return ((::FNMGOODDBBO*(*)(::PVOID, ::ENIDGAPGBJO*, ::LACDBELJLHP, ::System::Boolean, ::MoleMole::FlowCanvas::Nodes::LDLevelEndNode_LevelEndPerformType))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDSETTLEMENTDATA_OFFSET))(this, context, reason, success, performType);
+		}
+
+		::MoleMole::Level::RatingType ResolveRank(::System::Int32 score, ::System::Int32 thresholdB, ::System::Int32 thresholdA, ::System::Int32 thresholdS)
+		{
+			return ((::MoleMole::Level::RatingType(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_RESOLVERANK_OFFSET))(this, score, thresholdB, thresholdA, thresholdS);
+		}
+
+		::System::Boolean TryResolveHadalBattleId(::System::Int32& battleId)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32&))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYRESOLVEHADALBATTLEID_OFFSET))(this, battleId);
+		}
+
+		::System::Void RequestDungeonSettlement(::System::Int32 battleId, ::FNMGOODDBBO* data, ::System::Action* onSettled)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::FNMGOODDBBO*, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTDUNGEONSETTLEMENT_OFFSET))(this, battleId, data, onSettled);
+		}
+
+		::System::Void SendRoomSettlement(::IAPKJEGAJEK* request)
+		{
+			return ((::System::Void(*)(::PVOID, ::IAPKJEGAJEK*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_SENDROOMSETTLEMENT_OFFSET))(this, request);
+		}
+
+		::DGDGCIIGGCO* BuildHadalFightResult(::System::Int32 battleId, ::FNMGOODDBBO* data)
+		{
+			return ((::DGDGCIIGGCO*(*)(::PVOID, ::System::Int32, ::FNMGOODDBBO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDHADALFIGHTRESULT_OFFSET))(this, battleId, data);
+		}
+
+		::System::Void FillOfflineVerifyValue(::DGDGCIIGGCO* fightResult)
+		{
+			return ((::System::Void(*)(::PVOID, ::DGDGCIIGGCO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLOFFLINEVERIFYVALUE_OFFSET))(this, fightResult);
+		}
+
+		::CMIIFPHJMEJ* CaptureBattleStatistics(::System::Int32 battleId, ::System::Int32 fightResult, ::System::Int32 ranking, ::System::Boolean resetFpsRecord)
+		{
+			return ((::CMIIFPHJMEJ*(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_CAPTUREBATTLESTATISTICS_OFFSET))(this, battleId, fightResult, ranking, resetFpsRecord);
+		}
+
+		::IAPKJEGAJEK* BuildRoomSettlementRequest(::DGDGCIIGGCO* snapshot, ::FBGBMJOGMKH endFightType, ::System::Nullable_1<::System::Int32> elapsedSeconds)
+		{
+			return ((::IAPKJEGAJEK*(*)(::PVOID, ::DGDGCIIGGCO*, ::FBGBMJOGMKH, ::System::Nullable_1<::System::Int32>))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDROOMSETTLEMENTREQUEST_OFFSET))(this, snapshot, endFightType, elapsedSeconds);
+		}
+
+		::System::Void AddBattleRankRecords(::MNNCKOFOFOH* detail, ::System::Collections::Generic::List_1<::System::Int32>* itemIds, ::LBHMCNBBDJG status)
+		{
+			return ((::System::Void(*)(::PVOID, ::MNNCKOFOFOH*, ::System::Collections::Generic::List_1<::System::Int32>*, ::LBHMCNBBDJG))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ADDBATTLERANKRECORDS_OFFSET))(this, detail, itemIds, status);
+		}
+
+		::AGNEIAEDJAK* BuildEndBigSceneDungeonRequest(::FNMGOODDBBO* data, ::DGDGCIIGGCO* fightResultSnapshot)
+		{
+			return ((::AGNEIAEDJAK*(*)(::PVOID, ::FNMGOODDBBO*, ::DGDGCIIGGCO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDENDBIGSCENEDUNGEONREQUEST_OFFSET))(this, data, fightResultSnapshot);
+		}
+
+		::System::Void FillCommonBattleFields(::DGDGCIIGGCO* result, ::OJFFHEJFHKL* statistic)
+		{
+			return ((::System::Void(*)(::PVOID, ::DGDGCIIGGCO*, ::OJFFHEJFHKL*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCOMMONBATTLEFIELDS_OFFSET))(this, result, statistic);
+		}
+
+		::System::Void FillConditionStatistics(::DGDGCIIGGCO* result)
+		{
+			return ((::System::Void(*)(::PVOID, ::DGDGCIIGGCO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCONDITIONSTATISTICS_OFFSET))(this, result);
+		}
+
+		::System::Void FillChallengeResults(::DGDGCIIGGCO* result)
+		{
+			return ((::System::Void(*)(::PVOID, ::DGDGCIIGGCO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCHALLENGERESULTS_OFFSET))(this, result);
+		}
+
+		::System::Void FillFinishedQuests(::DGDGCIIGGCO* result)
+		{
+			return ((::System::Void(*)(::PVOID, ::DGDGCIIGGCO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLFINISHEDQUESTS_OFFSET))(this, result);
+		}
+
+		::System::Void FillBattleRankDetail(::DGDGCIIGGCO* result)
+		{
+			return ((::System::Void(*)(::PVOID, ::DGDGCIIGGCO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLBATTLERANKDETAIL_OFFSET))(this, result);
+		}
+
+		::System::Void FillFightItems(::DGDGCIIGGCO* result)
+		{
+			return ((::System::Void(*)(::PVOID, ::DGDGCIIGGCO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLFIGHTITEMS_OFFSET))(this, result);
+		}
+
+		::FNMGOODDBBO* get_SettlementData()
+		{
+			return ((::FNMGOODDBBO*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_GET_SETTLEMENTDATA_OFFSET))(this);
+		}
+
+		::System::Void set_SettlementData(::FNMGOODDBBO* value)
+		{
+			return ((::System::Void(*)(::PVOID, ::FNMGOODDBBO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_SET_SETTLEMENTDATA_OFFSET))(this, value);
 		}
 
 		::System::Boolean get_IsFighting()
@@ -91,24 +187,9 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_GET_ISFIGHTING_OFFSET))(this);
 		}
 
-		::System::Void add_SettlementPerformStarted(::System::Action_1<::KJFCNACELEB*>* value)
+		::System::Boolean get_IsWaitingForTimeout()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Action_1<::KJFCNACELEB*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ADD_SETTLEMENTPERFORMSTARTED_OFFSET))(this, value);
-		}
-
-		::System::Void remove_SettlementPerformStarted(::System::Action_1<::KJFCNACELEB*>* value)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Action_1<::KJFCNACELEB*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REMOVE_SETTLEMENTPERFORMSTARTED_OFFSET))(this, value);
-		}
-
-		::System::Void add_SettlementPerformFinished(::System::Action_1<::KJFCNACELEB*>* value)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Action_1<::KJFCNACELEB*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ADD_SETTLEMENTPERFORMFINISHED_OFFSET))(this, value);
-		}
-
-		::System::Void remove_SettlementPerformFinished(::System::Action_1<::KJFCNACELEB*>* value)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Action_1<::KJFCNACELEB*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REMOVE_SETTLEMENTPERFORMFINISHED_OFFSET))(this, value);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_GET_ISWAITINGFORTIMEOUT_OFFSET))(this);
 		}
 
 		::System::Void RegisterEventSystemCallBack()
@@ -119,6 +200,11 @@ namespace MoleMole
 		::System::Void UnRegisterEventSystemCallBack()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_UNREGISTEREVENTSYSTEMCALLBACK_OFFSET))(this);
+		}
+
+		::System::Void CleanupTimeoutPresentation(::ENIDGAPGBJO* sourceContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::ENIDGAPGBJO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_CLEANUPTIMEOUTPRESENTATION_OFFSET))(this, sourceContext);
 		}
 
 		::System::Void OnHadalSettingUpdated(::System::EventArgs* args)
@@ -136,144 +222,49 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTEXIT_OFFSET))(this);
 		}
 
-		::System::Boolean RequestPostSettlementAction(::BMKIGGIHIOA action)
+		::System::Boolean RequestPostSettlementAction(::MoleMole::HadalSettlementSubsystem_HadalPostSettlementAction action)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::BMKIGGIHIOA))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTPOSTSETTLEMENTACTION_OFFSET))(this, action);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::HadalSettlementSubsystem_HadalPostSettlementAction))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTPOSTSETTLEMENTACTION_OFFSET))(this, action);
 		}
 
-		::System::Void ExecutePostSettlementAction(::BMKIGGIHIOA action, ::System::Int32 dungeonId)
+		::System::Void ExecutePostSettlementAction(::MoleMole::HadalSettlementSubsystem_HadalPostSettlementAction action, ::System::Int32 dungeonId)
 		{
-			return ((::System::Void(*)(::PVOID, ::BMKIGGIHIOA, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_EXECUTEPOSTSETTLEMENTACTION_OFFSET))(this, action, dungeonId);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::HadalSettlementSubsystem_HadalPostSettlementAction, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_EXECUTEPOSTSETTLEMENTACTION_OFFSET))(this, action, dungeonId);
 		}
 
-		::System::Boolean TryGiveUpAndThen(::BMKIGGIHIOA action, ::System::Int32 dungeonId)
+		::System::Boolean TryGiveUpAndThen(::MoleMole::HadalSettlementSubsystem_HadalPostSettlementAction action, ::System::Int32 dungeonId)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::BMKIGGIHIOA, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYGIVEUPANDTHEN_OFFSET))(this, action, dungeonId);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::HadalSettlementSubsystem_HadalPostSettlementAction, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYGIVEUPANDTHEN_OFFSET))(this, action, dungeonId);
 		}
 
-		::System::Boolean TryPrepareSettlement(::CADBODHLKKJ reason, ::System::Nullable_1<::System::Single> elapsedOverride, ::KJFCNACELEB*& data, ::System::Int32& battleId)
+		::System::Boolean TryCompleteTimeoutAndThen(::MoleMole::HadalSettlementSubsystem_HadalPostSettlementAction action, ::System::Int32 dungeonId)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CADBODHLKKJ, ::System::Nullable_1<::System::Single>, ::KJFCNACELEB*&, ::System::Int32&))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYPREPARESETTLEMENT_OFFSET))(this, reason, elapsedOverride, data, battleId);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::HadalSettlementSubsystem_HadalPostSettlementAction, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYCOMPLETETIMEOUTANDTHEN_OFFSET))(this, action, dungeonId);
 		}
 
-		::System::Boolean TryBeginSettlement(::CADBODHLKKJ reason, ::System::Nullable_1<::System::Single> elapsedOverride)
+		::System::Boolean TryPrepareSettlement(::LACDBELJLHP reason, ::System::Boolean success, ::MoleMole::FlowCanvas::Nodes::LDLevelEndNode_LevelEndPerformType performType, ::FNMGOODDBBO*& data, ::System::Int32& battleId)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::CADBODHLKKJ, ::System::Nullable_1<::System::Single>))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYBEGINSETTLEMENT_OFFSET))(this, reason, elapsedOverride);
+			return ((::System::Boolean(*)(::PVOID, ::LACDBELJLHP, ::System::Boolean, ::MoleMole::FlowCanvas::Nodes::LDLevelEndNode_LevelEndPerformType, ::FNMGOODDBBO*&, ::System::Int32&))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYPREPARESETTLEMENT_OFFSET))(this, reason, success, performType, data, battleId);
 		}
 
-		::System::Void CreateSettlementBehaviours(::EKABGIOPGGF* game, ::PJNHLNABMDA* presentation)
+		::System::Boolean BeginDungeonEnd(::System::Boolean success)
 		{
-			return ((::System::Void(*)(::PVOID, ::EKABGIOPGGF*, ::PJNHLNABMDA*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_CREATESETTLEMENTBEHAVIOURS_OFFSET))(this, game, presentation);
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BEGINDUNGEONEND_OFFSET))(this, success);
 		}
 
-		::System::Void OnFourCurtainPerformStarted(::PJNHLNABMDA* presentation)
+		::System::Void FillDungeonEndRequest(::AGNEIAEDJAK* request)
 		{
-			return ((::System::Void(*)(::PVOID, ::PJNHLNABMDA*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ONFOURCURTAINPERFORMSTARTED_OFFSET))(this, presentation);
+			return ((::System::Void(*)(::PVOID, ::AGNEIAEDJAK*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLDUNGEONENDREQUEST_OFFSET))(this, request);
 		}
 
-		::System::Void OnFourCurtainPerformFinished(::PJNHLNABMDA* presentation)
+		::System::Void DecorateDungeonEndResult(::AKLGHPMENAL* notify, ::DJIBBKGJAGB* legacyNotify)
 		{
-			return ((::System::Void(*)(::PVOID, ::PJNHLNABMDA*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ONFOURCURTAINPERFORMFINISHED_OFFSET))(this, presentation);
+			return ((::System::Void(*)(::PVOID, ::AKLGHPMENAL*, ::DJIBBKGJAGB*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_DECORATEDUNGEONENDRESULT_OFFSET))(this, notify, legacyNotify);
 		}
 
-		::System::Void RequestResultBackground(::LJPJIMHIFIP* sourceContext)
+		::System::Boolean TryBeginTimeoutPerform()
 		{
-			return ((::System::Void(*)(::PVOID, ::LJPJIMHIFIP*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTRESULTBACKGROUND_OFFSET))(this, sourceContext);
-		}
-
-		::System::Boolean IsCurrentPresentation(::PJNHLNABMDA* presentation)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::PJNHLNABMDA*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ISCURRENTPRESENTATION_OFFSET))(this, presentation);
-		}
-
-		::System::Boolean TryBuildSettlementData(::LJPJIMHIFIP* context, ::CADBODHLKKJ reason, ::System::Nullable_1<::System::Single> elapsedOverride, ::KJFCNACELEB*& data)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::LJPJIMHIFIP*, ::CADBODHLKKJ, ::System::Nullable_1<::System::Single>, ::KJFCNACELEB*&))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYBUILDSETTLEMENTDATA_OFFSET))(this, context, reason, elapsedOverride, data);
-		}
-
-		::System::Void PrepareLegacyResultPageContext(::PJNHLNABMDA* presentation)
-		{
-			return ((::System::Void(*)(::PVOID, ::PJNHLNABMDA*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_PREPARELEGACYRESULTPAGECONTEXT_OFFSET))(this, presentation);
-		}
-
-		::MoleMole::Level::RatingType ResolveRank(::System::Int32 score, ::System::Int32 thresholdB, ::System::Int32 thresholdA, ::System::Int32 thresholdS)
-		{
-			return ((::MoleMole::Level::RatingType(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_RESOLVERANK_OFFSET))(this, score, thresholdB, thresholdA, thresholdS);
-		}
-
-		::System::Boolean TryResolveHadalBattleId(::System::Int32& battleId)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32&))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYRESOLVEHADALBATTLEID_OFFSET))(this, battleId);
-		}
-
-		::System::Void RequestDungeonSettlement(::System::Int32 battleId, ::KJFCNACELEB* data, ::System::Action* onSettled)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::KJFCNACELEB*, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTDUNGEONSETTLEMENT_OFFSET))(this, battleId, data, onSettled);
-		}
-
-		::System::Void SendRoomSettlement(::BFDPHPKLIID* request)
-		{
-			return ((::System::Void(*)(::PVOID, ::BFDPHPKLIID*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_SENDROOMSETTLEMENT_OFFSET))(this, request);
-		}
-
-		::EDOKGCBMFKB* BuildHadalFightResult(::System::Int32 battleId, ::KJFCNACELEB* data)
-		{
-			return ((::EDOKGCBMFKB*(*)(::PVOID, ::System::Int32, ::KJFCNACELEB*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDHADALFIGHTRESULT_OFFSET))(this, battleId, data);
-		}
-
-		::GINHAMIGDNA* CaptureBattleStatistics(::System::Int32 battleId, ::System::Int32 fightResult, ::System::Int32 ranking, ::System::Boolean resetFpsRecord)
-		{
-			return ((::GINHAMIGDNA*(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_CAPTUREBATTLESTATISTICS_OFFSET))(this, battleId, fightResult, ranking, resetFpsRecord);
-		}
-
-		::BFDPHPKLIID* BuildRoomSettlementRequest(::EDOKGCBMFKB* snapshot, ::HJHKEDBIPPK endFightType, ::System::Nullable_1<::System::Int32> elapsedSeconds)
-		{
-			return ((::BFDPHPKLIID*(*)(::PVOID, ::EDOKGCBMFKB*, ::HJHKEDBIPPK, ::System::Nullable_1<::System::Int32>))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDROOMSETTLEMENTREQUEST_OFFSET))(this, snapshot, endFightType, elapsedSeconds);
-		}
-
-		::System::Void AddBattleRankRecords(::HONELGHKKEC* detail, ::System::Collections::Generic::List_1<::System::Int32>* itemIds, ::AGMBKJCEJMN status)
-		{
-			return ((::System::Void(*)(::PVOID, ::HONELGHKKEC*, ::System::Collections::Generic::List_1<::System::Int32>*, ::AGMBKJCEJMN))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_ADDBATTLERANKRECORDS_OFFSET))(this, detail, itemIds, status);
-		}
-
-		::HDBIKLMCCCK* BuildEndBigSceneDungeonRequest(::KJFCNACELEB* data, ::EDOKGCBMFKB* fightResultSnapshot)
-		{
-			return ((::HDBIKLMCCCK*(*)(::PVOID, ::KJFCNACELEB*, ::EDOKGCBMFKB*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_BUILDENDBIGSCENEDUNGEONREQUEST_OFFSET))(this, data, fightResultSnapshot);
-		}
-
-		::System::Void RequestActionFromResult(::PJNHLNABMDA* presentation, ::System::Boolean restart)
-		{
-			return ((::System::Void(*)(::PVOID, ::PJNHLNABMDA*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_REQUESTACTIONFROMRESULT_OFFSET))(this, presentation, restart);
-		}
-
-		::System::Void FillCommonBattleFields(::EDOKGCBMFKB* result, ::FCNECNPCJPO* statistic)
-		{
-			return ((::System::Void(*)(::PVOID, ::EDOKGCBMFKB*, ::FCNECNPCJPO*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCOMMONBATTLEFIELDS_OFFSET))(this, result, statistic);
-		}
-
-		::System::Void FillConditionStatistics(::EDOKGCBMFKB* result)
-		{
-			return ((::System::Void(*)(::PVOID, ::EDOKGCBMFKB*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCONDITIONSTATISTICS_OFFSET))(this, result);
-		}
-
-		::System::Void FillChallengeResults(::EDOKGCBMFKB* result)
-		{
-			return ((::System::Void(*)(::PVOID, ::EDOKGCBMFKB*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLCHALLENGERESULTS_OFFSET))(this, result);
-		}
-
-		::System::Void FillFinishedQuests(::EDOKGCBMFKB* result)
-		{
-			return ((::System::Void(*)(::PVOID, ::EDOKGCBMFKB*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLFINISHEDQUESTS_OFFSET))(this, result);
-		}
-
-		::System::Void FillBattleRankDetail(::EDOKGCBMFKB* result)
-		{
-			return ((::System::Void(*)(::PVOID, ::EDOKGCBMFKB*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLBATTLERANKDETAIL_OFFSET))(this, result);
-		}
-
-		::System::Void FillFightItems(::EDOKGCBMFKB* result)
-		{
-			return ((::System::Void(*)(::PVOID, ::EDOKGCBMFKB*))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_FILLFIGHTITEMS_OFFSET))(this, result);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_HADALSETTLEMENTSUBSYSTEM_TRYBEGINTIMEOUTPERFORM_OFFSET))(this);
 		}
 
 		::System::Void __base_RegisterEventSystemCallBack()

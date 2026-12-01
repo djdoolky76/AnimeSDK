@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-#include "unitysdk/LKBDBNHPFGK.h"
+#include "unitysdk/DKKBFPKCFJN.h"
 
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CAMERAS_ENTITYCAMERAVIEWCONFIGBYANISOTROPICSTRETCH_PKOGNPKCHHE_OFFSET UNITYSDK_OFFSET(0x11E69450)
-#define MOLEMOLE_CAMERAS_ENTITYCAMERAVIEWCONFIGBYANISOTROPICSTRETCH__CTOR_OFFSET UNITYSDK_OFFSET(0x11E69360)
+#define MOLEMOLE_CAMERAS_ENTITYCAMERAVIEWCONFIGBYANISOTROPICSTRETCH_AOMOFJPKLFK_OFFSET UNITYSDK_OFFSET(0x1363C5E0)
+#define MOLEMOLE_CAMERAS_ENTITYCAMERAVIEWCONFIGBYANISOTROPICSTRETCH__CTOR_OFFSET UNITYSDK_OFFSET(0x1363C4F0)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int EntityCameraViewConfigByAnisotropicStretch_TypeDefinitionIndex = 90808;
+	inline static constexpr unsigned int EntityCameraViewConfigByAnisotropicStretch_TypeDefinitionIndex = 82972;
 
 	class EntityCameraViewConfigByAnisotropicStretch : public ::System::Object
 	{
@@ -33,9 +33,9 @@ namespace MoleMole::Cameras
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ENTITYCAMERAVIEWCONFIGBYANISOTROPICSTRETCH__CTOR_OFFSET))(this);
 		}
 
-		::System::Void PKOGNPKCHHE(::System::UInt32 BKLGNCBNEGM, ::LKBDBNHPFGK& DENJNGAAIME)
+		::System::Void AOMOFJPKLFK(::System::UInt32 HJCGMCBJIIM, ::DKKBFPKCFJN& LJGNDFNFGLK)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::LKBDBNHPFGK&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ENTITYCAMERAVIEWCONFIGBYANISOTROPICSTRETCH_PKOGNPKCHHE_OFFSET))(this, BKLGNCBNEGM, DENJNGAAIME);
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::DKKBFPKCFJN&))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ENTITYCAMERAVIEWCONFIGBYANISOTROPICSTRETCH_AOMOFJPKLFK_OFFSET))(this, HJCGMCBJIIM, LJGNDFNFGLK);
 		}
 	};
 }

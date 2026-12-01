@@ -3,12 +3,12 @@
 
 namespace MoleMole { class ChessEntity; }
 
-#define MOLEMOLE_FLOWCANVAS_HACKERSUMVIRUS_INVOKE_OFFSET UNITYSDK_OFFSET(0x12B311C0)
-#define MOLEMOLE_FLOWCANVAS_HACKERSUMVIRUS__CTOR_OFFSET UNITYSDK_OFFSET(0x12B31280)
+#define MOLEMOLE_FLOWCANVAS_HACKERSUMVIRUS_INVOKE_OFFSET UNITYSDK_OFFSET(0x14EE0800)
+#define MOLEMOLE_FLOWCANVAS_HACKERSUMVIRUS__CTOR_OFFSET UNITYSDK_OFFSET(0x14EE08C0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int HackerSumVirus_TypeDefinitionIndex = 57437;
+	inline static constexpr unsigned int HackerSumVirus_TypeDefinitionIndex = 44126;
 
 	class HackerSumVirus
 	{

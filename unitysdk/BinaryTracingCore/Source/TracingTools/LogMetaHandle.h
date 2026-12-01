@@ -3,11 +3,11 @@
 #include "unitysdk/System/Guid.h"
 #include "unitysdk/System/Object.h"
 
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGMETAHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA345F0)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGMETAHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x211C6500)
 
 namespace BinaryTracingCore::Source::TracingTools
 {
-	inline static constexpr unsigned int LogMetaHandle_TypeDefinitionIndex = 34141;
+	inline static constexpr unsigned int LogMetaHandle_TypeDefinitionIndex = 35049;
 
 	class LogMetaHandle : public ::System::Object
 	{

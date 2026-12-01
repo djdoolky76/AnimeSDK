@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnCancelHandler_TypeDefinitionIndex = 31507;
+	inline static constexpr unsigned int IAsyncOnCancelHandler_TypeDefinitionIndex = 32415;
 
 	class IAsyncOnCancelHandler
 	{

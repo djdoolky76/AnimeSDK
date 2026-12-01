@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace SGF::SEvent
 {
-	inline static constexpr unsigned int DelegateChain_2_TypeDefinitionIndex = 8391;
+	inline static constexpr unsigned int DelegateChain_2_TypeDefinitionIndex = 8286;
 
 	template <typename T1, typename T2>
 	class DelegateChain_2 : public ::System::Object

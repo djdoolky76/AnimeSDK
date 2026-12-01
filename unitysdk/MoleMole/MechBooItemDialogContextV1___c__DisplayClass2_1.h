@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV1___C__DISPLAYCLASS2_1__CTOR_OFFSET UNITYSDK_OFFSET(0x139EEBD0)
-#define MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV1___C__DISPLAYCLASS2_1__GETPARTBUILDLIST_B__2_OFFSET UNITYSDK_OFFSET(0x139EEBE0)
+#define MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV1___C__DISPLAYCLASS2_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1725F430)
+#define MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV1___C__DISPLAYCLASS2_1__GETPARTBUILDLIST_B__2_OFFSET UNITYSDK_OFFSET(0x1725F440)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MechBooItemDialogContextV1___c__DisplayClass2_1_TypeDefinitionIndex = 52262;
+	inline static constexpr unsigned int MechBooItemDialogContextV1___c__DisplayClass2_1_TypeDefinitionIndex = 41878;
 
 	template <typename T>
 	class MechBooItemDialogContextV1___c__DisplayClass2_1 : public ::System::Object

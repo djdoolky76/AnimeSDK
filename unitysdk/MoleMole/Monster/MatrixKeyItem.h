@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::Monster
 {
-	inline static constexpr unsigned int MatrixKeyItem_TypeDefinitionIndex = 73253;
+	inline static constexpr unsigned int MatrixKeyItem_TypeDefinitionIndex = 77878;
 
 	struct alignas(8) MatrixKeyItem
 	{

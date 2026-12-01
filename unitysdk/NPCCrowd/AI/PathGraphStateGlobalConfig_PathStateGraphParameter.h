@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphStateGlobalConfig_PathStateGraphParameter_TypeDefinitionIndex = 82187;
+	inline static constexpr unsigned int PathGraphStateGlobalConfig_PathStateGraphParameter_TypeDefinitionIndex = 66523;
 
 	struct alignas(4) PathGraphStateGlobalConfig_PathStateGraphParameter
 	{

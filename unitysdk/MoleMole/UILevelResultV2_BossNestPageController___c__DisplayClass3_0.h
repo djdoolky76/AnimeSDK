@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BPNGLLLIMDC;
+class EAOOEDEMJAA;
 namespace MoleMole { class UILevelResultV2_BossNestPageController; }
 
-#define MOLEMOLE_UILEVELRESULTV2_BOSSNESTPAGECONTROLLER___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18CFFDB0)
-#define MOLEMOLE_UILEVELRESULTV2_BOSSNESTPAGECONTROLLER___C__DISPLAYCLASS3_0__OKBTNFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x18CFFDC0)
+#define MOLEMOLE_UILEVELRESULTV2_BOSSNESTPAGECONTROLLER___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2FCDD0)
+#define MOLEMOLE_UILEVELRESULTV2_BOSSNESTPAGECONTROLLER___C__DISPLAYCLASS3_0__OKBTNFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x1A2FCDE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelResultV2_BossNestPageController___c__DisplayClass3_0_TypeDefinitionIndex = 86977;
+	inline static constexpr unsigned int UILevelResultV2_BossNestPageController___c__DisplayClass3_0_TypeDefinitionIndex = 50912;
 
 	class UILevelResultV2_BossNestPageController___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UILevelResultV2_BossNestPageController* __4__this; // 0x10
-		::BPNGLLLIMDC* abyssModel; // 0x18
+		::EAOOEDEMJAA* abyssModel; // 0x10
+		::MoleMole::UILevelResultV2_BossNestPageController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

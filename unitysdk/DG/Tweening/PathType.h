@@ -3,7 +3,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int PathType_TypeDefinitionIndex = 27887;
+	inline static constexpr unsigned int PathType_TypeDefinitionIndex = 28783;
 
 	enum class PathType : ::System::Int32
 	{

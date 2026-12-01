@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABLevelPageController_EOnUIOpenSelectType_TypeDefinitionIndex = 85272;
+	inline static constexpr unsigned int UIRABLevelPageController_EOnUIOpenSelectType_TypeDefinitionIndex = 74958;
 
 	enum class UIRABLevelPageController_EOnUIOpenSelectType : ::System::Int32
 	{
-		SelectTowerFloorAndFallbackToHighestUnlockLevel = 3,
+		NoSelect = 0,
 		SelectTowerFloor = 2,
 		UnlockedHighestLevel = 1,
-		NoSelect = 0,
+		SelectTowerFloorAndFallbackToHighestUnlockLevel = 3,
 	};
 }

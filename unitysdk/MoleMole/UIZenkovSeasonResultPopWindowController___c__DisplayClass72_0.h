@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class DJPEEJFNCHL;
+class NHBDBMHJDCI;
 
-#define MOLEMOLE_UIZENKOVSEASONRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS72_0__CTOR_OFFSET UNITYSDK_OFFSET(0xE542D50)
-#define MOLEMOLE_UIZENKOVSEASONRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS72_0__LOADMEDALPREFAB_B__0_OFFSET UNITYSDK_OFFSET(0xE542D60)
+#define MOLEMOLE_UIZENKOVSEASONRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS72_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17395CB0)
+#define MOLEMOLE_UIZENKOVSEASONRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS72_0__LOADMEDALPREFAB_B__0_OFFSET UNITYSDK_OFFSET(0x17395CC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovSeasonResultPopWindowController___c__DisplayClass72_0_TypeDefinitionIndex = 49156;
+	inline static constexpr unsigned int UIZenkovSeasonResultPopWindowController___c__DisplayClass72_0_TypeDefinitionIndex = 75743;
 
 	class UIZenkovSeasonResultPopWindowController___c__DisplayClass72_0 : public ::System::Object
 	{
@@ -21,9 +21,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVSEASONRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS72_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _LoadMedalPrefab_b__0(::DJPEEJFNCHL* x)
+		::System::Boolean _LoadMedalPrefab_b__0(::NHBDBMHJDCI* x)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::DJPEEJFNCHL*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVSEASONRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS72_0__LOADMEDALPREFAB_B__0_OFFSET))(this, x);
+			return ((::System::Boolean(*)(::PVOID, ::NHBDBMHJDCI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVSEASONRESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS72_0__LOADMEDALPREFAB_B__0_OFFSET))(this, x);
 		}
 	};
 }

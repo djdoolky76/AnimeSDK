@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LightType_TypeDefinitionIndex = 5219;
+	inline static constexpr unsigned int LightType_TypeDefinitionIndex = 5220;
 
 	enum class LightType : ::System::Int32
 	{

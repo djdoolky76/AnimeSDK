@@ -4,7 +4,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int BrentsRoot_TypeDefinitionIndex = 34980;
+	inline static constexpr unsigned int BrentsRoot_TypeDefinitionIndex = 35888;
 
 	struct alignas(4) BrentsRoot
 	{

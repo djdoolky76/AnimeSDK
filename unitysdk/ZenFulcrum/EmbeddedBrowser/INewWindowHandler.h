@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int INewWindowHandler_TypeDefinitionIndex = 32782;
+	inline static constexpr unsigned int INewWindowHandler_TypeDefinitionIndex = 33690;
 
 	class INewWindowHandler
 	{

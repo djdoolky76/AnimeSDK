@@ -1,0 +1,27 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/LFCLANOBDAO.h"
+#include "unitysdk/NFKPFJKIFHH.h"
+
+class JDDMEGEJELF;
+class KOLEKOKOALN;
+
+#define IHIGENJAJBP_FDGOMOAKJLK_OFFSET UNITYSDK_OFFSET(0x1A1373C0)
+#define IHIGENJAJBP_OBAMPDBLLAH_OFFSET UNITYSDK_OFFSET(0x1A1374E0)
+
+inline static constexpr unsigned int IHIGENJAJBP_TypeDefinitionIndex = 94452;
+
+class IHIGENJAJBP : public ::System::Object
+{
+public:
+	static ::NFKPFJKIFHH FDGOMOAKJLK(::System::Int32 CPHJOACCOKO, ::JDDMEGEJELF* IKJAAIHNMDF)
+	{
+		return ((::NFKPFJKIFHH(*)(::System::Int32, ::JDDMEGEJELF*))((::PBYTE)hIl2Cpp + IHIGENJAJBP_FDGOMOAKJLK_OFFSET))(CPHJOACCOKO, IKJAAIHNMDF);
+	}
+
+	static ::LFCLANOBDAO OBAMPDBLLAH(::KOLEKOKOALN* PHHDCIKMJBO, ::JDDMEGEJELF* IKJAAIHNMDF)
+	{
+		return ((::LFCLANOBDAO(*)(::KOLEKOKOALN*, ::JDDMEGEJELF*))((::PBYTE)hIl2Cpp + IHIGENJAJBP_OBAMPDBLLAH_OFFSET))(PHHDCIKMJBO, IKJAAIHNMDF);
+	}
+};

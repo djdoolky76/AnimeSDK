@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::HoYoUI
 {
-	inline static constexpr unsigned int SerializableDictionary_2_TypeDefinitionIndex = 35762;
+	inline static constexpr unsigned int SerializableDictionary_2_TypeDefinitionIndex = 36677;
 
 	template <typename T1, typename T2>
 	class SerializableDictionary_2

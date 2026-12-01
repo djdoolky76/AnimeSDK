@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MAINCITYSCREENPLAYERPREVIEWINIT__CTOR_OFFSET UNITYSDK_OFFSET(0x14331B60)
+#define MOLEMOLE_MAINCITYSCREENPLAYERPREVIEWINIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1319B6D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MainCityScreenPlayerPreviewInit_TypeDefinitionIndex = 74094;
+	inline static constexpr unsigned int MainCityScreenPlayerPreviewInit_TypeDefinitionIndex = 61675;
 
 	class MainCityScreenPlayerPreviewInit : public ::UnityEngine::MonoBehaviour
 	{

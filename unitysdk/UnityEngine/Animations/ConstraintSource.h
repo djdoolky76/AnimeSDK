@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Transform; }
 
-#define UNITYENGINE_ANIMATIONS_CONSTRAINTSOURCE_GET_SOURCETRANSFORM_OFFSET UNITYSDK_OFFSET(0x282350)
-#define UNITYENGINE_ANIMATIONS_CONSTRAINTSOURCE_SET_SOURCETRANSFORM_OFFSET UNITYSDK_OFFSET(0x358B00)
+#define UNITYENGINE_ANIMATIONS_CONSTRAINTSOURCE_GET_SOURCETRANSFORM_OFFSET UNITYSDK_OFFSET(0x2A8C30)
+#define UNITYENGINE_ANIMATIONS_CONSTRAINTSOURCE_SET_SOURCETRANSFORM_OFFSET UNITYSDK_OFFSET(0x38A6C0)
 
 namespace UnityEngine::Animations
 {
-	inline static constexpr unsigned int ConstraintSource_TypeDefinitionIndex = 6703;
+	inline static constexpr unsigned int ConstraintSource_TypeDefinitionIndex = 6706;
 
 	struct alignas(8) ConstraintSource
 	{

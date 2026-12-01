@@ -5,12 +5,12 @@
 #include "unitysdk/NPCCrowd/Ability/FNPCMontageDataFragment.h"
 #include "unitysdk/NPCCrowd/Ability/FNPCMontageLayerFragment.h"
 
-#define NPCCROWD_ABILITY_FNPCMONTAGEDATAFRAGMENTEXTENSIONS_GETLAYERREF_1_OFFSET UNITYSDK_OFFSET(0x10DB3150)
-#define NPCCROWD_ABILITY_FNPCMONTAGEDATAFRAGMENTEXTENSIONS_GETLAYERREF_OFFSET UNITYSDK_OFFSET(0x10DB2FC0)
+#define NPCCROWD_ABILITY_FNPCMONTAGEDATAFRAGMENTEXTENSIONS_GETLAYERREF_1_OFFSET UNITYSDK_OFFSET(0x1410EE30)
+#define NPCCROWD_ABILITY_FNPCMONTAGEDATAFRAGMENTEXTENSIONS_GETLAYERREF_OFFSET UNITYSDK_OFFSET(0x1410ECA0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int FNPCMontageDataFragmentExtensions_TypeDefinitionIndex = 67998;
+	inline static constexpr unsigned int FNPCMontageDataFragmentExtensions_TypeDefinitionIndex = 67362;
 
 	class FNPCMontageDataFragmentExtensions : public ::System::Object
 	{

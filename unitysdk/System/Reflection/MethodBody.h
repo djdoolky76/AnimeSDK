@@ -5,7 +5,7 @@
 namespace System::Reflection { class ExceptionHandlingClause; }
 namespace System::Reflection { class LocalVariableInfo; }
 
-#define SYSTEM_REFLECTION_METHODBODY_METHOD_0_OFFSET UNITYSDK_OFFSET(0x1DF816C0)
+#define SYSTEM_REFLECTION_METHODBODY_METHOD_0_OFFSET UNITYSDK_OFFSET(0x1F56D710)
 
 namespace System::Reflection
 {

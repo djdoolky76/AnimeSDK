@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int WanderMove_SideType_TypeDefinitionIndex = 63427;
+	inline static constexpr unsigned int WanderMove_SideType_TypeDefinitionIndex = 56185;
 
 	enum class WanderMove_SideType : ::System::Int32
 	{
 		Right = 1,
-		None = 0,
 		Left = 2,
+		None = 0,
 	};
 }

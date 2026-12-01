@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AudioRolloffMode_TypeDefinitionIndex = 17906;
+	inline static constexpr unsigned int AudioRolloffMode_TypeDefinitionIndex = 18337;
 
 	enum class AudioRolloffMode : ::System::Int32
 	{

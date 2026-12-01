@@ -14,11 +14,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/MoleMole/InputActionEvent.h"
 
-class BPHGNMNLLHF;
-class EMNHDPCCAEG;
-class HBCHFHIEJDH;
-class HGAJKHIMKJP;
-class KJIEDDLNJFC;
+class AAAGALCACMN;
+class LLCDNGJDBDO;
+class MGJLEMJFECB;
+class OMAEGAOCBAK;
+class PAKLEJFAFML;
 namespace MoleMole { class MonoGamepadModule; }
 namespace MoleMole { class UIControlReference; }
 namespace MoleMole { class UIControllerContextBase; }
@@ -33,228 +33,228 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_AHNMJLDGKPD_OFFSET UNITYSDK_OFFSET(0x18EA6A00)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ALNLIGMBMLM_OFFSET UNITYSDK_OFFSET(0x18EA6890)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_AMLDFNGLDJA_OFFSET UNITYSDK_OFFSET(0x18EA7050)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_BBBFGEANPNC_OFFSET UNITYSDK_OFFSET(0x18EA9A00)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_BDAOBOHFPOE_OFFSET UNITYSDK_OFFSET(0x18EA5860)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_BHCNMKAFFNI_OFFSET UNITYSDK_OFFSET(0x18EA1780)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_CDKGBEHACPJ_OFFSET UNITYSDK_OFFSET(0x18EA8290)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_CHEBNJKNHMG_OFFSET UNITYSDK_OFFSET(0x18EA6BE0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_CHECKITEMISCALLINGCARDRECURSION_OFFSET UNITYSDK_OFFSET(0x18EA5530)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_CKPLHNNDOHM_OFFSET UNITYSDK_OFFSET(0x18EA9480)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_DDOAOHIDGHB_OFFSET UNITYSDK_OFFSET(0x18EA9DB0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_DNEOHGDNFEP_OFFSET UNITYSDK_OFFSET(0x18EAA290)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_EAIHOONAJGD_OFFSET UNITYSDK_OFFSET(0x18EA8040)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_EEAGCCDHNNM_OFFSET UNITYSDK_OFFSET(0x18EA8EA0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_EGFGDCOEALF_OFFSET UNITYSDK_OFFSET(0x18EA9200)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_EOINONLFNGK_OFFSET UNITYSDK_OFFSET(0x18EA7700)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FFDCNIGNBBN_OFFSET UNITYSDK_OFFSET(0x18EA9280)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FIBOBFIFFGJ_OFFSET UNITYSDK_OFFSET(0x18EA9A20)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_HBHIPDHBKJK_OFFSET UNITYSDK_OFFSET(0x18EA77E0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_HDLAPJOAEAB_OFFSET UNITYSDK_OFFSET(0x18EA52C0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_HEEJCJLCCHG_OFFSET UNITYSDK_OFFSET(0x18EA9120)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IBPAIOGCHNO_OFFSET UNITYSDK_OFFSET(0x18EAA480)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IHIBGFMMIGL_OFFSET UNITYSDK_OFFSET(0x18EA7DF0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ILMPBPKDHJM_OFFSET UNITYSDK_OFFSET(0x18EA3DB0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IPGJAENGJID_OFFSET UNITYSDK_OFFSET(0x18EA8120)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ISTRAININGROOM_OFFSET UNITYSDK_OFFSET(0x18EA2250)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_JLHFGMJMMCJ_OFFSET UNITYSDK_OFFSET(0x18EA5080)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KAEOAENHJCG_OFFSET UNITYSDK_OFFSET(0x18EAA4E0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KMANAHAGKJL_OFFSET UNITYSDK_OFFSET(0x18EA6A10)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KMINCIEACCK_OFFSET UNITYSDK_OFFSET(0x18EAA3E0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_LBGAIMJHHMJ_OFFSET UNITYSDK_OFFSET(0x18EA4190)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_LFMNGIOPFPP_OFFSET UNITYSDK_OFFSET(0x18EA4EC0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_MCILACCDNJI_OFFSET UNITYSDK_OFFSET(0x18EAA490)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_MHDMCBKHEDC_OFFSET UNITYSDK_OFFSET(0x18EA9AA0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_MJNHAGPJCHK_OFFSET UNITYSDK_OFFSET(0x18EA7E40)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_NCDMBFMPDBF_OFFSET UNITYSDK_OFFSET(0x18EA8960)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_NJICDFCNIGK_OFFSET UNITYSDK_OFFSET(0x18EA3DF0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OGPOMLGDPKH_OFFSET UNITYSDK_OFFSET(0x18EA8B70)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x18EA2370)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONGAMEPADMODULETRYOVERRIDENEXTSELECTINDEX_OFFSET UNITYSDK_OFFSET(0x18EA50D0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONHIDE_OFFSET UNITYSDK_OFFSET(0x18EA2120)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONINPUTACTION_OFFSET UNITYSDK_OFFSET(0x18EA2460)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONLAYOUTPLATFORMCHANGED_OFFSET UNITYSDK_OFFSET(0x18EA4FB0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x18EA1DD0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONUICLOSE_OFFSET UNITYSDK_OFFSET(0x18EA1C80)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x18EA5C70)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x18EA1440)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x18EA1A90)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OPMLOEHBMPE_OFFSET UNITYSDK_OFFSET(0x18EA7C20)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PDKCHDBODJB_OFFSET UNITYSDK_OFFSET(0x18EA2050)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PFGICLKACBK_OFFSET UNITYSDK_OFFSET(0x18EA9950)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PLAYMASKFADEIN_OFFSET UNITYSDK_OFFSET(0x18EA5410)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_SETCLOSEACTION_OFFSET UNITYSDK_OFFSET(0x18EA2400)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_UPDATELENTICULAR_OFFSET UNITYSDK_OFFSET(0x18EA45F0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0x18EA3E70)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x18EA62D0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x18EA6020)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x18EA6360)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONGAMEPADMODULETRYOVERRIDENEXTSELECTINDEX_OFFSET UNITYSDK_OFFSET(0x18EA63F0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONHIDE_OFFSET UNITYSDK_OFFSET(0x18EA64E0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONINPUTACTION_OFFSET UNITYSDK_OFFSET(0x18EA6570)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONLAYOUTPLATFORMCHANGED_OFFSET UNITYSDK_OFFSET(0x18EA65A0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x18EA6630)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONUICLOSE_OFFSET UNITYSDK_OFFSET(0x18EA66D0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x18EA66E0)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x18EA6770)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x18EA6800)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ADGBNBFEFDL_OFFSET UNITYSDK_OFFSET(0x1A5AC5E0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_AKPBKCPLEBD_OFFSET UNITYSDK_OFFSET(0x1A5AC930)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_AOAGNMILNCN_OFFSET UNITYSDK_OFFSET(0x1A5AA930)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_BACEDMKGNGO_OFFSET UNITYSDK_OFFSET(0x1A5ABC40)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_BPKDPDKIECP_OFFSET UNITYSDK_OFFSET(0x1A5AB8D0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_CHECKITEMISCALLINGCARDRECURSION_OFFSET UNITYSDK_OFFSET(0x1A5A7F40)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_CNOHHBCJKHI_OFFSET UNITYSDK_OFFSET(0x1A5AAF80)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_DDIIPJIKFKH_OFFSET UNITYSDK_OFFSET(0x1A5A8270)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ELJPIOJBNKI_OFFSET UNITYSDK_OFFSET(0x1A5AB740)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ENKGLCBJMLL_OFFSET UNITYSDK_OFFSET(0x1A5ABB20)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FAJOGEOPNDJ_OFFSET UNITYSDK_OFFSET(0x1A5AA130)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FDEBBCLHHDA_OFFSET UNITYSDK_OFFSET(0x1A5A7A90)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FHFFKHMPONB_OFFSET UNITYSDK_OFFSET(0x1A5A92B0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FHPJMDICFNI_OFFSET UNITYSDK_OFFSET(0x1A5AB080)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_GCPLDADNKNM_OFFSET UNITYSDK_OFFSET(0x1A5AB330)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_GELHNJNGDEL_OFFSET UNITYSDK_OFFSET(0x1A5A7CD0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_GLNFKBLBMOK_OFFSET UNITYSDK_OFFSET(0x1A5A9F20)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_HNGMPAJDJJK_OFFSET UNITYSDK_OFFSET(0x1A5A9330)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_HPHKOJLEMII_OFFSET UNITYSDK_OFFSET(0x1A5A9850)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IAMECCILDLL_OFFSET UNITYSDK_OFFSET(0x1A5ACE50)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IBHICHOEPDE_OFFSET UNITYSDK_OFFSET(0x1A5A78D0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IFPPOFBCCHB_OFFSET UNITYSDK_OFFSET(0x1A5A4120)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IIGMFMLNBGI_OFFSET UNITYSDK_OFFSET(0x1A5ABCB0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ISTRAININGROOM_OFFSET UNITYSDK_OFFSET(0x1A5A4BF0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_JGBHAPDCDMB_OFFSET UNITYSDK_OFFSET(0x1A5AC730)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_JNEBEJMAPDE_OFFSET UNITYSDK_OFFSET(0x1A5A9800)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_JOLJFBACFEL_OFFSET UNITYSDK_OFFSET(0x1A5AA450)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KBBMOCBBHDG_OFFSET UNITYSDK_OFFSET(0x1A5ABC60)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KHHIHGDCEKB_OFFSET UNITYSDK_OFFSET(0x1A5A6800)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KIEMPAOPOEL_OFFSET UNITYSDK_OFFSET(0x1A5A49F0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KNBDCKMIKCG_OFFSET UNITYSDK_OFFSET(0x1A5A6BA0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_LIMNAOAGMLG_OFFSET UNITYSDK_OFFSET(0x1A5ACFC0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_NCEEGOJECII_OFFSET UNITYSDK_OFFSET(0x1A5ACD70)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OHJGFKIOPKK_OFFSET UNITYSDK_OFFSET(0x1A5A67C0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OJMPIKDOBPC_OFFSET UNITYSDK_OFFSET(0x1A5ABBC0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OKOJOHPJAPP_OFFSET UNITYSDK_OFFSET(0x1A5AA140)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1A5A4D80)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONGAMEPADMODULETRYOVERRIDENEXTSELECTINDEX_OFFSET UNITYSDK_OFFSET(0x1A5A7AE0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONHIDE_OFFSET UNITYSDK_OFFSET(0x1A5A4AC0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONINPUTACTION_OFFSET UNITYSDK_OFFSET(0x1A5A4E70)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONLAYOUTPLATFORMCHANGED_OFFSET UNITYSDK_OFFSET(0x1A5A79C0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1A5A4770)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONUICLOSE_OFFSET UNITYSDK_OFFSET(0x1A5A4620)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1A5A8670)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1A5A3DE0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1A5A4430)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OOCLAHHEFAK_OFFSET UNITYSDK_OFFSET(0x1A5AB9B0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PDPMEDHFFMG_OFFSET UNITYSDK_OFFSET(0x1A5AAB10)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PEMKHBDLFLP_OFFSET UNITYSDK_OFFSET(0x1A5ABF30)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PLAYMASKFADEIN_OFFSET UNITYSDK_OFFSET(0x1A5A7E20)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PLDJMBCGLOE_OFFSET UNITYSDK_OFFSET(0x1A5AB130)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PMGDOLEHPFH_OFFSET UNITYSDK_OFFSET(0x1A5AB660)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_SETCLOSEACTION_OFFSET UNITYSDK_OFFSET(0x1A5A4E10)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_UPDATELENTICULAR_OFFSET UNITYSDK_OFFSET(0x1A5A7000)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1A5A6880)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A5A8CD0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5A8A20)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1A5A8D80)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONGAMEPADMODULETRYOVERRIDENEXTSELECTINDEX_OFFSET UNITYSDK_OFFSET(0x1A5A8E10)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONHIDE_OFFSET UNITYSDK_OFFSET(0x1A5A8F00)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONINPUTACTION_OFFSET UNITYSDK_OFFSET(0x1A5A8F90)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONLAYOUTPLATFORMCHANGED_OFFSET UNITYSDK_OFFSET(0x1A5A8FC0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1A5A9050)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONUICLOSE_OFFSET UNITYSDK_OFFSET(0x1A5A90F0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1A5A9100)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1A5A9190)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1A5A9220)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMindscapeWidgetController_TypeDefinitionIndex = 40355;
+	inline static constexpr unsigned int UIMindscapeWidgetController_TypeDefinitionIndex = 73378;
 
 	class UIMindscapeWidgetController : public ::MoleMole::UIWidgetController
 	{
 	public:
-		static ::System::Boolean* StaticGet_IsGyroscopeUseDamp()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF050);
-		}
 		static ::System::Boolean* StaticGet_IsStickUseDamp()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF051);
-		}
-		static ::System::Single* StaticGet_DampRate()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF054);
-		}
-		static ::MoleMole::UIMindscapeWidgetController_EGyroType* StaticGet_GyroType()
-		{
-			return (::MoleMole::UIMindscapeWidgetController_EGyroType*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF058);
-		}
-		static ::System::Single* StaticGet_GyroscopeRateY()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF05C);
-		}
-		static ::System::Single* StaticGet_StickMoveRate()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF060);
-		}
-		static ::System::Single* StaticGet_StickMoveThesholdSqr()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF064);
-		}
-		static ::System::Single* StaticGet_PcLerpSpeedMin()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF068);
-		}
-		static ::MoleMole::UIMindscapeWidgetController_ECardClampType* StaticGet_CardClampType()
-		{
-			return (::MoleMole::UIMindscapeWidgetController_ECardClampType*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF06C);
-		}
-		static ::System::Single* StaticGet_GyroscopeSpeed()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF070);
-		}
-		static ::MoleMole::UIMindscapeWidgetController_EGyroStickMergeType* StaticGet_GyroStickMergeType()
-		{
-			return (::MoleMole::UIMindscapeWidgetController_EGyroStickMergeType*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF074);
-		}
-		static ::System::Single* StaticGet_StickMoveTheshold()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF078);
-		}
-		static ::System::Single* StaticGet_GyroscopeRateX()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF07C);
-		}
-		static ::System::Single* StaticGet_AccelIgnoreRate()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF080);
-		}
-		static ::System::Single* StaticGet_StickToGyroTheshold()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF084);
-		}
-		static ::System::Single* StaticGet_PcLerpSpeedPower()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF088);
-		}
-		static ::System::Single* StaticGet_PcLerpSpeedMax()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF08C);
-		}
-		static ::MoleMole::UIMindscapeWidgetController_EStickType* StaticGet_StickType()
-		{
-			return (::MoleMole::UIMindscapeWidgetController_EStickType*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF090);
-		}
-		static ::MoleMole::UIMindscapeWidgetController_EStickState* StaticGet_StickState()
-		{
-			return (::MoleMole::UIMindscapeWidgetController_EStickState*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF094);
-		}
-		static ::UnityEngine::Vector2* StaticGet_PcDragSpeed()
-		{
-			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF098);
-		}
-		static ::System::Single* StaticGet_PCDampRate()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF0A0);
-		}
-		static ::System::Boolean* StaticGet_IsPcResetWhenMouseUp()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF0A4);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FC0);
 		}
 		static ::System::Boolean* StaticGet_UseOldGyroscope()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF0A5);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FC1);
 		}
-		static ::System::Boolean* StaticGet_IsPcUseDamp()
+		static ::System::Boolean* StaticGet_IsPcResetWhenMouseUp()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF0A6);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FC2);
 		}
 		static ::System::Boolean* StaticGet_IsPcUseDrag()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0xF0A7);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FC3);
 		}
-		// static const ::System::Int32 NMBJECJIEDH = 0x5; // 0x0
-		::EMNHDPCCAEG* _view; // 0x2C8
-		::System::Collections::Generic::List_1<::MoleMole::UIMindscapeCutBgController*>* DCAMJLDBANK; // 0x2D0
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>* AAGPALEEJDM; // 0x2D8
-		::System::Collections::Generic::List_1<::MoleMole::UIMindscapeSwitchBtnRowWidgetController*>* PENDLJEPONB; // 0x2E0
-		::MoleMole::UIGeneralToggleWidgetController* FEKLBBDNNJG; // 0x2E8
-		::System::Boolean HJKAEMABJJE; // 0x2F0
+		static ::UnityEngine::Vector2* StaticGet_PcDragSpeed()
+		{
+			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FC4);
+		}
+		static ::MoleMole::UIMindscapeWidgetController_EStickState* StaticGet_StickState()
+		{
+			return (::MoleMole::UIMindscapeWidgetController_EStickState*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FCC);
+		}
+		static ::System::Single* StaticGet_DampRate()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FD0);
+		}
+		static ::System::Single* StaticGet_PcLerpSpeedMin()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FD4);
+		}
+		static ::MoleMole::UIMindscapeWidgetController_EGyroType* StaticGet_GyroType()
+		{
+			return (::MoleMole::UIMindscapeWidgetController_EGyroType*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FD8);
+		}
+		static ::System::Boolean* StaticGet_IsGyroscopeUseDamp()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FDC);
+		}
+		static ::System::Boolean* StaticGet_IsPcUseDamp()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FDD);
+		}
+		static ::System::Single* StaticGet_AccelIgnoreRate()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FE0);
+		}
+		static ::System::Single* StaticGet_GyroscopeRateX()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FE4);
+		}
+		static ::System::Single* StaticGet_GyroscopeSpeed()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FE8);
+		}
+		static ::System::Single* StaticGet_StickMoveRate()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FEC);
+		}
+		static ::System::Single* StaticGet_PCDampRate()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FF0);
+		}
+		static ::System::Single* StaticGet_GyroscopeRateY()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FF4);
+		}
+		static ::System::Single* StaticGet_PcLerpSpeedPower()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FF8);
+		}
+		static ::MoleMole::UIMindscapeWidgetController_EGyroStickMergeType* StaticGet_GyroStickMergeType()
+		{
+			return (::MoleMole::UIMindscapeWidgetController_EGyroStickMergeType*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x11FFC);
+		}
+		static ::MoleMole::UIMindscapeWidgetController_ECardClampType* StaticGet_CardClampType()
+		{
+			return (::MoleMole::UIMindscapeWidgetController_ECardClampType*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x12000);
+		}
+		static ::System::Single* StaticGet_PcLerpSpeedMax()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x12004);
+		}
+		static ::System::Single* StaticGet_StickToGyroTheshold()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x12008);
+		}
+		static ::MoleMole::UIMindscapeWidgetController_EStickType* StaticGet_StickType()
+		{
+			return (::MoleMole::UIMindscapeWidgetController_EStickType*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x1200C);
+		}
+		static ::System::Single* StaticGet_StickMoveTheshold()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x12010);
+		}
+		static ::System::Single* StaticGet_StickMoveThesholdSqr()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(UIMindscapeWidgetController_TypeDefinitionIndex)->GetStaticField(0x12014);
+		}
+		// static const ::System::Int32 LBAKMKPKEBI = 0x5; // 0x0
+		::PAKLEJFAFML* _view; // 0x2B8
+		::System::Collections::Generic::List_1<::MoleMole::UIMindscapeCutBgController*>* EJHKCIFGBAF; // 0x2C0
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>* JAOFEAKJMGE; // 0x2C8
+		::System::Collections::Generic::List_1<::MoleMole::UIMindscapeSwitchBtnRowWidgetController*>* JDFMLBJFAFF; // 0x2D0
+		::MoleMole::UIGeneralToggleWidgetController* NENDCCIECBG; // 0x2D8
+		::System::Boolean NPPMNAJONJH; // 0x2E0
 		::System::Byte _padding0[0x7];
-		::MoleMole::UIMindscapeCutBgController* JDBJFPBAKCL; // 0x2F8
-		::MoleMole::UIRoleChangeWidgetController* IHNCKHDCLIJ; // 0x300
-		::MoleMole::UIRoleInfoPageContext* KCJFFPCNPGD; // 0x308
-		::BPHGNMNLLHF* NGHCGPEMMHP; // 0x310
-		::System::Boolean DNAOJDHHPIJ; // 0x318
-		::System::Boolean KPAAPKODIEH; // 0x319
-		::System::Boolean IGBGKOMMBKO; // 0x31A
+		::MoleMole::UIMindscapeCutBgController* JDIGOJAAHLJ; // 0x2E8
+		::MoleMole::UIRoleChangeWidgetController* JMEGGDKFEGI; // 0x2F0
+		::MoleMole::UIRoleInfoPageContext* DDKNLABDIHC; // 0x2F8
+		::OMAEGAOCBAK* CAPKHEMJFDF; // 0x300
+		::System::Boolean LACLKFPPAKE; // 0x308
+		::System::Boolean AIGBFPAHAMA; // 0x309
+		::System::Boolean KAJGFBCIOLG; // 0x30A
 		::System::Byte _padding1[0x5];
-		::Il2CppArray<::System::Boolean>* MEBFLACGNOK; // 0x320
-		::System::Action* DCANDBAINGJ; // 0x328
-		::System::Action* AEEIMOBBEFD; // 0x330
-		::System::Boolean DPPJDOMJAIP; // 0x338
+		::Il2CppArray<::System::Boolean>* POAKNPCEFPO; // 0x310
+		::System::Action* BHFCFMEJPJA; // 0x318
+		::System::Action* OGBOHILHBKL; // 0x320
+		::System::Boolean CCDAGCIAIDO; // 0x328
 		::System::Byte _padding2[0x3];
-		::System::Int32 IPAFKEOJEMM; // 0x33C
-		::System::Collections::Generic::List_1<::HGAJKHIMKJP*>* GLOIMHAJJIE; // 0x340
-		::System::String* MLMNCFGIPHM; // 0x348
-		::System::Single KBDKDMMHDFL; // 0x350
-		::Foundation::Coroutine::CoroutineHandle HGIJHODLIBC; // 0x354
-		::System::Single JMEHIFIPDPC; // 0x358
-		::System::Single PANJKMIKBHE; // 0x35C
-		::UnityEngine::Vector2 AFKCFAEINFD; // 0x360
-		::UnityEngine::Vector2 DALLKNPNLGH; // 0x368
-		::System::Nullable_1<::UnityEngine::Quaternion> PODGPIACKLG; // 0x370
+		::System::Int32 KIMPKJOGLBI; // 0x32C
+		::System::Collections::Generic::List_1<::LLCDNGJDBDO*>* KBLFCDIGCEP; // 0x330
+		::System::String* BGKIENKCBJG; // 0x338
+		::System::Single CAGAAKINCOF; // 0x340
+		::Foundation::Coroutine::CoroutineHandle PGJJOKNALHG; // 0x344
+		::System::Single OPNOMGEPPLE; // 0x348
+		::System::Single IAKAMIBLABH; // 0x34C
+		::UnityEngine::Vector2 OEEHIJKJPIM; // 0x350
+		::UnityEngine::Vector2 FJBECJMFEAE; // 0x358
+		::System::Nullable_1<::UnityEngine::Quaternion> FMKDGEENNFM; // 0x360
 		::System::Byte _padding3[0x10];
-		::HBCHFHIEJDH* JDLAOHDBNBG; // 0x388
-		::System::Single FBFIIDHDKIH; // 0x390
-		::System::Single GLMJCKAEGOD; // 0x394
-		::System::Boolean NJIMJFPBDNI; // 0x398
-		::System::Boolean FLCAODMANMB; // 0x399
+		::AAAGALCACMN* PDEAEENPBEL; // 0x378
+		::System::Single INAAMLHALBM; // 0x380
+		::System::Single BAIKBFPIFID; // 0x384
+		::System::Boolean KMLIPGNLDLN; // 0x388
+		::System::Boolean KNEPJAHKPLP; // 0x389
 		::System::Byte _padding4[0x2];
-		::System::Single GFMNJNMFIFE; // 0x39C
-		::UnityEngine::Vector2 JIKNFAJHLJM; // 0x3A0
-		::UnityEngine::Vector2 LLNCBENAGIM; // 0x3A8
-		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* OHHGHIFFKCH; // 0x3B0
-		::System::Single GLGOEDDMBPO; // 0x3B8
-		::UnityEngine::Vector2 CJAFLLNKCBJ; // 0x3BC
-		::UnityEngine::Vector2 ALCNMDJDPDI; // 0x3C4
-		::UnityEngine::Vector2 LCIPAGMJHGP; // 0x3CC
-		::Foundation::Coroutine::CoroutineHandle IBAPDMIAJKM; // 0x3D4
+		::System::Single KEHEGGLDGPN; // 0x38C
+		::UnityEngine::Vector2 JJOGDBABLIN; // 0x390
+		::UnityEngine::Vector2 CNFPDAOMPDK; // 0x398
+		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* CMFHNEGKFNO; // 0x3A0
+		::System::Single MONBLFOJGIB; // 0x3A8
+		::UnityEngine::Vector2 FCKGDPDFMOL; // 0x3AC
+		::UnityEngine::Vector2 IMPNOFLJFEF; // 0x3B4
+		::UnityEngine::Vector2 NBJLPMFNBKG; // 0x3BC
+		::Foundation::Coroutine::CoroutineHandle HLPNCHFIGGJ; // 0x3C4
 
 		::System::Void _ctor()
 		{
@@ -396,199 +396,199 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___BASE_ONUIOPEN_OFFSET))(this, P0);
 		}
 
-		::System::Void ALNLIGMBMLM()
+		::System::Void FHFFKHMPONB(::System::Int32 CCPFNEJPEPE)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ALNLIGMBMLM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FHFFKHMPONB_OFFSET))(this, CCPFNEJPEPE);
 		}
 
-		::System::Void NJICDFCNIGK(::UnityEngine::Vector2 EGEGIMGMJHN)
+		::System::Void KNBDCKMIKCG(::System::Single CLNKAKKJGIA, ::System::Single NOIBMFMJHLC, ::System::Boolean BIEDOENGENG)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_NJICDFCNIGK_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KNBDCKMIKCG_OFFSET))(this, CLNKAKKJGIA, NOIBMFMJHLC, BIEDOENGENG);
 		}
 
-		::UnityEngine::Vector2 AHNMJLDGKPD()
+		::System::Void JNEBEJMAPDE()
 		{
-			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_AHNMJLDGKPD_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_JNEBEJMAPDE_OFFSET))(this);
 		}
 
-		::System::Void PDKCHDBODJB(::System::Boolean IAOJECCOMPN)
+		::System::Void HPHKOJLEMII()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PDKCHDBODJB_OFFSET))(this, IAOJECCOMPN);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_HPHKOJLEMII_OFFSET))(this);
 		}
 
-		::System::Void AMLDFNGLDJA(::System::Boolean CPHDDAGKHLB)
+		::UnityEngine::Vector2 FAJOGEOPNDJ()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_AMLDFNGLDJA_OFFSET))(this, CPHDDAGKHLB);
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FAJOGEOPNDJ_OFFSET))(this);
 		}
 
-		::System::Void EOINONLFNGK()
+		::System::Void OKOJOHPJAPP(::System::Boolean BBPDDIAAEKH)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_EOINONLFNGK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OKOJOHPJAPP_OFFSET))(this, BBPDDIAAEKH);
 		}
 
-		::System::Void HBHIPDHBKJK(::System::Int32 EIFONLCJOPG)
+		::System::Void PDPMEDHFFMG(::System::String* JLKODMCKOLL, ::System::Action* AKCJBLGLNPB)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_HBHIPDHBKJK_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PDPMEDHFFMG_OFFSET))(this, JLKODMCKOLL, AKCJBLGLNPB);
 		}
 
-		::System::Void IHIBGFMMIGL()
+		::System::Boolean AOAGNMILNCN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IHIBGFMMIGL_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_AOAGNMILNCN_OFFSET))(this);
 		}
 
-		::System::Void MJNHAGPJCHK(::System::Int32 EIFONLCJOPG)
+		::System::Void CNOHHBCJKHI()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_MJNHAGPJCHK_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_CNOHHBCJKHI_OFFSET))(this);
 		}
 
-		::System::Boolean OPMLOEHBMPE()
+		::System::Int32 GLNFKBLBMOK(::System::Boolean BBPDDIAAEKH)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OPMLOEHBMPE_OFFSET))(this);
+			return ((::System::Int32(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_GLNFKBLBMOK_OFFSET))(this, BBPDDIAAEKH);
 		}
 
-		::System::Void EAIHOONAJGD()
+		::System::Void FHPJMDICFNI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_EAIHOONAJGD_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FHPJMDICFNI_OFFSET))(this);
 		}
 
-		::System::Single LFMNGIOPFPP(::System::Single CKPGOKHECCH)
+		::System::Void PLDJMBCGLOE(::System::EventArgs* JKPKOLGAMFD)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_LFMNGIOPFPP_OFFSET))(this, CKPGOKHECCH);
+			return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PLDJMBCGLOE_OFFSET))(this, JKPKOLGAMFD);
 		}
 
-		::System::Void IPGJAENGJID()
+		::System::Void GCPLDADNKNM(::MGJLEMJFECB* CCPFNEJPEPE)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IPGJAENGJID_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MGJLEMJFECB*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_GCPLDADNKNM_OFFSET))(this, CCPFNEJPEPE);
 		}
 
-		::System::Boolean ILMPBPKDHJM()
+		::System::Void PMGDOLEHPFH()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ILMPBPKDHJM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PMGDOLEHPFH_OFFSET))(this);
 		}
 
-		::System::Void CDKGBEHACPJ()
+		::System::Void KIEMPAOPOEL(::System::Boolean BBPDDIAAEKH)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_CDKGBEHACPJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KIEMPAOPOEL_OFFSET))(this, BBPDDIAAEKH);
 		}
 
-		::System::Void OGPOMLGDPKH(::KJIEDDLNJFC* EIFONLCJOPG)
+		::System::Void BPKDPDKIECP(::System::Boolean PEAMMBJHFOP, ::System::Boolean NLFNBFBCMCC)
 		{
-			return ((::System::Void(*)(::PVOID, ::KJIEDDLNJFC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OGPOMLGDPKH_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_BPKDPDKIECP_OFFSET))(this, PEAMMBJHFOP, NLFNBFBCMCC);
 		}
 
-		::System::Void EEAGCCDHNNM()
+		::System::Void OOCLAHHEFAK()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_EEAGCCDHNNM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OOCLAHHEFAK_OFFSET))(this);
 		}
 
-		::System::Void EGFGDCOEALF()
+		::System::Void ENKGLCBJMLL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_EGFGDCOEALF_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ENKGLCBJMLL_OFFSET))(this);
 		}
 
-		::System::Void HDLAPJOAEAB()
+		::System::String* ELJPIOJBNKI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_HDLAPJOAEAB_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ELJPIOJBNKI_OFFSET))(this);
 		}
 
-		::System::Void JLHFGMJMMCJ()
+		::System::Single IBHICHOEPDE(::System::Single LHCBBLIBCLL)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_JLHFGMJMMCJ_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IBHICHOEPDE_OFFSET))(this, LHCBBLIBCLL);
 		}
 
-		::System::Void FFDCNIGNBBN(::System::EventArgs* KOIBHLHLMFC)
+		::System::Void GELHNJNGDEL()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FFDCNIGNBBN_OFFSET))(this, KOIBHLHLMFC);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_GELHNJNGDEL_OFFSET))(this);
 		}
 
-		::System::Void CKPLHNNDOHM(::System::Int32 EIFONLCJOPG, ::System::Boolean ONPIMDKPDJB)
+		::System::Void OJMPIKDOBPC()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_CKPLHNNDOHM_OFFSET))(this, EIFONLCJOPG, ONPIMDKPDJB);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OJMPIKDOBPC_OFFSET))(this);
 		}
 
-		::System::Void HEEJCJLCCHG(::System::Boolean CMBKOECNKKG, ::System::Boolean ONPIMDKPDJB)
+		::System::Void BACEDMKGNGO()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_HEEJCJLCCHG_OFFSET))(this, CMBKOECNKKG, ONPIMDKPDJB);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_BACEDMKGNGO_OFFSET))(this);
 		}
 
-		::System::Void CHEBNJKNHMG(::System::String* CNOPOAFPLON, ::System::Action* MPLOACBJCMC)
+		::System::Void KBBMOCBBHDG()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_CHEBNJKNHMG_OFFSET))(this, CNOPOAFPLON, MPLOACBJCMC);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KBBMOCBBHDG_OFFSET))(this);
 		}
 
-		::System::Void PFGICLKACBK()
+		::System::Void IIGMFMLNBGI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PFGICLKACBK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IIGMFMLNBGI_OFFSET))(this);
 		}
 
-		::System::String* KMANAHAGKJL()
+		::System::Void PEMKHBDLFLP(::System::Boolean IPHPHBNMFAM)
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KMANAHAGKJL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_PEMKHBDLFLP_OFFSET))(this, IPHPHBNMFAM);
 		}
 
-		::System::Void LBGAIMJHHMJ(::System::Single HAAEBCOBKFF, ::System::Single BFMMEICFNCD, ::System::Boolean GOOFJALPBDO)
+		::System::Void ADGBNBFEFDL()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_LBGAIMJHHMJ_OFFSET))(this, HAAEBCOBKFF, BFMMEICFNCD, GOOFJALPBDO);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_ADGBNBFEFDL_OFFSET))(this);
 		}
 
-		::System::Void BBBFGEANPNC()
+		::System::Void IFPPOFBCCHB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_BBBFGEANPNC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IFPPOFBCCHB_OFFSET))(this);
 		}
 
-		::System::Void FIBOBFIFFGJ(::System::Int32 EIFONLCJOPG)
+		::System::Void HNGMPAJDJJK(::System::Int32 CCPFNEJPEPE, ::System::Boolean NLFNBFBCMCC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FIBOBFIFFGJ_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_HNGMPAJDJJK_OFFSET))(this, CCPFNEJPEPE, NLFNBFBCMCC);
 		}
 
-		::System::Int32 NCDMBFMPDBF(::System::Boolean IAOJECCOMPN)
+		::System::Void JGBHAPDCDMB(::System::Int32 CCPFNEJPEPE)
 		{
-			return ((::System::Int32(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_NCDMBFMPDBF_OFFSET))(this, IAOJECCOMPN);
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_JGBHAPDCDMB_OFFSET))(this, CCPFNEJPEPE);
 		}
 
-		::System::Void MHDMCBKHEDC(::System::Boolean IAOJECCOMPN)
+		::System::Boolean OHJGFKIOPKK()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_MHDMCBKHEDC_OFFSET))(this, IAOJECCOMPN);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_OHJGFKIOPKK_OFFSET))(this);
 		}
 
-		::System::Void DNEOHGDNFEP()
+		::System::Void DDIIPJIKFKH(::System::Boolean BCBGIMFGGOM, ::System::Boolean JDHFBOKPLFA, ::System::Boolean DDHNDNCFCIF)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_DNEOHGDNFEP_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_DDIIPJIKFKH_OFFSET))(this, BCBGIMFGGOM, JDHFBOKPLFA, DDHNDNCFCIF);
 		}
 
-		::System::Void BDAOBOHFPOE(::System::Boolean DPAAPBODCFG, ::System::Boolean PIBNMOKLNEM, ::System::Boolean KHODCEHLBDJ)
+		::System::Void AKPBKCPLEBD(::System::Int32 CCPFNEJPEPE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_BDAOBOHFPOE_OFFSET))(this, DPAAPBODCFG, PIBNMOKLNEM, KHODCEHLBDJ);
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_AKPBKCPLEBD_OFFSET))(this, CCPFNEJPEPE);
 		}
 
-		::System::Void KMINCIEACCK()
+		::System::Void NCEEGOJECII()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KMINCIEACCK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_NCEEGOJECII_OFFSET))(this);
 		}
 
-		::System::Void IBPAIOGCHNO()
+		::System::Void IAMECCILDLL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IBPAIOGCHNO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_IAMECCILDLL_OFFSET))(this);
 		}
 
-		::System::Void BHCNMKAFFNI()
+		::System::Void KHHIHGDCEKB(::UnityEngine::Vector2 HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_BHCNMKAFFNI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KHHIHGDCEKB_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void MCILACCDNJI()
+		::System::Void LIMNAOAGMLG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_MCILACCDNJI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_LIMNAOAGMLG_OFFSET))(this);
 		}
 
-		::System::Void DDOAOHIDGHB(::System::Boolean IAOJECCOMPN)
+		::System::Void JOLJFBACFEL(::System::Boolean BBPDDIAAEKH)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_DDOAOHIDGHB_OFFSET))(this, IAOJECCOMPN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_JOLJFBACFEL_OFFSET))(this, BBPDDIAAEKH);
 		}
 
-		::System::Void KAEOAENHJCG()
+		::System::Void FDEBBCLHHDA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_KAEOAENHJCG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER_FDEBBCLHHDA_OFFSET))(this);
 		}
 	};
 }

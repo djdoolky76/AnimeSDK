@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/BHFMCNIMJOO.h"
+#include "unitysdk/DGHBLHEIIOG.h"
 #include "unitysdk/Foundation/AssetRequestHandle.h"
 #include "unitysdk/MoleMole/StaticSceneObjectListLoopType.h"
-#include "unitysdk/NFLPDCBEDLI.h"
-#include "unitysdk/ODGEKDEOPAI.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-class AOHKJOHACPG;
-class FALOGAMNAJC;
-class FNEKMFHHCOI;
-class FNLBCCCENMF;
-class GPKCIBEIPKF;
-class LKCKNHGFJLD;
-class NKLMFIGCIPL;
+class CJNOHDBNOGH;
+class CKOACAFJIAD;
+class DOANJGKHBAJ;
+class MDKBLNPFBHC;
+class OCMCOGDOPLN;
+class PBJDMDBHNNL;
+class PBNBAAGHGEK;
 class ScreenPlayData;
 namespace MoleMole { class ScreenPlayer; }
 namespace MoleMole { class TextureSheetLoopFrame; }
@@ -30,62 +30,65 @@ namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Shader; }
 namespace UnityEngine { class Texture2D; }
 
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_BBOMJDBNHIC_OFFSET UNITYSDK_OFFSET(0x162F2D30)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_BHECJBOAMGK_OFFSET UNITYSDK_OFFSET(0x162F1860)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_CDLMGGELDED_OFFSET UNITYSDK_OFFSET(0x162F10F0)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_CKHBHNINEDJ_OFFSET UNITYSDK_OFFSET(0x162EF140)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_DGHEKAMFKHF_OFFSET UNITYSDK_OFFSET(0x162F2490)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_EEDKBPCLKFE_OFFSET UNITYSDK_OFFSET(0x162EFE10)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_EHGFBLANIIJ_OFFSET UNITYSDK_OFFSET(0x162F3040)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FAJPBLHNOAD_OFFSET UNITYSDK_OFFSET(0x162F3BB0)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FGBLLFBLCIG_OFFSET UNITYSDK_OFFSET(0x162F10A0)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FIOEOMDIFJO_OFFSET UNITYSDK_OFFSET(0x162EFB50)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FKFOCECFBMD_OFFSET UNITYSDK_OFFSET(0x162F0100)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_ASYNCREADYREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x162EEC70)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_PREASYNCREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x162EEC50)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_STATE_OFFSET UNITYSDK_OFFSET(0x162EEC20)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_TEXTUREREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x162EEC30)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GMLFJIDEKBA_OFFSET UNITYSDK_OFFSET(0x162F2560)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_IBECKGECOLB_OFFSET UNITYSDK_OFFSET(0x162EEF60)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_IHPGFNPJPDO_OFFSET UNITYSDK_OFFSET(0x162F3AF0)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_IIDODLLMFJH_OFFSET UNITYSDK_OFFSET(0x162F1C60)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_IOJCNGBIBGF_OFFSET UNITYSDK_OFFSET(0x162F38B0)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_KALEMCHBBHI_OFFSET UNITYSDK_OFFSET(0x162F3AB0)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_LCJEELHBNHG_OFFSET UNITYSDK_OFFSET(0x162F1E10)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_MFEIHHBLFBJ_OFFSET UNITYSDK_OFFSET(0x162F36A0)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_NHNEDNEJNGN_OFFSET UNITYSDK_OFFSET(0x162EF990)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_OHKLOFOFECF_OFFSET UNITYSDK_OFFSET(0x162EF7F0)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_OKJCHFGIKBH_OFFSET UNITYSDK_OFFSET(0x162F2750)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PGHAJOMNDDJ_OFFSET UNITYSDK_OFFSET(0x162F2440)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PHOADBJGFBE_OFFSET UNITYSDK_OFFSET(0x162F0860)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PIJDOJAKFGK_OFFSET UNITYSDK_OFFSET(0x162F2A60)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PIJOPHAAEBG_OFFSET UNITYSDK_OFFSET(0x162F3B50)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_ASYNCREADYREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x162EEC80)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_PREASYNCREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x162EEC60)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_TEXTUREREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x162EEC40)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET__CCTOR_OFFSET UNITYSDK_OFFSET(0x162EEF50)
-#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET__CTOR_OFFSET UNITYSDK_OFFSET(0x162EEC90)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_AAFCBDGDECJ_OFFSET UNITYSDK_OFFSET(0x1B5B4270)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_AFDOGPOHNDA_OFFSET UNITYSDK_OFFSET(0x1B5B2990)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_AGHPFJBDCCF_OFFSET UNITYSDK_OFFSET(0x1B5B05D0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_APNOPDLLKKA_OFFSET UNITYSDK_OFFSET(0x1B5B3F60)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_BAKBCJHAEDJ_OFFSET UNITYSDK_OFFSET(0x1B5B5AB0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_CNKBAKEJILN_OFFSET UNITYSDK_OFFSET(0x1B5B2160)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_DDGCNGHGBOD_OFFSET UNITYSDK_OFFSET(0x1B5B3F20)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_DEIBCIODJGL_OFFSET UNITYSDK_OFFSET(0x1B5B4BD0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_EDBCNNNPDBA_OFFSET UNITYSDK_OFFSET(0x1B5B1530)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FHCNLIIIPHP_OFFSET UNITYSDK_OFFSET(0x1B5B09D0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FJLLGBMJHED_OFFSET UNITYSDK_OFFSET(0x1B5B2F70)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FJOLNEACHJB_OFFSET UNITYSDK_OFFSET(0x1B5B1410)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FKOHKJHMLNL_OFFSET UNITYSDK_OFFSET(0x1B5B0BB0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_ASYNCREADYREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x1B5B02E0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_HASSCREENCONTENT_OFFSET UNITYSDK_OFFSET(0x1B5B0040)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_PREASYNCREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x1B5B02C0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_STATE_OFFSET UNITYSDK_OFFSET(0x1B5B0030)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_TEXTUREREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x1B5B02A0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GIGDKGBFKNL_OFFSET UNITYSDK_OFFSET(0x1B5B1270)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GKGPEEJHHDB_OFFSET UNITYSDK_OFFSET(0x1B5B37B0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GLIAIIAKGLF_OFFSET UNITYSDK_OFFSET(0x1B5B5610)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_HCCBCDFONMB_OFFSET UNITYSDK_OFFSET(0x1B5B1EA0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x1B5B2C20)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_KLGGPJFNOBG_OFFSET UNITYSDK_OFFSET(0x1B5B4540)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_LEPNNOLBGIA_OFFSET UNITYSDK_OFFSET(0x1B5B4B70)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_MJPNJNDNLIE_OFFSET UNITYSDK_OFFSET(0x1B5B4DD0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_MMOHCMCFFEM_OFFSET UNITYSDK_OFFSET(0x1B5B5E40)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_ODPHMFGMLLA_OFFSET UNITYSDK_OFFSET(0x1B5B5B10)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_OGKFIONEFPG_OFFSET UNITYSDK_OFFSET(0x1B5B1580)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PCNFEKCBABM_OFFSET UNITYSDK_OFFSET(0x1B5B2350)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PFBDHKJMPDG_OFFSET UNITYSDK_OFFSET(0x1B5B57C0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PKCPBBKGBAK_OFFSET UNITYSDK_OFFSET(0x1B5B2BA0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PKJNBDLGCLP_OFFSET UNITYSDK_OFFSET(0x1B5B14E0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_ASYNCREADYREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x1B5B02F0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_PREASYNCREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x1B5B02D0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_TEXTUREREQUESTHANDLEDIC_OFFSET UNITYSDK_OFFSET(0x1B5B02B0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B5B05C0)
+#define MOLEMOLE_SCREENPLAYER_TEXTURESHEET__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B0300)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ScreenPlayer_TextureSheet_TypeDefinitionIndex = 46481;
+	inline static constexpr unsigned int ScreenPlayer_TextureSheet_TypeDefinitionIndex = 43776;
 
 	class ScreenPlayer_TextureSheet : public ::System::Object
 	{
 	public:
 		static ::System::Int32* StaticGet_PoolCount()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ScreenPlayer_TextureSheet_TypeDefinitionIndex)->GetStaticField(0x105E0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ScreenPlayer_TextureSheet_TypeDefinitionIndex)->GetStaticField(0x13650);
 		}
-		::System::Collections::Generic::List_1<::AOHKJOHACPG*>* floats; // 0x10
-		::System::Collections::Generic::List_1<::NKLMFIGCIPL*>* vectors; // 0x18
-		::System::Collections::Generic::List_1<::FALOGAMNAJC*>* matricies; // 0x20
-		::System::Collections::Generic::List_1<::FNEKMFHHCOI*>* textures; // 0x28
-		::System::Collections::Generic::List_1<::GPKCIBEIPKF*>* constantBuffers; // 0x30
-		::System::Collections::Generic::List_1<::GPKCIBEIPKF*>* computeBuffers; // 0x38
+		::System::Collections::Generic::List_1<::PBJDMDBHNNL*>* floats; // 0x10
+		::System::Collections::Generic::List_1<::PBNBAAGHGEK*>* vectors; // 0x18
+		::System::Collections::Generic::List_1<::CJNOHDBNOGH*>* matricies; // 0x20
+		::System::Collections::Generic::List_1<::CKOACAFJIAD*>* textures; // 0x28
+		::System::Collections::Generic::List_1<::OCMCOGDOPLN*>* constantBuffers; // 0x30
+		::System::Collections::Generic::List_1<::OCMCOGDOPLN*>* computeBuffers; // 0x38
 		::System::Boolean mpbFullCopy; // 0x40
 		::System::Byte _padding0[0x3];
-		::ODGEKDEOPAI _state; // 0x44
+		::DGHBLHEIIOG _state; // 0x44
 		::MoleMole::StaticSceneObjectListLoopType _staticSceneObjectListLoopType; // 0x48
 		::UnityEngine::Vector4 defaultOffset; // 0x4C
 		::System::Int32 LogicRenderIndex; // 0x5C
@@ -100,7 +103,7 @@ namespace MoleMole
 		::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>* initSyncRequestHandleDic; // 0x80
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>* _PreAsyncRequestHandleDic_k__BackingField; // 0x88
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Texture2D*>* _AsyncReadyRequestHandleDic_k__BackingField; // 0x90
-		::LKCKNHGFJLD* logic; // 0x98
+		::MDKBLNPFBHC* logic; // 0x98
 		::ScreenPlayData* data; // 0xA0
 		::UnityEngine::Texture2D* transparentTexture; // 0xA8
 		::System::Collections::Generic::List_1<::MoleMole::TextureSheetLoopFrame*>* _startTimeLoopFrames; // 0xB0
@@ -108,10 +111,10 @@ namespace MoleMole
 		::System::Action_1<::System::Boolean>* result; // 0xC0
 		::System::Int32 runingFrameIndex; // 0xC8
 		::System::Byte _padding3[0x4];
-		::FNLBCCCENMF* screenRenderModifyer; // 0xD0
+		::DOANJGKHBAJ* screenRenderModifyer; // 0xD0
 		::UnityEngine::LODGroup* _lODGroup; // 0xD8
 		::UnityEngine::MaterialPropertyBlock* renderBlock; // 0xE0
-		::NFLPDCBEDLI lodType; // 0xE8
+		::BHFMCNIMJOO lodType; // 0xE8
 		::System::Byte _padding4[0x4];
 		::UnityEngine::Renderer* render; // 0xF0
 		::UnityEngine::GameObject* ScreenObject; // 0xF8
@@ -130,9 +133,14 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET__CCTOR_OFFSET))();
 		}
 
-		::ODGEKDEOPAI get_State()
+		::DGHBLHEIIOG get_State()
 		{
-			return ((::ODGEKDEOPAI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_STATE_OFFSET))(this);
+			return ((::DGHBLHEIIOG(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_STATE_OFFSET))(this);
+		}
+
+		::System::Boolean get_HasScreenContent()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_HASSCREENCONTENT_OFFSET))(this);
 		}
 
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>* get_TextureRequestHandleDic()
@@ -140,9 +148,9 @@ namespace MoleMole
 			return ((::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_TEXTUREREQUESTHANDLEDIC_OFFSET))(this);
 		}
 
-		::System::Void set_TextureRequestHandleDic(::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>* EGEGIMGMJHN)
+		::System::Void set_TextureRequestHandleDic(::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_TEXTUREREQUESTHANDLEDIC_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_TEXTUREREQUESTHANDLEDIC_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>* get_PreAsyncRequestHandleDic()
@@ -150,9 +158,9 @@ namespace MoleMole
 			return ((::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_PREASYNCREQUESTHANDLEDIC_OFFSET))(this);
 		}
 
-		::System::Void set_PreAsyncRequestHandleDic(::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>* EGEGIMGMJHN)
+		::System::Void set_PreAsyncRequestHandleDic(::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_PREASYNCREQUESTHANDLEDIC_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::Foundation::AssetRequestHandle>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_PREASYNCREQUESTHANDLEDIC_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Texture2D*>* get_AsyncReadyRequestHandleDic()
@@ -160,139 +168,149 @@ namespace MoleMole
 			return ((::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Texture2D*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GET_ASYNCREADYREQUESTHANDLEDIC_OFFSET))(this);
 		}
 
-		::System::Void set_AsyncReadyRequestHandleDic(::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Texture2D*>* EGEGIMGMJHN)
+		::System::Void set_AsyncReadyRequestHandleDic(::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Texture2D*>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Texture2D*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_ASYNCREADYREQUESTHANDLEDIC_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Texture2D*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_SET_ASYNCREADYREQUESTHANDLEDIC_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Int32 IBECKGECOLB(::UnityEngine::Shader* KICIMMINFAF)
+		::System::Int32 AGHPFJBDCCF()
 		{
-			return ((::System::Int32(*)(::PVOID, ::UnityEngine::Shader*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_IBECKGECOLB_OFFSET))(this, KICIMMINFAF);
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_AGHPFJBDCCF_OFFSET))(this);
 		}
 
-		::System::Void CKHBHNINEDJ()
+		::System::Void FKOHKJHMLNL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_CKHBHNINEDJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FKOHKJHMLNL_OFFSET))(this);
 		}
 
-		::System::Void NHNEDNEJNGN(::UnityEngine::GameObject* GICCBCNFPOL, ::NFLPDCBEDLI JOEFEIGHKPF, ::ScreenPlayData* LJBPECKCCEA, ::System::Action_1<::System::Boolean>* JHLALDNCBGP, ::System::Action_1<::System::Boolean>* KMNMHEFDOOF, ::System::String* JJLGFJNLNNG)
+		::System::Boolean FJOLNEACHJB(::System::Single OBGNHPKGLKP)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::NFLPDCBEDLI, ::ScreenPlayData*, ::System::Action_1<::System::Boolean>*, ::System::Action_1<::System::Boolean>*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_NHNEDNEJNGN_OFFSET))(this, GICCBCNFPOL, JOEFEIGHKPF, LJBPECKCCEA, JHLALDNCBGP, KMNMHEFDOOF, JJLGFJNLNNG);
+			return ((::System::Boolean(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FJOLNEACHJB_OFFSET))(this, OBGNHPKGLKP);
 		}
 
-		::System::Void FKFOCECFBMD(::System::Object* NGLKIKLLLFL, ::Foundation::AssetRequestHandle PHHDHIBOCKA)
+		::System::Boolean GIGDKGBFKNL()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*, ::Foundation::AssetRequestHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FKFOCECFBMD_OFFSET))(this, NGLKIKLLLFL, PHHDHIBOCKA);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GIGDKGBFKNL_OFFSET))(this);
 		}
 
-		::System::Void PHOADBJGFBE(::System::Boolean IOKNPLAMIKB)
+		::System::Void PKJNBDLGCLP()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PHOADBJGFBE_OFFSET))(this, IOKNPLAMIKB);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PKJNBDLGCLP_OFFSET))(this);
 		}
 
-		::System::Boolean CDLMGGELDED(::NFLPDCBEDLI JOEFEIGHKPF)
+		::System::Void EDBCNNNPDBA()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::NFLPDCBEDLI))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_CDLMGGELDED_OFFSET))(this, JOEFEIGHKPF);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_EDBCNNNPDBA_OFFSET))(this);
 		}
 
-		::System::Void FGBLLFBLCIG()
+		::System::Void OGKFIONEFPG(::System::Object* LFBNOKMPBLP, ::Foundation::AssetRequestHandle GLOKBHBFPLB)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FGBLLFBLCIG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::Foundation::AssetRequestHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_OGKFIONEFPG_OFFSET))(this, LFBNOKMPBLP, GLOKBHBFPLB);
 		}
 
-		::System::Void LCJEELHBNHG()
+		::System::Void HCCBCDFONMB(::System::String* JKCPBPLHCBD)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_LCJEELHBNHG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_HCCBCDFONMB_OFFSET))(this, JKCPBPLHCBD);
 		}
 
-		::System::Boolean OHKLOFOFECF()
+		::System::Boolean CNKBAKEJILN(::ScreenPlayData* EMJNGIPLMNK)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_OHKLOFOFECF_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::ScreenPlayData*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_CNKBAKEJILN_OFFSET))(this, EMJNGIPLMNK);
 		}
 
-		::System::Void PGHAJOMNDDJ()
+		::System::Void AFDOGPOHNDA(::System::Boolean KECCDGNGFEF)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PGHAJOMNDDJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_AFDOGPOHNDA_OFFSET))(this, KECCDGNGFEF);
 		}
 
-		::System::Boolean DGHEKAMFKHF(::System::Single IAKPGBCAAKM)
+		static ::System::Void PKCPBBKGBAK(::System::Int32 GFFMHPMPOKP)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_DGHEKAMFKHF_OFFSET))(this, IAKPGBCAAKM);
+			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PKCPBBKGBAK_OFFSET))(GFFMHPMPOKP);
 		}
 
-		::System::Void FIOEOMDIFJO(::System::String* OLOMNNBBHPJ)
+		::System::Void KBMCCJFGBFI(::UnityEngine::GameObject* KBPHCLLFKBK, ::BHFMCNIMJOO HJIGCKNLNJE, ::ScreenPlayData* PHHDCIKMJBO, ::System::Action_1<::System::Boolean>* FEJGHKDKIIL, ::System::String* HFONKEPNMDF)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FIOEOMDIFJO_OFFSET))(this, OLOMNNBBHPJ);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::BHFMCNIMJOO, ::ScreenPlayData*, ::System::Action_1<::System::Boolean>*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_KBMCCJFGBFI_OFFSET))(this, KBPHCLLFKBK, HJIGCKNLNJE, PHHDCIKMJBO, FEJGHKDKIIL, HFONKEPNMDF);
 		}
 
-		::System::Int32 BHECJBOAMGK()
+		::System::Void DDGCNGHGBOD()
 		{
-			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_BHECJBOAMGK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_DDGCNGHGBOD_OFFSET))(this);
 		}
 
-		::System::Boolean GMLFJIDEKBA(::ScreenPlayData* MHOGDJBBNAD)
+		::System::Int32 FHCNLIIIPHP(::UnityEngine::Shader* JJIMNLBDPIN)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::ScreenPlayData*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GMLFJIDEKBA_OFFSET))(this, MHOGDJBBNAD);
+			return ((::System::Int32(*)(::PVOID, ::UnityEngine::Shader*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FHCNLIIIPHP_OFFSET))(this, JJIMNLBDPIN);
 		}
 
-		::System::Void OKJCHFGIKBH(::System::Single FNIOPKPHDEH)
+		::System::Void APNOPDLLKKA(::System::Single NBEGCDAHBFN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_OKJCHFGIKBH_OFFSET))(this, FNIOPKPHDEH);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_APNOPDLLKKA_OFFSET))(this, NBEGCDAHBFN);
 		}
 
-		::System::Void EEDKBPCLKFE(::System::String* MCOHLHMKLIP, ::System::Action_2<::UnityEngine::Texture2D*, ::Foundation::AssetRequestHandle>* IBNICCGMILF)
+		::System::Void KLGGPJFNOBG(::System::String* JNOEDNLJMHN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_2<::UnityEngine::Texture2D*, ::Foundation::AssetRequestHandle>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_EEDKBPCLKFE_OFFSET))(this, MCOHLHMKLIP, IBNICCGMILF);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_KLGGPJFNOBG_OFFSET))(this, JNOEDNLJMHN);
 		}
 
-		::System::Void BBOMJDBNHIC(::UnityEngine::GameObject* GICCBCNFPOL, ::NFLPDCBEDLI JOEFEIGHKPF, ::ScreenPlayData* LJBPECKCCEA, ::System::Action_1<::System::Boolean>* IGAAKDOIPNN, ::System::String* JJLGFJNLNNG)
+		::System::Void FJLLGBMJHED()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::NFLPDCBEDLI, ::ScreenPlayData*, ::System::Action_1<::System::Boolean>*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_BBOMJDBNHIC_OFFSET))(this, GICCBCNFPOL, JOEFEIGHKPF, LJBPECKCCEA, IGAAKDOIPNN, JJLGFJNLNNG);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FJLLGBMJHED_OFFSET))(this);
 		}
 
-		::System::Void IIDODLLMFJH()
+		::System::Void LEPNNOLBGIA(::System::Collections::Generic::List_1<::MoleMole::TextureSheetLoopFrame*>* ICBPAJBAEAC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_IIDODLLMFJH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::MoleMole::TextureSheetLoopFrame*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_LEPNNOLBGIA_OFFSET))(this, ICBPAJBAEAC);
 		}
 
-		::System::Void EHGFBLANIIJ()
+		::System::Void DEIBCIODJGL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_EHGFBLANIIJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_DEIBCIODJGL_OFFSET))(this);
 		}
 
-		::System::Void MFEIHHBLFBJ(::System::Boolean ACPFCHBCOIG)
+		::System::Boolean AAFCBDGDECJ()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_MFEIHHBLFBJ_OFFSET))(this, ACPFCHBCOIG);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_AAFCBDGDECJ_OFFSET))(this);
 		}
 
-		::System::Void IOJCNGBIBGF()
+		::System::Void MJPNJNDNLIE(::System::Boolean JAKPMONBELA)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_IOJCNGBIBGF_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_MJPNJNDNLIE_OFFSET))(this, JAKPMONBELA);
 		}
 
-		::System::Void KALEMCHBBHI()
+		::System::Boolean GKGPEEJHHDB(::BHFMCNIMJOO HJIGCKNLNJE)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_KALEMCHBBHI_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::BHFMCNIMJOO))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GKGPEEJHHDB_OFFSET))(this, HJIGCKNLNJE);
 		}
 
-		::System::Boolean PIJDOJAKFGK()
+		::System::Void PCNFEKCBABM()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PIJDOJAKFGK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PCNFEKCBABM_OFFSET))(this);
 		}
 
-		::System::Void IHPGFNPJPDO(::System::Collections::Generic::List_1<::MoleMole::TextureSheetLoopFrame*>* FHGKPKNDGBL)
+		::System::Void PFBDHKJMPDG(::System::String* GJAIDBBKNBF, ::System::Action_2<::UnityEngine::Texture2D*, ::Foundation::AssetRequestHandle>* CJOMFDLAFLI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::MoleMole::TextureSheetLoopFrame*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_IHPGFNPJPDO_OFFSET))(this, FHGKPKNDGBL);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Action_2<::UnityEngine::Texture2D*, ::Foundation::AssetRequestHandle>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PFBDHKJMPDG_OFFSET))(this, GJAIDBBKNBF, CJOMFDLAFLI);
 		}
 
-		::System::Void PIJOPHAAEBG(::MoleMole::ScreenPlayer* ECKMPOAABAL)
+		::System::Void GLIAIIAKGLF()
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::ScreenPlayer*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_PIJOPHAAEBG_OFFSET))(this, ECKMPOAABAL);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_GLIAIIAKGLF_OFFSET))(this);
 		}
 
-		static ::System::Void FAJPBLHNOAD(::System::Int32 JHFKDGBCOBA)
+		::System::Void BAKBCJHAEDJ(::MoleMole::ScreenPlayer* ODLNPKLEJEJ)
 		{
-			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_FAJPBLHNOAD_OFFSET))(JHFKDGBCOBA);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::ScreenPlayer*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_BAKBCJHAEDJ_OFFSET))(this, ODLNPKLEJEJ);
+		}
+
+		::System::Void ODPHMFGMLLA(::System::String* GJAIDBBKNBF, ::UnityEngine::Texture2D* MBJBMGMAFMN, ::Foundation::AssetRequestHandle GLOKBHBFPLB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Texture2D*, ::Foundation::AssetRequestHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_ODPHMFGMLLA_OFFSET))(this, GJAIDBBKNBF, MBJBMGMAFMN, GLOKBHBFPLB);
+		}
+
+		::System::Void MMOHCMCFFEM(::UnityEngine::GameObject* KBPHCLLFKBK, ::BHFMCNIMJOO HJIGCKNLNJE, ::ScreenPlayData* PHHDCIKMJBO, ::System::Action_1<::System::Boolean>* GMBLJFAJKIK, ::System::Action_1<::System::Boolean>* AFLODAGGEMJ, ::System::String* HFONKEPNMDF)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::BHFMCNIMJOO, ::ScreenPlayData*, ::System::Action_1<::System::Boolean>*, ::System::Action_1<::System::Boolean>*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCREENPLAYER_TEXTURESHEET_MMOHCMCFFEM_OFFSET))(this, KBPHCLLFKBK, HJIGCKNLNJE, PHHDCIKMJBO, GMBLJFAJKIK, AFLODAGGEMJ, HFONKEPNMDF);
 		}
 	};
 }

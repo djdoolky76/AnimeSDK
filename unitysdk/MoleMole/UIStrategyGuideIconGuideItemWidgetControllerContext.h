@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class NLJPNPIIJCC;
+class DBBMDDABBGF;
 namespace MoleMole { class UIStrategyGuideIconGuideItemWidgetController; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UISTRATEGYGUIDEICONGUIDEITEMWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x169043B0)
+#define MOLEMOLE_UISTRATEGYGUIDEICONGUIDEITEMWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A06F990)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuideIconGuideItemWidgetControllerContext_TypeDefinitionIndex = 78086;
+	inline static constexpr unsigned int UIStrategyGuideIconGuideItemWidgetControllerContext_TypeDefinitionIndex = 63168;
 
 	class UIStrategyGuideIconGuideItemWidgetControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::NLJPNPIIJCC* Config; // 0x28
+		::DBBMDDABBGF* Config; // 0x28
 		::System::Action_1<::MoleMole::UIStrategyGuideIconGuideItemWidgetController*>* OnClick; // 0x30
 
 		::System::Void _ctor()

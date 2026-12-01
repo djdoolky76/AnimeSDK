@@ -1,0 +1,78 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/ConfigUICommon_Input_MobileButtonPositionInfo.h"
+#include "unitysdk/MoleMole/ConfigUICommon_Input_PositionType.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { class Object; }
+
+#define HKFIDGEIMAA_KBDBJACLKIP_BCCHMGBPBDH_OFFSET UNITYSDK_OFFSET(0x1C70F1C0)
+#define HKFIDGEIMAA_KBDBJACLKIP_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x88DEF0)
+#define HKFIDGEIMAA_KBDBJACLKIP_EQUALS_OFFSET UNITYSDK_OFFSET(0x88DE10)
+#define HKFIDGEIMAA_KBDBJACLKIP_FCJEACJMACP_OFFSET UNITYSDK_OFFSET(0x1C70F1D0)
+#define HKFIDGEIMAA_KBDBJACLKIP_GCBMLKHCMPC_OFFSET UNITYSDK_OFFSET(0x1C70F370)
+#define HKFIDGEIMAA_KBDBJACLKIP_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x88DF00)
+#define HKFIDGEIMAA_KBDBJACLKIP_ILGJKHHHFCN_OFFSET UNITYSDK_OFFSET(0x88DFF0)
+#define HKFIDGEIMAA_KBDBJACLKIP_KFOEDOONLKE_OFFSET UNITYSDK_OFFSET(0x88DF90)
+#define HKFIDGEIMAA_KBDBJACLKIP__CTOR_OFFSET UNITYSDK_OFFSET(0x39F510)
+
+inline static constexpr unsigned int HKFIDGEIMAA_KBDBJACLKIP_TypeDefinitionIndex = 71370;
+
+struct alignas(4) HKFIDGEIMAA_KBDBJACLKIP
+{
+	::MoleMole::ConfigUICommon_Input_MobileButtonPositionInfo AAFOEBPMMLE; // 0x10
+	::MoleMole::ConfigUICommon_Input_PositionType KIBJIFHPJGJ; // 0x1C
+
+	::System::Void _ctor(::MoleMole::ConfigUICommon_Input_MobileButtonPositionInfo NNHOHKJMAGA, ::MoleMole::ConfigUICommon_Input_PositionType CLFNLDDENML)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::ConfigUICommon_Input_MobileButtonPositionInfo, ::MoleMole::ConfigUICommon_Input_PositionType))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_KBDBJACLKIP__CTOR_OFFSET))(this, NNHOHKJMAGA, CLFNLDDENML);
+	}
+
+	/*
+	::System::Boolean Equals(::HKFIDGEIMAA_KBDBJACLKIP AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::HKFIDGEIMAA_KBDBJACLKIP))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_KBDBJACLKIP_EQUALS_OFFSET))(this, AKKLNKEOECJ);
+	}
+	*/
+
+	::System::Boolean Equals_1(::System::Object* CCPFNEJPEPE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_KBDBJACLKIP_EQUALS_1_OFFSET))(this, CCPFNEJPEPE);
+	}
+
+	::System::Int32 GetHashCode()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_KBDBJACLKIP_GETHASHCODE_OFFSET))(this);
+	}
+
+	/*
+	static ::HKFIDGEIMAA_KBDBJACLKIP BCCHMGBPBDH()
+	{
+		return ((::HKFIDGEIMAA_KBDBJACLKIP(*)())((::PBYTE)hIl2Cpp + HKFIDGEIMAA_KBDBJACLKIP_BCCHMGBPBDH_OFFSET))();
+	}
+	*/
+
+	/*
+	static ::System::Boolean FCJEACJMACP(::HKFIDGEIMAA_KBDBJACLKIP GOGJODBCPHH, ::HKFIDGEIMAA_KBDBJACLKIP LFNGCGMMHGK)
+	{
+		return ((::System::Boolean(*)(::HKFIDGEIMAA_KBDBJACLKIP, ::HKFIDGEIMAA_KBDBJACLKIP))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_KBDBJACLKIP_FCJEACJMACP_OFFSET))(GOGJODBCPHH, LFNGCGMMHGK);
+	}
+	*/
+
+	::System::Int32 KFOEDOONLKE()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_KBDBJACLKIP_KFOEDOONLKE_OFFSET))(this);
+	}
+
+	/*
+	static ::System::Boolean GCBMLKHCMPC(::HKFIDGEIMAA_KBDBJACLKIP GOGJODBCPHH, ::HKFIDGEIMAA_KBDBJACLKIP LFNGCGMMHGK)
+	{
+		return ((::System::Boolean(*)(::HKFIDGEIMAA_KBDBJACLKIP, ::HKFIDGEIMAA_KBDBJACLKIP))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_KBDBJACLKIP_GCBMLKHCMPC_OFFSET))(GOGJODBCPHH, LFNGCGMMHGK);
+	}
+	*/
+
+	::System::Boolean ILGJKHHHFCN(::System::Object* JHCNJMPAMGC)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_KBDBJACLKIP_ILGJKHHHFCN_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

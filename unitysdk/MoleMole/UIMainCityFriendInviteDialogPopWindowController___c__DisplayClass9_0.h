@@ -5,18 +5,18 @@
 namespace MoleMole { class UIMainCityFriendInviteDialogPopWindowController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMAINCITYFRIENDINVITEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x183E5720)
-#define MOLEMOLE_UIMAINCITYFRIENDINVITEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__ONITEMCLICKCONFIRM_B__0_OFFSET UNITYSDK_OFFSET(0x183E5730)
+#define MOLEMOLE_UIMAINCITYFRIENDINVITEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4A8A30)
+#define MOLEMOLE_UIMAINCITYFRIENDINVITEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__ONITEMCLICKCONFIRM_B__0_OFFSET UNITYSDK_OFFSET(0x1B4A8A40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityFriendInviteDialogPopWindowController___c__DisplayClass9_0_TypeDefinitionIndex = 64882;
+	inline static constexpr unsigned int UIMainCityFriendInviteDialogPopWindowController___c__DisplayClass9_0_TypeDefinitionIndex = 85981;
 
 	class UIMainCityFriendInviteDialogPopWindowController___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIMainCityFriendInviteDialogPopWindowController* __4__this; // 0x10
-		::System::Action* confirmAction; // 0x18
+		::System::Action* confirmAction; // 0x10
+		::MoleMole::UIMainCityFriendInviteDialogPopWindowController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

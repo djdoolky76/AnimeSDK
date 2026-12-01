@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Chunk
 {
-	inline static constexpr unsigned int ChunkView_1_TypeDefinitionIndex = 9048;
+	inline static constexpr unsigned int ChunkView_1_TypeDefinitionIndex = 8907;
 
 	template <typename T>
 	struct alignas(8) ChunkView_1

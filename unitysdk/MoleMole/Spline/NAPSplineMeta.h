@@ -7,22 +7,22 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class MonoBehaviour; }
 
-#define MOLEMOLE_SPLINE_NAPSPLINEMETA_AWAKE_OFFSET UNITYSDK_OFFSET(0x1C0BF020)
-#define MOLEMOLE_SPLINE_NAPSPLINEMETA_GET_TAG_OFFSET UNITYSDK_OFFSET(0x1C0BF010)
-#define MOLEMOLE_SPLINE_NAPSPLINEMETA_GPGLNOBDBGJ_OFFSET UNITYSDK_OFFSET(0x1C0BF150)
-#define MOLEMOLE_SPLINE_NAPSPLINEMETA_PJGHAMCBIFK_OFFSET UNITYSDK_OFFSET(0x1C0BF160)
-#define MOLEMOLE_SPLINE_NAPSPLINEMETA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0BF070)
+#define MOLEMOLE_SPLINE_NAPSPLINEMETA_AWAKE_OFFSET UNITYSDK_OFFSET(0x118A4D60)
+#define MOLEMOLE_SPLINE_NAPSPLINEMETA_BLHPCEEOPGH_OFFSET UNITYSDK_OFFSET(0x118A4E90)
+#define MOLEMOLE_SPLINE_NAPSPLINEMETA_GET_TAG_OFFSET UNITYSDK_OFFSET(0x118A4D50)
+#define MOLEMOLE_SPLINE_NAPSPLINEMETA_MJANMCIGDEN_OFFSET UNITYSDK_OFFSET(0x118A4FD0)
+#define MOLEMOLE_SPLINE_NAPSPLINEMETA__CTOR_OFFSET UNITYSDK_OFFSET(0x118A4DB0)
 
 namespace MoleMole::Spline
 {
-	inline static constexpr unsigned int NAPSplineMeta_TypeDefinitionIndex = 71467;
+	inline static constexpr unsigned int NAPSplineMeta_TypeDefinitionIndex = 78639;
 
 	class NAPSplineMeta : public ::FluffyUnderware::Curvy::CurvyMetadataBase_Spline
 	{
 	public:
 		::System::String* _tag; // 0x38
 		::MoleMole::DataStructures::Common::Comment* Comment; // 0x40
-		::System::Collections::Generic::List_1<::UnityEngine::MonoBehaviour*>* GPBDEFADHDI; // 0x48
+		::System::Collections::Generic::List_1<::UnityEngine::MonoBehaviour*>* LMFAHFBGKGN; // 0x48
 
 		::System::Void _ctor()
 		{
@@ -39,14 +39,14 @@ namespace MoleMole::Spline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SPLINE_NAPSPLINEMETA_AWAKE_OFFSET))(this);
 		}
 
-		::System::Void GPGLNOBDBGJ()
+		::System::Collections::Generic::List_1<::UnityEngine::MonoBehaviour*>* BLHPCEEOPGH()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SPLINE_NAPSPLINEMETA_GPGLNOBDBGJ_OFFSET))(this);
+			return ((::System::Collections::Generic::List_1<::UnityEngine::MonoBehaviour*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SPLINE_NAPSPLINEMETA_BLHPCEEOPGH_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::UnityEngine::MonoBehaviour*>* PJGHAMCBIFK()
+		::System::Void MJANMCIGDEN()
 		{
-			return ((::System::Collections::Generic::List_1<::UnityEngine::MonoBehaviour*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SPLINE_NAPSPLINEMETA_PJGHAMCBIFK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SPLINE_NAPSPLINEMETA_MJANMCIGDEN_OFFSET))(this);
 		}
 	};
 }

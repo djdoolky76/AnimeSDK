@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define GPUBOIDSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C823170)
+#define GPUBOIDSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC097F0)
 
-inline static constexpr unsigned int GpuBoidSettings_TypeDefinitionIndex = 27069;
+inline static constexpr unsigned int GpuBoidSettings_TypeDefinitionIndex = 27679;
 
 class GpuBoidSettings : public ::UnityEngine::ScriptableObject
 {

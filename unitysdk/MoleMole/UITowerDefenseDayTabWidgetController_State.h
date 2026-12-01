@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITowerDefenseDayTabWidgetController_State_TypeDefinitionIndex = 75351;
+	inline static constexpr unsigned int UITowerDefenseDayTabWidgetController_State_TypeDefinitionIndex = 93373;
 
 	enum class UITowerDefenseDayTabWidgetController_State : ::System::Int32
 	{
-		Select = 1,
 		Normal = 0,
+		Select = 1,
 	};
 }

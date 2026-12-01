@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int InjectPlayerLoopTimings_TypeDefinitionIndex = 31282;
+	inline static constexpr unsigned int InjectPlayerLoopTimings_TypeDefinitionIndex = 32191;
 
 	enum class InjectPlayerLoopTimings : ::System::Int32
 	{

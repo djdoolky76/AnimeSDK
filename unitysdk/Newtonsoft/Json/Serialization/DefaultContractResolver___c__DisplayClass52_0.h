@@ -5,12 +5,12 @@
 namespace Newtonsoft::Json::Serialization { class NamingStrategy; }
 namespace System { class String; }
 
-#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTCONTRACTRESOLVER___C__DISPLAYCLASS52_0__CREATEDICTIONARYCONTRACT_B__0_OFFSET UNITYSDK_OFFSET(0x1F0FDB20)
-#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTCONTRACTRESOLVER___C__DISPLAYCLASS52_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0FB040)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTCONTRACTRESOLVER___C__DISPLAYCLASS52_0__CREATEDICTIONARYCONTRACT_B__0_OFFSET UNITYSDK_OFFSET(0x207DC860)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTCONTRACTRESOLVER___C__DISPLAYCLASS52_0__CTOR_OFFSET UNITYSDK_OFFSET(0x207D9D90)
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int DefaultContractResolver___c__DisplayClass52_0_TypeDefinitionIndex = 7115;
+	inline static constexpr unsigned int DefaultContractResolver___c__DisplayClass52_0_TypeDefinitionIndex = 7120;
 
 	class DefaultContractResolver___c__DisplayClass52_0 : public ::System::Object
 	{

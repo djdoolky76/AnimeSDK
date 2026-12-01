@@ -3,7 +3,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int LoopType_TypeDefinitionIndex = 27891;
+	inline static constexpr unsigned int LoopType_TypeDefinitionIndex = 28787;
 
 	enum class LoopType : ::System::Int32
 	{

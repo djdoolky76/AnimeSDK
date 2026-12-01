@@ -5,11 +5,11 @@
 namespace NPCCrowd { class NPCModuleAvatarAssetsPackedInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_NPCMODULEAVATARASSETSPACKED__CTOR_OFFSET UNITYSDK_OFFSET(0x14F3D400)
+#define NPCCROWD_NPCMODULEAVATARASSETSPACKED__CTOR_OFFSET UNITYSDK_OFFSET(0x18A5F5E0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCModuleAvatarAssetsPacked_TypeDefinitionIndex = 80856;
+	inline static constexpr unsigned int NPCModuleAvatarAssetsPacked_TypeDefinitionIndex = 54071;
 
 	class NPCModuleAvatarAssetsPacked : public ::System::Object
 	{

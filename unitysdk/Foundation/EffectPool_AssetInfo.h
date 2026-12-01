@@ -3,23 +3,24 @@
 #include "unitysdk/Foundation/AssetRequestHandle.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_EFFECTPOOL_ASSETINFO_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x1F37CBC0)
-#define FOUNDATION_EFFECTPOOL_ASSETINFO_DEALLOCATE_OFFSET UNITYSDK_OFFSET(0x1F37CC50)
-#define FOUNDATION_EFFECTPOOL_ASSETINFO_RESET_OFFSET UNITYSDK_OFFSET(0x1F37CA70)
-#define FOUNDATION_EFFECTPOOL_ASSETINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F37CCF0)
+#define FOUNDATION_EFFECTPOOL_ASSETINFO_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x208F7FB0)
+#define FOUNDATION_EFFECTPOOL_ASSETINFO_DEALLOCATE_OFFSET UNITYSDK_OFFSET(0x208F8040)
+#define FOUNDATION_EFFECTPOOL_ASSETINFO_RESET_OFFSET UNITYSDK_OFFSET(0x208F7E60)
+#define FOUNDATION_EFFECTPOOL_ASSETINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x208F80E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int EffectPool_AssetInfo_TypeDefinitionIndex = 8618;
+	inline static constexpr unsigned int EffectPool_AssetInfo_TypeDefinitionIndex = 8476;
 
 	class EffectPool_AssetInfo : public ::System::Object
 	{
 	public:
 		::Foundation::AssetRequestHandle handle; // 0x10
 		::System::Int32 refCount; // 0x30
-		::System::Single lastUsedTime; // 0x34
+		::System::Boolean isPreload; // 0x34
+		::System::Byte _padding0[0x3];
 		::System::Single delayUnloadTime; // 0x38
-		::System::Boolean isPreload; // 0x3C
+		::System::Single lastUsedTime; // 0x3C
 
 		::System::Void _ctor()
 		{

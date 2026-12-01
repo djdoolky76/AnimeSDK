@@ -4,11 +4,11 @@
 
 namespace MoleMole { class ActivityWidgetContext; }
 
-#define MOLEMOLE_UIACTIVITYDEMOINFOWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A11DD30)
+#define MOLEMOLE_UIACTIVITYDEMOINFOWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B164050)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityDemoInfoWidgetContext_TypeDefinitionIndex = 39829;
+	inline static constexpr unsigned int UIActivityDemoInfoWidgetContext_TypeDefinitionIndex = 42775;
 
 	class UIActivityDemoInfoWidgetContext : public ::MoleMole::UIControllerContextBase
 	{

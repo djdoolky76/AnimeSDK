@@ -6,29 +6,29 @@
 namespace System { class Action; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1649E100)
-#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1649E140)
-#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLER___C__ONCLICKRESTART_B__22_0_OFFSET UNITYSDK_OFFSET(0x1649E160)
-#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLER___C__ONUIOPEN_B__19_0_OFFSET UNITYSDK_OFFSET(0x1649E150)
+#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x182E0D00)
+#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x182E0D40)
+#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLER___C__ONCLICKRESTART_B__22_0_OFFSET UNITYSDK_OFFSET(0x182E0D60)
+#define MOLEMOLE_UIRIDUSGOTBOORESULTPAGECONTROLLER___C__ONUIOPEN_B__19_0_OFFSET UNITYSDK_OFFSET(0x182E0D50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRidusGotBooResultPageController___c_TypeDefinitionIndex = 47018;
+	inline static constexpr unsigned int UIRidusGotBooResultPageController___c_TypeDefinitionIndex = 63777;
 
 	class UIRidusGotBooResultPageController___c : public ::System::Object
 	{
 	public:
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x44F30);
+		}
 		static ::System::Predicate_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>>** StaticGet___9__19_0()
 		{
-			return (::System::Predicate_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x45200);
+			return (::System::Predicate_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Boolean>>**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x44F38);
 		}
 		static ::System::Action** StaticGet___9__22_0()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x45208);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x45210);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIRidusGotBooResultPageController___c_TypeDefinitionIndex)->GetStaticField(0x44F40);
 		}
 
 		static ::System::Void _cctor()

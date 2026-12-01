@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int Method_EnumConvert_1_TypeDefinitionIndex = 36154;
+	inline static constexpr unsigned int Method_EnumConvert_1_TypeDefinitionIndex = 37071;
 
 	template <typename T>
 	class Method_EnumConvert_1 : public ::System::Object

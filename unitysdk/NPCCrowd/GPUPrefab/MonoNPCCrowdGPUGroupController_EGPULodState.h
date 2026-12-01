@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::GPUPrefab
 {
-	inline static constexpr unsigned int MonoNPCCrowdGPUGroupController_EGPULodState_TypeDefinitionIndex = 39094;
+	inline static constexpr unsigned int MonoNPCCrowdGPUGroupController_EGPULodState_TypeDefinitionIndex = 90719;
 
 	enum class MonoNPCCrowdGPUGroupController_EGPULodState : ::System::Byte
 	{

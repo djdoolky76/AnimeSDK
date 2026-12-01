@@ -3,12 +3,12 @@
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int GraphOwnerControl_Control_TypeDefinitionIndex = 29500;
+	inline static constexpr unsigned int GraphOwnerControl_Control_TypeDefinitionIndex = 31505;
 
 	enum class GraphOwnerControl_Control : ::System::Int32
 	{
-		StartBehaviour = 0,
 		PauseBehaviour = 2,
+		StartBehaviour = 0,
 		StopBehaviour = 1,
 	};
 }

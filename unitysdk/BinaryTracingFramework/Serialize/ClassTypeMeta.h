@@ -3,7 +3,7 @@
 
 namespace BinaryTracingFramework::Serialize
 {
-	inline static constexpr unsigned int ClassTypeMeta_TypeDefinitionIndex = 34164;
+	inline static constexpr unsigned int ClassTypeMeta_TypeDefinitionIndex = 35072;
 
 	enum class ClassTypeMeta : ::System::Int32
 	{

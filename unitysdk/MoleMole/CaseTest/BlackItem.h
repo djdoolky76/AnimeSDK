@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CASETEST_BLACKITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x127593D0)
+#define MOLEMOLE_CASETEST_BLACKITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x13E022F0)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int BlackItem_TypeDefinitionIndex = 50945;
+	inline static constexpr unsigned int BlackItem_TypeDefinitionIndex = 59423;
 
 	class BlackItem : public ::System::Object
 	{

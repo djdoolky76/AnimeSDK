@@ -4,7 +4,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LanguageFontConfig_TypeDefinitionIndex = 76049;
+	inline static constexpr unsigned int LanguageFontConfig_TypeDefinitionIndex = 96896;
 
 	struct alignas(4) LanguageFontConfig
 	{

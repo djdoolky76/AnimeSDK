@@ -10,63 +10,63 @@ namespace System { class String; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETAPPLYLUTTOSKYBOX_OFFSET UNITYSDK_OFFSET(0x1909F220)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETCHARACTEREXPOSURE_OFFSET UNITYSDK_OFFSET(0x1909F420)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETCOLORFILTER_OFFSET UNITYSDK_OFFSET(0x1909F020)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETCONTRAST_OFFSET UNITYSDK_OFFSET(0x1909EFA0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETDESATURATE_OFFSET UNITYSDK_OFFSET(0x1909F1A0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETFXEXPOSURE_OFFSET UNITYSDK_OFFSET(0x1909F780)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETFXLUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1909F710)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETHUESHIFT_OFFSET UNITYSDK_OFFSET(0x1909F0A0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETPOSTEXPOSURE_OFFSET UNITYSDK_OFFSET(0x1909EF20)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETSATURATION_OFFSET UNITYSDK_OFFSET(0x1909F120)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETSCENEEXPOSURE_OFFSET UNITYSDK_OFFSET(0x1909F3A0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETSKYBOXEXPOSURE_OFFSET UNITYSDK_OFFSET(0x1909F4A0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETSKYCONTRAST_OFFSET UNITYSDK_OFFSET(0x1909F320)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETSKYSATURATION_OFFSET UNITYSDK_OFFSET(0x1909F2A0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETUSESCENEDESATURATEMASK_OFFSET UNITYSDK_OFFSET(0x1909EEB0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GET_FXLUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1909F520)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1909F800)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETAPPLYLUTTOSKYBOX_OFFSET UNITYSDK_OFFSET(0x1D88AA20)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETCHARACTEREXPOSURE_OFFSET UNITYSDK_OFFSET(0x1D88AC20)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETCOLORFILTER_OFFSET UNITYSDK_OFFSET(0x1D88A820)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETCONTRAST_OFFSET UNITYSDK_OFFSET(0x1D88A7A0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETDESATURATE_OFFSET UNITYSDK_OFFSET(0x1D88A9A0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETFXEXPOSURE_OFFSET UNITYSDK_OFFSET(0x1D88AF80)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETFXLUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1D88AF10)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETHUESHIFT_OFFSET UNITYSDK_OFFSET(0x1D88A8A0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETPOSTEXPOSURE_OFFSET UNITYSDK_OFFSET(0x1D88A720)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETSATURATION_OFFSET UNITYSDK_OFFSET(0x1D88A920)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETSCENEEXPOSURE_OFFSET UNITYSDK_OFFSET(0x1D88ABA0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETSKYBOXEXPOSURE_OFFSET UNITYSDK_OFFSET(0x1D88ACA0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETSKYCONTRAST_OFFSET UNITYSDK_OFFSET(0x1D88AB20)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETSKYSATURATION_OFFSET UNITYSDK_OFFSET(0x1D88AAA0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GETUSESCENEDESATURATEMASK_OFFSET UNITYSDK_OFFSET(0x1D88A6B0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT_GET_FXLUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1D88AD20)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORADJUSTMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D88B000)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityColorAdjustment_TypeDefinitionIndex = 72976;
+	inline static constexpr unsigned int ConfigEntityColorAdjustment_TypeDefinitionIndex = 84579;
 
 	class ConfigEntityColorAdjustment : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectFloat* skySaturation; // 0x40
-		::MoleMole::Config::ScreenEffectFloat* skyContrast; // 0x48
-		::UnityEngine::Texture2D* _FXLutTexture; // 0x50
-		::System::String* FXLutTexturePath; // 0x58
-		::MoleMole::Config::ScreenEffectFloat* sceneExposure; // 0x60
-		::MoleMole::Config::ScreenEffectFloat* desaturate; // 0x68
-		::MoleMole::Config::ScreenEffectBool* applyLutToSkybox; // 0x70
-		::MoleMole::Config::ScreenEffectFloat* FXExposure; // 0x78
-		::MoleMole::Config::ScreenEffectFloat* hueShift; // 0x80
-		::MoleMole::Config::ScreenEffectFloat* characterExposure; // 0x88
-		::MoleMole::Config::ScreenEffectFloat* skyboxExposure; // 0x90
-		::MoleMole::Config::ScreenEffectFloat* postExposure; // 0x98
-		::MoleMole::Config::ScreenEffectFloat* contrast; // 0xA0
-		::MoleMole::Config::ScreenEffectFloat* saturation; // 0xA8
-		::MoleMole::Config::ScreenEffectFieldHandleType desaturateHandleType; // 0xB0
-		::UnityEngine::Color colorFilter; // 0xB4
-		::MoleMole::Config::ScreenEffectFieldHandleType FXLutTextureHandleType; // 0xC4
-		::MoleMole::Config::ScreenEffectFieldHandleType saturationHandleType; // 0xC8
-		::MoleMole::Config::ScreenEffectFieldHandleType skyContrastHandleType; // 0xCC
-		::MoleMole::Config::ScreenEffectFieldHandleType colorFilterHandleType; // 0xD0
-		::MoleMole::Config::ScreenEffectFieldHandleType characterExposureHandleType; // 0xD4
-		::MoleMole::Config::ScreenEffectFieldHandleType postExposureHandleType; // 0xD8
-		::MoleMole::Config::ScreenEffectFieldHandleType skyboxExposureHandleType; // 0xDC
-		::MoleMole::Config::ScreenEffectFieldHandleType UseSceneDesaturateMaskHandleType; // 0xE0
-		::MoleMole::Config::ScreenEffectFieldHandleType skySaturationHandleType; // 0xE4
-		::MoleMole::Config::ScreenEffectFieldHandleType sceneExposureHandleType; // 0xE8
-		::MoleMole::Config::ScreenEffectFieldHandleType contrastHandleType; // 0xEC
-		::MoleMole::Config::ScreenEffectFieldHandleType applyLutToSkyboxHandleType; // 0xF0
-		::System::Boolean UseSceneDesaturateMask; // 0xF4
+		::MoleMole::Config::ScreenEffectFloat* desaturate; // 0x40
+		::MoleMole::Config::ScreenEffectFloat* sceneExposure; // 0x48
+		::MoleMole::Config::ScreenEffectFloat* contrast; // 0x50
+		::MoleMole::Config::ScreenEffectFloat* postExposure; // 0x58
+		::System::String* FXLutTexturePath; // 0x60
+		::MoleMole::Config::ScreenEffectFloat* skySaturation; // 0x68
+		::MoleMole::Config::ScreenEffectFloat* hueShift; // 0x70
+		::MoleMole::Config::ScreenEffectFloat* characterExposure; // 0x78
+		::MoleMole::Config::ScreenEffectBool* applyLutToSkybox; // 0x80
+		::MoleMole::Config::ScreenEffectFloat* FXExposure; // 0x88
+		::MoleMole::Config::ScreenEffectFloat* skyContrast; // 0x90
+		::MoleMole::Config::ScreenEffectFloat* saturation; // 0x98
+		::MoleMole::Config::ScreenEffectFloat* skyboxExposure; // 0xA0
+		::UnityEngine::Texture2D* _FXLutTexture; // 0xA8
+		::UnityEngine::Color colorFilter; // 0xB0
+		::MoleMole::Config::ScreenEffectFieldHandleType sceneExposureHandleType; // 0xC0
+		::MoleMole::Config::ScreenEffectFieldHandleType hueShiftHandleType; // 0xC4
+		::MoleMole::Config::ScreenEffectFieldHandleType applyLutToSkyboxHandleType; // 0xC8
+		::MoleMole::Config::ScreenEffectFieldHandleType skySaturationHandleType; // 0xCC
+		::MoleMole::Config::ScreenEffectFieldHandleType skyContrastHandleType; // 0xD0
+		::MoleMole::Config::ScreenEffectFieldHandleType UseSceneDesaturateMaskHandleType; // 0xD4
+		::MoleMole::Config::ScreenEffectFieldHandleType saturationHandleType; // 0xD8
+		::System::Boolean UseSceneDesaturateMask; // 0xDC
 		::System::Byte _padding0[0x3];
-		::MoleMole::Config::ScreenEffectFieldHandleType FXExposureHandleType; // 0xF8
-		::MoleMole::Config::ScreenEffectFieldHandleType hueShiftHandleType; // 0xFC
+		::MoleMole::Config::ScreenEffectFieldHandleType FXExposureHandleType; // 0xE0
+		::MoleMole::Config::ScreenEffectFieldHandleType characterExposureHandleType; // 0xE4
+		::MoleMole::Config::ScreenEffectFieldHandleType desaturateHandleType; // 0xE8
+		::MoleMole::Config::ScreenEffectFieldHandleType FXLutTextureHandleType; // 0xEC
+		::MoleMole::Config::ScreenEffectFieldHandleType colorFilterHandleType; // 0xF0
+		::MoleMole::Config::ScreenEffectFieldHandleType contrastHandleType; // 0xF4
+		::MoleMole::Config::ScreenEffectFieldHandleType postExposureHandleType; // 0xF8
+		::MoleMole::Config::ScreenEffectFieldHandleType skyboxExposureHandleType; // 0xFC
 
 		::System::Void _ctor()
 		{

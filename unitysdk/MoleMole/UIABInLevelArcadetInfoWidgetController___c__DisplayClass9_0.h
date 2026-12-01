@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIABInLevelArcadetInfoWidgetController; }
 
-#define MOLEMOLE_UIABINLEVELARCADETINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x198E4370)
-#define MOLEMOLE_UIABINLEVELARCADETINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__SETROW_B__0_OFFSET UNITYSDK_OFFSET(0x198E4380)
+#define MOLEMOLE_UIABINLEVELARCADETINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B456A10)
+#define MOLEMOLE_UIABINLEVELARCADETINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__SETROW_B__0_OFFSET UNITYSDK_OFFSET(0x1B456A20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIABInLevelArcadetInfoWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 39500;
+	inline static constexpr unsigned int UIABInLevelArcadetInfoWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 48339;
 
 	class UIABInLevelArcadetInfoWidgetController___c__DisplayClass9_0 : public ::System::Object
 	{

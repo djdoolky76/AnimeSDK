@@ -8,7 +8,7 @@ namespace UnityEngine { class Texture; }
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int WeatherConfigDrawSkyParams_TypeDefinitionIndex = 5949;
+	inline static constexpr unsigned int WeatherConfigDrawSkyParams_TypeDefinitionIndex = 5952;
 
 	struct alignas(8) WeatherConfigDrawSkyParams
 	{

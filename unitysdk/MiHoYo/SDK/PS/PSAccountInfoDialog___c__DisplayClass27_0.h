@@ -8,24 +8,24 @@ namespace System { class String; }
 namespace System { template <typename T> class Predicate_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYO_SDK_PS_PSACCOUNTINFODIALOG___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D84CF30)
-#define MIHOYO_SDK_PS_PSACCOUNTINFODIALOG___C__DISPLAYCLASS27_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1D84CF40)
-#define MIHOYO_SDK_PS_PSACCOUNTINFODIALOG___C__DISPLAYCLASS27_0__SHOW_B__1_OFFSET UNITYSDK_OFFSET(0x1D84D0B0)
-#define MIHOYO_SDK_PS_PSACCOUNTINFODIALOG___C__DISPLAYCLASS27_0__SHOW_B__2_OFFSET UNITYSDK_OFFSET(0x1D84D100)
+#define MIHOYO_SDK_PS_PSACCOUNTINFODIALOG___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF14EC0)
+#define MIHOYO_SDK_PS_PSACCOUNTINFODIALOG___C__DISPLAYCLASS27_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1EF14ED0)
+#define MIHOYO_SDK_PS_PSACCOUNTINFODIALOG___C__DISPLAYCLASS27_0__SHOW_B__1_OFFSET UNITYSDK_OFFSET(0x1EF15040)
+#define MIHOYO_SDK_PS_PSACCOUNTINFODIALOG___C__DISPLAYCLASS27_0__SHOW_B__2_OFFSET UNITYSDK_OFFSET(0x1EF15090)
 
 namespace MiHoYo::SDK::PS
 {
-	inline static constexpr unsigned int PSAccountInfoDialog___c__DisplayClass27_0_TypeDefinitionIndex = 20232;
+	inline static constexpr unsigned int PSAccountInfoDialog___c__DisplayClass27_0_TypeDefinitionIndex = 20826;
 
 	class PSAccountInfoDialog___c__DisplayClass27_0 : public ::System::Object
 	{
 	public:
-		::System::String* currentZone; // 0x10
-		::System::Collections::Generic::List_1<::MiHoYo::SDK::PS::UserGameServerInfo*>* userGameInfoList; // 0x18
-		::System::String* psnAccountName; // 0x20
+		::System::Collections::Generic::List_1<::MiHoYo::SDK::PS::UserGameServerInfo*>* userGameInfoList; // 0x10
+		::System::Predicate_1<::MiHoYo::SDK::PS::UserGameServerInfo*>* __9__2; // 0x18
+		::System::String* hoyoAccountName; // 0x20
 		::System::Predicate_1<::MiHoYo::SDK::PS::UserGameServerInfo*>* __9__1; // 0x28
-		::System::String* hoyoAccountName; // 0x30
-		::System::Predicate_1<::MiHoYo::SDK::PS::UserGameServerInfo*>* __9__2; // 0x38
+		::System::String* currentZone; // 0x30
+		::System::String* psnAccountName; // 0x38
 
 		::System::Void _ctor()
 		{

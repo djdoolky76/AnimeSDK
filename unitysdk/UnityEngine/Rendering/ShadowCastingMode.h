@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ShadowCastingMode_TypeDefinitionIndex = 6188;
+	inline static constexpr unsigned int ShadowCastingMode_TypeDefinitionIndex = 6191;
 
 	enum class ShadowCastingMode : ::System::Int32
 	{

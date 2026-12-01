@@ -6,7 +6,7 @@ namespace NPCCrowd::Ability { class NPCAbilityManager_CustomAttachTransformProvi
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityManager_CustomAttachTransformData_TypeDefinitionIndex = 56589;
+	inline static constexpr unsigned int NPCAbilityManager_CustomAttachTransformData_TypeDefinitionIndex = 60828;
 
 	struct alignas(8) NPCAbilityManager_CustomAttachTransformData
 	{

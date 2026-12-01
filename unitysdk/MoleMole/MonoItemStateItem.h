@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOITEMSTATEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x135BDCE0)
+#define MOLEMOLE_MONOITEMSTATEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1513EE00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoItemStateItem_TypeDefinitionIndex = 66852;
+	inline static constexpr unsigned int MonoItemStateItem_TypeDefinitionIndex = 76506;
 
 	class MonoItemStateItem : public ::System::Object
 	{

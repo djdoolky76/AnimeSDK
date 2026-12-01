@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MONOTEST_ECS_PNJLCAKBBJH_OFFSET UNITYSDK_OFFSET(0x1310B790)
-#define MOLEMOLE_MONOTEST_ECS_TEST_OFFSET UNITYSDK_OFFSET(0x1310B700)
-#define MOLEMOLE_MONOTEST_ECS__CTOR_OFFSET UNITYSDK_OFFSET(0x1310B740)
+#define MOLEMOLE_MONOTEST_ECS_MNKINKEEIMM_OFFSET UNITYSDK_OFFSET(0x17D516D0)
+#define MOLEMOLE_MONOTEST_ECS_TEST_OFFSET UNITYSDK_OFFSET(0x17D51640)
+#define MOLEMOLE_MONOTEST_ECS__CTOR_OFFSET UNITYSDK_OFFSET(0x17D51680)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoTest_ECS_TypeDefinitionIndex = 77649;
+	inline static constexpr unsigned int MonoTest_ECS_TypeDefinitionIndex = 66170;
 
 	class MonoTest_ECS : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		// static const ::System::String* IJJJJELADMA; // 0x0
+		// static const ::System::String* ELMLMMJAOOL; // 0x0
 
 		::System::Void _ctor()
 		{
@@ -27,9 +27,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTEST_ECS_TEST_OFFSET))(this);
 		}
 
-		::System::Int32 PNJLCAKBBJH(::System::String* ANJGNKPAJAN)
+		::System::Int32 MNKINKEEIMM(::System::String* AFMHDABODHK)
 		{
-			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTEST_ECS_PNJLCAKBBJH_OFFSET))(this, ANJGNKPAJAN);
+			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTEST_ECS_MNKINKEEIMM_OFFSET))(this, AFMHDABODHK);
 		}
 	};
 }

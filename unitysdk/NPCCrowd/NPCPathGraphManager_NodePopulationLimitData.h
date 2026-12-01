@@ -5,12 +5,12 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPCCROWD_NPCPATHGRAPHMANAGER_NODEPOPULATIONLIMITDATA_CLEARCALCULATED_OFFSET UNITYSDK_OFFSET(0x499BD0)
-#define NPCCROWD_NPCPATHGRAPHMANAGER_NODEPOPULATIONLIMITDATA_ENSUREINIT_OFFSET UNITYSDK_OFFSET(0x499BC0)
+#define NPCCROWD_NPCPATHGRAPHMANAGER_NODEPOPULATIONLIMITDATA_CLEARCALCULATED_OFFSET UNITYSDK_OFFSET(0x651260)
+#define NPCCROWD_NPCPATHGRAPHMANAGER_NODEPOPULATIONLIMITDATA_ENSUREINIT_OFFSET UNITYSDK_OFFSET(0x651250)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPathGraphManager_NodePopulationLimitData_TypeDefinitionIndex = 71331;
+	inline static constexpr unsigned int NPCPathGraphManager_NodePopulationLimitData_TypeDefinitionIndex = 49058;
 
 	struct alignas(8) NPCPathGraphManager_NodePopulationLimitData
 	{

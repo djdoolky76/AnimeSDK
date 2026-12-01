@@ -7,7 +7,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int PunctualLightShadowCasterPass_ShadowAtlasDynamicUpdateRequest_TypeDefinitionIndex = 5822;
+	inline static constexpr unsigned int PunctualLightShadowCasterPass_ShadowAtlasDynamicUpdateRequest_TypeDefinitionIndex = 5825;
 
 	struct alignas(4) PunctualLightShadowCasterPass_ShadowAtlasDynamicUpdateRequest
 	{

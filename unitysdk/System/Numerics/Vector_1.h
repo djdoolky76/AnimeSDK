@@ -5,7 +5,7 @@
 
 namespace System::Numerics
 {
-	inline static constexpr unsigned int Vector_1_TypeDefinitionIndex = 6541;
+	inline static constexpr unsigned int Vector_1_TypeDefinitionIndex = 6544;
 
 	template <typename T>
 	struct alignas(4) Vector_1

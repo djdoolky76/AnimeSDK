@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LightShadowCasterMode_TypeDefinitionIndex = 5210;
+	inline static constexpr unsigned int LightShadowCasterMode_TypeDefinitionIndex = 5211;
 
 	enum class LightShadowCasterMode : ::System::Int32
 	{

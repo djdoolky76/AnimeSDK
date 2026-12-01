@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIDUELBATTLEPROGRESSROWWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AFF1610)
+#define MOLEMOLE_UIDUELBATTLEPROGRESSROWWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D374D40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDuelBattleProgressRowWidgetContext_TypeDefinitionIndex = 63575;
+	inline static constexpr unsigned int UIDuelBattleProgressRowWidgetContext_TypeDefinitionIndex = 85292;
 
 	class UIDuelBattleProgressRowWidgetContext : public ::MoleMole::UIControllerContextBase
 	{

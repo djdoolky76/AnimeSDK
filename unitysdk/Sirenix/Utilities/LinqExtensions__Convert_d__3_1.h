@@ -8,7 +8,7 @@ namespace System::Collections { class IEnumerator; }
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int LinqExtensions__Convert_d__3_1_TypeDefinitionIndex = 6457;
+	inline static constexpr unsigned int LinqExtensions__Convert_d__3_1_TypeDefinitionIndex = 6460;
 
 	template <typename T>
 	class LinqExtensions__Convert_d__3_1 : public ::System::Object

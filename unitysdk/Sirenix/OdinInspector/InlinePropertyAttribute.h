@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_INLINEPROPERTYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB80C90)
+#define SIRENIX_ODININSPECTOR_INLINEPROPERTYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DA3A0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int InlinePropertyAttribute_TypeDefinitionIndex = 7333;
+	inline static constexpr unsigned int InlinePropertyAttribute_TypeDefinitionIndex = 7338;
 
 	class InlinePropertyAttribute : public ::System::Attribute
 	{

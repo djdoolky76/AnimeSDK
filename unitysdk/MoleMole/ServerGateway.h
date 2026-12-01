@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SERVERGATEWAY__CTOR_OFFSET UNITYSDK_OFFSET(0x14BC2710)
+#define MOLEMOLE_SERVERGATEWAY__CTOR_OFFSET UNITYSDK_OFFSET(0x18D22980)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ServerGateway_TypeDefinitionIndex = 90313;
+	inline static constexpr unsigned int ServerGateway_TypeDefinitionIndex = 87251;
 
 	class ServerGateway : public ::System::Object
 	{

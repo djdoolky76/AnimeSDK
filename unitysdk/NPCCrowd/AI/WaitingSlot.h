@@ -6,12 +6,12 @@
 
 namespace UnityEngine { class Transform; }
 
-#define NPCCROWD_AI_WAITINGSLOT_RESETDATA_OFFSET UNITYSDK_OFFSET(0xED55900)
-#define NPCCROWD_AI_WAITINGSLOT__CTOR_OFFSET UNITYSDK_OFFSET(0xED55850)
+#define NPCCROWD_AI_WAITINGSLOT_RESETDATA_OFFSET UNITYSDK_OFFSET(0x135A4200)
+#define NPCCROWD_AI_WAITINGSLOT__CTOR_OFFSET UNITYSDK_OFFSET(0x135A4150)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int WaitingSlot_TypeDefinitionIndex = 90954;
+	inline static constexpr unsigned int WaitingSlot_TypeDefinitionIndex = 80351;
 
 	class WaitingSlot : public ::System::Object
 	{

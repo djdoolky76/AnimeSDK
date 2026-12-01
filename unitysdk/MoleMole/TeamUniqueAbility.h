@@ -6,7 +6,7 @@ namespace MoleMole { class InLevelAvatarDataItem; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TeamUniqueAbility_TypeDefinitionIndex = 75619;
+	inline static constexpr unsigned int TeamUniqueAbility_TypeDefinitionIndex = 65987;
 
 	struct alignas(8) TeamUniqueAbility
 	{

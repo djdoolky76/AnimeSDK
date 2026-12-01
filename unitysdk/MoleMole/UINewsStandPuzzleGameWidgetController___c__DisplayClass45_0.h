@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class NFMNIIOLNKL;
+class CHDKLFNFBMH;
 namespace MoleMole { class UINewsStandPuzzlePieceWidgetController; }
 
-#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x193B9C60)
-#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS45_0__INITCURCHAPTERPIECES_B__0_OFFSET UNITYSDK_OFFSET(0x193B9C70)
+#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19108280)
+#define MOLEMOLE_UINEWSSTANDPUZZLEGAMEWIDGETCONTROLLER___C__DISPLAYCLASS45_0__INITCURCHAPTERPIECES_B__0_OFFSET UNITYSDK_OFFSET(0x19108290)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewsStandPuzzleGameWidgetController___c__DisplayClass45_0_TypeDefinitionIndex = 39637;
+	inline static constexpr unsigned int UINewsStandPuzzleGameWidgetController___c__DisplayClass45_0_TypeDefinitionIndex = 95206;
 
 	class UINewsStandPuzzleGameWidgetController___c__DisplayClass45_0 : public ::System::Object
 	{
 	public:
-		::NFMNIIOLNKL* fragCfg; // 0x10
+		::CHDKLFNFBMH* fragCfg; // 0x10
 
 		::System::Void _ctor()
 		{

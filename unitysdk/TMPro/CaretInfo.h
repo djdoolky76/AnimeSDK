@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/TMPro/CaretPosition.h"
 
-#define TMPRO_CARETINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x2E4140)
+#define TMPRO_CARETINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x30B7E0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int CaretInfo_TypeDefinitionIndex = 37894;
+	inline static constexpr unsigned int CaretInfo_TypeDefinitionIndex = 38812;
 
 	struct alignas(4) CaretInfo
 	{

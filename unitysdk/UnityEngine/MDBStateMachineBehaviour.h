@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/StateMachineBehaviour.h"
 
-#define UNITYENGINE_MDBSTATEMACHINEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x20052DA0)
+#define UNITYENGINE_MDBSTATEMACHINEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x217CC4A0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MDBStateMachineBehaviour_TypeDefinitionIndex = 6616;
+	inline static constexpr unsigned int MDBStateMachineBehaviour_TypeDefinitionIndex = 6619;
 
 	class MDBStateMachineBehaviour : public ::UnityEngine::StateMachineBehaviour
 	{

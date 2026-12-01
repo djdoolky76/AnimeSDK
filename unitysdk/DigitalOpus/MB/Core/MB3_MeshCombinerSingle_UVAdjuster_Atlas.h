@@ -16,23 +16,24 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_UVADJUSTER_ATLAS_ISSAMEMATERIALINTEXTUREBAKERESULT_OFFSET UNITYSDK_OFFSET(0x1F82ABD0)
-#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_UVADJUSTER_ATLAS_MAPSHAREDMATERIALSTOATLASRECTS_OFFSET UNITYSDK_OFFSET(0x1F829DB0)
-#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_UVADJUSTER_ATLAS_TRYMAPMATERIALTOUVRECT_OFFSET UNITYSDK_OFFSET(0x1F82AF50)
-#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_UVADJUSTER_ATLAS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F829770)
+#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_UVADJUSTER_ATLAS_ISSAMEMATERIALINTEXTUREBAKERESULT_OFFSET UNITYSDK_OFFSET(0x20F6D220)
+#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_UVADJUSTER_ATLAS_MAPSHAREDMATERIALSTOATLASRECTS_OFFSET UNITYSDK_OFFSET(0x20F6C400)
+#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_UVADJUSTER_ATLAS_TRYMAPMATERIALTOUVRECT_OFFSET UNITYSDK_OFFSET(0x20F6D5A0)
+#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_UVADJUSTER_ATLAS__CTOR_OFFSET UNITYSDK_OFFSET(0x20F6BDC0)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_MeshCombinerSingle_UVAdjuster_Atlas_TypeDefinitionIndex = 96265;
+	inline static constexpr unsigned int MB3_MeshCombinerSingle_UVAdjuster_Atlas_TypeDefinitionIndex = 100311;
 
 	class MB3_MeshCombinerSingle_UVAdjuster_Atlas : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Int32>* numTimesMatAppearsInAtlas; // 0x10
-		::Il2CppArray<::MB_MaterialAndUVRect*>* matsAndSrcUVRect; // 0x18
-		::MB2_TextureBakeResults* textureBakeResults; // 0x20
-		::DigitalOpus::MB::Core::MB2_LogLevel LOG_LEVEL; // 0x28
-		::System::Boolean compareNamesWhenComparingMaterials; // 0x2C
+		::MB2_TextureBakeResults* textureBakeResults; // 0x10
+		::Il2CppArray<::System::Int32>* numTimesMatAppearsInAtlas; // 0x18
+		::Il2CppArray<::MB_MaterialAndUVRect*>* matsAndSrcUVRect; // 0x20
+		::System::Boolean compareNamesWhenComparingMaterials; // 0x28
+		::System::Byte _padding0[0x3];
+		::DigitalOpus::MB::Core::MB2_LogLevel LOG_LEVEL; // 0x2C
 
 		::System::Void _ctor(::MB2_TextureBakeResults* tbr, ::DigitalOpus::MB::Core::MB2_LogLevel ll)
 		{

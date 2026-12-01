@@ -7,12 +7,12 @@ namespace MoleMole::MiniGame::TartarusHounds::View { class ViewEntityBlock; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_VIEW_VIEWENTITYGAME_GRIDPAGE_CLEAR_OFFSET UNITYSDK_OFFSET(0x10D2F0A0)
-#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_VIEW_VIEWENTITYGAME_GRIDPAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x10D2F140)
+#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_VIEW_VIEWENTITYGAME_GRIDPAGE_CLEAR_OFFSET UNITYSDK_OFFSET(0x12AAC090)
+#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_VIEW_VIEWENTITYGAME_GRIDPAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x12AAC130)
 
 namespace MoleMole::MiniGame::TartarusHounds::View
 {
-	inline static constexpr unsigned int ViewEntityGame_GridPage_TypeDefinitionIndex = 48287;
+	inline static constexpr unsigned int ViewEntityGame_GridPage_TypeDefinitionIndex = 43630;
 
 	class ViewEntityGame_GridPage : public ::System::Object
 	{

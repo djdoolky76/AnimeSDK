@@ -7,12 +7,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define MOLEMOLE_TIMELINE_MESHRENDERERTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1F43CB20)
-#define MOLEMOLE_TIMELINE_MESHRENDERERTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1F43CDF0)
+#define MOLEMOLE_TIMELINE_MESHRENDERERTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x20B0A0C0)
+#define MOLEMOLE_TIMELINE_MESHRENDERERTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x20B0A390)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int MeshRendererTrack_TypeDefinitionIndex = 32293;
+	inline static constexpr unsigned int MeshRendererTrack_TypeDefinitionIndex = 33201;
 
 	class MeshRendererTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CJIEIHEDMME;
-class MIAKJIAIEDC;
+class EHKAKHCIPKA;
+class PAHHPGBLGCE;
 
-#define MOLEMOLE_UIACTIVITYBLINDBOXITEMWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17E93700)
+#define MOLEMOLE_UIACTIVITYBLINDBOXITEMWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17D8CE10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBlindBoxItemWidgetController_Context_TypeDefinitionIndex = 75388;
+	inline static constexpr unsigned int UIActivityBlindBoxItemWidgetController_Context_TypeDefinitionIndex = 43194;
 
 	class UIActivityBlindBoxItemWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::MIAKJIAIEDC* Config; // 0x28
-		::CJIEIHEDMME* ActivityData; // 0x30
+		::PAHHPGBLGCE* Config; // 0x28
+		::EHKAKHCIPKA* ActivityData; // 0x30
 
 		::System::Void _ctor()
 		{

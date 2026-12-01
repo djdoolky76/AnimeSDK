@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CullingAllocationInfo_TypeDefinitionIndex = 6257;
+	inline static constexpr unsigned int CullingAllocationInfo_TypeDefinitionIndex = 6260;
 
 	struct alignas(8) CullingAllocationInfo
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISUIBIANTEMPLEAPPROACHCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13B02B30)
+#define MOLEMOLE_UISUIBIANTEMPLEAPPROACHCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x172C01A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleApproachContext_TypeDefinitionIndex = 92301;
+	inline static constexpr unsigned int UISuibianTempleApproachContext_TypeDefinitionIndex = 76876;
 
 	class UISuibianTempleApproachContext : public ::MoleMole::UIControllerContextBase
 	{

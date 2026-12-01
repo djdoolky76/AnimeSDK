@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ECMPKBFLJGI.h"
+#include "unitysdk/EBJAFCEMAOE.h"
 #include "unitysdk/Foundation/Coroutine/CoroutineHandle.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
@@ -9,32 +9,32 @@ namespace MoleMole::Battle { class Entity; }
 namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_FNKHJLMDHEJ_OFFSET UNITYSDK_OFFSET(0x162E8140)
-#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_HCOBGBGKGNG_OFFSET UNITYSDK_OFFSET(0x162E81C0)
-#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x162E78E0)
-#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_LDEFOFFAKHB_OFFSET UNITYSDK_OFFSET(0x162E7FC0)
-#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_LJBEMBMIGHK_OFFSET UNITYSDK_OFFSET(0x162E8040)
-#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x162E7CF0)
-#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_RESETBLOCK_OFFSET UNITYSDK_OFFSET(0x162E7BD0)
-#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK__CCTOR_OFFSET UNITYSDK_OFFSET(0x162E7F80)
-#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x162E7F30)
+#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_CCEEBIANIDP_OFFSET UNITYSDK_OFFSET(0x1B5A9250)
+#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_ENDIJFGFHLG_OFFSET UNITYSDK_OFFSET(0x1B5A94A0)
+#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_EOGOJEMANBF_OFFSET UNITYSDK_OFFSET(0x1B5A9420)
+#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1B5A8A70)
+#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_OMDDAFPPLDK_OFFSET UNITYSDK_OFFSET(0x1B5A9150)
+#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1B5A8E80)
+#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_RESETBLOCK_OFFSET UNITYSDK_OFFSET(0x1B5A8D60)
+#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B5A9110)
+#define MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5A90C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoStreamingGameMarcelBlock_TypeDefinitionIndex = 92179;
+	inline static constexpr unsigned int MonoStreamingGameMarcelBlock_TypeDefinitionIndex = 62489;
 
 	class MonoStreamingGameMarcelBlock : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Int32* StaticGet_EEKKGHKHMCN()
+		static ::System::Int32* StaticGet_FAGNNFIMJEH()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoStreamingGameMarcelBlock_TypeDefinitionIndex)->GetStaticField(0x105D0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoStreamingGameMarcelBlock_TypeDefinitionIndex)->GetStaticField(0x13640);
 		}
-		::ECMPKBFLJGI NABAJJPDLOI; // 0x18
+		::EBJAFCEMAOE DFCEBGNGPDO; // 0x18
 		::System::Byte _padding0[0x4];
-		::UnityEngine::MaterialPropertyBlock* HAPGEOJCANF; // 0x20
-		::UnityEngine::Vector3 CCLPGNKHGEC; // 0x28
-		::Foundation::Coroutine::CoroutineHandle DNPHAKBCLOC; // 0x34
+		::UnityEngine::MaterialPropertyBlock* IPPIIALEFGF; // 0x20
+		::UnityEngine::Vector3 BNGOGNGKKIF; // 0x28
+		::Foundation::Coroutine::CoroutineHandle CFOMPCHGJKF; // 0x34
 
 		::System::Void _ctor()
 		{
@@ -61,24 +61,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Void LDEFOFFAKHB(::ECMPKBFLJGI EKOHIAJDIEC)
+		::System::Void OMDDAFPPLDK()
 		{
-			return ((::System::Void(*)(::PVOID, ::ECMPKBFLJGI))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_LDEFOFFAKHB_OFFSET))(this, EKOHIAJDIEC);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_OMDDAFPPLDK_OFFSET))(this);
 		}
 
-		::System::Void LJBEMBMIGHK()
+		::System::Void CCEEBIANIDP(::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_LJBEMBMIGHK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_CCEEBIANIDP_OFFSET))(this, GKLLGGAELNG);
 		}
 
-		::System::Collections::Generic::IEnumerator_1<::System::Single>* FNKHJLMDHEJ()
+		::System::Collections::Generic::IEnumerator_1<::System::Single>* ENDIJFGFHLG()
 		{
-			return ((::System::Collections::Generic::IEnumerator_1<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_FNKHJLMDHEJ_OFFSET))(this);
+			return ((::System::Collections::Generic::IEnumerator_1<::System::Single>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_ENDIJFGFHLG_OFFSET))(this);
 		}
 
-		::System::Void HCOBGBGKGNG(::MoleMole::Battle::Entity* KECKGDFIALJ)
+		::System::Void EOGOJEMANBF(::EBJAFCEMAOE NDCNIAFCMCL)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_HCOBGBGKGNG_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Void(*)(::PVOID, ::EBJAFCEMAOE))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTREAMINGGAMEMARCELBLOCK_EOGOJEMANBF_OFFSET))(this, NDCNIAFCMCL);
 		}
 	};
 }

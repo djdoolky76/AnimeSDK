@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define PVSRENDERERSKIPSIGN__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1EE260)
+#define PVSRENDERERSKIPSIGN__CTOR_OFFSET UNITYSDK_OFFSET(0x18050890)
 
-inline static constexpr unsigned int PVSRendererSkipSign_TypeDefinitionIndex = 57151;
+inline static constexpr unsigned int PVSRendererSkipSign_TypeDefinitionIndex = 63799;
 
 class PVSRendererSkipSign : public ::UnityEngine::MonoBehaviour
 {

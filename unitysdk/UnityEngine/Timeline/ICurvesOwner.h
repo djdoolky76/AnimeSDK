@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ICurvesOwner_TypeDefinitionIndex = 32347;
+	inline static constexpr unsigned int ICurvesOwner_TypeDefinitionIndex = 33255;
 
 	class ICurvesOwner
 	{

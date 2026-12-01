@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIGENERALFILTERGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS26_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18F0C620)
-#define MOLEMOLE_UIGENERALFILTERGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS26_1__REFRESHITEMS_B__0_OFFSET UNITYSDK_OFFSET(0x18F0C630)
+#define MOLEMOLE_UIGENERALFILTERGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS26_1__CTOR_OFFSET UNITYSDK_OFFSET(0x196C7870)
+#define MOLEMOLE_UIGENERALFILTERGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS26_1__REFRESHITEMS_B__0_OFFSET UNITYSDK_OFFSET(0x196C7880)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralFilterGroupRowWidgetController___c__DisplayClass26_1_TypeDefinitionIndex = 88322;
+	inline static constexpr unsigned int UIGeneralFilterGroupRowWidgetController___c__DisplayClass26_1_TypeDefinitionIndex = 62732;
 
 	template <typename T>
 	class UIGeneralFilterGroupRowWidgetController___c__DisplayClass26_1 : public ::System::Object

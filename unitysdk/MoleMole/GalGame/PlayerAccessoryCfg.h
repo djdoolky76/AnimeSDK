@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_GALGAME_PLAYERACCESSORYCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x13EE4AD0)
+#define MOLEMOLE_GALGAME_PLAYERACCESSORYCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x152F8130)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int PlayerAccessoryCfg_TypeDefinitionIndex = 67544;
+	inline static constexpr unsigned int PlayerAccessoryCfg_TypeDefinitionIndex = 75546;
 
 	class PlayerAccessoryCfg : public ::System::Object
 	{

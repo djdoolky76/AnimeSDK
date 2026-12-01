@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CustomObjectWrapper_1_TypeDefinitionIndex = 29931;
+	inline static constexpr unsigned int CustomObjectWrapper_1_TypeDefinitionIndex = 31007;
 
 	template <typename T>
 	class CustomObjectWrapper_1 : public ::FlowCanvas::Nodes::CustomObjectWrapper

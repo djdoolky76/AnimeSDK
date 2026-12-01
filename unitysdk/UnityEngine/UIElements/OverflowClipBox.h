@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int OverflowClipBox_TypeDefinitionIndex = 27487;
+	inline static constexpr unsigned int OverflowClipBox_TypeDefinitionIndex = 28381;
 
 	enum class OverflowClipBox : ::System::Int32
 	{

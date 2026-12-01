@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class EKOMAFPIPMA_MKHNHHPDENB;
+class HJBJCPPDAKK_NOOMOBBNGOO;
 
-#define MOLEMOLE_UITHEGUNMAINPAGECONTROLLER___C__DISPLAYCLASS29_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15632130)
-#define MOLEMOLE_UITHEGUNMAINPAGECONTROLLER___C__DISPLAYCLASS29_0__TRACKQUESTGROUP_B__0_OFFSET UNITYSDK_OFFSET(0x15632140)
+#define MOLEMOLE_UITHEGUNMAINPAGECONTROLLER___C__DISPLAYCLASS29_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12B42B50)
+#define MOLEMOLE_UITHEGUNMAINPAGECONTROLLER___C__DISPLAYCLASS29_0__TRACKQUESTGROUP_B__0_OFFSET UNITYSDK_OFFSET(0x12B42B60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITheGunMainPageController___c__DisplayClass29_0_TypeDefinitionIndex = 56260;
+	inline static constexpr unsigned int UITheGunMainPageController___c__DisplayClass29_0_TypeDefinitionIndex = 48681;
 
 	class UITheGunMainPageController___c__DisplayClass29_0 : public ::System::Object
 	{
 	public:
-		::EKOMAFPIPMA_MKHNHHPDENB* runningParas; // 0x10
+		::HJBJCPPDAKK_NOOMOBBNGOO* runningParas; // 0x10
 
 		::System::Void _ctor()
 		{

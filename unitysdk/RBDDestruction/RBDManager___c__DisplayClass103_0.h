@@ -4,12 +4,12 @@
 
 namespace RBDDestruction { class RBDManager; }
 
-#define RBDDESTRUCTION_RBDMANAGER___C__DISPLAYCLASS103_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA3CC00)
-#define RBDDESTRUCTION_RBDMANAGER___C__DISPLAYCLASS103_0__PROCESSHITEVENTS_B__0_OFFSET UNITYSDK_OFFSET(0x1EA3CC10)
+#define RBDDESTRUCTION_RBDMANAGER___C__DISPLAYCLASS103_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20011A10)
+#define RBDDESTRUCTION_RBDMANAGER___C__DISPLAYCLASS103_0__PROCESSHITEVENTS_B__0_OFFSET UNITYSDK_OFFSET(0x20011A20)
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int RBDManager___c__DisplayClass103_0_TypeDefinitionIndex = 26557;
+	inline static constexpr unsigned int RBDManager___c__DisplayClass103_0_TypeDefinitionIndex = 28255;
 
 	class RBDManager___c__DisplayClass103_0 : public ::System::Object
 	{

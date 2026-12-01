@@ -13,9 +13,9 @@ namespace FluffyUnderware::Curvy::Shapes { class CSRectangle; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Mesh; }
 
-#define SURFINGFENCEMESHGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1CB63930)
+#define SURFINGFENCEMESHGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x14CDBE90)
 
-inline static constexpr unsigned int SurfingFenceMeshGenerator_TypeDefinitionIndex = 60335;
+inline static constexpr unsigned int SurfingFenceMeshGenerator_TypeDefinitionIndex = 61020;
 
 class SurfingFenceMeshGenerator : public ::UnityEngine::MonoBehaviour
 {

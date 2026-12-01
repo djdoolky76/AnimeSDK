@@ -6,20 +6,20 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Data { class Constraint; }
 namespace System::Data { class DataSet; }
 
-#define SYSTEM_DATA_CONSTRAINTENUMERATOR_GETNEXT_OFFSET UNITYSDK_OFFSET(0x1F139AC0)
-#define SYSTEM_DATA_CONSTRAINTENUMERATOR_ISVALIDCANDIDATE_OFFSET UNITYSDK_OFFSET(0x1F139ED0)
-#define SYSTEM_DATA_CONSTRAINTENUMERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F139A50)
+#define SYSTEM_DATA_CONSTRAINTENUMERATOR_GETNEXT_OFFSET UNITYSDK_OFFSET(0x207FA220)
+#define SYSTEM_DATA_CONSTRAINTENUMERATOR_ISVALIDCANDIDATE_OFFSET UNITYSDK_OFFSET(0x207FA630)
+#define SYSTEM_DATA_CONSTRAINTENUMERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x207FA1B0)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int ConstraintEnumerator_TypeDefinitionIndex = 37221;
+	inline static constexpr unsigned int ConstraintEnumerator_TypeDefinitionIndex = 38139;
 
 	class ConstraintEnumerator : public ::System::Object
 	{
 	public:
-		::System::Collections::IEnumerator* _tables; // 0x10
-		::System::Collections::IEnumerator* _constraints; // 0x18
-		::System::Data::Constraint* _currentObject; // 0x20
+		::System::Data::Constraint* _currentObject; // 0x10
+		::System::Collections::IEnumerator* _tables; // 0x18
+		::System::Collections::IEnumerator* _constraints; // 0x20
 
 		::System::Void _ctor(::System::Data::DataSet* dataSet)
 		{

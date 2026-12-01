@@ -5,12 +5,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_GROUPLEVELRESOLVER_GETASSOCIATEDMEMBERS_OFFSET UNITYSDK_OFFSET(0xF1532E0)
-#define NPCCROWD_GROUPLEVELRESOLVER__CTOR_OFFSET UNITYSDK_OFFSET(0xF1539A0)
+#define NPCCROWD_GROUPLEVELRESOLVER_GETASSOCIATEDMEMBERS_OFFSET UNITYSDK_OFFSET(0xE5987F0)
+#define NPCCROWD_GROUPLEVELRESOLVER__CTOR_OFFSET UNITYSDK_OFFSET(0xE598F30)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int GroupLevelResolver_TypeDefinitionIndex = 58440;
+	inline static constexpr unsigned int GroupLevelResolver_TypeDefinitionIndex = 41930;
 
 	class GroupLevelResolver : public ::System::Object
 	{

@@ -6,12 +6,12 @@
 namespace MoleMole { class ChessEntity; }
 namespace MoleMole { class HackerGameBaseDamage; }
 
-#define MOLEMOLE_FLOWCANVAS_CONSTRUCTDAMAGEDATA_INVOKE_OFFSET UNITYSDK_OFFSET(0x10D090B0)
-#define MOLEMOLE_FLOWCANVAS_CONSTRUCTDAMAGEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10D09180)
+#define MOLEMOLE_FLOWCANVAS_CONSTRUCTDAMAGEDATA_INVOKE_OFFSET UNITYSDK_OFFSET(0x12A81C40)
+#define MOLEMOLE_FLOWCANVAS_CONSTRUCTDAMAGEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12A81D10)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ConstructDamageData_TypeDefinitionIndex = 81629;
+	inline static constexpr unsigned int ConstructDamageData_TypeDefinitionIndex = 90710;
 
 	class ConstructDamageData
 	{

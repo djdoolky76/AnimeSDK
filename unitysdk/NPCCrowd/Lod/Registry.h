@@ -7,7 +7,7 @@ namespace NPCCrowd::Lod { class NPCCrowdDistanceManager_NpcCrowdDistanceCheck; }
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int Registry_TypeDefinitionIndex = 45166;
+	inline static constexpr unsigned int Registry_TypeDefinitionIndex = 95046;
 
 	struct alignas(8) Registry
 	{

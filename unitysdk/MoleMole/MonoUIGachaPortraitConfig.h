@@ -6,11 +6,11 @@ namespace MoleMole { class MonoUIPortraitConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOUIGACHAPORTRAITCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1469DFD0)
+#define MOLEMOLE_MONOUIGACHAPORTRAITCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x164B8ED0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUIGachaPortraitConfig_TypeDefinitionIndex = 90601;
+	inline static constexpr unsigned int MonoUIGachaPortraitConfig_TypeDefinitionIndex = 63621;
 
 	class MonoUIGachaPortraitConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

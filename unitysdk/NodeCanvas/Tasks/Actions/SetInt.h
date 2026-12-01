@@ -6,19 +6,19 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_SETINT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1D5E8240)
-#define NODECANVAS_TASKS_ACTIONS_SETINT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1D5E82F0)
-#define NODECANVAS_TASKS_ACTIONS_SETINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5E83F0)
+#define NODECANVAS_TASKS_ACTIONS_SETINT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EC9C940)
+#define NODECANVAS_TASKS_ACTIONS_SETINT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EC9C9F0)
+#define NODECANVAS_TASKS_ACTIONS_SETINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9CAF0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int SetInt_TypeDefinitionIndex = 30786;
+	inline static constexpr unsigned int SetInt_TypeDefinitionIndex = 30248;
 
 	class SetInt : public ::NodeCanvas::Framework::ActionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* valueB; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* valueA; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* valueA; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* valueB; // 0x68
 		::ParadoxNotion::OperationMethod Operation; // 0x70
 
 		::System::Void _ctor()

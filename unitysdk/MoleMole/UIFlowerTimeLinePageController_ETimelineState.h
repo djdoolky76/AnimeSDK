@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFlowerTimeLinePageController_ETimelineState_TypeDefinitionIndex = 72803;
+	inline static constexpr unsigned int UIFlowerTimeLinePageController_ETimelineState_TypeDefinitionIndex = 59400;
 
 	enum class UIFlowerTimeLinePageController_ETimelineState : ::System::Int32
 	{
-		Pause = 2,
 		Capture = 1,
+		Pause = 2,
 		Play = 0,
 	};
 }

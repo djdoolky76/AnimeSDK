@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class JFLHGHFBNGJ;
+class BNEMDCMPICB;
 namespace System { class String; }
 
-#define MOLEMOLE_UIACHIEVEMENTITEMWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17E900C0)
-#define MOLEMOLE_UIACHIEVEMENTITEMWIDGETCONTROLLER___C__DISPLAYCLASS8_0__ONSCROLLITEMUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x17E900D0)
+#define MOLEMOLE_UIACHIEVEMENTITEMWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17D89840)
+#define MOLEMOLE_UIACHIEVEMENTITEMWIDGETCONTROLLER___C__DISPLAYCLASS8_0__ONSCROLLITEMUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x17D89850)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAchievementItemWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 76604;
+	inline static constexpr unsigned int UIAchievementItemWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 54557;
 
 	class UIAchievementItemWidgetController___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::JFLHGHFBNGJ* achievementData; // 0x10
+		::BNEMDCMPICB* achievementData; // 0x10
 
 		::System::Void _ctor()
 		{

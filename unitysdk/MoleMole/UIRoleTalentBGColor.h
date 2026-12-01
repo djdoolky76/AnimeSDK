@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_UIROLETALENTBGCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1480BC90)
+#define MOLEMOLE_UIROLETALENTBGCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x182216B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleTalentBGColor_TypeDefinitionIndex = 81741;
+	inline static constexpr unsigned int UIRoleTalentBGColor_TypeDefinitionIndex = 40497;
 
 	class UIRoleTalentBGColor : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

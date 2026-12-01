@@ -9,14 +9,14 @@
 namespace MoleMole::Timeline { class OngoingSubtitlePreviewBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1A0F83A0)
-#define MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1A0F8380)
-#define MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP_GET_CLIPTYPE_OFFSET UNITYSDK_OFFSET(0x1A0F8390)
-#define MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0F84C0)
+#define MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1B13EB00)
+#define MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1B13EAE0)
+#define MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP_GET_CLIPTYPE_OFFSET UNITYSDK_OFFSET(0x1B13EAF0)
+#define MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1B13EC20)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int OngoingSubtitlePreviewClip_TypeDefinitionIndex = 85878;
+	inline static constexpr unsigned int OngoingSubtitlePreviewClip_TypeDefinitionIndex = 79143;
 
 	class OngoingSubtitlePreviewClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -38,9 +38,9 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipType(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP_GET_CLIPTYPE_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ONGOINGSUBTITLEPREVIEWCLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 	};
 }

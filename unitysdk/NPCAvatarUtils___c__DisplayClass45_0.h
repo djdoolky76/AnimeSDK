@@ -5,10 +5,10 @@
 
 namespace System { class String; }
 
-#define NPCAVATARUTILS___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0xE5A42B0)
-#define NPCAVATARUTILS___C__DISPLAYCLASS45_0__SETUPAVATARCOLLIDER_B__0_OFFSET UNITYSDK_OFFSET(0xE5A42C0)
+#define NPCAVATARUTILS___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11F0BA50)
+#define NPCAVATARUTILS___C__DISPLAYCLASS45_0__SETUPAVATARCOLLIDER_B__0_OFFSET UNITYSDK_OFFSET(0x11F0BA60)
 
-inline static constexpr unsigned int NPCAvatarUtils___c__DisplayClass45_0_TypeDefinitionIndex = 47754;
+inline static constexpr unsigned int NPCAvatarUtils___c__DisplayClass45_0_TypeDefinitionIndex = 96398;
 
 class NPCAvatarUtils___c__DisplayClass45_0 : public ::System::Object
 {

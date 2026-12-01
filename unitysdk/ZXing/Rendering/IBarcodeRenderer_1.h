@@ -3,7 +3,7 @@
 
 namespace ZXing::Rendering
 {
-	inline static constexpr unsigned int IBarcodeRenderer_1_TypeDefinitionIndex = 18602;
+	inline static constexpr unsigned int IBarcodeRenderer_1_TypeDefinitionIndex = 19174;
 
 	template <typename T>
 	class IBarcodeRenderer_1

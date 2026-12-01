@@ -3,7 +3,7 @@
 
 namespace UniLabs::Utilities
 {
-	inline static constexpr unsigned int EditorMode_TypeDefinitionIndex = 96684;
+	inline static constexpr unsigned int EditorMode_TypeDefinitionIndex = 100730;
 
 	enum class EditorMode : ::System::Int32
 	{

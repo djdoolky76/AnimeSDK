@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_OverseaConsentBannerPrivacyElements_TypeDefinitionIndex = 35903;
+	inline static constexpr unsigned int UIConstants_OverseaConsentBannerPrivacyElements_TypeDefinitionIndex = 36818;
 
 	class UIConstants_OverseaConsentBannerPrivacyElements : public ::System::Object
 	{

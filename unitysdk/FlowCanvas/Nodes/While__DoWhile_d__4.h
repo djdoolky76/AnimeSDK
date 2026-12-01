@@ -7,28 +7,28 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace FlowCanvas::Nodes { class While; }
 
-#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1E3F4F10)
-#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1E3F5170)
-#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1E3F51D0)
-#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1E3F5180)
-#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E3F4F00)
-#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3F4EF0)
+#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1FA62BA0)
+#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1FA62E00)
+#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1FA62E60)
+#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1FA62E10)
+#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1FA62B90)
+#define FLOWCANVAS_NODES_WHILE__DOWHILE_D__4__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA62B80)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int While__DoWhile_d__4_TypeDefinitionIndex = 30237;
+	inline static constexpr unsigned int While__DoWhile_d__4_TypeDefinitionIndex = 31407;
 
 	template <typename T1, typename T2, typename T3, typename T4>
 	class While__DoWhile_d__4 : public ::System::Object
 	{
 	public:
-		::FlowCanvas::FlowOutput* fUpdate; // 0x10
-		::FlowCanvas::Flow f; // 0x18
-		::System::Object* __8__1; // 0x40
-		::FlowCanvas::Nodes::While* __4__this; // 0x48
-		::FlowCanvas::ValueInput_1<::System::Boolean>* condition; // 0x50
-		::System::Object* __2__current; // 0x58
-		::FlowCanvas::FlowOutput* fFinish; // 0x60
+		::FlowCanvas::Flow f; // 0x10
+		::System::Object* __2__current; // 0x38
+		::FlowCanvas::Nodes::While* __4__this; // 0x40
+		::FlowCanvas::FlowOutput* fUpdate; // 0x48
+		::System::Object* __8__1; // 0x50
+		::FlowCanvas::FlowOutput* fFinish; // 0x58
+		::FlowCanvas::ValueInput_1<::System::Boolean>* condition; // 0x60
 		::System::Int32 __1__state; // 0x68
 
 		::System::Void _ctor(::System::Int32 __1__state)

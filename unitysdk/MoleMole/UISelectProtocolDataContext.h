@@ -1,25 +1,25 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GBJMDNJNIBO.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/PBGMJLKMNAL.h"
 
-class HPPBDGPEHKI;
+class PCNNKAEANBG;
 namespace System { class Action; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UISELECTPROTOCOLDATACONTEXT_ADDPROTOCOLROWITEM_OFFSET UNITYSDK_OFFSET(0x19C83D60)
-#define MOLEMOLE_UISELECTPROTOCOLDATACONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C83E30)
+#define MOLEMOLE_UISELECTPROTOCOLDATACONTEXT_ADDPROTOCOLROWITEM_OFFSET UNITYSDK_OFFSET(0x18FD6520)
+#define MOLEMOLE_UISELECTPROTOCOLDATACONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FD65F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISelectProtocolDataContext_TypeDefinitionIndex = 83718;
+	inline static constexpr unsigned int UISelectProtocolDataContext_TypeDefinitionIndex = 44063;
 
 	class UISelectProtocolDataContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::HPPBDGPEHKI*>* protocolList; // 0x28
-		::GBJMDNJNIBO switchState; // 0x30
+		::System::Collections::Generic::List_1<::PCNNKAEANBG*>* protocolList; // 0x28
+		::PBGMJLKMNAL switchState; // 0x30
 
 		::System::Void _ctor()
 		{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_CUSTOMLISTMERGEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7FF50)
+#define SIRENIX_ODININSPECTOR_CUSTOMLISTMERGEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9670)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int CustomListMergeAttribute_TypeDefinitionIndex = 7280;
+	inline static constexpr unsigned int CustomListMergeAttribute_TypeDefinitionIndex = 7285;
 
 	class CustomListMergeAttribute : public ::System::Attribute
 	{

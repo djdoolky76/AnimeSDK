@@ -7,11 +7,11 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_TIMELINE_CAMLOOKATFOLLOWBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x14B4B180)
+#define MOLEMOLE_TIMELINE_CAMLOOKATFOLLOWBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B13A040)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int CamLookAtFollowBehaviour_TypeDefinitionIndex = 86383;
+	inline static constexpr unsigned int CamLookAtFollowBehaviour_TypeDefinitionIndex = 80458;
 
 	class CamLookAtFollowBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

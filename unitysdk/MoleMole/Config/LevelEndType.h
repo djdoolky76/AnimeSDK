@@ -3,15 +3,15 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LevelEndType_TypeDefinitionIndex = 61698;
+	inline static constexpr unsigned int LevelEndType_TypeDefinitionIndex = 43035;
 
 	enum class LevelEndType : ::System::Int32
 	{
+		Unknown = 0,
+		Dialog = 5,
 		LevelFailed = 1,
 		DirectKill = 2,
-		IndirectKill = 3,
-		Dialog = 5,
-		Unknown = 0,
 		Instant = 4,
+		IndirectKill = 3,
 	};
 }

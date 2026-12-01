@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UICoopMatchMapRow02WidgetController_Data; }
 
-#define MOLEMOLE_UICOOPMATCHMAPROW02WIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16EBD330)
+#define MOLEMOLE_UICOOPMATCHMAPROW02WIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19466A70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopMatchMapRow02WidgetController_Context_TypeDefinitionIndex = 74420;
+	inline static constexpr unsigned int UICoopMatchMapRow02WidgetController_Context_TypeDefinitionIndex = 71749;
 
 	class UICoopMatchMapRow02WidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

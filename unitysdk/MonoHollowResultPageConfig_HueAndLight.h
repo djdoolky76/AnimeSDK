@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int MonoHollowResultPageConfig_HueAndLight_TypeDefinitionIndex = 63412;
+inline static constexpr unsigned int MonoHollowResultPageConfig_HueAndLight_TypeDefinitionIndex = 87815;
 
 struct alignas(4) MonoHollowResultPageConfig_HueAndLight
 {

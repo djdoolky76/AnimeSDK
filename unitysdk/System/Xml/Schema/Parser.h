@@ -21,16 +21,16 @@ namespace System::Xml::Schema { class SchemaNames; }
 namespace System::Xml::Schema { class ValidationEventHandler; }
 namespace System::Xml::Schema { class XmlSchema; }
 
-#define SYSTEM_XML_SCHEMA_PARSER_CHECKSCHEMAROOT_OFFSET UNITYSDK_OFFSET(0x1F0469F0)
-#define SYSTEM_XML_SCHEMA_PARSER_CREATEXMLNSATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1F0473E0)
-#define SYSTEM_XML_SCHEMA_PARSER_LOADATTRIBUTENODE_OFFSET UNITYSDK_OFFSET(0x1F047200)
-#define SYSTEM_XML_SCHEMA_PARSER_LOADELEMENTNODE_OFFSET UNITYSDK_OFFSET(0x1F046D40)
-#define SYSTEM_XML_SCHEMA_PARSER_LOADENTITYREFERENCEINATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1F047500)
-#define SYSTEM_XML_SCHEMA_PARSER_PARSEREADERNODE_OFFSET UNITYSDK_OFFSET(0x1F046170)
-#define SYSTEM_XML_SCHEMA_PARSER_PARSE_OFFSET UNITYSDK_OFFSET(0x1F045C70)
-#define SYSTEM_XML_SCHEMA_PARSER_PROCESSAPPINFODOCMARKUP_OFFSET UNITYSDK_OFFSET(0x1F046AA0)
-#define SYSTEM_XML_SCHEMA_PARSER_STARTPARSING_OFFSET UNITYSDK_OFFSET(0x1F045CD0)
-#define SYSTEM_XML_SCHEMA_PARSER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F045B90)
+#define SYSTEM_XML_SCHEMA_PARSER_CHECKSCHEMAROOT_OFFSET UNITYSDK_OFFSET(0x206E57D0)
+#define SYSTEM_XML_SCHEMA_PARSER_CREATEXMLNSATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x206E6210)
+#define SYSTEM_XML_SCHEMA_PARSER_LOADATTRIBUTENODE_OFFSET UNITYSDK_OFFSET(0x206E6020)
+#define SYSTEM_XML_SCHEMA_PARSER_LOADELEMENTNODE_OFFSET UNITYSDK_OFFSET(0x206E5B40)
+#define SYSTEM_XML_SCHEMA_PARSER_LOADENTITYREFERENCEINATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x206E6330)
+#define SYSTEM_XML_SCHEMA_PARSER_PARSEREADERNODE_OFFSET UNITYSDK_OFFSET(0x206E4EF0)
+#define SYSTEM_XML_SCHEMA_PARSER_PARSE_OFFSET UNITYSDK_OFFSET(0x206E49E0)
+#define SYSTEM_XML_SCHEMA_PARSER_PROCESSAPPINFODOCMARKUP_OFFSET UNITYSDK_OFFSET(0x206E5880)
+#define SYSTEM_XML_SCHEMA_PARSER_STARTPARSING_OFFSET UNITYSDK_OFFSET(0x206E4A40)
+#define SYSTEM_XML_SCHEMA_PARSER__CTOR_OFFSET UNITYSDK_OFFSET(0x206E4900)
 
 namespace System::Xml::Schema
 {
@@ -39,26 +39,27 @@ namespace System::Xml::Schema
 	class Parser : public ::System::Object
 	{
 	public:
-		::System::Xml::XmlResolver* xmlResolver; // 0x10
-		::System::Xml::XmlNode* parentNode; // 0x18
-		::System::Xml::Schema::SchemaNames* schemaNames; // 0x20
-		::System::Xml::Schema::SchemaInfo* xdrSchema; // 0x28
-		::System::Xml::XmlReader* reader; // 0x30
-		::System::Xml::XmlDocument* dummyDocument; // 0x38
-		::System::String* xmlns; // 0x40
-		::System::Xml::Schema::SchemaBuilder* builder; // 0x48
-		::System::Xml::PositionInfo* positionInfo; // 0x50
-		::System::Xml::XmlNamespaceManager* namespaceManager; // 0x58
-		::System::Xml::XmlNameTable* nameTable; // 0x60
-		::System::Xml::XmlNamespaceManager* annotationNSManager; // 0x68
-		::System::Xml::Schema::XmlSchema* schema; // 0x70
-		::System::Xml::Schema::ValidationEventHandler* eventHandler; // 0x78
-		::System::Xml::XmlCharType xmlCharType; // 0x80
-		::System::Int32 markupDepth; // 0x88
-		::System::Xml::Schema::SchemaType schemaType; // 0x8C
-		::System::Int32 schemaXmlDepth; // 0x90
-		::System::Boolean processMarkup; // 0x94
-		::System::Boolean isProcessNamespaces; // 0x95
+		::System::Xml::Schema::SchemaNames* schemaNames; // 0x10
+		::System::Xml::XmlDocument* dummyDocument; // 0x18
+		::System::Xml::XmlCharType xmlCharType; // 0x20
+		::System::Xml::XmlNode* parentNode; // 0x28
+		::System::Xml::Schema::SchemaBuilder* builder; // 0x30
+		::System::Xml::XmlNamespaceManager* namespaceManager; // 0x38
+		::System::Xml::Schema::XmlSchema* schema; // 0x40
+		::System::Xml::Schema::ValidationEventHandler* eventHandler; // 0x48
+		::System::Xml::Schema::SchemaInfo* xdrSchema; // 0x50
+		::System::Xml::PositionInfo* positionInfo; // 0x58
+		::System::Xml::XmlNamespaceManager* annotationNSManager; // 0x60
+		::System::Xml::XmlResolver* xmlResolver; // 0x68
+		::System::String* xmlns; // 0x70
+		::System::Xml::XmlNameTable* nameTable; // 0x78
+		::System::Xml::XmlReader* reader; // 0x80
+		::System::Boolean isProcessNamespaces; // 0x88
+		::System::Boolean processMarkup; // 0x89
+		::System::Byte _padding0[0x2];
+		::System::Int32 schemaXmlDepth; // 0x8C
+		::System::Xml::Schema::SchemaType schemaType; // 0x90
+		::System::Int32 markupDepth; // 0x94
 
 		::System::Void _ctor(::System::Xml::Schema::SchemaType schemaType, ::System::Xml::XmlNameTable* nameTable, ::System::Xml::Schema::SchemaNames* schemaNames, ::System::Xml::Schema::ValidationEventHandler* eventHandler)
 		{

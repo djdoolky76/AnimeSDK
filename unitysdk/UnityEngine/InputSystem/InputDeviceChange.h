@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputDeviceChange_TypeDefinitionIndex = 31699;
+	inline static constexpr unsigned int InputDeviceChange_TypeDefinitionIndex = 32607;
 
 	enum class InputDeviceChange : ::System::Int32
 	{

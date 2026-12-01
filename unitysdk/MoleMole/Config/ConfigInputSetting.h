@@ -16,16 +16,19 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGINPUTSETTING_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x1A030610)
-#define MOLEMOLE_CONFIG_CONFIGINPUTSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1A030620)
+#define MOLEMOLE_CONFIG_CONFIGINPUTSETTING_GETINPUTACTIONEVENTCONFIGINDEXED_OFFSET UNITYSDK_OFFSET(0x18CA9C10)
+#define MOLEMOLE_CONFIG_CONFIGINPUTSETTING_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x18CA9BB0)
+#define MOLEMOLE_CONFIG_CONFIGINPUTSETTING_INVALIDATEINPUTACTIONEVENTCONFIGCACHE_OFFSET UNITYSDK_OFFSET(0x18CA9BC0)
+#define MOLEMOLE_CONFIG_CONFIGINPUTSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x18CAA400)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigInputSetting_TypeDefinitionIndex = 89498;
+	inline static constexpr unsigned int ConfigInputSetting_TypeDefinitionIndex = 40932;
 
 	class ConfigInputSetting : public ::MoleMole::Config::ConfigSubSystemSettingBase
 	{
 	public:
+		// static const ::System::Int32 InputActionEventConfigArrayLimit = 0x10000; // 0x0
 		::System::Single CameraMouseReviseRatio; // 0x60
 		::System::Single CameraGamepadRightStickReviseRatio; // 0x64
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* CameraSensitivityParamsMap; // 0x68
@@ -71,7 +74,15 @@ namespace MoleMole::Config
 		::System::Collections::Generic::Dictionary_2<::MoleMole::SpecialGamepadInputHintType, ::System::String*>* SpecialXBOXGamepadButtonIconPathDict; // 0x178
 		::System::Collections::Generic::Dictionary_2<::MoleMole::SpecialGamepadInputHintType, ::System::String*>* SpecialNSGamepadButtonIconPathDict; // 0x180
 		::System::Collections::Generic::Dictionary_2<::MoleMole::InputActionEventType, ::MoleMole::BaseInputActionEventConfig*>* InputActionEventConfigDict; // 0x188
-		::System::Boolean InputGestureEnable; // 0x190
+		::System::String* ReverseSwitchAssetPath1; // 0x190
+		::System::String* ReverseSwitchAssetPath2; // 0x198
+		::System::String* ReverseSwitchPreviewImage1; // 0x1A0
+		::System::String* ReverseSwitchPreviewImage2; // 0x1A8
+		::System::Int32 ReverseSwitchGuideLockTipID; // 0x1B0
+		::System::Byte _padding1[0x4];
+		::System::Collections::Generic::Dictionary_2<::MoleMole::InputActionEventType, ::MoleMole::BaseInputActionEventConfig*>* _inputActionEventConfigArraySource; // 0x1B8
+		::Il2CppArray<::MoleMole::BaseInputActionEventConfig*>* _inputActionEventConfigArray; // 0x1C0
+		::System::Boolean InputGestureEnable; // 0x1C8
 
 		::System::Void _ctor()
 		{
@@ -81,6 +92,16 @@ namespace MoleMole::Config
 		::MoleMole::ESystemSettingType get_SystemSettingType()
 		{
 			return ((::MoleMole::ESystemSettingType(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGINPUTSETTING_GET_SYSTEMSETTINGTYPE_OFFSET))(this);
+		}
+
+		::System::Void InvalidateInputActionEventConfigCache()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGINPUTSETTING_INVALIDATEINPUTACTIONEVENTCONFIGCACHE_OFFSET))(this);
+		}
+
+		::MoleMole::BaseInputActionEventConfig* GetInputActionEventConfigIndexed(::MoleMole::InputActionEventType actionEventType)
+		{
+			return ((::MoleMole::BaseInputActionEventConfig*(*)(::PVOID, ::MoleMole::InputActionEventType))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGINPUTSETTING_GETINPUTACTIONEVENTCONFIGINDEXED_OFFSET))(this, actionEventType);
 		}
 	};
 }

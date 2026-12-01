@@ -6,7 +6,7 @@
 
 namespace UnityEngine::TextCore::LowLevel
 {
-	inline static constexpr unsigned int GlyphMarshallingStruct_TypeDefinitionIndex = 32601;
+	inline static constexpr unsigned int GlyphMarshallingStruct_TypeDefinitionIndex = 33509;
 
 	struct alignas(4) GlyphMarshallingStruct
 	{

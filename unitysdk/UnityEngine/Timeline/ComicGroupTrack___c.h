@@ -5,24 +5,24 @@
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define UNITYENGINE_TIMELINE_COMICGROUPTRACK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F43DCF0)
-#define UNITYENGINE_TIMELINE_COMICGROUPTRACK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F43DD30)
-#define UNITYENGINE_TIMELINE_COMICGROUPTRACK___C__GET_SPLITSCREENCLIPS_B__22_0_OFFSET UNITYSDK_OFFSET(0x1F43DD40)
+#define UNITYENGINE_TIMELINE_COMICGROUPTRACK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20B0B290)
+#define UNITYENGINE_TIMELINE_COMICGROUPTRACK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20B0B2D0)
+#define UNITYENGINE_TIMELINE_COMICGROUPTRACK___C__GET_SPLITSCREENCLIPS_B__22_0_OFFSET UNITYSDK_OFFSET(0x20B0B2E0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ComicGroupTrack___c_TypeDefinitionIndex = 32397;
+	inline static constexpr unsigned int ComicGroupTrack___c_TypeDefinitionIndex = 33305;
 
 	class ComicGroupTrack___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::Timeline::TimelineClip*, ::System::Boolean>** StaticGet___9__22_0()
-		{
-			return (::System::Func_2<::UnityEngine::Timeline::TimelineClip*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(ComicGroupTrack___c_TypeDefinitionIndex)->GetStaticField(0x29120);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ComicGroupTrack___c_TypeDefinitionIndex)->GetStaticField(0x29128);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ComicGroupTrack___c_TypeDefinitionIndex)->GetStaticField(0x2A510);
+		}
+		static ::System::Func_2<::UnityEngine::Timeline::TimelineClip*, ::System::Boolean>** StaticGet___9__22_0()
+		{
+			return (::System::Func_2<::UnityEngine::Timeline::TimelineClip*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(ComicGroupTrack___c_TypeDefinitionIndex)->GetStaticField(0x2A518);
 		}
 
 		static ::System::Void _cctor()

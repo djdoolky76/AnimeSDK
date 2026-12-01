@@ -1,0 +1,75 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Dest/Math/Box3.h"
+#include "unitysdk/Dest/Math/Sphere3.h"
+#include "unitysdk/System/Object.h"
+
+class NKOJNHOOMDL;
+namespace MoleMole { class SceneSoundObjDataItem; }
+
+#define MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_APPLYSYNCTOWWISE_OFFSET UNITYSDK_OFFSET(0x1C473180)
+#define MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_COMPUTESYNC_OFFSET UNITYSDK_OFFSET(0x1C472990)
+#define MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_FCMCFAJKCED_OFFSET UNITYSDK_OFFSET(0x1C4744B0)
+#define MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_INIT_OFFSET UNITYSDK_OFFSET(0x1C4735F0)
+#define MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_ONSYNC_OFFSET UNITYSDK_OFFSET(0x1C474290)
+#define MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_POLISH_OFFSET UNITYSDK_OFFSET(0x1C474310)
+#define MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_RECYCLE_OFFSET UNITYSDK_OFFSET(0x1C474390)
+#define MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4744A0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int SceneSoundObjDataItem_PONBFEGKCDI_TypeDefinitionIndex = 65739;
+
+	class SceneSoundObjDataItem_PONBFEGKCDI : public ::System::Object
+	{
+	public:
+		::MoleMole::SceneSoundObjDataItem* CKBOMHMGDEE; // 0x10
+		::Dest::Math::Box3 MCAHLOMGCEF; // 0x18
+		::System::UInt32 GJFHHEBPBIF; // 0x54
+		::Dest::Math::Sphere3 CEDDCMLKEGD; // 0x58
+		::System::Boolean JBLJCOPGPLD; // 0x68
+		::System::Byte _padding0[0x3];
+		::Dest::Math::Box3 KEIKJCJEIOP; // 0x6C
+		::Dest::Math::Sphere3 ODIDPMJGIJG; // 0xA8
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI__CTOR_OFFSET))(this);
+		}
+
+		::System::Void ComputeSync(::NKOJNHOOMDL* OHHNJPKOPGM, ::System::Single JIFKLPMPILA)
+		{
+			return ((::System::Void(*)(::PVOID, ::NKOJNHOOMDL*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_COMPUTESYNC_OFFSET))(this, OHHNJPKOPGM, JIFKLPMPILA);
+		}
+
+		::System::Void ApplySyncToWwise(::NKOJNHOOMDL* OHHNJPKOPGM)
+		{
+			return ((::System::Void(*)(::PVOID, ::NKOJNHOOMDL*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_APPLYSYNCTOWWISE_OFFSET))(this, OHHNJPKOPGM);
+		}
+
+		::System::Void Init(::NKOJNHOOMDL* OHHNJPKOPGM)
+		{
+			return ((::System::Void(*)(::PVOID, ::NKOJNHOOMDL*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_INIT_OFFSET))(this, OHHNJPKOPGM);
+		}
+
+		::System::Void OnSync(::NKOJNHOOMDL* OHHNJPKOPGM, ::System::Single JIFKLPMPILA)
+		{
+			return ((::System::Void(*)(::PVOID, ::NKOJNHOOMDL*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_ONSYNC_OFFSET))(this, OHHNJPKOPGM, JIFKLPMPILA);
+		}
+
+		::System::Void Polish()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_POLISH_OFFSET))(this);
+		}
+
+		::System::Void Recycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_RECYCLE_OFFSET))(this);
+		}
+
+		static ::MoleMole::SceneSoundObjDataItem_PONBFEGKCDI* FCMCFAJKCED(::MoleMole::SceneSoundObjDataItem* JFOCNGJBBPF)
+		{
+			return ((::MoleMole::SceneSoundObjDataItem_PONBFEGKCDI*(*)(::MoleMole::SceneSoundObjDataItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDOBJDATAITEM_PONBFEGKCDI_FCMCFAJKCED_OFFSET))(JFOCNGJBBPF);
+		}
+	};
+}

@@ -8,11 +8,11 @@ namespace UnityEngine { class Gradient; }
 namespace UnityEngine::Rendering::Universal { class BasicWaves; }
 namespace UnityEngine::Rendering::Universal { class FoamSettings; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERSURFACEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1A85F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERSURFACEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E80CD30)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int WaterSurfaceData_TypeDefinitionIndex = 26425;
+	inline static constexpr unsigned int WaterSurfaceData_TypeDefinitionIndex = 27537;
 
 	class WaterSurfaceData : public ::UnityEngine::ScriptableObject
 	{

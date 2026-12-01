@@ -10,29 +10,29 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnrealTypes { class Object; }
 
-#define UNREALTYPES_ENUM_CONSTRUCTINTERNAL_OFFSET UNITYSDK_OFFSET(0x1E2A0AE0)
-#define UNREALTYPES_ENUM_DISPOSEGENIMPL_OFFSET UNITYSDK_OFFSET(0x1E2A0CB0)
-#define UNREALTYPES_ENUM_DISPOSEINTERNAL_OFFSET UNITYSDK_OFFSET(0x1E2A0D40)
-#define UNREALTYPES_ENUM_DISPOSEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1E2A0DD0)
-#define UNREALTYPES_ENUM_GET_ENUMHANDLE_OFFSET UNITYSDK_OFFSET(0x1E2A0A80)
-#define UNREALTYPES_ENUM_INITIALIZEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1E2A0CA0)
-#define UNREALTYPES_ENUM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2A0DF0)
-#define UNREALTYPES_ENUM__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E2A0BB0)
-#define UNREALTYPES_ENUM__CTOR_OFFSET UNITYSDK_OFFSET(0x1E29EC50)
+#define UNREALTYPES_ENUM_CONSTRUCTINTERNAL_OFFSET UNITYSDK_OFFSET(0x1F73E430)
+#define UNREALTYPES_ENUM_DISPOSEGENIMPL_OFFSET UNITYSDK_OFFSET(0x1F73E600)
+#define UNREALTYPES_ENUM_DISPOSEINTERNAL_OFFSET UNITYSDK_OFFSET(0x1F73E690)
+#define UNREALTYPES_ENUM_DISPOSEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1F73E720)
+#define UNREALTYPES_ENUM_GET_ENUMHANDLE_OFFSET UNITYSDK_OFFSET(0x1F73E3D0)
+#define UNREALTYPES_ENUM_INITIALIZEPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1F73E5F0)
+#define UNREALTYPES_ENUM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F73E740)
+#define UNREALTYPES_ENUM__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F73E500)
+#define UNREALTYPES_ENUM__CTOR_OFFSET UNITYSDK_OFFSET(0x1F73C5A0)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int Enum_TypeDefinitionIndex = 27728;
+	inline static constexpr unsigned int Enum_TypeDefinitionIndex = 28622;
 
 	class Enum : public ::UnrealTypes::Field
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>** StaticGet_EnumUnderlyingTypeNameMap()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(Enum_TypeDefinitionIndex)->GetStaticField(0x24F70);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(Enum_TypeDefinitionIndex)->GetStaticField(0x26360);
 		}
-		::System::Type* UnderlyingType; // 0x38
-		::System::Type* EnumType; // 0x40
+		::System::Type* EnumType; // 0x38
+		::System::Type* UnderlyingType; // 0x40
 		::System::String* NamespaceName; // 0x48
 		::UnrealTypes::EnumFlags Flags; // 0x50
 		::System::UInt32 TypeId; // 0x54

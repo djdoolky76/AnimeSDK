@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class PLDJFGCHMKK;
+class KICNGBEOMDI;
 
-#define MOLEMOLE_UIACTIVITYBIGCATMAINPAGECONTROLLER___C__DISPLAYCLASS26_1__CTOR_OFFSET UNITYSDK_OFFSET(0x13A1A2A0)
-#define MOLEMOLE_UIACTIVITYBIGCATMAINPAGECONTROLLER___C__DISPLAYCLASS26_1__REFRESHWEAPONREWARD_B__1_OFFSET UNITYSDK_OFFSET(0x13A1A2B0)
+#define MOLEMOLE_UIACTIVITYBIGCATMAINPAGECONTROLLER___C__DISPLAYCLASS26_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1868E800)
+#define MOLEMOLE_UIACTIVITYBIGCATMAINPAGECONTROLLER___C__DISPLAYCLASS26_1__REFRESHWEAPONREWARD_B__1_OFFSET UNITYSDK_OFFSET(0x1868E810)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBigCatMainPageController___c__DisplayClass26_1_TypeDefinitionIndex = 67314;
+	inline static constexpr unsigned int UIActivityBigCatMainPageController___c__DisplayClass26_1_TypeDefinitionIndex = 59720;
 
 	template <typename T>
 	class UIActivityBigCatMainPageController___c__DisplayClass26_1 : public ::System::Object
 	{
 	public:
-		::PLDJFGCHMKK* reward; // 0x10
+		::KICNGBEOMDI* reward; // 0x10
 
 		::System::Void _ctor()
 		{

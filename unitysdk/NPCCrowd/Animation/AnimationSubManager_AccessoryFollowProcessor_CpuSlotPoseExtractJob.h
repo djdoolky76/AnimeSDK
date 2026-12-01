@@ -9,18 +9,18 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ACCESSORYFOLLOWPROCESSOR_CPUSLOTPOSEEXTRACTJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x5C7510)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ACCESSORYFOLLOWPROCESSOR_CPUSLOTPOSEEXTRACTJOB_TRYRESOLVEDISPATCHINDEX_OFFSET UNITYSDK_OFFSET(0xED638F0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ACCESSORYFOLLOWPROCESSOR_CPUSLOTPOSEEXTRACTJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x771260)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ACCESSORYFOLLOWPROCESSOR_CPUSLOTPOSEEXTRACTJOB_TRYRESOLVEDISPATCHINDEX_OFFSET UNITYSDK_OFFSET(0x13677FB0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AccessoryFollowProcessor_CpuSlotPoseExtractJob_TypeDefinitionIndex = 81256;
+	inline static constexpr unsigned int AnimationSubManager_AccessoryFollowProcessor_CpuSlotPoseExtractJob_TypeDefinitionIndex = 84426;
 
 	struct alignas(8) AnimationSubManager_AccessoryFollowProcessor_CpuSlotPoseExtractJob
 	{
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_Sources()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_AccessoryFollowProcessor_CpuSlotPoseExtractJob_TypeDefinitionIndex)->GetStaticField(0x490A0);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_AccessoryFollowProcessor_CpuSlotPoseExtractJob_TypeDefinitionIndex)->GetStaticField(0x47A90);
 		}
 		::Unity::Collections::NativeMultiHashMap_2<::System::UInt32, ::NPCCrowd::Accessories::CpuAccessoryPoseBinding> Bindings; // 0x10
 		::System::Byte _padding0[0x8];

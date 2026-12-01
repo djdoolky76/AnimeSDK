@@ -5,18 +5,18 @@
 namespace SQLite { class SQLiteConnectionWithLock; }
 namespace SQLite { class TableMapping; }
 
-#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS61_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF40A0)
-#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS61_0__DELETEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1ECF8550)
+#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS61_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2046DF50)
+#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS61_0__DELETEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x20472400)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass61_0_TypeDefinitionIndex = 37113;
+	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass61_0_TypeDefinitionIndex = 38031;
 
 	class SQLiteAsyncConnection___c__DisplayClass61_0 : public ::System::Object
 	{
 	public:
-		::SQLite::TableMapping* map; // 0x10
-		::System::Object* primaryKey; // 0x18
+		::System::Object* primaryKey; // 0x10
+		::SQLite::TableMapping* map; // 0x18
 
 		::System::Void _ctor()
 		{

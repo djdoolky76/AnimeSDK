@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_LIGHTBREATHDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B933B40)
+#define MOLEMOLE_CONFIG_LIGHTBREATHDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D170660)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LightBreathData_TypeDefinitionIndex = 91107;
+	inline static constexpr unsigned int LightBreathData_TypeDefinitionIndex = 87560;
 
 	class LightBreathData : public ::System::Object
 	{

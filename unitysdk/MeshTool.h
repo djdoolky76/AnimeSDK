@@ -8,13 +8,13 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class MeshFilter; }
 
-#define MESHTOOL_GAUSSIAN_OFFSET UNITYSDK_OFFSET(0x19213C90)
-#define MESHTOOL_MODIFYMESH_OFFSET UNITYSDK_OFFSET(0x19213510)
-#define MESHTOOL_START_OFFSET UNITYSDK_OFFSET(0x19212D80)
-#define MESHTOOL_UPDATE_OFFSET UNITYSDK_OFFSET(0x19212DD0)
-#define MESHTOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x19213D90)
+#define MESHTOOL_GAUSSIAN_OFFSET UNITYSDK_OFFSET(0x1492AD00)
+#define MESHTOOL_MODIFYMESH_OFFSET UNITYSDK_OFFSET(0x1492A580)
+#define MESHTOOL_START_OFFSET UNITYSDK_OFFSET(0x14929DF0)
+#define MESHTOOL_UPDATE_OFFSET UNITYSDK_OFFSET(0x14929E40)
+#define MESHTOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x1492AE00)
 
-inline static constexpr unsigned int MeshTool_TypeDefinitionIndex = 38256;
+inline static constexpr unsigned int MeshTool_TypeDefinitionIndex = 82070;
 
 class MeshTool : public ::UnityEngine::MonoBehaviour
 {

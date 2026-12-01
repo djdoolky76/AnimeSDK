@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace UnityEngine::InputSystem::Layouts
 {
-	inline static constexpr unsigned int InputDeviceDescription_DeviceDescriptionJson_TypeDefinitionIndex = 32069;
+	inline static constexpr unsigned int InputDeviceDescription_DeviceDescriptionJson_TypeDefinitionIndex = 32977;
 
 	struct alignas(8) InputDeviceDescription_DeviceDescriptionJson
 	{

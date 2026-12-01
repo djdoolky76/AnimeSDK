@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/AssetRequestHandle.h"
-#include "unitysdk/MoleMole/UISnakeEndingAnimScript_MHDJJKGOOKM.h"
+#include "unitysdk/MoleMole/UISnakeEndingAnimScript_JDBOGGPHKFN.h"
 #include "unitysdk/MoleMole/UISnakeEndingAnimScript_TeamModifier.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
-#include "unitysdk/MoleMole/UISnakeEndingAnimScript_ADIAMKJPHEH.h"
+#include "unitysdk/MoleMole/UISnakeEndingAnimScript_HFMEECPHHMB.h"
 
-class DLFMLGAIHKO;
+class NILDLNKONJN;
 class UISnakeEndingAnimScriptParam;
 namespace System { class Action; }
 namespace System { class Object; }
@@ -19,77 +19,77 @@ namespace UnityEngine { class Texture2D; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI::Extension { class UILocalizationText; }
 
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AFIBEDCBAAJ_OFFSET UNITYSDK_OFFSET(0x1F36B6B0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AGDLDMPMPOP_OFFSET UNITYSDK_OFFSET(0x1F36B0B0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AHIOCJHMPCD_OFFSET UNITYSDK_OFFSET(0x1F36DDC0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AOCINCIBHJO_OFFSET UNITYSDK_OFFSET(0x1F36B790)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AWAKE_OFFSET UNITYSDK_OFFSET(0x1F3686C0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_BJAAFLFMIMO_OFFSET UNITYSDK_OFFSET(0x1F36BF30)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_CALFRAMESCORE_OFFSET UNITYSDK_OFFSET(0x1F368A80)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_CCMPIBMEHMC_OFFSET UNITYSDK_OFFSET(0x1F36E550)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_DOFHNHBHKEM_OFFSET UNITYSDK_OFFSET(0x1F36D390)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_GET_PLAYING_OFFSET UNITYSDK_OFFSET(0x1F36E0A0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_HPJAHKDMMJH_OFFSET UNITYSDK_OFFSET(0x1F36DE40)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_INITLOADER_OFFSET UNITYSDK_OFFSET(0x1F368670)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KGHHDOHJKKA_OFFSET UNITYSDK_OFFSET(0x1F36D450)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KMGLOFJPHAD_OFFSET UNITYSDK_OFFSET(0x1F36DD40)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KNGOFACFPHK_OFFSET UNITYSDK_OFFSET(0x1F36A6A0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KPEILCMMCNE_OFFSET UNITYSDK_OFFSET(0x1F36B800)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KPFPPCCAOKM_OFFSET UNITYSDK_OFFSET(0x1F36BD60)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_LADBNDCLPKG_OFFSET UNITYSDK_OFFSET(0x1F36AE10)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_NKDPFNGKPOL_OFFSET UNITYSDK_OFFSET(0x1F36E4C0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1F368790)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_OOCJNJEMAKD_OFFSET UNITYSDK_OFFSET(0x1F36E280)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_PIECPAMLCHP_OFFSET UNITYSDK_OFFSET(0x1F369470)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_PKKJFHPLOBO_OFFSET UNITYSDK_OFFSET(0x1F36E1F0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_PLAY_OFFSET UNITYSDK_OFFSET(0x1F36CC40)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_PNFNBFJCBBO_OFFSET UNITYSDK_OFFSET(0x1F36E5E0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_STOPANIM_OFFSET UNITYSDK_OFFSET(0x1F36B000)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_SWITCHUSERSNAMEUIBYPLATFORM_OFFSET UNITYSDK_OFFSET(0x1F36DED0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATEBLOCKBORDER_OFFSET UNITYSDK_OFFSET(0x1F36A7E0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATESCALE_OFFSET UNITYSDK_OFFSET(0x1F3694D0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATEVALUE_OFFSET UNITYSDK_OFFSET(0x1F368EC0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATE_OFFSET UNITYSDK_OFFSET(0x1F368BD0)
-#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F36E0B0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AHBAHHEGBLP_OFFSET UNITYSDK_OFFSET(0x206DCC40)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AWAKE_OFFSET UNITYSDK_OFFSET(0x206D95A0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_BJDHNBGIPOA_OFFSET UNITYSDK_OFFSET(0x206DF260)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_CALFRAMESCORE_OFFSET UNITYSDK_OFFSET(0x206D9960)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_CHNBAFFPGHP_OFFSET UNITYSDK_OFFSET(0x206DECA0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_CMHAPLNJIKE_OFFSET UNITYSDK_OFFSET(0x206DA350)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_EAAMCNGODJK_OFFSET UNITYSDK_OFFSET(0x206DC590)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_FOMOPBBAMJO_OFFSET UNITYSDK_OFFSET(0x206DBF90)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_GET_PLAYING_OFFSET UNITYSDK_OFFSET(0x206DEFF0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_HNOCIOOOOFJ_OFFSET UNITYSDK_OFFSET(0x206DF140)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_IANFGOLKBIA_OFFSET UNITYSDK_OFFSET(0x206DC6E0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_INITLOADER_OFFSET UNITYSDK_OFFSET(0x206D9550)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_JGDGMIEANNA_OFFSET UNITYSDK_OFFSET(0x206DE330)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_JIBJNCDCBHF_OFFSET UNITYSDK_OFFSET(0x206DF1D0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_JNMJBDPJOPH_OFFSET UNITYSDK_OFFSET(0x206DCE10)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_JOMMBBAIMDJ_OFFSET UNITYSDK_OFFSET(0x206DF3A0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KKKKNLPFCKH_OFFSET UNITYSDK_OFFSET(0x206DC670)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_LDGCHFNMFHJ_OFFSET UNITYSDK_OFFSET(0x206DB580)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_MCAHBAECING_OFFSET UNITYSDK_OFFSET(0x206DBCF0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_MNHECBHNGBM_OFFSET UNITYSDK_OFFSET(0x206DE270)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_ODLHJPNCFDI_OFFSET UNITYSDK_OFFSET(0x206DEC20)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_OGJOJFFJBED_OFFSET UNITYSDK_OFFSET(0x206DF2F0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x206D9670)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_ONJIDMAMMJC_OFFSET UNITYSDK_OFFSET(0x206DED20)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_PLAY_OFFSET UNITYSDK_OFFSET(0x206DDB20)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_STOPANIM_OFFSET UNITYSDK_OFFSET(0x206DBEE0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_SWITCHUSERSNAMEUIBYPLATFORM_OFFSET UNITYSDK_OFFSET(0x206DEDB0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATEBLOCKBORDER_OFFSET UNITYSDK_OFFSET(0x206DB6C0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATESCALE_OFFSET UNITYSDK_OFFSET(0x206DA3B0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATEVALUE_OFFSET UNITYSDK_OFFSET(0x206D9DA0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATE_OFFSET UNITYSDK_OFFSET(0x206D9AB0)
+#define MOLEMOLE_UISNAKEENDINGANIMSCRIPT__CTOR_OFFSET UNITYSDK_OFFSET(0x206DF000)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISnakeEndingAnimScript_TypeDefinitionIndex = 96633;
+	inline static constexpr unsigned int UISnakeEndingAnimScript_TypeDefinitionIndex = 100631;
 
 	class UISnakeEndingAnimScript : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		// static const ::System::Int32 HMMGCGHMNKK = 0x0; // 0x0
-		// static const ::System::Int32 LFDEHFJPNDC = 0x1; // 0x0
-		// static const ::System::Int32 NNPDDBMONBP = 0x0; // 0x0
-		// static const ::System::Int32 DGHFHIBJOPF = 0x1; // 0x0
-		// static const ::System::Int32 MIDOCLOKPKP = 0x2; // 0x0
-		// static const ::System::Int32 DCJADIKOMDC = 0x3; // 0x0
-		::DLFMLGAIHKO* OHGEOLIDKBJ; // 0x18
+		// static const ::System::Int32 NCJJJHJOBLG = 0x0; // 0x0
+		// static const ::System::Int32 CPGBONJKHKK = 0x1; // 0x0
+		// static const ::System::Int32 NCFLMLHLIAH = 0x0; // 0x0
+		// static const ::System::Int32 CCHMOJOGMFC = 0x1; // 0x0
+		// static const ::System::Int32 NBMEOLJCKLP = 0x2; // 0x0
+		// static const ::System::Int32 DHHAKCNDIFG = 0x3; // 0x0
+		::NILDLNKONJN* FNIGCCHGGJN; // 0x18
 		::MoleMole::UISnakeEndingAnimScript_TeamModifier team1; // 0x20
 		::MoleMole::UISnakeEndingAnimScript_TeamModifier team2; // 0xD0
 		::UISnakeEndingAnimScriptParam* param; // 0x180
-		::System::Action* LMFOFLINOKE; // 0x188
-		::MoleMole::UISnakeEndingAnimScript_MHDJJKGOOKM JKBLDFBGBPK; // 0x190
+		::System::Action* ICAKFNCEIJF; // 0x188
+		::MoleMole::UISnakeEndingAnimScript_JDBOGGPHKFN BAOFJNDGGCL; // 0x190
 		::System::Byte _padding0[0x4];
-		::System::Func_2<::System::String*, ::UnityEngine::Texture2D*>* AMGDAOLGPAK; // 0x198
-		::System::Single NKCENMAPLEI; // 0x1A0
-		::System::Single NKKONLBIJKB; // 0x1A4
-		::System::Collections::Generic::List_1<::System::Object*>* COPBCBNJENI; // 0x1A8
-		::System::Boolean ICGFKMAOFOK; // 0x1B0
+		::System::Func_2<::System::String*, ::UnityEngine::Texture2D*>* PNIAJOFKPEN; // 0x198
+		::System::Single IKMKDKNELJD; // 0x1A0
+		::System::Single KKCONBPAGFK; // 0x1A4
+		::System::Collections::Generic::List_1<::System::Object*>* NNNKHDAHNGH; // 0x1A8
+		::System::Boolean JACAEKPNIMN; // 0x1B0
 		::System::Byte _padding1[0x3];
-		::System::Single MDPPNMIPDMP; // 0x1B4
-		::System::Single HDAGACAPKAC; // 0x1B8
-		::System::Single JFABPHKOJCK; // 0x1BC
-		::System::Int32 EANEHHIBGFL; // 0x1C0
-		::System::Int32 NONHGGBMIKI; // 0x1C4
-		::System::Single DKMIMGFADED; // 0x1C8
+		::System::Single HNADDAHLIFJ; // 0x1B4
+		::System::Single DLDIFFCFJCE; // 0x1B8
+		::System::Single CAEHLFEDPII; // 0x1BC
+		::System::Int32 IEFINGIAGMA; // 0x1C0
+		::System::Int32 CKCNJHHPEEG; // 0x1C4
+		::System::Single MJHMEGOEEBA; // 0x1C8
 		::System::Int32 winTeam; // 0x1CC
-		::System::Collections::Generic::List_1<::System::Int32>* EEOJGPFINGK; // 0x1D0
-		::System::Boolean CMHBOEIKBLG; // 0x1D8
+		::System::Collections::Generic::List_1<::System::Int32>* OFOAKKKJMNG; // 0x1D0
+		::System::Boolean LIHFPOKJNME; // 0x1D8
 		::System::Byte _padding2[0x7];
-		::System::Collections::Generic::List_1<::System::Object*>* KAMJMJBLKGB; // 0x1E0
-		::Foundation::AssetRequestHandle KFIJAKGLEPL; // 0x1E8
+		::System::Collections::Generic::List_1<::System::Object*>* CIHDAMFKBLB; // 0x1E0
+		::Foundation::AssetRequestHandle EFLOEACOBJI; // 0x1E8
 		::System::Collections::Generic::List_1<::System::Object*>* blackBorderMappingList; // 0x208
 
 		::System::Void _ctor()
@@ -97,9 +97,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::UISnakeEndingAnimScript* InitLoader(::System::Func_2<::System::String*, ::UnityEngine::Texture2D*>* AMGDAOLGPAK)
+		::MoleMole::UISnakeEndingAnimScript* InitLoader(::System::Func_2<::System::String*, ::UnityEngine::Texture2D*>* PNIAJOFKPEN)
 		{
-			return ((::MoleMole::UISnakeEndingAnimScript*(*)(::PVOID, ::System::Func_2<::System::String*, ::UnityEngine::Texture2D*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_INITLOADER_OFFSET))(this, AMGDAOLGPAK);
+			return ((::MoleMole::UISnakeEndingAnimScript*(*)(::PVOID, ::System::Func_2<::System::String*, ::UnityEngine::Texture2D*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_INITLOADER_OFFSET))(this, PNIAJOFKPEN);
 		}
 
 		::System::Void Awake()
@@ -112,9 +112,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Int32 CalFrameScore(::System::Single EJAOAGGJHHA)
+		::System::Int32 CalFrameScore(::System::Single MKGFMOECJJN)
 		{
-			return ((::System::Int32(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_CALFRAMESCORE_OFFSET))(this, EJAOAGGJHHA);
+			return ((::System::Int32(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_CALFRAMESCORE_OFFSET))(this, MKGFMOECJJN);
 		}
 
 		::System::Void Update()
@@ -122,24 +122,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATE_OFFSET))(this);
 		}
 
-		::System::Void UpdateScale(::System::Single NPMJMKPIDCD)
+		::System::Void UpdateScale(::System::Single NIPALDCELAO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATESCALE_OFFSET))(this, NPMJMKPIDCD);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATESCALE_OFFSET))(this, NIPALDCELAO);
 		}
 
-		::System::Void UpdateValue(::System::Single EJAOAGGJHHA, ::System::Int32 NMEMBCPFPHH)
+		::System::Void UpdateValue(::System::Single MKGFMOECJJN, ::System::Int32 JGMGIKNADPJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATEVALUE_OFFSET))(this, EJAOAGGJHHA, NMEMBCPFPHH);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATEVALUE_OFFSET))(this, MKGFMOECJJN, JGMGIKNADPJ);
 		}
 
-		::System::Void Play(::System::Collections::Generic::List_1<::System::Object*>* DLCBFFILCCD, ::System::Action* PPGLLHJFOML)
+		::System::Void Play(::System::Collections::Generic::List_1<::System::Object*>* FBEPCDLPACF, ::System::Action* MLJHHLGNDOL)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_PLAY_OFFSET))(this, DLCBFFILCCD, PPGLLHJFOML);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_PLAY_OFFSET))(this, FBEPCDLPACF, MLJHHLGNDOL);
 		}
 
-		::System::Void SwitchUsersNameUIByPlatform(::System::Boolean BKJMJHPBPKN)
+		::System::Void SwitchUsersNameUIByPlatform(::System::Boolean KPLKMLFIKCB)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_SWITCHUSERSNAMEUIBYPLATFORM_OFFSET))(this, BKJMJHPBPKN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_SWITCHUSERSNAMEUIBYPLATFORM_OFFSET))(this, KPLKMLFIKCB);
 		}
 
 		::System::Void StopAnim()
@@ -157,99 +157,99 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_UPDATEBLOCKBORDER_OFFSET))(this);
 		}
 
-		::System::Single AOCINCIBHJO()
+		::System::Void JGDGMIEANNA(::System::String* NEMKIJAJPDC, ::System::String* JOMJPEICNFK, ::System::Int32 IGDADEKCFMG, ::System::Boolean FLDAMNDLDDO)
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AOCINCIBHJO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_JGDGMIEANNA_OFFSET))(this, NEMKIJAJPDC, JOMJPEICNFK, IGDADEKCFMG, FLDAMNDLDDO);
 		}
 
-		::UnityEngine::UI::Image* PKKJFHPLOBO(::System::Int32 EOGLMAEPALE)
+		::UnityEngine::RectTransform* ODLHJPNCFDI(::System::Int32 IGDADEKCFMG)
 		{
-			return ((::UnityEngine::UI::Image*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_PKKJFHPLOBO_OFFSET))(this, EOGLMAEPALE);
+			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_ODLHJPNCFDI_OFFSET))(this, IGDADEKCFMG);
 		}
 
-		::System::Void LADBNDCLPKG()
+		::System::Void MCAHBAECING()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_LADBNDCLPKG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_MCAHBAECING_OFFSET))(this);
 		}
 
-		::System::Void AGDLDMPMPOP(::MoleMole::UISnakeEndingAnimScript_TeamModifier PEDKGCGKOFD, ::System::Int32 JMNPBHIBMHE, ::System::Int32 MFHNJJFEPDL)
+		::System::Void IANFGOLKBIA(::MoleMole::UISnakeEndingAnimScript_HFMEECPHHMB& FCHGCOHPANN, ::System::Int32 IGDADEKCFMG, ::System::Single FGLLKDHLHAL, ::System::Single IHIFGGJGJKP)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::UISnakeEndingAnimScript_TeamModifier, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AGDLDMPMPOP_OFFSET))(this, PEDKGCGKOFD, JMNPBHIBMHE, MFHNJJFEPDL);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UISnakeEndingAnimScript_HFMEECPHHMB&, ::System::Int32, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_IANFGOLKBIA_OFFSET))(this, FCHGCOHPANN, IGDADEKCFMG, FGLLKDHLHAL, IHIFGGJGJKP);
 		}
 
-		::System::Void BJAAFLFMIMO(::System::Single HABMIMFHGHD, ::System::Single DDNJPKGOMLL)
+		::UnityEngine::UI::Image* HNOCIOOOOFJ(::System::Int32 IGDADEKCFMG)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_BJAAFLFMIMO_OFFSET))(this, HABMIMFHGHD, DDNJPKGOMLL);
+			return ((::UnityEngine::UI::Image*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_HNOCIOOOOFJ_OFFSET))(this, IGDADEKCFMG);
 		}
 
-		::System::Void PIECPAMLCHP()
+		::UnityEngine::UI::Image* OGJOJFFJBED(::System::Int32 IGDADEKCFMG)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_PIECPAMLCHP_OFFSET))(this);
+			return ((::UnityEngine::UI::Image*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_OGJOJFFJBED_OFFSET))(this, IGDADEKCFMG);
 		}
 
-		::UnityEngine::RectTransform* AHIOCJHMPCD(::System::Int32 EOGLMAEPALE)
+		::System::Single EAAMCNGODJK(::System::Single EHFMEBFEKIL)
 		{
-			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AHIOCJHMPCD_OFFSET))(this, EOGLMAEPALE);
+			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_EAAMCNGODJK_OFFSET))(this, EHFMEBFEKIL);
 		}
 
-		::System::Single AFIBEDCBAAJ(::System::Single DLJPLHKELCO)
+		::System::Void LDGCHFNMFHJ()
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AFIBEDCBAAJ_OFFSET))(this, DLJPLHKELCO);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_LDGCHFNMFHJ_OFFSET))(this);
 		}
 
-		::System::Void DOFHNHBHKEM(::System::Int32 MHFKCPCEAJD, ::System::Boolean LJGPHMJCCKO)
+		::System::Void AHBAHHEGBLP(::System::Single MKGFMOECJJN, ::System::Int32 IGDADEKCFMG, ::System::Int32 JGMGIKNADPJ, ::MoleMole::UISnakeEndingAnimScript_HFMEECPHHMB& FCHGCOHPANN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_DOFHNHBHKEM_OFFSET))(this, MHFKCPCEAJD, LJGPHMJCCKO);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Int32, ::System::Int32, ::MoleMole::UISnakeEndingAnimScript_HFMEECPHHMB&))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_AHBAHHEGBLP_OFFSET))(this, MKGFMOECJJN, IGDADEKCFMG, JGMGIKNADPJ, FCHGCOHPANN);
 		}
 
-		::System::Void KPFPPCCAOKM(::System::Single EJAOAGGJHHA, ::System::Int32 EOGLMAEPALE, ::System::Int32 NMEMBCPFPHH, ::MoleMole::UISnakeEndingAnimScript_ADIAMKJPHEH& HMMMOCJAEOA)
+		::System::Void JNMJBDPJOPH(::System::Single EDMEHFAEAKH, ::System::Single GEDPDHPOIBK)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Int32, ::System::Int32, ::MoleMole::UISnakeEndingAnimScript_ADIAMKJPHEH&))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KPFPPCCAOKM_OFFSET))(this, EJAOAGGJHHA, EOGLMAEPALE, NMEMBCPFPHH, HMMMOCJAEOA);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_JNMJBDPJOPH_OFFSET))(this, EDMEHFAEAKH, GEDPDHPOIBK);
 		}
 
-		::System::Void KGHHDOHJKKA(::System::String* HIAIKHDFCLN, ::System::String* LBMKCLOPGDL, ::System::Int32 EOGLMAEPALE, ::System::Boolean DELNPKGDPIM)
+		::System::Void JOMMBBAIMDJ(::MoleMole::UISnakeEndingAnimScript_TeamModifier DIHHPMHIBFF, ::System::Single& JMOGHKHDPCP, ::System::Single& ICCPBCCCEEC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KGHHDOHJKKA_OFFSET))(this, HIAIKHDFCLN, LBMKCLOPGDL, EOGLMAEPALE, DELNPKGDPIM);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UISnakeEndingAnimScript_TeamModifier, ::System::Single&, ::System::Single&))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_JOMMBBAIMDJ_OFFSET))(this, DIHHPMHIBFF, JMOGHKHDPCP, ICCPBCCCEEC);
 		}
 
-		::UnityEngine::UI::Extension::UILocalizationText* CCMPIBMEHMC(::System::Int32 EOGLMAEPALE)
+		::System::Single KKKKNLPFCKH()
 		{
-			return ((::UnityEngine::UI::Extension::UILocalizationText*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_CCMPIBMEHMC_OFFSET))(this, EOGLMAEPALE);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KKKKNLPFCKH_OFFSET))(this);
 		}
 
-		::UnityEngine::UI::Image* NKDPFNGKPOL(::System::Int32 EOGLMAEPALE)
+		::UnityEngine::RectTransform* CHNBAFFPGHP(::System::Int32 IGDADEKCFMG)
 		{
-			return ((::UnityEngine::UI::Image*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_NKDPFNGKPOL_OFFSET))(this, EOGLMAEPALE);
+			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_CHNBAFFPGHP_OFFSET))(this, IGDADEKCFMG);
 		}
 
-		::UnityEngine::GameObject* HPJAHKDMMJH(::System::Int32 EOGLMAEPALE)
+		::System::Void CMHAPLNJIKE()
 		{
-			return ((::UnityEngine::GameObject*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_HPJAHKDMMJH_OFFSET))(this, EOGLMAEPALE);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_CMHAPLNJIKE_OFFSET))(this);
 		}
 
-		::System::Void OOCJNJEMAKD(::MoleMole::UISnakeEndingAnimScript_TeamModifier PEDKGCGKOFD, ::System::Single& KKAMDFNMMJH, ::System::Single& CNHAGDDGAHI)
+		::System::Void MNHECBHNGBM(::System::Int32 KIBKGOJBJHE, ::System::Boolean NLEEJIJNPBE)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::UISnakeEndingAnimScript_TeamModifier, ::System::Single&, ::System::Single&))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_OOCJNJEMAKD_OFFSET))(this, PEDKGCGKOFD, KKAMDFNMMJH, CNHAGDDGAHI);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_MNHECBHNGBM_OFFSET))(this, KIBKGOJBJHE, NLEEJIJNPBE);
 		}
 
-		::UnityEngine::UI::Extension::UILocalizationText* PNFNBFJCBBO(::System::Int32 EOGLMAEPALE)
+		::UnityEngine::UI::Extension::UILocalizationText* BJDHNBGIPOA(::System::Int32 IGDADEKCFMG)
 		{
-			return ((::UnityEngine::UI::Extension::UILocalizationText*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_PNFNBFJCBBO_OFFSET))(this, EOGLMAEPALE);
+			return ((::UnityEngine::UI::Extension::UILocalizationText*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_BJDHNBGIPOA_OFFSET))(this, IGDADEKCFMG);
 		}
 
-		::System::Void KNGOFACFPHK()
+		::UnityEngine::GameObject* ONJIDMAMMJC(::System::Int32 IGDADEKCFMG)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KNGOFACFPHK_OFFSET))(this);
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_ONJIDMAMMJC_OFFSET))(this, IGDADEKCFMG);
 		}
 
-		::UnityEngine::RectTransform* KMGLOFJPHAD(::System::Int32 EOGLMAEPALE)
+		::UnityEngine::UI::Extension::UILocalizationText* JIBJNCDCBHF(::System::Int32 IGDADEKCFMG)
 		{
-			return ((::UnityEngine::RectTransform*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KMGLOFJPHAD_OFFSET))(this, EOGLMAEPALE);
+			return ((::UnityEngine::UI::Extension::UILocalizationText*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_JIBJNCDCBHF_OFFSET))(this, IGDADEKCFMG);
 		}
 
-		::System::Void KPEILCMMCNE(::MoleMole::UISnakeEndingAnimScript_ADIAMKJPHEH& HMMMOCJAEOA, ::System::Int32 EOGLMAEPALE, ::System::Single CKLKOCHOKIK, ::System::Single ALFLHMFFFCO)
+		::System::Void FOMOPBBAMJO(::MoleMole::UISnakeEndingAnimScript_TeamModifier DIHHPMHIBFF, ::System::Int32 JHFJNLCKMDO, ::System::Int32 FONFGDKKECG)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::UISnakeEndingAnimScript_ADIAMKJPHEH&, ::System::Int32, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_KPEILCMMCNE_OFFSET))(this, HMMMOCJAEOA, EOGLMAEPALE, CKLKOCHOKIK, ALFLHMFFFCO);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UISnakeEndingAnimScript_TeamModifier, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISNAKEENDINGANIMSCRIPT_FOMOPBBAMJO_OFFSET))(this, DIHHPMHIBFF, JHFJNLCKMDO, FONFGDKKECG);
 		}
 	};
 }

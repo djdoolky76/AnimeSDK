@@ -6,25 +6,25 @@ namespace System { class String; }
 namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine::UI { class RawImage; }
 
-#define MONOUICAPTURE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x170EC850)
-#define MONOUICAPTURE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x170EC0A0)
-#define MONOUICAPTURE_ONUICAPTURE_OFFSET UNITYSDK_OFFSET(0x170EC0F0)
-#define MONOUICAPTURE_UICAPTUREFINISHED_OFFSET UNITYSDK_OFFSET(0x170EC460)
-#define MONOUICAPTURE__CCTOR_OFFSET UNITYSDK_OFFSET(0x170ECAF0)
-#define MONOUICAPTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x170ECA90)
+#define MONOUICAPTURE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x193BA530)
+#define MONOUICAPTURE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x193B9D80)
+#define MONOUICAPTURE_ONUICAPTURE_OFFSET UNITYSDK_OFFSET(0x193B9DD0)
+#define MONOUICAPTURE_UICAPTUREFINISHED_OFFSET UNITYSDK_OFFSET(0x193BA140)
+#define MONOUICAPTURE__CCTOR_OFFSET UNITYSDK_OFFSET(0x193BA7D0)
+#define MONOUICAPTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x193BA770)
 
-inline static constexpr unsigned int MonoUICapture_TypeDefinitionIndex = 84481;
+inline static constexpr unsigned int MonoUICapture_TypeDefinitionIndex = 55477;
 
 class MonoUICapture : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::Il2CppArray<::System::String*>** StaticGet_properties()
 	{
-		return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(MonoUICapture_TypeDefinitionIndex)->GetStaticField(0x35980);
+		return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(MonoUICapture_TypeDefinitionIndex)->GetStaticField(0x37DF0);
 	}
 	static ::System::UInt32* StaticGet__UICaptureIndex()
 	{
-		return (::System::UInt32*)Il2CppClass::FromTypeDefinitionIndex(MonoUICapture_TypeDefinitionIndex)->GetStaticField(0xB5A0);
+		return (::System::UInt32*)Il2CppClass::FromTypeDefinitionIndex(MonoUICapture_TypeDefinitionIndex)->GetStaticField(0xBFA0);
 	}
 	::System::Int32 downSample; // 0x18
 	::System::Single blurRadius; // 0x1C

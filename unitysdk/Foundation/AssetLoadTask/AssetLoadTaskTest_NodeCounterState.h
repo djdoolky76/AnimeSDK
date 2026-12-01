@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST_NODECOUNTERSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF03540)
+#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST_NODECOUNTERSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x205A8560)
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadTaskTest_NodeCounterState_TypeDefinitionIndex = 8120;
+	inline static constexpr unsigned int AssetLoadTaskTest_NodeCounterState_TypeDefinitionIndex = 8364;
 
 	class AssetLoadTaskTest_NodeCounterState : public ::System::Object
 	{
 	public:
-		::System::Int32 StartCount; // 0x10
-		::System::Int32 Value; // 0x14
+		::System::Int32 Value; // 0x10
+		::System::Int32 StartCount; // 0x14
 
 		::System::Void _ctor()
 		{

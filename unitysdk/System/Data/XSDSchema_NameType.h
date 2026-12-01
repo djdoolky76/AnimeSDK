@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define SYSTEM_DATA_XSDSCHEMA_NAMETYPE_COMPARETO_OFFSET UNITYSDK_OFFSET(0x1EDEA580)
-#define SYSTEM_DATA_XSDSCHEMA_NAMETYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDEA570)
+#define SYSTEM_DATA_XSDSCHEMA_NAMETYPE_COMPARETO_OFFSET UNITYSDK_OFFSET(0x20517880)
+#define SYSTEM_DATA_XSDSCHEMA_NAMETYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x20517870)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int XSDSchema_NameType_TypeDefinitionIndex = 37354;
+	inline static constexpr unsigned int XSDSchema_NameType_TypeDefinitionIndex = 38272;
 
 	class XSDSchema_NameType : public ::System::Object
 	{

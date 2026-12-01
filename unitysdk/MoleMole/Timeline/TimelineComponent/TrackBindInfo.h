@@ -8,12 +8,12 @@ namespace UnityEngine { class Transform; }
 namespace UnityEngine::Playables { class PlayableDirector; }
 namespace UnityEngine::Timeline { class TimelineAsset; }
 
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_TRACKBINDINFO_PHJONBJNJCN_OFFSET UNITYSDK_OFFSET(0x1A0B6FB0)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_TRACKBINDINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0B6F60)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_TRACKBINDINFO_GHEJPKNJCLK_OFFSET UNITYSDK_OFFSET(0x1C5053D0)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_TRACKBINDINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1C505380)
 
 namespace MoleMole::Timeline::TimelineComponent
 {
-	inline static constexpr unsigned int TrackBindInfo_TypeDefinitionIndex = 93089;
+	inline static constexpr unsigned int TrackBindInfo_TypeDefinitionIndex = 88074;
 
 	class TrackBindInfo : public ::System::Object
 	{
@@ -28,9 +28,9 @@ namespace MoleMole::Timeline::TimelineComponent
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TIMELINECOMPONENT_TRACKBINDINFO__CTOR_OFFSET))(this);
 		}
 
-		::System::Void PHJONBJNJCN(::UnityEngine::Transform* IAPKABMDJNF, ::UnityEngine::Playables::PlayableDirector* GOCACFGOMCB, ::UnityEngine::Timeline::TimelineAsset* BHFILBOKCAL)
+		::System::Void GHEJPKNJCLK(::UnityEngine::Transform* FLMBHOFPEPN, ::UnityEngine::Playables::PlayableDirector* NBGNGBGFHKO, ::UnityEngine::Timeline::TimelineAsset* BNLHPEHDJHH)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Playables::PlayableDirector*, ::UnityEngine::Timeline::TimelineAsset*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TIMELINECOMPONENT_TRACKBINDINFO_PHJONBJNJCN_OFFSET))(this, IAPKABMDJNF, GOCACFGOMCB, BHFILBOKCAL);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Playables::PlayableDirector*, ::UnityEngine::Timeline::TimelineAsset*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TIMELINECOMPONENT_TRACKBINDINFO_GHEJPKNJCLK_OFFSET))(this, FLMBHOFPEPN, NBGNGBGFHKO, BNLHPEHDJHH);
 		}
 	};
 }

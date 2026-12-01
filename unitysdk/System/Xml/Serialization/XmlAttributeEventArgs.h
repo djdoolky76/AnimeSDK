@@ -6,8 +6,8 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Xml { class XmlAttribute; }
 
-#define SYSTEM_XML_SERIALIZATION_XMLATTRIBUTEEVENTARGS__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F4CD7B0)
-#define SYSTEM_XML_SERIALIZATION_XMLATTRIBUTEEVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4CD730)
+#define SYSTEM_XML_SERIALIZATION_XMLATTRIBUTEEVENTARGS__CTOR_1_OFFSET UNITYSDK_OFFSET(0x20BA8AB0)
+#define SYSTEM_XML_SERIALIZATION_XMLATTRIBUTEEVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x20BA8A30)
 
 namespace System::Xml::Serialization
 {
@@ -16,9 +16,9 @@ namespace System::Xml::Serialization
 	class XmlAttributeEventArgs : public ::System::EventArgs
 	{
 	public:
-		::System::Object* o; // 0x10
-		::System::Xml::XmlAttribute* attr; // 0x18
-		::System::String* qnames; // 0x20
+		::System::String* qnames; // 0x10
+		::System::Object* o; // 0x18
+		::System::Xml::XmlAttribute* attr; // 0x20
 		::System::Int32 linePosition; // 0x28
 		::System::Int32 lineNumber; // 0x2C
 

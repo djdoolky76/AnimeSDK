@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ITickCollector_1_TypeDefinitionIndex = 8813;
+	inline static constexpr unsigned int ITickCollector_1_TypeDefinitionIndex = 8880;
 
 	template <typename T>
 	class ITickCollector_1

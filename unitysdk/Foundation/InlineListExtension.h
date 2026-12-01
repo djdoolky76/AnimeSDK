@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int InlineListExtension_TypeDefinitionIndex = 9113;
+	inline static constexpr unsigned int InlineListExtension_TypeDefinitionIndex = 9076;
 
 	class InlineListExtension : public ::System::Object
 	{

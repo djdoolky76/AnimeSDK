@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PatrolMove_StartMode_TypeDefinitionIndex = 89322;
+	inline static constexpr unsigned int PatrolMove_StartMode_TypeDefinitionIndex = 92228;
 
 	enum class PatrolMove_StartMode : ::System::Int32
 	{
-		FromClosestNode = 1,
-		FromFirstNode = 0,
 		FromClosestUnpassNode = 2,
+		FromFirstNode = 0,
+		FromClosestNode = 1,
 	};
 }

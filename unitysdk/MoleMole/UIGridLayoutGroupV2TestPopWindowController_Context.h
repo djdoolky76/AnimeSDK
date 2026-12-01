@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIGRIDLAYOUTGROUPV2TESTPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18C59800)
+#define MOLEMOLE_UIGRIDLAYOUTGROUPV2TESTPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18569670)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGridLayoutGroupV2TestPopWindowController_Context_TypeDefinitionIndex = 79336;
+	inline static constexpr unsigned int UIGridLayoutGroupV2TestPopWindowController_Context_TypeDefinitionIndex = 60326;
 
 	class UIGridLayoutGroupV2TestPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

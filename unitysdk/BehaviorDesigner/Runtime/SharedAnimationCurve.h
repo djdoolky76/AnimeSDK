@@ -3,12 +3,12 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDANIMATIONCURVE_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1F60B130)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDANIMATIONCURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F60B1F0)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDANIMATIONCURVE_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x20CFDF20)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDANIMATIONCURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x20CFDFE0)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedAnimationCurve_TypeDefinitionIndex = 33456;
+	inline static constexpr unsigned int SharedAnimationCurve_TypeDefinitionIndex = 34364;
 
 	class SharedAnimationCurve
 	{

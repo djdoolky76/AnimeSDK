@@ -1,23 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ICIAEPPMOMP.h"
+#include "unitysdk/JIKEBINKEDE.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIRABSKILLDIALOGITEMROWWIDGETCONTROLLER_CONTEXT_GET_BOSSBASEID_OFFSET UNITYSDK_OFFSET(0x17BC08A0)
-#define MOLEMOLE_UIRABSKILLDIALOGITEMROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17BC09E0)
+#define MOLEMOLE_UIRABSKILLDIALOGITEMROWWIDGETCONTROLLER_CONTEXT_GET_BOSSBASEID_OFFSET UNITYSDK_OFFSET(0x18FAA8C0)
+#define MOLEMOLE_UIRABSKILLDIALOGITEMROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FAAA00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABSkillDialogItemRowWidgetController_Context_TypeDefinitionIndex = 70822;
+	inline static constexpr unsigned int UIRABSkillDialogItemRowWidgetController_Context_TypeDefinitionIndex = 49931;
 
 	class UIRABSkillDialogItemRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::ICIAEPPMOMP skillIndex; // 0x28
-		::System::Boolean showDetailDialog; // 0x2C
+		::JIKEBINKEDE skillIndex; // 0x28
+		::System::Int32 skillDescId; // 0x2C
+		::System::Boolean showDetailDialog; // 0x30
 		::System::Byte _padding0[0x3];
-		::System::Int32 bossCharacterId; // 0x30
-		::System::Int32 skillDescId; // 0x34
+		::System::Int32 bossCharacterId; // 0x34
 
 		::System::Void _ctor()
 		{

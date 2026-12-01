@@ -7,7 +7,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedVariable_1_TypeDefinitionIndex = 33419;
+	inline static constexpr unsigned int SharedVariable_1_TypeDefinitionIndex = 34327;
 
 	template <typename T>
 	class SharedVariable_1 : public ::BehaviorDesigner::Runtime::SharedVariable

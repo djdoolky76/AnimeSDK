@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int LensSettings_OverrideModes_TypeDefinitionIndex = 34322;
+	inline static constexpr unsigned int LensSettings_OverrideModes_TypeDefinitionIndex = 35230;
 
 	enum class LensSettings_OverrideModes : ::System::Int32
 	{

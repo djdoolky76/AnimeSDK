@@ -3,313 +3,313 @@
 #include "unitysdk/Foundation/Unreal/FName.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER_EICHDEINJGM_OFFSET UNITYSDK_OFFSET(0x13048B50)
-#define MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x13048AD0)
-#define MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER__CCTOR_OFFSET UNITYSDK_OFFSET(0x13064140)
-#define MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x13064130)
+#define MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x16BD5CC0)
+#define MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER_LHCLOFNCPCO_OFFSET UNITYSDK_OFFSET(0x16BD5D40)
+#define MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER__CCTOR_OFFSET UNITYSDK_OFFSET(0x16BF1330)
+#define MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x16BF1320)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex = 85709;
+	inline static constexpr unsigned int CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex = 77642;
 
 	class CameraSequenceContextVariableAccessorInitializer : public ::System::Object
 	{
 	public:
-		static ::Foundation::Unreal::FName* StaticGet_CNICIOOIPNM()
+		static ::Foundation::Unreal::FName* StaticGet_NDPKGDMLPBI()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13870);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13BB0);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_JLLLIJKDDLP()
+		static ::Foundation::Unreal::FName* StaticGet_HOCGECCPLOM()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13878);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13BB8);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_JBEPFMPMFLD()
+		static ::Foundation::Unreal::FName* StaticGet_BBPFOIBOBOB()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13880);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13BC0);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_BDLOICEEGGF()
+		static ::Foundation::Unreal::FName* StaticGet_LGJPDIJNAMI()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13888);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13BC8);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_MOPKKBHCKGG()
+		static ::Foundation::Unreal::FName* StaticGet_MGEFDNPHGKO()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13890);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13BD0);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_FJKMDPEEADC()
+		static ::Foundation::Unreal::FName* StaticGet_NAIMNHLDJAE()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13898);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13BD8);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_CKLBMDENDPA()
+		static ::Foundation::Unreal::FName* StaticGet_CHCGICJNPBK()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138A0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13BE0);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_MMDBNELICNL()
+		static ::Foundation::Unreal::FName* StaticGet_KAGFOODMIFB()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138A8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13BE8);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_ELDKDNEHPBD()
+		static ::Foundation::Unreal::FName* StaticGet_ILOKGIHDEGN()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138B0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13BF0);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_AFPJNPPGDCC()
+		static ::Foundation::Unreal::FName* StaticGet_JMKCLAMIMDG()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138B8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13BF8);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_IBLOIIKNOHA()
+		static ::Foundation::Unreal::FName* StaticGet_ANKFIPAIGEG()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138C0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C00);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_LEKJCMMGGGH()
+		static ::Foundation::Unreal::FName* StaticGet_KFIKDNLHJCI()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138C8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C08);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_FIDNMGLMOID()
+		static ::Foundation::Unreal::FName* StaticGet_IOIKLHKJHPI()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138D0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C10);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_MDBPAMENHKL()
+		static ::Foundation::Unreal::FName* StaticGet_PDAGAEHHHPP()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138D8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C18);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_JAEJAPEKBOC()
+		static ::Foundation::Unreal::FName* StaticGet_NLBBILBGFNF()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138E0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C20);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_JKABGDPPPEF()
+		static ::Foundation::Unreal::FName* StaticGet_KAPDBGBDPIF()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138E8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C28);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_IBPFECDEMPL()
+		static ::Foundation::Unreal::FName* StaticGet_ABICAAGCNNP()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138F0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C30);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_CEKGPPBJFCG()
+		static ::Foundation::Unreal::FName* StaticGet_HLOOIMFJMGI()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x138F8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C38);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_PELDKGBPMMD()
+		static ::Foundation::Unreal::FName* StaticGet_CKHMNBCKKLM()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13900);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C40);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_LJAFDAFFLAH()
+		static ::Foundation::Unreal::FName* StaticGet_IOAOPLCMELL()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13908);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C48);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_MMNAAGFEHLC()
+		static ::Foundation::Unreal::FName* StaticGet_PNBDHNLPOAB()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13910);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C50);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_LMBKNCNCLOD()
+		static ::Foundation::Unreal::FName* StaticGet_LPOEDIDBDPP()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13918);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C58);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_MIIOCBNJHHL()
+		static ::Foundation::Unreal::FName* StaticGet_BJPPDJKHNFH()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13920);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C60);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_GAJOMHEDAMC()
+		static ::Foundation::Unreal::FName* StaticGet_EIEMODIEJPF()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13928);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C68);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_EJKLLGFFBKO()
+		static ::Foundation::Unreal::FName* StaticGet_PFBNHNPHKFB()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13930);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C70);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_GCHJDJPGNKN()
+		static ::Foundation::Unreal::FName* StaticGet_PGKHLGKCBHC()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13938);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C78);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_KNDGFDENKFA()
+		static ::Foundation::Unreal::FName* StaticGet_KLLHKCMIHJA()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13940);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C80);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_BICMJJMNLJD()
+		static ::System::Boolean* StaticGet_HGNGHBCAOFH()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13948);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C88);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_PLOLNCNHDFL()
+		static ::Foundation::Unreal::FName* StaticGet_JNAAEMFCGOB()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13950);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C8C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_NOPIBNLNJAA()
+		static ::Foundation::Unreal::FName* StaticGet_MNGDPIIIKCN()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13958);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C94);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_JBEENHPHPLA()
+		static ::Foundation::Unreal::FName* StaticGet_KHFMLMIMHNG()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13960);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13C9C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_CIOMIMCEKAB()
+		static ::Foundation::Unreal::FName* StaticGet_IEIDLPEFKKK()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13968);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CA4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_MFOMNIJFGAE()
+		static ::Foundation::Unreal::FName* StaticGet_EMCBILMFOGK()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13970);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CAC);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_DFJIHHIFEGH()
+		static ::Foundation::Unreal::FName* StaticGet_NDFNOJBOEPF()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13978);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CB4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_KJIKMIHIJEP()
+		static ::Foundation::Unreal::FName* StaticGet_CMPLGCPBKFH()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13980);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CBC);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_EGKKHMIELBE()
+		static ::Foundation::Unreal::FName* StaticGet_HCPAKCLFPCC()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13988);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CC4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_CBNCEHMIKMB()
+		static ::Foundation::Unreal::FName* StaticGet_AGPAFPBCCKD()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13990);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CCC);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_IIDNFODLDOH()
+		static ::Foundation::Unreal::FName* StaticGet_AJKOILHGGBO()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13998);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CD4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_DDJDGMFHMJA()
+		static ::Foundation::Unreal::FName* StaticGet_ABHMJFMAOEA()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139A0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CDC);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_HJGHJBIGCPO()
+		static ::Foundation::Unreal::FName* StaticGet_ILAILEHIPDE()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139A8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CE4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_LHOEIHNNAHP()
+		static ::Foundation::Unreal::FName* StaticGet_MMKEGMPJJEA()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139B0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CEC);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_NLHMOKGIANH()
+		static ::Foundation::Unreal::FName* StaticGet_PFKGLACAPOJ()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139B8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CF4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_LBBIOIFOHOI()
+		static ::Foundation::Unreal::FName* StaticGet_JGKPODNAMLJ()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139C0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13CFC);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_JBPPACDMEBO()
+		static ::Foundation::Unreal::FName* StaticGet_LCLKOFFKPEL()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139C8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D04);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_FDKDFBNDJEJ()
+		static ::Foundation::Unreal::FName* StaticGet_PHKPDDELEOA()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139D0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D0C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_FDFIPIMHOJK()
+		static ::Foundation::Unreal::FName* StaticGet_OGAPOBDKIME()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139D8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D14);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_DPPPPNGECEO()
+		static ::Foundation::Unreal::FName* StaticGet_IBEEKGIEIBO()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139E0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D1C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_DMEFELINEJA()
+		static ::Foundation::Unreal::FName* StaticGet_CLLHGJGHCCP()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139E8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D24);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_OMHJJIIFNAJ()
+		static ::Foundation::Unreal::FName* StaticGet_LCNLJBCHPML()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139F0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D2C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_ONOKFLFOEPI()
+		static ::Foundation::Unreal::FName* StaticGet_OILGBENDMMP()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x139F8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D34);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_KMJFDNNHLHI()
+		static ::Foundation::Unreal::FName* StaticGet_DHNBMCMMAPH()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A00);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D3C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_FIHOPNHJDOD()
+		static ::Foundation::Unreal::FName* StaticGet_GHNOGCKLNDM()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A08);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D44);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_PBJBGAJNINJ()
+		static ::Foundation::Unreal::FName* StaticGet_PKFHBACMGLB()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A10);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D4C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_COCKIBLPLAN()
+		static ::Foundation::Unreal::FName* StaticGet_IACCLLCMJDE()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A18);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D54);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_OGHFDHJPNOB()
+		static ::Foundation::Unreal::FName* StaticGet_NDMGHPCJLLI()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A20);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D5C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_AIMLNFLMBEG()
+		static ::Foundation::Unreal::FName* StaticGet_ADNLNKGABGH()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A28);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D64);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_HLNDLLAEDBL()
+		static ::Foundation::Unreal::FName* StaticGet_INDDDOJBAOL()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A30);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D6C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_LOENPHNDIHJ()
+		static ::Foundation::Unreal::FName* StaticGet_NNPOHGFLJAC()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A38);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D74);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_OOADEBHMIDE()
+		static ::Foundation::Unreal::FName* StaticGet_LCAKJPIAPMH()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A40);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D7C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_PDOPCNLEGJL()
+		static ::Foundation::Unreal::FName* StaticGet_EMPKECBLJBK()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A48);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D84);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_JENMMAPJCKE()
+		static ::Foundation::Unreal::FName* StaticGet_HCNFMBPIKNK()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A50);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D8C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_MPLOGEMNBNE()
+		static ::Foundation::Unreal::FName* StaticGet_AKJKFHGOCDL()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A58);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D94);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_ECNLNGJGOJG()
+		static ::Foundation::Unreal::FName* StaticGet_NGGBMAKDFGO()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A60);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13D9C);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_MNMOFOOFILA()
+		static ::Foundation::Unreal::FName* StaticGet_HFCMHHHOLNM()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A68);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DA4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_CFJMNAGJFGM()
+		static ::Foundation::Unreal::FName* StaticGet_PLLEJBJDIIP()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A70);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DAC);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_FBDEDIKNKGJ()
+		static ::Foundation::Unreal::FName* StaticGet_ACEPDLPLEDI()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A78);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DB4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_PCBPBOEFCDC()
+		static ::Foundation::Unreal::FName* StaticGet_LNHGNNMAPIA()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A80);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DBC);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_NAJKJOKGDPA()
+		static ::Foundation::Unreal::FName* StaticGet_AKNIINBPJMN()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A88);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DC4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_IGMFAELIAPN()
+		static ::Foundation::Unreal::FName* StaticGet_PAMCAODJIKO()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A90);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DCC);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_GPAPCBIPAJG()
+		static ::Foundation::Unreal::FName* StaticGet_DAFKHAHHMEE()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13A98);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DD4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_GBHCHCCJLGC()
+		static ::Foundation::Unreal::FName* StaticGet_NAFBMEBJDAI()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13AA0);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DDC);
 		}
-		static ::System::Boolean* StaticGet_FBEOLJDLFFL()
+		static ::Foundation::Unreal::FName* StaticGet_OKGIKJBHMFG()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13AA8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DE4);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_CMNMGAHENLN()
+		static ::Foundation::Unreal::FName* StaticGet_KNOPBFAJBGK()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13AAC);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DEC);
 		}
-		static ::Foundation::Unreal::FName* StaticGet_PIEJPHOCGPG()
+		static ::Foundation::Unreal::FName* StaticGet_BJNGPBOGGOF()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13AB4);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(CameraSequenceContextVariableAccessorInitializer_TypeDefinitionIndex)->GetStaticField(0x13DF4);
 		}
 
 		::System::Void _ctor()
@@ -327,9 +327,9 @@ namespace MoleMole::Cameras
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER_INITIALIZE_OFFSET))();
 		}
 
-		static ::System::Void EICHDEINJGM()
+		static ::System::Void LHCLOFNCPCO()
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER_EICHDEINJGM_OFFSET))();
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_CAMERASEQUENCECONTEXTVARIABLEACCESSORINITIALIZER_LHCLOFNCPCO_OFFSET))();
 		}
 	};
 }

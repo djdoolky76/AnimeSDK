@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MBVersionInterface_TypeDefinitionIndex = 96230;
+	inline static constexpr unsigned int MBVersionInterface_TypeDefinitionIndex = 100276;
 
 	class MBVersionInterface
 	{

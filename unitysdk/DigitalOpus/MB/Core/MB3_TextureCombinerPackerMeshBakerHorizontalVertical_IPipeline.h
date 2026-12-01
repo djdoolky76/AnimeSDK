@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_TextureCombinerPackerMeshBakerHorizontalVertical_IPipeline_TypeDefinitionIndex = 96352;
+	inline static constexpr unsigned int MB3_TextureCombinerPackerMeshBakerHorizontalVertical_IPipeline_TypeDefinitionIndex = 100398;
 
 	class MB3_TextureCombinerPackerMeshBakerHorizontalVertical_IPipeline
 	{

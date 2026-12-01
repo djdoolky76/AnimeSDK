@@ -4,20 +4,20 @@
 
 namespace UnrealTypes { class Class; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_CLASS_CROWDSCHEMA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x10DB4C90)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_CLASS_CROWDSCHEMA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x10DB4CD0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_CLASS_CROWDSCHEMA___C___CCTOR_B__3_0_OFFSET UNITYSDK_OFFSET(0x10DB4CE0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_CLASS_CROWDSCHEMA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14110960)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_CLASS_CROWDSCHEMA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x141109A0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_CLASS_CROWDSCHEMA___C___CCTOR_B__3_0_OFFSET UNITYSDK_OFFSET(0x141109B0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_Class_CrowdSchema___c_TypeDefinitionIndex = 72889;
+	inline static constexpr unsigned int RegistrationInfo_Class_CrowdSchema___c_TypeDefinitionIndex = 49613;
 
 	class RegistrationInfo_Class_CrowdSchema___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_CrowdSchema___c_TypeDefinitionIndex)->GetStaticField(0x455E0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_CrowdSchema___c_TypeDefinitionIndex)->GetStaticField(0x45370);
 		}
 
 		static ::System::Void _cctor()

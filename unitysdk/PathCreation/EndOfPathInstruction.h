@@ -3,7 +3,7 @@
 
 namespace PathCreation
 {
-	inline static constexpr unsigned int EndOfPathInstruction_TypeDefinitionIndex = 36107;
+	inline static constexpr unsigned int EndOfPathInstruction_TypeDefinitionIndex = 37024;
 
 	enum class EndOfPathInstruction : ::System::Int32
 	{

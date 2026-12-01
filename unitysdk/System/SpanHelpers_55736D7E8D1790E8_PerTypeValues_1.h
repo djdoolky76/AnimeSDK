@@ -4,7 +4,7 @@
 
 namespace System
 {
-	inline static constexpr unsigned int SpanHelpers_55736D7E8D1790E8_PerTypeValues_1_TypeDefinitionIndex = 6573;
+	inline static constexpr unsigned int SpanHelpers_55736D7E8D1790E8_PerTypeValues_1_TypeDefinitionIndex = 6576;
 
 	template <typename T>
 	class SpanHelpers_55736D7E8D1790E8_PerTypeValues_1 : public ::System::Object

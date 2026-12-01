@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define AKTERMINATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1D975610)
+#define AKTERMINATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0A6310)
 
-inline static constexpr unsigned int AkTerminator_TypeDefinitionIndex = 33362;
+inline static constexpr unsigned int AkTerminator_TypeDefinitionIndex = 34270;
 
 class AkTerminator : public ::UnityEngine::MonoBehaviour
 {

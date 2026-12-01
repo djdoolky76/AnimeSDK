@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define UNREALTYPES_FIELDCLASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2AD300)
+#define UNREALTYPES_FIELDCLASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F74AA20)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int FieldClass_TypeDefinitionIndex = 27752;
+	inline static constexpr unsigned int FieldClass_TypeDefinitionIndex = 28646;
 
 	class FieldClass : public ::System::Object
 	{

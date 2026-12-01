@@ -1,0 +1,33 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class EHKAKHCIPKA;
+class JDKJNCANECI;
+
+#define KAMMECJMMNO_FNKNIEOPCKD_ICDFLADCNDB_OFFSET UNITYSDK_OFFSET(0x16B79C00)
+#define KAMMECJMMNO_FNKNIEOPCKD_KOFDNDOEFDB_OFFSET UNITYSDK_OFFSET(0x16B79C20)
+#define KAMMECJMMNO_FNKNIEOPCKD__CTOR_OFFSET UNITYSDK_OFFSET(0x16B79BF0)
+
+inline static constexpr unsigned int KAMMECJMMNO_FNKNIEOPCKD_TypeDefinitionIndex = 58941;
+
+class KAMMECJMMNO_FNKNIEOPCKD : public ::System::Object
+{
+public:
+	::EHKAKHCIPKA* KDGLIEKCDJB; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KAMMECJMMNO_FNKNIEOPCKD__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean ICDFLADCNDB(::JDKJNCANECI* CLNKAKKJGIA)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::JDKJNCANECI*))((::PBYTE)hIl2Cpp + KAMMECJMMNO_FNKNIEOPCKD_ICDFLADCNDB_OFFSET))(this, CLNKAKKJGIA);
+	}
+
+	::System::Boolean KOFDNDOEFDB(::JDKJNCANECI* CLNKAKKJGIA)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::JDKJNCANECI*))((::PBYTE)hIl2Cpp + KAMMECJMMNO_FNKNIEOPCKD_KOFDNDOEFDB_OFFSET))(this, CLNKAKKJGIA);
+	}
+};

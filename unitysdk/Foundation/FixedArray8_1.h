@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int FixedArray8_1_TypeDefinitionIndex = 8887;
+	inline static constexpr unsigned int FixedArray8_1_TypeDefinitionIndex = 8893;
 
 	template <typename T>
 	struct alignas(8) FixedArray8_1

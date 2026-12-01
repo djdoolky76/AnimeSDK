@@ -29,7 +29,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineGraphicsSetting_TypeDefinitionIndex = 69300;
+	inline static constexpr unsigned int CommandLineGraphicsSetting_TypeDefinitionIndex = 74703;
 
 	struct alignas(8) CommandLineGraphicsSetting
 	{

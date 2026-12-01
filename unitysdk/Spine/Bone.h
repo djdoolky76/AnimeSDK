@@ -4,21 +4,21 @@
 namespace Spine { class BoneData; }
 namespace Spine { template <typename T> class ExposedList_1; }
 
-#define SPINE_BONE_GET_CHILDREN_OFFSET UNITYSDK_OFFSET(0x1FFA6E70)
-#define SPINE_BONE_GET_PARENT_OFFSET UNITYSDK_OFFSET(0x1FFA6E60)
-#define SPINE_BONE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FFA6D80)
-#define SPINE_BONE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA6C30)
+#define SPINE_BONE_GET_CHILDREN_OFFSET UNITYSDK_OFFSET(0x2171DBA0)
+#define SPINE_BONE_GET_PARENT_OFFSET UNITYSDK_OFFSET(0x2171DB90)
+#define SPINE_BONE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x2171DAB0)
+#define SPINE_BONE__CTOR_OFFSET UNITYSDK_OFFSET(0x2171D960)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Bone_TypeDefinitionIndex = 32980;
+	inline static constexpr unsigned int Bone_TypeDefinitionIndex = 33888;
 
 	class Bone
 	{
 	public:
 		static ::System::Boolean* StaticGet_yDown()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(Bone_TypeDefinitionIndex)->GetStaticField(0x8520);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(Bone_TypeDefinitionIndex)->GetStaticField(0x8BA0);
 		}
 		::Spine::ExposedList_1<::Spine::Bone*>* children; // 0x38
 		::Spine::Bone* parent; // 0x40

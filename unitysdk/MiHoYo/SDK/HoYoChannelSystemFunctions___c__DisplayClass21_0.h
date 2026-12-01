@@ -6,18 +6,18 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelShowMessageDialogResult; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_HOYOCHANNELSYSTEMFUNCTIONS___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F969E20)
-#define MIHOYO_SDK_HOYOCHANNELSYSTEMFUNCTIONS___C__DISPLAYCLASS21_0__ONSHOWMESSAGEDIALOGCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1F969E30)
+#define MIHOYO_SDK_HOYOCHANNELSYSTEMFUNCTIONS___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x210E5DB0)
+#define MIHOYO_SDK_HOYOCHANNELSYSTEMFUNCTIONS___C__DISPLAYCLASS21_0__ONSHOWMESSAGEDIALOGCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x210E5DC0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelSystemFunctions___c__DisplayClass21_0_TypeDefinitionIndex = 35586;
+	inline static constexpr unsigned int HoYoChannelSystemFunctions___c__DisplayClass21_0_TypeDefinitionIndex = 36495;
 
 	class HoYoChannelSystemFunctions___c__DisplayClass21_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelShowMessageDialogResult*>* callback; // 0x10
-		::System::String* jsonResponse; // 0x18
+		::System::String* jsonResponse; // 0x10
+		::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelShowMessageDialogResult*>* callback; // 0x18
 		::System::Int32 resultCode; // 0x20
 
 		::System::Void _ctor()

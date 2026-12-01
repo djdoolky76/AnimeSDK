@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIMainCityMissionWidgetController; }
 
-#define MOLEMOLE_UIMAINCITYMISSIONWIDGETCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19618E80)
-#define MOLEMOLE_UIMAINCITYMISSIONWIDGETCONTROLLER___C__DISPLAYCLASS12_0__PLAYQUESTTRACKENDANIM_B__0_OFFSET UNITYSDK_OFFSET(0x19618E90)
+#define MOLEMOLE_UIMAINCITYMISSIONWIDGETCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C76E290)
+#define MOLEMOLE_UIMAINCITYMISSIONWIDGETCONTROLLER___C__DISPLAYCLASS12_0__PLAYQUESTTRACKENDANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1C76E2A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMissionWidgetController___c__DisplayClass12_0_TypeDefinitionIndex = 65738;
+	inline static constexpr unsigned int UIMainCityMissionWidgetController___c__DisplayClass12_0_TypeDefinitionIndex = 76453;
 
 	class UIMainCityMissionWidgetController___c__DisplayClass12_0 : public ::System::Object
 	{

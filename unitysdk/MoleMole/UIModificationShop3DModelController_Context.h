@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class MBHOGLGMFEM;
+class HCEDLFBGCFN;
 
-#define MOLEMOLE_UIMODIFICATIONSHOP3DMODELCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15D15EC0)
+#define MOLEMOLE_UIMODIFICATIONSHOP3DMODELCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B7837D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIModificationShop3DModelController_Context_TypeDefinitionIndex = 56457;
+	inline static constexpr unsigned int UIModificationShop3DModelController_Context_TypeDefinitionIndex = 88420;
 
 	class UIModificationShop3DModelController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::MBHOGLGMFEM* storeData; // 0x28
+		::HCEDLFBGCFN* storeData; // 0x28
 
 		::System::Void _ctor()
 		{

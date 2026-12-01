@@ -5,18 +5,18 @@
 namespace MoleMole { class UIBabeltowerFightingBuffItemWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFITEMWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x159476E0)
-#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFITEMWIDGETCONTROLLER___C__DISPLAYCLASS9_0__SWITCHOUTACTION_B__0_OFFSET UNITYSDK_OFFSET(0x159476F0)
+#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFITEMWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186C4DE0)
+#define MOLEMOLE_UIBABELTOWERFIGHTINGBUFFITEMWIDGETCONTROLLER___C__DISPLAYCLASS9_0__SWITCHOUTACTION_B__0_OFFSET UNITYSDK_OFFSET(0x186C4DF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabeltowerFightingBuffItemWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 59977;
+	inline static constexpr unsigned int UIBabeltowerFightingBuffItemWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 66743;
 
 	class UIBabeltowerFightingBuffItemWidgetController___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIBabeltowerFightingBuffItemWidgetController* __4__this; // 0x10
-		::System::Action* onSwitch; // 0x18
+		::System::Action* onSwitch; // 0x10
+		::MoleMole::UIBabeltowerFightingBuffItemWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

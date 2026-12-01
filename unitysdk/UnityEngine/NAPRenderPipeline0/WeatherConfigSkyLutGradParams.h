@@ -6,7 +6,7 @@ namespace UnityEngine { class Gradient; }
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int WeatherConfigSkyLutGradParams_TypeDefinitionIndex = 5932;
+	inline static constexpr unsigned int WeatherConfigSkyLutGradParams_TypeDefinitionIndex = 5935;
 
 	struct alignas(8) WeatherConfigSkyLutGradParams
 	{

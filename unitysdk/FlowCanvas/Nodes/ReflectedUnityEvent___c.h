@@ -6,24 +6,24 @@ namespace System { class Type; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Reflection { class ParameterInfo; }
 
-#define FLOWCANVAS_NODES_REFLECTEDUNITYEVENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E9C8750)
-#define FLOWCANVAS_NODES_REFLECTEDUNITYEVENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C8790)
-#define FLOWCANVAS_NODES_REFLECTEDUNITYEVENT___C__INITFOREVENTTYPE_B__15_0_OFFSET UNITYSDK_OFFSET(0x1E9C87A0)
+#define FLOWCANVAS_NODES_REFLECTEDUNITYEVENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x200F8170)
+#define FLOWCANVAS_NODES_REFLECTEDUNITYEVENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x200F81B0)
+#define FLOWCANVAS_NODES_REFLECTEDUNITYEVENT___C__INITFOREVENTTYPE_B__15_0_OFFSET UNITYSDK_OFFSET(0x200F81C0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ReflectedUnityEvent___c_TypeDefinitionIndex = 29614;
+	inline static constexpr unsigned int ReflectedUnityEvent___c_TypeDefinitionIndex = 30280;
 
 	class ReflectedUnityEvent___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Type*>** StaticGet___9__15_0()
-		{
-			return (::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(ReflectedUnityEvent___c_TypeDefinitionIndex)->GetStaticField(0x26F50);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ReflectedUnityEvent___c_TypeDefinitionIndex)->GetStaticField(0x26F58);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ReflectedUnityEvent___c_TypeDefinitionIndex)->GetStaticField(0x282C0);
+		}
+		static ::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Type*>** StaticGet___9__15_0()
+		{
+			return (::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(ReflectedUnityEvent___c_TypeDefinitionIndex)->GetStaticField(0x282C8);
 		}
 
 		static ::System::Void _cctor()

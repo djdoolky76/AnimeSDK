@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int Audio_PINVOKE_GlobalStats_TypeDefinitionIndex = 38670;
+inline static constexpr unsigned int Audio_PINVOKE_GlobalStats_TypeDefinitionIndex = 97016;
 
 struct alignas(4) Audio_PINVOKE_GlobalStats
 {

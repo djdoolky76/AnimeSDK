@@ -4,7 +4,7 @@
 
 namespace ParadoxNotion::Services
 {
-	inline static constexpr unsigned int EventRouter_EventDelegate_1_TypeDefinitionIndex = 29690;
+	inline static constexpr unsigned int EventRouter_EventDelegate_1_TypeDefinitionIndex = 30593;
 
 	template <typename T>
 	class EventRouter_EventDelegate_1 : public ::System::MulticastDelegate

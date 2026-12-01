@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGalgamePageController_ECardClampType_TypeDefinitionIndex = 44771;
+	inline static constexpr unsigned int UIGalgamePageController_ECardClampType_TypeDefinitionIndex = 88728;
 
 	enum class UIGalgamePageController_ECardClampType : ::System::Int32
 	{

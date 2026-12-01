@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class KBDGKAJPALP;
+class FJDHFOKIAAH;
 
-#define MOLEMOLE_UIBALLGAMESKILLBUTTONBRANCHCHILDWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F90BAF0)
+#define MOLEMOLE_UIBALLGAMESKILLBUTTONBRANCHCHILDWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x2151A0F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameSkillButtonBranchChildWindowController_Context_TypeDefinitionIndex = 95135;
+	inline static constexpr unsigned int UIBallGameSkillButtonBranchChildWindowController_Context_TypeDefinitionIndex = 99010;
 
 	class UIBallGameSkillButtonBranchChildWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::KBDGKAJPALP* world; // 0x28
+		::FJDHFOKIAAH* world; // 0x28
 
 		::System::Void _ctor()
 		{

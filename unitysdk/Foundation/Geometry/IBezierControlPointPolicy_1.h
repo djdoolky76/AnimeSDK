@@ -3,7 +3,7 @@
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int IBezierControlPointPolicy_1_TypeDefinitionIndex = 8883;
+	inline static constexpr unsigned int IBezierControlPointPolicy_1_TypeDefinitionIndex = 8737;
 
 	template <typename T>
 	class IBezierControlPointPolicy_1

@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Repeater_RepeatUntilStatus_TypeDefinitionIndex = 29393;
+	inline static constexpr unsigned int Repeater_RepeatUntilStatus_TypeDefinitionIndex = 31444;
 
 	enum class Repeater_RepeatUntilStatus : ::System::Int32
 	{

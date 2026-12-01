@@ -4,7 +4,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CharacterAimAssistEscapeConfig_TypeDefinitionIndex = 70537;
+	inline static constexpr unsigned int CharacterAimAssistEscapeConfig_TypeDefinitionIndex = 41040;
 
 	struct alignas(4) CharacterAimAssistEscapeConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int SpawnCheckType_TypeDefinitionIndex = 50440;
+	inline static constexpr unsigned int SpawnCheckType_TypeDefinitionIndex = 57732;
 
 	enum class SpawnCheckType : ::System::Int32
 	{

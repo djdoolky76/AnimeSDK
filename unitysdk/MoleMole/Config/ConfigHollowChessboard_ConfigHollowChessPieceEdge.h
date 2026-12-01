@@ -6,7 +6,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_ConfigHollowChessPieceEdge_TypeDefinitionIndex = 46348;
+	inline static constexpr unsigned int ConfigHollowChessboard_ConfigHollowChessPieceEdge_TypeDefinitionIndex = 88356;
 
 	struct alignas(4) ConfigHollowChessboard_ConfigHollowChessPieceEdge
 	{

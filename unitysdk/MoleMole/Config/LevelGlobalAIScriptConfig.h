@@ -9,12 +9,12 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_LEVELGLOBALAISCRIPTCONFIG_ONKEYCHANGE_OFFSET UNITYSDK_OFFSET(0x192B22D0)
-#define MOLEMOLE_CONFIG_LEVELGLOBALAISCRIPTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x192B2330)
+#define MOLEMOLE_CONFIG_LEVELGLOBALAISCRIPTCONFIG_ONKEYCHANGE_OFFSET UNITYSDK_OFFSET(0x1BCB1180)
+#define MOLEMOLE_CONFIG_LEVELGLOBALAISCRIPTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCB11E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LevelGlobalAIScriptConfig_TypeDefinitionIndex = 75692;
+	inline static constexpr unsigned int LevelGlobalAIScriptConfig_TypeDefinitionIndex = 74697;
 
 	class LevelGlobalAIScriptConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

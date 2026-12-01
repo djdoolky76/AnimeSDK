@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NAPSCROLLVIEW_DATASTRUCT_SCROLLBARSYNCHELPER_COMPUTESCROLLBARVALUEBYCONTENTDELTA_OFFSET UNITYSDK_OFFSET(0x13ECF120)
+#define NAPSCROLLVIEW_DATASTRUCT_SCROLLBARSYNCHELPER_COMPUTESCROLLBARVALUEBYCONTENTDELTA_OFFSET UNITYSDK_OFFSET(0x14E8A2C0)
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int ScrollBarSyncHelper_TypeDefinitionIndex = 43251;
+	inline static constexpr unsigned int ScrollBarSyncHelper_TypeDefinitionIndex = 69915;
 
 	class ScrollBarSyncHelper : public ::System::Object
 	{

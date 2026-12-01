@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Yoga
 {
-	inline static constexpr unsigned int YogaEdge_TypeDefinitionIndex = 27453;
+	inline static constexpr unsigned int YogaEdge_TypeDefinitionIndex = 28347;
 
 	enum class YogaEdge : ::System::Int32
 	{

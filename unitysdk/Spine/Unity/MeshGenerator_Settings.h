@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SPINE_UNITY_MESHGENERATOR_SETTINGS_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1F804A90)
-#define SPINE_UNITY_MESHGENERATOR_SETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F80B710)
+#define SPINE_UNITY_MESHGENERATOR_SETTINGS_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x20F275F0)
+#define SPINE_UNITY_MESHGENERATOR_SETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x20F2E260)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int MeshGenerator_Settings_TypeDefinitionIndex = 38192;
+	inline static constexpr unsigned int MeshGenerator_Settings_TypeDefinitionIndex = 39112;
 
 	class MeshGenerator_Settings : public ::System::Object
 	{

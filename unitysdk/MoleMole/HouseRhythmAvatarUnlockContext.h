@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_HOUSERHYTHMAVATARUNLOCKCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x11925970)
+#define MOLEMOLE_HOUSERHYTHMAVATARUNLOCKCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16E6BDA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HouseRhythmAvatarUnlockContext_TypeDefinitionIndex = 80989;
+	inline static constexpr unsigned int HouseRhythmAvatarUnlockContext_TypeDefinitionIndex = 71207;
 
 	class HouseRhythmAvatarUnlockContext : public ::MoleMole::UIControllerContextBase
 	{

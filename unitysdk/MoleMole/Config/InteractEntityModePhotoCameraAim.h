@@ -3,39 +3,39 @@
 #include "unitysdk/MoleMole/Config/InteractEntryMode.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class IJLOBIGIEDO;
+class EEPHOFKFGMN;
 namespace MoleMole::Config { class InteractEntry; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM_CHECKACTIONCONTENT_OFFSET UNITYSDK_OFFSET(0x16428E40)
-#define MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x16428DB0)
-#define MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM__CTOR_OFFSET UNITYSDK_OFFSET(0x16428F10)
-#define MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM___BASE_CHECKACTIONCONTENT_OFFSET UNITYSDK_OFFSET(0x16428F30)
+#define MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM_CHECKACTIONCONTENT_OFFSET UNITYSDK_OFFSET(0x176120D0)
+#define MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x17612040)
+#define MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM__CTOR_OFFSET UNITYSDK_OFFSET(0x176121A0)
+#define MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM___BASE_CHECKACTIONCONTENT_OFFSET UNITYSDK_OFFSET(0x176121C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int InteractEntityModePhotoCameraAim_TypeDefinitionIndex = 54292;
+	inline static constexpr unsigned int InteractEntityModePhotoCameraAim_TypeDefinitionIndex = 68766;
 
 	class InteractEntityModePhotoCameraAim : public ::MoleMole::Config::InteractEntryMode
 	{
 	public:
 		::System::String* ConfigCameraPath; // 0x20
-		::UnityEngine::Vector3 Target; // 0x28
-		::System::Single NoInputTimer; // 0x34
-		::System::Single LockSpeed; // 0x38
-		::System::Boolean InitCameraZLock; // 0x3C
+		::System::Single LockSpeed; // 0x28
+		::UnityEngine::Vector3 InitCameraPos; // 0x2C
+		::System::Boolean InitCameraZLock; // 0x38
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Vector3 InitCameraPos; // 0x40
-		::UnityEngine::Vector3 TargetRange; // 0x4C
+		::UnityEngine::Vector3 TargetRange; // 0x3C
+		::UnityEngine::Vector3 Target; // 0x48
+		::System::Single NoInputTimer; // 0x54
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM__CTOR_OFFSET))(this);
 		}
 
-		::IJLOBIGIEDO* CreateInstance(::MoleMole::Config::InteractEntry* entry)
+		::EEPHOFKFGMN* CreateInstance(::MoleMole::Config::InteractEntry* entry)
 		{
-			return ((::IJLOBIGIEDO*(*)(::PVOID, ::MoleMole::Config::InteractEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM_CREATEINSTANCE_OFFSET))(this, entry);
+			return ((::EEPHOFKFGMN*(*)(::PVOID, ::MoleMole::Config::InteractEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INTERACTENTITYMODEPHOTOCAMERAAIM_CREATEINSTANCE_OFFSET))(this, entry);
 		}
 
 		::System::Void CheckActionContent()

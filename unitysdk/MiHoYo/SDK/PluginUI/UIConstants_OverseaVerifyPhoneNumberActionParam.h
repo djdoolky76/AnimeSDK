@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_OverseaVerifyPhoneNumberActionParam_TypeDefinitionIndex = 35881;
+	inline static constexpr unsigned int UIConstants_OverseaVerifyPhoneNumberActionParam_TypeDefinitionIndex = 36796;
 
 	class UIConstants_OverseaVerifyPhoneNumberActionParam : public ::System::Object
 	{

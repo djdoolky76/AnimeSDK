@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int MaskingOffsetMode_TypeDefinitionIndex = 37875;
+	inline static constexpr unsigned int MaskingOffsetMode_TypeDefinitionIndex = 38793;
 
 	enum class MaskingOffsetMode : ::System::Int32
 	{

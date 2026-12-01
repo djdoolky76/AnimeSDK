@@ -2,25 +2,25 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-class MBHOGLGMFEM;
-class MFFNHPLEPNC;
+class FICBGMHFGLH;
+class HCEDLFBGCFN;
 
-#define MOLEMOLE_UIVHSREWARDINFO_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x13B24560)
-#define MOLEMOLE_UIVHSREWARDINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x13B24510)
+#define MOLEMOLE_UIVHSREWARDINFO_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x172E1250)
+#define MOLEMOLE_UIVHSREWARDINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x172E1200)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVHSRewardInfo_TypeDefinitionIndex = 76293;
+	inline static constexpr unsigned int UIVHSRewardInfo_TypeDefinitionIndex = 41393;
 
 	class UIVHSRewardInfo : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::MFFNHPLEPNC* settleData; // 0x28
-		::MBHOGLGMFEM* storeData; // 0x30
+		::HCEDLFBGCFN* storeData; // 0x28
+		::FICBGMHFGLH* settleData; // 0x30
 
-		::System::Void _ctor(::MFFNHPLEPNC* settleData, ::MBHOGLGMFEM* storeData)
+		::System::Void _ctor(::FICBGMHFGLH* settleData, ::HCEDLFBGCFN* storeData)
 		{
-			return ((::System::Void(*)(::PVOID, ::MFFNHPLEPNC*, ::MBHOGLGMFEM*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVHSREWARDINFO__CTOR_OFFSET))(this, settleData, storeData);
+			return ((::System::Void(*)(::PVOID, ::FICBGMHFGLH*, ::HCEDLFBGCFN*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVHSREWARDINFO__CTOR_OFFSET))(this, settleData, storeData);
 		}
 
 		::System::Void OnProcess()

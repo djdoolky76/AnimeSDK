@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UTILS_MONSTERCARDUTILS_CARDGROUP_GET_AVESTRENGTH_OFFSET UNITYSDK_OFFSET(0x14E5D640)
-#define MOLEMOLE_UTILS_MONSTERCARDUTILS_CARDGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x14E5D6A0)
+#define MOLEMOLE_UTILS_MONSTERCARDUTILS_CARDGROUP_GET_AVESTRENGTH_OFFSET UNITYSDK_OFFSET(0x16AB7630)
+#define MOLEMOLE_UTILS_MONSTERCARDUTILS_CARDGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x16AB7690)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int MonsterCardUtils_CardGroup_TypeDefinitionIndex = 48899;
+	inline static constexpr unsigned int MonsterCardUtils_CardGroup_TypeDefinitionIndex = 70468;
 
 	class MonsterCardUtils_CardGroup : public ::System::Object
 	{

@@ -8,7 +8,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangBooUAVCardItemCollectPageController_TabData_TypeDefinitionIndex = 41548;
+	inline static constexpr unsigned int UIBangBooUAVCardItemCollectPageController_TabData_TypeDefinitionIndex = 85210;
 
 	struct alignas(8) UIBangBooUAVCardItemCollectPageController_TabData
 	{

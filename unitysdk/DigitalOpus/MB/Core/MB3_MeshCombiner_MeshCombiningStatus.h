@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_MeshCombiner_MeshCombiningStatus_TypeDefinitionIndex = 96242;
+	inline static constexpr unsigned int MB3_MeshCombiner_MeshCombiningStatus_TypeDefinitionIndex = 100288;
 
 	enum class MB3_MeshCombiner_MeshCombiningStatus : ::System::Int32
 	{

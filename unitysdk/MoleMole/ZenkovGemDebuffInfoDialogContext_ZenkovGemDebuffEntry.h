@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ZenkovGemDebuffInfoDialogContext_ZenkovGemDebuffEntry_TypeDefinitionIndex = 61032;
+	inline static constexpr unsigned int ZenkovGemDebuffInfoDialogContext_ZenkovGemDebuffEntry_TypeDefinitionIndex = 63314;
 
 	struct alignas(4) ZenkovGemDebuffInfoDialogContext_ZenkovGemDebuffEntry
 	{

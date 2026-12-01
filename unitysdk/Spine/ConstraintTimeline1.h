@@ -3,12 +3,12 @@
 #include "unitysdk/Spine/CurveTimeline1.h"
 #include "unitysdk/Spine/Property.h"
 
-#define SPINE_CONSTRAINTTIMELINE1_GET_CONSTRAINTINDEX_OFFSET UNITYSDK_OFFSET(0x1FF5D520)
-#define SPINE_CONSTRAINTTIMELINE1__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF5D490)
+#define SPINE_CONSTRAINTTIMELINE1_GET_CONSTRAINTINDEX_OFFSET UNITYSDK_OFFSET(0x216D7790)
+#define SPINE_CONSTRAINTTIMELINE1__CTOR_OFFSET UNITYSDK_OFFSET(0x216D7700)
 
 namespace Spine
 {
-	inline static constexpr unsigned int ConstraintTimeline1_TypeDefinitionIndex = 32929;
+	inline static constexpr unsigned int ConstraintTimeline1_TypeDefinitionIndex = 33837;
 
 	class ConstraintTimeline1 : public ::Spine::CurveTimeline1
 	{

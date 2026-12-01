@@ -7,20 +7,20 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDETEAMAVATAR_HIDEAVATAR_OFFSET UNITYSDK_OFFSET(0x139DA410)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDETEAMAVATAR_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x139DA320)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDETEAMAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x139DA7A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDETEAMAVATAR__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x139DA7E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDETEAMAVATAR_HIDEAVATAR_OFFSET UNITYSDK_OFFSET(0x1724A5E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDETEAMAVATAR_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1724A4F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDETEAMAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x1724A970)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDETEAMAVATAR__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x1724A9B0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDHideTeamAvatar_TypeDefinitionIndex = 49131;
+	inline static constexpr unsigned int LDHideTeamAvatar_TypeDefinitionIndex = 72859;
 
 	class LDHideTeamAvatar : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* _out; // 0xA8
-		::FlowCanvas::ValueInput_1<::Il2CppArray<::System::Int32>*>* _indices; // 0xB0
+		::FlowCanvas::ValueInput_1<::Il2CppArray<::System::Int32>*>* _indices; // 0xA8
+		::FlowCanvas::FlowOutput* _out; // 0xB0
 
 		::System::Void _ctor()
 		{

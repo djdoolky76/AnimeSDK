@@ -7,11 +7,11 @@
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERASAFEZONE_GETBORDER_OFFSET UNITYSDK_OFFSET(0x6C4410)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERASAFEZONE_GETBORDER_OFFSET UNITYSDK_OFFSET(0x7704F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowCameraSafeZone_TypeDefinitionIndex = 50639;
+	inline static constexpr unsigned int ConfigHollowCameraSafeZone_TypeDefinitionIndex = 85267;
 
 	struct alignas(8) ConfigHollowCameraSafeZone
 	{

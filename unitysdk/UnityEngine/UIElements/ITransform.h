@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int ITransform_TypeDefinitionIndex = 27472;
+	inline static constexpr unsigned int ITransform_TypeDefinitionIndex = 28366;
 
 	class ITransform
 	{

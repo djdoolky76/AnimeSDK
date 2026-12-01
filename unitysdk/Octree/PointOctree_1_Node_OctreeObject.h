@@ -5,7 +5,7 @@
 
 namespace Octree
 {
-	inline static constexpr unsigned int PointOctree_1_Node_OctreeObject_TypeDefinitionIndex = 66464;
+	inline static constexpr unsigned int PointOctree_1_Node_OctreeObject_TypeDefinitionIndex = 94503;
 
 	template <typename T>
 	struct alignas(8) PointOctree_1_Node_OctreeObject

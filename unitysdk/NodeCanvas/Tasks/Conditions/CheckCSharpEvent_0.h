@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define NODECANVAS_TASKS_CONDITIONS_CHECKCSHARPEVENT_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF6DC10)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKCSHARPEVENT_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE43B40)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CheckCSharpEvent_0_TypeDefinitionIndex = 29479;
+	inline static constexpr unsigned int CheckCSharpEvent_0_TypeDefinitionIndex = 30895;
 
 	class CheckCSharpEvent_0 : public ::System::Object
 	{

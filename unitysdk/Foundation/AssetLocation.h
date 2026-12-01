@@ -3,15 +3,15 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AssetLocation_TypeDefinitionIndex = 8650;
+	inline static constexpr unsigned int AssetLocation_TypeDefinitionIndex = 8411;
 
 	enum class AssetLocation : ::System::Byte
 	{
+		EditorOnly = 0,
 		Internal = 1,
-		Streaming = 3,
-		External = 5,
 		None = 2,
 		Medium = 4,
-		EditorOnly = 0,
+		External = 5,
+		Streaming = 3,
 	};
 }

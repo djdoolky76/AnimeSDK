@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int BaseActionConfig_TypeDefinitionIndex = 88765;
+	inline static constexpr unsigned int BaseActionConfig_TypeDefinitionIndex = 67533;
 
 	struct alignas(8) BaseActionConfig
 	{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PreUpdate_IMGUISendQueuedEvents_TypeDefinitionIndex = 5594;
+	inline static constexpr unsigned int PreUpdate_IMGUISendQueuedEvents_TypeDefinitionIndex = 5597;
 
 	struct alignas(4) PreUpdate_IMGUISendQueuedEvents
 	{

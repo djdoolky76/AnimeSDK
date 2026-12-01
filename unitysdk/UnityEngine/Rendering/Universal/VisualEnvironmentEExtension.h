@@ -4,12 +4,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTEEXTENSION_GETLIGHTDIRECTION_OFFSET UNITYSDK_OFFSET(0x1D8D62D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTEEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8D6900)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTEEXTENSION_GETLIGHTDIRECTION_OFFSET UNITYSDK_OFFSET(0x1ED48280)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTEEXTENSION_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1ED481A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTEEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED488B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VisualEnvironmentEExtension_TypeDefinitionIndex = 26570;
+	inline static constexpr unsigned int VisualEnvironmentEExtension_TypeDefinitionIndex = 26990;
 
 	class VisualEnvironmentEExtension : public ::UnityEngine::MonoBehaviour
 	{
@@ -26,10 +27,16 @@ namespace UnityEngine::Rendering::Universal
 		::Il2CppArray<::System::Single>* moonPath; // 0x70
 		::Il2CppArray<::UnityEngine::Vector3>* moonPathPoint; // 0x78
 		::UnityEngine::Matrix4x4 moonMatrix; // 0x80
+		::System::Boolean checkGPUSkinning; // 0xC0
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTEEXTENSION__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_VISUALENVIRONMENTEEXTENSION_ONENABLE_OFFSET))(this);
 		}
 
 		::System::Void GetLightDirection(::System::Int32 weatherIndex, ::System::Single lerpV, ::UnityEngine::Vector3& sunDirectionEuler, ::UnityEngine::Vector3& moonDirectionEuler)

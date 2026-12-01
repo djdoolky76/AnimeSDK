@@ -9,45 +9,45 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_DIR2XY_OFFSET UNITYSDK_OFFSET(0x1A07B6D0)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_GETBAKEDINDEX_OFFSET UNITYSDK_OFFSET(0x1A07C2C0)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_GETBAKEDPVSHANDLE_OFFSET UNITYSDK_OFFSET(0x1A07C350)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1A07C490)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x1A07B640)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1A07BE40)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_SETUPSUNSHADOWPVSCULLPARAMETERS_OFFSET UNITYSDK_OFFSET(0x1A07B910)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_START_OFFSET UNITYSDK_OFFSET(0x1A07C440)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_XY2DIR_OFFSET UNITYSDK_OFFSET(0x1A07B7D0)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A07C5F0)
-#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1A07C590)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_DIR2XY_OFFSET UNITYSDK_OFFSET(0x19524CE0)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_GETBAKEDINDEX_OFFSET UNITYSDK_OFFSET(0x195258D0)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_GETBAKEDPVSHANDLE_OFFSET UNITYSDK_OFFSET(0x19525960)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x19525AA0)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x19524C50)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_REGISTER_OFFSET UNITYSDK_OFFSET(0x19525450)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_SETUPSUNSHADOWPVSCULLPARAMETERS_OFFSET UNITYSDK_OFFSET(0x19524F20)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_START_OFFSET UNITYSDK_OFFSET(0x19525A50)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_XY2DIR_OFFSET UNITYSDK_OFFSET(0x19524DE0)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x19525C00)
+#define MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x19525BA0)
 
 namespace MoleMole::Engine
 {
-	inline static constexpr unsigned int SunShadowPVSManager_TypeDefinitionIndex = 56394;
+	inline static constexpr unsigned int SunShadowPVSManager_TypeDefinitionIndex = 52546;
 
 	class SunShadowPVSManager : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::MoleMole::Engine::SunShadowPVSManager** StaticGet_Instance()
-		{
-			return (::MoleMole::Engine::SunShadowPVSManager**)Il2CppClass::FromTypeDefinitionIndex(SunShadowPVSManager_TypeDefinitionIndex)->GetStaticField(0x3EB00);
-		}
 		static ::System::String** StaticGet_DataState()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(SunShadowPVSManager_TypeDefinitionIndex)->GetStaticField(0x3EB08);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(SunShadowPVSManager_TypeDefinitionIndex)->GetStaticField(0x41CB0);
+		}
+		static ::MoleMole::Engine::SunShadowPVSManager** StaticGet_Instance()
+		{
+			return (::MoleMole::Engine::SunShadowPVSManager**)Il2CppClass::FromTypeDefinitionIndex(SunShadowPVSManager_TypeDefinitionIndex)->GetStaticField(0x41CB8);
 		}
 		static ::System::Boolean* StaticGet_LogAction()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SunShadowPVSManager_TypeDefinitionIndex)->GetStaticField(0xE6B0);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SunShadowPVSManager_TypeDefinitionIndex)->GetStaticField(0xFE20);
 		}
 		static ::System::Boolean* StaticGet_HitState()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SunShadowPVSManager_TypeDefinitionIndex)->GetStaticField(0xE6B1);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SunShadowPVSManager_TypeDefinitionIndex)->GetStaticField(0xFE21);
 		}
-		// static const ::System::String* NJMDDMPFAII; // 0x0
-		// static const ::System::String* MAKMCFNOHJD; // 0x0
-		// static const ::System::String* IMAIGODMKND; // 0x0
-		// static const ::System::UInt32 AFOCNIDKPKK = 0xFFFFFFFF; // 0x0
+		// static const ::System::String* KMNLNHJLGKK; // 0x0
+		// static const ::System::String* PIEEOLMLLDE; // 0x0
+		// static const ::System::String* GKPKCDKDFND; // 0x0
+		// static const ::System::UInt32 OOHFELKCDBB = 0xFFFFFFFF; // 0x0
 		::Il2CppArray<::UnityEngine::Renderer*>* renderers; // 0x18
 		::Il2CppArray<::System::Int32>* pvsHandles; // 0x20
 		::Il2CppArray<::System::UInt32>* dirKeys; // 0x28
@@ -59,9 +59,9 @@ namespace MoleMole::Engine
 		::System::UInt32 pvsHandleRangeCount; // 0x48
 		::UnityEngine::Bounds shadowRendererBounds; // 0x4C
 		::System::Byte _padding0[0x4];
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* FGLAPDHHCEI; // 0x68
-		::System::UInt32 CDKDGMKOKNC; // 0x70
-		::System::UInt32 IFPLJHJPNOG; // 0x74
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* ICKAKMEBFDE; // 0x68
+		::System::UInt32 GOFLNEFNMKL; // 0x70
+		::System::UInt32 ANFIFFIGKNC; // 0x74
 
 		::System::Void _ctor()
 		{
@@ -78,19 +78,19 @@ namespace MoleMole::Engine
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_ONDRAWGIZMOSSELECTED_OFFSET))(this);
 		}
 
-		static ::System::Void Dir2XY(::UnityEngine::Vector3 DAAEHEHLLLD, ::System::Int32& HAAEBCOBKFF, ::System::Int32& BFMMEICFNCD, ::System::Single GAJOAOIOEMK, ::System::Single FNMOFOKGDGJ, ::System::Int32 AKIMDHIDLAM, ::System::Int32 IEBOPGJILMB)
+		static ::System::Void Dir2XY(::UnityEngine::Vector3 DLKFGBDLMKG, ::System::Int32& CLNKAKKJGIA, ::System::Int32& NOIBMFMJHLC, ::System::Single MMJFKKIAACF, ::System::Single DOMACPBNPIA, ::System::Int32 BILJHAIOJJA, ::System::Int32 MFFJJMLJCGL)
 		{
-			return ((::System::Void(*)(::UnityEngine::Vector3, ::System::Int32&, ::System::Int32&, ::System::Single, ::System::Single, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_DIR2XY_OFFSET))(DAAEHEHLLLD, HAAEBCOBKFF, BFMMEICFNCD, GAJOAOIOEMK, FNMOFOKGDGJ, AKIMDHIDLAM, IEBOPGJILMB);
+			return ((::System::Void(*)(::UnityEngine::Vector3, ::System::Int32&, ::System::Int32&, ::System::Single, ::System::Single, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_DIR2XY_OFFSET))(DLKFGBDLMKG, CLNKAKKJGIA, NOIBMFMJHLC, MMJFKKIAACF, DOMACPBNPIA, BILJHAIOJJA, MFFJJMLJCGL);
 		}
 
-		static ::UnityEngine::Vector3 XY2Dir(::System::Int32 FOOAINDCMJJ, ::System::Int32 MOLHGGHKKCL, ::System::Int32 AKIMDHIDLAM, ::System::Int32 IEBOPGJILMB)
+		static ::UnityEngine::Vector3 XY2Dir(::System::Int32 KPGEDCGBIKJ, ::System::Int32 PHLPHMKBAHO, ::System::Int32 BILJHAIOJJA, ::System::Int32 MFFJJMLJCGL)
 		{
-			return ((::UnityEngine::Vector3(*)(::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_XY2DIR_OFFSET))(FOOAINDCMJJ, MOLHGGHKKCL, AKIMDHIDLAM, IEBOPGJILMB);
+			return ((::UnityEngine::Vector3(*)(::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_XY2DIR_OFFSET))(KPGEDCGBIKJ, PHLPHMKBAHO, BILJHAIOJJA, MFFJJMLJCGL);
 		}
 
-		::System::Void SetupSunShadowPVSCullParameters(::UnityEngine::Rendering::ScriptableCullingParameters& BJPBJALPGIK, ::UnityEngine::Vector3 FCAJAIHDFBP)
+		::System::Void SetupSunShadowPVSCullParameters(::UnityEngine::Rendering::ScriptableCullingParameters& CKLGGBLFDBP, ::UnityEngine::Vector3 JIGPAMDHMGH)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::ScriptableCullingParameters&, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_SETUPSUNSHADOWPVSCULLPARAMETERS_OFFSET))(this, BJPBJALPGIK, FCAJAIHDFBP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::ScriptableCullingParameters&, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_SETUPSUNSHADOWPVSCULLPARAMETERS_OFFSET))(this, CKLGGBLFDBP, JIGPAMDHMGH);
 		}
 
 		::System::Void Register()
@@ -98,14 +98,14 @@ namespace MoleMole::Engine
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_REGISTER_OFFSET))(this);
 		}
 
-		::System::Int32 GetBakedIndex(::UnityEngine::Renderer* OCFHGOGFGPE)
+		::System::Int32 GetBakedIndex(::UnityEngine::Renderer* IAGGGPHODLN)
 		{
-			return ((::System::Int32(*)(::PVOID, ::UnityEngine::Renderer*))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_GETBAKEDINDEX_OFFSET))(this, OCFHGOGFGPE);
+			return ((::System::Int32(*)(::PVOID, ::UnityEngine::Renderer*))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_GETBAKEDINDEX_OFFSET))(this, IAGGGPHODLN);
 		}
 
-		::System::Int32 GetBakedPVSHandle(::UnityEngine::Renderer* OCFHGOGFGPE)
+		::System::Int32 GetBakedPVSHandle(::UnityEngine::Renderer* IAGGGPHODLN)
 		{
-			return ((::System::Int32(*)(::PVOID, ::UnityEngine::Renderer*))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_GETBAKEDPVSHANDLE_OFFSET))(this, OCFHGOGFGPE);
+			return ((::System::Int32(*)(::PVOID, ::UnityEngine::Renderer*))((::PBYTE)hIl2Cpp + MOLEMOLE_ENGINE_SUNSHADOWPVSMANAGER_GETBAKEDPVSHANDLE_OFFSET))(this, IAGGGPHODLN);
 		}
 
 		::System::Void Start()

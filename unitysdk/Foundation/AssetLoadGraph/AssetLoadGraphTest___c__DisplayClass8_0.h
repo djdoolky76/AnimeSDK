@@ -6,19 +6,19 @@
 
 namespace UnityEngine { class TextAsset; }
 
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS8_0__CASE8_CAPTURENAMEDANDFINDTOKEN_B__0_OFFSET UNITYSDK_OFFSET(0x1DB02880)
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB02870)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS8_0__CASE8_CAPTURENAMEDANDFINDTOKEN_B__0_OFFSET UNITYSDK_OFFSET(0x1F0A91C0)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0A91B0)
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass8_0_TypeDefinitionIndex = 8206;
+	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass8_0_TypeDefinitionIndex = 7940;
 
 	class AssetLoadGraphTest___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> explicitDependency; // 0x10
+		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> free; // 0x10
 		::System::Byte _padding0[0x10];
-		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> free; // 0x28
+		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> explicitDependency; // 0x28
 
 		::System::Void _ctor()
 		{

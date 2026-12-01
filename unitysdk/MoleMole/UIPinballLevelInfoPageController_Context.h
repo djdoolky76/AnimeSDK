@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class KFNDABIHAMO;
+class NPGMCAJDMEF;
 
-#define MOLEMOLE_UIPINBALLLEVELINFOPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FEB490)
+#define MOLEMOLE_UIPINBALLLEVELINFOPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x183EFBA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballLevelInfoPageController_Context_TypeDefinitionIndex = 56982;
+	inline static constexpr unsigned int UIPinballLevelInfoPageController_Context_TypeDefinitionIndex = 49529;
 
 	class UIPinballLevelInfoPageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::KFNDABIHAMO* Data; // 0x28
+		::NPGMCAJDMEF* Data; // 0x28
 
 		::System::Void _ctor()
 		{

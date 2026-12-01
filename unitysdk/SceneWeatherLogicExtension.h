@@ -8,11 +8,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Light; }
 namespace UnityEngine::Rendering { class Volume; }
 
-#define SCENEWEATHERLOGICEXTENSION_APPLYLIGHTPARAM_OFFSET UNITYSDK_OFFSET(0x1D1FFFC0)
-#define SCENEWEATHERLOGICEXTENSION_SETLIGHTDATAFORSTORE_OFFSET UNITYSDK_OFFSET(0x1D1FF720)
-#define SCENEWEATHERLOGICEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D200590)
+#define SCENEWEATHERLOGICEXTENSION_APPLYLIGHTPARAM_OFFSET UNITYSDK_OFFSET(0x1D0EAA50)
+#define SCENEWEATHERLOGICEXTENSION_SETLIGHTDATAFORSTORE_OFFSET UNITYSDK_OFFSET(0x1D0EA1B0)
+#define SCENEWEATHERLOGICEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D0EB020)
 
-inline static constexpr unsigned int SceneWeatherLogicExtension_TypeDefinitionIndex = 46209;
+inline static constexpr unsigned int SceneWeatherLogicExtension_TypeDefinitionIndex = 48738;
 
 class SceneWeatherLogicExtension : public ::System::Object
 {

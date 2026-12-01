@@ -5,11 +5,11 @@
 namespace MoleMole { class TelescopeCameraControlConfigInput; }
 namespace MoleMole::Cameras { class TelescopeCameraConfig; }
 
-#define MOLEMOLE_CONFIGCAMERATELESCOPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A772B90)
+#define MOLEMOLE_CONFIGCAMERATELESCOPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEAFF60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigCameraTelescope_TypeDefinitionIndex = 59619;
+	inline static constexpr unsigned int ConfigCameraTelescope_TypeDefinitionIndex = 56509;
 
 	class ConfigCameraTelescope : public ::System::Object
 	{

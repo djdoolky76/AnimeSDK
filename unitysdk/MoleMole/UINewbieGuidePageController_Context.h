@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UINEWBIEGUIDEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18EB4B90)
+#define MOLEMOLE_UINEWBIEGUIDEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5B7550)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewbieGuidePageController_Context_TypeDefinitionIndex = 46597;
+	inline static constexpr unsigned int UINewbieGuidePageController_Context_TypeDefinitionIndex = 39307;
 
 	class UINewbieGuidePageController_Context : public ::MoleMole::UIControllerContextBase
 	{

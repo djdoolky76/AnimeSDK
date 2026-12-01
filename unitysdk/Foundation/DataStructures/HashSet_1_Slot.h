@@ -4,7 +4,7 @@
 
 namespace Foundation::DataStructures
 {
-	inline static constexpr unsigned int HashSet_1_Slot_TypeDefinitionIndex = 8591;
+	inline static constexpr unsigned int HashSet_1_Slot_TypeDefinitionIndex = 8227;
 
 	template <typename T>
 	struct alignas(8) HashSet_1_Slot

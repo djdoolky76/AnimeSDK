@@ -5,7 +5,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int PostProcessingData_TypeDefinitionIndex = 5955;
+	inline static constexpr unsigned int PostProcessingData_TypeDefinitionIndex = 5958;
 
 	struct alignas(4) PostProcessingData
 	{

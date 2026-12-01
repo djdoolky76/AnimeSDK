@@ -1,69 +1,69 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MNCIGAHEFLF.h"
+#include "unitysdk/AENNNMLDLOF.h"
 #include "unitysdk/MoleMole/InputLogicEventType.h"
 #include "unitysdk/MoleMole/MonoGamepadModule.h"
 #include "unitysdk/MoleMole/MonoGamepadRegion_ManagedModuleConfig.h"
 
 namespace System { class Object; }
 
-#define MOLEMOLE_MONOGAMEPADREGION_ADDMODULE_OFFSET UNITYSDK_OFFSET(0x10434CC0)
-#define MOLEMOLE_MONOGAMEPADREGION_CLEARMODULES_OFFSET UNITYSDK_OFFSET(0x104350D0)
-#define MOLEMOLE_MONOGAMEPADREGION_CMJCFCMIABJ_OFFSET UNITYSDK_OFFSET(0x10435340)
-#define MOLEMOLE_MONOGAMEPADREGION_FAKDONMLLKA_OFFSET UNITYSDK_OFFSET(0x10434810)
-#define MOLEMOLE_MONOGAMEPADREGION_FNNGPEIIPNC_OFFSET UNITYSDK_OFFSET(0x104347C0)
-#define MOLEMOLE_MONOGAMEPADREGION_IDDBBFMNJMP_OFFSET UNITYSDK_OFFSET(0x10434C50)
-#define MOLEMOLE_MONOGAMEPADREGION_KMKNDCPHIHC_OFFSET UNITYSDK_OFFSET(0x10435320)
-#define MOLEMOLE_MONOGAMEPADREGION_LLBDDDHHBGN_OFFSET UNITYSDK_OFFSET(0x10435330)
-#define MOLEMOLE_MONOGAMEPADREGION_LPCECNCFKGJ_OFFSET UNITYSDK_OFFSET(0x10434750)
-#define MOLEMOLE_MONOGAMEPADREGION_MOBAHBNLJPL_OFFSET UNITYSDK_OFFSET(0x10434560)
-#define MOLEMOLE_MONOGAMEPADREGION_ODDNJDKNGBN_OFFSET UNITYSDK_OFFSET(0x104353D0)
-#define MOLEMOLE_MONOGAMEPADREGION_REFRESHMODULEFOCUS_OFFSET UNITYSDK_OFFSET(0x10435210)
-#define MOLEMOLE_MONOGAMEPADREGION_REMOVEMODULE_OFFSET UNITYSDK_OFFSET(0x10434F70)
-#define MOLEMOLE_MONOGAMEPADREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x104352A0)
+#define MOLEMOLE_MONOGAMEPADREGION_ADDMODULE_OFFSET UNITYSDK_OFFSET(0x11884060)
+#define MOLEMOLE_MONOGAMEPADREGION_CLEARMODULES_OFFSET UNITYSDK_OFFSET(0x11884470)
+#define MOLEMOLE_MONOGAMEPADREGION_CMAKNCFMEKO_OFFSET UNITYSDK_OFFSET(0x11884750)
+#define MOLEMOLE_MONOGAMEPADREGION_COPHCDGNHJK_OFFSET UNITYSDK_OFFSET(0x11884760)
+#define MOLEMOLE_MONOGAMEPADREGION_FOHGEOEKJKB_OFFSET UNITYSDK_OFFSET(0x11883FF0)
+#define MOLEMOLE_MONOGAMEPADREGION_FONMDHNNDBC_OFFSET UNITYSDK_OFFSET(0x11883900)
+#define MOLEMOLE_MONOGAMEPADREGION_HIHLKINOMOF_OFFSET UNITYSDK_OFFSET(0x118847F0)
+#define MOLEMOLE_MONOGAMEPADREGION_JEEBDGDDMON_OFFSET UNITYSDK_OFFSET(0x11883AF0)
+#define MOLEMOLE_MONOGAMEPADREGION_JKDIMAHKPIE_OFFSET UNITYSDK_OFFSET(0x118846C0)
+#define MOLEMOLE_MONOGAMEPADREGION_KLBOCADNENK_OFFSET UNITYSDK_OFFSET(0x11883B60)
+#define MOLEMOLE_MONOGAMEPADREGION_PKMDJHPMFMA_OFFSET UNITYSDK_OFFSET(0x11883BB0)
+#define MOLEMOLE_MONOGAMEPADREGION_REFRESHMODULEFOCUS_OFFSET UNITYSDK_OFFSET(0x118845B0)
+#define MOLEMOLE_MONOGAMEPADREGION_REMOVEMODULE_OFFSET UNITYSDK_OFFSET(0x11884310)
+#define MOLEMOLE_MONOGAMEPADREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x11884640)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoGamepadRegion_TypeDefinitionIndex = 89441;
+	inline static constexpr unsigned int MonoGamepadRegion_TypeDefinitionIndex = 63684;
 
 	class MonoGamepadRegion : public ::MoleMole::MonoGamepadModule
 	{
 	public:
-		::Il2CppArray<::System::Object*>* _managedModules; // 0xF0
+		::Il2CppArray<::System::Object*>* _managedModules; // 0xF8
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION__CTOR_OFFSET))(this);
 		}
 
-		::System::Void MOBAHBNLJPL()
+		::System::Void FONMDHNNDBC()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_MOBAHBNLJPL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_FONMDHNNDBC_OFFSET))(this);
 		}
 
-		::MNCIGAHEFLF LPCECNCFKGJ(::MoleMole::InputLogicEventType MBEHILFGMGI)
+		::AENNNMLDLOF JEEBDGDDMON(::MoleMole::InputLogicEventType ABNPPDEOBKP)
 		{
-			return ((::MNCIGAHEFLF(*)(::PVOID, ::MoleMole::InputLogicEventType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_LPCECNCFKGJ_OFFSET))(this, MBEHILFGMGI);
+			return ((::AENNNMLDLOF(*)(::PVOID, ::MoleMole::InputLogicEventType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_JEEBDGDDMON_OFFSET))(this, ABNPPDEOBKP);
 		}
 
-		::System::Void FNNGPEIIPNC()
+		::System::Void KLBOCADNENK()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_FNNGPEIIPNC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_KLBOCADNENK_OFFSET))(this);
 		}
 
-		::System::Void IDDBBFMNJMP(::System::Boolean MNDGBAGHIBF, ::System::Boolean GHGCCMKDIPO)
+		::System::Void FOHGEOEKJKB(::System::Boolean PJPBOHLAFDB, ::System::Boolean FDECNPCMKLO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_IDDBBFMNJMP_OFFSET))(this, MNDGBAGHIBF, GHGCCMKDIPO);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_FOHGEOEKJKB_OFFSET))(this, PJPBOHLAFDB, FDECNPCMKLO);
 		}
 
-		::System::Void AddModule(::MoleMole::MonoGamepadRegion_ManagedModuleConfig DFMKILICPFB)
+		::System::Void AddModule(::MoleMole::MonoGamepadRegion_ManagedModuleConfig HBJOMBHDEDL)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadRegion_ManagedModuleConfig))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_ADDMODULE_OFFSET))(this, DFMKILICPFB);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadRegion_ManagedModuleConfig))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_ADDMODULE_OFFSET))(this, HBJOMBHDEDL);
 		}
 
-		::System::Void RemoveModule(::MoleMole::MonoGamepadRegion_ManagedModuleConfig DFMKILICPFB)
+		::System::Void RemoveModule(::MoleMole::MonoGamepadRegion_ManagedModuleConfig HBJOMBHDEDL)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadRegion_ManagedModuleConfig))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_REMOVEMODULE_OFFSET))(this, DFMKILICPFB);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadRegion_ManagedModuleConfig))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_REMOVEMODULE_OFFSET))(this, HBJOMBHDEDL);
 		}
 
 		::System::Void ClearModules()
@@ -71,34 +71,34 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_CLEARMODULES_OFFSET))(this);
 		}
 
-		::System::Void RefreshModuleFocus(::System::Boolean DCFANHOIMOB)
+		::System::Void RefreshModuleFocus(::System::Boolean HONEKJNEPIC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_REFRESHMODULEFOCUS_OFFSET))(this, DCFANHOIMOB);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_REFRESHMODULEFOCUS_OFFSET))(this, HONEKJNEPIC);
 		}
 
-		::System::Void FAKDONMLLKA(::System::Boolean JLGCMPJMDLO, ::System::Boolean DCFANHOIMOB)
+		::AENNNMLDLOF JKDIMAHKPIE(::MoleMole::InputLogicEventType JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_FAKDONMLLKA_OFFSET))(this, JLGCMPJMDLO, DCFANHOIMOB);
+			return ((::AENNNMLDLOF(*)(::PVOID, ::MoleMole::InputLogicEventType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_JKDIMAHKPIE_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void KMKNDCPHIHC()
+		::System::Void PKMDJHPMFMA(::System::Boolean PGDBKGFBJKA, ::System::Boolean HONEKJNEPIC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_KMKNDCPHIHC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_PKMDJHPMFMA_OFFSET))(this, PGDBKGFBJKA, HONEKJNEPIC);
 		}
 
-		::System::Void LLBDDDHHBGN(::System::Boolean MIALFKCCCPI, ::System::Boolean KMGKAIDEIBA)
+		::System::Void CMAKNCFMEKO(::System::Boolean JHCNJMPAMGC, ::System::Boolean HKHKMBJKEBI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_LLBDDDHHBGN_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_CMAKNCFMEKO_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 
-		::MNCIGAHEFLF CMJCFCMIABJ(::MoleMole::InputLogicEventType MIALFKCCCPI)
+		::System::Void COPHCDGNHJK()
 		{
-			return ((::MNCIGAHEFLF(*)(::PVOID, ::MoleMole::InputLogicEventType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_CMJCFCMIABJ_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_COPHCDGNHJK_OFFSET))(this);
 		}
 
-		::System::Void ODDNJDKNGBN()
+		::System::Void HIHLKINOMOF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_ODDNJDKNGBN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADREGION_HIHLKINOMOF_OFFSET))(this);
 		}
 	};
 }

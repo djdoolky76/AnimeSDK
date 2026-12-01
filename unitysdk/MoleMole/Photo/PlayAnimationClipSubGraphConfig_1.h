@@ -7,7 +7,7 @@ namespace MoleMole::Photo { class PlayableGraphClipConfig; }
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int PlayAnimationClipSubGraphConfig_1_TypeDefinitionIndex = 69839;
+	inline static constexpr unsigned int PlayAnimationClipSubGraphConfig_1_TypeDefinitionIndex = 85843;
 
 	template <typename T>
 	class PlayAnimationClipSubGraphConfig_1 : public ::System::Object

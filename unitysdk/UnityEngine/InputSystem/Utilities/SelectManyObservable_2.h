@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int SelectManyObservable_2_TypeDefinitionIndex = 32138;
+	inline static constexpr unsigned int SelectManyObservable_2_TypeDefinitionIndex = 33046;
 
 	template <typename T1, typename T2>
 	class SelectManyObservable_2 : public ::System::Object

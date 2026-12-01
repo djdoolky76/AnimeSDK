@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MAPLAYERORDERINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1246F560)
+#define MOLEMOLE_MAPLAYERORDERINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x147E77D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MapLayerOrderInfo_TypeDefinitionIndex = 48828;
+	inline static constexpr unsigned int MapLayerOrderInfo_TypeDefinitionIndex = 44467;
 
 	class MapLayerOrderInfo : public ::System::Object
 	{

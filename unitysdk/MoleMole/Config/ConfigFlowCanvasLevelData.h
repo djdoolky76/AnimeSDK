@@ -5,11 +5,11 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGFLOWCANVASLEVELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xFFD4490)
+#define MOLEMOLE_CONFIG_CONFIGFLOWCANVASLEVELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10880000)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigFlowCanvasLevelData_TypeDefinitionIndex = 38321;
+	inline static constexpr unsigned int ConfigFlowCanvasLevelData_TypeDefinitionIndex = 70784;
 
 	class ConfigFlowCanvasLevelData : public ::System::Object
 	{

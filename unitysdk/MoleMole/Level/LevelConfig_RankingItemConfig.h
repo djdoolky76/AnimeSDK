@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int LevelConfig_RankingItemConfig_TypeDefinitionIndex = 40483;
+	inline static constexpr unsigned int LevelConfig_RankingItemConfig_TypeDefinitionIndex = 93141;
 
 	struct alignas(8) LevelConfig_RankingItemConfig
 	{

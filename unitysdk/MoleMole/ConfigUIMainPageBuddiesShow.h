@@ -5,11 +5,11 @@
 namespace MoleMole { class ConfigUIMainPageBuddiesShowItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGUIMAINPAGEBUDDIESSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0xFFF61E0)
+#define MOLEMOLE_CONFIGUIMAINPAGEBUDDIESSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8F26A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIMainPageBuddiesShow_TypeDefinitionIndex = 80203;
+	inline static constexpr unsigned int ConfigUIMainPageBuddiesShow_TypeDefinitionIndex = 51000;
 
 	class ConfigUIMainPageBuddiesShow : public ::Foundation::MihoyoSerializedScriptableObject
 	{

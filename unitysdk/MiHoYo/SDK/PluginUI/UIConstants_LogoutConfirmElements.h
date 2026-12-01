@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_LogoutConfirmElements_TypeDefinitionIndex = 35877;
+	inline static constexpr unsigned int UIConstants_LogoutConfirmElements_TypeDefinitionIndex = 36792;
 
 	class UIConstants_LogoutConfirmElements : public ::System::Object
 	{

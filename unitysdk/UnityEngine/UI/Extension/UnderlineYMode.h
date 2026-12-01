@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UnderlineYMode_TypeDefinitionIndex = 92234;
+	inline static constexpr unsigned int UnderlineYMode_TypeDefinitionIndex = 72306;
 
 	enum class UnderlineYMode : ::System::Int32
 	{

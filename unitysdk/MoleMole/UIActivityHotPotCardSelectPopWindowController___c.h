@@ -4,29 +4,29 @@
 
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIACTIVITYHOTPOTCARDSELECTPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A0D0D50)
-#define MOLEMOLE_UIACTIVITYHOTPOTCARDSELECTPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0D0D90)
-#define MOLEMOLE_UIACTIVITYHOTPOTCARDSELECTPOPWINDOWCONTROLLER___C__GACHAANDSHOW_B__25_0_OFFSET UNITYSDK_OFFSET(0x1A0D0DB0)
-#define MOLEMOLE_UIACTIVITYHOTPOTCARDSELECTPOPWINDOWCONTROLLER___C__GACHAANDSHOW_B__25_2_OFFSET UNITYSDK_OFFSET(0x1A0D0DA0)
+#define MOLEMOLE_UIACTIVITYHOTPOTCARDSELECTPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C51FE10)
+#define MOLEMOLE_UIACTIVITYHOTPOTCARDSELECTPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1C51FE50)
+#define MOLEMOLE_UIACTIVITYHOTPOTCARDSELECTPOPWINDOWCONTROLLER___C__GACHAANDSHOW_B__25_0_OFFSET UNITYSDK_OFFSET(0x1C51FE70)
+#define MOLEMOLE_UIACTIVITYHOTPOTCARDSELECTPOPWINDOWCONTROLLER___C__GACHAANDSHOW_B__25_2_OFFSET UNITYSDK_OFFSET(0x1C51FE60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotPotCardSelectPopWindowController___c_TypeDefinitionIndex = 85991;
+	inline static constexpr unsigned int UIActivityHotPotCardSelectPopWindowController___c_TypeDefinitionIndex = 76993;
 
 	class UIActivityHotPotCardSelectPopWindowController___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Int32, ::System::UInt32>** StaticGet___9__25_0()
 		{
-			return (::System::Func_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityHotPotCardSelectPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x38BF0);
+			return (::System::Func_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityHotPotCardSelectPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x3BD10);
 		}
 		static ::System::Func_2<::System::Int32, ::System::UInt32>** StaticGet___9__25_2()
 		{
-			return (::System::Func_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityHotPotCardSelectPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x38BF8);
+			return (::System::Func_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityHotPotCardSelectPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x3BD18);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIActivityHotPotCardSelectPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x38C00);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIActivityHotPotCardSelectPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x3BD20);
 		}
 
 		static ::System::Void _cctor()

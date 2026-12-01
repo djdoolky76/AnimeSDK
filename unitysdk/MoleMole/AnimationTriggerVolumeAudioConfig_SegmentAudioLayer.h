@@ -6,12 +6,12 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_SEGMENTAUDIOLAYER_GBILIJJOAMO_OFFSET UNITYSDK_OFFSET(0x131B6370)
-#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_SEGMENTAUDIOLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x131B6560)
+#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_SEGMENTAUDIOLAYER_LPLFOPGDJJN_OFFSET UNITYSDK_OFFSET(0x144F4330)
+#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_SEGMENTAUDIOLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x144F4520)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AnimationTriggerVolumeAudioConfig_SegmentAudioLayer_TypeDefinitionIndex = 84657;
+	inline static constexpr unsigned int AnimationTriggerVolumeAudioConfig_SegmentAudioLayer_TypeDefinitionIndex = 74004;
 
 	class AnimationTriggerVolumeAudioConfig_SegmentAudioLayer : public ::System::Object
 	{
@@ -32,9 +32,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_SEGMENTAUDIOLAYER__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean GBILIJJOAMO()
+		::System::Boolean LPLFOPGDJJN()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_SEGMENTAUDIOLAYER_GBILIJJOAMO_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_SEGMENTAUDIOLAYER_LPLFOPGDJJN_OFFSET))(this);
 		}
 	};
 }

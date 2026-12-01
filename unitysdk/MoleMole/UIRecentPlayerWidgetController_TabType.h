@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRecentPlayerWidgetController_TabType_TypeDefinitionIndex = 91791;
+	inline static constexpr unsigned int UIRecentPlayerWidgetController_TabType_TypeDefinitionIndex = 49579;
 
 	enum class UIRecentPlayerWidgetController_TabType : ::System::Byte
 	{

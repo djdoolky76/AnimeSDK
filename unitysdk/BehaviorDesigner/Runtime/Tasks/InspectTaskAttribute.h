@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_INSPECTTASKATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDE2C60)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_INSPECTTASKATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x21543980)
 
 namespace BehaviorDesigner::Runtime::Tasks
 {
-	inline static constexpr unsigned int InspectTaskAttribute_TypeDefinitionIndex = 33503;
+	inline static constexpr unsigned int InspectTaskAttribute_TypeDefinitionIndex = 34411;
 
 	class InspectTaskAttribute : public ::System::Attribute
 	{

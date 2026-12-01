@@ -4,19 +4,19 @@
 #include "unitysdk/UnityEngine/Rendering/Universal/VisualEnvironmentE_Quality.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTSHAFTCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D457070)
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTSHAFTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D457040)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTSHAFTCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E46E4C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTSHAFTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E46E490)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LightShaftConfig_TypeDefinitionIndex = 27077;
+	inline static constexpr unsigned int LightShaftConfig_TypeDefinitionIndex = 27108;
 
 	class LightShaftConfig : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Rendering::Universal::LightShaftConfig** StaticGet_DefaultLightShaftConfig()
 		{
-			return (::UnityEngine::Rendering::Universal::LightShaftConfig**)Il2CppClass::FromTypeDefinitionIndex(LightShaftConfig_TypeDefinitionIndex)->GetStaticField(0x24A60);
+			return (::UnityEngine::Rendering::Universal::LightShaftConfig**)Il2CppClass::FromTypeDefinitionIndex(LightShaftConfig_TypeDefinitionIndex)->GetStaticField(0x25E40);
 		}
 		::System::Boolean lightShaft; // 0x10
 		::System::Byte _padding0[0x3];

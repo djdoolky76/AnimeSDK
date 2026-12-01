@@ -7,42 +7,42 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define EASYPBD_EASYPBDSCHEDULER_COMPAREBYHIERARCHYDEPTH_OFFSET UNITYSDK_OFFSET(0x1D26EA60)
-#define EASYPBD_EASYPBDSCHEDULER_CREATERUNTIMEINSTANCE_OFFSET UNITYSDK_OFFSET(0x1D26D710)
-#define EASYPBD_EASYPBDSCHEDULER_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x1D26DE70)
-#define EASYPBD_EASYPBDSCHEDULER_GETHIERARCHYDEPTH_OFFSET UNITYSDK_OFFSET(0x1D26EB80)
-#define EASYPBD_EASYPBDSCHEDULER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1D26E6D0)
-#define EASYPBD_EASYPBDSCHEDULER_MARKORDERDIRTY_OFFSET UNITYSDK_OFFSET(0x1D26DDF0)
-#define EASYPBD_EASYPBDSCHEDULER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1D26E970)
-#define EASYPBD_EASYPBDSCHEDULER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1D26D980)
-#define EASYPBD_EASYPBDSCHEDULER_RESETSTATICSTATE_OFFSET UNITYSDK_OFFSET(0x1D26D5C0)
-#define EASYPBD_EASYPBDSCHEDULER_SORTIFNEEDED_OFFSET UNITYSDK_OFFSET(0x1D26E130)
-#define EASYPBD_EASYPBDSCHEDULER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x1D26DBD0)
-#define EASYPBD_EASYPBDSCHEDULER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D26EE40)
-#define EASYPBD_EASYPBDSCHEDULER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D26EDF0)
+#define EASYPBD_EASYPBDSCHEDULER_COMPAREBYHIERARCHYDEPTH_OFFSET UNITYSDK_OFFSET(0x1E731CC0)
+#define EASYPBD_EASYPBDSCHEDULER_CREATERUNTIMEINSTANCE_OFFSET UNITYSDK_OFFSET(0x1E730970)
+#define EASYPBD_EASYPBDSCHEDULER_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x1E7310D0)
+#define EASYPBD_EASYPBDSCHEDULER_GETHIERARCHYDEPTH_OFFSET UNITYSDK_OFFSET(0x1E731DE0)
+#define EASYPBD_EASYPBDSCHEDULER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1E731930)
+#define EASYPBD_EASYPBDSCHEDULER_MARKORDERDIRTY_OFFSET UNITYSDK_OFFSET(0x1E731050)
+#define EASYPBD_EASYPBDSCHEDULER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1E731BD0)
+#define EASYPBD_EASYPBDSCHEDULER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1E730BE0)
+#define EASYPBD_EASYPBDSCHEDULER_RESETSTATICSTATE_OFFSET UNITYSDK_OFFSET(0x1E730820)
+#define EASYPBD_EASYPBDSCHEDULER_SORTIFNEEDED_OFFSET UNITYSDK_OFFSET(0x1E731390)
+#define EASYPBD_EASYPBDSCHEDULER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x1E730E30)
+#define EASYPBD_EASYPBDSCHEDULER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E7320A0)
+#define EASYPBD_EASYPBDSCHEDULER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E732050)
 
 namespace EasyPBD
 {
-	inline static constexpr unsigned int EasyPBDScheduler_TypeDefinitionIndex = 26197;
+	inline static constexpr unsigned int EasyPBDScheduler_TypeDefinitionIndex = 27145;
 
 	class EasyPBDScheduler : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Collections::Generic::HashSet_1<::EasyPBD::EasyPBDRope*>** StaticGet_ActiveRopeSet()
-		{
-			return (::System::Collections::Generic::HashSet_1<::EasyPBD::EasyPBDRope*>**)Il2CppClass::FromTypeDefinitionIndex(EasyPBDScheduler_TypeDefinitionIndex)->GetStaticField(0x23B90);
-		}
 		static ::System::Collections::Generic::List_1<::EasyPBD::EasyPBDRope*>** StaticGet_ActiveRopes()
 		{
-			return (::System::Collections::Generic::List_1<::EasyPBD::EasyPBDRope*>**)Il2CppClass::FromTypeDefinitionIndex(EasyPBDScheduler_TypeDefinitionIndex)->GetStaticField(0x23B98);
+			return (::System::Collections::Generic::List_1<::EasyPBD::EasyPBDRope*>**)Il2CppClass::FromTypeDefinitionIndex(EasyPBDScheduler_TypeDefinitionIndex)->GetStaticField(0x24EF0);
+		}
+		static ::System::Collections::Generic::HashSet_1<::EasyPBD::EasyPBDRope*>** StaticGet_ActiveRopeSet()
+		{
+			return (::System::Collections::Generic::HashSet_1<::EasyPBD::EasyPBDRope*>**)Il2CppClass::FromTypeDefinitionIndex(EasyPBDScheduler_TypeDefinitionIndex)->GetStaticField(0x24EF8);
 		}
 		static ::EasyPBD::EasyPBDScheduler** StaticGet_runtimeInstance()
 		{
-			return (::EasyPBD::EasyPBDScheduler**)Il2CppClass::FromTypeDefinitionIndex(EasyPBDScheduler_TypeDefinitionIndex)->GetStaticField(0x23BA0);
+			return (::EasyPBD::EasyPBDScheduler**)Il2CppClass::FromTypeDefinitionIndex(EasyPBDScheduler_TypeDefinitionIndex)->GetStaticField(0x24F00);
 		}
 		static ::System::Boolean* StaticGet_orderDirty()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(EasyPBDScheduler_TypeDefinitionIndex)->GetStaticField(0x6090);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(EasyPBDScheduler_TypeDefinitionIndex)->GetStaticField(0x6640);
 		}
 
 		::System::Void _ctor()

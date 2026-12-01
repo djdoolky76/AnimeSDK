@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EntityAction_TypeDefinitionIndex = 35932;
+	inline static constexpr unsigned int EntityAction_TypeDefinitionIndex = 36869;
 
 	class EntityAction : public ::System::Object
 	{

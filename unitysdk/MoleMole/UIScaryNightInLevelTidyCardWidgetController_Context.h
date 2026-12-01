@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIScaryNightInLevelBaseCardWidgetController_Context.h"
 
-template <typename T> class JIOLFCAGOFH_1;
+template <typename T> class IPPLCLPPPNI_1;
 
-#define MOLEMOLE_UISCARYNIGHTINLEVELTIDYCARDWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18EEF450)
+#define MOLEMOLE_UISCARYNIGHTINLEVELTIDYCARDWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5F4740)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightInLevelTidyCardWidgetController_Context_TypeDefinitionIndex = 44083;
+	inline static constexpr unsigned int UIScaryNightInLevelTidyCardWidgetController_Context_TypeDefinitionIndex = 95062;
 
 	class UIScaryNightInLevelTidyCardWidgetController_Context : public ::MoleMole::UIScaryNightInLevelBaseCardWidgetController_Context
 	{
 	public:
-		::JIOLFCAGOFH_1<::System::Boolean>* IsSwapReady; // 0x38
-		::JIOLFCAGOFH_1<::System::Int32>* SelectedIndex; // 0x40
+		::IPPLCLPPPNI_1<::System::Boolean>* IsSwapReady; // 0x38
+		::IPPLCLPPPNI_1<::System::Int32>* SelectedIndex; // 0x40
 
 		::System::Void _ctor()
 		{

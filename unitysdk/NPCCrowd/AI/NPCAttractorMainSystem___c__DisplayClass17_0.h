@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MBIBMHAPIGM;
+class PCDEINLKJOE;
 namespace NPCCrowd::AI { class AttractorRuntime; }
 
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13181C50)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___C__DISPLAYCLASS17_0__LATEUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x13181C60)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0xFBED300)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___C__DISPLAYCLASS17_0__LATEUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0xFBED310)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int NPCAttractorMainSystem___c__DisplayClass17_0_TypeDefinitionIndex = 39871;
+	inline static constexpr unsigned int NPCAttractorMainSystem___c__DisplayClass17_0_TypeDefinitionIndex = 50627;
 
 	class NPCAttractorMainSystem___c__DisplayClass17_0 : public ::System::Object
 	{
@@ -22,9 +22,9 @@ namespace NPCCrowd::AI
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___C__DISPLAYCLASS17_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _LateUpdate_b__0(::MBIBMHAPIGM* rsp)
+		::System::Void _LateUpdate_b__0(::PCDEINLKJOE* rsp)
 		{
-			return ((::System::Void(*)(::PVOID, ::MBIBMHAPIGM*))((::PBYTE)hIl2Cpp + NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___C__DISPLAYCLASS17_0__LATEUPDATE_B__0_OFFSET))(this, rsp);
+			return ((::System::Void(*)(::PVOID, ::PCDEINLKJOE*))((::PBYTE)hIl2Cpp + NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___C__DISPLAYCLASS17_0__LATEUPDATE_B__0_OFFSET))(this, rsp);
 		}
 	};
 }

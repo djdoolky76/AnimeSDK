@@ -5,10 +5,10 @@
 class CustomSkin_ConsentBannerManager;
 namespace System { class String; }
 
-#define CUSTOMSKIN_CONSENTBANNERMANAGER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12056A10)
-#define CUSTOMSKIN_CONSENTBANNERMANAGER___C__DISPLAYCLASS16_0__GENCHECKBUTTONCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x12056A20)
+#define CUSTOMSKIN_CONSENTBANNERMANAGER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x191E49A0)
+#define CUSTOMSKIN_CONSENTBANNERMANAGER___C__DISPLAYCLASS16_0__GENCHECKBUTTONCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x191E49B0)
 
-inline static constexpr unsigned int CustomSkin_ConsentBannerManager___c__DisplayClass16_0_TypeDefinitionIndex = 39448;
+inline static constexpr unsigned int CustomSkin_ConsentBannerManager___c__DisplayClass16_0_TypeDefinitionIndex = 54824;
 
 class CustomSkin_ConsentBannerManager___c__DisplayClass16_0 : public ::System::Object
 {

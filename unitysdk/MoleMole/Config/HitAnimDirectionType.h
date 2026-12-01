@@ -3,13 +3,13 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HitAnimDirectionType_TypeDefinitionIndex = 84769;
+	inline static constexpr unsigned int HitAnimDirectionType_TypeDefinitionIndex = 90369;
 
 	enum class HitAnimDirectionType : ::System::Int32
 	{
-		HitRight = 3,
 		HitLeft = 2,
-		HitUp = 0,
+		HitRight = 3,
 		HitDown = 1,
+		HitUp = 0,
 	};
 }

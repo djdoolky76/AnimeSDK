@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/CKOFDPGKIGC.h"
+#include "unitysdk/FIGCFKJLDCI_CKCLOJDJCDG.h"
 #include "unitysdk/MoleMole/Config/EntityType.h"
-#include "unitysdk/ONNJLBKOEDN_IINOJMFDFJA.h"
-#include "unitysdk/PPANJPHEHLI.h"
 #include "unitysdk/System/Object.h"
 
-class NLNIIPDCABP;
+class DKDEPLEBEDP;
 namespace MoleMole::Battle { class Entity; }
 namespace MoleMole::Config { class AnimatorEventEntry; }
 namespace System { class String; }
@@ -13,22 +13,22 @@ namespace System { class Type; }
 namespace System { template <typename T1, typename T2> class Tuple_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_BGLCJIKKFCM_OFFSET UNITYSDK_OFFSET(0x163F78E0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_DEJLEHAMMKD_OFFSET UNITYSDK_OFFSET(0x163F88D0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_DGNAAPGKIPL_OFFSET UNITYSDK_OFFSET(0x163F77B0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_FMHAMBGPKBD_OFFSET UNITYSDK_OFFSET(0x163F7710)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_GET_NEEDHANDLEBEFOREPHYSICS_OFFSET UNITYSDK_OFFSET(0x163F73F0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_GET_NEEDPRELOAD_OFFSET UNITYSDK_OFFSET(0x163F7440)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_JCLCEKJGEPN_OFFSET UNITYSDK_OFFSET(0x163F7FC0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_LBOMMOLFGFA_OFFSET UNITYSDK_OFFSET(0x163F7750)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_LEMPLMPEPNG_OFFSET UNITYSDK_OFFSET(0x163F7680)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_MMHLJALHFEF_OFFSET UNITYSDK_OFFSET(0x163F75F0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT_PLIBJBGBEAB_OFFSET UNITYSDK_OFFSET(0x163F75A0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x163F7490)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_AHJJAPOHEIO_OFFSET UNITYSDK_OFFSET(0x175D8920)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_CBBFDKBAMOC_OFFSET UNITYSDK_OFFSET(0x175D93F0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_CIKFGFPFMIH_OFFSET UNITYSDK_OFFSET(0x175D8AE0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0x175D9CC0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_FHPACGFEMJL_OFFSET UNITYSDK_OFFSET(0x175D9AD0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_GET_NEEDHANDLEBEFOREPHYSICS_OFFSET UNITYSDK_OFFSET(0x175D8720)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_GET_NEEDPRELOAD_OFFSET UNITYSDK_OFFSET(0x175D8770)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_ICDGJCMHNJB_OFFSET UNITYSDK_OFFSET(0x175D8A40)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_IDFJLINDGAE_OFFSET UNITYSDK_OFFSET(0x175D89B0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_IKOHHIIDIGK_OFFSET UNITYSDK_OFFSET(0x175D88D0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT_PJDABMOEEBC_OFFSET UNITYSDK_OFFSET(0x175D8A80)
+#define MOLEMOLE_CONFIG_ANIMATOREVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x175D87C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEvent_TypeDefinitionIndex = 65236;
+	inline static constexpr unsigned int AnimatorEvent_TypeDefinitionIndex = 77601;
 
 	class AnimatorEvent : public ::System::Object
 	{
@@ -45,7 +45,7 @@ namespace MoleMole::Config
 		::System::Boolean forceTriggerOnTransitionIn; // 0x3D
 		::System::Boolean forceTriggerOnTransitionOut; // 0x3E
 		::System::Byte _padding1[0x1];
-		::PPANJPHEHLI _callbackFlags; // 0x40
+		::CKOFDPGKIGC _callbackFlags; // 0x40
 		::System::Byte _padding2[0x4];
 		::System::Type* typeCache; // 0x48
 
@@ -64,49 +64,49 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_GET_NEEDPRELOAD_OFFSET))(this);
 		}
 
-		::System::Void PLIBJBGBEAB(::MoleMole::Battle::Entity* KECKGDFIALJ, ::NLNIIPDCABP* FNFNDIBMPDE)
+		::System::Void IKOHHIIDIGK(::MoleMole::Battle::Entity* GKLLGGAELNG, ::DKDEPLEBEDP* MJBGFEIAHBP)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::NLNIIPDCABP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_PLIBJBGBEAB_OFFSET))(this, KECKGDFIALJ, FNFNDIBMPDE);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::DKDEPLEBEDP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_IKOHHIIDIGK_OFFSET))(this, GKLLGGAELNG, MJBGFEIAHBP);
 		}
 
-		::System::Void MMHLJALHFEF(::MoleMole::Battle::Entity* KECKGDFIALJ, ::NLNIIPDCABP* FNFNDIBMPDE, ::System::Single KDEHMPGOCEP, ::System::Single PADJNMGMGHO, ::System::Single KGIGMHCDOCF, ::ONNJLBKOEDN_IINOJMFDFJA FCHEPGPLFJG)
+		::System::Void AHJJAPOHEIO(::MoleMole::Battle::Entity* GKLLGGAELNG, ::DKDEPLEBEDP* MJBGFEIAHBP, ::System::Single KNIJMGMHKNA, ::System::Single GPMPDIGCOMM, ::System::Single HLKABICNFAG, ::FIGCFKJLDCI_CKCLOJDJCDG DALFKDMLAKO)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::NLNIIPDCABP*, ::System::Single, ::System::Single, ::System::Single, ::ONNJLBKOEDN_IINOJMFDFJA))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_MMHLJALHFEF_OFFSET))(this, KECKGDFIALJ, FNFNDIBMPDE, KDEHMPGOCEP, PADJNMGMGHO, KGIGMHCDOCF, FCHEPGPLFJG);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::DKDEPLEBEDP*, ::System::Single, ::System::Single, ::System::Single, ::FIGCFKJLDCI_CKCLOJDJCDG))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_AHJJAPOHEIO_OFFSET))(this, GKLLGGAELNG, MJBGFEIAHBP, KNIJMGMHKNA, GPMPDIGCOMM, HLKABICNFAG, DALFKDMLAKO);
 		}
 
-		::System::Void LEMPLMPEPNG(::MoleMole::Battle::Entity* KECKGDFIALJ, ::NLNIIPDCABP* FNFNDIBMPDE, ::System::Single KDEHMPGOCEP, ::System::Single PADJNMGMGHO, ::System::Single KGIGMHCDOCF, ::ONNJLBKOEDN_IINOJMFDFJA FCHEPGPLFJG)
+		::System::Void IDFJLINDGAE(::MoleMole::Battle::Entity* GKLLGGAELNG, ::DKDEPLEBEDP* MJBGFEIAHBP, ::System::Single KNIJMGMHKNA, ::System::Single GPMPDIGCOMM, ::System::Single HLKABICNFAG, ::FIGCFKJLDCI_CKCLOJDJCDG DALFKDMLAKO)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::NLNIIPDCABP*, ::System::Single, ::System::Single, ::System::Single, ::ONNJLBKOEDN_IINOJMFDFJA))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_LEMPLMPEPNG_OFFSET))(this, KECKGDFIALJ, FNFNDIBMPDE, KDEHMPGOCEP, PADJNMGMGHO, KGIGMHCDOCF, FCHEPGPLFJG);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::DKDEPLEBEDP*, ::System::Single, ::System::Single, ::System::Single, ::FIGCFKJLDCI_CKCLOJDJCDG))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_IDFJLINDGAE_OFFSET))(this, GKLLGGAELNG, MJBGFEIAHBP, KNIJMGMHKNA, GPMPDIGCOMM, HLKABICNFAG, DALFKDMLAKO);
 		}
 
-		::MoleMole::Config::AnimatorEventEntry* FMHAMBGPKBD()
+		::MoleMole::Config::AnimatorEventEntry* ICDGJCMHNJB()
 		{
-			return ((::MoleMole::Config::AnimatorEventEntry*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_FMHAMBGPKBD_OFFSET))(this);
+			return ((::MoleMole::Config::AnimatorEventEntry*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_ICDGJCMHNJB_OFFSET))(this);
 		}
 
-		::System::Void LBOMMOLFGFA(::MoleMole::Config::AnimatorEventEntry* AAIJGGIEOGK, ::System::String* EHPDFPIHAGC, ::System::String* IDKCFBPCECO)
+		::System::Void PJDABMOEEBC(::MoleMole::Config::AnimatorEventEntry* HFEKEOAHPJP, ::System::String* EKNAMHLIHAO, ::System::String* OOGACAPHOGJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEntry*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_LBOMMOLFGFA_OFFSET))(this, AAIJGGIEOGK, EHPDFPIHAGC, IDKCFBPCECO);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEntry*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_PJDABMOEEBC_OFFSET))(this, HFEKEOAHPJP, EKNAMHLIHAO, OOGACAPHOGJ);
 		}
 
-		::MoleMole::Config::AnimatorEvent* DGNAAPGKIPL()
+		::System::Boolean CIKFGFPFMIH(::DKDEPLEBEDP* MJBGFEIAHBP)
 		{
-			return ((::MoleMole::Config::AnimatorEvent*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_DGNAAPGKIPL_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::DKDEPLEBEDP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_CIKFGFPFMIH_OFFSET))(this, MJBGFEIAHBP);
 		}
 
-		::System::Void BGLCJIKKFCM(::MoleMole::Config::AnimatorEventEntry* OONKKJDJGLC)
+		::System::Void CBBFDKBAMOC(::MoleMole::Config::AnimatorEventEntry* HNMBJGBPPFA)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_BGLCJIKKFCM_OFFSET))(this, OONKKJDJGLC);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_CBBFDKBAMOC_OFFSET))(this, HNMBJGBPPFA);
 		}
 
-		::System::Boolean JCLCEKJGEPN(::NLNIIPDCABP* FNFNDIBMPDE)
+		::System::Void FHPACGFEMJL(::MoleMole::Config::AnimatorEventEntry* HNMBJGBPPFA)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::NLNIIPDCABP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_JCLCEKJGEPN_OFFSET))(this, FNFNDIBMPDE);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_FHPACGFEMJL_OFFSET))(this, HNMBJGBPPFA);
 		}
 
-		::System::Void DEJLEHAMMKD(::MoleMole::Config::AnimatorEventEntry* OONKKJDJGLC)
+		::MoleMole::Config::AnimatorEvent* DFKGBHLNJNB()
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::AnimatorEventEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_DEJLEHAMMKD_OFFSET))(this, OONKKJDJGLC);
+			return ((::MoleMole::Config::AnimatorEvent*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATOREVENT_DFKGBHLNJNB_OFFSET))(this);
 		}
 	};
 }

@@ -9,22 +9,21 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_NATIVEMEMORYBUILDER_BUILD_OFFSET UNITYSDK_OFFSET(0x1FDE1B10)
-#define FOUNDATION_NATIVEMEMORYBUILDER_REQUESTBLOB_OFFSET UNITYSDK_OFFSET(0x1FDE1770)
-#define FOUNDATION_NATIVEMEMORYBUILDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDE1BE0)
+#define FOUNDATION_NATIVEMEMORYBUILDER_BUILD_OFFSET UNITYSDK_OFFSET(0x21542840)
+#define FOUNDATION_NATIVEMEMORYBUILDER_REQUESTBLOB_OFFSET UNITYSDK_OFFSET(0x215424A0)
+#define FOUNDATION_NATIVEMEMORYBUILDER__CTOR_OFFSET UNITYSDK_OFFSET(0x21542910)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NativeMemoryBuilder_TypeDefinitionIndex = 8948;
+	inline static constexpr unsigned int NativeMemoryBuilder_TypeDefinitionIndex = 8829;
 
 	class NativeMemoryBuilder : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* _taggedRequests; // 0x10
 		::System::Collections::Generic::List_1<::Foundation::NativeMemoryRequest>* _requests; // 0x18
-		::System::Int32 _alignment; // 0x20
-		::System::Byte _padding0[0x4];
-		::System::UInt64 _allocatorId; // 0x28
+		::System::UInt64 _allocatorId; // 0x20
+		::System::Int32 _alignment; // 0x28
 
 		::System::Void _ctor()
 		{

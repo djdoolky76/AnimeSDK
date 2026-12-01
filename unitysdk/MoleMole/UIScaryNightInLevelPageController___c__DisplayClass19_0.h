@@ -5,12 +5,12 @@
 namespace MoleMole { class UIScaryNightInLevelPageController; }
 namespace MoleMole { class UIScaryNightPropertyRewardTipWidgetController; }
 
-#define MOLEMOLE_UISCARYNIGHTINLEVELPAGECONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x167C34A0)
-#define MOLEMOLE_UISCARYNIGHTINLEVELPAGECONTROLLER___C__DISPLAYCLASS19_0__SHOWONEPROPERTYTIP_B__0_OFFSET UNITYSDK_OFFSET(0x167C34B0)
+#define MOLEMOLE_UISCARYNIGHTINLEVELPAGECONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A202BF0)
+#define MOLEMOLE_UISCARYNIGHTINLEVELPAGECONTROLLER___C__DISPLAYCLASS19_0__SHOWONEPROPERTYTIP_B__0_OFFSET UNITYSDK_OFFSET(0x1A202C00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightInLevelPageController___c__DisplayClass19_0_TypeDefinitionIndex = 75435;
+	inline static constexpr unsigned int UIScaryNightInLevelPageController___c__DisplayClass19_0_TypeDefinitionIndex = 91326;
 
 	class UIScaryNightInLevelPageController___c__DisplayClass19_0 : public ::System::Object
 	{

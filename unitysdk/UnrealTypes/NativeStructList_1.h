@@ -5,7 +5,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int NativeStructList_1_TypeDefinitionIndex = 27713;
+	inline static constexpr unsigned int NativeStructList_1_TypeDefinitionIndex = 28606;
 
 	template <typename T>
 	struct alignas(8) NativeStructList_1

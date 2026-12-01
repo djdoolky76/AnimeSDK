@@ -5,9 +5,9 @@
 
 class MonoUITableScrollV2_ConfigItemAnim;
 
-#define MONOUITABLESCROLLV2_CONFIGITEMANIM_ONSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x13EC2EB0)
+#define MONOUITABLESCROLLV2_CONFIGITEMANIM_ONSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x14E81950)
 
-inline static constexpr unsigned int MonoUITableScrollV2_ConfigItemAnim_OnShow_TypeDefinitionIndex = 40112;
+inline static constexpr unsigned int MonoUITableScrollV2_ConfigItemAnim_OnShow_TypeDefinitionIndex = 41727;
 
 class MonoUITableScrollV2_ConfigItemAnim_OnShow : public ::System::Object
 {

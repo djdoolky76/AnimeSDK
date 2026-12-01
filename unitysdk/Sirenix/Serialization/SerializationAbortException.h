@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define SIRENIX_SERIALIZATION_SERIALIZATIONABORTEXCEPTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FF200C0)
-#define SIRENIX_SERIALIZATION_SERIALIZATIONABORTEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF20040)
+#define SIRENIX_SERIALIZATION_SERIALIZATIONABORTEXCEPTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x21690930)
+#define SIRENIX_SERIALIZATION_SERIALIZATIONABORTEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x216908B0)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int SerializationAbortException_TypeDefinitionIndex = 7540;
+	inline static constexpr unsigned int SerializationAbortException_TypeDefinitionIndex = 7545;
 
 	class SerializationAbortException : public ::System::Exception
 	{

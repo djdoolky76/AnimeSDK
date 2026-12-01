@@ -6,11 +6,11 @@
 namespace System { class Exception; }
 namespace System { class Object; }
 
-#define FOUNDATION_ASSETLOADTASK_ASSETLOADCAPTUREDRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x4971C0)
+#define FOUNDATION_ASSETLOADTASK_ASSETLOADCAPTUREDRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x6C1F70)
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadCapturedResult_TypeDefinitionIndex = 8246;
+	inline static constexpr unsigned int AssetLoadCapturedResult_TypeDefinitionIndex = 8661;
 
 	struct alignas(8) AssetLoadCapturedResult
 	{

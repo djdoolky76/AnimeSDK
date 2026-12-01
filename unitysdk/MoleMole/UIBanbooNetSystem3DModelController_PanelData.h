@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class MFBKLAENAEC;
+class JFGNGOFFKLB;
 
-#define MOLEMOLE_UIBANBOONETSYSTEM3DMODELCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18D20A10)
+#define MOLEMOLE_UIBANBOONETSYSTEM3DMODELCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19C71B70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBanbooNetSystem3DModelController_PanelData_TypeDefinitionIndex = 87100;
+	inline static constexpr unsigned int UIBanbooNetSystem3DModelController_PanelData_TypeDefinitionIndex = 65266;
 
 	class UIBanbooNetSystem3DModelController_PanelData : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::MFBKLAENAEC* StartTimelineTask; // 0x28
+		::JFGNGOFFKLB* StartTimelineTask; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int PackingRules_TypeDefinitionIndex = 17863;
+	inline static constexpr unsigned int PackingRules_TypeDefinitionIndex = 18294;
 
 	enum class PackingRules : ::System::Int32
 	{

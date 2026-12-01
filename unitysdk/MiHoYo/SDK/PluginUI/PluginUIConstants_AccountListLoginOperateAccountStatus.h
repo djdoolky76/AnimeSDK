@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_AccountListLoginOperateAccountStatus_TypeDefinitionIndex = 20519;
+	inline static constexpr unsigned int PluginUIConstants_AccountListLoginOperateAccountStatus_TypeDefinitionIndex = 21121;
 
 	class PluginUIConstants_AccountListLoginOperateAccountStatus : public ::System::Object
 	{

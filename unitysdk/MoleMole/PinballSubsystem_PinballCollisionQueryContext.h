@@ -4,16 +4,16 @@
 #include "unitysdk/UnityEngine/Bounds.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class MGBBDIIJPFJ;
+class HCGPJGBFIAC;
 namespace MoleMole { class PinballSubsystem_CollisionCandidateGroup; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem_PinballCollisionQueryContext_TypeDefinitionIndex = 56743;
+	inline static constexpr unsigned int PinballSubsystem_PinballCollisionQueryContext_TypeDefinitionIndex = 69710;
 
 	struct alignas(8) PinballSubsystem_PinballCollisionQueryContext
 	{
-		::MGBBDIIJPFJ* Mover; // 0x10
+		::HCGPJGBFIAC* Mover; // 0x10
 		::UnityEngine::Vector3 StartCenter; // 0x18
 		::UnityEngine::Vector3 MoverVelocity; // 0x24
 		::System::Single SweepTime; // 0x30

@@ -1,40 +1,40 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/MonoEffectSubpartClampMoving_ABJPOOLEPBP.h"
+#include "unitysdk/MoleMole/MonoEffectSubpartClampMoving_GPOHDBFHJPH.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_AJEEBNCNHMN_OFFSET UNITYSDK_OFFSET(0x162E0D10)
-#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_DLIDBNKMKCO_OFFSET UNITYSDK_OFFSET(0x162E0160)
-#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_JMPNKFCKKFG_OFFSET UNITYSDK_OFFSET(0x162E0D70)
-#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x162E02F0)
-#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_LOFMNKAMILC_OFFSET UNITYSDK_OFFSET(0x162DFE90)
-#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x162E00A0)
-#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_ONENABLE_OFFSET UNITYSDK_OFFSET(0x162DFDD0)
-#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING__CTOR_OFFSET UNITYSDK_OFFSET(0x162E0C90)
+#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_EJNOCDLGEII_OFFSET UNITYSDK_OFFSET(0x1955B090)
+#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_HIEEEIFAPIL_OFFSET UNITYSDK_OFFSET(0x1955B030)
+#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1955A610)
+#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_MOMPAGGCGNO_OFFSET UNITYSDK_OFFSET(0x1955A480)
+#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_OGBIOAILLCO_OFFSET UNITYSDK_OFFSET(0x1955A1B0)
+#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1955A3C0)
+#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1955A0F0)
+#define MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING__CTOR_OFFSET UNITYSDK_OFFSET(0x1955AFB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectSubpartClampMoving_TypeDefinitionIndex = 92871;
+	inline static constexpr unsigned int MonoEffectSubpartClampMoving_TypeDefinitionIndex = 96680;
 
 	class MonoEffectSubpartClampMoving : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::MoleMole::MonoEffectSubpartClampMoving_ABJPOOLEPBP clampPositionMode; // 0x18
+		::MoleMole::MonoEffectSubpartClampMoving_GPOHDBFHJPH clampPositionMode; // 0x18
 		::System::Byte _padding0[0x4];
-		::UnityEngine::Transform* FIAOONHHHCG; // 0x20
+		::UnityEngine::Transform* ILMBIAFPJDA; // 0x20
 		::UnityEngine::Transform* clampChildMoveTransform; // 0x28
 		::System::Single clampRatio; // 0x30
 		::System::Byte _padding1[0x4];
 		::UnityEngine::AnimationCurve* distanceClampRatioCurve; // 0x38
 		::System::Single miniMoveDistance; // 0x40
-		::System::Boolean NMHCBGFBEKI; // 0x44
+		::System::Boolean GJBDLFJGOMH; // 0x44
 		::System::Byte _padding2[0x3];
-		::UnityEngine::Vector3 NPCNEFKDHBL; // 0x48
-		::UnityEngine::Vector3 JBJKAINFEIG; // 0x54
+		::UnityEngine::Vector3 ADMCDELBEKP; // 0x48
+		::UnityEngine::Vector3 IHAHNAMNBPJ; // 0x54
 
 		::System::Void _ctor()
 		{
@@ -56,24 +56,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_LATEUPDATE_OFFSET))(this);
 		}
 
-		::System::Void LOFMNKAMILC()
+		::System::Void OGBIOAILLCO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_LOFMNKAMILC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_OGBIOAILLCO_OFFSET))(this);
 		}
 
-		::System::Void AJEEBNCNHMN()
+		::System::Void HIEEEIFAPIL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_AJEEBNCNHMN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_HIEEEIFAPIL_OFFSET))(this);
 		}
 
-		::System::Void JMPNKFCKKFG()
+		::System::Void EJNOCDLGEII()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_JMPNKFCKKFG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_EJNOCDLGEII_OFFSET))(this);
 		}
 
-		::System::Void DLIDBNKMKCO()
+		::System::Void MOMPAGGCGNO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_DLIDBNKMKCO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSUBPARTCLAMPMOVING_MOMPAGGCGNO_OFFSET))(this);
 		}
 	};
 }

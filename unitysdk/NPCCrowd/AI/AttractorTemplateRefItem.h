@@ -3,11 +3,11 @@
 #include "unitysdk/NPCCrowd/AI/AttractorDefinition.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_AI_ATTRACTORTEMPLATEREFITEM_SETATTRACTORID_OFFSET UNITYSDK_OFFSET(0x680640)
+#define NPCCROWD_AI_ATTRACTORTEMPLATEREFITEM_SETATTRACTORID_OFFSET UNITYSDK_OFFSET(0x5C8030)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AttractorTemplateRefItem_TypeDefinitionIndex = 86105;
+	inline static constexpr unsigned int AttractorTemplateRefItem_TypeDefinitionIndex = 80010;
 
 	struct alignas(4) AttractorTemplateRefItem
 	{

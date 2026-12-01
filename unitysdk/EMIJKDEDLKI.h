@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AKGFCMDJLHH.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/IPPHJFLBCJF.h"
+#include "unitysdk/LJEDICLFACI.h"
+
+class JMJLIADCKNB;
+
+#define EMIJKDEDLKI_AKCKKKBLFLH_OFFSET UNITYSDK_OFFSET(0x14470DF0)
+#define EMIJKDEDLKI_ANYFEATUREAVAILABLE_OFFSET UNITYSDK_OFFSET(0x14470C90)
+#define EMIJKDEDLKI_DYNAMICWEIGHT_OFFSET UNITYSDK_OFFSET(0x14470CE0)
+#define EMIJKDEDLKI_ECSEXECUTE_OFFSET UNITYSDK_OFFSET(0x14470D30)
+#define EMIJKDEDLKI_GETENVIRONMENTFEATURE_OFFSET UNITYSDK_OFFSET(0x14470CD0)
+#define EMIJKDEDLKI_GET_FIXEDPRIORITY_OFFSET UNITYSDK_OFFSET(0x14470C80)
+#define EMIJKDEDLKI_OLGDFGIEJFH_OFFSET UNITYSDK_OFFSET(0x14470E50)
+#define EMIJKDEDLKI__CTOR_OFFSET UNITYSDK_OFFSET(0x14470DE0)
+
+inline static constexpr unsigned int EMIJKDEDLKI_TypeDefinitionIndex = 76771;
+
+class EMIJKDEDLKI : public ::System::Object
+{
+public:
+	::AKGFCMDJLHH DJPCBFLCEJN; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EMIJKDEDLKI__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 get_FixedPriority()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + EMIJKDEDLKI_GET_FIXEDPRIORITY_OFFSET))(this);
+	}
+
+	::System::Boolean AnyFeatureAvailable()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EMIJKDEDLKI_ANYFEATUREAVAILABLE_OFFSET))(this);
+	}
+
+	::AKGFCMDJLHH& GetEnvironmentFeature()
+	{
+		return ((::AKGFCMDJLHH&(*)(::PVOID))((::PBYTE)hIl2Cpp + EMIJKDEDLKI_GETENVIRONMENTFEATURE_OFFSET))(this);
+	}
+
+	::System::Int32 DynamicWeight(::IPPHJFLBCJF& JFOCNGJBBPF)
+	{
+		return ((::System::Int32(*)(::PVOID, ::IPPHJFLBCJF&))((::PBYTE)hIl2Cpp + EMIJKDEDLKI_DYNAMICWEIGHT_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Boolean EcsExecute(::LJEDICLFACI& JFOCNGJBBPF, ::JMJLIADCKNB*& CGIALCCFADI)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LJEDICLFACI&, ::JMJLIADCKNB*&))((::PBYTE)hIl2Cpp + EMIJKDEDLKI_ECSEXECUTE_OFFSET))(this, JFOCNGJBBPF, CGIALCCFADI);
+	}
+
+	::System::Boolean AKCKKKBLFLH(::LJEDICLFACI& JFOCNGJBBPF, ::JMJLIADCKNB*& CGIALCCFADI)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LJEDICLFACI&, ::JMJLIADCKNB*&))((::PBYTE)hIl2Cpp + EMIJKDEDLKI_AKCKKKBLFLH_OFFSET))(this, JFOCNGJBBPF, CGIALCCFADI);
+	}
+
+	::System::Int32 OLGDFGIEJFH(::IPPHJFLBCJF& JFOCNGJBBPF)
+	{
+		return ((::System::Int32(*)(::PVOID, ::IPPHJFLBCJF&))((::PBYTE)hIl2Cpp + EMIJKDEDLKI_OLGDFGIEJFH_OFFSET))(this, JFOCNGJBBPF);
+	}
+};

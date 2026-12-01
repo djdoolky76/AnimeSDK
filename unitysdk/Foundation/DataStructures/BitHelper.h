@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_DATASTRUCTURES_BITHELPER_ISMARKED_OFFSET UNITYSDK_OFFSET(0x1DB05A00)
-#define FOUNDATION_DATASTRUCTURES_BITHELPER_MARKBIT_OFFSET UNITYSDK_OFFSET(0x1DB05940)
-#define FOUNDATION_DATASTRUCTURES_BITHELPER_TOINTARRAYLENGTH_OFFSET UNITYSDK_OFFSET(0x1DB05AB0)
-#define FOUNDATION_DATASTRUCTURES_BITHELPER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1DB05930)
-#define FOUNDATION_DATASTRUCTURES_BITHELPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB05920)
+#define FOUNDATION_DATASTRUCTURES_BITHELPER_ISMARKED_OFFSET UNITYSDK_OFFSET(0x1F0AC3A0)
+#define FOUNDATION_DATASTRUCTURES_BITHELPER_MARKBIT_OFFSET UNITYSDK_OFFSET(0x1F0AC2E0)
+#define FOUNDATION_DATASTRUCTURES_BITHELPER_TOINTARRAYLENGTH_OFFSET UNITYSDK_OFFSET(0x1F0AC450)
+#define FOUNDATION_DATASTRUCTURES_BITHELPER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F0AC2D0)
+#define FOUNDATION_DATASTRUCTURES_BITHELPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0AC2C0)
 
 namespace Foundation::DataStructures
 {
-	inline static constexpr unsigned int BitHelper_TypeDefinitionIndex = 8046;
+	inline static constexpr unsigned int BitHelper_TypeDefinitionIndex = 8408;
 
 	class BitHelper : public ::System::Object
 	{
@@ -18,10 +18,10 @@ namespace Foundation::DataStructures
 		// static const ::System::Byte MarkedBitFlag = 0x1; // 0x0
 		// static const ::System::Byte IntSize = 0x20; // 0x0
 		::Il2CppArray<::System::Int32>* m_array; // 0x10
-		::PVOID m_arrayPtr; // 0x18
-		::System::Boolean useStackAlloc; // 0x20
+		::System::Int32 m_length; // 0x18
+		::System::Boolean useStackAlloc; // 0x1C
 		::System::Byte _padding0[0x3];
-		::System::Int32 m_length; // 0x24
+		::PVOID m_arrayPtr; // 0x20
 
 		::System::Void _ctor(::PVOID bitArrayPtr, ::System::Int32 length)
 		{

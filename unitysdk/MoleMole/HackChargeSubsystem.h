@@ -1,55 +1,66 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BMCBFPPHGIF.h"
-#include "unitysdk/LDLKJEBLIHH.h"
+#include "unitysdk/Unity/Profiling/ProfilerMarker.h"
+#include "unitysdk/DNGOAEFGDMI.h"
+#include "unitysdk/LPIJHJKDJOC.h"
 #include "unitysdk/MoleMole/EntityHandle.h"
 
-class IMKLCBAMEOK;
-class PGHGKNPCOFL;
+class EJBLCNDLALE;
+class IDKHFBILNBP;
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_HACKCHARGESUBSYSTEM_ENTERRANGECHARGEMODE_OFFSET UNITYSDK_OFFSET(0x1A8F9350)
-#define MOLEMOLE_HACKCHARGESUBSYSTEM_EXITRANGECHARGEMODE_OFFSET UNITYSDK_OFFSET(0x1A8F93B0)
-#define MOLEMOLE_HACKCHARGESUBSYSTEM_GETCHARGELINE_OFFSET UNITYSDK_OFFSET(0x1A8F8E10)
-#define MOLEMOLE_HACKCHARGESUBSYSTEM_GET_ISRANGECHARGEMODE_OFFSET UNITYSDK_OFFSET(0x1A8F9330)
-#define MOLEMOLE_HACKCHARGESUBSYSTEM_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1A8F8F90)
-#define MOLEMOLE_HACKCHARGESUBSYSTEM_REGISTERCHARGELINE_OFFSET UNITYSDK_OFFSET(0x1A8F8B10)
-#define MOLEMOLE_HACKCHARGESUBSYSTEM_REGISTERRANGECHARGEEFFECT_OFFSET UNITYSDK_OFFSET(0x1A8F9170)
-#define MOLEMOLE_HACKCHARGESUBSYSTEM_UNREGISTERCHARGELINE_OFFSET UNITYSDK_OFFSET(0x1A8F8C00)
-#define MOLEMOLE_HACKCHARGESUBSYSTEM_UNREGISTERRANGECHARGEEFFECT_OFFSET UNITYSDK_OFFSET(0x1A8F9260)
-#define MOLEMOLE_HACKCHARGESUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8F9410)
-#define MOLEMOLE_HACKCHARGESUBSYSTEM___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1A8F9510)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM_ENTERRANGECHARGEMODE_OFFSET UNITYSDK_OFFSET(0x18CCE450)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM_EXITRANGECHARGEMODE_OFFSET UNITYSDK_OFFSET(0x18CCE4B0)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM_GETCHARGELINE_OFFSET UNITYSDK_OFFSET(0x18CCDE70)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM_GET_ISRANGECHARGEMODE_OFFSET UNITYSDK_OFFSET(0x18CCE430)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x18CCDFF0)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM_REGISTERCHARGELINE_OFFSET UNITYSDK_OFFSET(0x18CCDB70)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM_REGISTERRANGECHARGEEFFECT_OFFSET UNITYSDK_OFFSET(0x18CCE270)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM_UNREGISTERCHARGELINE_OFFSET UNITYSDK_OFFSET(0x18CCDC60)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM_UNREGISTERRANGECHARGEEFFECT_OFFSET UNITYSDK_OFFSET(0x18CCE360)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x18CCE610)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x18CCE510)
+#define MOLEMOLE_HACKCHARGESUBSYSTEM___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x18CCE650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HackChargeSubsystem_TypeDefinitionIndex = 92642;
+	inline static constexpr unsigned int HackChargeSubsystem_TypeDefinitionIndex = 81801;
 
 	class HackChargeSubsystem
 	{
 	public:
-		::System::Collections::Generic::List_1<::PGHGKNPCOFL*>* RangeChargeEffects; // 0x10
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* _rangeChargeSources; // 0x18
-		::System::Collections::Generic::List_1<::IMKLCBAMEOK*>* Effects; // 0x20
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_s_OnUpdateDetailMarker0()
+		{
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(HackChargeSubsystem_TypeDefinitionIndex)->GetStaticField(0x15310);
+		}
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* _rangeChargeSources; // 0x10
+		::System::Collections::Generic::List_1<::IDKHFBILNBP*>* RangeChargeEffects; // 0x18
+		::System::Collections::Generic::List_1<::EJBLCNDLALE*>* Effects; // 0x20
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM__CTOR_OFFSET))(this);
 		}
 
-		::BMCBFPPHGIF RegisterChargeLine(::MoleMole::EntityHandle source, ::MoleMole::EntityHandle target)
+		static ::System::Void _cctor()
 		{
-			return ((::BMCBFPPHGIF(*)(::PVOID, ::MoleMole::EntityHandle, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_REGISTERCHARGELINE_OFFSET))(this, source, target);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM__CCTOR_OFFSET))();
 		}
 
-		::System::Void UnregisterChargeLine(::BMCBFPPHGIF handle)
+		::LPIJHJKDJOC RegisterChargeLine(::MoleMole::EntityHandle source, ::MoleMole::EntityHandle target)
 		{
-			return ((::System::Void(*)(::PVOID, ::BMCBFPPHGIF))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_UNREGISTERCHARGELINE_OFFSET))(this, handle);
+			return ((::LPIJHJKDJOC(*)(::PVOID, ::MoleMole::EntityHandle, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_REGISTERCHARGELINE_OFFSET))(this, source, target);
 		}
 
-		::IMKLCBAMEOK* GetChargeLine(::BMCBFPPHGIF handle)
+		::System::Void UnregisterChargeLine(::LPIJHJKDJOC handle)
 		{
-			return ((::IMKLCBAMEOK*(*)(::PVOID, ::BMCBFPPHGIF))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_GETCHARGELINE_OFFSET))(this, handle);
+			return ((::System::Void(*)(::PVOID, ::LPIJHJKDJOC))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_UNREGISTERCHARGELINE_OFFSET))(this, handle);
+		}
+
+		::EJBLCNDLALE* GetChargeLine(::LPIJHJKDJOC handle)
+		{
+			return ((::EJBLCNDLALE*(*)(::PVOID, ::LPIJHJKDJOC))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_GETCHARGELINE_OFFSET))(this, handle);
 		}
 
 		::System::Void OnUpdate()
@@ -57,14 +68,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_ONUPDATE_OFFSET))(this);
 		}
 
-		::LDLKJEBLIHH RegisterRangeChargeEffect(::MoleMole::EntityHandle source, ::MoleMole::EntityHandle target)
+		::DNGOAEFGDMI RegisterRangeChargeEffect(::MoleMole::EntityHandle source, ::MoleMole::EntityHandle target)
 		{
-			return ((::LDLKJEBLIHH(*)(::PVOID, ::MoleMole::EntityHandle, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_REGISTERRANGECHARGEEFFECT_OFFSET))(this, source, target);
+			return ((::DNGOAEFGDMI(*)(::PVOID, ::MoleMole::EntityHandle, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_REGISTERRANGECHARGEEFFECT_OFFSET))(this, source, target);
 		}
 
-		::System::Void UnregisterRangeChargeEffect(::LDLKJEBLIHH handle)
+		::System::Void UnregisterRangeChargeEffect(::DNGOAEFGDMI handle)
 		{
-			return ((::System::Void(*)(::PVOID, ::LDLKJEBLIHH))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_UNREGISTERRANGECHARGEEFFECT_OFFSET))(this, handle);
+			return ((::System::Void(*)(::PVOID, ::DNGOAEFGDMI))((::PBYTE)hIl2Cpp + MOLEMOLE_HACKCHARGESUBSYSTEM_UNREGISTERRANGECHARGEEFFECT_OFFSET))(this, handle);
 		}
 
 		::System::Boolean get_IsRangeChargeMode()

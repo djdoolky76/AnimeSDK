@@ -4,26 +4,26 @@
 
 namespace System { class String; }
 
-#define SYSTEM_DATA_DATACOMMONEVENTSOURCE_ENTERSCOPE_OFFSET UNITYSDK_OFFSET(0x1EDE1C30)
-#define SYSTEM_DATA_DATACOMMONEVENTSOURCE_EXITSCOPE_OFFSET UNITYSDK_OFFSET(0x1EDE1C80)
-#define SYSTEM_DATA_DATACOMMONEVENTSOURCE_TRACE_OFFSET UNITYSDK_OFFSET(0x1EDE1C20)
-#define SYSTEM_DATA_DATACOMMONEVENTSOURCE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EDE1CE0)
-#define SYSTEM_DATA_DATACOMMONEVENTSOURCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE1C90)
+#define SYSTEM_DATA_DATACOMMONEVENTSOURCE_ENTERSCOPE_OFFSET UNITYSDK_OFFSET(0x2050EF20)
+#define SYSTEM_DATA_DATACOMMONEVENTSOURCE_EXITSCOPE_OFFSET UNITYSDK_OFFSET(0x2050EF70)
+#define SYSTEM_DATA_DATACOMMONEVENTSOURCE_TRACE_OFFSET UNITYSDK_OFFSET(0x2050EF10)
+#define SYSTEM_DATA_DATACOMMONEVENTSOURCE__CCTOR_OFFSET UNITYSDK_OFFSET(0x2050EFD0)
+#define SYSTEM_DATA_DATACOMMONEVENTSOURCE__CTOR_OFFSET UNITYSDK_OFFSET(0x2050EF80)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int DataCommonEventSource_TypeDefinitionIndex = 37217;
+	inline static constexpr unsigned int DataCommonEventSource_TypeDefinitionIndex = 38135;
 
 	class DataCommonEventSource : public ::System::Diagnostics::Tracing::EventSource
 	{
 	public:
 		static ::System::Data::DataCommonEventSource** StaticGet_Log()
 		{
-			return (::System::Data::DataCommonEventSource**)Il2CppClass::FromTypeDefinitionIndex(DataCommonEventSource_TypeDefinitionIndex)->GetStaticField(0x2BD50);
+			return (::System::Data::DataCommonEventSource**)Il2CppClass::FromTypeDefinitionIndex(DataCommonEventSource_TypeDefinitionIndex)->GetStaticField(0x2D130);
 		}
 		static ::System::Int64* StaticGet_s_nextScopeId()
 		{
-			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(DataCommonEventSource_TypeDefinitionIndex)->GetStaticField(0x9520);
+			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(DataCommonEventSource_TypeDefinitionIndex)->GetStaticField(0x9BA0);
 		}
 
 		::System::Void _ctor()

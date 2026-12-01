@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ForceMode_TypeDefinitionIndex = 7786;
+	inline static constexpr unsigned int ForceMode_TypeDefinitionIndex = 7793;
 
 	enum class ForceMode : ::System::Int32
 	{

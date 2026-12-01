@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define FOUNDATION_SHOWMARKEDMEMBERSONLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4DE160)
+#define FOUNDATION_SHOWMARKEDMEMBERSONLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20B27E00)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ShowMarkedMembersOnlyAttribute_TypeDefinitionIndex = 8039;
+	inline static constexpr unsigned int ShowMarkedMembersOnlyAttribute_TypeDefinitionIndex = 8109;
 
 	class ShowMarkedMembersOnlyAttribute : public ::System::Attribute
 	{

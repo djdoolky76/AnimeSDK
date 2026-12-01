@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class OJLAOJKCHLF;
+class OGPHANFDLPM;
 
-#define MOLEMOLE_UIMONSTERCARDDECKWIDGETCONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14CA51B0)
-#define MOLEMOLE_UIMONSTERCARDDECKWIDGETCONTROLLER___C__DISPLAYCLASS19_0__ONADDSUITECLICK_B__0_OFFSET UNITYSDK_OFFSET(0x14CA51C0)
+#define MOLEMOLE_UIMONSTERCARDDECKWIDGETCONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x157FC690)
+#define MOLEMOLE_UIMONSTERCARDDECKWIDGETCONTROLLER___C__DISPLAYCLASS19_0__ONADDSUITECLICK_B__0_OFFSET UNITYSDK_OFFSET(0x157FC6A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMonsterCardDeckWidgetController___c__DisplayClass19_0_TypeDefinitionIndex = 78567;
+	inline static constexpr unsigned int UIMonsterCardDeckWidgetController___c__DisplayClass19_0_TypeDefinitionIndex = 89025;
 
 	class UIMonsterCardDeckWidgetController___c__DisplayClass19_0 : public ::System::Object
 	{
 	public:
-		::OJLAOJKCHLF* uiModel; // 0x10
+		::OGPHANFDLPM* uiModel; // 0x10
 
 		::System::Void _ctor()
 		{

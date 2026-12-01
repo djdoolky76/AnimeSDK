@@ -6,7 +6,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int ManagedBlockQueue_1___c_TypeDefinitionIndex = 18015;
+	inline static constexpr unsigned int ManagedBlockQueue_1___c_TypeDefinitionIndex = 18575;
 
 	template <typename T>
 	class ManagedBlockQueue_1___c : public ::System::Object

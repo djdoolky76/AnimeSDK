@@ -16,11 +16,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Gradient; }
 namespace UnityEngine { class Material; }
 
-#define MOLEMOLE_CONFIG_CONFIGSHOOTINGGROUND__CTOR_OFFSET UNITYSDK_OFFSET(0x164190D0)
+#define MOLEMOLE_CONFIG_CONFIGSHOOTINGGROUND__CTOR_OFFSET UNITYSDK_OFFSET(0x176000D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigShootingGround_TypeDefinitionIndex = 61965;
+	inline static constexpr unsigned int ConfigShootingGround_TypeDefinitionIndex = 83009;
 
 	class ConfigShootingGround : public ::System::Object
 	{

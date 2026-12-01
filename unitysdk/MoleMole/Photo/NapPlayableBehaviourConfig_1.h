@@ -4,7 +4,7 @@
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int NapPlayableBehaviourConfig_1_TypeDefinitionIndex = 48367;
+	inline static constexpr unsigned int NapPlayableBehaviourConfig_1_TypeDefinitionIndex = 45839;
 
 	template <typename T>
 	class NapPlayableBehaviourConfig_1 : public ::System::Object

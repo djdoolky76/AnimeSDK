@@ -6,12 +6,12 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_RANDOMMONSTERSELECTPARAM_RESET_OFFSET UNITYSDK_OFFSET(0x146A8F90)
-#define MOLEMOLE_RANDOMMONSTERSELECTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x146A9060)
+#define MOLEMOLE_RANDOMMONSTERSELECTPARAM_RESET_OFFSET UNITYSDK_OFFSET(0x1C4D6500)
+#define MOLEMOLE_RANDOMMONSTERSELECTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4D65D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RandomMonsterSelectParam_TypeDefinitionIndex = 80673;
+	inline static constexpr unsigned int RandomMonsterSelectParam_TypeDefinitionIndex = 66116;
 
 	class RandomMonsterSelectParam : public ::System::Object
 	{

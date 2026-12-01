@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_OverseaProtocolElements_TypeDefinitionIndex = 35893;
+	inline static constexpr unsigned int UIConstants_OverseaProtocolElements_TypeDefinitionIndex = 36808;
 
 	class UIConstants_OverseaProtocolElements : public ::System::Object
 	{

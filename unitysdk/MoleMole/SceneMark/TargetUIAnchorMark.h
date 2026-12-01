@@ -3,11 +3,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SCENEMARK_TARGETUIANCHORMARK__CTOR_OFFSET UNITYSDK_OFFSET(0x1249DA10)
+#define MOLEMOLE_SCENEMARK_TARGETUIANCHORMARK__CTOR_OFFSET UNITYSDK_OFFSET(0x14813A40)
 
 namespace MoleMole::SceneMark
 {
-	inline static constexpr unsigned int TargetUIAnchorMark_TypeDefinitionIndex = 47330;
+	inline static constexpr unsigned int TargetUIAnchorMark_TypeDefinitionIndex = 76612;
 
 	class TargetUIAnchorMark
 	{

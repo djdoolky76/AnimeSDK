@@ -6,11 +6,11 @@
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPCCROWD_AI_ALLATTRACTORSCONFIGASSETSO__CTOR_OFFSET UNITYSDK_OFFSET(0x106901B0)
+#define NPCCROWD_AI_ALLATTRACTORSCONFIGASSETSO__CTOR_OFFSET UNITYSDK_OFFSET(0x117EC6F0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AllAttractorsConfigAssetSO_TypeDefinitionIndex = 79494;
+	inline static constexpr unsigned int AllAttractorsConfigAssetSO_TypeDefinitionIndex = 54005;
 
 	class AllAttractorsConfigAssetSO : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

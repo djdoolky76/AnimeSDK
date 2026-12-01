@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTMOVETOSLOTTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x11F9B070)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTMOVETOSLOTTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x11F9B0B0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTMOVETOSLOTTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x11F9B0C0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTMOVETOSLOTTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x11F9B120)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTMOVETOSLOTTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x128E7BF0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTMOVETOSLOTTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x128E7C30)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTMOVETOSLOTTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x128E7C40)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_WAITINGSLOTMOVETOSLOTTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x128E7CA0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_WaitingSlotMoveToSlotTask___c_TypeDefinitionIndex = 62266;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_WaitingSlotMoveToSlotTask___c_TypeDefinitionIndex = 89431;
 
 	class RegistrationInfo_ScriptStruct_WaitingSlotMoveToSlotTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_WaitingSlotMoveToSlotTask___c_TypeDefinitionIndex)->GetStaticField(0x4B090);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_WaitingSlotMoveToSlotTask___c_TypeDefinitionIndex)->GetStaticField(0x4A080);
 		}
 
 		static ::System::Void _cctor()

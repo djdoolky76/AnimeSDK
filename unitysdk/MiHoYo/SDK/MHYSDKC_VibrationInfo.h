@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_VibrationInfo_TypeDefinitionIndex = 35201;
+	inline static constexpr unsigned int MHYSDKC_VibrationInfo_TypeDefinitionIndex = 36109;
 
 	class MHYSDKC_VibrationInfo : public ::System::Object
 	{

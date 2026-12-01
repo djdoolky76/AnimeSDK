@@ -3,15 +3,15 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HollowEntityConfig_RenderPriority_TypeDefinitionIndex = 57918;
+	inline static constexpr unsigned int HollowEntityConfig_RenderPriority_TypeDefinitionIndex = 93585;
 
 	enum class HollowEntityConfig_RenderPriority : ::System::Int32
 	{
-		MiniGameBG = 4,
-		Npc = 1,
-		GridEvent = 3,
 		Default = 0,
+		GridEvent = 3,
 		Alert = 5,
 		Player = 2,
+		MiniGameBG = 4,
+		Npc = 1,
 	};
 }

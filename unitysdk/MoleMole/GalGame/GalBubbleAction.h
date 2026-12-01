@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/GalGame/GalGameActionBase.h"
 #include "unitysdk/Share/EPerformInterruptType.h"
 
-#define MOLEMOLE_GALGAME_GALBUBBLEACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1466A280)
+#define MOLEMOLE_GALGAME_GALBUBBLEACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x16482500)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalBubbleAction_TypeDefinitionIndex = 80897;
+	inline static constexpr unsigned int GalBubbleAction_TypeDefinitionIndex = 49954;
 
 	class GalBubbleAction : public ::MoleMole::GalGame::GalGameActionBase
 	{

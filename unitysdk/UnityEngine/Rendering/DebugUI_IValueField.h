@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_IValueField_TypeDefinitionIndex = 17857;
+	inline static constexpr unsigned int DebugUI_IValueField_TypeDefinitionIndex = 18288;
 
 	class DebugUI_IValueField
 	{

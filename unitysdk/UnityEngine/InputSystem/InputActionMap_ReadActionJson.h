@@ -6,11 +6,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace UnityEngine::InputSystem { class InputAction; }
 
-#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONMAP_READACTIONJSON_TOACTION_OFFSET UNITYSDK_OFFSET(0x97C950)
+#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONMAP_READACTIONJSON_TOACTION_OFFSET UNITYSDK_OFFSET(0xA00960)
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputActionMap_ReadActionJson_TypeDefinitionIndex = 31609;
+	inline static constexpr unsigned int InputActionMap_ReadActionJson_TypeDefinitionIndex = 32517;
 
 	struct alignas(8) InputActionMap_ReadActionJson
 	{

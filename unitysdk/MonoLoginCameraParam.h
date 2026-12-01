@@ -4,9 +4,9 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MONOLOGINCAMERAPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0xE548900)
+#define MONOLOGINCAMERAPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1739D400)
 
-inline static constexpr unsigned int MonoLoginCameraParam_TypeDefinitionIndex = 68561;
+inline static constexpr unsigned int MonoLoginCameraParam_TypeDefinitionIndex = 88682;
 
 class MonoLoginCameraParam : public ::UnityEngine::MonoBehaviour
 {

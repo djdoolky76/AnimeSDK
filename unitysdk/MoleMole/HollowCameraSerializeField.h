@@ -7,7 +7,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HollowCameraSerializeField_TypeDefinitionIndex = 92714;
+	inline static constexpr unsigned int HollowCameraSerializeField_TypeDefinitionIndex = 45907;
 
 	struct alignas(8) HollowCameraSerializeField
 	{

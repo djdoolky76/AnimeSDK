@@ -7,17 +7,17 @@ namespace System { class String; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine::UI { class RawImage; }
 
-#define MOLEMOLE_UIQRCODE_AWAKE_OFFSET UNITYSDK_OFFSET(0x15C4E120)
-#define MOLEMOLE_UIQRCODE_CREATEQRCODE_OFFSET UNITYSDK_OFFSET(0x15C4E9B0)
-#define MOLEMOLE_UIQRCODE_GENERATEQRIMAGE_OFFSET UNITYSDK_OFFSET(0x15C4E3A0)
-#define MOLEMOLE_UIQRCODE_IKOKHNGDLIE_OFFSET UNITYSDK_OFFSET(0x15C4EB10)
-#define MOLEMOLE_UIQRCODE_START_OFFSET UNITYSDK_OFFSET(0x15C4E2D0)
-#define MOLEMOLE_UIQRCODE_UPDATE_OFFSET UNITYSDK_OFFSET(0x15C4E310)
-#define MOLEMOLE_UIQRCODE__CTOR_OFFSET UNITYSDK_OFFSET(0x15C4ED20)
+#define MOLEMOLE_UIQRCODE_AWAKE_OFFSET UNITYSDK_OFFSET(0x186FA310)
+#define MOLEMOLE_UIQRCODE_BFHHLHCPHIB_OFFSET UNITYSDK_OFFSET(0x186FAD00)
+#define MOLEMOLE_UIQRCODE_CREATEQRCODE_OFFSET UNITYSDK_OFFSET(0x186FABA0)
+#define MOLEMOLE_UIQRCODE_GENERATEQRIMAGE_OFFSET UNITYSDK_OFFSET(0x186FA590)
+#define MOLEMOLE_UIQRCODE_START_OFFSET UNITYSDK_OFFSET(0x186FA4C0)
+#define MOLEMOLE_UIQRCODE_UPDATE_OFFSET UNITYSDK_OFFSET(0x186FA500)
+#define MOLEMOLE_UIQRCODE__CTOR_OFFSET UNITYSDK_OFFSET(0x186FAF10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIQRCode_TypeDefinitionIndex = 67922;
+	inline static constexpr unsigned int UIQRCode_TypeDefinitionIndex = 65838;
 
 	class UIQRCode : public ::UnityEngine::MonoBehaviour
 	{
@@ -47,19 +47,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIQRCODE_UPDATE_OFFSET))(this);
 		}
 
-		::System::Void GenerateQRImage(::System::String* NGHLLDAJJJE)
+		::System::Void GenerateQRImage(::System::String* FKGELHNAGCC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIQRCODE_GENERATEQRIMAGE_OFFSET))(this, NGHLLDAJJJE);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIQRCODE_GENERATEQRIMAGE_OFFSET))(this, FKGELHNAGCC);
 		}
 
-		::System::Void CreateQRCode(::System::String* OLOMNNBBHPJ)
+		::System::Void CreateQRCode(::System::String* JKCPBPLHCBD)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIQRCODE_CREATEQRCODE_OFFSET))(this, OLOMNNBBHPJ);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIQRCODE_CREATEQRCODE_OFFSET))(this, JKCPBPLHCBD);
 		}
 
-		static ::Il2CppArray<::UnityEngine::Color32>* IKOKHNGDLIE(::System::String* BOMJOPOMHDJ, ::System::Int32 JBGLCAFPGHK, ::System::Int32 KKAMDFNMMJH)
+		static ::Il2CppArray<::UnityEngine::Color32>* BFHHLHCPHIB(::System::String* GJBKACBLHNM, ::System::Int32 JIKNLBAOJIL, ::System::Int32 JMOGHKHDPCP)
 		{
-			return ((::Il2CppArray<::UnityEngine::Color32>*(*)(::System::String*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIQRCODE_IKOKHNGDLIE_OFFSET))(BOMJOPOMHDJ, JBGLCAFPGHK, KKAMDFNMMJH);
+			return ((::Il2CppArray<::UnityEngine::Color32>*(*)(::System::String*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIQRCODE_BFHHLHCPHIB_OFFSET))(GJBKACBLHNM, JIKNLBAOJIL, JMOGHKHDPCP);
 		}
 	};
 }

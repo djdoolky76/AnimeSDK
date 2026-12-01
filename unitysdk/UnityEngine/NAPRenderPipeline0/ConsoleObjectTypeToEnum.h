@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_CONSOLEOBJECTTYPETOENUM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED828D0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_CONSOLEOBJECTTYPETOENUM__CCTOR_OFFSET UNITYSDK_OFFSET(0x20460880)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ConsoleObjectTypeToEnum_TypeDefinitionIndex = 5693;
+	inline static constexpr unsigned int ConsoleObjectTypeToEnum_TypeDefinitionIndex = 5696;
 
 	class ConsoleObjectTypeToEnum : public ::System::Object
 	{

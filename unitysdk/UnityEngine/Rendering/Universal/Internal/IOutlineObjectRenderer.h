@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int IOutlineObjectRenderer_TypeDefinitionIndex = 26660;
+	inline static constexpr unsigned int IOutlineObjectRenderer_TypeDefinitionIndex = 27257;
 
 	class IOutlineObjectRenderer
 	{

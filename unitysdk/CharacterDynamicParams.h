@@ -3,7 +3,7 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-inline static constexpr unsigned int CharacterDynamicParams_TypeDefinitionIndex = 26536;
+inline static constexpr unsigned int CharacterDynamicParams_TypeDefinitionIndex = 27111;
 
 struct alignas(4) CharacterDynamicParams
 {

@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/Foundation/Unreal/FTransform3D.h"
+#include "unitysdk/System/Object.h"
+
+class MNDAKMEJEHE_FABDMHHBPGH;
+
+#define MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x132F01C0)
+#define MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x132F0750)
+#define MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x132F07B0)
+#define MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x132F0760)
+#define MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x132F01B0)
+#define MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO__CTOR_OFFSET UNITYSDK_OFFSET(0x132F01A0)
+
+inline static constexpr unsigned int MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_TypeDefinitionIndex = 91466;
+
+class MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO : public ::System::Object
+{
+public:
+	::MNDAKMEJEHE_FABDMHHBPGH* FNBOEMNMCMG; // 0x10
+	::System::Object* JDGPOCBBICN; // 0x18
+	::System::Int32 MKKFGKAKCJO; // 0x20
+	::System::Single OBCPPMBGFAP; // 0x24
+	::System::Boolean FCLMBKFAHEN; // 0x28
+	::System::Byte _padding0[0x3];
+	::System::Single NPIDJCGDFCI; // 0x2C
+	::Foundation::Unreal::FTransform3D IHAHKGIDPPC; // 0x30
+	::System::Single DMKIDLJJBLF; // 0x58
+	::Foundation::Unreal::FTransform3D PENADKMHHOH; // 0x5C
+	::System::Single LFGPPGKFLNP; // 0x84
+
+	::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO__CTOR_OFFSET))(this, MKKFGKAKCJO);
+	}
+
+	::System::Void System_IDisposable_Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean MoveNext()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_MOVENEXT_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Void System_Collections_IEnumerator_Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_IEnumerator_get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_DNPBOLNIBIO_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+	}
+};

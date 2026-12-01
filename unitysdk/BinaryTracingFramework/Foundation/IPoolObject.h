@@ -3,7 +3,7 @@
 
 namespace BinaryTracingFramework::Foundation
 {
-	inline static constexpr unsigned int IPoolObject_TypeDefinitionIndex = 34174;
+	inline static constexpr unsigned int IPoolObject_TypeDefinitionIndex = 35082;
 
 	class IPoolObject
 	{

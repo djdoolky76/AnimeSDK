@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class IDGDIFDMIDP;
+class MAKPIILJADI;
 
-#define MOLEMOLE_UISOCIALCIRCLEINFODIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15C70180)
+#define MOLEMOLE_UISOCIALCIRCLEINFODIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1871BD90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleInfoDialogPopWindowController_Context_TypeDefinitionIndex = 73184;
+	inline static constexpr unsigned int UISocialCircleInfoDialogPopWindowController_Context_TypeDefinitionIndex = 67953;
 
 	class UISocialCircleInfoDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::IDGDIFDMIDP* SocialCircleData; // 0x28
+		::MAKPIILJADI* SocialCircleData; // 0x28
 
 		::System::Void _ctor()
 		{

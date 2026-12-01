@@ -1,28 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FIHIPJNFDIA.h"
+#include "unitysdk/GIKDPKFBCNJ.h"
 #include "unitysdk/System/Object.h"
 
-class ICACMMBALGC;
+class MMNEJCFODNI;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_SUMMERTIDETREASURESSUBSYSTEM_RUNTIMEAREAINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x13A078A0)
+#define MOLEMOLE_SUMMERTIDETREASURESSUBSYSTEM_RUNTIMEAREAINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x17278710)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SummerTideTreasuresSubSystem_RuntimeAreaInfo_TypeDefinitionIndex = 69675;
+	inline static constexpr unsigned int SummerTideTreasuresSubSystem_RuntimeAreaInfo_TypeDefinitionIndex = 45535;
 
 	class SummerTideTreasuresSubSystem_RuntimeAreaInfo : public ::System::Object
 	{
 	public:
-		::ICACMMBALGC* config; // 0x10
-		::System::Collections::Generic::List_1<::System::Object*>* points; // 0x18
-		::FIHIPJNFDIA areaType; // 0x20
-		::System::Int32 curWeight; // 0x24
-		::System::Boolean isValid; // 0x28
-		::System::Boolean isValidWithoutDistance; // 0x29
-		::System::Byte _padding0[0x2];
-		::System::Int32 areaID; // 0x2C
+		::System::Collections::Generic::List_1<::System::Object*>* points; // 0x10
+		::MMNEJCFODNI* config; // 0x18
+		::System::Int32 areaID; // 0x20
+		::GIKDPKFBCNJ areaType; // 0x24
+		::System::Int32 curWeight; // 0x28
+		::System::Boolean isValidWithoutDistance; // 0x2C
+		::System::Boolean isValid; // 0x2D
 
 		::System::Void _ctor()
 		{

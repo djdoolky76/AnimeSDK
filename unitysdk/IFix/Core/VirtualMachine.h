@@ -2,6 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/IFix/Core/Call.h"
+#include "unitysdk/IFix/Core/VirtualMachine_HandlerContext.h"
 
 namespace IFix::Core { class AnonymousStoreyInfo; }
 namespace IFix::Core { class ExceptionHandler; }
@@ -15,51 +16,57 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Reflection { class FieldInfo; }
 namespace System::Reflection { class MethodBase; }
 namespace System::Reflection { class MethodInfo; }
 
-#define IFIX_CORE_VIRTUALMACHINE_ARRAYGET_OFFSET UNITYSDK_OFFSET(0x1E4321A0)
-#define IFIX_CORE_VIRTUALMACHINE_ARRAYSET_OFFSET UNITYSDK_OFFSET(0x1E432590)
-#define IFIX_CORE_VIRTUALMACHINE_CHECKCCTOREXECUTE_OFFSET UNITYSDK_OFFSET(0x1E41CF30)
-#define IFIX_CORE_VIRTUALMACHINE_COPY_OFFSET UNITYSDK_OFFSET(0x1E41D3A0)
-#define IFIX_CORE_VIRTUALMACHINE_EXECUTE_1_OFFSET UNITYSDK_OFFSET(0x1E41D160)
-#define IFIX_CORE_VIRTUALMACHINE_EXECUTE_2_OFFSET UNITYSDK_OFFSET(0x1E41D630)
-#define IFIX_CORE_VIRTUALMACHINE_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E4107F0)
-#define IFIX_CORE_VIRTUALMACHINE_FINALIZE_OFFSET UNITYSDK_OFFSET(0x1E41CEA0)
-#define IFIX_CORE_VIRTUALMACHINE_GETEXCEPTIONHANDLER_OFFSET UNITYSDK_OFFSET(0x1E4320B0)
-#define IFIX_CORE_VIRTUALMACHINE_GET_ANONYMOUSSTOREYINFOS_OFFSET UNITYSDK_OFFSET(0x1E41CE30)
-#define IFIX_CORE_VIRTUALMACHINE_GET_CCTORS_OFFSET UNITYSDK_OFFSET(0x1E41CE60)
-#define IFIX_CORE_VIRTUALMACHINE_GET_EXCEPTIONHANDLERS_OFFSET UNITYSDK_OFFSET(0x1E41CD80)
-#define IFIX_CORE_VIRTUALMACHINE_GET_EXTERNMETHODS_OFFSET UNITYSDK_OFFSET(0x1E41CDC0)
-#define IFIX_CORE_VIRTUALMACHINE_GET_EXTERNTYPES_OFFSET UNITYSDK_OFFSET(0x1E41CDA0)
-#define IFIX_CORE_VIRTUALMACHINE_GET_FIELDINFOS_OFFSET UNITYSDK_OFFSET(0x1E41CDF0)
-#define IFIX_CORE_VIRTUALMACHINE_GET_INTERNSTRINGS_OFFSET UNITYSDK_OFFSET(0x1E41CDD0)
-#define IFIX_CORE_VIRTUALMACHINE_GET_NEWFIELDINFOS_OFFSET UNITYSDK_OFFSET(0x1E41CE10)
-#define IFIX_CORE_VIRTUALMACHINE_GET_STATICFIELDTYPES_OFFSET UNITYSDK_OFFSET(0x1E41CE50)
-#define IFIX_CORE_VIRTUALMACHINE_GET_WRAPPERSMANAGER_OFFSET UNITYSDK_OFFSET(0x1E41CE80)
-#define IFIX_CORE_VIRTUALMACHINE_PRINTSTACK_OFFSET UNITYSDK_OFFSET(0x1E431E10)
-#define IFIX_CORE_VIRTUALMACHINE_SET_ANONYMOUSSTOREYINFOS_OFFSET UNITYSDK_OFFSET(0x1E41CE40)
-#define IFIX_CORE_VIRTUALMACHINE_SET_CCTORS_OFFSET UNITYSDK_OFFSET(0x1E41CE70)
-#define IFIX_CORE_VIRTUALMACHINE_SET_EXCEPTIONHANDLERS_OFFSET UNITYSDK_OFFSET(0x1E41CD90)
-#define IFIX_CORE_VIRTUALMACHINE_SET_EXTERNMETHODS_OFFSET UNITYSDK_OFFSET(0x1E419A30)
-#define IFIX_CORE_VIRTUALMACHINE_SET_EXTERNTYPES_OFFSET UNITYSDK_OFFSET(0x1E41CDB0)
-#define IFIX_CORE_VIRTUALMACHINE_SET_FIELDINFOS_OFFSET UNITYSDK_OFFSET(0x1E41CE00)
-#define IFIX_CORE_VIRTUALMACHINE_SET_INTERNSTRINGS_OFFSET UNITYSDK_OFFSET(0x1E41CDE0)
-#define IFIX_CORE_VIRTUALMACHINE_SET_NEWFIELDINFOS_OFFSET UNITYSDK_OFFSET(0x1E41CE20)
-#define IFIX_CORE_VIRTUALMACHINE_SET_STATICFIELDTYPES_OFFSET UNITYSDK_OFFSET(0x1E419A90)
-#define IFIX_CORE_VIRTUALMACHINE_SET_WRAPPERSMANAGER_OFFSET UNITYSDK_OFFSET(0x1E41CE90)
-#define IFIX_CORE_VIRTUALMACHINE_STATISTICS_OFFSET UNITYSDK_OFFSET(0x1E432A00)
-#define IFIX_CORE_VIRTUALMACHINE_STORE_OFFSET UNITYSDK_OFFSET(0x1E41D1B0)
-#define IFIX_CORE_VIRTUALMACHINE_SWEEP_OFFSET UNITYSDK_OFFSET(0x1E4329A0)
-#define IFIX_CORE_VIRTUALMACHINE_THROWRUNTIMEEXCEPTION_OFFSET UNITYSDK_OFFSET(0x1E432030)
-#define IFIX_CORE_VIRTUALMACHINE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E432ED0)
-#define IFIX_CORE_VIRTUALMACHINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E419810)
-#define IFIX_CORE_VIRTUALMACHINE__INFO_OFFSET UNITYSDK_OFFSET(0x1E41B730)
+#define IFIX_CORE_VIRTUALMACHINE_ARRAYGET_OFFSET UNITYSDK_OFFSET(0x1F99F930)
+#define IFIX_CORE_VIRTUALMACHINE_ARRAYSET_OFFSET UNITYSDK_OFFSET(0x1F99FD20)
+#define IFIX_CORE_VIRTUALMACHINE_CHECKCCTOREXECUTE_OFFSET UNITYSDK_OFFSET(0x1F98A890)
+#define IFIX_CORE_VIRTUALMACHINE_COPY_OFFSET UNITYSDK_OFFSET(0x1F98AD00)
+#define IFIX_CORE_VIRTUALMACHINE_ENTERHANDLER_OFFSET UNITYSDK_OFFSET(0x1F99F5D0)
+#define IFIX_CORE_VIRTUALMACHINE_EXECUTE_1_OFFSET UNITYSDK_OFFSET(0x1F98AAC0)
+#define IFIX_CORE_VIRTUALMACHINE_EXECUTE_2_OFFSET UNITYSDK_OFFSET(0x1F98AF90)
+#define IFIX_CORE_VIRTUALMACHINE_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1F97D3D0)
+#define IFIX_CORE_VIRTUALMACHINE_EXITHANDLERS_OFFSET UNITYSDK_OFFSET(0x1F99F4B0)
+#define IFIX_CORE_VIRTUALMACHINE_FINALIZE_OFFSET UNITYSDK_OFFSET(0x1F98A810)
+#define IFIX_CORE_VIRTUALMACHINE_GETEXCEPTIONHANDLER_OFFSET UNITYSDK_OFFSET(0x1F99F370)
+#define IFIX_CORE_VIRTUALMACHINE_GETFINALLYHANDLER_OFFSET UNITYSDK_OFFSET(0x1F99F6E0)
+#define IFIX_CORE_VIRTUALMACHINE_GETRETHROWEXCEPTION_OFFSET UNITYSDK_OFFSET(0x1F99F790)
+#define IFIX_CORE_VIRTUALMACHINE_GET_ANONYMOUSSTOREYINFOS_OFFSET UNITYSDK_OFFSET(0x1F98A7A0)
+#define IFIX_CORE_VIRTUALMACHINE_GET_CCTORS_OFFSET UNITYSDK_OFFSET(0x1F98A7D0)
+#define IFIX_CORE_VIRTUALMACHINE_GET_EXCEPTIONHANDLERS_OFFSET UNITYSDK_OFFSET(0x1F98A6F0)
+#define IFIX_CORE_VIRTUALMACHINE_GET_EXTERNMETHODS_OFFSET UNITYSDK_OFFSET(0x1F98A730)
+#define IFIX_CORE_VIRTUALMACHINE_GET_EXTERNTYPES_OFFSET UNITYSDK_OFFSET(0x1F98A710)
+#define IFIX_CORE_VIRTUALMACHINE_GET_FIELDINFOS_OFFSET UNITYSDK_OFFSET(0x1F98A760)
+#define IFIX_CORE_VIRTUALMACHINE_GET_INTERNSTRINGS_OFFSET UNITYSDK_OFFSET(0x1F98A740)
+#define IFIX_CORE_VIRTUALMACHINE_GET_NEWFIELDINFOS_OFFSET UNITYSDK_OFFSET(0x1F98A780)
+#define IFIX_CORE_VIRTUALMACHINE_GET_STATICFIELDTYPES_OFFSET UNITYSDK_OFFSET(0x1F98A7C0)
+#define IFIX_CORE_VIRTUALMACHINE_GET_WRAPPERSMANAGER_OFFSET UNITYSDK_OFFSET(0x1F98A7F0)
+#define IFIX_CORE_VIRTUALMACHINE_POPHANDLER_OFFSET UNITYSDK_OFFSET(0x1F99F460)
+#define IFIX_CORE_VIRTUALMACHINE_PRINTSTACK_OFFSET UNITYSDK_OFFSET(0x1F99F0D0)
+#define IFIX_CORE_VIRTUALMACHINE_SET_ANONYMOUSSTOREYINFOS_OFFSET UNITYSDK_OFFSET(0x1F98A7B0)
+#define IFIX_CORE_VIRTUALMACHINE_SET_CCTORS_OFFSET UNITYSDK_OFFSET(0x1F98A7E0)
+#define IFIX_CORE_VIRTUALMACHINE_SET_EXCEPTIONHANDLERS_OFFSET UNITYSDK_OFFSET(0x1F98A700)
+#define IFIX_CORE_VIRTUALMACHINE_SET_EXTERNMETHODS_OFFSET UNITYSDK_OFFSET(0x1F987390)
+#define IFIX_CORE_VIRTUALMACHINE_SET_EXTERNTYPES_OFFSET UNITYSDK_OFFSET(0x1F98A720)
+#define IFIX_CORE_VIRTUALMACHINE_SET_FIELDINFOS_OFFSET UNITYSDK_OFFSET(0x1F98A770)
+#define IFIX_CORE_VIRTUALMACHINE_SET_INTERNSTRINGS_OFFSET UNITYSDK_OFFSET(0x1F98A750)
+#define IFIX_CORE_VIRTUALMACHINE_SET_NEWFIELDINFOS_OFFSET UNITYSDK_OFFSET(0x1F98A790)
+#define IFIX_CORE_VIRTUALMACHINE_SET_STATICFIELDTYPES_OFFSET UNITYSDK_OFFSET(0x1F9873F0)
+#define IFIX_CORE_VIRTUALMACHINE_SET_WRAPPERSMANAGER_OFFSET UNITYSDK_OFFSET(0x1F98A800)
+#define IFIX_CORE_VIRTUALMACHINE_STATISTICS_OFFSET UNITYSDK_OFFSET(0x1F9A0190)
+#define IFIX_CORE_VIRTUALMACHINE_STORE_OFFSET UNITYSDK_OFFSET(0x1F98AB10)
+#define IFIX_CORE_VIRTUALMACHINE_SWEEP_OFFSET UNITYSDK_OFFSET(0x1F9A0130)
+#define IFIX_CORE_VIRTUALMACHINE_THROWRUNTIMEEXCEPTION_OFFSET UNITYSDK_OFFSET(0x1F99F2F0)
+#define IFIX_CORE_VIRTUALMACHINE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9A0660)
+#define IFIX_CORE_VIRTUALMACHINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9871C0)
+#define IFIX_CORE_VIRTUALMACHINE__INFO_OFFSET UNITYSDK_OFFSET(0x1F9890A0)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int VirtualMachine_TypeDefinitionIndex = 6961;
+	inline static constexpr unsigned int VirtualMachine_TypeDefinitionIndex = 6965;
 
 	class VirtualMachine : public ::System::Object
 	{
@@ -69,21 +76,21 @@ namespace IFix::Core
 			return (::System::Action_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(VirtualMachine_TypeDefinitionIndex)->GetStaticField(0x5CD0);
 		}
 		// static const ::System::Int32 MAX_EVALUATION_STACK_SIZE = 0x2800; // 0x0
-		::IFix::Core::ObjectClone* objectClone; // 0x10
-		::Il2CppArray<::System::Object*>* staticFields; // 0x18
+		::Il2CppArray<::System::Type*>* staticFieldTypes; // 0x10
+		::Il2CppArray<::IFix::Core::AnonymousStoreyInfo*>* anonymousStoreyInfos; // 0x18
 		::Il2CppArray<::System::Reflection::MethodBase*>* externMethods; // 0x20
-		::Il2CppArray<::System::Reflection::FieldInfo*>* fieldInfos; // 0x28
-		::Il2CppArray<::IFix::Core::AnonymousStoreyInfo*>* anonymousStoreyInfos; // 0x30
-		::Il2CppArray<::IFix::Core::ExternInvoker*>* externInvokers; // 0x38
-		::Il2CppArray<::System::Int32>* cctors; // 0x40
-		::IFix::Core::WrappersManager* wrappersManager; // 0x48
-		::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Collections::Generic::Dictionary_2<::System::Reflection::MethodInfo*, ::System::Reflection::MethodInfo*>*>* overrideCache; // 0x50
-		::Il2CppArray<::System::Type*>* staticFieldTypes; // 0x58
-		::System::Action* onDispose; // 0x60
-		::Il2CppArray<::System::String*>* internStrings; // 0x68
-		::Il2CppArray<::System::Type*>* externTypes; // 0x70
-		::Il2CppArray<::Il2CppArray<::IFix::Core::ExceptionHandler*>*>* exceptionHandlers; // 0x78
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::IFix::Core::NewFieldInfo*>* newFieldInfos; // 0x80
+		::Il2CppArray<::Il2CppArray<::IFix::Core::ExceptionHandler*>*>* exceptionHandlers; // 0x28
+		::Il2CppArray<::System::Type*>* externTypes; // 0x30
+		::Il2CppArray<::System::Int32>* cctors; // 0x38
+		::Il2CppArray<::System::String*>* internStrings; // 0x40
+		::Il2CppArray<::System::Object*>* staticFields; // 0x48
+		::Il2CppArray<::System::Reflection::FieldInfo*>* fieldInfos; // 0x50
+		::IFix::Core::WrappersManager* wrappersManager; // 0x58
+		::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Collections::Generic::Dictionary_2<::System::Reflection::MethodInfo*, ::System::Reflection::MethodInfo*>*>* overrideCache; // 0x60
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::IFix::Core::NewFieldInfo*>* newFieldInfos; // 0x68
+		::Il2CppArray<::IFix::Core::ExternInvoker*>* externInvokers; // 0x70
+		::IFix::Core::ObjectClone* objectClone; // 0x78
+		::System::Action* onDispose; // 0x80
 		::PVOID unmanagedCodes; // 0x88
 		::System::Int32 PatchedArrayLength; // 0x90
 
@@ -240,6 +247,31 @@ namespace IFix::Core
 		::IFix::Core::ExceptionHandler* getExceptionHandler(::System::Int32 methodIndex, ::System::Type* exceptionType, ::System::Int32 pc)
 		{
 			return ((::IFix::Core::ExceptionHandler*(*)(::PVOID, ::System::Int32, ::System::Type*, ::System::Int32))((::PBYTE)hIl2Cpp + IFIX_CORE_VIRTUALMACHINE_GETEXCEPTIONHANDLER_OFFSET))(this, methodIndex, exceptionType, pc);
+		}
+
+		static ::System::Void PopHandler(::IFix::Core::VirtualMachine_HandlerContext& current, ::System::Collections::Generic::List_1<::System::Object*>* suspended)
+		{
+			return ((::System::Void(*)(::IFix::Core::VirtualMachine_HandlerContext&, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + IFIX_CORE_VIRTUALMACHINE_POPHANDLER_OFFSET))(current, suspended);
+		}
+
+		static ::System::Void ExitHandlers(::System::Int32 target, ::IFix::Core::VirtualMachine_HandlerContext& current, ::System::Collections::Generic::List_1<::System::Object*>* suspended)
+		{
+			return ((::System::Void(*)(::System::Int32, ::IFix::Core::VirtualMachine_HandlerContext&, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + IFIX_CORE_VIRTUALMACHINE_EXITHANDLERS_OFFSET))(target, current, suspended);
+		}
+
+		static ::System::Void EnterHandler(::IFix::Core::ExceptionHandler* handler, ::System::Int32 leavePoint, ::System::Exception* exception, ::IFix::Core::VirtualMachine_HandlerContext& current, ::System::Collections::Generic::List_1<::System::Object*>*& suspended)
+		{
+			return ((::System::Void(*)(::IFix::Core::ExceptionHandler*, ::System::Int32, ::System::Exception*, ::IFix::Core::VirtualMachine_HandlerContext&, ::System::Collections::Generic::List_1<::System::Object*>*&))((::PBYTE)hIl2Cpp + IFIX_CORE_VIRTUALMACHINE_ENTERHANDLER_OFFSET))(handler, leavePoint, exception, current, suspended);
+		}
+
+		::IFix::Core::ExceptionHandler* getFinallyHandler(::System::Int32 methodIndex, ::System::Int32 pc)
+		{
+			return ((::IFix::Core::ExceptionHandler*(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + IFIX_CORE_VIRTUALMACHINE_GETFINALLYHANDLER_OFFSET))(this, methodIndex, pc);
+		}
+
+		static ::System::Exception* GetRethrowException(::System::Int32 pc, ::IFix::Core::VirtualMachine_HandlerContext& current, ::System::Collections::Generic::List_1<::System::Object*>* suspended)
+		{
+			return ((::System::Exception*(*)(::System::Int32, ::IFix::Core::VirtualMachine_HandlerContext&, ::System::Collections::Generic::List_1<::System::Object*>*))((::PBYTE)hIl2Cpp + IFIX_CORE_VIRTUALMACHINE_GETRETHROWEXCEPTION_OFFSET))(pc, current, suspended);
 		}
 
 		::System::Void arrayGet(::System::Object* obj, ::System::Int32 idx, ::PVOID val, ::Il2CppArray<::System::Object*>* managedStack, ::PVOID evaluationStackBase)

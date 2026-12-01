@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PLAYERAVATARDISTANCECONDITION___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xED5DE70)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PLAYERAVATARDISTANCECONDITION___C__CTOR_OFFSET UNITYSDK_OFFSET(0xED5DEB0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PLAYERAVATARDISTANCECONDITION___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xED5DEC0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PLAYERAVATARDISTANCECONDITION___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xED5DF20)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PLAYERAVATARDISTANCECONDITION___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x136726F0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PLAYERAVATARDISTANCECONDITION___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13672730)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PLAYERAVATARDISTANCECONDITION___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x13672740)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PLAYERAVATARDISTANCECONDITION___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x136727A0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_PlayerAvatarDistanceCondition___c_TypeDefinitionIndex = 67006;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_PlayerAvatarDistanceCondition___c_TypeDefinitionIndex = 50623;
 
 	class RegistrationInfo_ScriptStruct_PlayerAvatarDistanceCondition___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_PlayerAvatarDistanceCondition___c_TypeDefinitionIndex)->GetStaticField(0x47670);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_PlayerAvatarDistanceCondition___c_TypeDefinitionIndex)->GetStaticField(0x4FFA0);
 		}
 
 		static ::System::Void _cctor()

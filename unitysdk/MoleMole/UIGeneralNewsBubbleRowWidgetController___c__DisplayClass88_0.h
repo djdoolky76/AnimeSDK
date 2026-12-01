@@ -1,17 +1,17 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/NKJFLOBLNNF.h"
+#include "unitysdk/HGFNBFEAIHA.h"
 
 namespace MoleMole { class UIBubbleTips; }
 namespace MoleMole { class UIGeneralNewsBubbleRowWidgetController; }
 
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS88_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17845BE0)
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS88_0____SETUPUPDATEMISSIONCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x17845BF0)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS88_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170B1370)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS88_0____SETUPUPDATEMISSIONCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x170B1380)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass88_0_TypeDefinitionIndex = 80546;
+	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass88_0_TypeDefinitionIndex = 82642;
 
 	class UIGeneralNewsBubbleRowWidgetController___c__DisplayClass88_0 : public ::System::Object
 	{
@@ -24,9 +24,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS88_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void ___SetupUpdateMissionCallback_b__0(::NKJFLOBLNNF data)
+		::System::Void ___SetupUpdateMissionCallback_b__0(::HGFNBFEAIHA data)
 		{
-			return ((::System::Void(*)(::PVOID, ::NKJFLOBLNNF))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS88_0____SETUPUPDATEMISSIONCALLBACK_B__0_OFFSET))(this, data);
+			return ((::System::Void(*)(::PVOID, ::HGFNBFEAIHA))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS88_0____SETUPUPDATEMISSIONCALLBACK_B__0_OFFSET))(this, data);
 		}
 	};
 }

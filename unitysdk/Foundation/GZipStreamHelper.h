@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_GZIPSTREAMHELPER_COMPRESS_OFFSET UNITYSDK_OFFSET(0x1F3DDE10)
-#define FOUNDATION_GZIPSTREAMHELPER_DECOMPRESS_OFFSET UNITYSDK_OFFSET(0x1F3DDB20)
+#define FOUNDATION_GZIPSTREAMHELPER_COMPRESS_OFFSET UNITYSDK_OFFSET(0x20F3DC10)
+#define FOUNDATION_GZIPSTREAMHELPER_DECOMPRESS_OFFSET UNITYSDK_OFFSET(0x20F3D930)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int GZipStreamHelper_TypeDefinitionIndex = 7860;
+	inline static constexpr unsigned int GZipStreamHelper_TypeDefinitionIndex = 8339;
 
 	class GZipStreamHelper : public ::System::Object
 	{

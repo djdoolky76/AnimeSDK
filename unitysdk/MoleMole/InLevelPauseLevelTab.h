@@ -3,28 +3,29 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int InLevelPauseLevelTab_TypeDefinitionIndex = 44833;
+	inline static constexpr unsigned int InLevelPauseLevelTab_TypeDefinitionIndex = 97117;
 
 	enum class InLevelPauseLevelTab : ::System::Int32
 	{
-		Zenkov = 19,
-		HouseRhythm = 9,
-		Setting = 1,
-		CoopDetails = 8,
+		SummerTideTreasure = 14,
+		MonsterFantasy = 7,
 		Bangkov = 12,
 		ScaryNight = 17,
+		CinemaDate = 4,
+		BattleInfo = 0,
+		HouseRhythm = 9,
+		CinemaSingle = 5,
+		RAB = 11,
+		CoopDetails = 8,
 		SummerTideTreasureSelling = 15,
+		BallGame = 13,
 		ActivityHotpot = 10,
 		Pinball = 16,
-		CinemaSingle = 5,
-		SummerTideTreasure = 14,
+		Map = 2,
+		HSRTactics = 18,
 		RhythmClick = 6,
 		RidusGotBoo = 3,
-		RAB = 11,
-		Map = 2,
-		BattleInfo = 0,
-		CinemaDate = 4,
-		MonsterFantasy = 7,
-		BallGame = 13,
+		Setting = 1,
+		Zenkov = 19,
 	};
 }

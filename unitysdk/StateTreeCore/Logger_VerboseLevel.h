@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int Logger_VerboseLevel_TypeDefinitionIndex = 31025;
+	inline static constexpr unsigned int Logger_VerboseLevel_TypeDefinitionIndex = 31926;
 
 	enum class Logger_VerboseLevel : ::System::Int32
 	{

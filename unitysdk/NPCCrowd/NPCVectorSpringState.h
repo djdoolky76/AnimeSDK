@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define NPCCROWD_NPCVECTORSPRINGSTATE_RESET_OFFSET UNITYSDK_OFFSET(0x74C660)
+#define NPCCROWD_NPCVECTORSPRINGSTATE_RESET_OFFSET UNITYSDK_OFFSET(0x8542F0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCVectorSpringState_TypeDefinitionIndex = 70524;
+	inline static constexpr unsigned int NPCVectorSpringState_TypeDefinitionIndex = 89802;
 
 	struct alignas(4) NPCVectorSpringState
 	{

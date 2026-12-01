@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCurveCtrlMatAlphaNode_MatAlphaCtrlType_TypeDefinitionIndex = 39530;
+	inline static constexpr unsigned int ConfigCurveCtrlMatAlphaNode_MatAlphaCtrlType_TypeDefinitionIndex = 88884;
 
 	enum class ConfigCurveCtrlMatAlphaNode_MatAlphaCtrlType : ::System::Int32
 	{

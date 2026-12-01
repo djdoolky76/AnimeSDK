@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int EGraphicCastShape_TypeDefinitionIndex = 76062;
+	inline static constexpr unsigned int EGraphicCastShape_TypeDefinitionIndex = 39655;
 
 	enum class EGraphicCastShape : ::System::Int32
 	{

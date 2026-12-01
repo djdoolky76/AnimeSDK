@@ -4,7 +4,7 @@
 #include "unitysdk/NapLodController_LoadingState.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int NapLodMeshLoadingState_TypeDefinitionIndex = 47453;
+inline static constexpr unsigned int NapLodMeshLoadingState_TypeDefinitionIndex = 96455;
 
 struct alignas(4) NapLodMeshLoadingState
 {

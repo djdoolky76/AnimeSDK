@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace MoleMole::MiniGame::BangbooPartyGame { class MonoParabolicMotion; }
+namespace MoleMole::MiniGame::BangbooPartyGame { class MonoParabolicMotion_JOJLDLFKMBP; }
+
+#define MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1AD48180)
+#define MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1AD48850)
+#define MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1AD488B0)
+#define MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1AD48860)
+#define MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1AD48170)
+#define MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD48160)
+
+namespace MoleMole::MiniGame::BangbooPartyGame
+{
+	inline static constexpr unsigned int MonoParabolicMotion_LPDAKCDOEML_TypeDefinitionIndex = 58623;
+
+	class MonoParabolicMotion_LPDAKCDOEML : public ::System::Object
+	{
+	public:
+		::MoleMole::MiniGame::BangbooPartyGame::MonoParabolicMotion_JOJLDLFKMBP* HHCLIAAIKDP; // 0x10
+		::System::Object* JDGPOCBBICN; // 0x18
+		::MoleMole::MiniGame::BangbooPartyGame::MonoParabolicMotion_JOJLDLFKMBP* KMJEJGCHEHB; // 0x20
+		::MoleMole::MiniGame::BangbooPartyGame::MonoParabolicMotion* FNBOEMNMCMG; // 0x28
+		::UnityEngine::Vector3 CEHFIHHNFIM; // 0x30
+		::UnityEngine::Vector3 ONGGADHILNB; // 0x3C
+		::UnityEngine::Vector3 IDHMMBOMJEP; // 0x48
+		::System::Single FEJADPGALPE; // 0x54
+		::System::Single MIJAPDKGIIG; // 0x58
+		::System::Int32 MKKFGKAKCJO; // 0x5C
+		::System::Single BAAACKCNOHA; // 0x60
+		::UnityEngine::Vector3 NLFGGBMIAJL; // 0x64
+		::UnityEngine::Vector3 DEHJNCCFHOP; // 0x70
+
+		::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML__CTOR_OFFSET))(this, MKKFGKAKCJO);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MINIGAME_BANGBOOPARTYGAME_MONOPARABOLICMOTION_LPDAKCDOEML_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+	};
+}

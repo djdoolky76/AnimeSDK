@@ -4,11 +4,11 @@
 #include "unitysdk/NPCCrowd/Animation/MontageTransitionConfig.h"
 #include "unitysdk/NPCCrowd/Animation/StateMachineTransitionConfig.h"
 
-#define NPCCROWD_ANIMATION_ANIMATIONTRANSITIONCONFIGASSETSO__CTOR_OFFSET UNITYSDK_OFFSET(0xE796970)
+#define NPCCROWD_ANIMATION_ANIMATIONTRANSITIONCONFIGASSETSO__CTOR_OFFSET UNITYSDK_OFFSET(0x11F67D40)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationTransitionConfigAssetSO_TypeDefinitionIndex = 55464;
+	inline static constexpr unsigned int AnimationTransitionConfigAssetSO_TypeDefinitionIndex = 74143;
 
 	class AnimationTransitionConfigAssetSO : public ::Foundation::MihoyoSerializedScriptableObject
 	{

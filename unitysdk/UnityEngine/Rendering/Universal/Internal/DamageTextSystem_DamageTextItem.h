@@ -10,58 +10,58 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace UnityEngine { class Transform; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DAMAGETEXTITEM_GET_TEXTLENGTH_OFFSET UNITYSDK_OFFSET(0x1CA47E20)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DAMAGETEXTITEM_RESET_OFFSET UNITYSDK_OFFSET(0x1CA47E90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DAMAGETEXTITEM_SET_TEXTLENGTH_OFFSET UNITYSDK_OFFSET(0x1CA47E80)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DAMAGETEXTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA47F40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DAMAGETEXTITEM_GET_TEXTLENGTH_OFFSET UNITYSDK_OFFSET(0x1DF6F170)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DAMAGETEXTITEM_RESET_OFFSET UNITYSDK_OFFSET(0x1DF6F1E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DAMAGETEXTITEM_SET_TEXTLENGTH_OFFSET UNITYSDK_OFFSET(0x1DF6F1D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DAMAGETEXTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF6F290)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DamageTextSystem_DamageTextItem_TypeDefinitionIndex = 27115;
+	inline static constexpr unsigned int DamageTextSystem_DamageTextItem_TypeDefinitionIndex = 26975;
 
 	class DamageTextSystem_DamageTextItem : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* refTransform; // 0x10
+		::System::Action_2<::System::UInt32, ::System::Single>* onEnd; // 0x10
 		::System::String* text; // 0x18
-		::System::Action_2<::System::UInt32, ::System::Single>* onEnd; // 0x20
-		::System::Int32 refTransformFollowType; // 0x28
-		::UnityEngine::Vector4 color; // 0x2C
-		::System::UInt32 entityId; // 0x3C
-		::System::Single _textLength; // 0x40
-		::UnityEngine::Vector3 curWorldPos; // 0x44
-		::System::Single fadeoutInterval; // 0x50
-		::UnityEngine::Matrix4x4 posXOffsets; // 0x54
-		::System::UInt32 isCombineDamageText; // 0x94
-		::System::Single combineTextFadeOutStartTime; // 0x98
-		::System::Single combineTextAddScale; // 0x9C
-		::System::UInt32 damageTextFaceType; // 0xA0
-		::System::Boolean isOnTop; // 0xA4
-		::System::Boolean isRandomChange; // 0xA5
-		::System::Boolean isCombineDamageTextDestroyed; // 0xA6
-		::System::Boolean isInPool; // 0xA7
-		::System::Single fadeinTime; // 0xA8
-		::System::Single randomChangeTime; // 0xAC
-		::System::Int32 bitCount; // 0xB0
-		::System::UInt32 animType; // 0xB4
-		::UnityEngine::Matrix4x4 trs; // 0xB8
-		::UnityEngine::Matrix4x4 uvOffsets; // 0xF8
-		::UnityEngine::Vector2 posScreenOffset; // 0x138
-		::System::Single fadeoutTime; // 0x140
-		::System::Int32 blockIndex; // 0x144
-		::System::Single faceIndex; // 0x148
-		::System::Single showTime; // 0x14C
-		::UnityEngine::Vector3 posWorldOffset; // 0x150
-		::System::Single combineTextRootScale; // 0x15C
-		::System::Single charWidthOffset; // 0x160
-		::System::Single fadeinInterval; // 0x164
-		::System::UInt32 damageTextShowType; // 0x168
-		::System::Single flash; // 0x16C
-		::System::Single scale; // 0x170
-		::System::Single startTime; // 0x174
-		::UnityEngine::Vector3 refTransformInitPos; // 0x178
-		::System::Single endTime; // 0x184
-		::System::Int32 blockOffset; // 0x188
+		::UnityEngine::Transform* refTransform; // 0x20
+		::System::Single fadeoutTime; // 0x28
+		::System::Single charWidthOffset; // 0x2C
+		::System::Single _textLength; // 0x30
+		::UnityEngine::Vector4 color; // 0x34
+		::System::Single combineTextRootScale; // 0x44
+		::System::Single faceIndex; // 0x48
+		::System::Single startTime; // 0x4C
+		::System::Single fadeinTime; // 0x50
+		::System::Single randomChangeTime; // 0x54
+		::System::Int32 bitCount; // 0x58
+		::System::UInt32 animType; // 0x5C
+		::UnityEngine::Matrix4x4 posXOffsets; // 0x60
+		::UnityEngine::Matrix4x4 uvOffsets; // 0xA0
+		::System::UInt32 isCombineDamageText; // 0xE0
+		::System::Single combineTextAddScale; // 0xE4
+		::System::UInt32 entityId; // 0xE8
+		::System::UInt32 damageTextShowType; // 0xEC
+		::UnityEngine::Vector3 curWorldPos; // 0xF0
+		::System::Int32 blockIndex; // 0xFC
+		::System::Single showTime; // 0x100
+		::System::Int32 blockOffset; // 0x104
+		::UnityEngine::Matrix4x4 trs; // 0x108
+		::System::UInt32 damageTextFaceType; // 0x148
+		::System::Single flash; // 0x14C
+		::System::Boolean isCombineDamageTextDestroyed; // 0x150
+		::System::Boolean isRandomChange; // 0x151
+		::System::Boolean isInPool; // 0x152
+		::System::Boolean isOnTop; // 0x153
+		::UnityEngine::Vector3 refTransformInitPos; // 0x154
+		::UnityEngine::Vector3 posWorldOffset; // 0x160
+		::System::Single combineTextFadeOutStartTime; // 0x16C
+		::System::Single endTime; // 0x170
+		::System::Int32 refTransformFollowType; // 0x174
+		::System::Single scale; // 0x178
+		::UnityEngine::Vector2 posScreenOffset; // 0x17C
+		::System::Single fadeinInterval; // 0x184
+		::System::Single fadeoutInterval; // 0x188
 
 		::System::Void _ctor()
 		{

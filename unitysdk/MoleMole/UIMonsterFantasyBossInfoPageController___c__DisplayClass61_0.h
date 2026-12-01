@@ -5,18 +5,18 @@
 namespace MoleMole { class UIMonsterFantasyBossInfoPageController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS61_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17421DE0)
-#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS61_0__ONBACKBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x17421DF0)
+#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS61_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19E26FC0)
+#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS61_0__ONBACKBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x19E26FD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMonsterFantasyBossInfoPageController___c__DisplayClass61_0_TypeDefinitionIndex = 59115;
+	inline static constexpr unsigned int UIMonsterFantasyBossInfoPageController___c__DisplayClass61_0_TypeDefinitionIndex = 86440;
 
 	class UIMonsterFantasyBossInfoPageController___c__DisplayClass61_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIMonsterFantasyBossInfoPageController* __4__this; // 0x10
-		::System::Collections::Generic::List_1<::System::Int32>* inTeamMonsterIDs; // 0x18
+		::System::Collections::Generic::List_1<::System::Int32>* inTeamMonsterIDs; // 0x10
+		::MoleMole::UIMonsterFantasyBossInfoPageController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

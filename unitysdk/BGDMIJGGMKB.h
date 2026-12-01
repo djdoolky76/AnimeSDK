@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int BGDMIJGGMKB_TypeDefinitionIndex = 25025;
+
+enum class BGDMIJGGMKB : ::System::Int32
+{
+	AMDJGJAPODH = 15,
+	IJIKCEFEKNN = 6,
+	PNOHIMKGNBP = 9,
+	CMJCIHEICLO = 12,
+	NAINMGPKOIJ = 5,
+	NKNGAPNHCGN = 10,
+	PLHFCCMGDMA = 4,
+	ADFPBNFDNGA = 11,
+	CKGMDGHMPKE = 18,
+	PDPPHHADJDI = 16,
+	MGAFAIJJNHN = 8,
+	DKBEEMFCDIN = 17,
+	CMIHFDNCFBG = 3,
+	BGDJJINIKAH = 7,
+	OEJCBOBEIBM = 19,
+	AKMIJHNKDCF = 0,
+	IGJFALNDDAO = 1,
+	IHGBPAHMCBF = 2,
+	LEPCLJDBGAK = 20,
+	GBPHFKEBDNA = 14,
+	KLEJNEADDKI = 13,
+};

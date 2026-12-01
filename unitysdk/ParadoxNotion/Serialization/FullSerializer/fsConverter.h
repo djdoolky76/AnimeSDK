@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ParadoxNotion/Serialization/FullSerializer/fsBaseConverter.h"
 
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSCONVERTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF5C790)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSCONVERTER__CTOR_OFFSET UNITYSDK_OFFSET(0x2061D120)
 
 namespace ParadoxNotion::Serialization::FullSerializer
 {
-	inline static constexpr unsigned int fsConverter_TypeDefinitionIndex = 29280;
+	inline static constexpr unsigned int fsConverter_TypeDefinitionIndex = 30674;
 
 	class fsConverter : public ::ParadoxNotion::Serialization::FullSerializer::fsBaseConverter
 	{

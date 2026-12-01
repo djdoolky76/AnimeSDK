@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KDGNDHLCMEE_MAPAKJCAKML.h"
+#include "unitysdk/System/Object.h"
+
+#define KDGNDHLCMEE_CIMGJNBCKKP_OFFSET UNITYSDK_OFFSET(0x16B83F10)
+#define KDGNDHLCMEE_DFPLNBCEOLB_OFFSET UNITYSDK_OFFSET(0x16B83E60)
+#define KDGNDHLCMEE_DMNIOLOFGJL_OFFSET UNITYSDK_OFFSET(0x16B83EB0)
+#define KDGNDHLCMEE_IHEGJMEMDOB_OFFSET UNITYSDK_OFFSET(0x16B83E20)
+#define KDGNDHLCMEE_LNGEAACMLEP_OFFSET UNITYSDK_OFFSET(0x16B83F50)
+#define KDGNDHLCMEE_PIIDNNCLBIM_OFFSET UNITYSDK_OFFSET(0x16B83F90)
+#define KDGNDHLCMEE__CTOR_OFFSET UNITYSDK_OFFSET(0x16B83E10)
+
+inline static constexpr unsigned int KDGNDHLCMEE_TypeDefinitionIndex = 52359;
+
+class KDGNDHLCMEE : public ::System::Object
+{
+public:
+	::System::Int32 HEHABMKBIHB; // 0x10
+	::System::Single PAFHMKCDGCE; // 0x14
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KDGNDHLCMEE__CTOR_OFFSET))(this);
+	}
+
+	::KDGNDHLCMEE_MAPAKJCAKML IHEGJMEMDOB()
+	{
+		return ((::KDGNDHLCMEE_MAPAKJCAKML(*)(::PVOID))((::PBYTE)hIl2Cpp + KDGNDHLCMEE_IHEGJMEMDOB_OFFSET))(this);
+	}
+
+	::System::Void DFPLNBCEOLB(::KDGNDHLCMEE* MCBONAIJDFE)
+	{
+		return ((::System::Void(*)(::PVOID, ::KDGNDHLCMEE*))((::PBYTE)hIl2Cpp + KDGNDHLCMEE_DFPLNBCEOLB_OFFSET))(this, MCBONAIJDFE);
+	}
+
+	::System::Void DMNIOLOFGJL(::KDGNDHLCMEE* NPNHHANBACG)
+	{
+		return ((::System::Void(*)(::PVOID, ::KDGNDHLCMEE*))((::PBYTE)hIl2Cpp + KDGNDHLCMEE_DMNIOLOFGJL_OFFSET))(this, NPNHHANBACG);
+	}
+
+	::System::Void CIMGJNBCKKP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KDGNDHLCMEE_CIMGJNBCKKP_OFFSET))(this);
+	}
+
+	::KDGNDHLCMEE* LNGEAACMLEP()
+	{
+		return ((::KDGNDHLCMEE*(*)(::PVOID))((::PBYTE)hIl2Cpp + KDGNDHLCMEE_LNGEAACMLEP_OFFSET))(this);
+	}
+
+	::System::Void PIIDNNCLBIM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KDGNDHLCMEE_PIIDNNCLBIM_OFFSET))(this);
+	}
+};

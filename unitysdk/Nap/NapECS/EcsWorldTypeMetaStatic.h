@@ -3,28 +3,28 @@
 #include "unitysdk/Nap/NapECS/EcsWorldTypeMeta.h"
 #include "unitysdk/System/Object.h"
 
-#define NAP_NAPECS_ECSWORLDTYPEMETASTATIC_GETMETAINFO_OFFSET UNITYSDK_OFFSET(0x1CDFBB90)
-#define NAP_NAPECS_ECSWORLDTYPEMETASTATIC_INITMETA_OFFSET UNITYSDK_OFFSET(0x1CE221F0)
-#define NAP_NAPECS_ECSWORLDTYPEMETASTATIC__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CE222A0)
+#define NAP_NAPECS_ECSWORLDTYPEMETASTATIC_GETMETAINFO_OFFSET UNITYSDK_OFFSET(0x1E414E40)
+#define NAP_NAPECS_ECSWORLDTYPEMETASTATIC_INITMETA_OFFSET UNITYSDK_OFFSET(0x1E43BCE0)
+#define NAP_NAPECS_ECSWORLDTYPEMETASTATIC__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E43BD90)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsWorldTypeMetaStatic_TypeDefinitionIndex = 36035;
+	inline static constexpr unsigned int EcsWorldTypeMetaStatic_TypeDefinitionIndex = 36916;
 
 	class EcsWorldTypeMetaStatic : public ::System::Object
 	{
 	public:
 		static ::Nap::NapECS::EcsWorldTypeMeta* StaticGet__invalidMeta()
 		{
-			return (::Nap::NapECS::EcsWorldTypeMeta*)Il2CppClass::FromTypeDefinitionIndex(EcsWorldTypeMetaStatic_TypeDefinitionIndex)->GetStaticField(0x2B760);
+			return (::Nap::NapECS::EcsWorldTypeMeta*)Il2CppClass::FromTypeDefinitionIndex(EcsWorldTypeMetaStatic_TypeDefinitionIndex)->GetStaticField(0x2CB40);
 		}
 		static ::Il2CppArray<::Nap::NapECS::EcsWorldTypeMeta>** StaticGet__metas()
 		{
-			return (::Il2CppArray<::Nap::NapECS::EcsWorldTypeMeta>**)Il2CppClass::FromTypeDefinitionIndex(EcsWorldTypeMetaStatic_TypeDefinitionIndex)->GetStaticField(0x2B770);
+			return (::Il2CppArray<::Nap::NapECS::EcsWorldTypeMeta>**)Il2CppClass::FromTypeDefinitionIndex(EcsWorldTypeMetaStatic_TypeDefinitionIndex)->GetStaticField(0x2CB50);
 		}
 		static ::System::Int32* StaticGet_WorldTypeCount()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(EcsWorldTypeMetaStatic_TypeDefinitionIndex)->GetStaticField(0x8F60);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(EcsWorldTypeMetaStatic_TypeDefinitionIndex)->GetStaticField(0x95E0);
 		}
 
 		static ::System::Void _cctor()

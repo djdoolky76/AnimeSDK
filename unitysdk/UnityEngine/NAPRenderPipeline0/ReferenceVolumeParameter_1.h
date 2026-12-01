@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ReferenceVolumeParameter_1_TypeDefinitionIndex = 6056;
+	inline static constexpr unsigned int ReferenceVolumeParameter_1_TypeDefinitionIndex = 6059;
 
 	template <typename T>
 	class ReferenceVolumeParameter_1

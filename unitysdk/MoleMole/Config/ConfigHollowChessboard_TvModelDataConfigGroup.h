@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_TvModelDataConfigGroup_TypeDefinitionIndex = 46347;
+	inline static constexpr unsigned int ConfigHollowChessboard_TvModelDataConfigGroup_TypeDefinitionIndex = 88395;
 
 	struct alignas(4) ConfigHollowChessboard_TvModelDataConfigGroup
 	{

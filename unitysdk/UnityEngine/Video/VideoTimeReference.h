@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Video
 {
-	inline static constexpr unsigned int VideoTimeReference_TypeDefinitionIndex = 18579;
+	inline static constexpr unsigned int VideoTimeReference_TypeDefinitionIndex = 19151;
 
 	enum class VideoTimeReference : ::System::Int32
 	{

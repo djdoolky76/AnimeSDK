@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class BPHGNMNLLHF;
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
+class OMAEGAOCBAK;
 namespace MoleMole { class UIRoleEquipReplaceWidgetController; }
 
-#define MOLEMOLE_UIWEAPONREFINECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13B2E7D0)
+#define MOLEMOLE_UIWEAPONREFINECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x172EB410)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWeaponRefineContext_TypeDefinitionIndex = 40531;
+	inline static constexpr unsigned int UIWeaponRefineContext_TypeDefinitionIndex = 54607;
 
 	class UIWeaponRefineContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BPHGNMNLLHF* AvatarData; // 0x28
+		::LLCDNGJDBDO* ItemDevelopData; // 0x28
 		::MoleMole::UIRoleEquipReplaceWidgetController* equipReplaceWidget; // 0x30
-		::HGAJKHIMKJP* ItemDevelopData; // 0x38
+		::OMAEGAOCBAK* AvatarData; // 0x38
 
 		::System::Void _ctor()
 		{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOUICHAPTERFINISHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12FC5F80)
+#define MONOUICHAPTERFINISHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x172031C0)
 
-inline static constexpr unsigned int MonoUIChapterFinishConfig_TypeDefinitionIndex = 72303;
+inline static constexpr unsigned int MonoUIChapterFinishConfig_TypeDefinitionIndex = 95465;
 
 class MonoUIChapterFinishConfig : public ::UnityEngine::MonoBehaviour
 {

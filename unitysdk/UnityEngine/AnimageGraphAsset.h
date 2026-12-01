@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/AnimageAssetBase.h"
 
-#define UNITYENGINE_ANIMAGEGRAPHASSET_INTERNAL_CREATE_OFFSET UNITYSDK_OFFSET(0x2006F910)
-#define UNITYENGINE_ANIMAGEGRAPHASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x2006F8B0)
+#define UNITYENGINE_ANIMAGEGRAPHASSET_INTERNAL_CREATE_OFFSET UNITYSDK_OFFSET(0x217ECCE0)
+#define UNITYENGINE_ANIMAGEGRAPHASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x217ECC80)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimageGraphAsset_TypeDefinitionIndex = 37946;
+	inline static constexpr unsigned int AnimageGraphAsset_TypeDefinitionIndex = 38864;
 
 	class AnimageGraphAsset : public ::UnityEngine::AnimageAssetBase
 	{

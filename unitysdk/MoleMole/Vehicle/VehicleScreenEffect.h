@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole::Vehicle
 {
-	inline static constexpr unsigned int VehicleScreenEffect_TypeDefinitionIndex = 67786;
+	inline static constexpr unsigned int VehicleScreenEffect_TypeDefinitionIndex = 88564;
 
 	struct alignas(8) VehicleScreenEffect
 	{

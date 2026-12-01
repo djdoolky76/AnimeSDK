@@ -4,23 +4,23 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UICOMICPAGECONTROLLER_COMICPAGEDELAYACTION_RESET_OFFSET UNITYSDK_OFFSET(0x18D458B0)
-#define MOLEMOLE_UICOMICPAGECONTROLLER_COMICPAGEDELAYACTION_TRIGGERED_OFFSET UNITYSDK_OFFSET(0x18D45980)
-#define MOLEMOLE_UICOMICPAGECONTROLLER_COMICPAGEDELAYACTION_UPDATE_OFFSET UNITYSDK_OFFSET(0x18D45900)
-#define MOLEMOLE_UICOMICPAGECONTROLLER_COMICPAGEDELAYACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x18D459C0)
+#define MOLEMOLE_UICOMICPAGECONTROLLER_COMICPAGEDELAYACTION_RESET_OFFSET UNITYSDK_OFFSET(0x19C9B490)
+#define MOLEMOLE_UICOMICPAGECONTROLLER_COMICPAGEDELAYACTION_TRIGGERED_OFFSET UNITYSDK_OFFSET(0x19C9B570)
+#define MOLEMOLE_UICOMICPAGECONTROLLER_COMICPAGEDELAYACTION_UPDATE_OFFSET UNITYSDK_OFFSET(0x19C9B4F0)
+#define MOLEMOLE_UICOMICPAGECONTROLLER_COMICPAGEDELAYACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x19C9B5B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIComicPageController_ComicPageDelayAction_TypeDefinitionIndex = 84227;
+	inline static constexpr unsigned int UIComicPageController_ComicPageDelayAction_TypeDefinitionIndex = 72482;
 
 	class UIComicPageController_ComicPageDelayAction : public ::System::Object
 	{
 	public:
 		::System::Action* callBack; // 0x10
-		::System::Boolean triggered; // 0x18
+		::System::Single totalTime; // 0x18
+		::System::Boolean triggered; // 0x1C
 		::System::Byte _padding0[0x3];
-		::System::Single timer; // 0x1C
-		::System::Single totalTime; // 0x20
+		::System::Single timer; // 0x20
 
 		::System::Void _ctor()
 		{

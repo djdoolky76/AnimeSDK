@@ -5,7 +5,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int KeyboardEventBase_1_TypeDefinitionIndex = 27546;
+	inline static constexpr unsigned int KeyboardEventBase_1_TypeDefinitionIndex = 28440;
 
 	template <typename T>
 	class KeyboardEventBase_1

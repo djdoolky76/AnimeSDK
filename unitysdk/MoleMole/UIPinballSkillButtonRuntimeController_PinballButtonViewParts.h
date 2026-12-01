@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class FGCOIBFFCHB;
-class LGINJIKKBJA;
+class EBCLJGKEICM;
+class FBHGBBPGIDE;
 namespace UnityEngine { class RectTransform; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballSkillButtonRuntimeController_PinballButtonViewParts_TypeDefinitionIndex = 88162;
+	inline static constexpr unsigned int UIPinballSkillButtonRuntimeController_PinballButtonViewParts_TypeDefinitionIndex = 82333;
 
 	struct alignas(8) UIPinballSkillButtonRuntimeController_PinballButtonViewParts
 	{
-		::LGINJIKKBJA* Button; // 0x10
+		::EBCLJGKEICM* Button; // 0x10
 		::UnityEngine::RectTransform* KeyPanel; // 0x18
-		::FGCOIBFFCHB* RecoveryMask; // 0x20
-		::FGCOIBFFCHB* CountMask; // 0x28
+		::FBHGBBPGIDE* RecoveryMask; // 0x20
+		::FBHGBBPGIDE* CountMask; // 0x28
 	};
 }

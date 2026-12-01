@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define TMPRO_FONTASSETCREATIONSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x9B15E0)
+#define TMPRO_FONTASSETCREATIONSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0xA365F0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int FontAssetCreationSettings_TypeDefinitionIndex = 37798;
+	inline static constexpr unsigned int FontAssetCreationSettings_TypeDefinitionIndex = 38716;
 
 	struct alignas(8) FontAssetCreationSettings
 	{

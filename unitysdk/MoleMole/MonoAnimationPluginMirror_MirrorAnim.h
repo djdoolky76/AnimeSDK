@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoAnimationPluginMirror_MirrorAnim_TypeDefinitionIndex = 71429;
+	inline static constexpr unsigned int MonoAnimationPluginMirror_MirrorAnim_TypeDefinitionIndex = 86240;
 
 	struct alignas(8) MonoAnimationPluginMirror_MirrorAnim
 	{

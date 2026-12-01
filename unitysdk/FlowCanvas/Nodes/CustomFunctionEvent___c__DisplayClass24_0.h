@@ -6,19 +6,19 @@
 namespace FlowCanvas { class FlowHandler; }
 namespace FlowCanvas::Nodes { class CustomFunctionEvent; }
 
-#define FLOWCANVAS_NODES_CUSTOMFUNCTIONEVENT___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C6A10)
-#define FLOWCANVAS_NODES_CUSTOMFUNCTIONEVENT___C__DISPLAYCLASS24_0__INVOKEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1E9C6A20)
+#define FLOWCANVAS_NODES_CUSTOMFUNCTIONEVENT___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x200F6430)
+#define FLOWCANVAS_NODES_CUSTOMFUNCTIONEVENT___C__DISPLAYCLASS24_0__INVOKEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x200F6440)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CustomFunctionEvent___c__DisplayClass24_0_TypeDefinitionIndex = 29305;
+	inline static constexpr unsigned int CustomFunctionEvent___c__DisplayClass24_0_TypeDefinitionIndex = 31005;
 
 	class CustomFunctionEvent___c__DisplayClass24_0 : public ::System::Object
 	{
 	public:
-		::FlowCanvas::Flow f; // 0x10
-		::FlowCanvas::FlowHandler* flowCallback; // 0x38
-		::FlowCanvas::Nodes::CustomFunctionEvent* __4__this; // 0x40
+		::FlowCanvas::FlowHandler* flowCallback; // 0x10
+		::FlowCanvas::Nodes::CustomFunctionEvent* __4__this; // 0x18
+		::FlowCanvas::Flow f; // 0x20
 
 		::System::Void _ctor()
 		{

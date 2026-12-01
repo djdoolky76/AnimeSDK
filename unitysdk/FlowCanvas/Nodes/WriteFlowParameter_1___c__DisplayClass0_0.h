@@ -8,7 +8,7 @@ namespace System { class String; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int WriteFlowParameter_1___c__DisplayClass0_0_TypeDefinitionIndex = 29163;
+	inline static constexpr unsigned int WriteFlowParameter_1___c__DisplayClass0_0_TypeDefinitionIndex = 31672;
 
 	template <typename T>
 	class WriteFlowParameter_1___c__DisplayClass0_0 : public ::System::Object

@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MOVABLEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14BB04C0)
+#define MOLEMOLE_MOVABLEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18D0FD40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MovablePageContext_TypeDefinitionIndex = 38716;
+	inline static constexpr unsigned int MovablePageContext_TypeDefinitionIndex = 78991;
 
 	class MovablePageContext : public ::MoleMole::UIControllerContextBase
 	{

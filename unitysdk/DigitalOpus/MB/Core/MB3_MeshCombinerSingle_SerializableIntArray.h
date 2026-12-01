@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_SERIALIZABLEINTARRAY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E9EA7B0)
-#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_SERIALIZABLEINTARRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9DCDA0)
+#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_SERIALIZABLEINTARRAY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x2011A1E0)
+#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_SERIALIZABLEINTARRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x2010C7D0)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_MeshCombinerSingle_SerializableIntArray_TypeDefinitionIndex = 96254;
+	inline static constexpr unsigned int MB3_MeshCombinerSingle_SerializableIntArray_TypeDefinitionIndex = 100300;
 
 	class MB3_MeshCombinerSingle_SerializableIntArray : public ::System::Object
 	{

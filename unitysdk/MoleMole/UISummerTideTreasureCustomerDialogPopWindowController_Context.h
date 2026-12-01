@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UISUMMERTIDETREASURECUSTOMERDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x166EA3A0)
+#define MOLEMOLE_UISUMMERTIDETREASURECUSTOMERDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1CC010)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureCustomerDialogPopWindowController_Context_TypeDefinitionIndex = 65994;
+	inline static constexpr unsigned int UISummerTideTreasureCustomerDialogPopWindowController_Context_TypeDefinitionIndex = 55747;
 
 	class UISummerTideTreasureCustomerDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

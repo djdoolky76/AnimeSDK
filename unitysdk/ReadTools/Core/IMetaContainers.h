@@ -3,7 +3,7 @@
 
 namespace ReadTools::Core
 {
-	inline static constexpr unsigned int IMetaContainers_TypeDefinitionIndex = 34152;
+	inline static constexpr unsigned int IMetaContainers_TypeDefinitionIndex = 35060;
 
 	class IMetaContainers
 	{

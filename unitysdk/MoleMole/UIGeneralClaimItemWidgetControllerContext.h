@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BKJHIDKOHEL.h"
+#include "unitysdk/EKBMIDBJBIN.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIGENERALCLAIMITEMWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x173C9C90)
+#define MOLEMOLE_UIGENERALCLAIMITEMWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1917F920)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralClaimItemWidgetControllerContext_TypeDefinitionIndex = 44308;
+	inline static constexpr unsigned int UIGeneralClaimItemWidgetControllerContext_TypeDefinitionIndex = 64609;
 
 	class UIGeneralClaimItemWidgetControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BKJHIDKOHEL ClaimType; // 0x28
+		::EKBMIDBJBIN ClaimType; // 0x28
 
 		::System::Void _ctor()
 		{

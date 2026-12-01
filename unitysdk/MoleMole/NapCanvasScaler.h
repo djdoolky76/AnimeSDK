@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/UI/CanvasScaler.h"
 
-#define MOLEMOLE_NAPCANVASSCALER_BMOGOLBNPCF_OFFSET UNITYSDK_OFFSET(0x15ACDF00)
-#define MOLEMOLE_NAPCANVASSCALER_CALLHANDLE_OFFSET UNITYSDK_OFFSET(0x15ACDD80)
-#define MOLEMOLE_NAPCANVASSCALER_DJFLFBMCHLH_OFFSET UNITYSDK_OFFSET(0x15ACDEA0)
-#define MOLEMOLE_NAPCANVASSCALER_GGPCOLFPHPN_OFFSET UNITYSDK_OFFSET(0x15ACDEB0)
-#define MOLEMOLE_NAPCANVASSCALER_PIOOPLAPDPK_OFFSET UNITYSDK_OFFSET(0x15ACDE60)
-#define MOLEMOLE_NAPCANVASSCALER__CTOR_OFFSET UNITYSDK_OFFSET(0x15ACDDD0)
+#define MOLEMOLE_NAPCANVASSCALER_CALLHANDLE_OFFSET UNITYSDK_OFFSET(0x17A67820)
+#define MOLEMOLE_NAPCANVASSCALER_KOEALHKEBBF_OFFSET UNITYSDK_OFFSET(0x17A67970)
+#define MOLEMOLE_NAPCANVASSCALER_MPKFMIMJJKP_OFFSET UNITYSDK_OFFSET(0x17A67900)
+#define MOLEMOLE_NAPCANVASSCALER_NDIPDJLPBIF_OFFSET UNITYSDK_OFFSET(0x17A67910)
+#define MOLEMOLE_NAPCANVASSCALER_OKDALHJGNGN_OFFSET UNITYSDK_OFFSET(0x17A67920)
+#define MOLEMOLE_NAPCANVASSCALER__CTOR_OFFSET UNITYSDK_OFFSET(0x17A67870)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int NapCanvasScaler_TypeDefinitionIndex = 71803;
+	inline static constexpr unsigned int NapCanvasScaler_TypeDefinitionIndex = 57910;
 
 	class NapCanvasScaler : public ::UnityEngine::UI::CanvasScaler
 	{
 	public:
-		::System::Boolean _ADPHDBHIELK_k__BackingField; // 0x58
+		::System::Boolean _EFCCKLKPILL_k__BackingField; // 0x58
 
 		::System::Void _ctor()
 		{
@@ -28,24 +28,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPCANVASSCALER_CALLHANDLE_OFFSET))(this);
 		}
 
-		::System::Void PIOOPLAPDPK()
+		::System::Void MPKFMIMJJKP(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPCANVASSCALER_PIOOPLAPDPK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPCANVASSCALER_MPKFMIMJJKP_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Boolean DJFLFBMCHLH()
+		::System::Boolean NDIPDJLPBIF()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPCANVASSCALER_DJFLFBMCHLH_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPCANVASSCALER_NDIPDJLPBIF_OFFSET))(this);
 		}
 
-		::System::Void GGPCOLFPHPN()
+		::System::Void OKDALHJGNGN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPCANVASSCALER_GGPCOLFPHPN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPCANVASSCALER_OKDALHJGNGN_OFFSET))(this);
 		}
 
-		::System::Void BMOGOLBNPCF(::System::Boolean EGEGIMGMJHN)
+		::System::Void KOEALHKEBBF()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPCANVASSCALER_BMOGOLBNPCF_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPCANVASSCALER_KOEALHKEBBF_OFFSET))(this);
 		}
 	};
 }

@@ -5,9 +5,9 @@
 class NPCAvatarMeshAssetsSO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCAVATARMESHASSETSPACKEDSO__CTOR_OFFSET UNITYSDK_OFFSET(0x13775EC0)
+#define NPCAVATARMESHASSETSPACKEDSO__CTOR_OFFSET UNITYSDK_OFFSET(0x1523A130)
 
-inline static constexpr unsigned int NPCAvatarMeshAssetsPackedSO_TypeDefinitionIndex = 45699;
+inline static constexpr unsigned int NPCAvatarMeshAssetsPackedSO_TypeDefinitionIndex = 46903;
 
 class NPCAvatarMeshAssetsPackedSO : public ::UnityEngine::ScriptableObject
 {

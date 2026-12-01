@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IPolisher_2_TypeDefinitionIndex = 8054;
+	inline static constexpr unsigned int IPolisher_2_TypeDefinitionIndex = 8129;
 
 	template <typename T1, typename T2>
 	class IPolisher_2

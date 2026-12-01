@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/MoleMole/UIGrandMarcelAdventurePageContext_RoomType.h"
 
-#define MOLEMOLE_UIGRANDMARCELADVENTUREPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A3F9120)
+#define MOLEMOLE_UIGRANDMARCELADVENTUREPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C051F20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGrandMarcelAdventurePageContext_TypeDefinitionIndex = 72282;
+	inline static constexpr unsigned int UIGrandMarcelAdventurePageContext_TypeDefinitionIndex = 63053;
 
 	class UIGrandMarcelAdventurePageContext : public ::MoleMole::UIControllerContextBase
 	{

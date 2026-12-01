@@ -4,7 +4,7 @@
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int Singleton_1_TypeDefinitionIndex = 36951;
+	inline static constexpr unsigned int Singleton_1_TypeDefinitionIndex = 37919;
 
 	template <typename T>
 	class Singleton_1 : public ::UnityEngine::MonoBehaviour

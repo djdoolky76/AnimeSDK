@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEMOVINGUPDATETASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x114BD040)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEMOVINGUPDATETASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x114BD080)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEMOVINGUPDATETASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x114BD090)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEMOVINGUPDATETASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x114BD0F0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEMOVINGUPDATETASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xC922D40)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEMOVINGUPDATETASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0xC922D80)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEMOVINGUPDATETASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xC922D90)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEMOVINGUPDATETASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xC922DF0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_CarQueueMovingUpdateTask___c_TypeDefinitionIndex = 66735;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_CarQueueMovingUpdateTask___c_TypeDefinitionIndex = 90682;
 
 	class RegistrationInfo_ScriptStruct_CarQueueMovingUpdateTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_CarQueueMovingUpdateTask___c_TypeDefinitionIndex)->GetStaticField(0x49000);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_CarQueueMovingUpdateTask___c_TypeDefinitionIndex)->GetStaticField(0x479B0);
 		}
 
 		static ::System::Void _cctor()

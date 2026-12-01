@@ -5,20 +5,20 @@
 
 namespace MoleMole::Config { class ConfigHollowCameraAvoidObstacle; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAFOLLOW__CTOR_OFFSET UNITYSDK_OFFSET(0x11E908A0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAFOLLOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1365F900)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowCameraFollow_TypeDefinitionIndex = 68980;
+	inline static constexpr unsigned int ConfigHollowCameraFollow_TypeDefinitionIndex = 95143;
 
 	class ConfigHollowCameraFollow : public ::System::Object
 	{
 	public:
 		::MoleMole::Config::ConfigHollowCameraAvoidObstacle* ConfigAvoidObstacle; // 0x10
-		::System::Single DistToTargetZ; // 0x18
-		::System::Boolean PlayerAvoidJoystick; // 0x1C
-		::System::Boolean UseDynamicZ; // 0x1D
+		::System::Boolean PlayerAvoidJoystick; // 0x18
+		::System::Boolean UseDynamicZ; // 0x19
 		::System::Byte _padding0[0x2];
+		::System::Single DistToTargetZ; // 0x1C
 		::System::Single ScreenRatio; // 0x20
 		::MoleMole::Battle::ProceduralAnimDamperParam DamperParams; // 0x24
 

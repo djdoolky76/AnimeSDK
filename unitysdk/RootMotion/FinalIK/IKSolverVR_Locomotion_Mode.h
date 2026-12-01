@@ -3,7 +3,7 @@
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int IKSolverVR_Locomotion_Mode_TypeDefinitionIndex = 37011;
+	inline static constexpr unsigned int IKSolverVR_Locomotion_Mode_TypeDefinitionIndex = 37840;
 
 	enum class IKSolverVR_Locomotion_Mode : ::System::Int32
 	{

@@ -5,11 +5,11 @@
 
 namespace System { class Object; }
 
-#define MOLEMOLE_GENERALBUFFROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8F7D80)
+#define MOLEMOLE_GENERALBUFFROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9332C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GeneralBuffRowContext_TypeDefinitionIndex = 39504;
+	inline static constexpr unsigned int GeneralBuffRowContext_TypeDefinitionIndex = 68257;
 
 	class GeneralBuffRowContext : public ::MoleMole::UIControllerContextBase
 	{

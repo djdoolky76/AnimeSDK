@@ -3,15 +3,15 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int CubeLightBakeOnly_NamedFace_TypeDefinitionIndex = 27345;
+	inline static constexpr unsigned int CubeLightBakeOnly_NamedFace_TypeDefinitionIndex = 27353;
 
 	enum class CubeLightBakeOnly_NamedFace : ::System::Int32
 	{
+		Top = 4,
 		Front = 1,
 		Bottom = 5,
-		Right = 0,
-		Top = 4,
-		Left = 2,
 		Back = 3,
+		Right = 0,
+		Left = 2,
 	};
 }

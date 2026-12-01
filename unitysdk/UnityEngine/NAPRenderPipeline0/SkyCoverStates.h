@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_SKYCOVERSTATES__CTOR_OFFSET UNITYSDK_OFFSET(0x1E984770)
+#define UNITYENGINE_NAPRENDERPIPELINE0_SKYCOVERSTATES__CTOR_OFFSET UNITYSDK_OFFSET(0x20078550)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SkyCoverStates_TypeDefinitionIndex = 5995;
+	inline static constexpr unsigned int SkyCoverStates_TypeDefinitionIndex = 5998;
 
 	class SkyCoverStates : public ::System::Object
 	{

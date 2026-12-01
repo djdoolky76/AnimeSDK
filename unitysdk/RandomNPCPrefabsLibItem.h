@@ -5,9 +5,9 @@
 class NPCPrefabInfo;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RANDOMNPCPREFABSLIBITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x194C4F70)
+#define RANDOMNPCPREFABSLIBITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x187A7090)
 
-inline static constexpr unsigned int RandomNPCPrefabsLibItem_TypeDefinitionIndex = 43299;
+inline static constexpr unsigned int RandomNPCPrefabsLibItem_TypeDefinitionIndex = 42149;
 
 class RandomNPCPrefabsLibItem : public ::System::Object
 {

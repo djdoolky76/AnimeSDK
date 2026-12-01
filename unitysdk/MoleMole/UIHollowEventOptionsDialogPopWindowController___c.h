@@ -5,49 +5,49 @@
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19C69AE0)
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19C69B20)
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITCHOICEOBJ_B__9_2_OFFSET UNITYSDK_OFFSET(0x19C69B30)
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITCHOICEOBJ_B__9_3_OFFSET UNITYSDK_OFFSET(0x19C69B40)
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITCHOICEOBJ_B__9_4_OFFSET UNITYSDK_OFFSET(0x19C69B50)
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITCHOICEOBJ_B__9_5_OFFSET UNITYSDK_OFFSET(0x19C69B60)
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITCHOICEOBJ_B__9_6_OFFSET UNITYSDK_OFFSET(0x19C69B70)
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__ONCHOICERESPONSE_B__10_1_OFFSET UNITYSDK_OFFSET(0x19C69B80)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CDE52D0)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1CDE5310)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITCHOICEOBJ_B__9_2_OFFSET UNITYSDK_OFFSET(0x1CDE5320)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITCHOICEOBJ_B__9_3_OFFSET UNITYSDK_OFFSET(0x1CDE5330)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITCHOICEOBJ_B__9_4_OFFSET UNITYSDK_OFFSET(0x1CDE5340)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITCHOICEOBJ_B__9_5_OFFSET UNITYSDK_OFFSET(0x1CDE5350)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITCHOICEOBJ_B__9_6_OFFSET UNITYSDK_OFFSET(0x1CDE5360)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__ONCHOICERESPONSE_B__10_1_OFFSET UNITYSDK_OFFSET(0x1CDE5370)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex = 40537;
+	inline static constexpr unsigned int UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex = 92868;
 
 	class UIHollowEventOptionsDialogPopWindowController___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::System::Boolean>** StaticGet___9__9_2()
 		{
-			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4FA40);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4FA48);
-		}
-		static ::System::Action** StaticGet___9__10_1()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4FA50);
-		}
-		static ::System::Action_1<::System::Boolean>** StaticGet___9__9_3()
-		{
-			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4FA58);
-		}
-		static ::System::Action_1<::System::Boolean>** StaticGet___9__9_6()
-		{
-			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4FA60);
+			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x510A0);
 		}
 		static ::System::Action_1<::System::Boolean>** StaticGet___9__9_5()
 		{
-			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4FA68);
+			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x510A8);
 		}
 		static ::System::Action_1<::System::Boolean>** StaticGet___9__9_4()
 		{
-			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4FA70);
+			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x510B0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x510B8);
+		}
+		static ::System::Action_1<::System::Boolean>** StaticGet___9__9_6()
+		{
+			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x510C0);
+		}
+		static ::System::Action_1<::System::Boolean>** StaticGet___9__9_3()
+		{
+			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x510C8);
+		}
+		static ::System::Action** StaticGet___9__10_1()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIHollowEventOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x510D0);
 		}
 
 		static ::System::Void _cctor()

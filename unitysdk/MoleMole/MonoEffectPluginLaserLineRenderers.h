@@ -5,11 +5,11 @@
 namespace MoleMole { class LaserSegments; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINLASERLINERENDERERS__CTOR_OFFSET UNITYSDK_OFFSET(0x12B59EA0)
+#define MOLEMOLE_MONOEFFECTPLUGINLASERLINERENDERERS__CTOR_OFFSET UNITYSDK_OFFSET(0x14F107B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginLaserLineRenderers_TypeDefinitionIndex = 45481;
+	inline static constexpr unsigned int MonoEffectPluginLaserLineRenderers_TypeDefinitionIndex = 68281;
 
 	class MonoEffectPluginLaserLineRenderers : public ::MoleMole::MonoEffectPluginBase
 	{

@@ -5,7 +5,7 @@
 
 namespace MoleMole::Arcade::BallsRace::Client
 {
-	inline static constexpr unsigned int BrMaterialColorCfg_TypeDefinitionIndex = 94940;
+	inline static constexpr unsigned int BrMaterialColorCfg_TypeDefinitionIndex = 99029;
 
 	struct alignas(4) BrMaterialColorCfg
 	{

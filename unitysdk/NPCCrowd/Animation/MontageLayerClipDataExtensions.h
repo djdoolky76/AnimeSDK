@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/NPCCrowd/Animation/MontageLayerClipData.h"
 
-#define NPCCROWD_ANIMATION_MONTAGELAYERCLIPDATAEXTENSIONS_GETLAYERCLIPDATA_OFFSET UNITYSDK_OFFSET(0x10030E10)
+#define NPCCROWD_ANIMATION_MONTAGELAYERCLIPDATAEXTENSIONS_GETLAYERCLIPDATA_OFFSET UNITYSDK_OFFSET(0x108032F0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageLayerClipDataExtensions_TypeDefinitionIndex = 53034;
+	inline static constexpr unsigned int MontageLayerClipDataExtensions_TypeDefinitionIndex = 89078;
 
 	class MontageLayerClipDataExtensions : public ::System::Object
 	{

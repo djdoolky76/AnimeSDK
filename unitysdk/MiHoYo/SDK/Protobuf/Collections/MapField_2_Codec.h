@@ -6,7 +6,7 @@ namespace MiHoYo::SDK::Protobuf { template <typename T> class FieldCodec_1; }
 
 namespace MiHoYo::SDK::Protobuf::Collections
 {
-	inline static constexpr unsigned int MapField_2_Codec_TypeDefinitionIndex = 28640;
+	inline static constexpr unsigned int MapField_2_Codec_TypeDefinitionIndex = 29536;
 
 	template <typename T1, typename T2>
 	class MapField_2_Codec : public ::System::Object

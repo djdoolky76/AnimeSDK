@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LLCDNGJDBDO.h"
+#include "unitysdk/Share/EItemType.h"
+
+class LHBJBALOCAD;
+class NCADIOKJGCI;
+class PCEIGBOPJIG;
+
+#define EFMBFILPKHB_EPACKBFMNMK_OFFSET UNITYSDK_OFFSET(0x17CE4D10)
+#define EFMBFILPKHB_ICDHHGIPELP_OFFSET UNITYSDK_OFFSET(0x17CE4DA0)
+#define EFMBFILPKHB_LACFDIDHBAM_OFFSET UNITYSDK_OFFSET(0x17CE4C40)
+#define EFMBFILPKHB_MHCMFLOFBOG_OFFSET UNITYSDK_OFFSET(0x17CE4C50)
+#define EFMBFILPKHB__CTOR_OFFSET UNITYSDK_OFFSET(0x17CE4BD0)
+
+inline static constexpr unsigned int EFMBFILPKHB_TypeDefinitionIndex = 55526;
+
+class EFMBFILPKHB : public ::LLCDNGJDBDO
+{
+public:
+	::PCEIGBOPJIG* DEFCEHLPIPL; // 0x70
+
+	::System::Void _ctor(::System::UInt64 EFMGFJKLPOH, ::System::Int32 CPHJOACCOKO, ::NCADIOKJGCI* HBJOMBHDEDL, ::System::Int32 FAMHCMKDHNF)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::Int32, ::NCADIOKJGCI*, ::System::Int32))((::PBYTE)hIl2Cpp + EFMBFILPKHB__CTOR_OFFSET))(this, EFMGFJKLPOH, CPHJOACCOKO, HBJOMBHDEDL, FAMHCMKDHNF);
+	}
+
+	::Share::EItemType LACFDIDHBAM()
+	{
+		return ((::Share::EItemType(*)(::PVOID))((::PBYTE)hIl2Cpp + EFMBFILPKHB_LACFDIDHBAM_OFFSET))(this);
+	}
+
+	::System::Void MHCMFLOFBOG(::LHBJBALOCAD* BABNIKIAOHL)
+	{
+		return ((::System::Void(*)(::PVOID, ::LHBJBALOCAD*))((::PBYTE)hIl2Cpp + EFMBFILPKHB_MHCMFLOFBOG_OFFSET))(this, BABNIKIAOHL);
+	}
+
+	::System::Void EPACKBFMNMK(::LHBJBALOCAD* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::LHBJBALOCAD*))((::PBYTE)hIl2Cpp + EFMBFILPKHB_EPACKBFMNMK_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Boolean ICDHHGIPELP()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EFMBFILPKHB_ICDHHGIPELP_OFFSET))(this);
+	}
+};

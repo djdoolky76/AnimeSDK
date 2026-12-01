@@ -3,7 +3,7 @@
 
 namespace DG::Tweening::Core::Enums
 {
-	inline static constexpr unsigned int OperationType_TypeDefinitionIndex = 28040;
+	inline static constexpr unsigned int OperationType_TypeDefinitionIndex = 28936;
 
 	enum class OperationType : ::System::Int32
 	{

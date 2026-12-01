@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MATHHELPER_GETDIGITVALUEBYINDEX_OFFSET UNITYSDK_OFFSET(0xFA84140)
+#define MATHHELPER_GETDIGITVALUEBYINDEX_OFFSET UNITYSDK_OFFSET(0x12570080)
 
-inline static constexpr unsigned int MathHelper_TypeDefinitionIndex = 69397;
+inline static constexpr unsigned int MathHelper_TypeDefinitionIndex = 77201;
 
 class MathHelper : public ::System::Object
 {

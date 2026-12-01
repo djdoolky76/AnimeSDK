@@ -8,7 +8,7 @@ namespace Foundation { template <typename T> class IBehaviorBlender_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BehaviorManager_1_TypeDefinitionIndex = 8985;
+	inline static constexpr unsigned int BehaviorManager_1_TypeDefinitionIndex = 8824;
 
 	template <typename T>
 	class BehaviorManager_1 : public ::System::Object

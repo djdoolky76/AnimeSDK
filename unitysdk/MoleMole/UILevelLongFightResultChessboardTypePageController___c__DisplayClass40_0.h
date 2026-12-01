@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UILEVELLONGFIGHTRESULTCHESSBOARDTYPEPAGECONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186B0360)
-#define MOLEMOLE_UILEVELLONGFIGHTRESULTCHESSBOARDTYPEPAGECONTROLLER___C__DISPLAYCLASS40_0__INITCARD_B__0_OFFSET UNITYSDK_OFFSET(0x186B0370)
+#define MOLEMOLE_UILEVELLONGFIGHTRESULTCHESSBOARDTYPEPAGECONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C9DB110)
+#define MOLEMOLE_UILEVELLONGFIGHTRESULTCHESSBOARDTYPEPAGECONTROLLER___C__DISPLAYCLASS40_0__INITCARD_B__0_OFFSET UNITYSDK_OFFSET(0x1C9DB120)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelLongFightResultChessboardTypePageController___c__DisplayClass40_0_TypeDefinitionIndex = 78835;
+	inline static constexpr unsigned int UILevelLongFightResultChessboardTypePageController___c__DisplayClass40_0_TypeDefinitionIndex = 55411;
 
 	class UILevelLongFightResultChessboardTypePageController___c__DisplayClass40_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::HGAJKHIMKJP*>* cardList; // 0x10
+		::System::Collections::Generic::List_1<::LLCDNGJDBDO*>* cardList; // 0x10
 
 		::System::Void _ctor()
 		{

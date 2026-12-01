@@ -3,7 +3,7 @@
 
 namespace MoleMole::Timeline::BaseTimeline
 {
-	inline static constexpr unsigned int BehaviourState_TypeDefinitionIndex = 32318;
+	inline static constexpr unsigned int BehaviourState_TypeDefinitionIndex = 33226;
 
 	enum class BehaviourState : ::System::Int32
 	{

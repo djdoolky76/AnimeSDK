@@ -6,11 +6,11 @@ namespace MoleMole::ExitPerform { class KillTypeExitPerformEventGroup; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_EXITPERFORM_EXITPERFORMEVENTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x103FC9B0)
+#define MOLEMOLE_EXITPERFORM_EXITPERFORMEVENTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11839640)
 
 namespace MoleMole::ExitPerform
 {
-	inline static constexpr unsigned int ExitPerformEventConfig_TypeDefinitionIndex = 53537;
+	inline static constexpr unsigned int ExitPerformEventConfig_TypeDefinitionIndex = 96020;
 
 	class ExitPerformEventConfig : public ::System::Object
 	{

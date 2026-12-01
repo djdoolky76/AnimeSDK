@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HotPotFoodColliderType_TypeDefinitionIndex = 47349;
+	inline static constexpr unsigned int HotPotFoodColliderType_TypeDefinitionIndex = 65669;
 
 	enum class HotPotFoodColliderType : ::System::Int32
 	{
 		Circle = 1,
-		Box = 0,
 		Capsule = 2,
+		Box = 0,
 	};
 }

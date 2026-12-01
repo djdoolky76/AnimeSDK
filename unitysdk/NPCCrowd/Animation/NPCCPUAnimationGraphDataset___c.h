@@ -5,24 +5,24 @@
 namespace NPCCrowd::Animation { class NPCCPUAnimationClipInfo; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define NPCCROWD_ANIMATION_NPCCPUANIMATIONGRAPHDATASET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x105F5010)
-#define NPCCROWD_ANIMATION_NPCCPUANIMATIONGRAPHDATASET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x105F5050)
-#define NPCCROWD_ANIMATION_NPCCPUANIMATIONGRAPHDATASET___C__NPCCROWD_ANIMATION_IANIMATIONLIB_GETANIMATIONS_B__42_0_OFFSET UNITYSDK_OFFSET(0x105F5060)
+#define NPCCROWD_ANIMATION_NPCCPUANIMATIONGRAPHDATASET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x120BA440)
+#define NPCCROWD_ANIMATION_NPCCPUANIMATIONGRAPHDATASET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x120BA480)
+#define NPCCROWD_ANIMATION_NPCCPUANIMATIONGRAPHDATASET___C__NPCCROWD_ANIMATION_IANIMATIONLIB_GETANIMATIONS_B__42_0_OFFSET UNITYSDK_OFFSET(0x120BA490)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCPUAnimationGraphDataset___c_TypeDefinitionIndex = 63258;
+	inline static constexpr unsigned int NPCCPUAnimationGraphDataset___c_TypeDefinitionIndex = 77054;
 
 	class NPCCPUAnimationGraphDataset___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::NPCCrowd::Animation::NPCCPUAnimationClipInfo*, ::System::Int32>** StaticGet___9__42_0()
 		{
-			return (::System::Func_2<::NPCCrowd::Animation::NPCCPUAnimationClipInfo*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NPCCPUAnimationGraphDataset___c_TypeDefinitionIndex)->GetStaticField(0x39BE0);
+			return (::System::Func_2<::NPCCrowd::Animation::NPCCPUAnimationClipInfo*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NPCCPUAnimationGraphDataset___c_TypeDefinitionIndex)->GetStaticField(0x3C9C0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NPCCPUAnimationGraphDataset___c_TypeDefinitionIndex)->GetStaticField(0x39BE8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NPCCPUAnimationGraphDataset___c_TypeDefinitionIndex)->GetStaticField(0x3C9C8);
 		}
 
 		static ::System::Void _cctor()

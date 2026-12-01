@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_TARGETVALUEMODULEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x118E52E0)
+#define MOLEMOLE_CONFIG_TARGETVALUEMODULEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E26DE0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int TargetValueModuleBase_TypeDefinitionIndex = 55400;
+	inline static constexpr unsigned int TargetValueModuleBase_TypeDefinitionIndex = 68190;
 
 	class TargetValueModuleBase : public ::System::Object
 	{

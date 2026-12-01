@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define MOLEMOLE_TIMELINE_PLAYSPEEDBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1A728BE0)
+#define MOLEMOLE_TIMELINE_PLAYSPEEDBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1D9393C0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int PlaySpeedBehaviour_TypeDefinitionIndex = 39047;
+	inline static constexpr unsigned int PlaySpeedBehaviour_TypeDefinitionIndex = 63004;
 
 	class PlaySpeedBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

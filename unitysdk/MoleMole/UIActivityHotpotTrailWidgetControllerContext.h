@@ -5,19 +5,18 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIACTIVITYHOTPOTTRAILWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x188558D0)
+#define MOLEMOLE_UIACTIVITYHOTPOTTRAILWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0F3640)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotpotTrailWidgetControllerContext_TypeDefinitionIndex = 86373;
+	inline static constexpr unsigned int UIActivityHotpotTrailWidgetControllerContext_TypeDefinitionIndex = 56876;
 
 	class UIActivityHotpotTrailWidgetControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* WorldTargetPositions; // 0x28
-		::System::Boolean HighOrLow; // 0x30
-		::System::Byte _padding0[0x3];
-		::UnityEngine::Vector3 WorldSourcePosition; // 0x34
+		::UnityEngine::Vector3 WorldSourcePosition; // 0x30
+		::System::Boolean HighOrLow; // 0x3C
 
 		::System::Void _ctor()
 		{

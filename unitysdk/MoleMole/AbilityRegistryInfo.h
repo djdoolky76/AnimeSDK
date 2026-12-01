@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_ABILITYREGISTRYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x18B61C00)
+#define MOLEMOLE_ABILITYREGISTRYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x15696740)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbilityRegistryInfo_TypeDefinitionIndex = 86126;
+	inline static constexpr unsigned int AbilityRegistryInfo_TypeDefinitionIndex = 67411;
 
 	class AbilityRegistryInfo : public ::System::Object
 	{

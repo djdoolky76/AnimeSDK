@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class FBHPDPBIGPK;
-class IDGDIFDMIDP;
+class ANBNOOBJMOD;
+class MAKPIILJADI;
 
-#define MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17094010)
+#define MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x196B1B10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendChatPopWindowController_Context_TypeDefinitionIndex = 77448;
+	inline static constexpr unsigned int UIFriendChatPopWindowController_Context_TypeDefinitionIndex = 44499;
 
 	class UIFriendChatPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::IDGDIFDMIDP* CircleDataExt; // 0x28
-		::FBHPDPBIGPK* friendBriefInfo; // 0x30
+		::ANBNOOBJMOD* friendBriefInfo; // 0x28
+		::MAKPIILJADI* CircleDataExt; // 0x30
 
 		::System::Void _ctor()
 		{

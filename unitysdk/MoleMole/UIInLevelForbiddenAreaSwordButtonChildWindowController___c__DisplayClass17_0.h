@@ -4,19 +4,19 @@
 
 namespace MoleMole { class UIInLevelForbiddenAreaSwordButtonChildWindowController; }
 
-#define MOLEMOLE_UIINLEVELFORBIDDENAREASWORDBUTTONCHILDWINDOWCONTROLLER___C__DISPLAYCLASS17_0__CLOSECOMMONBUTTON_B__0_OFFSET UNITYSDK_OFFSET(0x1901ECF0)
-#define MOLEMOLE_UIINLEVELFORBIDDENAREASWORDBUTTONCHILDWINDOWCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1901ECE0)
+#define MOLEMOLE_UIINLEVELFORBIDDENAREASWORDBUTTONCHILDWINDOWCONTROLLER___C__DISPLAYCLASS17_0__CLOSECOMMONBUTTON_B__0_OFFSET UNITYSDK_OFFSET(0x19E75210)
+#define MOLEMOLE_UIINLEVELFORBIDDENAREASWORDBUTTONCHILDWINDOWCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19E75200)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelForbiddenAreaSwordButtonChildWindowController___c__DisplayClass17_0_TypeDefinitionIndex = 92977;
+	inline static constexpr unsigned int UIInLevelForbiddenAreaSwordButtonChildWindowController___c__DisplayClass17_0_TypeDefinitionIndex = 73058;
 
 	class UIInLevelForbiddenAreaSwordButtonChildWindowController___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIInLevelForbiddenAreaSwordButtonChildWindowController* __4__this; // 0x10
-		::System::Boolean ignoreAnim; // 0x18
-		::System::Boolean checkCache; // 0x19
+		::System::Boolean checkCache; // 0x18
+		::System::Boolean ignoreAnim; // 0x19
 
 		::System::Void _ctor()
 		{

@@ -4,12 +4,12 @@
 
 namespace NPCCrowd { class NPCPathGraphManager; }
 
-#define NPCCROWD_NPCPATHGRAPHMANAGER___C__DISPLAYCLASS71_0__CTOR_OFFSET UNITYSDK_OFFSET(0xFD3A5D0)
-#define NPCCROWD_NPCPATHGRAPHMANAGER___C__DISPLAYCLASS71_0__HIDEGRAPHNPC_B__0_OFFSET UNITYSDK_OFFSET(0xFD3A5E0)
+#define NPCCROWD_NPCPATHGRAPHMANAGER___C__DISPLAYCLASS71_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1204C060)
+#define NPCCROWD_NPCPATHGRAPHMANAGER___C__DISPLAYCLASS71_0__HIDEGRAPHNPC_B__0_OFFSET UNITYSDK_OFFSET(0x1204C070)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPathGraphManager___c__DisplayClass71_0_TypeDefinitionIndex = 71335;
+	inline static constexpr unsigned int NPCPathGraphManager___c__DisplayClass71_0_TypeDefinitionIndex = 49061;
 
 	class NPCPathGraphManager___c__DisplayClass71_0 : public ::System::Object
 	{

@@ -5,19 +5,19 @@
 namespace MoleMole { class UIInLevelFriendCardContext; }
 namespace MoleMole { class UIInLevelFriendCardRowWidgetController; }
 
-#define MOLEMOLE_UIINLEVELFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2A1EA0)
-#define MOLEMOLE_UIINLEVELFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__ONBANBTNCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1A2A1EB0)
-#define MOLEMOLE_UIINLEVELFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__ONBANBTNCALLBACK_B__1_OFFSET UNITYSDK_OFFSET(0x1A2A1F10)
+#define MOLEMOLE_UIINLEVELFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA92F90)
+#define MOLEMOLE_UIINLEVELFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__ONBANBTNCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1BA92FA0)
+#define MOLEMOLE_UIINLEVELFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__ONBANBTNCALLBACK_B__1_OFFSET UNITYSDK_OFFSET(0x1BA93000)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelFriendCardRowWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 64336;
+	inline static constexpr unsigned int UIInLevelFriendCardRowWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 81638;
 
 	class UIInLevelFriendCardRowWidgetController___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIInLevelFriendCardRowWidgetController* __4__this; // 0x10
-		::MoleMole::UIInLevelFriendCardContext* context; // 0x18
+		::MoleMole::UIInLevelFriendCardContext* context; // 0x10
+		::MoleMole::UIInLevelFriendCardRowWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

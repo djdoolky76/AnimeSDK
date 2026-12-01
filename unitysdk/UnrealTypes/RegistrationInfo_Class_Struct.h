@@ -7,24 +7,24 @@ namespace UnrealTypes { class Class; }
 namespace UnrealTypes { class ClassParams; }
 namespace UnrealTypes { class Object; }
 
-#define UNREALTYPES_REGISTRATIONINFO_CLASS_STRUCT_CONSTRUCTOR_OFFSET UNITYSDK_OFFSET(0x1E2B45E0)
-#define UNREALTYPES_REGISTRATIONINFO_CLASS_STRUCT_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1E2B4790)
-#define UNREALTYPES_REGISTRATIONINFO_CLASS_STRUCT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2B4630)
+#define UNREALTYPES_REGISTRATIONINFO_CLASS_STRUCT_CONSTRUCTOR_OFFSET UNITYSDK_OFFSET(0x1F7522D0)
+#define UNREALTYPES_REGISTRATIONINFO_CLASS_STRUCT_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1F752480)
+#define UNREALTYPES_REGISTRATIONINFO_CLASS_STRUCT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F752320)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int RegistrationInfo_Class_Struct_TypeDefinitionIndex = 27746;
+	inline static constexpr unsigned int RegistrationInfo_Class_Struct_TypeDefinitionIndex = 28640;
 
 	class RegistrationInfo_Class_Struct : public ::System::Object
 	{
 	public:
-		static ::UnrealTypes::ClassParams** StaticGet_ClassParams()
-		{
-			return (::UnrealTypes::ClassParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_Struct_TypeDefinitionIndex)->GetStaticField(0x25110);
-		}
 		static ::UnrealTypes::Class** StaticGet_Class()
 		{
-			return (::UnrealTypes::Class**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_Struct_TypeDefinitionIndex)->GetStaticField(0x25118);
+			return (::UnrealTypes::Class**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_Struct_TypeDefinitionIndex)->GetStaticField(0x26500);
+		}
+		static ::UnrealTypes::ClassParams** StaticGet_ClassParams()
+		{
+			return (::UnrealTypes::ClassParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_Struct_TypeDefinitionIndex)->GetStaticField(0x26508);
 		}
 
 		static ::System::Void _cctor()

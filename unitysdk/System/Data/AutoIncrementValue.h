@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_DATA_AUTOINCREMENTVALUE_CLONE_OFFSET UNITYSDK_OFFSET(0x1F988D00)
-#define SYSTEM_DATA_AUTOINCREMENTVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F988EE0)
+#define SYSTEM_DATA_AUTOINCREMENTVALUE_CLONE_OFFSET UNITYSDK_OFFSET(0x210F5680)
+#define SYSTEM_DATA_AUTOINCREMENTVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x210F5860)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int AutoIncrementValue_TypeDefinitionIndex = 37226;
+	inline static constexpr unsigned int AutoIncrementValue_TypeDefinitionIndex = 38144;
 
 	class AutoIncrementValue : public ::System::Object
 	{

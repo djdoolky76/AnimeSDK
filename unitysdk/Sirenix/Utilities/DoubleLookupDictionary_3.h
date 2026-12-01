@@ -5,7 +5,7 @@ namespace System::Collections::Generic { template <typename T> class IEqualityCo
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int DoubleLookupDictionary_3_TypeDefinitionIndex = 6488;
+	inline static constexpr unsigned int DoubleLookupDictionary_3_TypeDefinitionIndex = 6491;
 
 	template <typename T1, typename T2, typename T3>
 	class DoubleLookupDictionary_3

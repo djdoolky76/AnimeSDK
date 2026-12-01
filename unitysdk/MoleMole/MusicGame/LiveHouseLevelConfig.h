@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GMGEOIEOJBH.h"
+#include "unitysdk/JBOJGDMNHKI.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_MUSICGAME_LIVEHOUSELEVELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1249ACB0)
+#define MOLEMOLE_MUSICGAME_LIVEHOUSELEVELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14810CE0)
 
 namespace MoleMole::MusicGame
 {
-	inline static constexpr unsigned int LiveHouseLevelConfig_TypeDefinitionIndex = 66050;
+	inline static constexpr unsigned int LiveHouseLevelConfig_TypeDefinitionIndex = 42356;
 
 	class LiveHouseLevelConfig : public ::System::Object
 	{
@@ -16,7 +16,7 @@ namespace MoleMole::MusicGame
 		::System::Boolean IsDisableResultUI; // 0x11
 		::System::Boolean IsDisableSkill; // 0x12
 		::System::Byte _padding0[0x1];
-		::GMGEOIEOJBH ExitType; // 0x14
+		::JBOJGDMNHKI ExitType; // 0x14
 
 		::System::Void _ctor()
 		{

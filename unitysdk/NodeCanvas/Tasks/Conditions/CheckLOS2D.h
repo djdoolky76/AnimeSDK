@@ -8,21 +8,21 @@ namespace System { class String; }
 namespace UnityEngine { class Collider2D; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_TASKS_CONDITIONS_CHECKLOS2D_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EF5B260)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKLOS2D_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1EF5B2C0)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKLOS2D_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x1EF5B8B0)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKLOS2D__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF5BBD0)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKLOS2D_GET_INFO_OFFSET UNITYSDK_OFFSET(0x2061BBF0)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKLOS2D_ONCHECK_OFFSET UNITYSDK_OFFSET(0x2061BC50)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKLOS2D_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x2061C240)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKLOS2D__CTOR_OFFSET UNITYSDK_OFFSET(0x2061C560)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CheckLOS2D_TypeDefinitionIndex = 30912;
+	inline static constexpr unsigned int CheckLOS2D_TypeDefinitionIndex = 30877;
 
 	class CheckLOS2D
 	{
 	public:
 		::NodeCanvas::Framework::BBParameter_1<::System::Single>* saveDistanceAs; // 0x60
-		::Il2CppArray<::UnityEngine::RaycastHit2D>* hits; // 0x68
-		::UnityEngine::Collider2D* agentCollider; // 0x70
+		::UnityEngine::Collider2D* agentCollider; // 0x68
+		::Il2CppArray<::UnityEngine::RaycastHit2D>* hits; // 0x70
 		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::LayerMask>* layerMask; // 0x78
 		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::GameObject*>* LOSTarget; // 0x80
 

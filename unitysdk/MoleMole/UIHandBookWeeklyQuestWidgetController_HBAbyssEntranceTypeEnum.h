@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookWeeklyQuestWidgetController_HBAbyssEntranceTypeEnum_TypeDefinitionIndex = 68156;
+	inline static constexpr unsigned int UIHandBookWeeklyQuestWidgetController_HBAbyssEntranceTypeEnum_TypeDefinitionIndex = 70474;
 
 	enum class UIHandBookWeeklyQuestWidgetController_HBAbyssEntranceTypeEnum : ::System::Int32
 	{

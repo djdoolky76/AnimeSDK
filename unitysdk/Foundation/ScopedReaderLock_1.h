@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ScopedReaderLock_1_TypeDefinitionIndex = 8874;
+	inline static constexpr unsigned int ScopedReaderLock_1_TypeDefinitionIndex = 8954;
 
 	template <typename T>
 	struct alignas(8) ScopedReaderLock_1

@@ -4,14 +4,14 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x1FB815F0)
-#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_COMBINE_OFFSET UNITYSDK_OFFSET(0x1FB81450)
-#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB80600)
-#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7FB00)
+#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x212DACE0)
+#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_COMBINE_OFFSET UNITYSDK_OFFSET(0x212DAB40)
+#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212D9D20)
+#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9200)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int PropertyGroupAttribute_TypeDefinitionIndex = 7351;
+	inline static constexpr unsigned int PropertyGroupAttribute_TypeDefinitionIndex = 7356;
 
 	class PropertyGroupAttribute : public ::System::Attribute
 	{
@@ -20,8 +20,8 @@ namespace Sirenix::OdinInspector
 		::System::String* VisibleIf; // 0x18
 		::System::String* GroupID; // 0x20
 		::System::Single Order; // 0x28
-		::System::Boolean HideWhenChildrenAreInvisible; // 0x2C
-		::System::Boolean AnimateVisibility; // 0x2D
+		::System::Boolean AnimateVisibility; // 0x2C
+		::System::Boolean HideWhenChildrenAreInvisible; // 0x2D
 
 		::System::Void _ctor(::System::String* groupId, ::System::Single order)
 		{

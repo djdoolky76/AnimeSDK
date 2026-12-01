@@ -6,12 +6,12 @@ namespace MiHoYo::SDK { class NetworkResponseModelEx; }
 namespace MiHoYo::SDK::Win { class LoginManager; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS83_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF481C0)
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS83_0__REQUESTLOGINBYGOOGLE_B__1_OFFSET UNITYSDK_OFFSET(0x1CF481D0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS83_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E327CD0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS83_0__REQUESTLOGINBYGOOGLE_B__1_OFFSET UNITYSDK_OFFSET(0x1E327CE0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass83_0_TypeDefinitionIndex = 20752;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass83_0_TypeDefinitionIndex = 21346;
 
 	class LoginManager___c__DisplayClass83_0 : public ::System::Object
 	{

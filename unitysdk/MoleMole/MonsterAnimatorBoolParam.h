@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonsterAnimatorBoolParam_TypeDefinitionIndex = 80114;
+	inline static constexpr unsigned int MonsterAnimatorBoolParam_TypeDefinitionIndex = 43734;
 
 	struct alignas(8) MonsterAnimatorBoolParam
 	{

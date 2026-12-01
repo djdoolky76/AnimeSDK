@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLOWCANVAS_NODES_INTEGERSNAP_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EA56CC0)
-#define FLOWCANVAS_NODES_INTEGERSNAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA56D80)
+#define FLOWCANVAS_NODES_INTEGERSNAP_INVOKE_OFFSET UNITYSDK_OFFSET(0x20177690)
+#define FLOWCANVAS_NODES_INTEGERSNAP__CTOR_OFFSET UNITYSDK_OFFSET(0x20177750)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int IntegerSnap_TypeDefinitionIndex = 29844;
+	inline static constexpr unsigned int IntegerSnap_TypeDefinitionIndex = 30412;
 
 	class IntegerSnap
 	{

@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_ANIMCURVEPARAM_ISVALID_OFFSET UNITYSDK_OFFSET(0xFAA1EE0)
-#define MOLEMOLE_CONFIG_ANIMCURVEPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0xFAA1F40)
+#define MOLEMOLE_CONFIG_ANIMCURVEPARAM_ISVALID_OFFSET UNITYSDK_OFFSET(0x1258E9D0)
+#define MOLEMOLE_CONFIG_ANIMCURVEPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1258EA30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimCurveParam_TypeDefinitionIndex = 92027;
+	inline static constexpr unsigned int AnimCurveParam_TypeDefinitionIndex = 52600;
 
 	class AnimCurveParam : public ::System::Object
 	{

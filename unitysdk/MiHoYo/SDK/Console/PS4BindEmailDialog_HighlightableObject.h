@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Console
 {
-	inline static constexpr unsigned int PS4BindEmailDialog_HighlightableObject_TypeDefinitionIndex = 20314;
+	inline static constexpr unsigned int PS4BindEmailDialog_HighlightableObject_TypeDefinitionIndex = 20908;
 
 	enum class PS4BindEmailDialog_HighlightableObject : ::System::Int32
 	{

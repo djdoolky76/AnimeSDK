@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class KFPKNGNFJNO;
+class IFBADIPCAKO;
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0xE542DD0)
+#define MOLEMOLE_UIZENKOVTASKDETAILWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17395D30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovTaskDetailWidgetController_Context_TypeDefinitionIndex = 92939;
+	inline static constexpr unsigned int UIZenkovTaskDetailWidgetController_Context_TypeDefinitionIndex = 47845;
 
 	class UIZenkovTaskDetailWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::KFPKNGNFJNO* QuestData; // 0x28
-		::System::Action_1<::System::Int32>* AfterTrackTaskRefresh; // 0x30
+		::System::Action_1<::System::Int32>* AfterTrackTaskRefresh; // 0x28
+		::IFBADIPCAKO* QuestData; // 0x30
 
 		::System::Void _ctor()
 		{

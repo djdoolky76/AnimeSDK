@@ -3,12 +3,12 @@
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int AimController_AimJointType_TypeDefinitionIndex = 36876;
+	inline static constexpr unsigned int AimController_AimJointType_TypeDefinitionIndex = 37729;
 
 	enum class AimController_AimJointType : ::System::Int32
 	{
 		HingerYawPitch = 2,
-		Spherical = 1,
 		None = 0,
+		Spherical = 1,
 	};
 }

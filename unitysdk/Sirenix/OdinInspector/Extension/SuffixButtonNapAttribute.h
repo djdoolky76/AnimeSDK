@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_EXTENSION_SUFFIXBUTTONNAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x18AE6190)
+#define SIRENIX_ODININSPECTOR_EXTENSION_SUFFIXBUTTONNAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x150E4280)
 
 namespace Sirenix::OdinInspector::Extension
 {
-	inline static constexpr unsigned int SuffixButtonNapAttribute_TypeDefinitionIndex = 8652;
+	inline static constexpr unsigned int SuffixButtonNapAttribute_TypeDefinitionIndex = 7857;
 
 	class SuffixButtonNapAttribute : public ::System::Attribute
 	{

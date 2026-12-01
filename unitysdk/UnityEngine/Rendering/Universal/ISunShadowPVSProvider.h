@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ISunShadowPVSProvider_TypeDefinitionIndex = 26151;
+	inline static constexpr unsigned int ISunShadowPVSProvider_TypeDefinitionIndex = 27297;
 
 	class ISunShadowPVSProvider
 	{

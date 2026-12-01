@@ -7,17 +7,17 @@
 namespace Sirenix::OdinInspector { template <typename T> class ValueDropdownList_1; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGGACHAPERFORMANCESUMMON__CCTOR_OFFSET UNITYSDK_OFFSET(0xFAC6700)
+#define MOLEMOLE_CONFIG_CONFIGGACHAPERFORMANCESUMMON__CCTOR_OFFSET UNITYSDK_OFFSET(0x125B6BC0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigGachaPerformanceSummon_TypeDefinitionIndex = 80602;
+	inline static constexpr unsigned int ConfigGachaPerformanceSummon_TypeDefinitionIndex = 96311;
 
 	struct alignas(8) ConfigGachaPerformanceSummon
 	{
 		static ::Sirenix::OdinInspector::ValueDropdownList_1<::MoleMole::Config::EntityType>** StaticGet_OnUIEntityTypeDropDown()
 		{
-			return (::Sirenix::OdinInspector::ValueDropdownList_1<::MoleMole::Config::EntityType>**)Il2CppClass::FromTypeDefinitionIndex(ConfigGachaPerformanceSummon_TypeDefinitionIndex)->GetStaticField(0x516A0);
+			return (::Sirenix::OdinInspector::ValueDropdownList_1<::MoleMole::Config::EntityType>**)Il2CppClass::FromTypeDefinitionIndex(ConfigGachaPerformanceSummon_TypeDefinitionIndex)->GetStaticField(0x55040);
 		}
 		::MoleMole::Config::EntityType UIEntityType; // 0x10
 		::System::Int32 CharacterTemplateID; // 0x14

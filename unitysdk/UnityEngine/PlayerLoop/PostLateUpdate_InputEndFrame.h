@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_InputEndFrame_TypeDefinitionIndex = 5660;
+	inline static constexpr unsigned int PostLateUpdate_InputEndFrame_TypeDefinitionIndex = 5663;
 
 	struct alignas(4) PostLateUpdate_InputEndFrame
 	{

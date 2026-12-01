@@ -3,15 +3,15 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIComicPageController_ComicUIState_TypeDefinitionIndex = 84238;
+	inline static constexpr unsigned int UIComicPageController_ComicUIState_TypeDefinitionIndex = 72489;
 
 	enum class UIComicPageController_ComicUIState : ::System::Byte
 	{
-		SwitchScenePlaying = 2,
-		FadeOut = 5,
+		FadeIn = 1,
 		Playing = 3,
 		TurnPage = 4,
-		FadeIn = 1,
 		None = 0,
+		FadeOut = 5,
+		SwitchScenePlaying = 2,
 	};
 }

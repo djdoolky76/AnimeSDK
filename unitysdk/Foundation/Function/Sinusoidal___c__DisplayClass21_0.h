@@ -4,7 +4,7 @@
 
 namespace Foundation::Function
 {
-	inline static constexpr unsigned int Sinusoidal___c__DisplayClass21_0_TypeDefinitionIndex = 9050;
+	inline static constexpr unsigned int Sinusoidal___c__DisplayClass21_0_TypeDefinitionIndex = 9138;
 
 	struct alignas(4) Sinusoidal___c__DisplayClass21_0
 	{

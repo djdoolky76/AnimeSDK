@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/GalGame/GalPlayableNodeBase.h"
 
-#define MOLEMOLE_GALGAME_GALSWITCHMAINCITYBGMNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1357C160)
+#define MOLEMOLE_GALGAME_GALSWITCHMAINCITYBGMNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x150FF340)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalSwitchMaincityBGMNode_TypeDefinitionIndex = 50610;
+	inline static constexpr unsigned int GalSwitchMaincityBGMNode_TypeDefinitionIndex = 91675;
 
 	class GalSwitchMaincityBGMNode : public ::MoleMole::GalGame::GalPlayableNodeBase
 	{

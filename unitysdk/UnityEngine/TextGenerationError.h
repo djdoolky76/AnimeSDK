@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TextGenerationError_TypeDefinitionIndex = 6370;
+	inline static constexpr unsigned int TextGenerationError_TypeDefinitionIndex = 6373;
 
 	enum class TextGenerationError : ::System::Int32
 	{

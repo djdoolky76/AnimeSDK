@@ -4,7 +4,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ParticleLightsCullingOptions_TypeDefinitionIndex = 5707;
+	inline static constexpr unsigned int ParticleLightsCullingOptions_TypeDefinitionIndex = 5710;
 
 	struct alignas(4) ParticleLightsCullingOptions
 	{

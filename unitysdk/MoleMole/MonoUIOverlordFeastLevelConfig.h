@@ -6,12 +6,12 @@ namespace MoleMole { class MonoUIOverlordFeastLevelConfig_LevelUpgradeConfig; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOUIOVERLORDFEASTLEVELCONFIG_GETCONFIGITEM_OFFSET UNITYSDK_OFFSET(0x10444AD0)
-#define MOLEMOLE_MONOUIOVERLORDFEASTLEVELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10444C20)
+#define MOLEMOLE_MONOUIOVERLORDFEASTLEVELCONFIG_GETCONFIGITEM_OFFSET UNITYSDK_OFFSET(0x11895A00)
+#define MOLEMOLE_MONOUIOVERLORDFEASTLEVELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11895B50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUIOverlordFeastLevelConfig_TypeDefinitionIndex = 88945;
+	inline static constexpr unsigned int MonoUIOverlordFeastLevelConfig_TypeDefinitionIndex = 87191;
 
 	class MonoUIOverlordFeastLevelConfig : public ::UnityEngine::MonoBehaviour
 	{
@@ -25,9 +25,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOUIOVERLORDFEASTLEVELCONFIG__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::MonoUIOverlordFeastLevelConfig_LevelUpgradeConfig* GetConfigItem(::System::Int32 MOBNMDEDJIP)
+		::MoleMole::MonoUIOverlordFeastLevelConfig_LevelUpgradeConfig* GetConfigItem(::System::Int32 AFIGEKDGGDN)
 		{
-			return ((::MoleMole::MonoUIOverlordFeastLevelConfig_LevelUpgradeConfig*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOUIOVERLORDFEASTLEVELCONFIG_GETCONFIGITEM_OFFSET))(this, MOBNMDEDJIP);
+			return ((::MoleMole::MonoUIOverlordFeastLevelConfig_LevelUpgradeConfig*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOUIOVERLORDFEASTLEVELCONFIG_GETCONFIGITEM_OFFSET))(this, AFIGEKDGGDN);
 		}
 	};
 }

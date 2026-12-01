@@ -14,12 +14,12 @@ namespace System::Reflection { class MethodInfo; }
 namespace System::Runtime::Serialization { class SerializationInfo; }
 namespace System::Security { class IPermission; }
 
-#define SYSTEM_SECURITY_SECURITYEXCEPTION_GETOBJECTDATA_OFFSET UNITYSDK_OFFSET(0x1CC4B660)
-#define SYSTEM_SECURITY_SECURITYEXCEPTION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1CC4B7A0)
-#define SYSTEM_SECURITY_SECURITYEXCEPTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1CC4B210)
-#define SYSTEM_SECURITY_SECURITYEXCEPTION__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1CC4B430)
-#define SYSTEM_SECURITY_SECURITYEXCEPTION__CTOR_3_OFFSET UNITYSDK_OFFSET(0x1CC4B5D0)
-#define SYSTEM_SECURITY_SECURITYEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC4B370)
+#define SYSTEM_SECURITY_SECURITYEXCEPTION_GETOBJECTDATA_OFFSET UNITYSDK_OFFSET(0x1E3A9FC0)
+#define SYSTEM_SECURITY_SECURITYEXCEPTION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E3AA100)
+#define SYSTEM_SECURITY_SECURITYEXCEPTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E3A9B70)
+#define SYSTEM_SECURITY_SECURITYEXCEPTION__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1E3A9D90)
+#define SYSTEM_SECURITY_SECURITYEXCEPTION__CTOR_3_OFFSET UNITYSDK_OFFSET(0x1E3A9F30)
+#define SYSTEM_SECURITY_SECURITYEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3A9CD0)
 
 namespace System::Security
 {
@@ -29,18 +29,18 @@ namespace System::Security
 	{
 	public:
 		::System::Security::IPermission* _firstperm; // 0x88
-		::System::String* _refused; // 0x90
-		::System::Object* _denyset; // 0x98
+		::System::String* _granted; // 0x90
+		::System::String* _refused; // 0x98
 		::System::String* _url; // 0xA0
-		::System::String* _granted; // 0xA8
+		::System::Object* _demanded; // 0xA8
 		::System::Reflection::AssemblyName* _assembly; // 0xB0
-		::System::String* permissionState; // 0xB8
-		::System::Object* _demanded; // 0xC0
-		::System::Type* permissionType; // 0xC8
-		::System::Reflection::MethodInfo* _method; // 0xD0
-		::System::Object* _permitset; // 0xD8
-		::System::Security::SecurityZone _zone; // 0xE0
-		::System::Security::Permissions::SecurityAction _action; // 0xE4
+		::System::Object* _denyset; // 0xB8
+		::System::Type* permissionType; // 0xC0
+		::System::Reflection::MethodInfo* _method; // 0xC8
+		::System::Object* _permitset; // 0xD0
+		::System::String* permissionState; // 0xD8
+		::System::Security::Permissions::SecurityAction _action; // 0xE0
+		::System::Security::SecurityZone _zone; // 0xE4
 
 		::System::Void _ctor()
 		{

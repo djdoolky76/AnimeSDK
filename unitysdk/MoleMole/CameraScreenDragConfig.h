@@ -6,12 +6,12 @@
 
 namespace MoleMole::Cameras { class CameraTrackSetting; }
 
-#define MOLEMOLE_CAMERASCREENDRAGCONFIG_GETTRACK_OFFSET UNITYSDK_OFFSET(0xFA8AA90)
-#define MOLEMOLE_CAMERASCREENDRAGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xFA8AFC0)
+#define MOLEMOLE_CAMERASCREENDRAGCONFIG_GETTRACK_OFFSET UNITYSDK_OFFSET(0x125784F0)
+#define MOLEMOLE_CAMERASCREENDRAGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12578A20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraScreenDragConfig_TypeDefinitionIndex = 70644;
+	inline static constexpr unsigned int CameraScreenDragConfig_TypeDefinitionIndex = 89666;
 
 	class CameraScreenDragConfig : public ::System::Object
 	{

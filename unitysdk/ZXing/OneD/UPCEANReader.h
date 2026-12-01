@@ -8,48 +8,48 @@ namespace System::Text { class StringBuilder; }
 namespace ZXing::OneD { class EANManufacturerOrgSupport; }
 namespace ZXing::OneD { class UPCEANExtensionSupport; }
 
-#define ZXING_ONED_UPCEANREADER_CHECKSTANDARDUPCEANCHECKSUM_OFFSET UNITYSDK_OFFSET(0x1C31C310)
-#define ZXING_ONED_UPCEANREADER_GETSTANDARDUPCEANCHECKSUM_OFFSET UNITYSDK_OFFSET(0x1C31C070)
-#define ZXING_ONED_UPCEANREADER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C3221E0)
-#define ZXING_ONED_UPCEANREADER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C31B1C0)
+#define ZXING_ONED_UPCEANREADER_CHECKSTANDARDUPCEANCHECKSUM_OFFSET UNITYSDK_OFFSET(0x1D7BBCD0)
+#define ZXING_ONED_UPCEANREADER_GETSTANDARDUPCEANCHECKSUM_OFFSET UNITYSDK_OFFSET(0x1D7BBA30)
+#define ZXING_ONED_UPCEANREADER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D7C1BA0)
+#define ZXING_ONED_UPCEANREADER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D7BAB80)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int UPCEANReader_TypeDefinitionIndex = 18617;
+	inline static constexpr unsigned int UPCEANReader_TypeDefinitionIndex = 19189;
 
 	class UPCEANReader : public ::ZXing::OneD::OneDReader
 	{
 	public:
-		static ::Il2CppArray<::System::Int32>** StaticGet_END_PATTERN()
+		static ::Il2CppArray<::System::Int32>** StaticGet_START_END_PATTERN()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x8CF0);
-		}
-		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet_L_AND_G_PATTERNS()
-		{
-			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x8CF8);
-		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_MIDDLE_PATTERN()
-		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x8D00);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x9000);
 		}
 		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet_L_PATTERNS()
 		{
-			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x8D08);
+			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x9008);
 		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_START_END_PATTERN()
+		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet_L_AND_G_PATTERNS()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x8D10);
+			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x9010);
 		}
-		static ::System::Int32* StaticGet_MAX_INDIVIDUAL_VARIANCE()
+		static ::Il2CppArray<::System::Int32>** StaticGet_MIDDLE_PATTERN()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x44B0);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x9018);
+		}
+		static ::Il2CppArray<::System::Int32>** StaticGet_END_PATTERN()
+		{
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x9020);
 		}
 		static ::System::Int32* StaticGet_MAX_AVG_VARIANCE()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x44B4);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x4980);
 		}
-		::System::Text::StringBuilder* decodeRowStringBuffer; // 0x10
-		::ZXing::OneD::EANManufacturerOrgSupport* eanManSupport; // 0x18
+		static ::System::Int32* StaticGet_MAX_INDIVIDUAL_VARIANCE()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UPCEANReader_TypeDefinitionIndex)->GetStaticField(0x4984);
+		}
+		::ZXing::OneD::EANManufacturerOrgSupport* eanManSupport; // 0x10
+		::System::Text::StringBuilder* decodeRowStringBuffer; // 0x18
 		::ZXing::OneD::UPCEANExtensionSupport* extensionReader; // 0x20
 
 		static ::System::Void _cctor()

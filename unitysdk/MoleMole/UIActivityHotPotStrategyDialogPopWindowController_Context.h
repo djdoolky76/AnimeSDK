@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIACTIVITYHOTPOTSTRATEGYDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18854510)
+#define MOLEMOLE_UIACTIVITYHOTPOTSTRATEGYDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0F2270)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotPotStrategyDialogPopWindowController_Context_TypeDefinitionIndex = 43353;
+	inline static constexpr unsigned int UIActivityHotPotStrategyDialogPopWindowController_Context_TypeDefinitionIndex = 76851;
 
 	class UIActivityHotPotStrategyDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

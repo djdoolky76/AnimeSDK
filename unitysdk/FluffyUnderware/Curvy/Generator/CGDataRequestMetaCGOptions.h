@@ -5,22 +5,22 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTMETACGOPTIONS_EQUALS_OFFSET UNITYSDK_OFFSET(0x1E7D8300)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTMETACGOPTIONS_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1E7D8390)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTMETACGOPTIONS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E7D8400)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTMETACGOPTIONS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7D82E0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTMETACGOPTIONS_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FEF7810)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTMETACGOPTIONS_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FEF78A0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTMETACGOPTIONS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FEF7910)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTMETACGOPTIONS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEF77F0)
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int CGDataRequestMetaCGOptions_TypeDefinitionIndex = 37572;
+	inline static constexpr unsigned int CGDataRequestMetaCGOptions_TypeDefinitionIndex = 38628;
 
 	class CGDataRequestMetaCGOptions : public ::FluffyUnderware::Curvy::Generator::CGDataRequestParameter
 	{
 	public:
-		::System::Boolean CheckExtendedUV; // 0x10
-		::System::Boolean CheckMaterialID; // 0x11
-		::System::Boolean IncludeControlPoints; // 0x12
-		::System::Boolean CheckHardEdges; // 0x13
+		::System::Boolean CheckHardEdges; // 0x10
+		::System::Boolean CheckExtendedUV; // 0x11
+		::System::Boolean CheckMaterialID; // 0x12
+		::System::Boolean IncludeControlPoints; // 0x13
 
 		::System::Void _ctor(::System::Boolean checkEdges, ::System::Boolean checkMaterials, ::System::Boolean includeCP, ::System::Boolean extendedUV)
 		{

@@ -3,14 +3,14 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EPerformType_TypeDefinitionIndex = 12361;
+	inline static constexpr unsigned int EPerformType_TypeDefinitionIndex = 10112;
 
 	enum class EPerformType : ::System::Int16
 	{
-		Bubble = 2,
-		EnumCount = 3,
-		None = -1,
 		PlotPlay = 0,
+		Bubble = 2,
+		None = -1,
 		Dialog = 1,
+		EnumCount = 3,
 	};
 }

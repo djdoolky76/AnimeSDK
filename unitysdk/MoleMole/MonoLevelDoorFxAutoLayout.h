@@ -6,14 +6,14 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_FDGCHLAOCDF_OFFSET UNITYSDK_OFFSET(0x1A70D310)
-#define MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_HJJMLKLCCOA_OFFSET UNITYSDK_OFFSET(0x1A70D080)
-#define MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_KNGBPGILEDD_OFFSET UNITYSDK_OFFSET(0x1A70BE00)
-#define MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A70BD90)
+#define MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_BFJPCIMJJJD_OFFSET UNITYSDK_OFFSET(0x13477B50)
+#define MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_IFKLJGALMHL_OFFSET UNITYSDK_OFFSET(0x13477DE0)
+#define MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_KGBBBMCIIJP_OFFSET UNITYSDK_OFFSET(0x13477EE0)
+#define MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT__CTOR_OFFSET UNITYSDK_OFFSET(0x13477AE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoLevelDoorFxAutoLayout_TypeDefinitionIndex = 42487;
+	inline static constexpr unsigned int MonoLevelDoorFxAutoLayout_TypeDefinitionIndex = 74522;
 
 	class MonoLevelDoorFxAutoLayout : public ::UnityEngine::MonoBehaviour
 	{
@@ -38,19 +38,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT__CTOR_OFFSET))(this);
 		}
 
-		::System::Void KNGBPGILEDD()
+		::UnityEngine::GameObject* BFJPCIMJJJD(::UnityEngine::GameObject* KAOEOOLKJKH, ::UnityEngine::Vector3 HAFILHMPANA)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_KNGBPGILEDD_OFFSET))(this);
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_BFJPCIMJJJD_OFFSET))(this, KAOEOOLKJKH, HAFILHMPANA);
 		}
 
-		::UnityEngine::GameObject* HJJMLKLCCOA(::UnityEngine::GameObject* JBFHKFGEKJJ, ::UnityEngine::Vector3 GADABMPMNEM)
+		::System::Void IFKLJGALMHL(::UnityEngine::ParticleSystem* BHENIDDKLLL, ::System::Int32 GFFMHPMPOKP)
 		{
-			return ((::UnityEngine::GameObject*(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_HJJMLKLCCOA_OFFSET))(this, JBFHKFGEKJJ, GADABMPMNEM);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::ParticleSystem*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_IFKLJGALMHL_OFFSET))(this, BHENIDDKLLL, GFFMHPMPOKP);
 		}
 
-		::System::Void FDGCHLAOCDF(::UnityEngine::ParticleSystem* OMLGMJACMAB, ::System::Int32 JHFKDGBCOBA)
+		::System::Void KGBBBMCIIJP()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::ParticleSystem*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_FDGCHLAOCDF_OFFSET))(this, OMLGMJACMAB, JHFKDGBCOBA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLEVELDOORFXAUTOLAYOUT_KGBBBMCIIJP_OFFSET))(this);
 		}
 	};
 }

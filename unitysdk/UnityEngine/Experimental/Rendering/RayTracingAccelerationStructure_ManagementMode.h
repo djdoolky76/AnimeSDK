@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::Rendering
 {
-	inline static constexpr unsigned int RayTracingAccelerationStructure_ManagementMode_TypeDefinitionIndex = 6357;
+	inline static constexpr unsigned int RayTracingAccelerationStructure_ManagementMode_TypeDefinitionIndex = 6360;
 
 	enum class RayTracingAccelerationStructure_ManagementMode : ::System::Int32
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UICURVEPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1F32C0)
+#define UICURVEPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x180558C0)
 
-inline static constexpr unsigned int UICurveParams_TypeDefinitionIndex = 62297;
+inline static constexpr unsigned int UICurveParams_TypeDefinitionIndex = 45157;
 
 class UICurveParams : public ::System::Object
 {

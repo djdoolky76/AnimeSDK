@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int FNPCAbilityPathFollowFragmentV2__PathFollowNodes_e__FixedBuffer_TypeDefinitionIndex = 53418;
+	inline static constexpr unsigned int FNPCAbilityPathFollowFragmentV2__PathFollowNodes_e__FixedBuffer_TypeDefinitionIndex = 94543;
 
 	struct alignas(4) FNPCAbilityPathFollowFragmentV2__PathFollowNodes_e__FixedBuffer
 	{

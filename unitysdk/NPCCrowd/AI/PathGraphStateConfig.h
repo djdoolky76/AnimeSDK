@@ -5,11 +5,11 @@
 namespace NPCCrowd::AI { class SpawnGroupRefList; }
 namespace System { class String; }
 
-#define NPCCROWD_AI_PATHGRAPHSTATECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xFD1E790)
+#define NPCCROWD_AI_PATHGRAPHSTATECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1202FC30)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphStateConfig_TypeDefinitionIndex = 81776;
+	inline static constexpr unsigned int PathGraphStateConfig_TypeDefinitionIndex = 40120;
 
 	class PathGraphStateConfig : public ::System::Object
 	{

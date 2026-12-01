@@ -3,14 +3,14 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EPackageType_TypeDefinitionIndex = 16973;
+	inline static constexpr unsigned int EPackageType_TypeDefinitionIndex = 12941;
 
 	enum class EPackageType : ::System::Int16
 	{
-		DungeonAvatar = 4,
+		EnumCount = 5,
 		Player = 3,
 		Fight = 1,
-		EnumCount = 5,
+		DungeonAvatar = 4,
 		RogueLike = 2,
 	};
 }

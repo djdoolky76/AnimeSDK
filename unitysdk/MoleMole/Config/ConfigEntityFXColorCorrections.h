@@ -7,11 +7,11 @@ namespace MoleMole::Config { class ConfigEntityFXColorCorrection; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYFXCOLORCORRECTIONS__CTOR_OFFSET UNITYSDK_OFFSET(0x16537C30)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFXCOLORCORRECTIONS__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB15AD0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityFXColorCorrections_TypeDefinitionIndex = 87001;
+	inline static constexpr unsigned int ConfigEntityFXColorCorrections_TypeDefinitionIndex = 51385;
 
 	class ConfigEntityFXColorCorrections : public ::Foundation::MihoyoSerializedScriptableObject
 	{

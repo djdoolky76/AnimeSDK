@@ -7,11 +7,11 @@ namespace NPCCrowd::AI { class AIActionRefItem; }
 namespace NPCCrowd::AI { class CrowdConditionBase; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_CONDITIONACTIONITEM_CHECKCONDITIONS_OFFSET UNITYSDK_OFFSET(0x70D3A0)
+#define NPCCROWD_AI_CONDITIONACTIONITEM_CHECKCONDITIONS_OFFSET UNITYSDK_OFFSET(0x7CEAA0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int ConditionActionItem_TypeDefinitionIndex = 39098;
+	inline static constexpr unsigned int ConditionActionItem_TypeDefinitionIndex = 72725;
 
 	struct alignas(8) ConditionActionItem
 	{

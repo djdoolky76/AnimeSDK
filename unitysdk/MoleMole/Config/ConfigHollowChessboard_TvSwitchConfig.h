@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class ConfigHollowChessboard_ChessEffectBaseList; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_TVSWITCHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x121C1130)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_TVSWITCHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1D6810)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_TvSwitchConfig_TypeDefinitionIndex = 46352;
+	inline static constexpr unsigned int ConfigHollowChessboard_TvSwitchConfig_TypeDefinitionIndex = 88381;
 
 	class ConfigHollowChessboard_TvSwitchConfig : public ::System::Object
 	{

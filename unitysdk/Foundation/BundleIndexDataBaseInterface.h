@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BundleIndexDataBaseInterface_TypeDefinitionIndex = 8649;
+	inline static constexpr unsigned int BundleIndexDataBaseInterface_TypeDefinitionIndex = 8568;
 
 	class BundleIndexDataBaseInterface
 	{

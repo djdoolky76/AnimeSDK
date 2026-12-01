@@ -4,18 +4,18 @@
 
 namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_PROFILING_PIPELINE_CONTEXT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E160F40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_PROFILING_PIPELINE_CONTEXT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6CBC10)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int Profiling_Pipeline_Context_TypeDefinitionIndex = 26886;
+	inline static constexpr unsigned int Profiling_Pipeline_Context_TypeDefinitionIndex = 27841;
 
 	class Profiling_Pipeline_Context : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_submit()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(Profiling_Pipeline_Context_TypeDefinitionIndex)->GetStaticField(0x23E40);
+			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(Profiling_Pipeline_Context_TypeDefinitionIndex)->GetStaticField(0x251A0);
 		}
 		// static const ::System::String* k_Name; // 0x0
 

@@ -10,11 +10,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::Rendering::Universal::Internal { class DecalProjector_Triangle; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_SINGLETRIANGLEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x8BEA40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DECALPROJECTOR_SINGLETRIANGLEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x9376C0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DecalProjector_SingleTriangleData_TypeDefinitionIndex = 27190;
+	inline static constexpr unsigned int DecalProjector_SingleTriangleData_TypeDefinitionIndex = 27096;
 
 	struct alignas(8) DecalProjector_SingleTriangleData
 	{

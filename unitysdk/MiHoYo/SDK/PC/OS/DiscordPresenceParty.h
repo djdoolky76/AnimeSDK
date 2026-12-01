@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_DISCORDPRESENCEPARTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D506AF0)
+#define MIHOYO_SDK_PC_OS_DISCORDPRESENCEPARTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB13110)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int DiscordPresenceParty_TypeDefinitionIndex = 19795;
+	inline static constexpr unsigned int DiscordPresenceParty_TypeDefinitionIndex = 20371;
 
 	class DiscordPresenceParty : public ::System::Object
 	{

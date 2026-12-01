@@ -4,11 +4,11 @@
 
 namespace System::Data { class DataTable; }
 
-#define SYSTEM_DATA_DATATABLECLEAREVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F297780)
+#define SYSTEM_DATA_DATATABLECLEAREVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x209A6C90)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int DataTableClearEventArgs_TypeDefinitionIndex = 37270;
+	inline static constexpr unsigned int DataTableClearEventArgs_TypeDefinitionIndex = 38188;
 
 	class DataTableClearEventArgs : public ::System::EventArgs
 	{

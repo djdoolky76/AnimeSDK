@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CHARACTERCOMMONDATAS__CTOR_OFFSET UNITYSDK_OFFSET(0x121A1F40)
+#define MOLEMOLE_CHARACTERCOMMONDATAS__CTOR_OFFSET UNITYSDK_OFFSET(0x127AFAB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CharacterCommonDatas_TypeDefinitionIndex = 81364;
+	inline static constexpr unsigned int CharacterCommonDatas_TypeDefinitionIndex = 66205;
 
 	class CharacterCommonDatas : public ::Foundation::MihoyoSerializedScriptableObject
 	{
@@ -38,29 +38,30 @@ namespace MoleMole
 		::System::String* HitTag; // 0xF8
 		::System::String* ForceIgnoreOnStageLimitTag; // 0x100
 		::System::Collections::Generic::List_1<::System::String*>* PerfectSwitchMonsterTagList; // 0x108
-		::System::Collections::Generic::List_1<::System::String*>* ParryAidAttackTag; // 0x110
-		::System::Collections::Generic::List_1<::System::String*>* AssaultAidAttackTag; // 0x118
-		::System::Collections::Generic::List_1<::System::String*>* EvadeAidAttackTag; // 0x120
-		::System::Collections::Generic::List_1<::System::String*>* SwitchAidAttackTag; // 0x128
-		::System::Collections::Generic::List_1<::System::String*>* AICanNotMoveTag; // 0x130
-		::System::Collections::Generic::List_1<::System::String*>* AvatarWallCollisionTag; // 0x138
-		::System::Collections::Generic::List_1<::System::String*>* OffScreenSkillTag; // 0x140
-		::System::String* ParryAidAttackPropertyTag; // 0x148
-		::System::String* MultiParryAidAttackPropertyTag; // 0x150
-		::System::Single PenetrationSperationRatio; // 0x158
-		::System::Single BangbooPartyGamePSRatio; // 0x15C
-		::System::String* MainCityCharOutlinekey; // 0x160
-		::System::String* MainCityCharSecondkey; // 0x168
-		::System::String* MainCityCharColorCorrectionkey; // 0x170
-		::System::String* MainCityCharScreenEffectkey; // 0x178
-		::System::String* MainCityCharEffectPrefabkey01; // 0x180
-		::System::String* MainCityCharEffectPrefabkey02; // 0x188
-		::System::Int32 MainCityCharDelayFrameCounter; // 0x190
+		::System::Collections::Generic::List_1<::System::String*>* MutePerfectSwitchMonsterTagList; // 0x110
+		::System::Collections::Generic::List_1<::System::String*>* ParryAidAttackTag; // 0x118
+		::System::Collections::Generic::List_1<::System::String*>* AssaultAidAttackTag; // 0x120
+		::System::Collections::Generic::List_1<::System::String*>* EvadeAidAttackTag; // 0x128
+		::System::Collections::Generic::List_1<::System::String*>* SwitchAidAttackTag; // 0x130
+		::System::Collections::Generic::List_1<::System::String*>* AICanNotMoveTag; // 0x138
+		::System::Collections::Generic::List_1<::System::String*>* AvatarWallCollisionTag; // 0x140
+		::System::Collections::Generic::List_1<::System::String*>* OffScreenSkillTag; // 0x148
+		::System::String* ParryAidAttackPropertyTag; // 0x150
+		::System::String* MultiParryAidAttackPropertyTag; // 0x158
+		::System::Single PenetrationSperationRatio; // 0x160
+		::System::Single BangbooPartyGamePSRatio; // 0x164
+		::System::String* MainCityCharOutlinekey; // 0x168
+		::System::String* MainCityCharSecondkey; // 0x170
+		::System::String* MainCityCharColorCorrectionkey; // 0x178
+		::System::String* MainCityCharScreenEffectkey; // 0x180
+		::System::String* MainCityCharEffectPrefabkey01; // 0x188
+		::System::String* MainCityCharEffectPrefabkey02; // 0x190
+		::System::Int32 MainCityCharDelayFrameCounter; // 0x198
 		::System::Byte _padding0[0x4];
-		::System::String* UISwitchSkinOutlinekey; // 0x198
-		::System::String* UISwitchSkinSecondkey; // 0x1A0
-		::System::String* UISwitchSkinColorCorrectionkey; // 0x1A8
-		::System::String* UISwitchSkinEffectPrefabkey; // 0x1B0
+		::System::String* UISwitchSkinOutlinekey; // 0x1A0
+		::System::String* UISwitchSkinSecondkey; // 0x1A8
+		::System::String* UISwitchSkinColorCorrectionkey; // 0x1B0
+		::System::String* UISwitchSkinEffectPrefabkey; // 0x1B8
 
 		::System::Void _ctor()
 		{

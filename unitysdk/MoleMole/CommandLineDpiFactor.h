@@ -4,13 +4,13 @@
 
 namespace MoleMole { class DpiFactorProfileContext; }
 
-#define MOLEMOLE_COMMANDLINEDPIFACTOR_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x11E72280)
-#define MOLEMOLE_COMMANDLINEDPIFACTOR_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x11E72390)
-#define MOLEMOLE_COMMANDLINEDPIFACTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x11E72350)
+#define MOLEMOLE_COMMANDLINEDPIFACTOR_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x13642650)
+#define MOLEMOLE_COMMANDLINEDPIFACTOR_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x13642760)
+#define MOLEMOLE_COMMANDLINEDPIFACTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x13642720)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineDpiFactor_TypeDefinitionIndex = 72088;
+	inline static constexpr unsigned int CommandLineDpiFactor_TypeDefinitionIndex = 46239;
 
 	class CommandLineDpiFactor
 	{
@@ -22,14 +22,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEDPIFACTOR__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineDpiFactor* ALEKEEINDAO(::MoleMole::DpiFactorProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineDpiFactor* ICBKMNGPBJL(::MoleMole::DpiFactorProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineDpiFactor*(*)(::PVOID, ::MoleMole::DpiFactorProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEDPIFACTOR_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineDpiFactor*(*)(::PVOID, ::MoleMole::DpiFactorProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEDPIFACTOR_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::DpiFactorProfileContext* PMKOMFHNKOE(::MoleMole::DpiFactorProfileContext* LJBPECKCCEA)
+		::MoleMole::DpiFactorProfileContext* PEPACCOCMBP(::MoleMole::DpiFactorProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::DpiFactorProfileContext*(*)(::PVOID, ::MoleMole::DpiFactorProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEDPIFACTOR_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::DpiFactorProfileContext*(*)(::PVOID, ::MoleMole::DpiFactorProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEDPIFACTOR_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

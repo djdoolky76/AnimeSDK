@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define IFIX_PRESERVEATTRIBUTE_F949B8C41F813D81__CTOR_OFFSET UNITYSDK_OFFSET(0x1F8322E0)
+#define IFIX_PRESERVEATTRIBUTE_F949B8C41F813D81__CTOR_OFFSET UNITYSDK_OFFSET(0x20F7CAF0)
 
 namespace IFix
 {
-	inline static constexpr unsigned int PreserveAttribute_F949B8C41F813D81_TypeDefinitionIndex = 18565;
+	inline static constexpr unsigned int PreserveAttribute_F949B8C41F813D81_TypeDefinitionIndex = 19137;
 
 	class PreserveAttribute_F949B8C41F813D81 : public ::System::Attribute
 	{

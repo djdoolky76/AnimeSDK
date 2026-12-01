@@ -3,12 +3,12 @@
 
 namespace MoleMole::FlatBuffers::Config { class ABMapConfigTemplate; }
 
-#define MOLEMOLE_FLOWCANVAS_LDREADBANGBOOAUTOBATTLEDATA_INVOKE_OFFSET UNITYSDK_OFFSET(0x139D2BF0)
-#define MOLEMOLE_FLOWCANVAS_LDREADBANGBOOAUTOBATTLEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x139D2D40)
+#define MOLEMOLE_FLOWCANVAS_LDREADBANGBOOAUTOBATTLEDATA_INVOKE_OFFSET UNITYSDK_OFFSET(0x17242B20)
+#define MOLEMOLE_FLOWCANVAS_LDREADBANGBOOAUTOBATTLEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x17242C70)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int LDReadBangbooAutoBattleData_TypeDefinitionIndex = 38699;
+	inline static constexpr unsigned int LDReadBangbooAutoBattleData_TypeDefinitionIndex = 73951;
 
 	class LDReadBangbooAutoBattleData
 	{

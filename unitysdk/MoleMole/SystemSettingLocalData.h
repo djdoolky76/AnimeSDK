@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_SYSTEMSETTINGLOCALDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14BCA990)
+#define MOLEMOLE_SYSTEMSETTINGLOCALDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18D2A630)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SystemSettingLocalData_TypeDefinitionIndex = 52111;
+	inline static constexpr unsigned int SystemSettingLocalData_TypeDefinitionIndex = 89964;
 
 	class SystemSettingLocalData : public ::System::Object
 	{

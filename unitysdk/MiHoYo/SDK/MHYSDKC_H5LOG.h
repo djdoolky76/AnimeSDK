@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_H5LOG_TypeDefinitionIndex = 35209;
+	inline static constexpr unsigned int MHYSDKC_H5LOG_TypeDefinitionIndex = 36117;
 
 	class MHYSDKC_H5LOG : public ::System::Object
 	{

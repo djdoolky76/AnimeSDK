@@ -4,7 +4,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int AbilitySwitchSetting_TypeDefinitionIndex = 82767;
+	inline static constexpr unsigned int AbilitySwitchSetting_TypeDefinitionIndex = 66381;
 
 	struct alignas(4) AbilitySwitchSetting
 	{

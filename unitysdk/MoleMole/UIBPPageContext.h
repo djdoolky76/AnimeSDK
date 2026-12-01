@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIBPPAGECONTEXT_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x15947080)
-#define MOLEMOLE_UIBPPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x159470D0)
-#define MOLEMOLE_UIBPPAGECONTEXT___BASE_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x15947120)
+#define MOLEMOLE_UIBPPAGECONTEXT_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x186BDDB0)
+#define MOLEMOLE_UIBPPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x186BDE00)
+#define MOLEMOLE_UIBPPAGECONTEXT___BASE_APPLYJUMPPARAS_OFFSET UNITYSDK_OFFSET(0x186BDE50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBPPageContext_TypeDefinitionIndex = 74529;
+	inline static constexpr unsigned int UIBPPageContext_TypeDefinitionIndex = 96794;
 
 	class UIBPPageContext : public ::MoleMole::UIControllerContextBase
 	{
@@ -16,6 +16,7 @@ namespace MoleMole
 		// static const ::System::Int32 MAIN_TAB = 0x0; // 0x0
 		// static const ::System::Int32 TASK_TAB = 0x1; // 0x0
 		// static const ::System::Int32 CORE_REWARD_TAB = 0x2; // 0x0
+		// static const ::System::Int32 PURCHASE_PAGE = 0x3; // 0x0
 		::System::Int32 jumpTabIndex; // 0x28
 
 		::System::Void _ctor()

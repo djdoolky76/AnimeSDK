@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int FieldOptions_Types_TypeDefinitionIndex = 28571;
+	inline static constexpr unsigned int FieldOptions_Types_TypeDefinitionIndex = 29467;
 
 	class FieldOptions_Types : public ::System::Object
 	{

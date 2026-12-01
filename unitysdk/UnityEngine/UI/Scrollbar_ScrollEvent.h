@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UI_SCROLLBAR_SCROLLEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F840E80)
+#define UNITYENGINE_UI_SCROLLBAR_SCROLLEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x20F8B6A0)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Scrollbar_ScrollEvent_TypeDefinitionIndex = 18441;
+	inline static constexpr unsigned int Scrollbar_ScrollEvent_TypeDefinitionIndex = 19013;
 
 	class Scrollbar_ScrollEvent
 	{

@@ -3,13 +3,13 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int EnterBattleState_TypeDefinitionIndex = 88918;
+	inline static constexpr unsigned int EnterBattleState_TypeDefinitionIndex = 46235;
 
 	enum class EnterBattleState : ::System::Int32
 	{
-		Unknown = 99,
+		EnterBattle = 1,
 		Idle = 2,
 		ExitBattle = 0,
-		EnterBattle = 1,
+		Unknown = 99,
 	};
 }

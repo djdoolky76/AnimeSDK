@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputBindingCompositeContext_DefaultComparer_1_TypeDefinitionIndex = 31652;
+	inline static constexpr unsigned int InputBindingCompositeContext_DefaultComparer_1_TypeDefinitionIndex = 32560;
 
 	template <typename T>
 	struct alignas(4) InputBindingCompositeContext_DefaultComparer_1

@@ -16,32 +16,32 @@ namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class SkinnedMeshRenderer; }
 
-#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCECOMPONENTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xE0D25A0)
+#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCECOMPONENTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x12A4F090)
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int NPCAvatarGOReferenceComponentInfo_TypeDefinitionIndex = 50984;
+	inline static constexpr unsigned int NPCAvatarGOReferenceComponentInfo_TypeDefinitionIndex = 53713;
 
 	class NPCAvatarGOReferenceComponentInfo : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* gpuGo; // 0x10
-		::UnityEngine::MeshFilter* gpuMF; // 0x18
+		::NPCCrowd::NPCSoftAssetPath_1<::UnityEngine::Mesh*>* lodMeshAssetRef; // 0x10
+		::UnityEngine::GameObject* gpuGo; // 0x18
 		::UnityEngine::MeshRenderer* gpuMR; // 0x20
-		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::UnityEngine::Color32>>*>* overridePropertyColorsList; // 0x28
-		::NPCCrowd::NPCSoftAssetPath_1<::UnityEngine::Mesh*>* lodMeshAssetRef; // 0x30
-		::System::String* seqFrameKey; // 0x38
-		::System::String* smrMeshName; // 0x40
-		::Il2CppArray<::UnityEngine::Material*>* gpuMaterials; // 0x48
-		::UnityEngine::GameObject* cpuGo; // 0x50
-		::UnityEngine::SkinnedMeshRenderer* smr; // 0x58
+		::UnityEngine::SkinnedMeshRenderer* smr; // 0x28
+		::UnityEngine::GameObject* cpuGo; // 0x30
+		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::UnityEngine::Color32>>*>* overridePropertyColorsList; // 0x38
+		::Il2CppArray<::UnityEngine::Material*>* gpuMaterials; // 0x40
+		::UnityEngine::MeshFilter* gpuMF; // 0x48
+		::System::String* seqFrameKey; // 0x50
+		::System::String* smrMeshName; // 0x58
 		::NPCCrowd::NPCSoftAssetPathList_1<::UnityEngine::Material*>* materialAssetRef; // 0x60
 		::System::Int32 currentPartID; // 0x68
-		::System::Boolean cpuVisibleByLod; // 0x6C
-		::System::Boolean hasBlendShape; // 0x6D
-		::System::Boolean gpuVisibleByLod; // 0x6E
-		::System::Boolean forceHideBySequenceFrameTrack; // 0x6F
-		::ENPCAvatarBodyPart part; // 0x70
+		::ENPCAvatarBodyPart part; // 0x6C
+		::System::Boolean hasBlendShape; // 0x70
+		::System::Boolean forceHideBySequenceFrameTrack; // 0x71
+		::System::Boolean cpuVisibleByLod; // 0x72
+		::System::Boolean gpuVisibleByLod; // 0x73
 
 		::System::Void _ctor()
 		{

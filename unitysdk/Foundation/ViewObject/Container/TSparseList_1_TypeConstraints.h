@@ -4,7 +4,7 @@
 
 namespace Foundation::ViewObject::Container
 {
-	inline static constexpr unsigned int TSparseList_1_TypeConstraints_TypeDefinitionIndex = 86333;
+	inline static constexpr unsigned int TSparseList_1_TypeConstraints_TypeDefinitionIndex = 73889;
 
 	template <typename T>
 	class TSparseList_1_TypeConstraints : public ::System::Object

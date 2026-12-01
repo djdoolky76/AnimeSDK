@@ -6,12 +6,12 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/InputSystem/Utilities/FourCC.h"
 
-#define UNITYENGINE_INPUTSYSTEM_XR_POSESTATE_GET_FORMAT_OFFSET UNITYSDK_OFFSET(0x948810)
-#define UNITYENGINE_INPUTSYSTEM_XR_POSESTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x948820)
+#define UNITYENGINE_INPUTSYSTEM_XR_POSESTATE_GET_FORMAT_OFFSET UNITYSDK_OFFSET(0x9CAF00)
+#define UNITYENGINE_INPUTSYSTEM_XR_POSESTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x9CAF10)
 
 namespace UnityEngine::InputSystem::XR
 {
-	inline static constexpr unsigned int PoseState_TypeDefinitionIndex = 31781;
+	inline static constexpr unsigned int PoseState_TypeDefinitionIndex = 32689;
 
 	struct alignas(4) PoseState
 	{

@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_COMICSWITCHSCENENARRATORINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F43C3B0)
+#define MOLEMOLE_COMICSWITCHSCENENARRATORINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x20B09950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicSwitchSceneNarratorInfo_TypeDefinitionIndex = 32199;
+	inline static constexpr unsigned int ComicSwitchSceneNarratorInfo_TypeDefinitionIndex = 33107;
 
 	class ComicSwitchSceneNarratorInfo : public ::System::Object
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_NET_NETEVENTSOURCE_KEYWORDS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E0C2A50)
+#define SYSTEM_NET_NETEVENTSOURCE_KEYWORDS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F659950)
 
 namespace System::Net
 {

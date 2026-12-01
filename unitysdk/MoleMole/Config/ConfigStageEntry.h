@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class StageEntry; }
 
-#define MOLEMOLE_CONFIG_CONFIGSTAGEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA43500)
+#define MOLEMOLE_CONFIG_CONFIGSTAGEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4ECD20)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigStageEntry_TypeDefinitionIndex = 64151;
+	inline static constexpr unsigned int ConfigStageEntry_TypeDefinitionIndex = 58482;
 
 	class ConfigStageEntry : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -3,24 +3,24 @@
 #include "unitysdk/MoleMole/HollowChessboard/RenderSequenceSectionType.h"
 #include "unitysdk/System/Object.h"
 
-class DENGNOJFDLA;
-class DGNONKNGLMJ;
+class FMIOANELHEP;
+class JIMMPLNGKLD;
 namespace MoleMole::HollowChessboard { class ParticleSection_Config; }
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x13EEA460)
-#define MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION__CCTOR_OFFSET UNITYSDK_OFFSET(0x13EEA500)
-#define MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x13EEA4F0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x152FD270)
+#define MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION__CCTOR_OFFSET UNITYSDK_OFFSET(0x152FD310)
+#define MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x152FD300)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int ParticleSection_TypeDefinitionIndex = 63449;
+	inline static constexpr unsigned int ParticleSection_TypeDefinitionIndex = 76589;
 
 	class ParticleSection : public ::System::Object
 	{
 	public:
 		static ::MoleMole::HollowChessboard::RenderSequenceSectionType* StaticGet_SectionType()
 		{
-			return (::MoleMole::HollowChessboard::RenderSequenceSectionType*)Il2CppClass::FromTypeDefinitionIndex(ParticleSection_TypeDefinitionIndex)->GetStaticField(0x11500);
+			return (::MoleMole::HollowChessboard::RenderSequenceSectionType*)Il2CppClass::FromTypeDefinitionIndex(ParticleSection_TypeDefinitionIndex)->GetStaticField(0x11FA0);
 		}
 		::MoleMole::HollowChessboard::ParticleSection_Config* ParticleConfig; // 0x10
 
@@ -34,9 +34,9 @@ namespace MoleMole::HollowChessboard
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION__CCTOR_OFFSET))();
 		}
 
-		::DGNONKNGLMJ* CreateInstance(::DENGNOJFDLA* context)
+		::FMIOANELHEP* CreateInstance(::JIMMPLNGKLD* context)
 		{
-			return ((::DGNONKNGLMJ*(*)(::PVOID, ::DENGNOJFDLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION_CREATEINSTANCE_OFFSET))(this, context);
+			return ((::FMIOANELHEP*(*)(::PVOID, ::JIMMPLNGKLD*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION_CREATEINSTANCE_OFFSET))(this, context);
 		}
 	};
 }

@@ -8,13 +8,13 @@ namespace MoleMole { class ConfigUIMainCity_MissionTipsConfig; }
 namespace MoleMole { class ConfigUIMainCity_OngoingConfig; }
 namespace MoleMole { class ConfigUIMainCity_ViceCharacterConfig; }
 
-#define MOLEMOLE_CONFIGUIMAINCITY_ONAFTERDESERIALIZE_OFFSET UNITYSDK_OFFSET(0x142CEA90)
-#define MOLEMOLE_CONFIGUIMAINCITY__CTOR_OFFSET UNITYSDK_OFFSET(0x142CEB20)
-#define MOLEMOLE_CONFIGUIMAINCITY___BASE_ONAFTERDESERIALIZE_OFFSET UNITYSDK_OFFSET(0x142CEC10)
+#define MOLEMOLE_CONFIGUIMAINCITY_ONAFTERDESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1C166110)
+#define MOLEMOLE_CONFIGUIMAINCITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1661A0)
+#define MOLEMOLE_CONFIGUIMAINCITY___BASE_ONAFTERDESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1C166290)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIMainCity_TypeDefinitionIndex = 75950;
+	inline static constexpr unsigned int ConfigUIMainCity_TypeDefinitionIndex = 93873;
 
 	class ConfigUIMainCity : public ::Foundation::MihoyoSerializedScriptableObject
 	{

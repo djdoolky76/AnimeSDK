@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDEWATERCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1D713030)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDEWATERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D7130F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDEWATERCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1EBFBDD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OVERRIDEWATERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBFBE90)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int OverrideWaterConfig_TypeDefinitionIndex = 26249;
+	inline static constexpr unsigned int OverrideWaterConfig_TypeDefinitionIndex = 27479;
 
 	class OverrideWaterConfig
 	{

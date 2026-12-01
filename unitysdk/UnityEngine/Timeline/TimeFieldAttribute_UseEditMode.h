@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TimeFieldAttribute_UseEditMode_TypeDefinitionIndex = 32504;
+	inline static constexpr unsigned int TimeFieldAttribute_UseEditMode_TypeDefinitionIndex = 33412;
 
 	enum class TimeFieldAttribute_UseEditMode : ::System::Int32
 	{

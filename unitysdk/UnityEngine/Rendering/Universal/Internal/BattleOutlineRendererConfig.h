@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Material; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BATTLEOUTLINERENDERERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x8BEA00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BATTLEOUTLINERENDERERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x937680)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int BattleOutlineRendererConfig_TypeDefinitionIndex = 26392;
+	inline static constexpr unsigned int BattleOutlineRendererConfig_TypeDefinitionIndex = 27304;
 
 	struct alignas(8) BattleOutlineRendererConfig
 	{

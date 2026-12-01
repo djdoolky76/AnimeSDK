@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AssetsUnloadPhase_TypeDefinitionIndex = 7878;
+	inline static constexpr unsigned int AssetsUnloadPhase_TypeDefinitionIndex = 8269;
 
 	enum class AssetsUnloadPhase : ::System::Int32
 	{

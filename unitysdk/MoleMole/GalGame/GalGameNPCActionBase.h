@@ -6,20 +6,20 @@
 namespace MoleMole::GalGame { class GalSwitchPoseRelatedParam; }
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_GALGAMENPCACTIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x10D1EE00)
+#define MOLEMOLE_GALGAME_GALGAMENPCACTIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x12A97240)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalGameNPCActionBase_TypeDefinitionIndex = 51674;
+	inline static constexpr unsigned int GalGameNPCActionBase_TypeDefinitionIndex = 88568;
 
 	class GalGameNPCActionBase : public ::MoleMole::GalGame::GalGameActionBase
 	{
 	public:
-		::System::String* avatarPoseKey; // 0x10
-		::System::String* avatarShowingKey; // 0x18
-		::System::String* avatarName; // 0x20
+		::System::String* avatarFacialKey; // 0x10
+		::System::String* avatarName; // 0x18
+		::System::String* avatarShowingKey; // 0x20
 		::MoleMole::GalGame::GalSwitchPoseRelatedParam* switchPoseRelatedParam; // 0x28
-		::System::String* avatarFacialKey; // 0x30
+		::System::String* avatarPoseKey; // 0x30
 		::MoleMole::GalGame::GalNPCLocation location; // 0x38
 		::System::Int32 actorId; // 0x3C
 

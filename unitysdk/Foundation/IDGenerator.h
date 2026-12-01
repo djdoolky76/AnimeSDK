@@ -4,19 +4,19 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/Foundation/IDGenerator_Impl.h"
 
-#define FOUNDATION_IDGENERATOR_GETINTERNALCOUNTER_OFFSET UNITYSDK_OFFSET(0x1E5FAC60)
-#define FOUNDATION_IDGENERATOR_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E5FADE0)
+#define FOUNDATION_IDGENERATOR_GETINTERNALCOUNTER_OFFSET UNITYSDK_OFFSET(0x1FCAEE70)
+#define FOUNDATION_IDGENERATOR_INVOKE_OFFSET UNITYSDK_OFFSET(0x1FCAEFF0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IDGenerator_TypeDefinitionIndex = 9035;
+	inline static constexpr unsigned int IDGenerator_TypeDefinitionIndex = 9045;
 
 	class IDGenerator : public ::System::Object
 	{
 	public:
 		static ::System::Int32* StaticGet__threadID()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(IDGenerator_TypeDefinitionIndex)->GetStaticField(0x3D10);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(IDGenerator_TypeDefinitionIndex)->GetStaticField(0x3D60);
 		}
 		static ::System::Nullable_1<::System::Object*>* StaticGet__impl()
 		{

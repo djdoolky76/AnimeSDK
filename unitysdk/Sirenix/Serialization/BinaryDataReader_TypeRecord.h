@@ -4,11 +4,11 @@
 
 namespace System { class Type; }
 
-#define SIRENIX_SERIALIZATION_BINARYDATAREADER_TYPERECORD__CTOR_OFFSET UNITYSDK_OFFSET(0x9B0C50)
+#define SIRENIX_SERIALIZATION_BINARYDATAREADER_TYPERECORD__CTOR_OFFSET UNITYSDK_OFFSET(0xA35CD0)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int BinaryDataReader_TypeRecord_TypeDefinitionIndex = 7428;
+	inline static constexpr unsigned int BinaryDataReader_TypeRecord_TypeDefinitionIndex = 7433;
 
 	struct alignas(8) BinaryDataReader_TypeRecord
 	{

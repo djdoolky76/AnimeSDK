@@ -3,15 +3,15 @@
 #include "unitysdk/MoleMole/HollowChessboard/RenderDataHandle.h"
 #include "unitysdk/System/ValueType.h"
 
-class BBPCINJAMAF;
+class FBAIDPPPNHE;
 
-#define MOLEMOLE_CHESSSTATEMACHINE_SHOWNPCBODYNEWACTION_RUNTIMEDATA_GET_CACHEINFO_OFFSET UNITYSDK_OFFSET(0x379C90)
-#define MOLEMOLE_CHESSSTATEMACHINE_SHOWNPCBODYNEWACTION_RUNTIMEDATA_RESET_OFFSET UNITYSDK_OFFSET(0x6D5500)
-#define MOLEMOLE_CHESSSTATEMACHINE_SHOWNPCBODYNEWACTION_RUNTIMEDATA_SET_CACHEINFO_OFFSET UNITYSDK_OFFSET(0x6D54F0)
+#define MOLEMOLE_CHESSSTATEMACHINE_SHOWNPCBODYNEWACTION_RUNTIMEDATA_GET_CACHEINFO_OFFSET UNITYSDK_OFFSET(0x3D0410)
+#define MOLEMOLE_CHESSSTATEMACHINE_SHOWNPCBODYNEWACTION_RUNTIMEDATA_RESET_OFFSET UNITYSDK_OFFSET(0x73CC30)
+#define MOLEMOLE_CHESSSTATEMACHINE_SHOWNPCBODYNEWACTION_RUNTIMEDATA_SET_CACHEINFO_OFFSET UNITYSDK_OFFSET(0x73CC20)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int ShowNpcBodyNewAction_RuntimeData_TypeDefinitionIndex = 57357;
+	inline static constexpr unsigned int ShowNpcBodyNewAction_RuntimeData_TypeDefinitionIndex = 47251;
 
 	struct alignas(8) ShowNpcBodyNewAction_RuntimeData
 	{
@@ -19,16 +19,16 @@ namespace MoleMole::ChessStateMachine
 		::System::Int32 npcid; // 0x10
 		::System::Byte _padding0[0x4];
 		::MoleMole::HollowChessboard::RenderDataHandle animHandle; // 0x18
-		::BBPCINJAMAF* _Cacheinfo_k__BackingField; // 0x28
+		::FBAIDPPPNHE* _Cacheinfo_k__BackingField; // 0x28
 
-		::BBPCINJAMAF* get_Cacheinfo()
+		::FBAIDPPPNHE* get_Cacheinfo()
 		{
-			return ((::BBPCINJAMAF*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_SHOWNPCBODYNEWACTION_RUNTIMEDATA_GET_CACHEINFO_OFFSET))(this);
+			return ((::FBAIDPPPNHE*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_SHOWNPCBODYNEWACTION_RUNTIMEDATA_GET_CACHEINFO_OFFSET))(this);
 		}
 
-		::System::Void set_Cacheinfo(::BBPCINJAMAF* value)
+		::System::Void set_Cacheinfo(::FBAIDPPPNHE* value)
 		{
-			return ((::System::Void(*)(::PVOID, ::BBPCINJAMAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_SHOWNPCBODYNEWACTION_RUNTIMEDATA_SET_CACHEINFO_OFFSET))(this, value);
+			return ((::System::Void(*)(::PVOID, ::FBAIDPPPNHE*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_SHOWNPCBODYNEWACTION_RUNTIMEDATA_SET_CACHEINFO_OFFSET))(this, value);
 		}
 
 		::System::Void Reset()

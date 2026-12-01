@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int InputArrayExtensions_TypeDefinitionIndex = 32118;
+	inline static constexpr unsigned int InputArrayExtensions_TypeDefinitionIndex = 33026;
 
 	class InputArrayExtensions : public ::System::Object
 	{

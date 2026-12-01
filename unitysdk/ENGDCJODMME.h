@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/PABDCNOMLIL.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class HMFKLNIKKFM;
+namespace UnityEngine { class GameObject; }
+
+#define ENGDCJODMME_ALPIPAKILLK_OFFSET UNITYSDK_OFFSET(0x1AC8E4B0)
+#define ENGDCJODMME_CFFHIMNCBMO_OFFSET UNITYSDK_OFFSET(0x1AC8E3E0)
+#define ENGDCJODMME_EFEKALLDKBK_OFFSET UNITYSDK_OFFSET(0x1AC8E4A0)
+#define ENGDCJODMME_LCJGPMGJBCO_OFFSET UNITYSDK_OFFSET(0x1AC8E430)
+#define ENGDCJODMME_NPMKKNOLEGM_OFFSET UNITYSDK_OFFSET(0x1AC8E540)
+#define ENGDCJODMME_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x1AC8E290)
+#define ENGDCJODMME__CTOR_OFFSET UNITYSDK_OFFSET(0x1AC8E490)
+
+inline static constexpr unsigned int ENGDCJODMME_TypeDefinitionIndex = 63446;
+
+class ENGDCJODMME : public ::PABDCNOMLIL
+{
+public:
+	::UnityEngine::GameObject* GHJCKAGPKME; // 0xA8
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENGDCJODMME__CTOR_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + ENGDCJODMME_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::System::Void CFFHIMNCBMO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENGDCJODMME_CFFHIMNCBMO_OFFSET))(this);
+	}
+
+	::System::Void LCJGPMGJBCO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENGDCJODMME_LCJGPMGJBCO_OFFSET))(this);
+	}
+
+	::System::Void EFEKALLDKBK(::GFFJFFCMDGN& JHCNJMPAMGC, ::HMFKLNIKKFM* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + ENGDCJODMME_EFEKALLDKBK_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::System::Void ALPIPAKILLK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENGDCJODMME_ALPIPAKILLK_OFFSET))(this);
+	}
+
+	::System::Void NPMKKNOLEGM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENGDCJODMME_NPMKKNOLEGM_OFFSET))(this);
+	}
+};

@@ -6,12 +6,12 @@ namespace NPCCrowd { class NPCModuleAvatarAssetsPackedInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPCCROWD_NPCCROWDSCENEPACKEDCONFIGMODULE_CREATEOP_OFFSET UNITYSDK_OFFSET(0x10DCC190)
-#define NPCCROWD_NPCCROWDSCENEPACKEDCONFIGMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x10DCC100)
+#define NPCCROWD_NPCCROWDSCENEPACKEDCONFIGMODULE_CREATEOP_OFFSET UNITYSDK_OFFSET(0x14128700)
+#define NPCCROWD_NPCCROWDSCENEPACKEDCONFIGMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x14128670)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdScenePackedConfigModule_TypeDefinitionIndex = 45697;
+	inline static constexpr unsigned int NPCCrowdScenePackedConfigModule_TypeDefinitionIndex = 41199;
 
 	class NPCCrowdScenePackedConfigModule
 	{

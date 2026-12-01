@@ -4,19 +4,19 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_MAINCITYCHATTRANSITIONDISPLAYITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x12464FA0)
+#define MOLEMOLE_GALGAME_MAINCITYCHATTRANSITIONDISPLAYITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x147DE170)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int MainCityChatTransitionDisplayItem_TypeDefinitionIndex = 39156;
+	inline static constexpr unsigned int MainCityChatTransitionDisplayItem_TypeDefinitionIndex = 55953;
 
 	class MainCityChatTransitionDisplayItem : public ::System::Object
 	{
 	public:
 		::System::String* textKey; // 0x10
-		::System::Int32 iconId; // 0x18
-		::System::Int32 optionalAvatarId; // 0x1C
-		::System::Int32 bindSubSectionIndex; // 0x20
+		::System::Int32 bindSubSectionIndex; // 0x18
+		::System::Int32 iconId; // 0x1C
+		::System::Int32 optionalAvatarId; // 0x20
 		::System::Int32 bindSectionIndex; // 0x24
 
 		::System::Void _ctor()

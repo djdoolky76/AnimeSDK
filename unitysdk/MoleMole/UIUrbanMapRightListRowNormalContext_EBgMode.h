@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapRightListRowNormalContext_EBgMode_TypeDefinitionIndex = 48165;
+	inline static constexpr unsigned int UIUrbanMapRightListRowNormalContext_EBgMode_TypeDefinitionIndex = 74132;
 
 	enum class UIUrbanMapRightListRowNormalContext_EBgMode : ::System::Int32
 	{
-		Red = 2,
+		Blue = 3,
 		Normal = 0,
 		Purple = 1,
-		Blue = 3,
+		Red = 2,
 	};
 }

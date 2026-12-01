@@ -6,7 +6,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Line3Circle3Intr_TypeDefinitionIndex = 34938;
+	inline static constexpr unsigned int Line3Circle3Intr_TypeDefinitionIndex = 35846;
 
 	struct alignas(4) Line3Circle3Intr
 	{

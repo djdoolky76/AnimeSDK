@@ -7,28 +7,28 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace MoleMole { class UITutorialDialog; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW_DOPRELOAD_OFFSET UNITYSDK_OFFSET(0x10413600)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x104134A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW__CTOR_OFFSET UNITYSDK_OFFSET(0x10413830)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW__REGISTERPORTS_B__7_0_OFFSET UNITYSDK_OFFSET(0x10413870)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW__REGISTERPORTS_B__7_1_OFFSET UNITYSDK_OFFSET(0x10413E50)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW__REGISTERPORTS_B__7_2_OFFSET UNITYSDK_OFFSET(0x10413E10)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW___BASE_DOPRELOAD_OFFSET UNITYSDK_OFFSET(0x10413E90)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW_DOPRELOAD_OFFSET UNITYSDK_OFFSET(0x11850640)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x118504E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW__CTOR_OFFSET UNITYSDK_OFFSET(0x11850870)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW__REGISTERPORTS_B__7_0_OFFSET UNITYSDK_OFFSET(0x118508B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW__REGISTERPORTS_B__7_1_OFFSET UNITYSDK_OFFSET(0x11850E90)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW__REGISTERPORTS_B__7_2_OFFSET UNITYSDK_OFFSET(0x11850E50)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWPOPWINDOW___BASE_DOPRELOAD_OFFSET UNITYSDK_OFFSET(0x11850ED0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDShowPopWindow_TypeDefinitionIndex = 53597;
+	inline static constexpr unsigned int LDShowPopWindow_TypeDefinitionIndex = 66811;
 
 	class LDShowPopWindow : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* notOpen; // 0xA8
-		::MoleMole::UITutorialDialog* preloadDialog; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::Int32>* showPage; // 0xB8
-		::FlowCanvas::FlowOutput* output; // 0xC0
-		::FlowCanvas::ValueInput_1<::System::Int32>* popID; // 0xC8
-		::FlowCanvas::FlowOutput* onClosed; // 0xD0
-		::FlowCanvas::ValueInput_1<::System::Boolean>* isServerOnce; // 0xD8
+		::FlowCanvas::ValueInput_1<::System::Int32>* showPage; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Boolean>* isServerOnce; // 0xB0
+		::MoleMole::UITutorialDialog* preloadDialog; // 0xB8
+		::FlowCanvas::FlowOutput* onClosed; // 0xC0
+		::FlowCanvas::FlowOutput* output; // 0xC8
+		::FlowCanvas::ValueInput_1<::System::Int32>* popID; // 0xD0
+		::FlowCanvas::FlowOutput* notOpen; // 0xD8
 
 		::System::Void _ctor()
 		{

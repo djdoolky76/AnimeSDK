@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GraphicsFormatWrap_TypeDefinitionIndex = 27013;
+	inline static constexpr unsigned int GraphicsFormatWrap_TypeDefinitionIndex = 28091;
 
 	struct alignas(4) GraphicsFormatWrap
 	{

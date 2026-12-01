@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define PERFTEYVAT_NETWORKCLIENTPROFILER__CTOR_OFFSET UNITYSDK_OFFSET(0x1374BFE0)
+#define PERFTEYVAT_NETWORKCLIENTPROFILER__CTOR_OFFSET UNITYSDK_OFFSET(0x153C4010)
 
 namespace PerfTeyvat
 {
-	inline static constexpr unsigned int NetworkClientProfiler_TypeDefinitionIndex = 81968;
+	inline static constexpr unsigned int NetworkClientProfiler_TypeDefinitionIndex = 67786;
 
 	class NetworkClientProfiler : public ::UnityEngine::MonoBehaviour
 	{

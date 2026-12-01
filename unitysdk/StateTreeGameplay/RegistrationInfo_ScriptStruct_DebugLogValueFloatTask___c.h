@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A80B200)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A80B240)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK___C___CCTOR_B__6_0_OFFSET UNITYSDK_OFFSET(0x1A80B250)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK___C___CCTOR_B__6_1_OFFSET UNITYSDK_OFFSET(0x1A80B2B0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13140EB0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13140EF0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK___C___CCTOR_B__6_0_OFFSET UNITYSDK_OFFSET(0x13140F00)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK___C___CCTOR_B__6_1_OFFSET UNITYSDK_OFFSET(0x13140F60)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_DebugLogValueFloatTask___c_TypeDefinitionIndex = 56321;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_DebugLogValueFloatTask___c_TypeDefinitionIndex = 44232;
 
 	class RegistrationInfo_ScriptStruct_DebugLogValueFloatTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask___c_TypeDefinitionIndex)->GetStaticField(0x3D140);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask___c_TypeDefinitionIndex)->GetStaticField(0x40250);
 		}
 
 		static ::System::Void _cctor()

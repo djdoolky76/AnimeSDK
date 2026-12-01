@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputSettings_EditorInputBehaviorInPlayMode_TypeDefinitionIndex = 31763;
+	inline static constexpr unsigned int InputSettings_EditorInputBehaviorInPlayMode_TypeDefinitionIndex = 32671;
 
 	enum class InputSettings_EditorInputBehaviorInPlayMode : ::System::Int32
 	{

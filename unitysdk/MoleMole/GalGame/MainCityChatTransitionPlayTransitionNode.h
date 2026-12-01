@@ -3,7 +3,7 @@
 #include "unitysdk/MoleMole/GalGame/MainCityChatPlayableNodeBase.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class BAPNBOCDBHM;
+class EDBJOFOBBIC;
 namespace MoleMole { class UIBaseChatPlayController; }
 namespace MoleMole { class UIMainCityChatPlayContext; }
 namespace MoleMole::GalGame { class DynamicObjectModifyActiveCfg; }
@@ -12,12 +12,12 @@ namespace MoleMole::GalGame { class TagGroupBoolPair; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_GALGAME_MAINCITYCHATTRANSITIONPLAYTRANSITIONNODE_INSTANTIATE_OFFSET UNITYSDK_OFFSET(0x13EE36B0)
-#define MOLEMOLE_GALGAME_MAINCITYCHATTRANSITIONPLAYTRANSITIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x13EE3570)
+#define MOLEMOLE_GALGAME_MAINCITYCHATTRANSITIONPLAYTRANSITIONNODE_INSTANTIATE_OFFSET UNITYSDK_OFFSET(0x152F7F00)
+#define MOLEMOLE_GALGAME_MAINCITYCHATTRANSITIONPLAYTRANSITIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x152F7DC0)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int MainCityChatTransitionPlayTransitionNode_TypeDefinitionIndex = 64799;
+	inline static constexpr unsigned int MainCityChatTransitionPlayTransitionNode_TypeDefinitionIndex = 57685;
 
 	class MainCityChatTransitionPlayTransitionNode : public ::MoleMole::GalGame::MainCityChatPlayableNodeBase
 	{
@@ -45,9 +45,9 @@ namespace MoleMole::GalGame
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATTRANSITIONPLAYTRANSITIONNODE__CTOR_OFFSET))(this);
 		}
 
-		::BAPNBOCDBHM* Instantiate(::MoleMole::UIBaseChatPlayController* controller, ::MoleMole::UIMainCityChatPlayContext* context)
+		::EDBJOFOBBIC* Instantiate(::MoleMole::UIBaseChatPlayController* controller, ::MoleMole::UIMainCityChatPlayContext* context)
 		{
-			return ((::BAPNBOCDBHM*(*)(::PVOID, ::MoleMole::UIBaseChatPlayController*, ::MoleMole::UIMainCityChatPlayContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATTRANSITIONPLAYTRANSITIONNODE_INSTANTIATE_OFFSET))(this, controller, context);
+			return ((::EDBJOFOBBIC*(*)(::PVOID, ::MoleMole::UIBaseChatPlayController*, ::MoleMole::UIMainCityChatPlayContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATTRANSITIONPLAYTRANSITIONNODE_INSTANTIATE_OFFSET))(this, controller, context);
 		}
 	};
 }

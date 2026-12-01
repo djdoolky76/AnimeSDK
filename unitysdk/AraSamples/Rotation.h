@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define ARASAMPLES_ROTATION_UPDATE_OFFSET UNITYSDK_OFFSET(0x1F9FA920)
-#define ARASAMPLES_ROTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9FAA00)
+#define ARASAMPLES_ROTATION_UPDATE_OFFSET UNITYSDK_OFFSET(0x21193250)
+#define ARASAMPLES_ROTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x21193330)
 
 namespace AraSamples
 {
-	inline static constexpr unsigned int Rotation_TypeDefinitionIndex = 33100;
+	inline static constexpr unsigned int Rotation_TypeDefinitionIndex = 34008;
 
 	class Rotation : public ::UnityEngine::MonoBehaviour
 	{

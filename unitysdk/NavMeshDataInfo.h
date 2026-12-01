@@ -5,9 +5,9 @@
 namespace System { class String; }
 namespace UnityEngine::AI { class NavMeshData; }
 
-#define NAVMESHDATAINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x15F4E8F0)
+#define NAVMESHDATAINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x11F6E780)
 
-inline static constexpr unsigned int NavMeshDataInfo_TypeDefinitionIndex = 89691;
+inline static constexpr unsigned int NavMeshDataInfo_TypeDefinitionIndex = 42744;
 
 class NavMeshDataInfo : public ::System::Object
 {

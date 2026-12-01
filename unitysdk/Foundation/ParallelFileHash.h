@@ -12,54 +12,54 @@ namespace System::Diagnostics { class Stopwatch; }
 namespace System::IO { class FileStream; }
 namespace System::Threading { class Thread; }
 
-#define FOUNDATION_PARALLELFILEHASH_ABORT_OFFSET UNITYSDK_OFFSET(0x15CCCA30)
-#define FOUNDATION_PARALLELFILEHASH_ADDTASKS_OFFSET UNITYSDK_OFFSET(0x15CCC1D0)
-#define FOUNDATION_PARALLELFILEHASH_CHECKALLFINISH_OFFSET UNITYSDK_OFFSET(0x15CCA780)
-#define FOUNDATION_PARALLELFILEHASH_GET_FILEREADRETRYCOUNTMAX_OFFSET UNITYSDK_OFFSET(0x15CCA950)
-#define FOUNDATION_PARALLELFILEHASH_GET_ISFILEREADRETRY_OFFSET UNITYSDK_OFFSET(0x15CCA8F0)
-#define FOUNDATION_PARALLELFILEHASH_GO_OFFSET UNITYSDK_OFFSET(0x15CCC430)
-#define FOUNDATION_PARALLELFILEHASH_HASHWORKTHREAD_OFFSET UNITYSDK_OFFSET(0x15CC8C80)
-#define FOUNDATION_PARALLELFILEHASH_IOWORKTHREAD_OFFSET UNITYSDK_OFFSET(0x15CCAA30)
-#define FOUNDATION_PARALLELFILEHASH_ONHASHFINISH_OFFSET UNITYSDK_OFFSET(0x15CCA310)
-#define FOUNDATION_PARALLELFILEHASH_ONTASKFAILED_OFFSET UNITYSDK_OFFSET(0x15CCA600)
-#define FOUNDATION_PARALLELFILEHASH_OPENFILESTREAM_OFFSET UNITYSDK_OFFSET(0x15CCBE10)
-#define FOUNDATION_PARALLELFILEHASH_RESETBLOCK_OFFSET UNITYSDK_OFFSET(0x15CCA490)
-#define FOUNDATION_PARALLELFILEHASH_RESET_OFFSET UNITYSDK_OFFSET(0x15CCC480)
-#define FOUNDATION_PARALLELFILEHASH_SETCONFIG_OFFSET UNITYSDK_OFFSET(0x15CCC3D0)
-#define FOUNDATION_PARALLELFILEHASH_START_OFFSET UNITYSDK_OFFSET(0x15CCC8E0)
-#define FOUNDATION_PARALLELFILEHASH__CCTOR_OFFSET UNITYSDK_OFFSET(0x15CCCC10)
-#define FOUNDATION_PARALLELFILEHASH__CTOR_OFFSET UNITYSDK_OFFSET(0x15CCCA80)
+#define FOUNDATION_PARALLELFILEHASH_ABORT_OFFSET UNITYSDK_OFFSET(0x13BE7100)
+#define FOUNDATION_PARALLELFILEHASH_ADDTASKS_OFFSET UNITYSDK_OFFSET(0x13BE6890)
+#define FOUNDATION_PARALLELFILEHASH_CHECKALLFINISH_OFFSET UNITYSDK_OFFSET(0x13BE4E40)
+#define FOUNDATION_PARALLELFILEHASH_GET_FILEREADRETRYCOUNTMAX_OFFSET UNITYSDK_OFFSET(0x13BE5010)
+#define FOUNDATION_PARALLELFILEHASH_GET_ISFILEREADRETRY_OFFSET UNITYSDK_OFFSET(0x13BE4FB0)
+#define FOUNDATION_PARALLELFILEHASH_GO_OFFSET UNITYSDK_OFFSET(0x13BE6B00)
+#define FOUNDATION_PARALLELFILEHASH_HASHWORKTHREAD_OFFSET UNITYSDK_OFFSET(0x13BE3340)
+#define FOUNDATION_PARALLELFILEHASH_IOWORKTHREAD_OFFSET UNITYSDK_OFFSET(0x13BE50F0)
+#define FOUNDATION_PARALLELFILEHASH_ONHASHFINISH_OFFSET UNITYSDK_OFFSET(0x13BE49D0)
+#define FOUNDATION_PARALLELFILEHASH_ONTASKFAILED_OFFSET UNITYSDK_OFFSET(0x13BE4CC0)
+#define FOUNDATION_PARALLELFILEHASH_OPENFILESTREAM_OFFSET UNITYSDK_OFFSET(0x13BE64D0)
+#define FOUNDATION_PARALLELFILEHASH_RESETBLOCK_OFFSET UNITYSDK_OFFSET(0x13BE4B50)
+#define FOUNDATION_PARALLELFILEHASH_RESET_OFFSET UNITYSDK_OFFSET(0x13BE6B50)
+#define FOUNDATION_PARALLELFILEHASH_SETCONFIG_OFFSET UNITYSDK_OFFSET(0x13BE6A90)
+#define FOUNDATION_PARALLELFILEHASH_START_OFFSET UNITYSDK_OFFSET(0x13BE6FB0)
+#define FOUNDATION_PARALLELFILEHASH__CCTOR_OFFSET UNITYSDK_OFFSET(0x13BE72F0)
+#define FOUNDATION_PARALLELFILEHASH__CTOR_OFFSET UNITYSDK_OFFSET(0x13BE7150)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ParallelFileHash_TypeDefinitionIndex = 51906;
+	inline static constexpr unsigned int ParallelFileHash_TypeDefinitionIndex = 70746;
 
 	class ParallelFileHash : public ::System::Object
 	{
 	public:
 		static ::System::Int32* StaticGet_FileReadRetryCount()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ParallelFileHash_TypeDefinitionIndex)->GetStaticField(0x12CB0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ParallelFileHash_TypeDefinitionIndex)->GetStaticField(0x149E0);
 		}
 		// static const ::System::Int32 BlockTimeout = 0x5; // 0x0
 		::System::Object* ioBlock; // 0x10
-		::System::Diagnostics::Stopwatch* ioStopwatch; // 0x18
-		::System::Diagnostics::Stopwatch* hashStopwatch; // 0x20
-		::System::Action_2<::Foundation::IFileHashTask*, ::System::UInt64>* onFileTaskFinish; // 0x28
-		::System::Collections::Concurrent::ConcurrentQueue_1<::System::Object*>* ioChunks; // 0x30
-		::System::Collections::Generic::List_1<::System::Threading::Thread*>* threads; // 0x38
-		::System::Object* hashCheckBlock; // 0x40
-		::System::Collections::Concurrent::ConcurrentQueue_1<::System::Object*>* taskQueue; // 0x48
-		::System::Collections::Generic::List_1<::Foundation::IFileHashTask*>* finishList; // 0x50
-		::System::Collections::Concurrent::ConcurrentQueue_1<::Foundation::IFileHashTask*>* fileTaskQueue; // 0x58
-		::System::Object* fileTaskBlock; // 0x60
+		::System::Diagnostics::Stopwatch* hashStopwatch; // 0x18
+		::System::Collections::Concurrent::ConcurrentQueue_1<::Foundation::IFileHashTask*>* fileTaskQueue; // 0x20
+		::System::Object* fileTaskBlock; // 0x28
+		::System::Collections::Generic::List_1<::System::Threading::Thread*>* threads; // 0x30
+		::System::Diagnostics::Stopwatch* ioStopwatch; // 0x38
+		::System::Action_2<::Foundation::IFileHashTask*, ::System::UInt64>* onFileTaskFinish; // 0x40
+		::System::Collections::Concurrent::ConcurrentQueue_1<::System::Object*>* ioChunks; // 0x48
+		::System::Object* hashCheckBlock; // 0x50
+		::System::Collections::Concurrent::ConcurrentQueue_1<::System::Object*>* taskQueue; // 0x58
+		::System::Collections::Generic::List_1<::Foundation::IFileHashTask*>* finishList; // 0x60
 		::System::Int32 ioThreadCount; // 0x68
-		::System::Int32 initialChunks; // 0x6C
-		::System::Int32 hashThreadCount; // 0x70
-		::System::Int32 chunkSize; // 0x74
-		::System::Boolean stop; // 0x78
+		::System::Boolean stop; // 0x6C
 		::System::Byte _padding0[0x3];
-		::System::Int32 _taskCount; // 0x7C
+		::System::Int32 hashThreadCount; // 0x70
+		::System::Int32 _taskCount; // 0x74
+		::System::Int32 initialChunks; // 0x78
+		::System::Int32 chunkSize; // 0x7C
 
 		::System::Void _ctor()
 		{

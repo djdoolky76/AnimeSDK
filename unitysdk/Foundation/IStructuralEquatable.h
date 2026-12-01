@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IStructuralEquatable_TypeDefinitionIndex = 8626;
+	inline static constexpr unsigned int IStructuralEquatable_TypeDefinitionIndex = 8108;
 
 	class IStructuralEquatable
 	{

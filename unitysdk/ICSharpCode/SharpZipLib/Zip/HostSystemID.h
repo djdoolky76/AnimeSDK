@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int HostSystemID_TypeDefinitionIndex = 6858;
+	inline static constexpr unsigned int HostSystemID_TypeDefinitionIndex = 6861;
 
 	enum class HostSystemID : ::System::Int32
 	{

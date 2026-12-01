@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_BEZIERSURFACECAMERACONFIGINPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x11E82A60)
+#define MOLEMOLE_CONFIG_BEZIERSURFACECAMERACONFIGINPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x13651B10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int BezierSurfaceCameraConfigInput_TypeDefinitionIndex = 75901;
+	inline static constexpr unsigned int BezierSurfaceCameraConfigInput_TypeDefinitionIndex = 85661;
 
 	class BezierSurfaceCameraConfigInput : public ::System::Object
 	{

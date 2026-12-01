@@ -4,11 +4,11 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIGENERALAVATARGESTUREDISPLAYWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x180411E0)
+#define MOLEMOLE_UIGENERALAVATARGESTUREDISPLAYWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA2CC80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralAvatarGestureDisplayWidgetController_Context_TypeDefinitionIndex = 89901;
+	inline static constexpr unsigned int UIGeneralAvatarGestureDisplayWidgetController_Context_TypeDefinitionIndex = 40830;
 
 	class UIGeneralAvatarGestureDisplayWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

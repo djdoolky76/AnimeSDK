@@ -1,0 +1,46 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GAPHHIICNPH.h"
+#include "unitysdk/GBNDDOLBMPJ.h"
+
+class APNNKJOFKCL;
+class EGIGINPJPDE;
+class INHLMOGDNOI;
+namespace System { class String; }
+
+#define MIDBGDODLIC_CJNNEEGCDGC_OFFSET UNITYSDK_OFFSET(0x1FB8CAA0)
+#define MIDBGDODLIC_GLPHNLGPDKH_OFFSET UNITYSDK_OFFSET(0x1FB8CAE0)
+#define MIDBGDODLIC_NFMHHCPHPAA_OFFSET UNITYSDK_OFFSET(0x1FB8EE10)
+#define MIDBGDODLIC_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x1FB8CA50)
+#define MIDBGDODLIC__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB8EF20)
+
+inline static constexpr unsigned int MIDBGDODLIC_TypeDefinitionIndex = 98013;
+
+class MIDBGDODLIC : public ::GAPHHIICNPH
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIDBGDODLIC__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::EGIGINPJPDE* BPCOEFHKJDL)
+	{
+		return ((::System::Void(*)(::PVOID, ::EGIGINPJPDE*))((::PBYTE)hIl2Cpp + MIDBGDODLIC_PJOICDKBJKE_OFFSET))(this, BPCOEFHKJDL);
+	}
+
+	::System::Void CJNNEEGCDGC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIDBGDODLIC_CJNNEEGCDGC_OFFSET))(this);
+	}
+
+	::System::Boolean GLPHNLGPDKH(::INHLMOGDNOI* LLNPFFFGNPE, ::System::String* NGNMNCHABCC)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::INHLMOGDNOI*, ::System::String*))((::PBYTE)hIl2Cpp + MIDBGDODLIC_GLPHNLGPDKH_OFFSET))(this, LLNPFFFGNPE, NGNMNCHABCC);
+	}
+
+	::GBNDDOLBMPJ NFMHHCPHPAA(::APNNKJOFKCL* GKLLGGAELNG)
+	{
+		return ((::GBNDDOLBMPJ(*)(::PVOID, ::APNNKJOFKCL*))((::PBYTE)hIl2Cpp + MIDBGDODLIC_NFMHHCPHPAA_OFFSET))(this, GKLLGGAELNG);
+	}
+};

@@ -6,19 +6,19 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS43_1__CHANGESHOWBUDDY_B__0_OFFSET UNITYSDK_OFFSET(0x15C51F50)
-#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS43_1__CTOR_OFFSET UNITYSDK_OFFSET(0x15C51F40)
+#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS43_1__CHANGESHOWBUDDY_B__0_OFFSET UNITYSDK_OFFSET(0x186FC830)
+#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS43_1__CTOR_OFFSET UNITYSDK_OFFSET(0x186FC820)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABAutoBattleBase3DModelController___c__DisplayClass43_1_TypeDefinitionIndex = 60595;
+	inline static constexpr unsigned int UIRABAutoBattleBase3DModelController___c__DisplayClass43_1_TypeDefinitionIndex = 56391;
 
 	template <typename T>
 	class UIRABAutoBattleBase3DModelController___c__DisplayClass43_1 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIRABAutoBattleBase3DModelController_SAssetInfo assetInfo; // 0x10
-		::Foundation::AssetPath assetPath; // 0x48
+		::Foundation::AssetPath assetPath; // 0x10
+		::MoleMole::UIRABAutoBattleBase3DModelController_SAssetInfo assetInfo; // 0x20
 		::System::Object* CS___8__locals1; // 0x58
 
 		::System::Void _ctor()

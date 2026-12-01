@@ -7,16 +7,16 @@
 #include "unitysdk/MoleMole/WanderMove_SideType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class ACNLKLCDALA;
-class ALMMGOFACDF;
-class BEMJBLHDDOP;
-class DIAEPBNFKBO;
-class DKPJAEANAPO;
-class EIMHGJELHGN;
-class GEIHCPAOKKK;
-class JOOHBDMHGCA;
-class LACHKEHCGNO;
-class NLNIIPDCABP;
+class BCELJLLOAFK;
+class DKDEPLEBEDP;
+class EDOBLDLJIOG;
+class GFGLPJPJPHG;
+class GHABGNEMJHA;
+class HHNMCKBIJAE;
+class KHFFBJDIGDI;
+class MFGAHCEBGLE;
+class MNAAEEIBKEJ;
+class NPMDJLIFFLE;
 namespace BehaviorDesigner::Runtime { class SharedBool; }
 namespace BehaviorDesigner::Runtime { class SharedFloat; }
 namespace BehaviorDesigner::Runtime { class SharedInt; }
@@ -26,66 +26,66 @@ namespace MoleMole::Config { class ConfigWanderMove; }
 namespace MoleMole::Config { class ConfigWanderMove_ConfigWanderMoveEntry; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_WANDERMOVE_ALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x12871B30)
-#define MOLEMOLE_WANDERMOVE_BUILDBUCKETPOOL_OFFSET UNITYSDK_OFFSET(0x12874130)
-#define MOLEMOLE_WANDERMOVE_CALCULATEPATHINNAVMESH_OFFSET UNITYSDK_OFFSET(0x12874FC0)
-#define MOLEMOLE_WANDERMOVE_CHECKARRIVETARGETPOINT_OFFSET UNITYSDK_OFFSET(0x12875200)
-#define MOLEMOLE_WANDERMOVE_CHECKNAVMESHCONNECTIVITY_OFFSET UNITYSDK_OFFSET(0x12874AC0)
-#define MOLEMOLE_WANDERMOVE_CHECKSAMELEVELAREA_OFFSET UNITYSDK_OFFSET(0x128746F0)
-#define MOLEMOLE_WANDERMOVE_CLEARCACHEINPUTDATA_OFFSET UNITYSDK_OFFSET(0x12870290)
-#define MOLEMOLE_WANDERMOVE_CONSUMEINPUTDATA_OFFSET UNITYSDK_OFFSET(0x12872BC0)
-#define MOLEMOLE_WANDERMOVE_DEALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x12873B90)
-#define MOLEMOLE_WANDERMOVE_DRAWAREADEBUG_OFFSET UNITYSDK_OFFSET(0x12874F20)
-#define MOLEMOLE_WANDERMOVE_DRAWMOVINGDEBUG_OFFSET UNITYSDK_OFFSET(0x12874F80)
-#define MOLEMOLE_WANDERMOVE_DRAWSELECTDEBUG_OFFSET UNITYSDK_OFFSET(0x12874670)
-#define MOLEMOLE_WANDERMOVE_ENTERSTAYWAIT_OFFSET UNITYSDK_OFFSET(0x12874E90)
-#define MOLEMOLE_WANDERMOVE_EXITSTAY_OFFSET UNITYSDK_OFFSET(0x12875CB0)
-#define MOLEMOLE_WANDERMOVE_FINISHROUND_OFFSET UNITYSDK_OFFSET(0x12875A60)
-#define MOLEMOLE_WANDERMOVE_GETCONFIGENTRY_OFFSET UNITYSDK_OFFSET(0x12873D60)
-#define MOLEMOLE_WANDERMOVE_GETFLOAT_OFFSET UNITYSDK_OFFSET(0x12873F90)
-#define MOLEMOLE_WANDERMOVE_GETINT_OFFSET UNITYSDK_OFFSET(0x128740A0)
-#define MOLEMOLE_WANDERMOVE_GETSIDEBYANGLE_OFFSET UNITYSDK_OFFSET(0x12874530)
-#define MOLEMOLE_WANDERMOVE_GETSPAWNCENTER_OFFSET UNITYSDK_OFFSET(0x12871900)
-#define MOLEMOLE_WANDERMOVE_GETSTUCKOFFSET_OFFSET UNITYSDK_OFFSET(0x12875BA0)
-#define MOLEMOLE_WANDERMOVE_GET_TIMESCALE_OFFSET UNITYSDK_OFFSET(0x12875C40)
-#define MOLEMOLE_WANDERMOVE_ISINLEGALAREA_OFFSET UNITYSDK_OFFSET(0x128745D0)
-#define MOLEMOLE_WANDERMOVE_ISSTREAMINGGAME_OFFSET UNITYSDK_OFFSET(0x12871A10)
-#define MOLEMOLE_WANDERMOVE_LOGICTICK_OFFSET UNITYSDK_OFFSET(0x12871D90)
-#define MOLEMOLE_WANDERMOVE_ONARRIVETARGET_OFFSET UNITYSDK_OFFSET(0x12875970)
-#define MOLEMOLE_WANDERMOVE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1286FA40)
-#define MOLEMOLE_WANDERMOVE_ONDRAWGIZMOS_OFFSET UNITYSDK_OFFSET(0x12873D20)
-#define MOLEMOLE_WANDERMOVE_ONEND_OFFSET UNITYSDK_OFFSET(0x12873AC0)
-#define MOLEMOLE_WANDERMOVE_ONFIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x128733B0)
-#define MOLEMOLE_WANDERMOVE_ONMOVEFAILSAFETRIGGERED_OFFSET UNITYSDK_OFFSET(0x128730A0)
-#define MOLEMOLE_WANDERMOVE_ONSTART_OFFSET UNITYSDK_OFFSET(0x12870300)
-#define MOLEMOLE_WANDERMOVE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x12871C40)
-#define MOLEMOLE_WANDERMOVE_OPPOSITE_OFFSET UNITYSDK_OFFSET(0x128741E0)
-#define MOLEMOLE_WANDERMOVE_PICKBUCKETINDEX_OFFSET UNITYSDK_OFFSET(0x12874230)
-#define MOLEMOLE_WANDERMOVE_RECORDMOVEINPUT_OFFSET UNITYSDK_OFFSET(0x128759C0)
-#define MOLEMOLE_WANDERMOVE_RECORDSTOPINPUT_OFFSET UNITYSDK_OFFSET(0x12875B50)
-#define MOLEMOLE_WANDERMOVE_RESETMOVEFAILSAFE_OFFSET UNITYSDK_OFFSET(0x12871990)
-#define MOLEMOLE_WANDERMOVE_RESOLVENEGATIVETOCONFIG_OFFSET UNITYSDK_OFFSET(0x12874020)
-#define MOLEMOLE_WANDERMOVE_RESOLVEPARAMS_OFFSET UNITYSDK_OFFSET(0x128706D0)
-#define MOLEMOLE_WANDERMOVE_SELECTPATROLPOINT_OFFSET UNITYSDK_OFFSET(0x12871EB0)
-#define MOLEMOLE_WANDERMOVE_SELFCONTAINSMETHOD_OFFSET UNITYSDK_OFFSET(0x12875F70)
-#define MOLEMOLE_WANDERMOVE_SQRDISTANCETOSEGMENT_OFFSET UNITYSDK_OFFSET(0x12875D20)
-#define MOLEMOLE_WANDERMOVE_STAYWAIT_OFFSET UNITYSDK_OFFSET(0x12873110)
-#define MOLEMOLE_WANDERMOVE_TICKMOVEFAILSAFE_OFFSET UNITYSDK_OFFSET(0x12872CB0)
-#define MOLEMOLE_WANDERMOVE_TICKMOVING_OFFSET UNITYSDK_OFFSET(0x12873410)
-#define MOLEMOLE_WANDERMOVE_UPDATEMOVING_OFFSET UNITYSDK_OFFSET(0x12872AE0)
-#define MOLEMOLE_WANDERMOVE_UPDATESIDEACCUMULATOR_OFFSET UNITYSDK_OFFSET(0x12874E20)
-#define MOLEMOLE_WANDERMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x12875FF0)
-#define MOLEMOLE_WANDERMOVE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x12876220)
-#define MOLEMOLE_WANDERMOVE___BASE_ONDRAWGIZMOS_OFFSET UNITYSDK_OFFSET(0x128762B0)
-#define MOLEMOLE_WANDERMOVE___BASE_ONEND_OFFSET UNITYSDK_OFFSET(0x12876340)
-#define MOLEMOLE_WANDERMOVE___BASE_ONFIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x128763D0)
-#define MOLEMOLE_WANDERMOVE___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x12876460)
-#define MOLEMOLE_WANDERMOVE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x128764F0)
-#define MOLEMOLE_WANDERMOVE___BASE_SELFCONTAINSMETHOD_OFFSET UNITYSDK_OFFSET(0x12876580)
+#define MOLEMOLE_WANDERMOVE_ALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x15F9C7B0)
+#define MOLEMOLE_WANDERMOVE_BUILDBUCKETPOOL_OFFSET UNITYSDK_OFFSET(0x15F9EDE0)
+#define MOLEMOLE_WANDERMOVE_CALCULATEPATHINNAVMESH_OFFSET UNITYSDK_OFFSET(0x15F9FD90)
+#define MOLEMOLE_WANDERMOVE_CHECKARRIVETARGETPOINT_OFFSET UNITYSDK_OFFSET(0x15F9FFD0)
+#define MOLEMOLE_WANDERMOVE_CHECKNAVMESHCONNECTIVITY_OFFSET UNITYSDK_OFFSET(0x15F9F790)
+#define MOLEMOLE_WANDERMOVE_CHECKSAMELEVELAREA_OFFSET UNITYSDK_OFFSET(0x15F9F3C0)
+#define MOLEMOLE_WANDERMOVE_CLEARCACHEINPUTDATA_OFFSET UNITYSDK_OFFSET(0x15F9AEA0)
+#define MOLEMOLE_WANDERMOVE_CONSUMEINPUTDATA_OFFSET UNITYSDK_OFFSET(0x15F9D850)
+#define MOLEMOLE_WANDERMOVE_DEALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x15F9E830)
+#define MOLEMOLE_WANDERMOVE_DRAWAREADEBUG_OFFSET UNITYSDK_OFFSET(0x15F9FCF0)
+#define MOLEMOLE_WANDERMOVE_DRAWMOVINGDEBUG_OFFSET UNITYSDK_OFFSET(0x15F9FD50)
+#define MOLEMOLE_WANDERMOVE_DRAWSELECTDEBUG_OFFSET UNITYSDK_OFFSET(0x15F9F340)
+#define MOLEMOLE_WANDERMOVE_ENTERSTAYWAIT_OFFSET UNITYSDK_OFFSET(0x15F9FC60)
+#define MOLEMOLE_WANDERMOVE_EXITSTAY_OFFSET UNITYSDK_OFFSET(0x15FA0A60)
+#define MOLEMOLE_WANDERMOVE_FINISHROUND_OFFSET UNITYSDK_OFFSET(0x15FA0810)
+#define MOLEMOLE_WANDERMOVE_GETCONFIGENTRY_OFFSET UNITYSDK_OFFSET(0x15F9EA00)
+#define MOLEMOLE_WANDERMOVE_GETFLOAT_OFFSET UNITYSDK_OFFSET(0x15F9EC40)
+#define MOLEMOLE_WANDERMOVE_GETINT_OFFSET UNITYSDK_OFFSET(0x15F9ED50)
+#define MOLEMOLE_WANDERMOVE_GETSIDEBYANGLE_OFFSET UNITYSDK_OFFSET(0x15F9F200)
+#define MOLEMOLE_WANDERMOVE_GETSPAWNCENTER_OFFSET UNITYSDK_OFFSET(0x15F9C510)
+#define MOLEMOLE_WANDERMOVE_GETSTUCKOFFSET_OFFSET UNITYSDK_OFFSET(0x15FA0950)
+#define MOLEMOLE_WANDERMOVE_GET_TIMESCALE_OFFSET UNITYSDK_OFFSET(0x15FA09F0)
+#define MOLEMOLE_WANDERMOVE_ISINLEGALAREA_OFFSET UNITYSDK_OFFSET(0x15F9F2A0)
+#define MOLEMOLE_WANDERMOVE_ISSTREAMINGGAME_OFFSET UNITYSDK_OFFSET(0x15F9C620)
+#define MOLEMOLE_WANDERMOVE_LOGICTICK_OFFSET UNITYSDK_OFFSET(0x15F9CA00)
+#define MOLEMOLE_WANDERMOVE_ONARRIVETARGET_OFFSET UNITYSDK_OFFSET(0x15FA0720)
+#define MOLEMOLE_WANDERMOVE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x15F9A650)
+#define MOLEMOLE_WANDERMOVE_ONDRAWGIZMOS_OFFSET UNITYSDK_OFFSET(0x15F9E9C0)
+#define MOLEMOLE_WANDERMOVE_ONEND_OFFSET UNITYSDK_OFFSET(0x15F9E760)
+#define MOLEMOLE_WANDERMOVE_ONFIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x15F9E040)
+#define MOLEMOLE_WANDERMOVE_ONMOVEFAILSAFETRIGGERED_OFFSET UNITYSDK_OFFSET(0x15F9DD20)
+#define MOLEMOLE_WANDERMOVE_ONSTART_OFFSET UNITYSDK_OFFSET(0x15F9AF10)
+#define MOLEMOLE_WANDERMOVE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x15F9C8B0)
+#define MOLEMOLE_WANDERMOVE_OPPOSITE_OFFSET UNITYSDK_OFFSET(0x15F9EE90)
+#define MOLEMOLE_WANDERMOVE_PICKBUCKETINDEX_OFFSET UNITYSDK_OFFSET(0x15F9EEE0)
+#define MOLEMOLE_WANDERMOVE_RECORDMOVEINPUT_OFFSET UNITYSDK_OFFSET(0x15FA0770)
+#define MOLEMOLE_WANDERMOVE_RECORDSTOPINPUT_OFFSET UNITYSDK_OFFSET(0x15FA0900)
+#define MOLEMOLE_WANDERMOVE_RESETMOVEFAILSAFE_OFFSET UNITYSDK_OFFSET(0x15F9C5A0)
+#define MOLEMOLE_WANDERMOVE_RESOLVENEGATIVETOCONFIG_OFFSET UNITYSDK_OFFSET(0x15F9ECD0)
+#define MOLEMOLE_WANDERMOVE_RESOLVEPARAMS_OFFSET UNITYSDK_OFFSET(0x15F9B2D0)
+#define MOLEMOLE_WANDERMOVE_SELECTPATROLPOINT_OFFSET UNITYSDK_OFFSET(0x15F9CB20)
+#define MOLEMOLE_WANDERMOVE_SELFCONTAINSMETHOD_OFFSET UNITYSDK_OFFSET(0x15FA0D20)
+#define MOLEMOLE_WANDERMOVE_SQRDISTANCETOSEGMENT_OFFSET UNITYSDK_OFFSET(0x15FA0AD0)
+#define MOLEMOLE_WANDERMOVE_STAYWAIT_OFFSET UNITYSDK_OFFSET(0x15F9DD90)
+#define MOLEMOLE_WANDERMOVE_TICKMOVEFAILSAFE_OFFSET UNITYSDK_OFFSET(0x15F9D930)
+#define MOLEMOLE_WANDERMOVE_TICKMOVING_OFFSET UNITYSDK_OFFSET(0x15F9E0A0)
+#define MOLEMOLE_WANDERMOVE_UPDATEMOVING_OFFSET UNITYSDK_OFFSET(0x15F9D770)
+#define MOLEMOLE_WANDERMOVE_UPDATESIDEACCUMULATOR_OFFSET UNITYSDK_OFFSET(0x15F9FBF0)
+#define MOLEMOLE_WANDERMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x15FA0DA0)
+#define MOLEMOLE_WANDERMOVE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x15FA0FC0)
+#define MOLEMOLE_WANDERMOVE___BASE_ONDRAWGIZMOS_OFFSET UNITYSDK_OFFSET(0x15FA1050)
+#define MOLEMOLE_WANDERMOVE___BASE_ONEND_OFFSET UNITYSDK_OFFSET(0x15FA10E0)
+#define MOLEMOLE_WANDERMOVE___BASE_ONFIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x15FA1170)
+#define MOLEMOLE_WANDERMOVE___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x15FA1200)
+#define MOLEMOLE_WANDERMOVE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x15FA1290)
+#define MOLEMOLE_WANDERMOVE___BASE_SELFCONTAINSMETHOD_OFFSET UNITYSDK_OFFSET(0x15FA1320)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int WanderMove_TypeDefinitionIndex = 63426;
+	inline static constexpr unsigned int WanderMove_TypeDefinitionIndex = 56183;
 
 	class WanderMove : public ::BehaviorDesigner::Runtime::Tasks::ContinuesTickAction
 	{
@@ -96,79 +96,79 @@ namespace MoleMole
 		// static const ::System::Single WanderDebugDrawDuration; // 0x0
 		// static const ::System::Single WanderDebugKeepDuration; // 0x0
 		// static const ::System::Single WanderDebugArrowLength; // 0x0
-		::BehaviorDesigner::Runtime::SharedInt* ConfigID; // 0x58
-		::JOOHBDMHGCA* characterMovement; // 0x60
-		::BehaviorDesigner::Runtime::SharedInt* SideSwitchCount; // 0x68
-		::NLNIIPDCABP* animCharacter; // 0x70
-		::System::Collections::Generic::List_1<::System::Int32>* bucketPool; // 0x78
-		::GEIHCPAOKKK* modelComponent; // 0x80
-		::BehaviorDesigner::Runtime::SharedInt* MoveType; // 0x88
-		::MoleMole::Config::ConfigWanderMove_ConfigWanderMoveEntry* _cachedConfigEntry; // 0x90
-		::DKPJAEANAPO* steerComponent; // 0x98
-		::EIMHGJELHGN* aiComponent; // 0xA0
-		::BEMJBLHDDOP* wanderMoveTask; // 0xA8
-		::BehaviorDesigner::Runtime::SharedBool* WanderMoveSuccess; // 0xB0
-		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* pathPosList; // 0xB8
-		::LACHKEHCGNO* characterNavmeshAgentComponent; // 0xC0
-		::ACNLKLCDALA* inputComp; // 0xC8
-		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* calculatePath; // 0xD0
-		::ALMMGOFACDF* timeSlowEffectComponent; // 0xD8
-		::BehaviorDesigner::Runtime::SharedFloat* PatrolRadius; // 0xE0
-		::BehaviorDesigner::Runtime::SharedFloat* ArrivalDistance; // 0xE8
-		::BehaviorDesigner::Runtime::SharedFloat* MaxPatrolDistance; // 0xF0
-		::BehaviorDesigner::Runtime::SharedFloat* MinPatrolDistance; // 0xF8
-		::MoleMole::Config::ConfigWanderMove* _cachedConfigSO; // 0x100
-		::BehaviorDesigner::Runtime::SharedFloat* MaxRestTime; // 0x108
+		::EDOBLDLJIOG* wanderMoveTask; // 0x58
+		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* pathPosList; // 0x60
+		::BCELJLLOAFK* inputComp; // 0x68
+		::BehaviorDesigner::Runtime::SharedBool* Enable; // 0x70
+		::BehaviorDesigner::Runtime::SharedBool* WanderMoveSuccess; // 0x78
+		::BehaviorDesigner::Runtime::SharedFloat* PatrolRadius; // 0x80
+		::MoleMole::Config::ConfigWanderMove* _cachedConfigSO; // 0x88
+		::BehaviorDesigner::Runtime::SharedInt* ConfigID; // 0x90
+		::MNAAEEIBKEJ* steerComponent; // 0x98
+		::GFGLPJPJPHG* characterNavmeshAgentComponent; // 0xA0
+		::BehaviorDesigner::Runtime::SharedFloat* SectorAngle; // 0xA8
+		::KHFFBJDIGDI* timeSlowEffectComponent; // 0xB0
+		::MFGAHCEBGLE* dataComponent; // 0xB8
+		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* calculatePath; // 0xC0
+		::BehaviorDesigner::Runtime::SharedInt* MoveType; // 0xC8
+		::MoleMole::Battle::Entity* ownerEntity; // 0xD0
+		::BehaviorDesigner::Runtime::SharedFloat* MaxPatrolDistance; // 0xD8
+		::MoleMole::Config::ConfigWanderMove_ConfigWanderMoveEntry* _cachedConfigEntry; // 0xE0
+		::BehaviorDesigner::Runtime::SharedFloat* MinRestTime; // 0xE8
+		::BehaviorDesigner::Runtime::SharedFloat* ArrivalDistance; // 0xF0
+		::DKDEPLEBEDP* animCharacter; // 0xF8
+		::System::Collections::Generic::List_1<::System::Int32>* bucketPool; // 0x100
+		::BehaviorDesigner::Runtime::SharedFloat* MinPatrolDistance; // 0x108
 		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x110
-		::BehaviorDesigner::Runtime::SharedFloat* SectorAngle; // 0x118
-		::BehaviorDesigner::Runtime::SharedFloat* MinRestTime; // 0x120
-		::MoleMole::Battle::Entity* ownerEntity; // 0x128
-		::BehaviorDesigner::Runtime::SharedBool* Enable; // 0x130
-		::BehaviorDesigner::Runtime::SharedFloat* RotateSpeed; // 0x138
-		::DIAEPBNFKBO* dataComponent; // 0x140
+		::HHNMCKBIJAE* characterMovement; // 0x118
+		::GHABGNEMJHA* aiComponent; // 0x120
+		::BehaviorDesigner::Runtime::SharedFloat* RotateSpeed; // 0x128
+		::BehaviorDesigner::Runtime::SharedInt* SideSwitchCount; // 0x130
+		::NPMDJLIFFLE* modelComponent; // 0x138
+		::BehaviorDesigner::Runtime::SharedFloat* MaxRestTime; // 0x140
 		::BehaviorDesigner::Runtime::SharedInt* MaxTryCount; // 0x148
-		::UnityEngine::Vector3 lastTargetPosition; // 0x150
-		::System::Single _minRestTime; // 0x15C
-		::System::Single _stuckMoveThreshold; // 0x160
-		::System::Single _rotateSpeedOverride; // 0x164
-		::System::Int32 _cachedConfigID; // 0x168
-		::System::Int32 _maxTryCount; // 0x16C
-		::System::Single stayTimer; // 0x170
-		::System::Single _legalSelectRadius; // 0x174
-		::System::Int32 _lastUpdateMoveType; // 0x178
-		::System::Int32 _sideSwitchCount; // 0x17C
-		::MoleMole::WanderMove_SideType lastSide; // 0x180
-		::System::Int32 _moveType; // 0x184
-		::System::Int32 sameSideCount; // 0x188
-		::UnityEngine::Vector3 currentTargetPos; // 0x18C
+		::System::Single _stuckCheckTime; // 0x150
+		::MoleMole::WanderMove_SideType lastSide; // 0x154
+		::System::Single _minRestTime; // 0x158
+		::System::Byte cacheSteerType; // 0x15C
+		::System::Boolean cacheStopMove; // 0x15D
+		::System::Boolean patrolMuteOwned; // 0x15E
+		::System::Boolean needApplyInputInUpdate; // 0x15F
+		::System::Int32 _sideSwitchCount; // 0x160
+		::UnityEngine::Vector3 currentTargetPos; // 0x164
+		::System::Int32 _maxTryCount; // 0x170
+		::System::Single moveElapsedTimer; // 0x174
+		::UnityEngine::Vector3 centerPos; // 0x178
+		::System::Single _patrolRadius; // 0x184
+		::System::Single _rotateSpeedOverride; // 0x188
+		::System::Int32 sameSideCount; // 0x18C
+		::System::Single _arrivalDistance; // 0x190
+		::MoleMole::WanderMove_MoveState moveState; // 0x194
 		::UnityEngine::Vector3 lastPosition; // 0x198
-		::System::Single moveElapsedTimer; // 0x1A4
-		::UnityEngine::Vector3 selectedStartPos; // 0x1A8
-		::System::Boolean needApplyInputInUpdate; // 0x1B4
-		::System::Boolean cacheStopMove; // 0x1B5
-		::System::Byte cacheSteerType; // 0x1B6
-		::System::Boolean patrolMuteOwned; // 0x1B7
+		::System::Single _legalSelectRadius; // 0x1A4
+		::System::Single _minPatrolDistance; // 0x1A8
+		::System::Int32 _cachedConfigID; // 0x1AC
+		::System::Int32 _lastUpdateMoveType; // 0x1B0
+		::System::Single _moveTimeout; // 0x1B4
 		::System::Single stuckTimer; // 0x1B8
-		::System::Single _minPatrolDistance; // 0x1BC
-		::BehaviorDesigner::Runtime::Tasks::TaskStatus physicsTickMovingResult; // 0x1C0
-		::UnityEngine::Vector3 centerPos; // 0x1C4
-		::System::Single _maxPatrolDistance; // 0x1D0
-		::System::Boolean nodeEnabled; // 0x1D4
-		::System::Boolean isStreamingGame; // 0x1D5
-		::System::Boolean isAnimatorFixedUpdate; // 0x1D6
+		::UnityEngine::Vector3 faceJoysticDir; // 0x1BC
+		::System::Single _stuckMoveThreshold; // 0x1C8
+		::System::Int32 failsafeTriggerCount; // 0x1CC
+		::System::Single curStayTime; // 0x1D0
+		::System::Single rotationSpeed; // 0x1D4
+		::System::Boolean isAnimatorFixedUpdate; // 0x1D8
+		::System::Boolean isStreamingGame; // 0x1D9
+		::System::Boolean nodeEnabled; // 0x1DA
 		::System::Byte _padding0[0x1];
-		::System::Single _patrolRadius; // 0x1D8
 		::System::Single _sectorAngle; // 0x1DC
-		::UnityEngine::Vector3 faceJoysticDir; // 0x1E0
-		::System::Single _stuckCheckTime; // 0x1EC
-		::System::Int32 failsafeTriggerCount; // 0x1F0
-		::System::Single _maxRestTime; // 0x1F4
-		::System::Single _moveTimeout; // 0x1F8
-		::System::Single _arrivalDistance; // 0x1FC
-		::UnityEngine::Vector3 stuckAnchorPos; // 0x200
-		::System::Single rotationSpeed; // 0x20C
-		::System::Single curStayTime; // 0x210
-		::MoleMole::WanderMove_MoveState moveState; // 0x214
+		::System::Single stayTimer; // 0x1E0
+		::System::Single _maxRestTime; // 0x1E4
+		::UnityEngine::Vector3 selectedStartPos; // 0x1E8
+		::BehaviorDesigner::Runtime::Tasks::TaskStatus physicsTickMovingResult; // 0x1F4
+		::UnityEngine::Vector3 lastTargetPosition; // 0x1F8
+		::System::Single _maxPatrolDistance; // 0x204
+		::UnityEngine::Vector3 stuckAnchorPos; // 0x208
+		::System::Int32 _moveType; // 0x214
 
 		::System::Void _ctor()
 		{

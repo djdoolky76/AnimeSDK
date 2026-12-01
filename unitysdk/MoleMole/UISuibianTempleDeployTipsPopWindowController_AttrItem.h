@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ADHMBPHOPPO.h"
+#include "unitysdk/FOKLMBIIFOA.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UISUIBIANTEMPLEDEPLOYTIPSPOPWINDOWCONTROLLER_ATTRITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x13B03710)
+#define MOLEMOLE_UISUIBIANTEMPLEDEPLOYTIPSPOPWINDOWCONTROLLER_ATTRITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x172C0D80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleDeployTipsPopWindowController_AttrItem_TypeDefinitionIndex = 90970;
+	inline static constexpr unsigned int UISuibianTempleDeployTipsPopWindowController_AttrItem_TypeDefinitionIndex = 45446;
 
 	class UISuibianTempleDeployTipsPopWindowController_AttrItem : public ::System::Object
 	{
 	public:
-		::ADHMBPHOPPO Ability; // 0x10
-		::System::Boolean TriggerCritical; // 0x14
+		::System::Boolean TriggerCritical; // 0x10
 		::System::Byte _padding0[0x3];
+		::System::Int32 CurValue; // 0x14
 		::System::Int32 PrvValue; // 0x18
-		::System::Int32 CurValue; // 0x1C
+		::FOKLMBIIFOA Ability; // 0x1C
 		::System::Int32 MaxValue; // 0x20
 
 		::System::Void _ctor()

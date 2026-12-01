@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int DateTimeZoneHandling_TypeDefinitionIndex = 6992;
+	inline static constexpr unsigned int DateTimeZoneHandling_TypeDefinitionIndex = 6997;
 
 	enum class DateTimeZoneHandling : ::System::Int32
 	{

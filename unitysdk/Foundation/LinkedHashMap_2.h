@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class LinkedList_
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LinkedHashMap_2_TypeDefinitionIndex = 8235;
+	inline static constexpr unsigned int LinkedHashMap_2_TypeDefinitionIndex = 8201;
 
 	template <typename T1, typename T2>
 	class LinkedHashMap_2 : public ::System::Object

@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIFORBIDDENAREAINSIGHTLEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17590B30)
-#define MOLEMOLE_UIFORBIDDENAREAINSIGHTLEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_1__REFRESHLEVELTXTVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x17590B40)
-#define MOLEMOLE_UIFORBIDDENAREAINSIGHTLEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_1__REFRESHLEVELTXTVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x17590BF0)
+#define MOLEMOLE_UIFORBIDDENAREAINSIGHTLEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_1__CTOR_OFFSET UNITYSDK_OFFSET(0x187D0B00)
+#define MOLEMOLE_UIFORBIDDENAREAINSIGHTLEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_1__REFRESHLEVELTXTVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x187D0B10)
+#define MOLEMOLE_UIFORBIDDENAREAINSIGHTLEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS13_1__REFRESHLEVELTXTVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x187D0BC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIForbiddenAreaInsightLevelUpPopWindowController___c__DisplayClass13_1_TypeDefinitionIndex = 73396;
+	inline static constexpr unsigned int UIForbiddenAreaInsightLevelUpPopWindowController___c__DisplayClass13_1_TypeDefinitionIndex = 86081;
 
 	template <typename T>
 	class UIForbiddenAreaInsightLevelUpPopWindowController___c__DisplayClass13_1 : public ::System::Object
 	{
 	public:
 		::System::Object* CS___8__locals1; // 0x10
-		::System::Single timer; // 0x18
-		::System::Single realExpProgressDuration; // 0x1C
+		::System::Single realExpProgressDuration; // 0x18
+		::System::Single timer; // 0x1C
 		::System::Single prvExpRatio; // 0x20
 		::System::Single remainExpRatio; // 0x24
 

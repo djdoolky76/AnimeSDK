@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIMECHBOOPRACTICEPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18818930)
+#define MOLEMOLE_UIMECHBOOPRACTICEPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A65E2C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMechBooPracticePageControllerContext_TypeDefinitionIndex = 46197;
+	inline static constexpr unsigned int UIMechBooPracticePageControllerContext_TypeDefinitionIndex = 63693;
 
 	class UIMechBooPracticePageControllerContext : public ::MoleMole::UIControllerContextBase
 	{

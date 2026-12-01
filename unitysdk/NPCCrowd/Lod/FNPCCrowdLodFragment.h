@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int FNPCCrowdLodFragment_TypeDefinitionIndex = 73981;
+	inline static constexpr unsigned int FNPCCrowdLodFragment_TypeDefinitionIndex = 42835;
 
 	struct alignas(4) FNPCCrowdLodFragment
 	{

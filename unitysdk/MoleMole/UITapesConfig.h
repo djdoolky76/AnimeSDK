@@ -7,11 +7,11 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UITAPESCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14E08A90)
+#define MOLEMOLE_UITAPESCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x176AD1F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITapesConfig_TypeDefinitionIndex = 83760;
+	inline static constexpr unsigned int UITapesConfig_TypeDefinitionIndex = 81017;
 
 	class UITapesConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

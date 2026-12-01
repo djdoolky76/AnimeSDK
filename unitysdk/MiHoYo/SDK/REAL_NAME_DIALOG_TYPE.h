@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int REAL_NAME_DIALOG_TYPE_TypeDefinitionIndex = 19351;
+	inline static constexpr unsigned int REAL_NAME_DIALOG_TYPE_TypeDefinitionIndex = 19924;
 
 	enum class REAL_NAME_DIALOG_TYPE : ::System::Int32
 	{

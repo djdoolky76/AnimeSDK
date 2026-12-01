@@ -6,12 +6,12 @@ namespace MoleMole::HollowChessboard { class PieceMaterialChangeEntry; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_PIECEMATERIALCHANGECONFIG_GETCHANGEENTRY_OFFSET UNITYSDK_OFFSET(0x13EEA510)
-#define MOLEMOLE_HOLLOWCHESSBOARD_PIECEMATERIALCHANGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13EEA660)
+#define MOLEMOLE_HOLLOWCHESSBOARD_PIECEMATERIALCHANGECONFIG_GETCHANGEENTRY_OFFSET UNITYSDK_OFFSET(0x152FD320)
+#define MOLEMOLE_HOLLOWCHESSBOARD_PIECEMATERIALCHANGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x152FD470)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int PieceMaterialChangeConfig_TypeDefinitionIndex = 79531;
+	inline static constexpr unsigned int PieceMaterialChangeConfig_TypeDefinitionIndex = 46093;
 
 	class PieceMaterialChangeConfig : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

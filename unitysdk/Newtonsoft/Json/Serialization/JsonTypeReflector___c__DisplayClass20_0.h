@@ -5,18 +5,18 @@
 namespace System { class Type; }
 namespace System { template <typename T> class Func_1; }
 
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONTYPEREFLECTOR___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F124F10)
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONTYPEREFLECTOR___C__DISPLAYCLASS20_0__GETCREATOR_B__0_OFFSET UNITYSDK_OFFSET(0x1F124F20)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONTYPEREFLECTOR___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x207F3B30)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONTYPEREFLECTOR___C__DISPLAYCLASS20_0__GETCREATOR_B__0_OFFSET UNITYSDK_OFFSET(0x207F3B40)
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int JsonTypeReflector___c__DisplayClass20_0_TypeDefinitionIndex = 7157;
+	inline static constexpr unsigned int JsonTypeReflector___c__DisplayClass20_0_TypeDefinitionIndex = 7162;
 
 	class JsonTypeReflector___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
-		::System::Type* type; // 0x10
-		::System::Func_1<::System::Object*>* defaultConstructor; // 0x18
+		::System::Func_1<::System::Object*>* defaultConstructor; // 0x10
+		::System::Type* type; // 0x18
 
 		::System::Void _ctor()
 		{

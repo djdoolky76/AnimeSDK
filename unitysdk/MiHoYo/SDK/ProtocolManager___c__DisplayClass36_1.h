@@ -5,12 +5,12 @@
 
 namespace System { class Action; }
 
-#define MIHOYO_SDK_PROTOCOLMANAGER___C__DISPLAYCLASS36_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8FA4B0)
-#define MIHOYO_SDK_PROTOCOLMANAGER___C__DISPLAYCLASS36_1__SHOWPROTOCOLPLUGINUI_B__7_OFFSET UNITYSDK_OFFSET(0x1D8FA540)
+#define MIHOYO_SDK_PROTOCOLMANAGER___C__DISPLAYCLASS36_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFC0AE0)
+#define MIHOYO_SDK_PROTOCOLMANAGER___C__DISPLAYCLASS36_1__SHOWPROTOCOLPLUGINUI_B__7_OFFSET UNITYSDK_OFFSET(0x1EFC0B70)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ProtocolManager___c__DisplayClass36_1_TypeDefinitionIndex = 19304;
+	inline static constexpr unsigned int ProtocolManager___c__DisplayClass36_1_TypeDefinitionIndex = 19876;
 
 	template <typename T>
 	class ProtocolManager___c__DisplayClass36_1 : public ::System::Object

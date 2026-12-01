@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ShadowmaskMode_TypeDefinitionIndex = 5229;
+	inline static constexpr unsigned int ShadowmaskMode_TypeDefinitionIndex = 5230;
 
 	enum class ShadowmaskMode : ::System::Int32
 	{

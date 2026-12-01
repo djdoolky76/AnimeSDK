@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIBINDERGENERALLEVELRESISTANCEANDRECOMMANDATTRIBUTEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x191922C0)
+#define MOLEMOLE_UIBINDERGENERALLEVELRESISTANCEANDRECOMMANDATTRIBUTEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C3A8D30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBinderGeneralLevelResistanceAndRecommandAttributeWidgetController_Context_TypeDefinitionIndex = 87038;
+	inline static constexpr unsigned int UIBinderGeneralLevelResistanceAndRecommandAttributeWidgetController_Context_TypeDefinitionIndex = 78705;
 
 	class UIBinderGeneralLevelResistanceAndRecommandAttributeWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

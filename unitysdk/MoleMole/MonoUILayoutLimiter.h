@@ -5,25 +5,25 @@
 
 class LayoutLimiter;
 
-#define MOLEMOLE_MONOUILAYOUTLIMITER_GET_VALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1A9364C0)
-#define MOLEMOLE_MONOUILAYOUTLIMITER_MARKVALUECHANGE_OFFSET UNITYSDK_OFFSET(0x1A936690)
-#define MOLEMOLE_MONOUILAYOUTLIMITER_REINITFROMLAYOUTLIMITER_OFFSET UNITYSDK_OFFSET(0x1A936510)
-#define MOLEMOLE_MONOUILAYOUTLIMITER_SET_VALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1A9364D0)
-#define MOLEMOLE_MONOUILAYOUTLIMITER__CTOR_OFFSET UNITYSDK_OFFSET(0x1A9364E0)
+#define MOLEMOLE_MONOUILAYOUTLIMITER_GET_VALUECHANGED_OFFSET UNITYSDK_OFFSET(0x18D0E290)
+#define MOLEMOLE_MONOUILAYOUTLIMITER_MARKVALUECHANGE_OFFSET UNITYSDK_OFFSET(0x18D0E450)
+#define MOLEMOLE_MONOUILAYOUTLIMITER_REINITFROMLAYOUTLIMITER_OFFSET UNITYSDK_OFFSET(0x18D0E2D0)
+#define MOLEMOLE_MONOUILAYOUTLIMITER_SET_VALUECHANGED_OFFSET UNITYSDK_OFFSET(0x18D0E2A0)
+#define MOLEMOLE_MONOUILAYOUTLIMITER__CTOR_OFFSET UNITYSDK_OFFSET(0x18D0E2B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUILayoutLimiter_TypeDefinitionIndex = 41881;
+	inline static constexpr unsigned int MonoUILayoutLimiter_TypeDefinitionIndex = 88184;
 
 	class MonoUILayoutLimiter : public ::System::Object
 	{
 	public:
 		::UnityEngine::Vector2 preferredWidthLimit; // 0x10
-		::UnityEngine::Vector2 minHeightLimit; // 0x18
-		::UnityEngine::Vector2 preferredHeightLimit; // 0x20
-		::System::Boolean _valueChanged_k__BackingField; // 0x28
+		::UnityEngine::Vector2 minWidthLimit; // 0x18
+		::System::Boolean _valueChanged_k__BackingField; // 0x20
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Vector2 minWidthLimit; // 0x2C
+		::UnityEngine::Vector2 preferredHeightLimit; // 0x24
+		::UnityEngine::Vector2 minHeightLimit; // 0x2C
 
 		::System::Void _ctor(::LayoutLimiter* layoutLimiter)
 		{

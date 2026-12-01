@@ -3,7 +3,7 @@
 #include "unitysdk/System/Runtime/InteropServices/ComInterfaceType.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_INTEROPSERVICES_INTERFACETYPEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E399820)
+#define SYSTEM_RUNTIME_INTEROPSERVICES_INTERFACETYPEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F921BD0)
 
 namespace System::Runtime::InteropServices
 {

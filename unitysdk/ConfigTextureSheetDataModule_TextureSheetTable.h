@@ -8,9 +8,9 @@ namespace MoleMole { class TextureSheetData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CONFIGTEXTURESHEETDATAMODULE_TEXTURESHEETTABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x12B96280)
+#define CONFIGTEXTURESHEETDATAMODULE_TEXTURESHEETTABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x16F6FD10)
 
-inline static constexpr unsigned int ConfigTextureSheetDataModule_TextureSheetTable_TypeDefinitionIndex = 43797;
+inline static constexpr unsigned int ConfigTextureSheetDataModule_TextureSheetTable_TypeDefinitionIndex = 48822;
 
 class ConfigTextureSheetDataModule_TextureSheetTable : public ::System::Object
 {

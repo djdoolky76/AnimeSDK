@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LGICAENCEED.h"
+#include "unitysdk/JDPMKHPMENL.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_CCURSORTRANSITIONPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x130F7F40)
+#define MOLEMOLE_MONOGAMEPADVIRTUALCURSOR_CCURSORTRANSITIONPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x17D42D60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoGamepadVirtualCursor_CCursorTransitionParam_TypeDefinitionIndex = 59846;
+	inline static constexpr unsigned int MonoGamepadVirtualCursor_CCursorTransitionParam_TypeDefinitionIndex = 53076;
 
 	class MonoGamepadVirtualCursor_CCursorTransitionParam : public ::System::Object
 	{
 	public:
-		::LGICAENCEED CursorTransitionStyle; // 0x10
+		::JDPMKHPMENL CursorTransitionStyle; // 0x10
 		::UnityEngine::Color NormalColor; // 0x14
 		::UnityEngine::Color SelectColor; // 0x24
 		::System::Byte _padding0[0x4];

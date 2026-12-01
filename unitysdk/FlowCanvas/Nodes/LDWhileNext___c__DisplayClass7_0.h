@@ -6,19 +6,19 @@
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace FlowCanvas::Nodes { class LDWhileNext; }
 
-#define FLOWCANVAS_NODES_LDWHILENEXT___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x142C02D0)
-#define FLOWCANVAS_NODES_LDWHILENEXT___C__DISPLAYCLASS7_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x142C02E0)
-#define FLOWCANVAS_NODES_LDWHILENEXT___C__DISPLAYCLASS7_0__REGISTERPORTS_B__1_OFFSET UNITYSDK_OFFSET(0x142C0470)
+#define FLOWCANVAS_NODES_LDWHILENEXT___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13B74AD0)
+#define FLOWCANVAS_NODES_LDWHILENEXT___C__DISPLAYCLASS7_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x13B74AE0)
+#define FLOWCANVAS_NODES_LDWHILENEXT___C__DISPLAYCLASS7_0__REGISTERPORTS_B__1_OFFSET UNITYSDK_OFFSET(0x13B74C70)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDWhileNext___c__DisplayClass7_0_TypeDefinitionIndex = 54654;
+	inline static constexpr unsigned int LDWhileNext___c__DisplayClass7_0_TypeDefinitionIndex = 74395;
 
 	class LDWhileNext___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Boolean>* c; // 0x10
-		::FlowCanvas::Nodes::LDWhileNext* __4__this; // 0x18
+		::FlowCanvas::Nodes::LDWhileNext* __4__this; // 0x10
+		::FlowCanvas::ValueInput_1<::System::Boolean>* c; // 0x18
 
 		::System::Void _ctor()
 		{

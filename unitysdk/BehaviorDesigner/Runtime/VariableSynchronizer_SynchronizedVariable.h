@@ -13,11 +13,11 @@ namespace System { template <typename T> class Func_1; }
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class Component; }
 
-#define BEHAVIORDESIGNER_RUNTIME_VARIABLESYNCHRONIZER_SYNCHRONIZEDVARIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DDAB0)
+#define BEHAVIORDESIGNER_RUNTIME_VARIABLESYNCHRONIZER_SYNCHRONIZEDVARIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x2116C5B0)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int VariableSynchronizer_SynchronizedVariable_TypeDefinitionIndex = 33454;
+	inline static constexpr unsigned int VariableSynchronizer_SynchronizedVariable_TypeDefinitionIndex = 34362;
 
 	class VariableSynchronizer_SynchronizedVariable : public ::System::Object
 	{

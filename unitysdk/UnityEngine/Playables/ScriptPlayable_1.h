@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Playables
 {
-	inline static constexpr unsigned int ScriptPlayable_1_TypeDefinitionIndex = 6319;
+	inline static constexpr unsigned int ScriptPlayable_1_TypeDefinitionIndex = 6322;
 
 	template <typename T>
 	struct alignas(4) ScriptPlayable_1

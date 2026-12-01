@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_UIHOLLOWCHESSPIECEINSPECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1A292FA0)
+#define MOLEMOLE_UIHOLLOWCHESSPIECEINSPECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA7D160)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowChessPieceInspector_TypeDefinitionIndex = 78207;
+	inline static constexpr unsigned int UIHollowChessPieceInspector_TypeDefinitionIndex = 92531;
 
 	class UIHollowChessPieceInspector : public ::UnityEngine::MonoBehaviour
 	{

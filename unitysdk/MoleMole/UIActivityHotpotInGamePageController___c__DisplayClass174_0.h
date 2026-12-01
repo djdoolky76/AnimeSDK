@@ -5,12 +5,12 @@
 namespace MoleMole { class UIActivityHotpotInGamePageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIACTIVITYHOTPOTINGAMEPAGECONTROLLER___C__DISPLAYCLASS174_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14BFDA00)
-#define MOLEMOLE_UIACTIVITYHOTPOTINGAMEPAGECONTROLLER___C__DISPLAYCLASS174_0__ONINLEVELPAUSEEXIT_B__0_OFFSET UNITYSDK_OFFSET(0x14BFDA10)
+#define MOLEMOLE_UIACTIVITYHOTPOTINGAMEPAGECONTROLLER___C__DISPLAYCLASS174_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CCA9B40)
+#define MOLEMOLE_UIACTIVITYHOTPOTINGAMEPAGECONTROLLER___C__DISPLAYCLASS174_0__ONINLEVELPAUSEEXIT_B__0_OFFSET UNITYSDK_OFFSET(0x1CCA9B50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotpotInGamePageController___c__DisplayClass174_0_TypeDefinitionIndex = 43518;
+	inline static constexpr unsigned int UIActivityHotpotInGamePageController___c__DisplayClass174_0_TypeDefinitionIndex = 48939;
 
 	class UIActivityHotpotInGamePageController___c__DisplayClass174_0 : public ::System::Object
 	{

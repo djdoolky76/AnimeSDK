@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EAvatarLightChangeType_TypeDefinitionIndex = 56914;
+	inline static constexpr unsigned int EAvatarLightChangeType_TypeDefinitionIndex = 82536;
 
 	enum class EAvatarLightChangeType : ::System::Int32
 	{
-		Linear = 2,
-		Instant = 0,
 		ByCurve = 3,
 		Lerp = 1,
+		Instant = 0,
+		Linear = 2,
 	};
 }

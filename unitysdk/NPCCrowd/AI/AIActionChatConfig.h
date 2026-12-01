@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define NPCCROWD_AI_AIACTIONCHATCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x6FE4C0)
-#define NPCCROWD_AI_AIACTIONCHATCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x6FE510)
+#define NPCCROWD_AI_AIACTIONCHATCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x5EAC90)
+#define NPCCROWD_AI_AIACTIONCHATCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x5EACE0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionChatConfig_TypeDefinitionIndex = 72469;
+	inline static constexpr unsigned int AIActionChatConfig_TypeDefinitionIndex = 85033;
 
 	struct alignas(8) AIActionChatConfig
 	{

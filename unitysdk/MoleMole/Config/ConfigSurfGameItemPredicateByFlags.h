@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Config/ConfigSurfGameItemPredicate.h"
 #include "unitysdk/MoleMole/Config/SurfVehicleExtraEffectFlags.h"
 
-#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMPREDICATEBYFLAGS_PREDICATE_OFFSET UNITYSDK_OFFSET(0x192AD8F0)
-#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMPREDICATEBYFLAGS__CTOR_OFFSET UNITYSDK_OFFSET(0x192AD9D0)
+#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMPREDICATEBYFLAGS_PREDICATE_OFFSET UNITYSDK_OFFSET(0x1BCACD50)
+#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMPREDICATEBYFLAGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCACE30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSurfGameItemPredicateByFlags_TypeDefinitionIndex = 55243;
+	inline static constexpr unsigned int ConfigSurfGameItemPredicateByFlags_TypeDefinitionIndex = 61002;
 
 	class ConfigSurfGameItemPredicateByFlags : public ::MoleMole::Config::ConfigSurfGameItemPredicate
 	{

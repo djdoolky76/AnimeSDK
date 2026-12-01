@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EMainHollowShowType_TypeDefinitionIndex = 14341;
+	inline static constexpr unsigned int EMainHollowShowType_TypeDefinitionIndex = 17697;
 
 	enum class EMainHollowShowType : ::System::Int32
 	{

@@ -5,7 +5,7 @@
 namespace Microsoft::Win32 { class Win32Native_WIN32_FIND_DATA; }
 namespace System { class String; }
 
-#define SYSTEM_IO_SEARCHRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DD9C1F0)
+#define SYSTEM_IO_SEARCHRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F387170)
 
 namespace System::IO
 {
@@ -14,9 +14,9 @@ namespace System::IO
 	class SearchResult : public ::System::Object
 	{
 	public:
-		::System::String* fullPath; // 0x10
+		::Microsoft::Win32::Win32Native_WIN32_FIND_DATA* findData; // 0x10
 		::System::String* userPath; // 0x18
-		::Microsoft::Win32::Win32Native_WIN32_FIND_DATA* findData; // 0x20
+		::System::String* fullPath; // 0x20
 
 		::System::Void _ctor(::System::String* fullPath, ::System::String* userPath, ::Microsoft::Win32::Win32Native_WIN32_FIND_DATA* findData)
 		{

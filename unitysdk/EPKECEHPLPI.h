@@ -1,0 +1,94 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BIOMANAFKBO;
+class EBCLJGKEICM;
+class FBHGBBPGIDE;
+class FCAGLHOAGPN;
+class JCDKDPFBJEG;
+class KMLHFAHMBHL;
+class MJEFKAAOHKC;
+namespace MoleMole { class MonoGamepadCustomList; }
+namespace MoleMole { class MonoGamepadModule; }
+namespace MoleMole { class MonoGamepadSelectable; }
+namespace UnityEngine { class GameObject; }
+
+#define EPKECEHPLPI_BGMKLALLGEO_1_OFFSET UNITYSDK_OFFSET(0x16132280)
+#define EPKECEHPLPI_BGMKLALLGEO_2_OFFSET UNITYSDK_OFFSET(0x16132300)
+#define EPKECEHPLPI_BGMKLALLGEO_OFFSET UNITYSDK_OFFSET(0x161321F0)
+#define EPKECEHPLPI_CGJMJCJHIEG_1_OFFSET UNITYSDK_OFFSET(0x16132010)
+#define EPKECEHPLPI_CGJMJCJHIEG_2_OFFSET UNITYSDK_OFFSET(0x16131F30)
+#define EPKECEHPLPI_CGJMJCJHIEG_OFFSET UNITYSDK_OFFSET(0x16132100)
+#define EPKECEHPLPI_DABBOEGMNEK_OFFSET UNITYSDK_OFFSET(0x16132270)
+#define EPKECEHPLPI_ENAINBAKGGI_OFFSET UNITYSDK_OFFSET(0x16132380)
+#define EPKECEHPLPI__CTOR_OFFSET UNITYSDK_OFFSET(0x16131D80)
+
+inline static constexpr unsigned int EPKECEHPLPI_TypeDefinitionIndex = 92380;
+
+class EPKECEHPLPI : public ::System::Object
+{
+public:
+	::MoleMole::MonoGamepadCustomList* LHHGDADPNMM; // 0x10
+	::UnityEngine::GameObject* NHGGPBEIGPE; // 0x18
+	::UnityEngine::GameObject* IBBMHIKDLOG; // 0x20
+	::UnityEngine::GameObject* OFNFKIOIKME; // 0x28
+	::MoleMole::MonoGamepadModule* KCDMIGPFJAN; // 0x30
+	::MoleMole::MonoGamepadSelectable* FHBIECCEGHJ; // 0x38
+	::UnityEngine::GameObject* OBHMLDHPFFI; // 0x40
+	::UnityEngine::GameObject* LFPNICELOEA; // 0x48
+	::UnityEngine::GameObject* OIKBPMFHIKA; // 0x50
+	::UnityEngine::GameObject* CPBAPDBAKON; // 0x58
+	::FBHGBBPGIDE* ACAADNCNMHI; // 0x60
+	::FBHGBBPGIDE* BDIJBKKLMIA; // 0x68
+	::JCDKDPFBJEG* NJHBKCGHBMO; // 0x70
+	::EBCLJGKEICM* LCFMKFKKGOE; // 0x78
+	::MJEFKAAOHKC* _EKLLCJOJIIA_k__BackingField; // 0x80
+	::UnityEngine::GameObject* JBLJKAOCGHM; // 0x88
+	::UnityEngine::GameObject* DBIFPLCPPIB; // 0x90
+
+	::System::Void _ctor(::MJEFKAAOHKC* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MJEFKAAOHKC*))((::PBYTE)hIl2Cpp + EPKECEHPLPI__CTOR_OFFSET))(this, JDNCPNEKEGN);
+	}
+
+	::System::Void CGJMJCJHIEG(::KMLHFAHMBHL* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::KMLHFAHMBHL*))((::PBYTE)hIl2Cpp + EPKECEHPLPI_CGJMJCJHIEG_OFFSET))(this, JDNCPNEKEGN);
+	}
+
+	static ::EPKECEHPLPI* BGMKLALLGEO(::FCAGLHOAGPN* JDNCPNEKEGN)
+	{
+		return ((::EPKECEHPLPI*(*)(::FCAGLHOAGPN*))((::PBYTE)hIl2Cpp + EPKECEHPLPI_BGMKLALLGEO_OFFSET))(JDNCPNEKEGN);
+	}
+
+	::MJEFKAAOHKC* DABBOEGMNEK()
+	{
+		return ((::MJEFKAAOHKC*(*)(::PVOID))((::PBYTE)hIl2Cpp + EPKECEHPLPI_DABBOEGMNEK_OFFSET))(this);
+	}
+
+	static ::EPKECEHPLPI* BGMKLALLGEO_1(::BIOMANAFKBO* JDNCPNEKEGN)
+	{
+		return ((::EPKECEHPLPI*(*)(::BIOMANAFKBO*))((::PBYTE)hIl2Cpp + EPKECEHPLPI_BGMKLALLGEO_1_OFFSET))(JDNCPNEKEGN);
+	}
+
+	::System::Void CGJMJCJHIEG_1(::BIOMANAFKBO* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::BIOMANAFKBO*))((::PBYTE)hIl2Cpp + EPKECEHPLPI_CGJMJCJHIEG_1_OFFSET))(this, JDNCPNEKEGN);
+	}
+
+	static ::EPKECEHPLPI* BGMKLALLGEO_2(::KMLHFAHMBHL* JDNCPNEKEGN)
+	{
+		return ((::EPKECEHPLPI*(*)(::KMLHFAHMBHL*))((::PBYTE)hIl2Cpp + EPKECEHPLPI_BGMKLALLGEO_2_OFFSET))(JDNCPNEKEGN);
+	}
+
+	::System::Void ENAINBAKGGI(::MJEFKAAOHKC* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MJEFKAAOHKC*))((::PBYTE)hIl2Cpp + EPKECEHPLPI_ENAINBAKGGI_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void CGJMJCJHIEG_2(::FCAGLHOAGPN* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FCAGLHOAGPN*))((::PBYTE)hIl2Cpp + EPKECEHPLPI_CGJMJCJHIEG_2_OFFSET))(this, JDNCPNEKEGN);
+	}
+};

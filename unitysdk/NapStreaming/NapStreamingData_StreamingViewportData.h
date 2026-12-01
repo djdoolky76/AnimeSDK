@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Bounds.h"
 
-#define NAPSTREAMING_NAPSTREAMINGDATA_STREAMINGVIEWPORTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xF165700)
+#define NAPSTREAMING_NAPSTREAMINGDATA_STREAMINGVIEWPORTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xE5AE700)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int NapStreamingData_StreamingViewportData_TypeDefinitionIndex = 60754;
+	inline static constexpr unsigned int NapStreamingData_StreamingViewportData_TypeDefinitionIndex = 87196;
 
 	class NapStreamingData_StreamingViewportData : public ::System::Object
 	{

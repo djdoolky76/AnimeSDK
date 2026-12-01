@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerator
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int Extensions__Convert_d__14_2_TypeDefinitionIndex = 7177;
+	inline static constexpr unsigned int Extensions__Convert_d__14_2_TypeDefinitionIndex = 7182;
 
 	template <typename T1, typename T2>
 	class Extensions__Convert_d__14_2 : public ::System::Object

@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CJIEIHEDMME;
+class EHKAKHCIPKA;
 namespace MoleMole { class UIActivityFishBtnWidgetController; }
 
-#define MOLEMOLE_UIACTIVITYFISHBTNWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0CF8A0)
-#define MOLEMOLE_UIACTIVITYFISHBTNWIDGETCONTROLLER___C__DISPLAYCLASS8_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1A0CF8B0)
+#define MOLEMOLE_UIACTIVITYFISHBTNWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C51E8F0)
+#define MOLEMOLE_UIACTIVITYFISHBTNWIDGETCONTROLLER___C__DISPLAYCLASS8_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1C51E900)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityFishBtnWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 46255;
+	inline static constexpr unsigned int UIActivityFishBtnWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 90978;
 
 	class UIActivityFishBtnWidgetController___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIActivityFishBtnWidgetController* __4__this; // 0x10
-		::CJIEIHEDMME* activityBaseData; // 0x18
+		::EHKAKHCIPKA* activityBaseData; // 0x10
+		::MoleMole::UIActivityFishBtnWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

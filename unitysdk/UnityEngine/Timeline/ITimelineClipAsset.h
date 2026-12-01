@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ITimelineClipAsset_TypeDefinitionIndex = 32513;
+	inline static constexpr unsigned int ITimelineClipAsset_TypeDefinitionIndex = 33421;
 
 	class ITimelineClipAsset
 	{

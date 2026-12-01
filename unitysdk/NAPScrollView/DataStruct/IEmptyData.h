@@ -3,7 +3,7 @@
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int IEmptyData_TypeDefinitionIndex = 68177;
+	inline static constexpr unsigned int IEmptyData_TypeDefinitionIndex = 55642;
 
 	class IEmptyData
 	{

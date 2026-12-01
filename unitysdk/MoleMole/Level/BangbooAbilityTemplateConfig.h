@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int BangbooAbilityTemplateConfig_TypeDefinitionIndex = 73656;
+	inline static constexpr unsigned int BangbooAbilityTemplateConfig_TypeDefinitionIndex = 66157;
 
 	struct alignas(8) BangbooAbilityTemplateConfig
 	{

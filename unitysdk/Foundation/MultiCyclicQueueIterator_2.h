@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MultiCyclicQueueIterator_2_TypeDefinitionIndex = 7927;
+	inline static constexpr unsigned int MultiCyclicQueueIterator_2_TypeDefinitionIndex = 7868;
 
 	template <typename T1, typename T2>
 	class MultiCyclicQueueIterator_2 : public ::System::Object

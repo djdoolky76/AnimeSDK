@@ -8,20 +8,20 @@
 namespace PipelineCamera::CameraSequence { class BlendFromCurrent; }
 namespace PipelineCamera::CameraSequence { class CameraSequenceContext; }
 
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFF7440)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1DFF7480)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT___C___CCTOR_B__19_0_OFFSET UNITYSDK_OFFSET(0x1DFF7490)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F60C480)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F60C4C0)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT___C___CCTOR_B__19_0_OFFSET UNITYSDK_OFFSET(0x1F60C4D0)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int BlendFromCurrent___c_TypeDefinitionIndex = 36624;
+	inline static constexpr unsigned int BlendFromCurrent___c_TypeDefinitionIndex = 37542;
 
 	class BlendFromCurrent___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(BlendFromCurrent___c_TypeDefinitionIndex)->GetStaticField(0x2B960);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(BlendFromCurrent___c_TypeDefinitionIndex)->GetStaticField(0x2CD40);
 		}
 
 		static ::System::Void _cctor()

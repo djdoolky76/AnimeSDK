@@ -3,7 +3,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int HandlesType_TypeDefinitionIndex = 34679;
+	inline static constexpr unsigned int HandlesType_TypeDefinitionIndex = 35587;
 
 	enum class HandlesType : ::System::Int32
 	{

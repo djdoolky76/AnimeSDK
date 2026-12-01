@@ -3,19 +3,19 @@
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int MessagePackType_TypeDefinitionIndex = 29581;
+	inline static constexpr unsigned int MessagePackType_TypeDefinitionIndex = 30845;
 
 	enum class MessagePackType : ::System::Byte
 	{
-		Binary = 6,
-		Float = 4,
-		Integer = 1,
-		Nil = 2,
-		String = 5,
-		Boolean = 3,
 		Array = 7,
-		Map = 8,
+		Float = 4,
 		Unknown = 0,
+		String = 5,
+		Binary = 6,
+		Nil = 2,
+		Integer = 1,
+		Map = 8,
 		Extension = 9,
+		Boolean = 3,
 	};
 }

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_REQUIREDFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD0EFF0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_REQUIREDFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2143FC20)
 
 namespace BehaviorDesigner::Runtime::Tasks
 {
-	inline static constexpr unsigned int RequiredFieldAttribute_TypeDefinitionIndex = 33505;
+	inline static constexpr unsigned int RequiredFieldAttribute_TypeDefinitionIndex = 34413;
 
 	class RequiredFieldAttribute : public ::System::Attribute
 	{

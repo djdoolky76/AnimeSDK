@@ -5,11 +5,11 @@
 
 namespace UnityEngine::AI { class NavMeshAgent; }
 
-#define CLICKTOMOVE_START_OFFSET UNITYSDK_OFFSET(0x19D4B710)
-#define CLICKTOMOVE_UPDATE_OFFSET UNITYSDK_OFFSET(0x19D4B7E0)
-#define CLICKTOMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x19D4BB90)
+#define CLICKTOMOVE_START_OFFSET UNITYSDK_OFFSET(0x142DF6E0)
+#define CLICKTOMOVE_UPDATE_OFFSET UNITYSDK_OFFSET(0x142DF7B0)
+#define CLICKTOMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x142DFB60)
 
-inline static constexpr unsigned int ClickToMove_TypeDefinitionIndex = 56115;
+inline static constexpr unsigned int ClickToMove_TypeDefinitionIndex = 40419;
 
 class ClickToMove : public ::UnityEngine::MonoBehaviour
 {

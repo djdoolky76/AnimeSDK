@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class JKKPCJJIEAM;
+class LEIGHEMGANN;
+namespace System { class String; }
+
+#define PLJMIHBKIGI_ABOPGGMPCHJ_OFFSET UNITYSDK_OFFSET(0x1DEE3F40)
+#define PLJMIHBKIGI_CNHFFLOOFKO_OFFSET UNITYSDK_OFFSET(0x1DEE40D0)
+#define PLJMIHBKIGI_GAOEFIFICHM_OFFSET UNITYSDK_OFFSET(0x1DEE4120)
+#define PLJMIHBKIGI_JFLCNJJHPEI_OFFSET UNITYSDK_OFFSET(0x1DEE3F30)
+#define PLJMIHBKIGI_NOGIEKKCAPG_OFFSET UNITYSDK_OFFSET(0x1DEE3ED0)
+#define PLJMIHBKIGI_PCGLHMKKGDN_OFFSET UNITYSDK_OFFSET(0x1DEE3EE0)
+#define PLJMIHBKIGI__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEE3EC0)
+
+inline static constexpr unsigned int PLJMIHBKIGI_TypeDefinitionIndex = 44415;
+
+class PLJMIHBKIGI : public ::System::Object
+{
+public:
+	::JKKPCJJIEAM* GJNAGBBINHP; // 0x10
+	::LEIGHEMGANN* _LOBINPAOJAJ_k__BackingField; // 0x18
+
+	::System::Void _ctor(::LEIGHEMGANN* NLKKFKHNMLC)
+	{
+		return ((::System::Void(*)(::PVOID, ::LEIGHEMGANN*))((::PBYTE)hIl2Cpp + PLJMIHBKIGI__CTOR_OFFSET))(this, NLKKFKHNMLC);
+	}
+
+	::System::Void NOGIEKKCAPG(::LEIGHEMGANN* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::LEIGHEMGANN*))((::PBYTE)hIl2Cpp + PLJMIHBKIGI_NOGIEKKCAPG_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::String* PCGLHMKKGDN()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PLJMIHBKIGI_PCGLHMKKGDN_OFFSET))(this);
+	}
+
+	::LEIGHEMGANN* JFLCNJJHPEI()
+	{
+		return ((::LEIGHEMGANN*(*)(::PVOID))((::PBYTE)hIl2Cpp + PLJMIHBKIGI_JFLCNJJHPEI_OFFSET))(this);
+	}
+
+	::JKKPCJJIEAM* ABOPGGMPCHJ()
+	{
+		return ((::JKKPCJJIEAM*(*)(::PVOID))((::PBYTE)hIl2Cpp + PLJMIHBKIGI_ABOPGGMPCHJ_OFFSET))(this);
+	}
+
+	::System::String* CNHFFLOOFKO()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PLJMIHBKIGI_CNHFFLOOFKO_OFFSET))(this);
+	}
+
+	::System::String* GAOEFIFICHM()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + PLJMIHBKIGI_GAOEFIFICHM_OFFSET))(this);
+	}
+};

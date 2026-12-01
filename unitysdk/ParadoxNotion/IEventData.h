@@ -3,7 +3,7 @@
 
 namespace ParadoxNotion
 {
-	inline static constexpr unsigned int IEventData_TypeDefinitionIndex = 30193;
+	inline static constexpr unsigned int IEventData_TypeDefinitionIndex = 30772;
 
 	class IEventData
 	{

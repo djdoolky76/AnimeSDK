@@ -15,48 +15,48 @@ namespace UnityEngine { class Texture2DArray; }
 namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 namespace UnityEngine::Rendering::Universal::Internal { class BakePointShadowSettings; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_COUNTSELECTEDFACES_OFFSET UNITYSDK_OFFSET(0x1E8E8D00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_CREATERUNTIMETEXTURE2DARRAY_OFFSET UNITYSDK_OFFSET(0x1E8E9830)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E8E4E70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_ENSUREFACERT_OFFSET UNITYSDK_OFFSET(0x1E8E90E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_ENSUREREADBACKTEX_OFFSET UNITYSDK_OFFSET(0x1E8E9430)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E8E6490)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_RELEASERT_OFFSET UNITYSDK_OFFSET(0x1E8E5090)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_RESOLVEMESHRENDERERS_OFFSET UNITYSDK_OFFSET(0x1E8E8D60)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1E8E52D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E8E99D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E4B30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_COUNTSELECTEDFACES_OFFSET UNITYSDK_OFFSET(0x1FFC19C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_CREATERUNTIMETEXTURE2DARRAY_OFFSET UNITYSDK_OFFSET(0x1FFC24F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1FFBDB30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_ENSUREFACERT_OFFSET UNITYSDK_OFFSET(0x1FFC1DA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_ENSUREREADBACKTEX_OFFSET UNITYSDK_OFFSET(0x1FFC20F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1FFBF150)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_RELEASERT_OFFSET UNITYSDK_OFFSET(0x1FFBDD50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_RESOLVEMESHRENDERERS_OFFSET UNITYSDK_OFFSET(0x1FFC1A20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1FFBDF90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFC2690)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWCAPTUREPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFBD7F0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int BakedPointShadowCapturePass_TypeDefinitionIndex = 27358;
+	inline static constexpr unsigned int BakedPointShadowCapturePass_TypeDefinitionIndex = 27604;
 
 	class BakedPointShadowCapturePass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
-		static ::System::Int32* StaticGet_BakedLightWorldPosId()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BakedPointShadowCapturePass_TypeDefinitionIndex)->GetStaticField(0x7010);
-		}
 		static ::System::Int32* StaticGet_ShadowBiasId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BakedPointShadowCapturePass_TypeDefinitionIndex)->GetStaticField(0x7014);
-		}
-		static ::System::Int32* StaticGet_LightPositionId()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BakedPointShadowCapturePass_TypeDefinitionIndex)->GetStaticField(0x7018);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BakedPointShadowCapturePass_TypeDefinitionIndex)->GetStaticField(0x7610);
 		}
 		static ::System::Int32* StaticGet_BakedLightRangeId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BakedPointShadowCapturePass_TypeDefinitionIndex)->GetStaticField(0x701C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BakedPointShadowCapturePass_TypeDefinitionIndex)->GetStaticField(0x7614);
+		}
+		static ::System::Int32* StaticGet_BakedLightWorldPosId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BakedPointShadowCapturePass_TypeDefinitionIndex)->GetStaticField(0x7618);
+		}
+		static ::System::Int32* StaticGet_LightPositionId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(BakedPointShadowCapturePass_TypeDefinitionIndex)->GetStaticField(0x761C);
 		}
 		// static const ::System::String* k_ProfilerTag; // 0x0
-		::UnityEngine::Material* m_DepthMaterial; // 0xA8
-		::System::Collections::Generic::List_1<::UnityEngine::MeshRenderer*>* m_Renderers; // 0xB0
-		::UnityEngine::Texture2D* m_ReadbackTex; // 0xB8
-		::UnityEngine::RenderTexture* m_FaceRt; // 0xC0
-		::UnityEngine::Rendering::Universal::Internal::BakePointShadowSettings* m_BakeSettings; // 0xC8
-		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* profilingSampler; // 0xD0
+		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* profilingSampler; // 0xA8
+		::UnityEngine::Rendering::Universal::Internal::BakePointShadowSettings* m_BakeSettings; // 0xB0
+		::System::Collections::Generic::List_1<::UnityEngine::MeshRenderer*>* m_Renderers; // 0xB8
+		::UnityEngine::Texture2D* m_ReadbackTex; // 0xC0
+		::UnityEngine::RenderTexture* m_FaceRt; // 0xC8
+		::UnityEngine::Material* m_DepthMaterial; // 0xD0
 
 		::System::Void _ctor()
 		{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_INSPECTORNAMEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F184ED0)
+#define UNITYENGINE_INSPECTORNAMEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2086B880)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int InspectorNameAttribute_TypeDefinitionIndex = 5315;
+	inline static constexpr unsigned int InspectorNameAttribute_TypeDefinitionIndex = 5316;
 
 	class InspectorNameAttribute : public ::UnityEngine::PropertyAttribute
 	{

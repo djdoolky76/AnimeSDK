@@ -9,36 +9,35 @@
 
 namespace UnityEngine { class Cubemap; }
 
-#define MOLEMOLE_UIAVATARLIGHTSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1A140FB0)
+#define MOLEMOLE_UIAVATARLIGHTSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1A9CC9A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAvatarLightSetting_TypeDefinitionIndex = 89569;
+	inline static constexpr unsigned int UIAvatarLightSetting_TypeDefinitionIndex = 64144;
 
 	class UIAvatarLightSetting : public ::System::Object
 	{
 	public:
-		::MoleMole::UIAvatarLightChangeSettings ChangeSettings; // 0x10
-		::UnityEngine::Cubemap* ReflectionCube; // 0x28
-		::System::Boolean EnableLightAvatarPart; // 0x30
-		::System::Boolean unlockLightX; // 0x31
-		::System::Boolean PointLight; // 0x32
-		::System::Byte _padding0[0x1];
-		::UnityEngine::Vector3 PositionOffset; // 0x34
-		::UnityEngine::Color GIColor; // 0x40
-		::UnityEngine::Vector3 MainPageLightRotOffset; // 0x50
+		::UnityEngine::Cubemap* ReflectionCube; // 0x10
+		::MoleMole::UIAvatarLightChangeSettings ChangeSettings; // 0x18
+		::UnityEngine::Vector3 MainPageLightRotOffset; // 0x30
+		::System::Single LightIntensity; // 0x3C
+		::UnityEngine::Vector3 PositionOffset; // 0x40
+		::System::Single Range; // 0x4C
+		::System::Boolean EnableLightAvatarPart; // 0x50
+		::System::Boolean unlockLightX; // 0x51
+		::System::Boolean PointLight; // 0x52
+		::System::Boolean OverrideHairShadowLightDir; // 0x53
+		::System::Boolean EnableHairShadowOffset; // 0x54
+		::System::Byte _padding0[0x3];
+		::System::Single CommonYRot; // 0x58
 		::UnityEngine::Vector2 HairShadowOffset; // 0x5C
-		::System::Boolean OverrideHairShadowLightDir; // 0x64
-		::System::Boolean EnableHairShadowOffset; // 0x65
-		::System::Byte _padding1[0x2];
-		::UnityEngine::Vector4 LightAvatarPartRotOffset; // 0x68
-		::System::Single Range; // 0x78
-		::UnityEngine::Vector3 LightRotOffset; // 0x7C
-		::System::Single LightIntensity; // 0x88
-		::System::Single ReflectionCubeRotation; // 0x8C
-		::UnityEngine::Vector2 hairShadowLightDir; // 0x90
-		::UnityEngine::Color LightColor; // 0x98
-		::System::Single CommonYRot; // 0xA8
+		::System::Single ReflectionCubeRotation; // 0x64
+		::UnityEngine::Vector2 hairShadowLightDir; // 0x68
+		::UnityEngine::Color GIColor; // 0x70
+		::UnityEngine::Color LightColor; // 0x80
+		::UnityEngine::Vector3 LightRotOffset; // 0x90
+		::UnityEngine::Vector4 LightAvatarPartRotOffset; // 0x9C
 
 		::System::Void _ctor()
 		{

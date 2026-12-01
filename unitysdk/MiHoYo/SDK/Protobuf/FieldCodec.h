@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::Protobuf { template <typename T> class FieldCodec_1; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PROTOBUF_FIELDCODEC_FORINT32_OFFSET UNITYSDK_OFFSET(0x20036100)
-#define MIHOYO_SDK_PROTOBUF_FIELDCODEC_FORSTRING_OFFSET UNITYSDK_OFFSET(0x20035F00)
+#define MIHOYO_SDK_PROTOBUF_FIELDCODEC_FORINT32_OFFSET UNITYSDK_OFFSET(0x217B0D20)
+#define MIHOYO_SDK_PROTOBUF_FIELDCODEC_FORSTRING_OFFSET UNITYSDK_OFFSET(0x217B0B20)
 
 namespace MiHoYo::SDK::Protobuf
 {
-	inline static constexpr unsigned int FieldCodec_TypeDefinitionIndex = 28494;
+	inline static constexpr unsigned int FieldCodec_TypeDefinitionIndex = 29390;
 
 	class FieldCodec : public ::System::Object
 	{

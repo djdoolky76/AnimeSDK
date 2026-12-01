@@ -6,10 +6,10 @@
 class TestLyraSectorLoader_PackedAssetRequestInfo;
 namespace UnityEngine { class Object; }
 
-#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4451A0)
-#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA___C__DISPLAYCLASS17_0__UPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x1D4451B0)
+#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E45C570)
+#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA___C__DISPLAYCLASS17_0__UPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x1E45C580)
 
-inline static constexpr unsigned int TestLyraSectorLoader_ClipmapLoaderData___c__DisplayClass17_0_TypeDefinitionIndex = 27099;
+inline static constexpr unsigned int TestLyraSectorLoader_ClipmapLoaderData___c__DisplayClass17_0_TypeDefinitionIndex = 28180;
 
 class TestLyraSectorLoader_ClipmapLoaderData___c__DisplayClass17_0 : public ::System::Object
 {

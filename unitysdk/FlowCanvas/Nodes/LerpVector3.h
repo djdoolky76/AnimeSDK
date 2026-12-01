@@ -3,12 +3,12 @@
 #include "unitysdk/ParadoxNotion/Animation/EaseType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_LERPVECTOR3_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EF4E4B0)
-#define FLOWCANVAS_NODES_LERPVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF4E5A0)
+#define FLOWCANVAS_NODES_LERPVECTOR3_INVOKE_OFFSET UNITYSDK_OFFSET(0x2060EE60)
+#define FLOWCANVAS_NODES_LERPVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x2060EF50)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LerpVector3_TypeDefinitionIndex = 29522;
+	inline static constexpr unsigned int LerpVector3_TypeDefinitionIndex = 31387;
 
 	class LerpVector3
 	{

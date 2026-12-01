@@ -1,15 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/PipelineCamera/WorldBasicCameraDataDeltaFlag.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_CAMERAS_AVATARLAYOUTCAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C5AE090)
+#define MOLEMOLE_CAMERAS_AVATARLAYOUTCAMERACONFIG_GETBLENDINFLAG_OFFSET UNITYSDK_OFFSET(0x142B54E0)
+#define MOLEMOLE_CAMERAS_AVATARLAYOUTCAMERACONFIG_GETBLENDOUTFLAG_OFFSET UNITYSDK_OFFSET(0x142B5520)
+#define MOLEMOLE_CAMERAS_AVATARLAYOUTCAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x142B5570)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int AvatarLayoutCameraConfig_TypeDefinitionIndex = 91860;
+	inline static constexpr unsigned int AvatarLayoutCameraConfig_TypeDefinitionIndex = 90585;
 
 	class AvatarLayoutCameraConfig : public ::System::Object
 	{
@@ -31,8 +34,9 @@ namespace MoleMole::Cameras
 		::System::Single BlendOutDuration; // 0x48
 		::System::Byte _padding2[0x4];
 		::System::String* BlendOutCurveKey; // 0x50
-		::System::Boolean ManualSetCameraOutElevation; // 0x58
-		::System::Byte _padding3[0x3];
+		::System::Boolean UseLegacyCoreSpaceBlendOut; // 0x58
+		::System::Boolean ManualSetCameraOutElevation; // 0x59
+		::System::Byte _padding3[0x2];
 		::System::Single CustomCameraOutElevation; // 0x5C
 		::System::Boolean ManualSetCameraOutPolar; // 0x60
 		::System::Byte _padding4[0x3];
@@ -40,10 +44,21 @@ namespace MoleMole::Cameras
 		::System::Single CameraShakeRatio; // 0x68
 		::System::Single CameraZoomRatio; // 0x6C
 		::System::Single CameraStretchRatio; // 0x70
+		::System::Boolean EnableStretchPosOffsetY; // 0x74
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_AVATARLAYOUTCAMERACONFIG__CTOR_OFFSET))(this);
+		}
+
+		::PipelineCamera::WorldBasicCameraDataDeltaFlag GetBlendInFlag()
+		{
+			return ((::PipelineCamera::WorldBasicCameraDataDeltaFlag(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_AVATARLAYOUTCAMERACONFIG_GETBLENDINFLAG_OFFSET))(this);
+		}
+
+		::PipelineCamera::WorldBasicCameraDataDeltaFlag GetBlendOutFlag()
+		{
+			return ((::PipelineCamera::WorldBasicCameraDataDeltaFlag(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_AVATARLAYOUTCAMERACONFIG_GETBLENDOUTFLAG_OFFSET))(this);
 		}
 	};
 }

@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ModifiableMassProperties_TypeDefinitionIndex = 7798;
+	inline static constexpr unsigned int ModifiableMassProperties_TypeDefinitionIndex = 7805;
 
 	struct alignas(4) ModifiableMassProperties
 	{

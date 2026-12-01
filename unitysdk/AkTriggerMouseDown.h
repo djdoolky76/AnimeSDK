@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/AkTriggerBase.h"
 
-#define AKTRIGGERMOUSEDOWN_ONMOUSEDOWN_OFFSET UNITYSDK_OFFSET(0x1D9763D0)
-#define AKTRIGGERMOUSEDOWN__CTOR_OFFSET UNITYSDK_OFFSET(0x1D9763F0)
+#define AKTRIGGERMOUSEDOWN_ONMOUSEDOWN_OFFSET UNITYSDK_OFFSET(0x1F0A70E0)
+#define AKTRIGGERMOUSEDOWN__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0A7100)
 
-inline static constexpr unsigned int AkTriggerMouseDown_TypeDefinitionIndex = 33373;
+inline static constexpr unsigned int AkTriggerMouseDown_TypeDefinitionIndex = 34281;
 
 class AkTriggerMouseDown : public ::AkTriggerBase
 {

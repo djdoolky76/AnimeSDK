@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_ConfigHollowChessPieceEdge_HEdge_TypeDefinitionIndex = 46349;
+	inline static constexpr unsigned int ConfigHollowChessboard_ConfigHollowChessPieceEdge_HEdge_TypeDefinitionIndex = 88357;
 
 	enum class ConfigHollowChessboard_ConfigHollowChessPieceEdge_HEdge : ::System::Int32
 	{

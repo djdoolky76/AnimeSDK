@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonsterHatredLineSubSystem_HatredLineState_TypeDefinitionIndex = 57915;
+	inline static constexpr unsigned int MonsterHatredLineSubSystem_HatredLineState_TypeDefinitionIndex = 69077;
 
 	enum class MonsterHatredLineSubSystem_HatredLineState : ::System::Int32
 	{
-		Show = 0,
 		Hide = 1,
+		Show = 0,
 	};
 }

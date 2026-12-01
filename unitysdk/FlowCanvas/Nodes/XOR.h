@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLOWCANVAS_NODES_XOR_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E3F51E0)
-#define FLOWCANVAS_NODES_XOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3F51F0)
+#define FLOWCANVAS_NODES_XOR_INVOKE_OFFSET UNITYSDK_OFFSET(0x1FA62E70)
+#define FLOWCANVAS_NODES_XOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA62E80)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int XOR_TypeDefinitionIndex = 30080;
+	inline static constexpr unsigned int XOR_TypeDefinitionIndex = 31063;
 
 	class XOR
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/InputSystem/DualShock/LowLevel/DualShock3HIDInputReport__padding3_e__FixedBuffer.h"
 #include "unitysdk/UnityEngine/InputSystem/Utilities/FourCC.h"
 
-#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_LOWLEVEL_DUALSHOCK3HIDINPUTREPORT_GET_FORMAT_OFFSET UNITYSDK_OFFSET(0x919000)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_LOWLEVEL_DUALSHOCK3HIDINPUTREPORT_GET_FORMAT_OFFSET UNITYSDK_OFFSET(0x9A0840)
 
 namespace UnityEngine::InputSystem::DualShock::LowLevel
 {
-	inline static constexpr unsigned int DualShock3HIDInputReport_TypeDefinitionIndex = 31904;
+	inline static constexpr unsigned int DualShock3HIDInputReport_TypeDefinitionIndex = 32812;
 
 	struct alignas(4) DualShock3HIDInputReport
 	{

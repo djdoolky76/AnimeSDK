@@ -1,0 +1,34 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GPGJDLDJEGF.h"
+#include "unitysdk/System/Object.h"
+
+class ANBNOOBJMOD;
+class MAKPIILJADI;
+
+#define MLAJICCPICD_FAEGHGDOCPG_GLGAAALCNLF_OFFSET UNITYSDK_OFFSET(0x1082E3B0)
+#define MLAJICCPICD_FAEGHGDOCPG_JIAGHLIEJMP_OFFSET UNITYSDK_OFFSET(0x1082E260)
+#define MLAJICCPICD_FAEGHGDOCPG__CTOR_OFFSET UNITYSDK_OFFSET(0x1082E250)
+
+inline static constexpr unsigned int MLAJICCPICD_FAEGHGDOCPG_TypeDefinitionIndex = 56703;
+
+class MLAJICCPICD_FAEGHGDOCPG : public ::System::Object
+{
+public:
+	::GPGJDLDJEGF GBGMOKKKJEL; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MLAJICCPICD_FAEGHGDOCPG__CTOR_OFFSET))(this);
+	}
+
+	::System::Void JIAGHLIEJMP(::ANBNOOBJMOD* GLAGCHIHNCM)
+	{
+		return ((::System::Void(*)(::PVOID, ::ANBNOOBJMOD*))((::PBYTE)hIl2Cpp + MLAJICCPICD_FAEGHGDOCPG_JIAGHLIEJMP_OFFSET))(this, GLAGCHIHNCM);
+	}
+
+	::System::Void GLGAAALCNLF(::MAKPIILJADI* HGCLDJPNMCI)
+	{
+		return ((::System::Void(*)(::PVOID, ::MAKPIILJADI*))((::PBYTE)hIl2Cpp + MLAJICCPICD_FAEGHGDOCPG_GLGAAALCNLF_OFFSET))(this, HGCLDJPNMCI);
+	}
+};

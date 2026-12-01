@@ -3,7 +3,7 @@
 
 namespace Foundation::ViewObject::Container
 {
-	inline static constexpr unsigned int IVisitor_1_TypeDefinitionIndex = 45029;
+	inline static constexpr unsigned int IVisitor_1_TypeDefinitionIndex = 72503;
 
 	template <typename T>
 	class IVisitor_1

@@ -4,25 +4,25 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_TEXTUREDETECT_ATTACHPATTERNMETHOD_OFFSET UNITYSDK_OFFSET(0x1B8B85B0)
-#define MOLEMOLE_CONFIG_TEXTUREDETECT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1B8B8670)
-#define MOLEMOLE_CONFIG_TEXTUREDETECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8B86E0)
-#define MOLEMOLE_CONFIG_TEXTUREDETECT___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1B8B8710)
+#define MOLEMOLE_CONFIG_TEXTUREDETECT_ATTACHPATTERNMETHOD_OFFSET UNITYSDK_OFFSET(0x1D1F4CA0)
+#define MOLEMOLE_CONFIG_TEXTUREDETECT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D1F4D60)
+#define MOLEMOLE_CONFIG_TEXTUREDETECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1F4DD0)
+#define MOLEMOLE_CONFIG_TEXTUREDETECT___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D1F4E00)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int TextureDetect_TypeDefinitionIndex = 43387;
+	inline static constexpr unsigned int TextureDetect_TypeDefinitionIndex = 51289;
 
 	class TextureDetect : public ::MoleMole::Config::CollisionDetect
 	{
 	public:
 		::Il2CppArray<::System::Byte>* data; // 0x80
-		::System::Single width; // 0x88
+		::System::Int32 textureWidth; // 0x88
 		::System::Single hitRatio; // 0x8C
-		::System::Single distance; // 0x90
-		::System::Single height; // 0x94
-		::System::Int32 textureWidth; // 0x98
-		::System::Int32 textureHeight; // 0x9C
+		::System::Single height; // 0x90
+		::System::Int32 textureHeight; // 0x94
+		::System::Single width; // 0x98
+		::System::Single distance; // 0x9C
 
 		::System::Void _ctor()
 		{

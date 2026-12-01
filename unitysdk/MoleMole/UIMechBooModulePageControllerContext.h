@@ -4,18 +4,19 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17403F10)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19E09140)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMechBooModulePageControllerContext_TypeDefinitionIndex = 57735;
+	inline static constexpr unsigned int UIMechBooModulePageControllerContext_TypeDefinitionIndex = 59195;
 
 	class UIMechBooModulePageControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Action* UIOpenAction; // 0x28
-		::System::Int32 ScriptID; // 0x30
-		::System::Boolean DoPerform; // 0x34
+		::System::Boolean DoPerform; // 0x30
+		::System::Byte _padding0[0x3];
+		::System::Int32 ScriptID; // 0x34
 
 		::System::Void _ctor()
 		{

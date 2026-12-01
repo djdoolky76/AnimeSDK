@@ -1,28 +1,28 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/AHCBCBDEIMG_HPLAKBEKMGD.h"
+#include "unitysdk/JBNNFPFMOLP_MIDNPICIGHG.h"
 #include "unitysdk/System/Object.h"
 
-class LGINJIKKBJA;
+class EBCLJGKEICM;
 namespace MoleMole { class UILevelGeneralWinResultDialogPopWindowController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UILEVELGENERALWINRESULTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS44_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17955210)
-#define MOLEMOLE_UILEVELGENERALWINRESULTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS44_0___BINDBTNCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x17955220)
-#define MOLEMOLE_UILEVELGENERALWINRESULTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS44_0___BINDBTNCALLBACK_B__1_OFFSET UNITYSDK_OFFSET(0x179554F0)
+#define MOLEMOLE_UILEVELGENERALWINRESULTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS44_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C31A920)
+#define MOLEMOLE_UILEVELGENERALWINRESULTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS44_0___BINDBTNCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1C31A930)
+#define MOLEMOLE_UILEVELGENERALWINRESULTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS44_0___BINDBTNCALLBACK_B__1_OFFSET UNITYSDK_OFFSET(0x1C31AC00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelGeneralWinResultDialogPopWindowController___c__DisplayClass44_0_TypeDefinitionIndex = 41165;
+	inline static constexpr unsigned int UILevelGeneralWinResultDialogPopWindowController___c__DisplayClass44_0_TypeDefinitionIndex = 56919;
 
 	class UILevelGeneralWinResultDialogPopWindowController___c__DisplayClass44_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UILevelGeneralWinResultDialogPopWindowController* __4__this; // 0x10
-		::LGINJIKKBJA* targetBtn; // 0x18
-		::System::Action* callback; // 0x20
-		::System::Action* __9__1; // 0x28
-		::AHCBCBDEIMG_HPLAKBEKMGD btnTag; // 0x30
+		::EBCLJGKEICM* targetBtn; // 0x18
+		::System::Action* __9__1; // 0x20
+		::System::Action* callback; // 0x28
+		::JBNNFPFMOLP_MIDNPICIGHG btnTag; // 0x30
 
 		::System::Void _ctor()
 		{

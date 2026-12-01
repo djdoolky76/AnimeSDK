@@ -7,7 +7,7 @@ namespace System { class Object; }
 
 namespace LyraSector
 {
-	inline static constexpr unsigned int CollectionsUtils_PriorityQueue_2_UnorderedItemsCollection_Enumerator_TypeDefinitionIndex = 26702;
+	inline static constexpr unsigned int CollectionsUtils_PriorityQueue_2_UnorderedItemsCollection_Enumerator_TypeDefinitionIndex = 28148;
 
 	template <typename T1, typename T2>
 	struct alignas(8) CollectionsUtils_PriorityQueue_2_UnorderedItemsCollection_Enumerator

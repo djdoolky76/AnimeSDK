@@ -6,10 +6,10 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 
-#define MONO_NET_SECURITY_PRIVATE_LEGACYSSLSTREAM___C__AUTHENTICATEASCLIENTASYNC_B__79_0_OFFSET UNITYSDK_OFFSET(0x1DAD50E0)
-#define MONO_NET_SECURITY_PRIVATE_LEGACYSSLSTREAM___C__AUTHENTICATEASSERVERASYNC_B__81_0_OFFSET UNITYSDK_OFFSET(0x1DAD5190)
-#define MONO_NET_SECURITY_PRIVATE_LEGACYSSLSTREAM___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DAD5090)
-#define MONO_NET_SECURITY_PRIVATE_LEGACYSSLSTREAM___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1DAD50D0)
+#define MONO_NET_SECURITY_PRIVATE_LEGACYSSLSTREAM___C__AUTHENTICATEASCLIENTASYNC_B__79_0_OFFSET UNITYSDK_OFFSET(0x1F1CBAA0)
+#define MONO_NET_SECURITY_PRIVATE_LEGACYSSLSTREAM___C__AUTHENTICATEASSERVERASYNC_B__81_0_OFFSET UNITYSDK_OFFSET(0x1F1CBB50)
+#define MONO_NET_SECURITY_PRIVATE_LEGACYSSLSTREAM___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1CBA50)
+#define MONO_NET_SECURITY_PRIVATE_LEGACYSSLSTREAM___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1CBA90)
 
 namespace Mono::Net::Security::Private
 {
@@ -18,7 +18,7 @@ namespace Mono::Net::Security::Private
 	class LegacySslStream___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_3<::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__81_0()
+		static ::System::Func_3<::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__79_0()
 		{
 			return (::System::Func_3<::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(LegacySslStream___c_TypeDefinitionIndex)->GetStaticField(0x2D30);
 		}
@@ -26,7 +26,7 @@ namespace Mono::Net::Security::Private
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(LegacySslStream___c_TypeDefinitionIndex)->GetStaticField(0x2D38);
 		}
-		static ::System::Func_3<::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__79_0()
+		static ::System::Func_3<::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>** StaticGet___9__81_0()
 		{
 			return (::System::Func_3<::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>**)Il2CppClass::FromTypeDefinitionIndex(LegacySslStream___c_TypeDefinitionIndex)->GetStaticField(0x2D40);
 		}

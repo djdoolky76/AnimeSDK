@@ -3,7 +3,7 @@
 
 namespace ClipperLib
 {
-	inline static constexpr unsigned int Clipper_NodeType_TypeDefinitionIndex = 32886;
+	inline static constexpr unsigned int Clipper_NodeType_TypeDefinitionIndex = 33794;
 
 	enum class Clipper_NodeType : ::System::Int32
 	{

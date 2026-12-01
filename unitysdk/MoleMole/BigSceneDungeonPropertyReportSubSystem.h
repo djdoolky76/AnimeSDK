@@ -1,28 +1,28 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-class KHNHBJAGKDK;
+class FBKENDMBJMG;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_BIGSCENEDUNGEONPROPERTYREPORTSUBSYSTEM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x11A40500)
-#define MOLEMOLE_BIGSCENEDUNGEONPROPERTYREPORTSUBSYSTEM_TRIGGERCALEROSIONRECORD_OFFSET UNITYSDK_OFFSET(0x11A405D0)
-#define MOLEMOLE_BIGSCENEDUNGEONPROPERTYREPORTSUBSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x11A415D0)
-#define MOLEMOLE_BIGSCENEDUNGEONPROPERTYREPORTSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x11A41540)
-#define MOLEMOLE_BIGSCENEDUNGEONPROPERTYREPORTSUBSYSTEM___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x11A41750)
+#define MOLEMOLE_BIGSCENEDUNGEONPROPERTYREPORTSUBSYSTEM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1233F4F0)
+#define MOLEMOLE_BIGSCENEDUNGEONPROPERTYREPORTSUBSYSTEM_TRIGGERCALEROSIONRECORD_OFFSET UNITYSDK_OFFSET(0x1233F5C0)
+#define MOLEMOLE_BIGSCENEDUNGEONPROPERTYREPORTSUBSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x12340570)
+#define MOLEMOLE_BIGSCENEDUNGEONPROPERTYREPORTSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x123404E0)
+#define MOLEMOLE_BIGSCENEDUNGEONPROPERTYREPORTSUBSYSTEM___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x123406F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BigSceneDungeonPropertyReportSubSystem_TypeDefinitionIndex = 53819;
+	inline static constexpr unsigned int BigSceneDungeonPropertyReportSubSystem_TypeDefinitionIndex = 77207;
 
 	class BigSceneDungeonPropertyReportSubSystem
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_RequiredErosionTags()
 		{
-			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(BigSceneDungeonPropertyReportSubSystem_TypeDefinitionIndex)->GetStaticField(0x4D750);
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(BigSceneDungeonPropertyReportSubSystem_TypeDefinitionIndex)->GetStaticField(0x4E080);
 		}
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::KHNHBJAGKDK*>* ErosionContributionRecordMapSnap; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::FBKENDMBJMG*>* ErosionContributionRecordMapSnap; // 0x10
 		::System::Int32 _burstCount; // 0x18
 
 		::System::Void _ctor()

@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MiHoYo::SDK::MTR
 {
-	inline static constexpr unsigned int MiHoYoMTRInterface_TaskResult_1_TypeDefinitionIndex = 35707;
+	inline static constexpr unsigned int MiHoYoMTRInterface_TaskResult_1_TypeDefinitionIndex = 36622;
 
 	template <typename T>
 	class MiHoYoMTRInterface_TaskResult_1 : public ::System::Object

@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/Timeline/NAPBloomBehaviour_FONOMIIMOPF.h"
+#include "unitysdk/MoleMole/Timeline/NAPBloomBehaviour_CDIPBKHKAKD.h"
 #include "unitysdk/MoleMole/Timeline/PostProcessBehaviourBase.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/NapBloomQuality.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/BloomResolution.h"
@@ -16,26 +16,26 @@ namespace UnityEngine { class Texture; }
 namespace UnityEngine::NAPRenderPipeline0 { class FlareProfile_NativeSRP; }
 namespace UnityEngine::Rendering::Universal { class NapBloom; }
 
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET UNITYSDK_OFFSET(0x1C0C9F30)
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_GHDJIEJFFKG_OFFSET UNITYSDK_OFFSET(0x1C0D37C0)
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_KBDIIEDMPHD_OFFSET UNITYSDK_OFFSET(0x1C0D37E0)
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_NPKJDKDKLHI_OFFSET UNITYSDK_OFFSET(0x1C0CAD30)
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_ODLBLHOKABA_OFFSET UNITYSDK_OFFSET(0x1C0CB960)
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_OGPBBOPCBKO_OFFSET UNITYSDK_OFFSET(0x1C0D37B0)
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x1C0CB120)
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_PDEDKHJDBDD_OFFSET UNITYSDK_OFFSET(0x1C0D37D0)
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x1C0D14E0)
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1C0D1E30)
-#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0D3510)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET UNITYSDK_OFFSET(0x1DDC1240)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_DCKCKIGEEML_OFFSET UNITYSDK_OFFSET(0x1DDCAAF0)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_EHMPCKPDMGP_OFFSET UNITYSDK_OFFSET(0x1DDC2040)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_GHGHLICNNDB_OFFSET UNITYSDK_OFFSET(0x1DDCAAE0)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_GNHMLCMEBIM_OFFSET UNITYSDK_OFFSET(0x1DDC2C70)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_LOOGOEIKLKI_OFFSET UNITYSDK_OFFSET(0x1DDCAAC0)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x1DDC2430)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_OOIABPNKOFI_OFFSET UNITYSDK_OFFSET(0x1DDCAAD0)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x1DDC87F0)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1DDC9140)
+#define MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1DDCA820)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int NAPBloomBehaviour_TypeDefinitionIndex = 67238;
+	inline static constexpr unsigned int NAPBloomBehaviour_TypeDefinitionIndex = 39331;
 
 	class NAPBloomBehaviour : public ::MoleMole::Timeline::PostProcessBehaviourBase
 	{
 	public:
-		::MoleMole::Timeline::NAPBloomBehaviour_FONOMIIMOPF _methodParm; // 0x18
+		::MoleMole::Timeline::NAPBloomBehaviour_CDIPBKHKAKD _methodParm; // 0x18
 		::System::Boolean enabled; // 0x270
 		::System::Boolean active_hqBloomMode; // 0x271
 		::System::Boolean use_hqBloomMode; // 0x272
@@ -329,54 +329,54 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR__CTOR_OFFSET))(this);
 		}
 
-		::System::Void CopyValueFromComp(::System::Object* NEEMKJBIIBC)
+		::System::Void CopyValueFromComp(::System::Object* JCFHEPFEJIE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET))(this, NEEMKJBIIBC);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET))(this, JCFHEPFEJIE);
 		}
 
-		::System::Void OnPlayableDestroy(::UnityEngine::Playables::Playable HKOFGPMIFHB)
+		::System::Void OnPlayableDestroy(::UnityEngine::Playables::Playable BCHJBMHGNIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET))(this, HKOFGPMIFHB);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET))(this, BCHJBMHGNIM);
 		}
 
-		::System::Void ProcessFrame(::System::Object* NEEMKJBIIBC)
+		::System::Void ProcessFrame(::System::Object* JCFHEPFEJIE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_PROCESSFRAME_OFFSET))(this, NEEMKJBIIBC);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_PROCESSFRAME_OFFSET))(this, JCFHEPFEJIE);
 		}
 
-		::System::Void SetValue(::System::String* KEKLFCCONCL, ::System::Single EEKENHBPKGO)
+		::System::Void SetValue(::System::String* ILGCCLCKLBP, ::System::Single HPMPJDFOHEE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_SETVALUE_OFFSET))(this, KEKLFCCONCL, EEKENHBPKGO);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_SETVALUE_OFFSET))(this, ILGCCLCKLBP, HPMPJDFOHEE);
 		}
 
-		::System::Void OGPBBOPCBKO(::System::String* MIALFKCCCPI, ::System::Single KMGKAIDEIBA)
+		::System::Void GNHMLCMEBIM()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_OGPBBOPCBKO_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_GNHMLCMEBIM_OFFSET))(this);
 		}
 
-		::UnityEngine::Rendering::Universal::NapBloom* NPKJDKDKLHI(::System::Object* NEEMKJBIIBC)
+		::System::Void LOOGOEIKLKI(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::UnityEngine::Rendering::Universal::NapBloom*(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_NPKJDKDKLHI_OFFSET))(this, NEEMKJBIIBC);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_LOOGOEIKLKI_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void GHDJIEJFFKG(::System::Object* MIALFKCCCPI)
+		::System::Void OOIABPNKOFI(::System::String* JHCNJMPAMGC, ::System::Single HKHKMBJKEBI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_GHDJIEJFFKG_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_OOIABPNKOFI_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 
-		::System::Void PDEDKHJDBDD(::UnityEngine::Playables::Playable MIALFKCCCPI)
+		::UnityEngine::Rendering::Universal::NapBloom* EHMPCKPDMGP(::System::Object* JCFHEPFEJIE)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_PDEDKHJDBDD_OFFSET))(this, MIALFKCCCPI);
+			return ((::UnityEngine::Rendering::Universal::NapBloom*(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_EHMPCKPDMGP_OFFSET))(this, JCFHEPFEJIE);
 		}
 
-		::System::Void KBDIIEDMPHD(::System::Object* MIALFKCCCPI)
+		::System::Void GHGHLICNNDB(::UnityEngine::Playables::Playable JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_KBDIIEDMPHD_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_GHGHLICNNDB_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void ODLBLHOKABA()
+		::System::Void DCKCKIGEEML(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_ODLBLHOKABA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_NAPBLOOMBEHAVIOUR_DCKCKIGEEML_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

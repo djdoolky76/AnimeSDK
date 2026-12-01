@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define CHECKDUPLICATENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1102CE80)
+#define CHECKDUPLICATENODE__CTOR_OFFSET UNITYSDK_OFFSET(0xDCC9920)
 
-inline static constexpr unsigned int CheckDuplicateNode_TypeDefinitionIndex = 96766;
+inline static constexpr unsigned int CheckDuplicateNode_TypeDefinitionIndex = 100788;
 
 class CheckDuplicateNode : public ::UnityEngine::MonoBehaviour
 {

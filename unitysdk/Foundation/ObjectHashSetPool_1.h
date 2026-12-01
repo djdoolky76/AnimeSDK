@@ -6,7 +6,7 @@ namespace Foundation { template <typename T> class HashSetPoolInstance_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectHashSetPool_1_TypeDefinitionIndex = 7856;
+	inline static constexpr unsigned int ObjectHashSetPool_1_TypeDefinitionIndex = 7980;
 
 	template <typename T>
 	class ObjectHashSetPool_1 : public ::System::Object

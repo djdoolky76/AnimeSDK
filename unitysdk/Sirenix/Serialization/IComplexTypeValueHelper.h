@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int IComplexTypeValueHelper_TypeDefinitionIndex = 7554;
+	inline static constexpr unsigned int IComplexTypeValueHelper_TypeDefinitionIndex = 7559;
 
 	class IComplexTypeValueHelper
 	{

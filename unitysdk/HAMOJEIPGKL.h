@@ -1,0 +1,64 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AGBBKIOLDHE.h"
+#include "unitysdk/GGLPCLKAGHI.h"
+#include "unitysdk/JBMGJAOOPON.h"
+#include "unitysdk/JDODGAIDDJI.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/PGHHJNNIOPG.h"
+
+#define HAMOJEIPGKL_BDMEIKNHOJJ_OFFSET UNITYSDK_OFFSET(0x82EB90)
+#define HAMOJEIPGKL_CMDBNGJEFPL_OFFSET UNITYSDK_OFFSET(0x3D0060)
+#define HAMOJEIPGKL_HGKBAGECJLB_OFFSET UNITYSDK_OFFSET(0x3D0060)
+#define HAMOJEIPGKL_IFCIKDOFAEI_OFFSET UNITYSDK_OFFSET(0x77C280)
+#define HAMOJEIPGKL_LHNAOJKBGNK_OFFSET UNITYSDK_OFFSET(0x3D0060)
+#define HAMOJEIPGKL_OJDBLADOKEP_OFFSET UNITYSDK_OFFSET(0x82EBA0)
+#define HAMOJEIPGKL_OMMIONODMJC_OFFSET UNITYSDK_OFFSET(0x4BDBF0)
+#define HAMOJEIPGKL__CTOR_OFFSET UNITYSDK_OFFSET(0x398B50)
+
+inline static constexpr unsigned int HAMOJEIPGKL_TypeDefinitionIndex = 83224;
+
+struct alignas(4) HAMOJEIPGKL
+{
+	::JBMGJAOOPON BJKKMLPDAMP; // 0x10
+
+	::System::Void _ctor(::JBMGJAOOPON PHMDHAPANBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::JBMGJAOOPON))((::PBYTE)hIl2Cpp + HAMOJEIPGKL__CTOR_OFFSET))(this, PHMDHAPANBN);
+	}
+
+	::System::UInt16 BDMEIKNHOJJ()
+	{
+		return ((::System::UInt16(*)(::PVOID))((::PBYTE)hIl2Cpp + HAMOJEIPGKL_BDMEIKNHOJJ_OFFSET))(this);
+	}
+
+	::AGBBKIOLDHE IFCIKDOFAEI()
+	{
+		return ((::AGBBKIOLDHE(*)(::PVOID))((::PBYTE)hIl2Cpp + HAMOJEIPGKL_IFCIKDOFAEI_OFFSET))(this);
+	}
+
+	::JDODGAIDDJI HGKBAGECJLB()
+	{
+		return ((::JDODGAIDDJI(*)(::PVOID))((::PBYTE)hIl2Cpp + HAMOJEIPGKL_HGKBAGECJLB_OFFSET))(this);
+	}
+
+	::GGLPCLKAGHI CMDBNGJEFPL()
+	{
+		return ((::GGLPCLKAGHI(*)(::PVOID))((::PBYTE)hIl2Cpp + HAMOJEIPGKL_CMDBNGJEFPL_OFFSET))(this);
+	}
+
+	::System::Boolean LHNAOJKBGNK()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HAMOJEIPGKL_LHNAOJKBGNK_OFFSET))(this);
+	}
+
+	::System::Byte OMMIONODMJC()
+	{
+		return ((::System::Byte(*)(::PVOID))((::PBYTE)hIl2Cpp + HAMOJEIPGKL_OMMIONODMJC_OFFSET))(this);
+	}
+
+	::Il2CppArray<::PGHHJNNIOPG>* OJDBLADOKEP()
+	{
+		return ((::Il2CppArray<::PGHHJNNIOPG>*(*)(::PVOID))((::PBYTE)hIl2Cpp + HAMOJEIPGKL_OJDBLADOKEP_OFFSET))(this);
+	}
+};

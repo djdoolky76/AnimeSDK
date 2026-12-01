@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::PC::OS { class HoYoChannelLeaderboardResult; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_HOYOCHANNELGAMEPLAYSERVICES___C__DISPLAYCLASS48_2__CLEANUPTIMEDOUTCALLBACKS_B__2_OFFSET UNITYSDK_OFFSET(0x1FA59720)
-#define MIHOYO_SDK_HOYOCHANNELGAMEPLAYSERVICES___C__DISPLAYCLASS48_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA59710)
+#define MIHOYO_SDK_HOYOCHANNELGAMEPLAYSERVICES___C__DISPLAYCLASS48_2__CLEANUPTIMEDOUTCALLBACKS_B__2_OFFSET UNITYSDK_OFFSET(0x211D6530)
+#define MIHOYO_SDK_HOYOCHANNELGAMEPLAYSERVICES___C__DISPLAYCLASS48_2__CTOR_OFFSET UNITYSDK_OFFSET(0x211D6520)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelGameplayServices___c__DisplayClass48_2_TypeDefinitionIndex = 35542;
+	inline static constexpr unsigned int HoYoChannelGameplayServices___c__DisplayClass48_2_TypeDefinitionIndex = 36451;
 
 	template <typename T1, typename T2>
 	class HoYoChannelGameplayServices___c__DisplayClass48_2 : public ::System::Object

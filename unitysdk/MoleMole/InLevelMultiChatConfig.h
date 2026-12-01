@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_INLEVELMULTICHATCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x139EC940)
+#define MOLEMOLE_INLEVELMULTICHATCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x1725D550)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int InLevelMultiChatConfig_TypeDefinitionIndex = 67581;
+	inline static constexpr unsigned int InLevelMultiChatConfig_TypeDefinitionIndex = 49984;
 
 	struct alignas(4) InLevelMultiChatConfig
 	{
 		static ::MoleMole::InLevelMultiChatConfig* StaticGet_Fallback()
 		{
-			return (::MoleMole::InLevelMultiChatConfig*)Il2CppClass::FromTypeDefinitionIndex(InLevelMultiChatConfig_TypeDefinitionIndex)->GetStaticField(0xD6E0);
+			return (::MoleMole::InLevelMultiChatConfig*)Il2CppClass::FromTypeDefinitionIndex(InLevelMultiChatConfig_TypeDefinitionIndex)->GetStaticField(0x108D0);
 		}
 		::System::Single pitch; // 0x10
 		::System::Single heightOffset; // 0x14

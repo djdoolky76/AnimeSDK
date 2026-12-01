@@ -7,7 +7,7 @@ namespace System { class Action; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int DelegateAsyncAssetLoadOperation_1_TypeDefinitionIndex = 8002;
+	inline static constexpr unsigned int DelegateAsyncAssetLoadOperation_1_TypeDefinitionIndex = 8554;
 
 	template <typename T>
 	class DelegateAsyncAssetLoadOperation_1

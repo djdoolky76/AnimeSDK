@@ -1,0 +1,24 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class AIAOOLEMNON_ACHCMMEPMCN;
+
+#define AIAOOLEMNON_KJDJNAGKMJB_COMPARE_OFFSET UNITYSDK_OFFSET(0x15B01680)
+#define AIAOOLEMNON_KJDJNAGKMJB__CTOR_OFFSET UNITYSDK_OFFSET(0x15B01750)
+
+inline static constexpr unsigned int AIAOOLEMNON_KJDJNAGKMJB_TypeDefinitionIndex = 55437;
+
+class AIAOOLEMNON_KJDJNAGKMJB : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AIAOOLEMNON_KJDJNAGKMJB__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 Compare(::AIAOOLEMNON_ACHCMMEPMCN* CLNKAKKJGIA, ::AIAOOLEMNON_ACHCMMEPMCN* NOIBMFMJHLC)
+	{
+		return ((::System::Int32(*)(::PVOID, ::AIAOOLEMNON_ACHCMMEPMCN*, ::AIAOOLEMNON_ACHCMMEPMCN*))((::PBYTE)hIl2Cpp + AIAOOLEMNON_KJDJNAGKMJB_COMPARE_OFFSET))(this, CLNKAKKJGIA, NOIBMFMJHLC);
+	}
+};

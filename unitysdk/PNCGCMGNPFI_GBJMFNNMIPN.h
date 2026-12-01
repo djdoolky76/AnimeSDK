@@ -1,0 +1,23 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/Vector2Int.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector2.h"
+
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+
+#define PNCGCMGNPFI_GBJMFNNMIPN__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF33F80)
+
+inline static constexpr unsigned int PNCGCMGNPFI_GBJMFNNMIPN_TypeDefinitionIndex = 59745;
+
+class PNCGCMGNPFI_GBJMFNNMIPN : public ::System::Object
+{
+public:
+	::System::Collections::Generic::HashSet_1<::MoleMole::Vector2Int>* JKAFDNNGMAK; // 0x10
+	::UnityEngine::Vector2 CANDBEOIOBA; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PNCGCMGNPFI_GBJMFNNMIPN__CTOR_OFFSET))(this);
+	}
+};

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int GamepadButton_TypeDefinitionIndex = 31942;
+	inline static constexpr unsigned int GamepadButton_TypeDefinitionIndex = 32850;
 
 	enum class GamepadButton : ::System::Int32
 	{

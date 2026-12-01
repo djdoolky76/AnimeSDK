@@ -3,15 +3,15 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int TeamProperty_TypeDefinitionIndex = 65649;
+	inline static constexpr unsigned int TeamProperty_TypeDefinitionIndex = 73771;
 
 	enum class TeamProperty : ::System::Int32
 	{
-		MaxEtherInfectionValue = 2,
-		CurEtherInfectionValue = 1,
-		BattleFieldErosionDelta = 4,
 		EtherInfectionRecover = 3,
-		Fever = 0,
 		BattleFieldErosionDeltaMax = 5,
+		BattleFieldErosionDelta = 4,
+		CurEtherInfectionValue = 1,
+		MaxEtherInfectionValue = 2,
+		Fever = 0,
 	};
 }

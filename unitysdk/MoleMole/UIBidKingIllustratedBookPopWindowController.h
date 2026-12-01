@@ -1,0 +1,175 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWindowController.h"
+#include "unitysdk/OLIJFPDENGI.h"
+
+class BDAFLJKBIMK;
+class DGMDOEPDLOC;
+class GHPKIOCJMIF;
+namespace MoleMole { class UIBidKingIllustratedBookPopWindowController_Context; }
+namespace MoleMole { class UIBidKingItemShapeWidgetController; }
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole { class UIControllerContextBase; }
+namespace MoleMole { class UIGeneralFilterItemRowWidgetController; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+namespace System::Collections::Generic { template <typename T> class HashSet_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class RectTransform; }
+
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_BFDPIPAAEDI_OFFSET UNITYSDK_OFFSET(0x1C39F4B0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_EICBCIALKMG_OFFSET UNITYSDK_OFFSET(0x1C39ECF0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_GET_ISALLOWINPUTPASS_OFFSET UNITYSDK_OFFSET(0x1C39E4B0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_GET_WINDOWTYPE_OFFSET UNITYSDK_OFFSET(0x1C39E4A0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_HGMAFHFBCNC_OFFSET UNITYSDK_OFFSET(0x1C3A1AC0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_IFBIHAADPBJ_OFFSET UNITYSDK_OFFSET(0x1C3A21C0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_IPBJGPHEJII_OFFSET UNITYSDK_OFFSET(0x1C3A0640)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_LGIEFOOLHDD_OFFSET UNITYSDK_OFFSET(0x1C39EE60)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_MEJAKNAKJLN_OFFSET UNITYSDK_OFFSET(0x1C39FC20)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_NHMJEPLJBLB_OFFSET UNITYSDK_OFFSET(0x1C3A0CC0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_NHNDKLMMIDP_OFFSET UNITYSDK_OFFSET(0x1C39F7A0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_OFCPCPJKABJ_OFFSET UNITYSDK_OFFSET(0x1C3A14D0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1C3A00F0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1C3A0180)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1C39E510)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1C39E990)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_REFRESHVIEW_OFFSET UNITYSDK_OFFSET(0x1C39EA70)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C3A0360)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER___BASE_GET_ISALLOWINPUTPASS_OFFSET UNITYSDK_OFFSET(0x1C3A04F0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1C3A0500)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1C3A0590)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1C3A05A0)
+#define MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x1C3A05B0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIBidKingIllustratedBookPopWindowController_TypeDefinitionIndex = 77646;
+
+	class UIBidKingIllustratedBookPopWindowController : public ::MoleMole::UIWindowController
+	{
+	public:
+		::DGMDOEPDLOC* _view; // 0x318
+		::MoleMole::UIBidKingIllustratedBookPopWindowController_Context* CKBOMHMGDEE; // 0x320
+		::BDAFLJKBIMK* BOHCCHJIFMA; // 0x328
+		::MoleMole::UIBidKingItemShapeWidgetController* FGHPCHAJOHO; // 0x330
+		::MoleMole::UIGeneralFilterItemRowWidgetController* FDIPPJACMKD; // 0x338
+		::MoleMole::UIGeneralFilterItemRowWidgetController* DAKHEKDBGDK; // 0x340
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::UIBidKingItemShapeWidgetController*>* PLGAKKICNOE; // 0x348
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::UIGeneralFilterItemRowWidgetController*>* DAPBPNKJAMO; // 0x350
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::UIGeneralFilterItemRowWidgetController*>* HNONEKDDMDJ; // 0x358
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::OLIJFPDENGI get_windowType()
+		{
+			return ((::OLIJFPDENGI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_GET_WINDOWTYPE_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsAllowInputPass()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_GET_ISALLOWINPUTPASS_OFFSET))(this);
+		}
+
+		::System::Void OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void OnUIOpen(::MoleMole::UIControllerContextBase* openCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_ONUIOPEN_OFFSET))(this, openCtrlContext);
+		}
+
+		::System::Void RefreshView(::MoleMole::UIBidKingIllustratedBookPopWindowController_Context* context)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIBidKingIllustratedBookPopWindowController_Context*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_REFRESHVIEW_OFFSET))(this, context);
+		}
+
+		::System::Void OnCreateView(::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_ONCREATEVIEW_OFFSET))(this, controlReference);
+		}
+
+		::System::Void OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Boolean __base_get_IsAllowInputPass()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER___BASE_GET_ISALLOWINPUTPASS_OFFSET))(this);
+		}
+
+		::System::Void __base_OnCreateView(::MoleMole::UIControlReference* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER___BASE_ONCREATEVIEW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER___BASE_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER___BASE_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIOpen(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER___BASE_ONUIOPEN_OFFSET))(this, P0);
+		}
+
+		::System::Void MEJAKNAKJLN(::System::Int32 NCPNKBOEGFM)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_MEJAKNAKJLN_OFFSET))(this, NCPNKBOEGFM);
+		}
+
+		::System::Collections::Generic::List_1<::System::Int32>* IPBJGPHEJII(::System::Int32 NCPNKBOEGFM)
+		{
+			return ((::System::Collections::Generic::List_1<::System::Int32>*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_IPBJGPHEJII_OFFSET))(this, NCPNKBOEGFM);
+		}
+
+		::System::Void NHMJEPLJBLB()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_NHMJEPLJBLB_OFFSET))(this);
+		}
+
+		::System::Void BFDPIPAAEDI()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_BFDPIPAAEDI_OFFSET))(this);
+		}
+
+		::System::Void LGIEFOOLHDD()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_LGIEFOOLHDD_OFFSET))(this);
+		}
+
+		::BDAFLJKBIMK* EICBCIALKMG(::GHPKIOCJMIF* AHBMKCDKLIF)
+		{
+			return ((::BDAFLJKBIMK*(*)(::PVOID, ::GHPKIOCJMIF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_EICBCIALKMG_OFFSET))(this, AHBMKCDKLIF);
+		}
+
+		::System::Void NHNDKLMMIDP()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_NHNDKLMMIDP_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::List_1<::System::Int32>* HGMAFHFBCNC()
+		{
+			return ((::System::Collections::Generic::List_1<::System::Int32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_HGMAFHFBCNC_OFFSET))(this);
+		}
+
+		::System::Void IFBIHAADPBJ()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_IFBIHAADPBJ_OFFSET))(this);
+		}
+
+		::System::Void OFCPCPJKABJ(::System::Collections::Generic::List_1<::System::Int32>* BCFPMDEBONJ, ::UnityEngine::RectTransform* BBAIDJGCJKL, ::MoleMole::UIGeneralFilterItemRowWidgetController* GGHIBCBHJFE, ::System::Collections::Generic::HashSet_1<::System::Int32>* BIBIOACCBAO, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::UIGeneralFilterItemRowWidgetController*>* KNPHMKEJGAE)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Int32>*, ::UnityEngine::RectTransform*, ::MoleMole::UIGeneralFilterItemRowWidgetController*, ::System::Collections::Generic::HashSet_1<::System::Int32>*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::UIGeneralFilterItemRowWidgetController*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGILLUSTRATEDBOOKPOPWINDOWCONTROLLER_OFCPCPJKABJ_OFFSET))(this, BCFPMDEBONJ, BBAIDJGCJKL, GGHIBCBHJFE, BIBIOACCBAO, KNPHMKEJGAE);
+		}
+	};
+}

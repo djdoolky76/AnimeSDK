@@ -1,37 +1,37 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HLGHOFNBMLE.h"
+#include "unitysdk/NFHKLPBGDND.h"
 
 namespace MoleMole::Utils { class NapCameraSequenceDataTable; }
 namespace System { class Type; }
 
-#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE_GETCONTEXTTYPE_OFFSET UNITYSDK_OFFSET(0x13EB1E50)
-#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x13EB2100)
-#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE__CCTOR_OFFSET UNITYSDK_OFFSET(0x13EB21B0)
-#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x13EB2150)
-#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE___BASE_GETCONTEXTTYPE_OFFSET UNITYSDK_OFFSET(0x13EB2260)
-#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE___BASE_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x13EB2270)
+#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE_GETCONTEXTTYPE_OFFSET UNITYSDK_OFFSET(0x14E6F540)
+#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x14E6F7F0)
+#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE__CCTOR_OFFSET UNITYSDK_OFFSET(0x14E6F8A0)
+#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x14E6F840)
+#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE___BASE_GETCONTEXTTYPE_OFFSET UNITYSDK_OFFSET(0x14E6F950)
+#define MOLEMOLE_UTILS_NAPCAMERASEQUENCE___BASE_ONBEFORESERIALIZE_OFFSET UNITYSDK_OFFSET(0x14E6F960)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int NapCameraSequence_TypeDefinitionIndex = 72343;
+	inline static constexpr unsigned int NapCameraSequence_TypeDefinitionIndex = 87937;
 
 	class NapCameraSequence
 	{
 	public:
-		static ::System::Type** StaticGet_GenericContextType()
+		static ::System::Type** StaticGet_ContextType()
 		{
-			return (::System::Type**)Il2CppClass::FromTypeDefinitionIndex(NapCameraSequence_TypeDefinitionIndex)->GetStaticField(0x4C640);
+			return (::System::Type**)Il2CppClass::FromTypeDefinitionIndex(NapCameraSequence_TypeDefinitionIndex)->GetStaticField(0x4C170);
 		}
 		static ::Il2CppArray<::System::Type*>** StaticGet__typeArgs()
 		{
-			return (::Il2CppArray<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(NapCameraSequence_TypeDefinitionIndex)->GetStaticField(0x4C648);
+			return (::Il2CppArray<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(NapCameraSequence_TypeDefinitionIndex)->GetStaticField(0x4C178);
 		}
-		static ::System::Type** StaticGet_ContextType()
+		static ::System::Type** StaticGet_GenericContextType()
 		{
-			return (::System::Type**)Il2CppClass::FromTypeDefinitionIndex(NapCameraSequence_TypeDefinitionIndex)->GetStaticField(0x4C650);
+			return (::System::Type**)Il2CppClass::FromTypeDefinitionIndex(NapCameraSequence_TypeDefinitionIndex)->GetStaticField(0x4C180);
 		}
-		::HLGHOFNBMLE slotToPlay; // 0xA8
+		::NFHKLPBGDND slotToPlay; // 0xA8
 		::System::Byte _padding0[0x4];
 		::MoleMole::Utils::NapCameraSequenceDataTable* configTable; // 0xB0
 

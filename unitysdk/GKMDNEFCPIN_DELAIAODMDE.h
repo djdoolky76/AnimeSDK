@@ -1,0 +1,80 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace System { class String; }
+
+#define GKMDNEFCPIN_DELAIAODMDE_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x1A3C7820)
+#define GKMDNEFCPIN_DELAIAODMDE_DCLLNLJGPHM_OFFSET UNITYSDK_OFFSET(0x1A3C74F0)
+#define GKMDNEFCPIN_DELAIAODMDE_FOLMBAAKEGP_OFFSET UNITYSDK_OFFSET(0x1A3C7690)
+#define GKMDNEFCPIN_DELAIAODMDE_GBDNGMCHAJK_OFFSET UNITYSDK_OFFSET(0x1A3C7670)
+#define GKMDNEFCPIN_DELAIAODMDE_LKHCNJGNEFP_OFFSET UNITYSDK_OFFSET(0x1A3C75D0)
+#define GKMDNEFCPIN_DELAIAODMDE_MJPNJNDNLIE_OFFSET UNITYSDK_OFFSET(0x1A3C7400)
+#define GKMDNEFCPIN_DELAIAODMDE_NENPHFDKCMG_OFFSET UNITYSDK_OFFSET(0x1A3C75C0)
+#define GKMDNEFCPIN_DELAIAODMDE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1A3C72E0)
+#define GKMDNEFCPIN_DELAIAODMDE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A3C73F0)
+
+inline static constexpr unsigned int GKMDNEFCPIN_DELAIAODMDE_TypeDefinitionIndex = 56055;
+
+class GKMDNEFCPIN_DELAIAODMDE : public ::System::Object
+{
+public:
+	::Il2CppArray<::UnityEngine::Vector3>* CDMFFLBLCHP; // 0x10
+	::UnityEngine::Vector3 _AHHPMBPBEGB_k__BackingField; // 0x18
+	::System::Int32 PBDHNMLJCCF; // 0x24
+	::System::Boolean BGKAPKHPFDG; // 0x28
+	::System::Byte _padding0[0x3];
+	::UnityEngine::Vector3 PMFLMGKMBEF; // 0x2C
+	::UnityEngine::Vector3 BAHAPIMNFCA; // 0x38
+	::UnityEngine::Vector3 CMNHFFPMAHM; // 0x44
+	::System::UInt32 ABLDAIFFJIF; // 0x50
+	::UnityEngine::Vector3 OBGGFNJBCMA; // 0x54
+	::UnityEngine::Vector3 HGFCPIAGDKP; // 0x60
+	::UnityEngine::Vector3 KCJNDJNBOIJ; // 0x6C
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GKMDNEFCPIN_DELAIAODMDE__CTOR_OFFSET))(this);
+	}
+
+	::System::String* ToString()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + GKMDNEFCPIN_DELAIAODMDE_TOSTRING_OFFSET))(this);
+	}
+
+	::System::Void MJPNJNDNLIE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GKMDNEFCPIN_DELAIAODMDE_MJPNJNDNLIE_OFFSET))(this);
+	}
+
+	static ::System::Void DCLLNLJGPHM(::GKMDNEFCPIN_DELAIAODMDE* LDCCKBNJNJI, ::GKMDNEFCPIN_DELAIAODMDE* DPHEBLBMOGO)
+	{
+		return ((::System::Void(*)(::GKMDNEFCPIN_DELAIAODMDE*, ::GKMDNEFCPIN_DELAIAODMDE*))((::PBYTE)hIl2Cpp + GKMDNEFCPIN_DELAIAODMDE_DCLLNLJGPHM_OFFSET))(LDCCKBNJNJI, DPHEBLBMOGO);
+	}
+
+	::System::Void NENPHFDKCMG(::UnityEngine::Vector3 HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + GKMDNEFCPIN_DELAIAODMDE_NENPHFDKCMG_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	static ::GKMDNEFCPIN_DELAIAODMDE* LKHCNJGNEFP()
+	{
+		return ((::GKMDNEFCPIN_DELAIAODMDE*(*)())((::PBYTE)hIl2Cpp + GKMDNEFCPIN_DELAIAODMDE_LKHCNJGNEFP_OFFSET))();
+	}
+
+	::UnityEngine::Vector3 GBDNGMCHAJK()
+	{
+		return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + GKMDNEFCPIN_DELAIAODMDE_GBDNGMCHAJK_OFFSET))(this);
+	}
+
+	static ::System::Void FOLMBAAKEGP(::GKMDNEFCPIN_DELAIAODMDE* FNBDDGINFIM)
+	{
+		return ((::System::Void(*)(::GKMDNEFCPIN_DELAIAODMDE*))((::PBYTE)hIl2Cpp + GKMDNEFCPIN_DELAIAODMDE_FOLMBAAKEGP_OFFSET))(FNBDDGINFIM);
+	}
+
+	::System::String* BAFJFFOCDAC()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + GKMDNEFCPIN_DELAIAODMDE_BAFJFFOCDAC_OFFSET))(this);
+	}
+};

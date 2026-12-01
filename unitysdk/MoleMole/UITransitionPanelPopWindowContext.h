@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UITRANSITIONPANELPOPWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13B22840)
+#define MOLEMOLE_UITRANSITIONPANELPOPWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x172DFD80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITransitionPanelPopWindowContext_TypeDefinitionIndex = 91198;
+	inline static constexpr unsigned int UITransitionPanelPopWindowContext_TypeDefinitionIndex = 90046;
 
 	class UITransitionPanelPopWindowContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MAPCHANGELAYERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14331BF0)
+#define MOLEMOLE_MAPCHANGELAYERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1319B760)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MapChangeLayerConfig_TypeDefinitionIndex = 61318;
+	inline static constexpr unsigned int MapChangeLayerConfig_TypeDefinitionIndex = 75246;
 
 	class MapChangeLayerConfig : public ::System::Object
 	{

@@ -8,13 +8,13 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINCLIPPLANE_GETFOLLOWTARGET2_OFFSET UNITYSDK_OFFSET(0x16267340)
-#define MOLEMOLE_MONOEFFECTPLUGINCLIPPLANE_GETFOLLOWTARGET_OFFSET UNITYSDK_OFFSET(0x162671D0)
-#define MOLEMOLE_MONOEFFECTPLUGINCLIPPLANE__CTOR_OFFSET UNITYSDK_OFFSET(0x16267380)
+#define MOLEMOLE_MONOEFFECTPLUGINCLIPPLANE_GETFOLLOWTARGET2_OFFSET UNITYSDK_OFFSET(0x1345CCF0)
+#define MOLEMOLE_MONOEFFECTPLUGINCLIPPLANE_GETFOLLOWTARGET_OFFSET UNITYSDK_OFFSET(0x1345CB80)
+#define MOLEMOLE_MONOEFFECTPLUGINCLIPPLANE__CTOR_OFFSET UNITYSDK_OFFSET(0x1345CD30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginClipPlane_TypeDefinitionIndex = 64589;
+	inline static constexpr unsigned int MonoEffectPluginClipPlane_TypeDefinitionIndex = 53914;
 
 	class MonoEffectPluginClipPlane : public ::UnityEngine::MonoBehaviour
 	{

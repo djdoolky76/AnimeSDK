@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIMainCityRoulettSettingPopWindowController; }
 
-#define MOLEMOLE_UIMAINCITYROULETTSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15D0D340)
-#define MOLEMOLE_UIMAINCITYROULETTSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS28_0__UNSETFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x15D0D350)
+#define MOLEMOLE_UIMAINCITYROULETTSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B77ADA0)
+#define MOLEMOLE_UIMAINCITYROULETTSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS28_0__UNSETFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x1B77ADB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityRoulettSettingPopWindowController___c__DisplayClass28_0_TypeDefinitionIndex = 42871;
+	inline static constexpr unsigned int UIMainCityRoulettSettingPopWindowController___c__DisplayClass28_0_TypeDefinitionIndex = 87265;
 
 	class UIMainCityRoulettSettingPopWindowController___c__DisplayClass28_0 : public ::System::Object
 	{

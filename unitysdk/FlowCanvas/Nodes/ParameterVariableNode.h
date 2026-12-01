@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FlowCanvas/FlowNode.h"
 
-#define FLOWCANVAS_NODES_PARAMETERVARIABLENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBAC570)
+#define FLOWCANVAS_NODES_PARAMETERVARIABLENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x20265840)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ParameterVariableNode_TypeDefinitionIndex = 30069;
+	inline static constexpr unsigned int ParameterVariableNode_TypeDefinitionIndex = 30441;
 
 	class ParameterVariableNode : public ::FlowCanvas::FlowNode
 	{

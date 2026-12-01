@@ -1,23 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DJKFCAGIDID.h"
+#include "unitysdk/ADNDLAPNFGP.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/MoleMole/UIRoleDevelopPopWindowController_DevelopType.h"
 
 namespace System { class Object; }
 
-#define MOLEMOLE_UIROLEDEVELOPDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1900EF70)
+#define MOLEMOLE_UIROLEDEVELOPDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1841D5B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleDevelopDialogContext_TypeDefinitionIndex = 75581;
+	inline static constexpr unsigned int UIRoleDevelopDialogContext_TypeDefinitionIndex = 66284;
 
 	class UIRoleDevelopDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Object* _param; // 0x28
-		::MoleMole::UIRoleDevelopPopWindowController_DevelopType developType; // 0x30
-		::DJKFCAGIDID _subType; // 0x34
+		::ADNDLAPNFGP _subType; // 0x30
+		::MoleMole::UIRoleDevelopPopWindowController_DevelopType developType; // 0x34
 
 		::System::Void _ctor()
 		{

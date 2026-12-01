@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DevBuddyInitData.h"
 
-#define MOLEMOLE_DEVBATTLEBUDDYINITDATA_GET_TEMPLATEID_OFFSET UNITYSDK_OFFSET(0x19B361F0)
-#define MOLEMOLE_DEVBATTLEBUDDYINITDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19B36200)
+#define MOLEMOLE_DEVBATTLEBUDDYINITDATA_GET_TEMPLATEID_OFFSET UNITYSDK_OFFSET(0x1C29ADD0)
+#define MOLEMOLE_DEVBATTLEBUDDYINITDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C29ADE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DevBattleBuddyInitData_TypeDefinitionIndex = 93251;
+	inline static constexpr unsigned int DevBattleBuddyInitData_TypeDefinitionIndex = 49749;
 
 	class DevBattleBuddyInitData : public ::MoleMole::DevBuddyInitData
 	{

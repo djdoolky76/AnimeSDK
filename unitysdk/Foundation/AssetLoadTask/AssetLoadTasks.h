@@ -4,7 +4,7 @@
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadTasks_TypeDefinitionIndex = 8656;
+	inline static constexpr unsigned int AssetLoadTasks_TypeDefinitionIndex = 8326;
 
 	class AssetLoadTasks : public ::System::Object
 	{

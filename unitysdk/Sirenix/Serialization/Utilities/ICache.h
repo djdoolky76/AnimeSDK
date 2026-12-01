@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int ICache_TypeDefinitionIndex = 7645;
+	inline static constexpr unsigned int ICache_TypeDefinitionIndex = 7650;
 
 	class ICache
 	{

@@ -3,12 +3,12 @@
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int AdditionLockLevel_TypeDefinitionIndex = 47314;
+	inline static constexpr unsigned int AdditionLockLevel_TypeDefinitionIndex = 71931;
 
 	enum class AdditionLockLevel : ::System::Int32
 	{
-		UNLOCK = 0,
-		HLOD = 1,
 		OBJECT = 2,
+		HLOD = 1,
+		UNLOCK = 0,
 	};
 }

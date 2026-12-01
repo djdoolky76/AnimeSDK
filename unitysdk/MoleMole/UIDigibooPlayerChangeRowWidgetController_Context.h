@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIDIGIBOOPLAYERCHANGEROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16EC20B0)
+#define MOLEMOLE_UIDIGIBOOPLAYERCHANGEROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1946B7D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDigibooPlayerChangeRowWidgetController_Context_TypeDefinitionIndex = 71366;
+	inline static constexpr unsigned int UIDigibooPlayerChangeRowWidgetController_Context_TypeDefinitionIndex = 78891;
 
 	class UIDigibooPlayerChangeRowWidgetController_Context : public ::System::Object
 	{

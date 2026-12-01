@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MeshBVHBakeLevel_TypeDefinitionIndex = 5264;
+	inline static constexpr unsigned int MeshBVHBakeLevel_TypeDefinitionIndex = 5265;
 
 	enum class MeshBVHBakeLevel : ::System::Int32
 	{

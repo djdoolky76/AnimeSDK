@@ -3,7 +3,7 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Rect.h"
 
-inline static constexpr unsigned int ACLStreamingCacheDisplayer_RowRects_TypeDefinitionIndex = 96760;
+inline static constexpr unsigned int ACLStreamingCacheDisplayer_RowRects_TypeDefinitionIndex = 100794;
 
 struct alignas(4) ACLStreamingCacheDisplayer_RowRects
 {

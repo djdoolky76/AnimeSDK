@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS4_4__BUILDFORMATTERTODYNAMICMETHOD_B__7_OFFSET UNITYSDK_OFFSET(0x1EA5EA90)
-#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS4_4__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5EA80)
+#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS4_4__BUILDFORMATTERTODYNAMICMETHOD_B__7_OFFSET UNITYSDK_OFFSET(0x2017F450)
+#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS4_4__CTOR_OFFSET UNITYSDK_OFFSET(0x2017F440)
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int DynamicObjectTypeBuilder___c__DisplayClass4_4_TypeDefinitionIndex = 30620;
+	inline static constexpr unsigned int DynamicObjectTypeBuilder___c__DisplayClass4_4_TypeDefinitionIndex = 31721;
 
 	template <typename T1, typename T2, typename T3, typename T4>
 	class DynamicObjectTypeBuilder___c__DisplayClass4_4 : public ::System::Object

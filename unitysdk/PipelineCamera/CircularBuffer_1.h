@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CircularBuffer_1_TypeDefinitionIndex = 36301;
+	inline static constexpr unsigned int CircularBuffer_1_TypeDefinitionIndex = 37219;
 
 	template <typename T>
 	class CircularBuffer_1 : public ::System::Object

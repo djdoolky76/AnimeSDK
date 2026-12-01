@@ -7,20 +7,20 @@
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWENTITYGETCANMOVENEIGHBORINDEX_INVOKE_OFFSET UNITYSDK_OFFSET(0x1A8E3BF0)
-#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWENTITYGETCANMOVENEIGHBORINDEX__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A8E41A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWENTITYGETCANMOVENEIGHBORINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8E40F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWENTITYGETCANMOVENEIGHBORINDEX_INVOKE_OFFSET UNITYSDK_OFFSET(0x1B91CFD0)
+#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWENTITYGETCANMOVENEIGHBORINDEX__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B91D620)
+#define MOLEMOLE_FLOWCANVAS_NODES_HOLLOWENTITYGETCANMOVENEIGHBORINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1B91D570)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int HollowEntityGetCanMoveNeighborIndex_TypeDefinitionIndex = 74150;
+	inline static constexpr unsigned int HollowEntityGetCanMoveNeighborIndex_TypeDefinitionIndex = 92970;
 
 	class HollowEntityGetCanMoveNeighborIndex
 	{
 	public:
 		static ::Il2CppArray<::Share::GridDir>** StaticGet_GRID_DIR_FOUR()
 		{
-			return (::Il2CppArray<::Share::GridDir>**)Il2CppClass::FromTypeDefinitionIndex(HollowEntityGetCanMoveNeighborIndex_TypeDefinitionIndex)->GetStaticField(0x4E910);
+			return (::Il2CppArray<::Share::GridDir>**)Il2CppClass::FromTypeDefinitionIndex(HollowEntityGetCanMoveNeighborIndex_TypeDefinitionIndex)->GetStaticField(0x54400);
 		}
 		::System::Collections::Generic::List_1<::MoleMole::Vector2Int>* _canMoveNeighborIndex; // 0x30
 

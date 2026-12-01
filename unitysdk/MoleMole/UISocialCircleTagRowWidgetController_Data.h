@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MBDPPHMPKPI;
+class EHEAOCGCLOC;
 
-#define MOLEMOLE_UISOCIALCIRCLETAGROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x169043A0)
+#define MOLEMOLE_UISOCIALCIRCLETAGROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A06F980)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleTagRowWidgetController_Data_TypeDefinitionIndex = 84130;
+	inline static constexpr unsigned int UISocialCircleTagRowWidgetController_Data_TypeDefinitionIndex = 50947;
 
 	class UISocialCircleTagRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::MBDPPHMPKPI* Template; // 0x10
+		::EHEAOCGCLOC* Template; // 0x10
 
 		::System::Void _ctor()
 		{

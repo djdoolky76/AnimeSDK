@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_PBDEndUpdateAll_TypeDefinitionIndex = 5635;
+	inline static constexpr unsigned int PostLateUpdate_PBDEndUpdateAll_TypeDefinitionIndex = 5638;
 
 	struct alignas(4) PostLateUpdate_PBDEndUpdateAll
 	{

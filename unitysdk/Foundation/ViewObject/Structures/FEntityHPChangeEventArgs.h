@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace Foundation::ViewObject::Structures
 {
-	inline static constexpr unsigned int FEntityHPChangeEventArgs_TypeDefinitionIndex = 72693;
+	inline static constexpr unsigned int FEntityHPChangeEventArgs_TypeDefinitionIndex = 40725;
 
 	struct alignas(8) FEntityHPChangeEventArgs
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIVIDEOSHOPFORGEWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS63_1__CTOR_OFFSET UNITYSDK_OFFSET(0x15645010)
-#define MOLEMOLE_UIVIDEOSHOPFORGEWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS63_1__SEND_B__1_OFFSET UNITYSDK_OFFSET(0x15645020)
+#define MOLEMOLE_UIVIDEOSHOPFORGEWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS63_1__CTOR_OFFSET UNITYSDK_OFFSET(0x12B552F0)
+#define MOLEMOLE_UIVIDEOSHOPFORGEWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS63_1__SEND_B__1_OFFSET UNITYSDK_OFFSET(0x12B55300)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVideoshopForgeWidgetChildWindowController___c__DisplayClass63_1_TypeDefinitionIndex = 66886;
+	inline static constexpr unsigned int UIVideoshopForgeWidgetChildWindowController___c__DisplayClass63_1_TypeDefinitionIndex = 41764;
 
 	template <typename T>
 	class UIVideoshopForgeWidgetChildWindowController___c__DisplayClass63_1 : public ::System::Object

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXACTIVITYPARAMEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E065A40)
+#define MIHOYO_SDK_PC_OS_XBOXACTIVITYPARAMEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2FC4C0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxActivityParamExtension_TypeDefinitionIndex = 19970;
+	inline static constexpr unsigned int XboxActivityParamExtension_TypeDefinitionIndex = 20536;
 
 	class XboxActivityParamExtension : public ::System::Object
 	{

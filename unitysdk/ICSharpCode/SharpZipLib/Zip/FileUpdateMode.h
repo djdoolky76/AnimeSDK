@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int FileUpdateMode_TypeDefinitionIndex = 6876;
+	inline static constexpr unsigned int FileUpdateMode_TypeDefinitionIndex = 6879;
 
 	enum class FileUpdateMode : ::System::Int32
 	{

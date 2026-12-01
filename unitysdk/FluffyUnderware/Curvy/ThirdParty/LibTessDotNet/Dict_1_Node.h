@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::Curvy::ThirdParty::LibTessDotNet
 {
-	inline static constexpr unsigned int Dict_1_Node_TypeDefinitionIndex = 28461;
+	inline static constexpr unsigned int Dict_1_Node_TypeDefinitionIndex = 29357;
 
 	template <typename T>
 	class Dict_1_Node : public ::System::Object

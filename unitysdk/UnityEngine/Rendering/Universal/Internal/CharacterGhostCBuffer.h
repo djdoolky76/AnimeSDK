@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int CharacterGhostCBuffer_TypeDefinitionIndex = 26817;
+	inline static constexpr unsigned int CharacterGhostCBuffer_TypeDefinitionIndex = 28132;
 
 	struct alignas(4) CharacterGhostCBuffer
 	{

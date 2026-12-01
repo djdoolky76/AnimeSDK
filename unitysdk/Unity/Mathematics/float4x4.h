@@ -7,23 +7,23 @@ namespace System { class IFormatProvider; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define UNITY_MATHEMATICS_FLOAT4X4_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x941DB0)
-#define UNITY_MATHEMATICS_FLOAT4X4_EQUALS_OFFSET UNITYSDK_OFFSET(0x941CA0)
-#define UNITY_MATHEMATICS_FLOAT4X4_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x941DC0)
-#define UNITY_MATHEMATICS_FLOAT4X4_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x942890)
-#define UNITY_MATHEMATICS_FLOAT4X4_TOSTRING_OFFSET UNITYSDK_OFFSET(0x941E90)
-#define UNITY_MATHEMATICS_FLOAT4X4__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF828F0)
-#define UNITY_MATHEMATICS_FLOAT4X4__CTOR_OFFSET UNITYSDK_OFFSET(0x941B30)
+#define UNITY_MATHEMATICS_FLOAT4X4_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x9C5D30)
+#define UNITY_MATHEMATICS_FLOAT4X4_EQUALS_OFFSET UNITYSDK_OFFSET(0x9C5C20)
+#define UNITY_MATHEMATICS_FLOAT4X4_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x9C5D40)
+#define UNITY_MATHEMATICS_FLOAT4X4_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x9C6810)
+#define UNITY_MATHEMATICS_FLOAT4X4_TOSTRING_OFFSET UNITYSDK_OFFSET(0x9C5E10)
+#define UNITY_MATHEMATICS_FLOAT4X4__CCTOR_OFFSET UNITYSDK_OFFSET(0x206225C0)
+#define UNITY_MATHEMATICS_FLOAT4X4__CTOR_OFFSET UNITYSDK_OFFSET(0x9C5AB0)
 
 namespace Unity::Mathematics
 {
-	inline static constexpr unsigned int float4x4_TypeDefinitionIndex = 32184;
+	inline static constexpr unsigned int float4x4_TypeDefinitionIndex = 33092;
 
 	struct alignas(4) float4x4
 	{
 		static ::Unity::Mathematics::float4x4* StaticGet_identity()
 		{
-			return (::Unity::Mathematics::float4x4*)Il2CppClass::FromTypeDefinitionIndex(float4x4_TypeDefinitionIndex)->GetStaticField(0x8230);
+			return (::Unity::Mathematics::float4x4*)Il2CppClass::FromTypeDefinitionIndex(float4x4_TypeDefinitionIndex)->GetStaticField(0x88B0);
 		}
 		::Unity::Mathematics::float4 c0; // 0x10
 		::Unity::Mathematics::float4 c1; // 0x20

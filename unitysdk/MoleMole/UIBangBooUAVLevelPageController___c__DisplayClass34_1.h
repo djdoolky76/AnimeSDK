@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class AHEAKGPHEKP;
+class HOFLCGPLCNB;
 
-#define MOLEMOLE_UIBANGBOOUAVLEVELPAGECONTROLLER___C__DISPLAYCLASS34_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A349470)
-#define MOLEMOLE_UIBANGBOOUAVLEVELPAGECONTROLLER___C__DISPLAYCLASS34_1__REFRESHLEVELLIST_B__1_OFFSET UNITYSDK_OFFSET(0x1A349480)
+#define MOLEMOLE_UIBANGBOOUAVLEVELPAGECONTROLLER___C__DISPLAYCLASS34_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1CBDEB50)
+#define MOLEMOLE_UIBANGBOOUAVLEVELPAGECONTROLLER___C__DISPLAYCLASS34_1__REFRESHLEVELLIST_B__1_OFFSET UNITYSDK_OFFSET(0x1CBDEB60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangBooUAVLevelPageController___c__DisplayClass34_1_TypeDefinitionIndex = 74653;
+	inline static constexpr unsigned int UIBangBooUAVLevelPageController___c__DisplayClass34_1_TypeDefinitionIndex = 87598;
 
 	template <typename T>
 	class UIBangBooUAVLevelPageController___c__DisplayClass34_1 : public ::System::Object
 	{
 	public:
-		::AHEAKGPHEKP* data; // 0x10
-		::System::Object* CS___8__locals1; // 0x18
+		::System::Object* CS___8__locals1; // 0x10
+		::HOFLCGPLCNB* data; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -5,12 +5,12 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_TASKS_ACTIONS_GETSELF_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1E7B6CC0)
-#define NODECANVAS_TASKS_ACTIONS_GETSELF__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B6D60)
+#define NODECANVAS_TASKS_ACTIONS_GETSELF_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1FED64A0)
+#define NODECANVAS_TASKS_ACTIONS_GETSELF__CTOR_OFFSET UNITYSDK_OFFSET(0x1FED6540)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int GetSelf_TypeDefinitionIndex = 29327;
+	inline static constexpr unsigned int GetSelf_TypeDefinitionIndex = 31127;
 
 	class GetSelf : public ::NodeCanvas::Framework::ActionTask
 	{

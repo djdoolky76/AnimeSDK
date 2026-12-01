@@ -3,19 +3,19 @@
 
 namespace System { template <typename T> class Func_1; }
 
-#define UNITYENGINE_RENDERING_DEBUGUI_UINTFIELD_VALIDATEVALUE_OFFSET UNITYSDK_OFFSET(0x1D07ABF0)
-#define UNITYENGINE_RENDERING_DEBUGUI_UINTFIELD__CTOR_OFFSET UNITYSDK_OFFSET(0x1D07AC90)
-#define UNITYENGINE_RENDERING_DEBUGUI_UINTFIELD___BASE_VALIDATEVALUE_OFFSET UNITYSDK_OFFSET(0x1D07ACA0)
+#define UNITYENGINE_RENDERING_DEBUGUI_UINTFIELD_VALIDATEVALUE_OFFSET UNITYSDK_OFFSET(0x1E729A50)
+#define UNITYENGINE_RENDERING_DEBUGUI_UINTFIELD__CTOR_OFFSET UNITYSDK_OFFSET(0x1E729AF0)
+#define UNITYENGINE_RENDERING_DEBUGUI_UINTFIELD___BASE_VALIDATEVALUE_OFFSET UNITYSDK_OFFSET(0x1E729B00)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_UIntField_TypeDefinitionIndex = 17841;
+	inline static constexpr unsigned int DebugUI_UIntField_TypeDefinitionIndex = 18272;
 
 	class DebugUI_UIntField
 	{
 	public:
-		::System::Func_1<::System::UInt32>* max; // 0x50
-		::System::Func_1<::System::UInt32>* min; // 0x58
+		::System::Func_1<::System::UInt32>* min; // 0x50
+		::System::Func_1<::System::UInt32>* max; // 0x58
 		::System::UInt32 incStep; // 0x60
 		::System::UInt32 intStepMult; // 0x64
 

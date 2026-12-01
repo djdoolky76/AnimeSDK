@@ -7,7 +7,7 @@ namespace System { class Object; }
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeBitArrayView_1_TypeDefinitionIndex = 9023;
+	inline static constexpr unsigned int NativeBitArrayView_1_TypeDefinitionIndex = 9133;
 
 	template <typename T>
 	struct alignas(8) NativeBitArrayView_1

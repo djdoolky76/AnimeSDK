@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RENDERERBATCHSNAPSHOT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA51D00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPNREHARNESS_RENDERERBATCHSNAPSHOT__CTOR_OFFSET UNITYSDK_OFFSET(0x20027D10)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapNREHarness_RendererBatchSnapshot_TypeDefinitionIndex = 26858;
+	inline static constexpr unsigned int NapNREHarness_RendererBatchSnapshot_TypeDefinitionIndex = 28205;
 
 	class NapNREHarness_RendererBatchSnapshot : public ::System::Object
 	{

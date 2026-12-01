@@ -7,11 +7,11 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_CONFIGFEATURETARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x1642DB80)
+#define MOLEMOLE_CONFIGFEATURETARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x176171A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigFeatureTarget_TypeDefinitionIndex = 70645;
+	inline static constexpr unsigned int ConfigFeatureTarget_TypeDefinitionIndex = 78876;
 
 	class ConfigFeatureTarget : public ::System::Object
 	{
@@ -25,9 +25,9 @@ namespace MoleMole
 		::System::Single colliderRadius; // 0x34
 		::System::Boolean overrideColliderRadius; // 0x38
 
-		::System::Void _ctor(::MoleMole::GameplayTag AELLPLBJELA, ::UnityEngine::Transform* GKDOFHMDKHA, ::System::Boolean PBEHPKPFFHD)
+		::System::Void _ctor(::MoleMole::GameplayTag GDNBCIDDGGF, ::UnityEngine::Transform* MAOBJKCLIDF, ::System::Boolean FDDMHGEBOOP)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::GameplayTag, ::UnityEngine::Transform*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGFEATURETARGET__CTOR_OFFSET))(this, AELLPLBJELA, GKDOFHMDKHA, PBEHPKPFFHD);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::GameplayTag, ::UnityEngine::Transform*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGFEATURETARGET__CTOR_OFFSET))(this, GDNBCIDDGGF, MAOBJKCLIDF, FDDMHGEBOOP);
 		}
 	};
 }

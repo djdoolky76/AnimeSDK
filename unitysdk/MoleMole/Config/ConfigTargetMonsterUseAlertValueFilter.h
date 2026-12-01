@@ -4,12 +4,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CONFIG_CONFIGTARGETMONSTERUSEALERTVALUEFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x1653FBE0)
-#define MOLEMOLE_CONFIG_CONFIGTARGETMONSTERUSEALERTVALUEFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1653FD00)
+#define MOLEMOLE_CONFIG_CONFIGTARGETMONSTERUSEALERTVALUEFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x1AB1DF30)
+#define MOLEMOLE_CONFIG_CONFIGTARGETMONSTERUSEALERTVALUEFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB1E050)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigTargetMonsterUseAlertValueFilter_TypeDefinitionIndex = 79350;
+	inline static constexpr unsigned int ConfigTargetMonsterUseAlertValueFilter_TypeDefinitionIndex = 41809;
 
 	class ConfigTargetMonsterUseAlertValueFilter : public ::MoleMole::Config::ConfigEntityFilter
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int StatusEffectType_TypeDefinitionIndex = 40002;
+	inline static constexpr unsigned int StatusEffectType_TypeDefinitionIndex = 73738;
 
 	enum class StatusEffectType : ::System::Int32
 	{

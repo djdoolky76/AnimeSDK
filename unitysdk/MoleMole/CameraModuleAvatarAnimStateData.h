@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CAMERAMODULEAVATARANIMSTATEDATA_LERP_OFFSET UNITYSDK_OFFSET(0x18B7B920)
-#define MOLEMOLE_CAMERAMODULEAVATARANIMSTATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18B7B980)
+#define MOLEMOLE_CAMERAMODULEAVATARANIMSTATEDATA_LERP_OFFSET UNITYSDK_OFFSET(0x18C89880)
+#define MOLEMOLE_CAMERAMODULEAVATARANIMSTATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18C898E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraModuleAvatarAnimStateData_TypeDefinitionIndex = 84247;
+	inline static constexpr unsigned int CameraModuleAvatarAnimStateData_TypeDefinitionIndex = 40496;
 
 	class CameraModuleAvatarAnimStateData : public ::System::Object
 	{

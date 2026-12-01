@@ -17,12 +17,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIGUICOMMON_PERFORMANCE_TRYGETITEMRTROTATESPEED_OFFSET UNITYSDK_OFFSET(0x1A05E950)
-#define MOLEMOLE_CONFIGUICOMMON_PERFORMANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A05EA00)
+#define MOLEMOLE_CONFIGUICOMMON_PERFORMANCE_TRYGETITEMRTROTATESPEED_OFFSET UNITYSDK_OFFSET(0x19508B30)
+#define MOLEMOLE_CONFIGUICOMMON_PERFORMANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x19508BE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICommon_Performance_TypeDefinitionIndex = 40969;
+	inline static constexpr unsigned int ConfigUICommon_Performance_TypeDefinitionIndex = 43470;
 
 	class ConfigUICommon_Performance : public ::Foundation::MihoyoSerializedScriptableObject
 	{
@@ -107,22 +107,24 @@ namespace MoleMole
 		::Foundation::AssetPath LindverneSupportAttackBtnIconPath; // 0x2D0
 		::Foundation::AssetPath ForbiddenAreaSwordBtnIconPath; // 0x2E0
 		::Foundation::AssetPath GoldenBangbooCommonBtnIconPath; // 0x2F0
-		::System::Single HudDynamicOffsetYSpeed; // 0x300
-		::System::Single HudDynamicOffsetThresholdY; // 0x304
-		::System::Single HudDynamicOffsetXSpeed; // 0x308
-		::System::Single HudDynamicOffsetThresholdX; // 0x30C
-		::System::Single ShieldHudDynamicOffsetYSpeed; // 0x310
-		::System::Single ShieldHudDynamicOffsetThresholdY; // 0x314
-		::System::Single ShieldHudDynamicOffsetXSpeed; // 0x318
-		::System::Single ShieldHudDynamicOffsetThresholdX; // 0x31C
-		::System::Int32 MalePhoneDelay; // 0x320
-		::System::Int32 FemalePhoneDelay; // 0x324
-		::MoleMole::ConfigMobileSetting* ConfigMobileSetting; // 0x328
-		::MoleMole::ConfigWeakPanel* ConfigWeakPanel; // 0x330
-		::Foundation::AssetPath HitBackAttackCommonBtnIconPath; // 0x338
-		::System::String* HitBackAttackCommonBtnReadyMaterialPath; // 0x348
-		::System::String* HitBackAttackCommonBtnCoolDownMaterialPath; // 0x350
-		::MoleMole::ConfigSummerMainPageGyro* ConfigSummerMainPageGyro; // 0x358
+		::Foundation::AssetPath KafkaActBtnIconPath; // 0x300
+		::Foundation::AssetPath RobinActBtnIconPath; // 0x310
+		::System::Single HudDynamicOffsetYSpeed; // 0x320
+		::System::Single HudDynamicOffsetThresholdY; // 0x324
+		::System::Single HudDynamicOffsetXSpeed; // 0x328
+		::System::Single HudDynamicOffsetThresholdX; // 0x32C
+		::System::Single ShieldHudDynamicOffsetYSpeed; // 0x330
+		::System::Single ShieldHudDynamicOffsetThresholdY; // 0x334
+		::System::Single ShieldHudDynamicOffsetXSpeed; // 0x338
+		::System::Single ShieldHudDynamicOffsetThresholdX; // 0x33C
+		::System::Int32 MalePhoneDelay; // 0x340
+		::System::Int32 FemalePhoneDelay; // 0x344
+		::MoleMole::ConfigMobileSetting* ConfigMobileSetting; // 0x348
+		::MoleMole::ConfigWeakPanel* ConfigWeakPanel; // 0x350
+		::Foundation::AssetPath HitBackAttackCommonBtnIconPath; // 0x358
+		::System::String* HitBackAttackCommonBtnReadyMaterialPath; // 0x368
+		::System::String* HitBackAttackCommonBtnCoolDownMaterialPath; // 0x370
+		::MoleMole::ConfigSummerMainPageGyro* ConfigSummerMainPageGyro; // 0x378
 
 		::System::Void _ctor()
 		{

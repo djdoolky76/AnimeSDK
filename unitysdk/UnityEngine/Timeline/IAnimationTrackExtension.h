@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int IAnimationTrackExtension_TypeDefinitionIndex = 32470;
+	inline static constexpr unsigned int IAnimationTrackExtension_TypeDefinitionIndex = 33378;
 
 	class IAnimationTrackExtension
 	{

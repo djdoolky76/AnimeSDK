@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/AkTriggerBase.h"
 
-#define AKTRIGGERMOUSEEXIT_ONMOUSEEXIT_OFFSET UNITYSDK_OFFSET(0x1FF52B60)
-#define AKTRIGGERMOUSEEXIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF52B80)
+#define AKTRIGGERMOUSEEXIT_ONMOUSEEXIT_OFFSET UNITYSDK_OFFSET(0x216C6650)
+#define AKTRIGGERMOUSEEXIT__CTOR_OFFSET UNITYSDK_OFFSET(0x216C6670)
 
-inline static constexpr unsigned int AkTriggerMouseExit_TypeDefinitionIndex = 33375;
+inline static constexpr unsigned int AkTriggerMouseExit_TypeDefinitionIndex = 34283;
 
 class AkTriggerMouseExit : public ::AkTriggerBase
 {

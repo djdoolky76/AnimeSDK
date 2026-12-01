@@ -5,12 +5,12 @@
 namespace NodeGraph { class GraphNodeBase; }
 namespace System { class String; }
 
-#define NODEGRAPH_IGRAPHPORT_GET_PORTNAME_OFFSET UNITYSDK_OFFSET(0xF165AF0)
-#define NODEGRAPH_IGRAPHPORT__CTOR_OFFSET UNITYSDK_OFFSET(0xF165B00)
+#define NODEGRAPH_IGRAPHPORT_GET_PORTNAME_OFFSET UNITYSDK_OFFSET(0xE5AE7F0)
+#define NODEGRAPH_IGRAPHPORT__CTOR_OFFSET UNITYSDK_OFFSET(0xE5AE800)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int IGraphPort_TypeDefinitionIndex = 47691;
+	inline static constexpr unsigned int IGraphPort_TypeDefinitionIndex = 63190;
 
 	class IGraphPort : public ::System::Object
 	{

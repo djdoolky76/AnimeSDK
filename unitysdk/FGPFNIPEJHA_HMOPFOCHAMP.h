@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class CAJPOMFEFDH;
+class IHKIOGJMPHO;
+class MBEPEBFDHGC_HIBGLJIDNBK;
+namespace System { template <typename T> class Action_1; }
+
+#define FGPFNIPEJHA_HMOPFOCHAMP_EPPJIBPLILB_OFFSET UNITYSDK_OFFSET(0x16720BC0)
+#define FGPFNIPEJHA_HMOPFOCHAMP_HINDDMLBIJA_OFFSET UNITYSDK_OFFSET(0x16720C30)
+#define FGPFNIPEJHA_HMOPFOCHAMP_MCLALCAAKOM_OFFSET UNITYSDK_OFFSET(0x16720E30)
+#define FGPFNIPEJHA_HMOPFOCHAMP__CTOR_OFFSET UNITYSDK_OFFSET(0x16720BB0)
+
+inline static constexpr unsigned int FGPFNIPEJHA_HMOPFOCHAMP_TypeDefinitionIndex = 47551;
+
+class FGPFNIPEJHA_HMOPFOCHAMP : public ::System::Object
+{
+public:
+	::MBEPEBFDHGC_HIBGLJIDNBK* CCGLIINOLOE; // 0x10
+	::System::Action_1<::IHKIOGJMPHO*>* KFLLFEIOKEK; // 0x18
+	::System::Int32 KFHLIBANNON; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FGPFNIPEJHA_HMOPFOCHAMP__CTOR_OFFSET))(this);
+	}
+
+	::System::Void EPPJIBPLILB(::CAJPOMFEFDH* KGJJFADDCOI)
+	{
+		return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + FGPFNIPEJHA_HMOPFOCHAMP_EPPJIBPLILB_OFFSET))(this, KGJJFADDCOI);
+	}
+
+	::System::Void HINDDMLBIJA()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FGPFNIPEJHA_HMOPFOCHAMP_HINDDMLBIJA_OFFSET))(this);
+	}
+
+	::System::Void MCLALCAAKOM(::CAJPOMFEFDH* KGJJFADDCOI)
+	{
+		return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + FGPFNIPEJHA_HMOPFOCHAMP_MCLALCAAKOM_OFFSET))(this, KGJJFADDCOI);
+	}
+};

@@ -1,32 +1,32 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/EFIFKJHLKCF.h"
-#include "unitysdk/HMENNFHKEOE_GLDNHBHMBDL.h"
-#include "unitysdk/IBAHIJOBGBG.h"
+#include "unitysdk/AOHDBLJGOLB.h"
+#include "unitysdk/BHLJMKKJDOG.h"
+#include "unitysdk/FHHEHPCKIAI_IOBPFFJGNNA.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/NodeGraph/VariantUnion.h"
 #include "unitysdk/Share/ENotificationBadgeType.h"
 
-class FBHPDPBIGPK;
+class ANBNOOBJMOD;
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIFRIENDCARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x166B0160)
+#define MOLEMOLE_UIFRIENDCARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1854C830)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendCardContext_TypeDefinitionIndex = 83591;
+	inline static constexpr unsigned int UIFriendCardContext_TypeDefinitionIndex = 54843;
 
 	class UIFriendCardContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action_1<::FBHPDPBIGPK*>* onClickSendMessage; // 0x28
-		::FBHPDPBIGPK* info; // 0x30
-		::NodeGraph::VariantUnion subKey; // 0x38
-		::HMENNFHKEOE_GLDNHBHMBDL FromModule; // 0x50
-		::EFIFKJHLKCF IdentityType; // 0x54
-		::System::Int32 ModuleID; // 0x58
+		::NodeGraph::VariantUnion subKey; // 0x28
+		::System::Action_1<::ANBNOOBJMOD*>* onClickSendMessage; // 0x40
+		::ANBNOOBJMOD* info; // 0x48
+		::BHLJMKKJDOG IdentityType; // 0x50
+		::System::Int32 ModuleID; // 0x54
+		::FHHEHPCKIAI_IOBPFFJGNNA FromModule; // 0x58
 		::Share::ENotificationBadgeType notificationBadgeType; // 0x5C
-		::IBAHIJOBGBG DisplayTag; // 0x60
+		::AOHDBLJGOLB DisplayTag; // 0x60
 
 		::System::Void _ctor()
 		{

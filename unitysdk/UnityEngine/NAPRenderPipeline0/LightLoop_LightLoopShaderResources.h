@@ -6,7 +6,7 @@ namespace UnityEngine { class ComputeShader; }
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int LightLoop_LightLoopShaderResources_TypeDefinitionIndex = 6012;
+	inline static constexpr unsigned int LightLoop_LightLoopShaderResources_TypeDefinitionIndex = 6015;
 
 	struct alignas(8) LightLoop_LightLoopShaderResources
 	{

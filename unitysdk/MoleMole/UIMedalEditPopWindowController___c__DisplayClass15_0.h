@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class JFDMHLOBDGB;
+class HAFGHOEECMM;
 namespace MoleMole { class UIMedalIconRowWidgetController_Context; }
 
-#define MOLEMOLE_UIMEDALEDITPOPWINDOWCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x183F7420)
-#define MOLEMOLE_UIMEDALEDITPOPWINDOWCONTROLLER___C__DISPLAYCLASS15_0__REFRESHMEDALVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x183F7430)
+#define MOLEMOLE_UIMEDALEDITPOPWINDOWCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4BAE70)
+#define MOLEMOLE_UIMEDALEDITPOPWINDOWCONTROLLER___C__DISPLAYCLASS15_0__REFRESHMEDALVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1B4BAE80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMedalEditPopWindowController___c__DisplayClass15_0_TypeDefinitionIndex = 48429;
+	inline static constexpr unsigned int UIMedalEditPopWindowController___c__DisplayClass15_0_TypeDefinitionIndex = 67751;
 
 	class UIMedalEditPopWindowController___c__DisplayClass15_0 : public ::System::Object
 	{
 	public:
-		::JFDMHLOBDGB* currentDisplayData; // 0x10
+		::HAFGHOEECMM* currentDisplayData; // 0x10
 
 		::System::Void _ctor()
 		{

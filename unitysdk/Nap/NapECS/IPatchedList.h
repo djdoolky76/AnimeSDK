@@ -3,7 +3,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int IPatchedList_TypeDefinitionIndex = 35923;
+	inline static constexpr unsigned int IPatchedList_TypeDefinitionIndex = 36876;
 
 	class IPatchedList
 	{

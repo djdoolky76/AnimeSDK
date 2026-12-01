@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DEST_MATH_CONVEXHULL1_CREATE_OFFSET UNITYSDK_OFFSET(0x20067B20)
-#define DEST_MATH_CONVEXHULL1__CTOR_OFFSET UNITYSDK_OFFSET(0x20067EC0)
+#define DEST_MATH_CONVEXHULL1_CREATE_OFFSET UNITYSDK_OFFSET(0x217E4980)
+#define DEST_MATH_CONVEXHULL1__CTOR_OFFSET UNITYSDK_OFFSET(0x217E4D20)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int ConvexHull1_TypeDefinitionIndex = 34899;
+	inline static constexpr unsigned int ConvexHull1_TypeDefinitionIndex = 35807;
 
 	class ConvexHull1 : public ::System::Object
 	{

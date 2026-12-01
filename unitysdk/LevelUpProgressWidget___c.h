@@ -4,22 +4,22 @@
 
 namespace DG::Tweening { class TweenCallback; }
 
-#define LEVELUPPROGRESSWIDGET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x16C6E5F0)
-#define LEVELUPPROGRESSWIDGET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x16C6E630)
-#define LEVELUPPROGRESSWIDGET___C__PROGRESSBARANIM_B__13_1_OFFSET UNITYSDK_OFFSET(0x16C6E640)
+#define LEVELUPPROGRESSWIDGET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1AFE28A0)
+#define LEVELUPPROGRESSWIDGET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1AFE28E0)
+#define LEVELUPPROGRESSWIDGET___C__PROGRESSBARANIM_B__13_1_OFFSET UNITYSDK_OFFSET(0x1AFE28F0)
 
-inline static constexpr unsigned int LevelUpProgressWidget___c_TypeDefinitionIndex = 62399;
+inline static constexpr unsigned int LevelUpProgressWidget___c_TypeDefinitionIndex = 93671;
 
 class LevelUpProgressWidget___c : public ::System::Object
 {
 public:
-	static ::DG::Tweening::TweenCallback** StaticGet___9__13_1()
-	{
-		return (::DG::Tweening::TweenCallback**)Il2CppClass::FromTypeDefinitionIndex(LevelUpProgressWidget___c_TypeDefinitionIndex)->GetStaticField(0x3BBF0);
-	}
 	static ::System::Object** StaticGet___9()
 	{
-		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(LevelUpProgressWidget___c_TypeDefinitionIndex)->GetStaticField(0x3BBF8);
+		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(LevelUpProgressWidget___c_TypeDefinitionIndex)->GetStaticField(0x3ECE0);
+	}
+	static ::DG::Tweening::TweenCallback** StaticGet___9__13_1()
+	{
+		return (::DG::Tweening::TweenCallback**)Il2CppClass::FromTypeDefinitionIndex(LevelUpProgressWidget___c_TypeDefinitionIndex)->GetStaticField(0x3ECE8);
 	}
 
 	static ::System::Void _cctor()

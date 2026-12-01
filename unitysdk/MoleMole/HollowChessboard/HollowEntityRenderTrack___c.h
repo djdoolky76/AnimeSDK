@@ -5,34 +5,34 @@
 namespace System { class Type; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITYRENDERTRACK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x10D23DD0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITYRENDERTRACK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x10D23E10)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITYRENDERTRACK___C__GETFILTEREDSECTIONTYPELIST_B__10_0_OFFSET UNITYSDK_OFFSET(0x10D23E20)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITYRENDERTRACK___C__GETFILTEREDSECTIONTYPELIST_B__10_1_OFFSET UNITYSDK_OFFSET(0x10D23E50)
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITYRENDERTRACK___C__GETFILTEREDSECTIONTYPELIST_B__10_2_OFFSET UNITYSDK_OFFSET(0x10D23E80)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITYRENDERTRACK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x12A9DFF0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITYRENDERTRACK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x12A9E030)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITYRENDERTRACK___C__GETFILTEREDSECTIONTYPELIST_B__10_0_OFFSET UNITYSDK_OFFSET(0x12A9E040)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITYRENDERTRACK___C__GETFILTEREDSECTIONTYPELIST_B__10_1_OFFSET UNITYSDK_OFFSET(0x12A9E070)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWENTITYRENDERTRACK___C__GETFILTEREDSECTIONTYPELIST_B__10_2_OFFSET UNITYSDK_OFFSET(0x12A9E0A0)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int HollowEntityRenderTrack___c_TypeDefinitionIndex = 50886;
+	inline static constexpr unsigned int HollowEntityRenderTrack___c_TypeDefinitionIndex = 80008;
 
 	class HollowEntityRenderTrack___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::System::Type*, ::System::Boolean>** StaticGet___9__10_0()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HollowEntityRenderTrack___c_TypeDefinitionIndex)->GetStaticField(0x38930);
+			return (::System::Func_2<::System::Type*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(HollowEntityRenderTrack___c_TypeDefinitionIndex)->GetStaticField(0x3BB00);
 		}
 		static ::System::Func_2<::System::Type*, ::System::Boolean>** StaticGet___9__10_2()
 		{
-			return (::System::Func_2<::System::Type*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(HollowEntityRenderTrack___c_TypeDefinitionIndex)->GetStaticField(0x38938);
-		}
-		static ::System::Func_2<::System::Type*, ::System::Boolean>** StaticGet___9__10_0()
-		{
-			return (::System::Func_2<::System::Type*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(HollowEntityRenderTrack___c_TypeDefinitionIndex)->GetStaticField(0x38940);
+			return (::System::Func_2<::System::Type*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(HollowEntityRenderTrack___c_TypeDefinitionIndex)->GetStaticField(0x3BB08);
 		}
 		static ::System::Func_2<::System::Type*, ::System::Boolean>** StaticGet___9__10_1()
 		{
-			return (::System::Func_2<::System::Type*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(HollowEntityRenderTrack___c_TypeDefinitionIndex)->GetStaticField(0x38948);
+			return (::System::Func_2<::System::Type*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(HollowEntityRenderTrack___c_TypeDefinitionIndex)->GetStaticField(0x3BB10);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HollowEntityRenderTrack___c_TypeDefinitionIndex)->GetStaticField(0x3BB18);
 		}
 
 		static ::System::Void _cctor()

@@ -11,7 +11,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask__RunOnThreadPool_d__68_1_TypeDefinitionIndex = 31333;
+	inline static constexpr unsigned int UniTask__RunOnThreadPool_d__68_1_TypeDefinitionIndex = 32242;
 
 	template <typename T>
 	struct alignas(8) UniTask__RunOnThreadPool_d__68_1

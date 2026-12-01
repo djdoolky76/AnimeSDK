@@ -8,11 +8,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ABILITY_NPCNAVMESHPROCESSOR_APPLYQUERYJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6519B0)
+#define NPCCROWD_ABILITY_NPCNAVMESHPROCESSOR_APPLYQUERYJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x78B420)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCNavmeshProcessor_ApplyQueryJob_TypeDefinitionIndex = 74540;
+	inline static constexpr unsigned int NPCNavmeshProcessor_ApplyQueryJob_TypeDefinitionIndex = 90175;
 
 	struct alignas(8) NPCNavmeshProcessor_ApplyQueryJob
 	{

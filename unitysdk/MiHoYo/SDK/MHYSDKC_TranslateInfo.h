@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_TranslateInfo_TypeDefinitionIndex = 35283;
+	inline static constexpr unsigned int MHYSDKC_TranslateInfo_TypeDefinitionIndex = 36191;
 
 	class MHYSDKC_TranslateInfo : public ::System::Object
 	{
@@ -31,5 +31,14 @@ namespace MiHoYo::SDK
 		// static const ::System::String* DETECTED_SOURCE_LANGUAGE; // 0x0
 		// static const ::System::String* STATUS; // 0x0
 		// static const ::System::String* ORIGINAL; // 0x0
+		// static const ::System::String* FROM_CACHE; // 0x0
+		// static const ::System::String* SHIELD_TYPE; // 0x0
+		// static const ::System::String* IS_SAME_LANGUAGE; // 0x0
+		// static const ::System::String* TEXTS; // 0x0
+		// static const ::System::String* TEXT; // 0x0
+		// static const ::System::String* ENABLE_CLIENT_CACHE; // 0x0
+		// static const ::System::String* ENABLE_SERVER_CACHE; // 0x0
+		// static const ::System::String* CACHE_DIR; // 0x0
+		// static const ::System::String* CACHE_CAP_LINES; // 0x0
 	};
 }

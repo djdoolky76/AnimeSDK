@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int ExposedParameter_1_TypeDefinitionIndex = 30585;
+	inline static constexpr unsigned int ExposedParameter_1_TypeDefinitionIndex = 31273;
 
 	template <typename T>
 	class ExposedParameter_1 : public ::NodeCanvas::Framework::ExposedParameter

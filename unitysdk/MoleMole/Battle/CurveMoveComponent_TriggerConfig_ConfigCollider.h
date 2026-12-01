@@ -5,12 +5,12 @@
 namespace MoleMole::Battle { class ColliderEventDispatcher; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_BATTLE_CURVEMOVECOMPONENT_TRIGGERCONFIG_CONFIGCOLLIDER_NOKHDIBCBPN_OFFSET UNITYSDK_OFFSET(0x11A37100)
-#define MOLEMOLE_BATTLE_CURVEMOVECOMPONENT_TRIGGERCONFIG_CONFIGCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x11A370F0)
+#define MOLEMOLE_BATTLE_CURVEMOVECOMPONENT_TRIGGERCONFIG_CONFIGCOLLIDER_AIEKIINBJFF_OFFSET UNITYSDK_OFFSET(0x12335900)
+#define MOLEMOLE_BATTLE_CURVEMOVECOMPONENT_TRIGGERCONFIG_CONFIGCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x123358F0)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int CurveMoveComponent_TriggerConfig_ConfigCollider_TypeDefinitionIndex = 65613;
+	inline static constexpr unsigned int CurveMoveComponent_TriggerConfig_ConfigCollider_TypeDefinitionIndex = 95443;
 
 	class CurveMoveComponent_TriggerConfig_ConfigCollider : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole::Battle
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_CURVEMOVECOMPONENT_TRIGGERCONFIG_CONFIGCOLLIDER__CTOR_OFFSET))(this);
 		}
 
-		::System::Void NOKHDIBCBPN(::System::Action_1<::MoleMole::Battle::ColliderEventDispatcher*>* EJGDHCIBCJH)
+		::System::Void AIEKIINBJFF(::System::Action_1<::MoleMole::Battle::ColliderEventDispatcher*>* FBOBPCBMJCP)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Action_1<::MoleMole::Battle::ColliderEventDispatcher*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_CURVEMOVECOMPONENT_TRIGGERCONFIG_CONFIGCOLLIDER_NOKHDIBCBPN_OFFSET))(this, EJGDHCIBCJH);
+			return ((::System::Void(*)(::PVOID, ::System::Action_1<::MoleMole::Battle::ColliderEventDispatcher*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_CURVEMOVECOMPONENT_TRIGGERCONFIG_CONFIGCOLLIDER_AIEKIINBJFF_OFFSET))(this, FBOBPCBMJCP);
 		}
 	};
 }

@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Texture2D; }
 
-#define CODE_LOGIC_UI_UGUIEXTENSIONS_GALGAMEMATERIALMODIFIER_GALGAMELUTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x19D4BDA0)
+#define CODE_LOGIC_UI_UGUIEXTENSIONS_GALGAMEMATERIALMODIFIER_GALGAMELUTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x142DFD70)
 
 namespace Code::Logic::UI::UGUIExtensions::GalGameMaterialModifier
 {
-	inline static constexpr unsigned int GalGameLutParams_TypeDefinitionIndex = 77980;
+	inline static constexpr unsigned int GalGameLutParams_TypeDefinitionIndex = 87229;
 
 	class GalGameLutParams : public ::System::Object
 	{

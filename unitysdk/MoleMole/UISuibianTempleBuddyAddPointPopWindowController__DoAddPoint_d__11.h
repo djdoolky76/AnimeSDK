@@ -7,12 +7,12 @@ namespace MoleMole { class UISuibianTempleBuddyAddPointPopWindowController; }
 namespace System { class Object; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define MOLEMOLE_UISUIBIANTEMPLEBUDDYADDPOINTPOPWINDOWCONTROLLER__DOADDPOINT_D__11_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x7EE700)
-#define MOLEMOLE_UISUIBIANTEMPLEBUDDYADDPOINTPOPWINDOWCONTROLLER__DOADDPOINT_D__11_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define MOLEMOLE_UISUIBIANTEMPLEBUDDYADDPOINTPOPWINDOWCONTROLLER__DOADDPOINT_D__11_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x8628C0)
+#define MOLEMOLE_UISUIBIANTEMPLEBUDDYADDPOINTPOPWINDOWCONTROLLER__DOADDPOINT_D__11_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleBuddyAddPointPopWindowController__DoAddPoint_d__11_TypeDefinitionIndex = 51709;
+	inline static constexpr unsigned int UISuibianTempleBuddyAddPointPopWindowController__DoAddPoint_d__11_TypeDefinitionIndex = 58115;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11>
 	struct alignas(8) UISuibianTempleBuddyAddPointPopWindowController__DoAddPoint_d__11

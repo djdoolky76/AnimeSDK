@@ -7,11 +7,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define UNITYENGINE_INPUTSYSTEM_HID_HIDPARSER_HIDREPORTDATA_FINDORADDREPORT_OFFSET UNITYSDK_OFFSET(0x1D3C8970)
+#define UNITYENGINE_INPUTSYSTEM_HID_HIDPARSER_HIDREPORTDATA_FINDORADDREPORT_OFFSET UNITYSDK_OFFSET(0x1EA728E0)
 
 namespace UnityEngine::InputSystem::HID
 {
-	inline static constexpr unsigned int HIDParser_HIDReportData_TypeDefinitionIndex = 31871;
+	inline static constexpr unsigned int HIDParser_HIDReportData_TypeDefinitionIndex = 32779;
 
 	struct alignas(4) HIDParser_HIDReportData
 	{

@@ -5,7 +5,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystem_PlaybackState_Initial_TypeDefinitionIndex = 7727;
+	inline static constexpr unsigned int ParticleSystem_PlaybackState_Initial_TypeDefinitionIndex = 7734;
 
 	struct alignas(4) ParticleSystem_PlaybackState_Initial
 	{

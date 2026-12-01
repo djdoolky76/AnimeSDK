@@ -5,16 +5,16 @@
 #include "unitysdk/MoleMole/HollowChessboard/HollowConstant_AimHudProperty.h"
 #include "unitysdk/MoleMole/HollowChessboard/RenderDataHandle.h"
 
-class PINBHKFHPAL;
+class BEIKOIGLGJF;
 
-#define MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION_FORCESTOP_OFFSET UNITYSDK_OFFSET(0x174E93F0)
-#define MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION_RUN_OFFSET UNITYSDK_OFFSET(0x174E8DA0)
-#define MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION_STOP_OFFSET UNITYSDK_OFFSET(0x174E9440)
-#define MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x174E9490)
+#define MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION_FORCESTOP_OFFSET UNITYSDK_OFFSET(0x1BE81E60)
+#define MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION_RUN_OFFSET UNITYSDK_OFFSET(0x1BE81810)
+#define MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION_STOP_OFFSET UNITYSDK_OFFSET(0x1BE81EB0)
+#define MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE81F00)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int TvHudAction_TypeDefinitionIndex = 61240;
+	inline static constexpr unsigned int TvHudAction_TypeDefinitionIndex = 90491;
 
 	class TvHudAction : public ::MoleMole::ChessStateMachine::StateMachineAction
 	{
@@ -28,9 +28,9 @@ namespace MoleMole::ChessStateMachine
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION__CTOR_OFFSET))(this);
 		}
 
-		::System::Void Run(::PINBHKFHPAL* context)
+		::System::Void Run(::BEIKOIGLGJF* context)
 		{
-			return ((::System::Void(*)(::PVOID, ::PINBHKFHPAL*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION_RUN_OFFSET))(this, context);
+			return ((::System::Void(*)(::PVOID, ::BEIKOIGLGJF*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_TVHUDACTION_RUN_OFFSET))(this, context);
 		}
 
 		::System::Void ForceStop()

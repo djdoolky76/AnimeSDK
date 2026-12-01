@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2, typename T3, typename T4,
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsEntityGetter_9_TypeDefinitionIndex = 36040;
+	inline static constexpr unsigned int EcsEntityGetter_9_TypeDefinitionIndex = 36958;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9>
 	struct alignas(8) EcsEntityGetter_9

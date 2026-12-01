@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ICCBEDBKLOI.h"
+#include "unitysdk/KKPOLDDONDC.h"
 #include "unitysdk/MoleMole/Battle/EntityBodySize.h"
 #include "unitysdk/MoleMole/Config/AnimMoveState.h"
 #include "unitysdk/MoleMole/Config/ShoesType.h"
@@ -27,11 +27,11 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CHARACTERSCRIPTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x131C29F0)
+#define MOLEMOLE_CHARACTERSCRIPTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1450B110)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CharacterScriptConfig_TypeDefinitionIndex = 51773;
+	inline static constexpr unsigned int CharacterScriptConfig_TypeDefinitionIndex = 77723;
 
 	class CharacterScriptConfig : public ::MoleMole::SkillCharacterScriptConfig
 	{
@@ -91,7 +91,7 @@ namespace MoleMole
 		::System::Byte _padding4[0x1];
 		::System::Collections::Generic::List_1<::MoleMole::TwoValue_1<::MoleMole::TwoDiffValue_2<::System::String*, ::System::Single>*>*>* CustomProperties; // 0x348
 		::MoleMole::Config::ShoesType CharacterShoes; // 0x350
-		::ICCBEDBKLOI DefendType; // 0x354
+		::KKPOLDDONDC DefendType; // 0x354
 		::System::Collections::Generic::List_1<::MoleMole::TwoDiffValue_2<::MoleMole::Config::ConfigAudioFetchAnimatorParam*, ::MoleMole::Config::AudioRTPCConvert*>*>* audioFetchAnimatorParams; // 0x358
 		::System::String* TeamShieldHudAttachPoint; // 0x360
 		::System::Single TeamShieldHudOffsetX; // 0x368

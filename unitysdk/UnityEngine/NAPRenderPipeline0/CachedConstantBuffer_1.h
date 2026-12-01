@@ -4,7 +4,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int CachedConstantBuffer_1_TypeDefinitionIndex = 6006;
+	inline static constexpr unsigned int CachedConstantBuffer_1_TypeDefinitionIndex = 6009;
 
 	template <typename T>
 	class CachedConstantBuffer_1 : public ::UnityEngine::NAPRenderPipeline0::BaseCachedConstantBuffer

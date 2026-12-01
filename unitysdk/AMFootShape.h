@@ -6,24 +6,24 @@
 
 class AMLegIKExt;
 
-#define AMFOOTSHAPE_CALCFOOTPOINTS_OFFSET UNITYSDK_OFFSET(0x143B7360)
-#define AMFOOTSHAPE_HITGROUND_OFFSET UNITYSDK_OFFSET(0x143B7DC0)
-#define AMFOOTSHAPE__CTOR_OFFSET UNITYSDK_OFFSET(0x143B7350)
+#define AMFOOTSHAPE_CALCFOOTPOINTS_OFFSET UNITYSDK_OFFSET(0x157980F0)
+#define AMFOOTSHAPE_HITGROUND_OFFSET UNITYSDK_OFFSET(0x15798B50)
+#define AMFOOTSHAPE__CTOR_OFFSET UNITYSDK_OFFSET(0x157980E0)
 
-inline static constexpr unsigned int AMFootShape_TypeDefinitionIndex = 71473;
+inline static constexpr unsigned int AMFootShape_TypeDefinitionIndex = 88571;
 
 class AMFootShape : public ::System::Object
 {
 public:
 	::AMLegIKExt* amLegIk; // 0x10
-	::UnityEngine::Vector3 leftSidePos; // 0x18
-	::System::Boolean hasToe; // 0x24
+	::UnityEngine::Vector3 footPos; // 0x18
+	::UnityEngine::Vector3 rightSidePos; // 0x24
+	::UnityEngine::Vector3 leftSidePos; // 0x30
+	::UnityEngine::Vector3 frontVector; // 0x3C
+	::UnityEngine::Vector3 rightVector; // 0x48
+	::System::Boolean hasToe; // 0x54
 	::System::Byte _padding0[0x3];
-	::UnityEngine::Vector3 footPos; // 0x28
-	::UnityEngine::Vector3 frontVector; // 0x34
-	::UnityEngine::Vector3 toePos; // 0x40
-	::UnityEngine::Vector3 rightSidePos; // 0x4C
-	::UnityEngine::Vector3 rightVector; // 0x58
+	::UnityEngine::Vector3 toePos; // 0x58
 	::UnityEngine::Vector3 heelPos; // 0x64
 
 	::System::Void _ctor()

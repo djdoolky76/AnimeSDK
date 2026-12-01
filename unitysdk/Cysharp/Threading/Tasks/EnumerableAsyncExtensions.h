@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int EnumerableAsyncExtensions_TypeDefinitionIndex = 31239;
+	inline static constexpr unsigned int EnumerableAsyncExtensions_TypeDefinitionIndex = 32148;
 
 	class EnumerableAsyncExtensions : public ::System::Object
 	{

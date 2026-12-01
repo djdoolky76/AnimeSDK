@@ -6,7 +6,7 @@ namespace UnityEngine::Timeline { class TimelineFrame; }
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TimelineFrame___c__DisplayClass43_0_TypeDefinitionIndex = 32383;
+	inline static constexpr unsigned int TimelineFrame___c__DisplayClass43_0_TypeDefinitionIndex = 33291;
 
 	struct alignas(8) TimelineFrame___c__DisplayClass43_0
 	{

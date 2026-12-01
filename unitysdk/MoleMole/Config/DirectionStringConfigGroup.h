@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_DIRECTIONSTRINGCONFIGGROUP_GETCONFIGBYDIRECTION_OFFSET UNITYSDK_OFFSET(0x7EBC60)
+#define MOLEMOLE_CONFIG_DIRECTIONSTRINGCONFIGGROUP_GETCONFIGBYDIRECTION_OFFSET UNITYSDK_OFFSET(0x88BB50)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int DirectionStringConfigGroup_TypeDefinitionIndex = 75050;
+	inline static constexpr unsigned int DirectionStringConfigGroup_TypeDefinitionIndex = 79727;
 
 	struct alignas(8) DirectionStringConfigGroup
 	{

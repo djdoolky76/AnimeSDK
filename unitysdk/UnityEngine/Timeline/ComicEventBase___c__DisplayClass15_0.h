@@ -5,12 +5,12 @@
 namespace Sirenix::OdinInspector { template <typename T> class ValueDropdownList_1; }
 namespace UnityEngine::Timeline { class ImgSplitScreenGroupPlayableAsset_TagItem; }
 
-#define UNITYENGINE_TIMELINE_COMICEVENTBASE___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F43DC80)
-#define UNITYENGINE_TIMELINE_COMICEVENTBASE___C__DISPLAYCLASS15_0__ONTAGDROPDOWN_B__0_OFFSET UNITYSDK_OFFSET(0x1F43DC90)
+#define UNITYENGINE_TIMELINE_COMICEVENTBASE___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20B0B220)
+#define UNITYENGINE_TIMELINE_COMICEVENTBASE___C__DISPLAYCLASS15_0__ONTAGDROPDOWN_B__0_OFFSET UNITYSDK_OFFSET(0x20B0B230)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ComicEventBase___c__DisplayClass15_0_TypeDefinitionIndex = 32410;
+	inline static constexpr unsigned int ComicEventBase___c__DisplayClass15_0_TypeDefinitionIndex = 33318;
 
 	class ComicEventBase___c__DisplayClass15_0 : public ::System::Object
 	{

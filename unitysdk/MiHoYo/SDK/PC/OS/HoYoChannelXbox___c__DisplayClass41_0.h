@@ -6,12 +6,12 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelCheckoutResult; }
 namespace MiHoYo::SDK::PC::OS { class HoYoChannelXbox; }
 namespace MiHoYo::SDK::PC::OS { class XboxPayInfo; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELXBOX___C__DISPLAYCLASS41_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E065080)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELXBOX___C__DISPLAYCLASS41_0__OPENXBOXCHECKOUT_B__0_OFFSET UNITYSDK_OFFSET(0x1E065090)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELXBOX___C__DISPLAYCLASS41_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2FBB00)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELXBOX___C__DISPLAYCLASS41_0__OPENXBOXCHECKOUT_B__0_OFFSET UNITYSDK_OFFSET(0x1F2FBB10)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelXbox___c__DisplayClass41_0_TypeDefinitionIndex = 19948;
+	inline static constexpr unsigned int HoYoChannelXbox___c__DisplayClass41_0_TypeDefinitionIndex = 20514;
 
 	class HoYoChannelXbox___c__DisplayClass41_0 : public ::System::Object
 	{

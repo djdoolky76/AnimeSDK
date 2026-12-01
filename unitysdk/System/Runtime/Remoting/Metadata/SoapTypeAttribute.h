@@ -5,10 +5,10 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define SYSTEM_RUNTIME_REMOTING_METADATA_SOAPTYPEATTRIBUTE_GET_USEATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1E6D2010)
-#define SYSTEM_RUNTIME_REMOTING_METADATA_SOAPTYPEATTRIBUTE_GET_XMLNAMESPACE_OFFSET UNITYSDK_OFFSET(0x1E6D2020)
-#define SYSTEM_RUNTIME_REMOTING_METADATA_SOAPTYPEATTRIBUTE_SETREFLECTIONOBJECT_OFFSET UNITYSDK_OFFSET(0x1E6D2030)
-#define SYSTEM_RUNTIME_REMOTING_METADATA_SOAPTYPEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6D2000)
+#define SYSTEM_RUNTIME_REMOTING_METADATA_SOAPTYPEATTRIBUTE_GET_USEATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1FE1C6D0)
+#define SYSTEM_RUNTIME_REMOTING_METADATA_SOAPTYPEATTRIBUTE_GET_XMLNAMESPACE_OFFSET UNITYSDK_OFFSET(0x1FE1C6E0)
+#define SYSTEM_RUNTIME_REMOTING_METADATA_SOAPTYPEATTRIBUTE_SETREFLECTIONOBJECT_OFFSET UNITYSDK_OFFSET(0x1FE1C6F0)
+#define SYSTEM_RUNTIME_REMOTING_METADATA_SOAPTYPEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE1C6C0)
 
 namespace System::Runtime::Remoting::Metadata
 {
@@ -17,13 +17,13 @@ namespace System::Runtime::Remoting::Metadata
 	class SoapTypeAttribute : public ::System::Runtime::Remoting::Metadata::SoapAttribute
 	{
 	public:
-		::System::String* _xmlNamespace; // 0x28
-		::System::String* _xmlTypeNamespace; // 0x30
+		::System::String* _xmlTypeNamespace; // 0x28
+		::System::String* _xmlTypeName; // 0x30
 		::System::String* _xmlElementName; // 0x38
-		::System::String* _xmlTypeName; // 0x40
-		::System::Boolean _useAttribute; // 0x48
-		::System::Boolean _isType; // 0x49
-		::System::Boolean _isElement; // 0x4A
+		::System::String* _xmlNamespace; // 0x40
+		::System::Boolean _isType; // 0x48
+		::System::Boolean _isElement; // 0x49
+		::System::Boolean _useAttribute; // 0x4A
 
 		::System::Void _ctor()
 		{

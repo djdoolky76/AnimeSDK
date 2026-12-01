@@ -5,7 +5,7 @@
 
 namespace MoleMole::Vehicle
 {
-	inline static constexpr unsigned int VehiclePhysicalConfig_TypeDefinitionIndex = 62696;
+	inline static constexpr unsigned int VehiclePhysicalConfig_TypeDefinitionIndex = 75111;
 
 	struct alignas(4) VehiclePhysicalConfig
 	{

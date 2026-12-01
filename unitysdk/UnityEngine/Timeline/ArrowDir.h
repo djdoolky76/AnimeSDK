@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ArrowDir_TypeDefinitionIndex = 32440;
+	inline static constexpr unsigned int ArrowDir_TypeDefinitionIndex = 33348;
 
 	enum class ArrowDir : ::System::Byte
 	{

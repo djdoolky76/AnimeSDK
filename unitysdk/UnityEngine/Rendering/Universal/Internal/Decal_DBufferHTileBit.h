@@ -3,12 +3,12 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int Decal_DBufferHTileBit_TypeDefinitionIndex = 26421;
+	inline static constexpr unsigned int Decal_DBufferHTileBit_TypeDefinitionIndex = 27407;
 
 	enum class Decal_DBufferHTileBit : ::System::Int32
 	{
-		Normal = 2,
-		Diffuse = 1,
 		Mask = 4,
+		Diffuse = 1,
+		Normal = 2,
 	};
 }

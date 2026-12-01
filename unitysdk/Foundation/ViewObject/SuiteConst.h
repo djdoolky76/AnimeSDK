@@ -4,7 +4,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int SuiteConst_TypeDefinitionIndex = 92776;
+	inline static constexpr unsigned int SuiteConst_TypeDefinitionIndex = 76245;
 
 	class SuiteConst : public ::System::Object
 	{

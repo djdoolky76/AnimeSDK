@@ -7,11 +7,11 @@ namespace MiHoYo::SDK::PC::OS { class ProductData; }
 namespace MiHoYo::SDK::PC::OS { class PurchaseData; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_GOOGLEPLAYBILLINGPAYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC6B7F0)
+#define MIHOYO_SDK_PC_OS_GOOGLEPLAYBILLINGPAYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2AA6A0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int GooglePlayBillingPayInfo_TypeDefinitionIndex = 19823;
+	inline static constexpr unsigned int GooglePlayBillingPayInfo_TypeDefinitionIndex = 20588;
 
 	class GooglePlayBillingPayInfo : public ::System::Object
 	{

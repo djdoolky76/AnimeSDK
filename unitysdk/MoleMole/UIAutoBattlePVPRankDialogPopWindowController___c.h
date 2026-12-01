@@ -5,44 +5,44 @@
 
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A0EC7B0)
-#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0EC7F0)
-#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__REFRESHLIST_B__10_0_OFFSET UNITYSDK_OFFSET(0x1A0EC800)
-#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__REFRESHLIST_B__10_1_OFFSET UNITYSDK_OFFSET(0x1A0EC810)
-#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__REFRESHLIST_B__10_2_OFFSET UNITYSDK_OFFSET(0x1A0EC820)
-#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__REFRESHLIST_B__10_3_OFFSET UNITYSDK_OFFSET(0x1A0EC830)
-#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__REFRESHLIST_B__10_4_OFFSET UNITYSDK_OFFSET(0x1A0EC840)
+#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19C647A0)
+#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19C647E0)
+#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__REFRESHLIST_B__10_0_OFFSET UNITYSDK_OFFSET(0x19C647F0)
+#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__REFRESHLIST_B__10_1_OFFSET UNITYSDK_OFFSET(0x19C64800)
+#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__REFRESHLIST_B__10_2_OFFSET UNITYSDK_OFFSET(0x19C64810)
+#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__REFRESHLIST_B__10_3_OFFSET UNITYSDK_OFFSET(0x19C64820)
+#define MOLEMOLE_UIAUTOBATTLEPVPRANKDIALOGPOPWINDOWCONTROLLER___C__REFRESHLIST_B__10_4_OFFSET UNITYSDK_OFFSET(0x19C64830)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex = 39574;
+	inline static constexpr unsigned int UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex = 75923;
 
 	class UIAutoBattlePVPRankDialogPopWindowController___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__10_0()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4C290);
-		}
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__10_2()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4C298);
-		}
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__10_3()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4C2A0);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4BCB0);
 		}
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__10_1()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4C2A8);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4BCB8);
 		}
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__10_2()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4C2B0);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4BCC0);
 		}
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__10_4()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4C2B8);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4BCC8);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4BCD0);
+		}
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__10_0()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UIAutoBattlePVPRankDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x4BCD8);
 		}
 
 		static ::System::Void _cctor()

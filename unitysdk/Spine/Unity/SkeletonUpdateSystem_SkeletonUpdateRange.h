@@ -5,7 +5,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SkeletonUpdateSystem_SkeletonUpdateRange_TypeDefinitionIndex = 38213;
+	inline static constexpr unsigned int SkeletonUpdateSystem_SkeletonUpdateRange_TypeDefinitionIndex = 39133;
 
 	struct alignas(4) SkeletonUpdateSystem_SkeletonUpdateRange
 	{

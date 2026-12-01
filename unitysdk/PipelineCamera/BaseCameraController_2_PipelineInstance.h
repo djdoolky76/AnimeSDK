@@ -7,7 +7,7 @@ namespace System { class Object; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int BaseCameraController_2_PipelineInstance_TypeDefinitionIndex = 36160;
+	inline static constexpr unsigned int BaseCameraController_2_PipelineInstance_TypeDefinitionIndex = 37077;
 
 	template <typename T1, typename T2>
 	struct alignas(8) BaseCameraController_2_PipelineInstance

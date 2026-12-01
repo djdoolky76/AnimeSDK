@@ -5,12 +5,12 @@
 namespace MoleMole { class ConfigDigibooEffect_EffectActionContext; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGDIGIBOOEFFECT_EFFECTACTION_ONTRIGGER_OFFSET UNITYSDK_OFFSET(0x19B2CD00)
-#define MOLEMOLE_CONFIGDIGIBOOEFFECT_EFFECTACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x19B2CD50)
+#define MOLEMOLE_CONFIGDIGIBOOEFFECT_EFFECTACTION_ONTRIGGER_OFFSET UNITYSDK_OFFSET(0x1C290240)
+#define MOLEMOLE_CONFIGDIGIBOOEFFECT_EFFECTACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1C290290)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDigibooEffect_EffectAction_TypeDefinitionIndex = 81399;
+	inline static constexpr unsigned int ConfigDigibooEffect_EffectAction_TypeDefinitionIndex = 43533;
 
 	class ConfigDigibooEffect_EffectAction : public ::System::Object
 	{

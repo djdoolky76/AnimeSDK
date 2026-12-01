@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LENFNPPJAHE.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/OECLHLOILKP.h"
 
-#define MOLEMOLE_ABYSSDIFFICULTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x130409B0)
+#define MOLEMOLE_ABYSSDIFFICULTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16BCBBB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssDifficultContext_TypeDefinitionIndex = 50088;
+	inline static constexpr unsigned int AbyssDifficultContext_TypeDefinitionIndex = 88281;
 
 	class AbyssDifficultContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::LENFNPPJAHE AutoEntranceType; // 0x28
+		::OECLHLOILKP AutoEntranceType; // 0x28
 		::System::Int32 EntranceId; // 0x2C
 
 		::System::Void _ctor()

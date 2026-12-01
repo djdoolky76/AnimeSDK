@@ -6,22 +6,22 @@ namespace MessagePack { class IFormatterResolver; }
 namespace MessagePack::Formatters { class IMessagePackFormatter; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define MESSAGEPACK_RESOLVERS_STATICCOMPOSITERESOLVER_REGISTER_1_OFFSET UNITYSDK_OFFSET(0x1D5E36E0)
-#define MESSAGEPACK_RESOLVERS_STATICCOMPOSITERESOLVER_REGISTER_2_OFFSET UNITYSDK_OFFSET(0x1D5E3790)
-#define MESSAGEPACK_RESOLVERS_STATICCOMPOSITERESOLVER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1D5E3630)
-#define MESSAGEPACK_RESOLVERS_STATICCOMPOSITERESOLVER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5E3870)
-#define MESSAGEPACK_RESOLVERS_STATICCOMPOSITERESOLVER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5E3610)
+#define MESSAGEPACK_RESOLVERS_STATICCOMPOSITERESOLVER_REGISTER_1_OFFSET UNITYSDK_OFFSET(0x1EC97DD0)
+#define MESSAGEPACK_RESOLVERS_STATICCOMPOSITERESOLVER_REGISTER_2_OFFSET UNITYSDK_OFFSET(0x1EC97E80)
+#define MESSAGEPACK_RESOLVERS_STATICCOMPOSITERESOLVER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1EC97D20)
+#define MESSAGEPACK_RESOLVERS_STATICCOMPOSITERESOLVER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC97F60)
+#define MESSAGEPACK_RESOLVERS_STATICCOMPOSITERESOLVER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC97D00)
 
 namespace MessagePack::Resolvers
 {
-	inline static constexpr unsigned int StaticCompositeResolver_TypeDefinitionIndex = 29263;
+	inline static constexpr unsigned int StaticCompositeResolver_TypeDefinitionIndex = 31583;
 
 	class StaticCompositeResolver : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Resolvers::StaticCompositeResolver** StaticGet_Instance()
 		{
-			return (::MessagePack::Resolvers::StaticCompositeResolver**)Il2CppClass::FromTypeDefinitionIndex(StaticCompositeResolver_TypeDefinitionIndex)->GetStaticField(0x27210);
+			return (::MessagePack::Resolvers::StaticCompositeResolver**)Il2CppClass::FromTypeDefinitionIndex(StaticCompositeResolver_TypeDefinitionIndex)->GetStaticField(0x28290);
 		}
 		::System::Collections::Generic::IReadOnlyList_1<::MessagePack::IFormatterResolver*>* resolvers; // 0x10
 		::System::Collections::Generic::IReadOnlyList_1<::MessagePack::Formatters::IMessagePackFormatter*>* formatters; // 0x18

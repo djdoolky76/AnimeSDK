@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int ArraySegmentFormatter_1_TypeDefinitionIndex = 30009;
+	inline static constexpr unsigned int ArraySegmentFormatter_1_TypeDefinitionIndex = 31794;
 
 	template <typename T>
 	class ArraySegmentFormatter_1 : public ::System::Object

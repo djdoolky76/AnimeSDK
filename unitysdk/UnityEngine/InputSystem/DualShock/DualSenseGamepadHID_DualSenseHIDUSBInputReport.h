@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/InputSystem/DualShock/LowLevel/DualSenseHIDInputReport.h"
 
-#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_DUALSENSEHIDUSBINPUTREPORT_TOHIDINPUTREPORT_OFFSET UNITYSDK_OFFSET(0x999680)
+#define UNITYENGINE_INPUTSYSTEM_DUALSHOCK_DUALSENSEGAMEPADHID_DUALSENSEHIDUSBINPUTREPORT_TOHIDINPUTREPORT_OFFSET UNITYSDK_OFFSET(0xA1E380)
 
 namespace UnityEngine::InputSystem::DualShock
 {
-	inline static constexpr unsigned int DualSenseGamepadHID_DualSenseHIDUSBInputReport_TypeDefinitionIndex = 31890;
+	inline static constexpr unsigned int DualSenseGamepadHID_DualSenseHIDUSBInputReport_TypeDefinitionIndex = 32798;
 
 	struct alignas(4) DualSenseGamepadHID_DualSenseHIDUSBInputReport
 	{

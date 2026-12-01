@@ -6,31 +6,31 @@ namespace System { class String; }
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class MdbComponent; }
 
-#define MOLEMOLE_UIBASEANIMATOR_ELCJOJDGAAM_OFFSET UNITYSDK_OFFSET(0x19BCA490)
-#define MOLEMOLE_UIBASEANIMATOR_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x19BCB400)
-#define MOLEMOLE_UIBASEANIMATOR_GETANIMATOR_OFFSET UNITYSDK_OFFSET(0x19BCA440)
-#define MOLEMOLE_UIBASEANIMATOR_IMOGKADDEPP_OFFSET UNITYSDK_OFFSET(0x19BCB620)
-#define MOLEMOLE_UIBASEANIMATOR_INITIALIZEFORCEUPDATE_OFFSET UNITYSDK_OFFSET(0x19BCB440)
-#define MOLEMOLE_UIBASEANIMATOR_PLAYALLLAYERANIMATION_OFFSET UNITYSDK_OFFSET(0x19BCACC0)
-#define MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_1_OFFSET UNITYSDK_OFFSET(0x19BCB030)
-#define MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_2_OFFSET UNITYSDK_OFFSET(0x19BCB210)
-#define MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_OFFSET UNITYSDK_OFFSET(0x19BCAE70)
-#define MOLEMOLE_UIBASEANIMATOR_SETBOOL_OFFSET UNITYSDK_OFFSET(0x19BCA7B0)
-#define MOLEMOLE_UIBASEANIMATOR_SETFLOAT_OFFSET UNITYSDK_OFFSET(0x19BCA960)
-#define MOLEMOLE_UIBASEANIMATOR_SETINT_OFFSET UNITYSDK_OFFSET(0x19BCAB10)
-#define MOLEMOLE_UIBASEANIMATOR_SETTRIGGER_OFFSET UNITYSDK_OFFSET(0x19BCA610)
-#define MOLEMOLE_UIBASEANIMATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x19BCB5D0)
+#define MOLEMOLE_UIBASEANIMATOR_BKJEEDJIGOA_OFFSET UNITYSDK_OFFSET(0x1BA3B040)
+#define MOLEMOLE_UIBASEANIMATOR_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x1BA3AE20)
+#define MOLEMOLE_UIBASEANIMATOR_GETANIMATOR_OFFSET UNITYSDK_OFFSET(0x1BA39E60)
+#define MOLEMOLE_UIBASEANIMATOR_INITIALIZEFORCEUPDATE_OFFSET UNITYSDK_OFFSET(0x1BA3AE60)
+#define MOLEMOLE_UIBASEANIMATOR_JCOOFBNBAHO_OFFSET UNITYSDK_OFFSET(0x1BA39EB0)
+#define MOLEMOLE_UIBASEANIMATOR_PLAYALLLAYERANIMATION_OFFSET UNITYSDK_OFFSET(0x1BA3A6E0)
+#define MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_1_OFFSET UNITYSDK_OFFSET(0x1BA3AA50)
+#define MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_2_OFFSET UNITYSDK_OFFSET(0x1BA3AC30)
+#define MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_OFFSET UNITYSDK_OFFSET(0x1BA3A890)
+#define MOLEMOLE_UIBASEANIMATOR_SETBOOL_OFFSET UNITYSDK_OFFSET(0x1BA3A1D0)
+#define MOLEMOLE_UIBASEANIMATOR_SETFLOAT_OFFSET UNITYSDK_OFFSET(0x1BA3A380)
+#define MOLEMOLE_UIBASEANIMATOR_SETINT_OFFSET UNITYSDK_OFFSET(0x1BA3A530)
+#define MOLEMOLE_UIBASEANIMATOR_SETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1BA3A030)
+#define MOLEMOLE_UIBASEANIMATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA3AFF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBaseAnimator_TypeDefinitionIndex = 64220;
+	inline static constexpr unsigned int UIBaseAnimator_TypeDefinitionIndex = 81673;
 
 	class UIBaseAnimator : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::UnityEngine::Animator* FPGIEMNHLEF; // 0x18
-		::UnityEngine::MdbComponent* NJDNGLKGLLL; // 0x20
-		::System::Boolean HIJFPLLAMCJ; // 0x28
+		::UnityEngine::Animator* BCMOKKOLMGA; // 0x18
+		::UnityEngine::MdbComponent* FNFPEDNCAEJ; // 0x20
+		::System::Boolean APMNEIIGNMB; // 0x28
 
 		::System::Void _ctor()
 		{
@@ -42,44 +42,44 @@ namespace MoleMole
 			return ((::UnityEngine::Animator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_GETANIMATOR_OFFSET))(this);
 		}
 
-		::System::Void SetTrigger(::System::String* JNPDFEGBIOL)
+		::System::Void SetTrigger(::System::String* AJFPCJNLPGN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_SETTRIGGER_OFFSET))(this, JNPDFEGBIOL);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_SETTRIGGER_OFFSET))(this, AJFPCJNLPGN);
 		}
 
-		::System::Void SetBool(::System::String* OHJHONPLADG, ::System::Boolean EGEGIMGMJHN)
+		::System::Void SetBool(::System::String* APELKHJPAKJ, ::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_SETBOOL_OFFSET))(this, OHJHONPLADG, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_SETBOOL_OFFSET))(this, APELKHJPAKJ, HNKPIJBBEMN);
 		}
 
-		::System::Void SetFloat(::System::String* GCLJMFIJOJG, ::System::Single EGEGIMGMJHN)
+		::System::Void SetFloat(::System::String* ICJBIGDLEIO, ::System::Single HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_SETFLOAT_OFFSET))(this, GCLJMFIJOJG, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_SETFLOAT_OFFSET))(this, ICJBIGDLEIO, HNKPIJBBEMN);
 		}
 
-		::System::Void SetInt(::System::String* GCCJNDBPDLK, ::System::Int32 EGEGIMGMJHN)
+		::System::Void SetInt(::System::String* MBBPEKCANKN, ::System::Int32 HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_SETINT_OFFSET))(this, GCCJNDBPDLK, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_SETINT_OFFSET))(this, MBBPEKCANKN, HNKPIJBBEMN);
 		}
 
-		::System::Void PlayAllLayerAnimation(::System::String* LKPAAMLMJBP)
+		::System::Void PlayAllLayerAnimation(::System::String* DFEADBGMPNE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_PLAYALLLAYERANIMATION_OFFSET))(this, LKPAAMLMJBP);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_PLAYALLLAYERANIMATION_OFFSET))(this, DFEADBGMPNE);
 		}
 
-		::System::Void PlayAnimation(::System::String* LKPAAMLMJBP, ::System::Int32 EEGBEFGJJBM)
+		::System::Void PlayAnimation(::System::String* DFEADBGMPNE, ::System::Int32 JBBBJHEDGJC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_OFFSET))(this, LKPAAMLMJBP, EEGBEFGJJBM);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_OFFSET))(this, DFEADBGMPNE, JBBBJHEDGJC);
 		}
 
-		::System::Void PlayAnimation_1(::System::String* LKPAAMLMJBP, ::System::String* EEGBEFGJJBM)
+		::System::Void PlayAnimation_1(::System::String* DFEADBGMPNE, ::System::String* JBBBJHEDGJC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_1_OFFSET))(this, LKPAAMLMJBP, EEGBEFGJJBM);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_1_OFFSET))(this, DFEADBGMPNE, JBBBJHEDGJC);
 		}
 
-		::System::Void PlayAnimation_2(::System::String* LKPAAMLMJBP, ::System::String* EEGBEFGJJBM, ::System::Single AHAFNGEDPLI)
+		::System::Void PlayAnimation_2(::System::String* DFEADBGMPNE, ::System::String* JBBBJHEDGJC, ::System::Single LNACKEELBPK)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_2_OFFSET))(this, LKPAAMLMJBP, EEGBEFGJJBM, AHAFNGEDPLI);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_PLAYANIMATION_2_OFFSET))(this, DFEADBGMPNE, JBBBJHEDGJC, LNACKEELBPK);
 		}
 
 		::System::Void FixedUpdate()
@@ -92,14 +92,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_INITIALIZEFORCEUPDATE_OFFSET))(this);
 		}
 
-		::UnityEngine::MdbComponent* IMOGKADDEPP()
+		::UnityEngine::Animator* JCOOFBNBAHO()
 		{
-			return ((::UnityEngine::MdbComponent*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_IMOGKADDEPP_OFFSET))(this);
+			return ((::UnityEngine::Animator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_JCOOFBNBAHO_OFFSET))(this);
 		}
 
-		::UnityEngine::Animator* ELCJOJDGAAM()
+		::UnityEngine::MdbComponent* BKJEEDJIGOA()
 		{
-			return ((::UnityEngine::Animator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_ELCJOJDGAAM_OFFSET))(this);
+			return ((::UnityEngine::MdbComponent*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASEANIMATOR_BKJEEDJIGOA_OFFSET))(this);
 		}
 	};
 }

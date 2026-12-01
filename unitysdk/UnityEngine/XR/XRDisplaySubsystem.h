@@ -3,19 +3,19 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define UNITYENGINE_XR_XRDISPLAYSUBSYSTEM_INVOKEDISPLAYFOCUSCHANGED_OFFSET UNITYSDK_OFFSET(0x1FF6B3A0)
-#define UNITYENGINE_XR_XRDISPLAYSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF6B400)
+#define UNITYENGINE_XR_XRDISPLAYSUBSYSTEM_INVOKEDISPLAYFOCUSCHANGED_OFFSET UNITYSDK_OFFSET(0x216E2D30)
+#define UNITYENGINE_XR_XRDISPLAYSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x216E2D90)
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int XRDisplaySubsystem_TypeDefinitionIndex = 27668;
+	inline static constexpr unsigned int XRDisplaySubsystem_TypeDefinitionIndex = 28562;
 
 	class XRDisplaySubsystem
 	{
 	public:
 		static ::System::Action_1<::System::Boolean>** StaticGet_displayFocusChanged()
 		{
-			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(XRDisplaySubsystem_TypeDefinitionIndex)->GetStaticField(0x24E80);
+			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(XRDisplaySubsystem_TypeDefinitionIndex)->GetStaticField(0x26270);
 		}
 
 		::System::Void _ctor()

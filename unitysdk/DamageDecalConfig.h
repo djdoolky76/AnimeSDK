@@ -5,9 +5,9 @@
 
 namespace UnityEngine { class Texture2D; }
 
-#define DAMAGEDECALCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF4FA40)
+#define DAMAGEDECALCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3AD3E0)
 
-inline static constexpr unsigned int DamageDecalConfig_TypeDefinitionIndex = 26168;
+inline static constexpr unsigned int DamageDecalConfig_TypeDefinitionIndex = 27339;
 
 class DamageDecalConfig : public ::UnityEngine::ScriptableObject
 {

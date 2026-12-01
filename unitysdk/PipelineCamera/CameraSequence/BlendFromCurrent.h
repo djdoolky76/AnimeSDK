@@ -11,35 +11,35 @@ namespace PipelineCamera::CameraSequence { class CameraSequenceContext; }
 namespace System { template <typename T1, typename T2, typename T3, typename T4, typename T5> class Func_5; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_BUILDRUNTIMEDATAPROVIDERDATAPATH_OFFSET UNITYSDK_OFFSET(0x1E842BB0)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_COLLECTVARIABLE_OFFSET UNITYSDK_OFFSET(0x1E842C20)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_FETCH_LASTCAMERADATA_OFFSET UNITYSDK_OFFSET(0x1E842D80)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_GETRATESCALE_OFFSET UNITYSDK_OFFSET(0x1E842EE0)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_GETSEQUENCEDATAINTERNAL_OFFSET UNITYSDK_OFFSET(0x1E842F70)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_GETSEQUENCELENGTH_OFFSET UNITYSDK_OFFSET(0x1E842E90)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_GET_ISCONTEXTDEPENDENT_OFFSET UNITYSDK_OFFSET(0x1E843330)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_ISLOOP_OFFSET UNITYSDK_OFFSET(0x1E842F30)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E8433F0)
-#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E843340)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_BUILDRUNTIMEDATAPROVIDERDATAPATH_OFFSET UNITYSDK_OFFSET(0x1FF57690)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_COLLECTVARIABLE_OFFSET UNITYSDK_OFFSET(0x1FF57700)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_FETCH_LASTCAMERADATA_OFFSET UNITYSDK_OFFSET(0x1FF57860)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_GETRATESCALE_OFFSET UNITYSDK_OFFSET(0x1FF579C0)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_GETSEQUENCEDATAINTERNAL_OFFSET UNITYSDK_OFFSET(0x1FF57A50)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_GETSEQUENCELENGTH_OFFSET UNITYSDK_OFFSET(0x1FF57970)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_GET_ISCONTEXTDEPENDENT_OFFSET UNITYSDK_OFFSET(0x1FF57E20)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT_ISLOOP_OFFSET UNITYSDK_OFFSET(0x1FF57A10)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF57EE0)
+#define PIPELINECAMERA_CAMERASEQUENCE_BLENDFROMCURRENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF57E30)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int BlendFromCurrent_TypeDefinitionIndex = 36623;
+	inline static constexpr unsigned int BlendFromCurrent_TypeDefinitionIndex = 37541;
 
 	class BlendFromCurrent : public ::PipelineCamera::CameraSequence::CoreDataSequence
 	{
 	public:
 		static ::System::Func_5<::PipelineCamera::CameraSequence::BlendFromCurrent*, ::PipelineCamera::CameraSequence::CameraSequenceContext*, ::PipelineCamera::WorldBasicCameraData, ::PipelineCamera::WorldBasicCameraDataDeltaFlag, ::PipelineCamera::WorldBasicCameraDeltaData>** StaticGet_BuildDeltaData()
 		{
-			return (::System::Func_5<::PipelineCamera::CameraSequence::BlendFromCurrent*, ::PipelineCamera::CameraSequence::CameraSequenceContext*, ::PipelineCamera::WorldBasicCameraData, ::PipelineCamera::WorldBasicCameraDataDeltaFlag, ::PipelineCamera::WorldBasicCameraDeltaData>**)Il2CppClass::FromTypeDefinitionIndex(BlendFromCurrent_TypeDefinitionIndex)->GetStaticField(0x2B990);
-		}
-		static ::Foundation::Unreal::FName* StaticGet_DeltaDataId()
-		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(BlendFromCurrent_TypeDefinitionIndex)->GetStaticField(0x90E0);
+			return (::System::Func_5<::PipelineCamera::CameraSequence::BlendFromCurrent*, ::PipelineCamera::CameraSequence::CameraSequenceContext*, ::PipelineCamera::WorldBasicCameraData, ::PipelineCamera::WorldBasicCameraDataDeltaFlag, ::PipelineCamera::WorldBasicCameraDeltaData>**)Il2CppClass::FromTypeDefinitionIndex(BlendFromCurrent_TypeDefinitionIndex)->GetStaticField(0x2CD70);
 		}
 		static ::Foundation::Unreal::FName* StaticGet___some_prefix_to_avoid_conflict_LastCameraData()
 		{
-			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(BlendFromCurrent_TypeDefinitionIndex)->GetStaticField(0x90E8);
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(BlendFromCurrent_TypeDefinitionIndex)->GetStaticField(0x9760);
+		}
+		static ::Foundation::Unreal::FName* StaticGet_DeltaDataId()
+		{
+			return (::Foundation::Unreal::FName*)Il2CppClass::FromTypeDefinitionIndex(BlendFromCurrent_TypeDefinitionIndex)->GetStaticField(0x9768);
 		}
 		::UnityEngine::AnimationCurve* blendCurve; // 0x18
 		::PipelineCamera::WorldBasicCameraDataDeltaFlag deltaFlag; // 0x20

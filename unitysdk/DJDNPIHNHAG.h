@@ -1,0 +1,64 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IKOBCEKNDDK.h"
+#include "unitysdk/PGHBIGMPIOC.h"
+#include "unitysdk/System/Object.h"
+
+#define DJDNPIHNHAG_AIMPLNDPGBL_OFFSET UNITYSDK_OFFSET(0x20AD8F10)
+#define DJDNPIHNHAG_BLCLEMPOIIC_OFFSET UNITYSDK_OFFSET(0x20AD8EC0)
+#define DJDNPIHNHAG_CFPPCIEKFLP_OFFSET UNITYSDK_OFFSET(0x20AD8F00)
+#define DJDNPIHNHAG_EEOFKPKLFBM_OFFSET UNITYSDK_OFFSET(0x20AD8EE0)
+#define DJDNPIHNHAG_EHJFAHNFLBL_OFFSET UNITYSDK_OFFSET(0x20AD8ED0)
+#define DJDNPIHNHAG_ELNBPOACCMK_OFFSET UNITYSDK_OFFSET(0x20AD8EF0)
+#define DJDNPIHNHAG_HFLMDGBFOIC_OFFSET UNITYSDK_OFFSET(0x20AD8E80)
+#define DJDNPIHNHAG__CTOR_OFFSET UNITYSDK_OFFSET(0x20AD8E70)
+
+inline static constexpr unsigned int DJDNPIHNHAG_TypeDefinitionIndex = 29993;
+
+class DJDNPIHNHAG : public ::System::Object
+{
+public:
+	::IKOBCEKNDDK _HGLMCGCDNAK_k__BackingField; // 0x10
+	::System::UInt16 _DOOPLFJAGJK_k__BackingField; // 0x12
+	::System::UInt16 _APHBLKGGIEK_k__BackingField; // 0x14
+
+	::System::Void _ctor(::IKOBCEKNDDK EDLHIBBHHIK, ::System::UInt16 HOAKLHEGNFD, ::System::UInt16 FCJEKIEOMDK)
+	{
+		return ((::System::Void(*)(::PVOID, ::IKOBCEKNDDK, ::System::UInt16, ::System::UInt16))((::PBYTE)hIl2Cpp + DJDNPIHNHAG__CTOR_OFFSET))(this, EDLHIBBHHIK, HOAKLHEGNFD, FCJEKIEOMDK);
+	}
+
+	::PGHBIGMPIOC HFLMDGBFOIC()
+	{
+		return ((::PGHBIGMPIOC(*)(::PVOID))((::PBYTE)hIl2Cpp + DJDNPIHNHAG_HFLMDGBFOIC_OFFSET))(this);
+	}
+
+	::System::UInt16 BLCLEMPOIIC()
+	{
+		return ((::System::UInt16(*)(::PVOID))((::PBYTE)hIl2Cpp + DJDNPIHNHAG_BLCLEMPOIIC_OFFSET))(this);
+	}
+
+	::System::Void EHJFAHNFLBL(::System::UInt16 HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt16))((::PBYTE)hIl2Cpp + DJDNPIHNHAG_EHJFAHNFLBL_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void EEOFKPKLFBM(::System::UInt16 HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt16))((::PBYTE)hIl2Cpp + DJDNPIHNHAG_EEOFKPKLFBM_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::IKOBCEKNDDK ELNBPOACCMK()
+	{
+		return ((::IKOBCEKNDDK(*)(::PVOID))((::PBYTE)hIl2Cpp + DJDNPIHNHAG_ELNBPOACCMK_OFFSET))(this);
+	}
+
+	::System::UInt16 CFPPCIEKFLP()
+	{
+		return ((::System::UInt16(*)(::PVOID))((::PBYTE)hIl2Cpp + DJDNPIHNHAG_CFPPCIEKFLP_OFFSET))(this);
+	}
+
+	::System::Void AIMPLNDPGBL(::IKOBCEKNDDK HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::IKOBCEKNDDK))((::PBYTE)hIl2Cpp + DJDNPIHNHAG_AIMPLNDPGBL_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class PLDJFGCHMKK;
+class KICNGBEOMDI;
 
-#define MOLEMOLE_UIACTIVITYCHECKINGAMEWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A11DBD0)
-#define MOLEMOLE_UIACTIVITYCHECKINGAMEWIDGETCONTROLLER___C__DISPLAYCLASS10_0__REFRESHREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x1A11DBE0)
+#define MOLEMOLE_UIACTIVITYCHECKINGAMEWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B163EF0)
+#define MOLEMOLE_UIACTIVITYCHECKINGAMEWIDGETCONTROLLER___C__DISPLAYCLASS10_0__REFRESHREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x1B163F00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityCheckinGameWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 41743;
+	inline static constexpr unsigned int UIActivityCheckinGameWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 88516;
 
 	class UIActivityCheckinGameWidgetController___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::PLDJFGCHMKK* reward; // 0x10
+		::KICNGBEOMDI* reward; // 0x10
 
 		::System::Void _ctor()
 		{

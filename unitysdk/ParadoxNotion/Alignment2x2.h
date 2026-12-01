@@ -3,14 +3,14 @@
 
 namespace ParadoxNotion
 {
-	inline static constexpr unsigned int Alignment2x2_TypeDefinitionIndex = 29932;
+	inline static constexpr unsigned int Alignment2x2_TypeDefinitionIndex = 31549;
 
 	enum class Alignment2x2 : ::System::Int32
 	{
-		Top = 3,
-		Bottom = 4,
 		Right = 2,
+		Bottom = 4,
 		Left = 1,
 		Default = 0,
+		Top = 3,
 	};
 }

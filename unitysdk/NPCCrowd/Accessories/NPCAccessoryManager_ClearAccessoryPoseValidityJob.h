@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER_CLEARACCESSORYPOSEVALIDITYJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6CBC60)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER_CLEARACCESSORYPOSEVALIDITYJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x73F030)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryManager_ClearAccessoryPoseValidityJob_TypeDefinitionIndex = 52999;
+	inline static constexpr unsigned int NPCAccessoryManager_ClearAccessoryPoseValidityJob_TypeDefinitionIndex = 60283;
 
 	struct alignas(8) NPCAccessoryManager_ClearAccessoryPoseValidityJob
 	{

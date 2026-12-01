@@ -7,11 +7,11 @@
 #include "unitysdk/UnityEngine/Vector4.h"
 #include "unitysdk/UnityEngine/Jobs/TransformAccess.h"
 
-#define NPCCROWD_ANIMATION_APPLYCROWDANIMATORROOTMOTIONJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x594B60)
+#define NPCCROWD_ANIMATION_APPLYCROWDANIMATORROOTMOTIONJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x5ECE50)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int ApplyCrowdAnimatorRootMotionJob_TypeDefinitionIndex = 55253;
+	inline static constexpr unsigned int ApplyCrowdAnimatorRootMotionJob_TypeDefinitionIndex = 66841;
 
 	struct alignas(8) ApplyCrowdAnimatorRootMotionJob
 	{

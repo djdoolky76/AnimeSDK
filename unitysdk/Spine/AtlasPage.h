@@ -7,12 +7,12 @@
 
 namespace System { class String; }
 
-#define SPINE_ATLASPAGE_CLONE_OFFSET UNITYSDK_OFFSET(0x20065F20)
-#define SPINE_ATLASPAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x20066020)
+#define SPINE_ATLASPAGE_CLONE_OFFSET UNITYSDK_OFFSET(0x217E2530)
+#define SPINE_ATLASPAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x217E2630)
 
 namespace Spine
 {
-	inline static constexpr unsigned int AtlasPage_TypeDefinitionIndex = 32962;
+	inline static constexpr unsigned int AtlasPage_TypeDefinitionIndex = 33870;
 
 	class AtlasPage : public ::System::Object
 	{
@@ -20,14 +20,14 @@ namespace Spine
 		::System::String* name; // 0x10
 		::System::Object* rendererObject; // 0x18
 		::Spine::TextureFilter minFilter; // 0x20
-		::Spine::TextureWrap vWrap; // 0x24
-		::System::Int32 width; // 0x28
-		::System::Int32 height; // 0x2C
-		::System::Boolean pma; // 0x30
+		::System::Boolean pma; // 0x24
 		::System::Byte _padding0[0x3];
-		::Spine::TextureFilter magFilter; // 0x34
-		::Spine::Format format; // 0x38
-		::Spine::TextureWrap uWrap; // 0x3C
+		::Spine::TextureWrap uWrap; // 0x28
+		::Spine::TextureFilter magFilter; // 0x2C
+		::Spine::Format format; // 0x30
+		::System::Int32 width; // 0x34
+		::Spine::TextureWrap vWrap; // 0x38
+		::System::Int32 height; // 0x3C
 
 		::System::Void _ctor()
 		{

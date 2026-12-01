@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define CYSHARP_THREADING_TASKS_INTERNAL_ERROR_THROWARGUMENTNULLEXCEPTIONCORE_OFFSET UNITYSDK_OFFSET(0x1FE634F0)
+#define CYSHARP_THREADING_TASKS_INTERNAL_ERROR_THROWARGUMENTNULLEXCEPTIONCORE_OFFSET UNITYSDK_OFFSET(0x215CD0A0)
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int Error_TypeDefinitionIndex = 31543;
+	inline static constexpr unsigned int Error_TypeDefinitionIndex = 32451;
 
 	class Error : public ::System::Object
 	{

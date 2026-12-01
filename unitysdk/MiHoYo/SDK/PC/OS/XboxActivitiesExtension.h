@@ -4,11 +4,11 @@
 
 namespace MiHoYo::SDK::PC::OS { class XboxActivityInfo; }
 
-#define MIHOYO_SDK_PC_OS_XBOXACTIVITIESEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC735F0)
+#define MIHOYO_SDK_PC_OS_XBOXACTIVITIESEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2B2500)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxActivitiesExtension_TypeDefinitionIndex = 19982;
+	inline static constexpr unsigned int XboxActivitiesExtension_TypeDefinitionIndex = 20548;
 
 	class XboxActivitiesExtension : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIGroceryChildWindowController; }
 
-#define MOLEMOLE_UIGROCERYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x184D6E30)
-#define MOLEMOLE_UIGROCERYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS23_0__DOBUY_B__0_OFFSET UNITYSDK_OFFSET(0x184D6E40)
+#define MOLEMOLE_UIGROCERYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A85A3F0)
+#define MOLEMOLE_UIGROCERYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS23_0__DOBUY_B__0_OFFSET UNITYSDK_OFFSET(0x1A85A400)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGroceryChildWindowController___c__DisplayClass23_0_TypeDefinitionIndex = 68804;
+	inline static constexpr unsigned int UIGroceryChildWindowController___c__DisplayClass23_0_TypeDefinitionIndex = 72150;
 
 	class UIGroceryChildWindowController___c__DisplayClass23_0 : public ::System::Object
 	{

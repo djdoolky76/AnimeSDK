@@ -3,7 +3,7 @@
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int MaterialTrackInterface_TypeDefinitionIndex = 32270;
+	inline static constexpr unsigned int MaterialTrackInterface_TypeDefinitionIndex = 33178;
 
 	class MaterialTrackInterface
 	{

@@ -3,11 +3,11 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigShowGachaPerformanceLightsNode_GachaPerformanceCtrlType_TypeDefinitionIndex = 76606;
+	inline static constexpr unsigned int ConfigShowGachaPerformanceLightsNode_GachaPerformanceCtrlType_TypeDefinitionIndex = 97130;
 
 	enum class ConfigShowGachaPerformanceLightsNode_GachaPerformanceCtrlType : ::System::Int32
 	{
-		Open = 0,
 		Close = 1,
+		Open = 0,
 	};
 }

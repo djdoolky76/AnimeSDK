@@ -6,7 +6,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCGCustomGlobalAnimation_TypeDefinitionIndex = 54779;
+	inline static constexpr unsigned int ConfigCGCustomGlobalAnimation_TypeDefinitionIndex = 58830;
 
 	struct alignas(8) ConfigCGCustomGlobalAnimation
 	{

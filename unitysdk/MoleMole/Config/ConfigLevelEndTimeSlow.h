@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGLEVELENDTIMESLOW__CTOR_OFFSET UNITYSDK_OFFSET(0x190A2E60)
+#define MOLEMOLE_CONFIG_CONFIGLEVELENDTIMESLOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1D88E5F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigLevelEndTimeSlow_TypeDefinitionIndex = 86437;
+	inline static constexpr unsigned int ConfigLevelEndTimeSlow_TypeDefinitionIndex = 60928;
 
 	class ConfigLevelEndTimeSlow : public ::System::Object
 	{

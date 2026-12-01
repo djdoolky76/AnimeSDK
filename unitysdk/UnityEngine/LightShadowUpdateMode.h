@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LightShadowUpdateMode_TypeDefinitionIndex = 5211;
+	inline static constexpr unsigned int LightShadowUpdateMode_TypeDefinitionIndex = 5212;
 
 	enum class LightShadowUpdateMode : ::System::Int32
 	{

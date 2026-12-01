@@ -17,9 +17,9 @@ class SequencePlay;
 class SingleScreen;
 class TV_Wall;
 
-#define MAINCITYOBJECTSTATE_SCRIPTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x164F8B80)
+#define MAINCITYOBJECTSTATE_SCRIPTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x15ED7170)
 
-inline static constexpr unsigned int MainCityObjectState_ScriptConfig_TypeDefinitionIndex = 62318;
+inline static constexpr unsigned int MainCityObjectState_ScriptConfig_TypeDefinitionIndex = 80016;
 
 class MainCityObjectState_ScriptConfig : public ::System::Object
 {

@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UITapesGroup3DModelController; }
 
-#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS44_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1718CD00)
+#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS44_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1982E760)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITapesGroup3DModelController___c__DisplayClass44_0_TypeDefinitionIndex = 84919;
+	inline static constexpr unsigned int UITapesGroup3DModelController___c__DisplayClass44_0_TypeDefinitionIndex = 62918;
 
 	class UITapesGroup3DModelController___c__DisplayClass44_0 : public ::System::Object
 	{

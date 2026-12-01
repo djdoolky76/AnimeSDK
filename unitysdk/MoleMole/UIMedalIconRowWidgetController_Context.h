@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class JFDMHLOBDGB;
+class HAFGHOEECMM;
 
-#define MOLEMOLE_UIMEDALICONROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193AC690)
+#define MOLEMOLE_UIMEDALICONROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x190FAA30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMedalIconRowWidgetController_Context_TypeDefinitionIndex = 67655;
+	inline static constexpr unsigned int UIMedalIconRowWidgetController_Context_TypeDefinitionIndex = 74055;
 
 	class UIMedalIconRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JFDMHLOBDGB* FriendSystemMedalDisplayData; // 0x28
+		::HAFGHOEECMM* FriendSystemMedalDisplayData; // 0x28
 
 		::System::Void _ctor()
 		{

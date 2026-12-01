@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int FNPCCrowdAvatarAudioCommand_TypeDefinitionIndex = 55053;
+	inline static constexpr unsigned int FNPCCrowdAvatarAudioCommand_TypeDefinitionIndex = 90972;
 
 	struct alignas(4) FNPCCrowdAvatarAudioCommand
 	{

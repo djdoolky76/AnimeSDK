@@ -3,15 +3,15 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int ETriggerBoxInteraction_TypeDefinitionIndex = 15561;
+	inline static constexpr unsigned int ETriggerBoxInteraction_TypeDefinitionIndex = 11924;
 
 	enum class ETriggerBoxInteraction : ::System::Int16
 	{
-		OnUpdate = 1,
-		OnRemoveInteract = 4,
-		EnumCount = 5,
 		OnEnter = 0,
-		OnExit = 2,
+		EnumCount = 5,
+		OnRemoveInteract = 4,
 		OnAddInteract = 3,
+		OnExit = 2,
+		OnUpdate = 1,
 	};
 }

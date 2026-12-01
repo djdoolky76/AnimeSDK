@@ -6,10 +6,10 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define AKTIMELINEEVENTTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x1FF79A20)
-#define AKTIMELINEEVENTTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF79BD0)
+#define AKTIMELINEEVENTTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x216EE950)
+#define AKTIMELINEEVENTTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x216EEB00)
 
-inline static constexpr unsigned int AkTimelineEventTrack_TypeDefinitionIndex = 33282;
+inline static constexpr unsigned int AkTimelineEventTrack_TypeDefinitionIndex = 34190;
 
 class AkTimelineEventTrack : public ::UnityEngine::Timeline::TrackAsset
 {

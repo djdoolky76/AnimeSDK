@@ -3,12 +3,12 @@
 
 namespace UnityEngine::Experimental::Rendering::Universal::LibTessDotNet
 {
-	inline static constexpr unsigned int ContourOrientation_TypeDefinitionIndex = 27145;
+	inline static constexpr unsigned int ContourOrientation_TypeDefinitionIndex = 27209;
 
 	enum class ContourOrientation : ::System::Int32
 	{
-		CounterClockwise = 2,
-		Clockwise = 1,
 		Original = 0,
+		Clockwise = 1,
+		CounterClockwise = 2,
 	};
 }

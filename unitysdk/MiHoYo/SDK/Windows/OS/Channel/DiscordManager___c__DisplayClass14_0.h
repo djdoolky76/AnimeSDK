@@ -7,21 +7,21 @@ namespace MiHoYo::SDK::Windows::OS::Channel { class DiscordManager; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D51F260)
-#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS14_0__UPDATERICHPRESENCE_B__0_OFFSET UNITYSDK_OFFSET(0x1D51F270)
+#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2BAA0)
+#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS14_0__UPDATERICHPRESENCE_B__0_OFFSET UNITYSDK_OFFSET(0x1EB2BAB0)
 
 namespace MiHoYo::SDK::Windows::OS::Channel
 {
-	inline static constexpr unsigned int DiscordManager___c__DisplayClass14_0_TypeDefinitionIndex = 19633;
+	inline static constexpr unsigned int DiscordManager___c__DisplayClass14_0_TypeDefinitionIndex = 20207;
 
 	class DiscordManager___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::System::String* currentAid; // 0x10
-		::System::String* roleId; // 0x18
-		::System::Action_1<::System::String*>* callback; // 0x20
-		::System::String* region; // 0x28
-		::MiHoYo::SDK::Windows::OS::Channel::DiscordManager* __4__this; // 0x30
+		::System::Action_1<::System::String*>* callback; // 0x10
+		::System::String* region; // 0x18
+		::System::String* currentAid; // 0x20
+		::MiHoYo::SDK::Windows::OS::Channel::DiscordManager* __4__this; // 0x28
+		::System::String* roleId; // 0x30
 		::System::Int32 generation; // 0x38
 
 		::System::Void _ctor()

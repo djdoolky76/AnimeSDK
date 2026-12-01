@@ -3,7 +3,7 @@
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int IEffectExpressionConfig_TypeDefinitionIndex = 86101;
+	inline static constexpr unsigned int IEffectExpressionConfig_TypeDefinitionIndex = 55513;
 
 	class IEffectExpressionConfig
 	{

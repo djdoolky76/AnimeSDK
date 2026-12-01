@@ -1,0 +1,63 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GNOOMMCNMIJ.h"
+#include "unitysdk/System/Object.h"
+
+class PMPIIGOBDDB_FFLHKMNKCGI;
+namespace DG::Tweening { class Sequence; }
+
+#define PMPIIGOBDDB_KFACIMANEJG_ALHOIOJLIHA_OFFSET UNITYSDK_OFFSET(0x1CAE8980)
+#define PMPIIGOBDDB_KFACIMANEJG_DPGDEDLLKFG_OFFSET UNITYSDK_OFFSET(0x1CAE8510)
+#define PMPIIGOBDDB_KFACIMANEJG_EFAHGEMFIEI_OFFSET UNITYSDK_OFFSET(0x1CAE88F0)
+#define PMPIIGOBDDB_KFACIMANEJG_GNMFIAEICJH_OFFSET UNITYSDK_OFFSET(0x1CAE88D0)
+#define PMPIIGOBDDB_KFACIMANEJG_OFJPGCBBPOG_OFFSET UNITYSDK_OFFSET(0x1CAE88E0)
+#define PMPIIGOBDDB_KFACIMANEJG_OMEHFLJINBK_OFFSET UNITYSDK_OFFSET(0x1CAE8990)
+#define PMPIIGOBDDB_KFACIMANEJG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CAE8500)
+
+inline static constexpr unsigned int PMPIIGOBDDB_KFACIMANEJG_TypeDefinitionIndex = 42312;
+
+class PMPIIGOBDDB_KFACIMANEJG : public ::System::Object
+{
+public:
+	::DG::Tweening::Sequence* ANAFEBODOKA; // 0x10
+	::PMPIIGOBDDB_FFLHKMNKCGI* FKJKLFMLNDC; // 0x18
+	::System::Single FMFNCMCILOL; // 0x20
+	::GNOOMMCNMIJ BPBNHFDCDJD; // 0x24
+	::System::Boolean HDFBINODPLN; // 0x34
+	::System::Boolean OMDJMHECGLG; // 0x35
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PMPIIGOBDDB_KFACIMANEJG__CTOR_OFFSET))(this);
+	}
+
+	::System::Void DPGDEDLLKFG(::System::Single LCMEEOLHOKG)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + PMPIIGOBDDB_KFACIMANEJG_DPGDEDLLKFG_OFFSET))(this, LCMEEOLHOKG);
+	}
+
+	::System::Boolean GNMFIAEICJH()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + PMPIIGOBDDB_KFACIMANEJG_GNMFIAEICJH_OFFSET))(this);
+	}
+
+	::System::Boolean OFJPGCBBPOG()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + PMPIIGOBDDB_KFACIMANEJG_OFJPGCBBPOG_OFFSET))(this);
+	}
+
+	::System::Void EFAHGEMFIEI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PMPIIGOBDDB_KFACIMANEJG_EFAHGEMFIEI_OFFSET))(this);
+	}
+
+	::System::Single ALHOIOJLIHA()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + PMPIIGOBDDB_KFACIMANEJG_ALHOIOJLIHA_OFFSET))(this);
+	}
+
+	::System::Void OMEHFLJINBK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PMPIIGOBDDB_KFACIMANEJG_OMEHFLJINBK_OFFSET))(this);
+	}
+};

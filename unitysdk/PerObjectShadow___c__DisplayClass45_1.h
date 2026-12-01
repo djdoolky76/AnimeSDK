@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int PerObjectShadow___c__DisplayClass45_1_TypeDefinitionIndex = 27397;
+inline static constexpr unsigned int PerObjectShadow___c__DisplayClass45_1_TypeDefinitionIndex = 27252;
 
 template <typename T>
 struct alignas(4) PerObjectShadow___c__DisplayClass45_1

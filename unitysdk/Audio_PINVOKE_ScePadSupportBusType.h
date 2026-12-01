@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int Audio_PINVOKE_ScePadSupportBusType_TypeDefinitionIndex = 38665;
+inline static constexpr unsigned int Audio_PINVOKE_ScePadSupportBusType_TypeDefinitionIndex = 97001;
 
 enum class Audio_PINVOKE_ScePadSupportBusType : ::System::Int32
 {

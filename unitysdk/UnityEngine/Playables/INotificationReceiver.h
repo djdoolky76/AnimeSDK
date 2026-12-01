@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Playables
 {
-	inline static constexpr unsigned int INotificationReceiver_TypeDefinitionIndex = 6299;
+	inline static constexpr unsigned int INotificationReceiver_TypeDefinitionIndex = 6302;
 
 	class INotificationReceiver
 	{

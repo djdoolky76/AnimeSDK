@@ -9,7 +9,7 @@ namespace Foundation { class ITimestamp; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int FAddBehaviorParam_TypeDefinitionIndex = 9103;
+	inline static constexpr unsigned int FAddBehaviorParam_TypeDefinitionIndex = 9044;
 
 	struct alignas(8) FAddBehaviorParam
 	{

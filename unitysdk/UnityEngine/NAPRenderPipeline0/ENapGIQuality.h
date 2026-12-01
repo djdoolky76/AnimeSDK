@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ENapGIQuality_TypeDefinitionIndex = 5864;
+	inline static constexpr unsigned int ENapGIQuality_TypeDefinitionIndex = 5867;
 
 	enum class ENapGIQuality : ::System::Int32
 	{

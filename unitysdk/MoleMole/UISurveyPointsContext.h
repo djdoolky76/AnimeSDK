@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UISURVEYPOINTSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14E07600)
+#define MOLEMOLE_UISURVEYPOINTSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x176ABD50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISurveyPointsContext_TypeDefinitionIndex = 69142;
+	inline static constexpr unsigned int UISurveyPointsContext_TypeDefinitionIndex = 41141;
 
 	class UISurveyPointsContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* subTitle; // 0x28
+		::System::String* title; // 0x28
 		::System::String* content; // 0x30
-		::System::String* title; // 0x38
+		::System::String* subTitle; // 0x38
 
 		::System::Void _ctor()
 		{

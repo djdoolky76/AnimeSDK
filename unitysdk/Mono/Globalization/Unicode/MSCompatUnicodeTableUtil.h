@@ -4,8 +4,8 @@
 
 namespace Mono::Globalization::Unicode { class CodePointIndexer; }
 
-#define MONO_GLOBALIZATION_UNICODE_MSCOMPATUNICODETABLEUTIL__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D1AAEA0)
-#define MONO_GLOBALIZATION_UNICODE_MSCOMPATUNICODETABLEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1AB7F0)
+#define MONO_GLOBALIZATION_UNICODE_MSCOMPATUNICODETABLEUTIL__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E8D27E0)
+#define MONO_GLOBALIZATION_UNICODE_MSCOMPATUNICODETABLEUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8D3130)
 
 namespace Mono::Globalization::Unicode
 {
@@ -14,19 +14,19 @@ namespace Mono::Globalization::Unicode
 	class MSCompatUnicodeTableUtil : public ::System::Object
 	{
 	public:
-		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Category()
+		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Level2()
 		{
 			return (::Mono::Globalization::Unicode::CodePointIndexer**)Il2CppClass::FromTypeDefinitionIndex(MSCompatUnicodeTableUtil_TypeDefinitionIndex)->GetStaticField(0x650);
 		}
-		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Level3()
+		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Ignorable()
 		{
 			return (::Mono::Globalization::Unicode::CodePointIndexer**)Il2CppClass::FromTypeDefinitionIndex(MSCompatUnicodeTableUtil_TypeDefinitionIndex)->GetStaticField(0x658);
 		}
-		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Level1()
+		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Cjk()
 		{
 			return (::Mono::Globalization::Unicode::CodePointIndexer**)Il2CppClass::FromTypeDefinitionIndex(MSCompatUnicodeTableUtil_TypeDefinitionIndex)->GetStaticField(0x660);
 		}
-		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Ignorable()
+		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Category()
 		{
 			return (::Mono::Globalization::Unicode::CodePointIndexer**)Il2CppClass::FromTypeDefinitionIndex(MSCompatUnicodeTableUtil_TypeDefinitionIndex)->GetStaticField(0x668);
 		}
@@ -34,11 +34,11 @@ namespace Mono::Globalization::Unicode
 		{
 			return (::Mono::Globalization::Unicode::CodePointIndexer**)Il2CppClass::FromTypeDefinitionIndex(MSCompatUnicodeTableUtil_TypeDefinitionIndex)->GetStaticField(0x670);
 		}
-		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Cjk()
+		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Level1()
 		{
 			return (::Mono::Globalization::Unicode::CodePointIndexer**)Il2CppClass::FromTypeDefinitionIndex(MSCompatUnicodeTableUtil_TypeDefinitionIndex)->GetStaticField(0x678);
 		}
-		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Level2()
+		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Level3()
 		{
 			return (::Mono::Globalization::Unicode::CodePointIndexer**)Il2CppClass::FromTypeDefinitionIndex(MSCompatUnicodeTableUtil_TypeDefinitionIndex)->GetStaticField(0x680);
 		}

@@ -5,11 +5,11 @@
 
 namespace MoleMole { class FishFreeCameraConfig; }
 
-#define MOLEMOLE_FISHCAMERACONFIGGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x103FCC00)
+#define MOLEMOLE_FISHCAMERACONFIGGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x11839890)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FishCameraConfigGroup_TypeDefinitionIndex = 48400;
+	inline static constexpr unsigned int FishCameraConfigGroup_TypeDefinitionIndex = 70428;
 
 	class FishCameraConfigGroup : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_RENDERING_URPPROPERTYFILEDNAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA3E2A0)
+#define UNITYENGINE_RENDERING_URPPROPERTYFILEDNAME__CTOR_OFFSET UNITYSDK_OFFSET(0x200130B0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int URPPropertyFiledName_TypeDefinitionIndex = 26792;
+	inline static constexpr unsigned int URPPropertyFiledName_TypeDefinitionIndex = 28073;
 
 	class URPPropertyFiledName : public ::System::Attribute
 	{

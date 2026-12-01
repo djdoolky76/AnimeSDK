@@ -5,11 +5,11 @@
 namespace NPCCrowd::Animation { class ClipTextureEntry; }
 namespace NPCCrowd::Animation { class NPCCrowdAnimationData; }
 
-#define NPCCROWD_ANIMATION_NPCCROWDCLIPTEXTUREMANAGER_PENDINGUNLOADENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x3657B0)
+#define NPCCROWD_ANIMATION_NPCCROWDCLIPTEXTUREMANAGER_PENDINGUNLOADENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x38E580)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdClipTextureManager_PendingUnloadEntry_TypeDefinitionIndex = 64379;
+	inline static constexpr unsigned int NPCCrowdClipTextureManager_PendingUnloadEntry_TypeDefinitionIndex = 60991;
 
 	struct alignas(8) NPCCrowdClipTextureManager_PendingUnloadEntry
 	{

@@ -3,11 +3,11 @@
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int Finger_DOF_TypeDefinitionIndex = 37000;
+	inline static constexpr unsigned int Finger_DOF_TypeDefinitionIndex = 37733;
 
 	enum class Finger_DOF : ::System::Int32
 	{
-		One = 0,
 		Three = 1,
+		One = 0,
 	};
 }

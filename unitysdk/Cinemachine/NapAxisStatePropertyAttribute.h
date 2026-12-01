@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define CINEMACHINE_NAPAXISSTATEPROPERTYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6D600)
+#define CINEMACHINE_NAPAXISSTATEPROPERTYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x213B1410)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int NapAxisStatePropertyAttribute_TypeDefinitionIndex = 34326;
+	inline static constexpr unsigned int NapAxisStatePropertyAttribute_TypeDefinitionIndex = 35234;
 
 	class NapAxisStatePropertyAttribute : public ::UnityEngine::PropertyAttribute
 	{

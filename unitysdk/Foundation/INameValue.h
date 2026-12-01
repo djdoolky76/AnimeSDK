@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int INameValue_TypeDefinitionIndex = 9015;
+	inline static constexpr unsigned int INameValue_TypeDefinitionIndex = 8862;
 
 	class INameValue
 	{

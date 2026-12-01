@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_FLOWCANVAS_HOLLOWENTITYMOVEEVENT_PARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x3D9940)
+#define MOLEMOLE_FLOWCANVAS_HOLLOWENTITYMOVEEVENT_PARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x3BFDC0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int HollowEntityMoveEvent_Param_TypeDefinitionIndex = 67404;
+	inline static constexpr unsigned int HollowEntityMoveEvent_Param_TypeDefinitionIndex = 41193;
 
 	struct alignas(4) HollowEntityMoveEvent_Param
 	{

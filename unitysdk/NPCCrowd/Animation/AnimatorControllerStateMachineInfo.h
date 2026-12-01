@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimatorControllerStateMachineInfo_TypeDefinitionIndex = 90752;
+	inline static constexpr unsigned int AnimatorControllerStateMachineInfo_TypeDefinitionIndex = 91020;
 
 	struct alignas(4) AnimatorControllerStateMachineInfo
 	{

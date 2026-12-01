@@ -6,12 +6,12 @@
 namespace BinaryTracingFramework::Serialize { class BaseArchive; }
 namespace BinaryTracingFramework::Serialize { class ISerializableObject; }
 
-#define BINARYTRACINGFRAMEWORK_SERIALIZE_ARCHIVEFRIENDLY_SERIALIZEOBJ_OFFSET UNITYSDK_OFFSET(0x1FA364A0)
-#define BINARYTRACINGFRAMEWORK_SERIALIZE_ARCHIVEFRIENDLY_SERIALIZE_1_OFFSET UNITYSDK_OFFSET(0x1FA33920)
+#define BINARYTRACINGFRAMEWORK_SERIALIZE_ARCHIVEFRIENDLY_SERIALIZEOBJ_OFFSET UNITYSDK_OFFSET(0x211C83B0)
+#define BINARYTRACINGFRAMEWORK_SERIALIZE_ARCHIVEFRIENDLY_SERIALIZE_1_OFFSET UNITYSDK_OFFSET(0x211C5830)
 
 namespace BinaryTracingFramework::Serialize
 {
-	inline static constexpr unsigned int ArchiveFriendly_TypeDefinitionIndex = 34155;
+	inline static constexpr unsigned int ArchiveFriendly_TypeDefinitionIndex = 35063;
 
 	class ArchiveFriendly : public ::System::Object
 	{

@@ -7,39 +7,39 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define VOLUMETRICMISTMANAGER_BLITVOLUMETRICMIST_OFFSET UNITYSDK_OFFSET(0x1D701CD0)
-#define VOLUMETRICMISTMANAGER_DRAWVOLUMETRICMIST_OFFSET UNITYSDK_OFFSET(0x1D7247D0)
-#define VOLUMETRICMISTMANAGER_HASVOLUMETRICMISTRENDER_OFFSET UNITYSDK_OFFSET(0x1D701C30)
-#define VOLUMETRICMISTMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D725010)
+#define VOLUMETRICMISTMANAGER_BLITVOLUMETRICMIST_OFFSET UNITYSDK_OFFSET(0x1EBEA590)
+#define VOLUMETRICMISTMANAGER_DRAWVOLUMETRICMIST_OFFSET UNITYSDK_OFFSET(0x1EC0ED20)
+#define VOLUMETRICMISTMANAGER_HASVOLUMETRICMISTRENDER_OFFSET UNITYSDK_OFFSET(0x1EBEA4F0)
+#define VOLUMETRICMISTMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC0F560)
 
-inline static constexpr unsigned int VolumetricMistManager_TypeDefinitionIndex = 26507;
+inline static constexpr unsigned int VolumetricMistManager_TypeDefinitionIndex = 27519;
 
 class VolumetricMistManager : public ::System::Object
 {
 public:
 	static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_VolumetricMistRenderInfos()
 	{
-		return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x22F60);
-	}
-	static ::System::Int32* StaticGet__VolumetricMistScreenSize()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x5310);
-	}
-	static ::System::Int32* StaticGet__Cull()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x5314);
-	}
-	static ::System::Int32* StaticGet__VolumetricMistTex()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x5318);
-	}
-	static ::System::Boolean* StaticGet_s_MistBlitAfterParticleDecal()
-	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x531C);
+		return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x24250);
 	}
 	static ::System::Int32* StaticGet__UseNearQuadDepth()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x5320);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x5880);
+	}
+	static ::System::Int32* StaticGet__Cull()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x5884);
+	}
+	static ::System::Int32* StaticGet__VolumetricMistTex()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x5888);
+	}
+	static ::System::Boolean* StaticGet_s_MistBlitAfterParticleDecal()
+	{
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x588C);
+	}
+	static ::System::Int32* StaticGet__VolumetricMistScreenSize()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(VolumetricMistManager_TypeDefinitionIndex)->GetStaticField(0x5890);
 	}
 
 	static ::System::Void _cctor()

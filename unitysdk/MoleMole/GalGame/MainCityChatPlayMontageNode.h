@@ -1,35 +1,35 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DCEDCNCPFDL.h"
+#include "unitysdk/AOEDGKAJOJI.h"
 #include "unitysdk/MoleMole/GalGame/MainCityChatPlayableNodeBase.h"
 #include "unitysdk/NPCCrowd/Ability/EMontageEndBehavior.h"
 #include "unitysdk/NPCCrowd/Ability/EMontagePriorityLayer.h"
 
-class BAPNBOCDBHM;
+class EDBJOFOBBIC;
 namespace MoleMole { class UIBaseChatPlayController; }
 namespace MoleMole { class UIMainCityChatPlayContext; }
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE_GET_SHOWGROUPMEMBERID_OFFSET UNITYSDK_OFFSET(0x124639F0)
-#define MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE_GET_SHOWTAGID_OFFSET UNITYSDK_OFFSET(0x124639E0)
-#define MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE_INSTANTIATE_OFFSET UNITYSDK_OFFSET(0x12463A00)
-#define MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x124639C0)
+#define MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE_GET_SHOWGROUPMEMBERID_OFFSET UNITYSDK_OFFSET(0x147DCD90)
+#define MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE_GET_SHOWTAGID_OFFSET UNITYSDK_OFFSET(0x147DCD80)
+#define MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE_INSTANTIATE_OFFSET UNITYSDK_OFFSET(0x147DCDA0)
+#define MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x147DCD60)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int MainCityChatPlayMontageNode_TypeDefinitionIndex = 50609;
+	inline static constexpr unsigned int MainCityChatPlayMontageNode_TypeDefinitionIndex = 56811;
 
 	class MainCityChatPlayMontageNode : public ::MoleMole::GalGame::MainCityChatPlayableNodeBase
 	{
 	public:
 		::System::String* GroupMemberID; // 0x18
-		::System::Int32 MontageID; // 0x20
-		::DCEDCNCPFDL EntitySourceType; // 0x24
-		::System::Int32 TagID; // 0x28
-		::System::Boolean MontageIDUseAnimationID; // 0x2C
+		::NPCCrowd::Ability::EMontagePriorityLayer PriorityLayer; // 0x20
+		::NPCCrowd::Ability::EMontageEndBehavior EndBehavior; // 0x24
+		::System::Boolean MontageIDUseAnimationID; // 0x28
 		::System::Byte _padding0[0x3];
-		::NPCCrowd::Ability::EMontagePriorityLayer PriorityLayer; // 0x30
-		::NPCCrowd::Ability::EMontageEndBehavior EndBehavior; // 0x34
+		::System::Int32 TagID; // 0x2C
+		::AOEDGKAJOJI EntitySourceType; // 0x30
+		::System::Int32 MontageID; // 0x34
 
 		::System::Void _ctor()
 		{
@@ -46,9 +46,9 @@ namespace MoleMole::GalGame
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE_GET_SHOWGROUPMEMBERID_OFFSET))(this);
 		}
 
-		::BAPNBOCDBHM* Instantiate(::MoleMole::UIBaseChatPlayController* controller, ::MoleMole::UIMainCityChatPlayContext* context)
+		::EDBJOFOBBIC* Instantiate(::MoleMole::UIBaseChatPlayController* controller, ::MoleMole::UIMainCityChatPlayContext* context)
 		{
-			return ((::BAPNBOCDBHM*(*)(::PVOID, ::MoleMole::UIBaseChatPlayController*, ::MoleMole::UIMainCityChatPlayContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE_INSTANTIATE_OFFSET))(this, controller, context);
+			return ((::EDBJOFOBBIC*(*)(::PVOID, ::MoleMole::UIBaseChatPlayController*, ::MoleMole::UIMainCityChatPlayContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATPLAYMONTAGENODE_INSTANTIATE_OFFSET))(this, controller, context);
 		}
 	};
 }

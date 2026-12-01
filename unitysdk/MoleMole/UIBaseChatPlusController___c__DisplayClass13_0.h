@@ -5,12 +5,12 @@
 namespace MoleMole { class UIBaseChatPlusController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIBASECHATPLUSCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16EAE080)
-#define MOLEMOLE_UIBASECHATPLUSCONTROLLER___C__DISPLAYCLASS13_0__PLAYMASKFADEIN_B__0_OFFSET UNITYSDK_OFFSET(0x16EAE090)
+#define MOLEMOLE_UIBASECHATPLUSCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19453A80)
+#define MOLEMOLE_UIBASECHATPLUSCONTROLLER___C__DISPLAYCLASS13_0__PLAYMASKFADEIN_B__0_OFFSET UNITYSDK_OFFSET(0x19453A90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBaseChatPlusController___c__DisplayClass13_0_TypeDefinitionIndex = 80188;
+	inline static constexpr unsigned int UIBaseChatPlusController___c__DisplayClass13_0_TypeDefinitionIndex = 67836;
 
 	class UIBaseChatPlusController___c__DisplayClass13_0 : public ::System::Object
 	{

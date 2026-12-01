@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/AKGLLFEICNA.h"
+#include "unitysdk/BCMLKAGABGG.h"
+
+class CPNAANOPANN;
+class FKLEGHCNIIN_KNJFJFHIIJD;
+
+#define FKLEGHCNIIN_IMMPJLLCNOP_FOCKNJKDPNM_OFFSET UNITYSDK_OFFSET(0x184EF1B0)
+#define FKLEGHCNIIN_IMMPJLLCNOP__CTOR_OFFSET UNITYSDK_OFFSET(0x184EF1A0)
+
+inline static constexpr unsigned int FKLEGHCNIIN_IMMPJLLCNOP_TypeDefinitionIndex = 55863;
+
+class FKLEGHCNIIN_IMMPJLLCNOP : public ::System::Object
+{
+public:
+	::FKLEGHCNIIN_KNJFJFHIIJD* JOKIHLJDNPP; // 0x10
+	::CPNAANOPANN* HKNHKOCBJKJ; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FKLEGHCNIIN_IMMPJLLCNOP__CTOR_OFFSET))(this);
+	}
+
+	::BCMLKAGABGG FOCKNJKDPNM(::AKGLLFEICNA JOMIJNLMNEE)
+	{
+		return ((::BCMLKAGABGG(*)(::PVOID, ::AKGLLFEICNA))((::PBYTE)hIl2Cpp + FKLEGHCNIIN_IMMPJLLCNOP_FOCKNJKDPNM_OFFSET))(this, JOMIJNLMNEE);
+	}
+};

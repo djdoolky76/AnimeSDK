@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIActivityDemoTrialBGEffectWidgetController; }
 
-#define MOLEMOLE_UIACTIVITYRETURNDEMOINFOWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x198289A0)
-#define MOLEMOLE_UIACTIVITYRETURNDEMOINFOWIDGETCONTROLLER___C__DISPLAYCLASS7_0__STARTEXCHANGEROLEANIM_B__0_OFFSET UNITYSDK_OFFSET(0x198289B0)
+#define MOLEMOLE_UIACTIVITYRETURNDEMOINFOWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE14CF0)
+#define MOLEMOLE_UIACTIVITYRETURNDEMOINFOWIDGETCONTROLLER___C__DISPLAYCLASS7_0__STARTEXCHANGEROLEANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1BE14D00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityReturnDemoInfoWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 59194;
+	inline static constexpr unsigned int UIActivityReturnDemoInfoWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 69807;
 
 	class UIActivityReturnDemoInfoWidgetController___c__DisplayClass7_0 : public ::System::Object
 	{

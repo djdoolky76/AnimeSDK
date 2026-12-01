@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_NapLODCalculateLevels_TypeDefinitionIndex = 5626;
+	inline static constexpr unsigned int PostLateUpdate_NapLODCalculateLevels_TypeDefinitionIndex = 5629;
 
 	struct alignas(4) PostLateUpdate_NapLODCalculateLevels
 	{

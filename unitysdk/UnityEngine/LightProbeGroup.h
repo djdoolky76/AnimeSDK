@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Behaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define UNITYENGINE_LIGHTPROBEGROUP_GET_PROBEPOSITIONS_OFFSET UNITYSDK_OFFSET(0x1EC8E530)
-#define UNITYENGINE_LIGHTPROBEGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC8E540)
+#define UNITYENGINE_LIGHTPROBEGROUP_GET_PROBEPOSITIONS_OFFSET UNITYSDK_OFFSET(0x202D77C0)
+#define UNITYENGINE_LIGHTPROBEGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x202D77D0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LightProbeGroup_TypeDefinitionIndex = 5258;
+	inline static constexpr unsigned int LightProbeGroup_TypeDefinitionIndex = 5259;
 
 	class LightProbeGroup : public ::UnityEngine::Behaviour
 	{

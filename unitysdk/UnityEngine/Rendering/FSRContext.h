@@ -9,7 +9,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int FSRContext_TypeDefinitionIndex = 6162;
+	inline static constexpr unsigned int FSRContext_TypeDefinitionIndex = 6165;
 
 	struct alignas(4) FSRContext
 	{

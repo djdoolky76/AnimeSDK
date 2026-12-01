@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BENIKKOGNDL;
+class BENIKKOGNDL_GFHNJFGLDFO;
+class BENIKKOGNDL_OGEMKMBJMBM;
+class HPJKMAGHPPF;
+namespace NPCCrowd::AI { class ReactionCallbackDelegate; }
+
+#define BENIKKOGNDL_PIGPJGDMLPH_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x181732D0)
+#define BENIKKOGNDL_PIGPJGDMLPH_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_SINGLE__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x18173B00)
+#define BENIKKOGNDL_PIGPJGDMLPH_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x18173B60)
+#define BENIKKOGNDL_PIGPJGDMLPH_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x18173B10)
+#define BENIKKOGNDL_PIGPJGDMLPH_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x181732C0)
+#define BENIKKOGNDL_PIGPJGDMLPH__CTOR_OFFSET UNITYSDK_OFFSET(0x181732B0)
+
+inline static constexpr unsigned int BENIKKOGNDL_PIGPJGDMLPH_TypeDefinitionIndex = 59475;
+
+class BENIKKOGNDL_PIGPJGDMLPH : public ::System::Object
+{
+public:
+	::NPCCrowd::AI::ReactionCallbackDelegate* IFDEAPEFBKO; // 0x10
+	::BENIKKOGNDL_GFHNJFGLDFO* OOMGAGHBEOA; // 0x18
+	::BENIKKOGNDL* FNBOEMNMCMG; // 0x20
+	::BENIKKOGNDL_OGEMKMBJMBM* GHIJLHPDCEI; // 0x28
+	::HPJKMAGHPPF* PDDCNMKGMCP; // 0x30
+	::System::Int32 MKKFGKAKCJO; // 0x38
+	::System::Int32 IAPGJIJIJKA; // 0x3C
+	::System::Single JDGPOCBBICN; // 0x40
+
+	::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + BENIKKOGNDL_PIGPJGDMLPH__CTOR_OFFSET))(this, MKKFGKAKCJO);
+	}
+
+	::System::Void System_IDisposable_Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BENIKKOGNDL_PIGPJGDMLPH_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean MoveNext()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + BENIKKOGNDL_PIGPJGDMLPH_MOVENEXT_OFFSET))(this);
+	}
+
+	::System::Single System_Collections_Generic_IEnumerator_System_Single__get_Current()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + BENIKKOGNDL_PIGPJGDMLPH_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_SINGLE__GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Void System_Collections_IEnumerator_Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BENIKKOGNDL_PIGPJGDMLPH_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_IEnumerator_get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + BENIKKOGNDL_PIGPJGDMLPH_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+	}
+};

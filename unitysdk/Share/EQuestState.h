@@ -3,14 +3,14 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EQuestState_TypeDefinitionIndex = 14856;
+	inline static constexpr unsigned int EQuestState_TypeDefinitionIndex = 14375;
 
 	enum class EQuestState : ::System::Int16
 	{
-		Finished = 3,
-		Unlocked = 0,
 		Ready = 10,
+		Finished = 3,
 		ToFinish = 2,
+		Unlocked = 0,
 		InProgress = 1,
 	};
 }

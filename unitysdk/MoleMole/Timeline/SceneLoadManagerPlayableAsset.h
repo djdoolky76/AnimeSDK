@@ -8,13 +8,13 @@
 namespace MoleMole::Timeline { class SceneLoadManagerControlBehavior; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_SCENELOADMANAGERPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x13F27CF0)
-#define MOLEMOLE_TIMELINE_SCENELOADMANAGERPLAYABLEASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x13F27CE0)
-#define MOLEMOLE_TIMELINE_SCENELOADMANAGERPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x13F27E40)
+#define MOLEMOLE_TIMELINE_SCENELOADMANAGERPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1C48F0B0)
+#define MOLEMOLE_TIMELINE_SCENELOADMANAGERPLAYABLEASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1C48F0A0)
+#define MOLEMOLE_TIMELINE_SCENELOADMANAGERPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1C48F200)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int SceneLoadManagerPlayableAsset_TypeDefinitionIndex = 62173;
+	inline static constexpr unsigned int SceneLoadManagerPlayableAsset_TypeDefinitionIndex = 44288;
 
 	class SceneLoadManagerPlayableAsset : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -31,9 +31,9 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_SCENELOADMANAGERPLAYABLEASSET_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_SCENELOADMANAGERPLAYABLEASSET_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, NJOAJLDJCCJ);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_SCENELOADMANAGERPLAYABLEASSET_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, GMMOMGHMCJI);
 		}
 	};
 }

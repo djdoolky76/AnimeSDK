@@ -6,11 +6,11 @@ namespace MoleMole { class FishMove3DCurve; }
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_FISHMOVEPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x12B2EFE0)
+#define MOLEMOLE_FISHMOVEPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x14EDE620)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FishMoveParam_TypeDefinitionIndex = 93146;
+	inline static constexpr unsigned int FishMoveParam_TypeDefinitionIndex = 58665;
 
 	class FishMoveParam : public ::System::Object
 	{

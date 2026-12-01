@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Material; }
 
-#define COFFEE_UISOFTMASK_MATERIALENTRY_RELEASE_OFFSET UNITYSDK_OFFSET(0x1FCE8620)
-#define COFFEE_UISOFTMASK_MATERIALENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE82B0)
+#define COFFEE_UISOFTMASK_MATERIALENTRY_RELEASE_OFFSET UNITYSDK_OFFSET(0x2141F0F0)
+#define COFFEE_UISOFTMASK_MATERIALENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x2141ED80)
 
 namespace Coffee::UISoftMask
 {
-	inline static constexpr unsigned int MaterialEntry_TypeDefinitionIndex = 96118;
+	inline static constexpr unsigned int MaterialEntry_TypeDefinitionIndex = 100015;
 
 	class MaterialEntry : public ::System::Object
 	{

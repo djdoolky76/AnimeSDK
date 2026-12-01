@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZKFRIENDMARKETSTORETASKWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18F63590)
+#define MOLEMOLE_UIZKFRIENDMARKETSTORETASKWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12B62B70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZKFriendMarketStoreTaskWidgetController_Context_TypeDefinitionIndex = 45227;
+	inline static constexpr unsigned int UIZKFriendMarketStoreTaskWidgetController_Context_TypeDefinitionIndex = 42714;
 
 	class UIZKFriendMarketStoreTaskWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

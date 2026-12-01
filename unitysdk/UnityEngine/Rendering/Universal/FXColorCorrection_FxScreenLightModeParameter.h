@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/FXColorCorrection_FxScreenLightMode.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_FXSCREENLIGHTMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8BEF50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_FXSCREENLIGHTMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2F420)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int FXColorCorrection_FxScreenLightModeParameter_TypeDefinitionIndex = 27264;
+	inline static constexpr unsigned int FXColorCorrection_FxScreenLightModeParameter_TypeDefinitionIndex = 27571;
 
 	class FXColorCorrection_FxScreenLightModeParameter
 	{

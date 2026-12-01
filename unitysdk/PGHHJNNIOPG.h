@@ -1,0 +1,96 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DNNGFLKJGEH.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { class String; }
+
+#define PGHHJNNIOPG_ADLLDKLAJHG_OFFSET UNITYSDK_OFFSET(0x1C1967A0)
+#define PGHHJNNIOPG_ANCJIPLOCIP_OFFSET UNITYSDK_OFFSET(0x1C196930)
+#define PGHHJNNIOPG_DCLLANHMPOP_OFFSET UNITYSDK_OFFSET(0x1C196830)
+#define PGHHJNNIOPG_DOPMCLIFOCA_OFFSET UNITYSDK_OFFSET(0x1C196620)
+#define PGHHJNNIOPG_HEGELPCJDCD_OFFSET UNITYSDK_OFFSET(0x1C1966A0)
+#define PGHHJNNIOPG_LBLIKLMCEDE_OFFSET UNITYSDK_OFFSET(0x1C1969B0)
+#define PGHHJNNIOPG_LMCGCMNCCAP_OFFSET UNITYSDK_OFFSET(0x1C196A30)
+#define PGHHJNNIOPG_PCMANENMOBN_OFFSET UNITYSDK_OFFSET(0x1C1968B0)
+#define PGHHJNNIOPG_POKOCNKNEHK_OFFSET UNITYSDK_OFFSET(0x1C196720)
+#define PGHHJNNIOPG__CTOR_OFFSET UNITYSDK_OFFSET(0x88B400)
+
+inline static constexpr unsigned int PGHHJNNIOPG_TypeDefinitionIndex = 87162;
+
+struct alignas(8) PGHHJNNIOPG
+{
+	::System::String* NGPODGLHJCJ; // 0x10
+	::DNNGFLKJGEH ADOPJBIICHE; // 0x18
+	::System::Byte _padding0[0x4];
+	::System::String* MDJONOMEDAI; // 0x20
+	::System::String* KFDODEPACFA; // 0x28
+
+	::System::Void _ctor(::System::String* NEMKIJAJPDC, ::DNNGFLKJGEH NAAGEKIJEFO, ::System::String* OKFOFMDGMMD, ::System::String* IHINKCCFBBL)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::String*, ::DNNGFLKJGEH, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + PGHHJNNIOPG__CTOR_OFFSET))(this, NEMKIJAJPDC, NAAGEKIJEFO, OKFOFMDGMMD, IHINKCCFBBL);
+	}
+
+	/*
+	static ::PGHHJNNIOPG DOPMCLIFOCA(::System::String* NEMKIJAJPDC)
+	{
+		return ((::PGHHJNNIOPG(*)(::System::String*))((::PBYTE)hIl2Cpp + PGHHJNNIOPG_DOPMCLIFOCA_OFFSET))(NEMKIJAJPDC);
+	}
+	*/
+
+	/*
+	static ::PGHHJNNIOPG HEGELPCJDCD(::System::String* NEMKIJAJPDC)
+	{
+		return ((::PGHHJNNIOPG(*)(::System::String*))((::PBYTE)hIl2Cpp + PGHHJNNIOPG_HEGELPCJDCD_OFFSET))(NEMKIJAJPDC);
+	}
+	*/
+
+	/*
+	static ::PGHHJNNIOPG POKOCNKNEHK(::System::String* NEMKIJAJPDC)
+	{
+		return ((::PGHHJNNIOPG(*)(::System::String*))((::PBYTE)hIl2Cpp + PGHHJNNIOPG_POKOCNKNEHK_OFFSET))(NEMKIJAJPDC);
+	}
+	*/
+
+	/*
+	static ::PGHHJNNIOPG ADLLDKLAJHG(::System::String* NEMKIJAJPDC, ::System::String* OKFOFMDGMMD, ::System::String* IHINKCCFBBL)
+	{
+		return ((::PGHHJNNIOPG(*)(::System::String*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + PGHHJNNIOPG_ADLLDKLAJHG_OFFSET))(NEMKIJAJPDC, OKFOFMDGMMD, IHINKCCFBBL);
+	}
+	*/
+
+	/*
+	static ::PGHHJNNIOPG DCLLANHMPOP(::System::String* NEMKIJAJPDC)
+	{
+		return ((::PGHHJNNIOPG(*)(::System::String*))((::PBYTE)hIl2Cpp + PGHHJNNIOPG_DCLLANHMPOP_OFFSET))(NEMKIJAJPDC);
+	}
+	*/
+
+	/*
+	static ::PGHHJNNIOPG PCMANENMOBN(::System::String* NEMKIJAJPDC)
+	{
+		return ((::PGHHJNNIOPG(*)(::System::String*))((::PBYTE)hIl2Cpp + PGHHJNNIOPG_PCMANENMOBN_OFFSET))(NEMKIJAJPDC);
+	}
+	*/
+
+	/*
+	static ::PGHHJNNIOPG ANCJIPLOCIP(::System::String* NEMKIJAJPDC)
+	{
+		return ((::PGHHJNNIOPG(*)(::System::String*))((::PBYTE)hIl2Cpp + PGHHJNNIOPG_ANCJIPLOCIP_OFFSET))(NEMKIJAJPDC);
+	}
+	*/
+
+	/*
+	static ::PGHHJNNIOPG LBLIKLMCEDE(::System::String* NEMKIJAJPDC)
+	{
+		return ((::PGHHJNNIOPG(*)(::System::String*))((::PBYTE)hIl2Cpp + PGHHJNNIOPG_LBLIKLMCEDE_OFFSET))(NEMKIJAJPDC);
+	}
+	*/
+
+	/*
+	static ::PGHHJNNIOPG LMCGCMNCCAP(::System::String* NEMKIJAJPDC)
+	{
+		return ((::PGHHJNNIOPG(*)(::System::String*))((::PBYTE)hIl2Cpp + PGHHJNNIOPG_LMCGCMNCCAP_OFFSET))(NEMKIJAJPDC);
+	}
+	*/
+};

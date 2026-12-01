@@ -5,13 +5,13 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UICLOUDCONTROLLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1984F100)
-#define MOLEMOLE_UICLOUDCONTROLLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1984F080)
-#define MOLEMOLE_UICLOUDCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1984F180)
+#define MOLEMOLE_UICLOUDCONTROLLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1BE3C8C0)
+#define MOLEMOLE_UICLOUDCONTROLLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1BE3C840)
+#define MOLEMOLE_UICLOUDCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE3C940)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICloudController_TypeDefinitionIndex = 43084;
+	inline static constexpr unsigned int UICloudController_TypeDefinitionIndex = 80620;
 
 	class UICloudController : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

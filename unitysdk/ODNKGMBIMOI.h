@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FMKCKMGIEOD.h"
+#include "unitysdk/FOFNIOBADIA.h"
+#include "unitysdk/MEOOEBHLNOL.h"
+
+class KHCMGKKBMNH;
+class NMDHEKDLNOA;
+
+#define ODNKGMBIMOI_EJODGPLMCFF_OFFSET UNITYSDK_OFFSET(0xC95B250)
+#define ODNKGMBIMOI_GIKHHOKEAHE_OFFSET UNITYSDK_OFFSET(0xC95AA40)
+#define ODNKGMBIMOI_HKHLFBLPBGL_OFFSET UNITYSDK_OFFSET(0xC95B3E0)
+#define ODNKGMBIMOI_KNJFPHDFNHO_OFFSET UNITYSDK_OFFSET(0xC95AA30)
+#define ODNKGMBIMOI_LGFLPCKAHBC_OFFSET UNITYSDK_OFFSET(0xC95B470)
+#define ODNKGMBIMOI_NNFBOLCMNPI_OFFSET UNITYSDK_OFFSET(0xC95B360)
+#define ODNKGMBIMOI_OLJEEJLNLID_OFFSET UNITYSDK_OFFSET(0xC95B910)
+#define ODNKGMBIMOI__CTOR_OFFSET UNITYSDK_OFFSET(0xC95B3D0)
+
+inline static constexpr unsigned int ODNKGMBIMOI_TypeDefinitionIndex = 48685;
+
+class ODNKGMBIMOI : public ::FMKCKMGIEOD
+{
+public:
+	// static const ::System::Boolean NPDHJFLECHA = 0x1; // 0x0
+	::MEOOEBHLNOL MKEHBKNOJHI; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ODNKGMBIMOI__CTOR_OFFSET))(this);
+	}
+
+	::FOFNIOBADIA KNJFPHDFNHO()
+	{
+		return ((::FOFNIOBADIA(*)(::PVOID))((::PBYTE)hIl2Cpp + ODNKGMBIMOI_KNJFPHDFNHO_OFFSET))(this);
+	}
+
+	::System::Void GIKHHOKEAHE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ODNKGMBIMOI_GIKHHOKEAHE_OFFSET))(this);
+	}
+
+	::System::Void NNFBOLCMNPI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ODNKGMBIMOI_NNFBOLCMNPI_OFFSET))(this);
+	}
+
+	::System::Void HKHLFBLPBGL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ODNKGMBIMOI_HKHLFBLPBGL_OFFSET))(this);
+	}
+
+	::NMDHEKDLNOA* EJODGPLMCFF()
+	{
+		return ((::NMDHEKDLNOA*(*)(::PVOID))((::PBYTE)hIl2Cpp + ODNKGMBIMOI_EJODGPLMCFF_OFFSET))(this);
+	}
+
+	static ::System::Boolean LGFLPCKAHBC(::KHCMGKKBMNH* FANKJIKKAJJ)
+	{
+		return ((::System::Boolean(*)(::KHCMGKKBMNH*))((::PBYTE)hIl2Cpp + ODNKGMBIMOI_LGFLPCKAHBC_OFFSET))(FANKJIKKAJJ);
+	}
+
+	::System::Void OLJEEJLNLID()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ODNKGMBIMOI_OLJEEJLNLID_OFFSET))(this);
+	}
+};

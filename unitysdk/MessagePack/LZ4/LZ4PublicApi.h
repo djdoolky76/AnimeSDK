@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MESSAGEPACK_LZ4_LZ4PUBLICAPI_DECODE_OFFSET UNITYSDK_OFFSET(0x1D479FB0)
-#define MESSAGEPACK_LZ4_LZ4PUBLICAPI_ENCODE_OFFSET UNITYSDK_OFFSET(0x1D479EF0)
+#define MESSAGEPACK_LZ4_LZ4PUBLICAPI_DECODE_OFFSET UNITYSDK_OFFSET(0x1F4C2EA0)
+#define MESSAGEPACK_LZ4_LZ4PUBLICAPI_ENCODE_OFFSET UNITYSDK_OFFSET(0x1F4C2DE0)
 
 namespace MessagePack::LZ4
 {
-	inline static constexpr unsigned int LZ4PublicApi_TypeDefinitionIndex = 29987;
+	inline static constexpr unsigned int LZ4PublicApi_TypeDefinitionIndex = 30526;
 
 	class LZ4PublicApi : public ::System::Object
 	{

@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class IDGDIFDMIDP;
+class MAKPIILJADI;
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIINGAMEINVITECIRCLEROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1901BD40)
+#define MOLEMOLE_UIINGAMEINVITECIRCLEROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19E72330)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInGameInviteCircleRowContext_TypeDefinitionIndex = 40401;
+	inline static constexpr unsigned int UIInGameInviteCircleRowContext_TypeDefinitionIndex = 52055;
 
 	class UIInGameInviteCircleRowContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::IDGDIFDMIDP* CircleDataExt; // 0x28
-		::System::Action_1<::IDGDIFDMIDP*>* OnClickCircle; // 0x30
+		::System::Action_1<::MAKPIILJADI*>* OnClickCircle; // 0x28
+		::MAKPIILJADI* CircleDataExt; // 0x30
 
 		::System::Void _ctor()
 		{

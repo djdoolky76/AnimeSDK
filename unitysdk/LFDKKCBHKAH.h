@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class MNBMABAEHLL;
+class NABELLCPBOF;
+
+#define LFDKKCBHKAH_DGGNKPMBJFG_OFFSET UNITYSDK_OFFSET(0x1680F360)
+#define LFDKKCBHKAH_ELKLLOOJIFB_OFFSET UNITYSDK_OFFSET(0x1680F2B0)
+#define LFDKKCBHKAH_JELIBILFBEL_OFFSET UNITYSDK_OFFSET(0x1680F3C0)
+#define LFDKKCBHKAH_MDKDNLOABOF_OFFSET UNITYSDK_OFFSET(0x1680F240)
+#define LFDKKCBHKAH_OLCNOHFOOAE_OFFSET UNITYSDK_OFFSET(0x1680F420)
+#define LFDKKCBHKAH_PDNKJOKDKJL_OFFSET UNITYSDK_OFFSET(0x1680F2A0)
+#define LFDKKCBHKAH_PFGEIDAAABO_OFFSET UNITYSDK_OFFSET(0x1680F310)
+#define LFDKKCBHKAH__CTOR_OFFSET UNITYSDK_OFFSET(0x1680F230)
+
+inline static constexpr unsigned int LFDKKCBHKAH_TypeDefinitionIndex = 73950;
+
+class LFDKKCBHKAH : public ::System::Object
+{
+public:
+	::NABELLCPBOF* HBJOMBHDEDL; // 0x10
+	::MNBMABAEHLL* BABNIKIAOHL; // 0x18
+	::System::Int32 AKKKKOMFKND; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LFDKKCBHKAH__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean MDKDNLOABOF()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + LFDKKCBHKAH_MDKDNLOABOF_OFFSET))(this);
+	}
+
+	::MNBMABAEHLL* PDNKJOKDKJL()
+	{
+		return ((::MNBMABAEHLL*(*)(::PVOID))((::PBYTE)hIl2Cpp + LFDKKCBHKAH_PDNKJOKDKJL_OFFSET))(this);
+	}
+
+	::System::Boolean ELKLLOOJIFB()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + LFDKKCBHKAH_ELKLLOOJIFB_OFFSET))(this);
+	}
+
+	::System::Void PFGEIDAAABO(::MNBMABAEHLL* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::MNBMABAEHLL*))((::PBYTE)hIl2Cpp + LFDKKCBHKAH_PFGEIDAAABO_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Boolean DGGNKPMBJFG()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + LFDKKCBHKAH_DGGNKPMBJFG_OFFSET))(this);
+	}
+
+	::System::Void JELIBILFBEL(::NABELLCPBOF* HBJOMBHDEDL, ::System::Int32 BIOCAHKFBAA)
+	{
+		return ((::System::Void(*)(::PVOID, ::NABELLCPBOF*, ::System::Int32))((::PBYTE)hIl2Cpp + LFDKKCBHKAH_JELIBILFBEL_OFFSET))(this, HBJOMBHDEDL, BIOCAHKFBAA);
+	}
+
+	::NABELLCPBOF* OLCNOHFOOAE()
+	{
+		return ((::NABELLCPBOF*(*)(::PVOID))((::PBYTE)hIl2Cpp + LFDKKCBHKAH_OLCNOHFOOAE_OFFSET))(this);
+	}
+};

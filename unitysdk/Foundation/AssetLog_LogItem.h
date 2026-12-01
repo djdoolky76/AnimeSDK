@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define FOUNDATION_ASSETLOG_LOGITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF03550)
+#define FOUNDATION_ASSETLOG_LOGITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x205A8570)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AssetLog_LogItem_TypeDefinitionIndex = 8398;
+	inline static constexpr unsigned int AssetLog_LogItem_TypeDefinitionIndex = 8125;
 
 	class AssetLog_LogItem : public ::System::Object
 	{
 	public:
-		::System::String* Path; // 0x10
-		::System::String* CallStack; // 0x18
-		::System::String* TypeInfo; // 0x20
+		::System::String* TypeInfo; // 0x10
+		::System::String* Path; // 0x18
+		::System::String* CallStack; // 0x20
 		::System::String* TimeInfo; // 0x28
 		::System::String* RefAsset; // 0x30
 		::System::Int32 RefCount; // 0x38

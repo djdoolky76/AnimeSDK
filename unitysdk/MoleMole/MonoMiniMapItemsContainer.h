@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONOMINIMAPITEMSCONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0x14B01450)
+#define MOLEMOLE_MONOMINIMAPITEMSCONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0x13D26D90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMiniMapItemsContainer_TypeDefinitionIndex = 57923;
+	inline static constexpr unsigned int MonoMiniMapItemsContainer_TypeDefinitionIndex = 89446;
 
 	class MonoMiniMapItemsContainer : public ::UnityEngine::MonoBehaviour
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_VEHICLE_VEHICLECONTROLINPUT_GET_NOINPUT_OFFSET UNITYSDK_OFFSET(0x7D8660)
+#define MOLEMOLE_VEHICLE_VEHICLECONTROLINPUT_GET_NOINPUT_OFFSET UNITYSDK_OFFSET(0x749770)
 
 namespace MoleMole::Vehicle
 {
-	inline static constexpr unsigned int VehicleControlInput_TypeDefinitionIndex = 70728;
+	inline static constexpr unsigned int VehicleControlInput_TypeDefinitionIndex = 92305;
 
 	struct alignas(4) VehicleControlInput
 	{

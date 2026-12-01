@@ -5,7 +5,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int NAP_QuadInfo_TypeDefinitionIndex = 82779;
+	inline static constexpr unsigned int NAP_QuadInfo_TypeDefinitionIndex = 45190;
 
 	struct alignas(4) NAP_QuadInfo
 	{

@@ -6,12 +6,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHANGECHESSBOARD_GET_DEFAULTKEY_OFFSET UNITYSDK_OFFSET(0x121C0F80)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHANGECHESSBOARD__CTOR_OFFSET UNITYSDK_OFFSET(0x121C0FC0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHANGECHESSBOARD_GET_DEFAULTKEY_OFFSET UNITYSDK_OFFSET(0x1D1D6660)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHANGECHESSBOARD__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1D66A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChangeChessboard_TypeDefinitionIndex = 74234;
+	inline static constexpr unsigned int ConfigHollowChangeChessboard_TypeDefinitionIndex = 81696;
 
 	class ConfigHollowChangeChessboard : public ::Foundation::MihoyoSerializedScriptableObject
 	{

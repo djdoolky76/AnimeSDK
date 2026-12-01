@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace MoleMole::Config::DisplayCase
 {
-	inline static constexpr unsigned int DisplayColliderCfgData_TypeDefinitionIndex = 55147;
+	inline static constexpr unsigned int DisplayColliderCfgData_TypeDefinitionIndex = 86378;
 
 	struct alignas(8) DisplayColliderCfgData
 	{

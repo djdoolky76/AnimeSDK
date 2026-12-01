@@ -3,20 +3,20 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Rendering/FSRContext.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_FSRGLOBALSTATE_GET_CONTEXT_OFFSET UNITYSDK_OFFSET(0x1EA43F00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_FSRGLOBALSTATE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA43F50)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_FSRGLOBALSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA43F40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_FSRGLOBALSTATE_GET_CONTEXT_OFFSET UNITYSDK_OFFSET(0x20019F10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_FSRGLOBALSTATE__CCTOR_OFFSET UNITYSDK_OFFSET(0x20019F60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_FSRGLOBALSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x20019F50)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int FSRGlobalState_TypeDefinitionIndex = 26698;
+	inline static constexpr unsigned int FSRGlobalState_TypeDefinitionIndex = 27022;
 
 	class FSRGlobalState : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Rendering::FSRContext* StaticGet_s_Context()
 		{
-			return (::UnityEngine::Rendering::FSRContext*)Il2CppClass::FromTypeDefinitionIndex(FSRGlobalState_TypeDefinitionIndex)->GetStaticField(0x5D00);
+			return (::UnityEngine::Rendering::FSRContext*)Il2CppClass::FromTypeDefinitionIndex(FSRGlobalState_TypeDefinitionIndex)->GetStaticField(0x62B0);
 		}
 
 		::System::Void _ctor()

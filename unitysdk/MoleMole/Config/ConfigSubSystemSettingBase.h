@@ -8,12 +8,12 @@ namespace MoleMole { class SystemSettingEntryBase; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGSUBSYSTEMSETTINGBASE_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x127881D0)
-#define MOLEMOLE_CONFIG_CONFIGSUBSYSTEMSETTINGBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x12774970)
+#define MOLEMOLE_CONFIG_CONFIGSUBSYSTEMSETTINGBASE_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x1C141BB0)
+#define MOLEMOLE_CONFIG_CONFIGSUBSYSTEMSETTINGBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C12ACF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSubSystemSettingBase_TypeDefinitionIndex = 92571;
+	inline static constexpr unsigned int ConfigSubSystemSettingBase_TypeDefinitionIndex = 61983;
 
 	class ConfigSubSystemSettingBase : public ::Foundation::MihoyoSerializedScriptableObject
 	{

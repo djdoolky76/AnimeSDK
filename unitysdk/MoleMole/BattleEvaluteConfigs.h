@@ -5,11 +5,11 @@
 namespace MoleMole { class BattleEvaluteBgColor; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_BATTLEEVALUTECONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x11A404F0)
+#define MOLEMOLE_BATTLEEVALUTECONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1233F4E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BattleEvaluteConfigs_TypeDefinitionIndex = 67364;
+	inline static constexpr unsigned int BattleEvaluteConfigs_TypeDefinitionIndex = 89111;
 
 	class BattleEvaluteConfigs : public ::System::Object
 	{

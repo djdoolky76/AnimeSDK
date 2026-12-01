@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Experimental::Rendering::Universal::LibTessDotNet
 {
-	inline static constexpr unsigned int PriorityHeap_1_TypeDefinitionIndex = 26712;
+	inline static constexpr unsigned int PriorityHeap_1_TypeDefinitionIndex = 27235;
 
 	template <typename T>
 	class PriorityHeap_1 : public ::System::Object

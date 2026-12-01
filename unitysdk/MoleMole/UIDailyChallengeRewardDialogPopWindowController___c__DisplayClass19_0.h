@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace MoleMole { class UIDailyChallengeRewardDialogPopWindowController; }
 
-#define MOLEMOLE_UIDAILYCHALLENGEREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19852E60)
-#define MOLEMOLE_UIDAILYCHALLENGEREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_0__OPENEQUIPDETAIL_B__0_OFFSET UNITYSDK_OFFSET(0x19852E70)
+#define MOLEMOLE_UIDAILYCHALLENGEREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE406F0)
+#define MOLEMOLE_UIDAILYCHALLENGEREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_0__OPENEQUIPDETAIL_B__0_OFFSET UNITYSDK_OFFSET(0x1BE40700)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDailyChallengeRewardDialogPopWindowController___c__DisplayClass19_0_TypeDefinitionIndex = 70068;
+	inline static constexpr unsigned int UIDailyChallengeRewardDialogPopWindowController___c__DisplayClass19_0_TypeDefinitionIndex = 78334;
 
 	class UIDailyChallengeRewardDialogPopWindowController___c__DisplayClass19_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIDailyChallengeRewardDialogPopWindowController* __4__this; // 0x10
-		::HGAJKHIMKJP* itemData; // 0x18
+		::LLCDNGJDBDO* itemData; // 0x18
 
 		::System::Void _ctor()
 		{

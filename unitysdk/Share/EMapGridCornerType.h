@@ -3,15 +3,15 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EMapGridCornerType_TypeDefinitionIndex = 12368;
+	inline static constexpr unsigned int EMapGridCornerType_TypeDefinitionIndex = 14268;
 
 	enum class EMapGridCornerType : ::System::Int16
 	{
 		Center = 5,
-		RightUp = 2,
-		LeftUp = 1,
 		LeftDown = 3,
-		RightDown = 4,
+		RightUp = 2,
 		None = 0,
+		RightDown = 4,
+		LeftUp = 1,
 	};
 }

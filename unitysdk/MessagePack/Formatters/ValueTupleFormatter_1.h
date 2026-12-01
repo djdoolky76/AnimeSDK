@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int ValueTupleFormatter_1_TypeDefinitionIndex = 30185;
+	inline static constexpr unsigned int ValueTupleFormatter_1_TypeDefinitionIndex = 30430;
 
 	template <typename T>
 	class ValueTupleFormatter_1 : public ::System::Object

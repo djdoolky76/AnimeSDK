@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_BANGBOOMODGARAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x131B7E00)
+#define MOLEMOLE_BANGBOOMODGARAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x144F47E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BangbooModGarageContext_TypeDefinitionIndex = 63835;
+	inline static constexpr unsigned int BangbooModGarageContext_TypeDefinitionIndex = 73250;
 
 	class BangbooModGarageContext : public ::MoleMole::UIControllerContextBase
 	{

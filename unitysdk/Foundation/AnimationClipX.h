@@ -6,11 +6,11 @@
 namespace UnityEngine { class AnimationClip; }
 namespace UnityEngine { class GameObject; }
 
-#define FOUNDATION_ANIMATIONCLIPX_DRAWSAMPLEANIMATION_OFFSET UNITYSDK_OFFSET(0x1EF03310)
+#define FOUNDATION_ANIMATIONCLIPX_DRAWSAMPLEANIMATION_OFFSET UNITYSDK_OFFSET(0x205A8330)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AnimationClipX_TypeDefinitionIndex = 8371;
+	inline static constexpr unsigned int AnimationClipX_TypeDefinitionIndex = 8354;
 
 	class AnimationClipX : public ::System::Object
 	{

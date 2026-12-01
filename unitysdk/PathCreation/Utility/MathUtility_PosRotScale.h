@@ -6,19 +6,19 @@
 
 namespace UnityEngine { class Transform; }
 
-#define PATHCREATION_UTILITY_MATHUTILITY_POSROTSCALE_SETTRANSFORM_OFFSET UNITYSDK_OFFSET(0x1F238490)
-#define PATHCREATION_UTILITY_MATHUTILITY_POSROTSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2383D0)
+#define PATHCREATION_UTILITY_MATHUTILITY_POSROTSCALE_SETTRANSFORM_OFFSET UNITYSDK_OFFSET(0x2093B040)
+#define PATHCREATION_UTILITY_MATHUTILITY_POSROTSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x2093AF80)
 
 namespace PathCreation::Utility
 {
-	inline static constexpr unsigned int MathUtility_PosRotScale_TypeDefinitionIndex = 36118;
+	inline static constexpr unsigned int MathUtility_PosRotScale_TypeDefinitionIndex = 37035;
 
 	class MathUtility_PosRotScale : public ::System::Object
 	{
 	public:
-		::UnityEngine::Vector3 position; // 0x10
-		::UnityEngine::Quaternion rotation; // 0x1C
-		::UnityEngine::Vector3 scale; // 0x2C
+		::UnityEngine::Quaternion rotation; // 0x10
+		::UnityEngine::Vector3 scale; // 0x20
+		::UnityEngine::Vector3 position; // 0x2C
 
 		::System::Void _ctor(::UnityEngine::Transform* t)
 		{

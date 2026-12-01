@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_GameService_TypeDefinitionIndex = 35245;
+	inline static constexpr unsigned int MHYSDKC_GameService_TypeDefinitionIndex = 36153;
 
 	class MHYSDKC_GameService : public ::System::Object
 	{

@@ -9,13 +9,13 @@ namespace System::Xml { class XmlQualifiedName; }
 namespace System::Xml::Schema { class XmlSchemaDatatype; }
 namespace System::Xml::Schema { class XmlSchemaType; }
 
-#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE_ADDVALUE_OFFSET UNITYSDK_OFFSET(0x1EAA8180)
-#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE_CHECKENUMERATION_OFFSET UNITYSDK_OFFSET(0x1EAB0690)
-#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE_CHECKVALUE_OFFSET UNITYSDK_OFFSET(0x1EAB0760)
-#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE_GET_DEFAULTVALUERAW_OFFSET UNITYSDK_OFFSET(0x1EAB0670)
-#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE_GET_PREFIX_OFFSET UNITYSDK_OFFSET(0x1EAA70A0)
-#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EAB0600)
-#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB0580)
+#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE_ADDVALUE_OFFSET UNITYSDK_OFFSET(0x201AADC0)
+#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE_CHECKENUMERATION_OFFSET UNITYSDK_OFFSET(0x201B3340)
+#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE_CHECKVALUE_OFFSET UNITYSDK_OFFSET(0x201B3410)
+#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE_GET_DEFAULTVALUERAW_OFFSET UNITYSDK_OFFSET(0x201B3320)
+#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE_GET_PREFIX_OFFSET UNITYSDK_OFFSET(0x201A9CE0)
+#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x201B32B0)
+#define SYSTEM_XML_SCHEMA_SCHEMADECLBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x201B3240)
 
 namespace System::Xml::Schema
 {
@@ -24,18 +24,17 @@ namespace System::Xml::Schema
 	class SchemaDeclBase : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::String*>* values; // 0x10
-		::System::Object* defaultValueTyped; // 0x18
-		::System::String* defaultValueRaw; // 0x20
-		::System::String* prefix; // 0x28
+		::System::String* prefix; // 0x10
+		::System::Xml::Schema::XmlSchemaDatatype* datatype; // 0x18
+		::System::Collections::Generic::List_1<::System::String*>* values; // 0x20
+		::System::Object* defaultValueTyped; // 0x28
 		::System::Xml::Schema::XmlSchemaType* schemaType; // 0x30
-		::System::Xml::XmlQualifiedName* name; // 0x38
-		::System::Xml::Schema::XmlSchemaDatatype* datatype; // 0x40
+		::System::String* defaultValueRaw; // 0x38
+		::System::Xml::XmlQualifiedName* name; // 0x40
 		::System::Int64 minLength; // 0x48
-		::System::Boolean isDeclaredInExternal; // 0x50
-		::System::Byte _padding0[0x3];
-		::System::Xml::Schema::SchemaDeclBase_Use presence; // 0x54
-		::System::Int64 maxLength; // 0x58
+		::System::Int64 maxLength; // 0x50
+		::System::Xml::Schema::SchemaDeclBase_Use presence; // 0x58
+		::System::Boolean isDeclaredInExternal; // 0x5C
 
 		::System::Void _ctor(::System::Xml::XmlQualifiedName* name, ::System::String* prefix)
 		{

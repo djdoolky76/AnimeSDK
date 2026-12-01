@@ -4,20 +4,20 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_BOXGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x1FB7FC00)
-#define SIRENIX_ODININSPECTOR_BOXGROUPATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB7FB70)
-#define SIRENIX_ODININSPECTOR_BOXGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7FA80)
+#define SIRENIX_ODININSPECTOR_BOXGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x212D9300)
+#define SIRENIX_ODININSPECTOR_BOXGROUPATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212D9270)
+#define SIRENIX_ODININSPECTOR_BOXGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9180)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int BoxGroupAttribute_TypeDefinitionIndex = 7273;
+	inline static constexpr unsigned int BoxGroupAttribute_TypeDefinitionIndex = 7278;
 
 	class BoxGroupAttribute : public ::Sirenix::OdinInspector::PropertyGroupAttribute
 	{
 	public:
 		::System::String* LabelText; // 0x30
-		::System::Boolean ShowLabel; // 0x38
-		::System::Boolean CenterLabel; // 0x39
+		::System::Boolean CenterLabel; // 0x38
+		::System::Boolean ShowLabel; // 0x39
 
 		::System::Void _ctor(::System::String* group, ::System::Boolean showLabel, ::System::Boolean centerLabel, ::System::Single order)
 		{

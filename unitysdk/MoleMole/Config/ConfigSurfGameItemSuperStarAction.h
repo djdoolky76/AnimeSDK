@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/ConfigSurfGameItemAction.h"
 
-#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMSUPERSTARACTION_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1653F810)
-#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMSUPERSTARACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1653F950)
+#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMSUPERSTARACTION_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1AB1DB60)
+#define MOLEMOLE_CONFIG_CONFIGSURFGAMEITEMSUPERSTARACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB1DCA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSurfGameItemSuperStarAction_TypeDefinitionIndex = 70672;
+	inline static constexpr unsigned int ConfigSurfGameItemSuperStarAction_TypeDefinitionIndex = 44529;
 
 	class ConfigSurfGameItemSuperStarAction : public ::MoleMole::Config::ConfigSurfGameItemAction
 	{

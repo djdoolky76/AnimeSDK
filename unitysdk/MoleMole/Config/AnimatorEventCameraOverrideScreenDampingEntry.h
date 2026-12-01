@@ -4,20 +4,21 @@
 
 namespace MoleMole::Config { class AnimatorEvent; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTCAMERAOVERRIDESCREENDAMPINGENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x18B82EC0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTCAMERAOVERRIDESCREENDAMPINGENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x18B82F40)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTCAMERAOVERRIDESCREENDAMPINGENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x18C91030)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTCAMERAOVERRIDESCREENDAMPINGENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x18C910B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventCameraOverrideScreenDampingEntry_TypeDefinitionIndex = 40607;
+	inline static constexpr unsigned int AnimatorEventCameraOverrideScreenDampingEntry_TypeDefinitionIndex = 74671;
 
 	class AnimatorEventCameraOverrideScreenDampingEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{
 	public:
 		::System::Single HorizontalDampingValue; // 0x58
-		::System::Single VerticalDampingValue; // 0x5C
-		::System::Boolean EnableHorizontalDamping; // 0x60
-		::System::Boolean EnableVerticalDamping; // 0x61
+		::System::Boolean EnableVerticalDamping; // 0x5C
+		::System::Boolean EnableHorizontalDamping; // 0x5D
+		::System::Byte _padding0[0x2];
+		::System::Single VerticalDampingValue; // 0x60
 
 		::System::Void _ctor()
 		{

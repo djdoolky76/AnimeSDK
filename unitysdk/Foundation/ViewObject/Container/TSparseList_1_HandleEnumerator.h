@@ -6,7 +6,7 @@ namespace Foundation::ViewObject::Container { template <typename T> class TSpars
 
 namespace Foundation::ViewObject::Container
 {
-	inline static constexpr unsigned int TSparseList_1_HandleEnumerator_TypeDefinitionIndex = 86330;
+	inline static constexpr unsigned int TSparseList_1_HandleEnumerator_TypeDefinitionIndex = 73887;
 
 	template <typename T>
 	struct alignas(8) TSparseList_1_HandleEnumerator

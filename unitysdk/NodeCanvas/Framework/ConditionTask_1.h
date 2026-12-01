@@ -4,7 +4,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int ConditionTask_1_TypeDefinitionIndex = 30519;
+	inline static constexpr unsigned int ConditionTask_1_TypeDefinitionIndex = 30891;
 
 	template <typename T>
 	class ConditionTask_1 : public ::NodeCanvas::Framework::ConditionTask

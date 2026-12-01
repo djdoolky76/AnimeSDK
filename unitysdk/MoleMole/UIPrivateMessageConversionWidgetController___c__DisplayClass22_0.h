@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MLJGMELKNCC_NLFALJLBKNN;
+class NPFDDAHMCIA_EGOCJFDCLEJ;
 namespace MoleMole { class UIPrivateMessageConversionWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIPRIVATEMESSAGECONVERSIONWIDGETCONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19072EB0)
-#define MOLEMOLE_UIPRIVATEMESSAGECONVERSIONWIDGETCONTROLLER___C__DISPLAYCLASS22_0__SETREPLAY_B__0_OFFSET UNITYSDK_OFFSET(0x19072EC0)
-#define MOLEMOLE_UIPRIVATEMESSAGECONVERSIONWIDGETCONTROLLER___C__DISPLAYCLASS22_0__SETREPLAY_B__1_OFFSET UNITYSDK_OFFSET(0x19073050)
+#define MOLEMOLE_UIPRIVATEMESSAGECONVERSIONWIDGETCONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A199290)
+#define MOLEMOLE_UIPRIVATEMESSAGECONVERSIONWIDGETCONTROLLER___C__DISPLAYCLASS22_0__SETREPLAY_B__0_OFFSET UNITYSDK_OFFSET(0x1A1992A0)
+#define MOLEMOLE_UIPRIVATEMESSAGECONVERSIONWIDGETCONTROLLER___C__DISPLAYCLASS22_0__SETREPLAY_B__1_OFFSET UNITYSDK_OFFSET(0x1A199430)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPrivateMessageConversionWidgetController___c__DisplayClass22_0_TypeDefinitionIndex = 57256;
+	inline static constexpr unsigned int UIPrivateMessageConversionWidgetController___c__DisplayClass22_0_TypeDefinitionIndex = 50479;
 
 	class UIPrivateMessageConversionWidgetController___c__DisplayClass22_0 : public ::System::Object
 	{
 	public:
-		::MLJGMELKNCC_NLFALJLBKNN* singleMessage; // 0x10
-		::System::Action* __9__1; // 0x18
+		::System::Action* __9__1; // 0x10
+		::NPFDDAHMCIA_EGOCJFDCLEJ* singleMessage; // 0x18
 		::MoleMole::UIPrivateMessageConversionWidgetController* __4__this; // 0x20
 
 		::System::Void _ctor()

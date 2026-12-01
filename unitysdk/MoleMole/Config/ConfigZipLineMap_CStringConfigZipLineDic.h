@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINEMAP_CSTRINGCONFIGZIPLINEDIC__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA45A50)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINEMAP_CSTRINGCONFIGZIPLINEDIC__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4EF6C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLineMap_CStringConfigZipLineDic_TypeDefinitionIndex = 92530;
+	inline static constexpr unsigned int ConfigZipLineMap_CStringConfigZipLineDic_TypeDefinitionIndex = 87334;
 
 	class ConfigZipLineMap_CStringConfigZipLineDic
 	{

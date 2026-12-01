@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LineLighting_CalcType_TypeDefinitionIndex = 34886;
+inline static constexpr unsigned int LineLighting_CalcType_TypeDefinitionIndex = 35794;
 
 enum class LineLighting_CalcType : ::System::Int32
 {

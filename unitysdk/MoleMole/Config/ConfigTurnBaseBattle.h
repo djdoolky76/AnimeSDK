@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigTurnBasePreviewEffect; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGTURNBASEBATTLE__CTOR_OFFSET UNITYSDK_OFFSET(0xFACAEE0)
+#define MOLEMOLE_CONFIG_CONFIGTURNBASEBATTLE__CTOR_OFFSET UNITYSDK_OFFSET(0x125BB840)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigTurnBaseBattle_TypeDefinitionIndex = 66955;
+	inline static constexpr unsigned int ConfigTurnBaseBattle_TypeDefinitionIndex = 64799;
 
 	class ConfigTurnBaseBattle : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define UNITY_LINQ_GAMEOBJECTEXTENSIONS_CHILDREN_OFFSET UNITYSDK_OFFSET(0x20069010)
-#define UNITY_LINQ_GAMEOBJECTEXTENSIONS_PARENT_OFFSET UNITYSDK_OFFSET(0x20068DD0)
+#define UNITY_LINQ_GAMEOBJECTEXTENSIONS_CHILDREN_OFFSET UNITYSDK_OFFSET(0x217E6AC0)
+#define UNITY_LINQ_GAMEOBJECTEXTENSIONS_PARENT_OFFSET UNITYSDK_OFFSET(0x217E6880)
 
 namespace Unity::Linq
 {
-	inline static constexpr unsigned int GameObjectExtensions_TypeDefinitionIndex = 34879;
+	inline static constexpr unsigned int GameObjectExtensions_TypeDefinitionIndex = 35787;
 
 	class GameObjectExtensions : public ::System::Object
 	{

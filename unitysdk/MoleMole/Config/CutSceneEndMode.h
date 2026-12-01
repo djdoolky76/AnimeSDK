@@ -3,11 +3,11 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CutSceneEndMode_TypeDefinitionIndex = 64915;
+	inline static constexpr unsigned int CutSceneEndMode_TypeDefinitionIndex = 42778;
 
 	enum class CutSceneEndMode : ::System::Byte
 	{
-		Destory = 1,
 		PlayFinished = 0,
+		Destory = 1,
 	};
 }

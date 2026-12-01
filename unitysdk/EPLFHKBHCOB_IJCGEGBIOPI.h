@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class EPLFHKBHCOB;
+class EPLFHKBHCOB_BIIAFMFIPLB;
+class EPLFHKBHCOB_NHOEOFEBAII;
+namespace System { template <typename T1, typename T2> class Func_2; }
+
+#define EPLFHKBHCOB_IJCGEGBIOPI_ODDGFLBGAJM_OFFSET UNITYSDK_OFFSET(0x1713C410)
+#define EPLFHKBHCOB_IJCGEGBIOPI_PLCCDECMNFC_OFFSET UNITYSDK_OFFSET(0x1713C3D0)
+#define EPLFHKBHCOB_IJCGEGBIOPI__CTOR_OFFSET UNITYSDK_OFFSET(0x1713C3C0)
+
+inline static constexpr unsigned int EPLFHKBHCOB_IJCGEGBIOPI_TypeDefinitionIndex = 51478;
+
+class EPLFHKBHCOB_IJCGEGBIOPI : public ::System::Object
+{
+public:
+	::EPLFHKBHCOB* FNBOEMNMCMG; // 0x10
+	::System::Func_2<::System::Object*, ::System::Boolean>* DKNPACKFMGM; // 0x18
+	::EPLFHKBHCOB_BIIAFMFIPLB* IHLDAGIKMKN; // 0x20
+	::EPLFHKBHCOB_BIIAFMFIPLB* CMHKNHKMANF; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPLFHKBHCOB_IJCGEGBIOPI__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean PLCCDECMNFC(::EPLFHKBHCOB_NHOEOFEBAII* INMFDJKFBCJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::EPLFHKBHCOB_NHOEOFEBAII*))((::PBYTE)hIl2Cpp + EPLFHKBHCOB_IJCGEGBIOPI_PLCCDECMNFC_OFFSET))(this, INMFDJKFBCJ);
+	}
+
+	::System::Boolean ODDGFLBGAJM(::EPLFHKBHCOB_NHOEOFEBAII* INMFDJKFBCJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::EPLFHKBHCOB_NHOEOFEBAII*))((::PBYTE)hIl2Cpp + EPLFHKBHCOB_IJCGEGBIOPI_ODDGFLBGAJM_OFFSET))(this, INMFDJKFBCJ);
+	}
+};

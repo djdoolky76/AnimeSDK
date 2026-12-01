@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CINTFLOATENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x19251280)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CINTFLOATENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC390B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_CIntFloatEntry_TypeDefinitionIndex = 54270;
+	inline static constexpr unsigned int ConfigZipLine_CIntFloatEntry_TypeDefinitionIndex = 64223;
 
 	class ConfigZipLine_CIntFloatEntry
 	{

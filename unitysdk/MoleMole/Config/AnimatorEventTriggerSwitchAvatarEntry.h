@@ -4,12 +4,12 @@
 
 namespace MoleMole::Config { class AnimatorEvent; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTTRIGGERSWITCHAVATARENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x1651D6D0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTTRIGGERSWITCHAVATARENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1651D750)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTTRIGGERSWITCHAVATARENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x1AAFF670)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTTRIGGERSWITCHAVATARENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1AAFF6F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventTriggerSwitchAvatarEntry_TypeDefinitionIndex = 46966;
+	inline static constexpr unsigned int AnimatorEventTriggerSwitchAvatarEntry_TypeDefinitionIndex = 42776;
 
 	class AnimatorEventTriggerSwitchAvatarEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{

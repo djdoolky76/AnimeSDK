@@ -5,7 +5,7 @@
 
 namespace MoleMole::MusicGame
 {
-	inline static constexpr unsigned int FLiveHouseSettingData_TypeDefinitionIndex = 73057;
+	inline static constexpr unsigned int FLiveHouseSettingData_TypeDefinitionIndex = 53171;
 
 	struct alignas(4) FLiveHouseSettingData
 	{

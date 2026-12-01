@@ -5,19 +5,20 @@
 
 namespace System { class String; }
 
-#define SCENEOBJECTAREACHECKPLAYANI__CTOR_OFFSET UNITYSDK_OFFSET(0x1A808A30)
+#define SCENEOBJECTAREACHECKPLAYANI__CTOR_OFFSET UNITYSDK_OFFSET(0x1313E9C0)
 
-inline static constexpr unsigned int SceneObjectAreaCheckPlayAni_TypeDefinitionIndex = 53917;
+inline static constexpr unsigned int SceneObjectAreaCheckPlayAni_TypeDefinitionIndex = 82183;
 
 class SceneObjectAreaCheckPlayAni : public ::System::Object
 {
 public:
 	::System::String* EnterAnimatorTrigger; // 0x10
 	::System::String* BackEnterAnimatorTrigger; // 0x18
-	::FowardDir FixedFowardDir; // 0x20
+	::System::Boolean DefaultIsOpen; // 0x20
+	::System::Boolean IsOpenCheck; // 0x21
+	::System::Byte _padding0[0x2];
 	::System::Single OpenCD; // 0x24
-	::System::Boolean IsOpenCheck; // 0x28
-	::System::Boolean DefaultIsOpen; // 0x29
+	::FowardDir FixedFowardDir; // 0x28
 
 	::System::Void _ctor()
 	{

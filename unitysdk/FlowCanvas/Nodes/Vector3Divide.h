@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_VECTOR3DIVIDE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EBADEB0)
-#define FLOWCANVAS_NODES_VECTOR3DIVIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBADEE0)
+#define FLOWCANVAS_NODES_VECTOR3DIVIDE_INVOKE_OFFSET UNITYSDK_OFFSET(0x20267180)
+#define FLOWCANVAS_NODES_VECTOR3DIVIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x202671B0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int Vector3Divide_TypeDefinitionIndex = 30398;
+	inline static constexpr unsigned int Vector3Divide_TypeDefinitionIndex = 30564;
 
 	class Vector3Divide
 	{

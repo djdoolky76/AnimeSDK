@@ -3,7 +3,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SetListItem_1_TypeDefinitionIndex = 30005;
+	inline static constexpr unsigned int SetListItem_1_TypeDefinitionIndex = 31148;
 
 	template <typename T>
 	class SetListItem_1

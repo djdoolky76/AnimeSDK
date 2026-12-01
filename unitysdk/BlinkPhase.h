@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BLINKPHASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1451BDA0)
+#define BLINKPHASE__CTOR_OFFSET UNITYSDK_OFFSET(0x18482ED0)
 
-inline static constexpr unsigned int BlinkPhase_TypeDefinitionIndex = 68558;
+inline static constexpr unsigned int BlinkPhase_TypeDefinitionIndex = 72570;
 
 class BlinkPhase : public ::System::Object
 {

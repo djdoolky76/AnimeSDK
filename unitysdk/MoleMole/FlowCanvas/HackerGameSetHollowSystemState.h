@@ -3,12 +3,12 @@
 #include "unitysdk/ProtoScript/HollowSystemType.h"
 #include "unitysdk/ProtoScript/HollowSystemUIState.h"
 
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMESETHOLLOWSYSTEMSTATE_INVOKE_OFFSET UNITYSDK_OFFSET(0x12446C40)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMESETHOLLOWSYSTEMSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x12446D90)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMESETHOLLOWSYSTEMSTATE_INVOKE_OFFSET UNITYSDK_OFFSET(0x147BEBA0)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMESETHOLLOWSYSTEMSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x147BECF0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int HackerGameSetHollowSystemState_TypeDefinitionIndex = 58859;
+	inline static constexpr unsigned int HackerGameSetHollowSystemState_TypeDefinitionIndex = 67247;
 
 	class HackerGameSetHollowSystemState
 	{

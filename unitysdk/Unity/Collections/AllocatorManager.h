@@ -4,43 +4,43 @@
 #include "unitysdk/Unity/Collections/AllocatorManager_AllocatorHandle.h"
 #include "unitysdk/Unity/Collections/AllocatorManager_Block.h"
 
-#define UNITY_COLLECTIONS_ALLOCATORMANAGER_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x2000D4B0)
-#define UNITY_COLLECTIONS_ALLOCATORMANAGER_FREE_1_OFFSET UNITYSDK_OFFSET(0x2000D7D0)
-#define UNITY_COLLECTIONS_ALLOCATORMANAGER_FREE_OFFSET UNITYSDK_OFFSET(0x2000D720)
-#define UNITY_COLLECTIONS_ALLOCATORMANAGER_TRYLEGACY_OFFSET UNITYSDK_OFFSET(0x2000D900)
-#define UNITY_COLLECTIONS_ALLOCATORMANAGER_TRY_OFFSET UNITYSDK_OFFSET(0x2000D650)
-#define UNITY_COLLECTIONS_ALLOCATORMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x2000D9A0)
+#define UNITY_COLLECTIONS_ALLOCATORMANAGER_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x21788E80)
+#define UNITY_COLLECTIONS_ALLOCATORMANAGER_FREE_1_OFFSET UNITYSDK_OFFSET(0x217891A0)
+#define UNITY_COLLECTIONS_ALLOCATORMANAGER_FREE_OFFSET UNITYSDK_OFFSET(0x217890F0)
+#define UNITY_COLLECTIONS_ALLOCATORMANAGER_TRYLEGACY_OFFSET UNITYSDK_OFFSET(0x217892D0)
+#define UNITY_COLLECTIONS_ALLOCATORMANAGER_TRY_OFFSET UNITYSDK_OFFSET(0x21789020)
+#define UNITY_COLLECTIONS_ALLOCATORMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x21789370)
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int AllocatorManager_TypeDefinitionIndex = 18005;
+	inline static constexpr unsigned int AllocatorManager_TypeDefinitionIndex = 18565;
 
 	class AllocatorManager : public ::System::Object
 	{
 	public:
-		static ::Unity::Collections::AllocatorManager_AllocatorHandle* StaticGet_None()
+		static ::Unity::Collections::AllocatorManager_AllocatorHandle* StaticGet_Temp()
 		{
-			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x40F0);
-		}
-		static ::Unity::Collections::AllocatorManager_AllocatorHandle* StaticGet_Invalid()
-		{
-			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x40F4);
+			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x4490);
 		}
 		static ::Unity::Collections::AllocatorManager_AllocatorHandle* StaticGet_Persistent()
 		{
-			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x40F8);
-		}
-		static ::Unity::Collections::AllocatorManager_AllocatorHandle* StaticGet_Temp()
-		{
-			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x40FC);
+			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x4494);
 		}
 		static ::Unity::Collections::AllocatorManager_AllocatorHandle* StaticGet_AudioKernel()
 		{
-			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x4100);
+			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x4498);
 		}
 		static ::Unity::Collections::AllocatorManager_AllocatorHandle* StaticGet_TempJob()
 		{
-			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x4104);
+			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x449C);
+		}
+		static ::Unity::Collections::AllocatorManager_AllocatorHandle* StaticGet_None()
+		{
+			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x44A0);
+		}
+		static ::Unity::Collections::AllocatorManager_AllocatorHandle* StaticGet_Invalid()
+		{
+			return (::Unity::Collections::AllocatorManager_AllocatorHandle*)Il2CppClass::FromTypeDefinitionIndex(AllocatorManager_TypeDefinitionIndex)->GetStaticField(0x44A4);
 		}
 
 		static ::System::Void _cctor()

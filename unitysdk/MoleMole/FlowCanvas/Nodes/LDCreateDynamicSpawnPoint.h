@@ -8,22 +8,22 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEDYNAMICSPAWNPOINT_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x13568230)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEDYNAMICSPAWNPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x135683A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEDYNAMICSPAWNPOINT__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x135683E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEDYNAMICSPAWNPOINT__REGISTERPORTS_B__5_1_OFFSET UNITYSDK_OFFSET(0x135683F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEDYNAMICSPAWNPOINT_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x150E7AD0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEDYNAMICSPAWNPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x150E7C40)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEDYNAMICSPAWNPOINT__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x150E7C80)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEDYNAMICSPAWNPOINT__REGISTERPORTS_B__5_1_OFFSET UNITYSDK_OFFSET(0x150E7C90)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDCreateDynamicSpawnPoint_TypeDefinitionIndex = 41620;
+	inline static constexpr unsigned int LDCreateDynamicSpawnPoint_TypeDefinitionIndex = 87127;
 
 	class LDCreateDynamicSpawnPoint : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* _output; // 0xA8
-		::FlowCanvas::ValueInput_1<::UnityEngine::Vector3>* positionInput; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::String*>* spawnNameInput; // 0xB8
-		::FlowCanvas::ValueInput_1<::UnityEngine::Vector3>* rotationInput; // 0xC0
+		::FlowCanvas::ValueInput_1<::UnityEngine::Vector3>* rotationInput; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::String*>* spawnNameInput; // 0xB0
+		::FlowCanvas::FlowOutput* _output; // 0xB8
+		::FlowCanvas::ValueInput_1<::UnityEngine::Vector3>* positionInput; // 0xC0
 		::System::Boolean result; // 0xC8
 
 		::System::Void _ctor()

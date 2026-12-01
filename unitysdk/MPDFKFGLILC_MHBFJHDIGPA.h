@@ -1,0 +1,68 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class KLAALPHACFG;
+class MPDFKFGLILC;
+class MPDFKFGLILC_GFBIHFLPHLK;
+class NCKJIGLPMOH;
+namespace System { class Action; }
+
+#define MPDFKFGLILC_MHBFJHDIGPA_GELHGGOIHEC_OFFSET UNITYSDK_OFFSET(0x13617350)
+#define MPDFKFGLILC_MHBFJHDIGPA_GHCKFDBMMGE_OFFSET UNITYSDK_OFFSET(0x13616CB0)
+#define MPDFKFGLILC_MHBFJHDIGPA_GHNLHGHIBKJ_OFFSET UNITYSDK_OFFSET(0x13616C80)
+#define MPDFKFGLILC_MHBFJHDIGPA_GNKHMOBIEIJ_OFFSET UNITYSDK_OFFSET(0x136177A0)
+#define MPDFKFGLILC_MHBFJHDIGPA_KIBNPHNOMCD_OFFSET UNITYSDK_OFFSET(0x136172F0)
+#define MPDFKFGLILC_MHBFJHDIGPA_MCPBFKKPMEB_OFFSET UNITYSDK_OFFSET(0x13617560)
+#define MPDFKFGLILC_MHBFJHDIGPA__CTOR_OFFSET UNITYSDK_OFFSET(0x13616C70)
+
+inline static constexpr unsigned int MPDFKFGLILC_MHBFJHDIGPA_TypeDefinitionIndex = 59278;
+
+class MPDFKFGLILC_MHBFJHDIGPA : public ::System::Object
+{
+public:
+	::System::Action* KMECDLDDEBF; // 0x10
+	::System::Action* CCGLIINOLOE; // 0x18
+	::KLAALPHACFG* DELMLNLEEFC; // 0x20
+	::MPDFKFGLILC* FNBOEMNMCMG; // 0x28
+	::System::Action* GDOGEABLGGD; // 0x30
+	::System::Action* NBNFGKGPJID; // 0x38
+	::NCKJIGLPMOH* GGLLCCFPOIF; // 0x40
+	::MPDFKFGLILC_GFBIHFLPHLK* PHHDCIKMJBO; // 0x48
+	::System::Action* ACODFGONEJA; // 0x50
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MPDFKFGLILC_MHBFJHDIGPA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void GHNLHGHIBKJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MPDFKFGLILC_MHBFJHDIGPA_GHNLHGHIBKJ_OFFSET))(this);
+	}
+
+	::System::Void GHCKFDBMMGE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MPDFKFGLILC_MHBFJHDIGPA_GHCKFDBMMGE_OFFSET))(this);
+	}
+
+	::System::Void KIBNPHNOMCD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MPDFKFGLILC_MHBFJHDIGPA_KIBNPHNOMCD_OFFSET))(this);
+	}
+
+	::System::Void GELHGGOIHEC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MPDFKFGLILC_MHBFJHDIGPA_GELHGGOIHEC_OFFSET))(this);
+	}
+
+	::System::Void MCPBFKKPMEB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MPDFKFGLILC_MHBFJHDIGPA_MCPBFKKPMEB_OFFSET))(this);
+	}
+
+	::System::Void GNKHMOBIEIJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MPDFKFGLILC_MHBFJHDIGPA_GNKHMOBIEIJ_OFFSET))(this);
+	}
+};

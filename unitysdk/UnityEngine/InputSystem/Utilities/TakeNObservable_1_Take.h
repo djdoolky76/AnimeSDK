@@ -6,7 +6,7 @@ namespace System { template <typename T> class IObserver_1; }
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int TakeNObservable_1_Take_TypeDefinitionIndex = 32141;
+	inline static constexpr unsigned int TakeNObservable_1_Take_TypeDefinitionIndex = 33049;
 
 	template <typename T>
 	class TakeNObservable_1_Take : public ::System::Object

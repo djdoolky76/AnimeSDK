@@ -7,14 +7,14 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Animator; }
 
-#define MOLEMOLE_TGSPVLEGIKCONTROLLER_AWAKE_OFFSET UNITYSDK_OFFSET(0x10D5EFE0)
-#define MOLEMOLE_TGSPVLEGIKCONTROLLER_GET_LIMBNODES_OFFSET UNITYSDK_OFFSET(0x10D5EF90)
-#define MOLEMOLE_TGSPVLEGIKCONTROLLER_START_OFFSET UNITYSDK_OFFSET(0x10D5EFA0)
-#define MOLEMOLE_TGSPVLEGIKCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x10D5F1A0)
+#define MOLEMOLE_TGSPVLEGIKCONTROLLER_AWAKE_OFFSET UNITYSDK_OFFSET(0x1D2CBF90)
+#define MOLEMOLE_TGSPVLEGIKCONTROLLER_GET_LIMBNODES_OFFSET UNITYSDK_OFFSET(0x1D2CBF40)
+#define MOLEMOLE_TGSPVLEGIKCONTROLLER_START_OFFSET UNITYSDK_OFFSET(0x1D2CBF50)
+#define MOLEMOLE_TGSPVLEGIKCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2CC150)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TgsPvLegIkController_TypeDefinitionIndex = 51030;
+	inline static constexpr unsigned int TgsPvLegIkController_TypeDefinitionIndex = 39463;
 
 	class TgsPvLegIkController : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

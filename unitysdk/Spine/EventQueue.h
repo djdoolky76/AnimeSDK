@@ -9,29 +9,29 @@ namespace Spine { template <typename T> class Pool_1; }
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SPINE_EVENTQUEUE_ADD_ANIMATIONSCHANGED_OFFSET UNITYSDK_OFFSET(0x1FAB6A20)
-#define SPINE_EVENTQUEUE_CLEAR_OFFSET UNITYSDK_OFFSET(0x1FAB7090)
-#define SPINE_EVENTQUEUE_COMPLETE_OFFSET UNITYSDK_OFFSET(0x1FAB6D50)
-#define SPINE_EVENTQUEUE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1FAB6D10)
-#define SPINE_EVENTQUEUE_DRAIN_OFFSET UNITYSDK_OFFSET(0x1FAB6DD0)
-#define SPINE_EVENTQUEUE_END_OFFSET UNITYSDK_OFFSET(0x1FAB6CB0)
-#define SPINE_EVENTQUEUE_EVENT_OFFSET UNITYSDK_OFFSET(0x1FAB6D90)
-#define SPINE_EVENTQUEUE_INTERRUPT_OFFSET UNITYSDK_OFFSET(0x1FAB6C70)
-#define SPINE_EVENTQUEUE_REMOVE_ANIMATIONSCHANGED_OFFSET UNITYSDK_OFFSET(0x1FAB6AA0)
-#define SPINE_EVENTQUEUE_START_OFFSET UNITYSDK_OFFSET(0x1FAB6C10)
-#define SPINE_EVENTQUEUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB6B20)
+#define SPINE_EVENTQUEUE_ADD_ANIMATIONSCHANGED_OFFSET UNITYSDK_OFFSET(0x21219AE0)
+#define SPINE_EVENTQUEUE_CLEAR_OFFSET UNITYSDK_OFFSET(0x2121A150)
+#define SPINE_EVENTQUEUE_COMPLETE_OFFSET UNITYSDK_OFFSET(0x21219E10)
+#define SPINE_EVENTQUEUE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x21219DD0)
+#define SPINE_EVENTQUEUE_DRAIN_OFFSET UNITYSDK_OFFSET(0x21219E90)
+#define SPINE_EVENTQUEUE_END_OFFSET UNITYSDK_OFFSET(0x21219D70)
+#define SPINE_EVENTQUEUE_EVENT_OFFSET UNITYSDK_OFFSET(0x21219E50)
+#define SPINE_EVENTQUEUE_INTERRUPT_OFFSET UNITYSDK_OFFSET(0x21219D30)
+#define SPINE_EVENTQUEUE_REMOVE_ANIMATIONSCHANGED_OFFSET UNITYSDK_OFFSET(0x21219B60)
+#define SPINE_EVENTQUEUE_START_OFFSET UNITYSDK_OFFSET(0x21219CD0)
+#define SPINE_EVENTQUEUE__CTOR_OFFSET UNITYSDK_OFFSET(0x21219BE0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int EventQueue_TypeDefinitionIndex = 32948;
+	inline static constexpr unsigned int EventQueue_TypeDefinitionIndex = 33856;
 
 	class EventQueue : public ::System::Object
 	{
 	public:
-		::System::Action* AnimationsChanged; // 0x10
+		::Spine::Pool_1<::Spine::TrackEntry*>* trackEntryPool; // 0x10
 		::System::Collections::Generic::List_1<::System::Object*>* eventQueueEntries; // 0x18
-		::Spine::AnimationState* state; // 0x20
-		::Spine::Pool_1<::Spine::TrackEntry*>* trackEntryPool; // 0x28
+		::System::Action* AnimationsChanged; // 0x20
+		::Spine::AnimationState* state; // 0x28
 		::System::Boolean drainDisabled; // 0x30
 
 		::System::Void _ctor(::Spine::AnimationState* state, ::System::Action* HandleAnimationsChanged, ::Spine::Pool_1<::Spine::TrackEntry*>* trackEntryPool)

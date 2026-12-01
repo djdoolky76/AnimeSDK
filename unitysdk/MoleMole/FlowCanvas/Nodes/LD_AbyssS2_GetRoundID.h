@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_GETROUNDID_INVOKE_OFFSET UNITYSDK_OFFSET(0x14AE4810)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_GETROUNDID__CTOR_OFFSET UNITYSDK_OFFSET(0x14AE4970)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_GETROUNDID_INVOKE_OFFSET UNITYSDK_OFFSET(0x13D0D440)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_GETROUNDID__CTOR_OFFSET UNITYSDK_OFFSET(0x13D0D5A0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_AbyssS2_GetRoundID_TypeDefinitionIndex = 59571;
+	inline static constexpr unsigned int LD_AbyssS2_GetRoundID_TypeDefinitionIndex = 46471;
 
 	class LD_AbyssS2_GetRoundID
 	{

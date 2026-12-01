@@ -5,12 +5,12 @@
 namespace MoleMole { class UIArcadeMenuShopChildWindowController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIARCADEMENUSHOPCHILDWINDOWCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19D31390)
-#define MOLEMOLE_UIARCADEMENUSHOPCHILDWINDOWCONTROLLER___C__DISPLAYCLASS27_0__PLAYROOTANIM_B__0_OFFSET UNITYSDK_OFFSET(0x19D313A0)
+#define MOLEMOLE_UIARCADEMENUSHOPCHILDWINDOWCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA542E0)
+#define MOLEMOLE_UIARCADEMENUSHOPCHILDWINDOWCONTROLLER___C__DISPLAYCLASS27_0__PLAYROOTANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1CA542F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadeMenuShopChildWindowController___c__DisplayClass27_0_TypeDefinitionIndex = 40188;
+	inline static constexpr unsigned int UIArcadeMenuShopChildWindowController___c__DisplayClass27_0_TypeDefinitionIndex = 52498;
 
 	class UIArcadeMenuShopChildWindowController___c__DisplayClass27_0 : public ::System::Object
 	{

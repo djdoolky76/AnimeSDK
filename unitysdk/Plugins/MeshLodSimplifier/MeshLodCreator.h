@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PLUGINS_MESHLODSIMPLIFIER_MESHLODCREATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x20073260)
+#define PLUGINS_MESHLODSIMPLIFIER_MESHLODCREATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x217F0510)
 
 namespace Plugins::MeshLodSimplifier
 {
-	inline static constexpr unsigned int MeshLodCreator_TypeDefinitionIndex = 96377;
+	inline static constexpr unsigned int MeshLodCreator_TypeDefinitionIndex = 100423;
 
 	class MeshLodCreator : public ::UnityEngine::MonoBehaviour
 	{

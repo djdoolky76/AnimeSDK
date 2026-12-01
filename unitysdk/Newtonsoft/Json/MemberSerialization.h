@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int MemberSerialization_TypeDefinitionIndex = 7029;
+	inline static constexpr unsigned int MemberSerialization_TypeDefinitionIndex = 7034;
 
 	enum class MemberSerialization : ::System::Int32
 	{

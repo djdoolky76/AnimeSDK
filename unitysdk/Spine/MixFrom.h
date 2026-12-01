@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int MixFrom_TypeDefinitionIndex = 32894;
+	inline static constexpr unsigned int MixFrom_TypeDefinitionIndex = 33802;
 
 	enum class MixFrom : ::System::Int32
 	{

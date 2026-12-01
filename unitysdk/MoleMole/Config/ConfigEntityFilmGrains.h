@@ -7,11 +7,11 @@ namespace MoleMole::Config { class ConfigEntityFilmGrain; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAINS__CTOR_OFFSET UNITYSDK_OFFSET(0x19B16600)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFILMGRAINS__CTOR_OFFSET UNITYSDK_OFFSET(0x1333B590)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityFilmGrains_TypeDefinitionIndex = 42983;
+	inline static constexpr unsigned int ConfigEntityFilmGrains_TypeDefinitionIndex = 70721;
 
 	class ConfigEntityFilmGrains : public ::Foundation::MihoyoSerializedScriptableObject
 	{

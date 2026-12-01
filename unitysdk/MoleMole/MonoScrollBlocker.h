@@ -4,16 +4,16 @@
 
 namespace UnityEngine::EventSystems { class PointerEventData; }
 
-#define MOLEMOLE_MONOSCROLLBLOCKER_AWAKE_OFFSET UNITYSDK_OFFSET(0x1043FDE0)
-#define MOLEMOLE_MONOSCROLLBLOCKER_ONBEGINDRAG_OFFSET UNITYSDK_OFFSET(0x1043FE70)
-#define MOLEMOLE_MONOSCROLLBLOCKER_ONDRAG_OFFSET UNITYSDK_OFFSET(0x1043FFC0)
-#define MOLEMOLE_MONOSCROLLBLOCKER_ONENDDRAG_OFFSET UNITYSDK_OFFSET(0x10440110)
-#define MOLEMOLE_MONOSCROLLBLOCKER_ONSCROLL_OFFSET UNITYSDK_OFFSET(0x10440260)
-#define MOLEMOLE_MONOSCROLLBLOCKER__CTOR_OFFSET UNITYSDK_OFFSET(0x104403B0)
+#define MOLEMOLE_MONOSCROLLBLOCKER_AWAKE_OFFSET UNITYSDK_OFFSET(0x1188FE10)
+#define MOLEMOLE_MONOSCROLLBLOCKER_ONBEGINDRAG_OFFSET UNITYSDK_OFFSET(0x1188FEA0)
+#define MOLEMOLE_MONOSCROLLBLOCKER_ONDRAG_OFFSET UNITYSDK_OFFSET(0x1188FFF0)
+#define MOLEMOLE_MONOSCROLLBLOCKER_ONENDDRAG_OFFSET UNITYSDK_OFFSET(0x11890140)
+#define MOLEMOLE_MONOSCROLLBLOCKER_ONSCROLL_OFFSET UNITYSDK_OFFSET(0x11890290)
+#define MOLEMOLE_MONOSCROLLBLOCKER__CTOR_OFFSET UNITYSDK_OFFSET(0x118903E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoScrollBlocker_TypeDefinitionIndex = 79835;
+	inline static constexpr unsigned int MonoScrollBlocker_TypeDefinitionIndex = 66987;
 
 	class MonoScrollBlocker : public ::UnityEngine::MonoBehaviour
 	{
@@ -31,24 +31,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBLOCKER_AWAKE_OFFSET))(this);
 		}
 
-		::System::Void OnBeginDrag(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnBeginDrag(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBLOCKER_ONBEGINDRAG_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBLOCKER_ONBEGINDRAG_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnDrag(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnDrag(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBLOCKER_ONDRAG_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBLOCKER_ONDRAG_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnEndDrag(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnEndDrag(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBLOCKER_ONENDDRAG_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBLOCKER_ONENDDRAG_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnScroll(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnScroll(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBLOCKER_ONSCROLL_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSCROLLBLOCKER_ONSCROLL_OFFSET))(this, ALOJNMGCDDN);
 		}
 	};
 }

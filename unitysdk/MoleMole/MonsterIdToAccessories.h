@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonsterIdToAccessories_TypeDefinitionIndex = 76841;
+	inline static constexpr unsigned int MonsterIdToAccessories_TypeDefinitionIndex = 60250;
 
 	struct alignas(8) MonsterIdToAccessories
 	{

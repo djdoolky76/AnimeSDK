@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int IUITextLineExtraHeightWriter_TypeDefinitionIndex = 81647;
+	inline static constexpr unsigned int IUITextLineExtraHeightWriter_TypeDefinitionIndex = 67556;
 
 	class IUITextLineExtraHeightWriter
 	{

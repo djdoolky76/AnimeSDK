@@ -9,11 +9,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGGACHAPERFORMANCELIGHTS__CTOR_OFFSET UNITYSDK_OFFSET(0x131E49C0)
+#define MOLEMOLE_CONFIG_CONFIGGACHAPERFORMANCELIGHTS__CTOR_OFFSET UNITYSDK_OFFSET(0x14531200)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigGachaPerformanceLights_TypeDefinitionIndex = 53896;
+	inline static constexpr unsigned int ConfigGachaPerformanceLights_TypeDefinitionIndex = 68221;
 
 	class ConfigGachaPerformanceLights : public ::Foundation::MihoyoSerializedScriptableObject
 	{

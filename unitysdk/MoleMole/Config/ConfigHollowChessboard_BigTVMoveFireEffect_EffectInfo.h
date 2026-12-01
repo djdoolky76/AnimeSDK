@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_BigTVMoveFireEffect_EffectInfo_TypeDefinitionIndex = 46340;
+	inline static constexpr unsigned int ConfigHollowChessboard_BigTVMoveFireEffect_EffectInfo_TypeDefinitionIndex = 88345;
 
 	struct alignas(8) ConfigHollowChessboard_BigTVMoveFireEffect_EffectInfo
 	{

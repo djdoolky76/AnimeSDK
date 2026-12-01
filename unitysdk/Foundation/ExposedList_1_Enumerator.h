@@ -6,7 +6,7 @@ namespace Foundation { template <typename T> class ExposedList_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ExposedList_1_Enumerator_TypeDefinitionIndex = 8304;
+	inline static constexpr unsigned int ExposedList_1_Enumerator_TypeDefinitionIndex = 8027;
 
 	template <typename T>
 	struct alignas(8) ExposedList_1_Enumerator

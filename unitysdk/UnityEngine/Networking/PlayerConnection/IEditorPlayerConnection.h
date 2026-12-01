@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Networking::PlayerConnection
 {
-	inline static constexpr unsigned int IEditorPlayerConnection_TypeDefinitionIndex = 5678;
+	inline static constexpr unsigned int IEditorPlayerConnection_TypeDefinitionIndex = 5681;
 
 	class IEditorPlayerConnection
 	{

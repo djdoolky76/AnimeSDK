@@ -11,66 +11,66 @@ namespace DG::Tweening { class TweenCallback; }
 namespace DG::Tweening { template <typename T> class TweenCallback_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define DG_TWEENING_TWEENPARAMS_CLEAR_OFFSET UNITYSDK_OFFSET(0x200142C0)
-#define DG_TWEENING_TWEENPARAMS_ONCOMPLETE_OFFSET UNITYSDK_OFFSET(0x200146C0)
-#define DG_TWEENING_TWEENPARAMS_ONKILL_OFFSET UNITYSDK_OFFSET(0x200146D0)
-#define DG_TWEENING_TWEENPARAMS_ONPLAY_OFFSET UNITYSDK_OFFSET(0x20014680)
-#define DG_TWEENING_TWEENPARAMS_ONREWIND_OFFSET UNITYSDK_OFFSET(0x20014690)
-#define DG_TWEENING_TWEENPARAMS_ONSTART_OFFSET UNITYSDK_OFFSET(0x20014670)
-#define DG_TWEENING_TWEENPARAMS_ONSTEPCOMPLETE_OFFSET UNITYSDK_OFFSET(0x200146B0)
-#define DG_TWEENING_TWEENPARAMS_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x200146A0)
-#define DG_TWEENING_TWEENPARAMS_ONWAYPOINTCHANGE_OFFSET UNITYSDK_OFFSET(0x200146E0)
-#define DG_TWEENING_TWEENPARAMS_SETAUTOKILL_OFFSET UNITYSDK_OFFSET(0x200143C0)
-#define DG_TWEENING_TWEENPARAMS_SETDELAY_OFFSET UNITYSDK_OFFSET(0x200146F0)
-#define DG_TWEENING_TWEENPARAMS_SETEASE_1_OFFSET UNITYSDK_OFFSET(0x20014540)
-#define DG_TWEENING_TWEENPARAMS_SETEASE_2_OFFSET UNITYSDK_OFFSET(0x200145C0)
-#define DG_TWEENING_TWEENPARAMS_SETEASE_OFFSET UNITYSDK_OFFSET(0x20014450)
-#define DG_TWEENING_TWEENPARAMS_SETID_OFFSET UNITYSDK_OFFSET(0x200143D0)
-#define DG_TWEENING_TWEENPARAMS_SETLOOPS_OFFSET UNITYSDK_OFFSET(0x200143F0)
-#define DG_TWEENING_TWEENPARAMS_SETRECYCLABLE_OFFSET UNITYSDK_OFFSET(0x200145E0)
-#define DG_TWEENING_TWEENPARAMS_SETRELATIVE_OFFSET UNITYSDK_OFFSET(0x20014700)
-#define DG_TWEENING_TWEENPARAMS_SETSPEEDBASED_OFFSET UNITYSDK_OFFSET(0x20014710)
-#define DG_TWEENING_TWEENPARAMS_SETTARGET_OFFSET UNITYSDK_OFFSET(0x200143E0)
-#define DG_TWEENING_TWEENPARAMS_SETUPDATE_1_OFFSET UNITYSDK_OFFSET(0x20014660)
-#define DG_TWEENING_TWEENPARAMS_SETUPDATE_OFFSET UNITYSDK_OFFSET(0x200145F0)
-#define DG_TWEENING_TWEENPARAMS__CCTOR_OFFSET UNITYSDK_OFFSET(0x20014720)
-#define DG_TWEENING_TWEENPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x200141C0)
+#define DG_TWEENING_TWEENPARAMS_CLEAR_OFFSET UNITYSDK_OFFSET(0x21790F50)
+#define DG_TWEENING_TWEENPARAMS_ONCOMPLETE_OFFSET UNITYSDK_OFFSET(0x21791340)
+#define DG_TWEENING_TWEENPARAMS_ONKILL_OFFSET UNITYSDK_OFFSET(0x21791350)
+#define DG_TWEENING_TWEENPARAMS_ONPLAY_OFFSET UNITYSDK_OFFSET(0x21791300)
+#define DG_TWEENING_TWEENPARAMS_ONREWIND_OFFSET UNITYSDK_OFFSET(0x21791310)
+#define DG_TWEENING_TWEENPARAMS_ONSTART_OFFSET UNITYSDK_OFFSET(0x217912F0)
+#define DG_TWEENING_TWEENPARAMS_ONSTEPCOMPLETE_OFFSET UNITYSDK_OFFSET(0x21791330)
+#define DG_TWEENING_TWEENPARAMS_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x21791320)
+#define DG_TWEENING_TWEENPARAMS_ONWAYPOINTCHANGE_OFFSET UNITYSDK_OFFSET(0x21791360)
+#define DG_TWEENING_TWEENPARAMS_SETAUTOKILL_OFFSET UNITYSDK_OFFSET(0x21791050)
+#define DG_TWEENING_TWEENPARAMS_SETDELAY_OFFSET UNITYSDK_OFFSET(0x21791370)
+#define DG_TWEENING_TWEENPARAMS_SETEASE_1_OFFSET UNITYSDK_OFFSET(0x217911D0)
+#define DG_TWEENING_TWEENPARAMS_SETEASE_2_OFFSET UNITYSDK_OFFSET(0x21791250)
+#define DG_TWEENING_TWEENPARAMS_SETEASE_OFFSET UNITYSDK_OFFSET(0x217910E0)
+#define DG_TWEENING_TWEENPARAMS_SETID_OFFSET UNITYSDK_OFFSET(0x21791060)
+#define DG_TWEENING_TWEENPARAMS_SETLOOPS_OFFSET UNITYSDK_OFFSET(0x21791080)
+#define DG_TWEENING_TWEENPARAMS_SETRECYCLABLE_OFFSET UNITYSDK_OFFSET(0x21791260)
+#define DG_TWEENING_TWEENPARAMS_SETRELATIVE_OFFSET UNITYSDK_OFFSET(0x21791380)
+#define DG_TWEENING_TWEENPARAMS_SETSPEEDBASED_OFFSET UNITYSDK_OFFSET(0x21791390)
+#define DG_TWEENING_TWEENPARAMS_SETTARGET_OFFSET UNITYSDK_OFFSET(0x21791070)
+#define DG_TWEENING_TWEENPARAMS_SETUPDATE_1_OFFSET UNITYSDK_OFFSET(0x217912E0)
+#define DG_TWEENING_TWEENPARAMS_SETUPDATE_OFFSET UNITYSDK_OFFSET(0x21791270)
+#define DG_TWEENING_TWEENPARAMS__CCTOR_OFFSET UNITYSDK_OFFSET(0x217913A0)
+#define DG_TWEENING_TWEENPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x21790E50)
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int TweenParams_TypeDefinitionIndex = 27972;
+	inline static constexpr unsigned int TweenParams_TypeDefinitionIndex = 28868;
 
 	class TweenParams : public ::System::Object
 	{
 	public:
 		static ::DG::Tweening::TweenParams** StaticGet_Params()
 		{
-			return (::DG::Tweening::TweenParams**)Il2CppClass::FromTypeDefinitionIndex(TweenParams_TypeDefinitionIndex)->GetStaticField(0x25450);
+			return (::DG::Tweening::TweenParams**)Il2CppClass::FromTypeDefinitionIndex(TweenParams_TypeDefinitionIndex)->GetStaticField(0x26840);
 		}
-		::DG::Tweening::TweenCallback* onComplete; // 0x10
-		::System::Object* target; // 0x18
+		::DG::Tweening::TweenCallback* onRewind; // 0x10
+		::DG::Tweening::TweenCallback* onStart; // 0x18
 		::DG::Tweening::TweenCallback* onStepComplete; // 0x20
-		::DG::Tweening::TweenCallback_1<::System::Int32>* onWaypointChange; // 0x28
-		::DG::Tweening::EaseFunction* customEase; // 0x30
-		::DG::Tweening::TweenCallback* onPlay; // 0x38
-		::DG::Tweening::TweenCallback* onUpdate; // 0x40
-		::DG::Tweening::TweenCallback* onRewind; // 0x48
-		::DG::Tweening::TweenCallback* onKill; // 0x50
-		::System::Object* id; // 0x58
-		::DG::Tweening::TweenCallback* onStart; // 0x60
-		::DG::Tweening::LoopType loopType; // 0x68
-		::System::Boolean autoKill; // 0x6C
-		::System::Byte _padding0[0x3];
-		::System::Single easeOvershootOrAmplitude; // 0x70
-		::System::Single delay; // 0x74
-		::System::Int32 loops; // 0x78
-		::System::Boolean isRelative; // 0x7C
-		::System::Boolean isSpeedBased; // 0x7D
-		::System::Boolean isIndependentUpdate; // 0x7E
-		::System::Boolean isRecyclable; // 0x7F
-		::DG::Tweening::UpdateType updateType; // 0x80
-		::DG::Tweening::Ease easeType; // 0x84
-		::System::Single easePeriod; // 0x88
+		::System::Object* id; // 0x28
+		::DG::Tweening::TweenCallback_1<::System::Int32>* onWaypointChange; // 0x30
+		::DG::Tweening::TweenCallback* onKill; // 0x38
+		::System::Object* target; // 0x40
+		::DG::Tweening::EaseFunction* customEase; // 0x48
+		::DG::Tweening::TweenCallback* onUpdate; // 0x50
+		::DG::Tweening::TweenCallback* onPlay; // 0x58
+		::DG::Tweening::TweenCallback* onComplete; // 0x60
+		::DG::Tweening::Ease easeType; // 0x68
+		::System::Single easeOvershootOrAmplitude; // 0x6C
+		::System::Int32 loops; // 0x70
+		::System::Single easePeriod; // 0x74
+		::System::Boolean isIndependentUpdate; // 0x78
+		::System::Boolean isRelative; // 0x79
+		::System::Byte _padding0[0x2];
+		::System::Single delay; // 0x7C
+		::DG::Tweening::LoopType loopType; // 0x80
+		::DG::Tweening::UpdateType updateType; // 0x84
+		::System::Boolean isRecyclable; // 0x88
+		::System::Boolean isSpeedBased; // 0x89
+		::System::Boolean autoKill; // 0x8A
 
 		::System::Void _ctor()
 		{

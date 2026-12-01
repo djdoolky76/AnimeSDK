@@ -6,23 +6,23 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { class ValueInput; }
 
-#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDFIELDNODE___C__DISPLAYCLASS0_3__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDC4110)
-#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDFIELDNODE___C__DISPLAYCLASS0_3__REGISTERPORTS_B__2_OFFSET UNITYSDK_OFFSET(0x1EDC4120)
-#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDFIELDNODE___C__DISPLAYCLASS0_3__REGISTERPORTS_B__3_OFFSET UNITYSDK_OFFSET(0x1EDC4130)
+#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDFIELDNODE___C__DISPLAYCLASS0_3__CTOR_OFFSET UNITYSDK_OFFSET(0x204F0F10)
+#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDFIELDNODE___C__DISPLAYCLASS0_3__REGISTERPORTS_B__2_OFFSET UNITYSDK_OFFSET(0x204F0F20)
+#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDFIELDNODE___C__DISPLAYCLASS0_3__REGISTERPORTS_B__3_OFFSET UNITYSDK_OFFSET(0x204F0F30)
 
 namespace FlowCanvas::Nodes::Legacy
 {
-	inline static constexpr unsigned int PureReflectedFieldNode___c__DisplayClass0_3_TypeDefinitionIndex = 30703;
+	inline static constexpr unsigned int PureReflectedFieldNode___c__DisplayClass0_3_TypeDefinitionIndex = 31382;
 
 	template <typename T1, typename T2, typename T3>
 	class PureReflectedFieldNode___c__DisplayClass0_3 : public ::System::Object
 	{
 	public:
-		::FlowCanvas::ValueInput* instanceInput; // 0x10
-		::System::Object* instance; // 0x18
-		::System::Object* CS___8__locals2; // 0x20
-		::FlowCanvas::FlowOutput* flowOut; // 0x28
-		::FlowCanvas::ValueInput* valueInput; // 0x30
+		::System::Object* instance; // 0x10
+		::System::Object* CS___8__locals2; // 0x18
+		::FlowCanvas::ValueInput* valueInput; // 0x20
+		::FlowCanvas::ValueInput* instanceInput; // 0x28
+		::FlowCanvas::FlowOutput* flowOut; // 0x30
 
 		::System::Void _ctor()
 		{

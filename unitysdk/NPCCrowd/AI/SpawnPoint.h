@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define NPCCROWD_AI_SPAWNPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0xFD1E850)
+#define NPCCROWD_AI_SPAWNPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1202FCF0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int SpawnPoint_TypeDefinitionIndex = 53210;
+	inline static constexpr unsigned int SpawnPoint_TypeDefinitionIndex = 85529;
 
 	class SpawnPoint : public ::System::Object
 	{

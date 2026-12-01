@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CameraProperties__layerCullDistances_e__FixedBuffer_TypeDefinitionIndex = 6250;
+	inline static constexpr unsigned int CameraProperties__layerCullDistances_e__FixedBuffer_TypeDefinitionIndex = 6253;
 
 	struct alignas(4) CameraProperties__layerCullDistances_e__FixedBuffer
 	{

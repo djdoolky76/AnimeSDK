@@ -5,20 +5,20 @@
 namespace MoleMole { class UIActivityCheckinProgressBarWidgetController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIACTIVITYCHECKINPROGRESSBARWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17E94930)
-#define MOLEMOLE_UIACTIVITYCHECKINPROGRESSBARWIDGETCONTROLLER___C__DISPLAYCLASS10_0__GETREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x17E94940)
-#define MOLEMOLE_UIACTIVITYCHECKINPROGRESSBARWIDGETCONTROLLER___C__DISPLAYCLASS10_0__GETREWARD_B__1_OFFSET UNITYSDK_OFFSET(0x17E94970)
-#define MOLEMOLE_UIACTIVITYCHECKINPROGRESSBARWIDGETCONTROLLER___C__DISPLAYCLASS10_0__GETREWARD_B__2_OFFSET UNITYSDK_OFFSET(0x17E949A0)
+#define MOLEMOLE_UIACTIVITYCHECKINPROGRESSBARWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17D8E040)
+#define MOLEMOLE_UIACTIVITYCHECKINPROGRESSBARWIDGETCONTROLLER___C__DISPLAYCLASS10_0__GETREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x17D8E050)
+#define MOLEMOLE_UIACTIVITYCHECKINPROGRESSBARWIDGETCONTROLLER___C__DISPLAYCLASS10_0__GETREWARD_B__1_OFFSET UNITYSDK_OFFSET(0x17D8E080)
+#define MOLEMOLE_UIACTIVITYCHECKINPROGRESSBARWIDGETCONTROLLER___C__DISPLAYCLASS10_0__GETREWARD_B__2_OFFSET UNITYSDK_OFFSET(0x17D8E0B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityCheckinProgressBarWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 46886;
+	inline static constexpr unsigned int UIActivityCheckinProgressBarWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 96431;
 
 	class UIActivityCheckinProgressBarWidgetController___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* canGetReward; // 0x10
-		::MoleMole::UIActivityCheckinProgressBarWidgetController* __4__this; // 0x18
+		::MoleMole::UIActivityCheckinProgressBarWidgetController* __4__this; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* canGetReward; // 0x18
 
 		::System::Void _ctor()
 		{

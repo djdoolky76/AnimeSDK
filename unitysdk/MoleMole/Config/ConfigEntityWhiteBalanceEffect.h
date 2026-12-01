@@ -5,21 +5,21 @@
 
 namespace MoleMole::Config { class ScreenEffectFloat; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYWHITEBALANCEEFFECT_GETTEMPERATURE_OFFSET UNITYSDK_OFFSET(0x11E903B0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYWHITEBALANCEEFFECT_GETTINT_OFFSET UNITYSDK_OFFSET(0x11E90430)
-#define MOLEMOLE_CONFIG_CONFIGENTITYWHITEBALANCEEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x11E904B0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYWHITEBALANCEEFFECT_GETTEMPERATURE_OFFSET UNITYSDK_OFFSET(0x1365EE10)
+#define MOLEMOLE_CONFIG_CONFIGENTITYWHITEBALANCEEFFECT_GETTINT_OFFSET UNITYSDK_OFFSET(0x1365EE90)
+#define MOLEMOLE_CONFIG_CONFIGENTITYWHITEBALANCEEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1365EF10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityWhiteBalanceEffect_TypeDefinitionIndex = 38811;
+	inline static constexpr unsigned int ConfigEntityWhiteBalanceEffect_TypeDefinitionIndex = 49718;
 
 	class ConfigEntityWhiteBalanceEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectFloat* tint; // 0x40
-		::MoleMole::Config::ScreenEffectFloat* temperature; // 0x48
-		::MoleMole::Config::ScreenEffectFieldHandleType tintHandleType; // 0x50
-		::MoleMole::Config::ScreenEffectFieldHandleType temperatureHandleType; // 0x54
+		::MoleMole::Config::ScreenEffectFloat* temperature; // 0x40
+		::MoleMole::Config::ScreenEffectFloat* tint; // 0x48
+		::MoleMole::Config::ScreenEffectFieldHandleType temperatureHandleType; // 0x50
+		::MoleMole::Config::ScreenEffectFieldHandleType tintHandleType; // 0x54
 
 		::System::Void _ctor()
 		{

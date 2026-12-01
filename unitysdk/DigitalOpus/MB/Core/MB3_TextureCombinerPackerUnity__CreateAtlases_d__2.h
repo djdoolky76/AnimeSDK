@@ -10,30 +10,30 @@ namespace DigitalOpus::MB::Core { class MB3_TextureCombinerPipeline_TexturePipel
 namespace DigitalOpus::MB::Core { class ProgressUpdateDelegate; }
 namespace UnityEngine { class Texture2D; }
 
-#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1F22A0D0)
-#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1F22B810)
-#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1F22B870)
-#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1F22B820)
-#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1F22A0C0)
-#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2__CTOR_OFFSET UNITYSDK_OFFSET(0x1F22A0B0)
+#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x2092CC80)
+#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x2092E3C0)
+#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x2092E420)
+#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x2092E3D0)
+#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x2092CC70)
+#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPACKERUNITY__CREATEATLASES_D__2__CTOR_OFFSET UNITYSDK_OFFSET(0x2092CC60)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_TextureCombinerPackerUnity__CreateAtlases_d__2_TypeDefinitionIndex = 96360;
+	inline static constexpr unsigned int MB3_TextureCombinerPackerUnity__CreateAtlases_d__2_TypeDefinitionIndex = 100406;
 
 	template <typename T1, typename T2>
 	class MB3_TextureCombinerPackerUnity__CreateAtlases_d__2 : public ::System::Object
 	{
 	public:
-		::System::Object* __2__current; // 0x10
-		::DigitalOpus::MB::Core::AtlasPackingResult* packedAtlasRects; // 0x18
-		::DigitalOpus::MB::Core::ProgressUpdateDelegate* progressInfo; // 0x20
-		::DigitalOpus::MB::Core::MB3_TextureCombinerPipeline_TexturePipelineData* data; // 0x28
-		::DigitalOpus::MB::Core::MB2_EditorMethodsInterface* textureEditorMethods; // 0x30
-		::Il2CppArray<::UnityEngine::Texture2D*>* atlases; // 0x38
-		::DigitalOpus::MB::Core::MB3_TextureCombiner* combiner; // 0x40
-		::System::Int32 __1__state; // 0x48
-		::DigitalOpus::MB::Core::MB2_LogLevel LOG_LEVEL; // 0x4C
+		::DigitalOpus::MB::Core::ProgressUpdateDelegate* progressInfo; // 0x10
+		::System::Object* __2__current; // 0x18
+		::DigitalOpus::MB::Core::AtlasPackingResult* packedAtlasRects; // 0x20
+		::Il2CppArray<::UnityEngine::Texture2D*>* atlases; // 0x28
+		::DigitalOpus::MB::Core::MB3_TextureCombinerPipeline_TexturePipelineData* data; // 0x30
+		::DigitalOpus::MB::Core::MB3_TextureCombiner* combiner; // 0x38
+		::DigitalOpus::MB::Core::MB2_EditorMethodsInterface* textureEditorMethods; // 0x40
+		::DigitalOpus::MB::Core::MB2_LogLevel LOG_LEVEL; // 0x48
+		::System::Int32 __1__state; // 0x4C
 
 		::System::Void _ctor(::System::Int32 __1__state)
 		{

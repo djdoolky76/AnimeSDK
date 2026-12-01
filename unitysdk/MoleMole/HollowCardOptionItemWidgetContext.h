@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_HOLLOWCARDOPTIONITEMWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x162D0F40)
+#define MOLEMOLE_HOLLOWCARDOPTIONITEMWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19549440)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HollowCardOptionItemWidgetContext_TypeDefinitionIndex = 63829;
+	inline static constexpr unsigned int HollowCardOptionItemWidgetContext_TypeDefinitionIndex = 74541;
 
 	class HollowCardOptionItemWidgetContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -4,7 +4,7 @@
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int ManagedBlockQueue_1_QueueBlock_TypeDefinitionIndex = 18014;
+	inline static constexpr unsigned int ManagedBlockQueue_1_QueueBlock_TypeDefinitionIndex = 18574;
 
 	template <typename T>
 	class ManagedBlockQueue_1_QueueBlock : public ::System::Object

@@ -4,10 +4,10 @@
 
 namespace System { class String; }
 
-#define NAPIOSMEMORYPROFILER_CAPTURETOPATH_OFFSET UNITYSDK_OFFSET(0xE0DD310)
-#define NAPIOSMEMORYPROFILER_GET_ISENABLED_OFFSET UNITYSDK_OFFSET(0xE0DD300)
+#define NAPIOSMEMORYPROFILER_CAPTURETOPATH_OFFSET UNITYSDK_OFFSET(0x12A58010)
+#define NAPIOSMEMORYPROFILER_GET_ISENABLED_OFFSET UNITYSDK_OFFSET(0x12A58000)
 
-inline static constexpr unsigned int NapIOSMemoryProfiler_TypeDefinitionIndex = 49063;
+inline static constexpr unsigned int NapIOSMemoryProfiler_TypeDefinitionIndex = 91298;
 
 class NapIOSMemoryProfiler : public ::System::Object
 {

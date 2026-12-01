@@ -5,7 +5,7 @@
 
 namespace ToolBuddy::ThirdParty::VectorGraphics
 {
-	inline static constexpr unsigned int BezierSegment_TypeDefinitionIndex = 31220;
+	inline static constexpr unsigned int BezierSegment_TypeDefinitionIndex = 32129;
 
 	struct alignas(4) BezierSegment
 	{

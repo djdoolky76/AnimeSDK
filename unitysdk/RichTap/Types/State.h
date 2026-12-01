@@ -3,7 +3,7 @@
 
 namespace RichTap::Types
 {
-	inline static constexpr unsigned int State_TypeDefinitionIndex = 36743;
+	inline static constexpr unsigned int State_TypeDefinitionIndex = 37661;
 
 	enum class State : ::System::Int32
 	{

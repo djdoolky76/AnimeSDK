@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIMonsterFantasyBossInfoPageController; }
 
-#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS58_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15D16AE0)
-#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS58_0__REFRESHBUFFVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x15D16AF0)
+#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS58_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B7843F0)
+#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS58_0__REFRESHBUFFVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1B784400)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMonsterFantasyBossInfoPageController___c__DisplayClass58_0_TypeDefinitionIndex = 59114;
+	inline static constexpr unsigned int UIMonsterFantasyBossInfoPageController___c__DisplayClass58_0_TypeDefinitionIndex = 86443;
 
 	class UIMonsterFantasyBossInfoPageController___c__DisplayClass58_0 : public ::System::Object
 	{

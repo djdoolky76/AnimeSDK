@@ -3,24 +3,24 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HitDirectionType_TypeDefinitionIndex = 91015;
+	inline static constexpr unsigned int HitDirectionType_TypeDefinitionIndex = 76594;
 
 	enum class HitDirectionType : ::System::Int32
 	{
-		AttackerForwardDir = 0,
-		PatternForwardDir = 2,
-		AttackerFromAttackeeSideDir = 13,
-		AttackeeForwardDir = 11,
-		AttackerBackDir = 10,
-		PatternToAttackeeDir = 3,
 		AttackerLeftDir = 8,
 		AttackeeBackDir = 12,
-		AttackerToAttackeeDir = 1,
+		AttackerForwardDir = 0,
 		AttackerRightDir = 9,
-		PatternAside = 7,
-		PatternRightDir = 6,
-		PatternBackDir = 4,
+		PatternForwardDir = 2,
+		AttackeeForwardDir = 11,
 		None = 999,
+		AttackerBackDir = 10,
+		PatternRightDir = 6,
+		PatternToAttackeeDir = 3,
+		PatternAside = 7,
+		AttackerFromAttackeeSideDir = 13,
+		PatternBackDir = 4,
+		AttackerToAttackeeDir = 1,
 		PatternLeftDir = 5,
 	};
 }

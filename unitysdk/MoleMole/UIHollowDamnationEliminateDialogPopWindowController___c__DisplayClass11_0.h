@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FIMPOIBELAG;
+class HKAHJNFLAFE;
 namespace MoleMole { class UIHollowDamnationEliminateDialogPopWindowController; }
 
-#define MOLEMOLE_UIHOLLOWDAMNATIONELIMINATEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18C7A680)
-#define MOLEMOLE_UIHOLLOWDAMNATIONELIMINATEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS11_0__INITVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x18C7A690)
+#define MOLEMOLE_UIHOLLOWDAMNATIONELIMINATEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2BB430)
+#define MOLEMOLE_UIHOLLOWDAMNATIONELIMINATEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS11_0__INITVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1B2BB440)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowDamnationEliminateDialogPopWindowController___c__DisplayClass11_0_TypeDefinitionIndex = 85899;
+	inline static constexpr unsigned int UIHollowDamnationEliminateDialogPopWindowController___c__DisplayClass11_0_TypeDefinitionIndex = 91134;
 
 	class UIHollowDamnationEliminateDialogPopWindowController___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIHollowDamnationEliminateDialogPopWindowController* __4__this; // 0x10
-		::FIMPOIBELAG* curse; // 0x18
+		::HKAHJNFLAFE* curse; // 0x10
+		::MoleMole::UIHollowDamnationEliminateDialogPopWindowController* __4__this; // 0x18
 		::System::Int32 index; // 0x20
 
 		::System::Void _ctor()

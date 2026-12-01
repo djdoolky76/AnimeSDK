@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UISuibianStartRow02WidgetController; }
 
-#define MOLEMOLE_UISUIBIANBUSINESSTOPPANELV2WIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17167A30)
-#define MOLEMOLE_UISUIBIANBUSINESSTOPPANELV2WIDGETCONTROLLER___C__DISPLAYCLASS13_0__REFRESHICON_B__0_OFFSET UNITYSDK_OFFSET(0x17167A40)
+#define MOLEMOLE_UISUIBIANBUSINESSTOPPANELV2WIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19808B50)
+#define MOLEMOLE_UISUIBIANBUSINESSTOPPANELV2WIDGETCONTROLLER___C__DISPLAYCLASS13_0__REFRESHICON_B__0_OFFSET UNITYSDK_OFFSET(0x19808B60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianBusinessTopPanelV2WidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 77151;
+	inline static constexpr unsigned int UISuibianBusinessTopPanelV2WidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 94954;
 
 	class UISuibianBusinessTopPanelV2WidgetController___c__DisplayClass13_0 : public ::System::Object
 	{

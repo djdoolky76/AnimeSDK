@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBossChallengeRewardItemWidgetController_RewardTakeState_TypeDefinitionIndex = 79640;
+	inline static constexpr unsigned int UIBossChallengeRewardItemWidgetController_RewardTakeState_TypeDefinitionIndex = 81083;
 
 	enum class UIBossChallengeRewardItemWidgetController_RewardTakeState : ::System::Int32
 	{
-		CanNotTake = 0,
-		AlreadyTaken = 2,
 		CanTake = 1,
+		AlreadyTaken = 2,
+		CanNotTake = 0,
 	};
 }

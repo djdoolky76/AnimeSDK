@@ -4,7 +4,7 @@
 
 namespace System { class Uri; }
 
-#define SYSTEM_NET_NCLCONSTANTS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF09200)
+#define SYSTEM_NET_NCLCONSTANTS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5217F0)
 
 namespace System::Net
 {
@@ -13,13 +13,13 @@ namespace System::Net
 	class NclConstants : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Uri*>** StaticGet_EmptyUriArray()
-		{
-			return (::Il2CppArray<::System::Uri*>**)Il2CppClass::FromTypeDefinitionIndex(NclConstants_TypeDefinitionIndex)->GetStaticField(0x3520);
-		}
 		static ::Il2CppArray<::System::Byte>** StaticGet_ChunkTerminator()
 		{
-			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(NclConstants_TypeDefinitionIndex)->GetStaticField(0x3528);
+			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(NclConstants_TypeDefinitionIndex)->GetStaticField(0x3520);
+		}
+		static ::Il2CppArray<::System::Uri*>** StaticGet_EmptyUriArray()
+		{
+			return (::Il2CppArray<::System::Uri*>**)Il2CppClass::FromTypeDefinitionIndex(NclConstants_TypeDefinitionIndex)->GetStaticField(0x3528);
 		}
 		static ::System::Object** StaticGet_Sentinel()
 		{

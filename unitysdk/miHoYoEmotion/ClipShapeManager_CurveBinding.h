@@ -13,35 +13,35 @@ namespace UnityEngine { class Transform; }
 namespace miHoYoEmotion { class ClipShapeManager; }
 namespace miHoYoEmotion { class EyeKey; }
 
-#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING_APPLY_OFFSET UNITYSDK_OFFSET(0x1D589A80)
-#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING_EQUALS_OFFSET UNITYSDK_OFFSET(0x1D58DA30)
-#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING_GETORIGINVALUE_OFFSET UNITYSDK_OFFSET(0x1D57D820)
-#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1D57D950)
-#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D58DF30)
-#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING__CTOR_OFFSET UNITYSDK_OFFSET(0x1D58DF20)
+#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING_APPLY_OFFSET UNITYSDK_OFFSET(0x1EB72980)
+#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING_EQUALS_OFFSET UNITYSDK_OFFSET(0x1EB76930)
+#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING_GETORIGINVALUE_OFFSET UNITYSDK_OFFSET(0x1EB66750)
+#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1EB66880)
+#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EB76E30)
+#define MIHOYOEMOTION_CLIPSHAPEMANAGER_CURVEBINDING__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB76E20)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int ClipShapeManager_CurveBinding_TypeDefinitionIndex = 38006;
+	inline static constexpr unsigned int ClipShapeManager_CurveBinding_TypeDefinitionIndex = 38932;
 
 	class ClipShapeManager_CurveBinding : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>** StaticGet_PROP_NAME_2_PROP_ID()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(ClipShapeManager_CurveBinding_TypeDefinitionIndex)->GetStaticField(0x2DC30);
-		}
 		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>** StaticGet_PROP_ID_2_PROP_NAME()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(ClipShapeManager_CurveBinding_TypeDefinitionIndex)->GetStaticField(0x2DC38);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(ClipShapeManager_CurveBinding_TypeDefinitionIndex)->GetStaticField(0x2F010);
 		}
-		static ::UnityEngine::Vector3* StaticGet__tempScale()
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>** StaticGet_PROP_NAME_2_PROP_ID()
 		{
-			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(ClipShapeManager_CurveBinding_TypeDefinitionIndex)->GetStaticField(0x9E50);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(ClipShapeManager_CurveBinding_TypeDefinitionIndex)->GetStaticField(0x2F018);
 		}
 		static ::UnityEngine::Vector3* StaticGet__tempEuler()
 		{
-			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(ClipShapeManager_CurveBinding_TypeDefinitionIndex)->GetStaticField(0x9E5C);
+			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(ClipShapeManager_CurveBinding_TypeDefinitionIndex)->GetStaticField(0xA4D0);
+		}
+		static ::UnityEngine::Vector3* StaticGet__tempScale()
+		{
+			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(ClipShapeManager_CurveBinding_TypeDefinitionIndex)->GetStaticField(0xA4DC);
 		}
 		::miHoYoEmotion::ClipShapeManager_CurveBinding_BindingType bindingType; // 0x10
 		::System::Byte _padding0[0x4];

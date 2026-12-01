@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int FrameGenOffMode_TypeDefinitionIndex = 6152;
+	inline static constexpr unsigned int FrameGenOffMode_TypeDefinitionIndex = 6155;
 
 	enum class FrameGenOffMode : ::System::Int32
 	{

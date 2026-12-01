@@ -13,32 +13,32 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Sprite; }
 namespace UnityEngine::UI { class Image; }
 
-#define MOLEMOLE_IMAGESMOOTHMASK_AWAKE_OFFSET UNITYSDK_OFFSET(0x13EEAF00)
-#define MOLEMOLE_IMAGESMOOTHMASK_BBOMJDBNHIC_OFFSET UNITYSDK_OFFSET(0x13EEAF50)
-#define MOLEMOLE_IMAGESMOOTHMASK_CGADIPLIANC_OFFSET UNITYSDK_OFFSET(0x13EED050)
-#define MOLEMOLE_IMAGESMOOTHMASK_FILHBBOPBBL_OFFSET UNITYSDK_OFFSET(0x13EED0B0)
-#define MOLEMOLE_IMAGESMOOTHMASK_GBNDAMOAGOC_OFFSET UNITYSDK_OFFSET(0x13EEC3D0)
-#define MOLEMOLE_IMAGESMOOTHMASK_GDMDEIFELCC_OFFSET UNITYSDK_OFFSET(0x13EEAEB0)
-#define MOLEMOLE_IMAGESMOOTHMASK_GENERATEUIQUADS_OFFSET UNITYSDK_OFFSET(0x13EEB850)
-#define MOLEMOLE_IMAGESMOOTHMASK_LDEADLJOCJO_OFFSET UNITYSDK_OFFSET(0x13EED3A0)
-#define MOLEMOLE_IMAGESMOOTHMASK_MBPBOOLAMDA_OFFSET UNITYSDK_OFFSET(0x13EED170)
-#define MOLEMOLE_IMAGESMOOTHMASK_NFICKOJPHFP_OFFSET UNITYSDK_OFFSET(0x13EECBE0)
-#define MOLEMOLE_IMAGESMOOTHMASK_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x13EEB4B0)
-#define MOLEMOLE_IMAGESMOOTHMASK_ONENABLE_OFFSET UNITYSDK_OFFSET(0x13EEAE40)
-#define MOLEMOLE_IMAGESMOOTHMASK__CTOR_OFFSET UNITYSDK_OFFSET(0x13EECB80)
+#define MOLEMOLE_IMAGESMOOTHMASK_AWAKE_OFFSET UNITYSDK_OFFSET(0x152FDB50)
+#define MOLEMOLE_IMAGESMOOTHMASK_CMJPIJIIEOB_OFFSET UNITYSDK_OFFSET(0x153000B0)
+#define MOLEMOLE_IMAGESMOOTHMASK_DEMBJMPJGOI_OFFSET UNITYSDK_OFFSET(0x15300110)
+#define MOLEMOLE_IMAGESMOOTHMASK_FDKFDAEPPBN_OFFSET UNITYSDK_OFFSET(0x152FFDC0)
+#define MOLEMOLE_IMAGESMOOTHMASK_GENERATEUIQUADS_OFFSET UNITYSDK_OFFSET(0x152FE4A0)
+#define MOLEMOLE_IMAGESMOOTHMASK_HDINHPAHPLJ_OFFSET UNITYSDK_OFFSET(0x152FDB00)
+#define MOLEMOLE_IMAGESMOOTHMASK_KBDLIOFAEJM_OFFSET UNITYSDK_OFFSET(0x152FFE80)
+#define MOLEMOLE_IMAGESMOOTHMASK_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x152FDBA0)
+#define MOLEMOLE_IMAGESMOOTHMASK_MABOKDHDNGM_OFFSET UNITYSDK_OFFSET(0x153001E0)
+#define MOLEMOLE_IMAGESMOOTHMASK_NKJLGMHOOPP_OFFSET UNITYSDK_OFFSET(0x152FF020)
+#define MOLEMOLE_IMAGESMOOTHMASK_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x152FE100)
+#define MOLEMOLE_IMAGESMOOTHMASK_ONENABLE_OFFSET UNITYSDK_OFFSET(0x152FDA90)
+#define MOLEMOLE_IMAGESMOOTHMASK__CTOR_OFFSET UNITYSDK_OFFSET(0x152FFD60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ImageSmoothMask_TypeDefinitionIndex = 72952;
+	inline static constexpr unsigned int ImageSmoothMask_TypeDefinitionIndex = 77604;
 
 	class ImageSmoothMask : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		// static const ::System::String* _matPath; // 0x0
-		::Foundation::AssetRequestHandle NFLADMFEAOD; // 0x18
+		::Foundation::AssetRequestHandle LEDGGLMJOLL; // 0x18
 		::UnityEngine::UI::Image* maskImage; // 0x38
-		::MoleMole::ImageForSmoothMask* LEDEGAFKEJO; // 0x40
-		::UnityEngine::Material* OIJKKAAIBAJ; // 0x48
+		::MoleMole::ImageForSmoothMask* NBCBAMFKGMH; // 0x40
+		::UnityEngine::Material* IHADGJMECDH; // 0x48
 		::MoleMole::MonoMaskSlider* maskSlider; // 0x50
 		::System::Single coverRatio; // 0x58
 
@@ -62,49 +62,49 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::System::Object*>* GenerateUIQuads(::System::Collections::Generic::List_1<::System::Object*>*& KLNIFCJIPDM)
+		::System::Collections::Generic::List_1<::System::Object*>* GenerateUIQuads(::System::Collections::Generic::List_1<::System::Object*>*& PBMNEEJHPAK)
 		{
-			return ((::System::Collections::Generic::List_1<::System::Object*>*(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_GENERATEUIQUADS_OFFSET))(this, KLNIFCJIPDM);
+			return ((::System::Collections::Generic::List_1<::System::Object*>*(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Object*>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_GENERATEUIQUADS_OFFSET))(this, PBMNEEJHPAK);
 		}
 
-		::System::Void NFICKOJPHFP()
+		::System::Void FDKFDAEPPBN(::UnityEngine::UI::Image* PIMANALKLIF)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_NFICKOJPHFP_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::Image*))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_FDKFDAEPPBN_OFFSET))(this, PIMANALKLIF);
 		}
 
-		::System::Void BBOMJDBNHIC()
+		static ::Il2CppArray<::UnityEngine::Vector2>* KBDLIOFAEJM(::UnityEngine::Sprite* EFFOHAHDIFI)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_BBOMJDBNHIC_OFFSET))(this);
+			return ((::Il2CppArray<::UnityEngine::Vector2>*(*)(::UnityEngine::Sprite*))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_KBDLIOFAEJM_OFFSET))(EFFOHAHDIFI);
 		}
 
-		::System::Void CGADIPLIANC()
+		::System::Void CMJPIJIIEOB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_CGADIPLIANC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_CMJPIJIIEOB_OFFSET))(this);
 		}
 
-		::System::Void GDMDEIFELCC()
+		::System::Void HDINHPAHPLJ()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_GDMDEIFELCC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_HDINHPAHPLJ_OFFSET))(this);
 		}
 
-		static ::Il2CppArray<::UnityEngine::Vector2>* MBPBOOLAMDA(::UnityEngine::Sprite* FPNKAGADALJ)
+		::System::Void DEMBJMPJGOI(::System::Single AGKDCBBNCJF, ::System::Single EPJCNKEJEJI)
 		{
-			return ((::Il2CppArray<::UnityEngine::Vector2>*(*)(::UnityEngine::Sprite*))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_MBPBOOLAMDA_OFFSET))(FPNKAGADALJ);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_DEMBJMPJGOI_OFFSET))(this, AGKDCBBNCJF, EPJCNKEJEJI);
 		}
 
-		::System::Void LDEADLJOCJO(::System::Single OFIEEALODHN, ::System::Single AIDHBJCBOAL)
+		::System::Void KBMCCJFGBFI()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_LDEADLJOCJO_OFFSET))(this, OFIEEALODHN, AIDHBJCBOAL);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_KBMCCJFGBFI_OFFSET))(this);
 		}
 
-		static ::System::Collections::Generic::List_1<::System::Object*>* GBNDAMOAGOC(::UnityEngine::UI::Image* CGJEBPGPIHO, ::UnityEngine::Matrix4x4 KNNDDLMOKCG)
+		static ::System::Collections::Generic::List_1<::System::Object*>* NKJLGMHOOPP(::UnityEngine::UI::Image* PIMANALKLIF, ::UnityEngine::Matrix4x4 HCAFNNCCBEP)
 		{
-			return ((::System::Collections::Generic::List_1<::System::Object*>*(*)(::UnityEngine::UI::Image*, ::UnityEngine::Matrix4x4))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_GBNDAMOAGOC_OFFSET))(CGJEBPGPIHO, KNNDDLMOKCG);
+			return ((::System::Collections::Generic::List_1<::System::Object*>*(*)(::UnityEngine::UI::Image*, ::UnityEngine::Matrix4x4))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_NKJLGMHOOPP_OFFSET))(PIMANALKLIF, HCAFNNCCBEP);
 		}
 
-		::System::Void FILHBBOPBBL(::UnityEngine::UI::Image* CGJEBPGPIHO)
+		::System::Void MABOKDHDNGM()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::Image*))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_FILHBBOPBBL_OFFSET))(this, CGJEBPGPIHO);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_IMAGESMOOTHMASK_MABOKDHDNGM_OFFSET))(this);
 		}
 	};
 }

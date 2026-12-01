@@ -4,12 +4,12 @@
 
 namespace System { class Object; }
 
-#define NPCCROWD_ANIMATION_CLIPSEQUENCEMONTAGEDATA_EQUALS_OFFSET UNITYSDK_OFFSET(0x67EB40)
-#define NPCCROWD_ANIMATION_CLIPSEQUENCEMONTAGEDATA___BASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x67EB50)
+#define NPCCROWD_ANIMATION_CLIPSEQUENCEMONTAGEDATA_EQUALS_OFFSET UNITYSDK_OFFSET(0x4E6990)
+#define NPCCROWD_ANIMATION_CLIPSEQUENCEMONTAGEDATA___BASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x4E69A0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int ClipSequenceMontageData_TypeDefinitionIndex = 49385;
+	inline static constexpr unsigned int ClipSequenceMontageData_TypeDefinitionIndex = 41370;
 
 	struct alignas(4) ClipSequenceMontageData
 	{

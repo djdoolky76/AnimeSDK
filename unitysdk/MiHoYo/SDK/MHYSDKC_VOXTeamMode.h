@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_VOXTeamMode_TypeDefinitionIndex = 35271;
+	inline static constexpr unsigned int MHYSDKC_VOXTeamMode_TypeDefinitionIndex = 36179;
 
 	class MHYSDKC_VOXTeamMode : public ::System::Object
 	{

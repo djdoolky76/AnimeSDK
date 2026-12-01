@@ -5,11 +5,11 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Collider; }
 
-#define RBDDESTRUCTION_RBDMANAGER_ASSETSCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D168A40)
+#define RBDDESTRUCTION_RBDMANAGER_ASSETSCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7CB4E0)
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int RBDManager_AssetsCollider_TypeDefinitionIndex = 26543;
+	inline static constexpr unsigned int RBDManager_AssetsCollider_TypeDefinitionIndex = 28260;
 
 	class RBDManager_AssetsCollider : public ::System::Object
 	{

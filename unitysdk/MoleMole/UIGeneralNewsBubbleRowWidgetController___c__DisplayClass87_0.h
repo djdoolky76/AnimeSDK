@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS87_0__CTOR_OFFSET UNITYSDK_OFFSET(0x184CEE30)
-#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS87_0__SETTEXTFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x184CEE40)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS87_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A84F9B0)
+#define MOLEMOLE_UIGENERALNEWSBUBBLEROWWIDGETCONTROLLER___C__DISPLAYCLASS87_0__SETTEXTFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x1A84F9C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass87_0_TypeDefinitionIndex = 80563;
+	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController___c__DisplayClass87_0_TypeDefinitionIndex = 82660;
 
 	class UIGeneralNewsBubbleRowWidgetController___c__DisplayClass87_0 : public ::System::Object
 	{

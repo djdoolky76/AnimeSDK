@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/BBEALLHJMGF.h"
 #include "unitysdk/Foundation/NameValueArray_1.h"
-#include "unitysdk/JIPGFLPPIAI.h"
 #include "unitysdk/UnityEngine/Animations/TransformSceneHandle.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
-#include "unitysdk/ELAJGKCJCLB.h"
-#include "unitysdk/HHDPDELCDNI.h"
+#include "unitysdk/JNAHFINHFNB.h"
+#include "unitysdk/MLNMJOGIGBM.h"
 
 namespace Foundation { class NativeMemory; }
 namespace System { class String; }
@@ -13,37 +13,37 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_PHOTO_SKELETON_EJJJNNCCGAE_OFFSET UNITYSDK_OFFSET(0x1044A5E0)
-#define MOLEMOLE_PHOTO_SKELETON_FENCOLLJAMO_OFFSET UNITYSDK_OFFSET(0x1044A9C0)
-#define MOLEMOLE_PHOTO_SKELETON_GETBONECOUNT_OFFSET UNITYSDK_OFFSET(0x10449A10)
-#define MOLEMOLE_PHOTO_SKELETON_GETBONEINDEX_1_OFFSET UNITYSDK_OFFSET(0x10449D40)
-#define MOLEMOLE_PHOTO_SKELETON_GETBONEINDEX_OFFSET UNITYSDK_OFFSET(0x10449AC0)
-#define MOLEMOLE_PHOTO_SKELETON_GETBONETRANSFORM_OFFSET UNITYSDK_OFFSET(0x10449F80)
-#define MOLEMOLE_PHOTO_SKELETON_GETSKELETON_OFFSET UNITYSDK_OFFSET(0x1044A170)
-#define MOLEMOLE_PHOTO_SKELETON_IFFJJEDLGJB_OFFSET UNITYSDK_OFFSET(0x1044AD60)
-#define MOLEMOLE_PHOTO_SKELETON_JDAPDDEOCEA_OFFSET UNITYSDK_OFFSET(0x1044BD50)
-#define MOLEMOLE_PHOTO_SKELETON_JMDEKPONKMF_OFFSET UNITYSDK_OFFSET(0x1044A6E0)
-#define MOLEMOLE_PHOTO_SKELETON_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1044A920)
-#define MOLEMOLE_PHOTO_SKELETON_START_OFFSET UNITYSDK_OFFSET(0x1044A320)
-#define MOLEMOLE_PHOTO_SKELETON__CTOR_OFFSET UNITYSDK_OFFSET(0x1044A970)
+#define MOLEMOLE_PHOTO_SKELETON_ANPIOMLDFGB_OFFSET UNITYSDK_OFFSET(0x1189C9A0)
+#define MOLEMOLE_PHOTO_SKELETON_GETBONECOUNT_OFFSET UNITYSDK_OFFSET(0x1189A990)
+#define MOLEMOLE_PHOTO_SKELETON_GETBONEINDEX_1_OFFSET UNITYSDK_OFFSET(0x1189ACC0)
+#define MOLEMOLE_PHOTO_SKELETON_GETBONEINDEX_OFFSET UNITYSDK_OFFSET(0x1189AA40)
+#define MOLEMOLE_PHOTO_SKELETON_GETBONETRANSFORM_OFFSET UNITYSDK_OFFSET(0x1189AF00)
+#define MOLEMOLE_PHOTO_SKELETON_GETSKELETON_OFFSET UNITYSDK_OFFSET(0x1189B0F0)
+#define MOLEMOLE_PHOTO_SKELETON_ILENMDENOMI_OFFSET UNITYSDK_OFFSET(0x1189B660)
+#define MOLEMOLE_PHOTO_SKELETON_JGJAKAFHLCD_OFFSET UNITYSDK_OFFSET(0x1189C930)
+#define MOLEMOLE_PHOTO_SKELETON_ODFIPKEMDAI_OFFSET UNITYSDK_OFFSET(0x1189B940)
+#define MOLEMOLE_PHOTO_SKELETON_OLMMCMENFHO_OFFSET UNITYSDK_OFFSET(0x1189B560)
+#define MOLEMOLE_PHOTO_SKELETON_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1189B8A0)
+#define MOLEMOLE_PHOTO_SKELETON_START_OFFSET UNITYSDK_OFFSET(0x1189B2A0)
+#define MOLEMOLE_PHOTO_SKELETON__CTOR_OFFSET UNITYSDK_OFFSET(0x1189B8F0)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int Skeleton_TypeDefinitionIndex = 82099;
+	inline static constexpr unsigned int Skeleton_TypeDefinitionIndex = 84624;
 
 	class Skeleton : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		::UnityEngine::Transform* root; // 0x18
-		::System::Int32 ONBHPGLDHAJ; // 0x20
+		::System::Int32 MAMHFMNOEPM; // 0x20
 		::System::Byte _padding0[0x4];
-		::Foundation::NameValueArray_1<::JIPGFLPPIAI> KJKMIAMACMM; // 0x28
+		::Foundation::NameValueArray_1<::BBEALLHJMGF> BIPNKHMAIEE; // 0x28
 		::System::Byte _padding1[0x18];
-		::Foundation::NativeMemory* NGHJPFBKKJM; // 0x48
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>* EJLGKJJCAGD; // 0x50
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>* EEGBJGBAABK; // 0x58
-		::Il2CppArray<::UnityEngine::Transform*>* LLDNAPIIHAP; // 0x60
-		::UnityEngine::Animations::TransformSceneHandle ADLEFBPKHGD; // 0x68
+		::Foundation::NativeMemory* PIGCHIHDJLO; // 0x48
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>* KJHFIBJGNMO; // 0x50
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>* BDIKHGLCELE; // 0x58
+		::Il2CppArray<::UnityEngine::Transform*>* KLIMANLDPMC; // 0x60
+		::UnityEngine::Animations::TransformSceneHandle OPGLGLBEPFA; // 0x68
 
 		::System::Void _ctor()
 		{
@@ -55,24 +55,24 @@ namespace MoleMole::Photo
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_GETBONECOUNT_OFFSET))(this);
 		}
 
-		::HHDPDELCDNI GetBoneIndex(::UnityEngine::Transform* OHJOMJCNNMC)
+		::MLNMJOGIGBM GetBoneIndex(::UnityEngine::Transform* FFGLCNJBEHC)
 		{
-			return ((::HHDPDELCDNI(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_GETBONEINDEX_OFFSET))(this, OHJOMJCNNMC);
+			return ((::MLNMJOGIGBM(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_GETBONEINDEX_OFFSET))(this, FFGLCNJBEHC);
 		}
 
-		::HHDPDELCDNI GetBoneIndex_1(::System::String* OENEHOCPPLK)
+		::MLNMJOGIGBM GetBoneIndex_1(::System::String* FMGNPHKMFNL)
 		{
-			return ((::HHDPDELCDNI(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_GETBONEINDEX_1_OFFSET))(this, OENEHOCPPLK);
+			return ((::MLNMJOGIGBM(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_GETBONEINDEX_1_OFFSET))(this, FMGNPHKMFNL);
 		}
 
-		::UnityEngine::Transform* GetBoneTransform(::System::String* OENEHOCPPLK)
+		::UnityEngine::Transform* GetBoneTransform(::System::String* FMGNPHKMFNL)
 		{
-			return ((::UnityEngine::Transform*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_GETBONETRANSFORM_OFFSET))(this, OENEHOCPPLK);
+			return ((::UnityEngine::Transform*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_GETBONETRANSFORM_OFFSET))(this, FMGNPHKMFNL);
 		}
 
-		::ELAJGKCJCLB GetSkeleton()
+		::JNAHFINHFNB GetSkeleton()
 		{
-			return ((::ELAJGKCJCLB(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_GETSKELETON_OFFSET))(this);
+			return ((::JNAHFINHFNB(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_GETSKELETON_OFFSET))(this);
 		}
 
 		::System::Void Start()
@@ -85,29 +85,29 @@ namespace MoleMole::Photo
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Void JMDEKPONKMF(::UnityEngine::Animator* ICAAMDMMDDJ)
+		::System::Void ODFIPKEMDAI(::Foundation::NameValueArray_1<::BBEALLHJMGF>& DLHGLHNOCPD, ::Foundation::NativeMemory*& MHJNJEMEPHH, ::UnityEngine::Animator* OMAKEFHEICM, ::System::String*& CCKNAGIGDLI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Animator*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_JMDEKPONKMF_OFFSET))(this, ICAAMDMMDDJ);
+			return ((::System::Void(*)(::PVOID, ::Foundation::NameValueArray_1<::BBEALLHJMGF>&, ::Foundation::NativeMemory*&, ::UnityEngine::Animator*, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_ODFIPKEMDAI_OFFSET))(this, DLHGLHNOCPD, MHJNJEMEPHH, OMAKEFHEICM, CCKNAGIGDLI);
 		}
 
-		::System::Boolean JDAPDDEOCEA()
+		::System::Boolean JGJAKAFHLCD()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_JDAPDDEOCEA_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_JGJAKAFHLCD_OFFSET))(this);
 		}
 
-		::System::Void EJJJNNCCGAE()
+		::System::Void OLMMCMENFHO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_EJJJNNCCGAE_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_OLMMCMENFHO_OFFSET))(this);
 		}
 
-		::System::Void IFFJJEDLGJB(::Foundation::NameValueArray_1<::JIPGFLPPIAI>& ILIPMAMEFLF, ::Foundation::NativeMemory*& HOMNNKAIOHF, ::UnityEngine::Animator* ICAAMDMMDDJ, ::System::String*& DAJPJKMHMFN)
+		::System::Void ILENMDENOMI(::UnityEngine::Animator* OMAKEFHEICM)
 		{
-			return ((::System::Void(*)(::PVOID, ::Foundation::NameValueArray_1<::JIPGFLPPIAI>&, ::Foundation::NativeMemory*&, ::UnityEngine::Animator*, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_IFFJJEDLGJB_OFFSET))(this, ILIPMAMEFLF, HOMNNKAIOHF, ICAAMDMMDDJ, DAJPJKMHMFN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Animator*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_ILENMDENOMI_OFFSET))(this, OMAKEFHEICM);
 		}
 
-		static ::System::Void FENCOLLJAMO(::Il2CppArray<::UnityEngine::Transform*>*& MDHOLNAGJFF, ::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>*& GMKHNJOMJHG, ::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>*& OIKEPOLANDL, ::UnityEngine::Animator* ICAAMDMMDDJ, ::UnityEngine::Transform* IAPKABMDJNF)
+		static ::System::Void ANPIOMLDFGB(::Il2CppArray<::UnityEngine::Transform*>*& PBOFLNJMOFN, ::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>*& HGEOKBAFNBP, ::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>*& ICHLIGDGEKF, ::UnityEngine::Animator* OMAKEFHEICM, ::UnityEngine::Transform* FLMBHOFPEPN)
 		{
-			return ((::System::Void(*)(::Il2CppArray<::UnityEngine::Transform*>*&, ::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>*&, ::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>*&, ::UnityEngine::Animator*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_FENCOLLJAMO_OFFSET))(MDHOLNAGJFF, GMKHNJOMJHG, OIKEPOLANDL, ICAAMDMMDDJ, IAPKABMDJNF);
+			return ((::System::Void(*)(::Il2CppArray<::UnityEngine::Transform*>*&, ::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>*&, ::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Int32>*&, ::UnityEngine::Animator*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_SKELETON_ANPIOMLDFGB_OFFSET))(PBOFLNJMOFN, HGEOKBAFNBP, ICHLIGDGEKF, OMAKEFHEICM, FLMBHOFPEPN);
 		}
 	};
 }

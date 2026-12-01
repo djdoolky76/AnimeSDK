@@ -4,18 +4,18 @@
 
 namespace UnityEngine { class Camera; }
 
-#define MOLEMOLE_MONOGRAPHICRAYCASTER_GET_EVENTCAMERA_OFFSET UNITYSDK_OFFSET(0x1043B1A0)
-#define MOLEMOLE_MONOGRAPHICRAYCASTER_MMMBBLIEGKP_OFFSET UNITYSDK_OFFSET(0x1043B370)
-#define MOLEMOLE_MONOGRAPHICRAYCASTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1043B310)
+#define MOLEMOLE_MONOGRAPHICRAYCASTER_GET_EVENTCAMERA_OFFSET UNITYSDK_OFFSET(0x1188A540)
+#define MOLEMOLE_MONOGRAPHICRAYCASTER_IOCPPLLGEAE_OFFSET UNITYSDK_OFFSET(0x1188A710)
+#define MOLEMOLE_MONOGRAPHICRAYCASTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1188A6B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoGraphicRaycaster_TypeDefinitionIndex = 72696;
+	inline static constexpr unsigned int MonoGraphicRaycaster_TypeDefinitionIndex = 64111;
 
 	class MonoGraphicRaycaster : public ::UnityEngine::UI::GraphicRaycaster
 	{
 	public:
-		::UnityEngine::Camera* NHMBBMINMHH; // 0x40
+		::UnityEngine::Camera* PKHPNGHCNCM; // 0x40
 
 		::System::Void _ctor()
 		{
@@ -27,9 +27,9 @@ namespace MoleMole
 			return ((::UnityEngine::Camera*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGRAPHICRAYCASTER_GET_EVENTCAMERA_OFFSET))(this);
 		}
 
-		::UnityEngine::Camera* MMMBBLIEGKP()
+		::UnityEngine::Camera* IOCPPLLGEAE()
 		{
-			return ((::UnityEngine::Camera*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGRAPHICRAYCASTER_MMMBBLIEGKP_OFFSET))(this);
+			return ((::UnityEngine::Camera*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGRAPHICRAYCASTER_IOCPPLLGEAE_OFFSET))(this);
 		}
 	};
 }

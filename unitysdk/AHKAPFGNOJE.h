@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FGNGKMHBAJH.h"
+#include "unitysdk/IMODJLADAJC.h"
+
+class GBIAJLIKMGP;
+class LDMAKPNDGLM;
+class MHOMJFPEBDM;
+class OOLAMPDHLNC;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define AHKAPFGNOJE_AAGFGJJBNBK_OFFSET UNITYSDK_OFFSET(0x15B01310)
+#define AHKAPFGNOJE_DIMOEJDANED_OFFSET UNITYSDK_OFFSET(0x15B01380)
+#define AHKAPFGNOJE_EPIJOIIAHJN_OFFSET UNITYSDK_OFFSET(0x15B01670)
+#define AHKAPFGNOJE_FHAOEIAKJCC_OFFSET UNITYSDK_OFFSET(0x15B015D0)
+#define AHKAPFGNOJE_MKIHDGHEIJH_OFFSET UNITYSDK_OFFSET(0x15B014C0)
+#define AHKAPFGNOJE__CTOR_OFFSET UNITYSDK_OFFSET(0x15B01200)
+
+inline static constexpr unsigned int AHKAPFGNOJE_TypeDefinitionIndex = 47571;
+
+class AHKAPFGNOJE : public ::FGNGKMHBAJH
+{
+public:
+	::System::Collections::Generic::List_1<::LDMAKPNDGLM*>* HDHPHCGGOFF; // 0x50
+	::System::Int32 BANNDHOFDJG; // 0x58
+	::System::Single FFNKNLPEMCD; // 0x5C
+	::System::Single PPAMLPCHJMO; // 0x60
+
+	::System::Void _ctor(::GBIAJLIKMGP* HBJOMBHDEDL, ::MHOMJFPEBDM* LDOKBKPFPFG, ::OOLAMPDHLNC* KBHDKLKEMOO)
+	{
+		return ((::System::Void(*)(::PVOID, ::GBIAJLIKMGP*, ::MHOMJFPEBDM*, ::OOLAMPDHLNC*))((::PBYTE)hIl2Cpp + AHKAPFGNOJE__CTOR_OFFSET))(this, HBJOMBHDEDL, LDOKBKPFPFG, KBHDKLKEMOO);
+	}
+
+	::System::Void AAGFGJJBNBK(::System::Single JIFKLPMPILA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AHKAPFGNOJE_AAGFGJJBNBK_OFFSET))(this, JIFKLPMPILA);
+	}
+
+	::System::Void MKIHDGHEIJH(::System::Boolean BDMAIBEBJCE, ::OOLAMPDHLNC* KBHDKLKEMOO, ::IMODJLADAJC EONDAOFJNKI)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean, ::OOLAMPDHLNC*, ::IMODJLADAJC))((::PBYTE)hIl2Cpp + AHKAPFGNOJE_MKIHDGHEIJH_OFFSET))(this, BDMAIBEBJCE, KBHDKLKEMOO, EONDAOFJNKI);
+	}
+
+	::System::Void FHAOEIAKJCC(::System::Boolean JHCNJMPAMGC, ::OOLAMPDHLNC* HKHKMBJKEBI, ::IMODJLADAJC JCDFFNBNOJL)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean, ::OOLAMPDHLNC*, ::IMODJLADAJC))((::PBYTE)hIl2Cpp + AHKAPFGNOJE_FHAOEIAKJCC_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
+	}
+
+	::System::Void EPIJOIIAHJN(::System::Single JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + AHKAPFGNOJE_EPIJOIIAHJN_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void DIMOEJDANED()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AHKAPFGNOJE_DIMOEJDANED_OFFSET))(this);
+	}
+};

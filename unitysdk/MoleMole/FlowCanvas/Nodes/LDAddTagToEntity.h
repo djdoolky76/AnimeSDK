@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/EntityHandle.h"
 #include "unitysdk/MoleMole/GameplayTag.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDADDTAGTOENTITY_INVOKE_OFFSET UNITYSDK_OFFSET(0x1190ACA0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDADDTAGTOENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1190AE50)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDADDTAGTOENTITY_INVOKE_OFFSET UNITYSDK_OFFSET(0x16E49520)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDADDTAGTOENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x16E496D0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDAddTagToEntity_TypeDefinitionIndex = 71694;
+	inline static constexpr unsigned int LDAddTagToEntity_TypeDefinitionIndex = 91226;
 
 	class LDAddTagToEntity
 	{

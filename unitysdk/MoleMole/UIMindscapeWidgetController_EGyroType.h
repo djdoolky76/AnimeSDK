@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMindscapeWidgetController_EGyroType_TypeDefinitionIndex = 40365;
+	inline static constexpr unsigned int UIMindscapeWidgetController_EGyroType_TypeDefinitionIndex = 73387;
 
 	enum class UIMindscapeWidgetController_EGyroType : ::System::Int32
 	{

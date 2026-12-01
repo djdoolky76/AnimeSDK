@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class ALDOKCCIFNB;
+class CHGCELJKKPK;
 
-#define MOLEMOLE_UIABYSSS2EVENTINFOWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0C0400)
-#define MOLEMOLE_UIABYSSS2EVENTINFOWIDGETCONTROLLER___C__DISPLAYCLASS13_0__ONBEGINBATTLE_B__1_OFFSET UNITYSDK_OFFSET(0x1A0C0410)
+#define MOLEMOLE_UIABYSSS2EVENTINFOWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C50E9D0)
+#define MOLEMOLE_UIABYSSS2EVENTINFOWIDGETCONTROLLER___C__DISPLAYCLASS13_0__ONBEGINBATTLE_B__1_OFFSET UNITYSDK_OFFSET(0x1C50E9E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2EventInfoWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 68906;
+	inline static constexpr unsigned int UIAbyssS2EventInfoWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 94113;
 
 	class UIAbyssS2EventInfoWidgetController___c__DisplayClass13_0 : public ::System::Object
 	{
 	public:
-		::ALDOKCCIFNB* data; // 0x10
+		::CHGCELJKKPK* data; // 0x10
 
 		::System::Void _ctor()
 		{

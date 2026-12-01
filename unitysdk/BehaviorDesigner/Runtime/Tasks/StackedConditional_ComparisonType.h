@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime::Tasks
 {
-	inline static constexpr unsigned int StackedConditional_ComparisonType_TypeDefinitionIndex = 33501;
+	inline static constexpr unsigned int StackedConditional_ComparisonType_TypeDefinitionIndex = 34409;
 
 	enum class StackedConditional_ComparisonType : ::System::Int32
 	{

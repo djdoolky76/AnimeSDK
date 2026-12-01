@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Cysharp/Threading/Tasks/SwitchToThreadPoolAwaitable_Awaiter.h"
 
-#define CYSHARP_THREADING_TASKS_SWITCHTOTHREADPOOLAWAITABLE_GETAWAITER_OFFSET UNITYSDK_OFFSET(0x3B9490)
+#define CYSHARP_THREADING_TASKS_SWITCHTOTHREADPOOLAWAITABLE_GETAWAITER_OFFSET UNITYSDK_OFFSET(0x3D0060)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int SwitchToThreadPoolAwaitable_TypeDefinitionIndex = 31341;
+	inline static constexpr unsigned int SwitchToThreadPoolAwaitable_TypeDefinitionIndex = 32250;
 
 	struct alignas(4) SwitchToThreadPoolAwaitable
 	{

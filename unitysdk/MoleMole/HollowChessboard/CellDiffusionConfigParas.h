@@ -6,7 +6,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int CellDiffusionConfigParas_TypeDefinitionIndex = 74396;
+	inline static constexpr unsigned int CellDiffusionConfigParas_TypeDefinitionIndex = 50969;
 
 	struct alignas(8) CellDiffusionConfigParas
 	{

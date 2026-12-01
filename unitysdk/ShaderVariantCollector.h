@@ -5,40 +5,40 @@
 
 namespace System { class String; }
 
-#define SHADERVARIANTCOLLECTOR_ENDSHADERCOMPILECOLLECT_OFFSET UNITYSDK_OFFSET(0x20072310)
-#define SHADERVARIANTCOLLECTOR_GETP4VERSION_OFFSET UNITYSDK_OFFSET(0x20072280)
-#define SHADERVARIANTCOLLECTOR_ONGETINSTANCE_OFFSET UNITYSDK_OFFSET(0x20072300)
-#define SHADERVARIANTCOLLECTOR_ONSHADERCOMPILE_OFFSET UNITYSDK_OFFSET(0x20072320)
-#define SHADERVARIANTCOLLECTOR_SETP4VERSION_OFFSET UNITYSDK_OFFSET(0x200720C0)
-#define SHADERVARIANTCOLLECTOR_STARTSHADERCOMPILECOLLECT_OFFSET UNITYSDK_OFFSET(0x200722F0)
-#define SHADERVARIANTCOLLECTOR_STARTSHADERVARIANTCOLLECTOR_OFFSET UNITYSDK_OFFSET(0x200722E0)
-#define SHADERVARIANTCOLLECTOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x20072340)
-#define SHADERVARIANTCOLLECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x20072330)
+#define SHADERVARIANTCOLLECTOR_ENDSHADERCOMPILECOLLECT_OFFSET UNITYSDK_OFFSET(0x217EF6E0)
+#define SHADERVARIANTCOLLECTOR_GETP4VERSION_OFFSET UNITYSDK_OFFSET(0x217EF650)
+#define SHADERVARIANTCOLLECTOR_ONGETINSTANCE_OFFSET UNITYSDK_OFFSET(0x217EF6D0)
+#define SHADERVARIANTCOLLECTOR_ONSHADERCOMPILE_OFFSET UNITYSDK_OFFSET(0x217EF6F0)
+#define SHADERVARIANTCOLLECTOR_SETP4VERSION_OFFSET UNITYSDK_OFFSET(0x217EF490)
+#define SHADERVARIANTCOLLECTOR_STARTSHADERCOMPILECOLLECT_OFFSET UNITYSDK_OFFSET(0x217EF6C0)
+#define SHADERVARIANTCOLLECTOR_STARTSHADERVARIANTCOLLECTOR_OFFSET UNITYSDK_OFFSET(0x217EF6B0)
+#define SHADERVARIANTCOLLECTOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x217EF710)
+#define SHADERVARIANTCOLLECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x217EF700)
 
-inline static constexpr unsigned int ShaderVariantCollector_TypeDefinitionIndex = 37158;
+inline static constexpr unsigned int ShaderVariantCollector_TypeDefinitionIndex = 38076;
 
 class ShaderVariantCollector : public ::System::Object
 {
 public:
-	static ::System::String** StaticGet__sceneName()
-	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(ShaderVariantCollector_TypeDefinitionIndex)->GetStaticField(0x2BCD0);
-	}
 	static ::System::String** StaticGet__p4Version()
 	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(ShaderVariantCollector_TypeDefinitionIndex)->GetStaticField(0x2BCD8);
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(ShaderVariantCollector_TypeDefinitionIndex)->GetStaticField(0x2D0B0);
 	}
-	static ::System::Boolean* StaticGet__collectorStart()
+	static ::System::String** StaticGet__sceneName()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ShaderVariantCollector_TypeDefinitionIndex)->GetStaticField(0x93D0);
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(ShaderVariantCollector_TypeDefinitionIndex)->GetStaticField(0x2D0B8);
 	}
 	static ::System::Boolean* StaticGet_s_EnableShaderCollector()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ShaderVariantCollector_TypeDefinitionIndex)->GetStaticField(0x93D1);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ShaderVariantCollector_TypeDefinitionIndex)->GetStaticField(0x9A50);
+	}
+	static ::System::Boolean* StaticGet__collectorStart()
+	{
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ShaderVariantCollector_TypeDefinitionIndex)->GetStaticField(0x9A51);
 	}
 	static ::System::Int32* StaticGet__levelID()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ShaderVariantCollector_TypeDefinitionIndex)->GetStaticField(0x93D4);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ShaderVariantCollector_TypeDefinitionIndex)->GetStaticField(0x9A54);
 	}
 	// static const ::System::String* PLATFORM; // 0x0
 	// static const ::System::String* VERSION; // 0x0

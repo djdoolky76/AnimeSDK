@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ITickFunctionCollector_TypeDefinitionIndex = 8884;
+	inline static constexpr unsigned int ITickFunctionCollector_TypeDefinitionIndex = 8811;
 
 	class ITickFunctionCollector
 	{

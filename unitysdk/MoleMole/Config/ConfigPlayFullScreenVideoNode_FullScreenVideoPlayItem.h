@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPlayFullScreenVideoNode_FullScreenVideoPlayItem_TypeDefinitionIndex = 90764;
+	inline static constexpr unsigned int ConfigPlayFullScreenVideoNode_FullScreenVideoPlayItem_TypeDefinitionIndex = 68571;
 
 	struct alignas(8) ConfigPlayFullScreenVideoNode_FullScreenVideoPlayItem
 	{

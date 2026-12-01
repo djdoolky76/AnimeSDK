@@ -11,6 +11,7 @@
 #include "unitysdk/NPCCrowd/Ability/FNPCAbilityStandingSteeringFragment.h"
 #include "unitysdk/NPCCrowd/Ability/FNPCAbilitySteeringFragment.h"
 #include "unitysdk/NPCCrowd/Ability/FNPCCPUAnimatorFragment.h"
+#include "unitysdk/NPCCrowd/Ability/FNPCCrowdChatDitherData.h"
 #include "unitysdk/NPCCrowd/Ability/FNPCDitherStateFragment.h"
 #include "unitysdk/NPCCrowd/Ability/FNPCNavmeshFragment.h"
 #include "unitysdk/NPCCrowd/Ability/FTransformFragment.h"
@@ -24,13 +25,13 @@
 
 namespace NPCCrowd::Ability { class NPCAbilityParameters; }
 
-#define NPCCROWD_ABILITY_AFTERNAVMESHCOMBINEPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x633F40)
-#define NPCCROWD_ABILITY_AFTERNAVMESHCOMBINEPROCESSOR_EXECUTEJOB_SETMOVEMENTPARAMETERS_OFFSET UNITYSDK_OFFSET(0x633F50)
-#define NPCCROWD_ABILITY_AFTERNAVMESHCOMBINEPROCESSOR_EXECUTEJOB_SETORIENTATIONPARAMETERS_OFFSET UNITYSDK_OFFSET(0x633F60)
+#define NPCCROWD_ABILITY_AFTERNAVMESHCOMBINEPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6D4A80)
+#define NPCCROWD_ABILITY_AFTERNAVMESHCOMBINEPROCESSOR_EXECUTEJOB_SETMOVEMENTPARAMETERS_OFFSET UNITYSDK_OFFSET(0x6D4A90)
+#define NPCCROWD_ABILITY_AFTERNAVMESHCOMBINEPROCESSOR_EXECUTEJOB_SETORIENTATIONPARAMETERS_OFFSET UNITYSDK_OFFSET(0x6D4AA0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int AfterNavMeshCombineProcessor_ExecuteJob_TypeDefinitionIndex = 86871;
+	inline static constexpr unsigned int AfterNavMeshCombineProcessor_ExecuteJob_TypeDefinitionIndex = 45226;
 
 	struct alignas(8) AfterNavMeshCombineProcessor_ExecuteJob
 	{
@@ -75,6 +76,7 @@ namespace NPCCrowd::Ability
 		::Unity::Collections::NativeArray_1<::System::Boolean> runtime_pathFollowPhysicsEnable; // 0x1A8
 		::System::Byte _padding16[0x8];
 		::NPCCrowd::Ability::CrowdSplineSnapshot splineSnapshot; // 0x1B8
+		::NPCCrowd::Ability::FNPCCrowdChatDitherData chatDitherData; // 0x210
 
 		::System::Void Execute(::System::Int32 idx)
 		{

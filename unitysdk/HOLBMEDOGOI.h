@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GPPFIDGEEIJ.h"
+
+class FEFNEDMDEKD;
+
+#define HOLBMEDOGOI_FAHPOPGEIJF_OFFSET UNITYSDK_OFFSET(0x15CB1180)
+#define HOLBMEDOGOI_FCLPPMDJIIC_OFFSET UNITYSDK_OFFSET(0x15CB0EC0)
+#define HOLBMEDOGOI_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x15CB1060)
+#define HOLBMEDOGOI_LBBIIDAFMLM_OFFSET UNITYSDK_OFFSET(0x15CB0E10)
+#define HOLBMEDOGOI_MACFOPOFLBF_OFFSET UNITYSDK_OFFSET(0x15CB0FD0)
+#define HOLBMEDOGOI_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x15CB0DD0)
+#define HOLBMEDOGOI_PKBFKEOLKMJ_OFFSET UNITYSDK_OFFSET(0x15CB10F0)
+#define HOLBMEDOGOI_POLALEFBFPL_OFFSET UNITYSDK_OFFSET(0x15CB0F00)
+#define HOLBMEDOGOI__CTOR_OFFSET UNITYSDK_OFFSET(0x15CB0FC0)
+
+inline static constexpr unsigned int HOLBMEDOGOI_TypeDefinitionIndex = 90871;
+
+class HOLBMEDOGOI : public ::GPPFIDGEEIJ
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBMEDOGOI__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBMEDOGOI_PJOICDKBJKE_OFFSET))(this);
+	}
+
+	::System::Void LBBIIDAFMLM(::FEFNEDMDEKD* LBAFKCEPDEL)
+	{
+		return ((::System::Void(*)(::PVOID, ::FEFNEDMDEKD*))((::PBYTE)hIl2Cpp + HOLBMEDOGOI_LBBIIDAFMLM_OFFSET))(this, LBAFKCEPDEL);
+	}
+
+	::System::Void FCLPPMDJIIC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBMEDOGOI_FCLPPMDJIIC_OFFSET))(this);
+	}
+
+	::System::Void POLALEFBFPL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBMEDOGOI_POLALEFBFPL_OFFSET))(this);
+	}
+
+	::System::Void MACFOPOFLBF()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBMEDOGOI_MACFOPOFLBF_OFFSET))(this);
+	}
+
+	::System::Void HLFIANNEPJE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBMEDOGOI_HLFIANNEPJE_OFFSET))(this);
+	}
+
+	::System::Void PKBFKEOLKMJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBMEDOGOI_PKBFKEOLKMJ_OFFSET))(this);
+	}
+
+	::System::Void FAHPOPGEIJF(::FEFNEDMDEKD* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::FEFNEDMDEKD*))((::PBYTE)hIl2Cpp + HOLBMEDOGOI_FAHPOPGEIJF_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

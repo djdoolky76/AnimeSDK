@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Jobs
 {
-	inline static constexpr unsigned int IChunkJobParallelForExtensions_TypeDefinitionIndex = 9005;
+	inline static constexpr unsigned int IChunkJobParallelForExtensions_TypeDefinitionIndex = 8846;
 
 	class IChunkJobParallelForExtensions : public ::System::Object
 	{

@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ILLUMINATIONCONTROLLER_INVOKE_OFFSET UNITYSDK_OFFSET(0x119150E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ILLUMINATIONCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x119158B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ILLUMINATIONCONTROLLER_INVOKE_OFFSET UNITYSDK_OFFSET(0x16E53E30)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ILLUMINATIONCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x16E54600)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_IlluminationController_TypeDefinitionIndex = 62572;
+	inline static constexpr unsigned int LD_IlluminationController_TypeDefinitionIndex = 44365;
 
 	class LD_IlluminationController
 	{

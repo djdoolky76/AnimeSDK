@@ -6,7 +6,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemRenderer_UIParticleRendererFullJobData_TypeDefinitionIndex = 7771;
+	inline static constexpr unsigned int ParticleSystemRenderer_UIParticleRendererFullJobData_TypeDefinitionIndex = 7778;
 
 	struct alignas(4) ParticleSystemRenderer_UIParticleRendererFullJobData
 	{

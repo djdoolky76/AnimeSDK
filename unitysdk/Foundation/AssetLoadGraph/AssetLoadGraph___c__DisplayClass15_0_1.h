@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraph___c__DisplayClass15_0_1_TypeDefinitionIndex = 8575;
+	inline static constexpr unsigned int AssetLoadGraph___c__DisplayClass15_0_1_TypeDefinitionIndex = 8256;
 
 	template <typename T>
 	class AssetLoadGraph___c__DisplayClass15_0_1 : public ::System::Object

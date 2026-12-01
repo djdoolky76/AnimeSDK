@@ -5,7 +5,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int RBTree_1_TypeDefinitionIndex = 37325;
+	inline static constexpr unsigned int RBTree_1_TypeDefinitionIndex = 38243;
 
 	template <typename T>
 	class RBTree_1 : public ::System::Object

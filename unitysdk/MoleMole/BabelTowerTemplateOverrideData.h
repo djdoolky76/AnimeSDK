@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/PMDKGCCDGMN.h"
+#include "unitysdk/BFLKIIHEDAF.h"
 #include "unitysdk/System/ValueType.h"
 
 namespace MoleMole::Project::Config { class BabelFloorInfoTemplateExt; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_BABELTOWERTEMPLATEOVERRIDEDATA_HASFALSEMVPCONDITION_OFFSET UNITYSDK_OFFSET(0x6AD5C0)
-#define MOLEMOLE_BABELTOWERTEMPLATEOVERRIDEDATA_HASMVPCONDITION_OFFSET UNITYSDK_OFFSET(0x6AD5B0)
-#define MOLEMOLE_BABELTOWERTEMPLATEOVERRIDEDATA_PARSEFROMFLOORTEMPLATE_OFFSET UNITYSDK_OFFSET(0x11A368A0)
+#define MOLEMOLE_BABELTOWERTEMPLATEOVERRIDEDATA_HASFALSEMVPCONDITION_OFFSET UNITYSDK_OFFSET(0x729B20)
+#define MOLEMOLE_BABELTOWERTEMPLATEOVERRIDEDATA_HASMVPCONDITION_OFFSET UNITYSDK_OFFSET(0x729B10)
+#define MOLEMOLE_BABELTOWERTEMPLATEOVERRIDEDATA_PARSEFROMFLOORTEMPLATE_OFFSET UNITYSDK_OFFSET(0x123350A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BabelTowerTemplateOverrideData_TypeDefinitionIndex = 67634;
+	inline static constexpr unsigned int BabelTowerTemplateOverrideData_TypeDefinitionIndex = 41552;
 
 	struct alignas(8) BabelTowerTemplateOverrideData
 	{
@@ -27,7 +27,7 @@ namespace MoleMole
 		::System::Int32 DamageFinalScorePercentage; // 0x34
 		::System::Int32 HpFinalScorePercentage; // 0x38
 		::System::Byte _padding1[0x4];
-		::System::Collections::Generic::List_1<::PMDKGCCDGMN>* TimeFinalScoreRatio; // 0x40
+		::System::Collections::Generic::List_1<::BFLKIIHEDAF>* TimeFinalScoreRatio; // 0x40
 		::System::String* TimeDialogText; // 0x48
 		::System::Int32 NoDamageFinalScore; // 0x50
 		::System::Int32 TreasureScore; // 0x54

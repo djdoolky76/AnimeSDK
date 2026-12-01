@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputRemoting_Flags_TypeDefinitionIndex = 31713;
+	inline static constexpr unsigned int InputRemoting_Flags_TypeDefinitionIndex = 32621;
 
 	enum class InputRemoting_Flags : ::System::Int32
 	{

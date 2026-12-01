@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int IPlayerLoopItem_TypeDefinitionIndex = 31283;
+	inline static constexpr unsigned int IPlayerLoopItem_TypeDefinitionIndex = 32192;
 
 	class IPlayerLoopItem
 	{

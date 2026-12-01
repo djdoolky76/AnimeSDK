@@ -3,7 +3,7 @@
 
 namespace FlatBuffers
 {
-	inline static constexpr unsigned int UnmanagedMemoryManager_1_TypeDefinitionIndex = 6745;
+	inline static constexpr unsigned int UnmanagedMemoryManager_1_TypeDefinitionIndex = 6748;
 
 	template <typename T>
 	class UnmanagedMemoryManager_1

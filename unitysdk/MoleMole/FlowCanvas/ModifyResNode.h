@@ -3,19 +3,19 @@
 
 namespace MoleMole::FlowCanvas { class ModifyItem; }
 
-#define MOLEMOLE_FLOWCANVAS_MODIFYRESNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x139D2DC0)
-#define MOLEMOLE_FLOWCANVAS_MODIFYRESNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x139D2E10)
+#define MOLEMOLE_FLOWCANVAS_MODIFYRESNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x17242CF0)
+#define MOLEMOLE_FLOWCANVAS_MODIFYRESNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x17242D40)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ModifyResNode_TypeDefinitionIndex = 92541;
+	inline static constexpr unsigned int ModifyResNode_TypeDefinitionIndex = 54875;
 
 	class ModifyResNode
 	{
 	public:
 		static ::System::Boolean* StaticGet_globalShowTips()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ModifyResNode_TypeDefinitionIndex)->GetStaticField(0x144B0);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ModifyResNode_TypeDefinitionIndex)->GetStaticField(0x16530);
 		}
 
 		::System::Void _ctor()

@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class AOJKLCGGPAK;
-class CJIEIHEDMME;
+class EHKAKHCIPKA;
+class OKDKNEJEKLP;
 
-#define MOLEMOLE_UIACTIVITYBANNERREWARDCOMPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19F78B50)
+#define MOLEMOLE_UIACTIVITYBANNERREWARDCOMPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2FC310)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBannerRewardCompContext_TypeDefinitionIndex = 78820;
+	inline static constexpr unsigned int UIActivityBannerRewardCompContext_TypeDefinitionIndex = 44125;
 
 	class UIActivityBannerRewardCompContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::AOJKLCGGPAK* rewardTask; // 0x28
-		::CJIEIHEDMME* activityData; // 0x30
+		::EHKAKHCIPKA* activityData; // 0x28
+		::OKDKNEJEKLP* rewardTask; // 0x30
 
 		::System::Void _ctor()
 		{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int WeaponRaycast_LimitState_TypeDefinitionIndex = 75266;
+inline static constexpr unsigned int WeaponRaycast_LimitState_TypeDefinitionIndex = 81964;
 
 enum class WeaponRaycast_LimitState : ::System::Int32
 {

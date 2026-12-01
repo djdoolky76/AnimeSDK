@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JGGGPPLICEA.h"
+#include "unitysdk/LFEOAMNHOLJ.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class UIBossChallengeTabBtnsWidgetController; }
 
-#define MOLEMOLE_UIBOSSCHALLENGETABBTNSWIDGETCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19193430)
-#define MOLEMOLE_UIBOSSCHALLENGETABBTNSWIDGETCONTROLLER___C__DISPLAYCLASS12_0__REFRESHSELECTED_B__0_OFFSET UNITYSDK_OFFSET(0x19193440)
+#define MOLEMOLE_UIBOSSCHALLENGETABBTNSWIDGETCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C3A9EA0)
+#define MOLEMOLE_UIBOSSCHALLENGETABBTNSWIDGETCONTROLLER___C__DISPLAYCLASS12_0__REFRESHSELECTED_B__0_OFFSET UNITYSDK_OFFSET(0x1C3A9EB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBossChallengeTabBtnsWidgetController___c__DisplayClass12_0_TypeDefinitionIndex = 38431;
+	inline static constexpr unsigned int UIBossChallengeTabBtnsWidgetController___c__DisplayClass12_0_TypeDefinitionIndex = 76514;
 
 	class UIBossChallengeTabBtnsWidgetController___c__DisplayClass12_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIBossChallengeTabBtnsWidgetController* __4__this; // 0x10
-		::JGGGPPLICEA current; // 0x18
+		::LFEOAMNHOLJ current; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYOEMOTION_BLENDSHAPEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x8B9CE0)
+#define MIHOYOEMOTION_BLENDSHAPEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x9360E0)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int BlendShapeData_TypeDefinitionIndex = 37982;
+	inline static constexpr unsigned int BlendShapeData_TypeDefinitionIndex = 38997;
 
 	struct alignas(8) BlendShapeData
 	{

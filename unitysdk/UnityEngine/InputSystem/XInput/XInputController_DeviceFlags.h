@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::XInput
 {
-	inline static constexpr unsigned int XInputController_DeviceFlags_TypeDefinitionIndex = 31813;
+	inline static constexpr unsigned int XInputController_DeviceFlags_TypeDefinitionIndex = 32721;
 
 	enum class XInputController_DeviceFlags : ::System::Int32
 	{

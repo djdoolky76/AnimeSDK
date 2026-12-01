@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int IInputDeviceCommandInfo_TypeDefinitionIndex = 31916;
+	inline static constexpr unsigned int IInputDeviceCommandInfo_TypeDefinitionIndex = 32824;
 
 	class IInputDeviceCommandInfo
 	{

@@ -6,10 +6,10 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define CINEMACHINETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x1FFFBEC0)
-#define CINEMACHINETRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFFC1E0)
+#define CINEMACHINETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x21778950)
+#define CINEMACHINETRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x21778C70)
 
-inline static constexpr unsigned int CinemachineTrack_TypeDefinitionIndex = 34185;
+inline static constexpr unsigned int CinemachineTrack_TypeDefinitionIndex = 35093;
 
 class CinemachineTrack : public ::UnityEngine::Timeline::TrackAsset
 {

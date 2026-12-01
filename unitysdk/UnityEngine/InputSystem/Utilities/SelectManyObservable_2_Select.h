@@ -7,7 +7,7 @@ namespace UnityEngine::InputSystem::Utilities { template <typename T1, typename 
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int SelectManyObservable_2_Select_TypeDefinitionIndex = 32139;
+	inline static constexpr unsigned int SelectManyObservable_2_Select_TypeDefinitionIndex = 33047;
 
 	template <typename T1, typename T2>
 	class SelectManyObservable_2_Select : public ::System::Object

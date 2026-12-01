@@ -7,11 +7,11 @@
 
 namespace UnityEngine { class Camera; }
 
-#define EFFECTSCREENANCHOR_AWAKE_OFFSET UNITYSDK_OFFSET(0x1355D0B0)
-#define EFFECTSCREENANCHOR_UPDATE_OFFSET UNITYSDK_OFFSET(0x1355D0F0)
-#define EFFECTSCREENANCHOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1355D850)
+#define EFFECTSCREENANCHOR_AWAKE_OFFSET UNITYSDK_OFFSET(0x16132BC0)
+#define EFFECTSCREENANCHOR_UPDATE_OFFSET UNITYSDK_OFFSET(0x16132C00)
+#define EFFECTSCREENANCHOR__CTOR_OFFSET UNITYSDK_OFFSET(0x16133360)
 
-inline static constexpr unsigned int EffectScreenAnchor_TypeDefinitionIndex = 66213;
+inline static constexpr unsigned int EffectScreenAnchor_TypeDefinitionIndex = 87303;
 
 class EffectScreenAnchor : public ::UnityEngine::MonoBehaviour
 {

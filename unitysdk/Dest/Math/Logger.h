@@ -4,23 +4,23 @@
 
 namespace Dest::Math { class ILogger; }
 
-#define DEST_MATH_LOGGER_LOGERROR_OFFSET UNITYSDK_OFFSET(0x1FC00C20)
-#define DEST_MATH_LOGGER_LOGINFO_OFFSET UNITYSDK_OFFSET(0x1FC02430)
-#define DEST_MATH_LOGGER_LOGWARNING_OFFSET UNITYSDK_OFFSET(0x1FC00D50)
-#define DEST_MATH_LOGGER_SETLOGGER_OFFSET UNITYSDK_OFFSET(0x1FC02550)
-#define DEST_MATH_LOGGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC023F0)
-#define DEST_MATH_LOGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC025D0)
+#define DEST_MATH_LOGGER_LOGERROR_OFFSET UNITYSDK_OFFSET(0x21344070)
+#define DEST_MATH_LOGGER_LOGINFO_OFFSET UNITYSDK_OFFSET(0x21345880)
+#define DEST_MATH_LOGGER_LOGWARNING_OFFSET UNITYSDK_OFFSET(0x213441A0)
+#define DEST_MATH_LOGGER_SETLOGGER_OFFSET UNITYSDK_OFFSET(0x213459A0)
+#define DEST_MATH_LOGGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x21345840)
+#define DEST_MATH_LOGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x21345A20)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Logger_TypeDefinitionIndex = 34968;
+	inline static constexpr unsigned int Logger_TypeDefinitionIndex = 35876;
 
 	class Logger : public ::System::Object
 	{
 	public:
 		static ::Dest::Math::ILogger** StaticGet__instance()
 		{
-			return (::Dest::Math::ILogger**)Il2CppClass::FromTypeDefinitionIndex(Logger_TypeDefinitionIndex)->GetStaticField(0x2A720);
+			return (::Dest::Math::ILogger**)Il2CppClass::FromTypeDefinitionIndex(Logger_TypeDefinitionIndex)->GetStaticField(0x2BB10);
 		}
 
 		static ::System::Void _cctor()

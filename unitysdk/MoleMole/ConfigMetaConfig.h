@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGMETACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x142CD840)
+#define MOLEMOLE_CONFIGMETACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C164570)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigMetaConfig_TypeDefinitionIndex = 47089;
+	inline static constexpr unsigned int ConfigMetaConfig_TypeDefinitionIndex = 56522;
 
 	class ConfigMetaConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

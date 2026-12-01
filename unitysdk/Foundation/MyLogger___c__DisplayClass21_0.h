@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18A89B90)
-#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS21_0__DODRAWARROW_B__0_OFFSET UNITYSDK_OFFSET(0x18A89BA0)
+#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15083B20)
+#define FOUNDATION_MYLOGGER___C__DISPLAYCLASS21_0__DODRAWARROW_B__0_OFFSET UNITYSDK_OFFSET(0x15083B30)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MyLogger___c__DisplayClass21_0_TypeDefinitionIndex = 8159;
+	inline static constexpr unsigned int MyLogger___c__DisplayClass21_0_TypeDefinitionIndex = 8667;
 
 	class MyLogger___c__DisplayClass21_0 : public ::System::Object
 	{

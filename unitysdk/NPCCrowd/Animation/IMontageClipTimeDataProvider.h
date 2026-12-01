@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int IMontageClipTimeDataProvider_TypeDefinitionIndex = 47174;
+	inline static constexpr unsigned int IMontageClipTimeDataProvider_TypeDefinitionIndex = 67442;
 
 	class IMontageClipTimeDataProvider
 	{

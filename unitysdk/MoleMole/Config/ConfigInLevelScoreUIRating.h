@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigInLevelScoreUIRatingIconPrefab; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGINLEVELSCOREUIRATING__CTOR_OFFSET UNITYSDK_OFFSET(0x1929F830)
+#define MOLEMOLE_CONFIG_CONFIGINLEVELSCOREUIRATING__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC9F900)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigInLevelScoreUIRating_TypeDefinitionIndex = 63063;
+	inline static constexpr unsigned int ConfigInLevelScoreUIRating_TypeDefinitionIndex = 42787;
 
 	class ConfigInLevelScoreUIRating : public ::Foundation::MihoyoSerializedScriptableObject
 	{

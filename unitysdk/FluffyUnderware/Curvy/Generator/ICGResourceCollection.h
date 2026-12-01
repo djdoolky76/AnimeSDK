@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int ICGResourceCollection_TypeDefinitionIndex = 37569;
+	inline static constexpr unsigned int ICGResourceCollection_TypeDefinitionIndex = 38426;
 
 	class ICGResourceCollection
 	{

@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int AxisState_IInputAxisProvider_TypeDefinitionIndex = 34271;
+	inline static constexpr unsigned int AxisState_IInputAxisProvider_TypeDefinitionIndex = 35179;
 
 	class AxisState_IInputAxisProvider
 	{

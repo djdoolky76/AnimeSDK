@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIRoleEquipReplaceWidgetController; }
 
-#define MOLEMOLE_UIVIDEOSHOPPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x167F41D0)
+#define MOLEMOLE_UIVIDEOSHOPPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A234630)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVideoshopPageContext_TypeDefinitionIndex = 49873;
+	inline static constexpr unsigned int UIVideoshopPageContext_TypeDefinitionIndex = 96042;
 
 	class UIVideoshopPageContext : public ::MoleMole::UIControllerContextBase
 	{

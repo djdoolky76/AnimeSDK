@@ -8,13 +8,13 @@ namespace NodeCanvas::Framework { class Node; }
 namespace System { class String; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_ROOTSWITCHER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF1F220)
-#define NODECANVAS_BEHAVIOURTREES_ROOTSWITCHER_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x1EF1F1C0)
-#define NODECANVAS_BEHAVIOURTREES_ROOTSWITCHER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF1F290)
+#define NODECANVAS_BEHAVIOURTREES_ROOTSWITCHER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x205F92E0)
+#define NODECANVAS_BEHAVIOURTREES_ROOTSWITCHER_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x205F9280)
+#define NODECANVAS_BEHAVIOURTREES_ROOTSWITCHER__CTOR_OFFSET UNITYSDK_OFFSET(0x205F9350)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int RootSwitcher_TypeDefinitionIndex = 29445;
+	inline static constexpr unsigned int RootSwitcher_TypeDefinitionIndex = 31542;
 
 	class RootSwitcher : public ::NodeCanvas::BehaviourTrees::BTNode
 	{

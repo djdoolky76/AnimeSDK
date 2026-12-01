@@ -5,21 +5,21 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOSPIN_FHDAIJENGCB_OFFSET UNITYSDK_OFFSET(0x10440640)
-#define MOLEMOLE_MONOSPIN_OFOIHOINMJG_OFFSET UNITYSDK_OFFSET(0x10440450)
-#define MOLEMOLE_MONOSPIN_UPDATE_OFFSET UNITYSDK_OFFSET(0x10440400)
-#define MOLEMOLE_MONOSPIN__CTOR_OFFSET UNITYSDK_OFFSET(0x104405F0)
+#define MOLEMOLE_MONOSPIN_BCKDCNJMFGG_OFFSET UNITYSDK_OFFSET(0x118908C0)
+#define MOLEMOLE_MONOSPIN_NBLCLMHBOBM_OFFSET UNITYSDK_OFFSET(0x118906D0)
+#define MOLEMOLE_MONOSPIN_UPDATE_OFFSET UNITYSDK_OFFSET(0x11890680)
+#define MOLEMOLE_MONOSPIN__CTOR_OFFSET UNITYSDK_OFFSET(0x11890870)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoSpin_TypeDefinitionIndex = 79216;
+	inline static constexpr unsigned int MonoSpin_TypeDefinitionIndex = 90275;
 
 	class MonoSpin : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		::UnityEngine::Transform* target; // 0x18
 		::UnityEngine::Vector3 mousePos; // 0x20
-		::System::Boolean COOOBMPPCNP; // 0x2C
+		::System::Boolean JNGEKCHADOG; // 0x2C
 
 		::System::Void _ctor()
 		{
@@ -31,14 +31,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPIN_UPDATE_OFFSET))(this);
 		}
 
-		::System::Void OFOIHOINMJG()
+		::System::Boolean BCKDCNJMFGG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPIN_OFOIHOINMJG_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPIN_BCKDCNJMFGG_OFFSET))(this);
 		}
 
-		::System::Boolean FHDAIJENGCB()
+		::System::Void NBLCLMHBOBM()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPIN_FHDAIJENGCB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPIN_NBLCLMHBOBM_OFFSET))(this);
 		}
 	};
 }

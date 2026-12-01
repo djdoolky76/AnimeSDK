@@ -4,7 +4,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int LogTag_TypeDefinitionIndex = 29777;
+	inline static constexpr unsigned int LogTag_TypeDefinitionIndex = 31215;
 
 	class LogTag : public ::System::Object
 	{

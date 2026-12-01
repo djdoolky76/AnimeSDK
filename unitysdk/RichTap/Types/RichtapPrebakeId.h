@@ -3,7 +3,7 @@
 
 namespace RichTap::Types
 {
-	inline static constexpr unsigned int RichtapPrebakeId_TypeDefinitionIndex = 36746;
+	inline static constexpr unsigned int RichtapPrebakeId_TypeDefinitionIndex = 37664;
 
 	enum class RichtapPrebakeId : ::System::Int32
 	{

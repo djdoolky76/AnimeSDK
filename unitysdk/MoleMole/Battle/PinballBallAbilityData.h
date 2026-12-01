@@ -1,15 +1,15 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ABLEDNAECEL.h"
+#include "unitysdk/IFKAPBILLAI.h"
 #include "unitysdk/MoleMole/Battle/PinballAbilityReference.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_BATTLE_PINBALLBALLABILITYDATA_JCJPBOBLOAD_OFFSET UNITYSDK_OFFSET(0x63CE80)
-#define MOLEMOLE_BATTLE_PINBALLBALLABILITYDATA_NIDHCEOMFNC_OFFSET UNITYSDK_OFFSET(0x63CE10)
+#define MOLEMOLE_BATTLE_PINBALLBALLABILITYDATA_CBHNNBAPAFF_OFFSET UNITYSDK_OFFSET(0x764A10)
+#define MOLEMOLE_BATTLE_PINBALLBALLABILITYDATA_FANGNBNLJNL_OFFSET UNITYSDK_OFFSET(0x764A80)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int PinballBallAbilityData_TypeDefinitionIndex = 54422;
+	inline static constexpr unsigned int PinballBallAbilityData_TypeDefinitionIndex = 75348;
 
 	struct alignas(4) PinballBallAbilityData
 	{
@@ -18,14 +18,14 @@ namespace MoleMole::Battle
 		::MoleMole::Battle::PinballAbilityReference DashTelemetryAbility; // 0x30
 		::MoleMole::Battle::PinballAbilityReference SkillTelemetryAbility; // 0x40
 
-		::MoleMole::Battle::PinballAbilityReference NIDHCEOMFNC(::ABLEDNAECEL HPEMFJDOAKL)
+		::MoleMole::Battle::PinballAbilityReference CBHNNBAPAFF(::IFKAPBILLAI KOHODCIHOCM)
 		{
-			return ((::MoleMole::Battle::PinballAbilityReference(*)(::PVOID, ::ABLEDNAECEL))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_PINBALLBALLABILITYDATA_NIDHCEOMFNC_OFFSET))(this, HPEMFJDOAKL);
+			return ((::MoleMole::Battle::PinballAbilityReference(*)(::PVOID, ::IFKAPBILLAI))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_PINBALLBALLABILITYDATA_CBHNNBAPAFF_OFFSET))(this, KOHODCIHOCM);
 		}
 
-		::MoleMole::Battle::PinballAbilityReference JCJPBOBLOAD(::ABLEDNAECEL HPEMFJDOAKL)
+		::MoleMole::Battle::PinballAbilityReference FANGNBNLJNL(::IFKAPBILLAI KOHODCIHOCM)
 		{
-			return ((::MoleMole::Battle::PinballAbilityReference(*)(::PVOID, ::ABLEDNAECEL))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_PINBALLBALLABILITYDATA_JCJPBOBLOAD_OFFSET))(this, HPEMFJDOAKL);
+			return ((::MoleMole::Battle::PinballAbilityReference(*)(::PVOID, ::IFKAPBILLAI))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_PINBALLBALLABILITYDATA_FANGNBNLJNL_OFFSET))(this, KOHODCIHOCM);
 		}
 	};
 }

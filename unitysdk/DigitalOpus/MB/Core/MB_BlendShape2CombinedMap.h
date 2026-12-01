@@ -4,12 +4,12 @@
 
 namespace DigitalOpus::MB::Core { class SerializableSourceBlendShape2Combined; }
 
-#define DIGITALOPUS_MB_CORE_MB_BLENDSHAPE2COMBINEDMAP_GETMAP_OFFSET UNITYSDK_OFFSET(0x1FB9C660)
-#define DIGITALOPUS_MB_CORE_MB_BLENDSHAPE2COMBINEDMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB9C6B0)
+#define DIGITALOPUS_MB_CORE_MB_BLENDSHAPE2COMBINEDMAP_GETMAP_OFFSET UNITYSDK_OFFSET(0x212F2B50)
+#define DIGITALOPUS_MB_CORE_MB_BLENDSHAPE2COMBINEDMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x212F2BA0)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB_BlendShape2CombinedMap_TypeDefinitionIndex = 96277;
+	inline static constexpr unsigned int MB_BlendShape2CombinedMap_TypeDefinitionIndex = 100323;
 
 	class MB_BlendShape2CombinedMap : public ::UnityEngine::MonoBehaviour
 	{

@@ -5,11 +5,11 @@
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 #include "unitysdk/Unity/Collections/NativeList_1.h"
 
-#define NPCCROWD_ABILITY_NPCABILITYAPPLYMOVEPLATFORMPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x593A20)
+#define NPCCROWD_ABILITY_NPCABILITYAPPLYMOVEPLATFORMPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x5EBC10)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityApplyMovePlatformProcessor_ExecuteJob_TypeDefinitionIndex = 57418;
+	inline static constexpr unsigned int NPCAbilityApplyMovePlatformProcessor_ExecuteJob_TypeDefinitionIndex = 63842;
 
 	struct alignas(8) NPCAbilityApplyMovePlatformProcessor_ExecuteJob
 	{

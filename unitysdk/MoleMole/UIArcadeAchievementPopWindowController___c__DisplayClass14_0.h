@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IBEILOBJCMH;
+class BOOOJLHKIHM;
 
-#define MOLEMOLE_UIARCADEACHIEVEMENTPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19169BA0)
-#define MOLEMOLE_UIARCADEACHIEVEMENTPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__SETTITLE_B__0_OFFSET UNITYSDK_OFFSET(0x19169BB0)
+#define MOLEMOLE_UIARCADEACHIEVEMENTPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C373960)
+#define MOLEMOLE_UIARCADEACHIEVEMENTPOPWINDOWCONTROLLER___C__DISPLAYCLASS14_0__SETTITLE_B__0_OFFSET UNITYSDK_OFFSET(0x1C373970)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadeAchievementPopWindowController___c__DisplayClass14_0_TypeDefinitionIndex = 81028;
+	inline static constexpr unsigned int UIArcadeAchievementPopWindowController___c__DisplayClass14_0_TypeDefinitionIndex = 89865;
 
 	class UIArcadeAchievementPopWindowController___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::IBEILOBJCMH* titleData; // 0x10
+		::BOOOJLHKIHM* titleData; // 0x10
 
 		::System::Void _ctor()
 		{

@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Rigidbody2D; }
 
-#define UNITYENGINE_JOINT2D_GET_CONNECTEDBODY_OFFSET UNITYSDK_OFFSET(0x1F7CB790)
-#define UNITYENGINE_JOINT2D__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C7ED0)
+#define UNITYENGINE_JOINT2D_GET_CONNECTEDBODY_OFFSET UNITYSDK_OFFSET(0x20ECE850)
+#define UNITYENGINE_JOINT2D__CTOR_OFFSET UNITYSDK_OFFSET(0x20ECAF90)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int Joint2D_TypeDefinitionIndex = 17951;
+	inline static constexpr unsigned int Joint2D_TypeDefinitionIndex = 18388;
 
 	class Joint2D : public ::UnityEngine::Behaviour
 	{

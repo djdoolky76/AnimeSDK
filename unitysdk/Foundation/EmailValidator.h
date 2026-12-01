@@ -5,13 +5,13 @@
 namespace System { class String; }
 namespace System::Text::RegularExpressions { class Match; }
 
-#define FOUNDATION_EMAILVALIDATOR_DOMAINMAPPER_OFFSET UNITYSDK_OFFSET(0x1DB0EF00)
-#define FOUNDATION_EMAILVALIDATOR_ISVALIDEMAIL_OFFSET UNITYSDK_OFFSET(0x1DB0EDE0)
-#define FOUNDATION_EMAILVALIDATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB0F140)
+#define FOUNDATION_EMAILVALIDATOR_DOMAINMAPPER_OFFSET UNITYSDK_OFFSET(0x1F0B5AB0)
+#define FOUNDATION_EMAILVALIDATOR_ISVALIDEMAIL_OFFSET UNITYSDK_OFFSET(0x1F0B5990)
+#define FOUNDATION_EMAILVALIDATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0B5CF0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int EmailValidator_TypeDefinitionIndex = 8438;
+	inline static constexpr unsigned int EmailValidator_TypeDefinitionIndex = 8641;
 
 	class EmailValidator : public ::System::Object
 	{

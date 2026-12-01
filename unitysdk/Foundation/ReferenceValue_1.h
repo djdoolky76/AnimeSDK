@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ReferenceValue_1_TypeDefinitionIndex = 8722;
+	inline static constexpr unsigned int ReferenceValue_1_TypeDefinitionIndex = 8749;
 
 	template <typename T>
 	class ReferenceValue_1 : public ::System::Object

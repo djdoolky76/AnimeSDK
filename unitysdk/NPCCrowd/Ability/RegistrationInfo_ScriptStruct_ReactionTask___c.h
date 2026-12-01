@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_REACTIONTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x115B6050)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_REACTIONTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x115B6090)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_REACTIONTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x115B60A0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_REACTIONTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x115B6100)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_REACTIONTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xF098520)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_REACTIONTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0xF098560)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_REACTIONTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xF098570)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_REACTIONTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xF0985D0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_ReactionTask___c_TypeDefinitionIndex = 66174;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_ReactionTask___c_TypeDefinitionIndex = 79824;
 
 	class RegistrationInfo_ScriptStruct_ReactionTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_ReactionTask___c_TypeDefinitionIndex)->GetStaticField(0x35D30);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_ReactionTask___c_TypeDefinitionIndex)->GetStaticField(0x38220);
 		}
 
 		static ::System::Void _cctor()

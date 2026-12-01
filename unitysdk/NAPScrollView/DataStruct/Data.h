@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int Data_TypeDefinitionIndex = 41048;
+	inline static constexpr unsigned int Data_TypeDefinitionIndex = 49596;
 
 	struct alignas(8) Data
 	{

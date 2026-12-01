@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController___c__DisplayClass113_1_TypeDefinitionIndex = 40812;
+	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController___c__DisplayClass113_1_TypeDefinitionIndex = 69873;
 
 	template <typename T>
 	struct alignas(8) UIRoleEquipReplaceWidgetController___c__DisplayClass113_1

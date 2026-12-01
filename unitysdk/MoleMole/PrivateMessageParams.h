@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_PRIVATEMESSAGEPARAMS_AWAKE_OFFSET UNITYSDK_OFFSET(0x1810F420)
-#define MOLEMOLE_PRIVATEMESSAGEPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1810F600)
+#define MOLEMOLE_PRIVATEMESSAGEPARAMS_AWAKE_OFFSET UNITYSDK_OFFSET(0x1AD638D0)
+#define MOLEMOLE_PRIVATEMESSAGEPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD63AB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PrivateMessageParams_TypeDefinitionIndex = 59399;
+	inline static constexpr unsigned int PrivateMessageParams_TypeDefinitionIndex = 47942;
 
 	class PrivateMessageParams : public ::UnityEngine::MonoBehaviour
 	{

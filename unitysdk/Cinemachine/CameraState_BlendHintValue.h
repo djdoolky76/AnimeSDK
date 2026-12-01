@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CameraState_BlendHintValue_TypeDefinitionIndex = 34274;
+	inline static constexpr unsigned int CameraState_BlendHintValue_TypeDefinitionIndex = 35182;
 
 	enum class CameraState_BlendHintValue : ::System::Int32
 	{

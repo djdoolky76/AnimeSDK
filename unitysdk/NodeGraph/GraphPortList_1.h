@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphPortList_1_TypeDefinitionIndex = 52085;
+	inline static constexpr unsigned int GraphPortList_1_TypeDefinitionIndex = 50823;
 
 	template <typename T>
 	class GraphPortList_1 : public ::System::Object

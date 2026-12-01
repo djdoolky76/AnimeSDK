@@ -3,12 +3,12 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UILocalizationText_EDeferMarkDirtyReq_TypeDefinitionIndex = 69438;
+	inline static constexpr unsigned int UILocalizationText_EDeferMarkDirtyReq_TypeDefinitionIndex = 68353;
 
 	enum class UILocalizationText_EDeferMarkDirtyReq : ::System::Int32
 	{
-		Layout = 1,
-		None = 0,
 		Vertices = 2,
+		None = 0,
+		Layout = 1,
 	};
 }

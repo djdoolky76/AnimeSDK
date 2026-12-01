@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class Object; }
 
-#define FOUNDATION_EFFECTPOOL___C__DISPLAYCLASS34_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF06D90)
-#define FOUNDATION_EFFECTPOOL___C__DISPLAYCLASS34_0__WARMUPINSTANCE_B__0_OFFSET UNITYSDK_OFFSET(0x1EF06DA0)
+#define FOUNDATION_EFFECTPOOL___C__DISPLAYCLASS34_0__CTOR_OFFSET UNITYSDK_OFFSET(0x205ABDF0)
+#define FOUNDATION_EFFECTPOOL___C__DISPLAYCLASS34_0__WARMUPINSTANCE_B__0_OFFSET UNITYSDK_OFFSET(0x205ABE00)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int EffectPool___c__DisplayClass34_0_TypeDefinitionIndex = 8619;
+	inline static constexpr unsigned int EffectPool___c__DisplayClass34_0_TypeDefinitionIndex = 8477;
 
 	class EffectPool___c__DisplayClass34_0 : public ::System::Object
 	{

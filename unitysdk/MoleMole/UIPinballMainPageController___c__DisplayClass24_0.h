@@ -5,12 +5,12 @@
 namespace MoleMole { class UIPinballMainPageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIPINBALLMAINPAGECONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15D28330)
-#define MOLEMOLE_UIPINBALLMAINPAGECONTROLLER___C__DISPLAYCLASS24_0__PLAYFADEOUTANDDO_G__ONFADEOUTFINISH_0_OFFSET UNITYSDK_OFFSET(0x15D28340)
+#define MOLEMOLE_UIPINBALLMAINPAGECONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B795C30)
+#define MOLEMOLE_UIPINBALLMAINPAGECONTROLLER___C__DISPLAYCLASS24_0__PLAYFADEOUTANDDO_G__ONFADEOUTFINISH_0_OFFSET UNITYSDK_OFFSET(0x1B795C40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballMainPageController___c__DisplayClass24_0_TypeDefinitionIndex = 59542;
+	inline static constexpr unsigned int UIPinballMainPageController___c__DisplayClass24_0_TypeDefinitionIndex = 60161;
 
 	class UIPinballMainPageController___c__DisplayClass24_0 : public ::System::Object
 	{

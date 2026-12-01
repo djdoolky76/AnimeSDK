@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BJBMLMHDOME;
+class EJEHPOBNFMP;
 
-#define MOLEMOLE_UIMONSTERFANTASYREWARDROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1904E050)
+#define MOLEMOLE_UIMONSTERFANTASYREWARDROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19EA7E00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMonsterFantasyRewardRowWidgetController_Data_TypeDefinitionIndex = 48209;
+	inline static constexpr unsigned int UIMonsterFantasyRewardRowWidgetController_Data_TypeDefinitionIndex = 73326;
 
 	class UIMonsterFantasyRewardRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::BJBMLMHDOME* Template; // 0x10
+		::EJEHPOBNFMP* Template; // 0x10
 
 		::System::Void _ctor()
 		{

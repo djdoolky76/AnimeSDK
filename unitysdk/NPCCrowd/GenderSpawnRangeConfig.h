@@ -3,16 +3,16 @@
 #include "unitysdk/ENPCAvatarGender.h"
 #include "unitysdk/NPCCrowd/SpawnRangeConfig.h"
 
-#define NPCCROWD_GENDERSPAWNRANGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x15FA1070)
+#define NPCCROWD_GENDERSPAWNRANGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x136903C0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int GenderSpawnRangeConfig_TypeDefinitionIndex = 74834;
+	inline static constexpr unsigned int GenderSpawnRangeConfig_TypeDefinitionIndex = 60694;
 
 	class GenderSpawnRangeConfig : public ::NPCCrowd::SpawnRangeConfig
 	{
 	public:
-		::ENPCAvatarGender gender; // 0x20
+		::ENPCAvatarGender gender; // 0x28
 
 		::System::Void _ctor()
 		{

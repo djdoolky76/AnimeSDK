@@ -4,11 +4,11 @@
 #include "unitysdk/System/ReadOnlySpan_1_F48FB86071006F3E.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_UNREAL_FNAMEVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x9AD050)
+#define FOUNDATION_UNREAL_FNAMEVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0xA32460)
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FNameValue_TypeDefinitionIndex = 8931;
+	inline static constexpr unsigned int FNameValue_TypeDefinitionIndex = 9122;
 
 	struct alignas(8) FNameValue
 	{

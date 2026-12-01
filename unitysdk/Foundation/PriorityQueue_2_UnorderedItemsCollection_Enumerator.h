@@ -7,7 +7,7 @@ namespace Foundation { template <typename T1, typename T2> class PriorityQueue_2
 
 namespace Foundation
 {
-	inline static constexpr unsigned int PriorityQueue_2_UnorderedItemsCollection_Enumerator_TypeDefinitionIndex = 8568;
+	inline static constexpr unsigned int PriorityQueue_2_UnorderedItemsCollection_Enumerator_TypeDefinitionIndex = 8199;
 
 	template <typename T1, typename T2>
 	struct alignas(8) PriorityQueue_2_UnorderedItemsCollection_Enumerator

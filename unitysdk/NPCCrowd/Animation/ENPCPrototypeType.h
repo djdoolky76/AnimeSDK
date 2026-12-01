@@ -3,12 +3,12 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int ENPCPrototypeType_TypeDefinitionIndex = 73655;
+	inline static constexpr unsigned int ENPCPrototypeType_TypeDefinitionIndex = 87899;
 
 	enum class ENPCPrototypeType : ::System::Int32
 	{
-		Female = 2,
 		Male = 1,
+		Female = 2,
 		Child = 3,
 		Undefined = 0,
 	};

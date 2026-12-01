@@ -6,13 +6,13 @@ namespace Spine { class BonePose; }
 namespace Spine { class Skeleton; }
 namespace Spine { class TransformConstraintPose; }
 
-#define SPINE_TRANSFORMCONSTRAINTDATA_TOSCALEY_APPLY_OFFSET UNITYSDK_OFFSET(0x1FA1A0B0)
-#define SPINE_TRANSFORMCONSTRAINTDATA_TOSCALEY_MIX_OFFSET UNITYSDK_OFFSET(0x1FA1A090)
-#define SPINE_TRANSFORMCONSTRAINTDATA_TOSCALEY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA1A260)
+#define SPINE_TRANSFORMCONSTRAINTDATA_TOSCALEY_APPLY_OFFSET UNITYSDK_OFFSET(0x211A47B0)
+#define SPINE_TRANSFORMCONSTRAINTDATA_TOSCALEY_MIX_OFFSET UNITYSDK_OFFSET(0x211A4790)
+#define SPINE_TRANSFORMCONSTRAINTDATA_TOSCALEY__CTOR_OFFSET UNITYSDK_OFFSET(0x211A4960)
 
 namespace Spine
 {
-	inline static constexpr unsigned int TransformConstraintData_ToScaleY_TypeDefinitionIndex = 33086;
+	inline static constexpr unsigned int TransformConstraintData_ToScaleY_TypeDefinitionIndex = 33994;
 
 	class TransformConstraintData_ToScaleY : public ::Spine::TransformConstraintData_ToProperty
 	{

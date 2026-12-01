@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ENTITYGRADIENTLIGHTPARAM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CEBC010)
-#define ENTITYGRADIENTLIGHTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1CEBC000)
+#define ENTITYGRADIENTLIGHTPARAM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4DB480)
+#define ENTITYGRADIENTLIGHTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4DB470)
 
-inline static constexpr unsigned int EntityGradientLightParam_TypeDefinitionIndex = 26667;
+inline static constexpr unsigned int EntityGradientLightParam_TypeDefinitionIndex = 27554;
 
 class EntityGradientLightParam : public ::System::Object
 {
 public:
 	static ::EntityGradientLightParam** StaticGet_Default()
 	{
-		return (::EntityGradientLightParam**)Il2CppClass::FromTypeDefinitionIndex(EntityGradientLightParam_TypeDefinitionIndex)->GetStaticField(0x22D60);
+		return (::EntityGradientLightParam**)Il2CppClass::FromTypeDefinitionIndex(EntityGradientLightParam_TypeDefinitionIndex)->GetStaticField(0x24060);
 	}
 	::System::Single gradientSize; // 0x10
 	::System::Single offset; // 0x14

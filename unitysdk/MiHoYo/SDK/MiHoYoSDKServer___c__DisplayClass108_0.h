@@ -6,20 +6,20 @@ namespace MiHoYo::SDK { class MiHoYoSDKServer; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS108_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EACC980)
-#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS108_0__GETREQUEST_B__0_OFFSET UNITYSDK_OFFSET(0x1EACC990)
-#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS108_0__GETREQUEST_B__1_OFFSET UNITYSDK_OFFSET(0x1EACCB10)
+#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS108_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE52DD0)
+#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS108_0__GETREQUEST_B__0_OFFSET UNITYSDK_OFFSET(0x1FE52DE0)
+#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS108_0__GETREQUEST_B__1_OFFSET UNITYSDK_OFFSET(0x1FE52F60)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKServer___c__DisplayClass108_0_TypeDefinitionIndex = 35357;
+	inline static constexpr unsigned int MiHoYoSDKServer___c__DisplayClass108_0_TypeDefinitionIndex = 36265;
 
 	class MiHoYoSDKServer___c__DisplayClass108_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Object*>* callback; // 0x10
+		::System::String* requestUrl; // 0x10
 		::MiHoYo::SDK::MiHoYoSDKServer* __4__this; // 0x18
-		::System::String* requestUrl; // 0x20
+		::System::Action_1<::System::Object*>* callback; // 0x20
 
 		::System::Void _ctor()
 		{

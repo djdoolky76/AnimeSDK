@@ -6,9 +6,9 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define COMBINEGROUNDQUADMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6E83A0)
+#define COMBINEGROUNDQUADMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD0610)
 
-inline static constexpr unsigned int CombineGroundQuadMesh_TypeDefinitionIndex = 26180;
+inline static constexpr unsigned int CombineGroundQuadMesh_TypeDefinitionIndex = 27565;
 
 class CombineGroundQuadMesh : public ::UnityEngine::MonoBehaviour
 {

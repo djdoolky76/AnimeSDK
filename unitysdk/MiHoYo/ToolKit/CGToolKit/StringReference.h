@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_TOOLKIT_CGTOOLKIT_STRINGREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x164F9A20)
+#define MIHOYO_TOOLKIT_CGTOOLKIT_STRINGREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x15ED8010)
 
 namespace MiHoYo::ToolKit::CGToolKit
 {
-	inline static constexpr unsigned int StringReference_TypeDefinitionIndex = 47520;
+	inline static constexpr unsigned int StringReference_TypeDefinitionIndex = 60969;
 
 	class StringReference : public ::System::Object
 	{

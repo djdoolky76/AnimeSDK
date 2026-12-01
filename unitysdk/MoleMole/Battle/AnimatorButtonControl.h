@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class NLNIIPDCABP;
+class DKDEPLEBEDP;
 namespace MoleMole::Battle { class AnimatorParamControl; }
 namespace System { class String; }
 
-#define MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_ADDBOOLEAN_OFFSET UNITYSDK_OFFSET(0x131B98A0)
-#define MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_ADDINTEGER_OFFSET UNITYSDK_OFFSET(0x131B9830)
-#define MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_ADDTRIGGER_OFFSET UNITYSDK_OFFSET(0x131B97C0)
-#define MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_PROCESSANIMATORPARAMCONTROL_OFFSET UNITYSDK_OFFSET(0x131B9910)
-#define MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL__CTOR_OFFSET UNITYSDK_OFFSET(0x131B9770)
+#define MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_ADDBOOLEAN_OFFSET UNITYSDK_OFFSET(0x144F6290)
+#define MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_ADDINTEGER_OFFSET UNITYSDK_OFFSET(0x144F6220)
+#define MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_ADDTRIGGER_OFFSET UNITYSDK_OFFSET(0x144F61B0)
+#define MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_PROCESSANIMATORPARAMCONTROL_OFFSET UNITYSDK_OFFSET(0x144F6300)
+#define MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL__CTOR_OFFSET UNITYSDK_OFFSET(0x144F6160)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int AnimatorButtonControl_TypeDefinitionIndex = 39030;
+	inline static constexpr unsigned int AnimatorButtonControl_TypeDefinitionIndex = 53976;
 
 	class AnimatorButtonControl : public ::System::Object
 	{
@@ -42,9 +42,9 @@ namespace MoleMole::Battle
 			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_ADDBOOLEAN_OFFSET))(this, name, boolValue);
 		}
 
-		::System::Void ProcessAnimatorParamControl(::NLNIIPDCABP* animatorComponent, ::System::Boolean anti)
+		::System::Void ProcessAnimatorParamControl(::DKDEPLEBEDP* animatorComponent, ::System::Boolean anti)
 		{
-			return ((::System::Void(*)(::PVOID, ::NLNIIPDCABP*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_PROCESSANIMATORPARAMCONTROL_OFFSET))(this, animatorComponent, anti);
+			return ((::System::Void(*)(::PVOID, ::DKDEPLEBEDP*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_ANIMATORBUTTONCONTROL_PROCESSANIMATORPARAMCONTROL_OFFSET))(this, animatorComponent, anti);
 		}
 	};
 }

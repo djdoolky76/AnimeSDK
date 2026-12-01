@@ -8,7 +8,7 @@ namespace Foundation::AssetLoadGraph { template <typename T> class SingleAssetLo
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int SingleAssetLoadNodeRuntime_1_TypeDefinitionIndex = 8233;
+	inline static constexpr unsigned int SingleAssetLoadNodeRuntime_1_TypeDefinitionIndex = 8533;
 
 	template <typename T>
 	class SingleAssetLoadNodeRuntime_1

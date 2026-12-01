@@ -4,7 +4,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int PreProcessPassGetFromNativeOutParams_TypeDefinitionIndex = 5722;
+	inline static constexpr unsigned int PreProcessPassGetFromNativeOutParams_TypeDefinitionIndex = 5725;
 
 	struct alignas(4) PreProcessPassGetFromNativeOutParams
 	{

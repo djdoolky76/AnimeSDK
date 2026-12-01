@@ -7,7 +7,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int Decal_DecalSurfaceData_TypeDefinitionIndex = 26419;
+	inline static constexpr unsigned int Decal_DecalSurfaceData_TypeDefinitionIndex = 27408;
 
 	struct alignas(4) Decal_DecalSurfaceData
 	{

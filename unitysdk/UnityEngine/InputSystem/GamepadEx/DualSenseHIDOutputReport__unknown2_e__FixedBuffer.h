@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::GamepadEx
 {
-	inline static constexpr unsigned int DualSenseHIDOutputReport__unknown2_e__FixedBuffer_TypeDefinitionIndex = 37737;
+	inline static constexpr unsigned int DualSenseHIDOutputReport__unknown2_e__FixedBuffer_TypeDefinitionIndex = 38655;
 
 	struct alignas(4) DualSenseHIDOutputReport__unknown2_e__FixedBuffer
 	{

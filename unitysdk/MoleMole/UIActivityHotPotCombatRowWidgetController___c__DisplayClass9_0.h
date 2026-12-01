@@ -2,25 +2,25 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FFEOMOMFAKP;
+class DEEBKGGBPBD;
 namespace MoleMole { class UIActivityHotPotCombatRowWidgetController; }
 namespace MoleMole { class UIActivityHotPotCombatRowWidgetController_Context; }
 
-#define MOLEMOLE_UIACTIVITYHOTPOTCOMBATROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__BINDBUTTON_B__0_OFFSET UNITYSDK_OFFSET(0x1899DBF0)
-#define MOLEMOLE_UIACTIVITYHOTPOTCOMBATROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__BINDBUTTON_B__1_OFFSET UNITYSDK_OFFSET(0x1899DD90)
-#define MOLEMOLE_UIACTIVITYHOTPOTCOMBATROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__BINDBUTTON_B__2_OFFSET UNITYSDK_OFFSET(0x1899DDD0)
-#define MOLEMOLE_UIACTIVITYHOTPOTCOMBATROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1899DBE0)
+#define MOLEMOLE_UIACTIVITYHOTPOTCOMBATROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__BINDBUTTON_B__0_OFFSET UNITYSDK_OFFSET(0x147A4700)
+#define MOLEMOLE_UIACTIVITYHOTPOTCOMBATROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__BINDBUTTON_B__1_OFFSET UNITYSDK_OFFSET(0x147A48A0)
+#define MOLEMOLE_UIACTIVITYHOTPOTCOMBATROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__BINDBUTTON_B__2_OFFSET UNITYSDK_OFFSET(0x147A48E0)
+#define MOLEMOLE_UIACTIVITYHOTPOTCOMBATROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x147A46F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotPotCombatRowWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 58134;
+	inline static constexpr unsigned int UIActivityHotPotCombatRowWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 88687;
 
 	class UIActivityHotPotCombatRowWidgetController___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIActivityHotPotCombatRowWidgetController* __4__this; // 0x10
-		::FFEOMOMFAKP* template_; // 0x18
-		::MoleMole::UIActivityHotPotCombatRowWidgetController_Context* context; // 0x20
+		::MoleMole::UIActivityHotPotCombatRowWidgetController_Context* context; // 0x18
+		::DEEBKGGBPBD* template_; // 0x20
 
 		::System::Void _ctor()
 		{

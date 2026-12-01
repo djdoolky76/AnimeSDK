@@ -6,7 +6,7 @@ namespace UnityEngine { class GameObject; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DiceInfo_TypeDefinitionIndex = 60382;
+	inline static constexpr unsigned int DiceInfo_TypeDefinitionIndex = 75297;
 
 	struct alignas(8) DiceInfo
 	{

@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace MoleMole { class UIDepositoryPageController; }
 
-#define MOLEMOLE_UIDEPOSITORYPAGECONTROLLER___C__DISPLAYCLASS65_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16EBF7C0)
-#define MOLEMOLE_UIDEPOSITORYPAGECONTROLLER___C__DISPLAYCLASS65_0__ONSHOWEQUIPWEAPON_B__0_OFFSET UNITYSDK_OFFSET(0x16EBF7D0)
+#define MOLEMOLE_UIDEPOSITORYPAGECONTROLLER___C__DISPLAYCLASS65_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19468EC0)
+#define MOLEMOLE_UIDEPOSITORYPAGECONTROLLER___C__DISPLAYCLASS65_0__ONSHOWEQUIPWEAPON_B__0_OFFSET UNITYSDK_OFFSET(0x19468ED0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDepositoryPageController___c__DisplayClass65_0_TypeDefinitionIndex = 63594;
+	inline static constexpr unsigned int UIDepositoryPageController___c__DisplayClass65_0_TypeDefinitionIndex = 93921;
 
 	class UIDepositoryPageController___c__DisplayClass65_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIDepositoryPageController* __4__this; // 0x10
-		::HGAJKHIMKJP* itemData; // 0x18
+		::LLCDNGJDBDO* itemData; // 0x10
+		::MoleMole::UIDepositoryPageController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

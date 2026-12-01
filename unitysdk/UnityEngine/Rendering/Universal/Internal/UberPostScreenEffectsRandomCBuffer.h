@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int UberPostScreenEffectsRandomCBuffer_TypeDefinitionIndex = 26486;
+	inline static constexpr unsigned int UberPostScreenEffectsRandomCBuffer_TypeDefinitionIndex = 27950;
 
 	struct alignas(4) UberPostScreenEffectsRandomCBuffer
 	{

@@ -4,9 +4,9 @@
 
 namespace System::Threading { class OSSpecificSynchronizationContext; }
 
-#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E0FADD0)
-#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E0FAE10)
-#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C__GET_B__3_0_OFFSET UNITYSDK_OFFSET(0x1E0FAE20)
+#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6BC9D0)
+#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6BCA10)
+#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C__GET_B__3_0_OFFSET UNITYSDK_OFFSET(0x1F6BCA20)
 
 namespace System::Threading
 {
@@ -15,11 +15,11 @@ namespace System::Threading
 	class OSSpecificSynchronizationContext___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9__3_0()
+		static ::System::Object** StaticGet___9()
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(OSSpecificSynchronizationContext___c_TypeDefinitionIndex)->GetStaticField(0xE50);
 		}
-		static ::System::Object** StaticGet___9()
+		static ::System::Object** StaticGet___9__3_0()
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(OSSpecificSynchronizationContext___c_TypeDefinitionIndex)->GetStaticField(0xE58);
 		}

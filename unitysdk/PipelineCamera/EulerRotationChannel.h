@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int EulerRotationChannel_TypeDefinitionIndex = 36308;
+	inline static constexpr unsigned int EulerRotationChannel_TypeDefinitionIndex = 37226;
 
 	enum class EulerRotationChannel : ::System::Int32
 	{

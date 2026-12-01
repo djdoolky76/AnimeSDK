@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation::CurveGenerator
 {
-	inline static constexpr unsigned int ClearCurveGenerator_TypeDefinitionIndex = 47739;
+	inline static constexpr unsigned int ClearCurveGenerator_TypeDefinitionIndex = 81881;
 
 	struct alignas(4) ClearCurveGenerator
 	{

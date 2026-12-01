@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_COMIC_ODINEXTENSION_SUFFIXBUTTONNAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD94D00)
+#define MOLEMOLE_COMIC_ODINEXTENSION_SUFFIXBUTTONNAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x214DD050)
 
 namespace MoleMole::Comic::OdinExtension
 {
-	inline static constexpr unsigned int SuffixButtonNapAttribute_TypeDefinitionIndex = 32231;
+	inline static constexpr unsigned int SuffixButtonNapAttribute_TypeDefinitionIndex = 33139;
 
 	class SuffixButtonNapAttribute : public ::System::Attribute
 	{

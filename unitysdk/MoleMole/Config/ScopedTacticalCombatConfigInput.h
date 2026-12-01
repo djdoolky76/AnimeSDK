@@ -2,22 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_SCOPEDTACTICALCOMBATCONFIGINPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B93BEF0)
+#define MOLEMOLE_CONFIG_SCOPEDTACTICALCOMBATCONFIGINPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D178A30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ScopedTacticalCombatConfigInput_TypeDefinitionIndex = 83948;
+	inline static constexpr unsigned int ScopedTacticalCombatConfigInput_TypeDefinitionIndex = 76143;
 
 	class ScopedTacticalCombatConfigInput : public ::System::Object
 	{
 	public:
 		::System::Single DragScreenRotateSensitivity; // 0x10
 		::System::Single MouseScrollFOVSensitivity; // 0x14
-		::System::Single Fov_Change_Per; // 0x18
-		::System::Single ScreenOffsetSensitivityX; // 0x1C
-		::System::Single ScreenOffsetSensitivityY; // 0x20
-		::System::Single RollAngleSensitivity; // 0x24
-		::System::Single HoldTimeSlowScale; // 0x28
+		::System::Single TwoPointDragFovZoomSensitivity; // 0x18
+		::System::Single Fov_Change_Per; // 0x1C
+		::System::Single ScreenOffsetSensitivityX; // 0x20
+		::System::Single ScreenOffsetSensitivityY; // 0x24
+		::System::Single RollAngleSensitivity; // 0x28
+		::System::Single HoldTimeSlowScale; // 0x2C
 
 		::System::Void _ctor()
 		{

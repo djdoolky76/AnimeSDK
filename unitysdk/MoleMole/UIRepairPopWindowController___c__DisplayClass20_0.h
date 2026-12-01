@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIGeneralTipsPopWindowController; }
 
-#define MOLEMOLE_UIREPAIRPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18EE7010)
-#define MOLEMOLE_UIREPAIRPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__SHOWREPAIRSUCCESS_B__0_OFFSET UNITYSDK_OFFSET(0x18EE7020)
+#define MOLEMOLE_UIREPAIRPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5EA310)
+#define MOLEMOLE_UIREPAIRPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__SHOWREPAIRSUCCESS_B__0_OFFSET UNITYSDK_OFFSET(0x1A5EA320)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRepairPopWindowController___c__DisplayClass20_0_TypeDefinitionIndex = 61445;
+	inline static constexpr unsigned int UIRepairPopWindowController___c__DisplayClass20_0_TypeDefinitionIndex = 62075;
 
 	class UIRepairPopWindowController___c__DisplayClass20_0 : public ::System::Object
 	{

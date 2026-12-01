@@ -6,23 +6,23 @@
 namespace BehaviorDesigner::Runtime { class SharedFloat; }
 namespace BehaviorDesigner::Runtime { class SharedQuaternion; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYQUATERNION_SLERP_ONRESET_OFFSET UNITYSDK_OFFSET(0x1F9D7B70)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYQUATERNION_SLERP_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1F9D7950)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYQUATERNION_SLERP__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D7BE0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYQUATERNION_SLERP___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1F9D7C70)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYQUATERNION_SLERP___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1F9D7D00)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYQUATERNION_SLERP_ONRESET_OFFSET UNITYSDK_OFFSET(0x21166670)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYQUATERNION_SLERP_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x21166450)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYQUATERNION_SLERP__CTOR_OFFSET UNITYSDK_OFFSET(0x211666E0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYQUATERNION_SLERP___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x21166770)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYQUATERNION_SLERP___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x21166800)
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::UnityQuaternion
 {
-	inline static constexpr unsigned int Slerp_TypeDefinitionIndex = 33770;
+	inline static constexpr unsigned int Slerp_TypeDefinitionIndex = 34678;
 
 	class Slerp : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedQuaternion* storeResult; // 0x58
-		::BehaviorDesigner::Runtime::SharedQuaternion* toQuaternion; // 0x60
-		::BehaviorDesigner::Runtime::SharedFloat* amount; // 0x68
-		::BehaviorDesigner::Runtime::SharedQuaternion* fromQuaternion; // 0x70
+		::BehaviorDesigner::Runtime::SharedFloat* amount; // 0x58
+		::BehaviorDesigner::Runtime::SharedQuaternion* storeResult; // 0x60
+		::BehaviorDesigner::Runtime::SharedQuaternion* fromQuaternion; // 0x68
+		::BehaviorDesigner::Runtime::SharedQuaternion* toQuaternion; // 0x70
 
 		::System::Void _ctor()
 		{

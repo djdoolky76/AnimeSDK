@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::GamepadEx
 {
-	inline static constexpr unsigned int TriggerEffectFeedbackParam_TypeDefinitionIndex = 37741;
+	inline static constexpr unsigned int TriggerEffectFeedbackParam_TypeDefinitionIndex = 38659;
 
 	struct alignas(4) TriggerEffectFeedbackParam
 	{

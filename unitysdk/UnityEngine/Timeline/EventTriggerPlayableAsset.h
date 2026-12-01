@@ -9,13 +9,13 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class EventTriggerBehaviour; }
 namespace UnityEngine::Timeline { class EventTriggerZoneInfo; }
 
-#define UNITYENGINE_TIMELINE_EVENTTRIGGERPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1FD79F60)
-#define UNITYENGINE_TIMELINE_EVENTTRIGGERPLAYABLEASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1FD7A060)
-#define UNITYENGINE_TIMELINE_EVENTTRIGGERPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD7A070)
+#define UNITYENGINE_TIMELINE_EVENTTRIGGERPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x214BF710)
+#define UNITYENGINE_TIMELINE_EVENTTRIGGERPLAYABLEASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x214BF810)
+#define UNITYENGINE_TIMELINE_EVENTTRIGGERPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x214BF820)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int EventTriggerPlayableAsset_TypeDefinitionIndex = 32406;
+	inline static constexpr unsigned int EventTriggerPlayableAsset_TypeDefinitionIndex = 33314;
 
 	class EventTriggerPlayableAsset : public ::UnityEngine::Playables::PlayableAsset
 	{

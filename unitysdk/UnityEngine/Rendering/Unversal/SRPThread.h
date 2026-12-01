@@ -8,32 +8,32 @@ namespace UnityEngine::Profiling { class CustomSampler; }
 namespace UnityEngine::Rendering::Unversal { class SRPHelperExecuteContext; }
 namespace UnityEngine::Rendering::Unversal { class SRPThreadSharedData; }
 
-#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1E384AB0)
-#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_EXECUTEPASSESONHELPER_OFFSET UNITYSDK_OFFSET(0x1E384B60)
-#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1E384980)
-#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_SCHEDULEEXECUTEPASSES_OFFSET UNITYSDK_OFFSET(0x1E384B00)
-#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_THREADBODY_OFFSET UNITYSDK_OFFSET(0x1E384EC0)
-#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_WAITSRPTHREAD_OFFSET UNITYSDK_OFFSET(0x1E384E70)
-#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD__CTOR_OFFSET UNITYSDK_OFFSET(0x1E384A50)
+#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1F7890C0)
+#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_EXECUTEPASSESONHELPER_OFFSET UNITYSDK_OFFSET(0x1F789170)
+#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1F788F90)
+#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_SCHEDULEEXECUTEPASSES_OFFSET UNITYSDK_OFFSET(0x1F789110)
+#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_THREADBODY_OFFSET UNITYSDK_OFFSET(0x1F7894C0)
+#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD_WAITSRPTHREAD_OFFSET UNITYSDK_OFFSET(0x1F789470)
+#define UNITYENGINE_RENDERING_UNVERSAL_SRPTHREAD__CTOR_OFFSET UNITYSDK_OFFSET(0x1F789060)
 
 namespace UnityEngine::Rendering::Unversal
 {
-	inline static constexpr unsigned int SRPThread_TypeDefinitionIndex = 26768;
+	inline static constexpr unsigned int SRPThread_TypeDefinitionIndex = 28245;
 
 	class SRPThread : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Rendering::Unversal::SRPThread** StaticGet_Instance()
 		{
-			return (::UnityEngine::Rendering::Unversal::SRPThread**)Il2CppClass::FromTypeDefinitionIndex(SRPThread_TypeDefinitionIndex)->GetStaticField(0x23D50);
+			return (::UnityEngine::Rendering::Unversal::SRPThread**)Il2CppClass::FromTypeDefinitionIndex(SRPThread_TypeDefinitionIndex)->GetStaticField(0x250B0);
 		}
 		static ::System::Int32* StaticGet_DebugEndWaitMS()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPThread_TypeDefinitionIndex)->GetStaticField(0x6230);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPThread_TypeDefinitionIndex)->GetStaticField(0x67E0);
 		}
 		static ::System::Int32* StaticGet_DebugStartWaitMS()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPThread_TypeDefinitionIndex)->GetStaticField(0x6234);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SRPThread_TypeDefinitionIndex)->GetStaticField(0x67E4);
 		}
 		// static const ::System::Boolean forceDisableThreading = 0x1; // 0x0
 		::System::Threading::Thread* m_Thread; // 0x10

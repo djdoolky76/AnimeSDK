@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int VertexAttribute_TypeDefinitionIndex = 6170;
+	inline static constexpr unsigned int VertexAttribute_TypeDefinitionIndex = 6173;
 
 	enum class VertexAttribute : ::System::Int32
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_UTILS_VALUEORCURVEVECTOR3_SAMPLECURVE_OFFSET UNITYSDK_OFFSET(0x170DD560)
-#define MOLEMOLE_UTILS_VALUEORCURVEVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x170DD660)
+#define MOLEMOLE_UTILS_VALUEORCURVEVECTOR3_SAMPLECURVE_OFFSET UNITYSDK_OFFSET(0x193AA2A0)
+#define MOLEMOLE_UTILS_VALUEORCURVEVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x193AA3A0)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int ValueOrCurveVector3_TypeDefinitionIndex = 67024;
+	inline static constexpr unsigned int ValueOrCurveVector3_TypeDefinitionIndex = 70668;
 
 	class ValueOrCurveVector3
 	{

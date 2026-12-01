@@ -4,7 +4,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectUtils_ViewObjectComponentHelper_1_TypeDefinitionIndex = 63196;
+	inline static constexpr unsigned int ViewObjectUtils_ViewObjectComponentHelper_1_TypeDefinitionIndex = 57524;
 
 	template <typename T>
 	class ViewObjectUtils_ViewObjectComponentHelper_1 : public ::System::Object

@@ -1,84 +1,106 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/MonoEffectPluginBase.h"
-#include "unitysdk/MoleMole/MonoEffectPluginTransform_AJJAAMEBNLO.h"
+#include "unitysdk/MoleMole/MonoEffectPluginTransform_JLPKIHOKMGJ.h"
+#include "unitysdk/Unity/Profiling/ProfilerMarker.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/MoleMole/MonoEffectPluginTransform_SyncDataStruct.h"
 
 namespace MoleMole { class MonoEffect; }
-namespace MoleMole { class MonoEffectPluginTransform_EPGEKLAFHFL; }
+namespace MoleMole { class MonoEffectPluginTransform_NINOCKOKHFF; }
 namespace System { class Object; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_BMNIHLMGNOM_OFFSET UNITYSDK_OFFSET(0x162DDCB0)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_DOUPDATETRANSFORMLIST_OFFSET UNITYSDK_OFFSET(0x162DD3E0)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_FOIGBJPHMLC_OFFSET UNITYSDK_OFFSET(0x162DE8F0)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_FPPBEKMHEBP_OFFSET UNITYSDK_OFFSET(0x162DCA10)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_GET_RENDERERS_OFFSET UNITYSDK_OFFSET(0x162DC9B0)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_GHEDBEJCCHH_OFFSET UNITYSDK_OFFSET(0x162DF5C0)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_GNPBOABNBKC_OFFSET UNITYSDK_OFFSET(0x162DF4C0)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_OAADPBNOAAP_OFFSET UNITYSDK_OFFSET(0x162DD810)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x162DD620)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x162DD430)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONENABLE_OFFSET UNITYSDK_OFFSET(0x162DD220)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x162DD580)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x162DD950)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_SET_RENDERERS_OFFSET UNITYSDK_OFFSET(0x162DC9C0)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM__CCTOR_OFFSET UNITYSDK_OFFSET(0x162DDC20)
-#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x162DDBD0)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_CBMMLJPKFDN_OFFSET UNITYSDK_OFFSET(0x195581A0)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_DOUPDATETRANSFORMLIST_OFFSET UNITYSDK_OFFSET(0x19556F40)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_EPNNOPDCCMB_OFFSET UNITYSDK_OFFSET(0x19557380)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_GET_RENDERERS_OFFSET UNITYSDK_OFFSET(0x195563C0)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_HKNOHJMNMHI_OFFSET UNITYSDK_OFFSET(0x19557890)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ICJMJHFKHKC_OFFSET UNITYSDK_OFFSET(0x19557990)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_IHMLOCLEHDK_OFFSET UNITYSDK_OFFSET(0x195564E0)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_MBJGNJBHGAP_OFFSET UNITYSDK_OFFSET(0x19558F10)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x19557190)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x19556F90)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONENABLE_OFFSET UNITYSDK_OFFSET(0x19556D20)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x195570F0)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x195574C0)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_SET_RENDERERS_OFFSET UNITYSDK_OFFSET(0x195563D0)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM__CCTOR_OFFSET UNITYSDK_OFFSET(0x19557790)
+#define MOLEMOLE_MONOEFFECTPLUGINTRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x19557740)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginTransform_TypeDefinitionIndex = 53490;
+	inline static constexpr unsigned int MonoEffectPluginTransform_TypeDefinitionIndex = 84768;
 
 	class MonoEffectPluginTransform : public ::MoleMole::MonoEffectPluginBase
 	{
 	public:
-		static ::System::Int32* StaticGet_APDCBKHLLJD()
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_EGAOLKAKLKI()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x105B0);
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x13600);
 		}
-		static ::System::Int32* StaticGet_LFDEPOPILCP()
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_JPHFIIOJEFL()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x105B4);
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x13608);
 		}
-		static ::System::Int32* StaticGet_LHFDFBGNNIE()
+		static ::System::Int32* StaticGet_NFCENIOHKBN()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x105B8);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x13610);
 		}
-		static ::System::Int32* StaticGet_PALKBKCBPDN()
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_JKAMFNNJHNB()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x105BC);
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x13618);
 		}
-		static ::System::Int32* StaticGet_EIOCINENKNK()
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_MBBLJCELIKK()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x105C0);
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x13620);
 		}
-		// static const ::System::String* OIDIJHKDGOO; // 0x0
-		// static const ::System::String* KLMPMADNIHO; // 0x0
-		// static const ::System::String* IGKJMECIBCM; // 0x0
-		// static const ::System::String* GDPPBFLIPMD; // 0x0
-		// static const ::System::String* EOGNJAOPDBG; // 0x0
-		// static const ::System::String* OBIIIMPFGMO; // 0x0
-		// static const ::System::String* FNGFCDLKKJJ; // 0x0
-		// static const ::System::String* HGIOGHKADLC; // 0x0
-		// static const ::System::String* ELOPDPMBHBB; // 0x0
-		// static const ::System::String* EAKMJCAOKOP; // 0x0
-		// static const ::System::String* PEDGPJNAHPF; // 0x0
-		::MoleMole::MonoEffectPluginTransform_AJJAAMEBNLO strategy; // 0x18
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_IMELPNOGJKB()
+		{
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x13628);
+		}
+		static ::System::Int32* StaticGet_GNHBPDCNFOA()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x13630);
+		}
+		static ::System::Int32* StaticGet_NDIGEGNGPBO()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x13634);
+		}
+		static ::System::Int32* StaticGet_MDLPNEJOKCN()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x13638);
+		}
+		static ::System::Int32* StaticGet_BLNLIPCDICL()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoEffectPluginTransform_TypeDefinitionIndex)->GetStaticField(0x1363C);
+		}
+		// static const ::System::String* NDFJLHIKOIE; // 0x0
+		// static const ::System::String* ODCLPILBCML; // 0x0
+		// static const ::System::String* KKNPOGNMLOG; // 0x0
+		// static const ::System::String* HOIPJOPDLAI; // 0x0
+		// static const ::System::String* IGCPOIPNFDE; // 0x0
+		// static const ::System::String* ENCHDIHIDHA; // 0x0
+		// static const ::System::String* MDDGEKENAOA; // 0x0
+		// static const ::System::String* AGOEBGIDHFI; // 0x0
+		// static const ::System::String* DOFNOHJHHPG; // 0x0
+		// static const ::System::String* CHCPMNPHCJC; // 0x0
+		// static const ::System::String* KOJCGFAKHPL; // 0x0
+		::MoleMole::MonoEffectPluginTransform_JLPKIHOKMGJ strategy; // 0x18
 		::System::Boolean isSceneEffect; // 0x1C
 		::System::Boolean tickMuted; // 0x1D
 		::System::Byte _padding0[0x2];
-		::Il2CppArray<::UnityEngine::Renderer*>* MIBMIBAMHDE; // 0x20
+		::Il2CppArray<::UnityEngine::Renderer*>* BHOPMEMLMEI; // 0x20
 		::MoleMole::MonoEffect* monoEffect; // 0x28
-		::UnityEngine::Vector3 CKMMNBDECFI; // 0x30
-		::UnityEngine::Quaternion JFBCLLCLCKA; // 0x3C
-		::UnityEngine::Vector3 CHBDDDODNND; // 0x4C
-		::Il2CppArray<::System::Object*>* LEOAMMBHBLH; // 0x58
+		::UnityEngine::Vector3 BABENOLPJKG; // 0x30
+		::UnityEngine::Quaternion OPFBDMFAIHO; // 0x3C
+		::UnityEngine::Vector3 OCDNJAFGIBL; // 0x4C
+		::Il2CppArray<::System::Object*>* CIOGPHGBAGL; // 0x58
 		::Il2CppArray<::System::Object*>* _syncDataStructs; // 0x60
-		::UnityEngine::MaterialPropertyBlock* IBCPOEAELBO; // 0x68
+		::UnityEngine::MaterialPropertyBlock* JGPFJJLACCD; // 0x68
+		::System::Boolean EAFJAALMKMA; // 0x70
 
 		::System::Void _ctor()
 		{
@@ -95,9 +117,9 @@ namespace MoleMole
 			return ((::Il2CppArray<::UnityEngine::Renderer*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_GET_RENDERERS_OFFSET))(this);
 		}
 
-		::System::Void set_Renderers(::Il2CppArray<::UnityEngine::Renderer*>* EGEGIMGMJHN)
+		::System::Void set_Renderers(::Il2CppArray<::UnityEngine::Renderer*>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Renderer*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_SET_RENDERERS_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Renderer*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_SET_RENDERERS_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Void OnEnable()
@@ -120,9 +142,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Void DoUpdateTransformList(::UnityEngine::MaterialPropertyBlock*& POJEDACFDOF)
+		::System::Void DoUpdateTransformList(::UnityEngine::MaterialPropertyBlock*& ECBMHIJAHHI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::MaterialPropertyBlock*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_DOUPDATETRANSFORMLIST_OFFSET))(this, POJEDACFDOF);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::MaterialPropertyBlock*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_DOUPDATETRANSFORMLIST_OFFSET))(this, ECBMHIJAHHI);
 		}
 
 		::System::Void OnValidate()
@@ -130,34 +152,34 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ONVALIDATE_OFFSET))(this);
 		}
 
-		static ::System::Void BMNIHLMGNOM(::MoleMole::MonoEffectPluginTransform_SyncDataStruct& OFBDJCHNGOI, ::UnityEngine::MaterialPropertyBlock*& POJEDACFDOF)
+		::System::Void IHMLOCLEHDK()
 		{
-			return ((::System::Void(*)(::MoleMole::MonoEffectPluginTransform_SyncDataStruct&, ::UnityEngine::MaterialPropertyBlock*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_BMNIHLMGNOM_OFFSET))(OFBDJCHNGOI, POJEDACFDOF);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_IHMLOCLEHDK_OFFSET))(this);
 		}
 
-		::System::Void FOIGBJPHMLC(::MoleMole::MonoEffectPluginTransform_EPGEKLAFHFL* OFBDJCHNGOI)
+		::System::Void HKNOHJMNMHI()
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoEffectPluginTransform_EPGEKLAFHFL*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_FOIGBJPHMLC_OFFSET))(this, OFBDJCHNGOI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_HKNOHJMNMHI_OFFSET))(this);
 		}
 
-		::System::Void OAADPBNOAAP(::UnityEngine::MaterialPropertyBlock*& POJEDACFDOF)
+		::System::Void EPNNOPDCCMB(::UnityEngine::MaterialPropertyBlock*& ECBMHIJAHHI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::MaterialPropertyBlock*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_OAADPBNOAAP_OFFSET))(this, POJEDACFDOF);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::MaterialPropertyBlock*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_EPNNOPDCCMB_OFFSET))(this, ECBMHIJAHHI);
 		}
 
-		::System::Void FPPBEKMHEBP()
+		static ::System::Void MBJGNJBHGAP(::MoleMole::MonoEffectPluginTransform_SyncDataStruct& HOGGPFHHOHA, ::UnityEngine::MaterialPropertyBlock*& ECBMHIJAHHI)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_FPPBEKMHEBP_OFFSET))(this);
+			return ((::System::Void(*)(::MoleMole::MonoEffectPluginTransform_SyncDataStruct&, ::UnityEngine::MaterialPropertyBlock*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_MBJGNJBHGAP_OFFSET))(HOGGPFHHOHA, ECBMHIJAHHI);
 		}
 
-		::System::Void GNPBOABNBKC()
+		::System::Void ICJMJHFKHKC()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_GNPBOABNBKC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_ICJMJHFKHKC_OFFSET))(this);
 		}
 
-		::System::Void GHEDBEJCCHH()
+		::System::Void CBMMLJPKFDN(::MoleMole::MonoEffectPluginTransform_NINOCKOKHFF* HOGGPFHHOHA)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_GHEDBEJCCHH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoEffectPluginTransform_NINOCKOKHFF*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTPLUGINTRANSFORM_CBMMLJPKFDN_OFFSET))(this, HOGGPFHHOHA);
 		}
 	};
 }

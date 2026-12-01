@@ -5,18 +5,18 @@
 namespace MoleMole { class UIDataAdjustCircleWidgetController; }
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_UIDATAADJUSTCIRCLEWIDGETCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18919D30)
-#define MOLEMOLE_UIDATAADJUSTCIRCLEWIDGETCONTROLLER___C__DISPLAYCLASS18_0__TRYCLOSE_B__1_OFFSET UNITYSDK_OFFSET(0x18919D40)
+#define MOLEMOLE_UIDATAADJUSTCIRCLEWIDGETCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6B8D40)
+#define MOLEMOLE_UIDATAADJUSTCIRCLEWIDGETCONTROLLER___C__DISPLAYCLASS18_0__TRYCLOSE_B__1_OFFSET UNITYSDK_OFFSET(0x1C6B8D50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDataAdjustCircleWidgetController___c__DisplayClass18_0_TypeDefinitionIndex = 73472;
+	inline static constexpr unsigned int UIDataAdjustCircleWidgetController___c__DisplayClass18_0_TypeDefinitionIndex = 77935;
 
 	class UIDataAdjustCircleWidgetController___c__DisplayClass18_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::Animation* adjustAnim; // 0x10
-		::MoleMole::UIDataAdjustCircleWidgetController* __4__this; // 0x18
+		::MoleMole::UIDataAdjustCircleWidgetController* __4__this; // 0x10
+		::UnityEngine::Animation* adjustAnim; // 0x18
 
 		::System::Void _ctor()
 		{

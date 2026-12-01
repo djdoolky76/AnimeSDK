@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIItemIconBtnWidgetController; }
 
-#define MOLEMOLE_UIITEMICONBTNWIDGETCONTROLLER___C__DISPLAYCLASS172_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19393170)
-#define MOLEMOLE_UIITEMICONBTNWIDGETCONTROLLER___C__DISPLAYCLASS172_0__PLAYBANGKOVREWARDONTIMELINE_B__0_OFFSET UNITYSDK_OFFSET(0x19393180)
+#define MOLEMOLE_UIITEMICONBTNWIDGETCONTROLLER___C__DISPLAYCLASS172_0__CTOR_OFFSET UNITYSDK_OFFSET(0x190DF610)
+#define MOLEMOLE_UIITEMICONBTNWIDGETCONTROLLER___C__DISPLAYCLASS172_0__PLAYBANGKOVREWARDONTIMELINE_B__0_OFFSET UNITYSDK_OFFSET(0x190DF620)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIItemIconBtnWidgetController___c__DisplayClass172_0_TypeDefinitionIndex = 55109;
+	inline static constexpr unsigned int UIItemIconBtnWidgetController___c__DisplayClass172_0_TypeDefinitionIndex = 83493;
 
 	class UIItemIconBtnWidgetController___c__DisplayClass172_0 : public ::System::Object
 	{

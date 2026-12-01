@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int INumericProperty_TypeDefinitionIndex = 27805;
+	inline static constexpr unsigned int INumericProperty_TypeDefinitionIndex = 28698;
 
 	class INumericProperty
 	{

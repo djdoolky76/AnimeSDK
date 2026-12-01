@@ -6,13 +6,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOEFFECTSELFATTACHPOINT_SETATTACHPOINT_OFFSET UNITYSDK_OFFSET(0x180FE720)
-#define MOLEMOLE_MONOEFFECTSELFATTACHPOINT_TRYGETATTACHPOINT_OFFSET UNITYSDK_OFFSET(0x180FE600)
-#define MOLEMOLE_MONOEFFECTSELFATTACHPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x180FE970)
+#define MOLEMOLE_MONOEFFECTSELFATTACHPOINT_SETATTACHPOINT_OFFSET UNITYSDK_OFFSET(0x1AD50610)
+#define MOLEMOLE_MONOEFFECTSELFATTACHPOINT_TRYGETATTACHPOINT_OFFSET UNITYSDK_OFFSET(0x1AD504F0)
+#define MOLEMOLE_MONOEFFECTSELFATTACHPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD50860)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectSelfAttachPoint_TypeDefinitionIndex = 65403;
+	inline static constexpr unsigned int MonoEffectSelfAttachPoint_TypeDefinitionIndex = 71592;
 
 	class MonoEffectSelfAttachPoint : public ::MoleMole::MonoEffectSerializedPluginBase
 	{
@@ -24,14 +24,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSELFATTACHPOINT__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean TryGetAttachPoint(::System::String* HIAIKHDFCLN, ::UnityEngine::Transform*& GKBJOPJKCLB)
+		::System::Boolean TryGetAttachPoint(::System::String* NEMKIJAJPDC, ::UnityEngine::Transform*& CBDMOGKMJNH)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::UnityEngine::Transform*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSELFATTACHPOINT_TRYGETATTACHPOINT_OFFSET))(this, HIAIKHDFCLN, GKBJOPJKCLB);
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::UnityEngine::Transform*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSELFATTACHPOINT_TRYGETATTACHPOINT_OFFSET))(this, NEMKIJAJPDC, CBDMOGKMJNH);
 		}
 
-		::System::Boolean SetAttachPoint(::System::String* HIAIKHDFCLN, ::UnityEngine::Transform* GKBJOPJKCLB)
+		::System::Boolean SetAttachPoint(::System::String* NEMKIJAJPDC, ::UnityEngine::Transform* CBDMOGKMJNH)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSELFATTACHPOINT_SETATTACHPOINT_OFFSET))(this, HIAIKHDFCLN, GKBJOPJKCLB);
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTSELFATTACHPOINT_SETATTACHPOINT_OFFSET))(this, NEMKIJAJPDC, CBDMOGKMJNH);
 		}
 	};
 }

@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BNOFGFKDGDF;
+class MNIGNOLCGLL;
 
-#define MOLEMOLE_UIVIRUSSTAGEROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x167F4780)
+#define MOLEMOLE_UIVIRUSSTAGEROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A234BE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVirusStageRowWidgetController_Data_TypeDefinitionIndex = 66784;
+	inline static constexpr unsigned int UIVirusStageRowWidgetController_Data_TypeDefinitionIndex = 42485;
 
 	class UIVirusStageRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::BNOFGFKDGDF* hollowEntranceTemplate; // 0x10
+		::MNIGNOLCGLL* hollowEntranceTemplate; // 0x10
 
 		::System::Void _ctor()
 		{

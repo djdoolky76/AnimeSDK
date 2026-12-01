@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowShopWidgetChildWindowController_CurrencyData_TypeDefinitionIndex = 61290;
+	inline static constexpr unsigned int UIHollowShopWidgetChildWindowController_CurrencyData_TypeDefinitionIndex = 79263;
 
 	struct alignas(4) UIHollowShopWidgetChildWindowController_CurrencyData
 	{

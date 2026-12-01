@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class JDIFHHEMPHF;
+class NIJDFFDKEHK;
 
-#define MOLEMOLE_UIPUSHFACECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x168DCBD0)
+#define MOLEMOLE_UIPUSHFACECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A045B60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPushFaceContext_TypeDefinitionIndex = 60918;
+	inline static constexpr unsigned int UIPushFaceContext_TypeDefinitionIndex = 71383;
 
 	class UIPushFaceContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JDIFHHEMPHF* pushFaceHandler; // 0x28
+		::NIJDFFDKEHK* pushFaceHandler; // 0x28
 
 		::System::Void _ctor()
 		{

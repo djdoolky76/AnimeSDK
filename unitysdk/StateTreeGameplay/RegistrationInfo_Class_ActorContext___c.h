@@ -4,20 +4,20 @@
 
 namespace UnrealTypes { class Class; }
 
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_ACTORCONTEXT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBC3BA0)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_ACTORCONTEXT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC3BE0)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_ACTORCONTEXT___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x1EBC3BF0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_ACTORCONTEXT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9711C0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_ACTORCONTEXT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F971200)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_ACTORCONTEXT___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x1F971210)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int RegistrationInfo_Class_ActorContext___c_TypeDefinitionIndex = 66496;
+	inline static constexpr unsigned int RegistrationInfo_Class_ActorContext___c_TypeDefinitionIndex = 53179;
 
 	class RegistrationInfo_Class_ActorContext___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_ActorContext___c_TypeDefinitionIndex)->GetStaticField(0x45A90);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_ActorContext___c_TypeDefinitionIndex)->GetStaticField(0x459B0);
 		}
 
 		static ::System::Void _cctor()

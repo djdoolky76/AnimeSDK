@@ -9,30 +9,30 @@ namespace System::Collections::Generic { template <typename T> class LinkedListN
 namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine { class Transform; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DAMAGEPARTICLEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6FFAE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DAMAGEPARTICLEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE8110)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DamageTextSystem_DamageParticleItem_TypeDefinitionIndex = 27116;
+	inline static constexpr unsigned int DamageTextSystem_DamageParticleItem_TypeDefinitionIndex = 26974;
 
 	class DamageTextSystem_DamageParticleItem : public ::System::Object
 	{
 	public:
-		::System::Action_2<::System::UInt32, ::System::Single>* onEndCallback; // 0x10
-		::UnityEngine::RenderTexture* particleRT; // 0x18
-		::System::Collections::Generic::LinkedListNode_1<::System::Object*>* node; // 0x20
+		::System::Object* offscreenParticleSystemHandle; // 0x10
+		::System::Collections::Generic::LinkedListNode_1<::System::Object*>* node; // 0x18
+		::UnityEngine::RenderTexture* particleRT; // 0x20
 		::UnityEngine::Transform* refTransform; // 0x28
-		::System::Object* offscreenParticleSystemHandle; // 0x30
-		::UnityEngine::Vector3 curWorldPos; // 0x38
+		::System::Action_2<::System::UInt32, ::System::Single>* onEndCallback; // 0x30
+		::UnityEngine::Vector3 refTransformInitPos; // 0x38
 		::System::Single showTime; // 0x44
-		::System::Single scale; // 0x48
-		::System::Single endTime; // 0x4C
-		::UnityEngine::Vector3 worldOffset; // 0x50
-		::UnityEngine::Vector3 refTransformInitPos; // 0x5C
-		::System::Single length; // 0x68
-		::System::Single entityID; // 0x6C
-		::UnityEngine::Vector2 screenOffset; // 0x70
-		::System::Int32 refTransformFollowType; // 0x78
+		::UnityEngine::Vector3 worldOffset; // 0x48
+		::System::Single entityID; // 0x54
+		::UnityEngine::Vector3 curWorldPos; // 0x58
+		::System::Single endTime; // 0x64
+		::System::Int32 refTransformFollowType; // 0x68
+		::UnityEngine::Vector2 screenOffset; // 0x6C
+		::System::Single scale; // 0x74
+		::System::Single length; // 0x78
 
 		::System::Void _ctor()
 		{

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define PIPELINECAMERA_CAMERASEQUENCE_CONTEXTFREEATTRIBUTE_GET_VARIABLE_OFFSET UNITYSDK_OFFSET(0x1F500580)
-#define PIPELINECAMERA_CAMERASEQUENCE_CONTEXTFREEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F500590)
+#define PIPELINECAMERA_CAMERASEQUENCE_CONTEXTFREEATTRIBUTE_GET_VARIABLE_OFFSET UNITYSDK_OFFSET(0x20B8A290)
+#define PIPELINECAMERA_CAMERASEQUENCE_CONTEXTFREEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20B8A2A0)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int ContextFreeAttribute_TypeDefinitionIndex = 36594;
+	inline static constexpr unsigned int ContextFreeAttribute_TypeDefinitionIndex = 37512;
 
 	class ContextFreeAttribute : public ::System::Attribute
 	{

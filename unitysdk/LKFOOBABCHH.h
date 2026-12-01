@@ -1,0 +1,70 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NCDBOLPGMJP.h"
+
+class EBCLJGKEICM;
+class FBHGBBPGIDE;
+class LKFOOBABCHH_EIFAHBICHPO;
+class LKFOOBABCHH_HHNHCHOMNOC;
+class LKFOOBABCHH_LEPHMEDFDFN;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+namespace System { class Object; }
+namespace UnityEngine { class GameObject; }
+template <typename T> class GAHFEIFNJIF_1;
+
+#define LKFOOBABCHH_EAAHFFHFJIN_OFFSET UNITYSDK_OFFSET(0x1655B260)
+#define LKFOOBABCHH_HJGDNLPGPHK_OFFSET UNITYSDK_OFFSET(0x1655B1C0)
+#define LKFOOBABCHH_HLCHCFPGAFG_OFFSET UNITYSDK_OFFSET(0x1655B210)
+#define LKFOOBABCHH_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x1655B120)
+#define LKFOOBABCHH_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x1655B000)
+#define LKFOOBABCHH_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x1655AD80)
+#define LKFOOBABCHH__CTOR_OFFSET UNITYSDK_OFFSET(0x1655B110)
+
+inline static constexpr unsigned int LKFOOBABCHH_TypeDefinitionIndex = 52733;
+
+class LKFOOBABCHH : public ::NCDBOLPGMJP
+{
+public:
+	::GAHFEIFNJIF_1<::System::Object*>* CIGFHCBIECN; // 0x18
+	::GAHFEIFNJIF_1<::System::Object*>* AIDIJBADGGA; // 0x20
+	::GAHFEIFNJIF_1<::System::Object*>* ABKLIBJMGOM; // 0x28
+	::EBCLJGKEICM* JNLMAKNBPLP; // 0x30
+	::UnityEngine::GameObject* OPELDAIIHND; // 0x38
+	::FBHGBBPGIDE* FNDPDOGOKKK; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LKFOOBABCHH__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + LKFOOBABCHH_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::System::Void HLFIANNEPJE(::LMFCMMCLHCM* JHCNJMPAMGC, ::MoleMole::UIControlCollection* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + LKFOOBABCHH_HLFIANNEPJE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LKFOOBABCHH_OOMHGIGLFKE_OFFSET))(this);
+	}
+
+	::LKFOOBABCHH_EIFAHBICHPO* HJGDNLPGPHK()
+	{
+		return ((::LKFOOBABCHH_EIFAHBICHPO*(*)(::PVOID))((::PBYTE)hIl2Cpp + LKFOOBABCHH_HJGDNLPGPHK_OFFSET))(this);
+	}
+
+	::LKFOOBABCHH_HHNHCHOMNOC* HLCHCFPGAFG()
+	{
+		return ((::LKFOOBABCHH_HHNHCHOMNOC*(*)(::PVOID))((::PBYTE)hIl2Cpp + LKFOOBABCHH_HLCHCFPGAFG_OFFSET))(this);
+	}
+
+	::LKFOOBABCHH_LEPHMEDFDFN* EAAHFFHFJIN()
+	{
+		return ((::LKFOOBABCHH_LEPHMEDFDFN*(*)(::PVOID))((::PBYTE)hIl2Cpp + LKFOOBABCHH_EAAHFFHFJIN_OFFSET))(this);
+	}
+};

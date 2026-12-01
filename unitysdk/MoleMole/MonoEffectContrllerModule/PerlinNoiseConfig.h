@@ -3,17 +3,17 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class CLPEHLLCADI;
-class GCFEDDFHGLD;
+class CIBGHECBBMA;
+class JLHOCCPKFPD;
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_MONOEFFECTCONTRLLERMODULE_PERLINNOISECONFIG_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x104329D0)
-#define MOLEMOLE_MONOEFFECTCONTRLLERMODULE_PERLINNOISECONFIG_NOISEPOINT_OFFSET UNITYSDK_OFFSET(0x10432810)
-#define MOLEMOLE_MONOEFFECTCONTRLLERMODULE_PERLINNOISECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10432C10)
+#define MOLEMOLE_MONOEFFECTCONTRLLERMODULE_PERLINNOISECONFIG_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x118817B0)
+#define MOLEMOLE_MONOEFFECTCONTRLLERMODULE_PERLINNOISECONFIG_NOISEPOINT_OFFSET UNITYSDK_OFFSET(0x118815F0)
+#define MOLEMOLE_MONOEFFECTCONTRLLERMODULE_PERLINNOISECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x118819F0)
 
 namespace MoleMole::MonoEffectContrllerModule
 {
-	inline static constexpr unsigned int PerlinNoiseConfig_TypeDefinitionIndex = 43769;
+	inline static constexpr unsigned int PerlinNoiseConfig_TypeDefinitionIndex = 46361;
 
 	class PerlinNoiseConfig : public ::System::Object
 	{
@@ -44,9 +44,9 @@ namespace MoleMole::MonoEffectContrllerModule
 			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Int32, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTCONTRLLERMODULE_PERLINNOISECONFIG_NOISEPOINT_OFFSET))(this, inValue, overrideStrength, overriderFrequence, time, globalTime);
 		}
 
-		::GCFEDDFHGLD* CreateInstance(::CLPEHLLCADI* randomGenerator)
+		::JLHOCCPKFPD* CreateInstance(::CIBGHECBBMA* randomGenerator)
 		{
-			return ((::GCFEDDFHGLD*(*)(::PVOID, ::CLPEHLLCADI*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTCONTRLLERMODULE_PERLINNOISECONFIG_CREATEINSTANCE_OFFSET))(this, randomGenerator);
+			return ((::JLHOCCPKFPD*(*)(::PVOID, ::CIBGHECBBMA*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTCONTRLLERMODULE_PERLINNOISECONFIG_CREATEINSTANCE_OFFSET))(this, randomGenerator);
 		}
 	};
 }

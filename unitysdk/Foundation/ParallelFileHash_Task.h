@@ -7,19 +7,19 @@ namespace Foundation { class IHashUpdater; }
 namespace System { class Exception; }
 namespace System::Collections::Concurrent { template <typename T> class ConcurrentQueue_1; }
 
-#define FOUNDATION_PARALLELFILEHASH_TASK__CTOR_OFFSET UNITYSDK_OFFSET(0xBB7B290)
+#define FOUNDATION_PARALLELFILEHASH_TASK__CTOR_OFFSET UNITYSDK_OFFSET(0x12D723C0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ParallelFileHash_Task_TypeDefinitionIndex = 51908;
+	inline static constexpr unsigned int ParallelFileHash_Task_TypeDefinitionIndex = 70748;
 
 	class ParallelFileHash_Task : public ::System::Object
 	{
 	public:
-		::Foundation::IFileHashTask* File; // 0x10
-		::System::Exception* exception; // 0x18
-		::Foundation::IHashUpdater* Hasher; // 0x20
-		::System::Collections::Concurrent::ConcurrentQueue_1<::System::Object*>* chunksQueue; // 0x28
+		::Foundation::IHashUpdater* Hasher; // 0x10
+		::System::Collections::Concurrent::ConcurrentQueue_1<::System::Object*>* chunksQueue; // 0x18
+		::Foundation::IFileHashTask* File; // 0x20
+		::System::Exception* exception; // 0x28
 		::System::UInt64 Hash; // 0x30
 		::System::Boolean isSuccess; // 0x38
 		::System::Boolean isDone; // 0x39

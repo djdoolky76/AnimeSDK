@@ -14,39 +14,39 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define NPCSTREAMINGPROXY_CHANGESTATE_OFFSET UNITYSDK_OFFSET(0xFD44E60)
-#define NPCSTREAMINGPROXY_CHECKDUMMY_OFFSET UNITYSDK_OFFSET(0xFD451E0)
-#define NPCSTREAMINGPROXY_CREATENPCSTREAMINGPROXY_OFFSET UNITYSDK_OFFSET(0xFD45170)
-#define NPCSTREAMINGPROXY_GET_PREFABPATH_OFFSET UNITYSDK_OFFSET(0xFD44940)
-#define NPCSTREAMINGPROXY_ONBECAMEINVISIBLE_OFFSET UNITYSDK_OFFSET(0xFD45020)
-#define NPCSTREAMINGPROXY_ONBECAMEVISIBLE_OFFSET UNITYSDK_OFFSET(0xFD450C0)
-#define NPCSTREAMINGPROXY_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xFD449B0)
-#define NPCSTREAMINGPROXY_START_OFFSET UNITYSDK_OFFSET(0xFD44950)
-#define NPCSTREAMINGPROXY_UPDATE_OFFSET UNITYSDK_OFFSET(0xFD44BC0)
-#define NPCSTREAMINGPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0xFD453E0)
-#define NPCSTREAMINGPROXY__CHANGESTATE_B__20_0_OFFSET UNITYSDK_OFFSET(0xFD454C0)
-#define NPCSTREAMINGPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0xFD45390)
+#define NPCSTREAMINGPROXY_CHANGESTATE_OFFSET UNITYSDK_OFFSET(0x120570E0)
+#define NPCSTREAMINGPROXY_CHECKDUMMY_OFFSET UNITYSDK_OFFSET(0x12057460)
+#define NPCSTREAMINGPROXY_CREATENPCSTREAMINGPROXY_OFFSET UNITYSDK_OFFSET(0x120573F0)
+#define NPCSTREAMINGPROXY_GET_PREFABPATH_OFFSET UNITYSDK_OFFSET(0x12056BC0)
+#define NPCSTREAMINGPROXY_ONBECAMEINVISIBLE_OFFSET UNITYSDK_OFFSET(0x120572A0)
+#define NPCSTREAMINGPROXY_ONBECAMEVISIBLE_OFFSET UNITYSDK_OFFSET(0x12057340)
+#define NPCSTREAMINGPROXY_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x12056C30)
+#define NPCSTREAMINGPROXY_START_OFFSET UNITYSDK_OFFSET(0x12056BD0)
+#define NPCSTREAMINGPROXY_UPDATE_OFFSET UNITYSDK_OFFSET(0x12056E40)
+#define NPCSTREAMINGPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x12057660)
+#define NPCSTREAMINGPROXY__CHANGESTATE_B__20_0_OFFSET UNITYSDK_OFFSET(0x12057740)
+#define NPCSTREAMINGPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x12057610)
 
-inline static constexpr unsigned int NPCStreamingProxy_TypeDefinitionIndex = 91825;
+inline static constexpr unsigned int NPCStreamingProxy_TypeDefinitionIndex = 92831;
 
 class NPCStreamingProxy : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::System::Collections::Generic::List_1<::System::String*>** StaticGet_DUMMY_PATHES()
 	{
-		return (::System::Collections::Generic::List_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NPCStreamingProxy_TypeDefinitionIndex)->GetStaticField(0x523C0);
-	}
-	static ::System::Single* StaticGet_CachedDistance()
-	{
-		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCStreamingProxy_TypeDefinitionIndex)->GetStaticField(0x13CA0);
-	}
-	static ::System::Single* StaticGet_CachedTime()
-	{
-		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCStreamingProxy_TypeDefinitionIndex)->GetStaticField(0x13CA4);
+		return (::System::Collections::Generic::List_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NPCStreamingProxy_TypeDefinitionIndex)->GetStaticField(0x51540);
 	}
 	static ::System::Boolean* StaticGet_OpenStreaming()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCStreamingProxy_TypeDefinitionIndex)->GetStaticField(0x13CA8);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCStreamingProxy_TypeDefinitionIndex)->GetStaticField(0x14070);
+	}
+	static ::System::Single* StaticGet_CachedTime()
+	{
+		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCStreamingProxy_TypeDefinitionIndex)->GetStaticField(0x14074);
+	}
+	static ::System::Single* StaticGet_CachedDistance()
+	{
+		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCStreamingProxy_TypeDefinitionIndex)->GetStaticField(0x14078);
 	}
 	// static const ::System::String* PROXY_PATH; // 0x0
 	::System::Single _nowTime; // 0x18

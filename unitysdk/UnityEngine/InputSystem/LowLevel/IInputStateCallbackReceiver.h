@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int IInputStateCallbackReceiver_TypeDefinitionIndex = 32010;
+	inline static constexpr unsigned int IInputStateCallbackReceiver_TypeDefinitionIndex = 32918;
 
 	class IInputStateCallbackReceiver
 	{

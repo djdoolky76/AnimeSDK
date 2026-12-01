@@ -5,11 +5,11 @@
 #include "unitysdk/RootMotion/Baker_ClipSettings_BasedUponY.h"
 #include "unitysdk/System/Object.h"
 
-#define ROOTMOTION_BAKER_CLIPSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC9D220)
+#define ROOTMOTION_BAKER_CLIPSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x213DB5F0)
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int Baker_ClipSettings_TypeDefinitionIndex = 36917;
+	inline static constexpr unsigned int Baker_ClipSettings_TypeDefinitionIndex = 37743;
 
 	class Baker_ClipSettings : public ::System::Object
 	{

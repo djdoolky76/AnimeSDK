@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION_CONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12B4C790)
+#define MOLEMOLE_HOLLOWCHESSBOARD_PARTICLESECTION_CONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14EF8220)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int ParticleSection_Config_TypeDefinitionIndex = 63450;
+	inline static constexpr unsigned int ParticleSection_Config_TypeDefinitionIndex = 76591;
 
 	class ParticleSection_Config : public ::System::Object
 	{

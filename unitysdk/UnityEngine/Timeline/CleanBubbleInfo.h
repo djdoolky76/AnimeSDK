@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_TIMELINE_CLEANBUBBLEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F596640)
+#define UNITYENGINE_TIMELINE_CLEANBUBBLEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x20C80B40)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int CleanBubbleInfo_TypeDefinitionIndex = 32393;
+	inline static constexpr unsigned int CleanBubbleInfo_TypeDefinitionIndex = 33301;
 
 	class CleanBubbleInfo : public ::System::Object
 	{

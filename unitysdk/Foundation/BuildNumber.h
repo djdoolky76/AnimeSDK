@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_BUILDNUMBER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3DB970)
+#define FOUNDATION_BUILDNUMBER__CTOR_OFFSET UNITYSDK_OFFSET(0x20F3BBC0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BuildNumber_TypeDefinitionIndex = 8152;
+	inline static constexpr unsigned int BuildNumber_TypeDefinitionIndex = 8033;
 
 	class BuildNumber : public ::System::Object
 	{

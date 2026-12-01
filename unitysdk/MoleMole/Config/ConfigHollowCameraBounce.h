@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERABOUNCE__CTOR_OFFSET UNITYSDK_OFFSET(0x190A22C0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERABOUNCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D88DAB0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowCameraBounce_TypeDefinitionIndex = 41682;
+	inline static constexpr unsigned int ConfigHollowCameraBounce_TypeDefinitionIndex = 53141;
 
 	class ConfigHollowCameraBounce : public ::System::Object
 	{

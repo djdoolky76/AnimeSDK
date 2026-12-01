@@ -5,11 +5,11 @@
 namespace UnityEngine { class Sprite; }
 namespace UnityEngine { class Texture2D; }
 
-#define COFFEE_UIPARTICLEEXTENSIONS_SPRITEEXTENSIONS_GETACTUALTEXTURE_OFFSET UNITYSDK_OFFSET(0x1E20FC30)
+#define COFFEE_UIPARTICLEEXTENSIONS_SPRITEEXTENSIONS_GETACTUALTEXTURE_OFFSET UNITYSDK_OFFSET(0x1F7BE450)
 
 namespace Coffee::UIParticleExtensions
 {
-	inline static constexpr unsigned int SpriteExtensions_TypeDefinitionIndex = 34393;
+	inline static constexpr unsigned int SpriteExtensions_TypeDefinitionIndex = 35301;
 
 	class SpriteExtensions : public ::System::Object
 	{

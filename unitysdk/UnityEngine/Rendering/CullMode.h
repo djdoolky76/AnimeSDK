@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CullMode_TypeDefinitionIndex = 6177;
+	inline static constexpr unsigned int CullMode_TypeDefinitionIndex = 6180;
 
 	enum class CullMode : ::System::Int32
 	{

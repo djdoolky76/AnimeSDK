@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class IDGDIFDMIDP;
+class MAKPIILJADI;
 
-#define MOLEMOLE_UISOCIALCIRCLENEWSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16903730)
+#define MOLEMOLE_UISOCIALCIRCLENEWSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A06ED10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleNewsContext_TypeDefinitionIndex = 47838;
+	inline static constexpr unsigned int UISocialCircleNewsContext_TypeDefinitionIndex = 39693;
 
 	class UISocialCircleNewsContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::IDGDIFDMIDP* CircleData; // 0x28
+		::MAKPIILJADI* CircleData; // 0x28
 		::System::Int32 TabIndex; // 0x30
 
 		::System::Void _ctor()

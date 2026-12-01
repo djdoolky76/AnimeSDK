@@ -8,33 +8,33 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 
-#define ETHEREYEBREAKMATERIAL_CLOSEVISION_OFFSET UNITYSDK_OFFSET(0x158C7280)
-#define ETHEREYEBREAKMATERIAL_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x158C74D0)
-#define ETHEREYEBREAKMATERIAL_ONENABLE_OFFSET UNITYSDK_OFFSET(0x158C6E70)
-#define ETHEREYEBREAKMATERIAL_OPENVISION_OFFSET UNITYSDK_OFFSET(0x158C77E0)
-#define ETHEREYEBREAKMATERIAL__CCTOR_OFFSET UNITYSDK_OFFSET(0x158C7AE0)
-#define ETHEREYEBREAKMATERIAL__CTOR_OFFSET UNITYSDK_OFFSET(0x158C7A00)
+#define ETHEREYEBREAKMATERIAL_CLOSEVISION_OFFSET UNITYSDK_OFFSET(0x1773AD60)
+#define ETHEREYEBREAKMATERIAL_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1773AFB0)
+#define ETHEREYEBREAKMATERIAL_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1773A950)
+#define ETHEREYEBREAKMATERIAL_OPENVISION_OFFSET UNITYSDK_OFFSET(0x1773B2C0)
+#define ETHEREYEBREAKMATERIAL__CCTOR_OFFSET UNITYSDK_OFFSET(0x1773B5C0)
+#define ETHEREYEBREAKMATERIAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1773B4E0)
 
-inline static constexpr unsigned int EtherEyeBreakMaterial_TypeDefinitionIndex = 72196;
+inline static constexpr unsigned int EtherEyeBreakMaterial_TypeDefinitionIndex = 82566;
 
 class EtherEyeBreakMaterial : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::System::Collections::Generic::List_1<::UnityEngine::Material*>** StaticGet_pathMats()
 	{
-		return (::System::Collections::Generic::List_1<::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(EtherEyeBreakMaterial_TypeDefinitionIndex)->GetStaticField(0x31880);
+		return (::System::Collections::Generic::List_1<::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(EtherEyeBreakMaterial_TypeDefinitionIndex)->GetStaticField(0x33490);
 	}
 	static ::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>** StaticGet_matHandles()
 	{
-		return (::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>**)Il2CppClass::FromTypeDefinitionIndex(EtherEyeBreakMaterial_TypeDefinitionIndex)->GetStaticField(0x31888);
-	}
-	static ::System::Int32* StaticGet_pathCount()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(EtherEyeBreakMaterial_TypeDefinitionIndex)->GetStaticField(0xA7A0);
+		return (::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>**)Il2CppClass::FromTypeDefinitionIndex(EtherEyeBreakMaterial_TypeDefinitionIndex)->GetStaticField(0x33498);
 	}
 	static ::System::Boolean* StaticGet_pathMatLoaded()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(EtherEyeBreakMaterial_TypeDefinitionIndex)->GetStaticField(0xA7A4);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(EtherEyeBreakMaterial_TypeDefinitionIndex)->GetStaticField(0xB200);
+	}
+	static ::System::Int32* StaticGet_pathCount()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(EtherEyeBreakMaterial_TypeDefinitionIndex)->GetStaticField(0xB204);
 	}
 	// static const ::System::String* configPath; // 0x0
 	::System::Int32 _AlphaSphereFadeOut; // 0x18

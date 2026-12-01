@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class OEAMIDOCGKA;
+class CNGHHJFHABD;
 
-#define MOLEMOLE_UISOCIALCIRCLEINTERKNOTROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x166DB120)
+#define MOLEMOLE_UISOCIALCIRCLEINTERKNOTROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1BD800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleInterKnotRowWidgetController_Data_TypeDefinitionIndex = 42299;
+	inline static constexpr unsigned int UISocialCircleInterKnotRowWidgetController_Data_TypeDefinitionIndex = 64081;
 
 	class UISocialCircleInterKnotRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::OEAMIDOCGKA* Template; // 0x10
+		::CNGHHJFHABD* Template; // 0x10
 
 		::System::Void _ctor()
 		{

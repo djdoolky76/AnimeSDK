@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CASETEST_REMOTELABELTEXTATTRIBUTE_GET_LABEL_OFFSET UNITYSDK_OFFSET(0x11A53DB0)
-#define MOLEMOLE_CASETEST_REMOTELABELTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x11A53DC0)
+#define MOLEMOLE_CASETEST_REMOTELABELTEXTATTRIBUTE_GET_LABEL_OFFSET UNITYSDK_OFFSET(0x12353A10)
+#define MOLEMOLE_CASETEST_REMOTELABELTEXTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x12353A20)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int RemoteLabelTextAttribute_TypeDefinitionIndex = 57325;
+	inline static constexpr unsigned int RemoteLabelTextAttribute_TypeDefinitionIndex = 70487;
 
 	class RemoteLabelTextAttribute : public ::System::Attribute
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int Class_1_B563C754644AB54D_TypeDefinitionIndex = 6945;
+inline static constexpr unsigned int Class_1_B563C754644AB54D_TypeDefinitionIndex = 6948;
 
 enum class Class_1_B563C754644AB54D : ::System::Int32
 {

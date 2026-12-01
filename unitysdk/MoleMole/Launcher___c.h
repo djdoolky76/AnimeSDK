@@ -10,54 +10,54 @@ namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_LAUNCHER___C_DMBPBDJOFMM_OFFSET UNITYSDK_OFFSET(0x119266C0)
-#define MOLEMOLE_LAUNCHER___C_FJACCIAMNEH_OFFSET UNITYSDK_OFFSET(0x11926740)
-#define MOLEMOLE_LAUNCHER___C_IOAEDFLHFBC_OFFSET UNITYSDK_OFFSET(0x119265E0)
-#define MOLEMOLE_LAUNCHER___C_MNMEFKHCIFB_OFFSET UNITYSDK_OFFSET(0x119261F0)
-#define MOLEMOLE_LAUNCHER___C_MPKGKNHEILE_OFFSET UNITYSDK_OFFSET(0x119267C0)
-#define MOLEMOLE_LAUNCHER___C_NBKPHHPPPOI_OFFSET UNITYSDK_OFFSET(0x11926270)
-#define MOLEMOLE_LAUNCHER___C_PHFCAKNDLNO_OFFSET UNITYSDK_OFFSET(0x11926650)
-#define MOLEMOLE_LAUNCHER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x119261A0)
-#define MOLEMOLE_LAUNCHER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x119261E0)
+#define MOLEMOLE_LAUNCHER___C_ABGPMPGIMKG_OFFSET UNITYSDK_OFFSET(0x16E6C7B0)
+#define MOLEMOLE_LAUNCHER___C_CMCOBFEGLOC_OFFSET UNITYSDK_OFFSET(0x16E6CC20)
+#define MOLEMOLE_LAUNCHER___C_EOIHPBOFODD_OFFSET UNITYSDK_OFFSET(0x16E6C6D0)
+#define MOLEMOLE_LAUNCHER___C_FNIMGLKHCEM_OFFSET UNITYSDK_OFFSET(0x16E6CCA0)
+#define MOLEMOLE_LAUNCHER___C_GPNICFFLKAG_OFFSET UNITYSDK_OFFSET(0x16E6CBA0)
+#define MOLEMOLE_LAUNCHER___C_NIPJPOILIEG_OFFSET UNITYSDK_OFFSET(0x16E6CB20)
+#define MOLEMOLE_LAUNCHER___C_PKHNOIHOKKA_OFFSET UNITYSDK_OFFSET(0x16E6C740)
+#define MOLEMOLE_LAUNCHER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x16E6C680)
+#define MOLEMOLE_LAUNCHER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x16E6C6C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int Launcher___c_TypeDefinitionIndex = 40908;
+	inline static constexpr unsigned int Launcher___c_TypeDefinitionIndex = 88502;
 
 	class Launcher___c : public ::System::Object
 	{
 	public:
+		static ::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*>** StaticGet___9__45_5()
+		{
+			return (::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x41C30);
+		}
+		static ::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*>** StaticGet___9__45_2()
+		{
+			return (::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x41C38);
+		}
+		static ::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*>** StaticGet___9__45_1()
+		{
+			return (::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x41C40);
+		}
+		static ::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*>** StaticGet___9__45_0()
+		{
+			return (::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x41C48);
+		}
+		static ::System::Action** StaticGet___9__55_0()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x41C50);
+		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x3EA80);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x41C58);
 		}
-		static ::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*>** StaticGet___9__44_3()
+		static ::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*>** StaticGet___9__45_3()
 		{
-			return (::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x3EA88);
+			return (::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x41C60);
 		}
-		static ::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*>** StaticGet___9__44_2()
+		static ::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*>** StaticGet___9__45_4()
 		{
-			return (::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x3EA90);
-		}
-		static ::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*>** StaticGet___9__44_5()
-		{
-			return (::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x3EA98);
-		}
-		static ::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*>** StaticGet___9__44_0()
-		{
-			return (::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x3EAA0);
-		}
-		static ::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*>** StaticGet___9__44_1()
-		{
-			return (::System::Action_1<::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x3EAA8);
-		}
-		static ::System::Action** StaticGet___9__54_0()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x3EAB0);
-		}
-		static ::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*>** StaticGet___9__44_4()
-		{
-			return (::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x3EAB8);
+			return (::System::Func_1<::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*>**)Il2CppClass::FromTypeDefinitionIndex(Launcher___c_TypeDefinitionIndex)->GetStaticField(0x41C68);
 		}
 
 		static ::System::Void _cctor()
@@ -70,39 +70,39 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Void MNMEFKHCIFB(::System::Collections::Generic::List_1<::UnityEngine::UIVertex>* DJLOKMMLFJC)
+		::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>* EOIHPBOFODD()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_MNMEFKHCIFB_OFFSET))(this, DJLOKMMLFJC);
+			return ((::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_EOIHPBOFODD_OFFSET))(this);
 		}
 
-		::System::Void NBKPHHPPPOI()
+		::System::Collections::Generic::List_1<::UnityEngine::UIVertex>* PKHNOIHOKKA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_NBKPHHPPPOI_OFFSET))(this);
+			return ((::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_PKHNOIHOKKA_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::UnityEngine::UIVertex>* IOAEDFLHFBC()
+		::System::Void ABGPMPGIMKG()
 		{
-			return ((::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_IOAEDFLHFBC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_ABGPMPGIMKG_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>* PHFCAKNDLNO()
+		::System::Void NIPJPOILIEG(::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>* EFLDMFCPIEJ)
 		{
-			return ((::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_PHFCAKNDLNO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_NIPJPOILIEG_OFFSET))(this, EFLDMFCPIEJ);
 		}
 
-		::System::Void DMBPBDJOFMM(::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>* DJLOKMMLFJC)
+		::System::Void GPNICFFLKAG(::System::Collections::Generic::List_1<::UnityEngine::UIVertex>* EFLDMFCPIEJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_DMBPBDJOFMM_OFFSET))(this, DJLOKMMLFJC);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::UIVertex>*))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_GPNICFFLKAG_OFFSET))(this, EFLDMFCPIEJ);
 		}
 
-		::System::Void FJACCIAMNEH(::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>* DJLOKMMLFJC)
+		::System::Void CMCOBFEGLOC(::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>* EFLDMFCPIEJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_FJACCIAMNEH_OFFSET))(this, DJLOKMMLFJC);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_CMCOBFEGLOC_OFFSET))(this, EFLDMFCPIEJ);
 		}
 
-		::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>* MPKGKNHEILE()
+		::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>* FNIMGLKHCEM()
 		{
-			return ((::System::Collections::Generic::List_1<::UnityEngine::UICharInfo>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_MPKGKNHEILE_OFFSET))(this);
+			return ((::System::Collections::Generic::List_1<::UnityEngine::UILineInfo>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LAUNCHER___C_FNIMGLKHCEM_OFFSET))(this);
 		}
 	};
 }

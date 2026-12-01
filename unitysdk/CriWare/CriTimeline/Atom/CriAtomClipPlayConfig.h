@@ -4,11 +4,11 @@
 
 namespace CriWare::CriTimeline::Atom { class CriAtomClipBase; }
 
-#define CRIWARE_CRITIMELINE_ATOM_CRIATOMCLIPPLAYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x9ACC60)
+#define CRIWARE_CRITIMELINE_ATOM_CRIATOMCLIPPLAYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xA31A50)
 
 namespace CriWare::CriTimeline::Atom
 {
-	inline static constexpr unsigned int CriAtomClipPlayConfig_TypeDefinitionIndex = 34587;
+	inline static constexpr unsigned int CriAtomClipPlayConfig_TypeDefinitionIndex = 35495;
 
 	struct alignas(8) CriAtomClipPlayConfig
 	{

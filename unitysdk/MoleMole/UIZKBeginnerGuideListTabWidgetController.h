@@ -1,0 +1,100 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GILMMOMHFOJ.h"
+#include "unitysdk/MoleMole/ScrollViewItemWidgetController.h"
+
+class ILIPDONJIMM;
+namespace MoleMole { class UIControlReference; }
+namespace System { class Object; }
+namespace System { template <typename T> class Func_1; }
+
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_CIGDIDPBDGM_OFFSET UNITYSDK_OFFSET(0x13FB32E0)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_NBLLOOBKPOF_OFFSET UNITYSDK_OFFSET(0x13FB2D20)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x13FB2130)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_ONITEMSELECT_OFFSET UNITYSDK_OFFSET(0x13FB2EF0)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x13FB24C0)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x13FB2F70)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x13FB21C0)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x13FB2FF0)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x13FB3000)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER___BASE_ONITEMSELECT_OFFSET UNITYSDK_OFFSET(0x13FB3090)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x13FB3120)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x13FB31C0)
+#define MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x13FB3250)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIZKBeginnerGuideListTabWidgetController_TypeDefinitionIndex = 75007;
+
+	class UIZKBeginnerGuideListTabWidgetController : public ::MoleMole::ScrollViewItemWidgetController
+	{
+	public:
+		::ILIPDONJIMM* _view; // 0x2E8
+		::System::Int32 INPKKKCABOG; // 0x2F0
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnCreateView(::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_ONCREATEVIEW_OFFSET))(this, controlReference);
+		}
+
+		::System::Void OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void OnScrollItemUpdate(::System::Int32 index, ::System::Object* data, ::System::Boolean init)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET))(this, index, data, init);
+		}
+
+		::System::Void OnItemSelect(::System::Boolean isSelect)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_ONITEMSELECT_OFFSET))(this, isSelect);
+		}
+
+		::System::Void OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void __base_OnCreateView(::MoleMole::UIControlReference* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnItemSelect(::System::Boolean P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER___BASE_ONITEMSELECT_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnScrollItemUpdate(::System::Int32 P0, ::System::Object* P1, ::System::Boolean P2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET))(this, P0, P1, P2);
+		}
+
+		::System::Void __base_OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void NBLLOOBKPOF()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_NBLLOOBKPOF_OFFSET))(this);
+		}
+
+		::MoleMole::ScrollViewItemWidgetController* CIGDIDPBDGM(::GILMMOMHFOJ IMCGCJCMEPO, ::System::Func_1<::MoleMole::UIControlReference*>* PLCEJIOOCBI)
+		{
+			return ((::MoleMole::ScrollViewItemWidgetController*(*)(::PVOID, ::GILMMOMHFOJ, ::System::Func_1<::MoleMole::UIControlReference*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZKBEGINNERGUIDELISTTABWIDGETCONTROLLER_CIGDIDPBDGM_OFFSET))(this, IMCGCJCMEPO, PLCEJIOOCBI);
+		}
+	};
+}

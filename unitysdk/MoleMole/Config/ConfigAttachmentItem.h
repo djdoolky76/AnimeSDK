@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGATTACHMENTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x19095790)
+#define MOLEMOLE_CONFIG_CONFIGATTACHMENTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D880280)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigAttachmentItem_TypeDefinitionIndex = 88444;
+	inline static constexpr unsigned int ConfigAttachmentItem_TypeDefinitionIndex = 75579;
 
 	class ConfigAttachmentItem : public ::System::Object
 	{

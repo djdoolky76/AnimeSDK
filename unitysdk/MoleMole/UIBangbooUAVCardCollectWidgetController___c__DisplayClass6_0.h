@@ -5,12 +5,12 @@
 namespace MoleMole { class UIBangbooUAVCardCollectWidgetController; }
 namespace MoleMole { class UIGeneralToggleWidgetController; }
 
-#define MOLEMOLE_UIBANGBOOUAVCARDCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17ECD660)
-#define MOLEMOLE_UIBANGBOOUAVCARDCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS6_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x17ECD670)
+#define MOLEMOLE_UIBANGBOOUAVCARDCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B345470)
+#define MOLEMOLE_UIBANGBOOUAVCARDCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS6_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1B345480)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooUAVCardCollectWidgetController___c__DisplayClass6_0_TypeDefinitionIndex = 69679;
+	inline static constexpr unsigned int UIBangbooUAVCardCollectWidgetController___c__DisplayClass6_0_TypeDefinitionIndex = 87225;
 
 	class UIBangbooUAVCardCollectWidgetController___c__DisplayClass6_0 : public ::System::Object
 	{

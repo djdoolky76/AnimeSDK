@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class IBKCEJHDLOG_EDEKMDCNPKP;
+class MFIDDLNDCMG;
+class PCACDBPHGPJ;
+namespace DG::Tweening { class TweenCallback; }
+
+#define MFIDDLNDCMG_MMOPPHPCMOB_DBDECJAGMHG_OFFSET UNITYSDK_OFFSET(0x13DC9FD0)
+#define MFIDDLNDCMG_MMOPPHPCMOB_FGNPFGJOFPG_OFFSET UNITYSDK_OFFSET(0x13DCA110)
+#define MFIDDLNDCMG_MMOPPHPCMOB_IHKLBKBOFGN_OFFSET UNITYSDK_OFFSET(0x13DC8AC0)
+#define MFIDDLNDCMG_MMOPPHPCMOB_LCHJNBGABKL_OFFSET UNITYSDK_OFFSET(0x13DC8FA0)
+#define MFIDDLNDCMG_MMOPPHPCMOB_NJFPMOEGGDH_OFFSET UNITYSDK_OFFSET(0x13DC9D60)
+#define MFIDDLNDCMG_MMOPPHPCMOB_PGNNAOPCGMN_OFFSET UNITYSDK_OFFSET(0x13DC8D30)
+#define MFIDDLNDCMG_MMOPPHPCMOB__CTOR_OFFSET UNITYSDK_OFFSET(0x13DC8AB0)
+
+inline static constexpr unsigned int MFIDDLNDCMG_MMOPPHPCMOB_TypeDefinitionIndex = 79779;
+
+class MFIDDLNDCMG_MMOPPHPCMOB : public ::System::Object
+{
+public:
+	::PCACDBPHGPJ* HBJOMBHDEDL; // 0x10
+	::DG::Tweening::TweenCallback* GDOGEABLGGD; // 0x18
+	::IBKCEJHDLOG_EDEKMDCNPKP* BIPNINAJHBB; // 0x20
+	::DG::Tweening::TweenCallback* ACODFGONEJA; // 0x28
+	::DG::Tweening::TweenCallback* DKNPACKFMGM; // 0x30
+	::DG::Tweening::TweenCallback* CCGLIINOLOE; // 0x38
+	::MFIDDLNDCMG* FNBOEMNMCMG; // 0x40
+	::DG::Tweening::TweenCallback* KMECDLDDEBF; // 0x48
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MFIDDLNDCMG_MMOPPHPCMOB__CTOR_OFFSET))(this);
+	}
+
+	::System::Void IHKLBKBOFGN()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MFIDDLNDCMG_MMOPPHPCMOB_IHKLBKBOFGN_OFFSET))(this);
+	}
+
+	::System::Void PGNNAOPCGMN()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MFIDDLNDCMG_MMOPPHPCMOB_PGNNAOPCGMN_OFFSET))(this);
+	}
+
+	::System::Void LCHJNBGABKL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MFIDDLNDCMG_MMOPPHPCMOB_LCHJNBGABKL_OFFSET))(this);
+	}
+
+	::System::Void NJFPMOEGGDH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MFIDDLNDCMG_MMOPPHPCMOB_NJFPMOEGGDH_OFFSET))(this);
+	}
+
+	::System::Void DBDECJAGMHG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MFIDDLNDCMG_MMOPPHPCMOB_DBDECJAGMHG_OFFSET))(this);
+	}
+
+	::System::Void FGNPFGJOFPG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MFIDDLNDCMG_MMOPPHPCMOB_FGNPFGJOFPG_OFFSET))(this);
+	}
+};

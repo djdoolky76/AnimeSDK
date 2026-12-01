@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int PushBoxGameView___c__DisplayClass28_1_TypeDefinitionIndex = 61726;
+inline static constexpr unsigned int PushBoxGameView___c__DisplayClass28_1_TypeDefinitionIndex = 73008;
 
 template <typename T>
 struct alignas(4) PushBoxGameView___c__DisplayClass28_1

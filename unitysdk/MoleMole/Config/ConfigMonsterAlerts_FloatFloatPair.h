@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_FLOATFLOATPAIR__CTOR_1_OFFSET UNITYSDK_OFFSET(0x192A0FF0)
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_FLOATFLOATPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x192A0FE0)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_FLOATFLOATPAIR__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1BC9F980)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_FLOATFLOATPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC9F970)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMonsterAlerts_FloatFloatPair_TypeDefinitionIndex = 85198;
+	inline static constexpr unsigned int ConfigMonsterAlerts_FloatFloatPair_TypeDefinitionIndex = 83161;
 
 	class ConfigMonsterAlerts_FloatFloatPair : public ::System::Object
 	{

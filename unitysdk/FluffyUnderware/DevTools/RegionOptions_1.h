@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int RegionOptions_1_TypeDefinitionIndex = 28416;
+	inline static constexpr unsigned int RegionOptions_1_TypeDefinitionIndex = 29312;
 
 	template <typename T>
 	struct alignas(8) RegionOptions_1

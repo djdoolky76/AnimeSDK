@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FMLCBOMNCIH.h"
+
+namespace System { class String; }
+template <typename T> class CNGIJOCBEKP_1;
+
+#define FNFIGNAIHFG_AOMOFJPKLFK_OFFSET UNITYSDK_OFFSET(0x1F8C7670)
+#define FNFIGNAIHFG_DEPDPONIHBG_OFFSET UNITYSDK_OFFSET(0x1F8C7620)
+#define FNFIGNAIHFG_JHECHFCKGGB_OFFSET UNITYSDK_OFFSET(0x1F8C7660)
+#define FNFIGNAIHFG_OIPBDEDPFFK_OFFSET UNITYSDK_OFFSET(0x1F8C76B0)
+#define FNFIGNAIHFG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C7F90)
+
+inline static constexpr unsigned int FNFIGNAIHFG_TypeDefinitionIndex = 97876;
+
+class FNFIGNAIHFG
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FNFIGNAIHFG__CTOR_OFFSET))(this);
+	}
+
+	::System::String* DEPDPONIHBG()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + FNFIGNAIHFG_DEPDPONIHBG_OFFSET))(this);
+	}
+
+	::System::Int32 JHECHFCKGGB()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FNFIGNAIHFG_JHECHFCKGGB_OFFSET))(this);
+	}
+
+	::CNGIJOCBEKP_1<::FMLCBOMNCIH>* AOMOFJPKLFK()
+	{
+		return ((::CNGIJOCBEKP_1<::FMLCBOMNCIH>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FNFIGNAIHFG_AOMOFJPKLFK_OFFSET))(this);
+	}
+
+	static ::CNGIJOCBEKP_1<::FMLCBOMNCIH>* OIPBDEDPFFK()
+	{
+		return ((::CNGIJOCBEKP_1<::FMLCBOMNCIH>*(*)())((::PBYTE)hIl2Cpp + FNFIGNAIHFG_OIPBDEDPFFK_OFFSET))();
+	}
+};

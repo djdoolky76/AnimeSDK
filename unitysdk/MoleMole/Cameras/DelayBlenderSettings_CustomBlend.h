@@ -6,7 +6,7 @@
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int DelayBlenderSettings_CustomBlend_TypeDefinitionIndex = 56219;
+	inline static constexpr unsigned int DelayBlenderSettings_CustomBlend_TypeDefinitionIndex = 88933;
 
 	struct alignas(4) DelayBlenderSettings_CustomBlend
 	{

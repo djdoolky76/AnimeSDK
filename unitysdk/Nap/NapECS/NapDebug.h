@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define NAP_NAPECS_NAPDEBUG_VERYIMPORTANTERROR_OFFSET UNITYSDK_OFFSET(0x1CE07300)
-#define NAP_NAPECS_NAPDEBUG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE22360)
+#define NAP_NAPECS_NAPDEBUG_VERYIMPORTANTERROR_OFFSET UNITYSDK_OFFSET(0x1E420DF0)
+#define NAP_NAPECS_NAPDEBUG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E43BE50)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int NapDebug_TypeDefinitionIndex = 35934;
+	inline static constexpr unsigned int NapDebug_TypeDefinitionIndex = 36848;
 
 	class NapDebug : public ::System::Object
 	{

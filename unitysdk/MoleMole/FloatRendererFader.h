@@ -6,20 +6,20 @@ namespace System { class String; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_FLOATRENDERERFADER_AKLMDHKIFNB_OFFSET UNITYSDK_OFFSET(0x103FCC10)
-#define MOLEMOLE_FLOATRENDERERFADER_BBOMJDBNHIC_OFFSET UNITYSDK_OFFSET(0x103FD610)
-#define MOLEMOLE_FLOATRENDERERFADER_CBCPMNENKOK_OFFSET UNITYSDK_OFFSET(0x103FCE20)
-#define MOLEMOLE_FLOATRENDERERFADER_CMFOIAAGPFL_OFFSET UNITYSDK_OFFSET(0x103FDA10)
-#define MOLEMOLE_FLOATRENDERERFADER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x103FD120)
-#define MOLEMOLE_FLOATRENDERERFADER_DPIHOJBBGLA_OFFSET UNITYSDK_OFFSET(0x103FDE70)
-#define MOLEMOLE_FLOATRENDERERFADER_JIKGIBBPHFF_OFFSET UNITYSDK_OFFSET(0x103FDAB0)
-#define MOLEMOLE_FLOATRENDERERFADER_NPOLNFDBOOD_OFFSET UNITYSDK_OFFSET(0x103FCF30)
-#define MOLEMOLE_FLOATRENDERERFADER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x103FD200)
-#define MOLEMOLE_FLOATRENDERERFADER__CTOR_OFFSET UNITYSDK_OFFSET(0x103FD600)
+#define MOLEMOLE_FLOATRENDERERFADER_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x1183AB00)
+#define MOLEMOLE_FLOATRENDERERFADER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x11839DB0)
+#define MOLEMOLE_FLOATRENDERERFADER_EIJGNALLCJF_OFFSET UNITYSDK_OFFSET(0x118398A0)
+#define MOLEMOLE_FLOATRENDERERFADER_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x1183A700)
+#define MOLEMOLE_FLOATRENDERERFADER_LHNHHEDFPIK_OFFSET UNITYSDK_OFFSET(0x1183A660)
+#define MOLEMOLE_FLOATRENDERERFADER_MJFFEDNAHNC_OFFSET UNITYSDK_OFFSET(0x1183A2A0)
+#define MOLEMOLE_FLOATRENDERERFADER_NDFJFDHPGIP_OFFSET UNITYSDK_OFFSET(0x11839AB0)
+#define MOLEMOLE_FLOATRENDERERFADER_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x11839BC0)
+#define MOLEMOLE_FLOATRENDERERFADER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x11839E90)
+#define MOLEMOLE_FLOATRENDERERFADER__CTOR_OFFSET UNITYSDK_OFFSET(0x1183A290)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FloatRendererFader_TypeDefinitionIndex = 74832;
+	inline static constexpr unsigned int FloatRendererFader_TypeDefinitionIndex = 63732;
 
 	class FloatRendererFader : public ::MoleMole::RendererFader
 	{
@@ -33,19 +33,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER__CTOR_OFFSET))(this);
 		}
 
-		::System::Void AKLMDHKIFNB(::UnityEngine::MaterialPropertyBlock*& POJEDACFDOF, ::System::Single IMLLDOHDCNC)
+		::System::Void EIJGNALLCJF(::UnityEngine::MaterialPropertyBlock*& ECBMHIJAHHI, ::System::Single FMFNCMCILOL)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::MaterialPropertyBlock*&, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_AKLMDHKIFNB_OFFSET))(this, POJEDACFDOF, IMLLDOHDCNC);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::MaterialPropertyBlock*&, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_EIJGNALLCJF_OFFSET))(this, ECBMHIJAHHI, FMFNCMCILOL);
 		}
 
-		::System::Void CBCPMNENKOK(::UnityEngine::MaterialPropertyBlock*& POJEDACFDOF, ::System::Single IMLLDOHDCNC)
+		::System::Void NDFJFDHPGIP(::UnityEngine::MaterialPropertyBlock*& ECBMHIJAHHI, ::System::Single FMFNCMCILOL)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::MaterialPropertyBlock*&, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_CBCPMNENKOK_OFFSET))(this, POJEDACFDOF, IMLLDOHDCNC);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::MaterialPropertyBlock*&, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_NDFJFDHPGIP_OFFSET))(this, ECBMHIJAHHI, FMFNCMCILOL);
 		}
 
-		::System::Void NPOLNFDBOOD(::UnityEngine::MaterialPropertyBlock*& POJEDACFDOF)
+		::System::Void OCBKAGJIFII(::UnityEngine::MaterialPropertyBlock*& ECBMHIJAHHI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::MaterialPropertyBlock*&))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_NPOLNFDBOOD_OFFSET))(this, POJEDACFDOF);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::MaterialPropertyBlock*&))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_OCBKAGJIFII_OFFSET))(this, ECBMHIJAHHI);
 		}
 
 		::System::Void Dispose()
@@ -58,24 +58,24 @@ namespace MoleMole
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_TOSTRING_OFFSET))(this);
 		}
 
-		::System::Void BBOMJDBNHIC(::UnityEngine::Renderer* DLGEGIHPJLD, ::System::Int32 JBEOJJKEGGI, ::System::String* BGJOPBCCMOC, ::System::Single PIPHENBKPND, ::System::Boolean LJDNCEDHCGF)
+		::System::Void MJFFEDNAHNC(::System::Int32 DGAMMLIOJAD, ::System::Single NOMGLEPNDEJ, ::System::Boolean KEFGBCPJEBE)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Renderer*, ::System::Int32, ::System::String*, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_BBOMJDBNHIC_OFFSET))(this, DLGEGIHPJLD, JBEOJJKEGGI, BGJOPBCCMOC, PIPHENBKPND, LJDNCEDHCGF);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_MJFFEDNAHNC_OFFSET))(this, DGAMMLIOJAD, NOMGLEPNDEJ, KEFGBCPJEBE);
 		}
 
-		::System::Void CMFOIAAGPFL()
+		::System::Void LHNHHEDFPIK()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_CMFOIAAGPFL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_LHNHHEDFPIK_OFFSET))(this);
 		}
 
-		::System::Void JIKGIBBPHFF(::System::Int32 DABJIHHDFNO, ::System::Single PIPHENBKPND, ::System::Boolean LJDNCEDHCGF)
+		::System::Void KBMCCJFGBFI(::UnityEngine::Renderer* BNIMFEOMNEP, ::System::Int32 INGKOAAOEAH, ::System::String* MHHECCPBKIE, ::System::Single NOMGLEPNDEJ, ::System::Boolean KEFGBCPJEBE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_JIKGIBBPHFF_OFFSET))(this, DABJIHHDFNO, PIPHENBKPND, LJDNCEDHCGF);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Renderer*, ::System::Int32, ::System::String*, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_KBMCCJFGBFI_OFFSET))(this, BNIMFEOMNEP, INGKOAAOEAH, MHHECCPBKIE, NOMGLEPNDEJ, KEFGBCPJEBE);
 		}
 
-		::System::String* DPIHOJBBGLA()
+		::System::String* BAFJFFOCDAC()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_DPIHOJBBGLA_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOATRENDERERFADER_BAFJFFOCDAC_OFFSET))(this);
 		}
 	};
 }

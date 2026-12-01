@@ -2,6 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Cysharp/Threading/Tasks/PlayerLoopTiming.h"
 #include "unitysdk/System/Object.h"
+#include "unitysdk/Unity/Profiling/ProfilerMarker.h"
 #include "unitysdk/Cysharp/Threading/Tasks/UniTask.h"
 #include "unitysdk/Cysharp/Threading/Tasks/UniTaskVoid.h"
 #include "unitysdk/System/Threading/CancellationToken.h"
@@ -13,35 +14,45 @@ namespace System::Threading { class CancellationTokenSource; }
 namespace UnityEngine { class Coroutine; }
 namespace UnityEngine { class Transform; }
 
-#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_CALCULATECAMERAPOSITION_OFFSET UNITYSDK_OFFSET(0x16890370)
-#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_GET_ISTICKING_OFFSET UNITYSDK_OFFSET(0x16890560)
-#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_ONCLICKSWITCH_OFFSET UNITYSDK_OFFSET(0x16890250)
-#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_REGONSWITCHCOMPLETE_OFFSET UNITYSDK_OFFSET(0x16890150)
-#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_REGONSWITCHSTART_OFFSET UNITYSDK_OFFSET(0x168901A0)
-#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_SETCAMERAANDVIEWTARGET_OFFSET UNITYSDK_OFFSET(0x168901F0)
-#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_SWITCHCAMERA_OFFSET UNITYSDK_OFFSET(0x168902C0)
-#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_UPDATE_OFFSET UNITYSDK_OFFSET(0x168904F0)
-#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_WAITUNTILTIMECURSOR_OFFSET UNITYSDK_OFFSET(0x16890420)
-#define CONFIGCAMERASPHERICALCOORDINATESWITCHER__CTOR_OFFSET UNITYSDK_OFFSET(0x16890570)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_CALCULATECAMERAPOSITION_OFFSET UNITYSDK_OFFSET(0x192DBA20)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_GET_ISTICKING_OFFSET UNITYSDK_OFFSET(0x192DBC20)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_ONCLICKSWITCH_OFFSET UNITYSDK_OFFSET(0x192DB900)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_REGONSWITCHCOMPLETE_OFFSET UNITYSDK_OFFSET(0x192DB800)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_REGONSWITCHSTART_OFFSET UNITYSDK_OFFSET(0x192DB850)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_SETCAMERAANDVIEWTARGET_OFFSET UNITYSDK_OFFSET(0x192DB8A0)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_SWITCHCAMERA_OFFSET UNITYSDK_OFFSET(0x192DB970)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_UPDATE_OFFSET UNITYSDK_OFFSET(0x192DBBB0)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER_WAITUNTILTIMECURSOR_OFFSET UNITYSDK_OFFSET(0x192DBAD0)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER__CCTOR_OFFSET UNITYSDK_OFFSET(0x192DBC40)
+#define CONFIGCAMERASPHERICALCOORDINATESWITCHER__CTOR_OFFSET UNITYSDK_OFFSET(0x192DBC30)
 
-inline static constexpr unsigned int ConfigCameraSphericalCoordinateSwitcher_TypeDefinitionIndex = 40338;
+inline static constexpr unsigned int ConfigCameraSphericalCoordinateSwitcher_TypeDefinitionIndex = 79709;
 
 class ConfigCameraSphericalCoordinateSwitcher : public ::System::Object
 {
 public:
-	::UnityEngine::Transform* m_viewTarget; // 0x10
-	::System::Threading::CancellationTokenSource* m_originalSource; // 0x18
-	::System::Action* m_onSwitchComplete; // 0x20
-	::UnityEngine::Transform* m_cam; // 0x28
-	::System::Action* m_onSwitchStart; // 0x30
-	::MoleMole::Config::PlayerAccessoryTabData* m_prevConfigID; // 0x38
-	::UnityEngine::Coroutine* m_switchCoroutine; // 0x40
+	static ::Unity::Profiling::ProfilerMarker* StaticGet_s_UniTaskCallback_6ED449BC_L134_P5118()
+	{
+		return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(ConfigCameraSphericalCoordinateSwitcher_TypeDefinitionIndex)->GetStaticField(0x156F0);
+	}
+	::UnityEngine::Coroutine* m_switchCoroutine; // 0x10
+	::UnityEngine::Transform* m_viewTarget; // 0x18
+	::UnityEngine::Transform* m_cam; // 0x20
+	::System::Action* m_onSwitchComplete; // 0x28
+	::MoleMole::Config::PlayerAccessoryTabData* m_prevConfigID; // 0x30
+	::System::Action* m_onSwitchStart; // 0x38
+	::System::Threading::CancellationTokenSource* m_originalSource; // 0x40
 	::System::Single m_curTimeCursor; // 0x48
 	::System::Boolean m_isTicking; // 0x4C
 
 	::System::Void _ctor()
 	{
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CONFIGCAMERASPHERICALCOORDINATESWITCHER__CTOR_OFFSET))(this);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + CONFIGCAMERASPHERICALCOORDINATESWITCHER__CCTOR_OFFSET))();
 	}
 
 	::System::Void RegOnSwitchComplete(::System::Action* onSwitchComplete)

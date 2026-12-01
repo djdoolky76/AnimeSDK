@@ -4,7 +4,7 @@
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FNameEntry__Storage_e__FixedBuffer_TypeDefinitionIndex = 8937;
+	inline static constexpr unsigned int FNameEntry__Storage_e__FixedBuffer_TypeDefinitionIndex = 8793;
 
 	struct alignas(4) FNameEntry__Storage_e__FixedBuffer
 	{

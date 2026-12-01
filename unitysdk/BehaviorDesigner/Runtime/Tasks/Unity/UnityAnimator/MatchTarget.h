@@ -11,31 +11,31 @@ namespace BehaviorDesigner::Runtime { class SharedVector3; }
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class GameObject; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET_ONRESET_OFFSET UNITYSDK_OFFSET(0x1FDB3F40)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET_ONSTART_OFFSET UNITYSDK_OFFSET(0x1FDB3A70)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FDB3C00)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDB4010)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1FDB40B0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x1FDB4140)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FDB41D0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET_ONRESET_OFFSET UNITYSDK_OFFSET(0x21507BD0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET_ONSTART_OFFSET UNITYSDK_OFFSET(0x21507700)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x21507890)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x21507C90)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x21507D30)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x21507DC0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYANIMATOR_MATCHTARGET___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x21507E50)
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::UnityAnimator
 {
-	inline static constexpr unsigned int MatchTarget_TypeDefinitionIndex = 33998;
+	inline static constexpr unsigned int MatchTarget_TypeDefinitionIndex = 34906;
 
 	class MatchTarget : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::UnityEngine::Animator* animator; // 0x58
-		::BehaviorDesigner::Runtime::SharedQuaternion* matchRotation; // 0x60
-		::BehaviorDesigner::Runtime::SharedGameObject* targetGameObject; // 0x68
-		::UnityEngine::GameObject* prevGameObject; // 0x70
-		::BehaviorDesigner::Runtime::SharedVector3* matchPosition; // 0x78
+		::BehaviorDesigner::Runtime::SharedVector3* matchPosition; // 0x58
+		::UnityEngine::GameObject* prevGameObject; // 0x60
+		::UnityEngine::Animator* animator; // 0x68
+		::BehaviorDesigner::Runtime::SharedQuaternion* matchRotation; // 0x70
+		::BehaviorDesigner::Runtime::SharedGameObject* targetGameObject; // 0x78
 		::UnityEngine::AvatarTarget targetBodyPart; // 0x80
-		::UnityEngine::Vector3 weightMaskPosition; // 0x84
-		::System::Single startNormalizedTime; // 0x90
-		::System::Single targetNormalizedTime; // 0x94
-		::System::Single weightMaskRotation; // 0x98
+		::System::Single startNormalizedTime; // 0x84
+		::System::Single weightMaskRotation; // 0x88
+		::System::Single targetNormalizedTime; // 0x8C
+		::UnityEngine::Vector3 weightMaskPosition; // 0x90
 
 		::System::Void _ctor()
 		{

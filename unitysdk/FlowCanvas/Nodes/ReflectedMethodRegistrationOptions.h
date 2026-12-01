@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ReflectedMethodRegistrationOptions_TypeDefinitionIndex = 30531;
+	inline static constexpr unsigned int ReflectedMethodRegistrationOptions_TypeDefinitionIndex = 30300;
 
 	struct alignas(4) ReflectedMethodRegistrationOptions
 	{

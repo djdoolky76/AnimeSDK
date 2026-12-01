@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_BOOLSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0xFA89EC0)
+#define MOLEMOLE_BOOLSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12577930)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BoolSettingContext_TypeDefinitionIndex = 57149;
+	inline static constexpr unsigned int BoolSettingContext_TypeDefinitionIndex = 82483;
 
 	class BoolSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

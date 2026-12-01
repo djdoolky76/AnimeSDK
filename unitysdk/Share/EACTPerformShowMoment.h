@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EACTPerformShowMoment_TypeDefinitionIndex = 13701;
+	inline static constexpr unsigned int EACTPerformShowMoment_TypeDefinitionIndex = 14493;
 
 	enum class EACTPerformShowMoment : ::System::Int16
 	{

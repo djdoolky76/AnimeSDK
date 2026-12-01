@@ -5,12 +5,12 @@
 namespace MoleMole { class AbyssS2_GenRouteMapConfig; }
 namespace MoleMole { class AbyssS2_IMapGenerator; }
 
-#define MOLEMOLE_ABYSSS2_MAPGENERATORFACTORY_CREATEGENERATOR_OFFSET UNITYSDK_OFFSET(0x10790E60)
-#define MOLEMOLE_ABYSSS2_MAPGENERATORFACTORY_TEST_OFFSET UNITYSDK_OFFSET(0x10790E20)
+#define MOLEMOLE_ABYSSS2_MAPGENERATORFACTORY_CREATEGENERATOR_OFFSET UNITYSDK_OFFSET(0x1330D290)
+#define MOLEMOLE_ABYSSS2_MAPGENERATORFACTORY_TEST_OFFSET UNITYSDK_OFFSET(0x1330D250)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssS2_MapGeneratorFactory_TypeDefinitionIndex = 93064;
+	inline static constexpr unsigned int AbyssS2_MapGeneratorFactory_TypeDefinitionIndex = 82923;
 
 	class AbyssS2_MapGeneratorFactory : public ::System::Object
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_WATERGEN_VECTOR4INT__CTOR_OFFSET UNITYSDK_OFFSET(0x6C98D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WATERGEN_VECTOR4INT__CTOR_OFFSET UNITYSDK_OFFSET(0x749C20)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int WaterGen_Vector4Int_TypeDefinitionIndex = 26655;
+	inline static constexpr unsigned int WaterGen_Vector4Int_TypeDefinitionIndex = 27174;
 
 	struct alignas(4) WaterGen_Vector4Int
 	{

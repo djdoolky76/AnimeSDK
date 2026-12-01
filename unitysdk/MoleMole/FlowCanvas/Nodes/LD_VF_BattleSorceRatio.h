@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_VF_BATTLESORCERATIO_INVOKE_OFFSET UNITYSDK_OFFSET(0x180E9500)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_VF_BATTLESORCERATIO__CTOR_OFFSET UNITYSDK_OFFSET(0x180E96B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_VF_BATTLESORCERATIO_INVOKE_OFFSET UNITYSDK_OFFSET(0x1BCEE7F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_VF_BATTLESORCERATIO__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCEE9A0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_VF_BattleSorceRatio_TypeDefinitionIndex = 38599;
+	inline static constexpr unsigned int LD_VF_BattleSorceRatio_TypeDefinitionIndex = 41583;
 
 	class LD_VF_BattleSorceRatio
 	{

@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IDestroyable_TypeDefinitionIndex = 8557;
+	inline static constexpr unsigned int IDestroyable_TypeDefinitionIndex = 8706;
 
 	class IDestroyable
 	{

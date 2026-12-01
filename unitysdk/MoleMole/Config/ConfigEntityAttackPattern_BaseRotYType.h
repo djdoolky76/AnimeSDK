@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityAttackPattern_BaseRotYType_TypeDefinitionIndex = 52065;
+	inline static constexpr unsigned int ConfigEntityAttackPattern_BaseRotYType_TypeDefinitionIndex = 60488;
 
 	enum class ConfigEntityAttackPattern_BaseRotYType : ::System::Int32
 	{

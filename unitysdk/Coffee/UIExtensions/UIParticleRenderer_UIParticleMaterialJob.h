@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define COFFEE_UIEXTENSIONS_UIPARTICLERENDERER_UIPARTICLEMATERIALJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x8E4450)
+#define COFFEE_UIEXTENSIONS_UIPARTICLERENDERER_UIPARTICLEMATERIALJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x96A7C0)
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticleRenderer_UIParticleMaterialJob_TypeDefinitionIndex = 34412;
+	inline static constexpr unsigned int UIParticleRenderer_UIParticleMaterialJob_TypeDefinitionIndex = 35320;
 
 	struct alignas(4) UIParticleRenderer_UIParticleMaterialJob
 	{

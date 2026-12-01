@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_CAMERAROTATETOGGLESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C5AE070)
+#define MOLEMOLE_CAMERAROTATETOGGLESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x142B54C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraRotateToggleSettingContext_TypeDefinitionIndex = 48022;
+	inline static constexpr unsigned int CameraRotateToggleSettingContext_TypeDefinitionIndex = 91070;
 
 	class CameraRotateToggleSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

@@ -6,7 +6,7 @@ namespace UnityEngine::NAPRenderPipeline0 { class VolumeComponent; }
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int LerpItem_TypeDefinitionIndex = 6088;
+	inline static constexpr unsigned int LerpItem_TypeDefinitionIndex = 6091;
 
 	struct alignas(8) LerpItem
 	{

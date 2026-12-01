@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int PrimitiveArrayFormatter_1_TypeDefinitionIndex = 7491;
+	inline static constexpr unsigned int PrimitiveArrayFormatter_1_TypeDefinitionIndex = 7496;
 
 	template <typename T>
 	class PrimitiveArrayFormatter_1

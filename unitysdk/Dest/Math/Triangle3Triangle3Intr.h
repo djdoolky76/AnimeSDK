@@ -4,12 +4,12 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define DEST_MATH_TRIANGLE3TRIANGLE3INTR_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x97B410)
-#define DEST_MATH_TRIANGLE3TRIANGLE3INTR_SET_ITEM_OFFSET UNITYSDK_OFFSET(0x97B480)
+#define DEST_MATH_TRIANGLE3TRIANGLE3INTR_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x9FF5F0)
+#define DEST_MATH_TRIANGLE3TRIANGLE3INTR_SET_ITEM_OFFSET UNITYSDK_OFFSET(0x9FF660)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Triangle3Triangle3Intr_TypeDefinitionIndex = 34965;
+	inline static constexpr unsigned int Triangle3Triangle3Intr_TypeDefinitionIndex = 35873;
 
 	struct alignas(4) Triangle3Triangle3Intr
 	{

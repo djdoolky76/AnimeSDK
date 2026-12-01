@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CallableActionNode_1_TypeDefinitionIndex = 30455;
+	inline static constexpr unsigned int CallableActionNode_1_TypeDefinitionIndex = 30310;
 
 	template <typename T>
 	class CallableActionNode_1 : public ::FlowCanvas::Nodes::CallableActionNodeBase

@@ -4,9 +4,9 @@
 
 namespace System { class String; }
 
-#define _PRIVATEIMPLEMENTATIONDETAILS__434D5E56F5F750E3_COMPUTESTRINGHASH_OFFSET UNITYSDK_OFFSET(0x1F5F3430)
+#define _PRIVATEIMPLEMENTATIONDETAILS__434D5E56F5F750E3_COMPUTESTRINGHASH_OFFSET UNITYSDK_OFFSET(0x20CDA8E0)
 
-inline static constexpr unsigned int _PrivateImplementationDetails__434D5E56F5F750E3_TypeDefinitionIndex = 32569;
+inline static constexpr unsigned int _PrivateImplementationDetails__434D5E56F5F750E3_TypeDefinitionIndex = 33477;
 
 class _PrivateImplementationDetails__434D5E56F5F750E3 : public ::System::Object
 {

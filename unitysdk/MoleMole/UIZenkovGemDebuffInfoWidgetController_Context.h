@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CHALNAEKBPO;
+class LDPIDNDHDNA;
 
-#define MOLEMOLE_UIZENKOVGEMDEBUFFINFOWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1138FE90)
+#define MOLEMOLE_UIZENKOVGEMDEBUFFINFOWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13FBA100)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovGemDebuffInfoWidgetController_Context_TypeDefinitionIndex = 87211;
+	inline static constexpr unsigned int UIZenkovGemDebuffInfoWidgetController_Context_TypeDefinitionIndex = 89480;
 
 	class UIZenkovGemDebuffInfoWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CHALNAEKBPO* Config; // 0x28
+		::LDPIDNDHDNA* Config; // 0x28
 		::System::Int32 ZenkovItemID; // 0x30
 		::System::Int32 Stack; // 0x34
 

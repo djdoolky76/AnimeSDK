@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int Holder_1_TypeDefinitionIndex = 36343;
+	inline static constexpr unsigned int Holder_1_TypeDefinitionIndex = 37261;
 
 	template <typename T>
 	class Holder_1 : public ::System::Object

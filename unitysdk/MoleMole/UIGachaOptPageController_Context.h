@@ -1,20 +1,20 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/AOCIONKHABJ.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
-#include "unitysdk/OBKDGDPMJLH.h"
 #include "unitysdk/System/Nullable_1.h"
 
-#define MOLEMOLE_UIGACHAOPTPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18099A50)
+#define MOLEMOLE_UIGACHAOPTPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1940BA60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaOptPageController_Context_TypeDefinitionIndex = 74058;
+	inline static constexpr unsigned int UIGachaOptPageController_Context_TypeDefinitionIndex = 71717;
 
 	class UIGachaOptPageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Nullable_1<::OBKDGDPMJLH> InitialCustomizeType; // 0x28
-		::System::Int32 GachaID; // 0x30
+		::System::Int32 GachaID; // 0x28
+		::System::Nullable_1<::AOCIONKHABJ> InitialCustomizeType; // 0x2C
 
 		::System::Void _ctor()
 		{

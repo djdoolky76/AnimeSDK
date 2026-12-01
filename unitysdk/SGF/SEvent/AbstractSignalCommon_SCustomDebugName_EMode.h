@@ -3,7 +3,7 @@
 
 namespace SGF::SEvent
 {
-	inline static constexpr unsigned int AbstractSignalCommon_SCustomDebugName_EMode_TypeDefinitionIndex = 8421;
+	inline static constexpr unsigned int AbstractSignalCommon_SCustomDebugName_EMode_TypeDefinitionIndex = 8362;
 
 	enum class AbstractSignalCommon_SCustomDebugName_EMode : ::System::Int32
 	{

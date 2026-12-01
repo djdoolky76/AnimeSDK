@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIINLEVELQINGYIPANELCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__CTOR_OFFSET UNITYSDK_OFFSET(0x182E4210)
-#define MOLEMOLE_UIINLEVELQINGYIPANELCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__HANDLECUSTOMPROPERTY_B__2_OFFSET UNITYSDK_OFFSET(0x182E4220)
+#define MOLEMOLE_UIINLEVELQINGYIPANELCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19AF5A70)
+#define MOLEMOLE_UIINLEVELQINGYIPANELCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_1__HANDLECUSTOMPROPERTY_B__2_OFFSET UNITYSDK_OFFSET(0x19AF5A80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelQingYiPanelChildWindowController___c__DisplayClass18_1_TypeDefinitionIndex = 73111;
+	inline static constexpr unsigned int UIInLevelQingYiPanelChildWindowController___c__DisplayClass18_1_TypeDefinitionIndex = 55899;
 
 	template <typename T>
 	class UIInLevelQingYiPanelChildWindowController___c__DisplayClass18_1 : public ::System::Object

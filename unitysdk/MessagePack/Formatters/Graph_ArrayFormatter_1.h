@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int Graph_ArrayFormatter_1_TypeDefinitionIndex = 30902;
+	inline static constexpr unsigned int Graph_ArrayFormatter_1_TypeDefinitionIndex = 30519;
 
 	template <typename T>
 	class Graph_ArrayFormatter_1 : public ::System::Object

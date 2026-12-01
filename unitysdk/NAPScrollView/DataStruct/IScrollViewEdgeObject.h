@@ -3,7 +3,7 @@
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int IScrollViewEdgeObject_TypeDefinitionIndex = 81721;
+	inline static constexpr unsigned int IScrollViewEdgeObject_TypeDefinitionIndex = 93982;
 
 	class IScrollViewEdgeObject
 	{

@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOGLOBALTEXTURECONFIGPLUGIN_AWAKE_OFFSET UNITYSDK_OFFSET(0x1D6EED90)
-#define MONOGLOBALTEXTURECONFIGPLUGIN_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1D6EEF50)
-#define MONOGLOBALTEXTURECONFIGPLUGIN__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D6EF0D0)
-#define MONOGLOBALTEXTURECONFIGPLUGIN__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6EF070)
+#define MONOGLOBALTEXTURECONFIGPLUGIN_AWAKE_OFFSET UNITYSDK_OFFSET(0x1EBD73A0)
+#define MONOGLOBALTEXTURECONFIGPLUGIN_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1EBD7560)
+#define MONOGLOBALTEXTURECONFIGPLUGIN__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBD76E0)
+#define MONOGLOBALTEXTURECONFIGPLUGIN__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD7680)
 
-inline static constexpr unsigned int MonoGlobalTextureConfigPlugin_TypeDefinitionIndex = 26993;
+inline static constexpr unsigned int MonoGlobalTextureConfigPlugin_TypeDefinitionIndex = 27717;
 
 class MonoGlobalTextureConfigPlugin : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::System::Boolean* StaticGet_s_DisableDecalHeightMap()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MonoGlobalTextureConfigPlugin_TypeDefinitionIndex)->GetStaticField(0x6E30);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(MonoGlobalTextureConfigPlugin_TypeDefinitionIndex)->GetStaticField(0x7420);
 	}
 	static ::System::Int32* StaticGet_s_MaxAnisotropicSamplingLevel()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoGlobalTextureConfigPlugin_TypeDefinitionIndex)->GetStaticField(0x6E34);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoGlobalTextureConfigPlugin_TypeDefinitionIndex)->GetStaticField(0x7424);
 	}
 	::System::Int32 OldAnisotropicSamplingLevel; // 0x18
 	::System::Boolean disableDecalHeightMap; // 0x1C

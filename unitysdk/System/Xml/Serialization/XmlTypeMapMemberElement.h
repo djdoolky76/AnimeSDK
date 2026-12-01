@@ -8,10 +8,10 @@ namespace System::Xml::Serialization { class TypeData; }
 namespace System::Xml::Serialization { class XmlTypeMapElementInfo; }
 namespace System::Xml::Serialization { class XmlTypeMapElementInfoList; }
 
-#define SYSTEM_XML_SERIALIZATION_XMLTYPEMAPMEMBERELEMENT_FINDELEMENT_OFFSET UNITYSDK_OFFSET(0x1F654800)
-#define SYSTEM_XML_SERIALIZATION_XMLTYPEMAPMEMBERELEMENT_GET_ELEMENTINFO_OFFSET UNITYSDK_OFFSET(0x1F6546F0)
-#define SYSTEM_XML_SERIALIZATION_XMLTYPEMAPMEMBERELEMENT_SETCHOICE_OFFSET UNITYSDK_OFFSET(0x1F654FA0)
-#define SYSTEM_XML_SERIALIZATION_XMLTYPEMAPMEMBERELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F654690)
+#define SYSTEM_XML_SERIALIZATION_XMLTYPEMAPMEMBERELEMENT_FINDELEMENT_OFFSET UNITYSDK_OFFSET(0x20D4AE00)
+#define SYSTEM_XML_SERIALIZATION_XMLTYPEMAPMEMBERELEMENT_GET_ELEMENTINFO_OFFSET UNITYSDK_OFFSET(0x20D4ACF0)
+#define SYSTEM_XML_SERIALIZATION_XMLTYPEMAPMEMBERELEMENT_SETCHOICE_OFFSET UNITYSDK_OFFSET(0x20D4B5A0)
+#define SYSTEM_XML_SERIALIZATION_XMLTYPEMAPMEMBERELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x20D4AC90)
 
 namespace System::Xml::Serialization
 {
@@ -20,8 +20,8 @@ namespace System::Xml::Serialization
 	class XmlTypeMapMemberElement : public ::System::Xml::Serialization::XmlTypeMapMember
 	{
 	public:
-		::System::Xml::Serialization::XmlTypeMapElementInfoList* _elementInfo; // 0x50
-		::System::Xml::Serialization::TypeData* _choiceTypeData; // 0x58
+		::System::Xml::Serialization::TypeData* _choiceTypeData; // 0x50
+		::System::Xml::Serialization::XmlTypeMapElementInfoList* _elementInfo; // 0x58
 		::System::String* _choiceMember; // 0x60
 		::System::Boolean _isTextCollector; // 0x68
 

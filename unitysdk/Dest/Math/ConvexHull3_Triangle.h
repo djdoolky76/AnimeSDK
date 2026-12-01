@@ -4,31 +4,30 @@
 
 namespace Dest::Math { class Query3; }
 
-#define DEST_MATH_CONVEXHULL3_TRIANGLE_ATTACHTO_OFFSET UNITYSDK_OFFSET(0x1F212E90)
-#define DEST_MATH_CONVEXHULL3_TRIANGLE_DETACHFROM_OFFSET UNITYSDK_OFFSET(0x1F213CF0)
-#define DEST_MATH_CONVEXHULL3_TRIANGLE_GETADJ_OFFSET UNITYSDK_OFFSET(0x1F213CC0)
-#define DEST_MATH_CONVEXHULL3_TRIANGLE_GETSIGN_OFFSET UNITYSDK_OFFSET(0x1F213C40)
-#define DEST_MATH_CONVEXHULL3_TRIANGLE_GETV_OFFSET UNITYSDK_OFFSET(0x1F213D80)
-#define DEST_MATH_CONVEXHULL3_TRIANGLE_SETADJ_OFFSET UNITYSDK_OFFSET(0x1F213DA0)
-#define DEST_MATH_CONVEXHULL3_TRIANGLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F212E70)
+#define DEST_MATH_CONVEXHULL3_TRIANGLE_ATTACHTO_OFFSET UNITYSDK_OFFSET(0x20915A90)
+#define DEST_MATH_CONVEXHULL3_TRIANGLE_DETACHFROM_OFFSET UNITYSDK_OFFSET(0x209168F0)
+#define DEST_MATH_CONVEXHULL3_TRIANGLE_GETADJ_OFFSET UNITYSDK_OFFSET(0x209168C0)
+#define DEST_MATH_CONVEXHULL3_TRIANGLE_GETSIGN_OFFSET UNITYSDK_OFFSET(0x20916840)
+#define DEST_MATH_CONVEXHULL3_TRIANGLE_GETV_OFFSET UNITYSDK_OFFSET(0x20916980)
+#define DEST_MATH_CONVEXHULL3_TRIANGLE_SETADJ_OFFSET UNITYSDK_OFFSET(0x209169A0)
+#define DEST_MATH_CONVEXHULL3_TRIANGLE__CTOR_OFFSET UNITYSDK_OFFSET(0x20915A70)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int ConvexHull3_Triangle_TypeDefinitionIndex = 34905;
+	inline static constexpr unsigned int ConvexHull3_Triangle_TypeDefinitionIndex = 35813;
 
 	class ConvexHull3_Triangle : public ::System::Object
 	{
 	public:
-		::Dest::Math::ConvexHull3_Triangle* Adj1; // 0x10
-		::Dest::Math::ConvexHull3_Triangle* Adj2; // 0x18
-		::Dest::Math::ConvexHull3_Triangle* Adj0; // 0x20
-		::System::Boolean OnStack; // 0x28
-		::System::Byte _padding0[0x3];
-		::System::Int32 Time; // 0x2C
-		::System::Int32 Sign; // 0x30
-		::System::Int32 V0; // 0x34
+		::Dest::Math::ConvexHull3_Triangle* Adj2; // 0x10
+		::Dest::Math::ConvexHull3_Triangle* Adj0; // 0x18
+		::Dest::Math::ConvexHull3_Triangle* Adj1; // 0x20
+		::System::Int32 Sign; // 0x28
+		::System::Int32 V1; // 0x2C
+		::System::Int32 V0; // 0x30
+		::System::Int32 Time; // 0x34
 		::System::Int32 V2; // 0x38
-		::System::Int32 V1; // 0x3C
+		::System::Boolean OnStack; // 0x3C
 
 		::System::Void _ctor(::System::Int32 v0, ::System::Int32 v1, ::System::Int32 v2)
 		{

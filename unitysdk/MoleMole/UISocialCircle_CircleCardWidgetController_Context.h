@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISOCIALCIRCLE_CIRCLECARDWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15C71360)
+#define MOLEMOLE_UISOCIALCIRCLE_CIRCLECARDWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1871CF70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircle_CircleCardWidgetController_Context_TypeDefinitionIndex = 42123;
+	inline static constexpr unsigned int UISocialCircle_CircleCardWidgetController_Context_TypeDefinitionIndex = 55319;
 
 	class UISocialCircle_CircleCardWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

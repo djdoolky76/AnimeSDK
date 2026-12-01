@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Object.h"
 
-#define UNITYENGINE_MOTION_GET_AVERAGEDURATION_OFFSET UNITYSDK_OFFSET(0x20015480)
-#define UNITYENGINE_MOTION_GET_ISLOOPING_OFFSET UNITYSDK_OFFSET(0x20015490)
-#define UNITYENGINE_MOTION__CTOR_OFFSET UNITYSDK_OFFSET(0x20015430)
+#define UNITYENGINE_MOTION_GET_AVERAGEDURATION_OFFSET UNITYSDK_OFFSET(0x21792120)
+#define UNITYENGINE_MOTION_GET_ISLOOPING_OFFSET UNITYSDK_OFFSET(0x21792130)
+#define UNITYENGINE_MOTION__CTOR_OFFSET UNITYSDK_OFFSET(0x217920D0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int Motion_TypeDefinitionIndex = 6659;
+	inline static constexpr unsigned int Motion_TypeDefinitionIndex = 6662;
 
 	class Motion : public ::UnityEngine::Object
 	{

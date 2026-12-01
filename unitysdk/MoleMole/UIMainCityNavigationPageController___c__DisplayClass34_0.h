@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HCCEKKIMBNL;
+class MJLPGEKKHKA;
 
-#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS34_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186C1A80)
-#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS34_0__SELECTAREA_B__0_OFFSET UNITYSDK_OFFSET(0x186C1A90)
+#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS34_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C9EBCF0)
+#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS34_0__SELECTAREA_B__0_OFFSET UNITYSDK_OFFSET(0x1C9EBD00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityNavigationPageController___c__DisplayClass34_0_TypeDefinitionIndex = 80966;
+	inline static constexpr unsigned int UIMainCityNavigationPageController___c__DisplayClass34_0_TypeDefinitionIndex = 95361;
 
 	class UIMainCityNavigationPageController___c__DisplayClass34_0 : public ::System::Object
 	{
 	public:
-		::HCCEKKIMBNL* storeData; // 0x10
+		::MJLPGEKKHKA* storeData; // 0x10
 
 		::System::Void _ctor()
 		{

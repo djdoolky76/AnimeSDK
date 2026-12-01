@@ -12,7 +12,7 @@ namespace System { class Object; }
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int HierarchicalHashGrid2DData_3_TypeDefinitionIndex = 9003;
+	inline static constexpr unsigned int HierarchicalHashGrid2DData_3_TypeDefinitionIndex = 8979;
 
 	template <typename T1, typename T2, typename T3>
 	struct alignas(8) HierarchicalHashGrid2DData_3

@@ -5,12 +5,12 @@
 namespace MoleMole { class UICoopTeachPageController_Context; }
 namespace MoleMole { class UICoopTeachTabWidgetController_Data; }
 
-#define MOLEMOLE_UICOOPTEACHPAGECONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x191A6D50)
-#define MOLEMOLE_UICOOPTEACHPAGECONTROLLER___C__DISPLAYCLASS12_0__INITINDEX_B__0_OFFSET UNITYSDK_OFFSET(0x191A6D60)
+#define MOLEMOLE_UICOOPTEACHPAGECONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B24EE00)
+#define MOLEMOLE_UICOOPTEACHPAGECONTROLLER___C__DISPLAYCLASS12_0__INITINDEX_B__0_OFFSET UNITYSDK_OFFSET(0x1B24EE10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopTeachPageController___c__DisplayClass12_0_TypeDefinitionIndex = 72885;
+	inline static constexpr unsigned int UICoopTeachPageController___c__DisplayClass12_0_TypeDefinitionIndex = 82706;
 
 	class UICoopTeachPageController___c__DisplayClass12_0 : public ::System::Object
 	{

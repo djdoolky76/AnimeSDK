@@ -6,11 +6,11 @@
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGINLEVELSCOREUIRATINGICONPREFAB__CTOR_OFFSET UNITYSDK_OFFSET(0x1653BA70)
+#define MOLEMOLE_CONFIG_CONFIGINLEVELSCOREUIRATINGICONPREFAB__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB19E00)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigInLevelScoreUIRatingIconPrefab_TypeDefinitionIndex = 87332;
+	inline static constexpr unsigned int ConfigInLevelScoreUIRatingIconPrefab_TypeDefinitionIndex = 96880;
 
 	class ConfigInLevelScoreUIRatingIconPrefab : public ::System::Object
 	{

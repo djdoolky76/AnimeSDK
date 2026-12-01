@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define UNILABS_TIME_TIMESPANRANGEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FFBA320)
-#define UNILABS_TIME_TIMESPANRANGEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFBA310)
+#define UNILABS_TIME_TIMESPANRANGEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x21733300)
+#define UNILABS_TIME_TIMESPANRANGEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x217332F0)
 
 namespace UniLabs::Time
 {
-	inline static constexpr unsigned int TimeSpanRangeAttribute_TypeDefinitionIndex = 96688;
+	inline static constexpr unsigned int TimeSpanRangeAttribute_TypeDefinitionIndex = 100734;
 
 	class TimeSpanRangeAttribute : public ::System::Attribute
 	{
@@ -18,8 +18,9 @@ namespace UniLabs::Time
 		::System::String* DisableMinMaxIf; // 0x10
 		::System::String* MinGetter; // 0x18
 		::System::String* MaxGetter; // 0x20
-		::UniLabs::Time::TimeUnit SnappingUnit; // 0x28
-		::System::Boolean Inline; // 0x2C
+		::System::Boolean Inline; // 0x28
+		::System::Byte _padding0[0x3];
+		::UniLabs::Time::TimeUnit SnappingUnit; // 0x2C
 
 		::System::Void _ctor(::System::String* maxGetter, ::System::Boolean inline_, ::UniLabs::Time::TimeUnit snappingUnit)
 		{

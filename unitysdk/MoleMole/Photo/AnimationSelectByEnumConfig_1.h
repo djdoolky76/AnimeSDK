@@ -3,7 +3,7 @@
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int AnimationSelectByEnumConfig_1_TypeDefinitionIndex = 70447;
+	inline static constexpr unsigned int AnimationSelectByEnumConfig_1_TypeDefinitionIndex = 59070;
 
 	template <typename T>
 	class AnimationSelectByEnumConfig_1

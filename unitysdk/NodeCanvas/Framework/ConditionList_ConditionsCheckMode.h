@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int ConditionList_ConditionsCheckMode_TypeDefinitionIndex = 29504;
+	inline static constexpr unsigned int ConditionList_ConditionsCheckMode_TypeDefinitionIndex = 30566;
 
 	enum class ConditionList_ConditionsCheckMode : ::System::Int32
 	{

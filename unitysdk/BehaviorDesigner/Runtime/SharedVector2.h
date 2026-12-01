@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDVECTOR2_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1F8F9060)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDVECTOR2__CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F9120)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDVECTOR2_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x21070E00)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDVECTOR2__CTOR_OFFSET UNITYSDK_OFFSET(0x21070EC0)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedVector2_TypeDefinitionIndex = 33479;
+	inline static constexpr unsigned int SharedVector2_TypeDefinitionIndex = 34387;
 
 	class SharedVector2
 	{

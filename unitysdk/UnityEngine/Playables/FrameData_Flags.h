@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Playables
 {
-	inline static constexpr unsigned int FrameData_Flags_TypeDefinitionIndex = 6296;
+	inline static constexpr unsigned int FrameData_Flags_TypeDefinitionIndex = 6299;
 
 	enum class FrameData_Flags : ::System::Int32
 	{

@@ -1,28 +1,28 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JJEJBPGJPJN.h"
+#include "unitysdk/NDJMLGEEHAC.h"
 
-class KOGPMKOGCLC;
-template <typename T> class IHECGHKOIPM_1;
+class KNNCJLEMCJA;
+template <typename T> class PLAHMKIMBOO_1;
 
-#define MOLEMOLE_UISUIBIANTEMPLESELLWIDGETCONTROLLER_VIEWMODEL_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x182869E0)
-#define MOLEMOLE_UISUIBIANTEMPLESELLWIDGETCONTROLLER_VIEWMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x182869D0)
-#define MOLEMOLE_UISUIBIANTEMPLESELLWIDGETCONTROLLER_VIEWMODEL__ONCREATEPROPERTY_B__4_1_OFFSET UNITYSDK_OFFSET(0x18286E50)
+#define MOLEMOLE_UISUIBIANTEMPLESELLWIDGETCONTROLLER_VIEWMODEL_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x1B9CECB0)
+#define MOLEMOLE_UISUIBIANTEMPLESELLWIDGETCONTROLLER_VIEWMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9CECA0)
+#define MOLEMOLE_UISUIBIANTEMPLESELLWIDGETCONTROLLER_VIEWMODEL__ONCREATEPROPERTY_B__4_1_OFFSET UNITYSDK_OFFSET(0x1B9CF120)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleSellWidgetController_ViewModel_TypeDefinitionIndex = 77370;
+	inline static constexpr unsigned int UISuibianTempleSellWidgetController_ViewModel_TypeDefinitionIndex = 91756;
 
-	class UISuibianTempleSellWidgetController_ViewModel : public ::JJEJBPGJPJN
+	class UISuibianTempleSellWidgetController_ViewModel : public ::NDJMLGEEHAC
 	{
 	public:
-		::IHECGHKOIPM_1<::System::Int32>* buddyShowEnergy; // 0x88
-		::IHECGHKOIPM_1<::System::UInt32>* buddyUid; // 0x90
-		::IHECGHKOIPM_1<::System::Int32>* smallChangeGainLimit; // 0x98
+		::PLAHMKIMBOO_1<::System::Int32>* buddyShowEnergy; // 0x88
+		::PLAHMKIMBOO_1<::System::UInt32>* buddyUid; // 0x90
+		::PLAHMKIMBOO_1<::System::Int32>* smallChangeGainLimit; // 0x98
 
-		::System::Void _ctor(::KOGPMKOGCLC* autoDisposePool)
+		::System::Void _ctor(::KNNCJLEMCJA* autoDisposePool)
 		{
-			return ((::System::Void(*)(::PVOID, ::KOGPMKOGCLC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISUIBIANTEMPLESELLWIDGETCONTROLLER_VIEWMODEL__CTOR_OFFSET))(this, autoDisposePool);
+			return ((::System::Void(*)(::PVOID, ::KNNCJLEMCJA*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISUIBIANTEMPLESELLWIDGETCONTROLLER_VIEWMODEL__CTOR_OFFSET))(this, autoDisposePool);
 		}
 
 		::System::Void OnCreateProperty()

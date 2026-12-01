@@ -5,7 +5,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceComposite_5___c__DisplayClass34_0_TypeDefinitionIndex = 36483;
+	inline static constexpr unsigned int CameraSequenceComposite_5___c__DisplayClass34_0_TypeDefinitionIndex = 37401;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5>
 	class CameraSequenceComposite_5___c__DisplayClass34_0 : public ::System::Object

@@ -5,11 +5,11 @@
 namespace Foundation { class ExceptionInfo; }
 namespace System { class String; }
 
-#define FOUNDATION_DOWNLOADDIFFPATCHER_DIFFFILEMOVERESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x11D945B0)
+#define FOUNDATION_DOWNLOADDIFFPATCHER_DIFFFILEMOVERESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x14072110)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int DownloadDiffPatcher_DiffFileMoveResult_TypeDefinitionIndex = 62275;
+	inline static constexpr unsigned int DownloadDiffPatcher_DiffFileMoveResult_TypeDefinitionIndex = 90952;
 
 	class DownloadDiffPatcher_DiffFileMoveResult : public ::System::Object
 	{

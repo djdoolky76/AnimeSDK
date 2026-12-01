@@ -4,13 +4,13 @@
 
 namespace System { class String; }
 
-#define NAPPROFILER_FPSCALC_START_OFFSET UNITYSDK_OFFSET(0x106C9A40)
-#define NAPPROFILER_FPSCALC_UPDATE_OFFSET UNITYSDK_OFFSET(0x106C9AF0)
-#define NAPPROFILER_FPSCALC__CTOR_OFFSET UNITYSDK_OFFSET(0x106C9BF0)
+#define NAPPROFILER_FPSCALC_START_OFFSET UNITYSDK_OFFSET(0x11827950)
+#define NAPPROFILER_FPSCALC_UPDATE_OFFSET UNITYSDK_OFFSET(0x11827A00)
+#define NAPPROFILER_FPSCALC__CTOR_OFFSET UNITYSDK_OFFSET(0x11827B00)
 
 namespace NapProfiler
 {
-	inline static constexpr unsigned int FpsCalc_TypeDefinitionIndex = 50759;
+	inline static constexpr unsigned int FpsCalc_TypeDefinitionIndex = 81791;
 
 	class FpsCalc : public ::UnityEngine::MonoBehaviour
 	{
@@ -22,11 +22,11 @@ namespace NapProfiler
 		::System::Single fpsAvg; // 0x28
 		::System::Byte _padding0[0x4];
 		::System::String* logContext; // 0x30
-		::System::Single JPIHKNPJKPH; // 0x38
-		::System::Int32 PBKKBEKPPPK; // 0x3C
-		::System::Single OPOFPMMNPGO; // 0x40
-		::System::Single KIHCFOJIKBA; // 0x44
-		::System::Int32 NKPMKPBHOKJ; // 0x48
+		::System::Single HFHDJBBMPMH; // 0x38
+		::System::Int32 AKDHPNNKNDC; // 0x3C
+		::System::Single KNGNPCIMLIG; // 0x40
+		::System::Single FNHPFEPIHAP; // 0x44
+		::System::Int32 GBAODOKEFIF; // 0x48
 
 		::System::Void _ctor()
 		{

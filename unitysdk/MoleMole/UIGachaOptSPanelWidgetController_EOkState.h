@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaOptSPanelWidgetController_EOkState_TypeDefinitionIndex = 46281;
+	inline static constexpr unsigned int UIGachaOptSPanelWidgetController_EOkState_TypeDefinitionIndex = 42997;
 
 	enum class UIGachaOptSPanelWidgetController_EOkState : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int BlendMode_TypeDefinitionIndex = 32979;
+	inline static constexpr unsigned int BlendMode_TypeDefinitionIndex = 33887;
 
 	enum class BlendMode : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int IDTGroupParsingAttribute_TypeDefinitionIndex = 28350;
+	inline static constexpr unsigned int IDTGroupParsingAttribute_TypeDefinitionIndex = 29246;
 
 	class IDTGroupParsingAttribute
 	{

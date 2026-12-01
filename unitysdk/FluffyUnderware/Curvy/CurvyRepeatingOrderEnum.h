@@ -3,11 +3,11 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvyRepeatingOrderEnum_TypeDefinitionIndex = 37570;
+	inline static constexpr unsigned int CurvyRepeatingOrderEnum_TypeDefinitionIndex = 38488;
 
 	enum class CurvyRepeatingOrderEnum : ::System::Int32
 	{
-		Random = 0,
 		Row = 1,
+		Random = 0,
 	};
 }

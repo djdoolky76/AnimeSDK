@@ -4,18 +4,18 @@
 
 namespace MoleMole::Config { class AnimatorEvent; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTDECREASEBUDDYBATTERYENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x192890E0)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTDECREASEBUDDYBATTERYENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x19289160)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTDECREASEBUDDYBATTERYENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x16C07180)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTDECREASEBUDDYBATTERYENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x16C07200)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventDecreaseBuddyBatteryEntry_TypeDefinitionIndex = 64389;
+	inline static constexpr unsigned int AnimatorEventDecreaseBuddyBatteryEntry_TypeDefinitionIndex = 66959;
 
 	class AnimatorEventDecreaseBuddyBatteryEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{
 	public:
-		::System::Single Percentage; // 0x58
-		::System::Single Amount; // 0x5C
+		::System::Single Amount; // 0x58
+		::System::Single Percentage; // 0x5C
 
 		::System::Void _ctor()
 		{

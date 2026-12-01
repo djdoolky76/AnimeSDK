@@ -1,11 +1,29 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/FXColorCorrection_FxScreenLightMode.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/FXColorCorrection_SaturationLutMaskMode.h"
 #include "unitysdk/UnityEngine/Vector4.h"
+#include "unitysdk/UnityEngine/Color.h"
+
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_APPLYFXCCINSRGBSPACE_OFFSET UNITYSDK_OFFSET(0x9DF990)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_DESATURATE_OFFSET UNITYSDK_OFFSET(0x9DF550)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_FXCC_HUESHIFT_OFFSET UNITYSDK_OFFSET(0x9DF930)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_FXFXSCREENLIGHTMODE_OFFSET UNITYSDK_OFFSET(0x9DF870)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_FXSCREENLIGHTCOLOR_OFFSET UNITYSDK_OFFSET(0x9DF800)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_FXSCREENLIGHTMASKON_OFFSET UNITYSDK_OFFSET(0x9DF7A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_INVERTSOFTNESS_OFFSET UNITYSDK_OFFSET(0x9DF740)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_INVERT_OFFSET UNITYSDK_OFFSET(0x9DF620)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_MIDDLEPOINT_OFFSET UNITYSDK_OFFSET(0x9DF6E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_SATURATIONLUTMASKMODE_OFFSET UNITYSDK_OFFSET(0x9DF8D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_TONEA_OFFSET UNITYSDK_OFFSET(0x9DF4E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_TONEB_OFFSET UNITYSDK_OFFSET(0x9DF5B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_TONECOLORSINTENSITY_OFFSET UNITYSDK_OFFSET(0x9DF680)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_UBER2TONEOFFSET_OFFSET UNITYSDK_OFFSET(0x9DF9F0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int UberPostFXColorCorrectionCBuffer_TypeDefinitionIndex = 26970;
+	inline static constexpr unsigned int UberPostFXColorCorrectionCBuffer_TypeDefinitionIndex = 28120;
 
 	struct alignas(4) UberPostFXColorCorrectionCBuffer
 	{
@@ -14,5 +32,75 @@ namespace UnityEngine::Rendering::Universal::Internal
 		::UnityEngine::Vector4 UberPostColorCorrectionPacked2; // 0x30
 		::UnityEngine::Vector4 UberPostColorCorrectionPacked3; // 0x40
 		::UnityEngine::Vector4 UberPostColorCorrectionPacked4; // 0x50
+
+		::System::Void set_toneA(::UnityEngine::Color value)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_TONEA_OFFSET))(this, value);
+		}
+
+		::System::Void set_desaturate(::System::Single value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_DESATURATE_OFFSET))(this, value);
+		}
+
+		::System::Void set_toneB(::UnityEngine::Color value)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_TONEB_OFFSET))(this, value);
+		}
+
+		::System::Void set_invert(::System::Single value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_INVERT_OFFSET))(this, value);
+		}
+
+		::System::Void set_toneColorsIntensity(::System::Single value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_TONECOLORSINTENSITY_OFFSET))(this, value);
+		}
+
+		::System::Void set_middlePoint(::System::Single value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_MIDDLEPOINT_OFFSET))(this, value);
+		}
+
+		::System::Void set_invertSoftness(::System::Single value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_INVERTSOFTNESS_OFFSET))(this, value);
+		}
+
+		::System::Void set_fxScreenLightMaskOn(::System::Boolean value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_FXSCREENLIGHTMASKON_OFFSET))(this, value);
+		}
+
+		::System::Void set_fxScreenLightColor(::UnityEngine::Color value)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_FXSCREENLIGHTCOLOR_OFFSET))(this, value);
+		}
+
+		::System::Void set_fxFxScreenLightMode(::UnityEngine::Rendering::Universal::FXColorCorrection_FxScreenLightMode value)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::FXColorCorrection_FxScreenLightMode))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_FXFXSCREENLIGHTMODE_OFFSET))(this, value);
+		}
+
+		::System::Void set_saturationLutMaskMode(::UnityEngine::Rendering::Universal::FXColorCorrection_SaturationLutMaskMode value)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::Universal::FXColorCorrection_SaturationLutMaskMode))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_SATURATIONLUTMASKMODE_OFFSET))(this, value);
+		}
+
+		::System::Void set_fxcc_HueShift(::System::Single value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_FXCC_HUESHIFT_OFFSET))(this, value);
+		}
+
+		::System::Void set_applyFxCCInSRGBSpace(::System::Boolean value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_APPLYFXCCINSRGBSPACE_OFFSET))(this, value);
+		}
+
+		::System::Void set_uber2ToneOffset(::System::Single value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_UBERPOSTFXCOLORCORRECTIONCBUFFER_SET_UBER2TONEOFFSET_OFFSET))(this, value);
+		}
 	};
 }

@@ -4,7 +4,7 @@
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int NativeQueue_1_ParallelWriter_TypeDefinitionIndex = 18027;
+	inline static constexpr unsigned int NativeQueue_1_ParallelWriter_TypeDefinitionIndex = 18587;
 
 	template <typename T>
 	struct alignas(8) NativeQueue_1_ParallelWriter

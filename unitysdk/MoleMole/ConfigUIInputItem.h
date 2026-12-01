@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_CONFIGUIINPUTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x180CAA90)
+#define MOLEMOLE_CONFIGUIINPUTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCCF530)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIInputItem_TypeDefinitionIndex = 59475;
+	inline static constexpr unsigned int ConfigUIInputItem_TypeDefinitionIndex = 41987;
 
 	class ConfigUIInputItem
 	{

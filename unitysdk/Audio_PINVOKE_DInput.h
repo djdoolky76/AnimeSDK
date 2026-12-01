@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/Guid.h"
 
-#define AUDIO_PINVOKE_DINPUT_DIRECTINPUT8CREATE_OFFSET UNITYSDK_OFFSET(0x1437D9B0)
-#define AUDIO_PINVOKE_DINPUT_DIRECTINPUT8CREATE__OFFSET UNITYSDK_OFFSET(0x1437DAE0)
+#define AUDIO_PINVOKE_DINPUT_DIRECTINPUT8CREATE_OFFSET UNITYSDK_OFFSET(0x1371F540)
+#define AUDIO_PINVOKE_DINPUT_DIRECTINPUT8CREATE__OFFSET UNITYSDK_OFFSET(0x1371F670)
 
-inline static constexpr unsigned int Audio_PINVOKE_DInput_TypeDefinitionIndex = 38684;
+inline static constexpr unsigned int Audio_PINVOKE_DInput_TypeDefinitionIndex = 96994;
 
 class Audio_PINVOKE_DInput : public ::System::Object
 {

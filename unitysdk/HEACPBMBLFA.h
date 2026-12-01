@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DFMEBNHHCDP.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/MGEKAMGBCCL.h"
+
+class CGKHKPFHPAE;
+class FFAMPOCOKKA;
+
+#define HEACPBMBLFA_DOMHAGGCLBP_OFFSET UNITYSDK_OFFSET(0x13CCD100)
+#define HEACPBMBLFA_IOHIOPCDCBF_OFFSET UNITYSDK_OFFSET(0x13CCD180)
+#define HEACPBMBLFA_JNKGPKKGAGE_OFFSET UNITYSDK_OFFSET(0x13CCD110)
+#define HEACPBMBLFA_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x13CCD1E0)
+#define HEACPBMBLFA__CTOR_OFFSET UNITYSDK_OFFSET(0x13CCD1D0)
+
+inline static constexpr unsigned int HEACPBMBLFA_TypeDefinitionIndex = 45845;
+
+class HEACPBMBLFA : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HEACPBMBLFA__CTOR_OFFSET))(this);
+	}
+
+	::DFMEBNHHCDP DOMHAGGCLBP()
+	{
+		return ((::DFMEBNHHCDP(*)(::PVOID))((::PBYTE)hIl2Cpp + HEACPBMBLFA_DOMHAGGCLBP_OFFSET))(this);
+	}
+
+	::CGKHKPFHPAE* JNKGPKKGAGE(::MGEKAMGBCCL BCHICEFAALO)
+	{
+		return ((::CGKHKPFHPAE*(*)(::PVOID, ::MGEKAMGBCCL))((::PBYTE)hIl2Cpp + HEACPBMBLFA_JNKGPKKGAGE_OFFSET))(this, BCHICEFAALO);
+	}
+
+	::System::Void IOHIOPCDCBF(::CGKHKPFHPAE* DIFMLICNKEM)
+	{
+		return ((::System::Void(*)(::PVOID, ::CGKHKPFHPAE*))((::PBYTE)hIl2Cpp + HEACPBMBLFA_IOHIOPCDCBF_OFFSET))(this, DIFMLICNKEM);
+	}
+
+	::System::Void KBMCCJFGBFI(::FFAMPOCOKKA* DIFMLICNKEM)
+	{
+		return ((::System::Void(*)(::PVOID, ::FFAMPOCOKKA*))((::PBYTE)hIl2Cpp + HEACPBMBLFA_KBMCCJFGBFI_OFFSET))(this, DIFMLICNKEM);
+	}
+};

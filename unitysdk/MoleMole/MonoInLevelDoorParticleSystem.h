@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_MONOINLEVELDOORPARTICLESYSTEM_ONPARTICLESYSTEMSTOPPED_OFFSET UNITYSDK_OFFSET(0x131077D0)
-#define MOLEMOLE_MONOINLEVELDOORPARTICLESYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x13107950)
+#define MOLEMOLE_MONOINLEVELDOORPARTICLESYSTEM_ONPARTICLESYSTEMSTOPPED_OFFSET UNITYSDK_OFFSET(0x17D4CDB0)
+#define MOLEMOLE_MONOINLEVELDOORPARTICLESYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x17D4CF30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoInLevelDoorParticleSystem_TypeDefinitionIndex = 56275;
+	inline static constexpr unsigned int MonoInLevelDoorParticleSystem_TypeDefinitionIndex = 43733;
 
 	class MonoInLevelDoorParticleSystem : public ::UnityEngine::MonoBehaviour
 	{

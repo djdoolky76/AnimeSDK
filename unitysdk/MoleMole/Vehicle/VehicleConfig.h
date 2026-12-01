@@ -8,13 +8,13 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_VEHICLE_VEHICLECONFIG_HPHNDEBLPKK_1_OFFSET UNITYSDK_OFFSET(0x1058EFD0)
-#define MOLEMOLE_VEHICLE_VEHICLECONFIG_HPHNDEBLPKK_OFFSET UNITYSDK_OFFSET(0x1058EF30)
-#define MOLEMOLE_VEHICLE_VEHICLECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1058E580)
+#define MOLEMOLE_VEHICLE_VEHICLECONFIG_OHCMJGPIDDF_1_OFFSET UNITYSDK_OFFSET(0x137A1510)
+#define MOLEMOLE_VEHICLE_VEHICLECONFIG_OHCMJGPIDDF_OFFSET UNITYSDK_OFFSET(0x137A1430)
+#define MOLEMOLE_VEHICLE_VEHICLECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x137A0A80)
 
 namespace MoleMole::Vehicle
 {
-	inline static constexpr unsigned int VehicleConfig_TypeDefinitionIndex = 54747;
+	inline static constexpr unsigned int VehicleConfig_TypeDefinitionIndex = 59419;
 
 	class VehicleConfig : public ::System::Object
 	{
@@ -63,14 +63,14 @@ namespace MoleMole::Vehicle
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLECONFIG__CTOR_OFFSET))(this);
 		}
 
-		::System::Single HPHNDEBLPKK(::System::Single PBCAAADNEPK, ::System::Single EAFAOOOBLPM)
+		::System::Single OHCMJGPIDDF(::System::Single HILCHFMJCHO)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLECONFIG_HPHNDEBLPKK_OFFSET))(this, PBCAAADNEPK, EAFAOOOBLPM);
+			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLECONFIG_OHCMJGPIDDF_OFFSET))(this, HILCHFMJCHO);
 		}
 
-		::System::Single HPHNDEBLPKK_1(::System::Single PBCAAADNEPK)
+		::System::Single OHCMJGPIDDF_1(::System::Single HILCHFMJCHO, ::System::Single JFDOCJKKFPI)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLECONFIG_HPHNDEBLPKK_1_OFFSET))(this, PBCAAADNEPK);
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_VEHICLE_VEHICLECONFIG_OHCMJGPIDDF_1_OFFSET))(this, HILCHFMJCHO, JFDOCJKKFPI);
 		}
 	};
 }

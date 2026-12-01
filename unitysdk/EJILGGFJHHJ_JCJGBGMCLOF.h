@@ -1,0 +1,63 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+template <typename T> class IPPLCLPPPNI_1;
+
+#define EJILGGFJHHJ_JCJGBGMCLOF_ACOMPKBPMAE_OFFSET UNITYSDK_OFFSET(0x14463470)
+#define EJILGGFJHHJ_JCJGBGMCLOF_BCLDAFNOJAO_OFFSET UNITYSDK_OFFSET(0x14462E00)
+#define EJILGGFJHHJ_JCJGBGMCLOF_DPCMBLJBOKM_OFFSET UNITYSDK_OFFSET(0x14463230)
+#define EJILGGFJHHJ_JCJGBGMCLOF_FAOHDHIINLG_OFFSET UNITYSDK_OFFSET(0x14462AB0)
+#define EJILGGFJHHJ_JCJGBGMCLOF_IKMINMBIHCK_OFFSET UNITYSDK_OFFSET(0x144629C0)
+#define EJILGGFJHHJ_JCJGBGMCLOF_JPALIBDJCDC_OFFSET UNITYSDK_OFFSET(0x14462D10)
+#define EJILGGFJHHJ_JCJGBGMCLOF_MGMDHCNCAEA_OFFSET UNITYSDK_OFFSET(0x14463070)
+#define EJILGGFJHHJ_JCJGBGMCLOF__CTOR_OFFSET UNITYSDK_OFFSET(0x144629B0)
+
+inline static constexpr unsigned int EJILGGFJHHJ_JCJGBGMCLOF_TypeDefinitionIndex = 71079;
+
+class EJILGGFJHHJ_JCJGBGMCLOF : public ::System::Object
+{
+public:
+	::IPPLCLPPPNI_1<::System::Object*>* PHHDCIKMJBO; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EJILGGFJHHJ_JCJGBGMCLOF__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean IKMINMBIHCK()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EJILGGFJHHJ_JCJGBGMCLOF_IKMINMBIHCK_OFFSET))(this);
+	}
+
+	::System::Boolean FAOHDHIINLG()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EJILGGFJHHJ_JCJGBGMCLOF_FAOHDHIINLG_OFFSET))(this);
+	}
+
+	::System::Boolean JPALIBDJCDC()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EJILGGFJHHJ_JCJGBGMCLOF_JPALIBDJCDC_OFFSET))(this);
+	}
+
+	::System::String* BCLDAFNOJAO()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + EJILGGFJHHJ_JCJGBGMCLOF_BCLDAFNOJAO_OFFSET))(this);
+	}
+
+	::System::Boolean MGMDHCNCAEA()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EJILGGFJHHJ_JCJGBGMCLOF_MGMDHCNCAEA_OFFSET))(this);
+	}
+
+	::System::Void DPCMBLJBOKM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EJILGGFJHHJ_JCJGBGMCLOF_DPCMBLJBOKM_OFFSET))(this);
+	}
+
+	::System::Boolean ACOMPKBPMAE()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EJILGGFJHHJ_JCJGBGMCLOF_ACOMPKBPMAE_OFFSET))(this);
+	}
+};

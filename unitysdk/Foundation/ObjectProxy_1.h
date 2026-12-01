@@ -5,7 +5,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectProxy_1_TypeDefinitionIndex = 9082;
+	inline static constexpr unsigned int ObjectProxy_1_TypeDefinitionIndex = 9029;
 
 	template <typename T>
 	class ObjectProxy_1 : public ::System::Object

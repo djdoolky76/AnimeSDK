@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define MOLEMOLE_CONFIG_UITRUSTDEGREEITEMCOLORCONFIG_COLORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x190C01D0)
+#define MOLEMOLE_CONFIG_UITRUSTDEGREEITEMCOLORCONFIG_COLORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8AC550)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UITrustDegreeItemColorConfig_ColorConfig_TypeDefinitionIndex = 39438;
+	inline static constexpr unsigned int UITrustDegreeItemColorConfig_ColorConfig_TypeDefinitionIndex = 88811;
 
 	class UITrustDegreeItemColorConfig_ColorConfig : public ::System::Object
 	{

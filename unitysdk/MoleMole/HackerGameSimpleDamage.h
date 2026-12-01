@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/HackerGameBaseDamage.h"
 #include "unitysdk/MoleMole/HackerGameDamageData.h"
 
-#define MOLEMOLE_HACKERGAMESIMPLEDAMAGE_APPLY_OFFSET UNITYSDK_OFFSET(0x10D23670)
-#define MOLEMOLE_HACKERGAMESIMPLEDAMAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x10D23750)
+#define MOLEMOLE_HACKERGAMESIMPLEDAMAGE_APPLY_OFFSET UNITYSDK_OFFSET(0x12A9DB90)
+#define MOLEMOLE_HACKERGAMESIMPLEDAMAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x12A9DC70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HackerGameSimpleDamage_TypeDefinitionIndex = 40634;
+	inline static constexpr unsigned int HackerGameSimpleDamage_TypeDefinitionIndex = 42030;
 
 	class HackerGameSimpleDamage : public ::MoleMole::HackerGameBaseDamage
 	{

@@ -12,24 +12,24 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define AKAMBIENT_BUILDAKPOSITIONARRAY_OFFSET UNITYSDK_OFFSET(0x1FC93430)
-#define AKAMBIENT_BUILDMULTIDIRECTIONARRAY_OFFSET UNITYSDK_OFFSET(0x1FC92D70)
-#define AKAMBIENT_HANDLEEVENT_OFFSET UNITYSDK_OFFSET(0x1FC93A80)
-#define AKAMBIENT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1FC93820)
-#define AKAMBIENT_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x1FC93C70)
-#define AKAMBIENT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1FC928E0)
-#define AKAMBIENT_START_OFFSET UNITYSDK_OFFSET(0x1FC93260)
-#define AKAMBIENT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC93D30)
-#define AKAMBIENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC93D20)
+#define AKAMBIENT_BUILDAKPOSITIONARRAY_OFFSET UNITYSDK_OFFSET(0x213D17F0)
+#define AKAMBIENT_BUILDMULTIDIRECTIONARRAY_OFFSET UNITYSDK_OFFSET(0x213D1130)
+#define AKAMBIENT_HANDLEEVENT_OFFSET UNITYSDK_OFFSET(0x213D1E40)
+#define AKAMBIENT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x213D1BE0)
+#define AKAMBIENT_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0x213D2030)
+#define AKAMBIENT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x213D0CA0)
+#define AKAMBIENT_START_OFFSET UNITYSDK_OFFSET(0x213D1620)
+#define AKAMBIENT__CCTOR_OFFSET UNITYSDK_OFFSET(0x213D20F0)
+#define AKAMBIENT__CTOR_OFFSET UNITYSDK_OFFSET(0x213D20E0)
 
-inline static constexpr unsigned int AkAmbient_TypeDefinitionIndex = 33313;
+inline static constexpr unsigned int AkAmbient_TypeDefinitionIndex = 34221;
 
 class AkAmbient : public ::AkEvent
 {
 public:
 	static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::AkMultiPosEvent*>** StaticGet_multiPosEventTree()
 	{
-		return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::AkMultiPosEvent*>**)Il2CppClass::FromTypeDefinitionIndex(AkAmbient_TypeDefinitionIndex)->GetStaticField(0x29DA0);
+		return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::AkMultiPosEvent*>**)Il2CppClass::FromTypeDefinitionIndex(AkAmbient_TypeDefinitionIndex)->GetStaticField(0x2B190);
 	}
 	::AkMultiPositionType MultiPositionType; // 0x90
 	::MultiPositionTypeLabel multiPositionTypeLabel; // 0x94

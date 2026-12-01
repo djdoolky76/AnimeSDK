@@ -3,11 +3,11 @@
 
 namespace FluffyUnderware::Curvy::Generator::Modules
 {
-	inline static constexpr unsigned int ScaleMode_TypeDefinitionIndex = 37672;
+	inline static constexpr unsigned int ScaleMode_TypeDefinitionIndex = 38554;
 
 	enum class ScaleMode : ::System::Int32
 	{
-		Simple = 0,
 		Advanced = 1,
+		Simple = 0,
 	};
 }

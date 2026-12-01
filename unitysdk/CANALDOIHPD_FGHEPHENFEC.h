@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIBangkovBagPageController_LocalBangkovItemInfo.h"
+#include "unitysdk/System/Object.h"
+
+class CANALDOIHPD_GBGFJCMFDGJ;
+class FNNGPGNPAME;
+class KGAEGGJLLHK;
+class OFIKNGFFHBL;
+
+#define CANALDOIHPD_FGHEPHENFEC_ILHBGJNOALL_OFFSET UNITYSDK_OFFSET(0x17FFE460)
+#define CANALDOIHPD_FGHEPHENFEC_KCPEBGPKMLB_OFFSET UNITYSDK_OFFSET(0x17FFE120)
+#define CANALDOIHPD_FGHEPHENFEC_NMKJJLFLEJM_OFFSET UNITYSDK_OFFSET(0x17FFE2A0)
+#define CANALDOIHPD_FGHEPHENFEC_PKJELKGMBKH_OFFSET UNITYSDK_OFFSET(0x17FFDCC0)
+#define CANALDOIHPD_FGHEPHENFEC__CTOR_OFFSET UNITYSDK_OFFSET(0x17FFDCB0)
+
+inline static constexpr unsigned int CANALDOIHPD_FGHEPHENFEC_TypeDefinitionIndex = 93455;
+
+class CANALDOIHPD_FGHEPHENFEC : public ::System::Object
+{
+public:
+	::CANALDOIHPD_GBGFJCMFDGJ* JOKIHLJDNPP; // 0x10
+	::OFIKNGFFHBL* ADPPGGFDDMP; // 0x18
+	::MoleMole::UIBangkovBagPageController_LocalBangkovItemInfo EKANHIPJBKJ; // 0x20
+	::KGAEGGJLLHK* BKJLCMPCCLG; // 0x38
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CANALDOIHPD_FGHEPHENFEC__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PKJELKGMBKH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CANALDOIHPD_FGHEPHENFEC_PKJELKGMBKH_OFFSET))(this);
+	}
+
+	::System::Void KCPEBGPKMLB(::FNNGPGNPAME* DCFGPKLKLCF)
+	{
+		return ((::System::Void(*)(::PVOID, ::FNNGPGNPAME*))((::PBYTE)hIl2Cpp + CANALDOIHPD_FGHEPHENFEC_KCPEBGPKMLB_OFFSET))(this, DCFGPKLKLCF);
+	}
+
+	::System::Boolean NMKJJLFLEJM()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CANALDOIHPD_FGHEPHENFEC_NMKJJLFLEJM_OFFSET))(this);
+	}
+
+	::System::Object* ILHBGJNOALL()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + CANALDOIHPD_FGHEPHENFEC_ILHBGJNOALL_OFFSET))(this);
+	}
+};

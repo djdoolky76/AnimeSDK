@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_UIELEMENTCOLORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A04D010)
+#define MOLEMOLE_CONFIG_UIELEMENTCOLORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x194F3D50)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UIElementColorConfig_TypeDefinitionIndex = 43773;
+	inline static constexpr unsigned int UIElementColorConfig_TypeDefinitionIndex = 53974;
 
 	class UIElementColorConfig : public ::UnityEngine::MonoBehaviour
 	{

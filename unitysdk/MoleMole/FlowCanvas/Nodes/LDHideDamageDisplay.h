@@ -7,20 +7,20 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDEDAMAGEDISPLAY_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1B4B0A10)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDEDAMAGEDISPLAY_START_OFFSET UNITYSDK_OFFSET(0x1B4B0B60)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDEDAMAGEDISPLAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4B0ED0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDEDAMAGEDISPLAY_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x13CFB820)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDEDAMAGEDISPLAY_START_OFFSET UNITYSDK_OFFSET(0x13CFB970)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHIDEDAMAGEDISPLAY__CTOR_OFFSET UNITYSDK_OFFSET(0x13CFBCE0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDHideDamageDisplay_TypeDefinitionIndex = 55842;
+	inline static constexpr unsigned int LDHideDamageDisplay_TypeDefinitionIndex = 77661;
 
 	class LDHideDamageDisplay : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::MoleMole::EntityHandle>* entityInput; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Boolean>* hideValueIput; // 0xB0
-		::FlowCanvas::FlowOutput* _output; // 0xB8
+		::FlowCanvas::FlowOutput* _output; // 0xA8
+		::FlowCanvas::ValueInput_1<::MoleMole::EntityHandle>* entityInput; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::Boolean>* hideValueIput; // 0xB8
 		::FlowCanvas::ValueInput_1<::System::Boolean>* hideBehitValueIput; // 0xC0
 
 		::System::Void _ctor()

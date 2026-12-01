@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IInvocableByRef_1_TypeDefinitionIndex = 8707;
+	inline static constexpr unsigned int IInvocableByRef_1_TypeDefinitionIndex = 8838;
 
 	template <typename T>
 	class IInvocableByRef_1

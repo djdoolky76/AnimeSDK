@@ -5,18 +5,18 @@
 
 namespace MoleMole::FlowCanvas::Nodes { class LDWaveMonsterRandomType; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEMONSTERRANDOMTYPE___C__DISPLAYCLASS41_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14309200)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEMONSTERRANDOMTYPE___C__DISPLAYCLASS41_0__INTERNALCOROUTINE_B__0_OFFSET UNITYSDK_OFFSET(0x14309210)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEMONSTERRANDOMTYPE___C__DISPLAYCLASS41_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1316FF40)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDWAVEMONSTERRANDOMTYPE___C__DISPLAYCLASS41_0__INTERNALCOROUTINE_B__0_OFFSET UNITYSDK_OFFSET(0x1316FF50)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDWaveMonsterRandomType___c__DisplayClass41_0_TypeDefinitionIndex = 84716;
+	inline static constexpr unsigned int LDWaveMonsterRandomType___c__DisplayClass41_0_TypeDefinitionIndex = 72856;
 
 	class LDWaveMonsterRandomType___c__DisplayClass41_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::FlowCanvas::Nodes::LDWaveMonsterRandomType* __4__this; // 0x10
-		::FlowCanvas::Flow f; // 0x18
+		::FlowCanvas::Flow f; // 0x10
+		::MoleMole::FlowCanvas::Nodes::LDWaveMonsterRandomType* __4__this; // 0x38
 
 		::System::Void _ctor()
 		{

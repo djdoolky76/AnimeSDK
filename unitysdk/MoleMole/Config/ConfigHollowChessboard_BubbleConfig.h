@@ -4,18 +4,18 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BUBBLECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12773C80)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BUBBLECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C12A740)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_BubbleConfig_TypeDefinitionIndex = 46327;
+	inline static constexpr unsigned int ConfigHollowChessboard_BubbleConfig_TypeDefinitionIndex = 88380;
 
 	class ConfigHollowChessboard_BubbleConfig : public ::System::Object
 	{
 	public:
 		::UnityEngine::AnimationCurve* NumberTimeCurve; // 0x10
-		::System::Int32 NumberThreshold; // 0x18
-		::System::Single BubbleTotalTime; // 0x1C
+		::System::Single BubbleTotalTime; // 0x18
+		::System::Int32 NumberThreshold; // 0x1C
 
 		::System::Void _ctor()
 		{

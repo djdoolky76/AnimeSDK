@@ -8,21 +8,22 @@
 
 namespace UnityEngine { class TextAsset; }
 
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS1_0__CASE1_SINGLEASSET_B__0_OFFSET UNITYSDK_OFFSET(0x1D72E900)
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS1_0__CASE1_SINGLEASSET_B__1_OFFSET UNITYSDK_OFFSET(0x1D72E910)
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D72E8F0)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS1_0__CASE1_SINGLEASSET_B__0_OFFSET UNITYSDK_OFFSET(0x1EECF710)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS1_0__CASE1_SINGLEASSET_B__1_OFFSET UNITYSDK_OFFSET(0x1EECF720)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EECF700)
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass1_0_TypeDefinitionIndex = 8215;
+	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass1_0_TypeDefinitionIndex = 7934;
 
 	class AssetLoadGraphTest___c__DisplayClass1_0 : public ::System::Object
 	{
 	public:
-		::Foundation::AssetPath path; // 0x10
-		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> byPath; // 0x20
+		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> byResolver; // 0x10
 		::System::Byte _padding0[0x10];
-		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> byResolver; // 0x38
+		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> byPath; // 0x28
+		::System::Byte _padding1[0x10];
+		::Foundation::AssetPath path; // 0x40
 
 		::System::Void _ctor()
 		{

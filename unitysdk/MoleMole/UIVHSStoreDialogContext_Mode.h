@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVHSStoreDialogContext_Mode_TypeDefinitionIndex = 80852;
+	inline static constexpr unsigned int UIVHSStoreDialogContext_Mode_TypeDefinitionIndex = 42187;
 
 	enum class UIVHSStoreDialogContext_Mode : ::System::Int32
 	{
-		Limit = 2,
-		Sale = 0,
 		Recommand = 1,
+		Sale = 0,
+		Limit = 2,
 	};
 }

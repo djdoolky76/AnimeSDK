@@ -7,7 +7,7 @@ namespace FluffyUnderware::Curvy { class CurvySpline; }
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int CrowdSplineBakeCacheManager_SplineFollowCommand_TypeDefinitionIndex = 38849;
+	inline static constexpr unsigned int CrowdSplineBakeCacheManager_SplineFollowCommand_TypeDefinitionIndex = 61143;
 
 	struct alignas(8) CrowdSplineBakeCacheManager_SplineFollowCommand
 	{

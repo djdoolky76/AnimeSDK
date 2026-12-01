@@ -5,19 +5,19 @@
 
 namespace FlowCanvas { class FlowOutput; }
 
-#define FLOWCANVAS_NODES_XORMERGE_CHECK_OFFSET UNITYSDK_OFFSET(0x1D4762A0)
-#define FLOWCANVAS_NODES_XORMERGE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1D4761A0)
-#define FLOWCANVAS_NODES_XORMERGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D476390)
+#define FLOWCANVAS_NODES_XORMERGE_CHECK_OFFSET UNITYSDK_OFFSET(0x1F4BF180)
+#define FLOWCANVAS_NODES_XORMERGE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1F4BF080)
+#define FLOWCANVAS_NODES_XORMERGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4BF270)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int XORMerge_TypeDefinitionIndex = 29346;
+	inline static constexpr unsigned int XORMerge_TypeDefinitionIndex = 30130;
 
 	class XORMerge : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::Il2CppArray<::System::Int32>* calls; // 0xA8
-		::FlowCanvas::FlowOutput* fOut; // 0xB0
+		::FlowCanvas::FlowOutput* fOut; // 0xA8
+		::Il2CppArray<::System::Int32>* calls; // 0xB0
 		::System::Int32 _portCount; // 0xB8
 		::System::Int32 lastFrameCall; // 0xBC
 

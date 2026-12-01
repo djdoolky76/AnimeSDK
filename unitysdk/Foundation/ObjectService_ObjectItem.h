@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_OBJECTSERVICE_OBJECTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x99DD10)
+#define FOUNDATION_OBJECTSERVICE_OBJECTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0xA21FA0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectService_ObjectItem_TypeDefinitionIndex = 8980;
+	inline static constexpr unsigned int ObjectService_ObjectItem_TypeDefinitionIndex = 9024;
 
 	struct alignas(4) ObjectService_ObjectItem
 	{

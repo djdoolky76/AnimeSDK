@@ -3,13 +3,13 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityAttackPattern_HitAttackeeDirectionType_TypeDefinitionIndex = 52062;
+	inline static constexpr unsigned int ConfigEntityAttackPattern_HitAttackeeDirectionType_TypeDefinitionIndex = 60490;
 
 	enum class ConfigEntityAttackPattern_HitAttackeeDirectionType : ::System::Byte
 	{
+		PatternForwardDir = 2,
+		PatternToAttackeeDir = 1,
 		AttackerForwardDir = 0,
 		AttackerToAttackeeDir = 3,
-		PatternToAttackeeDir = 1,
-		PatternForwardDir = 2,
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int IEventMerger_TypeDefinitionIndex = 31945;
+	inline static constexpr unsigned int IEventMerger_TypeDefinitionIndex = 32853;
 
 	class IEventMerger
 	{

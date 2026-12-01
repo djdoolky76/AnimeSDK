@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class LBAJHLKDCGF;
+class OMAEGAOCBAK;
+namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
+
+#define HIAMDOCMDAM_HICMMNIKHBB_HEOCKCBIPIM_OFFSET UNITYSDK_OFFSET(0x1304BC30)
+#define HIAMDOCMDAM_HICMMNIKHBB_JNKAFKAOPOM_OFFSET UNITYSDK_OFFSET(0x1304BB30)
+#define HIAMDOCMDAM_HICMMNIKHBB_KEPAGLBPLBM_1_OFFSET UNITYSDK_OFFSET(0x1304BB90)
+#define HIAMDOCMDAM_HICMMNIKHBB_KEPAGLBPLBM_OFFSET UNITYSDK_OFFSET(0x1304B930)
+
+inline static constexpr unsigned int HIAMDOCMDAM_HICMMNIKHBB_TypeDefinitionIndex = 84110;
+
+class HIAMDOCMDAM_HICMMNIKHBB : public ::System::Object
+{
+public:
+	static ::LBAJHLKDCGF* KEPAGLBPLBM(::System::Int32 NAOOJMBJMCH, ::System::Boolean FFHFENEMNPP)
+	{
+		return ((::LBAJHLKDCGF*(*)(::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + HIAMDOCMDAM_HICMMNIKHBB_KEPAGLBPLBM_OFFSET))(NAOOJMBJMCH, FFHFENEMNPP);
+	}
+
+	static ::LBAJHLKDCGF* JNKAFKAOPOM(::System::Int32 PKLLJJCNPHE)
+	{
+		return ((::LBAJHLKDCGF*(*)(::System::Int32))((::PBYTE)hIl2Cpp + HIAMDOCMDAM_HICMMNIKHBB_JNKAFKAOPOM_OFFSET))(PKLLJJCNPHE);
+	}
+
+	static ::LBAJHLKDCGF* KEPAGLBPLBM_1(::OMAEGAOCBAK* HADICAEKCNL, ::System::Boolean FFHFENEMNPP)
+	{
+		return ((::LBAJHLKDCGF*(*)(::OMAEGAOCBAK*, ::System::Boolean))((::PBYTE)hIl2Cpp + HIAMDOCMDAM_HICMMNIKHBB_KEPAGLBPLBM_1_OFFSET))(HADICAEKCNL, FFHFENEMNPP);
+	}
+
+	static ::System::Collections::Generic::IReadOnlyList_1<::LBAJHLKDCGF*>* HEOCKCBIPIM(::System::Boolean ENGAOGEIACF)
+	{
+		return ((::System::Collections::Generic::IReadOnlyList_1<::LBAJHLKDCGF*>*(*)(::System::Boolean))((::PBYTE)hIl2Cpp + HIAMDOCMDAM_HICMMNIKHBB_HEOCKCBIPIM_OFFSET))(ENGAOGEIACF);
+	}
+};

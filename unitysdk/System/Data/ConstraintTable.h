@@ -5,11 +5,11 @@
 namespace System::Data { class DataTable; }
 namespace System::Xml::Schema { class XmlSchemaIdentityConstraint; }
 
-#define SYSTEM_DATA_CONSTRAINTTABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F139EE0)
+#define SYSTEM_DATA_CONSTRAINTTABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x207FA640)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int ConstraintTable_TypeDefinitionIndex = 37352;
+	inline static constexpr unsigned int ConstraintTable_TypeDefinitionIndex = 38270;
 
 	class ConstraintTable : public ::System::Object
 	{

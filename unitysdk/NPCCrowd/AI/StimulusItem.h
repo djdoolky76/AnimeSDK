@@ -7,7 +7,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int StimulusItem_TypeDefinitionIndex = 86084;
+	inline static constexpr unsigned int StimulusItem_TypeDefinitionIndex = 43089;
 
 	struct alignas(4) StimulusItem
 	{

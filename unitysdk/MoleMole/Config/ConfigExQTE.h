@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGEXQTE__CTOR_OFFSET UNITYSDK_OFFSET(0xFFD3BB0)
+#define MOLEMOLE_CONFIG_CONFIGEXQTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1087F720)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigExQTE_TypeDefinitionIndex = 53816;
+	inline static constexpr unsigned int ConfigExQTE_TypeDefinitionIndex = 86042;
 
 	class ConfigExQTE : public ::Foundation::MihoyoSerializedScriptableObject
 	{

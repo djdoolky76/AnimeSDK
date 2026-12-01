@@ -1,29 +1,29 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GHJBICIBNEL.h"
 #include "unitysdk/MoleMole/UIFriendCardContext.h"
+#include "unitysdk/OBLBNIFDDFN.h"
 
-class FBHPDPBIGPK;
-class FPFDFMDKEFE;
+class ANBNOOBJMOD;
+class EKGAKGDFFLB;
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIZENKOVPRICEFRIENDCARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12FBEE00)
+#define MOLEMOLE_UIZENKOVPRICEFRIENDCARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x171FB680)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovPriceFriendCardContext_TypeDefinitionIndex = 51344;
+	inline static constexpr unsigned int UIZenkovPriceFriendCardContext_TypeDefinitionIndex = 87797;
 
 	class UIZenkovPriceFriendCardContext : public ::MoleMole::UIFriendCardContext
 	{
 	public:
-		::System::Action_1<::FBHPDPBIGPK*>* onClickTrans; // 0x68
-		::System::Action_1<::FBHPDPBIGPK*>* onClickShare; // 0x70
-		::FPFDFMDKEFE* PurchaseHistoryRecord; // 0x78
-		::GHJBICIBNEL FunctionType; // 0x80
-		::System::Boolean ShowShareTip; // 0x84
-		::System::Boolean IsSelfCardRow; // 0x85
-		::System::Boolean IsCurrentSelectFriend; // 0x86
-		::System::Boolean IsFriendHighestPrice; // 0x87
+		::EKGAKGDFFLB* PurchaseHistoryRecord; // 0x68
+		::System::Action_1<::ANBNOOBJMOD*>* onClickTrans; // 0x70
+		::System::Action_1<::ANBNOOBJMOD*>* onClickShare; // 0x78
+		::System::Boolean IsFriendHighestPrice; // 0x80
+		::System::Boolean IsCurrentSelectFriend; // 0x81
+		::System::Boolean IsSelfCardRow; // 0x82
+		::System::Boolean ShowShareTip; // 0x83
+		::OBLBNIFDDFN FunctionType; // 0x84
 
 		::System::Void _ctor()
 		{

@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PATHFOLLOWISMOVINGCONDITION___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xE7872E0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PATHFOLLOWISMOVINGCONDITION___C__CTOR_OFFSET UNITYSDK_OFFSET(0xE787320)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PATHFOLLOWISMOVINGCONDITION___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xE787330)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PATHFOLLOWISMOVINGCONDITION___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xE787390)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PATHFOLLOWISMOVINGCONDITION___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x11F58570)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PATHFOLLOWISMOVINGCONDITION___C__CTOR_OFFSET UNITYSDK_OFFSET(0x11F585B0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PATHFOLLOWISMOVINGCONDITION___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x11F585C0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_PATHFOLLOWISMOVINGCONDITION___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x11F58620)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_PathFollowIsMovingCondition___c_TypeDefinitionIndex = 40275;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_PathFollowIsMovingCondition___c_TypeDefinitionIndex = 56276;
 
 	class RegistrationInfo_ScriptStruct_PathFollowIsMovingCondition___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_PathFollowIsMovingCondition___c_TypeDefinitionIndex)->GetStaticField(0x3F7E0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_PathFollowIsMovingCondition___c_TypeDefinitionIndex)->GetStaticField(0x42A10);
 		}
 
 		static ::System::Void _cctor()

@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 
-#define MOLEMOLE_UIMAINCITYREWARDTIPSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x186C2D00)
+#define MOLEMOLE_UIMAINCITYREWARDTIPSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C9ECF70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityRewardTipsContext_TypeDefinitionIndex = 52965;
+	inline static constexpr unsigned int UIMainCityRewardTipsContext_TypeDefinitionIndex = 59740;
 
 	class UIMainCityRewardTipsContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::HGAJKHIMKJP* itemData; // 0x28
+		::LLCDNGJDBDO* itemData; // 0x28
 
 		::System::Void _ctor()
 		{

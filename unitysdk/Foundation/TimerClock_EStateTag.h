@@ -3,11 +3,11 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TimerClock_EStateTag_TypeDefinitionIndex = 8266;
+	inline static constexpr unsigned int TimerClock_EStateTag_TypeDefinitionIndex = 8177;
 
 	enum class TimerClock_EStateTag : ::System::Int32
 	{
-		DisPospose = 1,
 		New = 0,
+		DisPospose = 1,
 	};
 }

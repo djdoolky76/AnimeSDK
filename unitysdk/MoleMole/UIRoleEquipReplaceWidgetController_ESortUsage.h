@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController_ESortUsage_TypeDefinitionIndex = 40816;
+	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController_ESortUsage_TypeDefinitionIndex = 69879;
 
 	enum class UIRoleEquipReplaceWidgetController_ESortUsage : ::System::Int32
 	{

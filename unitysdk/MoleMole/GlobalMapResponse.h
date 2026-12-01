@@ -7,25 +7,25 @@
 namespace UnityEngine::EventSystems { class PointerEventData; }
 namespace UnityEngine::UI { class RawImage; }
 
-#define MOLEMOLE_GLOBALMAPRESPONSE_NAPAJCCIJAM_OFFSET UNITYSDK_OFFSET(0x1357EC80)
-#define MOLEMOLE_GLOBALMAPRESPONSE_ONBEGINDRAG_OFFSET UNITYSDK_OFFSET(0x1357EB40)
-#define MOLEMOLE_GLOBALMAPRESPONSE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1357EB00)
-#define MOLEMOLE_GLOBALMAPRESPONSE_ONDRAG_OFFSET UNITYSDK_OFFSET(0x1357EB90)
-#define MOLEMOLE_GLOBALMAPRESPONSE_ONENDDRAG_OFFSET UNITYSDK_OFFSET(0x1357EBE0)
-#define MOLEMOLE_GLOBALMAPRESPONSE_ONPOINTERCLICK_OFFSET UNITYSDK_OFFSET(0x1357EAB0)
-#define MOLEMOLE_GLOBALMAPRESPONSE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1357E870)
-#define MOLEMOLE_GLOBALMAPRESPONSE__CTOR_OFFSET UNITYSDK_OFFSET(0x1357EC30)
+#define MOLEMOLE_GLOBALMAPRESPONSE_MHMEEKKKABN_OFFSET UNITYSDK_OFFSET(0x15102630)
+#define MOLEMOLE_GLOBALMAPRESPONSE_ONBEGINDRAG_OFFSET UNITYSDK_OFFSET(0x151024F0)
+#define MOLEMOLE_GLOBALMAPRESPONSE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x151024B0)
+#define MOLEMOLE_GLOBALMAPRESPONSE_ONDRAG_OFFSET UNITYSDK_OFFSET(0x15102540)
+#define MOLEMOLE_GLOBALMAPRESPONSE_ONENDDRAG_OFFSET UNITYSDK_OFFSET(0x15102590)
+#define MOLEMOLE_GLOBALMAPRESPONSE_ONPOINTERCLICK_OFFSET UNITYSDK_OFFSET(0x15102460)
+#define MOLEMOLE_GLOBALMAPRESPONSE_UPDATE_OFFSET UNITYSDK_OFFSET(0x15102220)
+#define MOLEMOLE_GLOBALMAPRESPONSE__CTOR_OFFSET UNITYSDK_OFFSET(0x151025E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GlobalMapResponse_TypeDefinitionIndex = 41065;
+	inline static constexpr unsigned int GlobalMapResponse_TypeDefinitionIndex = 49809;
 
 	class GlobalMapResponse : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::UnityEngine::Vector3 COHHDNENFPM; // 0x18
-		::UnityEngine::Vector3 LLLLLBLNBHG; // 0x24
-		::UnityEngine::Vector2 FILFKNJCJOF; // 0x30
+		::UnityEngine::Vector3 HNGOFKCAODB; // 0x18
+		::UnityEngine::Vector3 JBADGPMEGCI; // 0x24
+		::UnityEngine::Vector2 GDPHNFNIKNL; // 0x30
 		::UnityEngine::UI::RawImage* GlobalmapFogMask; // 0x38
 
 		::System::Void _ctor()
@@ -38,9 +38,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_UPDATE_OFFSET))(this);
 		}
 
-		::System::Void OnPointerClick(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnPointerClick(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_ONPOINTERCLICK_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_ONPOINTERCLICK_OFFSET))(this, ALOJNMGCDDN);
 		}
 
 		::System::Void OnDisable()
@@ -48,24 +48,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_ONDISABLE_OFFSET))(this);
 		}
 
-		::System::Void OnBeginDrag(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnBeginDrag(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_ONBEGINDRAG_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_ONBEGINDRAG_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnDrag(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnDrag(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_ONDRAG_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_ONDRAG_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::System::Void OnEndDrag(::UnityEngine::EventSystems::PointerEventData* DIHNFECKHMD)
+		::System::Void OnEndDrag(::UnityEngine::EventSystems::PointerEventData* ALOJNMGCDDN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_ONENDDRAG_OFFSET))(this, DIHNFECKHMD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::EventSystems::PointerEventData*))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_ONENDDRAG_OFFSET))(this, ALOJNMGCDDN);
 		}
 
-		::UnityEngine::Vector3 NAPAJCCIJAM(::UnityEngine::Vector2 NGPJEGEADOA)
+		::UnityEngine::Vector3 MHMEEKKKABN(::UnityEngine::Vector2 KIKFHBMCEEP)
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_NAPAJCCIJAM_OFFSET))(this, NGPJEGEADOA);
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_GLOBALMAPRESPONSE_MHMEEKKKABN_OFFSET))(this, KIKFHBMCEEP);
 		}
 	};
 }

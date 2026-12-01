@@ -6,7 +6,7 @@ namespace System::Threading { template <typename T> class ThreadLocal_1; }
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int ManagedBlockQueue_1_TypeDefinitionIndex = 18013;
+	inline static constexpr unsigned int ManagedBlockQueue_1_TypeDefinitionIndex = 18573;
 
 	template <typename T>
 	class ManagedBlockQueue_1 : public ::System::Object

@@ -5,12 +5,12 @@
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::Events { class UnityEvent; }
 
-#define ROOTMOTION_FINALIK_INTERACTIONOBJECT_INTERACTIONEVENT_ACTIVATE_OFFSET UNITYSDK_OFFSET(0x1FE323C0)
-#define ROOTMOTION_FINALIK_INTERACTIONOBJECT_INTERACTIONEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE324B0)
+#define ROOTMOTION_FINALIK_INTERACTIONOBJECT_INTERACTIONEVENT_ACTIVATE_OFFSET UNITYSDK_OFFSET(0x21590A90)
+#define ROOTMOTION_FINALIK_INTERACTIONOBJECT_INTERACTIONEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x21590B80)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int InteractionObject_InteractionEvent_TypeDefinitionIndex = 36800;
+	inline static constexpr unsigned int InteractionObject_InteractionEvent_TypeDefinitionIndex = 37867;
 
 	class InteractionObject_InteractionEvent : public ::System::Object
 	{

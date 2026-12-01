@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/TextAnchor.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_MONOCHESSBOARDDIAMONDLAYOUTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15ABA450)
+#define MOLEMOLE_MONOCHESSBOARDDIAMONDLAYOUTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x131A14F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoChessboardDiamondLayoutData_TypeDefinitionIndex = 75167;
+	inline static constexpr unsigned int MonoChessboardDiamondLayoutData_TypeDefinitionIndex = 65092;
 
 	class MonoChessboardDiamondLayoutData : public ::UnityEngine::MonoBehaviour
 	{

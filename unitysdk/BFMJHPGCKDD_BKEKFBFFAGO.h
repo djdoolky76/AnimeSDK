@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/EUILayoutPlatform.h"
+#include "unitysdk/NDJMLGEEHAC.h"
+
+template <typename T> class OFFOKECEPFF_1;
+
+#define BFMJHPGCKDD_BKEKFBFFAGO_AKIOLIDIJJO_OFFSET UNITYSDK_OFFSET(0x17DDA1E0)
+#define BFMJHPGCKDD_BKEKFBFFAGO_BGPBGNHBGKO_OFFSET UNITYSDK_OFFSET(0x17DDA190)
+#define BFMJHPGCKDD_BKEKFBFFAGO_GLOABAHHMAE_OFFSET UNITYSDK_OFFSET(0x17DDA1A0)
+#define BFMJHPGCKDD_BKEKFBFFAGO_IGFHAGBBPEH_OFFSET UNITYSDK_OFFSET(0x17DDA1B0)
+#define BFMJHPGCKDD_BKEKFBFFAGO_MAHIDAMGGEO_OFFSET UNITYSDK_OFFSET(0x17DDA1C0)
+#define BFMJHPGCKDD_BKEKFBFFAGO_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x17DDA0C0)
+#define BFMJHPGCKDD_BKEKFBFFAGO_PNFBGIAMPOA_OFFSET UNITYSDK_OFFSET(0x17DDA1D0)
+#define BFMJHPGCKDD_BKEKFBFFAGO__CTOR_OFFSET UNITYSDK_OFFSET(0x17DDA180)
+
+inline static constexpr unsigned int BFMJHPGCKDD_BKEKFBFFAGO_TypeDefinitionIndex = 70277;
+
+class BFMJHPGCKDD_BKEKFBFFAGO : public ::NDJMLGEEHAC
+{
+public:
+	::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>* _JCMGJILOCPP_k__BackingField; // 0x88
+	::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>* _LDMFKKNEHDH_k__BackingField; // 0x90
+	::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>* _NJPAKDPLDAO_k__BackingField; // 0x98
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BFMJHPGCKDD_BKEKFBFFAGO__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OnCreateProperty()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BFMJHPGCKDD_BKEKFBFFAGO_ONCREATEPROPERTY_OFFSET))(this);
+	}
+
+	::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>* BGPBGNHBGKO()
+	{
+		return ((::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>*(*)(::PVOID))((::PBYTE)hIl2Cpp + BFMJHPGCKDD_BKEKFBFFAGO_BGPBGNHBGKO_OFFSET))(this);
+	}
+
+	::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>* GLOABAHHMAE()
+	{
+		return ((::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>*(*)(::PVOID))((::PBYTE)hIl2Cpp + BFMJHPGCKDD_BKEKFBFFAGO_GLOABAHHMAE_OFFSET))(this);
+	}
+
+	::System::Void IGFHAGBBPEH(::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>*))((::PBYTE)hIl2Cpp + BFMJHPGCKDD_BKEKFBFFAGO_IGFHAGBBPEH_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void MAHIDAMGGEO(::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>*))((::PBYTE)hIl2Cpp + BFMJHPGCKDD_BKEKFBFFAGO_MAHIDAMGGEO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>* PNFBGIAMPOA()
+	{
+		return ((::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>*(*)(::PVOID))((::PBYTE)hIl2Cpp + BFMJHPGCKDD_BKEKFBFFAGO_PNFBGIAMPOA_OFFSET))(this);
+	}
+
+	::System::Void AKIOLIDIJJO(::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::MoleMole::EUILayoutPlatform>*))((::PBYTE)hIl2Cpp + BFMJHPGCKDD_BKEKFBFFAGO_AKIOLIDIJJO_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

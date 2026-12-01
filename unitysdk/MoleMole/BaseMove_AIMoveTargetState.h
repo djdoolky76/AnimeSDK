@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BaseMove_AIMoveTargetState_TypeDefinitionIndex = 68891;
+	inline static constexpr unsigned int BaseMove_AIMoveTargetState_TypeDefinitionIndex = 89657;
 
 	enum class BaseMove_AIMoveTargetState : ::System::Int32
 	{

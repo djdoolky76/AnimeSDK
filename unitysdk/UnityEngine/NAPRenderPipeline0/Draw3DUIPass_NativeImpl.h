@@ -8,12 +8,12 @@
 
 namespace UnityEngine::NAPRenderPipeline0 { class Draw3DUIPassNativeState; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_DRAW3DUIPASS_NATIVEIMPL_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E5428D0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_DRAW3DUIPASS_NATIVEIMPL__CTOR_OFFSET UNITYSDK_OFFSET(0x1E542850)
+#define UNITYENGINE_NAPRENDERPIPELINE0_DRAW3DUIPASS_NATIVEIMPL_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1FB9AB80)
+#define UNITYENGINE_NAPRENDERPIPELINE0_DRAW3DUIPASS_NATIVEIMPL__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB9AB00)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int Draw3DUIPass_NativeImpl_TypeDefinitionIndex = 5742;
+	inline static constexpr unsigned int Draw3DUIPass_NativeImpl_TypeDefinitionIndex = 5745;
 
 	class Draw3DUIPass_NativeImpl : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{

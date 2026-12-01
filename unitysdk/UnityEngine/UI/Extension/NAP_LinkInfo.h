@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int NAP_LinkInfo_TypeDefinitionIndex = 44246;
+	inline static constexpr unsigned int NAP_LinkInfo_TypeDefinitionIndex = 39692;
 
 	struct alignas(8) NAP_LinkInfo
 	{

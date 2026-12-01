@@ -7,7 +7,7 @@ namespace UnityEngine { class Component; }
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int Variable_1___c__DisplayClass26_3_TypeDefinitionIndex = 29838;
+	inline static constexpr unsigned int Variable_1___c__DisplayClass26_3_TypeDefinitionIndex = 30284;
 
 	template <typename T1, typename T2, typename T3>
 	class Variable_1___c__DisplayClass26_3 : public ::System::Object

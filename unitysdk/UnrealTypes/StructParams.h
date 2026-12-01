@@ -10,25 +10,25 @@ namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class PropertyParamsBase; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define UNREALTYPES_STRUCTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E29C700)
+#define UNREALTYPES_STRUCTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F739FA0)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int StructParams_TypeDefinitionIndex = 27788;
+	inline static constexpr unsigned int StructParams_TypeDefinitionIndex = 28682;
 
 	class StructParams : public ::System::Object
 	{
 	public:
-		::System::Object* VirtualProxy; // 0x10
-		::System::Func_1<::UnrealTypes::ScriptStruct*>* SuperFunc; // 0x18
-		::System::Type* Type; // 0x20
-		::System::String* Namespace; // 0x28
-		::Il2CppArray<::UnrealTypes::PropertyParamsBase*>* PropertyArray; // 0x30
-		::System::Func_1<::UnrealTypes::ICppStructOps*>* StructOpsFunc; // 0x38
-		::System::String* Name; // 0x40
+		::System::String* Namespace; // 0x10
+		::System::Object* VirtualProxy; // 0x18
+		::Il2CppArray<::UnrealTypes::PropertyParamsBase*>* PropertyArray; // 0x20
+		::System::Func_1<::UnrealTypes::ICppStructOps*>* StructOpsFunc; // 0x28
+		::System::Type* Type; // 0x30
+		::System::String* Name; // 0x38
+		::System::Func_1<::UnrealTypes::ScriptStruct*>* SuperFunc; // 0x40
 		::UnrealTypes::StructFlags StructFlags; // 0x48
-		::System::Int32 SizeOf; // 0x4C
-		::System::UInt32 TypeId; // 0x50
+		::System::UInt32 TypeId; // 0x4C
+		::System::Int32 SizeOf; // 0x50
 		::System::Int32 AlignOf; // 0x54
 
 		::System::Void _ctor()

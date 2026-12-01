@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemCullingMode_TypeDefinitionIndex = 7765;
+	inline static constexpr unsigned int ParticleSystemCullingMode_TypeDefinitionIndex = 7772;
 
 	enum class ParticleSystemCullingMode : ::System::Int32
 	{

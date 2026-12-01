@@ -5,26 +5,26 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Keyframe.h"
 
-#define FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_HERMITEINTERVAL_FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_IKEYFRAMEINTERVAL_CONTAINS_OFFSET UNITYSDK_OFFSET(0x1FBA1340)
-#define FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_HERMITEINTERVAL_FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_IKEYFRAMEINTERVAL_INTEGRAL_OFFSET UNITYSDK_OFFSET(0x1FBA0D60)
-#define FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_HERMITEINTERVAL_INTEGRALINTERNAL_OFFSET UNITYSDK_OFFSET(0x1FBA0BB0)
-#define FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_HERMITEINTERVAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBA1370)
+#define FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_HERMITEINTERVAL_FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_IKEYFRAMEINTERVAL_CONTAINS_OFFSET UNITYSDK_OFFSET(0x212F7830)
+#define FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_HERMITEINTERVAL_FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_IKEYFRAMEINTERVAL_INTEGRAL_OFFSET UNITYSDK_OFFSET(0x212F7250)
+#define FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_HERMITEINTERVAL_INTEGRALINTERNAL_OFFSET UNITYSDK_OFFSET(0x212F70A0)
+#define FOUNDATION_EXTENSION_ANIMATIONCURVEDETAIL_HERMITEINTERVAL__CTOR_OFFSET UNITYSDK_OFFSET(0x212F7860)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Extension_AnimationCurveDetail_HermiteInterval_TypeDefinitionIndex = 8908;
+	inline static constexpr unsigned int Extension_AnimationCurveDetail_HermiteInterval_TypeDefinitionIndex = 9009;
 
 	class Extension_AnimationCurveDetail_HermiteInterval : public ::System::Object
 	{
 	public:
-		::Foundation::Function::FixedPolynomial _integralPolynomial; // 0x10
-		::System::Single _integralOneCache; // 0x34
-		::Foundation::Function::FixedPolynomial _timeTransform; // 0x38
-		::Foundation::Function::FixedPolynomial _evaluatePolynomial; // 0x5C
-		::System::Single _integralZeroCache; // 0x80
-		::Foundation::Unreal::Interval_1<::System::Single> _timeInterval; // 0x84
+		::System::Single _integralZeroCache; // 0x10
+		::Foundation::Function::FixedPolynomial _timeTransform; // 0x14
+		::Foundation::Function::FixedPolynomial _evaluatePolynomial; // 0x38
+		::Foundation::Function::FixedPolynomial _integralPolynomial; // 0x5C
+		::Foundation::Function::FixedPolynomial _derivativePolynomial; // 0x80
+		::Foundation::Unreal::Interval_1<::System::Single> _timeInterval; // 0xA4
 		::System::Byte _padding0[0x8];
-		::Foundation::Function::FixedPolynomial _derivativePolynomial; // 0x94
+		::System::Single _integralOneCache; // 0xB4
 
 		::System::Void _ctor(::UnityEngine::Keyframe& lhs, ::UnityEngine::Keyframe& rhs, ::System::Boolean inclusiveRight)
 		{

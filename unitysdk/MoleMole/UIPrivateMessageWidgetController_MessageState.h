@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPrivateMessageWidgetController_MessageState_TypeDefinitionIndex = 77887;
+	inline static constexpr unsigned int UIPrivateMessageWidgetController_MessageState_TypeDefinitionIndex = 66173;
 
 	enum class UIPrivateMessageWidgetController_MessageState : ::System::Int32
 	{

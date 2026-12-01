@@ -6,11 +6,11 @@ namespace NodeGraph { class GraphNodeMacroInput; }
 namespace NodeGraph { class GraphNodeMacroOutput; }
 namespace NodeGraph { class NodeGraphBase; }
 
-#define NODEGRAPH_GRAPHNODEMACROEDITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x129166C0)
+#define NODEGRAPH_GRAPHNODEMACROEDITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1412F930)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphNodeMacroEditor_TypeDefinitionIndex = 60005;
+	inline static constexpr unsigned int GraphNodeMacroEditor_TypeDefinitionIndex = 91348;
 
 	class GraphNodeMacroEditor : public ::NodeGraph::GraphNodeBase
 	{

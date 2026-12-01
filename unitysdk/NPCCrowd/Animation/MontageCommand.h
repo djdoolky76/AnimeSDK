@@ -7,7 +7,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageCommand_TypeDefinitionIndex = 54999;
+	inline static constexpr unsigned int MontageCommand_TypeDefinitionIndex = 43755;
 
 	struct alignas(4) MontageCommand
 	{

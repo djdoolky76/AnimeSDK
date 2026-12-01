@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ArrayEnumX_TypeDefinitionIndex = 8390;
+	inline static constexpr unsigned int ArrayEnumX_TypeDefinitionIndex = 7855;
 
 	class ArrayEnumX : public ::System::Object
 	{

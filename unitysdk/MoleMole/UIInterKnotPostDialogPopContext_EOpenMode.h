@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotPostDialogPopContext_EOpenMode_TypeDefinitionIndex = 60626;
+	inline static constexpr unsigned int UIInterKnotPostDialogPopContext_EOpenMode_TypeDefinitionIndex = 56599;
 
 	enum class UIInterKnotPostDialogPopContext_EOpenMode : ::System::Int32
 	{

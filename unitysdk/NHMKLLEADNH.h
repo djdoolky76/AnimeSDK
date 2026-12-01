@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ANLDNILGJHN.h"
+#include "unitysdk/BKMBCLPONHA.h"
+#include "unitysdk/JMCMPOHAODD.h"
+#include "unitysdk/MHOOPAFKJKB.h"
+#include "unitysdk/MIPGLPBHOCM.h"
+#include "unitysdk/NDCOOHIHLEC.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/KGOFMNKNAMI.h"
+#include "unitysdk/PFBGMACJIAC.h"
+
+class PFJCGKACAHP;
+template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6> class HIMKEIFOMPN_6;
+
+#define NHMKLLEADNH_BGNLOPIMIJJ_OFFSET UNITYSDK_OFFSET(0x1207D710)
+#define NHMKLLEADNH_DCPBKDONDPA_OFFSET UNITYSDK_OFFSET(0x1207D880)
+#define NHMKLLEADNH_FOMLABKAFGI_OFFSET UNITYSDK_OFFSET(0x1207D7E0)
+#define NHMKLLEADNH_GBLHGFNHDCB_OFFSET UNITYSDK_OFFSET(0x1207D730)
+#define NHMKLLEADNH_NLMJIDCJABK_OFFSET UNITYSDK_OFFSET(0x1207D900)
+#define NHMKLLEADNH_OOEFFNHLOAH_OFFSET UNITYSDK_OFFSET(0x1207D990)
+#define NHMKLLEADNH__CTOR_OFFSET UNITYSDK_OFFSET(0x1207D5B0)
+
+inline static constexpr unsigned int NHMKLLEADNH_TypeDefinitionIndex = 74036;
+
+class NHMKLLEADNH : public ::System::Object
+{
+public:
+	::HIMKEIFOMPN_6<::PFJCGKACAHP*, ::BKMBCLPONHA, ::ANLDNILGJHN, ::JMCMPOHAODD, ::NDCOOHIHLEC, ::MIPGLPBHOCM>* OOIKGNGJBHH; // 0x10
+
+	::System::Void _ctor(::System::Int32 OMNGCBKIHNC)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NHMKLLEADNH__CTOR_OFFSET))(this, OMNGCBKIHNC);
+	}
+
+	::MHOOPAFKJKB BGNLOPIMIJJ()
+	{
+		return ((::MHOOPAFKJKB(*)(::PVOID))((::PBYTE)hIl2Cpp + NHMKLLEADNH_BGNLOPIMIJJ_OFFSET))(this);
+	}
+
+	::System::Void GBLHGFNHDCB(::BKMBCLPONHA& OEPKJEENNNP, ::KGOFMNKNAMI& AJLFLODAIJL)
+	{
+		return ((::System::Void(*)(::PVOID, ::BKMBCLPONHA&, ::KGOFMNKNAMI&))((::PBYTE)hIl2Cpp + NHMKLLEADNH_GBLHGFNHDCB_OFFSET))(this, OEPKJEENNNP, AJLFLODAIJL);
+	}
+
+	::System::Boolean FOMLABKAFGI(::PFBGMACJIAC GLOKBHBFPLB)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::PFBGMACJIAC))((::PBYTE)hIl2Cpp + NHMKLLEADNH_FOMLABKAFGI_OFFSET))(this, GLOKBHBFPLB);
+	}
+
+	::System::Int32 DCPBKDONDPA()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NHMKLLEADNH_DCPBKDONDPA_OFFSET))(this);
+	}
+
+	::System::Void NLMJIDCJABK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NHMKLLEADNH_NLMJIDCJABK_OFFSET))(this);
+	}
+
+	::PFBGMACJIAC OOEFFNHLOAH(::JMCMPOHAODD& DEIGIOACHIM)
+	{
+		return ((::PFBGMACJIAC(*)(::PVOID, ::JMCMPOHAODD&))((::PBYTE)hIl2Cpp + NHMKLLEADNH_OOEFFNHLOAH_OFFSET))(this, DEIGIOACHIM);
+	}
+};

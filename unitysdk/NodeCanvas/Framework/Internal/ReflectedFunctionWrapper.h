@@ -5,12 +5,12 @@
 namespace NodeCanvas::Framework { class IBlackboard; }
 namespace System::Reflection { class MethodInfo; }
 
-#define NODECANVAS_FRAMEWORK_INTERNAL_REFLECTEDFUNCTIONWRAPPER_CREATE_OFFSET UNITYSDK_OFFSET(0x1E964800)
-#define NODECANVAS_FRAMEWORK_INTERNAL_REFLECTEDFUNCTIONWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E964E10)
+#define NODECANVAS_FRAMEWORK_INTERNAL_REFLECTEDFUNCTIONWRAPPER_CREATE_OFFSET UNITYSDK_OFFSET(0x200AC540)
+#define NODECANVAS_FRAMEWORK_INTERNAL_REFLECTEDFUNCTIONWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x200ACB50)
 
 namespace NodeCanvas::Framework::Internal
 {
-	inline static constexpr unsigned int ReflectedFunctionWrapper_TypeDefinitionIndex = 30373;
+	inline static constexpr unsigned int ReflectedFunctionWrapper_TypeDefinitionIndex = 30359;
 
 	class ReflectedFunctionWrapper : public ::NodeCanvas::Framework::Internal::ReflectedWrapper
 	{

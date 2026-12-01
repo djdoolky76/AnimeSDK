@@ -5,10 +5,10 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define CONFIGRHYTHMMOVEBEATMAPDATA___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x147BADD0)
-#define CONFIGRHYTHMMOVEBEATMAPDATA___C__DISPLAYCLASS1_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x147BADE0)
+#define CONFIGRHYTHMMOVEBEATMAPDATA___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x199FEAE0)
+#define CONFIGRHYTHMMOVEBEATMAPDATA___C__DISPLAYCLASS1_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x199FEAF0)
 
-inline static constexpr unsigned int ConfigRhythmMoveBeatMapData___c__DisplayClass1_0_TypeDefinitionIndex = 72557;
+inline static constexpr unsigned int ConfigRhythmMoveBeatMapData___c__DisplayClass1_0_TypeDefinitionIndex = 48139;
 
 class ConfigRhythmMoveBeatMapData___c__DisplayClass1_0 : public ::System::Object
 {

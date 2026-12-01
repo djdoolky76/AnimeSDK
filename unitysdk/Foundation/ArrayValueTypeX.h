@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ArrayValueTypeX_TypeDefinitionIndex = 8705;
+	inline static constexpr unsigned int ArrayValueTypeX_TypeDefinitionIndex = 8658;
 
 	class ArrayValueTypeX : public ::System::Object
 	{

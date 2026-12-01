@@ -7,59 +7,59 @@ namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Predicate_1; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E1EA310)
-#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__CLEAR_B__98_0_OFFSET UNITYSDK_OFFSET(0x1E1EA470)
-#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1EA350)
-#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__ONDISABLE_B__85_0_OFFSET UNITYSDK_OFFSET(0x1E1EA360)
-#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__PAUSE_B__93_0_OFFSET UNITYSDK_OFFSET(0x1E1EA3B0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__PLAY_B__92_0_OFFSET UNITYSDK_OFFSET(0x1E1EA380)
-#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__REFRESHPARTICLES_B__103_1_OFFSET UNITYSDK_OFFSET(0x1E1EA4A0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__STARTEMISSION_B__96_0_OFFSET UNITYSDK_OFFSET(0x1E1EA410)
-#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__STOPEMISSION_B__97_0_OFFSET UNITYSDK_OFFSET(0x1E1EA440)
-#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__STOP_B__95_0_OFFSET UNITYSDK_OFFSET(0x1E1EA3E0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F798B00)
+#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__CLEAR_B__98_0_OFFSET UNITYSDK_OFFSET(0x1F798C60)
+#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F798B40)
+#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__ONDISABLE_B__85_0_OFFSET UNITYSDK_OFFSET(0x1F798B50)
+#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__PAUSE_B__93_0_OFFSET UNITYSDK_OFFSET(0x1F798BA0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__PLAY_B__92_0_OFFSET UNITYSDK_OFFSET(0x1F798B70)
+#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__REFRESHPARTICLES_B__103_1_OFFSET UNITYSDK_OFFSET(0x1F798C90)
+#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__STARTEMISSION_B__96_0_OFFSET UNITYSDK_OFFSET(0x1F798C00)
+#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__STOPEMISSION_B__97_0_OFFSET UNITYSDK_OFFSET(0x1F798C30)
+#define COFFEE_UIEXTENSIONS_UIPARTICLE___C__STOP_B__95_0_OFFSET UNITYSDK_OFFSET(0x1F798BD0)
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticle___c_TypeDefinitionIndex = 34405;
+	inline static constexpr unsigned int UIParticle___c_TypeDefinitionIndex = 35313;
 
 	class UIParticle___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::Coffee::UIExtensions::UIParticleRenderer*>** StaticGet___9__85_0()
 		{
-			return (::System::Action_1<::Coffee::UIExtensions::UIParticleRenderer*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2A2B0);
+			return (::System::Action_1<::Coffee::UIExtensions::UIParticleRenderer*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2B6A0);
 		}
 		static ::System::Action_1<::UnityEngine::ParticleSystem*>** StaticGet___9__95_0()
 		{
-			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2A2B8);
-		}
-		static ::System::Action_1<::UnityEngine::ParticleSystem*>** StaticGet___9__97_0()
-		{
-			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2A2C0);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2A2C8);
+			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2B6A8);
 		}
 		static ::System::Action_1<::UnityEngine::ParticleSystem*>** StaticGet___9__96_0()
 		{
-			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2A2D0);
-		}
-		static ::System::Action_1<::UnityEngine::ParticleSystem*>** StaticGet___9__98_0()
-		{
-			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2A2D8);
-		}
-		static ::System::Action_1<::UnityEngine::ParticleSystem*>** StaticGet___9__93_0()
-		{
-			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2A2E0);
+			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2B6B0);
 		}
 		static ::System::Predicate_1<::UnityEngine::ParticleSystem*>** StaticGet___9__103_1()
 		{
-			return (::System::Predicate_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2A2E8);
+			return (::System::Predicate_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2B6B8);
+		}
+		static ::System::Action_1<::UnityEngine::ParticleSystem*>** StaticGet___9__98_0()
+		{
+			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2B6C0);
+		}
+		static ::System::Action_1<::UnityEngine::ParticleSystem*>** StaticGet___9__93_0()
+		{
+			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2B6C8);
 		}
 		static ::System::Action_1<::UnityEngine::ParticleSystem*>** StaticGet___9__92_0()
 		{
-			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2A2F0);
+			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2B6D0);
+		}
+		static ::System::Action_1<::UnityEngine::ParticleSystem*>** StaticGet___9__97_0()
+		{
+			return (::System::Action_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2B6D8);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIParticle___c_TypeDefinitionIndex)->GetStaticField(0x2B6E0);
 		}
 
 		static ::System::Void _cctor()

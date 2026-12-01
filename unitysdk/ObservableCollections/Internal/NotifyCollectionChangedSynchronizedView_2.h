@@ -13,7 +13,7 @@ namespace System::ComponentModel { class PropertyChangedEventHandler; }
 
 namespace ObservableCollections::Internal
 {
-	inline static constexpr unsigned int NotifyCollectionChangedSynchronizedView_2_TypeDefinitionIndex = 28205;
+	inline static constexpr unsigned int NotifyCollectionChangedSynchronizedView_2_TypeDefinitionIndex = 29001;
 
 	template <typename T1, typename T2>
 	class NotifyCollectionChangedSynchronizedView_2 : public ::System::Object

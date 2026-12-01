@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FHJPJMKIHBG.h"
+#include "unitysdk/NELPCEJDKHK.h"
 #include "unitysdk/System/Object.h"
 
 namespace Foundation { class ParallelFileVerifier; }
 
-#define FOUNDATION_PARALLELFILEVERIFIER___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x142C0AC0)
-#define FOUNDATION_PARALLELFILEVERIFIER___C__DISPLAYCLASS3_0__DOSLICE_PREFASTCHECK_B__0_OFFSET UNITYSDK_OFFSET(0x142C0AD0)
+#define FOUNDATION_PARALLELFILEVERIFIER___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13B752C0)
+#define FOUNDATION_PARALLELFILEVERIFIER___C__DISPLAYCLASS3_0__DOSLICE_PREFASTCHECK_B__0_OFFSET UNITYSDK_OFFSET(0x13B752D0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ParallelFileVerifier___c__DisplayClass3_0_TypeDefinitionIndex = 50670;
+	inline static constexpr unsigned int ParallelFileVerifier___c__DisplayClass3_0_TypeDefinitionIndex = 87961;
 
 	class ParallelFileVerifier___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::Foundation::ParallelFileVerifier* __4__this; // 0x10
-		::FHJPJMKIHBG checkFile; // 0x18
+		::NELPCEJDKHK checkFile; // 0x10
+		::Foundation::ParallelFileVerifier* __4__this; // 0x58
 
 		::System::Void _ctor()
 		{

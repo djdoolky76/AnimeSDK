@@ -5,8 +5,8 @@
 namespace System { class String; }
 namespace System::Xml::Schema { class XmlSchemaInfo; }
 
-#define SYSTEM_XML_ATTRIBUTEPSVIINFO_RESET_OFFSET UNITYSDK_OFFSET(0x1F51A1C0)
-#define SYSTEM_XML_ATTRIBUTEPSVIINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F51A160)
+#define SYSTEM_XML_ATTRIBUTEPSVIINFO_RESET_OFFSET UNITYSDK_OFFSET(0x20C1DA40)
+#define SYSTEM_XML_ATTRIBUTEPSVIINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x20C1D9E0)
 
 namespace System::Xml
 {
@@ -15,9 +15,9 @@ namespace System::Xml
 	class AttributePSVIInfo : public ::System::Object
 	{
 	public:
-		::System::String* localName; // 0x10
+		::System::Object* typedAttributeValue; // 0x10
 		::System::Xml::Schema::XmlSchemaInfo* attributeSchemaInfo; // 0x18
-		::System::Object* typedAttributeValue; // 0x20
+		::System::String* localName; // 0x20
 		::System::String* namespaceUri; // 0x28
 
 		::System::Void _ctor()

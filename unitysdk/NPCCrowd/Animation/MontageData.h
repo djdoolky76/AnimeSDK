@@ -8,12 +8,12 @@
 namespace NPCCrowd::Animation { class IMontageClipTimeDataProvider; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ANIMATION_MONTAGEDATA_GETLENGTH_OFFSET UNITYSDK_OFFSET(0x709690)
-#define NPCCROWD_ANIMATION_MONTAGEDATA__GETLENGTH_G__CALCLENGTH_3_0_OFFSET UNITYSDK_OFFSET(0x1363DCE0)
+#define NPCCROWD_ANIMATION_MONTAGEDATA_GETLENGTH_OFFSET UNITYSDK_OFFSET(0x5CA710)
+#define NPCCROWD_ANIMATION_MONTAGEDATA__GETLENGTH_G__CALCLENGTH_3_0_OFFSET UNITYSDK_OFFSET(0xF0B8DB0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageData_TypeDefinitionIndex = 52951;
+	inline static constexpr unsigned int MontageData_TypeDefinitionIndex = 50995;
 
 	struct alignas(8) MontageData
 	{

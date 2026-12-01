@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class GPCLMNFMNBJ;
+class BBECNJBAMHN;
 
-#define MOLEMOLE_UIFISHINGCONTESTRESULTROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19865F50)
+#define MOLEMOLE_UIFISHINGCONTESTRESULTROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE52FB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFishingContestResultRowContext_TypeDefinitionIndex = 46037;
+	inline static constexpr unsigned int UIFishingContestResultRowContext_TypeDefinitionIndex = 59924;
 
 	class UIFishingContestResultRowContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::GPCLMNFMNBJ* PlayerInfo; // 0x28
+		::BBECNJBAMHN* PlayerInfo; // 0x28
 		::System::Int32 Sort; // 0x30
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovTipsDialogPopWindowController_DialogType_TypeDefinitionIndex = 43363;
+	inline static constexpr unsigned int UIBangkovTipsDialogPopWindowController_DialogType_TypeDefinitionIndex = 59678;
 
 	enum class UIBangkovTipsDialogPopWindowController_DialogType : ::System::Int32
 	{

@@ -8,7 +8,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int ReversibleDataBlenderBuilder_2_TypeDefinitionIndex = 36243;
+	inline static constexpr unsigned int ReversibleDataBlenderBuilder_2_TypeDefinitionIndex = 37160;
 
 	template <typename T1, typename T2>
 	class ReversibleDataBlenderBuilder_2

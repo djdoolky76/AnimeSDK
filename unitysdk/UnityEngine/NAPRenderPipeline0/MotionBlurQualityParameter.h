@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/MotionBlurQuality.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_MOTIONBLURQUALITYPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDA9420)
+#define UNITYENGINE_NAPRENDERPIPELINE0_MOTIONBLURQUALITYPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x204C01B0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int MotionBlurQualityParameter_TypeDefinitionIndex = 6104;
+	inline static constexpr unsigned int MotionBlurQualityParameter_TypeDefinitionIndex = 6107;
 
 	class MotionBlurQualityParameter
 	{

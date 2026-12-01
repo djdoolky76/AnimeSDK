@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections { class ArrayList; }
 namespace System::Collections { class Hashtable; }
 
-#define SYSTEM_RUNTIME_REMOTING_CHANNELDATA_COPYFROM_OFFSET UNITYSDK_OFFSET(0x1D1B9360)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELDATA_GET_CLIENTPROVIDERS_OFFSET UNITYSDK_OFFSET(0x1D1B9200)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELDATA_GET_CUSTOMPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1D1B92B0)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELDATA_GET_SERVERPROVIDERS_OFFSET UNITYSDK_OFFSET(0x1D1B9150)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1BA1A0)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELDATA_COPYFROM_OFFSET UNITYSDK_OFFSET(0x1E8E0D20)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELDATA_GET_CLIENTPROVIDERS_OFFSET UNITYSDK_OFFSET(0x1E8E0BC0)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELDATA_GET_CUSTOMPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1E8E0C70)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELDATA_GET_SERVERPROVIDERS_OFFSET UNITYSDK_OFFSET(0x1E8E0B10)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E1B60)
 
 namespace System::Runtime::Remoting
 {
@@ -19,13 +19,13 @@ namespace System::Runtime::Remoting
 	class ChannelData : public ::System::Object
 	{
 	public:
-		::System::String* Ref; // 0x10
-		::System::String* DelayLoadAsClientChannel; // 0x18
-		::System::Collections::ArrayList* _serverProviders; // 0x20
-		::System::Collections::Hashtable* _customProperties; // 0x28
-		::System::String* Type; // 0x30
-		::System::String* Id; // 0x38
-		::System::Collections::ArrayList* _clientProviders; // 0x40
+		::System::Collections::ArrayList* _clientProviders; // 0x10
+		::System::Collections::ArrayList* _serverProviders; // 0x18
+		::System::Collections::Hashtable* _customProperties; // 0x20
+		::System::String* Id; // 0x28
+		::System::String* DelayLoadAsClientChannel; // 0x30
+		::System::String* Ref; // 0x38
+		::System::String* Type; // 0x40
 
 		::System::Void _ctor()
 		{

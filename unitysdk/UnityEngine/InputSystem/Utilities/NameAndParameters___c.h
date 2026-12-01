@@ -6,24 +6,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define UNITYENGINE_INPUTSYSTEM_UTILITIES_NAMEANDPARAMETERS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5F2CC0)
-#define UNITYENGINE_INPUTSYSTEM_UTILITIES_NAMEANDPARAMETERS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5F2D00)
-#define UNITYENGINE_INPUTSYSTEM_UTILITIES_NAMEANDPARAMETERS___C__TOSTRING_B__8_0_OFFSET UNITYSDK_OFFSET(0x1F5F2D10)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_NAMEANDPARAMETERS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20CDA170)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_NAMEANDPARAMETERS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20CDA1B0)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_NAMEANDPARAMETERS___C__TOSTRING_B__8_0_OFFSET UNITYSDK_OFFSET(0x20CDA1C0)
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int NameAndParameters___c_TypeDefinitionIndex = 32130;
+	inline static constexpr unsigned int NameAndParameters___c_TypeDefinitionIndex = 33038;
 
 	class NameAndParameters___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NameAndParameters___c_TypeDefinitionIndex)->GetStaticField(0x28D90);
-		}
 		static ::System::Func_2<::UnityEngine::InputSystem::Utilities::NamedValue, ::System::String*>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::UnityEngine::InputSystem::Utilities::NamedValue, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NameAndParameters___c_TypeDefinitionIndex)->GetStaticField(0x28D98);
+			return (::System::Func_2<::UnityEngine::InputSystem::Utilities::NamedValue, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NameAndParameters___c_TypeDefinitionIndex)->GetStaticField(0x2A180);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NameAndParameters___c_TypeDefinitionIndex)->GetStaticField(0x2A188);
 		}
 
 		static ::System::Void _cctor()

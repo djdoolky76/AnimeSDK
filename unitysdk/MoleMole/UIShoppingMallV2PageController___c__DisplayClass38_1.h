@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UISHOPPINGMALLV2PAGECONTROLLER___C__DISPLAYCLASS38_1__CTOR_OFFSET UNITYSDK_OFFSET(0x167C7970)
-#define MOLEMOLE_UISHOPPINGMALLV2PAGECONTROLLER___C__DISPLAYCLASS38_1__DOBUY_B__0_OFFSET UNITYSDK_OFFSET(0x167C7980)
+#define MOLEMOLE_UISHOPPINGMALLV2PAGECONTROLLER___C__DISPLAYCLASS38_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A207070)
+#define MOLEMOLE_UISHOPPINGMALLV2PAGECONTROLLER___C__DISPLAYCLASS38_1__DOBUY_B__0_OFFSET UNITYSDK_OFFSET(0x1A207080)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIShoppingMallV2PageController___c__DisplayClass38_1_TypeDefinitionIndex = 77167;
+	inline static constexpr unsigned int UIShoppingMallV2PageController___c__DisplayClass38_1_TypeDefinitionIndex = 55885;
 
 	template <typename T>
 	class UIShoppingMallV2PageController___c__DisplayClass38_1 : public ::System::Object

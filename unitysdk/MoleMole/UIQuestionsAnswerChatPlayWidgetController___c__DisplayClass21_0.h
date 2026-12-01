@@ -6,20 +6,20 @@ namespace MoleMole { class UIQuestionsAnswerChatPlayWidgetController; }
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIQUESTIONSANSWERCHATPLAYWIDGETCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17993420)
-#define MOLEMOLE_UIQUESTIONSANSWERCHATPLAYWIDGETCONTROLLER___C__DISPLAYCLASS21_0__STARTPLAYTEXT_B__0_OFFSET UNITYSDK_OFFSET(0x17994320)
-#define MOLEMOLE_UIQUESTIONSANSWERCHATPLAYWIDGETCONTROLLER___C__DISPLAYCLASS21_0__STARTPLAYTEXT_B__1_OFFSET UNITYSDK_OFFSET(0x17994470)
+#define MOLEMOLE_UIQUESTIONSANSWERCHATPLAYWIDGETCONTROLLER___C__DISPLAYCLASS21_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17292730)
+#define MOLEMOLE_UIQUESTIONSANSWERCHATPLAYWIDGETCONTROLLER___C__DISPLAYCLASS21_0__STARTPLAYTEXT_B__0_OFFSET UNITYSDK_OFFSET(0x17292810)
+#define MOLEMOLE_UIQUESTIONSANSWERCHATPLAYWIDGETCONTROLLER___C__DISPLAYCLASS21_0__STARTPLAYTEXT_B__1_OFFSET UNITYSDK_OFFSET(0x17292960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIQuestionsAnswerChatPlayWidgetController___c__DisplayClass21_0_TypeDefinitionIndex = 42022;
+	inline static constexpr unsigned int UIQuestionsAnswerChatPlayWidgetController___c__DisplayClass21_0_TypeDefinitionIndex = 44935;
 
 	class UIQuestionsAnswerChatPlayWidgetController___c__DisplayClass21_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIQuestionsAnswerChatPlayWidgetController* __4__this; // 0x10
-		::System::Action* __9__1; // 0x18
-		::System::String* textKey; // 0x20
+		::System::String* textKey; // 0x10
+		::MoleMole::UIQuestionsAnswerChatPlayWidgetController* __4__this; // 0x18
+		::System::Action* __9__1; // 0x20
 
 		::System::Void _ctor()
 		{

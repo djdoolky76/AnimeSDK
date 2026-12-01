@@ -3,7 +3,7 @@
 #include "unitysdk/NAPScrollView/DataStruct/ScrollFloat.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int MonoUITableScrollV2_TableScrollPluginArrow___c__DisplayClass21_1_TypeDefinitionIndex = 40058;
+inline static constexpr unsigned int MonoUITableScrollV2_TableScrollPluginArrow___c__DisplayClass21_1_TypeDefinitionIndex = 41661;
 
 template <typename T>
 struct alignas(4) MonoUITableScrollV2_TableScrollPluginArrow___c__DisplayClass21_1

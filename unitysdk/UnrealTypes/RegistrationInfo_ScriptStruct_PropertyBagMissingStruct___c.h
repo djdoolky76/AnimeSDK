@@ -4,20 +4,20 @@
 
 namespace UnrealTypes { class ICppStructOps; }
 
-#define UNREALTYPES_REGISTRATIONINFO_SCRIPTSTRUCT_PROPERTYBAGMISSINGSTRUCT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2B6730)
-#define UNREALTYPES_REGISTRATIONINFO_SCRIPTSTRUCT_PROPERTYBAGMISSINGSTRUCT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2B6770)
-#define UNREALTYPES_REGISTRATIONINFO_SCRIPTSTRUCT_PROPERTYBAGMISSINGSTRUCT___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x1E2B6780)
+#define UNREALTYPES_REGISTRATIONINFO_SCRIPTSTRUCT_PROPERTYBAGMISSINGSTRUCT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F754420)
+#define UNREALTYPES_REGISTRATIONINFO_SCRIPTSTRUCT_PROPERTYBAGMISSINGSTRUCT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F754460)
+#define UNREALTYPES_REGISTRATIONINFO_SCRIPTSTRUCT_PROPERTYBAGMISSINGSTRUCT___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x1F754470)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_PropertyBagMissingStruct___c_TypeDefinitionIndex = 27864;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_PropertyBagMissingStruct___c_TypeDefinitionIndex = 28760;
 
 	class RegistrationInfo_ScriptStruct_PropertyBagMissingStruct___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_PropertyBagMissingStruct___c_TypeDefinitionIndex)->GetStaticField(0x25290);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_PropertyBagMissingStruct___c_TypeDefinitionIndex)->GetStaticField(0x26680);
 		}
 
 		static ::System::Void _cctor()

@@ -18,7 +18,7 @@ namespace UnityEngine::InputSystem { class InputDevice; }
 
 namespace UnityEngine::InputSystem::Users
 {
-	inline static constexpr unsigned int InputUser_GlobalState_TypeDefinitionIndex = 31825;
+	inline static constexpr unsigned int InputUser_GlobalState_TypeDefinitionIndex = 32733;
 
 	struct alignas(8) InputUser_GlobalState
 	{

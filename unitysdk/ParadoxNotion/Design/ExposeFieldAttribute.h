@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PARADOXNOTION_DESIGN_EXPOSEFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F304710)
+#define PARADOXNOTION_DESIGN_EXPOSEFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x209EF350)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int ExposeFieldAttribute_TypeDefinitionIndex = 30904;
+	inline static constexpr unsigned int ExposeFieldAttribute_TypeDefinitionIndex = 30304;
 
 	class ExposeFieldAttribute : public ::System::Attribute
 	{

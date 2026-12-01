@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ContainerTypeTraits_1_TypeDefinitionIndex = 8565;
+	inline static constexpr unsigned int ContainerTypeTraits_1_TypeDefinitionIndex = 8295;
 
 	template <typename T>
 	class ContainerTypeTraits_1 : public ::System::Object

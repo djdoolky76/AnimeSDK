@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MONO_SECURITY_X509_PKCS9__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCFF720)
+#define MONO_SECURITY_X509_PKCS9__CTOR_OFFSET UNITYSDK_OFFSET(0x21436240)
 
 namespace Mono::Security::X509
 {

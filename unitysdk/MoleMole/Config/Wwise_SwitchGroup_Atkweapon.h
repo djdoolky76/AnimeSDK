@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int Wwise_SwitchGroup_Atkweapon_TypeDefinitionIndex = 58729;
+	inline static constexpr unsigned int Wwise_SwitchGroup_Atkweapon_TypeDefinitionIndex = 60800;
 
 	enum class Wwise_SwitchGroup_Atkweapon : ::System::Int32
 	{
-		Switch_Blunt = 1,
 		Switch_Pierce = 2,
 		Switch_Slash = 0,
+		Switch_Blunt = 1,
 	};
 }

@@ -5,9 +5,9 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 
-#define MB_MULTIMATERIAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F930EF0)
+#define MB_MULTIMATERIAL__CTOR_OFFSET UNITYSDK_OFFSET(0x21087F40)
 
-inline static constexpr unsigned int MB_MultiMaterial_TypeDefinitionIndex = 96140;
+inline static constexpr unsigned int MB_MultiMaterial_TypeDefinitionIndex = 100186;
 
 class MB_MultiMaterial : public ::System::Object
 {

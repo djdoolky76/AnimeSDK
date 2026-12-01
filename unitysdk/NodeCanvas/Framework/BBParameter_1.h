@@ -7,7 +7,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int BBParameter_1_TypeDefinitionIndex = 29373;
+	inline static constexpr unsigned int BBParameter_1_TypeDefinitionIndex = 30626;
 
 	template <typename T>
 	class BBParameter_1 : public ::NodeCanvas::Framework::BBParameter

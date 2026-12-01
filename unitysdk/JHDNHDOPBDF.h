@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/CNNJFLMAOIE.h"
+#include "unitysdk/JKMGGGMMJBM.h"
+#include "unitysdk/LMJEIENJFJP.h"
+#include "unitysdk/OOCKMOMBOJE.h"
+#include "unitysdk/FCDMANMNEEK.h"
+
+#define JHDNHDOPBDF_DDEGPFMKABM_OFFSET UNITYSDK_OFFSET(0x1A09C6F0)
+#define JHDNHDOPBDF_DMHKADEOBFE_OFFSET UNITYSDK_OFFSET(0x1A09C590)
+#define JHDNHDOPBDF_EHFHBKJEHFK_OFFSET UNITYSDK_OFFSET(0x1A09C6E0)
+#define JHDNHDOPBDF_NGDLOKBLPBN_OFFSET UNITYSDK_OFFSET(0x1A09C670)
+#define JHDNHDOPBDF_NNFBOLCMNPI_OFFSET UNITYSDK_OFFSET(0x1A09C540)
+#define JHDNHDOPBDF_OLJEEJLNLID_OFFSET UNITYSDK_OFFSET(0x1A09C5E0)
+#define JHDNHDOPBDF__CTOR_OFFSET UNITYSDK_OFFSET(0x1A09C420)
+
+inline static constexpr unsigned int JHDNHDOPBDF_TypeDefinitionIndex = 96308;
+
+class JHDNHDOPBDF : public ::CNNJFLMAOIE
+{
+public:
+	::OOCKMOMBOJE PAGGFODPHOC; // 0xB8
+	::System::Int32 _PKFKFFAFOCM_k__BackingField; // 0xBC
+
+	::System::Void _ctor(::System::Int32 JDJOCJCFIII, ::JKMGGGMMJBM FMDOPGOFADH, ::LMJEIENJFJP PFIBIGEPMMD)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32, ::JKMGGGMMJBM, ::LMJEIENJFJP))((::PBYTE)hIl2Cpp + JHDNHDOPBDF__CTOR_OFFSET))(this, JDJOCJCFIII, FMDOPGOFADH, PFIBIGEPMMD);
+	}
+
+	::System::Void NNFBOLCMNPI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JHDNHDOPBDF_NNFBOLCMNPI_OFFSET))(this);
+	}
+
+	::System::Void DMHKADEOBFE(::System::Int32 NPEBDKCKMOI)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + JHDNHDOPBDF_DMHKADEOBFE_OFFSET))(this, NPEBDKCKMOI);
+	}
+
+	::System::Void OLJEEJLNLID()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JHDNHDOPBDF_OLJEEJLNLID_OFFSET))(this);
+	}
+
+	::System::Void NGDLOKBLPBN(::FCDMANMNEEK JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::FCDMANMNEEK))((::PBYTE)hIl2Cpp + JHDNHDOPBDF_NGDLOKBLPBN_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Int32 EHFHBKJEHFK()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + JHDNHDOPBDF_EHFHBKJEHFK_OFFSET))(this);
+	}
+
+	::System::Void DDEGPFMKABM(::System::Int32 HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + JHDNHDOPBDF_DDEGPFMKABM_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

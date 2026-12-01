@@ -3,7 +3,7 @@
 #include "unitysdk/System/Security/Authentication/SslProtocols.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_NET_SECURITYPROTOCOL_THROWONNOTALLOWED_OFFSET UNITYSDK_OFFSET(0x1E0CBF50)
+#define SYSTEM_NET_SECURITYPROTOCOL_THROWONNOTALLOWED_OFFSET UNITYSDK_OFFSET(0x1F662E50)
 
 namespace System::Net
 {

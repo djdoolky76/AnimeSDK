@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class HBAALHACNEI;
+class KIKLPLDDHAO;
+namespace System { class Action; }
+
+#define BBOBCJGHFBH_JAJCNBPPJKM_AJGKNOFCDJL_OFFSET UNITYSDK_OFFSET(0x114B78A0)
+#define BBOBCJGHFBH_JAJCNBPPJKM_CIKLIGGPAFC_OFFSET UNITYSDK_OFFSET(0x114B7740)
+#define BBOBCJGHFBH_JAJCNBPPJKM_DFPJHEAMNDG_OFFSET UNITYSDK_OFFSET(0x114B7750)
+#define BBOBCJGHFBH_JAJCNBPPJKM_JKLHDGMELFO_OFFSET UNITYSDK_OFFSET(0x114B78D0)
+#define BBOBCJGHFBH_JAJCNBPPJKM__CTOR_OFFSET UNITYSDK_OFFSET(0x114B7730)
+
+inline static constexpr unsigned int BBOBCJGHFBH_JAJCNBPPJKM_TypeDefinitionIndex = 45125;
+
+class BBOBCJGHFBH_JAJCNBPPJKM : public ::System::Object
+{
+public:
+	::System::Action* FBOBPCBMJCP; // 0x10
+	::System::Int32 GHENDEGMKFM; // 0x18
+	::System::UInt32 BICAIMIMNMA; // 0x1C
+	::System::UInt32 AFIADKFGGBM; // 0x20
+	::System::Int32 GFFMHPMPOKP; // 0x24
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BBOBCJGHFBH_JAJCNBPPJKM__CTOR_OFFSET))(this);
+	}
+
+	::System::Void CIKLIGGPAFC(::HBAALHACNEI* FNBDDGINFIM)
+	{
+		return ((::System::Void(*)(::PVOID, ::HBAALHACNEI*))((::PBYTE)hIl2Cpp + BBOBCJGHFBH_JAJCNBPPJKM_CIKLIGGPAFC_OFFSET))(this, FNBDDGINFIM);
+	}
+
+	::System::Void DFPJHEAMNDG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BBOBCJGHFBH_JAJCNBPPJKM_DFPJHEAMNDG_OFFSET))(this);
+	}
+
+	::System::Void AJGKNOFCDJL(::KIKLPLDDHAO* FNBDDGINFIM)
+	{
+		return ((::System::Void(*)(::PVOID, ::KIKLPLDDHAO*))((::PBYTE)hIl2Cpp + BBOBCJGHFBH_JAJCNBPPJKM_AJGKNOFCDJL_OFFSET))(this, FNBDDGINFIM);
+	}
+
+	::System::Void JKLHDGMELFO(::HBAALHACNEI* FNBDDGINFIM)
+	{
+		return ((::System::Void(*)(::PVOID, ::HBAALHACNEI*))((::PBYTE)hIl2Cpp + BBOBCJGHFBH_JAJCNBPPJKM_JKLHDGMELFO_OFFSET))(this, FNBDDGINFIM);
+	}
+};

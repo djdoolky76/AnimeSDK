@@ -20,35 +20,34 @@ namespace UnityEngine::Rendering { class CommandBuffer; }
 namespace UnityEngine::Rendering::Universal { class UniversalRenderPipelineAsset; }
 namespace UnityEngine::Rendering::Universal::Internal { class WaterGenPass; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOPAQUEAFTERDEFERREDSHADINGPASS_DRAWFUROBJECTS_OFFSET UNITYSDK_OFFSET(0x1D1A1FA0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOPAQUEAFTERDEFERREDSHADINGPASS_DRAWINTERIOR_OFFSET UNITYSDK_OFFSET(0x1D1A1E00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOPAQUEAFTERDEFERREDSHADINGPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1D1A1170)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOPAQUEAFTERDEFERREDSHADINGPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1D1A0D90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOPAQUEAFTERDEFERREDSHADINGPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1A0DF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOPAQUEAFTERDEFERREDSHADINGPASS_DRAWFUROBJECTS_OFFSET UNITYSDK_OFFSET(0x1E805CA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOPAQUEAFTERDEFERREDSHADINGPASS_DRAWINTERIOR_OFFSET UNITYSDK_OFFSET(0x1E805B00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOPAQUEAFTERDEFERREDSHADINGPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E804E70)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOPAQUEAFTERDEFERREDSHADINGPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1E804A80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DRAWOPAQUEAFTERDEFERREDSHADINGPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E804AE0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DrawOpaqueAfterDeferredShadingPass_TypeDefinitionIndex = 27181;
+	inline static constexpr unsigned int DrawOpaqueAfterDeferredShadingPass_TypeDefinitionIndex = 27264;
 
 	class DrawOpaqueAfterDeferredShadingPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
-		::UnityEngine::Rendering::Universal::Internal::WaterGenPass* m_WaterGenPass; // 0xA8
-		::System::String* m_ProfilerTag; // 0xB0
-		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xB8
-		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_CameraColorAttachment; // 0xC0
+		::System::String* m_ProfilerTag; // 0xA8
+		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xB0
+		::UnityEngine::Rendering::Universal::Internal::WaterGenPass* m_WaterGenPass; // 0xB8
+		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_ActiveDepthAttachment; // 0xC0
 		::UnityEngine::Matrix4x4 m_DamageTextProjMatrix; // 0xC4
-		::UnityEngine::Rendering::FilteringSettings m_OpaqueFilteringSettingsForNoneBlackCanvas; // 0x104
-		::System::Int32 m_lastScreenHeight; // 0x120
-		::System::Int32 m_lastScreenWidth; // 0x124
-		::System::Boolean m_WaterTessOn; // 0x128
-		::System::Boolean m_isInitDamageTextProjMatrix; // 0x129
-		::System::Boolean m_UIBlurRendered; // 0x12A
-		::System::Byte _padding0[0x1];
-		::UnityEngine::Rendering::RenderStateBlock m_RenderStateBlock; // 0x12C
-		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_ActiveColorAttachment; // 0x198
-		::UnityEngine::Rendering::FilteringSettings m_FilteringSettingsForAll; // 0x19C
-		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_ActiveDepthAttachment; // 0x1B8
+		::System::Int32 m_lastScreenHeight; // 0x104
+		::UnityEngine::Rendering::FilteringSettings m_OpaqueFilteringSettingsForNoneBlackCanvas; // 0x108
+		::UnityEngine::Rendering::RenderStateBlock m_RenderStateBlock; // 0x128
+		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_CameraColorAttachment; // 0x194
+		::UnityEngine::Rendering::FilteringSettings m_FilteringSettingsForAll; // 0x198
+		::System::Int32 m_lastScreenWidth; // 0x1B8
+		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_ActiveColorAttachment; // 0x1BC
+		::System::Boolean m_UIBlurRendered; // 0x1C0
+		::System::Boolean m_isInitDamageTextProjMatrix; // 0x1C1
+		::System::Boolean m_WaterTessOn; // 0x1C2
 
 		::System::Void _ctor(::System::String* profilerTag, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::NAPRenderPipeline0::RenderPassEvent>* renderPassEventConfig, ::UnityEngine::Rendering::RenderQueueRange renderQueueRange, ::UnityEngine::LayerMask layerMask, ::UnityEngine::Rendering::StencilState stencilState, ::System::Int32 stencilReference, ::UnityEngine::Rendering::Universal::Internal::WaterGenPass* waterGenPass)
 		{

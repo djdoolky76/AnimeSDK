@@ -3,7 +3,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int IEcsArchetypeTask_TypeDefinitionIndex = 35985;
+	inline static constexpr unsigned int IEcsArchetypeTask_TypeDefinitionIndex = 36951;
 
 	class IEcsArchetypeTask
 	{

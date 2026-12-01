@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int ICameraData_TypeDefinitionIndex = 36225;
+	inline static constexpr unsigned int ICameraData_TypeDefinitionIndex = 37142;
 
 	class ICameraData
 	{

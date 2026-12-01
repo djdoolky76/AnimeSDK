@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectDictionaryPool_TypeDefinitionIndex = 8053;
+	inline static constexpr unsigned int ObjectDictionaryPool_TypeDefinitionIndex = 8291;
 
 	class ObjectDictionaryPool : public ::System::Object
 	{

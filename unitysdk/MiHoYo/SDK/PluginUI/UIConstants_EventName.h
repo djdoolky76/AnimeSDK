@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_EventName_TypeDefinitionIndex = 35824;
+	inline static constexpr unsigned int UIConstants_EventName_TypeDefinitionIndex = 36739;
 
 	class UIConstants_EventName : public ::System::Object
 	{
@@ -55,5 +55,6 @@ namespace MiHoYo::SDK::PluginUI
 		// static const ::System::String* OVERSEA_CONSENT_BANNER_PRIVACY; // 0x0
 		// static const ::System::String* OVERSEA_CONSENT_BANNER_MANAGE_PREFERENCES; // 0x0
 		// static const ::System::String* WEBVIEW; // 0x0
+		// static const ::System::String* COMBO_KOREA_PERMISSIONS; // 0x0
 	};
 }

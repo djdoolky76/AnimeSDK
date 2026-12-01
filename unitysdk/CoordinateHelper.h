@@ -5,9 +5,9 @@
 
 namespace UnityEngine { class Transform; }
 
-#define COORDINATEHELPER_WORLDPOSITIONTOLOCALPOSITION_OFFSET UNITYSDK_OFFSET(0x15A272D0)
+#define COORDINATEHELPER_WORLDPOSITIONTOLOCALPOSITION_OFFSET UNITYSDK_OFFSET(0x15B90B80)
 
-inline static constexpr unsigned int CoordinateHelper_TypeDefinitionIndex = 41814;
+inline static constexpr unsigned int CoordinateHelper_TypeDefinitionIndex = 71053;
 
 class CoordinateHelper : public ::System::Object
 {

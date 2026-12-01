@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RigidbodyInterpolation_TypeDefinitionIndex = 7788;
+	inline static constexpr unsigned int RigidbodyInterpolation_TypeDefinitionIndex = 7795;
 
 	enum class RigidbodyInterpolation : ::System::Int32
 	{

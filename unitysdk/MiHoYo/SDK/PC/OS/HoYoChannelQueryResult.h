@@ -6,13 +6,13 @@ namespace MiHoYo::SDK::PC::OS { class DeviceQueryResult; }
 namespace MiHoYo::SDK::PC::OS { class UserQueryResult; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1DEC6570)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEC6560)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEC65B0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1F855650)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1F855640)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F855690)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelQueryResult_TypeDefinitionIndex = 19941;
+	inline static constexpr unsigned int HoYoChannelQueryResult_TypeDefinitionIndex = 20507;
 
 	class HoYoChannelQueryResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{

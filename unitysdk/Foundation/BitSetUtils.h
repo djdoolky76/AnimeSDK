@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_BITSETUTILS_FETCH4BIT_OFFSET UNITYSDK_OFFSET(0x1FEAFAC0)
+#define FOUNDATION_BITSETUTILS_FETCH4BIT_OFFSET UNITYSDK_OFFSET(0x2161F900)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BitSetUtils_TypeDefinitionIndex = 9038;
+	inline static constexpr unsigned int BitSetUtils_TypeDefinitionIndex = 9092;
 
 	class BitSetUtils : public ::System::Object
 	{

@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int ListContainsElement_1_TypeDefinitionIndex = 29367;
+	inline static constexpr unsigned int ListContainsElement_1_TypeDefinitionIndex = 30696;
 
 	template <typename T>
 	class ListContainsElement_1 : public ::NodeCanvas::Framework::ConditionTask

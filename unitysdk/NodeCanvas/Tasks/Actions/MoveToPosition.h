@@ -6,23 +6,23 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EF94090)
-#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF940D0)
-#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION_ONPAUSE_OFFSET UNITYSDK_OFFSET(0x1EF945A0)
-#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION_ONSTOP_OFFSET UNITYSDK_OFFSET(0x1EF94500)
-#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1EF942A0)
-#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF945B0)
+#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION_GET_INFO_OFFSET UNITYSDK_OFFSET(0x20634670)
+#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x206346B0)
+#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION_ONPAUSE_OFFSET UNITYSDK_OFFSET(0x20634B80)
+#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION_ONSTOP_OFFSET UNITYSDK_OFFSET(0x20634AE0)
+#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x20634880)
+#define NODECANVAS_TASKS_ACTIONS_MOVETOPOSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x20634B90)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int MoveToPosition_TypeDefinitionIndex = 29901;
+	inline static constexpr unsigned int MoveToPosition_TypeDefinitionIndex = 31054;
 
 	class MoveToPosition
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* keepDistance; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* speed; // 0x68
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* targetPosition; // 0x70
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* speed; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* targetPosition; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* keepDistance; // 0x70
 		::System::Nullable_1<::UnityEngine::Vector3> lastRequest; // 0x78
 
 		::System::Void _ctor()

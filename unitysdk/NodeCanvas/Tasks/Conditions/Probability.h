@@ -5,13 +5,13 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_CONDITIONS_PROBABILITY_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1E40BCD0)
-#define NODECANVAS_TASKS_CONDITIONS_PROBABILITY_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1E40BD70)
-#define NODECANVAS_TASKS_CONDITIONS_PROBABILITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E40BDD0)
+#define NODECANVAS_TASKS_CONDITIONS_PROBABILITY_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1FA79960)
+#define NODECANVAS_TASKS_CONDITIONS_PROBABILITY_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1FA79A00)
+#define NODECANVAS_TASKS_CONDITIONS_PROBABILITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA79A60)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int Probability_TypeDefinitionIndex = 29465;
+	inline static constexpr unsigned int Probability_TypeDefinitionIndex = 31310;
 
 	class Probability : public ::NodeCanvas::Framework::ConditionTask
 	{

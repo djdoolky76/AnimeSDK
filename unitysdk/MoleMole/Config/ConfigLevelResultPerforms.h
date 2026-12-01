@@ -8,7 +8,7 @@
 #include "unitysdk/MoleMole/MonoEffectPluginAttachToCamera_AspectWH.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class CCLBHPFHKCL;
+class EGGPHNPCLAP;
 namespace MoleMole::Config { class ConfigLevelResultPerform; }
 namespace MoleMole::ExitPerform { class ExitPerformEventConfig; }
 namespace MoleMole::Utils::CameraSequence { class CameraSequence_VideoItem_ComposeObject; }
@@ -17,25 +17,25 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_DEBUGLEVELEND_OFFSET UNITYSDK_OFFSET(0xFFD6150)
-#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_DUMP_OFFSET UNITYSDK_OFFSET(0xFFD5850)
-#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_GETRATINGEFFECTPREFAB_OFFSET UNITYSDK_OFFSET(0xFFD6000)
-#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_GET_OPENLEVELRESULTPERFORM_OFFSET UNITYSDK_OFFSET(0xFFD5840)
-#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_GET_PLAYTYPEMAP_OFFSET UNITYSDK_OFFSET(0xFFD5AB0)
-#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS__CTOR_OFFSET UNITYSDK_OFFSET(0xFFD6200)
-#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS__DEBUGLEVELEND_B__59_0_OFFSET UNITYSDK_OFFSET(0xFFD6330)
-#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS__OPENWINDOW_OFFSET UNITYSDK_OFFSET(0xFFD6110)
+#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_DEBUGLEVELEND_OFFSET UNITYSDK_OFFSET(0x1B8CBDC0)
+#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_DUMP_OFFSET UNITYSDK_OFFSET(0x1B8CB4C0)
+#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_GETRATINGEFFECTPREFAB_OFFSET UNITYSDK_OFFSET(0x1B8CBC70)
+#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_GET_OPENLEVELRESULTPERFORM_OFFSET UNITYSDK_OFFSET(0x1B8CB4B0)
+#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_GET_PLAYTYPEMAP_OFFSET UNITYSDK_OFFSET(0x1B8CB720)
+#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8CBE70)
+#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS__DEBUGLEVELEND_B__59_0_OFFSET UNITYSDK_OFFSET(0x1B8CBFA0)
+#define MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS__OPENWINDOW_OFFSET UNITYSDK_OFFSET(0x1B8CBD80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigLevelResultPerforms_TypeDefinitionIndex = 56350;
+	inline static constexpr unsigned int ConfigLevelResultPerforms_TypeDefinitionIndex = 59014;
 
 	class ConfigLevelResultPerforms : public ::Foundation::MihoyoSerializedScriptableObject
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>** StaticGet__PlayTypeMap()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigLevelResultPerforms_TypeDefinitionIndex)->GetStaticField(0x4E8A0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigLevelResultPerforms_TypeDefinitionIndex)->GetStaticField(0x543C0);
 		}
 		// static const ::System::String* TEXT_EFFECT_KEY; // 0x0
 		// static const ::System::String* TEXT_EFFECT_ADAPT_KEY; // 0x0
@@ -181,9 +181,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS_DEBUGLEVELEND_OFFSET))(this);
 		}
 
-		::System::Void _DebugLevelEnd_b__59_0(::CCLBHPFHKCL* evt)
+		::System::Void _DebugLevelEnd_b__59_0(::EGGPHNPCLAP* evt)
 		{
-			return ((::System::Void(*)(::PVOID, ::CCLBHPFHKCL*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS__DEBUGLEVELEND_B__59_0_OFFSET))(this, evt);
+			return ((::System::Void(*)(::PVOID, ::EGGPHNPCLAP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGLEVELRESULTPERFORMS__DEBUGLEVELEND_B__59_0_OFFSET))(this, evt);
 		}
 	};
 }

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_ANIMATIONEVENTNOTIFIER_SENDNOTIFY_OFFSET UNITYSDK_OFFSET(0x177DD4C0)
-#define MOLEMOLE_ANIMATIONEVENTNOTIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x177DD600)
+#define MOLEMOLE_ANIMATIONEVENTNOTIFIER_SENDNOTIFY_OFFSET UNITYSDK_OFFSET(0x14F8BB90)
+#define MOLEMOLE_ANIMATIONEVENTNOTIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x14F8BCD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AnimationEventNotifier_TypeDefinitionIndex = 57816;
+	inline static constexpr unsigned int AnimationEventNotifier_TypeDefinitionIndex = 87160;
 
 	class AnimationEventNotifier : public ::UnityEngine::MonoBehaviour
 	{

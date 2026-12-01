@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FlowCanvas/Nodes/FlowControlNode.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAMEGETSCORE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x10413380)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAMEGETSCORE__CTOR_OFFSET UNITYSDK_OFFSET(0x10413460)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAMEGETSCORE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x118503C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOOTGAMEGETSCORE__CTOR_OFFSET UNITYSDK_OFFSET(0x118504A0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDShootGameGetScore_TypeDefinitionIndex = 90908;
+	inline static constexpr unsigned int LDShootGameGetScore_TypeDefinitionIndex = 39213;
 
 	class LDShootGameGetScore : public ::FlowCanvas::Nodes::FlowControlNode
 	{

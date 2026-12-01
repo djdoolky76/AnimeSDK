@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_UNREAL_FNAMEENTRYHEADER_ISEQUAL_OFFSET UNITYSDK_OFFSET(0x1FCC4C50)
+#define FOUNDATION_UNREAL_FNAMEENTRYHEADER_ISEQUAL_OFFSET UNITYSDK_OFFSET(0x214087C0)
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FNameEntryHeader_TypeDefinitionIndex = 8924;
+	inline static constexpr unsigned int FNameEntryHeader_TypeDefinitionIndex = 9114;
 
 	struct alignas(4) FNameEntryHeader
 	{

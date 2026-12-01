@@ -6,21 +6,21 @@ namespace NPCCrowd::AI { class PathGraphFeaturePointComponentRuntime; }
 namespace NPCCrowd::AI { class PathGraphFeaturePointV2Config; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTRUNTIME_CLEAR_OFFSET UNITYSDK_OFFSET(0x105D3440)
-#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTRUNTIME_INITCOMPONENTS_OFFSET UNITYSDK_OFFSET(0x105D3110)
-#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTRUNTIME_INIT_OFFSET UNITYSDK_OFFSET(0x105D30C0)
-#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTRUNTIME_UPDATE_OFFSET UNITYSDK_OFFSET(0x105D35D0)
-#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTRUNTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x105D3740)
+#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTRUNTIME_CLEAR_OFFSET UNITYSDK_OFFSET(0x120985A0)
+#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTRUNTIME_INITCOMPONENTS_OFFSET UNITYSDK_OFFSET(0x12098270)
+#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTRUNTIME_INIT_OFFSET UNITYSDK_OFFSET(0x12098220)
+#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTRUNTIME_UPDATE_OFFSET UNITYSDK_OFFSET(0x12098730)
+#define NPCCROWD_AI_PATHGRAPHFEATUREPOINTRUNTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x120988A0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphFeaturePointRuntime_TypeDefinitionIndex = 91980;
+	inline static constexpr unsigned int PathGraphFeaturePointRuntime_TypeDefinitionIndex = 86891;
 
 	class PathGraphFeaturePointRuntime : public ::System::Object
 	{
 	public:
-		::NPCCrowd::AI::PathGraphFeaturePointV2Config* Config; // 0x10
-		::System::Collections::Generic::List_1<::NPCCrowd::AI::PathGraphFeaturePointComponentRuntime*>* _components; // 0x18
+		::System::Collections::Generic::List_1<::NPCCrowd::AI::PathGraphFeaturePointComponentRuntime*>* _components; // 0x10
+		::NPCCrowd::AI::PathGraphFeaturePointV2Config* Config; // 0x18
 
 		::System::Void _ctor()
 		{

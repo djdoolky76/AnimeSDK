@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ProtocolType_TypeDefinitionIndex = 19364;
+	inline static constexpr unsigned int ProtocolType_TypeDefinitionIndex = 19937;
 
 	enum class ProtocolType : ::System::Int32
 	{

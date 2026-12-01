@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+
+#define ACODHBAGJOE_IOFNGMFPIEA_EPOHBLMEBHH_OFFSET UNITYSDK_OFFSET(0x136D7150)
+#define ACODHBAGJOE_IOFNGMFPIEA__CTOR_OFFSET UNITYSDK_OFFSET(0x136D7140)
+
+inline static constexpr unsigned int ACODHBAGJOE_IOFNGMFPIEA_TypeDefinitionIndex = 72109;
+
+class ACODHBAGJOE_IOFNGMFPIEA : public ::System::Object
+{
+public:
+	::System::Action_1<::System::String*>* PFMDDKMKGOI; // 0x10
+	::System::Action_1<::System::Single>* HACCGEHBGIM; // 0x18
+	::System::String* BEPHKLCCNAF; // 0x20
+	::System::Single CMAMOLLCAJB; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ACODHBAGJOE_IOFNGMFPIEA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void EPOHBLMEBHH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ACODHBAGJOE_IOFNGMFPIEA_EPOHBLMEBHH_OFFSET))(this);
+	}
+};

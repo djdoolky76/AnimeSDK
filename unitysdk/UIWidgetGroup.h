@@ -5,11 +5,11 @@
 namespace MoleMole { class UIWidgetController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define UIWIDGETGROUP_DESTROY_OFFSET UNITYSDK_OFFSET(0x1C2CBB10)
-#define UIWIDGETGROUP_GETALLCHILDLIST_OFFSET UNITYSDK_OFFSET(0x1C2CBAD0)
-#define UIWIDGETGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2CBB80)
+#define UIWIDGETGROUP_DESTROY_OFFSET UNITYSDK_OFFSET(0x1CA9FB30)
+#define UIWIDGETGROUP_GETALLCHILDLIST_OFFSET UNITYSDK_OFFSET(0x1CA9FAF0)
+#define UIWIDGETGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA9FBA0)
 
-inline static constexpr unsigned int UIWidgetGroup_TypeDefinitionIndex = 60420;
+inline static constexpr unsigned int UIWidgetGroup_TypeDefinitionIndex = 86341;
 
 class UIWidgetGroup : public ::System::Object
 {

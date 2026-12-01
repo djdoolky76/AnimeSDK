@@ -4,7 +4,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UnderlineRenderParams_TypeDefinitionIndex = 79887;
+	inline static constexpr unsigned int UnderlineRenderParams_TypeDefinitionIndex = 54839;
 
 	struct alignas(4) UnderlineRenderParams
 	{

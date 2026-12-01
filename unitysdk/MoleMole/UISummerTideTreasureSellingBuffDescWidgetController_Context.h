@@ -4,18 +4,18 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UISUMMERTIDETREASURESELLINGBUFFDESCWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x167DC510)
+#define MOLEMOLE_UISUMMERTIDETREASURESELLINGBUFFDESCWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A21CA20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureSellingBuffDescWidgetController_Context_TypeDefinitionIndex = 87034;
+	inline static constexpr unsigned int UISummerTideTreasureSellingBuffDescWidgetController_Context_TypeDefinitionIndex = 61013;
 
 	class UISummerTideTreasureSellingBuffDescWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Action* OnClickMask; // 0x28
-		::System::Int32 BuffConfigId; // 0x30
-		::System::Int32 Count; // 0x34
+		::System::Int32 Count; // 0x30
+		::System::Int32 BuffConfigId; // 0x34
 
 		::System::Void _ctor()
 		{

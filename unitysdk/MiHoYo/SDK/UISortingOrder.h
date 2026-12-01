@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UISortingOrder_TypeDefinitionIndex = 19336;
+	inline static constexpr unsigned int UISortingOrder_TypeDefinitionIndex = 19909;
 
 	enum class UISortingOrder : ::System::Int32
 	{

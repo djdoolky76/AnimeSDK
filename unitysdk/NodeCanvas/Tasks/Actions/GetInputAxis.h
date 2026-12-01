@@ -6,26 +6,26 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_GETINPUTAXIS_DO_OFFSET UNITYSDK_OFFSET(0x1D490CA0)
-#define NODECANVAS_TASKS_ACTIONS_GETINPUTAXIS_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1D490C90)
-#define NODECANVAS_TASKS_ACTIONS_GETINPUTAXIS_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1D490F70)
-#define NODECANVAS_TASKS_ACTIONS_GETINPUTAXIS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D490F80)
+#define NODECANVAS_TASKS_ACTIONS_GETINPUTAXIS_DO_OFFSET UNITYSDK_OFFSET(0x1F4D9BC0)
+#define NODECANVAS_TASKS_ACTIONS_GETINPUTAXIS_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1F4D9BB0)
+#define NODECANVAS_TASKS_ACTIONS_GETINPUTAXIS_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1F4D9E90)
+#define NODECANVAS_TASKS_ACTIONS_GETINPUTAXIS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D9EA0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int GetInputAxis_TypeDefinitionIndex = 29470;
+	inline static constexpr unsigned int GetInputAxis_TypeDefinitionIndex = 31378;
 
 	class GetInputAxis : public ::NodeCanvas::Framework::ActionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::String*>* yAxisName; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* saveZAs; // 0x68
-		::NodeCanvas::Framework::BBParameter_1<::System::String*>* zAxisName; // 0x70
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* saveXAs; // 0x78
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* multiplier; // 0x80
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* saveYAs; // 0x88
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* saveAs; // 0x90
-		::NodeCanvas::Framework::BBParameter_1<::System::String*>* xAxisName; // 0x98
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* multiplier; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* saveAs; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* saveZAs; // 0x70
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* saveYAs; // 0x78
+		::NodeCanvas::Framework::BBParameter_1<::System::String*>* xAxisName; // 0x80
+		::NodeCanvas::Framework::BBParameter_1<::System::String*>* zAxisName; // 0x88
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* saveXAs; // 0x90
+		::NodeCanvas::Framework::BBParameter_1<::System::String*>* yAxisName; // 0x98
 		::System::Boolean repeat; // 0xA0
 
 		::System::Void _ctor()

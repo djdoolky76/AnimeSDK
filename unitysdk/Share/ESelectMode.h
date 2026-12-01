@@ -3,12 +3,12 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int ESelectMode_TypeDefinitionIndex = 14415;
+	inline static constexpr unsigned int ESelectMode_TypeDefinitionIndex = 13652;
 
 	enum class ESelectMode : ::System::Int16
 	{
+		ByPremise = 0,
 		NotByPremise = 1,
 		EnumCount = 2,
-		ByPremise = 0,
 	};
 }

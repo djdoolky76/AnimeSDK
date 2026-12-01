@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/KBFEGIGFHMD.h"
+#include "unitysdk/BINHJHNMPAP.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIURBANMAPRIGHTZENKOVCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170A1240)
+#define MOLEMOLE_UIURBANMAPRIGHTZENKOVCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9E9640)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapRightZenkovContext_TypeDefinitionIndex = 84776;
+	inline static constexpr unsigned int UIUrbanMapRightZenkovContext_TypeDefinitionIndex = 74275;
 
 	class UIUrbanMapRightZenkovContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::KBFEGIGFHMD rightTabType; // 0x28
+		::BINHJHNMPAP rightTabType; // 0x28
 		::System::Int32 selectQuestId; // 0x2C
 
 		::System::Void _ctor()

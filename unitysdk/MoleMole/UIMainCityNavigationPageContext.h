@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/MoleMole/UIMainCityNavigationPageContext_NavOriginType.h"
 
-#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x173FB230)
+#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19E00780)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityNavigationPageContext_TypeDefinitionIndex = 47714;
+	inline static constexpr unsigned int UIMainCityNavigationPageContext_TypeDefinitionIndex = 61854;
 
 	class UIMainCityNavigationPageContext : public ::MoleMole::UIControllerContextBase
 	{

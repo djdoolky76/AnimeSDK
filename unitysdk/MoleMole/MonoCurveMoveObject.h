@@ -7,23 +7,23 @@ namespace MoleMole::Battle { class CurveMoveComponent_Config; }
 namespace MoleMole::Battle { class CurveMoveComponent_TriggerConfig; }
 namespace System { class String; }
 
-#define MOLEMOLE_MONOCURVEMOVEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x11936120)
+#define MOLEMOLE_MONOCURVEMOVEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x16E7CBA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoCurveMoveObject_TypeDefinitionIndex = 84861;
+	inline static constexpr unsigned int MonoCurveMoveObject_TypeDefinitionIndex = 73737;
 
 	class MonoCurveMoveObject : public ::MoleMole::MonoSceneObjectBase
 	{
 	public:
-		::System::Int32 sceneObjectID; // 0x38
+		::System::Int32 sceneObjectID; // 0x30
 		::System::Byte _padding0[0x4];
-		::MoleMole::Battle::CurveMoveComponent_Config* config; // 0x40
-		::MoleMole::Battle::CurveMoveComponent_TriggerConfig* triggerConfigV2; // 0x48
-		::System::Boolean forceSetMassCenter; // 0x50
+		::MoleMole::Battle::CurveMoveComponent_Config* config; // 0x38
+		::MoleMole::Battle::CurveMoveComponent_TriggerConfig* triggerConfigV2; // 0x40
+		::System::Boolean forceSetMassCenter; // 0x48
 		::System::Byte _padding1[0x3];
-		::UnityEngine::Vector3 massCenterValue; // 0x54
-		::Il2CppArray<::System::String*>* autoAttachMarkNodes; // 0x60
+		::UnityEngine::Vector3 massCenterValue; // 0x4C
+		::Il2CppArray<::System::String*>* autoAttachMarkNodes; // 0x58
 
 		::System::Void _ctor()
 		{

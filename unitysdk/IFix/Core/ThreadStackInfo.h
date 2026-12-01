@@ -4,13 +4,13 @@
 
 namespace System { class LocalDataStoreSlot; }
 
-#define IFIX_CORE_THREADSTACKINFO_GET_STACK_OFFSET UNITYSDK_OFFSET(0x1E410EB0)
-#define IFIX_CORE_THREADSTACKINFO__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E41BF40)
-#define IFIX_CORE_THREADSTACKINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E415470)
+#define IFIX_CORE_THREADSTACKINFO_GET_STACK_OFFSET UNITYSDK_OFFSET(0x1F97DA90)
+#define IFIX_CORE_THREADSTACKINFO__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9898B0)
+#define IFIX_CORE_THREADSTACKINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F982E20)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int ThreadStackInfo_TypeDefinitionIndex = 6952;
+	inline static constexpr unsigned int ThreadStackInfo_TypeDefinitionIndex = 6955;
 
 	class ThreadStackInfo : public ::System::Object
 	{
@@ -20,9 +20,9 @@ namespace IFix::Core
 			return (::System::LocalDataStoreSlot**)Il2CppClass::FromTypeDefinitionIndex(ThreadStackInfo_TypeDefinitionIndex)->GetStaticField(0x5CC0);
 		}
 		::Il2CppArray<::System::Object*>* ManagedStack; // 0x10
-		::System::IntPtr unmanagedStackHandler; // 0x18
-		::System::IntPtr evaluationStackHandler; // 0x20
-		::PVOID UnmanagedStack; // 0x28
+		::PVOID UnmanagedStack; // 0x18
+		::System::IntPtr unmanagedStackHandler; // 0x20
+		::System::IntPtr evaluationStackHandler; // 0x28
 
 		::System::Void _ctor()
 		{

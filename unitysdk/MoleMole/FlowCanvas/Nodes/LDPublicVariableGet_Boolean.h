@@ -1,16 +1,16 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-class PJHKDJEGJOG;
+class CJLGAHPBMNL;
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN_DOGET_OFFSET UNITYSDK_OFFSET(0x1A7C5D40)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7C5DB0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN___BASE_DOGET_OFFSET UNITYSDK_OFFSET(0x1A7C5E00)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN_DOGET_OFFSET UNITYSDK_OFFSET(0x152DED30)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN__CTOR_OFFSET UNITYSDK_OFFSET(0x152DEDA0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN___BASE_DOGET_OFFSET UNITYSDK_OFFSET(0x152DEDF0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDPublicVariableGet_Boolean_TypeDefinitionIndex = 57107;
+	inline static constexpr unsigned int LDPublicVariableGet_Boolean_TypeDefinitionIndex = 82901;
 
 	class LDPublicVariableGet_Boolean
 	{
@@ -20,14 +20,14 @@ namespace MoleMole::FlowCanvas::Nodes
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN__CTOR_OFFSET))(this);
 		}
 
-		::System::Void DoGet(::PJHKDJEGJOG* ctx, ::System::String* key)
+		::System::Void DoGet(::CJLGAHPBMNL* ctx, ::System::String* key)
 		{
-			return ((::System::Void(*)(::PVOID, ::PJHKDJEGJOG*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN_DOGET_OFFSET))(this, ctx, key);
+			return ((::System::Void(*)(::PVOID, ::CJLGAHPBMNL*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN_DOGET_OFFSET))(this, ctx, key);
 		}
 
-		::System::Void __base_DoGet(::PJHKDJEGJOG* P0, ::System::String* P1)
+		::System::Void __base_DoGet(::CJLGAHPBMNL* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::PJHKDJEGJOG*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN___BASE_DOGET_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::CJLGAHPBMNL*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_NODES_LDPUBLICVARIABLEGET_BOOLEAN___BASE_DOGET_OFFSET))(this, P0, P1);
 		}
 	};
 }

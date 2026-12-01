@@ -6,11 +6,11 @@ namespace UnityEngine { class Transform; }
 namespace UnityEngine::Rendering { class Volume; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define MOLEMOLE_TIMELINE_OVERRIDERADIALBLURBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x18824D50)
+#define MOLEMOLE_TIMELINE_OVERRIDERADIALBLURBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0C2A20)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int OverrideRadialBlurBehaviour_TypeDefinitionIndex = 59157;
+	inline static constexpr unsigned int OverrideRadialBlurBehaviour_TypeDefinitionIndex = 68536;
 
 	class OverrideRadialBlurBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

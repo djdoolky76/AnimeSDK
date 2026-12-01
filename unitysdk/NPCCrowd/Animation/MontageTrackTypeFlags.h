@@ -3,12 +3,12 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageTrackTypeFlags_TypeDefinitionIndex = 44635;
+	inline static constexpr unsigned int MontageTrackTypeFlags_TypeDefinitionIndex = 94191;
 
 	enum class MontageTrackTypeFlags : ::System::Byte
 	{
 		AnimTrack = 1,
-		SequenceTrack = 2,
 		None = 0,
+		SequenceTrack = 2,
 	};
 }

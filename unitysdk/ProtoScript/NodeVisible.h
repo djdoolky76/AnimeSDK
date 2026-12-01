@@ -3,15 +3,15 @@
 
 namespace ProtoScript
 {
-	inline static constexpr unsigned int NodeVisible_TypeDefinitionIndex = 25862;
+	inline static constexpr unsigned int NodeVisible_TypeDefinitionIndex = 23785;
 
 	enum class NodeVisible : ::System::Int32
 	{
-		VISIBLE_BY_TRIGGER_EVENT = 3,
-		NODE_VISIBLE_ALL = 0,
-		VISIBLE = 1,
-		BLOCKED = 5,
-		VISIBLE_AT_GRID_AROUND = 2,
 		TEMPORARY_VISIBLE_AT_AROUND = 4,
+		NODE_VISIBLE_ALL = 0,
+		BLOCKED = 5,
+		VISIBLE_BY_TRIGGER_EVENT = 3,
+		VISIBLE_AT_GRID_AROUND = 2,
+		VISIBLE = 1,
 	};
 }

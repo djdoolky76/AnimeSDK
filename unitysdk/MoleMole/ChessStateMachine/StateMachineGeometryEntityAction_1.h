@@ -3,7 +3,7 @@
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int StateMachineGeometryEntityAction_1_TypeDefinitionIndex = 51512;
+	inline static constexpr unsigned int StateMachineGeometryEntityAction_1_TypeDefinitionIndex = 50825;
 
 	template <typename T>
 	class StateMachineGeometryEntityAction_1

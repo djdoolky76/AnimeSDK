@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SimpleStack_1_TypeDefinitionIndex = 61020;
+	inline static constexpr unsigned int SimpleStack_1_TypeDefinitionIndex = 74276;
 
 	template <typename T>
 	class SimpleStack_1 : public ::System::Object

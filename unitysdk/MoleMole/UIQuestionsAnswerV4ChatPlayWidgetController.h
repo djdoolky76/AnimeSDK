@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIQuestionsAnswerChatPlayWidgetController.h"
 
-#define MOLEMOLE_UIQUESTIONSANSWERV4CHATPLAYWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x16491040)
+#define MOLEMOLE_UIQUESTIONSANSWERV4CHATPLAYWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x182D2100)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIQuestionsAnswerV4ChatPlayWidgetController_TypeDefinitionIndex = 66408;
+	inline static constexpr unsigned int UIQuestionsAnswerV4ChatPlayWidgetController_TypeDefinitionIndex = 42557;
 
 	class UIQuestionsAnswerV4ChatPlayWidgetController : public ::MoleMole::UIQuestionsAnswerChatPlayWidgetController
 	{

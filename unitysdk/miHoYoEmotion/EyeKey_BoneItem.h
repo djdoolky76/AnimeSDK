@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define MIHOYOEMOTION_EYEKEY_BONEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D599CD0)
+#define MIHOYOEMOTION_EYEKEY_BONEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB83520)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int EyeKey_BoneItem_TypeDefinitionIndex = 38063;
+	inline static constexpr unsigned int EyeKey_BoneItem_TypeDefinitionIndex = 38968;
 
 	class EyeKey_BoneItem : public ::System::Object
 	{

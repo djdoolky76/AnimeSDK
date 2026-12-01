@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int MotionBlurDirection_TypeDefinitionIndex = 5869;
+	inline static constexpr unsigned int MotionBlurDirection_TypeDefinitionIndex = 5872;
 
 	enum class MotionBlurDirection : ::System::Int32
 	{

@@ -8,11 +8,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_VIEW_PLAYEREXTRASHEETCONFIGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12B54DD0)
+#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_VIEW_PLAYEREXTRASHEETCONFIGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14F0ACC0)
 
 namespace MoleMole::MiniGame::TartarusHounds::View
 {
-	inline static constexpr unsigned int PlayerExtraSheetConfigData_TypeDefinitionIndex = 64770;
+	inline static constexpr unsigned int PlayerExtraSheetConfigData_TypeDefinitionIndex = 42922;
 
 	class PlayerExtraSheetConfigData : public ::System::Object
 	{

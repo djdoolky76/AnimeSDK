@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_ClearIntermediateRenderers_TypeDefinitionIndex = 5547;
+	inline static constexpr unsigned int EarlyUpdate_ClearIntermediateRenderers_TypeDefinitionIndex = 5550;
 
 	struct alignas(4) EarlyUpdate_ClearIntermediateRenderers
 	{

@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_HACKCHARGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A76F790)
+#define MOLEMOLE_CONFIG_HACKCHARGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEAC780)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HackChargeConfig_TypeDefinitionIndex = 86259;
+	inline static constexpr unsigned int HackChargeConfig_TypeDefinitionIndex = 65050;
 
 	class HackChargeConfig : public ::System::Object
 	{

@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/BaseProperty.h"
 
-class OBKNEEOLOPB;
+class OGGKDMPGJAM;
 namespace MoleMole::FlowCanvas { class ModifyPropItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_GETCONFIGMAXVAL_OFFSET UNITYSDK_OFFSET(0x1B4AA760)
-#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1B4AA5A0)
-#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_MODIFYPROP_OFFSET UNITYSDK_OFFSET(0x1B4AA710)
-#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PREPROCESS_OFFSET UNITYSDK_OFFSET(0x1B4AA850)
-#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PROCESSHPDESC_OFFSET UNITYSDK_OFFSET(0x1B4AA800)
-#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PROCESSTEAMSTAMINA_OFFSET UNITYSDK_OFFSET(0x1B4AA7B0)
-#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4AA8A0)
+#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_GETCONFIGMAXVAL_OFFSET UNITYSDK_OFFSET(0x13CF52C0)
+#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x13CF5100)
+#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_MODIFYPROP_OFFSET UNITYSDK_OFFSET(0x13CF5270)
+#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PREPROCESS_OFFSET UNITYSDK_OFFSET(0x13CF53B0)
+#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PROCESSHPDESC_OFFSET UNITYSDK_OFFSET(0x13CF5360)
+#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PROCESSTEAMSTAMINA_OFFSET UNITYSDK_OFFSET(0x13CF5310)
+#define MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x13CF5400)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ModifyPropNode_TypeDefinitionIndex = 87713;
+	inline static constexpr unsigned int ModifyPropNode_TypeDefinitionIndex = 67038;
 
 	class ModifyPropNode
 	{
@@ -41,9 +41,9 @@ namespace MoleMole::FlowCanvas
 			return ((::System::Single(*)(::PVOID, ::System::Int32, ::MoleMole::Config::BaseProperty))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_GETCONFIGMAXVAL_OFFSET))(this, avatarTID, prop);
 		}
 
-		::System::Void ProcessTeamStamina(::MoleMole::FlowCanvas::ModifyPropItem* property, ::OBKNEEOLOPB* model)
+		::System::Void ProcessTeamStamina(::MoleMole::FlowCanvas::ModifyPropItem* property, ::OGGKDMPGJAM* model)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::FlowCanvas::ModifyPropItem*, ::OBKNEEOLOPB*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PROCESSTEAMSTAMINA_OFFSET))(this, property, model);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::FlowCanvas::ModifyPropItem*, ::OGGKDMPGJAM*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PROCESSTEAMSTAMINA_OFFSET))(this, property, model);
 		}
 
 		::System::Void ProcessHPDesc(::MoleMole::FlowCanvas::ModifyPropItem* property)
@@ -51,9 +51,9 @@ namespace MoleMole::FlowCanvas
 			return ((::System::Void(*)(::PVOID, ::MoleMole::FlowCanvas::ModifyPropItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PROCESSHPDESC_OFFSET))(this, property);
 		}
 
-		::System::Boolean PreProcess(::MoleMole::FlowCanvas::ModifyPropItem* property, ::OBKNEEOLOPB* model)
+		::System::Boolean PreProcess(::MoleMole::FlowCanvas::ModifyPropItem* property, ::OGGKDMPGJAM* model)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::FlowCanvas::ModifyPropItem*, ::OBKNEEOLOPB*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PREPROCESS_OFFSET))(this, property, model);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::FlowCanvas::ModifyPropItem*, ::OGGKDMPGJAM*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_MODIFYPROPNODE_PREPROCESS_OFFSET))(this, property, model);
 		}
 	};
 }

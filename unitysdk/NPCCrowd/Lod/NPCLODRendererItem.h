@@ -6,7 +6,7 @@ namespace UnityEngine { class Renderer; }
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int NPCLODRendererItem_TypeDefinitionIndex = 80401;
+	inline static constexpr unsigned int NPCLODRendererItem_TypeDefinitionIndex = 79497;
 
 	struct alignas(8) NPCLODRendererItem
 	{

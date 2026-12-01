@@ -8,11 +8,11 @@ namespace MiHoYo::SDK::PC::OS { class SteamPurchaseExtension; }
 namespace MiHoYo::SDK::PC::OS { class XboxPurchaseExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_PURCHASEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4AF490)
+#define MIHOYO_SDK_PC_OS_PURCHASEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBA42E0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int PurchaseData_TypeDefinitionIndex = 19889;
+	inline static constexpr unsigned int PurchaseData_TypeDefinitionIndex = 20455;
 
 	class PurchaseData : public ::System::Object
 	{

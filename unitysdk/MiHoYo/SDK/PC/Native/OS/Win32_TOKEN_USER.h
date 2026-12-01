@@ -5,7 +5,7 @@
 
 namespace MiHoYo::SDK::PC::Native::OS
 {
-	inline static constexpr unsigned int Win32_TOKEN_USER_TypeDefinitionIndex = 19748;
+	inline static constexpr unsigned int Win32_TOKEN_USER_TypeDefinitionIndex = 20324;
 
 	struct alignas(4) Win32_TOKEN_USER
 	{

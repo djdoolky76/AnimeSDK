@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::LookDev
 {
-	inline static constexpr unsigned int IDataProvider_TypeDefinitionIndex = 17891;
+	inline static constexpr unsigned int IDataProvider_TypeDefinitionIndex = 18322;
 
 	class IDataProvider
 	{

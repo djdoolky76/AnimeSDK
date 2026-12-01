@@ -1,0 +1,33 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class DKLEGDMNIKG;
+class JBDPPEEJHEJ;
+
+#define BKCNKKIHCAO_PKAFLGIBAKB_LAIMFOAKEGO_OFFSET UNITYSDK_OFFSET(0x210F1750)
+#define BKCNKKIHCAO_PKAFLGIBAKB_LIGIBGEOKLP_OFFSET UNITYSDK_OFFSET(0x210F18F0)
+#define BKCNKKIHCAO_PKAFLGIBAKB__CTOR_OFFSET UNITYSDK_OFFSET(0x210F1740)
+
+inline static constexpr unsigned int BKCNKKIHCAO_PKAFLGIBAKB_TypeDefinitionIndex = 18790;
+
+class BKCNKKIHCAO_PKAFLGIBAKB : public ::System::Object
+{
+public:
+	::DKLEGDMNIKG* JDOGHDMGHGL; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BKCNKKIHCAO_PKAFLGIBAKB__CTOR_OFFSET))(this);
+	}
+
+	::System::Void LAIMFOAKEGO(::JBDPPEEJHEJ* BCEPDKEODDN)
+	{
+		return ((::System::Void(*)(::PVOID, ::JBDPPEEJHEJ*))((::PBYTE)hIl2Cpp + BKCNKKIHCAO_PKAFLGIBAKB_LAIMFOAKEGO_OFFSET))(this, BCEPDKEODDN);
+	}
+
+	::System::Int32 LIGIBGEOKLP(::JBDPPEEJHEJ* BCEPDKEODDN)
+	{
+		return ((::System::Int32(*)(::PVOID, ::JBDPPEEJHEJ*))((::PBYTE)hIl2Cpp + BKCNKKIHCAO_PKAFLGIBAKB_LIGIBGEOKLP_OFFSET))(this, BCEPDKEODDN);
+	}
+};

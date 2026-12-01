@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityCullingEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYCULLINGEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x11E8E060)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCULLINGEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1365CAB0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityCullingEffects_TypeDefinitionIndex = 86092;
+	inline static constexpr unsigned int ConfigEntityCullingEffects_TypeDefinitionIndex = 80744;
 
 	class ConfigEntityCullingEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

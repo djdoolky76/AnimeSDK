@@ -4,12 +4,12 @@
 namespace NodeCanvas::DialogueTrees { class Statement; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NODECANVAS_TASKS_ACTIONS_SAYRANDOM_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF6B380)
-#define NODECANVAS_TASKS_ACTIONS_SAYRANDOM__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF6B5B0)
+#define NODECANVAS_TASKS_ACTIONS_SAYRANDOM_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1FE412B0)
+#define NODECANVAS_TASKS_ACTIONS_SAYRANDOM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE414E0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int SayRandom_TypeDefinitionIndex = 29488;
+	inline static constexpr unsigned int SayRandom_TypeDefinitionIndex = 30572;
 
 	class SayRandom
 	{

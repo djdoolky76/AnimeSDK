@@ -4,19 +4,19 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_MECANIMSETTRIGGER_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EF93E60)
-#define NODECANVAS_TASKS_ACTIONS_MECANIMSETTRIGGER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF93F40)
-#define NODECANVAS_TASKS_ACTIONS_MECANIMSETTRIGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF94070)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMSETTRIGGER_GET_INFO_OFFSET UNITYSDK_OFFSET(0x20634440)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMSETTRIGGER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x20634520)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMSETTRIGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x20634650)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int MecanimSetTrigger_TypeDefinitionIndex = 30336;
+	inline static constexpr unsigned int MecanimSetTrigger_TypeDefinitionIndex = 31309;
 
 	class MecanimSetTrigger
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* parameterHashID; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::String*>* parameter; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::System::String*>* parameter; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* parameterHashID; // 0x68
 
 		::System::Void _ctor()
 		{

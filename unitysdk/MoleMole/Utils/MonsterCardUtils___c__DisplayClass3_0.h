@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class EEEKNFFACJC;
+class JKEANEHKPPF;
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_UTILS_MONSTERCARDUTILS___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0xE5444C0)
-#define MOLEMOLE_UTILS_MONSTERCARDUTILS___C__DISPLAYCLASS3_0__SORTMONSTERCARD_B__1_OFFSET UNITYSDK_OFFSET(0xE5444D0)
+#define MOLEMOLE_UTILS_MONSTERCARDUTILS___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17398F80)
+#define MOLEMOLE_UTILS_MONSTERCARDUTILS___C__DISPLAYCLASS3_0__SORTMONSTERCARD_B__1_OFFSET UNITYSDK_OFFSET(0x17398F90)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int MonsterCardUtils___c__DisplayClass3_0_TypeDefinitionIndex = 48901;
+	inline static constexpr unsigned int MonsterCardUtils___c__DisplayClass3_0_TypeDefinitionIndex = 70469;
 
 	class MonsterCardUtils___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::System::Func_2<::System::Int32, ::EEEKNFFACJC*>* getMonsterGroupByCardFunc; // 0x10
+		::System::Func_2<::System::Int32, ::JKEANEHKPPF*>* getMonsterGroupByCardFunc; // 0x10
 		::System::Comparison_1<::System::Int32>* __9__1; // 0x18
 
 		::System::Void _ctor()

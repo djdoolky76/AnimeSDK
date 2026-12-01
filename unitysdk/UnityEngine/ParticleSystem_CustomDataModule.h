@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class ParticleSystem; }
 
-#define UNITYENGINE_PARTICLESYSTEM_CUSTOMDATAMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x358B00)
+#define UNITYENGINE_PARTICLESYSTEM_CUSTOMDATAMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x38A6C0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystem_CustomDataModule_TypeDefinitionIndex = 7751;
+	inline static constexpr unsigned int ParticleSystem_CustomDataModule_TypeDefinitionIndex = 7758;
 
 	struct alignas(8) ParticleSystem_CustomDataModule
 	{

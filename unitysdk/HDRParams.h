@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define HDRPARAMS_START_OFFSET UNITYSDK_OFFSET(0x14941530)
-#define HDRPARAMS_UPDATE_OFFSET UNITYSDK_OFFSET(0x14941580)
-#define HDRPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x149415D0)
-#define HDRPARAMS__SETPARAM_OFFSET UNITYSDK_OFFSET(0x14941420)
+#define HDRPARAMS_START_OFFSET UNITYSDK_OFFSET(0x15C8C350)
+#define HDRPARAMS_UPDATE_OFFSET UNITYSDK_OFFSET(0x15C8C3A0)
+#define HDRPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x15C8C3F0)
+#define HDRPARAMS__SETPARAM_OFFSET UNITYSDK_OFFSET(0x15C8C240)
 
-inline static constexpr unsigned int HDRParams_TypeDefinitionIndex = 88311;
+inline static constexpr unsigned int HDRParams_TypeDefinitionIndex = 77641;
 
 class HDRParams : public ::UnityEngine::MonoBehaviour
 {

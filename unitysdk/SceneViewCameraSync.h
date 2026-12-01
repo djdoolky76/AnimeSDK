@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define SCENEVIEWCAMERASYNC__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD6B7F0)
+#define SCENEVIEWCAMERASYNC__CTOR_OFFSET UNITYSDK_OFFSET(0x214AB370)
 
-inline static constexpr unsigned int SceneViewCameraSync_TypeDefinitionIndex = 36706;
+inline static constexpr unsigned int SceneViewCameraSync_TypeDefinitionIndex = 37624;
 
 class SceneViewCameraSync : public ::UnityEngine::MonoBehaviour
 {

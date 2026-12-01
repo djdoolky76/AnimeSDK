@@ -4,12 +4,12 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define NPCCROWD_AI_AIACTIONSIMPLEMOVETOCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x6FE8D0)
-#define NPCCROWD_AI_AIACTIONSIMPLEMOVETOCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x6FE920)
+#define NPCCROWD_AI_AIACTIONSIMPLEMOVETOCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x5EB0A0)
+#define NPCCROWD_AI_AIACTIONSIMPLEMOVETOCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x5EB0F0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionSimpleMoveToConfig_TypeDefinitionIndex = 49474;
+	inline static constexpr unsigned int AIActionSimpleMoveToConfig_TypeDefinitionIndex = 65952;
 
 	struct alignas(4) AIActionSimpleMoveToConfig
 	{

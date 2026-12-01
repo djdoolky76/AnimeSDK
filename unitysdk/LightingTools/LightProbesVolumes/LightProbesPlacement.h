@@ -4,7 +4,7 @@
 
 namespace LightingTools::LightProbesVolumes
 {
-	inline static constexpr unsigned int LightProbesPlacement_TypeDefinitionIndex = 96131;
+	inline static constexpr unsigned int LightProbesPlacement_TypeDefinitionIndex = 100177;
 
 	class LightProbesPlacement : public ::System::Object
 	{

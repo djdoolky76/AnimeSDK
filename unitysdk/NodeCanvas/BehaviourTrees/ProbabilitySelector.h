@@ -8,24 +8,24 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_GETTOTAL_OFFSET UNITYSDK_OFFSET(0x1EF1EFE0)
-#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_ONCHILDCONNECTED_OFFSET UNITYSDK_OFFSET(0x1EF1E9B0)
-#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_ONCHILDDISCONNECTED_OFFSET UNITYSDK_OFFSET(0x1EF1EB60)
-#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF1ECA0)
-#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x1EF1EBE0)
-#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_ONRESET_OFFSET UNITYSDK_OFFSET(0x1EF1EC40)
-#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF1F150)
+#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_GETTOTAL_OFFSET UNITYSDK_OFFSET(0x205F90A0)
+#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_ONCHILDCONNECTED_OFFSET UNITYSDK_OFFSET(0x205F8A70)
+#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_ONCHILDDISCONNECTED_OFFSET UNITYSDK_OFFSET(0x205F8C30)
+#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x205F8D70)
+#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x205F8CB0)
+#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR_ONRESET_OFFSET UNITYSDK_OFFSET(0x205F8D10)
+#define NODECANVAS_BEHAVIOURTREES_PROBABILITYSELECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x205F9210)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int ProbabilitySelector_TypeDefinitionIndex = 29619;
+	inline static constexpr unsigned int ProbabilitySelector_TypeDefinitionIndex = 30991;
 
 	class ProbabilitySelector : public ::NodeCanvas::BehaviourTrees::BTComposite
 	{
 	public:
-		::System::Collections::Generic::List_1<::NodeCanvas::Framework::BBParameter_1<::System::Single>*>* childWeights; // 0x78
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* failChance; // 0x80
-		::System::Collections::Generic::List_1<::System::Int32>* failedIndeces; // 0x88
+		::System::Collections::Generic::List_1<::System::Int32>* failedIndeces; // 0x78
+		::System::Collections::Generic::List_1<::NodeCanvas::Framework::BBParameter_1<::System::Single>*>* childWeights; // 0x80
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* failChance; // 0x88
 		::System::Single probability; // 0x90
 		::System::Single currentProbability; // 0x94
 

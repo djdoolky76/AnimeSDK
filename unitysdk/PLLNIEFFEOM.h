@@ -1,0 +1,108 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HMFKLNIKKFM.h"
+
+class BAMNBJMCMFE;
+class EBCLJGKEICM;
+class JCDKDPFBJEG;
+class LMFCMMCLHCM;
+class MonoUITableScrollV2;
+namespace MoleMole { class UIControlCollection; }
+namespace UnityEngine { class Transform; }
+
+#define PLLNIEFFEOM_ALDPKPFHAFE_OFFSET UNITYSDK_OFFSET(0x1CAE2C80)
+#define PLLNIEFFEOM_CMOBDPAEDEP_OFFSET UNITYSDK_OFFSET(0x1CAE2C10)
+#define PLLNIEFFEOM_HGECHAGOGJA_OFFSET UNITYSDK_OFFSET(0x1CAE2C70)
+#define PLLNIEFFEOM_HHEHCJPBNBN_OFFSET UNITYSDK_OFFSET(0x1CAE2C60)
+#define PLLNIEFFEOM_IDJIPBGKGCM_OFFSET UNITYSDK_OFFSET(0x1CAE2CA0)
+#define PLLNIEFFEOM_JLCJNPIKAKL_OFFSET UNITYSDK_OFFSET(0x1CAE2C40)
+#define PLLNIEFFEOM_KDANAOHOLIF_OFFSET UNITYSDK_OFFSET(0x1CAE2C90)
+#define PLLNIEFFEOM_LCHFKMFHAOI_OFFSET UNITYSDK_OFFSET(0x1CAE2C20)
+#define PLLNIEFFEOM_LLIMOFLEOJP_OFFSET UNITYSDK_OFFSET(0x1CAE2C50)
+#define PLLNIEFFEOM_LNIBOKMGPHN_OFFSET UNITYSDK_OFFSET(0x1CAE2C30)
+#define PLLNIEFFEOM_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x1CAE2890)
+#define PLLNIEFFEOM_PBHNDPLMOKE_OFFSET UNITYSDK_OFFSET(0x1CAE2910)
+#define PLLNIEFFEOM_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x1CAE2690)
+#define PLLNIEFFEOM__CTOR_OFFSET UNITYSDK_OFFSET(0x1CAE2B80)
+
+inline static constexpr unsigned int PLLNIEFFEOM_TypeDefinitionIndex = 90912;
+
+class PLLNIEFFEOM : public ::HMFKLNIKKFM
+{
+public:
+	::MonoUITableScrollV2* _JACLOLMAKMG_k__BackingField; // 0x28
+	::JCDKDPFBJEG* _DBELCPKMMOJ_k__BackingField; // 0x30
+	::UnityEngine::Transform* _HCAGNBDIGIM_k__BackingField; // 0x38
+	::BAMNBJMCMFE* _CKPELIIKGCN_k__BackingField; // 0x40
+	::EBCLJGKEICM* _HPDKDHLNBJF_k__BackingField; // 0x48
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PLLNIEFFEOM__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_OOMHGIGLFKE_OFFSET))(this);
+	}
+
+	::System::Void CMOBDPAEDEP(::UnityEngine::Transform* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_CMOBDPAEDEP_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void LCHFKMFHAOI(::EBCLJGKEICM* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EBCLJGKEICM*))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_LCHFKMFHAOI_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::JCDKDPFBJEG* LNIBOKMGPHN()
+	{
+		return ((::JCDKDPFBJEG*(*)(::PVOID))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_LNIBOKMGPHN_OFFSET))(this);
+	}
+
+	::UnityEngine::Transform* JLCJNPIKAKL()
+	{
+		return ((::UnityEngine::Transform*(*)(::PVOID))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_JLCJNPIKAKL_OFFSET))(this);
+	}
+
+	::System::Void LLIMOFLEOJP(::MonoUITableScrollV2* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MonoUITableScrollV2*))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_LLIMOFLEOJP_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void PBHNDPLMOKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_PBHNDPLMOKE_OFFSET))(this);
+	}
+
+	::BAMNBJMCMFE* HHEHCJPBNBN()
+	{
+		return ((::BAMNBJMCMFE*(*)(::PVOID))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_HHEHCJPBNBN_OFFSET))(this);
+	}
+
+	::System::Void HGECHAGOGJA(::JCDKDPFBJEG* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::JCDKDPFBJEG*))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_HGECHAGOGJA_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::EBCLJGKEICM* ALDPKPFHAFE()
+	{
+		return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_ALDPKPFHAFE_OFFSET))(this);
+	}
+
+	::System::Void KDANAOHOLIF(::BAMNBJMCMFE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::BAMNBJMCMFE*))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_KDANAOHOLIF_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::MonoUITableScrollV2* IDJIPBGKGCM()
+	{
+		return ((::MonoUITableScrollV2*(*)(::PVOID))((::PBYTE)hIl2Cpp + PLLNIEFFEOM_IDJIPBGKGCM_OFFSET))(this);
+	}
+};

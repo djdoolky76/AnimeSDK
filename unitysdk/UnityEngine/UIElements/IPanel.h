@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int IPanel_TypeDefinitionIndex = 27480;
+	inline static constexpr unsigned int IPanel_TypeDefinitionIndex = 28374;
 
 	class IPanel
 	{

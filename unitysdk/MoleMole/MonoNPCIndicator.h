@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ProtoScript/TimePeriodType.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
-#include "unitysdk/MoleMole/MonoNPCIndicator_BLBHLPLGKJO.h"
-#include "unitysdk/MoleMole/MonoNPCIndicator_NJLAMELCINE.h"
+#include "unitysdk/MoleMole/MonoNPCIndicator_BFNHBFOICDJ.h"
+#include "unitysdk/MoleMole/MonoNPCIndicator_CIKLIHPPBME.h"
 
-class COCJHGGDBCA;
+class FCJGEEGPFAC;
 class MonoNPCCrowdPlatModelComponent;
-namespace MoleMole { class MonoNPCIndicator_ICLNEIGEJHL; }
+namespace MoleMole { class MonoNPCIndicator_PNBKAELEEGJ; }
 namespace MoleMole::Battle { class Entity; }
 namespace NPCCrowd { class NPCPathGraphManager; }
 namespace NPCCrowd::AI { class PopulationRuntime; }
@@ -23,44 +23,44 @@ namespace System::Text { class StringBuilder; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine::UI { class Text; }
 
-#define MOLEMOLE_MONONPCINDICATOR_APAGIJMHEAK_OFFSET UNITYSDK_OFFSET(0x1248EC20)
-#define MOLEMOLE_MONONPCINDICATOR_BCLGIHNLCMG_OFFSET UNITYSDK_OFFSET(0x1248B200)
-#define MOLEMOLE_MONONPCINDICATOR_BMGILHECIOB_OFFSET UNITYSDK_OFFSET(0x1248A6B0)
-#define MOLEMOLE_MONONPCINDICATOR_DOJKOBLEFBI_OFFSET UNITYSDK_OFFSET(0x1248ACA0)
-#define MOLEMOLE_MONONPCINDICATOR_GETSIZESTR_OFFSET UNITYSDK_OFFSET(0x12487EF0)
-#define MOLEMOLE_MONONPCINDICATOR_GLJHMBAJBHC_OFFSET UNITYSDK_OFFSET(0x12489FE0)
-#define MOLEMOLE_MONONPCINDICATOR_GOIKMDNNIIH_OFFSET UNITYSDK_OFFSET(0x1248D200)
-#define MOLEMOLE_MONONPCINDICATOR_HCFHOCEGAJK_OFFSET UNITYSDK_OFFSET(0x12489760)
-#define MOLEMOLE_MONONPCINDICATOR_HHGICEOPMEA_OFFSET UNITYSDK_OFFSET(0x12487E90)
-#define MOLEMOLE_MONONPCINDICATOR_ICMDPLNDDLG_OFFSET UNITYSDK_OFFSET(0x1248ED80)
-#define MOLEMOLE_MONONPCINDICATOR_ILEDPEAIADG_OFFSET UNITYSDK_OFFSET(0x1248DD20)
-#define MOLEMOLE_MONONPCINDICATOR_IOODHJDEOGI_OFFSET UNITYSDK_OFFSET(0x124883C0)
-#define MOLEMOLE_MONONPCINDICATOR_JHCFKMAOIFN_OFFSET UNITYSDK_OFFSET(0x1248D400)
-#define MOLEMOLE_MONONPCINDICATOR_JICMBELAGFF_OFFSET UNITYSDK_OFFSET(0x1248C980)
-#define MOLEMOLE_MONONPCINDICATOR_JMHLDMEMGMI_OFFSET UNITYSDK_OFFSET(0x1248DF10)
-#define MOLEMOLE_MONONPCINDICATOR_KIDGPFKNMPG_OFFSET UNITYSDK_OFFSET(0x1248CC20)
-#define MOLEMOLE_MONONPCINDICATOR_KIIHFCHNHAF_OFFSET UNITYSDK_OFFSET(0x1248E080)
-#define MOLEMOLE_MONONPCINDICATOR_LEMKAGLBGPF_OFFSET UNITYSDK_OFFSET(0x1248ADF0)
-#define MOLEMOLE_MONONPCINDICATOR_LMOPOFHACEF_OFFSET UNITYSDK_OFFSET(0x1248CF00)
-#define MOLEMOLE_MONONPCINDICATOR_LNIFHJKFNLD_OFFSET UNITYSDK_OFFSET(0x12488F50)
-#define MOLEMOLE_MONONPCINDICATOR_MFGABLFMPBE_OFFSET UNITYSDK_OFFSET(0x1248DFD0)
-#define MOLEMOLE_MONONPCINDICATOR_NABCBGICLDF_OFFSET UNITYSDK_OFFSET(0x1248C570)
-#define MOLEMOLE_MONONPCINDICATOR_NEBKGJGFAIE_OFFSET UNITYSDK_OFFSET(0x1248CFA0)
-#define MOLEMOLE_MONONPCINDICATOR_NECOBEAKEEK_OFFSET UNITYSDK_OFFSET(0x1248D6F0)
-#define MOLEMOLE_MONONPCINDICATOR_NOHMPAMPHEA_OFFSET UNITYSDK_OFFSET(0x12489E20)
-#define MOLEMOLE_MONONPCINDICATOR_ONENABLE_OFFSET UNITYSDK_OFFSET(0x12486800)
-#define MOLEMOLE_MONONPCINDICATOR_PMHJBNNPCLB_OFFSET UNITYSDK_OFFSET(0x12488260)
-#define MOLEMOLE_MONONPCINDICATOR_UPDATE_OFFSET UNITYSDK_OFFSET(0x12487B60)
-#define MOLEMOLE_MONONPCINDICATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x12488100)
+#define MOLEMOLE_MONONPCINDICATOR_ABPOACIOIBJ_OFFSET UNITYSDK_OFFSET(0x14800DB0)
+#define MOLEMOLE_MONONPCINDICATOR_AMCNEOIPOGM_OFFSET UNITYSDK_OFFSET(0x147FE3D0)
+#define MOLEMOLE_MONONPCINDICATOR_ANNJEGKCDHP_OFFSET UNITYSDK_OFFSET(0x14800840)
+#define MOLEMOLE_MONONPCINDICATOR_BAJENLBBEPF_OFFSET UNITYSDK_OFFSET(0x14800490)
+#define MOLEMOLE_MONONPCINDICATOR_CNKJJLNDEAB_OFFSET UNITYSDK_OFFSET(0x14801170)
+#define MOLEMOLE_MONONPCINDICATOR_EDGFPNPHEEK_OFFSET UNITYSDK_OFFSET(0x14801830)
+#define MOLEMOLE_MONONPCINDICATOR_EHKPDDCKMKD_OFFSET UNITYSDK_OFFSET(0x14800F70)
+#define MOLEMOLE_MONONPCINDICATOR_EOBPDHHJCOP_OFFSET UNITYSDK_OFFSET(0x148023C0)
+#define MOLEMOLE_MONONPCINDICATOR_FHKJMBIPNMP_OFFSET UNITYSDK_OFFSET(0x147FE7A0)
+#define MOLEMOLE_MONONPCINDICATOR_FICHCPMPFMC_OFFSET UNITYSDK_OFFSET(0x148001B0)
+#define MOLEMOLE_MONONPCINDICATOR_GCGALLBLLJE_OFFSET UNITYSDK_OFFSET(0x148027D0)
+#define MOLEMOLE_MONONPCINDICATOR_GETSIZESTR_OFFSET UNITYSDK_OFFSET(0x147FE430)
+#define MOLEMOLE_MONONPCINDICATOR_GKHCAGKOAHM_OFFSET UNITYSDK_OFFSET(0x147FE8F0)
+#define MOLEMOLE_MONONPCINDICATOR_GNPDPBACBPI_OFFSET UNITYSDK_OFFSET(0x148009A0)
+#define MOLEMOLE_MONONPCINDICATOR_GONNPEGKDLM_OFFSET UNITYSDK_OFFSET(0x147FF100)
+#define MOLEMOLE_MONONPCINDICATOR_HAAFDKPHBDO_OFFSET UNITYSDK_OFFSET(0x14802FB0)
+#define MOLEMOLE_MONONPCINDICATOR_INFOFDOJLKD_OFFSET UNITYSDK_OFFSET(0x14804320)
+#define MOLEMOLE_MONONPCINDICATOR_JHBNCGJHEIG_OFFSET UNITYSDK_OFFSET(0x148029C0)
+#define MOLEMOLE_MONONPCINDICATOR_JPINAPONKGP_OFFSET UNITYSDK_OFFSET(0x147FF7F0)
+#define MOLEMOLE_MONONPCINDICATOR_MDELDECMLON_OFFSET UNITYSDK_OFFSET(0x148045C0)
+#define MOLEMOLE_MONONPCINDICATOR_MOFAJLAEENF_OFFSET UNITYSDK_OFFSET(0x148053D0)
+#define MOLEMOLE_MONONPCINDICATOR_NCHMFOGDCLG_OFFSET UNITYSDK_OFFSET(0x14805530)
+#define MOLEMOLE_MONONPCINDICATOR_OCOPDHKFMIL_OFFSET UNITYSDK_OFFSET(0x147FF730)
+#define MOLEMOLE_MONONPCINDICATOR_ONENABLE_OFFSET UNITYSDK_OFFSET(0x147FCD50)
+#define MOLEMOLE_MONONPCINDICATOR_ONIEGPBFGPA_OFFSET UNITYSDK_OFFSET(0x147FFAE0)
+#define MOLEMOLE_MONONPCINDICATOR_PAANIFOIJII_OFFSET UNITYSDK_OFFSET(0x14804820)
+#define MOLEMOLE_MONONPCINDICATOR_PNGILOIACPB_OFFSET UNITYSDK_OFFSET(0x14805480)
+#define MOLEMOLE_MONONPCINDICATOR_UPDATE_OFFSET UNITYSDK_OFFSET(0x147FE0A0)
+#define MOLEMOLE_MONONPCINDICATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x147FE640)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoNPCIndicator_TypeDefinitionIndex = 68086;
+	inline static constexpr unsigned int MonoNPCIndicator_TypeDefinitionIndex = 59402;
 
 	class MonoNPCIndicator : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		// static const ::System::Int64 MCMFNMNFMKH = 0x100000; // 0x0
+		// static const ::System::Int64 KHDHLFMHJPL = 0x100000; // 0x0
 		::UnityEngine::UI::Text* CrowdCountText; // 0x18
 		::UnityEngine::UI::Text* CrowdTextureMemoryText; // 0x20
 		::UnityEngine::UI::Text* CrowdMeshMemoryText; // 0x28
@@ -73,16 +73,16 @@ namespace MoleMole
 		::UnityEngine::UI::Text* NormalNPCAnimationMemoryText; // 0x60
 		::UnityEngine::UI::Text* NPCPerformanceText; // 0x68
 		::UnityEngine::UI::Text* NPCCountText; // 0x70
-		::System::Single HEBJJFOBGIJ; // 0x78
+		::System::Single LKNBALLJNNJ; // 0x78
 		::System::Byte _padding0[0x4];
-		::System::Collections::Generic::List_1<::NPCCrowd::Animation::NPCCrowdAnimationInstancerRuntimeData*>* BCIJJGHMPDO; // 0x80
-		::System::Collections::Generic::List_1<::COCJHGGDBCA*>* IPBBFPFOJIP; // 0x88
-		::System::Collections::Generic::List_1<::MoleMole::Battle::Entity*>* AIOFFHGJEEG; // 0x90
-		::System::Collections::Generic::List_1<::MonoNPCCrowdPlatModelComponent*>* JJHJOIPEIPC; // 0x98
-		::Nap::NapECS::EcsFilter* IAGGLCANLFI; // 0xA0
-		::System::Text::StringBuilder* BBBLIGIHEPB; // 0xA8
-		::MoleMole::MonoNPCIndicator_ICLNEIGEJHL* BKHKFAEHAMF; // 0xB0
-		::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* MIBMIBAMHDE; // 0xB8
+		::System::Collections::Generic::List_1<::NPCCrowd::Animation::NPCCrowdAnimationInstancerRuntimeData*>* ANMGNEMJKEJ; // 0x80
+		::System::Collections::Generic::List_1<::FCJGEEGPFAC*>* NPEMNGFCIJP; // 0x88
+		::System::Collections::Generic::List_1<::MoleMole::Battle::Entity*>* KPDBBEOPCNL; // 0x90
+		::System::Collections::Generic::List_1<::MonoNPCCrowdPlatModelComponent*>* IGAGDFKAHLC; // 0x98
+		::Nap::NapECS::EcsFilter* JBNAHEKFKKB; // 0xA0
+		::System::Text::StringBuilder* HHCBFBAMLJF; // 0xA8
+		::MoleMole::MonoNPCIndicator_PNBKAELEEGJ* DMGPNBPKEMP; // 0xB0
+		::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* BHOPMEMLMEI; // 0xB8
 
 		::System::Void _ctor()
 		{
@@ -99,134 +99,134 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_UPDATE_OFFSET))(this);
 		}
 
-		static ::System::String* GetSizeStr(::System::Int64 BEPMDFENBMH)
+		static ::System::String* GetSizeStr(::System::Int64 FPKAHLPGPBG)
 		{
-			return ((::System::String*(*)(::System::Int64))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_GETSIZESTR_OFFSET))(BEPMDFENBMH);
+			return ((::System::String*(*)(::System::Int64))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_GETSIZESTR_OFFSET))(FPKAHLPGPBG);
 		}
 
-		::System::Void PMHJBNNPCLB(::Nap::NapECS::EcsEntity* MNGHGOLKKNO)
+		::System::Int64 FHKJMBIPNMP()
 		{
-			return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsEntity*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_PMHJBNNPCLB_OFFSET))(this, MNGHGOLKKNO);
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_FHKJMBIPNMP_OFFSET))(this);
 		}
 
-		::System::Int64 IOODHJDEOGI()
+		::System::Int64 GKHCAGKOAHM(::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* GGDALJNCDKN)
 		{
-			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_IOODHJDEOGI_OFFSET))(this);
+			return ((::System::Int64(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_GKHCAGKOAHM_OFFSET))(this, GGDALJNCDKN);
 		}
 
-		::System::Void HHGICEOPMEA()
+		::System::Int64 GONNPEGKDLM()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_HHGICEOPMEA_OFFSET))(this);
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_GONNPEGKDLM_OFFSET))(this);
 		}
 
-		::System::Int64 DOJKOBLEFBI()
+		static ::System::Void OCOPDHKFMIL(::NPCCrowd::AI::SpawnPointGroup* JCACBMCIHFB, ::MoleMole::MonoNPCIndicator_BFNHBFOICDJ& param_1)
 		{
-			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_DOJKOBLEFBI_OFFSET))(this);
+			return ((::System::Void(*)(::NPCCrowd::AI::SpawnPointGroup*, ::MoleMole::MonoNPCIndicator_BFNHBFOICDJ&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_OCOPDHKFMIL_OFFSET))(JCACBMCIHFB, param_1);
 		}
 
-		static ::System::Void LEMKAGLBGPF(::NPCCrowd::AI::SpawnPointGroup* KPNIHKEKDOC, ::MoleMole::MonoNPCIndicator_NJLAMELCINE& param_1)
+		::System::Int64 JPINAPONKGP()
 		{
-			return ((::System::Void(*)(::NPCCrowd::AI::SpawnPointGroup*, ::MoleMole::MonoNPCIndicator_NJLAMELCINE&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_LEMKAGLBGPF_OFFSET))(KPNIHKEKDOC, param_1);
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_JPINAPONKGP_OFFSET))(this);
 		}
 
-		::System::Void BMGILHECIOB()
+		::System::Void ONIEGPBFGPA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_BMGILHECIOB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_ONIEGPBFGPA_OFFSET))(this);
 		}
 
-		::System::Void GLJHMBAJBHC()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* FICHCPMPFMC(::NPCCrowd::AI::SpawnPointConfig* CPDADEJGLGC, ::NPCCrowd::NPCPathGraphManager* KJCAAKONJEP)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_GLJHMBAJBHC_OFFSET))(this);
+			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>*(*)(::NPCCrowd::AI::SpawnPointConfig*, ::NPCCrowd::NPCPathGraphManager*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_FICHCPMPFMC_OFFSET))(CPDADEJGLGC, KJCAAKONJEP);
 		}
 
-		::System::Int64 NABCBGICLDF()
+		::System::Int64 BAJENLBBEPF()
 		{
-			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_NABCBGICLDF_OFFSET))(this);
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_BAJENLBBEPF_OFFSET))(this);
 		}
 
-		::System::Void BCLGIHNLCMG(::System::Text::StringBuilder* GENNIFDPOAM)
+		::System::Void ANNJEGKCDHP(::Nap::NapECS::EcsEntity* DMBMCPBOMMH)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Text::StringBuilder*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_BCLGIHNLCMG_OFFSET))(this, GENNIFDPOAM);
+			return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsEntity*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_ANNJEGKCDHP_OFFSET))(this, DMBMCPBOMMH);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>*>* JICMBELAGFF(::NPCCrowd::AI::SpawnPointConfig* AFEAFGGLAMK, ::NPCCrowd::NPCPathGraphManager* MINGNPLFJBJ)
+		static ::System::Void GNPDPBACBPI(::NPCCrowd::AI::SpawnPointGroup* JCACBMCIHFB, ::MoleMole::MonoNPCIndicator_CIKLIHPPBME& param_1)
 		{
-			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>*>*(*)(::NPCCrowd::AI::SpawnPointConfig*, ::NPCCrowd::NPCPathGraphManager*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_JICMBELAGFF_OFFSET))(AFEAFGGLAMK, MINGNPLFJBJ);
+			return ((::System::Void(*)(::NPCCrowd::AI::SpawnPointGroup*, ::MoleMole::MonoNPCIndicator_CIKLIHPPBME&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_GNPDPBACBPI_OFFSET))(JCACBMCIHFB, param_1);
 		}
 
-		::System::Int64 GOIKMDNNIIH()
+		::System::Void ABPOACIOIBJ()
 		{
-			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_GOIKMDNNIIH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_ABPOACIOIBJ_OFFSET))(this);
 		}
 
-		::System::Void HCFHOCEGAJK()
+		::System::Void CNKJJLNDEAB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_HCFHOCEGAJK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_CNKJJLNDEAB_OFFSET))(this);
 		}
 
-		static ::System::Void JMHLDMEMGMI(::NPCCrowd::AI::SpawnPointGroup* KPNIHKEKDOC, ::MoleMole::MonoNPCIndicator_BLBHLPLGKJO& param_1)
+		::System::Void JHBNCGJHEIG()
 		{
-			return ((::System::Void(*)(::NPCCrowd::AI::SpawnPointGroup*, ::MoleMole::MonoNPCIndicator_BLBHLPLGKJO&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_JMHLDMEMGMI_OFFSET))(KPNIHKEKDOC, param_1);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_JHBNCGJHEIG_OFFSET))(this);
 		}
 
-		::System::Int64 JHCFKMAOIFN()
+		::System::Int64 EOBPDHHJCOP()
 		{
-			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_JHCFKMAOIFN_OFFSET))(this);
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_EOBPDHHJCOP_OFFSET))(this);
 		}
 
-		::System::Void MFGABLFMPBE(::COCJHGGDBCA* DFAJBFNNHJG)
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>*>* INFOFDOJLKD(::NPCCrowd::AI::SpawnPointConfig* CPDADEJGLGC, ::NPCCrowd::NPCPathGraphManager* KJCAAKONJEP)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_MFGABLFMPBE_OFFSET))(this, DFAJBFNNHJG);
+			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>*>*(*)(::NPCCrowd::AI::SpawnPointConfig*, ::NPCCrowd::NPCPathGraphManager*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_INFOFDOJLKD_OFFSET))(CPDADEJGLGC, KJCAAKONJEP);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* NEBKGJGFAIE(::System::Collections::Generic::List_1<::System::Int32>* MFLJMGLAGKJ, ::ProtoScript::TimePeriodType MDKMECPGPCN)
+		::System::Void AMCNEOIPOGM()
 		{
-			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>*(*)(::System::Collections::Generic::List_1<::System::Int32>*, ::ProtoScript::TimePeriodType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_NEBKGJGFAIE_OFFSET))(MFLJMGLAGKJ, MDKMECPGPCN);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_AMCNEOIPOGM_OFFSET))(this);
 		}
 
-		::System::Int64 LNIFHJKFNLD(::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* AEPONOJONAA)
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* MDELDECMLON(::System::Collections::Generic::List_1<::System::Int32>* BFLNENEBCBL, ::ProtoScript::TimePeriodType JMBGOHLIBMG)
 		{
-			return ((::System::Int64(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_LNIFHJKFNLD_OFFSET))(this, AEPONOJONAA);
+			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>*(*)(::System::Collections::Generic::List_1<::System::Int32>*, ::ProtoScript::TimePeriodType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_MDELDECMLON_OFFSET))(BFLNENEBCBL, JMBGOHLIBMG);
 		}
 
-		::System::Void APAGIJMHEAK(::Nap::NapECS::EcsEntity* MNGHGOLKKNO)
+		static ::ProtoScript::TimePeriodType MOFAJLAEENF()
 		{
-			return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsEntity*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_APAGIJMHEAK_OFFSET))(this, MNGHGOLKKNO);
+			return ((::ProtoScript::TimePeriodType(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_MOFAJLAEENF_OFFSET))();
 		}
 
-		::System::Void ILEDPEAIADG()
+		::System::Void HAAFDKPHBDO(::System::Text::StringBuilder* EGCKBJEDPEB)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_ILEDPEAIADG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Text::StringBuilder*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_HAAFDKPHBDO_OFFSET))(this, EGCKBJEDPEB);
 		}
 
-		::System::Void NOHMPAMPHEA()
+		::System::Void GCGALLBLLJE()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_NOHMPAMPHEA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_GCGALLBLLJE_OFFSET))(this);
 		}
 
-		::System::Int64 ICMDPLNDDLG()
+		static ::System::Int32 PAANIFOIJII(::NPCCrowd::AI::PopulationRuntime* GNPEADLBJEE, ::ProtoScript::TimePeriodType JMBGOHLIBMG)
 		{
-			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_ICMDPLNDDLG_OFFSET))(this);
+			return ((::System::Int32(*)(::NPCCrowd::AI::PopulationRuntime*, ::ProtoScript::TimePeriodType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_PAANIFOIJII_OFFSET))(GNPEADLBJEE, JMBGOHLIBMG);
 		}
 
-		static ::System::Int32 KIIHFCHNHAF(::NPCCrowd::AI::PopulationRuntime* PMNLAHHMNFM, ::ProtoScript::TimePeriodType MDKMECPGPCN)
+		::System::Int64 EHKPDDCKMKD()
 		{
-			return ((::System::Int32(*)(::NPCCrowd::AI::PopulationRuntime*, ::ProtoScript::TimePeriodType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_KIIHFCHNHAF_OFFSET))(PMNLAHHMNFM, MDKMECPGPCN);
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_EHKPDDCKMKD_OFFSET))(this);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* KIDGPFKNMPG(::NPCCrowd::AI::SpawnPointConfig* AFEAFGGLAMK, ::NPCCrowd::NPCPathGraphManager* MINGNPLFJBJ)
+		::System::Void PNGILOIACPB(::FCJGEEGPFAC* FMMEGOLFPFF)
 		{
-			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>*(*)(::NPCCrowd::AI::SpawnPointConfig*, ::NPCCrowd::NPCPathGraphManager*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_KIDGPFKNMPG_OFFSET))(AFEAFGGLAMK, MINGNPLFJBJ);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_PNGILOIACPB_OFFSET))(this, FMMEGOLFPFF);
 		}
 
-		::System::Int64 NECOBEAKEEK()
+		::System::Int64 EDGFPNPHEEK()
 		{
-			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_NECOBEAKEEK_OFFSET))(this);
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_EDGFPNPHEEK_OFFSET))(this);
 		}
 
-		static ::ProtoScript::TimePeriodType LMOPOFHACEF()
+		::System::Void NCHMFOGDCLG(::Nap::NapECS::EcsEntity* DMBMCPBOMMH)
 		{
-			return ((::ProtoScript::TimePeriodType(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_LMOPOFHACEF_OFFSET))();
+			return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsEntity*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONONPCINDICATOR_NCHMFOGDCLG_OFFSET))(this, DMBMCPBOMMH);
 		}
 	};
 }

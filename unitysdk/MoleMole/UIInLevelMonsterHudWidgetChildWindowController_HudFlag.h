@@ -3,19 +3,19 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelMonsterHudWidgetChildWindowController_HudFlag_TypeDefinitionIndex = 89655;
+	inline static constexpr unsigned int UIInLevelMonsterHudWidgetChildWindowController_HudFlag_TypeDefinitionIndex = 87969;
 
 	enum class UIInLevelMonsterHudWidgetChildWindowController_HudFlag : ::System::Int32
 	{
-		Show = 1,
-		Stun = 128,
+		Hide = 16,
+		Destroy = 32,
+		HeavyAttack = 8,
+		PrepareDestroy = 64,
 		StunMax = 4,
 		Lock = 2,
+		Show = 1,
 		StunFillGrey = 256,
-		Destroy = 32,
+		Stun = 128,
 		StunDestroyDelay = 512,
-		HeavyAttack = 8,
-		Hide = 16,
-		PrepareDestroy = 64,
 	};
 }

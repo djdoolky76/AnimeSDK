@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LineCurve_MoveType_TypeDefinitionIndex = 34884;
+inline static constexpr unsigned int LineCurve_MoveType_TypeDefinitionIndex = 35792;
 
 enum class LineCurve_MoveType : ::System::Int32
 {

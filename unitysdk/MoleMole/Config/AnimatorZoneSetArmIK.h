@@ -3,23 +3,23 @@
 #include "unitysdk/MoleMole/Config/AnimatorZone.h"
 #include "unitysdk/UnityEngine/AnimatorStateInfo.h"
 
-class PKMJPMFCNBK;
+class LNPHFPJPOHO;
 namespace MoleMole::Battle { class Entity; }
 namespace RootMotion::FinalIK { class ArmIK; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_GETARMIK_OFFSET UNITYSDK_OFFSET(0x192900A0)
-#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x1928FEA0)
-#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x19290000)
-#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_SETARMIKWEIGHT_OFFSET UNITYSDK_OFFSET(0x1928FF30)
-#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK__CTOR_OFFSET UNITYSDK_OFFSET(0x192902B0)
-#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK___BASE_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x192902C0)
-#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK___BASE_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x19290330)
+#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_GETARMIK_OFFSET UNITYSDK_OFFSET(0x1BC91090)
+#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x1BC90E90)
+#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x1BC90FF0)
+#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_SETARMIKWEIGHT_OFFSET UNITYSDK_OFFSET(0x1BC90F20)
+#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC912A0)
+#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK___BASE_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x1BC912B0)
+#define MOLEMOLE_CONFIG_ANIMATORZONESETARMIK___BASE_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x1BC91360)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorZoneSetArmIK_TypeDefinitionIndex = 73579;
+	inline static constexpr unsigned int AnimatorZoneSetArmIK_TypeDefinitionIndex = 94125;
 
 	class AnimatorZoneSetArmIK : public ::MoleMole::Config::AnimatorZone
 	{
@@ -31,14 +31,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONESETARMIK__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnZoneEnter(::MoleMole::Battle::Entity* entity, ::UnityEngine::AnimatorStateInfo& state, ::PKMJPMFCNBK* zoneinfo, ::System::Single deltaTime)
+		::System::Void OnZoneEnter(::MoleMole::Battle::Entity* entity, ::UnityEngine::AnimatorStateInfo& state, ::LNPHFPJPOHO* zoneinfo, ::System::Single deltaTime)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_ONZONEENTER_OFFSET))(this, entity, state, zoneinfo, deltaTime);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_ONZONEENTER_OFFSET))(this, entity, state, zoneinfo, deltaTime);
 		}
 
-		::System::Void OnZoneExit(::MoleMole::Battle::Entity* entity, ::System::Single stateNormalizedTime, ::PKMJPMFCNBK* zoneinfo, ::System::Single deltaTime)
+		::System::Void OnZoneExit(::MoleMole::Battle::Entity* entity, ::System::Single stateNormalizedTime, ::LNPHFPJPOHO* zoneinfo, ::System::Single deltaTime)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_ONZONEEXIT_OFFSET))(this, entity, stateNormalizedTime, zoneinfo, deltaTime);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_ONZONEEXIT_OFFSET))(this, entity, stateNormalizedTime, zoneinfo, deltaTime);
 		}
 
 		::System::Void SetArmIKWeight(::MoleMole::Battle::Entity* entity, ::System::Single weight)
@@ -51,14 +51,14 @@ namespace MoleMole::Config
 			return ((::RootMotion::FinalIK::ArmIK*(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONESETARMIK_GETARMIK_OFFSET))(this, entity);
 		}
 
-		::System::Void __base_OnZoneEnter(::MoleMole::Battle::Entity* P0, ::UnityEngine::AnimatorStateInfo& P1, ::PKMJPMFCNBK* P2, ::System::Single P3)
+		::System::Void __base_OnZoneEnter(::MoleMole::Battle::Entity* P0, ::UnityEngine::AnimatorStateInfo& P1, ::LNPHFPJPOHO* P2, ::System::Single P3)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONESETARMIK___BASE_ONZONEENTER_OFFSET))(this, P0, P1, P2, P3);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONESETARMIK___BASE_ONZONEENTER_OFFSET))(this, P0, P1, P2, P3);
 		}
 
-		::System::Void __base_OnZoneExit(::MoleMole::Battle::Entity* P0, ::System::Single P1, ::PKMJPMFCNBK* P2, ::System::Single P3)
+		::System::Void __base_OnZoneExit(::MoleMole::Battle::Entity* P0, ::System::Single P1, ::LNPHFPJPOHO* P2, ::System::Single P3)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONESETARMIK___BASE_ONZONEEXIT_OFFSET))(this, P0, P1, P2, P3);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONESETARMIK___BASE_ONZONEEXIT_OFFSET))(this, P0, P1, P2, P3);
 		}
 	};
 }

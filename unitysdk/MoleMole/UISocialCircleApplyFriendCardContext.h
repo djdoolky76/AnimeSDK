@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIFriendCardContext.h"
 
-class IDGDIFDMIDP;
-class ONOPMNIIEAF;
+class CINPHOLNNDG;
+class MAKPIILJADI;
 
-#define MOLEMOLE_UISOCIALCIRCLEAPPLYFRIENDCARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x169029E0)
+#define MOLEMOLE_UISOCIALCIRCLEAPPLYFRIENDCARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A06DFC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleApplyFriendCardContext_TypeDefinitionIndex = 85414;
+	inline static constexpr unsigned int UISocialCircleApplyFriendCardContext_TypeDefinitionIndex = 79398;
 
 	class UISocialCircleApplyFriendCardContext : public ::MoleMole::UIFriendCardContext
 	{
 	public:
-		::ONOPMNIIEAF* CircleMemberApplyData; // 0x68
-		::IDGDIFDMIDP* CircleData; // 0x70
+		::CINPHOLNNDG* CircleMemberApplyData; // 0x68
+		::MAKPIILJADI* CircleData; // 0x70
 
 		::System::Void _ctor()
 		{

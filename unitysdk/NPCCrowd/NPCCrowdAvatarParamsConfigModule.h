@@ -5,12 +5,12 @@
 namespace ConfigModuleLib::Runtime { template <typename T> class LoadOp_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPCCROWD_NPCCROWDAVATARPARAMSCONFIGMODULE_CREATEOP_OFFSET UNITYSDK_OFFSET(0xE124210)
-#define NPCCROWD_NPCCROWDAVATARPARAMSCONFIGMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0xE124180)
+#define NPCCROWD_NPCCROWDAVATARPARAMSCONFIGMODULE_CREATEOP_OFFSET UNITYSDK_OFFSET(0xFC17E10)
+#define NPCCROWD_NPCCROWDAVATARPARAMSCONFIGMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0xFC17D80)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdAvatarParamsConfigModule_TypeDefinitionIndex = 47477;
+	inline static constexpr unsigned int NPCCrowdAvatarParamsConfigModule_TypeDefinitionIndex = 46321;
 
 	class NPCCrowdAvatarParamsConfigModule
 	{

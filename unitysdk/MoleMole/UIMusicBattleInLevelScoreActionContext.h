@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/System/ValueTuple_3.h"
 
-#define MOLEMOLE_UIMUSICBATTLEINLEVELSCOREACTIONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x168CF760)
+#define MOLEMOLE_UIMUSICBATTLEINLEVELSCOREACTIONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A038F10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMusicBattleInLevelScoreActionContext_TypeDefinitionIndex = 73595;
+	inline static constexpr unsigned int UIMusicBattleInLevelScoreActionContext_TypeDefinitionIndex = 80223;
 
 	class UIMusicBattleInLevelScoreActionContext : public ::MoleMole::UIControllerContextBase
 	{

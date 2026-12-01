@@ -5,7 +5,7 @@ namespace UnrealTypes { class Class; }
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int ObjectPropertyBase_1_TypeDefinitionIndex = 27819;
+	inline static constexpr unsigned int ObjectPropertyBase_1_TypeDefinitionIndex = 28712;
 
 	template <typename T>
 	class ObjectPropertyBase_1

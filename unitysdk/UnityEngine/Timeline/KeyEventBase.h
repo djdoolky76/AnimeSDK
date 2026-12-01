@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/ComicEventBase.h"
 
-#define UNITYENGINE_TIMELINE_KEYEVENTBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC353B0)
+#define UNITYENGINE_TIMELINE_KEYEVENTBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x2137A660)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int KeyEventBase_TypeDefinitionIndex = 32417;
+	inline static constexpr unsigned int KeyEventBase_TypeDefinitionIndex = 33325;
 
 	class KeyEventBase : public ::UnityEngine::Timeline::ComicEventBase
 	{

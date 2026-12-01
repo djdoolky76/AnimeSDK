@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ContainerTypeTraits_TypeNonGenericICollectionResetor_1_TypeDefinitionIndex = 8637;
+	inline static constexpr unsigned int ContainerTypeTraits_TypeNonGenericICollectionResetor_1_TypeDefinitionIndex = 8351;
 
 	template <typename T>
 	class ContainerTypeTraits_TypeNonGenericICollectionResetor_1 : public ::System::Object

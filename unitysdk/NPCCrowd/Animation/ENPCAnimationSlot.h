@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int ENPCAnimationSlot_TypeDefinitionIndex = 90911;
+	inline static constexpr unsigned int ENPCAnimationSlot_TypeDefinitionIndex = 51922;
 
 	enum class ENPCAnimationSlot : ::System::Int32
 	{

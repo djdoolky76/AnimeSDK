@@ -4,19 +4,19 @@
 
 namespace MoleMole { class AniamtorParamsSetting; }
 
-#define MOLEMOLE_CONFIG_CONFIGCOUNTERSTROKE__CTOR_OFFSET UNITYSDK_OFFSET(0x16531830)
+#define MOLEMOLE_CONFIG_CONFIGCOUNTERSTROKE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB0D8D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCounterstroke_TypeDefinitionIndex = 49179;
+	inline static constexpr unsigned int ConfigCounterstroke_TypeDefinitionIndex = 88041;
 
 	class ConfigCounterstroke : public ::System::Object
 	{
 	public:
 		::MoleMole::AniamtorParamsSetting* CounterstrokeAniamtorParams; // 0x10
 		::System::Int32 Priority; // 0x18
-		::System::Single CounterstrokeDis; // 0x1C
-		::System::Int32 CounterstrokeRBL; // 0x20
+		::System::Int32 CounterstrokeRBL; // 0x1C
+		::System::Single CounterstrokeDis; // 0x20
 
 		::System::Void _ctor()
 		{

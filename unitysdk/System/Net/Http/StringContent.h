@@ -5,13 +5,13 @@
 namespace System { class String; }
 namespace System::Text { class Encoding; }
 
-#define SYSTEM_NET_HTTP_STRINGCONTENT_GETBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x1EAF7E50)
-#define SYSTEM_NET_HTTP_STRINGCONTENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EAF7A50)
-#define SYSTEM_NET_HTTP_STRINGCONTENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF7A40)
+#define SYSTEM_NET_HTTP_STRINGCONTENT_GETBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x201FA740)
+#define SYSTEM_NET_HTTP_STRINGCONTENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x201FA340)
+#define SYSTEM_NET_HTTP_STRINGCONTENT__CTOR_OFFSET UNITYSDK_OFFSET(0x201FA330)
 
 namespace System::Net::Http
 {
-	inline static constexpr unsigned int StringContent_TypeDefinitionIndex = 26065;
+	inline static constexpr unsigned int StringContent_TypeDefinitionIndex = 26891;
 
 	class StringContent : public ::System::Net::Http::ByteArrayContent
 	{

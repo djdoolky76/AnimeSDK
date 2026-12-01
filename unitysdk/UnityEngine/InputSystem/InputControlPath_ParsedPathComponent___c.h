@@ -6,24 +6,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH_PARSEDPATHCOMPONENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EED2810)
-#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH_PARSEDPATHCOMPONENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EED2850)
-#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH_PARSEDPATHCOMPONENT___C__GET_USAGES_B__7_0_OFFSET UNITYSDK_OFFSET(0x1EED2860)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH_PARSEDPATHCOMPONENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x205E0DE0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH_PARSEDPATHCOMPONENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x205E0E20)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH_PARSEDPATHCOMPONENT___C__GET_USAGES_B__7_0_OFFSET UNITYSDK_OFFSET(0x205E0E30)
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputControlPath_ParsedPathComponent___c_TypeDefinitionIndex = 31690;
+	inline static constexpr unsigned int InputControlPath_ParsedPathComponent___c_TypeDefinitionIndex = 32598;
 
 	class InputControlPath_ParsedPathComponent___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::InputSystem::Utilities::Substring, ::System::String*>** StaticGet___9__7_0()
-		{
-			return (::System::Func_2<::UnityEngine::InputSystem::Utilities::Substring, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(InputControlPath_ParsedPathComponent___c_TypeDefinitionIndex)->GetStaticField(0x28430);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(InputControlPath_ParsedPathComponent___c_TypeDefinitionIndex)->GetStaticField(0x28438);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(InputControlPath_ParsedPathComponent___c_TypeDefinitionIndex)->GetStaticField(0x29820);
+		}
+		static ::System::Func_2<::UnityEngine::InputSystem::Utilities::Substring, ::System::String*>** StaticGet___9__7_0()
+		{
+			return (::System::Func_2<::UnityEngine::InputSystem::Utilities::Substring, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(InputControlPath_ParsedPathComponent___c_TypeDefinitionIndex)->GetStaticField(0x29828);
 		}
 
 		static ::System::Void _cctor()

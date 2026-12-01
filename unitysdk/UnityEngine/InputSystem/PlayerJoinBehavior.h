@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int PlayerJoinBehavior_TypeDefinitionIndex = 31778;
+	inline static constexpr unsigned int PlayerJoinBehavior_TypeDefinitionIndex = 32686;
 
 	enum class PlayerJoinBehavior : ::System::Int32
 	{

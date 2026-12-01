@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_UICOMICTWEENMOVECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1642BC10)
+#define MOLEMOLE_CONFIG_UICOMICTWEENMOVECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17615960)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UIComicTweenMoveConfig_TypeDefinitionIndex = 68010;
+	inline static constexpr unsigned int UIComicTweenMoveConfig_TypeDefinitionIndex = 49724;
 
 	class UIComicTweenMoveConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

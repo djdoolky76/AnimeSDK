@@ -7,21 +7,21 @@ namespace MoleMole { class UIMainStoryPageController; }
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17C73F40)
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS3_0__ONSHOW_B__3_OFFSET UNITYSDK_OFFSET(0x17C73F50)
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS3_0__ONSHOW_G__SHOWTAPEWITHNOPERFORMANCE_0_OFFSET UNITYSDK_OFFSET(0x17C740A0)
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS3_0__ONSHOW_G__SHOWTAPEWITHPERFORMANCE_1_OFFSET UNITYSDK_OFFSET(0x17C74210)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18660470)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS3_0__ONSHOW_B__3_OFFSET UNITYSDK_OFFSET(0x18660480)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS3_0__ONSHOW_G__SHOWTAPEWITHNOPERFORMANCE_0_OFFSET UNITYSDK_OFFSET(0x186605D0)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS3_0__ONSHOW_G__SHOWTAPEWITHPERFORMANCE_1_OFFSET UNITYSDK_OFFSET(0x18660740)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass3_0_TypeDefinitionIndex = 60186;
+	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass3_0_TypeDefinitionIndex = 92742;
 
 	class UIMainStoryPageController___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIMainStoryPageController* __4__this; // 0x10
-		::MoleMole::UIMainStoryPageContext* mainStoryPageContext; // 0x18
-		::System::String* fadeIn; // 0x20
+		::System::String* fadeIn; // 0x10
+		::MoleMole::UIMainStoryPageController* __4__this; // 0x18
+		::MoleMole::UIMainStoryPageContext* mainStoryPageContext; // 0x20
 		::System::Int32 targetArchiveID; // 0x28
 
 		::System::Void _ctor()

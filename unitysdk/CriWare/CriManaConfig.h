@@ -7,11 +7,11 @@ namespace CriWare { class CriManaConfig_SwitchH264PlaybackConfig; }
 namespace CriWare { class CriManaConfig_VitaH264PlaybackConfig; }
 namespace CriWare { class CriManaConfig_WebGLConfig; }
 
-#define CRIWARE_CRIMANACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA52F0)
+#define CRIWARE_CRIMANACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x2171C020)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriManaConfig_TypeDefinitionIndex = 34566;
+	inline static constexpr unsigned int CriManaConfig_TypeDefinitionIndex = 35474;
 
 	class CriManaConfig : public ::System::Object
 	{

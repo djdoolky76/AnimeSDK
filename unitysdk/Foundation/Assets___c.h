@@ -12,39 +12,39 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define FOUNDATION_ASSETS___C__BEFOREASSETBUNDLEINDEX_CLEAR_B__254_0_OFFSET UNITYSDK_OFFSET(0x1F37C470)
-#define FOUNDATION_ASSETS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F37C360)
-#define FOUNDATION_ASSETS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F37C3A0)
-#define FOUNDATION_ASSETS___C__DUMPASSETLOG_ONRESTART_B__2_0_OFFSET UNITYSDK_OFFSET(0x1F37C3B0)
-#define FOUNDATION_ASSETS___C__DUMPASSETSLOADING_B__209_0_OFFSET UNITYSDK_OFFSET(0x1F37C430)
-#define FOUNDATION_ASSETS___C__DUMPASSETSLOADING_B__209_1_OFFSET UNITYSDK_OFFSET(0x1F37C450)
+#define FOUNDATION_ASSETS___C__BEFOREASSETBUNDLEINDEX_CLEAR_B__254_0_OFFSET UNITYSDK_OFFSET(0x208F77C0)
+#define FOUNDATION_ASSETS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x208F76B0)
+#define FOUNDATION_ASSETS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x208F76F0)
+#define FOUNDATION_ASSETS___C__DUMPASSETLOG_ONRESTART_B__2_0_OFFSET UNITYSDK_OFFSET(0x208F7700)
+#define FOUNDATION_ASSETS___C__DUMPASSETSLOADING_B__209_0_OFFSET UNITYSDK_OFFSET(0x208F7780)
+#define FOUNDATION_ASSETS___C__DUMPASSETSLOADING_B__209_1_OFFSET UNITYSDK_OFFSET(0x208F77A0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Assets___c_TypeDefinitionIndex = 8488;
+	inline static constexpr unsigned int Assets___c_TypeDefinitionIndex = 8395;
 
 	class Assets___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::System::String*>** StaticGet___9__2_0()
 		{
-			return (::System::Comparison_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(Assets___c_TypeDefinitionIndex)->GetStaticField(0x7260);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(Assets___c_TypeDefinitionIndex)->GetStaticField(0x7268);
-		}
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::Foundation::BundleID, ::Foundation::BundleRequest*>, ::Foundation::AssetRequestStatus>** StaticGet___9__209_0()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::Foundation::BundleID, ::Foundation::BundleRequest*>, ::Foundation::AssetRequestStatus>**)Il2CppClass::FromTypeDefinitionIndex(Assets___c_TypeDefinitionIndex)->GetStaticField(0x7270);
+			return (::System::Comparison_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(Assets___c_TypeDefinitionIndex)->GetStaticField(0x7410);
 		}
 		static ::System::Func_2<::System::String*, ::System::Boolean>** StaticGet___9__254_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(Assets___c_TypeDefinitionIndex)->GetStaticField(0x7278);
+			return (::System::Func_2<::System::String*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(Assets___c_TypeDefinitionIndex)->GetStaticField(0x7418);
+		}
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::Foundation::BundleID, ::Foundation::BundleRequest*>, ::Foundation::AssetRequestStatus>** StaticGet___9__209_0()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::Foundation::BundleID, ::Foundation::BundleRequest*>, ::Foundation::AssetRequestStatus>**)Il2CppClass::FromTypeDefinitionIndex(Assets___c_TypeDefinitionIndex)->GetStaticField(0x7420);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(Assets___c_TypeDefinitionIndex)->GetStaticField(0x7428);
 		}
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::Foundation::AssetLoadCacheKey, ::Foundation::AssetRequestBase*>, ::Foundation::AssetRequestStatus>** StaticGet___9__209_1()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::Foundation::AssetLoadCacheKey, ::Foundation::AssetRequestBase*>, ::Foundation::AssetRequestStatus>**)Il2CppClass::FromTypeDefinitionIndex(Assets___c_TypeDefinitionIndex)->GetStaticField(0x7280);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::Foundation::AssetLoadCacheKey, ::Foundation::AssetRequestBase*>, ::Foundation::AssetRequestStatus>**)Il2CppClass::FromTypeDefinitionIndex(Assets___c_TypeDefinitionIndex)->GetStaticField(0x7430);
 		}
 
 		static ::System::Void _cctor()

@@ -4,21 +4,20 @@
 
 namespace System { class String; }
 
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGTAGDEFINE_LOGTAG_GET_TAGNAME_OFFSET UNITYSDK_OFFSET(0x1FA34880)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGTAGDEFINE_LOGTAG_GET_TAGVALUE_OFFSET UNITYSDK_OFFSET(0x1FA34870)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGTAGDEFINE_LOGTAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA34820)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGTAGDEFINE_LOGTAG_GET_TAGNAME_OFFSET UNITYSDK_OFFSET(0x211C6790)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGTAGDEFINE_LOGTAG_GET_TAGVALUE_OFFSET UNITYSDK_OFFSET(0x211C6780)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGTAGDEFINE_LOGTAG__CTOR_OFFSET UNITYSDK_OFFSET(0x211C6730)
 
 namespace BinaryTracingCore::Source::TracingTools
 {
-	inline static constexpr unsigned int LogTagDefine_LogTag_TypeDefinitionIndex = 34144;
+	inline static constexpr unsigned int LogTagDefine_LogTag_TypeDefinitionIndex = 35052;
 
 	class LogTagDefine_LogTag : public ::System::Object
 	{
 	public:
 		::System::String* tagName; // 0x10
-		::System::Boolean Enable; // 0x18
-		::System::Byte _padding0[0x3];
-		::System::Int32 tagValue; // 0x1C
+		::System::Int32 tagValue; // 0x18
+		::System::Boolean Enable; // 0x1C
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int ICancelHandler_TypeDefinitionIndex = 18535;
+	inline static constexpr unsigned int ICancelHandler_TypeDefinitionIndex = 19107;
 
 	class ICancelHandler
 	{

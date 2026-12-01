@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGTIMELINEDATAEXTRATARGETENUMMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1654FDC0)
+#define MOLEMOLE_CONFIGTIMELINEDATAEXTRATARGETENUMMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB322F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigTimelineDataExtraTargetEnumMap_TypeDefinitionIndex = 87812;
+	inline static constexpr unsigned int ConfigTimelineDataExtraTargetEnumMap_TypeDefinitionIndex = 73711;
 
 	class ConfigTimelineDataExtraTargetEnumMap : public ::Foundation::MihoyoSerializedScriptableObject
 	{

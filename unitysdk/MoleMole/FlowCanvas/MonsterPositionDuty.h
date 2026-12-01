@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int MonsterPositionDuty_TypeDefinitionIndex = 45332;
+	inline static constexpr unsigned int MonsterPositionDuty_TypeDefinitionIndex = 46880;
 
 	enum class MonsterPositionDuty : ::System::Int32
 	{

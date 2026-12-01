@@ -10,9 +10,9 @@ namespace FluffyUnderware::Curvy::Generator::Modules { class ModifierTRSShape; }
 namespace FluffyUnderware::Curvy::Shapes { class CSRectangle; }
 namespace UnityEngine { class GameObject; }
 
-#define TRAMROADMESHGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x194CA8D0)
+#define TRAMROADMESHGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x187ACBC0)
 
-inline static constexpr unsigned int TramroadMeshGenerator_TypeDefinitionIndex = 58717;
+inline static constexpr unsigned int TramroadMeshGenerator_TypeDefinitionIndex = 77333;
 
 class TramroadMeshGenerator : public ::UnityEngine::MonoBehaviour
 {

@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BBCEMLAKIEL.h"
+#include "unitysdk/LMNAPMOPAJF.h"
 #include "unitysdk/MoleMole/Project/Config/PointBaseData.h"
 
-#define MOLEMOLE_PROJECT_CONFIG_CONTROLPOINTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1734DD20)
+#define MOLEMOLE_PROJECT_CONFIG_CONTROLPOINTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AE0C0)
 
 namespace MoleMole::Project::Config
 {
-	inline static constexpr unsigned int ControlPointData_TypeDefinitionIndex = 15311;
+	inline static constexpr unsigned int ControlPointData_TypeDefinitionIndex = 9869;
 
 	class ControlPointData : public ::MoleMole::Project::Config::PointBaseData
 	{
@@ -19,7 +19,7 @@ namespace MoleMole::Project::Config
 		::System::Single handleInY; // 0x2C
 		::System::Single handleOutX; // 0x30
 		::System::Single handleOutY; // 0x34
-		::BBCEMLAKIEL controlPointColor; // 0x38
+		::LMNAPMOPAJF controlPointColor; // 0x38
 
 		::System::Void _ctor()
 		{

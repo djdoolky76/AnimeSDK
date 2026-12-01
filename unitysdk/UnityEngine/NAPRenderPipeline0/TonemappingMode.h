@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int TonemappingMode_TypeDefinitionIndex = 5874;
+	inline static constexpr unsigned int TonemappingMode_TypeDefinitionIndex = 5877;
 
 	enum class TonemappingMode : ::System::Int32
 	{

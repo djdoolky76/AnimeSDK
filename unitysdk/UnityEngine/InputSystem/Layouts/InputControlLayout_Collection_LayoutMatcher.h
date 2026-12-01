@@ -6,7 +6,7 @@
 
 namespace UnityEngine::InputSystem::Layouts
 {
-	inline static constexpr unsigned int InputControlLayout_Collection_LayoutMatcher_TypeDefinitionIndex = 32058;
+	inline static constexpr unsigned int InputControlLayout_Collection_LayoutMatcher_TypeDefinitionIndex = 32966;
 
 	struct alignas(4) InputControlLayout_Collection_LayoutMatcher
 	{

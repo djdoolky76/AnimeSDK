@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_DATASTRUCTURES_COMMON_OPTIONALVECTOR2__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDBD710)
+#define MOLEMOLE_DATASTRUCTURES_COMMON_OPTIONALVECTOR2__CTOR_OFFSET UNITYSDK_OFFSET(0x21511D10)
 
 namespace MoleMole::DataStructures::Common
 {
-	inline static constexpr unsigned int OptionalVector2_TypeDefinitionIndex = 28279;
+	inline static constexpr unsigned int OptionalVector2_TypeDefinitionIndex = 29056;
 
 	class OptionalVector2
 	{
 	public:
-		::System::Void _ctor(::UnityEngine::Vector2 EGEGIMGMJHN)
+		::System::Void _ctor(::UnityEngine::Vector2 HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_DATASTRUCTURES_COMMON_OPTIONALVECTOR2__CTOR_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_DATASTRUCTURES_COMMON_OPTIONALVECTOR2__CTOR_OFFSET))(this, HNKPIJBBEMN);
 		}
 	};
 }

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIHOLLOWINFOREPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS6_2__CTOR_OFFSET UNITYSDK_OFFSET(0x18E6ED10)
-#define MOLEMOLE_UIHOLLOWINFOREPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS6_2__REFRESHVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x18E6ED20)
+#define MOLEMOLE_UIHOLLOWINFOREPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS6_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0A95B0)
+#define MOLEMOLE_UIHOLLOWINFOREPORTROWWIDGETCONTROLLER___C__DISPLAYCLASS6_2__REFRESHVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x1C0A95C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowInfoReportRowWidgetController___c__DisplayClass6_2_TypeDefinitionIndex = 80257;
+	inline static constexpr unsigned int UIHollowInfoReportRowWidgetController___c__DisplayClass6_2_TypeDefinitionIndex = 75957;
 
 	template <typename T1, typename T2>
 	class UIHollowInfoReportRowWidgetController___c__DisplayClass6_2 : public ::System::Object

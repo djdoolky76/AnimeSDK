@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIACTIVITYHOTPOTINGAMEPAGECONTROLLERTESTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A20D750)
+#define MOLEMOLE_UIACTIVITYHOTPOTINGAMEPAGECONTROLLERTESTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5F84F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotpotInGamePageControllerTestContext_TypeDefinitionIndex = 50781;
+	inline static constexpr unsigned int UIActivityHotpotInGamePageControllerTestContext_TypeDefinitionIndex = 46524;
 
 	class UIActivityHotpotInGamePageControllerTestContext : public ::MoleMole::UIControllerContextBase
 	{

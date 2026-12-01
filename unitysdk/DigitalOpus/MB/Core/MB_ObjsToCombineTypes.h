@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB_ObjsToCombineTypes_TypeDefinitionIndex = 96216;
+	inline static constexpr unsigned int MB_ObjsToCombineTypes_TypeDefinitionIndex = 100262;
 
 	enum class MB_ObjsToCombineTypes : ::System::Int32
 	{

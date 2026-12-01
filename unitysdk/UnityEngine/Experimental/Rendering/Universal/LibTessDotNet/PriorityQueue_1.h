@@ -6,7 +6,7 @@ namespace UnityEngine::Experimental::Rendering::Universal::LibTessDotNet { templ
 
 namespace UnityEngine::Experimental::Rendering::Universal::LibTessDotNet
 {
-	inline static constexpr unsigned int PriorityQueue_1_TypeDefinitionIndex = 26821;
+	inline static constexpr unsigned int PriorityQueue_1_TypeDefinitionIndex = 27267;
 
 	template <typename T>
 	class PriorityQueue_1 : public ::System::Object

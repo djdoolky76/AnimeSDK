@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/StateTreeCore/StateTreeExecutionContext.h"
 #include "unitysdk/StateTreeCore/StateTreeExecutionFrame.h"
-#include "unitysdk/StateTreeCore/StateTreeInstanceData.h"
+#include "unitysdk/StateTreeCore/StateTreeInstanceStorage.h"
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnrealTypes/RawPtr_1.h"
 #include "unitysdk/UnrealTypes/ReadOnlyRawPtr_1.h"
 
-#define STATETREECORE_STATETREEEXECUTIONCONTEXT_CURRENTLYPROCESSEDFRAMESCOPE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x996160)
-#define STATETREECORE_STATETREEEXECUTIONCONTEXT_CURRENTLYPROCESSEDFRAMESCOPE__CTOR_OFFSET UNITYSDK_OFFSET(0x996150)
+#define STATETREECORE_STATETREEEXECUTIONCONTEXT_CURRENTLYPROCESSEDFRAMESCOPE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xA19E10)
+#define STATETREECORE_STATETREEEXECUTIONCONTEXT_CURRENTLYPROCESSEDFRAMESCOPE__CTOR_OFFSET UNITYSDK_OFFSET(0xA19E00)
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeExecutionContext_CurrentlyProcessedFrameScope_TypeDefinitionIndex = 30969;
+	inline static constexpr unsigned int StateTreeExecutionContext_CurrentlyProcessedFrameScope_TypeDefinitionIndex = 31865;
 
 	struct alignas(8) StateTreeExecutionContext_CurrentlyProcessedFrameScope
 	{
 		::UnrealTypes::RawPtr_1<::StateTreeCore::StateTreeExecutionContext> _context; // 0x10
-		::UnrealTypes::RawPtr_1<::StateTreeCore::StateTreeInstanceData> _savedSharedInstanceData; // 0x18
+		::UnrealTypes::RawPtr_1<::StateTreeCore::StateTreeInstanceStorage> _savedSharedInstanceDataStorage; // 0x18
 		::UnrealTypes::ReadOnlyRawPtr_1<::StateTreeCore::StateTreeExecutionFrame> _savedFrame; // 0x20
 		::UnrealTypes::ReadOnlyRawPtr_1<::StateTreeCore::StateTreeExecutionFrame> _savedParentFrame; // 0x28
 

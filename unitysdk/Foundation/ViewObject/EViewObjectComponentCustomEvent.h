@@ -3,18 +3,18 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int EViewObjectComponentCustomEvent_TypeDefinitionIndex = 83220;
+	inline static constexpr unsigned int EViewObjectComponentCustomEvent_TypeDefinitionIndex = 91200;
 
 	enum class EViewObjectComponentCustomEvent : ::System::Int32
 	{
-		OnVoTriggerEnter = 5,
-		OnUpdateSuite = 2,
-		OnControllablePossessed = 3,
-		OnGameplayTagChange = 8,
 		None = 0,
-		OnControllableUnpossessed = 4,
+		OnVoTriggerEnter = 5,
+		OnGameplayTagChange = 8,
 		OnVoTriggerExit = 6,
-		OnVoTriggerStopListening = 7,
+		OnControllablePossessed = 3,
 		OnGroupMemberActiveStateChanged = 1,
+		OnUpdateSuite = 2,
+		OnControllableUnpossessed = 4,
+		OnVoTriggerStopListening = 7,
 	};
 }

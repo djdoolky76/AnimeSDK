@@ -1,27 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JMICCCNNAKJ.h"
+#include "unitysdk/IHFGNGHAJLJ.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/MoleMole/GameplayTag.h"
 
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_DYNAMICOBJECT_GETOBJECTTAG_OFFSET UNITYSDK_OFFSET(0x1B94BA20)
-#define MOLEMOLE_DYNAMICOBJECT_GETOBJECT_OFFSET UNITYSDK_OFFSET(0x1B94BB30)
-#define MOLEMOLE_DYNAMICOBJECT_RESETACTIVE_OFFSET UNITYSDK_OFFSET(0x1B94BDD0)
-#define MOLEMOLE_DYNAMICOBJECT_SETACTIVE_OFFSET UNITYSDK_OFFSET(0x1B94BB80)
-#define MOLEMOLE_DYNAMICOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B94BE10)
+#define MOLEMOLE_DYNAMICOBJECT_GETOBJECTTAG_OFFSET UNITYSDK_OFFSET(0x1D18A500)
+#define MOLEMOLE_DYNAMICOBJECT_GETOBJECT_OFFSET UNITYSDK_OFFSET(0x1D18A610)
+#define MOLEMOLE_DYNAMICOBJECT_RESETACTIVE_OFFSET UNITYSDK_OFFSET(0x1D18A8B0)
+#define MOLEMOLE_DYNAMICOBJECT_SETACTIVE_OFFSET UNITYSDK_OFFSET(0x1D18A660)
+#define MOLEMOLE_DYNAMICOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D18A8F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DynamicObject_TypeDefinitionIndex = 81301;
+	inline static constexpr unsigned int DynamicObject_TypeDefinitionIndex = 79633;
 
 	class DynamicObject : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		::System::String* objectNameId; // 0x18
-		::JMICCCNNAKJ dynamicObjectType; // 0x20
+		::IHFGNGHAJLJ dynamicObjectType; // 0x20
 		::System::Byte _padding0[0x4];
 		::System::String* assetPath; // 0x28
 
@@ -40,9 +40,9 @@ namespace MoleMole
 			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_DYNAMICOBJECT_GETOBJECT_OFFSET))(this);
 		}
 
-		::System::Void SetActive(::System::Boolean EGEGIMGMJHN)
+		::System::Void SetActive(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_DYNAMICOBJECT_SETACTIVE_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_DYNAMICOBJECT_SETACTIVE_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Void ResetActive()

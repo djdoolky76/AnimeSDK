@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLOWCANVAS_NODES_FLOATMULTIPLY_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EF4DB70)
-#define FLOWCANVAS_NODES_FLOATMULTIPLY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF4DB80)
+#define FLOWCANVAS_NODES_FLOATMULTIPLY_INVOKE_OFFSET UNITYSDK_OFFSET(0x2060E520)
+#define FLOWCANVAS_NODES_FLOATMULTIPLY__CTOR_OFFSET UNITYSDK_OFFSET(0x2060E530)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int FloatMultiply_TypeDefinitionIndex = 30056;
+	inline static constexpr unsigned int FloatMultiply_TypeDefinitionIndex = 30907;
 
 	class FloatMultiply
 	{

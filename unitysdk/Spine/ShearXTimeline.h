@@ -5,12 +5,12 @@
 
 namespace Spine { class BonePose; }
 
-#define SPINE_SHEARXTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x20019680)
-#define SPINE_SHEARXTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x200195E0)
+#define SPINE_SHEARXTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x21795450)
+#define SPINE_SHEARXTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x217953B0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int ShearXTimeline_TypeDefinitionIndex = 32911;
+	inline static constexpr unsigned int ShearXTimeline_TypeDefinitionIndex = 33819;
 
 	class ShearXTimeline : public ::Spine::BoneTimeline1
 	{

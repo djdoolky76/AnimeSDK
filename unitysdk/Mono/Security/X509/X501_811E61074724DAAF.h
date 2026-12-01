@@ -7,20 +7,20 @@ namespace Mono::Security::X509 { class X520_AttributeTypeAndValue; }
 namespace System { class String; }
 namespace System::Text { class StringBuilder; }
 
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_APPENDENTRY_OFFSET UNITYSDK_OFFSET(0x1F9C06C0)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_FROMSTRING_OFFSET UNITYSDK_OFFSET(0x1F9C32A0)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_GETATTRIBUTEFROMOID_OFFSET UNITYSDK_OFFSET(0x1F9C1850)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_ISHEX_OFFSET UNITYSDK_OFFSET(0x1F9C24C0)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_ISOID_OFFSET UNITYSDK_OFFSET(0x1F9C2280)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_READATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1F9C22F0)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_READESCAPED_OFFSET UNITYSDK_OFFSET(0x1F9C2AF0)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_READHEX_OFFSET UNITYSDK_OFFSET(0x1F9C2500)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_READQUOTED_OFFSET UNITYSDK_OFFSET(0x1F9C2D10)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_READVALUE_OFFSET UNITYSDK_OFFSET(0x1F9C2F50)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x1F9C1650)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F9C0550)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9C3550)
-#define MONO_SECURITY_X509_X501_811E61074724DAAF__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C0540)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_APPENDENTRY_OFFSET UNITYSDK_OFFSET(0x21157FA0)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_FROMSTRING_OFFSET UNITYSDK_OFFSET(0x2115AB80)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_GETATTRIBUTEFROMOID_OFFSET UNITYSDK_OFFSET(0x21159130)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_ISHEX_OFFSET UNITYSDK_OFFSET(0x21159DA0)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_ISOID_OFFSET UNITYSDK_OFFSET(0x21159B60)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_READATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x21159BD0)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_READESCAPED_OFFSET UNITYSDK_OFFSET(0x2115A3D0)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_READHEX_OFFSET UNITYSDK_OFFSET(0x21159DE0)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_READQUOTED_OFFSET UNITYSDK_OFFSET(0x2115A5F0)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_READVALUE_OFFSET UNITYSDK_OFFSET(0x2115A830)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x21158F30)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF_TOSTRING_OFFSET UNITYSDK_OFFSET(0x21157E30)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF__CCTOR_OFFSET UNITYSDK_OFFSET(0x2115AE30)
+#define MONO_SECURITY_X509_X501_811E61074724DAAF__CTOR_OFFSET UNITYSDK_OFFSET(0x21157E20)
 
 namespace Mono::Security::X509
 {
@@ -29,63 +29,63 @@ namespace Mono::Security::X509
 	class X501_811E61074724DAAF : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Byte>** StaticGet_organizationalUnitName()
+		static ::Il2CppArray<::System::Byte>** StaticGet_userid()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x24D0);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_email()
+		static ::Il2CppArray<::System::Byte>** StaticGet_surname()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x24D8);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_streetAddress()
+		static ::Il2CppArray<::System::Byte>** StaticGet_organizationalUnitName()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x24E0);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_givenName()
+		static ::Il2CppArray<::System::Byte>** StaticGet_domainComponent()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x24E8);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_stateOrProvinceName()
+		static ::Il2CppArray<::System::Byte>** StaticGet_commonName()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x24F0);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_organizationName()
+		static ::Il2CppArray<::System::Byte>** StaticGet_streetAddress()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x24F8);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_commonName()
+		static ::Il2CppArray<::System::Byte>** StaticGet_title()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x2500);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_dnQualifier()
+		static ::Il2CppArray<::System::Byte>** StaticGet_localityName()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x2508);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_localityName()
+		static ::Il2CppArray<::System::Byte>** StaticGet_dnQualifier()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x2510);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_countryName()
+		static ::Il2CppArray<::System::Byte>** StaticGet_organizationName()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x2518);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_userid()
+		static ::Il2CppArray<::System::Byte>** StaticGet_email()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x2520);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_domainComponent()
+		static ::Il2CppArray<::System::Byte>** StaticGet_initial()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x2528);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_initial()
+		static ::Il2CppArray<::System::Byte>** StaticGet_countryName()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x2530);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_surname()
+		static ::Il2CppArray<::System::Byte>** StaticGet_givenName()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x2538);
 		}
-		static ::Il2CppArray<::System::Byte>** StaticGet_title()
+		static ::Il2CppArray<::System::Byte>** StaticGet_stateOrProvinceName()
 		{
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(X501_811E61074724DAAF_TypeDefinitionIndex)->GetStaticField(0x2540);
 		}

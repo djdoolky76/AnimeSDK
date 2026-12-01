@@ -7,9 +7,9 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class EOAHFDPLGGJ;
-class FDLGJMFLCHG;
-class FHNLCIIHLIH;
+class BHNGOIEBJKK;
+class BMLGEKBKEIG;
+class OGDLBCAIJGP;
 namespace Cinemachine { class CinemachineVirtualCamera; }
 namespace FluffyUnderware::Curvy { class CurvySpline; }
 namespace MoleMole { class MonoCurveMoveObject; }
@@ -27,7 +27,7 @@ namespace MoleMole { class MonoSpawnMonsterConfig; }
 namespace MoleMole { class MonoSpawnPoint; }
 namespace MoleMole { class MonoSpawnPointMaskRegion; }
 namespace MoleMole { class MonoStageCameraConfig; }
-namespace MoleMole { class MonoStageEnv_FFNOLJEOFJG; }
+namespace MoleMole { class MonoStageEnv_DNEEAOHALID; }
 namespace MoleMole { class MonoTerrainZone3D; }
 namespace MoleMole { class MonoTerrainZoneVoxel; }
 namespace MoleMole { class MonoVehicleObject; }
@@ -45,140 +45,140 @@ namespace UnityEngine { class Collider; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOSTAGEENV_AJKBMKFBFIK_OFFSET UNITYSDK_OFFSET(0x12492DC0)
-#define MOLEMOLE_MONOSTAGEENV_AKDNBKBFHLI_OFFSET UNITYSDK_OFFSET(0x12495E70)
-#define MOLEMOLE_MONOSTAGEENV_ANEDJMPBCBI_OFFSET UNITYSDK_OFFSET(0x12498820)
-#define MOLEMOLE_MONOSTAGEENV_AWAKE_OFFSET UNITYSDK_OFFSET(0x124913B0)
-#define MOLEMOLE_MONOSTAGEENV_BUILDSTAGEENV_OFFSET UNITYSDK_OFFSET(0x12491480)
-#define MOLEMOLE_MONOSTAGEENV_CLEAR_OFFSET UNITYSDK_OFFSET(0x12496610)
-#define MOLEMOLE_MONOSTAGEENV_COJDOAGEFBB_OFFSET UNITYSDK_OFFSET(0x12493970)
-#define MOLEMOLE_MONOSTAGEENV_CREATEDYNAMICSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x12496CC0)
-#define MOLEMOLE_MONOSTAGEENV_CREATESPAWNPOINTMASKREGION_OFFSET UNITYSDK_OFFSET(0x12497720)
-#define MOLEMOLE_MONOSTAGEENV_DOFNLNAGDOC_OFFSET UNITYSDK_OFFSET(0x12491E70)
-#define MOLEMOLE_MONOSTAGEENV_EIHKBLPPLJJ_OFFSET UNITYSDK_OFFSET(0x124937F0)
-#define MOLEMOLE_MONOSTAGEENV_EKCNOLNICPH_OFFSET UNITYSDK_OFFSET(0x124920C0)
-#define MOLEMOLE_MONOSTAGEENV_FICPEMCHFCH_OFFSET UNITYSDK_OFFSET(0x12493310)
-#define MOLEMOLE_MONOSTAGEENV_FINDMARKNODEBYSHORTNAME_OFFSET UNITYSDK_OFFSET(0x124953C0)
-#define MOLEMOLE_MONOSTAGEENV_GETALLCURVEMOVEOBJECTS_OFFSET UNITYSDK_OFFSET(0x12490A80)
-#define MOLEMOLE_MONOSTAGEENV_GETALLCURVYSPLINE_OFFSET UNITYSDK_OFFSET(0x12495260)
-#define MOLEMOLE_MONOSTAGEENV_GETALLDESTRUCTIONOBJECTS_OFFSET UNITYSDK_OFFSET(0x12490A40)
-#define MOLEMOLE_MONOSTAGEENV_GETALLINTERESTPOINTS_OFFSET UNITYSDK_OFFSET(0x12490820)
-#define MOLEMOLE_MONOSTAGEENV_GETALLMAINCITYSCENEOBJECTS_OFFSET UNITYSDK_OFFSET(0x12490A00)
-#define MOLEMOLE_MONOSTAGEENV_GETALLPARTYSCENEOBJECTS_OFFSET UNITYSDK_OFFSET(0x12490B50)
-#define MOLEMOLE_MONOSTAGEENV_GETALLSCENEFINDWAYOBJECTS_OFFSET UNITYSDK_OFFSET(0x12490B00)
-#define MOLEMOLE_MONOSTAGEENV_GETALLSCENEMOVEOBJECTS_OFFSET UNITYSDK_OFFSET(0x12490980)
-#define MOLEMOLE_MONOSTAGEENV_GETALLSCENEOBJECTS_OFFSET UNITYSDK_OFFSET(0x12490940)
-#define MOLEMOLE_MONOSTAGEENV_GETALLSIMPLERIGIDBODYOBJECTS_OFFSET UNITYSDK_OFFSET(0x12490AC0)
-#define MOLEMOLE_MONOSTAGEENV_GETALLSTAGEDOORS_OFFSET UNITYSDK_OFFSET(0x12495370)
-#define MOLEMOLE_MONOSTAGEENV_GETALLVEHICLEOBJECTS_OFFSET UNITYSDK_OFFSET(0x124909C0)
-#define MOLEMOLE_MONOSTAGEENV_GETALLWAYPATHSNOALLOC_OFFSET UNITYSDK_OFFSET(0x12494E80)
-#define MOLEMOLE_MONOSTAGEENV_GETCOLLIDEREVENTDISPATCHER_OFFSET UNITYSDK_OFFSET(0x124947B0)
-#define MOLEMOLE_MONOSTAGEENV_GETCURVYSPLINE_OFFSET UNITYSDK_OFFSET(0x12495180)
-#define MOLEMOLE_MONOSTAGEENV_GETDOOR_OFFSET UNITYSDK_OFFSET(0x124952B0)
-#define MOLEMOLE_MONOSTAGEENV_GETDYNAMICOBJECT_OFFSET UNITYSDK_OFFSET(0x12494FF0)
-#define MOLEMOLE_MONOSTAGEENV_GETENTITYMODELMODIFIERBYSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x124965B0)
-#define MOLEMOLE_MONOSTAGEENV_GETRANDOMSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x124949A0)
-#define MOLEMOLE_MONOSTAGEENV_GETSPAWNMONSTERCONFIGBYSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x12496040)
-#define MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINTGROUPLIST_OFFSET UNITYSDK_OFFSET(0x12495750)
-#define MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINTMASKREGION_OFFSET UNITYSDK_OFFSET(0x12497D60)
-#define MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x12496680)
-#define MOLEMOLE_MONOSTAGEENV_GETVIRTUALCAMERA_OFFSET UNITYSDK_OFFSET(0x12490860)
-#define MOLEMOLE_MONOSTAGEENV_GETWAYENTITYLIST_OFFSET UNITYSDK_OFFSET(0x12497630)
-#define MOLEMOLE_MONOSTAGEENV_GETWAYPATH_OFFSET UNITYSDK_OFFSET(0x12494D90)
-#define MOLEMOLE_MONOSTAGEENV_GET_DYNAMICOBJECTMANAGER_OFFSET UNITYSDK_OFFSET(0x124907F0)
-#define MOLEMOLE_MONOSTAGEENV_GET_EVNDESIGNGO_OFFSET UNITYSDK_OFFSET(0x124907E0)
-#define MOLEMOLE_MONOSTAGEENV_GET_MONOSTAGECAMERACONFIG_OFFSET UNITYSDK_OFFSET(0x12490810)
-#define MOLEMOLE_MONOSTAGEENV_GET_SPAWNPOINTMASKREGIONS_OFFSET UNITYSDK_OFFSET(0x12497710)
-#define MOLEMOLE_MONOSTAGEENV_GET_SPAWNPOINTS_OFFSET UNITYSDK_OFFSET(0x12496670)
-#define MOLEMOLE_MONOSTAGEENV_GET_STAGEPREHITBOUNDS_OFFSET UNITYSDK_OFFSET(0x12490800)
-#define MOLEMOLE_MONOSTAGEENV_GET_TERRAINVOXEL_OFFSET UNITYSDK_OFFSET(0x12490D30)
-#define MOLEMOLE_MONOSTAGEENV_GET_TERRAINZONE_OFFSET UNITYSDK_OFFSET(0x12490BA0)
-#define MOLEMOLE_MONOSTAGEENV_GKBLIAENBLD_OFFSET UNITYSDK_OFFSET(0x124943D0)
-#define MOLEMOLE_MONOSTAGEENV_HHDIKLGBDIH_OFFSET UNITYSDK_OFFSET(0x12491B80)
-#define MOLEMOLE_MONOSTAGEENV_HHNLCJFJCMG_OFFSET UNITYSDK_OFFSET(0x124960A0)
-#define MOLEMOLE_MONOSTAGEENV_IGAOOHKKDMF_OFFSET UNITYSDK_OFFSET(0x12498290)
-#define MOLEMOLE_MONOSTAGEENV_INITSPAWNPOINTMASKREGIONS_OFFSET UNITYSDK_OFFSET(0x12493F20)
-#define MOLEMOLE_MONOSTAGEENV_KCLLGJJAIDL_OFFSET UNITYSDK_OFFSET(0x12491A00)
-#define MOLEMOLE_MONOSTAGEENV_MLBHOBAGJMK_OFFSET UNITYSDK_OFFSET(0x12498830)
-#define MOLEMOLE_MONOSTAGEENV_NCHCGJHIIPL_OFFSET UNITYSDK_OFFSET(0x124967E0)
-#define MOLEMOLE_MONOSTAGEENV_NECKEAIOLIK_OFFSET UNITYSDK_OFFSET(0x124985F0)
-#define MOLEMOLE_MONOSTAGEENV_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x12495500)
-#define MOLEMOLE_MONOSTAGEENV_ONENABLE_OFFSET UNITYSDK_OFFSET(0x124913F0)
-#define MOLEMOLE_MONOSTAGEENV_PCGAJHNPBAL_OFFSET UNITYSDK_OFFSET(0x12493D70)
-#define MOLEMOLE_MONOSTAGEENV_QUERYALLSPAWNPOINTBYPREFIX_OFFSET UNITYSDK_OFFSET(0x124968F0)
-#define MOLEMOLE_MONOSTAGEENV_REBUILDSPAWNPOINTS_OFFSET UNITYSDK_OFFSET(0x124946A0)
-#define MOLEMOLE_MONOSTAGEENV_REGISTERSPAWNPOINTENTITY_OFFSET UNITYSDK_OFFSET(0x12497300)
-#define MOLEMOLE_MONOSTAGEENV_REGISTERTERRAINVOXEL_OFFSET UNITYSDK_OFFSET(0x12491070)
-#define MOLEMOLE_MONOSTAGEENV_RESETDYNAMICOBJECTLAYER_OFFSET UNITYSDK_OFFSET(0x12495110)
-#define MOLEMOLE_MONOSTAGEENV_SETDYNAMICOBJECTLAYERACTIVE_OFFSET UNITYSDK_OFFSET(0x124950A0)
-#define MOLEMOLE_MONOSTAGEENV_UNREGISTERTERRAINVOXEL_OFFSET UNITYSDK_OFFSET(0x12491220)
-#define MOLEMOLE_MONOSTAGEENV_UPDATE_OFFSET UNITYSDK_OFFSET(0x12495420)
-#define MOLEMOLE_MONOSTAGEENV__CCTOR_OFFSET UNITYSDK_OFFSET(0x124981F0)
-#define MOLEMOLE_MONOSTAGEENV__CTOR_OFFSET UNITYSDK_OFFSET(0x12497E40)
+#define MOLEMOLE_MONOSTAGEENV_ABHNFEPDOME_OFFSET UNITYSDK_OFFSET(0x1480E2D0)
+#define MOLEMOLE_MONOSTAGEENV_AHCAKGNFFHG_OFFSET UNITYSDK_OFFSET(0x1480E2C0)
+#define MOLEMOLE_MONOSTAGEENV_AWAKE_OFFSET UNITYSDK_OFFSET(0x14807370)
+#define MOLEMOLE_MONOSTAGEENV_BJLOBNPOCFE_OFFSET UNITYSDK_OFFSET(0x148079C0)
+#define MOLEMOLE_MONOSTAGEENV_BUILDSTAGEENV_OFFSET UNITYSDK_OFFSET(0x14807440)
+#define MOLEMOLE_MONOSTAGEENV_CLEAR_OFFSET UNITYSDK_OFFSET(0x1480C640)
+#define MOLEMOLE_MONOSTAGEENV_COAHEGEAMHN_OFFSET UNITYSDK_OFFSET(0x14807B40)
+#define MOLEMOLE_MONOSTAGEENV_CREATEDYNAMICSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x1480CCF0)
+#define MOLEMOLE_MONOSTAGEENV_CREATESPAWNPOINTMASKREGION_OFFSET UNITYSDK_OFFSET(0x1480D750)
+#define MOLEMOLE_MONOSTAGEENV_DHCGEEIJFNG_OFFSET UNITYSDK_OFFSET(0x1480BEA0)
+#define MOLEMOLE_MONOSTAGEENV_EONAGLMIAAC_OFFSET UNITYSDK_OFFSET(0x148097B0)
+#define MOLEMOLE_MONOSTAGEENV_FCNEBBCNJDE_OFFSET UNITYSDK_OFFSET(0x1480E2E0)
+#define MOLEMOLE_MONOSTAGEENV_FINDMARKNODEBYSHORTNAME_OFFSET UNITYSDK_OFFSET(0x1480B3D0)
+#define MOLEMOLE_MONOSTAGEENV_GETALLCURVEMOVEOBJECTS_OFFSET UNITYSDK_OFFSET(0x14806A40)
+#define MOLEMOLE_MONOSTAGEENV_GETALLCURVYSPLINE_OFFSET UNITYSDK_OFFSET(0x1480B270)
+#define MOLEMOLE_MONOSTAGEENV_GETALLDESTRUCTIONOBJECTS_OFFSET UNITYSDK_OFFSET(0x14806A00)
+#define MOLEMOLE_MONOSTAGEENV_GETALLINTERESTPOINTS_OFFSET UNITYSDK_OFFSET(0x148067E0)
+#define MOLEMOLE_MONOSTAGEENV_GETALLMAINCITYSCENEOBJECTS_OFFSET UNITYSDK_OFFSET(0x148069C0)
+#define MOLEMOLE_MONOSTAGEENV_GETALLPARTYSCENEOBJECTS_OFFSET UNITYSDK_OFFSET(0x14806B10)
+#define MOLEMOLE_MONOSTAGEENV_GETALLSCENEFINDWAYOBJECTS_OFFSET UNITYSDK_OFFSET(0x14806AC0)
+#define MOLEMOLE_MONOSTAGEENV_GETALLSCENEMOVEOBJECTS_OFFSET UNITYSDK_OFFSET(0x14806940)
+#define MOLEMOLE_MONOSTAGEENV_GETALLSCENEOBJECTS_OFFSET UNITYSDK_OFFSET(0x14806900)
+#define MOLEMOLE_MONOSTAGEENV_GETALLSIMPLERIGIDBODYOBJECTS_OFFSET UNITYSDK_OFFSET(0x14806A80)
+#define MOLEMOLE_MONOSTAGEENV_GETALLSTAGEDOORS_OFFSET UNITYSDK_OFFSET(0x1480B380)
+#define MOLEMOLE_MONOSTAGEENV_GETALLVEHICLEOBJECTS_OFFSET UNITYSDK_OFFSET(0x14806980)
+#define MOLEMOLE_MONOSTAGEENV_GETALLWAYPATHSNOALLOC_OFFSET UNITYSDK_OFFSET(0x1480AE90)
+#define MOLEMOLE_MONOSTAGEENV_GETCOLLIDEREVENTDISPATCHER_OFFSET UNITYSDK_OFFSET(0x1480A7C0)
+#define MOLEMOLE_MONOSTAGEENV_GETCURVYSPLINE_OFFSET UNITYSDK_OFFSET(0x1480B190)
+#define MOLEMOLE_MONOSTAGEENV_GETDOOR_OFFSET UNITYSDK_OFFSET(0x1480B2C0)
+#define MOLEMOLE_MONOSTAGEENV_GETDYNAMICOBJECT_OFFSET UNITYSDK_OFFSET(0x1480B000)
+#define MOLEMOLE_MONOSTAGEENV_GETENTITYMODELMODIFIERBYSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x1480C5E0)
+#define MOLEMOLE_MONOSTAGEENV_GETRANDOMSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x1480A9B0)
+#define MOLEMOLE_MONOSTAGEENV_GETSPAWNMONSTERCONFIGBYSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x1480C070)
+#define MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINTGROUPLIST_OFFSET UNITYSDK_OFFSET(0x1480B760)
+#define MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINTMASKREGION_OFFSET UNITYSDK_OFFSET(0x1480DD90)
+#define MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINT_OFFSET UNITYSDK_OFFSET(0x1480C6B0)
+#define MOLEMOLE_MONOSTAGEENV_GETVIRTUALCAMERA_OFFSET UNITYSDK_OFFSET(0x14806820)
+#define MOLEMOLE_MONOSTAGEENV_GETWAYENTITYLIST_OFFSET UNITYSDK_OFFSET(0x1480D660)
+#define MOLEMOLE_MONOSTAGEENV_GETWAYPATH_OFFSET UNITYSDK_OFFSET(0x1480ADA0)
+#define MOLEMOLE_MONOSTAGEENV_GET_DYNAMICOBJECTMANAGER_OFFSET UNITYSDK_OFFSET(0x148067B0)
+#define MOLEMOLE_MONOSTAGEENV_GET_EVNDESIGNGO_OFFSET UNITYSDK_OFFSET(0x148067A0)
+#define MOLEMOLE_MONOSTAGEENV_GET_MONOSTAGECAMERACONFIG_OFFSET UNITYSDK_OFFSET(0x148067D0)
+#define MOLEMOLE_MONOSTAGEENV_GET_SPAWNPOINTMASKREGIONS_OFFSET UNITYSDK_OFFSET(0x1480D740)
+#define MOLEMOLE_MONOSTAGEENV_GET_SPAWNPOINTS_OFFSET UNITYSDK_OFFSET(0x1480C6A0)
+#define MOLEMOLE_MONOSTAGEENV_GET_STAGEPREHITBOUNDS_OFFSET UNITYSDK_OFFSET(0x148067C0)
+#define MOLEMOLE_MONOSTAGEENV_GET_TERRAINVOXEL_OFFSET UNITYSDK_OFFSET(0x14806CF0)
+#define MOLEMOLE_MONOSTAGEENV_GET_TERRAINZONE_OFFSET UNITYSDK_OFFSET(0x14806B60)
+#define MOLEMOLE_MONOSTAGEENV_GIEMJGLAHOH_OFFSET UNITYSDK_OFFSET(0x148092D0)
+#define MOLEMOLE_MONOSTAGEENV_IJPCGFNIEOE_OFFSET UNITYSDK_OFFSET(0x14809930)
+#define MOLEMOLE_MONOSTAGEENV_INITSPAWNPOINTMASKREGIONS_OFFSET UNITYSDK_OFFSET(0x14809EE0)
+#define MOLEMOLE_MONOSTAGEENV_JEIIHEFFOHI_OFFSET UNITYSDK_OFFSET(0x1480A390)
+#define MOLEMOLE_MONOSTAGEENV_JEJCACLBEEE_OFFSET UNITYSDK_OFFSET(0x1480C0D0)
+#define MOLEMOLE_MONOSTAGEENV_JLCDEOLIFPA_OFFSET UNITYSDK_OFFSET(0x14807E30)
+#define MOLEMOLE_MONOSTAGEENV_MGMMGBJJMAC_OFFSET UNITYSDK_OFFSET(0x1480C810)
+#define MOLEMOLE_MONOSTAGEENV_MPNIDMMMLKF_OFFSET UNITYSDK_OFFSET(0x14808D80)
+#define MOLEMOLE_MONOSTAGEENV_OFPMCAMMDDI_OFFSET UNITYSDK_OFFSET(0x14809D30)
+#define MOLEMOLE_MONOSTAGEENV_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1480B510)
+#define MOLEMOLE_MONOSTAGEENV_ONENABLE_OFFSET UNITYSDK_OFFSET(0x148073B0)
+#define MOLEMOLE_MONOSTAGEENV_PICFHBDHDPA_OFFSET UNITYSDK_OFFSET(0x1480E640)
+#define MOLEMOLE_MONOSTAGEENV_PMNDJJDOLAO_OFFSET UNITYSDK_OFFSET(0x14808080)
+#define MOLEMOLE_MONOSTAGEENV_QUERYALLSPAWNPOINTBYPREFIX_OFFSET UNITYSDK_OFFSET(0x1480C920)
+#define MOLEMOLE_MONOSTAGEENV_REBUILDSPAWNPOINTS_OFFSET UNITYSDK_OFFSET(0x1480A6B0)
+#define MOLEMOLE_MONOSTAGEENV_REGISTERSPAWNPOINTENTITY_OFFSET UNITYSDK_OFFSET(0x1480D330)
+#define MOLEMOLE_MONOSTAGEENV_REGISTERTERRAINVOXEL_OFFSET UNITYSDK_OFFSET(0x14807030)
+#define MOLEMOLE_MONOSTAGEENV_RESETDYNAMICOBJECTLAYER_OFFSET UNITYSDK_OFFSET(0x1480B120)
+#define MOLEMOLE_MONOSTAGEENV_SETDYNAMICOBJECTLAYERACTIVE_OFFSET UNITYSDK_OFFSET(0x1480B0B0)
+#define MOLEMOLE_MONOSTAGEENV_UNREGISTERTERRAINVOXEL_OFFSET UNITYSDK_OFFSET(0x148071E0)
+#define MOLEMOLE_MONOSTAGEENV_UPDATE_OFFSET UNITYSDK_OFFSET(0x1480B430)
+#define MOLEMOLE_MONOSTAGEENV__CCTOR_OFFSET UNITYSDK_OFFSET(0x1480E220)
+#define MOLEMOLE_MONOSTAGEENV__CTOR_OFFSET UNITYSDK_OFFSET(0x1480DE70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoStageEnv_TypeDefinitionIndex = 55643;
+	inline static constexpr unsigned int MonoStageEnv_TypeDefinitionIndex = 45950;
 
 	class MonoStageEnv : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::Il2CppArray<::UnityEngine::Collider*>** StaticGet_GCNFCBIIMKD()
+		static ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPoint*>** StaticGet_NAECAHIJOCJ()
 		{
-			return (::Il2CppArray<::UnityEngine::Collider*>**)Il2CppClass::FromTypeDefinitionIndex(MonoStageEnv_TypeDefinitionIndex)->GetStaticField(0x3D3E0);
-		}
-		static ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPoint*>** StaticGet_CEBDHCJFMML()
-		{
-			return (::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPoint*>**)Il2CppClass::FromTypeDefinitionIndex(MonoStageEnv_TypeDefinitionIndex)->GetStaticField(0x3D3E8);
+			return (::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPoint*>**)Il2CppClass::FromTypeDefinitionIndex(MonoStageEnv_TypeDefinitionIndex)->GetStaticField(0x48F80);
 		}
 		static ::MoleMole::MonoStageEnv** StaticGet_S_AdditiveStageEnv()
 		{
-			return (::MoleMole::MonoStageEnv**)Il2CppClass::FromTypeDefinitionIndex(MonoStageEnv_TypeDefinitionIndex)->GetStaticField(0x3D3F0);
+			return (::MoleMole::MonoStageEnv**)Il2CppClass::FromTypeDefinitionIndex(MonoStageEnv_TypeDefinitionIndex)->GetStaticField(0x48F88);
+		}
+		static ::Il2CppArray<::UnityEngine::Collider*>** StaticGet_IMGPHLOEODP()
+		{
+			return (::Il2CppArray<::UnityEngine::Collider*>**)Il2CppClass::FromTypeDefinitionIndex(MonoStageEnv_TypeDefinitionIndex)->GetStaticField(0x48F90);
 		}
 		::System::Boolean IsAdditiveEnv; // 0x18
 		::System::Byte _padding0[0x7];
-		::MoleMole::SceneMark::MonoSceneMarkRoot* MBNJEGBGHIE; // 0x20
-		::Il2CppArray<::System::String*>* PILMJMBDFJL; // 0x28
-		::Il2CppArray<::MoleMole::MonoSpawnPoint*>* BFNFAODMPIM; // 0x30
-		::Il2CppArray<::MoleMole::Battle::ColliderEventDispatcher*>* KMIPOJHEJAE; // 0x38
-		::Il2CppArray<::MoleMole::MonoInterestPoint*>* LGBJKNIKADN; // 0x40
-		::Il2CppArray<::MoleMole::MonoEntity*>* DBEOKLENAJH; // 0x48
-		::Il2CppArray<::MoleMole::MonoMainCityObject*>* INAFELPBFNI; // 0x50
-		::Il2CppArray<::MoleMole::MonoDestructionObject*>* GKLCANNFAOO; // 0x58
-		::Il2CppArray<::MoleMole::MonoCurveMoveObject*>* FCNMIEIFJDC; // 0x60
-		::Il2CppArray<::MoleMole::MonoSimpleRigidbodyObject*>* GPANNCACNCB; // 0x68
-		::Il2CppArray<::MoleMole::MonoSceneMoveObject*>* JBCJBEHDKGA; // 0x70
-		::Il2CppArray<::MoleMole::MonoVehicleObject*>* EAEAHAODPMD; // 0x78
-		::Il2CppArray<::MoleMole::MonoSceneFindWayObject*>* MJHBLAKOOFF; // 0x80
-		::Il2CppArray<::MoleMole::MonoPartySceneObject*>* EDMKKAJAIAF; // 0x88
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::Cinemachine::CinemachineVirtualCamera*>* JPKKEMFPCCP; // 0x90
-		::Il2CppArray<::FDLGJMFLCHG*>* GEACEAOILPO; // 0x98
-		::Il2CppArray<::System::String*>* OLGJLBHPCNM; // 0xA0
-		::MoleMole::MonoStageCameraConfig* BPJEPLDJMGO; // 0xA8
-		::UnityEngine::GameObject* LNGHDJFGDDA; // 0xB0
+		::MoleMole::SceneMark::MonoSceneMarkRoot* NMIOLFNIDPF; // 0x20
+		::Il2CppArray<::System::String*>* EBLFHAJPCLG; // 0x28
+		::Il2CppArray<::MoleMole::MonoSpawnPoint*>* KPMHDMFIJAH; // 0x30
+		::Il2CppArray<::MoleMole::Battle::ColliderEventDispatcher*>* CKGMKDFABHJ; // 0x38
+		::Il2CppArray<::MoleMole::MonoInterestPoint*>* IMDBHHFFAGN; // 0x40
+		::Il2CppArray<::MoleMole::MonoEntity*>* EGJEBHHGAFE; // 0x48
+		::Il2CppArray<::MoleMole::MonoMainCityObject*>* DLKLFBEILPI; // 0x50
+		::Il2CppArray<::MoleMole::MonoDestructionObject*>* IAJDNAJPMDO; // 0x58
+		::Il2CppArray<::MoleMole::MonoCurveMoveObject*>* GEHAMDKGKHA; // 0x60
+		::Il2CppArray<::MoleMole::MonoSimpleRigidbodyObject*>* OEPBEIJHOEM; // 0x68
+		::Il2CppArray<::MoleMole::MonoSceneMoveObject*>* MBEINGMPAIL; // 0x70
+		::Il2CppArray<::MoleMole::MonoVehicleObject*>* HJCJBACKOMF; // 0x78
+		::Il2CppArray<::MoleMole::MonoSceneFindWayObject*>* OJFPIKOIGHE; // 0x80
+		::Il2CppArray<::MoleMole::MonoPartySceneObject*>* OJHMIMMNAPM; // 0x88
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::Cinemachine::CinemachineVirtualCamera*>* MNDKCMLPPDA; // 0x90
+		::Il2CppArray<::BMLGEKBKEIG*>* BEKNPNCMMDJ; // 0x98
+		::Il2CppArray<::System::String*>* NOAKOBEBPJN; // 0xA0
+		::MoleMole::MonoStageCameraConfig* BLFJFCCFFNJ; // 0xA8
+		::UnityEngine::GameObject* GBMIIHOHCAC; // 0xB0
 		::UnityEngine::GameObject* SpecialEnvInst; // 0xB8
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::MonoWayPath*>* IEOLOHPLLBK; // 0xC0
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPoint*>*>* EEFNKDHBHNP; // 0xC8
-		::EOAHFDPLGGJ* _COCIOEEOMIL_k__BackingField; // 0xD0
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::FluffyUnderware::Curvy::CurvySpline*>* ELMKKMAOOCD; // 0xD8
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* KHEJEIOMBKD; // 0xE0
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::System::String*>*>* DIILJKDAHLA; // 0xE8
-		::System::Collections::Generic::List_1<::UnityEngine::Bounds>* OFILGKAKOIK; // 0xF0
-		::System::Boolean OPBKOMFFJJJ; // 0xF8
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::MonoWayPath*>* AAMDJECKCBG; // 0xC0
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPoint*>*>* KMKBCLFLKGJ; // 0xC8
+		::OGDLBCAIJGP* _GOHLKMOMABO_k__BackingField; // 0xD0
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::FluffyUnderware::Curvy::CurvySpline*>* EGIBCGBALGN; // 0xD8
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* IFMPLGGBFGH; // 0xE0
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::System::String*>*>* MDAPEGLLDMA; // 0xE8
+		::System::Collections::Generic::List_1<::UnityEngine::Bounds>* CMDJAKGEGMK; // 0xF0
+		::System::Boolean NJAGFECPJIA; // 0xF8
 		::System::Byte _padding1[0x7];
-		::MoleMole::MonoTerrainZone3D* IAFFHOIPKBM; // 0x100
-		::System::Int32 EENJLCNKPME; // 0x108
+		::MoleMole::MonoTerrainZone3D* HAKDNKCKJHF; // 0x100
+		::System::Int32 DLCKCJCCNJG; // 0x108
 		::System::Byte _padding2[0x4];
-		::System::Collections::Generic::List_1<::MoleMole::MonoTerrainZoneVoxel*>* AJLDLKEJCAH; // 0x110
-		::MoleMole::MonoTerrainZoneVoxel* FAFEFKDKJMM; // 0x118
-		::System::Boolean JALHEGEKCNL; // 0x120
+		::System::Collections::Generic::List_1<::MoleMole::MonoTerrainZoneVoxel*>* CPJNKHPIJGJ; // 0x110
+		::MoleMole::MonoTerrainZoneVoxel* BBCDOFMJGKM; // 0x118
+		::System::Boolean CGHDFEGLJGC; // 0x120
 		::System::Byte _padding3[0x7];
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::MonoSpawnPoint*>* OKDIHBCGDKM; // 0x128
-		::UnityEngine::GameObject* IPDHGJCOJEF; // 0x130
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::EntityHandle>*>* JOFNOFJOKKL; // 0x138
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::MonoSpawnPoint*>* CMNAOICFOGP; // 0x128
+		::UnityEngine::GameObject* OPPCDOFNKLF; // 0x130
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::EntityHandle>*>* AKNKAHKHNKB; // 0x138
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::MonoSceneToFindObject*>*>* sceneToFindObjectMap; // 0x140
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>*>* _GBENGJGKEGL_k__BackingField; // 0x148
-		::UnityEngine::Transform* HCKOGCMIDHJ; // 0x150
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>*>* _CGPEKGPAPLG_k__BackingField; // 0x148
+		::UnityEngine::Transform* BKNOFCPPENB; // 0x150
 
 		::System::Void _ctor()
 		{
@@ -195,9 +195,9 @@ namespace MoleMole
 			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GET_EVNDESIGNGO_OFFSET))(this);
 		}
 
-		::EOAHFDPLGGJ* get_dynamicObjectManager()
+		::OGDLBCAIJGP* get_dynamicObjectManager()
 		{
-			return ((::EOAHFDPLGGJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GET_DYNAMICOBJECTMANAGER_OFFSET))(this);
+			return ((::OGDLBCAIJGP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GET_DYNAMICOBJECTMANAGER_OFFSET))(this);
 		}
 
 		::System::Collections::Generic::List_1<::UnityEngine::Bounds>* get_StagePreHitBounds()
@@ -215,9 +215,9 @@ namespace MoleMole
 			return ((::Il2CppArray<::MoleMole::MonoInterestPoint*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETALLINTERESTPOINTS_OFFSET))(this);
 		}
 
-		::Cinemachine::CinemachineVirtualCamera* GetVirtualCamera(::System::String* KONLMDBCDCK)
+		::Cinemachine::CinemachineVirtualCamera* GetVirtualCamera(::System::String* LPCGOFLANME)
 		{
-			return ((::Cinemachine::CinemachineVirtualCamera*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETVIRTUALCAMERA_OFFSET))(this, KONLMDBCDCK);
+			return ((::Cinemachine::CinemachineVirtualCamera*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETVIRTUALCAMERA_OFFSET))(this, LPCGOFLANME);
 		}
 
 		::Il2CppArray<::MoleMole::MonoEntity*>* GetAllSceneObjects()
@@ -275,14 +275,14 @@ namespace MoleMole
 			return ((::MoleMole::MonoTerrainZoneVoxel*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GET_TERRAINVOXEL_OFFSET))(this);
 		}
 
-		::System::Void RegisterTerrainVoxel(::MoleMole::MonoTerrainZoneVoxel* JEFOHGLJGMI)
+		::System::Void RegisterTerrainVoxel(::MoleMole::MonoTerrainZoneVoxel* OGLPOGNHINB)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoTerrainZoneVoxel*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_REGISTERTERRAINVOXEL_OFFSET))(this, JEFOHGLJGMI);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoTerrainZoneVoxel*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_REGISTERTERRAINVOXEL_OFFSET))(this, OGLPOGNHINB);
 		}
 
-		::System::Void UnregisterTerrainVoxel(::MoleMole::MonoTerrainZoneVoxel* JEFOHGLJGMI)
+		::System::Void UnregisterTerrainVoxel(::MoleMole::MonoTerrainZoneVoxel* OGLPOGNHINB)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoTerrainZoneVoxel*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_UNREGISTERTERRAINVOXEL_OFFSET))(this, JEFOHGLJGMI);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoTerrainZoneVoxel*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_UNREGISTERTERRAINVOXEL_OFFSET))(this, OGLPOGNHINB);
 		}
 
 		::System::Void Awake()
@@ -295,9 +295,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_ONENABLE_OFFSET))(this);
 		}
 
-		::System::Void BuildStageEnv(::UnityEngine::GameObject* DNLLMAEIIFM, ::System::Boolean IHFBPFEKFAG)
+		::System::Void BuildStageEnv(::UnityEngine::GameObject* BEDOJCNLMAD, ::System::Boolean KHACMMEGJGI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_BUILDSTAGEENV_OFFSET))(this, DNLLMAEIIFM, IHFBPFEKFAG);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_BUILDSTAGEENV_OFFSET))(this, BEDOJCNLMAD, KHACMMEGJGI);
 		}
 
 		::System::Void RebuildSpawnPoints()
@@ -305,34 +305,34 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_REBUILDSPAWNPOINTS_OFFSET))(this);
 		}
 
-		::MoleMole::Battle::ColliderEventDispatcher* GetColliderEventDispatcher(::System::String* HIAIKHDFCLN)
+		::MoleMole::Battle::ColliderEventDispatcher* GetColliderEventDispatcher(::System::String* NEMKIJAJPDC)
 		{
-			return ((::MoleMole::Battle::ColliderEventDispatcher*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETCOLLIDEREVENTDISPATCHER_OFFSET))(this, HIAIKHDFCLN);
+			return ((::MoleMole::Battle::ColliderEventDispatcher*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETCOLLIDEREVENTDISPATCHER_OFFSET))(this, NEMKIJAJPDC);
 		}
 
-		::MoleMole::MonoSpawnPoint* GetRandomSpawnPoint(::System::String* GLBEOLEENIJ)
+		::MoleMole::MonoSpawnPoint* GetRandomSpawnPoint(::System::String* AHACOFHLAOL)
 		{
-			return ((::MoleMole::MonoSpawnPoint*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETRANDOMSPAWNPOINT_OFFSET))(this, GLBEOLEENIJ);
+			return ((::MoleMole::MonoSpawnPoint*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETRANDOMSPAWNPOINT_OFFSET))(this, AHACOFHLAOL);
 		}
 
-		::MoleMole::MonoWayPath* GetWayPath(::System::String* JODGPNNHBHK)
+		::MoleMole::MonoWayPath* GetWayPath(::System::String* HCNPNGCBLJB)
 		{
-			return ((::MoleMole::MonoWayPath*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETWAYPATH_OFFSET))(this, JODGPNNHBHK);
+			return ((::MoleMole::MonoWayPath*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETWAYPATH_OFFSET))(this, HCNPNGCBLJB);
 		}
 
-		::System::Void GetAllWayPathsNoAlloc(::System::Collections::Generic::List_1<::MoleMole::MonoWayPath*>*& DJOMKJPCGDA)
+		::System::Void GetAllWayPathsNoAlloc(::System::Collections::Generic::List_1<::MoleMole::MonoWayPath*>*& HPBLKHEDAMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::MoleMole::MonoWayPath*>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETALLWAYPATHSNOALLOC_OFFSET))(this, DJOMKJPCGDA);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::MoleMole::MonoWayPath*>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETALLWAYPATHSNOALLOC_OFFSET))(this, HPBLKHEDAMN);
 		}
 
-		::FHNLCIIHLIH* GetDynamicObject(::System::String* MCOHLHMKLIP)
+		::BHNGOIEBJKK* GetDynamicObject(::System::String* GJAIDBBKNBF)
 		{
-			return ((::FHNLCIIHLIH*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETDYNAMICOBJECT_OFFSET))(this, MCOHLHMKLIP);
+			return ((::BHNGOIEBJKK*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETDYNAMICOBJECT_OFFSET))(this, GJAIDBBKNBF);
 		}
 
-		::System::Void SetDynamicObjectLayerActive(::System::Boolean EGEGIMGMJHN)
+		::System::Void SetDynamicObjectLayerActive(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_SETDYNAMICOBJECTLAYERACTIVE_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_SETDYNAMICOBJECTLAYERACTIVE_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Void ResetDynamicObjectLayer()
@@ -340,9 +340,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_RESETDYNAMICOBJECTLAYER_OFFSET))(this);
 		}
 
-		::FluffyUnderware::Curvy::CurvySpline* GetCurvySpline(::System::String* MCOHLHMKLIP)
+		::FluffyUnderware::Curvy::CurvySpline* GetCurvySpline(::System::String* GJAIDBBKNBF)
 		{
-			return ((::FluffyUnderware::Curvy::CurvySpline*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETCURVYSPLINE_OFFSET))(this, MCOHLHMKLIP);
+			return ((::FluffyUnderware::Curvy::CurvySpline*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETCURVYSPLINE_OFFSET))(this, GJAIDBBKNBF);
 		}
 
 		::System::Collections::Generic::IReadOnlyDictionary_2<::System::String*, ::FluffyUnderware::Curvy::CurvySpline*>* GetAllCurvySpline()
@@ -350,19 +350,19 @@ namespace MoleMole
 			return ((::System::Collections::Generic::IReadOnlyDictionary_2<::System::String*, ::FluffyUnderware::Curvy::CurvySpline*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETALLCURVYSPLINE_OFFSET))(this);
 		}
 
-		::FDLGJMFLCHG* GetDoor(::System::String* HIAIKHDFCLN)
+		::BMLGEKBKEIG* GetDoor(::System::String* NEMKIJAJPDC)
 		{
-			return ((::FDLGJMFLCHG*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETDOOR_OFFSET))(this, HIAIKHDFCLN);
+			return ((::BMLGEKBKEIG*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETDOOR_OFFSET))(this, NEMKIJAJPDC);
 		}
 
-		::Il2CppArray<::FDLGJMFLCHG*>* GetAllStageDoors()
+		::Il2CppArray<::BMLGEKBKEIG*>* GetAllStageDoors()
 		{
-			return ((::Il2CppArray<::FDLGJMFLCHG*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETALLSTAGEDOORS_OFFSET))(this);
+			return ((::Il2CppArray<::BMLGEKBKEIG*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETALLSTAGEDOORS_OFFSET))(this);
 		}
 
-		::MoleMole::SceneMark::SceneMarkNode* FindMarkNodeByShortName(::System::String* HIAIKHDFCLN)
+		::MoleMole::SceneMark::SceneMarkNode* FindMarkNodeByShortName(::System::String* NEMKIJAJPDC)
 		{
-			return ((::MoleMole::SceneMark::SceneMarkNode*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_FINDMARKNODEBYSHORTNAME_OFFSET))(this, HIAIKHDFCLN);
+			return ((::MoleMole::SceneMark::SceneMarkNode*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_FINDMARKNODEBYSHORTNAME_OFFSET))(this, NEMKIJAJPDC);
 		}
 
 		::System::Void Update()
@@ -375,24 +375,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::System::String*>* GetSpawnPointGroupList(::System::String* DFCJFPNCLEO, ::System::Boolean BNNPIAANGHM)
+		::System::Collections::Generic::List_1<::System::String*>* GetSpawnPointGroupList(::System::String* GEAGGDGINLP, ::System::Boolean MLABGAMMKFF)
 		{
-			return ((::System::Collections::Generic::List_1<::System::String*>*(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINTGROUPLIST_OFFSET))(this, DFCJFPNCLEO, BNNPIAANGHM);
+			return ((::System::Collections::Generic::List_1<::System::String*>*(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINTGROUPLIST_OFFSET))(this, GEAGGDGINLP, MLABGAMMKFF);
 		}
 
-		::MoleMole::MonoSpawnMonsterConfig* GetSpawnMonsterConfigBySpawnPoint(::System::String* DFCJFPNCLEO)
+		::MoleMole::MonoSpawnMonsterConfig* GetSpawnMonsterConfigBySpawnPoint(::System::String* GEAGGDGINLP)
 		{
-			return ((::MoleMole::MonoSpawnMonsterConfig*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETSPAWNMONSTERCONFIGBYSPAWNPOINT_OFFSET))(this, DFCJFPNCLEO);
+			return ((::MoleMole::MonoSpawnMonsterConfig*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETSPAWNMONSTERCONFIGBYSPAWNPOINT_OFFSET))(this, GEAGGDGINLP);
 		}
 
-		::MoleMole::MonoEntityModelModifier* GetEntityModelModifierBySpawnPoint(::System::String* DFCJFPNCLEO)
+		::MoleMole::MonoEntityModelModifier* GetEntityModelModifierBySpawnPoint(::System::String* GEAGGDGINLP)
 		{
-			return ((::MoleMole::MonoEntityModelModifier*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETENTITYMODELMODIFIERBYSPAWNPOINT_OFFSET))(this, DFCJFPNCLEO);
+			return ((::MoleMole::MonoEntityModelModifier*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETENTITYMODELMODIFIERBYSPAWNPOINT_OFFSET))(this, GEAGGDGINLP);
 		}
 
-		::System::Void Clear(::System::Boolean KENKJGPIIHK)
+		::System::Void Clear(::System::Boolean FDPLHEJHMCJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_CLEAR_OFFSET))(this, KENKJGPIIHK);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_CLEAR_OFFSET))(this, FDPLHEJHMCJ);
 		}
 
 		::Il2CppArray<::MoleMole::MonoSpawnPoint*>* get_spawnPoints()
@@ -400,29 +400,29 @@ namespace MoleMole
 			return ((::Il2CppArray<::MoleMole::MonoSpawnPoint*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GET_SPAWNPOINTS_OFFSET))(this);
 		}
 
-		::MoleMole::MonoSpawnPoint* GetSpawnPoint(::System::String* DFCJFPNCLEO, ::System::Boolean PKCCMCNOCNH)
+		::MoleMole::MonoSpawnPoint* GetSpawnPoint(::System::String* GEAGGDGINLP, ::System::Boolean MNLPJGIHDKK)
 		{
-			return ((::MoleMole::MonoSpawnPoint*(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINT_OFFSET))(this, DFCJFPNCLEO, PKCCMCNOCNH);
+			return ((::MoleMole::MonoSpawnPoint*(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINT_OFFSET))(this, GEAGGDGINLP, MNLPJGIHDKK);
 		}
 
-		::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPoint*>* QueryAllSpawnPointByPrefix(::System::String* GLBEOLEENIJ)
+		::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPoint*>* QueryAllSpawnPointByPrefix(::System::String* AHACOFHLAOL)
 		{
-			return ((::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPoint*>*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_QUERYALLSPAWNPOINTBYPREFIX_OFFSET))(this, GLBEOLEENIJ);
+			return ((::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPoint*>*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_QUERYALLSPAWNPOINTBYPREFIX_OFFSET))(this, AHACOFHLAOL);
 		}
 
-		::System::Boolean CreateDynamicSpawnPoint(::System::String* IHNFCAALLEH, ::UnityEngine::Vector3 OHOGDOMNHNK, ::UnityEngine::Vector3 ELHMOANKHFM)
+		::System::Boolean CreateDynamicSpawnPoint(::System::String* ONCFKPNKLDB, ::UnityEngine::Vector3 FAMHCMKDHNF, ::UnityEngine::Vector3 IIJILLBLPPG)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_CREATEDYNAMICSPAWNPOINT_OFFSET))(this, IHNFCAALLEH, OHOGDOMNHNK, ELHMOANKHFM);
+			return ((::System::Boolean(*)(::PVOID, ::System::String*, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_CREATEDYNAMICSPAWNPOINT_OFFSET))(this, ONCFKPNKLDB, FAMHCMKDHNF, IIJILLBLPPG);
 		}
 
-		::System::Void RegisterSpawnPointEntity(::System::Int32 NLLPOBJLMBK, ::MoleMole::EntityHandle HPADNAEINPK, ::MoleMole::MonoSceneToFindObject* DIIBJOPCANO)
+		::System::Void RegisterSpawnPointEntity(::System::Int32 ICKILBJBMBI, ::MoleMole::EntityHandle BKPCDAMPGJF, ::MoleMole::MonoSceneToFindObject* GFFKIHIBLBE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::MoleMole::EntityHandle, ::MoleMole::MonoSceneToFindObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_REGISTERSPAWNPOINTENTITY_OFFSET))(this, NLLPOBJLMBK, HPADNAEINPK, DIIBJOPCANO);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::MoleMole::EntityHandle, ::MoleMole::MonoSceneToFindObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_REGISTERSPAWNPOINTENTITY_OFFSET))(this, ICKILBJBMBI, BKPCDAMPGJF, GFFKIHIBLBE);
 		}
 
-		::System::Collections::Generic::List_1<::MoleMole::EntityHandle>* GetWayEntityList(::System::Int32 NLLPOBJLMBK)
+		::System::Collections::Generic::List_1<::MoleMole::EntityHandle>* GetWayEntityList(::System::Int32 ICKILBJBMBI)
 		{
-			return ((::System::Collections::Generic::List_1<::MoleMole::EntityHandle>*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETWAYENTITYLIST_OFFSET))(this, NLLPOBJLMBK);
+			return ((::System::Collections::Generic::List_1<::MoleMole::EntityHandle>*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETWAYENTITYLIST_OFFSET))(this, ICKILBJBMBI);
 		}
 
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>*>* get_SpawnPointMaskRegions()
@@ -435,99 +435,99 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_INITSPAWNPOINTMASKREGIONS_OFFSET))(this);
 		}
 
-		::System::Void CreateSpawnPointMaskRegion(::System::String* IFIKDGDNHFO, ::UnityEngine::Vector3 OHOGDOMNHNK, ::UnityEngine::Quaternion BFBELMDIAHI, ::MoleMole::SpawnPointMaskRegion LDNFBDLIJAH)
+		::System::Void CreateSpawnPointMaskRegion(::System::String* LOFDDLEGHFI, ::UnityEngine::Vector3 FAMHCMKDHNF, ::UnityEngine::Quaternion GPFCLIJHAMB, ::MoleMole::SpawnPointMaskRegion GHIEMMEOEMG)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::MoleMole::SpawnPointMaskRegion))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_CREATESPAWNPOINTMASKREGION_OFFSET))(this, IFIKDGDNHFO, OHOGDOMNHNK, BFBELMDIAHI, LDNFBDLIJAH);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::MoleMole::SpawnPointMaskRegion))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_CREATESPAWNPOINTMASKREGION_OFFSET))(this, LOFDDLEGHFI, FAMHCMKDHNF, GPFCLIJHAMB, GHIEMMEOEMG);
 		}
 
-		::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>* GetSpawnPointMaskRegion(::System::String* IFIKDGDNHFO)
+		::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>* GetSpawnPointMaskRegion(::System::String* LOFDDLEGHFI)
 		{
-			return ((::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINTMASKREGION_OFFSET))(this, IFIKDGDNHFO);
+			return ((::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GETSPAWNPOINTMASKREGION_OFFSET))(this, LOFDDLEGHFI);
 		}
 
-		::System::Void HHDIKLGBDIH(::UnityEngine::GameObject* IAPKABMDJNF)
+		::System::Void AHCAKGNFFHG(::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>*>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_HHDIKLGBDIH_OFFSET))(this, IAPKABMDJNF);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_AHCAKGNFFHG_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void KCLLGJJAIDL(::Il2CppArray<::MoleMole::MonoSpawnPoint*>* EGEGIMGMJHN)
+		::System::Void ABHNFEPDOME(::OGDLBCAIJGP* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::MoleMole::MonoSpawnPoint*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_KCLLGJJAIDL_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::OGDLBCAIJGP*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_ABHNFEPDOME_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void PCGAJHNPBAL()
+		::System::Void MPNIDMMMLKF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_PCGAJHNPBAL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_MPNIDMMMLKF_OFFSET))(this);
 		}
 
-		::System::Void IGAOOHKKDMF()
+		::System::Void BJLOBNPOCFE(::Il2CppArray<::MoleMole::MonoSpawnPoint*>* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_IGAOOHKKDMF_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::MoleMole::MonoSpawnPoint*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_BJLOBNPOCFE_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void FICPEMCHFCH()
+		::System::Void COAHEGEAMHN(::UnityEngine::GameObject* FLMBHOFPEPN)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_FICPEMCHFCH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_COAHEGEAMHN_OFFSET))(this, FLMBHOFPEPN);
 		}
 
-		::UnityEngine::Transform* AKDNBKBFHLI(::System::String* DIOLEKLFLBK)
+		::UnityEngine::Transform* DHCGEEIJFNG(::System::String* NNLNHGOGFLA)
 		{
-			return ((::UnityEngine::Transform*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_AKDNBKBFHLI_OFFSET))(this, DIOLEKLFLBK);
+			return ((::UnityEngine::Transform*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_DHCGEEIJFNG_OFFSET))(this, NNLNHGOGFLA);
 		}
 
-		::System::Void EKCNOLNICPH()
+		::System::Void EONAGLMIAAC(::UnityEngine::GameObject* ONLMKMGJNNL)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_EKCNOLNICPH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_EONAGLMIAAC_OFFSET))(this, ONLMKMGJNNL);
 		}
 
-		::System::Void NECKEAIOLIK(::FDLGJMFLCHG* PFEGDFMBFLC, ::MoleMole::SceneMark::DoorMark* BBBLJHAMKEF)
+		::System::Void PICFHBDHDPA(::BMLGEKBKEIG* GPOKDNAIHNO, ::MoleMole::SceneMark::DoorMark* OIJPMKKBKBB)
 		{
-			return ((::System::Void(*)(::PVOID, ::FDLGJMFLCHG*, ::MoleMole::SceneMark::DoorMark*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_NECKEAIOLIK_OFFSET))(this, PFEGDFMBFLC, BBBLJHAMKEF);
+			return ((::System::Void(*)(::PVOID, ::BMLGEKBKEIG*, ::MoleMole::SceneMark::DoorMark*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_PICFHBDHDPA_OFFSET))(this, GPOKDNAIHNO, OIJPMKKBKBB);
 		}
 
-		::MoleMole::MonoStageEnv_FFNOLJEOFJG* HHNLCJFJCMG(::System::String* DFCJFPNCLEO)
+		::System::Void GIEMJGLAHOH()
 		{
-			return ((::MoleMole::MonoStageEnv_FFNOLJEOFJG*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_HHNLCJFJCMG_OFFSET))(this, DFCJFPNCLEO);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GIEMJGLAHOH_OFFSET))(this);
 		}
 
-		::System::Void AJKBMKFBFIK()
+		::System::Void OFPMCAMMDDI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_AJKBMKFBFIK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_OFPMCAMMDDI_OFFSET))(this);
 		}
 
-		::System::Void ANEDJMPBCBI(::EOAHFDPLGGJ* EGEGIMGMJHN)
+		::System::Void JEIIHEFFOHI()
 		{
-			return ((::System::Void(*)(::PVOID, ::EOAHFDPLGGJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_ANEDJMPBCBI_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_JEIIHEFFOHI_OFFSET))(this);
 		}
 
-		::System::Void MLBHOBAGJMK(::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>*>* EGEGIMGMJHN)
+		::System::Void IJPCGFNIEOE()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MoleMole::MonoSpawnPointMaskRegion*>*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_MLBHOBAGJMK_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_IJPCGFNIEOE_OFFSET))(this);
 		}
 
-		::System::Void DOFNLNAGDOC()
+		::System::Void PMNDJJDOLAO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_DOFNLNAGDOC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_PMNDJJDOLAO_OFFSET))(this);
 		}
 
-		::System::Void GKBLIAENBLD()
+		::System::Void JLCDEOLIFPA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_GKBLIAENBLD_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_JLCDEOLIFPA_OFFSET))(this);
 		}
 
-		::System::Void COJDOAGEFBB()
+		::MoleMole::MonoStageEnv_DNEEAOHALID* JEJCACLBEEE(::System::String* GEAGGDGINLP)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_COJDOAGEFBB_OFFSET))(this);
+			return ((::MoleMole::MonoStageEnv_DNEEAOHALID*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_JEJCACLBEEE_OFFSET))(this, GEAGGDGINLP);
 		}
 
-		::System::Int32 NCHCGJHIIPL(::System::String* HHLLGKFNPPD)
+		::System::Void FCNEBBCNJDE()
 		{
-			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_NCHCGJHIIPL_OFFSET))(this, HHLLGKFNPPD);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_FCNEBBCNJDE_OFFSET))(this);
 		}
 
-		::System::Void EIHKBLPPLJJ(::UnityEngine::GameObject* DMNGICOLNNA)
+		::System::Int32 MGMMGBJJMAC(::System::String* HKHNLIMDKJA)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_EIHKBLPPLJJ_OFFSET))(this, DMNGICOLNNA);
+			return ((::System::Int32(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTAGEENV_MGMMGBJJMAC_OFFSET))(this, HKHNLIMDKJA);
 		}
 	};
 }

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/GalGame/GalPlayableNodeBase.h"
 
-#define MOLEMOLE_GALGAME_GALJUMPCHAPTERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1357C0D0)
+#define MOLEMOLE_GALGAME_GALJUMPCHAPTERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x150FD370)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalJumpChapterNode_TypeDefinitionIndex = 43752;
+	inline static constexpr unsigned int GalJumpChapterNode_TypeDefinitionIndex = 96258;
 
 	class GalJumpChapterNode : public ::MoleMole::GalGame::GalPlayableNodeBase
 	{

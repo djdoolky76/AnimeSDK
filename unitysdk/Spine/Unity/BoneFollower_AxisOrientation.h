@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int BoneFollower_AxisOrientation_TypeDefinitionIndex = 38120;
+	inline static constexpr unsigned int BoneFollower_AxisOrientation_TypeDefinitionIndex = 39040;
 
 	enum class BoneFollower_AxisOrientation : ::System::Int32
 	{

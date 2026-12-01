@@ -4,7 +4,7 @@
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int LoadAssetTask_1_TypeDefinitionIndex = 8414;
+	inline static constexpr unsigned int LoadAssetTask_1_TypeDefinitionIndex = 7884;
 
 	template <typename T>
 	class LoadAssetTask_1

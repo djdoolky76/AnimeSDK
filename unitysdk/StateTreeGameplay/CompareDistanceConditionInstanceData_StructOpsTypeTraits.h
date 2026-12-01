@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/StructOpsTraitsBase.h"
 
-#define STATETREEGAMEPLAY_COMPAREDISTANCECONDITIONINSTANCEDATA_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x119ADBC0)
-#define STATETREEGAMEPLAY_COMPAREDISTANCECONDITIONINSTANCEDATA_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x119ADBD0)
+#define STATETREEGAMEPLAY_COMPAREDISTANCECONDITIONINSTANCEDATA_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x1FFA1740)
+#define STATETREEGAMEPLAY_COMPAREDISTANCECONDITIONINSTANCEDATA_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA1750)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int CompareDistanceConditionInstanceData_StructOpsTypeTraits_TypeDefinitionIndex = 75104;
+	inline static constexpr unsigned int CompareDistanceConditionInstanceData_StructOpsTypeTraits_TypeDefinitionIndex = 58454;
 
 	class CompareDistanceConditionInstanceData_StructOpsTypeTraits : public ::UnrealTypes::StructOpsTraitsBase
 	{

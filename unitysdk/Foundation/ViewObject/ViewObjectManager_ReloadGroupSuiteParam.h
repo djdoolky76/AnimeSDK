@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/ViewObject/ViewObjectManager_ReloadParamBase.h"
 
-#define FOUNDATION_VIEWOBJECT_VIEWOBJECTMANAGER_RELOADGROUPSUITEPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x142C2AB0)
+#define FOUNDATION_VIEWOBJECT_VIEWOBJECTMANAGER_RELOADGROUPSUITEPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x13B77E10)
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectManager_ReloadGroupSuiteParam_TypeDefinitionIndex = 66677;
+	inline static constexpr unsigned int ViewObjectManager_ReloadGroupSuiteParam_TypeDefinitionIndex = 55191;
 
 	class ViewObjectManager_ReloadGroupSuiteParam : public ::Foundation::ViewObject::ViewObjectManager_ReloadParamBase
 	{

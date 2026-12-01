@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ColliderErrorState2D_TypeDefinitionIndex = 17937;
+	inline static constexpr unsigned int ColliderErrorState2D_TypeDefinitionIndex = 18374;
 
 	enum class ColliderErrorState2D : ::System::Int32
 	{

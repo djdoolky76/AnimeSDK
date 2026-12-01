@@ -4,34 +4,34 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_VALUEDROPDOWNATTRIBUTE_GET_MEMBERNAME_OFFSET UNITYSDK_OFFSET(0x1FB82F90)
-#define SIRENIX_ODININSPECTOR_VALUEDROPDOWNATTRIBUTE_SET_MEMBERNAME_OFFSET UNITYSDK_OFFSET(0x1FB82FA0)
-#define SIRENIX_ODININSPECTOR_VALUEDROPDOWNATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB82FB0)
+#define SIRENIX_ODININSPECTOR_VALUEDROPDOWNATTRIBUTE_GET_MEMBERNAME_OFFSET UNITYSDK_OFFSET(0x212DC690)
+#define SIRENIX_ODININSPECTOR_VALUEDROPDOWNATTRIBUTE_SET_MEMBERNAME_OFFSET UNITYSDK_OFFSET(0x212DC6A0)
+#define SIRENIX_ODININSPECTOR_VALUEDROPDOWNATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DC6B0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ValueDropdownAttribute_TypeDefinitionIndex = 7390;
+	inline static constexpr unsigned int ValueDropdownAttribute_TypeDefinitionIndex = 7395;
 
 	class ValueDropdownAttribute : public ::System::Attribute
 	{
 	public:
-		::System::String* DropdownTitle; // 0x10
-		::System::String* ValuesGetter; // 0x18
-		::System::Boolean HideChildProperties; // 0x20
-		::System::Boolean ExcludeExistingValuesInList; // 0x21
-		::System::Boolean DisableGUIInAppendedDrawer; // 0x22
+		::System::String* ValuesGetter; // 0x10
+		::System::String* DropdownTitle; // 0x18
+		::System::Int32 NumberOfItemsBeforeEnablingSearch; // 0x20
+		::System::Int32 DropdownWidth; // 0x24
+		::System::Boolean ExcludeExistingValuesInList; // 0x28
+		::System::Boolean HideChildProperties; // 0x29
+		::System::Boolean FlattenTreeView; // 0x2A
+		::System::Boolean IsUniqueList; // 0x2B
+		::System::Boolean ExpandAllMenuItems; // 0x2C
+		::System::Boolean DisableListAddButtonBehaviour; // 0x2D
+		::System::Boolean DisableGUIInAppendedDrawer; // 0x2E
+		::System::Boolean DrawDropdownForListElements; // 0x2F
+		::System::Boolean SortDropdownItems; // 0x30
+		::System::Boolean DoubleClickToConfirm; // 0x31
+		::System::Boolean AppendNextDrawer; // 0x32
 		::System::Byte _padding0[0x1];
-		::System::Int32 NumberOfItemsBeforeEnablingSearch; // 0x24
-		::System::Boolean AppendNextDrawer; // 0x28
-		::System::Boolean FlattenTreeView; // 0x29
-		::System::Boolean IsUniqueList; // 0x2A
-		::System::Boolean SortDropdownItems; // 0x2B
-		::System::Int32 DropdownWidth; // 0x2C
-		::System::Int32 DropdownHeight; // 0x30
-		::System::Boolean ExpandAllMenuItems; // 0x34
-		::System::Boolean DrawDropdownForListElements; // 0x35
-		::System::Boolean DoubleClickToConfirm; // 0x36
-		::System::Boolean DisableListAddButtonBehaviour; // 0x37
+		::System::Int32 DropdownHeight; // 0x34
 
 		::System::Void _ctor(::System::String* valuesGetter)
 		{

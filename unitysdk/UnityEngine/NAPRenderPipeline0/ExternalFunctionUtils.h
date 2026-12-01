@@ -6,11 +6,11 @@
 namespace UnityEngine::NAPRenderPipeline0 { class ExternalFunctionUtils_EditorDrawLightMapScaleCallback; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_EXTERNALFUNCTIONUTILS_DRAWLIGHTMAPSCALECALLBACK_OFFSET UNITYSDK_OFFSET(0x1F024B20)
+#define UNITYENGINE_NAPRENDERPIPELINE0_EXTERNALFUNCTIONUTILS_DRAWLIGHTMAPSCALECALLBACK_OFFSET UNITYSDK_OFFSET(0x206B0390)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ExternalFunctionUtils_TypeDefinitionIndex = 6050;
+	inline static constexpr unsigned int ExternalFunctionUtils_TypeDefinitionIndex = 6053;
 
 	class ExternalFunctionUtils : public ::System::Object
 	{

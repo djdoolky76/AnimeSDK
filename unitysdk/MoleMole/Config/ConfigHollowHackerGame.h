@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWHACKERGAME__CTOR_OFFSET UNITYSDK_OFFSET(0x190A2B00)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWHACKERGAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1D88DFF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowHackerGame_TypeDefinitionIndex = 81281;
+	inline static constexpr unsigned int ConfigHollowHackerGame_TypeDefinitionIndex = 79444;
 
 	class ConfigHollowHackerGame : public ::Foundation::MihoyoSerializedScriptableObject
 	{

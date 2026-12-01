@@ -5,11 +5,11 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class RectTransform; }
 
-#define MOLEMOLE_MONOCINEMADATESELECTITEMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12B55660)
+#define MOLEMOLE_MONOCINEMADATESELECTITEMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14F0B970)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoCinemaDateSelectItemConfig_TypeDefinitionIndex = 75263;
+	inline static constexpr unsigned int MonoCinemaDateSelectItemConfig_TypeDefinitionIndex = 78524;
 
 	class MonoCinemaDateSelectItemConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

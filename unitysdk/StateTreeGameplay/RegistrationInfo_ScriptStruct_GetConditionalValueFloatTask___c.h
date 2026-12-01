@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_GETCONDITIONALVALUEFLOATTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A80B340)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_GETCONDITIONALVALUEFLOATTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A80B380)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_GETCONDITIONALVALUEFLOATTASK___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x1A80B390)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_GETCONDITIONALVALUEFLOATTASK___C___CCTOR_B__4_1_OFFSET UNITYSDK_OFFSET(0x1A80B3F0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_GETCONDITIONALVALUEFLOATTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13140FF0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_GETCONDITIONALVALUEFLOATTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13141030)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_GETCONDITIONALVALUEFLOATTASK___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x13141040)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_GETCONDITIONALVALUEFLOATTASK___C___CCTOR_B__4_1_OFFSET UNITYSDK_OFFSET(0x131410A0)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_GetConditionalValueFloatTask___c_TypeDefinitionIndex = 45992;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_GetConditionalValueFloatTask___c_TypeDefinitionIndex = 67072;
 
 	class RegistrationInfo_ScriptStruct_GetConditionalValueFloatTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_GetConditionalValueFloatTask___c_TypeDefinitionIndex)->GetStaticField(0x3D150);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_GetConditionalValueFloatTask___c_TypeDefinitionIndex)->GetStaticField(0x40260);
 		}
 
 		static ::System::Void _cctor()

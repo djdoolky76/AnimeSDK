@@ -4,12 +4,12 @@
 
 namespace Newtonsoft::Json::Serialization { class IReferenceResolver; }
 
-#define NEWTONSOFT_JSON_JSONSERIALIZERSETTINGS___C__DISPLAYCLASS90_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCB78F0)
-#define NEWTONSOFT_JSON_JSONSERIALIZERSETTINGS___C__DISPLAYCLASS90_0__SET_REFERENCERESOLVER_B__0_OFFSET UNITYSDK_OFFSET(0x1FCB7900)
+#define NEWTONSOFT_JSON_JSONSERIALIZERSETTINGS___C__DISPLAYCLASS90_0__CTOR_OFFSET UNITYSDK_OFFSET(0x213F5CC0)
+#define NEWTONSOFT_JSON_JSONSERIALIZERSETTINGS___C__DISPLAYCLASS90_0__SET_REFERENCERESOLVER_B__0_OFFSET UNITYSDK_OFFSET(0x213F5CD0)
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int JsonSerializerSettings___c__DisplayClass90_0_TypeDefinitionIndex = 7021;
+	inline static constexpr unsigned int JsonSerializerSettings___c__DisplayClass90_0_TypeDefinitionIndex = 7026;
 
 	class JsonSerializerSettings___c__DisplayClass90_0 : public ::System::Object
 	{

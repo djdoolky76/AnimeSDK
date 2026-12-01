@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UIELEMENTS_DETACHFROMPANELEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A96B0)
+#define UNITYENGINE_UIELEMENTS_DETACHFROMPANELEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC5DD90)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int DetachFromPanelEvent_TypeDefinitionIndex = 27570;
+	inline static constexpr unsigned int DetachFromPanelEvent_TypeDefinitionIndex = 28464;
 
 	class DetachFromPanelEvent
 	{

@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriFsWebInstaller_Error_TypeDefinitionIndex = 34523;
+	inline static constexpr unsigned int CriFsWebInstaller_Error_TypeDefinitionIndex = 35431;
 
 	enum class CriFsWebInstaller_Error : ::System::Int32
 	{

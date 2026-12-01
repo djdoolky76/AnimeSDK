@@ -7,7 +7,7 @@ namespace FlowCanvas { template <typename T> class ValueOutput_1; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int IntToEnum_1_TypeDefinitionIndex = 67707;
+	inline static constexpr unsigned int IntToEnum_1_TypeDefinitionIndex = 95937;
 
 	template <typename T>
 	class IntToEnum_1 : public ::FlowCanvas::Nodes::FlowControlNode

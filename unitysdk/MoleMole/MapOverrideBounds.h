@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Bounds.h"
 
-#define MOLEMOLE_MAPOVERRIDEBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x1A90D090)
+#define MOLEMOLE_MAPOVERRIDEBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x18CE3B80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MapOverrideBounds_TypeDefinitionIndex = 45319;
+	inline static constexpr unsigned int MapOverrideBounds_TypeDefinitionIndex = 58678;
 
 	class MapOverrideBounds : public ::System::Object
 	{

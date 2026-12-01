@@ -7,9 +7,9 @@ namespace UnityEngine { class Animation; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Renderer; }
 
-#define OBJECTSANIMATIONBYCAMERAWITHKEY_COLLECTIONWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x15F973A0)
+#define OBJECTSANIMATIONBYCAMERAWITHKEY_COLLECTIONWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C5DF8D0)
 
-inline static constexpr unsigned int ObjectsAnimationByCameraWithKey_CollectionWrapper_TypeDefinitionIndex = 59697;
+inline static constexpr unsigned int ObjectsAnimationByCameraWithKey_CollectionWrapper_TypeDefinitionIndex = 56710;
 
 class ObjectsAnimationByCameraWithKey_CollectionWrapper : public ::System::Object
 {

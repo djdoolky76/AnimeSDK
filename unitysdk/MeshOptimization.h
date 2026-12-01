@@ -6,11 +6,11 @@
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class OcclusionArea; }
 
-#define MESHOPTIMIZATION_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1CF58EC0)
-#define MESHOPTIMIZATION_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1CF58BF0)
-#define MESHOPTIMIZATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF59190)
+#define MESHOPTIMIZATION_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1E3B6860)
+#define MESHOPTIMIZATION_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1E3B6590)
+#define MESHOPTIMIZATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3B6B30)
 
-inline static constexpr unsigned int MeshOptimization_TypeDefinitionIndex = 27071;
+inline static constexpr unsigned int MeshOptimization_TypeDefinitionIndex = 28289;
 
 class MeshOptimization : public ::UnityEngine::MonoBehaviour
 {

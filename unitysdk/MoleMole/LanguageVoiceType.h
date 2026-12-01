@@ -3,14 +3,14 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LanguageVoiceType_TypeDefinitionIndex = 49435;
+	inline static constexpr unsigned int LanguageVoiceType_TypeDefinitionIndex = 94770;
 
 	enum class LanguageVoiceType : ::System::Int32
 	{
 		LanguageKr = 4,
-		LanguageNone = 0,
 		LanguageCn = 2,
-		LanguageJp = 3,
 		LanguageEn = 1,
+		LanguageNone = 0,
+		LanguageJp = 3,
 	};
 }

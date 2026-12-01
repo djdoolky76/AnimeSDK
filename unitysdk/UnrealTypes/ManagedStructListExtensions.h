@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int ManagedStructListExtensions_TypeDefinitionIndex = 27700;
+	inline static constexpr unsigned int ManagedStructListExtensions_TypeDefinitionIndex = 28593;
 
 	class ManagedStructListExtensions : public ::System::Object
 	{

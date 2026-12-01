@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_TextureCombinerPackerMeshBakerHorizontalVertical_AtlasDirection_TypeDefinitionIndex = 96355;
+	inline static constexpr unsigned int MB3_TextureCombinerPackerMeshBakerHorizontalVertical_AtlasDirection_TypeDefinitionIndex = 100401;
 
 	enum class MB3_TextureCombinerPackerMeshBakerHorizontalVertical_AtlasDirection : ::System::Int32
 	{

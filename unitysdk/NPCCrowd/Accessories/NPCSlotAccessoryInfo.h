@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define NPCCROWD_ACCESSORIES_NPCSLOTACCESSORYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x105E4FB0)
+#define NPCCROWD_ACCESSORIES_NPCSLOTACCESSORYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x120AA400)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCSlotAccessoryInfo_TypeDefinitionIndex = 47632;
+	inline static constexpr unsigned int NPCSlotAccessoryInfo_TypeDefinitionIndex = 78047;
 
 	class NPCSlotAccessoryInfo : public ::System::Object
 	{

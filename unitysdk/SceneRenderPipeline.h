@@ -4,11 +4,11 @@
 
 namespace UnityEngine::Rendering { class RenderPipelineAsset; }
 
-#define SCENERENDERPIPELINE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1D058C90)
-#define SCENERENDERPIPELINE_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1D058CE0)
-#define SCENERENDERPIPELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D058D30)
+#define SCENERENDERPIPELINE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1E707AC0)
+#define SCENERENDERPIPELINE_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1E707B10)
+#define SCENERENDERPIPELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E707B60)
 
-inline static constexpr unsigned int SceneRenderPipeline_TypeDefinitionIndex = 17784;
+inline static constexpr unsigned int SceneRenderPipeline_TypeDefinitionIndex = 18215;
 
 class SceneRenderPipeline : public ::UnityEngine::MonoBehaviour
 {

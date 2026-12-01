@@ -7,13 +7,13 @@ namespace MoleMole { class ComicPartInfo; }
 namespace MoleMole { class ComicPartLayoutOverride; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_COMICSTYLELAYOUTOVERRIDEUTIL_CLONEFORCOMPOSE_OFFSET UNITYSDK_OFFSET(0x1F1AD590)
-#define MOLEMOLE_COMICSTYLELAYOUTOVERRIDEUTIL_CLONEPARTINFO_OFFSET UNITYSDK_OFFSET(0x1F1AD9C0)
-#define MOLEMOLE_COMICSTYLELAYOUTOVERRIDEUTIL_COMPOSE_OFFSET UNITYSDK_OFFSET(0x1F1ACFD0)
+#define MOLEMOLE_COMICSTYLELAYOUTOVERRIDEUTIL_CLONEFORCOMPOSE_OFFSET UNITYSDK_OFFSET(0x20891D40)
+#define MOLEMOLE_COMICSTYLELAYOUTOVERRIDEUTIL_CLONEPARTINFO_OFFSET UNITYSDK_OFFSET(0x20892170)
+#define MOLEMOLE_COMICSTYLELAYOUTOVERRIDEUTIL_COMPOSE_OFFSET UNITYSDK_OFFSET(0x20891780)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicStyleLayoutOverrideUtil_TypeDefinitionIndex = 32218;
+	inline static constexpr unsigned int ComicStyleLayoutOverrideUtil_TypeDefinitionIndex = 33126;
 
 	class ComicStyleLayoutOverrideUtil : public ::System::Object
 	{

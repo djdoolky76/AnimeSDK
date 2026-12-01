@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CKENOHMEEGI_MFODNKHMNJC;
-class MJFAOJPCCLO;
+class BJJBLPDBHEA;
+class KGDNMHCGGNF_DGFFAJAEIMC;
 
-#define MOLEMOLE_UISUIBIANTEMPLEHIVEBOXDETAILPANELWIDGETCONTROLLER___C__DISPLAYCLASS8_3__BUILDVIEWMODELDATABINDING_B__12_OFFSET UNITYSDK_OFFSET(0x188CDDC0)
-#define MOLEMOLE_UISUIBIANTEMPLEHIVEBOXDETAILPANELWIDGETCONTROLLER___C__DISPLAYCLASS8_3__CTOR_OFFSET UNITYSDK_OFFSET(0x188CDDB0)
+#define MOLEMOLE_UISUIBIANTEMPLEHIVEBOXDETAILPANELWIDGETCONTROLLER___C__DISPLAYCLASS8_3__BUILDVIEWMODELDATABINDING_B__12_OFFSET UNITYSDK_OFFSET(0x1AA82C40)
+#define MOLEMOLE_UISUIBIANTEMPLEHIVEBOXDETAILPANELWIDGETCONTROLLER___C__DISPLAYCLASS8_3__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA82C30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleHiveBoxDetailPanelWidgetController___c__DisplayClass8_3_TypeDefinitionIndex = 79726;
+	inline static constexpr unsigned int UISuibianTempleHiveBoxDetailPanelWidgetController___c__DisplayClass8_3_TypeDefinitionIndex = 93494;
 
 	template <typename T1, typename T2, typename T3>
 	class UISuibianTempleHiveBoxDetailPanelWidgetController___c__DisplayClass8_3 : public ::System::Object
 	{
 	public:
-		::CKENOHMEEGI_MFODNKHMNJC* skill; // 0x10
-		::MJFAOJPCCLO* skillView; // 0x18
+		::KGDNMHCGGNF_DGFFAJAEIMC* skill; // 0x10
+		::BJJBLPDBHEA* skillView; // 0x18
 
 		::System::Void _ctor()
 		{

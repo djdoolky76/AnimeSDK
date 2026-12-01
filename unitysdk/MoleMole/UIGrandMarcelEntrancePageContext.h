@@ -4,11 +4,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIGRANDMARCELENTRANCEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C324D0)
+#define MOLEMOLE_UIGRANDMARCELENTRANCEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CDAD380)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGrandMarcelEntrancePageContext_TypeDefinitionIndex = 73845;
+	inline static constexpr unsigned int UIGrandMarcelEntrancePageContext_TypeDefinitionIndex = 95213;
 
 	class UIGrandMarcelEntrancePageContext : public ::MoleMole::UIControllerContextBase
 	{

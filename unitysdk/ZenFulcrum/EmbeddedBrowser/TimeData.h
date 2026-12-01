@@ -4,7 +4,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int TimeData_TypeDefinitionIndex = 32810;
+	inline static constexpr unsigned int TimeData_TypeDefinitionIndex = 33718;
 
 	struct alignas(4) TimeData
 	{

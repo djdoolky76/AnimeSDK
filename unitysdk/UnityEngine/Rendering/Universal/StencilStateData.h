@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Rendering/CompareFunction.h"
 #include "unitysdk/UnityEngine/Rendering/StencilOp.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_STENCILSTATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D718B50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_STENCILSTATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC018F0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int StencilStateData_TypeDefinitionIndex = 27341;
+	inline static constexpr unsigned int StencilStateData_TypeDefinitionIndex = 27533;
 
 	class StencilStateData : public ::System::Object
 	{

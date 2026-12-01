@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int GraphNode_ReferenceFormatter_1_TypeDefinitionIndex = 29933;
+	inline static constexpr unsigned int GraphNode_ReferenceFormatter_1_TypeDefinitionIndex = 31798;
 
 	template <typename T>
 	class GraphNode_ReferenceFormatter_1 : public ::System::Object

@@ -3,7 +3,7 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int AMLegIK_PredictState_TypeDefinitionIndex = 57184;
+inline static constexpr unsigned int AMLegIK_PredictState_TypeDefinitionIndex = 62697;
 
 struct alignas(4) AMLegIK_PredictState
 {

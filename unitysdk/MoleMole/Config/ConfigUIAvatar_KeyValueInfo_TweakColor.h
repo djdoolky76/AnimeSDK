@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGUIAVATAR_KEYVALUEINFO_TWEAKCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B92D9D0)
+#define MOLEMOLE_CONFIG_CONFIGUIAVATAR_KEYVALUEINFO_TWEAKCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1D16DB40)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigUIAvatar_KeyValueInfo_TweakColor_TypeDefinitionIndex = 67142;
+	inline static constexpr unsigned int ConfigUIAvatar_KeyValueInfo_TweakColor_TypeDefinitionIndex = 85467;
 
 	class ConfigUIAvatar_KeyValueInfo_TweakColor : public ::System::Object
 	{

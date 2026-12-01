@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityShadowsMidtonesHighlightsEffect; 
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA2BE30)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSHADOWSMIDTONESHIGHLIGHTSEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4D6160)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityShadowsMidtonesHighlightsEffects_TypeDefinitionIndex = 61978;
+	inline static constexpr unsigned int ConfigEntityShadowsMidtonesHighlightsEffects_TypeDefinitionIndex = 85906;
 
 	class ConfigEntityShadowsMidtonesHighlightsEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

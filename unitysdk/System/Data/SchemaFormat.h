@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int SchemaFormat_TypeDefinitionIndex = 37363;
+	inline static constexpr unsigned int SchemaFormat_TypeDefinitionIndex = 38281;
 
 	enum class SchemaFormat : ::System::Int32
 	{

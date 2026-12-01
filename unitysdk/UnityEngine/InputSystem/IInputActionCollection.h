@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int IInputActionCollection_TypeDefinitionIndex = 31590;
+	inline static constexpr unsigned int IInputActionCollection_TypeDefinitionIndex = 32498;
 
 	class IInputActionCollection
 	{

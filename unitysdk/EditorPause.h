@@ -3,11 +3,11 @@
 #include "unitysdk/EditorUpdateScript.h"
 #include "unitysdk/UnityEngine/KeyCode.h"
 
-#define EDITORPAUSE_EDITORUPDATE_OFFSET UNITYSDK_OFFSET(0x1FF7C180)
-#define EDITORPAUSE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1FF7C190)
-#define EDITORPAUSE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF7C1A0)
+#define EDITORPAUSE_EDITORUPDATE_OFFSET UNITYSDK_OFFSET(0x216F10B0)
+#define EDITORPAUSE_UPDATE_OFFSET UNITYSDK_OFFSET(0x216F10C0)
+#define EDITORPAUSE__CTOR_OFFSET UNITYSDK_OFFSET(0x216F10D0)
 
-inline static constexpr unsigned int EditorPause_TypeDefinitionIndex = 96678;
+inline static constexpr unsigned int EditorPause_TypeDefinitionIndex = 100722;
 
 class EditorPause : public ::EditorUpdateScript
 {

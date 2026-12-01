@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Video
 {
-	inline static constexpr unsigned int VideoRenderMode_TypeDefinitionIndex = 18575;
+	inline static constexpr unsigned int VideoRenderMode_TypeDefinitionIndex = 19147;
 
 	enum class VideoRenderMode : ::System::Int32
 	{

@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMisc_SearchValidBornPos_TypeDefinitionIndex = 92038;
+	inline static constexpr unsigned int ConfigMisc_SearchValidBornPos_TypeDefinitionIndex = 86678;
 
 	struct alignas(8) ConfigMisc_SearchValidBornPos
 	{

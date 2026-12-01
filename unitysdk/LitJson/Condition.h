@@ -3,15 +3,15 @@
 
 namespace LitJson
 {
-	inline static constexpr unsigned int Condition_TypeDefinitionIndex = 8578;
+	inline static constexpr unsigned int Condition_TypeDefinitionIndex = 8698;
 
 	enum class Condition : ::System::Int32
 	{
-		NotAProperty = 2,
 		InObject = 1,
-		InArray = 0,
-		Comment = 5,
+		NotAProperty = 2,
 		Property = 3,
 		Value = 4,
+		InArray = 0,
+		Comment = 5,
 	};
 }

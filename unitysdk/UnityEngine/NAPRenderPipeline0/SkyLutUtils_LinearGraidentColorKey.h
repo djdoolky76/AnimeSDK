@@ -5,7 +5,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SkyLutUtils_LinearGraidentColorKey_TypeDefinitionIndex = 5991;
+	inline static constexpr unsigned int SkyLutUtils_LinearGraidentColorKey_TypeDefinitionIndex = 5994;
 
 	struct alignas(4) SkyLutUtils_LinearGraidentColorKey
 	{

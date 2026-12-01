@@ -2,34 +2,34 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/BaseMonoMaterialEffectAttach.h"
 
-class PPLBILJNDGF;
+class PNCLLAFBOAG;
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_AMEGHCHMIOD_OFFSET UNITYSDK_OFFSET(0x12B72460)
-#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_NLGHCKOOMPL_OFFSET UNITYSDK_OFFSET(0x12B729B0)
-#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_ONATTACH_OFFSET UNITYSDK_OFFSET(0x12B72410)
-#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x12B729F0)
+#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_CJEACAGHODA_OFFSET UNITYSDK_OFFSET(0x14F2AA40)
+#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_OJJJGFLLELB_OFFSET UNITYSDK_OFFSET(0x14F2A4F0)
+#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_ONATTACH_OFFSET UNITYSDK_OFFSET(0x14F2A4A0)
+#define MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x14F2AA80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMaterialEffectAttachByFloatProperty_TypeDefinitionIndex = 74351;
+	inline static constexpr unsigned int MonoMaterialEffectAttachByFloatProperty_TypeDefinitionIndex = 54606;
 
 	class MonoMaterialEffectAttachByFloatProperty : public ::MoleMole::BaseMonoMaterialEffectAttach
 	{
 	public:
 		::System::String* floatPropertyKey; // 0x20
-		::System::Int32 OLBJHIFBDBO; // 0x28
+		::System::Int32 HHPCILIIBGN; // 0x28
 		::System::Int32 curveIx; // 0x2C
-		::PPLBILJNDGF* LEOKEOFNDLH; // 0x30
-		::UnityEngine::Renderer* BGHMFOCAHKH; // 0x38
+		::PNCLLAFBOAG* OLMKFIMMCAG; // 0x30
+		::UnityEngine::Renderer* AGGJJBJDAHA; // 0x38
 		::System::Int32 _materialIndex; // 0x40
 		::System::Byte _padding0[0x4];
-		::UnityEngine::Material* PPLDAAJLAJH; // 0x48
+		::UnityEngine::Material* HCFGIOHOLKP; // 0x48
 		::System::String* MatName; // 0x50
-		::System::Single KJKBCMKPBBA; // 0x58
-		::System::Single OMOBAFIBBMJ; // 0x5C
+		::System::Single FIJIAGABNGF; // 0x58
+		::System::Single MPHJFACPHOO; // 0x5C
 		::System::Single Factor; // 0x60
 		::System::Boolean UseClamp; // 0x64
 		::System::Byte _padding1[0x3];
@@ -41,19 +41,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnAttach(::PPLBILJNDGF* KECKGDFIALJ)
+		::System::Void OnAttach(::PNCLLAFBOAG* GKLLGGAELNG)
 		{
-			return ((::System::Void(*)(::PVOID, ::PPLBILJNDGF*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_ONATTACH_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Void(*)(::PVOID, ::PNCLLAFBOAG*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_ONATTACH_OFFSET))(this, GKLLGGAELNG);
 		}
 
-		::System::Void NLGHCKOOMPL()
+		::System::Void CJEACAGHODA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_NLGHCKOOMPL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_CJEACAGHODA_OFFSET))(this);
 		}
 
-		::System::Void AMEGHCHMIOD(::PPLBILJNDGF* KECKGDFIALJ)
+		::System::Void OJJJGFLLELB(::PNCLLAFBOAG* GKLLGGAELNG)
 		{
-			return ((::System::Void(*)(::PVOID, ::PPLBILJNDGF*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_AMEGHCHMIOD_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Void(*)(::PVOID, ::PNCLLAFBOAG*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMATERIALEFFECTATTACHBYFLOATPROPERTY_OJJJGFLLELB_OFFSET))(this, GKLLGGAELNG);
 		}
 	};
 }

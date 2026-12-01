@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_INDENTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB80AD0)
+#define SIRENIX_ODININSPECTOR_INDENTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DA1F0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int IndentAttribute_TypeDefinitionIndex = 7329;
+	inline static constexpr unsigned int IndentAttribute_TypeDefinitionIndex = 7334;
 
 	class IndentAttribute : public ::System::Attribute
 	{

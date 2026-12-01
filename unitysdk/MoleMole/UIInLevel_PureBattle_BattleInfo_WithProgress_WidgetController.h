@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIInLevel_BattleInfo_WithProgress_WidgetController.h"
 
-#define MOLEMOLE_UIINLEVEL_PUREBATTLE_BATTLEINFO_WITHPROGRESS_WIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x183CF2C0)
+#define MOLEMOLE_UIINLEVEL_PUREBATTLE_BATTLEINFO_WITHPROGRESS_WIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1B491E40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevel_PureBattle_BattleInfo_WithProgress_WidgetController_TypeDefinitionIndex = 43024;
+	inline static constexpr unsigned int UIInLevel_PureBattle_BattleInfo_WithProgress_WidgetController_TypeDefinitionIndex = 61884;
 
 	class UIInLevel_PureBattle_BattleInfo_WithProgress_WidgetController : public ::MoleMole::UIInLevel_BattleInfo_WithProgress_WidgetController
 	{

@@ -5,13 +5,13 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGNEWBIE_EXPORTTOJSON_OFFSET UNITYSDK_OFFSET(0x103E35A0)
-#define MOLEMOLE_CONFIGNEWBIE_RELOADNEWBIECONFIG_OFFSET UNITYSDK_OFFSET(0x103E35E0)
-#define MOLEMOLE_CONFIGNEWBIE__CTOR_OFFSET UNITYSDK_OFFSET(0x103E3620)
+#define MOLEMOLE_CONFIGNEWBIE_EXPORTTOJSON_OFFSET UNITYSDK_OFFSET(0x1CC5A1C0)
+#define MOLEMOLE_CONFIGNEWBIE_RELOADNEWBIECONFIG_OFFSET UNITYSDK_OFFSET(0x1CC5A200)
+#define MOLEMOLE_CONFIGNEWBIE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC5A240)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigNewbie_TypeDefinitionIndex = 55929;
+	inline static constexpr unsigned int ConfigNewbie_TypeDefinitionIndex = 69599;
 
 	class ConfigNewbie : public ::Foundation::MihoyoSerializedScriptableObject
 	{

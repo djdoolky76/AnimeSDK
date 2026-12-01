@@ -5,18 +5,18 @@
 namespace MoleMole::Config { class ConfigHollowChessboard_BigTVMoveChessPieceEffect; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BIGTVMOVECHESSPIECEEFFECT___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1929EEC0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BIGTVMOVECHESSPIECEEFFECT___C__DISPLAYCLASS1_0__RUN_B__0_OFFSET UNITYSDK_OFFSET(0x1929EED0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BIGTVMOVECHESSPIECEEFFECT___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC9EF90)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_BIGTVMOVECHESSPIECEEFFECT___C__DISPLAYCLASS1_0__RUN_B__0_OFFSET UNITYSDK_OFFSET(0x1BC9EFA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_BigTVMoveChessPieceEffect___c__DisplayClass1_0_TypeDefinitionIndex = 46355;
+	inline static constexpr unsigned int ConfigHollowChessboard_BigTVMoveChessPieceEffect___c__DisplayClass1_0_TypeDefinitionIndex = 88351;
 
 	class ConfigHollowChessboard_BigTVMoveChessPieceEffect___c__DisplayClass1_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Object*>* endCallback; // 0x10
-		::MoleMole::Config::ConfigHollowChessboard_BigTVMoveChessPieceEffect* __4__this; // 0x18
+		::MoleMole::Config::ConfigHollowChessboard_BigTVMoveChessPieceEffect* __4__this; // 0x10
+		::System::Action_1<::System::Object*>* endCallback; // 0x18
 
 		::System::Void _ctor()
 		{

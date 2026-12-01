@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::GamepadEx
 {
-	inline static constexpr unsigned int TriggerEffectMask_TypeDefinitionIndex = 37740;
+	inline static constexpr unsigned int TriggerEffectMask_TypeDefinitionIndex = 38658;
 
 	enum class TriggerEffectMask : ::System::Byte
 	{

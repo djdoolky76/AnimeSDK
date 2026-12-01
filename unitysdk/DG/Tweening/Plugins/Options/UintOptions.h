@@ -4,7 +4,7 @@
 
 namespace DG::Tweening::Plugins::Options
 {
-	inline static constexpr unsigned int UintOptions_TypeDefinitionIndex = 28000;
+	inline static constexpr unsigned int UintOptions_TypeDefinitionIndex = 28896;
 
 	struct alignas(4) UintOptions
 	{

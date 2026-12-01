@@ -1,0 +1,33 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace NPCCrowd::AI { class AttractorManager; }
+namespace System { template <typename T1, typename T2> class Func_2; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+
+#define NPCCROWD_AI_ATTRACTORMANAGER___C__DISPLAYCLASS46_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11F0C5B0)
+#define NPCCROWD_AI_ATTRACTORMANAGER___C__DISPLAYCLASS46_0__INITHANDLECONFLICT_B__1_OFFSET UNITYSDK_OFFSET(0x11F0C5C0)
+
+namespace NPCCrowd::AI
+{
+	inline static constexpr unsigned int AttractorManager___c__DisplayClass46_0_TypeDefinitionIndex = 59641;
+
+	class AttractorManager___c__DisplayClass46_0 : public ::System::Object
+	{
+	public:
+		::System::Func_2<::System::Int32, ::System::Int32>* __9__1; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* id2Handler; // 0x18
+		::NPCCrowd::AI::AttractorManager* __4__this; // 0x20
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORMANAGER___C__DISPLAYCLASS46_0__CTOR_OFFSET))(this);
+		}
+
+		::System::Int32 _InitHandleConflict_b__1(::System::Int32 i)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORMANAGER___C__DISPLAYCLASS46_0__INITHANDLECONFLICT_B__1_OFFSET))(this, i);
+		}
+	};
+}

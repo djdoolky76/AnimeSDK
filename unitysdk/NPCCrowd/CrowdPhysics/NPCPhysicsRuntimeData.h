@@ -3,20 +3,21 @@
 #include "unitysdk/NPCCrowd/CrowdPhysics/DitherState.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_CROWDPHYSICS_NPCPHYSICSRUNTIMEDATA_CLEAN_OFFSET UNITYSDK_OFFSET(0xFD2F4B0)
-#define NPCCROWD_CROWDPHYSICS_NPCPHYSICSRUNTIMEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xFD2F540)
+#define NPCCROWD_CROWDPHYSICS_NPCPHYSICSRUNTIMEDATA_CLEAN_OFFSET UNITYSDK_OFFSET(0x12040DC0)
+#define NPCCROWD_CROWDPHYSICS_NPCPHYSICSRUNTIMEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12040E50)
 
 namespace NPCCrowd::CrowdPhysics
 {
-	inline static constexpr unsigned int NPCPhysicsRuntimeData_TypeDefinitionIndex = 41707;
+	inline static constexpr unsigned int NPCPhysicsRuntimeData_TypeDefinitionIndex = 95555;
 
 	class NPCPhysicsRuntimeData : public ::System::Object
 	{
 	public:
-		::NPCCrowd::CrowdPhysics::DitherState DitherState; // 0x10
-		::System::Boolean EnableCollision; // 0x1C
-		::System::Boolean InitEnableCollision; // 0x1D
-		::System::Boolean EnableNavmeshObstacle; // 0x1E
+		::System::Boolean EnableNavmeshObstacle; // 0x10
+		::System::Boolean InitEnableCollision; // 0x11
+		::System::Boolean EnableCollision; // 0x12
+		::System::Byte _padding0[0x1];
+		::NPCCrowd::CrowdPhysics::DitherState DitherState; // 0x14
 
 		::System::Void _ctor()
 		{

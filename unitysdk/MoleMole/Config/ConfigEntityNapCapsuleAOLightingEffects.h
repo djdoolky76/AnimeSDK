@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityNapCapsuleAOLightingEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYNAPCAPSULEAOLIGHTINGEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1B91D340)
+#define MOLEMOLE_CONFIG_CONFIGENTITYNAPCAPSULEAOLIGHTINGEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1614A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityNapCapsuleAOLightingEffects_TypeDefinitionIndex = 51251;
+	inline static constexpr unsigned int ConfigEntityNapCapsuleAOLightingEffects_TypeDefinitionIndex = 69322;
 
 	class ConfigEntityNapCapsuleAOLightingEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

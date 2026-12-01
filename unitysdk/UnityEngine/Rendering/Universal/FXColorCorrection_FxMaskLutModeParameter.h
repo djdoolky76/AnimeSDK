@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/FXColorCorrection_FxMaskLutMode.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_FXMASKLUTMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E159280)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_FXMASKLUTMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C3F50)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int FXColorCorrection_FxMaskLutModeParameter_TypeDefinitionIndex = 27262;
+	inline static constexpr unsigned int FXColorCorrection_FxMaskLutModeParameter_TypeDefinitionIndex = 27568;
 
 	class FXColorCorrection_FxMaskLutModeParameter
 	{

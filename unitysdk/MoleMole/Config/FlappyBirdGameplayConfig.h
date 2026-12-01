@@ -1,46 +1,45 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/OBMIFNCCGHK.h"
+#include "unitysdk/BKGOAKMGNMI.h"
 #include "unitysdk/System/Object.h"
 
-class ENDLNBMGEHN;
+class MFIBGCHDOEP;
 namespace MoleMole { class UIHollowWaterFlowWidgetController; }
 
-#define MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG_CREATE_OFFSET UNITYSDK_OFFSET(0xFFE7A90)
-#define MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG_GET_GAMEPLAYTYPE_OFFSET UNITYSDK_OFFSET(0xFFE7A80)
-#define MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xFFE7B10)
+#define MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG_CREATE_OFFSET UNITYSDK_OFFSET(0x1B8DF1D0)
+#define MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG_GET_GAMEPLAYTYPE_OFFSET UNITYSDK_OFFSET(0x1B8DF1C0)
+#define MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8DF250)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int FlappyBirdGameplayConfig_TypeDefinitionIndex = 91912;
+	inline static constexpr unsigned int FlappyBirdGameplayConfig_TypeDefinitionIndex = 72244;
 
 	class FlappyBirdGameplayConfig : public ::System::Object
 	{
 	public:
-		::System::Single LosePointSpeed; // 0x10
-		::System::Single MinSpeed; // 0x14
-		::System::Single MaxSpeed; // 0x18
-		::System::Single Gravity; // 0x1C
+		::System::Single InitialPoint; // 0x10
+		::System::Single Gravity; // 0x14
+		::System::Single MinSpeed; // 0x18
+		::System::Single MaxSpeed; // 0x1C
 		::System::Single ClickAcceleration; // 0x20
-		::System::Boolean NonNegativeBeforeClickMode; // 0x24
-		::System::Byte _padding0[0x3];
+		::System::Single LosePointSpeed; // 0x24
 		::System::Single NormalizedTargetRange; // 0x28
 		::System::Single GainPointSpeed; // 0x2C
-		::System::Single InitialPoint; // 0x30
+		::System::Boolean NonNegativeBeforeClickMode; // 0x30
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG__CTOR_OFFSET))(this);
 		}
 
-		::OBMIFNCCGHK get_GameplayType()
+		::BKGOAKMGNMI get_GameplayType()
 		{
-			return ((::OBMIFNCCGHK(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG_GET_GAMEPLAYTYPE_OFFSET))(this);
+			return ((::BKGOAKMGNMI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG_GET_GAMEPLAYTYPE_OFFSET))(this);
 		}
 
-		::ENDLNBMGEHN* Create(::MoleMole::UIHollowWaterFlowWidgetController* controller)
+		::MFIBGCHDOEP* Create(::MoleMole::UIHollowWaterFlowWidgetController* controller)
 		{
-			return ((::ENDLNBMGEHN*(*)(::PVOID, ::MoleMole::UIHollowWaterFlowWidgetController*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG_CREATE_OFFSET))(this, controller);
+			return ((::MFIBGCHDOEP*(*)(::PVOID, ::MoleMole::UIHollowWaterFlowWidgetController*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_FLAPPYBIRDGAMEPLAYCONFIG_CREATE_OFFSET))(this, controller);
 		}
 	};
 }

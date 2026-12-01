@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_SERIALIZATION_ODINSERIALIZEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD3460)
+#define SIRENIX_SERIALIZATION_ODINSERIALIZEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x21416AF0)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int OdinSerializeAttribute_TypeDefinitionIndex = 7529;
+	inline static constexpr unsigned int OdinSerializeAttribute_TypeDefinitionIndex = 7534;
 
 	class OdinSerializeAttribute : public ::System::Attribute
 	{

@@ -22,121 +22,126 @@ namespace UnityEngine { class AvatarMask; }
 namespace UnityEngine { class ComputeBuffer; }
 namespace UnityEngine::Profiling { class CustomSampler; }
 
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_ADDANIMATORINSTANCE_OFFSET UNITYSDK_OFFSET(0x10038650)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_BONEDATAREADBACKFLUSHCOMPLETE_OFFSET UNITYSDK_OFFSET(0x100385F0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_BONEDATAREQUESTCOMPELETED_OFFSET UNITYSDK_OFFSET(0x100381C0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_COLLECTACTIVECLIPINDICESFROMANIMATOR_OFFSET UNITYSDK_OFFSET(0x10039160)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_COLLECTACTIVECLIPINDICES_OFFSET UNITYSDK_OFFSET(0x10039040)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_COMPLETEASYNCBONEDATAREQUEST_OFFSET UNITYSDK_OFFSET(0x10038050)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_ENSUREINTERMEDIATEBUFFERS_OFFSET UNITYSDK_OFFSET(0x10034D90)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_FINDCLIPINDEXBYSTARTFRAME_OFFSET UNITYSDK_OFFSET(0x100394B0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_GETGPUBONEMASK_OFFSET UNITYSDK_OFFSET(0x100359C0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_GETLODTICKBATCH_OFFSET UNITYSDK_OFFSET(0x10034FE0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_GETLOD_OFFSET UNITYSDK_OFFSET(0x10035100)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_GET_BUSECLIPGRANULARLOADING_OFFSET UNITYSDK_OFFSET(0x10034B60)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_HASMULTILAYERACTIVE_OFFSET UNITYSDK_OFFSET(0x10034D10)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_INITIALIZECLIPATLASOFFSETSBUFFER_OFFSET UNITYSDK_OFFSET(0x100360F0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_INITIALIZEDATA_OFFSET UNITYSDK_OFFSET(0x10035CD0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_MAKEBONEDATAREQUEST_OFFSET UNITYSDK_OFFSET(0x10037C40)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_READBAKEDBONEDATAFROMTEXTURE_OFFSET UNITYSDK_OFFSET(0x10037900)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_RELEASEBUFFERS_OFFSET UNITYSDK_OFFSET(0x10036410)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATAMANUALLY_OFFSET UNITYSDK_OFFSET(0x10038910)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_ANIMATIONBAKEBUFFER_OFFSET UNITYSDK_OFFSET(0x10036FC0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_ANIMATIONDATABUFFER_OFFSET UNITYSDK_OFFSET(0x10036B90)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_ANIMATIONDATA_OFFSET UNITYSDK_OFFSET(0x100369E0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_APPLYBONEUPDATES_OFFSET UNITYSDK_OFFSET(0x10037370)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_CROWDANIMATORCONTROLLERBUFFER_OFFSET UNITYSDK_OFFSET(0x10037100)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_CROWDLAYERFLAGBUFFER_OFFSET UNITYSDK_OFFSET(0x10036CE0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_DEBUGBUFFER_OFFSET UNITYSDK_OFFSET(0x100368D0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_OFFSET UNITYSDK_OFFSET(0x10035D20)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETLODTICKBATCH_OFFSET UNITYSDK_OFFSET(0x10035090)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SWITCHANDREMOVEANIMATORINSTANCE_OFFSET UNITYSDK_OFFSET(0x10038740)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_UPDATECLIPATLASOFFSETS_OFFSET UNITYSDK_OFFSET(0x10038BB0)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x10039670)
-#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10035140)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_ADDANIMATORINSTANCE_OFFSET UNITYSDK_OFFSET(0x1080AB90)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_BONEDATAREADBACKFLUSHCOMPLETE_OFFSET UNITYSDK_OFFSET(0x1080AB30)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_BONEDATAREQUESTCOMPELETED_OFFSET UNITYSDK_OFFSET(0x1080A700)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_COLLECTACTIVECLIPINDICESFROMANIMATOR_OFFSET UNITYSDK_OFFSET(0x1080B6B0)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_COLLECTACTIVECLIPINDICES_OFFSET UNITYSDK_OFFSET(0x1080B580)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_COMPLETEASYNCBONEDATAREQUEST_OFFSET UNITYSDK_OFFSET(0x1080A590)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_ENSUREINTERMEDIATEBUFFERS_OFFSET UNITYSDK_OFFSET(0x10807280)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_FINDCLIPINDEXBYSTARTFRAME_OFFSET UNITYSDK_OFFSET(0x1080B9F0)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_GETGPUBONEMASK_OFFSET UNITYSDK_OFFSET(0x10807EC0)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_GETLODTICKBATCH_OFFSET UNITYSDK_OFFSET(0x108074E0)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_GETLOD_OFFSET UNITYSDK_OFFSET(0x10807600)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_GET_BUSECLIPGRANULARLOADING_OFFSET UNITYSDK_OFFSET(0x10807040)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_GET_VISIBLEGPUANIMATORCOUNT_OFFSET UNITYSDK_OFFSET(0x10807020)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_HASMULTILAYERACTIVE_OFFSET UNITYSDK_OFFSET(0x10807200)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_INITIALIZECLIPATLASOFFSETSBUFFER_OFFSET UNITYSDK_OFFSET(0x10808610)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_INITIALIZEDATA_OFFSET UNITYSDK_OFFSET(0x108081D0)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_MAKEBONEDATAREQUEST_OFFSET UNITYSDK_OFFSET(0x1080A180)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_READBAKEDBONEDATAFROMTEXTURE_OFFSET UNITYSDK_OFFSET(0x10809E40)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_RELEASEBUFFERS_OFFSET UNITYSDK_OFFSET(0x10808940)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATAMANUALLY_OFFSET UNITYSDK_OFFSET(0x1080AE50)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_ANIMATIONBAKEBUFFER_OFFSET UNITYSDK_OFFSET(0x10809500)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_ANIMATIONDATABUFFER_OFFSET UNITYSDK_OFFSET(0x108090D0)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_ANIMATIONDATA_OFFSET UNITYSDK_OFFSET(0x10808F20)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_APPLYBONEUPDATES_OFFSET UNITYSDK_OFFSET(0x108098B0)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_CROWDANIMATORCONTROLLERBUFFER_OFFSET UNITYSDK_OFFSET(0x10809640)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_CROWDLAYERFLAGBUFFER_OFFSET UNITYSDK_OFFSET(0x10809220)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_DEBUGBUFFER_OFFSET UNITYSDK_OFFSET(0x10808E10)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETANIMATIONDATA_OFFSET UNITYSDK_OFFSET(0x10808220)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SETLODTICKBATCH_OFFSET UNITYSDK_OFFSET(0x10807590)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SET_VISIBLEGPUANIMATORCOUNT_OFFSET UNITYSDK_OFFSET(0x10807030)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SWITCHANDREMOVEANIMATORINSTANCE_OFFSET UNITYSDK_OFFSET(0x1080AC80)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_UPDATECLIPATLASOFFSETS_OFFSET UNITYSDK_OFFSET(0x1080B0F0)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x1080BBB0)
+#define NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10807640)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex = 78278;
+	inline static constexpr unsigned int NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex = 75260;
 
 	class NPCCrowdAnimationInstancerRuntimeData : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Profiling::CustomSampler** StaticGet_sampler_MakeBoneDataRequestWaitJob()
 		{
-			return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex)->GetStaticField(0x3CBE0);
+			return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex)->GetStaticField(0x3FE50);
 		}
 		static ::UnityEngine::Profiling::CustomSampler** StaticGet_sampler_CompleteAsyncBoneDataRequestWait()
 		{
-			return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex)->GetStaticField(0x3CBE8);
+			return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex)->GetStaticField(0x3FE58);
 		}
 		static ::UnityEngine::Profiling::CustomSampler** StaticGet_sampler_GPUReadBackGPUBoneUpdateJobHandleComplete()
 		{
-			return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex)->GetStaticField(0x3CBF0);
-		}
-		static ::UnityEngine::Vector4* StaticGet_SingleWeight()
-		{
-			return (::UnityEngine::Vector4*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex)->GetStaticField(0xDE50);
+			return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex)->GetStaticField(0x3FE60);
 		}
 		static ::System::Int32* StaticGet__gpuReadBackCount()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex)->GetStaticField(0xDE60);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex)->GetStaticField(0xF5D0);
+		}
+		static ::UnityEngine::Vector4* StaticGet_SingleWeight()
+		{
+			return (::UnityEngine::Vector4*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdAnimationInstancerRuntimeData_TypeDefinitionIndex)->GetStaticField(0xF5D4);
 		}
 		// static const ::System::Int32 MaxTransitionCount = 0x4; // 0x0
-		::UnityEngine::ComputeBuffer* crowdAnimatorControllerBuffer; // 0x10
-		::System::Collections::Generic::List_1<::NPCCrowd::Animation::NPCCrowdAnimator*>* allNpcCrowdAnimators; // 0x18
-		::UnityEngine::ComputeBuffer* crowdBoneParentBuffer; // 0x20
-		::UnityEngine::ComputeBuffer* asyncBoneUpdateFilterBuffer; // 0x28
-		::UnityEngine::ComputeBuffer* debugBuffer; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>* LODTickBatchCount; // 0x38
-		::UnityEngine::ComputeBuffer* animationBakeBuffer; // 0x40
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::NPCCrowd::Animation::GPUIAnimationClipData>* animationClipDataDict; // 0x48
-		::NPCCrowd::Animation::NPCCrowdAnimationData* prototype; // 0x50
+		::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* boneDataRequestCallback; // 0x10
+		::System::Collections::Generic::List_1<::NPCCrowd::Animation::NPCCrowdAnimator*>* transitioningAnimators; // 0x18
+		::UnityEngine::ComputeBuffer* asyncBoneUpdateDataBuffer; // 0x20
+		::UnityEngine::ComputeBuffer* crowdBoneParentBuffer; // 0x28
+		::UnityEngine::ComputeBuffer* intermediateValidBuffer; // 0x30
+		::System::Collections::Generic::List_1<::NPCCrowd::Animation::NPCCrowdAnimator*>* allNpcCrowdAnimators; // 0x38
+		::UnityEngine::ComputeBuffer* crowdLayerFlagBuffer; // 0x40
+		::UnityEngine::ComputeBuffer* crowdLayerMaskBuffer; // 0x48
+		::UnityEngine::ComputeBuffer* crowdAnimatorControllerBuffer; // 0x50
 		::UnityEngine::ComputeBuffer* animationDataBuffer; // 0x58
-		::UnityEngine::ComputeBuffer* crowdLayerFlagBuffer; // 0x60
-		::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* boneDataRequestCallback; // 0x68
-		::UnityEngine::ComputeBuffer* intermediateValidBuffer; // 0x70
-		::UnityEngine::ComputeBuffer* intermediateMatricesBuffer; // 0x78
-		::System::Collections::Generic::HashSet_1<::System::Int32>* activeClipIndices; // 0x80
-		::UnityEngine::ComputeBuffer* crowdLayerMaskBuffer; // 0x88
-		::UnityEngine::ComputeBuffer* clipAtlasOffsetsBuffer; // 0x90
-		::UnityEngine::ComputeBuffer* asyncBoneUpdateDataBuffer; // 0x98
-		::System::Collections::Generic::List_1<::NPCCrowd::Animation::NPCCrowdAnimator*>* transitioningAnimators; // 0xA0
-		::Unity::Collections::NativeArray_1<::System::UInt32> animationLayerMask; // 0xA8
+		::UnityEngine::ComputeBuffer* animationBakeBuffer; // 0x60
+		::UnityEngine::ComputeBuffer* debugBuffer; // 0x68
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>* LODTickBatchCount; // 0x70
+		::System::Collections::Generic::HashSet_1<::System::Int32>* activeClipIndices; // 0x78
+		::UnityEngine::ComputeBuffer* intermediateMatricesBuffer; // 0x80
+		::UnityEngine::ComputeBuffer* asyncBoneUpdateFilterBuffer; // 0x88
+		::NPCCrowd::Animation::NPCCrowdAnimationData* prototype; // 0x90
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::NPCCrowd::Animation::GPUIAnimationClipData>* animationClipDataDict; // 0x98
+		::UnityEngine::ComputeBuffer* clipAtlasOffsetsBuffer; // 0xA0
+		::Unity::Jobs::JobHandle GPUReadBackGPUBoneUpdateJobHandle; // 0xA8
+		::Unity::Collections::NativeArray_1<::NPCCrowd::Ability::FTransformFragment> exportBoneTransformArrayBakeUp; // 0xB8
 		::System::Byte _padding0[0x8];
-		::Unity::Collections::NativeArray_1<::UnityEngine::Vector4> animationData; // 0xB8
-		::System::Byte _padding1[0x8];
-		::Unity::Collections::NativeArray_1<::UnityEngine::Matrix4x4> bindPoses; // 0xC8
+		::System::Boolean bIsCrowdAnimatorDataModified; // 0xC8
+		::System::Boolean bIsTransformDataModified; // 0xC9
+		::System::Byte _padding1[0x2];
+		::System::Int32 maxInstanceCount; // 0xCC
+		::Unity::Collections::NativeArray_1<::System::UInt32> animationLayerFlags; // 0xD0
 		::System::Byte _padding2[0x8];
-		::UnityEngine::Rendering::AsyncGPUReadbackRequest boneGPUMemeoryDataRequest; // 0xD8
-		::Unity::Collections::NativeArray_1<::System::UInt32> animationLayerFlags; // 0xE8
+		::Unity::Jobs::JobHandle dependentJob; // 0xE0
+		::Unity::Collections::NativeArray_1<::System::Int32> bonepParentData; // 0xF0
 		::System::Byte _padding3[0x8];
-		::Unity::Collections::NativeArray_1<::UnityEngine::Vector4> crowdAnimatorControllerData; // 0xF8
+		::Unity::Collections::NativeArray_1<::System::UInt32> animationLayerMask; // 0x100
 		::System::Byte _padding4[0x8];
-		::Unity::Collections::NativeArray_1<::NPCCrowd::Animation::ClipAtlasOffsetData> clipAtlasOffsetsData; // 0x108
+		::Unity::Collections::NativeArray_1<::UnityEngine::Matrix4x4> bakedAnimationData; // 0x110
 		::System::Byte _padding5[0x8];
-		::Unity::Jobs::JobHandle GPUReadBackGPUBoneUpdateJobHandle; // 0x118
-		::Unity::Collections::NativeArray_1<::System::Int32> bonepParentData; // 0x128
+		::Unity::Collections::NativeArray_1<::NPCCrowd::Ability::FTransformFragment> exportBoneTransformArray; // 0x120
 		::System::Byte _padding6[0x8];
-		::System::Int32 boneGPUMemeoryDataRequestFrame; // 0x138
-		::System::Boolean bIsWaitingBoneDataRequest; // 0x13C
-		::System::Boolean bIsAnimationDataModified; // 0x13D
-		::System::Boolean bIsTransformDataModified; // 0x13E
-		::System::Byte _padding7[0x1];
+		::Unity::Collections::NativeArray_1<::NPCCrowd::Animation::ClipAtlasOffsetData> clipAtlasOffsetsData; // 0x130
+		::System::Byte _padding7[0x8];
 		::System::Int32 instanceCount; // 0x140
-		::System::Int32 maxInstanceCount; // 0x144
-		::Unity::Collections::NativeArray_1<::UnityEngine::Matrix4x4> bakedAnimationData; // 0x148
-		::System::Byte _padding8[0x8];
-		::System::Boolean bIsDisableFrameLerp; // 0x158
-		::System::Boolean bIsCrowdAnimatorDataModified; // 0x159
-		::System::Byte _padding9[0x2];
-		::System::Int32 _lastSyncedAtlasVersion; // 0x15C
-		::Unity::Collections::NativeArray_1<::NPCCrowd::Ability::FTransformFragment> exportBoneTransformArray; // 0x160
+		::System::Int32 boneGPUMemeoryDataRequestFrame; // 0x144
+		::System::Int32 _visibleGPUAnimatorCount_k__BackingField; // 0x148
+		::System::Byte _padding8[0x4];
+		::Unity::Collections::NativeArray_1<::UnityEngine::Vector4> crowdAnimatorControllerData; // 0x150
+		::System::Byte _padding9[0x8];
+		::Unity::Collections::NativeArray_1<::System::Int32> exposedBoneIndexesArray; // 0x160
 		::System::Byte _padding10[0x8];
-		::Unity::Jobs::JobHandle dependentJob; // 0x170
-		::Unity::Collections::NativeArray_1<::System::Int32> exposedBoneIndexesArray; // 0x180
+		::UnityEngine::Rendering::AsyncGPUReadbackRequest boneGPUMemeoryDataRequest; // 0x170
+		::Unity::Collections::NativeArray_1<::UnityEngine::Vector4> animationData; // 0x180
 		::System::Byte _padding11[0x8];
-		::Unity::Collections::NativeArray_1<::NPCCrowd::Ability::FTransformFragment> exportBoneTransformArrayBakeUp; // 0x190
+		::Unity::Collections::NativeArray_1<::UnityEngine::Matrix4x4> bindPoses; // 0x190
+		::System::Byte _padding12[0x8];
+		::System::Boolean bIsAnimationDataModified; // 0x1A0
+		::System::Boolean bIsDisableFrameLerp; // 0x1A1
+		::System::Boolean bIsWaitingBoneDataRequest; // 0x1A2
+		::System::Boolean needsVisibleAnimationUpdate; // 0x1A3
+		::System::Int32 _lastSyncedAtlasVersion; // 0x1A4
 
 		::System::Void _ctor(::NPCCrowd::Animation::NPCCrowdAnimationData* inPrototype, ::NPCCrowd::Animation::NPCCPUAnimationGraphDataset* animationData)
 		{
@@ -146,6 +151,16 @@ namespace NPCCrowd::Animation
 		static ::System::Void _cctor()
 		{
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA__CCTOR_OFFSET))();
+		}
+
+		::System::Int32 get_visibleGPUAnimatorCount()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_GET_VISIBLEGPUANIMATORCOUNT_OFFSET))(this);
+		}
+
+		::System::Void set_visibleGPUAnimatorCount(::System::Int32 value)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_ANIMATION_NPCCROWDANIMATIONINSTANCERRUNTIMEDATA_SET_VISIBLEGPUANIMATORCOUNT_OFFSET))(this, value);
 		}
 
 		::System::Boolean get_bUseClipGranularLoading()

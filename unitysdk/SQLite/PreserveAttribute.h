@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SQLITE_PRESERVEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF2230)
+#define SQLITE_PRESERVEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2046C0E0)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int PreserveAttribute_TypeDefinitionIndex = 37048;
+	inline static constexpr unsigned int PreserveAttribute_TypeDefinitionIndex = 37966;
 
 	class PreserveAttribute : public ::System::Attribute
 	{

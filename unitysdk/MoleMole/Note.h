@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FPKDICGKPBC.h"
-#include "unitysdk/HMPPOPMFAEI.h"
+#include "unitysdk/AKIDBEDILLH.h"
+#include "unitysdk/BDNJNFBGGJE.h"
 #include "unitysdk/MoleMole/Config/MusicBattleMarkerNodeType.h"
 #include "unitysdk/MoleMole/AttackMarkerType.h"
 #include "unitysdk/System/Object.h"
@@ -9,20 +9,20 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_NOTE_GET_HASEND_OFFSET UNITYSDK_OFFSET(0x1249B4D0)
-#define MOLEMOLE_NOTE_GET_TIMEOFFSETSECONDS_OFFSET UNITYSDK_OFFSET(0x1249B4C0)
-#define MOLEMOLE_NOTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1249B4F0)
+#define MOLEMOLE_NOTE_GET_HASEND_OFFSET UNITYSDK_OFFSET(0x14811500)
+#define MOLEMOLE_NOTE_GET_TIMEOFFSETSECONDS_OFFSET UNITYSDK_OFFSET(0x148114F0)
+#define MOLEMOLE_NOTE__CTOR_OFFSET UNITYSDK_OFFSET(0x14811520)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int Note_TypeDefinitionIndex = 80213;
+	inline static constexpr unsigned int Note_TypeDefinitionIndex = 72307;
 
 	class Note : public ::System::Object
 	{
 	public:
 		::System::String* TrackId; // 0x10
-		::HMPPOPMFAEI Type; // 0x18
-		::FPKDICGKPBC Direction; // 0x1C
+		::BDNJNFBGGJE Type; // 0x18
+		::AKIDBEDILLH Direction; // 0x1C
 		::System::Double Beat; // 0x20
 		::System::Int32 TimeOffsetMs; // 0x28
 		::System::Byte _padding0[0x4];

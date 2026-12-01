@@ -5,12 +5,12 @@
 
 namespace MoleMole { class UITowerDefenseLevelPageController; }
 
-#define MOLEMOLE_UITOWERDEFENSELEVELPAGECONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13BBC580)
-#define MOLEMOLE_UITOWERDEFENSELEVELPAGECONTROLLER___C__DISPLAYCLASS23_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x13BBC590)
+#define MOLEMOLE_UITOWERDEFENSELEVELPAGECONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18752060)
+#define MOLEMOLE_UITOWERDEFENSELEVELPAGECONTROLLER___C__DISPLAYCLASS23_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x18752070)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITowerDefenseLevelPageController___c__DisplayClass23_0_TypeDefinitionIndex = 45987;
+	inline static constexpr unsigned int UITowerDefenseLevelPageController___c__DisplayClass23_0_TypeDefinitionIndex = 42677;
 
 	class UITowerDefenseLevelPageController___c__DisplayClass23_0 : public ::System::Object
 	{

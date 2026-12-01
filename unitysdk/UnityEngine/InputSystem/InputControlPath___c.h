@@ -6,24 +6,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F003840)
-#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F003880)
-#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH___C__TRYGETDEVICEUSAGES_B__9_0_OFFSET UNITYSDK_OFFSET(0x1F003890)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x2067BBB0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH___C__CTOR_OFFSET UNITYSDK_OFFSET(0x2067BBF0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTCONTROLPATH___C__TRYGETDEVICEUSAGES_B__9_0_OFFSET UNITYSDK_OFFSET(0x2067BC00)
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputControlPath___c_TypeDefinitionIndex = 31692;
+	inline static constexpr unsigned int InputControlPath___c_TypeDefinitionIndex = 32600;
 
 	class InputControlPath___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(InputControlPath___c_TypeDefinitionIndex)->GetStaticField(0x28A30);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(InputControlPath___c_TypeDefinitionIndex)->GetStaticField(0x29E20);
 		}
 		static ::System::Func_2<::UnityEngine::InputSystem::Utilities::Substring, ::System::String*>** StaticGet___9__9_0()
 		{
-			return (::System::Func_2<::UnityEngine::InputSystem::Utilities::Substring, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(InputControlPath___c_TypeDefinitionIndex)->GetStaticField(0x28A38);
+			return (::System::Func_2<::UnityEngine::InputSystem::Utilities::Substring, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(InputControlPath___c_TypeDefinitionIndex)->GetStaticField(0x29E28);
 		}
 
 		static ::System::Void _cctor()

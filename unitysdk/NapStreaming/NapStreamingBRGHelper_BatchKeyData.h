@@ -7,11 +7,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define NAPSTREAMING_NAPSTREAMINGBRGHELPER_BATCHKEYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x106051E0)
+#define NAPSTREAMING_NAPSTREAMINGBRGHELPER_BATCHKEYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x120C6A00)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int NapStreamingBRGHelper_BatchKeyData_TypeDefinitionIndex = 59221;
+	inline static constexpr unsigned int NapStreamingBRGHelper_BatchKeyData_TypeDefinitionIndex = 86905;
 
 	class NapStreamingBRGHelper_BatchKeyData : public ::System::Object
 	{

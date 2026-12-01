@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPRENDEREVENTPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1C986DD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPRENDEREVENTPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB894B0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int NapRenderEventProxy_TypeDefinitionIndex = 27091;
+	inline static constexpr unsigned int NapRenderEventProxy_TypeDefinitionIndex = 27632;
 
 	class NapRenderEventProxy : public ::UnityEngine::MonoBehaviour
 	{

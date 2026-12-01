@@ -6,7 +6,7 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CheckVariable_1_TypeDefinitionIndex = 29778;
+	inline static constexpr unsigned int CheckVariable_1_TypeDefinitionIndex = 30277;
 
 	template <typename T>
 	class CheckVariable_1 : public ::NodeCanvas::Framework::ConditionTask

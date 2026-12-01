@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define CINEMACHINE_CINEMACHINESTORYBOARD__CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD9040)
+#define CINEMACHINE_CINEMACHINESTORYBOARD__CTOR_OFFSET UNITYSDK_OFFSET(0x2123C630)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineStoryboard_TypeDefinitionIndex = 34228;
+	inline static constexpr unsigned int CinemachineStoryboard_TypeDefinitionIndex = 35136;
 
 	class CinemachineStoryboard : public ::UnityEngine::MonoBehaviour
 	{

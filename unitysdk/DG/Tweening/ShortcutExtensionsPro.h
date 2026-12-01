@@ -9,12 +9,12 @@ namespace DG::Tweening { class Tweener; }
 namespace UnityEngine { class Rigidbody; }
 namespace UnityEngine { class Transform; }
 
-#define DG_TWEENING_SHORTCUTEXTENSIONSPRO_DOSPIRAL_1_OFFSET UNITYSDK_OFFSET(0x1FF8E4B0)
-#define DG_TWEENING_SHORTCUTEXTENSIONSPRO_DOSPIRAL_OFFSET UNITYSDK_OFFSET(0x1FF8E100)
+#define DG_TWEENING_SHORTCUTEXTENSIONSPRO_DOSPIRAL_1_OFFSET UNITYSDK_OFFSET(0x217056B0)
+#define DG_TWEENING_SHORTCUTEXTENSIONSPRO_DOSPIRAL_OFFSET UNITYSDK_OFFSET(0x21705300)
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int ShortcutExtensionsPro_TypeDefinitionIndex = 34683;
+	inline static constexpr unsigned int ShortcutExtensionsPro_TypeDefinitionIndex = 35591;
 
 	class ShortcutExtensionsPro : public ::System::Object
 	{

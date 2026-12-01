@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int Vector3Range_TypeDefinitionIndex = 40443;
+	inline static constexpr unsigned int Vector3Range_TypeDefinitionIndex = 75639;
 
 	struct alignas(4) Vector3Range
 	{

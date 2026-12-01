@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIMindscapeWidgetController; }
 
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___C__DISPLAYCLASS109_0__CTOR_OFFSET UNITYSDK_OFFSET(0x183F7D90)
-#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___C__DISPLAYCLASS109_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x183F7DA0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___C__DISPLAYCLASS109_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4BB7E0)
+#define MOLEMOLE_UIMINDSCAPEWIDGETCONTROLLER___C__DISPLAYCLASS109_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1B4BB7F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMindscapeWidgetController___c__DisplayClass109_0_TypeDefinitionIndex = 40356;
+	inline static constexpr unsigned int UIMindscapeWidgetController___c__DisplayClass109_0_TypeDefinitionIndex = 73384;
 
 	class UIMindscapeWidgetController___c__DisplayClass109_0 : public ::System::Object
 	{

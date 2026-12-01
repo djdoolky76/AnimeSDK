@@ -4,7 +4,7 @@
 
 namespace FxResources::System::Buffers
 {
-	inline static constexpr unsigned int SR_TypeDefinitionIndex = 6529;
+	inline static constexpr unsigned int SR_TypeDefinitionIndex = 6532;
 
 	class SR : public ::System::Object
 	{

@@ -4,20 +4,20 @@
 
 namespace UnrealTypes { class ICppStructOps; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYTASKINSTANCEDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xE786CA0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYTASKINSTANCEDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0xE786CE0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYTASKINSTANCEDATA___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xE786CF0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYTASKINSTANCEDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x11F57F30)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYTASKINSTANCEDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x11F57F70)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DELAYTASKINSTANCEDATA___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x11F57F80)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_DelayTaskInstanceData___c_TypeDefinitionIndex = 40902;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_DelayTaskInstanceData___c_TypeDefinitionIndex = 56444;
 
 	class RegistrationInfo_ScriptStruct_DelayTaskInstanceData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DelayTaskInstanceData___c_TypeDefinitionIndex)->GetStaticField(0x3F770);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DelayTaskInstanceData___c_TypeDefinitionIndex)->GetStaticField(0x429A0);
 		}
 
 		static ::System::Void _cctor()

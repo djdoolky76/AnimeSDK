@@ -6,7 +6,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int DamageDecalData_TypeDefinitionIndex = 66790;
+	inline static constexpr unsigned int DamageDecalData_TypeDefinitionIndex = 88706;
 
 	struct alignas(4) DamageDecalData
 	{

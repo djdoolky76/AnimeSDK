@@ -9,28 +9,28 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1A0907F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1A090960)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1A0909C0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1A090970)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1A0907E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0907D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1953A210)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1953A380)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1953A3E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1953A390)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1953A200)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDTRIGGERANIMEVENTNODE__WAITTRIGGER_D__5__CTOR_OFFSET UNITYSDK_OFFSET(0x1953A1F0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDTriggerAnimEventNode__WaitTrigger_d__5_TypeDefinitionIndex = 57430;
+	inline static constexpr unsigned int LDTriggerAnimEventNode__WaitTrigger_d__5_TypeDefinitionIndex = 63680;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5>
 	class LDTriggerAnimEventNode__WaitTrigger_d__5 : public ::System::Object
 	{
 	public:
-		::System::Object* __2__current; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Single>* FloatParam; // 0x18
-		::MoleMole::FlowCanvas::Nodes::EntitySaveDataMap* enitytMap; // 0x20
-		::MoleMole::Battle::Entity* entity; // 0x28
-		::System::Collections::Generic::List_1<::System::String*>* TriggerParam; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* IntParam; // 0x38
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Boolean>* BoolParam; // 0x40
+		::MoleMole::FlowCanvas::Nodes::EntitySaveDataMap* enitytMap; // 0x10
+		::System::Collections::Generic::List_1<::System::String*>* TriggerParam; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* IntParam; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Boolean>* BoolParam; // 0x28
+		::MoleMole::Battle::Entity* entity; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Single>* FloatParam; // 0x38
+		::System::Object* __2__current; // 0x40
 		::MoleMole::FlowCanvas::Nodes::LDTriggerAnimEventNode* __4__this; // 0x48
 		::System::Single delay; // 0x50
 		::System::Int32 __1__state; // 0x54

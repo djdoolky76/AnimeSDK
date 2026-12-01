@@ -3,13 +3,13 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventWriteAIParamEntry_ParaType_TypeDefinitionIndex = 57543;
+	inline static constexpr unsigned int AnimatorEventWriteAIParamEntry_ParaType_TypeDefinitionIndex = 50654;
 
 	enum class AnimatorEventWriteAIParamEntry_ParaType : ::System::Int32
 	{
-		String = 2,
 		Int = 1,
-		Float = 0,
 		Bool = 3,
+		String = 2,
+		Float = 0,
 	};
 }

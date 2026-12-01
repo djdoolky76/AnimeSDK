@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB_MeshPivotLocation_TypeDefinitionIndex = 96246;
+	inline static constexpr unsigned int MB_MeshPivotLocation_TypeDefinitionIndex = 100292;
 
 	enum class MB_MeshPivotLocation : ::System::Int32
 	{

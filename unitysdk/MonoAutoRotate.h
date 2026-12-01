@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MONOAUTOROTATE_START_OFFSET UNITYSDK_OFFSET(0x18C3FF30)
-#define MONOAUTOROTATE_UPDATE_OFFSET UNITYSDK_OFFSET(0x18C3FF90)
-#define MONOAUTOROTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x18C400B0)
+#define MONOAUTOROTATE_START_OFFSET UNITYSDK_OFFSET(0x1B1D6880)
+#define MONOAUTOROTATE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1B1D68E0)
+#define MONOAUTOROTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B1D6A00)
 
-inline static constexpr unsigned int MonoAutoRotate_TypeDefinitionIndex = 73311;
+inline static constexpr unsigned int MonoAutoRotate_TypeDefinitionIndex = 50446;
 
 class MonoAutoRotate : public ::UnityEngine::MonoBehaviour
 {

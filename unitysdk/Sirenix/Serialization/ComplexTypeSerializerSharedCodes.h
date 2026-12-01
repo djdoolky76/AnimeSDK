@@ -8,12 +8,12 @@ namespace Sirenix::Serialization { class IDataReader; }
 namespace Sirenix::Serialization { class IDataWriter; }
 namespace System { class String; }
 
-#define SIRENIX_SERIALIZATION_COMPLEXTYPESERIALIZERSHAREDCODES_READVALUE_OFFSET UNITYSDK_OFFSET(0x1F8557C0)
-#define SIRENIX_SERIALIZATION_COMPLEXTYPESERIALIZERSHAREDCODES_WRITEVALUE_OFFSET UNITYSDK_OFFSET(0x1F85A330)
+#define SIRENIX_SERIALIZATION_COMPLEXTYPESERIALIZERSHAREDCODES_READVALUE_OFFSET UNITYSDK_OFFSET(0x20F98C50)
+#define SIRENIX_SERIALIZATION_COMPLEXTYPESERIALIZERSHAREDCODES_WRITEVALUE_OFFSET UNITYSDK_OFFSET(0x20F9D7C0)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int ComplexTypeSerializerSharedCodes_TypeDefinitionIndex = 7556;
+	inline static constexpr unsigned int ComplexTypeSerializerSharedCodes_TypeDefinitionIndex = 7561;
 
 	class ComplexTypeSerializerSharedCodes : public ::System::Object
 	{

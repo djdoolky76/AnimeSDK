@@ -3,7 +3,7 @@
 
 namespace ClipperLib
 {
-	inline static constexpr unsigned int EdgeSide_TypeDefinitionIndex = 32873;
+	inline static constexpr unsigned int EdgeSide_TypeDefinitionIndex = 33781;
 
 	enum class EdgeSide : ::System::Int32
 	{

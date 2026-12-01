@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_ATTACKPATTERNMORPHBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x18B8BED0)
+#define MOLEMOLE_CONFIG_ATTACKPATTERNMORPHBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x18C98E10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AttackPatternMorphBase_TypeDefinitionIndex = 91046;
+	inline static constexpr unsigned int AttackPatternMorphBase_TypeDefinitionIndex = 75565;
 
 	class AttackPatternMorphBase : public ::System::Object
 	{

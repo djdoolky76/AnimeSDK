@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIActivityExchangeDialogPopWindowController; }
 
-#define MOLEMOLE_UIACTIVITYEXCHANGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19F8BC50)
-#define MOLEMOLE_UIACTIVITYEXCHANGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_0__DOBUY_B__0_OFFSET UNITYSDK_OFFSET(0x19F8BC60)
+#define MOLEMOLE_UIACTIVITYEXCHANGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D30F460)
+#define MOLEMOLE_UIACTIVITYEXCHANGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_0__DOBUY_B__0_OFFSET UNITYSDK_OFFSET(0x1D30F470)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityExchangeDialogPopWindowController___c__DisplayClass19_0_TypeDefinitionIndex = 69110;
+	inline static constexpr unsigned int UIActivityExchangeDialogPopWindowController___c__DisplayClass19_0_TypeDefinitionIndex = 77565;
 
 	class UIActivityExchangeDialogPopWindowController___c__DisplayClass19_0 : public ::System::Object
 	{

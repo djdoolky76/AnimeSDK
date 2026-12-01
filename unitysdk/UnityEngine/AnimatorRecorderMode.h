@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimatorRecorderMode_TypeDefinitionIndex = 6629;
+	inline static constexpr unsigned int AnimatorRecorderMode_TypeDefinitionIndex = 6632;
 
 	enum class AnimatorRecorderMode : ::System::Int32
 	{

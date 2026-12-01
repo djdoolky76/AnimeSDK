@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SafeObjectPoolInstanceWithSlowGenericNew_1_TypeDefinitionIndex = 8269;
+	inline static constexpr unsigned int SafeObjectPoolInstanceWithSlowGenericNew_1_TypeDefinitionIndex = 8132;
 
 	template <typename T>
 	class SafeObjectPoolInstanceWithSlowGenericNew_1

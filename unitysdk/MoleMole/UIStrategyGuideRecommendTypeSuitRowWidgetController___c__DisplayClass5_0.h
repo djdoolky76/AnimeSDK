@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UISTRATEGYGUIDERECOMMENDTYPESUITROWWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14814C80)
+#define MOLEMOLE_UISTRATEGYGUIDERECOMMENDTYPESUITROWWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A860FC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuideRecommendTypeSuitRowWidgetController___c__DisplayClass5_0_TypeDefinitionIndex = 53728;
+	inline static constexpr unsigned int UIStrategyGuideRecommendTypeSuitRowWidgetController___c__DisplayClass5_0_TypeDefinitionIndex = 57657;
 
 	class UIStrategyGuideRecommendTypeSuitRowWidgetController___c__DisplayClass5_0 : public ::System::Object
 	{

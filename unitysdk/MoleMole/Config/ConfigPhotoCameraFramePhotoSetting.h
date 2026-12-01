@@ -1,25 +1,25 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/CAIMBOBMNGA.h"
+#include "unitysdk/MIOFBEBFGPD.h"
 #include "unitysdk/System/Object.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGPHOTOCAMERAFRAMEPHOTOSETTING__CCTOR_OFFSET UNITYSDK_OFFSET(0x16418D40)
-#define MOLEMOLE_CONFIG_CONFIGPHOTOCAMERAFRAMEPHOTOSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x16418D20)
+#define MOLEMOLE_CONFIG_CONFIGPHOTOCAMERAFRAMEPHOTOSETTING__CCTOR_OFFSET UNITYSDK_OFFSET(0x175FFD40)
+#define MOLEMOLE_CONFIG_CONFIGPHOTOCAMERAFRAMEPHOTOSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x175FFD20)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPhotoCameraFramePhotoSetting_TypeDefinitionIndex = 68351;
+	inline static constexpr unsigned int ConfigPhotoCameraFramePhotoSetting_TypeDefinitionIndex = 58552;
 
 	class ConfigPhotoCameraFramePhotoSetting : public ::System::Object
 	{
 	public:
 		static ::MoleMole::Config::ConfigPhotoCameraFramePhotoSetting** StaticGet_Default()
 		{
-			return (::MoleMole::Config::ConfigPhotoCameraFramePhotoSetting**)Il2CppClass::FromTypeDefinitionIndex(ConfigPhotoCameraFramePhotoSetting_TypeDefinitionIndex)->GetStaticField(0x39010);
+			return (::MoleMole::Config::ConfigPhotoCameraFramePhotoSetting**)Il2CppClass::FromTypeDefinitionIndex(ConfigPhotoCameraFramePhotoSetting_TypeDefinitionIndex)->GetStaticField(0x3C1C0);
 		}
-		::CAIMBOBMNGA SaveMode; // 0x10
+		::MIOFBEBFGPD SaveMode; // 0x10
 		::System::Single PhotoShowScale; // 0x14
 		::System::String* InnerEdgeName; // 0x18
 		::System::String* OuterEdgeName; // 0x20

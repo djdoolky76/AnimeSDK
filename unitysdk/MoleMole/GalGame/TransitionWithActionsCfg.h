@@ -5,7 +5,7 @@
 #include "unitysdk/ProtoScript/TimePeriodType.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-#include "unitysdk/KMEBHGEGMLM.h"
+#include "unitysdk/IGCGCOKCKNJ.h"
 
 namespace MoleMole::GalGame { class DynamicObjectModifyActiveCfg; }
 namespace MoleMole::GalGame { class MainCityChatCameraParam; }
@@ -19,13 +19,13 @@ namespace MoleMole::GalGame { class TagStringPair; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_GALGAME_TRANSITIONWITHACTIONSCFG_CREATTIMECFG_OFFSET UNITYSDK_OFFSET(0x1357E220)
-#define MOLEMOLE_GALGAME_TRANSITIONWITHACTIONSCFG_POSTSOUNDEVENT_OFFSET UNITYSDK_OFFSET(0x1357E2A0)
-#define MOLEMOLE_GALGAME_TRANSITIONWITHACTIONSCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x1357E2E0)
+#define MOLEMOLE_GALGAME_TRANSITIONWITHACTIONSCFG_CREATTIMECFG_OFFSET UNITYSDK_OFFSET(0x151018E0)
+#define MOLEMOLE_GALGAME_TRANSITIONWITHACTIONSCFG_POSTSOUNDEVENT_OFFSET UNITYSDK_OFFSET(0x15101960)
+#define MOLEMOLE_GALGAME_TRANSITIONWITHACTIONSCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x151019A0)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int TransitionWithActionsCfg_TypeDefinitionIndex = 79012;
+	inline static constexpr unsigned int TransitionWithActionsCfg_TypeDefinitionIndex = 42057;
 
 	class TransitionWithActionsCfg : public ::System::Object
 	{
@@ -97,9 +97,9 @@ namespace MoleMole::GalGame
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_TRANSITIONWITHACTIONSCFG__CTOR_OFFSET))(this);
 		}
 
-		::KMEBHGEGMLM CreatTimeCfg()
+		::IGCGCOKCKNJ CreatTimeCfg()
 		{
-			return ((::KMEBHGEGMLM(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_TRANSITIONWITHACTIONSCFG_CREATTIMECFG_OFFSET))(this);
+			return ((::IGCGCOKCKNJ(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_TRANSITIONWITHACTIONSCFG_CREATTIMECFG_OFFSET))(this);
 		}
 
 		::System::Void PostSoundEvent()

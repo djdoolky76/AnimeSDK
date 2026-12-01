@@ -9,21 +9,21 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine::Rendering::Universal::Internal { class BakedPointShadowAtlas; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWLIGHTBAKER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1E36A110)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWLIGHTBAKER_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1E36A440)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWLIGHTBAKER_PUSHVALUETOLIGHT_OFFSET UNITYSDK_OFFSET(0x1E36A160)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWLIGHTBAKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E36A490)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWLIGHTBAKER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1F76D1B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWLIGHTBAKER_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1F76D4E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWLIGHTBAKER_PUSHVALUETOLIGHT_OFFSET UNITYSDK_OFFSET(0x1F76D200)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_BAKEDPOINTSHADOWLIGHTBAKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F76D530)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int BakedPointShadowLightBaker_TypeDefinitionIndex = 26581;
+	inline static constexpr unsigned int BakedPointShadowLightBaker_TypeDefinitionIndex = 28106;
 
 	class BakedPointShadowLightBaker : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		static ::UnityEngine::Rendering::Universal::Internal::BakedPointShadowLightBaker** StaticGet_instance()
 		{
-			return (::UnityEngine::Rendering::Universal::Internal::BakedPointShadowLightBaker**)Il2CppClass::FromTypeDefinitionIndex(BakedPointShadowLightBaker_TypeDefinitionIndex)->GetStaticField(0x24850);
+			return (::UnityEngine::Rendering::Universal::Internal::BakedPointShadowLightBaker**)Il2CppClass::FromTypeDefinitionIndex(BakedPointShadowLightBaker_TypeDefinitionIndex)->GetStaticField(0x25C40);
 		}
 		::System::String* outputAssetPath; // 0x18
 		::System::String* outputAssetFileName; // 0x20

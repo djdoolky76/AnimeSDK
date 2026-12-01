@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define MOLEMOLE_AUDIO_LBEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x19218070)
+#define MOLEMOLE_AUDIO_LBEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1492F730)
 
 namespace MoleMole::Audio
 {
-	inline static constexpr unsigned int LbeAsset_TypeDefinitionIndex = 45781;
+	inline static constexpr unsigned int LbeAsset_TypeDefinitionIndex = 55665;
 
 	class LbeAsset : public ::UnityEngine::ScriptableObject
 	{

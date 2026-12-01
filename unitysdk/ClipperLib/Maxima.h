@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CLIPPERLIB_MAXIMA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E608750)
+#define CLIPPERLIB_MAXIMA__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCBC6F0)
 
 namespace ClipperLib
 {
-	inline static constexpr unsigned int Maxima_TypeDefinitionIndex = 32880;
+	inline static constexpr unsigned int Maxima_TypeDefinitionIndex = 33788;
 
 	class Maxima : public ::System::Object
 	{

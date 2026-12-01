@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class FJIFILPGMCF;
+class DJFLDAODCKC;
 
-#define MOLEMOLE_UIRIDUSGOTBOOPASSIVESKILLSIMPLEWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17D824B0)
+#define MOLEMOLE_UIRIDUSGOTBOOPASSIVESKILLSIMPLEWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A293B30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRidusGotBooPassiveSkillSimpleWidgetControllerContext_TypeDefinitionIndex = 46282;
+	inline static constexpr unsigned int UIRidusGotBooPassiveSkillSimpleWidgetControllerContext_TypeDefinitionIndex = 83738;
 
 	class UIRidusGotBooPassiveSkillSimpleWidgetControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::FJIFILPGMCF* template_; // 0x28
+		::DJFLDAODCKC* template_; // 0x28
 
 		::System::Void _ctor()
 		{

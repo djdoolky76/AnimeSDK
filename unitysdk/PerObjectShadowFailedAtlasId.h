@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define PEROBJECTSHADOWFAILEDATLASID__CTOR_OFFSET UNITYSDK_OFFSET(0x3D9940)
+#define PEROBJECTSHADOWFAILEDATLASID__CTOR_OFFSET UNITYSDK_OFFSET(0x3BFDC0)
 
-inline static constexpr unsigned int PerObjectShadowFailedAtlasId_TypeDefinitionIndex = 26292;
+inline static constexpr unsigned int PerObjectShadowFailedAtlasId_TypeDefinitionIndex = 27142;
 
 struct alignas(4) PerObjectShadowFailedAtlasId
 {

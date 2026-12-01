@@ -4,7 +4,7 @@
 
 namespace System::Net::Http::Headers
 {
-	inline static constexpr unsigned int Parser_TypeDefinitionIndex = 26097;
+	inline static constexpr unsigned int Parser_TypeDefinitionIndex = 26923;
 
 	class Parser : public ::System::Object
 	{

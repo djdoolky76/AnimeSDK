@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class GLGJAGLDGDM;
+
+#define FKKFMIHABKA_AMOGLCALBEL_OFFSET UNITYSDK_OFFSET(0x13873C10)
+#define FKKFMIHABKA_JIDBKOGHICD_OFFSET UNITYSDK_OFFSET(0x13873DF0)
+#define FKKFMIHABKA_LMIADFDBFCD_OFFSET UNITYSDK_OFFSET(0x13873D80)
+#define FKKFMIHABKA_LPOGMLABGEM_OFFSET UNITYSDK_OFFSET(0x13873F60)
+
+inline static constexpr unsigned int FKKFMIHABKA_TypeDefinitionIndex = 80402;
+
+class FKKFMIHABKA : public ::System::Object
+{
+public:
+	static ::System::Boolean AMOGLCALBEL(::GLGJAGLDGDM* PHHDCIKMJBO)
+	{
+		return ((::System::Boolean(*)(::GLGJAGLDGDM*))((::PBYTE)hIl2Cpp + FKKFMIHABKA_AMOGLCALBEL_OFFSET))(PHHDCIKMJBO);
+	}
+
+	static ::System::Boolean JIDBKOGHICD(::GLGJAGLDGDM* PHHDCIKMJBO)
+	{
+		return ((::System::Boolean(*)(::GLGJAGLDGDM*))((::PBYTE)hIl2Cpp + FKKFMIHABKA_JIDBKOGHICD_OFFSET))(PHHDCIKMJBO);
+	}
+
+	static ::System::Boolean LMIADFDBFCD(::GLGJAGLDGDM* PHHDCIKMJBO)
+	{
+		return ((::System::Boolean(*)(::GLGJAGLDGDM*))((::PBYTE)hIl2Cpp + FKKFMIHABKA_LMIADFDBFCD_OFFSET))(PHHDCIKMJBO);
+	}
+
+	static ::System::Boolean LPOGMLABGEM(::GLGJAGLDGDM* PHHDCIKMJBO)
+	{
+		return ((::System::Boolean(*)(::GLGJAGLDGDM*))((::PBYTE)hIl2Cpp + FKKFMIHABKA_LPOGMLABGEM_OFFSET))(PHHDCIKMJBO);
+	}
+};

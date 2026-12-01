@@ -5,16 +5,16 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class MGBBDIIJPFJ;
+class HCGPJGBFIAC;
 namespace UnityEngine { class Collider; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem_CollisionCandidate_TypeDefinitionIndex = 56737;
+	inline static constexpr unsigned int PinballSubsystem_CollisionCandidate_TypeDefinitionIndex = 69704;
 
 	struct alignas(8) PinballSubsystem_CollisionCandidate
 	{
-		::MGBBDIIJPFJ* Other; // 0x10
+		::HCGPJGBFIAC* Other; // 0x10
 		::UnityEngine::Collider* Collider; // 0x18
 		::System::Int32 ColliderInstanceId; // 0x20
 		::System::Single NormalizedTime; // 0x24

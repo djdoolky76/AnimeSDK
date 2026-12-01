@@ -5,12 +5,12 @@
 
 namespace MiHoYo::SDK::Win { class SecondRealName; }
 
-#define MIHOYO_SDK_WIN_SECONDREALNAME___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF4E820)
-#define MIHOYO_SDK_WIN_SECONDREALNAME___C__DISPLAYCLASS25_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1CF4E830)
+#define MIHOYO_SDK_WIN_SECONDREALNAME___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E32E320)
+#define MIHOYO_SDK_WIN_SECONDREALNAME___C__DISPLAYCLASS25_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1E32E330)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int SecondRealName___c__DisplayClass25_0_TypeDefinitionIndex = 20847;
+	inline static constexpr unsigned int SecondRealName___c__DisplayClass25_0_TypeDefinitionIndex = 21439;
 
 	class SecondRealName___c__DisplayClass25_0 : public ::System::Object
 	{

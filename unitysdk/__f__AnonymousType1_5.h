@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int __f__AnonymousType1_5_TypeDefinitionIndex = 37583;
+inline static constexpr unsigned int __f__AnonymousType1_5_TypeDefinitionIndex = 38489;
 
 template <typename T1, typename T2, typename T3, typename T4, typename T5>
 class __f__AnonymousType1_5 : public ::System::Object

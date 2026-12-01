@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::Windows::OS::Channel
 {
-	inline static constexpr unsigned int DiscordKibanaEvent_TypeDefinitionIndex = 19629;
+	inline static constexpr unsigned int DiscordKibanaEvent_TypeDefinitionIndex = 20203;
 
 	class DiscordKibanaEvent : public ::System::Object
 	{

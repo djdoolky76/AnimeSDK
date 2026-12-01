@@ -3,7 +3,7 @@
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int CurveMoveComponent_Config_MoveDirection_TypeDefinitionIndex = 74204;
+	inline static constexpr unsigned int CurveMoveComponent_Config_MoveDirection_TypeDefinitionIndex = 56552;
 
 	enum class CurveMoveComponent_Config_MoveDirection : ::System::Int32
 	{

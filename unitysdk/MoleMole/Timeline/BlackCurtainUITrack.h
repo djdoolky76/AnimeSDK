@@ -6,13 +6,13 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x131287A0)
-#define MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK_LGAGFNHGIGH_OFFSET UNITYSDK_OFFSET(0x13128960)
-#define MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x13128900)
+#define MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x17D6F800)
+#define MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK_IMCKPDEGIGJ_OFFSET UNITYSDK_OFFSET(0x17D6F9C0)
+#define MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x17D6F960)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int BlackCurtainUITrack_TypeDefinitionIndex = 85616;
+	inline static constexpr unsigned int BlackCurtainUITrack_TypeDefinitionIndex = 70905;
 
 	class BlackCurtainUITrack : public ::UnityEngine::Timeline::TrackAsset
 	{
@@ -22,14 +22,14 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK__CTOR_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreateTrackMixer(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* NJOAJLDJCCJ, ::System::Int32 BMHCCJPEFPI)
+		::UnityEngine::Playables::Playable CreateTrackMixer(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* GMMOMGHMCJI, ::System::Int32 KBPFFPAINDC)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK_CREATETRACKMIXER_OFFSET))(this, MHPNGBGGMMN, NJOAJLDJCCJ, BMHCCJPEFPI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK_CREATETRACKMIXER_OFFSET))(this, EEMMJIIDEIO, GMMOMGHMCJI, KBPFFPAINDC);
 		}
 
-		::UnityEngine::Playables::Playable LGAGFNHGIGH(::UnityEngine::Playables::PlayableGraph MIALFKCCCPI, ::UnityEngine::GameObject* KMGKAIDEIBA, ::System::Int32 FDHMCIFPNCK)
+		::UnityEngine::Playables::Playable IMCKPDEGIGJ(::UnityEngine::Playables::PlayableGraph JHCNJMPAMGC, ::UnityEngine::GameObject* HKHKMBJKEBI, ::System::Int32 JCDFFNBNOJL)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK_LGAGFNHGIGH_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA, FDHMCIFPNCK);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_BLACKCURTAINUITRACK_IMCKPDEGIGJ_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
 		}
 	};
 }

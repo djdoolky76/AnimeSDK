@@ -6,7 +6,7 @@
 
 namespace UnityEngine::NAPBatch
 {
-	inline static constexpr unsigned int MaterialBatchThreadItem_TypeDefinitionIndex = 6140;
+	inline static constexpr unsigned int MaterialBatchThreadItem_TypeDefinitionIndex = 6143;
 
 	struct alignas(4) MaterialBatchThreadItem
 	{

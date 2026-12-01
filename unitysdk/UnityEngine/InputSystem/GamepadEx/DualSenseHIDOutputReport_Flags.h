@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::GamepadEx
 {
-	inline static constexpr unsigned int DualSenseHIDOutputReport_Flags_TypeDefinitionIndex = 37736;
+	inline static constexpr unsigned int DualSenseHIDOutputReport_Flags_TypeDefinitionIndex = 38654;
 
 	enum class DualSenseHIDOutputReport_Flags : ::System::Int32
 	{

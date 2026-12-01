@@ -1,0 +1,84 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class HMFKLNIKKFM;
+
+#define HGGAIAEDMGM_DGOPHPDMBAJ_OFFSET UNITYSDK_OFFSET(0x15C9F180)
+#define HGGAIAEDMGM_EBKNDCDKOGD_OFFSET UNITYSDK_OFFSET(0x15C9EC80)
+#define HGGAIAEDMGM_EFEKALLDKBK_OFFSET UNITYSDK_OFFSET(0x15C9F1C0)
+#define HGGAIAEDMGM_HGMBLJFBLLD_OFFSET UNITYSDK_OFFSET(0x15C9E760)
+#define HGGAIAEDMGM_MNHKPLJDGME_OFFSET UNITYSDK_OFFSET(0x15C9F250)
+#define HGGAIAEDMGM_NKCJKMBEJFH_OFFSET UNITYSDK_OFFSET(0x15C9E830)
+#define HGGAIAEDMGM_PGBLFOCICOM_OFFSET UNITYSDK_OFFSET(0x15C9F140)
+#define HGGAIAEDMGM_PKBFKEOLKMJ_OFFSET UNITYSDK_OFFSET(0x15C9F210)
+#define HGGAIAEDMGM_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x15C9E7A0)
+#define HGGAIAEDMGM_POLALEFBFPL_OFFSET UNITYSDK_OFFSET(0x15C9EEA0)
+#define HGGAIAEDMGM__CTOR_OFFSET UNITYSDK_OFFSET(0x15C9F0E0)
+
+inline static constexpr unsigned int HGGAIAEDMGM_TypeDefinitionIndex = 86747;
+
+class HGGAIAEDMGM
+{
+public:
+	::UnityEngine::Vector3 JIEOCACGGFN; // 0x70
+	::UnityEngine::Vector3 LBBHAPFGIJM; // 0x7C
+	::System::Boolean IKEJHAINNOF; // 0x88
+	::System::Boolean OJFNCOBLANK; // 0x89
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGGAIAEDMGM__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean HGMBLJFBLLD()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HGGAIAEDMGM_HGMBLJFBLLD_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + HGGAIAEDMGM_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::System::Boolean NKCJKMBEJFH()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HGGAIAEDMGM_NKCJKMBEJFH_OFFSET))(this);
+	}
+
+	::System::Void EBKNDCDKOGD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGGAIAEDMGM_EBKNDCDKOGD_OFFSET))(this);
+	}
+
+	::System::Void POLALEFBFPL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGGAIAEDMGM_POLALEFBFPL_OFFSET))(this);
+	}
+
+	::System::Boolean PGBLFOCICOM()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HGGAIAEDMGM_PGBLFOCICOM_OFFSET))(this);
+	}
+
+	::System::Void DGOPHPDMBAJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGGAIAEDMGM_DGOPHPDMBAJ_OFFSET))(this);
+	}
+
+	::System::Void EFEKALLDKBK(::GFFJFFCMDGN& JHCNJMPAMGC, ::HMFKLNIKKFM* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + HGGAIAEDMGM_EFEKALLDKBK_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::System::Void PKBFKEOLKMJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGGAIAEDMGM_PKBFKEOLKMJ_OFFSET))(this);
+	}
+
+	::System::Boolean MNHKPLJDGME()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HGGAIAEDMGM_MNHKPLJDGME_OFFSET))(this);
+	}
+};

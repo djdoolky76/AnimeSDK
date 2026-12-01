@@ -6,7 +6,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int DrawCloudParams_TypeDefinitionIndex = 5944;
+	inline static constexpr unsigned int DrawCloudParams_TypeDefinitionIndex = 5947;
 
 	struct alignas(8) DrawCloudParams
 	{

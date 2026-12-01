@@ -3,12 +3,12 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int EntityDieCheckType_TypeDefinitionIndex = 92168;
+	inline static constexpr unsigned int EntityDieCheckType_TypeDefinitionIndex = 40015;
 
 	enum class EntityDieCheckType : ::System::Int32
 	{
-		EntityDestroy = 1,
-		DeadShot = 2,
 		ZeroHp = 0,
+		DeadShot = 2,
+		EntityDestroy = 1,
 	};
 }

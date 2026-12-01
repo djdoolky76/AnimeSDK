@@ -5,7 +5,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int CallbackArray_1_TypeDefinitionIndex = 32109;
+	inline static constexpr unsigned int CallbackArray_1_TypeDefinitionIndex = 33017;
 
 	template <typename T>
 	struct alignas(8) CallbackArray_1

@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JAIDAAPFAGC.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+
+class CBLMHFEDBMB;
+class KLEAOGNADDK;
+template <typename T> class PALBHFKANAL_1;
+
+#define LIFPHGNHPKP_BHFHBKGLGOL_OFFSET UNITYSDK_OFFSET(0x12663020)
+#define LIFPHGNHPKP_BNAEBGCGAEL_OFFSET UNITYSDK_OFFSET(0x12663920)
+#define LIFPHGNHPKP_EMCHGGIJDOL_OFFSET UNITYSDK_OFFSET(0x12663570)
+#define LIFPHGNHPKP_LNNGJAIFIPB_OFFSET UNITYSDK_OFFSET(0x126632E0)
+#define LIFPHGNHPKP_PNBHMLFKHHK_OFFSET UNITYSDK_OFFSET(0x12663390)
+#define LIFPHGNHPKP__CTOR_OFFSET UNITYSDK_OFFSET(0x12663750)
+
+inline static constexpr unsigned int LIFPHGNHPKP_TypeDefinitionIndex = 49474;
+
+class LIFPHGNHPKP : public ::JAIDAAPFAGC
+{
+public:
+	::KLEAOGNADDK* MCGMLAJPFHM; // 0x18
+	::PALBHFKANAL_1<::System::Int32>* IBNAPLLHIID; // 0x20
+	::PALBHFKANAL_1<::System::Boolean>* ANICEEMPBLK; // 0x28
+	::PALBHFKANAL_1<::System::Int32>* JAPLOHJMHPC; // 0x30
+	::CBLMHFEDBMB* HCHODOIKKNI; // 0x38
+	::CBLMHFEDBMB* KEAKLMAMDJM; // 0x40
+	::PALBHFKANAL_1<::System::Boolean>* LIMJIMJDBCJ; // 0x48
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LIFPHGNHPKP__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BHFHBKGLGOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LIFPHGNHPKP_BHFHBKGLGOL_OFFSET))(this);
+	}
+
+	::System::Void LNNGJAIFIPB(::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + LIFPHGNHPKP_LNNGJAIFIPB_OFFSET))(this, AADBGMDGJPB);
+	}
+
+	::System::Void BNAEBGCGAEL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LIFPHGNHPKP_BNAEBGCGAEL_OFFSET))(this);
+	}
+
+	::System::Void PNBHMLFKHHK(::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + LIFPHGNHPKP_PNBHMLFKHHK_OFFSET))(this, AADBGMDGJPB);
+	}
+
+	::System::Void EMCHGGIJDOL(::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + LIFPHGNHPKP_EMCHGGIJDOL_OFFSET))(this, AADBGMDGJPB);
+	}
+};

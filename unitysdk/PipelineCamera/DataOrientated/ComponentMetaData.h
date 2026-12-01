@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define PIPELINECAMERA_DATAORIENTATED_COMPONENTMETADATA__CTOR_OFFSET UNITYSDK_OFFSET(0x368340)
+#define PIPELINECAMERA_DATAORIENTATED_COMPONENTMETADATA__CTOR_OFFSET UNITYSDK_OFFSET(0x386C60)
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int ComponentMetaData_TypeDefinitionIndex = 36403;
+	inline static constexpr unsigned int ComponentMetaData_TypeDefinitionIndex = 37321;
 
 	struct alignas(4) ComponentMetaData
 	{

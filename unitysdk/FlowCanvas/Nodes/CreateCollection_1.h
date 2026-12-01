@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CreateCollection_1_TypeDefinitionIndex = 29412;
+	inline static constexpr unsigned int CreateCollection_1_TypeDefinitionIndex = 31037;
 
 	template <typename T>
 	class CreateCollection_1 : public ::FlowCanvas::FlowNode

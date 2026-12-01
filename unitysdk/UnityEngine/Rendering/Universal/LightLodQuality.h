@@ -3,14 +3,14 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LightLodQuality_TypeDefinitionIndex = 26680;
+	inline static constexpr unsigned int LightLodQuality_TypeDefinitionIndex = 28081;
 
 	enum class LightLodQuality : ::System::Int32
 	{
-		Disable = -1,
-		Middle = 2,
 		Low = 3,
+		Middle = 2,
 		VeryHigh = 0,
 		High = 1,
+		Disable = -1,
 	};
 }

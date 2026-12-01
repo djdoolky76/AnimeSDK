@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_EXPHEIGHTFOGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA41FE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_EXPHEIGHTFOGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF685A0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ExpHeightFogConfig_TypeDefinitionIndex = 27128;
+	inline static constexpr unsigned int ExpHeightFogConfig_TypeDefinitionIndex = 28141;
 
 	class ExpHeightFogConfig : public ::System::Object
 	{

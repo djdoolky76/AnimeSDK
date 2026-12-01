@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/AkWwiseInitializationSettings_CommonPlatformSettings.h"
 
-#define AKMACSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFD2660)
+#define AKMACSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x2174A7F0)
 
-inline static constexpr unsigned int AkMacSettings_TypeDefinitionIndex = 33299;
+inline static constexpr unsigned int AkMacSettings_TypeDefinitionIndex = 34207;
 
 class AkMacSettings : public ::AkWwiseInitializationSettings_CommonPlatformSettings
 {

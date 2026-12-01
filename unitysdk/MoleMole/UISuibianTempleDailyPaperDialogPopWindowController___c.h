@@ -2,56 +2,56 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class GKGPNGFIMDA;
-class HLKFBHJONFL;
+class APFFMKAAONB;
+class HIGMILLCFKF;
 namespace System { class Action; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19C8D8F0)
-#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19C8D930)
-#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_10_OFFSET UNITYSDK_OFFSET(0x19C8DB80)
-#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_1_OFFSET UNITYSDK_OFFSET(0x19C8D940)
-#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_3_OFFSET UNITYSDK_OFFSET(0x19C8D9E0)
-#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_5_OFFSET UNITYSDK_OFFSET(0x19C8DD10)
-#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_8_OFFSET UNITYSDK_OFFSET(0x19C8D9D0)
-#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__REFRESHAUTOWORKTASK_B__23_0_OFFSET UNITYSDK_OFFSET(0x19C8DDA0)
+#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18FE0380)
+#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18FE03C0)
+#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_10_OFFSET UNITYSDK_OFFSET(0x18FE0610)
+#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_1_OFFSET UNITYSDK_OFFSET(0x18FE03D0)
+#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_3_OFFSET UNITYSDK_OFFSET(0x18FE0470)
+#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_5_OFFSET UNITYSDK_OFFSET(0x18FE07A0)
+#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_8_OFFSET UNITYSDK_OFFSET(0x18FE0460)
+#define MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__REFRESHAUTOWORKTASK_B__23_0_OFFSET UNITYSDK_OFFSET(0x18FE0830)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex = 46057;
+	inline static constexpr unsigned int UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex = 87610;
 
 	class UISuibianTempleDailyPaperDialogPopWindowController___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__10_8()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x356F0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37AD0);
 		}
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__10_3()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x356F8);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37AD8);
 		}
-		static ::UnityEngine::Events::UnityAction** StaticGet___9__10_5()
+		static ::System::Action** StaticGet___9__10_8()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x35700);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37AE0);
 		}
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::APFFMKAAONB*, ::System::Int32>** StaticGet___9__23_0()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x35708);
+			return (::System::Func_2<::APFFMKAAONB*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37AE8);
 		}
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__10_1()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x35710);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37AF0);
 		}
-		static ::System::Action_1<::HLKFBHJONFL*>** StaticGet___9__10_10()
+		static ::System::Action_1<::HIGMILLCFKF*>** StaticGet___9__10_10()
 		{
-			return (::System::Action_1<::HLKFBHJONFL*>**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x35718);
+			return (::System::Action_1<::HIGMILLCFKF*>**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37AF8);
 		}
-		static ::System::Func_2<::GKGPNGFIMDA*, ::System::Int32>** StaticGet___9__23_0()
+		static ::UnityEngine::Events::UnityAction** StaticGet___9__10_5()
 		{
-			return (::System::Func_2<::GKGPNGFIMDA*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x35720);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISuibianTempleDailyPaperDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37B00);
 		}
 
 		static ::System::Void _cctor()
@@ -79,9 +79,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_3_OFFSET))(this);
 		}
 
-		::System::Void _OnUIInit_b__10_10(::HLKFBHJONFL* ret)
+		::System::Void _OnUIInit_b__10_10(::HIGMILLCFKF* ret)
 		{
-			return ((::System::Void(*)(::PVOID, ::HLKFBHJONFL*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_10_OFFSET))(this, ret);
+			return ((::System::Void(*)(::PVOID, ::HIGMILLCFKF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_10_OFFSET))(this, ret);
 		}
 
 		::System::Void _OnUIInit_b__10_5()
@@ -89,9 +89,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__ONUIINIT_B__10_5_OFFSET))(this);
 		}
 
-		::System::Int32 _RefreshAutoWorkTask_b__23_0(::GKGPNGFIMDA* item)
+		::System::Int32 _RefreshAutoWorkTask_b__23_0(::APFFMKAAONB* item)
 		{
-			return ((::System::Int32(*)(::PVOID, ::GKGPNGFIMDA*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__REFRESHAUTOWORKTASK_B__23_0_OFFSET))(this, item);
+			return ((::System::Int32(*)(::PVOID, ::APFFMKAAONB*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISUIBIANTEMPLEDAILYPAPERDIALOGPOPWINDOWCONTROLLER___C__REFRESHAUTOWORKTASK_B__23_0_OFFSET))(this, item);
 		}
 	};
 }

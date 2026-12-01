@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define PATHUTILS_INDEXEDPATHDISTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x42D1C0)
+#define PATHUTILS_INDEXEDPATHDISTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x405360)
 
-inline static constexpr unsigned int PathUtils_IndexedPathDistance_TypeDefinitionIndex = 39056;
+inline static constexpr unsigned int PathUtils_IndexedPathDistance_TypeDefinitionIndex = 79935;
 
 struct alignas(4) PathUtils_IndexedPathDistance
 {

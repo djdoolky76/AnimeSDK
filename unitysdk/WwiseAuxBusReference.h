@@ -3,10 +3,10 @@
 #include "unitysdk/WwiseObjectReference.h"
 #include "unitysdk/WwiseObjectType.h"
 
-#define WWISEAUXBUSREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x2004C9D0)
-#define WWISEAUXBUSREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x2004C9E0)
+#define WWISEAUXBUSREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x217C4F40)
+#define WWISEAUXBUSREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x217C4F50)
 
-inline static constexpr unsigned int WwiseAuxBusReference_TypeDefinitionIndex = 33287;
+inline static constexpr unsigned int WwiseAuxBusReference_TypeDefinitionIndex = 34195;
 
 class WwiseAuxBusReference : public ::WwiseObjectReference
 {

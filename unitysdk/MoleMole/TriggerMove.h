@@ -3,39 +3,38 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/Action.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 
-class ACNLKLCDALA;
-class NLNIIPDCABP;
+class BCELJLLOAFK;
+class DKDEPLEBEDP;
 namespace BehaviorDesigner::Runtime { class SharedInt; }
 namespace BehaviorDesigner::Runtime { class SharedString; }
 namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole::Battle { class Entity; }
 namespace System::Collections { class IEnumerator; }
 
-#define MOLEMOLE_TRIGGERMOVE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17E7E1B0)
-#define MOLEMOLE_TRIGGERMOVE_ONRESET_OFFSET UNITYSDK_OFFSET(0x17E7E9E0)
-#define MOLEMOLE_TRIGGERMOVE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17E7E420)
-#define MOLEMOLE_TRIGGERMOVE_RESETVALUE_OFFSET UNITYSDK_OFFSET(0x17E7E950)
-#define MOLEMOLE_TRIGGERMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x17E7EA70)
-#define MOLEMOLE_TRIGGERMOVE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17E7EB00)
-#define MOLEMOLE_TRIGGERMOVE___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x17E7EB90)
-#define MOLEMOLE_TRIGGERMOVE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17E7EC20)
+#define MOLEMOLE_TRIGGERMOVE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17D780E0)
+#define MOLEMOLE_TRIGGERMOVE_ONRESET_OFFSET UNITYSDK_OFFSET(0x17D78910)
+#define MOLEMOLE_TRIGGERMOVE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17D78350)
+#define MOLEMOLE_TRIGGERMOVE_RESETVALUE_OFFSET UNITYSDK_OFFSET(0x17D78880)
+#define MOLEMOLE_TRIGGERMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x17D789A0)
+#define MOLEMOLE_TRIGGERMOVE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17D78A30)
+#define MOLEMOLE_TRIGGERMOVE___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x17D78AC0)
+#define MOLEMOLE_TRIGGERMOVE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17D78B50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TriggerMove_TypeDefinitionIndex = 73427;
+	inline static constexpr unsigned int TriggerMove_TypeDefinitionIndex = 83821;
 
 	class TriggerMove : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::MoleMole::Battle::Entity* ownerEntity; // 0x58
-		::NLNIIPDCABP* animatorComponent; // 0x60
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x58
+		::BehaviorDesigner::Runtime::SharedInt* intValue; // 0x60
 		::BehaviorDesigner::Runtime::SharedString* paramaterName; // 0x68
-		::ACNLKLCDALA* inputComponent; // 0x70
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x78
-		::BehaviorDesigner::Runtime::SharedInt* intValue; // 0x80
-		::System::Boolean setOnce; // 0x88
-		::System::Byte _padding0[0x3];
-		::System::Int32 hashID; // 0x8C
+		::MoleMole::Battle::Entity* ownerEntity; // 0x70
+		::BCELJLLOAFK* inputComponent; // 0x78
+		::DKDEPLEBEDP* animatorComponent; // 0x80
+		::System::Int32 hashID; // 0x88
+		::System::Boolean setOnce; // 0x8C
 
 		::System::Void _ctor()
 		{

@@ -6,13 +6,13 @@ namespace ParadoxNotion { class HierarchyTree_Element; }
 namespace ParadoxNotion::Serialization::FullSerializer { class fsData; }
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 
-#define NODECANVAS_FRAMEWORK_GRAPH___C__DISPLAYCLASS226_0__COLLECTSUBELEMENTS_B__0_OFFSET UNITYSDK_OFFSET(0x1EBB2700)
-#define NODECANVAS_FRAMEWORK_GRAPH___C__DISPLAYCLASS226_0__COLLECTSUBELEMENTS_B__1_OFFSET UNITYSDK_OFFSET(0x1EBB27C0)
-#define NODECANVAS_FRAMEWORK_GRAPH___C__DISPLAYCLASS226_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB26F0)
+#define NODECANVAS_FRAMEWORK_GRAPH___C__DISPLAYCLASS226_0__COLLECTSUBELEMENTS_B__0_OFFSET UNITYSDK_OFFSET(0x2026B9D0)
+#define NODECANVAS_FRAMEWORK_GRAPH___C__DISPLAYCLASS226_0__COLLECTSUBELEMENTS_B__1_OFFSET UNITYSDK_OFFSET(0x2026BA90)
+#define NODECANVAS_FRAMEWORK_GRAPH___C__DISPLAYCLASS226_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2026B9C0)
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int Graph___c__DisplayClass226_0_TypeDefinitionIndex = 30019;
+	inline static constexpr unsigned int Graph___c__DisplayClass226_0_TypeDefinitionIndex = 30471;
 
 	class Graph___c__DisplayClass226_0 : public ::System::Object
 	{

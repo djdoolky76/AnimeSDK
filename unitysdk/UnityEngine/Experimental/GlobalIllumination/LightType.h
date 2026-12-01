@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::GlobalIllumination
 {
-	inline static constexpr unsigned int LightType_TypeDefinitionIndex = 6326;
+	inline static constexpr unsigned int LightType_TypeDefinitionIndex = 6329;
 
 	enum class LightType : ::System::Byte
 	{

@@ -5,36 +5,36 @@
 #include "unitysdk/UnityEngine/Bounds.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-class GEIHCPAOKKK;
+class NPMDJLIFFLE;
 namespace MoleMole::Battle { class Entity; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOINLEVELLOCK_AHIACIEOACA_OFFSET UNITYSDK_OFFSET(0x1193B9A0)
-#define MOLEMOLE_MONOINLEVELLOCK_GET_BOUNDS_OFFSET UNITYSDK_OFFSET(0x1193B520)
-#define MOLEMOLE_MONOINLEVELLOCK_JIOLBHIDFKJ_OFFSET UNITYSDK_OFFSET(0x1193B750)
-#define MOLEMOLE_MONOINLEVELLOCK_LNPPJECENMM_OFFSET UNITYSDK_OFFSET(0x1193BCB0)
-#define MOLEMOLE_MONOINLEVELLOCK_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1193B310)
-#define MOLEMOLE_MONOINLEVELLOCK_RESET_OFFSET UNITYSDK_OFFSET(0x1193B680)
-#define MOLEMOLE_MONOINLEVELLOCK_SETLOCKFOLLOWTARGET_OFFSET UNITYSDK_OFFSET(0x1193B630)
-#define MOLEMOLE_MONOINLEVELLOCK_START_OFFSET UNITYSDK_OFFSET(0x1193B0D0)
-#define MOLEMOLE_MONOINLEVELLOCK_UPDATEPOSITION_OFFSET UNITYSDK_OFFSET(0x1193B5A0)
-#define MOLEMOLE_MONOINLEVELLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x1193B6F0)
+#define MOLEMOLE_MONOINLEVELLOCK_BOEJCHFPGJJ_OFFSET UNITYSDK_OFFSET(0x16E82E50)
+#define MOLEMOLE_MONOINLEVELLOCK_DLEGBKFEBJI_OFFSET UNITYSDK_OFFSET(0x16E82B40)
+#define MOLEMOLE_MONOINLEVELLOCK_GET_BOUNDS_OFFSET UNITYSDK_OFFSET(0x16E828C0)
+#define MOLEMOLE_MONOINLEVELLOCK_JBCKGIDEKJC_OFFSET UNITYSDK_OFFSET(0x16E82AF0)
+#define MOLEMOLE_MONOINLEVELLOCK_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x16E826B0)
+#define MOLEMOLE_MONOINLEVELLOCK_RESET_OFFSET UNITYSDK_OFFSET(0x16E82A20)
+#define MOLEMOLE_MONOINLEVELLOCK_SETLOCKFOLLOWTARGET_OFFSET UNITYSDK_OFFSET(0x16E829D0)
+#define MOLEMOLE_MONOINLEVELLOCK_START_OFFSET UNITYSDK_OFFSET(0x16E82470)
+#define MOLEMOLE_MONOINLEVELLOCK_UPDATEPOSITION_OFFSET UNITYSDK_OFFSET(0x16E82940)
+#define MOLEMOLE_MONOINLEVELLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x16E82A90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoInlevelLock_TypeDefinitionIndex = 68818;
+	inline static constexpr unsigned int MonoInlevelLock_TypeDefinitionIndex = 56079;
 
 	class MonoInlevelLock : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::GEIHCPAOKKK* EKHKNFILMGJ; // 0x18
-		::UnityEngine::Transform* IHPBAGNHMNM; // 0x20
-		::UnityEngine::GameObject* IAFAOELGMOM; // 0x28
-		::System::Boolean EELHICINOAE; // 0x30
+		::NPMDJLIFFLE* LAKIOGFEJND; // 0x18
+		::UnityEngine::Transform* CNKGMDGEBKD; // 0x20
+		::UnityEngine::GameObject* DKCOFJOMHPH; // 0x28
+		::System::Boolean BMFFKONJBNH; // 0x30
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Vector3 BENOIMLCENN; // 0x34
+		::UnityEngine::Vector3 IMCNFJPALFG; // 0x34
 		::UnityEngine::RectTransform* _rectTransformRef; // 0x40
 
 		::System::Void _ctor()
@@ -57,14 +57,14 @@ namespace MoleMole
 			return ((::UnityEngine::Bounds(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_GET_BOUNDS_OFFSET))(this);
 		}
 
-		::System::Void UpdatePosition(::UnityEngine::Vector2 ILOHHLNGEHM)
+		::System::Void UpdatePosition(::UnityEngine::Vector2 JNEBCFKKGFO)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_UPDATEPOSITION_OFFSET))(this, ILOHHLNGEHM);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_UPDATEPOSITION_OFFSET))(this, JNEBCFKKGFO);
 		}
 
-		::System::Void SetLockFollowTarget(::MoleMole::Battle::Entity* CMNMGDODFGE)
+		::System::Void SetLockFollowTarget(::MoleMole::Battle::Entity* HOFECFKCFEI)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_SETLOCKFOLLOWTARGET_OFFSET))(this, CMNMGDODFGE);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_SETLOCKFOLLOWTARGET_OFFSET))(this, HOFECFKCFEI);
 		}
 
 		::System::Void Reset()
@@ -72,19 +72,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_RESET_OFFSET))(this);
 		}
 
-		::System::Boolean JIOLBHIDFKJ(::UnityEngine::Bounds GOFCNJELMHH, ::UnityEngine::Vector3 BAECLPHLLHO, ::System::Single DIJADIGAGCA, ::UnityEngine::Vector2& LLKGCLCNNAJ)
+		::System::Void JBCKGIDEKJC()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Bounds, ::UnityEngine::Vector3, ::System::Single, ::UnityEngine::Vector2&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_JIOLBHIDFKJ_OFFSET))(this, GOFCNJELMHH, BAECLPHLLHO, DIJADIGAGCA, LLKGCLCNNAJ);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_JBCKGIDEKJC_OFFSET))(this);
 		}
 
-		::System::Void AHIACIEOACA()
+		::System::Boolean BOEJCHFPGJJ(::UnityEngine::Bounds MIJLKKJLKDH, ::UnityEngine::Vector3 FAMGHBDOHFM, ::System::Single GAIBLICHEMB, ::UnityEngine::Vector2& FEIGNLNCJGF)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_AHIACIEOACA_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Bounds, ::UnityEngine::Vector3, ::System::Single, ::UnityEngine::Vector2&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_BOEJCHFPGJJ_OFFSET))(this, MIJLKKJLKDH, FAMGHBDOHFM, GAIBLICHEMB, FEIGNLNCJGF);
 		}
 
-		::System::Void LNPPJECENMM()
+		::System::Void DLEGBKFEBJI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_LNPPJECENMM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINLEVELLOCK_DLEGBKFEBJI_OFFSET))(this);
 		}
 	};
 }

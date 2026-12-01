@@ -4,7 +4,7 @@
 
 namespace Standart::Hash::xxHash
 {
-	inline static constexpr unsigned int XXHash64Update_State__mem64_e__FixedBuffer_TypeDefinitionIndex = 8507;
+	inline static constexpr unsigned int XXHash64Update_State__mem64_e__FixedBuffer_TypeDefinitionIndex = 8705;
 
 	struct alignas(4) XXHash64Update_State__mem64_e__FixedBuffer
 	{

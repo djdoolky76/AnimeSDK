@@ -9,23 +9,23 @@ namespace System { class Action; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_BINDMANAGER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4DBB50)
-#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_BINDMANAGER___C__DISPLAYCLASS47_0__REACTIVATEACCOUNT_B__0_OFFSET UNITYSDK_OFFSET(0x1D4DBB60)
-#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_BINDMANAGER___C__DISPLAYCLASS47_0__REACTIVATEACCOUNT_B__1_OFFSET UNITYSDK_OFFSET(0x1D4DBF60)
-#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_BINDMANAGER___C__DISPLAYCLASS47_0__REACTIVATEACCOUNT_B__2_OFFSET UNITYSDK_OFFSET(0x1D4DBC80)
+#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_BINDMANAGER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBCF390)
+#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_BINDMANAGER___C__DISPLAYCLASS47_0__REACTIVATEACCOUNT_B__0_OFFSET UNITYSDK_OFFSET(0x1EBCF3A0)
+#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_BINDMANAGER___C__DISPLAYCLASS47_0__REACTIVATEACCOUNT_B__1_OFFSET UNITYSDK_OFFSET(0x1EBCF7A0)
+#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_BINDMANAGER___C__DISPLAYCLASS47_0__REACTIVATEACCOUNT_B__2_OFFSET UNITYSDK_OFFSET(0x1EBCF4C0)
 
 namespace MiHoYo::SDK::Windows::OS::Channel
 {
-	inline static constexpr unsigned int BindManager___c__DisplayClass47_0_TypeDefinitionIndex = 19622;
+	inline static constexpr unsigned int BindManager___c__DisplayClass47_0_TypeDefinitionIndex = 20196;
 
 	class BindManager___c__DisplayClass47_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::MiHoYo::SDK::NetworkResponseModelEx*>* __9__2; // 0x10
+		::System::Action* completeCallback; // 0x10
 		::System::String* reactivateTicket; // 0x18
 		::MiHoYo::SDK::Windows::OS::Channel::BindManager* __4__this; // 0x20
-		::MiHoYo::SDK::UI::OS::IAlertDialog* alertDialog; // 0x28
-		::System::Action* completeCallback; // 0x30
+		::System::Action_1<::MiHoYo::SDK::NetworkResponseModelEx*>* __9__2; // 0x28
+		::MiHoYo::SDK::UI::OS::IAlertDialog* alertDialog; // 0x30
 
 		::System::Void _ctor()
 		{

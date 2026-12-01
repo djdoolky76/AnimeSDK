@@ -5,12 +5,12 @@
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_MONOUISTYLECOLORCONFIG_TRGGETCOLOR_OFFSET UNITYSDK_OFFSET(0x119472A0)
-#define MOLEMOLE_MONOUISTYLECOLORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11947380)
+#define MOLEMOLE_MONOUISTYLECOLORCONFIG_TRGGETCOLOR_OFFSET UNITYSDK_OFFSET(0x16E8EB10)
+#define MOLEMOLE_MONOUISTYLECOLORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16E8EBF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUIStyleColorConfig_TypeDefinitionIndex = 49303;
+	inline static constexpr unsigned int MonoUIStyleColorConfig_TypeDefinitionIndex = 96643;
 
 	class MonoUIStyleColorConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

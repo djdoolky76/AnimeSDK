@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/InputSystem/HID/HID_GenericDesktop.h"
 #include "unitysdk/UnityEngine/InputSystem/HID/HID_UsagePage.h"
 
-#define UNITYENGINE_INPUTSYSTEM_HID_HIDSUPPORT_HIDPAGEUSAGE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x919160)
-#define UNITYENGINE_INPUTSYSTEM_HID_HIDSUPPORT_HIDPAGEUSAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x2E4140)
+#define UNITYENGINE_INPUTSYSTEM_HID_HIDSUPPORT_HIDPAGEUSAGE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x9A09A0)
+#define UNITYENGINE_INPUTSYSTEM_HID_HIDSUPPORT_HIDPAGEUSAGE__CTOR_OFFSET UNITYSDK_OFFSET(0x30B7E0)
 
 namespace UnityEngine::InputSystem::HID
 {
-	inline static constexpr unsigned int HIDSupport_HIDPageUsage_TypeDefinitionIndex = 31876;
+	inline static constexpr unsigned int HIDSupport_HIDPageUsage_TypeDefinitionIndex = 32784;
 
 	struct alignas(4) HIDSupport_HIDPageUsage
 	{

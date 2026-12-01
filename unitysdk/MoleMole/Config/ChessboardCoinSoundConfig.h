@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CHESSBOARDCOINSOUNDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1922F620)
+#define MOLEMOLE_CONFIG_CHESSBOARDCOINSOUNDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC14790)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ChessboardCoinSoundConfig_TypeDefinitionIndex = 45801;
+	inline static constexpr unsigned int ChessboardCoinSoundConfig_TypeDefinitionIndex = 88215;
 
 	class ChessboardCoinSoundConfig : public ::System::Object
 	{

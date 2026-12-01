@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SpritePackingRotation_TypeDefinitionIndex = 5427;
+	inline static constexpr unsigned int SpritePackingRotation_TypeDefinitionIndex = 5430;
 
 	enum class SpritePackingRotation : ::System::Int32
 	{

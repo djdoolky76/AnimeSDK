@@ -5,24 +5,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIACTIVITYCOMBATPAUSEPREPAREWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19B8C4A0)
-#define MOLEMOLE_UIACTIVITYCOMBATPAUSEPREPAREWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19B8C4E0)
-#define MOLEMOLE_UIACTIVITYCOMBATPAUSEPREPAREWIDGETCONTROLLER___C__OPENTEAMPAGE_B__11_4_OFFSET UNITYSDK_OFFSET(0x19B8C4F0)
+#define MOLEMOLE_UIACTIVITYCOMBATPAUSEPREPAREWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B9FBE20)
+#define MOLEMOLE_UIACTIVITYCOMBATPAUSEPREPAREWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9FBE60)
+#define MOLEMOLE_UIACTIVITYCOMBATPAUSEPREPAREWIDGETCONTROLLER___C__OPENTEAMPAGE_B__11_4_OFFSET UNITYSDK_OFFSET(0x1B9FBE70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityCombatPausePrepareWidgetController___c_TypeDefinitionIndex = 72932;
+	inline static constexpr unsigned int UIActivityCombatPausePrepareWidgetController___c_TypeDefinitionIndex = 93884;
 
 	class UIActivityCombatPausePrepareWidgetController___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Int32, ::System::String*>** StaticGet___9__11_4()
-		{
-			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityCombatPausePrepareWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EA20);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIActivityCombatPausePrepareWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EA28);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIActivityCombatPausePrepareWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x50E70);
+		}
+		static ::System::Func_2<::System::Int32, ::System::String*>** StaticGet___9__11_4()
+		{
+			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityCombatPausePrepareWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x50E78);
 		}
 
 		static ::System::Void _cctor()

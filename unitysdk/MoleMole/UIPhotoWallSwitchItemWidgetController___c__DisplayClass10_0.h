@@ -5,12 +5,12 @@
 namespace MoleMole { class UIPhotoWallSwitchItemWidgetController; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIPHOTOWALLSWITCHITEMWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1841E870)
-#define MOLEMOLE_UIPHOTOWALLSWITCHITEMWIDGETCONTROLLER___C__DISPLAYCLASS10_0__ONCLICKEDITNAMECALLBACK_G__ONEDITNAME_1_OFFSET UNITYSDK_OFFSET(0x1841E880)
+#define MOLEMOLE_UIPHOTOWALLSWITCHITEMWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4E1AB0)
+#define MOLEMOLE_UIPHOTOWALLSWITCHITEMWIDGETCONTROLLER___C__DISPLAYCLASS10_0__ONCLICKEDITNAMECALLBACK_G__ONEDITNAME_1_OFFSET UNITYSDK_OFFSET(0x1B4E1AC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPhotoWallSwitchItemWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 59455;
+	inline static constexpr unsigned int UIPhotoWallSwitchItemWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 62024;
 
 	class UIPhotoWallSwitchItemWidgetController___c__DisplayClass10_0 : public ::System::Object
 	{

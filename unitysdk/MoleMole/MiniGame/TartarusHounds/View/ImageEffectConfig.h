@@ -5,23 +5,23 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_VIEW_IMAGEEFFECTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x180F69C0)
+#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_VIEW_IMAGEEFFECTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD48C30)
 
 namespace MoleMole::MiniGame::TartarusHounds::View
 {
-	inline static constexpr unsigned int ImageEffectConfig_TypeDefinitionIndex = 69503;
+	inline static constexpr unsigned int ImageEffectConfig_TypeDefinitionIndex = 43148;
 
 	class ImageEffectConfig : public ::System::Object
 	{
 	public:
 		::System::String* moveCurveKey; // 0x10
 		::System::String* spawnMoveCurveKey; // 0x18
-		::UnityEngine::Vector2 effectImgSize; // 0x20
-		::System::Single moveTime; // 0x28
-		::UnityEngine::Vector2 effectImgSizeRandomOffset; // 0x2C
+		::System::Single spawnTime; // 0x20
+		::UnityEngine::Vector2 spawnTargetPosRandomOffset; // 0x24
+		::UnityEngine::Vector2 effectImgSize; // 0x2C
 		::UnityEngine::Vector2 spawnTargetPos; // 0x34
-		::UnityEngine::Vector2 spawnTargetPosRandomOffset; // 0x3C
-		::System::Single spawnTime; // 0x44
+		::UnityEngine::Vector2 effectImgSizeRandomOffset; // 0x3C
+		::System::Single moveTime; // 0x44
 
 		::System::Void _ctor()
 		{

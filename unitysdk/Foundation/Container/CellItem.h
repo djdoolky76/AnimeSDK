@@ -3,11 +3,11 @@
 #include "unitysdk/Foundation/Container/Pointer.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_CONTAINER_CELLITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x9A4FF0)
+#define FOUNDATION_CONTAINER_CELLITEM__CTOR_OFFSET UNITYSDK_OFFSET(0xA2AC40)
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int CellItem_TypeDefinitionIndex = 8923;
+	inline static constexpr unsigned int CellItem_TypeDefinitionIndex = 9139;
 
 	struct alignas(4) CellItem
 	{

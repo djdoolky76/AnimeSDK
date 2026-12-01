@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIFISHINGCONTESTTIPSPOPWINDOWCONTROLLER_STARINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x18357E40)
+#define MOLEMOLE_UIFISHINGCONTESTTIPSPOPWINDOWCONTROLLER_STARINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF632F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFishingContestTipsPopWindowController_StarInfo_TypeDefinitionIndex = 90170;
+	inline static constexpr unsigned int UIFishingContestTipsPopWindowController_StarInfo_TypeDefinitionIndex = 47815;
 
 	class UIFishingContestTipsPopWindowController_StarInfo : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18870130)
-#define MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS22_0__REFRESHREWARD_B__1_OFFSET UNITYSDK_OFFSET(0x18870140)
+#define MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B10EF50)
+#define MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS22_0__REFRESHREWARD_B__1_OFFSET UNITYSDK_OFFSET(0x1B10EF60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAutoBattlePVEV2PageController___c__DisplayClass22_0_TypeDefinitionIndex = 69385;
+	inline static constexpr unsigned int UIAutoBattlePVEV2PageController___c__DisplayClass22_0_TypeDefinitionIndex = 55685;
 
 	class UIAutoBattlePVEV2PageController___c__DisplayClass22_0 : public ::System::Object
 	{

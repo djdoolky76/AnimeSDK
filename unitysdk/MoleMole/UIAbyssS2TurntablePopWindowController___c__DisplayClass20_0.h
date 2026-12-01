@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class JHPCJCILIDA;
+class BMBLFBACAON;
 namespace MoleMole { class UIAbyssS2TurntablePopWindowController; }
 
-#define MOLEMOLE_UIABYSSS2TURNTABLEPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19813D90)
-#define MOLEMOLE_UIABYSSS2TURNTABLEPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__ONCLICKPAYBTN_B__0_OFFSET UNITYSDK_OFFSET(0x19813DA0)
+#define MOLEMOLE_UIABYSSS2TURNTABLEPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17AB73F0)
+#define MOLEMOLE_UIABYSSS2TURNTABLEPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__ONCLICKPAYBTN_B__0_OFFSET UNITYSDK_OFFSET(0x17AB7400)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2TurntablePopWindowController___c__DisplayClass20_0_TypeDefinitionIndex = 91096;
+	inline static constexpr unsigned int UIAbyssS2TurntablePopWindowController___c__DisplayClass20_0_TypeDefinitionIndex = 50724;
 
 	class UIAbyssS2TurntablePopWindowController___c__DisplayClass20_0 : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSS2TURNTABLEPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _OnClickPayBtn_b__0(::JHPCJCILIDA* rsp)
+		::System::Void _OnClickPayBtn_b__0(::BMBLFBACAON* rsp)
 		{
-			return ((::System::Void(*)(::PVOID, ::JHPCJCILIDA*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSS2TURNTABLEPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__ONCLICKPAYBTN_B__0_OFFSET))(this, rsp);
+			return ((::System::Void(*)(::PVOID, ::BMBLFBACAON*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIABYSSS2TURNTABLEPOPWINDOWCONTROLLER___C__DISPLAYCLASS20_0__ONCLICKPAYBTN_B__0_OFFSET))(this, rsp);
 		}
 	};
 }

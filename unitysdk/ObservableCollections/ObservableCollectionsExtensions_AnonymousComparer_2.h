@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ObservableCollectionsExtensions_AnonymousComparer_2_TypeDefinitionIndex = 28082;
+	inline static constexpr unsigned int ObservableCollectionsExtensions_AnonymousComparer_2_TypeDefinitionIndex = 29228;
 
 	template <typename T1, typename T2>
 	class ObservableCollectionsExtensions_AnonymousComparer_2 : public ::System::Object

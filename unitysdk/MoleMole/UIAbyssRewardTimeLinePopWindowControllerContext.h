@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIABYSSREWARDTIMELINEPOPWINDOWCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x163125F0)
+#define MOLEMOLE_UIABYSSREWARDTIMELINEPOPWINDOWCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5D3CD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssRewardTimeLinePopWindowControllerContext_TypeDefinitionIndex = 92578;
+	inline static constexpr unsigned int UIAbyssRewardTimeLinePopWindowControllerContext_TypeDefinitionIndex = 44577;
 
 	class UIAbyssRewardTimeLinePopWindowControllerContext : public ::MoleMole::UIControllerContextBase
 	{

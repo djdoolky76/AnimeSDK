@@ -6,7 +6,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int ScopedDelegateHandle_1_TypeDefinitionIndex = 36356;
+	inline static constexpr unsigned int ScopedDelegateHandle_1_TypeDefinitionIndex = 37274;
 
 	template <typename T>
 	struct alignas(8) ScopedDelegateHandle_1

@@ -4,12 +4,12 @@
 
 namespace UnityEngine::UI { class RawImage; }
 
-#define MOLEMOLE_MINIMAPRESPONSE_UPDATE_OFFSET UNITYSDK_OFFSET(0x180F69F0)
-#define MOLEMOLE_MINIMAPRESPONSE__CTOR_OFFSET UNITYSDK_OFFSET(0x180F6C30)
+#define MOLEMOLE_MINIMAPRESPONSE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1AD48C60)
+#define MOLEMOLE_MINIMAPRESPONSE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD48EA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MiniMapResponse_TypeDefinitionIndex = 83904;
+	inline static constexpr unsigned int MiniMapResponse_TypeDefinitionIndex = 66098;
 
 	class MiniMapResponse : public ::UnityEngine::MonoBehaviour
 	{

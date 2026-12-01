@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIArcadeGamingChildWindowController; }
 
-#define MOLEMOLE_UIARCADEGAMINGCHILDWINDOWCONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19833130)
-#define MOLEMOLE_UIARCADEGAMINGCHILDWINDOWCONTROLLER___C__DISPLAYCLASS40_0__ONSELECTBTNCLICKED_B__0_OFFSET UNITYSDK_OFFSET(0x19833140)
+#define MOLEMOLE_UIARCADEGAMINGCHILDWINDOWCONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE1FA00)
+#define MOLEMOLE_UIARCADEGAMINGCHILDWINDOWCONTROLLER___C__DISPLAYCLASS40_0__ONSELECTBTNCLICKED_B__0_OFFSET UNITYSDK_OFFSET(0x1BE1FA10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadeGamingChildWindowController___c__DisplayClass40_0_TypeDefinitionIndex = 77987;
+	inline static constexpr unsigned int UIArcadeGamingChildWindowController___c__DisplayClass40_0_TypeDefinitionIndex = 52647;
 
 	class UIArcadeGamingChildWindowController___c__DisplayClass40_0 : public ::System::Object
 	{

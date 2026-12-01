@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/StructOpsTraitsBase.h"
 
-#define NPCCROWD_ABILITY_WAITINGSLOTUSETASKINSTANCEDATA_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x10DB6340)
-#define NPCCROWD_ABILITY_WAITINGSLOTUSETASKINSTANCEDATA_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x10DB6350)
+#define NPCCROWD_ABILITY_WAITINGSLOTUSETASKINSTANCEDATA_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x14112220)
+#define NPCCROWD_ABILITY_WAITINGSLOTUSETASKINSTANCEDATA_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x14112230)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int WaitingSlotUseTaskInstanceData_StructOpsTypeTraits_TypeDefinitionIndex = 69095;
+	inline static constexpr unsigned int WaitingSlotUseTaskInstanceData_StructOpsTypeTraits_TypeDefinitionIndex = 53347;
 
 	class WaitingSlotUseTaskInstanceData_StructOpsTypeTraits : public ::UnrealTypes::StructOpsTraitsBase
 	{

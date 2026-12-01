@@ -5,29 +5,29 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_CONFIGDEBUGSOUND_WATCHSTATESBLOCK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x190C2010)
-#define MOLEMOLE_CONFIGDEBUGSOUND_WATCHSTATESBLOCK___C__CREATEFROMCLIPBOARD_B__4_0_OFFSET UNITYSDK_OFFSET(0x190C2060)
-#define MOLEMOLE_CONFIGDEBUGSOUND_WATCHSTATESBLOCK___C__CREATEFROMCLIPBOARD_B__4_1_OFFSET UNITYSDK_OFFSET(0x190C2080)
-#define MOLEMOLE_CONFIGDEBUGSOUND_WATCHSTATESBLOCK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x190C2050)
+#define MOLEMOLE_CONFIGDEBUGSOUND_WATCHSTATESBLOCK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8AE0A0)
+#define MOLEMOLE_CONFIGDEBUGSOUND_WATCHSTATESBLOCK___C__CREATEFROMCLIPBOARD_B__4_0_OFFSET UNITYSDK_OFFSET(0x1D8AE0F0)
+#define MOLEMOLE_CONFIGDEBUGSOUND_WATCHSTATESBLOCK___C__CREATEFROMCLIPBOARD_B__4_1_OFFSET UNITYSDK_OFFSET(0x1D8AE110)
+#define MOLEMOLE_CONFIGDEBUGSOUND_WATCHSTATESBLOCK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8AE0E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDebugSound_WatchStatesBlock___c_TypeDefinitionIndex = 48672;
+	inline static constexpr unsigned int ConfigDebugSound_WatchStatesBlock___c_TypeDefinitionIndex = 80512;
 
 	class ConfigDebugSound_WatchStatesBlock___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::String*, ::System::Boolean>** StaticGet___9__4_1()
+		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(ConfigDebugSound_WatchStatesBlock___c_TypeDefinitionIndex)->GetStaticField(0x41AB0);
+			return (::System::Func_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigDebugSound_WatchStatesBlock___c_TypeDefinitionIndex)->GetStaticField(0x52270);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ConfigDebugSound_WatchStatesBlock___c_TypeDefinitionIndex)->GetStaticField(0x41AB8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ConfigDebugSound_WatchStatesBlock___c_TypeDefinitionIndex)->GetStaticField(0x52278);
 		}
-		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__4_0()
+		static ::System::Func_2<::System::String*, ::System::Boolean>** StaticGet___9__4_1()
 		{
-			return (::System::Func_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigDebugSound_WatchStatesBlock___c_TypeDefinitionIndex)->GetStaticField(0x41AC0);
+			return (::System::Func_2<::System::String*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(ConfigDebugSound_WatchStatesBlock___c_TypeDefinitionIndex)->GetStaticField(0x52280);
 		}
 
 		static ::System::Void _cctor()

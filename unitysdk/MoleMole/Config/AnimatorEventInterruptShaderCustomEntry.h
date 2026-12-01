@@ -6,12 +6,12 @@
 namespace MoleMole::Config { class AnimatorEvent; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTINTERRUPTSHADERCUSTOMENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x19227930)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTINTERRUPTSHADERCUSTOMENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x192279B0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTINTERRUPTSHADERCUSTOMENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x1493F880)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTINTERRUPTSHADERCUSTOMENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1493F900)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventInterruptShaderCustomEntry_TypeDefinitionIndex = 60206;
+	inline static constexpr unsigned int AnimatorEventInterruptShaderCustomEntry_TypeDefinitionIndex = 47586;
 
 	class AnimatorEventInterruptShaderCustomEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{

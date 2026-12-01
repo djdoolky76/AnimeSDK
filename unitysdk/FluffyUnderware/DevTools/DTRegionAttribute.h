@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_DTREGIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED56860)
+#define FLUFFYUNDERWARE_DEVTOOLS_DTREGIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204CFA40)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int DTRegionAttribute_TypeDefinitionIndex = 28413;
+	inline static constexpr unsigned int DTRegionAttribute_TypeDefinitionIndex = 29309;
 
 	class DTRegionAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{
 	public:
 		::System::String* RegionOptionsPropertyName; // 0x30
-		::System::Boolean RegionIsOptional; // 0x38
-		::System::Boolean UseSlider; // 0x39
+		::System::Boolean UseSlider; // 0x38
+		::System::Boolean RegionIsOptional; // 0x39
 
 		::System::Void _ctor()
 		{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int MarkFeature_MarkSegment_TypeDefinitionIndex = 70591;
+	inline static constexpr unsigned int MarkFeature_MarkSegment_TypeDefinitionIndex = 55462;
 
 	struct alignas(4) MarkFeature_MarkSegment
 	{

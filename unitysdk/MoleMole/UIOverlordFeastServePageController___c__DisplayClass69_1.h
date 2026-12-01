@@ -4,19 +4,19 @@
 
 namespace UnityEngine { class RectTransform; }
 
-#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS69_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17B94780)
-#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS69_1__ONNUMCHANGE_B__1_OFFSET UNITYSDK_OFFSET(0x17B94790)
+#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS69_1__CTOR_OFFSET UNITYSDK_OFFSET(0x188698D0)
+#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS69_1__ONNUMCHANGE_B__1_OFFSET UNITYSDK_OFFSET(0x188698E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOverlordFeastServePageController___c__DisplayClass69_1_TypeDefinitionIndex = 66424;
+	inline static constexpr unsigned int UIOverlordFeastServePageController___c__DisplayClass69_1_TypeDefinitionIndex = 93514;
 
 	template <typename T>
 	class UIOverlordFeastServePageController___c__DisplayClass69_1 : public ::System::Object
 	{
 	public:
-		::UnityEngine::RectTransform* ArrowRect; // 0x10
-		::System::Object* CS___8__locals1; // 0x18
+		::System::Object* CS___8__locals1; // 0x10
+		::UnityEngine::RectTransform* ArrowRect; // 0x18
 
 		::System::Void _ctor()
 		{

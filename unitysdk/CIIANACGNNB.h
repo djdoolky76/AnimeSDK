@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DFFMICENCCN.h"
+#include "unitysdk/FEJPNBNKLGC.h"
+#include "unitysdk/System/ValueType.h"
+
+#define CIIANACGNNB_AFAGABIEIEM_OFFSET UNITYSDK_OFFSET(0x15E86380)
+#define CIIANACGNNB_AGNOAMCLENN_OFFSET UNITYSDK_OFFSET(0x15E864A0)
+#define CIIANACGNNB_BGDJPOJBIOM_OFFSET UNITYSDK_OFFSET(0x15E86400)
+
+inline static constexpr unsigned int CIIANACGNNB_TypeDefinitionIndex = 61598;
+
+struct alignas(4) CIIANACGNNB
+{
+	::DFFMICENCCN GCJCGLEMDPH; // 0x10
+	::System::Int32 PDFCGNAECHC; // 0x14
+	::System::Int32 NPAHDAJGNID; // 0x18
+	::FEJPNBNKLGC LGJIBAEHPOK; // 0x1C
+	::FEJPNBNKLGC FHANCNHCEIB; // 0x20
+	::System::Int32 FKHCOCKPMKN; // 0x24
+	::System::Int32 JJMOPGLGMFE; // 0x28
+	::System::Boolean FBHDKEPEKGM; // 0x2C
+	::System::Boolean JGAEBIEOPFG; // 0x2D
+
+	/*
+	static ::CIIANACGNNB AFAGABIEIEM(::System::Boolean GFOJPMAEEPE, ::System::Boolean NLLADGEKLEE)
+	{
+		return ((::CIIANACGNNB(*)(::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + CIIANACGNNB_AFAGABIEIEM_OFFSET))(GFOJPMAEEPE, NLLADGEKLEE);
+	}
+	*/
+
+	/*
+	static ::CIIANACGNNB BGDJPOJBIOM(::System::Int32 HHLACAFAKFG, ::System::Int32 IMABEPIIOFM, ::FEJPNBNKLGC NEFMFKOOFHE, ::FEJPNBNKLGC CNJNDMLNNJI)
+	{
+		return ((::CIIANACGNNB(*)(::System::Int32, ::System::Int32, ::FEJPNBNKLGC, ::FEJPNBNKLGC))((::PBYTE)hIl2Cpp + CIIANACGNNB_BGDJPOJBIOM_OFFSET))(HHLACAFAKFG, IMABEPIIOFM, NEFMFKOOFHE, CNJNDMLNNJI);
+	}
+	*/
+
+	/*
+	static ::CIIANACGNNB AGNOAMCLENN(::System::Int32 NHKFCDBKIOP, ::System::Int32 BLGEKFNHHML)
+	{
+		return ((::CIIANACGNNB(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CIIANACGNNB_AGNOAMCLENN_OFFSET))(NHKFCDBKIOP, BLGEKFNHHML);
+	}
+	*/
+};

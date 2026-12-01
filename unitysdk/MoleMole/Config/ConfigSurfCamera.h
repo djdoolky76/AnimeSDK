@@ -10,7 +10,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSurfCamera_TypeDefinitionIndex = 71823;
+	inline static constexpr unsigned int ConfigSurfCamera_TypeDefinitionIndex = 48488;
 
 	struct alignas(8) ConfigSurfCamera
 	{

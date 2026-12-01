@@ -3,7 +3,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ConvertTo_1_TypeDefinitionIndex = 29766;
+	inline static constexpr unsigned int ConvertTo_1_TypeDefinitionIndex = 31492;
 
 	template <typename T>
 	class ConvertTo_1

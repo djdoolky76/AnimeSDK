@@ -3,7 +3,7 @@
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int IGameplayTagContainerVisitor_TypeDefinitionIndex = 13678;
+	inline static constexpr unsigned int IGameplayTagContainerVisitor_TypeDefinitionIndex = 11123;
 
 	class IGameplayTagContainerVisitor
 	{

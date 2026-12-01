@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class ConfigPhotoQuestArea; }
 
-#define MOLEMOLE_CONFIG_CONFIGPHOTOQUESTAREADEBUGOVERRIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x19B1BEC0)
+#define MOLEMOLE_CONFIG_CONFIGPHOTOQUESTAREADEBUGOVERRIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x13340D70)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPhotoQuestAreaDebugOverride_TypeDefinitionIndex = 51539;
+	inline static constexpr unsigned int ConfigPhotoQuestAreaDebugOverride_TypeDefinitionIndex = 66936;
 
 	class ConfigPhotoQuestAreaDebugOverride : public ::Foundation::MihoyoSerializedScriptableObject
 	{

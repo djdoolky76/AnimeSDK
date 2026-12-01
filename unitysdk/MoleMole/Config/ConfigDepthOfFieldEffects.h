@@ -7,11 +7,11 @@ namespace MoleMole::Config { class ConfigEntityDepthOfFieldEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGDEPTHOFFIELDEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x131E11D0)
+#define MOLEMOLE_CONFIG_CONFIGDEPTHOFFIELDEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1452D010)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigDepthOfFieldEffects_TypeDefinitionIndex = 73328;
+	inline static constexpr unsigned int ConfigDepthOfFieldEffects_TypeDefinitionIndex = 76271;
 
 	class ConfigDepthOfFieldEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

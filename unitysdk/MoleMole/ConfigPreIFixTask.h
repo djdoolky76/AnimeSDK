@@ -4,21 +4,21 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGPREIFIXTASK_DPIHOJBBGLA_OFFSET UNITYSDK_OFFSET(0x103E3CA0)
-#define MOLEMOLE_CONFIGPREIFIXTASK_HFENAHPFNKL_OFFSET UNITYSDK_OFFSET(0x103E3C00)
-#define MOLEMOLE_CONFIGPREIFIXTASK_TOSTRING_OFFSET UNITYSDK_OFFSET(0x103E3B00)
-#define MOLEMOLE_CONFIGPREIFIXTASK__CTOR_OFFSET UNITYSDK_OFFSET(0x103E3BE0)
+#define MOLEMOLE_CONFIGPREIFIXTASK_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x1CC5A820)
+#define MOLEMOLE_CONFIGPREIFIXTASK_EAGINELABEL_OFFSET UNITYSDK_OFFSET(0x1CC5A860)
+#define MOLEMOLE_CONFIGPREIFIXTASK_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1CC5A720)
+#define MOLEMOLE_CONFIGPREIFIXTASK__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC5A800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigPreIFixTask_TypeDefinitionIndex = 42015;
+	inline static constexpr unsigned int ConfigPreIFixTask_TypeDefinitionIndex = 45298;
 
 	class ConfigPreIFixTask : public ::System::Object
 	{
 	public:
 		static ::MoleMole::ConfigPreIFixTask** StaticGet__config()
 		{
-			return (::MoleMole::ConfigPreIFixTask**)Il2CppClass::FromTypeDefinitionIndex(ConfigPreIFixTask_TypeDefinitionIndex)->GetStaticField(0x3BE20);
+			return (::MoleMole::ConfigPreIFixTask**)Il2CppClass::FromTypeDefinitionIndex(ConfigPreIFixTask_TypeDefinitionIndex)->GetStaticField(0x3EEF0);
 		}
 		::System::Int32 urlRequestCount; // 0x10
 		::System::Single urlRetryDelay; // 0x14
@@ -34,14 +34,14 @@ namespace MoleMole
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGPREIFIXTASK_TOSTRING_OFFSET))(this);
 		}
 
-		static ::MoleMole::ConfigPreIFixTask* HFENAHPFNKL()
+		::System::String* BAFJFFOCDAC()
 		{
-			return ((::MoleMole::ConfigPreIFixTask*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGPREIFIXTASK_HFENAHPFNKL_OFFSET))();
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGPREIFIXTASK_BAFJFFOCDAC_OFFSET))(this);
 		}
 
-		::System::String* DPIHOJBBGLA()
+		static ::MoleMole::ConfigPreIFixTask* EAGINELABEL()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGPREIFIXTASK_DPIHOJBBGLA_OFFSET))(this);
+			return ((::MoleMole::ConfigPreIFixTask*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIGPREIFIXTASK_EAGINELABEL_OFFSET))();
 		}
 	};
 }

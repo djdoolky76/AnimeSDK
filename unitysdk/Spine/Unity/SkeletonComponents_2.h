@@ -4,7 +4,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SkeletonComponents_2_TypeDefinitionIndex = 38152;
+	inline static constexpr unsigned int SkeletonComponents_2_TypeDefinitionIndex = 39072;
 
 	template <typename T1, typename T2>
 	struct alignas(8) SkeletonComponents_2

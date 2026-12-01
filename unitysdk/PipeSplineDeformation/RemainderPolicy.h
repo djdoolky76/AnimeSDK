@@ -3,12 +3,12 @@
 
 namespace PipeSplineDeformation
 {
-	inline static constexpr unsigned int RemainderPolicy_TypeDefinitionIndex = 26248;
+	inline static constexpr unsigned int RemainderPolicy_TypeDefinitionIndex = 27123;
 
 	enum class RemainderPolicy : ::System::Int32
 	{
-		Partial = 1,
 		Ignore = 0,
+		Partial = 1,
 		Stretch = 2,
 	};
 }

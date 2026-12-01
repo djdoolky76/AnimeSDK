@@ -8,7 +8,7 @@
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/CameraData.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/PostCullRenderingData.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/RenderingData.h"
-#include "unitysdk/UnityEngine/Rendering/Universal/OpaquePostProcessSecond___c__DisplayClass14_0.h"
+#include "unitysdk/UnityEngine/Rendering/Universal/OpaquePostProcessSecond___c__DisplayClass15_0.h"
 #include "unitysdk/UnityEngine/Rendering/ScriptableRenderContext.h"
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector2.h"
@@ -21,50 +21,51 @@ namespace UnityEngine::Rendering::Universal { class NapBloom; }
 namespace UnityEngine::Rendering::Universal { class OpaquePostProcessSecond_BloomCombineData; }
 namespace UnityEngine::Rendering::Universal { class OpaquePostProcessSecond_BloomData; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1C9C4050)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_GETBLOOMTHRESHOLDPARAMS_OFFSET UNITYSDK_OFFSET(0x1C9C87F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_GETTARGETBLOOMSOURCESIZE_OFFSET UNITYSDK_OFFSET(0x1C9C87A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_GETUEBLOOMTHRESHOLDPARAMS_OFFSET UNITYSDK_OFFSET(0x1C9C88C0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_LUMINANCE_OFFSET UNITYSDK_OFFSET(0x1C9C8AE0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_PREPAREHIGHQUALITYBLOOMDATA_OFFSET UNITYSDK_OFFSET(0x1C9C4AA0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_SETUP_OFFSET UNITYSDK_OFFSET(0x1C9C3F50)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_UEBLOOM_OFFSET UNITYSDK_OFFSET(0x1C9C54C0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C9C8B40)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND__CTOR_OFFSET UNITYSDK_OFFSET(0x1C9C39E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND__UEBLOOM_G__DRAWBLOOMPASS_14_0_OFFSET UNITYSDK_OFFSET(0x1C9C7700)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_BLOOMFORMAT_OFFSET UNITYSDK_OFFSET(0x1DBC8DF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DBC94B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_GETBLOOMTHRESHOLDPARAMS_OFFSET UNITYSDK_OFFSET(0x1DBCDD40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_GETTARGETBLOOMSOURCESIZE_OFFSET UNITYSDK_OFFSET(0x1DBCDCF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_GETUEBLOOMTHRESHOLDPARAMS_OFFSET UNITYSDK_OFFSET(0x1DBCDE10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_LUMINANCE_OFFSET UNITYSDK_OFFSET(0x1DBCE030)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_PREPAREHIGHQUALITYBLOOMDATA_OFFSET UNITYSDK_OFFSET(0x1DBC9EF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_SETUP_OFFSET UNITYSDK_OFFSET(0x1DBC93B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_UEBLOOM_OFFSET UNITYSDK_OFFSET(0x1DBCA9B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBCE090)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND__CTOR_OFFSET UNITYSDK_OFFSET(0x1DBC8E40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND__UEBLOOM_G__DRAWBLOOMPASS_15_0_OFFSET UNITYSDK_OFFSET(0x1DBCCC30)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int OpaquePostProcessSecond_TypeDefinitionIndex = 26311;
+	inline static constexpr unsigned int OpaquePostProcessSecond_TypeDefinitionIndex = 27914;
 
 	class OpaquePostProcessSecond : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
-		static ::System::Single* StaticGet_s_GlareScalerForHDR()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(OpaquePostProcessSecond_TypeDefinitionIndex)->GetStaticField(0x14320);
-		}
 		static ::System::Boolean* StaticGet_s_OverrideHDRBloomValue()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(OpaquePostProcessSecond_TypeDefinitionIndex)->GetStaticField(0x14324);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(OpaquePostProcessSecond_TypeDefinitionIndex)->GetStaticField(0x164C0);
 		}
 		static ::System::Single* StaticGet_s_GlareThresholdForHDR()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(OpaquePostProcessSecond_TypeDefinitionIndex)->GetStaticField(0x14328);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(OpaquePostProcessSecond_TypeDefinitionIndex)->GetStaticField(0x164C4);
+		}
+		static ::System::Single* StaticGet_s_GlareScalerForHDR()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(OpaquePostProcessSecond_TypeDefinitionIndex)->GetStaticField(0x164C8);
 		}
 		// static const ::System::Int32 BloomSizeScale = 0x4; // 0x0
 		// static const ::System::Int32 k_MaxBloomMipCount = 0x7; // 0x0
 		// static const ::System::Int32 k_RTGuardBandSize = 0x4; // 0x0
-		::Il2CppArray<::System::Object*>* bloomStages; // 0xA8
-		::UnityEngine::Rendering::Universal::OpaquePostProcessSecond_BloomCombineData* bloomCombineData; // 0xB0
-		::UnityEngine::Rendering::Universal::OpaquePostProcessSecond_BloomData* bloomData; // 0xB8
-		::UnityEngine::Rendering::Universal::NapBloom* _napBloom; // 0xC0
-		::WeatherConfig* weatherConfig; // 0xC8
+		::UnityEngine::Rendering::Universal::OpaquePostProcessSecond_BloomCombineData* bloomCombineData; // 0xA8
+		::UnityEngine::Rendering::Universal::NapBloom* _napBloom; // 0xB0
+		::Il2CppArray<::System::Object*>* bloomStages; // 0xB8
+		::WeatherConfig* weatherConfig; // 0xC0
+		::UnityEngine::Rendering::Universal::OpaquePostProcessSecond_BloomData* bloomData; // 0xC8
 		::UnityEngine::Rendering::RenderTargetIdentifier sourceColor; // 0xD0
-		::UnityEngine::Rendering::RenderTargetIdentifier sourceDepth; // 0xF8
-		::UnityEngine::Experimental::Rendering::GraphicsFormat m_DefaultHDRFormat; // 0x120
-		::System::Single oldHdrMaxLum; // 0x124
-		::UnityEngine::Vector4 m_BloomBicubicParams; // 0x128
+		::UnityEngine::Vector4 m_BloomBicubicParams; // 0xF8
+		::UnityEngine::Rendering::RenderTargetIdentifier sourceDepth; // 0x108
+		::UnityEngine::Experimental::Rendering::GraphicsFormat m_DefaultHDRFormat; // 0x130
+		::System::Single oldHdrMaxLum; // 0x134
 
 		::System::Void _ctor(::UnityEngine::NAPRenderPipeline0::RenderPassEvent passEvent)
 		{
@@ -74,6 +75,11 @@ namespace UnityEngine::Rendering::Universal
 		static ::System::Void _cctor()
 		{
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND__CCTOR_OFFSET))();
+		}
+
+		::UnityEngine::Experimental::Rendering::GraphicsFormat BloomFormat(::UnityEngine::NAPRenderPipeline0::CameraData& cameraData)
+		{
+			return ((::UnityEngine::Experimental::Rendering::GraphicsFormat(*)(::PVOID, ::UnityEngine::NAPRenderPipeline0::CameraData&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_BLOOMFORMAT_OFFSET))(this, cameraData);
 		}
 
 		::System::Void Setup(::UnityEngine::Rendering::RenderTargetIdentifier colorSource, ::UnityEngine::Rendering::RenderTargetIdentifier depthSource, ::UnityEngine::Rendering::Universal::NapBloom* boomConfig, ::WeatherConfig* _weatherConfig)
@@ -116,9 +122,9 @@ namespace UnityEngine::Rendering::Universal
 			return ((::System::Single(*)(::UnityEngine::Color&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND_LUMINANCE_OFFSET))(color);
 		}
 
-		::System::Void _UEBloom_g__DrawBloomPass_14_0(::UnityEngine::Rendering::RenderTargetIdentifier src, ::UnityEngine::Rendering::RenderTargetIdentifier dst, ::UnityEngine::Vector2 inputSize, ::System::Int32 pass, ::UnityEngine::Rendering::Universal::OpaquePostProcessSecond___c__DisplayClass14_0& param_4)
+		::System::Void _UEBloom_g__DrawBloomPass_15_0(::UnityEngine::Rendering::RenderTargetIdentifier src, ::UnityEngine::Rendering::RenderTargetIdentifier dst, ::UnityEngine::Vector2 inputSize, ::System::Int32 pass, ::UnityEngine::Rendering::Universal::OpaquePostProcessSecond___c__DisplayClass15_0& param_4)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::RenderTargetIdentifier, ::UnityEngine::Rendering::RenderTargetIdentifier, ::UnityEngine::Vector2, ::System::Int32, ::UnityEngine::Rendering::Universal::OpaquePostProcessSecond___c__DisplayClass14_0&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND__UEBLOOM_G__DRAWBLOOMPASS_14_0_OFFSET))(this, src, dst, inputSize, pass, param_4);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::RenderTargetIdentifier, ::UnityEngine::Rendering::RenderTargetIdentifier, ::UnityEngine::Vector2, ::System::Int32, ::UnityEngine::Rendering::Universal::OpaquePostProcessSecond___c__DisplayClass15_0&))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND__UEBLOOM_G__DRAWBLOOMPASS_15_0_OFFSET))(this, src, dst, inputSize, pass, param_4);
 		}
 	};
 }

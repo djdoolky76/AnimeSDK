@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int SceneDensityInfo_TypeDefinitionIndex = 80652;
+	inline static constexpr unsigned int SceneDensityInfo_TypeDefinitionIndex = 79644;
 
 	struct alignas(8) SceneDensityInfo
 	{

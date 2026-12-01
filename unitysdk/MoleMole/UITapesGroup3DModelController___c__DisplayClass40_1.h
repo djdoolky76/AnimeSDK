@@ -6,21 +6,21 @@
 namespace MoleMole { class UITape3DModelController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS40_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1718C330)
-#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS40_1__PERFORMANCEEXPAND_B__1_OFFSET UNITYSDK_OFFSET(0x1718C340)
-#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS40_1__PERFORMANCEEXPAND_B__2_OFFSET UNITYSDK_OFFSET(0x1718C4F0)
+#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS40_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1982DE90)
+#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS40_1__PERFORMANCEEXPAND_B__1_OFFSET UNITYSDK_OFFSET(0x1982DEA0)
+#define MOLEMOLE_UITAPESGROUP3DMODELCONTROLLER___C__DISPLAYCLASS40_1__PERFORMANCEEXPAND_B__2_OFFSET UNITYSDK_OFFSET(0x1982E050)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITapesGroup3DModelController___c__DisplayClass40_1_TypeDefinitionIndex = 84911;
+	inline static constexpr unsigned int UITapesGroup3DModelController___c__DisplayClass40_1_TypeDefinitionIndex = 62914;
 
 	template <typename T>
 	class UITapesGroup3DModelController___c__DisplayClass40_1 : public ::System::Object
 	{
 	public:
-		::MoleMole::UITape3DModelController* tape; // 0x10
-		::System::Object* CS___8__locals1; // 0x18
-		::System::Action* __9__2; // 0x20
+		::System::Action* __9__2; // 0x10
+		::MoleMole::UITape3DModelController* tape; // 0x18
+		::System::Object* CS___8__locals1; // 0x20
 		::UnityEngine::Vector3 targetPos; // 0x28
 
 		::System::Void _ctor()

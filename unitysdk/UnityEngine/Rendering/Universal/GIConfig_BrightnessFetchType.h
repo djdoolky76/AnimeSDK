@@ -3,11 +3,11 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GIConfig_BrightnessFetchType_TypeDefinitionIndex = 26160;
+	inline static constexpr unsigned int GIConfig_BrightnessFetchType_TypeDefinitionIndex = 27987;
 
 	enum class GIConfig_BrightnessFetchType : ::System::Int32
 	{
-		Luminance = 1,
 		HSV = 0,
+		Luminance = 1,
 	};
 }

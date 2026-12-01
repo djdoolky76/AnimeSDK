@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TransparencySortMode_TypeDefinitionIndex = 5215;
+	inline static constexpr unsigned int TransparencySortMode_TypeDefinitionIndex = 5216;
 
 	enum class TransparencySortMode : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_NPCSPRINGATTACHMENT_SPRINGPARAMETERS__CTOR_OFFSET UNITYSDK_OFFSET(0x1004A860)
+#define NPCCROWD_NPCSPRINGATTACHMENT_SPRINGPARAMETERS__CTOR_OFFSET UNITYSDK_OFFSET(0x1081D240)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSpringAttachment_SpringParameters_TypeDefinitionIndex = 49804;
+	inline static constexpr unsigned int NPCSpringAttachment_SpringParameters_TypeDefinitionIndex = 85375;
 
 	class NPCSpringAttachment_SpringParameters : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowEffectCamera_TypeDefinitionIndex = 87400;
+	inline static constexpr unsigned int HollowEffectCamera_TypeDefinitionIndex = 59859;
 
 	enum class HollowEffectCamera : ::System::Int32
 	{

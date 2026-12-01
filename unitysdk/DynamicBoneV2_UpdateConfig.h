@@ -6,9 +6,9 @@
 
 namespace UnityEngine { class Transform; }
 
-#define DYNAMICBONEV2_UPDATECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AF650)
+#define DYNAMICBONEV2_UPDATECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x21135A20)
 
-inline static constexpr unsigned int DynamicBoneV2_UpdateConfig_TypeDefinitionIndex = 34864;
+inline static constexpr unsigned int DynamicBoneV2_UpdateConfig_TypeDefinitionIndex = 35772;
 
 class DynamicBoneV2_UpdateConfig : public ::System::Object
 {

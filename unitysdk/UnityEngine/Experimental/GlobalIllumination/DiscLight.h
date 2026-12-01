@@ -9,7 +9,7 @@
 
 namespace UnityEngine::Experimental::GlobalIllumination
 {
-	inline static constexpr unsigned int DiscLight_TypeDefinitionIndex = 6335;
+	inline static constexpr unsigned int DiscLight_TypeDefinitionIndex = 6338;
 
 	struct alignas(4) DiscLight
 	{

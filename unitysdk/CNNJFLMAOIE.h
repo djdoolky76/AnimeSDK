@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JCLOKDEPJPI.h"
+#include "unitysdk/JKMGGGMMJBM.h"
+#include "unitysdk/LMJEIENJFJP.h"
+
+#define CNNJFLMAOIE_FCMCFAJKCED_1_OFFSET UNITYSDK_OFFSET(0x17639EB0)
+#define CNNJFLMAOIE_FCMCFAJKCED_OFFSET UNITYSDK_OFFSET(0x17639D30)
+#define CNNJFLMAOIE__CTOR_OFFSET UNITYSDK_OFFSET(0x17639C00)
+
+inline static constexpr unsigned int CNNJFLMAOIE_TypeDefinitionIndex = 73569;
+
+class CNNJFLMAOIE : public ::JCLOKDEPJPI
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CNNJFLMAOIE__CTOR_OFFSET))(this);
+	}
+
+	static ::CNNJFLMAOIE* FCMCFAJKCED(::JKMGGGMMJBM FMDOPGOFADH, ::LMJEIENJFJP PFIBIGEPMMD)
+	{
+		return ((::CNNJFLMAOIE*(*)(::JKMGGGMMJBM, ::LMJEIENJFJP))((::PBYTE)hIl2Cpp + CNNJFLMAOIE_FCMCFAJKCED_OFFSET))(FMDOPGOFADH, PFIBIGEPMMD);
+	}
+
+	static ::CNNJFLMAOIE* FCMCFAJKCED_1()
+	{
+		return ((::CNNJFLMAOIE*(*)())((::PBYTE)hIl2Cpp + CNNJFLMAOIE_FCMCFAJKCED_1_OFFSET))();
+	}
+};

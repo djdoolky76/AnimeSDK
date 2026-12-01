@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_BATTLE_RBDEFFECTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xFFB4EA0)
+#define MOLEMOLE_BATTLE_RBDEFFECTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x10859CE0)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int RBDEffectInfo_TypeDefinitionIndex = 76011;
+	inline static constexpr unsigned int RBDEffectInfo_TypeDefinitionIndex = 83177;
 
 	class RBDEffectInfo : public ::System::Object
 	{

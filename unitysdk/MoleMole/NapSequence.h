@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/Sequence.h"
 
-#define MOLEMOLE_NAPSEQUENCE_GETPRIORITY_OFFSET UNITYSDK_OFFSET(0x14B12270)
-#define MOLEMOLE_NAPSEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x14B122C0)
-#define MOLEMOLE_NAPSEQUENCE___BASE_GETPRIORITY_OFFSET UNITYSDK_OFFSET(0x14B12350)
+#define MOLEMOLE_NAPSEQUENCE_GETPRIORITY_OFFSET UNITYSDK_OFFSET(0x13D385A0)
+#define MOLEMOLE_NAPSEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x13D385F0)
+#define MOLEMOLE_NAPSEQUENCE___BASE_GETPRIORITY_OFFSET UNITYSDK_OFFSET(0x13D38680)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int NapSequence_TypeDefinitionIndex = 62245;
+	inline static constexpr unsigned int NapSequence_TypeDefinitionIndex = 79197;
 
 	class NapSequence : public ::BehaviorDesigner::Runtime::Tasks::Sequence
 	{

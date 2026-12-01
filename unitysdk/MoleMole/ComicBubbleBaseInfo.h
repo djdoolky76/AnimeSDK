@@ -6,11 +6,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::Timeline { class BubbleInfo; }
 namespace UnityEngine::Timeline { class WwiseAudioInfo; }
 
-#define MOLEMOLE_COMICBUBBLEBASEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F43C3A0)
+#define MOLEMOLE_COMICBUBBLEBASEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x20B09940)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicBubbleBaseInfo_TypeDefinitionIndex = 32197;
+	inline static constexpr unsigned int ComicBubbleBaseInfo_TypeDefinitionIndex = 33105;
 
 	class ComicBubbleBaseInfo : public ::System::Object
 	{

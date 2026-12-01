@@ -2,11 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_THIRDPERSONSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B93EA00)
+namespace MoleMole::Cameras { class PhotoCameraHeightConfig; }
+
+#define MOLEMOLE_CONFIG_THIRDPERSONSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D17B120)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ThirdPersonScale_TypeDefinitionIndex = 69356;
+	inline static constexpr unsigned int ThirdPersonScale_TypeDefinitionIndex = 60178;
 
 	class ThirdPersonScale : public ::System::Object
 	{
@@ -20,9 +22,11 @@ namespace MoleMole::Config
 		::System::Single Roll; // 0x28
 		::System::Single MoveVertical; // 0x2C
 		::System::Single MoveHorizontal; // 0x30
-		::System::Single RotateVertical; // 0x34
-		::System::Single RotateHorizontal; // 0x38
-		::System::Single Forward; // 0x3C
+		::System::Byte _padding0[0x4];
+		::MoleMole::Cameras::PhotoCameraHeightConfig* HeightMovement; // 0x38
+		::System::Single RotateVertical; // 0x40
+		::System::Single RotateHorizontal; // 0x44
+		::System::Single Forward; // 0x48
 
 		::System::Void _ctor()
 		{

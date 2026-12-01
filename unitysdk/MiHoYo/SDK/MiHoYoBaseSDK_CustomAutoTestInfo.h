@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYO_SDK_MIHOYOBASESDK_CUSTOMAUTOTESTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F557A80)
+#define MIHOYO_SDK_MIHOYOBASESDK_CUSTOMAUTOTESTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x20C41F40)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoBaseSDK_CustomAutoTestInfo_TypeDefinitionIndex = 35290;
+	inline static constexpr unsigned int MiHoYoBaseSDK_CustomAutoTestInfo_TypeDefinitionIndex = 36198;
 
 	class MiHoYoBaseSDK_CustomAutoTestInfo : public ::System::Object
 	{

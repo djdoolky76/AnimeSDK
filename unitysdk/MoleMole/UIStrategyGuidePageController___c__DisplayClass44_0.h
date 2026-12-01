@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuidePageController___c__DisplayClass44_0_TypeDefinitionIndex = 52238;
+	inline static constexpr unsigned int UIStrategyGuidePageController___c__DisplayClass44_0_TypeDefinitionIndex = 48653;
 
 	struct alignas(8) UIStrategyGuidePageController___c__DisplayClass44_0
 	{

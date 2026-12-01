@@ -4,24 +4,24 @@
 
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIDOUBLEWEEKPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19FB87E0)
-#define MOLEMOLE_UIDOUBLEWEEKPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19FB8820)
-#define MOLEMOLE_UIDOUBLEWEEKPAGECONTROLLER___C__INITVIEW_B__11_0_OFFSET UNITYSDK_OFFSET(0x19FB8830)
+#define MOLEMOLE_UIDOUBLEWEEKPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C019D20)
+#define MOLEMOLE_UIDOUBLEWEEKPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1C019D60)
+#define MOLEMOLE_UIDOUBLEWEEKPAGECONTROLLER___C__INITVIEW_B__11_0_OFFSET UNITYSDK_OFFSET(0x1C019D70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDoubleWeekPageController___c_TypeDefinitionIndex = 51933;
+	inline static constexpr unsigned int UIDoubleWeekPageController___c_TypeDefinitionIndex = 65770;
 
 	class UIDoubleWeekPageController___c : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__11_0()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleWeekPageController___c_TypeDefinitionIndex)->GetStaticField(0x38D00);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleWeekPageController___c_TypeDefinitionIndex)->GetStaticField(0x3BE70);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleWeekPageController___c_TypeDefinitionIndex)->GetStaticField(0x38D08);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleWeekPageController___c_TypeDefinitionIndex)->GetStaticField(0x3BE78);
 		}
 
 		static ::System::Void _cctor()

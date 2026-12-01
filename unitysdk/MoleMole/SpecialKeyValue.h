@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SPECIALKEYVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x14B1DA60)
+#define MOLEMOLE_SPECIALKEYVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x13D43DF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SpecialKeyValue_TypeDefinitionIndex = 58262;
+	inline static constexpr unsigned int SpecialKeyValue_TypeDefinitionIndex = 41435;
 
 	class SpecialKeyValue : public ::System::Object
 	{

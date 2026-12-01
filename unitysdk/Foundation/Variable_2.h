@@ -8,7 +8,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Variable_2_TypeDefinitionIndex = 9096;
+	inline static constexpr unsigned int Variable_2_TypeDefinitionIndex = 8944;
 
 	template <typename T1, typename T2>
 	struct alignas(8) Variable_2

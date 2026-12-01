@@ -6,12 +6,12 @@
 
 namespace MoleMole { class FishFreeCameraConfig; }
 
-#define MOLEMOLE_FISHPOSCONFIG_KHEHAJGMOAM_OFFSET UNITYSDK_OFFSET(0x1B4A6370)
-#define MOLEMOLE_FISHPOSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4A6360)
+#define MOLEMOLE_FISHPOSCONFIG_MGNIMNLKIDK_OFFSET UNITYSDK_OFFSET(0x1DD1A790)
+#define MOLEMOLE_FISHPOSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DD1A780)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FishPosConfig_TypeDefinitionIndex = 73033;
+	inline static constexpr unsigned int FishPosConfig_TypeDefinitionIndex = 82887;
 
 	class FishPosConfig : public ::System::Object
 	{
@@ -34,9 +34,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_FISHPOSCONFIG__CTOR_OFFSET))(this);
 		}
 
-		::System::Single KHEHAJGMOAM(::System::Boolean GKEABJGOLPD)
+		::System::Single MGNIMNLKIDK(::System::Boolean OFIPGAKGACA)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_FISHPOSCONFIG_KHEHAJGMOAM_OFFSET))(this, GKEABJGOLPD);
+			return ((::System::Single(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_FISHPOSCONFIG_MGNIMNLKIDK_OFFSET))(this, OFIPGAKGACA);
 		}
 	};
 }

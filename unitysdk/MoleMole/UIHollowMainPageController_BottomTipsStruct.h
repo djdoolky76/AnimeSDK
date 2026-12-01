@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainPageController_BottomTipsStruct_TypeDefinitionIndex = 84611;
+	inline static constexpr unsigned int UIHollowMainPageController_BottomTipsStruct_TypeDefinitionIndex = 71886;
 
 	struct alignas(8) UIHollowMainPageController_BottomTipsStruct
 	{

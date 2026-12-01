@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_CUSTOMSETWAVEMONSTERINFONODE__CTOR_OFFSET UNITYSDK_OFFSET(0x12447A10)
+#define MOLEMOLE_FLOWCANVAS_NODES_CUSTOMSETWAVEMONSTERINFONODE__CTOR_OFFSET UNITYSDK_OFFSET(0x147BF970)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CustomSetWaveMonsterInfoNode_TypeDefinitionIndex = 80833;
+	inline static constexpr unsigned int CustomSetWaveMonsterInfoNode_TypeDefinitionIndex = 80033;
 
 	class CustomSetWaveMonsterInfoNode
 	{

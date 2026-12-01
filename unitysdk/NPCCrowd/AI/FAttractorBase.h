@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_AI_FATTRACTORBASE_GETENABLE_OFFSET UNITYSDK_OFFSET(0x6CA580)
-#define NPCCROWD_AI_FATTRACTORBASE_QUERYENABLE_OFFSET UNITYSDK_OFFSET(0x6CA5D0)
+#define NPCCROWD_AI_FATTRACTORBASE_GETENABLE_OFFSET UNITYSDK_OFFSET(0x73D850)
+#define NPCCROWD_AI_FATTRACTORBASE_QUERYENABLE_OFFSET UNITYSDK_OFFSET(0x73D8A0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int FAttractorBase_TypeDefinitionIndex = 85055;
+	inline static constexpr unsigned int FAttractorBase_TypeDefinitionIndex = 76242;
 
 	struct alignas(4) FAttractorBase
 	{

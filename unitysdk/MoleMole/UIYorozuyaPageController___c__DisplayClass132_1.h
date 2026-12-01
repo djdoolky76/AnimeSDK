@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIYOROZUYAPAGECONTROLLER___C__DISPLAYCLASS132_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18BECD40)
-#define MOLEMOLE_UIYOROZUYAPAGECONTROLLER___C__DISPLAYCLASS132_1__SETSCROLLVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x18BECD50)
+#define MOLEMOLE_UIYOROZUYAPAGECONTROLLER___C__DISPLAYCLASS132_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A242DC0)
+#define MOLEMOLE_UIYOROZUYAPAGECONTROLLER___C__DISPLAYCLASS132_1__SETSCROLLVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x1A242DD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaPageController___c__DisplayClass132_1_TypeDefinitionIndex = 42094;
+	inline static constexpr unsigned int UIYorozuyaPageController___c__DisplayClass132_1_TypeDefinitionIndex = 39236;
 
 	template <typename T>
 	class UIYorozuyaPageController___c__DisplayClass132_1 : public ::System::Object

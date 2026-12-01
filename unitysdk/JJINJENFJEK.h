@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+class ABDALBJBCHE;
+class JLMEFNIEHIH;
+
+#define JJINJENFJEK_AEOGBPLGKKC_OFFSET UNITYSDK_OFFSET(0x30B3D0)
+#define JJINJENFJEK_DCPBKDONDPA_OFFSET UNITYSDK_OFFSET(0x387030)
+#define JJINJENFJEK_NHAFGNBHBFC_OFFSET UNITYSDK_OFFSET(0x7AEF90)
+#define JJINJENFJEK_OMEIPMBIDBA_OFFSET UNITYSDK_OFFSET(0x7AEF40)
+#define JJINJENFJEK__CTOR_OFFSET UNITYSDK_OFFSET(0x7AEF30)
+
+inline static constexpr unsigned int JJINJENFJEK_TypeDefinitionIndex = 69110;
+
+struct alignas(8) JJINJENFJEK
+{
+	::JLMEFNIEHIH* JOBEBPNPMDB; // 0x10
+	::Il2CppArray<::ABDALBJBCHE*>* GLDGGBJGGLA; // 0x18
+	::System::Int32 _PDNHAIGMJKC_k__BackingField; // 0x20
+	::System::UInt32 _DFIJHCNONME_k__BackingField; // 0x24
+
+	::System::Void _ctor(::JLMEFNIEHIH* LCAKDEALIML, ::Il2CppArray<::ABDALBJBCHE*>* BOOODAOAGCC, ::System::Int32 GFFMHPMPOKP, ::System::UInt32 BCNOJANGMCD)
+	{
+		return ((::System::Void(*)(::PVOID, ::JLMEFNIEHIH*, ::Il2CppArray<::ABDALBJBCHE*>*, ::System::Int32, ::System::UInt32))((::PBYTE)hIl2Cpp + JJINJENFJEK__CTOR_OFFSET))(this, LCAKDEALIML, BOOODAOAGCC, GFFMHPMPOKP, BCNOJANGMCD);
+	}
+
+	::System::Boolean OMEIPMBIDBA(::JLMEFNIEHIH* LCAKDEALIML)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::JLMEFNIEHIH*))((::PBYTE)hIl2Cpp + JJINJENFJEK_OMEIPMBIDBA_OFFSET))(this, LCAKDEALIML);
+	}
+
+	::System::Int32 DCPBKDONDPA()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + JJINJENFJEK_DCPBKDONDPA_OFFSET))(this);
+	}
+
+	::System::UInt32 AEOGBPLGKKC()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + JJINJENFJEK_AEOGBPLGKKC_OFFSET))(this);
+	}
+
+	::ABDALBJBCHE* NHAFGNBHBFC(::System::Int32 BIOCAHKFBAA)
+	{
+		return ((::ABDALBJBCHE*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + JJINJENFJEK_NHAFGNBHBFC_OFFSET))(this, BIOCAHKFBAA);
+	}
+};

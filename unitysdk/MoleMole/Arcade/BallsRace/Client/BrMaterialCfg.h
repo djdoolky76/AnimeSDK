@@ -11,7 +11,7 @@ namespace UnityEngine { class Material; }
 
 namespace MoleMole::Arcade::BallsRace::Client
 {
-	inline static constexpr unsigned int BrMaterialCfg_TypeDefinitionIndex = 95099;
+	inline static constexpr unsigned int BrMaterialCfg_TypeDefinitionIndex = 99015;
 
 	struct alignas(8) BrMaterialCfg
 	{

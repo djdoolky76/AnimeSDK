@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_TAPTAPTOKEN_ISVALID_OFFSET UNITYSDK_OFFSET(0x1D91BEB0)
-#define MIHOYO_SDK_WIN_TAPTAPTOKEN__CTOR_OFFSET UNITYSDK_OFFSET(0x1D91BEA0)
+#define MIHOYO_SDK_WIN_TAPTAPTOKEN_ISVALID_OFFSET UNITYSDK_OFFSET(0x1EFE1E10)
+#define MIHOYO_SDK_WIN_TAPTAPTOKEN__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFE1E00)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int TapTapToken_TypeDefinitionIndex = 20667;
+	inline static constexpr unsigned int TapTapToken_TypeDefinitionIndex = 21261;
 
 	class TapTapToken : public ::System::Object
 	{
 	public:
-		::System::String* MacKey; // 0x10
-		::System::String* Kid; // 0x18
+		::System::String* Kid; // 0x10
+		::System::String* MacKey; // 0x18
 
 		::System::Void _ctor(::System::String* kid, ::System::String* macKey)
 		{

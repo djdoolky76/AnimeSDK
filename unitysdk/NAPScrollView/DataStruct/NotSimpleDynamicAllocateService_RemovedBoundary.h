@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NAPSCROLLVIEW_DATASTRUCT_NOTSIMPLEDYNAMICALLOCATESERVICE_REMOVEDBOUNDARY_GET_EMPTY_OFFSET UNITYSDK_OFFSET(0x113AD880)
+#define NAPSCROLLVIEW_DATASTRUCT_NOTSIMPLEDYNAMICALLOCATESERVICE_REMOVEDBOUNDARY_GET_EMPTY_OFFSET UNITYSDK_OFFSET(0x16FCE390)
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int NotSimpleDynamicAllocateService_RemovedBoundary_TypeDefinitionIndex = 68185;
+	inline static constexpr unsigned int NotSimpleDynamicAllocateService_RemovedBoundary_TypeDefinitionIndex = 67961;
 
 	struct alignas(4) NotSimpleDynamicAllocateService_RemovedBoundary
 	{

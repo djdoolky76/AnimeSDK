@@ -1,16 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/HPCDEGPPFGO.h"
 #include "unitysdk/Unity/Jobs/JobHandle.h"
+#include "unitysdk/Unity/Profiling/ProfilerMarker.h"
 #include "unitysdk/UnityEngine/ModifiableContactPair.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/PhysicsScene.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-class AIOGGGIHCAE;
-class CBHALHKAKLC;
+class AFMAIJLAAMH;
 class CrowdModuleMonoListener;
-class GEKNEEMAHBC;
-class LFDDLEHKGIK;
+class KLAALPHACFG;
+class MDCBEEEMEFL;
+class MPDFKFGLILC;
 class MonoEntityPostSimulationUpdateListener;
 namespace MoleMole { class MonoEntityIKUpdateListener; }
 namespace System { class Action; }
@@ -21,178 +23,201 @@ namespace System::Collections { class IEnumerator; }
 namespace UnityEngine { class Coroutine; }
 namespace UnityEngine { class WaitForEndOfFrame; }
 namespace UnityEngine { class WaitForFixedUpdate; }
-template <typename T1, typename T2> class CNKGGMABMGE_2;
+template <typename T1, typename T2> class DBDHGLDHFOD_2;
 
-#define MOLEMOLE_GAMEENGINE_ADDDEPENDENCY_OFFSET UNITYSDK_OFFSET(0x14316BD0)
-#define MOLEMOLE_GAMEENGINE_ADD_ONFRAMESTART_OFFSET UNITYSDK_OFFSET(0x14316630)
-#define MOLEMOLE_GAMEENGINE_AFTERLOCALSTORAGELOADED_OFFSET UNITYSDK_OFFSET(0x14318C80)
-#define MOLEMOLE_GAMEENGINE_AJBGCBFHLFJ_OFFSET UNITYSDK_OFFSET(0x14323940)
-#define MOLEMOLE_GAMEENGINE_AKAELJJKAOB_OFFSET UNITYSDK_OFFSET(0x1431D210)
-#define MOLEMOLE_GAMEENGINE_AKJOPBDGGKE_OFFSET UNITYSDK_OFFSET(0x14317C40)
-#define MOLEMOLE_GAMEENGINE_AWAKE_OFFSET UNITYSDK_OFFSET(0x14316C60)
-#define MOLEMOLE_GAMEENGINE_BIFHBOOLOAH_OFFSET UNITYSDK_OFFSET(0x14322300)
-#define MOLEMOLE_GAMEENGINE_BINDEXTRAUPDATEPHASECALLBACK_OFFSET UNITYSDK_OFFSET(0x143176E0)
-#define MOLEMOLE_GAMEENGINE_BMFHJKPABFA_OFFSET UNITYSDK_OFFSET(0x143187D0)
-#define MOLEMOLE_GAMEENGINE_BNIGANIDEGL_OFFSET UNITYSDK_OFFSET(0x14324200)
-#define MOLEMOLE_GAMEENGINE_CINPGGCAJPI_OFFSET UNITYSDK_OFFSET(0x1431FFF0)
-#define MOLEMOLE_GAMEENGINE_CKAHBMBIJIM_OFFSET UNITYSDK_OFFSET(0x1431F3F0)
-#define MOLEMOLE_GAMEENGINE_CKHFIDJIICA_OFFSET UNITYSDK_OFFSET(0x14321560)
-#define MOLEMOLE_GAMEENGINE_CLAMPDOUBLE_OFFSET UNITYSDK_OFFSET(0x14316290)
-#define MOLEMOLE_GAMEENGINE_CMMJCPIOLDL_OFFSET UNITYSDK_OFFSET(0x14321FA0)
-#define MOLEMOLE_GAMEENGINE_CPKNNCBJKDH_OFFSET UNITYSDK_OFFSET(0x14319380)
-#define MOLEMOLE_GAMEENGINE_CREATEWHENRESTART_OFFSET UNITYSDK_OFFSET(0x1431FAB0)
-#define MOLEMOLE_GAMEENGINE_DBHMMFEKKID_OFFSET UNITYSDK_OFFSET(0x143202C0)
-#define MOLEMOLE_GAMEENGINE_DISPOSEWHENRESTART_OFFSET UNITYSDK_OFFSET(0x1431FCD0)
-#define MOLEMOLE_GAMEENGINE_DNFDNCOHLBH_OFFSET UNITYSDK_OFFSET(0x14322280)
-#define MOLEMOLE_GAMEENGINE_DNIAECLNCGD_OFFSET UNITYSDK_OFFSET(0x14319650)
-#define MOLEMOLE_GAMEENGINE_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x14318D80)
-#define MOLEMOLE_GAMEENGINE_FORCEQUITAPPLICATION2_OFFSET UNITYSDK_OFFSET(0x1431F130)
-#define MOLEMOLE_GAMEENGINE_FORCEQUITAPPLICATION_OFFSET UNITYSDK_OFFSET(0x1431EEE0)
-#define MOLEMOLE_GAMEENGINE_GCDLMFAPPDB_OFFSET UNITYSDK_OFFSET(0x14321930)
-#define MOLEMOLE_GAMEENGINE_GETCURGAMECONTEXT_OFFSET UNITYSDK_OFFSET(0x1431F790)
-#define MOLEMOLE_GAMEENGINE_GETCURGAMETYPE_OFFSET UNITYSDK_OFFSET(0x1431F6F0)
-#define MOLEMOLE_GAMEENGINE_GETLASTGAMECONTEXT_OFFSET UNITYSDK_OFFSET(0x1431F7E0)
-#define MOLEMOLE_GAMEENGINE_GETLASTGAMETYPE_OFFSET UNITYSDK_OFFSET(0x1431F740)
-#define MOLEMOLE_GAMEENGINE_GETNAPSEED_OFFSET UNITYSDK_OFFSET(0x14316730)
-#define MOLEMOLE_GAMEENGINE_GET_APPLICATIONTARGETFRAMERATE_OFFSET UNITYSDK_OFFSET(0x143161B0)
-#define MOLEMOLE_GAMEENGINE_GET_BUDGETSEC_OFFSET UNITYSDK_OFFSET(0x143161C0)
-#define MOLEMOLE_GAMEENGINE_GET_CURGAME_OFFSET UNITYSDK_OFFSET(0x143163D0)
-#define MOLEMOLE_GAMEENGINE_GET_CURRENTRUNSEED_OFFSET UNITYSDK_OFFSET(0x14316BB0)
-#define MOLEMOLE_GAMEENGINE_GET_CURUISCENE_OFFSET UNITYSDK_OFFSET(0x143163E0)
-#define MOLEMOLE_GAMEENGINE_GET_HANDLEINPUTINEARLYUPDATE_OFFSET UNITYSDK_OFFSET(0x14316330)
-#define MOLEMOLE_GAMEENGINE_GET_ISDEVLEVEL_OFFSET UNITYSDK_OFFSET(0x14316440)
-#define MOLEMOLE_GAMEENGINE_GET_ISLOADING_OFFSET UNITYSDK_OFFSET(0x143165D0)
-#define MOLEMOLE_GAMEENGINE_GET_ISRESTART_OFFSET UNITYSDK_OFFSET(0x143163C0)
-#define MOLEMOLE_GAMEENGINE_GET_ISSEEDED_OFFSET UNITYSDK_OFFSET(0x14316BC0)
-#define MOLEMOLE_GAMEENGINE_GET_USEFULLTIMELIMIT_OFFSET UNITYSDK_OFFSET(0x14316190)
-#define MOLEMOLE_GAMEENGINE_GET_USETIMELIMIT_OFFSET UNITYSDK_OFFSET(0x14316170)
-#define MOLEMOLE_GAMEENGINE_GLOAGPFEFCJ_OFFSET UNITYSDK_OFFSET(0x14322E60)
-#define MOLEMOLE_GAMEENGINE_GMKBFENBJJE_OFFSET UNITYSDK_OFFSET(0x14324A10)
-#define MOLEMOLE_GAMEENGINE_GOTOLOGINGAME_OFFSET UNITYSDK_OFFSET(0x1431F830)
-#define MOLEMOLE_GAMEENGINE_HDCEJHKDCIK_OFFSET UNITYSDK_OFFSET(0x14322380)
-#define MOLEMOLE_GAMEENGINE_IKLPMFJLFDH_OFFSET UNITYSDK_OFFSET(0x14321710)
-#define MOLEMOLE_GAMEENGINE_INITCONFIGDATA_OFFSET UNITYSDK_OFFSET(0x1431ECE0)
-#define MOLEMOLE_GAMEENGINE_INITWHENRESTART_OFFSET UNITYSDK_OFFSET(0x1431FB00)
-#define MOLEMOLE_GAMEENGINE_JECIPCJHNCH_OFFSET UNITYSDK_OFFSET(0x14316D50)
-#define MOLEMOLE_GAMEENGINE_JHGOGOPMGBK_OFFSET UNITYSDK_OFFSET(0x14317EF0)
-#define MOLEMOLE_GAMEENGINE_JJIHHJDOGKJ_OFFSET UNITYSDK_OFFSET(0x14324C90)
-#define MOLEMOLE_GAMEENGINE_JMJGOEMOCOG_OFFSET UNITYSDK_OFFSET(0x14323980)
-#define MOLEMOLE_GAMEENGINE_KFGNEKMALPI_OFFSET UNITYSDK_OFFSET(0x1431BD10)
-#define MOLEMOLE_GAMEENGINE_KLPOBDPCMPC_OFFSET UNITYSDK_OFFSET(0x14316D90)
-#define MOLEMOLE_GAMEENGINE_KMGAEJAJCFN_OFFSET UNITYSDK_OFFSET(0x1431D1A0)
-#define MOLEMOLE_GAMEENGINE_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1431C450)
-#define MOLEMOLE_GAMEENGINE_LAUNCHERGAME_OFFSET UNITYSDK_OFFSET(0x1431F2C0)
-#define MOLEMOLE_GAMEENGINE_LEIOJINEDHA_OFFSET UNITYSDK_OFFSET(0x143220B0)
-#define MOLEMOLE_GAMEENGINE_MJLAPCGNMAM_OFFSET UNITYSDK_OFFSET(0x14324B20)
-#define MOLEMOLE_GAMEENGINE_MJMCDPPDAPC_OFFSET UNITYSDK_OFFSET(0x14323D10)
-#define MOLEMOLE_GAMEENGINE_MKDGHEMJIHI_OFFSET UNITYSDK_OFFSET(0x14323A10)
-#define MOLEMOLE_GAMEENGINE_NAMKCDGIIPM_OFFSET UNITYSDK_OFFSET(0x1431CE50)
-#define MOLEMOLE_GAMEENGINE_NNFLPJKLAOE_OFFSET UNITYSDK_OFFSET(0x14324880)
-#define MOLEMOLE_GAMEENGINE_NPHNJABKNLH_OFFSET UNITYSDK_OFFSET(0x1431FB50)
-#define MOLEMOLE_GAMEENGINE_ONAPPLICATIONFOCUS_OFFSET UNITYSDK_OFFSET(0x1431EAE0)
-#define MOLEMOLE_GAMEENGINE_ONAPPLICATIONPAUSE_OFFSET UNITYSDK_OFFSET(0x1431E650)
-#define MOLEMOLE_GAMEENGINE_ONAPPLICATIONQUIT_OFFSET UNITYSDK_OFFSET(0x1431E330)
-#define MOLEMOLE_GAMEENGINE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1431CF90)
-#define MOLEMOLE_GAMEENGINE_PMLANGFADHB_OFFSET UNITYSDK_OFFSET(0x14320160)
-#define MOLEMOLE_GAMEENGINE_POCKCPAPOFA_OFFSET UNITYSDK_OFFSET(0x1431BF80)
-#define MOLEMOLE_GAMEENGINE_REGISTERCONTACTMODIFYEVENTCCD_OFFSET UNITYSDK_OFFSET(0x14319BB0)
-#define MOLEMOLE_GAMEENGINE_REGISTERCONTACTMODIFYEVENT_OFFSET UNITYSDK_OFFSET(0x143198E0)
-#define MOLEMOLE_GAMEENGINE_REMOVE_ONFRAMESTART_OFFSET UNITYSDK_OFFSET(0x143166B0)
-#define MOLEMOLE_GAMEENGINE_SETLOADINGSTAGE_OFFSET UNITYSDK_OFFSET(0x1431F690)
-#define MOLEMOLE_GAMEENGINE_SETUPCURRENTCULTURE_OFFSET UNITYSDK_OFFSET(0x14318820)
-#define MOLEMOLE_GAMEENGINE_SET_BUDGETSEC_OFFSET UNITYSDK_OFFSET(0x143161D0)
-#define MOLEMOLE_GAMEENGINE_SET_CURRENTRUNSEED_OFFSET UNITYSDK_OFFSET(0x14316AE0)
-#define MOLEMOLE_GAMEENGINE_SET_HANDLEINPUTINEARLYUPDATE_OFFSET UNITYSDK_OFFSET(0x14316340)
-#define MOLEMOLE_GAMEENGINE_SET_ISDEVLEVEL_OFFSET UNITYSDK_OFFSET(0x14316450)
-#define MOLEMOLE_GAMEENGINE_SET_USEFULLTIMELIMIT_OFFSET UNITYSDK_OFFSET(0x143161A0)
-#define MOLEMOLE_GAMEENGINE_SET_USETIMELIMIT_OFFSET UNITYSDK_OFFSET(0x14316180)
-#define MOLEMOLE_GAMEENGINE_START_OFFSET UNITYSDK_OFFSET(0x14317A50)
-#define MOLEMOLE_GAMEENGINE_TESTANDINFORMFRAMESTART_OFFSET UNITYSDK_OFFSET(0x14318C10)
-#define MOLEMOLE_GAMEENGINE_UNBINDEXTRAUPDATECALLBACK_OFFSET UNITYSDK_OFFSET(0x143178C0)
-#define MOLEMOLE_GAMEENGINE_UNREGISTERCONTACTMODIFYEVENTCCD_OFFSET UNITYSDK_OFFSET(0x14319D70)
-#define MOLEMOLE_GAMEENGINE_UNREGISTERCONTACTMODIFYEVENT_OFFSET UNITYSDK_OFFSET(0x14319AA0)
-#define MOLEMOLE_GAMEENGINE_UPDATE_OFFSET UNITYSDK_OFFSET(0x14319E80)
-#define MOLEMOLE_GAMEENGINE__CCTOR_OFFSET UNITYSDK_OFFSET(0x14320150)
-#define MOLEMOLE_GAMEENGINE__CTOR_OFFSET UNITYSDK_OFFSET(0x14320090)
+#define MOLEMOLE_GAMEENGINE_ADDDEPENDENCY_OFFSET UNITYSDK_OFFSET(0x1317DD00)
+#define MOLEMOLE_GAMEENGINE_ADD_ONFRAMESTART_OFFSET UNITYSDK_OFFSET(0x1317D6A0)
+#define MOLEMOLE_GAMEENGINE_AELPGGAEPPB_OFFSET UNITYSDK_OFFSET(0x13188B30)
+#define MOLEMOLE_GAMEENGINE_AFTERLOCALSTORAGELOADED_OFFSET UNITYSDK_OFFSET(0x1317FF60)
+#define MOLEMOLE_GAMEENGINE_AHJBEDPFOCG_OFFSET UNITYSDK_OFFSET(0x13183970)
+#define MOLEMOLE_GAMEENGINE_AJKFMJJPNLH_OFFSET UNITYSDK_OFFSET(0x13184DE0)
+#define MOLEMOLE_GAMEENGINE_AWAKE_OFFSET UNITYSDK_OFFSET(0x1317DD90)
+#define MOLEMOLE_GAMEENGINE_BEAPFIGKOCM_OFFSET UNITYSDK_OFFSET(0x131891B0)
+#define MOLEMOLE_GAMEENGINE_BGEPLLJOMAL_OFFSET UNITYSDK_OFFSET(0x1318C7D0)
+#define MOLEMOLE_GAMEENGINE_BINDEXTRAUPDATEPHASECALLBACK_OFFSET UNITYSDK_OFFSET(0x1317E8D0)
+#define MOLEMOLE_GAMEENGINE_BOFHKIEIFFI_OFFSET UNITYSDK_OFFSET(0x13182F40)
+#define MOLEMOLE_GAMEENGINE_CBGMAKCBHPD_OFFSET UNITYSDK_OFFSET(0x131870C0)
+#define MOLEMOLE_GAMEENGINE_CLAMPDOUBLE_OFFSET UNITYSDK_OFFSET(0x1317D270)
+#define MOLEMOLE_GAMEENGINE_CLEAMLHGNAK_OFFSET UNITYSDK_OFFSET(0x1318D1D0)
+#define MOLEMOLE_GAMEENGINE_CNNAMJNPEIC_OFFSET UNITYSDK_OFFSET(0x13188020)
+#define MOLEMOLE_GAMEENGINE_CPAPDELOJCJ_OFFSET UNITYSDK_OFFSET(0x1317FAB0)
+#define MOLEMOLE_GAMEENGINE_CREATEWHENRESTART_OFFSET UNITYSDK_OFFSET(0x13187840)
+#define MOLEMOLE_GAMEENGINE_DGIDMBFHJBO_OFFSET UNITYSDK_OFFSET(0x13189280)
+#define MOLEMOLE_GAMEENGINE_DISPOSEWHENRESTART_OFFSET UNITYSDK_OFFSET(0x13187A60)
+#define MOLEMOLE_GAMEENGINE_DKAJAEHEOKJ_OFFSET UNITYSDK_OFFSET(0x13184E50)
+#define MOLEMOLE_GAMEENGINE_DOFIGCAMOKJ_OFFSET UNITYSDK_OFFSET(0x1317DED0)
+#define MOLEMOLE_GAMEENGINE_EBJLPMACOND_OFFSET UNITYSDK_OFFSET(0x1318A000)
+#define MOLEMOLE_GAMEENGINE_ECIJOGGPGBO_OFFSET UNITYSDK_OFFSET(0x131893F0)
+#define MOLEMOLE_GAMEENGINE_EKHJFILGJAI_OFFSET UNITYSDK_OFFSET(0x1318AF40)
+#define MOLEMOLE_GAMEENGINE_FHHMBALCFCO_OFFSET UNITYSDK_OFFSET(0x1318B530)
+#define MOLEMOLE_GAMEENGINE_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x13180060)
+#define MOLEMOLE_GAMEENGINE_FORCEQUITAPPLICATION2_OFFSET UNITYSDK_OFFSET(0x13186E00)
+#define MOLEMOLE_GAMEENGINE_FORCEQUITAPPLICATION_OFFSET UNITYSDK_OFFSET(0x13186BB0)
+#define MOLEMOLE_GAMEENGINE_GETCURGAMECONTEXT_OFFSET UNITYSDK_OFFSET(0x13187460)
+#define MOLEMOLE_GAMEENGINE_GETCURGAMETYPE_OFFSET UNITYSDK_OFFSET(0x131873C0)
+#define MOLEMOLE_GAMEENGINE_GETLASTGAMECONTEXT_OFFSET UNITYSDK_OFFSET(0x131874B0)
+#define MOLEMOLE_GAMEENGINE_GETLASTGAMETYPE_OFFSET UNITYSDK_OFFSET(0x13187410)
+#define MOLEMOLE_GAMEENGINE_GETNAPSEED_OFFSET UNITYSDK_OFFSET(0x1317D7A0)
+#define MOLEMOLE_GAMEENGINE_GET_APPLICATIONTARGETFRAMERATE_OFFSET UNITYSDK_OFFSET(0x1317D130)
+#define MOLEMOLE_GAMEENGINE_GET_BUDGETSEC_OFFSET UNITYSDK_OFFSET(0x1317D140)
+#define MOLEMOLE_GAMEENGINE_GET_CURGAME_OFFSET UNITYSDK_OFFSET(0x1317D440)
+#define MOLEMOLE_GAMEENGINE_GET_CURRENTRUNSEED_OFFSET UNITYSDK_OFFSET(0x1317DCE0)
+#define MOLEMOLE_GAMEENGINE_GET_CURRENTSCENESNAPSHOT_OFFSET UNITYSDK_OFFSET(0x1317D310)
+#define MOLEMOLE_GAMEENGINE_GET_CURUISCENE_OFFSET UNITYSDK_OFFSET(0x1317D450)
+#define MOLEMOLE_GAMEENGINE_GET_HANDLEINPUTINEARLYUPDATE_OFFSET UNITYSDK_OFFSET(0x1317D320)
+#define MOLEMOLE_GAMEENGINE_GET_ISDEVLEVEL_OFFSET UNITYSDK_OFFSET(0x1317D4B0)
+#define MOLEMOLE_GAMEENGINE_GET_ISLOADING_OFFSET UNITYSDK_OFFSET(0x1317D640)
+#define MOLEMOLE_GAMEENGINE_GET_ISRESTART_OFFSET UNITYSDK_OFFSET(0x1317D430)
+#define MOLEMOLE_GAMEENGINE_GET_ISSEEDED_OFFSET UNITYSDK_OFFSET(0x1317DCF0)
+#define MOLEMOLE_GAMEENGINE_GET_USEFULLTIMELIMIT_OFFSET UNITYSDK_OFFSET(0x1317D110)
+#define MOLEMOLE_GAMEENGINE_GET_USETIMELIMIT_OFFSET UNITYSDK_OFFSET(0x1317D0F0)
+#define MOLEMOLE_GAMEENGINE_GGGMFKMDPPM_OFFSET UNITYSDK_OFFSET(0x1318D260)
+#define MOLEMOLE_GAMEENGINE_GILHLKAAGBO_1_OFFSET UNITYSDK_OFFSET(0x13184CC0)
+#define MOLEMOLE_GAMEENGINE_GILHLKAAGBO_OFFSET UNITYSDK_OFFSET(0x13187FC0)
+#define MOLEMOLE_GAMEENGINE_GOTOLOGINGAME_OFFSET UNITYSDK_OFFSET(0x13187500)
+#define MOLEMOLE_GAMEENGINE_HLLKNHGDPFG_OFFSET UNITYSDK_OFFSET(0x13180970)
+#define MOLEMOLE_GAMEENGINE_IEGHAGKCFAL_OFFSET UNITYSDK_OFFSET(0x1318B4F0)
+#define MOLEMOLE_GAMEENGINE_IEOAONNGDLM_OFFSET UNITYSDK_OFFSET(0x13187DA0)
+#define MOLEMOLE_GAMEENGINE_IHDONBANBMM_OFFSET UNITYSDK_OFFSET(0x1318D480)
+#define MOLEMOLE_GAMEENGINE_ILJCPNAJFMH_OFFSET UNITYSDK_OFFSET(0x13184910)
+#define MOLEMOLE_GAMEENGINE_INITCONFIGDATA_OFFSET UNITYSDK_OFFSET(0x131869B0)
+#define MOLEMOLE_GAMEENGINE_INITWHENRESTART_OFFSET UNITYSDK_OFFSET(0x13187890)
+#define MOLEMOLE_GAMEENGINE_JBHNAOCFKNC_OFFSET UNITYSDK_OFFSET(0x13180660)
+#define MOLEMOLE_GAMEENGINE_JMIBOHFEKPB_OFFSET UNITYSDK_OFFSET(0x1318D060)
+#define MOLEMOLE_GAMEENGINE_KCKKOGPPFAK_OFFSET UNITYSDK_OFFSET(0x1318C940)
+#define MOLEMOLE_GAMEENGINE_KCPPHMLNEHG_OFFSET UNITYSDK_OFFSET(0x131878E0)
+#define MOLEMOLE_GAMEENGINE_KDGOAFMFJEO_OFFSET UNITYSDK_OFFSET(0x1318AD00)
+#define MOLEMOLE_GAMEENGINE_KFHPOFAFPPJ_OFFSET UNITYSDK_OFFSET(0x131891F0)
+#define MOLEMOLE_GAMEENGINE_KPDILAKILOI_OFFSET UNITYSDK_OFFSET(0x1317F170)
+#define MOLEMOLE_GAMEENGINE_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x13183E70)
+#define MOLEMOLE_GAMEENGINE_LAUNCHERGAME_OFFSET UNITYSDK_OFFSET(0x13186F90)
+#define MOLEMOLE_GAMEENGINE_LMNMJAGPCHA_OFFSET UNITYSDK_OFFSET(0x13189D00)
+#define MOLEMOLE_GAMEENGINE_LNIKPJBLEEN_OFFSET UNITYSDK_OFFSET(0x1318D1E0)
+#define MOLEMOLE_GAMEENGINE_MDNJJIPILCE_OFFSET UNITYSDK_OFFSET(0x1318B2F0)
+#define MOLEMOLE_GAMEENGINE_MFGHGPADCED_OFFSET UNITYSDK_OFFSET(0x1317DF10)
+#define MOLEMOLE_GAMEENGINE_MNOFEBHDBJP_OFFSET UNITYSDK_OFFSET(0x13189B50)
+#define MOLEMOLE_GAMEENGINE_MPHDKLIJFCP_OFFSET UNITYSDK_OFFSET(0x1317EEC0)
+#define MOLEMOLE_GAMEENGINE_OGBCDBOEICH_OFFSET UNITYSDK_OFFSET(0x1318A1F0)
+#define MOLEMOLE_GAMEENGINE_ONAPPLICATIONFOCUS_OFFSET UNITYSDK_OFFSET(0x131867B0)
+#define MOLEMOLE_GAMEENGINE_ONAPPLICATIONPAUSE_OFFSET UNITYSDK_OFFSET(0x13186320)
+#define MOLEMOLE_GAMEENGINE_ONAPPLICATIONQUIT_OFFSET UNITYSDK_OFFSET(0x13186000)
+#define MOLEMOLE_GAMEENGINE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x13184A50)
+#define MOLEMOLE_GAMEENGINE_PGOHKLDDNFG_OFFSET UNITYSDK_OFFSET(0x131898E0)
+#define MOLEMOLE_GAMEENGINE_REGISTERCONTACTMODIFYEVENTCCD_OFFSET UNITYSDK_OFFSET(0x13180F00)
+#define MOLEMOLE_GAMEENGINE_REGISTERCONTACTMODIFYEVENT_OFFSET UNITYSDK_OFFSET(0x13180C30)
+#define MOLEMOLE_GAMEENGINE_REMOVE_ONFRAMESTART_OFFSET UNITYSDK_OFFSET(0x1317D720)
+#define MOLEMOLE_GAMEENGINE_SETLOADINGSTAGE_OFFSET UNITYSDK_OFFSET(0x13187360)
+#define MOLEMOLE_GAMEENGINE_SETUPCURRENTCULTURE_OFFSET UNITYSDK_OFFSET(0x1317FB00)
+#define MOLEMOLE_GAMEENGINE_SET_BUDGETSEC_OFFSET UNITYSDK_OFFSET(0x1317D150)
+#define MOLEMOLE_GAMEENGINE_SET_CURRENTRUNSEED_OFFSET UNITYSDK_OFFSET(0x1317DC10)
+#define MOLEMOLE_GAMEENGINE_SET_HANDLEINPUTINEARLYUPDATE_OFFSET UNITYSDK_OFFSET(0x1317D380)
+#define MOLEMOLE_GAMEENGINE_SET_ISDEVLEVEL_OFFSET UNITYSDK_OFFSET(0x1317D4C0)
+#define MOLEMOLE_GAMEENGINE_SET_USEFULLTIMELIMIT_OFFSET UNITYSDK_OFFSET(0x1317D120)
+#define MOLEMOLE_GAMEENGINE_SET_USETIMELIMIT_OFFSET UNITYSDK_OFFSET(0x1317D100)
+#define MOLEMOLE_GAMEENGINE_START_OFFSET UNITYSDK_OFFSET(0x1317ECD0)
+#define MOLEMOLE_GAMEENGINE_TESTANDINFORMFRAMESTART_OFFSET UNITYSDK_OFFSET(0x1317FEF0)
+#define MOLEMOLE_GAMEENGINE_UNBINDEXTRAUPDATECALLBACK_OFFSET UNITYSDK_OFFSET(0x1317EB40)
+#define MOLEMOLE_GAMEENGINE_UNREGISTERCONTACTMODIFYEVENTCCD_OFFSET UNITYSDK_OFFSET(0x131810C0)
+#define MOLEMOLE_GAMEENGINE_UNREGISTERCONTACTMODIFYEVENT_OFFSET UNITYSDK_OFFSET(0x13180DF0)
+#define MOLEMOLE_GAMEENGINE_UPDATE_OFFSET UNITYSDK_OFFSET(0x131811D0)
+#define MOLEMOLE_GAMEENGINE__CCTOR_OFFSET UNITYSDK_OFFSET(0x13187F00)
+#define MOLEMOLE_GAMEENGINE__CTOR_OFFSET UNITYSDK_OFFSET(0x13187E40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GameEngine_TypeDefinitionIndex = 81899;
+	inline static constexpr unsigned int GameEngine_TypeDefinitionIndex = 86916;
 
 	class GameEngine : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Action** StaticGet_OnUpdateRawInputPreAction()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0x30AD0);
-		}
 		static ::MoleMole::GameEngine** StaticGet_instance()
 		{
-			return (::MoleMole::GameEngine**)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0x30AD8);
+			return (::MoleMole::GameEngine**)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0x32660);
 		}
-		static ::System::Boolean* StaticGet_QuitApplication()
+		static ::System::Action** StaticGet_OnUpdateRawInputPreAction()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xA4C0);
-		}
-		static ::System::Boolean* StaticGet_IJJOEAIOHFO()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xA4C1);
-		}
-		static ::System::Boolean* StaticGet_JIMOFKCEAHL()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xA4C2);
-		}
-		static ::System::Boolean* StaticGet_HalfFrameFixedUpdate()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xA4C3);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0x32668);
 		}
 		static ::System::Boolean* StaticGet_enableEarlyUpdateDeepProfile()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xA4C4);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xAAC0);
 		}
-		// static const ::System::Double NLNPIPOIAOL; // 0x0
-		// static const ::System::Double FBNKFGPPHGK; // 0x0
-		::System::Boolean _AOODMPBCGDG_k__BackingField; // 0x18
-		::System::Boolean _LMDGOKMCNOP_k__BackingField; // 0x19
+		static ::System::Boolean* StaticGet_JBAKHMEFECD()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xAAC1);
+		}
+		static ::System::Boolean* StaticGet_QuitApplication()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xAAC2);
+		}
+		static ::System::Boolean* StaticGet_HalfFrameFixedUpdate()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xAAC3);
+		}
+		static ::System::Boolean* StaticGet_DHINJLJBPBD()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xAAC4);
+		}
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_KGACBPILAHC()
+		{
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xAAC8);
+		}
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_HAAPFFKMDDI()
+		{
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xAAD0);
+		}
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_CDFADLIBJCA()
+		{
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xAAD8);
+		}
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_DNMBKLKAMIC()
+		{
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(GameEngine_TypeDefinitionIndex)->GetStaticField(0xAAE0);
+		}
+		// static const ::System::Double AAFGDIEBELJ; // 0x0
+		// static const ::System::Double AOJKOBMOKOI; // 0x0
+		::System::Boolean _JJPOOFJLFOE_k__BackingField; // 0x18
+		::System::Boolean _ALBJOKIGNCL_k__BackingField; // 0x19
 		::System::Byte _padding0[0x2];
-		::System::Int32 MNBFEKNPNMD; // 0x1C
-		::System::Double LJKNJLLNKDB; // 0x20
-		::UnityEngine::WaitForEndOfFrame* endOfFrame; // 0x28
-		::System::Boolean CNBDDHGNOFC; // 0x30
+		::System::Int32 IOLEEMJBCPL; // 0x1C
+		::System::Double MBMCHDMOPGF; // 0x20
+		::HPCDEGPPFGO _LHLIFJAKGGM_k__BackingField; // 0x28
+		::UnityEngine::WaitForEndOfFrame* endOfFrame; // 0x38
+		::System::Boolean AKOCFFGJKHK; // 0x40
 		::System::Byte _padding1[0x3];
-		::System::UInt32 FMIHHHJMLKI; // 0x34
-		::CrowdModuleMonoListener* MAMEBPFGHCD; // 0x38
-		::MoleMole::MonoEntityIKUpdateListener* CLLJBCBMKNN; // 0x40
-		::MonoEntityPostSimulationUpdateListener* NMOEIIHMLCG; // 0x48
-		::CBHALHKAKLC* GameSceneSwitch; // 0x50
-		::System::Boolean KPBJEMIDDGM; // 0x58
-		::System::Boolean isSceneDirectlyOpen; // 0x59
+		::System::UInt32 GMPFBCDELBJ; // 0x44
+		::CrowdModuleMonoListener* NDBOHOFCOAC; // 0x48
+		::MoleMole::MonoEntityIKUpdateListener* BEJGPCEMIFF; // 0x50
+		::MonoEntityPostSimulationUpdateListener* NANCIEGJCFC; // 0x58
+		::MPDFKFGLILC* GameSceneSwitch; // 0x60
+		::System::Boolean NFHJPCDGMOM; // 0x68
+		::System::Boolean isSceneDirectlyOpen; // 0x69
 		::System::Byte _padding2[0x6];
-		::System::Action_1<::System::Single>* OnBeforeUpdate; // 0x60
-		::System::Action_1<::System::Single>* OnAfterUpdate; // 0x68
-		::System::Action_1<::System::Boolean>* ApplicationFocus; // 0x70
-		::System::Action_1<::System::Single>* OnBeforeLateUpdate; // 0x78
-		::System::Action_1<::System::Single>* OnAfterLateUpdate; // 0x80
-		::System::Action_1<::System::Single>* OnAfterWaitForFixedUpdate; // 0x88
-		::System::Action* IEBIDPNGEBJ; // 0x90
-		::System::Int32 AELFBJCOHPN; // 0x98
-		::System::Int32 KECBMLBMMNK; // 0x9C
-		::System::Int32 BMNFJNKMCFO; // 0xA0
+		::System::Action_1<::System::Single>* OnBeforeUpdate; // 0x70
+		::System::Action_1<::System::Single>* OnAfterUpdate; // 0x78
+		::System::Action_1<::System::Boolean>* ApplicationFocus; // 0x80
+		::System::Action_1<::System::Single>* OnBeforeLateUpdate; // 0x88
+		::System::Action_1<::System::Single>* OnAfterLateUpdate; // 0x90
+		::System::Action_1<::System::Single>* OnAfterWaitForFixedUpdate; // 0x98
+		::System::Action* LMGGEGLIHHP; // 0xA0
+		::System::Int32 KPFDDECCLGA; // 0xA8
+		::System::Int32 DNCGGOCOEGC; // 0xAC
+		::System::Int32 JODNMGEPKBG; // 0xB0
 		::System::Byte _padding3[0x4];
-		::CNKGGMABMGE_2<::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*>* GBBGDAODNAP; // 0xA8
-		::CNKGGMABMGE_2<::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*>* GOLOFKCICGM; // 0xB0
-		::UnityEngine::WaitForFixedUpdate* ELOOGKBNDHJ; // 0xB8
-		::UnityEngine::Coroutine* GMOHBFANPJM; // 0xC0
-		::UnityEngine::WaitForEndOfFrame* AFENNFOEHFN; // 0xC8
-		::UnityEngine::Coroutine* LEGLGMADCCI; // 0xD0
-		::Unity::Jobs::JobHandle CIFKLCLGJKG; // 0xD8
-		::System::Boolean DCMMPEFHOIC; // 0xE8
+		::DBDHGLDHFOD_2<::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*>* JDPAFLDECOC; // 0xB8
+		::DBDHGLDHFOD_2<::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*>* JDAAAKIEAHN; // 0xC0
+		::UnityEngine::WaitForFixedUpdate* NOPDNLEFLGM; // 0xC8
+		::UnityEngine::Coroutine* JNDMIEEMLKL; // 0xD0
+		::UnityEngine::WaitForEndOfFrame* ICAGHGGOKFK; // 0xD8
+		::UnityEngine::Coroutine* HAMAGFGCPBF; // 0xE0
+		::Unity::Jobs::JobHandle INLOONPKCLL; // 0xE8
+		::System::Boolean FFOMBMIDHPD; // 0xF8
 		::System::Byte _padding4[0x7];
-		::System::Type* BFNMJICABNC; // 0xF0
-		::System::Type* NDDBPDIGNFI; // 0xF8
-		::AIOGGGIHCAE* LMABFCDCOJL; // 0x100
-		::GEKNEEMAHBC* KMMNMIADLOF; // 0x108
-		::GEKNEEMAHBC* ALIJCAEIOHJ; // 0x110
+		::System::Type* LGLAAPMFIBL; // 0x100
+		::System::Type* CLODEKOBDBL; // 0x108
+		::MDCBEEEMEFL* LNHCJKPGPKM; // 0x110
+		::KLAALPHACFG* DKKBBFFELKH; // 0x118
+		::KLAALPHACFG* MHLBPOMGJIK; // 0x120
 
 		::System::Void _ctor()
 		{
@@ -209,9 +234,9 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_USETIMELIMIT_OFFSET))(this);
 		}
 
-		::System::Void set_UseTimeLimit(::System::Boolean EGEGIMGMJHN)
+		::System::Void set_UseTimeLimit(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_USETIMELIMIT_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_USETIMELIMIT_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Boolean get_UseFullTimeLimit()
@@ -219,9 +244,9 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_USEFULLTIMELIMIT_OFFSET))(this);
 		}
 
-		::System::Void set_UseFullTimeLimit(::System::Boolean EGEGIMGMJHN)
+		::System::Void set_UseFullTimeLimit(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_USEFULLTIMELIMIT_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_USEFULLTIMELIMIT_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Int32 get_ApplicationTargetFrameRate()
@@ -234,14 +259,19 @@ namespace MoleMole
 			return ((::System::Double(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_BUDGETSEC_OFFSET))(this);
 		}
 
-		::System::Void set_BudgetSec(::System::Double EGEGIMGMJHN)
+		::System::Void set_BudgetSec(::System::Double HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Double))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_BUDGETSEC_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Double))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_BUDGETSEC_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		static ::System::Double ClampDouble(::System::Double HFMHOELKCAJ, ::System::Double GDBANLBHNJK, ::System::Double DNFNKBNBJHM)
+		static ::System::Double ClampDouble(::System::Double ONFHHJELJBN, ::System::Double EFFKPFKHLOO, ::System::Double NNOHHBJEBKK)
 		{
-			return ((::System::Double(*)(::System::Double, ::System::Double, ::System::Double))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CLAMPDOUBLE_OFFSET))(HFMHOELKCAJ, GDBANLBHNJK, DNFNKBNBJHM);
+			return ((::System::Double(*)(::System::Double, ::System::Double, ::System::Double))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CLAMPDOUBLE_OFFSET))(ONFHHJELJBN, EFFKPFKHLOO, NNOHHBJEBKK);
+		}
+
+		::HPCDEGPPFGO get_CurrentSceneSnapshot()
+		{
+			return ((::HPCDEGPPFGO(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_CURRENTSCENESNAPSHOT_OFFSET))(this);
 		}
 
 		static ::System::Boolean get_HandleInputInEarlyUpdate()
@@ -249,9 +279,9 @@ namespace MoleMole
 			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_HANDLEINPUTINEARLYUPDATE_OFFSET))();
 		}
 
-		static ::System::Void set_HandleInputInEarlyUpdate(::System::Boolean EGEGIMGMJHN)
+		static ::System::Void set_HandleInputInEarlyUpdate(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_HANDLEINPUTINEARLYUPDATE_OFFSET))(EGEGIMGMJHN);
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_HANDLEINPUTINEARLYUPDATE_OFFSET))(HNKPIJBBEMN);
 		}
 
 		::System::Boolean get_IsRestart()
@@ -259,14 +289,14 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_ISRESTART_OFFSET))(this);
 		}
 
-		::AIOGGGIHCAE* get_CurGame()
+		::MDCBEEEMEFL* get_CurGame()
 		{
-			return ((::AIOGGGIHCAE*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_CURGAME_OFFSET))(this);
+			return ((::MDCBEEEMEFL*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_CURGAME_OFFSET))(this);
 		}
 
-		::LFDDLEHKGIK* get_CurUIScene()
+		::AFMAIJLAAMH* get_CurUIScene()
 		{
-			return ((::LFDDLEHKGIK*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_CURUISCENE_OFFSET))(this);
+			return ((::AFMAIJLAAMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_CURUISCENE_OFFSET))(this);
 		}
 
 		::System::Boolean get_isDevLevel()
@@ -274,9 +304,9 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_ISDEVLEVEL_OFFSET))(this);
 		}
 
-		::System::Void set_isDevLevel(::System::Boolean EGEGIMGMJHN)
+		::System::Void set_isDevLevel(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_ISDEVLEVEL_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_ISDEVLEVEL_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Boolean get_IsLoading()
@@ -284,14 +314,14 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_ISLOADING_OFFSET))(this);
 		}
 
-		::System::Void add_OnFrameStart(::System::Action* EGEGIMGMJHN)
+		::System::Void add_OnFrameStart(::System::Action* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ADD_ONFRAMESTART_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ADD_ONFRAMESTART_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void remove_OnFrameStart(::System::Action* EGEGIMGMJHN)
+		::System::Void remove_OnFrameStart(::System::Action* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_REMOVE_ONFRAMESTART_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_REMOVE_ONFRAMESTART_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		static ::System::Int32 GetNapSeed()
@@ -304,9 +334,9 @@ namespace MoleMole
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_CURRENTRUNSEED_OFFSET))(this);
 		}
 
-		::System::Void set_CurrentRunSeed(::System::Int32 EGEGIMGMJHN)
+		::System::Void set_CurrentRunSeed(::System::Int32 HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_CURRENTRUNSEED_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SET_CURRENTRUNSEED_OFFSET))(this, HNKPIJBBEMN);
 		}
 
 		::System::Boolean get_IsSeeded()
@@ -314,9 +344,9 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GET_ISSEEDED_OFFSET))(this);
 		}
 
-		::System::Void AddDependency(::Unity::Jobs::JobHandle BJOOLNIDBJH)
+		::System::Void AddDependency(::Unity::Jobs::JobHandle PIBBMHHEFDO)
 		{
-			return ((::System::Void(*)(::PVOID, ::Unity::Jobs::JobHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ADDDEPENDENCY_OFFSET))(this, BJOOLNIDBJH);
+			return ((::System::Void(*)(::PVOID, ::Unity::Jobs::JobHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ADDDEPENDENCY_OFFSET))(this, PIBBMHHEFDO);
 		}
 
 		::System::Void Awake()
@@ -359,24 +389,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_FIXEDUPDATE_OFFSET))(this);
 		}
 
-		::System::Void RegisterContactModifyEvent(::System::Int32 PIPGGOOELKG, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>* JHLIDNGONOH)
+		::System::Void RegisterContactModifyEvent(::System::Int32 OJOFHKBFGGH, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>* DHJJCIIBJJB)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_REGISTERCONTACTMODIFYEVENT_OFFSET))(this, PIPGGOOELKG, JHLIDNGONOH);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_REGISTERCONTACTMODIFYEVENT_OFFSET))(this, OJOFHKBFGGH, DHJJCIIBJJB);
 		}
 
-		::System::Void UnregisterContactModifyEvent(::System::Int32 PIPGGOOELKG, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>* JHLIDNGONOH)
+		::System::Void UnregisterContactModifyEvent(::System::Int32 OJOFHKBFGGH, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>* DHJJCIIBJJB)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_UNREGISTERCONTACTMODIFYEVENT_OFFSET))(this, PIPGGOOELKG, JHLIDNGONOH);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_UNREGISTERCONTACTMODIFYEVENT_OFFSET))(this, OJOFHKBFGGH, DHJJCIIBJJB);
 		}
 
-		::System::Void RegisterContactModifyEventCCD(::System::Int32 PIPGGOOELKG, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>* JHLIDNGONOH)
+		::System::Void RegisterContactModifyEventCCD(::System::Int32 OJOFHKBFGGH, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>* DHJJCIIBJJB)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_REGISTERCONTACTMODIFYEVENTCCD_OFFSET))(this, PIPGGOOELKG, JHLIDNGONOH);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_REGISTERCONTACTMODIFYEVENTCCD_OFFSET))(this, OJOFHKBFGGH, DHJJCIIBJJB);
 		}
 
-		::System::Void UnregisterContactModifyEventCCD(::System::Int32 PIPGGOOELKG, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>* JHLIDNGONOH)
+		::System::Void UnregisterContactModifyEventCCD(::System::Int32 OJOFHKBFGGH, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>* DHJJCIIBJJB)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_UNREGISTERCONTACTMODIFYEVENTCCD_OFFSET))(this, PIPGGOOELKG, JHLIDNGONOH);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action_3<::UnityEngine::PhysicsScene, ::System::Int32, ::UnityEngine::ModifiableContactPair>*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_UNREGISTERCONTACTMODIFYEVENTCCD_OFFSET))(this, OJOFHKBFGGH, DHJJCIIBJJB);
 		}
 
 		::System::Void Update()
@@ -399,19 +429,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ONAPPLICATIONQUIT_OFFSET))(this);
 		}
 
-		::System::Void OnApplicationPause(::System::Boolean NOLBECKFLEK)
+		::System::Void OnApplicationPause(::System::Boolean KBCEGGCLPDG)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ONAPPLICATIONPAUSE_OFFSET))(this, NOLBECKFLEK);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ONAPPLICATIONPAUSE_OFFSET))(this, KBCEGGCLPDG);
 		}
 
-		::System::Void OnApplicationFocus(::System::Boolean CGPBOKCEGAO)
+		::System::Void OnApplicationFocus(::System::Boolean KNLKFFJDFLC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ONAPPLICATIONFOCUS_OFFSET))(this, CGPBOKCEGAO);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ONAPPLICATIONFOCUS_OFFSET))(this, KNLKFFJDFLC);
 		}
 
-		::System::Void InitConfigData(::System::Action* ADNIDJNEDGO)
+		::System::Void InitConfigData(::System::Action* HCKFMCCMKOP)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_INITCONFIGDATA_OFFSET))(this, ADNIDJNEDGO);
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_INITCONFIGDATA_OFFSET))(this, HCKFMCCMKOP);
 		}
 
 		static ::System::Void ForceQuitApplication()
@@ -424,14 +454,14 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_FORCEQUITAPPLICATION2_OFFSET))();
 		}
 
-		::System::Void LauncherGame(::System::Type* EHNJCPCLCOJ, ::GEKNEEMAHBC* AAOCANGHBDG)
+		::System::Void LauncherGame(::System::Type* PKHKPBLHCIE, ::KLAALPHACFG* JFOCNGJBBPF)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Type*, ::GEKNEEMAHBC*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_LAUNCHERGAME_OFFSET))(this, EHNJCPCLCOJ, AAOCANGHBDG);
+			return ((::System::Void(*)(::PVOID, ::System::Type*, ::KLAALPHACFG*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_LAUNCHERGAME_OFFSET))(this, PKHKPBLHCIE, JFOCNGJBBPF);
 		}
 
-		::System::Void SetLoadingStage(::System::Boolean JKBLDFBGBPK)
+		::System::Void SetLoadingStage(::System::Boolean BAOFJNDGGCL)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SETLOADINGSTAGE_OFFSET))(this, JKBLDFBGBPK);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_SETLOADINGSTAGE_OFFSET))(this, BAOFJNDGGCL);
 		}
 
 		::System::Type* GetCurGameType()
@@ -444,14 +474,14 @@ namespace MoleMole
 			return ((::System::Type*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GETLASTGAMETYPE_OFFSET))(this);
 		}
 
-		::GEKNEEMAHBC* GetCurGameContext()
+		::KLAALPHACFG* GetCurGameContext()
 		{
-			return ((::GEKNEEMAHBC*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GETCURGAMECONTEXT_OFFSET))(this);
+			return ((::KLAALPHACFG*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GETCURGAMECONTEXT_OFFSET))(this);
 		}
 
-		::GEKNEEMAHBC* GetLastGameContext()
+		::KLAALPHACFG* GetLastGameContext()
 		{
-			return ((::GEKNEEMAHBC*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GETLASTGAMECONTEXT_OFFSET))(this);
+			return ((::KLAALPHACFG*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GETLASTGAMECONTEXT_OFFSET))(this);
 		}
 
 		::System::Void GoToLoginGame()
@@ -474,179 +504,204 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_DISPOSEWHENRESTART_OFFSET))(this);
 		}
 
-		::System::Void KFGNEKMALPI(::System::Single PMNLNNGEIFM)
+		::System::Void GILHLKAAGBO(::MDCBEEEMEFL* PNMLFOHMILP)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_KFGNEKMALPI_OFFSET))(this, PMNLNNGEIFM);
+			return ((::System::Void(*)(::PVOID, ::MDCBEEEMEFL*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GILHLKAAGBO_OFFSET))(this, PNMLFOHMILP);
 		}
 
-		::System::Void PMLANGFADHB()
+		::System::Void CNNAMJNPEIC(::UnityEngine::PhysicsScene LBEBDIPPMEO, ::Unity::Collections::NativeArray_1<::UnityEngine::ModifiableContactPair> ICJEKIOIEMJ)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_PMLANGFADHB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::PhysicsScene, ::Unity::Collections::NativeArray_1<::UnityEngine::ModifiableContactPair>))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CNNAMJNPEIC_OFFSET))(this, LBEBDIPPMEO, ICJEKIOIEMJ);
 		}
 
-		::System::Void DBHMMFEKKID()
+		::System::Void AELPGGAEPPB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_DBHMMFEKKID_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_AELPGGAEPPB_OFFSET))(this);
 		}
 
-		::System::Void CKHFIDJIICA()
+		::System::Void HLLKNHGDPFG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CKHFIDJIICA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_HLLKNHGDPFG_OFFSET))(this);
 		}
 
-		::System::Void IKLPMFJLFDH()
+		::System::Void KPDILAKILOI(::System::Boolean GFOBIFHJKJG)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_IKLPMFJLFDH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_KPDILAKILOI_OFFSET))(this, GFOBIFHJKJG);
 		}
 
-		::System::Void GCDLMFAPPDB(::System::Boolean ABNJJHODFNN)
+		::System::Boolean DGIDMBFHJBO()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GCDLMFAPPDB_OFFSET))(this, ABNJJHODFNN);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_DGIDMBFHJBO_OFFSET))(this);
 		}
 
-		::System::Void NAMKCDGIIPM()
+		::System::Void ECIJOGGPGBO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_NAMKCDGIIPM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ECIJOGGPGBO_OFFSET))(this);
 		}
 
-		::System::Void AKAELJJKAOB(::System::Boolean ABNJJHODFNN)
+		static ::System::Void PGOHKLDDNFG()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_AKAELJJKAOB_OFFSET))(this, ABNJJHODFNN);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_PGOHKLDDNFG_OFFSET))();
 		}
 
-		::System::Void LEIOJINEDHA()
+		::System::Void DKAJAEHEOKJ(::System::Boolean GFOBIFHJKJG)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_LEIOJINEDHA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_DKAJAEHEOKJ_OFFSET))(this, GFOBIFHJKJG);
 		}
 
-		::System::Void KLPOBDPCMPC(::System::Boolean ABNJJHODFNN)
+		::System::Void MNOFEBHDBJP()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_KLPOBDPCMPC_OFFSET))(this, ABNJJHODFNN);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_MNOFEBHDBJP_OFFSET))(this);
 		}
 
-		::System::Collections::IEnumerator* DNFDNCOHLBH()
+		::System::Void LMNMJAGPCHA()
 		{
-			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_DNFDNCOHLBH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_LMNMJAGPCHA_OFFSET))(this);
 		}
 
-		::System::Void JHGOGOPMGBK(::System::Boolean ABNJJHODFNN)
+		::MDCBEEEMEFL* CBGMAKCBHPD(::MDCBEEEMEFL* PNMLFOHMILP, ::KLAALPHACFG* DELMLNLEEFC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_JHGOGOPMGBK_OFFSET))(this, ABNJJHODFNN);
+			return ((::MDCBEEEMEFL*(*)(::PVOID, ::MDCBEEEMEFL*, ::KLAALPHACFG*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CBGMAKCBHPD_OFFSET))(this, PNMLFOHMILP, DELMLNLEEFC);
 		}
 
-		::System::Void MKDGHEMJIHI()
+		::System::Void EBJLPMACOND()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_MKDGHEMJIHI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_EBJLPMACOND_OFFSET))(this);
 		}
 
-		::System::Void BMFHJKPABFA()
+		::System::Void OGBCDBOEICH(::UnityEngine::PhysicsScene LBEBDIPPMEO, ::Unity::Collections::NativeArray_1<::UnityEngine::ModifiableContactPair> ICJEKIOIEMJ)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_BMFHJKPABFA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::PhysicsScene, ::Unity::Collections::NativeArray_1<::UnityEngine::ModifiableContactPair>))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_OGBCDBOEICH_OFFSET))(this, LBEBDIPPMEO, ICJEKIOIEMJ);
 		}
 
-		::System::Void BNIGANIDEGL()
+		::System::Void MPHDKLIJFCP()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_BNIGANIDEGL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_MPHDKLIJFCP_OFFSET))(this);
 		}
 
-		::System::Void AKJOPBDGGKE()
+		::System::Void ILJCPNAJFMH()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_AKJOPBDGGKE_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_ILJCPNAJFMH_OFFSET))(this);
 		}
 
-		static ::System::Void AJBGCBFHLFJ()
+		::System::Void KDGOAFMFJEO()
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_AJBGCBFHLFJ_OFFSET))();
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_KDGOAFMFJEO_OFFSET))(this);
 		}
 
-		::System::Boolean CMMJCPIOLDL()
+		::System::Void DOFIGCAMOKJ()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CMMJCPIOLDL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_DOFIGCAMOKJ_OFFSET))(this);
 		}
 
-		::System::Void NPHNJABKNLH(::System::Boolean EGEGIMGMJHN)
+		static ::System::Void EKHJFILGJAI()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_NPHNJABKNLH_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_EKHJFILGJAI_OFFSET))();
 		}
 
-		::System::Void CPKNNCBJKDH()
+		::System::Void KFHPOFAFPPJ()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CPKNNCBJKDH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_KFHPOFAFPPJ_OFFSET))(this);
 		}
 
-		::System::Void JECIPCJHNCH()
+		static ::System::Void BEAPFIGKOCM()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_JECIPCJHNCH_OFFSET))(this);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_BEAPFIGKOCM_OFFSET))();
 		}
 
-		::System::Void DNIAECLNCGD()
+		::System::Void MDNJJIPILCE(::MDCBEEEMEFL* PNMLFOHMILP)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_DNIAECLNCGD_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MDCBEEEMEFL*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_MDNJJIPILCE_OFFSET))(this, PNMLFOHMILP);
 		}
 
-		::System::Void HDCEJHKDCIK(::UnityEngine::PhysicsScene AHGGAKHJMPI, ::Unity::Collections::NativeArray_1<::UnityEngine::ModifiableContactPair> HCPOCAEENKH)
+		::System::Void KCPPHMLNEHG(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::PhysicsScene, ::Unity::Collections::NativeArray_1<::UnityEngine::ModifiableContactPair>))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_HDCEJHKDCIK_OFFSET))(this, AHGGAKHJMPI, HCPOCAEENKH);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_KCPPHMLNEHG_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void JMJGOEMOCOG()
+		::System::Void IEGHAGKCFAL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_JMJGOEMOCOG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_IEGHAGKCFAL_OFFSET))(this);
 		}
 
-		static ::System::Void NNFLPJKLAOE()
+		::System::Void AJKFMJJPNLH()
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_NNFLPJKLAOE_OFFSET))();
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_AJKFMJJPNLH_OFFSET))(this);
 		}
 
-		::System::Void MJMCDPPDAPC()
+		::System::Void IEOAONNGDLM()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_MJMCDPPDAPC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_IEOAONNGDLM_OFFSET))(this);
 		}
 
-		::System::Void POCKCPAPOFA(::System::Single PMNLNNGEIFM)
+		::System::Void FHHMBALCFCO()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_POCKCPAPOFA_OFFSET))(this, PMNLNNGEIFM);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_FHHMBALCFCO_OFFSET))(this);
 		}
 
-		::System::Void GMKBFENBJJE()
+		::System::Void CPAPDELOJCJ()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GMKBFENBJJE_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CPAPDELOJCJ_OFFSET))(this);
 		}
 
-		::System::Void CINPGGCAJPI()
+		::System::Void JBHNAOCFKNC()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CINPGGCAJPI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_JBHNAOCFKNC_OFFSET))(this);
 		}
 
-		::AIOGGGIHCAE* CKAHBMBIJIM(::AIOGGGIHCAE* DDKICDNCJCF, ::GEKNEEMAHBC* EGGOCICCFJC)
+		::System::Void BGEPLLJOMAL()
 		{
-			return ((::AIOGGGIHCAE*(*)(::PVOID, ::AIOGGGIHCAE*, ::GEKNEEMAHBC*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CKAHBMBIJIM_OFFSET))(this, DDKICDNCJCF, EGGOCICCFJC);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_BGEPLLJOMAL_OFFSET))(this);
 		}
 
-		::System::Collections::IEnumerator* BIFHBOOLOAH()
+		::System::Void KCKKOGPPFAK(::System::Boolean GFOBIFHJKJG)
 		{
-			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_BIFHBOOLOAH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_KCKKOGPPFAK_OFFSET))(this, GFOBIFHJKJG);
 		}
 
-		::System::Void KMGAEJAJCFN()
+		::System::Void JMIBOHFEKPB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_KMGAEJAJCFN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_JMIBOHFEKPB_OFFSET))(this);
 		}
 
-		::System::Void GLOAGPFEFCJ(::UnityEngine::PhysicsScene AHGGAKHJMPI, ::Unity::Collections::NativeArray_1<::UnityEngine::ModifiableContactPair> HCPOCAEENKH)
+		::System::Void CLEAMLHGNAK(::HPCDEGPPFGO HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::PhysicsScene, ::Unity::Collections::NativeArray_1<::UnityEngine::ModifiableContactPair>))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GLOAGPFEFCJ_OFFSET))(this, AHGGAKHJMPI, HCPOCAEENKH);
+			return ((::System::Void(*)(::PVOID, ::HPCDEGPPFGO))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_CLEAMLHGNAK_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void MJLAPCGNMAM()
+		::System::Void GILHLKAAGBO_1()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_MJLAPCGNMAM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GILHLKAAGBO_1_OFFSET))(this);
 		}
 
-		::System::Void JJIHHJDOGKJ()
+		::System::Void AHJBEDPFOCG(::System::Single JIFKLPMPILA)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_JJIHHJDOGKJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_AHJBEDPFOCG_OFFSET))(this, JIFKLPMPILA);
+		}
+
+		::System::Void BOFHKIEIFFI(::System::Single JIFKLPMPILA)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_BOFHKIEIFFI_OFFSET))(this, JIFKLPMPILA);
+		}
+
+		::System::Collections::IEnumerator* LNIKPJBLEEN()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_LNIKPJBLEEN_OFFSET))(this);
+		}
+
+		::System::Void GGGMFKMDPPM()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_GGGMFKMDPPM_OFFSET))(this);
+		}
+
+		::System::Void MFGHGPADCED(::System::Boolean GFOBIFHJKJG)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_MFGHGPADCED_OFFSET))(this, GFOBIFHJKJG);
+		}
+
+		::System::Collections::IEnumerator* IHDONBANBMM()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEENGINE_IHDONBANBMM_OFFSET))(this);
 		}
 	};
 }

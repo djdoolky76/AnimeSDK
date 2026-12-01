@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FINBKLLLFJO_BFLGLJLJHLH.h"
+
+class HJHDHIOGGAI;
+namespace MoleMole::Battle { class Entity; }
+
+#define FINBKLLLFJO_BDONDAAMFND_ABGLLPLGDCC_OFFSET UNITYSDK_OFFSET(0x17765A50)
+#define FINBKLLLFJO_BDONDAAMFND_BMNLNCEPPHL_OFFSET UNITYSDK_OFFSET(0x177658E0)
+#define FINBKLLLFJO_BDONDAAMFND_DAKCFEFBGFD_OFFSET UNITYSDK_OFFSET(0x17765AE0)
+#define FINBKLLLFJO_BDONDAAMFND_OEDKJGMCKHA_OFFSET UNITYSDK_OFFSET(0x17765710)
+#define FINBKLLLFJO_BDONDAAMFND__CTOR_OFFSET UNITYSDK_OFFSET(0x177659C0)
+
+inline static constexpr unsigned int FINBKLLLFJO_BDONDAAMFND_TypeDefinitionIndex = 72689;
+
+class FINBKLLLFJO_BDONDAAMFND : public ::FINBKLLLFJO_BFLGLJLJHLH
+{
+public:
+	::System::Boolean AJBGAPBCNBN; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BDONDAAMFND__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OEDKJGMCKHA(::HJHDHIOGGAI* CKIBKCOOHPF, ::MoleMole::Battle::Entity* GKLLGGAELNG)
+	{
+		return ((::System::Void(*)(::PVOID, ::HJHDHIOGGAI*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BDONDAAMFND_OEDKJGMCKHA_OFFSET))(this, CKIBKCOOHPF, GKLLGGAELNG);
+	}
+
+	::System::Int32 BMNLNCEPPHL()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BDONDAAMFND_BMNLNCEPPHL_OFFSET))(this);
+	}
+
+	::System::Int32 ABGLLPLGDCC()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BDONDAAMFND_ABGLLPLGDCC_OFFSET))(this);
+	}
+
+	::System::Void DAKCFEFBGFD(::HJHDHIOGGAI* JHCNJMPAMGC, ::MoleMole::Battle::Entity* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::HJHDHIOGGAI*, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + FINBKLLLFJO_BDONDAAMFND_DAKCFEFBGFD_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+};

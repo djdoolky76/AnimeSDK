@@ -13,19 +13,19 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine::UI { class MaskableGraphic; }
 
-#define MOLEMOLE_UIMATERIALANIMATION_EEJMPIFGAPK_OFFSET UNITYSDK_OFFSET(0x18818740)
-#define MOLEMOLE_UIMATERIALANIMATION_GALGFCPKMGC_OFFSET UNITYSDK_OFFSET(0x188177F0)
-#define MOLEMOLE_UIMATERIALANIMATION_GHODDJPFIDL_OFFSET UNITYSDK_OFFSET(0x18817CE0)
-#define MOLEMOLE_UIMATERIALANIMATION_HOCIPPOJOPJ_OFFSET UNITYSDK_OFFSET(0x188180D0)
-#define MOLEMOLE_UIMATERIALANIMATION_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x18817DE0)
-#define MOLEMOLE_UIMATERIALANIMATION_MBHJJNFNGPE_OFFSET UNITYSDK_OFFSET(0x18818310)
-#define MOLEMOLE_UIMATERIALANIMATION_PLAYDEFAULTBYLOADMATERIAL_OFFSET UNITYSDK_OFFSET(0x188173D0)
-#define MOLEMOLE_UIMATERIALANIMATION_PLAYUIMATANIBYLOAD_OFFSET UNITYSDK_OFFSET(0x18817440)
-#define MOLEMOLE_UIMATERIALANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x18818600)
+#define MOLEMOLE_UIMATERIALANIMATION_BHFMNCHLOHB_OFFSET UNITYSDK_OFFSET(0x1A65D670)
+#define MOLEMOLE_UIMATERIALANIMATION_CBKLEJCBEGL_OFFSET UNITYSDK_OFFSET(0x1A65D180)
+#define MOLEMOLE_UIMATERIALANIMATION_CEPENPFPHAL_OFFSET UNITYSDK_OFFSET(0x1A65DA60)
+#define MOLEMOLE_UIMATERIALANIMATION_JKLKBHNCNBP_OFFSET UNITYSDK_OFFSET(0x1A65DCA0)
+#define MOLEMOLE_UIMATERIALANIMATION_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1A65D770)
+#define MOLEMOLE_UIMATERIALANIMATION_OHDHAGMCHNF_OFFSET UNITYSDK_OFFSET(0x1A65E0D0)
+#define MOLEMOLE_UIMATERIALANIMATION_PLAYDEFAULTBYLOADMATERIAL_OFFSET UNITYSDK_OFFSET(0x1A65CD60)
+#define MOLEMOLE_UIMATERIALANIMATION_PLAYUIMATANIBYLOAD_OFFSET UNITYSDK_OFFSET(0x1A65CDD0)
+#define MOLEMOLE_UIMATERIALANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1A65DF90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMaterialAnimation_TypeDefinitionIndex = 74314;
+	inline static constexpr unsigned int UIMaterialAnimation_TypeDefinitionIndex = 65432;
 
 	class UIMaterialAnimation : public ::UnityEngine::MonoBehaviour
 	{
@@ -33,34 +33,34 @@ namespace MoleMole
 		::System::Collections::Generic::List_1<::MoleMole::MatAnimationData*>* Property; // 0x18
 		::System::Collections::Generic::List_1<::MoleMole::MatAnimationData*>* ApplyProperty; // 0x20
 		::System::String* animationName; // 0x28
-		::UnityEngine::UI::MaskableGraphic* AAGKJDGBJHI; // 0x30
-		::UnityEngine::Material* HFPHHEMPFDL; // 0x38
-		::Foundation::AssetRequestHandle HOAIDAHPKEC; // 0x40
-		::UnityEngine::MeshRenderer* EGEPFJKNFAA; // 0x60
-		::UnityEngine::MaterialPropertyBlock* HGDFLAEBCGA; // 0x68
-		::UnityEngine::Animation* EEFOCCNFJCO; // 0x70
-		::System::Boolean FILEKDINJHN; // 0x78
+		::UnityEngine::UI::MaskableGraphic* FIADLGGMEHJ; // 0x30
+		::UnityEngine::Material* COPBKMJACBB; // 0x38
+		::Foundation::AssetRequestHandle ONDIEGODLLL; // 0x40
+		::UnityEngine::MeshRenderer* HNOKFPNBOJB; // 0x60
+		::UnityEngine::MaterialPropertyBlock* LKANMMKJKMI; // 0x68
+		::UnityEngine::Animation* CCNOBFCCIAP; // 0x70
+		::System::Boolean BBIMDEKEAFJ; // 0x78
 		::System::Byte _padding0[0x3];
-		::System::Single PPGBCKJGDGP; // 0x7C
-		::System::Single FFGCNMOODNC; // 0x80
+		::System::Single CLFAFBNNGCP; // 0x7C
+		::System::Single JLIDJMAAGFB; // 0x80
 		::System::Byte _padding1[0x4];
-		::UnityEngine::Material* CLHOMDMIACO; // 0x88
-		::UnityEngine::Color JEJOGJNBEOL; // 0x90
-		::System::Boolean FOBHALIGGIK; // 0xA0
+		::UnityEngine::Material* AENMEGLCFBJ; // 0x88
+		::UnityEngine::Color OJHKHHAHMEE; // 0x90
+		::System::Boolean PANPNNLKNIF; // 0xA0
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION__CTOR_OFFSET))(this);
 		}
 
-		::System::Single PlayDefaultByLoadMaterial(::System::String* CJBJONJDOLI)
+		::System::Single PlayDefaultByLoadMaterial(::System::String* PNMFOKAHPHG)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_PLAYDEFAULTBYLOADMATERIAL_OFFSET))(this, CJBJONJDOLI);
+			return ((::System::Single(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_PLAYDEFAULTBYLOADMATERIAL_OFFSET))(this, PNMFOKAHPHG);
 		}
 
-		::System::Single PlayUIMatAniByLoad(::System::String* LIPIPGHBHFH, ::System::String* DPMDHOFOMIE)
+		::System::Single PlayUIMatAniByLoad(::System::String* IPCFIBPOFFH, ::System::String* JLODBBEGMOL)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_PLAYUIMATANIBYLOAD_OFFSET))(this, LIPIPGHBHFH, DPMDHOFOMIE);
+			return ((::System::Single(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_PLAYUIMATANIBYLOAD_OFFSET))(this, IPCFIBPOFFH, JLODBBEGMOL);
 		}
 
 		::System::Void LateUpdate()
@@ -68,29 +68,29 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_LATEUPDATE_OFFSET))(this);
 		}
 
-		::System::Void HOCIPPOJOPJ()
+		::System::Void CEPENPFPHAL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_HOCIPPOJOPJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_CEPENPFPHAL_OFFSET))(this);
 		}
 
-		::System::Void GHODDJPFIDL()
+		::System::Void JKLKBHNCNBP(::System::String* NEMKIJAJPDC, ::System::String* EDLHIBBHHIK)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_GHODDJPFIDL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_JKLKBHNCNBP_OFFSET))(this, NEMKIJAJPDC, EDLHIBBHHIK);
 		}
 
-		::System::Void MBHJJNFNGPE(::System::String* HIAIKHDFCLN, ::System::String* OBNIAHNMHPF)
+		::System::Void CBKLEJCBEGL()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_MBHJJNFNGPE_OFFSET))(this, HIAIKHDFCLN, OBNIAHNMHPF);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_CBKLEJCBEGL_OFFSET))(this);
 		}
 
-		::System::Void GALGFCPKMGC()
+		::System::Void OHDHAGMCHNF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_GALGFCPKMGC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_OHDHAGMCHNF_OFFSET))(this);
 		}
 
-		::System::Void EEJMPIFGAPK()
+		::System::Void BHFMNCHLOHB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_EEJMPIFGAPK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMATERIALANIMATION_BHFMNCHLOHB_OFFSET))(this);
 		}
 	};
 }

@@ -4,13 +4,13 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CINEMAPOSITIONSO_EBCFEHBPKON_OFFSET UNITYSDK_OFFSET(0x19B02750)
-#define MOLEMOLE_CINEMAPOSITIONSO_MKFMEKDJNBA_OFFSET UNITYSDK_OFFSET(0x19B027D0)
-#define MOLEMOLE_CINEMAPOSITIONSO__CTOR_OFFSET UNITYSDK_OFFSET(0x19B027C0)
+#define MOLEMOLE_CINEMAPOSITIONSO_GHMCHPMDANM_OFFSET UNITYSDK_OFFSET(0x13326E80)
+#define MOLEMOLE_CINEMAPOSITIONSO_KICLHBJONIF_OFFSET UNITYSDK_OFFSET(0x13326F00)
+#define MOLEMOLE_CINEMAPOSITIONSO__CTOR_OFFSET UNITYSDK_OFFSET(0x13326EF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CinemaPositionSo_TypeDefinitionIndex = 51668;
+	inline static constexpr unsigned int CinemaPositionSo_TypeDefinitionIndex = 83437;
 
 	class CinemaPositionSo : public ::MoleMole::CinemaNpcOffsetSo
 	{
@@ -20,14 +20,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMAPOSITIONSO__CTOR_OFFSET))(this);
 		}
 
-		::System::String* EBCFEHBPKON()
+		::System::String* GHMCHPMDANM()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMAPOSITIONSO_EBCFEHBPKON_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMAPOSITIONSO_GHMCHPMDANM_OFFSET))(this);
 		}
 
-		::System::String* MKFMEKDJNBA()
+		::System::String* KICLHBJONIF()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMAPOSITIONSO_MKFMEKDJNBA_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CINEMAPOSITIONSO_KICLHBJONIF_OFFSET))(this);
 		}
 	};
 }

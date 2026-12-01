@@ -5,12 +5,12 @@ namespace MoleMole::Utils { class INapCameraSequenceDataTableEntry; }
 namespace MoleMole::Utils { class NapCameraSequence; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_GETCAMERASEQUENCEINLINECONFIG_INVOKE_OFFSET UNITYSDK_OFFSET(0x10402DB0)
-#define MOLEMOLE_FLOWCANVAS_NODES_GETCAMERASEQUENCEINLINECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10403050)
+#define MOLEMOLE_FLOWCANVAS_NODES_GETCAMERASEQUENCEINLINECONFIG_INVOKE_OFFSET UNITYSDK_OFFSET(0x1183FD90)
+#define MOLEMOLE_FLOWCANVAS_NODES_GETCAMERASEQUENCEINLINECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11840030)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int GetCameraSequenceInlineConfig_TypeDefinitionIndex = 53643;
+	inline static constexpr unsigned int GetCameraSequenceInlineConfig_TypeDefinitionIndex = 50430;
 
 	class GetCameraSequenceInlineConfig
 	{

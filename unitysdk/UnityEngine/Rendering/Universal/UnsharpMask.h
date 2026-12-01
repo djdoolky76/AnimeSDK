@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/UnsharpMask_NativeSRP.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_UNSHARPMASK__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2A5040)
+#define UNITYENGINE_RENDERING_UNIVERSAL_UNSHARPMASK__CTOR_OFFSET UNITYSDK_OFFSET(0x1E76C550)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int UnsharpMask_TypeDefinitionIndex = 26723;
+	inline static constexpr unsigned int UnsharpMask_TypeDefinitionIndex = 27184;
 
 	class UnsharpMask : public ::UnityEngine::NAPRenderPipeline0::UnsharpMask_NativeSRP
 	{

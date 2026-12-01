@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int InputRuntimeExtensions_TypeDefinitionIndex = 32000;
+	inline static constexpr unsigned int InputRuntimeExtensions_TypeDefinitionIndex = 32908;
 
 	class InputRuntimeExtensions : public ::System::Object
 	{

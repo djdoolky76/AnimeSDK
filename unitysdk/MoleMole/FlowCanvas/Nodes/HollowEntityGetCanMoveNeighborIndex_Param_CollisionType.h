@@ -3,11 +3,11 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int HollowEntityGetCanMoveNeighborIndex_Param_CollisionType_TypeDefinitionIndex = 74153;
+	inline static constexpr unsigned int HollowEntityGetCanMoveNeighborIndex_Param_CollisionType_TypeDefinitionIndex = 92972;
 
 	enum class HollowEntityGetCanMoveNeighborIndex_Param_CollisionType : ::System::Int32
 	{
-		UseEntityCollisionMask = 1,
 		IgnoreAllCollision = 0,
+		UseEntityCollisionMask = 1,
 	};
 }

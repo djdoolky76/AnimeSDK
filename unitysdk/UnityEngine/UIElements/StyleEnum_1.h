@@ -5,7 +5,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int StyleEnum_1_TypeDefinitionIndex = 27604;
+	inline static constexpr unsigned int StyleEnum_1_TypeDefinitionIndex = 28498;
 
 	template <typename T>
 	struct alignas(8) StyleEnum_1

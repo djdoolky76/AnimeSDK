@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int IMaskable_TypeDefinitionIndex = 18372;
+	inline static constexpr unsigned int IMaskable_TypeDefinitionIndex = 18944;
 
 	class IMaskable
 	{

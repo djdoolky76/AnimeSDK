@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int IntValueGetterType_TypeDefinitionIndex = 85355;
+	inline static constexpr unsigned int IntValueGetterType_TypeDefinitionIndex = 71045;
 
 	enum class IntValueGetterType : ::System::Int32
 	{

@@ -5,7 +5,7 @@
 
 namespace Foundation::ViewObject::Subsystem
 {
-	inline static constexpr unsigned int GroupSuiteChangeData_TypeDefinitionIndex = 66712;
+	inline static constexpr unsigned int GroupSuiteChangeData_TypeDefinitionIndex = 55005;
 
 	struct alignas(4) GroupSuiteChangeData
 	{

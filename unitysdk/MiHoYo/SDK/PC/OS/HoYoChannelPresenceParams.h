@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::PC::OS { class DiscordPresenceExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRESENCEPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1E061DF0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRESENCEPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E061E00)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRESENCEPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1F2F8880)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRESENCEPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F8890)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelPresenceParams_TypeDefinitionIndex = 19933;
+	inline static constexpr unsigned int HoYoChannelPresenceParams_TypeDefinitionIndex = 20499;
 
 	class HoYoChannelPresenceParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{

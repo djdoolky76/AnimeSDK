@@ -3,7 +3,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int RotateMode_TypeDefinitionIndex = 27888;
+	inline static constexpr unsigned int RotateMode_TypeDefinitionIndex = 28784;
 
 	enum class RotateMode : ::System::Int32
 	{

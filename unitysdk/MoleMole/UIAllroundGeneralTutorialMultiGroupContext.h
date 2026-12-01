@@ -5,16 +5,16 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIALLROUNDGENERALTUTORIALMULTIGROUPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19915AA0)
+#define MOLEMOLE_UIALLROUNDGENERALTUTORIALMULTIGROUPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B48A390)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAllroundGeneralTutorialMultiGroupContext_TypeDefinitionIndex = 70727;
+	inline static constexpr unsigned int UIAllroundGeneralTutorialMultiGroupContext_TypeDefinitionIndex = 57905;
 
 	class UIAllroundGeneralTutorialMultiGroupContext : public ::MoleMole::UIAllroundGeneralTutorialDialogContenxt
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Object*>* multiGroupData; // 0x68
+		::System::Collections::Generic::List_1<::System::Object*>* multiGroupData; // 0x70
 
 		::System::Void _ctor(::System::Collections::Generic::List_1<::System::Object*>* multiGroupData)
 		{

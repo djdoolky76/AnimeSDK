@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int Key_TypeDefinitionIndex = 31701;
+	inline static constexpr unsigned int Key_TypeDefinitionIndex = 32609;
 
 	enum class Key : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/UIBangkovItemInfoWidgetController_ItemInfoFromDirection.h"
 #include "unitysdk/System/ValueType.h"
 
-class FMHDMLBDIJC;
+class OFIKNGFFHBL;
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovBagPageController_LocalBangkovItemInfo_TypeDefinitionIndex = 54349;
+	inline static constexpr unsigned int UIBangkovBagPageController_LocalBangkovItemInfo_TypeDefinitionIndex = 59092;
 
 	struct alignas(8) UIBangkovBagPageController_LocalBangkovItemInfo
 	{
@@ -15,6 +15,6 @@ namespace MoleMole
 		::System::Int32 ItemNum; // 0x14
 		::MoleMole::UIBangkovItemInfoWidgetController_ItemInfoFromDirection Direction; // 0x18
 		::System::Byte _padding0[0x4];
-		::FMHDMLBDIJC* KovBagIndex; // 0x20
+		::OFIKNGFFHBL* KovBagIndex; // 0x20
 	};
 }

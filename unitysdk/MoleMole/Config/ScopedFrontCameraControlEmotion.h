@@ -4,11 +4,11 @@
 
 namespace MoleMole::Photo { class ScopedFrontCameraControlAnimationBlendSpace1DConfig; }
 
-#define MOLEMOLE_CONFIG_SCOPEDFRONTCAMERACONTROLEMOTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1A04D000)
+#define MOLEMOLE_CONFIG_SCOPEDFRONTCAMERACONTROLEMOTION__CTOR_OFFSET UNITYSDK_OFFSET(0x194F3D40)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ScopedFrontCameraControlEmotion_TypeDefinitionIndex = 51163;
+	inline static constexpr unsigned int ScopedFrontCameraControlEmotion_TypeDefinitionIndex = 93003;
 
 	class ScopedFrontCameraControlEmotion : public ::System::Object
 	{

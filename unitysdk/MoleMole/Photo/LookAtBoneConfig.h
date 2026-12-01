@@ -6,7 +6,7 @@
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int LookAtBoneConfig_TypeDefinitionIndex = 80228;
+	inline static constexpr unsigned int LookAtBoneConfig_TypeDefinitionIndex = 83687;
 
 	struct alignas(4) LookAtBoneConfig
 	{

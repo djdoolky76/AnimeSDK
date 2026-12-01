@@ -3,7 +3,7 @@
 
 namespace UnityEngine::SceneManagement
 {
-	inline static constexpr unsigned int UnloadSceneOptions_TypeDefinitionIndex = 5524;
+	inline static constexpr unsigned int UnloadSceneOptions_TypeDefinitionIndex = 5527;
 
 	enum class UnloadSceneOptions : ::System::Int32
 	{

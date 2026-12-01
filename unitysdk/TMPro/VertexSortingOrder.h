@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int VertexSortingOrder_TypeDefinitionIndex = 37843;
+	inline static constexpr unsigned int VertexSortingOrder_TypeDefinitionIndex = 38761;
 
 	enum class VertexSortingOrder : ::System::Int32
 	{

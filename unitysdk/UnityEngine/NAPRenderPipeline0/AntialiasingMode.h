@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int AntialiasingMode_TypeDefinitionIndex = 5878;
+	inline static constexpr unsigned int AntialiasingMode_TypeDefinitionIndex = 5881;
 
 	enum class AntialiasingMode : ::System::Int32
 	{

@@ -6,7 +6,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace PipelineCamera::Blender
 {
-	inline static constexpr unsigned int AnimationCurveBlenderBuilder_2_TypeDefinitionIndex = 36652;
+	inline static constexpr unsigned int AnimationCurveBlenderBuilder_2_TypeDefinitionIndex = 37570;
 
 	template <typename T1, typename T2>
 	class AnimationCurveBlenderBuilder_2

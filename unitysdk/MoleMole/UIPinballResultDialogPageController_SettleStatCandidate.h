@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FFFBKEFAFML;
+class JPADFDFJPJO;
 
-#define MOLEMOLE_UIPINBALLRESULTDIALOGPAGECONTROLLER_SETTLESTATCANDIDATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1906EF10)
+#define MOLEMOLE_UIPINBALLRESULTDIALOGPAGECONTROLLER_SETTLESTATCANDIDATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A195AB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballResultDialogPageController_SettleStatCandidate_TypeDefinitionIndex = 84423;
+	inline static constexpr unsigned int UIPinballResultDialogPageController_SettleStatCandidate_TypeDefinitionIndex = 91682;
 
 	class UIPinballResultDialogPageController_SettleStatCandidate : public ::System::Object
 	{
 	public:
-		::FFFBKEFAFML* Template; // 0x10
+		::JPADFDFJPJO* Template; // 0x10
 		::System::Int32 Count; // 0x18
 		::System::Int32 Id; // 0x1C
 

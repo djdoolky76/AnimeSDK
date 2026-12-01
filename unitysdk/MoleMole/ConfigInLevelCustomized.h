@@ -6,12 +6,12 @@ namespace MoleMole { class InLevelCustomizedData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGINLEVELCUSTOMIZED__AUTOSYNC_OFFSET UNITYSDK_OFFSET(0x1C6F6350)
-#define MOLEMOLE_CONFIGINLEVELCUSTOMIZED__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6F6510)
+#define MOLEMOLE_CONFIGINLEVELCUSTOMIZED__AUTOSYNC_OFFSET UNITYSDK_OFFSET(0x1DA6E9B0)
+#define MOLEMOLE_CONFIGINLEVELCUSTOMIZED__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA6EB70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigInLevelCustomized_TypeDefinitionIndex = 55998;
+	inline static constexpr unsigned int ConfigInLevelCustomized_TypeDefinitionIndex = 65964;
 
 	class ConfigInLevelCustomized : public ::Foundation::MihoyoSerializedScriptableObject
 	{

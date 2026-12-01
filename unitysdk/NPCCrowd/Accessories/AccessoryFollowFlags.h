@@ -3,15 +3,15 @@
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int AccessoryFollowFlags_TypeDefinitionIndex = 72739;
+	inline static constexpr unsigned int AccessoryFollowFlags_TypeDefinitionIndex = 65108;
 
 	enum class AccessoryFollowFlags : ::System::Byte
 	{
-		None = 0,
-		Scale = 4,
-		Position = 1,
 		OverrideSlotOffset = 16,
-		Rotation = 2,
+		Position = 1,
 		RootOffset = 8,
+		Scale = 4,
+		None = 0,
+		Rotation = 2,
 	};
 }

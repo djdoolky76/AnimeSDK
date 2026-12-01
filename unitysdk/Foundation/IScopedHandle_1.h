@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IScopedHandle_1_TypeDefinitionIndex = 8945;
+	inline static constexpr unsigned int IScopedHandle_1_TypeDefinitionIndex = 9053;
 
 	template <typename T>
 	class IScopedHandle_1

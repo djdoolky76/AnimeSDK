@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int QuickList_1_TypeDefinitionIndex = 35969;
+	inline static constexpr unsigned int QuickList_1_TypeDefinitionIndex = 36922;
 
 	template <typename T>
 	class QuickList_1 : public ::System::Object

@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation::CPUStateMachine
 {
-	inline static constexpr unsigned int SharedData_TypeDefinitionIndex = 40406;
+	inline static constexpr unsigned int SharedData_TypeDefinitionIndex = 90159;
 
 	struct alignas(4) SharedData
 	{

@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB2_PackingAlgorithmEnum_TypeDefinitionIndex = 96221;
+	inline static constexpr unsigned int MB2_PackingAlgorithmEnum_TypeDefinitionIndex = 100267;
 
 	enum class MB2_PackingAlgorithmEnum : ::System::Int32
 	{

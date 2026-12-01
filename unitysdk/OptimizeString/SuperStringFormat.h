@@ -4,12 +4,12 @@
 
 namespace OptimizeString { class StringBuilderNoGC; }
 
-#define OPTIMIZESTRING_SUPERSTRINGFORMAT__CCTOR_OFFSET UNITYSDK_OFFSET(0x2004EF10)
-#define OPTIMIZESTRING_SUPERSTRINGFORMAT__CTOR_OFFSET UNITYSDK_OFFSET(0x2004EF00)
+#define OPTIMIZESTRING_SUPERSTRINGFORMAT__CCTOR_OFFSET UNITYSDK_OFFSET(0x217C7480)
+#define OPTIMIZESTRING_SUPERSTRINGFORMAT__CTOR_OFFSET UNITYSDK_OFFSET(0x217C7470)
 
 namespace OptimizeString
 {
-	inline static constexpr unsigned int SuperStringFormat_TypeDefinitionIndex = 7265;
+	inline static constexpr unsigned int SuperStringFormat_TypeDefinitionIndex = 7270;
 
 	class SuperStringFormat : public ::System::Object
 	{

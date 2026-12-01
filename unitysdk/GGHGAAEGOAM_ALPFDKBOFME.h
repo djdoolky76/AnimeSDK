@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIBangkovBagPageController_LocalBangkovItemInfo.h"
+#include "unitysdk/System/Object.h"
+
+class FNNGPGNPAME;
+class GGHGAAEGOAM;
+class KGAEGGJLLHK;
+class OFIKNGFFHBL;
+
+#define GGHGAAEGOAM_ALPFDKBOFME_ALFCLAJHKGD_OFFSET UNITYSDK_OFFSET(0x16839450)
+#define GGHGAAEGOAM_ALPFDKBOFME_BMDOKLBKFKN_OFFSET UNITYSDK_OFFSET(0x168392E0)
+#define GGHGAAEGOAM_ALPFDKBOFME_DJHNJAFCCMB_OFFSET UNITYSDK_OFFSET(0x16838CF0)
+#define GGHGAAEGOAM_ALPFDKBOFME_EFFEFDJGDCO_OFFSET UNITYSDK_OFFSET(0x16839600)
+#define GGHGAAEGOAM_ALPFDKBOFME_FNHKLKNOOOC_OFFSET UNITYSDK_OFFSET(0x16839280)
+#define GGHGAAEGOAM_ALPFDKBOFME__CTOR_OFFSET UNITYSDK_OFFSET(0x16838CE0)
+
+inline static constexpr unsigned int GGHGAAEGOAM_ALPFDKBOFME_TypeDefinitionIndex = 46418;
+
+class GGHGAAEGOAM_ALPFDKBOFME : public ::System::Object
+{
+public:
+	::GGHGAAEGOAM* FNBOEMNMCMG; // 0x10
+	::MoleMole::UIBangkovBagPageController_LocalBangkovItemInfo JBCBHEHOGCB; // 0x18
+	::OFIKNGFFHBL* KJBNIOHNMBI; // 0x30
+	::KGAEGGJLLHK* BKJLCMPCCLG; // 0x38
+	::System::Int32 LODGKPNOLLI; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GGHGAAEGOAM_ALPFDKBOFME__CTOR_OFFSET))(this);
+	}
+
+	::System::Void DJHNJAFCCMB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GGHGAAEGOAM_ALPFDKBOFME_DJHNJAFCCMB_OFFSET))(this);
+	}
+
+	::System::Object* FNHKLKNOOOC()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + GGHGAAEGOAM_ALPFDKBOFME_FNHKLKNOOOC_OFFSET))(this);
+	}
+
+	::System::Void BMDOKLBKFKN(::FNNGPGNPAME* DCFGPKLKLCF)
+	{
+		return ((::System::Void(*)(::PVOID, ::FNNGPGNPAME*))((::PBYTE)hIl2Cpp + GGHGAAEGOAM_ALPFDKBOFME_BMDOKLBKFKN_OFFSET))(this, DCFGPKLKLCF);
+	}
+
+	::System::Boolean ALFCLAJHKGD()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + GGHGAAEGOAM_ALPFDKBOFME_ALFCLAJHKGD_OFFSET))(this);
+	}
+
+	::System::Single EFFEFDJGDCO()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + GGHGAAEGOAM_ALPFDKBOFME_EFFEFDJGDCO_OFFSET))(this);
+	}
+};

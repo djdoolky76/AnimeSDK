@@ -5,21 +5,21 @@
 
 namespace MoleMole::Config { class ScreenEffectFloat; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYPANINIPROJECTIONEFFECT_GETCROPTOFIT_OFFSET UNITYSDK_OFFSET(0x1929E2C0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYPANINIPROJECTIONEFFECT_GETDISTANCE_OFFSET UNITYSDK_OFFSET(0x1929E240)
-#define MOLEMOLE_CONFIG_CONFIGENTITYPANINIPROJECTIONEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1929E340)
+#define MOLEMOLE_CONFIG_CONFIGENTITYPANINIPROJECTIONEFFECT_GETCROPTOFIT_OFFSET UNITYSDK_OFFSET(0x1BC9DB40)
+#define MOLEMOLE_CONFIG_CONFIGENTITYPANINIPROJECTIONEFFECT_GETDISTANCE_OFFSET UNITYSDK_OFFSET(0x1BC9DAC0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYPANINIPROJECTIONEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC9DBC0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityPaniniProjectionEffect_TypeDefinitionIndex = 48452;
+	inline static constexpr unsigned int ConfigEntityPaniniProjectionEffect_TypeDefinitionIndex = 52767;
 
 	class ConfigEntityPaniniProjectionEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectFloat* distance; // 0x40
-		::MoleMole::Config::ScreenEffectFloat* cropToFit; // 0x48
-		::MoleMole::Config::ScreenEffectFieldHandleType distanceHandleType; // 0x50
-		::MoleMole::Config::ScreenEffectFieldHandleType cropToFitHandleType; // 0x54
+		::MoleMole::Config::ScreenEffectFloat* cropToFit; // 0x40
+		::MoleMole::Config::ScreenEffectFloat* distance; // 0x48
+		::MoleMole::Config::ScreenEffectFieldHandleType cropToFitHandleType; // 0x50
+		::MoleMole::Config::ScreenEffectFieldHandleType distanceHandleType; // 0x54
 
 		::System::Void _ctor()
 		{

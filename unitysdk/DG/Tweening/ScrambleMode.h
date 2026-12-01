@@ -3,7 +3,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int ScrambleMode_TypeDefinitionIndex = 27889;
+	inline static constexpr unsigned int ScrambleMode_TypeDefinitionIndex = 28785;
 
 	enum class ScrambleMode : ::System::Int32
 	{

@@ -5,35 +5,36 @@
 namespace Spine { class AtlasPage; }
 namespace System { class String; }
 
-#define SPINE_ATLASREGION_CLONE_OFFSET UNITYSDK_OFFSET(0x1F55E5B0)
-#define SPINE_ATLASREGION_GET_ORIGINALHEIGHT_OFFSET UNITYSDK_OFFSET(0x1F55E5A0)
-#define SPINE_ATLASREGION_GET_ORIGINALWIDTH_OFFSET UNITYSDK_OFFSET(0x1F55E590)
-#define SPINE_ATLASREGION_GET_PACKEDHEIGHT_OFFSET UNITYSDK_OFFSET(0x1F55E570)
-#define SPINE_ATLASREGION_GET_PACKEDWIDTH_OFFSET UNITYSDK_OFFSET(0x1F55E550)
-#define SPINE_ATLASREGION_SET_PACKEDHEIGHT_OFFSET UNITYSDK_OFFSET(0x1F55E580)
-#define SPINE_ATLASREGION_SET_PACKEDWIDTH_OFFSET UNITYSDK_OFFSET(0x1F55E560)
-#define SPINE_ATLASREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F55E6B0)
+#define SPINE_ATLASREGION_CLONE_OFFSET UNITYSDK_OFFSET(0x20C50DC0)
+#define SPINE_ATLASREGION_GET_ORIGINALHEIGHT_OFFSET UNITYSDK_OFFSET(0x20C50DB0)
+#define SPINE_ATLASREGION_GET_ORIGINALWIDTH_OFFSET UNITYSDK_OFFSET(0x20C50DA0)
+#define SPINE_ATLASREGION_GET_PACKEDHEIGHT_OFFSET UNITYSDK_OFFSET(0x20C50D80)
+#define SPINE_ATLASREGION_GET_PACKEDWIDTH_OFFSET UNITYSDK_OFFSET(0x20C50D60)
+#define SPINE_ATLASREGION_SET_PACKEDHEIGHT_OFFSET UNITYSDK_OFFSET(0x20C50D90)
+#define SPINE_ATLASREGION_SET_PACKEDWIDTH_OFFSET UNITYSDK_OFFSET(0x20C50D70)
+#define SPINE_ATLASREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x20C50EC0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int AtlasRegion_TypeDefinitionIndex = 32963;
+	inline static constexpr unsigned int AtlasRegion_TypeDefinitionIndex = 33871;
 
 	class AtlasRegion : public ::Spine::TextureRegion
 	{
 	public:
-		::Spine::AtlasPage* page; // 0x28
-		::Il2CppArray<::System::String*>* names; // 0x30
-		::Il2CppArray<::Il2CppArray<::System::Int32>*>* values; // 0x38
+		::Il2CppArray<::System::String*>* names; // 0x28
+		::Il2CppArray<::Il2CppArray<::System::Int32>*>* values; // 0x30
+		::Spine::AtlasPage* page; // 0x38
 		::System::String* name; // 0x40
 		::System::Int32 index; // 0x48
-		::System::Int32 x; // 0x4C
-		::System::Single offsetY; // 0x50
-		::System::Int32 originalHeight; // 0x54
-		::System::Int32 y; // 0x58
-		::System::Single offsetX; // 0x5C
-		::System::Int32 degrees; // 0x60
-		::System::Int32 originalWidth; // 0x64
-		::System::Boolean rotate; // 0x68
+		::System::Boolean rotate; // 0x4C
+		::System::Byte _padding0[0x3];
+		::System::Int32 originalWidth; // 0x50
+		::System::Int32 y; // 0x54
+		::System::Int32 originalHeight; // 0x58
+		::System::Single offsetY; // 0x5C
+		::System::Single offsetX; // 0x60
+		::System::Int32 x; // 0x64
+		::System::Int32 degrees; // 0x68
 
 		::System::Void _ctor()
 		{

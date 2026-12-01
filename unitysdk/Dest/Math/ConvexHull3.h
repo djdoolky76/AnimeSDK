@@ -7,14 +7,14 @@ namespace Dest::Math { class Query3; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define DEST_MATH_CONVEXHULL3_CREATE_OFFSET UNITYSDK_OFFSET(0x1F212270)
-#define DEST_MATH_CONVEXHULL3_EXTRACTINDICES_OFFSET UNITYSDK_OFFSET(0x1F2139F0)
-#define DEST_MATH_CONVEXHULL3_UPDATE_OFFSET UNITYSDK_OFFSET(0x1F212EA0)
-#define DEST_MATH_CONVEXHULL3__CTOR_OFFSET UNITYSDK_OFFSET(0x1F213DD0)
+#define DEST_MATH_CONVEXHULL3_CREATE_OFFSET UNITYSDK_OFFSET(0x20914E70)
+#define DEST_MATH_CONVEXHULL3_EXTRACTINDICES_OFFSET UNITYSDK_OFFSET(0x209165F0)
+#define DEST_MATH_CONVEXHULL3_UPDATE_OFFSET UNITYSDK_OFFSET(0x20915AA0)
+#define DEST_MATH_CONVEXHULL3__CTOR_OFFSET UNITYSDK_OFFSET(0x209169D0)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int ConvexHull3_TypeDefinitionIndex = 34904;
+	inline static constexpr unsigned int ConvexHull3_TypeDefinitionIndex = 35812;
 
 	class ConvexHull3 : public ::System::Object
 	{

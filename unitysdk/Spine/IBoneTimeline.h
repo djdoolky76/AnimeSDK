@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int IBoneTimeline_TypeDefinitionIndex = 32900;
+	inline static constexpr unsigned int IBoneTimeline_TypeDefinitionIndex = 33808;
 
 	class IBoneTimeline
 	{

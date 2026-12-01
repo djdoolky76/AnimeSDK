@@ -7,49 +7,49 @@ namespace MoleMole { class UIBabeltowerTrickTechRowWidgetController; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18860250)
-#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18860290)
-#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__GETNESTEDLISTDELEGATEGOLIST_B__13_0_OFFSET UNITYSDK_OFFSET(0x18860420)
-#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__GETNESTEDLISTDELEGATEGOLIST_B__13_1_OFFSET UNITYSDK_OFFSET(0x188604E0)
-#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__GETNESTEDLISTDELEGATEGOLIST_B__13_2_OFFSET UNITYSDK_OFFSET(0x18860500)
-#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__REFRESHVIEW_B__10_2_OFFSET UNITYSDK_OFFSET(0x188602A0)
-#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__REFRESHVIEW_B__10_3_OFFSET UNITYSDK_OFFSET(0x18860320)
-#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__REFRESHVIEW_B__10_4_OFFSET UNITYSDK_OFFSET(0x188603A0)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B0FF2F0)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0FF330)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__GETNESTEDLISTDELEGATEGOLIST_B__13_0_OFFSET UNITYSDK_OFFSET(0x1B0FF3A0)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__GETNESTEDLISTDELEGATEGOLIST_B__13_1_OFFSET UNITYSDK_OFFSET(0x1B0FF460)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__GETNESTEDLISTDELEGATEGOLIST_B__13_2_OFFSET UNITYSDK_OFFSET(0x1B0FF480)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__REFRESHVIEW_B__10_2_OFFSET UNITYSDK_OFFSET(0x1B0FF340)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__REFRESHVIEW_B__10_3_OFFSET UNITYSDK_OFFSET(0x1B0FF360)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__REFRESHVIEW_B__10_4_OFFSET UNITYSDK_OFFSET(0x1B0FF380)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex = 52771;
+	inline static constexpr unsigned int UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex = 86844;
 
 	class UIActivityTrickPauseWidgetController___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::UnityEngine::GameObject*>** StaticGet___9__10_2()
-		{
-			return (::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x34FB0);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x34FB8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x37320);
 		}
-		static ::System::Func_2<::MoleMole::UIBabeltowerTrickTechRowWidgetController*, ::UnityEngine::GameObject*>** StaticGet___9__10_4()
+		static ::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::UnityEngine::GameObject*>** StaticGet___9__10_2()
 		{
-			return (::System::Func_2<::MoleMole::UIBabeltowerTrickTechRowWidgetController*, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x34FC0);
-		}
-		static ::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::UnityEngine::GameObject*>** StaticGet___9__10_3()
-		{
-			return (::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x34FC8);
-		}
-		static ::System::Func_2<::MoleMole::UIBabeltowerTrickTechRowWidgetController*, ::System::Boolean>** StaticGet___9__13_2()
-		{
-			return (::System::Func_2<::MoleMole::UIBabeltowerTrickTechRowWidgetController*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x34FD0);
+			return (::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x37328);
 		}
 		static ::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::System::Boolean>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x34FD8);
+			return (::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x37330);
 		}
 		static ::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::System::Boolean>** StaticGet___9__13_1()
 		{
-			return (::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x34FE0);
+			return (::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x37338);
+		}
+		static ::System::Func_2<::MoleMole::UIBabeltowerTrickTechRowWidgetController*, ::System::Boolean>** StaticGet___9__13_2()
+		{
+			return (::System::Func_2<::MoleMole::UIBabeltowerTrickTechRowWidgetController*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x37340);
+		}
+		static ::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::UnityEngine::GameObject*>** StaticGet___9__10_3()
+		{
+			return (::System::Func_2<::MoleMole::UIBabeltowerTrickScoreRowWidgetController*, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x37348);
+		}
+		static ::System::Func_2<::MoleMole::UIBabeltowerTrickTechRowWidgetController*, ::UnityEngine::GameObject*>** StaticGet___9__10_4()
+		{
+			return (::System::Func_2<::MoleMole::UIBabeltowerTrickTechRowWidgetController*, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIActivityTrickPauseWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x37350);
 		}
 
 		static ::System::Void _cctor()

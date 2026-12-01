@@ -10,7 +10,7 @@ namespace System { class Object; }
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_ExecuteContext_TypeDefinitionIndex = 81192;
+	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_ExecuteContext_TypeDefinitionIndex = 84352;
 
 	struct alignas(8) AnimationSubManager_AnimationScheduler_ExecuteContext
 	{

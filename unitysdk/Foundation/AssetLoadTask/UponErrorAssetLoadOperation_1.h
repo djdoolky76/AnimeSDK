@@ -7,7 +7,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int UponErrorAssetLoadOperation_1_TypeDefinitionIndex = 8047;
+	inline static constexpr unsigned int UponErrorAssetLoadOperation_1_TypeDefinitionIndex = 8334;
 
 	template <typename T>
 	class UponErrorAssetLoadOperation_1

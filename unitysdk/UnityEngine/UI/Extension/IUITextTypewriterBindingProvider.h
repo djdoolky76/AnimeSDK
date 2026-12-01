@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int IUITextTypewriterBindingProvider_TypeDefinitionIndex = 59908;
+	inline static constexpr unsigned int IUITextTypewriterBindingProvider_TypeDefinitionIndex = 92244;
 
 	class IUITextTypewriterBindingProvider
 	{

@@ -2,19 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_PCRESOLUTIONSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15ACEE80)
+#define MOLEMOLE_PCRESOLUTIONSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17A68930)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PCResolutionSettingContext_TypeDefinitionIndex = 69398;
+	inline static constexpr unsigned int PCResolutionSettingContext_TypeDefinitionIndex = 46852;
 
 	class PCResolutionSettingContext : public ::MoleMole::SystemSettingContextBase
 	{
 	public:
-		::System::Boolean IsFullScreen; // 0x28
-		::System::Byte _padding0[0x3];
-		::System::Int32 Width; // 0x2C
-		::System::Int32 Height; // 0x30
+		::System::Int32 Width; // 0x28
+		::System::Int32 Height; // 0x2C
+		::System::Boolean IsFullScreen; // 0x30
 
 		::System::Void _ctor()
 		{

@@ -8,11 +8,11 @@
 namespace MoleMole::Config { class ICharacterAssistAimConfig; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CHARACTERAIMCONTROLCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA24110)
+#define MOLEMOLE_CONFIG_CHARACTERAIMCONTROLCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4CCD20)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CharacterAimControlConfig_TypeDefinitionIndex = 90995;
+	inline static constexpr unsigned int CharacterAimControlConfig_TypeDefinitionIndex = 61383;
 
 	class CharacterAimControlConfig : public ::System::Object
 	{

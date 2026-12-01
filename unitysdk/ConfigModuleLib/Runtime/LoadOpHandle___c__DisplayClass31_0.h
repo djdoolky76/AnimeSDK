@@ -5,12 +5,12 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define CONFIGMODULELIB_RUNTIME_LOADOPHANDLE___C__DISPLAYCLASS31_0__ADDCOMPLETECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1DB01980)
-#define CONFIGMODULELIB_RUNTIME_LOADOPHANDLE___C__DISPLAYCLASS31_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB01970)
+#define CONFIGMODULELIB_RUNTIME_LOADOPHANDLE___C__DISPLAYCLASS31_0__ADDCOMPLETECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1F0A7710)
+#define CONFIGMODULELIB_RUNTIME_LOADOPHANDLE___C__DISPLAYCLASS31_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0A7700)
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int LoadOpHandle___c__DisplayClass31_0_TypeDefinitionIndex = 8375;
+	inline static constexpr unsigned int LoadOpHandle___c__DisplayClass31_0_TypeDefinitionIndex = 7896;
 
 	class LoadOpHandle___c__DisplayClass31_0 : public ::System::Object
 	{

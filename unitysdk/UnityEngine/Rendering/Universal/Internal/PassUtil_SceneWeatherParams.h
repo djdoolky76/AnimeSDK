@@ -9,30 +9,30 @@
 namespace UnityEngine { class Texture; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_PASSUTIL_SCENEWEATHERPARAMS_FLUSH_OFFSET UNITYSDK_OFFSET(0x8B9570)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_PASSUTIL_SCENEWEATHERPARAMS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D454920)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_PASSUTIL_SCENEWEATHERPARAMS_FLUSH_OFFSET UNITYSDK_OFFSET(0x924870)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_PASSUTIL_SCENEWEATHERPARAMS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E46BD20)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int PassUtil_SceneWeatherParams_TypeDefinitionIndex = 27303;
+	inline static constexpr unsigned int PassUtil_SceneWeatherParams_TypeDefinitionIndex = 27100;
 
 	struct alignas(8) PassUtil_SceneWeatherParams
 	{
-		static ::UnityEngine::Matrix4x4* StaticGet__SceneFogParamsPart1()
+		static ::UnityEngine::Matrix4x4* StaticGet__SceneFogParamsPart4()
 		{
-			return (::UnityEngine::Matrix4x4*)Il2CppClass::FromTypeDefinitionIndex(PassUtil_SceneWeatherParams_TypeDefinitionIndex)->GetStaticField(0x74A0);
+			return (::UnityEngine::Matrix4x4*)Il2CppClass::FromTypeDefinitionIndex(PassUtil_SceneWeatherParams_TypeDefinitionIndex)->GetStaticField(0x7AF0);
 		}
 		static ::UnityEngine::Matrix4x4* StaticGet__SceneFogParamsPart2()
 		{
-			return (::UnityEngine::Matrix4x4*)Il2CppClass::FromTypeDefinitionIndex(PassUtil_SceneWeatherParams_TypeDefinitionIndex)->GetStaticField(0x74E0);
+			return (::UnityEngine::Matrix4x4*)Il2CppClass::FromTypeDefinitionIndex(PassUtil_SceneWeatherParams_TypeDefinitionIndex)->GetStaticField(0x7B30);
 		}
-		static ::UnityEngine::Matrix4x4* StaticGet__SceneFogParamsPart4()
+		static ::UnityEngine::Matrix4x4* StaticGet__SceneFogParamsPart1()
 		{
-			return (::UnityEngine::Matrix4x4*)Il2CppClass::FromTypeDefinitionIndex(PassUtil_SceneWeatherParams_TypeDefinitionIndex)->GetStaticField(0x7520);
+			return (::UnityEngine::Matrix4x4*)Il2CppClass::FromTypeDefinitionIndex(PassUtil_SceneWeatherParams_TypeDefinitionIndex)->GetStaticField(0x7B70);
 		}
 		static ::UnityEngine::Matrix4x4* StaticGet__SceneFogParamsPart3()
 		{
-			return (::UnityEngine::Matrix4x4*)Il2CppClass::FromTypeDefinitionIndex(PassUtil_SceneWeatherParams_TypeDefinitionIndex)->GetStaticField(0x7560);
+			return (::UnityEngine::Matrix4x4*)Il2CppClass::FromTypeDefinitionIndex(PassUtil_SceneWeatherParams_TypeDefinitionIndex)->GetStaticField(0x7BB0);
 		}
 		::UnityEngine::Vector4 _HeightMapResolution; // 0x10
 		::UnityEngine::Vector4 _SceneWaterPoolBoundBox; // 0x20
@@ -108,38 +108,39 @@ namespace UnityEngine::Rendering::Universal::Internal
 		::UnityEngine::Matrix4x4 _VfxShadowInfoMatrix; // 0x408
 		::UnityEngine::Matrix4x4 _CloudParamsPartA; // 0x448
 		::UnityEngine::Matrix4x4 _CloudParamsPartB; // 0x488
-		::UnityEngine::Vector4 _NapEffectBrightnessParams4; // 0x4C8
-		::UnityEngine::Vector4 _NapEffectBrightnessExtraParams; // 0x4D8
-		::System::Boolean lowEarthEnabled; // 0x4E8
+		::UnityEngine::Vector4 _VideoSkyboxParams; // 0x4C8
+		::UnityEngine::Vector4 _NapEffectBrightnessParams4; // 0x4D8
+		::UnityEngine::Vector4 _NapEffectBrightnessExtraParams; // 0x4E8
+		::System::Boolean lowEarthEnabled; // 0x4F8
 		::System::Byte _padding4[0x3];
-		::UnityEngine::Vector4 _SkyLowEarthParams0; // 0x4EC
-		::UnityEngine::Vector4 _SkyLowEarthParams1; // 0x4FC
-		::UnityEngine::Vector4 _SkyLowEarthTint; // 0x50C
-		::UnityEngine::Vector4 _SkyLowEarthFogColor; // 0x51C
-		::UnityEngine::Vector4 _SkyLowEarthRimColor; // 0x52C
-		::UnityEngine::Vector4 _SkyLowEarthRimParams; // 0x53C
-		::System::Boolean skyGridOn; // 0x54C
+		::UnityEngine::Vector4 _SkyLowEarthParams0; // 0x4FC
+		::UnityEngine::Vector4 _SkyLowEarthParams1; // 0x50C
+		::UnityEngine::Vector4 _SkyLowEarthTint; // 0x51C
+		::UnityEngine::Vector4 _SkyLowEarthFogColor; // 0x52C
+		::UnityEngine::Vector4 _SkyLowEarthRimColor; // 0x53C
+		::UnityEngine::Vector4 _SkyLowEarthRimParams; // 0x54C
+		::System::Boolean skyGridOn; // 0x55C
 		::System::Byte _padding5[0x3];
-		::UnityEngine::Vector4 _SkyGridParam; // 0x550
-		::UnityEngine::Vector4 _SkyGridColor; // 0x560
-		::UnityEngine::Texture* _SkyGridTexture; // 0x570
-		::UnityEngine::Texture* _SkyGridNoiseTexture; // 0x578
-		::UnityEngine::Vector4 _GlobalDetailLayerParams0; // 0x580
-		::UnityEngine::Vector4 _ParticleLightParams; // 0x590
-		::UnityEngine::Vector4 _ParticleLightParams2; // 0x5A0
-		::System::Single _GlobalAdditionalLightIntensity; // 0x5B0
-		::System::Single _OverrideSkyWeight; // 0x5B4
-		::UnityEngine::Matrix4x4 _OverrideSkyParamsPartA; // 0x5B8
-		::System::Boolean CloudLightEnabled; // 0x5F8
+		::UnityEngine::Vector4 _SkyGridParam; // 0x560
+		::UnityEngine::Vector4 _SkyGridColor; // 0x570
+		::UnityEngine::Texture* _SkyGridTexture; // 0x580
+		::UnityEngine::Texture* _SkyGridNoiseTexture; // 0x588
+		::UnityEngine::Vector4 _GlobalDetailLayerParams0; // 0x590
+		::UnityEngine::Vector4 _ParticleLightParams; // 0x5A0
+		::UnityEngine::Vector4 _ParticleLightParams2; // 0x5B0
+		::System::Single _GlobalAdditionalLightIntensity; // 0x5C0
+		::System::Single _OverrideSkyWeight; // 0x5C4
+		::UnityEngine::Matrix4x4 _OverrideSkyParamsPartA; // 0x5C8
+		::System::Boolean CloudLightEnabled; // 0x608
 		::System::Byte _padding6[0x3];
-		::UnityEngine::Vector4 _CloudLightParams1; // 0x5FC
-		::UnityEngine::Vector4 _CloudLightParams2; // 0x60C
-		::System::Boolean cloudShadowValid; // 0x61C
+		::UnityEngine::Vector4 _CloudLightParams1; // 0x60C
+		::UnityEngine::Vector4 _CloudLightParams2; // 0x61C
+		::System::Boolean cloudShadowValid; // 0x62C
 		::System::Byte _padding7[0x3];
-		::UnityEngine::Texture* _CloudShadow; // 0x620
-		::UnityEngine::Matrix4x4 _CloudShadowRotateMatrix; // 0x628
-		::UnityEngine::Vector4 _CloudShadowMoveSpeed; // 0x668
-		::UnityEngine::Vector4 _CharacterLightTonemapParams; // 0x678
+		::UnityEngine::Texture* _CloudShadow; // 0x630
+		::UnityEngine::Matrix4x4 _CloudShadowRotateMatrix; // 0x638
+		::UnityEngine::Vector4 _CloudShadowMoveSpeed; // 0x678
+		::UnityEngine::Vector4 _CharacterLightTonemapParams; // 0x688
 
 		static ::System::Void _cctor()
 		{

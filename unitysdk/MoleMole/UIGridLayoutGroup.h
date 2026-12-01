@@ -9,31 +9,31 @@
 
 namespace UnityEngine::UI { class GridLayoutGroup; }
 
-#define MOLEMOLE_UIGRIDLAYOUTGROUP_GET_VALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1A3F9D70)
-#define MOLEMOLE_UIGRIDLAYOUTGROUP_MARKVALUECHANGE_OFFSET UNITYSDK_OFFSET(0x1A3F9D90)
-#define MOLEMOLE_UIGRIDLAYOUTGROUP_REINITFROMGRIDLAYOUTGROUP_OFFSET UNITYSDK_OFFSET(0x1A3F9B70)
-#define MOLEMOLE_UIGRIDLAYOUTGROUP_SET_VALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1A3F9D80)
-#define MOLEMOLE_UIGRIDLAYOUTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1A3F9B60)
+#define MOLEMOLE_UIGRIDLAYOUTGROUP_GET_VALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1C052B70)
+#define MOLEMOLE_UIGRIDLAYOUTGROUP_MARKVALUECHANGE_OFFSET UNITYSDK_OFFSET(0x1C052B90)
+#define MOLEMOLE_UIGRIDLAYOUTGROUP_REINITFROMGRIDLAYOUTGROUP_OFFSET UNITYSDK_OFFSET(0x1C052970)
+#define MOLEMOLE_UIGRIDLAYOUTGROUP_SET_VALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1C052B80)
+#define MOLEMOLE_UIGRIDLAYOUTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1C052960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGridLayoutGroup_TypeDefinitionIndex = 51296;
+	inline static constexpr unsigned int UIGridLayoutGroup_TypeDefinitionIndex = 86880;
 
 	class UIGridLayoutGroup : public ::System::Object
 	{
 	public:
-		::UnityEngine::UI::GridLayoutGroup_Axis startAxis; // 0x10
-		::System::Int32 padding_bottom; // 0x14
-		::System::Int32 padding_right; // 0x18
-		::System::Boolean _valueChanged_k__BackingField; // 0x1C
+		::System::Int32 padding_top; // 0x10
+		::System::Int32 padding_right; // 0x14
+		::UnityEngine::Vector2 spacing; // 0x18
+		::UnityEngine::TextAnchor childAlignment; // 0x20
+		::System::Int32 padding_bottom; // 0x24
+		::System::Boolean _valueChanged_k__BackingField; // 0x28
 		::System::Byte _padding0[0x3];
-		::UnityEngine::UI::GridLayoutGroup_Corner startCorner; // 0x20
-		::UnityEngine::Vector2 cellSize; // 0x24
-		::System::Int32 padding_left; // 0x2C
-		::UnityEngine::TextAnchor childAlignment; // 0x30
-		::UnityEngine::Vector2 spacing; // 0x34
-		::System::Int32 padding_top; // 0x3C
-		::UnityEngine::UI::GridLayoutGroup_Constraint constraint; // 0x40
+		::UnityEngine::UI::GridLayoutGroup_Axis startAxis; // 0x2C
+		::UnityEngine::UI::GridLayoutGroup_Constraint constraint; // 0x30
+		::System::Int32 padding_left; // 0x34
+		::UnityEngine::Vector2 cellSize; // 0x38
+		::UnityEngine::UI::GridLayoutGroup_Corner startCorner; // 0x40
 
 		::System::Void _ctor(::UnityEngine::UI::GridLayoutGroup* gridLayout)
 		{

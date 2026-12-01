@@ -7,39 +7,39 @@ namespace System { template <typename T> class Predicate_1; }
 namespace UnityEngine::AI { class NavMeshModifier; }
 namespace UnityEngine::AI { class NavMeshModifierVolume; }
 
-#define UNITYENGINE_AI_NAVMESHSURFACE___C__APPENDMODIFIERVOLUMES_B__81_0_OFFSET UNITYSDK_OFFSET(0x1FED5CC0)
-#define UNITYENGINE_AI_NAVMESHSURFACE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FED5C70)
-#define UNITYENGINE_AI_NAVMESHSURFACE___C__COLLECTSOURCES_B__82_0_OFFSET UNITYSDK_OFFSET(0x1FED5CE0)
-#define UNITYENGINE_AI_NAVMESHSURFACE___C__COLLECTSOURCES_B__82_1_OFFSET UNITYSDK_OFFSET(0x1FED5D00)
-#define UNITYENGINE_AI_NAVMESHSURFACE___C__COLLECTSOURCES_B__82_2_OFFSET UNITYSDK_OFFSET(0x1FED5FA0)
-#define UNITYENGINE_AI_NAVMESHSURFACE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FED5CB0)
+#define UNITYENGINE_AI_NAVMESHSURFACE___C__APPENDMODIFIERVOLUMES_B__81_0_OFFSET UNITYSDK_OFFSET(0x21647C40)
+#define UNITYENGINE_AI_NAVMESHSURFACE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x21647BF0)
+#define UNITYENGINE_AI_NAVMESHSURFACE___C__COLLECTSOURCES_B__82_0_OFFSET UNITYSDK_OFFSET(0x21647C60)
+#define UNITYENGINE_AI_NAVMESHSURFACE___C__COLLECTSOURCES_B__82_1_OFFSET UNITYSDK_OFFSET(0x21647C80)
+#define UNITYENGINE_AI_NAVMESHSURFACE___C__COLLECTSOURCES_B__82_2_OFFSET UNITYSDK_OFFSET(0x21647F20)
+#define UNITYENGINE_AI_NAVMESHSURFACE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x21647C30)
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int NavMeshSurface___c_TypeDefinitionIndex = 36054;
+	inline static constexpr unsigned int NavMeshSurface___c_TypeDefinitionIndex = 36971;
 
 	class NavMeshSurface___c : public ::System::Object
 	{
 	public:
+		static ::System::Predicate_1<::UnityEngine::AI::NavMeshModifier*>** StaticGet___9__82_0()
+		{
+			return (::System::Predicate_1<::UnityEngine::AI::NavMeshModifier*>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSurface___c_TypeDefinitionIndex)->GetStaticField(0x2CBC0);
+		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSurface___c_TypeDefinitionIndex)->GetStaticField(0x2B7E0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSurface___c_TypeDefinitionIndex)->GetStaticField(0x2CBC8);
 		}
 		static ::System::Predicate_1<::UnityEngine::AI::NavMeshModifierVolume*>** StaticGet___9__81_0()
 		{
-			return (::System::Predicate_1<::UnityEngine::AI::NavMeshModifierVolume*>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSurface___c_TypeDefinitionIndex)->GetStaticField(0x2B7E8);
-		}
-		static ::System::Predicate_1<::UnityEngine::AI::NavMeshModifier*>** StaticGet___9__82_0()
-		{
-			return (::System::Predicate_1<::UnityEngine::AI::NavMeshModifier*>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSurface___c_TypeDefinitionIndex)->GetStaticField(0x2B7F0);
-		}
-		static ::System::Predicate_1<::UnityEngine::AI::NavMeshBuildSource>** StaticGet___9__82_2()
-		{
-			return (::System::Predicate_1<::UnityEngine::AI::NavMeshBuildSource>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSurface___c_TypeDefinitionIndex)->GetStaticField(0x2B7F8);
+			return (::System::Predicate_1<::UnityEngine::AI::NavMeshModifierVolume*>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSurface___c_TypeDefinitionIndex)->GetStaticField(0x2CBD0);
 		}
 		static ::System::Predicate_1<::UnityEngine::AI::NavMeshBuildSource>** StaticGet___9__82_1()
 		{
-			return (::System::Predicate_1<::UnityEngine::AI::NavMeshBuildSource>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSurface___c_TypeDefinitionIndex)->GetStaticField(0x2B800);
+			return (::System::Predicate_1<::UnityEngine::AI::NavMeshBuildSource>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSurface___c_TypeDefinitionIndex)->GetStaticField(0x2CBD8);
+		}
+		static ::System::Predicate_1<::UnityEngine::AI::NavMeshBuildSource>** StaticGet___9__82_2()
+		{
+			return (::System::Predicate_1<::UnityEngine::AI::NavMeshBuildSource>**)Il2CppClass::FromTypeDefinitionIndex(NavMeshSurface___c_TypeDefinitionIndex)->GetStaticField(0x2CBE0);
 		}
 
 		static ::System::Void _cctor()

@@ -6,11 +6,11 @@
 namespace DigitalOpus::MB::Core { class MB3_AgglomerativeClustering; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DIGITALOPUS_MB_CORE_GROUPERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1CFDA0)
+#define DIGITALOPUS_MB_CORE_GROUPERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x208BE500)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int GrouperData_TypeDefinitionIndex = 96186;
+	inline static constexpr unsigned int GrouperData_TypeDefinitionIndex = 100232;
 
 	class GrouperData : public ::System::Object
 	{

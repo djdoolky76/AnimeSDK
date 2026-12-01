@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LJNJDGIOPKB.h"
+#include "unitysdk/OHHGCDJPPEB.h"
+
+class MMJBHPLHKIB;
+
+#define MOCNCIMPDFP_ACDEABDHJBE_OFFSET UNITYSDK_OFFSET(0x15ED1D20)
+#define MOCNCIMPDFP_EOIGBFHFOAC_OFFSET UNITYSDK_OFFSET(0x15ED1B70)
+#define MOCNCIMPDFP__CTOR_OFFSET UNITYSDK_OFFSET(0x15ED1D10)
+
+inline static constexpr unsigned int MOCNCIMPDFP_TypeDefinitionIndex = 70499;
+
+class MOCNCIMPDFP : public ::LJNJDGIOPKB
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOCNCIMPDFP__CTOR_OFFSET))(this);
+	}
+
+	::System::Void EOIGBFHFOAC(::MMJBHPLHKIB* HEIOCNHEOIL, ::OHHGCDJPPEB AHHFNNJPPEE)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMJBHPLHKIB*, ::OHHGCDJPPEB))((::PBYTE)hIl2Cpp + MOCNCIMPDFP_EOIGBFHFOAC_OFFSET))(this, HEIOCNHEOIL, AHHFNNJPPEE);
+	}
+
+	::System::Void ACDEABDHJBE(::MMJBHPLHKIB* JHCNJMPAMGC, ::OHHGCDJPPEB HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMJBHPLHKIB*, ::OHHGCDJPPEB))((::PBYTE)hIl2Cpp + MOCNCIMPDFP_ACDEABDHJBE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+};

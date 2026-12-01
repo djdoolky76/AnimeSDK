@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int CXTextEntryInputScope_TypeDefinitionIndex = 19375;
+	inline static constexpr unsigned int CXTextEntryInputScope_TypeDefinitionIndex = 19948;
 
 	enum class CXTextEntryInputScope : ::System::Int32
 	{

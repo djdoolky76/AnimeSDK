@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class BGDMJPJLBOG;
+class KAHKNIPMGPN;
 
-#define MOLEMOLE_UIARPEGGIOTALENTSELECTDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19647C30)
+#define MOLEMOLE_UIARPEGGIOTALENTSELECTDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C426A00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArpeggioTalentSelectDialogContext_TypeDefinitionIndex = 59993;
+	inline static constexpr unsigned int UIArpeggioTalentSelectDialogContext_TypeDefinitionIndex = 76392;
 
 	class UIArpeggioTalentSelectDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BGDMJPJLBOG* serverTalentReq; // 0x28
+		::KAHKNIPMGPN* serverTalentReq; // 0x28
 		::System::Int32 chapterIndex; // 0x30
 		::System::Int32 slotIndex; // 0x34
 

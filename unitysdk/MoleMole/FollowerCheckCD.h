@@ -5,21 +5,21 @@
 
 namespace BehaviorDesigner::Runtime { class SharedFloat; }
 
-#define MOLEMOLE_FOLLOWERCHECKCD_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x14311A60)
-#define MOLEMOLE_FOLLOWERCHECKCD_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14311AA0)
-#define MOLEMOLE_FOLLOWERCHECKCD__CTOR_OFFSET UNITYSDK_OFFSET(0x14311BC0)
-#define MOLEMOLE_FOLLOWERCHECKCD___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x14311C50)
-#define MOLEMOLE_FOLLOWERCHECKCD___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14311CE0)
+#define MOLEMOLE_FOLLOWERCHECKCD_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13178790)
+#define MOLEMOLE_FOLLOWERCHECKCD_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x131787D0)
+#define MOLEMOLE_FOLLOWERCHECKCD__CTOR_OFFSET UNITYSDK_OFFSET(0x131788F0)
+#define MOLEMOLE_FOLLOWERCHECKCD___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13178980)
+#define MOLEMOLE_FOLLOWERCHECKCD___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x13178A10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FollowerCheckCD_TypeDefinitionIndex = 79023;
+	inline static constexpr unsigned int FollowerCheckCD_TypeDefinitionIndex = 50541;
 
 	class FollowerCheckCD : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedFloat* DefaultCD; // 0x50
-		::BehaviorDesigner::Runtime::SharedFloat* CurrentCD; // 0x58
+		::BehaviorDesigner::Runtime::SharedFloat* CurrentCD; // 0x50
+		::BehaviorDesigner::Runtime::SharedFloat* DefaultCD; // 0x58
 
 		::System::Void _ctor()
 		{

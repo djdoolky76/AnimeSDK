@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_ETHEREYESOBJECTTYPEDEFAULTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA46150)
+#define MOLEMOLE_CONFIG_ETHEREYESOBJECTTYPEDEFAULTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4EFDC0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int EtherEyesObjectTypeDefaultConfig_TypeDefinitionIndex = 69035;
+	inline static constexpr unsigned int EtherEyesObjectTypeDefaultConfig_TypeDefinitionIndex = 78793;
 
 	class EtherEyesObjectTypeDefaultConfig : public ::System::Object
 	{

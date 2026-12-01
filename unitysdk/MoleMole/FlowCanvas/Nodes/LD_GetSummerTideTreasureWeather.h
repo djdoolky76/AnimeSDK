@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/WeatherType.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETSUMMERTIDETREASUREWEATHER_INVOKE_OFFSET UNITYSDK_OFFSET(0x14667D60)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETSUMMERTIDETREASUREWEATHER__CTOR_OFFSET UNITYSDK_OFFSET(0x14667EA0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETSUMMERTIDETREASUREWEATHER_INVOKE_OFFSET UNITYSDK_OFFSET(0x1647FF90)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETSUMMERTIDETREASUREWEATHER__CTOR_OFFSET UNITYSDK_OFFSET(0x16480110)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_GetSummerTideTreasureWeather_TypeDefinitionIndex = 70011;
+	inline static constexpr unsigned int LD_GetSummerTideTreasureWeather_TypeDefinitionIndex = 92447;
 
 	class LD_GetSummerTideTreasureWeather
 	{

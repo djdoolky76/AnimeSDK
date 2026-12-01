@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputControlLayoutChange_TypeDefinitionIndex = 31683;
+	inline static constexpr unsigned int InputControlLayoutChange_TypeDefinitionIndex = 32591;
 
 	enum class InputControlLayoutChange : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalGameNPCFadeAction_FadeType_TypeDefinitionIndex = 44943;
+	inline static constexpr unsigned int GalGameNPCFadeAction_FadeType_TypeDefinitionIndex = 72561;
 
 	enum class GalGameNPCFadeAction_FadeType : ::System::Byte
 	{
-		FadeOut = 1,
 		FadeIn = 0,
+		FadeOut = 1,
 	};
 }

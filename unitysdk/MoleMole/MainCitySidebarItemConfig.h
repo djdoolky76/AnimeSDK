@@ -4,11 +4,11 @@
 
 namespace UnityEngine::UI { class Image; }
 
-#define MOLEMOLE_MAINCITYSIDEBARITEMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x162D2800)
+#define MOLEMOLE_MAINCITYSIDEBARITEMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1954B350)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MainCitySidebarItemConfig_TypeDefinitionIndex = 92853;
+	inline static constexpr unsigned int MainCitySidebarItemConfig_TypeDefinitionIndex = 47090;
 
 	class MainCitySidebarItemConfig : public ::UnityEngine::MonoBehaviour
 	{

@@ -5,10 +5,10 @@
 namespace Newtonsoft::Json::Linq { class JToken; }
 namespace System { class String; }
 
-#define NEWTONSOFTEXTENSIONS_ISVALIDJSON_OFFSET UNITYSDK_OFFSET(0x110884A0)
-#define NEWTONSOFTEXTENSIONS_RENAME_OFFSET UNITYSDK_OFFSET(0x110886B0)
+#define NEWTONSOFTEXTENSIONS_ISVALIDJSON_OFFSET UNITYSDK_OFFSET(0xDD3B590)
+#define NEWTONSOFTEXTENSIONS_RENAME_OFFSET UNITYSDK_OFFSET(0xDD3B7A0)
 
-inline static constexpr unsigned int NewtonsoftExtensions_TypeDefinitionIndex = 96765;
+inline static constexpr unsigned int NewtonsoftExtensions_TypeDefinitionIndex = 100791;
 
 class NewtonsoftExtensions : public ::System::Object
 {

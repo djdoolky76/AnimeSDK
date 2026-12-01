@@ -6,119 +6,119 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine::UI { class ILayoutElement; }
 namespace UnityEngine::UI { class ILayoutLimiter; }
 
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE136F0)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE13730)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETFLEXIBLEHEIGHT_B__8_0_OFFSET UNITYSDK_OFFSET(0x1FE13E70)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETFLEXIBLEWIDTH_B__5_0_OFFSET UNITYSDK_OFFSET(0x1FE13A70)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINHEIGHT_B__6_0_OFFSET UNITYSDK_OFFSET(0x1FE13B40)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINHEIGHT_B__6_1_OFFSET UNITYSDK_OFFSET(0x1FE13C10)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINHEIGHT_B__6_2_OFFSET UNITYSDK_OFFSET(0x1FE13C30)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINWIDTH_B__3_0_OFFSET UNITYSDK_OFFSET(0x1FE13740)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINWIDTH_B__3_1_OFFSET UNITYSDK_OFFSET(0x1FE13810)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINWIDTH_B__3_2_OFFSET UNITYSDK_OFFSET(0x1FE13830)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_0_OFFSET UNITYSDK_OFFSET(0x1FE13C50)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_1_OFFSET UNITYSDK_OFFSET(0x1FE13D20)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_2_OFFSET UNITYSDK_OFFSET(0x1FE13D40)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_3_OFFSET UNITYSDK_OFFSET(0x1FE13D60)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_4_OFFSET UNITYSDK_OFFSET(0x1FE13E30)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_5_OFFSET UNITYSDK_OFFSET(0x1FE13E50)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_0_OFFSET UNITYSDK_OFFSET(0x1FE13850)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_1_OFFSET UNITYSDK_OFFSET(0x1FE13920)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_2_OFFSET UNITYSDK_OFFSET(0x1FE13940)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_3_OFFSET UNITYSDK_OFFSET(0x1FE13960)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_4_OFFSET UNITYSDK_OFFSET(0x1FE13A30)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_5_OFFSET UNITYSDK_OFFSET(0x1FE13A50)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x21578050)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__CTOR_OFFSET UNITYSDK_OFFSET(0x21578090)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETFLEXIBLEHEIGHT_B__8_0_OFFSET UNITYSDK_OFFSET(0x215787D0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETFLEXIBLEWIDTH_B__5_0_OFFSET UNITYSDK_OFFSET(0x215783D0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINHEIGHT_B__6_0_OFFSET UNITYSDK_OFFSET(0x215784A0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINHEIGHT_B__6_1_OFFSET UNITYSDK_OFFSET(0x21578570)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINHEIGHT_B__6_2_OFFSET UNITYSDK_OFFSET(0x21578590)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINWIDTH_B__3_0_OFFSET UNITYSDK_OFFSET(0x215780A0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINWIDTH_B__3_1_OFFSET UNITYSDK_OFFSET(0x21578170)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINWIDTH_B__3_2_OFFSET UNITYSDK_OFFSET(0x21578190)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_0_OFFSET UNITYSDK_OFFSET(0x215785B0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_1_OFFSET UNITYSDK_OFFSET(0x21578680)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_2_OFFSET UNITYSDK_OFFSET(0x215786A0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_3_OFFSET UNITYSDK_OFFSET(0x215786C0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_4_OFFSET UNITYSDK_OFFSET(0x21578790)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__7_5_OFFSET UNITYSDK_OFFSET(0x215787B0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_0_OFFSET UNITYSDK_OFFSET(0x215781B0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_1_OFFSET UNITYSDK_OFFSET(0x21578280)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_2_OFFSET UNITYSDK_OFFSET(0x215782A0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_3_OFFSET UNITYSDK_OFFSET(0x215782C0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_4_OFFSET UNITYSDK_OFFSET(0x21578390)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__4_5_OFFSET UNITYSDK_OFFSET(0x215783B0)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int LayoutUtility___c_TypeDefinitionIndex = 18417;
+	inline static constexpr unsigned int LayoutUtility___c_TypeDefinitionIndex = 18989;
 
 	class LayoutUtility___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__4_1()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x88F0);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__3_1()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x88F8);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__4_4()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8900);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__7_5()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8908);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__7_2()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8910);
-		}
 		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__6_1()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8918);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__4_0()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8920);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__7_0()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8928);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__6_2()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8930);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__6_0()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8938);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__4_2()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8940);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8BF0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8948);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__4_5()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8950);
-		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__5_0()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8958);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8BF8);
 		}
 		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__7_3()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8960);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C00);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__3_1()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C08);
 		}
 		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__7_1()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8968);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C10);
 		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__7_4()
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8970);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C18);
 		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__3_0()
+		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__4_2()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8978);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C20);
 		}
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__4_3()
+		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__7_5()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8980);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C28);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__7_0()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C30);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__4_0()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C38);
 		}
 		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8988);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C40);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__6_2()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C48);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__4_4()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C50);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__4_1()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C58);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__3_0()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C60);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__6_0()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C68);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__7_2()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C70);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__4_3()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C78);
 		}
 		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__3_2()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8990);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C80);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__4_5()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C88);
+		}
+		static ::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>** StaticGet___9__7_4()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutLimiter*, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(LayoutUtility___c_TypeDefinitionIndex)->GetStaticField(0x8C90);
 		}
 
 		static ::System::Void _cctor()

@@ -6,7 +6,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigBuffMisc_ConfigTagBuffCdTime_TypeDefinitionIndex = 72972;
+	inline static constexpr unsigned int ConfigBuffMisc_ConfigTagBuffCdTime_TypeDefinitionIndex = 41587;
 
 	struct alignas(4) ConfigBuffMisc_ConfigTagBuffCdTime
 	{

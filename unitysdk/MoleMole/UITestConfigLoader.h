@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_UITESTCONFIGLOADER_AWAKE_OFFSET UNITYSDK_OFFSET(0x13B20530)
-#define MOLEMOLE_UITESTCONFIGLOADER__CTOR_OFFSET UNITYSDK_OFFSET(0x13B20570)
+#define MOLEMOLE_UITESTCONFIGLOADER_AWAKE_OFFSET UNITYSDK_OFFSET(0x172DDA90)
+#define MOLEMOLE_UITESTCONFIGLOADER__CTOR_OFFSET UNITYSDK_OFFSET(0x172DDAD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITestConfigLoader_TypeDefinitionIndex = 65412;
+	inline static constexpr unsigned int UITestConfigLoader_TypeDefinitionIndex = 57753;
 
 	class UITestConfigLoader : public ::UnityEngine::MonoBehaviour
 	{

@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_MYLOGGERSWITCHER_SERIALIZESTRUCT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F37D0F0)
+#define FOUNDATION_MYLOGGERSWITCHER_SERIALIZESTRUCT__CTOR_OFFSET UNITYSDK_OFFSET(0x208F84E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MyLoggerSwitcher_SerializeStruct_TypeDefinitionIndex = 8282;
+	inline static constexpr unsigned int MyLoggerSwitcher_SerializeStruct_TypeDefinitionIndex = 8598;
 
 	class MyLoggerSwitcher_SerializeStruct : public ::System::Object
 	{

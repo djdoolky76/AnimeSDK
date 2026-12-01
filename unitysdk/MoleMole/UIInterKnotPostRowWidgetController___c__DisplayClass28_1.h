@@ -4,12 +4,12 @@
 
 namespace UnityEngine::UI::Extension { class UIImgText; }
 
-#define MOLEMOLE_UIINTERKNOTPOSTROWWIDGETCONTROLLER___C__DISPLAYCLASS28_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17950D40)
-#define MOLEMOLE_UIINTERKNOTPOSTROWWIDGETCONTROLLER___C__DISPLAYCLASS28_1__REFRESHINTERKNOTICON_B__0_OFFSET UNITYSDK_OFFSET(0x17950D50)
+#define MOLEMOLE_UIINTERKNOTPOSTROWWIDGETCONTROLLER___C__DISPLAYCLASS28_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1C315450)
+#define MOLEMOLE_UIINTERKNOTPOSTROWWIDGETCONTROLLER___C__DISPLAYCLASS28_1__REFRESHINTERKNOTICON_B__0_OFFSET UNITYSDK_OFFSET(0x1C315460)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotPostRowWidgetController___c__DisplayClass28_1_TypeDefinitionIndex = 63671;
+	inline static constexpr unsigned int UIInterKnotPostRowWidgetController___c__DisplayClass28_1_TypeDefinitionIndex = 52424;
 
 	template <typename T>
 	class UIInterKnotPostRowWidgetController___c__DisplayClass28_1 : public ::System::Object

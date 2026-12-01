@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int RadialBlurCBuffer_TypeDefinitionIndex = 26414;
+	inline static constexpr unsigned int RadialBlurCBuffer_TypeDefinitionIndex = 27564;
 
 	struct alignas(4) RadialBlurCBuffer
 	{

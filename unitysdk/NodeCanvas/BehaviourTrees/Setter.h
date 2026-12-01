@@ -8,12 +8,12 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace UnityEngine { class Component; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_BEHAVIOURTREES_SETTER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1E405CE0)
-#define NODECANVAS_BEHAVIOURTREES_SETTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E405EB0)
+#define NODECANVAS_BEHAVIOURTREES_SETTER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1FA73970)
+#define NODECANVAS_BEHAVIOURTREES_SETTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA73B40)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Setter_TypeDefinitionIndex = 29215;
+	inline static constexpr unsigned int Setter_TypeDefinitionIndex = 30379;
 
 	class Setter : public ::NodeCanvas::BehaviourTrees::BTDecorator
 	{

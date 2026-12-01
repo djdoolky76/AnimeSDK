@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFoodQteActivityMainPageController_EEmoji_TypeDefinitionIndex = 52099;
+	inline static constexpr unsigned int UIFoodQteActivityMainPageController_EEmoji_TypeDefinitionIndex = 70821;
 
 	enum class UIFoodQteActivityMainPageController_EEmoji : ::System::Int32
 	{

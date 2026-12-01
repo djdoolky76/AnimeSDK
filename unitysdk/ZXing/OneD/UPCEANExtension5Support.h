@@ -4,22 +4,22 @@
 
 namespace System::Text { class StringBuilder; }
 
-#define ZXING_ONED_UPCEANEXTENSION5SUPPORT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C321EE0)
-#define ZXING_ONED_UPCEANEXTENSION5SUPPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C321E30)
+#define ZXING_ONED_UPCEANEXTENSION5SUPPORT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D7C18A0)
+#define ZXING_ONED_UPCEANEXTENSION5SUPPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D7C17F0)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int UPCEANExtension5Support_TypeDefinitionIndex = 18591;
+	inline static constexpr unsigned int UPCEANExtension5Support_TypeDefinitionIndex = 19163;
 
 	class UPCEANExtension5Support : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Int32>** StaticGet_CHECK_DIGIT_ENCODINGS()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANExtension5Support_TypeDefinitionIndex)->GetStaticField(0x8DD0);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UPCEANExtension5Support_TypeDefinitionIndex)->GetStaticField(0x90E0);
 		}
-		::System::Text::StringBuilder* decodeRowStringBuffer; // 0x10
-		::Il2CppArray<::System::Int32>* decodeMiddleCounters; // 0x18
+		::Il2CppArray<::System::Int32>* decodeMiddleCounters; // 0x10
+		::System::Text::StringBuilder* decodeRowStringBuffer; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ConsoleObjectT_1_TypeDefinitionIndex = 5695;
+	inline static constexpr unsigned int ConsoleObjectT_1_TypeDefinitionIndex = 5698;
 
 	template <typename T>
 	class ConsoleObjectT_1 : public ::UnityEngine::ConsoleVariable

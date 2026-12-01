@@ -11,7 +11,7 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int BaseCameraController_2_TypeDefinitionIndex = 36159;
+	inline static constexpr unsigned int BaseCameraController_2_TypeDefinitionIndex = 37076;
 
 	template <typename T1, typename T2>
 	class BaseCameraController_2 : public ::System::Object

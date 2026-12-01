@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TextElementType_TypeDefinitionIndex = 37886;
+	inline static constexpr unsigned int TextElementType_TypeDefinitionIndex = 38804;
 
 	enum class TextElementType : ::System::Byte
 	{

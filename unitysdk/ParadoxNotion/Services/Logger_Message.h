@@ -7,13 +7,13 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class WeakReference_1; }
 
-#define PARADOXNOTION_SERVICES_LOGGER_MESSAGE_GET_CONTEXT_OFFSET UNITYSDK_OFFSET(0x912BC0)
-#define PARADOXNOTION_SERVICES_LOGGER_MESSAGE_ISVALID_OFFSET UNITYSDK_OFFSET(0x912CD0)
-#define PARADOXNOTION_SERVICES_LOGGER_MESSAGE_SET_CONTEXT_OFFSET UNITYSDK_OFFSET(0x912C30)
+#define PARADOXNOTION_SERVICES_LOGGER_MESSAGE_GET_CONTEXT_OFFSET UNITYSDK_OFFSET(0x9979A0)
+#define PARADOXNOTION_SERVICES_LOGGER_MESSAGE_ISVALID_OFFSET UNITYSDK_OFFSET(0x997AB0)
+#define PARADOXNOTION_SERVICES_LOGGER_MESSAGE_SET_CONTEXT_OFFSET UNITYSDK_OFFSET(0x997A10)
 
 namespace ParadoxNotion::Services
 {
-	inline static constexpr unsigned int Logger_Message_TypeDefinitionIndex = 29205;
+	inline static constexpr unsigned int Logger_Message_TypeDefinitionIndex = 31393;
 
 	struct alignas(8) Logger_Message
 	{

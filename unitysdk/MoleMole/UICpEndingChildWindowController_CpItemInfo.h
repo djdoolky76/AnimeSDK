@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICpEndingChildWindowController_CpItemInfo_TypeDefinitionIndex = 96511;
+	inline static constexpr unsigned int UICpEndingChildWindowController_CpItemInfo_TypeDefinitionIndex = 100586;
 
 	struct alignas(8) UICpEndingChildWindowController_CpItemInfo
 	{

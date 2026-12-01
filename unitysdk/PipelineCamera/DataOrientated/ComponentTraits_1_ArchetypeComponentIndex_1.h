@@ -4,7 +4,7 @@
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int ComponentTraits_1_ArchetypeComponentIndex_1_TypeDefinitionIndex = 36413;
+	inline static constexpr unsigned int ComponentTraits_1_ArchetypeComponentIndex_1_TypeDefinitionIndex = 37331;
 
 	template <typename T>
 	struct alignas(4) ComponentTraits_1_ArchetypeComponentIndex_1

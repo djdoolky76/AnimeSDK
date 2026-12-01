@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/HollowChessboard/HollowConstant_RenderPriority.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCONSTANT_GETRENDERPRIORITY_OFFSET UNITYSDK_OFFSET(0x10D23A70)
+#define MOLEMOLE_HOLLOWCHESSBOARD_HOLLOWCONSTANT_GETRENDERPRIORITY_OFFSET UNITYSDK_OFFSET(0x12A9DF90)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int HollowConstant_TypeDefinitionIndex = 44603;
+	inline static constexpr unsigned int HollowConstant_TypeDefinitionIndex = 51210;
 
 	class HollowConstant : public ::System::Object
 	{

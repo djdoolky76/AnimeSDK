@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int ITaskAssignable_1_TypeDefinitionIndex = 29909;
+	inline static constexpr unsigned int ITaskAssignable_1_TypeDefinitionIndex = 31402;
 
 	template <typename T>
 	class ITaskAssignable_1

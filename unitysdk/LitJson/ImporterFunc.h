@@ -6,14 +6,14 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { class Object; }
 
-#define LITJSON_IMPORTERFUNC_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1DB31080)
-#define LITJSON_IMPORTERFUNC_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1DB310B0)
-#define LITJSON_IMPORTERFUNC_INVOKE_OFFSET UNITYSDK_OFFSET(0x1DB30B60)
-#define LITJSON_IMPORTERFUNC__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB30B50)
+#define LITJSON_IMPORTERFUNC_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1F0D7DA0)
+#define LITJSON_IMPORTERFUNC_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1F0D7DD0)
+#define LITJSON_IMPORTERFUNC_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F0D7880)
+#define LITJSON_IMPORTERFUNC__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0D7870)
 
 namespace LitJson
 {
-	inline static constexpr unsigned int ImporterFunc_TypeDefinitionIndex = 8276;
+	inline static constexpr unsigned int ImporterFunc_TypeDefinitionIndex = 8225;
 
 	class ImporterFunc : public ::System::MulticastDelegate
 	{

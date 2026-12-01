@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelOnlineSkillInfoTipRowWidgetController_EState_TypeDefinitionIndex = 44076;
+	inline static constexpr unsigned int UIInLevelOnlineSkillInfoTipRowWidgetController_EState_TypeDefinitionIndex = 92929;
 
 	enum class UIInLevelOnlineSkillInfoTipRowWidgetController_EState : ::System::Int32
 	{

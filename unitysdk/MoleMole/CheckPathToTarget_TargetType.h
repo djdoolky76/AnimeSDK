@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CheckPathToTarget_TargetType_TypeDefinitionIndex = 78233;
+	inline static constexpr unsigned int CheckPathToTarget_TargetType_TypeDefinitionIndex = 73578;
 
 	enum class CheckPathToTarget_TargetType : ::System::Int32
 	{

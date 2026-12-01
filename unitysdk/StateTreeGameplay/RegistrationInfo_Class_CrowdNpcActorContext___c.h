@@ -4,20 +4,20 @@
 
 namespace UnrealTypes { class Class; }
 
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x194CA3C0)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x194CA400)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT___C___CCTOR_B__3_0_OFFSET UNITYSDK_OFFSET(0x194CA410)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x187AC420)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x187AC460)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT___C___CCTOR_B__3_0_OFFSET UNITYSDK_OFFSET(0x187AC470)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int RegistrationInfo_Class_CrowdNpcActorContext___c_TypeDefinitionIndex = 91308;
+	inline static constexpr unsigned int RegistrationInfo_Class_CrowdNpcActorContext___c_TypeDefinitionIndex = 91967;
 
 	class RegistrationInfo_Class_CrowdNpcActorContext___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_CrowdNpcActorContext___c_TypeDefinitionIndex)->GetStaticField(0x39F10);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_CrowdNpcActorContext___c_TypeDefinitionIndex)->GetStaticField(0x3CF90);
 		}
 
 		static ::System::Void _cctor()

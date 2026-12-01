@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_NapLODUpdateMeshes_TypeDefinitionIndex = 5639;
+	inline static constexpr unsigned int PostLateUpdate_NapLODUpdateMeshes_TypeDefinitionIndex = 5642;
 
 	struct alignas(4) PostLateUpdate_NapLODUpdateMeshes
 	{

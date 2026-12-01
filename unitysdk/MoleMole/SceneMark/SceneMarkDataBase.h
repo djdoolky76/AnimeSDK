@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_SCENEMARK_SCENEMARKDATABASE_ONDRAWGIZMOS_OFFSET UNITYSDK_OFFSET(0x18110210)
-#define MOLEMOLE_SCENEMARK_SCENEMARKDATABASE__CTOR_OFFSET UNITYSDK_OFFSET(0x18110260)
+#define MOLEMOLE_SCENEMARK_SCENEMARKDATABASE_ONDRAWGIZMOS_OFFSET UNITYSDK_OFFSET(0x1AD64AF0)
+#define MOLEMOLE_SCENEMARK_SCENEMARKDATABASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD64B40)
 
 namespace MoleMole::SceneMark
 {
-	inline static constexpr unsigned int SceneMarkDataBase_TypeDefinitionIndex = 72007;
+	inline static constexpr unsigned int SceneMarkDataBase_TypeDefinitionIndex = 91536;
 
 	class SceneMarkDataBase : public ::MoleMole::SceneMark::LevelExtraData
 	{

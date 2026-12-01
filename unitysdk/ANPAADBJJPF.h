@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class KHCMGKKBMNH;
+
+#define ANPAADBJJPF_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17DB0180)
+#define ANPAADBJJPF_FBJAEFIDKAG_OFFSET UNITYSDK_OFFSET(0x17DAFFE0)
+#define ANPAADBJJPF_FCMCFAJKCED_OFFSET UNITYSDK_OFFSET(0x17DB01D0)
+#define ANPAADBJJPF_IOKCHACEOPN_OFFSET UNITYSDK_OFFSET(0x17DB0240)
+#define ANPAADBJJPF__CTOR_OFFSET UNITYSDK_OFFSET(0x17DB01C0)
+
+inline static constexpr unsigned int ANPAADBJJPF_TypeDefinitionIndex = 47595;
+
+class ANPAADBJJPF : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ANPAADBJJPF__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 FBJAEFIDKAG(::KHCMGKKBMNH*& IJEHCGFPEAD, ::KHCMGKKBMNH*& JMHODHHDJBF)
+	{
+		return ((::System::Int32(*)(::PVOID, ::KHCMGKKBMNH*&, ::KHCMGKKBMNH*&))((::PBYTE)hIl2Cpp + ANPAADBJJPF_FBJAEFIDKAG_OFFSET))(this, IJEHCGFPEAD, JMHODHHDJBF);
+	}
+
+	::System::Void Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ANPAADBJJPF_DISPOSE_OFFSET))(this);
+	}
+
+	static ::ANPAADBJJPF* FCMCFAJKCED()
+	{
+		return ((::ANPAADBJJPF*(*)())((::PBYTE)hIl2Cpp + ANPAADBJJPF_FCMCFAJKCED_OFFSET))();
+	}
+
+	::System::Int32 IOKCHACEOPN(::KHCMGKKBMNH*& IJEHCGFPEAD, ::KHCMGKKBMNH*& JMHODHHDJBF)
+	{
+		return ((::System::Int32(*)(::PVOID, ::KHCMGKKBMNH*&, ::KHCMGKKBMNH*&))((::PBYTE)hIl2Cpp + ANPAADBJJPF_IOKCHACEOPN_OFFSET))(this, IJEHCGFPEAD, JMHODHHDJBF);
+	}
+};

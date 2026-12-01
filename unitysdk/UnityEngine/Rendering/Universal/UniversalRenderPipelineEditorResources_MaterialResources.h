@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Material; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_UNIVERSALRENDERPIPELINEEDITORRESOURCES_MATERIALRESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1A8240)
+#define UNITYENGINE_RENDERING_UNIVERSAL_UNIVERSALRENDERPIPELINEEDITORRESOURCES_MATERIALRESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1E80C920)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int UniversalRenderPipelineEditorResources_MaterialResources_TypeDefinitionIndex = 26945;
+	inline static constexpr unsigned int UniversalRenderPipelineEditorResources_MaterialResources_TypeDefinitionIndex = 28003;
 
 	class UniversalRenderPipelineEditorResources_MaterialResources : public ::System::Object
 	{

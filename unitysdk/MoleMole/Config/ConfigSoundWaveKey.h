@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Keyframe.h"
 
-#define MOLEMOLE_CONFIG_CONFIGSOUNDWAVEKEY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x192AD660)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDWAVEKEY__CTOR_OFFSET UNITYSDK_OFFSET(0x192AD650)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDWAVEKEY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1BCACAD0)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDWAVEKEY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCACAC0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSoundWaveKey_TypeDefinitionIndex = 84528;
+	inline static constexpr unsigned int ConfigSoundWaveKey_TypeDefinitionIndex = 77542;
 
 	class ConfigSoundWaveKey : public ::System::Object
 	{

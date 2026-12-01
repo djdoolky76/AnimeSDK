@@ -3,7 +3,7 @@
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ISynchronizedView_2_TypeDefinitionIndex = 28147;
+	inline static constexpr unsigned int ISynchronizedView_2_TypeDefinitionIndex = 29203;
 
 	template <typename T1, typename T2>
 	class ISynchronizedView_2

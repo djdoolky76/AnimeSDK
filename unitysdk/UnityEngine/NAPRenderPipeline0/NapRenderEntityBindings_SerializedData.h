@@ -9,7 +9,7 @@ namespace UnityEngine { class Transform; }
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int NapRenderEntityBindings_SerializedData_TypeDefinitionIndex = 6133;
+	inline static constexpr unsigned int NapRenderEntityBindings_SerializedData_TypeDefinitionIndex = 6136;
 
 	struct alignas(8) NapRenderEntityBindings_SerializedData
 	{
@@ -64,5 +64,6 @@ namespace UnityEngine::NAPRenderPipeline0
 		::System::Int32 perObjectShadowLowPriorityRenderersCount; // 0xD0
 		::System::Byte _padding6[0x4];
 		::Il2CppArray<::UnityEngine::Renderer*>* perObjectShadowLowPriorityRenderers; // 0xD8
+		::System::Single customShadowCoverage; // 0xE0
 	};
 }

@@ -1,42 +1,42 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LJDCBNMLDMD.h"
+#include "unitysdk/JEBPDNCKGFL.h"
 #include "unitysdk/MoleMole/Config/ConfigViewObjectTraitBase.h"
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 #include "unitysdk/MoleMole/EntityHandle.h"
 
-class EKHEOJOFLLA;
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
+class LCNOKPIKJGM;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_DIALTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x16540540)
-#define MOLEMOLE_CONFIG_DIALTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x16540640)
-#define MOLEMOLE_CONFIG_DIALTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x16540530)
-#define MOLEMOLE_CONFIG_DIALTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x165411D0)
-#define MOLEMOLE_CONFIG_DIALTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x16540A80)
-#define MOLEMOLE_CONFIG_DIALTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x165416C0)
-#define MOLEMOLE_CONFIG_DIALTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x16540630)
-#define MOLEMOLE_CONFIG_DIALTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x16541230)
-#define MOLEMOLE_CONFIG_DIALTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x16540B00)
-#define MOLEMOLE_CONFIG_DIALTRAIT_ONPOSTENTITYREADY_OFFSET UNITYSDK_OFFSET(0x16541710)
-#define MOLEMOLE_CONFIG_DIALTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x16541530)
-#define MOLEMOLE_CONFIG_DIALTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x16541090)
-#define MOLEMOLE_CONFIG_DIALTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x165418A0)
-#define MOLEMOLE_CONFIG_DIALTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x165418B0)
-#define MOLEMOLE_CONFIG_DIALTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x165418C0)
+#define MOLEMOLE_CONFIG_DIALTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1AB1E590)
+#define MOLEMOLE_CONFIG_DIALTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1AB1E690)
+#define MOLEMOLE_CONFIG_DIALTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1AB1E580)
+#define MOLEMOLE_CONFIG_DIALTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1AB1F220)
+#define MOLEMOLE_CONFIG_DIALTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1AB1EAD0)
+#define MOLEMOLE_CONFIG_DIALTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1AB1F710)
+#define MOLEMOLE_CONFIG_DIALTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1AB1E680)
+#define MOLEMOLE_CONFIG_DIALTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1AB1F280)
+#define MOLEMOLE_CONFIG_DIALTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1AB1EB50)
+#define MOLEMOLE_CONFIG_DIALTRAIT_ONPOSTENTITYREADY_OFFSET UNITYSDK_OFFSET(0x1AB1F760)
+#define MOLEMOLE_CONFIG_DIALTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1AB1F580)
+#define MOLEMOLE_CONFIG_DIALTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1AB1F0E0)
+#define MOLEMOLE_CONFIG_DIALTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB1F8F0)
+#define MOLEMOLE_CONFIG_DIALTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1AB1F900)
+#define MOLEMOLE_CONFIG_DIALTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1AB1F910)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int DialTrait_TypeDefinitionIndex = 82690;
+	inline static constexpr unsigned int DialTrait_TypeDefinitionIndex = 51563;
 
 	class DialTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
 	public:
-		::LJDCBNMLDMD rotateAxis; // 0x18
+		::JEBPDNCKGFL rotateAxis; // 0x18
 		::System::Single rotateSpeed; // 0x1C
 		::System::Single initialRotation; // 0x20
 		::System::Boolean useRigidbody; // 0x24
@@ -61,9 +61,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -81,24 +81,24 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::DialTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::DialTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::DialTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::DialTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::DialTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
-		::System::Boolean GenerateComponent(::EKHEOJOFLLA* buildContext)
+		::System::Boolean GenerateComponent(::LCNOKPIKJGM* buildContext)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
 		}
 
 		::System::Void OnPostEntityReady(::MoleMole::EntityHandle entity)
@@ -106,14 +106,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT_ONPOSTENTITYREADY_OFFSET))(this, entity);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 
-		::System::Boolean __base_GenerateComponent(::EKHEOJOFLLA* P0)
+		::System::Boolean __base_GenerateComponent(::LCNOKPIKJGM* P0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DIALTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
 		}
 	};
 }

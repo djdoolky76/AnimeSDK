@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SPLINE_NAPSPLINEMETAPLUGINBASE_GET_NAME_OFFSET UNITYSDK_OFFSET(0x162F3FF0)
-#define MOLEMOLE_SPLINE_NAPSPLINEMETAPLUGINBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x162F4030)
+#define MOLEMOLE_SPLINE_NAPSPLINEMETAPLUGINBASE_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1B5B6610)
+#define MOLEMOLE_SPLINE_NAPSPLINEMETAPLUGINBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B6650)
 
 namespace MoleMole::Spline
 {
-	inline static constexpr unsigned int NAPSplineMetaPluginBase_TypeDefinitionIndex = 39990;
+	inline static constexpr unsigned int NAPSplineMetaPluginBase_TypeDefinitionIndex = 85885;
 
 	class NAPSplineMetaPluginBase : public ::FluffyUnderware::Curvy::CurvyMetadataBase_Spline
 	{

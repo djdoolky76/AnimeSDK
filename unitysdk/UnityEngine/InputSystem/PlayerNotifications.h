@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int PlayerNotifications_TypeDefinitionIndex = 31779;
+	inline static constexpr unsigned int PlayerNotifications_TypeDefinitionIndex = 32687;
 
 	enum class PlayerNotifications : ::System::Int32
 	{

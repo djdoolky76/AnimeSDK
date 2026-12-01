@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int NativeStructListExtensions_TypeDefinitionIndex = 27715;
+	inline static constexpr unsigned int NativeStructListExtensions_TypeDefinitionIndex = 28608;
 
 	class NativeStructListExtensions : public ::System::Object
 	{

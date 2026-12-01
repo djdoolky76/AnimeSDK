@@ -3,7 +3,7 @@
 #include "unitysdk/MoleMole/UIWidgetController.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-class BPPDAHJOLME;
+class NPIGENIHJCI;
 namespace MoleMole { class UIControlReference; }
 namespace MoleMole { class UIControllerContextBase; }
 namespace MoleMole { class UIZenkovRankingHistorySceneRowWidgetController_RowData; }
@@ -12,98 +12,100 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Sprite; }
 
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_DKPPINBJCCA_OFFSET UNITYSDK_OFFSET(0x170D8470)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_DMDONDKFFJO_OFFSET UNITYSDK_OFFSET(0x170D82E0)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_FHBGKNHLJFG_OFFSET UNITYSDK_OFFSET(0x170D8610)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_IANNFPMCOAM_OFFSET UNITYSDK_OFFSET(0x170D6AF0)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_JLMMAIHHDPG_OFFSET UNITYSDK_OFFSET(0x170D8A30)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_OHCOBJOMJNL_OFFSET UNITYSDK_OFFSET(0x170D8E80)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_OHPBILJCAEB_OFFSET UNITYSDK_OFFSET(0x170D7820)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x170D69D0)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x170D6A60)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x170D6900)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x170D6960)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETDATA_OFFSET UNITYSDK_OFFSET(0x170D6DF0)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETIMAGE_1_OFFSET UNITYSDK_OFFSET(0x170D7C50)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETIMAGE_OFFSET UNITYSDK_OFFSET(0x170D7BA0)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETNUM_OFFSET UNITYSDK_OFFSET(0x170D7260)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETRANKTEXT_OFFSET UNITYSDK_OFFSET(0x170D7450)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETTITLEKEY_OFFSET UNITYSDK_OFFSET(0x170D6EB0)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETTITLETEXT_OFFSET UNITYSDK_OFFSET(0x170D7090)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x170D7FA0)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x170D7EC0)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x170D80A0)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x170D8130)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x170D81C0)
-#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x170D8250)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_BPNJDEHONGJ_OFFSET UNITYSDK_OFFSET(0x193A4AD0)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_COPLMKNJMFH_OFFSET UNITYSDK_OFFSET(0x193A5690)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_DMCHJMEAPAM_OFFSET UNITYSDK_OFFSET(0x193A31E0)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_GMBKOBGGAFA_OFFSET UNITYSDK_OFFSET(0x193A3BC0)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_IDIMHJNPJGL_OFFSET UNITYSDK_OFFSET(0x193A5240)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_JABGAPKJKFL_OFFSET UNITYSDK_OFFSET(0x193A50B0)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_JKBANLNDLHP_OFFSET UNITYSDK_OFFSET(0x193A4F20)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_OHPCDKOJOMN_OFFSET UNITYSDK_OFFSET(0x193A3F90)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_OIDJKNNNJDE_OFFSET UNITYSDK_OFFSET(0x193A4E50)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x193A30C0)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x193A3150)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x193A2FF0)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x193A3050)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETDATA_OFFSET UNITYSDK_OFFSET(0x193A34E0)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETIMAGE_1_OFFSET UNITYSDK_OFFSET(0x193A4430)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETIMAGE_OFFSET UNITYSDK_OFFSET(0x193A4380)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETNUM_OFFSET UNITYSDK_OFFSET(0x193A39D0)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETRANKTEXT_OFFSET UNITYSDK_OFFSET(0x193A3F10)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETTITLEKEY_OFFSET UNITYSDK_OFFSET(0x193A3620)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_SETTITLETEXT_OFFSET UNITYSDK_OFFSET(0x193A3800)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x193A4780)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x193A46A0)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x193A4890)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x193A4920)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x193A49B0)
+#define MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x193A4A40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex = 74445;
+	inline static constexpr unsigned int UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex = 79869;
 
 	class UIZenkovRankingHistorySceneRowWidgetController : public ::MoleMole::UIWidgetController
 	{
 	public:
-		static ::UnityEngine::Color* StaticGet_EKHJANMCMMD()
+		static ::UnityEngine::Color* StaticGet_DAFODNOKDLB()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB490);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBE90);
 		}
-		static ::UnityEngine::Color* StaticGet_DCLPHOCAAFN()
+		static ::UnityEngine::Color* StaticGet_AGGDJMCAAGP()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB4A0);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBEA0);
 		}
-		static ::UnityEngine::Color* StaticGet_ACOHIFKBNJA()
+		static ::UnityEngine::Color* StaticGet_AENBILJGDEI()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB4B0);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBEB0);
 		}
-		static ::UnityEngine::Color* StaticGet_APDAJKLHOJM()
+		static ::System::Int32* StaticGet_IAOMEJHOHMP()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB4C0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBEC0);
 		}
-		static ::UnityEngine::Color* StaticGet_ECGODDGOKJO()
+		static ::System::Int32* StaticGet_OFDLMOKJDEN()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB4D0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBEC4);
 		}
-		static ::UnityEngine::Color* StaticGet_JPJEBMEGGCA()
+		static ::UnityEngine::Color* StaticGet_GNDJJFPHJJO()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB4E0);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBEC8);
 		}
-		static ::System::Int32* StaticGet_JDPPAHOIMPE()
+		static ::UnityEngine::Color* StaticGet_DLOMLGJIEMC()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB4F0);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBED8);
 		}
-		static ::UnityEngine::Color* StaticGet_DCEAGCICCAO()
+		static ::System::Int32* StaticGet_CMGNGHMNMII()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB4F4);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBEE8);
 		}
-		static ::UnityEngine::Color* StaticGet_KMNIDMPLGGP()
+		static ::UnityEngine::Color* StaticGet_GHKAEJCCBBG()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB504);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBEEC);
 		}
-		static ::System::Int32* StaticGet_EIEDEDEHBNK()
+		static ::UnityEngine::Color* StaticGet_BAHIIDIHGIB()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB514);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBEFC);
 		}
-		static ::UnityEngine::Color* StaticGet_AENADNLBDIH()
+		static ::System::Int32* StaticGet_NJNBIPIHBEG()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB518);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBF0C);
 		}
-		static ::System::Int32* StaticGet_HKFFMPGPAGI()
+		static ::UnityEngine::Color* StaticGet_IHEJFFECIPL()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB528);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBF10);
 		}
-		static ::UnityEngine::Color* StaticGet_NAEPCJHLAIJ()
+		static ::UnityEngine::Color* StaticGet_BKHCHDFPFEN()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB52C);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBF20);
 		}
-		static ::System::Int32* StaticGet_CPCFMLNNIAA()
+		static ::UnityEngine::Color* StaticGet_CHFPPEFOBLI()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xB53C);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(UIZenkovRankingHistorySceneRowWidgetController_TypeDefinitionIndex)->GetStaticField(0xBF30);
 		}
-		// static const ::System::UInt32 HBCNHAHODDJ = 0x64; // 0x0
-		// static const ::System::UInt32 IEAIFOMHPMJ = 0x64; // 0x0
-		::BPPDAHJOLME* _view; // 0x2C8
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Material*>* LPOEBCPPKMF; // 0x2D0
+		// static const ::System::UInt32 NKODLDIJKCN = 0x64; // 0x0
+		// static const ::System::UInt32 EBADFDNOILN = 0x64; // 0x0
+		::NPIGENIHJCI* _view; // 0x2B8
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Material*>* GHJPNICLFGH; // 0x2C0
 
 		::System::Void _ctor()
 		{
@@ -190,39 +192,49 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER___BASE_ONUIOPEN_OFFSET))(this, P0);
 		}
 
-		::UnityEngine::Color DMDONDKFFJO(::System::UInt32 HCKDKJHAOMF, ::System::UInt32 NEHFONNELPO, ::System::Boolean IIOPBPFHJBO)
+		::System::Void BPNJDEHONGJ(::System::UInt32 ELOALDMDPBH, ::System::UInt32 HKCEKOBJBAH, ::System::Boolean EDFIJIPAHDG)
 		{
-			return ((::UnityEngine::Color(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_DMDONDKFFJO_OFFSET))(this, HCKDKJHAOMF, NEHFONNELPO, IIOPBPFHJBO);
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_BPNJDEHONGJ_OFFSET))(this, ELOALDMDPBH, HKCEKOBJBAH, EDFIJIPAHDG);
 		}
 
-		::UnityEngine::Color DKPPINBJCCA(::System::UInt32 HCKDKJHAOMF, ::System::UInt32 NEHFONNELPO, ::System::Boolean IIOPBPFHJBO)
+		::UnityEngine::Material* IDIMHJNPJGL(::System::String* DCHBFOCKFNP, ::UnityEngine::Color PHMJOGGIJID, ::UnityEngine::Color JKBDJBIABGF)
 		{
-			return ((::UnityEngine::Color(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_DKPPINBJCCA_OFFSET))(this, HCKDKJHAOMF, NEHFONNELPO, IIOPBPFHJBO);
+			return ((::UnityEngine::Material*(*)(::PVOID, ::System::String*, ::UnityEngine::Color, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_IDIMHJNPJGL_OFFSET))(this, DCHBFOCKFNP, PHMJOGGIJID, JKBDJBIABGF);
 		}
 
-		::System::Void IANNFPMCOAM()
+		static ::System::Void COPLMKNJMFH(::UnityEngine::Material* DIBNAONEAPG, ::UnityEngine::Color PHMJOGGIJID, ::UnityEngine::Color JKBDJBIABGF)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_IANNFPMCOAM_OFFSET))(this);
+			return ((::System::Void(*)(::UnityEngine::Material*, ::UnityEngine::Color, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_COPLMKNJMFH_OFFSET))(DIBNAONEAPG, PHMJOGGIJID, JKBDJBIABGF);
 		}
 
-		static ::System::Void FHBGKNHLJFG(::UnityEngine::Material* AEIHFBNNLBP, ::UnityEngine::Color FOHBABNIOIA, ::UnityEngine::Color DEKHFFHLCGE)
+		::System::Void DMCHJMEAPAM()
 		{
-			return ((::System::Void(*)(::UnityEngine::Material*, ::UnityEngine::Color, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_FHBGKNHLJFG_OFFSET))(AEIHFBNNLBP, FOHBABNIOIA, DEKHFFHLCGE);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_DMCHJMEAPAM_OFFSET))(this);
 		}
 
-		::UnityEngine::Material* JLMMAIHHDPG(::System::String* ADGJFOJLING, ::UnityEngine::Color FOHBABNIOIA, ::UnityEngine::Color DEKHFFHLCGE)
+		::UnityEngine::Color JKBANLNDLHP(::System::UInt32 ELOALDMDPBH, ::System::UInt32 HKCEKOBJBAH, ::System::Boolean EDFIJIPAHDG)
 		{
-			return ((::UnityEngine::Material*(*)(::PVOID, ::System::String*, ::UnityEngine::Color, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_JLMMAIHHDPG_OFFSET))(this, ADGJFOJLING, FOHBABNIOIA, DEKHFFHLCGE);
+			return ((::UnityEngine::Color(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_JKBANLNDLHP_OFFSET))(this, ELOALDMDPBH, HKCEKOBJBAH, EDFIJIPAHDG);
 		}
 
-		::System::Void OHPBILJCAEB(::System::UInt32 HCKDKJHAOMF, ::System::UInt32 NEHFONNELPO, ::System::Boolean IIOPBPFHJBO)
+		::System::Void OHPCDKOJOMN(::System::UInt32 ELOALDMDPBH, ::System::Boolean EDFIJIPAHDG, ::System::String* CLKJKOICJFP, ::System::UInt32 HKCEKOBJBAH, ::System::String* LJFNGLIEGJL)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_OHPBILJCAEB_OFFSET))(this, HCKDKJHAOMF, NEHFONNELPO, IIOPBPFHJBO);
+			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::Boolean, ::System::String*, ::System::UInt32, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_OHPCDKOJOMN_OFFSET))(this, ELOALDMDPBH, EDFIJIPAHDG, CLKJKOICJFP, HKCEKOBJBAH, LJFNGLIEGJL);
 		}
 
-		::System::String* OHCOBJOMJNL(::System::UInt32 HCKDKJHAOMF, ::System::UInt32 NEHFONNELPO, ::System::Boolean IIOPBPFHJBO)
+		::System::String* OIDJKNNNJDE(::System::UInt32 ELOALDMDPBH, ::System::UInt32 HKCEKOBJBAH, ::System::Boolean EDFIJIPAHDG)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_OHCOBJOMJNL_OFFSET))(this, HCKDKJHAOMF, NEHFONNELPO, IIOPBPFHJBO);
+			return ((::System::String*(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_OIDJKNNNJDE_OFFSET))(this, ELOALDMDPBH, HKCEKOBJBAH, EDFIJIPAHDG);
+		}
+
+		::UnityEngine::Color JABGAPKJKFL(::System::UInt32 ELOALDMDPBH, ::System::UInt32 HKCEKOBJBAH, ::System::Boolean EDFIJIPAHDG)
+		{
+			return ((::UnityEngine::Color(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_JABGAPKJKFL_OFFSET))(this, ELOALDMDPBH, HKCEKOBJBAH, EDFIJIPAHDG);
+		}
+
+		::System::Void GMBKOBGGAFA(::MoleMole::UIZenkovRankingHistorySceneRowWidgetController_RowData* PHHDCIKMJBO)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIZenkovRankingHistorySceneRowWidgetController_RowData*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVRANKINGHISTORYSCENEROWWIDGETCONTROLLER_GMBKOBGGAFA_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

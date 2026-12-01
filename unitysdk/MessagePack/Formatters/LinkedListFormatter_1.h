@@ -3,7 +3,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int LinkedListFormatter_1_TypeDefinitionIndex = 30870;
+	inline static constexpr unsigned int LinkedListFormatter_1_TypeDefinitionIndex = 30465;
 
 	template <typename T>
 	class LinkedListFormatter_1

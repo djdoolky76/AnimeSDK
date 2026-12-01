@@ -4,12 +4,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_HACKERCLOSESCANLINE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1A7BA800)
-#define MOLEMOLE_FLOWCANVAS_HACKERCLOSESCANLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7BB230)
+#define MOLEMOLE_FLOWCANVAS_HACKERCLOSESCANLINE_INVOKE_OFFSET UNITYSDK_OFFSET(0x152D3600)
+#define MOLEMOLE_FLOWCANVAS_HACKERCLOSESCANLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x152D4030)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int HackerCloseScanLine_TypeDefinitionIndex = 64265;
+	inline static constexpr unsigned int HackerCloseScanLine_TypeDefinitionIndex = 46143;
 
 	class HackerCloseScanLine
 	{

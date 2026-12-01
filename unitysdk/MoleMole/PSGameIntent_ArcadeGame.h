@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-#define MOLEMOLE_PSGAMEINTENT_ARCADEGAME_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x11949450)
-#define MOLEMOLE_PSGAMEINTENT_ARCADEGAME_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x11949470)
-#define MOLEMOLE_PSGAMEINTENT_ARCADEGAME__CTOR_OFFSET UNITYSDK_OFFSET(0x11949460)
+#define MOLEMOLE_PSGAMEINTENT_ARCADEGAME_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x147519D0)
+#define MOLEMOLE_PSGAMEINTENT_ARCADEGAME_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x147519F0)
+#define MOLEMOLE_PSGAMEINTENT_ARCADEGAME__CTOR_OFFSET UNITYSDK_OFFSET(0x147519E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PSGameIntent_ArcadeGame_TypeDefinitionIndex = 63102;
+	inline static constexpr unsigned int PSGameIntent_ArcadeGame_TypeDefinitionIndex = 60172;
 
 	class PSGameIntent_ArcadeGame : public ::MoleMole::DisplayMessageBase
 	{

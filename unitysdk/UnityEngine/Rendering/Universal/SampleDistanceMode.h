@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SampleDistanceMode_TypeDefinitionIndex = 27039;
+	inline static constexpr unsigned int SampleDistanceMode_TypeDefinitionIndex = 28105;
 
 	enum class SampleDistanceMode : ::System::Int32
 	{

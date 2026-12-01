@@ -14,7 +14,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ObservableDictionary_2_View_1_TypeDefinitionIndex = 28088;
+	inline static constexpr unsigned int ObservableDictionary_2_View_1_TypeDefinitionIndex = 29209;
 
 	template <typename T1, typename T2>
 	class ObservableDictionary_2_View_1 : public ::System::Object

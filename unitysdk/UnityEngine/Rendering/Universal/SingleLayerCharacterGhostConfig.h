@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SINGLELAYERCHARACTERGHOSTCONFIG_TOVECTORARRAY_OFFSET UNITYSDK_OFFSET(0x91B7F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SINGLELAYERCHARACTERGHOSTCONFIG_TOVECTORARRAY_OFFSET UNITYSDK_OFFSET(0x99E9C0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SingleLayerCharacterGhostConfig_TypeDefinitionIndex = 26269;
+	inline static constexpr unsigned int SingleLayerCharacterGhostConfig_TypeDefinitionIndex = 27396;
 
 	struct alignas(4) SingleLayerCharacterGhostConfig
 	{

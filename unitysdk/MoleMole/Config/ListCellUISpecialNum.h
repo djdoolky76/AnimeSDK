@@ -6,12 +6,12 @@ namespace MoleMole::Config { class UISpecialNumGroup; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_LISTCELLUISPECIALNUM_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1BA496F0)
-#define MOLEMOLE_CONFIG_LISTCELLUISPECIALNUM__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA49690)
+#define MOLEMOLE_CONFIG_LISTCELLUISPECIALNUM_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1D4F2B40)
+#define MOLEMOLE_CONFIG_LISTCELLUISPECIALNUM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4F2AE0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ListCellUISpecialNum_TypeDefinitionIndex = 86667;
+	inline static constexpr unsigned int ListCellUISpecialNum_TypeDefinitionIndex = 80790;
 
 	class ListCellUISpecialNum
 	{

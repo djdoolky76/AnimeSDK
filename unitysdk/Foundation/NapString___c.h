@@ -4,13 +4,13 @@
 
 namespace System::Text { class StringBuilder; }
 
-#define FOUNDATION_NAPSTRING___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA7C690)
-#define FOUNDATION_NAPSTRING___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA7C6D0)
-#define FOUNDATION_NAPSTRING___C___CCTOR_B__42_0_OFFSET UNITYSDK_OFFSET(0x1EA7C6E0)
+#define FOUNDATION_NAPSTRING___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20165B90)
+#define FOUNDATION_NAPSTRING___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20165BD0)
+#define FOUNDATION_NAPSTRING___C___CCTOR_B__42_0_OFFSET UNITYSDK_OFFSET(0x20165BE0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NapString___c_TypeDefinitionIndex = 8141;
+	inline static constexpr unsigned int NapString___c_TypeDefinitionIndex = 8324;
 
 	class NapString___c : public ::System::Object
 	{

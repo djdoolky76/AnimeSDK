@@ -16,277 +16,277 @@ namespace UnityEngine { class Texture3D; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 namespace UnityEngine::Rendering::Universal { class OceanFloatObject; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER_READBACK_OFFSET UNITYSDK_OFFSET(0x1D710940)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER_SETOCEANPARAMS_OFFSET UNITYSDK_OFFSET(0x1D70D380)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER_UPDATEOCEANFLOATOBJS_OFFSET UNITYSDK_OFFSET(0x1D710A10)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D712640)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER_READBACK_OFFSET UNITYSDK_OFFSET(0x1EBF96E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER_SETOCEANPARAMS_OFFSET UNITYSDK_OFFSET(0x1EBF6120)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER_UPDATEOCEANFLOATOBJS_OFFSET UNITYSDK_OFFSET(0x1EBF97B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBFB3E0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapOceanManager_TypeDefinitionIndex = 27355;
+	inline static constexpr unsigned int NapOceanManager_TypeDefinitionIndex = 27129;
 
 	class NapOceanManager : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_FallBackOceanMeshPath_Far_Lod1()
-		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x238F0);
-		}
-		static ::System::String** StaticGet_FallBackOceanMeshPath_Lod1()
-		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x238F8);
-		}
-		static ::UnityEngine::Material** StaticGet_OceanMaterialNear()
-		{
-			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23900);
-		}
-		static ::UnityEngine::ComputeBuffer** StaticGet_offsetBuffer()
-		{
-			return (::UnityEngine::ComputeBuffer**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23908);
-		}
-		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_normals()
-		{
-			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23910);
-		}
-		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_inputPos()
-		{
-			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23918);
-		}
-		static ::UnityEngine::ComputeBuffer** StaticGet_normalBuffer()
-		{
-			return (::UnityEngine::ComputeBuffer**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23920);
-		}
-		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_outNormals()
-		{
-			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23928);
-		}
-		static ::System::String** StaticGet_FallBackOceanMeshPath_Far_Lod0()
-		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23930);
-		}
-		static ::UnityEngine::Texture3D** StaticGet_defaultTexture3D()
-		{
-			return (::UnityEngine::Texture3D**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23938);
-		}
-		static ::UnityEngine::Texture2D** StaticGet_CoastlineMap()
-		{
-			return (::UnityEngine::Texture2D**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23940);
-		}
-		static ::UnityEngine::Material** StaticGet_OceanMaterialNormal()
-		{
-			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23948);
-		}
-		static ::Il2CppArray<::UnityEngine::Quaternion>** StaticGet_inputRot()
-		{
-			return (::Il2CppArray<::UnityEngine::Quaternion>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23950);
-		}
-		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_offsets()
-		{
-			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23958);
-		}
 		static ::UnityEngine::ComputeBuffer** StaticGet_inputPosBuffer()
 		{
-			return (::UnityEngine::ComputeBuffer**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23960);
-		}
-		static ::System::String** StaticGet_FallBackOceanMeshPath_Lod0()
-		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23968);
-		}
-		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_outOffsets()
-		{
-			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23970);
-		}
-		static ::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::OceanFloatObject*>** StaticGet_OceanFloatObjs()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::OceanFloatObject*>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23978);
+			return (::UnityEngine::ComputeBuffer**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C20);
 		}
 		static ::UnityEngine::Material** StaticGet_OceanMaterialFar()
 		{
-			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x23980);
+			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C28);
 		}
-		static ::System::Int32* StaticGet__CoastlineParam6()
+		static ::UnityEngine::ComputeBuffer** StaticGet_normalBuffer()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B00);
+			return (::UnityEngine::ComputeBuffer**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C30);
 		}
-		static ::System::Int32* StaticGet__OceanDeepColor()
+		static ::Il2CppArray<::UnityEngine::Quaternion>** StaticGet_inputRot()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B04);
+			return (::Il2CppArray<::UnityEngine::Quaternion>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C38);
+		}
+		static ::System::String** StaticGet_FallBackOceanMeshPath_Far_Lod0()
+		{
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C40);
+		}
+		static ::UnityEngine::Texture2D** StaticGet_CoastlineMap()
+		{
+			return (::UnityEngine::Texture2D**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C48);
+		}
+		static ::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::OceanFloatObject*>** StaticGet_OceanFloatObjs()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::OceanFloatObject*>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C50);
+		}
+		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_normals()
+		{
+			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C58);
+		}
+		static ::UnityEngine::Texture3D** StaticGet_defaultTexture3D()
+		{
+			return (::UnityEngine::Texture3D**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C60);
+		}
+		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_offsets()
+		{
+			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C68);
+		}
+		static ::System::String** StaticGet_FallBackOceanMeshPath_Lod1()
+		{
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C70);
+		}
+		static ::UnityEngine::Material** StaticGet_OceanMaterialNear()
+		{
+			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C78);
+		}
+		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_outNormals()
+		{
+			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C80);
+		}
+		static ::System::String** StaticGet_FallBackOceanMeshPath_Far_Lod1()
+		{
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C88);
+		}
+		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_inputPos()
+		{
+			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C90);
+		}
+		static ::UnityEngine::ComputeBuffer** StaticGet_offsetBuffer()
+		{
+			return (::UnityEngine::ComputeBuffer**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24C98);
+		}
+		static ::System::String** StaticGet_FallBackOceanMeshPath_Lod0()
+		{
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24CA0);
+		}
+		static ::UnityEngine::Material** StaticGet_OceanMaterialNormal()
+		{
+			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24CA8);
+		}
+		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_outOffsets()
+		{
+			return (::Il2CppArray<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x24CB0);
 		}
 		static ::System::Int32* StaticGet__OceanDisplacementMap()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B08);
-		}
-		static ::System::Int32* StaticGet__CoastlineParam0()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B0C);
-		}
-		static ::System::Int32* StaticGet__Normals()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B10);
-		}
-		static ::System::Int32* StaticGet__CoastlineFoamColor()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B14);
-		}
-		static ::System::Int32* StaticGet__CoastlineParam3()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B18);
-		}
-		static ::System::Int32* StaticGet__Offsets()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B1C);
-		}
-		static ::System::Int32* StaticGet__OceanParamsC()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B20);
-		}
-		static ::System::Int32* StaticGet__CoastlineParam8()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B24);
-		}
-		static ::System::Int32* StaticGet__OceanFoamNoiseTexture()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B28);
-		}
-		static ::System::Int32* StaticGet__OceanDisplacementNormalMap()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B2C);
-		}
-		static ::System::Int32* StaticGet__MaskChannelWeight()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B30);
-		}
-		static ::System::Int32* StaticGet__OceanShallowColor()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B34);
-		}
-		static ::System::Int32* StaticGet__CoastlineParam9()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B38);
-		}
-		static ::System::Int32* StaticGet__OceanDetailNormalMap()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B3C);
-		}
-		static ::System::Int32* StaticGet__CoastlineParam7()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B40);
-		}
-		static ::System::Int32* StaticGet__OceanParamsB()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B44);
-		}
-		static ::System::Int32* StaticGet__OceanReflectionCube()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B48);
-		}
-		static ::System::Int32* StaticGet_CausticsProjection()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B4C);
-		}
-		static ::System::Int32* StaticGet__InputPositions()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B50);
-		}
-		static ::System::Int32* StaticGet__CoastlineWaveProfileMap()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B54);
-		}
-		static ::System::Int32* StaticGet__UseCubemapArrayReflection()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B58);
-		}
-		static ::System::Int32* StaticGet__CoastlineParam10()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B5C);
-		}
-		static ::System::Int32* StaticGet__CoastlineFoamMap()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B60);
-		}
-		static ::System::Int32* StaticGet__CoastlineCausticsMap()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B64);
-		}
-		static ::System::Int32* StaticGet__OceanScatteringColor()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B68);
-		}
-		static ::System::Int32* StaticGet__CoastlineParam2()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B6C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6080);
 		}
 		static ::System::Int32* StaticGet__ReflectionProbeIndex()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B70);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6084);
 		}
-		static ::System::Single* StaticGet_OceanFrustumCullingFOVBias()
+		static ::System::Int32* StaticGet__CoastlineParam9()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B74);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6088);
 		}
-		static ::System::Int32* StaticGet__OceanCausticsParams()
+		static ::System::Int32* StaticGet__OceanDetailNormalMap()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B78);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x608C);
 		}
-		static ::System::Int32* StaticGet__OceanParamsA()
+		static ::System::Int32* StaticGet__CoastlineParam6()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B7C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6090);
 		}
-		static ::System::Int32* StaticGet__CoastlineMap()
+		static ::System::Int32* StaticGet__CoastlineCausticsMap()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B80);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6094);
 		}
-		static ::System::Int32* StaticGet__CoastlineParam4()
+		static ::System::Int32* StaticGet__OceanFoamNoiseTexture()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B84);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6098);
 		}
-		static ::UnityEngine::Vector3* StaticGet_OceanCenter()
+		static ::System::Int32* StaticGet__OceanScatteringColor()
 		{
-			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B88);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x609C);
 		}
-		static ::System::Int32* StaticGet__CoastlineParam5()
+		static ::System::Int32* StaticGet__CoastlineParam8()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B94);
-		}
-		static ::System::Int32* StaticGet_lastDisableOceanFrameCount()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B98);
-		}
-		static ::System::Int32* StaticGet__OceanExtraVelocity()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5B9C);
-		}
-		static ::System::Boolean* StaticGet_EnableCoastlineWave()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5BA0);
-		}
-		static ::System::Boolean* StaticGet_EnableStylizedFoam()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5BA1);
-		}
-		static ::System::Boolean* StaticGet_EnableOcean()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5BA2);
-		}
-		static ::System::Int32* StaticGet__CoastlineParam1()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5BA4);
-		}
-		static ::System::Single* StaticGet_OceanDepthOffset()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5BA8);
-		}
-		static ::System::Int32* StaticGet__WetnessMaskPositionScale()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5BAC);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60A0);
 		}
 		static ::System::Int32* StaticGet__WetnessMask()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5BB0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60A4);
+		}
+		static ::System::Int32* StaticGet__CoastlineParam4()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60A8);
+		}
+		static ::System::Int32* StaticGet__CoastlineParam3()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60AC);
+		}
+		static ::System::Int32* StaticGet__OceanCausticsParams()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60B0);
 		}
 		static ::System::Single* StaticGet_OceanMeshCullThreshold()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x5BB4);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60B4);
+		}
+		static ::System::Int32* StaticGet__CoastlineWaveProfileMap()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60B8);
+		}
+		static ::System::Int32* StaticGet_lastDisableOceanFrameCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60BC);
+		}
+		static ::System::Int32* StaticGet__OceanExtraVelocity()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60C0);
+		}
+		static ::System::Single* StaticGet_OceanFrustumCullingFOVBias()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60C4);
+		}
+		static ::System::Int32* StaticGet__CoastlineMap()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60C8);
+		}
+		static ::System::Int32* StaticGet__CoastlineParam0()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60CC);
+		}
+		static ::System::Int32* StaticGet__CoastlineParam1()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60D0);
+		}
+		static ::System::Int32* StaticGet__OceanParamsC()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60D4);
+		}
+		static ::System::Int32* StaticGet__CoastlineParam7()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60D8);
+		}
+		static ::System::Int32* StaticGet__CoastlineFoamMap()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60DC);
+		}
+		static ::System::Int32* StaticGet__Normals()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60E0);
+		}
+		static ::System::Int32* StaticGet__UseCubemapArrayReflection()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60E4);
+		}
+		static ::System::Int32* StaticGet__OceanReflectionCube()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60E8);
+		}
+		static ::System::Int32* StaticGet__OceanParamsB()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60EC);
+		}
+		static ::System::Int32* StaticGet__CoastlineParam2()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60F0);
+		}
+		static ::System::Int32* StaticGet__OceanShallowColor()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60F4);
+		}
+		static ::System::Int32* StaticGet__MaskChannelWeight()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60F8);
+		}
+		static ::System::Int32* StaticGet__OceanParamsA()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x60FC);
+		}
+		static ::System::Int32* StaticGet__Offsets()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6100);
+		}
+		static ::System::Boolean* StaticGet_EnableCoastlineWave()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6104);
+		}
+		static ::System::Boolean* StaticGet_EnableOcean()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6105);
+		}
+		static ::System::Boolean* StaticGet_EnableStylizedFoam()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6106);
+		}
+		static ::System::Int32* StaticGet__CoastlineParam5()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6108);
+		}
+		static ::System::Int32* StaticGet__OceanDeepColor()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x610C);
+		}
+		static ::System::Int32* StaticGet__WetnessMaskPositionScale()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6110);
+		}
+		static ::UnityEngine::Vector3* StaticGet_OceanCenter()
+		{
+			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6114);
+		}
+		static ::System::Int32* StaticGet__CoastlineParam10()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6120);
+		}
+		static ::System::Single* StaticGet_OceanDepthOffset()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6124);
+		}
+		static ::System::Int32* StaticGet__CoastlineFoamColor()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6128);
+		}
+		static ::System::Int32* StaticGet__InputPositions()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x612C);
+		}
+		static ::System::Int32* StaticGet__OceanDisplacementNormalMap()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6130);
+		}
+		static ::System::Int32* StaticGet_CausticsProjection()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapOceanManager_TypeDefinitionIndex)->GetStaticField(0x6134);
 		}
 
 		static ::System::Void _cctor()
@@ -294,9 +294,9 @@ namespace UnityEngine::Rendering::Universal
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER__CCTOR_OFFSET))();
 		}
 
-		static ::System::Void SetOceanParams(::UnityEngine::Rendering::CommandBuffer* cmd, ::WeatherConfig* weatherConfig, ::System::Boolean hasWeatherWetness)
+		static ::System::Void SetOceanParams(::UnityEngine::Rendering::CommandBuffer* cmd, ::WeatherConfig* weatherConfig, ::System::Boolean suppressOceanWetness)
 		{
-			return ((::System::Void(*)(::UnityEngine::Rendering::CommandBuffer*, ::WeatherConfig*, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER_SETOCEANPARAMS_OFFSET))(cmd, weatherConfig, hasWeatherWetness);
+			return ((::System::Void(*)(::UnityEngine::Rendering::CommandBuffer*, ::WeatherConfig*, ::System::Boolean))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_NAPOCEANMANAGER_SETOCEANPARAMS_OFFSET))(cmd, weatherConfig, suppressOceanWetness);
 		}
 
 		static ::System::Void ReadBack(::UnityEngine::Rendering::AsyncGPUReadbackRequest request)

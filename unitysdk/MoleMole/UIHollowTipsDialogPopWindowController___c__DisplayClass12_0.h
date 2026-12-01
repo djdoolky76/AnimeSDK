@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/KGAIJJGMCEC.h"
+#include "unitysdk/LNBKHKOHGPN.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class UIHollowTipsDialogPopWindowController; }
@@ -8,26 +8,26 @@ namespace System { class Action; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18C7ED20)
-#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__0_OFFSET UNITYSDK_OFFSET(0x18C7ED30)
-#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__1_OFFSET UNITYSDK_OFFSET(0x18C7F2E0)
-#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__2_OFFSET UNITYSDK_OFFSET(0x18C7F0C0)
-#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__3_OFFSET UNITYSDK_OFFSET(0x18C7F270)
-#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__4_OFFSET UNITYSDK_OFFSET(0x18C7F380)
+#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2BFBE0)
+#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__0_OFFSET UNITYSDK_OFFSET(0x1B2BFBF0)
+#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__1_OFFSET UNITYSDK_OFFSET(0x1B2C01A0)
+#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__2_OFFSET UNITYSDK_OFFSET(0x1B2BFF80)
+#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__3_OFFSET UNITYSDK_OFFSET(0x1B2C0130)
+#define MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__4_OFFSET UNITYSDK_OFFSET(0x1B2C0240)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowTipsDialogPopWindowController___c__DisplayClass12_0_TypeDefinitionIndex = 81760;
+	inline static constexpr unsigned int UIHollowTipsDialogPopWindowController___c__DisplayClass12_0_TypeDefinitionIndex = 89598;
 
 	class UIHollowTipsDialogPopWindowController___c__DisplayClass12_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Int32>* switchCallback; // 0x10
-		::MoleMole::UIHollowTipsDialogPopWindowController* __4__this; // 0x18
-		::System::Action* __9__4; // 0x20
-		::System::Action* deleteCallback; // 0x28
-		::System::Action* __9__2; // 0x30
-		::System::Action_2<::KGAIJJGMCEC, ::System::Int32>* __9__3; // 0x38
+		::System::Action* deleteCallback; // 0x10
+		::System::Action_2<::LNBKHKOHGPN, ::System::Int32>* __9__3; // 0x18
+		::MoleMole::UIHollowTipsDialogPopWindowController* __4__this; // 0x20
+		::System::Action* __9__4; // 0x28
+		::System::Action_1<::System::Int32>* switchCallback; // 0x30
+		::System::Action* __9__2; // 0x38
 		::System::Int32 hollowItemID; // 0x40
 
 		::System::Void _ctor()
@@ -45,9 +45,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__2_OFFSET))(this);
 		}
 
-		::System::Void _InitSwitchHollowItem_b__3(::KGAIJJGMCEC type, ::System::Int32 itemid)
+		::System::Void _InitSwitchHollowItem_b__3(::LNBKHKOHGPN type, ::System::Int32 itemid)
 		{
-			return ((::System::Void(*)(::PVOID, ::KGAIJJGMCEC, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__3_OFFSET))(this, type, itemid);
+			return ((::System::Void(*)(::PVOID, ::LNBKHKOHGPN, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHOLLOWTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITSWITCHHOLLOWITEM_B__3_OFFSET))(this, type, itemid);
 		}
 
 		::System::Void _InitSwitchHollowItem_b__1()

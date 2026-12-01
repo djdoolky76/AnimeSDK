@@ -7,7 +7,7 @@ namespace UnityEngine::Rendering { template <typename T> class ListChangedEventH
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ObservableList_1_TypeDefinitionIndex = 17827;
+	inline static constexpr unsigned int ObservableList_1_TypeDefinitionIndex = 18258;
 
 	template <typename T>
 	class ObservableList_1 : public ::System::Object

@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AssetLoadPriority_TypeDefinitionIndex = 8449;
+	inline static constexpr unsigned int AssetLoadPriority_TypeDefinitionIndex = 8011;
 
 	class AssetLoadPriority : public ::System::Object
 	{

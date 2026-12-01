@@ -5,20 +5,20 @@
 namespace System { class String; }
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS40_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18814F00)
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS40_1__SHOWTAPEDECKINFO_B__1_OFFSET UNITYSDK_OFFSET(0x18814F10)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS40_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A65A9E0)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS40_1__SHOWTAPEDECKINFO_B__1_OFFSET UNITYSDK_OFFSET(0x1A65A9F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass40_1_TypeDefinitionIndex = 60188;
+	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass40_1_TypeDefinitionIndex = 92738;
 
 	template <typename T>
 	class UIMainStoryPageController___c__DisplayClass40_1 : public ::System::Object
 	{
 	public:
-		::UnityEngine::Animation* deckInfoAnimation; // 0x10
+		::System::Object* CS___8__locals1; // 0x10
 		::System::String* fadeInAnimation; // 0x18
-		::System::Object* CS___8__locals1; // 0x20
+		::UnityEngine::Animation* deckInfoAnimation; // 0x20
 
 		::System::Void _ctor()
 		{

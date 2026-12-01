@@ -1,0 +1,100 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MKBOBACNCGM.h"
+
+class FELDDGKOCEM;
+class HOEKNEGLGPH;
+namespace Nap::NapECS { class EcsEntity; }
+namespace Nap::NapECS { class EcsWorld; }
+namespace System { class EventArgs; }
+
+#define OJBDOFPFFPF_AJHODPPCFEB_OFFSET UNITYSDK_OFFSET(0x116B9D30)
+#define OJBDOFPFFPF_BBGBBPAKMBK_OFFSET UNITYSDK_OFFSET(0x116B99B0)
+#define OJBDOFPFFPF_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0x116B8220)
+#define OJBDOFPFFPF_DNAKCFCFDIB_OFFSET UNITYSDK_OFFSET(0x116B96B0)
+#define OJBDOFPFFPF_EGBEGGHMKPA_OFFSET UNITYSDK_OFFSET(0x116B9890)
+#define OJBDOFPFFPF_GDHOAPHLNJN_OFFSET UNITYSDK_OFFSET(0x116B9920)
+#define OJBDOFPFFPF_HGMBBAADECI_OFFSET UNITYSDK_OFFSET(0x116B9750)
+#define OJBDOFPFFPF_IECJJMBMDDA_OFFSET UNITYSDK_OFFSET(0x116B9C90)
+#define OJBDOFPFFPF_LNGEAACMLEP_OFFSET UNITYSDK_OFFSET(0x116B8400)
+#define OJBDOFPFFPF_MELKBJIIPGN_OFFSET UNITYSDK_OFFSET(0x116B85C0)
+#define OJBDOFPFFPF_MIGGKCKPLPP_OFFSET UNITYSDK_OFFSET(0x116B8540)
+#define OJBDOFPFFPF_NNFBOLCMNPI_OFFSET UNITYSDK_OFFSET(0x116B9DB0)
+#define OJBDOFPFFPF_START_OFFSET UNITYSDK_OFFSET(0x116B8170)
+#define OJBDOFPFFPF__CTOR_OFFSET UNITYSDK_OFFSET(0x116B84D0)
+
+inline static constexpr unsigned int OJBDOFPFFPF_TypeDefinitionIndex = 45755;
+
+class OJBDOFPFFPF : public ::MKBOBACNCGM
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OJBDOFPFFPF__CTOR_OFFSET))(this);
+	}
+
+	::System::Void Start()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_START_OFFSET))(this);
+	}
+
+	::System::Void CreateFilters(::Nap::NapECS::EcsWorld* BPCOEFHKJDL)
+	{
+		return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsWorld*))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_CREATEFILTERS_OFFSET))(this, BPCOEFHKJDL);
+	}
+
+	::System::Void LNGEAACMLEP(::System::Single JIFKLPMPILA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_LNGEAACMLEP_OFFSET))(this, JIFKLPMPILA);
+	}
+
+	::System::Void MIGGKCKPLPP(::HOEKNEGLGPH* GMGJIGOIPCA, ::FELDDGKOCEM* CBDMOGKMJNH)
+	{
+		return ((::System::Void(*)(::PVOID, ::HOEKNEGLGPH*, ::FELDDGKOCEM*))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_MIGGKCKPLPP_OFFSET))(this, GMGJIGOIPCA, CBDMOGKMJNH);
+	}
+
+	::System::Void DNAKCFCFDIB(::System::Single JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_DNAKCFCFDIB_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void HGMBBAADECI(::System::EventArgs* JKPKOLGAMFD)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_HGMBBAADECI_OFFSET))(this, JKPKOLGAMFD);
+	}
+
+	::System::Void EGBEGGHMKPA()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_EGBEGGHMKPA_OFFSET))(this);
+	}
+
+	::System::Void GDHOAPHLNJN(::Nap::NapECS::EcsEntity* GKLLGGAELNG)
+	{
+		return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsEntity*))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_GDHOAPHLNJN_OFFSET))(this, GKLLGGAELNG);
+	}
+
+	::System::Void MELKBJIIPGN(::HOEKNEGLGPH* FCFIACMAFLG, ::FELDDGKOCEM* CDCMDBGNLLH)
+	{
+		return ((::System::Void(*)(::PVOID, ::HOEKNEGLGPH*, ::FELDDGKOCEM*))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_MELKBJIIPGN_OFFSET))(this, FCFIACMAFLG, CDCMDBGNLLH);
+	}
+
+	::System::Void BBGBBPAKMBK(::Nap::NapECS::EcsEntity* GKLLGGAELNG)
+	{
+		return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsEntity*))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_BBGBBPAKMBK_OFFSET))(this, GKLLGGAELNG);
+	}
+
+	::System::Void IECJJMBMDDA(::Nap::NapECS::EcsWorld* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsWorld*))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_IECJJMBMDDA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void AJHODPPCFEB(::HOEKNEGLGPH* MLACGIIPABG, ::FELDDGKOCEM* CDCMDBGNLLH)
+	{
+		return ((::System::Void(*)(::PVOID, ::HOEKNEGLGPH*, ::FELDDGKOCEM*))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_AJHODPPCFEB_OFFSET))(this, MLACGIIPABG, CDCMDBGNLLH);
+	}
+
+	::System::Void NNFBOLCMNPI(::Nap::NapECS::EcsEntity* GKLLGGAELNG)
+	{
+		return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsEntity*))((::PBYTE)hIl2Cpp + OJBDOFPFFPF_NNFBOLCMNPI_OFFSET))(this, GKLLGGAELNG);
+	}
+};

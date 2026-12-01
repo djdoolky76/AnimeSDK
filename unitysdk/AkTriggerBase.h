@@ -6,10 +6,10 @@ class AkTriggerBase_Trigger;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define AKTRIGGERBASE_GETALLDERIVEDTYPES_OFFSET UNITYSDK_OFFSET(0x1FFD3970)
-#define AKTRIGGERBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFD3DB0)
+#define AKTRIGGERBASE_GETALLDERIVEDTYPES_OFFSET UNITYSDK_OFFSET(0x2174BB00)
+#define AKTRIGGERBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x2174BF40)
 
-inline static constexpr unsigned int AkTriggerBase_TypeDefinitionIndex = 33363;
+inline static constexpr unsigned int AkTriggerBase_TypeDefinitionIndex = 34271;
 
 class AkTriggerBase : public ::UnityEngine::MonoBehaviour
 {

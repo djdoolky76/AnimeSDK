@@ -3,7 +3,7 @@
 
 namespace ToolBuddy::ThirdParty::VectorGraphics
 {
-	inline static constexpr unsigned int GradientFillType_TypeDefinitionIndex = 31214;
+	inline static constexpr unsigned int GradientFillType_TypeDefinitionIndex = 32123;
 
 	enum class GradientFillType : ::System::Int32
 	{

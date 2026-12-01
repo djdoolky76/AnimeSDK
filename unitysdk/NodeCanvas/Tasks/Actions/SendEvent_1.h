@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int SendEvent_1_TypeDefinitionIndex = 29755;
+	inline static constexpr unsigned int SendEvent_1_TypeDefinitionIndex = 30386;
 
 	template <typename T>
 	class SendEvent_1

@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYPATH___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFF6730)
-#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYPATH___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFF6770)
-#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYPATH___C___CCTOR_B__5_0_OFFSET UNITYSDK_OFFSET(0x1FFF6780)
-#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYPATH___C___CCTOR_B__5_1_OFFSET UNITYSDK_OFFSET(0x1FFF67E0)
+#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYPATH___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x217704F0)
+#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYPATH___C__CTOR_OFFSET UNITYSDK_OFFSET(0x21770530)
+#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYPATH___C___CCTOR_B__5_0_OFFSET UNITYSDK_OFFSET(0x21770540)
+#define STATETREECORE_REGISTRATIONINFO_SCRIPTSTRUCT_STATETREEPROPERTYPATH___C___CCTOR_B__5_1_OFFSET UNITYSDK_OFFSET(0x217705A0)
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_StateTreePropertyPath___c_TypeDefinitionIndex = 31071;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_StateTreePropertyPath___c_TypeDefinitionIndex = 31977;
 
 	class RegistrationInfo_ScriptStruct_StateTreePropertyPath___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyPath___c_TypeDefinitionIndex)->GetStaticField(0x27A90);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_StateTreePropertyPath___c_TypeDefinitionIndex)->GetStaticField(0x28E40);
 		}
 
 		static ::System::Void _cctor()

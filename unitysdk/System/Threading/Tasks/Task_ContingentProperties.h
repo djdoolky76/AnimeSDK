@@ -11,9 +11,9 @@ namespace System::Threading::Tasks { class Task; }
 namespace System::Threading::Tasks { class TaskExceptionHolder; }
 namespace System::Threading::Tasks { template <typename T> class Shared_1; }
 
-#define SYSTEM_THREADING_TASKS_TASK_CONTINGENTPROPERTIES_DEREGISTERCANCELLATIONCALLBACK_OFFSET UNITYSDK_OFFSET(0x1CC4C3E0)
-#define SYSTEM_THREADING_TASKS_TASK_CONTINGENTPROPERTIES_SETCOMPLETED_OFFSET UNITYSDK_OFFSET(0x1CC4C3C0)
-#define SYSTEM_THREADING_TASKS_TASK_CONTINGENTPROPERTIES__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC4C4B0)
+#define SYSTEM_THREADING_TASKS_TASK_CONTINGENTPROPERTIES_DEREGISTERCANCELLATIONCALLBACK_OFFSET UNITYSDK_OFFSET(0x1E3AAD40)
+#define SYSTEM_THREADING_TASKS_TASK_CONTINGENTPROPERTIES_SETCOMPLETED_OFFSET UNITYSDK_OFFSET(0x1E3AAD20)
+#define SYSTEM_THREADING_TASKS_TASK_CONTINGENTPROPERTIES__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3AAE10)
 
 namespace System::Threading::Tasks
 {
@@ -23,11 +23,11 @@ namespace System::Threading::Tasks
 	{
 	public:
 		::System::Threading::Tasks::TaskExceptionHolder* m_exceptionsHolder; // 0x10
-		::System::Threading::CancellationToken m_cancellationToken; // 0x18
-		::System::Threading::ExecutionContext* m_capturedContext; // 0x20
-		::System::Collections::Generic::List_1<::System::Threading::Tasks::Task*>* m_exceptionalChildren; // 0x28
-		::System::Threading::ManualResetEventSlim* m_completionEvent; // 0x30
-		::System::Threading::Tasks::Shared_1<::System::Threading::CancellationTokenRegistration>* m_cancellationRegistration; // 0x38
+		::System::Threading::ExecutionContext* m_capturedContext; // 0x18
+		::System::Collections::Generic::List_1<::System::Threading::Tasks::Task*>* m_exceptionalChildren; // 0x20
+		::System::Threading::CancellationToken m_cancellationToken; // 0x28
+		::System::Threading::Tasks::Shared_1<::System::Threading::CancellationTokenRegistration>* m_cancellationRegistration; // 0x30
+		::System::Threading::ManualResetEventSlim* m_completionEvent; // 0x38
 		::System::Int32 m_completionCountdown; // 0x40
 		::System::Int32 m_internalCancellationRequested; // 0x44
 

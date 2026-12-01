@@ -1,0 +1,28 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class EPLFHKBHCOB_BIIAFMFIPLB;
+class EPLFHKBHCOB_NGFECJLDMNP;
+
+#define EPLFHKBHCOB_NJPAAJCOPGP_IEBGFLNGHJK_OFFSET UNITYSDK_OFFSET(0x171B1A30)
+#define EPLFHKBHCOB_NJPAAJCOPGP__CTOR_OFFSET UNITYSDK_OFFSET(0x171B1A20)
+
+inline static constexpr unsigned int EPLFHKBHCOB_NJPAAJCOPGP_TypeDefinitionIndex = 51480;
+
+class EPLFHKBHCOB_NJPAAJCOPGP : public ::System::Object
+{
+public:
+	::EPLFHKBHCOB_BIIAFMFIPLB* IHLDAGIKMKN; // 0x10
+	::EPLFHKBHCOB_NGFECJLDMNP* JOKIHLJDNPP; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPLFHKBHCOB_NJPAAJCOPGP__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean IEBGFLNGHJK(::EPLFHKBHCOB_BIIAFMFIPLB* HKLDOHPOBBE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::EPLFHKBHCOB_BIIAFMFIPLB*))((::PBYTE)hIl2Cpp + EPLFHKBHCOB_NJPAAJCOPGP_IEBGFLNGHJK_OFFSET))(this, HKLDOHPOBBE);
+	}
+};

@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBaseChatPlayController_PlayerTransformRecord_TypeDefinitionIndex = 85914;
+	inline static constexpr unsigned int UIBaseChatPlayController_PlayerTransformRecord_TypeDefinitionIndex = 78777;
 
 	struct alignas(4) UIBaseChatPlayController_PlayerTransformRecord
 	{

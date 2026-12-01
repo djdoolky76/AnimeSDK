@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/UvModes.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_UVMODESPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x16E88D30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_UVMODESPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x12CD3020)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int UvModesParameter_TypeDefinitionIndex = 27389;
+	inline static constexpr unsigned int UvModesParameter_TypeDefinitionIndex = 27511;
 
 	class UvModesParameter
 	{

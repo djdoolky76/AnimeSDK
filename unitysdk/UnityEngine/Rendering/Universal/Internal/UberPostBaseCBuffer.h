@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int UberPostBaseCBuffer_TypeDefinitionIndex = 26187;
+	inline static constexpr unsigned int UberPostBaseCBuffer_TypeDefinitionIndex = 27026;
 
 	struct alignas(4) UberPostBaseCBuffer
 	{

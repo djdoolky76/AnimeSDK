@@ -3,7 +3,7 @@
 
 namespace Unity::IL2CPP::CompilerServices
 {
-	inline static constexpr unsigned int NAPOption_TypeDefinitionIndex = 17787;
+	inline static constexpr unsigned int NAPOption_TypeDefinitionIndex = 18218;
 
 	enum class NAPOption : ::System::Int32
 	{

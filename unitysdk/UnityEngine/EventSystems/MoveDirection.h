@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int MoveDirection_TypeDefinitionIndex = 18554;
+	inline static constexpr unsigned int MoveDirection_TypeDefinitionIndex = 19126;
 
 	enum class MoveDirection : ::System::Int32
 	{

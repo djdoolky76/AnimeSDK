@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SharpEvent_1_TypeDefinitionIndex = 29719;
+	inline static constexpr unsigned int SharpEvent_1_TypeDefinitionIndex = 30606;
 
 	template <typename T>
 	class SharpEvent_1 : public ::FlowCanvas::Nodes::SharpEvent

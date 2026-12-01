@@ -3,13 +3,13 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GraphicSettings_EDamageDecalQuality_TypeDefinitionIndex = 27007;
+	inline static constexpr unsigned int GraphicSettings_EDamageDecalQuality_TypeDefinitionIndex = 27224;
 
 	enum class GraphicSettings_EDamageDecalQuality : ::System::Int32
 	{
-		High = 0,
-		Medium = 1,
-		Low = 2,
 		Off = 3,
+		Low = 2,
+		Medium = 1,
+		High = 0,
 	};
 }

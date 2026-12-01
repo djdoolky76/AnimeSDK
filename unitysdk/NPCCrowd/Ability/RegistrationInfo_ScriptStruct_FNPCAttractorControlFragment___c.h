@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCATTRACTORCONTROLFRAGMENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x11F9A7A0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCATTRACTORCONTROLFRAGMENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x11F9A7E0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCATTRACTORCONTROLFRAGMENT___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x11F9A7F0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCATTRACTORCONTROLFRAGMENT___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x11F9A850)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCATTRACTORCONTROLFRAGMENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x128E7320)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCATTRACTORCONTROLFRAGMENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x128E7360)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCATTRACTORCONTROLFRAGMENT___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x128E7370)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_FNPCATTRACTORCONTROLFRAGMENT___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x128E73D0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_FNPCAttractorControlFragment___c_TypeDefinitionIndex = 90566;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_FNPCAttractorControlFragment___c_TypeDefinitionIndex = 93369;
 
 	class RegistrationInfo_ScriptStruct_FNPCAttractorControlFragment___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_FNPCAttractorControlFragment___c_TypeDefinitionIndex)->GetStaticField(0x3F780);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_FNPCAttractorControlFragment___c_TypeDefinitionIndex)->GetStaticField(0x429B0);
 		}
 
 		static ::System::Void _cctor()

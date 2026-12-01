@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int CppStructOps_2_TypeDefinitionIndex = 27740;
+	inline static constexpr unsigned int CppStructOps_2_TypeDefinitionIndex = 28634;
 
 	template <typename T1, typename T2>
 	class CppStructOps_2

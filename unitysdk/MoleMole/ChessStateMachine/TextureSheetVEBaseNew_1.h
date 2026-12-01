@@ -3,7 +3,7 @@
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int TextureSheetVEBaseNew_1_TypeDefinitionIndex = 84205;
+	inline static constexpr unsigned int TextureSheetVEBaseNew_1_TypeDefinitionIndex = 75678;
 
 	template <typename T>
 	class TextureSheetVEBaseNew_1

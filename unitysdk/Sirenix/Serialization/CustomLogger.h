@@ -6,21 +6,21 @@ namespace System { class Exception; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define SIRENIX_SERIALIZATION_CUSTOMLOGGER_LOGERROR_OFFSET UNITYSDK_OFFSET(0x2006B670)
-#define SIRENIX_SERIALIZATION_CUSTOMLOGGER_LOGEXCEPTION_OFFSET UNITYSDK_OFFSET(0x2006B6D0)
-#define SIRENIX_SERIALIZATION_CUSTOMLOGGER_LOGWARNING_OFFSET UNITYSDK_OFFSET(0x2006B610)
-#define SIRENIX_SERIALIZATION_CUSTOMLOGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x2006B520)
+#define SIRENIX_SERIALIZATION_CUSTOMLOGGER_LOGERROR_OFFSET UNITYSDK_OFFSET(0x217E9120)
+#define SIRENIX_SERIALIZATION_CUSTOMLOGGER_LOGEXCEPTION_OFFSET UNITYSDK_OFFSET(0x217E9180)
+#define SIRENIX_SERIALIZATION_CUSTOMLOGGER_LOGWARNING_OFFSET UNITYSDK_OFFSET(0x217E90C0)
+#define SIRENIX_SERIALIZATION_CUSTOMLOGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x217E8FD0)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int CustomLogger_TypeDefinitionIndex = 6547;
+	inline static constexpr unsigned int CustomLogger_TypeDefinitionIndex = 6550;
 
 	class CustomLogger : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::String*>* logWarningDelegate; // 0x10
-		::System::Action_1<::System::String*>* logErrorDelegate; // 0x18
-		::System::Action_1<::System::Exception*>* logExceptionDelegate; // 0x20
+		::System::Action_1<::System::Exception*>* logExceptionDelegate; // 0x10
+		::System::Action_1<::System::String*>* logWarningDelegate; // 0x18
+		::System::Action_1<::System::String*>* logErrorDelegate; // 0x20
 
 		::System::Void _ctor(::System::Action_1<::System::String*>* logWarningDelegate, ::System::Action_1<::System::String*>* logErrorDelegate, ::System::Action_1<::System::Exception*>* logExceptionDelegate)
 		{

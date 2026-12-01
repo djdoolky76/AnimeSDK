@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIPHOTOWALLEDITMODEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15D27E40)
-#define MOLEMOLE_UIPHOTOWALLEDITMODEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__SAVE_B__0_OFFSET UNITYSDK_OFFSET(0x15D27E50)
+#define MOLEMOLE_UIPHOTOWALLEDITMODEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B795740)
+#define MOLEMOLE_UIPHOTOWALLEDITMODEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__SAVE_B__0_OFFSET UNITYSDK_OFFSET(0x1B795750)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPhotoWallEditModeWidgetController___c__DisplayClass17_0_TypeDefinitionIndex = 54001;
+	inline static constexpr unsigned int UIPhotoWallEditModeWidgetController___c__DisplayClass17_0_TypeDefinitionIndex = 50297;
 
 	class UIPhotoWallEditModeWidgetController___c__DisplayClass17_0 : public ::System::Object
 	{

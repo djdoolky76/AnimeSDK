@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DynamicResolutionType_TypeDefinitionIndex = 17822;
+	inline static constexpr unsigned int DynamicResolutionType_TypeDefinitionIndex = 18253;
 
 	enum class DynamicResolutionType : ::System::Byte
 	{

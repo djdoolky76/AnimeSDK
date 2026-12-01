@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_COMICCOMMONDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x20022E30)
-#define MOLEMOLE_COMICCOMMONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x20022E20)
+#define MOLEMOLE_COMICCOMMONDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x2179F3D0)
+#define MOLEMOLE_COMICCOMMONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x2179F3C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicCommonData_TypeDefinitionIndex = 32195;
+	inline static constexpr unsigned int ComicCommonData_TypeDefinitionIndex = 33103;
 
 	class ComicCommonData : public ::System::Object
 	{
 	public:
-		static ::System::Single* StaticGet_targetPointProtectZoneRadius()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(ComicCommonData_TypeDefinitionIndex)->GetStaticField(0x8450);
-		}
 		static ::System::Single* StaticGet_defaultImgSizeShrinkRatio()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(ComicCommonData_TypeDefinitionIndex)->GetStaticField(0x8454);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(ComicCommonData_TypeDefinitionIndex)->GetStaticField(0x8AD0);
+		}
+		static ::System::Single* StaticGet_targetPointProtectZoneRadius()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(ComicCommonData_TypeDefinitionIndex)->GetStaticField(0x8AD4);
 		}
 		// static const ::System::Single AUDIO_DEFAULT_DURATION_VAL; // 0x0
 

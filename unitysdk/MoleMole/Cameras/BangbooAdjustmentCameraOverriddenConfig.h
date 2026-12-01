@@ -4,7 +4,7 @@
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int BangbooAdjustmentCameraOverriddenConfig_TypeDefinitionIndex = 88096;
+	inline static constexpr unsigned int BangbooAdjustmentCameraOverriddenConfig_TypeDefinitionIndex = 66602;
 
 	struct alignas(4) BangbooAdjustmentCameraOverriddenConfig
 	{

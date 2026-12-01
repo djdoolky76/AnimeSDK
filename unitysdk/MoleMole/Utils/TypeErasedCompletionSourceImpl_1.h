@@ -6,7 +6,7 @@ namespace Cysharp::Threading::Tasks { template <typename T> class UniTaskComplet
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int TypeErasedCompletionSourceImpl_1_TypeDefinitionIndex = 89729;
+	inline static constexpr unsigned int TypeErasedCompletionSourceImpl_1_TypeDefinitionIndex = 83503;
 
 	template <typename T>
 	struct alignas(8) TypeErasedCompletionSourceImpl_1

@@ -5,7 +5,7 @@
 
 namespace UnityEngine { class RectTransform; }
 
-inline static constexpr unsigned int MonoUITableScrollV2_TableScrollPluginDynamicAllocateItem_LazyRecycleContext_TypeDefinitionIndex = 40100;
+inline static constexpr unsigned int MonoUITableScrollV2_TableScrollPluginDynamicAllocateItem_LazyRecycleContext_TypeDefinitionIndex = 41686;
 
 struct alignas(8) MonoUITableScrollV2_TableScrollPluginDynamicAllocateItem_LazyRecycleContext
 {

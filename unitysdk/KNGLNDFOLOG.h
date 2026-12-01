@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MAAPBFCLMAJ.h"
+#include "unitysdk/MJGDJLNEBLG.h"
+#include "unitysdk/System/Object.h"
+
+#define KNGLNDFOLOG_CIGOJBAMPBM_OFFSET UNITYSDK_OFFSET(0x15952DE0)
+#define KNGLNDFOLOG_HCFEPFECLOL_OFFSET UNITYSDK_OFFSET(0x15952EF0)
+#define KNGLNDFOLOG_KOMCLFJEABP_OFFSET UNITYSDK_OFFSET(0x15952D50)
+#define KNGLNDFOLOG_KPFFHMBMCMM_OFFSET UNITYSDK_OFFSET(0x15952CC0)
+#define KNGLNDFOLOG_LBAJOIIAPKM_OFFSET UNITYSDK_OFFSET(0x15952E60)
+#define KNGLNDFOLOG__CTOR_OFFSET UNITYSDK_OFFSET(0x15952CB0)
+
+inline static constexpr unsigned int KNGLNDFOLOG_TypeDefinitionIndex = 59392;
+
+class KNGLNDFOLOG : public ::System::Object
+{
+public:
+	::MJGDJLNEBLG EMMINOEFLIC; // 0x10
+	::MAAPBFCLMAJ HDIBEGBGEEO; // 0x14
+	::System::Int32 GCEGJGJCNCL; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNGLNDFOLOG__CTOR_OFFSET))(this);
+	}
+
+	static ::KNGLNDFOLOG* KPFFHMBMCMM()
+	{
+		return ((::KNGLNDFOLOG*(*)())((::PBYTE)hIl2Cpp + KNGLNDFOLOG_KPFFHMBMCMM_OFFSET))();
+	}
+
+	static ::KNGLNDFOLOG* KOMCLFJEABP()
+	{
+		return ((::KNGLNDFOLOG*(*)())((::PBYTE)hIl2Cpp + KNGLNDFOLOG_KOMCLFJEABP_OFFSET))();
+	}
+
+	static ::KNGLNDFOLOG* CIGOJBAMPBM()
+	{
+		return ((::KNGLNDFOLOG*(*)())((::PBYTE)hIl2Cpp + KNGLNDFOLOG_CIGOJBAMPBM_OFFSET))();
+	}
+
+	static ::KNGLNDFOLOG* LBAJOIIAPKM()
+	{
+		return ((::KNGLNDFOLOG*(*)())((::PBYTE)hIl2Cpp + KNGLNDFOLOG_LBAJOIIAPKM_OFFSET))();
+	}
+
+	static ::KNGLNDFOLOG* HCFEPFECLOL()
+	{
+		return ((::KNGLNDFOLOG*(*)())((::PBYTE)hIl2Cpp + KNGLNDFOLOG_HCFEPFECLOL_OFFSET))();
+	}
+};

@@ -4,22 +4,22 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_MECANIMSETLAYERWEIGHT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1E9D3C30)
-#define NODECANVAS_TASKS_ACTIONS_MECANIMSETLAYERWEIGHT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1E9D3E80)
-#define NODECANVAS_TASKS_ACTIONS_MECANIMSETLAYERWEIGHT_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1E9D3EF0)
-#define NODECANVAS_TASKS_ACTIONS_MECANIMSETLAYERWEIGHT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9D4020)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMSETLAYERWEIGHT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x20103650)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMSETLAYERWEIGHT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x201038A0)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMSETLAYERWEIGHT_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x20103910)
+#define NODECANVAS_TASKS_ACTIONS_MECANIMSETLAYERWEIGHT__CTOR_OFFSET UNITYSDK_OFFSET(0x20103A40)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int MecanimSetLayerWeight_TypeDefinitionIndex = 29546;
+	inline static constexpr unsigned int MecanimSetLayerWeight_TypeDefinitionIndex = 31656;
 
 	class MecanimSetLayerWeight
 	{
 	public:
 		::NodeCanvas::Framework::BBParameter_1<::System::Single>* layerWeight; // 0x60
 		::NodeCanvas::Framework::BBParameter_1<::System::Int32>* layerIndex; // 0x68
-		::System::Single currentValue; // 0x70
-		::System::Single transitTime; // 0x74
+		::System::Single transitTime; // 0x70
+		::System::Single currentValue; // 0x74
 
 		::System::Void _ctor()
 		{

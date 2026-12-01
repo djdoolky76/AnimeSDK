@@ -6,12 +6,12 @@ namespace MiHoYo::SDK::PC::OS { class DiscordInviteParamExtension; }
 namespace MiHoYo::SDK::PC::OS { class XboxInviteParamExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITEPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D4A9C20)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITEPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4A9C30)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITEPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1EB9EAA0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITEPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB9EAB0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelInviteParams_TypeDefinitionIndex = 19927;
+	inline static constexpr unsigned int HoYoChannelInviteParams_TypeDefinitionIndex = 20493;
 
 	class HoYoChannelInviteParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{

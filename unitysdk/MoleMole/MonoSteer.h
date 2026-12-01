@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-class BBDCAGEKHAJ;
+class GGIPDGHNLCF;
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_MONOSTEER_GETSTEER_OFFSET UNITYSDK_OFFSET(0x12498840)
-#define MOLEMOLE_MONOSTEER__CTOR_OFFSET UNITYSDK_OFFSET(0x12498C10)
+#define MOLEMOLE_MONOSTEER_GETSTEER_OFFSET UNITYSDK_OFFSET(0x1480E870)
+#define MOLEMOLE_MONOSTEER__CTOR_OFFSET UNITYSDK_OFFSET(0x1480EC40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoSteer_TypeDefinitionIndex = 92102;
+	inline static constexpr unsigned int MonoSteer_TypeDefinitionIndex = 50786;
 
 	class MonoSteer : public ::UnityEngine::MonoBehaviour
 	{
@@ -22,9 +22,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTEER__CTOR_OFFSET))(this);
 		}
 
-		::BBDCAGEKHAJ* GetSteer(::MoleMole::Battle::Entity* KECKGDFIALJ)
+		::GGIPDGHNLCF* GetSteer(::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::BBDCAGEKHAJ*(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTEER_GETSTEER_OFFSET))(this, KECKGDFIALJ);
+			return ((::GGIPDGHNLCF*(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSTEER_GETSTEER_OFFSET))(this, GKLLGGAELNG);
 		}
 	};
 }

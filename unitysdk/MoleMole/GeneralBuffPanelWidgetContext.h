@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class JNPEJGEMEDE;
+class JPKPOGCPLAI;
 
-#define MOLEMOLE_GENERALBUFFPANELWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13EE55B0)
+#define MOLEMOLE_GENERALBUFFPANELWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x152F8340)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GeneralBuffPanelWidgetContext_TypeDefinitionIndex = 45938;
+	inline static constexpr unsigned int GeneralBuffPanelWidgetContext_TypeDefinitionIndex = 93371;
 
 	class GeneralBuffPanelWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JNPEJGEMEDE* Config; // 0x28
+		::JPKPOGCPLAI* Config; // 0x28
 
 		::System::Void _ctor()
 		{

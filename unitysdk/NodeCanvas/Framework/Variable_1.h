@@ -8,7 +8,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int Variable_1_TypeDefinitionIndex = 29834;
+	inline static constexpr unsigned int Variable_1_TypeDefinitionIndex = 30282;
 
 	template <typename T>
 	class Variable_1 : public ::NodeCanvas::Framework::Variable

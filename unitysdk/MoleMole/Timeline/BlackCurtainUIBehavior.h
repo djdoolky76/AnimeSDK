@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define MOLEMOLE_TIMELINE_BLACKCURTAINUIBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x13128790)
+#define MOLEMOLE_TIMELINE_BLACKCURTAINUIBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x17D6F7F0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int BlackCurtainUIBehavior_TypeDefinitionIndex = 90405;
+	inline static constexpr unsigned int BlackCurtainUIBehavior_TypeDefinitionIndex = 46523;
 
 	class BlackCurtainUIBehavior : public ::UnityEngine::Playables::PlayableBehaviour
 	{

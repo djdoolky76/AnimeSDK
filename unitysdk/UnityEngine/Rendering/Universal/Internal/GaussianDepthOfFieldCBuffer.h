@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int GaussianDepthOfFieldCBuffer_TypeDefinitionIndex = 26182;
+	inline static constexpr unsigned int GaussianDepthOfFieldCBuffer_TypeDefinitionIndex = 27652;
 
 	struct alignas(4) GaussianDepthOfFieldCBuffer
 	{

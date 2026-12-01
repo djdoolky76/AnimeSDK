@@ -3,13 +3,13 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UIButtonEx_ButtonState_TypeDefinitionIndex = 48607;
+	inline static constexpr unsigned int UIButtonEx_ButtonState_TypeDefinitionIndex = 83658;
 
 	enum class UIButtonEx_ButtonState : ::System::Int32
 	{
-		Highlighted = 2,
-		Pressed = 1,
 		Disabled = 3,
+		Pressed = 1,
+		Highlighted = 2,
 		Normal = 0,
 	};
 }

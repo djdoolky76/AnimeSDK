@@ -3,7 +3,7 @@
 
 namespace PostProcess::MKGlow
 {
-	inline static constexpr unsigned int RenderPriority_TypeDefinitionIndex = 26790;
+	inline static constexpr unsigned int RenderPriority_TypeDefinitionIndex = 28218;
 
 	enum class RenderPriority : ::System::Int32
 	{

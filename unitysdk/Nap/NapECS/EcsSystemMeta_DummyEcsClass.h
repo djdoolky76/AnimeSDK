@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Nap/NapECS/EcsSystem.h"
 
-#define NAP_NAPECS_ECSSYSTEMMETA_DUMMYECSCLASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE18E80)
+#define NAP_NAPECS_ECSSYSTEMMETA_DUMMYECSCLASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E432AA0)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsSystemMeta_DummyEcsClass_TypeDefinitionIndex = 35993;
+	inline static constexpr unsigned int EcsSystemMeta_DummyEcsClass_TypeDefinitionIndex = 36844;
 
 	class EcsSystemMeta_DummyEcsClass : public ::Nap::NapECS::EcsSystem
 	{

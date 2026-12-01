@@ -5,12 +5,12 @@ namespace MoleMole { class ChessEntity; }
 namespace MoleMole { class ChessEntityCollection; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_GETCHESSENTITYLISTBYPOSY_INVOKE_OFFSET UNITYSDK_OFFSET(0x12B30A10)
-#define MOLEMOLE_FLOWCANVAS_GETCHESSENTITYLISTBYPOSY__CTOR_OFFSET UNITYSDK_OFFSET(0x12B30D50)
+#define MOLEMOLE_FLOWCANVAS_GETCHESSENTITYLISTBYPOSY_INVOKE_OFFSET UNITYSDK_OFFSET(0x14EE0050)
+#define MOLEMOLE_FLOWCANVAS_GETCHESSENTITYLISTBYPOSY__CTOR_OFFSET UNITYSDK_OFFSET(0x14EE0390)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int GetChessEntityListByPosY_TypeDefinitionIndex = 89560;
+	inline static constexpr unsigned int GetChessEntityListByPosY_TypeDefinitionIndex = 74029;
 
 	class GetChessEntityListByPosY
 	{

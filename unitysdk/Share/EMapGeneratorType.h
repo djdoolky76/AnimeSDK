@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EMapGeneratorType_TypeDefinitionIndex = 14504;
+	inline static constexpr unsigned int EMapGeneratorType_TypeDefinitionIndex = 10493;
 
 	enum class EMapGeneratorType : ::System::Int16
 	{

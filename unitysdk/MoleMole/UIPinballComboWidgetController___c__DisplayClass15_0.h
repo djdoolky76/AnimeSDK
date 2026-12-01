@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIPinballComboWidgetController; }
 
-#define MOLEMOLE_UIPINBALLCOMBOWIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18ED7870)
-#define MOLEMOLE_UIPINBALLCOMBOWIDGETCONTROLLER___C__DISPLAYCLASS15_0__HIDECOMBO_B__0_OFFSET UNITYSDK_OFFSET(0x18ED7880)
+#define MOLEMOLE_UIPINBALLCOMBOWIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5D9890)
+#define MOLEMOLE_UIPINBALLCOMBOWIDGETCONTROLLER___C__DISPLAYCLASS15_0__HIDECOMBO_B__0_OFFSET UNITYSDK_OFFSET(0x1A5D98A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballComboWidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 47510;
+	inline static constexpr unsigned int UIPinballComboWidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 86336;
 
 	class UIPinballComboWidgetController___c__DisplayClass15_0 : public ::System::Object
 	{

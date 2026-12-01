@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UILoginMessageBoxPopWindowController; }
 
-#define MOLEMOLE_UISDKLOGINWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17DA1570)
-#define MOLEMOLE_UISDKLOGINWIDGETCONTROLLER___C__DISPLAYCLASS8_0__ONCLCIKQUITGAME_B__0_OFFSET UNITYSDK_OFFSET(0x17DA1580)
+#define MOLEMOLE_UISDKLOGINWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17683080)
+#define MOLEMOLE_UISDKLOGINWIDGETCONTROLLER___C__DISPLAYCLASS8_0__ONCLCIKQUITGAME_B__0_OFFSET UNITYSDK_OFFSET(0x17683090)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISDKLoginWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 47014;
+	inline static constexpr unsigned int UISDKLoginWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 45783;
 
 	class UISDKLoginWidgetController___c__DisplayClass8_0 : public ::System::Object
 	{

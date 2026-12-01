@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FLOWCANVAS_WILD__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDC6660)
+#define FLOWCANVAS_WILD__CTOR_OFFSET UNITYSDK_OFFSET(0x204F3480)
 
 namespace FlowCanvas
 {
-	inline static constexpr unsigned int Wild_TypeDefinitionIndex = 29714;
+	inline static constexpr unsigned int Wild_TypeDefinitionIndex = 31374;
 
 	class Wild : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace PathCreation
 {
-	inline static constexpr unsigned int BezierPath_ControlMode_TypeDefinitionIndex = 36105;
+	inline static constexpr unsigned int BezierPath_ControlMode_TypeDefinitionIndex = 37022;
 
 	enum class BezierPath_ControlMode : ::System::Int32
 	{

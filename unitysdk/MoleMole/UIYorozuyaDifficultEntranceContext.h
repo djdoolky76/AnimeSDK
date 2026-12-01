@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LENFNPPJAHE.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/OECLHLOILKP.h"
 
 namespace UnityEngine::Events { template <typename T> class UnityAction_1; }
 
-#define MOLEMOLE_UIYOROZUYADIFFICULTENTRANCECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14E49790)
+#define MOLEMOLE_UIYOROZUYADIFFICULTENTRANCECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x176EDE30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaDifficultEntranceContext_TypeDefinitionIndex = 74242;
+	inline static constexpr unsigned int UIYorozuyaDifficultEntranceContext_TypeDefinitionIndex = 71292;
 
 	class UIYorozuyaDifficultEntranceContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::UnityEngine::Events::UnityAction_1<::LENFNPPJAHE>* ClickAction; // 0x28
+		::UnityEngine::Events::UnityAction_1<::OECLHLOILKP>* ClickAction; // 0x28
 		::System::Int32 AbyssGroupId; // 0x30
-		::LENFNPPJAHE EntranceType; // 0x34
+		::OECLHLOILKP EntranceType; // 0x34
 
 		::System::Void _ctor()
 		{

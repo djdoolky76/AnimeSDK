@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class LOIHDEPANLG;
+class HDDFECNLIDH;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_ABYSSS2INTERACTIONBUILDDATA_CREATE_OFFSET UNITYSDK_OFFSET(0x142F4CC0)
-#define MOLEMOLE_FLOWCANVAS_NODES_ABYSSS2INTERACTIONBUILDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x142F4E60)
+#define MOLEMOLE_FLOWCANVAS_NODES_ABYSSS2INTERACTIONBUILDDATA_CREATE_OFFSET UNITYSDK_OFFSET(0x1315AA80)
+#define MOLEMOLE_FLOWCANVAS_NODES_ABYSSS2INTERACTIONBUILDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1315AC20)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int AbyssS2InteractionBuildData_TypeDefinitionIndex = 71818;
+	inline static constexpr unsigned int AbyssS2InteractionBuildData_TypeDefinitionIndex = 90971;
 
 	class AbyssS2InteractionBuildData : public ::System::Object
 	{
@@ -26,9 +26,9 @@ namespace MoleMole::FlowCanvas::Nodes
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_NODES_ABYSSS2INTERACTIONBUILDDATA__CTOR_OFFSET))(this);
 		}
 
-		static ::MoleMole::FlowCanvas::Nodes::AbyssS2InteractionBuildData* Create(::LOIHDEPANLG*& template_)
+		static ::MoleMole::FlowCanvas::Nodes::AbyssS2InteractionBuildData* Create(::HDDFECNLIDH*& template_)
 		{
-			return ((::MoleMole::FlowCanvas::Nodes::AbyssS2InteractionBuildData*(*)(::LOIHDEPANLG*&))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_NODES_ABYSSS2INTERACTIONBUILDDATA_CREATE_OFFSET))(template_);
+			return ((::MoleMole::FlowCanvas::Nodes::AbyssS2InteractionBuildData*(*)(::HDDFECNLIDH*&))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_NODES_ABYSSS2INTERACTIONBUILDDATA_CREATE_OFFSET))(template_);
 		}
 	};
 }

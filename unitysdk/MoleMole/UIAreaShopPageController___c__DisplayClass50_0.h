@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IANDOOLAALI_DLAAJNDJPLO;
-class OAEFGCLEHHO;
+class CAJPOMFEFDH;
+class MBEPEBFDHGC_HIBGLJIDNBK;
 namespace MoleMole { class UIAreaShopPageController; }
 
-#define MOLEMOLE_UIAREASHOPPAGECONTROLLER___C__DISPLAYCLASS50_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A13F680)
-#define MOLEMOLE_UIAREASHOPPAGECONTROLLER___C__DISPLAYCLASS50_0__ONCLICKREFRESHGOODS_B__0_OFFSET UNITYSDK_OFFSET(0x1A13F690)
-#define MOLEMOLE_UIAREASHOPPAGECONTROLLER___C__DISPLAYCLASS50_0__ONCLICKREFRESHGOODS_B__1_OFFSET UNITYSDK_OFFSET(0x1A13F790)
+#define MOLEMOLE_UIAREASHOPPAGECONTROLLER___C__DISPLAYCLASS50_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B187A60)
+#define MOLEMOLE_UIAREASHOPPAGECONTROLLER___C__DISPLAYCLASS50_0__ONCLICKREFRESHGOODS_B__0_OFFSET UNITYSDK_OFFSET(0x1B187A70)
+#define MOLEMOLE_UIAREASHOPPAGECONTROLLER___C__DISPLAYCLASS50_0__ONCLICKREFRESHGOODS_B__1_OFFSET UNITYSDK_OFFSET(0x1B187B70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAreaShopPageController___c__DisplayClass50_0_TypeDefinitionIndex = 71161;
+	inline static constexpr unsigned int UIAreaShopPageController___c__DisplayClass50_0_TypeDefinitionIndex = 92421;
 
 	class UIAreaShopPageController___c__DisplayClass50_0 : public ::System::Object
 	{
 	public:
-		::IANDOOLAALI_DLAAJNDJPLO* __9__1; // 0x10
-		::MoleMole::UIAreaShopPageController* __4__this; // 0x18
+		::MoleMole::UIAreaShopPageController* __4__this; // 0x10
+		::MBEPEBFDHGC_HIBGLJIDNBK* __9__1; // 0x18
 		::System::Int32 currencyID; // 0x20
 
 		::System::Void _ctor()
@@ -31,9 +31,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIAREASHOPPAGECONTROLLER___C__DISPLAYCLASS50_0__ONCLICKREFRESHGOODS_B__0_OFFSET))(this);
 		}
 
-		::System::Void _OnClickRefreshGoods_b__1(::OAEFGCLEHHO* _)
+		::System::Void _OnClickRefreshGoods_b__1(::CAJPOMFEFDH* _)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIAREASHOPPAGECONTROLLER___C__DISPLAYCLASS50_0__ONCLICKREFRESHGOODS_B__1_OFFSET))(this, _);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIAREASHOPPAGECONTROLLER___C__DISPLAYCLASS50_0__ONCLICKREFRESHGOODS_B__1_OFFSET))(this, _);
 		}
 	};
 }

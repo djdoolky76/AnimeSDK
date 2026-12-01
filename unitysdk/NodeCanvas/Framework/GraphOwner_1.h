@@ -6,7 +6,7 @@ namespace UnityEngine { class Object; }
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int GraphOwner_1_TypeDefinitionIndex = 30191;
+	inline static constexpr unsigned int GraphOwner_1_TypeDefinitionIndex = 31650;
 
 	template <typename T>
 	class GraphOwner_1 : public ::NodeCanvas::Framework::GraphOwner

@@ -3,7 +3,7 @@
 
 namespace Octree::Native
 {
-	inline static constexpr unsigned int EnsureSizePolicy_TypeDefinitionIndex = 71028;
+	inline static constexpr unsigned int EnsureSizePolicy_TypeDefinitionIndex = 52042;
 
 	enum class EnsureSizePolicy : ::System::Int32
 	{

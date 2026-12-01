@@ -7,7 +7,7 @@ namespace System { class Object; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadRunHandle_1_TypeDefinitionIndex = 8610;
+	inline static constexpr unsigned int AssetLoadRunHandle_1_TypeDefinitionIndex = 8692;
 
 	template <typename T>
 	struct alignas(8) AssetLoadRunHandle_1

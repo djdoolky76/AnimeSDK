@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MONSTERMAPPINGENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1469F2C0)
+#define MOLEMOLE_MONSTERMAPPINGENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x164BB0F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonsterMappingEntry_TypeDefinitionIndex = 68772;
+	inline static constexpr unsigned int MonsterMappingEntry_TypeDefinitionIndex = 58407;
 
 	class MonsterMappingEntry : public ::System::Object
 	{

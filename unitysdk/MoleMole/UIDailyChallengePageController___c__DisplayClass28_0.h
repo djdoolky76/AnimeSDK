@@ -5,18 +5,18 @@
 namespace MoleMole { class UIDailyChallengePageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIDAILYCHALLENGEPAGECONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18D4A7B0)
-#define MOLEMOLE_UIDAILYCHALLENGEPAGECONTROLLER___C__DISPLAYCLASS28_0__FADEOUTLINEUPPAGE_B__0_OFFSET UNITYSDK_OFFSET(0x18D4A7C0)
+#define MOLEMOLE_UIDAILYCHALLENGEPAGECONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19CA0430)
+#define MOLEMOLE_UIDAILYCHALLENGEPAGECONTROLLER___C__DISPLAYCLASS28_0__FADEOUTLINEUPPAGE_B__0_OFFSET UNITYSDK_OFFSET(0x19CA0440)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDailyChallengePageController___c__DisplayClass28_0_TypeDefinitionIndex = 60766;
+	inline static constexpr unsigned int UIDailyChallengePageController___c__DisplayClass28_0_TypeDefinitionIndex = 79704;
 
 	class UIDailyChallengePageController___c__DisplayClass28_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIDailyChallengePageController* __4__this; // 0x10
-		::System::Action* callback; // 0x18
+		::System::Action* callback; // 0x10
+		::MoleMole::UIDailyChallengePageController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

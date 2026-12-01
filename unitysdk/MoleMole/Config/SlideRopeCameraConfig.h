@@ -7,11 +7,11 @@
 namespace MoleMole::Cameras { class CameraTrackBlending; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_SLIDEROPECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6EF350)
+#define MOLEMOLE_CONFIG_SLIDEROPECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA69D80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SlideRopeCameraConfig_TypeDefinitionIndex = 59141;
+	inline static constexpr unsigned int SlideRopeCameraConfig_TypeDefinitionIndex = 64725;
 
 	class SlideRopeCameraConfig : public ::System::Object
 	{

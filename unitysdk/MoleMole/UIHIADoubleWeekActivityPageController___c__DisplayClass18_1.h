@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPAGECONTROLLER___C__DISPLAYCLASS18_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18386510)
-#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPAGECONTROLLER___C__DISPLAYCLASS18_1__REFRESHGRIDS_B__0_OFFSET UNITYSDK_OFFSET(0x18386520)
+#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPAGECONTROLLER___C__DISPLAYCLASS18_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF938C0)
+#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPAGECONTROLLER___C__DISPLAYCLASS18_1__REFRESHGRIDS_B__0_OFFSET UNITYSDK_OFFSET(0x1BF938D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHIADoubleWeekActivityPageController___c__DisplayClass18_1_TypeDefinitionIndex = 55984;
+	inline static constexpr unsigned int UIHIADoubleWeekActivityPageController___c__DisplayClass18_1_TypeDefinitionIndex = 44646;
 
 	template <typename T>
 	class UIHIADoubleWeekActivityPageController___c__DisplayClass18_1 : public ::System::Object

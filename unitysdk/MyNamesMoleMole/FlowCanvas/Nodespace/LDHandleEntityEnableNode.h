@@ -7,19 +7,19 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace MoleMole::Battle { class Entity; }
 
-#define MYNAMESMOLEMOLE_FLOWCANVAS_NODESPACE_LDHANDLEENTITYENABLENODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x17268E20)
-#define MYNAMESMOLEMOLE_FLOWCANVAS_NODESPACE_LDHANDLEENTITYENABLENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x17268F30)
-#define MYNAMESMOLEMOLE_FLOWCANVAS_NODESPACE_LDHANDLEENTITYENABLENODE__REGISTERPORTS_B__3_0_OFFSET UNITYSDK_OFFSET(0x17268F70)
+#define MYNAMESMOLEMOLE_FLOWCANVAS_NODESPACE_LDHANDLEENTITYENABLENODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x14FC7570)
+#define MYNAMESMOLEMOLE_FLOWCANVAS_NODESPACE_LDHANDLEENTITYENABLENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x14FC7680)
+#define MYNAMESMOLEMOLE_FLOWCANVAS_NODESPACE_LDHANDLEENTITYENABLENODE__REGISTERPORTS_B__3_0_OFFSET UNITYSDK_OFFSET(0x14FC76C0)
 
 namespace MyNamesMoleMole::FlowCanvas::Nodespace
 {
-	inline static constexpr unsigned int LDHandleEntityEnableNode_TypeDefinitionIndex = 69544;
+	inline static constexpr unsigned int LDHandleEntityEnableNode_TypeDefinitionIndex = 46793;
 
 	class LDHandleEntityEnableNode : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* entityInput; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Boolean>* enableStateInput; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::Boolean>* enableStateInput; // 0xA8
+		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* entityInput; // 0xB0
 		::FlowCanvas::FlowOutput* outPut; // 0xB8
 
 		::System::Void _ctor()

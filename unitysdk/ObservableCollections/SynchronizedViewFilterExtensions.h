@@ -4,7 +4,7 @@
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int SynchronizedViewFilterExtensions_TypeDefinitionIndex = 28297;
+	inline static constexpr unsigned int SynchronizedViewFilterExtensions_TypeDefinitionIndex = 29185;
 
 	class SynchronizedViewFilterExtensions : public ::System::Object
 	{

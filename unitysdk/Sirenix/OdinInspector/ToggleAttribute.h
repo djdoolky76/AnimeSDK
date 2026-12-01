@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_TOGGLEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB828D0)
+#define SIRENIX_ODININSPECTOR_TOGGLEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DBFD0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ToggleAttribute_TypeDefinitionIndex = 7382;
+	inline static constexpr unsigned int ToggleAttribute_TypeDefinitionIndex = 7387;
 
 	class ToggleAttribute : public ::System::Attribute
 	{

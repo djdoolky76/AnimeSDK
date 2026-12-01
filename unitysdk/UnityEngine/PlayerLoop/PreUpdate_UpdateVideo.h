@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PreUpdate_UpdateVideo_TypeDefinitionIndex = 5598;
+	inline static constexpr unsigned int PreUpdate_UpdateVideo_TypeDefinitionIndex = 5601;
 
 	struct alignas(4) PreUpdate_UpdateVideo
 	{

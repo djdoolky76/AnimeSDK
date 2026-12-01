@@ -8,11 +8,11 @@ namespace MoleMole::Config { class BaseConfigAnimatorBeHitPriority; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGANIMATORBEHITPRIORITIES__CTOR_OFFSET UNITYSDK_OFFSET(0x19B13470)
+#define MOLEMOLE_CONFIG_CONFIGANIMATORBEHITPRIORITIES__CTOR_OFFSET UNITYSDK_OFFSET(0x13336D90)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigAnimatorBeHitPriorities_TypeDefinitionIndex = 38820;
+	inline static constexpr unsigned int ConfigAnimatorBeHitPriorities_TypeDefinitionIndex = 44301;
 
 	class ConfigAnimatorBeHitPriorities : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPlayLightDiffusionAnimation_DiffusionType_TypeDefinitionIndex = 92406;
+	inline static constexpr unsigned int ConfigPlayLightDiffusionAnimation_DiffusionType_TypeDefinitionIndex = 54610;
 
 	enum class ConfigPlayLightDiffusionAnimation_DiffusionType : ::System::Int32
 	{

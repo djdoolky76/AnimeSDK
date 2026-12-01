@@ -8,13 +8,13 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MIHOYO_SDK_NETWORKMANAGER___C__DISPLAYCLASS46_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE367F0)
-#define MIHOYO_SDK_NETWORKMANAGER___C__DISPLAYCLASS46_0__POSTREQUESTEX_G__ONGETRESPONSE_0_OFFSET UNITYSDK_OFFSET(0x1CE36800)
-#define MIHOYO_SDK_NETWORKMANAGER___C__DISPLAYCLASS46_0__POSTREQUESTEX_G__ONGETTIMEOUT_1_OFFSET UNITYSDK_OFFSET(0x1CE36880)
+#define MIHOYO_SDK_NETWORKMANAGER___C__DISPLAYCLASS46_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E574E00)
+#define MIHOYO_SDK_NETWORKMANAGER___C__DISPLAYCLASS46_0__POSTREQUESTEX_G__ONGETRESPONSE_0_OFFSET UNITYSDK_OFFSET(0x1E574E10)
+#define MIHOYO_SDK_NETWORKMANAGER___C__DISPLAYCLASS46_0__POSTREQUESTEX_G__ONGETTIMEOUT_1_OFFSET UNITYSDK_OFFSET(0x1E574E90)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int NetworkManager___c__DisplayClass46_0_TypeDefinitionIndex = 19425;
+	inline static constexpr unsigned int NetworkManager___c__DisplayClass46_0_TypeDefinitionIndex = 19996;
 
 	class NetworkManager___c__DisplayClass46_0 : public ::System::Object
 	{

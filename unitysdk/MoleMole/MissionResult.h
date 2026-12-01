@@ -3,15 +3,15 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MissionResult_TypeDefinitionIndex = 79861;
+	inline static constexpr unsigned int MissionResult_TypeDefinitionIndex = 67570;
 
 	enum class MissionResult : ::System::Byte
 	{
-		Cooper_B = 2,
-		Plastics_C = 1,
-		SS = 5,
 		Silver_A = 3,
-		Fail = 0,
+		Plastics_C = 1,
 		Gold_S = 4,
+		Cooper_B = 2,
+		SS = 5,
+		Fail = 0,
 	};
 }

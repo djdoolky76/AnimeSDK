@@ -6,12 +6,12 @@ namespace MoleMole::Cameras { class CameraTrackBlending; }
 namespace MoleMole::Cameras { class OverlookCameraFocusOnMultipleAdditionalConfig; }
 namespace MoleMole::Cameras { class OverlookCameraFocusOnSingleConfig; }
 
-#define MOLEMOLE_CAMERAS_OVERLOOKCAMERACONFIG_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x12758990)
-#define MOLEMOLE_CAMERAS_OVERLOOKCAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12758C60)
+#define MOLEMOLE_CAMERAS_OVERLOOKCAMERACONFIG_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x13E01A30)
+#define MOLEMOLE_CAMERAS_OVERLOOKCAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13E01D00)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int OverlookCameraConfig_TypeDefinitionIndex = 62376;
+	inline static constexpr unsigned int OverlookCameraConfig_TypeDefinitionIndex = 54334;
 
 	class OverlookCameraConfig : public ::System::Object
 	{

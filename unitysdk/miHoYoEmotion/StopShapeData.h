@@ -7,13 +7,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYOEMOTION_STOPSHAPEDATA_CLEAR_OFFSET UNITYSDK_OFFSET(0x1D5A3740)
-#define MIHOYOEMOTION_STOPSHAPEDATA_GET_INFOMESSAGE_OFFSET UNITYSDK_OFFSET(0x1D5A36B0)
-#define MIHOYOEMOTION_STOPSHAPEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A3EA0)
+#define MIHOYOEMOTION_STOPSHAPEDATA_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EB8D140)
+#define MIHOYOEMOTION_STOPSHAPEDATA_GET_INFOMESSAGE_OFFSET UNITYSDK_OFFSET(0x1EB8D0B0)
+#define MIHOYOEMOTION_STOPSHAPEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB8D8A0)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int StopShapeData_TypeDefinitionIndex = 37994;
+	inline static constexpr unsigned int StopShapeData_TypeDefinitionIndex = 38977;
 
 	class StopShapeData : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

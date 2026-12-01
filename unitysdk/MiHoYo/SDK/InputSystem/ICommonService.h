@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::InputSystem
 {
-	inline static constexpr unsigned int ICommonService_TypeDefinitionIndex = 18784;
+	inline static constexpr unsigned int ICommonService_TypeDefinitionIndex = 19356;
 
 	class ICommonService
 	{

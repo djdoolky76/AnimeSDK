@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MATANIMATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12B4F990)
+#define MOLEMOLE_MATANIMATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14F06070)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MatAnimationData_TypeDefinitionIndex = 77459;
+	inline static constexpr unsigned int MatAnimationData_TypeDefinitionIndex = 90643;
 
 	class MatAnimationData : public ::System::Object
 	{

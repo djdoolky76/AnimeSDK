@@ -4,11 +4,11 @@
 
 namespace Spine::Unity { class AnimationReferenceAsset; }
 
-#define MOLEMOLE_ACTIVITYSPINEANIMATIONREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x174B9C80)
+#define MOLEMOLE_ACTIVITYSPINEANIMATIONREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x159DCD80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivitySpineAnimationReference_TypeDefinitionIndex = 90885;
+	inline static constexpr unsigned int ActivitySpineAnimationReference_TypeDefinitionIndex = 49083;
 
 	class ActivitySpineAnimationReference : public ::System::Object
 	{

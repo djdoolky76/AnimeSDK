@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Material; }
 
-#define SPINE_UNITY_BLENDMODEMATERIALS_TEMPLATEMATERIALS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB5F030)
+#define SPINE_UNITY_BLENDMODEMATERIALS_TEMPLATEMATERIALS__CTOR_OFFSET UNITYSDK_OFFSET(0x212B8750)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int BlendModeMaterials_TemplateMaterials_TypeDefinitionIndex = 38098;
+	inline static constexpr unsigned int BlendModeMaterials_TemplateMaterials_TypeDefinitionIndex = 39018;
 
 	class BlendModeMaterials_TemplateMaterials : public ::System::Object
 	{

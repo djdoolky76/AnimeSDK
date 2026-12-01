@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigConditionPredicate_TypeDefinitionIndex = 55275;
+	inline static constexpr unsigned int ConfigConditionPredicate_TypeDefinitionIndex = 60310;
 
 	struct alignas(8) ConfigConditionPredicate
 	{

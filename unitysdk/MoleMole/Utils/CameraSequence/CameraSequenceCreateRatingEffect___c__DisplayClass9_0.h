@@ -5,12 +5,12 @@
 namespace MoleMole::Utils::CameraSequence { class CameraSequenceCreateRatingEffect; }
 namespace PipelineCamera::CameraSequence { class CameraSequenceContext; }
 
-#define MOLEMOLE_UTILS_CAMERASEQUENCE_CAMERASEQUENCECREATERATINGEFFECT___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12C1B870)
-#define MOLEMOLE_UTILS_CAMERASEQUENCE_CAMERASEQUENCECREATERATINGEFFECT___C__DISPLAYCLASS9_0__RECEIVENOTIFYBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x12C1B880)
+#define MOLEMOLE_UTILS_CAMERASEQUENCE_CAMERASEQUENCECREATERATINGEFFECT___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13E57440)
+#define MOLEMOLE_UTILS_CAMERASEQUENCE_CAMERASEQUENCECREATERATINGEFFECT___C__DISPLAYCLASS9_0__RECEIVENOTIFYBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x13E57450)
 
 namespace MoleMole::Utils::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceCreateRatingEffect___c__DisplayClass9_0_TypeDefinitionIndex = 61774;
+	inline static constexpr unsigned int CameraSequenceCreateRatingEffect___c__DisplayClass9_0_TypeDefinitionIndex = 54743;
 
 	class CameraSequenceCreateRatingEffect___c__DisplayClass9_0 : public ::System::Object
 	{

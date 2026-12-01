@@ -5,7 +5,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int LensFlareOcclusionTestInput_TypeDefinitionIndex = 18044;
+	inline static constexpr unsigned int LensFlareOcclusionTestInput_TypeDefinitionIndex = 18615;
 
 	struct alignas(4) LensFlareOcclusionTestInput
 	{

@@ -5,7 +5,7 @@ namespace System { template <typename T> class Func_1; }
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int JustValueOp_1_TypeDefinitionIndex = 8134;
+	inline static constexpr unsigned int JustValueOp_1_TypeDefinitionIndex = 8426;
 
 	template <typename T>
 	class JustValueOp_1

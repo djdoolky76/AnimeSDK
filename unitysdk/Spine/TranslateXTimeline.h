@@ -5,12 +5,12 @@
 
 namespace Spine { class BonePose; }
 
-#define SPINE_TRANSLATEXTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x20019E80)
-#define SPINE_TRANSLATEXTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x20019DE0)
+#define SPINE_TRANSLATEXTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x21795C50)
+#define SPINE_TRANSLATEXTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x21795BB0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int TranslateXTimeline_TypeDefinitionIndex = 32905;
+	inline static constexpr unsigned int TranslateXTimeline_TypeDefinitionIndex = 33813;
 
 	class TranslateXTimeline : public ::Spine::BoneTimeline1
 	{

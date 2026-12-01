@@ -7,7 +7,7 @@ namespace UnityEngine { class GameObject; }
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int LevelConfig_LevelPrefabConfig_TypeDefinitionIndex = 40482;
+	inline static constexpr unsigned int LevelConfig_LevelPrefabConfig_TypeDefinitionIndex = 93147;
 
 	struct alignas(8) LevelConfig_LevelPrefabConfig
 	{

@@ -4,11 +4,11 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIFOODTRUCKMENUPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1836B080)
+#define MOLEMOLE_UIFOODTRUCKMENUPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF764D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFoodTruckMenuPageContext_TypeDefinitionIndex = 46902;
+	inline static constexpr unsigned int UIFoodTruckMenuPageContext_TypeDefinitionIndex = 89079;
 
 	class UIFoodTruckMenuPageContext : public ::MoleMole::UIControllerContextBase
 	{

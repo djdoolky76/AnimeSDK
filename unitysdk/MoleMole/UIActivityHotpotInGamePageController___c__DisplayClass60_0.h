@@ -5,18 +5,18 @@
 namespace MoleMole { class UIActivityHotPotCardSelectPopWindowController; }
 namespace MoleMole { class UIActivityHotpotInGamePageController; }
 
-#define MOLEMOLE_UIACTIVITYHOTPOTINGAMEPAGECONTROLLER___C__DISPLAYCLASS60_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13A2FF40)
-#define MOLEMOLE_UIACTIVITYHOTPOTINGAMEPAGECONTROLLER___C__DISPLAYCLASS60_0__ONHOTPOTCARDGACHA_B__0_OFFSET UNITYSDK_OFFSET(0x13A2FF50)
+#define MOLEMOLE_UIACTIVITYHOTPOTINGAMEPAGECONTROLLER___C__DISPLAYCLASS60_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186A47E0)
+#define MOLEMOLE_UIACTIVITYHOTPOTINGAMEPAGECONTROLLER___C__DISPLAYCLASS60_0__ONHOTPOTCARDGACHA_B__0_OFFSET UNITYSDK_OFFSET(0x186A47F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotpotInGamePageController___c__DisplayClass60_0_TypeDefinitionIndex = 43519;
+	inline static constexpr unsigned int UIActivityHotpotInGamePageController___c__DisplayClass60_0_TypeDefinitionIndex = 48949;
 
 	class UIActivityHotpotInGamePageController___c__DisplayClass60_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIActivityHotPotCardSelectPopWindowController* nwebiePage; // 0x10
-		::MoleMole::UIActivityHotpotInGamePageController* __4__this; // 0x18
+		::MoleMole::UIActivityHotpotInGamePageController* __4__this; // 0x10
+		::MoleMole::UIActivityHotPotCardSelectPopWindowController* nwebiePage; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -4,13 +4,13 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_SENDEVENT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1D5E7DE0)
-#define NODECANVAS_TASKS_ACTIONS_SENDEVENT_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1D5E8100)
-#define NODECANVAS_TASKS_ACTIONS_SENDEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5E8220)
+#define NODECANVAS_TASKS_ACTIONS_SENDEVENT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EC9C4E0)
+#define NODECANVAS_TASKS_ACTIONS_SENDEVENT_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1EC9C800)
+#define NODECANVAS_TASKS_ACTIONS_SENDEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9C920)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int SendEvent_TypeDefinitionIndex = 29724;
+	inline static constexpr unsigned int SendEvent_TypeDefinitionIndex = 31105;
 
 	class SendEvent
 	{

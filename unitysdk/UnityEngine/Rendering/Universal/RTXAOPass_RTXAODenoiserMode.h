@@ -3,11 +3,11 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int RTXAOPass_RTXAODenoiserMode_TypeDefinitionIndex = 27293;
+	inline static constexpr unsigned int RTXAOPass_RTXAODenoiserMode_TypeDefinitionIndex = 27327;
 
 	enum class RTXAOPass_RTXAODenoiserMode : ::System::Int32
 	{
-		Bilateral = 1,
 		Standard = 0,
+		Bilateral = 1,
 	};
 }

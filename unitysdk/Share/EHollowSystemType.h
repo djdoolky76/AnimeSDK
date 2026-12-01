@@ -3,17 +3,17 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EHollowSystemType_TypeDefinitionIndex = 14748;
+	inline static constexpr unsigned int EHollowSystemType_TypeDefinitionIndex = 12741;
 
 	enum class EHollowSystemType : ::System::Int16
 	{
-		Curse = 3,
 		Card = 1,
+		CurseInfo = 7,
 		HollowItem = 5,
+		Curse = 3,
+		HollowResultPage = 6,
 		Bag = 4,
 		EnumCount = 8,
-		CurseInfo = 7,
 		Menu = 2,
-		HollowResultPage = 6,
 	};
 }

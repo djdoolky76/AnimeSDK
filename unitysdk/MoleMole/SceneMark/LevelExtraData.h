@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_SCENEMARK_LEVELEXTRADATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14B1AFE0)
+#define MOLEMOLE_SCENEMARK_LEVELEXTRADATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13D41370)
 
 namespace MoleMole::SceneMark
 {
-	inline static constexpr unsigned int LevelExtraData_TypeDefinitionIndex = 50629;
+	inline static constexpr unsigned int LevelExtraData_TypeDefinitionIndex = 91409;
 
 	class LevelExtraData : public ::System::Object
 	{

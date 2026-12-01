@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int IMarkTemplateOverridable_TypeDefinitionIndex = 83925;
+	inline static constexpr unsigned int IMarkTemplateOverridable_TypeDefinitionIndex = 47984;
 
 	class IMarkTemplateOverridable
 	{

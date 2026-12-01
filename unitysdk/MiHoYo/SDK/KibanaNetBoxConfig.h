@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYO_SDK_KIBANANETBOXCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D835E10)
+#define MIHOYO_SDK_KIBANANETBOXCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEFFAB0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int KibanaNetBoxConfig_TypeDefinitionIndex = 19169;
+	inline static constexpr unsigned int KibanaNetBoxConfig_TypeDefinitionIndex = 19741;
 
 	class KibanaNetBoxConfig : public ::System::Object
 	{

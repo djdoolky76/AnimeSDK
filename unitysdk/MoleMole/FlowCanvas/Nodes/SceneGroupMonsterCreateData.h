@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_SCENEGROUPMONSTERCREATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8F4D50)
+#define MOLEMOLE_FLOWCANVAS_NODES_SCENEGROUPMONSTERCREATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B92F740)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SceneGroupMonsterCreateData_TypeDefinitionIndex = 63193;
+	inline static constexpr unsigned int SceneGroupMonsterCreateData_TypeDefinitionIndex = 48044;
 
 	class SceneGroupMonsterCreateData : public ::System::Object
 	{

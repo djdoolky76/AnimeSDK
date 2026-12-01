@@ -3,7 +3,7 @@
 
 namespace UniLabs::Time
 {
-	inline static constexpr unsigned int TimeUnit_TypeDefinitionIndex = 96689;
+	inline static constexpr unsigned int TimeUnit_TypeDefinitionIndex = 100735;
 
 	enum class TimeUnit : ::System::Int32
 	{

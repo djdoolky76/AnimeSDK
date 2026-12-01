@@ -3,7 +3,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int IViewObjectComponent_TypeDefinitionIndex = 65059;
+	inline static constexpr unsigned int IViewObjectComponent_TypeDefinitionIndex = 78245;
 
 	class IViewObjectComponent
 	{

@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define SIRENIX_ODININSPECTOR_SUBTYPEFILTERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB81B20)
+#define SIRENIX_ODININSPECTOR_SUBTYPEFILTERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DB210)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int SubTypeFilterAttribute_TypeDefinitionIndex = 7370;
+	inline static constexpr unsigned int SubTypeFilterAttribute_TypeDefinitionIndex = 7375;
 
 	class SubTypeFilterAttribute : public ::System::Attribute
 	{

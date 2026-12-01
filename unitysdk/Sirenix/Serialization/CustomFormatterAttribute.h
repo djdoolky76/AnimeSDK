@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_SERIALIZATION_CUSTOMFORMATTERATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FFD6F80)
-#define SIRENIX_SERIALIZATION_CUSTOMFORMATTERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFD6F70)
+#define SIRENIX_SERIALIZATION_CUSTOMFORMATTERATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x2174F110)
+#define SIRENIX_SERIALIZATION_CUSTOMFORMATTERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2174F100)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int CustomFormatterAttribute_TypeDefinitionIndex = 7508;
+	inline static constexpr unsigned int CustomFormatterAttribute_TypeDefinitionIndex = 7513;
 
 	class CustomFormatterAttribute : public ::System::Attribute
 	{

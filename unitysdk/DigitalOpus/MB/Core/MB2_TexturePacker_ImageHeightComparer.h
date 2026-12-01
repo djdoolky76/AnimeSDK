@@ -4,12 +4,12 @@
 
 namespace DigitalOpus::MB::Core { class MB2_TexturePacker_Image; }
 
-#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKER_IMAGEHEIGHTCOMPARER_COMPARE_OFFSET UNITYSDK_OFFSET(0x1F9E9E40)
-#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKER_IMAGEHEIGHTCOMPARER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E9E80)
+#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKER_IMAGEHEIGHTCOMPARER_COMPARE_OFFSET UNITYSDK_OFFSET(0x21182760)
+#define DIGITALOPUS_MB_CORE_MB2_TEXTUREPACKER_IMAGEHEIGHTCOMPARER__CTOR_OFFSET UNITYSDK_OFFSET(0x211827A0)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB2_TexturePacker_ImageHeightComparer_TypeDefinitionIndex = 96300;
+	inline static constexpr unsigned int MB2_TexturePacker_ImageHeightComparer_TypeDefinitionIndex = 100346;
 
 	class MB2_TexturePacker_ImageHeightComparer : public ::System::Object
 	{

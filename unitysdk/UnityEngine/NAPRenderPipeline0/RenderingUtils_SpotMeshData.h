@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Mesh; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_RENDERINGUTILS_SPOTMESHDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEFC040)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RENDERINGUTILS_SPOTMESHDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x205DAF30)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int RenderingUtils_SpotMeshData_TypeDefinitionIndex = 5999;
+	inline static constexpr unsigned int RenderingUtils_SpotMeshData_TypeDefinitionIndex = 6002;
 
 	class RenderingUtils_SpotMeshData : public ::System::Object
 	{

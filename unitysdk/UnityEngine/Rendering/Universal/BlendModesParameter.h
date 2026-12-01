@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/BlendModes.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_BLENDMODESPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D17B380)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BLENDMODESPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DDE30)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int BlendModesParameter_TypeDefinitionIndex = 26331;
+	inline static constexpr unsigned int BlendModesParameter_TypeDefinitionIndex = 27394;
 
 	class BlendModesParameter
 	{

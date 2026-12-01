@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/AssetPath.h"
 
-#define NPCCROWD_NPCSOFTMESHPATH__CTOR_1_OFFSET UNITYSDK_OFFSET(0xB2F4830)
-#define NPCCROWD_NPCSOFTMESHPATH__CTOR_OFFSET UNITYSDK_OFFSET(0xB2F4810)
+#define NPCCROWD_NPCSOFTMESHPATH__CTOR_1_OFFSET UNITYSDK_OFFSET(0x108C87B0)
+#define NPCCROWD_NPCSOFTMESHPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x108C8790)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSoftMeshPath_TypeDefinitionIndex = 58796;
+	inline static constexpr unsigned int NPCSoftMeshPath_TypeDefinitionIndex = 51501;
 
 	class NPCSoftMeshPath
 	{

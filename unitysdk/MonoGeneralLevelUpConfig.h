@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOGENERALLEVELUPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13EB3000)
+#define MONOGENERALLEVELUPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14E70870)
 
-inline static constexpr unsigned int MonoGeneralLevelUpConfig_TypeDefinitionIndex = 52819;
+inline static constexpr unsigned int MonoGeneralLevelUpConfig_TypeDefinitionIndex = 39569;
 
 class MonoGeneralLevelUpConfig : public ::UnityEngine::MonoBehaviour
 {

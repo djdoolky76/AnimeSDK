@@ -7,27 +7,27 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UILOGINMESSAGESPOPSHOWOBJ_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x18807C70)
-#define MOLEMOLE_UILOGINMESSAGESPOPSHOWOBJ_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x18807D30)
-#define MOLEMOLE_UILOGINMESSAGESPOPSHOWOBJ__CTOR_OFFSET UNITYSDK_OFFSET(0x18807C80)
+#define MOLEMOLE_UILOGINMESSAGESPOPSHOWOBJ_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x1A64E220)
+#define MOLEMOLE_UILOGINMESSAGESPOPSHOWOBJ_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x1A64E2E0)
+#define MOLEMOLE_UILOGINMESSAGESPOPSHOWOBJ__CTOR_OFFSET UNITYSDK_OFFSET(0x1A64E230)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILoginMessagesPopShowObj_TypeDefinitionIndex = 57747;
+	inline static constexpr unsigned int UILoginMessagesPopShowObj_TypeDefinitionIndex = 61614;
 
 	class UILoginMessagesPopShowObj : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::System::String* title; // 0x28
-		::System::String* okText; // 0x30
-		::System::Action* okBtnCb; // 0x38
-		::System::Nullable_1<::Foundation::AssetPath> okBtnIcon; // 0x40
+		::System::String* cancelText; // 0x28
+		::System::String* content; // 0x30
+		::System::Nullable_1<::Foundation::AssetPath> cancelBtnIcon; // 0x38
 		::System::Byte _padding0[0x10];
-		::System::Action* cancelBtnCb; // 0x58
-		::System::Nullable_1<::Foundation::AssetPath> cancelBtnIcon; // 0x60
+		::System::Nullable_1<::Foundation::AssetPath> okBtnIcon; // 0x50
 		::System::Byte _padding1[0x10];
-		::System::String* cancelText; // 0x78
-		::System::String* content; // 0x80
+		::System::String* okText; // 0x68
+		::System::String* title; // 0x70
+		::System::Action* okBtnCb; // 0x78
+		::System::Action* cancelBtnCb; // 0x80
 		::System::Boolean hideCancel; // 0x88
 
 		::System::Void _ctor(::System::String* title, ::System::String* content, ::System::Boolean hideCancel, ::System::String* okText, ::System::Action* okBtnCb, ::System::Nullable_1<::Foundation::AssetPath> okBtnIcon, ::System::String* cancelText, ::System::Action* cancelBtnCb, ::System::Nullable_1<::Foundation::AssetPath> cancelBtnIcon)

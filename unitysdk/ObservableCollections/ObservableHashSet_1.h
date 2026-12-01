@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ObservableHashSet_1_TypeDefinitionIndex = 28284;
+	inline static constexpr unsigned int ObservableHashSet_1_TypeDefinitionIndex = 28995;
 
 	template <typename T>
 	class ObservableHashSet_1 : public ::System::Object

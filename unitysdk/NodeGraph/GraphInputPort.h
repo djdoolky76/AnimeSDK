@@ -6,13 +6,13 @@
 namespace NodeGraph { class GraphNodeBase; }
 namespace System { class String; }
 
-#define NODEGRAPH_GRAPHINPUTPORT_ACTIVENODE_OFFSET UNITYSDK_OFFSET(0xFD46F40)
-#define NODEGRAPH_GRAPHINPUTPORT_GET_PORTDIRECTION_OFFSET UNITYSDK_OFFSET(0xFD46F20)
-#define NODEGRAPH_GRAPHINPUTPORT__CTOR_OFFSET UNITYSDK_OFFSET(0xFD46F30)
+#define NODEGRAPH_GRAPHINPUTPORT_ACTIVENODE_OFFSET UNITYSDK_OFFSET(0x1205B410)
+#define NODEGRAPH_GRAPHINPUTPORT_GET_PORTDIRECTION_OFFSET UNITYSDK_OFFSET(0x1205B3F0)
+#define NODEGRAPH_GRAPHINPUTPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1205B400)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphInputPort_TypeDefinitionIndex = 63041;
+	inline static constexpr unsigned int GraphInputPort_TypeDefinitionIndex = 50844;
 
 	class GraphInputPort : public ::NodeGraph::GraphPort
 	{

@@ -4,7 +4,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int SerializationNodeDataReaderWriterConfig_TypeDefinitionIndex = 7441;
+	inline static constexpr unsigned int SerializationNodeDataReaderWriterConfig_TypeDefinitionIndex = 7446;
 
 	class SerializationNodeDataReaderWriterConfig : public ::System::Object
 	{

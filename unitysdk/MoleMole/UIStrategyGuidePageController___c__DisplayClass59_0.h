@@ -5,12 +5,12 @@
 namespace MoleMole { class UIStrategyGuideAvatarListItemRowWidgetController; }
 namespace MoleMole { class UIStrategyGuidePageController; }
 
-#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS59_0__CTOR_OFFSET UNITYSDK_OFFSET(0x185A4BF0)
-#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS59_0__REFRESHAVATARSELECTION_B__0_OFFSET UNITYSDK_OFFSET(0x185A4C00)
+#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS59_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18435470)
+#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS59_0__REFRESHAVATARSELECTION_B__0_OFFSET UNITYSDK_OFFSET(0x18435480)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuidePageController___c__DisplayClass59_0_TypeDefinitionIndex = 52237;
+	inline static constexpr unsigned int UIStrategyGuidePageController___c__DisplayClass59_0_TypeDefinitionIndex = 48658;
 
 	class UIStrategyGuidePageController___c__DisplayClass59_0 : public ::System::Object
 	{

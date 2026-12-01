@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int IRejectable_TypeDefinitionIndex = 32789;
+	inline static constexpr unsigned int IRejectable_TypeDefinitionIndex = 33697;
 
 	class IRejectable
 	{

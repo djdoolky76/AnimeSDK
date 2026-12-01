@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define OBJECTSANIMATIONBYCAMERA_VOLUMESETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0xFD98AA0)
+#define OBJECTSANIMATIONBYCAMERA_VOLUMESETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x14D5A0F0)
 
-inline static constexpr unsigned int ObjectsAnimationByCamera_VolumeSettings_TypeDefinitionIndex = 38922;
+inline static constexpr unsigned int ObjectsAnimationByCamera_VolumeSettings_TypeDefinitionIndex = 91015;
 
 class ObjectsAnimationByCamera_VolumeSettings : public ::System::Object
 {

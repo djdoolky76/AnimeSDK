@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_WAVEMONSTERINFODATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10D1E110)
+#define MOLEMOLE_FLOWCANVAS_NODES_WAVEMONSTERINFODATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12A97090)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int WaveMonsterInfoData_TypeDefinitionIndex = 88354;
+	inline static constexpr unsigned int WaveMonsterInfoData_TypeDefinitionIndex = 83015;
 
 	class WaveMonsterInfoData : public ::System::Object
 	{

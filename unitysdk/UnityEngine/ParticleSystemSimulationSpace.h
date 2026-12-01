@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemSimulationSpace_TypeDefinitionIndex = 7761;
+	inline static constexpr unsigned int ParticleSystemSimulationSpace_TypeDefinitionIndex = 7768;
 
 	enum class ParticleSystemSimulationSpace : ::System::Int32
 	{

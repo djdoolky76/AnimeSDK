@@ -4,12 +4,12 @@
 #include "unitysdk/Unity/Collections/Allocator.h"
 #include "unitysdk/Foundation/StateMachine/Machine.h"
 
-#define FOUNDATION_STATEMACHINE_MACHINECACHE_BUILD_OFFSET UNITYSDK_OFFSET(0x2000CBE0)
-#define FOUNDATION_STATEMACHINE_MACHINECACHE__CTOR_OFFSET UNITYSDK_OFFSET(0x2000CC40)
+#define FOUNDATION_STATEMACHINE_MACHINECACHE_BUILD_OFFSET UNITYSDK_OFFSET(0x217885B0)
+#define FOUNDATION_STATEMACHINE_MACHINECACHE__CTOR_OFFSET UNITYSDK_OFFSET(0x21788610)
 
 namespace Foundation::StateMachine
 {
-	inline static constexpr unsigned int MachineCache_TypeDefinitionIndex = 8954;
+	inline static constexpr unsigned int MachineCache_TypeDefinitionIndex = 8891;
 
 	class MachineCache : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 
 namespace NodeGraph { class NodeGraphBase; }
 
-#define NODEGRAPH_GRAPHNODEMACROOUTPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x114DE580)
+#define NODEGRAPH_GRAPHNODEMACROOUTPUT__CTOR_OFFSET UNITYSDK_OFFSET(0xC94B920)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphNodeMacroOutput_TypeDefinitionIndex = 50064;
+	inline static constexpr unsigned int GraphNodeMacroOutput_TypeDefinitionIndex = 53662;
 
 	class GraphNodeMacroOutput : public ::NodeGraph::GraphNodeBase
 	{

@@ -6,7 +6,7 @@ namespace Foundation::Geometry { template <typename T> class IBezierControlPoint
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int BezierControlPointWithPolicy_1_TypeDefinitionIndex = 8763;
+	inline static constexpr unsigned int BezierControlPointWithPolicy_1_TypeDefinitionIndex = 8795;
 
 	template <typename T>
 	struct alignas(8) BezierControlPointWithPolicy_1

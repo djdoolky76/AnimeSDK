@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class EDLAOJHICOE;
+class CBDIKLLFKGF;
 
-#define MOLEMOLE_ACTIVITYAVATARWDIGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C5A21F0)
+#define MOLEMOLE_ACTIVITYAVATARWDIGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x142A24F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityAvatarWdigetContext_TypeDefinitionIndex = 83217;
+	inline static constexpr unsigned int ActivityAvatarWdigetContext_TypeDefinitionIndex = 48493;
 
 	class ActivityAvatarWdigetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::EDLAOJHICOE* data; // 0x28
+		::CBDIKLLFKGF* data; // 0x28
 
 		::System::Void _ctor()
 		{

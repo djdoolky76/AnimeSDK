@@ -6,11 +6,11 @@ namespace MiHoYo::SDK::PC::OS { class DiscordAuthStatusExtension; }
 namespace MiHoYo::SDK::PC::OS { class EpicAuthStatusExtension; }
 namespace MiHoYo::SDK::PC::OS { class XboxAuthStatusExtension; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELAUTHSTATUSRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C46D6F0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELAUTHSTATUSRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D625CF0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelAuthStatusResult_TypeDefinitionIndex = 19893;
+	inline static constexpr unsigned int HoYoChannelAuthStatusResult_TypeDefinitionIndex = 20459;
 
 	class HoYoChannelAuthStatusResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{

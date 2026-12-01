@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_PlayerCleanupCachedData_TypeDefinitionIndex = 5557;
+	inline static constexpr unsigned int EarlyUpdate_PlayerCleanupCachedData_TypeDefinitionIndex = 5560;
 
 	struct alignas(4) EarlyUpdate_PlayerCleanupCachedData
 	{

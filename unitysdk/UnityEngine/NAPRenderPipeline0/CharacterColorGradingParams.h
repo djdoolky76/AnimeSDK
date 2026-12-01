@@ -8,7 +8,7 @@ namespace UnityEngine { class Texture; }
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int CharacterColorGradingParams_TypeDefinitionIndex = 5975;
+	inline static constexpr unsigned int CharacterColorGradingParams_TypeDefinitionIndex = 5978;
 
 	struct alignas(8) CharacterColorGradingParams
 	{

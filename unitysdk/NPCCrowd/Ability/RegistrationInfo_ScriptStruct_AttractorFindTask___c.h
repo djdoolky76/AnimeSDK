@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORFINDTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x106941B0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORFINDTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x106941F0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORFINDTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x10694200)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORFINDTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x10694260)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORFINDTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x117F0740)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORFINDTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x117F0780)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORFINDTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x117F0790)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORFINDTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x117F07F0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_AttractorFindTask___c_TypeDefinitionIndex = 63283;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_AttractorFindTask___c_TypeDefinitionIndex = 74701;
 
 	class RegistrationInfo_ScriptStruct_AttractorFindTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_AttractorFindTask___c_TypeDefinitionIndex)->GetStaticField(0x35C60);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_AttractorFindTask___c_TypeDefinitionIndex)->GetStaticField(0x38150);
 		}
 
 		static ::System::Void _cctor()

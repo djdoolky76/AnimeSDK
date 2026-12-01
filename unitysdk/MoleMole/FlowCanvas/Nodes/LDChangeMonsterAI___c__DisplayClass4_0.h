@@ -5,12 +5,12 @@
 
 namespace MoleMole::FlowCanvas::Nodes { class LDChangeMonsterAI; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEMONSTERAI___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1190B6E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEMONSTERAI___C__DISPLAYCLASS4_0__PROCESSCHANGEAI_B__0_OFFSET UNITYSDK_OFFSET(0x1190B6F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEMONSTERAI___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16E49F60)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEMONSTERAI___C__DISPLAYCLASS4_0__PROCESSCHANGEAI_B__0_OFFSET UNITYSDK_OFFSET(0x16E49F70)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDChangeMonsterAI___c__DisplayClass4_0_TypeDefinitionIndex = 90414;
+	inline static constexpr unsigned int LDChangeMonsterAI___c__DisplayClass4_0_TypeDefinitionIndex = 75905;
 
 	class LDChangeMonsterAI___c__DisplayClass4_0 : public ::System::Object
 	{

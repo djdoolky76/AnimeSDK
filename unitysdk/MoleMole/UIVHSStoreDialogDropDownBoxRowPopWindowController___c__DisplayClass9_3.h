@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIVHSStoreType02WidgetController; }
 
-#define MOLEMOLE_UIVHSSTOREDIALOGDROPDOWNBOXROWPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_3__CTOR_OFFSET UNITYSDK_OFFSET(0x13B248B0)
-#define MOLEMOLE_UIVHSSTOREDIALOGDROPDOWNBOXROWPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_3__INITSELECTTYPE_B__8_OFFSET UNITYSDK_OFFSET(0x13B248C0)
+#define MOLEMOLE_UIVHSSTOREDIALOGDROPDOWNBOXROWPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_3__CTOR_OFFSET UNITYSDK_OFFSET(0x172E15A0)
+#define MOLEMOLE_UIVHSSTOREDIALOGDROPDOWNBOXROWPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_3__INITSELECTTYPE_B__8_OFFSET UNITYSDK_OFFSET(0x172E15B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVHSStoreDialogDropDownBoxRowPopWindowController___c__DisplayClass9_3_TypeDefinitionIndex = 43569;
+	inline static constexpr unsigned int UIVHSStoreDialogDropDownBoxRowPopWindowController___c__DisplayClass9_3_TypeDefinitionIndex = 89721;
 
 	template <typename T1, typename T2, typename T3>
 	class UIVHSStoreDialogDropDownBoxRowPopWindowController___c__DisplayClass9_3 : public ::System::Object

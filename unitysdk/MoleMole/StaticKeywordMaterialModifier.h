@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LGBIMGEFJCE.h"
+#include "unitysdk/CFEGNBAOJOH.h"
 #include "unitysdk/System/ValueType.h"
 
-class MOELDGPPDPM;
+class FMNFIBPJCPA;
 namespace MoleMole { class MonoRenderHandler; }
 namespace System { class String; }
 
-#define MOLEMOLE_STATICKEYWORDMATERIALMODIFIER_NMBJIKEJKCK_OFFSET UNITYSDK_OFFSET(0x7E8A00)
-#define MOLEMOLE_STATICKEYWORDMATERIALMODIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x7E89F0)
+#define MOLEMOLE_STATICKEYWORDMATERIALMODIFIER_HAICBGJDCMB_OFFSET UNITYSDK_OFFSET(0x882B20)
+#define MOLEMOLE_STATICKEYWORDMATERIALMODIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x882B10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int StaticKeywordMaterialModifier_TypeDefinitionIndex = 58576;
+	inline static constexpr unsigned int StaticKeywordMaterialModifier_TypeDefinitionIndex = 69978;
 
 	struct alignas(8) StaticKeywordMaterialModifier
 	{
@@ -20,14 +20,14 @@ namespace MoleMole
 		::System::Boolean enable; // 0x18
 		::System::Boolean value; // 0x19
 
-		::System::Void _ctor(::System::String* ENODHLBGNJH)
+		::System::Void _ctor(::System::String* KNILLIAAPII)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICKEYWORDMATERIALMODIFIER__CTOR_OFFSET))(this, ENODHLBGNJH);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICKEYWORDMATERIALMODIFIER__CTOR_OFFSET))(this, KNILLIAAPII);
 		}
 
-		::MOELDGPPDPM* NMBJIKEJKCK(::LGBIMGEFJCE MDLHJONGOPK, ::MoleMole::MonoRenderHandler* AOKHOHCJNFJ)
+		::FMNFIBPJCPA* HAICBGJDCMB(::CFEGNBAOJOH AFGEEPFCAAK, ::MoleMole::MonoRenderHandler* AHNPJOCMLEI)
 		{
-			return ((::MOELDGPPDPM*(*)(::PVOID, ::LGBIMGEFJCE, ::MoleMole::MonoRenderHandler*))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICKEYWORDMATERIALMODIFIER_NMBJIKEJKCK_OFFSET))(this, MDLHJONGOPK, AOKHOHCJNFJ);
+			return ((::FMNFIBPJCPA*(*)(::PVOID, ::CFEGNBAOJOH, ::MoleMole::MonoRenderHandler*))((::PBYTE)hIl2Cpp + MOLEMOLE_STATICKEYWORDMATERIALMODIFIER_HAICBGJDCMB_OFFSET))(this, AFGEEPFCAAK, AHNPJOCMLEI);
 		}
 	};
 }

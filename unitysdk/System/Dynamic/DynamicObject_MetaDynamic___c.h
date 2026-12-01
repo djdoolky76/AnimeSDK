@@ -9,12 +9,12 @@ namespace System::Dynamic { class DynamicObject_MetaDynamic; }
 namespace System::Dynamic { class GetMemberBinder; }
 namespace System::Dynamic { class UnaryOperationBinder; }
 
-#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__BINDCONVERT_B__5_0_OFFSET UNITYSDK_OFFSET(0x1FB581E0)
-#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__BINDDELETEMEMBER_B__4_0_OFFSET UNITYSDK_OFFSET(0x1FB581B0)
-#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__BINDGETMEMBER_B__2_0_OFFSET UNITYSDK_OFFSET(0x1FB58190)
-#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__BINDUNARYOPERATION_B__10_0_OFFSET UNITYSDK_OFFSET(0x1FB58210)
-#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB58140)
-#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB58180)
+#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__BINDCONVERT_B__5_0_OFFSET UNITYSDK_OFFSET(0x212B1910)
+#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__BINDDELETEMEMBER_B__4_0_OFFSET UNITYSDK_OFFSET(0x212B18E0)
+#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__BINDGETMEMBER_B__2_0_OFFSET UNITYSDK_OFFSET(0x212B18C0)
+#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__BINDUNARYOPERATION_B__10_0_OFFSET UNITYSDK_OFFSET(0x212B1940)
+#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x212B1870)
+#define SYSTEM_DYNAMIC_DYNAMICOBJECT_METADYNAMIC___C__CTOR_OFFSET UNITYSDK_OFFSET(0x212B18B0)
 
 namespace System::Dynamic
 {
@@ -23,23 +23,23 @@ namespace System::Dynamic
 	class DynamicObject_MetaDynamic___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Object** StaticGet___9__10_0()
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DynamicObject_MetaDynamic___c_TypeDefinitionIndex)->GetStaticField(0x3FF0);
 		}
-		static ::System::Object** StaticGet___9__5_0()
+		static ::System::Object** StaticGet___9__4_0()
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DynamicObject_MetaDynamic___c_TypeDefinitionIndex)->GetStaticField(0x3FF8);
 		}
-		static ::System::Object** StaticGet___9__10_0()
+		static ::System::Object** StaticGet___9__2_0()
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DynamicObject_MetaDynamic___c_TypeDefinitionIndex)->GetStaticField(0x4000);
 		}
-		static ::System::Object** StaticGet___9__2_0()
+		static ::System::Object** StaticGet___9()
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DynamicObject_MetaDynamic___c_TypeDefinitionIndex)->GetStaticField(0x4008);
 		}
-		static ::System::Object** StaticGet___9__4_0()
+		static ::System::Object** StaticGet___9__5_0()
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DynamicObject_MetaDynamic___c_TypeDefinitionIndex)->GetStaticField(0x4010);
 		}

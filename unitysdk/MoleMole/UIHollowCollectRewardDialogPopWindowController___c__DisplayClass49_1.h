@@ -4,12 +4,12 @@
 
 namespace MoleMole { class NotificationBadge; }
 
-#define MOLEMOLE_UIHOLLOWCOLLECTREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS49_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17C34150)
-#define MOLEMOLE_UIHOLLOWCOLLECTREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS49_1__INITTAB_B__0_OFFSET UNITYSDK_OFFSET(0x17C34160)
+#define MOLEMOLE_UIHOLLOWCOLLECTREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS49_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1880FA30)
+#define MOLEMOLE_UIHOLLOWCOLLECTREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS49_1__INITTAB_B__0_OFFSET UNITYSDK_OFFSET(0x1880FA40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCollectRewardDialogPopWindowController___c__DisplayClass49_1_TypeDefinitionIndex = 53147;
+	inline static constexpr unsigned int UIHollowCollectRewardDialogPopWindowController___c__DisplayClass49_1_TypeDefinitionIndex = 73308;
 
 	template <typename T>
 	class UIHollowCollectRewardDialogPopWindowController___c__DisplayClass49_1 : public ::System::Object

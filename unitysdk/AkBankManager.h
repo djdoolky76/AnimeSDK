@@ -7,27 +7,27 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AKBANKMANAGER_DOUNLOADBANKS_OFFSET UNITYSDK_OFFSET(0x1FFD0E70)
-#define AKBANKMANAGER_LOADBANKASYNC_OFFSET UNITYSDK_OFFSET(0x1FFD17B0)
-#define AKBANKMANAGER_LOADBANK_OFFSET UNITYSDK_OFFSET(0x1FFD1390)
-#define AKBANKMANAGER_LOADINITBANK_OFFSET UNITYSDK_OFFSET(0x1FFD1120)
-#define AKBANKMANAGER_RESET_OFFSET UNITYSDK_OFFSET(0x1FFD1000)
-#define AKBANKMANAGER_UNLOADBANK_OFFSET UNITYSDK_OFFSET(0x1FFD1BA0)
-#define AKBANKMANAGER_UNLOADINITBANK_OFFSET UNITYSDK_OFFSET(0x1FFD12A0)
-#define AKBANKMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFD1E00)
+#define AKBANKMANAGER_DOUNLOADBANKS_OFFSET UNITYSDK_OFFSET(0x21749000)
+#define AKBANKMANAGER_LOADBANKASYNC_OFFSET UNITYSDK_OFFSET(0x21749940)
+#define AKBANKMANAGER_LOADBANK_OFFSET UNITYSDK_OFFSET(0x21749520)
+#define AKBANKMANAGER_LOADINITBANK_OFFSET UNITYSDK_OFFSET(0x217492B0)
+#define AKBANKMANAGER_RESET_OFFSET UNITYSDK_OFFSET(0x21749190)
+#define AKBANKMANAGER_UNLOADBANK_OFFSET UNITYSDK_OFFSET(0x21749D30)
+#define AKBANKMANAGER_UNLOADINITBANK_OFFSET UNITYSDK_OFFSET(0x21749430)
+#define AKBANKMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x21749F90)
 
-inline static constexpr unsigned int AkBankManager_TypeDefinitionIndex = 33224;
+inline static constexpr unsigned int AkBankManager_TypeDefinitionIndex = 34132;
 
 class AkBankManager : public ::System::Object
 {
 public:
 	static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_BanksToUnload()
 	{
-		return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AkBankManager_TypeDefinitionIndex)->GetStaticField(0x29DB0);
+		return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AkBankManager_TypeDefinitionIndex)->GetStaticField(0x2B1A0);
 	}
 	static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>** StaticGet_m_BankHandles()
 	{
-		return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AkBankManager_TypeDefinitionIndex)->GetStaticField(0x29DB8);
+		return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AkBankManager_TypeDefinitionIndex)->GetStaticField(0x2B1A8);
 	}
 
 	static ::System::Void _cctor()

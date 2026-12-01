@@ -1,19 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MLGOKCHMCPO.h"
+#include "unitysdk/HOGMFLIBMLK.h"
 #include "unitysdk/System/ValueType.h"
 
-class ANOKJGCCGAO;
-class FLDPBAPLICI;
+class CNMGONAFCOM;
+class HALJDHEKNFG;
+namespace Foundation::ViewObject { class ViewObjectComponentInjection; }
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ExtraGroupMemberBuildData_TypeDefinitionIndex = 42895;
+	inline static constexpr unsigned int ExtraGroupMemberBuildData_TypeDefinitionIndex = 88982;
 
 	struct alignas(8) ExtraGroupMemberBuildData
 	{
-		::ANOKJGCCGAO* MemberConfig; // 0x10
-		::FLDPBAPLICI* ViewObjectConfig; // 0x18
-		::MLGOKCHMCPO EntitySpawnPolicy; // 0x20
+		::HALJDHEKNFG* MemberConfig; // 0x10
+		::CNMGONAFCOM* ViewObjectConfig; // 0x18
+		::Foundation::ViewObject::ViewObjectComponentInjection* InjectedComponents; // 0x20
+		::HOGMFLIBMLK EntitySpawnPolicy; // 0x28
 	};
 }

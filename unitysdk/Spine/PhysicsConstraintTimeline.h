@@ -8,12 +8,12 @@ namespace Spine { class Event; }
 namespace Spine { class Skeleton; }
 namespace Spine { template <typename T> class ExposedList_1; }
 
-#define SPINE_PHYSICSCONSTRAINTTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x1FE5C0F0)
-#define SPINE_PHYSICSCONSTRAINTTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE5C060)
+#define SPINE_PHYSICSCONSTRAINTTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x215C5CB0)
+#define SPINE_PHYSICSCONSTRAINTTIMELINE__CTOR_OFFSET UNITYSDK_OFFSET(0x215C5C20)
 
 namespace Spine
 {
-	inline static constexpr unsigned int PhysicsConstraintTimeline_TypeDefinitionIndex = 32933;
+	inline static constexpr unsigned int PhysicsConstraintTimeline_TypeDefinitionIndex = 33841;
 
 	class PhysicsConstraintTimeline : public ::Spine::ConstraintTimeline1
 	{

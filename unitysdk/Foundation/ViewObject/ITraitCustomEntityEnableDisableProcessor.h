@@ -3,7 +3,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ITraitCustomEntityEnableDisableProcessor_TypeDefinitionIndex = 54102;
+	inline static constexpr unsigned int ITraitCustomEntityEnableDisableProcessor_TypeDefinitionIndex = 55019;
 
 	class ITraitCustomEntityEnableDisableProcessor
 	{

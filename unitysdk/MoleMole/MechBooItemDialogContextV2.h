@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/MechBooItemDialogContext.h"
 
-class ADEJAGFCBHK;
+class BAMNBJMCMFE;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV2_GETPARTBUILDLIST_OFFSET UNITYSDK_OFFSET(0x14672480)
-#define MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV2_OVERRIDETABTITLE_OFFSET UNITYSDK_OFFSET(0x146725A0)
-#define MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV2__CTOR_OFFSET UNITYSDK_OFFSET(0x146726E0)
+#define MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV2_GETPARTBUILDLIST_OFFSET UNITYSDK_OFFSET(0x1648D680)
+#define MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV2_OVERRIDETABTITLE_OFFSET UNITYSDK_OFFSET(0x1648D7A0)
+#define MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV2__CTOR_OFFSET UNITYSDK_OFFSET(0x1648D8F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MechBooItemDialogContextV2_TypeDefinitionIndex = 88338;
+	inline static constexpr unsigned int MechBooItemDialogContextV2_TypeDefinitionIndex = 66781;
 
 	class MechBooItemDialogContextV2 : public ::MoleMole::MechBooItemDialogContext
 	{
@@ -26,9 +26,9 @@ namespace MoleMole
 			return ((::System::Collections::Generic::List_1<::System::Int32>*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV2_GETPARTBUILDLIST_OFFSET))(this, tabId);
 		}
 
-		::System::Void OverrideTabTitle(::System::Int32 tabId, ::ADEJAGFCBHK* tab)
+		::System::Void OverrideTabTitle(::System::Int32 tabId, ::BAMNBJMCMFE* tab)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::ADEJAGFCBHK*))((::PBYTE)hIl2Cpp + MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV2_OVERRIDETABTITLE_OFFSET))(this, tabId, tab);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::BAMNBJMCMFE*))((::PBYTE)hIl2Cpp + MOLEMOLE_MECHBOOITEMDIALOGCONTEXTV2_OVERRIDETABTITLE_OFFSET))(this, tabId, tab);
 		}
 	};
 }

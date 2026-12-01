@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickSequencer_1_Scheduler___c__DisplayClass14_0_TypeDefinitionIndex = 8805;
+	inline static constexpr unsigned int TickSequencer_1_Scheduler___c__DisplayClass14_0_TypeDefinitionIndex = 8919;
 
 	template <typename T>
 	struct alignas(4) TickSequencer_1_Scheduler___c__DisplayClass14_0

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/UIElements/CallbackPhase.h"
 
-#define UNITYENGINE_UIELEMENTS_EVENTCALLBACKFUNCTORBASE_GET_PHASE_OFFSET UNITYSDK_OFFSET(0x1D5AC090)
+#define UNITYENGINE_UIELEMENTS_EVENTCALLBACKFUNCTORBASE_GET_PHASE_OFFSET UNITYSDK_OFFSET(0x1EC60770)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int EventCallbackFunctorBase_TypeDefinitionIndex = 27528;
+	inline static constexpr unsigned int EventCallbackFunctorBase_TypeDefinitionIndex = 28422;
 
 	class EventCallbackFunctorBase : public ::System::Object
 	{

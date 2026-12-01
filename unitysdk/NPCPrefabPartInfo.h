@@ -4,9 +4,9 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCPREFABPARTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x114DC6F0)
+#define NPCPREFABPARTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xC943960)
 
-inline static constexpr unsigned int NPCPrefabPartInfo_TypeDefinitionIndex = 88769;
+inline static constexpr unsigned int NPCPrefabPartInfo_TypeDefinitionIndex = 75489;
 
 class NPCPrefabPartInfo : public ::System::Object
 {

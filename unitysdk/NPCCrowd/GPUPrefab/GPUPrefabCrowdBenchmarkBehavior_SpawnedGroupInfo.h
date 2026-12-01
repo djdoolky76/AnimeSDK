@@ -6,18 +6,18 @@ namespace NPCCrowd::GPUPrefab { class MonoNPCCrowdGPUGroupController; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define NPCCROWD_GPUPREFAB_GPUPREFABCROWDBENCHMARKBEHAVIOR_SPAWNEDGROUPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xB2F15F0)
+#define NPCCROWD_GPUPREFAB_GPUPREFABCROWDBENCHMARKBEHAVIOR_SPAWNEDGROUPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x108C4E30)
 
 namespace NPCCrowd::GPUPrefab
 {
-	inline static constexpr unsigned int GPUPrefabCrowdBenchmarkBehavior_SpawnedGroupInfo_TypeDefinitionIndex = 73805;
+	inline static constexpr unsigned int GPUPrefabCrowdBenchmarkBehavior_SpawnedGroupInfo_TypeDefinitionIndex = 92631;
 
 	class GPUPrefabCrowdBenchmarkBehavior_SpawnedGroupInfo : public ::System::Object
 	{
 	public:
-		::NPCCrowd::GPUPrefab::MonoNPCCrowdGPUGroupController* controller; // 0x10
-		::System::String* sourceName; // 0x18
-		::UnityEngine::GameObject* instanceRoot; // 0x20
+		::System::String* sourceName; // 0x10
+		::UnityEngine::GameObject* instanceRoot; // 0x18
+		::NPCCrowd::GPUPrefab::MonoNPCCrowdGPUGroupController* controller; // 0x20
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace Foundation::StateMachine
 {
-	inline static constexpr unsigned int StateType_TypeDefinitionIndex = 9021;
+	inline static constexpr unsigned int StateType_TypeDefinitionIndex = 9132;
 
 	enum class StateType : ::System::Byte
 	{

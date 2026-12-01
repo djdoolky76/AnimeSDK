@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define BATTLERECORDGMUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x10E25700)
+#define BATTLERECORDGMUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x1B576820)
 
-inline static constexpr unsigned int BattleRecordGMUtils_TypeDefinitionIndex = 63662;
+inline static constexpr unsigned int BattleRecordGMUtils_TypeDefinitionIndex = 89608;
 
 class BattleRecordGMUtils : public ::UnityEngine::MonoBehaviour
 {

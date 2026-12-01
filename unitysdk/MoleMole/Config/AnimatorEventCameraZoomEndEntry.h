@@ -7,12 +7,12 @@
 namespace MoleMole::Config { class AnimatorEvent; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTCAMERAZOOMENDENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x174EAD50)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTCAMERAZOOMENDENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x174EADD0)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTCAMERAZOOMENDENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x1BE8BD90)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTCAMERAZOOMENDENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE8BE10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventCameraZoomEndEntry_TypeDefinitionIndex = 50750;
+	inline static constexpr unsigned int AnimatorEventCameraZoomEndEntry_TypeDefinitionIndex = 68163;
 
 	class AnimatorEventCameraZoomEndEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{

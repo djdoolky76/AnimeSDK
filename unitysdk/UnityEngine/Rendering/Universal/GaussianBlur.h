@@ -4,11 +4,11 @@
 
 namespace UnityEngine::NAPRenderPipeline0 { class BoolParameter; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_GAUSSIANBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1E15A670)
+#define UNITYENGINE_RENDERING_UNIVERSAL_GAUSSIANBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C5340)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GaussianBlur_TypeDefinitionIndex = 26215;
+	inline static constexpr unsigned int GaussianBlur_TypeDefinitionIndex = 27674;
 
 	class GaussianBlur : public ::UnityEngine::NAPRenderPipeline0::GaussianBlur_NativeSRP
 	{

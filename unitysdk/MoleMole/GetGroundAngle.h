@@ -4,22 +4,22 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 #include "unitysdk/UnityEngine/RaycastHit.h"
 
-class GEIHCPAOKKK;
+class NPMDJLIFFLE;
 namespace BehaviorDesigner::Runtime { class SharedFloat; }
 namespace BehaviorDesigner::Runtime { class SharedString; }
 namespace MoleMole { class SharedGameEntity; }
 namespace System { class String; }
 
-#define MOLEMOLE_GETGROUNDANGLE_FILTERRAYCASTBYDISTANCEANDTAG_OFFSET UNITYSDK_OFFSET(0x14AECC60)
-#define MOLEMOLE_GETGROUNDANGLE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x14AEBE80)
-#define MOLEMOLE_GETGROUNDANGLE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14AEC0F0)
-#define MOLEMOLE_GETGROUNDANGLE__CTOR_OFFSET UNITYSDK_OFFSET(0x14AED180)
-#define MOLEMOLE_GETGROUNDANGLE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x14AED220)
-#define MOLEMOLE_GETGROUNDANGLE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14AED2B0)
+#define MOLEMOLE_GETGROUNDANGLE_FILTERRAYCASTBYDISTANCEANDTAG_OFFSET UNITYSDK_OFFSET(0x13D14620)
+#define MOLEMOLE_GETGROUNDANGLE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13D13840)
+#define MOLEMOLE_GETGROUNDANGLE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x13D13AB0)
+#define MOLEMOLE_GETGROUNDANGLE__CTOR_OFFSET UNITYSDK_OFFSET(0x13D14B40)
+#define MOLEMOLE_GETGROUNDANGLE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13D14BE0)
+#define MOLEMOLE_GETGROUNDANGLE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x13D14C70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GetGroundAngle_TypeDefinitionIndex = 59864;
+	inline static constexpr unsigned int GetGroundAngle_TypeDefinitionIndex = 44395;
 
 	class GetGroundAngle : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
@@ -27,7 +27,7 @@ namespace MoleMole
 		::BehaviorDesigner::Runtime::SharedString* StartPosition; // 0x58
 		::BehaviorDesigner::Runtime::SharedFloat* StoreResult; // 0x60
 		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x68
-		::GEIHCPAOKKK* modelComponent; // 0x70
+		::NPMDJLIFFLE* modelComponent; // 0x70
 		::System::Single DEFAULT_RAYCAST_LENGTH; // 0x78
 
 		::System::Void _ctor()

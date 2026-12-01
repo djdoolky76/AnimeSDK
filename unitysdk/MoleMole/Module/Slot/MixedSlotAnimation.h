@@ -5,11 +5,11 @@
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class AnimationClip; }
 
-#define MOLEMOLE_MODULE_SLOT_MIXEDSLOTANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1042FF20)
+#define MOLEMOLE_MODULE_SLOT_MIXEDSLOTANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1187F1E0)
 
 namespace MoleMole::Module::Slot
 {
-	inline static constexpr unsigned int MixedSlotAnimation_TypeDefinitionIndex = 85428;
+	inline static constexpr unsigned int MixedSlotAnimation_TypeDefinitionIndex = 39862;
 
 	class MixedSlotAnimation : public ::UnityEngine::MonoBehaviour
 	{

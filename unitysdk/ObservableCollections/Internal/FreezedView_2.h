@@ -11,7 +11,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace ObservableCollections::Internal
 {
-	inline static constexpr unsigned int FreezedView_2_TypeDefinitionIndex = 28134;
+	inline static constexpr unsigned int FreezedView_2_TypeDefinitionIndex = 29109;
 
 	template <typename T1, typename T2>
 	class FreezedView_2 : public ::System::Object

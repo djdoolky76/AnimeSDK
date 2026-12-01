@@ -2,49 +2,49 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BPKHADAMILM;
+class HNLPMOGFILH;
 namespace System { class Action; }
 namespace System { template <typename T> class Comparison_1; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__APPENDBUILDINGWISHITEMS_B__86_0_OFFSET UNITYSDK_OFFSET(0x18C137E0)
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18C13790)
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18C137D0)
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__ONCLICKSHOPBTN02_B__156_0_OFFSET UNITYSDK_OFFSET(0x18C13BF0)
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTNORMALBYSTATUS_B__96_0_OFFSET UNITYSDK_OFFSET(0x18C137F0)
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTSEASONQUESTLIST_B__100_0_OFFSET UNITYSDK_OFFSET(0x18C13B80)
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTWEEKLYQUESTLIST_B__99_0_OFFSET UNITYSDK_OFFSET(0x18C13B00)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__APPENDBUILDINGWISHITEMS_B__81_0_OFFSET UNITYSDK_OFFSET(0x1B1A7810)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B1A77C0)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1B1A7800)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__ONCLICKSHOPBTN02_B__151_0_OFFSET UNITYSDK_OFFSET(0x1B1A7B70)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTNORMALBYSTATUS_B__91_0_OFFSET UNITYSDK_OFFSET(0x1B1A7820)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTSEASONQUESTLIST_B__95_0_OFFSET UNITYSDK_OFFSET(0x1B1A7AC0)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTWEEKLYQUESTLIST_B__94_0_OFFSET UNITYSDK_OFFSET(0x1B1A79C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex = 51354;
+	inline static constexpr unsigned int UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex = 53830;
 
 	class UIZenkovDelegateBoardPageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::BPKHADAMILM*>** StaticGet___9__100_0()
+		static ::System::Action** StaticGet___9__151_0()
 		{
-			return (::System::Comparison_1<::BPKHADAMILM*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AE60);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E10);
+		}
+		static ::System::Comparison_1<::HNLPMOGFILH*>** StaticGet___9__95_0()
+		{
+			return (::System::Comparison_1<::HNLPMOGFILH*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E18);
+		}
+		static ::System::Comparison_1<::HNLPMOGFILH*>** StaticGet___9__91_0()
+		{
+			return (::System::Comparison_1<::HNLPMOGFILH*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E20);
+		}
+		static ::System::Comparison_1<::HNLPMOGFILH*>** StaticGet___9__94_0()
+		{
+			return (::System::Comparison_1<::HNLPMOGFILH*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E28);
+		}
+		static ::System::Predicate_1<::HNLPMOGFILH*>** StaticGet___9__81_0()
+		{
+			return (::System::Predicate_1<::HNLPMOGFILH*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E30);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AE68);
-		}
-		static ::System::Comparison_1<::BPKHADAMILM*>** StaticGet___9__99_0()
-		{
-			return (::System::Comparison_1<::BPKHADAMILM*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AE70);
-		}
-		static ::System::Action** StaticGet___9__156_0()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AE78);
-		}
-		static ::System::Predicate_1<::BPKHADAMILM*>** StaticGet___9__86_0()
-		{
-			return (::System::Predicate_1<::BPKHADAMILM*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AE80);
-		}
-		static ::System::Comparison_1<::BPKHADAMILM*>** StaticGet___9__96_0()
-		{
-			return (::System::Comparison_1<::BPKHADAMILM*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AE88);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovDelegateBoardPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E38);
 		}
 
 		static ::System::Void _cctor()
@@ -57,29 +57,29 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _AppendBuildingWishItems_b__86_0(::BPKHADAMILM* d)
+		::System::Boolean _AppendBuildingWishItems_b__81_0(::HNLPMOGFILH* d)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::BPKHADAMILM*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__APPENDBUILDINGWISHITEMS_B__86_0_OFFSET))(this, d);
+			return ((::System::Boolean(*)(::PVOID, ::HNLPMOGFILH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__APPENDBUILDINGWISHITEMS_B__81_0_OFFSET))(this, d);
 		}
 
-		::System::Int32 _SortNormalByStatus_b__96_0(::BPKHADAMILM* a, ::BPKHADAMILM* b)
+		::System::Int32 _SortNormalByStatus_b__91_0(::HNLPMOGFILH* a, ::HNLPMOGFILH* b)
 		{
-			return ((::System::Int32(*)(::PVOID, ::BPKHADAMILM*, ::BPKHADAMILM*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTNORMALBYSTATUS_B__96_0_OFFSET))(this, a, b);
+			return ((::System::Int32(*)(::PVOID, ::HNLPMOGFILH*, ::HNLPMOGFILH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTNORMALBYSTATUS_B__91_0_OFFSET))(this, a, b);
 		}
 
-		::System::Int32 _SortWeeklyQuestList_b__99_0(::BPKHADAMILM* a, ::BPKHADAMILM* b)
+		::System::Int32 _SortWeeklyQuestList_b__94_0(::HNLPMOGFILH* a, ::HNLPMOGFILH* b)
 		{
-			return ((::System::Int32(*)(::PVOID, ::BPKHADAMILM*, ::BPKHADAMILM*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTWEEKLYQUESTLIST_B__99_0_OFFSET))(this, a, b);
+			return ((::System::Int32(*)(::PVOID, ::HNLPMOGFILH*, ::HNLPMOGFILH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTWEEKLYQUESTLIST_B__94_0_OFFSET))(this, a, b);
 		}
 
-		::System::Int32 _SortSeasonQuestList_b__100_0(::BPKHADAMILM* a, ::BPKHADAMILM* b)
+		::System::Int32 _SortSeasonQuestList_b__95_0(::HNLPMOGFILH* a, ::HNLPMOGFILH* b)
 		{
-			return ((::System::Int32(*)(::PVOID, ::BPKHADAMILM*, ::BPKHADAMILM*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTSEASONQUESTLIST_B__100_0_OFFSET))(this, a, b);
+			return ((::System::Int32(*)(::PVOID, ::HNLPMOGFILH*, ::HNLPMOGFILH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__SORTSEASONQUESTLIST_B__95_0_OFFSET))(this, a, b);
 		}
 
-		::System::Void _OnClickShopBtn02_b__156_0()
+		::System::Void _OnClickShopBtn02_b__151_0()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__ONCLICKSHOPBTN02_B__156_0_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__ONCLICKSHOPBTN02_B__151_0_OFFSET))(this);
 		}
 	};
 }

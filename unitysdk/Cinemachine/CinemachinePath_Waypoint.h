@@ -5,7 +5,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachinePath_Waypoint_TypeDefinitionIndex = 34219;
+	inline static constexpr unsigned int CinemachinePath_Waypoint_TypeDefinitionIndex = 35127;
 
 	struct alignas(4) CinemachinePath_Waypoint
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187CAFF0)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A60CA00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainPageContext_TypeDefinitionIndex = 57034;
+	inline static constexpr unsigned int UIHollowMainPageContext_TypeDefinitionIndex = 72973;
 
 	class UIHollowMainPageContext : public ::MoleMole::UIControllerContextBase
 	{

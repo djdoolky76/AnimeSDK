@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_MONOEFFECT_TAGGOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x180FA080)
+#define MOLEMOLE_MONOEFFECT_TAGGOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD4CA60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffect_TagGoConfig_TypeDefinitionIndex = 89489;
+	inline static constexpr unsigned int MonoEffect_TagGoConfig_TypeDefinitionIndex = 77522;
 
 	class MonoEffect_TagGoConfig : public ::System::Object
 	{

@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class DOJFNBKAOMN;
+class MDFLGPNNMGE;
 
-#define MOLEMOLE_UIGACHAITEMWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18026BA0)
+#define MOLEMOLE_UIGACHAITEMWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA14C50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaItemWidgetContext_TypeDefinitionIndex = 85354;
+	inline static constexpr unsigned int UIGachaItemWidgetContext_TypeDefinitionIndex = 63015;
 
 	class UIGachaItemWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::DOJFNBKAOMN* Item; // 0x28
+		::MDFLGPNNMGE* Item; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -5,12 +5,12 @@
 namespace MoleMole { class ChessEntity; }
 namespace MoleMole::FlowCanvas { class HackShardedInfo; }
 
-#define MOLEMOLE_FLOWCANVAS_HACKMODIFY_MODIFY_OFFSET UNITYSDK_OFFSET(0x12446450)
-#define MOLEMOLE_FLOWCANVAS_HACKMODIFY__CTOR_OFFSET UNITYSDK_OFFSET(0x12446530)
+#define MOLEMOLE_FLOWCANVAS_HACKMODIFY_MODIFY_OFFSET UNITYSDK_OFFSET(0x147BE3A0)
+#define MOLEMOLE_FLOWCANVAS_HACKMODIFY__CTOR_OFFSET UNITYSDK_OFFSET(0x147BE480)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int HackModify_TypeDefinitionIndex = 51883;
+	inline static constexpr unsigned int HackModify_TypeDefinitionIndex = 47670;
 
 	class HackModify : public ::System::Object
 	{

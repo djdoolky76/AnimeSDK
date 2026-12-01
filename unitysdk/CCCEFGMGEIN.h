@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JAIDAAPFAGC.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+
+class CBLMHFEDBMB;
+class DKCKLFPAHEL;
+class KLEAOGNADDK;
+class NAKBMNEBOEM;
+namespace System { class String; }
+template <typename T> class PALBHFKANAL_1;
+
+#define CCCEFGMGEIN_BHFHBKGLGOL_OFFSET UNITYSDK_OFFSET(0x1B58CC00)
+#define CCCEFGMGEIN_BNAEBGCGAEL_OFFSET UNITYSDK_OFFSET(0x1B58D340)
+#define CCCEFGMGEIN_JACLADOPDJL_OFFSET UNITYSDK_OFFSET(0x1B58CAB0)
+#define CCCEFGMGEIN_LNNGJAIFIPB_OFFSET UNITYSDK_OFFSET(0x1B58CE00)
+#define CCCEFGMGEIN_PDNGCECNDCF_OFFSET UNITYSDK_OFFSET(0x1B58D2B0)
+#define CCCEFGMGEIN__CTOR_OFFSET UNITYSDK_OFFSET(0x1B58D0E0)
+
+inline static constexpr unsigned int CCCEFGMGEIN_TypeDefinitionIndex = 90781;
+
+class CCCEFGMGEIN : public ::JAIDAAPFAGC
+{
+public:
+	::PALBHFKANAL_1<::System::Boolean>* LENEHCAPFBL; // 0x18
+	::PALBHFKANAL_1<::System::String*>* FGMOOPCDOFJ; // 0x20
+	::NAKBMNEBOEM* JKPDNGBDLHP; // 0x28
+	::CBLMHFEDBMB* IKCDBHBGBNL; // 0x30
+	::KLEAOGNADDK* CODNAKKAIEC; // 0x38
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CCCEFGMGEIN__CTOR_OFFSET))(this);
+	}
+
+	::System::Void JACLADOPDJL(::DKCKLFPAHEL* EHBFHJGNBCB)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKCKLFPAHEL*))((::PBYTE)hIl2Cpp + CCCEFGMGEIN_JACLADOPDJL_OFFSET))(this, EHBFHJGNBCB);
+	}
+
+	::System::Void BHFHBKGLGOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CCCEFGMGEIN_BHFHBKGLGOL_OFFSET))(this);
+	}
+
+	::System::Void LNNGJAIFIPB(::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + CCCEFGMGEIN_LNNGJAIFIPB_OFFSET))(this, AADBGMDGJPB);
+	}
+
+	::System::Void PDNGCECNDCF(::DKCKLFPAHEL* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKCKLFPAHEL*))((::PBYTE)hIl2Cpp + CCCEFGMGEIN_PDNGCECNDCF_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void BNAEBGCGAEL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CCCEFGMGEIN_BNAEBGCGAEL_OFFSET))(this);
+	}
+};

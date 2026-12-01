@@ -7,39 +7,39 @@ namespace UnrealTypes { class PropertyParamsBase; }
 namespace UnrealTypes { class ScriptStruct; }
 namespace UnrealTypes { class StructParams; }
 
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1EBC4EA0)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBC4990)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1F9724D0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGVALUEFLOATTASK__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F971FC0)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex = 56320;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex = 44231;
 
 	class RegistrationInfo_ScriptStruct_DebugLogValueFloatTask : public ::System::Object
 	{
 	public:
 		static ::UnrealTypes::BoolPropertyParams** StaticGet_Property_LogOnTick()
 		{
-			return (::UnrealTypes::BoolPropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x3D030);
-		}
-		static ::Il2CppArray<::UnrealTypes::PropertyParamsBase*>** StaticGet_Properties()
-		{
-			return (::Il2CppArray<::UnrealTypes::PropertyParamsBase*>**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x3D038);
-		}
-		static ::UnrealTypes::ScriptStruct** StaticGet_ScriptStruct()
-		{
-			return (::UnrealTypes::ScriptStruct**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x3D040);
+			return (::UnrealTypes::BoolPropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x40140);
 		}
 		static ::UnrealTypes::BoolPropertyParams** StaticGet_Property_LogOnExit()
 		{
-			return (::UnrealTypes::BoolPropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x3D048);
-		}
-		static ::UnrealTypes::BoolPropertyParams** StaticGet_Property_LogOnEnter()
-		{
-			return (::UnrealTypes::BoolPropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x3D050);
+			return (::UnrealTypes::BoolPropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x40148);
 		}
 		static ::UnrealTypes::StructParams** StaticGet_StructParams()
 		{
-			return (::UnrealTypes::StructParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x3D058);
+			return (::UnrealTypes::StructParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x40150);
+		}
+		static ::Il2CppArray<::UnrealTypes::PropertyParamsBase*>** StaticGet_Properties()
+		{
+			return (::Il2CppArray<::UnrealTypes::PropertyParamsBase*>**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x40158);
+		}
+		static ::UnrealTypes::ScriptStruct** StaticGet_ScriptStruct()
+		{
+			return (::UnrealTypes::ScriptStruct**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x40160);
+		}
+		static ::UnrealTypes::BoolPropertyParams** StaticGet_Property_LogOnEnter()
+		{
+			return (::UnrealTypes::BoolPropertyParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogValueFloatTask_TypeDefinitionIndex)->GetStaticField(0x40168);
 		}
 
 		static ::System::Void _cctor()

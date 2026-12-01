@@ -6,7 +6,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LevelGlobalAIScriptConfigData_AIGroupTagWeight_TypeDefinitionIndex = 86521;
+	inline static constexpr unsigned int LevelGlobalAIScriptConfigData_AIGroupTagWeight_TypeDefinitionIndex = 58790;
 
 	struct alignas(8) LevelGlobalAIScriptConfigData_AIGroupTagWeight
 	{

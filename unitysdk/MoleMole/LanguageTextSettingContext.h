@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/LanguageType.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_LANGUAGETEXTSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x162D1F60)
+#define MOLEMOLE_LANGUAGETEXTSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1954AAB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LanguageTextSettingContext_TypeDefinitionIndex = 45955;
+	inline static constexpr unsigned int LanguageTextSettingContext_TypeDefinitionIndex = 45617;
 
 	class LanguageTextSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

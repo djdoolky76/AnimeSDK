@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define ROOTMOTION_COMMENTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F944020)
+#define ROOTMOTION_COMMENTS__CTOR_OFFSET UNITYSDK_OFFSET(0x210BB880)
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int Comments_TypeDefinitionIndex = 36851;
+	inline static constexpr unsigned int Comments_TypeDefinitionIndex = 37902;
 
 	class Comments : public ::UnityEngine::MonoBehaviour
 	{

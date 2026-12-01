@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIMECHBOOPRACTICERESULTPOPWINDOWCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17966830)
+#define MOLEMOLE_UIMECHBOOPRACTICERESULTPOPWINDOWCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C32C220)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMechBooPracticeResultPopWindowControllerContext_TypeDefinitionIndex = 72454;
+	inline static constexpr unsigned int UIMechBooPracticeResultPopWindowControllerContext_TypeDefinitionIndex = 72332;
 
 	class UIMechBooPracticeResultPopWindowControllerContext : public ::MoleMole::UIControllerContextBase
 	{

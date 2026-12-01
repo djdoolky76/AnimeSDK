@@ -3,7 +3,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int SpiralMode_TypeDefinitionIndex = 34686;
+	inline static constexpr unsigned int SpiralMode_TypeDefinitionIndex = 35594;
 
 	enum class SpiralMode : ::System::Int32
 	{

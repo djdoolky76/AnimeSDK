@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define UNITYENGINE_TIMELINE_BUBBLEBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x200238C0)
+#define UNITYENGINE_TIMELINE_BUBBLEBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x2179FE60)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int BubbleBehavior_TypeDefinitionIndex = 32387;
+	inline static constexpr unsigned int BubbleBehavior_TypeDefinitionIndex = 33295;
 
 	class BubbleBehavior : public ::UnityEngine::Playables::PlayableBehaviour
 	{

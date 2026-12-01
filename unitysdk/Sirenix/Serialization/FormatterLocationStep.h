@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int FormatterLocationStep_TypeDefinitionIndex = 7518;
+	inline static constexpr unsigned int FormatterLocationStep_TypeDefinitionIndex = 7523;
 
 	enum class FormatterLocationStep : ::System::Int32
 	{

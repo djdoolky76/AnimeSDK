@@ -6,7 +6,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BehaviorManager_1_FSlot___c__DisplayClass16_0_TypeDefinitionIndex = 8987;
+	inline static constexpr unsigned int BehaviorManager_1_FSlot___c__DisplayClass16_0_TypeDefinitionIndex = 8826;
 
 	template <typename T>
 	class BehaviorManager_1_FSlot___c__DisplayClass16_0 : public ::System::Object

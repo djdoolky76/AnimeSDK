@@ -5,12 +5,12 @@
 namespace MoleMole { class UIGeneralBottomTipsContainerPopWindowControllerContext; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIGENERALBOTTOMTIPSCONTAINERPOPWINDOWCONTROLLER___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19C27C10)
-#define MOLEMOLE_UIGENERALBOTTOMTIPSCONTAINERPOPWINDOWCONTROLLER___C__DISPLAYCLASS4_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x19C27C20)
+#define MOLEMOLE_UIGENERALBOTTOMTIPSCONTAINERPOPWINDOWCONTROLLER___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE6DD70)
+#define MOLEMOLE_UIGENERALBOTTOMTIPSCONTAINERPOPWINDOWCONTROLLER___C__DISPLAYCLASS4_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x1BE6DD80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralBottomTipsContainerPopWindowController___c__DisplayClass4_0_TypeDefinitionIndex = 92516;
+	inline static constexpr unsigned int UIGeneralBottomTipsContainerPopWindowController___c__DisplayClass4_0_TypeDefinitionIndex = 80524;
 
 	class UIGeneralBottomTipsContainerPopWindowController___c__DisplayClass4_0 : public ::System::Object
 	{

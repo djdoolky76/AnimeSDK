@@ -3,15 +3,15 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ParamMode_TypeDefinitionIndex = 29640;
+	inline static constexpr unsigned int ParamMode_TypeDefinitionIndex = 30299;
 
 	enum class ParamMode : ::System::Int32
 	{
-		In = 1,
-		Undefined = 0,
-		Ref = 3,
-		Result = 6,
-		Out = 2,
 		Instance = 4,
+		Out = 2,
+		Result = 6,
+		Undefined = 0,
+		In = 1,
+		Ref = 3,
 	};
 }

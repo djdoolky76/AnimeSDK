@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FJGEHPBJKDM.h"
+#include "unitysdk/HAGOEGAEGEK.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISUMMERTIDETREASURESELLINGPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13BBA740)
+#define MOLEMOLE_UISUMMERTIDETREASURESELLINGPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187501C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureSellingPageController_Context_TypeDefinitionIndex = 69145;
+	inline static constexpr unsigned int UISummerTideTreasureSellingPageController_Context_TypeDefinitionIndex = 50500;
 
 	class UISummerTideTreasureSellingPageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::FJGEHPBJKDM WorldHandle; // 0x28
+		::HAGOEGAEGEK WorldHandle; // 0x28
 
 		::System::Void _ctor()
 		{

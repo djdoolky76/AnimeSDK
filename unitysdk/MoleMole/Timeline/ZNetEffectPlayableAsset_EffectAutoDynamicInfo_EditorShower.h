@@ -1,26 +1,26 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DDCKFEDCLEA.h"
+#include "unitysdk/ALDINJGDOOH.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole::Config { class DynamicFloat; }
 namespace MoleMole::Config { class EffectAutoDynamicValue; }
 namespace MoleMole::Timeline { class ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor; }
 
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_AIMFJCPEEIK_OFFSET UNITYSDK_OFFSET(0x19B77A30)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_IOEOCGDPHBF_OFFSET UNITYSDK_OFFSET(0x19B77BD0)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_LDEBGMHHEEI_OFFSET UNITYSDK_OFFSET(0x19B77990)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_MENBGOENAJM_OFFSET UNITYSDK_OFFSET(0x19B77B30)
-#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER__CTOR_OFFSET UNITYSDK_OFFSET(0x19B77980)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_HALJKBCFGNI_OFFSET UNITYSDK_OFFSET(0x1AD8B5D0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_IJNHKGEPEAH_OFFSET UNITYSDK_OFFSET(0x1AD8B430)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_JMFECKJNKDH_OFFSET UNITYSDK_OFFSET(0x1AD8B670)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_LGCICNHOOOL_OFFSET UNITYSDK_OFFSET(0x1AD8B4D0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD8B420)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_TypeDefinitionIndex = 56688;
+	inline static constexpr unsigned int ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_TypeDefinitionIndex = 50024;
 
 	class ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower : public ::System::Object
 	{
 	public:
-		::DDCKFEDCLEA EffectTarget; // 0x10
+		::ALDINJGDOOH EffectTarget; // 0x10
 		::System::Byte _padding0[0x4];
 		::MoleMole::Timeline::ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor* EffStartSizeX; // 0x18
 		::MoleMole::Timeline::ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor* EffStartSizeY; // 0x20
@@ -33,24 +33,24 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER__CTOR_OFFSET))(this);
 		}
 
-		static ::MoleMole::Timeline::ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor* LDEBGMHHEEI(::MoleMole::Config::DynamicFloat* GEGOALONGBI)
+		static ::MoleMole::Timeline::ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor* IJNHKGEPEAH(::MoleMole::Config::DynamicFloat* BNAKFKHPKDO)
 		{
-			return ((::MoleMole::Timeline::ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor*(*)(::MoleMole::Config::DynamicFloat*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_LDEBGMHHEEI_OFFSET))(GEGOALONGBI);
+			return ((::MoleMole::Timeline::ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor*(*)(::MoleMole::Config::DynamicFloat*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_IJNHKGEPEAH_OFFSET))(BNAKFKHPKDO);
 		}
 
-		::MoleMole::Config::EffectAutoDynamicValue* AIMFJCPEEIK(::MoleMole::Config::EffectAutoDynamicValue* CJEKDBFDGID)
+		::MoleMole::Config::EffectAutoDynamicValue* LGCICNHOOOL(::MoleMole::Config::EffectAutoDynamicValue* DAIHNHCLFGE)
 		{
-			return ((::MoleMole::Config::EffectAutoDynamicValue*(*)(::PVOID, ::MoleMole::Config::EffectAutoDynamicValue*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_AIMFJCPEEIK_OFFSET))(this, CJEKDBFDGID);
+			return ((::MoleMole::Config::EffectAutoDynamicValue*(*)(::PVOID, ::MoleMole::Config::EffectAutoDynamicValue*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_LGCICNHOOOL_OFFSET))(this, DAIHNHCLFGE);
 		}
 
-		::System::Void IOEOCGDPHBF(::MoleMole::Config::EffectAutoDynamicValue* CJEKDBFDGID)
+		static ::MoleMole::Config::DynamicFloat* HALJKBCFGNI(::MoleMole::Timeline::ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor* BNAKFKHPKDO)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::EffectAutoDynamicValue*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_IOEOCGDPHBF_OFFSET))(this, CJEKDBFDGID);
+			return ((::MoleMole::Config::DynamicFloat*(*)(::MoleMole::Timeline::ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_HALJKBCFGNI_OFFSET))(BNAKFKHPKDO);
 		}
 
-		static ::MoleMole::Config::DynamicFloat* MENBGOENAJM(::MoleMole::Timeline::ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor* GEGOALONGBI)
+		::System::Void JMFECKJNKDH(::MoleMole::Config::EffectAutoDynamicValue* DAIHNHCLFGE)
 		{
-			return ((::MoleMole::Config::DynamicFloat*(*)(::MoleMole::Timeline::ZNetEffectPlayableAsset_EffectAutoDynamicInfo_EditorShower_DynamicFloat_Editor*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_MENBGOENAJM_OFFSET))(GEGOALONGBI);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::EffectAutoDynamicValue*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_EFFECTAUTODYNAMICINFO_EDITORSHOWER_JMFECKJNKDH_OFFSET))(this, DAIHNHCLFGE);
 		}
 	};
 }

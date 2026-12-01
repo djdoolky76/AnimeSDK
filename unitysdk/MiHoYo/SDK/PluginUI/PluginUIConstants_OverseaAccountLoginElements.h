@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_OverseaAccountLoginElements_TypeDefinitionIndex = 20525;
+	inline static constexpr unsigned int PluginUIConstants_OverseaAccountLoginElements_TypeDefinitionIndex = 21127;
 
 	class PluginUIConstants_OverseaAccountLoginElements : public ::System::Object
 	{

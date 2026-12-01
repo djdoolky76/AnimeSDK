@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int TObjectHandle_1_TypeDefinitionIndex = 27796;
+	inline static constexpr unsigned int TObjectHandle_1_TypeDefinitionIndex = 28689;
 
 	template <typename T>
 	struct alignas(4) TObjectHandle_1

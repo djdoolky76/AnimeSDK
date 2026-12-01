@@ -8,8 +8,8 @@ namespace System::Net { class OpenWriteCompletedEventHandler; }
 namespace System::Net { class WebClient; }
 namespace System::Threading::Tasks { template <typename T> class TaskCompletionSource_1; }
 
-#define SYSTEM_NET_WEBCLIENT___C__DISPLAYCLASS225_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1110D0)
-#define SYSTEM_NET_WEBCLIENT___C__DISPLAYCLASS225_0__OPENWRITETASKASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1D1110E0)
+#define SYSTEM_NET_WEBCLIENT___C__DISPLAYCLASS225_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C1FB0)
+#define SYSTEM_NET_WEBCLIENT___C__DISPLAYCLASS225_0__OPENWRITETASKASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1E8C1FC0)
 
 namespace System::Net
 {
@@ -18,8 +18,8 @@ namespace System::Net
 	class WebClient___c__DisplayClass225_0 : public ::System::Object
 	{
 	public:
-		::System::Net::WebClient* __4__this; // 0x10
-		::System::Threading::Tasks::TaskCompletionSource_1<::System::IO::Stream*>* tcs; // 0x18
+		::System::Threading::Tasks::TaskCompletionSource_1<::System::IO::Stream*>* tcs; // 0x10
+		::System::Net::WebClient* __4__this; // 0x18
 		::System::Net::OpenWriteCompletedEventHandler* handler; // 0x20
 
 		::System::Void _ctor()

@@ -7,27 +7,27 @@ namespace BehaviorDesigner::Runtime { class SharedGameObject; }
 namespace BehaviorDesigner::Runtime { class SharedString; }
 namespace BehaviorDesigner::Runtime { class SharedVariable; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_INVOKEMETHOD_ONRESET_OFFSET UNITYSDK_OFFSET(0x1F08AA50)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_INVOKEMETHOD_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1F089E20)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_INVOKEMETHOD__CTOR_OFFSET UNITYSDK_OFFSET(0x1F08ABF0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_INVOKEMETHOD___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1F08AC80)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_INVOKEMETHOD___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1F08AD10)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_INVOKEMETHOD_ONRESET_OFFSET UNITYSDK_OFFSET(0x2073CB40)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_INVOKEMETHOD_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x2073BF10)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_INVOKEMETHOD__CTOR_OFFSET UNITYSDK_OFFSET(0x2073CCE0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_INVOKEMETHOD___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x2073CD70)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_INVOKEMETHOD___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x2073CE00)
 
 namespace BehaviorDesigner::Runtime::Tasks
 {
-	inline static constexpr unsigned int InvokeMethod_TypeDefinitionIndex = 33523;
+	inline static constexpr unsigned int InvokeMethod_TypeDefinitionIndex = 34431;
 
 	class InvokeMethod : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedVariable* parameter3; // 0x58
-		::BehaviorDesigner::Runtime::SharedGameObject* targetGameObject; // 0x60
-		::BehaviorDesigner::Runtime::SharedVariable* storeResult; // 0x68
-		::BehaviorDesigner::Runtime::SharedVariable* parameter4; // 0x70
-		::BehaviorDesigner::Runtime::SharedVariable* parameter2; // 0x78
-		::BehaviorDesigner::Runtime::SharedString* methodName; // 0x80
-		::BehaviorDesigner::Runtime::SharedVariable* parameter1; // 0x88
-		::BehaviorDesigner::Runtime::SharedString* componentName; // 0x90
+		::BehaviorDesigner::Runtime::SharedVariable* parameter1; // 0x58
+		::BehaviorDesigner::Runtime::SharedString* methodName; // 0x60
+		::BehaviorDesigner::Runtime::SharedVariable* parameter4; // 0x68
+		::BehaviorDesigner::Runtime::SharedVariable* parameter2; // 0x70
+		::BehaviorDesigner::Runtime::SharedGameObject* targetGameObject; // 0x78
+		::BehaviorDesigner::Runtime::SharedVariable* storeResult; // 0x80
+		::BehaviorDesigner::Runtime::SharedString* componentName; // 0x88
+		::BehaviorDesigner::Runtime::SharedVariable* parameter3; // 0x90
 
 		::System::Void _ctor()
 		{

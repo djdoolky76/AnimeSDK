@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_REFLECTION_EMIT_PARAMETERBUILDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DD179A0)
+#define SYSTEM_REFLECTION_EMIT_PARAMETERBUILDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3315C0)
 
 namespace System::Reflection::Emit
 {

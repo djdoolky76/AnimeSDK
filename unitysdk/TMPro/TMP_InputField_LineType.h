@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_InputField_LineType_TypeDefinitionIndex = 37821;
+	inline static constexpr unsigned int TMP_InputField_LineType_TypeDefinitionIndex = 38739;
 
 	enum class TMP_InputField_LineType : ::System::Int32
 	{

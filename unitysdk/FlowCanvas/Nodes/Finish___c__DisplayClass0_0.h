@@ -6,18 +6,18 @@
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace FlowCanvas::Nodes { class Finish; }
 
-#define FLOWCANVAS_NODES_FINISH___C__DISPLAYCLASS0_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F84C0)
-#define FLOWCANVAS_NODES_FINISH___C__DISPLAYCLASS0_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1F2F84D0)
+#define FLOWCANVAS_NODES_FINISH___C__DISPLAYCLASS0_0__CTOR_OFFSET UNITYSDK_OFFSET(0x209E3110)
+#define FLOWCANVAS_NODES_FINISH___C__DISPLAYCLASS0_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x209E3120)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int Finish___c__DisplayClass0_0_TypeDefinitionIndex = 30188;
+	inline static constexpr unsigned int Finish___c__DisplayClass0_0_TypeDefinitionIndex = 30745;
 
 	class Finish___c__DisplayClass0_0 : public ::System::Object
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Boolean>* c; // 0x10
-		::FlowCanvas::Nodes::Finish* __4__this; // 0x18
+		::FlowCanvas::Nodes::Finish* __4__this; // 0x10
+		::FlowCanvas::ValueInput_1<::System::Boolean>* c; // 0x18
 
 		::System::Void _ctor()
 		{

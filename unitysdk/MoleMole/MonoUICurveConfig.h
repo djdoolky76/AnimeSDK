@@ -4,11 +4,11 @@
 
 namespace MoleMole { class MonoUICurveData; }
 
-#define MOLEMOLE_MONOUICURVECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1310CEE0)
+#define MOLEMOLE_MONOUICURVECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17D52E20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUICurveConfig_TypeDefinitionIndex = 54542;
+	inline static constexpr unsigned int MonoUICurveConfig_TypeDefinitionIndex = 45092;
 
 	class MonoUICurveConfig : public ::UnityEngine::MonoBehaviour
 	{

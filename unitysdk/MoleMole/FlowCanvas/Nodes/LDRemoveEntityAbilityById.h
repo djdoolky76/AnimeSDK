@@ -4,12 +4,12 @@
 namespace MoleMole::Battle { class Entity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDREMOVEENTITYABILITYBYID_INVOKE_OFFSET UNITYSDK_OFFSET(0x1356D2E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDREMOVEENTITYABILITYBYID__CTOR_OFFSET UNITYSDK_OFFSET(0x1356D5B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDREMOVEENTITYABILITYBYID_INVOKE_OFFSET UNITYSDK_OFFSET(0x150EDCF0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDREMOVEENTITYABILITYBYID__CTOR_OFFSET UNITYSDK_OFFSET(0x150EDFC0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDRemoveEntityAbilityById_TypeDefinitionIndex = 43444;
+	inline static constexpr unsigned int LDRemoveEntityAbilityById_TypeDefinitionIndex = 39916;
 
 	class LDRemoveEntityAbilityById
 	{

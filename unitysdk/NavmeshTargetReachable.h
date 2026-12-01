@@ -5,10 +5,10 @@
 
 namespace UnityEngine { class Transform; }
 
-#define NAVMESHTARGETREACHABLE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1FF80650)
-#define NAVMESHTARGETREACHABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF80BE0)
+#define NAVMESHTARGETREACHABLE_UPDATE_OFFSET UNITYSDK_OFFSET(0x216F5580)
+#define NAVMESHTARGETREACHABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x216F5B10)
 
-inline static constexpr unsigned int NavmeshTargetReachable_TypeDefinitionIndex = 96677;
+inline static constexpr unsigned int NavmeshTargetReachable_TypeDefinitionIndex = 100727;
 
 class NavmeshTargetReachable : public ::UnityEngine::MonoBehaviour
 {

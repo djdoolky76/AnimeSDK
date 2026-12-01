@@ -1,0 +1,75 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class EPMAEMHNBDJ;
+class LOGKGHOKKFF;
+namespace MoleMole { class IVideoPlayer; }
+namespace System { class Action; }
+namespace System { template <typename T> class Action_1; }
+namespace UnityEngine { class Texture; }
+
+#define EPMAEMHNBDJ_OLKANCMIEAK_AHIINONMDJD_OFFSET UNITYSDK_OFFSET(0x16D630C0)
+#define EPMAEMHNBDJ_OLKANCMIEAK_EJNJCNBLFOC_OFFSET UNITYSDK_OFFSET(0x16D62F90)
+#define EPMAEMHNBDJ_OLKANCMIEAK_EPEJJHLDAMJ_OFFSET UNITYSDK_OFFSET(0x16D630B0)
+#define EPMAEMHNBDJ_OLKANCMIEAK_JADKGFDNIHG_OFFSET UNITYSDK_OFFSET(0x16D630A0)
+#define EPMAEMHNBDJ_OLKANCMIEAK_JGDHDJKOODP_OFFSET UNITYSDK_OFFSET(0x16D63040)
+#define EPMAEMHNBDJ_OLKANCMIEAK_KJKPNKHLAKK_OFFSET UNITYSDK_OFFSET(0x16D63130)
+#define EPMAEMHNBDJ_OLKANCMIEAK_KMCPIMGIONN_OFFSET UNITYSDK_OFFSET(0x16D63170)
+#define EPMAEMHNBDJ_OLKANCMIEAK_OIADMBKHFKJ_OFFSET UNITYSDK_OFFSET(0x16D62FD0)
+#define EPMAEMHNBDJ_OLKANCMIEAK__CTOR_OFFSET UNITYSDK_OFFSET(0x16D62F80)
+
+inline static constexpr unsigned int EPMAEMHNBDJ_OLKANCMIEAK_TypeDefinitionIndex = 87145;
+
+class EPMAEMHNBDJ_OLKANCMIEAK : public ::System::Object
+{
+public:
+	::EPMAEMHNBDJ* FNBOEMNMCMG; // 0x10
+	::System::Action* PLEHDPAHEJC; // 0x18
+	::System::Action_1<::MoleMole::IVideoPlayer*>* GDOAFFGNDBI; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPMAEMHNBDJ_OLKANCMIEAK__CTOR_OFFSET))(this);
+	}
+
+	::System::Void EJNJCNBLFOC(::UnityEngine::Texture* FMFNCMCILOL, ::System::Int32 FNAFPLLBPPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Texture*, ::System::Int32))((::PBYTE)hIl2Cpp + EPMAEMHNBDJ_OLKANCMIEAK_EJNJCNBLFOC_OFFSET))(this, FMFNCMCILOL, FNAFPLLBPPB);
+	}
+
+	::System::Void OIADMBKHFKJ(::UnityEngine::Texture* FMFNCMCILOL, ::System::Int32 FNAFPLLBPPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Texture*, ::System::Int32))((::PBYTE)hIl2Cpp + EPMAEMHNBDJ_OLKANCMIEAK_OIADMBKHFKJ_OFFSET))(this, FMFNCMCILOL, FNAFPLLBPPB);
+	}
+
+	::System::Void JGDHDJKOODP(::LOGKGHOKKFF* ONFHHJELJBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::LOGKGHOKKFF*))((::PBYTE)hIl2Cpp + EPMAEMHNBDJ_OLKANCMIEAK_JGDHDJKOODP_OFFSET))(this, ONFHHJELJBN);
+	}
+
+	::System::Void JADKGFDNIHG(::LOGKGHOKKFF* ONFHHJELJBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::LOGKGHOKKFF*))((::PBYTE)hIl2Cpp + EPMAEMHNBDJ_OLKANCMIEAK_JADKGFDNIHG_OFFSET))(this, ONFHHJELJBN);
+	}
+
+	::System::Void EPEJJHLDAMJ(::LOGKGHOKKFF* ONFHHJELJBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::LOGKGHOKKFF*))((::PBYTE)hIl2Cpp + EPMAEMHNBDJ_OLKANCMIEAK_EPEJJHLDAMJ_OFFSET))(this, ONFHHJELJBN);
+	}
+
+	::System::Void AHIINONMDJD(::UnityEngine::Texture* FMFNCMCILOL, ::System::Int32 FNAFPLLBPPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Texture*, ::System::Int32))((::PBYTE)hIl2Cpp + EPMAEMHNBDJ_OLKANCMIEAK_AHIINONMDJD_OFFSET))(this, FMFNCMCILOL, FNAFPLLBPPB);
+	}
+
+	::System::Void KJKPNKHLAKK(::UnityEngine::Texture* FMFNCMCILOL, ::System::Int32 FNAFPLLBPPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Texture*, ::System::Int32))((::PBYTE)hIl2Cpp + EPMAEMHNBDJ_OLKANCMIEAK_KJKPNKHLAKK_OFFSET))(this, FMFNCMCILOL, FNAFPLLBPPB);
+	}
+
+	::System::Void KMCPIMGIONN(::LOGKGHOKKFF* ONFHHJELJBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::LOGKGHOKKFF*))((::PBYTE)hIl2Cpp + EPMAEMHNBDJ_OLKANCMIEAK_KMCPIMGIONN_OFFSET))(this, ONFHHJELJBN);
+	}
+};

@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_MONOMAINCITYINACTIONTIPS__CTOR_OFFSET UNITYSDK_OFFSET(0x139F71C0)
+#define MOLEMOLE_MONOMAINCITYINACTIONTIPS__CTOR_OFFSET UNITYSDK_OFFSET(0x17267760)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMainCityInActionTips_TypeDefinitionIndex = 82493;
+	inline static constexpr unsigned int MonoMainCityInActionTips_TypeDefinitionIndex = 79455;
 
 	class MonoMainCityInActionTips : public ::UnityEngine::MonoBehaviour
 	{

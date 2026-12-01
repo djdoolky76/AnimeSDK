@@ -5,11 +5,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER_APPLYSLOTOFFSETJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x632910)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER_APPLYSLOTOFFSETJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x71EB50)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryManager_ApplySlotOffsetJob_TypeDefinitionIndex = 52997;
+	inline static constexpr unsigned int NPCAccessoryManager_ApplySlotOffsetJob_TypeDefinitionIndex = 60285;
 
 	struct alignas(8) NPCAccessoryManager_ApplySlotOffsetJob
 	{

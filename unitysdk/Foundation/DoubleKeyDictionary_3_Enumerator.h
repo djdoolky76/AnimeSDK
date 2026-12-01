@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerator
 
 namespace Foundation
 {
-	inline static constexpr unsigned int DoubleKeyDictionary_3_Enumerator_TypeDefinitionIndex = 8011;
+	inline static constexpr unsigned int DoubleKeyDictionary_3_Enumerator_TypeDefinitionIndex = 7925;
 
 	template <typename T1, typename T2, typename T3>
 	class DoubleKeyDictionary_3_Enumerator : public ::System::Object

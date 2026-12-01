@@ -5,7 +5,7 @@ namespace Sirenix::Serialization { class ISerializationPolicy; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int ReflectionFormatter_1_TypeDefinitionIndex = 7493;
+	inline static constexpr unsigned int ReflectionFormatter_1_TypeDefinitionIndex = 7498;
 
 	template <typename T>
 	class ReflectionFormatter_1

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int BatchCullingViewType_TypeDefinitionIndex = 6230;
+	inline static constexpr unsigned int BatchCullingViewType_TypeDefinitionIndex = 6233;
 
 	enum class BatchCullingViewType : ::System::Int32
 	{

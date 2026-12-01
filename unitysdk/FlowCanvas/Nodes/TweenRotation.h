@@ -6,12 +6,12 @@
 namespace System::Collections { class IEnumerator; }
 namespace UnityEngine { class Transform; }
 
-#define FLOWCANVAS_NODES_TWEENROTATION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1DE99FC0)
-#define FLOWCANVAS_NODES_TWEENROTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE9A050)
+#define FLOWCANVAS_NODES_TWEENROTATION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F4E74C0)
+#define FLOWCANVAS_NODES_TWEENROTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E7550)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int TweenRotation_TypeDefinitionIndex = 29362;
+	inline static constexpr unsigned int TweenRotation_TypeDefinitionIndex = 30153;
 
 	class TweenRotation
 	{

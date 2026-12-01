@@ -30,204 +30,204 @@ namespace UnityEngine::Rendering { class CommandBuffer; }
 namespace UnityEngine::Rendering::Universal::Internal { class DamageTextSystem_DamageParticleItem; }
 namespace UnityEngine::Rendering::Universal::Internal { class DamageTextSystem_DamageTextItem; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_CALCPARTICLEPOSANDSIZE_OFFSET UNITYSDK_OFFSET(0x1C9835C0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_CLEANUPFORSRP_OFFSET UNITYSDK_OFFSET(0x1C981D00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_CLEARALLTEXT_OFFSET UNITYSDK_OFFSET(0x1C97F960)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_CONVERTSCREENPOSTOUIPOS_OFFSET UNITYSDK_OFFSET(0x1C983A50)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DRAWMESHES_OFFSET UNITYSDK_OFFSET(0x1C9822F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DRAWOFFSCREENPARTICLES_OFFSET UNITYSDK_OFFSET(0x1C983090)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_FREEZEENTITYFOLLOW_OFFSET UNITYSDK_OFFSET(0x1C97FCD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETFROMPOOL_OFFSET UNITYSDK_OFFSET(0x1C97DEE0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETPOSXMATRIXBYVALUE_OFFSET UNITYSDK_OFFSET(0x1C97F3C0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETRANDOMCHANGETEXT_OFFSET UNITYSDK_OFFSET(0x1C97F000)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETSCALEVECTOR_OFFSET UNITYSDK_OFFSET(0x1C97F770)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETSCALE_OFFSET UNITYSDK_OFFSET(0x1C97E9E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETUVMATRIXBYVALUE_OFFSET UNITYSDK_OFFSET(0x1C97F1F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GET_GLOBALALPHA_OFFSET UNITYSDK_OFFSET(0x1C97DDC0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1C97D7E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GET_ISENABLE_OFFSET UNITYSDK_OFFSET(0x1C97DDA0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_INITCAMERA_OFFSET UNITYSDK_OFFSET(0x1C981F40)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_INITFORSRP_OFFSET UNITYSDK_OFFSET(0x1C981940)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_INITPOOL_OFFSET UNITYSDK_OFFSET(0x1C97DDE0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_INITSCREENSPACERANGE_OFFSET UNITYSDK_OFFSET(0x1C981EE0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_INIT_OFFSET UNITYSDK_OFFSET(0x1C9817F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_LOGSDEBUGINFO_OFFSET UNITYSDK_OFFSET(0x1C982060)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_MARKCOMBINEDAMAGETEXTFADEOUT_OFFSET UNITYSDK_OFFSET(0x1C980AB0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_MARKCOMBINETEXTITEMDESTROYED_OFFSET UNITYSDK_OFFSET(0x1C980B20)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_ONBATTLEEND_OFFSET UNITYSDK_OFFSET(0x1C97F890)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_ONPAUSESTATECHANGED_OFFSET UNITYSDK_OFFSET(0x1C981FA0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_REBUILDBLOCKS_OFFSET UNITYSDK_OFFSET(0x1C980B80)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_REFRESHCOMBINEDAMAGETEXT_OFFSET UNITYSDK_OFFSET(0x1C9809A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_REFRESHENDTIME_OFFSET UNITYSDK_OFFSET(0x1C97FD40)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_REFRESHRANDOMCHANGE_OFFSET UNITYSDK_OFFSET(0x1C980790)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_RETURNTOPOOL_OFFSET UNITYSDK_OFFSET(0x1C97DFA0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SETBLOCKINFO_OFFSET UNITYSDK_OFFSET(0x1C97FFD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SET_GLOBALALPHA_OFFSET UNITYSDK_OFFSET(0x1C97DDD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SET_ISENABLE_OFFSET UNITYSDK_OFFSET(0x1C97DDB0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SHOWPARTICLE_1_OFFSET UNITYSDK_OFFSET(0x1C97E780)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SHOWPARTICLE_2_OFFSET UNITYSDK_OFFSET(0x1C97E340)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SHOWPARTICLE_OFFSET UNITYSDK_OFFSET(0x1C97E100)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SHOWTEXT_OFFSET UNITYSDK_OFFSET(0x1C97EA70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_TRYRETURNITEMTOPOOL_OFFSET UNITYSDK_OFFSET(0x1C97FED0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_UPDATETRANSFORM_OFFSET UNITYSDK_OFFSET(0x1C982840)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C983B60)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1C97D8D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM__REBUILDBLOCKS_G__DOREBUILDBLOCKS_101_0_OFFSET UNITYSDK_OFFSET(0x1C981260)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_CALCPARTICLEPOSANDSIZE_OFFSET UNITYSDK_OFFSET(0x1DB853F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_CLEANUPFORSRP_OFFSET UNITYSDK_OFFSET(0x1DB83AF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_CLEARALLTEXT_OFFSET UNITYSDK_OFFSET(0x1DB816F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_CONVERTSCREENPOSTOUIPOS_OFFSET UNITYSDK_OFFSET(0x1DB85880)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DRAWMESHES_OFFSET UNITYSDK_OFFSET(0x1DB840E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_DRAWOFFSCREENPARTICLES_OFFSET UNITYSDK_OFFSET(0x1DB84EC0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_FREEZEENTITYFOLLOW_OFFSET UNITYSDK_OFFSET(0x1DB81A60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETFROMPOOL_OFFSET UNITYSDK_OFFSET(0x1DB7FC70)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETPOSXMATRIXBYVALUE_OFFSET UNITYSDK_OFFSET(0x1DB81150)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETRANDOMCHANGETEXT_OFFSET UNITYSDK_OFFSET(0x1DB80D90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETSCALEVECTOR_OFFSET UNITYSDK_OFFSET(0x1DB81500)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETSCALE_OFFSET UNITYSDK_OFFSET(0x1DB80780)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GETUVMATRIXBYVALUE_OFFSET UNITYSDK_OFFSET(0x1DB80F80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GET_GLOBALALPHA_OFFSET UNITYSDK_OFFSET(0x1DB7FB40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1DB7F560)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_GET_ISENABLE_OFFSET UNITYSDK_OFFSET(0x1DB7FB20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_INITCAMERA_OFFSET UNITYSDK_OFFSET(0x1DB83D30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_INITFORSRP_OFFSET UNITYSDK_OFFSET(0x1DB83720)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_INITPOOL_OFFSET UNITYSDK_OFFSET(0x1DB7FB60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_INITSCREENSPACERANGE_OFFSET UNITYSDK_OFFSET(0x1DB83CD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_INIT_OFFSET UNITYSDK_OFFSET(0x1DB835C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_LOGSDEBUGINFO_OFFSET UNITYSDK_OFFSET(0x1DB83E50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_MARKCOMBINEDAMAGETEXTFADEOUT_OFFSET UNITYSDK_OFFSET(0x1DB82880)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_MARKCOMBINETEXTITEMDESTROYED_OFFSET UNITYSDK_OFFSET(0x1DB828F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_ONBATTLEEND_OFFSET UNITYSDK_OFFSET(0x1DB81620)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_ONPAUSESTATECHANGED_OFFSET UNITYSDK_OFFSET(0x1DB83D90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_REBUILDBLOCKS_OFFSET UNITYSDK_OFFSET(0x1DB82950)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_REFRESHCOMBINEDAMAGETEXT_OFFSET UNITYSDK_OFFSET(0x1DB82770)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_REFRESHENDTIME_OFFSET UNITYSDK_OFFSET(0x1DB81AD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_REFRESHRANDOMCHANGE_OFFSET UNITYSDK_OFFSET(0x1DB82560)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_RETURNTOPOOL_OFFSET UNITYSDK_OFFSET(0x1DB7FD40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SETBLOCKINFO_OFFSET UNITYSDK_OFFSET(0x1DB81D60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SET_GLOBALALPHA_OFFSET UNITYSDK_OFFSET(0x1DB7FB50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SET_ISENABLE_OFFSET UNITYSDK_OFFSET(0x1DB7FB30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SHOWPARTICLE_1_OFFSET UNITYSDK_OFFSET(0x1DB80520)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SHOWPARTICLE_2_OFFSET UNITYSDK_OFFSET(0x1DB800F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SHOWPARTICLE_OFFSET UNITYSDK_OFFSET(0x1DB7FEB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_SHOWTEXT_OFFSET UNITYSDK_OFFSET(0x1DB80810)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_TRYRETURNITEMTOPOOL_OFFSET UNITYSDK_OFFSET(0x1DB81C50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM_UPDATETRANSFORM_OFFSET UNITYSDK_OFFSET(0x1DB84650)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB85990)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7F650)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGETEXTSYSTEM__REBUILDBLOCKS_G__DOREBUILDBLOCKS_101_0_OFFSET UNITYSDK_OFFSET(0x1DB83030)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DamageTextSystem_TypeDefinitionIndex = 27114;
+	inline static constexpr unsigned int DamageTextSystem_TypeDefinitionIndex = 26972;
 
 	class DamageTextSystem : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Char, ::System::Int32>** StaticGet_UVOffsetTable()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Char, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x24390);
-		}
 		static ::System::Collections::Generic::Dictionary_2<::System::Char, ::System::Single>** StaticGet_CharWidthTable()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Char, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x24398);
+			return (::System::Collections::Generic::Dictionary_2<::System::Char, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x25740);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Char, ::System::Int32>** StaticGet_UVOffsetTable()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Char, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x25748);
 		}
 		static ::UnityEngine::Rendering::Universal::Internal::DamageTextSystem** StaticGet_m_Instance()
 		{
-			return (::UnityEngine::Rendering::Universal::Internal::DamageTextSystem**)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x243A0);
-		}
-		static ::System::Int32* StaticGet__FadeinTime()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6720);
-		}
-		static ::System::Int32* StaticGet__DamageTextShowType()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6724);
-		}
-		static ::UnityEngine::Vector4* StaticGet_s_Debug_GetDynamicScreenSize()
-		{
-			return (::UnityEngine::Vector4*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6728);
-		}
-		static ::System::Int32* StaticGet__Flash()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6738);
-		}
-		static ::System::Int32* StaticGet__UnityDamageTextTime()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x673C);
-		}
-		static ::System::Int32* StaticGet__FadeoutInterval()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6740);
-		}
-		static ::System::Int32* StaticGet__BitCount()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6744);
-		}
-		static ::System::Int32* StaticGet__CombineTextFadeOutStartTime()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6748);
-		}
-		static ::System::Int32* StaticGet__POSXOffsets()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x674C);
-		}
-		static ::System::Int32* StaticGet__FaceIndex()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6750);
-		}
-		static ::System::Int32* StaticGet__Color()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6754);
-		}
-		static ::System::Int32* StaticGet__DamageTextFaceType()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6758);
-		}
-		static ::System::Boolean* StaticGet_s_Debug_s_RenderToFinalTargetEnable()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x675C);
-		}
-		static ::System::Int32* StaticGet__StartTime()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6760);
-		}
-		static ::System::Int32* StaticGet__ShowTime()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6764);
-		}
-		static ::System::Int32* StaticGet__AnimType()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6768);
-		}
-		static ::System::Int32* StaticGet__IsCombineDamageText()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x676C);
+			return (::UnityEngine::Rendering::Universal::Internal::DamageTextSystem**)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x25750);
 		}
 		static ::System::Int32* StaticGet__UVOffsets()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6770);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D00);
+		}
+		static ::System::Int32* StaticGet__DamageTextShowType()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D04);
+		}
+		static ::System::Int32* StaticGet__IsCombineDamageText()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D08);
 		}
 		static ::System::Int32* StaticGet__DamageTextAlpha()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6774);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D0C);
 		}
-		static ::System::Int32* StaticGet__FadeinInterval()
+		static ::System::Int32* StaticGet__ShowTime()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6778);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D10);
 		}
-		static ::System::Int32* StaticGet__FadeoutTime()
+		static ::System::Int32* StaticGet__FadeoutInterval()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x677C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D14);
 		}
 		static ::UnityEngine::Vector2* StaticGet_STANDARD_RESOLUTION()
 		{
-			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6780);
+			return (::UnityEngine::Vector2*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D18);
+		}
+		static ::UnityEngine::Vector4* StaticGet_s_Debug_GetDynamicScreenSize()
+		{
+			return (::UnityEngine::Vector4*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D20);
+		}
+		static ::System::Int32* StaticGet__FaceIndex()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D30);
+		}
+		static ::System::Int32* StaticGet__DamageTextFaceType()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D34);
+		}
+		static ::System::Int32* StaticGet__Color()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D38);
+		}
+		static ::System::Int32* StaticGet__FadeinInterval()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D3C);
+		}
+		static ::System::Int32* StaticGet__FadeinTime()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D40);
+		}
+		static ::System::Boolean* StaticGet_s_Debug_s_RenderToFinalTargetEnable()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D44);
+		}
+		static ::System::Int32* StaticGet__Flash()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D48);
+		}
+		static ::System::Int32* StaticGet__FadeoutTime()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D4C);
+		}
+		static ::System::Int32* StaticGet__StartTime()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D50);
+		}
+		static ::System::Int32* StaticGet__CombineTextFadeOutStartTime()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D54);
+		}
+		static ::System::Int32* StaticGet__AnimType()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D58);
+		}
+		static ::System::Int32* StaticGet__POSXOffsets()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D5C);
+		}
+		static ::System::Int32* StaticGet__BitCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D60);
+		}
+		static ::System::Int32* StaticGet__UnityDamageTextTime()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DamageTextSystem_TypeDefinitionIndex)->GetStaticField(0x6D64);
 		}
 		// static const ::System::Int32 MaxSize = 0x3E8; // 0x0
 		// static const ::System::Int32 MaxInstanceCount = 0x28; // 0x0
-		::Il2CppArray<::System::Single>* bits; // 0x10
-		::UnityEngine::Camera* m_uiCamera; // 0x18
-		::Il2CppArray<::UnityEngine::MaterialPropertyBlock*>* blocks; // 0x20
-		::UnityEngine::MaterialPropertyBlock* m_ParticleAdditionProp; // 0x28
+		::Il2CppArray<::System::Single>* damageTextShowTypes; // 0x10
+		::UnityEngine::Camera* m_sceneCamera; // 0x18
+		::UnityEngine::MaterialPropertyBlock* m_ParticleAdditionProp; // 0x20
+		::Il2CppArray<::System::Single>* combineTextFadeOutStartTimes; // 0x28
 		::UnityEngine::Material* m_particleMaterial; // 0x30
-		::Il2CppArray<::System::Single>* fadeoutIntervals; // 0x38
-		::System::Collections::Generic::Stack_1<::System::Object*>* _itemPool; // 0x40
-		::System::Collections::Generic::List_1<::System::Object*>* drawInstanceContexts; // 0x48
-		::Il2CppArray<::UnityEngine::Vector4>* colors; // 0x50
-		::Il2CppArray<::System::Single>* flashes; // 0x58
-		::Il2CppArray<::UnityEngine::Matrix4x4>* posXOffset; // 0x60
-		::UnityEngine::Mesh* m_particleMesh; // 0x68
-		::Il2CppArray<::System::Single>* showTimess; // 0x70
-		::Il2CppArray<::System::Single>* combineTextFadeOutStartTimes; // 0x78
-		::Il2CppArray<::System::Single>* damageTextFaceTypes; // 0x80
-		::Il2CppArray<::System::Single>* fadeinIntervals; // 0x88
-		::System::Collections::Generic::List_1<::System::Object*>* _normalItems; // 0x90
-		::UnityEngine::Material* m_material; // 0x98
-		::Il2CppArray<::System::Single>* animTypes; // 0xA0
-		::System::Collections::Generic::List_1<::System::Object*>* _items; // 0xA8
-		::Il2CppArray<::System::Single>* fadeins; // 0xB0
-		::System::Collections::Generic::List_1<::System::Object*>* _topItems; // 0xB8
-		::System::Collections::Generic::LinkedList_1<::System::Object*>* particleItems; // 0xC0
-		::Il2CppArray<::UnityEngine::Matrix4x4>* uvs; // 0xC8
-		::System::Collections::Generic::List_1<::System::Object*>* _swapItems; // 0xD0
-		::Il2CppArray<::System::Single>* isCombineDamageTexts; // 0xD8
-		::UnityEngine::Mesh* m_mesh; // 0xE0
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* _frozenFollowEntityIds; // 0xE8
-		::UnityEngine::Camera* m_sceneCamera; // 0xF0
-		::Il2CppArray<::System::Single>* faceIndexes; // 0xF8
-		::Il2CppArray<::System::Single>* fadeouts; // 0x100
-		::System::Text::StringBuilder* _randomChangeStringBuilder; // 0x108
-		::Il2CppArray<::System::Single>* damageTextShowTypes; // 0x110
-		::Il2CppArray<::System::Single>* times; // 0x118
-		::UnityEngine::Vector2 _screenSpaceRangeMin; // 0x120
-		::System::Single UnityDamageTextTime; // 0x128
-		::UnityEngine::Vector2 _screenSpaceRangeMax; // 0x12C
-		::System::Boolean _isPause; // 0x134
-		::System::Boolean _isDirty; // 0x135
-		::System::Boolean _IsEnable_k__BackingField; // 0x136
-		::System::Boolean DamageTextFollowDampingEnabled; // 0x137
-		::System::Int32 population; // 0x138
-		::System::Single DamageTextFollowDampingSpeed; // 0x13C
-		::System::Int32 m_NameMainTex; // 0x140
-		::System::Single _GlobalAlpha_k__BackingField; // 0x144
+		::System::Collections::Generic::List_1<::System::Object*>* _normalItems; // 0x38
+		::Il2CppArray<::System::Single>* damageTextFaceTypes; // 0x40
+		::System::Collections::Generic::LinkedList_1<::System::Object*>* particleItems; // 0x48
+		::Il2CppArray<::System::Single>* bits; // 0x50
+		::Il2CppArray<::System::Single>* animTypes; // 0x58
+		::UnityEngine::Camera* m_uiCamera; // 0x60
+		::Il2CppArray<::System::Single>* fadeouts; // 0x68
+		::System::Collections::Generic::List_1<::System::Object*>* _swapItems; // 0x70
+		::Il2CppArray<::System::Single>* faceIndexes; // 0x78
+		::Il2CppArray<::System::Single>* isCombineDamageTexts; // 0x80
+		::System::Collections::Generic::List_1<::System::Object*>* drawInstanceContexts; // 0x88
+		::UnityEngine::Mesh* m_mesh; // 0x90
+		::System::Collections::Generic::Stack_1<::System::Object*>* _itemPool; // 0x98
+		::UnityEngine::Mesh* m_particleMesh; // 0xA0
+		::Il2CppArray<::UnityEngine::MaterialPropertyBlock*>* blocks; // 0xA8
+		::System::Text::StringBuilder* _randomChangeStringBuilder; // 0xB0
+		::Il2CppArray<::System::Single>* fadeins; // 0xB8
+		::Il2CppArray<::UnityEngine::Vector4>* colors; // 0xC0
+		::System::Collections::Generic::List_1<::System::Object*>* _topItems; // 0xC8
+		::Il2CppArray<::System::Single>* fadeoutIntervals; // 0xD0
+		::Il2CppArray<::UnityEngine::Matrix4x4>* uvs; // 0xD8
+		::Il2CppArray<::System::Single>* times; // 0xE0
+		::System::Collections::Generic::List_1<::System::Object*>* _items; // 0xE8
+		::UnityEngine::Material* m_material; // 0xF0
+		::Il2CppArray<::System::Single>* fadeinIntervals; // 0xF8
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* _frozenFollowEntityIds; // 0x100
+		::Il2CppArray<::System::Single>* flashes; // 0x108
+		::Il2CppArray<::System::Single>* showTimess; // 0x110
+		::Il2CppArray<::UnityEngine::Matrix4x4>* posXOffset; // 0x118
+		::System::Int32 m_NameMainTex; // 0x120
+		::System::Single DamageTextFollowDampingSpeed; // 0x124
+		::System::Single _GlobalAlpha_k__BackingField; // 0x128
+		::System::Int32 population; // 0x12C
+		::UnityEngine::Vector2 _screenSpaceRangeMin; // 0x130
+		::UnityEngine::Vector2 _screenSpaceRangeMax; // 0x138
+		::System::Boolean _isDirty; // 0x140
+		::System::Boolean _IsEnable_k__BackingField; // 0x141
+		::System::Boolean _isPause; // 0x142
+		::System::Boolean DamageTextFollowDampingEnabled; // 0x143
+		::System::Single UnityDamageTextTime; // 0x144
 
 		::System::Void _ctor()
 		{

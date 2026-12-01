@@ -6,10 +6,10 @@
 namespace System::Collections { class Hashtable; }
 namespace System::Runtime::Serialization { class SerializationEventHandler; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_SERIALIZATIONOBJECTMANAGER_ADDONSERIALIZED_OFFSET UNITYSDK_OFFSET(0x1DDABC50)
-#define SYSTEM_RUNTIME_SERIALIZATION_SERIALIZATIONOBJECTMANAGER_RAISEONSERIALIZEDEVENT_OFFSET UNITYSDK_OFFSET(0x1DDABCF0)
-#define SYSTEM_RUNTIME_SERIALIZATION_SERIALIZATIONOBJECTMANAGER_REGISTEROBJECT_OFFSET UNITYSDK_OFFSET(0x1DDABA90)
-#define SYSTEM_RUNTIME_SERIALIZATION_SERIALIZATIONOBJECTMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DDAB970)
+#define SYSTEM_RUNTIME_SERIALIZATION_SERIALIZATIONOBJECTMANAGER_ADDONSERIALIZED_OFFSET UNITYSDK_OFFSET(0x1F3969A0)
+#define SYSTEM_RUNTIME_SERIALIZATION_SERIALIZATIONOBJECTMANAGER_RAISEONSERIALIZEDEVENT_OFFSET UNITYSDK_OFFSET(0x1F396A40)
+#define SYSTEM_RUNTIME_SERIALIZATION_SERIALIZATIONOBJECTMANAGER_REGISTEROBJECT_OFFSET UNITYSDK_OFFSET(0x1F3967E0)
+#define SYSTEM_RUNTIME_SERIALIZATION_SERIALIZATIONOBJECTMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3966C0)
 
 namespace System::Runtime::Serialization
 {
@@ -18,9 +18,9 @@ namespace System::Runtime::Serialization
 	class SerializationObjectManager : public ::System::Object
 	{
 	public:
-		::System::Runtime::Serialization::StreamingContext m_context; // 0x10
-		::System::Runtime::Serialization::SerializationEventHandler* m_onSerializedHandler; // 0x20
-		::System::Collections::Hashtable* m_objectSeenTable; // 0x28
+		::System::Collections::Hashtable* m_objectSeenTable; // 0x10
+		::System::Runtime::Serialization::SerializationEventHandler* m_onSerializedHandler; // 0x18
+		::System::Runtime::Serialization::StreamingContext m_context; // 0x20
 
 		::System::Void _ctor(::System::Runtime::Serialization::StreamingContext context)
 		{

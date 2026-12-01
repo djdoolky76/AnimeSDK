@@ -4,12 +4,12 @@
 
 namespace ZenFulcrum::EmbeddedBrowser { class Browser; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS253_0__CB_NEWWINDOWFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x1FF22130)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS253_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF22120)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS253_0__CB_NEWWINDOWFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x216929A0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS253_0__CTOR_OFFSET UNITYSDK_OFFSET(0x21692990)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Browser___c__DisplayClass253_0_TypeDefinitionIndex = 32641;
+	inline static constexpr unsigned int Browser___c__DisplayClass253_0_TypeDefinitionIndex = 33549;
 
 	class Browser___c__DisplayClass253_0 : public ::System::Object
 	{

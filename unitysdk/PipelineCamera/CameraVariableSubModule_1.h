@@ -9,7 +9,7 @@ namespace PipelineCamera { class ICameraDataBlenderBuilder; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraVariableSubModule_1_TypeDefinitionIndex = 36204;
+	inline static constexpr unsigned int CameraVariableSubModule_1_TypeDefinitionIndex = 37121;
 
 	template <typename T>
 	class CameraVariableSubModule_1 : public ::System::Object

@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FadeAnimationData_TypeDefinitionIndex = 54609;
+	inline static constexpr unsigned int FadeAnimationData_TypeDefinitionIndex = 81245;
 
 	struct alignas(8) FadeAnimationData
 	{

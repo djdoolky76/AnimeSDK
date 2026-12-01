@@ -6,7 +6,7 @@
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int FTransformConfig_TypeDefinitionIndex = 62055;
+	inline static constexpr unsigned int FTransformConfig_TypeDefinitionIndex = 64582;
 
 	struct alignas(4) FTransformConfig
 	{

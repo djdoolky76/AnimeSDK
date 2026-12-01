@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/MonoEffectContrllerModule/GroupPredicate.h"
 #include "unitysdk/MoleMole/MonoEffectContrllerModule/TraceGroupConfig.h"
 
-#define MOLEMOLE_MONOEFFECTCONTRLLERMODULE_TRACEGROUPCONFIGWITHPREDICATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1468D3C0)
+#define MOLEMOLE_MONOEFFECTCONTRLLERMODULE_TRACEGROUPCONFIGWITHPREDICATE__CTOR_OFFSET UNITYSDK_OFFSET(0x164A8440)
 
 namespace MoleMole::MonoEffectContrllerModule
 {
-	inline static constexpr unsigned int TraceGroupConfigWithPredicate_TypeDefinitionIndex = 80384;
+	inline static constexpr unsigned int TraceGroupConfigWithPredicate_TypeDefinitionIndex = 62837;
 
 	class TraceGroupConfigWithPredicate : public ::MoleMole::MonoEffectContrllerModule::TraceGroupConfig
 	{

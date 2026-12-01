@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define FLOWCANVAS_NODES_EXTRACTRAYCASTHIT2D_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EF5ED40)
-#define FLOWCANVAS_NODES_EXTRACTRAYCASTHIT2D__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF5F030)
+#define FLOWCANVAS_NODES_EXTRACTRAYCASTHIT2D_INVOKE_OFFSET UNITYSDK_OFFSET(0x1FE34C70)
+#define FLOWCANVAS_NODES_EXTRACTRAYCASTHIT2D__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE34F60)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractRaycastHit2D_TypeDefinitionIndex = 30280;
+	inline static constexpr unsigned int ExtractRaycastHit2D_TypeDefinitionIndex = 31772;
 
 	class ExtractRaycastHit2D
 	{

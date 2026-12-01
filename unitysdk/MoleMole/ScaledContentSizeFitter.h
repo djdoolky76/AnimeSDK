@@ -3,14 +3,14 @@
 #include "unitysdk/UnityEngine/UI/ContentSizeFitter.h"
 #include "unitysdk/UnityEngine/UI/ContentSizeFitter_FitMode.h"
 
-#define MOLEMOLE_SCALEDCONTENTSIZEFITTER_GETSIZEALONGAXIS_OFFSET UNITYSDK_OFFSET(0x1BDE3710)
-#define MOLEMOLE_SCALEDCONTENTSIZEFITTER_GMCKIMPPAIE_OFFSET UNITYSDK_OFFSET(0x1BDE3830)
-#define MOLEMOLE_SCALEDCONTENTSIZEFITTER_SETSCALEFACTOR_OFFSET UNITYSDK_OFFSET(0x1BDE3770)
-#define MOLEMOLE_SCALEDCONTENTSIZEFITTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1BDE37D0)
+#define MOLEMOLE_SCALEDCONTENTSIZEFITTER_EEIANOAAEFB_OFFSET UNITYSDK_OFFSET(0x1D724C90)
+#define MOLEMOLE_SCALEDCONTENTSIZEFITTER_GETSIZEALONGAXIS_OFFSET UNITYSDK_OFFSET(0x1D724B70)
+#define MOLEMOLE_SCALEDCONTENTSIZEFITTER_SETSCALEFACTOR_OFFSET UNITYSDK_OFFSET(0x1D724BD0)
+#define MOLEMOLE_SCALEDCONTENTSIZEFITTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D724C30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ScaledContentSizeFitter_TypeDefinitionIndex = 40699;
+	inline static constexpr unsigned int ScaledContentSizeFitter_TypeDefinitionIndex = 57469;
 
 	class ScaledContentSizeFitter : public ::UnityEngine::UI::ContentSizeFitter
 	{
@@ -22,19 +22,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCALEDCONTENTSIZEFITTER__CTOR_OFFSET))(this);
 		}
 
-		::System::Single GetSizeAlongAxis(::System::Int32 BHFAGMPDIGJ, ::UnityEngine::UI::ContentSizeFitter_FitMode BKHKOPMILKH)
+		::System::Single GetSizeAlongAxis(::System::Int32 DFAGPDKEHCL, ::UnityEngine::UI::ContentSizeFitter_FitMode FFMMFOMEFPP)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Int32, ::UnityEngine::UI::ContentSizeFitter_FitMode))((::PBYTE)hIl2Cpp + MOLEMOLE_SCALEDCONTENTSIZEFITTER_GETSIZEALONGAXIS_OFFSET))(this, BHFAGMPDIGJ, BKHKOPMILKH);
+			return ((::System::Single(*)(::PVOID, ::System::Int32, ::UnityEngine::UI::ContentSizeFitter_FitMode))((::PBYTE)hIl2Cpp + MOLEMOLE_SCALEDCONTENTSIZEFITTER_GETSIZEALONGAXIS_OFFSET))(this, DFAGPDKEHCL, FFMMFOMEFPP);
 		}
 
-		::System::Void SetScaleFactor(::System::Single CLMNLPKFBFA)
+		::System::Void SetScaleFactor(::System::Single NHMAGAIEOOO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_SCALEDCONTENTSIZEFITTER_SETSCALEFACTOR_OFFSET))(this, CLMNLPKFBFA);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_SCALEDCONTENTSIZEFITTER_SETSCALEFACTOR_OFFSET))(this, NHMAGAIEOOO);
 		}
 
-		::System::Single GMCKIMPPAIE(::System::Int32 MIALFKCCCPI, ::UnityEngine::UI::ContentSizeFitter_FitMode KMGKAIDEIBA)
+		::System::Single EEIANOAAEFB(::System::Int32 JHCNJMPAMGC, ::UnityEngine::UI::ContentSizeFitter_FitMode HKHKMBJKEBI)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Int32, ::UnityEngine::UI::ContentSizeFitter_FitMode))((::PBYTE)hIl2Cpp + MOLEMOLE_SCALEDCONTENTSIZEFITTER_GMCKIMPPAIE_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Single(*)(::PVOID, ::System::Int32, ::UnityEngine::UI::ContentSizeFitter_FitMode))((::PBYTE)hIl2Cpp + MOLEMOLE_SCALEDCONTENTSIZEFITTER_EEIANOAAEFB_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 	};
 }

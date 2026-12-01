@@ -6,7 +6,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Segment2Segment2Intr_TypeDefinitionIndex = 34932;
+	inline static constexpr unsigned int Segment2Segment2Intr_TypeDefinitionIndex = 35840;
 
 	struct alignas(4) Segment2Segment2Intr
 	{

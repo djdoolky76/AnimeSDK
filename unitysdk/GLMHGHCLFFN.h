@@ -1,0 +1,115 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class AFMAIMOOONG;
+class IMGMKMLBKPO;
+class JFDFAMCHEIC;
+class SceneObjectStateClientServer;
+
+#define GLMHGHCLFFN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x15FCE8B0)
+#define GLMHGHCLFFN_FMDMBKHNIBJ_OFFSET UNITYSDK_OFFSET(0x15FCEAD0)
+#define GLMHGHCLFFN_FNLLPAMECHH_OFFSET UNITYSDK_OFFSET(0x15FCEAF0)
+#define GLMHGHCLFFN_GHBIOBFEIAL_OFFSET UNITYSDK_OFFSET(0x15FCE9D0)
+#define GLMHGHCLFFN_GLNBMLMOAAB_OFFSET UNITYSDK_OFFSET(0x15FCEE00)
+#define GLMHGHCLFFN_HFJHONMMLNJ_OFFSET UNITYSDK_OFFSET(0x15FCEB00)
+#define GLMHGHCLFFN_HLOIMOANILO_OFFSET UNITYSDK_OFFSET(0x15FCEE10)
+#define GLMHGHCLFFN_KGBDBFLPPKO_OFFSET UNITYSDK_OFFSET(0x15FCEAE0)
+#define GLMHGHCLFFN_KLPFGGHKAKD_OFFSET UNITYSDK_OFFSET(0x15FCEC50)
+#define GLMHGHCLFFN_LCKGLHJPLNH_OFFSET UNITYSDK_OFFSET(0x15FCEA40)
+#define GLMHGHCLFFN_NEGPLMJGLGE_OFFSET UNITYSDK_OFFSET(0x15FCEB30)
+#define GLMHGHCLFFN_ONCREATE_OFFSET UNITYSDK_OFFSET(0x15FCE7A0)
+#define GLMHGHCLFFN_PFMAKGFJJLJ_OFFSET UNITYSDK_OFFSET(0x15FCEB10)
+#define GLMHGHCLFFN_PIIDDHKPLPM_OFFSET UNITYSDK_OFFSET(0x15FCEB20)
+#define GLMHGHCLFFN_UPDATE_OFFSET UNITYSDK_OFFSET(0x15FCE8F0)
+#define GLMHGHCLFFN__CTOR_OFFSET UNITYSDK_OFFSET(0x15FCE9B0)
+
+inline static constexpr unsigned int GLMHGHCLFFN_TypeDefinitionIndex = 73493;
+
+class GLMHGHCLFFN
+{
+public:
+	::JFDFAMCHEIC* _JMDPEJDFEIO_k__BackingField; // 0x10
+	::SceneObjectStateClientServer* _OODCDELHGMD_k__BackingField; // 0x18
+	::IMGMKMLBKPO* _DCHDHIDAJBL_k__BackingField; // 0x20
+	::AFMAIMOOONG* _DIOKHHPPKFM_k__BackingField; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OnCreate()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_ONCREATE_OFFSET))(this);
+	}
+
+	::System::Void Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Void Update(::System::Single JIFKLPMPILA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_UPDATE_OFFSET))(this, JIFKLPMPILA);
+	}
+
+	::System::Void GHBIOBFEIAL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_GHBIOBFEIAL_OFFSET))(this);
+	}
+
+	::System::Void LCKGLHJPLNH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_LCKGLHJPLNH_OFFSET))(this);
+	}
+
+	::System::Void FMDMBKHNIBJ(::JFDFAMCHEIC* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::JFDFAMCHEIC*))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_FMDMBKHNIBJ_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void KGBDBFLPPKO(::IMGMKMLBKPO* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::IMGMKMLBKPO*))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_KGBDBFLPPKO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::SceneObjectStateClientServer* FNLLPAMECHH()
+	{
+		return ((::SceneObjectStateClientServer*(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_FNLLPAMECHH_OFFSET))(this);
+	}
+
+	::JFDFAMCHEIC* HFJHONMMLNJ()
+	{
+		return ((::JFDFAMCHEIC*(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_HFJHONMMLNJ_OFFSET))(this);
+	}
+
+	::IMGMKMLBKPO* PFMAKGFJJLJ()
+	{
+		return ((::IMGMKMLBKPO*(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_PFMAKGFJJLJ_OFFSET))(this);
+	}
+
+	::System::Void PIIDDHKPLPM(::AFMAIMOOONG* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::AFMAIMOOONG*))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_PIIDDHKPLPM_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void NEGPLMJGLGE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_NEGPLMJGLGE_OFFSET))(this);
+	}
+
+	::System::Void KLPFGGHKAKD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_KLPFGGHKAKD_OFFSET))(this);
+	}
+
+	::AFMAIMOOONG* GLNBMLMOAAB()
+	{
+		return ((::AFMAIMOOONG*(*)(::PVOID))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_GLNBMLMOAAB_OFFSET))(this);
+	}
+
+	::System::Void HLOIMOANILO(::SceneObjectStateClientServer* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::SceneObjectStateClientServer*))((::PBYTE)hIl2Cpp + GLMHGHCLFFN_HLOIMOANILO_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_ABILITY_NPCABILITYDITHERPARAMETERS__CTOR_OFFSET UNITYSDK_OFFSET(0xEE78570)
+#define NPCCROWD_ABILITY_NPCABILITYDITHERPARAMETERS__CTOR_OFFSET UNITYSDK_OFFSET(0x11F1BAC0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityDitherParameters_TypeDefinitionIndex = 46410;
+	inline static constexpr unsigned int NPCAbilityDitherParameters_TypeDefinitionIndex = 82277;
 
 	class NPCAbilityDitherParameters : public ::System::Object
 	{

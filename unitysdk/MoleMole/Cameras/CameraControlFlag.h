@@ -3,13 +3,13 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_CAMERAS_CAMERACONTROLFLAG_GET_POINTERDRAGDELTAMULTIPLATFORM_OFFSET UNITYSDK_OFFSET(0x785C00)
-#define MOLEMOLE_CAMERAS_CAMERACONTROLFLAG_GIALDDHFBLF_OFFSET UNITYSDK_OFFSET(0x785C10)
-#define MOLEMOLE_CAMERAS_CAMERACONTROLFLAG_NPOLNFDBOOD_OFFSET UNITYSDK_OFFSET(0x785CE0)
+#define MOLEMOLE_CAMERAS_CAMERACONTROLFLAG_DCLLNLJGPHM_OFFSET UNITYSDK_OFFSET(0x87DD10)
+#define MOLEMOLE_CAMERAS_CAMERACONTROLFLAG_GET_POINTERDRAGDELTAMULTIPLATFORM_OFFSET UNITYSDK_OFFSET(0x87DD00)
+#define MOLEMOLE_CAMERAS_CAMERACONTROLFLAG_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x87DDE0)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int CameraControlFlag_TypeDefinitionIndex = 43722;
+	inline static constexpr unsigned int CameraControlFlag_TypeDefinitionIndex = 61169;
 
 	struct alignas(4) CameraControlFlag
 	{
@@ -31,15 +31,15 @@ namespace MoleMole::Cameras
 		}
 
 		/*
-		::System::Void GIALDDHFBLF(::MoleMole::Cameras::CameraControlFlag HODAIDNDKHD)
+		::System::Void DCLLNLJGPHM(::MoleMole::Cameras::CameraControlFlag KDGLIEKCDJB)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Cameras::CameraControlFlag))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_CAMERACONTROLFLAG_GIALDDHFBLF_OFFSET))(this, HODAIDNDKHD);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Cameras::CameraControlFlag))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_CAMERACONTROLFLAG_DCLLNLJGPHM_OFFSET))(this, KDGLIEKCDJB);
 		}
 		*/
 
-		::System::Void NPOLNFDBOOD()
+		::System::Void OCBKAGJIFII()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_CAMERACONTROLFLAG_NPOLNFDBOOD_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_CAMERACONTROLFLAG_OCBKAGJIFII_OFFSET))(this);
 		}
 	};
 }

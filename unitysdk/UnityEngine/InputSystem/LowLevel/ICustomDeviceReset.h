@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int ICustomDeviceReset_TypeDefinitionIndex = 31944;
+	inline static constexpr unsigned int ICustomDeviceReset_TypeDefinitionIndex = 32852;
 
 	class ICustomDeviceReset
 	{

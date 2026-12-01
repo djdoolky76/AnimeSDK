@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/InputLogicEventType.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_UIMAINCITYMINIMENUINPUTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x183E92E0)
+#define MOLEMOLE_UIMAINCITYMINIMENUINPUTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4AC610)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMiniMenuInputConfig_TypeDefinitionIndex = 62329;
+	inline static constexpr unsigned int UIMainCityMiniMenuInputConfig_TypeDefinitionIndex = 91190;
 
 	class UIMainCityMiniMenuInputConfig : public ::UnityEngine::MonoBehaviour
 	{

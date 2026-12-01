@@ -6,29 +6,29 @@ namespace System { class EventArgs; }
 namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Func_1; }
 
-#define MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__BINDTWEENSLOT_B__153_1_OFFSET UNITYSDK_OFFSET(0x166DBFF0)
-#define MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x166DBDD0)
-#define MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x166DBE10)
-#define MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__REGISTERALLEVENTS_B__110_0_OFFSET UNITYSDK_OFFSET(0x166DBE20)
+#define MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__BINDTWEENSLOT_B__156_1_OFFSET UNITYSDK_OFFSET(0x1A1BE700)
+#define MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A1BE490)
+#define MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1BE4D0)
+#define MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__REGISTERALLEVENTS_B__113_0_OFFSET UNITYSDK_OFFSET(0x1A1BE4E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStreamingGamePageController___c_TypeDefinitionIndex = 68301;
+	inline static constexpr unsigned int UIStreamingGamePageController___c_TypeDefinitionIndex = 74201;
 
 	class UIStreamingGamePageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::EventArgs*>** StaticGet___9__110_0()
+		static ::System::Action_1<::System::EventArgs*>** StaticGet___9__113_0()
 		{
-			return (::System::Action_1<::System::EventArgs*>**)Il2CppClass::FromTypeDefinitionIndex(UIStreamingGamePageController___c_TypeDefinitionIndex)->GetStaticField(0x356B0);
+			return (::System::Action_1<::System::EventArgs*>**)Il2CppClass::FromTypeDefinitionIndex(UIStreamingGamePageController___c_TypeDefinitionIndex)->GetStaticField(0x37A90);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIStreamingGamePageController___c_TypeDefinitionIndex)->GetStaticField(0x356B8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIStreamingGamePageController___c_TypeDefinitionIndex)->GetStaticField(0x37A98);
 		}
-		static ::System::Func_1<::System::Int32>** StaticGet___9__153_1()
+		static ::System::Func_1<::System::Int32>** StaticGet___9__156_1()
 		{
-			return (::System::Func_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIStreamingGamePageController___c_TypeDefinitionIndex)->GetStaticField(0x356C0);
+			return (::System::Func_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIStreamingGamePageController___c_TypeDefinitionIndex)->GetStaticField(0x37AA0);
 		}
 
 		static ::System::Void _cctor()
@@ -41,14 +41,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _RegisterAllEvents_b__110_0(::System::EventArgs* args)
+		::System::Void _RegisterAllEvents_b__113_0(::System::EventArgs* args)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__REGISTERALLEVENTS_B__110_0_OFFSET))(this, args);
+			return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__REGISTERALLEVENTS_B__113_0_OFFSET))(this, args);
 		}
 
-		::System::Int32 _BindTweenSlot_b__153_1()
+		::System::Int32 _BindTweenSlot_b__156_1()
 		{
-			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__BINDTWEENSLOT_B__153_1_OFFSET))(this);
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISTREAMINGGAMEPAGECONTROLLER___C__BINDTWEENSLOT_B__156_1_OFFSET))(this);
 		}
 	};
 }

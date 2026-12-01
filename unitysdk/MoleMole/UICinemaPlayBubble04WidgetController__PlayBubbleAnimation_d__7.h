@@ -9,22 +9,22 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define MOLEMOLE_UICINEMAPLAYBUBBLE04WIDGETCONTROLLER__PLAYBUBBLEANIMATION_D__7_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x7C5100)
-#define MOLEMOLE_UICINEMAPLAYBUBBLE04WIDGETCONTROLLER__PLAYBUBBLEANIMATION_D__7_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define MOLEMOLE_UICINEMAPLAYBUBBLE04WIDGETCONTROLLER__PLAYBUBBLEANIMATION_D__7_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x87DBA0)
+#define MOLEMOLE_UICINEMAPLAYBUBBLE04WIDGETCONTROLLER__PLAYBUBBLEANIMATION_D__7_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICinemaPlayBubble04WidgetController__PlayBubbleAnimation_d__7_TypeDefinitionIndex = 77272;
+	inline static constexpr unsigned int UICinemaPlayBubble04WidgetController__PlayBubbleAnimation_d__7_TypeDefinitionIndex = 61499;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7>
 	struct alignas(8) UICinemaPlayBubble04WidgetController__PlayBubbleAnimation_d__7
 	{
-		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskVoidMethodBuilder __t__builder; // 0x10
-		::System::String* animString; // 0x18
+		::System::String* animString; // 0x10
+		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskVoidMethodBuilder __t__builder; // 0x18
 		::System::Object* __u__1; // 0x20
 		::System::Byte _padding0[0x8];
-		::Cysharp::Threading::Tasks::UniTask_Awaiter __u__2; // 0x30
-		::MoleMole::UICinemaPlayBubble04WidgetController* __4__this; // 0x40
+		::MoleMole::UICinemaPlayBubble04WidgetController* __4__this; // 0x30
+		::Cysharp::Threading::Tasks::UniTask_Awaiter __u__2; // 0x38
 		::System::Boolean isHide; // 0x48
 		::System::Byte _padding1[0x3];
 		::System::Int32 __1__state; // 0x4C

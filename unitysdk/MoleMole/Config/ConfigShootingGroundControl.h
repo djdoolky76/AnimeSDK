@@ -4,11 +4,11 @@
 #include "unitysdk/MoleMole/Config/ConfigShootingGroundControl_ZoomInputType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_CONFIGSHOOTINGGROUNDCONTROL__CTOR_OFFSET UNITYSDK_OFFSET(0x190A5680)
+#define MOLEMOLE_CONFIG_CONFIGSHOOTINGGROUNDCONTROL__CTOR_OFFSET UNITYSDK_OFFSET(0x1D890E10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigShootingGroundControl_TypeDefinitionIndex = 61525;
+	inline static constexpr unsigned int ConfigShootingGroundControl_TypeDefinitionIndex = 43810;
 
 	class ConfigShootingGroundControl : public ::System::Object
 	{

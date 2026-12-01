@@ -3,11 +3,11 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int PatternShape_BaseRotYType_TypeDefinitionIndex = 81944;
+	inline static constexpr unsigned int PatternShape_BaseRotYType_TypeDefinitionIndex = 73645;
 
 	enum class PatternShape_BaseRotYType : ::System::Int32
 	{
-		AttachPoint = 1,
 		EntityTransform = 0,
+		AttachPoint = 1,
 	};
 }

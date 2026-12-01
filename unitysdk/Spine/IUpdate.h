@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int IUpdate_TypeDefinitionIndex = 32997;
+	inline static constexpr unsigned int IUpdate_TypeDefinitionIndex = 33905;
 
 	class IUpdate
 	{

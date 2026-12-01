@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int LightEvent_TypeDefinitionIndex = 6184;
+	inline static constexpr unsigned int LightEvent_TypeDefinitionIndex = 6187;
 
 	enum class LightEvent : ::System::Int32
 	{

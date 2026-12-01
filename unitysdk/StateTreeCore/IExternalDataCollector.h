@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int IExternalDataCollector_TypeDefinitionIndex = 30973;
+	inline static constexpr unsigned int IExternalDataCollector_TypeDefinitionIndex = 31869;
 
 	class IExternalDataCollector
 	{

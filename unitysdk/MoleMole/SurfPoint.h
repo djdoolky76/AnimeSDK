@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_SURFPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0989C0)
+#define MOLEMOLE_SURFPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4E4F50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SurfPoint_TypeDefinitionIndex = 85012;
+	inline static constexpr unsigned int SurfPoint_TypeDefinitionIndex = 60149;
 
 	class SurfPoint : public ::System::Object
 	{

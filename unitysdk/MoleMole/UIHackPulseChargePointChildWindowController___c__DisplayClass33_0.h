@@ -6,19 +6,19 @@ namespace MoleMole { class UIHackPulseChargePointChildWindowController; }
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIHACKPULSECHARGEPOINTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x180C54F0)
-#define MOLEMOLE_UIHACKPULSECHARGEPOINTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS33_0__TRYPLAYROOTFADE_B__0_OFFSET UNITYSDK_OFFSET(0x180C5500)
+#define MOLEMOLE_UIHACKPULSECHARGEPOINTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5FC8E0)
+#define MOLEMOLE_UIHACKPULSECHARGEPOINTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS33_0__TRYPLAYROOTFADE_B__0_OFFSET UNITYSDK_OFFSET(0x1A5FC8F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHackPulseChargePointChildWindowController___c__DisplayClass33_0_TypeDefinitionIndex = 90659;
+	inline static constexpr unsigned int UIHackPulseChargePointChildWindowController___c__DisplayClass33_0_TypeDefinitionIndex = 75006;
 
 	class UIHackPulseChargePointChildWindowController___c__DisplayClass33_0 : public ::System::Object
 	{
 	public:
-		::System::Action* callback; // 0x10
+		::System::String* clipName; // 0x10
 		::MoleMole::UIHackPulseChargePointChildWindowController* __4__this; // 0x18
-		::System::String* clipName; // 0x20
+		::System::Action* callback; // 0x20
 
 		::System::Void _ctor()
 		{

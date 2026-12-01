@@ -2,18 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class NBDLJECLJJO;
+class BGOAALCJNBA;
+class IBPFCIAIPLH;
 
-#define MOLEMOLE_UISHOPGOODSPRICEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14CD1EA0)
+#define MOLEMOLE_UISHOPGOODSPRICEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1582A4F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIShopGoodsPriceWidgetController_Context_TypeDefinitionIndex = 83954;
+	inline static constexpr unsigned int UIShopGoodsPriceWidgetController_Context_TypeDefinitionIndex = 51790;
 
 	class UIShopGoodsPriceWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::NBDLJECLJJO* GoodsData; // 0x28
+		::BGOAALCJNBA* SubTab; // 0x28
+		::IBPFCIAIPLH* GoodsData; // 0x30
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PopImageType_TypeDefinitionIndex = 19517;
+	inline static constexpr unsigned int PopImageType_TypeDefinitionIndex = 20091;
 
 	enum class PopImageType : ::System::Int32
 	{

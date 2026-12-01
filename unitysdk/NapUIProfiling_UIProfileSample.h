@@ -5,10 +5,10 @@
 
 namespace UnityEngine { class Transform; }
 
-#define NAPUIPROFILING_UIPROFILESAMPLE_CREATE_OFFSET UNITYSDK_OFFSET(0x1FC7C9F0)
-#define NAPUIPROFILING_UIPROFILESAMPLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x99CF20)
+#define NAPUIPROFILING_UIPROFILESAMPLE_CREATE_OFFSET UNITYSDK_OFFSET(0x213C2070)
+#define NAPUIPROFILING_UIPROFILESAMPLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xA212C0)
 
-inline static constexpr unsigned int NapUIProfiling_UIProfileSample_TypeDefinitionIndex = 18338;
+inline static constexpr unsigned int NapUIProfiling_UIProfileSample_TypeDefinitionIndex = 18910;
 
 struct alignas(4) NapUIProfiling_UIProfileSample
 {

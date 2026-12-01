@@ -6,11 +6,11 @@ namespace MoleMole { class ActivityAnimSetSetting; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_MONOACTIVITYANIMSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x135B28B0)
+#define MOLEMOLE_MONOACTIVITYANIMSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x15136F30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoActivityAnimSetting_TypeDefinitionIndex = 78840;
+	inline static constexpr unsigned int MonoActivityAnimSetting_TypeDefinitionIndex = 96411;
 
 	class MonoActivityAnimSetting : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

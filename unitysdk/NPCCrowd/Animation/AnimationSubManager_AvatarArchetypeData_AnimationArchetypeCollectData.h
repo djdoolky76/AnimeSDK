@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AvatarArchetypeData_AnimationArchetypeCollectData_TypeDefinitionIndex = 81135;
+	inline static constexpr unsigned int AnimationSubManager_AvatarArchetypeData_AnimationArchetypeCollectData_TypeDefinitionIndex = 84389;
 
 	struct alignas(4) AnimationSubManager_AvatarArchetypeData_AnimationArchetypeCollectData
 	{

@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/DHCKLHHIHKN_HABHDOKKBDE.h"
+
+namespace System { class Random; }
+
+#define DHCKLHHIHKN_MKDCLGMIHHO_BDIDLPJKBFH_OFFSET UNITYSDK_OFFSET(0x19A14AF0)
+#define DHCKLHHIHKN_MKDCLGMIHHO_BOIDOEPKCEM_OFFSET UNITYSDK_OFFSET(0x19A149E0)
+#define DHCKLHHIHKN_MKDCLGMIHHO_NOJGJJBBBAL_OFFSET UNITYSDK_OFFSET(0x19A14A50)
+
+inline static constexpr unsigned int DHCKLHHIHKN_MKDCLGMIHHO_TypeDefinitionIndex = 58376;
+
+class DHCKLHHIHKN_MKDCLGMIHHO : public ::System::Object
+{
+public:
+	static ::System::UInt32 BOIDOEPKCEM(::System::Int32 FIOJDHIECHP, ::System::UInt64 AOMLAMMHNIN)
+	{
+		return ((::System::UInt32(*)(::System::Int32, ::System::UInt64))((::PBYTE)hIl2Cpp + DHCKLHHIHKN_MKDCLGMIHHO_BOIDOEPKCEM_OFFSET))(FIOJDHIECHP, AOMLAMMHNIN);
+	}
+
+	static ::DHCKLHHIHKN_HABHDOKKBDE NOJGJJBBBAL(::System::Int32 FIOJDHIECHP, ::System::UInt64 AOMLAMMHNIN)
+	{
+		return ((::DHCKLHHIHKN_HABHDOKKBDE(*)(::System::Int32, ::System::UInt64))((::PBYTE)hIl2Cpp + DHCKLHHIHKN_MKDCLGMIHHO_NOJGJJBBBAL_OFFSET))(FIOJDHIECHP, AOMLAMMHNIN);
+	}
+
+	static ::System::Random* BDIDLPJKBFH(::System::Int32 FIOJDHIECHP, ::System::UInt64 AOMLAMMHNIN)
+	{
+		return ((::System::Random*(*)(::System::Int32, ::System::UInt64))((::PBYTE)hIl2Cpp + DHCKLHHIHKN_MKDCLGMIHHO_BDIDLPJKBFH_OFFSET))(FIOJDHIECHP, AOMLAMMHNIN);
+	}
+};

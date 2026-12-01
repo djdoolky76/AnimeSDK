@@ -1,0 +1,74 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BGHBNEMGPFO.h"
+#include "unitysdk/MoleMole/ELocalPlayType.h"
+#include "unitysdk/System/Object.h"
+
+class CJLGAHPBMNL;
+class DLEMBIHAHKC;
+class IKEGGHBHIBJ;
+class KLAALPHACFG;
+class LIHMDNHOAFJ;
+class OLNCHEEFENF;
+namespace System { template <typename T> class Func_1; }
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+
+#define MPDFKFGLILC_AGHCLKGABGA_CEFLKOENMMG_OFFSET UNITYSDK_OFFSET(0x15D7A700)
+#define MPDFKFGLILC_AGHCLKGABGA_HIBNJGHMNJE_OFFSET UNITYSDK_OFFSET(0x15D7A480)
+#define MPDFKFGLILC_AGHCLKGABGA_IFKGJFNBJHB_OFFSET UNITYSDK_OFFSET(0x15D7A520)
+#define MPDFKFGLILC_AGHCLKGABGA_JAMPMOFFOJK_OFFSET UNITYSDK_OFFSET(0x15D7B840)
+#define MPDFKFGLILC_AGHCLKGABGA_KKDFIIADGBB_OFFSET UNITYSDK_OFFSET(0x15D79A30)
+#define MPDFKFGLILC_AGHCLKGABGA_LPIIDHHKMCC_OFFSET UNITYSDK_OFFSET(0x15D7B5C0)
+#define MPDFKFGLILC_AGHCLKGABGA_PDMLFOICKMG_OFFSET UNITYSDK_OFFSET(0x15D7A790)
+#define MPDFKFGLILC_AGHCLKGABGA__CCTOR_OFFSET UNITYSDK_OFFSET(0x15D77CF0)
+
+inline static constexpr unsigned int MPDFKFGLILC_AGHCLKGABGA_TypeDefinitionIndex = 59282;
+
+class MPDFKFGLILC_AGHCLKGABGA : public ::System::Object
+{
+public:
+	static ::System::Collections::Generic::Dictionary_2<::MoleMole::ELocalPlayType, ::System::Func_1<::CJLGAHPBMNL*>*>** StaticGet_OIFDPBLNEKM()
+	{
+		return (::System::Collections::Generic::Dictionary_2<::MoleMole::ELocalPlayType, ::System::Func_1<::CJLGAHPBMNL*>*>**)Il2CppClass::FromTypeDefinitionIndex(MPDFKFGLILC_AGHCLKGABGA_TypeDefinitionIndex)->GetStaticField(0x39230);
+	}
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MPDFKFGLILC_AGHCLKGABGA__CCTOR_OFFSET))();
+	}
+
+	static ::KLAALPHACFG* KKDFIIADGBB(::System::Boolean IDOKDJKHKPF)
+	{
+		return ((::KLAALPHACFG*(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MPDFKFGLILC_AGHCLKGABGA_KKDFIIADGBB_OFFSET))(IDOKDJKHKPF);
+	}
+
+	static ::KLAALPHACFG* IFKGJFNBJHB(::BGHBNEMGPFO ANJNMCHFCPG)
+	{
+		return ((::KLAALPHACFG*(*)(::BGHBNEMGPFO))((::PBYTE)hIl2Cpp + MPDFKFGLILC_AGHCLKGABGA_IFKGJFNBJHB_OFFSET))(ANJNMCHFCPG);
+	}
+
+	static ::IKEGGHBHIBJ* CEFLKOENMMG(::DLEMBIHAHKC* EHHHIGJJOLK)
+	{
+		return ((::IKEGGHBHIBJ*(*)(::DLEMBIHAHKC*))((::PBYTE)hIl2Cpp + MPDFKFGLILC_AGHCLKGABGA_CEFLKOENMMG_OFFSET))(EHHHIGJJOLK);
+	}
+
+	static ::System::Boolean HIBNJGHMNJE(::DLEMBIHAHKC* EHHHIGJJOLK, ::OLNCHEEFENF*& NMKBNENIHGC)
+	{
+		return ((::System::Boolean(*)(::DLEMBIHAHKC*, ::OLNCHEEFENF*&))((::PBYTE)hIl2Cpp + MPDFKFGLILC_AGHCLKGABGA_HIBNJGHMNJE_OFFSET))(EHHHIGJJOLK, NMKBNENIHGC);
+	}
+
+	static ::KLAALPHACFG* PDMLFOICKMG(::System::Boolean GDLGIMOBMCB)
+	{
+		return ((::KLAALPHACFG*(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MPDFKFGLILC_AGHCLKGABGA_PDMLFOICKMG_OFFSET))(GDLGIMOBMCB);
+	}
+
+	static ::LIHMDNHOAFJ* LPIIDHHKMCC()
+	{
+		return ((::LIHMDNHOAFJ*(*)())((::PBYTE)hIl2Cpp + MPDFKFGLILC_AGHCLKGABGA_LPIIDHHKMCC_OFFSET))();
+	}
+
+	static ::System::Void JAMPMOFFOJK(::DLEMBIHAHKC* EHHHIGJJOLK)
+	{
+		return ((::System::Void(*)(::DLEMBIHAHKC*))((::PBYTE)hIl2Cpp + MPDFKFGLILC_AGHCLKGABGA_JAMPMOFFOJK_OFFSET))(EHHHIGJJOLK);
+	}
+};

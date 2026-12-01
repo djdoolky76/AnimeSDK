@@ -3,12 +3,12 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EMailConfigType_TypeDefinitionIndex = 10204;
+	inline static constexpr unsigned int EMailConfigType_TypeDefinitionIndex = 13930;
 
 	enum class EMailConfigType : ::System::Int16
 	{
-		Operation = 1,
-		UserDefine = 2,
 		Common = 0,
+		UserDefine = 2,
+		Operation = 1,
 	};
 }

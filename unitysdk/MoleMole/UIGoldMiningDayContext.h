@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/DBGBLCGFDNM.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
-#include "unitysdk/NAGFHFBHMCJ.h"
 
-#define MOLEMOLE_UIGOLDMININGDAYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18E62980)
+#define MOLEMOLE_UIGOLDMININGDAYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C09AF50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGoldMiningDayContext_TypeDefinitionIndex = 68235;
+	inline static constexpr unsigned int UIGoldMiningDayContext_TypeDefinitionIndex = 92133;
 
 	class UIGoldMiningDayContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::NAGFHFBHMCJ oepnType; // 0x28
+		::DBGBLCGFDNM oepnType; // 0x28
 
 		::System::Void _ctor()
 		{

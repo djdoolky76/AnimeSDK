@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class HGAEGFJFNAJ;
+
+#define HGAEGFJFNAJ_DHNDHJCBCGE_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x178B5B40)
+#define HGAEGFJFNAJ_DHNDHJCBCGE_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x178B5DD0)
+#define HGAEGFJFNAJ_DHNDHJCBCGE_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x178B5E30)
+#define HGAEGFJFNAJ_DHNDHJCBCGE_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x178B5DE0)
+#define HGAEGFJFNAJ_DHNDHJCBCGE_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x178B5B30)
+#define HGAEGFJFNAJ_DHNDHJCBCGE__CTOR_OFFSET UNITYSDK_OFFSET(0x178B5B20)
+
+inline static constexpr unsigned int HGAEGFJFNAJ_DHNDHJCBCGE_TypeDefinitionIndex = 53139;
+
+class HGAEGFJFNAJ_DHNDHJCBCGE : public ::System::Object
+{
+public:
+	::System::Object* JDGPOCBBICN; // 0x10
+	::HGAEGFJFNAJ* FNBOEMNMCMG; // 0x18
+	::System::Int32 MKKFGKAKCJO; // 0x20
+
+	::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HGAEGFJFNAJ_DHNDHJCBCGE__CTOR_OFFSET))(this, MKKFGKAKCJO);
+	}
+
+	::System::Void System_IDisposable_Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGAEGFJFNAJ_DHNDHJCBCGE_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean MoveNext()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HGAEGFJFNAJ_DHNDHJCBCGE_MOVENEXT_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + HGAEGFJFNAJ_DHNDHJCBCGE_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Void System_Collections_IEnumerator_Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGAEGFJFNAJ_DHNDHJCBCGE_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_IEnumerator_get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + HGAEGFJFNAJ_DHNDHJCBCGE_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+	}
+};

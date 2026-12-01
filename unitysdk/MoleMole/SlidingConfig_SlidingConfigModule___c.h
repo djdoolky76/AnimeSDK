@@ -5,24 +5,24 @@
 namespace MoleMole { class SlidingConfig; }
 namespace System { template <typename T> class Func_1; }
 
-#define MOLEMOLE_SLIDINGCONFIG_SLIDINGCONFIGMODULE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14BC5C50)
-#define MOLEMOLE_SLIDINGCONFIG_SLIDINGCONFIGMODULE___C__CREATEOP_B__2_0_OFFSET UNITYSDK_OFFSET(0x14BC5CA0)
-#define MOLEMOLE_SLIDINGCONFIG_SLIDINGCONFIGMODULE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x14BC5C90)
+#define MOLEMOLE_SLIDINGCONFIG_SLIDINGCONFIGMODULE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18D25A90)
+#define MOLEMOLE_SLIDINGCONFIG_SLIDINGCONFIGMODULE___C__CREATEOP_B__2_0_OFFSET UNITYSDK_OFFSET(0x18D25AE0)
+#define MOLEMOLE_SLIDINGCONFIG_SLIDINGCONFIGMODULE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18D25AD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SlidingConfig_SlidingConfigModule___c_TypeDefinitionIndex = 70698;
+	inline static constexpr unsigned int SlidingConfig_SlidingConfigModule___c_TypeDefinitionIndex = 46639;
 
 	class SlidingConfig_SlidingConfigModule___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SlidingConfig_SlidingConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x4E990);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SlidingConfig_SlidingConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x54490);
 		}
 		static ::System::Func_1<::MoleMole::SlidingConfig*>** StaticGet___9__2_0()
 		{
-			return (::System::Func_1<::MoleMole::SlidingConfig*>**)Il2CppClass::FromTypeDefinitionIndex(SlidingConfig_SlidingConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x4E998);
+			return (::System::Func_1<::MoleMole::SlidingConfig*>**)Il2CppClass::FromTypeDefinitionIndex(SlidingConfig_SlidingConfigModule___c_TypeDefinitionIndex)->GetStaticField(0x54498);
 		}
 
 		static ::System::Void _cctor()

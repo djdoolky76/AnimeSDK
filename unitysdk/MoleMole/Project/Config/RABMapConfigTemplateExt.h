@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/FlatBuffers/Config/RABMapConfigTemplate.h"
-#include "unitysdk/HGOBJKFDAHJ.h"
+#include "unitysdk/LLLHMNNPIHM.h"
 
-class KGBFLHNJHHN;
+class MFMJJPPCBLI;
 
-#define MOLEMOLE_PROJECT_CONFIG_RABMAPCONFIGTEMPLATEEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF679C0)
+#define MOLEMOLE_PROJECT_CONFIG_RABMAPCONFIGTEMPLATEEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x180809E0)
 
 namespace MoleMole::Project::Config
 {
-	inline static constexpr unsigned int RABMapConfigTemplateExt_TypeDefinitionIndex = 10671;
+	inline static constexpr unsigned int RABMapConfigTemplateExt_TypeDefinitionIndex = 14910;
 
 	class RABMapConfigTemplateExt : public ::MoleMole::FlatBuffers::Config::RABMapConfigTemplate
 	{
 	public:
-		::System::Void _ctor(::HGOBJKFDAHJ data, ::KGBFLHNJHHN* notify)
+		::System::Void _ctor(::LLLHMNNPIHM data, ::MFMJJPPCBLI* notify)
 		{
-			return ((::System::Void(*)(::PVOID, ::HGOBJKFDAHJ, ::KGBFLHNJHHN*))((::PBYTE)hIl2Cpp + MOLEMOLE_PROJECT_CONFIG_RABMAPCONFIGTEMPLATEEXT__CTOR_OFFSET))(this, data, notify);
+			return ((::System::Void(*)(::PVOID, ::LLLHMNNPIHM, ::MFMJJPPCBLI*))((::PBYTE)hIl2Cpp + MOLEMOLE_PROJECT_CONFIG_RABMAPCONFIGTEMPLATEEXT__CTOR_OFFSET))(this, data, notify);
 		}
 	};
 }

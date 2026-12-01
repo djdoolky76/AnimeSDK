@@ -7,11 +7,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 
-#define TWOPOINTSLINKGENERATOR_SETUPMATERIALS_OFFSET UNITYSDK_OFFSET(0x1BA05E40)
-#define TWOPOINTSLINKGENERATOR_UPDATE_OFFSET UNITYSDK_OFFSET(0x1BA060B0)
-#define TWOPOINTSLINKGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA06610)
+#define TWOPOINTSLINKGENERATOR_SETUPMATERIALS_OFFSET UNITYSDK_OFFSET(0x1CB1F590)
+#define TWOPOINTSLINKGENERATOR_UPDATE_OFFSET UNITYSDK_OFFSET(0x1CB1F800)
+#define TWOPOINTSLINKGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1CB1FD60)
 
-inline static constexpr unsigned int TwoPointsLinkGenerator_TypeDefinitionIndex = 74838;
+inline static constexpr unsigned int TwoPointsLinkGenerator_TypeDefinitionIndex = 95650;
 
 class TwoPointsLinkGenerator : public ::UnityEngine::MonoBehaviour
 {

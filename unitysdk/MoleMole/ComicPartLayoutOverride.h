@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_COMICPARTLAYOUTOVERRIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD5E200)
+#define MOLEMOLE_COMICPARTLAYOUTOVERRIDE__CTOR_OFFSET UNITYSDK_OFFSET(0x2149DD80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicPartLayoutOverride_TypeDefinitionIndex = 32217;
+	inline static constexpr unsigned int ComicPartLayoutOverride_TypeDefinitionIndex = 33125;
 
 	class ComicPartLayoutOverride : public ::System::Object
 	{

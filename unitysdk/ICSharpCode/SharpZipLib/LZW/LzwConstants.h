@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ICSHARPCODE_SHARPZIPLIB_LZW_LZWCONSTANTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD52BB0)
+#define ICSHARPCODE_SHARPZIPLIB_LZW_LZWCONSTANTS__CTOR_OFFSET UNITYSDK_OFFSET(0x21492740)
 
 namespace ICSharpCode::SharpZipLib::LZW
 {
-	inline static constexpr unsigned int LzwConstants_TypeDefinitionIndex = 6819;
+	inline static constexpr unsigned int LzwConstants_TypeDefinitionIndex = 6822;
 
 	class LzwConstants : public ::System::Object
 	{

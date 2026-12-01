@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define XFTWEAPON_XWEAPONUTIL_FLOATEQUAL_OFFSET UNITYSDK_OFFSET(0x1EC82730)
-#define XFTWEAPON_XWEAPONUTIL_VECTOR3EQUAL_OFFSET UNITYSDK_OFFSET(0x1EC78210)
+#define XFTWEAPON_XWEAPONUTIL_FLOATEQUAL_OFFSET UNITYSDK_OFFSET(0x203A7B30)
+#define XFTWEAPON_XWEAPONUTIL_VECTOR3EQUAL_OFFSET UNITYSDK_OFFSET(0x2039CDE0)
 
 namespace XftWeapon
 {
-	inline static constexpr unsigned int XWeaponUtil_TypeDefinitionIndex = 37976;
+	inline static constexpr unsigned int XWeaponUtil_TypeDefinitionIndex = 38895;
 
 	class XWeaponUtil : public ::System::Object
 	{

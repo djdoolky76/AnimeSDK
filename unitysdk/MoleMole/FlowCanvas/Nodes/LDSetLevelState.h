@@ -8,20 +8,20 @@ namespace FlowCanvas { class FlowInput; }
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { class ValueInput; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETLEVELSTATE_BEGIN_OFFSET UNITYSDK_OFFSET(0x1356DFE0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETLEVELSTATE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1356DDB0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETLEVELSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1356E5C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETLEVELSTATE_BEGIN_OFFSET UNITYSDK_OFFSET(0x150EE9F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETLEVELSTATE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x150EE7C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETLEVELSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x150EEFD0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSetLevelState_TypeDefinitionIndex = 57198;
+	inline static constexpr unsigned int LDSetLevelState_TypeDefinitionIndex = 43387;
 
 	class LDSetLevelState : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* _output; // 0xA8
-		::FlowCanvas::FlowInput* beginFlowInput; // 0xB0
-		::FlowCanvas::ValueInput* inputValue; // 0xB8
+		::FlowCanvas::ValueInput* inputValue; // 0xA8
+		::FlowCanvas::FlowOutput* _output; // 0xB0
+		::FlowCanvas::FlowInput* beginFlowInput; // 0xB8
 		::MoleMole::LevelStateDefine_ELevelStateName LevelStateName; // 0xC0
 
 		::System::Void _ctor()

@@ -14,47 +14,47 @@ namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine::NAPRenderPipeline0 { template <typename T> class ObjectPool_1; }
 
-#define OPAQUESOFTEDGERENDERER_CREATEOBJECTINFO_OFFSET UNITYSDK_OFFSET(0x1CF71CB0)
-#define OPAQUESOFTEDGERENDERER_DRAWSOFTEDGEGBUFFER_OFFSET UNITYSDK_OFFSET(0x1CF709D0)
-#define OPAQUESOFTEDGERENDERER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1CF71B70)
-#define OPAQUESOFTEDGERENDERER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1CF71850)
-#define OPAQUESOFTEDGERENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1CF71140)
-#define OPAQUESOFTEDGERENDERER_ONWILLRENDEROBJECT_OFFSET UNITYSDK_OFFSET(0x1CF71BC0)
-#define OPAQUESOFTEDGERENDERER_REFRESHCACHEDINFO_OFFSET UNITYSDK_OFFSET(0x1CF71210)
-#define OPAQUESOFTEDGERENDERER_RELEASEOBJECTINFO_OFFSET UNITYSDK_OFFSET(0x1CF71A00)
-#define OPAQUESOFTEDGERENDERER_RESETCACHEDDATA_OFFSET UNITYSDK_OFFSET(0x1CF711C0)
-#define OPAQUESOFTEDGERENDERER_SYNCGIINFO_OFFSET UNITYSDK_OFFSET(0x1CF722C0)
-#define OPAQUESOFTEDGERENDERER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CF728E0)
-#define OPAQUESOFTEDGERENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF72880)
+#define OPAQUESOFTEDGERENDERER_CREATEOBJECTINFO_OFFSET UNITYSDK_OFFSET(0x1E3D00A0)
+#define OPAQUESOFTEDGERENDERER_DRAWSOFTEDGEGBUFFER_OFFSET UNITYSDK_OFFSET(0x1E3CEDC0)
+#define OPAQUESOFTEDGERENDERER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1E3CFF60)
+#define OPAQUESOFTEDGERENDERER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1E3CFC40)
+#define OPAQUESOFTEDGERENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1E3CF530)
+#define OPAQUESOFTEDGERENDERER_ONWILLRENDEROBJECT_OFFSET UNITYSDK_OFFSET(0x1E3CFFB0)
+#define OPAQUESOFTEDGERENDERER_REFRESHCACHEDINFO_OFFSET UNITYSDK_OFFSET(0x1E3CF600)
+#define OPAQUESOFTEDGERENDERER_RELEASEOBJECTINFO_OFFSET UNITYSDK_OFFSET(0x1E3CFDF0)
+#define OPAQUESOFTEDGERENDERER_RESETCACHEDDATA_OFFSET UNITYSDK_OFFSET(0x1E3CF5B0)
+#define OPAQUESOFTEDGERENDERER_SYNCGIINFO_OFFSET UNITYSDK_OFFSET(0x1E3D06B0)
+#define OPAQUESOFTEDGERENDERER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3D0CD0)
+#define OPAQUESOFTEDGERENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3D0C70)
 
-inline static constexpr unsigned int OpaqueSoftEdgeRenderer_TypeDefinitionIndex = 26320;
+inline static constexpr unsigned int OpaqueSoftEdgeRenderer_TypeDefinitionIndex = 27559;
 
 class OpaqueSoftEdgeRenderer : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::System::String** StaticGet_SoftEdgePassName()
 	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x24170);
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x254E0);
 	}
 	static ::UnityEngine::NAPRenderPipeline0::ObjectPool_1<::System::Object*>** StaticGet_s_SoftEdgeObjectInfoPool()
 	{
-		return (::UnityEngine::NAPRenderPipeline0::ObjectPool_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x24178);
+		return (::UnityEngine::NAPRenderPipeline0::ObjectPool_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x254E8);
 	}
 	static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_OpaqueSoftEdgeObjectInfoList()
 	{
-		return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x24180);
+		return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x254F0);
 	}
 	static ::System::Int32* StaticGet__SceneStencil()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x65F0);
-	}
-	static ::System::Int32* StaticGet__SoftEdgeParams()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x65F4);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x6BA0);
 	}
 	static ::System::Int32* StaticGet_cachedGeometrySoftEdgePassIndex()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x65F8);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x6BA4);
+	}
+	static ::System::Int32* StaticGet__SoftEdgeParams()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(OpaqueSoftEdgeRenderer_TypeDefinitionIndex)->GetStaticField(0x6BA8);
 	}
 	::System::Int32 SubMeshID; // 0x18
 	::System::Single SoftEdgeRange; // 0x1C

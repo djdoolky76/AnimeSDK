@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class RectTransform; }
 
-#define MOLEMOLE_UIINLEVELHACKERMECHAMOVEATTACKBUTTONCHILDWINDOWCONTROLLER_JOYSTICKALIGNTARGET_CREATE_OFFSET UNITYSDK_OFFSET(0x187D9020)
+#define MOLEMOLE_UIINLEVELHACKERMECHAMOVEATTACKBUTTONCHILDWINDOWCONTROLLER_JOYSTICKALIGNTARGET_CREATE_OFFSET UNITYSDK_OFFSET(0x1A61B030)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelHackerMechaMoveAttackButtonChildWindowController_JoystickAlignTarget_TypeDefinitionIndex = 68570;
+	inline static constexpr unsigned int UIInLevelHackerMechaMoveAttackButtonChildWindowController_JoystickAlignTarget_TypeDefinitionIndex = 74476;
 
 	struct alignas(8) UIInLevelHackerMechaMoveAttackButtonChildWindowController_JoystickAlignTarget
 	{

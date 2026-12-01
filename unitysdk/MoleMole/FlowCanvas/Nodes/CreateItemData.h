@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_CREATEITEMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x16230490)
+#define MOLEMOLE_FLOWCANVAS_NODES_CREATEITEMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13421E90)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CreateItemData_TypeDefinitionIndex = 60347;
+	inline static constexpr unsigned int CreateItemData_TypeDefinitionIndex = 86003;
 
 	class CreateItemData : public ::System::Object
 	{

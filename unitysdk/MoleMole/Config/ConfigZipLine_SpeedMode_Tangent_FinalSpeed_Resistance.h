@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class ConfigZipLine_ConfigSpeedModifier_SlopeV2; }
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_SPEEDMODE_TANGENT_FINALSPEED_RESISTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0xFACBB70)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_SPEEDMODE_TANGENT_FINALSPEED_RESISTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x125BC1C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_SpeedMode_Tangent_FinalSpeed_Resistance_TypeDefinitionIndex = 54275;
+	inline static constexpr unsigned int ConfigZipLine_SpeedMode_Tangent_FinalSpeed_Resistance_TypeDefinitionIndex = 64234;
 
 	class ConfigZipLine_SpeedMode_Tangent_FinalSpeed_Resistance : public ::System::Object
 	{

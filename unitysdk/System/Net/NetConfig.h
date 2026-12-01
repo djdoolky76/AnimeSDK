@@ -2,8 +2,8 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_NET_NETCONFIG_SYSTEM_ICLONEABLE_CLONE_OFFSET UNITYSDK_OFFSET(0x1E507900)
-#define SYSTEM_NET_NETCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E5078F0)
+#define SYSTEM_NET_NETCONFIG_SYSTEM_ICLONEABLE_CLONE_OFFSET UNITYSDK_OFFSET(0x1FBD0DD0)
+#define SYSTEM_NET_NETCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBD0DC0)
 
 namespace System::Net
 {
@@ -12,8 +12,9 @@ namespace System::Net
 	class NetConfig : public ::System::Object
 	{
 	public:
-		::System::Int32 MaxResponseHeadersLength; // 0x10
-		::System::Boolean ipv6Enabled; // 0x14
+		::System::Boolean ipv6Enabled; // 0x10
+		::System::Byte _padding0[0x3];
+		::System::Int32 MaxResponseHeadersLength; // 0x14
 
 		::System::Void _ctor()
 		{

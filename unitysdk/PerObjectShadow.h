@@ -23,127 +23,127 @@ namespace UnityEngine::Profiling { class CustomSampler; }
 namespace UnityEngine::Rendering::Universal { class MonoPerObjectShadow; }
 namespace UnityEngine::Rendering::Universal { class UniversalRenderPipelineAsset; }
 
-#define PEROBJECTSHADOW_ACTIVECULLINGFORMONOPEROBJECTSHADOW_OFFSET UNITYSDK_OFFSET(0x1D8B4480)
-#define PEROBJECTSHADOW_ACTIVECULLINGFORNAPRENDERENTITY_OFFSET UNITYSDK_OFFSET(0x1D8B3000)
-#define PEROBJECTSHADOW_CASTPEROBJECTSHADOW_OFFSET UNITYSDK_OFFSET(0x1D8B5270)
-#define PEROBJECTSHADOW_CULLENTITY_OFFSET UNITYSDK_OFFSET(0x1D8B3BC0)
-#define PEROBJECTSHADOW_FINDMAINLIGHT_OFFSET UNITYSDK_OFFSET(0x1D8B69A0)
-#define PEROBJECTSHADOW_FRUSTUMCULLING_OFFSET UNITYSDK_OFFSET(0x1D8B6CE0)
-#define PEROBJECTSHADOW_GETSCREENSPACEDRAWPARAMS_OFFSET UNITYSDK_OFFSET(0x1D8B9450)
-#define PEROBJECTSHADOW_GET_CANUSENATIVE_OFFSET UNITYSDK_OFFSET(0x1D8B1120)
-#define PEROBJECTSHADOW_GET_ENTITIES_OFFSET UNITYSDK_OFFSET(0x1D8B14B0)
-#define PEROBJECTSHADOW_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1D8B1400)
-#define PEROBJECTSHADOW_GET_USENATIVE_OFFSET UNITYSDK_OFFSET(0x1D8B1130)
-#define PEROBJECTSHADOW_GET_USESHADOWPROXY_OFFSET UNITYSDK_OFFSET(0x1D8B14C0)
-#define PEROBJECTSHADOW_PREPARERENDERDATA_OFFSET UNITYSDK_OFFSET(0x1D8B6F20)
-#define PEROBJECTSHADOW_REFRESHUSENATIVE_OFFSET UNITYSDK_OFFSET(0x1D8B1190)
-#define PEROBJECTSHADOW_RESETNATIVEBACKENDSTATE_OFFSET UNITYSDK_OFFSET(0x1D8B1380)
-#define PEROBJECTSHADOW_SORTENTITIES_OFFSET UNITYSDK_OFFSET(0x1D8B4AB0)
-#define PEROBJECTSHADOW_UPDATEPEROBJECTSHADOW_OFFSET UNITYSDK_OFFSET(0x1D8B94C0)
-#define PEROBJECTSHADOW_UPDATETARGETS_OFFSET UNITYSDK_OFFSET(0x1D8B17D0)
-#define PEROBJECTSHADOW_USEPOSLERPCSM_OFFSET UNITYSDK_OFFSET(0x1D8B5E40)
-#define PEROBJECTSHADOW__ACTIVECULLINGFORNAPRENDERENTITY_G__GETISACTIVEANDENABLED_45_0_OFFSET UNITYSDK_OFFSET(0x1D8B67A0)
-#define PEROBJECTSHADOW__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8B9C00)
-#define PEROBJECTSHADOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8B1600)
+#define PEROBJECTSHADOW_ACTIVECULLINGFORMONOPEROBJECTSHADOW_OFFSET UNITYSDK_OFFSET(0x1ED247A0)
+#define PEROBJECTSHADOW_ACTIVECULLINGFORNAPRENDERENTITY_OFFSET UNITYSDK_OFFSET(0x1ED23320)
+#define PEROBJECTSHADOW_CASTPEROBJECTSHADOW_OFFSET UNITYSDK_OFFSET(0x1ED255A0)
+#define PEROBJECTSHADOW_CULLENTITY_OFFSET UNITYSDK_OFFSET(0x1ED23EE0)
+#define PEROBJECTSHADOW_FINDMAINLIGHT_OFFSET UNITYSDK_OFFSET(0x1ED26D70)
+#define PEROBJECTSHADOW_FRUSTUMCULLING_OFFSET UNITYSDK_OFFSET(0x1ED270B0)
+#define PEROBJECTSHADOW_GETSCREENSPACEDRAWPARAMS_OFFSET UNITYSDK_OFFSET(0x1ED29820)
+#define PEROBJECTSHADOW_GET_CANUSENATIVE_OFFSET UNITYSDK_OFFSET(0x1ED21440)
+#define PEROBJECTSHADOW_GET_ENTITIES_OFFSET UNITYSDK_OFFSET(0x1ED217D0)
+#define PEROBJECTSHADOW_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1ED21720)
+#define PEROBJECTSHADOW_GET_USENATIVE_OFFSET UNITYSDK_OFFSET(0x1ED21450)
+#define PEROBJECTSHADOW_GET_USESHADOWPROXY_OFFSET UNITYSDK_OFFSET(0x1ED217E0)
+#define PEROBJECTSHADOW_PREPARERENDERDATA_OFFSET UNITYSDK_OFFSET(0x1ED272F0)
+#define PEROBJECTSHADOW_REFRESHUSENATIVE_OFFSET UNITYSDK_OFFSET(0x1ED214B0)
+#define PEROBJECTSHADOW_RESETNATIVEBACKENDSTATE_OFFSET UNITYSDK_OFFSET(0x1ED216A0)
+#define PEROBJECTSHADOW_SORTENTITIES_OFFSET UNITYSDK_OFFSET(0x1ED24DD0)
+#define PEROBJECTSHADOW_UPDATEPEROBJECTSHADOW_OFFSET UNITYSDK_OFFSET(0x1ED29890)
+#define PEROBJECTSHADOW_UPDATETARGETS_OFFSET UNITYSDK_OFFSET(0x1ED21AF0)
+#define PEROBJECTSHADOW_USEPOSLERPCSM_OFFSET UNITYSDK_OFFSET(0x1ED26170)
+#define PEROBJECTSHADOW__ACTIVECULLINGFORNAPRENDERENTITY_G__GETISACTIVEANDENABLED_45_0_OFFSET UNITYSDK_OFFSET(0x1ED26B70)
+#define PEROBJECTSHADOW__CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED29FD0)
+#define PEROBJECTSHADOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED21920)
 
-inline static constexpr unsigned int PerObjectShadow_TypeDefinitionIndex = 27395;
+inline static constexpr unsigned int PerObjectShadow_TypeDefinitionIndex = 27250;
 
 class PerObjectShadow : public ::System::Object
 {
 public:
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_CullEntity()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A00);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_UpdatePerObjectShadow()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A08);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_CheckRendererVisibility()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A10);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SampleRegularCulling()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A18);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SamplePerObjectShadowUpdateTargets()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A20);
-	}
 	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SortEntities()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A28);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SetRendererStates()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A30);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_ProcessFading()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A38);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SamplePerObjectShadow()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A40);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SetShadowDataBlock()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A48);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D30);
 	}
 	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SamplePrepareForCulling()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A50);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_AfterGetScreenSpaceDrawParams()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A58);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SampleObjectShadow()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A60);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_CalculateFrustumPlanes()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A68);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D38);
 	}
 	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_BeforeGetScreenSpaceDrawParams()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A70);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D40);
 	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SampleFrustumCulling()
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SetShadowDataBlock()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A78);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D48);
 	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SamplePerObjectShadowEditorOnly()
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_UpdatePerObjectShadow()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A80);
-	}
-	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_PrepareRenderData()
-	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A88);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D50);
 	}
 	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SampleFindMainLight()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x23A90);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D58);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SamplePerObjectShadow()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D60);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SampleRegularCulling()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D68);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_CalculateFrustumPlanes()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D70);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SetRendererStates()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D78);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SampleFrustumCulling()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D80);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_CullEntity()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D88);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_PrepareRenderData()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D90);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_ProcessFading()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24D98);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SamplePerObjectShadowEditorOnly()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24DA0);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_CheckRendererVisibility()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24DA8);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SamplePerObjectShadowUpdateTargets()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24DB0);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_AfterGetScreenSpaceDrawParams()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24DB8);
+	}
+	static ::UnityEngine::Profiling::CustomSampler** StaticGet_s_SampleObjectShadow()
+	{
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x24DC0);
 	}
 	static ::System::Boolean* StaticGet_DebugPause()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x5CC0);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x6250);
 	}
 	static ::System::Boolean* StaticGet_s_UseNative()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x5CC1);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(PerObjectShadow_TypeDefinitionIndex)->GetStaticField(0x6251);
 	}
 	// static const ::System::Int32 shadowBlendRange = 0x2; // 0x0
-	::System::Collections::Generic::List_1<::PerObjectShadowFailedAtlasId>* failedAtlasIds; // 0x10
+	::System::Collections::Generic::List_1<::UnityEngine::NAPRenderPipeline0::PerObjectShadowResolveData>* resolveData; // 0x10
 	::System::Collections::Generic::List_1<::IPerObjectShadowEntity*>* m_Entities; // 0x18
-	::System::Collections::Generic::List_1<::UnityEngine::NAPRenderPipeline0::PerObjectShadowResolveData>* resolveData; // 0x20
-	::RectanglePacker* _packer; // 0x28
+	::System::Collections::Generic::List_1<::PerObjectShadowFailedAtlasId>* failedAtlasIds; // 0x20
+	::System::Collections::Generic::List_1<::IPerObjectShadowEntity*>* sortList; // 0x28
 	::System::Collections::Generic::List_1<::IPerObjectShadowEntity*>* m_PreviousEntities; // 0x30
-	::System::Collections::Generic::List_1<::IPerObjectShadowEntity*>* sortList; // 0x38
-	::IntegerRectangle _rect; // 0x40
-	::UnityEngine::Vector2 atlasSize; // 0x60
+	::RectanglePacker* _packer; // 0x38
+	::UnityEngine::Vector2 atlasSize; // 0x40
+	::IntegerRectangle _rect; // 0x48
 	::System::Int32 listCount; // 0x68
 
 	::System::Void _ctor(::CSharpPerObjectShadowSettings* setting)

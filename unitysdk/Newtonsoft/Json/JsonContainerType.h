@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int JsonContainerType_TypeDefinitionIndex = 7011;
+	inline static constexpr unsigned int JsonContainerType_TypeDefinitionIndex = 7016;
 
 	enum class JsonContainerType : ::System::Int32
 	{

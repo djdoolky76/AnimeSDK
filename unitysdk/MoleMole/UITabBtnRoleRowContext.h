@@ -1,28 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/IFEGDMKNFCO.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
-#include "unitysdk/OOHBEPCMHMC.h"
 
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_UITABBTNROLEROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x164C7730)
+#define MOLEMOLE_UITABBTNROLEROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1830A580)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITabBtnRoleRowContext_TypeDefinitionIndex = 91171;
+	inline static constexpr unsigned int UITabBtnRoleRowContext_TypeDefinitionIndex = 90531;
 
 	class UITabBtnRoleRowContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* tipText; // 0x28
-		::MoleMole::Battle::Entity* ShowEntity; // 0x30
-		::System::Boolean isShowTip; // 0x38
-		::System::Boolean isShowScoreIcon; // 0x39
-		::System::Boolean showbackStage; // 0x3A
-		::System::Byte _padding0[0x1];
-		::OOHBEPCMHMC scoreLevel; // 0x3C
-		::System::Int32 avatarID; // 0x40
+		::MoleMole::Battle::Entity* ShowEntity; // 0x28
+		::System::String* tipText; // 0x30
+		::System::Int32 avatarID; // 0x38
+		::IFEGDMKNFCO scoreLevel; // 0x3C
+		::System::Boolean isShowTip; // 0x40
+		::System::Boolean isShowScoreIcon; // 0x41
+		::System::Boolean showbackStage; // 0x42
 
 		::System::Void _ctor()
 		{

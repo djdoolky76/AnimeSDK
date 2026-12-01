@@ -3,13 +3,13 @@
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int FrameShapeElement_TYPE_TypeDefinitionIndex = 38031;
+	inline static constexpr unsigned int FrameShapeElement_TYPE_TypeDefinitionIndex = 38940;
 
 	enum class FrameShapeElement_TYPE : ::System::Int32
 	{
-		EYE_LEFT = 1,
-		MOUTH = 0,
 		INVALID = -1,
+		MOUTH = 0,
+		EYE_LEFT = 1,
 		EYE_RIGHT = 2,
 	};
 }

@@ -4,24 +4,24 @@
 
 namespace System { template <typename T> class Func_1; }
 
-#define MOLEMOLE_UISUIBIANSELLRIGHTWIDGETCONTROLLER_VIEWMODEL___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x10544580)
-#define MOLEMOLE_UISUIBIANSELLRIGHTWIDGETCONTROLLER_VIEWMODEL___C__CTOR_OFFSET UNITYSDK_OFFSET(0x105445C0)
-#define MOLEMOLE_UISUIBIANSELLRIGHTWIDGETCONTROLLER_VIEWMODEL___C__ONCREATEPROPERTY_B__16_0_OFFSET UNITYSDK_OFFSET(0x105445D0)
+#define MOLEMOLE_UISUIBIANSELLRIGHTWIDGETCONTROLLER_VIEWMODEL___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x16657030)
+#define MOLEMOLE_UISUIBIANSELLRIGHTWIDGETCONTROLLER_VIEWMODEL___C__CTOR_OFFSET UNITYSDK_OFFSET(0x16657070)
+#define MOLEMOLE_UISUIBIANSELLRIGHTWIDGETCONTROLLER_VIEWMODEL___C__ONCREATEPROPERTY_B__16_0_OFFSET UNITYSDK_OFFSET(0x16657080)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianSellRightWidgetController_ViewModel___c_TypeDefinitionIndex = 68019;
+	inline static constexpr unsigned int UISuibianSellRightWidgetController_ViewModel___c_TypeDefinitionIndex = 56495;
 
 	class UISuibianSellRightWidgetController_ViewModel___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UISuibianSellRightWidgetController_ViewModel___c_TypeDefinitionIndex)->GetStaticField(0x423C0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UISuibianSellRightWidgetController_ViewModel___c_TypeDefinitionIndex)->GetStaticField(0x527A0);
 		}
 		static ::System::Func_1<::System::UInt32>** StaticGet___9__16_0()
 		{
-			return (::System::Func_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UISuibianSellRightWidgetController_ViewModel___c_TypeDefinitionIndex)->GetStaticField(0x423C8);
+			return (::System::Func_1<::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(UISuibianSellRightWidgetController_ViewModel___c_TypeDefinitionIndex)->GetStaticField(0x527A8);
 		}
 
 		static ::System::Void _cctor()

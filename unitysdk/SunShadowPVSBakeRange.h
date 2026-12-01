@@ -3,10 +3,10 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Bounds.h"
 
-#define SUNSHADOWPVSBAKERANGE_GETAABB_OFFSET UNITYSDK_OFFSET(0x1C1F3160)
-#define SUNSHADOWPVSBAKERANGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1F3270)
+#define SUNSHADOWPVSBAKERANGE_GETAABB_OFFSET UNITYSDK_OFFSET(0x18055760)
+#define SUNSHADOWPVSBAKERANGE__CTOR_OFFSET UNITYSDK_OFFSET(0x18055870)
 
-inline static constexpr unsigned int SunShadowPVSBakeRange_TypeDefinitionIndex = 72216;
+inline static constexpr unsigned int SunShadowPVSBakeRange_TypeDefinitionIndex = 93178;
 
 class SunShadowPVSBakeRange : public ::UnityEngine::MonoBehaviour
 {

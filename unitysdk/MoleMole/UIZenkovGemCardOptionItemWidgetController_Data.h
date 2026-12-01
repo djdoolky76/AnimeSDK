@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIZENKOVGEMCARDOPTIONITEMWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12FA7100)
+#define MOLEMOLE_UIZENKOVGEMCARDOPTIONITEMWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x171DD5E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovGemCardOptionItemWidgetController_Data_TypeDefinitionIndex = 73166;
+	inline static constexpr unsigned int UIZenkovGemCardOptionItemWidgetController_Data_TypeDefinitionIndex = 51419;
 
 	class UIZenkovGemCardOptionItemWidgetController_Data : public ::System::Object
 	{

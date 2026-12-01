@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_CONFIG_WEAPONINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA4E1D0)
+#define MOLEMOLE_CONFIG_WEAPONINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4F9B30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int WeaponInfo_TypeDefinitionIndex = 42978;
+	inline static constexpr unsigned int WeaponInfo_TypeDefinitionIndex = 52382;
 
 	class WeaponInfo : public ::System::Object
 	{

@@ -5,18 +5,18 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1246D1D0)
-#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG___C__DISPLAYCLASS6_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1246D1E0)
+#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x147E42B0)
+#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG___C__DISPLAYCLASS6_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x147E42C0)
 
 namespace MoleMole::LevelPerform
 {
-	inline static constexpr unsigned int LevelPerformConfig___c__DisplayClass6_0_TypeDefinitionIndex = 44996;
+	inline static constexpr unsigned int LevelPerformConfig___c__DisplayClass6_0_TypeDefinitionIndex = 95240;
 
 	class LevelPerformConfig___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::System::String* dataName; // 0x10
-		::System::Action_1<::System::String*>* finishCallback; // 0x18
+		::System::Action_1<::System::String*>* finishCallback; // 0x10
+		::System::String* dataName; // 0x18
 		::System::Action_1<::System::Single>* moveOneStepCallback; // 0x20
 		::System::Single progressSpan; // 0x28
 

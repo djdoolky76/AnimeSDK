@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_XML_BITS_COUNT_OFFSET UNITYSDK_OFFSET(0x1ED02BE0)
-#define SYSTEM_XML_BITS_LEASTPOSITION_OFFSET UNITYSDK_OFFSET(0x1ED02C80)
-#define SYSTEM_XML_BITS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED02DA0)
+#define SYSTEM_XML_BITS_COUNT_OFFSET UNITYSDK_OFFSET(0x2047CAA0)
+#define SYSTEM_XML_BITS_LEASTPOSITION_OFFSET UNITYSDK_OFFSET(0x2047CB40)
+#define SYSTEM_XML_BITS__CCTOR_OFFSET UNITYSDK_OFFSET(0x2047CC60)
 
 namespace System::Xml
 {
@@ -13,7 +13,7 @@ namespace System::Xml
 	class Bits : public ::System::Object
 	{
 	public:
-		static ::System::UInt32* StaticGet_MASK_1111111111111111()
+		static ::System::UInt32* StaticGet_MASK_0000000011111111()
 		{
 			return (::System::UInt32*)Il2CppClass::FromTypeDefinitionIndex(Bits_TypeDefinitionIndex)->GetStaticField(0xEC0);
 		}
@@ -21,7 +21,7 @@ namespace System::Xml
 		{
 			return (::System::UInt32*)Il2CppClass::FromTypeDefinitionIndex(Bits_TypeDefinitionIndex)->GetStaticField(0xEC4);
 		}
-		static ::System::UInt32* StaticGet_MASK_0000000011111111()
+		static ::System::UInt32* StaticGet_MASK_1111111111111111()
 		{
 			return (::System::UInt32*)Il2CppClass::FromTypeDefinitionIndex(Bits_TypeDefinitionIndex)->GetStaticField(0xEC8);
 		}

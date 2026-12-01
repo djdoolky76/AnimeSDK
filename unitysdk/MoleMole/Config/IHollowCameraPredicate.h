@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int IHollowCameraPredicate_TypeDefinitionIndex = 86251;
+	inline static constexpr unsigned int IHollowCameraPredicate_TypeDefinitionIndex = 93238;
 
 	class IHollowCameraPredicate
 	{

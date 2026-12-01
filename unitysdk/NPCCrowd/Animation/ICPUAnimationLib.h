@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int ICPUAnimationLib_TypeDefinitionIndex = 74955;
+	inline static constexpr unsigned int ICPUAnimationLib_TypeDefinitionIndex = 61532;
 
 	class ICPUAnimationLib
 	{

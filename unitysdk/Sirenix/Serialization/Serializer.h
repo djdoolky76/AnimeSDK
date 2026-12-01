@@ -7,19 +7,19 @@ namespace System { class ExecutionEngineException; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define SIRENIX_SERIALIZATION_SERIALIZER_CREATE_OFFSET UNITYSDK_OFFSET(0x1FF204F0)
-#define SIRENIX_SERIALIZATION_SERIALIZER_FIREONSERIALIZEDTYPE_OFFSET UNITYSDK_OFFSET(0x1FF20150)
-#define SIRENIX_SERIALIZATION_SERIALIZER_GETFORVALUE_OFFSET UNITYSDK_OFFSET(0x1FF20160)
-#define SIRENIX_SERIALIZATION_SERIALIZER_GET_1_OFFSET UNITYSDK_OFFSET(0x1FF201E0)
-#define SIRENIX_SERIALIZATION_SERIALIZER_LOGAOTERROR_OFFSET UNITYSDK_OFFSET(0x1FF20D50)
-#define SIRENIX_SERIALIZATION_SERIALIZER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1FF20A20)
-#define SIRENIX_SERIALIZATION_SERIALIZER_WRITEVALUEWEAK_OFFSET UNITYSDK_OFFSET(0x1FF20D20)
-#define SIRENIX_SERIALIZATION_SERIALIZER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF20E90)
-#define SIRENIX_SERIALIZATION_SERIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF20E80)
+#define SIRENIX_SERIALIZATION_SERIALIZER_CREATE_OFFSET UNITYSDK_OFFSET(0x21690D60)
+#define SIRENIX_SERIALIZATION_SERIALIZER_FIREONSERIALIZEDTYPE_OFFSET UNITYSDK_OFFSET(0x216909C0)
+#define SIRENIX_SERIALIZATION_SERIALIZER_GETFORVALUE_OFFSET UNITYSDK_OFFSET(0x216909D0)
+#define SIRENIX_SERIALIZATION_SERIALIZER_GET_1_OFFSET UNITYSDK_OFFSET(0x21690A50)
+#define SIRENIX_SERIALIZATION_SERIALIZER_LOGAOTERROR_OFFSET UNITYSDK_OFFSET(0x216915C0)
+#define SIRENIX_SERIALIZATION_SERIALIZER_REGISTER_OFFSET UNITYSDK_OFFSET(0x21691290)
+#define SIRENIX_SERIALIZATION_SERIALIZER_WRITEVALUEWEAK_OFFSET UNITYSDK_OFFSET(0x21691590)
+#define SIRENIX_SERIALIZATION_SERIALIZER__CCTOR_OFFSET UNITYSDK_OFFSET(0x21691700)
+#define SIRENIX_SERIALIZATION_SERIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x216916F0)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int Serializer_TypeDefinitionIndex = 7566;
+	inline static constexpr unsigned int Serializer_TypeDefinitionIndex = 7571;
 
 	class Serializer : public ::System::Object
 	{
@@ -28,13 +28,13 @@ namespace Sirenix::Serialization
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(Serializer_TypeDefinitionIndex)->GetStaticField(0x6290);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Type*>** StaticGet_PrimitiveReaderWriterTypes()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(Serializer_TypeDefinitionIndex)->GetStaticField(0x6298);
-		}
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::Sirenix::Serialization::Serializer*>** StaticGet_ReaderWriterCache()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::Sirenix::Serialization::Serializer*>**)Il2CppClass::FromTypeDefinitionIndex(Serializer_TypeDefinitionIndex)->GetStaticField(0x62A0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::Sirenix::Serialization::Serializer*>**)Il2CppClass::FromTypeDefinitionIndex(Serializer_TypeDefinitionIndex)->GetStaticField(0x6298);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Type*>** StaticGet_PrimitiveReaderWriterTypes()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(Serializer_TypeDefinitionIndex)->GetStaticField(0x62A0);
 		}
 
 		::System::Void _ctor()

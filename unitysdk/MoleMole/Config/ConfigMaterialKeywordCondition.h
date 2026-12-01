@@ -6,12 +6,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define MOLEMOLE_CONFIG_CONFIGMATERIALKEYWORDCONDITION_CHECK_OFFSET UNITYSDK_OFFSET(0x1BA2E9B0)
-#define MOLEMOLE_CONFIG_CONFIGMATERIALKEYWORDCONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA2EBB0)
+#define MOLEMOLE_CONFIG_CONFIGMATERIALKEYWORDCONDITION_CHECK_OFFSET UNITYSDK_OFFSET(0x1D4D9BF0)
+#define MOLEMOLE_CONFIG_CONFIGMATERIALKEYWORDCONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4D9DF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMaterialKeywordCondition_TypeDefinitionIndex = 61694;
+	inline static constexpr unsigned int ConfigMaterialKeywordCondition_TypeDefinitionIndex = 87505;
 
 	class ConfigMaterialKeywordCondition : public ::System::Object
 	{

@@ -2,76 +2,76 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class PPGKAHKNJIP;
+class JPFJDMBPGNP;
 namespace MoleMole { class UIFlowerMainListWidgetController_Data; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__BUILDDATABINDING_B__9_13_OFFSET UNITYSDK_OFFSET(0x18930930)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x189308E0)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18930920)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_0_OFFSET UNITYSDK_OFFSET(0x18931000)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_1_OFFSET UNITYSDK_OFFSET(0x18930A30)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_2_OFFSET UNITYSDK_OFFSET(0x18930B20)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_3_OFFSET UNITYSDK_OFFSET(0x18930C70)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_4_OFFSET UNITYSDK_OFFSET(0x18930D40)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_5_OFFSET UNITYSDK_OFFSET(0x18930E30)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_6_OFFSET UNITYSDK_OFFSET(0x18930F80)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_7_OFFSET UNITYSDK_OFFSET(0x18931330)
-#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_8_OFFSET UNITYSDK_OFFSET(0x18931480)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__BUILDDATABINDING_B__9_13_OFFSET UNITYSDK_OFFSET(0x1C6CFDA0)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C6CFD50)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6CFD90)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_0_OFFSET UNITYSDK_OFFSET(0x1C6D0470)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_1_OFFSET UNITYSDK_OFFSET(0x1C6CFEA0)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_2_OFFSET UNITYSDK_OFFSET(0x1C6CFF90)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_3_OFFSET UNITYSDK_OFFSET(0x1C6D00E0)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_4_OFFSET UNITYSDK_OFFSET(0x1C6D01B0)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_5_OFFSET UNITYSDK_OFFSET(0x1C6D02A0)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_6_OFFSET UNITYSDK_OFFSET(0x1C6D03F0)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_7_OFFSET UNITYSDK_OFFSET(0x1C6D07A0)
+#define MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__INITFILTER_B__24_8_OFFSET UNITYSDK_OFFSET(0x1C6D08F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex = 46865;
+	inline static constexpr unsigned int UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex = 50416;
 
 	class UIFlowerMain_RightWidgetController___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9__9_13()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EAC0);
-		}
 		static ::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>** StaticGet___9__24_6()
 		{
-			return (::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EAC8);
-		}
-		static ::System::Func_2<::System::Int32, ::System::String*>** StaticGet___9__24_5()
-		{
-			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EAD0);
-		}
-		static ::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>** StaticGet___9__24_8()
-		{
-			return (::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EAD8);
-		}
-		static ::System::Func_2<::System::Int32, ::System::String*>** StaticGet___9__24_7()
-		{
-			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EAE0);
-		}
-		static ::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>** StaticGet___9__24_3()
-		{
-			return (::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EAE8);
-		}
-		static ::System::Func_2<::System::Int32, ::System::String*>** StaticGet___9__24_2()
-		{
-			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EAF0);
+			return (::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x54550);
 		}
 		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__24_1()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EAF8);
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x54558);
 		}
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>** StaticGet___9__24_8()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EB00);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__24_0()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EB08);
+			return (::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x54560);
 		}
 		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__24_4()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4EB10);
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x54568);
+		}
+		static ::System::Func_2<::System::Int32, ::System::String*>** StaticGet___9__24_5()
+		{
+			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x54570);
+		}
+		static ::System::Object** StaticGet___9__9_13()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x54578);
+		}
+		static ::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>** StaticGet___9__24_3()
+		{
+			return (::System::Func_1<::System::Collections::Generic::IList_1<::System::Int32>*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x54580);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x54588);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__24_0()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x54590);
+		}
+		static ::System::Func_2<::System::Int32, ::System::String*>** StaticGet___9__24_7()
+		{
+			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x54598);
+		}
+		static ::System::Func_2<::System::Int32, ::System::String*>** StaticGet___9__24_2()
+		{
+			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIFlowerMain_RightWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x545A0);
 		}
 
 		static ::System::Void _cctor()
@@ -84,9 +84,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::PPGKAHKNJIP* _BuildDataBinding_b__9_13(::System::UInt32 source)
+		::JPFJDMBPGNP* _BuildDataBinding_b__9_13(::System::UInt32 source)
 		{
-			return ((::PPGKAHKNJIP*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__BUILDDATABINDING_B__9_13_OFFSET))(this, source);
+			return ((::JPFJDMBPGNP*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFLOWERMAIN_RIGHTWIDGETCONTROLLER___C__BUILDDATABINDING_B__9_13_OFFSET))(this, source);
 		}
 
 		::System::Int32 _InitFilter_b__24_1(::MoleMole::UIFlowerMainListWidgetController_Data* data)

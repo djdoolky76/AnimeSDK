@@ -6,19 +6,19 @@
 namespace MoleMole::HollowChessboard { class HollowEntity; }
 namespace System { class String; }
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGHOLLOWBARRIERENTITYPARAMCOMPARE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x124695B0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGHOLLOWBARRIERENTITYPARAMCOMPARE__CTOR_OFFSET UNITYSDK_OFFSET(0x12469740)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGHOLLOWBARRIERENTITYPARAMCOMPARE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x147E2640)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGHOLLOWBARRIERENTITYPARAMCOMPARE__CTOR_OFFSET UNITYSDK_OFFSET(0x147E27D0)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int ConfigHollowBarrierEntityParamCompare_TypeDefinitionIndex = 82248;
+	inline static constexpr unsigned int ConfigHollowBarrierEntityParamCompare_TypeDefinitionIndex = 74159;
 
 	class ConfigHollowBarrierEntityParamCompare : public ::System::Object
 	{
 	public:
 		::System::String* KeyParam; // 0x10
-		::System::Int32 ValParam; // 0x18
-		::MoleMole::Config::ValueCompareType CompareType; // 0x1C
+		::MoleMole::Config::ValueCompareType CompareType; // 0x18
+		::System::Int32 ValParam; // 0x1C
 
 		::System::Void _ctor()
 		{

@@ -5,11 +5,11 @@
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UISCARYNIGHTIEVENTROWWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1859C8A0)
+#define MOLEMOLE_UISCARYNIGHTIEVENTROWWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1842CD60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightIEventRowWidgetContext_TypeDefinitionIndex = 68538;
+	inline static constexpr unsigned int UIScaryNightIEventRowWidgetContext_TypeDefinitionIndex = 58530;
 
 	class UIScaryNightIEventRowWidgetContext : public ::MoleMole::UIControllerContextBase
 	{

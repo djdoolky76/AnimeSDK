@@ -5,19 +5,19 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_BLACKCURTAINSHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x11E68240)
-#define MOLEMOLE_BLACKCURTAINSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x11E682E0)
-#define MOLEMOLE_BLACKCURTAINSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x11E68250)
+#define MOLEMOLE_BLACKCURTAINSHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x1363A740)
+#define MOLEMOLE_BLACKCURTAINSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x1363A7E0)
+#define MOLEMOLE_BLACKCURTAINSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1363A750)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BlackCurtainShow_TypeDefinitionIndex = 50362;
+	inline static constexpr unsigned int BlackCurtainShow_TypeDefinitionIndex = 90047;
 
 	class BlackCurtainShow : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::System::Action* _finishCallback; // 0x28
-		::System::String* _curtainName; // 0x30
+		::System::String* _curtainName; // 0x28
+		::System::Action* _finishCallback; // 0x30
 		::System::Single _duration; // 0x38
 
 		::System::Void _ctor(::System::Single duration, ::System::String* curtainName, ::System::Action* callback)

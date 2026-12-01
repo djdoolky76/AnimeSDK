@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_ANIMATIONTRIGGERVOLUME_TRIGGERVOLUME__CTOR_OFFSET UNITYSDK_OFFSET(0xFA85660)
+#define MOLEMOLE_ANIMATIONTRIGGERVOLUME_TRIGGERVOLUME__CTOR_OFFSET UNITYSDK_OFFSET(0x12571540)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AnimationTriggerVolume_TriggerVolume_TypeDefinitionIndex = 63099;
+	inline static constexpr unsigned int AnimationTriggerVolume_TriggerVolume_TypeDefinitionIndex = 76299;
 
 	class AnimationTriggerVolume_TriggerVolume : public ::System::Object
 	{

@@ -8,14 +8,14 @@ namespace System { class String; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOUICOLORTWEAKER_AWAKE_OFFSET UNITYSDK_OFFSET(0x139FA0A0)
-#define MOLEMOLE_MONOUICOLORTWEAKER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x139FA140)
-#define MOLEMOLE_MONOUICOLORTWEAKER_SETGROUPTARGETCOLOR_OFFSET UNITYSDK_OFFSET(0x139F9F00)
-#define MOLEMOLE_MONOUICOLORTWEAKER__CTOR_OFFSET UNITYSDK_OFFSET(0x139FA380)
+#define MOLEMOLE_MONOUICOLORTWEAKER_AWAKE_OFFSET UNITYSDK_OFFSET(0x1726A620)
+#define MOLEMOLE_MONOUICOLORTWEAKER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1726A6C0)
+#define MOLEMOLE_MONOUICOLORTWEAKER_SETGROUPTARGETCOLOR_OFFSET UNITYSDK_OFFSET(0x1726A480)
+#define MOLEMOLE_MONOUICOLORTWEAKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1726A900)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUIColorTweaker_TypeDefinitionIndex = 76800;
+	inline static constexpr unsigned int MonoUIColorTweaker_TypeDefinitionIndex = 60551;
 
 	class MonoUIColorTweaker : public ::UnityEngine::MonoBehaviour
 	{
@@ -29,9 +29,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOUICOLORTWEAKER__CTOR_OFFSET))(this);
 		}
 
-		::System::Void SetGroupTargetColor(::System::String* MCOHLHMKLIP, ::UnityEngine::Color JBBFCGAMDHI)
+		::System::Void SetGroupTargetColor(::System::String* GJAIDBBKNBF, ::UnityEngine::Color FMPOIEBNLFK)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOUICOLORTWEAKER_SETGROUPTARGETCOLOR_OFFSET))(this, MCOHLHMKLIP, JBBFCGAMDHI);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOUICOLORTWEAKER_SETGROUPTARGETCOLOR_OFFSET))(this, GJAIDBBKNBF, FMPOIEBNLFK);
 		}
 
 		::System::Void Awake()

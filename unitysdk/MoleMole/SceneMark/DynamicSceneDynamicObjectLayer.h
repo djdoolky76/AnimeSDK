@@ -5,24 +5,24 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_SCENEMARK_DYNAMICSCENEDYNAMICOBJECTLAYER_CNHBDOMKKDE_OFFSET UNITYSDK_OFFSET(0x1249CDB0)
-#define MOLEMOLE_SCENEMARK_DYNAMICSCENEDYNAMICOBJECTLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x1249CBD0)
+#define MOLEMOLE_SCENEMARK_DYNAMICSCENEDYNAMICOBJECTLAYER_PJPMNEMEHCJ_OFFSET UNITYSDK_OFFSET(0x14812DE0)
+#define MOLEMOLE_SCENEMARK_DYNAMICSCENEDYNAMICOBJECTLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x14812C00)
 
 namespace MoleMole::SceneMark
 {
-	inline static constexpr unsigned int DynamicSceneDynamicObjectLayer_TypeDefinitionIndex = 76700;
+	inline static constexpr unsigned int DynamicSceneDynamicObjectLayer_TypeDefinitionIndex = 52775;
 
 	class DynamicSceneDynamicObjectLayer : public ::MoleMole::SceneMark::DefaultDynamicObjectLayer
 	{
 	public:
-		::System::Void _ctor(::System::String* HIAIKHDFCLN, ::UnityEngine::GameObject* PDACHPLBKIE)
+		::System::Void _ctor(::System::String* NEMKIJAJPDC, ::UnityEngine::GameObject* KKNENPOHNIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEMARK_DYNAMICSCENEDYNAMICOBJECTLAYER__CTOR_OFFSET))(this, HIAIKHDFCLN, PDACHPLBKIE);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEMARK_DYNAMICSCENEDYNAMICOBJECTLAYER__CTOR_OFFSET))(this, NEMKIJAJPDC, KKNENPOHNIM);
 		}
 
-		::System::Void CNHBDOMKKDE(::UnityEngine::GameObject* PDACHPLBKIE)
+		::System::Void PJPMNEMEHCJ(::UnityEngine::GameObject* KKNENPOHNIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEMARK_DYNAMICSCENEDYNAMICOBJECTLAYER_CNHBDOMKKDE_OFFSET))(this, PDACHPLBKIE);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENEMARK_DYNAMICSCENEDYNAMICOBJECTLAYER_PJPMNEMEHCJ_OFFSET))(this, KKNENPOHNIM);
 		}
 	};
 }

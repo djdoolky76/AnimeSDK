@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIReportChatPopWindowController_Mode_TypeDefinitionIndex = 43815;
+	inline static constexpr unsigned int UIReportChatPopWindowController_Mode_TypeDefinitionIndex = 65083;
 
 	enum class UIReportChatPopWindowController_Mode : ::System::Int32
 	{

@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class CAJPOMFEFDH;
+class OLIAAEFAEJM;
+namespace System { class Action; }
+
+#define OLIAAEFAEJM_ODKDANPLCFB_CGBDAALIBLG_OFFSET UNITYSDK_OFFSET(0x14157F50)
+#define OLIAAEFAEJM_ODKDANPLCFB_JCBJMKOJGDA_OFFSET UNITYSDK_OFFSET(0x141583C0)
+#define OLIAAEFAEJM_ODKDANPLCFB_JDKFEPOMAHB_OFFSET UNITYSDK_OFFSET(0x14158220)
+#define OLIAAEFAEJM_ODKDANPLCFB__CTOR_OFFSET UNITYSDK_OFFSET(0x14157F40)
+
+inline static constexpr unsigned int OLIAAEFAEJM_ODKDANPLCFB_TypeDefinitionIndex = 71138;
+
+class OLIAAEFAEJM_ODKDANPLCFB : public ::System::Object
+{
+public:
+	::System::Action* FBOBPCBMJCP; // 0x10
+	::System::Action* DLJMODDIHLD; // 0x18
+	::OLIAAEFAEJM* FNBOEMNMCMG; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OLIAAEFAEJM_ODKDANPLCFB__CTOR_OFFSET))(this);
+	}
+
+	::System::Void CGBDAALIBLG(::System::UInt32 BFDIHCGNIMG)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + OLIAAEFAEJM_ODKDANPLCFB_CGBDAALIBLG_OFFSET))(this, BFDIHCGNIMG);
+	}
+
+	::System::Void JDKFEPOMAHB(::CAJPOMFEFDH* MGGDCJKMBEP)
+	{
+		return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + OLIAAEFAEJM_ODKDANPLCFB_JDKFEPOMAHB_OFFSET))(this, MGGDCJKMBEP);
+	}
+
+	::System::Void JCBJMKOJGDA(::CAJPOMFEFDH* FNBDDGINFIM)
+	{
+		return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + OLIAAEFAEJM_ODKDANPLCFB_JCBJMKOJGDA_OFFSET))(this, FNBDDGINFIM);
+	}
+};

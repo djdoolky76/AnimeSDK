@@ -3,18 +3,18 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
 namespace System { class Object; }
-template <typename T> class JIOLFCAGOFH_1;
+template <typename T> class IPPLCLPPPNI_1;
 
-#define MOLEMOLE_UICOOPCLUEBROKENCLUEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16680D70)
+#define MOLEMOLE_UICOOPCLUEBROKENCLUEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1851D480)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopClueBrokenClueWidgetController_Context_TypeDefinitionIndex = 90603;
+	inline static constexpr unsigned int UICoopClueBrokenClueWidgetController_Context_TypeDefinitionIndex = 68974;
 
 	class UICoopClueBrokenClueWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JIOLFCAGOFH_1<::System::Object*>* Data; // 0x28
+		::IPPLCLPPPNI_1<::System::Object*>* Data; // 0x28
 
 		::System::Void _ctor()
 		{

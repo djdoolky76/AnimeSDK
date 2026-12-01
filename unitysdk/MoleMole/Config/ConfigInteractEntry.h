@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class InteractEntry; }
 
-#define MOLEMOLE_CONFIG_CONFIGINTERACTENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x12774A50)
+#define MOLEMOLE_CONFIG_CONFIGINTERACTENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1C12C920)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigInteractEntry_TypeDefinitionIndex = 48887;
+	inline static constexpr unsigned int ConfigInteractEntry_TypeDefinitionIndex = 96202;
 
 	class ConfigInteractEntry : public ::Foundation::MihoyoSerializedScriptableObject
 	{

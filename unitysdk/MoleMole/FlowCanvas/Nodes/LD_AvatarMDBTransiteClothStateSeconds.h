@@ -8,23 +8,23 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_AVATARMDBTRANSITECLOTHSTATESECONDS_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x12B3E110)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_AVATARMDBTRANSITECLOTHSTATESECONDS__CTOR_OFFSET UNITYSDK_OFFSET(0x12B3E6E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_AVATARMDBTRANSITECLOTHSTATESECONDS__PROCESS_OFFSET UNITYSDK_OFFSET(0x12B3E260)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_AVATARMDBTRANSITECLOTHSTATESECONDS__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x12B3E720)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_AVATARMDBTRANSITECLOTHSTATESECONDS_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x14EEDB00)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_AVATARMDBTRANSITECLOTHSTATESECONDS__CTOR_OFFSET UNITYSDK_OFFSET(0x14EEE0D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_AVATARMDBTRANSITECLOTHSTATESECONDS__PROCESS_OFFSET UNITYSDK_OFFSET(0x14EEDC50)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_AVATARMDBTRANSITECLOTHSTATESECONDS__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x14EEE110)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_AvatarMDBTransiteClothStateSeconds_TypeDefinitionIndex = 48567;
+	inline static constexpr unsigned int LD_AvatarMDBTransiteClothStateSeconds_TypeDefinitionIndex = 77965;
 
 	class LD_AvatarMDBTransiteClothStateSeconds : public ::FlowCanvas::FlowNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::UnityEngine::MDB_StateType>* mdbState; // 0xA8
-		::FlowCanvas::FlowOutput* _output; // 0xB0
+		::FlowCanvas::ValueInput_1<::MoleMole::EntityHandle>* entityHandle; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Single>* transiteTime; // 0xB0
 		::FlowCanvas::ValueInput_1<::System::Int32>* clothIndex; // 0xB8
-		::FlowCanvas::ValueInput_1<::System::Single>* transiteTime; // 0xC0
-		::FlowCanvas::ValueInput_1<::MoleMole::EntityHandle>* entityHandle; // 0xC8
+		::FlowCanvas::FlowOutput* _output; // 0xC0
+		::FlowCanvas::ValueInput_1<::UnityEngine::MDB_StateType>* mdbState; // 0xC8
 
 		::System::Void _ctor()
 		{

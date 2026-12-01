@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputActionMap_ReadMapJson_TypeDefinitionIndex = 31611;
+	inline static constexpr unsigned int InputActionMap_ReadMapJson_TypeDefinitionIndex = 32519;
 
 	struct alignas(8) InputActionMap_ReadMapJson
 	{

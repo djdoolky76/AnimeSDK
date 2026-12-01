@@ -3,12 +3,12 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BundleLocation_TypeDefinitionIndex = 8248;
+	inline static constexpr unsigned int BundleLocation_TypeDefinitionIndex = 8639;
 
 	enum class BundleLocation : ::System::Byte
 	{
-		NotExists = 2,
 		Persistent = 0,
+		NotExists = 2,
 		InBuild = 1,
 	};
 }

@@ -4,17 +4,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIZENKOVLEGENDROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x11389B40)
+#define MOLEMOLE_UIZENKOVLEGENDROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13FB3930)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenKovLegendRowWidgetController_Data_TypeDefinitionIndex = 75260;
+	inline static constexpr unsigned int UIZenKovLegendRowWidgetController_Data_TypeDefinitionIndex = 78745;
 
 	class UIZenKovLegendRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::System::String* IconPath; // 0x10
-		::System::String* Name; // 0x18
+		::System::String* Name; // 0x10
+		::System::String* IconPath; // 0x18
 		::System::Int32 Index; // 0x20
 
 		::System::Void _ctor()

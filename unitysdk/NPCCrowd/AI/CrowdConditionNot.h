@@ -3,12 +3,12 @@
 #include "unitysdk/NPCCrowd/AI/CrowdConditionBase.h"
 #include "unitysdk/NPCCrowd/AI/ConditionContext.h"
 
-#define NPCCROWD_AI_CROWDCONDITIONNOT_CHECK_OFFSET UNITYSDK_OFFSET(0x16B988F0)
-#define NPCCROWD_AI_CROWDCONDITIONNOT__CTOR_OFFSET UNITYSDK_OFFSET(0x16B988E0)
+#define NPCCROWD_AI_CROWDCONDITIONNOT_CHECK_OFFSET UNITYSDK_OFFSET(0x107EDC90)
+#define NPCCROWD_AI_CROWDCONDITIONNOT__CTOR_OFFSET UNITYSDK_OFFSET(0x107EDC80)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int CrowdConditionNot_TypeDefinitionIndex = 73733;
+	inline static constexpr unsigned int CrowdConditionNot_TypeDefinitionIndex = 78517;
 
 	class CrowdConditionNot : public ::NPCCrowd::AI::CrowdConditionBase
 	{

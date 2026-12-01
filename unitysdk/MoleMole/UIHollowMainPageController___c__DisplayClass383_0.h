@@ -5,18 +5,18 @@
 namespace MoleMole { class UIHollowMainPageController; }
 namespace MoleMole { class UIHollowMainPageController_CardSlot; }
 
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS383_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16F0C850)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS383_0__RUNCARDCHANGEANIM_B__0_OFFSET UNITYSDK_OFFSET(0x16F0C860)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS383_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19E6E640)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS383_0__RUNCARDCHANGEANIM_B__0_OFFSET UNITYSDK_OFFSET(0x19E6E650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainPageController___c__DisplayClass383_0_TypeDefinitionIndex = 84601;
+	inline static constexpr unsigned int UIHollowMainPageController___c__DisplayClass383_0_TypeDefinitionIndex = 71897;
 
 	class UIHollowMainPageController___c__DisplayClass383_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIHollowMainPageController* __4__this; // 0x10
-		::MoleMole::UIHollowMainPageController_CardSlot* nextTmp; // 0x18
+		::MoleMole::UIHollowMainPageController_CardSlot* nextTmp; // 0x10
+		::MoleMole::UIHollowMainPageController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

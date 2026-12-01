@@ -6,17 +6,17 @@ namespace MoleMole { class ActivitySpineAnimationReference; }
 namespace Spine::Unity { class SkeletonGraphic; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_ACTIVITBGSPINESEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x131B4740)
+#define MOLEMOLE_ACTIVITBGSPINESEQUENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x144F26A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivitBGSpineSequence_TypeDefinitionIndex = 92959;
+	inline static constexpr unsigned int ActivitBGSpineSequence_TypeDefinitionIndex = 83294;
 
 	class ActivitBGSpineSequence : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::MoleMole::ActivitySpineAnimationReference*>* animList; // 0x10
-		::Spine::Unity::SkeletonGraphic* spineGraphic; // 0x18
+		::Spine::Unity::SkeletonGraphic* spineGraphic; // 0x10
+		::System::Collections::Generic::List_1<::MoleMole::ActivitySpineAnimationReference*>* animList; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -5,12 +5,12 @@
 
 namespace UnityEngine::UI::Extension { class InteractionRangeParamFloat; }
 
-#define MOLEMOLE_CONFIG_PLAYERACCESSORYTABDATA_CMIDJIKAAMN_OFFSET UNITYSDK_OFFSET(0x1BA4A130)
-#define MOLEMOLE_CONFIG_PLAYERACCESSORYTABDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA4A120)
+#define MOLEMOLE_CONFIG_PLAYERACCESSORYTABDATA_DDBGJGOJLDI_OFFSET UNITYSDK_OFFSET(0x1D4F3590)
+#define MOLEMOLE_CONFIG_PLAYERACCESSORYTABDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4F3580)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int PlayerAccessoryTabData_TypeDefinitionIndex = 57864;
+	inline static constexpr unsigned int PlayerAccessoryTabData_TypeDefinitionIndex = 57203;
 
 	class PlayerAccessoryTabData : public ::System::Object
 	{
@@ -26,9 +26,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PLAYERACCESSORYTABDATA__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::Config::PlayerAccessoryTabData* CMIDJIKAAMN()
+		::MoleMole::Config::PlayerAccessoryTabData* DDBGJGOJLDI()
 		{
-			return ((::MoleMole::Config::PlayerAccessoryTabData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PLAYERACCESSORYTABDATA_CMIDJIKAAMN_OFFSET))(this);
+			return ((::MoleMole::Config::PlayerAccessoryTabData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_PLAYERACCESSORYTABDATA_DDBGJGOJLDI_OFFSET))(this);
 		}
 	};
 }

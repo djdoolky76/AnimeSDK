@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGSHOOTINGGROUNDCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x127832B0)
+#define MOLEMOLE_CONFIG_CONFIGSHOOTINGGROUNDCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C13D800)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigShootingGroundCamera_TypeDefinitionIndex = 44841;
+	inline static constexpr unsigned int ConfigShootingGroundCamera_TypeDefinitionIndex = 62060;
 
 	class ConfigShootingGroundCamera : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 namespace System { class Action; }
 namespace System { class EventArgs; }
 
-#define MOLEMOLE_UICOOPCLUEPAGECONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x189123C0)
-#define MOLEMOLE_UICOOPCLUEPAGECONTROLLER___C__DISPLAYCLASS6_0__REGISTEREVENT_B__0_OFFSET UNITYSDK_OFFSET(0x189123D0)
+#define MOLEMOLE_UICOOPCLUEPAGECONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6B1610)
+#define MOLEMOLE_UICOOPCLUEPAGECONTROLLER___C__DISPLAYCLASS6_0__REGISTEREVENT_B__0_OFFSET UNITYSDK_OFFSET(0x1C6B1620)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopCluePageController___c__DisplayClass6_0_TypeDefinitionIndex = 56206;
+	inline static constexpr unsigned int UICoopCluePageController___c__DisplayClass6_0_TypeDefinitionIndex = 49337;
 
 	class UICoopCluePageController___c__DisplayClass6_0 : public ::System::Object
 	{

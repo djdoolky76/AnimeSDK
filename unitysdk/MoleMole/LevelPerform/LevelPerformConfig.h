@@ -14,22 +14,22 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x11909E50)
-#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x11926A80)
-#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG_RELOADFROMFILE_OFFSET UNITYSDK_OFFSET(0x11926840)
-#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x11926830)
-#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11926B70)
+#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x16E486D0)
+#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG_RELOADFROMFILEASYNC_OFFSET UNITYSDK_OFFSET(0x16E6D130)
+#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG_RELOADFROMFILE_OFFSET UNITYSDK_OFFSET(0x16E6CEF0)
+#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x16E6CEE0)
+#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16E6D220)
 
 namespace MoleMole::LevelPerform
 {
-	inline static constexpr unsigned int LevelPerformConfig_TypeDefinitionIndex = 44995;
+	inline static constexpr unsigned int LevelPerformConfig_TypeDefinitionIndex = 95239;
 
 	class LevelPerformConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{
 	public:
 		static ::MoleMole::LevelPerform::LevelPerformConfig** StaticGet__instance()
 		{
-			return (::MoleMole::LevelPerform::LevelPerformConfig**)Il2CppClass::FromTypeDefinitionIndex(LevelPerformConfig_TypeDefinitionIndex)->GetStaticField(0x3A110);
+			return (::MoleMole::LevelPerform::LevelPerformConfig**)Il2CppClass::FromTypeDefinitionIndex(LevelPerformConfig_TypeDefinitionIndex)->GetStaticField(0x3D260);
 		}
 		// static const ::System::String* Path; // 0x0
 		// static const ::System::String* NapCameraSequenceCategory; // 0x0

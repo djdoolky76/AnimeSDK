@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class FGCOIBFFCHB;
+class FBHGBBPGIDE;
 namespace MoleMole::MiniGame::BangbooPartyGame { class MonoDigitConfig; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIGRANDMARCELADVENTURECHILDWINDOWCONTROLLER_TIMER_SAFESETACTIVE_OFFSET UNITYSDK_OFFSET(0x7F68D0)
-#define MOLEMOLE_UIGRANDMARCELADVENTURECHILDWINDOWCONTROLLER_TIMER_SETTIME_OFFSET UNITYSDK_OFFSET(0x7F6930)
+#define MOLEMOLE_UIGRANDMARCELADVENTURECHILDWINDOWCONTROLLER_TIMER_SAFESETACTIVE_OFFSET UNITYSDK_OFFSET(0x8854A0)
+#define MOLEMOLE_UIGRANDMARCELADVENTURECHILDWINDOWCONTROLLER_TIMER_SETTIME_OFFSET UNITYSDK_OFFSET(0x885500)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGrandMarcelAdventureChildWindowController_Timer_TypeDefinitionIndex = 80389;
+	inline static constexpr unsigned int UIGrandMarcelAdventureChildWindowController_Timer_TypeDefinitionIndex = 93417;
 
 	struct alignas(8) UIGrandMarcelAdventureChildWindowController_Timer
 	{
 		::UnityEngine::GameObject* Root; // 0x10
-		::FGCOIBFFCHB* MinuteHigh; // 0x18
-		::FGCOIBFFCHB* MinuteLow; // 0x20
-		::FGCOIBFFCHB* SecondHigh; // 0x28
-		::FGCOIBFFCHB* SecondLow; // 0x30
+		::FBHGBBPGIDE* MinuteHigh; // 0x18
+		::FBHGBBPGIDE* MinuteLow; // 0x20
+		::FBHGBBPGIDE* SecondHigh; // 0x28
+		::FBHGBBPGIDE* SecondLow; // 0x30
 
 		::System::Void SafeSetActive(::System::Boolean value)
 		{

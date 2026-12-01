@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ANIMATION_NPCCROWDVERTICALATLAS_COLUMNDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x105F5080)
+#define NPCCROWD_ANIMATION_NPCCROWDVERTICALATLAS_COLUMNDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x120BA4B0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdVerticalAtlas_ColumnData_TypeDefinitionIndex = 76813;
+	inline static constexpr unsigned int NPCCrowdVerticalAtlas_ColumnData_TypeDefinitionIndex = 68895;
 
 	class NPCCrowdVerticalAtlas_ColumnData : public ::System::Object
 	{

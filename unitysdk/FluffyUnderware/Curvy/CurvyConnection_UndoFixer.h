@@ -4,12 +4,12 @@
 
 namespace FluffyUnderware::Curvy { class CurvyConnection; }
 
-#define FLUFFYUNDERWARE_CURVY_CURVYCONNECTION_UNDOFIXER_FIXISSUESINTRODUCEDBYUNDOING_OFFSET UNITYSDK_OFFSET(0x1FBB0410)
-#define FLUFFYUNDERWARE_CURVY_CURVYCONNECTION_UNDOFIXER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBAC7E0)
+#define FLUFFYUNDERWARE_CURVY_CURVYCONNECTION_UNDOFIXER_FIXISSUESINTRODUCEDBYUNDOING_OFFSET UNITYSDK_OFFSET(0x21301B10)
+#define FLUFFYUNDERWARE_CURVY_CURVYCONNECTION_UNDOFIXER__CTOR_OFFSET UNITYSDK_OFFSET(0x212FDEE0)
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvyConnection_UndoFixer_TypeDefinitionIndex = 37689;
+	inline static constexpr unsigned int CurvyConnection_UndoFixer_TypeDefinitionIndex = 38531;
 
 	class CurvyConnection_UndoFixer : public ::System::Object
 	{

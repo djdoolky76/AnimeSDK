@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector2Int.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_CACHEDGRASSRENDERITEMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x8AA360)
+#define UNITYENGINE_RENDERING_UNIVERSAL_CACHEDGRASSRENDERITEMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x8DA210)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int CachedGrassRenderItemData_TypeDefinitionIndex = 26760;
+	inline static constexpr unsigned int CachedGrassRenderItemData_TypeDefinitionIndex = 28112;
 
 	struct alignas(4) CachedGrassRenderItemData
 	{

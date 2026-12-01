@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IKNJHLIMDIE.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+#include "unitysdk/OAAJLEAALKB.h"
+
+class NAKBMNEBOEM;
+class NLKGFAJPEEL;
+
+#define MAMAGOPLAEN_BHFHBKGLGOL_OFFSET UNITYSDK_OFFSET(0x13F6AAD0)
+#define MAMAGOPLAEN_BNAEBGCGAEL_OFFSET UNITYSDK_OFFSET(0x13F6AD90)
+#define MAMAGOPLAEN_GPNEMMINGHN_OFFSET UNITYSDK_OFFSET(0x13F6AB60)
+#define MAMAGOPLAEN_LNNGJAIFIPB_OFFSET UNITYSDK_OFFSET(0x13F6AC10)
+#define MAMAGOPLAEN__CTOR_OFFSET UNITYSDK_OFFSET(0x13F6ACD0)
+
+inline static constexpr unsigned int MAMAGOPLAEN_TypeDefinitionIndex = 61993;
+
+class MAMAGOPLAEN : public ::IKNJHLIMDIE
+{
+public:
+	::NAKBMNEBOEM* MCGMLAJPFHM; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MAMAGOPLAEN__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BHFHBKGLGOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MAMAGOPLAEN_BHFHBKGLGOL_OFFSET))(this);
+	}
+
+	::System::Void GPNEMMINGHN(::NLKGFAJPEEL* EEMMJIIDEIO, ::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::NLKGFAJPEEL*, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + MAMAGOPLAEN_GPNEMMINGHN_OFFSET))(this, EEMMJIIDEIO, AADBGMDGJPB);
+	}
+
+	::System::Void LNNGJAIFIPB(::EFMNFHEMMBN& AADBGMDGJPB, ::OAAJLEAALKB ALOJNMGCDDN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&, ::OAAJLEAALKB))((::PBYTE)hIl2Cpp + MAMAGOPLAEN_LNNGJAIFIPB_OFFSET))(this, AADBGMDGJPB, ALOJNMGCDDN);
+	}
+
+	::System::Void BNAEBGCGAEL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MAMAGOPLAEN_BNAEBGCGAEL_OFFSET))(this);
+	}
+};

@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int MinPathQueryResult_TypeDefinitionIndex = 69815;
+	inline static constexpr unsigned int MinPathQueryResult_TypeDefinitionIndex = 82495;
 
 	struct alignas(4) MinPathQueryResult
 	{

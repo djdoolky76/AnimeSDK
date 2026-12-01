@@ -4,9 +4,9 @@
 
 namespace System::Security::Cryptography { class RC2; }
 
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RC2TRANSFORM_ECB_OFFSET UNITYSDK_OFFSET(0x1E4970B0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RC2TRANSFORM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E498880)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RC2TRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x1E496750)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RC2TRANSFORM_ECB_OFFSET UNITYSDK_OFFSET(0x1FB05A60)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RC2TRANSFORM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB07230)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RC2TRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB05100)
 
 namespace System::Security::Cryptography
 {
@@ -20,10 +20,10 @@ namespace System::Security::Cryptography
 			return (::Il2CppArray<::System::Byte>**)Il2CppClass::FromTypeDefinitionIndex(RC2Transform_TypeDefinitionIndex)->GetStaticField(0x13A0);
 		}
 		::Il2CppArray<::System::UInt16>* K; // 0x50
-		::System::UInt16 R2; // 0x58
-		::System::UInt16 R1; // 0x5A
-		::System::UInt16 R0; // 0x5C
-		::System::UInt16 R3; // 0x5E
+		::System::UInt16 R3; // 0x58
+		::System::UInt16 R2; // 0x5A
+		::System::UInt16 R1; // 0x5C
+		::System::UInt16 R0; // 0x5E
 		::System::Int32 j; // 0x60
 
 		::System::Void _ctor(::System::Security::Cryptography::RC2* rc2Algo, ::System::Boolean encryption, ::Il2CppArray<::System::Byte>* key, ::Il2CppArray<::System::Byte>* iv)

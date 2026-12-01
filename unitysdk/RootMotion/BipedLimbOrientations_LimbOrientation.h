@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define ROOTMOTION_BIPEDLIMBORIENTATIONS_LIMBORIENTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC44CB0)
+#define ROOTMOTION_BIPEDLIMBORIENTATIONS_LIMBORIENTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x21389F50)
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int BipedLimbOrientations_LimbOrientation_TypeDefinitionIndex = 36888;
+	inline static constexpr unsigned int BipedLimbOrientations_LimbOrientation_TypeDefinitionIndex = 37769;
 
 	class BipedLimbOrientations_LimbOrientation : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int IResetable_TypeDefinitionIndex = 35956;
+	inline static constexpr unsigned int IResetable_TypeDefinitionIndex = 36895;
 
 	class IResetable
 	{

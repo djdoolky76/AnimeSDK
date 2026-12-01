@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_RESOURCELOADERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD36660)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_RESOURCELOADERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2145FF20)
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int ResourceLoaderAttribute_TypeDefinitionIndex = 37561;
+	inline static constexpr unsigned int ResourceLoaderAttribute_TypeDefinitionIndex = 38587;
 
 	class ResourceLoaderAttribute : public ::System::Attribute
 	{

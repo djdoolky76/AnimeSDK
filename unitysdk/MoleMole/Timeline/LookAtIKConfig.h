@@ -7,13 +7,13 @@ namespace MoleMole::Timeline { class LookAtBoneSetup; }
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_TIMELINE_LOOKATIKCONFIG_BNBEOIEBEMA_OFFSET UNITYSDK_OFFSET(0x1A727080)
-#define MOLEMOLE_TIMELINE_LOOKATIKCONFIG_OGAFIPJEAKA_OFFSET UNITYSDK_OFFSET(0x1A728590)
-#define MOLEMOLE_TIMELINE_LOOKATIKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A726FD0)
+#define MOLEMOLE_TIMELINE_LOOKATIKCONFIG_AAAHFFEIDGM_OFFSET UNITYSDK_OFFSET(0x1D937880)
+#define MOLEMOLE_TIMELINE_LOOKATIKCONFIG_GINMAOMBKEJ_OFFSET UNITYSDK_OFFSET(0x1D938D90)
+#define MOLEMOLE_TIMELINE_LOOKATIKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D9377D0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int LookAtIKConfig_TypeDefinitionIndex = 57775;
+	inline static constexpr unsigned int LookAtIKConfig_TypeDefinitionIndex = 71580;
 
 	class LookAtIKConfig : public ::System::Object
 	{
@@ -39,14 +39,14 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_LOOKATIKCONFIG__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean BNBEOIEBEMA(::UnityEngine::Transform* IAPKABMDJNF, ::System::Boolean HEILMJPOIME, ::Il2CppArray<::MoleMole::Timeline::LookAtBoneSetup*>*& ODIGJIFAFJP, ::Il2CppArray<::MoleMole::Timeline::LookAtBoneSetup*>*& MJIDELANFDI, ::System::String*& BLLNHDIDKPA)
+		::System::Boolean AAAHFFEIDGM(::UnityEngine::Transform* FLMBHOFPEPN, ::System::Boolean PACABCGOJPG, ::Il2CppArray<::MoleMole::Timeline::LookAtBoneSetup*>*& DEHGIIDFEKA, ::Il2CppArray<::MoleMole::Timeline::LookAtBoneSetup*>*& GCGGCPOEMBO, ::System::String*& DLJMODDIHLD)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Transform*, ::System::Boolean, ::Il2CppArray<::MoleMole::Timeline::LookAtBoneSetup*>*&, ::Il2CppArray<::MoleMole::Timeline::LookAtBoneSetup*>*&, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_LOOKATIKCONFIG_BNBEOIEBEMA_OFFSET))(this, IAPKABMDJNF, HEILMJPOIME, ODIGJIFAFJP, MJIDELANFDI, BLLNHDIDKPA);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Transform*, ::System::Boolean, ::Il2CppArray<::MoleMole::Timeline::LookAtBoneSetup*>*&, ::Il2CppArray<::MoleMole::Timeline::LookAtBoneSetup*>*&, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_LOOKATIKCONFIG_AAAHFFEIDGM_OFFSET))(this, FLMBHOFPEPN, PACABCGOJPG, DEHGIIDFEKA, GCGGCPOEMBO, DLJMODDIHLD);
 		}
 
-		static ::System::String* OGAFIPJEAKA(::System::String* CJBJONJDOLI)
+		static ::System::String* GINMAOMBKEJ(::System::String* PNMFOKAHPHG)
 		{
-			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_LOOKATIKCONFIG_OGAFIPJEAKA_OFFSET))(CJBJONJDOLI);
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_LOOKATIKCONFIG_GINMAOMBKEJ_OFFSET))(PNMFOKAHPHG);
 		}
 	};
 }

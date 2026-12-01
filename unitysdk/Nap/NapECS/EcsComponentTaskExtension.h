@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsComponentTaskExtension_TypeDefinitionIndex = 35930;
+	inline static constexpr unsigned int EcsComponentTaskExtension_TypeDefinitionIndex = 36854;
 
 	class EcsComponentTaskExtension : public ::System::Object
 	{

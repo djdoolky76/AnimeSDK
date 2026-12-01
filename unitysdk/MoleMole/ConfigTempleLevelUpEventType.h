@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigTempleLevelUpEventType_TypeDefinitionIndex = 39590;
+	inline static constexpr unsigned int ConfigTempleLevelUpEventType_TypeDefinitionIndex = 52443;
 
 	enum class ConfigTempleLevelUpEventType : ::System::Int32
 	{

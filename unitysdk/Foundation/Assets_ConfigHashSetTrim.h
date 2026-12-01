@@ -4,11 +4,11 @@
 
 namespace Foundation { class Assets_ConfigHashSetTrim_TrimCondition; }
 
-#define FOUNDATION_ASSETS_CONFIGHASHSETTRIM__CTOR_OFFSET UNITYSDK_OFFSET(0x1E093B40)
+#define FOUNDATION_ASSETS_CONFIGHASHSETTRIM__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1AF6B0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Assets_ConfigHashSetTrim_TypeDefinitionIndex = 8489;
+	inline static constexpr unsigned int Assets_ConfigHashSetTrim_TypeDefinitionIndex = 8396;
 
 	class Assets_ConfigHashSetTrim : public ::System::Object
 	{

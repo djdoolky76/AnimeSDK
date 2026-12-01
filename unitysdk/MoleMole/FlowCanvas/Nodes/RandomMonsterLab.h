@@ -6,13 +6,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_RANDOMMONSTERLAB_GETVALUE_OFFSET UNITYSDK_OFFSET(0x13EE0640)
-#define MOLEMOLE_FLOWCANVAS_NODES_RANDOMMONSTERLAB_SETVALUE_OFFSET UNITYSDK_OFFSET(0x13EE0730)
-#define MOLEMOLE_FLOWCANVAS_NODES_RANDOMMONSTERLAB__CTOR_OFFSET UNITYSDK_OFFSET(0x13EE0810)
+#define MOLEMOLE_FLOWCANVAS_NODES_RANDOMMONSTERLAB_GETVALUE_OFFSET UNITYSDK_OFFSET(0x152F48A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_RANDOMMONSTERLAB_SETVALUE_OFFSET UNITYSDK_OFFSET(0x152F4990)
+#define MOLEMOLE_FLOWCANVAS_NODES_RANDOMMONSTERLAB__CTOR_OFFSET UNITYSDK_OFFSET(0x152F4A70)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int RandomMonsterLab_TypeDefinitionIndex = 53391;
+	inline static constexpr unsigned int RandomMonsterLab_TypeDefinitionIndex = 69587;
 
 	class RandomMonsterLab
 	{

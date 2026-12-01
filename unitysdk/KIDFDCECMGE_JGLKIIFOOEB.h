@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class AGJPDLCLCGP;
+class KIDFDCECMGE_KBFAOILELHF;
+class OBNHLNIGNOK;
+namespace System { template <typename T> class Action_1; }
+namespace System { template <typename T> class Func_1; }
+
+#define KIDFDCECMGE_JGLKIIFOOEB_BFOEPFBAAGL_OFFSET UNITYSDK_OFFSET(0x21034B80)
+#define KIDFDCECMGE_JGLKIIFOOEB_ODILOELMGCI_OFFSET UNITYSDK_OFFSET(0x21034AF0)
+#define KIDFDCECMGE_JGLKIIFOOEB__CTOR_OFFSET UNITYSDK_OFFSET(0x21034AE0)
+
+inline static constexpr unsigned int KIDFDCECMGE_JGLKIIFOOEB_TypeDefinitionIndex = 29635;
+
+class KIDFDCECMGE_JGLKIIFOOEB : public ::System::Object
+{
+public:
+	::System::Func_1<::AGJPDLCLCGP*>* MJEFIJHKCHD; // 0x10
+	::KIDFDCECMGE_KBFAOILELHF* CBGGOBKGLBE; // 0x18
+	::System::Action_1<::AGJPDLCLCGP*>* FDPLHEJHMCJ; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KIDFDCECMGE_JGLKIIFOOEB__CTOR_OFFSET))(this);
+	}
+
+	::System::Void ODILOELMGCI(::AGJPDLCLCGP* GOPGFMPGLAA)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGJPDLCLCGP*))((::PBYTE)hIl2Cpp + KIDFDCECMGE_JGLKIIFOOEB_ODILOELMGCI_OFFSET))(this, GOPGFMPGLAA);
+	}
+
+	::AGJPDLCLCGP* BFOEPFBAAGL(::OBNHLNIGNOK* PCFDCCAFEGO, ::OBNHLNIGNOK* MDIDIAOPKEI)
+	{
+		return ((::AGJPDLCLCGP*(*)(::PVOID, ::OBNHLNIGNOK*, ::OBNHLNIGNOK*))((::PBYTE)hIl2Cpp + KIDFDCECMGE_JGLKIIFOOEB_BFOEPFBAAGL_OFFSET))(this, PCFDCCAFEGO, MDIDIAOPKEI);
+	}
+};

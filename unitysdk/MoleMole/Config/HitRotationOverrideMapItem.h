@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class HitEffectMapItem; }
 
-#define MOLEMOLE_CONFIG_HITROTATIONOVERRIDEMAPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8B21E0)
+#define MOLEMOLE_CONFIG_HITROTATIONOVERRIDEMAPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1EE1E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HitRotationOverrideMapItem_TypeDefinitionIndex = 61705;
+	inline static constexpr unsigned int HitRotationOverrideMapItem_TypeDefinitionIndex = 46958;
 
 	class HitRotationOverrideMapItem : public ::System::Object
 	{

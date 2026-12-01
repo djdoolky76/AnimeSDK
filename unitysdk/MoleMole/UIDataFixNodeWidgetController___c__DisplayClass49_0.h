@@ -7,22 +7,22 @@ namespace System { class String; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x191ABEA0)
-#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS49_0__TOGGLENODEACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0x191ABEB0)
+#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS49_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B253F50)
+#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS49_0__TOGGLENODEACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0x1B253F60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDataFixNodeWidgetController___c__DisplayClass49_0_TypeDefinitionIndex = 47375;
+	inline static constexpr unsigned int UIDataFixNodeWidgetController___c__DisplayClass49_0_TypeDefinitionIndex = 77913;
 
 	class UIDataFixNodeWidgetController___c__DisplayClass49_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* lightGroup; // 0x10
-		::System::String* fadein; // 0x18
-		::MoleMole::UIDataFixNodeWidgetController* __4__this; // 0x20
-		::UnityEngine::Animation* lgAnim; // 0x28
-		::UnityEngine::Transform* otherGroup; // 0x30
-		::UnityEngine::Transform* targetGroup; // 0x38
+		::UnityEngine::Transform* targetGroup; // 0x10
+		::UnityEngine::Animation* lgAnim; // 0x18
+		::UnityEngine::Transform* lightGroup; // 0x20
+		::UnityEngine::Transform* otherGroup; // 0x28
+		::MoleMole::UIDataFixNodeWidgetController* __4__this; // 0x30
+		::System::String* fadein; // 0x38
 
 		::System::Void _ctor()
 		{

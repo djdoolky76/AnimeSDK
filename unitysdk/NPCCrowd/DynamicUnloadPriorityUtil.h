@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define NPCCROWD_DYNAMICUNLOADPRIORITYUTIL_FROMINT_OFFSET UNITYSDK_OFFSET(0x15F47D60)
-#define NPCCROWD_DYNAMICUNLOADPRIORITYUTIL_TODISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x15F47C70)
+#define NPCCROWD_DYNAMICUNLOADPRIORITYUTIL_FROMINT_OFFSET UNITYSDK_OFFSET(0x11F6ADF0)
+#define NPCCROWD_DYNAMICUNLOADPRIORITYUTIL_TODISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x11F6AD00)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int DynamicUnloadPriorityUtil_TypeDefinitionIndex = 53354;
+	inline static constexpr unsigned int DynamicUnloadPriorityUtil_TypeDefinitionIndex = 90598;
 
 	class DynamicUnloadPriorityUtil : public ::System::Object
 	{

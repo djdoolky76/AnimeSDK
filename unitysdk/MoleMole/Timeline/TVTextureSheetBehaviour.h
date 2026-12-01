@@ -4,8 +4,8 @@
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 
-class BCMOBJBBANP;
-class HGJEMIBOFNI;
+class HPDKOPBHDFK;
+class KPIGLGCLIJL;
 namespace MoleMole { class TextureSheetData; }
 namespace System { class String; }
 namespace System::Collections { class IEnumerable; }
@@ -15,55 +15,55 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_BBOMJDBNHIC_OFFSET UNITYSDK_OFFSET(0x188275B0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_BEGFANEFBNO_OFFSET UNITYSDK_OFFSET(0x188272F0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_BOMCDOPPMMM_OFFSET UNITYSDK_OFFSET(0x18828D60)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_CFBKIHLFOHL_OFFSET UNITYSDK_OFFSET(0x18826DA0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_DIJKLJLGCNJ_OFFSET UNITYSDK_OFFSET(0x18828850)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_EPJMGFBMKMN_OFFSET UNITYSDK_OFFSET(0x18828E40)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_GHLJOMAOCOM_OFFSET UNITYSDK_OFFSET(0x188272B0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_GPKDFLMPCIB_OFFSET UNITYSDK_OFFSET(0x188288B0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_IMAOHHAKLKH_OFFSET UNITYSDK_OFFSET(0x188287D0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_JLFNMJLIKCN_OFFSET UNITYSDK_OFFSET(0x18828100)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_LCCLFDBJAHG_OFFSET UNITYSDK_OFFSET(0x18827080)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_LCJEELHBNHG_OFFSET UNITYSDK_OFFSET(0x188283A0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_LLKOGBAFNFK_OFFSET UNITYSDK_OFFSET(0x18827550)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_LONIECGEGFC_OFFSET UNITYSDK_OFFSET(0x18828CF0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_NKICNBAPBPO_OFFSET UNITYSDK_OFFSET(0x18826DE0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_OIMCBOMAODJ_OFFSET UNITYSDK_OFFSET(0x18828EE0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x188261E0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_PDEDKHJDBDD_OFFSET UNITYSDK_OFFSET(0x18828B70)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_PGHAJOMNDDJ_OFFSET UNITYSDK_OFFSET(0x18828B80)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_PNKKEJALEHJ_OFFSET UNITYSDK_OFFSET(0x18826B70)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR__CCTOR_OFFSET UNITYSDK_OFFSET(0x18826940)
-#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x18826930)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_ACIILCJENNK_OFFSET UNITYSDK_OFFSET(0x1B0C6990)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_AHGOLNCHEOK_OFFSET UNITYSDK_OFFSET(0x1B0C68F0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_BDPMHENPPKJ_OFFSET UNITYSDK_OFFSET(0x1B0C53A0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_BPDPIIGDDKL_OFFSET UNITYSDK_OFFSET(0x1B0C5F50)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_CCIMNMBAPFC_OFFSET UNITYSDK_OFFSET(0x1B0C5240)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_DCJCCALNDIG_OFFSET UNITYSDK_OFFSET(0x1B0C6180)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_EDBCNNNPDBA_OFFSET UNITYSDK_OFFSET(0x1B0C4970)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_EEBAOBDMGCP_OFFSET UNITYSDK_OFFSET(0x1B0C69D0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_GEHAJCIFNAM_OFFSET UNITYSDK_OFFSET(0x1B0C66C0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_GHGHLICNNDB_OFFSET UNITYSDK_OFFSET(0x1B0C5230)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_GKOFDOIIEJH_OFFSET UNITYSDK_OFFSET(0x1B0C4BB0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_HANNDCPMPOB_OFFSET UNITYSDK_OFFSET(0x1B0C5320)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_IEHLIFNFNFD_OFFSET UNITYSDK_OFFSET(0x1B0C4AE0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_JALHEBMCLCO_OFFSET UNITYSDK_OFFSET(0x1B0C4B40)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x1B0C5400)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_KHNKMDJBAGD_OFFSET UNITYSDK_OFFSET(0x1B0C4F70)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_KLAAKBDGHFO_OFFSET UNITYSDK_OFFSET(0x1B0C6420)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_LGOFABCMBFJ_OFFSET UNITYSDK_OFFSET(0x1B0C4930)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x1B0C3FA0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_PCNFEKCBABM_OFFSET UNITYSDK_OFFSET(0x1B0C6C30)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B0C4700)
+#define MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0C46F0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int TVTextureSheetBehaviour_TypeDefinitionIndex = 48725;
+	inline static constexpr unsigned int TVTextureSheetBehaviour_TypeDefinitionIndex = 39254;
 
 	class TVTextureSheetBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TVTextureSheetBehaviour*>*>** StaticGet_textureSheetMap()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TVTextureSheetBehaviour*>*>**)Il2CppClass::FromTypeDefinitionIndex(TVTextureSheetBehaviour_TypeDefinitionIndex)->GetStaticField(0x41D70);
-		}
-		static ::System::String** StaticGet_TvIconTextureSheetRoot()
-		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(TVTextureSheetBehaviour_TypeDefinitionIndex)->GetStaticField(0x41D78);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TVTextureSheetBehaviour*>*>** StaticGet_moviePlayerMap()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TVTextureSheetBehaviour*>*>**)Il2CppClass::FromTypeDefinitionIndex(TVTextureSheetBehaviour_TypeDefinitionIndex)->GetStaticField(0x41D80);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Material*>** StaticGet_editorSharedMatMap()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(TVTextureSheetBehaviour_TypeDefinitionIndex)->GetStaticField(0x41D88);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TVTextureSheetBehaviour*>*>**)Il2CppClass::FromTypeDefinitionIndex(TVTextureSheetBehaviour_TypeDefinitionIndex)->GetStaticField(0x523B0);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Material*>** StaticGet_originalSharedMatMap()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(TVTextureSheetBehaviour_TypeDefinitionIndex)->GetStaticField(0x41D90);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(TVTextureSheetBehaviour_TypeDefinitionIndex)->GetStaticField(0x523B8);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TVTextureSheetBehaviour*>*>** StaticGet_moviePlayerMap()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::Timeline::TVTextureSheetBehaviour*>*>**)Il2CppClass::FromTypeDefinitionIndex(TVTextureSheetBehaviour_TypeDefinitionIndex)->GetStaticField(0x523C0);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Material*>** StaticGet_editorSharedMatMap()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Material*>**)Il2CppClass::FromTypeDefinitionIndex(TVTextureSheetBehaviour_TypeDefinitionIndex)->GetStaticField(0x523C8);
+		}
+		static ::System::String** StaticGet_TvIconTextureSheetRoot()
+		{
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(TVTextureSheetBehaviour_TypeDefinitionIndex)->GetStaticField(0x523D0);
 		}
 		::UnityEngine::Timeline::TimelineClip* Clip; // 0x10
 		::UnityEngine::Renderer* renderer; // 0x18
@@ -77,8 +77,8 @@ namespace MoleMole::Timeline
 		::System::Boolean videoLoop; // 0x40
 		::System::Byte _padding2[0x7];
 		::System::String* textureSheetKey; // 0x48
-		::BCMOBJBBANP* textureSheetAnimation; // 0x50
-		::HGJEMIBOFNI* moviePlayer; // 0x58
+		::KPIGLGCLIJL* textureSheetAnimation; // 0x50
+		::HPDKOPBHDFK* moviePlayer; // 0x58
 		::MoleMole::TextureSheetData* templateConfig; // 0x60
 		::System::Boolean isPlaying; // 0x68
 		::System::Byte _padding3[0x3];
@@ -94,104 +94,104 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR__CCTOR_OFFSET))();
 		}
 
-		::System::Void OnPlayableDestroy(::UnityEngine::Playables::Playable HKOFGPMIFHB)
+		::System::Void OnPlayableDestroy(::UnityEngine::Playables::Playable BCHJBMHGNIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET))(this, HKOFGPMIFHB);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET))(this, BCHJBMHGNIM);
 		}
 
-		::System::Boolean PNKKEJALEHJ()
+		::System::Void LGOFABCMBFJ()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_PNKKEJALEHJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_LGOFABCMBFJ_OFFSET))(this);
 		}
 
-		::System::Void CFBKIHLFOHL()
+		::System::Void EDBCNNNPDBA(::System::Single BHHPMAIMEKC, ::System::Single KAJIJFJBBCB)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_CFBKIHLFOHL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_EDBCNNNPDBA_OFFSET))(this, BHHPMAIMEKC, KAJIJFJBBCB);
 		}
 
-		::System::Void NKICNBAPBPO()
+		::System::Collections::IEnumerable* GKOFDOIIEJH()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_NKICNBAPBPO_OFFSET))(this);
+			return ((::System::Collections::IEnumerable*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_GKOFDOIIEJH_OFFSET))(this);
 		}
 
-		::UnityEngine::Material* LCCLFDBJAHG()
+		::System::Void JALHEBMCLCO(::System::Boolean CFNOEHMIABG)
 		{
-			return ((::UnityEngine::Material*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_LCCLFDBJAHG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_JALHEBMCLCO_OFFSET))(this, CFNOEHMIABG);
 		}
 
-		::System::Void GHLJOMAOCOM()
+		::System::Void GHGHLICNNDB(::UnityEngine::Playables::Playable JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_GHLJOMAOCOM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_GHGHLICNNDB_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void BEGFANEFBNO()
+		::System::Void CCIMNMBAPFC()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_BEGFANEFBNO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_CCIMNMBAPFC_OFFSET))(this);
 		}
 
-		::System::Void BBOMJDBNHIC()
+		::System::Void HANNDCPMPOB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_BBOMJDBNHIC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_HANNDCPMPOB_OFFSET))(this);
 		}
 
-		::System::Void LCJEELHBNHG(::System::Single BNNJPOCBAIP, ::System::Single DGCKHHBEOHB)
+		::System::Void BDPMHENPPKJ()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_LCJEELHBNHG_OFFSET))(this, BNNJPOCBAIP, DGCKHHBEOHB);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_BDPMHENPPKJ_OFFSET))(this);
 		}
 
-		::System::Void IMAOHHAKLKH()
+		::System::Void KBMCCJFGBFI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_IMAOHHAKLKH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_KBMCCJFGBFI_OFFSET))(this);
 		}
 
-		::System::Boolean GPKDFLMPCIB(::System::Boolean IAKLMKMEHDF)
+		::System::Boolean GEHAJCIFNAM()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_GPKDFLMPCIB_OFFSET))(this, IAKLMKMEHDF);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_GEHAJCIFNAM_OFFSET))(this);
 		}
 
-		::System::Void PDEDKHJDBDD(::UnityEngine::Playables::Playable MIALFKCCCPI)
+		::System::Void AHGOLNCHEOK()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_PDEDKHJDBDD_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_AHGOLNCHEOK_OFFSET))(this);
 		}
 
-		::System::Void JLFNMJLIKCN()
+		::System::Void KLAAKBDGHFO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_JLFNMJLIKCN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_KLAAKBDGHFO_OFFSET))(this);
 		}
 
-		::System::Void PGHAJOMNDDJ(::System::Single BNNJPOCBAIP, ::System::Single DGCKHHBEOHB)
+		::System::Void ACIILCJENNK()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_PGHAJOMNDDJ_OFFSET))(this, BNNJPOCBAIP, DGCKHHBEOHB);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_ACIILCJENNK_OFFSET))(this);
 		}
 
-		::System::Void BOMCDOPPMMM()
+		::System::Void DCJCCALNDIG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_BOMCDOPPMMM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_DCJCCALNDIG_OFFSET))(this);
 		}
 
-		::System::Void LONIECGEGFC(::System::Boolean IAKLMKMEHDF)
+		::System::Void EEBAOBDMGCP()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_LONIECGEGFC_OFFSET))(this, IAKLMKMEHDF);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_EEBAOBDMGCP_OFFSET))(this);
 		}
 
-		::System::Void EPJMGFBMKMN()
+		::System::Void PCNFEKCBABM(::System::Single BHHPMAIMEKC, ::System::Single KAJIJFJBBCB)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_EPJMGFBMKMN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_PCNFEKCBABM_OFFSET))(this, BHHPMAIMEKC, KAJIJFJBBCB);
 		}
 
-		::System::Void LLKOGBAFNFK()
+		::UnityEngine::Material* BPDPIIGDDKL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_LLKOGBAFNFK_OFFSET))(this);
+			return ((::UnityEngine::Material*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_BPDPIIGDDKL_OFFSET))(this);
 		}
 
-		::System::Collections::IEnumerable* OIMCBOMAODJ()
+		::System::Boolean KHNKMDJBAGD(::System::Boolean CFNOEHMIABG)
 		{
-			return ((::System::Collections::IEnumerable*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_OIMCBOMAODJ_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_KHNKMDJBAGD_OFFSET))(this, CFNOEHMIABG);
 		}
 
-		::System::Void DIJKLJLGCNJ()
+		::System::Void IEHLIFNFNFD()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_DIJKLJLGCNJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESHEETBEHAVIOUR_IEHLIFNFNFD_OFFSET))(this);
 		}
 	};
 }

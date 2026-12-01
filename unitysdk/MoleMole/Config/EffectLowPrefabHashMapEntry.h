@@ -4,7 +4,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int EffectLowPrefabHashMapEntry_TypeDefinitionIndex = 73014;
+	inline static constexpr unsigned int EffectLowPrefabHashMapEntry_TypeDefinitionIndex = 88965;
 
 	struct alignas(4) EffectLowPrefabHashMapEntry
 	{

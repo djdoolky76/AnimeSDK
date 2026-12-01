@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Download_TypeDefinitionIndex = 35197;
+	inline static constexpr unsigned int MHYSDKC_Download_TypeDefinitionIndex = 36105;
 
 	class MHYSDKC_Download : public ::System::Object
 	{

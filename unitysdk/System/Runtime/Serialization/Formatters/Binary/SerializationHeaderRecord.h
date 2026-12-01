@@ -6,11 +6,11 @@
 namespace System::Runtime::Serialization::Formatters::Binary { class __BinaryParser; }
 namespace System::Runtime::Serialization::Formatters::Binary { class __BinaryWriter; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SERIALIZATIONHEADERRECORD_GETINT32_OFFSET UNITYSDK_OFFSET(0x1D426030)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SERIALIZATIONHEADERRECORD_READ_OFFSET UNITYSDK_OFFSET(0x1D4260D0)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SERIALIZATIONHEADERRECORD_WRITE_OFFSET UNITYSDK_OFFSET(0x1D425F60)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SERIALIZATIONHEADERRECORD__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D425F30)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SERIALIZATIONHEADERRECORD__CTOR_OFFSET UNITYSDK_OFFSET(0x1D425F20)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SERIALIZATIONHEADERRECORD_GETINT32_OFFSET UNITYSDK_OFFSET(0x1EADDA80)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SERIALIZATIONHEADERRECORD_READ_OFFSET UNITYSDK_OFFSET(0x1EADDB20)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SERIALIZATIONHEADERRECORD_WRITE_OFFSET UNITYSDK_OFFSET(0x1EADD9B0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SERIALIZATIONHEADERRECORD__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EADD980)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SERIALIZATIONHEADERRECORD__CTOR_OFFSET UNITYSDK_OFFSET(0x1EADD970)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -19,13 +19,13 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	class SerializationHeaderRecord : public ::System::Object
 	{
 	public:
-		::System::Int32 binaryFormatterMinorVersion; // 0x10
-		::System::Int32 majorVersion; // 0x14
+		::System::Int32 topId; // 0x10
+		::System::Int32 minorVersion; // 0x14
 		::System::Int32 headerId; // 0x18
-		::System::Int32 topId; // 0x1C
-		::System::Runtime::Serialization::Formatters::Binary::BinaryHeaderEnum binaryHeaderEnum; // 0x20
-		::System::Int32 binaryFormatterMajorVersion; // 0x24
-		::System::Int32 minorVersion; // 0x28
+		::System::Int32 majorVersion; // 0x1C
+		::System::Int32 binaryFormatterMajorVersion; // 0x20
+		::System::Int32 binaryFormatterMinorVersion; // 0x24
+		::System::Runtime::Serialization::Formatters::Binary::BinaryHeaderEnum binaryHeaderEnum; // 0x28
 
 		::System::Void _ctor()
 		{

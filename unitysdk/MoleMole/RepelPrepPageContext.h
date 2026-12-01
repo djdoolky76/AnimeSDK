@@ -3,20 +3,21 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-class CNJCDKHAAPH;
+class OCNMIOBPBBM;
 
-#define MOLEMOLE_REPELPREPPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1249C690)
+#define MOLEMOLE_REPELPREPPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x148126C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RepelPrepPageContext_TypeDefinitionIndex = 50314;
+	inline static constexpr unsigned int RepelPrepPageContext_TypeDefinitionIndex = 72417;
 
 	class RepelPrepPageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CNJCDKHAAPH* data; // 0x28
-		::UnityEngine::Vector2 focusDir; // 0x30
-		::System::Boolean disableAutoOpenLevelInfo; // 0x38
+		::OCNMIOBPBBM* data; // 0x28
+		::System::Boolean disableAutoOpenLevelInfo; // 0x30
+		::System::Byte _padding0[0x3];
+		::UnityEngine::Vector2 focusDir; // 0x34
 
 		::System::Void _ctor()
 		{

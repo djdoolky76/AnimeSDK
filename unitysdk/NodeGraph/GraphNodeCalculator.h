@@ -5,11 +5,11 @@
 namespace NodeGraph { class GraphOutputValuePort; }
 namespace NodeGraph { class NodeGraphBase; }
 
-#define NODEGRAPH_GRAPHNODECALCULATOR__CTOR_OFFSET UNITYSDK_OFFSET(0xEEB4EE0)
+#define NODEGRAPH_GRAPHNODECALCULATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1501E670)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphNodeCalculator_TypeDefinitionIndex = 41329;
+	inline static constexpr unsigned int GraphNodeCalculator_TypeDefinitionIndex = 73567;
 
 	class GraphNodeCalculator : public ::NodeGraph::GraphNodeBase
 	{

@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Bson
 {
-	inline static constexpr unsigned int BsonBinaryType_TypeDefinitionIndex = 7240;
+	inline static constexpr unsigned int BsonBinaryType_TypeDefinitionIndex = 7245;
 
 	enum class BsonBinaryType : ::System::Byte
 	{

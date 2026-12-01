@@ -5,7 +5,7 @@
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraph___c__DisplayClass14_0_6_TypeDefinitionIndex = 8572;
+	inline static constexpr unsigned int AssetLoadGraph___c__DisplayClass14_0_6_TypeDefinitionIndex = 8257;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6>
 	class AssetLoadGraph___c__DisplayClass14_0_6 : public ::System::Object

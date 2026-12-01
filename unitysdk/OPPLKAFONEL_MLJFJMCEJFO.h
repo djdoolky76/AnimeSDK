@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class HDIDGPBAKED;
+class OPPLKAFONEL_FCGGLGOPMBB;
+class OPPLKAFONEL_FHJJGBFKHJG;
+class OPPLKAFONEL_NHFOMCIAEDA;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define OPPLKAFONEL_MLJFJMCEJFO_ACIPJGGCICH_OFFSET UNITYSDK_OFFSET(0x143FC730)
+#define OPPLKAFONEL_MLJFJMCEJFO_DAPJBMIIJEP_OFFSET UNITYSDK_OFFSET(0x143FCD90)
+#define OPPLKAFONEL_MLJFJMCEJFO_GEGJGNDIAMF_OFFSET UNITYSDK_OFFSET(0x143FCBF0)
+#define OPPLKAFONEL_MLJFJMCEJFO_KCOAHBCBCEE_OFFSET UNITYSDK_OFFSET(0x143FC8E0)
+#define OPPLKAFONEL_MLJFJMCEJFO_NJAOBJDGGLE_OFFSET UNITYSDK_OFFSET(0x143FCAD0)
+
+inline static constexpr unsigned int OPPLKAFONEL_MLJFJMCEJFO_TypeDefinitionIndex = 69491;
+
+class OPPLKAFONEL_MLJFJMCEJFO : public ::System::Object
+{
+public:
+	static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* ACIPJGGCICH(::System::Collections::Generic::List_1<::System::Single>* MBBBDBBCLLB)
+	{
+		return ((::System::Collections::Generic::List_1<::UnityEngine::Vector3>*(*)(::System::Collections::Generic::List_1<::System::Single>*))((::PBYTE)hIl2Cpp + OPPLKAFONEL_MLJFJMCEJFO_ACIPJGGCICH_OFFSET))(MBBBDBBCLLB);
+	}
+
+	static ::OPPLKAFONEL_FHJJGBFKHJG* KCOAHBCBCEE(::System::Int32 ICNKFLLMLOB)
+	{
+		return ((::OPPLKAFONEL_FHJJGBFKHJG*(*)(::System::Int32))((::PBYTE)hIl2Cpp + OPPLKAFONEL_MLJFJMCEJFO_KCOAHBCBCEE_OFFSET))(ICNKFLLMLOB);
+	}
+
+	static ::HDIDGPBAKED* NJAOBJDGGLE(::System::Int32 OBDOPGEENFB)
+	{
+		return ((::HDIDGPBAKED*(*)(::System::Int32))((::PBYTE)hIl2Cpp + OPPLKAFONEL_MLJFJMCEJFO_NJAOBJDGGLE_OFFSET))(OBDOPGEENFB);
+	}
+
+	static ::OPPLKAFONEL_FCGGLGOPMBB* GEGJGNDIAMF(::System::Int32 NOMDPNAJKHL)
+	{
+		return ((::OPPLKAFONEL_FCGGLGOPMBB*(*)(::System::Int32))((::PBYTE)hIl2Cpp + OPPLKAFONEL_MLJFJMCEJFO_GEGJGNDIAMF_OFFSET))(NOMDPNAJKHL);
+	}
+
+	static ::OPPLKAFONEL_NHFOMCIAEDA* DAPJBMIIJEP(::System::Int32 LLOOFEFAFLC)
+	{
+		return ((::OPPLKAFONEL_NHFOMCIAEDA*(*)(::System::Int32))((::PBYTE)hIl2Cpp + OPPLKAFONEL_MLJFJMCEJFO_DAPJBMIIJEP_OFFSET))(LLOOFEFAFLC);
+	}
+};

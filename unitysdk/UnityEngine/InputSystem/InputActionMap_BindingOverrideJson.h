@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONMAP_BINDINGOVERRIDEJSON_FROMBINDING_OFFSET UNITYSDK_OFFSET(0x1F7F01B0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTACTIONMAP_BINDINGOVERRIDEJSON_FROMBINDING_OFFSET UNITYSDK_OFFSET(0x20F01000)
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputActionMap_BindingOverrideJson_TypeDefinitionIndex = 31607;
+	inline static constexpr unsigned int InputActionMap_BindingOverrideJson_TypeDefinitionIndex = 32515;
 
 	struct alignas(8) InputActionMap_BindingOverrideJson
 	{

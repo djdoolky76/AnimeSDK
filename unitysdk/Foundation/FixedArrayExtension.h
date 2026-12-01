@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int FixedArrayExtension_TypeDefinitionIndex = 8852;
+	inline static constexpr unsigned int FixedArrayExtension_TypeDefinitionIndex = 9129;
 
 	class FixedArrayExtension : public ::System::Object
 	{

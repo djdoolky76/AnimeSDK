@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Timeline/PostProcessBehaviourBase.h"
-#include "unitysdk/MoleMole/Timeline/RTXVolumeBehaviour_MKJBENPGJAB.h"
+#include "unitysdk/MoleMole/Timeline/RTXVolumeBehaviour_DANLJLECCLK.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 
 namespace System { class Object; }
@@ -9,26 +9,26 @@ namespace System { class String; }
 namespace UnityEngine { class Texture; }
 namespace UnityEngine::Rendering::Universal { class RTXVolume; }
 
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET UNITYSDK_OFFSET(0x19CF6E50)
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_GHDJIEJFFKG_OFFSET UNITYSDK_OFFSET(0x19CFDA40)
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_KBDIIEDMPHD_OFFSET UNITYSDK_OFFSET(0x19CFDA70)
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_MOBIFIIOIOC_OFFSET UNITYSDK_OFFSET(0x19CF7DB0)
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_ODLBLHOKABA_OFFSET UNITYSDK_OFFSET(0x19CF86F0)
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_OGPBBOPCBKO_OFFSET UNITYSDK_OFFSET(0x19CFDA60)
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x19CF81A0)
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_PDEDKHJDBDD_OFFSET UNITYSDK_OFFSET(0x19CFDA50)
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x19CFC440)
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_SETVALUE_OFFSET UNITYSDK_OFFSET(0x19CFCAA0)
-#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x19CFD920)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_BLNPMBFIMOF_OFFSET UNITYSDK_OFFSET(0x1CA1A0B0)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET UNITYSDK_OFFSET(0x1CA19150)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_DCKCKIGEEML_OFFSET UNITYSDK_OFFSET(0x1CA1FD40)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_GHGHLICNNDB_OFFSET UNITYSDK_OFFSET(0x1CA1FD60)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_GNHMLCMEBIM_OFFSET UNITYSDK_OFFSET(0x1CA1A9F0)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_LOOGOEIKLKI_OFFSET UNITYSDK_OFFSET(0x1CA1FD50)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x1CA1A4A0)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_OOIABPNKOFI_OFFSET UNITYSDK_OFFSET(0x1CA1FD70)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x1CA1E740)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1CA1EDA0)
+#define MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA1FC20)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int RTXVolumeBehaviour_TypeDefinitionIndex = 81460;
+	inline static constexpr unsigned int RTXVolumeBehaviour_TypeDefinitionIndex = 51842;
 
 	class RTXVolumeBehaviour : public ::MoleMole::Timeline::PostProcessBehaviourBase
 	{
 	public:
-		::MoleMole::Timeline::RTXVolumeBehaviour_MKJBENPGJAB _methodParm; // 0x18
+		::MoleMole::Timeline::RTXVolumeBehaviour_DANLJLECCLK _methodParm; // 0x18
 		::System::Boolean behaviorEnabled; // 0x190
 		::System::Boolean active_enableRTXSubConfigs1; // 0x191
 		::System::Boolean use_enableRTXSubConfigs1; // 0x192
@@ -220,54 +220,54 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR__CTOR_OFFSET))(this);
 		}
 
-		::System::Void CopyValueFromComp(::System::Object* NEEMKJBIIBC)
+		::System::Void CopyValueFromComp(::System::Object* JCFHEPFEJIE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET))(this, NEEMKJBIIBC);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_COPYVALUEFROMCOMP_OFFSET))(this, JCFHEPFEJIE);
 		}
 
-		::System::Void OnPlayableDestroy(::UnityEngine::Playables::Playable HKOFGPMIFHB)
+		::System::Void OnPlayableDestroy(::UnityEngine::Playables::Playable BCHJBMHGNIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET))(this, HKOFGPMIFHB);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET))(this, BCHJBMHGNIM);
 		}
 
-		::System::Void ProcessFrame(::System::Object* NEEMKJBIIBC)
+		::System::Void ProcessFrame(::System::Object* JCFHEPFEJIE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_PROCESSFRAME_OFFSET))(this, NEEMKJBIIBC);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_PROCESSFRAME_OFFSET))(this, JCFHEPFEJIE);
 		}
 
-		::System::Void SetValue(::System::String* KEKLFCCONCL, ::System::Single EEKENHBPKGO)
+		::System::Void SetValue(::System::String* ILGCCLCKLBP, ::System::Single HPMPJDFOHEE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_SETVALUE_OFFSET))(this, KEKLFCCONCL, EEKENHBPKGO);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_SETVALUE_OFFSET))(this, ILGCCLCKLBP, HPMPJDFOHEE);
 		}
 
-		::System::Void GHDJIEJFFKG(::System::Object* MIALFKCCCPI)
+		::System::Void GNHMLCMEBIM()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_GHDJIEJFFKG_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_GNHMLCMEBIM_OFFSET))(this);
 		}
 
-		::System::Void PDEDKHJDBDD(::UnityEngine::Playables::Playable MIALFKCCCPI)
+		::System::Void DCKCKIGEEML(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_PDEDKHJDBDD_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_DCKCKIGEEML_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void ODLBLHOKABA()
+		::System::Void LOOGOEIKLKI(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_ODLBLHOKABA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_LOOGOEIKLKI_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void OGPBBOPCBKO(::System::String* MIALFKCCCPI, ::System::Single KMGKAIDEIBA)
+		::UnityEngine::Rendering::Universal::RTXVolume* BLNPMBFIMOF(::System::Object* JCFHEPFEJIE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_OGPBBOPCBKO_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::UnityEngine::Rendering::Universal::RTXVolume*(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_BLNPMBFIMOF_OFFSET))(this, JCFHEPFEJIE);
 		}
 
-		::UnityEngine::Rendering::Universal::RTXVolume* MOBIFIIOIOC(::System::Object* NEEMKJBIIBC)
+		::System::Void GHGHLICNNDB(::UnityEngine::Playables::Playable JHCNJMPAMGC)
 		{
-			return ((::UnityEngine::Rendering::Universal::RTXVolume*(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_MOBIFIIOIOC_OFFSET))(this, NEEMKJBIIBC);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_GHGHLICNNDB_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void KBDIIEDMPHD(::System::Object* MIALFKCCCPI)
+		::System::Void OOIABPNKOFI(::System::String* JHCNJMPAMGC, ::System::Single HKHKMBJKEBI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_KBDIIEDMPHD_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RTXVOLUMEBEHAVIOUR_OOIABPNKOFI_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 	};
 }

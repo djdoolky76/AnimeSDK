@@ -3,19 +3,19 @@
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int EntityBodySize_TypeDefinitionIndex = 91252;
+	inline static constexpr unsigned int EntityBodySize_TypeDefinitionIndex = 72547;
 
 	enum class EntityBodySize : ::System::Int32
 	{
-		DontCare = -1,
-		Default = 8,
-		Large = 16,
+		Standard = 8,
+		Gigantic = 32,
 		Small = 4,
+		Default = 8,
 		Unknown = 1,
 		Tiny = 2,
 		None = 0,
-		Standard = 8,
-		Gigantic = 32,
+		Large = 16,
+		DontCare = -1,
 		Point = 64,
 	};
 }

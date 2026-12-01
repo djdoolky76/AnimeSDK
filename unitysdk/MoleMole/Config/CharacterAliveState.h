@@ -3,16 +3,16 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CharacterAliveState_TypeDefinitionIndex = 90662;
+	inline static constexpr unsigned int CharacterAliveState_TypeDefinitionIndex = 75444;
 
 	enum class CharacterAliveState : ::System::Int32
 	{
-		Unknown = -1,
 		Dying = 4,
 		MPDying = 5,
-		Dead = 3,
-		ExecuteCore = 2,
-		DeadForHit = 1,
 		Alive = 0,
+		ExecuteCore = 2,
+		Unknown = -1,
+		DeadForHit = 1,
+		Dead = 3,
 	};
 }

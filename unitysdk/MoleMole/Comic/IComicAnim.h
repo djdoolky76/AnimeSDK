@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_COMIC_ICOMICANIM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD94CF0)
+#define MOLEMOLE_COMIC_ICOMICANIM__CTOR_OFFSET UNITYSDK_OFFSET(0x214DD040)
 
 namespace MoleMole::Comic
 {
-	inline static constexpr unsigned int IComicAnim_TypeDefinitionIndex = 32222;
+	inline static constexpr unsigned int IComicAnim_TypeDefinitionIndex = 33130;
 
 	class IComicAnim : public ::System::Object
 	{

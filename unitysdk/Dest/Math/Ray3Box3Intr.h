@@ -6,7 +6,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Ray3Box3Intr_TypeDefinitionIndex = 34948;
+	inline static constexpr unsigned int Ray3Box3Intr_TypeDefinitionIndex = 35856;
 
 	struct alignas(4) Ray3Box3Intr
 	{

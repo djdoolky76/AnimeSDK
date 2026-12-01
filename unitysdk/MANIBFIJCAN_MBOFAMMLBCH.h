@@ -1,0 +1,76 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class GHBODHBKHPC;
+class MANIBFIJCAN;
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+
+#define MANIBFIJCAN_MBOFAMMLBCH_HHBLAFINICP_OFFSET UNITYSDK_OFFSET(0x20E48790)
+#define MANIBFIJCAN_MBOFAMMLBCH_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x20E487A0)
+#define MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_MOLEMOLE_ARCADE_COREBASE_SIMPLEJSON_JSONNODE__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x20E489A0)
+#define MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_MOLEMOLE_ARCADE_COREBASE_SIMPLEJSON_JSONNODE__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x20E48930)
+#define MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x20E48A20)
+#define MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x20E48990)
+#define MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x20E48940)
+#define MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x20E48770)
+#define MANIBFIJCAN_MBOFAMMLBCH__CTOR_OFFSET UNITYSDK_OFFSET(0x20E48750)
+
+inline static constexpr unsigned int MANIBFIJCAN_MBOFAMMLBCH_TypeDefinitionIndex = 29876;
+
+class MANIBFIJCAN_MBOFAMMLBCH : public ::System::Object
+{
+public:
+	::GHBODHBKHPC* JDGPOCBBICN; // 0x10
+	::System::Object* OOLEGOBOPHC; // 0x18
+	::System::Byte _padding0[0x20];
+	::MANIBFIJCAN* FNBOEMNMCMG; // 0x40
+	::System::Int32 MKKFGKAKCJO; // 0x48
+	::System::Int32 KDJCFDLEBCI; // 0x4C
+
+	::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MANIBFIJCAN_MBOFAMMLBCH__CTOR_OFFSET))(this, MKKFGKAKCJO);
+	}
+
+	::System::Void System_IDisposable_Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean MoveNext()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MANIBFIJCAN_MBOFAMMLBCH_MOVENEXT_OFFSET))(this);
+	}
+
+	::GHBODHBKHPC* System_Collections_Generic_IEnumerator_MoleMole_Arcade_CoreBase_SimpleJSON_JSONNode__get_Current()
+	{
+		return ((::GHBODHBKHPC*(*)(::PVOID))((::PBYTE)hIl2Cpp + MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_MOLEMOLE_ARCADE_COREBASE_SIMPLEJSON_JSONNODE__GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Void System_Collections_IEnumerator_Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_IEnumerator_get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::IEnumerator_1<::GHBODHBKHPC*>* System_Collections_Generic_IEnumerable_MoleMole_Arcade_CoreBase_SimpleJSON_JSONNode__GetEnumerator()
+	{
+		return ((::System::Collections::Generic::IEnumerator_1<::GHBODHBKHPC*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_MOLEMOLE_ARCADE_COREBASE_SIMPLEJSON_JSONNODE__GETENUMERATOR_OFFSET))(this);
+	}
+
+	::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+	{
+		return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MANIBFIJCAN_MBOFAMMLBCH_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+	}
+
+	::System::Void HHBLAFINICP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MANIBFIJCAN_MBOFAMMLBCH_HHBLAFINICP_OFFSET))(this);
+	}
+};

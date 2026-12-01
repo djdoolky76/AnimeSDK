@@ -9,22 +9,22 @@ namespace UnityEngine { class SkinnedMeshRenderer; }
 namespace miHoYoEmotion { class BlendShapeBind; }
 namespace miHoYoEmotion { class ClipShapeElement; }
 
-#define MIHOYOEMOTION_CLIPSHAPEDATA_UPDATEELEMENTS_OFFSET UNITYSDK_OFFSET(0x1D587AB0)
-#define MIHOYOEMOTION_CLIPSHAPEDATA_UPDATETYPEELEMENT_OFFSET UNITYSDK_OFFSET(0x1D587BB0)
-#define MIHOYOEMOTION_CLIPSHAPEDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D587FC0)
-#define MIHOYOEMOTION_CLIPSHAPEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D587ED0)
-#define MIHOYOEMOTION_CLIPSHAPEDATA___BASE_UPDATEELEMENTS_OFFSET UNITYSDK_OFFSET(0x1D588070)
+#define MIHOYOEMOTION_CLIPSHAPEDATA_UPDATEELEMENTS_OFFSET UNITYSDK_OFFSET(0x1EB709B0)
+#define MIHOYOEMOTION_CLIPSHAPEDATA_UPDATETYPEELEMENT_OFFSET UNITYSDK_OFFSET(0x1EB70AB0)
+#define MIHOYOEMOTION_CLIPSHAPEDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EB70EC0)
+#define MIHOYOEMOTION_CLIPSHAPEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB70DD0)
+#define MIHOYOEMOTION_CLIPSHAPEDATA___BASE_UPDATEELEMENTS_OFFSET UNITYSDK_OFFSET(0x1EB70F70)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int ClipShapeData_TypeDefinitionIndex = 38049;
+	inline static constexpr unsigned int ClipShapeData_TypeDefinitionIndex = 38901;
 
 	class ClipShapeData : public ::miHoYoEmotion::BaseShapeData
 	{
 	public:
 		static ::System::Text::RegularExpressions::Regex** StaticGet_mouthRegex()
 		{
-			return (::System::Text::RegularExpressions::Regex**)Il2CppClass::FromTypeDefinitionIndex(ClipShapeData_TypeDefinitionIndex)->GetStaticField(0x2DC10);
+			return (::System::Text::RegularExpressions::Regex**)Il2CppClass::FromTypeDefinitionIndex(ClipShapeData_TypeDefinitionIndex)->GetStaticField(0x2EFF0);
 		}
 		::Il2CppArray<::miHoYoEmotion::ClipShapeElement*>* phonemeElements; // 0x20
 		::Il2CppArray<::miHoYoEmotion::ClipShapeElement*>* emotionElements; // 0x28

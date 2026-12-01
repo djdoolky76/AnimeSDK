@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int ISpineComponent_TypeDefinitionIndex = 38175;
+	inline static constexpr unsigned int ISpineComponent_TypeDefinitionIndex = 39095;
 
 	class ISpineComponent
 	{

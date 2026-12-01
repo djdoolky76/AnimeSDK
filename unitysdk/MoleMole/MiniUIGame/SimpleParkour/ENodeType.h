@@ -3,16 +3,16 @@
 
 namespace MoleMole::MiniUIGame::SimpleParkour
 {
-	inline static constexpr unsigned int ENodeType_TypeDefinitionIndex = 75446;
+	inline static constexpr unsigned int ENodeType_TypeDefinitionIndex = 80387;
 
 	enum class ENodeType : ::System::Int32
 	{
-		HoldPress = 4,
 		HoldRelease = 5,
-		HoldSegment = 6,
 		Touch = 3,
-		Dodge = 1,
 		Hold = 2,
+		Dodge = 1,
+		HoldSegment = 6,
+		HoldPress = 4,
 		Tap = 0,
 	};
 }

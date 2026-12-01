@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::Curvy::ThirdParty::LibTessDotNet
 {
-	inline static constexpr unsigned int PriorityHeap_1_TypeDefinitionIndex = 28473;
+	inline static constexpr unsigned int PriorityHeap_1_TypeDefinitionIndex = 29369;
 
 	template <typename T>
 	class PriorityHeap_1 : public ::System::Object

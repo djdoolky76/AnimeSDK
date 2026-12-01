@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/Config/ConfigHollowCameraShake_ShakeAtom.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIGPERFORMUISHAKE__CTOR_OFFSET UNITYSDK_OFFSET(0x180C9B40)
+#define MOLEMOLE_CONFIGPERFORMUISHAKE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCCEE10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigPerformUIShake_TypeDefinitionIndex = 72712;
+	inline static constexpr unsigned int ConfigPerformUIShake_TypeDefinitionIndex = 70512;
 
 	class ConfigPerformUIShake : public ::System::Object
 	{

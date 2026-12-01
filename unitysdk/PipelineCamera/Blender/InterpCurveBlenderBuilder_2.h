@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class IList_1; }
 
 namespace PipelineCamera::Blender
 {
-	inline static constexpr unsigned int InterpCurveBlenderBuilder_2_TypeDefinitionIndex = 36651;
+	inline static constexpr unsigned int InterpCurveBlenderBuilder_2_TypeDefinitionIndex = 37569;
 
 	template <typename T1, typename T2>
 	class InterpCurveBlenderBuilder_2

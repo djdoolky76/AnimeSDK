@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UITowerBangbooItemWidgetController_TowerBangbooItem; }
 
-#define MOLEMOLE_UITOWERBANGBOOITEMWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12BF8220)
-#define MOLEMOLE_UITOWERBANGBOOITEMWIDGETCONTROLLER___C__DISPLAYCLASS7_0__ONSCROLLITEMUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x12BF8230)
+#define MOLEMOLE_UITOWERBANGBOOITEMWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13E2A460)
+#define MOLEMOLE_UITOWERBANGBOOITEMWIDGETCONTROLLER___C__DISPLAYCLASS7_0__ONSCROLLITEMUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x13E2A470)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITowerBangbooItemWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 47434;
+	inline static constexpr unsigned int UITowerBangbooItemWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 86991;
 
 	class UITowerBangbooItemWidgetController___c__DisplayClass7_0 : public ::System::Object
 	{

@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class HJLKCMIHAAI;
+class NBDJCHNIDJC;
 
-#define MOLEMOLE_UIGROCERYITEMICONWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18C5AA90)
+#define MOLEMOLE_UIGROCERYITEMICONWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1856A900)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGroceryItemIconWidgetContext_TypeDefinitionIndex = 52595;
+	inline static constexpr unsigned int UIGroceryItemIconWidgetContext_TypeDefinitionIndex = 84997;
 
 	class UIGroceryItemIconWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::HJLKCMIHAAI* IconStyle; // 0x28
+		::NBDJCHNIDJC* IconStyle; // 0x28
 
-		::System::Void _ctor(::HJLKCMIHAAI* iconStyle)
+		::System::Void _ctor(::NBDJCHNIDJC* iconStyle)
 		{
-			return ((::System::Void(*)(::PVOID, ::HJLKCMIHAAI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGROCERYITEMICONWIDGETCONTEXT__CTOR_OFFSET))(this, iconStyle);
+			return ((::System::Void(*)(::PVOID, ::NBDJCHNIDJC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGROCERYITEMICONWIDGETCONTEXT__CTOR_OFFSET))(this, iconStyle);
 		}
 	};
 }

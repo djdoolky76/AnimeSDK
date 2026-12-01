@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Sirenix/OdinInspector/SerializedMonoBehaviour.h"
 
-#define MOLEMOLE_UIADAPTHANDLERINEDITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1982F400)
+#define MOLEMOLE_UIADAPTHANDLERINEDITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE1C960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAdaptHandlerInEditor_TypeDefinitionIndex = 77705;
+	inline static constexpr unsigned int UIAdaptHandlerInEditor_TypeDefinitionIndex = 63682;
 
 	class UIAdaptHandlerInEditor : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

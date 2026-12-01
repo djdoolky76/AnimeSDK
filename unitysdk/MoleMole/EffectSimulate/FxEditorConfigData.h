@@ -7,27 +7,27 @@
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA_GET_LODTYPESHOWER_OFFSET UNITYSDK_OFFSET(0x12B2C890)
-#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA_GET_USEJOBOPT_OFFSET UNITYSDK_OFFSET(0x12B2C980)
-#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA_SET_LODTYPESHOWER_OFFSET UNITYSDK_OFFSET(0x12B2C8A0)
-#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA_SET_USEJOBOPT_OFFSET UNITYSDK_OFFSET(0x12B2C9E0)
-#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x12B2CBE0)
-#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12B2CA40)
+#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA_GET_LODTYPESHOWER_OFFSET UNITYSDK_OFFSET(0x14ED8510)
+#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA_GET_USEJOBOPT_OFFSET UNITYSDK_OFFSET(0x14ED8600)
+#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA_SET_LODTYPESHOWER_OFFSET UNITYSDK_OFFSET(0x14ED8520)
+#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA_SET_USEJOBOPT_OFFSET UNITYSDK_OFFSET(0x14ED8660)
+#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x14ED8870)
+#define MOLEMOLE_EFFECTSIMULATE_FXEDITORCONFIGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14ED86C0)
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int FxEditorConfigData_TypeDefinitionIndex = 71925;
+	inline static constexpr unsigned int FxEditorConfigData_TypeDefinitionIndex = 63991;
 
 	class FxEditorConfigData : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::System::Type*>** StaticGet_SPECIAL_MONO_EFFECT_TYPE()
 		{
-			return (::System::Collections::Generic::List_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(FxEditorConfigData_TypeDefinitionIndex)->GetStaticField(0x4D7E0);
+			return (::System::Collections::Generic::List_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(FxEditorConfigData_TypeDefinitionIndex)->GetStaticField(0x4E0E0);
 		}
 		static ::System::Collections::Generic::List_1<::System::Type*>** StaticGet_MUST_MONO_EFFECT_TYPE()
 		{
-			return (::System::Collections::Generic::List_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(FxEditorConfigData_TypeDefinitionIndex)->GetStaticField(0x4D7E8);
+			return (::System::Collections::Generic::List_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(FxEditorConfigData_TypeDefinitionIndex)->GetStaticField(0x4E0E8);
 		}
 		// static const ::System::String* TEXTURE_ROOT_PATH; // 0x0
 		// static const ::System::String* ITEM_UNLOCK_EXPEND_PATH; // 0x0
@@ -70,17 +70,18 @@ namespace MoleMole::EffectSimulate
 		::System::Single animationCurveCurTimeAtLineWidth; // 0x168
 		::UnityEngine::Color tlCtl_NormalFxColor; // 0x16C
 		::UnityEngine::Color tlCtl_AvatarMatChangeFxColor; // 0x17C
-		::UnityEngine::Color tlCtl_PostProcessFxColor; // 0x18C
-		::UnityEngine::Color tlCtl_ShaderCustomFxColor; // 0x19C
-		::UnityEngine::Color tlCtl_OverDrawNormalColor; // 0x1AC
-		::UnityEngine::Color tlCtl_OverDrawOverLimitColor; // 0x1BC
-		::System::Single tlCtl_OverDrawOverLimitVal; // 0x1CC
-		::System::Single tlCtl_OverDrawLineHeight; // 0x1D0
-		::System::Int32 tlCtl_OverDrawLineFontSize; // 0x1D4
-		::System::Boolean timelinePlayModeSimulateByTrack; // 0x1D8
-		::System::Boolean timelinePlayAMCInitEveryPerFrame; // 0x1D9
-		::System::Boolean openZNetAutoAddDefaultFadeOutBehavior; // 0x1DA
-		::System::Boolean amcNodeInFxAutoFixKeyword; // 0x1DB
+		::UnityEngine::Color tlCtl_GhostFxColor; // 0x18C
+		::UnityEngine::Color tlCtl_PostProcessFxColor; // 0x19C
+		::UnityEngine::Color tlCtl_ShaderCustomFxColor; // 0x1AC
+		::UnityEngine::Color tlCtl_OverDrawNormalColor; // 0x1BC
+		::UnityEngine::Color tlCtl_OverDrawOverLimitColor; // 0x1CC
+		::System::Single tlCtl_OverDrawOverLimitVal; // 0x1DC
+		::System::Single tlCtl_OverDrawLineHeight; // 0x1E0
+		::System::Int32 tlCtl_OverDrawLineFontSize; // 0x1E4
+		::System::Boolean timelinePlayModeSimulateByTrack; // 0x1E8
+		::System::Boolean timelinePlayAMCInitEveryPerFrame; // 0x1E9
+		::System::Boolean openZNetAutoAddDefaultFadeOutBehavior; // 0x1EA
+		::System::Boolean amcNodeInFxAutoFixKeyword; // 0x1EB
 
 		::System::Void _ctor()
 		{

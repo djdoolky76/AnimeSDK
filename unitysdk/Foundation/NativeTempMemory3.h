@@ -5,11 +5,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define FOUNDATION_NATIVETEMPMEMORY3_GETSLOT_OFFSET UNITYSDK_OFFSET(0x998810)
+#define FOUNDATION_NATIVETEMPMEMORY3_GETSLOT_OFFSET UNITYSDK_OFFSET(0xA1DC00)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NativeTempMemory3_TypeDefinitionIndex = 9004;
+	inline static constexpr unsigned int NativeTempMemory3_TypeDefinitionIndex = 8830;
 
 	struct alignas(8) NativeTempMemory3
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIListItemActionParam_TypeDefinitionIndex = 20463;
+	inline static constexpr unsigned int PluginUIListItemActionParam_TypeDefinitionIndex = 21065;
 
 	class PluginUIListItemActionParam : public ::System::Object
 	{

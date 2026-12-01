@@ -6,20 +6,20 @@ namespace SGF::SEvent { class StringProcessorChain; }
 namespace System { class Delegate; }
 namespace System { class String; }
 
-#define SGF_SEVENT_PROFILEMARKERHELPER_GETPROFILEMARKER_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1F3E8AB0)
-#define SGF_SEVENT_PROFILEMARKERHELPER_GETPROPERTYSYNCHELPERPROFILEMARKER_OFFSET UNITYSDK_OFFSET(0x1F3E87B0)
-#define SGF_SEVENT_PROFILEMARKERHELPER_GET_GETPROFILEMARKER_OFFSET UNITYSDK_OFFSET(0x1F3E8630)
+#define SGF_SEVENT_PROFILEMARKERHELPER_GETPROFILEMARKER_DEFAULT_OFFSET UNITYSDK_OFFSET(0x20F43750)
+#define SGF_SEVENT_PROFILEMARKERHELPER_GETPROPERTYSYNCHELPERPROFILEMARKER_OFFSET UNITYSDK_OFFSET(0x20F43450)
+#define SGF_SEVENT_PROFILEMARKERHELPER_GET_GETPROFILEMARKER_OFFSET UNITYSDK_OFFSET(0x20F432D0)
 
 namespace SGF::SEvent
 {
-	inline static constexpr unsigned int ProfileMarkerHelper_TypeDefinitionIndex = 8147;
+	inline static constexpr unsigned int ProfileMarkerHelper_TypeDefinitionIndex = 8168;
 
 	class ProfileMarkerHelper : public ::System::Object
 	{
 	public:
 		static ::SGF::SEvent::StringProcessorChain** StaticGet__getProfileMarker()
 		{
-			return (::SGF::SEvent::StringProcessorChain**)Il2CppClass::FromTypeDefinitionIndex(ProfileMarkerHelper_TypeDefinitionIndex)->GetStaticField(0x71D0);
+			return (::SGF::SEvent::StringProcessorChain**)Il2CppClass::FromTypeDefinitionIndex(ProfileMarkerHelper_TypeDefinitionIndex)->GetStaticField(0x7250);
 		}
 
 		static ::SGF::SEvent::StringProcessorChain* get_GetProfileMarker()

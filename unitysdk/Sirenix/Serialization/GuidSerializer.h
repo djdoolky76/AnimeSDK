@@ -6,13 +6,13 @@ namespace Sirenix::Serialization { class IDataReader; }
 namespace Sirenix::Serialization { class IDataWriter; }
 namespace System { class String; }
 
-#define SIRENIX_SERIALIZATION_GUIDSERIALIZER_READVALUE_OFFSET UNITYSDK_OFFSET(0x1F85BC80)
-#define SIRENIX_SERIALIZATION_GUIDSERIALIZER_WRITEVALUE_OFFSET UNITYSDK_OFFSET(0x1F85C280)
-#define SIRENIX_SERIALIZATION_GUIDSERIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F85C370)
+#define SIRENIX_SERIALIZATION_GUIDSERIALIZER_READVALUE_OFFSET UNITYSDK_OFFSET(0x20F9F110)
+#define SIRENIX_SERIALIZATION_GUIDSERIALIZER_WRITEVALUE_OFFSET UNITYSDK_OFFSET(0x20F9F710)
+#define SIRENIX_SERIALIZATION_GUIDSERIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x20F9F800)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int GuidSerializer_TypeDefinitionIndex = 7560;
+	inline static constexpr unsigned int GuidSerializer_TypeDefinitionIndex = 7565;
 
 	class GuidSerializer
 	{

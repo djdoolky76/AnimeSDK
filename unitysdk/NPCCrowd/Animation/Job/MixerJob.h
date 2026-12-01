@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Animations/TransformStreamHandle.h"
 #include "unitysdk/UnityEngine/Animations/AnimationStream.h"
 
-#define NPCCROWD_ANIMATION_JOB_MIXERJOB_PROCESSANIMATION_OFFSET UNITYSDK_OFFSET(0x633590)
-#define NPCCROWD_ANIMATION_JOB_MIXERJOB_PROCESSROOTMOTION_OFFSET UNITYSDK_OFFSET(0x633550)
+#define NPCCROWD_ANIMATION_JOB_MIXERJOB_PROCESSANIMATION_OFFSET UNITYSDK_OFFSET(0x71F9C0)
+#define NPCCROWD_ANIMATION_JOB_MIXERJOB_PROCESSROOTMOTION_OFFSET UNITYSDK_OFFSET(0x71F980)
 
 namespace NPCCrowd::Animation::Job
 {
-	inline static constexpr unsigned int MixerJob_TypeDefinitionIndex = 38969;
+	inline static constexpr unsigned int MixerJob_TypeDefinitionIndex = 91349;
 
 	struct alignas(8) MixerJob
 	{

@@ -5,12 +5,12 @@
 namespace ICSharpCode::SharpZipLib::Core { class NameFilter; }
 namespace System { class String; }
 
-#define ICSHARPCODE_SHARPZIPLIB_CORE_PATHFILTER_ISMATCH_OFFSET UNITYSDK_OFFSET(0x1FFD46D0)
-#define ICSHARPCODE_SHARPZIPLIB_CORE_PATHFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFD4680)
+#define ICSHARPCODE_SHARPZIPLIB_CORE_PATHFILTER_ISMATCH_OFFSET UNITYSDK_OFFSET(0x2174C860)
+#define ICSHARPCODE_SHARPZIPLIB_CORE_PATHFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x2174C810)
 
 namespace ICSharpCode::SharpZipLib::Core
 {
-	inline static constexpr unsigned int PathFilter_TypeDefinitionIndex = 6800;
+	inline static constexpr unsigned int PathFilter_TypeDefinitionIndex = 6803;
 
 	class PathFilter : public ::System::Object
 	{

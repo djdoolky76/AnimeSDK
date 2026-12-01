@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EZenkovMobileInteractInputMode_TypeDefinitionIndex = 65478;
+	inline static constexpr unsigned int EZenkovMobileInteractInputMode_TypeDefinitionIndex = 83480;
 
 	enum class EZenkovMobileInteractInputMode : ::System::Int32
 	{

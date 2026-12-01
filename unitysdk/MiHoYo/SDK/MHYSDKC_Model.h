@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Model_TypeDefinitionIndex = 35247;
+	inline static constexpr unsigned int MHYSDKC_Model_TypeDefinitionIndex = 36155;
 
 	class MHYSDKC_Model : public ::System::Object
 	{

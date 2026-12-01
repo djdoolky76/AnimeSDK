@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EAvatarShowWeaponType_TypeDefinitionIndex = 10239;
+	inline static constexpr unsigned int EAvatarShowWeaponType_TypeDefinitionIndex = 11906;
 
 	enum class EAvatarShowWeaponType : ::System::Int32
 	{

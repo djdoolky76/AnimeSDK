@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_HADALROOMID_INVOKE_OFFSET UNITYSDK_OFFSET(0x14AE5E10)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_HADALROOMID__CTOR_OFFSET UNITYSDK_OFFSET(0x14AE6050)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_HADALROOMID_INVOKE_OFFSET UNITYSDK_OFFSET(0x13D0EB00)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_HADALROOMID__CTOR_OFFSET UNITYSDK_OFFSET(0x13D0EDA0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_HadalRoomID_TypeDefinitionIndex = 51627;
+	inline static constexpr unsigned int LD_HadalRoomID_TypeDefinitionIndex = 45182;
 
 	class LD_HadalRoomID
 	{

@@ -5,21 +5,21 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define UNITYENGINE_XR_MESHID_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x9B1140)
-#define UNITYENGINE_XR_MESHID_EQUALS_OFFSET UNITYSDK_OFFSET(0x9B10E0)
-#define UNITYENGINE_XR_MESHID_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x90BE00)
-#define UNITYENGINE_XR_MESHID_TOSTRING_OFFSET UNITYSDK_OFFSET(0x9B1030)
-#define UNITYENGINE_XR_MESHID__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF6B370)
+#define UNITYENGINE_XR_MESHID_EQUALS_1_OFFSET UNITYSDK_OFFSET(0xA361C0)
+#define UNITYENGINE_XR_MESHID_EQUALS_OFFSET UNITYSDK_OFFSET(0xA36160)
+#define UNITYENGINE_XR_MESHID_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x991730)
+#define UNITYENGINE_XR_MESHID_TOSTRING_OFFSET UNITYSDK_OFFSET(0xA360B0)
+#define UNITYENGINE_XR_MESHID__CCTOR_OFFSET UNITYSDK_OFFSET(0x216E2D00)
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int MeshId_TypeDefinitionIndex = 27674;
+	inline static constexpr unsigned int MeshId_TypeDefinitionIndex = 28568;
 
 	struct alignas(4) MeshId
 	{
 		static ::UnityEngine::XR::MeshId* StaticGet_s_InvalidId()
 		{
-			return (::UnityEngine::XR::MeshId*)Il2CppClass::FromTypeDefinitionIndex(MeshId_TypeDefinitionIndex)->GetStaticField(0x7BA0);
+			return (::UnityEngine::XR::MeshId*)Il2CppClass::FromTypeDefinitionIndex(MeshId_TypeDefinitionIndex)->GetStaticField(0x8210);
 		}
 		::System::UInt64 m_SubId1; // 0x10
 		::System::UInt64 m_SubId2; // 0x18

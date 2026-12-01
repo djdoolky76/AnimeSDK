@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/Config/EffectLODType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_COOPVFXCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6DD850)
+#define MOLEMOLE_CONFIG_COOPVFXCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA54DC0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CoopVFXConfig_TypeDefinitionIndex = 47995;
+	inline static constexpr unsigned int CoopVFXConfig_TypeDefinitionIndex = 96921;
 
 	class CoopVFXConfig : public ::System::Object
 	{

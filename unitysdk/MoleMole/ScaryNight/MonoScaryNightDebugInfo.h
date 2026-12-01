@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_SCARYNIGHT_MONOSCARYNIGHTDEBUGINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1BDE3840)
+#define MOLEMOLE_SCARYNIGHT_MONOSCARYNIGHTDEBUGINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1D724CA0)
 
 namespace MoleMole::ScaryNight
 {
-	inline static constexpr unsigned int MonoScaryNightDebugInfo_TypeDefinitionIndex = 61129;
+	inline static constexpr unsigned int MonoScaryNightDebugInfo_TypeDefinitionIndex = 44676;
 
 	class MonoScaryNightDebugInfo : public ::UnityEngine::MonoBehaviour
 	{

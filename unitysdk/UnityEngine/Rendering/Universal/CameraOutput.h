@@ -3,12 +3,12 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int CameraOutput_TypeDefinitionIndex = 26879;
+	inline static constexpr unsigned int CameraOutput_TypeDefinitionIndex = 28100;
 
 	enum class CameraOutput : ::System::Int32
 	{
-		Texture = 1,
-		Camera = 0,
 		Screen = 0,
+		Camera = 0,
+		Texture = 1,
 	};
 }

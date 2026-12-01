@@ -4,12 +4,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEENTITYROTATION_INVOKE_OFFSET UNITYSDK_OFFSET(0x142F9C40)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEENTITYROTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x142F9F20)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEENTITYROTATION_INVOKE_OFFSET UNITYSDK_OFFSET(0x13160670)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEENTITYROTATION__CTOR_OFFSET UNITYSDK_OFFSET(0x13160950)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDChangeEntityRotation_TypeDefinitionIndex = 44702;
+	inline static constexpr unsigned int LDChangeEntityRotation_TypeDefinitionIndex = 86984;
 
 	class LDChangeEntityRotation
 	{

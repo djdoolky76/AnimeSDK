@@ -5,20 +5,20 @@
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UNLOCKACTIVITYHOTPOTFOODPOP_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x11392650)
-#define MOLEMOLE_UNLOCKACTIVITYHOTPOTFOODPOP_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x113926A0)
-#define MOLEMOLE_UNLOCKACTIVITYHOTPOTFOODPOP__CTOR_OFFSET UNITYSDK_OFFSET(0x11392660)
-#define MOLEMOLE_UNLOCKACTIVITYHOTPOTFOODPOP__ONPROCESS_B__5_0_OFFSET UNITYSDK_OFFSET(0x11392920)
+#define MOLEMOLE_UNLOCKACTIVITYHOTPOTFOODPOP_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x13FBE810)
+#define MOLEMOLE_UNLOCKACTIVITYHOTPOTFOODPOP_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x13FBE860)
+#define MOLEMOLE_UNLOCKACTIVITYHOTPOTFOODPOP__CTOR_OFFSET UNITYSDK_OFFSET(0x13FBE820)
+#define MOLEMOLE_UNLOCKACTIVITYHOTPOTFOODPOP__ONPROCESS_B__5_0_OFFSET UNITYSDK_OFFSET(0x13FBEAE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UnlockActivityHotpotFoodPop_TypeDefinitionIndex = 69878;
+	inline static constexpr unsigned int UnlockActivityHotpotFoodPop_TypeDefinitionIndex = 39215;
 
 	class UnlockActivityHotpotFoodPop : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::System::Action* callback; // 0x28
-		::System::Collections::Generic::List_1<::System::Int32>* FoodList; // 0x30
+		::System::Collections::Generic::List_1<::System::Int32>* FoodList; // 0x28
+		::System::Action* callback; // 0x30
 
 		::System::Void _ctor(::System::Collections::Generic::List_1<::System::Int32>* FoodList)
 		{

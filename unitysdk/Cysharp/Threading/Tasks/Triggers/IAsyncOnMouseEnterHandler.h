@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnMouseEnterHandler_TypeDefinitionIndex = 31447;
+	inline static constexpr unsigned int IAsyncOnMouseEnterHandler_TypeDefinitionIndex = 32355;
 
 	class IAsyncOnMouseEnterHandler
 	{

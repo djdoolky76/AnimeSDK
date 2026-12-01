@@ -6,24 +6,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_BUILDER_CONTROLBUILDER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E44BC70)
-#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_BUILDER_CONTROLBUILDER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E44BCB0)
-#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_BUILDER_CONTROLBUILDER___C__WITHUSAGES_B__14_0_OFFSET UNITYSDK_OFFSET(0x1E44BCC0)
+#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_BUILDER_CONTROLBUILDER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FABA650)
+#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_BUILDER_CONTROLBUILDER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FABA690)
+#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTCONTROLLAYOUT_BUILDER_CONTROLBUILDER___C__WITHUSAGES_B__14_0_OFFSET UNITYSDK_OFFSET(0x1FABA6A0)
 
 namespace UnityEngine::InputSystem::Layouts
 {
-	inline static constexpr unsigned int InputControlLayout_Builder_ControlBuilder___c_TypeDefinitionIndex = 32050;
+	inline static constexpr unsigned int InputControlLayout_Builder_ControlBuilder___c_TypeDefinitionIndex = 32958;
 
 	class InputControlLayout_Builder_ControlBuilder___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::String*, ::UnityEngine::InputSystem::Utilities::InternedString>** StaticGet___9__14_0()
 		{
-			return (::System::Func_2<::System::String*, ::UnityEngine::InputSystem::Utilities::InternedString>**)Il2CppClass::FromTypeDefinitionIndex(InputControlLayout_Builder_ControlBuilder___c_TypeDefinitionIndex)->GetStaticField(0x28DF0);
+			return (::System::Func_2<::System::String*, ::UnityEngine::InputSystem::Utilities::InternedString>**)Il2CppClass::FromTypeDefinitionIndex(InputControlLayout_Builder_ControlBuilder___c_TypeDefinitionIndex)->GetStaticField(0x2A1E0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(InputControlLayout_Builder_ControlBuilder___c_TypeDefinitionIndex)->GetStaticField(0x28DF8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(InputControlLayout_Builder_ControlBuilder___c_TypeDefinitionIndex)->GetStaticField(0x2A1E8);
 		}
 
 		static ::System::Void _cctor()

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_CAMERAS_OVERSHOULDERCAMERAOUTELEVATION_CONSTRAINTELEVATION_OFFSET UNITYSDK_OFFSET(0x7D8F00)
-#define MOLEMOLE_CAMERAS_OVERSHOULDERCAMERAOUTELEVATION_GETDEFAULT_OFFSET UNITYSDK_OFFSET(0x190867A0)
+#define MOLEMOLE_CAMERAS_OVERSHOULDERCAMERAOUTELEVATION_CONSTRAINTELEVATION_OFFSET UNITYSDK_OFFSET(0x7C7770)
+#define MOLEMOLE_CAMERAS_OVERSHOULDERCAMERAOUTELEVATION_GETDEFAULT_OFFSET UNITYSDK_OFFSET(0x14F9B6A0)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int OverShoulderCameraOutElevation_TypeDefinitionIndex = 45701;
+	inline static constexpr unsigned int OverShoulderCameraOutElevation_TypeDefinitionIndex = 51636;
 
 	struct alignas(4) OverShoulderCameraOutElevation
 	{

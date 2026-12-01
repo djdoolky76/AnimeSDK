@@ -7,12 +7,12 @@
 #include "unitysdk/NPCCrowd/Ability/FNPCCPUAnimatorFragment.h"
 #include "unitysdk/NPCCrowd/Ability/FNPCNavmeshFragment.h"
 
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTMOVEMENTSNAPSHOT_CREATE_OFFSET UNITYSDK_OFFSET(0xE0C06D0)
-#define NPCCROWD_ABILITY_ANIMATIONCOLLECTMOVEMENTSNAPSHOT_ISDIFFERENTFROM_OFFSET UNITYSDK_OFFSET(0x590A30)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTMOVEMENTSNAPSHOT_CREATE_OFFSET UNITYSDK_OFFSET(0x12A3CAD0)
+#define NPCCROWD_ABILITY_ANIMATIONCOLLECTMOVEMENTSNAPSHOT_ISDIFFERENTFROM_OFFSET UNITYSDK_OFFSET(0x7458F0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int AnimationCollectMovementSnapshot_TypeDefinitionIndex = 77158;
+	inline static constexpr unsigned int AnimationCollectMovementSnapshot_TypeDefinitionIndex = 44516;
 
 	struct alignas(4) AnimationCollectMovementSnapshot
 	{

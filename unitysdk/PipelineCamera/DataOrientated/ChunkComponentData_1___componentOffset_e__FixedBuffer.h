@@ -4,7 +4,7 @@
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int ChunkComponentData_1___componentOffset_e__FixedBuffer_TypeDefinitionIndex = 36399;
+	inline static constexpr unsigned int ChunkComponentData_1___componentOffset_e__FixedBuffer_TypeDefinitionIndex = 37317;
 
 	template <typename T>
 	struct alignas(4) ChunkComponentData_1___componentOffset_e__FixedBuffer

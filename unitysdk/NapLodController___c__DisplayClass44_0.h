@@ -6,10 +6,10 @@
 class NapLodController;
 namespace UnityEngine { class Object; }
 
-#define NAPLODCONTROLLER___C__DISPLAYCLASS44_0__CTOR_OFFSET UNITYSDK_OFFSET(0xFB38BF0)
-#define NAPLODCONTROLLER___C__DISPLAYCLASS44_0__LOADLODMESHASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xFB38C00)
+#define NAPLODCONTROLLER___C__DISPLAYCLASS44_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12916820)
+#define NAPLODCONTROLLER___C__DISPLAYCLASS44_0__LOADLODMESHASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x12916830)
 
-inline static constexpr unsigned int NapLodController___c__DisplayClass44_0_TypeDefinitionIndex = 82350;
+inline static constexpr unsigned int NapLodController___c__DisplayClass44_0_TypeDefinitionIndex = 69755;
 
 class NapLodController___c__DisplayClass44_0 : public ::System::Object
 {

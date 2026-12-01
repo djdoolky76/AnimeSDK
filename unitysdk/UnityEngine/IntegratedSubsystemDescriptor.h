@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_INTEGRATEDSUBSYSTEMDESCRIPTOR_UNITYENGINE_ISUBSYSTEMDESCRIPTORIMPL_SET_PTR_OFFSET UNITYSDK_OFFSET(0x2005AF20)
-#define UNITYENGINE_INTEGRATEDSUBSYSTEMDESCRIPTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x2005AF30)
+#define UNITYENGINE_INTEGRATEDSUBSYSTEMDESCRIPTOR_UNITYENGINE_ISUBSYSTEMDESCRIPTORIMPL_SET_PTR_OFFSET UNITYSDK_OFFSET(0x217D53B0)
+#define UNITYENGINE_INTEGRATEDSUBSYSTEMDESCRIPTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x217D53C0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int IntegratedSubsystemDescriptor_TypeDefinitionIndex = 18326;
+	inline static constexpr unsigned int IntegratedSubsystemDescriptor_TypeDefinitionIndex = 18898;
 
 	class IntegratedSubsystemDescriptor : public ::System::Object
 	{

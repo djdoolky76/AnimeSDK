@@ -5,19 +5,19 @@
 
 namespace MoleMole::Config { class AnimatorEvent; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTREMOVEBUFFENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x11A57590)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTREMOVEBUFFENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x11A57610)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTREMOVEBUFFENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x12356E50)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTREMOVEBUFFENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x12356ED0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventRemoveBuffEntry_TypeDefinitionIndex = 88526;
+	inline static constexpr unsigned int AnimatorEventRemoveBuffEntry_TypeDefinitionIndex = 69297;
 
 	class AnimatorEventRemoveBuffEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{
 	public:
-		::System::Int32 StackCount; // 0x58
+		::System::Int32 BuffID; // 0x58
 		::MoleMole::Config::BuffGroupName BuffGroup; // 0x5C
-		::System::Int32 BuffID; // 0x60
+		::System::Int32 StackCount; // 0x60
 
 		::System::Void _ctor()
 		{

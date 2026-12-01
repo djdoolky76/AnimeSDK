@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int IDictionaryKeyPathProvider_1_TypeDefinitionIndex = 7583;
+	inline static constexpr unsigned int IDictionaryKeyPathProvider_1_TypeDefinitionIndex = 7588;
 
 	template <typename T>
 	class IDictionaryKeyPathProvider_1

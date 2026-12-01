@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_ARCADE_BALLSRACE_BRCONSTANTCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC9EF20)
+#define MOLEMOLE_ARCADE_BALLSRACE_BRCONSTANTCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4B98D0)
 
 namespace MoleMole::Arcade::BallsRace
 {
-	inline static constexpr unsigned int BrConstantCfg_TypeDefinitionIndex = 93492;
+	inline static constexpr unsigned int BrConstantCfg_TypeDefinitionIndex = 98135;
 
 	class BrConstantCfg : public ::System::Object
 	{

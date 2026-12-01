@@ -5,7 +5,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int OneOrMore_2_Enumerator_TypeDefinitionIndex = 32145;
+	inline static constexpr unsigned int OneOrMore_2_Enumerator_TypeDefinitionIndex = 33053;
 
 	template <typename T1, typename T2>
 	class OneOrMore_2_Enumerator : public ::System::Object

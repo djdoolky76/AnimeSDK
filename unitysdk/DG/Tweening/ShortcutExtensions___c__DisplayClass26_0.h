@@ -6,13 +6,13 @@
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20058A60)
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS26_0__DOTILING_B__0_OFFSET UNITYSDK_OFFSET(0x20058A70)
-#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS26_0__DOTILING_B__1_OFFSET UNITYSDK_OFFSET(0x20058AC0)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x217D2E00)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS26_0__DOTILING_B__0_OFFSET UNITYSDK_OFFSET(0x217D2E10)
+#define DG_TWEENING_SHORTCUTEXTENSIONS___C__DISPLAYCLASS26_0__DOTILING_B__1_OFFSET UNITYSDK_OFFSET(0x217D2E60)
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int ShortcutExtensions___c__DisplayClass26_0_TypeDefinitionIndex = 27920;
+	inline static constexpr unsigned int ShortcutExtensions___c__DisplayClass26_0_TypeDefinitionIndex = 28816;
 
 	class ShortcutExtensions___c__DisplayClass26_0 : public ::System::Object
 	{

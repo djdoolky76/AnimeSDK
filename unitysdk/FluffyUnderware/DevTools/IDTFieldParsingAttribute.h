@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int IDTFieldParsingAttribute_TypeDefinitionIndex = 28351;
+	inline static constexpr unsigned int IDTFieldParsingAttribute_TypeDefinitionIndex = 29247;
 
 	class IDTFieldParsingAttribute
 	{

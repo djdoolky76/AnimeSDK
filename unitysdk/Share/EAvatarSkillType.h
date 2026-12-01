@@ -3,17 +3,17 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EAvatarSkillType_TypeDefinitionIndex = 13503;
+	inline static constexpr unsigned int EAvatarSkillType_TypeDefinitionIndex = 17389;
 
 	enum class EAvatarSkillType : ::System::Int16
 	{
-		EnumCount = 7,
 		AssistSkill = 6,
-		CommonAttack = 0,
-		Evade = 2,
+		EnumCount = 7,
 		CooperateSkill = 3,
-		SpecialAttack = 1,
-		UniqueSkill = 4,
 		CoreSkill = 5,
+		CommonAttack = 0,
+		SpecialAttack = 1,
+		Evade = 2,
+		UniqueSkill = 4,
 	};
 }

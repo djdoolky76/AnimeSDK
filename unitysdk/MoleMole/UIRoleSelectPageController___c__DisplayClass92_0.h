@@ -5,12 +5,12 @@
 namespace MoleMole { class UIRoleSelectPageController; }
 namespace MoleMole { class UserLocalDataItem; }
 
-#define MOLEMOLE_UIROLESELECTPAGECONTROLLER___C__DISPLAYCLASS92_0__CTOR_OFFSET UNITYSDK_OFFSET(0x164A1350)
-#define MOLEMOLE_UIROLESELECTPAGECONTROLLER___C__DISPLAYCLASS92_0__ONTOGGLEUPGRADEBTN_G__UPGRADESURE_0_OFFSET UNITYSDK_OFFSET(0x164A1360)
+#define MOLEMOLE_UIROLESELECTPAGECONTROLLER___C__DISPLAYCLASS92_0__CTOR_OFFSET UNITYSDK_OFFSET(0x182E3EA0)
+#define MOLEMOLE_UIROLESELECTPAGECONTROLLER___C__DISPLAYCLASS92_0__ONTOGGLEUPGRADEBTN_G__UPGRADESURE_0_OFFSET UNITYSDK_OFFSET(0x182E3EB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleSelectPageController___c__DisplayClass92_0_TypeDefinitionIndex = 59209;
+	inline static constexpr unsigned int UIRoleSelectPageController___c__DisplayClass92_0_TypeDefinitionIndex = 89575;
 
 	class UIRoleSelectPageController___c__DisplayClass92_0 : public ::System::Object
 	{

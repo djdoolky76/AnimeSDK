@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_WRAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB83200)
+#define SIRENIX_ODININSPECTOR_WRAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DC900)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int WrapAttribute_TypeDefinitionIndex = 7396;
+	inline static constexpr unsigned int WrapAttribute_TypeDefinitionIndex = 7401;
 
 	class WrapAttribute : public ::System::Attribute
 	{

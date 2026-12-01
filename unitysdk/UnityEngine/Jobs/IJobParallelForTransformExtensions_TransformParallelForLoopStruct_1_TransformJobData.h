@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Jobs
 {
-	inline static constexpr unsigned int IJobParallelForTransformExtensions_TransformParallelForLoopStruct_1_TransformJobData_TypeDefinitionIndex = 5448;
+	inline static constexpr unsigned int IJobParallelForTransformExtensions_TransformParallelForLoopStruct_1_TransformJobData_TypeDefinitionIndex = 5451;
 
 	template <typename T>
 	struct alignas(4) IJobParallelForTransformExtensions_TransformParallelForLoopStruct_1_TransformJobData

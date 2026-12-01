@@ -3,7 +3,7 @@
 
 namespace FlexBuffers
 {
-	inline static constexpr unsigned int IFlexBufferMapBuilder_TypeDefinitionIndex = 6754;
+	inline static constexpr unsigned int IFlexBufferMapBuilder_TypeDefinitionIndex = 6757;
 
 	class IFlexBufferMapBuilder
 	{

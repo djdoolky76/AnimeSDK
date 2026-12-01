@@ -15,21 +15,21 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_DRAW3DUIPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1EEF7A80)
-#define UNITYENGINE_NAPRENDERPIPELINE0_DRAW3DUIPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEF76A0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_DRAW3DUIPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x205D6840)
+#define UNITYENGINE_NAPRENDERPIPELINE0_DRAW3DUIPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x205D6440)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int Draw3DUIPass_TypeDefinitionIndex = 5837;
+	inline static constexpr unsigned int Draw3DUIPass_TypeDefinitionIndex = 5840;
 
 	class Draw3DUIPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
 		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xA8
 		::UnityEngine::Rendering::FilteringSettings m_FilteringSettings; // 0xB0
-		::UnityEngine::Rendering::FilteringSettings m_FilteringSettingsForBlackCanvas; // 0xCC
-		::System::Collections::Generic::List_1<::UnityEngine::Rendering::ShaderTagId>* m_TransparentShaderTagIdList; // 0xE8
-		::UnityEngine::Rendering::RenderStateBlock m_RenderStateBlock; // 0xF0
+		::UnityEngine::Rendering::FilteringSettings m_FilteringSettingsForBlackCanvas; // 0xD0
+		::System::Collections::Generic::List_1<::UnityEngine::Rendering::ShaderTagId>* m_TransparentShaderTagIdList; // 0xF0
+		::UnityEngine::Rendering::RenderStateBlock m_RenderStateBlock; // 0xF8
 
 		::System::Void _ctor(::System::String* profilerTag, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::NAPRenderPipeline0::RenderPassEvent>* renderPassEventConfig, ::UnityEngine::Rendering::RenderQueueRange renderQueueRange)
 		{

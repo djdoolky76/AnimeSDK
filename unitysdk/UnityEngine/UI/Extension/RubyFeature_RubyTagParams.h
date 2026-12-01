@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int RubyFeature_RubyTagParams_TypeDefinitionIndex = 74768;
+	inline static constexpr unsigned int RubyFeature_RubyTagParams_TypeDefinitionIndex = 54701;
 
 	struct alignas(8) RubyFeature_RubyTagParams
 	{

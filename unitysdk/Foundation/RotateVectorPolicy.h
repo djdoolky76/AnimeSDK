@@ -3,13 +3,13 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int RotateVectorPolicy_TypeDefinitionIndex = 8876;
+	inline static constexpr unsigned int RotateVectorPolicy_TypeDefinitionIndex = 9033;
 
 	enum class RotateVectorPolicy : ::System::Byte
 	{
-		ByOrientation = 1,
-		WithoutTwist = 2,
 		ByShortestPath = 0,
 		Default = 0,
+		ByOrientation = 1,
+		WithoutTwist = 2,
 	};
 }

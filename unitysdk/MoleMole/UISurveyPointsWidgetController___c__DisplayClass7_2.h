@@ -4,19 +4,19 @@
 
 namespace UnityEngine::UI::Extension { class UIDynamicNumberLabel; }
 
-#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_2__CTOR_OFFSET UNITYSDK_OFFSET(0x185CFFF0)
-#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_2__REFRESHVIEW_B__5_OFFSET UNITYSDK_OFFSET(0x185D0000)
+#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1A483550)
+#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_2__REFRESHVIEW_B__5_OFFSET UNITYSDK_OFFSET(0x1A483560)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISurveyPointsWidgetController___c__DisplayClass7_2_TypeDefinitionIndex = 77134;
+	inline static constexpr unsigned int UISurveyPointsWidgetController___c__DisplayClass7_2_TypeDefinitionIndex = 61504;
 
 	template <typename T1, typename T2>
 	class UISurveyPointsWidgetController___c__DisplayClass7_2 : public ::System::Object
 	{
 	public:
-		::System::Object* CS___8__locals2; // 0x10
-		::UnityEngine::UI::Extension::UIDynamicNumberLabel* dynamicLabel; // 0x18
+		::UnityEngine::UI::Extension::UIDynamicNumberLabel* dynamicLabel; // 0x10
+		::System::Object* CS___8__locals2; // 0x18
 
 		::System::Void _ctor()
 		{

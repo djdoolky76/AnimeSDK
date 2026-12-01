@@ -5,12 +5,12 @@
 #include "unitysdk/Unity/Collections/Allocator.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define PIPELINECAMERA_CAMERAEXTERNALVALUECOLLECTION_DISPOSE_OFFSET UNITYSDK_OFFSET(0x945550)
-#define PIPELINECAMERA_CAMERAEXTERNALVALUECOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x9455D0)
+#define PIPELINECAMERA_CAMERAEXTERNALVALUECOLLECTION_DISPOSE_OFFSET UNITYSDK_OFFSET(0x9CC330)
+#define PIPELINECAMERA_CAMERAEXTERNALVALUECOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x9CC3B0)
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraExternalValueCollection_TypeDefinitionIndex = 36182;
+	inline static constexpr unsigned int CameraExternalValueCollection_TypeDefinitionIndex = 37099;
 
 	struct alignas(8) CameraExternalValueCollection
 	{

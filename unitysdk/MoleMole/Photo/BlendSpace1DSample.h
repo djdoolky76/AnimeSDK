@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class AnimationClip; }
 
-#define MOLEMOLE_PHOTO_BLENDSPACE1DSAMPLE_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x135C94D0)
-#define MOLEMOLE_PHOTO_BLENDSPACE1DSAMPLE__CTOR_OFFSET UNITYSDK_OFFSET(0x135C9640)
+#define MOLEMOLE_PHOTO_BLENDSPACE1DSAMPLE_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x15149920)
+#define MOLEMOLE_PHOTO_BLENDSPACE1DSAMPLE__CTOR_OFFSET UNITYSDK_OFFSET(0x15149A90)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int BlendSpace1DSample_TypeDefinitionIndex = 71299;
+	inline static constexpr unsigned int BlendSpace1DSample_TypeDefinitionIndex = 78319;
 
 	class BlendSpace1DSample : public ::System::Object
 	{

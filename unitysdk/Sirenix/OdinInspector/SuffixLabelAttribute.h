@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_SUFFIXLABELATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB81C20)
+#define SIRENIX_ODININSPECTOR_SUFFIXLABELATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DB310)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int SuffixLabelAttribute_TypeDefinitionIndex = 7371;
+	inline static constexpr unsigned int SuffixLabelAttribute_TypeDefinitionIndex = 7376;
 
 	class SuffixLabelAttribute : public ::System::Attribute
 	{

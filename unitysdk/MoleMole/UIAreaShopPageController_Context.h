@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIAREASHOPPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A227D50)
+#define MOLEMOLE_UIAREASHOPPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD6BA80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAreaShopPageController_Context_TypeDefinitionIndex = 71162;
+	inline static constexpr unsigned int UIAreaShopPageController_Context_TypeDefinitionIndex = 92419;
 
 	class UIAreaShopPageController_Context : public ::MoleMole::UIControllerContextBase
 	{

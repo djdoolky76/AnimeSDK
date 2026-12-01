@@ -5,22 +5,23 @@
 namespace MiHoYo::SDK { class JSONArray; }
 namespace MiHoYo::SDK { class JSONNode; }
 
-#define MIHOYO_SDK_BASE_GOODSPLATFORM_CDNDATASOURCE___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D35B230)
-#define MIHOYO_SDK_BASE_GOODSPLATFORM_CDNDATASOURCE___C__DISPLAYCLASS5_0__FILTERGOODSLIST_B__0_OFFSET UNITYSDK_OFFSET(0x1D35B240)
+#define MIHOYO_SDK_BASE_GOODSPLATFORM_CDNDATASOURCE___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E95A370)
+#define MIHOYO_SDK_BASE_GOODSPLATFORM_CDNDATASOURCE___C__DISPLAYCLASS5_0__FILTERGOODSLIST_B__0_OFFSET UNITYSDK_OFFSET(0x1E95A380)
 
 namespace MiHoYo::SDK::Base::GoodsPlatform
 {
-	inline static constexpr unsigned int CDNDataSource___c__DisplayClass5_0_TypeDefinitionIndex = 20136;
+	inline static constexpr unsigned int CDNDataSource___c__DisplayClass5_0_TypeDefinitionIndex = 20730;
 
 	class CDNDataSource___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::JSONArray* requiredIdList; // 0x10
-		::MiHoYo::SDK::JSONArray* result; // 0x18
-		::MiHoYo::SDK::JSONArray* requiredTypeList; // 0x20
-		::System::Int64 currentRoleLevel; // 0x28
-		::System::Boolean filterByType; // 0x30
-		::System::Boolean filterById; // 0x31
+		::MiHoYo::SDK::JSONArray* requiredTypeList; // 0x10
+		::MiHoYo::SDK::JSONArray* requiredIdList; // 0x18
+		::MiHoYo::SDK::JSONArray* result; // 0x20
+		::System::Boolean filterByType; // 0x28
+		::System::Boolean filterById; // 0x29
+		::System::Byte _padding0[0x6];
+		::System::Int64 currentRoleLevel; // 0x30
 
 		::System::Void _ctor()
 		{

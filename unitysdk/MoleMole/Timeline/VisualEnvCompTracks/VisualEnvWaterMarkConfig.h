@@ -7,19 +7,19 @@
 class WeatherConfig;
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_BJLELCAIHLP_OFFSET UNITYSDK_OFFSET(0x14BDAC10)
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_DHDANLOBHFJ_OFFSET UNITYSDK_OFFSET(0x14BDAE80)
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_FMLOHPFMEDK_OFFSET UNITYSDK_OFFSET(0x14BDADF0)
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_GHEBADNHCKH_OFFSET UNITYSDK_OFFSET(0x14BDA790)
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_HEGPPHAGDCO_OFFSET UNITYSDK_OFFSET(0x14BDA5C0)
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_IIHOMIJLDMI_OFFSET UNITYSDK_OFFSET(0x14BDA6C0)
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_NGPINNOAPDG_OFFSET UNITYSDK_OFFSET(0x14BDAA20)
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_NJIOPMCBIOI_OFFSET UNITYSDK_OFFSET(0x14BDACE0)
-#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14BDAA00)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_AIPHCBANDAH_OFFSET UNITYSDK_OFFSET(0x1CC868E0)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_CMOHEPGKJJP_OFFSET UNITYSDK_OFFSET(0x1CC864B0)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_DFFJPBMMHKE_OFFSET UNITYSDK_OFFSET(0x1CC86220)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_GLHODFIDBFG_OFFSET UNITYSDK_OFFSET(0x1CC86800)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_HPJDJMNBOEM_OFFSET UNITYSDK_OFFSET(0x1CC86730)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_KECKMKPOJCE_OFFSET UNITYSDK_OFFSET(0x1CC86050)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_MBMOEIMJHDK_OFFSET UNITYSDK_OFFSET(0x1CC866A0)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_MNBOGAJEFEF_OFFSET UNITYSDK_OFFSET(0x1CC86150)
+#define MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC86490)
 
 namespace MoleMole::Timeline::VisualEnvCompTracks
 {
-	inline static constexpr unsigned int VisualEnvWaterMarkConfig_TypeDefinitionIndex = 59586;
+	inline static constexpr unsigned int VisualEnvWaterMarkConfig_TypeDefinitionIndex = 80390;
 
 	class VisualEnvWaterMarkConfig : public ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig
 	{
@@ -42,44 +42,44 @@ namespace MoleMole::Timeline::VisualEnvCompTracks
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG__CTOR_OFFSET))(this);
 		}
 
-		::System::Void HEGPPHAGDCO(::WeatherConfig* HMOGPGGAJLO)
+		::System::Void KECKMKPOJCE(::WeatherConfig* FDMACLAGMKN)
 		{
-			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_HEGPPHAGDCO_OFFSET))(this, HMOGPGGAJLO);
+			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_KECKMKPOJCE_OFFSET))(this, FDMACLAGMKN);
 		}
 
-		::System::Void IIHOMIJLDMI()
+		::System::Void MNBOGAJEFEF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_IIHOMIJLDMI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_MNBOGAJEFEF_OFFSET))(this);
 		}
 
-		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* GHEBADNHCKH(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* CEJEKGEMEDG, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* POHKMAABHMN)
+		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* DFFJPBMMHKE(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* CHPDHJJCJDK, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* HKDMJJKIPFI)
 		{
-			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_GHEBADNHCKH_OFFSET))(this, CEJEKGEMEDG, POHKMAABHMN);
+			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_DFFJPBMMHKE_OFFSET))(this, CHPDHJJCJDK, HKDMJJKIPFI);
 		}
 
-		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* NGPINNOAPDG(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* CEJEKGEMEDG, ::System::Single LJHKPBDPDLG)
+		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* CMOHEPGKJJP(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* CHPDHJJCJDK, ::System::Single DNJIJCAOLKC)
 		{
-			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_NGPINNOAPDG_OFFSET))(this, CEJEKGEMEDG, LJHKPBDPDLG);
+			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_CMOHEPGKJJP_OFFSET))(this, CHPDHJJCJDK, DNJIJCAOLKC);
 		}
 
-		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* BJLELCAIHLP(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* MIALFKCCCPI, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* KMGKAIDEIBA)
+		::System::Void MBMOEIMJHDK()
 		{
-			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_BJLELCAIHLP_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_MBMOEIMJHDK_OFFSET))(this);
 		}
 
-		::System::Void NJIOPMCBIOI(::WeatherConfig* MIALFKCCCPI)
+		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* HPJDJMNBOEM(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* JHCNJMPAMGC, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* HKHKMBJKEBI)
 		{
-			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_NJIOPMCBIOI_OFFSET))(this, MIALFKCCCPI);
+			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_HPJDJMNBOEM_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 
-		::System::Void FMLOHPFMEDK()
+		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* GLHODFIDBFG(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* JHCNJMPAMGC, ::System::Single HKHKMBJKEBI)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_FMLOHPFMEDK_OFFSET))(this);
+			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_GLHODFIDBFG_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 
-		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* DHDANLOBHFJ(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* MIALFKCCCPI, ::System::Single KMGKAIDEIBA)
+		::System::Void AIPHCBANDAH(::WeatherConfig* JHCNJMPAMGC)
 		{
-			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_DHDANLOBHFJ_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VISUALENVCOMPTRACKS_VISUALENVWATERMARKCONFIG_AIPHCBANDAH_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

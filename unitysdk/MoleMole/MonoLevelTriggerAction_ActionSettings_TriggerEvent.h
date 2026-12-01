@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Events/UnityEvent.h"
 
-#define MOLEMOLE_MONOLEVELTRIGGERACTION_ACTIONSETTINGS_TRIGGEREVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x124867F0)
+#define MOLEMOLE_MONOLEVELTRIGGERACTION_ACTIONSETTINGS_TRIGGEREVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x147FCD40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoLevelTriggerAction_ActionSettings_TriggerEvent_TypeDefinitionIndex = 53627;
+	inline static constexpr unsigned int MonoLevelTriggerAction_ActionSettings_TriggerEvent_TypeDefinitionIndex = 76282;
 
 	class MonoLevelTriggerAction_ActionSettings_TriggerEvent : public ::UnityEngine::Events::UnityEvent
 	{

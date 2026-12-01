@@ -4,19 +4,19 @@
 
 namespace System { class String; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNAVSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFACF60)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNAVSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x21725D00)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNavState_TypeDefinitionIndex = 32846;
+	inline static constexpr unsigned int BrowserNavState_TypeDefinitionIndex = 33754;
 
 	class BrowserNavState : public ::System::Object
 	{
 	public:
 		::System::String* url; // 0x10
 		::System::Boolean canGoForward; // 0x18
-		::System::Boolean loading; // 0x19
-		::System::Boolean canGoBack; // 0x1A
+		::System::Boolean canGoBack; // 0x19
+		::System::Boolean loading; // 0x1A
 
 		::System::Void _ctor()
 		{

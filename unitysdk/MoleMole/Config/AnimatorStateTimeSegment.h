@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_ANIMATORSTATETIMESEGMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x18B849C0)
+#define MOLEMOLE_CONFIG_ANIMATORSTATETIMESEGMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x18C92B30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorStateTimeSegment_TypeDefinitionIndex = 65528;
+	inline static constexpr unsigned int AnimatorStateTimeSegment_TypeDefinitionIndex = 78009;
 
 	class AnimatorStateTimeSegment : public ::System::Object
 	{

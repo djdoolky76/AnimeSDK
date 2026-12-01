@@ -1,20 +1,20 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HMPPOPMFAEI.h"
+#include "unitysdk/BDNJNFBGGJE.h"
 #include "unitysdk/System/Object.h"
 
 namespace UnityEngine { class AudioClip; }
 
-#define MOLEMOLE_NOTESFX__CTOR_OFFSET UNITYSDK_OFFSET(0x13112D70)
+#define MOLEMOLE_NOTESFX__CTOR_OFFSET UNITYSDK_OFFSET(0x17D58960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int NoteSfx_TypeDefinitionIndex = 69393;
+	inline static constexpr unsigned int NoteSfx_TypeDefinitionIndex = 85873;
 
 	class NoteSfx : public ::System::Object
 	{
 	public:
-		::HMPPOPMFAEI Type; // 0x10
+		::BDNJNFBGGJE Type; // 0x10
 		::System::Byte _padding0[0x4];
 		::UnityEngine::AudioClip* Clip; // 0x18
 		::UnityEngine::AudioClip* UpClip; // 0x20

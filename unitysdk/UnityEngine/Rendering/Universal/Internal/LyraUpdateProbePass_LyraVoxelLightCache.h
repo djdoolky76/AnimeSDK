@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class ComputeBuffer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRAUPDATEPROBEPASS_LYRAVOXELLIGHTCACHE_CLEAR_OFFSET UNITYSDK_OFFSET(0x8AA760)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRAUPDATEPROBEPASS_LYRAVOXELLIGHTCACHE_CLEAR_OFFSET UNITYSDK_OFFSET(0x8DA6A0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int LyraUpdateProbePass_LyraVoxelLightCache_TypeDefinitionIndex = 26784;
+	inline static constexpr unsigned int LyraUpdateProbePass_LyraVoxelLightCache_TypeDefinitionIndex = 28070;
 
 	struct alignas(8) LyraUpdateProbePass_LyraVoxelLightCache
 	{

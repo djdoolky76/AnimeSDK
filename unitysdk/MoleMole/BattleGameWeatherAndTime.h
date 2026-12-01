@@ -8,7 +8,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BattleGameWeatherAndTime_TypeDefinitionIndex = 86810;
+	inline static constexpr unsigned int BattleGameWeatherAndTime_TypeDefinitionIndex = 85187;
 
 	struct alignas(8) BattleGameWeatherAndTime
 	{

@@ -4,7 +4,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreePropertyRefGenericExtensions_TypeDefinitionIndex = 31091;
+	inline static constexpr unsigned int StateTreePropertyRefGenericExtensions_TypeDefinitionIndex = 31997;
 
 	class StateTreePropertyRefGenericExtensions : public ::System::Object
 	{

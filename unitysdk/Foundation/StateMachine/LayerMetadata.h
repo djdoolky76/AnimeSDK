@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_STATEMACHINE_LAYERMETADATA_GET_ANYTRANSITIONCOUNT_OFFSET UNITYSDK_OFFSET(0x459A40)
-#define FOUNDATION_STATEMACHINE_LAYERMETADATA_GET_ANYTRANSITIONINDEX_OFFSET UNITYSDK_OFFSET(0x36BE70)
+#define FOUNDATION_STATEMACHINE_LAYERMETADATA_GET_ANYTRANSITIONCOUNT_OFFSET UNITYSDK_OFFSET(0x40B4A0)
+#define FOUNDATION_STATEMACHINE_LAYERMETADATA_GET_ANYTRANSITIONINDEX_OFFSET UNITYSDK_OFFSET(0x3A6E50)
 
 namespace Foundation::StateMachine
 {
-	inline static constexpr unsigned int LayerMetadata_TypeDefinitionIndex = 9011;
+	inline static constexpr unsigned int LayerMetadata_TypeDefinitionIndex = 9032;
 
 	struct alignas(4) LayerMetadata
 	{

@@ -4,20 +4,20 @@
 
 namespace System { class String; }
 
-#define SPINE_UNITY_SPINEATTRIBUTEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F80BA30)
+#define SPINE_UNITY_SPINEATTRIBUTEBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x20F2E580)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SpineAttributeBase_TypeDefinitionIndex = 38200;
+	inline static constexpr unsigned int SpineAttributeBase_TypeDefinitionIndex = 39120;
 
 	class SpineAttributeBase : public ::UnityEngine::PropertyAttribute
 	{
 	public:
 		::System::String* dataField; // 0x10
 		::System::String* startsWith; // 0x18
-		::System::Boolean includeNone; // 0x20
-		::System::Boolean fallbackToTextField; // 0x21
-		::System::Boolean avoidGenericMenu; // 0x22
+		::System::Boolean fallbackToTextField; // 0x20
+		::System::Boolean avoidGenericMenu; // 0x21
+		::System::Boolean includeNone; // 0x22
 
 		::System::Void _ctor()
 		{

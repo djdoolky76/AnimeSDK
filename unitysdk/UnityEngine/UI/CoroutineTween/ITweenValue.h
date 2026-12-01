@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::CoroutineTween
 {
-	inline static constexpr unsigned int ITweenValue_TypeDefinitionIndex = 18503;
+	inline static constexpr unsigned int ITweenValue_TypeDefinitionIndex = 19075;
 
 	class ITweenValue
 	{

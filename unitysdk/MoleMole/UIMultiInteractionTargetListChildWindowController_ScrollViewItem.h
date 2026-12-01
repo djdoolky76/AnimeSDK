@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMultiInteractionTargetListChildWindowController_ScrollViewItem_TypeDefinitionIndex = 49828;
+	inline static constexpr unsigned int UIMultiInteractionTargetListChildWindowController_ScrollViewItem_TypeDefinitionIndex = 59345;
 
 	class UIMultiInteractionTargetListChildWindowController_ScrollViewItem
 	{

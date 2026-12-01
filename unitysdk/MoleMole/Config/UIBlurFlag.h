@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_UIBLURFLAG_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1B4508B0)
-#define MOLEMOLE_CONFIG_UIBLURFLAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B450A20)
+#define MOLEMOLE_CONFIG_UIBLURFLAG_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1DCBB480)
+#define MOLEMOLE_CONFIG_UIBLURFLAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCBB5F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UIBlurFlag_TypeDefinitionIndex = 65289;
+	inline static constexpr unsigned int UIBlurFlag_TypeDefinitionIndex = 46264;
 
 	class UIBlurFlag : public ::UnityEngine::MonoBehaviour
 	{

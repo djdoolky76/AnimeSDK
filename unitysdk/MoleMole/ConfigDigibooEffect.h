@@ -6,12 +6,12 @@ namespace MoleMole { class ConfigDigibooEffect_EffectGroup; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGDIGIBOOEFFECT_GETEFFECTGROUPBYDIGIBOOID_OFFSET UNITYSDK_OFFSET(0x190C2120)
-#define MOLEMOLE_CONFIGDIGIBOOEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x190C21D0)
+#define MOLEMOLE_CONFIGDIGIBOOEFFECT_GETEFFECTGROUPBYDIGIBOOID_OFFSET UNITYSDK_OFFSET(0x1D8AE1B0)
+#define MOLEMOLE_CONFIGDIGIBOOEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8AE260)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDigibooEffect_TypeDefinitionIndex = 81395;
+	inline static constexpr unsigned int ConfigDigibooEffect_TypeDefinitionIndex = 43532;
 
 	class ConfigDigibooEffect : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -7,7 +7,7 @@ namespace UnityEngine { class Gradient; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LightbarCurveEntry_TypeDefinitionIndex = 38733;
+	inline static constexpr unsigned int LightbarCurveEntry_TypeDefinitionIndex = 47204;
 
 	struct alignas(8) LightbarCurveEntry
 	{

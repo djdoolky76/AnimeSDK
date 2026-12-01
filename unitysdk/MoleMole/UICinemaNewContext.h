@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UICINEMANEWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19FB2E00)
+#define MOLEMOLE_UICINEMANEWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C013BC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICinemaNewContext_TypeDefinitionIndex = 47534;
+	inline static constexpr unsigned int UICinemaNewContext_TypeDefinitionIndex = 67531;
 
 	class UICinemaNewContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -4,7 +4,7 @@
 
 namespace System::Numerics
 {
-	inline static constexpr unsigned int Register_TypeDefinitionIndex = 6540;
+	inline static constexpr unsigned int Register_TypeDefinitionIndex = 6543;
 
 	struct alignas(4) Register
 	{

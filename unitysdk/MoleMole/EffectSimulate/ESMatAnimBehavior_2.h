@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int ESMatAnimBehavior_2_TypeDefinitionIndex = 62231;
+	inline static constexpr unsigned int ESMatAnimBehavior_2_TypeDefinitionIndex = 93613;
 
 	template <typename T1, typename T2>
 	class ESMatAnimBehavior_2

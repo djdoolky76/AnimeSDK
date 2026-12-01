@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xB2CFC70)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0xB2CFCB0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xB2CFCC0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xB2CFD20)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x108A25D0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x108A2610)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x108A2620)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_DEBUGLOGTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x108A2680)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_DebugLogTask___c_TypeDefinitionIndex = 83683;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_DebugLogTask___c_TypeDefinitionIndex = 60931;
 
 	class RegistrationInfo_ScriptStruct_DebugLogTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogTask___c_TypeDefinitionIndex)->GetStaticField(0x39A50);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_DebugLogTask___c_TypeDefinitionIndex)->GetStaticField(0x3C830);
 		}
 
 		static ::System::Void _cctor()

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int CircularArray_1_TypeDefinitionIndex = 38080;
+inline static constexpr unsigned int CircularArray_1_TypeDefinitionIndex = 39000;
 
 template <typename T>
 class CircularArray_1 : public ::System::Object

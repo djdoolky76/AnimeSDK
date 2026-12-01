@@ -5,9 +5,9 @@
 
 namespace UnityEngine { class MeshRenderer; }
 
-#define LIGHTMAPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DD450)
+#define LIGHTMAPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFB6110)
 
-inline static constexpr unsigned int LightmapInfo_TypeDefinitionIndex = 26333;
+inline static constexpr unsigned int LightmapInfo_TypeDefinitionIndex = 27034;
 
 class LightmapInfo : public ::System::Object
 {

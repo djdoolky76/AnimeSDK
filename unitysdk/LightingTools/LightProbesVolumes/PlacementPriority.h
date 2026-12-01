@@ -3,7 +3,7 @@
 
 namespace LightingTools::LightProbesVolumes
 {
-	inline static constexpr unsigned int PlacementPriority_TypeDefinitionIndex = 96134;
+	inline static constexpr unsigned int PlacementPriority_TypeDefinitionIndex = 100180;
 
 	enum class PlacementPriority : ::System::Int32
 	{

@@ -5,11 +5,11 @@
 namespace MoleMole { class UICtrlEnum; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIFADECONFIG_OVERRIDEANIM__CTOR_OFFSET UNITYSDK_OFFSET(0x180868C0)
+#define MOLEMOLE_UIFADECONFIG_OVERRIDEANIM__CTOR_OFFSET UNITYSDK_OFFSET(0x193F8AD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFadeConfig_OverrideAnim_TypeDefinitionIndex = 58907;
+	inline static constexpr unsigned int UIFadeConfig_OverrideAnim_TypeDefinitionIndex = 53128;
 
 	class UIFadeConfig_OverrideAnim : public ::System::Object
 	{

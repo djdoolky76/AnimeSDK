@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/WorldPhaseSwitcher_OHEDAJKMLHO.h"
+#include "unitysdk/MoleMole/WorldPhaseSwitcher_JEBIADBLBNC.h"
 #include "unitysdk/MonoOverlaySpaceSceneObjectProxy_TargetState.h"
 #include "unitysdk/UnityEngine/Rendering/ShadowCastingMode.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
@@ -13,64 +13,64 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_WORLDPHASESWITCHER_ADD_ONSTATECHANGED_OFFSET UNITYSDK_OFFSET(0x16725F60)
-#define MOLEMOLE_WORLDPHASESWITCHER_APPLY_OFFSET UNITYSDK_OFFSET(0x167260B0)
-#define MOLEMOLE_WORLDPHASESWITCHER_CCNEKEEPOBA_OFFSET UNITYSDK_OFFSET(0x167274B0)
-#define MOLEMOLE_WORLDPHASESWITCHER_DIPHFIHEDOI_OFFSET UNITYSDK_OFFSET(0x17266FD0)
-#define MOLEMOLE_WORLDPHASESWITCHER_ECGOPAHLFLH_OFFSET UNITYSDK_OFFSET(0x172674B0)
-#define MOLEMOLE_WORLDPHASESWITCHER_GET_BIAOWORLDPRIMARY_OFFSET UNITYSDK_OFFSET(0x16725870)
-#define MOLEMOLE_WORLDPHASESWITCHER_GET_OVERLAYON_OFFSET UNITYSDK_OFFSET(0x16725880)
-#define MOLEMOLE_WORLDPHASESWITCHER_HMFADEELOLN_OFFSET UNITYSDK_OFFSET(0x16727530)
-#define MOLEMOLE_WORLDPHASESWITCHER_IGEDJOBJACJ_OFFSET UNITYSDK_OFFSET(0x17267270)
-#define MOLEMOLE_WORLDPHASESWITCHER_IGPGIAGKGHF_OFFSET UNITYSDK_OFFSET(0x17267310)
-#define MOLEMOLE_WORLDPHASESWITCHER_JLPABKCGJKI_OFFSET UNITYSDK_OFFSET(0x17267280)
-#define MOLEMOLE_WORLDPHASESWITCHER_LANBPCNCDIP_OFFSET UNITYSDK_OFFSET(0x16727420)
-#define MOLEMOLE_WORLDPHASESWITCHER_LKBAKBBHPED_OFFSET UNITYSDK_OFFSET(0x17267050)
-#define MOLEMOLE_WORLDPHASESWITCHER_LLGJEEIJNJL_OFFSET UNITYSDK_OFFSET(0x167272C0)
-#define MOLEMOLE_WORLDPHASESWITCHER_MFCJIMPHAEO_OFFSET UNITYSDK_OFFSET(0x16726A50)
-#define MOLEMOLE_WORLDPHASESWITCHER_MMJIBKFMDFL_OFFSET UNITYSDK_OFFSET(0x167263D0)
-#define MOLEMOLE_WORLDPHASESWITCHER_NGDDKNHBNEC_OFFSET UNITYSDK_OFFSET(0x17266FC0)
-#define MOLEMOLE_WORLDPHASESWITCHER_NMNHHEHPOHP_OFFSET UNITYSDK_OFFSET(0x16726C10)
-#define MOLEMOLE_WORLDPHASESWITCHER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x16725D70)
-#define MOLEMOLE_WORLDPHASESWITCHER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16725890)
-#define MOLEMOLE_WORLDPHASESWITCHER_REMOVE_ONSTATECHANGED_OFFSET UNITYSDK_OFFSET(0x16725FE0)
-#define MOLEMOLE_WORLDPHASESWITCHER_SWITCHOVERLAY_OFFSET UNITYSDK_OFFSET(0x16726380)
-#define MOLEMOLE_WORLDPHASESWITCHER_SWITCHVISIBILITY_1_OFFSET UNITYSDK_OFFSET(0x16725CF0)
-#define MOLEMOLE_WORLDPHASESWITCHER_SWITCHVISIBILITY_OFFSET UNITYSDK_OFFSET(0x16726060)
-#define MOLEMOLE_WORLDPHASESWITCHER__CCTOR_OFFSET UNITYSDK_OFFSET(0x16727360)
-#define MOLEMOLE_WORLDPHASESWITCHER__CTOR_OFFSET UNITYSDK_OFFSET(0x16727300)
+#define MOLEMOLE_WORLDPHASESWITCHER_ADD_ONSTATECHANGED_OFFSET UNITYSDK_OFFSET(0x14FC3650)
+#define MOLEMOLE_WORLDPHASESWITCHER_APPLY_OFFSET UNITYSDK_OFFSET(0x14FC37A0)
+#define MOLEMOLE_WORLDPHASESWITCHER_BODAOAAEAGO_OFFSET UNITYSDK_OFFSET(0x14FC5070)
+#define MOLEMOLE_WORLDPHASESWITCHER_EINPAFDNKKO_OFFSET UNITYSDK_OFFSET(0x14FC5190)
+#define MOLEMOLE_WORLDPHASESWITCHER_GET_BIAOWORLDPRIMARY_OFFSET UNITYSDK_OFFSET(0x14FC2EA0)
+#define MOLEMOLE_WORLDPHASESWITCHER_GET_OVERLAYON_OFFSET UNITYSDK_OFFSET(0x14FC2EB0)
+#define MOLEMOLE_WORLDPHASESWITCHER_GGBDBBJDLOK_OFFSET UNITYSDK_OFFSET(0x14FC4ED0)
+#define MOLEMOLE_WORLDPHASESWITCHER_HDFPKHAMFMI_OFFSET UNITYSDK_OFFSET(0x14FC4300)
+#define MOLEMOLE_WORLDPHASESWITCHER_HNEGDOBMNAG_OFFSET UNITYSDK_OFFSET(0x14FC44A0)
+#define MOLEMOLE_WORLDPHASESWITCHER_ILOMHKBLHIG_OFFSET UNITYSDK_OFFSET(0x14FC4F50)
+#define MOLEMOLE_WORLDPHASESWITCHER_JEMKIPDDBND_OFFSET UNITYSDK_OFFSET(0x14FC50F0)
+#define MOLEMOLE_WORLDPHASESWITCHER_JGAOBMEPEBJ_OFFSET UNITYSDK_OFFSET(0x14FC5100)
+#define MOLEMOLE_WORLDPHASESWITCHER_KEMNEKIMOBG_OFFSET UNITYSDK_OFFSET(0x14FC4B50)
+#define MOLEMOLE_WORLDPHASESWITCHER_MDGEKKIKHJF_OFFSET UNITYSDK_OFFSET(0x14FC4140)
+#define MOLEMOLE_WORLDPHASESWITCHER_MDOGFNJELPE_OFFSET UNITYSDK_OFFSET(0x14FC4FF0)
+#define MOLEMOLE_WORLDPHASESWITCHER_NEOJGLCNICP_OFFSET UNITYSDK_OFFSET(0x14FC3AC0)
+#define MOLEMOLE_WORLDPHASESWITCHER_NNDOHEBKNAN_OFFSET UNITYSDK_OFFSET(0x14FC4FE0)
+#define MOLEMOLE_WORLDPHASESWITCHER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x14FC3400)
+#define MOLEMOLE_WORLDPHASESWITCHER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x14FC2EC0)
+#define MOLEMOLE_WORLDPHASESWITCHER_PAKCGHALIJM_OFFSET UNITYSDK_OFFSET(0x14FC4D70)
+#define MOLEMOLE_WORLDPHASESWITCHER_REMOVE_ONSTATECHANGED_OFFSET UNITYSDK_OFFSET(0x14FC36D0)
+#define MOLEMOLE_WORLDPHASESWITCHER_SWITCHOVERLAY_OFFSET UNITYSDK_OFFSET(0x14FC3A70)
+#define MOLEMOLE_WORLDPHASESWITCHER_SWITCHVISIBILITY_1_OFFSET UNITYSDK_OFFSET(0x14FC3380)
+#define MOLEMOLE_WORLDPHASESWITCHER_SWITCHVISIBILITY_OFFSET UNITYSDK_OFFSET(0x14FC3750)
+#define MOLEMOLE_WORLDPHASESWITCHER__CCTOR_OFFSET UNITYSDK_OFFSET(0x14FC4E10)
+#define MOLEMOLE_WORLDPHASESWITCHER__CTOR_OFFSET UNITYSDK_OFFSET(0x14FC4DB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int WorldPhaseSwitcher_TypeDefinitionIndex = 88532;
+	inline static constexpr unsigned int WorldPhaseSwitcher_TypeDefinitionIndex = 56131;
 
 	class WorldPhaseSwitcher : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::UnityEngine::MaterialPropertyBlock** StaticGet_NINHHFDALDJ()
+		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Renderer*, ::UnityEngine::Rendering::ShadowCastingMode>** StaticGet_EJACAJOOJDC()
 		{
-			return (::UnityEngine::MaterialPropertyBlock**)Il2CppClass::FromTypeDefinitionIndex(WorldPhaseSwitcher_TypeDefinitionIndex)->GetStaticField(0x4DB20);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Renderer*, ::UnityEngine::Rendering::ShadowCastingMode>**)Il2CppClass::FromTypeDefinitionIndex(WorldPhaseSwitcher_TypeDefinitionIndex)->GetStaticField(0x4E600);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Renderer*, ::UnityEngine::Rendering::ShadowCastingMode>** StaticGet_FIBHKNCOFKK()
+		static ::UnityEngine::MaterialPropertyBlock** StaticGet_CIAOLCFGEJH()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Renderer*, ::UnityEngine::Rendering::ShadowCastingMode>**)Il2CppClass::FromTypeDefinitionIndex(WorldPhaseSwitcher_TypeDefinitionIndex)->GetStaticField(0x4DB28);
+			return (::UnityEngine::MaterialPropertyBlock**)Il2CppClass::FromTypeDefinitionIndex(WorldPhaseSwitcher_TypeDefinitionIndex)->GetStaticField(0x4E608);
 		}
-		static ::UnityEngine::MaterialPropertyBlock** StaticGet_FHMDMPNEDDI()
+		static ::UnityEngine::MaterialPropertyBlock** StaticGet_GLJFNBJPNCE()
 		{
-			return (::UnityEngine::MaterialPropertyBlock**)Il2CppClass::FromTypeDefinitionIndex(WorldPhaseSwitcher_TypeDefinitionIndex)->GetStaticField(0x4DB30);
+			return (::UnityEngine::MaterialPropertyBlock**)Il2CppClass::FromTypeDefinitionIndex(WorldPhaseSwitcher_TypeDefinitionIndex)->GetStaticField(0x4E610);
 		}
-		static ::System::Int32* StaticGet_PBJCGHKHKPC()
+		static ::System::Int32* StaticGet_BJBNLJGPCBJ()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WorldPhaseSwitcher_TypeDefinitionIndex)->GetStaticField(0x12490);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WorldPhaseSwitcher_TypeDefinitionIndex)->GetStaticField(0x13080);
 		}
-		static ::System::Int32* StaticGet_FICHLIJBBFG()
+		static ::System::Int32* StaticGet_AACLKMBFAKG()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WorldPhaseSwitcher_TypeDefinitionIndex)->GetStaticField(0x12494);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(WorldPhaseSwitcher_TypeDefinitionIndex)->GetStaticField(0x13084);
 		}
-		// static const ::System::UInt32 DGELLHBJHAJ = 0x1; // 0x0
-		// static const ::System::UInt32 NHAOKAOHCMI = 0x2; // 0x0
-		// static const ::System::UInt32 FHKOELGADFH = 0x200; // 0x0
-		// static const ::System::String* GMJBGGHPNKN; // 0x0
+		// static const ::System::UInt32 AFJMAGODLHP = 0x1; // 0x0
+		// static const ::System::UInt32 JBMPLOFNLKN = 0x2; // 0x0
+		// static const ::System::UInt32 AELLOEBKBGC = 0x200; // 0x0
+		// static const ::System::String* IMLKEANMCLD; // 0x0
 		::Il2CppArray<::UnityEngine::GameObject*>* innerWorldRoots; // 0x18
 		::Il2CppArray<::UnityEngine::GameObject*>* outerWorldRoots; // 0x20
 		::Il2CppArray<::UnityEngine::GameObject*>* innerFxObjects; // 0x28
@@ -83,10 +83,10 @@ namespace MoleMole
 		::System::Byte _padding0[0x3];
 		::MonoOverlaySpaceSceneObjectProxy_TargetState baseOverlayState; // 0x5C
 		::System::String* Key; // 0x60
-		::System::Boolean _ENOJEJJNGJG_k__BackingField; // 0x68
-		::System::Boolean _NDFEBKNMCJH_k__BackingField; // 0x69
+		::System::Boolean _OKLIOMAFOED_k__BackingField; // 0x68
+		::System::Boolean _KGGGGLLKJAE_k__BackingField; // 0x69
 		::System::Byte _padding1[0x6];
-		::System::Action* CHPMFIIBNAC; // 0x70
+		::System::Action* AKAOELNPFBB; // 0x70
 
 		::System::Void _ctor()
 		{
@@ -118,29 +118,29 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_ONDISABLE_OFFSET))(this);
 		}
 
-		::System::Void add_OnStateChanged(::System::Action* EGEGIMGMJHN)
+		::System::Void add_OnStateChanged(::System::Action* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_ADD_ONSTATECHANGED_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_ADD_ONSTATECHANGED_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void remove_OnStateChanged(::System::Action* EGEGIMGMJHN)
+		::System::Void remove_OnStateChanged(::System::Action* HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_REMOVE_ONSTATECHANGED_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_REMOVE_ONSTATECHANGED_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void SwitchVisibility(::System::Boolean LNKMKGPIOAE)
+		::System::Void SwitchVisibility(::System::Boolean GKBOPBLHLEP)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_SWITCHVISIBILITY_OFFSET))(this, LNKMKGPIOAE);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_SWITCHVISIBILITY_OFFSET))(this, GKBOPBLHLEP);
 		}
 
-		::System::Void SwitchVisibility_1(::System::Int32 DJLGBBLKOFI)
+		::System::Void SwitchVisibility_1(::System::Int32 CJNGKKPEONE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_SWITCHVISIBILITY_1_OFFSET))(this, DJLGBBLKOFI);
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_SWITCHVISIBILITY_1_OFFSET))(this, CJNGKKPEONE);
 		}
 
-		::System::Void SwitchOverlay(::System::Boolean MJBPKEKFBEF)
+		::System::Void SwitchOverlay(::System::Boolean FPHEAEOBMKC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_SWITCHOVERLAY_OFFSET))(this, MJBPKEKFBEF);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_SWITCHOVERLAY_OFFSET))(this, FPHEAEOBMKC);
 		}
 
 		::System::Void Apply()
@@ -148,74 +148,74 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_APPLY_OFFSET))(this);
 		}
 
-		::System::Void LLGJEEIJNJL()
+		::System::Void GGBDBBJDLOK()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_LLGJEEIJNJL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_GGBDBBJDLOK_OFFSET))(this);
 		}
 
-		static ::System::Void MMJIBKFMDFL(::Il2CppArray<::UnityEngine::GameObject*>* NIGDMPCPILP, ::System::UInt32 LBPIPEAKPDG, ::System::Boolean FPKDIAJOIPH)
+		::System::Void ILOMHKBLHIG()
 		{
-			return ((::System::Void(*)(::Il2CppArray<::UnityEngine::GameObject*>*, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_MMJIBKFMDFL_OFFSET))(NIGDMPCPILP, LBPIPEAKPDG, FPKDIAJOIPH);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_ILOMHKBLHIG_OFFSET))(this);
 		}
 
-		static ::System::Void MFCJIMPHAEO(::Il2CppArray<::UnityEngine::GameObject*>* ELOPADOGLDH, ::System::Boolean FIPHFGHNNBE)
+		static ::System::Void HNEGDOBMNAG(::Il2CppArray<::UnityEngine::GameObject*>* IHJDANHEKHA, ::MoleMole::WorldPhaseSwitcher_JEBIADBLBNC GKAFKHKAPKJ)
 		{
-			return ((::System::Void(*)(::Il2CppArray<::UnityEngine::GameObject*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_MFCJIMPHAEO_OFFSET))(ELOPADOGLDH, FIPHFGHNNBE);
+			return ((::System::Void(*)(::Il2CppArray<::UnityEngine::GameObject*>*, ::MoleMole::WorldPhaseSwitcher_JEBIADBLBNC))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_HNEGDOBMNAG_OFFSET))(IHJDANHEKHA, GKAFKHKAPKJ);
 		}
 
-		::System::Void LANBPCNCDIP()
+		::System::Void NNDOHEBKNAN(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_LANBPCNCDIP_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_NNDOHEBKNAN_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void CCNEKEEPOBA()
+		static ::System::Void KEMNEKIMOBG(::System::Boolean KFDFJNHFFPP)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_CCNEKEEPOBA_OFFSET))(this);
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_KEMNEKIMOBG_OFFSET))(KFDFJNHFFPP);
 		}
 
-		::System::Void HMFADEELOLN()
+		static ::System::Void HDFPKHAMFMI(::Il2CppArray<::MonoOverlaySpaceSceneObjectProxy*>* IJIMBPACCME, ::MonoOverlaySpaceSceneObjectProxy_TargetState BAOFJNDGGCL)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_HMFADEELOLN_OFFSET))(this);
+			return ((::System::Void(*)(::Il2CppArray<::MonoOverlaySpaceSceneObjectProxy*>*, ::MonoOverlaySpaceSceneObjectProxy_TargetState))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_HDFPKHAMFMI_OFFSET))(IJIMBPACCME, BAOFJNDGGCL);
 		}
 
-		static ::System::Void NMNHHEHPOHP(::Il2CppArray<::UnityEngine::GameObject*>* NIGDMPCPILP, ::MoleMole::WorldPhaseSwitcher_OHEDAJKMLHO AGNHAMCEBOD)
+		::System::Void MDOGFNJELPE()
 		{
-			return ((::System::Void(*)(::Il2CppArray<::UnityEngine::GameObject*>*, ::MoleMole::WorldPhaseSwitcher_OHEDAJKMLHO))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_NMNHHEHPOHP_OFFSET))(NIGDMPCPILP, AGNHAMCEBOD);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_MDOGFNJELPE_OFFSET))(this);
 		}
 
-		::System::Void NGDDKNHBNEC(::System::Boolean EGEGIMGMJHN)
+		::System::Void BODAOAAEAGO()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_NGDDKNHBNEC_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_BODAOAAEAGO_OFFSET))(this);
 		}
 
-		::System::Void DIPHFIHEDOI()
+		static ::System::Void MDGEKKIKHJF(::Il2CppArray<::UnityEngine::GameObject*>* LCHLMJKGAJC, ::System::Boolean HFNJIODCBFM)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_DIPHFIHEDOI_OFFSET))(this);
+			return ((::System::Void(*)(::Il2CppArray<::UnityEngine::GameObject*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_MDGEKKIKHJF_OFFSET))(LCHLMJKGAJC, HFNJIODCBFM);
 		}
 
-		static ::System::Void LKBAKBBHPED(::System::Boolean BDGNJNDGIIA)
+		static ::System::Void NEOJGLCNICP(::Il2CppArray<::UnityEngine::GameObject*>* IHJDANHEKHA, ::System::UInt32 ECGJLIKEBJH, ::System::Boolean CMEDAKHBLFE)
 		{
-			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_LKBAKBBHPED_OFFSET))(BDGNJNDGIIA);
+			return ((::System::Void(*)(::Il2CppArray<::UnityEngine::GameObject*>*, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_NEOJGLCNICP_OFFSET))(IHJDANHEKHA, ECGJLIKEBJH, CMEDAKHBLFE);
 		}
 
-		::System::Void IGEDJOBJACJ(::System::Boolean EGEGIMGMJHN)
+		::System::Void JEMKIPDDBND(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_IGEDJOBJACJ_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_JEMKIPDDBND_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void JLPABKCGJKI()
+		::System::Void PAKCGHALIJM()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_JLPABKCGJKI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_PAKCGHALIJM_OFFSET))(this);
 		}
 
-		static ::System::Void IGPGIAGKGHF(::Il2CppArray<::MonoOverlaySpaceSceneObjectProxy*>* PPIOHHEBHJD, ::MonoOverlaySpaceSceneObjectProxy_TargetState JKBLDFBGBPK)
+		::System::Void JGAOBMEPEBJ()
 		{
-			return ((::System::Void(*)(::Il2CppArray<::MonoOverlaySpaceSceneObjectProxy*>*, ::MonoOverlaySpaceSceneObjectProxy_TargetState))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_IGPGIAGKGHF_OFFSET))(PPIOHHEBHJD, JKBLDFBGBPK);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_JGAOBMEPEBJ_OFFSET))(this);
 		}
 
-		::System::Void ECGOPAHLFLH()
+		::System::Void EINPAFDNKKO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_ECGOPAHLFLH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_WORLDPHASESWITCHER_EINPAFDNKKO_OFFSET))(this);
 		}
 	};
 }

@@ -7,18 +7,18 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGNODE_CREATE_OFFSET UNITYSDK_OFFSET(0x1A5B31E0)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGNODE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A5B35C0)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGNODE_CREATE_OFFSET UNITYSDK_OFFSET(0x1453C760)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGNODE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1453CB40)
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FGameplayTagNode_TypeDefinitionIndex = 12545;
+	inline static constexpr unsigned int FGameplayTagNode_TypeDefinitionIndex = 14312;
 
 	struct alignas(8) FGameplayTagNode
 	{
 		static ::Foundation::Unreal::FGameplayTagNode* StaticGet_Root()
 		{
-			return (::Foundation::Unreal::FGameplayTagNode*)Il2CppClass::FromTypeDefinitionIndex(FGameplayTagNode_TypeDefinitionIndex)->GetStaticField(0x77E0);
+			return (::Foundation::Unreal::FGameplayTagNode*)Il2CppClass::FromTypeDefinitionIndex(FGameplayTagNode_TypeDefinitionIndex)->GetStaticField(0x77D0);
 		}
 		::Foundation::Unreal::FName Tag; // 0x10
 		::Foundation::Unreal::FGameplayTagContainer CompleteTagWithParents; // 0x18

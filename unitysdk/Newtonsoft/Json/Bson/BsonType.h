@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Bson
 {
-	inline static constexpr unsigned int BsonType_TypeDefinitionIndex = 7254;
+	inline static constexpr unsigned int BsonType_TypeDefinitionIndex = 7259;
 
 	enum class BsonType : ::System::SByte
 	{

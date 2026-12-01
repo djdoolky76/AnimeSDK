@@ -4,21 +4,21 @@
 
 namespace System::Data { class DataRow; }
 
-#define SYSTEM_DATA_DATAVIEW_DATAROWREFERENCECOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F5A33A0)
-#define SYSTEM_DATA_DATAVIEW_DATAROWREFERENCECOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F5A33B0)
-#define SYSTEM_DATA_DATAVIEW_DATAROWREFERENCECOMPARER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5A33D0)
-#define SYSTEM_DATA_DATAVIEW_DATAROWREFERENCECOMPARER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5A3390)
+#define SYSTEM_DATA_DATAVIEW_DATAROWREFERENCECOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x20C8D8A0)
+#define SYSTEM_DATA_DATAVIEW_DATAROWREFERENCECOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20C8D8B0)
+#define SYSTEM_DATA_DATAVIEW_DATAROWREFERENCECOMPARER__CCTOR_OFFSET UNITYSDK_OFFSET(0x20C8D8D0)
+#define SYSTEM_DATA_DATAVIEW_DATAROWREFERENCECOMPARER__CTOR_OFFSET UNITYSDK_OFFSET(0x20C8D890)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int DataView_DataRowReferenceComparer_TypeDefinitionIndex = 37278;
+	inline static constexpr unsigned int DataView_DataRowReferenceComparer_TypeDefinitionIndex = 38196;
 
 	class DataView_DataRowReferenceComparer : public ::System::Object
 	{
 	public:
 		static ::System::Data::DataView_DataRowReferenceComparer** StaticGet_s_default()
 		{
-			return (::System::Data::DataView_DataRowReferenceComparer**)Il2CppClass::FromTypeDefinitionIndex(DataView_DataRowReferenceComparer_TypeDefinitionIndex)->GetStaticField(0x2BDF0);
+			return (::System::Data::DataView_DataRowReferenceComparer**)Il2CppClass::FromTypeDefinitionIndex(DataView_DataRowReferenceComparer_TypeDefinitionIndex)->GetStaticField(0x2D1D0);
 		}
 
 		::System::Void _ctor()

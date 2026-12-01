@@ -4,12 +4,12 @@
 
 namespace NPCCrowd { class NPCPerformanceManager; }
 
-#define NPCCROWD_NPCPERFORMANCEMANAGER___C__DISPLAYCLASS80_0__CTOR_OFFSET UNITYSDK_OFFSET(0xB2F42E0)
-#define NPCCROWD_NPCPERFORMANCEMANAGER___C__DISPLAYCLASS80_0__FORCECULLTOCOMPLIANCEIMMEDIATELY_B__0_OFFSET UNITYSDK_OFFSET(0xB2F42F0)
+#define NPCCROWD_NPCPERFORMANCEMANAGER___C__DISPLAYCLASS80_0__CTOR_OFFSET UNITYSDK_OFFSET(0x108C8260)
+#define NPCCROWD_NPCPERFORMANCEMANAGER___C__DISPLAYCLASS80_0__FORCECULLTOCOMPLIANCEIMMEDIATELY_B__0_OFFSET UNITYSDK_OFFSET(0x108C8270)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPerformanceManager___c__DisplayClass80_0_TypeDefinitionIndex = 67154;
+	inline static constexpr unsigned int NPCPerformanceManager___c__DisplayClass80_0_TypeDefinitionIndex = 76356;
 
 	class NPCPerformanceManager___c__DisplayClass80_0 : public ::System::Object
 	{

@@ -9,19 +9,19 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_DELTATIMEPLAYERLOOPTIMER_MOVENEXTCORE_OFFSET UNITYSDK_OFFSET(0x1FEB8BA0)
-#define CYSHARP_THREADING_TASKS_DELTATIMEPLAYERLOOPTIMER_RESETCORE_OFFSET UNITYSDK_OFFSET(0x1FEB8AA0)
-#define CYSHARP_THREADING_TASKS_DELTATIMEPLAYERLOOPTIMER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB8A50)
+#define CYSHARP_THREADING_TASKS_DELTATIMEPLAYERLOOPTIMER_MOVENEXTCORE_OFFSET UNITYSDK_OFFSET(0x21628A00)
+#define CYSHARP_THREADING_TASKS_DELTATIMEPLAYERLOOPTIMER_RESETCORE_OFFSET UNITYSDK_OFFSET(0x21628900)
+#define CYSHARP_THREADING_TASKS_DELTATIMEPLAYERLOOPTIMER__CTOR_OFFSET UNITYSDK_OFFSET(0x216288A0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int DeltaTimePlayerLoopTimer_TypeDefinitionIndex = 31288;
+	inline static constexpr unsigned int DeltaTimePlayerLoopTimer_TypeDefinitionIndex = 32197;
 
 	class DeltaTimePlayerLoopTimer : public ::Cysharp::Threading::Tasks::PlayerLoopTimer
 	{
 	public:
-		::System::Single elapsed; // 0x30
-		::System::Int32 initialFrame; // 0x34
+		::System::Int32 initialFrame; // 0x30
+		::System::Single elapsed; // 0x34
 		::System::Single interval; // 0x38
 
 		::System::Void _ctor(::System::TimeSpan interval, ::System::Boolean periodic, ::Cysharp::Threading::Tasks::PlayerLoopTiming playerLoopTiming, ::System::Threading::CancellationToken cancellationToken, ::System::Action_1<::System::Object*>* timerCallback, ::System::Object* state)

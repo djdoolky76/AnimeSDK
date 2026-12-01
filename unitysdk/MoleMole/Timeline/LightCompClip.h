@@ -9,14 +9,14 @@ namespace MoleMole::Timeline { class LightCompBehaviour; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Light; }
 
-#define MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_CNHBDOMKKDE_OFFSET UNITYSDK_OFFSET(0x13F27210)
-#define MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x13F26FB0)
-#define MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x13F26FA0)
-#define MOLEMOLE_TIMELINE_LIGHTCOMPCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x13F27100)
+#define MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1C48E3C0)
+#define MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1C48E3B0)
+#define MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_PJPMNEMEHCJ_OFFSET UNITYSDK_OFFSET(0x1C48E5E0)
+#define MOLEMOLE_TIMELINE_LIGHTCOMPCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1C48E510)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int LightCompClip_TypeDefinitionIndex = 86828;
+	inline static constexpr unsigned int LightCompClip_TypeDefinitionIndex = 74591;
 
 	class LightCompClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -33,14 +33,14 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 
-		::System::Void CNHBDOMKKDE(::UnityEngine::Light* NLFGBFCCCLJ)
+		::System::Void PJPMNEMEHCJ(::UnityEngine::Light* PPHNOIHKJKM)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Light*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_CNHBDOMKKDE_OFFSET))(this, NLFGBFCCCLJ);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Light*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_LIGHTCOMPCLIP_PJPMNEMEHCJ_OFFSET))(this, PPHNOIHKJKM);
 		}
 	};
 }

@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationControllerConst_TypeDefinitionIndex = 60570;
+	inline static constexpr unsigned int AnimationControllerConst_TypeDefinitionIndex = 76001;
 
 	class AnimationControllerConst : public ::System::Object
 	{

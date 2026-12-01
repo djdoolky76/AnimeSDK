@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TwoDiffValue_2_TypeDefinitionIndex = 51690;
+	inline static constexpr unsigned int TwoDiffValue_2_TypeDefinitionIndex = 75123;
 
 	template <typename T1, typename T2>
 	class TwoDiffValue_2 : public ::System::Object

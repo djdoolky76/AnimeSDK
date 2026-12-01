@@ -5,7 +5,7 @@
 
 namespace Unity::Collections::LowLevel::Unsafe
 {
-	inline static constexpr unsigned int UnsafeHashMap_2_TypeDefinitionIndex = 18034;
+	inline static constexpr unsigned int UnsafeHashMap_2_TypeDefinitionIndex = 18594;
 
 	template <typename T1, typename T2>
 	struct alignas(8) UnsafeHashMap_2

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int IntervalTreeNode_TypeDefinitionIndex = 32448;
+	inline static constexpr unsigned int IntervalTreeNode_TypeDefinitionIndex = 33356;
 
 	struct alignas(4) IntervalTreeNode
 	{

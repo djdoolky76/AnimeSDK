@@ -3,16 +3,16 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int InstanceCreateRequestStatus_TypeDefinitionIndex = 8198;
+	inline static constexpr unsigned int InstanceCreateRequestStatus_TypeDefinitionIndex = 8041;
 
 	enum class InstanceCreateRequestStatus : ::System::Int32
 	{
-		Cancelled = 6,
-		DependencyFailed = 5,
-		Instantiating = 2,
 		Succeeded = 3,
 		Failed = 4,
-		WaitingDependency = 1,
+		Instantiating = 2,
+		Cancelled = 6,
 		None = 0,
+		WaitingDependency = 1,
+		DependencyFailed = 5,
 	};
 }

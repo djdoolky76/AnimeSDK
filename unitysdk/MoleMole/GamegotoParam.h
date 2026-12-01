@@ -4,13 +4,13 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GAMEGOTOPARAM_EJGCJJLJPCJ_OFFSET UNITYSDK_OFFSET(0x14AEB6A0)
-#define MOLEMOLE_GAMEGOTOPARAM_MIBGCLBFJKE_OFFSET UNITYSDK_OFFSET(0x14AEB540)
-#define MOLEMOLE_GAMEGOTOPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x14AEB530)
+#define MOLEMOLE_GAMEGOTOPARAM_HIGPHKEOMBI_OFFSET UNITYSDK_OFFSET(0x13D12E80)
+#define MOLEMOLE_GAMEGOTOPARAM_PEFICOJHEJE_OFFSET UNITYSDK_OFFSET(0x13D131A0)
+#define MOLEMOLE_GAMEGOTOPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x13D12E70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GamegotoParam_TypeDefinitionIndex = 61540;
+	inline static constexpr unsigned int GamegotoParam_TypeDefinitionIndex = 75566;
 
 	class GamegotoParam : public ::System::Object
 	{
@@ -30,14 +30,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEGOTOPARAM__CTOR_OFFSET))(this);
 		}
 
-		static ::MoleMole::GamegotoParam* MIBGCLBFJKE(::System::String* BHDNBGLCNOM)
+		::System::Void HIGPHKEOMBI(::System::String* PJPOHOBFCMH)
 		{
-			return ((::MoleMole::GamegotoParam*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEGOTOPARAM_MIBGCLBFJKE_OFFSET))(BHDNBGLCNOM);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEGOTOPARAM_HIGPHKEOMBI_OFFSET))(this, PJPOHOBFCMH);
 		}
 
-		::System::Void EJGCJJLJPCJ(::System::String* PCDADGKIPML)
+		static ::MoleMole::GamegotoParam* PEFICOJHEJE(::System::String* CEJDBPLDPBK)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEGOTOPARAM_EJGCJJLJPCJ_OFFSET))(this, PCDADGKIPML);
+			return ((::MoleMole::GamegotoParam*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_GAMEGOTOPARAM_PEFICOJHEJE_OFFSET))(CEJDBPLDPBK);
 		}
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputActionRebindingExtensions_RebindingOperation_Flags_TypeDefinitionIndex = 31619;
+	inline static constexpr unsigned int InputActionRebindingExtensions_RebindingOperation_Flags_TypeDefinitionIndex = 32527;
 
 	enum class InputActionRebindingExtensions_RebindingOperation_Flags : ::System::Int32
 	{

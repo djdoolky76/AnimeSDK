@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define SPINE_UNITY_RUNTIMESETTINGS_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1F80B740)
-#define SPINE_UNITY_RUNTIMESETTINGS_GET_USETHREADEDANIMATION_OFFSET UNITYSDK_OFFSET(0x1F80B990)
-#define SPINE_UNITY_RUNTIMESETTINGS_GET_USETHREADEDMESHGENERATION_OFFSET UNITYSDK_OFFSET(0x1F80B720)
-#define SPINE_UNITY_RUNTIMESETTINGS_SET_USETHREADEDANIMATION_OFFSET UNITYSDK_OFFSET(0x1F80B9B0)
-#define SPINE_UNITY_RUNTIMESETTINGS_SET_USETHREADEDMESHGENERATION_OFFSET UNITYSDK_OFFSET(0x1F80B970)
-#define SPINE_UNITY_RUNTIMESETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F80B9D0)
+#define SPINE_UNITY_RUNTIMESETTINGS_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x20F2E290)
+#define SPINE_UNITY_RUNTIMESETTINGS_GET_USETHREADEDANIMATION_OFFSET UNITYSDK_OFFSET(0x20F2E4E0)
+#define SPINE_UNITY_RUNTIMESETTINGS_GET_USETHREADEDMESHGENERATION_OFFSET UNITYSDK_OFFSET(0x20F2E270)
+#define SPINE_UNITY_RUNTIMESETTINGS_SET_USETHREADEDANIMATION_OFFSET UNITYSDK_OFFSET(0x20F2E500)
+#define SPINE_UNITY_RUNTIMESETTINGS_SET_USETHREADEDMESHGENERATION_OFFSET UNITYSDK_OFFSET(0x20F2E4C0)
+#define SPINE_UNITY_RUNTIMESETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x20F2E520)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int RuntimeSettings_TypeDefinitionIndex = 38219;
+	inline static constexpr unsigned int RuntimeSettings_TypeDefinitionIndex = 39139;
 
 	class RuntimeSettings : public ::UnityEngine::ScriptableObject
 	{
 	public:
 		static ::Spine::Unity::RuntimeSettings** StaticGet_singletonInstance()
 		{
-			return (::Spine::Unity::RuntimeSettings**)Il2CppClass::FromTypeDefinitionIndex(RuntimeSettings_TypeDefinitionIndex)->GetStaticField(0x2DD90);
+			return (::Spine::Unity::RuntimeSettings**)Il2CppClass::FromTypeDefinitionIndex(RuntimeSettings_TypeDefinitionIndex)->GetStaticField(0x2F170);
 		}
 		// static const ::System::String* ResourcePath; // 0x0
 		::System::Boolean useThreadedMeshGeneration; // 0x18

@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Data { class DataTable; }
 
-#define SYSTEM_DATA_MERGEFAILEDEVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7136A0)
+#define SYSTEM_DATA_MERGEFAILEDEVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x20E21BE0)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int MergeFailedEventArgs_TypeDefinitionIndex = 37316;
+	inline static constexpr unsigned int MergeFailedEventArgs_TypeDefinitionIndex = 38234;
 
 	class MergeFailedEventArgs : public ::System::EventArgs
 	{

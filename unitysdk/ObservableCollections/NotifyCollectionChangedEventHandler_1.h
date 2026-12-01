@@ -4,7 +4,7 @@
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int NotifyCollectionChangedEventHandler_1_TypeDefinitionIndex = 28259;
+	inline static constexpr unsigned int NotifyCollectionChangedEventHandler_1_TypeDefinitionIndex = 29175;
 
 	template <typename T>
 	class NotifyCollectionChangedEventHandler_1 : public ::System::MulticastDelegate

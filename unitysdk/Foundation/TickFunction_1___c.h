@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickFunction_1___c_TypeDefinitionIndex = 9073;
+	inline static constexpr unsigned int TickFunction_1___c_TypeDefinitionIndex = 9049;
 
 	template <typename T>
 	class TickFunction_1___c : public ::System::Object

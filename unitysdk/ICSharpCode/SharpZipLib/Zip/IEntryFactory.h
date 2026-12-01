@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int IEntryFactory_TypeDefinitionIndex = 6851;
+	inline static constexpr unsigned int IEntryFactory_TypeDefinitionIndex = 6854;
 
 	class IEntryFactory
 	{

@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_TRANSFERNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1357BE00)
-#define MOLEMOLE_FLOWCANVAS_TRANSFERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1357BE50)
+#define MOLEMOLE_FLOWCANVAS_TRANSFERNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x150FCA70)
+#define MOLEMOLE_FLOWCANVAS_TRANSFERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x150FCAC0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int TransferNode_TypeDefinitionIndex = 69601;
+	inline static constexpr unsigned int TransferNode_TypeDefinitionIndex = 96492;
 
 	class TransferNode
 	{

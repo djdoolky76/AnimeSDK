@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIRESOURCELOADWIDGETCONTROLLER___C__DISPLAYCLASS46_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16780D90)
-#define MOLEMOLE_UIRESOURCELOADWIDGETCONTROLLER___C__DISPLAYCLASS46_0__ONSTARTLOADGAMECONFIGASSETS_B__0_OFFSET UNITYSDK_OFFSET(0x16780DA0)
+#define MOLEMOLE_UIRESOURCELOADWIDGETCONTROLLER___C__DISPLAYCLASS46_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18993BC0)
+#define MOLEMOLE_UIRESOURCELOADWIDGETCONTROLLER___C__DISPLAYCLASS46_0__ONSTARTLOADGAMECONFIGASSETS_B__0_OFFSET UNITYSDK_OFFSET(0x18993BD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIResourceLoadWidgetController___c__DisplayClass46_0_TypeDefinitionIndex = 92609;
+	inline static constexpr unsigned int UIResourceLoadWidgetController___c__DisplayClass46_0_TypeDefinitionIndex = 91597;
 
 	class UIResourceLoadWidgetController___c__DisplayClass46_0 : public ::System::Object
 	{
 	public:
-		::System::Boolean hasIntegrityCheck; // 0x10
-		::System::Boolean shouldWarmupByIntegrityCheck; // 0x11
+		::System::Boolean shouldWarmupByIntegrityCheck; // 0x10
+		::System::Boolean hasIntegrityCheck; // 0x11
 
 		::System::Void _ctor()
 		{

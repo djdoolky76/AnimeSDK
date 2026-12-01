@@ -4,7 +4,7 @@
 
 namespace Unity::Mathematics
 {
-	inline static constexpr unsigned int math_IntFloatUnion_TypeDefinitionIndex = 32179;
+	inline static constexpr unsigned int math_IntFloatUnion_TypeDefinitionIndex = 33087;
 
 	struct alignas(4) math_IntFloatUnion
 	{

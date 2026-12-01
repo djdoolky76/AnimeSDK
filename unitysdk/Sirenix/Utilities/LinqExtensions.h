@@ -4,7 +4,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int LinqExtensions_TypeDefinitionIndex = 6455;
+	inline static constexpr unsigned int LinqExtensions_TypeDefinitionIndex = 6458;
 
 	class LinqExtensions : public ::System::Object
 	{

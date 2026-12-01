@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class KCDKJNPJEDM;
+class BIKEIOMLFEL;
 
-#define MOLEMOLE_UIAVATARSKINSETSINGLEWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15946A00)
+#define MOLEMOLE_UIAVATARSKINSETSINGLEWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x186BD740)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAvatarSkinSetSingleWidgetController_Data_TypeDefinitionIndex = 68367;
+	inline static constexpr unsigned int UIAvatarSkinSetSingleWidgetController_Data_TypeDefinitionIndex = 80012;
 
 	class UIAvatarSkinSetSingleWidgetController_Data : public ::System::Object
 	{
 	public:
-		::KCDKJNPJEDM* PreviewItemContext; // 0x10
+		::BIKEIOMLFEL* PreviewItemContext; // 0x10
 
 		::System::Void _ctor()
 		{

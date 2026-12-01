@@ -3,15 +3,15 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaAutoPopWindowController_AutoState_TypeDefinitionIndex = 90520;
+	inline static constexpr unsigned int UIYorozuyaAutoPopWindowController_AutoState_TypeDefinitionIndex = 94132;
 
 	enum class UIYorozuyaAutoPopWindowController_AutoState : ::System::Int32
 	{
-		Lock = 0,
 		Complete = 5,
 		Progress = 4,
-		GotAllReward = 2,
-		CanStart = 3,
+		Lock = 0,
 		CannotStart = 1,
+		CanStart = 3,
+		GotAllReward = 2,
 	};
 }

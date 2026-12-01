@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TurnBattleUnitQueryFilter_TypeDefinitionIndex = 77900;
+	inline static constexpr unsigned int TurnBattleUnitQueryFilter_TypeDefinitionIndex = 39689;
 
 	enum class TurnBattleUnitQueryFilter : ::System::Int32
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_VECTOREXATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED62CC0)
+#define FLUFFYUNDERWARE_DEVTOOLS_VECTOREXATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204DBEB0)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int VectorExAttribute_TypeDefinitionIndex = 28401;
+	inline static constexpr unsigned int VectorExAttribute_TypeDefinitionIndex = 29297;
 
 	class VectorExAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{

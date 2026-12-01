@@ -8,12 +8,12 @@ namespace Foundation::AssetLoadTask { template <typename T> class AssetLoadTask_
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class TextAsset; }
 
-#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS8_0__CASE6_DYNAMICCHILDRENFENCE_B__0_OFFSET UNITYSDK_OFFSET(0x1F7D3D30)
-#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D3D20)
+#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS8_0__CASE6_DYNAMICCHILDRENFENCE_B__0_OFFSET UNITYSDK_OFFSET(0x210CB5A0)
+#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x210CB590)
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadTaskTest___c__DisplayClass8_0_TypeDefinitionIndex = 8128;
+	inline static constexpr unsigned int AssetLoadTaskTest___c__DisplayClass8_0_TypeDefinitionIndex = 8370;
 
 	class AssetLoadTaskTest___c__DisplayClass8_0 : public ::System::Object
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIABINLEVELBANGBOOINFOWIDGETCONTROLLER___C__DISPLAYCLASS17_1__BINDVIEW_B__5_OFFSET UNITYSDK_OFFSET(0x18978520)
-#define MOLEMOLE_UIABINLEVELBANGBOOINFOWIDGETCONTROLLER___C__DISPLAYCLASS17_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18978510)
+#define MOLEMOLE_UIABINLEVELBANGBOOINFOWIDGETCONTROLLER___C__DISPLAYCLASS17_1__BINDVIEW_B__5_OFFSET UNITYSDK_OFFSET(0x1477EF70)
+#define MOLEMOLE_UIABINLEVELBANGBOOINFOWIDGETCONTROLLER___C__DISPLAYCLASS17_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1477EF60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIABInLevelBangbooInfoWidgetController___c__DisplayClass17_1_TypeDefinitionIndex = 42792;
+	inline static constexpr unsigned int UIABInLevelBangbooInfoWidgetController___c__DisplayClass17_1_TypeDefinitionIndex = 46890;
 
 	template <typename T>
 	class UIABInLevelBangbooInfoWidgetController___c__DisplayClass17_1 : public ::System::Object

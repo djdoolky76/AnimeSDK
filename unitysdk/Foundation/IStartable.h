@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IStartable_TypeDefinitionIndex = 8190;
+	inline static constexpr unsigned int IStartable_TypeDefinitionIndex = 8410;
 
 	class IStartable
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int MonoUITableScrollV2_Param_1_TypeDefinitionIndex = 40087;
+inline static constexpr unsigned int MonoUITableScrollV2_Param_1_TypeDefinitionIndex = 41716;
 
 template <typename T>
 class MonoUITableScrollV2_Param_1 : public ::System::Object

@@ -6,13 +6,13 @@
 
 namespace MoleMole { class ShadowQualityProfileContext; }
 
-#define MOLEMOLE_COMMANDLINESHADOWQUALITY_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x12760980)
-#define MOLEMOLE_COMMANDLINESHADOWQUALITY_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x12760AB0)
-#define MOLEMOLE_COMMANDLINESHADOWQUALITY__CTOR_OFFSET UNITYSDK_OFFSET(0x12760A70)
+#define MOLEMOLE_COMMANDLINESHADOWQUALITY_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x13E0AE20)
+#define MOLEMOLE_COMMANDLINESHADOWQUALITY_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x13E0AF50)
+#define MOLEMOLE_COMMANDLINESHADOWQUALITY__CTOR_OFFSET UNITYSDK_OFFSET(0x13E0AF10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineShadowQuality_TypeDefinitionIndex = 58899;
+	inline static constexpr unsigned int CommandLineShadowQuality_TypeDefinitionIndex = 65150;
 
 	class CommandLineShadowQuality
 	{
@@ -25,14 +25,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESHADOWQUALITY__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineShadowQuality* ALEKEEINDAO(::MoleMole::ShadowQualityProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineShadowQuality* ICBKMNGPBJL(::MoleMole::ShadowQualityProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineShadowQuality*(*)(::PVOID, ::MoleMole::ShadowQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESHADOWQUALITY_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineShadowQuality*(*)(::PVOID, ::MoleMole::ShadowQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESHADOWQUALITY_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::ShadowQualityProfileContext* PMKOMFHNKOE(::MoleMole::ShadowQualityProfileContext* LJBPECKCCEA)
+		::MoleMole::ShadowQualityProfileContext* PEPACCOCMBP(::MoleMole::ShadowQualityProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::ShadowQualityProfileContext*(*)(::PVOID, ::MoleMole::ShadowQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESHADOWQUALITY_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::ShadowQualityProfileContext*(*)(::PVOID, ::MoleMole::ShadowQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESHADOWQUALITY_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

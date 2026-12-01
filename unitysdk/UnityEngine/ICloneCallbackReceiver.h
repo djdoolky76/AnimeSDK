@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ICloneCallbackReceiver_TypeDefinitionIndex = 5387;
+	inline static constexpr unsigned int ICloneCallbackReceiver_TypeDefinitionIndex = 5389;
 
 	class ICloneCallbackReceiver
 	{

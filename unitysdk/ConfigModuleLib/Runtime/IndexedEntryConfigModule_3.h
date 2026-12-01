@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int IndexedEntryConfigModule_3_TypeDefinitionIndex = 8315;
+	inline static constexpr unsigned int IndexedEntryConfigModule_3_TypeDefinitionIndex = 8086;
 
 	template <typename T1, typename T2, typename T3>
 	class IndexedEntryConfigModule_3

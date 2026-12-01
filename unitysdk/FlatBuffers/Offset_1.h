@@ -4,7 +4,7 @@
 
 namespace FlatBuffers
 {
-	inline static constexpr unsigned int Offset_1_TypeDefinitionIndex = 6740;
+	inline static constexpr unsigned int Offset_1_TypeDefinitionIndex = 6743;
 
 	template <typename T>
 	struct alignas(4) Offset_1

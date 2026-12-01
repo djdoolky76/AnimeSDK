@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIInLevelYiXuanPanelChildWindowController; }
 
-#define MOLEMOLE_UIINLEVELYIXUANPANELCHILDWINDOWCONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x175F3830)
-#define MOLEMOLE_UIINLEVELYIXUANPANELCHILDWINDOWCONTROLLER___C__DISPLAYCLASS23_0__HANDLECUSTOMPROPERTY_B__0_OFFSET UNITYSDK_OFFSET(0x175F3840)
+#define MOLEMOLE_UIINLEVELYIXUANPANELCHILDWINDOWCONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A79F2D0)
+#define MOLEMOLE_UIINLEVELYIXUANPANELCHILDWINDOWCONTROLLER___C__DISPLAYCLASS23_0__HANDLECUSTOMPROPERTY_B__0_OFFSET UNITYSDK_OFFSET(0x1A79F2E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelYiXuanPanelChildWindowController___c__DisplayClass23_0_TypeDefinitionIndex = 58457;
+	inline static constexpr unsigned int UIInLevelYiXuanPanelChildWindowController___c__DisplayClass23_0_TypeDefinitionIndex = 92243;
 
 	class UIInLevelYiXuanPanelChildWindowController___c__DisplayClass23_0 : public ::System::Object
 	{

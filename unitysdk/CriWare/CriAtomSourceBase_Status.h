@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomSourceBase_Status_TypeDefinitionIndex = 34448;
+	inline static constexpr unsigned int CriAtomSourceBase_Status_TypeDefinitionIndex = 35356;
 
 	enum class CriAtomSourceBase_Status : ::System::Int32
 	{

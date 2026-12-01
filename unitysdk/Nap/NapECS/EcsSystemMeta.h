@@ -8,23 +8,23 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Reflection { class Assembly; }
 
-#define NAP_NAPECS_ECSSYSTEMMETA_HASFLAG_OFFSET UNITYSDK_OFFSET(0x1CE0FE90)
-#define NAP_NAPECS_ECSSYSTEMMETA_INITSYSTEMMETA_OFFSET UNITYSDK_OFFSET(0x1CE187F0)
-#define NAP_NAPECS_ECSSYSTEMMETA_SETFLAG_OFFSET UNITYSDK_OFFSET(0x1CE17360)
-#define NAP_NAPECS_ECSSYSTEMMETA_SETSYSTEMMETAFLAG_OFFSET UNITYSDK_OFFSET(0x1CE173C0)
-#define NAP_NAPECS_ECSSYSTEMMETA__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CE18EE0)
-#define NAP_NAPECS_ECSSYSTEMMETA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE18ED0)
+#define NAP_NAPECS_ECSSYSTEMMETA_HASFLAG_OFFSET UNITYSDK_OFFSET(0x1E429A60)
+#define NAP_NAPECS_ECSSYSTEMMETA_INITSYSTEMMETA_OFFSET UNITYSDK_OFFSET(0x1E432410)
+#define NAP_NAPECS_ECSSYSTEMMETA_SETFLAG_OFFSET UNITYSDK_OFFSET(0x1E430F10)
+#define NAP_NAPECS_ECSSYSTEMMETA_SETSYSTEMMETAFLAG_OFFSET UNITYSDK_OFFSET(0x1E430F70)
+#define NAP_NAPECS_ECSSYSTEMMETA__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E432B00)
+#define NAP_NAPECS_ECSSYSTEMMETA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E432AF0)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsSystemMeta_TypeDefinitionIndex = 35991;
+	inline static constexpr unsigned int EcsSystemMeta_TypeDefinitionIndex = 36842;
 
 	class EcsSystemMeta : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::Nap::NapECS::EcsSystemMeta*>** StaticGet_MetaIndex()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::Nap::NapECS::EcsSystemMeta*>**)Il2CppClass::FromTypeDefinitionIndex(EcsSystemMeta_TypeDefinitionIndex)->GetStaticField(0x2B700);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::Nap::NapECS::EcsSystemMeta*>**)Il2CppClass::FromTypeDefinitionIndex(EcsSystemMeta_TypeDefinitionIndex)->GetStaticField(0x2CAE0);
 		}
 		::System::Type* SystemType; // 0x10
 		::System::Byte CustomMuteMask; // 0x18

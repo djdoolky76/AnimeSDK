@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class APABMHKEOAE_BGCGLJPEIMG;
-class EMPMHOJOLHJ;
+class CFJMBFIDELC_NOBAPAGKCCA;
+class FBPGIAHGCGB;
 namespace MoleMole { class UIABInLevelCampInfoWidgetController; }
 
-#define MOLEMOLE_UIABINLEVELCAMPINFOWIDGETCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19D01D70)
-#define MOLEMOLE_UIABINLEVELCAMPINFOWIDGETCONTROLLER___C__DISPLAYCLASS12_0__REFRESHINFO_B__0_OFFSET UNITYSDK_OFFSET(0x19D01D80)
+#define MOLEMOLE_UIABINLEVELCAMPINFOWIDGETCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA245B0)
+#define MOLEMOLE_UIABINLEVELCAMPINFOWIDGETCONTROLLER___C__DISPLAYCLASS12_0__REFRESHINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1CA245C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIABInLevelCampInfoWidgetController___c__DisplayClass12_0_TypeDefinitionIndex = 79682;
+	inline static constexpr unsigned int UIABInLevelCampInfoWidgetController___c__DisplayClass12_0_TypeDefinitionIndex = 80232;
 
 	class UIABInLevelCampInfoWidgetController___c__DisplayClass12_0 : public ::System::Object
 	{
 	public:
-		::EMPMHOJOLHJ* bangBoo; // 0x10
-		::APABMHKEOAE_BGCGLJPEIMG* view; // 0x18
-		::MoleMole::UIABInLevelCampInfoWidgetController* __4__this; // 0x20
+		::MoleMole::UIABInLevelCampInfoWidgetController* __4__this; // 0x10
+		::FBPGIAHGCGB* bangBoo; // 0x18
+		::CFJMBFIDELC_NOBAPAGKCCA* view; // 0x20
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int VerticalWrapMode_TypeDefinitionIndex = 6376;
+	inline static constexpr unsigned int VerticalWrapMode_TypeDefinitionIndex = 6379;
 
 	enum class VerticalWrapMode : ::System::Int32
 	{

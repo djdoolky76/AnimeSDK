@@ -4,13 +4,13 @@
 
 namespace MoleMole { class MotionBlurProfileContext; }
 
-#define MOLEMOLE_COMMANDLINEMOTIONBLUR_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x174E9E10)
-#define MOLEMOLE_COMMANDLINEMOTIONBLUR_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x174E9F20)
-#define MOLEMOLE_COMMANDLINEMOTIONBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x174E9EE0)
+#define MOLEMOLE_COMMANDLINEMOTIONBLUR_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x1BE83120)
+#define MOLEMOLE_COMMANDLINEMOTIONBLUR_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x1BE83230)
+#define MOLEMOLE_COMMANDLINEMOTIONBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE831F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineMotionBlur_TypeDefinitionIndex = 90407;
+	inline static constexpr unsigned int CommandLineMotionBlur_TypeDefinitionIndex = 92666;
 
 	class CommandLineMotionBlur
 	{
@@ -22,14 +22,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEMOTIONBLUR__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineMotionBlur* ALEKEEINDAO(::MoleMole::MotionBlurProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineMotionBlur* ICBKMNGPBJL(::MoleMole::MotionBlurProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineMotionBlur*(*)(::PVOID, ::MoleMole::MotionBlurProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEMOTIONBLUR_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineMotionBlur*(*)(::PVOID, ::MoleMole::MotionBlurProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEMOTIONBLUR_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::MotionBlurProfileContext* PMKOMFHNKOE(::MoleMole::MotionBlurProfileContext* LJBPECKCCEA)
+		::MoleMole::MotionBlurProfileContext* PEPACCOCMBP(::MoleMole::MotionBlurProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::MotionBlurProfileContext*(*)(::PVOID, ::MoleMole::MotionBlurProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEMOTIONBLUR_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::MotionBlurProfileContext*(*)(::PVOID, ::MoleMole::MotionBlurProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEMOTIONBLUR_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

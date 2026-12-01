@@ -3,7 +3,7 @@
 
 namespace Ara
 {
-	inline static constexpr unsigned int AraTrail_Timescale_TypeDefinitionIndex = 33106;
+	inline static constexpr unsigned int AraTrail_Timescale_TypeDefinitionIndex = 34014;
 
 	enum class AraTrail_Timescale : ::System::Int32
 	{

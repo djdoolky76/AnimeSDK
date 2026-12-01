@@ -4,25 +4,25 @@
 
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define DEST_MATH_INTEGRATOR_GAUSSIANQUADRATURE_OFFSET UNITYSDK_OFFSET(0x1F6893B0)
-#define DEST_MATH_INTEGRATOR_ROMBERGINTEGRAL_OFFSET UNITYSDK_OFFSET(0x1F688F80)
-#define DEST_MATH_INTEGRATOR_TRAPEZOIDRULE_OFFSET UNITYSDK_OFFSET(0x1F688E40)
-#define DEST_MATH_INTEGRATOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F689860)
+#define DEST_MATH_INTEGRATOR_GAUSSIANQUADRATURE_OFFSET UNITYSDK_OFFSET(0x20D70950)
+#define DEST_MATH_INTEGRATOR_ROMBERGINTEGRAL_OFFSET UNITYSDK_OFFSET(0x20D70520)
+#define DEST_MATH_INTEGRATOR_TRAPEZOIDRULE_OFFSET UNITYSDK_OFFSET(0x20D703E0)
+#define DEST_MATH_INTEGRATOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x20D70E00)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Integrator_TypeDefinitionIndex = 34985;
+	inline static constexpr unsigned int Integrator_TypeDefinitionIndex = 35893;
 
 	class Integrator : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Single>** StaticGet_root()
 		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(Integrator_TypeDefinitionIndex)->GetStaticField(0x2A730);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(Integrator_TypeDefinitionIndex)->GetStaticField(0x2BB20);
 		}
 		static ::Il2CppArray<::System::Single>** StaticGet_coeff()
 		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(Integrator_TypeDefinitionIndex)->GetStaticField(0x2A738);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(Integrator_TypeDefinitionIndex)->GetStaticField(0x2BB28);
 		}
 		// static const ::System::Int32 _degree = 0x5; // 0x0
 

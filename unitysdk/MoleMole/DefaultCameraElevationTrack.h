@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DefaultCameraElevationTrack_TypeDefinitionIndex = 86271;
+	inline static constexpr unsigned int DefaultCameraElevationTrack_TypeDefinitionIndex = 52652;
 
 	struct alignas(4) DefaultCameraElevationTrack
 	{

@@ -10,13 +10,13 @@ namespace System::IO { class Stream; }
 namespace System::Net { class HttpWebRequest; }
 namespace System::Net::Sockets { class NetworkStream; }
 
-#define MONO_NET_SECURITY_MONOTLSSTREAM_CREATESTREAM_OFFSET UNITYSDK_OFFSET(0x1DF190E0)
-#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_CERTIFICATEVALIDATIONFAILED_OFFSET UNITYSDK_OFFSET(0x1DF18FB0)
-#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_EXCEPTIONSTATUS_OFFSET UNITYSDK_OFFSET(0x1DF18FA0)
-#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_REQUEST_OFFSET UNITYSDK_OFFSET(0x1DF18F80)
-#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_SSLSTREAM_OFFSET UNITYSDK_OFFSET(0x1DF18F90)
-#define MONO_NET_SECURITY_MONOTLSSTREAM_SET_CERTIFICATEVALIDATIONFAILED_OFFSET UNITYSDK_OFFSET(0x1DF18FC0)
-#define MONO_NET_SECURITY_MONOTLSSTREAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF18FD0)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_CREATESTREAM_OFFSET UNITYSDK_OFFSET(0x1F5316D0)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_CERTIFICATEVALIDATIONFAILED_OFFSET UNITYSDK_OFFSET(0x1F5315A0)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_EXCEPTIONSTATUS_OFFSET UNITYSDK_OFFSET(0x1F531590)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_REQUEST_OFFSET UNITYSDK_OFFSET(0x1F531570)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_SSLSTREAM_OFFSET UNITYSDK_OFFSET(0x1F531580)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_SET_CERTIFICATEVALIDATIONFAILED_OFFSET UNITYSDK_OFFSET(0x1F5315B0)
+#define MONO_NET_SECURITY_MONOTLSSTREAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5315C0)
 
 namespace Mono::Net::Security
 {
@@ -25,11 +25,11 @@ namespace Mono::Net::Security
 	class MonoTlsStream : public ::System::Object
 	{
 	public:
-		::System::Net::HttpWebRequest* request; // 0x10
+		::Mono::Security::Interface::MonoTlsSettings* settings; // 0x10
 		::System::Net::Sockets::NetworkStream* networkStream; // 0x18
-		::Mono::Security::Interface::MonoTlsSettings* settings; // 0x20
-		::Mono::Security::Interface::MonoTlsProvider* provider; // 0x28
-		::Mono::Security::Interface::IMonoSslStream* sslStream; // 0x30
+		::Mono::Security::Interface::MonoTlsProvider* provider; // 0x20
+		::Mono::Security::Interface::IMonoSslStream* sslStream; // 0x28
+		::System::Net::HttpWebRequest* request; // 0x30
 		::System::Boolean _CertificateValidationFailed_k__BackingField; // 0x38
 		::System::Byte _padding0[0x3];
 		::System::Net::WebExceptionStatus status; // 0x3C

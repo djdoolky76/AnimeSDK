@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int LyraBakedDataManager_LyraCompressedSectorBuffer_TypeDefinitionIndex = 26742;
+	inline static constexpr unsigned int LyraBakedDataManager_LyraCompressedSectorBuffer_TypeDefinitionIndex = 27288;
 
 	struct alignas(8) LyraBakedDataManager_LyraCompressedSectorBuffer
 	{

@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define PARADOXNOTION_DESIGN_NODENAMEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EF6E100)
-#define PARADOXNOTION_DESIGN_NODENAMEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF6E0F0)
+#define PARADOXNOTION_DESIGN_NODENAMEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FE44030)
+#define PARADOXNOTION_DESIGN_NODENAMEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE44020)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int NodeNameAttribute_TypeDefinitionIndex = 30127;
+	inline static constexpr unsigned int NodeNameAttribute_TypeDefinitionIndex = 31524;
 
 	class NodeNameAttribute : public ::System::Attribute
 	{
 	public:
-		::System::String* oldName; // 0x10
-		::System::String* name; // 0x18
+		::System::String* name; // 0x10
+		::System::String* oldName; // 0x18
 
 		::System::Void _ctor(::System::String* name)
 		{

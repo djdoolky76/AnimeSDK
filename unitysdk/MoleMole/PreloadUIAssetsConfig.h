@@ -5,12 +5,12 @@
 namespace MoleMole { class PreloadObject; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_PRELOADUIASSETSCONFIG_REMOVEREPEATEDS_OFFSET UNITYSDK_OFFSET(0x1A714790)
-#define MOLEMOLE_PRELOADUIASSETSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A714960)
+#define MOLEMOLE_PRELOADUIASSETSCONFIG_REMOVEREPEATEDS_OFFSET UNITYSDK_OFFSET(0x13480E80)
+#define MOLEMOLE_PRELOADUIASSETSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13481050)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PreloadUIAssetsConfig_TypeDefinitionIndex = 41015;
+	inline static constexpr unsigned int PreloadUIAssetsConfig_TypeDefinitionIndex = 85707;
 
 	class PreloadUIAssetsConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

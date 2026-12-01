@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_VECTOR4I__CTOR_OFFSET UNITYSDK_OFFSET(0x6C98D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_VECTOR4I__CTOR_OFFSET UNITYSDK_OFFSET(0x749C20)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int Vector4i_TypeDefinitionIndex = 27047;
+	inline static constexpr unsigned int Vector4i_TypeDefinitionIndex = 27793;
 
 	struct alignas(4) Vector4i
 	{

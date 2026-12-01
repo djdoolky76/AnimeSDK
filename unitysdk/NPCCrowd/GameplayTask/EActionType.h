@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::GameplayTask
 {
-	inline static constexpr unsigned int EActionType_TypeDefinitionIndex = 49679;
+	inline static constexpr unsigned int EActionType_TypeDefinitionIndex = 86425;
 
 	enum class EActionType : ::System::Int32
 	{

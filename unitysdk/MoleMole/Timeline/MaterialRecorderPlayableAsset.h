@@ -8,13 +8,13 @@ namespace MoleMole::Timeline { class MaterialBaseBehavior; }
 namespace MoleMole::Timeline { class MaterialRecorderBehavior; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_MATERIALRECORDERPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1FD784F0)
-#define MOLEMOLE_TIMELINE_MATERIALRECORDERPLAYABLEASSET_GET_RECORDER_OFFSET UNITYSDK_OFFSET(0x1FD784E0)
-#define MOLEMOLE_TIMELINE_MATERIALRECORDERPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD785D0)
+#define MOLEMOLE_TIMELINE_MATERIALRECORDERPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x214BDCA0)
+#define MOLEMOLE_TIMELINE_MATERIALRECORDERPLAYABLEASSET_GET_RECORDER_OFFSET UNITYSDK_OFFSET(0x214BDC90)
+#define MOLEMOLE_TIMELINE_MATERIALRECORDERPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x214BDD80)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int MaterialRecorderPlayableAsset_TypeDefinitionIndex = 32278;
+	inline static constexpr unsigned int MaterialRecorderPlayableAsset_TypeDefinitionIndex = 33186;
 
 	class MaterialRecorderPlayableAsset : public ::MoleMole::Timeline::MaterialBasePlayableAsset
 	{

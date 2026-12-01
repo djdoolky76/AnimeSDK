@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIFISHINGCONTESTRESULTMISSIONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x183562A0)
+#define MOLEMOLE_UIFISHINGCONTESTRESULTMISSIONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF61730)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFishingContestResultMissionContext_TypeDefinitionIndex = 85227;
+	inline static constexpr unsigned int UIFishingContestResultMissionContext_TypeDefinitionIndex = 83332;
 
 	class UIFishingContestResultMissionContext : public ::MoleMole::UIControllerContextBase
 	{

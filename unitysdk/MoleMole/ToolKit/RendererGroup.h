@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_TOOLKIT_RENDERERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x18975390)
+#define MOLEMOLE_TOOLKIT_RENDERERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1477D720)
 
 namespace MoleMole::ToolKit
 {
-	inline static constexpr unsigned int RendererGroup_TypeDefinitionIndex = 89131;
+	inline static constexpr unsigned int RendererGroup_TypeDefinitionIndex = 73861;
 
 	class RendererGroup : public ::UnityEngine::MonoBehaviour
 	{

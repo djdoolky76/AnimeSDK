@@ -5,7 +5,7 @@
 
 namespace DG::Tweening::Plugins::Options
 {
-	inline static constexpr unsigned int VectorOptions_TypeDefinitionIndex = 28007;
+	inline static constexpr unsigned int VectorOptions_TypeDefinitionIndex = 28903;
 
 	struct alignas(4) VectorOptions
 	{

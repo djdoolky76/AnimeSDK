@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Bool_TypeDefinitionIndex = 35216;
+	inline static constexpr unsigned int MHYSDKC_Bool_TypeDefinitionIndex = 36124;
 
 	class MHYSDKC_Bool : public ::System::Object
 	{

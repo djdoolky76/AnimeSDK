@@ -3,7 +3,7 @@
 
 namespace MoleMole::MaterialPropertyModifierEnumDefine
 {
-	inline static constexpr unsigned int ChannelEnumType_TypeDefinitionIndex = 73943;
+	inline static constexpr unsigned int ChannelEnumType_TypeDefinitionIndex = 41329;
 
 	enum class ChannelEnumType : ::System::Byte
 	{

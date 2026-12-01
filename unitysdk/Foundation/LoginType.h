@@ -3,12 +3,12 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LoginType_TypeDefinitionIndex = 8263;
+	inline static constexpr unsigned int LoginType_TypeDefinitionIndex = 8313;
 
 	enum class LoginType : ::System::Int32
 	{
-		Debug = 0,
 		SDK = 1,
 		CloudPre = 2,
+		Debug = 0,
 	};
 }

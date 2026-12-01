@@ -4,17 +4,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UICOMMENTINFOGOODSROWWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19676210)
+#define MOLEMOLE_UICOMMENTINFOGOODSROWWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C45C220)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICommentInfoGoodsRowWidgetContext_TypeDefinitionIndex = 57679;
+	inline static constexpr unsigned int UICommentInfoGoodsRowWidgetContext_TypeDefinitionIndex = 64952;
 
 	class UICommentInfoGoodsRowWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* GoodName; // 0x28
-		::System::String* GoodNum; // 0x30
+		::System::String* GoodNum; // 0x28
+		::System::String* GoodName; // 0x30
 
 		::System::Void _ctor()
 		{

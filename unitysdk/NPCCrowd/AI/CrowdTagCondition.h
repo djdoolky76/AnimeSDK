@@ -5,12 +5,12 @@
 
 namespace Foundation::Unreal { class SerializableGameplayTagQuery; }
 
-#define NPCCROWD_AI_CROWDTAGCONDITION_CHECK_OFFSET UNITYSDK_OFFSET(0x105D28F0)
-#define NPCCROWD_AI_CROWDTAGCONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0x105D28E0)
+#define NPCCROWD_AI_CROWDTAGCONDITION_CHECK_OFFSET UNITYSDK_OFFSET(0x12097A50)
+#define NPCCROWD_AI_CROWDTAGCONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0x12097A40)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int CrowdTagCondition_TypeDefinitionIndex = 88691;
+	inline static constexpr unsigned int CrowdTagCondition_TypeDefinitionIndex = 64293;
 
 	class CrowdTagCondition : public ::NPCCrowd::AI::CrowdConditionBase
 	{

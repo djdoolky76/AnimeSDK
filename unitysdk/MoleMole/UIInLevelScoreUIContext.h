@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class PJICGHPLOGI;
+class EPHHNBBNLGE;
 
-#define MOLEMOLE_UIINLEVELSCOREUICONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2B57E0)
+#define MOLEMOLE_UIINLEVELSCOREUICONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BAA8860)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelScoreUIContext_TypeDefinitionIndex = 75926;
+	inline static constexpr unsigned int UIInLevelScoreUIContext_TypeDefinitionIndex = 43820;
 
 	class UIInLevelScoreUIContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::PJICGHPLOGI* newsBubbleSupport; // 0x28
+		::EPHHNBBNLGE* newsBubbleSupport; // 0x28
 		::System::Int32 GroupID; // 0x30
 
 		::System::Void _ctor()

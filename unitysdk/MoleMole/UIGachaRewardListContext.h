@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class DOJFNBKAOMN;
+class MDFLGPNNMGE;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIGACHAREWARDLISTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x199B48F0)
+#define MOLEMOLE_UIGACHAREWARDLISTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B27DAB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaRewardListContext_TypeDefinitionIndex = 76226;
+	inline static constexpr unsigned int UIGachaRewardListContext_TypeDefinitionIndex = 56838;
 
 	class UIGachaRewardListContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::DOJFNBKAOMN*>* Rewards; // 0x28
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* PointItems; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* PointItems; // 0x28
+		::System::Collections::Generic::List_1<::MDFLGPNNMGE*>* Rewards; // 0x30
 		::System::Int32 GachaID; // 0x38
 
 		::System::Void _ctor()

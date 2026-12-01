@@ -3,11 +3,10 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIShoppingMallV2PageController_ESubTabLayoutType_TypeDefinitionIndex = 77165;
+	inline static constexpr unsigned int UIShoppingMallV2PageController_ESubTabLayoutType_TypeDefinitionIndex = 55887;
 
 	enum class UIShoppingMallV2PageController_ESubTabLayoutType : ::System::Int32
 	{
-		TabButtonGroup = 0,
-		TabScrollView = 1,
+		TabScrollView = 0,
 	};
 }

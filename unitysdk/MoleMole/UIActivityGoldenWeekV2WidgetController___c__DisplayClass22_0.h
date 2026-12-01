@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIActivityGoldenWeekV2WidgetController; }
 
-#define MOLEMOLE_UIACTIVITYGOLDENWEEKV2WIDGETCONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13A2A980)
-#define MOLEMOLE_UIACTIVITYGOLDENWEEKV2WIDGETCONTROLLER___C__DISPLAYCLASS22_0__ONCLICKTAB_G__DOCHANGETAB_0_OFFSET UNITYSDK_OFFSET(0x13A2A990)
+#define MOLEMOLE_UIACTIVITYGOLDENWEEKV2WIDGETCONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1869F590)
+#define MOLEMOLE_UIACTIVITYGOLDENWEEKV2WIDGETCONTROLLER___C__DISPLAYCLASS22_0__ONCLICKTAB_G__DOCHANGETAB_0_OFFSET UNITYSDK_OFFSET(0x1869F5A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityGoldenWeekV2WidgetController___c__DisplayClass22_0_TypeDefinitionIndex = 76693;
+	inline static constexpr unsigned int UIActivityGoldenWeekV2WidgetController___c__DisplayClass22_0_TypeDefinitionIndex = 55712;
 
 	class UIActivityGoldenWeekV2WidgetController___c__DisplayClass22_0 : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIBabeltowerPageController; }
 
-#define MOLEMOLE_UIBABELTOWERPAGECONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15949170)
-#define MOLEMOLE_UIBABELTOWERPAGECONTROLLER___C__DISPLAYCLASS27_0__REFRESHBASEVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x15949180)
+#define MOLEMOLE_UIBABELTOWERPAGECONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186C67A0)
+#define MOLEMOLE_UIBABELTOWERPAGECONTROLLER___C__DISPLAYCLASS27_0__REFRESHBASEVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x186C67B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabeltowerPageController___c__DisplayClass27_0_TypeDefinitionIndex = 87201;
+	inline static constexpr unsigned int UIBabeltowerPageController___c__DisplayClass27_0_TypeDefinitionIndex = 42597;
 
 	class UIBabeltowerPageController___c__DisplayClass27_0 : public ::System::Object
 	{

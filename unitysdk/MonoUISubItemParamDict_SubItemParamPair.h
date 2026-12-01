@@ -5,9 +5,9 @@
 
 class MonoUISubItemParamDict_SubItemParam;
 
-#define MONOUISUBITEMPARAMDICT_SUBITEMPARAMPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x12FC67C0)
+#define MONOUISUBITEMPARAMDICT_SUBITEMPARAMPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x17203A00)
 
-inline static constexpr unsigned int MonoUISubItemParamDict_SubItemParamPair_TypeDefinitionIndex = 91087;
+inline static constexpr unsigned int MonoUISubItemParamDict_SubItemParamPair_TypeDefinitionIndex = 69439;
 
 class MonoUISubItemParamDict_SubItemParamPair : public ::System::Object
 {

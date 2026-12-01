@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRidusGotBooPageController_PlayerMaskType_TypeDefinitionIndex = 45894;
+	inline static constexpr unsigned int UIRidusGotBooPageController_PlayerMaskType_TypeDefinitionIndex = 83606;
 
 	enum class UIRidusGotBooPageController_PlayerMaskType : ::System::Int32
 	{

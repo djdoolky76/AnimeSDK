@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FluffyUnderware/DevTools/DTAttribute.h"
 
-#define FLUFFYUNDERWARE_DEVTOOLS_INLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5EA40)
+#define FLUFFYUNDERWARE_DEVTOOLS_INLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D7C20)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int Inline_TypeDefinitionIndex = 28368;
+	inline static constexpr unsigned int Inline_TypeDefinitionIndex = 29264;
 
 	class Inline : public ::FluffyUnderware::DevTools::DTAttribute
 	{

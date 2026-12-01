@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_PC_OS_STEAMPURCHASEEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE38740)
+#define MIHOYO_SDK_PC_OS_STEAMPURCHASEEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E576B90)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int SteamPurchaseExtension_TypeDefinitionIndex = 19999;
+	inline static constexpr unsigned int SteamPurchaseExtension_TypeDefinitionIndex = 20565;
 
 	class SteamPurchaseExtension : public ::System::Object
 	{

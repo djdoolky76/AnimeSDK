@@ -5,7 +5,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_1_Awaiter_TypeDefinitionIndex = 31347;
+	inline static constexpr unsigned int UniTask_1_Awaiter_TypeDefinitionIndex = 32256;
 
 	template <typename T>
 	struct alignas(8) UniTask_1_Awaiter

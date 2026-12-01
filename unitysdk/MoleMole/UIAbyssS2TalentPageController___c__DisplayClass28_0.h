@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIABYSSS2TALENTPAGECONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1898D980)
-#define MOLEMOLE_UIABYSSS2TALENTPAGECONTROLLER___C__DISPLAYCLASS28_0__REFRESHUPGRADEINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1898D990)
+#define MOLEMOLE_UIABYSSS2TALENTPAGECONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x147943C0)
+#define MOLEMOLE_UIABYSSS2TALENTPAGECONTROLLER___C__DISPLAYCLASS28_0__REFRESHUPGRADEINFO_B__0_OFFSET UNITYSDK_OFFSET(0x147943D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2TalentPageController___c__DisplayClass28_0_TypeDefinitionIndex = 79191;
+	inline static constexpr unsigned int UIAbyssS2TalentPageController___c__DisplayClass28_0_TypeDefinitionIndex = 42909;
 
 	class UIAbyssS2TalentPageController___c__DisplayClass28_0 : public ::System::Object
 	{

@@ -8,7 +8,7 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class Renderer; }
 
-inline static constexpr unsigned int FurHelper_ObjectInfos_TypeDefinitionIndex = 26966;
+inline static constexpr unsigned int FurHelper_ObjectInfos_TypeDefinitionIndex = 27770;
 
 struct alignas(8) FurHelper_ObjectInfos
 {

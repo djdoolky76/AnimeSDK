@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int ICommandEvent_TypeDefinitionIndex = 27512;
+	inline static constexpr unsigned int ICommandEvent_TypeDefinitionIndex = 28406;
 
 	class ICommandEvent
 	{

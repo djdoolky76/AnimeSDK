@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int FinalBasicCameraDataChannel_TypeDefinitionIndex = 36556;
+	inline static constexpr unsigned int FinalBasicCameraDataChannel_TypeDefinitionIndex = 37474;
 
 	enum class FinalBasicCameraDataChannel : ::System::Int32
 	{

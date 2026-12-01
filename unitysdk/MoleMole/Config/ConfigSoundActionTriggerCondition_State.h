@@ -3,16 +3,16 @@
 #include "unitysdk/MoleMole/Config/ConfigSoundActionTriggerCondition_State_MatchMode.h"
 #include "unitysdk/System/Object.h"
 
-class EIOKLKEJAME;
+class FJOCMCHCHEP;
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_STATE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1641AC40)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_STATE_GET_INSPECTORLABEL_OFFSET UNITYSDK_OFFSET(0x1641AC00)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_STATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1641AE90)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_STATE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x176018A0)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_STATE_GET_INSPECTORLABEL_OFFSET UNITYSDK_OFFSET(0x17601860)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_STATE__CTOR_OFFSET UNITYSDK_OFFSET(0x17601AF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSoundActionTriggerCondition_State_TypeDefinitionIndex = 54944;
+	inline static constexpr unsigned int ConfigSoundActionTriggerCondition_State_TypeDefinitionIndex = 56786;
 
 	class ConfigSoundActionTriggerCondition_State : public ::System::Object
 	{
@@ -31,9 +31,9 @@ namespace MoleMole::Config
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_STATE_GET_INSPECTORLABEL_OFFSET))(this);
 		}
 
-		::System::Boolean Evaluate(::EIOKLKEJAME* context)
+		::System::Boolean Evaluate(::FJOCMCHCHEP* context)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EIOKLKEJAME*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_STATE_EVALUATE_OFFSET))(this, context);
+			return ((::System::Boolean(*)(::PVOID, ::FJOCMCHCHEP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSOUNDACTIONTRIGGERCONDITION_STATE_EVALUATE_OFFSET))(this, context);
 		}
 	};
 }

@@ -1,0 +1,17 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace UnityEngine::Rendering { class CommandBuffer; }
+namespace UnityEngine::Rendering::Universal { class OpaquePostProcessSecond; }
+
+namespace UnityEngine::Rendering::Universal
+{
+	inline static constexpr unsigned int OpaquePostProcessSecond___c__DisplayClass15_0_TypeDefinitionIndex = 27918;
+
+	struct alignas(8) OpaquePostProcessSecond___c__DisplayClass15_0
+	{
+		::UnityEngine::Rendering::Universal::OpaquePostProcessSecond* __4__this; // 0x10
+		::UnityEngine::Rendering::CommandBuffer* cmdWrapper; // 0x18
+	};
+}

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_MAXVALUEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB80F50)
-#define SIRENIX_ODININSPECTOR_MAXVALUEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB80F40)
+#define SIRENIX_ODININSPECTOR_MAXVALUEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212DA660)
+#define SIRENIX_ODININSPECTOR_MAXVALUEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DA650)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int MaxValueAttribute_TypeDefinitionIndex = 7338;
+	inline static constexpr unsigned int MaxValueAttribute_TypeDefinitionIndex = 7343;
 
 	class MaxValueAttribute : public ::System::Attribute
 	{

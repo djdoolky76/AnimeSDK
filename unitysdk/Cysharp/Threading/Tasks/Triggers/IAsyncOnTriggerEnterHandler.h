@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnTriggerEnterHandler_TypeDefinitionIndex = 31485;
+	inline static constexpr unsigned int IAsyncOnTriggerEnterHandler_TypeDefinitionIndex = 32393;
 
 	class IAsyncOnTriggerEnterHandler
 	{

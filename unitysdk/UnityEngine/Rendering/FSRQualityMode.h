@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int FSRQualityMode_TypeDefinitionIndex = 6159;
+	inline static constexpr unsigned int FSRQualityMode_TypeDefinitionIndex = 6162;
 
 	enum class FSRQualityMode : ::System::Int32
 	{

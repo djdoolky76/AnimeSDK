@@ -3,10 +3,10 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define SCENELIGHTCULLINGBOX_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1C8369F0)
-#define SCENELIGHTCULLINGBOX__CTOR_OFFSET UNITYSDK_OFFSET(0x1C836B50)
+#define SCENELIGHTCULLINGBOX_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1DC1D0C0)
+#define SCENELIGHTCULLINGBOX__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC1D220)
 
-inline static constexpr unsigned int SceneLightCullingBox_TypeDefinitionIndex = 27209;
+inline static constexpr unsigned int SceneLightCullingBox_TypeDefinitionIndex = 27985;
 
 class SceneLightCullingBox : public ::UnityEngine::MonoBehaviour
 {

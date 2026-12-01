@@ -5,17 +5,17 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x907C00)
-#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_EQUALS_OFFSET UNITYSDK_OFFSET(0x907B20)
-#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x907A70)
-#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_HLPHPBAODIF_OFFSET UNITYSDK_OFFSET(0x907CC0)
-#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_INCFIJKMIGG_OFFSET UNITYSDK_OFFSET(0x1E5E0F90)
-#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_JGBGPJACDOG_OFFSET UNITYSDK_OFFSET(0x907D30)
-#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x9079C0)
+#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x98D5C0)
+#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_EQUALS_OFFSET UNITYSDK_OFFSET(0x98D4E0)
+#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_GCBMLKHCMPC_OFFSET UNITYSDK_OFFSET(0x1FC79680)
+#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x98D430)
+#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_ILGJKHHHFCN_OFFSET UNITYSDK_OFFSET(0x98D6F0)
+#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_KFOEDOONLKE_OFFSET UNITYSDK_OFFSET(0x98D680)
+#define BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x98D380)
 
 namespace BinaryBundleLib::Runtime
 {
-	inline static constexpr unsigned int BinaryBundleFileInfo_TypeDefinitionIndex = 34111;
+	inline static constexpr unsigned int BinaryBundleFileInfo_TypeDefinitionIndex = 34990;
 
 	struct alignas(8) BinaryBundleFileInfo
 	{
@@ -23,9 +23,9 @@ namespace BinaryBundleLib::Runtime
 		::System::Int64 offset; // 0x18
 		::System::UInt64 _pathHash; // 0x20
 
-		::System::Void _ctor(::System::String* CJBJONJDOLI, ::System::Int64 BOGPAHGJOJK)
+		::System::Void _ctor(::System::String* PNMFOKAHPHG, ::System::Int64 FEFLDILBLMD)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int64))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO__CTOR_OFFSET))(this, CJBJONJDOLI, BOGPAHGJOJK);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int64))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO__CTOR_OFFSET))(this, PNMFOKAHPHG, FEFLDILBLMD);
 		}
 
 		::System::Int32 GetHashCode()
@@ -33,33 +33,33 @@ namespace BinaryBundleLib::Runtime
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_GETHASHCODE_OFFSET))(this);
 		}
 
-		::System::Boolean Equals(::System::Object* EIFONLCJOPG)
+		::System::Boolean Equals(::System::Object* CCPFNEJPEPE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_EQUALS_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_EQUALS_OFFSET))(this, CCPFNEJPEPE);
 		}
 
 		/*
-		::System::Boolean Equals_1(::BinaryBundleLib::Runtime::BinaryBundleFileInfo LIBPKNHDIGP)
+		::System::Boolean Equals_1(::BinaryBundleLib::Runtime::BinaryBundleFileInfo AKKLNKEOECJ)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::BinaryBundleLib::Runtime::BinaryBundleFileInfo))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_EQUALS_1_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Boolean(*)(::PVOID, ::BinaryBundleLib::Runtime::BinaryBundleFileInfo))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_EQUALS_1_OFFSET))(this, AKKLNKEOECJ);
 		}
 		*/
 
 		/*
-		static ::System::Boolean INCFIJKMIGG(::BinaryBundleLib::Runtime::BinaryBundleFileInfo KILPCOMOCMD, ::BinaryBundleLib::Runtime::BinaryBundleFileInfo BBCODANAFGI)
+		static ::System::Boolean GCBMLKHCMPC(::BinaryBundleLib::Runtime::BinaryBundleFileInfo GOGJODBCPHH, ::BinaryBundleLib::Runtime::BinaryBundleFileInfo LFNGCGMMHGK)
 		{
-			return ((::System::Boolean(*)(::BinaryBundleLib::Runtime::BinaryBundleFileInfo, ::BinaryBundleLib::Runtime::BinaryBundleFileInfo))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_INCFIJKMIGG_OFFSET))(KILPCOMOCMD, BBCODANAFGI);
+			return ((::System::Boolean(*)(::BinaryBundleLib::Runtime::BinaryBundleFileInfo, ::BinaryBundleLib::Runtime::BinaryBundleFileInfo))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_GCBMLKHCMPC_OFFSET))(GOGJODBCPHH, LFNGCGMMHGK);
 		}
 		*/
 
-		::System::Int32 HLPHPBAODIF()
+		::System::Int32 KFOEDOONLKE()
 		{
-			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_HLPHPBAODIF_OFFSET))(this);
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_KFOEDOONLKE_OFFSET))(this);
 		}
 
-		::System::Boolean JGBGPJACDOG(::System::Object* MIALFKCCCPI)
+		::System::Boolean ILGJKHHHFCN(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_JGBGPJACDOG_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + BINARYBUNDLELIB_RUNTIME_BINARYBUNDLEFILEINFO_ILGJKHHHFCN_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

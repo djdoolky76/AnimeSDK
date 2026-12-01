@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BMKDEBHINBP;
-class NDMMOLNLKAA;
+class JDCDCLIMJHK;
+class OAHCDFPEDOJ;
 namespace MoleMole { class UIBallGameConflateDialogPopWindowController; }
 
-#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEC9050)
-#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS16_0__PLAYCOMBINEANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x1EEC9060)
+#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x214024B0)
+#define MOLEMOLE_UIBALLGAMECONFLATEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS16_0__PLAYCOMBINEANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x214024C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameConflateDialogPopWindowController___c__DisplayClass16_0_TypeDefinitionIndex = 94977;
+	inline static constexpr unsigned int UIBallGameConflateDialogPopWindowController___c__DisplayClass16_0_TypeDefinitionIndex = 98921;
 
 	class UIBallGameConflateDialogPopWindowController___c__DisplayClass16_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIBallGameConflateDialogPopWindowController* __4__this; // 0x10
-		::NDMMOLNLKAA* model; // 0x18
-		::BMKDEBHINBP* eventComponent; // 0x20
+		::OAHCDFPEDOJ* eventComponent; // 0x10
+		::MoleMole::UIBallGameConflateDialogPopWindowController* __4__this; // 0x18
+		::JDCDCLIMJHK* model; // 0x20
 
 		::System::Void _ctor()
 		{

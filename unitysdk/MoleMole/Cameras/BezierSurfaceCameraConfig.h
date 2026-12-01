@@ -7,11 +7,11 @@
 namespace Foundation::Geometry { class SmoothBezierSurface3D; }
 namespace Foundation::Geometry { class SmoothBezierSurfaceDirection3D; }
 
-#define MOLEMOLE_CAMERAS_BEZIERSURFACECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x131C25C0)
+#define MOLEMOLE_CAMERAS_BEZIERSURFACECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1450AB40)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int BezierSurfaceCameraConfig_TypeDefinitionIndex = 41821;
+	inline static constexpr unsigned int BezierSurfaceCameraConfig_TypeDefinitionIndex = 47070;
 
 	class BezierSurfaceCameraConfig : public ::System::Object
 	{

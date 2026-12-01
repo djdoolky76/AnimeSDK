@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGCOMMONBUFF__CTOR_OFFSET UNITYSDK_OFFSET(0x192972C0)
+#define MOLEMOLE_CONFIG_CONFIGCOMMONBUFF__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC96B20)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCommonBuff_TypeDefinitionIndex = 43939;
+	inline static constexpr unsigned int ConfigCommonBuff_TypeDefinitionIndex = 46574;
 
 	class ConfigCommonBuff : public ::System::Object
 	{

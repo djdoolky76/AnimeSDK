@@ -6,7 +6,7 @@
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int MatPropertyData_Value_TypeDefinitionIndex = 69552;
+	inline static constexpr unsigned int MatPropertyData_Value_TypeDefinitionIndex = 41544;
 
 	struct alignas(4) MatPropertyData_Value
 	{

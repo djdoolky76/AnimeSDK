@@ -6,22 +6,21 @@
 
 namespace Foundation { class AssetRequestCompleteDel; }
 
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_INITASYNCLOADSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0xEEB3650)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_INITASYNCLOADSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1501CDE0)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int NapStreamingManager_InitAsyncLoadState_TypeDefinitionIndex = 64452;
+	inline static constexpr unsigned int NapStreamingManager_InitAsyncLoadState_TypeDefinitionIndex = 78789;
 
 	class NapStreamingManager_InitAsyncLoadState : public ::System::Object
 	{
 	public:
-		::Foundation::AssetPath path; // 0x10
-		::Foundation::AssetRequestCompleteDel* callback; // 0x20
-		::Foundation::AssetRequestHandle handle; // 0x28
-		::System::Boolean handleAssigned; // 0x48
-		::System::Boolean completed; // 0x49
-		::System::Byte _padding0[0x2];
-		::System::Int32 generation; // 0x4C
+		::Foundation::AssetRequestHandle handle; // 0x10
+		::Foundation::AssetRequestCompleteDel* callback; // 0x30
+		::Foundation::AssetPath path; // 0x38
+		::System::Int32 generation; // 0x48
+		::System::Boolean handleAssigned; // 0x4C
+		::System::Boolean completed; // 0x4D
 
 		::System::Void _ctor()
 		{

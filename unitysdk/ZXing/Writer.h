@@ -3,7 +3,7 @@
 
 namespace ZXing
 {
-	inline static constexpr unsigned int Writer_TypeDefinitionIndex = 18593;
+	inline static constexpr unsigned int Writer_TypeDefinitionIndex = 19165;
 
 	class Writer
 	{

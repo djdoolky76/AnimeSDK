@@ -3,14 +3,14 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int TextureSheetRenderer_TexChannel_TypeDefinitionIndex = 27029;
+	inline static constexpr unsigned int TextureSheetRenderer_TexChannel_TypeDefinitionIndex = 27823;
 
 	enum class TextureSheetRenderer_TexChannel : ::System::Int32
 	{
-		B = 2,
+		A = 3,
 		RGB = 4,
 		R = 0,
-		A = 3,
 		G = 1,
+		B = 2,
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int Visibility_TypeDefinitionIndex = 27488;
+	inline static constexpr unsigned int Visibility_TypeDefinitionIndex = 28382;
 
 	enum class Visibility : ::System::Int32
 	{

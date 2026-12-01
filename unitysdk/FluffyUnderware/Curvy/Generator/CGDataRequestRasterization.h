@@ -6,24 +6,24 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTRASTERIZATION_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F8883D0)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTRASTERIZATION_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F888470)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTRASTERIZATION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F888510)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTRASTERIZATION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F888320)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTRASTERIZATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F888270)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTRASTERIZATION_EQUALS_OFFSET UNITYSDK_OFFSET(0x20FCB850)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTRASTERIZATION_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20FCB8F0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTRASTERIZATION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20FCB990)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTRASTERIZATION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x20FCB7A0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_CGDATAREQUESTRASTERIZATION__CTOR_OFFSET UNITYSDK_OFFSET(0x20FCB6F0)
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int CGDataRequestRasterization_TypeDefinitionIndex = 37654;
+	inline static constexpr unsigned int CGDataRequestRasterization_TypeDefinitionIndex = 38582;
 
 	class CGDataRequestRasterization : public ::FluffyUnderware::Curvy::Generator::CGDataRequestParameter
 	{
 	public:
-		::System::Single RasterizedRelativeLength; // 0x10
-		::System::Single Start; // 0x14
-		::System::Int32 Resolution; // 0x18
-		::System::Single AngleThreshold; // 0x1C
-		::FluffyUnderware::Curvy::Generator::CGDataRequestRasterization_ModeEnum Mode; // 0x20
+		::System::Int32 Resolution; // 0x10
+		::System::Single AngleThreshold; // 0x14
+		::FluffyUnderware::Curvy::Generator::CGDataRequestRasterization_ModeEnum Mode; // 0x18
+		::System::Single RasterizedRelativeLength; // 0x1C
+		::System::Single Start; // 0x20
 
 		::System::Void _ctor(::System::Single start, ::System::Single rasterizedRelativeLength, ::System::Int32 resolution, ::System::Single angle, ::FluffyUnderware::Curvy::Generator::CGDataRequestRasterization_ModeEnum mode)
 		{

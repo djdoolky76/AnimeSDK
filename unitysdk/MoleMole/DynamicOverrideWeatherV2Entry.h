@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine::Rendering::Universal { class WeatherConfigScriptableObject; }
 
-#define MOLEMOLE_DYNAMICOVERRIDEWEATHERV2ENTRY_ISVALID_OFFSET UNITYSDK_OFFSET(0x69D420)
+#define MOLEMOLE_DYNAMICOVERRIDEWEATHERV2ENTRY_ISVALID_OFFSET UNITYSDK_OFFSET(0x818C90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DynamicOverrideWeatherV2Entry_TypeDefinitionIndex = 60097;
+	inline static constexpr unsigned int DynamicOverrideWeatherV2Entry_TypeDefinitionIndex = 82203;
 
 	struct alignas(8) DynamicOverrideWeatherV2Entry
 	{

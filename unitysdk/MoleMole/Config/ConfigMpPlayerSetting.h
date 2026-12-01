@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Config/ConfigSubSystemSettingBase.h"
 #include "unitysdk/MoleMole/ESystemSettingType.h"
 
-#define MOLEMOLE_CONFIG_CONFIGMPPLAYERSETTING_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x190A45D0)
-#define MOLEMOLE_CONFIG_CONFIGMPPLAYERSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x190A45E0)
+#define MOLEMOLE_CONFIG_CONFIGMPPLAYERSETTING_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x1D88FD60)
+#define MOLEMOLE_CONFIG_CONFIGMPPLAYERSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1D88FD70)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMpPlayerSetting_TypeDefinitionIndex = 52571;
+	inline static constexpr unsigned int ConfigMpPlayerSetting_TypeDefinitionIndex = 55541;
 
 	class ConfigMpPlayerSetting : public ::MoleMole::Config::ConfigSubSystemSettingBase
 	{

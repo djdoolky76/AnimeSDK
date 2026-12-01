@@ -6,9 +6,9 @@ class ConfigEntityJoystickOrder;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CONFIGENTITYJOYSTICKORDERS__CTOR_OFFSET UNITYSDK_OFFSET(0x197360D0)
+#define CONFIGENTITYJOYSTICKORDERS__CTOR_OFFSET UNITYSDK_OFFSET(0x1962B820)
 
-inline static constexpr unsigned int ConfigEntityJoystickOrders_TypeDefinitionIndex = 45460;
+inline static constexpr unsigned int ConfigEntityJoystickOrders_TypeDefinitionIndex = 71654;
 
 class ConfigEntityJoystickOrders : public ::Foundation::MihoyoSerializedScriptableObject
 {

@@ -3,7 +3,7 @@
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int BangbooPlayTypeTemplate_TypeDefinitionIndex = 41181;
+	inline static constexpr unsigned int BangbooPlayTypeTemplate_TypeDefinitionIndex = 54866;
 
 	enum class BangbooPlayTypeTemplate : ::System::Int32
 	{

@@ -6,7 +6,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CinemaSinglePushPullParamsStruct_TypeDefinitionIndex = 66702;
+	inline static constexpr unsigned int CinemaSinglePushPullParamsStruct_TypeDefinitionIndex = 64917;
 
 	struct alignas(8) CinemaSinglePushPullParamsStruct
 	{

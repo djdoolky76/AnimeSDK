@@ -7,7 +7,7 @@ namespace Foundation::AssetLoadTask { template <typename T> class AssetLoadAsync
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int ContextAsyncAssetLoadTask_2_TypeDefinitionIndex = 8035;
+	inline static constexpr unsigned int ContextAsyncAssetLoadTask_2_TypeDefinitionIndex = 8170;
 
 	template <typename T1, typename T2>
 	class ContextAsyncAssetLoadTask_2

@@ -3,30 +3,30 @@
 #include "unitysdk/MoleMole/UIWidgetController.h"
 #include "unitysdk/Share/EAvatarSkillType.h"
 
-class BPHGNMNLLHF;
-class DKKGMHGFHGN;
-class DOHJLLDDOCH;
-class HPEEFADIKNL;
-class IONJPHDIELI;
+class AIPEACJMGLP;
+class GPHOIPKPEJF;
+class JIGOKIDNCFL;
+class NEIFEBJOJJC;
+class OMAEGAOCBAK;
 namespace MoleMole { class UIControlReference; }
 namespace MoleMole { class UIRoleSkillDataRowChildWindowController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x18892DE0)
-#define MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_SHOWATTRIBUTEVIEW_OFFSET UNITYSDK_OFFSET(0x18892E70)
-#define MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_SHOWBUDDYATTRIBUTEVIEW_OFFSET UNITYSDK_OFFSET(0x18893120)
-#define MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x18893460)
-#define MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x18893540)
+#define MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1AA468A0)
+#define MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_SHOWATTRIBUTEVIEW_OFFSET UNITYSDK_OFFSET(0x1AA46930)
+#define MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_SHOWBUDDYATTRIBUTEVIEW_OFFSET UNITYSDK_OFFSET(0x1AA46BE0)
+#define MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA46F20)
+#define MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1AA47000)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleSkillAttributeRowChildWindowController_TypeDefinitionIndex = 68149;
+	inline static constexpr unsigned int UIRoleSkillAttributeRowChildWindowController_TypeDefinitionIndex = 48409;
 
 	class UIRoleSkillAttributeRowChildWindowController : public ::MoleMole::UIWidgetController
 	{
 	public:
-		::HPEEFADIKNL* _view; // 0x2C8
-		::System::Collections::Generic::List_1<::MoleMole::UIRoleSkillDataRowChildWindowController*>* AFNGPABFKJM; // 0x2D0
+		::GPHOIPKPEJF* _view; // 0x2B8
+		::System::Collections::Generic::List_1<::MoleMole::UIRoleSkillDataRowChildWindowController*>* OGPMPLABEGO; // 0x2C0
 
 		::System::Void _ctor()
 		{
@@ -38,14 +38,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_ONCREATEVIEW_OFFSET))(this, controlReference);
 		}
 
-		::System::Void ShowAttributeView(::DKKGMHGFHGN* group, ::BPHGNMNLLHF* info, ::Share::EAvatarSkillType type)
+		::System::Void ShowAttributeView(::JIGOKIDNCFL* group, ::OMAEGAOCBAK* info, ::Share::EAvatarSkillType type)
 		{
-			return ((::System::Void(*)(::PVOID, ::DKKGMHGFHGN*, ::BPHGNMNLLHF*, ::Share::EAvatarSkillType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_SHOWATTRIBUTEVIEW_OFFSET))(this, group, info, type);
+			return ((::System::Void(*)(::PVOID, ::JIGOKIDNCFL*, ::OMAEGAOCBAK*, ::Share::EAvatarSkillType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_SHOWATTRIBUTEVIEW_OFFSET))(this, group, info, type);
 		}
 
-		::System::Void ShowBuddyAttributeView(::System::Collections::Generic::List_1<::IONJPHDIELI*>* group, ::DOHJLLDDOCH* skillInfo, ::System::Boolean showTitle)
+		::System::Void ShowBuddyAttributeView(::System::Collections::Generic::List_1<::AIPEACJMGLP*>* group, ::NEIFEBJOJJC* skillInfo, ::System::Boolean showTitle)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::IONJPHDIELI*>*, ::DOHJLLDDOCH*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_SHOWBUDDYATTRIBUTEVIEW_OFFSET))(this, group, skillInfo, showTitle);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::AIPEACJMGLP*>*, ::NEIFEBJOJJC*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIROLESKILLATTRIBUTEROWCHILDWINDOWCONTROLLER_SHOWBUDDYATTRIBUTEVIEW_OFFSET))(this, group, skillInfo, showTitle);
 		}
 
 		::System::Void __base_OnCreateView(::MoleMole::UIControlReference* P0)

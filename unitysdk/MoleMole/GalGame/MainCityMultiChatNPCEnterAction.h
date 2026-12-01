@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_MAINCITYMULTICHATNPCENTERACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x180ECF60)
+#define MOLEMOLE_GALGAME_MAINCITYMULTICHATNPCENTERACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD38DF0)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int MainCityMultiChatNPCEnterAction_TypeDefinitionIndex = 92669;
+	inline static constexpr unsigned int MainCityMultiChatNPCEnterAction_TypeDefinitionIndex = 68381;
 
 	class MainCityMultiChatNPCEnterAction : public ::MoleMole::GalGame::MainCityChatActionBase
 	{

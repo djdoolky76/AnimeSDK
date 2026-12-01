@@ -4,7 +4,7 @@
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int CompareValueUtils_TypeDefinitionIndex = 81972;
+	inline static constexpr unsigned int CompareValueUtils_TypeDefinitionIndex = 48140;
 
 	class CompareValueUtils : public ::System::Object
 	{

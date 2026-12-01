@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/CFFIADNOFBH.h"
+#include "unitysdk/OMOLHEGPFPL.h"
+
+class EMCDKAJCMKA;
+class MFMJJPPCBLI;
+
+#define DDKBOHLAGML_CEKIEGLELEA_OFFSET UNITYSDK_OFFSET(0x174E7BD0)
+#define DDKBOHLAGML_DAMEFMMPHBO_OFFSET UNITYSDK_OFFSET(0x174E79F0)
+#define DDKBOHLAGML_LEGCLNOFDBB_OFFSET UNITYSDK_OFFSET(0x174E7950)
+#define DDKBOHLAGML_NDGMEEKEDJP_OFFSET UNITYSDK_OFFSET(0x174E79B0)
+#define DDKBOHLAGML_PGDEEOAOIKK_OFFSET UNITYSDK_OFFSET(0x174E7BB0)
+#define DDKBOHLAGML__CTOR_OFFSET UNITYSDK_OFFSET(0x174E7940)
+
+inline static constexpr unsigned int DDKBOHLAGML_TypeDefinitionIndex = 14635;
+
+class DDKBOHLAGML : public ::CFFIADNOFBH
+{
+public:
+	::EMCDKAJCMKA* LEPKKOMOCAA; // 0x98
+
+	::System::Void _ctor(::OMOLHEGPFPL PHHDCIKMJBO, ::MFMJJPPCBLI* HCKFGMGHFLF)
+	{
+		return ((::System::Void(*)(::PVOID, ::OMOLHEGPFPL, ::MFMJJPPCBLI*))((::PBYTE)hIl2Cpp + DDKBOHLAGML__CTOR_OFFSET))(this, PHHDCIKMJBO, HCKFGMGHFLF);
+	}
+
+	::System::Int32 LEGCLNOFDBB()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + DDKBOHLAGML_LEGCLNOFDBB_OFFSET))(this);
+	}
+
+	::System::Boolean NDGMEEKEDJP()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + DDKBOHLAGML_NDGMEEKEDJP_OFFSET))(this);
+	}
+
+	::System::Boolean PGDEEOAOIKK()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + DDKBOHLAGML_PGDEEOAOIKK_OFFSET))(this);
+	}
+
+	::System::Boolean CEKIEGLELEA()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + DDKBOHLAGML_CEKIEGLELEA_OFFSET))(this);
+	}
+
+	::EMCDKAJCMKA* DAMEFMMPHBO()
+	{
+		return ((::EMCDKAJCMKA*(*)(::PVOID))((::PBYTE)hIl2Cpp + DDKBOHLAGML_DAMEFMMPHBO_OFFSET))(this);
+	}
+};

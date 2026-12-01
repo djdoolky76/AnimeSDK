@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int FAnimBoneIDPathKV_TypeDefinitionIndex = 81608;
+	inline static constexpr unsigned int FAnimBoneIDPathKV_TypeDefinitionIndex = 72137;
 
 	struct alignas(8) FAnimBoneIDPathKV
 	{

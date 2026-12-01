@@ -3,53 +3,53 @@
 #include "unitysdk/MoleMole/Config/AnimatorZone.h"
 #include "unitysdk/UnityEngine/AnimatorStateInfo.h"
 
-class PKMJPMFCNBK;
+class LNPHFPJPOHO;
 namespace MoleMole::Battle { class Entity; }
 namespace MoleMole::Config { class ConfigSoundActionGeneral; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x131CB9B0)
-#define MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x131CBF90)
-#define MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO__CTOR_OFFSET UNITYSDK_OFFSET(0x131CC340)
-#define MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO___BASE_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x131CC350)
-#define MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO___BASE_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x131CC400)
+#define MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x14517700)
+#define MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x14517CE0)
+#define MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO__CTOR_OFFSET UNITYSDK_OFFSET(0x14518090)
+#define MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO___BASE_ONZONEENTER_OFFSET UNITYSDK_OFFSET(0x145180A0)
+#define MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO___BASE_ONZONEEXIT_OFFSET UNITYSDK_OFFSET(0x14518150)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorZoneAttachAudio_TypeDefinitionIndex = 39766;
+	inline static constexpr unsigned int AnimatorZoneAttachAudio_TypeDefinitionIndex = 41010;
 
 	class AnimatorZoneAttachAudio : public ::MoleMole::Config::AnimatorZone
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::String*>* enterAudioList; // 0x50
+		::System::Collections::Generic::List_1<::System::String*>* exitAudioList; // 0x50
 		::MoleMole::Config::ConfigSoundActionGeneral* enterSoundAction; // 0x58
-		::System::Collections::Generic::List_1<::System::String*>* exitAudioList; // 0x60
-		::MoleMole::Config::ConfigSoundActionGeneral* exitSoundAction; // 0x68
+		::MoleMole::Config::ConfigSoundActionGeneral* exitSoundAction; // 0x60
+		::System::Collections::Generic::List_1<::System::String*>* enterAudioList; // 0x68
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnZoneEnter(::MoleMole::Battle::Entity* entity, ::UnityEngine::AnimatorStateInfo& curStateInfo, ::PKMJPMFCNBK* zoneInfo, ::System::Single deltaTime)
+		::System::Void OnZoneEnter(::MoleMole::Battle::Entity* entity, ::UnityEngine::AnimatorStateInfo& curStateInfo, ::LNPHFPJPOHO* zoneInfo, ::System::Single deltaTime)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO_ONZONEENTER_OFFSET))(this, entity, curStateInfo, zoneInfo, deltaTime);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO_ONZONEENTER_OFFSET))(this, entity, curStateInfo, zoneInfo, deltaTime);
 		}
 
-		::System::Void OnZoneExit(::MoleMole::Battle::Entity* entity, ::System::Single stateNormalizedTime, ::PKMJPMFCNBK* zoneInfo, ::System::Single deltaTime)
+		::System::Void OnZoneExit(::MoleMole::Battle::Entity* entity, ::System::Single stateNormalizedTime, ::LNPHFPJPOHO* zoneInfo, ::System::Single deltaTime)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO_ONZONEEXIT_OFFSET))(this, entity, stateNormalizedTime, zoneInfo, deltaTime);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO_ONZONEEXIT_OFFSET))(this, entity, stateNormalizedTime, zoneInfo, deltaTime);
 		}
 
-		::System::Void __base_OnZoneEnter(::MoleMole::Battle::Entity* P0, ::UnityEngine::AnimatorStateInfo& P1, ::PKMJPMFCNBK* P2, ::System::Single P3)
+		::System::Void __base_OnZoneEnter(::MoleMole::Battle::Entity* P0, ::UnityEngine::AnimatorStateInfo& P1, ::LNPHFPJPOHO* P2, ::System::Single P3)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO___BASE_ONZONEENTER_OFFSET))(this, P0, P1, P2, P3);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::AnimatorStateInfo&, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO___BASE_ONZONEENTER_OFFSET))(this, P0, P1, P2, P3);
 		}
 
-		::System::Void __base_OnZoneExit(::MoleMole::Battle::Entity* P0, ::System::Single P1, ::PKMJPMFCNBK* P2, ::System::Single P3)
+		::System::Void __base_OnZoneExit(::MoleMole::Battle::Entity* P0, ::System::Single P1, ::LNPHFPJPOHO* P2, ::System::Single P3)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::PKMJPMFCNBK*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO___BASE_ONZONEEXIT_OFFSET))(this, P0, P1, P2, P3);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::System::Single, ::LNPHFPJPOHO*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ANIMATORZONEATTACHAUDIO___BASE_ONZONEEXIT_OFFSET))(this, P0, P1, P2, P3);
 		}
 	};
 }

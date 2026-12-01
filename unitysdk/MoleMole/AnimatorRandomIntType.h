@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AnimatorRandomIntType_TypeDefinitionIndex = 87120;
+	inline static constexpr unsigned int AnimatorRandomIntType_TypeDefinitionIndex = 43212;
 
 	enum class AnimatorRandomIntType : ::System::Int32
 	{
-		Avatar = 0,
 		Camera = 1,
+		Avatar = 0,
 	};
 }

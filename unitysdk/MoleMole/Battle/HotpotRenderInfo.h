@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_BATTLE_HOTPOTRENDERINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xFFB4100)
+#define MOLEMOLE_BATTLE_HOTPOTRENDERINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x10859660)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int HotpotRenderInfo_TypeDefinitionIndex = 68285;
+	inline static constexpr unsigned int HotpotRenderInfo_TypeDefinitionIndex = 39843;
 
 	class HotpotRenderInfo : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

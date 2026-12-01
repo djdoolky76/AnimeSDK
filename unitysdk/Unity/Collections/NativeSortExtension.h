@@ -4,7 +4,7 @@
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int NativeSortExtension_TypeDefinitionIndex = 18028;
+	inline static constexpr unsigned int NativeSortExtension_TypeDefinitionIndex = 18588;
 
 	class NativeSortExtension : public ::System::Object
 	{

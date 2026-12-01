@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class EDMAJMJNEEA;
+class NNMJHCBGFHD;
 
-#define MOLEMOLE_UILEVELRESULTV2_MP_PAGECONTROLLER___C__DISPLAYCLASS38_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17C52C00)
-#define MOLEMOLE_UILEVELRESULTV2_MP_PAGECONTROLLER___C__DISPLAYCLASS38_0__EXTRACTPLAYERINFO_B__0_OFFSET UNITYSDK_OFFSET(0x17C52C10)
+#define MOLEMOLE_UILEVELRESULTV2_MP_PAGECONTROLLER___C__DISPLAYCLASS38_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1863EB60)
+#define MOLEMOLE_UILEVELRESULTV2_MP_PAGECONTROLLER___C__DISPLAYCLASS38_0__EXTRACTPLAYERINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1863EB70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelResultV2_MP_PageController___c__DisplayClass38_0_TypeDefinitionIndex = 67988;
+	inline static constexpr unsigned int UILevelResultV2_MP_PageController___c__DisplayClass38_0_TypeDefinitionIndex = 78633;
 
 	class UILevelResultV2_MP_PageController___c__DisplayClass38_0 : public ::System::Object
 	{
@@ -21,9 +21,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_MP_PAGECONTROLLER___C__DISPLAYCLASS38_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Int32 _ExtractPlayerInfo_b__0(::EDMAJMJNEEA* p)
+		::System::Int32 _ExtractPlayerInfo_b__0(::NNMJHCBGFHD* p)
 		{
-			return ((::System::Int32(*)(::PVOID, ::EDMAJMJNEEA*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_MP_PAGECONTROLLER___C__DISPLAYCLASS38_0__EXTRACTPLAYERINFO_B__0_OFFSET))(this, p);
+			return ((::System::Int32(*)(::PVOID, ::NNMJHCBGFHD*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_MP_PAGECONTROLLER___C__DISPLAYCLASS38_0__EXTRACTPLAYERINFO_B__0_OFFSET))(this, p);
 		}
 	};
 }

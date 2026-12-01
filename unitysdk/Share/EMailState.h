@@ -3,14 +3,14 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EMailState_TypeDefinitionIndex = 17525;
+	inline static constexpr unsigned int EMailState_TypeDefinitionIndex = 10528;
 
 	enum class EMailState : ::System::Byte
 	{
-		Read = 2,
-		New = 0,
 		Removed = 4,
-		Awarded = 3,
+		New = 0,
 		Old = 1,
+		Read = 2,
+		Awarded = 3,
 	};
 }

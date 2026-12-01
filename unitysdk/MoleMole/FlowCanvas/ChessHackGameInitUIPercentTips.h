@@ -3,12 +3,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKGAMEINITUIPERCENTTIPS_INVOKE_OFFSET UNITYSDK_OFFSET(0x14659200)
-#define MOLEMOLE_FLOWCANVAS_CHESSHACKGAMEINITUIPERCENTTIPS__CTOR_OFFSET UNITYSDK_OFFSET(0x14659350)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKGAMEINITUIPERCENTTIPS_INVOKE_OFFSET UNITYSDK_OFFSET(0x16470F20)
+#define MOLEMOLE_FLOWCANVAS_CHESSHACKGAMEINITUIPERCENTTIPS__CTOR_OFFSET UNITYSDK_OFFSET(0x16471070)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessHackGameInitUIPercentTips_TypeDefinitionIndex = 69972;
+	inline static constexpr unsigned int ChessHackGameInitUIPercentTips_TypeDefinitionIndex = 57908;
 
 	class ChessHackGameInitUIPercentTips
 	{

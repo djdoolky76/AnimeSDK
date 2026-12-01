@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MAP3DCOLORBOXITEM__CTOR_OFFSET UNITYSDK_OFFSET(0xFA84120)
+#define MAP3DCOLORBOXITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x12570060)
 
-inline static constexpr unsigned int Map3DColorBoxItem_TypeDefinitionIndex = 43630;
+inline static constexpr unsigned int Map3DColorBoxItem_TypeDefinitionIndex = 73144;
 
 class Map3DColorBoxItem : public ::System::Object
 {

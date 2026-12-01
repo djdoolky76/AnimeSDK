@@ -7,23 +7,23 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_MONOSPAWNMONSTERCONFIG_EMPTY_OFFSET UNITYSDK_OFFSET(0x1469CD40)
-#define MOLEMOLE_MONOSPAWNMONSTERCONFIG_GETCOMPONENTSAFELY_OFFSET UNITYSDK_OFFSET(0x1469CE50)
-#define MOLEMOLE_MONOSPAWNMONSTERCONFIG_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1469D090)
-#define MOLEMOLE_MONOSPAWNMONSTERCONFIG_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1469CF80)
-#define MOLEMOLE_MONOSPAWNMONSTERCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x1469D270)
-#define MOLEMOLE_MONOSPAWNMONSTERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1469D210)
+#define MOLEMOLE_MONOSPAWNMONSTERCONFIG_EMPTY_OFFSET UNITYSDK_OFFSET(0x164B7C30)
+#define MOLEMOLE_MONOSPAWNMONSTERCONFIG_GETCOMPONENTSAFELY_OFFSET UNITYSDK_OFFSET(0x164B7D40)
+#define MOLEMOLE_MONOSPAWNMONSTERCONFIG_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x164B7F80)
+#define MOLEMOLE_MONOSPAWNMONSTERCONFIG_ONENABLE_OFFSET UNITYSDK_OFFSET(0x164B7E70)
+#define MOLEMOLE_MONOSPAWNMONSTERCONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x164B8160)
+#define MOLEMOLE_MONOSPAWNMONSTERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x164B8100)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoSpawnMonsterConfig_TypeDefinitionIndex = 65914;
+	inline static constexpr unsigned int MonoSpawnMonsterConfig_TypeDefinitionIndex = 92115;
 
 	class MonoSpawnMonsterConfig : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoSpawnMonsterConfig*>** StaticGet_MBNFHLPNEJH()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoSpawnMonsterConfig*>** StaticGet_KMCPHFFLJLP()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoSpawnMonsterConfig*>**)Il2CppClass::FromTypeDefinitionIndex(MonoSpawnMonsterConfig_TypeDefinitionIndex)->GetStaticField(0x4C190);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoSpawnMonsterConfig*>**)Il2CppClass::FromTypeDefinitionIndex(MonoSpawnMonsterConfig_TypeDefinitionIndex)->GetStaticField(0x4BAF0);
 		}
 		::MoleMole::FlowCanvas::Nodes::MonsterIDType idType; // 0x18
 		::System::Int32 monsterId; // 0x1C
@@ -46,9 +46,9 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPAWNMONSTERCONFIG_EMPTY_OFFSET))();
 		}
 
-		static ::MoleMole::MonoSpawnMonsterConfig* GetComponentSafely(::System::Int32 HLJEFIIDMFA)
+		static ::MoleMole::MonoSpawnMonsterConfig* GetComponentSafely(::System::Int32 EODNLNKHOHF)
 		{
-			return ((::MoleMole::MonoSpawnMonsterConfig*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPAWNMONSTERCONFIG_GETCOMPONENTSAFELY_OFFSET))(HLJEFIIDMFA);
+			return ((::MoleMole::MonoSpawnMonsterConfig*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSPAWNMONSTERCONFIG_GETCOMPONENTSAFELY_OFFSET))(EODNLNKHOHF);
 		}
 
 		::System::Void OnEnable()

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIFILMGUIDEITEMTAGLISTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17085F10)
+#define MOLEMOLE_UIFILMGUIDEITEMTAGLISTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x196A2DA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFilmGuideItemTagListWidgetController_Context_TypeDefinitionIndex = 62702;
+	inline static constexpr unsigned int UIFilmGuideItemTagListWidgetController_Context_TypeDefinitionIndex = 43951;
 
 	class UIFilmGuideItemTagListWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

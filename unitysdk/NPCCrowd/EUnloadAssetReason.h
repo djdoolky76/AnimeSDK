@@ -3,7 +3,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int EUnloadAssetReason_TypeDefinitionIndex = 70040;
+	inline static constexpr unsigned int EUnloadAssetReason_TypeDefinitionIndex = 72611;
 
 	enum class EUnloadAssetReason : ::System::Int32
 	{

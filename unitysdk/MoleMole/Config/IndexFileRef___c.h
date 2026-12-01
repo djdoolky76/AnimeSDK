@@ -2,28 +2,28 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class KEHFHMFPCFG;
+class EGJNBLPDPEC;
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 
-#define MOLEMOLE_CONFIG_INDEXFILEREF___C_PCODBEILIEP_OFFSET UNITYSDK_OFFSET(0x1B44CEE0)
-#define MOLEMOLE_CONFIG_INDEXFILEREF___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B44CE90)
-#define MOLEMOLE_CONFIG_INDEXFILEREF___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1B44CED0)
+#define MOLEMOLE_CONFIG_INDEXFILEREF___C_PGKMMNODPME_OFFSET UNITYSDK_OFFSET(0x1DCB62B0)
+#define MOLEMOLE_CONFIG_INDEXFILEREF___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DCB6260)
+#define MOLEMOLE_CONFIG_INDEXFILEREF___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB62A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int IndexFileRef___c_TypeDefinitionIndex = 49351;
+	inline static constexpr unsigned int IndexFileRef___c_TypeDefinitionIndex = 66134;
 
 	class IndexFileRef___c : public ::System::Object
 	{
 	public:
+		static ::System::Converter_2<::EGJNBLPDPEC*, ::System::String*>** StaticGet___9__0_0()
+		{
+			return (::System::Converter_2<::EGJNBLPDPEC*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(IndexFileRef___c_TypeDefinitionIndex)->GetStaticField(0x46EC0);
+		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(IndexFileRef___c_TypeDefinitionIndex)->GetStaticField(0x486D0);
-		}
-		static ::System::Converter_2<::KEHFHMFPCFG*, ::System::String*>** StaticGet___9__0_0()
-		{
-			return (::System::Converter_2<::KEHFHMFPCFG*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(IndexFileRef___c_TypeDefinitionIndex)->GetStaticField(0x486D8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(IndexFileRef___c_TypeDefinitionIndex)->GetStaticField(0x46EC8);
 		}
 
 		static ::System::Void _cctor()
@@ -36,9 +36,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INDEXFILEREF___C__CTOR_OFFSET))(this);
 		}
 
-		::System::String* PCODBEILIEP(::KEHFHMFPCFG* HLFFCMIFFIB)
+		::System::String* PGKMMNODPME(::EGJNBLPDPEC* DNDEDPBHDOD)
 		{
-			return ((::System::String*(*)(::PVOID, ::KEHFHMFPCFG*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INDEXFILEREF___C_PCODBEILIEP_OFFSET))(this, HLFFCMIFFIB);
+			return ((::System::String*(*)(::PVOID, ::EGJNBLPDPEC*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_INDEXFILEREF___C_PGKMMNODPME_OFFSET))(this, DNDEDPBHDOD);
 		}
 	};
 }

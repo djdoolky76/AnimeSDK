@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMindscapeWidgetController_EStickType_TypeDefinitionIndex = 40364;
+	inline static constexpr unsigned int UIMindscapeWidgetController_EStickType_TypeDefinitionIndex = 73390;
 
 	enum class UIMindscapeWidgetController_EStickType : ::System::Int32
 	{
-		A = 0,
 		B = 1,
+		A = 0,
 	};
 }

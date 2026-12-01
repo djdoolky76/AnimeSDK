@@ -4,19 +4,20 @@
 
 namespace MoleMole::Config { class AnimatorEvent; }
 
-#define MOLEMOLE_CONFIG_ANIMATOREVENTRECOVERRPENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x19227E00)
-#define MOLEMOLE_CONFIG_ANIMATOREVENTRECOVERRPENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x19227E80)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTRECOVERRPENTRY_CREATEANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0x1493FD50)
+#define MOLEMOLE_CONFIG_ANIMATOREVENTRECOVERRPENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1493FDD0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorEventRecoverRpEntry_TypeDefinitionIndex = 52928;
+	inline static constexpr unsigned int AnimatorEventRecoverRpEntry_TypeDefinitionIndex = 82501;
 
 	class AnimatorEventRecoverRpEntry : public ::MoleMole::Config::AnimatorEventEntry
 	{
 	public:
-		::System::Single Amount; // 0x58
+		::System::Boolean IgnoreRatio; // 0x58
+		::System::Byte _padding0[0x3];
 		::System::Single Percentage; // 0x5C
-		::System::Boolean IgnoreRatio; // 0x60
+		::System::Single Amount; // 0x60
 
 		::System::Void _ctor()
 		{

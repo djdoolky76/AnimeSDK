@@ -7,12 +7,12 @@
 
 namespace NPCCrowd::Ability { class NPCAbilityRuntimeData; }
 
-#define NPCCROWD_ABILITY_NPCABILITYAPPLYMOVEPLATFORMPROCESSOR_EXECUTE_OFFSET UNITYSDK_OFFSET(0xED58D70)
-#define NPCCROWD_ABILITY_NPCABILITYAPPLYMOVEPLATFORMPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0xED58F80)
+#define NPCCROWD_ABILITY_NPCABILITYAPPLYMOVEPLATFORMPROCESSOR_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1366D280)
+#define NPCCROWD_ABILITY_NPCABILITYAPPLYMOVEPLATFORMPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1366D490)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityApplyMovePlatformProcessor_TypeDefinitionIndex = 57417;
+	inline static constexpr unsigned int NPCAbilityApplyMovePlatformProcessor_TypeDefinitionIndex = 63841;
 
 	class NPCAbilityApplyMovePlatformProcessor : public ::System::Object
 	{

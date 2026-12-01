@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int ITipsBar_TypeDefinitionIndex = 19741;
+	inline static constexpr unsigned int ITipsBar_TypeDefinitionIndex = 20317;
 
 	class ITipsBar
 	{

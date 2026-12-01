@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/Task.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_CONDITIONAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDE2BD0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_CONDITIONAL__CTOR_OFFSET UNITYSDK_OFFSET(0x215438F0)
 
 namespace BehaviorDesigner::Runtime::Tasks
 {
-	inline static constexpr unsigned int Conditional_TypeDefinitionIndex = 33541;
+	inline static constexpr unsigned int Conditional_TypeDefinitionIndex = 34449;
 
 	class Conditional : public ::BehaviorDesigner::Runtime::Tasks::Task
 	{

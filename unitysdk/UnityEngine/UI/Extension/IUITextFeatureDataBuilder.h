@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int IUITextFeatureDataBuilder_TypeDefinitionIndex = 56554;
+	inline static constexpr unsigned int IUITextFeatureDataBuilder_TypeDefinitionIndex = 94607;
 
 	class IUITextFeatureDataBuilder
 	{

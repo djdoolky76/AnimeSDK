@@ -1,0 +1,61 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class IDOALOFCBFG;
+class KOGFHPBHJLL;
+class MMBBJPKNCOJ;
+namespace MoleMole { class UIHollowChessboard3DModelController; }
+
+#define AIBGLDKCOKM_APNOPDLLKKA_OFFSET UNITYSDK_OFFSET(0x146B4270)
+#define AIBGLDKCOKM_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x146B4580)
+#define AIBGLDKCOKM_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x146B3FC0)
+#define AIBGLDKCOKM_IGDCEDFOCBJ_OFFSET UNITYSDK_OFFSET(0x146B4610)
+#define AIBGLDKCOKM_MKGPILMNMEJ_OFFSET UNITYSDK_OFFSET(0x146B46A0)
+#define AIBGLDKCOKM_OLDCBGGGNCD_OFFSET UNITYSDK_OFFSET(0x146B4520)
+#define AIBGLDKCOKM__CTOR_OFFSET UNITYSDK_OFFSET(0x146B3FA0)
+
+inline static constexpr unsigned int AIBGLDKCOKM_TypeDefinitionIndex = 83780;
+
+class AIBGLDKCOKM
+{
+public:
+	::IDOALOFCBFG* MBPGAGMIHLG; // 0x30
+	::MoleMole::UIHollowChessboard3DModelController* KJKEJDAHANN; // 0x38
+	::System::Double KHBFPFOJDJC; // 0x40
+	::System::Single HFHDJBBMPMH; // 0x48
+
+	::System::Void _ctor(::KOGFHPBHJLL* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KOGFHPBHJLL*))((::PBYTE)hIl2Cpp + AIBGLDKCOKM__CTOR_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + AIBGLDKCOKM_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void APNOPDLLKKA(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + AIBGLDKCOKM_APNOPDLLKKA_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void OLDCBGGGNCD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AIBGLDKCOKM_OLDCBGGGNCD_OFFSET))(this);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + AIBGLDKCOKM_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void IGDCEDFOCBJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AIBGLDKCOKM_IGDCEDFOCBJ_OFFSET))(this);
+	}
+
+	::System::Void MKGPILMNMEJ(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + AIBGLDKCOKM_MKGPILMNMEJ_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

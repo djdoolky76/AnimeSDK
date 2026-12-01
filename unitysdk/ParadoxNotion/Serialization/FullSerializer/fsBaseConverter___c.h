@@ -6,24 +6,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSBASECONVERTER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E96A620)
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSBASECONVERTER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E96A660)
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSBASECONVERTER___C__FAILEXPECTEDTYPE_B__6_0_OFFSET UNITYSDK_OFFSET(0x1E96A670)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSBASECONVERTER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x200B2360)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSBASECONVERTER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x200B23A0)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSBASECONVERTER___C__FAILEXPECTEDTYPE_B__6_0_OFFSET UNITYSDK_OFFSET(0x200B23B0)
 
 namespace ParadoxNotion::Serialization::FullSerializer
 {
-	inline static constexpr unsigned int fsBaseConverter___c_TypeDefinitionIndex = 30942;
+	inline static constexpr unsigned int fsBaseConverter___c_TypeDefinitionIndex = 30633;
 
 	class fsBaseConverter___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(fsBaseConverter___c_TypeDefinitionIndex)->GetStaticField(0x27230);
-		}
 		static ::System::Func_2<::ParadoxNotion::Serialization::FullSerializer::fsDataType, ::System::String*>** StaticGet___9__6_0()
 		{
-			return (::System::Func_2<::ParadoxNotion::Serialization::FullSerializer::fsDataType, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(fsBaseConverter___c_TypeDefinitionIndex)->GetStaticField(0x27238);
+			return (::System::Func_2<::ParadoxNotion::Serialization::FullSerializer::fsDataType, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(fsBaseConverter___c_TypeDefinitionIndex)->GetStaticField(0x282B0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(fsBaseConverter___c_TypeDefinitionIndex)->GetStaticField(0x282B8);
 		}
 
 		static ::System::Void _cctor()

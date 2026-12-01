@@ -5,11 +5,11 @@
 namespace MoleMole { class ItemRarityBgColor; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_ITEMRARITYCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1432F5C0)
+#define MOLEMOLE_ITEMRARITYCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x13198F00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ItemRarityConfigs_TypeDefinitionIndex = 42948;
+	inline static constexpr unsigned int ItemRarityConfigs_TypeDefinitionIndex = 70123;
 
 	class ItemRarityConfigs : public ::System::Object
 	{

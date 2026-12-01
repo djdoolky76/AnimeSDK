@@ -4,22 +4,22 @@
 
 namespace FluffyUnderware::Curvy::ThirdParty::LibTessDotNet { class MeshUtils_Edge; }
 
-#define FLUFFYUNDERWARE_CURVY_THIRDPARTY_LIBTESSDOTNET_TESS_ACTIVEREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3BA8E0)
+#define FLUFFYUNDERWARE_CURVY_THIRDPARTY_LIBTESSDOTNET_TESS_ACTIVEREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x20A7C9D0)
 
 namespace FluffyUnderware::Curvy::ThirdParty::LibTessDotNet
 {
-	inline static constexpr unsigned int Tess_ActiveRegion_TypeDefinitionIndex = 28479;
+	inline static constexpr unsigned int Tess_ActiveRegion_TypeDefinitionIndex = 29375;
 
 	class Tess_ActiveRegion : public ::System::Object
 	{
 	public:
-		::FluffyUnderware::Curvy::ThirdParty::LibTessDotNet::MeshUtils_Edge* _eUp; // 0x10
-		::System::Object* _nodeUp; // 0x18
-		::System::Int32 _windingNumber; // 0x20
-		::System::Boolean _inside; // 0x24
-		::System::Boolean _fixUpperEdge; // 0x25
-		::System::Boolean _dirty; // 0x26
-		::System::Boolean _sentinel; // 0x27
+		::System::Object* _nodeUp; // 0x10
+		::FluffyUnderware::Curvy::ThirdParty::LibTessDotNet::MeshUtils_Edge* _eUp; // 0x18
+		::System::Boolean _fixUpperEdge; // 0x20
+		::System::Boolean _dirty; // 0x21
+		::System::Boolean _sentinel; // 0x22
+		::System::Boolean _inside; // 0x23
+		::System::Int32 _windingNumber; // 0x24
 
 		::System::Void _ctor()
 		{

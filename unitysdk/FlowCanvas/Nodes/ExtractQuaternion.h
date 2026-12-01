@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_EXTRACTQUATERNION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E3F24D0)
-#define FLOWCANVAS_NODES_EXTRACTQUATERNION__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3F25E0)
+#define FLOWCANVAS_NODES_EXTRACTQUATERNION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1FA601A0)
+#define FLOWCANVAS_NODES_EXTRACTQUATERNION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA602B0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractQuaternion_TypeDefinitionIndex = 29827;
+	inline static constexpr unsigned int ExtractQuaternion_TypeDefinitionIndex = 31137;
 
 	class ExtractQuaternion
 	{

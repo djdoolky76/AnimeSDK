@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIGeneralTipsPopWindowController; }
 
-#define MOLEMOLE_UIROLESELECTPAGECONTROLLER___C__DISPLAYCLASS92_1__CTOR_OFFSET UNITYSDK_OFFSET(0x14CC7070)
-#define MOLEMOLE_UIROLESELECTPAGECONTROLLER___C__DISPLAYCLASS92_1__ONTOGGLEUPGRADEBTN_B__1_OFFSET UNITYSDK_OFFSET(0x14CC7080)
+#define MOLEMOLE_UIROLESELECTPAGECONTROLLER___C__DISPLAYCLASS92_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1581F680)
+#define MOLEMOLE_UIROLESELECTPAGECONTROLLER___C__DISPLAYCLASS92_1__ONTOGGLEUPGRADEBTN_B__1_OFFSET UNITYSDK_OFFSET(0x1581F690)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleSelectPageController___c__DisplayClass92_1_TypeDefinitionIndex = 59213;
+	inline static constexpr unsigned int UIRoleSelectPageController___c__DisplayClass92_1_TypeDefinitionIndex = 89567;
 
 	template <typename T>
 	class UIRoleSelectPageController___c__DisplayClass92_1 : public ::System::Object

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define ONAGER_FXMESH_FXMESHSETTINGS_POLARCOORDS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x99FB90)
-#define ONAGER_FXMESH_FXMESHSETTINGS_POLARCOORDS__CTOR_OFFSET UNITYSDK_OFFSET(0x2E4140)
+#define ONAGER_FXMESH_FXMESHSETTINGS_POLARCOORDS_TOSTRING_OFFSET UNITYSDK_OFFSET(0xA241D0)
+#define ONAGER_FXMESH_FXMESHSETTINGS_POLARCOORDS__CTOR_OFFSET UNITYSDK_OFFSET(0x30B7E0)
 
 namespace Onager::FXMesh
 {
-	inline static constexpr unsigned int FXMeshSettings_PolarCoords_TypeDefinitionIndex = 36716;
+	inline static constexpr unsigned int FXMeshSettings_PolarCoords_TypeDefinitionIndex = 37634;
 
 	struct alignas(4) FXMeshSettings_PolarCoords
 	{

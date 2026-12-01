@@ -8,12 +8,12 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOINPUTACTIONCONFIG_GETLISTENINPUTACTIONEVENTS_OFFSET UNITYSDK_OFFSET(0x14699550)
-#define MOLEMOLE_MONOINPUTACTIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x146995E0)
+#define MOLEMOLE_MONOINPUTACTIONCONFIG_GETLISTENINPUTACTIONEVENTS_OFFSET UNITYSDK_OFFSET(0x164B4990)
+#define MOLEMOLE_MONOINPUTACTIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x164B4A20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoInputActionConfig_TypeDefinitionIndex = 67010;
+	inline static constexpr unsigned int MonoInputActionConfig_TypeDefinitionIndex = 92129;
 
 	class MonoInputActionConfig : public ::UnityEngine::MonoBehaviour
 	{
@@ -29,9 +29,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINPUTACTIONCONFIG__CTOR_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::MoleMole::InputActionEvent>* GetListenInputActionEvents(::MoleMole::EUILayoutPlatform GDLOCGDAJGL)
+		::System::Collections::Generic::List_1<::MoleMole::InputActionEvent>* GetListenInputActionEvents(::MoleMole::EUILayoutPlatform LMECNDPAGAN)
 		{
-			return ((::System::Collections::Generic::List_1<::MoleMole::InputActionEvent>*(*)(::PVOID, ::MoleMole::EUILayoutPlatform))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINPUTACTIONCONFIG_GETLISTENINPUTACTIONEVENTS_OFFSET))(this, GDLOCGDAJGL);
+			return ((::System::Collections::Generic::List_1<::MoleMole::InputActionEvent>*(*)(::PVOID, ::MoleMole::EUILayoutPlatform))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOINPUTACTIONCONFIG_GETLISTENINPUTACTIONEVENTS_OFFSET))(this, LMECNDPAGAN);
 		}
 	};
 }

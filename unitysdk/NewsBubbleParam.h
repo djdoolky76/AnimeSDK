@@ -6,11 +6,11 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define NEWSBUBBLEPARAM_GETOTHERLANGUAGEDEFAULTFONTSIZE_OFFSET UNITYSDK_OFFSET(0xFD46BE0)
-#define NEWSBUBBLEPARAM_GETOTHERLANGUAGETHREELINEFONTSIZE_OFFSET UNITYSDK_OFFSET(0xFD46AF0)
-#define NEWSBUBBLEPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0xFD46CD0)
+#define NEWSBUBBLEPARAM_GETOTHERLANGUAGEDEFAULTFONTSIZE_OFFSET UNITYSDK_OFFSET(0x1205B0B0)
+#define NEWSBUBBLEPARAM_GETOTHERLANGUAGETHREELINEFONTSIZE_OFFSET UNITYSDK_OFFSET(0x1205AFC0)
+#define NEWSBUBBLEPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1205B1A0)
 
-inline static constexpr unsigned int NewsBubbleParam_TypeDefinitionIndex = 61464;
+inline static constexpr unsigned int NewsBubbleParam_TypeDefinitionIndex = 91901;
 
 class NewsBubbleParam : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 {

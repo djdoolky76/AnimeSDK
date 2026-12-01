@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class JELNECMCEIO;
+class KBNMCFKPPDC;
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_GENERALQUESTPREUNLOCKCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8F7E30)
+#define MOLEMOLE_GENERALQUESTPREUNLOCKCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B933370)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GeneralQuestPreUnlockContext_TypeDefinitionIndex = 82574;
+	inline static constexpr unsigned int GeneralQuestPreUnlockContext_TypeDefinitionIndex = 57941;
 
 	class GeneralQuestPreUnlockContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JELNECMCEIO* data; // 0x28
-		::System::Action_1<::System::Boolean>* requestResult; // 0x30
+		::System::Action_1<::System::Boolean>* requestResult; // 0x28
+		::KBNMCFKPPDC* data; // 0x30
 
 		::System::Void _ctor()
 		{

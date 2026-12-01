@@ -3,15 +3,15 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int BakedPointShadowCubemapFace_TypeDefinitionIndex = 26162;
+	inline static constexpr unsigned int BakedPointShadowCubemapFace_TypeDefinitionIndex = 28161;
 
 	enum class BakedPointShadowCubemapFace : ::System::Int32
 	{
-		NegativeY = 3,
-		NegativeZ = 5,
-		PositiveZ = 4,
 		NegativeX = 1,
 		PositiveY = 2,
 		PositiveX = 0,
+		PositiveZ = 4,
+		NegativeY = 3,
+		NegativeZ = 5,
 	};
 }

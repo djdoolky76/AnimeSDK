@@ -5,25 +5,25 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_FANCOLLISIONWITHHEIGHTDETECT_ATTACHPATTERNMETHOD_OFFSET UNITYSDK_OFFSET(0x11EA3880)
-#define MOLEMOLE_CONFIG_FANCOLLISIONWITHHEIGHTDETECT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x11EA3810)
-#define MOLEMOLE_CONFIG_FANCOLLISIONWITHHEIGHTDETECT__CTOR_OFFSET UNITYSDK_OFFSET(0x11EA3780)
-#define MOLEMOLE_CONFIG_FANCOLLISIONWITHHEIGHTDETECT___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x11EA3940)
+#define MOLEMOLE_CONFIG_FANCOLLISIONWITHHEIGHTDETECT_ATTACHPATTERNMETHOD_OFFSET UNITYSDK_OFFSET(0x1DCB1220)
+#define MOLEMOLE_CONFIG_FANCOLLISIONWITHHEIGHTDETECT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1DCB11B0)
+#define MOLEMOLE_CONFIG_FANCOLLISIONWITHHEIGHTDETECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB1120)
+#define MOLEMOLE_CONFIG_FANCOLLISIONWITHHEIGHTDETECT___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1DCB12E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int FanCollisionWithHeightDetect_TypeDefinitionIndex = 63582;
+	inline static constexpr unsigned int FanCollisionWithHeightDetect_TypeDefinitionIndex = 60154;
 
 	class FanCollisionWithHeightDetect : public ::MoleMole::Config::CollisionDetect
 	{
 	public:
-		::System::Single InvalidAngle; // 0x80
+		::System::Single InvalidRadius; // 0x80
 		::System::Single FanAngle; // 0x84
-		::System::Single Height; // 0x88
-		::MoleMole::Config::FanCollisionWithHeightDetect_FanFollowAtkDirType FollowAtkDirType; // 0x8C
-		::System::Single Radius; // 0x90
-		::System::Single InvalidRadius; // 0x94
-		::System::Int32 numberOfRays; // 0x98
+		::System::Int32 numberOfRays; // 0x88
+		::System::Single Radius; // 0x8C
+		::MoleMole::Config::FanCollisionWithHeightDetect_FanFollowAtkDirType FollowAtkDirType; // 0x90
+		::System::Single InvalidAngle; // 0x94
+		::System::Single Height; // 0x98
 
 		::System::Void _ctor()
 		{

@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CAMERAS_OVERRIDEOVERSHOULDERCAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18B7C840)
+#define MOLEMOLE_CAMERAS_OVERRIDEOVERSHOULDERCAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18C8A7B0)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int OverrideOverShoulderCameraConfig_TypeDefinitionIndex = 62610;
+	inline static constexpr unsigned int OverrideOverShoulderCameraConfig_TypeDefinitionIndex = 42318;
 
 	class OverrideOverShoulderCameraConfig : public ::System::Object
 	{

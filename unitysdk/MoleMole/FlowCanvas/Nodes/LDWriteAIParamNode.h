@@ -6,12 +6,12 @@ namespace MoleMole::Battle { class Entity; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDWRITEAIPARAMNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x11912070)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDWRITEAIPARAMNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x119122D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDWRITEAIPARAMNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x16E50D60)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDWRITEAIPARAMNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E50FC0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDWriteAIParamNode_TypeDefinitionIndex = 77946;
+	inline static constexpr unsigned int LDWriteAIParamNode_TypeDefinitionIndex = 75275;
 
 	class LDWriteAIParamNode
 	{

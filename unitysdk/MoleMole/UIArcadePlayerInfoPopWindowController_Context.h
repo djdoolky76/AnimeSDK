@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class KFLANJDIOCN;
+class LONDGCOMIIM;
 namespace MoleMole { class UIGeneralToggleWidgetController_OnClickCallback; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIARCADEPLAYERINFOPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0EC1B0)
+#define MOLEMOLE_UIARCADEPLAYERINFOPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C641A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadePlayerInfoPopWindowController_Context_TypeDefinitionIndex = 85406;
+	inline static constexpr unsigned int UIArcadePlayerInfoPopWindowController_Context_TypeDefinitionIndex = 86874;
 
 	class UIArcadePlayerInfoPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::MoleMole::UIGeneralToggleWidgetController_OnClickCallback* ShowPlayerNameCallback; // 0x28
-		::System::Collections::Generic::List_1<::KFLANJDIOCN*>* playerInfoList; // 0x30
-		::System::Boolean ShowPlayerName; // 0x38
-		::System::Boolean DefaultShowPlayerName; // 0x39
+		::System::Collections::Generic::List_1<::LONDGCOMIIM*>* playerInfoList; // 0x28
+		::MoleMole::UIGeneralToggleWidgetController_OnClickCallback* ShowPlayerNameCallback; // 0x30
+		::System::Boolean DefaultShowPlayerName; // 0x38
+		::System::Boolean ShowPlayerName; // 0x39
 
 		::System::Void _ctor()
 		{

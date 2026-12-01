@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FBFOGCLIHLL.h"
+#include "unitysdk/System/Object.h"
+
+#define KCFFCKCDBGD_NFABNJJJANA_COMPARE_OFFSET UNITYSDK_OFFSET(0xFF21D70)
+#define KCFFCKCDBGD_NFABNJJJANA_EHLPJLFJCGB_OFFSET UNITYSDK_OFFSET(0xFF21E90)
+#define KCFFCKCDBGD_NFABNJJJANA__CTOR_OFFSET UNITYSDK_OFFSET(0xFF21EB0)
+
+inline static constexpr unsigned int KCFFCKCDBGD_NFABNJJJANA_TypeDefinitionIndex = 90975;
+
+class KCFFCKCDBGD_NFABNJJJANA : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KCFFCKCDBGD_NFABNJJJANA__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 Compare(::FBFOGCLIHLL PCFDCCAFEGO, ::FBFOGCLIHLL MDIDIAOPKEI)
+	{
+		return ((::System::Int32(*)(::PVOID, ::FBFOGCLIHLL, ::FBFOGCLIHLL))((::PBYTE)hIl2Cpp + KCFFCKCDBGD_NFABNJJJANA_COMPARE_OFFSET))(this, PCFDCCAFEGO, MDIDIAOPKEI);
+	}
+
+	static ::System::Int32 EHLPJLFJCGB(::FBFOGCLIHLL HNKPIJBBEMN)
+	{
+		return ((::System::Int32(*)(::FBFOGCLIHLL))((::PBYTE)hIl2Cpp + KCFFCKCDBGD_NFABNJJJANA_EHLPJLFJCGB_OFFSET))(HNKPIJBBEMN);
+	}
+};

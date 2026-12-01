@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/MonoSceneObjectBase.h"
 
-#define MOLEMOLE_MONOMAINCITYOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A91C920)
+#define MOLEMOLE_MONOMAINCITYOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x18CF3A50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMainCityObject_TypeDefinitionIndex = 88721;
+	inline static constexpr unsigned int MonoMainCityObject_TypeDefinitionIndex = 55909;
 
 	class MonoMainCityObject : public ::MoleMole::MonoSceneObjectBase
 	{
 	public:
-		::System::Int32 TemplateID; // 0x38
+		::System::Int32 TemplateID; // 0x30
 
 		::System::Void _ctor()
 		{

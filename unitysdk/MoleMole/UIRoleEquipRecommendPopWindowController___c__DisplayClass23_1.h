@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIRecommendTypeRandPropertyRowWidgetController; }
 
-#define MOLEMOLE_UIROLEEQUIPRECOMMENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS23_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17BE29B0)
-#define MOLEMOLE_UIROLEEQUIPRECOMMENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS23_1__REFRESHRANDPROPERTYFILTERITEMS_B__2_OFFSET UNITYSDK_OFFSET(0x17BE29C0)
+#define MOLEMOLE_UIROLEEQUIPRECOMMENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS23_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18FCFD70)
+#define MOLEMOLE_UIROLEEQUIPRECOMMENDPOPWINDOWCONTROLLER___C__DISPLAYCLASS23_1__REFRESHRANDPROPERTYFILTERITEMS_B__2_OFFSET UNITYSDK_OFFSET(0x18FCFD80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleEquipRecommendPopWindowController___c__DisplayClass23_1_TypeDefinitionIndex = 65595;
+	inline static constexpr unsigned int UIRoleEquipRecommendPopWindowController___c__DisplayClass23_1_TypeDefinitionIndex = 61611;
 
 	template <typename T>
 	class UIRoleEquipRecommendPopWindowController___c__DisplayClass23_1 : public ::System::Object

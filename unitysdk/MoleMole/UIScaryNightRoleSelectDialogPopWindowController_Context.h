@@ -4,11 +4,11 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UISCARYNIGHTROLESELECTDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1889BE70)
+#define MOLEMOLE_UISCARYNIGHTROLESELECTDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA4FA50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightRoleSelectDialogPopWindowController_Context_TypeDefinitionIndex = 42722;
+	inline static constexpr unsigned int UIScaryNightRoleSelectDialogPopWindowController_Context_TypeDefinitionIndex = 60810;
 
 	class UIScaryNightRoleSelectDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MS_INTERNAL_XML_XPATH_ASTNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0424E0)
+#define MS_INTERNAL_XML_XPATH_ASTNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x206E1250)
 
 namespace MS::Internal::Xml::XPath
 {

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputBinding_MatchOptions_TypeDefinitionIndex = 31644;
+	inline static constexpr unsigned int InputBinding_MatchOptions_TypeDefinitionIndex = 32552;
 
 	enum class InputBinding_MatchOptions : ::System::Int32
 	{

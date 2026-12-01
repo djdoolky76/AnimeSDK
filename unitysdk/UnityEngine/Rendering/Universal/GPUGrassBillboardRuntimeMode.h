@@ -3,12 +3,12 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GPUGrassBillboardRuntimeMode_TypeDefinitionIndex = 26640;
+	inline static constexpr unsigned int GPUGrassBillboardRuntimeMode_TypeDefinitionIndex = 27625;
 
 	enum class GPUGrassBillboardRuntimeMode : ::System::Int32
 	{
 		ProxyBillboard = 0,
-		MergedMesh = 1,
 		BothForDebug = 2,
+		MergedMesh = 1,
 	};
 }

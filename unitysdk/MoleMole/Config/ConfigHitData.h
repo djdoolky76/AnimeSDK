@@ -7,37 +7,37 @@
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class FKNIEPCILLG;
+class LODKMMPEDHL;
 namespace MoleMole::Config { class ConfigMovementStateControl; }
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGHITDATA_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1A02DA60)
-#define MOLEMOLE_CONFIG_CONFIGHITDATA_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1A02C730)
-#define MOLEMOLE_CONFIG_CONFIGHITDATA_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1A02DAC0)
-#define MOLEMOLE_CONFIG_CONFIGHITDATA_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1A02C7B0)
-#define MOLEMOLE_CONFIG_CONFIGHITDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A02DF10)
+#define MOLEMOLE_CONFIG_CONFIGHITDATA_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x18CA7330)
+#define MOLEMOLE_CONFIG_CONFIGHITDATA_FROMFLX_OFFSET UNITYSDK_OFFSET(0x18CA6000)
+#define MOLEMOLE_CONFIG_CONFIGHITDATA_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x18CA7390)
+#define MOLEMOLE_CONFIG_CONFIGHITDATA_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x18CA6080)
+#define MOLEMOLE_CONFIG_CONFIGHITDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18CA77E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHitData_TypeDefinitionIndex = 88993;
+	inline static constexpr unsigned int ConfigHitData_TypeDefinitionIndex = 59621;
 
 	class ConfigHitData : public ::System::Object
 	{
 	public:
-		::MoleMole::Config::ConfigMovementStateControl* MovementControl; // 0x10
+		::UnityEngine::AnimationCurve* CurveX; // 0x10
 		::System::String* AttackeeCenterAttachPoint; // 0x18
-		::UnityEngine::AnimationCurve* CurveZ; // 0x20
-		::System::String* AttackerCenterAttachPoint; // 0x28
+		::MoleMole::Config::ConfigMovementStateControl* MovementControl; // 0x20
+		::UnityEngine::AnimationCurve* CurveZ; // 0x28
 		::System::String* CustomCurveKey; // 0x30
-		::UnityEngine::AnimationCurve* CurveX; // 0x38
-		::UnityEngine::AnimationCurve* CurveY; // 0x40
-		::System::Single ImpactRadius; // 0x48
-		::MoleMole::Config::DissipationMode DissipationMode; // 0x4C
-		::MoleMole::Config::RetreatDecayDistanceType DistanceType; // 0x50
-		::System::Single DissipationDistance; // 0x54
-		::System::Single Duration; // 0x58
-		::UnityEngine::Vector3 Velocity; // 0x5C
+		::UnityEngine::AnimationCurve* CurveY; // 0x38
+		::System::String* AttackerCenterAttachPoint; // 0x40
+		::UnityEngine::Vector3 Velocity; // 0x48
+		::System::Single Duration; // 0x54
+		::System::Single DissipationDistance; // 0x58
+		::System::Single ImpactRadius; // 0x5C
+		::MoleMole::Config::DissipationMode DissipationMode; // 0x60
+		::MoleMole::Config::RetreatDecayDistanceType DistanceType; // 0x64
 
 		::System::Void _ctor()
 		{
@@ -54,14 +54,14 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHITDATA_INTERNALFROMFLX_OFFSET))(this, node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHITDATA_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHITDATA_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHITDATA_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHITDATA_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 	};
 }

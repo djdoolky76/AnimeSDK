@@ -5,12 +5,12 @@
 
 namespace System::Threading { class ReaderWriterLock; }
 
-#define PIPELINECAMERA_SCOPEDREADLOCK_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x84A590)
-#define PIPELINECAMERA_SCOPEDREADLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x84A4C0)
+#define PIPELINECAMERA_SCOPEDREADLOCK_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x8CCCA0)
+#define PIPELINECAMERA_SCOPEDREADLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x8CCBD0)
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int ScopedReadLock_TypeDefinitionIndex = 36357;
+	inline static constexpr unsigned int ScopedReadLock_TypeDefinitionIndex = 37275;
 
 	struct alignas(8) ScopedReadLock
 	{

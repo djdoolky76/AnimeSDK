@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NCDBOLPGMJP.h"
+
+class EBCLJGKEICM;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+namespace MoleMole { class UIGeneralBtn03WidgetController; }
+template <typename T> class DKHLMKMHCDN_1;
+
+#define MABHPCPLGAP_JJEOKOOPMPI_DGOHMKCPNHO_OFFSET UNITYSDK_OFFSET(0x15F3DB70)
+#define MABHPCPLGAP_JJEOKOOPMPI_ELHLFPMHFHK_OFFSET UNITYSDK_OFFSET(0x15F3DB80)
+#define MABHPCPLGAP_JJEOKOOPMPI_GBHJDIMGLIJ_OFFSET UNITYSDK_OFFSET(0x15F3DB60)
+#define MABHPCPLGAP_JJEOKOOPMPI_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x15F3DAC0)
+#define MABHPCPLGAP_JJEOKOOPMPI_LPCHFCNIALG_OFFSET UNITYSDK_OFFSET(0x15F3DAB0)
+#define MABHPCPLGAP_JJEOKOOPMPI_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x15F3D9C0)
+#define MABHPCPLGAP_JJEOKOOPMPI_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x15F3D840)
+#define MABHPCPLGAP_JJEOKOOPMPI__CTOR_OFFSET UNITYSDK_OFFSET(0x15F3DAA0)
+
+inline static constexpr unsigned int MABHPCPLGAP_JJEOKOOPMPI_TypeDefinitionIndex = 90483;
+
+class MABHPCPLGAP_JJEOKOOPMPI : public ::NCDBOLPGMJP
+{
+public:
+	::EBCLJGKEICM* _HJDFGMHNICL_k__BackingField; // 0x18
+	::DKHLMKMHCDN_1<::MoleMole::UIGeneralBtn03WidgetController*>* _OPNDIOKKLCM_k__BackingField; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MABHPCPLGAP_JJEOKOOPMPI__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + MABHPCPLGAP_JJEOKOOPMPI_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::DKHLMKMHCDN_1<::MoleMole::UIGeneralBtn03WidgetController*>* LPCHFCNIALG()
+	{
+		return ((::DKHLMKMHCDN_1<::MoleMole::UIGeneralBtn03WidgetController*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MABHPCPLGAP_JJEOKOOPMPI_LPCHFCNIALG_OFFSET))(this);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MABHPCPLGAP_JJEOKOOPMPI_OOMHGIGLFKE_OFFSET))(this);
+	}
+
+	::System::Void HLFIANNEPJE(::LMFCMMCLHCM* JHCNJMPAMGC, ::MoleMole::UIControlCollection* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + MABHPCPLGAP_JJEOKOOPMPI_HLFIANNEPJE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::EBCLJGKEICM* GBHJDIMGLIJ()
+	{
+		return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + MABHPCPLGAP_JJEOKOOPMPI_GBHJDIMGLIJ_OFFSET))(this);
+	}
+
+	::System::Void DGOHMKCPNHO(::EBCLJGKEICM* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EBCLJGKEICM*))((::PBYTE)hIl2Cpp + MABHPCPLGAP_JJEOKOOPMPI_DGOHMKCPNHO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void ELHLFPMHFHK(::DKHLMKMHCDN_1<::MoleMole::UIGeneralBtn03WidgetController*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKHLMKMHCDN_1<::MoleMole::UIGeneralBtn03WidgetController*>*))((::PBYTE)hIl2Cpp + MABHPCPLGAP_JJEOKOOPMPI_ELHLFPMHFHK_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

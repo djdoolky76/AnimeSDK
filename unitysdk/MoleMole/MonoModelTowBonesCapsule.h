@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JDJFBGCAEOI.h"
+#include "unitysdk/EFJBKAGPMEA.h"
 #include "unitysdk/MoleMole/IMonoModelShapeElement.h"
-#include "unitysdk/MEAKCNLKBEJ.h"
+#include "unitysdk/EBFOFMAHGGK.h"
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOMODELTOWBONESCAPSULE_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x1A70D880)
-#define MOLEMOLE_MONOMODELTOWBONESCAPSULE_GET_SHAPE_OFFSET UNITYSDK_OFFSET(0x1A70D410)
-#define MOLEMOLE_MONOMODELTOWBONESCAPSULE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A70D890)
+#define MOLEMOLE_MONOMODELTOWBONESCAPSULE_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x134795D0)
+#define MOLEMOLE_MONOMODELTOWBONESCAPSULE_GET_SHAPE_OFFSET UNITYSDK_OFFSET(0x13479160)
+#define MOLEMOLE_MONOMODELTOWBONESCAPSULE__CTOR_OFFSET UNITYSDK_OFFSET(0x134795E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoModelTowBonesCapsule_TypeDefinitionIndex = 60629;
+	inline static constexpr unsigned int MonoModelTowBonesCapsule_TypeDefinitionIndex = 72730;
 
 	class MonoModelTowBonesCapsule : public ::MoleMole::IMonoModelShapeElement
 	{
@@ -22,21 +22,21 @@ namespace MoleMole
 		::System::Single startBoneOffset; // 0x20
 		::System::Single endBoneOffset; // 0x24
 		::System::Single radius; // 0x28
-		::JDJFBGCAEOI flag; // 0x2C
+		::EFJBKAGPMEA flag; // 0x2C
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMODELTOWBONESCAPSULE__CTOR_OFFSET))(this);
 		}
 
-		::MEAKCNLKBEJ get_Shape()
+		::EBFOFMAHGGK get_Shape()
 		{
-			return ((::MEAKCNLKBEJ(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMODELTOWBONESCAPSULE_GET_SHAPE_OFFSET))(this);
+			return ((::EBFOFMAHGGK(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMODELTOWBONESCAPSULE_GET_SHAPE_OFFSET))(this);
 		}
 
-		::JDJFBGCAEOI get_Flag()
+		::EFJBKAGPMEA get_Flag()
 		{
-			return ((::JDJFBGCAEOI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMODELTOWBONESCAPSULE_GET_FLAG_OFFSET))(this);
+			return ((::EFJBKAGPMEA(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOMODELTOWBONESCAPSULE_GET_FLAG_OFFSET))(this);
 		}
 	};
 }

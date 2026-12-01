@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int IAlertDialog_TypeDefinitionIndex = 19738;
+	inline static constexpr unsigned int IAlertDialog_TypeDefinitionIndex = 20316;
 
 	class IAlertDialog
 	{

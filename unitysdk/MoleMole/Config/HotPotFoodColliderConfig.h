@@ -9,14 +9,14 @@ namespace UnityEngine { class Collider2D; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::UI { class Image; }
 
-#define MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_CMDPHEIIONJ_OFFSET UNITYSDK_OFFSET(0x1278F7B0)
-#define MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_FEICAJAAMKD_OFFSET UNITYSDK_OFFSET(0x1278F730)
-#define MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_HAALDKADCLD_OFFSET UNITYSDK_OFFSET(0x127904D0)
-#define MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1278F720)
+#define MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_HCGGKHNJJCD_OFFSET UNITYSDK_OFFSET(0x1C14A320)
+#define MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_KCDJDJNOICN_OFFSET UNITYSDK_OFFSET(0x1C14B040)
+#define MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_PKJLBCFHNLN_OFFSET UNITYSDK_OFFSET(0x1C14B0C0)
+#define MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C14A310)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HotPotFoodColliderConfig_TypeDefinitionIndex = 53188;
+	inline static constexpr unsigned int HotPotFoodColliderConfig_TypeDefinitionIndex = 55150;
 
 	class HotPotFoodColliderConfig : public ::System::Object
 	{
@@ -36,19 +36,19 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG__CTOR_OFFSET))(this);
 		}
 
-		::UnityEngine::Vector2 FEICAJAAMKD()
+		::UnityEngine::Collider2D* HCGGKHNJJCD(::UnityEngine::GameObject* JBGHKHPNINF, ::UnityEngine::UI::Image* PIMANALKLIF)
 		{
-			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_FEICAJAAMKD_OFFSET))(this);
+			return ((::UnityEngine::Collider2D*(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::UI::Image*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_HCGGKHNJJCD_OFFSET))(this, JBGHKHPNINF, PIMANALKLIF);
 		}
 
-		::UnityEngine::Collider2D* CMDPHEIIONJ(::UnityEngine::GameObject* AGGGMHCKDNH, ::UnityEngine::UI::Image* CGJEBPGPIHO)
+		::UnityEngine::Vector2 KCDJDJNOICN()
 		{
-			return ((::UnityEngine::Collider2D*(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::UI::Image*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_CMDPHEIIONJ_OFFSET))(this, AGGGMHCKDNH, CGJEBPGPIHO);
+			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_KCDJDJNOICN_OFFSET))(this);
 		}
 
-		::UnityEngine::Collider2D* HAALDKADCLD(::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::UnityEngine::Collider2D* PKJLBCFHNLN(::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::UnityEngine::Collider2D*(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_HAALDKADCLD_OFFSET))(this, NJOAJLDJCCJ);
+			return ((::UnityEngine::Collider2D*(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_HOTPOTFOODCOLLIDERCONFIG_PKJLBCFHNLN_OFFSET))(this, GMMOMGHMCJI);
 		}
 	};
 }

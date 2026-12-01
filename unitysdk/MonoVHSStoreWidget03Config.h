@@ -4,9 +4,9 @@
 
 namespace System { class String; }
 
-#define MONOVHSSTOREWIDGET03CONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x170EEF50)
+#define MONOVHSSTOREWIDGET03CONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x193BCC10)
 
-inline static constexpr unsigned int MonoVHSStoreWidget03Config_TypeDefinitionIndex = 49776;
+inline static constexpr unsigned int MonoVHSStoreWidget03Config_TypeDefinitionIndex = 69122;
 
 class MonoVHSStoreWidget03Config : public ::UnityEngine::MonoBehaviour
 {

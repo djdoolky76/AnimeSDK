@@ -4,19 +4,19 @@
 #include "unitysdk/Foundation/Coroutine/CoroutineHandle.h"
 
 namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
-namespace UnityEngine { class CustomYieldInstruction; }
+namespace UnityEngine { class WWW; }
 
-#define FOUNDATION_COROUTINE_COROUTINEMANAGER___C__DISPLAYCLASS128_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C77C0)
-#define FOUNDATION_COROUTINE_COROUTINEMANAGER___C__DISPLAYCLASS128_0__WAITUNTILDONE_B__0_OFFSET UNITYSDK_OFFSET(0x1F9C77D0)
+#define FOUNDATION_COROUTINE_COROUTINEMANAGER___C__DISPLAYCLASS128_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20D5F580)
+#define FOUNDATION_COROUTINE_COROUTINEMANAGER___C__DISPLAYCLASS128_0__WAITUNTILDONE_B__0_OFFSET UNITYSDK_OFFSET(0x20D5F590)
 
 namespace Foundation::Coroutine
 {
-	inline static constexpr unsigned int CoroutineManager___c__DisplayClass128_0_TypeDefinitionIndex = 8541;
+	inline static constexpr unsigned int CoroutineManager___c__DisplayClass128_0_TypeDefinitionIndex = 8441;
 
 	class CoroutineManager___c__DisplayClass128_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::CustomYieldInstruction* operation; // 0x10
+		::UnityEngine::WWW* wwwObject; // 0x10
 
 		::System::Void _ctor()
 		{

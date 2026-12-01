@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int CompressionType_TypeDefinitionIndex = 7688;
+	inline static constexpr unsigned int CompressionType_TypeDefinitionIndex = 7693;
 
 	enum class CompressionType : ::System::Int32
 	{

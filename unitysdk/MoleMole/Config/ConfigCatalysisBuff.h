@@ -7,17 +7,17 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGCATALYSISBUFF__CTOR_OFFSET UNITYSDK_OFFSET(0x18B918A0)
+#define MOLEMOLE_CONFIG_CONFIGCATALYSISBUFF__CTOR_OFFSET UNITYSDK_OFFSET(0x18CA0D40)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCatalysisBuff_TypeDefinitionIndex = 87147;
+	inline static constexpr unsigned int ConfigCatalysisBuff_TypeDefinitionIndex = 64805;
 
 	class ConfigCatalysisBuff : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::MoleMole::Config::DamageElementType, ::System::Object*>* CatalyzeAOEAnimEvents; // 0x10
-		::System::Collections::Generic::HashSet_1<::MoleMole::Config::BuffGroupName>* CatalyzableBuffGroups; // 0x18
+		::System::Collections::Generic::HashSet_1<::MoleMole::Config::BuffGroupName>* CatalyzableBuffGroups; // 0x10
+		::System::Collections::Generic::Dictionary_2<::MoleMole::Config::DamageElementType, ::System::Object*>* CatalyzeAOEAnimEvents; // 0x18
 		::System::Collections::Generic::Dictionary_2<::MoleMole::Config::DamageElementType, ::System::Object*>* CatalyzeEffects; // 0x20
 
 		::System::Void _ctor()

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SHARE_CSTRINGGENERATOR_GETSTRING_OFFSET UNITYSDK_OFFSET(0x20072B20)
+#define SHARE_CSTRINGGENERATOR_GETSTRING_OFFSET UNITYSDK_OFFSET(0x1EB52690)
 
 namespace Share
 {
-	inline static constexpr unsigned int CStringGenerator_TypeDefinitionIndex = 11986;
+	inline static constexpr unsigned int CStringGenerator_TypeDefinitionIndex = 15175;
 
 	class CStringGenerator : public ::System::Object
 	{

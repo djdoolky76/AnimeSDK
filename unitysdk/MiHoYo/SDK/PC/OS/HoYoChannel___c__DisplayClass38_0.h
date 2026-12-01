@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNEL___C__DISPLAYCLASS38_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D346490)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNEL___C__DISPLAYCLASS38_0__SHOWSESSIONINVITE_B__0_OFFSET UNITYSDK_OFFSET(0x1D3464A0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNEL___C__DISPLAYCLASS38_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BF160)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNEL___C__DISPLAYCLASS38_0__SHOWSESSIONINVITE_B__0_OFFSET UNITYSDK_OFFSET(0x1E9BF170)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannel___c__DisplayClass38_0_TypeDefinitionIndex = 19782;
+	inline static constexpr unsigned int HoYoChannel___c__DisplayClass38_0_TypeDefinitionIndex = 20358;
 
 	class HoYoChannel___c__DisplayClass38_0 : public ::System::Object
 	{

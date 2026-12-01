@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK { class AccountModel; }
 namespace MiHoYo::SDK::Win { class GrantBindPhone; }
 
-#define MIHOYO_SDK_WIN_GRANTBINDPHONE___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D517590)
-#define MIHOYO_SDK_WIN_GRANTBINDPHONE___C__DISPLAYCLASS30_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1D5175A0)
+#define MIHOYO_SDK_WIN_GRANTBINDPHONE___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB23DE0)
+#define MIHOYO_SDK_WIN_GRANTBINDPHONE___C__DISPLAYCLASS30_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1EB23DF0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int GrantBindPhone___c__DisplayClass30_0_TypeDefinitionIndex = 20807;
+	inline static constexpr unsigned int GrantBindPhone___c__DisplayClass30_0_TypeDefinitionIndex = 21399;
 
 	class GrantBindPhone___c__DisplayClass30_0 : public ::System::Object
 	{

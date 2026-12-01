@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define NEWBEHAVIOURSCRIPT__CTOR_OFFSET UNITYSDK_OFFSET(0xFB391F0)
+#define NEWBEHAVIOURSCRIPT__CTOR_OFFSET UNITYSDK_OFFSET(0x12916F40)
 
-inline static constexpr unsigned int NewBehaviourScript_TypeDefinitionIndex = 71701;
+inline static constexpr unsigned int NewBehaviourScript_TypeDefinitionIndex = 69768;
 
 class NewBehaviourScript : public ::UnityEngine::MonoBehaviour
 {

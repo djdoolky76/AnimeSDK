@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Level/RatingType.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSMASHBRORATINGTHRESHOLDVALUE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1623AA90)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSMASHBRORATINGTHRESHOLDVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1623AD90)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSMASHBRORATINGTHRESHOLDVALUE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1342C8D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSMASHBRORATINGTHRESHOLDVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1342CC20)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSmashBroRatingThresholdValue_TypeDefinitionIndex = 70701;
+	inline static constexpr unsigned int LDSmashBroRatingThresholdValue_TypeDefinitionIndex = 61970;
 
 	class LDSmashBroRatingThresholdValue
 	{

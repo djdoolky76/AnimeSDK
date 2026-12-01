@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONONPCLOOKIKPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x12B72A90)
+#define MOLEMOLE_MONONPCLOOKIKPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x14F2B370)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoNpcLookIKParameter_TypeDefinitionIndex = 92540;
+	inline static constexpr unsigned int MonoNpcLookIKParameter_TypeDefinitionIndex = 47609;
 
 	class MonoNpcLookIKParameter : public ::UnityEngine::MonoBehaviour
 	{

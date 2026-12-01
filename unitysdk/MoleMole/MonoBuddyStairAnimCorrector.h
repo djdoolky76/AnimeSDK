@@ -6,53 +6,53 @@
 #include "unitysdk/UnityEngine/RaycastHit.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class CNJDEEHGMNN;
+class ENPNHEHGHJJ;
 namespace System { class String; }
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_AWAKE_OFFSET UNITYSDK_OFFSET(0x130E7430)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_DGILFDAFMKM_OFFSET UNITYSDK_OFFSET(0x130E81D0)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_EJPJAADBFNE_OFFSET UNITYSDK_OFFSET(0x130E9560)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_FIXANIMBONE_OFFSET UNITYSDK_OFFSET(0x130E8950)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_GETANIMATORINSTANCEID_OFFSET UNITYSDK_OFFSET(0x130E9BA0)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_HIBDDBLFPJA_OFFSET UNITYSDK_OFFSET(0x130E9A10)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ISANIMATORVISIBLE_OFFSET UNITYSDK_OFFSET(0x130E9C00)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_JPOLBPCHLHK_OFFSET UNITYSDK_OFFSET(0x130E9E10)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_LATEUPDATETHREADSAFE_OFFSET UNITYSDK_OFFSET(0x130E8CE0)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_LNMBAEJENCH_OFFSET UNITYSDK_OFFSET(0x130E9A90)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x130E7AB0)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x130E7860)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONENABLE_OFFSET UNITYSDK_OFFSET(0x130E7610)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONFIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x130E73F0)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONLATEUPDATE_OFFSET UNITYSDK_OFFSET(0x130E7C90)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_PHJEAJCFPJB_OFFSET UNITYSDK_OFFSET(0x130E8B20)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_PIELOOPAMHL_OFFSET UNITYSDK_OFFSET(0x130E88B0)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_SHOULDSKIP_OFFSET UNITYSDK_OFFSET(0x130E7B00)
-#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x130E9D80)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_AWAKE_OFFSET UNITYSDK_OFFSET(0x17D309A0)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_BKBMLBFKPOM_OFFSET UNITYSDK_OFFSET(0x17D32F80)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_FIXANIMBONE_OFFSET UNITYSDK_OFFSET(0x17D31EC0)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_GETANIMATORINSTANCEID_OFFSET UNITYSDK_OFFSET(0x17D33110)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ISANIMATORVISIBLE_OFFSET UNITYSDK_OFFSET(0x17D33170)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_JGEPEFFDNHD_OFFSET UNITYSDK_OFFSET(0x17D32090)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_LATEUPDATETHREADSAFE_OFFSET UNITYSDK_OFFSET(0x17D32250)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_MACKLEJAKIG_OFFSET UNITYSDK_OFFSET(0x17D33000)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_MALEEHAJHFA_OFFSET UNITYSDK_OFFSET(0x17D31740)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_MJJCFDJIMEM_OFFSET UNITYSDK_OFFSET(0x17D32AD0)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_NBOGFFKPEHN_OFFSET UNITYSDK_OFFSET(0x17D31E20)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_NKIBCEOBBIC_OFFSET UNITYSDK_OFFSET(0x17D33380)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x17D31020)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x17D30DD0)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONENABLE_OFFSET UNITYSDK_OFFSET(0x17D30B80)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONFIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x17D30960)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONLATEUPDATE_OFFSET UNITYSDK_OFFSET(0x17D31200)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_SHOULDSKIP_OFFSET UNITYSDK_OFFSET(0x17D31070)
+#define MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x17D332F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoBuddyStairAnimCorrector_TypeDefinitionIndex = 45969;
+	inline static constexpr unsigned int MonoBuddyStairAnimCorrector_TypeDefinitionIndex = 42167;
 
 	class MonoBuddyStairAnimCorrector : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Single* StaticGet_deltaTime()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(MonoBuddyStairAnimCorrector_TypeDefinitionIndex)->GetStaticField(0xB1A0);
-		}
-		static ::System::Int32* StaticGet_frameCount()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoBuddyStairAnimCorrector_TypeDefinitionIndex)->GetStaticField(0xB1A4);
-		}
 		static ::UnityEngine::PhysicsAnimatorInterpolation* StaticGet_interpolatePhysicsAnimator()
 		{
-			return (::UnityEngine::PhysicsAnimatorInterpolation*)Il2CppClass::FromTypeDefinitionIndex(MonoBuddyStairAnimCorrector_TypeDefinitionIndex)->GetStaticField(0xB1A8);
+			return (::UnityEngine::PhysicsAnimatorInterpolation*)Il2CppClass::FromTypeDefinitionIndex(MonoBuddyStairAnimCorrector_TypeDefinitionIndex)->GetStaticField(0xB3C0);
+		}
+		static ::System::Single* StaticGet_deltaTime()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(MonoBuddyStairAnimCorrector_TypeDefinitionIndex)->GetStaticField(0xB3C4);
 		}
 		static ::UnityEngine::PhysicsScene* StaticGet_physicsScene()
 		{
-			return (::UnityEngine::PhysicsScene*)Il2CppClass::FromTypeDefinitionIndex(MonoBuddyStairAnimCorrector_TypeDefinitionIndex)->GetStaticField(0xB1AC);
+			return (::UnityEngine::PhysicsScene*)Il2CppClass::FromTypeDefinitionIndex(MonoBuddyStairAnimCorrector_TypeDefinitionIndex)->GetStaticField(0xB3C8);
+		}
+		static ::System::Int32* StaticGet_frameCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoBuddyStairAnimCorrector_TypeDefinitionIndex)->GetStaticField(0xB3CC);
 		}
 		::UnityEngine::Transform* RootTransform; // 0x18
 		::UnityEngine::Transform* Pelvis; // 0x20
@@ -62,12 +62,12 @@ namespace MoleMole
 		::System::Single DampingHalfLife; // 0x38
 		::System::Single BubbyFootRadius; // 0x3C
 		::UnityEngine::Vector3 Offset; // 0x40
-		::System::Boolean MPHNHOIEMBF; // 0x4C
+		::System::Boolean LOKDAJJAPEO; // 0x4C
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Animator* FPGIEMNHLEF; // 0x50
-		::System::Single ANNCACIDEAC; // 0x58
+		::UnityEngine::Animator* BCMOKKOLMGA; // 0x50
+		::System::Single KKLJKFIDBGN; // 0x58
 		::System::Byte _padding1[0x4];
-		::Il2CppArray<::UnityEngine::RaycastHit>* KJLGLAIABIB; // 0x60
+		::Il2CppArray<::UnityEngine::RaycastHit>* AAEJJAADBHF; // 0x60
 
 		::System::Void _ctor()
 		{
@@ -109,14 +109,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ONLATEUPDATE_OFFSET))(this);
 		}
 
-		::System::Void FixAnimBone(::UnityEngine::Vector3 GHCJBAELHMG)
+		::System::Void FixAnimBone(::UnityEngine::Vector3 DLHILHIPLDI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_FIXANIMBONE_OFFSET))(this, GHCJBAELHMG);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_FIXANIMBONE_OFFSET))(this, DLHILHIPLDI);
 		}
 
-		::System::Void LateUpdateThreadSafe(::CNJDEEHGMNN* OBKICKGGFEO)
+		::System::Void LateUpdateThreadSafe(::ENPNHEHGHJJ* EHLAHINFIOF)
 		{
-			return ((::System::Void(*)(::PVOID, ::CNJDEEHGMNN*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_LATEUPDATETHREADSAFE_OFFSET))(this, OBKICKGGFEO);
+			return ((::System::Void(*)(::PVOID, ::ENPNHEHGHJJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_LATEUPDATETHREADSAFE_OFFSET))(this, EHLAHINFIOF);
 		}
 
 		::System::Int32 GetAnimatorInstanceId()
@@ -129,39 +129,39 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_ISANIMATORVISIBLE_OFFSET))(this);
 		}
 
-		::System::Single PIELOOPAMHL(::System::Single MJODFDBNJIP, ::System::Single BOEJJMLJEDP, ::System::Single PBCAAADNEPK)
+		::UnityEngine::RaycastHit MALEEHAJHFA(::UnityEngine::Vector3 JFAIHMOFIDD, ::UnityEngine::Vector3 DLKFGBDLMKG, ::UnityEngine::Vector3 AEGJACPEOBI, ::System::Boolean& JGOEIEPOBLM)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_PIELOOPAMHL_OFFSET))(this, MJODFDBNJIP, BOEJJMLJEDP, PBCAAADNEPK);
+			return ((::UnityEngine::RaycastHit(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Boolean&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_MALEEHAJHFA_OFFSET))(this, JFAIHMOFIDD, DLKFGBDLMKG, AEGJACPEOBI, JGOEIEPOBLM);
 		}
 
-		::UnityEngine::RaycastHit EJPJAADBFNE(::UnityEngine::Vector3 EIIDOADGOIF, ::UnityEngine::Vector3 DAAEHEHLLLD, ::UnityEngine::Vector3 KBHFBLJPFJH, ::System::Boolean& JOFMKKJDJGJ, ::System::Int32 FDPLLMAKMHH)
+		static ::System::Void NKIBCEOBBIC()
 		{
-			return ((::UnityEngine::RaycastHit(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Boolean&, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_EJPJAADBFNE_OFFSET))(this, EIIDOADGOIF, DAAEHEHLLLD, KBHFBLJPFJH, JOFMKKJDJGJ, FDPLLMAKMHH);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_NKIBCEOBBIC_OFFSET))();
 		}
 
-		static ::System::Boolean LNMBAEJENCH(::UnityEngine::Vector3 EJCBEJMGFAJ, ::UnityEngine::Vector3 EBFCACIEKBC)
+		::System::Single NBOGFFKPEHN(::System::Single ENIMNEAAHJB, ::System::Single FDAPNEPCFHL, ::System::Single HILCHFMJCHO)
 		{
-			return ((::System::Boolean(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_LNMBAEJENCH_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::System::Single(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_NBOGFFKPEHN_OFFSET))(this, ENIMNEAAHJB, FDAPNEPCFHL, HILCHFMJCHO);
 		}
 
-		static ::System::Void HIBDDBLFPJA(::CNJDEEHGMNN* OBKICKGGFEO, ::UnityEngine::Vector3 BOGPAHGJOJK)
+		static ::System::Void BKBMLBFKPOM(::ENPNHEHGHJJ* EHLAHINFIOF, ::UnityEngine::Vector3 FEFLDILBLMD)
 		{
-			return ((::System::Void(*)(::CNJDEEHGMNN*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_HIBDDBLFPJA_OFFSET))(OBKICKGGFEO, BOGPAHGJOJK);
+			return ((::System::Void(*)(::ENPNHEHGHJJ*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_BKBMLBFKPOM_OFFSET))(EHLAHINFIOF, FEFLDILBLMD);
 		}
 
-		::System::Void PHJEAJCFPJB()
+		::System::Void JGEPEFFDNHD()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_PHJEAJCFPJB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_JGEPEFFDNHD_OFFSET))(this);
 		}
 
-		::UnityEngine::RaycastHit DGILFDAFMKM(::UnityEngine::Vector3 EIIDOADGOIF, ::UnityEngine::Vector3 DAAEHEHLLLD, ::UnityEngine::Vector3 KBHFBLJPFJH, ::System::Boolean& JOFMKKJDJGJ)
+		::UnityEngine::RaycastHit MJJCFDJIMEM(::UnityEngine::Vector3 JFAIHMOFIDD, ::UnityEngine::Vector3 DLKFGBDLMKG, ::UnityEngine::Vector3 AEGJACPEOBI, ::System::Boolean& JGOEIEPOBLM, ::System::Int32 GCKFPMAOHHB)
 		{
-			return ((::UnityEngine::RaycastHit(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Boolean&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_DGILFDAFMKM_OFFSET))(this, EIIDOADGOIF, DAAEHEHLLLD, KBHFBLJPFJH, JOFMKKJDJGJ);
+			return ((::UnityEngine::RaycastHit(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Boolean&, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_MJJCFDJIMEM_OFFSET))(this, JFAIHMOFIDD, DLKFGBDLMKG, AEGJACPEOBI, JGOEIEPOBLM, GCKFPMAOHHB);
 		}
 
-		static ::System::Void JPOLBPCHLHK()
+		static ::System::Boolean MACKLEJAKIG(::UnityEngine::Vector3 PCFDCCAFEGO, ::UnityEngine::Vector3 MDIDIAOPKEI)
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_JPOLBPCHLHK_OFFSET))();
+			return ((::System::Boolean(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOBUDDYSTAIRANIMCORRECTOR_MACKLEJAKIG_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 	};
 }

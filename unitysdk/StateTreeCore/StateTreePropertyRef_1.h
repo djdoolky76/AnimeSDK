@@ -5,7 +5,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreePropertyRef_1_TypeDefinitionIndex = 31090;
+	inline static constexpr unsigned int StateTreePropertyRef_1_TypeDefinitionIndex = 31996;
 
 	template <typename T>
 	struct alignas(4) StateTreePropertyRef_1

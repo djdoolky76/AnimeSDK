@@ -6,18 +6,18 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelCheckPermissionResult; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA733C0)
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES___C__DISPLAYCLASS17_0__ONCHECKPERMISSIONCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1FA733D0)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x211963A0)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES___C__DISPLAYCLASS17_0__ONCHECKPERMISSIONCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x211963B0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelOnlineServices___c__DisplayClass17_0_TypeDefinitionIndex = 35565;
+	inline static constexpr unsigned int HoYoChannelOnlineServices___c__DisplayClass17_0_TypeDefinitionIndex = 36474;
 
 	class HoYoChannelOnlineServices___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
-		::System::String* jsonResponse; // 0x10
-		::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelCheckPermissionResult*>* callback; // 0x18
+		::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelCheckPermissionResult*>* callback; // 0x10
+		::System::String* jsonResponse; // 0x18
 		::System::Int32 resultCode; // 0x20
 
 		::System::Void _ctor()

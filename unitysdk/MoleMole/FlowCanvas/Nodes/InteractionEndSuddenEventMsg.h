@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int InteractionEndSuddenEventMsg_TypeDefinitionIndex = 58830;
+	inline static constexpr unsigned int InteractionEndSuddenEventMsg_TypeDefinitionIndex = 62362;
 
 	struct alignas(8) InteractionEndSuddenEventMsg
 	{

@@ -3,13 +3,13 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int AddLightMode_TypeDefinitionIndex = 27065;
+	inline static constexpr unsigned int AddLightMode_TypeDefinitionIndex = 27783;
 
 	enum class AddLightMode : ::System::UInt32
 	{
-		DirectionOverride = 4,
+		Blend = 1,
 		Toon = 3,
 		Ambient = 2,
-		Blend = 1,
+		DirectionOverride = 4,
 	};
 }

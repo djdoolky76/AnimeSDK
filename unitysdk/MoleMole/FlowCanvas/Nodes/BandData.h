@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_BANDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10D09A20)
+#define MOLEMOLE_FLOWCANVAS_NODES_BANDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12A825B0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int BandData_TypeDefinitionIndex = 55058;
+	inline static constexpr unsigned int BandData_TypeDefinitionIndex = 60565;
 
 	class BandData : public ::System::Object
 	{

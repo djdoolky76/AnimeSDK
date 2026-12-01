@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELLOGOUTPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1C471A20)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELLOGOUTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C471A30)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELLOGOUTPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D627AC0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELLOGOUTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D627AD0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelLogoutParams_TypeDefinitionIndex = 19931;
+	inline static constexpr unsigned int HoYoChannelLogoutParams_TypeDefinitionIndex = 20497;
 
 	class HoYoChannelLogoutParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{

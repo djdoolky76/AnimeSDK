@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Object; }
 
-#define DEBUGUTIL_LOGERROR_OFFSET UNITYSDK_OFFSET(0x1D8A5CE0)
-#define DEBUGUTIL_LOGWARNING_OFFSET UNITYSDK_OFFSET(0x1D8A5D30)
-#define DEBUGUTIL_LOG_OFFSET UNITYSDK_OFFSET(0x1D8A5D70)
-#define DEBUGUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8A5DB0)
+#define DEBUGUTIL_LOGERROR_OFFSET UNITYSDK_OFFSET(0x1ED13330)
+#define DEBUGUTIL_LOGWARNING_OFFSET UNITYSDK_OFFSET(0x1ED13380)
+#define DEBUGUTIL_LOG_OFFSET UNITYSDK_OFFSET(0x1ED133C0)
+#define DEBUGUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED13400)
 
-inline static constexpr unsigned int DebugUtil_TypeDefinitionIndex = 27168;
+inline static constexpr unsigned int DebugUtil_TypeDefinitionIndex = 27169;
 
 class DebugUtil : public ::System::Object
 {

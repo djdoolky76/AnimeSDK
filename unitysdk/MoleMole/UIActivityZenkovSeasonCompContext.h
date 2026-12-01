@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CJIEIHEDMME;
+class EHKAKHCIPKA;
 
-#define MOLEMOLE_UIACTIVITYZENKOVSEASONCOMPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18861790)
+#define MOLEMOLE_UIACTIVITYZENKOVSEASONCOMPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B1007D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityZenkovSeasonCompContext_TypeDefinitionIndex = 87829;
+	inline static constexpr unsigned int UIActivityZenkovSeasonCompContext_TypeDefinitionIndex = 55313;
 
 	class UIActivityZenkovSeasonCompContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CJIEIHEDMME* activityData; // 0x28
+		::EHKAKHCIPKA* activityData; // 0x28
 
 		::System::Void _ctor()
 		{

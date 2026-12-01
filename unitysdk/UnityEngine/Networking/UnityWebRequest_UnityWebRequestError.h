@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Networking
 {
-	inline static constexpr unsigned int UnityWebRequest_UnityWebRequestError_TypeDefinitionIndex = 6719;
+	inline static constexpr unsigned int UnityWebRequest_UnityWebRequestError_TypeDefinitionIndex = 6722;
 
 	enum class UnityWebRequest_UnityWebRequestError : ::System::Int32
 	{

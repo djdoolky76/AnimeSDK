@@ -4,12 +4,12 @@
 
 namespace MoleMole { class MonoGamepadNestedListDelegate; }
 
-#define MOLEMOLE_UIURBANMAPPAGECONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11366410)
-#define MOLEMOLE_UIURBANMAPPAGECONTROLLER___C__DISPLAYCLASS40_0__ONINPUTACTION_B__0_OFFSET UNITYSDK_OFFSET(0x11366420)
+#define MOLEMOLE_UIURBANMAPPAGECONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13F8EE80)
+#define MOLEMOLE_UIURBANMAPPAGECONTROLLER___C__DISPLAYCLASS40_0__ONINPUTACTION_B__0_OFFSET UNITYSDK_OFFSET(0x13F8EE90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapPageController___c__DisplayClass40_0_TypeDefinitionIndex = 69877;
+	inline static constexpr unsigned int UIUrbanMapPageController___c__DisplayClass40_0_TypeDefinitionIndex = 64476;
 
 	class UIUrbanMapPageController___c__DisplayClass40_0 : public ::System::Object
 	{

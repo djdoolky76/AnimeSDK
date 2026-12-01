@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ComparisonCache_1___c_TypeDefinitionIndex = 8357;
+	inline static constexpr unsigned int ComparisonCache_1___c_TypeDefinitionIndex = 7955;
 
 	template <typename T>
 	class ComparisonCache_1___c : public ::System::Object

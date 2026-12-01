@@ -5,13 +5,13 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_CHECKSPEED_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EB88F30)
-#define NODECANVAS_TASKS_ACTIONS_CHECKSPEED_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1EB88FC0)
-#define NODECANVAS_TASKS_ACTIONS_CHECKSPEED__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB890E0)
+#define NODECANVAS_TASKS_ACTIONS_CHECKSPEED_GET_INFO_OFFSET UNITYSDK_OFFSET(0x2025BD90)
+#define NODECANVAS_TASKS_ACTIONS_CHECKSPEED_ONCHECK_OFFSET UNITYSDK_OFFSET(0x2025BE20)
+#define NODECANVAS_TASKS_ACTIONS_CHECKSPEED__CTOR_OFFSET UNITYSDK_OFFSET(0x2025BF40)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int CheckSpeed_TypeDefinitionIndex = 30172;
+	inline static constexpr unsigned int CheckSpeed_TypeDefinitionIndex = 31198;
 
 	class CheckSpeed
 	{

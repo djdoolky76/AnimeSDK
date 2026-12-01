@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIZenkovDelegateBoardPageController; }
 
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13B3EFA0)
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__DISPLAYCLASS7_0__REFRESHHANDIN_B__0_OFFSET UNITYSDK_OFFSET(0x13B3EFB0)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x140A0540)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__DISPLAYCLASS7_0__REFRESHBUILDINGDETAILVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x140A0550)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovDelegateBoardPageController___c__DisplayClass7_0_TypeDefinitionIndex = 51367;
+	inline static constexpr unsigned int UIZenkovDelegateBoardPageController___c__DisplayClass7_0_TypeDefinitionIndex = 53832;
 
 	class UIZenkovDelegateBoardPageController___c__DisplayClass7_0 : public ::System::Object
 	{
@@ -22,9 +22,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _RefreshHandIn_b__0()
+		::System::Void _RefreshBuildingDetailView_b__0()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__DISPLAYCLASS7_0__REFRESHHANDIN_B__0_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER___C__DISPLAYCLASS7_0__REFRESHBUILDINGDETAILVIEW_B__0_OFFSET))(this);
 		}
 	};
 }

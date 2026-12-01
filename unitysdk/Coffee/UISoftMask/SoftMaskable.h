@@ -11,65 +11,65 @@ namespace UnityEngine { class Camera; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine::UI { class Graphic; }
 
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_GRAPHIC_OFFSET UNITYSDK_OFFSET(0x1FCEF210)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_INVERSE_OFFSET UNITYSDK_OFFSET(0x1FCEEFD0)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_MODIFIEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1FCEF740)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_RAYCASTFILTER_OFFSET UNITYSDK_OFFSET(0x1FCEF3A0)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_SOFTMASK_OFFSET UNITYSDK_OFFSET(0x1FCEF5F0)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_USESTENCIL_OFFSET UNITYSDK_OFFSET(0x1FCEF3C0)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1FCF1680)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1FCF12C0)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_SETMASKINTERACTION_1_OFFSET UNITYSDK_OFFSET(0x1FCF1090)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_SETMASKINTERACTION_OFFSET UNITYSDK_OFFSET(0x1FCF1070)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_SET_INVERSE_OFFSET UNITYSDK_OFFSET(0x1FCEEFE0)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_SET_MODIFIEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1FCEF750)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_SET_RAYCASTFILTER_OFFSET UNITYSDK_OFFSET(0x1FCEF3B0)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_SET_USESTENCIL_OFFSET UNITYSDK_OFFSET(0x1FCEF3D0)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_UNITYENGINE_ICANVASRAYCASTFILTER_ISRAYCASTLOCATIONVALID_OFFSET UNITYSDK_OFFSET(0x1FCEFC60)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_UNITYENGINE_UI_IMATERIALMODIFIER_GETMODIFIEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1FCEF760)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE_UNITYENGINE_UI_IMATERIALMODIFIER_MODIFIERSORTORDER_OFFSET UNITYSDK_OFFSET(0x1FCEFC50)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCF19E0)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF1980)
-#define COFFEE_UISOFTMASK_SOFTMASKABLE__UNITYENGINE_UI_IMATERIALMODIFIER_GETMODIFIEDMATERIAL_B__34_0_OFFSET UNITYSDK_OFFSET(0x1FCF1A30)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_GRAPHIC_OFFSET UNITYSDK_OFFSET(0x21425CE0)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_INVERSE_OFFSET UNITYSDK_OFFSET(0x21425AA0)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_MODIFIEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x21426210)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_RAYCASTFILTER_OFFSET UNITYSDK_OFFSET(0x21425E70)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_SOFTMASK_OFFSET UNITYSDK_OFFSET(0x214260C0)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_GET_USESTENCIL_OFFSET UNITYSDK_OFFSET(0x21425E90)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x21428150)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x21427D90)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_SETMASKINTERACTION_1_OFFSET UNITYSDK_OFFSET(0x21427B60)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_SETMASKINTERACTION_OFFSET UNITYSDK_OFFSET(0x21427B40)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_SET_INVERSE_OFFSET UNITYSDK_OFFSET(0x21425AB0)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_SET_MODIFIEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x21426220)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_SET_RAYCASTFILTER_OFFSET UNITYSDK_OFFSET(0x21425E80)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_SET_USESTENCIL_OFFSET UNITYSDK_OFFSET(0x21425EA0)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_UNITYENGINE_ICANVASRAYCASTFILTER_ISRAYCASTLOCATIONVALID_OFFSET UNITYSDK_OFFSET(0x21426730)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_UNITYENGINE_UI_IMATERIALMODIFIER_GETMODIFIEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x21426230)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE_UNITYENGINE_UI_IMATERIALMODIFIER_MODIFIERSORTORDER_OFFSET UNITYSDK_OFFSET(0x21426720)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE__CCTOR_OFFSET UNITYSDK_OFFSET(0x214284B0)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x21428450)
+#define COFFEE_UISOFTMASK_SOFTMASKABLE__UNITYENGINE_UI_IMATERIALMODIFIER_GETMODIFIEDMATERIAL_B__34_0_OFFSET UNITYSDK_OFFSET(0x21428500)
 
 namespace Coffee::UISoftMask
 {
-	inline static constexpr unsigned int SoftMaskable_TypeDefinitionIndex = 96123;
+	inline static constexpr unsigned int SoftMaskable_TypeDefinitionIndex = 100020;
 
 	class SoftMaskable : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::Coffee::UISoftMask::SoftMaskable*>** StaticGet_s_ActiveSoftMaskables()
-		{
-			return (::System::Collections::Generic::List_1<::Coffee::UISoftMask::SoftMaskable*>**)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x52D30);
-		}
 		static ::Il2CppArray<::System::Int32>** StaticGet_s_Interactions()
 		{
-			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x52D38);
+			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x566B0);
 		}
-		static ::System::Int32* StaticGet_s_StencilCompId()
+		static ::System::Collections::Generic::List_1<::Coffee::UISoftMask::SoftMaskable*>** StaticGet_s_ActiveSoftMaskables()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x14030);
+			return (::System::Collections::Generic::List_1<::Coffee::UISoftMask::SoftMaskable*>**)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x566B8);
 		}
 		static ::System::Int32* StaticGet_s_SoftMaskTexId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x14034);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x16190);
 		}
 		static ::System::Int32* StaticGet_s_GameVPId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x14038);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x16194);
 		}
-		static ::UnityEngine::Hash128* StaticGet_k_InvalidHash()
+		static ::System::Int32* StaticGet_s_StencilCompId()
 		{
-			return (::UnityEngine::Hash128*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x1403C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x16198);
 		}
 		static ::System::Int32* StaticGet_s_GameTVPId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x1404C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x1619C);
 		}
 		static ::System::Int32* StaticGet_s_MaskInteractionId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x14050);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x161A0);
+		}
+		static ::UnityEngine::Hash128* StaticGet_k_InvalidHash()
+		{
+			return (::UnityEngine::Hash128*)Il2CppClass::FromTypeDefinitionIndex(SoftMaskable_TypeDefinitionIndex)->GetStaticField(0x161A4);
 		}
 		// static const ::System::Int32 kVisibleInside = 0x55; // 0x0
 		// static const ::System::Int32 kVisibleOutside = 0xAA; // 0x0

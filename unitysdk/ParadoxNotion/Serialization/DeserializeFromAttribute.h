@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define PARADOXNOTION_SERIALIZATION_DESERIALIZEFROMATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E40C170)
+#define PARADOXNOTION_SERIALIZATION_DESERIALIZEFROMATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA79E00)
 
 namespace ParadoxNotion::Serialization
 {
-	inline static constexpr unsigned int DeserializeFromAttribute_TypeDefinitionIndex = 29896;
+	inline static constexpr unsigned int DeserializeFromAttribute_TypeDefinitionIndex = 30143;
 
 	class DeserializeFromAttribute : public ::System::Attribute
 	{

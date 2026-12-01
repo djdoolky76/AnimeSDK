@@ -5,7 +5,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int GenericGroupMemberTransformOverride_TypeDefinitionIndex = 83727;
+	inline static constexpr unsigned int GenericGroupMemberTransformOverride_TypeDefinitionIndex = 73198;
 
 	struct alignas(4) GenericGroupMemberTransformOverride
 	{

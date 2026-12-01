@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/EGHGCMOGICK.h"
+#include "unitysdk/GCEDNAKIOOA.h"
+#include "unitysdk/LDOEJOCIKGK.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/GLFIGIJFGCF.h"
+
+#define NMOGEHPLIPB_AGCKINNAAHM_OFFSET UNITYSDK_OFFSET(0x6D4800)
+#define NMOGEHPLIPB_AGMNNLCPFIL_OFFSET UNITYSDK_OFFSET(0x6D49B0)
+#define NMOGEHPLIPB_BBDOONJGCFP_OFFSET UNITYSDK_OFFSET(0x6D4780)
+#define NMOGEHPLIPB_FCBPEKAFEIA_OFFSET UNITYSDK_OFFSET(0x4BDBF0)
+#define NMOGEHPLIPB_KLOIOCDONJE_OFFSET UNITYSDK_OFFSET(0x6D45B0)
+#define NMOGEHPLIPB_KNAANHHAJCK_OFFSET UNITYSDK_OFFSET(0x2A8C30)
+#define NMOGEHPLIPB__CTOR_OFFSET UNITYSDK_OFFSET(0x6D4940)
+
+inline static constexpr unsigned int NMOGEHPLIPB_TypeDefinitionIndex = 63664;
+
+struct alignas(4) NMOGEHPLIPB
+{
+	::LDOEJOCIKGK _PBEEKCEPCEB_k__BackingField; // 0x10
+	::GCEDNAKIOOA _JMGEGPHHDBN_k__BackingField; // 0x18
+
+	::System::Void _ctor(::LDOEJOCIKGK& NEAEFKGHHPM, ::GCEDNAKIOOA& MCMMPDPCFJJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::LDOEJOCIKGK&, ::GCEDNAKIOOA&))((::PBYTE)hIl2Cpp + NMOGEHPLIPB__CTOR_OFFSET))(this, NEAEFKGHHPM, MCMMPDPCFJJ);
+	}
+
+	::System::Boolean KLOIOCDONJE()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NMOGEHPLIPB_KLOIOCDONJE_OFFSET))(this);
+	}
+
+	::System::Boolean FCBPEKAFEIA()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NMOGEHPLIPB_FCBPEKAFEIA_OFFSET))(this);
+	}
+
+	::GLFIGIJFGCF BBDOONJGCFP()
+	{
+		return ((::GLFIGIJFGCF(*)(::PVOID))((::PBYTE)hIl2Cpp + NMOGEHPLIPB_BBDOONJGCFP_OFFSET))(this);
+	}
+
+	::EGHGCMOGICK AGCKINNAAHM()
+	{
+		return ((::EGHGCMOGICK(*)(::PVOID))((::PBYTE)hIl2Cpp + NMOGEHPLIPB_AGCKINNAAHM_OFFSET))(this);
+	}
+
+	::GCEDNAKIOOA AGMNNLCPFIL()
+	{
+		return ((::GCEDNAKIOOA(*)(::PVOID))((::PBYTE)hIl2Cpp + NMOGEHPLIPB_AGMNNLCPFIL_OFFSET))(this);
+	}
+
+	::LDOEJOCIKGK KNAANHHAJCK()
+	{
+		return ((::LDOEJOCIKGK(*)(::PVOID))((::PBYTE)hIl2Cpp + NMOGEHPLIPB_KNAANHHAJCK_OFFSET))(this);
+	}
+};

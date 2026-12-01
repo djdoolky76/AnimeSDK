@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBaseController_ShowState_TypeDefinitionIndex = 55824;
+	inline static constexpr unsigned int UIBaseController_ShowState_TypeDefinitionIndex = 60646;
 
 	enum class UIBaseController_ShowState : ::System::Int32
 	{
-		AfterOnShow = 2,
-		OnShow = 1,
 		BeforeOnShow = 0,
+		OnShow = 1,
+		AfterOnShow = 2,
 	};
 }

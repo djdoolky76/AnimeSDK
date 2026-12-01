@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIInLevelPauseTalentRowWidgetController; }
 
-#define MOLEMOLE_UIINLEVELPAUSETALENTLWIDGETCONTROLLER___C__DISPLAYCLASS10_1__CTOR_OFFSET UNITYSDK_OFFSET(0x175F13C0)
-#define MOLEMOLE_UIINLEVELPAUSETALENTLWIDGETCONTROLLER___C__DISPLAYCLASS10_1__REFRESHAVATARTALENTINFO_B__1_OFFSET UNITYSDK_OFFSET(0x175F13D0)
+#define MOLEMOLE_UIINLEVELPAUSETALENTLWIDGETCONTROLLER___C__DISPLAYCLASS10_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A79BF10)
+#define MOLEMOLE_UIINLEVELPAUSETALENTLWIDGETCONTROLLER___C__DISPLAYCLASS10_1__REFRESHAVATARTALENTINFO_B__1_OFFSET UNITYSDK_OFFSET(0x1A79BF20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelPauseTalentlWidgetController___c__DisplayClass10_1_TypeDefinitionIndex = 83492;
+	inline static constexpr unsigned int UIInLevelPauseTalentlWidgetController___c__DisplayClass10_1_TypeDefinitionIndex = 59955;
 
 	template <typename T>
 	class UIInLevelPauseTalentlWidgetController___c__DisplayClass10_1 : public ::System::Object

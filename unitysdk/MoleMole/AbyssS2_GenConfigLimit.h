@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssS2_GenConfigLimit_TypeDefinitionIndex = 93051;
+	inline static constexpr unsigned int AbyssS2_GenConfigLimit_TypeDefinitionIndex = 82928;
 
 	struct alignas(4) AbyssS2_GenConfigLimit
 	{

@@ -3,11 +3,11 @@
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int ShowIfMode_TypeDefinitionIndex = 36968;
+	inline static constexpr unsigned int ShowIfMode_TypeDefinitionIndex = 37763;
 
 	enum class ShowIfMode : ::System::Int32
 	{
-		Disabled = 0,
 		Hidden = 1,
+		Disabled = 0,
 	};
 }

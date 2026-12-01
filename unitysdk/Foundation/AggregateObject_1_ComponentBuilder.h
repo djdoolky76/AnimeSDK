@@ -6,7 +6,7 @@ namespace Foundation { template <typename T> class AggregateObject_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AggregateObject_1_ComponentBuilder_TypeDefinitionIndex = 8863;
+	inline static constexpr unsigned int AggregateObject_1_ComponentBuilder_TypeDefinitionIndex = 8851;
 
 	template <typename T>
 	class AggregateObject_1_ComponentBuilder : public ::System::Object

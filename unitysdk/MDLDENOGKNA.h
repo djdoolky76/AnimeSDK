@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class DFKBEFBOLJG;
+class NPFDDAHMCIA_CDLEMOHPENH;
+
+#define MDLDENOGKNA_COMPARE_OFFSET UNITYSDK_OFFSET(0x15D54BC0)
+#define MDLDENOGKNA_KPFBKABFNMF_OFFSET UNITYSDK_OFFSET(0x15D54CA0)
+#define MDLDENOGKNA_OHNFBMNCMBB_OFFSET UNITYSDK_OFFSET(0x15D54CB0)
+#define MDLDENOGKNA__CTOR_OFFSET UNITYSDK_OFFSET(0x15D54C60)
+
+inline static constexpr unsigned int MDLDENOGKNA_TypeDefinitionIndex = 91160;
+
+class MDLDENOGKNA : public ::System::Object
+{
+public:
+	::DFKBEFBOLJG* _HEONBNGHGGG_k__BackingField; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDLDENOGKNA__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 Compare(::NPFDDAHMCIA_CDLEMOHPENH* BIEMAHMEEOM, ::NPFDDAHMCIA_CDLEMOHPENH* KHENOEGPMPK)
+	{
+		return ((::System::Int32(*)(::PVOID, ::NPFDDAHMCIA_CDLEMOHPENH*, ::NPFDDAHMCIA_CDLEMOHPENH*))((::PBYTE)hIl2Cpp + MDLDENOGKNA_COMPARE_OFFSET))(this, BIEMAHMEEOM, KHENOEGPMPK);
+	}
+
+	::DFKBEFBOLJG* KPFBKABFNMF()
+	{
+		return ((::DFKBEFBOLJG*(*)(::PVOID))((::PBYTE)hIl2Cpp + MDLDENOGKNA_KPFBKABFNMF_OFFSET))(this);
+	}
+
+	::System::Void OHNFBMNCMBB(::DFKBEFBOLJG* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::DFKBEFBOLJG*))((::PBYTE)hIl2Cpp + MDLDENOGKNA_OHNFBMNCMBB_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

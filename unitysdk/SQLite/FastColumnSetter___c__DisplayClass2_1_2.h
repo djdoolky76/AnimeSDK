@@ -7,7 +7,7 @@ namespace System { template <typename T1, typename T2> class Action_2; }
 
 namespace SQLite
 {
-	inline static constexpr unsigned int FastColumnSetter___c__DisplayClass2_1_2_TypeDefinitionIndex = 37074;
+	inline static constexpr unsigned int FastColumnSetter___c__DisplayClass2_1_2_TypeDefinitionIndex = 37992;
 
 	template <typename T1, typename T2>
 	class FastColumnSetter___c__DisplayClass2_1_2 : public ::System::Object

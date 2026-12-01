@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int NPCCrowdLodManager_PathGraphLodOverrideData_TypeDefinitionIndex = 66191;
+	inline static constexpr unsigned int NPCCrowdLodManager_PathGraphLodOverrideData_TypeDefinitionIndex = 79373;
 
 	struct alignas(4) NPCCrowdLodManager_PathGraphLodOverrideData
 	{

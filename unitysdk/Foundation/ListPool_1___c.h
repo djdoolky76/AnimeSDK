@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ListPool_1___c_TypeDefinitionIndex = 7850;
+	inline static constexpr unsigned int ListPool_1___c_TypeDefinitionIndex = 8066;
 
 	template <typename T>
 	class ListPool_1___c : public ::System::Object

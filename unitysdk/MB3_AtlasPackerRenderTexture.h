@@ -13,11 +13,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Texture2D; }
 
-#define MB3_ATLASPACKERRENDERTEXTURE_ONRENDERATLAS_OFFSET UNITYSDK_OFFSET(0x1F9F09E0)
-#define MB3_ATLASPACKERRENDERTEXTURE_ONRENDEROBJECT_OFFSET UNITYSDK_OFFSET(0x1F9F0AE0)
-#define MB3_ATLASPACKERRENDERTEXTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F0B10)
+#define MB3_ATLASPACKERRENDERTEXTURE_ONRENDERATLAS_OFFSET UNITYSDK_OFFSET(0x21189300)
+#define MB3_ATLASPACKERRENDERTEXTURE_ONRENDEROBJECT_OFFSET UNITYSDK_OFFSET(0x21189400)
+#define MB3_ATLASPACKERRENDERTEXTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x21189430)
 
-inline static constexpr unsigned int MB3_AtlasPackerRenderTexture_TypeDefinitionIndex = 96179;
+inline static constexpr unsigned int MB3_AtlasPackerRenderTexture_TypeDefinitionIndex = 100225;
 
 class MB3_AtlasPackerRenderTexture : public ::UnityEngine::MonoBehaviour
 {

@@ -5,7 +5,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputRemoting_Message_TypeDefinitionIndex = 31712;
+	inline static constexpr unsigned int InputRemoting_Message_TypeDefinitionIndex = 32620;
 
 	struct alignas(8) InputRemoting_Message
 	{

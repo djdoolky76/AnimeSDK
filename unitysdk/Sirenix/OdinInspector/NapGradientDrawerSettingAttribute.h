@@ -4,20 +4,20 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_NAPGRADIENTDRAWERSETTINGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2DCC60)
+#define SIRENIX_ODININSPECTOR_NAPGRADIENTDRAWERSETTINGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2088BE80)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int NapGradientDrawerSettingAttribute_TypeDefinitionIndex = 8145;
+	inline static constexpr unsigned int NapGradientDrawerSettingAttribute_TypeDefinitionIndex = 7972;
 
 	class NapGradientDrawerSettingAttribute : public ::System::Attribute
 	{
 	public:
-		::System::String* NeedSplitRegionGetter; // 0x10
-		::System::String* TimeAxisMaxValGetter; // 0x18
-		::System::String* AftText; // 0x20
-		::System::String* TimeAxisMinValGetter; // 0x28
-		::System::String* BefText; // 0x30
+		::System::String* TimeAxisMinValGetter; // 0x10
+		::System::String* AftText; // 0x18
+		::System::String* BefText; // 0x20
+		::System::String* NeedSplitRegionGetter; // 0x28
+		::System::String* TimeAxisMaxValGetter; // 0x30
 		::System::String* InnerText; // 0x38
 		::System::String* TimeAxisCurTimeAtGetter; // 0x40
 		::System::Single TimeAxisMaxVal; // 0x48

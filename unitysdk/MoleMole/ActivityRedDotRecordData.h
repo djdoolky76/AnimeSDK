@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_ACTIVITYREDDOTRECORDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19216FD0)
+#define MOLEMOLE_ACTIVITYREDDOTRECORDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1492E040)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityRedDotRecordData_TypeDefinitionIndex = 54631;
+	inline static constexpr unsigned int ActivityRedDotRecordData_TypeDefinitionIndex = 56356;
 
 	class ActivityRedDotRecordData : public ::System::Object
 	{

@@ -5,12 +5,12 @@ class NPCCrowdMaterialOverrideParamsInfo;
 namespace ConfigModuleLib::Runtime { template <typename T> class LoadOp_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPCCROWD_NPCCROWDPARTOVERRIDECONFIGMODULE_CREATEOP_OFFSET UNITYSDK_OFFSET(0x106C8870)
-#define NPCCROWD_NPCCROWDPARTOVERRIDECONFIGMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x106C87E0)
+#define NPCCROWD_NPCCROWDPARTOVERRIDECONFIGMODULE_CREATEOP_OFFSET UNITYSDK_OFFSET(0x11824D00)
+#define NPCCROWD_NPCCROWDPARTOVERRIDECONFIGMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x11824C70)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdPartOverrideConfigModule_TypeDefinitionIndex = 58407;
+	inline static constexpr unsigned int NPCCrowdPartOverrideConfigModule_TypeDefinitionIndex = 62093;
 
 	class NPCCrowdPartOverrideConfigModule
 	{

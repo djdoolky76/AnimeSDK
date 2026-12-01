@@ -10,13 +10,13 @@ namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class SpriteRenderer; }
 
-#define MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESURFACE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1F529170)
-#define MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESURFACE_SETPLAYER_OFFSET UNITYSDK_OFFSET(0x1F529110)
-#define MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESURFACE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F529410)
+#define MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESURFACE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x20F79310)
+#define MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESURFACE_SETPLAYER_OFFSET UNITYSDK_OFFSET(0x20F792B0)
+#define MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESURFACE__CTOR_OFFSET UNITYSDK_OFFSET(0x20F795B0)
 
 namespace MoleMole::Arcade::SnakeDemo
 {
-	inline static constexpr unsigned int SnakeSurface_TypeDefinitionIndex = 96624;
+	inline static constexpr unsigned int SnakeSurface_TypeDefinitionIndex = 100666;
 
 	class SnakeSurface : public ::UnityEngine::MonoBehaviour
 	{
@@ -47,9 +47,9 @@ namespace MoleMole::Arcade::SnakeDemo
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESURFACE__CTOR_OFFSET))(this);
 		}
 
-		::System::Void SetPlayer(::System::Boolean DELNPKGDPIM)
+		::System::Void SetPlayer(::System::Boolean FLDAMNDLDDO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESURFACE_SETPLAYER_OFFSET))(this, DELNPKGDPIM);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESURFACE_SETPLAYER_OFFSET))(this, FLDAMNDLDDO);
 		}
 
 		::System::Void OnDestroy()

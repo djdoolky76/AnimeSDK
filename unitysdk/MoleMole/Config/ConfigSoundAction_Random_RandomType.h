@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSoundAction_Random_RandomType_TypeDefinitionIndex = 45143;
+	inline static constexpr unsigned int ConfigSoundAction_Random_RandomType_TypeDefinitionIndex = 43390;
 
 	enum class ConfigSoundAction_Random_RandomType : ::System::Int32
 	{

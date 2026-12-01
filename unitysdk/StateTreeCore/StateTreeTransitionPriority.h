@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeTransitionPriority_TypeDefinitionIndex = 31123;
+	inline static constexpr unsigned int StateTreeTransitionPriority_TypeDefinitionIndex = 32032;
 
 	enum class StateTreeTransitionPriority : ::System::Byte
 	{

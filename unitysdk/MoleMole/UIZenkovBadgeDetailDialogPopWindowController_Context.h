@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZENKOVBADGEDETAILDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16719B20)
+#define MOLEMOLE_UIZENKOVBADGEDETAILDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14FB5F30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovBadgeDetailDialogPopWindowController_Context_TypeDefinitionIndex = 54765;
+	inline static constexpr unsigned int UIZenkovBadgeDetailDialogPopWindowController_Context_TypeDefinitionIndex = 39505;
 
 	class UIZenkovBadgeDetailDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

@@ -7,12 +7,12 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Texture2D; }
 
-#define MIHOYOEMOTION_FRAMESHAPEMANAGER_FRAMEBINDING_APPLY_OFFSET UNITYSDK_OFFSET(0x1D59F560)
-#define MIHOYOEMOTION_FRAMESHAPEMANAGER_FRAMEBINDING__CTOR_OFFSET UNITYSDK_OFFSET(0x1D59F900)
+#define MIHOYOEMOTION_FRAMESHAPEMANAGER_FRAMEBINDING_APPLY_OFFSET UNITYSDK_OFFSET(0x1EB88CC0)
+#define MIHOYOEMOTION_FRAMESHAPEMANAGER_FRAMEBINDING__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB89060)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int FrameShapeManager_FrameBinding_TypeDefinitionIndex = 38019;
+	inline static constexpr unsigned int FrameShapeManager_FrameBinding_TypeDefinitionIndex = 38906;
 
 	class FrameShapeManager_FrameBinding : public ::System::Object
 	{

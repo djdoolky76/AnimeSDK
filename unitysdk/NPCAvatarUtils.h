@@ -10,13 +10,13 @@
 #include "unitysdk/System/Threading/CancellationToken.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-class COCJHGGDBCA;
-class GEIHCPAOKKK;
-class GIGFDLPMNND;
+class FCJGEEGPFAC;
+class INBIFBBJNMN;
 class NPCAvatarMeshAssetsSO;
 class NPCAvatarMeshAssetsSO_FNPCAvatarLodMeshAssets;
 class NPCAvatarRuntimeData;
 class NPCCrowdMaterialOverrideParamsInfo;
+class NPMDJLIFFLE;
 namespace NPCCrowd { template <typename T> class NPCSoftAssetPath_1; }
 namespace NPCCrowd::Accessories { class NPCAccessory; }
 namespace NPCCrowd::Accessories { class NPCAccessoryLodMeshAssets; }
@@ -41,99 +41,99 @@ namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Transform; }
 
-#define NPCAVATARUTILS_CHECKORSETUPNPCCOLLIDERSIZE_OFFSET UNITYSDK_OFFSET(0x1377D5D0)
-#define NPCAVATARUTILS_COLLECTALLRENDERERITEMS_OFFSET UNITYSDK_OFFSET(0x1377E820)
-#define NPCAVATARUTILS_CREATELODRENDERERITEM_OFFSET UNITYSDK_OFFSET(0x1377E120)
-#define NPCAVATARUTILS_DISABLEAVATARCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1377D420)
-#define NPCAVATARUTILS_ENABLEAVATARCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1377D270)
-#define NPCAVATARUTILS_ENABLEGPULOD_OFFSET UNITYSDK_OFFSET(0x13778540)
-#define NPCAVATARUTILS_FINDBODYPARTMESHASSETBYID_OFFSET UNITYSDK_OFFSET(0x1377BAC0)
-#define NPCAVATARUTILS_GETFADETAG_OFFSET UNITYSDK_OFFSET(0x13777D80)
-#define NPCAVATARUTILS_GETHIDELODINDEXWITHRESOURCEFALLBACK_OFFSET UNITYSDK_OFFSET(0x1377A6C0)
-#define NPCAVATARUTILS_GETLODMATERIALS_OFFSET UNITYSDK_OFFSET(0x1377DF50)
-#define NPCAVATARUTILS_GETPARTCPUMESHASYNC_OFFSET UNITYSDK_OFFSET(0x1377C770)
-#define NPCAVATARUTILS_GETPARTGPUMESHASYNC_OFFSET UNITYSDK_OFFSET(0x1377C880)
-#define NPCAVATARUTILS_GETPARTRENDERER_OFFSET UNITYSDK_OFFSET(0x1377E680)
-#define NPCAVATARUTILS_GETREALVALIDLODLEVEL_OFFSET UNITYSDK_OFFSET(0x13779F10)
-#define NPCAVATARUTILS_HASANYBODYPARTRESVALID_OFFSET UNITYSDK_OFFSET(0x1377B350)
-#define NPCAVATARUTILS_ISACCESSORYCOLORMESHVALID_OFFSET UNITYSDK_OFFSET(0x1377BB70)
-#define NPCAVATARUTILS_ISANYACCESSORYCOLORRESVALID_OFFSET UNITYSDK_OFFSET(0x1377B4B0)
-#define NPCAVATARUTILS_ISANYACCESSORYSIMPLERESVALID_OFFSET UNITYSDK_OFFSET(0x1377AF90)
-#define NPCAVATARUTILS_ISBODYPARTIDRESVALID_OFFSET UNITYSDK_OFFSET(0x1377B780)
-#define NPCAVATARUTILS_ISCPULODRESVALID_OFFSET UNITYSDK_OFFSET(0x1377AE00)
-#define NPCAVATARUTILS_ISGPULODRESVALID_OFFSET UNITYSDK_OFFSET(0x1377AC70)
-#define NPCAVATARUTILS_ISLODRESVALID_OFFSET UNITYSDK_OFFSET(0x1377A020)
-#define NPCAVATARUTILS_ISLODSWITCHTPOSEFIXENABLED_OFFSET UNITYSDK_OFFSET(0x137763C0)
-#define NPCAVATARUTILS_ISSIMPLEMODELLODRESVALID_OFFSET UNITYSDK_OFFSET(0x1377AA20)
-#define NPCAVATARUTILS_LOADMESHCPULODASYNC_OFFSET UNITYSDK_OFFSET(0x13778330)
-#define NPCAVATARUTILS_LOADMESHGPULODASYNC_OFFSET UNITYSDK_OFFSET(0x13778420)
-#define NPCAVATARUTILS_LOADNEWLODASSET_OFFSET UNITYSDK_OFFSET(0x1377F2F0)
-#define NPCAVATARUTILS_OVERRIDEPARTRENDERERMATERIAL_OFFSET UNITYSDK_OFFSET(0x1377C370)
-#define NPCAVATARUTILS_POSTFADE_OFFSET UNITYSDK_OFFSET(0x1377F550)
-#define NPCAVATARUTILS_POSTREFRESHPARTVISIBILITYBYRUNTIMEFLAG_1_OFFSET UNITYSDK_OFFSET(0x13779D80)
-#define NPCAVATARUTILS_POSTREFRESHPARTVISIBILITYBYRUNTIMEFLAG_OFFSET UNITYSDK_OFFSET(0x13779A60)
-#define NPCAVATARUTILS_POSTSETLODMESH_OFFSET UNITYSDK_OFFSET(0x13779820)
-#define NPCAVATARUTILS_REFRESHDITHERTASK_OFFSET UNITYSDK_OFFSET(0x13777DD0)
-#define NPCAVATARUTILS_REMOVETASK_OFFSET UNITYSDK_OFFSET(0x13778250)
-#define NPCAVATARUTILS_RENDERERFADEOPERATIONASYNC_OFFSET UNITYSDK_OFFSET(0x13777F40)
-#define NPCAVATARUTILS_SETAUDIOEMITTER_OFFSET UNITYSDK_OFFSET(0x13776E10)
-#define NPCAVATARUTILS_SETAUDIOLOD_OFFSET UNITYSDK_OFFSET(0x13776940)
-#define NPCAVATARUTILS_SETAVATARPARTMDBENABLEDAFTERLODTRANSITION_OFFSET UNITYSDK_OFFSET(0x1377F220)
-#define NPCAVATARUTILS_SETAVATARPARTMDBLOD_OFFSET UNITYSDK_OFFSET(0x1377EED0)
-#define NPCAVATARUTILS_SETCPUPARTENABLE_OFFSET UNITYSDK_OFFSET(0x13779030)
-#define NPCAVATARUTILS_SETGPUPARTENABLE_OFFSET UNITYSDK_OFFSET(0x13778A30)
-#define NPCAVATARUTILS_SETLODCHANGESTATE_OFFSET UNITYSDK_OFFSET(0x1377E090)
-#define NPCAVATARUTILS_SETLODMESH_OFFSET UNITYSDK_OFFSET(0x13778820)
-#define NPCAVATARUTILS_SETMESHGPULODANIM_OFFSET UNITYSDK_OFFSET(0x1377BCF0)
-#define NPCAVATARUTILS_SETPARENT_OFFSET UNITYSDK_OFFSET(0x137764E0)
-#define NPCAVATARUTILS_SETPHYSICLOD_OFFSET UNITYSDK_OFFSET(0x13776610)
-#define NPCAVATARUTILS_SETRENDERERLODENABLE_OFFSET UNITYSDK_OFFSET(0x13779E80)
-#define NPCAVATARUTILS_SETUPAVATARCOLLIDER_1_OFFSET UNITYSDK_OFFSET(0x1377CDA0)
-#define NPCAVATARUTILS_SETUPAVATARCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1377C9D0)
-#define NPCAVATARUTILS_SETUPNPCAVATARANIMATORSLOTTRANSFORMEXPOSE_OFFSET UNITYSDK_OFFSET(0x1377D8F0)
-#define NPCAVATARUTILS_STARTCHANGEMESHLOD_OFFSET UNITYSDK_OFFSET(0x1377DFA0)
-#define NPCAVATARUTILS_UPDATEGPULODSIMPLEMODELMESH_OFFSET UNITYSDK_OFFSET(0x13777B80)
-#define NPCAVATARUTILS_UPDATERENDERENTITYFLAG_OFFSET UNITYSDK_OFFSET(0x1377F480)
-#define NPCAVATARUTILS_UPDATESHADOWPROXYLODCOMMON_OFFSET UNITYSDK_OFFSET(0x13777AA0)
-#define NPCAVATARUTILS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1377FCE0)
-#define NPCAVATARUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x1377FCD0)
+#define NPCAVATARUTILS_CHECKORSETUPNPCCOLLIDERSIZE_OFFSET UNITYSDK_OFFSET(0x15241850)
+#define NPCAVATARUTILS_COLLECTALLRENDERERITEMS_OFFSET UNITYSDK_OFFSET(0x15242AA0)
+#define NPCAVATARUTILS_CREATELODRENDERERITEM_OFFSET UNITYSDK_OFFSET(0x152423A0)
+#define NPCAVATARUTILS_DISABLEAVATARCOLLIDER_OFFSET UNITYSDK_OFFSET(0x152416A0)
+#define NPCAVATARUTILS_ENABLEAVATARCOLLIDER_OFFSET UNITYSDK_OFFSET(0x152414F0)
+#define NPCAVATARUTILS_ENABLEGPULOD_OFFSET UNITYSDK_OFFSET(0x1523C7C0)
+#define NPCAVATARUTILS_FINDBODYPARTMESHASSETBYID_OFFSET UNITYSDK_OFFSET(0x1523FD50)
+#define NPCAVATARUTILS_GETFADETAG_OFFSET UNITYSDK_OFFSET(0x1523C010)
+#define NPCAVATARUTILS_GETHIDELODINDEXWITHRESOURCEFALLBACK_OFFSET UNITYSDK_OFFSET(0x1523E950)
+#define NPCAVATARUTILS_GETLODMATERIALS_OFFSET UNITYSDK_OFFSET(0x152421D0)
+#define NPCAVATARUTILS_GETPARTCPUMESHASYNC_OFFSET UNITYSDK_OFFSET(0x15240A00)
+#define NPCAVATARUTILS_GETPARTGPUMESHASYNC_OFFSET UNITYSDK_OFFSET(0x15240B10)
+#define NPCAVATARUTILS_GETPARTRENDERER_OFFSET UNITYSDK_OFFSET(0x15242900)
+#define NPCAVATARUTILS_GETREALVALIDLODLEVEL_OFFSET UNITYSDK_OFFSET(0x1523E1B0)
+#define NPCAVATARUTILS_HASANYBODYPARTRESVALID_OFFSET UNITYSDK_OFFSET(0x1523F5E0)
+#define NPCAVATARUTILS_ISACCESSORYCOLORMESHVALID_OFFSET UNITYSDK_OFFSET(0x1523FE00)
+#define NPCAVATARUTILS_ISANYACCESSORYCOLORRESVALID_OFFSET UNITYSDK_OFFSET(0x1523F740)
+#define NPCAVATARUTILS_ISANYACCESSORYSIMPLERESVALID_OFFSET UNITYSDK_OFFSET(0x1523F220)
+#define NPCAVATARUTILS_ISBODYPARTIDRESVALID_OFFSET UNITYSDK_OFFSET(0x1523FA10)
+#define NPCAVATARUTILS_ISCPULODRESVALID_OFFSET UNITYSDK_OFFSET(0x1523F090)
+#define NPCAVATARUTILS_ISGPULODRESVALID_OFFSET UNITYSDK_OFFSET(0x1523EF00)
+#define NPCAVATARUTILS_ISLODRESVALID_OFFSET UNITYSDK_OFFSET(0x1523E2C0)
+#define NPCAVATARUTILS_ISLODSWITCHTPOSEFIXENABLED_OFFSET UNITYSDK_OFFSET(0x1523A630)
+#define NPCAVATARUTILS_ISSIMPLEMODELLODRESVALID_OFFSET UNITYSDK_OFFSET(0x1523ECB0)
+#define NPCAVATARUTILS_LOADMESHCPULODASYNC_OFFSET UNITYSDK_OFFSET(0x1523C5C0)
+#define NPCAVATARUTILS_LOADMESHGPULODASYNC_OFFSET UNITYSDK_OFFSET(0x1523C6B0)
+#define NPCAVATARUTILS_LOADNEWLODASSET_OFFSET UNITYSDK_OFFSET(0x15243580)
+#define NPCAVATARUTILS_OVERRIDEPARTRENDERERMATERIAL_OFFSET UNITYSDK_OFFSET(0x15240600)
+#define NPCAVATARUTILS_POSTFADE_OFFSET UNITYSDK_OFFSET(0x152437E0)
+#define NPCAVATARUTILS_POSTREFRESHPARTVISIBILITYBYRUNTIMEFLAG_1_OFFSET UNITYSDK_OFFSET(0x1523E010)
+#define NPCAVATARUTILS_POSTREFRESHPARTVISIBILITYBYRUNTIMEFLAG_OFFSET UNITYSDK_OFFSET(0x1523DCF0)
+#define NPCAVATARUTILS_POSTSETLODMESH_OFFSET UNITYSDK_OFFSET(0x1523DAB0)
+#define NPCAVATARUTILS_REFRESHDITHERTASK_OFFSET UNITYSDK_OFFSET(0x1523C060)
+#define NPCAVATARUTILS_REMOVETASK_OFFSET UNITYSDK_OFFSET(0x1523C4E0)
+#define NPCAVATARUTILS_RENDERERFADEOPERATIONASYNC_OFFSET UNITYSDK_OFFSET(0x1523C1D0)
+#define NPCAVATARUTILS_SETAUDIOEMITTER_OFFSET UNITYSDK_OFFSET(0x1523B080)
+#define NPCAVATARUTILS_SETAUDIOLOD_OFFSET UNITYSDK_OFFSET(0x1523ABA0)
+#define NPCAVATARUTILS_SETAVATARPARTMDBENABLEDAFTERLODTRANSITION_OFFSET UNITYSDK_OFFSET(0x152434B0)
+#define NPCAVATARUTILS_SETAVATARPARTMDBLOD_OFFSET UNITYSDK_OFFSET(0x15243160)
+#define NPCAVATARUTILS_SETCPUPARTENABLE_OFFSET UNITYSDK_OFFSET(0x1523D2B0)
+#define NPCAVATARUTILS_SETGPUPARTENABLE_OFFSET UNITYSDK_OFFSET(0x1523CCB0)
+#define NPCAVATARUTILS_SETLODCHANGESTATE_OFFSET UNITYSDK_OFFSET(0x15242310)
+#define NPCAVATARUTILS_SETLODMESH_OFFSET UNITYSDK_OFFSET(0x1523CAA0)
+#define NPCAVATARUTILS_SETMESHGPULODANIM_OFFSET UNITYSDK_OFFSET(0x1523FF80)
+#define NPCAVATARUTILS_SETPARENT_OFFSET UNITYSDK_OFFSET(0x1523A750)
+#define NPCAVATARUTILS_SETPHYSICLOD_OFFSET UNITYSDK_OFFSET(0x1523A880)
+#define NPCAVATARUTILS_SETRENDERERLODENABLE_OFFSET UNITYSDK_OFFSET(0x1523E120)
+#define NPCAVATARUTILS_SETUPAVATARCOLLIDER_1_OFFSET UNITYSDK_OFFSET(0x15241020)
+#define NPCAVATARUTILS_SETUPAVATARCOLLIDER_OFFSET UNITYSDK_OFFSET(0x15240C50)
+#define NPCAVATARUTILS_SETUPNPCAVATARANIMATORSLOTTRANSFORMEXPOSE_OFFSET UNITYSDK_OFFSET(0x15241B70)
+#define NPCAVATARUTILS_STARTCHANGEMESHLOD_OFFSET UNITYSDK_OFFSET(0x15242220)
+#define NPCAVATARUTILS_UPDATEGPULODSIMPLEMODELMESH_OFFSET UNITYSDK_OFFSET(0x1523BE10)
+#define NPCAVATARUTILS_UPDATERENDERENTITYFLAG_OFFSET UNITYSDK_OFFSET(0x15243710)
+#define NPCAVATARUTILS_UPDATESHADOWPROXYLODCOMMON_OFFSET UNITYSDK_OFFSET(0x1523BD30)
+#define NPCAVATARUTILS__CCTOR_OFFSET UNITYSDK_OFFSET(0x15243F70)
+#define NPCAVATARUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x15243F60)
 
-inline static constexpr unsigned int NPCAvatarUtils_TypeDefinitionIndex = 47740;
+inline static constexpr unsigned int NPCAvatarUtils_TypeDefinitionIndex = 96380;
 
 class NPCAvatarUtils : public ::System::Object
 {
 public:
-	static ::System::String** StaticGet_Avatar_Crowd_GPU_SimpleModel_Name()
-	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x48F60);
-	}
 	static ::System::String** StaticGet_Avatar_Galgame_Name()
 	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x48F68);
-	}
-	static ::System::String** StaticGet_Avatar_InLevel_Name()
-	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x48F70);
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x47900);
 	}
 	static ::System::String** StaticGet_Avatar_Crowd_Name()
 	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x48F78);
-	}
-	static ::System::String** StaticGet_Avatar_Crowd_Static_ShadowProxy_Name()
-	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x48F80);
-	}
-	static ::System::String** StaticGet_Avatar_Crowd_Skinned_ShadowProxy_Name()
-	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x48F88);
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x47908);
 	}
 	static ::System::String** StaticGet_Avatar_Name()
 	{
-		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x48F90);
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x47910);
+	}
+	static ::System::String** StaticGet_Avatar_Crowd_GPU_SimpleModel_Name()
+	{
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x47918);
+	}
+	static ::System::String** StaticGet_Avatar_Crowd_Static_ShadowProxy_Name()
+	{
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x47920);
+	}
+	static ::System::String** StaticGet_Avatar_Crowd_Skinned_ShadowProxy_Name()
+	{
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x47928);
+	}
+	static ::System::String** StaticGet_Avatar_InLevel_Name()
+	{
+		return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x47930);
 	}
 	static ::System::Int32* StaticGet__lodSwitchTposeFixCvarId()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x10FF0);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NPCAvatarUtils_TypeDefinitionIndex)->GetStaticField(0x118A0);
 	}
 
 	::System::Void _ctor()
@@ -161,14 +161,14 @@ public:
 		return ((::System::Void(*)(::NPCCrowd::Avatar::NPCAvatarGOReference*, ::NPCAvatarMeshAssetsSO*, ::NPCCrowd::CrowdPhysics::NPCPhysicsRuntimeData*, ::NPCCrowd::Lod::ELODLevel, ::NPCCrowd::Lod::ELODLevel))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETPHYSICLOD_OFFSET))(goInfo, assetSo, physicsRuntimeData, oldLod, newLod);
 	}
 
-	static ::System::Void SetAudioLOD(::COCJHGGDBCA* npcComp, ::System::UInt32 entityID, ::NPCCrowd::Lod::ELODLevel oldLod, ::NPCCrowd::Lod::ELODLevel newLod, ::System::Boolean isPathNPC)
+	static ::System::Void SetAudioLOD(::FCJGEEGPFAC* npcComp, ::System::UInt32 entityID, ::NPCCrowd::Lod::ELODLevel oldLod, ::NPCCrowd::Lod::ELODLevel newLod, ::System::Boolean isPathNPC)
 	{
-		return ((::System::Void(*)(::COCJHGGDBCA*, ::System::UInt32, ::NPCCrowd::Lod::ELODLevel, ::NPCCrowd::Lod::ELODLevel, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETAUDIOLOD_OFFSET))(npcComp, entityID, oldLod, newLod, isPathNPC);
+		return ((::System::Void(*)(::FCJGEEGPFAC*, ::System::UInt32, ::NPCCrowd::Lod::ELODLevel, ::NPCCrowd::Lod::ELODLevel, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETAUDIOLOD_OFFSET))(npcComp, entityID, oldLod, newLod, isPathNPC);
 	}
 
-	static ::System::Void SetAudioEmitter(::COCJHGGDBCA* npcComp, ::System::Boolean enabled)
+	static ::System::Void SetAudioEmitter(::FCJGEEGPFAC* npcComp, ::System::Boolean enabled)
 	{
-		return ((::System::Void(*)(::COCJHGGDBCA*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETAUDIOEMITTER_OFFSET))(npcComp, enabled);
+		return ((::System::Void(*)(::FCJGEEGPFAC*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETAUDIOEMITTER_OFFSET))(npcComp, enabled);
 	}
 
 	static ::Cysharp::Threading::Tasks::UniTaskVoid UpdateShadowProxyLodCommon(::NPCCrowd::Avatar::NPCAvatarGOReference* goInfo, ::NPCAvatarMeshAssetsSO* assetSo, ::NPCCrowd::Lod::ELODLevel oldLod, ::NPCCrowd::Lod::ELODLevel lod, ::System::Threading::CancellationToken cancellationToken, ::NPCCrowd::Lod::NPCCrowdLodRuntimeData* lodRuntimeData)
@@ -186,14 +186,14 @@ public:
 		return ((::System::Int32(*)(::System::Int32, ::NPCCrowd::Lod::ELODLevel))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_GETFADETAG_OFFSET))(entityID, lod);
 	}
 
-	static ::System::Void RefreshDitherTask(::System::UInt32 entityID, ::NPCCrowd::Lod::ELODLevel lod, ::Il2CppArray<::NPCCrowd::Lod::NPCLODRendererItem>* renderers, ::GIGFDLPMNND* materialComponent, ::System::Boolean fadein, ::NPCCrowd::Animation::NPCUnionAnimator* unionAnimator)
+	static ::System::Void RefreshDitherTask(::System::UInt32 entityID, ::NPCCrowd::Lod::ELODLevel lod, ::Il2CppArray<::NPCCrowd::Lod::NPCLODRendererItem>* renderers, ::INBIFBBJNMN* materialComponent, ::System::Boolean fadein, ::NPCCrowd::Animation::NPCUnionAnimator* unionAnimator)
 	{
-		return ((::System::Void(*)(::System::UInt32, ::NPCCrowd::Lod::ELODLevel, ::Il2CppArray<::NPCCrowd::Lod::NPCLODRendererItem>*, ::GIGFDLPMNND*, ::System::Boolean, ::NPCCrowd::Animation::NPCUnionAnimator*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_REFRESHDITHERTASK_OFFSET))(entityID, lod, renderers, materialComponent, fadein, unionAnimator);
+		return ((::System::Void(*)(::System::UInt32, ::NPCCrowd::Lod::ELODLevel, ::Il2CppArray<::NPCCrowd::Lod::NPCLODRendererItem>*, ::INBIFBBJNMN*, ::System::Boolean, ::NPCCrowd::Animation::NPCUnionAnimator*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_REFRESHDITHERTASK_OFFSET))(entityID, lod, renderers, materialComponent, fadein, unionAnimator);
 	}
 
-	static ::Cysharp::Threading::Tasks::UniTask RendererFadeOperationAsync(::System::Int32 entityID, ::NPCCrowd::Lod::ELODLevel lod, ::Il2CppArray<::NPCCrowd::Lod::NPCLODRendererItem>* renderers, ::System::Single fadeTime, ::System::Boolean bFadeIn, ::System::Threading::CancellationToken token, ::GIGFDLPMNND* materialComponent, ::NPCCrowd::Animation::NPCUnionAnimator* unionAnimator)
+	static ::Cysharp::Threading::Tasks::UniTask RendererFadeOperationAsync(::System::Int32 entityID, ::NPCCrowd::Lod::ELODLevel lod, ::Il2CppArray<::NPCCrowd::Lod::NPCLODRendererItem>* renderers, ::System::Single fadeTime, ::System::Boolean bFadeIn, ::System::Threading::CancellationToken token, ::INBIFBBJNMN* materialComponent, ::NPCCrowd::Animation::NPCUnionAnimator* unionAnimator)
 	{
-		return ((::Cysharp::Threading::Tasks::UniTask(*)(::System::Int32, ::NPCCrowd::Lod::ELODLevel, ::Il2CppArray<::NPCCrowd::Lod::NPCLODRendererItem>*, ::System::Single, ::System::Boolean, ::System::Threading::CancellationToken, ::GIGFDLPMNND*, ::NPCCrowd::Animation::NPCUnionAnimator*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_RENDERERFADEOPERATIONASYNC_OFFSET))(entityID, lod, renderers, fadeTime, bFadeIn, token, materialComponent, unionAnimator);
+		return ((::Cysharp::Threading::Tasks::UniTask(*)(::System::Int32, ::NPCCrowd::Lod::ELODLevel, ::Il2CppArray<::NPCCrowd::Lod::NPCLODRendererItem>*, ::System::Single, ::System::Boolean, ::System::Threading::CancellationToken, ::INBIFBBJNMN*, ::NPCCrowd::Animation::NPCUnionAnimator*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_RENDERERFADEOPERATIONASYNC_OFFSET))(entityID, lod, renderers, fadeTime, bFadeIn, token, materialComponent, unionAnimator);
 	}
 
 	static ::System::Void RemoveTask(::System::Int32 entityID, ::NPCCrowd::Lod::ELODLevel lod)
@@ -246,39 +246,39 @@ public:
 		return ((::System::Void(*)(::System::Boolean, ::NPCCrowd::Avatar::NPCAvatarGOReference*, ::NPCCrowd::Lod::NPCCrowdLodRuntimeData*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETGPUPARTENABLE_OFFSET))(enable, goInfo, lodRuntimeData);
 	}
 
-	static ::NPCCrowd::Lod::ELODLevel GetRealValidLODLevel(::NPCCrowd::Lod::ELODLevel curLod, ::COCJHGGDBCA* npcComp, ::System::Boolean useHighLevel)
+	static ::NPCCrowd::Lod::ELODLevel GetRealValidLODLevel(::NPCCrowd::Lod::ELODLevel curLod, ::FCJGEEGPFAC* npcComp, ::System::Boolean useHighLevel)
 	{
-		return ((::NPCCrowd::Lod::ELODLevel(*)(::NPCCrowd::Lod::ELODLevel, ::COCJHGGDBCA*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_GETREALVALIDLODLEVEL_OFFSET))(curLod, npcComp, useHighLevel);
+		return ((::NPCCrowd::Lod::ELODLevel(*)(::NPCCrowd::Lod::ELODLevel, ::FCJGEEGPFAC*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_GETREALVALIDLODLEVEL_OFFSET))(curLod, npcComp, useHighLevel);
 	}
 
-	static ::System::Boolean IsLODResValid(::COCJHGGDBCA* npcComp, ::NPCCrowd::Lod::ELODLevel lod)
+	static ::System::Boolean IsLODResValid(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Lod::ELODLevel lod)
 	{
-		return ((::System::Boolean(*)(::COCJHGGDBCA*, ::NPCCrowd::Lod::ELODLevel))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISLODRESVALID_OFFSET))(npcComp, lod);
+		return ((::System::Boolean(*)(::FCJGEEGPFAC*, ::NPCCrowd::Lod::ELODLevel))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISLODRESVALID_OFFSET))(npcComp, lod);
 	}
 
-	static ::System::Int32 GetHideLodIndexWithResourceFallback(::COCJHGGDBCA* npcComp)
+	static ::System::Int32 GetHideLodIndexWithResourceFallback(::FCJGEEGPFAC* npcComp)
 	{
-		return ((::System::Int32(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_GETHIDELODINDEXWITHRESOURCEFALLBACK_OFFSET))(npcComp);
+		return ((::System::Int32(*)(::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_GETHIDELODINDEXWITHRESOURCEFALLBACK_OFFSET))(npcComp);
 	}
 
-	static ::System::Boolean IsSimpleModelLodResValid(::COCJHGGDBCA* npcComp)
+	static ::System::Boolean IsSimpleModelLodResValid(::FCJGEEGPFAC* npcComp)
 	{
-		return ((::System::Boolean(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISSIMPLEMODELLODRESVALID_OFFSET))(npcComp);
+		return ((::System::Boolean(*)(::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISSIMPLEMODELLODRESVALID_OFFSET))(npcComp);
 	}
 
-	static ::System::Boolean IsGpuLodResValid(::COCJHGGDBCA* npcComp, ::NPCCrowd::Lod::ELODLevel lodLevel)
+	static ::System::Boolean IsGpuLodResValid(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Lod::ELODLevel lodLevel)
 	{
-		return ((::System::Boolean(*)(::COCJHGGDBCA*, ::NPCCrowd::Lod::ELODLevel))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISGPULODRESVALID_OFFSET))(npcComp, lodLevel);
+		return ((::System::Boolean(*)(::FCJGEEGPFAC*, ::NPCCrowd::Lod::ELODLevel))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISGPULODRESVALID_OFFSET))(npcComp, lodLevel);
 	}
 
-	static ::System::Boolean IsCpuLodResValid(::COCJHGGDBCA* npcComp, ::NPCCrowd::Lod::ELODLevel lodLevel)
+	static ::System::Boolean IsCpuLodResValid(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Lod::ELODLevel lodLevel)
 	{
-		return ((::System::Boolean(*)(::COCJHGGDBCA*, ::NPCCrowd::Lod::ELODLevel))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISCPULODRESVALID_OFFSET))(npcComp, lodLevel);
+		return ((::System::Boolean(*)(::FCJGEEGPFAC*, ::NPCCrowd::Lod::ELODLevel))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISCPULODRESVALID_OFFSET))(npcComp, lodLevel);
 	}
 
-	static ::System::Boolean HasAnyBodyPartResValid(::COCJHGGDBCA* npcComp, ::NPCCrowd::Lod::ELODLevel lodLevel, ::System::Boolean gpuMode)
+	static ::System::Boolean HasAnyBodyPartResValid(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Lod::ELODLevel lodLevel, ::System::Boolean gpuMode)
 	{
-		return ((::System::Boolean(*)(::COCJHGGDBCA*, ::NPCCrowd::Lod::ELODLevel, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_HASANYBODYPARTRESVALID_OFFSET))(npcComp, lodLevel, gpuMode);
+		return ((::System::Boolean(*)(::FCJGEEGPFAC*, ::NPCCrowd::Lod::ELODLevel, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_HASANYBODYPARTRESVALID_OFFSET))(npcComp, lodLevel, gpuMode);
 	}
 
 	static ::System::Boolean IsBodyPartIdResValid(::System::Collections::Generic::List_1<::System::Object*>* meshConfigList, ::System::Int32 partId, ::NPCCrowd::Lod::ELODLevel lodLevel, ::System::Boolean gpuMode)
@@ -291,14 +291,14 @@ public:
 		return ((::NPCAvatarMeshAssetsSO_FNPCAvatarLodMeshAssets*(*)(::System::Collections::Generic::List_1<::System::Object*>*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_FINDBODYPARTMESHASSETBYID_OFFSET))(meshConfigList, partId);
 	}
 
-	static ::System::Boolean IsAnyAccessorySimpleResValid(::COCJHGGDBCA* npcComp)
+	static ::System::Boolean IsAnyAccessorySimpleResValid(::FCJGEEGPFAC* npcComp)
 	{
-		return ((::System::Boolean(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISANYACCESSORYSIMPLERESVALID_OFFSET))(npcComp);
+		return ((::System::Boolean(*)(::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISANYACCESSORYSIMPLERESVALID_OFFSET))(npcComp);
 	}
 
-	static ::System::Boolean IsAnyAccessoryColorResValid(::COCJHGGDBCA* npcComp, ::NPCCrowd::Lod::ELODLevel lodLevel)
+	static ::System::Boolean IsAnyAccessoryColorResValid(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Lod::ELODLevel lodLevel)
 	{
-		return ((::System::Boolean(*)(::COCJHGGDBCA*, ::NPCCrowd::Lod::ELODLevel))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISANYACCESSORYCOLORRESVALID_OFFSET))(npcComp, lodLevel);
+		return ((::System::Boolean(*)(::FCJGEEGPFAC*, ::NPCCrowd::Lod::ELODLevel))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ISANYACCESSORYCOLORRESVALID_OFFSET))(npcComp, lodLevel);
 	}
 
 	static ::System::Boolean IsAccessoryColorMeshValid(::NPCCrowd::Accessories::NPCAccessoryLodMeshAssets* meshAss, ::NPCCrowd::Lod::ELODLevel lodLevel)
@@ -331,24 +331,24 @@ public:
 		return ((::System::Void(*)(::UnityEngine::Collider*, ::NPCAvatarMeshAssetsSO_FNPCAvatarCapsuleCollider))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETUPAVATARCOLLIDER_OFFSET))(cap, collider);
 	}
 
-	static ::System::Void SetupAvatarCollider_1(::COCJHGGDBCA* npcComponent, ::System::String* colliderKey)
+	static ::System::Void SetupAvatarCollider_1(::FCJGEEGPFAC* npcComponent, ::System::String* colliderKey)
 	{
-		return ((::System::Void(*)(::COCJHGGDBCA*, ::System::String*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETUPAVATARCOLLIDER_1_OFFSET))(npcComponent, colliderKey);
+		return ((::System::Void(*)(::FCJGEEGPFAC*, ::System::String*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETUPAVATARCOLLIDER_1_OFFSET))(npcComponent, colliderKey);
 	}
 
-	static ::System::Void EnableAvatarCollider(::COCJHGGDBCA* npcComponent)
+	static ::System::Void EnableAvatarCollider(::FCJGEEGPFAC* npcComponent)
 	{
-		return ((::System::Void(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ENABLEAVATARCOLLIDER_OFFSET))(npcComponent);
+		return ((::System::Void(*)(::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_ENABLEAVATARCOLLIDER_OFFSET))(npcComponent);
 	}
 
-	static ::System::Void DisableAvatarCollider(::COCJHGGDBCA* npcComponent)
+	static ::System::Void DisableAvatarCollider(::FCJGEEGPFAC* npcComponent)
 	{
-		return ((::System::Void(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_DISABLEAVATARCOLLIDER_OFFSET))(npcComponent);
+		return ((::System::Void(*)(::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_DISABLEAVATARCOLLIDER_OFFSET))(npcComponent);
 	}
 
-	static ::System::Void CheckOrSetupNPCColliderSize(::GEIHCPAOKKK* modelComponent)
+	static ::System::Void CheckOrSetupNPCColliderSize(::NPMDJLIFFLE* modelComponent)
 	{
-		return ((::System::Void(*)(::GEIHCPAOKKK*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_CHECKORSETUPNPCCOLLIDERSIZE_OFFSET))(modelComponent);
+		return ((::System::Void(*)(::NPMDJLIFFLE*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_CHECKORSETUPNPCCOLLIDERSIZE_OFFSET))(modelComponent);
 	}
 
 	static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Transform*>* SetupNPCAvatarAnimatorSlotTransformExpose(::UnityEngine::Animator* animator, ::UnityEngine::GameObject* avatarGo, ::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::System::String*>>* slotInfos)
@@ -356,19 +356,19 @@ public:
 		return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Transform*>*(*)(::UnityEngine::Animator*, ::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::System::String*>>*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETUPNPCAVATARANIMATORSLOTTRANSFORMEXPOSE_OFFSET))(animator, avatarGo, slotInfos);
 	}
 
-	static ::System::Void GetLODMaterials(::COCJHGGDBCA* npcComp, ::Il2CppArray<::UnityEngine::Material*>*& materials)
+	static ::System::Void GetLODMaterials(::FCJGEEGPFAC* npcComp, ::Il2CppArray<::UnityEngine::Material*>*& materials)
 	{
-		return ((::System::Void(*)(::COCJHGGDBCA*, ::Il2CppArray<::UnityEngine::Material*>*&))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_GETLODMATERIALS_OFFSET))(npcComp, materials);
+		return ((::System::Void(*)(::FCJGEEGPFAC*, ::Il2CppArray<::UnityEngine::Material*>*&))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_GETLODMATERIALS_OFFSET))(npcComp, materials);
 	}
 
-	static ::Cysharp::Threading::Tasks::UniTaskVoid StartChangeMeshLOD(::COCJHGGDBCA* npcComp, ::GIGFDLPMNND* materialComponent, ::NPCCrowd::Lod::ELODLevel oldLod, ::NPCCrowd::Lod::ELODLevel lod, ::System::Boolean forceNoFade, ::System::Threading::CancellationToken cancellationToken)
+	static ::Cysharp::Threading::Tasks::UniTaskVoid StartChangeMeshLOD(::FCJGEEGPFAC* npcComp, ::INBIFBBJNMN* materialComponent, ::NPCCrowd::Lod::ELODLevel oldLod, ::NPCCrowd::Lod::ELODLevel lod, ::System::Boolean forceNoFade, ::System::Threading::CancellationToken cancellationToken)
 	{
-		return ((::Cysharp::Threading::Tasks::UniTaskVoid(*)(::COCJHGGDBCA*, ::GIGFDLPMNND*, ::NPCCrowd::Lod::ELODLevel, ::NPCCrowd::Lod::ELODLevel, ::System::Boolean, ::System::Threading::CancellationToken))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_STARTCHANGEMESHLOD_OFFSET))(npcComp, materialComponent, oldLod, lod, forceNoFade, cancellationToken);
+		return ((::Cysharp::Threading::Tasks::UniTaskVoid(*)(::FCJGEEGPFAC*, ::INBIFBBJNMN*, ::NPCCrowd::Lod::ELODLevel, ::NPCCrowd::Lod::ELODLevel, ::System::Boolean, ::System::Threading::CancellationToken))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_STARTCHANGEMESHLOD_OFFSET))(npcComp, materialComponent, oldLod, lod, forceNoFade, cancellationToken);
 	}
 
-	static ::System::Void SetLODChangeState(::COCJHGGDBCA* npcComp, ::System::Boolean changing)
+	static ::System::Void SetLODChangeState(::FCJGEEGPFAC* npcComp, ::System::Boolean changing)
 	{
-		return ((::System::Void(*)(::COCJHGGDBCA*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETLODCHANGESTATE_OFFSET))(npcComp, changing);
+		return ((::System::Void(*)(::FCJGEEGPFAC*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETLODCHANGESTATE_OFFSET))(npcComp, changing);
 	}
 
 	static ::NPCCrowd::Lod::NPCLODRendererItem CreateLODRendererItem(::UnityEngine::Renderer* r, ::System::Boolean matInstanced)
@@ -396,9 +396,9 @@ public:
 		return ((::Cysharp::Threading::Tasks::UniTask(*)(::NPCCrowd::Avatar::NPCAvatarGOReference*, ::UnityEngine::MdbComponent*, ::System::Boolean, ::System::Threading::CancellationTokenSource*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_SETAVATARPARTMDBENABLEDAFTERLODTRANSITION_OFFSET))(goInfo, mdbComponent, enabled, taskToken);
 	}
 
-	static ::Cysharp::Threading::Tasks::UniTask LoadNewLODAsset(::NPCCrowd::Lod::NPCCrowdLodRuntimeData* lodRuntimeData, ::NPCAvatarRuntimeData* avatarRuntimeData, ::GIGFDLPMNND* materialComponent, ::NPCCrowd::Lod::ELODLevel oldLod, ::NPCCrowd::Lod::ELODLevel lod, ::System::Threading::CancellationToken cancellationToken, ::System::Collections::Generic::List_1<::NPCCrowd::Accessories::NPCAccessory*>* accessories, ::System::Boolean useGpuLod, ::COCJHGGDBCA* npcCmp)
+	static ::Cysharp::Threading::Tasks::UniTask LoadNewLODAsset(::NPCCrowd::Lod::NPCCrowdLodRuntimeData* lodRuntimeData, ::NPCAvatarRuntimeData* avatarRuntimeData, ::INBIFBBJNMN* materialComponent, ::NPCCrowd::Lod::ELODLevel oldLod, ::NPCCrowd::Lod::ELODLevel lod, ::System::Threading::CancellationToken cancellationToken, ::System::Collections::Generic::List_1<::NPCCrowd::Accessories::NPCAccessory*>* accessories, ::System::Boolean useGpuLod, ::FCJGEEGPFAC* npcCmp)
 	{
-		return ((::Cysharp::Threading::Tasks::UniTask(*)(::NPCCrowd::Lod::NPCCrowdLodRuntimeData*, ::NPCAvatarRuntimeData*, ::GIGFDLPMNND*, ::NPCCrowd::Lod::ELODLevel, ::NPCCrowd::Lod::ELODLevel, ::System::Threading::CancellationToken, ::System::Collections::Generic::List_1<::NPCCrowd::Accessories::NPCAccessory*>*, ::System::Boolean, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_LOADNEWLODASSET_OFFSET))(lodRuntimeData, avatarRuntimeData, materialComponent, oldLod, lod, cancellationToken, accessories, useGpuLod, npcCmp);
+		return ((::Cysharp::Threading::Tasks::UniTask(*)(::NPCCrowd::Lod::NPCCrowdLodRuntimeData*, ::NPCAvatarRuntimeData*, ::INBIFBBJNMN*, ::NPCCrowd::Lod::ELODLevel, ::NPCCrowd::Lod::ELODLevel, ::System::Threading::CancellationToken, ::System::Collections::Generic::List_1<::NPCCrowd::Accessories::NPCAccessory*>*, ::System::Boolean, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_LOADNEWLODASSET_OFFSET))(lodRuntimeData, avatarRuntimeData, materialComponent, oldLod, lod, cancellationToken, accessories, useGpuLod, npcCmp);
 	}
 
 	static ::System::Void UpdateRenderEntityFlag(::UnityEngine::Renderer* renderer, ::System::Boolean isSimpleModel)
@@ -406,9 +406,9 @@ public:
 		return ((::System::Void(*)(::UnityEngine::Renderer*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_UPDATERENDERENTITYFLAG_OFFSET))(renderer, isSimpleModel);
 	}
 
-	static ::System::Void PostFade(::NPCCrowd::Avatar::NPCAvatarGOReference* goInfo, ::NPCAvatarMeshAssetsSO* assetSo, ::NPCCrowd::Lod::ELODLevel oldLod, ::NPCCrowd::Lod::ELODLevel lod, ::System::Collections::Generic::List_1<::NPCCrowd::Accessories::NPCAccessory*>* accessories, ::GIGFDLPMNND* materialComponent, ::System::Boolean useGpuLod, ::NPCCrowd::Lod::NPCCrowdLodRuntimeData* lodRuntimeData)
+	static ::System::Void PostFade(::NPCCrowd::Avatar::NPCAvatarGOReference* goInfo, ::NPCAvatarMeshAssetsSO* assetSo, ::NPCCrowd::Lod::ELODLevel oldLod, ::NPCCrowd::Lod::ELODLevel lod, ::System::Collections::Generic::List_1<::NPCCrowd::Accessories::NPCAccessory*>* accessories, ::INBIFBBJNMN* materialComponent, ::System::Boolean useGpuLod, ::NPCCrowd::Lod::NPCCrowdLodRuntimeData* lodRuntimeData)
 	{
-		return ((::System::Void(*)(::NPCCrowd::Avatar::NPCAvatarGOReference*, ::NPCAvatarMeshAssetsSO*, ::NPCCrowd::Lod::ELODLevel, ::NPCCrowd::Lod::ELODLevel, ::System::Collections::Generic::List_1<::NPCCrowd::Accessories::NPCAccessory*>*, ::GIGFDLPMNND*, ::System::Boolean, ::NPCCrowd::Lod::NPCCrowdLodRuntimeData*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_POSTFADE_OFFSET))(goInfo, assetSo, oldLod, lod, accessories, materialComponent, useGpuLod, lodRuntimeData);
+		return ((::System::Void(*)(::NPCCrowd::Avatar::NPCAvatarGOReference*, ::NPCAvatarMeshAssetsSO*, ::NPCCrowd::Lod::ELODLevel, ::NPCCrowd::Lod::ELODLevel, ::System::Collections::Generic::List_1<::NPCCrowd::Accessories::NPCAccessory*>*, ::INBIFBBJNMN*, ::System::Boolean, ::NPCCrowd::Lod::NPCCrowdLodRuntimeData*))((::PBYTE)hIl2Cpp + NPCAVATARUTILS_POSTFADE_OFFSET))(goInfo, assetSo, oldLod, lod, accessories, materialComponent, useGpuLod, lodRuntimeData);
 	}
 
 	static ::System::Void SetRendererLODEnable(::UnityEngine::Renderer* renderer, ::System::Boolean enable, ::NPCCrowd::Lod::NPCCrowdLodRuntimeData* lodRuntimeData)

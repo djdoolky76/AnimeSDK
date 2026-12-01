@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 
-#define MOLEMOLE_GETPOSTGIRLITEMSHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x180ED930)
-#define MOLEMOLE_GETPOSTGIRLITEMSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x180EDBB0)
-#define MOLEMOLE_GETPOSTGIRLITEMSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x180ED940)
+#define MOLEMOLE_GETPOSTGIRLITEMSHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x1AD399A0)
+#define MOLEMOLE_GETPOSTGIRLITEMSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x1AD39C20)
+#define MOLEMOLE_GETPOSTGIRLITEMSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD399B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GetPostGirlItemShow_TypeDefinitionIndex = 79984;
+	inline static constexpr unsigned int GetPostGirlItemShow_TypeDefinitionIndex = 57990;
 
 	class GetPostGirlItemShow : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::HGAJKHIMKJP* Item; // 0x28
+		::LLCDNGJDBDO* Item; // 0x28
 
-		::System::Void _ctor(::HGAJKHIMKJP* itemData)
+		::System::Void _ctor(::LLCDNGJDBDO* itemData)
 		{
-			return ((::System::Void(*)(::PVOID, ::HGAJKHIMKJP*))((::PBYTE)hIl2Cpp + MOLEMOLE_GETPOSTGIRLITEMSHOW__CTOR_OFFSET))(this, itemData);
+			return ((::System::Void(*)(::PVOID, ::LLCDNGJDBDO*))((::PBYTE)hIl2Cpp + MOLEMOLE_GETPOSTGIRLITEMSHOW__CTOR_OFFSET))(this, itemData);
 		}
 
 		::System::Int32 get_Priority()

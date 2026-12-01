@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIRoleEquipReplaceWidgetController; }
 
-#define MOLEMOLE_UIROLEWEAPONRECOMMENDPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17D9FD70)
+#define MOLEMOLE_UIROLEWEAPONRECOMMENDPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2B1750)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleWeaponRecommendPopContext_TypeDefinitionIndex = 78123;
+	inline static constexpr unsigned int UIRoleWeaponRecommendPopContext_TypeDefinitionIndex = 81060;
 
 	class UIRoleWeaponRecommendPopContext : public ::MoleMole::UIControllerContextBase
 	{

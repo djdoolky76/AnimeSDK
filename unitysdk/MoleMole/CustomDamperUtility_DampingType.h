@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CustomDamperUtility_DampingType_TypeDefinitionIndex = 68595;
+	inline static constexpr unsigned int CustomDamperUtility_DampingType_TypeDefinitionIndex = 50177;
 
 	enum class CustomDamperUtility_DampingType : ::System::Int32
 	{
-		SpringCritical = 2,
-		Spring = 1,
 		Normal = 0,
+		Spring = 1,
+		SpringCritical = 2,
 	};
 }

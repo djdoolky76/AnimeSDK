@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Sirenix/OdinInspector/SerializedMonoBehaviour.h"
 
-#define MOLEMOLE_UITESTLAUNCHERINEDITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x19C9CE10)
+#define MOLEMOLE_UITESTLAUNCHERINEDITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x18FEF5D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITestLauncherInEditor_TypeDefinitionIndex = 45316;
+	inline static constexpr unsigned int UITestLauncherInEditor_TypeDefinitionIndex = 95817;
 
 	class UITestLauncherInEditor : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

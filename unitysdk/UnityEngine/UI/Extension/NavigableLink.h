@@ -8,7 +8,7 @@ namespace UnityEngine::UI::Extension { class UILocalizationText; }
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int NavigableLink_TypeDefinitionIndex = 57902;
+	inline static constexpr unsigned int NavigableLink_TypeDefinitionIndex = 79919;
 
 	struct alignas(8) NavigableLink
 	{

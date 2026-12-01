@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class IEqualityCo
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int ArrayHelpers___c__DisplayClass34_0_1_TypeDefinitionIndex = 32106;
+	inline static constexpr unsigned int ArrayHelpers___c__DisplayClass34_0_1_TypeDefinitionIndex = 33014;
 
 	template <typename T>
 	class ArrayHelpers___c__DisplayClass34_0_1 : public ::System::Object

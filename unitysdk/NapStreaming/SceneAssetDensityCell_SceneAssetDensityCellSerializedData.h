@@ -4,7 +4,7 @@
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int SceneAssetDensityCell_SceneAssetDensityCellSerializedData_TypeDefinitionIndex = 52314;
+	inline static constexpr unsigned int SceneAssetDensityCell_SceneAssetDensityCellSerializedData_TypeDefinitionIndex = 59632;
 
 	struct alignas(4) SceneAssetDensityCell_SceneAssetDensityCellSerializedData
 	{

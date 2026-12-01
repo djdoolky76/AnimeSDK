@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIShoppingMallV2PageController_BgAnimationState_TypeDefinitionIndex = 77171;
+	inline static constexpr unsigned int UIShoppingMallV2PageController_BgAnimationState_TypeDefinitionIndex = 55882;
 
 	enum class UIShoppingMallV2PageController_BgAnimationState : ::System::Int32
 	{
-		ShowImmediate = 2,
 		FadeIn = 0,
+		ShowImmediate = 2,
 		FadeOut = 1,
 	};
 }

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Bounds.h"
 
-#define MOLEMOLE_SMAPGROUPMEMBERSTATECONFIGBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x146A9280)
+#define MOLEMOLE_SMAPGROUPMEMBERSTATECONFIGBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4D6840)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SMapGroupMemberStateConfigBounds_TypeDefinitionIndex = 53594;
+	inline static constexpr unsigned int SMapGroupMemberStateConfigBounds_TypeDefinitionIndex = 54241;
 
 	class SMapGroupMemberStateConfigBounds : public ::System::Object
 	{

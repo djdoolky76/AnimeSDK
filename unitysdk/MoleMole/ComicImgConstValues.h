@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicImgConstValues_TypeDefinitionIndex = 32209;
+	inline static constexpr unsigned int ComicImgConstValues_TypeDefinitionIndex = 33117;
 
 	class ComicImgConstValues : public ::System::Object
 	{

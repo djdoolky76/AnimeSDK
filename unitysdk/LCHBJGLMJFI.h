@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/OHPEPALJBOA.h"
+
+class CDFPNCIFNDC;
+class LDAIDLAEFMG;
+class MMBBJPKNCOJ;
+namespace DG::Tweening { class Tweener; }
+
+#define LCHBJGLMJFI_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x183BB140)
+#define LCHBJGLMJFI_DMNIOLOFGJL_OFFSET UNITYSDK_OFFSET(0x183BB0B0)
+#define LCHBJGLMJFI_EHPAPALHCIK_OFFSET UNITYSDK_OFFSET(0x183BB220)
+#define LCHBJGLMJFI_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x183BB0F0)
+#define LCHBJGLMJFI_IIIOCCLJIOL_OFFSET UNITYSDK_OFFSET(0x183BB260)
+#define LCHBJGLMJFI_IKJKOKLHINL_OFFSET UNITYSDK_OFFSET(0x183BB210)
+#define LCHBJGLMJFI_PELONFNCLOJ_OFFSET UNITYSDK_OFFSET(0x183BB1D0)
+#define LCHBJGLMJFI__CTOR_OFFSET UNITYSDK_OFFSET(0x183BAFF0)
+
+inline static constexpr unsigned int LCHBJGLMJFI_TypeDefinitionIndex = 60459;
+
+class LCHBJGLMJFI : public ::OHPEPALJBOA
+{
+public:
+	::DG::Tweening::Tweener* AAMNDFIHOHM; // 0x28
+	::LDAIDLAEFMG* JPODPJDKNFJ; // 0x30
+	::System::Boolean AGALIANKDOP; // 0x38
+
+	::System::Void _ctor(::CDFPNCIFNDC* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::CDFPNCIFNDC*))((::PBYTE)hIl2Cpp + LCHBJGLMJFI__CTOR_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void DMNIOLOFGJL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LCHBJGLMJFI_DMNIOLOFGJL_OFFSET))(this);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + LCHBJGLMJFI_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + LCHBJGLMJFI_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void PELONFNCLOJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LCHBJGLMJFI_PELONFNCLOJ_OFFSET))(this);
+	}
+
+	::System::Void IKJKOKLHINL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LCHBJGLMJFI_IKJKOKLHINL_OFFSET))(this);
+	}
+
+	::System::Void EHPAPALHCIK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LCHBJGLMJFI_EHPAPALHCIK_OFFSET))(this);
+	}
+
+	::System::Void IIIOCCLJIOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LCHBJGLMJFI_IIIOCCLJIOL_OFFSET))(this);
+	}
+};

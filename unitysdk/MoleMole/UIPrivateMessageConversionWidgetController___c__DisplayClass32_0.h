@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIPrivateMessageConversionWidgetController; }
 
-#define MOLEMOLE_UIPRIVATEMESSAGECONVERSIONWIDGETCONTROLLER___C__DISPLAYCLASS32_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19073080)
-#define MOLEMOLE_UIPRIVATEMESSAGECONVERSIONWIDGETCONTROLLER___C__DISPLAYCLASS32_0__SETFINISH_B__0_OFFSET UNITYSDK_OFFSET(0x19073090)
+#define MOLEMOLE_UIPRIVATEMESSAGECONVERSIONWIDGETCONTROLLER___C__DISPLAYCLASS32_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A199460)
+#define MOLEMOLE_UIPRIVATEMESSAGECONVERSIONWIDGETCONTROLLER___C__DISPLAYCLASS32_0__SETFINISH_B__0_OFFSET UNITYSDK_OFFSET(0x1A199470)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPrivateMessageConversionWidgetController___c__DisplayClass32_0_TypeDefinitionIndex = 57257;
+	inline static constexpr unsigned int UIPrivateMessageConversionWidgetController___c__DisplayClass32_0_TypeDefinitionIndex = 50480;
 
 	class UIPrivateMessageConversionWidgetController___c__DisplayClass32_0 : public ::System::Object
 	{

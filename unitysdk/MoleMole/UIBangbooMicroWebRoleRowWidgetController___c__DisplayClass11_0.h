@@ -5,12 +5,12 @@
 namespace MoleMole { class UIBangbooMicroWebRoleRowWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIBANGBOOMICROWEBROLEROWWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19FA4830)
-#define MOLEMOLE_UIBANGBOOMICROWEBROLEROWWIDGETCONTROLLER___C__DISPLAYCLASS11_0__PLAYUNLOCKANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x19FA4840)
+#define MOLEMOLE_UIBANGBOOMICROWEBROLEROWWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BFFEDC0)
+#define MOLEMOLE_UIBANGBOOMICROWEBROLEROWWIDGETCONTROLLER___C__DISPLAYCLASS11_0__PLAYUNLOCKANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x1BFFEDD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooMicroWebRoleRowWidgetController___c__DisplayClass11_0_TypeDefinitionIndex = 64894;
+	inline static constexpr unsigned int UIBangbooMicroWebRoleRowWidgetController___c__DisplayClass11_0_TypeDefinitionIndex = 96702;
 
 	class UIBangbooMicroWebRoleRowWidgetController___c__DisplayClass11_0 : public ::System::Object
 	{

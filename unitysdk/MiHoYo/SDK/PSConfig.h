@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_PSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEC83E0)
+#define MIHOYO_SDK_PSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F8574C0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PSConfig_TypeDefinitionIndex = 19162;
+	inline static constexpr unsigned int PSConfig_TypeDefinitionIndex = 19734;
 
 	class PSConfig : public ::System::Object
 	{

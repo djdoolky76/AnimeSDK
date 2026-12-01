@@ -7,7 +7,7 @@ namespace UnityEngine::Rendering::Universal { class VisualEnvironmentE; }
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VisualEnvironmentE_CachedWeatherHolderData_TypeDefinitionIndex = 26363;
+	inline static constexpr unsigned int VisualEnvironmentE_CachedWeatherHolderData_TypeDefinitionIndex = 28020;
 
 	struct alignas(8) VisualEnvironmentE_CachedWeatherHolderData
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDGetNapCameraSequence_3_TypeDefinitionIndex = 80189;
+	inline static constexpr unsigned int LDGetNapCameraSequence_3_TypeDefinitionIndex = 41500;
 
 	template <typename T1, typename T2, typename T3>
 	class LDGetNapCameraSequence_3

@@ -7,21 +7,21 @@ namespace MiHoYo::SDK::Win { class ComboManager; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS54_0__BEFOREVERIFY_B__0_OFFSET UNITYSDK_OFFSET(0x1CAF24B0)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS54_0__BEFOREVERIFY_B__1_OFFSET UNITYSDK_OFFSET(0x1CAF2DF0)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS54_0__BEFOREVERIFY_B__2_OFFSET UNITYSDK_OFFSET(0x1CAF2EB0)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS54_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CAF24A0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS54_0__BEFOREVERIFY_B__0_OFFSET UNITYSDK_OFFSET(0x1E11E340)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS54_0__BEFOREVERIFY_B__1_OFFSET UNITYSDK_OFFSET(0x1E11EC80)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS54_0__BEFOREVERIFY_B__2_OFFSET UNITYSDK_OFFSET(0x1E11ED40)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS54_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E11E330)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass54_0_TypeDefinitionIndex = 20727;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass54_0_TypeDefinitionIndex = 21321;
 
 	class ComboManager___c__DisplayClass54_0 : public ::System::Object
 	{
 	public:
 		::System::Action_1<::System::String*>* __9__1; // 0x10
-		::System::Action_1<::System::String*>* callback; // 0x18
-		::System::Action_1<::System::String*>* __9__2; // 0x20
+		::System::Action_1<::System::String*>* __9__2; // 0x18
+		::System::Action_1<::System::String*>* callback; // 0x20
 		::MiHoYo::SDK::Win::ComboManager* __4__this; // 0x28
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ReflectionProbeClearFlags_TypeDefinitionIndex = 6198;
+	inline static constexpr unsigned int ReflectionProbeClearFlags_TypeDefinitionIndex = 6201;
 
 	enum class ReflectionProbeClearFlags : ::System::Int32
 	{

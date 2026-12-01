@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HollowUseItemOperateType_TypeDefinitionIndex = 88748;
+	inline static constexpr unsigned int HollowUseItemOperateType_TypeDefinitionIndex = 69996;
 
 	enum class HollowUseItemOperateType : ::System::Int32
 	{

@@ -7,44 +7,44 @@
 #include "unitysdk/FlexBuffers/FlxValue.h"
 #include "unitysdk/Foundation/AssetPath.h"
 
-class FKNIEPCILLG;
+class LODKMMPEDHL;
 namespace MoleMole::Config { class AssetIndex; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::IO { class Stream; }
 
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_ACDFBNEDGJF_OFFSET UNITYSDK_OFFSET(0xFAB4CE0)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_BEIEJEJODAC_OFFSET UNITYSDK_OFFSET(0xFAB2D40)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_CAGNDHJIOGB_OFFSET UNITYSDK_OFFSET(0xFAB5030)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_DFFLIKFAENB_OFFSET UNITYSDK_OFFSET(0xFAB5B90)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_DPIHOJBBGLA_OFFSET UNITYSDK_OFFSET(0xFAB5BE0)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FHNLOBJNFBP_OFFSET UNITYSDK_OFFSET(0xFAB4D50)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FKGIIOAEBBN_OFFSET UNITYSDK_OFFSET(0xFAB2DE0)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FROMBINARY_OFFSET UNITYSDK_OFFSET(0xFAB2A60)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FROMFLX_OFFSET UNITYSDK_OFFSET(0xFAB27A0)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_IAEALJJMOKA_OFFSET UNITYSDK_OFFSET(0xFAB2AC0)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_JNAOKLJJAAG_OFFSET UNITYSDK_OFFSET(0xFAB3A10)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_LHMFFPFMKFF_OFFSET UNITYSDK_OFFSET(0xFAB5080)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_LNFENFDLMIG_OFFSET UNITYSDK_OFFSET(0xFAB5130)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_MHMDOBHOOIL_OFFSET UNITYSDK_OFFSET(0xFAB2F50)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_OAPPEBNOACK_1_OFFSET UNITYSDK_OFFSET(0xFAB5C20)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_OAPPEBNOACK_OFFSET UNITYSDK_OFFSET(0xFAB2EB0)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_PDHKICNJNGG_OFFSET UNITYSDK_OFFSET(0xFAB2820)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_TOSTRING_OFFSET UNITYSDK_OFFSET(0xFAB2650)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER__CCTOR_OFFSET UNITYSDK_OFFSET(0xFAB2CA0)
-#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0xFAB2C90)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x125A32D0)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_BDFGAHCBOCJ_1_OFFSET UNITYSDK_OFFSET(0x125A3310)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_BDFGAHCBOCJ_OFFSET UNITYSDK_OFFSET(0x125A13C0)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_DECPEJIOGPN_OFFSET UNITYSDK_OFFSET(0x125A2000)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_DLBKMFAMCBB_OFFSET UNITYSDK_OFFSET(0x125A1370)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_EDILCCFGBKI_OFFSET UNITYSDK_OFFSET(0x125A33A0)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FDOMEIFGCJK_OFFSET UNITYSDK_OFFSET(0x125A3450)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x125A0E10)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x125A0DB0)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FROMFLX_OFFSET UNITYSDK_OFFSET(0x125A0AF0)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_GCIKCBLGANE_OFFSET UNITYSDK_OFFSET(0x125A15A0)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x125A0B70)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_IDECFGOFEBP_OFFSET UNITYSDK_OFFSET(0x125A1460)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_IFKEJEGCJEL_OFFSET UNITYSDK_OFFSET(0x125A1090)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_IMBAMAPCBOF_OFFSET UNITYSDK_OFFSET(0x125A34A0)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_IOFMIJKDGAF_OFFSET UNITYSDK_OFFSET(0x125A3550)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_JEADAOFGFAH_OFFSET UNITYSDK_OFFSET(0x125A14D0)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x125A09A0)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER__CCTOR_OFFSET UNITYSDK_OFFSET(0x125A0FF0)
+#define MOLEMOLE_CONFIG_ASSETINDEXCONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0x125A0FE0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AssetIndexContainer_TypeDefinitionIndex = 92865;
+	inline static constexpr unsigned int AssetIndexContainer_TypeDefinitionIndex = 92788;
 
 	class AssetIndexContainer : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::Foundation::ResourceFileType, ::System::ValueTuple_2<::System::UInt64, ::MoleMole::Config::AssetIndexContainer*>>** StaticGet_AssetIndexCacheDict()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::Foundation::ResourceFileType, ::System::ValueTuple_2<::System::UInt64, ::MoleMole::Config::AssetIndexContainer*>>**)Il2CppClass::FromTypeDefinitionIndex(AssetIndexContainer_TypeDefinitionIndex)->GetStaticField(0x51680);
+			return (::System::Collections::Generic::Dictionary_2<::Foundation::ResourceFileType, ::System::ValueTuple_2<::System::UInt64, ::MoleMole::Config::AssetIndexContainer*>>**)Il2CppClass::FromTypeDefinitionIndex(AssetIndexContainer_TypeDefinitionIndex)->GetStaticField(0x54B80);
 		}
 		// static const ::System::String* ASSET_INDEX_FILE_PREFIX; // 0x0
 		::MoleMole::Config::AssetIndex* assetIndex; // 0x10
@@ -64,89 +64,89 @@ namespace MoleMole::Config
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_TOSTRING_OFFSET))(this);
 		}
 
-		::System::Boolean FromFlx(::FlexBuffers::FlxValue HHIJHDFHPOI)
+		::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FROMFLX_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FROMFLX_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FROMBINARY_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 
-		::System::Boolean PDHKICNJNGG(::FlexBuffers::FlxMap HHIJHDFHPOI)
+		static ::Il2CppArray<::System::Byte>* IFKEJEGCJEL(::System::IO::Stream* MBMFEGPFAHA)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_PDHKICNJNGG_OFFSET))(this, HHIJHDFHPOI);
+			return ((::Il2CppArray<::System::Byte>*(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_IFKEJEGCJEL_OFFSET))(MBMFEGPFAHA);
 		}
 
-		static ::System::String* BEIEJEJODAC(::Foundation::ResourceFileType FMCHIMDIKBB)
+		::System::Collections::Generic::List_1<::System::UInt64>* DLBKMFAMCBB()
 		{
-			return ((::System::String*(*)(::Foundation::ResourceFileType))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_BEIEJEJODAC_OFFSET))(FMCHIMDIKBB);
+			return ((::System::Collections::Generic::List_1<::System::UInt64>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_DLBKMFAMCBB_OFFSET))(this);
 		}
 
-		static ::System::String* FKGIIOAEBBN(::Foundation::ResourceFileType FMCHIMDIKBB)
+		static ::System::String* BDFGAHCBOCJ(::System::String* BHBFHILLCEA)
 		{
-			return ((::System::String*(*)(::Foundation::ResourceFileType))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FKGIIOAEBBN_OFFSET))(FMCHIMDIKBB);
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_BDFGAHCBOCJ_OFFSET))(BHBFHILLCEA);
 		}
 
-		static ::Il2CppArray<::System::Byte>* MHMDOBHOOIL(::MoleMole::Config::AssetIndexContainer* GCAFOPAKCIL)
+		::System::Void IDECFGOFEBP()
 		{
-			return ((::Il2CppArray<::System::Byte>*(*)(::MoleMole::Config::AssetIndexContainer*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_MHMDOBHOOIL_OFFSET))(GCAFOPAKCIL);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_IDECFGOFEBP_OFFSET))(this);
 		}
 
-		static ::System::Void JNAOKLJJAAG(::Il2CppArray<::System::Byte>* AOADDGCDELC, ::MoleMole::Config::AssetIndexContainer* GCAFOPAKCIL)
+		static ::System::String* JEADAOFGFAH(::Foundation::ResourceFileType HKNNGGFDEEE)
 		{
-			return ((::System::Void(*)(::Il2CppArray<::System::Byte>*, ::MoleMole::Config::AssetIndexContainer*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_JNAOKLJJAAG_OFFSET))(AOADDGCDELC, GCAFOPAKCIL);
+			return ((::System::String*(*)(::Foundation::ResourceFileType))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_JEADAOFGFAH_OFFSET))(HKNNGGFDEEE);
 		}
 
-		::System::Void ACDFBNEDGJF()
+		static ::MoleMole::Config::AssetIndexContainer* GCIKCBLGANE(::System::String* EILEAKJCHOA, ::Foundation::ResourceFileType HKNNGGFDEEE, ::System::Boolean& POMMGPPDGPE)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_ACDFBNEDGJF_OFFSET))(this);
+			return ((::MoleMole::Config::AssetIndexContainer*(*)(::System::String*, ::Foundation::ResourceFileType, ::System::Boolean&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_GCIKCBLGANE_OFFSET))(EILEAKJCHOA, HKNNGGFDEEE, POMMGPPDGPE);
 		}
 
-		static ::Il2CppArray<::System::Byte>* FHNLOBJNFBP(::System::IO::Stream* CPKODGLINAO)
+		::System::String* BAFJFFOCDAC()
 		{
-			return ((::Il2CppArray<::System::Byte>*(*)(::System::IO::Stream*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FHNLOBJNFBP_OFFSET))(CPKODGLINAO);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_BAFJFFOCDAC_OFFSET))(this);
 		}
 
-		static ::System::String* OAPPEBNOACK(::System::String* BHNHOEONIBL)
+		static ::System::String* BDFGAHCBOCJ_1(::Foundation::ResourceFileType HKNNGGFDEEE)
 		{
-			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_OAPPEBNOACK_OFFSET))(BHNHOEONIBL);
+			return ((::System::String*(*)(::Foundation::ResourceFileType))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_BDFGAHCBOCJ_1_OFFSET))(HKNNGGFDEEE);
 		}
 
-		::System::Collections::Generic::List_1<::Foundation::AssetPath>* CAGNDHJIOGB()
+		::System::Void EDILCCFGBKI(::System::String* LDLHLNOHIFN)
 		{
-			return ((::System::Collections::Generic::List_1<::Foundation::AssetPath>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_CAGNDHJIOGB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_EDILCCFGBKI_OFFSET))(this, LDLHLNOHIFN);
 		}
 
-		::System::Void LHMFFPFMKFF(::System::String* EHOBGNBEKIJ)
+		::System::Collections::Generic::List_1<::Foundation::AssetPath>* FDOMEIFGCJK()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_LHMFFPFMKFF_OFFSET))(this, EHOBGNBEKIJ);
+			return ((::System::Collections::Generic::List_1<::Foundation::AssetPath>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FDOMEIFGCJK_OFFSET))(this);
 		}
 
-		static ::MoleMole::Config::AssetIndexContainer* LNFENFDLMIG(::System::String* CEKNHIDPNNA, ::Foundation::ResourceFileType FMCHIMDIKBB, ::System::Boolean& DBBIDCBDBDB)
+		static ::System::String* IMBAMAPCBOF(::Foundation::ResourceFileType HKNNGGFDEEE)
 		{
-			return ((::MoleMole::Config::AssetIndexContainer*(*)(::System::String*, ::Foundation::ResourceFileType, ::System::Boolean&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_LNFENFDLMIG_OFFSET))(CEKNHIDPNNA, FMCHIMDIKBB, DBBIDCBDBDB);
+			return ((::System::String*(*)(::Foundation::ResourceFileType))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_IMBAMAPCBOF_OFFSET))(HKNNGGFDEEE);
 		}
 
-		::System::Collections::Generic::List_1<::System::UInt64>* DFFLIKFAENB()
+		::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
 		{
-			return ((::System::Collections::Generic::List_1<::System::UInt64>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_DFFLIKFAENB_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::String* DPIHOJBBGLA()
+		static ::System::Void DECPEJIOGPN(::Il2CppArray<::System::Byte>* AEPAOOJPCLJ, ::MoleMole::Config::AssetIndexContainer* MDILDLNHEAC)
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_DPIHOJBBGLA_OFFSET))(this);
+			return ((::System::Void(*)(::Il2CppArray<::System::Byte>*, ::MoleMole::Config::AssetIndexContainer*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_DECPEJIOGPN_OFFSET))(AEPAOOJPCLJ, MDILDLNHEAC);
 		}
 
-		::System::Boolean IAEALJJMOKA(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		static ::Il2CppArray<::System::Byte>* IOFMIJKDGAF(::MoleMole::Config::AssetIndexContainer* MDILDLNHEAC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_IAEALJJMOKA_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::Il2CppArray<::System::Byte>*(*)(::MoleMole::Config::AssetIndexContainer*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_IOFMIJKDGAF_OFFSET))(MDILDLNHEAC);
 		}
 
-		static ::System::String* OAPPEBNOACK_1(::Foundation::ResourceFileType FMCHIMDIKBB)
+		::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::String*(*)(::Foundation::ResourceFileType))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_OAPPEBNOACK_1_OFFSET))(FMCHIMDIKBB);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEXCONTAINER_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 	};
 }

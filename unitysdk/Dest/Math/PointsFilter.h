@@ -7,11 +7,11 @@
 namespace Dest::Math { class Rand; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DEST_MATH_POINTSFILTER_DISTANCEFILTER_OFFSET UNITYSDK_OFFSET(0x1FE5A600)
+#define DEST_MATH_POINTSFILTER_DISTANCEFILTER_OFFSET UNITYSDK_OFFSET(0x215C41D0)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int PointsFilter_TypeDefinitionIndex = 35032;
+	inline static constexpr unsigned int PointsFilter_TypeDefinitionIndex = 35940;
 
 	class PointsFilter : public ::System::Object
 	{

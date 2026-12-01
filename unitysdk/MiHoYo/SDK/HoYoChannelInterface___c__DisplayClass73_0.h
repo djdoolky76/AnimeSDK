@@ -6,18 +6,18 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelCheckoutResult; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS73_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EAC2BF0)
-#define MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS73_0__ONCHECKOUTCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1EAC2C00)
+#define MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS73_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE49030)
+#define MIHOYO_SDK_HOYOCHANNELINTERFACE___C__DISPLAYCLASS73_0__ONCHECKOUTCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1FE49040)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelInterface___c__DisplayClass73_0_TypeDefinitionIndex = 35553;
+	inline static constexpr unsigned int HoYoChannelInterface___c__DisplayClass73_0_TypeDefinitionIndex = 36462;
 
 	class HoYoChannelInterface___c__DisplayClass73_0 : public ::System::Object
 	{
 	public:
-		::System::String* jsonResponse; // 0x10
-		::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelCheckoutResult*>* callback; // 0x18
+		::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelCheckoutResult*>* callback; // 0x10
+		::System::String* jsonResponse; // 0x18
 		::System::Int32 resultCode; // 0x20
 
 		::System::Void _ctor()

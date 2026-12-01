@@ -3,7 +3,7 @@
 
 namespace MonoNotRelateGameLogic
 {
-	inline static constexpr unsigned int GameTimeClockObject_Axis_TypeDefinitionIndex = 87815;
+	inline static constexpr unsigned int GameTimeClockObject_Axis_TypeDefinitionIndex = 68605;
 
 	enum class GameTimeClockObject_Axis : ::System::Int32
 	{

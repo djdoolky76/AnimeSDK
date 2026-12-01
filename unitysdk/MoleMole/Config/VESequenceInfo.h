@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_VESEQUENCEINFO_GETALLVEKEY_OFFSET UNITYSDK_OFFSET(0x1A772590)
-#define MOLEMOLE_CONFIG_VESEQUENCEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1A772610)
+#define MOLEMOLE_CONFIG_VESEQUENCEINFO_GETALLVEKEY_OFFSET UNITYSDK_OFFSET(0x1BEAFCB0)
+#define MOLEMOLE_CONFIG_VESEQUENCEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEAFD30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int VESequenceInfo_TypeDefinitionIndex = 39206;
+	inline static constexpr unsigned int VESequenceInfo_TypeDefinitionIndex = 80517;
 
 	class VESequenceInfo : public ::System::Object
 	{

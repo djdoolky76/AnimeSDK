@@ -6,26 +6,26 @@
 #include "unitysdk/NPCCrowd/Avatar/FNPCCrowdAvatarDitherInputFragment.h"
 #include "unitysdk/Unity/Jobs/JobHandle.h"
 
-class COCJHGGDBCA;
+class FCJGEEGPFAC;
 namespace NPCCrowd { class NPCCrowdNativeDataManager; }
 namespace NPCCrowd::Ability { class NPCAbility; }
 namespace NPCCrowd::Ability { class NPCAbilityRuntimeData; }
 namespace NPCCrowd::Avatar { class NPCCrowdNativeAvatarDitherData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1003AB50)
-#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_HASDIRTYFLAG_OFFSET UNITYSDK_OFFSET(0x1003AE20)
-#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_PREPARE_OFFSET UNITYSDK_OFFSET(0x1003A660)
-#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_SYNCDIRTYSTATE_OFFSET UNITYSDK_OFFSET(0x1003A8D0)
-#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYCREATECONFIG_OFFSET UNITYSDK_OFFSET(0x1003AE70)
-#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYCREATEINPUT_OFFSET UNITYSDK_OFFSET(0x1003B040)
-#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYGETABILITYRUNTIMEINDEX_OFFSET UNITYSDK_OFFSET(0x1003B290)
-#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYGETDITHERABILITYSNAPSHOT_OFFSET UNITYSDK_OFFSET(0x1003B120)
-#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1003B330)
+#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1080CC20)
+#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_HASDIRTYFLAG_OFFSET UNITYSDK_OFFSET(0x1080CEF0)
+#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_PREPARE_OFFSET UNITYSDK_OFFSET(0x1080C6F0)
+#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_SYNCDIRTYSTATE_OFFSET UNITYSDK_OFFSET(0x1080C960)
+#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYCREATECONFIG_OFFSET UNITYSDK_OFFSET(0x1080CF40)
+#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYCREATEINPUT_OFFSET UNITYSDK_OFFSET(0x1080D120)
+#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYGETABILITYRUNTIMEINDEX_OFFSET UNITYSDK_OFFSET(0x1080D390)
+#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYGETDITHERABILITYSNAPSHOT_OFFSET UNITYSDK_OFFSET(0x1080D210)
+#define NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1080D430)
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int NPCCrowdNativeAvatarDitherProcessor_TypeDefinitionIndex = 50345;
+	inline static constexpr unsigned int NPCCrowdNativeAvatarDitherProcessor_TypeDefinitionIndex = 93784;
 
 	class NPCCrowdNativeAvatarDitherProcessor : public ::System::Object
 	{
@@ -53,19 +53,19 @@ namespace NPCCrowd::Avatar
 			return ((::System::Void(*)(::PVOID, ::NPCCrowd::NPCCrowdNativeDataManager*, ::NPCCrowd::Avatar::NPCCrowdNativeAvatarDitherData*))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_SYNCDIRTYSTATE_OFFSET))(this, manager, ditherData);
 		}
 
-		static ::System::Boolean TryCreateInput(::COCJHGGDBCA* npcComp, ::NPCCrowd::Avatar::FNPCCrowdAvatarDitherInputFragment& input)
+		static ::System::Boolean TryCreateInput(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Avatar::FNPCCrowdAvatarDitherInputFragment& input)
 		{
-			return ((::System::Boolean(*)(::COCJHGGDBCA*, ::NPCCrowd::Avatar::FNPCCrowdAvatarDitherInputFragment&))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYCREATEINPUT_OFFSET))(npcComp, input);
+			return ((::System::Boolean(*)(::FCJGEEGPFAC*, ::NPCCrowd::Avatar::FNPCCrowdAvatarDitherInputFragment&))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYCREATEINPUT_OFFSET))(npcComp, input);
 		}
 
-		static ::System::Boolean TryCreateConfig(::COCJHGGDBCA* npcComp, ::NPCCrowd::Avatar::FNPCCrowdAvatarDitherInputFragment& config)
+		static ::System::Boolean TryCreateConfig(::FCJGEEGPFAC* npcComp, ::NPCCrowd::Avatar::FNPCCrowdAvatarDitherInputFragment& config)
 		{
-			return ((::System::Boolean(*)(::COCJHGGDBCA*, ::NPCCrowd::Avatar::FNPCCrowdAvatarDitherInputFragment&))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYCREATECONFIG_OFFSET))(npcComp, config);
+			return ((::System::Boolean(*)(::FCJGEEGPFAC*, ::NPCCrowd::Avatar::FNPCCrowdAvatarDitherInputFragment&))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYCREATECONFIG_OFFSET))(npcComp, config);
 		}
 
-		static ::System::Boolean TryGetDitherAbilitySnapshot(::NPCCrowd::Ability::NPCAbility* ability, ::System::Boolean& startFadeOutFromAbility, ::System::Boolean& collisionDither)
+		static ::System::Boolean TryGetDitherAbilitySnapshot(::NPCCrowd::Ability::NPCAbility* ability, ::System::Boolean& startFadeOutFromAbility, ::System::Boolean& collisionDither, ::System::Boolean& chatDither)
 		{
-			return ((::System::Boolean(*)(::NPCCrowd::Ability::NPCAbility*, ::System::Boolean&, ::System::Boolean&))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYGETDITHERABILITYSNAPSHOT_OFFSET))(ability, startFadeOutFromAbility, collisionDither);
+			return ((::System::Boolean(*)(::NPCCrowd::Ability::NPCAbility*, ::System::Boolean&, ::System::Boolean&, ::System::Boolean&))((::PBYTE)hIl2Cpp + NPCCROWD_AVATAR_NPCCROWDNATIVEAVATARDITHERPROCESSOR_TRYGETDITHERABILITYSNAPSHOT_OFFSET))(ability, startFadeOutFromAbility, collisionDither, chatDither);
 		}
 
 		static ::System::Boolean TryGetAbilityRuntimeIndex(::NPCCrowd::Ability::NPCAbility* ability, ::NPCCrowd::Ability::NPCAbilityRuntimeData*& runtime, ::System::Int32& index)

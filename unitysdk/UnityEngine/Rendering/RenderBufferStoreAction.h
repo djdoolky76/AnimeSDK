@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int RenderBufferStoreAction_TypeDefinitionIndex = 6173;
+	inline static constexpr unsigned int RenderBufferStoreAction_TypeDefinitionIndex = 6176;
 
 	enum class RenderBufferStoreAction : ::System::Int32
 	{

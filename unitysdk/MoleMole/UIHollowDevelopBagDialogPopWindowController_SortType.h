@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowDevelopBagDialogPopWindowController_SortType_TypeDefinitionIndex = 91657;
+	inline static constexpr unsigned int UIHollowDevelopBagDialogPopWindowController_SortType_TypeDefinitionIndex = 53692;
 
 	enum class UIHollowDevelopBagDialogPopWindowController_SortType : ::System::Int32
 	{
-		Normal = 1,
 		Rarity = 2,
+		Normal = 1,
 		GetTime = 0,
 	};
 }

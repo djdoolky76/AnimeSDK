@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ALEDBNLAHOP.h"
+#include "unitysdk/EACCBGCMCJP.h"
+
+class LEBECIPEAFO;
+
+#define DBHKICGCBGL_BJMPKLEAPEB_OFFSET UNITYSDK_OFFSET(0x11C9EB90)
+#define DBHKICGCBGL_HCDCPCMIDOA_OFFSET UNITYSDK_OFFSET(0x11C9F040)
+#define DBHKICGCBGL_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x11C9EFB0)
+#define DBHKICGCBGL_INFPHDFDNAK_OFFSET UNITYSDK_OFFSET(0x11C9EDA0)
+#define DBHKICGCBGL_JGIHONEPIEC_OFFSET UNITYSDK_OFFSET(0x11C9EF10)
+#define DBHKICGCBGL_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x11C9EE80)
+#define DBHKICGCBGL_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x11C9EB10)
+#define DBHKICGCBGL__CTOR_OFFSET UNITYSDK_OFFSET(0x11C9EF00)
+
+inline static constexpr unsigned int DBHKICGCBGL_TypeDefinitionIndex = 97815;
+
+class DBHKICGCBGL : public ::ALEDBNLAHOP
+{
+public:
+	::EACCBGCMCJP ILHONODEILJ; // 0x28
+	::System::Int32 IALHACGMGJP; // 0x2C
+	::System::Int32 AIIFIJJNILB; // 0x30
+	::System::Int32 AOEKBOPGNOH; // 0x34
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBHKICGCBGL__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBHKICGCBGL_PJOICDKBJKE_OFFSET))(this);
+	}
+
+	::System::Void BJMPKLEAPEB(::LEBECIPEAFO* JFBJFOIKIEJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::LEBECIPEAFO*))((::PBYTE)hIl2Cpp + DBHKICGCBGL_BJMPKLEAPEB_OFFSET))(this, JFBJFOIKIEJ);
+	}
+
+	::System::Boolean INFPHDFDNAK(::LEBECIPEAFO* JFBJFOIKIEJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::LEBECIPEAFO*))((::PBYTE)hIl2Cpp + DBHKICGCBGL_INFPHDFDNAK_OFFSET))(this, JFBJFOIKIEJ);
+	}
+
+	::System::Void OCBKAGJIFII()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBHKICGCBGL_OCBKAGJIFII_OFFSET))(this);
+	}
+
+	::System::Void JGIHONEPIEC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBHKICGCBGL_JGIHONEPIEC_OFFSET))(this);
+	}
+
+	::System::Void HLFIANNEPJE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBHKICGCBGL_HLFIANNEPJE_OFFSET))(this);
+	}
+
+	::System::Void HCDCPCMIDOA(::LEBECIPEAFO* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::LEBECIPEAFO*))((::PBYTE)hIl2Cpp + DBHKICGCBGL_HCDCPCMIDOA_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

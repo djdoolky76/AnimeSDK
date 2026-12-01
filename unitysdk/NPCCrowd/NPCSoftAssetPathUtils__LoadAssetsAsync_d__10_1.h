@@ -11,7 +11,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSoftAssetPathUtils__LoadAssetsAsync_d__10_1_TypeDefinitionIndex = 69510;
+	inline static constexpr unsigned int NPCSoftAssetPathUtils__LoadAssetsAsync_d__10_1_TypeDefinitionIndex = 60519;
 
 	template <typename T>
 	struct alignas(8) NPCSoftAssetPathUtils__LoadAssetsAsync_d__10_1

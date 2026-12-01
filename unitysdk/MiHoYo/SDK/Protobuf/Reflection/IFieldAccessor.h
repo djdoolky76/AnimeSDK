@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int IFieldAccessor_TypeDefinitionIndex = 28616;
+	inline static constexpr unsigned int IFieldAccessor_TypeDefinitionIndex = 29512;
 
 	class IFieldAccessor
 	{

@@ -4,7 +4,7 @@
 
 namespace ParadoxNotion::Serialization::FullSerializer
 {
-	inline static constexpr unsigned int fsDirectConverter_1_TypeDefinitionIndex = 29566;
+	inline static constexpr unsigned int fsDirectConverter_1_TypeDefinitionIndex = 30074;
 
 	template <typename T>
 	class fsDirectConverter_1 : public ::ParadoxNotion::Serialization::FullSerializer::fsDirectConverter

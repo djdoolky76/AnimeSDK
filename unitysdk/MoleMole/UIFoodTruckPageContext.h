@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIFOODTRUCKPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1836BA20)
+#define MOLEMOLE_UIFOODTRUCKPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF76E70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFoodTruckPageContext_TypeDefinitionIndex = 41130;
+	inline static constexpr unsigned int UIFoodTruckPageContext_TypeDefinitionIndex = 90066;
 
 	class UIFoodTruckPageContext : public ::MoleMole::UIControllerContextBase
 	{

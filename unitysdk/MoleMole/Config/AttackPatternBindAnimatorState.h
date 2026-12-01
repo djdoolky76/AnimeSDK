@@ -4,21 +4,22 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_ATTACKPATTERNBINDANIMATORSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1652B150)
+#define MOLEMOLE_CONFIG_ATTACKPATTERNBINDANIMATORSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB08B10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AttackPatternBindAnimatorState_TypeDefinitionIndex = 85793;
+	inline static constexpr unsigned int AttackPatternBindAnimatorState_TypeDefinitionIndex = 41901;
 
 	class AttackPatternBindAnimatorState : public ::System::Object
 	{
 	public:
 		::System::String* animatorStateName; // 0x10
-		::System::Int32 EndFrame; // 0x18
-		::System::Int32 layerIndex; // 0x1C
-		::System::Int32 StartFrame; // 0x20
-		::System::Boolean MaxStartFrame; // 0x24
-		::System::Boolean MaxEndFrame; // 0x25
+		::System::Int32 layerIndex; // 0x18
+		::System::Int32 EndFrame; // 0x1C
+		::System::Boolean MaxStartFrame; // 0x20
+		::System::Boolean MaxEndFrame; // 0x21
+		::System::Byte _padding0[0x2];
+		::System::Int32 StartFrame; // 0x24
 
 		::System::Void _ctor()
 		{

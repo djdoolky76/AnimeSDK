@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 
-#define MOLEMOLE_UIACTIVITYBIGCATAVATARSELECTROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13A1A200)
+#define MOLEMOLE_UIACTIVITYBIGCATAVATARSELECTROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1868E760)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBigCatAvatarSelectRowWidgetController_Context_TypeDefinitionIndex = 74279;
+	inline static constexpr unsigned int UIActivityBigCatAvatarSelectRowWidgetController_Context_TypeDefinitionIndex = 50618;
 
 	class UIActivityBigCatAvatarSelectRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::HGAJKHIMKJP* itemData; // 0x28
+		::LLCDNGJDBDO* itemData; // 0x28
 
 		::System::Void _ctor()
 		{

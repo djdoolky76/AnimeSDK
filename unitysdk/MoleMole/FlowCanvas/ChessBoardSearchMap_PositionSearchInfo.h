@@ -4,7 +4,7 @@
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessBoardSearchMap_PositionSearchInfo_TypeDefinitionIndex = 69305;
+	inline static constexpr unsigned int ChessBoardSearchMap_PositionSearchInfo_TypeDefinitionIndex = 85411;
 
 	struct alignas(4) ChessBoardSearchMap_PositionSearchInfo
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/Services/SubTask.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_SERVICES_SERVICES__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDE2C70)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_SERVICES_SERVICES__CTOR_OFFSET UNITYSDK_OFFSET(0x21543990)
 
 namespace BehaviorDesigner::Runtime::Tasks::Services
 {
-	inline static constexpr unsigned int Services_TypeDefinitionIndex = 34031;
+	inline static constexpr unsigned int Services_TypeDefinitionIndex = 34939;
 
 	class Services : public ::BehaviorDesigner::Runtime::Tasks::Services::SubTask
 	{

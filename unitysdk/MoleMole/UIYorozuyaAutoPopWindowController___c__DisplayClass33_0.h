@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIYorozuyaAutoPopWindowController; }
 
-#define MOLEMOLE_UIYOROZUYAAUTOPOPWINDOWCONTROLLER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18F5F1F0)
-#define MOLEMOLE_UIYOROZUYAAUTOPOPWINDOWCONTROLLER___C__DISPLAYCLASS33_0__ONQUICKOKBTNCLICKHANDLE_B__0_OFFSET UNITYSDK_OFFSET(0x18F5F200)
+#define MOLEMOLE_UIYOROZUYAAUTOPOPWINDOWCONTROLLER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12B5E810)
+#define MOLEMOLE_UIYOROZUYAAUTOPOPWINDOWCONTROLLER___C__DISPLAYCLASS33_0__ONQUICKOKBTNCLICKHANDLE_B__0_OFFSET UNITYSDK_OFFSET(0x12B5E820)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaAutoPopWindowController___c__DisplayClass33_0_TypeDefinitionIndex = 90519;
+	inline static constexpr unsigned int UIYorozuyaAutoPopWindowController___c__DisplayClass33_0_TypeDefinitionIndex = 94131;
 
 	class UIYorozuyaAutoPopWindowController___c__DisplayClass33_0 : public ::System::Object
 	{

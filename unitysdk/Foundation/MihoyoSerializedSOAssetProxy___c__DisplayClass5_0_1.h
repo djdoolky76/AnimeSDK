@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MihoyoSerializedSOAssetProxy___c__DisplayClass5_0_1_TypeDefinitionIndex = 8687;
+	inline static constexpr unsigned int MihoyoSerializedSOAssetProxy___c__DisplayClass5_0_1_TypeDefinitionIndex = 8586;
 
 	template <typename T>
 	class MihoyoSerializedSOAssetProxy___c__DisplayClass5_0_1 : public ::System::Object

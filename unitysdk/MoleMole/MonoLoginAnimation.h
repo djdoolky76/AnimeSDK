@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_MONOLOGINANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1043B380)
+#define MOLEMOLE_MONOLOGINANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1188B3C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoLoginAnimation_TypeDefinitionIndex = 87486;
+	inline static constexpr unsigned int MonoLoginAnimation_TypeDefinitionIndex = 75147;
 
 	class MonoLoginAnimation : public ::UnityEngine::MonoBehaviour
 	{

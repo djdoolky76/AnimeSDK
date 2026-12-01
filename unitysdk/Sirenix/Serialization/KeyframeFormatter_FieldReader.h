@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int KeyframeFormatter_FieldReader_TypeDefinitionIndex = 7600;
+	inline static constexpr unsigned int KeyframeFormatter_FieldReader_TypeDefinitionIndex = 7605;
 
 	struct alignas(8) KeyframeFormatter_FieldReader
 	{

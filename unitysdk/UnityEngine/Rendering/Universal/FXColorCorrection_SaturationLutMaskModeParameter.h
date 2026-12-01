@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/FXColorCorrection_SaturationLutMaskMode.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_SATURATIONLUTMASKMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8BEFF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FXCOLORCORRECTION_SATURATIONLUTMASKMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2F4C0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int FXColorCorrection_SaturationLutMaskModeParameter_TypeDefinitionIndex = 27263;
+	inline static constexpr unsigned int FXColorCorrection_SaturationLutMaskModeParameter_TypeDefinitionIndex = 27570;
 
 	class FXColorCorrection_SaturationLutMaskModeParameter
 	{

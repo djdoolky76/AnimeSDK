@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIHOUSERHYTHMTASKCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x195DCED0)
+#define MOLEMOLE_UIHOUSERHYTHMTASKCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C259D60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHouseRhythmTaskContext_TypeDefinitionIndex = 93170;
+	inline static constexpr unsigned int UIHouseRhythmTaskContext_TypeDefinitionIndex = 54852;
 
 	class UIHouseRhythmTaskContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::String* Pic; // 0x28
-		::System::Int32 TrackQuest; // 0x30
-		::System::Int32 QuestID; // 0x34
+		::System::Int32 QuestID; // 0x30
+		::System::Int32 TrackQuest; // 0x34
 
 		::System::Void _ctor()
 		{

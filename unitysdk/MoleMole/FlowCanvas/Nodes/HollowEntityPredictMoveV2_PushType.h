@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int HollowEntityPredictMoveV2_PushType_TypeDefinitionIndex = 44923;
+	inline static constexpr unsigned int HollowEntityPredictMoveV2_PushType_TypeDefinitionIndex = 86451;
 
 	enum class HollowEntityPredictMoveV2_PushType : ::System::Int32
 	{

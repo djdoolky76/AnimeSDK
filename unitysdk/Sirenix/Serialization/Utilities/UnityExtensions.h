@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Object; }
 
-#define SIRENIX_SERIALIZATION_UTILITIES_UNITYEXTENSIONS_SAFEISUNITYNULL_OFFSET UNITYSDK_OFFSET(0x1F3CE8A0)
+#define SIRENIX_SERIALIZATION_UTILITIES_UNITYEXTENSIONS_SAFEISUNITYNULL_OFFSET UNITYSDK_OFFSET(0x20A99FA0)
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int UnityExtensions_TypeDefinitionIndex = 7644;
+	inline static constexpr unsigned int UnityExtensions_TypeDefinitionIndex = 7649;
 
 	class UnityExtensions : public ::System::Object
 	{

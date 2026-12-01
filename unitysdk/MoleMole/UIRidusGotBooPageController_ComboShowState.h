@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRidusGotBooPageController_ComboShowState_TypeDefinitionIndex = 45874;
+	inline static constexpr unsigned int UIRidusGotBooPageController_ComboShowState_TypeDefinitionIndex = 83577;
 
 	enum class UIRidusGotBooPageController_ComboShowState : ::System::Int32
 	{

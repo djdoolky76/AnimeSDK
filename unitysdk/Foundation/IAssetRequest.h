@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IAssetRequest_TypeDefinitionIndex = 7992;
+	inline static constexpr unsigned int IAssetRequest_TypeDefinitionIndex = 7919;
 
 	class IAssetRequest
 	{

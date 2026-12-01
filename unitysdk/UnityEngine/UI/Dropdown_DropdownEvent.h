@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UI_DROPDOWN_DROPDOWNEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EE37510)
+#define UNITYENGINE_UI_DROPDOWN_DROPDOWNEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x20569BA0)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Dropdown_DropdownEvent_TypeDefinitionIndex = 18361;
+	inline static constexpr unsigned int Dropdown_DropdownEvent_TypeDefinitionIndex = 18933;
 
 	class Dropdown_DropdownEvent
 	{

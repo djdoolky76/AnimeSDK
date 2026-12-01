@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/MobileTouchRumbleEnableType.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_MOBILETOUCHRUMBLEENABLESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x139F1F00)
+#define MOLEMOLE_MOBILETOUCHRUMBLEENABLESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17262720)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MobileTouchRumbleEnableSettingContext_TypeDefinitionIndex = 57338;
+	inline static constexpr unsigned int MobileTouchRumbleEnableSettingContext_TypeDefinitionIndex = 64298;
 
 	class MobileTouchRumbleEnableSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

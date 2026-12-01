@@ -3,12 +3,12 @@
 
 namespace BehaviorDesigner::Runtime { class NamedVariable; }
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDNAMEDVARIABLE_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1E6B0B50)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDNAMEDVARIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6B0AC0)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDNAMEDVARIABLE_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1FDFB200)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDNAMEDVARIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDFB170)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedNamedVariable_TypeDefinitionIndex = 33470;
+	inline static constexpr unsigned int SharedNamedVariable_TypeDefinitionIndex = 34378;
 
 	class SharedNamedVariable
 	{

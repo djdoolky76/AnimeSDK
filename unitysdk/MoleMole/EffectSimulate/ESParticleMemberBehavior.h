@@ -5,13 +5,13 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR_MLOKIDFFEPH_OFFSET UNITYSDK_OFFSET(0x142D0930)
-#define MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR_PKOOKCIHDHF_OFFSET UNITYSDK_OFFSET(0x142D0740)
-#define MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x142D08C0)
+#define MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR_AOGLMMAELAJ_OFFSET UNITYSDK_OFFSET(0x1C16D350)
+#define MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR_HFJGHOBBBBN_OFFSET UNITYSDK_OFFSET(0x1C16D160)
+#define MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1C16D2E0)
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int ESParticleMemberBehavior_TypeDefinitionIndex = 79120;
+	inline static constexpr unsigned int ESParticleMemberBehavior_TypeDefinitionIndex = 64190;
 
 	class ESParticleMemberBehavior : public ::MoleMole::EffectSimulate::ESLoopable
 	{
@@ -24,14 +24,14 @@ namespace MoleMole::EffectSimulate
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR__CTOR_OFFSET))(this);
 		}
 
-		::System::Void PKOOKCIHDHF(::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::System::Void HFJGHOBBBBN(::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR_PKOOKCIHDHF_OFFSET))(this, NJOAJLDJCCJ);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR_HFJGHOBBBBN_OFFSET))(this, GMMOMGHMCJI);
 		}
 
-		::System::Void MLOKIDFFEPH(::UnityEngine::GameObject* MIALFKCCCPI)
+		::System::Void AOGLMMAELAJ(::UnityEngine::GameObject* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR_MLOKIDFFEPH_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESPARTICLEMEMBERBEHAVIOR_AOGLMMAELAJ_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

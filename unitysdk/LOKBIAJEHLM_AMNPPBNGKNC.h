@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/EFOGHJBMEJN.h"
+#include "unitysdk/System/Object.h"
+
+namespace System { class EventArgs; }
+
+#define LOKBIAJEHLM_AMNPPBNGKNC_CBKLCIHLEOA_OFFSET UNITYSDK_OFFSET(0x1D58EDA0)
+#define LOKBIAJEHLM_AMNPPBNGKNC_CFJAHKBCNJM_OFFSET UNITYSDK_OFFSET(0x1D58E750)
+#define LOKBIAJEHLM_AMNPPBNGKNC_IGBOPAODNFD_OFFSET UNITYSDK_OFFSET(0x1D58EB00)
+#define LOKBIAJEHLM_AMNPPBNGKNC_IOIGOOKOFCG_OFFSET UNITYSDK_OFFSET(0x1D58ECC0)
+#define LOKBIAJEHLM_AMNPPBNGKNC_JIDENIGKCOD_OFFSET UNITYSDK_OFFSET(0x1D58F140)
+#define LOKBIAJEHLM_AMNPPBNGKNC_LANPLDIIOEF_OFFSET UNITYSDK_OFFSET(0x1D58ED10)
+#define LOKBIAJEHLM_AMNPPBNGKNC__CTOR_OFFSET UNITYSDK_OFFSET(0x1D58EAF0)
+
+inline static constexpr unsigned int LOKBIAJEHLM_AMNPPBNGKNC_TypeDefinitionIndex = 87431;
+
+class LOKBIAJEHLM_AMNPPBNGKNC : public ::System::Object
+{
+public:
+	::EFOGHJBMEJN GKFMMNCGEIF; // 0x10
+	::EFOGHJBMEJN NHGCJHDNMPK; // 0x40
+	::System::Int32 NOICEIEJALE; // 0x70
+	::System::Boolean FHFNAEGIFJL; // 0x74
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LOKBIAJEHLM_AMNPPBNGKNC__CTOR_OFFSET))(this);
+	}
+
+	::System::Void CFJAHKBCNJM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LOKBIAJEHLM_AMNPPBNGKNC_CFJAHKBCNJM_OFFSET))(this);
+	}
+
+	::System::Void IGBOPAODNFD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LOKBIAJEHLM_AMNPPBNGKNC_IGBOPAODNFD_OFFSET))(this);
+	}
+
+	::System::Void IOIGOOKOFCG(::System::EventArgs* JKPKOLGAMFD)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + LOKBIAJEHLM_AMNPPBNGKNC_IOIGOOKOFCG_OFFSET))(this, JKPKOLGAMFD);
+	}
+
+	::System::Void LANPLDIIOEF(::System::EventArgs* JKPKOLGAMFD)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + LOKBIAJEHLM_AMNPPBNGKNC_LANPLDIIOEF_OFFSET))(this, JKPKOLGAMFD);
+	}
+
+	::System::Void CBKLCIHLEOA()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LOKBIAJEHLM_AMNPPBNGKNC_CBKLCIHLEOA_OFFSET))(this);
+	}
+
+	::System::Void JIDENIGKCOD(::System::EventArgs* JKPKOLGAMFD)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + LOKBIAJEHLM_AMNPPBNGKNC_JIDENIGKCOD_OFFSET))(this, JKPKOLGAMFD);
+	}
+};

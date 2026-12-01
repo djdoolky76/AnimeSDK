@@ -3,7 +3,7 @@
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int IAssetLoadRunContext_TypeDefinitionIndex = 8279;
+	inline static constexpr unsigned int IAssetLoadRunContext_TypeDefinitionIndex = 8529;
 
 	class IAssetLoadRunContext
 	{

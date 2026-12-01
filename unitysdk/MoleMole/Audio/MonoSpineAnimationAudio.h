@@ -8,24 +8,24 @@ namespace Spine { class TrackEntry; }
 namespace Spine::Unity { class SkeletonAnimation; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_AWAKE_OFFSET UNITYSDK_OFFSET(0x18B76A90)
-#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_IAOELFKOBNI_OFFSET UNITYSDK_OFFSET(0x18B77160)
-#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_IIIACNCJLAD_OFFSET UNITYSDK_OFFSET(0x18B773B0)
-#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_KNMPABBEMCL_OFFSET UNITYSDK_OFFSET(0x18B776F0)
-#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x18B76DC0)
-#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO__CTOR_OFFSET UNITYSDK_OFFSET(0x18B77110)
+#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_AWAKE_OFFSET UNITYSDK_OFFSET(0x18C7C9A0)
+#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_EJHFOGMGPGA_OFFSET UNITYSDK_OFFSET(0x18C7D600)
+#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_FMCABPCICEA_OFFSET UNITYSDK_OFFSET(0x18C7D070)
+#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_NGDNBKAGCJG_OFFSET UNITYSDK_OFFSET(0x18C7D2C0)
+#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x18C7CCD0)
+#define MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO__CTOR_OFFSET UNITYSDK_OFFSET(0x18C7D020)
 
 namespace MoleMole::Audio
 {
-	inline static constexpr unsigned int MonoSpineAnimationAudio_TypeDefinitionIndex = 61083;
+	inline static constexpr unsigned int MonoSpineAnimationAudio_TypeDefinitionIndex = 47265;
 
 	class MonoSpineAnimationAudio : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		::MoleMole::Audio::SpineAnimationAudioSetting* audioSetting; // 0x18
 		::UnityEngine::GameObject* soundEmitter; // 0x20
-		::Spine::Unity::SkeletonAnimation* HEGFMHCDCBF; // 0x28
-		::Spine::AnimationState* CCIADLGJKIO; // 0x30
+		::Spine::Unity::SkeletonAnimation* EIFIALFNBJO; // 0x28
+		::Spine::AnimationState* MFNMNEFLNGC; // 0x30
 
 		::System::Void _ctor()
 		{
@@ -42,19 +42,19 @@ namespace MoleMole::Audio
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Void IAOELFKOBNI(::Spine::TrackEntry* LLBMMGGKAEE)
+		::System::Void FMCABPCICEA(::Spine::TrackEntry* HIFEEBIDEEH)
 		{
-			return ((::System::Void(*)(::PVOID, ::Spine::TrackEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_IAOELFKOBNI_OFFSET))(this, LLBMMGGKAEE);
+			return ((::System::Void(*)(::PVOID, ::Spine::TrackEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_FMCABPCICEA_OFFSET))(this, HIFEEBIDEEH);
 		}
 
-		::UnityEngine::GameObject* IIIACNCJLAD()
+		::System::Void EJHFOGMGPGA(::Spine::TrackEntry* HIFEEBIDEEH)
 		{
-			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_IIIACNCJLAD_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::Spine::TrackEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_EJHFOGMGPGA_OFFSET))(this, HIFEEBIDEEH);
 		}
 
-		::System::Void KNMPABBEMCL(::Spine::TrackEntry* LLBMMGGKAEE)
+		::UnityEngine::GameObject* NGDNBKAGCJG()
 		{
-			return ((::System::Void(*)(::PVOID, ::Spine::TrackEntry*))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_KNMPABBEMCL_OFFSET))(this, LLBMMGGKAEE);
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSPINEANIMATIONAUDIO_NGDNBKAGCJG_OFFSET))(this);
 		}
 	};
 }

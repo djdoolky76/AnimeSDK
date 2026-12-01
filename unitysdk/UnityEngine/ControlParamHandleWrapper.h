@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_CONTROLPARAMHANDLEWRAPPER_INTERNAL_CREATE_OFFSET UNITYSDK_OFFSET(0x2006F990)
-#define UNITYENGINE_CONTROLPARAMHANDLEWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x9C4720)
+#define UNITYENGINE_CONTROLPARAMHANDLEWRAPPER_INTERNAL_CREATE_OFFSET UNITYSDK_OFFSET(0x217ECD60)
+#define UNITYENGINE_CONTROLPARAMHANDLEWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0xA49450)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ControlParamHandleWrapper_TypeDefinitionIndex = 37949;
+	inline static constexpr unsigned int ControlParamHandleWrapper_TypeDefinitionIndex = 38867;
 
 	struct alignas(4) ControlParamHandleWrapper
 	{

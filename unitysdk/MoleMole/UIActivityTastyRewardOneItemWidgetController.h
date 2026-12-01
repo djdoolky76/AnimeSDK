@@ -1,0 +1,69 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWidgetController.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class EBCLJGKEICM;
+class EHKAKHCIPKA;
+class IACDINENDEO;
+class OKDKNEJEKLP;
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole { class UIControllerContextBase; }
+
+#define MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x1B485C40)
+#define MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER_GET_INFOBTN_OFFSET UNITYSDK_OFFSET(0x1B485B70)
+#define MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1B485CB0)
+#define MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1B485D50)
+#define MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER_REFRESH_OFFSET UNITYSDK_OFFSET(0x1B485F10)
+#define MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1B485FE0)
+#define MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1B486040)
+#define MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1B4860E0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIActivityTastyRewardOneItemWidgetController_TypeDefinitionIndex = 62757;
+
+	class UIActivityTastyRewardOneItemWidgetController : public ::MoleMole::UIWidgetController
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::EBCLJGKEICM* get_InfoBtn()
+		{
+			return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER_GET_INFOBTN_OFFSET))(this);
+		}
+
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+		}
+
+		::System::Void OnShow(::MoleMole::UIControllerContextBase* showCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER_ONSHOW_OFFSET))(this, showCtrlContext);
+		}
+
+		::System::Void Refresh(::OKDKNEJEKLP* task, ::System::Boolean isWeapon, ::EHKAKHCIPKA* activity)
+		{
+			return ((::System::Void(*)(::PVOID, ::OKDKNEJEKLP*, ::System::Boolean, ::EHKAKHCIPKA*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER_REFRESH_OFFSET))(this, task, isWeapon, activity);
+		}
+
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+		}
+
+		::System::Void __base_OnShow(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER___BASE_ONSHOW_OFFSET))(this, P0);
+		}
+
+		::IACDINENDEO* ALEDLFCFHEK()
+		{
+			return ((::IACDINENDEO*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIACTIVITYTASTYREWARDONEITEMWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET))(this);
+		}
+	};
+}

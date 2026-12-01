@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::DevTools::Extensions
 {
-	inline static constexpr unsigned int FieldInfoExt_TypeDefinitionIndex = 28456;
+	inline static constexpr unsigned int FieldInfoExt_TypeDefinitionIndex = 29352;
 
 	class FieldInfoExt : public ::System::Object
 	{

@@ -3,13 +3,13 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ScanType_TypeDefinitionIndex = 26577;
+	inline static constexpr unsigned int ScanType_TypeDefinitionIndex = 27660;
 
 	enum class ScanType : ::System::Int32
 	{
-		Linear = 0,
-		RadialFromAvatar = 2,
 		RadialFromCustom = 3,
+		RadialFromAvatar = 2,
 		RadialFromCamera = 1,
+		Linear = 0,
 	};
 }

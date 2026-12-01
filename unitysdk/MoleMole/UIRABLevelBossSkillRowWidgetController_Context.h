@@ -1,20 +1,20 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ICIAEPPMOMP.h"
+#include "unitysdk/JIKEBINKEDE.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIRABLEVELBOSSSKILLROWWIDGETCONTROLLER_CONTEXT_GET_MONSTERBASEID_OFFSET UNITYSDK_OFFSET(0x17BC0710)
-#define MOLEMOLE_UIRABLEVELBOSSSKILLROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17BC0850)
+#define MOLEMOLE_UIRABLEVELBOSSSKILLROWWIDGETCONTROLLER_CONTEXT_GET_MONSTERBASEID_OFFSET UNITYSDK_OFFSET(0x18FAA730)
+#define MOLEMOLE_UIRABLEVELBOSSSKILLROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FAA870)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABLevelBossSkillRowWidgetController_Context_TypeDefinitionIndex = 63021;
+	inline static constexpr unsigned int UIRABLevelBossSkillRowWidgetController_Context_TypeDefinitionIndex = 80460;
 
 	class UIRABLevelBossSkillRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::ICIAEPPMOMP skillIndex; // 0x28
-		::System::Int32 bossCharacterId; // 0x2C
+		::System::Int32 bossCharacterId; // 0x28
+		::JIKEBINKEDE skillIndex; // 0x2C
 		::System::Int32 skillDescId; // 0x30
 
 		::System::Void _ctor()

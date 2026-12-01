@@ -7,9 +7,9 @@ class MB_TexArraySlice;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 
-#define MB_MULTIMATERIALTEXARRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF7BC00)
+#define MB_MULTIMATERIALTEXARRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x216F0B30)
 
-inline static constexpr unsigned int MB_MultiMaterialTexArray_TypeDefinitionIndex = 96145;
+inline static constexpr unsigned int MB_MultiMaterialTexArray_TypeDefinitionIndex = 100191;
 
 class MB_MultiMaterialTexArray : public ::System::Object
 {

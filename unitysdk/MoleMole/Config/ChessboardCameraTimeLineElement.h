@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CHESSBOARDCAMERATIMELINEELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x11A64910)
+#define MOLEMOLE_CONFIG_CHESSBOARDCAMERATIMELINEELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D15A8D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ChessboardCameraTimeLineElement_TypeDefinitionIndex = 81438;
+	inline static constexpr unsigned int ChessboardCameraTimeLineElement_TypeDefinitionIndex = 48968;
 
 	class ChessboardCameraTimeLineElement : public ::MoleMole::Config::ChessboardTimeLineElement
 	{

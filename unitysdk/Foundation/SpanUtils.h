@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_SPANUTILS_BEGININDEX_OFFSET UNITYSDK_OFFSET(0x1F919F80)
-#define FOUNDATION_SPANUTILS_ENDINDEX_OFFSET UNITYSDK_OFFSET(0x1F919F70)
-#define FOUNDATION_SPANUTILS_ENSUREINDEX_OFFSET UNITYSDK_OFFSET(0x1F919F90)
+#define FOUNDATION_SPANUTILS_BEGININDEX_OFFSET UNITYSDK_OFFSET(0x2107D6F0)
+#define FOUNDATION_SPANUTILS_ENDINDEX_OFFSET UNITYSDK_OFFSET(0x2107D6E0)
+#define FOUNDATION_SPANUTILS_ENSUREINDEX_OFFSET UNITYSDK_OFFSET(0x2107D700)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SpanUtils_TypeDefinitionIndex = 8709;
+	inline static constexpr unsigned int SpanUtils_TypeDefinitionIndex = 9060;
 
 	class SpanUtils : public ::System::Object
 	{

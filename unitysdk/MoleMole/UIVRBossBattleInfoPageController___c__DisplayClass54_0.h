@@ -1,28 +1,28 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BFOAHPEEBGI.h"
-#include "unitysdk/JMKLPPGLKJJ.h"
-#include "unitysdk/LPDBAPHAKMH.h"
-#include "unitysdk/NJAJNLNKDHF.h"
+#include "unitysdk/CKGBKNKOAJE.h"
+#include "unitysdk/HJOCPJCHEKA.h"
+#include "unitysdk/MGOHIOPGMIP.h"
+#include "unitysdk/NBPFEKDAFEK.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class UIVRBossBattleInfoPageController; }
 
-#define MOLEMOLE_UIVRBOSSBATTLEINFOPAGECONTROLLER___C__DISPLAYCLASS54_0__CTOR_OFFSET UNITYSDK_OFFSET(0x167EF600)
-#define MOLEMOLE_UIVRBOSSBATTLEINFOPAGECONTROLLER___C__DISPLAYCLASS54_0__GOSINGLEPLAYREAL_B__1_OFFSET UNITYSDK_OFFSET(0x167EF610)
-#define MOLEMOLE_UIVRBOSSBATTLEINFOPAGECONTROLLER___C__DISPLAYCLASS54_0__GOSINGLEPLAYREAL_G__CONTINUE_0_OFFSET UNITYSDK_OFFSET(0x167EF620)
+#define MOLEMOLE_UIVRBOSSBATTLEINFOPAGECONTROLLER___C__DISPLAYCLASS54_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A22FA40)
+#define MOLEMOLE_UIVRBOSSBATTLEINFOPAGECONTROLLER___C__DISPLAYCLASS54_0__GOSINGLEPLAYREAL_B__1_OFFSET UNITYSDK_OFFSET(0x1A22FA50)
+#define MOLEMOLE_UIVRBOSSBATTLEINFOPAGECONTROLLER___C__DISPLAYCLASS54_0__GOSINGLEPLAYREAL_G__CONTINUE_0_OFFSET UNITYSDK_OFFSET(0x1A22FA60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVRBossBattleInfoPageController___c__DisplayClass54_0_TypeDefinitionIndex = 50394;
+	inline static constexpr unsigned int UIVRBossBattleInfoPageController___c__DisplayClass54_0_TypeDefinitionIndex = 80660;
 
 	class UIVRBossBattleInfoPageController___c__DisplayClass54_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIVRBossBattleInfoPageController* __4__this; // 0x10
-		::NJAJNLNKDHF battleTypeData; // 0x18
-		::JMKLPPGLKJJ rewardBuffGameTag; // 0x30
-		::LPDBAPHAKMH type; // 0x34
+		::CKGBKNKOAJE battleTypeData; // 0x18
+		::MGOHIOPGMIP type; // 0x30
+		::NBPFEKDAFEK rewardBuffGameTag; // 0x34
 
 		::System::Void _ctor()
 		{
@@ -34,9 +34,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVRBOSSBATTLEINFOPAGECONTROLLER___C__DISPLAYCLASS54_0__GOSINGLEPLAYREAL_B__1_OFFSET))(this);
 		}
 
-		::System::Void _GoSinglePlayReal_g__Continue_0(::BFOAHPEEBGI noReward)
+		::System::Void _GoSinglePlayReal_g__Continue_0(::HJOCPJCHEKA noReward)
 		{
-			return ((::System::Void(*)(::PVOID, ::BFOAHPEEBGI))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVRBOSSBATTLEINFOPAGECONTROLLER___C__DISPLAYCLASS54_0__GOSINGLEPLAYREAL_G__CONTINUE_0_OFFSET))(this, noReward);
+			return ((::System::Void(*)(::PVOID, ::HJOCPJCHEKA))((::PBYTE)hIl2Cpp + MOLEMOLE_UIVRBOSSBATTLEINFOPAGECONTROLLER___C__DISPLAYCLASS54_0__GOSINGLEPLAYREAL_G__CONTINUE_0_OFFSET))(this, noReward);
 		}
 	};
 }

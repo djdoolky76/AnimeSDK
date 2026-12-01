@@ -6,13 +6,13 @@ namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR_FLBFIEKHKME_OFFSET UNITYSDK_OFFSET(0xFFEA070)
-#define MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR_OMHONDGJJGN_OFFSET UNITYSDK_OFFSET(0xFFE9DC0)
-#define MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0xFFEA0B0)
+#define MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR_FGJPBFOKGOF_OFFSET UNITYSDK_OFFSET(0x1B8E2F10)
+#define MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR_JLHMAPMILII_OFFSET UNITYSDK_OFFSET(0x1B8E2C60)
+#define MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8E2F50)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int QTEAttackTargetSelector_TypeDefinitionIndex = 48975;
+	inline static constexpr unsigned int QTEAttackTargetSelector_TypeDefinitionIndex = 75702;
 
 	class QTEAttackTargetSelector : public ::MoleMole::Config::ConfigTargetSelector
 	{
@@ -22,14 +22,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR__CTOR_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::MoleMole::Battle::Entity*>* OMHONDGJJGN(::MoleMole::Battle::Entity* AMNIHACKELI)
+		::System::Collections::Generic::List_1<::MoleMole::Battle::Entity*>* JLHMAPMILII(::MoleMole::Battle::Entity* FJMKJNLDGLJ)
 		{
-			return ((::System::Collections::Generic::List_1<::MoleMole::Battle::Entity*>*(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR_OMHONDGJJGN_OFFSET))(this, AMNIHACKELI);
+			return ((::System::Collections::Generic::List_1<::MoleMole::Battle::Entity*>*(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR_JLHMAPMILII_OFFSET))(this, FJMKJNLDGLJ);
 		}
 
-		::System::String* FLBFIEKHKME()
+		::System::String* FGJPBFOKGOF()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR_FLBFIEKHKME_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_QTEATTACKTARGETSELECTOR_FGJPBFOKGOF_OFFSET))(this);
 		}
 	};
 }

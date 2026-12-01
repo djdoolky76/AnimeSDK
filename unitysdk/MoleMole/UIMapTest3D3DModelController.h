@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIBase3DModelController.h"
 
-#define MOLEMOLE_UIMAPTEST3D3DMODELCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1761ED40)
+#define MOLEMOLE_UIMAPTEST3D3DMODELCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x18847BE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMapTest3D3DModelController_TypeDefinitionIndex = 54301;
+	inline static constexpr unsigned int UIMapTest3D3DModelController_TypeDefinitionIndex = 94564;
 
 	class UIMapTest3D3DModelController : public ::MoleMole::UIBase3DModelController
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int InputTrackingState_TypeDefinitionIndex = 27661;
+	inline static constexpr unsigned int InputTrackingState_TypeDefinitionIndex = 28555;
 
 	enum class InputTrackingState : ::System::UInt32
 	{

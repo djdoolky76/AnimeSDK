@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CEDHMCAELMM;
+class KNBNMIJKGJA;
 class PushBoxTileView;
 
-#define PUSHBOXTILEVIEW___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2C9DD0)
-#define PUSHBOXTILEVIEW___C__DISPLAYCLASS16_0__REFRESHBYSERVERINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1C2C9DE0)
+#define PUSHBOXTILEVIEW___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA9DB60)
+#define PUSHBOXTILEVIEW___C__DISPLAYCLASS16_0__REFRESHBYSERVERINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1CA9DB70)
 
-inline static constexpr unsigned int PushBoxTileView___c__DisplayClass16_0_TypeDefinitionIndex = 89421;
+inline static constexpr unsigned int PushBoxTileView___c__DisplayClass16_0_TypeDefinitionIndex = 70147;
 
 class PushBoxTileView___c__DisplayClass16_0 : public ::System::Object
 {
 public:
-	::CEDHMCAELMM* config; // 0x10
-	::PushBoxTileView* __4__this; // 0x18
+	::PushBoxTileView* __4__this; // 0x10
+	::KNBNMIJKGJA* config; // 0x18
 
 	::System::Void _ctor()
 	{

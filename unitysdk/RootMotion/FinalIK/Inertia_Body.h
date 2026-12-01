@@ -6,13 +6,13 @@
 namespace RootMotion::FinalIK { class IKSolverFullBodyBiped; }
 namespace UnityEngine { class Transform; }
 
-#define ROOTMOTION_FINALIK_INERTIA_BODY_RESET_OFFSET UNITYSDK_OFFSET(0x1FC4D5A0)
-#define ROOTMOTION_FINALIK_INERTIA_BODY_UPDATE_OFFSET UNITYSDK_OFFSET(0x1FC4D780)
-#define ROOTMOTION_FINALIK_INERTIA_BODY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4DC20)
+#define ROOTMOTION_FINALIK_INERTIA_BODY_RESET_OFFSET UNITYSDK_OFFSET(0x21392850)
+#define ROOTMOTION_FINALIK_INERTIA_BODY_UPDATE_OFFSET UNITYSDK_OFFSET(0x21392A30)
+#define ROOTMOTION_FINALIK_INERTIA_BODY__CTOR_OFFSET UNITYSDK_OFFSET(0x21392ED0)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int Inertia_Body_TypeDefinitionIndex = 36818;
+	inline static constexpr unsigned int Inertia_Body_TypeDefinitionIndex = 37928;
 
 	class Inertia_Body : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_ONINSPECTORDISPOSEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB810C0)
-#define SIRENIX_ODININSPECTOR_ONINSPECTORDISPOSEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB810B0)
+#define SIRENIX_ODININSPECTOR_ONINSPECTORDISPOSEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212DA7D0)
+#define SIRENIX_ODININSPECTOR_ONINSPECTORDISPOSEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DA7C0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int OnInspectorDisposeAttribute_TypeDefinitionIndex = 7343;
+	inline static constexpr unsigned int OnInspectorDisposeAttribute_TypeDefinitionIndex = 7348;
 
 	class OnInspectorDisposeAttribute : public ::Sirenix::OdinInspector::ShowInInspectorAttribute
 	{

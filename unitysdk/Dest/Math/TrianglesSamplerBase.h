@@ -5,12 +5,12 @@
 
 namespace Dest::Math { class Rand; }
 
-#define DEST_MATH_TRIANGLESSAMPLERBASE_CALCLTRIANGLEAREA_OFFSET UNITYSDK_OFFSET(0x1F21BDA0)
-#define DEST_MATH_TRIANGLESSAMPLERBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F21BD90)
+#define DEST_MATH_TRIANGLESSAMPLERBASE_CALCLTRIANGLEAREA_OFFSET UNITYSDK_OFFSET(0x2091E9A0)
+#define DEST_MATH_TRIANGLESSAMPLERBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x2091E990)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int TrianglesSamplerBase_TypeDefinitionIndex = 35037;
+	inline static constexpr unsigned int TrianglesSamplerBase_TypeDefinitionIndex = 35945;
 
 	class TrianglesSamplerBase : public ::Dest::Math::WeightedSampler
 	{

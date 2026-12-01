@@ -5,35 +5,35 @@
 
 namespace Octree::Native { class IUnsafe; }
 
-#define OCTREE_NATIVE_UNSAFEUTILITY_ALIGNSIZE_OFFSET UNITYSDK_OFFSET(0x16C4BD90)
-#define OCTREE_NATIVE_UNSAFEUTILITY_CLEAR_OFFSET UNITYSDK_OFFSET(0x16C4C9E0)
-#define OCTREE_NATIVE_UNSAFEUTILITY_FREEREFOBJECT_OFFSET UNITYSDK_OFFSET(0x16C4BEF0)
-#define OCTREE_NATIVE_UNSAFEUTILITY_INTARRAYSET_OFFSET UNITYSDK_OFFSET(0x16C4C7E0)
-#define OCTREE_NATIVE_UNSAFEUTILITY_MEMCOPY_2_OFFSET UNITYSDK_OFFSET(0x16C4C4C0)
-#define OCTREE_NATIVE_UNSAFEUTILITY_MEMCOPY_OFFSET UNITYSDK_OFFSET(0x16C4C300)
-#define OCTREE_NATIVE_UNSAFEUTILITY_MEMMOVE_OFFSET UNITYSDK_OFFSET(0x16C4C130)
-#define OCTREE_NATIVE_UNSAFEUTILITY_MEMSET_OFFSET UNITYSDK_OFFSET(0x16C4C640)
-#define OCTREE_NATIVE_UNSAFEUTILITY_PINREFOBJECT_OFFSET UNITYSDK_OFFSET(0x16C4BDE0)
-#define OCTREE_NATIVE_UNSAFEUTILITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x16C4CB80)
+#define OCTREE_NATIVE_UNSAFEUTILITY_ALIGNSIZE_OFFSET UNITYSDK_OFFSET(0x15E334A0)
+#define OCTREE_NATIVE_UNSAFEUTILITY_CLEAR_OFFSET UNITYSDK_OFFSET(0x15E340F0)
+#define OCTREE_NATIVE_UNSAFEUTILITY_FREEREFOBJECT_OFFSET UNITYSDK_OFFSET(0x15E33600)
+#define OCTREE_NATIVE_UNSAFEUTILITY_INTARRAYSET_OFFSET UNITYSDK_OFFSET(0x15E33EF0)
+#define OCTREE_NATIVE_UNSAFEUTILITY_MEMCOPY_2_OFFSET UNITYSDK_OFFSET(0x15E33BD0)
+#define OCTREE_NATIVE_UNSAFEUTILITY_MEMCOPY_OFFSET UNITYSDK_OFFSET(0x15E33A10)
+#define OCTREE_NATIVE_UNSAFEUTILITY_MEMMOVE_OFFSET UNITYSDK_OFFSET(0x15E33840)
+#define OCTREE_NATIVE_UNSAFEUTILITY_MEMSET_OFFSET UNITYSDK_OFFSET(0x15E33D50)
+#define OCTREE_NATIVE_UNSAFEUTILITY_PINREFOBJECT_OFFSET UNITYSDK_OFFSET(0x15E334F0)
+#define OCTREE_NATIVE_UNSAFEUTILITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x15E34290)
 
 namespace Octree::Native
 {
-	inline static constexpr unsigned int UnsafeUtility_TypeDefinitionIndex = 42879;
+	inline static constexpr unsigned int UnsafeUtility_TypeDefinitionIndex = 46063;
 
 	class UnsafeUtility : public ::System::Object
 	{
 	public:
 		static ::Octree::Native::IUnsafe** StaticGet_extUnsafe()
 		{
-			return (::Octree::Native::IUnsafe**)Il2CppClass::FromTypeDefinitionIndex(UnsafeUtility_TypeDefinitionIndex)->GetStaticField(0x52440);
+			return (::Octree::Native::IUnsafe**)Il2CppClass::FromTypeDefinitionIndex(UnsafeUtility_TypeDefinitionIndex)->GetStaticField(0x51600);
 		}
 		static ::System::Int32* StaticGet_sizeofLong()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UnsafeUtility_TypeDefinitionIndex)->GetStaticField(0x13CD0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UnsafeUtility_TypeDefinitionIndex)->GetStaticField(0x14090);
 		}
 		static ::System::Int32* StaticGet_sizeofInt()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UnsafeUtility_TypeDefinitionIndex)->GetStaticField(0x13CD4);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UnsafeUtility_TypeDefinitionIndex)->GetStaticField(0x14094);
 		}
 
 		static ::System::Void _cctor()

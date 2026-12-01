@@ -1,17 +1,17 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GJDLKFAMLAC_PAANKEAOJEI.h"
+#include "unitysdk/ANGDGHALPMF_PGOKGHPJNPB.h"
 
 namespace System { class String; }
 
-#define UNITYENGINE_UI_EXTENSION_UITEXTTAGREPLACER_SINGLETAGGENERATOR_ADD_OFFSET UNITYSDK_OFFSET(0x1EBC7660)
-#define UNITYENGINE_UI_EXTENSION_UITEXTTAGREPLACER_SINGLETAGGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC7700)
+#define UNITYENGINE_UI_EXTENSION_UITEXTTAGREPLACER_SINGLETAGGENERATOR_ADD_OFFSET UNITYSDK_OFFSET(0x1F97AD30)
+#define UNITYENGINE_UI_EXTENSION_UITEXTTAGREPLACER_SINGLETAGGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F97ADD0)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITextTagReplacer_SingleTagGenerator_TypeDefinitionIndex = 45815;
+	inline static constexpr unsigned int UITextTagReplacer_SingleTagGenerator_TypeDefinitionIndex = 94959;
 
-	class UITextTagReplacer_SingleTagGenerator : public ::GJDLKFAMLAC_PAANKEAOJEI
+	class UITextTagReplacer_SingleTagGenerator : public ::ANGDGHALPMF_PGOKGHPJNPB
 	{
 	public:
 		::System::Void _ctor()

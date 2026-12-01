@@ -3,13 +3,13 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/Conditional.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 
-#define MOLEMOLE_CHECKAVATARBATTLESTATE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1BA15E00)
-#define MOLEMOLE_CHECKAVATARBATTLESTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA15F40)
-#define MOLEMOLE_CHECKAVATARBATTLESTATE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1BA15FD0)
+#define MOLEMOLE_CHECKAVATARBATTLESTATE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x142B7EA0)
+#define MOLEMOLE_CHECKAVATARBATTLESTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x142B7FE0)
+#define MOLEMOLE_CHECKAVATARBATTLESTATE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x142B8070)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CheckAvatarBattleState_TypeDefinitionIndex = 70614;
+	inline static constexpr unsigned int CheckAvatarBattleState_TypeDefinitionIndex = 91416;
 
 	class CheckAvatarBattleState : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{

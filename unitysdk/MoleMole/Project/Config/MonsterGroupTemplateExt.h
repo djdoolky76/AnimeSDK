@@ -1,24 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/OIGCNGHBADI.h"
-#include "unitysdk/MANNBPDPBBN.h"
+#include "unitysdk/OHDOINHBLIC.h"
+#include "unitysdk/CCFELDFJBKE.h"
 
-class KGBFLHNJHHN;
+class MFMJJPPCBLI;
 namespace System { class String; }
 
-#define MOLEMOLE_PROJECT_CONFIG_MONSTERGROUPTEMPLATEEXT_SPLITMONSTERID_OFFSET UNITYSDK_OFFSET(0x18953180)
-#define MOLEMOLE_PROJECT_CONFIG_MONSTERGROUPTEMPLATEEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18953170)
+#define MOLEMOLE_PROJECT_CONFIG_MONSTERGROUPTEMPLATEEXT_SPLITMONSTERID_OFFSET UNITYSDK_OFFSET(0x1475AD10)
+#define MOLEMOLE_PROJECT_CONFIG_MONSTERGROUPTEMPLATEEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1475AD00)
 
 namespace MoleMole::Project::Config
 {
-	inline static constexpr unsigned int MonsterGroupTemplateExt_TypeDefinitionIndex = 62408;
+	inline static constexpr unsigned int MonsterGroupTemplateExt_TypeDefinitionIndex = 40035;
 
-	class MonsterGroupTemplateExt : public ::OIGCNGHBADI
+	class MonsterGroupTemplateExt : public ::OHDOINHBLIC
 	{
 	public:
-		::System::Void _ctor(::MANNBPDPBBN data, ::KGBFLHNJHHN* notify)
+		::System::Void _ctor(::CCFELDFJBKE data, ::MFMJJPPCBLI* notify)
 		{
-			return ((::System::Void(*)(::PVOID, ::MANNBPDPBBN, ::KGBFLHNJHHN*))((::PBYTE)hIl2Cpp + MOLEMOLE_PROJECT_CONFIG_MONSTERGROUPTEMPLATEEXT__CTOR_OFFSET))(this, data, notify);
+			return ((::System::Void(*)(::PVOID, ::CCFELDFJBKE, ::MFMJJPPCBLI*))((::PBYTE)hIl2Cpp + MOLEMOLE_PROJECT_CONFIG_MONSTERGROUPTEMPLATEEXT__CTOR_OFFSET))(this, data, notify);
 		}
 
 		static ::System::Boolean SplitMonsterID(::System::String* monsterConfig, ::System::Int32& monsterId, ::System::Int32& aiId)

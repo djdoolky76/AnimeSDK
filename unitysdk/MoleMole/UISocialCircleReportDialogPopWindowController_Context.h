@@ -1,25 +1,25 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/KGLPHMJIBNP.h"
+#include "unitysdk/LKPKIMIAAHA.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class IDGDIFDMIDP;
-class JDAHJPLCIFN;
-class NHCBIIMKLBK;
+class KOOOIIGCKNH;
+class MAKPIILJADI;
+class MKKOBMGEEEJ;
 
-#define MOLEMOLE_UISOCIALCIRCLEREPORTDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x185A21E0)
+#define MOLEMOLE_UISOCIALCIRCLEREPORTDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18432C60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleReportDialogPopWindowController_Context_TypeDefinitionIndex = 45149;
+	inline static constexpr unsigned int UISocialCircleReportDialogPopWindowController_Context_TypeDefinitionIndex = 60597;
 
 	class UISocialCircleReportDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JDAHJPLCIFN* TextValidate; // 0x28
-		::IDGDIFDMIDP* SocialCircleData; // 0x30
-		::NHCBIIMKLBK* SocialCircleBriefData; // 0x38
-		::KGLPHMJIBNP ReportDialogMode; // 0x40
+		::MAKPIILJADI* SocialCircleData; // 0x28
+		::KOOOIIGCKNH* SocialCircleBriefData; // 0x30
+		::MKKOBMGEEEJ* TextValidate; // 0x38
+		::LKPKIMIAAHA ReportDialogMode; // 0x40
 
 		::System::Void _ctor()
 		{

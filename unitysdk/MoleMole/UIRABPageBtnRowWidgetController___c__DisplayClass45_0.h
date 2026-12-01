@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BGNDMGPJGDJ_OJOEFLFHKKB;
+class MKFJPEBBPBN_EICIBPNJNEI;
 
-#define MOLEMOLE_UIRABPAGEBTNROWWIDGETCONTROLLER___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1677C250)
-#define MOLEMOLE_UIRABPAGEBTNROWWIDGETCONTROLLER___C__DISPLAYCLASS45_0__REFRESHSTAGEPROGRESS_G__APPLYPROGRESS_0_OFFSET UNITYSDK_OFFSET(0x1677C260)
+#define MOLEMOLE_UIRABPAGEBTNROWWIDGETCONTROLLER___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1898F020)
+#define MOLEMOLE_UIRABPAGEBTNROWWIDGETCONTROLLER___C__DISPLAYCLASS45_0__REFRESHSTAGEPROGRESS_G__APPLYPROGRESS_0_OFFSET UNITYSDK_OFFSET(0x1898F030)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABPageBtnRowWidgetController___c__DisplayClass45_0_TypeDefinitionIndex = 55247;
+	inline static constexpr unsigned int UIRABPageBtnRowWidgetController___c__DisplayClass45_0_TypeDefinitionIndex = 78150;
 
 	class UIRABPageBtnRowWidgetController___c__DisplayClass45_0 : public ::System::Object
 	{
 	public:
-		::BGNDMGPJGDJ_OJOEFLFHKKB* lvInfoView; // 0x10
-		::System::Single endFill; // 0x18
+		::MKFJPEBBPBN_EICIBPNJNEI* lvInfoView; // 0x10
+		::System::Single startRotate; // 0x18
 		::System::Single endRotate; // 0x1C
 		::System::Single startFill; // 0x20
-		::System::Single startRotate; // 0x24
+		::System::Single endFill; // 0x24
 
 		::System::Void _ctor()
 		{

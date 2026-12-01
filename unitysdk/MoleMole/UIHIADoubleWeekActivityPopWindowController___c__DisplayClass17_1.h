@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPOPWINDOWCONTROLLER___C__DISPLAYCLASS17_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19768610)
-#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPOPWINDOWCONTROLLER___C__DISPLAYCLASS17_1__REFRESHGRIDS_B__0_OFFSET UNITYSDK_OFFSET(0x19768620)
+#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPOPWINDOWCONTROLLER___C__DISPLAYCLASS17_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19B0EEF0)
+#define MOLEMOLE_UIHIADOUBLEWEEKACTIVITYPOPWINDOWCONTROLLER___C__DISPLAYCLASS17_1__REFRESHGRIDS_B__0_OFFSET UNITYSDK_OFFSET(0x19B0EF00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHIADoubleWeekActivityPopWindowController___c__DisplayClass17_1_TypeDefinitionIndex = 58678;
+	inline static constexpr unsigned int UIHIADoubleWeekActivityPopWindowController___c__DisplayClass17_1_TypeDefinitionIndex = 78363;
 
 	template <typename T>
 	class UIHIADoubleWeekActivityPopWindowController___c__DisplayClass17_1 : public ::System::Object
 	{
 	public:
 		::System::Object* CS___8__locals1; // 0x10
-		::System::Int32 col; // 0x18
-		::System::Int32 row; // 0x1C
+		::System::Int32 row; // 0x18
+		::System::Int32 col; // 0x1C
 
 		::System::Void _ctor()
 		{

@@ -7,22 +7,22 @@ namespace BinaryTracingCore::Source::TracingTools { class LogMetaHandle; }
 namespace BinaryTracingCore::Source::TracingTools { class TracingSystem; }
 namespace System { class String; }
 
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL_BEGINLOG_OFFSET UNITYSDK_OFFSET(0x1FA32CF0)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL_GET_CHANNELMETA_OFFSET UNITYSDK_OFFSET(0x1FA32CA0)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL_GET_SYSTEM_OFFSET UNITYSDK_OFFSET(0x1FA32CC0)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL_SET_CHANNELMETA_OFFSET UNITYSDK_OFFSET(0x1FA32CB0)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL_SET_SYSTEM_OFFSET UNITYSDK_OFFSET(0x1FA32CD0)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA32CE0)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL_BEGINLOG_OFFSET UNITYSDK_OFFSET(0x211C4C00)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL_GET_CHANNELMETA_OFFSET UNITYSDK_OFFSET(0x211C4BB0)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL_GET_SYSTEM_OFFSET UNITYSDK_OFFSET(0x211C4BD0)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL_SET_CHANNELMETA_OFFSET UNITYSDK_OFFSET(0x211C4BC0)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL_SET_SYSTEM_OFFSET UNITYSDK_OFFSET(0x211C4BE0)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGCHANNEL__CTOR_OFFSET UNITYSDK_OFFSET(0x211C4BF0)
 
 namespace BinaryTracingCore::Source::TracingTools
 {
-	inline static constexpr unsigned int LogChannel_TypeDefinitionIndex = 34129;
+	inline static constexpr unsigned int LogChannel_TypeDefinitionIndex = 35037;
 
 	class LogChannel : public ::System::Object
 	{
 	public:
-		::BinaryTracingCore::Source::TracingTools::LogMetaHandle* _ChannelMeta_k__BackingField; // 0x10
-		::BinaryTracingCore::Source::TracingTools::TracingSystem* _System_k__BackingField; // 0x18
+		::BinaryTracingCore::Source::TracingTools::TracingSystem* _System_k__BackingField; // 0x10
+		::BinaryTracingCore::Source::TracingTools::LogMetaHandle* _ChannelMeta_k__BackingField; // 0x18
 
 		::System::Void _ctor(::BinaryTracingCore::Source::TracingTools::TracingSystem* system, ::BinaryTracingCore::Source::TracingTools::LogMetaHandle* metaHandle)
 		{

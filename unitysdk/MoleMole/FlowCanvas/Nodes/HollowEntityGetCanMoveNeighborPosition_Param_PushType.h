@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int HollowEntityGetCanMoveNeighborPosition_Param_PushType_TypeDefinitionIndex = 52590;
+	inline static constexpr unsigned int HollowEntityGetCanMoveNeighborPosition_Param_PushType_TypeDefinitionIndex = 91152;
 
 	enum class HollowEntityGetCanMoveNeighborPosition_Param_PushType : ::System::Int32
 	{

@@ -5,18 +5,18 @@
 namespace MoleMole { class UIYorozuyaPageController; }
 namespace System { template <typename T1, typename T2> class Tuple_2; }
 
-#define MOLEMOLE_UIYOROZUYAPAGECONTROLLER___C__DISPLAYCLASS29_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170BD190)
-#define MOLEMOLE_UIYOROZUYAPAGECONTROLLER___C__DISPLAYCLASS29_0__REFRESHCAPTERMES_B__2_OFFSET UNITYSDK_OFFSET(0x170BD1A0)
+#define MOLEMOLE_UIYOROZUYAPAGECONTROLLER___C__DISPLAYCLASS29_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1937E1E0)
+#define MOLEMOLE_UIYOROZUYAPAGECONTROLLER___C__DISPLAYCLASS29_0__REFRESHCAPTERMES_B__2_OFFSET UNITYSDK_OFFSET(0x1937E1F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaPageController___c__DisplayClass29_0_TypeDefinitionIndex = 42092;
+	inline static constexpr unsigned int UIYorozuyaPageController___c__DisplayClass29_0_TypeDefinitionIndex = 39234;
 
 	class UIYorozuyaPageController___c__DisplayClass29_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIYorozuyaPageController* __4__this; // 0x10
-		::System::Tuple_2<::System::Int32, ::System::Int32>* progress; // 0x18
+		::System::Tuple_2<::System::Int32, ::System::Int32>* progress; // 0x10
+		::MoleMole::UIYorozuyaPageController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIOVERLORDFEASTLEVELWIDGETCONTROLLER___C__DISPLAYCLASS14_1__CTOR_OFFSET UNITYSDK_OFFSET(0x167657E0)
-#define MOLEMOLE_UIOVERLORDFEASTLEVELWIDGETCONTROLLER___C__DISPLAYCLASS14_1__DOPLAYPROGRESSANIM_B__0_OFFSET UNITYSDK_OFFSET(0x167657F0)
+#define MOLEMOLE_UIOVERLORDFEASTLEVELWIDGETCONTROLLER___C__DISPLAYCLASS14_1__CTOR_OFFSET UNITYSDK_OFFSET(0x189797C0)
+#define MOLEMOLE_UIOVERLORDFEASTLEVELWIDGETCONTROLLER___C__DISPLAYCLASS14_1__DOPLAYPROGRESSANIM_B__0_OFFSET UNITYSDK_OFFSET(0x189797D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOverlordFeastLevelWidgetController___c__DisplayClass14_1_TypeDefinitionIndex = 56076;
+	inline static constexpr unsigned int UIOverlordFeastLevelWidgetController___c__DisplayClass14_1_TypeDefinitionIndex = 67403;
 
 	template <typename T>
 	class UIOverlordFeastLevelWidgetController___c__DisplayClass14_1 : public ::System::Object

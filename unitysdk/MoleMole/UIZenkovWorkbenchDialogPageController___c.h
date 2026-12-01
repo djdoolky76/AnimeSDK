@@ -7,39 +7,39 @@ namespace System { class Action; }
 namespace System { template <typename T> class Comparison_1; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1286A130)
-#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1286A170)
-#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__GETBENCHLISTBYPAGE_B__77_0_OFFSET UNITYSDK_OFFSET(0x1286A620)
-#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__INITINFOPANEL_B__78_2_OFFSET UNITYSDK_OFFSET(0x1286A660)
-#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__ONCREATEVIEW_B__51_1_OFFSET UNITYSDK_OFFSET(0x1286A180)
-#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__ONCREATEVIEW_B__51_6_OFFSET UNITYSDK_OFFSET(0x1286A3D0)
+#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x15F95820)
+#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x15F95860)
+#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__GETBENCHLISTBYPAGE_B__78_0_OFFSET UNITYSDK_OFFSET(0x15F95D00)
+#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__INITINFOPANEL_B__79_2_OFFSET UNITYSDK_OFFSET(0x15F95D40)
+#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__ONCREATEVIEW_B__52_1_OFFSET UNITYSDK_OFFSET(0x15F95870)
+#define MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__ONCREATEVIEW_B__52_6_OFFSET UNITYSDK_OFFSET(0x15F95AB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex = 78534;
+	inline static constexpr unsigned int UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex = 40861;
 
 	class UIZenkovWorkbenchDialogPageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::System::Object*>** StaticGet___9__77_0()
+		static ::System::Action** StaticGet___9__52_6()
 		{
-			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AEA0);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E50);
 		}
-		static ::UnityEngine::Events::UnityAction** StaticGet___9__51_1()
+		static ::UnityEngine::Events::UnityAction** StaticGet___9__79_2()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AEA8);
-		}
-		static ::UnityEngine::Events::UnityAction** StaticGet___9__78_2()
-		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AEB0);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E58);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AEB8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E60);
 		}
-		static ::System::Action** StaticGet___9__51_6()
+		static ::System::Comparison_1<::System::Object*>** StaticGet___9__78_0()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x4AEC0);
+			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E68);
+		}
+		static ::UnityEngine::Events::UnityAction** StaticGet___9__52_1()
+		{
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovWorkbenchDialogPageController___c_TypeDefinitionIndex)->GetStaticField(0x49E70);
 		}
 
 		static ::System::Void _cctor()
@@ -52,24 +52,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _OnCreateView_b__51_1()
+		::System::Void _OnCreateView_b__52_1()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__ONCREATEVIEW_B__51_1_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__ONCREATEVIEW_B__52_1_OFFSET))(this);
 		}
 
-		::System::Void _OnCreateView_b__51_6()
+		::System::Void _OnCreateView_b__52_6()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__ONCREATEVIEW_B__51_6_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__ONCREATEVIEW_B__52_6_OFFSET))(this);
 		}
 
-		::System::Int32 _GetBenchListByPage_b__77_0(::MoleMole::UIZenkovWorkbenchDialogPageController_BenchDisplayData a, ::MoleMole::UIZenkovWorkbenchDialogPageController_BenchDisplayData b)
+		::System::Int32 _GetBenchListByPage_b__78_0(::MoleMole::UIZenkovWorkbenchDialogPageController_BenchDisplayData a, ::MoleMole::UIZenkovWorkbenchDialogPageController_BenchDisplayData b)
 		{
-			return ((::System::Int32(*)(::PVOID, ::MoleMole::UIZenkovWorkbenchDialogPageController_BenchDisplayData, ::MoleMole::UIZenkovWorkbenchDialogPageController_BenchDisplayData))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__GETBENCHLISTBYPAGE_B__77_0_OFFSET))(this, a, b);
+			return ((::System::Int32(*)(::PVOID, ::MoleMole::UIZenkovWorkbenchDialogPageController_BenchDisplayData, ::MoleMole::UIZenkovWorkbenchDialogPageController_BenchDisplayData))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__GETBENCHLISTBYPAGE_B__78_0_OFFSET))(this, a, b);
 		}
 
-		::System::Void _InitInfoPanel_b__78_2()
+		::System::Void _InitInfoPanel_b__79_2()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__INITINFOPANEL_B__78_2_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVWORKBENCHDIALOGPAGECONTROLLER___C__INITINFOPANEL_B__79_2_OFFSET))(this);
 		}
 	};
 }

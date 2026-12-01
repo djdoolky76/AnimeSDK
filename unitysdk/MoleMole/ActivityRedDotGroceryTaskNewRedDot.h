@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/BaseRedDotRecord.h"
 
-#define MOLEMOLE_ACTIVITYREDDOTGROCERYTASKNEWREDDOT_GET_RECORDVERSION_OFFSET UNITYSDK_OFFSET(0x11A35100)
-#define MOLEMOLE_ACTIVITYREDDOTGROCERYTASKNEWREDDOT__CTOR_OFFSET UNITYSDK_OFFSET(0x11A35110)
+#define MOLEMOLE_ACTIVITYREDDOTGROCERYTASKNEWREDDOT_GET_RECORDVERSION_OFFSET UNITYSDK_OFFSET(0x12333B40)
+#define MOLEMOLE_ACTIVITYREDDOTGROCERYTASKNEWREDDOT__CTOR_OFFSET UNITYSDK_OFFSET(0x12333B50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityRedDotGroceryTaskNewRedDot_TypeDefinitionIndex = 58403;
+	inline static constexpr unsigned int ActivityRedDotGroceryTaskNewRedDot_TypeDefinitionIndex = 77702;
 
 	class ActivityRedDotGroceryTaskNewRedDot : public ::MoleMole::BaseRedDotRecord
 	{

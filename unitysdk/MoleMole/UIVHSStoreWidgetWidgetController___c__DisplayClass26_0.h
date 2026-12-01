@@ -6,12 +6,12 @@ namespace System { class Action; }
 namespace System { class String; }
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_UIVHSSTOREWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13E7A750)
-#define MOLEMOLE_UIVHSSTOREWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS26_0__SWITCHANIM_B__0_OFFSET UNITYSDK_OFFSET(0x13E7A760)
+#define MOLEMOLE_UIVHSSTOREWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A890210)
+#define MOLEMOLE_UIVHSSTOREWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS26_0__SWITCHANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1A890220)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVHSStoreWidgetWidgetController___c__DisplayClass26_0_TypeDefinitionIndex = 68415;
+	inline static constexpr unsigned int UIVHSStoreWidgetWidgetController___c__DisplayClass26_0_TypeDefinitionIndex = 89045;
 
 	class UIVHSStoreWidgetWidgetController___c__DisplayClass26_0 : public ::System::Object
 	{

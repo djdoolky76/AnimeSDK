@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/OCMLJFHFPGB.h"
+
+#define LICBIPIPKGH_BEINLCBEOLJ_OFFSET UNITYSDK_OFFSET(0x737F50)
+#define LICBIPIPKGH_BGHNHNKFAFL_OFFSET UNITYSDK_OFFSET(0x738390)
+#define LICBIPIPKGH_BGMKLALLGEO_OFFSET UNITYSDK_OFFSET(0x12662210)
+#define LICBIPIPKGH_FIIOOHJGGJI_OFFSET UNITYSDK_OFFSET(0x7383A0)
+#define LICBIPIPKGH_JGJAKAFHLCD_OFFSET UNITYSDK_OFFSET(0x7386B0)
+#define LICBIPIPKGH_NNIHANANMMN_OFFSET UNITYSDK_OFFSET(0x737FB0)
+#define LICBIPIPKGH__CTOR_OFFSET UNITYSDK_OFFSET(0x737F30)
+
+inline static constexpr unsigned int LICBIPIPKGH_TypeDefinitionIndex = 77250;
+
+struct alignas(4) LICBIPIPKGH
+{
+	::System::UInt16 GJPDDBPOKDH; // 0x10
+	::System::UInt16 AIIPPGHHNIG; // 0x12
+	::System::UInt16 CAOHNGPFDFI; // 0x14
+	::System::UInt16 BCOCMDDFHAJ; // 0x16
+
+	::System::Void _ctor(::System::UInt16 HIEFBLJIGBM)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt16))((::PBYTE)hIl2Cpp + LICBIPIPKGH__CTOR_OFFSET))(this, HIEFBLJIGBM);
+	}
+
+	/*
+	static ::LICBIPIPKGH BGMKLALLGEO(::System::UInt16 HIEFBLJIGBM)
+	{
+		return ((::LICBIPIPKGH(*)(::System::UInt16))((::PBYTE)hIl2Cpp + LICBIPIPKGH_BGMKLALLGEO_OFFSET))(HIEFBLJIGBM);
+	}
+	*/
+
+	::System::Boolean BEINLCBEOLJ(::System::UInt16 DGGLGEIEEMD)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::UInt16))((::PBYTE)hIl2Cpp + LICBIPIPKGH_BEINLCBEOLJ_OFFSET))(this, DGGLGEIEEMD);
+	}
+
+	::OCMLJFHFPGB NNIHANANMMN()
+	{
+		return ((::OCMLJFHFPGB(*)(::PVOID))((::PBYTE)hIl2Cpp + LICBIPIPKGH_NNIHANANMMN_OFFSET))(this);
+	}
+
+	::System::Boolean BGHNHNKFAFL(::OCMLJFHFPGB& ECGJLIKEBJH)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::OCMLJFHFPGB&))((::PBYTE)hIl2Cpp + LICBIPIPKGH_BGHNHNKFAFL_OFFSET))(this, ECGJLIKEBJH);
+	}
+
+	::System::Void FIIOOHJGGJI(::OCMLJFHFPGB& ECGJLIKEBJH)
+	{
+		return ((::System::Void(*)(::PVOID, ::OCMLJFHFPGB&))((::PBYTE)hIl2Cpp + LICBIPIPKGH_FIIOOHJGGJI_OFFSET))(this, ECGJLIKEBJH);
+	}
+
+	::System::Boolean JGJAKAFHLCD()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + LICBIPIPKGH_JGJAKAFHLCD_OFFSET))(this);
+	}
+};

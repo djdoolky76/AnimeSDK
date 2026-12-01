@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::InputSystem
 {
-	inline static constexpr unsigned int IPropertyService_TypeDefinitionIndex = 18790;
+	inline static constexpr unsigned int IPropertyService_TypeDefinitionIndex = 19362;
 
 	class IPropertyService
 	{

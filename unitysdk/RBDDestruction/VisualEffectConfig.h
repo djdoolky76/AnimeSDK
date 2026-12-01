@@ -5,11 +5,11 @@
 namespace UnityEngine { class AudioClip; }
 namespace UnityEngine { class GameObject; }
 
-#define RBDDESTRUCTION_VISUALEFFECTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF73D10)
+#define RBDDESTRUCTION_VISUALEFFECTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3D20F0)
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int VisualEffectConfig_TypeDefinitionIndex = 26695;
+	inline static constexpr unsigned int VisualEffectConfig_TypeDefinitionIndex = 27937;
 
 	class VisualEffectConfig : public ::System::Object
 	{

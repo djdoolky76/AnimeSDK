@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineSettingBase_2_TypeDefinitionIndex = 69657;
+	inline static constexpr unsigned int CommandLineSettingBase_2_TypeDefinitionIndex = 42224;
 
 	template <typename T1, typename T2>
 	class CommandLineSettingBase_2 : public ::System::Object

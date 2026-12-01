@@ -5,24 +5,24 @@
 namespace MoleMole { class UISummerTideTreasureInLevelItemWidgetController_Data; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_UIINLEVELPAUSESUMMERTIDETREASUREWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x196D77A0)
-#define MOLEMOLE_UIINLEVELPAUSESUMMERTIDETREASUREWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x196D77E0)
-#define MOLEMOLE_UIINLEVELPAUSESUMMERTIDETREASUREWIDGETCONTROLLER___C__REFRESHSCROLLVIEW_B__17_0_OFFSET UNITYSDK_OFFSET(0x196D77F0)
+#define MOLEMOLE_UIINLEVELPAUSESUMMERTIDETREASUREWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x199A2CC0)
+#define MOLEMOLE_UIINLEVELPAUSESUMMERTIDETREASUREWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x199A2D00)
+#define MOLEMOLE_UIINLEVELPAUSESUMMERTIDETREASUREWIDGETCONTROLLER___C__REFRESHSCROLLVIEW_B__17_0_OFFSET UNITYSDK_OFFSET(0x199A2D10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelPauseSummerTideTreasureWidgetController___c_TypeDefinitionIndex = 84175;
+	inline static constexpr unsigned int UIInLevelPauseSummerTideTreasureWidgetController___c_TypeDefinitionIndex = 60575;
 
 	class UIInLevelPauseSummerTideTreasureWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__17_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIInLevelPauseSummerTideTreasureWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3C370);
+			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIInLevelPauseSummerTideTreasureWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3F4D0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIInLevelPauseSummerTideTreasureWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3C378);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIInLevelPauseSummerTideTreasureWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3F4D8);
 		}
 
 		static ::System::Void _cctor()

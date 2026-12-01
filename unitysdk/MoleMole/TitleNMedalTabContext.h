@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MJEIKOGLDMJ.h"
+#include "unitysdk/FIMJALHLEGP.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_TITLENMEDALTABCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x162FC4A0)
+#define MOLEMOLE_TITLENMEDALTABCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5BD6A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TitleNMedalTabContext_TypeDefinitionIndex = 53129;
+	inline static constexpr unsigned int TitleNMedalTabContext_TypeDefinitionIndex = 68202;
 
 	class TitleNMedalTabContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Int32 OverrideMedalGroupID; // 0x28
-		::MJEIKOGLDMJ tabType; // 0x2C
+		::FIMJALHLEGP tabType; // 0x28
+		::System::Int32 OverrideMedalGroupID; // 0x2C
 
 		::System::Void _ctor()
 		{

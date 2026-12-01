@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class ConfigZipLine_ConfigSpeedModifier_Switch; }
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_TRANSITIONMODE_FLOATTARGETPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A040940)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_TRANSITIONMODE_FLOATTARGETPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x18CBDB10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_TransitionMode_FloatTargetPoint_TypeDefinitionIndex = 54283;
+	inline static constexpr unsigned int ConfigZipLine_TransitionMode_FloatTargetPoint_TypeDefinitionIndex = 64229;
 
 	class ConfigZipLine_TransitionMode_FloatTargetPoint : public ::System::Object
 	{

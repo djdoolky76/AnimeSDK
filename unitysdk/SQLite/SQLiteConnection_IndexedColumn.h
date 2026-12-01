@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace SQLite
 {
-	inline static constexpr unsigned int SQLiteConnection_IndexedColumn_TypeDefinitionIndex = 37028;
+	inline static constexpr unsigned int SQLiteConnection_IndexedColumn_TypeDefinitionIndex = 37946;
 
 	struct alignas(8) SQLiteConnection_IndexedColumn
 	{

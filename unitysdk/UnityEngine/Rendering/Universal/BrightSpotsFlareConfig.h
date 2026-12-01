@@ -6,22 +6,22 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Camera; }
 namespace UnityEngine { class Texture2D; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLARECONFIG_GETCONFIGFORCAMERA_OFFSET UNITYSDK_OFFSET(0x16E4C390)
-#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLARECONFIG_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x16E4C2E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLARECONFIG_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16E4C0A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLARECONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x16E4C760)
-#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLARECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16E4C700)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLARECONFIG_GETCONFIGFORCAMERA_OFFSET UNITYSDK_OFFSET(0x12C96630)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLARECONFIG_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x12C96580)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLARECONFIG_ONENABLE_OFFSET UNITYSDK_OFFSET(0x12C96340)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLARECONFIG__CCTOR_OFFSET UNITYSDK_OFFSET(0x12C96A00)
+#define UNITYENGINE_RENDERING_UNIVERSAL_BRIGHTSPOTSFLARECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12C969A0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int BrightSpotsFlareConfig_TypeDefinitionIndex = 26663;
+	inline static constexpr unsigned int BrightSpotsFlareConfig_TypeDefinitionIndex = 28041;
 
 	class BrightSpotsFlareConfig : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::BrightSpotsFlareConfig*>** StaticGet_activeConfigs()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::BrightSpotsFlareConfig*>**)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlareConfig_TypeDefinitionIndex)->GetStaticField(0x21D70);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::BrightSpotsFlareConfig*>**)Il2CppClass::FromTypeDefinitionIndex(BrightSpotsFlareConfig_TypeDefinitionIndex)->GetStaticField(0x23090);
 		}
 		::UnityEngine::Texture2D* flareTexture; // 0x18
 		::System::Single luminanceThreshold; // 0x20

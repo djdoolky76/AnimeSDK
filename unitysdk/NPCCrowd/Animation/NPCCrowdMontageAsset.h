@@ -3,11 +3,11 @@
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
 #include "unitysdk/NPCCrowd/Animation/MontageData.h"
 
-#define NPCCROWD_ANIMATION_NPCCROWDMONTAGEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0xB2D9D90)
+#define NPCCROWD_ANIMATION_NPCCROWDMONTAGEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x108ACEA0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdMontageAsset_TypeDefinitionIndex = 91309;
+	inline static constexpr unsigned int NPCCrowdMontageAsset_TypeDefinitionIndex = 54515;
 
 	class NPCCrowdMontageAsset : public ::Foundation::MihoyoSerializedScriptableObject
 	{

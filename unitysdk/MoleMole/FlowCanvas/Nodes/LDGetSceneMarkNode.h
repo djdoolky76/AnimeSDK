@@ -4,12 +4,12 @@
 namespace MoleMole::SceneMark { class SceneMarkNode; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETSCENEMARKNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x16234F30)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETSCENEMARKNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x162350E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETSCENEMARKNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x13426B90)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETSCENEMARKNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x13426D40)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDGetSceneMarkNode_TypeDefinitionIndex = 45909;
+	inline static constexpr unsigned int LDGetSceneMarkNode_TypeDefinitionIndex = 67730;
 
 	class LDGetSceneMarkNode
 	{

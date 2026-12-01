@@ -5,19 +5,19 @@
 namespace MoleMole { class UIWorkBenchInterknotNotePageController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIWORKBENCHINTERKNOTNOTEPAGECONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x113862A0)
-#define MOLEMOLE_UIWORKBENCHINTERKNOTNOTEPAGECONTROLLER___C__DISPLAYCLASS14_0__TAKEREWARDANDDELNEWFROMSERVER_B__0_OFFSET UNITYSDK_OFFSET(0x113862B0)
-#define MOLEMOLE_UIWORKBENCHINTERKNOTNOTEPAGECONTROLLER___C__DISPLAYCLASS14_0__TAKEREWARDANDDELNEWFROMSERVER_B__1_OFFSET UNITYSDK_OFFSET(0x113863A0)
+#define MOLEMOLE_UIWORKBENCHINTERKNOTNOTEPAGECONTROLLER___C__DISPLAYCLASS14_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13FAECB0)
+#define MOLEMOLE_UIWORKBENCHINTERKNOTNOTEPAGECONTROLLER___C__DISPLAYCLASS14_0__TAKEREWARDANDDELNEWFROMSERVER_B__0_OFFSET UNITYSDK_OFFSET(0x13FAECC0)
+#define MOLEMOLE_UIWORKBENCHINTERKNOTNOTEPAGECONTROLLER___C__DISPLAYCLASS14_0__TAKEREWARDANDDELNEWFROMSERVER_B__1_OFFSET UNITYSDK_OFFSET(0x13FAEDB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWorkBenchInterknotNotePageController___c__DisplayClass14_0_TypeDefinitionIndex = 86070;
+	inline static constexpr unsigned int UIWorkBenchInterknotNotePageController___c__DisplayClass14_0_TypeDefinitionIndex = 77573;
 
 	class UIWorkBenchInterknotNotePageController___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIWorkBenchInterknotNotePageController* __4__this; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* temp; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* temp; // 0x10
+		::MoleMole::UIWorkBenchInterknotNotePageController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

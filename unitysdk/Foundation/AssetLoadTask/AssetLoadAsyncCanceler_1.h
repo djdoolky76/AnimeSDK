@@ -4,7 +4,7 @@
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadAsyncCanceler_1_TypeDefinitionIndex = 8283;
+	inline static constexpr unsigned int AssetLoadAsyncCanceler_1_TypeDefinitionIndex = 8107;
 
 	template <typename T>
 	class AssetLoadAsyncCanceler_1 : public ::System::MulticastDelegate

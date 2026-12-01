@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define SPINE_UNITY_SKELETONRENDERER___C__DISPLAYCLASS246_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5C4FA0)
-#define SPINE_UNITY_SKELETONRENDERER___C__DISPLAYCLASS246_0__FINDANDAPPLYSEPARATORSLOTS_B__0_OFFSET UNITYSDK_OFFSET(0x1F5C6850)
+#define SPINE_UNITY_SKELETONRENDERER___C__DISPLAYCLASS246_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20CAB080)
+#define SPINE_UNITY_SKELETONRENDERER___C__DISPLAYCLASS246_0__FINDANDAPPLYSEPARATORSLOTS_B__0_OFFSET UNITYSDK_OFFSET(0x20CAC930)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SkeletonRenderer___c__DisplayClass246_0_TypeDefinitionIndex = 38151;
+	inline static constexpr unsigned int SkeletonRenderer___c__DisplayClass246_0_TypeDefinitionIndex = 39071;
 
 	class SkeletonRenderer___c__DisplayClass246_0 : public ::System::Object
 	{

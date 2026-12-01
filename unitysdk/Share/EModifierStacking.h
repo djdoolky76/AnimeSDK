@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EModifierStacking_TypeDefinitionIndex = 11448;
+	inline static constexpr unsigned int EModifierStacking_TypeDefinitionIndex = 13517;
 
 	enum class EModifierStacking : ::System::Int16
 	{

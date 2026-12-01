@@ -8,13 +8,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIBATTLEPORTAL_HADALZONECONFIG_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x18D35240)
-#define MOLEMOLE_UIBATTLEPORTAL_HADALZONECONFIG_ONENABLE_OFFSET UNITYSDK_OFFSET(0x18D35200)
-#define MOLEMOLE_UIBATTLEPORTAL_HADALZONECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18D35280)
+#define MOLEMOLE_UIBATTLEPORTAL_HADALZONECONFIG_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x19C86020)
+#define MOLEMOLE_UIBATTLEPORTAL_HADALZONECONFIG_ONENABLE_OFFSET UNITYSDK_OFFSET(0x19C85FE0)
+#define MOLEMOLE_UIBATTLEPORTAL_HADALZONECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19C86060)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBattlePortal_HadalZoneConfig_TypeDefinitionIndex = 47556;
+	inline static constexpr unsigned int UIBattlePortal_HadalZoneConfig_TypeDefinitionIndex = 55620;
 
 	class UIBattlePortal_HadalZoneConfig : public ::UnityEngine::MonoBehaviour
 	{

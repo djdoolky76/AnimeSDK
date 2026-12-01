@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int ITermDataProvider_TypeDefinitionIndex = 48876;
+	inline static constexpr unsigned int ITermDataProvider_TypeDefinitionIndex = 69984;
 
 	class ITermDataProvider
 	{

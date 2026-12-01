@@ -3,11 +3,11 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIGACTIVEPROPSBUDDYSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1654A0E0)
+#define MOLEMOLE_CONFIGACTIVEPROPSBUDDYSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB2D940)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigActivePropsBuddySetting_TypeDefinitionIndex = 46033;
+	inline static constexpr unsigned int ConfigActivePropsBuddySetting_TypeDefinitionIndex = 54563;
 
 	class ConfigActivePropsBuddySetting : public ::System::Object
 	{

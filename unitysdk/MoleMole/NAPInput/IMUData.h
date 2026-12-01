@@ -4,11 +4,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_NAPINPUT_IMUDATA_GET_EMPTY_OFFSET UNITYSDK_OFFSET(0x15ACDC80)
+#define MOLEMOLE_NAPINPUT_IMUDATA_GET_EMPTY_OFFSET UNITYSDK_OFFSET(0x17A67720)
 
 namespace MoleMole::NAPInput
 {
-	inline static constexpr unsigned int IMUData_TypeDefinitionIndex = 76966;
+	inline static constexpr unsigned int IMUData_TypeDefinitionIndex = 57663;
 
 	struct alignas(4) IMUData
 	{

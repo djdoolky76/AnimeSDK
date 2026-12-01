@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int ColorMode_TypeDefinitionIndex = 37772;
+	inline static constexpr unsigned int ColorMode_TypeDefinitionIndex = 38690;
 
 	enum class ColorMode : ::System::Int32
 	{

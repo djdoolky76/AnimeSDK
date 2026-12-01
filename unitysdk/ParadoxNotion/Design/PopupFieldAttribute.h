@@ -4,11 +4,11 @@
 
 namespace System { class Object; }
 
-#define PARADOXNOTION_DESIGN_POPUPFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E40BF50)
+#define PARADOXNOTION_DESIGN_POPUPFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA79BE0)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int PopupFieldAttribute_TypeDefinitionIndex = 29577;
+	inline static constexpr unsigned int PopupFieldAttribute_TypeDefinitionIndex = 31412;
 
 	class PopupFieldAttribute : public ::ParadoxNotion::Design::DrawerAttribute
 	{

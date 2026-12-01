@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/MoleMole/Cameras/CameraDelayMoveDataBlendDefinition.h"
 
-#define MOLEMOLE_CAMERAS_DELAYBLENDERSETTINGS_GETBLENDCURVE_OFFSET UNITYSDK_OFFSET(0x163E3C60)
-#define MOLEMOLE_CAMERAS_DELAYBLENDERSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x163E3DC0)
+#define MOLEMOLE_CAMERAS_DELAYBLENDERSETTINGS_GETBLENDCURVE_OFFSET UNITYSDK_OFFSET(0x175C5C40)
+#define MOLEMOLE_CAMERAS_DELAYBLENDERSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x175C5DA0)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int DelayBlenderSettings_TypeDefinitionIndex = 56218;
+	inline static constexpr unsigned int DelayBlenderSettings_TypeDefinitionIndex = 88932;
 
 	class DelayBlenderSettings : public ::System::Object
 	{

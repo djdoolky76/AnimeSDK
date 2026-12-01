@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralHoldInteractInfoChildWindowController_AudioProgressDirection_TypeDefinitionIndex = 42277;
+	inline static constexpr unsigned int UIGeneralHoldInteractInfoChildWindowController_AudioProgressDirection_TypeDefinitionIndex = 81263;
 
 	enum class UIGeneralHoldInteractInfoChildWindowController_AudioProgressDirection : ::System::Int32
 	{
-		Forward = 1,
-		None = 0,
 		Reverse = 2,
+		None = 0,
+		Forward = 1,
 	};
 }

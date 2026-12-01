@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_NPCANIMATIONLIB_ANIMATIONID_GET_ISNULL_OFFSET UNITYSDK_OFFSET(0x5CA830)
-#define NPCCROWD_ANIMATION_NPCANIMATIONLIB_ANIMATIONID__CCTOR_OFFSET UNITYSDK_OFFSET(0xEE9D020)
-#define NPCCROWD_ANIMATION_NPCANIMATIONLIB_ANIMATIONID__CTOR_OFFSET UNITYSDK_OFFSET(0x2E4140)
+#define NPCCROWD_ANIMATION_NPCANIMATIONLIB_ANIMATIONID_GET_ISNULL_OFFSET UNITYSDK_OFFSET(0x7C8E60)
+#define NPCCROWD_ANIMATION_NPCANIMATIONLIB_ANIMATIONID__CCTOR_OFFSET UNITYSDK_OFFSET(0x15005590)
+#define NPCCROWD_ANIMATION_NPCANIMATIONLIB_ANIMATIONID__CTOR_OFFSET UNITYSDK_OFFSET(0x30B7E0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCAnimationLib_AnimationId_TypeDefinitionIndex = 80916;
+	inline static constexpr unsigned int NPCAnimationLib_AnimationId_TypeDefinitionIndex = 91951;
 
 	struct alignas(4) NPCAnimationLib_AnimationId
 	{
 		static ::NPCCrowd::Animation::NPCAnimationLib_AnimationId* StaticGet_Null()
 		{
-			return (::NPCCrowd::Animation::NPCAnimationLib_AnimationId*)Il2CppClass::FromTypeDefinitionIndex(NPCAnimationLib_AnimationId_TypeDefinitionIndex)->GetStaticField(0xD1C0);
+			return (::NPCCrowd::Animation::NPCAnimationLib_AnimationId*)Il2CppClass::FromTypeDefinitionIndex(NPCAnimationLib_AnimationId_TypeDefinitionIndex)->GetStaticField(0xE1B0);
 		}
 		::System::Int32 AvatarId; // 0x10
 		::System::Int32 ClipId; // 0x14

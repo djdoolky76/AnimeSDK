@@ -3,7 +3,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int Ease_TypeDefinitionIndex = 27882;
+	inline static constexpr unsigned int Ease_TypeDefinitionIndex = 28778;
 
 	enum class Ease : ::System::Int32
 	{

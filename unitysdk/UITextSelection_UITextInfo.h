@@ -4,15 +4,15 @@
 
 namespace System { class String; }
 
-#define UITEXTSELECTION_UITEXTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2053C0)
+#define UITEXTSELECTION_UITEXTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1D0F0AD0)
 
-inline static constexpr unsigned int UITextSelection_UITextInfo_TypeDefinitionIndex = 38304;
+inline static constexpr unsigned int UITextSelection_UITextInfo_TypeDefinitionIndex = 57165;
 
 class UITextSelection_UITextInfo : public ::System::Object
 {
 public:
-	::System::String* rawText; // 0x10
-	::System::String* changeText; // 0x18
+	::System::String* changeText; // 0x10
+	::System::String* rawText; // 0x18
 
 	::System::Void _ctor()
 	{

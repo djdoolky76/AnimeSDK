@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int CpuAccessoryPoseBinding_TypeDefinitionIndex = 75411;
+	inline static constexpr unsigned int CpuAccessoryPoseBinding_TypeDefinitionIndex = 50310;
 
 	struct alignas(4) CpuAccessoryPoseBinding
 	{

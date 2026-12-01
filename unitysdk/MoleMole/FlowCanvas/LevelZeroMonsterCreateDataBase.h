@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/FlowCanvas/Nodes/MonsterCreateData.h"
 #include "unitysdk/MoleMole/FlowCanvas/MonsterPositionDuty.h"
 
-#define MOLEMOLE_FLOWCANVAS_LEVELZEROMONSTERCREATEDATABASE__CTOR_OFFSET UNITYSDK_OFFSET(0x139D2D60)
+#define MOLEMOLE_FLOWCANVAS_LEVELZEROMONSTERCREATEDATABASE__CTOR_OFFSET UNITYSDK_OFFSET(0x17242C90)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int LevelZeroMonsterCreateDataBase_TypeDefinitionIndex = 39142;
+	inline static constexpr unsigned int LevelZeroMonsterCreateDataBase_TypeDefinitionIndex = 96239;
 
 	class LevelZeroMonsterCreateDataBase : public ::MoleMole::FlowCanvas::Nodes::MonsterCreateData
 	{

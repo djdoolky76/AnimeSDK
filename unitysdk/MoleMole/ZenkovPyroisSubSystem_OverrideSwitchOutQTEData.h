@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ZenkovPyroisSubSystem_OverrideSwitchOutQTEData_TypeDefinitionIndex = 52210;
+	inline static constexpr unsigned int ZenkovPyroisSubSystem_OverrideSwitchOutQTEData_TypeDefinitionIndex = 47226;
 
 	struct alignas(8) ZenkovPyroisSubSystem_OverrideSwitchOutQTEData
 	{

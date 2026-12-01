@@ -4,11 +4,11 @@
 
 namespace MoleMole::Config { class ConfigPosRot; }
 
-#define MOLEMOLE_CONFIGAVATARDATETELEPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7729F0)
+#define MOLEMOLE_CONFIGAVATARDATETELEPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEAFDC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigAvatarDateTeleport_TypeDefinitionIndex = 58338;
+	inline static constexpr unsigned int ConfigAvatarDateTeleport_TypeDefinitionIndex = 78345;
 
 	class ConfigAvatarDateTeleport : public ::Foundation::MihoyoSerializedScriptableObject
 	{

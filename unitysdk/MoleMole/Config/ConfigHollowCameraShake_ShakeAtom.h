@@ -7,7 +7,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowCameraShake_ShakeAtom_TypeDefinitionIndex = 76643;
+	inline static constexpr unsigned int ConfigHollowCameraShake_ShakeAtom_TypeDefinitionIndex = 73544;
 
 	struct alignas(8) ConfigHollowCameraShake_ShakeAtom
 	{

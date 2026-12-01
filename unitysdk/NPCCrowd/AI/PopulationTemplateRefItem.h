@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PopulationTemplateRefItem_TypeDefinitionIndex = 49049;
+	inline static constexpr unsigned int PopulationTemplateRefItem_TypeDefinitionIndex = 48273;
 
 	struct alignas(4) PopulationTemplateRefItem
 	{

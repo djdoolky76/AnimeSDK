@@ -4,7 +4,7 @@
 
 namespace BinaryTracingFramework::Foundation
 {
-	inline static constexpr unsigned int GuidUtils_TypeDefinitionIndex = 34171;
+	inline static constexpr unsigned int GuidUtils_TypeDefinitionIndex = 35079;
 
 	class GuidUtils : public ::System::Object
 	{

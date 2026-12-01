@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Analytics
 {
-	inline static constexpr unsigned int AnalyticsSessionState_TypeDefinitionIndex = 95424;
+	inline static constexpr unsigned int AnalyticsSessionState_TypeDefinitionIndex = 99319;
 
 	enum class AnalyticsSessionState : ::System::Int32
 	{

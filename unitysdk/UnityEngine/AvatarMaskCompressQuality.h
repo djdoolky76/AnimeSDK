@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AvatarMaskCompressQuality_TypeDefinitionIndex = 6653;
+	inline static constexpr unsigned int AvatarMaskCompressQuality_TypeDefinitionIndex = 6656;
 
 	enum class AvatarMaskCompressQuality : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int ITransform_TypeDefinitionIndex = 8866;
+	inline static constexpr unsigned int ITransform_TypeDefinitionIndex = 8763;
 
 	class ITransform
 	{

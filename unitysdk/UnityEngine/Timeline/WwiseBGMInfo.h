@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_TIMELINE_WWISEBGMINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD9BDF0)
+#define UNITYENGINE_TIMELINE_WWISEBGMINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x214E4140)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int WwiseBGMInfo_TypeDefinitionIndex = 32538;
+	inline static constexpr unsigned int WwiseBGMInfo_TypeDefinitionIndex = 33446;
 
 	class WwiseBGMInfo : public ::System::Object
 	{

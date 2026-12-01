@@ -4,13 +4,13 @@
 
 namespace System { class String; }
 
-#define SQLITE_COLLATIONATTRIBUTE_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x1ECEF1F0)
-#define SQLITE_COLLATIONATTRIBUTE_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x1ECEF200)
-#define SQLITE_COLLATIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECEF210)
+#define SQLITE_COLLATIONATTRIBUTE_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x204690A0)
+#define SQLITE_COLLATIONATTRIBUTE_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x204690B0)
+#define SQLITE_COLLATIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204690C0)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int CollationAttribute_TypeDefinitionIndex = 37049;
+	inline static constexpr unsigned int CollationAttribute_TypeDefinitionIndex = 37967;
 
 	class CollationAttribute : public ::System::Attribute
 	{

@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SimpleGameplayTagRowEditable_TypeDefinitionIndex = 72132;
+	inline static constexpr unsigned int SimpleGameplayTagRowEditable_TypeDefinitionIndex = 65786;
 
 	struct alignas(8) SimpleGameplayTagRowEditable
 	{

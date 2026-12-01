@@ -1,0 +1,71 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class EBCLJGKEICM;
+class MDJPHDICINO;
+class MJEFKAAOHKC;
+class MonoUITableScrollV2;
+class NLALCECAGDG;
+namespace MoleMole { class UIActivityCompWeekRewardBtnWidgetController; }
+namespace UnityEngine::UI::Extension { class UILocalizationText; }
+namespace UnityEngine::UI::Extension { class UITimeWidget; }
+template <typename T> class DKHLMKMHCDN_1;
+
+#define GFIKJKOKJGA_BGMKLALLGEO_1_OFFSET UNITYSDK_OFFSET(0x145E0060)
+#define GFIKJKOKJGA_BGMKLALLGEO_OFFSET UNITYSDK_OFFSET(0x145DFFE0)
+#define GFIKJKOKJGA_CGJMJCJHIEG_1_OFFSET UNITYSDK_OFFSET(0x145DFED0)
+#define GFIKJKOKJGA_CGJMJCJHIEG_OFFSET UNITYSDK_OFFSET(0x145DFF50)
+#define GFIKJKOKJGA_DABBOEGMNEK_OFFSET UNITYSDK_OFFSET(0x145E00E0)
+#define GFIKJKOKJGA_ENAINBAKGGI_OFFSET UNITYSDK_OFFSET(0x145E00F0)
+#define GFIKJKOKJGA__CTOR_OFFSET UNITYSDK_OFFSET(0x145DFD80)
+
+inline static constexpr unsigned int GFIKJKOKJGA_TypeDefinitionIndex = 58936;
+
+class GFIKJKOKJGA : public ::System::Object
+{
+public:
+	::MJEFKAAOHKC* _EKLLCJOJIIA_k__BackingField; // 0x10
+	::DKHLMKMHCDN_1<::MoleMole::UIActivityCompWeekRewardBtnWidgetController*>* IIKNCMGNGNF; // 0x18
+	::EBCLJGKEICM* IIPJALAHOID; // 0x20
+	::EBCLJGKEICM* IONDFHEJMDK; // 0x28
+	::UnityEngine::UI::Extension::UILocalizationText* HGKKDLBOCMG; // 0x30
+	::EBCLJGKEICM* MCNIPLFMCAG; // 0x38
+	::MonoUITableScrollV2* NDJKJGFOGKA; // 0x40
+	::UnityEngine::UI::Extension::UITimeWidget* JADGKLPCLJC; // 0x48
+
+	::System::Void _ctor(::MJEFKAAOHKC* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MJEFKAAOHKC*))((::PBYTE)hIl2Cpp + GFIKJKOKJGA__CTOR_OFFSET))(this, JDNCPNEKEGN);
+	}
+
+	::System::Void CGJMJCJHIEG(::MDJPHDICINO* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MDJPHDICINO*))((::PBYTE)hIl2Cpp + GFIKJKOKJGA_CGJMJCJHIEG_OFFSET))(this, JDNCPNEKEGN);
+	}
+
+	::System::Void CGJMJCJHIEG_1(::NLALCECAGDG* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::NLALCECAGDG*))((::PBYTE)hIl2Cpp + GFIKJKOKJGA_CGJMJCJHIEG_1_OFFSET))(this, JDNCPNEKEGN);
+	}
+
+	static ::GFIKJKOKJGA* BGMKLALLGEO(::MDJPHDICINO* JDNCPNEKEGN)
+	{
+		return ((::GFIKJKOKJGA*(*)(::MDJPHDICINO*))((::PBYTE)hIl2Cpp + GFIKJKOKJGA_BGMKLALLGEO_OFFSET))(JDNCPNEKEGN);
+	}
+
+	static ::GFIKJKOKJGA* BGMKLALLGEO_1(::NLALCECAGDG* JDNCPNEKEGN)
+	{
+		return ((::GFIKJKOKJGA*(*)(::NLALCECAGDG*))((::PBYTE)hIl2Cpp + GFIKJKOKJGA_BGMKLALLGEO_1_OFFSET))(JDNCPNEKEGN);
+	}
+
+	::MJEFKAAOHKC* DABBOEGMNEK()
+	{
+		return ((::MJEFKAAOHKC*(*)(::PVOID))((::PBYTE)hIl2Cpp + GFIKJKOKJGA_DABBOEGMNEK_OFFSET))(this);
+	}
+
+	::System::Void ENAINBAKGGI(::MJEFKAAOHKC* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MJEFKAAOHKC*))((::PBYTE)hIl2Cpp + GFIKJKOKJGA_ENAINBAKGGI_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

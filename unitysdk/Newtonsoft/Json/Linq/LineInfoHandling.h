@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int LineInfoHandling_TypeDefinitionIndex = 7168;
+	inline static constexpr unsigned int LineInfoHandling_TypeDefinitionIndex = 7173;
 
 	enum class LineInfoHandling : ::System::Int32
 	{

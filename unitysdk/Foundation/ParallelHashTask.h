@@ -5,12 +5,12 @@
 namespace Foundation { class ParallelFileVerifier_FileResult; }
 namespace System { class String; }
 
-#define FOUNDATION_PARALLELHASHTASK_GET_FILEPATH_OFFSET UNITYSDK_OFFSET(0x1411C880)
-#define FOUNDATION_PARALLELHASHTASK__CTOR_OFFSET UNITYSDK_OFFSET(0x1411C870)
+#define FOUNDATION_PARALLELHASHTASK_GET_FILEPATH_OFFSET UNITYSDK_OFFSET(0x1BFDF660)
+#define FOUNDATION_PARALLELHASHTASK__CTOR_OFFSET UNITYSDK_OFFSET(0x1BFDF650)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ParallelHashTask_TypeDefinitionIndex = 82126;
+	inline static constexpr unsigned int ParallelHashTask_TypeDefinitionIndex = 80230;
 
 	class ParallelHashTask : public ::System::Object
 	{

@@ -8,21 +8,21 @@ namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_CREATEANDMAPINTERACTIONTOENTITY_CREATEANDINITP2PINTERACTION_OFFSET UNITYSDK_OFFSET(0x1A8F13A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_CREATEANDMAPINTERACTIONTOENTITY_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1A8F1270)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_CREATEANDMAPINTERACTIONTOENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8F15C0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_CREATEANDMAPINTERACTIONTOENTITY__REGISTERPORTS_B__4_0_OFFSET UNITYSDK_OFFSET(0x1A8F1600)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_CREATEANDMAPINTERACTIONTOENTITY_CREATEANDINITP2PINTERACTION_OFFSET UNITYSDK_OFFSET(0x1B92B7E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_CREATEANDMAPINTERACTIONTOENTITY_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1B92B6B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_CREATEANDMAPINTERACTIONTOENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1B92BA00)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_CREATEANDMAPINTERACTIONTOENTITY__REGISTERPORTS_B__4_0_OFFSET UNITYSDK_OFFSET(0x1B92BA40)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_AbyssS2_CreateAndMapInteractionToEntity_TypeDefinitionIndex = 77786;
+	inline static constexpr unsigned int LD_AbyssS2_CreateAndMapInteractionToEntity_TypeDefinitionIndex = 92285;
 
 	class LD_AbyssS2_CreateAndMapInteractionToEntity : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
 		::FlowCanvas::FlowOutput* _output; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Int32>* _interactionPool; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::String*>* _suddenEventKey; // 0xB8
+		::FlowCanvas::ValueInput_1<::System::String*>* _suddenEventKey; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::Int32>* _interactionPool; // 0xB8
 		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* _interactionObject; // 0xC0
 
 		::System::Void _ctor()

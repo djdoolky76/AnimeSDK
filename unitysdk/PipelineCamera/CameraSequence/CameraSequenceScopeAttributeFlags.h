@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceScopeAttributeFlags_TypeDefinitionIndex = 36585;
+	inline static constexpr unsigned int CameraSequenceScopeAttributeFlags_TypeDefinitionIndex = 37503;
 
 	enum class CameraSequenceScopeAttributeFlags : ::System::Int32
 	{

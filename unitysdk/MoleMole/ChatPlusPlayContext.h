@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIMainCityChatPlayContext.h"
 
-class DPFMDEBJEMG;
+class DFDHDLLMEMC;
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CHATPLUSPLAYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19088DC0)
+#define MOLEMOLE_CHATPLUSPLAYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14F9CE50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ChatPlusPlayContext_TypeDefinitionIndex = 86872;
+	inline static constexpr unsigned int ChatPlusPlayContext_TypeDefinitionIndex = 53745;
 
 	class ChatPlusPlayContext : public ::MoleMole::UIMainCityChatPlayContext
 	{
 	public:
-		::System::Action_1<::DPFMDEBJEMG*>* OnFinishCallBack; // 0x58
+		::System::Action_1<::DFDHDLLMEMC*>* OnFinishCallBack; // 0x58
 
 		::System::Void _ctor()
 		{

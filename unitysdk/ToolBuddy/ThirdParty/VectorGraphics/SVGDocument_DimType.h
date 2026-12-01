@@ -3,7 +3,7 @@
 
 namespace ToolBuddy::ThirdParty::VectorGraphics
 {
-	inline static constexpr unsigned int SVGDocument_DimType_TypeDefinitionIndex = 31180;
+	inline static constexpr unsigned int SVGDocument_DimType_TypeDefinitionIndex = 32089;
 
 	enum class SVGDocument_DimType : ::System::Int32
 	{

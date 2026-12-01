@@ -10,22 +10,22 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define MAP3DLIFTRENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x121841D0)
-#define MAP3DLIFTRENDERER_SETUPLIFTEFFECT_OFFSET UNITYSDK_OFFSET(0x12184990)
-#define MAP3DLIFTRENDERER_SWITCHLINETYPE_OFFSET UNITYSDK_OFFSET(0x121852B0)
-#define MAP3DLIFTRENDERER_UPDATECURRENTDISTANCE_OFFSET UNITYSDK_OFFSET(0x12185580)
-#define MAP3DLIFTRENDERER_UPDATE_OFFSET UNITYSDK_OFFSET(0x12185630)
-#define MAP3DLIFTRENDERER__CCTOR_OFFSET UNITYSDK_OFFSET(0x12185DE0)
-#define MAP3DLIFTRENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x12185BF0)
+#define MAP3DLIFTRENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x12791180)
+#define MAP3DLIFTRENDERER_SETUPLIFTEFFECT_OFFSET UNITYSDK_OFFSET(0x12791940)
+#define MAP3DLIFTRENDERER_SWITCHLINETYPE_OFFSET UNITYSDK_OFFSET(0x12792260)
+#define MAP3DLIFTRENDERER_UPDATECURRENTDISTANCE_OFFSET UNITYSDK_OFFSET(0x12792530)
+#define MAP3DLIFTRENDERER_UPDATE_OFFSET UNITYSDK_OFFSET(0x127925E0)
+#define MAP3DLIFTRENDERER__CCTOR_OFFSET UNITYSDK_OFFSET(0x12792D90)
+#define MAP3DLIFTRENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x12792BA0)
 
-inline static constexpr unsigned int Map3DLiftRenderer_TypeDefinitionIndex = 83979;
+inline static constexpr unsigned int Map3DLiftRenderer_TypeDefinitionIndex = 68949;
 
 class Map3DLiftRenderer : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 {
 public:
 	static ::System::Single* StaticGet_percent()
 	{
-		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(Map3DLiftRenderer_TypeDefinitionIndex)->GetStaticField(0xCB60);
+		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(Map3DLiftRenderer_TypeDefinitionIndex)->GetStaticField(0xDA60);
 	}
 	::UnityEngine::Material* sphereMaterial; // 0x58
 	::System::Single radius; // 0x60

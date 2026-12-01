@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_UIURBANMAPPOINTGEMWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x13BD18F0)
+#define MOLEMOLE_UIURBANMAPPOINTGEMWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x16D7C120)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapPointGemWidgetController_TypeDefinitionIndex = 46714;
+	inline static constexpr unsigned int UIUrbanMapPointGemWidgetController_TypeDefinitionIndex = 42234;
 
 	class UIUrbanMapPointGemWidgetController
 	{

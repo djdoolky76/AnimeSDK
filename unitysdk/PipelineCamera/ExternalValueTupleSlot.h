@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define PIPELINECAMERA_EXTERNALVALUETUPLESLOT__CTOR_OFFSET UNITYSDK_OFFSET(0x5E6750)
+#define PIPELINECAMERA_EXTERNALVALUETUPLESLOT__CTOR_OFFSET UNITYSDK_OFFSET(0x7EB800)
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int ExternalValueTupleSlot_TypeDefinitionIndex = 36181;
+	inline static constexpr unsigned int ExternalValueTupleSlot_TypeDefinitionIndex = 37098;
 
 	struct alignas(4) ExternalValueTupleSlot
 	{

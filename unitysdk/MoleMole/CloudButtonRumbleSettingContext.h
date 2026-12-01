@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/CloudButtonRumbleType.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_CLOUDBUTTONRUMBLESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16516180)
+#define MOLEMOLE_CLOUDBUTTONRUMBLESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AAF79A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CloudButtonRumbleSettingContext_TypeDefinitionIndex = 58295;
+	inline static constexpr unsigned int CloudButtonRumbleSettingContext_TypeDefinitionIndex = 46985;
 
 	class CloudButtonRumbleSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

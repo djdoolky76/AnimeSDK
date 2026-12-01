@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MOLEMOLE_CASETEST_REMOTESHOWININSPECTORATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0xFA982A0)
+#define MOLEMOLE_CASETEST_REMOTESHOWININSPECTORATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x125852B0)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int RemoteShowInInspectorAttribute_TypeDefinitionIndex = 74923;
+	inline static constexpr unsigned int RemoteShowInInspectorAttribute_TypeDefinitionIndex = 45364;
 
 	class RemoteShowInInspectorAttribute : public ::System::Attribute
 	{

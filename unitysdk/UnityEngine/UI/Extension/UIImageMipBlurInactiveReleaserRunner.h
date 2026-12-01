@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define UNITYENGINE_UI_EXTENSION_UIIMAGEMIPBLURINACTIVERELEASERRUNNER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D9EA720)
-#define UNITYENGINE_UI_EXTENSION_UIIMAGEMIPBLURINACTIVERELEASERRUNNER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D9EA7B0)
+#define UNITYENGINE_UI_EXTENSION_UIIMAGEMIPBLURINACTIVERELEASERRUNNER_UPDATE_OFFSET UNITYSDK_OFFSET(0x2079B6D0)
+#define UNITYENGINE_UI_EXTENSION_UIIMAGEMIPBLURINACTIVERELEASERRUNNER__CTOR_OFFSET UNITYSDK_OFFSET(0x2079B760)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UIImageMipBlurInactiveReleaserRunner_TypeDefinitionIndex = 89176;
+	inline static constexpr unsigned int UIImageMipBlurInactiveReleaserRunner_TypeDefinitionIndex = 39834;
 
 	class UIImageMipBlurInactiveReleaserRunner : public ::UnityEngine::MonoBehaviour
 	{

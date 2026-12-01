@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int IDTGroupRenderAttribute_TypeDefinitionIndex = 28352;
+	inline static constexpr unsigned int IDTGroupRenderAttribute_TypeDefinitionIndex = 29248;
 
 	class IDTGroupRenderAttribute
 	{

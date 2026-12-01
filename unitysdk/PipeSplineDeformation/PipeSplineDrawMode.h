@@ -3,7 +3,7 @@
 
 namespace PipeSplineDeformation
 {
-	inline static constexpr unsigned int PipeSplineDrawMode_TypeDefinitionIndex = 26929;
+	inline static constexpr unsigned int PipeSplineDrawMode_TypeDefinitionIndex = 27426;
 
 	enum class PipeSplineDrawMode : ::System::Int32
 	{

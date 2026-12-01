@@ -4,12 +4,12 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIHOLLOWELIMINATEDAMNATIONWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18C7B9C0)
-#define MOLEMOLE_UIHOLLOWELIMINATEDAMNATIONWIDGETCONTROLLER___C__DISPLAYCLASS5_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x18C7B9D0)
+#define MOLEMOLE_UIHOLLOWELIMINATEDAMNATIONWIDGETCONTROLLER___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2BC770)
+#define MOLEMOLE_UIHOLLOWELIMINATEDAMNATIONWIDGETCONTROLLER___C__DISPLAYCLASS5_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1B2BC780)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowEliminateDamnationWidgetController___c__DisplayClass5_0_TypeDefinitionIndex = 87928;
+	inline static constexpr unsigned int UIHollowEliminateDamnationWidgetController___c__DisplayClass5_0_TypeDefinitionIndex = 53679;
 
 	class UIHollowEliminateDamnationWidgetController___c__DisplayClass5_0 : public ::System::Object
 	{

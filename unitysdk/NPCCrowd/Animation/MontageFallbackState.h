@@ -7,7 +7,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int MontageFallbackState_TypeDefinitionIndex = 81870;
+	inline static constexpr unsigned int MontageFallbackState_TypeDefinitionIndex = 96979;
 
 	struct alignas(4) MontageFallbackState
 	{

@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HHDPDELCDNI.h"
+#include "unitysdk/MLNMJOGIGBM.h"
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeSlice_1.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
@@ -8,11 +8,11 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_BoneAdjustSetting_TypeDefinitionIndex = 81145;
+	inline static constexpr unsigned int AnimationSubManager_BoneAdjustSetting_TypeDefinitionIndex = 84454;
 
 	struct alignas(8) AnimationSubManager_BoneAdjustSetting
 	{
-		::Unity::Collections::NativeSlice_1<::HHDPDELCDNI> MasterBone; // 0x10
+		::Unity::Collections::NativeSlice_1<::MLNMJOGIGBM> MasterBone; // 0x10
 		::System::Byte _padding0[0x8];
 		::Unity::Collections::NativeSlice_1<::UnityEngine::Vector3> MasterForwardBoneBindPos; // 0x20
 		::System::Byte _padding1[0x8];
@@ -24,7 +24,7 @@ namespace NPCCrowd::Animation
 		::System::Byte _padding4[0x8];
 		::System::Int32 MaxDrivenBoneCount; // 0x60
 		::System::Byte _padding5[0x4];
-		::Unity::Collections::NativeSlice_1<::HHDPDELCDNI> DrivenBone; // 0x68
+		::Unity::Collections::NativeSlice_1<::MLNMJOGIGBM> DrivenBone; // 0x68
 		::System::Byte _padding6[0x8];
 		::System::Int32 MaxTriangleCount; // 0x78
 		::System::Byte _padding7[0x4];

@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssRewardTimeLinePopWindowController_TabType_TypeDefinitionIndex = 52615;
+	inline static constexpr unsigned int UIAbyssRewardTimeLinePopWindowController_TabType_TypeDefinitionIndex = 86315;
 
 	enum class UIAbyssRewardTimeLinePopWindowController_TabType : ::System::Int32
 	{

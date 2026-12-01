@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_GEOMETRY_DEFAULTSURFACEDIMENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA8660)
+#define FOUNDATION_GEOMETRY_DEFAULTSURFACEDIMENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x21721400)
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int DefaultSurfaceDimension_TypeDefinitionIndex = 8715;
+	inline static constexpr unsigned int DefaultSurfaceDimension_TypeDefinitionIndex = 8946;
 
 	class DefaultSurfaceDimension : public ::System::Object
 	{

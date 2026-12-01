@@ -3,17 +3,17 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EHollowShopType_TypeDefinitionIndex = 14043;
+	inline static constexpr unsigned int EHollowShopType_TypeDefinitionIndex = 14355;
 
 	enum class EHollowShopType : ::System::Int16
 	{
-		Gachashop = 6,
-		Item = 1,
 		All = 0,
-		Card = 2,
-		EnumCount = 7,
-		HollowItem = 4,
 		Curse = 3,
+		HollowItem = 4,
+		EnumCount = 7,
+		Item = 1,
+		Gachashop = 6,
 		Discount = 5,
+		Card = 2,
 	};
 }

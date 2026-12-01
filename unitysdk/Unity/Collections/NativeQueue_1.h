@@ -5,7 +5,7 @@
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int NativeQueue_1_TypeDefinitionIndex = 18026;
+	inline static constexpr unsigned int NativeQueue_1_TypeDefinitionIndex = 18586;
 
 	template <typename T>
 	struct alignas(8) NativeQueue_1

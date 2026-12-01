@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ShootingGroundSubsystem_BulletMode_TypeDefinitionIndex = 71768;
+	inline static constexpr unsigned int ShootingGroundSubsystem_BulletMode_TypeDefinitionIndex = 44823;
 
 	enum class ShootingGroundSubsystem_BulletMode : ::System::Int32
 	{
-		BurstFire = 1,
 		SingleShot = 0,
+		BurstFire = 1,
 		ScopedShot = 2,
 	};
 }

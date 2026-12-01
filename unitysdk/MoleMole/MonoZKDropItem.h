@@ -8,23 +8,23 @@ namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 
-#define MOLEMOLE_MONOZKDROPITEM_AWAKE_OFFSET UNITYSDK_OFFSET(0x1A936F70)
-#define MOLEMOLE_MONOZKDROPITEM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1A937070)
-#define MOLEMOLE_MONOZKDROPITEM_SETUPICON_OFFSET UNITYSDK_OFFSET(0x1A937530)
-#define MOLEMOLE_MONOZKDROPITEM_SETUPTEXTURESHEET_OFFSET UNITYSDK_OFFSET(0x1A9371D0)
-#define MOLEMOLE_MONOZKDROPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1A9378C0)
+#define MOLEMOLE_MONOZKDROPITEM_AWAKE_OFFSET UNITYSDK_OFFSET(0x18D0ED30)
+#define MOLEMOLE_MONOZKDROPITEM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x18D0EE30)
+#define MOLEMOLE_MONOZKDROPITEM_SETUPICON_OFFSET UNITYSDK_OFFSET(0x18D0F2F0)
+#define MOLEMOLE_MONOZKDROPITEM_SETUPTEXTURESHEET_OFFSET UNITYSDK_OFFSET(0x18D0EF90)
+#define MOLEMOLE_MONOZKDROPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x18D0F680)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoZKDropItem_TypeDefinitionIndex = 68886;
+	inline static constexpr unsigned int MonoZKDropItem_TypeDefinitionIndex = 65613;
 
 	class MonoZKDropItem : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		::MoleMole::StaticSceneObjectWidget* textureSheet; // 0x18
 		::UnityEngine::GameObject* icon; // 0x20
-		::UnityEngine::Material* MMODJCDEEFL; // 0x28
-		::Foundation::AssetRequestHandle MHGLFIEPICP; // 0x30
+		::UnityEngine::Material* HDGHKJCGNFC; // 0x28
+		::Foundation::AssetRequestHandle CCHGIGLAEKP; // 0x30
 
 		::System::Void _ctor()
 		{
@@ -41,14 +41,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZKDROPITEM_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Void SetupTextureSheet(::System::String* HKEDGIJBLAF)
+		::System::Void SetupTextureSheet(::System::String* AGCJANENIJI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZKDROPITEM_SETUPTEXTURESHEET_OFFSET))(this, HKEDGIJBLAF);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZKDROPITEM_SETUPTEXTURESHEET_OFFSET))(this, AGCJANENIJI);
 		}
 
-		::System::Void SetupIcon(::System::String* FNJPKKAHJAJ)
+		::System::Void SetupIcon(::System::String* JOOMHJPGKOD)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZKDROPITEM_SETUPICON_OFFSET))(this, FNJPKKAHJAJ);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOZKDROPITEM_SETUPICON_OFFSET))(this, JOOMHJPGKOD);
 		}
 	};
 }

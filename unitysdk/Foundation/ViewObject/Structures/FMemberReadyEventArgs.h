@@ -4,7 +4,7 @@
 
 namespace Foundation::ViewObject::Structures
 {
-	inline static constexpr unsigned int FMemberReadyEventArgs_TypeDefinitionIndex = 87477;
+	inline static constexpr unsigned int FMemberReadyEventArgs_TypeDefinitionIndex = 63609;
 
 	struct alignas(4) FMemberReadyEventArgs
 	{

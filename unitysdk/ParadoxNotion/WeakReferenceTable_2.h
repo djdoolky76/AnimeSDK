@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace ParadoxNotion
 {
-	inline static constexpr unsigned int WeakReferenceTable_2_TypeDefinitionIndex = 29826;
+	inline static constexpr unsigned int WeakReferenceTable_2_TypeDefinitionIndex = 30056;
 
 	template <typename T1, typename T2>
 	class WeakReferenceTable_2 : public ::System::Object

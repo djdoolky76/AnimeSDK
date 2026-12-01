@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DOAAOFFKMOM.h"
 #include "unitysdk/Foundation/AssetRequestHandle.h"
+#include "unitysdk/LANFDKJLMDF.h"
 #include "unitysdk/MoleMole/TextureSheetType.h"
 #include "unitysdk/UnityEngine/Timeline/PreloadPlayableBehaviour.h"
 #include "unitysdk/UnityEngine/Playables/FrameData.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 
-class BCMOBJBBANP;
-class FHGEAFNBGMH;
+class FFPNOPDLLPG;
+class KPIGLGCLIJL;
 namespace MoleMole { class TextureSheetData; }
 namespace Sirenix::OdinInspector { template <typename T> class ValueDropdownList_1; }
 namespace System { class Object; }
@@ -18,32 +18,32 @@ namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_CCMFGJHBHGI_OFFSET UNITYSDK_OFFSET(0x14BD7AE0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_CGADIPLIANC_OFFSET UNITYSDK_OFFSET(0x14BD78A0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_DAFNJHMKMEJ_OFFSET UNITYSDK_OFFSET(0x14BD8670)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_EEEPHBMCNEN_OFFSET UNITYSDK_OFFSET(0x14BD88A0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_JEINNALOJDE_OFFSET UNITYSDK_OFFSET(0x14BD83B0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_LHNMKFLJMMK_OFFSET UNITYSDK_OFFSET(0x14BD7E70)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_MLNMBHANDCK_OFFSET UNITYSDK_OFFSET(0x14BD8360)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_OFMFPDACPLH_OFFSET UNITYSDK_OFFSET(0x14BD88B0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPAUSE_OFFSET UNITYSDK_OFFSET(0x14BD8080)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x14BD8140)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPLAY_OFFSET UNITYSDK_OFFSET(0x14BD76C0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x14BD7EC0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_PDEDKHJDBDD_OFFSET UNITYSDK_OFFSET(0x14BD83C0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_PPJABBMGENP_OFFSET UNITYSDK_OFFSET(0x14BD83D0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x14BD82F0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_CMJPIJIIEOB_OFFSET UNITYSDK_OFFSET(0x1CC83330)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_FHJEBBBPAEJ_OFFSET UNITYSDK_OFFSET(0x1CC840F0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_FLDCLCLAAHJ_OFFSET UNITYSDK_OFFSET(0x1CC84110)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_FNOHHMKMLMH_OFFSET UNITYSDK_OFFSET(0x1CC83DF0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_GHGHLICNNDB_OFFSET UNITYSDK_OFFSET(0x1CC84100)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_KPIKGDOFMBD_OFFSET UNITYSDK_OFFSET(0x1CC840E0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_LPFMPLHDBPM_OFFSET UNITYSDK_OFFSET(0x1CC84120)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_MKJGAIANFAD_OFFSET UNITYSDK_OFFSET(0x1CC84090)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_NBHBPMCNJMP_OFFSET UNITYSDK_OFFSET(0x1CC83900)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_NGLGJCGJKJP_OFFSET UNITYSDK_OFFSET(0x1CC83570)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPAUSE_OFFSET UNITYSDK_OFFSET(0x1CC83B10)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x1CC83BD0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPLAY_OFFSET UNITYSDK_OFFSET(0x1CC83150)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x1CC83950)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC83D80)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int TVTextureSequenceBehaviour_TypeDefinitionIndex = 57099;
+	inline static constexpr unsigned int TVTextureSequenceBehaviour_TypeDefinitionIndex = 42840;
 
 	class TVTextureSequenceBehaviour : public ::UnityEngine::Timeline::PreloadPlayableBehaviour
 	{
 	public:
 		::UnityEngine::Renderer* renderer; // 0x18
 		::UnityEngine::Timeline::TimelineClip* Clip; // 0x20
-		::DOAAOFFKMOM TextureAssetType; // 0x28
+		::LANFDKJLMDF TextureAssetType; // 0x28
 		::System::Byte _padding0[0x4];
 		::System::String* textureSheetFolder; // 0x30
 		::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>* texturePath; // 0x38
@@ -56,8 +56,8 @@ namespace MoleMole::Timeline
 		::MoleMole::TextureSheetType TextureSheetType; // 0x50
 		::System::Byte _padding2[0x4];
 		::System::String* textureSheetKey; // 0x58
-		::BCMOBJBBANP* textureSheetPlayer; // 0x60
-		::FHGEAFNBGMH* player; // 0x68
+		::KPIGLGCLIJL* textureSheetPlayer; // 0x60
+		::FFPNOPDLLPG* player; // 0x68
 
 		::System::Void _ctor()
 		{
@@ -69,9 +69,9 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPLAY_OFFSET))(this);
 		}
 
-		::System::Void OnProcessFrame(::UnityEngine::Playables::Playable BBAPGLCBDOF, ::UnityEngine::Playables::Playable HKOFGPMIFHB, ::UnityEngine::Playables::FrameData HMMMOCJAEOA, ::System::Object* NEEMKJBIIBC, ::System::Single IECOJPMPJMP, ::System::Int32 DFDHKJHBBAD)
+		::System::Void OnProcessFrame(::UnityEngine::Playables::Playable DLOJFOCMCCH, ::UnityEngine::Playables::Playable BCHJBMHGNIM, ::UnityEngine::Playables::FrameData FCHGCOHPANN, ::System::Object* JCFHEPFEJIE, ::System::Single PINOEPMCMDB, ::System::Int32 HMPJBEIIHJP)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData, ::System::Object*, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPROCESSFRAME_OFFSET))(this, BBAPGLCBDOF, HKOFGPMIFHB, HMMMOCJAEOA, NEEMKJBIIBC, IECOJPMPJMP, DFDHKJHBBAD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData, ::System::Object*, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPROCESSFRAME_OFFSET))(this, DLOJFOCMCCH, BCHJBMHGNIM, FCHGCOHPANN, JCFHEPFEJIE, PINOEPMCMDB, HMPJBEIIHJP);
 		}
 
 		::System::Void OnPause()
@@ -79,59 +79,59 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPAUSE_OFFSET))(this);
 		}
 
-		::System::Void OnPlayableDestroy(::UnityEngine::Playables::Playable HKOFGPMIFHB)
+		::System::Void OnPlayableDestroy(::UnityEngine::Playables::Playable BCHJBMHGNIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET))(this, HKOFGPMIFHB);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_ONPLAYABLEDESTROY_OFFSET))(this, BCHJBMHGNIM);
 		}
 
-		::System::Collections::Generic::List_1<::UnityEngine::Texture2D*>* MLNMBHANDCK()
+		::Sirenix::OdinInspector::ValueDropdownList_1<::System::Int32>* FNOHHMKMLMH()
 		{
-			return ((::System::Collections::Generic::List_1<::UnityEngine::Texture2D*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_MLNMBHANDCK_OFFSET))(this);
+			return ((::Sirenix::OdinInspector::ValueDropdownList_1<::System::Int32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_FNOHHMKMLMH_OFFSET))(this);
 		}
 
-		::System::Void JEINNALOJDE()
+		::MoleMole::TextureSheetData* NBHBPMCNJMP()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_JEINNALOJDE_OFFSET))(this);
+			return ((::MoleMole::TextureSheetData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_NBHBPMCNJMP_OFFSET))(this);
 		}
 
-		::System::Boolean CGADIPLIANC()
+		::System::Collections::Generic::List_1<::UnityEngine::Texture2D*>* MKJGAIANFAD()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_CGADIPLIANC_OFFSET))(this);
+			return ((::System::Collections::Generic::List_1<::UnityEngine::Texture2D*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_MKJGAIANFAD_OFFSET))(this);
 		}
 
-		::MoleMole::TextureSheetData* LHNMKFLJMMK()
+		::System::Void KPIKGDOFMBD()
 		{
-			return ((::MoleMole::TextureSheetData*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_LHNMKFLJMMK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_KPIKGDOFMBD_OFFSET))(this);
 		}
 
-		::System::Void PDEDKHJDBDD(::UnityEngine::Playables::Playable MIALFKCCCPI)
+		::System::Void NGLGJCGJKJP()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_PDEDKHJDBDD_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_NGLGJCGJKJP_OFFSET))(this);
 		}
 
-		::Sirenix::OdinInspector::ValueDropdownList_1<::System::Int32>* PPJABBMGENP()
+		::System::Boolean CMJPIJIIEOB()
 		{
-			return ((::Sirenix::OdinInspector::ValueDropdownList_1<::System::Int32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_PPJABBMGENP_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_CMJPIJIIEOB_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::System::String*>* DAFNJHMKMEJ()
+		::System::Void FHJEBBBPAEJ()
 		{
-			return ((::System::Collections::Generic::List_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_DAFNJHMKMEJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_FHJEBBBPAEJ_OFFSET))(this);
 		}
 
-		::System::Void EEEPHBMCNEN()
+		::System::Void GHGHLICNNDB(::UnityEngine::Playables::Playable JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_EEEPHBMCNEN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_GHGHLICNNDB_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Void OFMFPDACPLH(::UnityEngine::Playables::Playable MIALFKCCCPI, ::UnityEngine::Playables::Playable KMGKAIDEIBA, ::UnityEngine::Playables::FrameData FDHMCIFPNCK, ::System::Object* MPBJAGIKPJM, ::System::Single DDMDINPGCFI, ::System::Int32 CEIDLKIHMLC)
+		::System::Void FLDCLCLAAHJ(::UnityEngine::Playables::Playable JHCNJMPAMGC, ::UnityEngine::Playables::Playable HKHKMBJKEBI, ::UnityEngine::Playables::FrameData JCDFFNBNOJL, ::System::Object* KCKPGINALFP, ::System::Single PMCFFHCDIPL, ::System::Int32 PMAHFPEKKJD)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData, ::System::Object*, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_OFMFPDACPLH_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA, FDHMCIFPNCK, MPBJAGIKPJM, DDMDINPGCFI, CEIDLKIHMLC);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData, ::System::Object*, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_FLDCLCLAAHJ_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL, KCKPGINALFP, PMCFFHCDIPL, PMAHFPEKKJD);
 		}
 
-		::System::Void CCMFGJHBHGI()
+		::System::Collections::Generic::List_1<::System::String*>* LPFMPLHDBPM()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_CCMFGJHBHGI_OFFSET))(this);
+			return ((::System::Collections::Generic::List_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCEBEHAVIOUR_LPFMPLHDBPM_OFFSET))(this);
 		}
 	};
 }

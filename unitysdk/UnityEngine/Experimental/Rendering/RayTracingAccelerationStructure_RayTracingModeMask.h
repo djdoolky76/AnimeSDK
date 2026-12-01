@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::Rendering
 {
-	inline static constexpr unsigned int RayTracingAccelerationStructure_RayTracingModeMask_TypeDefinitionIndex = 6356;
+	inline static constexpr unsigned int RayTracingAccelerationStructure_RayTracingModeMask_TypeDefinitionIndex = 6359;
 
 	enum class RayTracingAccelerationStructure_RayTracingModeMask : ::System::Int32
 	{

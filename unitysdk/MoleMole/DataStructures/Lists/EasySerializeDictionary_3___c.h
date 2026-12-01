@@ -6,7 +6,7 @@ namespace System { template <typename T> class Comparison_1; }
 
 namespace MoleMole::DataStructures::Lists
 {
-	inline static constexpr unsigned int EasySerializeDictionary_3___c_TypeDefinitionIndex = 28235;
+	inline static constexpr unsigned int EasySerializeDictionary_3___c_TypeDefinitionIndex = 29239;
 
 	template <typename T1, typename T2, typename T3>
 	class EasySerializeDictionary_3___c : public ::System::Object

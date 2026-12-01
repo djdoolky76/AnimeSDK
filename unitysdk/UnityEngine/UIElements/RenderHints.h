@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int RenderHints_TypeDefinitionIndex = 27477;
+	inline static constexpr unsigned int RenderHints_TypeDefinitionIndex = 28371;
 
 	enum class RenderHints : ::System::Int32
 	{

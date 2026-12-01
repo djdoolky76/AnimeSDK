@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GRAPHICENUMSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x180EDF90)
+#define MOLEMOLE_GRAPHICENUMSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD3A000)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GraphicEnumSettingContext_TypeDefinitionIndex = 78846;
+	inline static constexpr unsigned int GraphicEnumSettingContext_TypeDefinitionIndex = 49822;
 
 	class GraphicEnumSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

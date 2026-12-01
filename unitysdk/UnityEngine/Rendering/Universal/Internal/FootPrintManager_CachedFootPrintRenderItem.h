@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_FOOTPRINTMANAGER_CACHEDFOOTPRINTRENDERITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x91B780)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_FOOTPRINTMANAGER_CACHEDFOOTPRINTRENDERITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x99E950)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int FootPrintManager_CachedFootPrintRenderItem_TypeDefinitionIndex = 26840;
+	inline static constexpr unsigned int FootPrintManager_CachedFootPrintRenderItem_TypeDefinitionIndex = 27742;
 
 	struct alignas(4) FootPrintManager_CachedFootPrintRenderItem
 	{

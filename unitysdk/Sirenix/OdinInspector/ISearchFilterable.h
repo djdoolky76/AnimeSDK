@@ -3,7 +3,7 @@
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ISearchFilterable_TypeDefinitionIndex = 7400;
+	inline static constexpr unsigned int ISearchFilterable_TypeDefinitionIndex = 7405;
 
 	class ISearchFilterable
 	{

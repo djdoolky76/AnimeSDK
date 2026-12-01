@@ -8,11 +8,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDCHANGEBG_PARAINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x139D2030)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDCHANGEBG_PARAINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x17241F60)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessboardChangeBg_ParaInfo_TypeDefinitionIndex = 88764;
+	inline static constexpr unsigned int ChessboardChangeBg_ParaInfo_TypeDefinitionIndex = 41819;
 
 	class ChessboardChangeBg_ParaInfo : public ::System::Object
 	{

@@ -4,19 +4,19 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_CUSTOMCONTEXTMENUATTRIBUTE_GET_METHODNAME_OFFSET UNITYSDK_OFFSET(0x1FB7FF20)
-#define SIRENIX_ODININSPECTOR_CUSTOMCONTEXTMENUATTRIBUTE_SET_METHODNAME_OFFSET UNITYSDK_OFFSET(0x1FB7FF30)
-#define SIRENIX_ODININSPECTOR_CUSTOMCONTEXTMENUATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7FF40)
+#define SIRENIX_ODININSPECTOR_CUSTOMCONTEXTMENUATTRIBUTE_GET_METHODNAME_OFFSET UNITYSDK_OFFSET(0x212D9640)
+#define SIRENIX_ODININSPECTOR_CUSTOMCONTEXTMENUATTRIBUTE_SET_METHODNAME_OFFSET UNITYSDK_OFFSET(0x212D9650)
+#define SIRENIX_ODININSPECTOR_CUSTOMCONTEXTMENUATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9660)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int CustomContextMenuAttribute_TypeDefinitionIndex = 7279;
+	inline static constexpr unsigned int CustomContextMenuAttribute_TypeDefinitionIndex = 7284;
 
 	class CustomContextMenuAttribute : public ::System::Attribute
 	{
 	public:
-		::System::String* MenuItem; // 0x10
-		::System::String* Action; // 0x18
+		::System::String* Action; // 0x10
+		::System::String* MenuItem; // 0x18
 
 		::System::Void _ctor(::System::String* menuItem, ::System::String* action)
 		{

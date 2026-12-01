@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int InteractTriggerMode_TypeDefinitionIndex = 82175;
+	inline static constexpr unsigned int InteractTriggerMode_TypeDefinitionIndex = 53175;
 
 	enum class InteractTriggerMode : ::System::Int32
 	{

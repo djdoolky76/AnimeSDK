@@ -5,12 +5,12 @@
 #include "unitysdk/NPCCrowd/Animation/ClipSequenceMontageData.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_AI_AIACTIONPLAYMONTAGESEQUENCECONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x6FE780)
-#define NPCCROWD_AI_AIACTIONPLAYMONTAGESEQUENCECONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x6FE7D0)
+#define NPCCROWD_AI_AIACTIONPLAYMONTAGESEQUENCECONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x5EAF50)
+#define NPCCROWD_AI_AIACTIONPLAYMONTAGESEQUENCECONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x5EAFA0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionPlayMontageSequenceConfig_TypeDefinitionIndex = 87092;
+	inline static constexpr unsigned int AIActionPlayMontageSequenceConfig_TypeDefinitionIndex = 48902;
 
 	struct alignas(4) AIActionPlayMontageSequenceConfig
 	{

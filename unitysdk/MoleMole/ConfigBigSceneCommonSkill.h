@@ -6,11 +6,11 @@
 namespace Foundation::Unreal { class SerializableGameplayTag; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGBIGSCENECOMMONSKILL__CTOR_OFFSET UNITYSDK_OFFSET(0x1279FE30)
+#define MOLEMOLE_CONFIGBIGSCENECOMMONSKILL__CTOR_OFFSET UNITYSDK_OFFSET(0x1C15AFB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigBigSceneCommonSkill_TypeDefinitionIndex = 58016;
+	inline static constexpr unsigned int ConfigBigSceneCommonSkill_TypeDefinitionIndex = 60109;
 
 	class ConfigBigSceneCommonSkill : public ::Foundation::MihoyoSerializedScriptableObject
 	{

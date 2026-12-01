@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGTEMPLELEVELUPEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x103E3D00)
+#define MOLEMOLE_CONFIGTEMPLELEVELUPEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC5A920)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigTempleLevelUpEvent_TypeDefinitionIndex = 68525;
+	inline static constexpr unsigned int ConfigTempleLevelUpEvent_TypeDefinitionIndex = 86105;
 
 	class ConfigTempleLevelUpEvent : public ::System::Object
 	{

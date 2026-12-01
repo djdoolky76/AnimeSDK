@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIMainCityChatPlayContext.h"
 
-#define MOLEMOLE_UIINLEVELCHATPLAYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18F38090)
+#define MOLEMOLE_UIINLEVELCHATPLAYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C65B610)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelChatPlayContext_TypeDefinitionIndex = 83525;
+	inline static constexpr unsigned int UIInLevelChatPlayContext_TypeDefinitionIndex = 71295;
 
 	class UIInLevelChatPlayContext : public ::MoleMole::UIMainCityChatPlayContext
 	{

@@ -6,7 +6,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int ComponentMaskFilter_ComplexMask_TypeDefinitionIndex = 35980;
+	inline static constexpr unsigned int ComponentMaskFilter_ComplexMask_TypeDefinitionIndex = 36851;
 
 	struct alignas(4) ComponentMaskFilter_ComplexMask
 	{

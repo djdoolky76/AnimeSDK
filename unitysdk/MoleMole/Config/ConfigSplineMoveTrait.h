@@ -1,68 +1,68 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BMEABCPLHKA.h"
-#include "unitysdk/EHOLCPHEFPJ.h"
-#include "unitysdk/HEPFHJFBAAC.h"
-#include "unitysdk/HIGJMJOCHII.h"
-#include "unitysdk/MFAACKDKFHD.h"
-#include "unitysdk/MNNCNBGDNMF.h"
+#include "unitysdk/BOAHCMEODGH.h"
+#include "unitysdk/DFMOFMCIHCA.h"
+#include "unitysdk/DIEGAAMGKAL.h"
+#include "unitysdk/EPCDLFEDCBH.h"
+#include "unitysdk/GHOKILHHDOA.h"
+#include "unitysdk/JJOALIODGFN.h"
+#include "unitysdk/LGNEKJEPOJI.h"
 #include "unitysdk/MoleMole/Config/ConfigAnimationCurve.h"
 #include "unitysdk/MoleMole/Config/ConfigViewObjectTraitBase.h"
-#include "unitysdk/OCNOEGFJMDG.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-#include "unitysdk/DJPMGMOLKLO.h"
+#include "unitysdk/FMJFLFLMPKC.h"
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 #include "unitysdk/Foundation/ViewObject/EntityBuildContext.h"
 
-class EKHEOJOFLLA;
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
+class LCNOKPIKJGM;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace MoleMole::Battle { class CurveMoveComponent_Config; }
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_BUILDENTITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0x1BA428D0)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1BA3D360)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_CREATECONFIG_OFFSET UNITYSDK_OFFSET(0x1BA43220)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_CREATEDYNAMICTRIGGERCONFIG_OFFSET UNITYSDK_OFFSET(0x1BA433D0)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1BA3D460)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1BA3D220)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BA41AD0)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1BA3E9E0)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1BA42830)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1BA3D450)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BA41B30)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1BA3EA60)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BA426A0)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1BA41990)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA43450)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1BA43460)
-#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1BA43470)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_BUILDENTITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0x1D4EC0F0)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1D4E6B50)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_CREATECONFIG_OFFSET UNITYSDK_OFFSET(0x1D4ECA40)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_CREATEDYNAMICTRIGGERCONFIG_OFFSET UNITYSDK_OFFSET(0x1D4ECBF0)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1D4E6C50)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1D4E6A10)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1D4EB2F0)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1D4E8200)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1D4EC050)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1D4E6C40)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1D4EB350)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1D4E8280)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1D4EBEC0)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1D4EB1B0)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4ECC70)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1D4ECC80)
+#define MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1D4ECC90)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSplineMoveTrait_TypeDefinitionIndex = 57405;
+	inline static constexpr unsigned int ConfigSplineMoveTrait_TypeDefinitionIndex = 54380;
 
 	class ConfigSplineMoveTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
 	public:
 		::System::String* DefaultSplineName; // 0x18
-		::MFAACKDKFHD SplineSpace; // 0x20
-		::OCNOEGFJMDG SplineMoveMode; // 0x24
-		::HEPFHJFBAAC SplineMoveSpeedMode; // 0x28
-		::BMEABCPLHKA SplineRotateMode; // 0x2C
+		::EPCDLFEDCBH SplineSpace; // 0x20
+		::BOAHCMEODGH SplineMoveMode; // 0x24
+		::JJOALIODGFN SplineMoveSpeedMode; // 0x28
+		::GHOKILHHDOA SplineRotateMode; // 0x2C
 		::System::Single Speed; // 0x30
 		::System::Single SpeedUpAcc; // 0x34
 		::System::Single SpeedDownAcc; // 0x38
 		::System::Byte _padding0[0x4];
 		::MoleMole::Config::ConfigAnimationCurve SpeedCurve; // 0x40
 		::System::Single SpeedCurveTime; // 0x50
-		::EHOLCPHEFPJ OrientationMode; // 0x54
-		::HIGJMJOCHII OrientationAxis; // 0x58
+		::DIEGAAMGKAL OrientationMode; // 0x54
+		::LGNEKJEPOJI OrientationAxis; // 0x58
 		::System::Boolean enableCurvyRotationPitchRange; // 0x5C
 		::System::Byte _padding1[0x3];
 		::UnityEngine::Vector2 curvyRotationPitchRange; // 0x60
@@ -71,7 +71,7 @@ namespace MoleMole::Config
 		::System::Boolean UseCache; // 0x71
 		::System::Boolean NeedPauseWhenWipeOut; // 0x72
 		::System::Byte _padding2[0x1];
-		::MNNCNBGDNMF MoveDirection; // 0x74
+		::DFMOFMCIHCA MoveDirection; // 0x74
 		::UnityEngine::Vector3 PositionOffset; // 0x78
 		::System::Boolean EnableAttachRotationMotion; // 0x84
 		::System::Boolean AdjustMassCenter; // 0x85
@@ -111,9 +111,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -131,24 +131,24 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::ConfigSplineMoveTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::ConfigSplineMoveTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::ConfigSplineMoveTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::ConfigSplineMoveTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::ConfigSplineMoveTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
-		::System::Boolean GenerateComponent(::EKHEOJOFLLA* buildContext)
+		::System::Boolean GenerateComponent(::LCNOKPIKJGM* buildContext)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
 		}
 
 		::System::Boolean BuildEntityComponent(::Foundation::ViewObject::EntityBuildContext& buildContext)
@@ -156,9 +156,9 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::PVOID, ::Foundation::ViewObject::EntityBuildContext&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_BUILDENTITYCOMPONENT_OFFSET))(this, buildContext);
 		}
 
-		::DJPMGMOLKLO CreateDynamicTriggerConfig()
+		::FMJFLFLMPKC CreateDynamicTriggerConfig()
 		{
-			return ((::DJPMGMOLKLO(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_CREATEDYNAMICTRIGGERCONFIG_OFFSET))(this);
+			return ((::FMJFLFLMPKC(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_CREATEDYNAMICTRIGGERCONFIG_OFFSET))(this);
 		}
 
 		::MoleMole::Battle::CurveMoveComponent_Config* CreateConfig()
@@ -166,14 +166,14 @@ namespace MoleMole::Config
 			return ((::MoleMole::Battle::CurveMoveComponent_Config*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT_CREATECONFIG_OFFSET))(this);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 
-		::System::Boolean __base_GenerateComponent(::EKHEOJOFLLA* P0)
+		::System::Boolean __base_GenerateComponent(::LCNOKPIKJGM* P0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSPLINEMOVETRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
 		}
 	};
 }

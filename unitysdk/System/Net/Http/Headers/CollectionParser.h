@@ -7,12 +7,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Net::Http::Headers { class Lexer; }
 
-#define SYSTEM_NET_HTTP_HEADERS_COLLECTIONPARSER_TRYPARSESTRINGELEMENT_OFFSET UNITYSDK_OFFSET(0x1EADF5D0)
-#define SYSTEM_NET_HTTP_HEADERS_COLLECTIONPARSER_TRYPARSE_1_OFFSET UNITYSDK_OFFSET(0x1EADF550)
+#define SYSTEM_NET_HTTP_HEADERS_COLLECTIONPARSER_TRYPARSESTRINGELEMENT_OFFSET UNITYSDK_OFFSET(0x201E1EE0)
+#define SYSTEM_NET_HTTP_HEADERS_COLLECTIONPARSER_TRYPARSE_1_OFFSET UNITYSDK_OFFSET(0x201E1E60)
 
 namespace System::Net::Http::Headers
 {
-	inline static constexpr unsigned int CollectionParser_TypeDefinitionIndex = 26070;
+	inline static constexpr unsigned int CollectionParser_TypeDefinitionIndex = 26896;
 
 	class CollectionParser : public ::System::Object
 	{

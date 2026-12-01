@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Experimental/Rendering/RayTracingMode.h"
 
-#define MOLEMOLE_TIMELINE_CUTSCENEBEHAVIORFIX_GET_ENABLED_OFFSET UNITYSDK_OFFSET(0x1F43C430)
-#define MOLEMOLE_TIMELINE_CUTSCENEBEHAVIORFIX_RESOLVEAUTHOREDRAYTRACINGMODE_OFFSET UNITYSDK_OFFSET(0x1F43C740)
+#define MOLEMOLE_TIMELINE_CUTSCENEBEHAVIORFIX_GET_ENABLED_OFFSET UNITYSDK_OFFSET(0x20B099D0)
+#define MOLEMOLE_TIMELINE_CUTSCENEBEHAVIORFIX_RESOLVEAUTHOREDRAYTRACINGMODE_OFFSET UNITYSDK_OFFSET(0x20B09CE0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int CutsceneBehaviorFix_TypeDefinitionIndex = 32297;
+	inline static constexpr unsigned int CutsceneBehaviorFix_TypeDefinitionIndex = 33205;
 
 	class CutsceneBehaviorFix : public ::System::Object
 	{

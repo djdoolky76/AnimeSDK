@@ -6,12 +6,12 @@
 
 namespace UnityEngine { class Transform; }
 
-#define UNITYENGINE_ANIMATIONS_RIGGING_BONERENDERER_GET_TRANSFORMS_OFFSET UNITYSDK_OFFSET(0x1D2053D0)
-#define UNITYENGINE_ANIMATIONS_RIGGING_BONERENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2053E0)
+#define UNITYENGINE_ANIMATIONS_RIGGING_BONERENDERER_GET_TRANSFORMS_OFFSET UNITYSDK_OFFSET(0x1D0F0AE0)
+#define UNITYENGINE_ANIMATIONS_RIGGING_BONERENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D0F0AF0)
 
 namespace UnityEngine::Animations::Rigging
 {
-	inline static constexpr unsigned int BoneRenderer_TypeDefinitionIndex = 38866;
+	inline static constexpr unsigned int BoneRenderer_TypeDefinitionIndex = 64329;
 
 	class BoneRenderer : public ::UnityEngine::MonoBehaviour
 	{

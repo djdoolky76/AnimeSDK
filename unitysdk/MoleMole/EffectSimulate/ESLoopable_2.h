@@ -4,7 +4,7 @@
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int ESLoopable_2_TypeDefinitionIndex = 62816;
+	inline static constexpr unsigned int ESLoopable_2_TypeDefinitionIndex = 73568;
 
 	template <typename T1, typename T2>
 	class ESLoopable_2 : public ::MoleMole::EffectSimulate::ESLoopable

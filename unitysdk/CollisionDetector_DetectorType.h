@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CollisionDetector_DetectorType_TypeDefinitionIndex = 52766;
+inline static constexpr unsigned int CollisionDetector_DetectorType_TypeDefinitionIndex = 75785;
 
 enum class CollisionDetector_DetectorType : ::System::Int32
 {

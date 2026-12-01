@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::Controls
 {
-	inline static constexpr unsigned int DiscreteButtonControl_WriteMode_TypeDefinitionIndex = 32080;
+	inline static constexpr unsigned int DiscreteButtonControl_WriteMode_TypeDefinitionIndex = 32988;
 
 	enum class DiscreteButtonControl_WriteMode : ::System::Int32
 	{

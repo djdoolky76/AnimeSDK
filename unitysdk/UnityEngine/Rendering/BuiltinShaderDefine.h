@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int BuiltinShaderDefine_TypeDefinitionIndex = 6205;
+	inline static constexpr unsigned int BuiltinShaderDefine_TypeDefinitionIndex = 6208;
 
 	enum class BuiltinShaderDefine : ::System::Int32
 	{

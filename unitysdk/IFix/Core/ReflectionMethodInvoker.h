@@ -8,29 +8,30 @@ namespace System { class Type; }
 namespace System::Reflection { class ConstructorInfo; }
 namespace System::Reflection { class MethodBase; }
 
-#define IFIX_CORE_REFLECTIONMETHODINVOKER_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E41AB40)
-#define IFIX_CORE_REFLECTIONMETHODINVOKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E41A4E0)
+#define IFIX_CORE_REFLECTIONMETHODINVOKER_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F9884B0)
+#define IFIX_CORE_REFLECTIONMETHODINVOKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F987E50)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int ReflectionMethodInvoker_TypeDefinitionIndex = 6950;
+	inline static constexpr unsigned int ReflectionMethodInvoker_TypeDefinitionIndex = 6953;
 
 	class ReflectionMethodInvoker : public ::System::Object
 	{
 	public:
-		::System::Reflection::MethodBase* method; // 0x10
-		::System::Reflection::ConstructorInfo* ctor; // 0x18
-		::System::Type* returnType; // 0x20
-		::Il2CppArray<::System::Boolean>* outFlags; // 0x28
-		::Il2CppArray<::System::Boolean>* refFlags; // 0x30
+		::System::Type* returnType; // 0x10
+		::Il2CppArray<::System::Boolean>* refFlags; // 0x18
+		::System::Reflection::MethodBase* method; // 0x20
+		::System::Reflection::ConstructorInfo* ctor; // 0x28
+		::Il2CppArray<::System::Boolean>* outFlags; // 0x30
 		::Il2CppArray<::System::Type*>* rawTypes; // 0x38
-		::System::Int32 paramCount; // 0x40
-		::System::Boolean hasReturn; // 0x44
-		::System::Boolean isNullableGetValueOrDefault; // 0x45
-		::System::Boolean hasThis; // 0x46
-		::System::Boolean isNullableHasValue; // 0x47
-		::System::Boolean isValueTypeInstance; // 0x48
-		::System::Boolean isNullableValue; // 0x49
+		::System::Boolean isNullableValue; // 0x40
+		::System::Boolean isValueTypeInstance; // 0x41
+		::System::Boolean hasReturn; // 0x42
+		::System::Boolean isNullableGetValueOrDefault; // 0x43
+		::System::Boolean isNullableHasValue; // 0x44
+		::System::Boolean hasThis; // 0x45
+		::System::Byte _padding0[0x2];
+		::System::Int32 paramCount; // 0x48
 
 		::System::Void _ctor(::System::Reflection::MethodBase* method)
 		{

@@ -3,14 +3,14 @@
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int EIntersectionResult_TypeDefinitionIndex = 8868;
+	inline static constexpr unsigned int EIntersectionResult_TypeDefinitionIndex = 8745;
 
 	enum class EIntersectionResult : ::System::Int32
 	{
 		InfiniteIntersection = 4,
-		Invalid = 0,
-		OneIntersection = 2,
-		NoIntersection = 1,
 		TwoIntersection = 3,
+		Invalid = 0,
+		NoIntersection = 1,
+		OneIntersection = 2,
 	};
 }

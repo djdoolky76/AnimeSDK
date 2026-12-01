@@ -3,11 +3,11 @@
 #include "unitysdk/Foundation/Unreal/Interval_1.h"
 #include "unitysdk/System/ValueType.h"
 
-#define PIPELINECAMERA_METHOD_LOOPINTERVAL_GET_INTERVALINLOOP_OFFSET UNITYSDK_OFFSET(0x921FC0)
+#define PIPELINECAMERA_METHOD_LOOPINTERVAL_GET_INTERVALINLOOP_OFFSET UNITYSDK_OFFSET(0x9A9170)
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int Method_LoopInterval_TypeDefinitionIndex = 36153;
+	inline static constexpr unsigned int Method_LoopInterval_TypeDefinitionIndex = 37070;
 
 	struct alignas(8) Method_LoopInterval
 	{

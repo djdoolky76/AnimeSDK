@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int DefaultInputActions_IUIActions_TypeDefinitionIndex = 31768;
+	inline static constexpr unsigned int DefaultInputActions_IUIActions_TypeDefinitionIndex = 32676;
 
 	class DefaultInputActions_IUIActions
 	{

@@ -3,7 +3,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int EGenericMonsterIdType_TypeDefinitionIndex = 70966;
+	inline static constexpr unsigned int EGenericMonsterIdType_TypeDefinitionIndex = 53057;
 
 	enum class EGenericMonsterIdType : ::System::Int32
 	{

@@ -6,12 +6,12 @@
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class Object; }
 
-#define FOUNDATION_TEXTDATAASSETPROXY___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13242080)
-#define FOUNDATION_TEXTDATAASSETPROXY___C__DISPLAYCLASS2_0__LOADBYTESASSET_B__0_OFFSET UNITYSDK_OFFSET(0x13242090)
+#define FOUNDATION_TEXTDATAASSETPROXY___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1777B2E0)
+#define FOUNDATION_TEXTDATAASSETPROXY___C__DISPLAYCLASS2_0__LOADBYTESASSET_B__0_OFFSET UNITYSDK_OFFSET(0x1777B2F0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TextDataAssetProxy___c__DisplayClass2_0_TypeDefinitionIndex = 80381;
+	inline static constexpr unsigned int TextDataAssetProxy___c__DisplayClass2_0_TypeDefinitionIndex = 51771;
 
 	class TextDataAssetProxy___c__DisplayClass2_0 : public ::System::Object
 	{

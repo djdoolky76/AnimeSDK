@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IKNJHLIMDIE.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+#include "unitysdk/OAAJLEAALKB.h"
+
+class NAKBMNEBOEM;
+class NLKGFAJPEEL;
+template <typename T> class KELKHOPINGK_1;
+
+#define ICFJBJGIHMG_BHFHBKGLGOL_OFFSET UNITYSDK_OFFSET(0x166AFEF0)
+#define ICFJBJGIHMG_BNAEBGCGAEL_OFFSET UNITYSDK_OFFSET(0x166B08F0)
+#define ICFJBJGIHMG_GPNEMMINGHN_OFFSET UNITYSDK_OFFSET(0x166B02C0)
+#define ICFJBJGIHMG_LNNGJAIFIPB_OFFSET UNITYSDK_OFFSET(0x166B0370)
+#define ICFJBJGIHMG__CTOR_OFFSET UNITYSDK_OFFSET(0x166B0600)
+
+inline static constexpr unsigned int ICFJBJGIHMG_TypeDefinitionIndex = 54944;
+
+class ICFJBJGIHMG : public ::IKNJHLIMDIE
+{
+public:
+	::KELKHOPINGK_1<::System::Int32>* IGNLGCAALDL; // 0x18
+	::NAKBMNEBOEM* MCGMLAJPFHM; // 0x20
+	::KELKHOPINGK_1<::System::Int32>* ADBMHOEPDDF; // 0x28
+	::KELKHOPINGK_1<::System::Int32>* PDCBNPLGMFL; // 0x30
+	::KELKHOPINGK_1<::System::Boolean>* LMHGGIIPNHE; // 0x38
+	::KELKHOPINGK_1<::System::Int32>* HCGMKFJNJNE; // 0x40
+	::KELKHOPINGK_1<::System::Int32>* EFGJCKEEAEH; // 0x48
+	::KELKHOPINGK_1<::System::Int32>* GMAGHNALKHB; // 0x50
+	::KELKHOPINGK_1<::System::Int32>* GKHIMBNLIAC; // 0x58
+	::KELKHOPINGK_1<::System::Boolean>* HAFFADGMPNH; // 0x60
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ICFJBJGIHMG__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BHFHBKGLGOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ICFJBJGIHMG_BHFHBKGLGOL_OFFSET))(this);
+	}
+
+	::System::Void GPNEMMINGHN(::NLKGFAJPEEL* EEMMJIIDEIO, ::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::NLKGFAJPEEL*, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + ICFJBJGIHMG_GPNEMMINGHN_OFFSET))(this, EEMMJIIDEIO, AADBGMDGJPB);
+	}
+
+	::System::Void LNNGJAIFIPB(::EFMNFHEMMBN& AADBGMDGJPB, ::OAAJLEAALKB ALOJNMGCDDN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&, ::OAAJLEAALKB))((::PBYTE)hIl2Cpp + ICFJBJGIHMG_LNNGJAIFIPB_OFFSET))(this, AADBGMDGJPB, ALOJNMGCDDN);
+	}
+
+	::System::Void BNAEBGCGAEL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ICFJBJGIHMG_BNAEBGCGAEL_OFFSET))(this);
+	}
+};

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIVirtualPlayBtnBaseController.h"
 
-#define MOLEMOLE_UIARCADEPLAYBTNBASECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x19F9A250)
+#define MOLEMOLE_UIARCADEPLAYBTNBASECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1BFF4D10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadePlayBtnBaseController_TypeDefinitionIndex = 39319;
+	inline static constexpr unsigned int UIArcadePlayBtnBaseController_TypeDefinitionIndex = 92903;
 
 	class UIArcadePlayBtnBaseController : public ::MoleMole::UIVirtualPlayBtnBaseController
 	{

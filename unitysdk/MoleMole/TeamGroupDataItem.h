@@ -5,12 +5,12 @@
 namespace MoleMole { class TeamDataItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_TEAMGROUPDATAITEM_GETSELECTTEAM_OFFSET UNITYSDK_OFFSET(0x131216E0)
-#define MOLEMOLE_TEAMGROUPDATAITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x13121780)
+#define MOLEMOLE_TEAMGROUPDATAITEM_GETSELECTTEAM_OFFSET UNITYSDK_OFFSET(0x17D68890)
+#define MOLEMOLE_TEAMGROUPDATAITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x17D68930)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TeamGroupDataItem_TypeDefinitionIndex = 92414;
+	inline static constexpr unsigned int TeamGroupDataItem_TypeDefinitionIndex = 62414;
 
 	class TeamGroupDataItem : public ::System::Object
 	{

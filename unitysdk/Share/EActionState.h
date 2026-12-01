@@ -3,14 +3,14 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EActionState_TypeDefinitionIndex = 9864;
+	inline static constexpr unsigned int EActionState_TypeDefinitionIndex = 10669;
 
 	enum class EActionState : ::System::Int16
 	{
-		Init = 0,
-		EnumCount = 4,
 		Finished = 2,
 		Error = 3,
+		EnumCount = 4,
+		Init = 0,
 		Running = 1,
 	};
 }

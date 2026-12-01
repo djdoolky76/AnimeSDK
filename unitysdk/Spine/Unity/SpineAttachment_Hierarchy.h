@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SPINE_UNITY_SPINEATTACHMENT_HIERARCHY__CTOR_OFFSET UNITYSDK_OFFSET(0x9B86F0)
+#define SPINE_UNITY_SPINEATTACHMENT_HIERARCHY__CTOR_OFFSET UNITYSDK_OFFSET(0xA3DC80)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SpineAttachment_Hierarchy_TypeDefinitionIndex = 38210;
+	inline static constexpr unsigned int SpineAttachment_Hierarchy_TypeDefinitionIndex = 39130;
 
 	struct alignas(8) SpineAttachment_Hierarchy
 	{

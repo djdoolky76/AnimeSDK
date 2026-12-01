@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIBANGKOVBAGPAGECONTROLLER___C__DISPLAYCLASS46_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1A154D40)
-#define MOLEMOLE_UIBANGKOVBAGPAGECONTROLLER___C__DISPLAYCLASS46_2__OPENMASKITEMINFO_B__1_OFFSET UNITYSDK_OFFSET(0x1A154D50)
+#define MOLEMOLE_UIBANGKOVBAGPAGECONTROLLER___C__DISPLAYCLASS46_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1A9E2500)
+#define MOLEMOLE_UIBANGKOVBAGPAGECONTROLLER___C__DISPLAYCLASS46_2__OPENMASKITEMINFO_B__1_OFFSET UNITYSDK_OFFSET(0x1A9E2510)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovBagPageController___c__DisplayClass46_2_TypeDefinitionIndex = 54348;
+	inline static constexpr unsigned int UIBangkovBagPageController___c__DisplayClass46_2_TypeDefinitionIndex = 59096;
 
 	template <typename T1, typename T2>
 	class UIBangkovBagPageController___c__DisplayClass46_2 : public ::System::Object

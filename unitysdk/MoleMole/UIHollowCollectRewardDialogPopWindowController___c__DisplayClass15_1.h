@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIHOLLOWCOLLECTREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS15_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19C65FB0)
-#define MOLEMOLE_UIHOLLOWCOLLECTREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS15_1__PLAYANIMATIONPROGRESS_B__0_OFFSET UNITYSDK_OFFSET(0x19C65FC0)
+#define MOLEMOLE_UIHOLLOWCOLLECTREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS15_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1CDE1750)
+#define MOLEMOLE_UIHOLLOWCOLLECTREWARDDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS15_1__PLAYANIMATIONPROGRESS_B__0_OFFSET UNITYSDK_OFFSET(0x1CDE1760)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCollectRewardDialogPopWindowController___c__DisplayClass15_1_TypeDefinitionIndex = 53145;
+	inline static constexpr unsigned int UIHollowCollectRewardDialogPopWindowController___c__DisplayClass15_1_TypeDefinitionIndex = 73311;
 
 	template <typename T>
 	class UIHollowCollectRewardDialogPopWindowController___c__DisplayClass15_1 : public ::System::Object

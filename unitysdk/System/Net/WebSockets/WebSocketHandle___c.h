@@ -4,11 +4,11 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define SYSTEM_NET_WEBSOCKETS_WEBSOCKETHANDLE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF13040)
-#define SYSTEM_NET_WEBSOCKETS_WEBSOCKETHANDLE___C__CONNECTASYNCCORE_B__24_0_OFFSET UNITYSDK_OFFSET(0x1DF13090)
-#define SYSTEM_NET_WEBSOCKETS_WEBSOCKETHANDLE___C__CONNECTSOCKETASYNC_B__25_0_OFFSET UNITYSDK_OFFSET(0x1DF13120)
-#define SYSTEM_NET_WEBSOCKETS_WEBSOCKETHANDLE___C__CONNECTSOCKETASYNC_B__25_1_OFFSET UNITYSDK_OFFSET(0x1DF13190)
-#define SYSTEM_NET_WEBSOCKETS_WEBSOCKETHANDLE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF13080)
+#define SYSTEM_NET_WEBSOCKETS_WEBSOCKETHANDLE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F52B630)
+#define SYSTEM_NET_WEBSOCKETS_WEBSOCKETHANDLE___C__CONNECTASYNCCORE_B__24_0_OFFSET UNITYSDK_OFFSET(0x1F52B680)
+#define SYSTEM_NET_WEBSOCKETS_WEBSOCKETHANDLE___C__CONNECTSOCKETASYNC_B__25_0_OFFSET UNITYSDK_OFFSET(0x1F52B710)
+#define SYSTEM_NET_WEBSOCKETS_WEBSOCKETHANDLE___C__CONNECTSOCKETASYNC_B__25_1_OFFSET UNITYSDK_OFFSET(0x1F52B780)
+#define SYSTEM_NET_WEBSOCKETS_WEBSOCKETHANDLE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F52B670)
 
 namespace System::Net::WebSockets
 {
@@ -17,7 +17,7 @@ namespace System::Net::WebSockets
 	class WebSocketHandle___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::Object*>** StaticGet___9__24_0()
+		static ::System::Action_1<::System::Object*>** StaticGet___9__25_1()
 		{
 			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(WebSocketHandle___c_TypeDefinitionIndex)->GetStaticField(0x3260);
 		}
@@ -29,7 +29,7 @@ namespace System::Net::WebSockets
 		{
 			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(WebSocketHandle___c_TypeDefinitionIndex)->GetStaticField(0x3270);
 		}
-		static ::System::Action_1<::System::Object*>** StaticGet___9__25_1()
+		static ::System::Action_1<::System::Object*>** StaticGet___9__24_0()
 		{
 			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(WebSocketHandle___c_TypeDefinitionIndex)->GetStaticField(0x3278);
 		}

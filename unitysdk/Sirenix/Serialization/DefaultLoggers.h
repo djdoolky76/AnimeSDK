@@ -4,24 +4,24 @@
 
 namespace Sirenix::Serialization { class ILogger; }
 
-#define SIRENIX_SERIALIZATION_DEFAULTLOGGERS_GET_DEFAULTLOGGER_OFFSET UNITYSDK_OFFSET(0x2006B730)
-#define SIRENIX_SERIALIZATION_DEFAULTLOGGERS_GET_UNITYLOGGER_OFFSET UNITYSDK_OFFSET(0x2006B790)
-#define SIRENIX_SERIALIZATION_DEFAULTLOGGERS__CCTOR_OFFSET UNITYSDK_OFFSET(0x2006BA20)
+#define SIRENIX_SERIALIZATION_DEFAULTLOGGERS_GET_DEFAULTLOGGER_OFFSET UNITYSDK_OFFSET(0x217E91E0)
+#define SIRENIX_SERIALIZATION_DEFAULTLOGGERS_GET_UNITYLOGGER_OFFSET UNITYSDK_OFFSET(0x217E9240)
+#define SIRENIX_SERIALIZATION_DEFAULTLOGGERS__CCTOR_OFFSET UNITYSDK_OFFSET(0x217E94D0)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int DefaultLoggers_TypeDefinitionIndex = 6549;
+	inline static constexpr unsigned int DefaultLoggers_TypeDefinitionIndex = 6552;
 
 	class DefaultLoggers : public ::System::Object
 	{
 	public:
-		static ::Sirenix::Serialization::ILogger** StaticGet_unityLogger()
-		{
-			return (::Sirenix::Serialization::ILogger**)Il2CppClass::FromTypeDefinitionIndex(DefaultLoggers_TypeDefinitionIndex)->GetStaticField(0x59A0);
-		}
 		static ::System::Object** StaticGet_LOCK()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DefaultLoggers_TypeDefinitionIndex)->GetStaticField(0x59A8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DefaultLoggers_TypeDefinitionIndex)->GetStaticField(0x59A0);
+		}
+		static ::Sirenix::Serialization::ILogger** StaticGet_unityLogger()
+		{
+			return (::Sirenix::Serialization::ILogger**)Il2CppClass::FromTypeDefinitionIndex(DefaultLoggers_TypeDefinitionIndex)->GetStaticField(0x59A8);
 		}
 
 		static ::System::Void _cctor()

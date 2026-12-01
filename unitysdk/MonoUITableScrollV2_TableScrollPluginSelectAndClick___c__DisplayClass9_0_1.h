@@ -5,7 +5,7 @@
 class MonoUITableScrollV2_TableScrollPluginSelectAndClick;
 namespace System { template <typename T> class Action_1; }
 
-inline static constexpr unsigned int MonoUITableScrollV2_TableScrollPluginSelectAndClick___c__DisplayClass9_0_1_TypeDefinitionIndex = 40117;
+inline static constexpr unsigned int MonoUITableScrollV2_TableScrollPluginSelectAndClick___c__DisplayClass9_0_1_TypeDefinitionIndex = 41752;
 
 template <typename T>
 class MonoUITableScrollV2_TableScrollPluginSelectAndClick___c__DisplayClass9_0_1 : public ::System::Object

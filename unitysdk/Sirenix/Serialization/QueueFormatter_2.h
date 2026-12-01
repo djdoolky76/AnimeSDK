@@ -5,7 +5,7 @@ namespace Sirenix::Serialization { template <typename T> class Serializer_1; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int QueueFormatter_2_TypeDefinitionIndex = 7492;
+	inline static constexpr unsigned int QueueFormatter_2_TypeDefinitionIndex = 7497;
 
 	template <typename T1, typename T2>
 	class QueueFormatter_2

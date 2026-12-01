@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int XeSSQualityMode_TypeDefinitionIndex = 6218;
+	inline static constexpr unsigned int XeSSQualityMode_TypeDefinitionIndex = 6221;
 
 	enum class XeSSQualityMode : ::System::Int32
 	{

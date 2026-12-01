@@ -5,18 +5,19 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_RESPONSIVEBUTTONGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x1FB817D0)
-#define SIRENIX_ODININSPECTOR_RESPONSIVEBUTTONGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB81750)
+#define SIRENIX_ODININSPECTOR_RESPONSIVEBUTTONGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x212DAEC0)
+#define SIRENIX_ODININSPECTOR_RESPONSIVEBUTTONGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DAE40)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ResponsiveButtonGroupAttribute_TypeDefinitionIndex = 7359;
+	inline static constexpr unsigned int ResponsiveButtonGroupAttribute_TypeDefinitionIndex = 7364;
 
 	class ResponsiveButtonGroupAttribute : public ::Sirenix::OdinInspector::PropertyGroupAttribute
 	{
 	public:
-		::Sirenix::OdinInspector::ButtonSizes DefaultButtonSize; // 0x30
-		::System::Boolean UniformLayout; // 0x34
+		::System::Boolean UniformLayout; // 0x30
+		::System::Byte _padding0[0x3];
+		::Sirenix::OdinInspector::ButtonSizes DefaultButtonSize; // 0x34
 
 		::System::Void _ctor(::System::String* group)
 		{

@@ -6,22 +6,23 @@
 namespace NodeCanvas::Framework { class IBlackboard; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_SEQUENCER_ONCHILDDISCONNECTED_OFFSET UNITYSDK_OFFSET(0x1DEA5410)
-#define NODECANVAS_BEHAVIOURTREES_SEQUENCER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1DEA5130)
-#define NODECANVAS_BEHAVIOURTREES_SEQUENCER_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x1DEA5420)
-#define NODECANVAS_BEHAVIOURTREES_SEQUENCER_ONRESET_OFFSET UNITYSDK_OFFSET(0x1DEA53B0)
-#define NODECANVAS_BEHAVIOURTREES_SEQUENCER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEA5480)
+#define NODECANVAS_BEHAVIOURTREES_SEQUENCER_ONCHILDDISCONNECTED_OFFSET UNITYSDK_OFFSET(0x1F4F2910)
+#define NODECANVAS_BEHAVIOURTREES_SEQUENCER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1F4F2630)
+#define NODECANVAS_BEHAVIOURTREES_SEQUENCER_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x1F4F2920)
+#define NODECANVAS_BEHAVIOURTREES_SEQUENCER_ONRESET_OFFSET UNITYSDK_OFFSET(0x1F4F28B0)
+#define NODECANVAS_BEHAVIOURTREES_SEQUENCER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4F2980)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Sequencer_TypeDefinitionIndex = 29897;
+	inline static constexpr unsigned int Sequencer_TypeDefinitionIndex = 31831;
 
 	class Sequencer : public ::NodeCanvas::BehaviourTrees::BTComposite
 	{
 	public:
-		::System::Int32 lastRunningNodeIndex; // 0x78
-		::System::Boolean dynamic; // 0x7C
-		::System::Boolean random; // 0x7D
+		::System::Boolean dynamic; // 0x78
+		::System::Boolean random; // 0x79
+		::System::Byte _padding0[0x2];
+		::System::Int32 lastRunningNodeIndex; // 0x7C
 
 		::System::Void _ctor()
 		{

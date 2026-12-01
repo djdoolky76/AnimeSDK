@@ -6,20 +6,20 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Data { class DataViewManager; }
 namespace System::Data { class DataViewSettingCollection; }
 
-#define SYSTEM_DATA_DATAVIEWSETTINGCOLLECTION_DATAVIEWSETTINGSENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1F5A3650)
-#define SYSTEM_DATA_DATAVIEWSETTINGCOLLECTION_DATAVIEWSETTINGSENUMERATOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1F5A3490)
-#define SYSTEM_DATA_DATAVIEWSETTINGCOLLECTION_DATAVIEWSETTINGSENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1F5A3570)
-#define SYSTEM_DATA_DATAVIEWSETTINGCOLLECTION_DATAVIEWSETTINGSENUMERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5A3410)
+#define SYSTEM_DATA_DATAVIEWSETTINGCOLLECTION_DATAVIEWSETTINGSENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x20C8DB50)
+#define SYSTEM_DATA_DATAVIEWSETTINGCOLLECTION_DATAVIEWSETTINGSENUMERATOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x20C8D990)
+#define SYSTEM_DATA_DATAVIEWSETTINGCOLLECTION_DATAVIEWSETTINGSENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x20C8DA70)
+#define SYSTEM_DATA_DATAVIEWSETTINGCOLLECTION_DATAVIEWSETTINGSENUMERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x20C8D910)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int DataViewSettingCollection_DataViewSettingsEnumerator_TypeDefinitionIndex = 37285;
+	inline static constexpr unsigned int DataViewSettingCollection_DataViewSettingsEnumerator_TypeDefinitionIndex = 38203;
 
 	class DataViewSettingCollection_DataViewSettingsEnumerator : public ::System::Object
 	{
 	public:
-		::System::Data::DataViewSettingCollection* _dataViewSettings; // 0x10
-		::System::Collections::IEnumerator* _tableEnumerator; // 0x18
+		::System::Collections::IEnumerator* _tableEnumerator; // 0x10
+		::System::Data::DataViewSettingCollection* _dataViewSettings; // 0x18
 
 		::System::Void _ctor(::System::Data::DataViewManager* dvm)
 		{

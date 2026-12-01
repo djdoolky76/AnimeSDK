@@ -3,7 +3,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB_RenderType_TypeDefinitionIndex = 96218;
+	inline static constexpr unsigned int MB_RenderType_TypeDefinitionIndex = 100264;
 
 	enum class MB_RenderType : ::System::Int32
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define SCEPADTRIGGEREFFECTWEAPONPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x7E0F10)
+#define SCEPADTRIGGEREFFECTWEAPONPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x75E9A0)
 
-inline static constexpr unsigned int ScePadTriggerEffectWeaponParam_TypeDefinitionIndex = 56889;
+inline static constexpr unsigned int ScePadTriggerEffectWeaponParam_TypeDefinitionIndex = 71875;
 
 struct alignas(4) ScePadTriggerEffectWeaponParam
 {

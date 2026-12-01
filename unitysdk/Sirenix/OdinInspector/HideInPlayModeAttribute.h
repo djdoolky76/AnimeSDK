@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_HIDEINPLAYMODEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB807B0)
+#define SIRENIX_ODININSPECTOR_HIDEINPLAYMODEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9ED0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int HideInPlayModeAttribute_TypeDefinitionIndex = 7317;
+	inline static constexpr unsigned int HideInPlayModeAttribute_TypeDefinitionIndex = 7322;
 
 	class HideInPlayModeAttribute : public ::System::Attribute
 	{

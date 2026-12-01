@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadRunHandle_1_AssetLoadRunHandleChecker_TypeDefinitionIndex = 8611;
+	inline static constexpr unsigned int AssetLoadRunHandle_1_AssetLoadRunHandleChecker_TypeDefinitionIndex = 8693;
 
 	template <typename T>
 	class AssetLoadRunHandle_1_AssetLoadRunHandleChecker : public ::System::Object

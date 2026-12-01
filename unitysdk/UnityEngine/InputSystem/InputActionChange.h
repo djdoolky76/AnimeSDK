@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputActionChange_TypeDefinitionIndex = 31603;
+	inline static constexpr unsigned int InputActionChange_TypeDefinitionIndex = 32511;
 
 	enum class InputActionChange : ::System::Int32
 	{

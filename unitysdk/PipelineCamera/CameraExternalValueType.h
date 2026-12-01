@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraExternalValueType_TypeDefinitionIndex = 36173;
+	inline static constexpr unsigned int CameraExternalValueType_TypeDefinitionIndex = 37090;
 
 	enum class CameraExternalValueType : ::System::Int32
 	{

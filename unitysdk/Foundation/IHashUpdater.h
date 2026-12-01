@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IHashUpdater_TypeDefinitionIndex = 77754;
+	inline static constexpr unsigned int IHashUpdater_TypeDefinitionIndex = 86186;
 
 	class IHashUpdater
 	{

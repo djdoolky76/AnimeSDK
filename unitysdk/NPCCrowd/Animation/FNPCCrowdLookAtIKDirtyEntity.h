@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int FNPCCrowdLookAtIKDirtyEntity_TypeDefinitionIndex = 45948;
+	inline static constexpr unsigned int FNPCCrowdLookAtIKDirtyEntity_TypeDefinitionIndex = 63092;
 
 	struct alignas(4) FNPCCrowdLookAtIKDirtyEntity
 	{

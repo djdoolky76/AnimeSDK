@@ -5,11 +5,11 @@
 namespace MoleMole::Config { class OverlayOutlineConfig_AnimParams; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_OVERLAYOUTLINECONFIG_ANIMPARAMSENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6E8870)
+#define MOLEMOLE_CONFIG_OVERLAYOUTLINECONFIG_ANIMPARAMSENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5FDE0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int OverlayOutlineConfig_AnimParamsEntry_TypeDefinitionIndex = 38857;
+	inline static constexpr unsigned int OverlayOutlineConfig_AnimParamsEntry_TypeDefinitionIndex = 75313;
 
 	class OverlayOutlineConfig_AnimParamsEntry : public ::System::Object
 	{

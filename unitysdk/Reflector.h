@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define REFLECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x108B8250)
+#define REFLECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x101C6E00)
 
-inline static constexpr unsigned int Reflector_TypeDefinitionIndex = 26210;
+inline static constexpr unsigned int Reflector_TypeDefinitionIndex = 27467;
 
 class Reflector : public ::UnityEngine::MonoBehaviour
 {

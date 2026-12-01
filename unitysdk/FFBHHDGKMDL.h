@@ -1,0 +1,97 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class CNNJFLMAOIE;
+class EHKAKHCIPKA;
+class FHENMHJPLOP;
+class FLLLJABDEOI;
+class NCPLONBGNFH;
+namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
+
+#define FFBHHDGKMDL_BNCPFLIBOHH_OFFSET UNITYSDK_OFFSET(0x15CC67D0)
+#define FFBHHDGKMDL_CAODILOCFCG_OFFSET UNITYSDK_OFFSET(0x15CC6640)
+#define FFBHHDGKMDL_EBKNDCDKOGD_OFFSET UNITYSDK_OFFSET(0x15CC6080)
+#define FFBHHDGKMDL_GPBOCLMFBJE_OFFSET UNITYSDK_OFFSET(0x15CC61B0)
+#define FFBHHDGKMDL_KMGOKHDPFAJ_OFFSET UNITYSDK_OFFSET(0x15CC6750)
+#define FFBHHDGKMDL_LBDEOBMPMHE_OFFSET UNITYSDK_OFFSET(0x15CC6770)
+#define FFBHHDGKMDL_MGLGBPOPKFI_1_OFFSET UNITYSDK_OFFSET(0x15CC6400)
+#define FFBHHDGKMDL_MGLGBPOPKFI_OFFSET UNITYSDK_OFFSET(0x15CC6530)
+#define FFBHHDGKMDL_MNAPEHMKNGN_OFFSET UNITYSDK_OFFSET(0x15CC6760)
+#define FFBHHDGKMDL_ODPELGBIHKB_OFFSET UNITYSDK_OFFSET(0x15CC6A00)
+#define FFBHHDGKMDL_OKLEBJJGEGB_OFFSET UNITYSDK_OFFSET(0x15CC6A10)
+#define FFBHHDGKMDL_PDAGLIECNBH_OFFSET UNITYSDK_OFFSET(0x15CC5F90)
+#define FFBHHDGKMDL__CTOR_OFFSET UNITYSDK_OFFSET(0x15CC6120)
+
+inline static constexpr unsigned int FFBHHDGKMDL_TypeDefinitionIndex = 43576;
+
+class FFBHHDGKMDL
+{
+public:
+	::CNNJFLMAOIE* _JPDMAMMJKAG_k__BackingField; // 0x10
+	::System::Collections::Generic::Dictionary_2<::System::Int32, ::NCPLONBGNFH*>* _PKJPJKLOJEO_k__BackingField; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFBHHDGKMDL__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PDAGLIECNBH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_PDAGLIECNBH_OFFSET))(this);
+	}
+
+	::System::Void EBKNDCDKOGD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_EBKNDCDKOGD_OFFSET))(this);
+	}
+
+	::System::Void GPBOCLMFBJE(::FHENMHJPLOP* OGPHPHFCCIH, ::EHKAKHCIPKA* EHCLJOPEKGI)
+	{
+		return ((::System::Void(*)(::PVOID, ::FHENMHJPLOP*, ::EHKAKHCIPKA*))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_GPBOCLMFBJE_OFFSET))(this, OGPHPHFCCIH, EHCLJOPEKGI);
+	}
+
+	::System::Boolean MGLGBPOPKFI(::System::Int32 KIIBMJHNODP, ::NCPLONBGNFH*& BKDCLJKAMEJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::NCPLONBGNFH*&))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_MGLGBPOPKFI_OFFSET))(this, KIIBMJHNODP, BKDCLJKAMEJ);
+	}
+
+	::System::Boolean MGLGBPOPKFI_1(::System::Int32 KIIBMJHNODP, ::System::Int32 MGAGAFKCDDP, ::NCPLONBGNFH*& BKDCLJKAMEJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32, ::NCPLONBGNFH*&))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_MGLGBPOPKFI_1_OFFSET))(this, KIIBMJHNODP, MGAGAFKCDDP, BKDCLJKAMEJ);
+	}
+
+	::CNNJFLMAOIE* KMGOKHDPFAJ()
+	{
+		return ((::CNNJFLMAOIE*(*)(::PVOID))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_KMGOKHDPFAJ_OFFSET))(this);
+	}
+
+	::System::Void MNAPEHMKNGN(::CNNJFLMAOIE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::CNNJFLMAOIE*))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_MNAPEHMKNGN_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Boolean LBDEOBMPMHE()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_LBDEOBMPMHE_OFFSET))(this);
+	}
+
+	::System::Void BNCPFLIBOHH(::FLLLJABDEOI* NADJDDAPGBG, ::EHKAKHCIPKA* EHCLJOPEKGI)
+	{
+		return ((::System::Void(*)(::PVOID, ::FLLLJABDEOI*, ::EHKAKHCIPKA*))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_BNCPFLIBOHH_OFFSET))(this, NADJDDAPGBG, EHCLJOPEKGI);
+	}
+
+	::System::Boolean CAODILOCFCG(::System::Int32 KIIBMJHNODP, ::NCPLONBGNFH*& BKDCLJKAMEJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::NCPLONBGNFH*&))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_CAODILOCFCG_OFFSET))(this, KIIBMJHNODP, BKDCLJKAMEJ);
+	}
+
+	::System::Collections::Generic::Dictionary_2<::System::Int32, ::NCPLONBGNFH*>* ODPELGBIHKB()
+	{
+		return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::NCPLONBGNFH*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_ODPELGBIHKB_OFFSET))(this);
+	}
+
+	::System::Void OKLEBJJGEGB(::System::Collections::Generic::Dictionary_2<::System::Int32, ::NCPLONBGNFH*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::NCPLONBGNFH*>*))((::PBYTE)hIl2Cpp + FFBHHDGKMDL_OKLEBJJGEGB_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

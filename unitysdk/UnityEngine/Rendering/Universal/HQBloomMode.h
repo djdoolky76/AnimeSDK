@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int HQBloomMode_TypeDefinitionIndex = 26334;
+	inline static constexpr unsigned int HQBloomMode_TypeDefinitionIndex = 27614;
 
 	enum class HQBloomMode : ::System::Int32
 	{

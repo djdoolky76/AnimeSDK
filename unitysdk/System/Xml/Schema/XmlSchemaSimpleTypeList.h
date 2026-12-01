@@ -6,9 +6,9 @@ namespace System::Xml { class XmlQualifiedName; }
 namespace System::Xml::Schema { class XmlSchemaObject; }
 namespace System::Xml::Schema { class XmlSchemaSimpleType; }
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMASIMPLETYPELIST_CLONE_OFFSET UNITYSDK_OFFSET(0x1D61C0B0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMASIMPLETYPELIST_SET_ITEMTYPENAME_OFFSET UNITYSDK_OFFSET(0x1D61C010)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMASIMPLETYPELIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1D61C250)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMASIMPLETYPELIST_CLONE_OFFSET UNITYSDK_OFFSET(0x1ED085C0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMASIMPLETYPELIST_SET_ITEMTYPENAME_OFFSET UNITYSDK_OFFSET(0x1ED08520)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMASIMPLETYPELIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED08760)
 
 namespace System::Xml::Schema
 {
@@ -17,9 +17,9 @@ namespace System::Xml::Schema
 	class XmlSchemaSimpleTypeList : public ::System::Xml::Schema::XmlSchemaSimpleTypeContent
 	{
 	public:
-		::System::Xml::Schema::XmlSchemaSimpleType* baseItemType; // 0x50
-		::System::Xml::XmlQualifiedName* itemTypeName; // 0x58
-		::System::Xml::Schema::XmlSchemaSimpleType* itemType; // 0x60
+		::System::Xml::Schema::XmlSchemaSimpleType* itemType; // 0x50
+		::System::Xml::Schema::XmlSchemaSimpleType* baseItemType; // 0x58
+		::System::Xml::XmlQualifiedName* itemTypeName; // 0x60
 
 		::System::Void _ctor()
 		{

@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UIELEMENTS_ATTACHTOPANELEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A4D50)
+#define UNITYENGINE_UIELEMENTS_ATTACHTOPANELEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC59430)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int AttachToPanelEvent_TypeDefinitionIndex = 27569;
+	inline static constexpr unsigned int AttachToPanelEvent_TypeDefinitionIndex = 28463;
 
 	class AttachToPanelEvent
 	{

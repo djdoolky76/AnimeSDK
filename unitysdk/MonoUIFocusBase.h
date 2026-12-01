@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOUIFOCUSBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x120C3B10)
+#define MONOUIFOCUSBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x12DEC860)
 
-inline static constexpr unsigned int MonoUIFocusBase_TypeDefinitionIndex = 39468;
+inline static constexpr unsigned int MonoUIFocusBase_TypeDefinitionIndex = 85630;
 
 class MonoUIFocusBase : public ::UnityEngine::MonoBehaviour
 {

@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeSparseArrayView_2_AllocationResult_TypeDefinitionIndex = 9057;
+	inline static constexpr unsigned int NativeSparseArrayView_2_AllocationResult_TypeDefinitionIndex = 8929;
 
 	template <typename T1, typename T2>
 	struct alignas(4) NativeSparseArrayView_2_AllocationResult

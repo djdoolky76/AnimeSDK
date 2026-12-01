@@ -7,21 +7,22 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Net::Http::Headers { class HttpHeaders; }
 
-#define SYSTEM_NET_HTTP_HEADERS_HEADERINFO_CREATECOLLECTION_OFFSET UNITYSDK_OFFSET(0x1EAE1330)
-#define SYSTEM_NET_HTTP_HEADERS_HEADERINFO_GET_SEPARATOR_OFFSET UNITYSDK_OFFSET(0x1EAE1350)
-#define SYSTEM_NET_HTTP_HEADERS_HEADERINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE1320)
+#define SYSTEM_NET_HTTP_HEADERS_HEADERINFO_CREATECOLLECTION_OFFSET UNITYSDK_OFFSET(0x201E3C40)
+#define SYSTEM_NET_HTTP_HEADERS_HEADERINFO_GET_SEPARATOR_OFFSET UNITYSDK_OFFSET(0x201E3C60)
+#define SYSTEM_NET_HTTP_HEADERS_HEADERINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x201E3C30)
 
 namespace System::Net::Http::Headers
 {
-	inline static constexpr unsigned int HeaderInfo_TypeDefinitionIndex = 26077;
+	inline static constexpr unsigned int HeaderInfo_TypeDefinitionIndex = 26903;
 
 	class HeaderInfo : public ::System::Object
 	{
 	public:
-		::System::String* Name; // 0x10
-		::System::Func_2<::System::Object*, ::System::String*>* _CustomToString_k__BackingField; // 0x18
-		::System::Net::Http::Headers::HttpHeaderKind HeaderKind; // 0x20
-		::System::Boolean AllowsMany; // 0x24
+		::System::Func_2<::System::Object*, ::System::String*>* _CustomToString_k__BackingField; // 0x10
+		::System::String* Name; // 0x18
+		::System::Boolean AllowsMany; // 0x20
+		::System::Byte _padding0[0x3];
+		::System::Net::Http::Headers::HttpHeaderKind HeaderKind; // 0x24
 
 		::System::Void _ctor(::System::String* name, ::System::Net::Http::Headers::HttpHeaderKind headerKind)
 		{

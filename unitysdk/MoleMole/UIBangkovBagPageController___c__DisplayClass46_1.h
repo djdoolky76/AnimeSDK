@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIBangkovItemInfoWidgetController; }
 
-#define MOLEMOLE_UIBANGKOVBAGPAGECONTROLLER___C__DISPLAYCLASS46_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19BC47D0)
+#define MOLEMOLE_UIBANGKOVBAGPAGECONTROLLER___C__DISPLAYCLASS46_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA342D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovBagPageController___c__DisplayClass46_1_TypeDefinitionIndex = 54352;
+	inline static constexpr unsigned int UIBangkovBagPageController___c__DisplayClass46_1_TypeDefinitionIndex = 59095;
 
 	template <typename T>
 	class UIBangkovBagPageController___c__DisplayClass46_1 : public ::System::Object

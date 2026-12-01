@@ -7,12 +7,12 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { class Object; }
 
-#define NEWBYTEBUFFER_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1EFA62B0)
-#define NEWBYTEBUFFER_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1EFA62E0)
-#define NEWBYTEBUFFER_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EFA5D90)
-#define NEWBYTEBUFFER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFA5D80)
+#define NEWBYTEBUFFER_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x206CEB40)
+#define NEWBYTEBUFFER_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x206CEB70)
+#define NEWBYTEBUFFER_INVOKE_OFFSET UNITYSDK_OFFSET(0x206CE620)
+#define NEWBYTEBUFFER__CTOR_OFFSET UNITYSDK_OFFSET(0x206CE610)
 
-inline static constexpr unsigned int NewByteBuffer_TypeDefinitionIndex = 28755;
+inline static constexpr unsigned int NewByteBuffer_TypeDefinitionIndex = 29936;
 
 class NewByteBuffer : public ::System::MulticastDelegate
 {

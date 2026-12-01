@@ -3,7 +3,7 @@
 
 namespace Unity::Mathematics
 {
-	inline static constexpr unsigned int math_RotationOrder_TypeDefinitionIndex = 32178;
+	inline static constexpr unsigned int math_RotationOrder_TypeDefinitionIndex = 33086;
 
 	enum class math_RotationOrder : ::System::Byte
 	{

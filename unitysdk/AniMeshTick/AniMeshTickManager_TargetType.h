@@ -3,7 +3,7 @@
 
 namespace AniMeshTick
 {
-	inline static constexpr unsigned int AniMeshTickManager_TargetType_TypeDefinitionIndex = 84759;
+	inline static constexpr unsigned int AniMeshTickManager_TargetType_TypeDefinitionIndex = 54070;
 
 	enum class AniMeshTickManager_TargetType : ::System::Int32
 	{

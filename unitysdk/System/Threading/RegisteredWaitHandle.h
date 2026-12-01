@@ -8,11 +8,11 @@ namespace System::Threading { class ManualResetEvent; }
 namespace System::Threading { class WaitHandle; }
 namespace System::Threading { class WaitOrTimerCallback; }
 
-#define SYSTEM_THREADING_REGISTEREDWAITHANDLE_DOCALLBACK_OFFSET UNITYSDK_OFFSET(0x1E69B5E0)
-#define SYSTEM_THREADING_REGISTEREDWAITHANDLE_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x1E69B780)
-#define SYSTEM_THREADING_REGISTEREDWAITHANDLE_WAIT_OFFSET UNITYSDK_OFFSET(0x1E69ABB0)
-#define SYSTEM_THREADING_REGISTEREDWAITHANDLE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E69B8C0)
-#define SYSTEM_THREADING_REGISTEREDWAITHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E69AB10)
+#define SYSTEM_THREADING_REGISTEREDWAITHANDLE_DOCALLBACK_OFFSET UNITYSDK_OFFSET(0x1FD298D0)
+#define SYSTEM_THREADING_REGISTEREDWAITHANDLE_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x1FD29A70)
+#define SYSTEM_THREADING_REGISTEREDWAITHANDLE_WAIT_OFFSET UNITYSDK_OFFSET(0x1FD28EA0)
+#define SYSTEM_THREADING_REGISTEREDWAITHANDLE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FD29BB0)
+#define SYSTEM_THREADING_REGISTEREDWAITHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD28E00)
 
 namespace System::Threading
 {
@@ -21,16 +21,16 @@ namespace System::Threading
 	class RegisteredWaitHandle : public ::System::MarshalByRefObject
 	{
 	public:
-		::System::Threading::WaitHandle* _finalEvent; // 0x18
-		::System::Object* _state; // 0x20
-		::System::Threading::WaitHandle* _waitObject; // 0x28
-		::System::Threading::WaitOrTimerCallback* _callback; // 0x30
-		::System::Threading::ManualResetEvent* _cancelEvent; // 0x38
-		::System::TimeSpan _timeout; // 0x40
-		::System::Boolean _unregistered; // 0x48
-		::System::Boolean _executeOnlyOnce; // 0x49
+		::System::Threading::ManualResetEvent* _cancelEvent; // 0x18
+		::System::Threading::WaitHandle* _finalEvent; // 0x20
+		::System::Threading::WaitOrTimerCallback* _callback; // 0x28
+		::System::Threading::WaitHandle* _waitObject; // 0x30
+		::System::Object* _state; // 0x38
+		::System::Int32 _callsInProcess; // 0x40
+		::System::Boolean _unregistered; // 0x44
+		::System::Boolean _executeOnlyOnce; // 0x45
 		::System::Byte _padding0[0x2];
-		::System::Int32 _callsInProcess; // 0x4C
+		::System::TimeSpan _timeout; // 0x48
 
 		::System::Void _ctor(::System::Threading::WaitHandle* waitObject, ::System::Threading::WaitOrTimerCallback* callback, ::System::Object* state, ::System::TimeSpan timeout, ::System::Boolean executeOnlyOnce)
 		{

@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int RetreatDecayDistanceType_TypeDefinitionIndex = 50210;
+	inline static constexpr unsigned int RetreatDecayDistanceType_TypeDefinitionIndex = 50064;
 
 	enum class RetreatDecayDistanceType : ::System::Int32
 	{
 		None = 0,
-		AttackerToAttackee = 1,
 		PatternToAttackee = 2,
+		AttackerToAttackee = 1,
 	};
 }

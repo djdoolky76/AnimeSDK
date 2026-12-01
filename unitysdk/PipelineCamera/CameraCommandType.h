@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraCommandType_TypeDefinitionIndex = 36137;
+	inline static constexpr unsigned int CameraCommandType_TypeDefinitionIndex = 37054;
 
 	enum class CameraCommandType : ::System::Int32
 	{

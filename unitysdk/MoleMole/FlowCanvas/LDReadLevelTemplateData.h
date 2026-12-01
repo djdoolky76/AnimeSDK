@@ -3,12 +3,12 @@
 
 namespace MoleMole::FlatBuffers::Config { class LevelPatternTemplate; }
 
-#define MOLEMOLE_FLOWCANVAS_LDREADLEVELTEMPLATEDATA_INVOKE_OFFSET UNITYSDK_OFFSET(0x12446F80)
-#define MOLEMOLE_FLOWCANVAS_LDREADLEVELTEMPLATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x124470D0)
+#define MOLEMOLE_FLOWCANVAS_LDREADLEVELTEMPLATEDATA_INVOKE_OFFSET UNITYSDK_OFFSET(0x147BEEE0)
+#define MOLEMOLE_FLOWCANVAS_LDREADLEVELTEMPLATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x147BF030)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int LDReadLevelTemplateData_TypeDefinitionIndex = 88777;
+	inline static constexpr unsigned int LDReadLevelTemplateData_TypeDefinitionIndex = 71426;
 
 	class LDReadLevelTemplateData
 	{

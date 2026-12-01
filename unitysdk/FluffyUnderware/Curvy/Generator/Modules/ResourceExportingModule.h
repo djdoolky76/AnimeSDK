@@ -5,12 +5,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_RESOURCEEXPORTINGMODULE_SAVETOSCENE_OFFSET UNITYSDK_OFFSET(0x2006DCF0)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_RESOURCEEXPORTINGMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x2006E070)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_RESOURCEEXPORTINGMODULE_SAVETOSCENE_OFFSET UNITYSDK_OFFSET(0x217EB3E0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_RESOURCEEXPORTINGMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x217EB760)
 
 namespace FluffyUnderware::Curvy::Generator::Modules
 {
-	inline static constexpr unsigned int ResourceExportingModule_TypeDefinitionIndex = 37519;
+	inline static constexpr unsigned int ResourceExportingModule_TypeDefinitionIndex = 38593;
 
 	class ResourceExportingModule : public ::FluffyUnderware::Curvy::Generator::CGModule
 	{

@@ -5,7 +5,7 @@
 
 namespace Foundation::Adapter
 {
-	inline static constexpr unsigned int ReadOnlyChunkListView_1_TypeDefinitionIndex = 8774;
+	inline static constexpr unsigned int ReadOnlyChunkListView_1_TypeDefinitionIndex = 8932;
 
 	template <typename T>
 	struct alignas(8) ReadOnlyChunkListView_1

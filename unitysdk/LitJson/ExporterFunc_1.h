@@ -4,7 +4,7 @@
 
 namespace LitJson
 {
-	inline static constexpr unsigned int ExporterFunc_1_TypeDefinitionIndex = 8222;
+	inline static constexpr unsigned int ExporterFunc_1_TypeDefinitionIndex = 8525;
 
 	template <typename T>
 	class ExporterFunc_1 : public ::System::MulticastDelegate

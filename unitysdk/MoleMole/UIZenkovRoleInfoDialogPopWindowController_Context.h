@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIZENKOVROLEINFODIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x11390090)
+#define MOLEMOLE_UIZENKOVROLEINFODIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13FBC350)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovRoleInfoDialogPopWindowController_Context_TypeDefinitionIndex = 62667;
+	inline static constexpr unsigned int UIZenkovRoleInfoDialogPopWindowController_Context_TypeDefinitionIndex = 72012;
 
 	class UIZenkovRoleInfoDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

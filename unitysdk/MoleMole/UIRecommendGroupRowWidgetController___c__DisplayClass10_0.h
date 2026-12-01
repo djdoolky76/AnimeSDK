@@ -5,18 +5,18 @@
 namespace MoleMole { class UIRecommendGroupRowWidgetController; }
 namespace MoleMole { class UIRecommendTypeSuitRowWidgetController; }
 
-#define MOLEMOLE_UIRECOMMENDGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17BC0B30)
-#define MOLEMOLE_UIRECOMMENDGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS10_0__REFRESHVIEWFORSUIT_B__0_OFFSET UNITYSDK_OFFSET(0x17BC0B40)
+#define MOLEMOLE_UIRECOMMENDGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18FAAB50)
+#define MOLEMOLE_UIRECOMMENDGROUPROWWIDGETCONTROLLER___C__DISPLAYCLASS10_0__REFRESHVIEWFORSUIT_B__0_OFFSET UNITYSDK_OFFSET(0x18FAAB60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRecommendGroupRowWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 75549;
+	inline static constexpr unsigned int UIRecommendGroupRowWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 84605;
 
 	class UIRecommendGroupRowWidgetController___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIRecommendGroupRowWidgetController* __4__this; // 0x10
-		::MoleMole::UIRecommendTypeSuitRowWidgetController* ctrl; // 0x18
+		::MoleMole::UIRecommendTypeSuitRowWidgetController* ctrl; // 0x10
+		::MoleMole::UIRecommendGroupRowWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

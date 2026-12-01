@@ -1,20 +1,20 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FKICMCIGLAD.h"
+#include "unitysdk/NGKFLIDDDMK.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIZENKOVRESULTTASKROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1285C7E0)
+#define MOLEMOLE_UIZENKOVRESULTTASKROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15F859F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovResultTaskRowWidgetController_Data_TypeDefinitionIndex = 59616;
+	inline static constexpr unsigned int UIZenkovResultTaskRowWidgetController_Data_TypeDefinitionIndex = 82837;
 
 	class UIZenkovResultTaskRowWidgetController_Data : public ::System::Object
 	{
 	public:
 		::System::Int32 QuestId; // 0x10
-		::FKICMCIGLAD ResultRowType; // 0x14
-		::System::Int32 FilmCurrencyNum; // 0x18
+		::System::Int32 FilmCurrencyNum; // 0x14
+		::NGKFLIDDDMK ResultRowType; // 0x18
 
 		::System::Void _ctor()
 		{

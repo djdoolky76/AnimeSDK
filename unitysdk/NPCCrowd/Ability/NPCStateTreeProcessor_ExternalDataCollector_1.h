@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCStateTreeProcessor_ExternalDataCollector_1_TypeDefinitionIndex = 60694;
+	inline static constexpr unsigned int NPCStateTreeProcessor_ExternalDataCollector_1_TypeDefinitionIndex = 53948;
 
 	template <typename T>
 	struct alignas(8) NPCStateTreeProcessor_ExternalDataCollector_1

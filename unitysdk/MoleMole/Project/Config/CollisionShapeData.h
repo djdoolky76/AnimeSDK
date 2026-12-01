@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/OALMPBPCPPK.h"
+#include "unitysdk/IPCOACFBNCK.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_PROJECT_CONFIG_COLLISIONSHAPEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18E19100)
+#define MOLEMOLE_PROJECT_CONFIG_COLLISIONSHAPEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D7F4130)
 
 namespace MoleMole::Project::Config
 {
-	inline static constexpr unsigned int CollisionShapeData_TypeDefinitionIndex = 12014;
+	inline static constexpr unsigned int CollisionShapeData_TypeDefinitionIndex = 16412;
 
 	class CollisionShapeData : public ::System::Object
 	{
 	public:
-		::OALMPBPCPPK type; // 0x10
+		::IPCOACFBNCK type; // 0x10
 		::System::Single width; // 0x14
 		::System::Single height; // 0x18
 		::System::Single radius; // 0x1C

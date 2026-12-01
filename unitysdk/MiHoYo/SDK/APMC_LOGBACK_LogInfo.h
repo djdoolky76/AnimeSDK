@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int APMC_LOGBACK_LogInfo_TypeDefinitionIndex = 35531;
+	inline static constexpr unsigned int APMC_LOGBACK_LogInfo_TypeDefinitionIndex = 36440;
 
 	struct alignas(8) APMC_LOGBACK_LogInfo
 	{

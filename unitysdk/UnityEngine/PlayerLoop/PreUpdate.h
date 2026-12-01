@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PreUpdate_TypeDefinitionIndex = 5590;
+	inline static constexpr unsigned int PreUpdate_TypeDefinitionIndex = 5593;
 
 	struct alignas(4) PreUpdate
 	{

@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int FpsRecord_TypeDefinitionIndex = 8258;
+	inline static constexpr unsigned int FpsRecord_TypeDefinitionIndex = 8211;
 
 	struct alignas(4) FpsRecord
 	{

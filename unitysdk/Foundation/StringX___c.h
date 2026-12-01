@@ -4,13 +4,13 @@
 
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define FOUNDATION_STRINGX___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF0D430)
-#define FOUNDATION_STRINGX___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF0D470)
-#define FOUNDATION_STRINGX___C__INVERTCASE_B__21_0_OFFSET UNITYSDK_OFFSET(0x1EF0D480)
+#define FOUNDATION_STRINGX___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x205B2490)
+#define FOUNDATION_STRINGX___C__CTOR_OFFSET UNITYSDK_OFFSET(0x205B24D0)
+#define FOUNDATION_STRINGX___C__INVERTCASE_B__21_0_OFFSET UNITYSDK_OFFSET(0x205B24E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int StringX___c_TypeDefinitionIndex = 7893;
+	inline static constexpr unsigned int StringX___c_TypeDefinitionIndex = 8136;
 
 	class StringX___c : public ::System::Object
 	{

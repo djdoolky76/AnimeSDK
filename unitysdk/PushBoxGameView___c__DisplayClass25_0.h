@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class OFABBAJJIBL;
+class NDKJIHGIPPC;
 class PushBoxGameView;
 namespace System { class String; }
 
-#define PUSHBOXGAMEVIEW___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1374C820)
-#define PUSHBOXGAMEVIEW___C__DISPLAYCLASS25_0__PLAYRESETANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1374C830)
-#define PUSHBOXGAMEVIEW___C__DISPLAYCLASS25_0__PLAYRESETANIM_G____GETDURATION_1_OFFSET UNITYSDK_OFFSET(0x1374C860)
+#define PUSHBOXGAMEVIEW___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x153C4850)
+#define PUSHBOXGAMEVIEW___C__DISPLAYCLASS25_0__PLAYRESETANIM_B__0_OFFSET UNITYSDK_OFFSET(0x153C4860)
+#define PUSHBOXGAMEVIEW___C__DISPLAYCLASS25_0__PLAYRESETANIM_G____GETDURATION_1_OFFSET UNITYSDK_OFFSET(0x153C4890)
 
-inline static constexpr unsigned int PushBoxGameView___c__DisplayClass25_0_TypeDefinitionIndex = 61723;
+inline static constexpr unsigned int PushBoxGameView___c__DisplayClass25_0_TypeDefinitionIndex = 73006;
 
 class PushBoxGameView___c__DisplayClass25_0 : public ::System::Object
 {
 public:
-	::PushBoxGameView* __4__this; // 0x10
-	::System::String* textureKey; // 0x18
-	::OFABBAJJIBL* eventModel; // 0x20
+	::System::String* textureKey; // 0x10
+	::PushBoxGameView* __4__this; // 0x18
+	::NDKJIHGIPPC* eventModel; // 0x20
 	::System::Boolean beginFromMiddle; // 0x28
 
 	::System::Void _ctor()

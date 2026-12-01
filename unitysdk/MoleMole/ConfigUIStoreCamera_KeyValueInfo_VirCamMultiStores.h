@@ -5,11 +5,11 @@
 namespace MoleMole { class UIVirtualCameraConfigs; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGUISTORECAMERA_KEYVALUEINFO_VIRCAMMULTISTORES__CTOR_OFFSET UNITYSDK_OFFSET(0x142CEC20)
+#define MOLEMOLE_CONFIGUISTORECAMERA_KEYVALUEINFO_VIRCAMMULTISTORES__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1662A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIStoreCamera_KeyValueInfo_VirCamMultiStores_TypeDefinitionIndex = 54175;
+	inline static constexpr unsigned int ConfigUIStoreCamera_KeyValueInfo_VirCamMultiStores_TypeDefinitionIndex = 49275;
 
 	class ConfigUIStoreCamera_KeyValueInfo_VirCamMultiStores : public ::System::Object
 	{

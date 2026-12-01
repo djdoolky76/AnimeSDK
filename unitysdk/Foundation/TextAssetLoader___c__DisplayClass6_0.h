@@ -7,18 +7,18 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class Object; }
 
-#define FOUNDATION_TEXTASSETLOADER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18A8C640)
-#define FOUNDATION_TEXTASSETLOADER___C__DISPLAYCLASS6_0__LOAD_B__0_OFFSET UNITYSDK_OFFSET(0x18A8C650)
+#define FOUNDATION_TEXTASSETLOADER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x150865D0)
+#define FOUNDATION_TEXTASSETLOADER___C__DISPLAYCLASS6_0__LOAD_B__0_OFFSET UNITYSDK_OFFSET(0x150865E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TextAssetLoader___c__DisplayClass6_0_TypeDefinitionIndex = 8457;
+	inline static constexpr unsigned int TextAssetLoader___c__DisplayClass6_0_TypeDefinitionIndex = 8711;
 
 	class TextAssetLoader___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::Il2CppArray<::System::Byte>*>* complete; // 0x10
-		::System::String* filename; // 0x18
+		::System::String* filename; // 0x10
+		::System::Action_1<::Il2CppArray<::System::Byte>*>* complete; // 0x18
 
 		::System::Void _ctor()
 		{

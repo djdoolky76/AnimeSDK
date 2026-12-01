@@ -5,12 +5,12 @@
 namespace NodeCanvas::Framework { class Node; }
 namespace System { class String; }
 
-#define NODECANVAS_STATEMACHINES_FSM___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D48EB80)
-#define NODECANVAS_STATEMACHINES_FSM___C__DISPLAYCLASS47_0__GETSTATEWITHNAME_B__0_OFFSET UNITYSDK_OFFSET(0x1D48EB90)
+#define NODECANVAS_STATEMACHINES_FSM___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D7A70)
+#define NODECANVAS_STATEMACHINES_FSM___C__DISPLAYCLASS47_0__GETSTATEWITHNAME_B__0_OFFSET UNITYSDK_OFFSET(0x1F4D7A80)
 
 namespace NodeCanvas::StateMachines
 {
-	inline static constexpr unsigned int FSM___c__DisplayClass47_0_TypeDefinitionIndex = 30428;
+	inline static constexpr unsigned int FSM___c__DisplayClass47_0_TypeDefinitionIndex = 31648;
 
 	class FSM___c__DisplayClass47_0 : public ::System::Object
 	{

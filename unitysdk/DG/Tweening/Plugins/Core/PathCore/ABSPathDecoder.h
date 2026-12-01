@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DG_TWEENING_PLUGINS_CORE_PATHCORE_ABSPATHDECODER__CTOR_OFFSET UNITYSDK_OFFSET(0x20073080)
+#define DG_TWEENING_PLUGINS_CORE_PATHCORE_ABSPATHDECODER__CTOR_OFFSET UNITYSDK_OFFSET(0x217F0310)
 
 namespace DG::Tweening::Plugins::Core::PathCore
 {
-	inline static constexpr unsigned int ABSPathDecoder_TypeDefinitionIndex = 28015;
+	inline static constexpr unsigned int ABSPathDecoder_TypeDefinitionIndex = 28911;
 
 	class ABSPathDecoder : public ::System::Object
 	{

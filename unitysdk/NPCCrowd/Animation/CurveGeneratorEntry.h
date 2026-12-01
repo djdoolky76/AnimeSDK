@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int CurveGeneratorEntry_TypeDefinitionIndex = 54759;
+	inline static constexpr unsigned int CurveGeneratorEntry_TypeDefinitionIndex = 46252;
 
 	enum class CurveGeneratorEntry : ::System::Int32
 	{

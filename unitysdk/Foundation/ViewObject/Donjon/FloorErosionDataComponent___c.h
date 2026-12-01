@@ -1,29 +1,29 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/GEJADGCJEBG.h"
+#include "unitysdk/KCELBOLAGCN.h"
 
-class CPJHOPDANAJ;
-class PDKOPODIHIE;
+class EOMDPFIDPBP;
+class MMKPFHFJHAG;
 
-#define FOUNDATION_VIEWOBJECT_DONJON_FLOOREROSIONDATACOMPONENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13242400)
-#define FOUNDATION_VIEWOBJECT_DONJON_FLOOREROSIONDATACOMPONENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13242440)
-#define FOUNDATION_VIEWOBJECT_DONJON_FLOOREROSIONDATACOMPONENT___C__ONENABLE_B__5_0_OFFSET UNITYSDK_OFFSET(0x13242450)
+#define FOUNDATION_VIEWOBJECT_DONJON_FLOOREROSIONDATACOMPONENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1777B650)
+#define FOUNDATION_VIEWOBJECT_DONJON_FLOOREROSIONDATACOMPONENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1777B690)
+#define FOUNDATION_VIEWOBJECT_DONJON_FLOOREROSIONDATACOMPONENT___C__ONENABLE_B__5_0_OFFSET UNITYSDK_OFFSET(0x1777B6A0)
 
 namespace Foundation::ViewObject::Donjon
 {
-	inline static constexpr unsigned int FloorErosionDataComponent___c_TypeDefinitionIndex = 40405;
+	inline static constexpr unsigned int FloorErosionDataComponent___c_TypeDefinitionIndex = 81884;
 
 	class FloorErosionDataComponent___c : public ::System::Object
 	{
 	public:
+		static ::EOMDPFIDPBP** StaticGet___9__5_0()
+		{
+			return (::EOMDPFIDPBP**)Il2CppClass::FromTypeDefinitionIndex(FloorErosionDataComponent___c_TypeDefinitionIndex)->GetStaticField(0x337E0);
+		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(FloorErosionDataComponent___c_TypeDefinitionIndex)->GetStaticField(0x31B60);
-		}
-		static ::PDKOPODIHIE** StaticGet___9__5_0()
-		{
-			return (::PDKOPODIHIE**)Il2CppClass::FromTypeDefinitionIndex(FloorErosionDataComponent___c_TypeDefinitionIndex)->GetStaticField(0x31B68);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(FloorErosionDataComponent___c_TypeDefinitionIndex)->GetStaticField(0x337E8);
 		}
 
 		static ::System::Void _cctor()
@@ -36,9 +36,9 @@ namespace Foundation::ViewObject::Donjon
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FOUNDATION_VIEWOBJECT_DONJON_FLOOREROSIONDATACOMPONENT___C__CTOR_OFFSET))(this);
 		}
 
-		::CPJHOPDANAJ* _OnEnable_b__5_0(::GEJADGCJEBG context)
+		::MMKPFHFJHAG* _OnEnable_b__5_0(::KCELBOLAGCN context)
 		{
-			return ((::CPJHOPDANAJ*(*)(::PVOID, ::GEJADGCJEBG))((::PBYTE)hIl2Cpp + FOUNDATION_VIEWOBJECT_DONJON_FLOOREROSIONDATACOMPONENT___C__ONENABLE_B__5_0_OFFSET))(this, context);
+			return ((::MMKPFHFJHAG*(*)(::PVOID, ::KCELBOLAGCN))((::PBYTE)hIl2Cpp + FOUNDATION_VIEWOBJECT_DONJON_FLOOREROSIONDATACOMPONENT___C__ONENABLE_B__5_0_OFFSET))(this, context);
 		}
 	};
 }

@@ -7,21 +7,21 @@ namespace MoleMole { class UIWishlistCustomSettingSlotPropertySelectWidgetContro
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13E7BBD0)
-#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__REFRESHSUITTYPEVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x13E7BE80)
-#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__REFRESHSUITTYPEVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x13E7BBE0)
-#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__REFRESHSUITTYPEVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x13E7BD00)
+#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A891590)
+#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__REFRESHSUITTYPEVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1A891840)
+#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__REFRESHSUITTYPEVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1A8915A0)
+#define MOLEMOLE_UIWISHLISTCUSTOMPLANSETTINGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__REFRESHSUITTYPEVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x1A8916C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWishlistCustomPlanSettingPopWindowController___c__DisplayClass25_0_TypeDefinitionIndex = 79215;
+	inline static constexpr unsigned int UIWishlistCustomPlanSettingPopWindowController___c__DisplayClass25_0_TypeDefinitionIndex = 73700;
 
 	class UIWishlistCustomPlanSettingPopWindowController___c__DisplayClass25_0 : public ::System::Object
 	{
 	public:
-		::System::Action_2<::System::Int32, ::System::UInt32>* __9__2; // 0x10
-		::MoleMole::UIWishlistCustomPlanSettingPopWindowController* __4__this; // 0x18
-		::System::Collections::Generic::List_1<::MoleMole::UIWishlistCustomSettingSlotPropertySelectWidgetController*>* propertySelectWidgetList; // 0x20
+		::System::Collections::Generic::List_1<::MoleMole::UIWishlistCustomSettingSlotPropertySelectWidgetController*>* propertySelectWidgetList; // 0x10
+		::System::Action_2<::System::Int32, ::System::UInt32>* __9__2; // 0x18
+		::MoleMole::UIWishlistCustomPlanSettingPopWindowController* __4__this; // 0x20
 
 		::System::Void _ctor()
 		{

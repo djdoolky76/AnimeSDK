@@ -6,9 +6,9 @@ namespace FluffyUnderware::Curvy { class CurvySpline; }
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define CURVYTOPIPEMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x12056940)
+#define CURVYTOPIPEMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x191E48D0)
 
-inline static constexpr unsigned int CurvyToPipeMesh_TypeDefinitionIndex = 82307;
+inline static constexpr unsigned int CurvyToPipeMesh_TypeDefinitionIndex = 46949;
 
 class CurvyToPipeMesh : public ::UnityEngine::MonoBehaviour
 {

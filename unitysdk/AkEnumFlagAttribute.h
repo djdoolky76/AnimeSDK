@@ -4,9 +4,9 @@
 
 namespace System { class Type; }
 
-#define AKENUMFLAGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBE8360)
+#define AKENUMFLAGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2132B760)
 
-inline static constexpr unsigned int AkEnumFlagAttribute_TypeDefinitionIndex = 33251;
+inline static constexpr unsigned int AkEnumFlagAttribute_TypeDefinitionIndex = 34159;
 
 class AkEnumFlagAttribute : public ::UnityEngine::PropertyAttribute
 {

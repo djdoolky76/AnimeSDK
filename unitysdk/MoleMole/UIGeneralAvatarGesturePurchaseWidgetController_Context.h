@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class NBDLJECLJJO;
+class IBPFCIAIPLH;
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIGENERALAVATARGESTUREPURCHASEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17596CB0)
+#define MOLEMOLE_UIGENERALAVATARGESTUREPURCHASEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187D8750)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralAvatarGesturePurchaseWidgetController_Context_TypeDefinitionIndex = 73751;
+	inline static constexpr unsigned int UIGeneralAvatarGesturePurchaseWidgetController_Context_TypeDefinitionIndex = 87489;
 
 	class UIGeneralAvatarGesturePurchaseWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::NBDLJECLJJO* GoodsData; // 0x28
+		::IBPFCIAIPLH* GoodsData; // 0x28
 		::System::Action_1<::System::Object*>* OnPurchase; // 0x30
 		::System::Boolean ShowInfoText; // 0x38
 		::System::Boolean DoubleConfirm; // 0x39

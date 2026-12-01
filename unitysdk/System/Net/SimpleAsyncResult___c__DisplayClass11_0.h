@@ -6,9 +6,9 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Net { class SimpleAsyncCallback; }
 namespace System::Net { class SimpleAsyncResult; }
 
-#define SYSTEM_NET_SIMPLEASYNCRESULT___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEB300)
-#define SYSTEM_NET_SIMPLEASYNCRESULT___C__DISPLAYCLASS11_0__RUNWITHLOCK_B__0_OFFSET UNITYSDK_OFFSET(0x1DAEB310)
-#define SYSTEM_NET_SIMPLEASYNCRESULT___C__DISPLAYCLASS11_0__RUNWITHLOCK_B__1_OFFSET UNITYSDK_OFFSET(0x1DAEB3A0)
+#define SYSTEM_NET_SIMPLEASYNCRESULT___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1E1CA0)
+#define SYSTEM_NET_SIMPLEASYNCRESULT___C__DISPLAYCLASS11_0__RUNWITHLOCK_B__0_OFFSET UNITYSDK_OFFSET(0x1F1E1CB0)
+#define SYSTEM_NET_SIMPLEASYNCRESULT___C__DISPLAYCLASS11_0__RUNWITHLOCK_B__1_OFFSET UNITYSDK_OFFSET(0x1F1E1D40)
 
 namespace System::Net
 {
@@ -17,8 +17,8 @@ namespace System::Net
 	class SimpleAsyncResult___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::System::Object* locker; // 0x10
-		::System::Func_2<::System::Net::SimpleAsyncResult*, ::System::Boolean>* func; // 0x18
+		::System::Func_2<::System::Net::SimpleAsyncResult*, ::System::Boolean>* func; // 0x10
+		::System::Object* locker; // 0x18
 		::System::Net::SimpleAsyncCallback* callback; // 0x20
 
 		::System::Void _ctor()

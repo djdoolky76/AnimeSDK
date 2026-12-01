@@ -4,7 +4,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int HollowEntityGetCanMoveNeighborIndex_Param_TypeDefinitionIndex = 74151;
+	inline static constexpr unsigned int HollowEntityGetCanMoveNeighborIndex_Param_TypeDefinitionIndex = 92971;
 
 	struct alignas(4) HollowEntityGetCanMoveNeighborIndex_Param
 	{

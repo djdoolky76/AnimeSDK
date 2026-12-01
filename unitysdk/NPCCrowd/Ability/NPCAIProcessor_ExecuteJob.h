@@ -16,11 +16,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ABILITY_NPCAIPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x67DAC0)
+#define NPCCROWD_ABILITY_NPCAIPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x4E5850)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAIProcessor_ExecuteJob_TypeDefinitionIndex = 92271;
+	inline static constexpr unsigned int NPCAIProcessor_ExecuteJob_TypeDefinitionIndex = 52840;
 
 	struct alignas(8) NPCAIProcessor_ExecuteJob
 	{

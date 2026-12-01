@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIInLevelTipsWidgetController; }
 
-#define MOLEMOLE_UIINLEVELTIPSWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x197A5930)
-#define MOLEMOLE_UIINLEVELTIPSWIDGETCONTROLLER___C__DISPLAYCLASS28_0__REFRESHTIPS_B__0_OFFSET UNITYSDK_OFFSET(0x197A5940)
+#define MOLEMOLE_UIINLEVELTIPSWIDGETCONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B4CF80)
+#define MOLEMOLE_UIINLEVELTIPSWIDGETCONTROLLER___C__DISPLAYCLASS28_0__REFRESHTIPS_B__0_OFFSET UNITYSDK_OFFSET(0x19B4CF90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelTipsWidgetController___c__DisplayClass28_0_TypeDefinitionIndex = 66056;
+	inline static constexpr unsigned int UIInLevelTipsWidgetController___c__DisplayClass28_0_TypeDefinitionIndex = 82614;
 
 	class UIInLevelTipsWidgetController___c__DisplayClass28_0 : public ::System::Object
 	{

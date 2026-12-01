@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CURVEANDVALUE_FCFOEJGPDNO_OFFSET UNITYSDK_OFFSET(0x142CEC60)
-#define MOLEMOLE_CURVEANDVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x142CEC50)
+#define MOLEMOLE_CURVEANDVALUE_CHJNLPFIIMA_OFFSET UNITYSDK_OFFSET(0x1C1662E0)
+#define MOLEMOLE_CURVEANDVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1662D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CurveAndValue_TypeDefinitionIndex = 73025;
+	inline static constexpr unsigned int CurveAndValue_TypeDefinitionIndex = 60514;
 
 	class CurveAndValue : public ::System::Object
 	{
@@ -22,9 +22,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CURVEANDVALUE__CTOR_OFFSET))(this);
 		}
 
-		::System::Single FCFOEJGPDNO(::System::Single FNIOPKPHDEH)
+		::System::Single CHJNLPFIIMA(::System::Single NBEGCDAHBFN)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CURVEANDVALUE_FCFOEJGPDNO_OFFSET))(this, FNIOPKPHDEH);
+			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CURVEANDVALUE_CHJNLPFIIMA_OFFSET))(this, NBEGCDAHBFN);
 		}
 	};
 }

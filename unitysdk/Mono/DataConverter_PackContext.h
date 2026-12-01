@@ -5,9 +5,9 @@
 namespace Mono { class DataConverter; }
 namespace System { class String; }
 
-#define MONO_DATACONVERTER_PACKCONTEXT_ADD_OFFSET UNITYSDK_OFFSET(0x1E0D5510)
-#define MONO_DATACONVERTER_PACKCONTEXT_GET_OFFSET UNITYSDK_OFFSET(0x1E0D56B0)
-#define MONO_DATACONVERTER_PACKCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E0D5730)
+#define MONO_DATACONVERTER_PACKCONTEXT_ADD_OFFSET UNITYSDK_OFFSET(0x1F697240)
+#define MONO_DATACONVERTER_PACKCONTEXT_GET_OFFSET UNITYSDK_OFFSET(0x1F6973E0)
+#define MONO_DATACONVERTER_PACKCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F697460)
 
 namespace Mono
 {
@@ -17,12 +17,12 @@ namespace Mono
 	{
 	public:
 		::System::String* description; // 0x10
-		::Mono::DataConverter* conv; // 0x18
-		::Il2CppArray<::System::Byte>* buffer; // 0x20
+		::Il2CppArray<::System::Byte>* buffer; // 0x18
+		::Mono::DataConverter* conv; // 0x20
 		::System::Int32 next; // 0x28
-		::System::Int32 repeat; // 0x2C
+		::System::Int32 i; // 0x2C
 		::System::Int32 align; // 0x30
-		::System::Int32 i; // 0x34
+		::System::Int32 repeat; // 0x34
 
 		::System::Void _ctor()
 		{

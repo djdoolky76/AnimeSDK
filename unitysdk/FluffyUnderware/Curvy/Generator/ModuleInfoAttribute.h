@@ -5,19 +5,19 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULEINFOATTRIBUTE_COMPARETO_OFFSET UNITYSDK_OFFSET(0x1F9B16A0)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULEINFOATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B1690)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULEINFOATTRIBUTE_COMPARETO_OFFSET UNITYSDK_OFFSET(0x21148F90)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULEINFOATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x21148F80)
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int ModuleInfoAttribute_TypeDefinitionIndex = 37591;
+	inline static constexpr unsigned int ModuleInfoAttribute_TypeDefinitionIndex = 38546;
 
 	class ModuleInfoAttribute : public ::System::Attribute
 	{
 	public:
-		::System::String* MenuName; // 0x10
-		::System::String* Description; // 0x18
-		::System::String* ModuleName; // 0x20
+		::System::String* Description; // 0x10
+		::System::String* ModuleName; // 0x18
+		::System::String* MenuName; // 0x20
 		::System::Boolean UsesRandom; // 0x28
 
 		::System::Void _ctor(::System::String* name)

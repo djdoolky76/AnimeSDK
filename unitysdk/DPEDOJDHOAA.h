@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JDGAEEBCDHC.h"
+#include "unitysdk/KKHBMEPEHKA.h"
+
+class HJBJCPPDAKK_ANGDEIANHMF;
+namespace System { class Action; }
+
+#define DPEDOJDHOAA_FHCPOAENJDB_OFFSET UNITYSDK_OFFSET(0x16D2CB80)
+#define DPEDOJDHOAA_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x16D2CAD0)
+#define DPEDOJDHOAA_JGIHONEPIEC_OFFSET UNITYSDK_OFFSET(0x16D2CC20)
+#define DPEDOJDHOAA_KOFJGGAPPFK_OFFSET UNITYSDK_OFFSET(0x16D2CC30)
+#define DPEDOJDHOAA_RESET_OFFSET UNITYSDK_OFFSET(0x16D2CBE0)
+#define DPEDOJDHOAA__CTOR_OFFSET UNITYSDK_OFFSET(0x16D2CAE0)
+
+inline static constexpr unsigned int DPEDOJDHOAA_TypeDefinitionIndex = 76863;
+
+class DPEDOJDHOAA : public ::KKHBMEPEHKA
+{
+public:
+	::System::Action* FKFKEPCBPON; // 0x30
+	::JDGAEEBCDHC EDLHIBBHHIK; // 0x38
+
+	::System::Void _ctor(::JDGAEEBCDHC EDLHIBBHHIK, ::System::Action* FKFKEPCBPON)
+	{
+		return ((::System::Void(*)(::PVOID, ::JDGAEEBCDHC, ::System::Action*))((::PBYTE)hIl2Cpp + DPEDOJDHOAA__CTOR_OFFSET))(this, EDLHIBBHHIK, FKFKEPCBPON);
+	}
+
+	::JDGAEEBCDHC get_Type()
+	{
+		return ((::JDGAEEBCDHC(*)(::PVOID))((::PBYTE)hIl2Cpp + DPEDOJDHOAA_GET_TYPE_OFFSET))(this);
+	}
+
+	::System::Void FHCPOAENJDB(::HJBJCPPDAKK_ANGDEIANHMF* DFAEJKIBHIJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::HJBJCPPDAKK_ANGDEIANHMF*))((::PBYTE)hIl2Cpp + DPEDOJDHOAA_FHCPOAENJDB_OFFSET))(this, DFAEJKIBHIJ);
+	}
+
+	::System::Void Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DPEDOJDHOAA_RESET_OFFSET))(this);
+	}
+
+	::System::Void JGIHONEPIEC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DPEDOJDHOAA_JGIHONEPIEC_OFFSET))(this);
+	}
+
+	::System::Void KOFJGGAPPFK(::HJBJCPPDAKK_ANGDEIANHMF* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::HJBJCPPDAKK_ANGDEIANHMF*))((::PBYTE)hIl2Cpp + DPEDOJDHOAA_KOFJGGAPPFK_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

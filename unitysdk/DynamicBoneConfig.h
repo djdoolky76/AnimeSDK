@@ -5,9 +5,9 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define DYNAMICBONECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A8910)
+#define DYNAMICBONECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x2112ED10)
 
-inline static constexpr unsigned int DynamicBoneConfig_TypeDefinitionIndex = 34860;
+inline static constexpr unsigned int DynamicBoneConfig_TypeDefinitionIndex = 35768;
 
 class DynamicBoneConfig : public ::UnityEngine::ScriptableObject
 {

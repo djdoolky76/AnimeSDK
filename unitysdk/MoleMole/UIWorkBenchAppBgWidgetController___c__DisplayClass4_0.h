@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWorkBenchAppBgWidgetController___c__DisplayClass4_0_TypeDefinitionIndex = 85550;
+	inline static constexpr unsigned int UIWorkBenchAppBgWidgetController___c__DisplayClass4_0_TypeDefinitionIndex = 55576;
 
 	struct alignas(8) UIWorkBenchAppBgWidgetController___c__DisplayClass4_0
 	{

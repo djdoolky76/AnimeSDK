@@ -4,20 +4,20 @@
 
 namespace Share { class IJsonHelper; }
 
-#define SHARE_CJSONHELPER_GET_IMPL_OFFSET UNITYSDK_OFFSET(0x1FC26E00)
-#define SHARE_CJSONHELPER_SET_IMPL_OFFSET UNITYSDK_OFFSET(0x1FC26E10)
-#define SHARE_CJSONHELPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC26E20)
+#define SHARE_CJSONHELPER_GET_IMPL_OFFSET UNITYSDK_OFFSET(0x1DA3C930)
+#define SHARE_CJSONHELPER_SET_IMPL_OFFSET UNITYSDK_OFFSET(0x1DA3C940)
+#define SHARE_CJSONHELPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3C950)
 
 namespace Share
 {
-	inline static constexpr unsigned int CJsonHelper_TypeDefinitionIndex = 10700;
+	inline static constexpr unsigned int CJsonHelper_TypeDefinitionIndex = 10037;
 
 	class CJsonHelper : public ::System::Object
 	{
 	public:
 		static ::Share::IJsonHelper** StaticGet__Impl_k__BackingField()
 		{
-			return (::Share::IJsonHelper**)Il2CppClass::FromTypeDefinitionIndex(CJsonHelper_TypeDefinitionIndex)->GetStaticField(0x7780);
+			return (::Share::IJsonHelper**)Il2CppClass::FromTypeDefinitionIndex(CJsonHelper_TypeDefinitionIndex)->GetStaticField(0x7A30);
 		}
 
 		::System::Void _ctor()

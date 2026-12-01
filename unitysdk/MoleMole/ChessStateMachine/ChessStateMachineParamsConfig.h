@@ -5,11 +5,11 @@
 namespace MoleMole::ChessStateMachine { class GlobalParamsConfig; }
 namespace System { class String; }
 
-#define MOLEMOLE_CHESSSTATEMACHINE_CHESSSTATEMACHINEPARAMSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19275040)
+#define MOLEMOLE_CHESSSTATEMACHINE_CHESSSTATEMACHINEPARAMSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16BF2970)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int ChessStateMachineParamsConfig_TypeDefinitionIndex = 59456;
+	inline static constexpr unsigned int ChessStateMachineParamsConfig_TypeDefinitionIndex = 89974;
 
 	class ChessStateMachineParamsConfig : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

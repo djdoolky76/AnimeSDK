@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_ShadersThatShareTiling_ShaderThatSharesTiling_TypeDefinitionIndex = 96273;
+	inline static constexpr unsigned int MB3_ShadersThatShareTiling_ShaderThatSharesTiling_TypeDefinitionIndex = 100319;
 
 	struct alignas(8) MB3_ShadersThatShareTiling_ShaderThatSharesTiling
 	{

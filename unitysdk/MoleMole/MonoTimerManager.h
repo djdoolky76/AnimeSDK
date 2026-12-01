@@ -3,36 +3,36 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/System/DateTime.h"
 
-class OBILIDDPCNA;
-class OBPHHLINLLC;
+class FEHEELKLDDH;
+class KFIMBNPLCKO;
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOTIMERMANAGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1310BE40)
-#define MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_1_OFFSET UNITYSDK_OFFSET(0x1310C9B0)
-#define MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_2_OFFSET UNITYSDK_OFFSET(0x1310CBA0)
-#define MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_OFFSET UNITYSDK_OFFSET(0x1310C830)
-#define MOLEMOLE_MONOTIMERMANAGER_RESETALLTRIGGERTIMER_OFFSET UNITYSDK_OFFSET(0x1310C330)
-#define MOLEMOLE_MONOTIMERMANAGER_RESTARTGAME_OFFSET UNITYSDK_OFFSET(0x1310C0D0)
-#define MOLEMOLE_MONOTIMERMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1310C4B0)
-#define MOLEMOLE_MONOTIMERMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1310CC50)
+#define MOLEMOLE_MONOTIMERMANAGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x17D51D80)
+#define MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_1_OFFSET UNITYSDK_OFFSET(0x17D528F0)
+#define MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_2_OFFSET UNITYSDK_OFFSET(0x17D52AE0)
+#define MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_OFFSET UNITYSDK_OFFSET(0x17D52770)
+#define MOLEMOLE_MONOTIMERMANAGER_RESETALLTRIGGERTIMER_OFFSET UNITYSDK_OFFSET(0x17D52270)
+#define MOLEMOLE_MONOTIMERMANAGER_RESTARTGAME_OFFSET UNITYSDK_OFFSET(0x17D52010)
+#define MOLEMOLE_MONOTIMERMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x17D523F0)
+#define MOLEMOLE_MONOTIMERMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x17D52B90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoTimerManager_TypeDefinitionIndex = 72471;
+	inline static constexpr unsigned int MonoTimerManager_TypeDefinitionIndex = 74584;
 
 	class MonoTimerManager : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::MoleMole::MonoTimerManager** StaticGet_PMKINFHDLFD()
+		static ::MoleMole::MonoTimerManager** StaticGet_HHFPBLEODDO()
 		{
-			return (::MoleMole::MonoTimerManager**)Il2CppClass::FromTypeDefinitionIndex(MonoTimerManager_TypeDefinitionIndex)->GetStaticField(0x34B10);
+			return (::MoleMole::MonoTimerManager**)Il2CppClass::FromTypeDefinitionIndex(MonoTimerManager_TypeDefinitionIndex)->GetStaticField(0x37100);
 		}
 		::System::Boolean isDirty; // 0x18
 		::System::Byte _padding0[0x7];
-		::System::Collections::Generic::List_1<::OBPHHLINLLC*>* JCHLJDEDFCA; // 0x20
-		::System::Collections::Generic::List_1<::OBPHHLINLLC*>* BKGENEGEACP; // 0x28
-		::System::Collections::Generic::List_1<::OBILIDDPCNA*>* LHMNHAKDFEL; // 0x30
+		::System::Collections::Generic::List_1<::FEHEELKLDDH*>* LAGOOKFOCNC; // 0x20
+		::System::Collections::Generic::List_1<::FEHEELKLDDH*>* HBFPMKFCHIL; // 0x28
+		::System::Collections::Generic::List_1<::KFIMBNPLCKO*>* IDLNOGNMPDO; // 0x30
 
 		::System::Void _ctor()
 		{
@@ -59,19 +59,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTIMERMANAGER_UPDATE_OFFSET))(this);
 		}
 
-		::OBPHHLINLLC* RegisterTimer(::System::DateTime OBDCKIIBEJM, ::System::Action* PFNNGIKBBJL, ::System::Boolean FLMIJCJJIBA, ::System::Boolean KJFODMIMAFJ)
+		::FEHEELKLDDH* RegisterTimer(::System::DateTime BFHPEFGNHHD, ::System::Action* NAMPJIJOAPL, ::System::Boolean IIABPBJGDIL, ::System::Boolean JKFGCFIHNAF)
 		{
-			return ((::OBPHHLINLLC*(*)(::PVOID, ::System::DateTime, ::System::Action*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_OFFSET))(this, OBDCKIIBEJM, PFNNGIKBBJL, FLMIJCJJIBA, KJFODMIMAFJ);
+			return ((::FEHEELKLDDH*(*)(::PVOID, ::System::DateTime, ::System::Action*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_OFFSET))(this, BFHPEFGNHHD, NAMPJIJOAPL, IIABPBJGDIL, JKFGCFIHNAF);
 		}
 
-		::OBPHHLINLLC* RegisterTimer_1(::System::Single HKEFLKGDPGL, ::System::Action* EHIPCAJONMF, ::System::Boolean KJFODMIMAFJ)
+		::FEHEELKLDDH* RegisterTimer_1(::System::Single PCAHHKGMGOD, ::System::Action* NAPODKLDEHP, ::System::Boolean JKFGCFIHNAF)
 		{
-			return ((::OBPHHLINLLC*(*)(::PVOID, ::System::Single, ::System::Action*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_1_OFFSET))(this, HKEFLKGDPGL, EHIPCAJONMF, KJFODMIMAFJ);
+			return ((::FEHEELKLDDH*(*)(::PVOID, ::System::Single, ::System::Action*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_1_OFFSET))(this, PCAHHKGMGOD, NAPODKLDEHP, JKFGCFIHNAF);
 		}
 
-		::OBILIDDPCNA* RegisterTimer_2(::System::DateTime OBDCKIIBEJM, ::System::Action* FHJPINMHDEP)
+		::KFIMBNPLCKO* RegisterTimer_2(::System::DateTime BFHPEFGNHHD, ::System::Action* HNBBEBNOKFO)
 		{
-			return ((::OBILIDDPCNA*(*)(::PVOID, ::System::DateTime, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_2_OFFSET))(this, OBDCKIIBEJM, FHJPINMHDEP);
+			return ((::KFIMBNPLCKO*(*)(::PVOID, ::System::DateTime, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTIMERMANAGER_REGISTERTIMER_2_OFFSET))(this, BFHPEFGNHHD, HNBBEBNOKFO);
 		}
 	};
 }

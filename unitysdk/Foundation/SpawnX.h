@@ -7,14 +7,14 @@
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class GameObject; }
 
-#define FOUNDATION_SPAWNX_DESPAWN_OFFSET UNITYSDK_OFFSET(0x1F37D9B0)
-#define FOUNDATION_SPAWNX_PRESPAWN_OFFSET UNITYSDK_OFFSET(0x1F37DA30)
-#define FOUNDATION_SPAWNX_SPAWN_1_OFFSET UNITYSDK_OFFSET(0x1F37D8A0)
-#define FOUNDATION_SPAWNX_SPAWN_OFFSET UNITYSDK_OFFSET(0x1F37D7A0)
+#define FOUNDATION_SPAWNX_DESPAWN_OFFSET UNITYSDK_OFFSET(0x208F8DA0)
+#define FOUNDATION_SPAWNX_PRESPAWN_OFFSET UNITYSDK_OFFSET(0x208F8E20)
+#define FOUNDATION_SPAWNX_SPAWN_1_OFFSET UNITYSDK_OFFSET(0x208F8C90)
+#define FOUNDATION_SPAWNX_SPAWN_OFFSET UNITYSDK_OFFSET(0x208F8B90)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SpawnX_TypeDefinitionIndex = 7838;
+	inline static constexpr unsigned int SpawnX_TypeDefinitionIndex = 8042;
 
 	class SpawnX : public ::System::Object
 	{

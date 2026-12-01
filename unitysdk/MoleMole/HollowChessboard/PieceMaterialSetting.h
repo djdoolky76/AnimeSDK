@@ -7,11 +7,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Material; }
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_PIECEMATERIALSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x10D23EE0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_PIECEMATERIALSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x12A9E100)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int PieceMaterialSetting_TypeDefinitionIndex = 71356;
+	inline static constexpr unsigned int PieceMaterialSetting_TypeDefinitionIndex = 66453;
 
 	class PieceMaterialSetting : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

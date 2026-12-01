@@ -3,12 +3,12 @@
 #include "unitysdk/NodeGraph/NodeGraphVariables.h"
 #include "unitysdk/NodeGraph/NodeGraphVariables_NodeGraphVariablesScope.h"
 
-#define NODEGRAPH_NODEGRAPHLOCALVARIABLES_GET_SCOPE_OFFSET UNITYSDK_OFFSET(0x15FBB390)
-#define NODEGRAPH_NODEGRAPHLOCALVARIABLES__CTOR_OFFSET UNITYSDK_OFFSET(0x15FBB3A0)
+#define NODEGRAPH_NODEGRAPHLOCALVARIABLES_GET_SCOPE_OFFSET UNITYSDK_OFFSET(0x136B7DF0)
+#define NODEGRAPH_NODEGRAPHLOCALVARIABLES__CTOR_OFFSET UNITYSDK_OFFSET(0x136B7E00)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int NodeGraphLocalVariables_TypeDefinitionIndex = 85230;
+	inline static constexpr unsigned int NodeGraphLocalVariables_TypeDefinitionIndex = 74689;
 
 	class NodeGraphLocalVariables : public ::NodeGraph::NodeGraphVariables
 	{

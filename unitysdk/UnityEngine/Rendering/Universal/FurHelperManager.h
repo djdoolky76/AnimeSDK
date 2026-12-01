@@ -12,53 +12,53 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_CHECKISVALIDFURMATERIAL_OFFSET UNITYSDK_OFFSET(0x1EA414C0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_DRAWFURLAYERSGBUFFER_OFFSET UNITYSDK_OFFSET(0x1EA40620)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_DRAWFURLAYERSTRANSPARENT_OFFSET UNITYSDK_OFFSET(0x1EA413A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_DRAWFURLAYERS_OFFSET UNITYSDK_OFFSET(0x1EA40750)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_GET_SFURLAYERCOUNTSCALE_OFFSET UNITYSDK_OFFSET(0x1EA40560)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_GET_SFURMAXSTEPSNUMGLOBAL_OFFSET UNITYSDK_OFFSET(0x1EA40430)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_REGISTERFUROBJECTINFOS_OFFSET UNITYSDK_OFFSET(0x1EA402B0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_SET_SFURLAYERCOUNTSCALE_OFFSET UNITYSDK_OFFSET(0x1EA405C0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_SET_SFURMAXSTEPSNUMGLOBAL_OFFSET UNITYSDK_OFFSET(0x1EA40490)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_UINTTOFLOATUNSAFE_OFFSET UNITYSDK_OFFSET(0x1EA41880)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA418D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA418C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_CHECKISVALIDFURMATERIAL_OFFSET UNITYSDK_OFFSET(0x20016CF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_DRAWFURLAYERSGBUFFER_OFFSET UNITYSDK_OFFSET(0x20015E50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_DRAWFURLAYERSTRANSPARENT_OFFSET UNITYSDK_OFFSET(0x20016BD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_DRAWFURLAYERS_OFFSET UNITYSDK_OFFSET(0x20015F80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_GET_SFURLAYERCOUNTSCALE_OFFSET UNITYSDK_OFFSET(0x20015D90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_GET_SFURMAXSTEPSNUMGLOBAL_OFFSET UNITYSDK_OFFSET(0x20015C60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_REGISTERFUROBJECTINFOS_OFFSET UNITYSDK_OFFSET(0x20015AE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_SET_SFURLAYERCOUNTSCALE_OFFSET UNITYSDK_OFFSET(0x20015DF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_SET_SFURMAXSTEPSNUMGLOBAL_OFFSET UNITYSDK_OFFSET(0x20015CC0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER_UINTTOFLOATUNSAFE_OFFSET UNITYSDK_OFFSET(0x200170B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x20017100)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FURHELPERMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x200170F0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int FurHelperManager_TypeDefinitionIndex = 26297;
+	inline static constexpr unsigned int FurHelperManager_TypeDefinitionIndex = 28216;
 
 	class FurHelperManager : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_s_TransparentFurObjects()
+		{
+			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x24E00);
+		}
 		static ::Il2CppArray<::UnityEngine::Matrix4x4>** StaticGet_furObjectsMatrices()
 		{
-			return (::Il2CppArray<::UnityEngine::Matrix4x4>**)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x23AC0);
+			return (::Il2CppArray<::UnityEngine::Matrix4x4>**)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x24E08);
 		}
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_s_GBufferFurObjects()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x23AC8);
-		}
-		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_s_TransparentFurObjects()
-		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x23AD0);
-		}
-		static ::System::Int32* StaticGet__sFurMaxStepsNumGlobal()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x5CD0);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x24E10);
 		}
 		static ::System::Single* StaticGet_s_SFurLayerCountScale()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x5CD4);
-		}
-		static ::System::Boolean* StaticGet_sFurAdditionalLightsOffGlobal()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x5CD8);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x6280);
 		}
 		static ::System::Boolean* StaticGet_sGlobalToggle()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x5CD9);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x6284);
+		}
+		static ::System::Boolean* StaticGet_sFurAdditionalLightsOffGlobal()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x6285);
+		}
+		static ::System::Int32* StaticGet__sFurMaxStepsNumGlobal()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(FurHelperManager_TypeDefinitionIndex)->GetStaticField(0x6288);
 		}
 		// static const ::System::Single sTickInterval; // 0x0
 

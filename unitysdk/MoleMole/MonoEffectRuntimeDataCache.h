@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class JEGHAFPCJKK;
+class HBAIEHEINDE;
 namespace MoleMole { class FloatRendererFader; }
 namespace MoleMole { class LightFader; }
 namespace MoleMole { class MatKeyPropValueFaderByIndex; }
@@ -10,12 +10,12 @@ namespace MoleMole { class MatKeyWordFaderByIndex; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOEFFECTRUNTIMEDATACACHE_GET_FULLYCACHED_OFFSET UNITYSDK_OFFSET(0x6EDFB0)
-#define MOLEMOLE_MONOEFFECTRUNTIMEDATACACHE_NPOLNFDBOOD_OFFSET UNITYSDK_OFFSET(0x6EE020)
+#define MOLEMOLE_MONOEFFECTRUNTIMEDATACACHE_GET_FULLYCACHED_OFFSET UNITYSDK_OFFSET(0x7C6D20)
+#define MOLEMOLE_MONOEFFECTRUNTIMEDATACACHE_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x7C6D90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectRuntimeDataCache_TypeDefinitionIndex = 75386;
+	inline static constexpr unsigned int MonoEffectRuntimeDataCache_TypeDefinitionIndex = 87526;
 
 	struct alignas(8) MonoEffectRuntimeDataCache
 	{
@@ -41,16 +41,16 @@ namespace MoleMole
 		::System::Boolean BuffFadersCached; // 0x80
 		::System::Byte _padding5[0x7];
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::MoleMole::FloatRendererFader*>*>* BuffRendererFaderDict; // 0x88
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::JEGHAFPCJKK*>*>* BuffKeywordFaderDict; // 0x90
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::HBAIEHEINDE*>*>* BuffKeywordFaderDict; // 0x90
 
 		::System::Boolean get_FullyCached()
 		{
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTRUNTIMEDATACACHE_GET_FULLYCACHED_OFFSET))(this);
 		}
 
-		::System::Void NPOLNFDBOOD()
+		::System::Void OCBKAGJIFII()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTRUNTIMEDATACACHE_NPOLNFDBOOD_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOEFFECTRUNTIMEDATACACHE_OCBKAGJIFII_OFFSET))(this);
 		}
 	};
 }

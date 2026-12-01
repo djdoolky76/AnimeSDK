@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/EntityHandle.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHFINDPATHOPTIMIZE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1A7C88D0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHFINDPATHOPTIMIZE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7C89F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHFINDPATHOPTIMIZE_INVOKE_OFFSET UNITYSDK_OFFSET(0x152E1920)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSWITCHFINDPATHOPTIMIZE__CTOR_OFFSET UNITYSDK_OFFSET(0x152E1A40)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSwitchFindPathOptimize_TypeDefinitionIndex = 83334;
+	inline static constexpr unsigned int LDSwitchFindPathOptimize_TypeDefinitionIndex = 92881;
 
 	class LDSwitchFindPathOptimize
 	{

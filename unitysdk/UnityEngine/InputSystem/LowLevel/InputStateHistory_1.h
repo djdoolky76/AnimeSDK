@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int InputStateHistory_1_TypeDefinitionIndex = 32024;
+	inline static constexpr unsigned int InputStateHistory_1_TypeDefinitionIndex = 32932;
 
 	template <typename T>
 	class InputStateHistory_1 : public ::UnityEngine::InputSystem::LowLevel::InputStateHistory

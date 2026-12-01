@@ -10,7 +10,7 @@ namespace System { class Object; }
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeHashSetData_4_TypeDefinitionIndex = 8865;
+	inline static constexpr unsigned int NativeHashSetData_4_TypeDefinitionIndex = 8772;
 
 	template <typename T1, typename T2, typename T3, typename T4>
 	struct alignas(8) NativeHashSetData_4

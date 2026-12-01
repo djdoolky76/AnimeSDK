@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Bounds.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_NEWBOUNDS_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E954DD0)
-#define FLOWCANVAS_NODES_NEWBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E954E10)
+#define FLOWCANVAS_NODES_NEWBOUNDS_INVOKE_OFFSET UNITYSDK_OFFSET(0x2009CB30)
+#define FLOWCANVAS_NODES_NEWBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x2009CB70)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int NewBounds_TypeDefinitionIndex = 29743;
+	inline static constexpr unsigned int NewBounds_TypeDefinitionIndex = 30445;
 
 	class NewBounds
 	{

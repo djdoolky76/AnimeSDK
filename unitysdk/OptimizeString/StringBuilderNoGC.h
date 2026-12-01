@@ -7,16 +7,16 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 namespace System::Text { class StringBuilder; }
 
-#define OPTIMIZESTRING_STRINGBUILDERNOGC_COPYTOCACHESTRING_OFFSET UNITYSDK_OFFSET(0x2004EAA0)
-#define OPTIMIZESTRING_STRINGBUILDERNOGC_INITPOOL_OFFSET UNITYSDK_OFFSET(0x2004E670)
-#define OPTIMIZESTRING_STRINGBUILDERNOGC_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2004EE50)
-#define OPTIMIZESTRING_STRINGBUILDERNOGC__CCTOR_OFFSET UNITYSDK_OFFSET(0x2004E4A0)
-#define OPTIMIZESTRING_STRINGBUILDERNOGC__CTOR_1_OFFSET UNITYSDK_OFFSET(0x2004E970)
-#define OPTIMIZESTRING_STRINGBUILDERNOGC__CTOR_OFFSET UNITYSDK_OFFSET(0x2004E840)
+#define OPTIMIZESTRING_STRINGBUILDERNOGC_COPYTOCACHESTRING_OFFSET UNITYSDK_OFFSET(0x217C7010)
+#define OPTIMIZESTRING_STRINGBUILDERNOGC_INITPOOL_OFFSET UNITYSDK_OFFSET(0x217C6BE0)
+#define OPTIMIZESTRING_STRINGBUILDERNOGC_TOSTRING_OFFSET UNITYSDK_OFFSET(0x217C73C0)
+#define OPTIMIZESTRING_STRINGBUILDERNOGC__CCTOR_OFFSET UNITYSDK_OFFSET(0x217C6A10)
+#define OPTIMIZESTRING_STRINGBUILDERNOGC__CTOR_1_OFFSET UNITYSDK_OFFSET(0x217C6EE0)
+#define OPTIMIZESTRING_STRINGBUILDERNOGC__CTOR_OFFSET UNITYSDK_OFFSET(0x217C6DB0)
 
 namespace OptimizeString
 {
-	inline static constexpr unsigned int StringBuilderNoGC_TypeDefinitionIndex = 7264;
+	inline static constexpr unsigned int StringBuilderNoGC_TypeDefinitionIndex = 7269;
 
 	class StringBuilderNoGC : public ::System::Object
 	{
@@ -31,12 +31,12 @@ namespace OptimizeString
 		}
 		static ::System::Boolean* StaticGet_s_UseShortCache()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(StringBuilderNoGC_TypeDefinitionIndex)->GetStaticField(0x3250);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(StringBuilderNoGC_TypeDefinitionIndex)->GetStaticField(0x3260);
 		}
-		::System::String* m_cacheString; // 0x10
-		::System::Text::StringBuilder* m_stringBuilder; // 0x18
-		::System::String* m_immutableString; // 0x20
-		::System::String* forToString; // 0x28
+		::System::Text::StringBuilder* m_stringBuilder; // 0x10
+		::System::String* forToString; // 0x18
+		::System::String* m_cacheString; // 0x20
+		::System::String* m_immutableString; // 0x28
 		::System::Boolean useShortCache; // 0x30
 		::System::Boolean m_isDirty; // 0x31
 		::System::Boolean m_EnableShortCache; // 0x32

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NODECANVAS_FRAMEWORK_GRAPHCUSTOMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3003F0)
+#define NODECANVAS_FRAMEWORK_GRAPHCUSTOMDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x209EB050)
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int GraphCustomData_TypeDefinitionIndex = 29404;
+	inline static constexpr unsigned int GraphCustomData_TypeDefinitionIndex = 31796;
 
 	class GraphCustomData : public ::System::Object
 	{

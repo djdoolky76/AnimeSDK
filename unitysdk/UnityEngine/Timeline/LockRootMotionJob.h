@@ -3,12 +3,12 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Animations/AnimationStream.h"
 
-#define UNITYENGINE_TIMELINE_LOCKROOTMOTIONJOB_PROCESSANIMATION_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
-#define UNITYENGINE_TIMELINE_LOCKROOTMOTIONJOB_PROCESSROOTMOTION_OFFSET UNITYSDK_OFFSET(0x9AEE50)
+#define UNITYENGINE_TIMELINE_LOCKROOTMOTIONJOB_PROCESSANIMATION_OFFSET UNITYSDK_OFFSET(0x2E5B40)
+#define UNITYENGINE_TIMELINE_LOCKROOTMOTIONJOB_PROCESSROOTMOTION_OFFSET UNITYSDK_OFFSET(0xA341D0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int LockRootMotionJob_TypeDefinitionIndex = 32346;
+	inline static constexpr unsigned int LockRootMotionJob_TypeDefinitionIndex = 33254;
 
 	struct alignas(4) LockRootMotionJob
 	{

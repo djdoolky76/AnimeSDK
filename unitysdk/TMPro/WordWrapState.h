@@ -20,7 +20,7 @@ namespace UnityEngine { class Material; }
 
 namespace TMPro
 {
-	inline static constexpr unsigned int WordWrapState_TypeDefinitionIndex = 37912;
+	inline static constexpr unsigned int WordWrapState_TypeDefinitionIndex = 38830;
 
 	struct alignas(8) WordWrapState
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICinemaSinglePlayWidgetController_ComboStateEnum_TypeDefinitionIndex = 46777;
+	inline static constexpr unsigned int UICinemaSinglePlayWidgetController_ComboStateEnum_TypeDefinitionIndex = 94267;
 
 	enum class UICinemaSinglePlayWidgetController_ComboStateEnum : ::System::Int32
 	{

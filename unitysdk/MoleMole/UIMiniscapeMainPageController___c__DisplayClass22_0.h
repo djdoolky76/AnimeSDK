@@ -6,12 +6,12 @@ namespace MoleMole { class UIMiniscapeMainPageController; }
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIMINISCAPEMAINPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1796B780)
-#define MOLEMOLE_UIMINISCAPEMAINPAGECONTROLLER___C__DISPLAYCLASS22_0__DOPLAYPROGRESSANIM_B__1_OFFSET UNITYSDK_OFFSET(0x1796B790)
+#define MOLEMOLE_UIMINISCAPEMAINPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C3310E0)
+#define MOLEMOLE_UIMINISCAPEMAINPAGECONTROLLER___C__DISPLAYCLASS22_0__DOPLAYPROGRESSANIM_B__1_OFFSET UNITYSDK_OFFSET(0x1C3310F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMiniscapeMainPageController___c__DisplayClass22_0_TypeDefinitionIndex = 65263;
+	inline static constexpr unsigned int UIMiniscapeMainPageController___c__DisplayClass22_0_TypeDefinitionIndex = 96913;
 
 	class UIMiniscapeMainPageController___c__DisplayClass22_0 : public ::System::Object
 	{

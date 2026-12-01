@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PARADOXNOTION_DESIGN_SPOOFAOTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D496C00)
+#define PARADOXNOTION_DESIGN_SPOOFAOTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4DFB20)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int SpoofAOTAttribute_TypeDefinitionIndex = 30035;
+	inline static constexpr unsigned int SpoofAOTAttribute_TypeDefinitionIndex = 30371;
 
 	class SpoofAOTAttribute : public ::System::Attribute
 	{

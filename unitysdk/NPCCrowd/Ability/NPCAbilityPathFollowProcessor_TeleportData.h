@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityPathFollowProcessor_TeleportData_TypeDefinitionIndex = 84142;
+	inline static constexpr unsigned int NPCAbilityPathFollowProcessor_TeleportData_TypeDefinitionIndex = 42147;
 
 	struct alignas(4) NPCAbilityPathFollowProcessor_TeleportData
 	{

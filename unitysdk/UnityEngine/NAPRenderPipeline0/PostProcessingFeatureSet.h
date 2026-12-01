@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int PostProcessingFeatureSet_TypeDefinitionIndex = 5908;
+	inline static constexpr unsigned int PostProcessingFeatureSet_TypeDefinitionIndex = 5911;
 
 	enum class PostProcessingFeatureSet : ::System::Int32
 	{

@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MIHOYO_SDK_UIBASE_DESTROY_OFFSET UNITYSDK_OFFSET(0x1D153C40)
-#define MIHOYO_SDK_UIBASE_SETACTIVE_OFFSET UNITYSDK_OFFSET(0x1D153C10)
-#define MIHOYO_SDK_UIBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D153CF0)
+#define MIHOYO_SDK_UIBASE_DESTROY_OFFSET UNITYSDK_OFFSET(0x1E6D8E00)
+#define MIHOYO_SDK_UIBASE_SETACTIVE_OFFSET UNITYSDK_OFFSET(0x1E6D8DD0)
+#define MIHOYO_SDK_UIBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6D8EB0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UIBase_TypeDefinitionIndex = 19485;
+	inline static constexpr unsigned int UIBase_TypeDefinitionIndex = 20059;
 
 	class UIBase : public ::UnityEngine::MonoBehaviour
 	{

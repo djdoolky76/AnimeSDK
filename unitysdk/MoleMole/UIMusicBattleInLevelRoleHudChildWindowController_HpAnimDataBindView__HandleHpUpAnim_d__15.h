@@ -7,20 +7,20 @@ namespace MoleMole { class UIMusicBattleInLevelRoleHudChildWindowController_HpAn
 namespace System { class Object; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define MOLEMOLE_UIMUSICBATTLEINLEVELROLEHUDCHILDWINDOWCONTROLLER_HPANIMDATABINDVIEW__HANDLEHPUPANIM_D__15_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x7CECF0)
-#define MOLEMOLE_UIMUSICBATTLEINLEVELROLEHUDCHILDWINDOWCONTROLLER_HPANIMDATABINDVIEW__HANDLEHPUPANIM_D__15_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define MOLEMOLE_UIMUSICBATTLEINLEVELROLEHUDCHILDWINDOWCONTROLLER_HPANIMDATABINDVIEW__HANDLEHPUPANIM_D__15_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x88FA90)
+#define MOLEMOLE_UIMUSICBATTLEINLEVELROLEHUDCHILDWINDOWCONTROLLER_HPANIMDATABINDVIEW__HANDLEHPUPANIM_D__15_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMusicBattleInLevelRoleHudChildWindowController_HpAnimDataBindView__HandleHpUpAnim_d__15_TypeDefinitionIndex = 80439;
+	inline static constexpr unsigned int UIMusicBattleInLevelRoleHudChildWindowController_HpAnimDataBindView__HandleHpUpAnim_d__15_TypeDefinitionIndex = 40521;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13, typename T14, typename T15>
 	struct alignas(8) UIMusicBattleInLevelRoleHudChildWindowController_HpAnimDataBindView__HandleHpUpAnim_d__15
 	{
-		::System::Object* __u__1; // 0x10
+		::MoleMole::UIMusicBattleInLevelRoleHudChildWindowController_HpAnimDataBindView* __4__this; // 0x10
+		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskVoidMethodBuilder __t__builder; // 0x18
+		::System::Object* __u__1; // 0x20
 		::System::Byte _padding0[0x8];
-		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskVoidMethodBuilder __t__builder; // 0x20
-		::MoleMole::UIMusicBattleInLevelRoleHudChildWindowController_HpAnimDataBindView* __4__this; // 0x28
 		::System::Int32 __1__state; // 0x30
 
 		::System::Void MoveNext()

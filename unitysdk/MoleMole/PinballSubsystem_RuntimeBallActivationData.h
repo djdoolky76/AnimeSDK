@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem_RuntimeBallActivationData_TypeDefinitionIndex = 56766;
+	inline static constexpr unsigned int PinballSubsystem_RuntimeBallActivationData_TypeDefinitionIndex = 69732;
 
 	struct alignas(4) PinballSubsystem_RuntimeBallActivationData
 	{

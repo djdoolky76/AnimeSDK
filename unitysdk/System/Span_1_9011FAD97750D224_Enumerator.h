@@ -5,7 +5,7 @@
 
 namespace System
 {
-	inline static constexpr unsigned int Span_1_9011FAD97750D224_Enumerator_TypeDefinitionIndex = 6568;
+	inline static constexpr unsigned int Span_1_9011FAD97750D224_Enumerator_TypeDefinitionIndex = 6571;
 
 	template <typename T>
 	struct alignas(8) Span_1_9011FAD97750D224_Enumerator

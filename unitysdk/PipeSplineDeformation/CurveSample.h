@@ -5,7 +5,7 @@
 
 namespace PipeSplineDeformation
 {
-	inline static constexpr unsigned int CurveSample_TypeDefinitionIndex = 26758;
+	inline static constexpr unsigned int CurveSample_TypeDefinitionIndex = 27767;
 
 	struct alignas(4) CurveSample
 	{

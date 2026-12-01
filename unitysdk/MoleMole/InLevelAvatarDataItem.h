@@ -6,52 +6,52 @@
 #include "unitysdk/Share/EAvatarSkillType.h"
 #include "unitysdk/System/Object.h"
 
-class BPHGNMNLLHF;
-class HDHELFDOAKE;
+class CPPLLBHIOAA;
+class OMAEGAOCBAK;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_INLEVELAVATARDATAITEM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1432C2B0)
-#define MOLEMOLE_INLEVELAVATARDATAITEM_GETAVATARTEMPLATEID_OFFSET UNITYSDK_OFFSET(0x1432C2F0)
-#define MOLEMOLE_INLEVELAVATARDATAITEM_GETITEMDATA_OFFSET UNITYSDK_OFFSET(0x1432C060)
-#define MOLEMOLE_INLEVELAVATARDATAITEM_GET_DATAITEMID_OFFSET UNITYSDK_OFFSET(0x1432BA50)
-#define MOLEMOLE_INLEVELAVATARDATAITEM_GET_ROBOTTEMPLATECONFIG_OFFSET UNITYSDK_OFFSET(0x1432BA60)
-#define MOLEMOLE_INLEVELAVATARDATAITEM_INITAVATARDATAITEM_OFFSET UNITYSDK_OFFSET(0x1432BF70)
-#define MOLEMOLE_INLEVELAVATARDATAITEM_INITAVATARSKINDATA_OFFSET UNITYSDK_OFFSET(0x1432BFC0)
-#define MOLEMOLE_INLEVELAVATARDATAITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1432BAF0)
+#define MOLEMOLE_INLEVELAVATARDATAITEM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x13195720)
+#define MOLEMOLE_INLEVELAVATARDATAITEM_GETAVATARTEMPLATEID_OFFSET UNITYSDK_OFFSET(0x13195760)
+#define MOLEMOLE_INLEVELAVATARDATAITEM_GETITEMDATA_OFFSET UNITYSDK_OFFSET(0x131954C0)
+#define MOLEMOLE_INLEVELAVATARDATAITEM_GET_DATAITEMID_OFFSET UNITYSDK_OFFSET(0x13194EA0)
+#define MOLEMOLE_INLEVELAVATARDATAITEM_GET_ROBOTTEMPLATECONFIG_OFFSET UNITYSDK_OFFSET(0x13194EB0)
+#define MOLEMOLE_INLEVELAVATARDATAITEM_INITAVATARDATAITEM_OFFSET UNITYSDK_OFFSET(0x131953D0)
+#define MOLEMOLE_INLEVELAVATARDATAITEM_INITAVATARSKINDATA_OFFSET UNITYSDK_OFFSET(0x13195420)
+#define MOLEMOLE_INLEVELAVATARDATAITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x13194F40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int InLevelAvatarDataItem_TypeDefinitionIndex = 62737;
+	inline static constexpr unsigned int InLevelAvatarDataItem_TypeDefinitionIndex = 97110;
 
 	class InLevelAvatarDataItem : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::HashSet_1<::System::Int32>* equipAbilityIDList; // 0x10
-		::System::Collections::Generic::Dictionary_2<::Share::EAvatarSkillType, ::System::Byte>* skillLevel; // 0x18
-		::System::Collections::Generic::List_1<::System::Int32>* initDynamicAccs; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Single>* defaultActorPropertyMap; // 0x28
-		::System::Collections::Generic::Dictionary_2<::MoleMole::Config::BaseProperty, ::System::Single>* mpPropertyOverrideMap; // 0x30
-		::System::Collections::Generic::HashSet_1<::System::String*>* equipAbilityList; // 0x38
-		::HDHELFDOAKE* _robotTemplateExt; // 0x40
-		::Share::EAvatarShowWeaponType showWeaponType; // 0x48
-		::MoleMole::InLevelAvatarDataItem_InLevelAvatarDataType AvatarTeamTag; // 0x4C
-		::System::Int32 talent; // 0x50
-		::System::Int32 level; // 0x54
-		::System::Int32 position; // 0x58
-		::System::Int32 passiveSkillLevel; // 0x5C
-		::System::Int32 robotID; // 0x60
-		::System::Int32 rank; // 0x64
-		::System::Int32 avatarTemplateID; // 0x68
-		::System::Int32 awakeID; // 0x6C
-		::System::Boolean isLoadShow; // 0x70
-		::System::Boolean isAwakeEnable; // 0x71
-		::System::Boolean isDead; // 0x72
+		::System::Collections::Generic::Dictionary_2<::MoleMole::Config::BaseProperty, ::System::Single>* mpPropertyOverrideMap; // 0x18
+		::CPPLLBHIOAA* _robotTemplateExt; // 0x20
+		::System::Collections::Generic::HashSet_1<::System::String*>* equipAbilityList; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Single>* defaultActorPropertyMap; // 0x30
+		::System::Collections::Generic::List_1<::System::Int32>* initDynamicAccs; // 0x38
+		::System::Collections::Generic::Dictionary_2<::Share::EAvatarSkillType, ::System::Byte>* skillLevel; // 0x40
+		::System::Int32 avatarTemplateID; // 0x48
+		::System::Int32 avatarSkinID; // 0x4C
+		::System::Boolean isDead; // 0x50
+		::System::Boolean isLoadShow; // 0x51
+		::System::Boolean isAwakeEnable; // 0x52
 		::System::Byte _padding0[0x1];
-		::System::Int32 star; // 0x74
-		::System::Int32 avatarSkinID; // 0x78
+		::System::Int32 robotID; // 0x54
+		::System::Int32 position; // 0x58
+		::Share::EAvatarShowWeaponType showWeaponType; // 0x5C
+		::MoleMole::InLevelAvatarDataItem_InLevelAvatarDataType AvatarTeamTag; // 0x60
+		::System::Int32 star; // 0x64
+		::System::Int32 awakeID; // 0x68
+		::System::Int32 talent; // 0x6C
+		::System::Int32 passiveSkillLevel; // 0x70
+		::System::Int32 rank; // 0x74
+		::System::Int32 level; // 0x78
 
 		::System::Void _ctor(::System::Int32 avatarTemplateID, ::System::Int32 level, ::System::Int32 talent, ::System::Collections::Generic::Dictionary_2<::Share::EAvatarSkillType, ::System::Byte>* skillLevel, ::System::Boolean isBattle, ::System::Int32 inRobotId, ::Share::EAvatarShowWeaponType showWeaponType, ::System::Int32 passiveSkillLevel, ::System::Int32 avatarSkinId, ::System::Int32 awakeID, ::System::Boolean awakeEnable, ::System::Collections::Generic::List_1<::System::Int32>* initDynamicAccs)
 		{
@@ -63,14 +63,14 @@ namespace MoleMole
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_INLEVELAVATARDATAITEM_GET_DATAITEMID_OFFSET))(this);
 		}
 
-		::HDHELFDOAKE* get_robotTemplateConfig()
+		::CPPLLBHIOAA* get_robotTemplateConfig()
 		{
-			return ((::HDHELFDOAKE*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_INLEVELAVATARDATAITEM_GET_ROBOTTEMPLATECONFIG_OFFSET))(this);
+			return ((::CPPLLBHIOAA*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_INLEVELAVATARDATAITEM_GET_ROBOTTEMPLATECONFIG_OFFSET))(this);
 		}
 
-		::BPHGNMNLLHF* GetItemData()
+		::OMAEGAOCBAK* GetItemData()
 		{
-			return ((::BPHGNMNLLHF*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_INLEVELAVATARDATAITEM_GETITEMDATA_OFFSET))(this);
+			return ((::OMAEGAOCBAK*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_INLEVELAVATARDATAITEM_GETITEMDATA_OFFSET))(this);
 		}
 
 		::System::Void Dispose()

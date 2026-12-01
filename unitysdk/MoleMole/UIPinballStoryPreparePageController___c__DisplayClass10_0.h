@@ -5,22 +5,22 @@
 namespace MoleMole { class UIPinballStoryPreparePageController; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIPINBALLSTORYPREPAREPAGECONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x168D75B0)
-#define MOLEMOLE_UIPINBALLSTORYPREPAREPAGECONTROLLER___C__DISPLAYCLASS10_0__INITTABBTN_B__1_OFFSET UNITYSDK_OFFSET(0x168D75C0)
-#define MOLEMOLE_UIPINBALLSTORYPREPAREPAGECONTROLLER___C__DISPLAYCLASS10_0__INITTABBTN_G__RESOLVEDEFAULTTABINDEX_0_OFFSET UNITYSDK_OFFSET(0x168D75E0)
+#define MOLEMOLE_UIPINBALLSTORYPREPAREPAGECONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A040CF0)
+#define MOLEMOLE_UIPINBALLSTORYPREPAREPAGECONTROLLER___C__DISPLAYCLASS10_0__INITTABBTN_B__1_OFFSET UNITYSDK_OFFSET(0x1A040D00)
+#define MOLEMOLE_UIPINBALLSTORYPREPAREPAGECONTROLLER___C__DISPLAYCLASS10_0__INITTABBTN_G__RESOLVEDEFAULTTABINDEX_0_OFFSET UNITYSDK_OFFSET(0x1A040D20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballStoryPreparePageController___c__DisplayClass10_0_TypeDefinitionIndex = 64441;
+	inline static constexpr unsigned int UIPinballStoryPreparePageController___c__DisplayClass10_0_TypeDefinitionIndex = 75619;
 
 	class UIPinballStoryPreparePageController___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::System::Func_2<::System::Int32, ::System::Boolean>* __9__1; // 0x10
-		::MoleMole::UIPinballStoryPreparePageController* __4__this; // 0x18
-		::System::Int32 unlockIndex; // 0x20
+		::MoleMole::UIPinballStoryPreparePageController* __4__this; // 0x10
+		::System::Func_2<::System::Int32, ::System::Boolean>* __9__1; // 0x18
+		::System::Int32 trackIndex; // 0x20
 		::System::Int32 newIndex; // 0x24
-		::System::Int32 trackIndex; // 0x28
+		::System::Int32 unlockIndex; // 0x28
 
 		::System::Void _ctor()
 		{

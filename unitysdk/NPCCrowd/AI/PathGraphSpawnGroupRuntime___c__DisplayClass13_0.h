@@ -5,12 +5,12 @@
 namespace NPCCrowd::Ability { class NPCAbilityMovementMoveStyleParameters; }
 namespace System { class String; }
 
-#define NPCCROWD_AI_PATHGRAPHSPAWNGROUPRUNTIME___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0xEE730C0)
-#define NPCCROWD_AI_PATHGRAPHSPAWNGROUPRUNTIME___C__DISPLAYCLASS13_0__STARTPATHFOLLOW_B__0_OFFSET UNITYSDK_OFFSET(0xEE732F0)
+#define NPCCROWD_AI_PATHGRAPHSPAWNGROUPRUNTIME___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11F163A0)
+#define NPCCROWD_AI_PATHGRAPHSPAWNGROUPRUNTIME___C__DISPLAYCLASS13_0__STARTPATHFOLLOW_B__0_OFFSET UNITYSDK_OFFSET(0x11F165D0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphSpawnGroupRuntime___c__DisplayClass13_0_TypeDefinitionIndex = 39038;
+	inline static constexpr unsigned int PathGraphSpawnGroupRuntime___c__DisplayClass13_0_TypeDefinitionIndex = 79949;
 
 	class PathGraphSpawnGroupRuntime___c__DisplayClass13_0 : public ::System::Object
 	{

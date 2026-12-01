@@ -2,40 +2,34 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CALMCHECBGC;
-class IANDOOLAALI_NGKHGAPPFDA;
-class OAEFGCLEHHO;
-namespace System { class Action; }
+class CAJPOMFEFDH;
+class MBEPEBFDHGC_HDDFEHJDLOC;
+class PCIMJHLJMBB;
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18F6C5E0)
-#define MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18F6C620)
-#define MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__TRYSHOWRECYCLETIPS_B__7_0_OFFSET UNITYSDK_OFFSET(0x18F6C630)
-#define MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__TRYSHOWRECYCLETIPS_B__7_1_OFFSET UNITYSDK_OFFSET(0x18F6C880)
-#define MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__TRYSHOWRECYCLETIPS_B__7_2_OFFSET UNITYSDK_OFFSET(0x18F6C950)
+#define MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x12B6C260)
+#define MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x12B6C2A0)
+#define MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__TRYSHOWRECYCLETIPS_B__7_1_OFFSET UNITYSDK_OFFSET(0x12B6C2B0)
+#define MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__TRYSHOWRECYCLETIPS_B__7_2_OFFSET UNITYSDK_OFFSET(0x12B6C380)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovGeneralTipsDialogPopWindowController___c_TypeDefinitionIndex = 76346;
+	inline static constexpr unsigned int UIZenkovGeneralTipsDialogPopWindowController___c_TypeDefinitionIndex = 84829;
 
 	class UIZenkovGeneralTipsDialogPopWindowController___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__7_0()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovGeneralTipsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x48E10);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovGeneralTipsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x48E18);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovGeneralTipsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37CE0);
 		}
-		static ::System::Action_1<::CALMCHECBGC*>** StaticGet___9__7_1()
+		static ::System::Action_1<::PCIMJHLJMBB*>** StaticGet___9__7_1()
 		{
-			return (::System::Action_1<::CALMCHECBGC*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovGeneralTipsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x48E20);
+			return (::System::Action_1<::PCIMJHLJMBB*>**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovGeneralTipsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37CE8);
 		}
-		static ::IANDOOLAALI_NGKHGAPPFDA** StaticGet___9__7_2()
+		static ::MBEPEBFDHGC_HDDFEHJDLOC** StaticGet___9__7_2()
 		{
-			return (::IANDOOLAALI_NGKHGAPPFDA**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovGeneralTipsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x48E28);
+			return (::MBEPEBFDHGC_HDDFEHJDLOC**)Il2CppClass::FromTypeDefinitionIndex(UIZenkovGeneralTipsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37CF0);
 		}
 
 		static ::System::Void _cctor()
@@ -48,19 +42,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _TryShowRecycleTips_b__7_0()
+		::System::Void _TryShowRecycleTips_b__7_1(::PCIMJHLJMBB* rsp)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__TRYSHOWRECYCLETIPS_B__7_0_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::PCIMJHLJMBB*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__TRYSHOWRECYCLETIPS_B__7_1_OFFSET))(this, rsp);
 		}
 
-		::System::Void _TryShowRecycleTips_b__7_1(::CALMCHECBGC* rsp)
+		::System::Void _TryShowRecycleTips_b__7_2(::CAJPOMFEFDH* message)
 		{
-			return ((::System::Void(*)(::PVOID, ::CALMCHECBGC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__TRYSHOWRECYCLETIPS_B__7_1_OFFSET))(this, rsp);
-		}
-
-		::System::Void _TryShowRecycleTips_b__7_2(::OAEFGCLEHHO* message)
-		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__TRYSHOWRECYCLETIPS_B__7_2_OFFSET))(this, message);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIZENKOVGENERALTIPSDIALOGPOPWINDOWCONTROLLER___C__TRYSHOWRECYCLETIPS_B__7_2_OFFSET))(this, message);
 		}
 	};
 }

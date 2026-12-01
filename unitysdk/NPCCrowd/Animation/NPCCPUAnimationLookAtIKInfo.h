@@ -7,11 +7,11 @@ namespace NPCCrowd::Animation { class NPCCPUAnimationLookAtIKParam; }
 namespace NPCCrowd::Animation { class NPCCPUAnimationLookControllerParam; }
 namespace System { class String; }
 
-#define NPCCROWD_ANIMATION_NPCCPUANIMATIONLOOKATIKINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xFD2DF30)
+#define NPCCROWD_ANIMATION_NPCCPUANIMATIONLOOKATIKINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1203F590)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCPUAnimationLookAtIKInfo_TypeDefinitionIndex = 64773;
+	inline static constexpr unsigned int NPCCPUAnimationLookAtIKInfo_TypeDefinitionIndex = 95667;
 
 	class NPCCPUAnimationLookAtIKInfo : public ::System::Object
 	{

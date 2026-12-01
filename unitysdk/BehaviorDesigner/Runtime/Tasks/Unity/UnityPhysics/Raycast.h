@@ -9,29 +9,29 @@ namespace BehaviorDesigner::Runtime { class SharedFloat; }
 namespace BehaviorDesigner::Runtime { class SharedGameObject; }
 namespace BehaviorDesigner::Runtime { class SharedVector3; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYPHYSICS_RAYCAST_ONRESET_OFFSET UNITYSDK_OFFSET(0x1FDEA5C0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYPHYSICS_RAYCAST_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FDE9D70)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYPHYSICS_RAYCAST__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDEA680)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYPHYSICS_RAYCAST___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1FDEA740)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYPHYSICS_RAYCAST___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1FDEA7D0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYPHYSICS_RAYCAST_ONRESET_OFFSET UNITYSDK_OFFSET(0x2154B2E0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYPHYSICS_RAYCAST_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x2154AA90)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYPHYSICS_RAYCAST__CTOR_OFFSET UNITYSDK_OFFSET(0x2154B3A0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYPHYSICS_RAYCAST___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x2154B460)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYPHYSICS_RAYCAST___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x2154B4F0)
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::UnityPhysics
 {
-	inline static constexpr unsigned int Raycast_TypeDefinitionIndex = 33785;
+	inline static constexpr unsigned int Raycast_TypeDefinitionIndex = 34693;
 
 	class Raycast : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedVector3* originPosition; // 0x58
-		::BehaviorDesigner::Runtime::SharedFloat* storeHitDistance; // 0x60
+		::BehaviorDesigner::Runtime::SharedFloat* distance; // 0x58
+		::BehaviorDesigner::Runtime::SharedVector3* storeHitPoint; // 0x60
 		::BehaviorDesigner::Runtime::SharedVector3* direction; // 0x68
-		::BehaviorDesigner::Runtime::SharedVector3* storeHitNormal; // 0x70
-		::BehaviorDesigner::Runtime::SharedFloat* distance; // 0x78
-		::BehaviorDesigner::Runtime::SharedVector3* storeHitPoint; // 0x80
-		::BehaviorDesigner::Runtime::SharedGameObject* originGameObject; // 0x88
+		::BehaviorDesigner::Runtime::SharedFloat* storeHitDistance; // 0x70
+		::BehaviorDesigner::Runtime::SharedGameObject* originGameObject; // 0x78
+		::BehaviorDesigner::Runtime::SharedVector3* originPosition; // 0x80
+		::BehaviorDesigner::Runtime::SharedVector3* storeHitNormal; // 0x88
 		::BehaviorDesigner::Runtime::SharedGameObject* storeHitObject; // 0x90
-		::UnityEngine::LayerMask layerMask; // 0x98
-		::UnityEngine::Space space; // 0x9C
+		::UnityEngine::Space space; // 0x98
+		::UnityEngine::LayerMask layerMask; // 0x9C
 
 		::System::Void _ctor()
 		{

@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class ODLBEJANMEG;
+class PGDCEPOGNID;
 
-#define MOLEMOLE_UIINTERKNOTNEWSWIDGETCONTROLLER___C__DISPLAYCLASS14_1__CTOR_OFFSET UNITYSDK_OFFSET(0x197A83A0)
-#define MOLEMOLE_UIINTERKNOTNEWSWIDGETCONTROLLER___C__DISPLAYCLASS14_1__UPDATEGETBUTTON_B__3_OFFSET UNITYSDK_OFFSET(0x197A83B0)
+#define MOLEMOLE_UIINTERKNOTNEWSWIDGETCONTROLLER___C__DISPLAYCLASS14_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19B4FCD0)
+#define MOLEMOLE_UIINTERKNOTNEWSWIDGETCONTROLLER___C__DISPLAYCLASS14_1__UPDATEGETBUTTON_B__3_OFFSET UNITYSDK_OFFSET(0x19B4FCE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotNewsWidgetController___c__DisplayClass14_1_TypeDefinitionIndex = 92845;
+	inline static constexpr unsigned int UIInterKnotNewsWidgetController___c__DisplayClass14_1_TypeDefinitionIndex = 40222;
 
 	template <typename T>
 	class UIInterKnotNewsWidgetController___c__DisplayClass14_1 : public ::System::Object
 	{
 	public:
-		::ODLBEJANMEG* access; // 0x10
+		::PGDCEPOGNID* access; // 0x10
 
 		::System::Void _ctor()
 		{

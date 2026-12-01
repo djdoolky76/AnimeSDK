@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIVideoshopForgeWidgetChildWindowController; }
 
-#define MOLEMOLE_UIVIDEOSHOPFORGEWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS137_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11382B10)
-#define MOLEMOLE_UIVIDEOSHOPFORGEWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS137_0__SETCOST_B__0_OFFSET UNITYSDK_OFFSET(0x11382B20)
+#define MOLEMOLE_UIVIDEOSHOPFORGEWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS137_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13FAB520)
+#define MOLEMOLE_UIVIDEOSHOPFORGEWIDGETCHILDWINDOWCONTROLLER___C__DISPLAYCLASS137_0__SETCOST_B__0_OFFSET UNITYSDK_OFFSET(0x13FAB530)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVideoshopForgeWidgetChildWindowController___c__DisplayClass137_0_TypeDefinitionIndex = 66889;
+	inline static constexpr unsigned int UIVideoshopForgeWidgetChildWindowController___c__DisplayClass137_0_TypeDefinitionIndex = 41766;
 
 	class UIVideoshopForgeWidgetChildWindowController___c__DisplayClass137_0 : public ::System::Object
 	{

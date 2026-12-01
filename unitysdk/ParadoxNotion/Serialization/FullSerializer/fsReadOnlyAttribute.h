@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSREADONLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDD2FA0)
+#define PARADOXNOTION_SERIALIZATION_FULLSERIALIZER_FSREADONLYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204FFDD0)
 
 namespace ParadoxNotion::Serialization::FullSerializer
 {
-	inline static constexpr unsigned int fsReadOnlyAttribute_TypeDefinitionIndex = 30197;
+	inline static constexpr unsigned int fsReadOnlyAttribute_TypeDefinitionIndex = 30336;
 
 	class fsReadOnlyAttribute : public ::System::Attribute
 	{

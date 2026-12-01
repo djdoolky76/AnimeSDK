@@ -5,24 +5,24 @@
 
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D290160)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2901A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND___C__EXECUTE_B__10_0_OFFSET UNITYSDK_OFFSET(0x1D2901B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E7562D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E756310)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND___C__EXECUTE_B__11_0_OFFSET UNITYSDK_OFFSET(0x1E756320)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int OpaquePostProcessSecond___c_TypeDefinitionIndex = 26316;
+	inline static constexpr unsigned int OpaquePostProcessSecond___c_TypeDefinitionIndex = 27915;
 
 	class OpaquePostProcessSecond___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::Vector4, ::System::Single>** StaticGet___9__10_0()
-		{
-			return (::System::Func_2<::UnityEngine::Vector4, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(OpaquePostProcessSecond___c_TypeDefinitionIndex)->GetStaticField(0x23D20);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(OpaquePostProcessSecond___c_TypeDefinitionIndex)->GetStaticField(0x23D28);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(OpaquePostProcessSecond___c_TypeDefinitionIndex)->GetStaticField(0x25080);
+		}
+		static ::System::Func_2<::UnityEngine::Vector4, ::System::Single>** StaticGet___9__11_0()
+		{
+			return (::System::Func_2<::UnityEngine::Vector4, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(OpaquePostProcessSecond___c_TypeDefinitionIndex)->GetStaticField(0x25088);
 		}
 
 		static ::System::Void _cctor()
@@ -35,9 +35,9 @@ namespace UnityEngine::Rendering::Universal
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Single _Execute_b__10_0(::UnityEngine::Vector4 v)
+		::System::Single _Execute_b__11_0(::UnityEngine::Vector4 v)
 		{
-			return ((::System::Single(*)(::PVOID, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND___C__EXECUTE_B__10_0_OFFSET))(this, v);
+			return ((::System::Single(*)(::PVOID, ::UnityEngine::Vector4))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_OPAQUEPOSTPROCESSSECOND___C__EXECUTE_B__11_0_OFFSET))(this, v);
 		}
 	};
 }

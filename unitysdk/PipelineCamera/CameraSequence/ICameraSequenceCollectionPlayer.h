@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int ICameraSequenceCollectionPlayer_TypeDefinitionIndex = 36583;
+	inline static constexpr unsigned int ICameraSequenceCollectionPlayer_TypeDefinitionIndex = 37501;
 
 	class ICameraSequenceCollectionPlayer
 	{

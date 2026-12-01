@@ -8,11 +8,11 @@ namespace MoleMole::Config { class ConfigTeleportSelection3C; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGTELEPORTSELECTIONS__CTOR_OFFSET UNITYSDK_OFFSET(0x190AA3B0)
+#define MOLEMOLE_CONFIG_CONFIGTELEPORTSELECTIONS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8969D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigTeleportSelections_TypeDefinitionIndex = 57106;
+	inline static constexpr unsigned int ConfigTeleportSelections_TypeDefinitionIndex = 96922;
 
 	class ConfigTeleportSelections : public ::Foundation::MihoyoSerializedScriptableObject
 	{

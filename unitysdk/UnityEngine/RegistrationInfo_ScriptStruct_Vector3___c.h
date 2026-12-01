@@ -4,20 +4,20 @@
 
 namespace UnrealTypes { class ICppStructOps; }
 
-#define UNITYENGINE_REGISTRATIONINFO_SCRIPTSTRUCT_VECTOR3___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E29D180)
-#define UNITYENGINE_REGISTRATIONINFO_SCRIPTSTRUCT_VECTOR3___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E29D1C0)
-#define UNITYENGINE_REGISTRATIONINFO_SCRIPTSTRUCT_VECTOR3___C___CCTOR_B__6_0_OFFSET UNITYSDK_OFFSET(0x1E29D1D0)
+#define UNITYENGINE_REGISTRATIONINFO_SCRIPTSTRUCT_VECTOR3___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F73AA30)
+#define UNITYENGINE_REGISTRATIONINFO_SCRIPTSTRUCT_VECTOR3___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F73AA70)
+#define UNITYENGINE_REGISTRATIONINFO_SCRIPTSTRUCT_VECTOR3___C___CCTOR_B__6_0_OFFSET UNITYSDK_OFFSET(0x1F73AA80)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_Vector3___c_TypeDefinitionIndex = 27685;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_Vector3___c_TypeDefinitionIndex = 28579;
 
 	class RegistrationInfo_ScriptStruct_Vector3___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_Vector3___c_TypeDefinitionIndex)->GetStaticField(0x24F00);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_Vector3___c_TypeDefinitionIndex)->GetStaticField(0x262F0);
 		}
 
 		static ::System::Void _cctor()

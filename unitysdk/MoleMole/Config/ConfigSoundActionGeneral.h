@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONGENERAL_WALK_OFFSET UNITYSDK_OFFSET(0x1C6D7330)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONGENERAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6D73C0)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONGENERAL_WALK_OFFSET UNITYSDK_OFFSET(0x1DA4D2D0)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTIONGENERAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA4D360)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSoundActionGeneral_TypeDefinitionIndex = 90161;
+	inline static constexpr unsigned int ConfigSoundActionGeneral_TypeDefinitionIndex = 39894;
 
 	class ConfigSoundActionGeneral : public ::MoleMole::Config::BaseConfigSoundAction
 	{

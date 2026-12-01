@@ -5,18 +5,18 @@
 namespace MoleMole { class UIHadalGuideWidgetController_HadalTabData; }
 namespace MoleMole { class UIHadalTabRowWidgetController; }
 
-#define MOLEMOLE_UIHADALTABROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18E6AC80)
-#define MOLEMOLE_UIHADALTABROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__SETTABDATA_B__0_OFFSET UNITYSDK_OFFSET(0x18E6AC90)
+#define MOLEMOLE_UIHADALTABROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0A52D0)
+#define MOLEMOLE_UIHADALTABROWWIDGETCONTROLLER___C__DISPLAYCLASS9_0__SETTABDATA_B__0_OFFSET UNITYSDK_OFFSET(0x1C0A52E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHadalTabRowWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 72125;
+	inline static constexpr unsigned int UIHadalTabRowWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 41203;
 
 	class UIHadalTabRowWidgetController___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIHadalGuideWidgetController_HadalTabData* tabData; // 0x10
-		::MoleMole::UIHadalTabRowWidgetController* __4__this; // 0x18
+		::MoleMole::UIHadalTabRowWidgetController* __4__this; // 0x10
+		::MoleMole::UIHadalGuideWidgetController_HadalTabData* tabData; // 0x18
 
 		::System::Void _ctor()
 		{

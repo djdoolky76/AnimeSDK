@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Reflection/Module.h"
 
-#define SYSTEM_REFLECTION_RUNTIMEMODULE_METHOD_0_OFFSET UNITYSDK_OFFSET(0x1E399560)
+#define SYSTEM_REFLECTION_RUNTIMEMODULE_METHOD_0_OFFSET UNITYSDK_OFFSET(0x1F921910)
 
 namespace System::Reflection
 {

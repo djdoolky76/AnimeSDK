@@ -5,13 +5,13 @@ namespace Sirenix::Serialization { class IDataReader; }
 namespace Sirenix::Serialization { class IDataWriter; }
 namespace System { class String; }
 
-#define SIRENIX_SERIALIZATION_BOOLEANSERIALIZER_READVALUE_OFFSET UNITYSDK_OFFSET(0x1FFD64A0)
-#define SIRENIX_SERIALIZATION_BOOLEANSERIALIZER_WRITEVALUE_OFFSET UNITYSDK_OFFSET(0x1FFD6A90)
-#define SIRENIX_SERIALIZATION_BOOLEANSERIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFD6B70)
+#define SIRENIX_SERIALIZATION_BOOLEANSERIALIZER_READVALUE_OFFSET UNITYSDK_OFFSET(0x2174E630)
+#define SIRENIX_SERIALIZATION_BOOLEANSERIALIZER_WRITEVALUE_OFFSET UNITYSDK_OFFSET(0x2174EC20)
+#define SIRENIX_SERIALIZATION_BOOLEANSERIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x2174ED00)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int BooleanSerializer_TypeDefinitionIndex = 7549;
+	inline static constexpr unsigned int BooleanSerializer_TypeDefinitionIndex = 7554;
 
 	class BooleanSerializer
 	{

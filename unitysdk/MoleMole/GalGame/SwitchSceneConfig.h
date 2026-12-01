@@ -6,19 +6,19 @@ namespace MoleMole::GalGame { class AudioEventItem; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_GALGAME_SWITCHSCENECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8F7BC0)
+#define MOLEMOLE_GALGAME_SWITCHSCENECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B933100)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int SwitchSceneConfig_TypeDefinitionIndex = 72193;
+	inline static constexpr unsigned int SwitchSceneConfig_TypeDefinitionIndex = 62719;
 
 	class SwitchSceneConfig : public ::System::Object
 	{
 	public:
-		::System::String* dialogueKey; // 0x10
+		::System::Collections::Generic::List_1<::MoleMole::GalGame::AudioEventItem*>* audioEventItems; // 0x10
 		::System::String* voiceKey; // 0x18
-		::System::String* audioKey; // 0x20
-		::System::Collections::Generic::List_1<::MoleMole::GalGame::AudioEventItem*>* audioEventItems; // 0x28
+		::System::String* dialogueKey; // 0x20
+		::System::String* audioKey; // 0x28
 		::System::Boolean isTypeWriter; // 0x30
 
 		::System::Void _ctor()

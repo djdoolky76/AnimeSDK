@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UNITYENGINE_GUISETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6F1620)
+#define UNITYENGINE_GUISETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDC8570)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int GUISettings_TypeDefinitionIndex = 6424;
+	inline static constexpr unsigned int GUISettings_TypeDefinitionIndex = 6427;
 
 	class GUISettings : public ::System::Object
 	{

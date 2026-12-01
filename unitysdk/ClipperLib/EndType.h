@@ -3,7 +3,7 @@
 
 namespace ClipperLib
 {
-	inline static constexpr unsigned int EndType_TypeDefinitionIndex = 32872;
+	inline static constexpr unsigned int EndType_TypeDefinitionIndex = 33780;
 
 	enum class EndType : ::System::Int32
 	{

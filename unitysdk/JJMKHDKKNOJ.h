@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/PIFNPPIMBFF.h"
+
+class AGLAPKDIHHE;
+class IGMEFKJIEKK;
+class LKEEJDENBOI;
+class LODIKDIJGCJ;
+
+#define JJMKHDKKNOJ_FAGBODHBFIA_OFFSET UNITYSDK_OFFSET(0x21278E40)
+#define JJMKHDKKNOJ_HCDCMBKDLNE_OFFSET UNITYSDK_OFFSET(0x21278AA0)
+#define JJMKHDKKNOJ_HLCDBPCBDCD_OFFSET UNITYSDK_OFFSET(0x21278900)
+#define JJMKHDKKNOJ_IECJJMBMDDA_OFFSET UNITYSDK_OFFSET(0x21278FD0)
+#define JJMKHDKKNOJ_NPNHLCHAOPC_OFFSET UNITYSDK_OFFSET(0x21278DA0)
+#define JJMKHDKKNOJ__CTOR_OFFSET UNITYSDK_OFFSET(0x21278D20)
+
+inline static constexpr unsigned int JJMKHDKKNOJ_TypeDefinitionIndex = 99134;
+
+class JJMKHDKKNOJ : public ::PIFNPPIMBFF
+{
+public:
+	// static const ::System::Int32 ICALDDLEPCO = 0x1; // 0x0
+	// static const ::System::Int32 EFMDHLHMMAE = 0x2; // 0x0
+	::IGMEFKJIEKK* BPCOEFHKJDL; // 0x28
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJMKHDKKNOJ__CTOR_OFFSET))(this);
+	}
+
+	::System::Void HLCDBPCBDCD(::AGLAPKDIHHE* BPCOEFHKJDL)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGLAPKDIHHE*))((::PBYTE)hIl2Cpp + JJMKHDKKNOJ_HLCDBPCBDCD_OFFSET))(this, BPCOEFHKJDL);
+	}
+
+	::System::Void HCDCMBKDLNE(::System::Single JIFKLPMPILA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + JJMKHDKKNOJ_HCDCMBKDLNE_OFFSET))(this, JIFKLPMPILA);
+	}
+
+	::System::Void NPNHLCHAOPC(::System::Single JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + JJMKHDKKNOJ_NPNHLCHAOPC_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void FAGBODHBFIA(::LODIKDIJGCJ* HGJHLBJGAML, ::LKEEJDENBOI* CDCMDBGNLLH)
+	{
+		return ((::System::Void(*)(::PVOID, ::LODIKDIJGCJ*, ::LKEEJDENBOI*))((::PBYTE)hIl2Cpp + JJMKHDKKNOJ_FAGBODHBFIA_OFFSET))(this, HGJHLBJGAML, CDCMDBGNLLH);
+	}
+
+	::System::Void IECJJMBMDDA(::AGLAPKDIHHE* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGLAPKDIHHE*))((::PBYTE)hIl2Cpp + JJMKHDKKNOJ_IECJJMBMDDA_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

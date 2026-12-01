@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::Animation::CurveGenerator
 {
-	inline static constexpr unsigned int ICurveGenerator_TypeDefinitionIndex = 44182;
+	inline static constexpr unsigned int ICurveGenerator_TypeDefinitionIndex = 84562;
 
 	class ICurveGenerator
 	{

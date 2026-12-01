@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/GalGame/MainCityChatPlayableNodeBase.h"
 
-class BAPNBOCDBHM;
+class EDBJOFOBBIC;
 namespace MoleMole { class UIBaseChatPlayController; }
 namespace MoleMole { class UIMainCityChatPlayContext; }
 namespace MoleMole::GalGame { class MainCityChatActionBase; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_GALGAME_MAINCITYCHATACTIONPLAYNODE_INSTANTIATE_OFFSET UNITYSDK_OFFSET(0x162C8EF0)
-#define MOLEMOLE_GALGAME_MAINCITYCHATACTIONPLAYNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x162C8EE0)
+#define MOLEMOLE_GALGAME_MAINCITYCHATACTIONPLAYNODE_INSTANTIATE_OFFSET UNITYSDK_OFFSET(0x19542EB0)
+#define MOLEMOLE_GALGAME_MAINCITYCHATACTIONPLAYNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x19542EA0)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int MainCityChatActionPlayNode_TypeDefinitionIndex = 57007;
+	inline static constexpr unsigned int MainCityChatActionPlayNode_TypeDefinitionIndex = 87751;
 
 	class MainCityChatActionPlayNode : public ::MoleMole::GalGame::MainCityChatPlayableNodeBase
 	{
@@ -25,9 +25,9 @@ namespace MoleMole::GalGame
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATACTIONPLAYNODE__CTOR_OFFSET))(this);
 		}
 
-		::BAPNBOCDBHM* Instantiate(::MoleMole::UIBaseChatPlayController* controller, ::MoleMole::UIMainCityChatPlayContext* context)
+		::EDBJOFOBBIC* Instantiate(::MoleMole::UIBaseChatPlayController* controller, ::MoleMole::UIMainCityChatPlayContext* context)
 		{
-			return ((::BAPNBOCDBHM*(*)(::PVOID, ::MoleMole::UIBaseChatPlayController*, ::MoleMole::UIMainCityChatPlayContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATACTIONPLAYNODE_INSTANTIATE_OFFSET))(this, controller, context);
+			return ((::EDBJOFOBBIC*(*)(::PVOID, ::MoleMole::UIBaseChatPlayController*, ::MoleMole::UIMainCityChatPlayContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_MAINCITYCHATACTIONPLAYNODE_INSTANTIATE_OFFSET))(this, controller, context);
 		}
 	};
 }

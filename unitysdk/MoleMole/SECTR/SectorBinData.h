@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_SECTR_SECTORBINDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15AD5D40)
+#define MOLEMOLE_SECTR_SECTORBINDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x17A6F9D0)
 
 namespace MoleMole::SECTR
 {
-	inline static constexpr unsigned int SectorBinData_TypeDefinitionIndex = 39512;
+	inline static constexpr unsigned int SectorBinData_TypeDefinitionIndex = 90261;
 
 	class SectorBinData : public ::Foundation::MihoyoSerializedScriptableObject
 	{

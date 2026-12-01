@@ -3,7 +3,7 @@
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int IEmoTickable_TypeDefinitionIndex = 38022;
+	inline static constexpr unsigned int IEmoTickable_TypeDefinitionIndex = 38902;
 
 	class IEmoTickable
 	{

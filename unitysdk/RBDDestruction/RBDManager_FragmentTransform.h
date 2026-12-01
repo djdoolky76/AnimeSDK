@@ -6,7 +6,7 @@
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int RBDManager_FragmentTransform_TypeDefinitionIndex = 26555;
+	inline static constexpr unsigned int RBDManager_FragmentTransform_TypeDefinitionIndex = 28256;
 
 	struct alignas(4) RBDManager_FragmentTransform
 	{

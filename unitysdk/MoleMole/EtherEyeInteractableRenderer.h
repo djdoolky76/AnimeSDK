@@ -12,60 +12,60 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_BOJKIMLHJOO_OFFSET UNITYSDK_OFFSET(0x119039B0)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_CLOSEVISION_OFFSET UNITYSDK_OFFSET(0x11902280)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_FKFBKAOIBHP_OFFSET UNITYSDK_OFFSET(0x11903800)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_GCPLFNDMHAO_OFFSET UNITYSDK_OFFSET(0x11903830)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_GOEPAGKOHNI_OFFSET UNITYSDK_OFFSET(0x11901AA0)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_HJFJLKNCHCB_OFFSET UNITYSDK_OFFSET(0x11903920)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x119029E0)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_JCBFLKNNEJP_OFFSET UNITYSDK_OFFSET(0x119038F0)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_KKGLDGPHLNF_OFFSET UNITYSDK_OFFSET(0x11903950)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_KLDFCFCEGBP_OFFSET UNITYSDK_OFFSET(0x11903860)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_KNFAEFJIKLO_OFFSET UNITYSDK_OFFSET(0x11902A30)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_LBHNOFAOCKE_OFFSET UNITYSDK_OFFSET(0x11900B80)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_LELPCPOGICN_OFFSET UNITYSDK_OFFSET(0x11901730)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_MCPHAPCHKFC_OFFSET UNITYSDK_OFFSET(0x11903890)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_NELEHMEMKPP_OFFSET UNITYSDK_OFFSET(0x119038C0)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_NJENMGDKPML_OFFSET UNITYSDK_OFFSET(0x11903980)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x11901E10)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x119016E0)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x11900B30)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_OPENVISION_OFFSET UNITYSDK_OFFSET(0x11901E60)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_TRIGGERINTERACT_OFFSET UNITYSDK_OFFSET(0x119026B0)
-#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x119035B0)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_AIFACHNGGDL_OFFSET UNITYSDK_OFFSET(0x16E42BE0)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_AOJFHCBBCOH_OFFSET UNITYSDK_OFFSET(0x16E42C70)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_BCBHKDFADHH_OFFSET UNITYSDK_OFFSET(0x16E3FF00)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_CLOSEVISION_OFFSET UNITYSDK_OFFSET(0x16E41600)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_EBONMFANBGJ_OFFSET UNITYSDK_OFFSET(0x16E42C40)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_FLBMCCNKBME_OFFSET UNITYSDK_OFFSET(0x16E42CA0)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_FOGPMPFDPLG_OFFSET UNITYSDK_OFFSET(0x16E40AB0)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_FPLDLJDFIBE_OFFSET UNITYSDK_OFFSET(0x16E42D00)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_IFHILJIAJBK_OFFSET UNITYSDK_OFFSET(0x16E42D30)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x16E41D60)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_JOHNINFFMAO_OFFSET UNITYSDK_OFFSET(0x16E42B80)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_KCGBGNGIHPE_OFFSET UNITYSDK_OFFSET(0x16E42C10)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_LGEBHCIPFCJ_OFFSET UNITYSDK_OFFSET(0x16E42BB0)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_MKJKHODKOLB_OFFSET UNITYSDK_OFFSET(0x16E41DB0)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_NDEMMIKJODB_OFFSET UNITYSDK_OFFSET(0x16E40E20)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x16E41190)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x16E40A60)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16E3FEB0)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_OPENVISION_OFFSET UNITYSDK_OFFSET(0x16E411E0)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_PLIJLFKHPHB_OFFSET UNITYSDK_OFFSET(0x16E42CD0)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER_TRIGGERINTERACT_OFFSET UNITYSDK_OFFSET(0x16E41A30)
+#define MOLEMOLE_ETHEREYEINTERACTABLERENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x16E42930)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EtherEyeInteractableRenderer_TypeDefinitionIndex = 82668;
+	inline static constexpr unsigned int EtherEyeInteractableRenderer_TypeDefinitionIndex = 65187;
 
 	class EtherEyeInteractableRenderer : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::UnityEngine::Material** StaticGet_LPMKCIHIKOM()
+		static ::UnityEngine::Material** StaticGet_PNJFBCPIGDM()
 		{
-			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(EtherEyeInteractableRenderer_TypeDefinitionIndex)->GetStaticField(0x516E0);
+			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(EtherEyeInteractableRenderer_TypeDefinitionIndex)->GetStaticField(0x55080);
 		}
-		static ::UnityEngine::Material** StaticGet_BHEIJMNJAHL()
+		static ::UnityEngine::Material** StaticGet_CMLGKOHNOJE()
 		{
-			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(EtherEyeInteractableRenderer_TypeDefinitionIndex)->GetStaticField(0x516E8);
+			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(EtherEyeInteractableRenderer_TypeDefinitionIndex)->GetStaticField(0x55088);
 		}
-		static ::Foundation::AssetRequestHandle* StaticGet_FMMONJLPBCK()
+		static ::Foundation::AssetRequestHandle* StaticGet_EIFGHJEHFOG()
 		{
-			return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(EtherEyeInteractableRenderer_TypeDefinitionIndex)->GetStaticField(0x516F0);
+			return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(EtherEyeInteractableRenderer_TypeDefinitionIndex)->GetStaticField(0x55090);
 		}
-		static ::Foundation::AssetRequestHandle* StaticGet_ILHPMAPLAPP()
+		static ::Foundation::AssetRequestHandle* StaticGet_GOPAJPALEOK()
 		{
-			return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(EtherEyeInteractableRenderer_TypeDefinitionIndex)->GetStaticField(0x51710);
+			return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(EtherEyeInteractableRenderer_TypeDefinitionIndex)->GetStaticField(0x550B0);
 		}
-		// static const ::System::String* PJNJFACFJHP; // 0x0
-		::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* AEPONOJONAA; // 0x18
+		// static const ::System::String* NKIOEOEEBLF; // 0x0
+		::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* GGDALJNCDKN; // 0x18
 		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* SurfaceObject; // 0x20
-		::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* HAIJEIMBFGH; // 0x28
+		::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* CMDPOBFNGFM; // 0x28
 		::UnityEngine::Material* tempMat; // 0x30
 		::UnityEngine::Material* SurfaceTempMat; // 0x38
-		::System::Single FHFNKECFJJN; // 0x40
-		::System::Single JHGEILKCEJA; // 0x44
+		::System::Single DOHCCKAHKIO; // 0x40
+		::System::Single FPCOAPKCNNP; // 0x44
 		::System::Single openTransitionTime; // 0x48
 		::System::Single closeTransitionTime; // 0x4C
 		::System::Single triggerTransitionTime; // 0x50
@@ -75,12 +75,12 @@ namespace MoleMole
 		::UnityEngine::AnimationCurve* triggerCurve; // 0x68
 		::MoleMole::Config::EtherEyesObjectSize testObjectSize; // 0x70
 		::System::Byte _padding1[0x4];
-		::System::Collections::Generic::Dictionary_2<::MoleMole::Config::EtherEyesObjectSize, ::MoleMole::Config::EtherEyesInteractableVariationConfig*>* LNPNHBHCGKA; // 0x78
-		::System::Int32 DMCFIJLECBJ; // 0x80
-		::System::Int32 KBDFOMFPKNK; // 0x84
-		::System::Int32 KEBLLOMIKPA; // 0x88
-		::System::Int32 KCLMGOEHCBN; // 0x8C
-		::System::Int32 FKEBMGNBBLG; // 0x90
+		::System::Collections::Generic::Dictionary_2<::MoleMole::Config::EtherEyesObjectSize, ::MoleMole::Config::EtherEyesInteractableVariationConfig*>* KCAFMFFOIBP; // 0x78
+		::System::Int32 EIBOGENDKCK; // 0x80
+		::System::Int32 PEFGJEPOCIN; // 0x84
+		::System::Int32 IGLODALAKOL; // 0x88
+		::System::Int32 EBFJOMFPAOB; // 0x8C
+		::System::Int32 MIBAPMFKGIB; // 0x90
 
 		::System::Void _ctor()
 		{
@@ -112,9 +112,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_CLOSEVISION_OFFSET))(this);
 		}
 
-		::System::Void TriggerInteract(::System::Boolean NFLGOADHPJE)
+		::System::Void TriggerInteract(::System::Boolean PJHHMOLGOKA)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_TRIGGERINTERACT_OFFSET))(this, NFLGOADHPJE);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_TRIGGERINTERACT_OFFSET))(this, PJHHMOLGOKA);
 		}
 
 		::System::Void Initialize()
@@ -122,74 +122,74 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_INITIALIZE_OFFSET))(this);
 		}
 
-		::System::Single FKFBKAOIBHP()
+		::System::Void JOHNINFFMAO(::System::Single CLNKAKKJGIA)
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_FKFBKAOIBHP_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_JOHNINFFMAO_OFFSET))(this, CLNKAKKJGIA);
 		}
 
-		::System::Void GCPLFNDMHAO(::System::Single HAAEBCOBKFF)
+		::System::Single LGEBHCIPFCJ()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_GCPLFNDMHAO_OFFSET))(this, HAAEBCOBKFF);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_LGEBHCIPFCJ_OFFSET))(this);
 		}
 
-		::System::Void LBHNOFAOCKE()
+		::System::Single AIFACHNGGDL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_LBHNOFAOCKE_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_AIFACHNGGDL_OFFSET))(this);
 		}
 
-		::System::Void KLDFCFCEGBP(::System::Single HAAEBCOBKFF)
+		::System::Void BCBHKDFADHH()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_KLDFCFCEGBP_OFFSET))(this, HAAEBCOBKFF);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_BCBHKDFADHH_OFFSET))(this);
 		}
 
-		::System::Void MCPHAPCHKFC(::System::Single HAAEBCOBKFF)
+		::System::Void KCGBGNGIHPE(::System::Single CLNKAKKJGIA)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_MCPHAPCHKFC_OFFSET))(this, HAAEBCOBKFF);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_KCGBGNGIHPE_OFFSET))(this, CLNKAKKJGIA);
 		}
 
-		::System::Single NELEHMEMKPP()
+		::System::Single EBONMFANBGJ()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_NELEHMEMKPP_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_EBONMFANBGJ_OFFSET))(this);
 		}
 
-		::System::Void JCBFLKNNEJP(::System::Single HAAEBCOBKFF)
+		::System::Void MKJKHODKOLB()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_JCBFLKNNEJP_OFFSET))(this, HAAEBCOBKFF);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_MKJKHODKOLB_OFFSET))(this);
 		}
 
-		::System::Void GOEPAGKOHNI()
+		::System::Void AOJFHCBBCOH(::System::Single CLNKAKKJGIA)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_GOEPAGKOHNI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_AOJFHCBBCOH_OFFSET))(this, CLNKAKKJGIA);
 		}
 
-		::System::Single HJFJLKNCHCB()
+		::System::Void FOGPMPFDPLG()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_HJFJLKNCHCB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_FOGPMPFDPLG_OFFSET))(this);
 		}
 
-		::System::Void KNFAEFJIKLO()
+		::System::Void NDEMMIKJODB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_KNFAEFJIKLO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_NDEMMIKJODB_OFFSET))(this);
 		}
 
-		::System::Void KKGLDGPHLNF(::System::Single HAAEBCOBKFF)
+		::System::Void FLBMCCNKBME(::System::Single CLNKAKKJGIA)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_KKGLDGPHLNF_OFFSET))(this, HAAEBCOBKFF);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_FLBMCCNKBME_OFFSET))(this, CLNKAKKJGIA);
 		}
 
-		::System::Single NJENMGDKPML()
+		::System::Single PLIJLFKHPHB()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_NJENMGDKPML_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_PLIJLFKHPHB_OFFSET))(this);
 		}
 
-		::System::Void LELPCPOGICN()
+		::System::Void FPLDLJDFIBE(::System::Single CLNKAKKJGIA)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_LELPCPOGICN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_FPLDLJDFIBE_OFFSET))(this, CLNKAKKJGIA);
 		}
 
-		::System::Single BOJKIMLHJOO()
+		::System::Single IFHILJIAJBK()
 		{
-			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_BOJKIMLHJOO_OFFSET))(this);
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ETHEREYEINTERACTABLERENDERER_IFHILJIAJBK_OFFSET))(this);
 		}
 	};
 }

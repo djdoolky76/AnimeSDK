@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIROLETRUSTTASKROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18EEF320)
+#define MOLEMOLE_UIROLETRUSTTASKROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5F4610)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleTrustTaskRowWidgetController_Data_TypeDefinitionIndex = 87877;
+	inline static constexpr unsigned int UIRoleTrustTaskRowWidgetController_Data_TypeDefinitionIndex = 41523;
 
 	class UIRoleTrustTaskRowWidgetController_Data : public ::System::Object
 	{

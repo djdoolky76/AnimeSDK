@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYOEMOTION_BASESHAPE_GETELEMENTNAME_OFFSET UNITYSDK_OFFSET(0x1D578F40)
-#define MIHOYOEMOTION_BASESHAPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D578FD0)
+#define MIHOYOEMOTION_BASESHAPE_GETELEMENTNAME_OFFSET UNITYSDK_OFFSET(0x1EB61E70)
+#define MIHOYOEMOTION_BASESHAPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB61F00)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int BaseShape_TypeDefinitionIndex = 37981;
+	inline static constexpr unsigned int BaseShape_TypeDefinitionIndex = 38996;
 
 	class BaseShape : public ::System::Object
 	{

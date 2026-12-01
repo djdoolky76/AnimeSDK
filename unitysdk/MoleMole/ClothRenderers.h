@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CLOTHRENDERERS__CTOR_OFFSET UNITYSDK_OFFSET(0xFFC4080)
+#define MOLEMOLE_CLOTHRENDERERS__CTOR_OFFSET UNITYSDK_OFFSET(0x1086CB50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ClothRenderers_TypeDefinitionIndex = 66043;
+	inline static constexpr unsigned int ClothRenderers_TypeDefinitionIndex = 80759;
 
 	class ClothRenderers : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 namespace MoleMole { class UIWorkBenchInformation02PageController; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIWORKBENCHINFORMATIONSCROLLITEMWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1564BCD0)
-#define MOLEMOLE_UIWORKBENCHINFORMATIONSCROLLITEMWIDGETCONTROLLER___C__DISPLAYCLASS7_0__ONGAMEPADMODULESELECTINDEX_B__0_OFFSET UNITYSDK_OFFSET(0x1564C250)
+#define MOLEMOLE_UIWORKBENCHINFORMATIONSCROLLITEMWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12B5BF10)
+#define MOLEMOLE_UIWORKBENCHINFORMATIONSCROLLITEMWIDGETCONTROLLER___C__DISPLAYCLASS7_0__ONGAMEPADMODULESELECTINDEX_B__0_OFFSET UNITYSDK_OFFSET(0x12B5C490)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWorkBenchInformationScrollItemWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 67558;
+	inline static constexpr unsigned int UIWorkBenchInformationScrollItemWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 75854;
 
 	class UIWorkBenchInformationScrollItemWidgetController___c__DisplayClass7_0 : public ::System::Object
 	{

@@ -7,16 +7,16 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_BPMKEKLABAP_OFFSET UNITYSDK_OFFSET(0x18823200)
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x18822C20)
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_FOGCDIKKMKP_OFFSET UNITYSDK_OFFSET(0x188229F0)
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_PAUSEBYLOGIC_OFFSET UNITYSDK_OFFSET(0x18822980)
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_RESUMEBYLOGIC_OFFSET UNITYSDK_OFFSET(0x18822BB0)
-#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x18823190)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1481D330)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_ENKIBHFLBHK_OFFSET UNITYSDK_OFFSET(0x1481D100)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_LDMGLCBKOKA_OFFSET UNITYSDK_OFFSET(0x1481D910)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_PAUSEBYLOGIC_OFFSET UNITYSDK_OFFSET(0x1481D090)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_RESUMEBYLOGIC_OFFSET UNITYSDK_OFFSET(0x1481D2C0)
+#define MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1481D8A0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int ChatPlusDialogTrack_TypeDefinitionIndex = 50128;
+	inline static constexpr unsigned int ChatPlusDialogTrack_TypeDefinitionIndex = 83760;
 
 	class ChatPlusDialogTrack : public ::UnityEngine::Timeline::TrackAsset
 	{
@@ -32,29 +32,29 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK__CTOR_OFFSET))(this);
 		}
 
-		::System::Void PauseByLogic(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN)
+		::System::Void PauseByLogic(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_PAUSEBYLOGIC_OFFSET))(this, MHPNGBGGMMN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_PAUSEBYLOGIC_OFFSET))(this, EEMMJIIDEIO);
 		}
 
-		::System::Void ResumeByLogic(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN)
+		::System::Void ResumeByLogic(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_RESUMEBYLOGIC_OFFSET))(this, MHPNGBGGMMN);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_RESUMEBYLOGIC_OFFSET))(this, EEMMJIIDEIO);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* JEIDPPCEHLD, ::UnityEngine::Timeline::TimelineClip* PHGBOCIDLEI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* NNMAMNEJJAL, ::UnityEngine::Timeline::TimelineClip* JBDHCNJNCPL)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::UnityEngine::Timeline::TimelineClip*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, JEIDPPCEHLD, PHGBOCIDLEI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::UnityEngine::Timeline::TimelineClip*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, NNMAMNEJJAL, JBDHCNJNCPL);
 		}
 
-		::System::Void FOGCDIKKMKP(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::System::Boolean NOLBECKFLEK)
+		::System::Void ENKIBHFLBHK(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::System::Boolean KBCEGGCLPDG)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_FOGCDIKKMKP_OFFSET))(this, MHPNGBGGMMN, NOLBECKFLEK);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_ENKIBHFLBHK_OFFSET))(this, EEMMJIIDEIO, KBCEGGCLPDG);
 		}
 
-		::UnityEngine::Playables::Playable BPMKEKLABAP(::UnityEngine::Playables::PlayableGraph MIALFKCCCPI, ::UnityEngine::GameObject* KMGKAIDEIBA, ::UnityEngine::Timeline::TimelineClip* FDHMCIFPNCK)
+		::UnityEngine::Playables::Playable LDMGLCBKOKA(::UnityEngine::Playables::PlayableGraph JHCNJMPAMGC, ::UnityEngine::GameObject* HKHKMBJKEBI, ::UnityEngine::Timeline::TimelineClip* JCDFFNBNOJL)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::UnityEngine::Timeline::TimelineClip*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_BPMKEKLABAP_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA, FDHMCIFPNCK);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::UnityEngine::Timeline::TimelineClip*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CHATPLUSDIALOGTRACK_LDMGLCBKOKA_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
 		}
 	};
 }

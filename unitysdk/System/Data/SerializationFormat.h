@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int SerializationFormat_TypeDefinitionIndex = 37264;
+	inline static constexpr unsigned int SerializationFormat_TypeDefinitionIndex = 38182;
 
 	enum class SerializationFormat : ::System::Int32
 	{

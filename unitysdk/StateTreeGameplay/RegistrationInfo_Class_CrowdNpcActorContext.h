@@ -7,24 +7,24 @@ namespace UnrealTypes { class Class; }
 namespace UnrealTypes { class ClassParams; }
 namespace UnrealTypes { class Object; }
 
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT_CONSTRUCTOR_OFFSET UNITYSDK_OFFSET(0x1A80A790)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1A80A940)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A80A7E0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT_CONSTRUCTOR_OFFSET UNITYSDK_OFFSET(0x13140440)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x131405F0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_CROWDNPCACTORCONTEXT__CCTOR_OFFSET UNITYSDK_OFFSET(0x13140490)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int RegistrationInfo_Class_CrowdNpcActorContext_TypeDefinitionIndex = 91307;
+	inline static constexpr unsigned int RegistrationInfo_Class_CrowdNpcActorContext_TypeDefinitionIndex = 91966;
 
 	class RegistrationInfo_Class_CrowdNpcActorContext : public ::System::Object
 	{
 	public:
 		static ::UnrealTypes::Class** StaticGet_Class()
 		{
-			return (::UnrealTypes::Class**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_CrowdNpcActorContext_TypeDefinitionIndex)->GetStaticField(0x3D0B0);
+			return (::UnrealTypes::Class**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_CrowdNpcActorContext_TypeDefinitionIndex)->GetStaticField(0x401C0);
 		}
 		static ::UnrealTypes::ClassParams** StaticGet_ClassParams()
 		{
-			return (::UnrealTypes::ClassParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_CrowdNpcActorContext_TypeDefinitionIndex)->GetStaticField(0x3D0B8);
+			return (::UnrealTypes::ClassParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_CrowdNpcActorContext_TypeDefinitionIndex)->GetStaticField(0x401C8);
 		}
 
 		static ::System::Void _cctor()

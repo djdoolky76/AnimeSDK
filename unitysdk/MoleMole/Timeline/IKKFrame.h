@@ -10,32 +10,32 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Reflection { class FieldInfo; }
 namespace UnityEngine::Playables { class PlayableBehaviour; }
 
-#define MOLEMOLE_TIMELINE_IKKFRAME_FEFBINGMDJO_OFFSET UNITYSDK_OFFSET(0x13F26F90)
-#define MOLEMOLE_TIMELINE_IKKFRAME_FFLMNPDOIOI_OFFSET UNITYSDK_OFFSET(0x13F26F80)
-#define MOLEMOLE_TIMELINE_IKKFRAME_GET_FRAMETYPES_OFFSET UNITYSDK_OFFSET(0x13F25E60)
-#define MOLEMOLE_TIMELINE_IKKFRAME_GET_TRACKNAME_OFFSET UNITYSDK_OFFSET(0x13F25EC0)
-#define MOLEMOLE_TIMELINE_IKKFRAME_INITPROPERTIES_OFFSET UNITYSDK_OFFSET(0x13F262F0)
-#define MOLEMOLE_TIMELINE_IKKFRAME_MBGFILGDEKE_OFFSET UNITYSDK_OFFSET(0x13F26F60)
-#define MOLEMOLE_TIMELINE_IKKFRAME_OFHEMMKIKHM_OFFSET UNITYSDK_OFFSET(0x13F26F70)
-#define MOLEMOLE_TIMELINE_IKKFRAME_RECORDERUNKFRAMEPROPERTY_OFFSET UNITYSDK_OFFSET(0x13F26A60)
-#define MOLEMOLE_TIMELINE_IKKFRAME_UNKFRAMEPROPERTY_OFFSET UNITYSDK_OFFSET(0x13F26A00)
-#define MOLEMOLE_TIMELINE_IKKFRAME__CCTOR_OFFSET UNITYSDK_OFFSET(0x13F26DE0)
-#define MOLEMOLE_TIMELINE_IKKFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x13F26D80)
+#define MOLEMOLE_TIMELINE_IKKFRAME_DLGMEJAFADD_OFFSET UNITYSDK_OFFSET(0x1C48E370)
+#define MOLEMOLE_TIMELINE_IKKFRAME_GET_FRAMETYPES_OFFSET UNITYSDK_OFFSET(0x1C48D270)
+#define MOLEMOLE_TIMELINE_IKKFRAME_GET_TRACKNAME_OFFSET UNITYSDK_OFFSET(0x1C48D2D0)
+#define MOLEMOLE_TIMELINE_IKKFRAME_IIFDPEFEPHB_OFFSET UNITYSDK_OFFSET(0x1C48E380)
+#define MOLEMOLE_TIMELINE_IKKFRAME_INITPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1C48D700)
+#define MOLEMOLE_TIMELINE_IKKFRAME_JLGPOENHMAM_OFFSET UNITYSDK_OFFSET(0x1C48E3A0)
+#define MOLEMOLE_TIMELINE_IKKFRAME_LBGLDPHOMFP_OFFSET UNITYSDK_OFFSET(0x1C48E390)
+#define MOLEMOLE_TIMELINE_IKKFRAME_RECORDERUNKFRAMEPROPERTY_OFFSET UNITYSDK_OFFSET(0x1C48DE70)
+#define MOLEMOLE_TIMELINE_IKKFRAME_UNKFRAMEPROPERTY_OFFSET UNITYSDK_OFFSET(0x1C48DE10)
+#define MOLEMOLE_TIMELINE_IKKFRAME__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C48E1F0)
+#define MOLEMOLE_TIMELINE_IKKFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1C48E190)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int IKKFrame_TypeDefinitionIndex = 73858;
+	inline static constexpr unsigned int IKKFrame_TypeDefinitionIndex = 40045;
 
 	class IKKFrame : public ::UnityEngine::Timeline::TimelineFrame
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::FieldInfo*>*>** StaticGet__propertyInfoDic()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::FieldInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(IKKFrame_TypeDefinitionIndex)->GetStaticField(0x4AA80);
-		}
 		static ::System::Collections::Generic::List_1<::System::Type*>** StaticGet__cachedFrameTypes()
 		{
-			return (::System::Collections::Generic::List_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(IKKFrame_TypeDefinitionIndex)->GetStaticField(0x4AA88);
+			return (::System::Collections::Generic::List_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(IKKFrame_TypeDefinitionIndex)->GetStaticField(0x499F0);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::FieldInfo*>*>** StaticGet__propertyInfoDic()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::FieldInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(IKKFrame_TypeDefinitionIndex)->GetStaticField(0x499F8);
 		}
 
 		::System::Void _ctor()
@@ -58,39 +58,39 @@ namespace MoleMole::Timeline
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_GET_TRACKNAME_OFFSET))(this);
 		}
 
-		::System::Void InitProperties(::System::Int32 OIKPHDGHNOC, ::UnityEngine::Playables::PlayableBehaviour* NGBJILOKGCG)
+		::System::Void InitProperties(::System::Int32 APEDIOPACFI, ::UnityEngine::Playables::PlayableBehaviour* HOIBCEEBKGJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::Playables::PlayableBehaviour*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_INITPROPERTIES_OFFSET))(this, OIKPHDGHNOC, NGBJILOKGCG);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::Playables::PlayableBehaviour*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_INITPROPERTIES_OFFSET))(this, APEDIOPACFI, HOIBCEEBKGJ);
 		}
 
-		::System::Boolean UnKFrameProperty(::System::Type* LCBNOCKOKMD, ::System::String* HIAIKHDFCLN, ::System::Single EEKENHBPKGO)
+		::System::Boolean UnKFrameProperty(::System::Type* LCMFNIEKHII, ::System::String* NEMKIJAJPDC, ::System::Single HPMPJDFOHEE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Type*, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_UNKFRAMEPROPERTY_OFFSET))(this, LCBNOCKOKMD, HIAIKHDFCLN, EEKENHBPKGO);
+			return ((::System::Boolean(*)(::PVOID, ::System::Type*, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_UNKFRAMEPROPERTY_OFFSET))(this, LCMFNIEKHII, NEMKIJAJPDC, HPMPJDFOHEE);
 		}
 
-		::System::Void RecorderUnKFrameProperty(::System::Type* EEMBGFHMKKK, ::System::String* HIAIKHDFCLN, ::UnityEngine::Timeline::KFrameFieldType PGBEMEPAPLD, ::System::Single EGEGIMGMJHN)
+		::System::Void RecorderUnKFrameProperty(::System::Type* PGMDIOGJINB, ::System::String* NEMKIJAJPDC, ::UnityEngine::Timeline::KFrameFieldType KCCDCCCDKCA, ::System::Single HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Type*, ::System::String*, ::UnityEngine::Timeline::KFrameFieldType, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_RECORDERUNKFRAMEPROPERTY_OFFSET))(this, EEMBGFHMKKK, HIAIKHDFCLN, PGBEMEPAPLD, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Type*, ::System::String*, ::UnityEngine::Timeline::KFrameFieldType, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_RECORDERUNKFRAMEPROPERTY_OFFSET))(this, PGMDIOGJINB, NEMKIJAJPDC, KCCDCCCDKCA, HNKPIJBBEMN);
 		}
 
-		::System::String* MBGFILGDEKE()
+		::System::Boolean DLGMEJAFADD(::System::Type* JHCNJMPAMGC, ::System::String* HKHKMBJKEBI, ::System::Single JCDFFNBNOJL)
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_MBGFILGDEKE_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::System::Type*, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_DLGMEJAFADD_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
 		}
 
-		::System::Void OFHEMMKIKHM(::System::Int32 MIALFKCCCPI, ::UnityEngine::Playables::PlayableBehaviour* KMGKAIDEIBA)
+		::System::Void IIFDPEFEPHB(::System::Type* JHCNJMPAMGC, ::System::String* HKHKMBJKEBI, ::UnityEngine::Timeline::KFrameFieldType JCDFFNBNOJL, ::System::Single KCKPGINALFP)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::Playables::PlayableBehaviour*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_OFHEMMKIKHM_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Void(*)(::PVOID, ::System::Type*, ::System::String*, ::UnityEngine::Timeline::KFrameFieldType, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_IIFDPEFEPHB_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL, KCKPGINALFP);
 		}
 
-		::System::Boolean FFLMNPDOIOI(::System::Type* MIALFKCCCPI, ::System::String* KMGKAIDEIBA, ::System::Single FDHMCIFPNCK)
+		::System::String* LBGLDPHOMFP()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Type*, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_FFLMNPDOIOI_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA, FDHMCIFPNCK);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_LBGLDPHOMFP_OFFSET))(this);
 		}
 
-		::System::Void FEFBINGMDJO(::System::Type* MIALFKCCCPI, ::System::String* KMGKAIDEIBA, ::UnityEngine::Timeline::KFrameFieldType FDHMCIFPNCK, ::System::Single MPBJAGIKPJM)
+		::System::Void JLGPOENHMAM(::System::Int32 JHCNJMPAMGC, ::UnityEngine::Playables::PlayableBehaviour* HKHKMBJKEBI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Type*, ::System::String*, ::UnityEngine::Timeline::KFrameFieldType, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_FEFBINGMDJO_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA, FDHMCIFPNCK, MPBJAGIKPJM);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::UnityEngine::Playables::PlayableBehaviour*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_IKKFRAME_JLGPOENHMAM_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 	};
 }

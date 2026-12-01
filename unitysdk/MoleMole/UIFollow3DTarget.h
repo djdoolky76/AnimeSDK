@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_UIFOLLOW3DTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x16ECFF60)
+#define MOLEMOLE_UIFOLLOW3DTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x19479680)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFollow3DTarget_TypeDefinitionIndex = 92954;
+	inline static constexpr unsigned int UIFollow3DTarget_TypeDefinitionIndex = 57051;
 
 	class UIFollow3DTarget : public ::UnityEngine::MonoBehaviour
 	{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int CastHelper_1_TypeDefinitionIndex = 5336;
+	inline static constexpr unsigned int CastHelper_1_TypeDefinitionIndex = 5338;
 
 	template <typename T>
 	struct alignas(8) CastHelper_1

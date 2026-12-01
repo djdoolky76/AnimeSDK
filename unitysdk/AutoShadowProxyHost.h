@@ -4,10 +4,10 @@
 
 namespace UnityEngine { class Mesh; }
 
-#define AUTOSHADOWPROXYHOST_START_OFFSET UNITYSDK_OFFSET(0x14C28940)
-#define AUTOSHADOWPROXYHOST__CTOR_OFFSET UNITYSDK_OFFSET(0x14C28A10)
+#define AUTOSHADOWPROXYHOST_START_OFFSET UNITYSDK_OFFSET(0x1D1539F0)
+#define AUTOSHADOWPROXYHOST__CTOR_OFFSET UNITYSDK_OFFSET(0x1D153AC0)
 
-inline static constexpr unsigned int AutoShadowProxyHost_TypeDefinitionIndex = 86820;
+inline static constexpr unsigned int AutoShadowProxyHost_TypeDefinitionIndex = 89818;
 
 class AutoShadowProxyHost : public ::UnityEngine::MonoBehaviour
 {

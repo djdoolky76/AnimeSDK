@@ -5,12 +5,12 @@
 namespace MoleMole { class MovingWallConfig; }
 namespace System { class Action; }
 
-#define MOLEMOLE_MOVINGWALLCONFIG___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x139FCEC0)
-#define MOLEMOLE_MOVINGWALLCONFIG___C__DISPLAYCLASS2_0__RELOADFROMFILE_G__LOADCALLBACK_0_OFFSET UNITYSDK_OFFSET(0x139FCED0)
+#define MOLEMOLE_MOVINGWALLCONFIG___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1726C8F0)
+#define MOLEMOLE_MOVINGWALLCONFIG___C__DISPLAYCLASS2_0__RELOADFROMFILE_G__LOADCALLBACK_0_OFFSET UNITYSDK_OFFSET(0x1726C900)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MovingWallConfig___c__DisplayClass2_0_TypeDefinitionIndex = 83413;
+	inline static constexpr unsigned int MovingWallConfig___c__DisplayClass2_0_TypeDefinitionIndex = 41789;
 
 	class MovingWallConfig___c__DisplayClass2_0 : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 namespace MoleMole { class UIAbyssS2RewardDialogPageController; }
 namespace MoleMole { class UIControllerContextBase; }
 
-#define MOLEMOLE_UIABYSSS2REWARDDIALOGPAGECONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1145E0)
-#define MOLEMOLE_UIABYSSS2REWARDDIALOGPAGECONTROLLER___C__DISPLAYCLASS16_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x1A1145F0)
+#define MOLEMOLE_UIABYSSS2REWARDDIALOGPAGECONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B15A940)
+#define MOLEMOLE_UIABYSSS2REWARDDIALOGPAGECONTROLLER___C__DISPLAYCLASS16_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x1B15A950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2RewardDialogPageController___c__DisplayClass16_0_TypeDefinitionIndex = 79359;
+	inline static constexpr unsigned int UIAbyssS2RewardDialogPageController___c__DisplayClass16_0_TypeDefinitionIndex = 50190;
 
 	class UIAbyssS2RewardDialogPageController___c__DisplayClass16_0 : public ::System::Object
 	{

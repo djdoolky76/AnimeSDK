@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class JIGODLIKGDA_HOMEILOCFGI;
+class OHNNNBAIANO_GMLCPFJCGFG;
 
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS355_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18E6EFA0)
-#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS355_0__SHOWHOLLOWTIPSINTERNAL_G__SENDTIPSWIDGETCLOSE_0_OFFSET UNITYSDK_OFFSET(0x18E6EFB0)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS355_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0A9840)
+#define MOLEMOLE_UIHOLLOWMAINPAGECONTROLLER___C__DISPLAYCLASS355_0__SHOWHOLLOWTIPSINTERNAL_G__SENDTIPSWIDGETCLOSE_0_OFFSET UNITYSDK_OFFSET(0x1C0A9850)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainPageController___c__DisplayClass355_0_TypeDefinitionIndex = 84627;
+	inline static constexpr unsigned int UIHollowMainPageController___c__DisplayClass355_0_TypeDefinitionIndex = 71920;
 
 	class UIHollowMainPageController___c__DisplayClass355_0 : public ::System::Object
 	{
 	public:
-		::JIGODLIKGDA_HOMEILOCFGI* result; // 0x10
+		::OHNNNBAIANO_GMLCPFJCGFG* result; // 0x10
 
 		::System::Void _ctor()
 		{

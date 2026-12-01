@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int GarbageFreeIterators_ListIterator_1_TypeDefinitionIndex = 7628;
+	inline static constexpr unsigned int GarbageFreeIterators_ListIterator_1_TypeDefinitionIndex = 7633;
 
 	template <typename T>
 	struct alignas(8) GarbageFreeIterators_ListIterator_1

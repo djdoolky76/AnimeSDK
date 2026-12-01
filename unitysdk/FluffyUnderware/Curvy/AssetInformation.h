@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int AssetInformation_TypeDefinitionIndex = 37500;
+	inline static constexpr unsigned int AssetInformation_TypeDefinitionIndex = 38612;
 
 	class AssetInformation : public ::System::Object
 	{

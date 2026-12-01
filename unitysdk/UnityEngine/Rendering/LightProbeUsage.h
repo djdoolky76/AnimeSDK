@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int LightProbeUsage_TypeDefinitionIndex = 6204;
+	inline static constexpr unsigned int LightProbeUsage_TypeDefinitionIndex = 6207;
 
 	enum class LightProbeUsage : ::System::Int32
 	{

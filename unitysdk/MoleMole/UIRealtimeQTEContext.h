@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIREALTIMEQTECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x147FCFE0)
+#define MOLEMOLE_UIREALTIMEQTECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18215200)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRealtimeQTEContext_TypeDefinitionIndex = 83102;
+	inline static constexpr unsigned int UIRealtimeQTEContext_TypeDefinitionIndex = 49216;
 
 	class UIRealtimeQTEContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -4,7 +4,7 @@
 
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-inline static constexpr unsigned int LockFreeWorkerPool_1_Task_TypeDefinitionIndex = 38087;
+inline static constexpr unsigned int LockFreeWorkerPool_1_Task_TypeDefinitionIndex = 39007;
 
 template <typename T>
 class LockFreeWorkerPool_1_Task : public ::System::Object

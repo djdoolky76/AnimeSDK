@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int GameManager_1_TypeDefinitionIndex = 7926;
+	inline static constexpr unsigned int GameManager_1_TypeDefinitionIndex = 7888;
 
 	template <typename T>
 	class GameManager_1

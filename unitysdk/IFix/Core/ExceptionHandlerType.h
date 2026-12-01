@@ -3,7 +3,7 @@
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int ExceptionHandlerType_TypeDefinitionIndex = 6947;
+	inline static constexpr unsigned int ExceptionHandlerType_TypeDefinitionIndex = 6950;
 
 	enum class ExceptionHandlerType : ::System::Int32
 	{

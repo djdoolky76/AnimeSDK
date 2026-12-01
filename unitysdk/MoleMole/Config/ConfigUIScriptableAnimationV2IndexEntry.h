@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigUIScriptableAnimationV2IndexEntry_TypeDefinitionIndex = 48483;
+	inline static constexpr unsigned int ConfigUIScriptableAnimationV2IndexEntry_TypeDefinitionIndex = 44328;
 
 	struct alignas(8) ConfigUIScriptableAnimationV2IndexEntry
 	{

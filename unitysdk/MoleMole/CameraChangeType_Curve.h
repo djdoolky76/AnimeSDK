@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CAMERACHANGETYPE_CURVE__CTOR_OFFSET UNITYSDK_OFFSET(0xFFB5DE0)
+#define MOLEMOLE_CAMERACHANGETYPE_CURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1085B350)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraChangeType_Curve_TypeDefinitionIndex = 87627;
+	inline static constexpr unsigned int CameraChangeType_Curve_TypeDefinitionIndex = 44028;
 
 	class CameraChangeType_Curve : public ::MoleMole::CameraChangeType
 	{

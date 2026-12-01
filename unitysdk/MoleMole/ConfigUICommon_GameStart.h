@@ -19,12 +19,12 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Texture2D; }
 
-#define MOLEMOLE_CONFIGUICOMMON_GAMESTART_GET_CURVEDATAINFO_OFFSET UNITYSDK_OFFSET(0x1CD14F00)
-#define MOLEMOLE_CONFIGUICOMMON_GAMESTART__CTOR_OFFSET UNITYSDK_OFFSET(0x1CD15150)
+#define MOLEMOLE_CONFIGUICOMMON_GAMESTART_GET_CURVEDATAINFO_OFFSET UNITYSDK_OFFSET(0x1E1B67B0)
+#define MOLEMOLE_CONFIGUICOMMON_GAMESTART__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1B6A00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICommon_GameStart_TypeDefinitionIndex = 41879;
+	inline static constexpr unsigned int ConfigUICommon_GameStart_TypeDefinitionIndex = 56060;
 
 	class ConfigUICommon_GameStart : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_BATTLE_CURVYSPLINEEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x11E66CA0)
+#define MOLEMOLE_BATTLE_CURVYSPLINEEXTENSION__CTOR_OFFSET UNITYSDK_OFFSET(0x13634CB0)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int CurvySplineExtension_TypeDefinitionIndex = 71855;
+	inline static constexpr unsigned int CurvySplineExtension_TypeDefinitionIndex = 76035;
 
 	class CurvySplineExtension : public ::UnityEngine::MonoBehaviour
 	{

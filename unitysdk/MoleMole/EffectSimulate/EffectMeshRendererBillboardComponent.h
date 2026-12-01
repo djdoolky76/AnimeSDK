@@ -1,27 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/EffectSimulate/EffectMeshRendererBillboardComponent_CBHPLKFHKLC.h"
-#include "unitysdk/MoleMole/EffectSimulate/EffectMeshRendererBillboardComponent_DEJICOKEIOM.h"
+#include "unitysdk/MoleMole/EffectSimulate/EffectMeshRendererBillboardComponent_JENGOEABFOE.h"
+#include "unitysdk/MoleMole/EffectSimulate/EffectMeshRendererBillboardComponent_LAJKEDPDPCJ.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
 namespace UnityEngine { class Camera; }
 
-#define MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_DOBILLBOARD_OFFSET UNITYSDK_OFFSET(0x142E9800)
-#define MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x142E9440)
-#define MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x142E92B0)
-#define MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_ONPOSTSIMULATIONUPDATE_OFFSET UNITYSDK_OFFSET(0x142E95D0)
-#define MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x142E9E30)
+#define MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_DOBILLBOARD_OFFSET UNITYSDK_OFFSET(0x1314F560)
+#define MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1314F1A0)
+#define MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1314F010)
+#define MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_ONPOSTSIMULATIONUPDATE_OFFSET UNITYSDK_OFFSET(0x1314F330)
+#define MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1314FB90)
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int EffectMeshRendererBillboardComponent_TypeDefinitionIndex = 73869;
+	inline static constexpr unsigned int EffectMeshRendererBillboardComponent_TypeDefinitionIndex = 94159;
 
 	class EffectMeshRendererBillboardComponent : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::MoleMole::EffectSimulate::EffectMeshRendererBillboardComponent_DEJICOKEIOM billboardMode; // 0x18
+		::MoleMole::EffectSimulate::EffectMeshRendererBillboardComponent_LAJKEDPDPCJ billboardMode; // 0x18
 		::System::Single rotZ; // 0x1C
-		::MoleMole::EffectSimulate::EffectMeshRendererBillboardComponent_CBHPLKFHKLC Stretched_lockAxis; // 0x20
+		::MoleMole::EffectSimulate::EffectMeshRendererBillboardComponent_JENGOEABFOE Stretched_lockAxis; // 0x20
 		::System::Single Stretched_angleOffset; // 0x24
 
 		::System::Void _ctor()
@@ -44,9 +44,9 @@ namespace MoleMole::EffectSimulate
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_ONPOSTSIMULATIONUPDATE_OFFSET))(this);
 		}
 
-		::System::Void DoBillboard(::UnityEngine::Camera* KONLMDBCDCK)
+		::System::Void DoBillboard(::UnityEngine::Camera* LPCGOFLANME)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Camera*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_DOBILLBOARD_OFFSET))(this, KONLMDBCDCK);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Camera*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_EFFECTMESHRENDERERBILLBOARDCOMPONENT_DOBILLBOARD_OFFSET))(this, LPCGOFLANME);
 		}
 	};
 }

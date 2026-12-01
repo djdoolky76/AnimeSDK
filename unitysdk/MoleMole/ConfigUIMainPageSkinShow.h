@@ -5,11 +5,11 @@
 namespace MoleMole { class ConfigUIMainPageSkinShowItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGUIMAINPAGESKINSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1B456680)
+#define MOLEMOLE_CONFIGUIMAINPAGESKINSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCB0B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIMainPageSkinShow_TypeDefinitionIndex = 50576;
+	inline static constexpr unsigned int ConfigUIMainPageSkinShow_TypeDefinitionIndex = 55671;
 
 	class ConfigUIMainPageSkinShow : public ::Foundation::MihoyoSerializedScriptableObject
 	{

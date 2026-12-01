@@ -5,11 +5,11 @@
 namespace ParadoxNotion { class DynamicParameterDefinition; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FLOWCANVAS_MACROS_MACRO_DERIVEDSERIALIZATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF86590)
+#define FLOWCANVAS_MACROS_MACRO_DERIVEDSERIALIZATIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x20626B70)
 
 namespace FlowCanvas::Macros
 {
-	inline static constexpr unsigned int Macro_DerivedSerializationData_TypeDefinitionIndex = 30229;
+	inline static constexpr unsigned int Macro_DerivedSerializationData_TypeDefinitionIndex = 31354;
 
 	class Macro_DerivedSerializationData : public ::System::Object
 	{

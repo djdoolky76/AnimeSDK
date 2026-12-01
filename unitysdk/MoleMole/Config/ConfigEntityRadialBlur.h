@@ -10,72 +10,72 @@ namespace MoleMole::Config { class ScreenEffectBool; }
 namespace MoleMole::Config { class ScreenEffectFloat; }
 namespace MoleMole::Config { class ScreenEffectVector2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETBLOOMMODERADIUSADD_OFFSET UNITYSDK_OFFSET(0x131E3320)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETBLOOMMODESAMPLECOUNTADD_OFFSET UNITYSDK_OFFSET(0x131E33A0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETCANBEDISABLEDBYGLOBALCONFIG_OFFSET UNITYSDK_OFFSET(0x131E3230)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETCENTERPOSITION_OFFSET UNITYSDK_OFFSET(0x131E2D40)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETCIRCLERANGE_OFFSET UNITYSDK_OFFSET(0x131E2EC0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETDOWNSAMPLELEVEL_OFFSET UNITYSDK_OFFSET(0x131E2B70)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETFORCEACTIVEOVERLAYDISTORTION_OFFSET UNITYSDK_OFFSET(0x131E2F40)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETGLARECENTERFADERANGE_OFFSET UNITYSDK_OFFSET(0x131E3130)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETGLAREFADESHAPERATIO_OFFSET UNITYSDK_OFFSET(0x131E31B0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETGLAREINTENSITY_OFFSET UNITYSDK_OFFSET(0x131E3030)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETGLARETHRESHOLD_OFFSET UNITYSDK_OFFSET(0x131E30B0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETNOISESCALE_OFFSET UNITYSDK_OFFSET(0x131E32A0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETRADIUS_OFFSET UNITYSDK_OFFSET(0x131E2CC0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETRANGERATIO_OFFSET UNITYSDK_OFFSET(0x131E3420)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETSAMPLECOUNT_OFFSET UNITYSDK_OFFSET(0x131E2C50)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETSAMPLEDISTANCEMODE_OFFSET UNITYSDK_OFFSET(0x131E2BE0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETTHRESHOLD_OFFSET UNITYSDK_OFFSET(0x131E2DC0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETUSEBLOOMMODE_OFFSET UNITYSDK_OFFSET(0x131E2FB0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETUSECIRCLERANGE_OFFSET UNITYSDK_OFFSET(0x131E2E40)
-#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x131E34A0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETBLOOMMODERADIUSADD_OFFSET UNITYSDK_OFFSET(0x14530840)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETBLOOMMODESAMPLECOUNTADD_OFFSET UNITYSDK_OFFSET(0x145308C0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETCANBEDISABLEDBYGLOBALCONFIG_OFFSET UNITYSDK_OFFSET(0x14530750)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETCENTERPOSITION_OFFSET UNITYSDK_OFFSET(0x14530260)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETCIRCLERANGE_OFFSET UNITYSDK_OFFSET(0x145303E0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETDOWNSAMPLELEVEL_OFFSET UNITYSDK_OFFSET(0x14530090)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETFORCEACTIVEOVERLAYDISTORTION_OFFSET UNITYSDK_OFFSET(0x14530460)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETGLARECENTERFADERANGE_OFFSET UNITYSDK_OFFSET(0x14530650)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETGLAREFADESHAPERATIO_OFFSET UNITYSDK_OFFSET(0x145306D0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETGLAREINTENSITY_OFFSET UNITYSDK_OFFSET(0x14530550)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETGLARETHRESHOLD_OFFSET UNITYSDK_OFFSET(0x145305D0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETNOISESCALE_OFFSET UNITYSDK_OFFSET(0x145307C0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETRADIUS_OFFSET UNITYSDK_OFFSET(0x145301E0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETRANGERATIO_OFFSET UNITYSDK_OFFSET(0x14530940)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETSAMPLECOUNT_OFFSET UNITYSDK_OFFSET(0x14530170)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETSAMPLEDISTANCEMODE_OFFSET UNITYSDK_OFFSET(0x14530100)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETTHRESHOLD_OFFSET UNITYSDK_OFFSET(0x145302E0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETUSEBLOOMMODE_OFFSET UNITYSDK_OFFSET(0x145304D0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR_GETUSECIRCLERANGE_OFFSET UNITYSDK_OFFSET(0x14530360)
+#define MOLEMOLE_CONFIG_CONFIGENTITYRADIALBLUR__CTOR_OFFSET UNITYSDK_OFFSET(0x145309C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityRadialBlur_TypeDefinitionIndex = 57045;
+	inline static constexpr unsigned int ConfigEntityRadialBlur_TypeDefinitionIndex = 61566;
 
 	class ConfigEntityRadialBlur : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectFloat* noiseScale; // 0x40
-		::MoleMole::Config::ScreenEffectFloat* BloomModeRadiusAdd; // 0x48
+		::MoleMole::Config::ScreenEffectFloat* glareFadeShapeRatio; // 0x40
+		::MoleMole::Config::ScreenEffectFloat* BloomModeSampleCountAdd; // 0x48
 		::MoleMole::Config::ScreenEffectFloat* RangeRatio; // 0x50
-		::MoleMole::Config::ScreenEffectVector2* centerPosition; // 0x58
-		::MoleMole::Config::ScreenEffectFloat* BloomModeSampleCountAdd; // 0x60
-		::MoleMole::Config::ScreenEffectFloat* glareFadeShapeRatio; // 0x68
+		::MoleMole::Config::ScreenEffectFloat* BloomModeRadiusAdd; // 0x58
+		::MoleMole::Config::ScreenEffectBool* useBloomMode; // 0x60
+		::MoleMole::Config::ScreenEffectFloat* glareThreshold; // 0x68
 		::MoleMole::Config::ScreenEffectVector2* circleRange; // 0x70
 		::MoleMole::Config::ScreenEffectFloat* threshold; // 0x78
 		::MoleMole::Config::ScreenEffectBool* useCircleRange; // 0x80
-		::MoleMole::Config::ScreenEffectFloat* glareIntensity; // 0x88
-		::MoleMole::Config::ScreenEffectFloat* glareCenterFadeRange; // 0x90
-		::MoleMole::Config::ScreenEffectBool* useBloomMode; // 0x98
-		::MoleMole::Config::ScreenEffectFloat* radius; // 0xA0
-		::MoleMole::Config::ScreenEffectFloat* glareThreshold; // 0xA8
-		::MoleMole::Config::ScreenEffectFieldHandleType sampleDistanceModeHandleType; // 0xB0
-		::MoleMole::Config::ScreenEffectFieldHandleType sampleCountHandleType; // 0xB4
-		::UnityEngine::Rendering::Universal::SampleDistanceMode sampleDistanceMode; // 0xB8
-		::MoleMole::Config::ScreenEffectFieldHandleType canBeDisabledByGlobalConfigHandleType; // 0xBC
-		::MoleMole::Config::ScreenEffectFieldHandleType radiusHandleType; // 0xC0
-		::MoleMole::Config::ScreenEffectFieldHandleType useBloomModeHandleType; // 0xC4
-		::MoleMole::Config::ScreenEffectFieldHandleType BloomModeSampleCountAddHandleType; // 0xC8
-		::MoleMole::Config::ScreenEffectFieldHandleType forceActiveOverlayDistortionHandleType; // 0xCC
-		::System::Boolean canBeDisabledByGlobalConfig; // 0xD0
-		::System::Boolean forceActiveOverlayDistortion; // 0xD1
+		::MoleMole::Config::ScreenEffectFloat* noiseScale; // 0x88
+		::MoleMole::Config::ScreenEffectVector2* centerPosition; // 0x90
+		::MoleMole::Config::ScreenEffectFloat* glareIntensity; // 0x98
+		::MoleMole::Config::ScreenEffectFloat* glareCenterFadeRange; // 0xA0
+		::MoleMole::Config::ScreenEffectFloat* radius; // 0xA8
+		::MoleMole::Config::ScreenEffectFieldHandleType downSampleHandleType; // 0xB0
+		::MoleMole::Config::ScreenEffectFieldHandleType BloomModeSampleCountAddHandleType; // 0xB4
+		::MoleMole::Config::ScreenEffectFieldHandleType glareFadeShapeRatioHandleType; // 0xB8
+		::UnityEngine::Rendering::Universal::DownSampleLevel downSampleLevel; // 0xBC
+		::MoleMole::Config::ScreenEffectFieldHandleType canBeDisabledByGlobalConfigHandleType; // 0xC0
+		::System::Boolean canBeDisabledByGlobalConfig; // 0xC4
+		::System::Boolean forceActiveOverlayDistortion; // 0xC5
 		::System::Byte _padding0[0x2];
-		::MoleMole::Config::ScreenEffectFieldHandleType thresholdHandleType; // 0xD4
-		::MoleMole::Config::ScreenEffectFieldHandleType circleRangeHandleType; // 0xD8
-		::MoleMole::Config::ScreenEffectFieldHandleType useCircleRangeHandleType; // 0xDC
-		::MoleMole::Config::ScreenEffectFieldHandleType noiseScaleHandleType; // 0xE0
-		::MoleMole::Config::ScreenEffectFieldHandleType glareFadeShapeRatioHandleType; // 0xE4
-		::MoleMole::Config::ScreenEffectFieldHandleType downSampleHandleType; // 0xE8
-		::MoleMole::Config::ScreenEffectFieldHandleType glareThresholdHandleType; // 0xEC
-		::MoleMole::Config::ScreenEffectFieldHandleType centerPositionHandleType; // 0xF0
-		::System::Int32 sampleCount; // 0xF4
-		::MoleMole::Config::ScreenEffectFieldHandleType glareIntensityHandleType; // 0xF8
-		::UnityEngine::Rendering::Universal::DownSampleLevel downSampleLevel; // 0xFC
-		::MoleMole::Config::ScreenEffectFieldHandleType BloomModeRadiusAddHandleType; // 0x100
-		::MoleMole::Config::ScreenEffectFieldHandleType glareCenterFadeRangeHandleType; // 0x104
+		::MoleMole::Config::ScreenEffectFieldHandleType forceActiveOverlayDistortionHandleType; // 0xC8
+		::MoleMole::Config::ScreenEffectFieldHandleType centerPositionHandleType; // 0xCC
+		::System::Int32 sampleCount; // 0xD0
+		::MoleMole::Config::ScreenEffectFieldHandleType noiseScaleHandleType; // 0xD4
+		::MoleMole::Config::ScreenEffectFieldHandleType glareIntensityHandleType; // 0xD8
+		::MoleMole::Config::ScreenEffectFieldHandleType glareCenterFadeRangeHandleType; // 0xDC
+		::MoleMole::Config::ScreenEffectFieldHandleType thresholdHandleType; // 0xE0
+		::MoleMole::Config::ScreenEffectFieldHandleType radiusHandleType; // 0xE4
+		::MoleMole::Config::ScreenEffectFieldHandleType glareThresholdHandleType; // 0xE8
+		::UnityEngine::Rendering::Universal::SampleDistanceMode sampleDistanceMode; // 0xEC
+		::MoleMole::Config::ScreenEffectFieldHandleType circleRangeHandleType; // 0xF0
+		::MoleMole::Config::ScreenEffectFieldHandleType useCircleRangeHandleType; // 0xF4
+		::MoleMole::Config::ScreenEffectFieldHandleType sampleDistanceModeHandleType; // 0xF8
+		::MoleMole::Config::ScreenEffectFieldHandleType BloomModeRadiusAddHandleType; // 0xFC
+		::MoleMole::Config::ScreenEffectFieldHandleType sampleCountHandleType; // 0x100
+		::MoleMole::Config::ScreenEffectFieldHandleType useBloomModeHandleType; // 0x104
 
 		::System::Void _ctor()
 		{

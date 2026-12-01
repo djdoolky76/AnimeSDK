@@ -6,30 +6,30 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOATTACHMENTCENTERDITHER_GJDJLHHDJKE_OFFSET UNITYSDK_OFFSET(0x130E67C0)
-#define MOLEMOLE_MONOATTACHMENTCENTERDITHER_ICNPIJMLDAM_OFFSET UNITYSDK_OFFSET(0x130E6C80)
-#define MOLEMOLE_MONOATTACHMENTCENTERDITHER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x130E6680)
-#define MOLEMOLE_MONOATTACHMENTCENTERDITHER_LGBDDJOMNHO_OFFSET UNITYSDK_OFFSET(0x130E6700)
-#define MOLEMOLE_MONOATTACHMENTCENTERDITHER_OFKFGNJBCHK_OFFSET UNITYSDK_OFFSET(0x130E7060)
-#define MOLEMOLE_MONOATTACHMENTCENTERDITHER__CTOR_OFFSET UNITYSDK_OFFSET(0x130E6770)
+#define MOLEMOLE_MONOATTACHMENTCENTERDITHER_HIJNPBADAMP_OFFSET UNITYSDK_OFFSET(0x17D2FF40)
+#define MOLEMOLE_MONOATTACHMENTCENTERDITHER_KKGILHDHOLH_OFFSET UNITYSDK_OFFSET(0x17D2FD30)
+#define MOLEMOLE_MONOATTACHMENTCENTERDITHER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x17D2FBF0)
+#define MOLEMOLE_MONOATTACHMENTCENTERDITHER_LMKHGJEPCCJ_OFFSET UNITYSDK_OFFSET(0x17D2FC70)
+#define MOLEMOLE_MONOATTACHMENTCENTERDITHER_PDNOINLCNPP_OFFSET UNITYSDK_OFFSET(0x17D30320)
+#define MOLEMOLE_MONOATTACHMENTCENTERDITHER__CTOR_OFFSET UNITYSDK_OFFSET(0x17D2FCE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoAttachmentCenterDither_TypeDefinitionIndex = 57498;
+	inline static constexpr unsigned int MonoAttachmentCenterDither_TypeDefinitionIndex = 51915;
 
 	class MonoAttachmentCenterDither : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::System::Boolean NOPPOLBOOKD; // 0x18
+		::System::Boolean AALJHNOCMNL; // 0x18
 		::System::Boolean IsOpen; // 0x19
 		::System::Byte _padding0[0x6];
 		::UnityEngine::Transform* CenterTrans; // 0x20
 		::System::Single Range; // 0x28
 		::System::Single Fade; // 0x2C
 		::System::Single CenterMinAlpha; // 0x30
-		::System::Boolean CEDAJOHPGJP; // 0x34
+		::System::Boolean GKJEFNFMAPB; // 0x34
 		::System::Byte _padding1[0x3];
-		::System::Collections::Generic::List_1<::UnityEngine::Material*>* HBPDGLGOGPP; // 0x38
+		::System::Collections::Generic::List_1<::UnityEngine::Material*>* EGHJDJFOEJI; // 0x38
 
 		::System::Void _ctor()
 		{
@@ -41,24 +41,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHMENTCENTERDITHER_LATEUPDATE_OFFSET))(this);
 		}
 
-		::System::Void GJDJLHHDJKE()
+		::System::Void KKGILHDHOLH()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHMENTCENTERDITHER_GJDJLHHDJKE_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHMENTCENTERDITHER_KKGILHDHOLH_OFFSET))(this);
 		}
 
-		::System::Void LGBDDJOMNHO()
+		::System::Void HIJNPBADAMP()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHMENTCENTERDITHER_LGBDDJOMNHO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHMENTCENTERDITHER_HIJNPBADAMP_OFFSET))(this);
 		}
 
-		::System::Void OFKFGNJBCHK()
+		::System::Void PDNOINLCNPP()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHMENTCENTERDITHER_OFKFGNJBCHK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHMENTCENTERDITHER_PDNOINLCNPP_OFFSET))(this);
 		}
 
-		::System::Void ICNPIJMLDAM()
+		::System::Void LMKHGJEPCCJ()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHMENTCENTERDITHER_ICNPIJMLDAM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHMENTCENTERDITHER_LMKHGJEPCCJ_OFFSET))(this);
 		}
 	};
 }

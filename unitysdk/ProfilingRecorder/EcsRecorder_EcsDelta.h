@@ -6,13 +6,13 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PROFILINGRECORDER_ECSRECORDER_ECSDELTA_TOJSON_OFFSET UNITYSDK_OFFSET(0x8588A0)
-#define PROFILINGRECORDER_ECSRECORDER_ECSDELTA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x858850)
-#define PROFILINGRECORDER_ECSRECORDER_ECSDELTA___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8588B0)
+#define PROFILINGRECORDER_ECSRECORDER_ECSDELTA_TOJSON_OFFSET UNITYSDK_OFFSET(0x7C3950)
+#define PROFILINGRECORDER_ECSRECORDER_ECSDELTA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x7C3900)
+#define PROFILINGRECORDER_ECSRECORDER_ECSDELTA___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x7C3960)
 
 namespace ProfilingRecorder
 {
-	inline static constexpr unsigned int EcsRecorder_EcsDelta_TypeDefinitionIndex = 59129;
+	inline static constexpr unsigned int EcsRecorder_EcsDelta_TypeDefinitionIndex = 61841;
 
 	struct alignas(8) EcsRecorder_EcsDelta
 	{

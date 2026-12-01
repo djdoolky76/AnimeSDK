@@ -6,20 +6,20 @@
 #include "unitysdk/MoleMole/Config/CharacterAnimatorStateType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_HITEFFECTMAPITEM_MATCHANIMATORSTATE_OFFSET UNITYSDK_OFFSET(0x16543B90)
-#define MOLEMOLE_CONFIG_HITEFFECTMAPITEM_MATCH_OFFSET UNITYSDK_OFFSET(0x16543AC0)
-#define MOLEMOLE_CONFIG_HITEFFECTMAPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x16543BE0)
+#define MOLEMOLE_CONFIG_HITEFFECTMAPITEM_MATCHANIMATORSTATE_OFFSET UNITYSDK_OFFSET(0x1AB23FD0)
+#define MOLEMOLE_CONFIG_HITEFFECTMAPITEM_MATCH_OFFSET UNITYSDK_OFFSET(0x1AB23F00)
+#define MOLEMOLE_CONFIG_HITEFFECTMAPITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB24020)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HitEffectMapItem_TypeDefinitionIndex = 48333;
+	inline static constexpr unsigned int HitEffectMapItem_TypeDefinitionIndex = 60817;
 
 	class HitEffectMapItem : public ::System::Object
 	{
 	public:
 		::MoleMole::Config::CharacterAnimatorStateType animatorState; // 0x10
-		::MoleMole::Config::AnimatorAirHitType attackFrameAirHitType; // 0x14
-		::MoleMole::Config::AnimatorHitEffect attackFrameHitEffect; // 0x18
+		::MoleMole::Config::AnimatorHitEffect attackFrameHitEffect; // 0x14
+		::MoleMole::Config::AnimatorAirHitType attackFrameAirHitType; // 0x18
 		::MoleMole::Config::AnimatorGroundHitType attackFrameGroundHitType; // 0x1C
 
 		::System::Void _ctor()

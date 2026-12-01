@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/FilmGrainLookup.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_FILMGRAINLOOKUPPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x108BF200)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FILMGRAINLOOKUPPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x101CF950)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int FilmGrainLookupParameter_TypeDefinitionIndex = 26895;
+	inline static constexpr unsigned int FilmGrainLookupParameter_TypeDefinitionIndex = 27704;
 
 	class FilmGrainLookupParameter
 	{

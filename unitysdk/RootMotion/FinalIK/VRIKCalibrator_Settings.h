@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define ROOTMOTION_FINALIK_VRIKCALIBRATOR_SETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F517330)
+#define ROOTMOTION_FINALIK_VRIKCALIBRATOR_SETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x20C0F2E0)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int VRIKCalibrator_Settings_TypeDefinitionIndex = 36872;
+	inline static constexpr unsigned int VRIKCalibrator_Settings_TypeDefinitionIndex = 37701;
 
 	class VRIKCalibrator_Settings : public ::System::Object
 	{

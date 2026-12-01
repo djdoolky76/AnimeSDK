@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS55_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8668C0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS55_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF2F560)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass55_0_TypeDefinitionIndex = 20728;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass55_0_TypeDefinitionIndex = 21322;
 
 	class ComboManager___c__DisplayClass55_0 : public ::System::Object
 	{

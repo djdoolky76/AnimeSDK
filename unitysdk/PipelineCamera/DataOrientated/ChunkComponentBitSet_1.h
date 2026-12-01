@@ -5,7 +5,7 @@
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int ChunkComponentBitSet_1_TypeDefinitionIndex = 36393;
+	inline static constexpr unsigned int ChunkComponentBitSet_1_TypeDefinitionIndex = 37311;
 
 	template <typename T>
 	struct alignas(4) ChunkComponentBitSet_1

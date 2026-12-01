@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/ConfigUIBaseActionNode.h"
 
-class ADCIIHIOAMH;
+class GJACGENHMPJ;
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGCHESSBOARDTIMESCALENODE_GETUIANIMATIONNODE_OFFSET UNITYSDK_OFFSET(0x16408CC0)
-#define MOLEMOLE_CONFIG_CONFIGCHESSBOARDTIMESCALENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x16408D80)
+#define MOLEMOLE_CONFIG_CONFIGCHESSBOARDTIMESCALENODE_GETUIANIMATIONNODE_OFFSET UNITYSDK_OFFSET(0x175E8050)
+#define MOLEMOLE_CONFIG_CONFIGCHESSBOARDTIMESCALENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x175E8110)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigChessboardTimeScaleNode_TypeDefinitionIndex = 78986;
+	inline static constexpr unsigned int ConfigChessboardTimeScaleNode_TypeDefinitionIndex = 60177;
 
 	class ConfigChessboardTimeScaleNode : public ::MoleMole::Config::ConfigUIBaseActionNode
 	{
@@ -24,9 +24,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCHESSBOARDTIMESCALENODE__CTOR_OFFSET))(this);
 		}
 
-		::ADCIIHIOAMH* GetUIAnimationNode()
+		::GJACGENHMPJ* GetUIAnimationNode()
 		{
-			return ((::ADCIIHIOAMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCHESSBOARDTIMESCALENODE_GETUIANIMATIONNODE_OFFSET))(this);
+			return ((::GJACGENHMPJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCHESSBOARDTIMESCALENODE_GETUIANIMATIONNODE_OFFSET))(this);
 		}
 	};
 }

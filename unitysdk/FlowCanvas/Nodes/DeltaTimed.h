@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLOWCANVAS_NODES_DELTATIMED_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EA56B30)
-#define FLOWCANVAS_NODES_DELTATIMED__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA56B70)
+#define FLOWCANVAS_NODES_DELTATIMED_INVOKE_OFFSET UNITYSDK_OFFSET(0x20177500)
+#define FLOWCANVAS_NODES_DELTATIMED__CTOR_OFFSET UNITYSDK_OFFSET(0x20177540)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int DeltaTimed_TypeDefinitionIndex = 30739;
+	inline static constexpr unsigned int DeltaTimed_TypeDefinitionIndex = 31674;
 
 	class DeltaTimed
 	{

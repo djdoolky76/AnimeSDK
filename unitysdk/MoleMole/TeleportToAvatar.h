@@ -9,25 +9,25 @@ namespace MoleMole::Battle { class Entity; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_TELEPORTTOAVATAR_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13121800)
-#define MOLEMOLE_TELEPORTTOAVATAR_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x13121FA0)
-#define MOLEMOLE_TELEPORTTOAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x13122680)
-#define MOLEMOLE_TELEPORTTOAVATAR___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13122710)
-#define MOLEMOLE_TELEPORTTOAVATAR___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x131227A0)
+#define MOLEMOLE_TELEPORTTOAVATAR_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17D689B0)
+#define MOLEMOLE_TELEPORTTOAVATAR_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17D69130)
+#define MOLEMOLE_TELEPORTTOAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x17D69810)
+#define MOLEMOLE_TELEPORTTOAVATAR___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x17D698A0)
+#define MOLEMOLE_TELEPORTTOAVATAR___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x17D69930)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TeleportToAvatar_TypeDefinitionIndex = 82656;
+	inline static constexpr unsigned int TeleportToAvatar_TypeDefinitionIndex = 76828;
 
 	class TeleportToAvatar : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Object*>* BooleanAnimatorParamControl; // 0x58
-		::System::Collections::Generic::List_1<::System::Object*>* TriggerAnimatorParamControl; // 0x60
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x68
-		::MoleMole::Battle::Entity* ownerEntity; // 0x70
-		::System::Collections::Generic::List_1<::System::Object*>* IntegerAnimatorParamControl; // 0x78
-		::MoleMole::Battle::AnimatorParamControl* AnimatorParamControl; // 0x80
+		::MoleMole::Battle::AnimatorParamControl* AnimatorParamControl; // 0x58
+		::System::Collections::Generic::List_1<::System::Object*>* BooleanAnimatorParamControl; // 0x60
+		::System::Collections::Generic::List_1<::System::Object*>* IntegerAnimatorParamControl; // 0x68
+		::System::Collections::Generic::List_1<::System::Object*>* TriggerAnimatorParamControl; // 0x70
+		::MoleMole::Battle::Entity* ownerEntity; // 0x78
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x80
 
 		::System::Void _ctor()
 		{

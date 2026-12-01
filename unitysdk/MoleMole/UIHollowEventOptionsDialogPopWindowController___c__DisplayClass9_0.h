@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class DAJFJPNDFPK;
+class DGGOFOKPLLO;
 namespace MoleMole { class UIHollowEventOptionsDialogPopWindowController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18C7BA20)
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__INITCHOICEOBJ_B__0_OFFSET UNITYSDK_OFFSET(0x18C7BA30)
-#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__INITCHOICEOBJ_B__1_OFFSET UNITYSDK_OFFSET(0x18C7BAF0)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2BC7D0)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__INITCHOICEOBJ_B__0_OFFSET UNITYSDK_OFFSET(0x1B2BC7E0)
+#define MOLEMOLE_UIHOLLOWEVENTOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS9_0__INITCHOICEOBJ_B__1_OFFSET UNITYSDK_OFFSET(0x1B2BC8A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowEventOptionsDialogPopWindowController___c__DisplayClass9_0_TypeDefinitionIndex = 40538;
+	inline static constexpr unsigned int UIHollowEventOptionsDialogPopWindowController___c__DisplayClass9_0_TypeDefinitionIndex = 92869;
 
 	class UIHollowEventOptionsDialogPopWindowController___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::DAJFJPNDFPK* currentChoice; // 0x10
+		::DGGOFOKPLLO* currentChoice; // 0x10
 		::System::Action* __9__1; // 0x18
 		::MoleMole::UIHollowEventOptionsDialogPopWindowController* __4__this; // 0x20
 

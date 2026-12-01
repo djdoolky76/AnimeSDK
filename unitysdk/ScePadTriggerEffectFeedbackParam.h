@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define SCEPADTRIGGEREFFECTFEEDBACKPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x43DB60)
+#define SCEPADTRIGGEREFFECTFEEDBACKPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x416D30)
 
-inline static constexpr unsigned int ScePadTriggerEffectFeedbackParam_TypeDefinitionIndex = 78322;
+inline static constexpr unsigned int ScePadTriggerEffectFeedbackParam_TypeDefinitionIndex = 49919;
 
 struct alignas(4) ScePadTriggerEffectFeedbackParam
 {

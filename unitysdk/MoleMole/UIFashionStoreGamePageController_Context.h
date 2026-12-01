@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class OCCHEBFLDEG;
+class NLKNPILIMMJ;
 
-#define MOLEMOLE_UIFASHIONSTOREGAMEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18D66BD0)
+#define MOLEMOLE_UIFASHIONSTOREGAMEPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19CBC940)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFashionStoreGamePageController_Context_TypeDefinitionIndex = 41451;
+	inline static constexpr unsigned int UIFashionStoreGamePageController_Context_TypeDefinitionIndex = 45622;
 
 	class UIFashionStoreGamePageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::OCCHEBFLDEG* LevelConfig; // 0x28
+		::NLKNPILIMMJ* LevelConfig; // 0x28
 
 		::System::Void _ctor()
 		{

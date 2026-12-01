@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class KOGFHPBHJLL;
+class MMBBJPKNCOJ;
+
+#define GDKAGOKCHEJ_CNEFENLFFNE_OFFSET UNITYSDK_OFFSET(0x145D8BB0)
+#define GDKAGOKCHEJ_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x145D8F40)
+#define GDKAGOKCHEJ_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x145D7740)
+#define GDKAGOKCHEJ__CTOR_OFFSET UNITYSDK_OFFSET(0x145D7730)
+
+inline static constexpr unsigned int GDKAGOKCHEJ_TypeDefinitionIndex = 48637;
+
+class GDKAGOKCHEJ
+{
+public:
+	::System::Void _ctor(::KOGFHPBHJLL* BJLGLICNOEO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KOGFHPBHJLL*))((::PBYTE)hIl2Cpp + GDKAGOKCHEJ__CTOR_OFFSET))(this, BJLGLICNOEO);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + GDKAGOKCHEJ_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + GDKAGOKCHEJ_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Boolean CNEFENLFFNE(::System::UInt32 DCGCJHBLLJK)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + GDKAGOKCHEJ_CNEFENLFFNE_OFFSET))(this, DCGCJHBLLJK);
+	}
+};

@@ -4,17 +4,17 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5E110)
+#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2017EAD0)
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int DynamicObjectTypeBuilder___c__DisplayClass4_0_TypeDefinitionIndex = 30632;
+	inline static constexpr unsigned int DynamicObjectTypeBuilder___c__DisplayClass4_0_TypeDefinitionIndex = 31726;
 
 	class DynamicObjectTypeBuilder___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Object*>* deserializeCustomFormatters; // 0x10
-		::System::Collections::Generic::List_1<::System::Object*>* serializeCustomFormatters; // 0x18
+		::System::Collections::Generic::List_1<::System::Object*>* serializeCustomFormatters; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* deserializeCustomFormatters; // 0x18
 
 		::System::Void _ctor()
 		{

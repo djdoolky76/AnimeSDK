@@ -2,25 +2,25 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class EPAOAGKDGHO;
-class NLHKPEDIGOI;
+class CEKJONIPGOL;
+class GBLNCGDHLED;
 
-#define MOLEMOLE_ACTIVITYPIGRECOMMANDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1274F6C0)
+#define MOLEMOLE_ACTIVITYPIGRECOMMANDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13DF8830)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityPigRecommandContext_TypeDefinitionIndex = 63734;
+	inline static constexpr unsigned int ActivityPigRecommandContext_TypeDefinitionIndex = 90893;
 
 	class ActivityPigRecommandContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::EPAOAGKDGHO* LoginInfoData; // 0x28
-		::NLHKPEDIGOI* TabData; // 0x30
-		::EPAOAGKDGHO* ShopData; // 0x38
+		::CEKJONIPGOL* ShopData; // 0x28
+		::CEKJONIPGOL* LoginInfoData; // 0x30
+		::GBLNCGDHLED* TabData; // 0x38
 
-		::System::Void _ctor(::NLHKPEDIGOI* tabData, ::EPAOAGKDGHO* loginInfoData)
+		::System::Void _ctor(::GBLNCGDHLED* tabData, ::CEKJONIPGOL* loginInfoData)
 		{
-			return ((::System::Void(*)(::PVOID, ::NLHKPEDIGOI*, ::EPAOAGKDGHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_ACTIVITYPIGRECOMMANDCONTEXT__CTOR_OFFSET))(this, tabData, loginInfoData);
+			return ((::System::Void(*)(::PVOID, ::GBLNCGDHLED*, ::CEKJONIPGOL*))((::PBYTE)hIl2Cpp + MOLEMOLE_ACTIVITYPIGRECOMMANDCONTEXT__CTOR_OFFSET))(this, tabData, loginInfoData);
 		}
 	};
 }

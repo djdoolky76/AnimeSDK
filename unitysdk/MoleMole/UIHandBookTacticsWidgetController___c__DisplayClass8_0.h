@@ -6,12 +6,12 @@
 namespace MoleMole { class UIHandBookTacticsWidgetController; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIHANDBOOKTACTICSWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16EF6870)
-#define MOLEMOLE_UIHANDBOOKTACTICSWIDGETCONTROLLER___C__DISPLAYCLASS8_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x16EF6880)
+#define MOLEMOLE_UIHANDBOOKTACTICSWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19E58530)
+#define MOLEMOLE_UIHANDBOOKTACTICSWIDGETCONTROLLER___C__DISPLAYCLASS8_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x19E58540)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookTacticsWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 85835;
+	inline static constexpr unsigned int UIHandBookTacticsWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 51437;
 
 	class UIHandBookTacticsWidgetController___c__DisplayClass8_0 : public ::System::Object
 	{

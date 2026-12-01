@@ -5,12 +5,12 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System::Collections { class IList; }
 
-#define NODECANVAS_TASKS_ACTIONS_SHUFFLELIST_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1D4912D0)
-#define NODECANVAS_TASKS_ACTIONS_SHUFFLELIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4916B0)
+#define NODECANVAS_TASKS_ACTIONS_SHUFFLELIST_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1F4DA1F0)
+#define NODECANVAS_TASKS_ACTIONS_SHUFFLELIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4DA5D0)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int ShuffleList_TypeDefinitionIndex = 29639;
+	inline static constexpr unsigned int ShuffleList_TypeDefinitionIndex = 30380;
 
 	class ShuffleList : public ::NodeCanvas::Framework::ActionTask
 	{

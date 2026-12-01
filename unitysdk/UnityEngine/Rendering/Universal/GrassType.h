@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GrassType_TypeDefinitionIndex = 26397;
+	inline static constexpr unsigned int GrassType_TypeDefinitionIndex = 27712;
 
 	enum class GrassType : ::System::Int32
 	{

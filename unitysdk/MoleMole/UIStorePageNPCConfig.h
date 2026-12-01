@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UISTOREPAGENPCCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19C8BDC0)
+#define MOLEMOLE_UISTOREPAGENPCCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18FDE690)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStorePageNPCConfig_TypeDefinitionIndex = 90605;
+	inline static constexpr unsigned int UIStorePageNPCConfig_TypeDefinitionIndex = 85266;
 
 	class UIStorePageNPCConfig : public ::System::Object
 	{

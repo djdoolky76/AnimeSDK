@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_InputField_EditState_TypeDefinitionIndex = 37828;
+	inline static constexpr unsigned int TMP_InputField_EditState_TypeDefinitionIndex = 38746;
 
 	enum class TMP_InputField_EditState : ::System::Int32
 	{

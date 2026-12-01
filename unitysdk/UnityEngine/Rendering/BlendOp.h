@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int BlendOp_TypeDefinitionIndex = 6175;
+	inline static constexpr unsigned int BlendOp_TypeDefinitionIndex = 6178;
 
 	enum class BlendOp : ::System::Int32
 	{

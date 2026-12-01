@@ -4,13 +4,13 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_JOINROOMFROMSESSIONPARAM_JGECEJIHMLG_OFFSET UNITYSDK_OFFSET(0x180F2A90)
-#define MOLEMOLE_JOINROOMFROMSESSIONPARAM_JIDMADDMGIE_OFFSET UNITYSDK_OFFSET(0x180F2BD0)
-#define MOLEMOLE_JOINROOMFROMSESSIONPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x180F2A80)
+#define MOLEMOLE_JOINROOMFROMSESSIONPARAM_CIKBBIICOLN_OFFSET UNITYSDK_OFFSET(0x1AD42AB0)
+#define MOLEMOLE_JOINROOMFROMSESSIONPARAM_EANAOEFODOE_OFFSET UNITYSDK_OFFSET(0x1AD42C30)
+#define MOLEMOLE_JOINROOMFROMSESSIONPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD42AA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int JoinRoomFromSessionParam_TypeDefinitionIndex = 81587;
+	inline static constexpr unsigned int JoinRoomFromSessionParam_TypeDefinitionIndex = 74985;
 
 	class JoinRoomFromSessionParam : public ::System::Object
 	{
@@ -22,14 +22,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_JOINROOMFROMSESSIONPARAM__CTOR_OFFSET))(this);
 		}
 
-		static ::System::String* JGECEJIHMLG(::MoleMole::JoinRoomFromSessionParam* EIFONLCJOPG)
+		static ::MoleMole::JoinRoomFromSessionParam* CIKBBIICOLN(::System::String* KGCEBLMAJAJ)
 		{
-			return ((::System::String*(*)(::MoleMole::JoinRoomFromSessionParam*))((::PBYTE)hIl2Cpp + MOLEMOLE_JOINROOMFROMSESSIONPARAM_JGECEJIHMLG_OFFSET))(EIFONLCJOPG);
+			return ((::MoleMole::JoinRoomFromSessionParam*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_JOINROOMFROMSESSIONPARAM_CIKBBIICOLN_OFFSET))(KGCEBLMAJAJ);
 		}
 
-		static ::MoleMole::JoinRoomFromSessionParam* JIDMADDMGIE(::System::String* FCCLIEJAKLI)
+		static ::System::String* EANAOEFODOE(::MoleMole::JoinRoomFromSessionParam* CCPFNEJPEPE)
 		{
-			return ((::MoleMole::JoinRoomFromSessionParam*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_JOINROOMFROMSESSIONPARAM_JIDMADDMGIE_OFFSET))(FCCLIEJAKLI);
+			return ((::System::String*(*)(::MoleMole::JoinRoomFromSessionParam*))((::PBYTE)hIl2Cpp + MOLEMOLE_JOINROOMFROMSESSIONPARAM_EANAOEFODOE_OFFSET))(CCPFNEJPEPE);
 		}
 	};
 }

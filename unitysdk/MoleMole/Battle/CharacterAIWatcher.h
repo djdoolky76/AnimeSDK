@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_BATTLE_CHARACTERAIWATCHER__CTOR_OFFSET UNITYSDK_OFFSET(0x18B78410)
+#define MOLEMOLE_BATTLE_CHARACTERAIWATCHER__CTOR_OFFSET UNITYSDK_OFFSET(0x18C7E320)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int CharacterAIWatcher_TypeDefinitionIndex = 43795;
+	inline static constexpr unsigned int CharacterAIWatcher_TypeDefinitionIndex = 61853;
 
 	class CharacterAIWatcher : public ::UnityEngine::MonoBehaviour
 	{

@@ -5,11 +5,11 @@
 namespace MoleMole { class SkinAnimationMapConfig; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_UNITSKINANIMATIONCONFIGMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x10589220)
+#define MOLEMOLE_UNITSKINANIMATIONCONFIGMAP__CTOR_OFFSET UNITYSDK_OFFSET(0x1379B290)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UnitSKinAnimationConfigMap_TypeDefinitionIndex = 80523;
+	inline static constexpr unsigned int UnitSKinAnimationConfigMap_TypeDefinitionIndex = 74301;
 
 	class UnitSKinAnimationConfigMap : public ::System::Object
 	{

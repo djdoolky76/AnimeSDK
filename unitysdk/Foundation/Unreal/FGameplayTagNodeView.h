@@ -4,12 +4,12 @@
 #include "unitysdk/System/ReadOnlySpan_1_F48FB86071006F3E.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGNODEVIEW_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x37C210)
-#define FOUNDATION_UNREAL_FGAMEPLAYTAGNODEVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x798DE0)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGNODEVIEW_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x413840)
+#define FOUNDATION_UNREAL_FGAMEPLAYTAGNODEVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x38EDB0)
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FGameplayTagNodeView_TypeDefinitionIndex = 12449;
+	inline static constexpr unsigned int FGameplayTagNodeView_TypeDefinitionIndex = 17863;
 
 	struct alignas(8) FGameplayTagNodeView
 	{

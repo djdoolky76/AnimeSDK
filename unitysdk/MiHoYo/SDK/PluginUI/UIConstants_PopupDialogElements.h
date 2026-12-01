@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_PopupDialogElements_TypeDefinitionIndex = 35827;
+	inline static constexpr unsigned int UIConstants_PopupDialogElements_TypeDefinitionIndex = 36742;
 
 	class UIConstants_PopupDialogElements : public ::System::Object
 	{

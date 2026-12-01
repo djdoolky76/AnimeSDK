@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/MotionBlurDirection.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_MOTIONBLURDIRECTIONPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA59E0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_MOTIONBLURDIRECTIONPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x203F99A0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int MotionBlurDirectionParameter_TypeDefinitionIndex = 6105;
+	inline static constexpr unsigned int MotionBlurDirectionParameter_TypeDefinitionIndex = 6108;
 
 	class MotionBlurDirectionParameter
 	{

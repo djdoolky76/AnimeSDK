@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 
-#define PIPELINECAMERA_MODULE_DEFAULTROTATIONINPUTPARAM_GET_ROTATIONINPUT_OFFSET UNITYSDK_OFFSET(0x922000)
+#define PIPELINECAMERA_MODULE_DEFAULTROTATIONINPUTPARAM_GET_ROTATIONINPUT_OFFSET UNITYSDK_OFFSET(0x9A91B0)
 
 namespace PipelineCamera::Module
 {
-	inline static constexpr unsigned int DefaultRotationInputParam_TypeDefinitionIndex = 36658;
+	inline static constexpr unsigned int DefaultRotationInputParam_TypeDefinitionIndex = 37576;
 
 	struct alignas(4) DefaultRotationInputParam
 	{

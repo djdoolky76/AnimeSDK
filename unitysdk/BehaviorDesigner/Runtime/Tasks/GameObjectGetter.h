@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_GAMEOBJECTGETTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F089CA0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_GAMEOBJECTGETTER__CTOR_OFFSET UNITYSDK_OFFSET(0x2073BD90)
 
 namespace BehaviorDesigner::Runtime::Tasks
 {
-	inline static constexpr unsigned int GameObjectGetter_TypeDefinitionIndex = 33561;
+	inline static constexpr unsigned int GameObjectGetter_TypeDefinitionIndex = 34469;
 
 	class GameObjectGetter : public ::System::Object
 	{

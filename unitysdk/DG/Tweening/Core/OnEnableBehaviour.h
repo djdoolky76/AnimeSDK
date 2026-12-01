@@ -3,7 +3,7 @@
 
 namespace DG::Tweening::Core
 {
-	inline static constexpr unsigned int OnEnableBehaviour_TypeDefinitionIndex = 34692;
+	inline static constexpr unsigned int OnEnableBehaviour_TypeDefinitionIndex = 35600;
 
 	enum class OnEnableBehaviour : ::System::Int32
 	{

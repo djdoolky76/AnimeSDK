@@ -2,51 +2,38 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
+namespace MoleMole { class UIMissionTipsRowMultiWidgetController; }
 namespace System { class Action; }
-namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1674F1F0)
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYFINISHANIM_B__3_OFFSET UNITYSDK_OFFSET(0x1674F200)
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYFINISHANIM_B__4_OFFSET UNITYSDK_OFFSET(0x1674F310)
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYFINISHANIM_B__5_OFFSET UNITYSDK_OFFSET(0x1674F4A0)
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYFINISHANIM_B__8_OFFSET UNITYSDK_OFFSET(0x1674F440)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18961400)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYMISSIONSYNC_B__0_OFFSET UNITYSDK_OFFSET(0x18961460)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYMISSIONSYNC_B__2_OFFSET UNITYSDK_OFFSET(0x18961410)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMissionTipsContainerWidgetController___c__DisplayClass190_1_TypeDefinitionIndex = 77598;
+	inline static constexpr unsigned int UIMissionTipsContainerWidgetController___c__DisplayClass190_1_TypeDefinitionIndex = 58882;
 
 	template <typename T>
 	class UIMissionTipsContainerWidgetController___c__DisplayClass190_1 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Boolean>* maybeDeferredSwitch; // 0x10
-		::System::Action_1<::System::Boolean>* switchAction; // 0x18
-		::System::Object* CS___8__locals1; // 0x20
-		::System::Action* __9__8; // 0x28
+		::MoleMole::UIMissionTipsRowMultiWidgetController* tmp; // 0x10
+		::System::Object* CS___8__locals1; // 0x18
+		::System::Action* __9__2; // 0x20
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _PlayFinishAnim_b__3(::System::Boolean sound)
+		::System::Void _PlayMissionSync_b__2()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYFINISHANIM_B__3_OFFSET))(this, sound);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYMISSIONSYNC_B__2_OFFSET))(this);
 		}
 
-		::System::Void _PlayFinishAnim_b__4()
+		::System::Void _PlayMissionSync_b__0()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYFINISHANIM_B__4_OFFSET))(this);
-		}
-
-		::System::Void _PlayFinishAnim_b__8()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYFINISHANIM_B__8_OFFSET))(this);
-		}
-
-		::System::Void _PlayFinishAnim_b__5()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYFINISHANIM_B__5_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER___C__DISPLAYCLASS190_1__PLAYMISSIONSYNC_B__0_OFFSET))(this);
 		}
 	};
 }

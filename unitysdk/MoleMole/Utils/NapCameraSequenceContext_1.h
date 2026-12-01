@@ -4,7 +4,7 @@
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int NapCameraSequenceContext_1_TypeDefinitionIndex = 82886;
+	inline static constexpr unsigned int NapCameraSequenceContext_1_TypeDefinitionIndex = 50834;
 
 	template <typename T>
 	class NapCameraSequenceContext_1 : public ::MoleMole::Utils::NapCameraSequenceContext

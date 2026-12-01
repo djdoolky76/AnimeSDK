@@ -3,12 +3,12 @@
 #include "unitysdk/ScePadTriggerMask.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_GAMEPADTRIGGEREFFECTENTRYBASE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0xFFE7B40)
-#define MOLEMOLE_CONFIG_GAMEPADTRIGGEREFFECTENTRYBASE__CTOR_OFFSET UNITYSDK_OFFSET(0xFFE7B90)
+#define MOLEMOLE_CONFIG_GAMEPADTRIGGEREFFECTENTRYBASE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x1B8DF270)
+#define MOLEMOLE_CONFIG_GAMEPADTRIGGEREFFECTENTRYBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8DF2C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int GamepadTriggerEffectEntryBase_TypeDefinitionIndex = 50414;
+	inline static constexpr unsigned int GamepadTriggerEffectEntryBase_TypeDefinitionIndex = 60562;
 
 	class GamepadTriggerEffectEntryBase : public ::System::Object
 	{

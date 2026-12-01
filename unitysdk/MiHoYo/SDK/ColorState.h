@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ColorState_TypeDefinitionIndex = 19275;
+	inline static constexpr unsigned int ColorState_TypeDefinitionIndex = 19847;
 
 	enum class ColorState : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int URPProfileId_TypeDefinitionIndex = 5865;
+	inline static constexpr unsigned int URPProfileId_TypeDefinitionIndex = 5868;
 
 	enum class URPProfileId : ::System::Int32
 	{

@@ -6,11 +6,11 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_LEVELSHOOTGAMECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19B24830)
+#define MOLEMOLE_CONFIG_LEVELSHOOTGAMECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C287C10)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LevelShootGameConfig_TypeDefinitionIndex = 40517;
+	inline static constexpr unsigned int LevelShootGameConfig_TypeDefinitionIndex = 82028;
 
 	class LevelShootGameConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

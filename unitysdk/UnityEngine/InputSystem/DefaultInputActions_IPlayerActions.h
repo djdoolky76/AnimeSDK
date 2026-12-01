@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int DefaultInputActions_IPlayerActions_TypeDefinitionIndex = 31767;
+	inline static constexpr unsigned int DefaultInputActions_IPlayerActions_TypeDefinitionIndex = 32675;
 
 	class DefaultInputActions_IPlayerActions
 	{

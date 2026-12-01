@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CHARACTERAIMMODECONSTANT_OCFPFMMNCFD_OFFSET UNITYSDK_OFFSET(0x190953F0)
-#define MOLEMOLE_CONFIG_CHARACTERAIMMODECONSTANT__CTOR_OFFSET UNITYSDK_OFFSET(0x190953C0)
+#define MOLEMOLE_CONFIG_CHARACTERAIMMODECONSTANT_DAEEFCJDKKM_OFFSET UNITYSDK_OFFSET(0x1D8801E0)
+#define MOLEMOLE_CONFIG_CHARACTERAIMMODECONSTANT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8801B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CharacterAimModeConstant_TypeDefinitionIndex = 68463;
+	inline static constexpr unsigned int CharacterAimModeConstant_TypeDefinitionIndex = 96056;
 
 	class CharacterAimModeConstant : public ::System::Object
 	{
@@ -30,9 +30,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHARACTERAIMMODECONSTANT__CTOR_OFFSET))(this);
 		}
 
-		::System::Single OCFPFMMNCFD(::System::Single DCCHONJFGGE)
+		::System::Single DAEEFCJDKKM(::System::Single DODPGBDMMIA)
 		{
-			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHARACTERAIMMODECONSTANT_OCFPFMMNCFD_OFFSET))(this, DCCHONJFGGE);
+			return ((::System::Single(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CHARACTERAIMMODECONSTANT_DAEEFCJDKKM_OFFSET))(this, DODPGBDMMIA);
 		}
 	};
 }

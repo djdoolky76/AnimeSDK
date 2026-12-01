@@ -4,19 +4,19 @@
 
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_SUMMERTIDETREASUREPAUSECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x162F56F0)
+#define MOLEMOLE_SUMMERTIDETREASUREPAUSECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B7DA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SummerTideTreasurePauseContext_TypeDefinitionIndex = 62421;
+	inline static constexpr unsigned int SummerTideTreasurePauseContext_TypeDefinitionIndex = 82739;
 
 	class SummerTideTreasurePauseContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::UnityEngine::Events::UnityAction* OpenTutorial; // 0x28
+		::UnityEngine::Events::UnityAction* ExitGame; // 0x28
 		::UnityEngine::Events::UnityAction* OverGame; // 0x30
 		::UnityEngine::Events::UnityAction* ContinueGame; // 0x38
-		::UnityEngine::Events::UnityAction* ExitGame; // 0x40
+		::UnityEngine::Events::UnityAction* OpenTutorial; // 0x40
 
 		::System::Void _ctor()
 		{

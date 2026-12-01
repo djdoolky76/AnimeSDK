@@ -6,7 +6,7 @@
 
 namespace PipelineCamera::Blender
 {
-	inline static constexpr unsigned int EasingBlenderBuilder_2_TypeDefinitionIndex = 36650;
+	inline static constexpr unsigned int EasingBlenderBuilder_2_TypeDefinitionIndex = 37568;
 
 	template <typename T1, typename T2>
 	class EasingBlenderBuilder_2

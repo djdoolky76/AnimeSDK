@@ -1,40 +1,40 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/EFIDAKFHLDK.h"
+#include "unitysdk/IBJEODGAEFO.h"
 #include "unitysdk/MoleMole/Config/ConfigViewObjectTraitBase.h"
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 #include "unitysdk/Foundation/ViewObject/EntityBuildContext.h"
 
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_BUILDENTITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0x192B31D0)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x192B2460)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x192B2560)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x192B2450)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x192B2D30)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x192B27E0)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x192B2550)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x192B2D90)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x192B2860)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x192B3040)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x192B2BF0)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x192B3220)
-#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x192B3230)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_BUILDENTITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0x1BCB2080)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1BCB1310)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1BCB1410)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1BCB1300)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BCB1BE0)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1BCB1690)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1BCB1400)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BCB1C40)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1BCB1710)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BCB1EF0)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1BCB1AA0)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCB20D0)
+#define MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1BCB20E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int MonsterSpawnerTrait_TypeDefinitionIndex = 85891;
+	inline static constexpr unsigned int MonsterSpawnerTrait_TypeDefinitionIndex = 70081;
 
 	class MonsterSpawnerTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
 	public:
 		::System::Int32 SpawnerID; // 0x18
-		::EFIDAKFHLDK MonsterSpawnerType; // 0x1C
+		::IBJEODGAEFO MonsterSpawnerType; // 0x1C
 
 		::System::Void _ctor()
 		{
@@ -56,9 +56,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -76,19 +76,19 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::MonsterSpawnerTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::MonsterSpawnerTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::MonsterSpawnerTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::MonsterSpawnerTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::MonsterSpawnerTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
 		::System::Boolean BuildEntityComponent(::Foundation::ViewObject::EntityBuildContext& buildContext)
@@ -96,9 +96,9 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::PVOID, ::Foundation::ViewObject::EntityBuildContext&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT_BUILDENTITYCOMPONENT_OFFSET))(this, buildContext);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_MONSTERSPAWNERTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 	};
 }

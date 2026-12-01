@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilitySteerToMoveTargetProcessor_RuntimeParameters_TypeDefinitionIndex = 61467;
+	inline static constexpr unsigned int NPCAbilitySteerToMoveTargetProcessor_RuntimeParameters_TypeDefinitionIndex = 67843;
 
 	struct alignas(4) NPCAbilitySteerToMoveTargetProcessor_RuntimeParameters
 	{

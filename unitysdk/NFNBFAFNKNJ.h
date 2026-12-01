@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JDGAEEBCDHC.h"
+#include "unitysdk/KKHBMEPEHKA.h"
+
+class HJBJCPPDAKK_ANGDEIANHMF;
+
+#define NFNBFAFNKNJ_FHCPOAENJDB_OFFSET UNITYSDK_OFFSET(0x16AE7460)
+#define NFNBFAFNKNJ_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x16AE7450)
+#define NFNBFAFNKNJ_KOFJGGAPPFK_OFFSET UNITYSDK_OFFSET(0x16AE77A0)
+#define NFNBFAFNKNJ__CTOR_OFFSET UNITYSDK_OFFSET(0x16AE7720)
+
+inline static constexpr unsigned int NFNBFAFNKNJ_TypeDefinitionIndex = 70053;
+
+class NFNBFAFNKNJ : public ::KKHBMEPEHKA
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NFNBFAFNKNJ__CTOR_OFFSET))(this);
+	}
+
+	::JDGAEEBCDHC get_Type()
+	{
+		return ((::JDGAEEBCDHC(*)(::PVOID))((::PBYTE)hIl2Cpp + NFNBFAFNKNJ_GET_TYPE_OFFSET))(this);
+	}
+
+	::System::Void FHCPOAENJDB(::HJBJCPPDAKK_ANGDEIANHMF* DFAEJKIBHIJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::HJBJCPPDAKK_ANGDEIANHMF*))((::PBYTE)hIl2Cpp + NFNBFAFNKNJ_FHCPOAENJDB_OFFSET))(this, DFAEJKIBHIJ);
+	}
+
+	::System::Void KOFJGGAPPFK(::HJBJCPPDAKK_ANGDEIANHMF* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::HJBJCPPDAKK_ANGDEIANHMF*))((::PBYTE)hIl2Cpp + NFNBFAFNKNJ_KOFJGGAPPFK_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

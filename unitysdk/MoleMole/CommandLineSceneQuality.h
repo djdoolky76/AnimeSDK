@@ -6,13 +6,13 @@
 
 namespace MoleMole { class SceneQualityProfileContext; }
 
-#define MOLEMOLE_COMMANDLINESCENEQUALITY_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x192254E0)
-#define MOLEMOLE_COMMANDLINESCENEQUALITY_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x19225630)
-#define MOLEMOLE_COMMANDLINESCENEQUALITY__CTOR_OFFSET UNITYSDK_OFFSET(0x192255F0)
+#define MOLEMOLE_COMMANDLINESCENEQUALITY_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x1493CFF0)
+#define MOLEMOLE_COMMANDLINESCENEQUALITY_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x1493D140)
+#define MOLEMOLE_COMMANDLINESCENEQUALITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1493D100)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineSceneQuality_TypeDefinitionIndex = 55639;
+	inline static constexpr unsigned int CommandLineSceneQuality_TypeDefinitionIndex = 50702;
 
 	class CommandLineSceneQuality
 	{
@@ -26,14 +26,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESCENEQUALITY__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineSceneQuality* ALEKEEINDAO(::MoleMole::SceneQualityProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineSceneQuality* ICBKMNGPBJL(::MoleMole::SceneQualityProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineSceneQuality*(*)(::PVOID, ::MoleMole::SceneQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESCENEQUALITY_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineSceneQuality*(*)(::PVOID, ::MoleMole::SceneQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESCENEQUALITY_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::SceneQualityProfileContext* PMKOMFHNKOE(::MoleMole::SceneQualityProfileContext* LJBPECKCCEA)
+		::MoleMole::SceneQualityProfileContext* PEPACCOCMBP(::MoleMole::SceneQualityProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::SceneQualityProfileContext*(*)(::PVOID, ::MoleMole::SceneQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESCENEQUALITY_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::SceneQualityProfileContext*(*)(::PVOID, ::MoleMole::SceneQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINESCENEQUALITY_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

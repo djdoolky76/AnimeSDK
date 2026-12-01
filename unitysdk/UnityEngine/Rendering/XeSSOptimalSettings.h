@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int XeSSOptimalSettings_TypeDefinitionIndex = 6220;
+	inline static constexpr unsigned int XeSSOptimalSettings_TypeDefinitionIndex = 6223;
 
 	struct alignas(4) XeSSOptimalSettings
 	{

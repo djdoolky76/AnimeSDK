@@ -4,20 +4,20 @@
 
 namespace LitJson { class Lexer; }
 
-#define LITJSON_FSMCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB30B40)
+#define LITJSON_FSMCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0D7860)
 
 namespace LitJson
 {
-	inline static constexpr unsigned int FsmContext_TypeDefinitionIndex = 8500;
+	inline static constexpr unsigned int FsmContext_TypeDefinitionIndex = 7966;
 
 	class FsmContext : public ::System::Object
 	{
 	public:
 		::LitJson::Lexer* L; // 0x10
-		::System::Boolean Return; // 0x18
+		::System::Int32 NextState; // 0x18
+		::System::Boolean Return; // 0x1C
 		::System::Byte _padding0[0x3];
-		::System::Int32 StateStack; // 0x1C
-		::System::Int32 NextState; // 0x20
+		::System::Int32 StateStack; // 0x20
 
 		::System::Void _ctor()
 		{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_TAGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED616A0)
+#define FLUFFYUNDERWARE_DEVTOOLS_TAGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204DA890)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int TagAttribute_TypeDefinitionIndex = 28400;
+	inline static constexpr unsigned int TagAttribute_TypeDefinitionIndex = 29296;
 
 	class TagAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPPROCESSOR_PARALLELJOB_DISPATCHINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x2E4140)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_FOOTSTEPPROCESSOR_PARALLELJOB_DISPATCHINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x30B7E0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_FootStepProcessor_ParallelJob_DispatchIndex_TypeDefinitionIndex = 81244;
+	inline static constexpr unsigned int AnimationSubManager_FootStepProcessor_ParallelJob_DispatchIndex_TypeDefinitionIndex = 84406;
 
 	struct alignas(4) AnimationSubManager_FootStepProcessor_ParallelJob_DispatchIndex
 	{

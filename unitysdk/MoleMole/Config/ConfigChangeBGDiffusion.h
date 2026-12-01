@@ -4,19 +4,19 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGCHANGEBGDIFFUSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1B914230)
+#define MOLEMOLE_CONFIG_CONFIGCHANGEBGDIFFUSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D15D5D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigChangeBGDiffusion_TypeDefinitionIndex = 38528;
+	inline static constexpr unsigned int ConfigChangeBGDiffusion_TypeDefinitionIndex = 50333;
 
 	class ConfigChangeBGDiffusion : public ::System::Object
 	{
 	public:
 		::System::String* DiffusionOutKey; // 0x10
 		::System::String* DiffusionInKey; // 0x18
-		::System::Single FadeInDuration; // 0x20
-		::System::Single FadeOutDuration; // 0x24
+		::System::Single FadeOutDuration; // 0x20
+		::System::Single FadeInDuration; // 0x24
 
 		::System::Void _ctor()
 		{

@@ -10,7 +10,7 @@ namespace UnityEngine::UI::Collections { template <typename T> class IndexedSet_
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int GraphicRegistry_2_TypeDefinitionIndex = 18490;
+	inline static constexpr unsigned int GraphicRegistry_2_TypeDefinitionIndex = 19062;
 
 	template <typename T1, typename T2>
 	class GraphicRegistry_2 : public ::System::Object

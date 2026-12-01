@@ -5,11 +5,11 @@
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CHESSBOARDPATHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11E86D00)
+#define MOLEMOLE_CONFIG_CHESSBOARDPATHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13655700)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ChessboardPathConfig_TypeDefinitionIndex = 61940;
+	inline static constexpr unsigned int ChessboardPathConfig_TypeDefinitionIndex = 84895;
 
 	class ChessboardPathConfig : public ::System::Object
 	{

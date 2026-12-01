@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections { class IList; }
 
-#define FOUNDATION_LISTX_ILISTTORMTEXT_OFFSET UNITYSDK_OFFSET(0x1F37CD00)
+#define FOUNDATION_LISTX_ILISTTORMTEXT_OFFSET UNITYSDK_OFFSET(0x208F80F0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ListX_TypeDefinitionIndex = 8178;
+	inline static constexpr unsigned int ListX_TypeDefinitionIndex = 8471;
 
 	class ListX : public ::System::Object
 	{

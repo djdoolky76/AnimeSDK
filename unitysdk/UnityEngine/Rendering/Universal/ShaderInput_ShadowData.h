@@ -6,7 +6,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ShaderInput_ShadowData_TypeDefinitionIndex = 18301;
+	inline static constexpr unsigned int ShaderInput_ShadowData_TypeDefinitionIndex = 18872;
 
 	struct alignas(4) ShaderInput_ShadowData
 	{

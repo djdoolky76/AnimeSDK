@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/CampType.h"
 #include "unitysdk/MoleMole/MonoSceneObjectBase.h"
-#include "unitysdk/NKOFJNNCJHA.h"
+#include "unitysdk/NCLINMCFEDC.h"
 
-#define MOLEMOLE_MONOENTITY_GET_SUBTEMPLATEID_OFFSET UNITYSDK_OFFSET(0x162E0DD0)
-#define MOLEMOLE_MONOENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x162E0EF0)
+#define MOLEMOLE_MONOENTITY_GET_SUBTEMPLATEID_OFFSET UNITYSDK_OFFSET(0x1955B0F0)
+#define MOLEMOLE_MONOENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1B59FC20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEntity_TypeDefinitionIndex = 72187;
+	inline static constexpr unsigned int MonoEntity_TypeDefinitionIndex = 60238;
 
 	class MonoEntity : public ::MoleMole::MonoSceneObjectBase
 	{
 	public:
-		::NKOFJNNCJHA Type; // 0x38
-		::System::Int32 TemplateID; // 0x3C
-		::System::Int32 AIID; // 0x40
-		::MoleMole::Config::CampType campType; // 0x44
-		::System::Int32 MAFHHPKGGLP; // 0x48
+		::NCLINMCFEDC Type; // 0x30
+		::System::Int32 TemplateID; // 0x34
+		::System::Int32 AIID; // 0x38
+		::MoleMole::Config::CampType campType; // 0x3C
+		::System::Int32 LLBLBPAGAOM; // 0x40
 
 		::System::Void _ctor()
 		{

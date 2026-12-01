@@ -6,11 +6,11 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace NodeCanvas::Framework::Internal { class BBObjectParameter; }
 namespace System { class String; }
 
-#define SETENUMFLAG_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1E40EA80)
-#define SETENUMFLAG_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1E40EB20)
-#define SETENUMFLAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E40EDB0)
+#define SETENUMFLAG_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1FA7C710)
+#define SETENUMFLAG_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1FA7C7B0)
+#define SETENUMFLAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7CA40)
 
-inline static constexpr unsigned int SetEnumFlag_TypeDefinitionIndex = 30223;
+inline static constexpr unsigned int SetEnumFlag_TypeDefinitionIndex = 30297;
 
 class SetEnumFlag : public ::NodeCanvas::Framework::ActionTask
 {

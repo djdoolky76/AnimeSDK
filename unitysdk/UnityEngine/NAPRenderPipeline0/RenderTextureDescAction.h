@@ -7,14 +7,14 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { class Object; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1F770690)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1F770700)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F7703A0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F770390)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x20E62490)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x20E62500)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_INVOKE_OFFSET UNITYSDK_OFFSET(0x20E62040)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x20E62030)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int RenderTextureDescAction_TypeDefinitionIndex = 5929;
+	inline static constexpr unsigned int RenderTextureDescAction_TypeDefinitionIndex = 5932;
 
 	class RenderTextureDescAction : public ::System::MulticastDelegate
 	{
@@ -24,9 +24,9 @@ namespace UnityEngine::NAPRenderPipeline0
 			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::IntPtr))((::PBYTE)hIl2Cpp + UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION__CTOR_OFFSET))(this, object, method);
 		}
 
-		::System::Void Invoke(::UnityEngine::RenderTextureDescriptor& desc)
+		::UnityEngine::RenderTextureDescriptor Invoke(::UnityEngine::RenderTextureDescriptor& desc)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::RenderTextureDescriptor&))((::PBYTE)hIl2Cpp + UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_INVOKE_OFFSET))(this, desc);
+			return ((::UnityEngine::RenderTextureDescriptor(*)(::PVOID, ::UnityEngine::RenderTextureDescriptor&))((::PBYTE)hIl2Cpp + UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_INVOKE_OFFSET))(this, desc);
 		}
 
 		::System::IAsyncResult* BeginInvoke(::UnityEngine::RenderTextureDescriptor& desc, ::System::AsyncCallback* callback, ::System::Object* object)
@@ -34,9 +34,9 @@ namespace UnityEngine::NAPRenderPipeline0
 			return ((::System::IAsyncResult*(*)(::PVOID, ::UnityEngine::RenderTextureDescriptor&, ::System::AsyncCallback*, ::System::Object*))((::PBYTE)hIl2Cpp + UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_BEGININVOKE_OFFSET))(this, desc, callback, object);
 		}
 
-		::System::Void EndInvoke(::UnityEngine::RenderTextureDescriptor& desc, ::System::IAsyncResult* result)
+		::UnityEngine::RenderTextureDescriptor EndInvoke(::UnityEngine::RenderTextureDescriptor& desc, ::System::IAsyncResult* result)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::RenderTextureDescriptor&, ::System::IAsyncResult*))((::PBYTE)hIl2Cpp + UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_ENDINVOKE_OFFSET))(this, desc, result);
+			return ((::UnityEngine::RenderTextureDescriptor(*)(::PVOID, ::UnityEngine::RenderTextureDescriptor&, ::System::IAsyncResult*))((::PBYTE)hIl2Cpp + UNITYENGINE_NAPRENDERPIPELINE0_RENDERTEXTUREDESCACTION_ENDINVOKE_OFFSET))(this, desc, result);
 		}
 	};
 }

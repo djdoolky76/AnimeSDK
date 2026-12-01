@@ -6,11 +6,11 @@ namespace MoleMole::Config { class NewMonoSceneMap3DConfig_BottomAndFontConfig; 
 namespace MoleMole::Config { class NewMonoSceneMap3DConfig_GroupStateControlData; }
 namespace MoleMole::Config { class NewMonoSceneMap3DConfig_LayerConfig; }
 
-#define MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_NEWCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B935B10)
+#define MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_NEWCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D172630)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int NewMonoSceneMap3DConfig_NewConfig_TypeDefinitionIndex = 45122;
+	inline static constexpr unsigned int NewMonoSceneMap3DConfig_NewConfig_TypeDefinitionIndex = 84037;
 
 	class NewMonoSceneMap3DConfig_NewConfig : public ::System::Object
 	{

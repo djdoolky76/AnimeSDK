@@ -3,32 +3,32 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GraphicSettingProfileType_TypeDefinitionIndex = 89146;
+	inline static constexpr unsigned int GraphicSettingProfileType_TypeDefinitionIndex = 78792;
 
 	enum class GraphicSettingProfileType : ::System::Int32
 	{
-		ShadowQuality = 5,
-		SceneQuality = 18,
-		ModelQuality = 12,
-		RenderScale = 4,
-		VSync = 3,
-		ParticleQuality = 10,
-		AnisotropicSampling = 23,
-		ShadingQuality = 17,
 		FrameRate = 2,
 		Distortion = 16,
-		GlobalIllumination = 21,
-		LoopSubdivision = 22,
-		Bloom = 8,
-		VolumetricCloud = 13,
-		AntiAlias = 6,
-		MirrorReflection = 9,
-		VolumetricFog = 7,
-		AutoExposure = 20,
-		None = 0,
+		RenderScale = 4,
+		ParticleQuality = 10,
 		DpiFactor = 11,
+		MirrorReflection = 9,
+		ShadowQuality = 5,
+		AntiAlias = 6,
 		SceneGlare = 19,
+		GlobalIllumination = 21,
+		AutoExposure = 20,
 		MotionBlur = 15,
+		LoopSubdivision = 22,
+		ModelQuality = 12,
+		SceneQuality = 18,
 		DepthOfField = 14,
+		ShadingQuality = 17,
+		VolumetricCloud = 13,
+		VolumetricFog = 7,
+		AnisotropicSampling = 23,
+		Bloom = 8,
+		VSync = 3,
+		None = 0,
 	};
 }

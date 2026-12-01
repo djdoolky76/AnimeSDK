@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class Light; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTUTILS_CALCULATELIGHTMATRIX_OFFSET UNITYSDK_OFFSET(0x1E976D60)
+#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTUTILS_CALCULATELIGHTMATRIX_OFFSET UNITYSDK_OFFSET(0x2006A900)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int LightUtils_TypeDefinitionIndex = 5993;
+	inline static constexpr unsigned int LightUtils_TypeDefinitionIndex = 5996;
 
 	class LightUtils : public ::System::Object
 	{

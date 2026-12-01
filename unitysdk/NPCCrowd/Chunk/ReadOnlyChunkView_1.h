@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Chunk
 {
-	inline static constexpr unsigned int ReadOnlyChunkView_1_TypeDefinitionIndex = 8872;
+	inline static constexpr unsigned int ReadOnlyChunkView_1_TypeDefinitionIndex = 8983;
 
 	template <typename T>
 	struct alignas(8) ReadOnlyChunkView_1

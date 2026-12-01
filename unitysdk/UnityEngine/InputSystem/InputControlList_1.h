@@ -6,7 +6,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputControlList_1_TypeDefinitionIndex = 31684;
+	inline static constexpr unsigned int InputControlList_1_TypeDefinitionIndex = 32592;
 
 	template <typename T>
 	struct alignas(8) InputControlList_1

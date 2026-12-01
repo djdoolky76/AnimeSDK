@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXCHECKOUTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1D37C140)
+#define MIHOYO_SDK_PC_OS_XBOXCHECKOUTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1E97B570)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxCheckoutParam_TypeDefinitionIndex = 19954;
+	inline static constexpr unsigned int XboxCheckoutParam_TypeDefinitionIndex = 20520;
 
 	class XboxCheckoutParam : public ::System::Object
 	{

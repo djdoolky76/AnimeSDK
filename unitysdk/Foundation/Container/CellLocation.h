@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_CONTAINER_CELLLOCATION_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x2000C460)
-#define FOUNDATION_CONTAINER_CELLLOCATION_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x2000C480)
-#define FOUNDATION_CONTAINER_CELLLOCATION__CCTOR_OFFSET UNITYSDK_OFFSET(0x2000C500)
+#define FOUNDATION_CONTAINER_CELLLOCATION_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x21787E30)
+#define FOUNDATION_CONTAINER_CELLLOCATION_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x21787E50)
+#define FOUNDATION_CONTAINER_CELLLOCATION__CCTOR_OFFSET UNITYSDK_OFFSET(0x21787ED0)
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int CellLocation_TypeDefinitionIndex = 8984;
+	inline static constexpr unsigned int CellLocation_TypeDefinitionIndex = 9057;
 
 	struct alignas(4) CellLocation
 	{
 		static ::Foundation::Container::CellLocation* StaticGet_Null()
 		{
-			return (::Foundation::Container::CellLocation*)Il2CppClass::FromTypeDefinitionIndex(CellLocation_TypeDefinitionIndex)->GetStaticField(0x3B50);
+			return (::Foundation::Container::CellLocation*)Il2CppClass::FromTypeDefinitionIndex(CellLocation_TypeDefinitionIndex)->GetStaticField(0x3BA0);
 		}
 		::System::Int32 X; // 0x10
 		::System::Int32 Z; // 0x14

@@ -4,9 +4,9 @@
 
 namespace System { class String; }
 
-#define MONOUIEXPANDANDSHRINKCELL_CONIG__CTOR_OFFSET UNITYSDK_OFFSET(0xEB3CC30)
+#define MONOUIEXPANDANDSHRINKCELL_CONIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10D2BA10)
 
-inline static constexpr unsigned int MonoUIExpandAndShrinkCell_Conig_TypeDefinitionIndex = 71869;
+inline static constexpr unsigned int MonoUIExpandAndShrinkCell_Conig_TypeDefinitionIndex = 75434;
 
 class MonoUIExpandAndShrinkCell_Conig : public ::System::Object
 {

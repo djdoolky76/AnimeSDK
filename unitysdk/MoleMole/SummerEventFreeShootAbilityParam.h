@@ -4,17 +4,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SUMMEREVENTFREESHOOTABILITYPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x14B2D390)
+#define MOLEMOLE_SUMMEREVENTFREESHOOTABILITYPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x13D53D20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SummerEventFreeShootAbilityParam_TypeDefinitionIndex = 63172;
+	inline static constexpr unsigned int SummerEventFreeShootAbilityParam_TypeDefinitionIndex = 61982;
 
 	class SummerEventFreeShootAbilityParam : public ::MoleMole::SummerEventWeaponSkillParamBase
 	{
 	public:
-		::System::String* ModifierName; // 0x50
-		::System::String* AbilityName; // 0x58
+		::System::String* AbilityName; // 0x50
+		::System::String* ModifierName; // 0x58
 
 		::System::Void _ctor()
 		{

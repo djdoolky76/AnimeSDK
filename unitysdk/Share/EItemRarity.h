@@ -3,15 +3,15 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EItemRarity_TypeDefinitionIndex = 10266;
+	inline static constexpr unsigned int EItemRarity_TypeDefinitionIndex = 11410;
 
 	enum class EItemRarity : ::System::Int16
 	{
-		SR = 3,
-		UR = 5,
 		SSR = 4,
-		N = 1,
+		SR = 3,
 		EnumCount = 6,
+		N = 1,
+		UR = 5,
 		R = 2,
 	};
 }

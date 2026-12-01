@@ -8,7 +8,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeVector_1_TypeDefinitionIndex = 9112;
+	inline static constexpr unsigned int NativeVector_1_TypeDefinitionIndex = 8781;
 
 	template <typename T>
 	struct alignas(8) NativeVector_1

@@ -6,13 +6,13 @@ namespace Newtonsoft::Json::Linq { class JProperty; }
 namespace Newtonsoft::Json::Linq { class JToken; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define NEWTONSOFT_JSON_LINQ_JOBJECT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6F3BB0)
-#define NEWTONSOFT_JSON_LINQ_JOBJECT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6F3BF0)
-#define NEWTONSOFT_JSON_LINQ_JOBJECT___C__PROPERTYVALUES_B__22_0_OFFSET UNITYSDK_OFFSET(0x1F6F3C00)
+#define NEWTONSOFT_JSON_LINQ_JOBJECT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20E020B0)
+#define NEWTONSOFT_JSON_LINQ_JOBJECT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20E020F0)
+#define NEWTONSOFT_JSON_LINQ_JOBJECT___C__PROPERTYVALUES_B__22_0_OFFSET UNITYSDK_OFFSET(0x20E02100)
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int JObject___c_TypeDefinitionIndex = 7185;
+	inline static constexpr unsigned int JObject___c_TypeDefinitionIndex = 7190;
 
 	class JObject___c : public ::System::Object
 	{

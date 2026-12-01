@@ -3,7 +3,7 @@
 #include "unitysdk/Foundation/AssetRequestHandle.h"
 #include "unitysdk/MoleMole/Config/TerrainMatType.h"
 #include "unitysdk/MoleMole/Config/WeatherType.h"
-#include "unitysdk/MoleMole/MonoTerrainZoneVoxel_BEFDJNDCGNA.h"
+#include "unitysdk/MoleMole/MonoTerrainZoneVoxel_INDPFPKLHFF.h"
 #include "unitysdk/System/Collections/Generic/KeyValuePair_2.h"
 #include "unitysdk/UnityEngine/Bounds.h"
 #include "unitysdk/UnityEngine/Color.h"
@@ -13,7 +13,7 @@
 #include "unitysdk/UnityEngine/Vector3Int.h"
 #include "unitysdk/System/Numerics/Vector3.h"
 
-class EPBCKEFEADP;
+class HDEFJJKJMCL;
 namespace MoleMole { class MonoDynamicObjectVoxel; }
 namespace MoleMole { class MonoStageEnv; }
 namespace MoleMole { class MonoTerrainZoneVoxel_VoxelData; }
@@ -30,84 +30,84 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class Object; }
 
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_ACLMIIKMPIA_OFFSET UNITYSDK_OFFSET(0x14B06530)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_ADDDYNAMICOBJECTVOXEL_OFFSET UNITYSDK_OFFSET(0x14B06580)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_BBGBCMHBNND_OFFSET UNITYSDK_OFFSET(0x14B07C90)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_BLPACEFLCDN_OFFSET UNITYSDK_OFFSET(0x14B07BC0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_CFNGPFKIFBH_OFFSET UNITYSDK_OFFSET(0x14B074D0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_DLNIAHNJGEA_OFFSET UNITYSDK_OFFSET(0x14B04CC0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_EAKMJJAPJHH_OFFSET UNITYSDK_OFFSET(0x14B079E0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_EGGMEAGKBHA_1_OFFSET UNITYSDK_OFFSET(0x14B07990)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_EGGMEAGKBHA_OFFSET UNITYSDK_OFFSET(0x14B072B0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_EMPHMNMDPNK_OFFSET UNITYSDK_OFFSET(0x14B07360)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_COMPRESSEDARRAY_OFFSET UNITYSDK_OFFSET(0x14B06170)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_OCT_OFFSET UNITYSDK_OFFSET(0x14B05910)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_OFFSET UNITYSDK_OFFSET(0x14B05810)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_RAWARRAY_OFFSET UNITYSDK_OFFSET(0x14B05E80)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_FNADNKNOBAK_OFFSET UNITYSDK_OFFSET(0x14B06CD0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_GETSURFACECOVERSWITCHINFO_OFFSET UNITYSDK_OFFSET(0x14B04220)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_GETSURFACESWITCHINFO_OFFSET UNITYSDK_OFFSET(0x14B04090)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_GETUNSCALEPOS_OFFSET UNITYSDK_OFFSET(0x14B054F0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_GETVOXEL_OFFSET UNITYSDK_OFFSET(0x14B055E0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_GKOCBBPAJLE_OFFSET UNITYSDK_OFFSET(0x14B07400)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_GMECMEFOPAA_OFFSET UNITYSDK_OFFSET(0x14B066E0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_HHCBLPDCJNA_OFFSET UNITYSDK_OFFSET(0x14B06E30)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_HLMELOGOJOD_OFFSET UNITYSDK_OFFSET(0x14B07DB0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_IFKNLGPGBCN_OFFSET UNITYSDK_OFFSET(0x14B07530)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_JAFAACAOEAK_OFFSET UNITYSDK_OFFSET(0x14B07E60)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_JGJFJHDCEEJ_OFFSET UNITYSDK_OFFSET(0x14B07020)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_KAPDOGMKOFM_OFFSET UNITYSDK_OFFSET(0x14B07D30)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_KBBMEMOKAEL_OFFSET UNITYSDK_OFFSET(0x14B04890)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_KDKOCNKFDMK_OFFSET UNITYSDK_OFFSET(0x14B05790)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_LICEFPEPFFJ_OFFSET UNITYSDK_OFFSET(0x14B07CD0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_MFCMKKHOILI_OFFSET UNITYSDK_OFFSET(0x14B07080)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_MKGGEIBDIJG_OFFSET UNITYSDK_OFFSET(0x14B07840)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_MPOJPEPOAOL_OFFSET UNITYSDK_OFFSET(0x14B04670)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_NIAMOGANEPN_OFFSET UNITYSDK_OFFSET(0x14B077A0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_NNMLOACDCDF_OFFSET UNITYSDK_OFFSET(0x14B07300)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_ODOAPLFHCCC_OFFSET UNITYSDK_OFFSET(0x14B04FC0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_OKHBPJHGPLP_OFFSET UNITYSDK_OFFSET(0x14B07460)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x14B045F0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_ONENABLE_OFFSET UNITYSDK_OFFSET(0x14B045B0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_PACKMATTYPE_OFFSET UNITYSDK_OFFSET(0x14B04380)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_PACKSPANDATATOTOP_OFFSET UNITYSDK_OFFSET(0x14B04560)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_REMOVEDYNAMICOBJECTVOXEL_OFFSET UNITYSDK_OFFSET(0x14B06630)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_RESETVOXEL_OFFSET UNITYSDK_OFFSET(0x14B05590)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_START_OFFSET UNITYSDK_OFFSET(0x14B04B70)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_UNPACKMATTYPE_OFFSET UNITYSDK_OFFSET(0x14B044C0)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL_UPDATE_OFFSET UNITYSDK_OFFSET(0x14B04F70)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL__CCTOR_OFFSET UNITYSDK_OFFSET(0x14B06C60)
-#define MOLEMOLE_MONOTERRAINZONEVOXEL__CTOR_OFFSET UNITYSDK_OFFSET(0x14B068E0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_ADDDYNAMICOBJECTVOXEL_OFFSET UNITYSDK_OFFSET(0x13D2C820)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_AEGDPKOOBMN_OFFSET UNITYSDK_OFFSET(0x13D2A910)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_ALINLKOJOKG_OFFSET UNITYSDK_OFFSET(0x13D2DCE0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_DFKBJMLPFJM_1_OFFSET UNITYSDK_OFFSET(0x13D2D770)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_DFKBJMLPFJM_OFFSET UNITYSDK_OFFSET(0x13D2CF70)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_DNOMDBFCOND_OFFSET UNITYSDK_OFFSET(0x13D2DEE0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_EBHAIGEBLLN_OFFSET UNITYSDK_OFFSET(0x13D2DA40)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_EKNKPJEOOGN_OFFSET UNITYSDK_OFFSET(0x13D2D4E0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_FBAIHGPHLPI_OFFSET UNITYSDK_OFFSET(0x13D2AB30)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_COMPRESSEDARRAY_OFFSET UNITYSDK_OFFSET(0x13D2C410)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_OCT_OFFSET UNITYSDK_OFFSET(0x13D2BBB0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_OFFSET UNITYSDK_OFFSET(0x13D2BAB0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_RAWARRAY_OFFSET UNITYSDK_OFFSET(0x13D2C120)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_FIMMGCFOAGE_OFFSET UNITYSDK_OFFSET(0x13D2D920)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_FKDIDKBNAPF_OFFSET UNITYSDK_OFFSET(0x13D2D120)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_GBINNLNJHEA_OFFSET UNITYSDK_OFFSET(0x13D2DD90)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_GETSURFACECOVERSWITCHINFO_OFFSET UNITYSDK_OFFSET(0x13D2A4C0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_GETSURFACESWITCHINFO_OFFSET UNITYSDK_OFFSET(0x13D2A330)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_GETUNSCALEPOS_OFFSET UNITYSDK_OFFSET(0x13D2B790)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_GETVOXEL_OFFSET UNITYSDK_OFFSET(0x13D2B880)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_GNBPLIDGCOB_OFFSET UNITYSDK_OFFSET(0x13D2BA30)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_HFIDCDIKPJD_OFFSET UNITYSDK_OFFSET(0x13D2D300)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_HLKDAILMKHK_OFFSET UNITYSDK_OFFSET(0x13D2D1E0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_IJOOKHMGPGH_OFFSET UNITYSDK_OFFSET(0x13D2D540)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_ILPPLIEJMMO_OFFSET UNITYSDK_OFFSET(0x13D2D080)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_ININBKIEEIF_OFFSET UNITYSDK_OFFSET(0x13D2B260)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_JBJJLFKNJEJ_OFFSET UNITYSDK_OFFSET(0x13D2D730)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_JIBAMCJIFFL_OFFSET UNITYSDK_OFFSET(0x13D2DAB0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_JJHPJDDLOHG_OFFSET UNITYSDK_OFFSET(0x13D2C7D0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_JNIIGNJLLNI_OFFSET UNITYSDK_OFFSET(0x13D2D020)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_LAEGAKPIIME_OFFSET UNITYSDK_OFFSET(0x13D2AF60)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_MCNGKNLAFHI_OFFSET UNITYSDK_OFFSET(0x13D2D9F0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_NACGCOLNMGF_OFFSET UNITYSDK_OFFSET(0x13D2D180)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_NNHGDEOFIPO_OFFSET UNITYSDK_OFFSET(0x13D2D7C0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_NOCLAILEJFG_OFFSET UNITYSDK_OFFSET(0x13D2D280)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_OGLNNEKMJPI_OFFSET UNITYSDK_OFFSET(0x13D2CFC0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x13D2A890)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_ONENABLE_OFFSET UNITYSDK_OFFSET(0x13D2A850)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_PACKMATTYPE_OFFSET UNITYSDK_OFFSET(0x13D2A620)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_PACKSPANDATATOTOP_OFFSET UNITYSDK_OFFSET(0x13D2A800)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_PHDEIBCHJON_OFFSET UNITYSDK_OFFSET(0x13D2C980)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_REMOVEDYNAMICOBJECTVOXEL_OFFSET UNITYSDK_OFFSET(0x13D2C8D0)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_RESETVOXEL_OFFSET UNITYSDK_OFFSET(0x13D2B830)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_START_OFFSET UNITYSDK_OFFSET(0x13D2AE10)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_UNPACKMATTYPE_OFFSET UNITYSDK_OFFSET(0x13D2A760)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL_UPDATE_OFFSET UNITYSDK_OFFSET(0x13D2B210)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL__CCTOR_OFFSET UNITYSDK_OFFSET(0x13D2CF00)
+#define MOLEMOLE_MONOTERRAINZONEVOXEL__CTOR_OFFSET UNITYSDK_OFFSET(0x13D2CB80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoTerrainZoneVoxel_TypeDefinitionIndex = 63475;
+	inline static constexpr unsigned int MonoTerrainZoneVoxel_TypeDefinitionIndex = 86811;
 
 	class MonoTerrainZoneVoxel : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Action_1<::UnityEngine::Vector3>** StaticGet_MJDJHIIOPBA()
+		static ::System::Action_1<::UnityEngine::Vector3>** StaticGet_INCJECJAKNM()
 		{
-			return (::System::Action_1<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(MonoTerrainZoneVoxel_TypeDefinitionIndex)->GetStaticField(0x34B00);
+			return (::System::Action_1<::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(MonoTerrainZoneVoxel_TypeDefinitionIndex)->GetStaticField(0x370F0);
+		}
+		static ::System::Int32* StaticGet_PIKIFPDHJHC()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoTerrainZoneVoxel_TypeDefinitionIndex)->GetStaticField(0xBCB0);
 		}
 		static ::System::Byte* StaticGet_BASE_MAT_MAX_RANGE()
 		{
-			return (::System::Byte*)Il2CppClass::FromTypeDefinitionIndex(MonoTerrainZoneVoxel_TypeDefinitionIndex)->GetStaticField(0xB1E0);
+			return (::System::Byte*)Il2CppClass::FromTypeDefinitionIndex(MonoTerrainZoneVoxel_TypeDefinitionIndex)->GetStaticField(0xBCB4);
 		}
 		static ::System::Byte* StaticGet_COVER_MAT_MAX_RANGE()
 		{
-			return (::System::Byte*)Il2CppClass::FromTypeDefinitionIndex(MonoTerrainZoneVoxel_TypeDefinitionIndex)->GetStaticField(0xB1E1);
+			return (::System::Byte*)Il2CppClass::FromTypeDefinitionIndex(MonoTerrainZoneVoxel_TypeDefinitionIndex)->GetStaticField(0xBCB5);
 		}
-		static ::System::Int32* StaticGet_FDHDEMNIEPN()
+		static ::System::Int32* StaticGet_FPENCPMKECC()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoTerrainZoneVoxel_TypeDefinitionIndex)->GetStaticField(0xB1E4);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoTerrainZoneVoxel_TypeDefinitionIndex)->GetStaticField(0xBCB8);
 		}
-		static ::System::Int32* StaticGet_LNPPKAKOEIO()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoTerrainZoneVoxel_TypeDefinitionIndex)->GetStaticField(0xB1E8);
-		}
-		// static const ::System::String* MJLJOFBPILB; // 0x0
-		::MoleMole::MonoTerrainZoneVoxel_BEFDJNDCGNA OFCENPKIIKD; // 0x18
+		// static const ::System::String* FLMMFILFNCD; // 0x0
+		::MoleMole::MonoTerrainZoneVoxel_INDPFPKLHFF KGKMGJJIOOJ; // 0x18
 		::MoleMole::Config::WeatherType bakedWeatherType; // 0x1C
 		::Il2CppArray<::System::Object*>* weatherVoxelData; // 0x20
 		::MoleMole::Voxel::VoxelArray* weatherVoxelArray; // 0x28
@@ -119,33 +119,33 @@ namespace MoleMole
 		::System::Single QueryRadis; // 0x64
 		::UnityEngine::Vector3 CharacterPos; // 0x68
 		::UnityEngine::Vector3 VoxelCharacterPos; // 0x74
-		::MoleMole::MonoStageEnv* EEPBBJJPAHG; // 0x80
-		::System::Boolean HKBHKFPCJND; // 0x88
+		::MoleMole::MonoStageEnv* AFENNPNLGPB; // 0x80
+		::System::Boolean BLDNJIPOLEI; // 0x88
 		::System::Byte _padding0[0x3];
 		::MoleMole::Config::WeatherType _currentTerrainWeatherType; // 0x8C
-		::System::Collections::Generic::List_1<::System::Byte>* EPHAGOFLDFG; // 0x90
-		::MoleMole::Voxel::VoxelArray* DLJIDNPNDMA; // 0x98
-		::System::Boolean FFOEGJPGLMN; // 0xA0
+		::System::Collections::Generic::List_1<::System::Byte>* FNBBNIMMFJL; // 0x90
+		::MoleMole::Voxel::VoxelArray* NAJDDDCLECE; // 0x98
+		::System::Boolean KJPPOBACPPC; // 0xA0
 		::System::Byte _padding1[0x7];
-		::Foundation::AssetRequestHandle NNBIHDEFEHC; // 0xA8
-		::MoleMole::Voxel::VoxelCompressArray* ILEHLMFOJOF; // 0xC8
-		::EPBCKEFEADP* LOBPIJMBMPF; // 0xD0
-		::Il2CppArray<::UnityEngine::Color>* BFFHKHOGBNP; // 0xD8
-		::UnityEngine::Material* LIDEAIFDGOG; // 0xE0
-		::System::Boolean PFCILMCGMKD; // 0xE8
+		::Foundation::AssetRequestHandle MAPDHPLGJLA; // 0xA8
+		::MoleMole::Voxel::VoxelCompressArray* LHCCCGPMFPN; // 0xC8
+		::HDEFJJKJMCL* AFIEELEGFII; // 0xD0
+		::Il2CppArray<::UnityEngine::Color>* BBMABLGPFLN; // 0xD8
+		::UnityEngine::Material* GJHKPCDOKKD; // 0xE0
+		::System::Boolean NMPDJOPDBAN; // 0xE8
 		::System::Byte _padding2[0x3];
-		::UnityEngine::Bounds JIAGKPFBPKP; // 0xEC
+		::UnityEngine::Bounds OMJAAPGIBEK; // 0xEC
 		::System::Byte _padding3[0x4];
-		::UnityEngine::ComputeBuffer* MKDPHFDFBFL; // 0x108
-		::Foundation::AssetRequestHandle MFOAGFOOJAP; // 0x110
+		::UnityEngine::ComputeBuffer* JJOPNGNEKHB; // 0x108
+		::Foundation::AssetRequestHandle MJFKJELAKCA; // 0x110
 		::Il2CppArray<::System::Object*>* defaultTerrainMatTypes; // 0x130
 		::System::Boolean isWorking; // 0x138
-		::System::Boolean AIIOCFOHMFD; // 0x139
+		::System::Boolean JOCGMEABCEL; // 0x139
 		::System::Byte _padding4[0x2];
-		::System::Int32 JILAACIGKPN; // 0x13C
-		::System::Collections::Generic::Dictionary_2<::MoleMole::Config::WeatherType, ::System::Byte>* MPFLHIPOAGD; // 0x140
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* LNHNEAHBKII; // 0x148
-		::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Int32> NIFIDOODANP; // 0x150
+		::System::Int32 CCKMLHAHEML; // 0x13C
+		::System::Collections::Generic::Dictionary_2<::MoleMole::Config::WeatherType, ::System::Byte>* HJDHJHAMHPL; // 0x140
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* HCJIHAPKKDK; // 0x148
+		::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Int32> MFLLDPCGLOB; // 0x150
 
 		::System::Void _ctor()
 		{
@@ -157,29 +157,29 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL__CCTOR_OFFSET))();
 		}
 
-		static ::System::Void GetSurfaceSwitchInfo(::MoleMole::Config::TerrainMatType KNNDDLMOKCG, ::System::String*& GCMFNEDFOAK, ::System::String*& BLNPKKGMONJ)
+		static ::System::Void GetSurfaceSwitchInfo(::MoleMole::Config::TerrainMatType HCAFNNCCBEP, ::System::String*& CDHFKOMMGOB, ::System::String*& OJBPGCPMGIA)
 		{
-			return ((::System::Void(*)(::MoleMole::Config::TerrainMatType, ::System::String*&, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GETSURFACESWITCHINFO_OFFSET))(KNNDDLMOKCG, GCMFNEDFOAK, BLNPKKGMONJ);
+			return ((::System::Void(*)(::MoleMole::Config::TerrainMatType, ::System::String*&, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GETSURFACESWITCHINFO_OFFSET))(HCAFNNCCBEP, CDHFKOMMGOB, OJBPGCPMGIA);
 		}
 
-		static ::System::Void GetSurfaceCoverSwitchInfo(::MoleMole::Config::TerrainMatType KNNDDLMOKCG, ::System::String*& GCMFNEDFOAK, ::System::String*& BLNPKKGMONJ)
+		static ::System::Void GetSurfaceCoverSwitchInfo(::MoleMole::Config::TerrainMatType HCAFNNCCBEP, ::System::String*& CDHFKOMMGOB, ::System::String*& OJBPGCPMGIA)
 		{
-			return ((::System::Void(*)(::MoleMole::Config::TerrainMatType, ::System::String*&, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GETSURFACECOVERSWITCHINFO_OFFSET))(KNNDDLMOKCG, GCMFNEDFOAK, BLNPKKGMONJ);
+			return ((::System::Void(*)(::MoleMole::Config::TerrainMatType, ::System::String*&, ::System::String*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GETSURFACECOVERSWITCHINFO_OFFSET))(HCAFNNCCBEP, CDHFKOMMGOB, OJBPGCPMGIA);
 		}
 
-		static ::System::Void PackMatType(::System::Int32 APHIOACPOIA, ::System::Int32 NMNENPNKDDG, ::System::Byte& ABGCEKBKIEI)
+		static ::System::Void PackMatType(::System::Int32 MCPAIBOFCNI, ::System::Int32 NGGGACNHHKL, ::System::Byte& BLBDJGIJBPM)
 		{
-			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_PACKMATTYPE_OFFSET))(APHIOACPOIA, NMNENPNKDDG, ABGCEKBKIEI);
+			return ((::System::Void(*)(::System::Int32, ::System::Int32, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_PACKMATTYPE_OFFSET))(MCPAIBOFCNI, NGGGACNHHKL, BLBDJGIJBPM);
 		}
 
-		static ::System::Void UnpackMatType(::System::Byte ABGCEKBKIEI, ::System::Byte& HCMCEJGHNCJ, ::System::Byte& EHMEODELCMC)
+		static ::System::Void UnpackMatType(::System::Byte BLBDJGIJBPM, ::System::Byte& LMOJMHKLKPK, ::System::Byte& FIMOMFKMPEC)
 		{
-			return ((::System::Void(*)(::System::Byte, ::System::Byte&, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_UNPACKMATTYPE_OFFSET))(ABGCEKBKIEI, HCMCEJGHNCJ, EHMEODELCMC);
+			return ((::System::Void(*)(::System::Byte, ::System::Byte&, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_UNPACKMATTYPE_OFFSET))(BLBDJGIJBPM, LMOJMHKLKPK, FIMOMFKMPEC);
 		}
 
-		static ::System::Int32 PackSpanDataToTop(::System::Int16 LJBPECKCCEA, ::System::Int32 FHMHCDPLGPG)
+		static ::System::Int32 PackSpanDataToTop(::System::Int16 PHHDCIKMJBO, ::System::Int32 JBMFDDPAFMO)
 		{
-			return ((::System::Int32(*)(::System::Int16, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_PACKSPANDATATOTOP_OFFSET))(LJBPECKCCEA, FHMHCDPLGPG);
+			return ((::System::Int32(*)(::System::Int16, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_PACKSPANDATATOTOP_OFFSET))(PHHDCIKMJBO, JBMFDDPAFMO);
 		}
 
 		::System::Void OnEnable()
@@ -202,9 +202,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_UPDATE_OFFSET))(this);
 		}
 
-		::UnityEngine::Vector3 GetUnScalePos(::UnityEngine::Vector3 CKPGOKHECCH)
+		::UnityEngine::Vector3 GetUnScalePos(::UnityEngine::Vector3 LHCBBLIBCLL)
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GETUNSCALEPOS_OFFSET))(this, CKPGOKHECCH);
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GETUNSCALEPOS_OFFSET))(this, LHCBBLIBCLL);
 		}
 
 		::System::Void ResetVoxel()
@@ -212,179 +212,179 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_RESETVOXEL_OFFSET))(this);
 		}
 
-		::System::Boolean GetVoxel(::UnityEngine::Vector3 CKPGOKHECCH, ::System::Collections::Generic::List_1<::System::Byte>*& PILELGPBCLL)
+		::System::Boolean GetVoxel(::UnityEngine::Vector3 LHCBBLIBCLL, ::System::Collections::Generic::List_1<::System::Byte>*& GLGLDJLPKOA)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Collections::Generic::List_1<::System::Byte>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GETVOXEL_OFFSET))(this, CKPGOKHECCH, PILELGPBCLL);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Collections::Generic::List_1<::System::Byte>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GETVOXEL_OFFSET))(this, LHCBBLIBCLL, GLGLDJLPKOA);
 		}
 
-		::System::Boolean FetchVoxelWithLayer(::UnityEngine::Vector3 CKPGOKHECCH, ::System::Byte& PJDMCGIFAPI, ::System::Byte& FJIPMELDMDF)
+		::System::Boolean FetchVoxelWithLayer(::UnityEngine::Vector3 LHCBBLIBCLL, ::System::Byte& ODLANLGEJLM, ::System::Byte& GIOIFOKJEFG)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Byte&, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_OFFSET))(this, CKPGOKHECCH, PJDMCGIFAPI, FJIPMELDMDF);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Byte&, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_OFFSET))(this, LHCBBLIBCLL, ODLANLGEJLM, GIOIFOKJEFG);
 		}
 
-		::System::Boolean FetchVoxelWithLayer_RawArray(::UnityEngine::Vector3 CKPGOKHECCH, ::System::Byte& PJDMCGIFAPI, ::System::Byte& FJIPMELDMDF)
+		::System::Boolean FetchVoxelWithLayer_RawArray(::UnityEngine::Vector3 LHCBBLIBCLL, ::System::Byte& ODLANLGEJLM, ::System::Byte& GIOIFOKJEFG)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Byte&, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_RAWARRAY_OFFSET))(this, CKPGOKHECCH, PJDMCGIFAPI, FJIPMELDMDF);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Byte&, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_RAWARRAY_OFFSET))(this, LHCBBLIBCLL, ODLANLGEJLM, GIOIFOKJEFG);
 		}
 
-		::System::Void AddDynamicObjectVoxel(::MoleMole::MonoDynamicObjectVoxel* LJACIKAEILI)
+		::System::Void AddDynamicObjectVoxel(::MoleMole::MonoDynamicObjectVoxel* PFJDBDNINDD)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoDynamicObjectVoxel*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_ADDDYNAMICOBJECTVOXEL_OFFSET))(this, LJACIKAEILI);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoDynamicObjectVoxel*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_ADDDYNAMICOBJECTVOXEL_OFFSET))(this, PFJDBDNINDD);
 		}
 
-		::System::Void RemoveDynamicObjectVoxel(::MoleMole::MonoDynamicObjectVoxel* LJACIKAEILI)
+		::System::Void RemoveDynamicObjectVoxel(::MoleMole::MonoDynamicObjectVoxel* PFJDBDNINDD)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoDynamicObjectVoxel*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_REMOVEDYNAMICOBJECTVOXEL_OFFSET))(this, LJACIKAEILI);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoDynamicObjectVoxel*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_REMOVEDYNAMICOBJECTVOXEL_OFFSET))(this, PFJDBDNINDD);
 		}
 
-		::System::Boolean FetchVoxelWithLayer_CompressedArray(::UnityEngine::Vector3 CKPGOKHECCH, ::System::Byte& PJDMCGIFAPI, ::System::Byte& FJIPMELDMDF)
+		::System::Boolean FetchVoxelWithLayer_CompressedArray(::UnityEngine::Vector3 LHCBBLIBCLL, ::System::Byte& ODLANLGEJLM, ::System::Byte& GIOIFOKJEFG)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Byte&, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_COMPRESSEDARRAY_OFFSET))(this, CKPGOKHECCH, PJDMCGIFAPI, FJIPMELDMDF);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Byte&, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_COMPRESSEDARRAY_OFFSET))(this, LHCBBLIBCLL, ODLANLGEJLM, GIOIFOKJEFG);
 		}
 
-		::System::Boolean FetchVoxelWithLayer_Oct(::UnityEngine::Vector3 CKPGOKHECCH, ::System::Byte& PJDMCGIFAPI, ::System::Byte& FJIPMELDMDF)
+		::System::Boolean FetchVoxelWithLayer_Oct(::UnityEngine::Vector3 LHCBBLIBCLL, ::System::Byte& ODLANLGEJLM, ::System::Byte& GIOIFOKJEFG)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Byte&, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_OCT_OFFSET))(this, CKPGOKHECCH, PJDMCGIFAPI, FJIPMELDMDF);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3, ::System::Byte&, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FETCHVOXELWITHLAYER_OCT_OFFSET))(this, LHCBBLIBCLL, ODLANLGEJLM, GIOIFOKJEFG);
 		}
 
-		::System::Void FNADNKNOBAK()
+		static ::System::Void JJHPJDDLOHG(::UnityEngine::Vector3& DNDEDPBHDOD)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FNADNKNOBAK_OFFSET))(this);
+			return ((::System::Void(*)(::UnityEngine::Vector3&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_JJHPJDDLOHG_OFFSET))(DNDEDPBHDOD);
 		}
 
-		::UnityEngine::ComputeBuffer* JGJFJHDCEEJ()
+		::System::Void DFKBJMLPFJM(::System::String* FKGELHNAGCC)
 		{
-			return ((::UnityEngine::ComputeBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_JGJFJHDCEEJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_DFKBJMLPFJM_OFFSET))(this, FKGELHNAGCC);
 		}
 
-		::System::Void HHCBLPDCJNA(::UnityEngine::ComputeShader* EGJFDCDEINP)
+		::System::Void OGLNNEKMJPI(::System::Byte PHHDCIKMJBO, ::UnityEngine::Vector3 LHCBBLIBCLL)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::ComputeShader*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_HHCBLPDCJNA_OFFSET))(this, EGJFDCDEINP);
+			return ((::System::Void(*)(::PVOID, ::System::Byte, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_OGLNNEKMJPI_OFFSET))(this, PHHDCIKMJBO, LHCBBLIBCLL);
 		}
 
-		::System::Void MFCMKKHOILI()
+		::System::Void ININBKIEEIF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_MFCMKKHOILI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_ININBKIEEIF_OFFSET))(this);
 		}
 
-		::System::Void EGGMEAGKBHA(::System::String* LCEGOBBEECM, ::System::Boolean HJHAMICPOJB)
+		::UnityEngine::Vector3 HLKDAILMKHK(::UnityEngine::Vector3 LHCBBLIBCLL)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_EGGMEAGKBHA_OFFSET))(this, LCEGOBBEECM, HJHAMICPOJB);
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_HLKDAILMKHK_OFFSET))(this, LHCBBLIBCLL);
 		}
 
-		::UnityEngine::Mesh* NNMLOACDCDF()
+		static ::UnityEngine::Vector3 NOCLAILEJFG(::System::Numerics::Vector3 ONFHHJELJBN)
 		{
-			return ((::UnityEngine::Mesh*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_NNMLOACDCDF_OFFSET))(this);
+			return ((::UnityEngine::Vector3(*)(::System::Numerics::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_NOCLAILEJFG_OFFSET))(ONFHHJELJBN);
 		}
 
-		::System::Boolean EMPHMNMDPNK()
+		::System::Void HFIDCDIKPJD(::UnityEngine::Vector3 LHCBBLIBCLL)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_EMPHMNMDPNK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_HFIDCDIKPJD_OFFSET))(this, LHCBBLIBCLL);
 		}
 
-		::System::Void MPOJPEPOAOL()
+		::System::Void EKNKPJEOOGN(::UnityEngine::Object* LFBNOKMPBLP, ::Foundation::AssetRequestHandle GLOKBHBFPLB)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_MPOJPEPOAOL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Object*, ::Foundation::AssetRequestHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_EKNKPJEOOGN_OFFSET))(this, LFBNOKMPBLP, GLOKBHBFPLB);
 		}
 
-		::System::Void ODOAPLFHCCC()
+		::System::Void JBJJLFKNJEJ()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_ODOAPLFHCCC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_JBJJLFKNJEJ_OFFSET))(this);
 		}
 
-		::System::Void OKHBPJHGPLP(::System::Boolean FBILHHBPEHD)
+		::System::Void DFKBJMLPFJM_1(::System::String* HELNPEIGCPP, ::System::Boolean BHEBDEEGAHH)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_OKHBPJHGPLP_OFFSET))(this, FBILHHBPEHD);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_DFKBJMLPFJM_1_OFFSET))(this, HELNPEIGCPP, BHEBDEEGAHH);
 		}
 
-		::System::Void CFNGPFKIFBH(::System::Byte LJBPECKCCEA, ::UnityEngine::Vector3 CKPGOKHECCH)
+		::UnityEngine::ComputeBuffer* FKDIDKBNAPF()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Byte, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_CFNGPFKIFBH_OFFSET))(this, LJBPECKCCEA, CKPGOKHECCH);
+			return ((::UnityEngine::ComputeBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FKDIDKBNAPF_OFFSET))(this);
 		}
 
-		::System::Void IFKNLGPGBCN(::MoleMole::MonoTerrainZoneVoxel_VoxelData* ICCPJMAELND)
+		::System::Void NNHGDEOFIPO()
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoTerrainZoneVoxel_VoxelData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_IFKNLGPGBCN_OFFSET))(this, ICCPJMAELND);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_NNHGDEOFIPO_OFFSET))(this);
 		}
 
-		::System::Void KBBMEMOKAEL()
+		::System::Void FIMMGCFOAGE()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_KBBMEMOKAEL_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FIMMGCFOAGE_OFFSET))(this);
 		}
 
-		::System::Void MKGGEIBDIJG(::System::Object* HEAJMIGHEHG)
+		::System::Boolean ILPPLIEJMMO()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_MKGGEIBDIJG_OFFSET))(this, HEAJMIGHEHG);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_ILPPLIEJMMO_OFFSET))(this);
 		}
 
-		::System::Void EGGMEAGKBHA_1(::System::String* NGHLLDAJJJE)
+		static ::System::Numerics::Vector3 GNBPLIDGCOB(::UnityEngine::Vector3 ONFHHJELJBN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_EGGMEAGKBHA_1_OFFSET))(this, NGHLLDAJJJE);
+			return ((::System::Numerics::Vector3(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GNBPLIDGCOB_OFFSET))(ONFHHJELJBN);
 		}
 
-		::System::Boolean GMECMEFOPAA(::System::Byte& MBNJJODLBFK)
+		::UnityEngine::ComputeBuffer* JNIIGNJLLNI()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GMECMEFOPAA_OFFSET))(this, MBNJJODLBFK);
+			return ((::UnityEngine::ComputeBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_JNIIGNJLLNI_OFFSET))(this);
 		}
 
-		::System::Void EAKMJJAPJHH(::UnityEngine::Vector3 CKPGOKHECCH)
+		::System::Void LAEGAKPIIME()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_EAKMJJAPJHH_OFFSET))(this, CKPGOKHECCH);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_LAEGAKPIIME_OFFSET))(this);
 		}
 
-		static ::System::Numerics::Vector3 KDKOCNKFDMK(::UnityEngine::Vector3 HFMHOELKCAJ)
+		::System::Void EBHAIGEBLLN(::System::Boolean GBKFBFNDLCL)
 		{
-			return ((::System::Numerics::Vector3(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_KDKOCNKFDMK_OFFSET))(HFMHOELKCAJ);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_EBHAIGEBLLN_OFFSET))(this, GBKFBFNDLCL);
 		}
 
-		::System::Void BLPACEFLCDN()
+		::System::Void IJOOKHMGPGH(::UnityEngine::ComputeShader* JHKGCBGDMPC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_BLPACEFLCDN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::ComputeShader*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_IJOOKHMGPGH_OFFSET))(this, JHKGCBGDMPC);
 		}
 
-		static ::System::Void ACLMIIKMPIA(::UnityEngine::Vector3& HLFFCMIFFIB)
+		::System::Void ALINLKOJOKG(::UnityEngine::Object* LFBNOKMPBLP, ::Foundation::AssetRequestHandle GLOKBHBFPLB)
 		{
-			return ((::System::Void(*)(::UnityEngine::Vector3&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_ACLMIIKMPIA_OFFSET))(HLFFCMIFFIB);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Object*, ::Foundation::AssetRequestHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_ALINLKOJOKG_OFFSET))(this, LFBNOKMPBLP, GLOKBHBFPLB);
 		}
 
-		::System::Void LICEFPEPFFJ(::UnityEngine::Object* NGLKIKLLLFL, ::Foundation::AssetRequestHandle PHHDHIBOCKA)
+		::System::Void FBAIHGPHLPI()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Object*, ::Foundation::AssetRequestHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_LICEFPEPFFJ_OFFSET))(this, NGLKIKLLLFL, PHHDHIBOCKA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_FBAIHGPHLPI_OFFSET))(this);
 		}
 
-		static ::UnityEngine::Vector3 KAPDOGMKOFM(::System::Numerics::Vector3 HFMHOELKCAJ)
+		::System::Void GBINNLNJHEA(::System::Object* HNCJDLDAJNM)
 		{
-			return ((::UnityEngine::Vector3(*)(::System::Numerics::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_KAPDOGMKOFM_OFFSET))(HFMHOELKCAJ);
+			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GBINNLNJHEA_OFFSET))(this, HNCJDLDAJNM);
 		}
 
-		::System::Void HLMELOGOJOD(::UnityEngine::Object* NGLKIKLLLFL, ::Foundation::AssetRequestHandle PHHDHIBOCKA)
+		::System::Void JIBAMCJIFFL()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Object*, ::Foundation::AssetRequestHandle))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_HLMELOGOJOD_OFFSET))(this, NGLKIKLLLFL, PHHDHIBOCKA);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_JIBAMCJIFFL_OFFSET))(this);
 		}
 
-		::System::Void DLNIAHNJGEA()
+		::System::Void MCNGKNLAFHI()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_DLNIAHNJGEA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_MCNGKNLAFHI_OFFSET))(this);
 		}
 
-		::System::Void BBGBCMHBNND()
+		::System::Boolean PHDEIBCHJON(::System::Byte& LFBLBIEDAHG)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_BBGBCMHBNND_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::System::Byte&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_PHDEIBCHJON_OFFSET))(this, LFBLBIEDAHG);
 		}
 
-		::UnityEngine::ComputeBuffer* GKOCBBPAJLE()
+		::System::Void AEGDPKOOBMN()
 		{
-			return ((::UnityEngine::ComputeBuffer*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_GKOCBBPAJLE_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_AEGDPKOOBMN_OFFSET))(this);
 		}
 
-		::System::Void JAFAACAOEAK()
+		::System::Void DNOMDBFCOND(::MoleMole::MonoTerrainZoneVoxel_VoxelData* PKGJDFAECOC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_JAFAACAOEAK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoTerrainZoneVoxel_VoxelData*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_DNOMDBFCOND_OFFSET))(this, PKGJDFAECOC);
 		}
 
-		::UnityEngine::Vector3 NIAMOGANEPN(::UnityEngine::Vector3 CKPGOKHECCH)
+		::UnityEngine::Mesh* NACGCOLNMGF()
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_NIAMOGANEPN_OFFSET))(this, CKPGOKHECCH);
+			return ((::UnityEngine::Mesh*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOTERRAINZONEVOXEL_NACGCOLNMGF_OFFSET))(this);
 		}
 	};
 }

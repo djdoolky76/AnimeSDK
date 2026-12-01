@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtom_SpeakerMapping_TypeDefinitionIndex = 34432;
+	inline static constexpr unsigned int CriAtom_SpeakerMapping_TypeDefinitionIndex = 35340;
 
 	enum class CriAtom_SpeakerMapping : ::System::Int32
 	{

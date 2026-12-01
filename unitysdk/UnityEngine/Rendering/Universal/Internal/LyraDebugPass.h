@@ -18,64 +18,63 @@ namespace UnityEngine::NAPRenderPipeline0 { template <typename T> class ConsoleV
 namespace UnityEngine::Rendering { class CommandBuffer; }
 namespace UnityEngine::Rendering::Universal::Internal { class LyraUpdateProbePass; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1EA4BC20)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1EA4A2D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_VISUALIZEGI_OFFSET UNITYSDK_OFFSET(0x1EA4AA90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_VISUALIZELOCALLIGHT_OFFSET UNITYSDK_OFFSET(0x1EA4B690)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_VISUALIZESDFLIGHT_OFFSET UNITYSDK_OFFSET(0x1EA4AD70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_VISUALIZEVOXELLIGHTING_OFFSET UNITYSDK_OFFSET(0x1EA4A320)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA4D050)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4A030)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x20021C30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x200202E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_VISUALIZEGI_OFFSET UNITYSDK_OFFSET(0x20020AA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_VISUALIZELOCALLIGHT_OFFSET UNITYSDK_OFFSET(0x200216A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_VISUALIZESDFLIGHT_OFFSET UNITYSDK_OFFSET(0x20020D80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS_VISUALIZEVOXELLIGHTING_OFFSET UNITYSDK_OFFSET(0x20020330)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x20023060)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_LYRADEBUGPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x20020040)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int LyraDebugPass_TypeDefinitionIndex = 26561;
+	inline static constexpr unsigned int LyraDebugPass_TypeDefinitionIndex = 27973;
 
 	class LyraDebugPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
-		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_LyraDebugBLV()
+		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_m_ProfilingVisualizeGI()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x23B00);
+			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x24E60);
 		}
 		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_mProfilingSampler()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x23B08);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_m_ProfilingVisualizeGI()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x23B10);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_m_ProfilingVisualizeSDFLighting()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x23B18);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_m_VisualizeVoxelLightingSampler()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x23B20);
-		}
-		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_mProfilingDebugLyraUniforms()
-		{
-			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x23B28);
+			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x24E68);
 		}
 		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_mProfilingCopyLyraState()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x23B30);
+			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x24E70);
 		}
-		static ::System::Int32* StaticGet__LyraDebugRT()
+		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_m_VisualizeVoxelLightingSampler()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x6040);
+			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x24E78);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_LyraDebugBLV()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x24E80);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_mProfilingDebugLyraUniforms()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x24E88);
+		}
+		static ::UnityEngine::NAPRenderPipeline0::ProfilingSampler** StaticGet_m_ProfilingVisualizeSDFLighting()
+		{
+			return (::UnityEngine::NAPRenderPipeline0::ProfilingSampler**)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x24E90);
 		}
 		static ::System::Int32* StaticGet__LyraStateRT()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x6044);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x65F0);
 		}
-		::UnityEngine::Rendering::Universal::Internal::LyraUpdateProbePass* m_lyraUpdateProbePass; // 0xA8
-		::UnityEngine::ComputeShader* m_lyraDebugProbesCS; // 0xB0
+		static ::System::Int32* StaticGet__LyraDebugRT()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(LyraDebugPass_TypeDefinitionIndex)->GetStaticField(0x65F4);
+		}
+		::UnityEngine::ComputeShader* m_lyraDebugProbesCS; // 0xA8
+		::UnityEngine::Rendering::Universal::Internal::LyraUpdateProbePass* m_lyraUpdateProbePass; // 0xB0
 		::UnityEngine::Material* m_lyraDebugMaterial; // 0xB8
-		::System::Boolean m_lastFreeze; // 0xC0
-		::System::Byte _padding0[0x3];
-		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_colorRTHandle; // 0xC4
+		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_colorRTHandle; // 0xC0
+		::System::Boolean m_lastFreeze; // 0xC4
 
 		::System::Void _ctor(::System::String* profilerTag, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::NAPRenderPipeline0::RenderPassEvent>* renderPassEventConfig, ::UnityEngine::Shader* lyraDebugShader, ::UnityEngine::Rendering::Universal::Internal::LyraUpdateProbePass* lyraUpdateProbePass, ::UnityEngine::ComputeShader* lyraDebugProbesCS)
 		{

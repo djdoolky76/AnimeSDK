@@ -5,21 +5,22 @@
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x166DBD80)
+#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1BE440)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuideRoleInfoPopWindowControllerContext_TypeDefinitionIndex = 48422;
+	inline static constexpr unsigned int UIStrategyGuideRoleInfoPopWindowControllerContext_TypeDefinitionIndex = 81732;
 
 	class UIStrategyGuideRoleInfoPopWindowControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action_1<::System::UInt32>* OnStrategyBtnClick; // 0x28
-		::System::Collections::Generic::List_1<::System::UInt32>* AvatarListId; // 0x30
-		::System::UInt32 PageAvatarId; // 0x38
-		::System::UInt32 AvatarId; // 0x3C
-		::System::Boolean IsPreviewMode; // 0x40
-		::System::Boolean ShowTeamPanel; // 0x41
+		::System::Collections::Generic::List_1<::System::UInt32>* AvatarListId; // 0x28
+		::System::Action_1<::System::UInt32>* OnStrategyBtnClick; // 0x30
+		::System::Boolean IsPreviewMode; // 0x38
+		::System::Boolean ShowTeamPanel; // 0x39
+		::System::Byte _padding0[0x2];
+		::System::UInt32 PageAvatarId; // 0x3C
+		::System::UInt32 AvatarId; // 0x40
 
 		::System::Void _ctor()
 		{

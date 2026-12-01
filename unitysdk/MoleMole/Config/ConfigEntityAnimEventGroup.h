@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYANIMEVENTGROUP_GET_FIRSTANIMEVENT_OFFSET UNITYSDK_OFFSET(0x1929A6C0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYANIMEVENTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1929A750)
+#define MOLEMOLE_CONFIG_CONFIGENTITYANIMEVENTGROUP_GET_FIRSTANIMEVENT_OFFSET UNITYSDK_OFFSET(0x1BC99F20)
+#define MOLEMOLE_CONFIG_CONFIGENTITYANIMEVENTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC99FB0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityAnimEventGroup_TypeDefinitionIndex = 84770;
+	inline static constexpr unsigned int ConfigEntityAnimEventGroup_TypeDefinitionIndex = 73406;
 
 	class ConfigEntityAnimEventGroup : public ::System::Object
 	{

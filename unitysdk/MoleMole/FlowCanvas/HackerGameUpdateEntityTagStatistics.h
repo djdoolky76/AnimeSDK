@@ -5,12 +5,12 @@ namespace MoleMole { class ChessEntity; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEUPDATEENTITYTAGSTATISTICS_INVOKE_OFFSET UNITYSDK_OFFSET(0x1B4AA2E0)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEUPDATEENTITYTAGSTATISTICS__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4AA580)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEUPDATEENTITYTAGSTATISTICS_INVOKE_OFFSET UNITYSDK_OFFSET(0x13CF4E40)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEUPDATEENTITYTAGSTATISTICS__CTOR_OFFSET UNITYSDK_OFFSET(0x13CF50E0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int HackerGameUpdateEntityTagStatistics_TypeDefinitionIndex = 75343;
+	inline static constexpr unsigned int HackerGameUpdateEntityTagStatistics_TypeDefinitionIndex = 40717;
 
 	class HackerGameUpdateEntityTagStatistics
 	{

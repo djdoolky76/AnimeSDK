@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IAggregateObjectEventContext_1_TypeDefinitionIndex = 9101;
+	inline static constexpr unsigned int IAggregateObjectEventContext_1_TypeDefinitionIndex = 8738;
 
 	template <typename T>
 	class IAggregateObjectEventContext_1

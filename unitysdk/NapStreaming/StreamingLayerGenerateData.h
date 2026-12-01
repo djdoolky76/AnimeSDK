@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int StreamingLayerGenerateData_TypeDefinitionIndex = 57480;
+	inline static constexpr unsigned int StreamingLayerGenerateData_TypeDefinitionIndex = 96226;
 
 	struct alignas(8) StreamingLayerGenerateData
 	{
@@ -25,10 +25,10 @@ namespace NapStreaming
 		::System::Boolean generateHlod; // 0x38
 		::System::Boolean generatePCGHlod; // 0x39
 		::System::Boolean mergePCGHlod; // 0x3A
-		::System::Byte _padding1[0x1];
+		::System::Boolean enablePCGHlodSimplygonPostProcess; // 0x3B
 		::System::Int32 mergeHlodMinCount; // 0x3C
 		::System::Boolean defaultLoad; // 0x40
-		::System::Byte _padding2[0x7];
+		::System::Byte _padding1[0x7];
 		::Il2CppArray<::System::Single>* lodDistances; // 0x48
 		::System::Boolean lodDisableCulled; // 0x50
 	};

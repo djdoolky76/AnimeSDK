@@ -7,11 +7,11 @@
 #include "unitysdk/MoleMole/Config/ConfigSurfVisualAudio.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_CONFIGSURFVEHICLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA43A30)
+#define MOLEMOLE_CONFIG_CONFIGSURFVEHICLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4ED290)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSurfVehicle_TypeDefinitionIndex = 79766;
+	inline static constexpr unsigned int ConfigSurfVehicle_TypeDefinitionIndex = 53168;
 
 	class ConfigSurfVehicle : public ::System::Object
 	{

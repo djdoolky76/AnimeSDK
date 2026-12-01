@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2, typename T3, typename T4>
 
 namespace PipelineCamera::SubModule
 {
-	inline static constexpr unsigned int CameraDataProcessorSubModuleConfig_1___c__DisplayClass16_0_2_TypeDefinitionIndex = 36678;
+	inline static constexpr unsigned int CameraDataProcessorSubModuleConfig_1___c__DisplayClass16_0_2_TypeDefinitionIndex = 37596;
 
 	template <typename T1, typename T2>
 	class CameraDataProcessorSubModuleConfig_1___c__DisplayClass16_0_2 : public ::System::Object

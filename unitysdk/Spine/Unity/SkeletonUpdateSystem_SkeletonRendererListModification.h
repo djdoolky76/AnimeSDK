@@ -6,7 +6,7 @@ namespace Spine::Unity { class ISkeletonRenderer; }
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SkeletonUpdateSystem_SkeletonRendererListModification_TypeDefinitionIndex = 38216;
+	inline static constexpr unsigned int SkeletonUpdateSystem_SkeletonRendererListModification_TypeDefinitionIndex = 39136;
 
 	struct alignas(8) SkeletonUpdateSystem_SkeletonRendererListModification
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/NPCCrowd/Animation/CPUStateMachine/AnimationData.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_CPUSTATEMACHINE_SHAREDSTATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x6520F0)
+#define NPCCROWD_ANIMATION_CPUSTATEMACHINE_SHAREDSTATEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x78BB60)
 
 namespace NPCCrowd::Animation::CPUStateMachine
 {
-	inline static constexpr unsigned int SharedStateData_TypeDefinitionIndex = 38523;
+	inline static constexpr unsigned int SharedStateData_TypeDefinitionIndex = 89129;
 
 	struct alignas(4) SharedStateData
 	{

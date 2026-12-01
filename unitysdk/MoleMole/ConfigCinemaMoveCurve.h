@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIGCINEMAMOVECURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B452010)
+#define MOLEMOLE_CONFIGCINEMAMOVECURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCBD730)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigCinemaMoveCurve_TypeDefinitionIndex = 89214;
+	inline static constexpr unsigned int ConfigCinemaMoveCurve_TypeDefinitionIndex = 91818;
 
 	class ConfigCinemaMoveCurve : public ::System::Object
 	{

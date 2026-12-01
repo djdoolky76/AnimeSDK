@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace MoleMole { class MonoCrosshairHitEffect; }
+namespace System { class String; }
+
+#define MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x131A1ED0)
+#define MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x131A21B0)
+#define MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x131A2210)
+#define MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x131A21C0)
+#define MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x131A1EC0)
+#define MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK__CTOR_OFFSET UNITYSDK_OFFSET(0x131A1EB0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int MonoCrosshairHitEffect_LCGGIAGIPAK_TypeDefinitionIndex = 48432;
+
+	class MonoCrosshairHitEffect_LCGGIAGIPAK : public ::System::Object
+	{
+	public:
+		::System::String* HHMPLPPAKKO; // 0x10
+		::System::Object* JDGPOCBBICN; // 0x18
+		::System::String* KEPLEFFKKDI; // 0x20
+		::MoleMole::MonoCrosshairHitEffect* FNBOEMNMCMG; // 0x28
+		::System::Int32 MKKFGKAKCJO; // 0x30
+
+		::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK__CTOR_OFFSET))(this, MKKFGKAKCJO);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOCROSSHAIRHITEFFECT_LCGGIAGIPAK_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+	};
+}

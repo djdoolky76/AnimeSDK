@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleModifyDialogPopWindowController_ModifyType_TypeDefinitionIndex = 78270;
+	inline static constexpr unsigned int UISuibianTempleModifyDialogPopWindowController_ModifyType_TypeDefinitionIndex = 54504;
 
 	enum class UISuibianTempleModifyDialogPopWindowController_ModifyType : ::System::Int32
 	{
-		ChangeProductID = 0,
-		AddProduct = 1,
 		ReduceProduct = 2,
+		AddProduct = 1,
+		ChangeProductID = 0,
 	};
 }

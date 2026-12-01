@@ -5,7 +5,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int NapEnvLightData_TypeDefinitionIndex = 5933;
+	inline static constexpr unsigned int NapEnvLightData_TypeDefinitionIndex = 5936;
 
 	struct alignas(4) NapEnvLightData
 	{

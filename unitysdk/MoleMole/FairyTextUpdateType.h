@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FairyTextUpdateType_TypeDefinitionIndex = 66012;
+	inline static constexpr unsigned int FairyTextUpdateType_TypeDefinitionIndex = 66502;
 
 	enum class FairyTextUpdateType : ::System::Int32
 	{
-		None = 0,
 		SizeAnimation = 1,
+		None = 0,
 	};
 }

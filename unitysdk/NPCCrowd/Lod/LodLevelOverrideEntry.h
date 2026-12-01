@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int LodLevelOverrideEntry_TypeDefinitionIndex = 47457;
+	inline static constexpr unsigned int LodLevelOverrideEntry_TypeDefinitionIndex = 77277;
 
 	struct alignas(4) LodLevelOverrideEntry
 	{

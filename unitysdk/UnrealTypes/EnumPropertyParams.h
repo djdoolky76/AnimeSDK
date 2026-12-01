@@ -5,11 +5,11 @@
 namespace System { template <typename T> class Func_1; }
 namespace UnrealTypes { class Enum; }
 
-#define UNREALTYPES_ENUMPROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2A1B30)
+#define UNREALTYPES_ENUMPROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F73F2D0)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int EnumPropertyParams_TypeDefinitionIndex = 27785;
+	inline static constexpr unsigned int EnumPropertyParams_TypeDefinitionIndex = 28679;
 
 	class EnumPropertyParams : public ::UnrealTypes::PropertyParamsBase
 	{

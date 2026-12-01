@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendSystemPlayerInfoPageController_TabIndex_TypeDefinitionIndex = 38902;
+	inline static constexpr unsigned int UIFriendSystemPlayerInfoPageController_TabIndex_TypeDefinitionIndex = 56469;
 
 	enum class UIFriendSystemPlayerInfoPageController_TabIndex : ::System::Byte
 	{
-		PersonalInfo = 0,
 		RopeMaker = 1,
+		PersonalInfo = 0,
 	};
 }

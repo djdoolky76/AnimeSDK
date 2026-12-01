@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_AI_EDITGRAPHSPLINECONTROLPOINTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xEE721F0)
+#define NPCCROWD_AI_EDITGRAPHSPLINECONTROLPOINTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x11F154E0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int EditGraphSplineControlPointInfo_TypeDefinitionIndex = 74873;
+	inline static constexpr unsigned int EditGraphSplineControlPointInfo_TypeDefinitionIndex = 89546;
 
 	class EditGraphSplineControlPointInfo : public ::System::Object
 	{

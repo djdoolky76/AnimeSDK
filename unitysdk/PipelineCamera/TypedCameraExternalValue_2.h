@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int TypedCameraExternalValue_2_TypeDefinitionIndex = 36175;
+	inline static constexpr unsigned int TypedCameraExternalValue_2_TypeDefinitionIndex = 37092;
 
 	template <typename T1, typename T2>
 	class TypedCameraExternalValue_2

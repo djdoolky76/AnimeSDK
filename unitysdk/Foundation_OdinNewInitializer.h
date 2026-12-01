@@ -7,22 +7,22 @@ namespace Foundation { class MultiVersionInfo; }
 namespace Sirenix::Serialization { template <typename T> class Serializer_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_ODINNEWINITIALIZER_INITODINNEW_OFFSET UNITYSDK_OFFSET(0x1EA2C380)
-#define FOUNDATION_ODINNEWINITIALIZER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA2C4B0)
-#define FOUNDATION_ODINNEWINITIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA2C4A0)
+#define FOUNDATION_ODINNEWINITIALIZER_INITODINNEW_OFFSET UNITYSDK_OFFSET(0x1FF43D60)
+#define FOUNDATION_ODINNEWINITIALIZER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF43E90)
+#define FOUNDATION_ODINNEWINITIALIZER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF43E80)
 
-inline static constexpr unsigned int Foundation_OdinNewInitializer_TypeDefinitionIndex = 8176;
+inline static constexpr unsigned int Foundation_OdinNewInitializer_TypeDefinitionIndex = 8469;
 
 class Foundation_OdinNewInitializer : public ::System::Object
 {
 public:
-	static ::Sirenix::Serialization::Serializer_1<::System::Collections::Generic::List_1<::Foundation::MultiVersionInfo*>*>** StaticGet_CachedSerializer0()
-	{
-		return (::Sirenix::Serialization::Serializer_1<::System::Collections::Generic::List_1<::Foundation::MultiVersionInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(Foundation_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x7330);
-	}
 	static ::Sirenix::Serialization::Serializer_1<::System::Collections::Generic::List_1<::Foundation::MultiVersionErrorRef*>*>** StaticGet_CachedSerializer1()
 	{
-		return (::Sirenix::Serialization::Serializer_1<::System::Collections::Generic::List_1<::Foundation::MultiVersionErrorRef*>*>**)Il2CppClass::FromTypeDefinitionIndex(Foundation_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x7338);
+		return (::Sirenix::Serialization::Serializer_1<::System::Collections::Generic::List_1<::Foundation::MultiVersionErrorRef*>*>**)Il2CppClass::FromTypeDefinitionIndex(Foundation_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x7480);
+	}
+	static ::Sirenix::Serialization::Serializer_1<::System::Collections::Generic::List_1<::Foundation::MultiVersionInfo*>*>** StaticGet_CachedSerializer0()
+	{
+		return (::Sirenix::Serialization::Serializer_1<::System::Collections::Generic::List_1<::Foundation::MultiVersionInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(Foundation_OdinNewInitializer_TypeDefinitionIndex)->GetStaticField(0x7488);
 	}
 
 	::System::Void _ctor()

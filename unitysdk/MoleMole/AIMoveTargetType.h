@@ -3,20 +3,20 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AIMoveTargetType_TypeDefinitionIndex = 60312;
+	inline static constexpr unsigned int AIMoveTargetType_TypeDefinitionIndex = 47252;
 
 	enum class AIMoveTargetType : ::System::Int32
 	{
-		AnchorTarget = 1,
-		Custom = 5,
-		Self = 3,
-		Camera = 6,
-		LockTarget = 0,
-		FloorPoint = 9,
 		GroupPoint = 8,
+		GuideTargetPosition = 4,
+		Self = 3,
+		Custom = 5,
+		Camera = 6,
 		LocalAvatar = 2,
+		LockTarget = 0,
+		AnchorTarget = 1,
 		SavePoint = 10,
 		SelfBornPosition = 7,
-		GuideTargetPosition = 4,
+		FloorPoint = 9,
 	};
 }

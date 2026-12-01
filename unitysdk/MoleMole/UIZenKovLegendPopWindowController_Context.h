@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZENKOVLEGENDPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18BEDB30)
+#define MOLEMOLE_UIZENKOVLEGENDPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A243C00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenKovLegendPopWindowController_Context_TypeDefinitionIndex = 55024;
+	inline static constexpr unsigned int UIZenKovLegendPopWindowController_Context_TypeDefinitionIndex = 51177;
 
 	class UIZenKovLegendPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int FNPCCrowdTimelineEventConfig_TypeDefinitionIndex = 44414;
+	inline static constexpr unsigned int FNPCCrowdTimelineEventConfig_TypeDefinitionIndex = 72917;
 
 	struct alignas(4) FNPCCrowdTimelineEventConfig
 	{

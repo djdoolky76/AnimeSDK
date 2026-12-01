@@ -4,13 +4,13 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_ABSTRACTCUSTOMEVENT_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA70070)
-#define FOUNDATION_ABSTRACTCUSTOMEVENT_FINALIZE_OFFSET UNITYSDK_OFFSET(0x1EA6FFB0)
-#define FOUNDATION_ABSTRACTCUSTOMEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA6FF50)
+#define FOUNDATION_ABSTRACTCUSTOMEVENT_CLEAR_OFFSET UNITYSDK_OFFSET(0x20159040)
+#define FOUNDATION_ABSTRACTCUSTOMEVENT_FINALIZE_OFFSET UNITYSDK_OFFSET(0x20158F80)
+#define FOUNDATION_ABSTRACTCUSTOMEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x20158F20)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AbstractCustomEvent_TypeDefinitionIndex = 7922;
+	inline static constexpr unsigned int AbstractCustomEvent_TypeDefinitionIndex = 8151;
 
 	class AbstractCustomEvent : public ::System::Object
 	{

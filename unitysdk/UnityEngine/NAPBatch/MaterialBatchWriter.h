@@ -7,7 +7,7 @@
 
 namespace UnityEngine::NAPBatch
 {
-	inline static constexpr unsigned int MaterialBatchWriter_TypeDefinitionIndex = 6141;
+	inline static constexpr unsigned int MaterialBatchWriter_TypeDefinitionIndex = 6144;
 
 	struct alignas(4) MaterialBatchWriter
 	{

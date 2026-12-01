@@ -3,12 +3,12 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigChessboardTriggerEventNode_EventType_TypeDefinitionIndex = 53254;
+	inline static constexpr unsigned int ConfigChessboardTriggerEventNode_EventType_TypeDefinitionIndex = 55699;
 
 	enum class ConfigChessboardTriggerEventNode_EventType : ::System::Int32
 	{
-		PerformEvent = 0,
 		SwitchEvent = 1,
 		CustomEvent = 2,
+		PerformEvent = 0,
 	};
 }

@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x192410A0)
-#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT___C__DISPLAYCLASS5_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x192410B0)
+#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC29310)
+#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBAT___C__DISPLAYCLASS5_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1CC29320)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHighLightAirCombat___c__DisplayClass5_0_TypeDefinitionIndex = 60830;
+	inline static constexpr unsigned int ConfigHighLightAirCombat___c__DisplayClass5_0_TypeDefinitionIndex = 47020;
 
 	class ConfigHighLightAirCombat___c__DisplayClass5_0 : public ::System::Object
 	{

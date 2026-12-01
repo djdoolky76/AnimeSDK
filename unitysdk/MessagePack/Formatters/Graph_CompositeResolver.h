@@ -9,21 +9,21 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::ObjectModel { template <typename T1, typename T2> class ReadOnlyDictionary_2; }
 
-#define MESSAGEPACK_FORMATTERS_GRAPH_COMPOSITERESOLVER_CREATE_1_OFFSET UNITYSDK_OFFSET(0x1E7AF680)
-#define MESSAGEPACK_FORMATTERS_GRAPH_COMPOSITERESOLVER_CREATE_2_OFFSET UNITYSDK_OFFSET(0x1E7AF6F0)
-#define MESSAGEPACK_FORMATTERS_GRAPH_COMPOSITERESOLVER_CREATE_OFFSET UNITYSDK_OFFSET(0x1E7AF590)
-#define MESSAGEPACK_FORMATTERS_GRAPH_COMPOSITERESOLVER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E7AF760)
+#define MESSAGEPACK_FORMATTERS_GRAPH_COMPOSITERESOLVER_CREATE_1_OFFSET UNITYSDK_OFFSET(0x1FECEE30)
+#define MESSAGEPACK_FORMATTERS_GRAPH_COMPOSITERESOLVER_CREATE_2_OFFSET UNITYSDK_OFFSET(0x1FECEEA0)
+#define MESSAGEPACK_FORMATTERS_GRAPH_COMPOSITERESOLVER_CREATE_OFFSET UNITYSDK_OFFSET(0x1FECED40)
+#define MESSAGEPACK_FORMATTERS_GRAPH_COMPOSITERESOLVER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FECEF10)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int Graph_CompositeResolver_TypeDefinitionIndex = 29670;
+	inline static constexpr unsigned int Graph_CompositeResolver_TypeDefinitionIndex = 31146;
 
 	class Graph_CompositeResolver : public ::System::Object
 	{
 	public:
 		static ::System::Collections::ObjectModel::ReadOnlyDictionary_2<::System::Type*, ::MessagePack::Formatters::IMessagePackFormatter*>** StaticGet_EmptyFormattersByType()
 		{
-			return (::System::Collections::ObjectModel::ReadOnlyDictionary_2<::System::Type*, ::MessagePack::Formatters::IMessagePackFormatter*>**)Il2CppClass::FromTypeDefinitionIndex(Graph_CompositeResolver_TypeDefinitionIndex)->GetStaticField(0x26DF0);
+			return (::System::Collections::ObjectModel::ReadOnlyDictionary_2<::System::Type*, ::MessagePack::Formatters::IMessagePackFormatter*>**)Il2CppClass::FromTypeDefinitionIndex(Graph_CompositeResolver_TypeDefinitionIndex)->GetStaticField(0x28560);
 		}
 
 		static ::System::Void _cctor()

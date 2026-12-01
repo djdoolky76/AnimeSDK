@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/GJANJFEAEGI.h"
+#include "unitysdk/KANKABENOGA.h"
+
+class AMCHAFOBFAD;
+
+#define JJGLBPCKILP_EHABPJDICFF_OFFSET UNITYSDK_OFFSET(0x1F8D58B0)
+#define JJGLBPCKILP_NFOAFHJCKNB_OFFSET UNITYSDK_OFFSET(0x97C420)
+#define JJGLBPCKILP_OPIMPKEOGCP_OFFSET UNITYSDK_OFFSET(0x97C430)
+
+inline static constexpr unsigned int JJGLBPCKILP_TypeDefinitionIndex = 97588;
+
+struct alignas(4) JJGLBPCKILP
+{
+	::System::Boolean NFOAFHJCKNB(::AMCHAFOBFAD* NGNKHCBGBGD, ::KANKABENOGA& IPLFPALKGGO, ::GJANJFEAEGI& DFAEJKIBHIJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::AMCHAFOBFAD*, ::KANKABENOGA&, ::GJANJFEAEGI&))((::PBYTE)hIl2Cpp + JJGLBPCKILP_NFOAFHJCKNB_OFFSET))(this, NGNKHCBGBGD, IPLFPALKGGO, DFAEJKIBHIJ);
+	}
+
+	static ::System::Boolean EHABPJDICFF(::Il2CppArray<::System::Int32>* ALPKMBJBOMG, ::System::Int32 GDNBCIDDGGF)
+	{
+		return ((::System::Boolean(*)(::Il2CppArray<::System::Int32>*, ::System::Int32))((::PBYTE)hIl2Cpp + JJGLBPCKILP_EHABPJDICFF_OFFSET))(ALPKMBJBOMG, GDNBCIDDGGF);
+	}
+
+	::System::Boolean OPIMPKEOGCP(::AMCHAFOBFAD* NGNKHCBGBGD, ::KANKABENOGA& IPLFPALKGGO, ::GJANJFEAEGI& DFAEJKIBHIJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::AMCHAFOBFAD*, ::KANKABENOGA&, ::GJANJFEAEGI&))((::PBYTE)hIl2Cpp + JJGLBPCKILP_OPIMPKEOGCP_OFFSET))(this, NGNKHCBGBGD, IPLFPALKGGO, DFAEJKIBHIJ);
+	}
+};

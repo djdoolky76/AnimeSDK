@@ -7,19 +7,19 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MESSAGEPACK_RESOLVERS_GRAPHNODE_AUTOGEN_FORMATTER_RESOLVER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E95C1B0)
-#define MESSAGEPACK_RESOLVERS_GRAPHNODE_AUTOGEN_FORMATTER_RESOLVER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E95C120)
+#define MESSAGEPACK_RESOLVERS_GRAPHNODE_AUTOGEN_FORMATTER_RESOLVER__CCTOR_OFFSET UNITYSDK_OFFSET(0x200A3EF0)
+#define MESSAGEPACK_RESOLVERS_GRAPHNODE_AUTOGEN_FORMATTER_RESOLVER__CTOR_OFFSET UNITYSDK_OFFSET(0x200A3E60)
 
 namespace MessagePack::Resolvers
 {
-	inline static constexpr unsigned int GraphNode_AutoGen_Formatter_Resolver_TypeDefinitionIndex = 30606;
+	inline static constexpr unsigned int GraphNode_AutoGen_Formatter_Resolver_TypeDefinitionIndex = 30864;
 
 	class GraphNode_AutoGen_Formatter_Resolver : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Resolvers::GraphNode_AutoGen_Formatter_Resolver** StaticGet_Instance()
 		{
-			return (::MessagePack::Resolvers::GraphNode_AutoGen_Formatter_Resolver**)Il2CppClass::FromTypeDefinitionIndex(GraphNode_AutoGen_Formatter_Resolver_TypeDefinitionIndex)->GetStaticField(0x26510);
+			return (::MessagePack::Resolvers::GraphNode_AutoGen_Formatter_Resolver**)Il2CppClass::FromTypeDefinitionIndex(GraphNode_AutoGen_Formatter_Resolver_TypeDefinitionIndex)->GetStaticField(0x27810);
 		}
 		::System::Collections::Generic::Dictionary_2<::System::Type*, ::MessagePack::Formatters::IMessagePackFormatter*>* formattersCache; // 0x10
 		::System::Collections::Generic::List_1<::MessagePack::Formatters::IMessagePackFormatter*>* subFormatters; // 0x18

@@ -5,8 +5,8 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_OBJECTMAPINFO_ISCOMPATIBLE_OFFSET UNITYSDK_OFFSET(0x1CC42500)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_OBJECTMAPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC424E0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_OBJECTMAPINFO_ISCOMPATIBLE_OFFSET UNITYSDK_OFFSET(0x1E3A0E60)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_OBJECTMAPINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3A0E40)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -17,8 +17,8 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	public:
 		::Il2CppArray<::System::String*>* memberNames; // 0x10
 		::Il2CppArray<::System::Type*>* memberTypes; // 0x18
-		::System::Int32 objectId; // 0x20
-		::System::Int32 numMembers; // 0x24
+		::System::Int32 numMembers; // 0x20
+		::System::Int32 objectId; // 0x24
 
 		::System::Void _ctor(::System::Int32 objectId, ::System::Int32 numMembers, ::Il2CppArray<::System::String*>* memberNames, ::Il2CppArray<::System::Type*>* memberTypes)
 		{

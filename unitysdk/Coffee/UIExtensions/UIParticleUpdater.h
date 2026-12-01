@@ -12,104 +12,105 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_ATTRACTALL_OFFSET UNITYSDK_OFFSET(0x1E20EA80)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_CREATEFULLJOB_OFFSET UNITYSDK_OFFSET(0x1E20DF70)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_DISPOSEALLNATIVEARRAYS_OFFSET UNITYSDK_OFFSET(0x1E20E530)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_ENSUREPREPARECAPACITY_OFFSET UNITYSDK_OFFSET(0x1E1E9030)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_ENSUREPROPERTYCAPACITY_OFFSET UNITYSDK_OFFSET(0x1E1E9270)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GETGROUPEDRENDERERS_OFFSET UNITYSDK_OFFSET(0x1E1F9F00)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GETNATIVEARRAYCAPACITY_OFFSET UNITYSDK_OFFSET(0x1E20E2A0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GETPRIMARY_OFFSET UNITYSDK_OFFSET(0x1E20D940)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GET_UIPARTICLECOUNT_OFFSET UNITYSDK_OFFSET(0x1E20BC50)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_INITIALIZEDEFERREDFULLJOB_OFFSET UNITYSDK_OFFSET(0x1E20EBC0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_INITIALIZENATIVEARRAYS_OFFSET UNITYSDK_OFFSET(0x1E20DC30)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_INITIALIZEONLOAD_OFFSET UNITYSDK_OFFSET(0x1E20BCD0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_ONAFTERPERFORMUPDATEFULLJOB_OFFSET UNITYSDK_OFFSET(0x1E20ED80)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REFRESHFULLJOB_OFFSET UNITYSDK_OFFSET(0x1E20CB70)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REFRESHJOB_OFFSET UNITYSDK_OFFSET(0x1E20B0F0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REFRESHV2_OFFSET UNITYSDK_OFFSET(0x1E20BF30)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REFRESH_OFFSET UNITYSDK_OFFSET(0x1E20BF70)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REGISTER_1_OFFSET UNITYSDK_OFFSET(0x1E1EADB0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1E1DDC60)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_RESOLVESMOOTHMASKS_OFFSET UNITYSDK_OFFSET(0x1E20E450)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_RUNFULLJOBENDFINALIZE_OFFSET UNITYSDK_OFFSET(0x1E20E730)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_UNREGISTER_1_OFFSET UNITYSDK_OFFSET(0x1E1EAFE0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x1E1DE780)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E20EE30)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_ATTRACTALL_OFFSET UNITYSDK_OFFSET(0x1F7BD2A0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_CREATEFULLJOB_OFFSET UNITYSDK_OFFSET(0x1F7BC770)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_DISPOSEALLNATIVEARRAYS_OFFSET UNITYSDK_OFFSET(0x1F7BCD40)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_ENSUREPREPARECAPACITY_OFFSET UNITYSDK_OFFSET(0x1F797820)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_ENSUREPROPERTYCAPACITY_OFFSET UNITYSDK_OFFSET(0x1F797A60)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GETGROUPEDRENDERERS_OFFSET UNITYSDK_OFFSET(0x1F7A86E0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GETNATIVEARRAYCAPACITY_OFFSET UNITYSDK_OFFSET(0x1F7BCAB0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GETPRIMARY_OFFSET UNITYSDK_OFFSET(0x1F7BC140)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GET_UIPARTICLECOUNT_OFFSET UNITYSDK_OFFSET(0x1F7BA460)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_INITIALIZEDEFERREDFULLJOB_OFFSET UNITYSDK_OFFSET(0x1F7BD3E0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_INITIALIZENATIVEARRAYS_OFFSET UNITYSDK_OFFSET(0x1F7BC430)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_INITIALIZEONLOAD_OFFSET UNITYSDK_OFFSET(0x1F7BA4E0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_ONAFTERPERFORMUPDATEFULLJOB_OFFSET UNITYSDK_OFFSET(0x1F7BD5A0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REFRESHFULLJOB_OFFSET UNITYSDK_OFFSET(0x1F7BB380)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REFRESHJOB_OFFSET UNITYSDK_OFFSET(0x1F7B98F0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REFRESHV2_OFFSET UNITYSDK_OFFSET(0x1F7BA740)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REFRESH_OFFSET UNITYSDK_OFFSET(0x1F7BA780)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REGISTER_1_OFFSET UNITYSDK_OFFSET(0x1F799590)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1F78C450)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_RESOLVESMOOTHMASKS_OFFSET UNITYSDK_OFFSET(0x1F7BCC60)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_RUNFULLJOBENDFINALIZE_OFFSET UNITYSDK_OFFSET(0x1F7BCF40)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_UNREGISTER_1_OFFSET UNITYSDK_OFFSET(0x1F7997C0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x1F78CF70)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7BD650)
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticleUpdater_TypeDefinitionIndex = 34422;
+	inline static constexpr unsigned int UIParticleUpdater_TypeDefinitionIndex = 35330;
 
 	class UIParticleUpdater : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleRenderer*>** StaticGet_s_BatchRenderers()
+		{
+			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleRenderer*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2B770);
+		}
 		static ::System::Collections::Generic::List_1<::System::Single>** StaticGet_s_JobParticlesTimes()
 		{
-			return (::System::Collections::Generic::List_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2A380);
-		}
-		static ::System::Collections::Generic::List_1<::UnityEngine::ParticleSystem*>** StaticGet_s_JobParticleSystems()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2A388);
-		}
-		static ::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleRenderer*>** StaticGet_s_JobMaterialRenderers()
-		{
-			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleRenderer*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2A390);
+			return (::System::Collections::Generic::List_1<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2B778);
 		}
 		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_s_UpdatedGroupIds()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2A398);
-		}
-		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_s_JobPreparedRendererUpdates()
-		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2A3A0);
-		}
-		static ::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticle*>** StaticGet_s_ActiveParticles()
-		{
-			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticle*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2A3A8);
+			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2B780);
 		}
 		static ::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleAttractor*>** StaticGet_s_ActiveAttractors()
 		{
-			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleAttractor*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2A3B0);
-		}
-		static ::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleRenderer*>** StaticGet_s_BatchRenderers()
-		{
-			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleRenderer*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2A3B8);
+			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleAttractor*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2B788);
 		}
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_s_JobRendererUpdates()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2A3C0);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2B790);
 		}
-		static ::Unity::Collections::NativeArray_1<::System::Object*>* StaticGet_s_PropertySpecsNative()
+		static ::System::Collections::Generic::List_1<::UnityEngine::ParticleSystem*>** StaticGet_s_JobParticleSystems()
 		{
-			return (::Unity::Collections::NativeArray_1<::System::Object*>*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8830);
+			return (::System::Collections::Generic::List_1<::UnityEngine::ParticleSystem*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2B798);
 		}
-		static ::Unity::Collections::NativeArray_1<::System::Object*>* StaticGet_s_SimCmdsNative()
+		static ::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleRenderer*>** StaticGet_s_JobMaterialRenderers()
 		{
-			return (::Unity::Collections::NativeArray_1<::System::Object*>*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8840);
+			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleRenderer*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2B7A0);
 		}
-		static ::Unity::Jobs::JobHandle* StaticGet_s_FullJobHandle()
+		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_s_JobPreparedRendererUpdates()
 		{
-			return (::Unity::Jobs::JobHandle*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8850);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2B7A8);
+		}
+		static ::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticle*>** StaticGet_s_ActiveParticles()
+		{
+			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticle*>**)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x2B7B0);
 		}
 		static ::Unity::Collections::NativeArray_1<::System::Object*>* StaticGet_s_JobDatasNative()
 		{
-			return (::Unity::Collections::NativeArray_1<::System::Object*>*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8860);
+			return (::Unity::Collections::NativeArray_1<::System::Object*>*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8EB0);
 		}
-		static ::System::Boolean* StaticGet_s_FullJobWarmedUp()
+		static ::Unity::Collections::NativeArray_1<::System::Object*>* StaticGet_s_PropertySpecsNative()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8870);
+			return (::Unity::Collections::NativeArray_1<::System::Object*>*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8EC0);
 		}
-		static ::System::Int32* StaticGet_s_FrameCount()
+		static ::Unity::Collections::NativeArray_1<::System::Object*>* StaticGet_s_SimCmdsNative()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8874);
+			return (::Unity::Collections::NativeArray_1<::System::Object*>*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8ED0);
+		}
+		static ::Unity::Jobs::JobHandle* StaticGet_s_FullJobHandle()
+		{
+			return (::Unity::Jobs::JobHandle*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8EE0);
 		}
 		static ::System::Int32* StaticGet_s_DeferredJobCount()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8878);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8EF0);
+		}
+		static ::System::Int32* StaticGet_s_FrameCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8EF4);
+		}
+		static ::System::Boolean* StaticGet_s_FullJobWarmedUp()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIParticleUpdater_TypeDefinitionIndex)->GetStaticField(0x8EF8);
 		}
 		// static const ::System::Int32 kInitialCapacity = 0x40; // 0x0
 		// static const ::System::Int32 kMinJobScheduleCount = 0x2; // 0x0
+		// static const ::System::Int32 kPerThreadRendererCount = 0x2; // 0x0
 
 		static ::System::Void _cctor()
 		{

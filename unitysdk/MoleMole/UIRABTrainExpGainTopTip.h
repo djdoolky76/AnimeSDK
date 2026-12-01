@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/GeneralTopTipShow.h"
 
-class AJNEAMAGNAN;
+class AJOKIELHBAN;
 
-#define MOLEMOLE_UIRABTRAINEXPGAINTOPTIP_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x14CC0CA0)
-#define MOLEMOLE_UIRABTRAINEXPGAINTOPTIP__CTOR_OFFSET UNITYSDK_OFFSET(0x14CC0C80)
-#define MOLEMOLE_UIRABTRAINEXPGAINTOPTIP___BASE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x14CC10C0)
+#define MOLEMOLE_UIRABTRAINEXPGAINTOPTIP_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x15819530)
+#define MOLEMOLE_UIRABTRAINEXPGAINTOPTIP__CTOR_OFFSET UNITYSDK_OFFSET(0x15819510)
+#define MOLEMOLE_UIRABTRAINEXPGAINTOPTIP___BASE_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x15819950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABTrainExpGainTopTip_TypeDefinitionIndex = 75710;
+	inline static constexpr unsigned int UIRABTrainExpGainTopTip_TypeDefinitionIndex = 68216;
 
 	class UIRABTrainExpGainTopTip : public ::MoleMole::GeneralTopTipShow
 	{
 	public:
-		::AJNEAMAGNAN* _context; // 0x30
+		::AJOKIELHBAN* _context; // 0x30
 
-		::System::Void _ctor(::AJNEAMAGNAN* context)
+		::System::Void _ctor(::AJOKIELHBAN* context)
 		{
-			return ((::System::Void(*)(::PVOID, ::AJNEAMAGNAN*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABTRAINEXPGAINTOPTIP__CTOR_OFFSET))(this, context);
+			return ((::System::Void(*)(::PVOID, ::AJOKIELHBAN*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIRABTRAINEXPGAINTOPTIP__CTOR_OFFSET))(this, context);
 		}
 
 		::System::Void OnProcess()

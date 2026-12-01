@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int FieldDescriptorProto_Types_TypeDefinitionIndex = 28550;
+	inline static constexpr unsigned int FieldDescriptorProto_Types_TypeDefinitionIndex = 29446;
 
 	class FieldDescriptorProto_Types : public ::System::Object
 	{

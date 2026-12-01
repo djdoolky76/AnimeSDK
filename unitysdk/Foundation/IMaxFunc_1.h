@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IMaxFunc_1_TypeDefinitionIndex = 8754;
+	inline static constexpr unsigned int IMaxFunc_1_TypeDefinitionIndex = 9034;
 
 	template <typename T>
 	class IMaxFunc_1

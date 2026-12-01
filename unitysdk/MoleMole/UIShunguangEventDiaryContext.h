@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISHUNGUANGEVENTDIARYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17DA40B0)
+#define MOLEMOLE_UISHUNGUANGEVENTDIARYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17689190)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIShunguangEventDiaryContext_TypeDefinitionIndex = 87933;
+	inline static constexpr unsigned int UIShunguangEventDiaryContext_TypeDefinitionIndex = 90969;
 
 	class UIShunguangEventDiaryContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/DateTime.h"
+#include "unitysdk/System/Object.h"
+
+class ICPGFDPJJDM;
+
+#define ICPGFDPJJDM_LKPOLHHDHFG_FBNEMGNHFCG_OFFSET UNITYSDK_OFFSET(0x19CFE410)
+#define ICPGFDPJJDM_LKPOLHHDHFG_LNGEAACMLEP_OFFSET UNITYSDK_OFFSET(0x19CFE210)
+#define ICPGFDPJJDM_LKPOLHHDHFG_NADLINEMOBN_OFFSET UNITYSDK_OFFSET(0x19CFE0B0)
+#define ICPGFDPJJDM_LKPOLHHDHFG_OECMKIHHLPJ_OFFSET UNITYSDK_OFFSET(0x19CFE050)
+#define ICPGFDPJJDM_LKPOLHHDHFG__CTOR_OFFSET UNITYSDK_OFFSET(0x19CFE450)
+
+inline static constexpr unsigned int ICPGFDPJJDM_LKPOLHHDHFG_TypeDefinitionIndex = 80841;
+
+class ICPGFDPJJDM_LKPOLHHDHFG : public ::System::Object
+{
+public:
+	::System::Single PIPMECCECCK; // 0x10
+	::System::Byte _padding0[0x4];
+	::System::DateTime BAPEGGBIDLK; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ICPGFDPJJDM_LKPOLHHDHFG__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OECMKIHHLPJ(::ICPGFDPJJDM* FJMKJNLDGLJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::ICPGFDPJJDM*))((::PBYTE)hIl2Cpp + ICPGFDPJJDM_LKPOLHHDHFG_OECMKIHHLPJ_OFFSET))(this, FJMKJNLDGLJ);
+	}
+
+	::System::Void LNGEAACMLEP(::ICPGFDPJJDM* FJMKJNLDGLJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::ICPGFDPJJDM*))((::PBYTE)hIl2Cpp + ICPGFDPJJDM_LKPOLHHDHFG_LNGEAACMLEP_OFFSET))(this, FJMKJNLDGLJ);
+	}
+
+	::System::Void FBNEMGNHFCG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ICPGFDPJJDM_LKPOLHHDHFG_FBNEMGNHFCG_OFFSET))(this);
+	}
+
+	::System::UInt32 NADLINEMOBN()
+	{
+		return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + ICPGFDPJJDM_LKPOLHHDHFG_NADLINEMOBN_OFFSET))(this);
+	}
+};

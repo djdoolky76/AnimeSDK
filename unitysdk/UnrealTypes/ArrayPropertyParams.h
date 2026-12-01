@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/PropertyParamsBase.h"
 
-#define UNREALTYPES_ARRAYPROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E29E1F0)
+#define UNREALTYPES_ARRAYPROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F73BB40)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int ArrayPropertyParams_TypeDefinitionIndex = 27786;
+	inline static constexpr unsigned int ArrayPropertyParams_TypeDefinitionIndex = 28680;
 
 	class ArrayPropertyParams : public ::UnrealTypes::PropertyParamsBase
 	{

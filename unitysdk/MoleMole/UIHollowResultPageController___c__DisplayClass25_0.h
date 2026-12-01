@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MEKACGJBPGE;
+class AMIDKEIHEKB;
 namespace MoleMole { class UIHollowResultPageController; }
 
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x183A96E0)
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__DISPLAYCLASS25_0__INITSTATE_B__2_OFFSET UNITYSDK_OFFSET(0x183A96F0)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A752560)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER___C__DISPLAYCLASS25_0__INITSTATE_B__2_OFFSET UNITYSDK_OFFSET(0x1A752570)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowResultPageController___c__DisplayClass25_0_TypeDefinitionIndex = 71583;
+	inline static constexpr unsigned int UIHollowResultPageController___c__DisplayClass25_0_TypeDefinitionIndex = 71458;
 
 	class UIHollowResultPageController___c__DisplayClass25_0 : public ::System::Object
 	{
 	public:
-		::MEKACGJBPGE* template_; // 0x10
+		::AMIDKEIHEKB* template_; // 0x10
 		::MoleMole::UIHollowResultPageController* __4__this; // 0x18
 
 		::System::Void _ctor()

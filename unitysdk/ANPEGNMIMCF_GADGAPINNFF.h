@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class PHJJIAOLFKI;
+
+#define ANPEGNMIMCF_GADGAPINNFF_EOKNPIOCPGA_OFFSET UNITYSDK_OFFSET(0x146DB310)
+#define ANPEGNMIMCF_GADGAPINNFF_JOMPFELKNKP_OFFSET UNITYSDK_OFFSET(0x146DB3D0)
+#define ANPEGNMIMCF_GADGAPINNFF__CTOR_OFFSET UNITYSDK_OFFSET(0x146DB300)
+
+inline static constexpr unsigned int ANPEGNMIMCF_GADGAPINNFF_TypeDefinitionIndex = 44960;
+
+class ANPEGNMIMCF_GADGAPINNFF : public ::System::Object
+{
+public:
+	::System::Int32 NENCHJKNNAA; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ANPEGNMIMCF_GADGAPINNFF__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 EOKNPIOCPGA(::PHJJIAOLFKI* FFGJHCKLDFF)
+	{
+		return ((::System::Int32(*)(::PVOID, ::PHJJIAOLFKI*))((::PBYTE)hIl2Cpp + ANPEGNMIMCF_GADGAPINNFF_EOKNPIOCPGA_OFFSET))(this, FFGJHCKLDFF);
+	}
+
+	::System::Int32 JOMPFELKNKP(::PHJJIAOLFKI* FFGJHCKLDFF)
+	{
+		return ((::System::Int32(*)(::PVOID, ::PHJJIAOLFKI*))((::PBYTE)hIl2Cpp + ANPEGNMIMCF_GADGAPINNFF_JOMPFELKNKP_OFFSET))(this, FFGJHCKLDFF);
+	}
+};

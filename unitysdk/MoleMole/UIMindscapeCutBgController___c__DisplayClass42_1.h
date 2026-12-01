@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_UIMINDSCAPECUTBGCONTROLLER___C__DISPLAYCLASS42_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17C76E50)
-#define MOLEMOLE_UIMINDSCAPECUTBGCONTROLLER___C__DISPLAYCLASS42_1__SETMASKBGSTATE_B__1_OFFSET UNITYSDK_OFFSET(0x17C76E60)
+#define MOLEMOLE_UIMINDSCAPECUTBGCONTROLLER___C__DISPLAYCLASS42_1__CTOR_OFFSET UNITYSDK_OFFSET(0x186634F0)
+#define MOLEMOLE_UIMINDSCAPECUTBGCONTROLLER___C__DISPLAYCLASS42_1__SETMASKBGSTATE_B__1_OFFSET UNITYSDK_OFFSET(0x18663500)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMindscapeCutBgController___c__DisplayClass42_1_TypeDefinitionIndex = 72895;
+	inline static constexpr unsigned int UIMindscapeCutBgController___c__DisplayClass42_1_TypeDefinitionIndex = 44877;
 
 	template <typename T>
 	class UIMindscapeCutBgController___c__DisplayClass42_1 : public ::System::Object

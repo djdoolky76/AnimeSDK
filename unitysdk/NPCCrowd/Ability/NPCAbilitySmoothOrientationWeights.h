@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_ABILITY_NPCABILITYSMOOTHORIENTATIONWEIGHTS__CTOR_1_OFFSET UNITYSDK_OFFSET(0xFD20AF0)
-#define NPCCROWD_ABILITY_NPCABILITYSMOOTHORIENTATIONWEIGHTS__CTOR_OFFSET UNITYSDK_OFFSET(0xFD20AE0)
+#define NPCCROWD_ABILITY_NPCABILITYSMOOTHORIENTATIONWEIGHTS__CTOR_1_OFFSET UNITYSDK_OFFSET(0x12032080)
+#define NPCCROWD_ABILITY_NPCABILITYSMOOTHORIENTATIONWEIGHTS__CTOR_OFFSET UNITYSDK_OFFSET(0x12032070)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilitySmoothOrientationWeights_TypeDefinitionIndex = 78764;
+	inline static constexpr unsigned int NPCAbilitySmoothOrientationWeights_TypeDefinitionIndex = 59673;
 
 	class NPCAbilitySmoothOrientationWeights : public ::System::Object
 	{

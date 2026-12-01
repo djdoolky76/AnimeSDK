@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class DIKAJFMJIMO;
-class MMABHBCCPCM;
+class IFAAACOPBCK;
+class IIGOIENIDPA;
 namespace MoleMole { class UIArcadeBasePlayChildWindowController; }
 
-#define MOLEMOLE_UIARCADEBASEPLAYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A217EE0)
-#define MOLEMOLE_UIARCADEBASEPLAYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS30_0__EXITMINIGAME_B__3_OFFSET UNITYSDK_OFFSET(0x1A217EF0)
+#define MOLEMOLE_UIARCADEBASEPLAYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD5BF60)
+#define MOLEMOLE_UIARCADEBASEPLAYCHILDWINDOWCONTROLLER___C__DISPLAYCLASS30_0__EXITMINIGAME_B__3_OFFSET UNITYSDK_OFFSET(0x1BD5BF70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadeBasePlayChildWindowController___c__DisplayClass30_0_TypeDefinitionIndex = 47401;
+	inline static constexpr unsigned int UIArcadeBasePlayChildWindowController___c__DisplayClass30_0_TypeDefinitionIndex = 70505;
 
 	class UIArcadeBasePlayChildWindowController___c__DisplayClass30_0 : public ::System::Object
 	{
 	public:
-		::MMABHBCCPCM* oldLogic; // 0x10
-		::DIKAJFMJIMO* miniGame; // 0x18
-		::MoleMole::UIArcadeBasePlayChildWindowController* __4__this; // 0x20
+		::IIGOIENIDPA* miniGame; // 0x10
+		::MoleMole::UIArcadeBasePlayChildWindowController* __4__this; // 0x18
+		::IFAAACOPBCK* oldLogic; // 0x20
 
 		::System::Void _ctor()
 		{

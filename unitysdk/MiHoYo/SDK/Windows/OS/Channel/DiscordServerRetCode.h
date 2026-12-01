@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Windows::OS::Channel
 {
-	inline static constexpr unsigned int DiscordServerRetCode_TypeDefinitionIndex = 19630;
+	inline static constexpr unsigned int DiscordServerRetCode_TypeDefinitionIndex = 20204;
 
 	enum class DiscordServerRetCode : ::System::Int32
 	{

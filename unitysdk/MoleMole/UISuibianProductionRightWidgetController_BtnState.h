@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianProductionRightWidgetController_BtnState_TypeDefinitionIndex = 61877;
+	inline static constexpr unsigned int UISuibianProductionRightWidgetController_BtnState_TypeDefinitionIndex = 42833;
 
 	enum class UISuibianProductionRightWidgetController_BtnState : ::System::Int32
 	{
 		Product = 0,
-		Change = 2,
 		Research = 1,
+		Change = 2,
 	};
 }

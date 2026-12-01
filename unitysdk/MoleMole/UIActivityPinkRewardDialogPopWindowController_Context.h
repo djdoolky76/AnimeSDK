@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIACTIVITYPINKREWARDDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1915ADC0)
+#define MOLEMOLE_UIACTIVITYPINKREWARDDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C361740)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityPinkRewardDialogPopWindowController_Context_TypeDefinitionIndex = 43942;
+	inline static constexpr unsigned int UIActivityPinkRewardDialogPopWindowController_Context_TypeDefinitionIndex = 47178;
 
 	class UIActivityPinkRewardDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

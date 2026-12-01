@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::OS::CXHandheld
 {
-	inline static constexpr unsigned int HandheldEmailBindingDialog_HighlightableObject_TypeDefinitionIndex = 20105;
+	inline static constexpr unsigned int HandheldEmailBindingDialog_HighlightableObject_TypeDefinitionIndex = 20697;
 
 	enum class HandheldEmailBindingDialog_HighlightableObject : ::System::Int32
 	{

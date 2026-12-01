@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::Rendering::RenderGraphModule
 {
-	inline static constexpr unsigned int RenderGraphProfileId_TypeDefinitionIndex = 17804;
+	inline static constexpr unsigned int RenderGraphProfileId_TypeDefinitionIndex = 18235;
 
 	enum class RenderGraphProfileId : ::System::Int32
 	{

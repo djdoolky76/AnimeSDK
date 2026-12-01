@@ -5,7 +5,7 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-inline static constexpr unsigned int VolumetricMist_VolumetricMistRenderInfo_TypeDefinitionIndex = 26950;
+inline static constexpr unsigned int VolumetricMist_VolumetricMistRenderInfo_TypeDefinitionIndex = 27336;
 
 struct alignas(8) VolumetricMist_VolumetricMistRenderInfo
 {

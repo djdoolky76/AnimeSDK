@@ -10,7 +10,7 @@ namespace System::Threading { template <typename T> class ThreadLocal_1; }
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceSegment_2_TypeDefinitionIndex = 36527;
+	inline static constexpr unsigned int CameraSequenceSegment_2_TypeDefinitionIndex = 37445;
 
 	template <typename T1, typename T2>
 	class CameraSequenceSegment_2 : public ::System::Object

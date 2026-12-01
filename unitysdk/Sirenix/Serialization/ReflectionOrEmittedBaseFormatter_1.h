@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int ReflectionOrEmittedBaseFormatter_1_TypeDefinitionIndex = 7495;
+	inline static constexpr unsigned int ReflectionOrEmittedBaseFormatter_1_TypeDefinitionIndex = 7500;
 
 	template <typename T>
 	class ReflectionOrEmittedBaseFormatter_1

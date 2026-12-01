@@ -4,16 +4,16 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MONOSCENEOBJECTBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x119361E0)
+#define MOLEMOLE_MONOSCENEOBJECTBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E7CC60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoSceneObjectBase_TypeDefinitionIndex = 74627;
+	inline static constexpr unsigned int MonoSceneObjectBase_TypeDefinitionIndex = 94845;
 
 	class MonoSceneObjectBase : public ::MoleMole::MonoEntityGameObject
 	{
 	public:
-		::System::String* ObjectName; // 0x30
+		::System::String* ObjectName; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GOEMGCJOKDD.h"
+#include "unitysdk/NDJMLGEEHAC.h"
+
+template <typename T> class LACHJAJGPHO_1;
+template <typename T> class OFFOKECEPFF_1;
+
+#define OJPEFLEHDJI_BLBFABCMPND_OFFSET UNITYSDK_OFFSET(0x15902870)
+#define OJPEFLEHDJI_ENHMFCJCNBH_OFFSET UNITYSDK_OFFSET(0x15902850)
+#define OJPEFLEHDJI_FANFCBGDKFG_OFFSET UNITYSDK_OFFSET(0x15902860)
+#define OJPEFLEHDJI_FNDEOPIPOLJ_OFFSET UNITYSDK_OFFSET(0x15902BC0)
+#define OJPEFLEHDJI_LDOLCLOHJNM_OFFSET UNITYSDK_OFFSET(0x15902840)
+#define OJPEFLEHDJI_MJPNJNDNLIE_OFFSET UNITYSDK_OFFSET(0x15902A00)
+#define OJPEFLEHDJI_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x15902790)
+#define OJPEFLEHDJI__CTOR_OFFSET UNITYSDK_OFFSET(0x15902830)
+
+inline static constexpr unsigned int OJPEFLEHDJI_TypeDefinitionIndex = 41000;
+
+class OJPEFLEHDJI : public ::NDJMLGEEHAC
+{
+public:
+	::OFFOKECEPFF_1<::System::Int64>* _JGCBDDELCOK_k__BackingField; // 0x88
+	::LACHJAJGPHO_1<::GOEMGCJOKDD>* _PGBOLMPBGNC_k__BackingField; // 0x90
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OJPEFLEHDJI__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OnCreateProperty()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OJPEFLEHDJI_ONCREATEPROPERTY_OFFSET))(this);
+	}
+
+	::System::Void LDOLCLOHJNM(::LACHJAJGPHO_1<::GOEMGCJOKDD>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::LACHJAJGPHO_1<::GOEMGCJOKDD>*))((::PBYTE)hIl2Cpp + OJPEFLEHDJI_LDOLCLOHJNM_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::OFFOKECEPFF_1<::System::Int64>* ENHMFCJCNBH()
+	{
+		return ((::OFFOKECEPFF_1<::System::Int64>*(*)(::PVOID))((::PBYTE)hIl2Cpp + OJPEFLEHDJI_ENHMFCJCNBH_OFFSET))(this);
+	}
+
+	::System::Void FANFCBGDKFG(::OFFOKECEPFF_1<::System::Int64>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::System::Int64>*))((::PBYTE)hIl2Cpp + OJPEFLEHDJI_FANFCBGDKFG_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void BLBFABCMPND(::GOEMGCJOKDD LJGEBJMNBPI)
+	{
+		return ((::System::Void(*)(::PVOID, ::GOEMGCJOKDD))((::PBYTE)hIl2Cpp + OJPEFLEHDJI_BLBFABCMPND_OFFSET))(this, LJGEBJMNBPI);
+	}
+
+	::System::Void MJPNJNDNLIE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OJPEFLEHDJI_MJPNJNDNLIE_OFFSET))(this);
+	}
+
+	::LACHJAJGPHO_1<::GOEMGCJOKDD>* FNDEOPIPOLJ()
+	{
+		return ((::LACHJAJGPHO_1<::GOEMGCJOKDD>*(*)(::PVOID))((::PBYTE)hIl2Cpp + OJPEFLEHDJI_FNDEOPIPOLJ_OFFSET))(this);
+	}
+};

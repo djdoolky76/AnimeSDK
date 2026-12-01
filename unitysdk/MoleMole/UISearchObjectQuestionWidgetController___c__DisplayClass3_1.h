@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UISEARCHOBJECTQUESTIONWIDGETCONTROLLER___C__DISPLAYCLASS3_1__CTOR_OFFSET UNITYSDK_OFFSET(0x14CCF4C0)
-#define MOLEMOLE_UISEARCHOBJECTQUESTIONWIDGETCONTROLLER___C__DISPLAYCLASS3_1__ONCLICKNEXTOREND_B__1_OFFSET UNITYSDK_OFFSET(0x14CCF4D0)
+#define MOLEMOLE_UISEARCHOBJECTQUESTIONWIDGETCONTROLLER___C__DISPLAYCLASS3_1__CTOR_OFFSET UNITYSDK_OFFSET(0x158279E0)
+#define MOLEMOLE_UISEARCHOBJECTQUESTIONWIDGETCONTROLLER___C__DISPLAYCLASS3_1__ONCLICKNEXTOREND_B__1_OFFSET UNITYSDK_OFFSET(0x158279F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISearchObjectQuestionWidgetController___c__DisplayClass3_1_TypeDefinitionIndex = 75187;
+	inline static constexpr unsigned int UISearchObjectQuestionWidgetController___c__DisplayClass3_1_TypeDefinitionIndex = 80183;
 
 	template <typename T>
 	class UISearchObjectQuestionWidgetController___c__DisplayClass3_1 : public ::System::Object

@@ -4,12 +4,12 @@
 
 namespace Foundation::ViewObject { class ViewObjectManager; }
 
-#define FOUNDATION_VIEWOBJECT_VIEWOBJECTMANAGER_DANGEROUSVISITOR_CLEARALL_OFFSET UNITYSDK_OFFSET(0x6C2CA0)
-#define FOUNDATION_VIEWOBJECT_VIEWOBJECTMANAGER_DANGEROUSVISITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x358B00)
+#define FOUNDATION_VIEWOBJECT_VIEWOBJECTMANAGER_DANGEROUSVISITOR_CLEARALL_OFFSET UNITYSDK_OFFSET(0x787EF0)
+#define FOUNDATION_VIEWOBJECT_VIEWOBJECTMANAGER_DANGEROUSVISITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x38A6C0)
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectManager_DangerousVisitor_TypeDefinitionIndex = 66669;
+	inline static constexpr unsigned int ViewObjectManager_DangerousVisitor_TypeDefinitionIndex = 55182;
 
 	struct alignas(8) ViewObjectManager_DangerousVisitor
 	{

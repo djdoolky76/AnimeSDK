@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_CONFIG_CONFIGTIMEDRIVENATTACKCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1A03EFD0)
+#define MOLEMOLE_CONFIG_CONFIGTIMEDRIVENATTACKCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x18CBB640)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigTimeDrivenAttackCollider_TypeDefinitionIndex = 48181;
+	inline static constexpr unsigned int ConfigTimeDrivenAttackCollider_TypeDefinitionIndex = 40166;
 
 	class ConfigTimeDrivenAttackCollider : public ::System::Object
 	{

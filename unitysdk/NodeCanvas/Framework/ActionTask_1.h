@@ -4,7 +4,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int ActionTask_1_TypeDefinitionIndex = 29390;
+	inline static constexpr unsigned int ActionTask_1_TypeDefinitionIndex = 30488;
 
 	template <typename T>
 	class ActionTask_1 : public ::NodeCanvas::Framework::ActionTask

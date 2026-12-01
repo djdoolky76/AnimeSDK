@@ -13,31 +13,31 @@ namespace System { class String; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGEDECALLUTPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1C8586F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGEDECALLUTPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1C84F080)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGEDECALLUTPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C8428F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGEDECALLUTPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DC426E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGEDECALLUTPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1DC38EC0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_DAMAGEDECALLUTPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC2C0B0)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int DamageDecalLUTPass_TypeDefinitionIndex = 27371;
+	inline static constexpr unsigned int DamageDecalLUTPass_TypeDefinitionIndex = 27453;
 
 	class DamageDecalLUTPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
-		::UnityEngine::Material* _decalLUTMaterial; // 0xA8
-		::System::String* _DAMAGE_DECAL_QUALITY_HIGH; // 0xB0
-		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xB8
-		::System::String* m_ProfilerTag; // 0xC0
-		::System::String* _DAMAGE_DECAL_QUALITY_MEDIUM; // 0xC8
-		::UnityEngine::Rendering::Universal::GraphicSettings_EDamageDecalQuality m_quality; // 0xD0
-		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_ActiveDepthAttachment; // 0xD4
-		::System::Int32 _CellIndex; // 0xD8
-		::System::Int32 _CellSize; // 0xDC
-		::System::Int32 _DecalMatrix; // 0xE0
+		::System::String* _DAMAGE_DECAL_QUALITY_MEDIUM; // 0xA8
+		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xB0
+		::UnityEngine::Material* _decalLUTMaterial; // 0xB8
+		::System::String* _DAMAGE_DECAL_QUALITY_HIGH; // 0xC0
+		::System::String* m_ProfilerTag; // 0xC8
+		::System::Int32 _DecalLUT; // 0xD0
+		::System::Int32 _CellIndex; // 0xD4
+		::System::Int32 _DecalMatrix; // 0xD8
+		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_ActiveColorAttachment; // 0xDC
+		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_ActiveDepthAttachment; // 0xE0
 		::System::Int32 _DecalProjectionNormal; // 0xE4
-		::System::Int32 _DecalLUT; // 0xE8
-		::UnityEngine::NAPRenderPipeline0::RenderTargetHandle m_ActiveColorAttachment; // 0xEC
-		::System::Int32 cellSize; // 0xF0
+		::System::Int32 _CellSize; // 0xE8
+		::System::Int32 cellSize; // 0xEC
+		::UnityEngine::Rendering::Universal::GraphicSettings_EDamageDecalQuality m_quality; // 0xF0
 		::System::Byte _padding0[0x4];
 		::UnityEngine::Rendering::RenderTargetIdentifier _dilationLUTIdentifier; // 0xF8
 

@@ -8,39 +8,39 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine::UIElements::StyleSheets { class StyleSheetCache_SheetHandleKeyComparer; }
 
-#define UNITYENGINE_UIELEMENTS_STYLESHEETS_STYLESHEETCACHE_GETINITIALVALUE_OFFSET UNITYSDK_OFFSET(0x1D5BF140)
-#define UNITYENGINE_UIELEMENTS_STYLESHEETS_STYLESHEETCACHE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5BF970)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_STYLESHEETCACHE_GETINITIALVALUE_OFFSET UNITYSDK_OFFSET(0x1EC73820)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_STYLESHEETCACHE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC74050)
 
 namespace UnityEngine::UIElements::StyleSheets
 {
-	inline static constexpr unsigned int StyleSheetCache_TypeDefinitionIndex = 27645;
+	inline static constexpr unsigned int StyleSheetCache_TypeDefinitionIndex = 28539;
 
 	class StyleSheetCache : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_s_DeprecatedNames()
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>** StaticGet_s_EnumToIntCache()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x24D60);
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x26150);
 		}
 		static ::UnityEngine::UIElements::StyleSheets::StyleSheetCache_SheetHandleKeyComparer** StaticGet_s_Comparer()
 		{
-			return (::UnityEngine::UIElements::StyleSheets::StyleSheetCache_SheetHandleKeyComparer**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x24D68);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>** StaticGet_s_EnumToIntCache()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x24D70);
+			return (::UnityEngine::UIElements::StyleSheets::StyleSheetCache_SheetHandleKeyComparer**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x26158);
 		}
 		static ::Il2CppArray<::UnityEngine::UIElements::StyleSheets::StyleValue>** StaticGet_s_InitialStyleValues()
 		{
-			return (::Il2CppArray<::UnityEngine::UIElements::StyleSheets::StyleValue>**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x24D78);
+			return (::Il2CppArray<::UnityEngine::UIElements::StyleSheets::StyleValue>**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x26160);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::UIElements::StyleSheets::StylePropertyID>** StaticGet_s_NameToIDCache()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::UIElements::StyleSheets::StylePropertyID>**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x24D80);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::UIElements::StyleSheets::StylePropertyID>**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x26168);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_s_DeprecatedNames()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x26170);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::Il2CppArray<::UnityEngine::UIElements::StyleSheets::StylePropertyID>*>** StaticGet_s_RulePropertyIDsCache()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::Il2CppArray<::UnityEngine::UIElements::StyleSheets::StylePropertyID>*>**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x24D88);
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::Il2CppArray<::UnityEngine::UIElements::StyleSheets::StylePropertyID>*>**)Il2CppClass::FromTypeDefinitionIndex(StyleSheetCache_TypeDefinitionIndex)->GetStaticField(0x26178);
 		}
 
 		static ::System::Void _cctor()

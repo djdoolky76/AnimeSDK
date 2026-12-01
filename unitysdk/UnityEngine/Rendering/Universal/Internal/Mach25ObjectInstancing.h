@@ -8,32 +8,32 @@
 namespace UnityEngine::NAPRenderPipeline0 { class ScopedCommandBuffer; }
 namespace UnityEngine::Rendering::Universal::Internal { class Mach25ObjectInstancing_Mach25SceneObjInfo; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_CLEARMATRIXLIST_OFFSET UNITYSDK_OFFSET(0x1CF81780)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_DESTROY_OFFSET UNITYSDK_OFFSET(0x1CF816D0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_DRAWMACH25SCENEOBJECTS_OFFSET UNITYSDK_OFFSET(0x1CF81C40)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_DRAWMACH25SCENE_OFFSET UNITYSDK_OFFSET(0x1CF819A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1CF814E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_INIT_OFFSET UNITYSDK_OFFSET(0x1CF81560)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_REVERSEMATRIXLIST_OFFSET UNITYSDK_OFFSET(0x1CF81890)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF81550)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_CLEARMATRIXLIST_OFFSET UNITYSDK_OFFSET(0x1E3E2240)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_DESTROY_OFFSET UNITYSDK_OFFSET(0x1E3E2190)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_DRAWMACH25SCENEOBJECTS_OFFSET UNITYSDK_OFFSET(0x1E3E2700)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_DRAWMACH25SCENE_OFFSET UNITYSDK_OFFSET(0x1E3E2460)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1E3E1FA0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_INIT_OFFSET UNITYSDK_OFFSET(0x1E3E2020)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING_REVERSEMATRIXLIST_OFFSET UNITYSDK_OFFSET(0x1E3E2350)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_MACH25OBJECTINSTANCING__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E2010)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int Mach25ObjectInstancing_TypeDefinitionIndex = 26998;
+	inline static constexpr unsigned int Mach25ObjectInstancing_TypeDefinitionIndex = 27857;
 
 	class Mach25ObjectInstancing : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Rendering::Universal::Internal::Mach25ObjectInstancing** StaticGet_instance()
 		{
-			return (::UnityEngine::Rendering::Universal::Internal::Mach25ObjectInstancing**)Il2CppClass::FromTypeDefinitionIndex(Mach25ObjectInstancing_TypeDefinitionIndex)->GetStaticField(0x241C0);
+			return (::UnityEngine::Rendering::Universal::Internal::Mach25ObjectInstancing**)Il2CppClass::FromTypeDefinitionIndex(Mach25ObjectInstancing_TypeDefinitionIndex)->GetStaticField(0x25550);
 		}
-		::UnityEngine::Rendering::Universal::Internal::Mach25ObjectInstancing_Mach25SceneObjInfo* arrowInfo; // 0x10
+		::UnityEngine::Rendering::Universal::Internal::Mach25ObjectInstancing_Mach25SceneObjInfo* pillarInfo; // 0x10
 		::UnityEngine::Rendering::Universal::Internal::Mach25ObjectInstancing_Mach25SceneObjInfo* tileInfo; // 0x18
-		::UnityEngine::Rendering::Universal::Internal::Mach25ObjectInstancing_Mach25SceneObjInfo* pillarInfo; // 0x20
-		::Il2CppArray<::UnityEngine::Matrix4x4>* matricesForInstancing; // 0x28
-		::System::Boolean isMach25Cam; // 0x30
-		::System::Boolean drawMach25Scene; // 0x31
+		::Il2CppArray<::UnityEngine::Matrix4x4>* matricesForInstancing; // 0x20
+		::UnityEngine::Rendering::Universal::Internal::Mach25ObjectInstancing_Mach25SceneObjInfo* arrowInfo; // 0x28
+		::System::Boolean drawMach25Scene; // 0x30
+		::System::Boolean isMach25Cam; // 0x31
 
 		::System::Void _ctor()
 		{

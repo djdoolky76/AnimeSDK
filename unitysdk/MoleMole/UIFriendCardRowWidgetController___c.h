@@ -5,34 +5,34 @@
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__BINDADDFRIENDREQUESTBTN_B__36_2_OFFSET UNITYSDK_OFFSET(0x1836CDB0)
-#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__BINDADDFRIENDREQUESTBTN_B__36_4_OFFSET UNITYSDK_OFFSET(0x1836CE70)
-#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__BINDNONFRIENDPCBTN_B__34_1_OFFSET UNITYSDK_OFFSET(0x1836CD40)
-#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1836CCF0)
-#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1836CD30)
+#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__BINDADDFRIENDREQUESTBTN_B__36_2_OFFSET UNITYSDK_OFFSET(0x1BF78200)
+#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__BINDADDFRIENDREQUESTBTN_B__36_4_OFFSET UNITYSDK_OFFSET(0x1BF782C0)
+#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__BINDNONFRIENDPCBTN_B__34_1_OFFSET UNITYSDK_OFFSET(0x1BF78190)
+#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1BF78140)
+#define MOLEMOLE_UIFRIENDCARDROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF78180)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendCardRowWidgetController___c_TypeDefinitionIndex = 76305;
+	inline static constexpr unsigned int UIFriendCardRowWidgetController___c_TypeDefinitionIndex = 60296;
 
 	class UIFriendCardRowWidgetController___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::Boolean>** StaticGet___9__36_2()
-		{
-			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIFriendCardRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44E80);
-		}
-		static ::System::Action** StaticGet___9__34_1()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIFriendCardRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44E88);
-		}
 		static ::System::Action_1<::System::Boolean>** StaticGet___9__36_4()
 		{
-			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIFriendCardRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44E90);
+			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIFriendCardRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44BB0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIFriendCardRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44E98);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIFriendCardRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44BB8);
+		}
+		static ::System::Action_1<::System::Boolean>** StaticGet___9__36_2()
+		{
+			return (::System::Action_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIFriendCardRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44BC0);
+		}
+		static ::System::Action** StaticGet___9__34_1()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIFriendCardRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x44BC8);
 		}
 
 		static ::System::Void _cctor()

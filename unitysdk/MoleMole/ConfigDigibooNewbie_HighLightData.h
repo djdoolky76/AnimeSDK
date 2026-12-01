@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIGDIGIBOONEWBIE_HIGHLIGHTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA4E880)
+#define MOLEMOLE_CONFIGDIGIBOONEWBIE_HIGHLIGHTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4FA930)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDigibooNewbie_HighLightData_TypeDefinitionIndex = 64909;
+	inline static constexpr unsigned int ConfigDigibooNewbie_HighLightData_TypeDefinitionIndex = 95015;
 
 	class ConfigDigibooNewbie_HighLightData : public ::System::Object
 	{

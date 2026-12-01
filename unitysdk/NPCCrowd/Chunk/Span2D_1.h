@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Chunk
 {
-	inline static constexpr unsigned int Span2D_1_TypeDefinitionIndex = 8848;
+	inline static constexpr unsigned int Span2D_1_TypeDefinitionIndex = 8938;
 
 	template <typename T>
 	struct alignas(8) Span2D_1

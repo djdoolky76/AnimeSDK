@@ -7,7 +7,7 @@ namespace MoleMole::Cameras { class CameraTrackBlending; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FishCameraConfig_TypeDefinitionIndex = 80087;
+	inline static constexpr unsigned int FishCameraConfig_TypeDefinitionIndex = 76924;
 
 	struct alignas(8) FishCameraConfig
 	{

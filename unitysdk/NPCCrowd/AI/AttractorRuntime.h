@@ -5,19 +5,19 @@
 #include "unitysdk/NPCCrowd/AI/AttractorStateFlag.h"
 #include "unitysdk/NPCCrowd/AI/EAttractorSlotState.h"
 #include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Bounds.h"
+#include "unitysdk/UnityEngine/Matrix4x4.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-#include "unitysdk/NPCCrowd/AI/ConditionActionItem.h"
-#include "unitysdk/NPCCrowd/AI/ConditionContext.h"
+#include "unitysdk/NPCCrowd/AI/AttractorFilterConfig.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
 namespace Foundation::Unreal { class FGameplayTagQuery; }
-namespace NPCCrowd::AI { class AIActionRefItem; }
 namespace NPCCrowd::AI { class AttractorClusterConfig; }
+namespace NPCCrowd::AI { class AttractorGraphRuntime; }
 namespace NPCCrowd::AI { class AttractorLinkConfig; }
+namespace NPCCrowd::AI { class AttractorSlotRuntime; }
 namespace NPCCrowd::AI { class AttractorTemplate; }
-namespace NPCCrowd::AI { class SpawnConfigForAttractor; }
-namespace NPCCrowd::AI { class SpawnPointGroup; }
 namespace NPCCrowd::Lod { class NPCCrowdDistanceManager_NpcCrowdDistanceCheck; }
 namespace System { class Random; }
 namespace System { class String; }
@@ -25,131 +25,141 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define NPCCROWD_AI_ATTRACTORRUNTIME_ADDACTIONHANDLER_OFFSET UNITYSDK_OFFSET(0xE5A7AD0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_AFTERREGISTER_OFFSET UNITYSDK_OFFSET(0xE5A57C0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_CANRELEASESERVERATTRACTEDENTITY_OFFSET UNITYSDK_OFFSET(0xE5A8390)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_CLEARACTIONHANDLERS_OFFSET UNITYSDK_OFFSET(0xE5A7B30)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_CLUSTERENABLE_OFFSET UNITYSDK_OFFSET(0xEE71A20)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETACTIONREFITEM_OFFSET UNITYSDK_OFFSET(0xE5A8050)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETATTRACTORCONDITIONITEM_OFFSET UNITYSDK_OFFSET(0xE5A8000)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETCLUSTERCHILDRENIDS_OFFSET UNITYSDK_OFFSET(0xEE71F30)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETCLUSTERIDS_OFFSET UNITYSDK_OFFSET(0xEE71CD0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETCLUSTERSTRIDS_OFFSET UNITYSDK_OFFSET(0xEE71E30)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETCONFLICTNODEIDS_OFFSET UNITYSDK_OFFSET(0xE5A6CB0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETLINKIDS_OFFSET UNITYSDK_OFFSET(0xEE713A0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETLINKSTRIDS_OFFSET UNITYSDK_OFFSET(0xEE71690)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETMOVEMENTMAG_OFFSET UNITYSDK_OFFSET(0xEE71F80)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETPOSITION_OFFSET UNITYSDK_OFFSET(0xEE71FC0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETPRIORITY_OFFSET UNITYSDK_OFFSET(0xE5A4F50)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GETQUERYBOX_OFFSET UNITYSDK_OFFSET(0xE5A7BA0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GET_ISLINKROOT_OFFSET UNITYSDK_OFFSET(0xE5A6CA0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_GET_NEEDREFRESHDATA_OFFSET UNITYSDK_OFFSET(0xEE72030)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_HASBEHAVIOURS_OFFSET UNITYSDK_OFFSET(0xE5A80B0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_INITCLUSTERDATA_OFFSET UNITYSDK_OFFSET(0xEE717B0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xE5A50E0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_INITLINKDATA_OFFSET UNITYSDK_OFFSET(0xE5A8F80)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_ISENABLED_OFFSET UNITYSDK_OFFSET(0xE5A6730)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_ISINCD_OFFSET UNITYSDK_OFFSET(0xE5A6870)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_LINKENABLE_OFFSET UNITYSDK_OFFSET(0xEE70A80)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_LINKVALID_OFFSET UNITYSDK_OFFSET(0xE5A7CF0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_LOGICENABLE_OFFSET UNITYSDK_OFFSET(0xE5A7A40)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xE5A5880)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_ONLINKSETENABLE_OFFSET UNITYSDK_OFFSET(0xEE70B90)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_ONLINKSETVALID_OFFSET UNITYSDK_OFFSET(0xEE70EB0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_ONSETENABLE_OFFSET UNITYSDK_OFFSET(0xE5A74C0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_QUERYCONFLICT_OFFSET UNITYSDK_OFFSET(0xE5A8400)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_RANDOMGETNEXTLINKHANDLE_OFFSET UNITYSDK_OFFSET(0xE5A9480)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_RANDOMSETENTERCD_OFFSET UNITYSDK_OFFSET(0xE5A5710)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHCHILDENABLE_OFFSET UNITYSDK_OFFSET(0xEE71A80)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHCONFLICT_OFFSET UNITYSDK_OFFSET(0xE5A64A0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHDATA_OFFSET UNITYSDK_OFFSET(0xEE72040)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHLINKENABLE_OFFSET UNITYSDK_OFFSET(0xEE71200)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHMAINCONFLICTLIST_OFFSET UNITYSDK_OFFSET(0xE5A68D0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHSPAWN_OFFSET UNITYSDK_OFFSET(0xE5A7510)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SERVERENABLE_OFFSET UNITYSDK_OFFSET(0xE5A7250)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETCD_OFFSET UNITYSDK_OFFSET(0xE5A7F80)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETCONFLICTED_OFFSET UNITYSDK_OFFSET(0xE5A5FF0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETCONFLICTS_OFFSET UNITYSDK_OFFSET(0xE5A5B00)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETDEBUGIGNORECONFLICTED_OFFSET UNITYSDK_OFFSET(0xE5A6240)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETENABLE_OFFSET UNITYSDK_OFFSET(0xE5A72B0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETEXTERNALATTRACTORCONFLICTED_OFFSET UNITYSDK_OFFSET(0xE5A5DA0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETEXTERNALCONFLICTED_OFFSET UNITYSDK_OFFSET(0xE5A5B50)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETLINKVALID_OFFSET UNITYSDK_OFFSET(0xE5A7BF0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETSERVERATTRACTEDNPC_OFFSET UNITYSDK_OFFSET(0xE5A8240)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETSERVERCONTROLENABLE_OFFSET UNITYSDK_OFFSET(0xE5A7050)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SETSTATE_OFFSET UNITYSDK_OFFSET(0xE5A7670)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_SLOTSTATEENABLE_OFFSET UNITYSDK_OFFSET(0xE5A7FE0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_TOGGLELOOPSOUND_OFFSET UNITYSDK_OFFSET(0xE5A8A30)
-#define NPCCROWD_AI_ATTRACTORRUNTIME_UPDATECONFLICTDATA_OFFSET UNITYSDK_OFFSET(0xE5A6DB0)
-#define NPCCROWD_AI_ATTRACTORRUNTIME__CTOR_OFFSET UNITYSDK_OFFSET(0xEE72080)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_AFTERREGISTER_OFFSET UNITYSDK_OFFSET(0x11F0D990)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_CANRELEASESERVERATTRACTEDENTITY_OFFSET UNITYSDK_OFFSET(0x11F11420)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_CHECKFILTERS_OFFSET UNITYSDK_OFFSET(0x11F136E0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_CLUSTERENABLE_OFFSET UNITYSDK_OFFSET(0x11F13530)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_CONTAINS2D_OFFSET UNITYSDK_OFFSET(0x11F10CB0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETCLUSTERCHILDRENIDS_OFFSET UNITYSDK_OFFSET(0x11F13590)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETCLUSTERIDS_OFFSET UNITYSDK_OFFSET(0x11F0FDD0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETCLUSTERSTRIDS_OFFSET UNITYSDK_OFFSET(0x11F11CF0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETCONFLICTNODEIDS_OFFSET UNITYSDK_OFFSET(0x11F0F740)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETLINKIDS_OFFSET UNITYSDK_OFFSET(0x11F0FAE0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETLINKSTRIDS_OFFSET UNITYSDK_OFFSET(0x11F11BD0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETMOVEMENTMAG_OFFSET UNITYSDK_OFFSET(0x11F135E0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETPOSITION_OFFSET UNITYSDK_OFFSET(0x11F13620)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETPRIORITY_OFFSET UNITYSDK_OFFSET(0x11F0C6F0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETQUERYBOX_OFFSET UNITYSDK_OFFSET(0x11F10C40)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GETSLOT_OFFSET UNITYSDK_OFFSET(0x11F14740)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GET_HASVALIDSLOT_OFFSET UNITYSDK_OFFSET(0x11F0C880)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GET_ISLINKROOT_OFFSET UNITYSDK_OFFSET(0x11F0F730)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_GET_NEEDREFRESHDATA_OFFSET UNITYSDK_OFFSET(0x11F13690)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_HASFREESLOTCAPACITY_OFFSET UNITYSDK_OFFSET(0x11F13DF0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_INITCLUSTERDATA_OFFSET UNITYSDK_OFFSET(0x11F132D0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x11F0CA30)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_INITLINKDATA_OFFSET UNITYSDK_OFFSET(0x11F12340)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_ISENABLED_OFFSET UNITYSDK_OFFSET(0x11F0F050)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_ISINCD_OFFSET UNITYSDK_OFFSET(0x11F0F190)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_LINKENABLE_OFFSET UNITYSDK_OFFSET(0x11F12EB0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_LINKVALID_OFFSET UNITYSDK_OFFSET(0x11F10E60)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_LOGICENABLE_OFFSET UNITYSDK_OFFSET(0x11F10BB0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x11F0DBC0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_ONLINKSETENABLE_OFFSET UNITYSDK_OFFSET(0x11F12FC0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_ONLINKSETVALID_OFFSET UNITYSDK_OFFSET(0x11F12B60)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_ONSETENABLE_OFFSET UNITYSDK_OFFSET(0x11F103A0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_QUERYCONFLICT_OFFSET UNITYSDK_OFFSET(0x11F115A0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_RANDOMGETNEXTLINKHANDLE_OFFSET UNITYSDK_OFFSET(0x11F12840)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHCHILDENABLE_OFFSET UNITYSDK_OFFSET(0x11F0E220)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHCONFLICT_OFFSET UNITYSDK_OFFSET(0x11F0EE30)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHDATA_OFFSET UNITYSDK_OFFSET(0x11F136A0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHLINKENABLE_OFFSET UNITYSDK_OFFSET(0x11F0E590)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHMAINCONFLICTLIST_OFFSET UNITYSDK_OFFSET(0x11F0F350)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHSPAWN_OFFSET UNITYSDK_OFFSET(0x11F103F0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOTBYLEASTDISTANT_OFFSET UNITYSDK_OFFSET(0x11F14050)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOTBYMOSTDISTANT_OFFSET UNITYSDK_OFFSET(0x11F141E0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOTBYPRIORITY_OFFSET UNITYSDK_OFFSET(0x11F14370)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOTBYRANDOM_OFFSET UNITYSDK_OFFSET(0x11F14460)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOT_1_OFFSET UNITYSDK_OFFSET(0x11F13F70)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOT_OFFSET UNITYSDK_OFFSET(0x11F13AE0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SERVERENABLE_OFFSET UNITYSDK_OFFSET(0x11F10130)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETCONFLICTED_OFFSET UNITYSDK_OFFSET(0x11F0E980)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETCONFLICTS_OFFSET UNITYSDK_OFFSET(0x11F0DF80)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETDEBUGIGNORECONFLICTED_OFFSET UNITYSDK_OFFSET(0x11F0EBD0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETENABLE_OFFSET UNITYSDK_OFFSET(0x11F10190)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETEXTERNALATTRACTORCONFLICTED_OFFSET UNITYSDK_OFFSET(0x11F0E730)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETEXTERNALCONFLICTED_OFFSET UNITYSDK_OFFSET(0x11F0DFD0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETLINKVALID_OFFSET UNITYSDK_OFFSET(0x11F10D60)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETSERVERATTRACTEDNPC_OFFSET UNITYSDK_OFFSET(0x11F112C0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETSERVERCONTROLENABLE_OFFSET UNITYSDK_OFFSET(0x11F0FF30)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETSLOTSTATE_OFFSET UNITYSDK_OFFSET(0x11F10700)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SETSTATE_OFFSET UNITYSDK_OFFSET(0x11F10790)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_SLOTSTATEENABLE_OFFSET UNITYSDK_OFFSET(0x11F11190)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_TOGGLELOOPSOUND_OFFSET UNITYSDK_OFFSET(0x11F11DF0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_TRYGETCLAIMEDSLOT_OFFSET UNITYSDK_OFFSET(0x11F13840)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_TRYSETCLAIMEDSLOTSTATE_OFFSET UNITYSDK_OFFSET(0x11F139D0)
+#define NPCCROWD_AI_ATTRACTORRUNTIME_UPDATECONFLICTDATA_OFFSET UNITYSDK_OFFSET(0x11F0F840)
+#define NPCCROWD_AI_ATTRACTORRUNTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x11F147D0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AttractorRuntime_TypeDefinitionIndex = 50234;
+	inline static constexpr unsigned int AttractorRuntime_TypeDefinitionIndex = 61030;
 
 	class AttractorRuntime : public ::System::Object
 	{
 	public:
 		static ::NPCCrowd::Lod::NPCCrowdDistanceManager_NpcCrowdDistanceCheck** StaticGet_NpcCrowdDistanceCheck()
 		{
-			return (::NPCCrowd::Lod::NPCCrowdDistanceManager_NpcCrowdDistanceCheck**)Il2CppClass::FromTypeDefinitionIndex(AttractorRuntime_TypeDefinitionIndex)->GetStaticField(0x53110);
+			return (::NPCCrowd::Lod::NPCCrowdDistanceManager_NpcCrowdDistanceCheck**)Il2CppClass::FromTypeDefinitionIndex(AttractorRuntime_TypeDefinitionIndex)->GetStaticField(0x56B30);
 		}
-		::System::Collections::Generic::List_1<::System::Int32>* conflicts; // 0x10
-		::System::Collections::Generic::List_1<::System::Int32>* checkListCache; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>* linkAttractorEnable; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>* linkAttractorValid; // 0x18
 		::System::Collections::Generic::List_1<::System::String*>* clusterHandlerStrs; // 0x20
-		::UnityEngine::GameObject* soundEmitter; // 0x28
-		::System::Collections::Generic::List_1<::System::Int32>* actionHandlers; // 0x30
-		::System::Collections::Generic::List_1<::System::Object*>* nextLinkHandles; // 0x38
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>* linkAttractorValid; // 0x40
-		::System::Random* rnd; // 0x48
-		::NPCCrowd::AI::SpawnConfigForAttractor* configForAttractor; // 0x50
-		::System::String* handlerStr; // 0x58
-		::System::Collections::Generic::List_1<::System::String*>* allNodes; // 0x60
-		::NPCCrowd::AI::AttractorTemplate* template_; // 0x68
-		::NPCCrowd::AI::SpawnPointGroup* groupConfig; // 0x70
-		::Foundation::Unreal::FGameplayTagQuery* tagQuery; // 0x78
-		::System::Collections::Generic::List_1<::System::String*>* linkHandlerStrs; // 0x80
-		::System::Collections::Generic::List_1<::System::Int32>* childInstanceIDs; // 0x88
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>* linkAttractorEnable; // 0x90
-		::NPCCrowd::AI::AttractorDefinition config; // 0x98
-		::System::UInt32 clameEntityID; // 0x118
-		::System::Int32 rootHandler; // 0x11C
-		::System::Int32 parentHandler; // 0x120
-		::System::Int32 abilityIdx; // 0x124
-		::System::Int32 handler; // 0x128
-		::System::Int32 conflictedID; // 0x12C
-		::System::Single CDTimer; // 0x130
-		::System::Boolean tagFilter; // 0x134
-		::System::Boolean externalConflicted; // 0x135
-		::System::Boolean isBelongLink; // 0x136
-		::System::Boolean enabled; // 0x137
-		::NPCCrowd::AI::AttractorStateFlag enableState; // 0x138
-		::System::Int32 spawnPointHandler; // 0x13C
-		::System::Int32 prevLinkHandle; // 0x140
-		::NPCCrowd::AI::AttractorRuntime_LinkData curLinkData; // 0x144
-		::System::UInt32 serverAttractedEntityID; // 0x150
-		::UnityEngine::Vector3 queryPosition; // 0x154
-		::System::Boolean debugIgnoreConflict; // 0x160
-		::System::Boolean externalAttractorConflicted; // 0x161
-		::System::Boolean isBelongCluster; // 0x162
-		::System::Boolean linkEnable; // 0x163
-		::NPCCrowd::AI::EAttractorSlotState slotState; // 0x164
-		::System::Boolean serverEnable; // 0x168
-		::System::Boolean serverControl; // 0x169
-		::System::Boolean linkValid; // 0x16A
-		::System::Boolean conflicted; // 0x16B
-		::System::Int32 conflictedArea; // 0x16C
-		::System::Boolean serverAttractedEndFlag; // 0x170
-		::System::Boolean curClaimEntityIsSpawned; // 0x171
-		::System::Boolean parentEnable; // 0x172
+		::System::Collections::Generic::List_1<::System::String*>* allNodes; // 0x28
+		::System::Random* rnd; // 0x30
+		::Foundation::Unreal::FGameplayTagQuery* tagQuery; // 0x38
+		::NPCCrowd::AI::AttractorTemplate* template_; // 0x40
+		::System::Collections::Generic::List_1<::System::Int32>* childInstanceIDs; // 0x48
+		::System::Collections::Generic::List_1<::System::Object*>* nextLinkHandles; // 0x50
+		::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>* slotRuntimes; // 0x58
+		::UnityEngine::GameObject* soundEmitter; // 0x60
+		::System::String* handlerStr; // 0x68
+		::System::Collections::Generic::List_1<::System::Int32>* checkListCache; // 0x70
+		::NPCCrowd::AI::AttractorDefinition config; // 0x78
+		::System::Collections::Generic::List_1<::System::Int32>* conflicts; // 0xF0
+		::System::Collections::Generic::List_1<::System::String*>* linkHandlerStrs; // 0xF8
+		::NPCCrowd::AI::AttractorGraphRuntime* GraphRun; // 0x100
+		::NPCCrowd::AI::AttractorStateFlag enableState; // 0x108
+		::System::Int32 parentHandler; // 0x10C
+		::System::Boolean _needResetDebugIgnoreConflict; // 0x110
+		::System::Boolean conflicted; // 0x111
+		::System::Boolean parentEnable; // 0x112
+		::System::Boolean externalAttractorConflicted; // 0x113
+		::System::Int32 handler; // 0x114
+		::UnityEngine::Matrix4x4 TriggerWorldMatrix; // 0x118
+		::System::Int32 abilityIdx; // 0x158
+		::UnityEngine::Bounds QueryBounds; // 0x15C
+		::System::Int32 prevLinkHandle; // 0x174
+		::UnityEngine::Matrix4x4 WorldToTrigger; // 0x178
+		::NPCCrowd::AI::AttractorRuntime_LinkData curLinkData; // 0x1B8
+		::System::Boolean serverEnable; // 0x1C4
+		::System::Boolean serverControl; // 0x1C5
+		::System::Boolean linkEnable; // 0x1C6
+		::System::Boolean enabled; // 0x1C7
+		::System::Boolean tagFilter; // 0x1C8
+		::System::Boolean serverAttractedEndFlag; // 0x1C9
+		::System::Boolean linkValid; // 0x1CA
+		::System::Boolean debugIgnoreConflict; // 0x1CB
+		::System::Int32 conflictedID; // 0x1CC
+		::System::Int32 rootHandler; // 0x1D0
+		::System::Int32 distanceHandler; // 0x1D4
+		::UnityEngine::Vector3 queryPosition; // 0x1D8
+		::UnityEngine::Vector3 position; // 0x1E4
+		::System::Int32 conflictedArea; // 0x1F0
+		::System::Boolean isBelongLink; // 0x1F4
+		::System::Boolean externalConflicted; // 0x1F5
+		::System::Boolean isBelongCluster; // 0x1F6
 		::System::Byte _padding0[0x1];
-		::UnityEngine::Vector3 position; // 0x174
-		::System::Int32 distanceHandler; // 0x180
-		::UnityEngine::Quaternion rotation; // 0x184
+		::System::UInt32 serverAttractedEntityID; // 0x1F8
+		::UnityEngine::Quaternion rotation; // 0x1FC
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME__CTOR_OFFSET))(this);
+		}
+
+		::System::Boolean get_hasValidSlot()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_GET_HASVALIDSLOT_OFFSET))(this);
 		}
 
 		::System::Void Initialize(::NPCCrowd::AI::AttractorDefinition config, ::System::Int32 handler, ::UnityEngine::Vector3 position, ::UnityEngine::Quaternion rotation, ::NPCCrowd::AI::AttractorTemplate* template_)
@@ -237,29 +247,24 @@ namespace NPCCrowd::AI
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SERVERENABLE_OFFSET))(this);
 		}
 
-		::System::Void AddActionHandler(::System::Int32 actionHandler)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_ADDACTIONHANDLER_OFFSET))(this, actionHandler);
-		}
-
-		::System::Void ClearActionHandlers()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_CLEARACTIONHANDLERS_OFFSET))(this);
-		}
-
 		::UnityEngine::Vector2 GetQueryBox()
 		{
 			return ((::UnityEngine::Vector2(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_GETQUERYBOX_OFFSET))(this);
 		}
 
-		::System::Void SetState(::NPCCrowd::AI::EAttractorSlotState state)
+		::System::Boolean Contains2D(::UnityEngine::Vector3 worldPosition)
 		{
-			return ((::System::Void(*)(::PVOID, ::NPCCrowd::AI::EAttractorSlotState))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SETSTATE_OFFSET))(this, state);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_CONTAINS2D_OFFSET))(this, worldPosition);
 		}
 
-		::System::Void RandomSetEnterCD()
+		::System::Void SetState(::System::Boolean oldInCD)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_RANDOMSETENTERCD_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SETSTATE_OFFSET))(this, oldInCD);
+		}
+
+		::System::Void SetSlotState(::NPCCrowd::AI::AttractorSlotRuntime* slot, ::NPCCrowd::AI::EAttractorSlotState state)
+		{
+			return ((::System::Void(*)(::PVOID, ::NPCCrowd::AI::AttractorSlotRuntime*, ::NPCCrowd::AI::EAttractorSlotState))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SETSLOTSTATE_OFFSET))(this, slot, state);
 		}
 
 		::System::Boolean SlotStateEnable()
@@ -267,34 +272,9 @@ namespace NPCCrowd::AI
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SLOTSTATEENABLE_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::NPCCrowd::AI::ConditionActionItem>* GetAttractorConditionItem()
-		{
-			return ((::System::Collections::Generic::List_1<::NPCCrowd::AI::ConditionActionItem>*(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_GETATTRACTORCONDITIONITEM_OFFSET))(this);
-		}
-
-		::System::Collections::Generic::List_1<::NPCCrowd::AI::AIActionRefItem*>* GetActionRefItem(::NPCCrowd::AI::ConditionContext context)
-		{
-			return ((::System::Collections::Generic::List_1<::NPCCrowd::AI::AIActionRefItem*>*(*)(::PVOID, ::NPCCrowd::AI::ConditionContext))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_GETACTIONREFITEM_OFFSET))(this, context);
-		}
-
-		::System::Boolean HasBehaviours(::NPCCrowd::AI::ConditionContext context)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::NPCCrowd::AI::ConditionContext))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_HASBEHAVIOURS_OFFSET))(this, context);
-		}
-
 		::System::Boolean IsEnabled()
 		{
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_ISENABLED_OFFSET))(this);
-		}
-
-		::System::Boolean IsInCD()
-		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_ISINCD_OFFSET))(this);
-		}
-
-		::System::Void SetCD(::System::Single cd)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SETCD_OFFSET))(this, cd);
 		}
 
 		::System::Void SetServerAttractedNPC(::System::UInt32 entityId)
@@ -430,6 +410,66 @@ namespace NPCCrowd::AI
 		::System::Void RefreshData()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_REFRESHDATA_OFFSET))(this);
+		}
+
+		static ::System::Boolean CheckFilters(::NPCCrowd::AI::AttractorFilterConfig& filter, ::Foundation::Unreal::FGameplayTagQuery* tagQuery, ::System::UInt32 entityID)
+		{
+			return ((::System::Boolean(*)(::NPCCrowd::AI::AttractorFilterConfig&, ::Foundation::Unreal::FGameplayTagQuery*, ::System::UInt32))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_CHECKFILTERS_OFFSET))(filter, tagQuery, entityID);
+		}
+
+		::System::Boolean IsInCD()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_ISINCD_OFFSET))(this);
+		}
+
+		::System::Boolean TryGetClaimedSlot(::System::UInt32 entityID, ::NPCCrowd::AI::AttractorSlotRuntime*& slot)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::NPCCrowd::AI::AttractorSlotRuntime*&))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_TRYGETCLAIMEDSLOT_OFFSET))(this, entityID, slot);
+		}
+
+		::System::Boolean TrySetClaimedSlotState(::System::UInt32 entityID, ::NPCCrowd::AI::EAttractorSlotState state)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::NPCCrowd::AI::EAttractorSlotState))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_TRYSETCLAIMEDSLOTSTATE_OFFSET))(this, entityID, state);
+		}
+
+		::System::Int32 SelectSlot(::UnityEngine::Vector3 npcPosition, ::System::Boolean force)
+		{
+			return ((::System::Int32(*)(::PVOID, ::UnityEngine::Vector3, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOT_OFFSET))(this, npcPosition, force);
+		}
+
+		::System::Int32 SelectSlot_1(::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>* candidates, ::UnityEngine::Vector3 npcPosition)
+		{
+			return ((::System::Int32(*)(::PVOID, ::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOT_1_OFFSET))(this, candidates, npcPosition);
+		}
+
+		static ::System::Int32 SelectSlotByLeastDistant(::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>* candidates, ::UnityEngine::Vector3 npcPosition)
+		{
+			return ((::System::Int32(*)(::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOTBYLEASTDISTANT_OFFSET))(candidates, npcPosition);
+		}
+
+		static ::System::Int32 SelectSlotByMostDistant(::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>* candidates, ::UnityEngine::Vector3 npcPosition)
+		{
+			return ((::System::Int32(*)(::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOTBYMOSTDISTANT_OFFSET))(candidates, npcPosition);
+		}
+
+		static ::System::Int32 SelectSlotByPriority(::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>* candidates)
+		{
+			return ((::System::Int32(*)(::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>*))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOTBYPRIORITY_OFFSET))(candidates);
+		}
+
+		static ::System::Int32 SelectSlotByRandom(::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>* candidates)
+		{
+			return ((::System::Int32(*)(::System::Collections::Generic::List_1<::NPCCrowd::AI::AttractorSlotRuntime*>*))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_SELECTSLOTBYRANDOM_OFFSET))(candidates);
+		}
+
+		::System::Boolean HasFreeSlotCapacity()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_HASFREESLOTCAPACITY_OFFSET))(this);
+		}
+
+		::NPCCrowd::AI::AttractorSlotRuntime* GetSlot(::System::Int32 slotIndex)
+		{
+			return ((::NPCCrowd::AI::AttractorSlotRuntime*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_AI_ATTRACTORRUNTIME_GETSLOT_OFFSET))(this, slotIndex);
 		}
 	};
 }

@@ -4,11 +4,11 @@
 
 namespace ClipperLib { class TEdge; }
 
-#define CLIPPERLIB_LOCALMINIMA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6175B0)
+#define CLIPPERLIB_LOCALMINIMA__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCCB450)
 
 namespace ClipperLib
 {
-	inline static constexpr unsigned int LocalMinima_TypeDefinitionIndex = 32878;
+	inline static constexpr unsigned int LocalMinima_TypeDefinitionIndex = 33786;
 
 	class LocalMinima : public ::System::Object
 	{

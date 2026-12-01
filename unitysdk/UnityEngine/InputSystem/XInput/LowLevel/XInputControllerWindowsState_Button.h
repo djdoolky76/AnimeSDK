@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::XInput::LowLevel
 {
-	inline static constexpr unsigned int XInputControllerWindowsState_Button_TypeDefinitionIndex = 31818;
+	inline static constexpr unsigned int XInputControllerWindowsState_Button_TypeDefinitionIndex = 32726;
 
 	enum class XInputControllerWindowsState_Button : ::System::Int32
 	{

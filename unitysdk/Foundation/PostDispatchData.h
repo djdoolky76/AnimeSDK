@@ -6,18 +6,18 @@ namespace Foundation { class DesignDataPart; }
 namespace Foundation { class GameResPart; }
 namespace Foundation { class SilenceDataPart; }
 
-#define FOUNDATION_POSTDISPATCHDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D7426C0)
+#define FOUNDATION_POSTDISPATCHDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEE3F00)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int PostDispatchData_TypeDefinitionIndex = 8254;
+	inline static constexpr unsigned int PostDispatchData_TypeDefinitionIndex = 8603;
 
 	class PostDispatchData : public ::System::Object
 	{
 	public:
 		::Foundation::GameResPart* game_res; // 0x10
-		::Foundation::SilenceDataPart* silence_data; // 0x18
-		::Foundation::DesignDataPart* design_data; // 0x20
+		::Foundation::DesignDataPart* design_data; // 0x18
+		::Foundation::SilenceDataPart* silence_data; // 0x20
 
 		::System::Void _ctor(::Foundation::GameResPart* gameRes, ::Foundation::DesignDataPart* designData, ::Foundation::SilenceDataPart* silenceData)
 		{

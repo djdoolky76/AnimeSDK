@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ECameraRenderPassMask_TypeDefinitionIndex = 5861;
+	inline static constexpr unsigned int ECameraRenderPassMask_TypeDefinitionIndex = 5864;
 
 	enum class ECameraRenderPassMask : ::System::UInt32
 	{

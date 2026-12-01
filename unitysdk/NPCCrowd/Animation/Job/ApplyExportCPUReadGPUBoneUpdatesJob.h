@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/Matrix4x4.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define NPCCROWD_ANIMATION_JOB_APPLYEXPORTCPUREADGPUBONEUPDATESJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x601810)
+#define NPCCROWD_ANIMATION_JOB_APPLYEXPORTCPUREADGPUBONEUPDATESJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x71A5F0)
 
 namespace NPCCrowd::Animation::Job
 {
-	inline static constexpr unsigned int ApplyExportCPUReadGPUBoneUpdatesJob_TypeDefinitionIndex = 68973;
+	inline static constexpr unsigned int ApplyExportCPUReadGPUBoneUpdatesJob_TypeDefinitionIndex = 61156;
 
 	struct alignas(8) ApplyExportCPUReadGPUBoneUpdatesJob
 	{

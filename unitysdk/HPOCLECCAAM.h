@@ -1,0 +1,44 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DPIOKDHLOJJ.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class HMFKLNIKKFM;
+class LJFIKGHBIAD;
+
+#define HPOCLECCAAM_ALPIPAKILLK_OFFSET UNITYSDK_OFFSET(0x16580CB0)
+#define HPOCLECCAAM_HBJBALPIHMM_OFFSET UNITYSDK_OFFSET(0x16580C40)
+#define HPOCLECCAAM_LCJGPMGJBCO_OFFSET UNITYSDK_OFFSET(0x16580BB0)
+#define HPOCLECCAAM_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x16580B60)
+#define HPOCLECCAAM__CTOR_OFFSET UNITYSDK_OFFSET(0x16580BF0)
+
+inline static constexpr unsigned int HPOCLECCAAM_TypeDefinitionIndex = 77553;
+
+class HPOCLECCAAM : public ::DPIOKDHLOJJ
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HPOCLECCAAM__CTOR_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + HPOCLECCAAM_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::System::Void LCJGPMGJBCO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HPOCLECCAAM_LCJGPMGJBCO_OFFSET))(this);
+	}
+
+	::LJFIKGHBIAD* HBJBALPIHMM()
+	{
+		return ((::LJFIKGHBIAD*(*)(::PVOID))((::PBYTE)hIl2Cpp + HPOCLECCAAM_HBJBALPIHMM_OFFSET))(this);
+	}
+
+	::System::Void ALPIPAKILLK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HPOCLECCAAM_ALPIPAKILLK_OFFSET))(this);
+	}
+};

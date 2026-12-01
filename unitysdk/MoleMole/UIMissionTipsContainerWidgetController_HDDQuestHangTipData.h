@@ -3,17 +3,18 @@
 #include "unitysdk/MoleMole/UIMissionTipsContainerWidgetController_MissionTipData.h"
 #include "unitysdk/MoleMole/UIMissionTipsContainerWidgetController_MissionTipType.h"
 
-#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER_HDDQUESTHANGTIPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x193B0BC0)
+#define MOLEMOLE_UIMISSIONTIPSCONTAINERWIDGETCONTROLLER_HDDQUESTHANGTIPDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x190FEF60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMissionTipsContainerWidgetController_HDDQuestHangTipData_TypeDefinitionIndex = 77631;
+	inline static constexpr unsigned int UIMissionTipsContainerWidgetController_HDDQuestHangTipData_TypeDefinitionIndex = 58846;
 
 	class UIMissionTipsContainerWidgetController_HDDQuestHangTipData : public ::MoleMole::UIMissionTipsContainerWidgetController_MissionTipData
 	{
 	public:
-		::System::Int32 HangQuestID; // 0x20
-		::System::Boolean NeedPlayFadeInAnim; // 0x24
+		::System::Boolean NeedPlayFadeInAnim; // 0x20
+		::System::Byte _padding0[0x3];
+		::System::Int32 HangQuestID; // 0x24
 
 		::System::Void _ctor(::MoleMole::UIMissionTipsContainerWidgetController_MissionTipType tipType, ::System::Boolean fromResume, ::System::Int32 questID)
 		{

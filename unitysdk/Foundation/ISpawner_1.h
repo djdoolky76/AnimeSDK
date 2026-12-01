@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ISpawner_1_TypeDefinitionIndex = 8332;
+	inline static constexpr unsigned int ISpawner_1_TypeDefinitionIndex = 8491;
 
 	template <typename T>
 	class ISpawner_1

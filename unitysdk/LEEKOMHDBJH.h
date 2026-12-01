@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/CAEACDDNNBB.h"
+
+class EPMAEMHNBDJ;
+class JJILDAGCCCL;
+
+#define LEEKOMHDBJH_KIDBPADPIFM_OFFSET UNITYSDK_OFFSET(0x12E2BC30)
+#define LEEKOMHDBJH_KMEEACFCACL_OFFSET UNITYSDK_OFFSET(0x12E2BBB0)
+#define LEEKOMHDBJH_OMANCAKNACC_OFFSET UNITYSDK_OFFSET(0x12E2BB90)
+#define LEEKOMHDBJH__CTOR_OFFSET UNITYSDK_OFFSET(0x12E2BB80)
+
+inline static constexpr unsigned int LEEKOMHDBJH_TypeDefinitionIndex = 78174;
+
+class LEEKOMHDBJH : public ::CAEACDDNNBB
+{
+public:
+	::EPMAEMHNBDJ* KJHCACIPENN; // 0x38
+
+	::System::Void _ctor(::EPMAEMHNBDJ* KJHCACIPENN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EPMAEMHNBDJ*))((::PBYTE)hIl2Cpp + LEEKOMHDBJH__CTOR_OFFSET))(this, KJHCACIPENN);
+	}
+
+	::JJILDAGCCCL* OMANCAKNACC()
+	{
+		return ((::JJILDAGCCCL*(*)(::PVOID))((::PBYTE)hIl2Cpp + LEEKOMHDBJH_OMANCAKNACC_OFFSET))(this);
+	}
+
+	::System::Void KMEEACFCACL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LEEKOMHDBJH_KMEEACFCACL_OFFSET))(this);
+	}
+
+	::System::Void KIDBPADPIFM(::CAEACDDNNBB* NDCNIAFCMCL)
+	{
+		return ((::System::Void(*)(::PVOID, ::CAEACDDNNBB*))((::PBYTE)hIl2Cpp + LEEKOMHDBJH_KIDBPADPIFM_OFFSET))(this, NDCNIAFCMCL);
+	}
+};

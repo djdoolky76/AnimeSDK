@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class BHBOJCCMJBE;
+class BLPGOKHGFGE;
 namespace MoleMole { class UIEquipDevelopPopWindowController; }
 
-#define MOLEMOLE_UIEQUIPDEVELOPPOPWINDOWCONTROLLER___C__DISPLAYCLASS50_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15993B10)
-#define MOLEMOLE_UIEQUIPDEVELOPPOPWINDOWCONTROLLER___C__DISPLAYCLASS50_0__ONCLICKEQUIPLEVELBTN_B__0_OFFSET UNITYSDK_OFFSET(0x15993B20)
+#define MOLEMOLE_UIEQUIPDEVELOPPOPWINDOWCONTROLLER___C__DISPLAYCLASS50_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF5CE20)
+#define MOLEMOLE_UIEQUIPDEVELOPPOPWINDOWCONTROLLER___C__DISPLAYCLASS50_0__ONCLICKEQUIPLEVELBTN_B__0_OFFSET UNITYSDK_OFFSET(0x1BF5CE30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIEquipDevelopPopWindowController___c__DisplayClass50_0_TypeDefinitionIndex = 43344;
+	inline static constexpr unsigned int UIEquipDevelopPopWindowController___c__DisplayClass50_0_TypeDefinitionIndex = 67920;
 
 	class UIEquipDevelopPopWindowController___c__DisplayClass50_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIEquipDevelopPopWindowController* __4__this; // 0x10
-		::BHBOJCCMJBE* realItemData; // 0x18
+		::BLPGOKHGFGE* realItemData; // 0x10
+		::MoleMole::UIEquipDevelopPopWindowController* __4__this; // 0x18
 		::System::UInt32 curlevel; // 0x20
 
 		::System::Void _ctor()

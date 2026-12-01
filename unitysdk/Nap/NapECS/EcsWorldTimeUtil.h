@@ -5,11 +5,11 @@
 namespace Nap::NapECS { class EcsWorld; }
 namespace Nap::NapECS { class EcsWorldTimeCenter; }
 
-#define NAP_NAPECS_ECSWORLDTIMEUTIL_GETECSWORLDTIMECENTER_OFFSET UNITYSDK_OFFSET(0x1CE21A90)
+#define NAP_NAPECS_ECSWORLDTIMEUTIL_GETECSWORLDTIMECENTER_OFFSET UNITYSDK_OFFSET(0x1E43B590)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsWorldTimeUtil_TypeDefinitionIndex = 35974;
+	inline static constexpr unsigned int EcsWorldTimeUtil_TypeDefinitionIndex = 36962;
 
 	class EcsWorldTimeUtil : public ::System::Object
 	{

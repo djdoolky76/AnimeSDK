@@ -4,7 +4,7 @@
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int ScrollViewStateServiceBase_1_TypeDefinitionIndex = 48176;
+	inline static constexpr unsigned int ScrollViewStateServiceBase_1_TypeDefinitionIndex = 72321;
 
 	template <typename T>
 	class ScrollViewStateServiceBase_1 : public ::System::Object

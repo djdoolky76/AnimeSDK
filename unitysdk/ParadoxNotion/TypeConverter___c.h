@@ -4,79 +4,79 @@
 
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PARADOXNOTION_TYPECONVERTER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E96AA30)
-#define PARADOXNOTION_TYPECONVERTER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E96AA70)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_10_OFFSET UNITYSDK_OFFSET(0x1E96AD60)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_11_OFFSET UNITYSDK_OFFSET(0x1E96AFC0)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_12_OFFSET UNITYSDK_OFFSET(0x1E96B260)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_13_OFFSET UNITYSDK_OFFSET(0x1E96B4A0)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_14_OFFSET UNITYSDK_OFFSET(0x1E96B710)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_15_OFFSET UNITYSDK_OFFSET(0x1E96B880)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_16_OFFSET UNITYSDK_OFFSET(0x1E96B950)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_17_OFFSET UNITYSDK_OFFSET(0x1E96B9F0)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_1_OFFSET UNITYSDK_OFFSET(0x1E96AA80)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_2_OFFSET UNITYSDK_OFFSET(0x1E96AA90)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_4_OFFSET UNITYSDK_OFFSET(0x1E96AAF0)
-#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_6_OFFSET UNITYSDK_OFFSET(0x1E96AB40)
+#define PARADOXNOTION_TYPECONVERTER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x200B2770)
+#define PARADOXNOTION_TYPECONVERTER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x200B27B0)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_10_OFFSET UNITYSDK_OFFSET(0x200B2AA0)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_11_OFFSET UNITYSDK_OFFSET(0x200B2D00)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_12_OFFSET UNITYSDK_OFFSET(0x200B2FA0)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_13_OFFSET UNITYSDK_OFFSET(0x200B31E0)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_14_OFFSET UNITYSDK_OFFSET(0x200B3450)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_15_OFFSET UNITYSDK_OFFSET(0x200B35C0)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_16_OFFSET UNITYSDK_OFFSET(0x200B3690)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_17_OFFSET UNITYSDK_OFFSET(0x200B3730)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_1_OFFSET UNITYSDK_OFFSET(0x200B27C0)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_2_OFFSET UNITYSDK_OFFSET(0x200B27D0)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_4_OFFSET UNITYSDK_OFFSET(0x200B2830)
+#define PARADOXNOTION_TYPECONVERTER___C__GET_B__4_6_OFFSET UNITYSDK_OFFSET(0x200B2880)
 
 namespace ParadoxNotion
 {
-	inline static constexpr unsigned int TypeConverter___c_TypeDefinitionIndex = 29152;
+	inline static constexpr unsigned int TypeConverter___c_TypeDefinitionIndex = 30810;
 
 	class TypeConverter___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_17()
+		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_12()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26ED0);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_16()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26ED8);
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x28650);
 		}
 		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_14()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26EE0);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_10()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26EE8);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_6()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26EF0);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_4()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26EF8);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_12()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26F00);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26F08);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_15()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26F10);
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x28658);
 		}
 		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_13()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26F18);
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x28660);
 		}
 		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_11()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26F20);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_2()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26F28);
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x28668);
 		}
 		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_1()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x26F30);
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x28670);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_15()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x28678);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_6()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x28680);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_17()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x28688);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_2()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x28690);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_16()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x28698);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_4()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x286A0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x286A8);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__4_10()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(TypeConverter___c_TypeDefinitionIndex)->GetStaticField(0x286B0);
 		}
 
 		static ::System::Void _cctor()

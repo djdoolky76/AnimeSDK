@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONOUICAMERA_AWAKE_OFFSET UNITYSDK_OFFSET(0x12B83030)
-#define MOLEMOLE_MONOUICAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x12B83130)
+#define MOLEMOLE_MONOUICAMERA_AWAKE_OFFSET UNITYSDK_OFFSET(0x1B42C160)
+#define MOLEMOLE_MONOUICAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B42C260)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUICamera_TypeDefinitionIndex = 45826;
+	inline static constexpr unsigned int MonoUICamera_TypeDefinitionIndex = 82411;
 
 	class MonoUICamera : public ::UnityEngine::MonoBehaviour
 	{

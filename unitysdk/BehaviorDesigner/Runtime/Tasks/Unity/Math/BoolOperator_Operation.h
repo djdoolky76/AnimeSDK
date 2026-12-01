@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::Math
 {
-	inline static constexpr unsigned int BoolOperator_Operation_TypeDefinitionIndex = 33836;
+	inline static constexpr unsigned int BoolOperator_Operation_TypeDefinitionIndex = 34744;
 
 	enum class BoolOperator_Operation : ::System::Int32
 	{

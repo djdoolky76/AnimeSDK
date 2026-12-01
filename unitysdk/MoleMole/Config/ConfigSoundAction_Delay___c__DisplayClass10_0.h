@@ -3,28 +3,28 @@
 #include "unitysdk/Foundation/Coroutine/CoroutineHandle.h"
 #include "unitysdk/System/Object.h"
 
-class CGBGBGOGEMK;
-class DODHDNJCLCI;
-class EIOKLKEJAME;
-class IOHLHLGNLBO;
+class FABBLDLBKPD;
+class FJOCMCHCHEP;
+class IFFBCGBFNDM;
+class PBGECEOCAFK;
 namespace MoleMole::Config { class ConfigSoundAction_Delay; }
 
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_DELAY___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x190A60C0)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_DELAY___C__DISPLAYCLASS10_0__EXECUTEPAUSABLE_B__0_OFFSET UNITYSDK_OFFSET(0x190A60D0)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_DELAY___C__DISPLAYCLASS10_0__EXECUTEPAUSABLE_B__1_OFFSET UNITYSDK_OFFSET(0x190A6250)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_DELAY___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8918E0)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_DELAY___C__DISPLAYCLASS10_0__EXECUTEPAUSABLE_B__0_OFFSET UNITYSDK_OFFSET(0x1D8918F0)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_DELAY___C__DISPLAYCLASS10_0__EXECUTEPAUSABLE_B__1_OFFSET UNITYSDK_OFFSET(0x1D891A70)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSoundAction_Delay___c__DisplayClass10_0_TypeDefinitionIndex = 50612;
+	inline static constexpr unsigned int ConfigSoundAction_Delay___c__DisplayClass10_0_TypeDefinitionIndex = 88681;
 
 	class ConfigSoundAction_Delay___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::IOHLHLGNLBO* audioManager; // 0x10
-		::DODHDNJCLCI* copyContext; // 0x18
-		::CGBGBGOGEMK* syncs; // 0x20
-		::EIOKLKEJAME* exeContext; // 0x28
-		::MoleMole::Config::ConfigSoundAction_Delay* __4__this; // 0x30
+		::FABBLDLBKPD* syncs; // 0x10
+		::MoleMole::Config::ConfigSoundAction_Delay* __4__this; // 0x18
+		::IFFBCGBFNDM* audioManager; // 0x20
+		::PBGECEOCAFK* copyContext; // 0x28
+		::FJOCMCHCHEP* exeContext; // 0x30
 		::System::Boolean interruptible; // 0x38
 		::System::Byte _padding0[0x3];
 		::Foundation::Coroutine::CoroutineHandle handle; // 0x3C

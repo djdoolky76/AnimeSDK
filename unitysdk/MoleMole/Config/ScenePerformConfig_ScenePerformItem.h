@@ -5,11 +5,11 @@
 namespace MoleMole::Config { class IScenePerformConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_SCENEPERFORMCONFIG_SCENEPERFORMITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1925F100)
+#define MOLEMOLE_CONFIG_SCENEPERFORMCONFIG_SCENEPERFORMITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC48330)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ScenePerformConfig_ScenePerformItem_TypeDefinitionIndex = 49375;
+	inline static constexpr unsigned int ScenePerformConfig_ScenePerformItem_TypeDefinitionIndex = 70854;
 
 	class ScenePerformConfig_ScenePerformItem : public ::System::Object
 	{

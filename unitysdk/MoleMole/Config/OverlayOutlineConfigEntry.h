@@ -5,11 +5,11 @@
 namespace MoleMole::Config { class OverlayOutlineConfig; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_OVERLAYOUTLINECONFIGENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1A770120)
+#define MOLEMOLE_CONFIG_OVERLAYOUTLINECONFIGENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEAD110)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int OverlayOutlineConfigEntry_TypeDefinitionIndex = 78544;
+	inline static constexpr unsigned int OverlayOutlineConfigEntry_TypeDefinitionIndex = 62596;
 
 	class OverlayOutlineConfigEntry : public ::System::Object
 	{

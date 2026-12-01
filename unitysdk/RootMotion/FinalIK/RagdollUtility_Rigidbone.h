@@ -9,29 +9,29 @@ namespace UnityEngine { class Joint; }
 namespace UnityEngine { class Rigidbody; }
 namespace UnityEngine { class Transform; }
 
-#define ROOTMOTION_FINALIK_RAGDOLLUTILITY_RIGIDBONE_RECORDVELOCITY_OFFSET UNITYSDK_OFFSET(0x1FE6D2B0)
-#define ROOTMOTION_FINALIK_RAGDOLLUTILITY_RIGIDBONE_WAKEUP_OFFSET UNITYSDK_OFFSET(0x1FE6D500)
-#define ROOTMOTION_FINALIK_RAGDOLLUTILITY_RIGIDBONE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE6CF00)
+#define ROOTMOTION_FINALIK_RAGDOLLUTILITY_RIGIDBONE_RECORDVELOCITY_OFFSET UNITYSDK_OFFSET(0x215D6E30)
+#define ROOTMOTION_FINALIK_RAGDOLLUTILITY_RIGIDBONE_WAKEUP_OFFSET UNITYSDK_OFFSET(0x215D7080)
+#define ROOTMOTION_FINALIK_RAGDOLLUTILITY_RIGIDBONE__CTOR_OFFSET UNITYSDK_OFFSET(0x215D6A80)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int RagdollUtility_Rigidbone_TypeDefinitionIndex = 36906;
+	inline static constexpr unsigned int RagdollUtility_Rigidbone_TypeDefinitionIndex = 37811;
 
 	class RagdollUtility_Rigidbone : public ::System::Object
 	{
 	public:
-		::UnityEngine::Rigidbody* c; // 0x10
-		::UnityEngine::Transform* t; // 0x18
-		::UnityEngine::Joint* joint; // 0x20
-		::UnityEngine::Collider* collider; // 0x28
+		::UnityEngine::Joint* joint; // 0x10
+		::UnityEngine::Rigidbody* c; // 0x18
+		::UnityEngine::Collider* collider; // 0x20
+		::UnityEngine::Transform* t; // 0x28
 		::UnityEngine::Rigidbody* r; // 0x30
 		::UnityEngine::Vector3 lastPosition; // 0x38
-		::System::Single deltaTime; // 0x44
-		::UnityEngine::Quaternion deltaRotation; // 0x48
-		::System::Boolean updateAnchor; // 0x58
+		::UnityEngine::Vector3 deltaPosition; // 0x44
+		::System::Boolean updateAnchor; // 0x50
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Vector3 deltaPosition; // 0x5C
-		::UnityEngine::Quaternion lastRotation; // 0x68
+		::UnityEngine::Quaternion deltaRotation; // 0x54
+		::UnityEngine::Quaternion lastRotation; // 0x64
+		::System::Single deltaTime; // 0x74
 
 		::System::Void _ctor(::UnityEngine::Rigidbody* r)
 		{

@@ -1,32 +1,32 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BMBMBLDFBID.h"
-#include "unitysdk/GMDAEPNIIEE.h"
-#include "unitysdk/POMBBGPOKEI.h"
+#include "unitysdk/BIEALELKABP.h"
+#include "unitysdk/KAEAOMDNEGI.h"
+#include "unitysdk/ONLCAOFPEGP.h"
 #include "unitysdk/MoleMole/HollowChessboard/HollowCell.h"
 
-class FBAMLABJMKF;
-class IKGGCHBOBOD;
-class JEPHFHPHAIB;
+class ADLACKJAPPI;
+class FLIAIFKGEGI;
+class IDABFNEIOHH;
 namespace MoleMole { class UIHollowChessboard3DModelController; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_INVOKE_OFFSET UNITYSDK_OFFSET(0x1A7B9970)
-#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x1A7B9F10)
-#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_TRYFOCUSINTERNAL_OFFSET UNITYSDK_OFFSET(0x1A7BA1E0)
-#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_TRYFOCUS_OFFSET UNITYSDK_OFFSET(0x1A7B9AB0)
-#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7BA740)
-#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA___BASE_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x1A7BA7F0)
+#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_INVOKE_OFFSET UNITYSDK_OFFSET(0x152D2780)
+#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x152D2D20)
+#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_TRYFOCUSINTERNAL_OFFSET UNITYSDK_OFFSET(0x152D2FF0)
+#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_TRYFOCUS_OFFSET UNITYSDK_OFFSET(0x152D28C0)
+#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x152D3540)
+#define MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA___BASE_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x152D35F0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessFocusCamera_TypeDefinitionIndex = 43640;
+	inline static constexpr unsigned int ChessFocusCamera_TypeDefinitionIndex = 40161;
 
 	class ChessFocusCamera
 	{
 	public:
-		::System::Collections::Generic::List_1<::BMBMBLDFBID>* _cacheState; // 0x30
+		::System::Collections::Generic::List_1<::BIEALELKABP>* _cacheState; // 0x30
 
 		::System::Void _ctor()
 		{
@@ -43,14 +43,14 @@ namespace MoleMole::FlowCanvas
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_ONGRAPHSTOPED_OFFSET))(this);
 		}
 
-		static ::System::Boolean TryFocus(::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>* pointList, ::GMDAEPNIIEE priority, ::POMBBGPOKEI focusCameraZMode, ::FBAMLABJMKF* chessboard, ::BMBMBLDFBID& cameraStateHandle, ::System::String* focusKey)
+		static ::System::Boolean TryFocus(::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>* pointList, ::ONLCAOFPEGP priority, ::KAEAOMDNEGI focusCameraZMode, ::FLIAIFKGEGI* chessboard, ::BIEALELKABP& cameraStateHandle, ::System::String* focusKey)
 		{
-			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>*, ::GMDAEPNIIEE, ::POMBBGPOKEI, ::FBAMLABJMKF*, ::BMBMBLDFBID&, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_TRYFOCUS_OFFSET))(pointList, priority, focusCameraZMode, chessboard, cameraStateHandle, focusKey);
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>*, ::ONLCAOFPEGP, ::KAEAOMDNEGI, ::FLIAIFKGEGI*, ::BIEALELKABP&, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_TRYFOCUS_OFFSET))(pointList, priority, focusCameraZMode, chessboard, cameraStateHandle, focusKey);
 		}
 
-		static ::System::Boolean TryFocusInternal(::GMDAEPNIIEE priority, ::MoleMole::UIHollowChessboard3DModelController* chessboardCtrl, ::FBAMLABJMKF* hollowChessboard, ::JEPHFHPHAIB* cameraController, ::IKGGCHBOBOD* focusCamera, ::BMBMBLDFBID& cameraStateHandle)
+		static ::System::Boolean TryFocusInternal(::ONLCAOFPEGP priority, ::MoleMole::UIHollowChessboard3DModelController* chessboardCtrl, ::FLIAIFKGEGI* hollowChessboard, ::IDABFNEIOHH* cameraController, ::ADLACKJAPPI* focusCamera, ::BIEALELKABP& cameraStateHandle)
 		{
-			return ((::System::Boolean(*)(::GMDAEPNIIEE, ::MoleMole::UIHollowChessboard3DModelController*, ::FBAMLABJMKF*, ::JEPHFHPHAIB*, ::IKGGCHBOBOD*, ::BMBMBLDFBID&))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_TRYFOCUSINTERNAL_OFFSET))(priority, chessboardCtrl, hollowChessboard, cameraController, focusCamera, cameraStateHandle);
+			return ((::System::Boolean(*)(::ONLCAOFPEGP, ::MoleMole::UIHollowChessboard3DModelController*, ::FLIAIFKGEGI*, ::IDABFNEIOHH*, ::ADLACKJAPPI*, ::BIEALELKABP&))((::PBYTE)hIl2Cpp + MOLEMOLE_FLOWCANVAS_CHESSFOCUSCAMERA_TRYFOCUSINTERNAL_OFFSET))(priority, chessboardCtrl, hollowChessboard, cameraController, focusCamera, cameraStateHandle);
 		}
 
 		::System::Void __base_OnGraphStoped()

@@ -4,7 +4,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int MinimalBaseFormatter_1_TypeDefinitionIndex = 7482;
+	inline static constexpr unsigned int MinimalBaseFormatter_1_TypeDefinitionIndex = 7487;
 
 	template <typename T>
 	class MinimalBaseFormatter_1 : public ::System::Object

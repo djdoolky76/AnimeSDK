@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_DAMPVECTOR3_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D5D0340)
-#define FLOWCANVAS_NODES_DAMPVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5D03E0)
+#define FLOWCANVAS_NODES_DAMPVECTOR3_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EC84A30)
+#define FLOWCANVAS_NODES_DAMPVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC84AD0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int DampVector3_TypeDefinitionIndex = 29193;
+	inline static constexpr unsigned int DampVector3_TypeDefinitionIndex = 31045;
 
 	class DampVector3
 	{

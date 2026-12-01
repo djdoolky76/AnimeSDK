@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PreLateUpdate_LegacyAnimationPreLateUpdate_TypeDefinitionIndex = 5607;
+	inline static constexpr unsigned int PreLateUpdate_LegacyAnimationPreLateUpdate_TypeDefinitionIndex = 5610;
 
 	struct alignas(4) PreLateUpdate_LegacyAnimationPreLateUpdate
 	{

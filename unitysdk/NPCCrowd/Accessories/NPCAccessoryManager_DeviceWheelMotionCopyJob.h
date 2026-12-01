@@ -7,11 +7,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER_DEVICEWHEELMOTIONCOPYJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x67E340)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER_DEVICEWHEELMOTIONCOPYJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x4E60D0)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryManager_DeviceWheelMotionCopyJob_TypeDefinitionIndex = 52989;
+	inline static constexpr unsigned int NPCAccessoryManager_DeviceWheelMotionCopyJob_TypeDefinitionIndex = 60279;
 
 	struct alignas(8) NPCAccessoryManager_DeviceWheelMotionCopyJob
 	{

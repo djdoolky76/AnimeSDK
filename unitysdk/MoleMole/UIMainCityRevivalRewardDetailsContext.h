@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class KIPELNFMIAP;
+class HKGNCHNAGOD;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIMAINCITYREVIVALREWARDDETAILSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19619670)
+#define MOLEMOLE_UIMAINCITYREVIVALREWARDDETAILSCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C76EA80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityRevivalRewardDetailsContext_TypeDefinitionIndex = 62016;
+	inline static constexpr unsigned int UIMainCityRevivalRewardDetailsContext_TypeDefinitionIndex = 90735;
 
 	class UIMainCityRevivalRewardDetailsContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::KIPELNFMIAP*>* progressList; // 0x28
+		::System::Collections::Generic::List_1<::HKGNCHNAGOD*>* progressList; // 0x28
 		::System::Int32 LandID; // 0x30
 		::System::Boolean CurrentProgressRewarded; // 0x34
 		::System::Byte _padding0[0x3];

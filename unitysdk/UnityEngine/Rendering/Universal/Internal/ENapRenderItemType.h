@@ -3,11 +3,11 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int ENapRenderItemType_TypeDefinitionIndex = 27294;
+	inline static constexpr unsigned int ENapRenderItemType_TypeDefinitionIndex = 28109;
 
 	enum class ENapRenderItemType : ::System::Int32
 	{
-		ParticleSystem = 0,
 		MeshRender = 1,
+		ParticleSystem = 0,
 	};
 }

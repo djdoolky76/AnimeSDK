@@ -4,23 +4,23 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL_FILEHEADER_GET_DIRECTORY_OFFSET UNITYSDK_OFFSET(0x1D5681E0)
-#define MIHOYO_SDK_SECURITYTUNNEL_FILEHEADER_GET_PATH_OFFSET UNITYSDK_OFFSET(0x1D561800)
-#define MIHOYO_SDK_SECURITYTUNNEL_FILEHEADER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D568370)
-#define MIHOYO_SDK_SECURITYTUNNEL_FILEHEADER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D568020)
-#define MIHOYO_SDK_SECURITYTUNNEL_FILEHEADER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D561EB0)
+#define MIHOYO_SDK_SECURITYTUNNEL_FILEHEADER_GET_DIRECTORY_OFFSET UNITYSDK_OFFSET(0x1EC57E60)
+#define MIHOYO_SDK_SECURITYTUNNEL_FILEHEADER_GET_PATH_OFFSET UNITYSDK_OFFSET(0x1EC51490)
+#define MIHOYO_SDK_SECURITYTUNNEL_FILEHEADER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1EC57FF0)
+#define MIHOYO_SDK_SECURITYTUNNEL_FILEHEADER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EC57CA0)
+#define MIHOYO_SDK_SECURITYTUNNEL_FILEHEADER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC51B40)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel_FileHeader_TypeDefinitionIndex = 35401;
+	inline static constexpr unsigned int SecurityTunnel_FileHeader_TypeDefinitionIndex = 36309;
 
 	class SecurityTunnel_FileHeader : public ::System::Object
 	{
 	public:
-		::System::String* Name; // 0x10
-		::System::String* Md5; // 0x18
-		::Il2CppArray<::System::Byte>* MD5Hash; // 0x20
-		::System::String* LocalPath; // 0x28
+		::System::String* Md5; // 0x10
+		::Il2CppArray<::System::Byte>* MD5Hash; // 0x18
+		::System::String* LocalPath; // 0x20
+		::System::String* Name; // 0x28
 		::System::UInt64 Length; // 0x30
 		::System::UInt64 ID; // 0x38
 

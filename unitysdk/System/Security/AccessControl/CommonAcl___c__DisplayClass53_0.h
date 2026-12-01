@@ -9,8 +9,8 @@
 namespace System::Security::AccessControl { class CommonAce; }
 namespace System::Security::Principal { class SecurityIdentifier; }
 
-#define SYSTEM_SECURITY_ACCESSCONTROL_COMMONACL___C__DISPLAYCLASS53_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC439C0)
-#define SYSTEM_SECURITY_ACCESSCONTROL_COMMONACL___C__DISPLAYCLASS53_0__REMOVEACESPECIFIC_B__0_OFFSET UNITYSDK_OFFSET(0x1CC439D0)
+#define SYSTEM_SECURITY_ACCESSCONTROL_COMMONACL___C__DISPLAYCLASS53_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3A2320)
+#define SYSTEM_SECURITY_ACCESSCONTROL_COMMONACL___C__DISPLAYCLASS53_0__REMOVEACESPECIFIC_B__0_OFFSET UNITYSDK_OFFSET(0x1E3A2330)
 
 namespace System::Security::AccessControl
 {
@@ -20,9 +20,9 @@ namespace System::Security::AccessControl
 	{
 	public:
 		::System::Security::Principal::SecurityIdentifier* sid; // 0x10
-		::System::Security::AccessControl::AuditFlags auditFlags; // 0x18
-		::System::Security::AccessControl::InheritanceFlags inheritanceFlags; // 0x1C
-		::System::Int32 accessMask; // 0x20
+		::System::Int32 accessMask; // 0x18
+		::System::Security::AccessControl::AuditFlags auditFlags; // 0x1C
+		::System::Security::AccessControl::InheritanceFlags inheritanceFlags; // 0x20
 		::System::Security::AccessControl::AceQualifier aceQualifier; // 0x24
 		::System::Security::AccessControl::PropagationFlags propagationFlags; // 0x28
 

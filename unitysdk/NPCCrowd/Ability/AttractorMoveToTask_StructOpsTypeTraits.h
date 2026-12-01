@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/StructOpsTraitsBase.h"
 
-#define NPCCROWD_ABILITY_ATTRACTORMOVETOTASK_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x10DB1050)
-#define NPCCROWD_ABILITY_ATTRACTORMOVETOTASK_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x10DB1060)
+#define NPCCROWD_ABILITY_ATTRACTORMOVETOTASK_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x1410CDE0)
+#define NPCCROWD_ABILITY_ATTRACTORMOVETOTASK_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x1410CDF0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int AttractorMoveToTask_StructOpsTypeTraits_TypeDefinitionIndex = 85059;
+	inline static constexpr unsigned int AttractorMoveToTask_StructOpsTypeTraits_TypeDefinitionIndex = 96336;
 
 	class AttractorMoveToTask_StructOpsTypeTraits : public ::UnrealTypes::StructOpsTraitsBase
 	{

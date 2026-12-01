@@ -6,13 +6,13 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 namespace System::Collections { class IList; }
 
-#define NODECANVAS_TASKS_CONDITIONS_LISTISEMPTY_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1E969010)
-#define NODECANVAS_TASKS_CONDITIONS_LISTISEMPTY_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1E969080)
-#define NODECANVAS_TASKS_CONDITIONS_LISTISEMPTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E969180)
+#define NODECANVAS_TASKS_CONDITIONS_LISTISEMPTY_GET_INFO_OFFSET UNITYSDK_OFFSET(0x200B0D50)
+#define NODECANVAS_TASKS_CONDITIONS_LISTISEMPTY_ONCHECK_OFFSET UNITYSDK_OFFSET(0x200B0DC0)
+#define NODECANVAS_TASKS_CONDITIONS_LISTISEMPTY__CTOR_OFFSET UNITYSDK_OFFSET(0x200B0EC0)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int ListIsEmpty_TypeDefinitionIndex = 30326;
+	inline static constexpr unsigned int ListIsEmpty_TypeDefinitionIndex = 30192;
 
 	class ListIsEmpty : public ::NodeCanvas::Framework::ConditionTask
 	{

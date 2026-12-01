@@ -7,7 +7,7 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SetVariable_1_TypeDefinitionIndex = 30922;
+	inline static constexpr unsigned int SetVariable_1_TypeDefinitionIndex = 30188;
 
 	template <typename T>
 	class SetVariable_1 : public ::FlowCanvas::Nodes::ParameterVariableNode

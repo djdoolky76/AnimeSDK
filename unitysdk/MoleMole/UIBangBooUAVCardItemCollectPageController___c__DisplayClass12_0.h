@@ -5,12 +5,12 @@
 
 namespace MoleMole { class UIBangBooUAVCardItemCollectPageController; }
 
-#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19185750)
-#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS12_0__INITTAB_B__0_OFFSET UNITYSDK_OFFSET(0x19185760)
+#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C38FDB0)
+#define MOLEMOLE_UIBANGBOOUAVCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS12_0__INITTAB_B__0_OFFSET UNITYSDK_OFFSET(0x1C38FDC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangBooUAVCardItemCollectPageController___c__DisplayClass12_0_TypeDefinitionIndex = 41547;
+	inline static constexpr unsigned int UIBangBooUAVCardItemCollectPageController___c__DisplayClass12_0_TypeDefinitionIndex = 85212;
 
 	class UIBangBooUAVCardItemCollectPageController___c__DisplayClass12_0 : public ::System::Object
 	{

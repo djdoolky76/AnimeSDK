@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int IPointerEvent_TypeDefinitionIndex = 27576;
+	inline static constexpr unsigned int IPointerEvent_TypeDefinitionIndex = 28470;
 
 	class IPointerEvent
 	{

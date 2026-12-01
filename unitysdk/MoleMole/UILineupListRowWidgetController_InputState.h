@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILineupListRowWidgetController_InputState_TypeDefinitionIndex = 38872;
+	inline static constexpr unsigned int UILineupListRowWidgetController_InputState_TypeDefinitionIndex = 84961;
 
 	enum class UILineupListRowWidgetController_InputState : ::System::Int32
 	{
-		Inputing = 1,
 		Hide = 0,
+		Inputing = 1,
 	};
 }

@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int TaskPool_1_TypeDefinitionIndex = 31293;
+	inline static constexpr unsigned int TaskPool_1_TypeDefinitionIndex = 32202;
 
 	template <typename T>
 	struct alignas(8) TaskPool_1

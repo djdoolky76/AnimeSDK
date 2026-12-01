@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class LightProbes; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPLIGHTPROBE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D28BCD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPLIGHTPROBE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E74EF20)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int NapLightProbe_TypeDefinitionIndex = 26686;
+	inline static constexpr unsigned int NapLightProbe_TypeDefinitionIndex = 27232;
 
 	class NapLightProbe : public ::System::Object
 	{

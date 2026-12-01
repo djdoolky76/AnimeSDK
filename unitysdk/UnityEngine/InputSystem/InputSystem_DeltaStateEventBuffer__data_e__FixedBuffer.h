@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputSystem_DeltaStateEventBuffer__data_e__FixedBuffer_TypeDefinitionIndex = 31670;
+	inline static constexpr unsigned int InputSystem_DeltaStateEventBuffer__data_e__FixedBuffer_TypeDefinitionIndex = 32578;
 
 	struct alignas(4) InputSystem_DeltaStateEventBuffer__data_e__FixedBuffer
 	{

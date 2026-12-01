@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class MDIGEHANODA;
+class FFGLCICKGJC;
 
-#define MOLEMOLE_UISUIBIANRANKQUESTSFINISHPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17DB0460)
+#define MOLEMOLE_UISUIBIANRANKQUESTSFINISHPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17695600)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianRankQuestsFinishPopWindowController_Context_TypeDefinitionIndex = 66414;
+	inline static constexpr unsigned int UISuibianRankQuestsFinishPopWindowController_Context_TypeDefinitionIndex = 56028;
 
 	class UISuibianRankQuestsFinishPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::MDIGEHANODA* Config; // 0x28
-		::System::Int32 CurFinishCount; // 0x30
-		::System::Int32 PrvFinishCount; // 0x34
+		::FFGLCICKGJC* Config; // 0x28
+		::System::Int32 PrvFinishCount; // 0x30
+		::System::Int32 CurFinishCount; // 0x34
 
 		::System::Void _ctor()
 		{

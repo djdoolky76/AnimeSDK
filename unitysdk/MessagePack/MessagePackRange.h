@@ -4,7 +4,7 @@
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int MessagePackRange_TypeDefinitionIndex = 30721;
+	inline static constexpr unsigned int MessagePackRange_TypeDefinitionIndex = 30050;
 
 	class MessagePackRange : public ::System::Object
 	{

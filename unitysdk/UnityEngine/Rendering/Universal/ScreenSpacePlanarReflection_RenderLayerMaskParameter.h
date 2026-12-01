@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/Internal/PostLight_RenderLayerMask.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SCREENSPACEPLANARREFLECTION_RENDERLAYERMASKPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D459210)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SCREENSPACEPLANARREFLECTION_RENDERLAYERMASKPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E470660)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ScreenSpacePlanarReflection_RenderLayerMaskParameter_TypeDefinitionIndex = 27083;
+	inline static constexpr unsigned int ScreenSpacePlanarReflection_RenderLayerMaskParameter_TypeDefinitionIndex = 27850;
 
 	class ScreenSpacePlanarReflection_RenderLayerMaskParameter
 	{

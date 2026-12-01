@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Config/ConfigSubSystemSettingBase.h"
 #include "unitysdk/MoleMole/ESystemSettingType.h"
 
-#define MOLEMOLE_CONFIG_CONFIGRHYTHMACTIVITYSETTING_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x11E9C4E0)
-#define MOLEMOLE_CONFIG_CONFIGRHYTHMACTIVITYSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x11E9C4F0)
+#define MOLEMOLE_CONFIG_CONFIGRHYTHMACTIVITYSETTING_GET_SYSTEMSETTINGTYPE_OFFSET UNITYSDK_OFFSET(0x13668D80)
+#define MOLEMOLE_CONFIG_CONFIGRHYTHMACTIVITYSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x13668D90)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigRhythmActivitySetting_TypeDefinitionIndex = 46190;
+	inline static constexpr unsigned int ConfigRhythmActivitySetting_TypeDefinitionIndex = 46021;
 
 	class ConfigRhythmActivitySetting : public ::MoleMole::Config::ConfigSubSystemSettingBase
 	{

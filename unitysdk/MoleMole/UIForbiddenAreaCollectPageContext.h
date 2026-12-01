@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIFORBIDDENAREACOLLECTPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18024310)
+#define MOLEMOLE_UIFORBIDDENAREACOLLECTPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA12360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIForbiddenAreaCollectPageContext_TypeDefinitionIndex = 49347;
+	inline static constexpr unsigned int UIForbiddenAreaCollectPageContext_TypeDefinitionIndex = 94028;
 
 	class UIForbiddenAreaCollectPageContext : public ::MoleMole::UIControllerContextBase
 	{

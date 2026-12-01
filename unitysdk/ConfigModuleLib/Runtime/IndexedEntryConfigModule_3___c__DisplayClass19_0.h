@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class IReadOnlyLi
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int IndexedEntryConfigModule_3___c__DisplayClass19_0_TypeDefinitionIndex = 8316;
+	inline static constexpr unsigned int IndexedEntryConfigModule_3___c__DisplayClass19_0_TypeDefinitionIndex = 8088;
 
 	template <typename T1, typename T2, typename T3>
 	class IndexedEntryConfigModule_3___c__DisplayClass19_0 : public ::System::Object

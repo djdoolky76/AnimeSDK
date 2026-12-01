@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MLILBAKCGJA;
+class BPJONGHDEPH;
 namespace MoleMole { class UIHollowCardItemCollectPageController; }
 
-#define MOLEMOLE_UIHOLLOWCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS41_0__CTOR_OFFSET UNITYSDK_OFFSET(0x199DAD70)
-#define MOLEMOLE_UIHOLLOWCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS41_0__REFRESHTAB_B__0_OFFSET UNITYSDK_OFFSET(0x199DAD80)
+#define MOLEMOLE_UIHOLLOWCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS41_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2A6B10)
+#define MOLEMOLE_UIHOLLOWCARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS41_0__REFRESHTAB_B__0_OFFSET UNITYSDK_OFFSET(0x1B2A6B20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCardItemCollectPageController___c__DisplayClass41_0_TypeDefinitionIndex = 88077;
+	inline static constexpr unsigned int UIHollowCardItemCollectPageController___c__DisplayClass41_0_TypeDefinitionIndex = 51662;
 
 	class UIHollowCardItemCollectPageController___c__DisplayClass41_0 : public ::System::Object
 	{
 	public:
-		::MLILBAKCGJA* templateExt; // 0x10
-		::MoleMole::UIHollowCardItemCollectPageController* __4__this; // 0x18
+		::MoleMole::UIHollowCardItemCollectPageController* __4__this; // 0x10
+		::BPJONGHDEPH* templateExt; // 0x18
 
 		::System::Void _ctor()
 		{

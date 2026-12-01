@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int ISubmitHandler_TypeDefinitionIndex = 18534;
+	inline static constexpr unsigned int ISubmitHandler_TypeDefinitionIndex = 19106;
 
 	class ISubmitHandler
 	{

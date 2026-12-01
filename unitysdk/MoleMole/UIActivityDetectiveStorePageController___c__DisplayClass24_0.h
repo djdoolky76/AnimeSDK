@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIActivityDetectiveStorePageController; }
 
-#define MOLEMOLE_UIACTIVITYDETECTIVESTOREPAGECONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19F8AAD0)
+#define MOLEMOLE_UIACTIVITYDETECTIVESTOREPAGECONTROLLER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D30E2D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityDetectiveStorePageController___c__DisplayClass24_0_TypeDefinitionIndex = 54706;
+	inline static constexpr unsigned int UIActivityDetectiveStorePageController___c__DisplayClass24_0_TypeDefinitionIndex = 47602;
 
 	class UIActivityDetectiveStorePageController___c__DisplayClass24_0 : public ::System::Object
 	{

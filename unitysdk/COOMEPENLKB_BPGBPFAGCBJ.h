@@ -1,0 +1,93 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NCDBOLPGMJP.h"
+
+class EBCLJGKEICM;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+namespace UnityEngine { class RectTransform; }
+namespace UnityEngine::UI::Extension { class UILocalizationText; }
+
+#define COOMEPENLKB_BPGBPFAGCBJ_BLDPMHBAJON_OFFSET UNITYSDK_OFFSET(0x142DBFE0)
+#define COOMEPENLKB_BPGBPFAGCBJ_ECBNABHKDJK_OFFSET UNITYSDK_OFFSET(0x142DBF90)
+#define COOMEPENLKB_BPGBPFAGCBJ_EHMMNKPMGAA_OFFSET UNITYSDK_OFFSET(0x142DBFD0)
+#define COOMEPENLKB_BPGBPFAGCBJ_HEOKCFHNKOJ_OFFSET UNITYSDK_OFFSET(0x142DBFA0)
+#define COOMEPENLKB_BPGBPFAGCBJ_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x142DC000)
+#define COOMEPENLKB_BPGBPFAGCBJ_IKEEEOJDOLH_OFFSET UNITYSDK_OFFSET(0x142DBFC0)
+#define COOMEPENLKB_BPGBPFAGCBJ_JCHFDPLDMOJ_OFFSET UNITYSDK_OFFSET(0x142DC0A0)
+#define COOMEPENLKB_BPGBPFAGCBJ_MEFJIBMOKFF_OFFSET UNITYSDK_OFFSET(0x142DBFF0)
+#define COOMEPENLKB_BPGBPFAGCBJ_MKEDIIKOCMG_OFFSET UNITYSDK_OFFSET(0x142DBFB0)
+#define COOMEPENLKB_BPGBPFAGCBJ_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x142DBEE0)
+#define COOMEPENLKB_BPGBPFAGCBJ_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x142DBD50)
+#define COOMEPENLKB_BPGBPFAGCBJ__CTOR_OFFSET UNITYSDK_OFFSET(0x142DBF80)
+
+inline static constexpr unsigned int COOMEPENLKB_BPGBPFAGCBJ_TypeDefinitionIndex = 93847;
+
+class COOMEPENLKB_BPGBPFAGCBJ : public ::NCDBOLPGMJP
+{
+public:
+	::UnityEngine::UI::Extension::UILocalizationText* _DLEJHGJCMNM_k__BackingField; // 0x18
+	::UnityEngine::RectTransform* _OFGPJEKADJN_k__BackingField; // 0x20
+	::EBCLJGKEICM* _JMBKGLDCEEE_k__BackingField; // 0x28
+	::EBCLJGKEICM* _FHAMGHFDBCM_k__BackingField; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::System::Void ECBNABHKDJK(::EBCLJGKEICM* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EBCLJGKEICM*))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_ECBNABHKDJK_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::EBCLJGKEICM* HEOKCFHNKOJ()
+	{
+		return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_HEOKCFHNKOJ_OFFSET))(this);
+	}
+
+	::System::Void MKEDIIKOCMG(::EBCLJGKEICM* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EBCLJGKEICM*))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_MKEDIIKOCMG_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::UnityEngine::RectTransform* IKEEEOJDOLH()
+	{
+		return ((::UnityEngine::RectTransform*(*)(::PVOID))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_IKEEEOJDOLH_OFFSET))(this);
+	}
+
+	::EBCLJGKEICM* EHMMNKPMGAA()
+	{
+		return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_EHMMNKPMGAA_OFFSET))(this);
+	}
+
+	::System::Void BLDPMHBAJON(::UnityEngine::RectTransform* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::RectTransform*))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_BLDPMHBAJON_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::UnityEngine::UI::Extension::UILocalizationText* MEFJIBMOKFF()
+	{
+		return ((::UnityEngine::UI::Extension::UILocalizationText*(*)(::PVOID))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_MEFJIBMOKFF_OFFSET))(this);
+	}
+
+	::System::Void HLFIANNEPJE(::LMFCMMCLHCM* JHCNJMPAMGC, ::MoleMole::UIControlCollection* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_HLFIANNEPJE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::System::Void JCHFDPLDMOJ(::UnityEngine::UI::Extension::UILocalizationText* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::Extension::UILocalizationText*))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_JCHFDPLDMOJ_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + COOMEPENLKB_BPGBPFAGCBJ_OOMHGIGLFKE_OFFSET))(this);
+	}
+};

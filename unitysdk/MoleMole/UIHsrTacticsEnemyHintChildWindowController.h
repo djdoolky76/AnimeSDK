@@ -1,0 +1,106 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIWindowController.h"
+#include "unitysdk/OLIJFPDENGI.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class FIPCAADJPFB;
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole::Battle { class Entity; }
+namespace UnityEngine { class RectTransform; }
+
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_GET_WINDOWTYPE_OFFSET UNITYSDK_OFFSET(0x19992020)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_HEJEJELGHKM_OFFSET UNITYSDK_OFFSET(0x199932B0)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_HNIGHFKCIJP_OFFSET UNITYSDK_OFFSET(0x19992410)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x19992490)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x19992520)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x19992030)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_REFRESHPOSITION_OFFSET UNITYSDK_OFFSET(0x19992600)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_SETTARGET_OFFSET UNITYSDK_OFFSET(0x199925A0)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x19993560)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x19993570)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x19993600)
+#define MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x19993610)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIHsrTacticsEnemyHintChildWindowController_TypeDefinitionIndex = 62251;
+
+	class UIHsrTacticsEnemyHintChildWindowController : public ::MoleMole::UIWindowController
+	{
+	public:
+		// static const ::System::Single PEMOAOCOGAA; // 0x0
+		// static const ::System::Single EKBFNGEJEGA; // 0x0
+		// static const ::System::Single FLGDDHEOEAE; // 0x0
+		// static const ::System::String* INCHMLHILPI; // 0x0
+		::FIPCAADJPFB* _view; // 0x318
+		::UnityEngine::RectTransform* KACNNMCEOBJ; // 0x320
+		::UnityEngine::RectTransform* FOFODHHMOLP; // 0x328
+		::UnityEngine::RectTransform* FKIPKOAHFHP; // 0x330
+		::UnityEngine::RectTransform* GLJMHIPIMHH; // 0x338
+		::MoleMole::Battle::Entity* BIMHFFJEMLA; // 0x340
+		::System::Single HIKOKLKNPLL; // 0x348
+		::System::Single JOLJDECONMD; // 0x34C
+		::System::Boolean DBIKOKAFBHN; // 0x350
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::OLIJFPDENGI get_windowType()
+		{
+			return ((::OLIJFPDENGI(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_GET_WINDOWTYPE_OFFSET))(this);
+		}
+
+		::System::Void OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void OnCreateView(::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_ONCREATEVIEW_OFFSET))(this, controlReference);
+		}
+
+		::System::Void OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void SetTarget(::MoleMole::Battle::Entity* target)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_SETTARGET_OFFSET))(this, target);
+		}
+
+		::System::Void RefreshPosition()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_REFRESHPOSITION_OFFSET))(this);
+		}
+
+		::System::Void __base_OnCreateView(::MoleMole::UIControlReference* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER___BASE_ONCREATEVIEW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER___BASE_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER___BASE_ONUIINIT_OFFSET))(this);
+		}
+
+		static ::UnityEngine::Vector3 HEJEJELGHKM(::MoleMole::Battle::Entity* KDGLIEKCDJB)
+		{
+			return ((::UnityEngine::Vector3(*)(::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_HEJEJELGHKM_OFFSET))(KDGLIEKCDJB);
+		}
+
+		::System::Void HNIGHFKCIJP(::System::Boolean PLNCEOANOJJ)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSENEMYHINTCHILDWINDOWCONTROLLER_HNIGHFKCIJP_OFFSET))(this, PLNCEOANOJJ);
+		}
+	};
+}

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MONO_SECURITY_CRYPTOGRAPHY_PKCS8__CTOR_OFFSET UNITYSDK_OFFSET(0x1D761940)
+#define MONO_SECURITY_CRYPTOGRAPHY_PKCS8__CTOR_OFFSET UNITYSDK_OFFSET(0x1EE06280)
 
 namespace Mono::Security::Cryptography
 {

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int NApCapsuleAODirection_TypeDefinitionIndex = 5963;
+	inline static constexpr unsigned int NApCapsuleAODirection_TypeDefinitionIndex = 5966;
 
 	enum class NApCapsuleAODirection : ::System::Int32
 	{

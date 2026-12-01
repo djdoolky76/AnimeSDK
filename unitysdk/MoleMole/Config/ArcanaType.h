@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ArcanaType_TypeDefinitionIndex = 85212;
+	inline static constexpr unsigned int ArcanaType_TypeDefinitionIndex = 52484;
 
 	enum class ArcanaType : ::System::Int32
 	{

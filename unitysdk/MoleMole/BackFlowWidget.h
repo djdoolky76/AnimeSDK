@@ -2,45 +2,45 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIWidgetController.h"
 
-class DFBKEIBIDFJ;
-class FCLBKAICAMM;
-class IPHCMHKIFNO;
+class EDHHIOIJHKF;
+class LHOCPIGINKD;
+class OLEKFKBNFND;
 namespace MoleMole { class UIActivityReturnPageController; }
 namespace MoleMole { class UIControllerContextBase; }
 
-#define MOLEMOLE_BACKFLOWWIDGET_GET_PARENTVIEW_OFFSET UNITYSDK_OFFSET(0x177DFCC0)
-#define MOLEMOLE_BACKFLOWWIDGET_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x177DFCE0)
-#define MOLEMOLE_BACKFLOWWIDGET_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x177DFE20)
-#define MOLEMOLE_BACKFLOWWIDGET_SET_PARENTVIEW_OFFSET UNITYSDK_OFFSET(0x177DFCD0)
-#define MOLEMOLE_BACKFLOWWIDGET__CTOR_OFFSET UNITYSDK_OFFSET(0x177DFF60)
-#define MOLEMOLE_BACKFLOWWIDGET___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x177DFFC0)
-#define MOLEMOLE_BACKFLOWWIDGET___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x177E0050)
+#define MOLEMOLE_BACKFLOWWIDGET_GET_PARENTVIEW_OFFSET UNITYSDK_OFFSET(0x14F8F490)
+#define MOLEMOLE_BACKFLOWWIDGET_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x14F8F4B0)
+#define MOLEMOLE_BACKFLOWWIDGET_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x14F8F5F0)
+#define MOLEMOLE_BACKFLOWWIDGET_SET_PARENTVIEW_OFFSET UNITYSDK_OFFSET(0x14F8F4A0)
+#define MOLEMOLE_BACKFLOWWIDGET__CTOR_OFFSET UNITYSDK_OFFSET(0x14F8F730)
+#define MOLEMOLE_BACKFLOWWIDGET___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x14F8F790)
+#define MOLEMOLE_BACKFLOWWIDGET___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x14F8F820)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BackFlowWidget_TypeDefinitionIndex = 55968;
+	inline static constexpr unsigned int BackFlowWidget_TypeDefinitionIndex = 66796;
 
 	class BackFlowWidget : public ::MoleMole::UIWidgetController
 	{
 	public:
-		::MoleMole::UIActivityReturnPageController* parentController; // 0x2C8
-		::FCLBKAICAMM* _ADHCBLCCAAD_k__BackingField; // 0x2D0
-		::IPHCMHKIFNO* uiBackFlowModel; // 0x2D8
-		::DFBKEIBIDFJ* backFlowActivityData; // 0x2E0
+		::MoleMole::UIActivityReturnPageController* parentController; // 0x2B8
+		::LHOCPIGINKD* _BHPJHKNKNJO_k__BackingField; // 0x2C0
+		::EDHHIOIJHKF* uiBackFlowModel; // 0x2C8
+		::OLEKFKBNFND* backFlowActivityData; // 0x2D0
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BACKFLOWWIDGET__CTOR_OFFSET))(this);
 		}
 
-		::FCLBKAICAMM* get_parentView()
+		::LHOCPIGINKD* get_parentView()
 		{
-			return ((::FCLBKAICAMM*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BACKFLOWWIDGET_GET_PARENTVIEW_OFFSET))(this);
+			return ((::LHOCPIGINKD*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BACKFLOWWIDGET_GET_PARENTVIEW_OFFSET))(this);
 		}
 
-		::System::Void set_parentView(::FCLBKAICAMM* value)
+		::System::Void set_parentView(::LHOCPIGINKD* value)
 		{
-			return ((::System::Void(*)(::PVOID, ::FCLBKAICAMM*))((::PBYTE)hIl2Cpp + MOLEMOLE_BACKFLOWWIDGET_SET_PARENTVIEW_OFFSET))(this, value);
+			return ((::System::Void(*)(::PVOID, ::LHOCPIGINKD*))((::PBYTE)hIl2Cpp + MOLEMOLE_BACKFLOWWIDGET_SET_PARENTVIEW_OFFSET))(this, value);
 		}
 
 		::System::Void OnUIInit()

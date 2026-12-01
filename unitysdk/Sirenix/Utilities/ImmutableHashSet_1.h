@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int ImmutableHashSet_1_TypeDefinitionIndex = 6501;
+	inline static constexpr unsigned int ImmutableHashSet_1_TypeDefinitionIndex = 6504;
 
 	template <typename T>
 	class ImmutableHashSet_1 : public ::System::Object

@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+class KOGFHPBHJLL;
+class MMBBJPKNCOJ;
+
+#define PENHJHADNGF_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x1310A9B0)
+#define PENHJHADNGF_FDLGEONALBE_OFFSET UNITYSDK_OFFSET(0x1310A7D0)
+#define PENHJHADNGF_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x1310A770)
+#define PENHJHADNGF__CTOR_OFFSET UNITYSDK_OFFSET(0x1310A760)
+
+inline static constexpr unsigned int PENHJHADNGF_TypeDefinitionIndex = 43403;
+
+class PENHJHADNGF
+{
+public:
+	::System::Void _ctor(::KOGFHPBHJLL* PHHDCIKMJBO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KOGFHPBHJLL*))((::PBYTE)hIl2Cpp + PENHJHADNGF__CTOR_OFFSET))(this, PHHDCIKMJBO);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + PENHJHADNGF_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + PENHJHADNGF_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	static ::System::Void FDLGEONALBE(::System::Int32 CHFGNCBBFPF)
+	{
+		return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + PENHJHADNGF_FDLGEONALBE_OFFSET))(CHFGNCBBFPF);
+	}
+};

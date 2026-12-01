@@ -4,17 +4,17 @@
 
 namespace UnityEngine::Rendering { class Volume; }
 
-#define MOLEMOLE_VOLUMECTRL_START_OFFSET UNITYSDK_OFFSET(0x1286F9B0)
-#define MOLEMOLE_VOLUMECTRL__CTOR_OFFSET UNITYSDK_OFFSET(0x1286F9F0)
+#define MOLEMOLE_VOLUMECTRL_START_OFFSET UNITYSDK_OFFSET(0x15F9A5C0)
+#define MOLEMOLE_VOLUMECTRL__CTOR_OFFSET UNITYSDK_OFFSET(0x15F9A600)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int VolumeCtrl_TypeDefinitionIndex = 50292;
+	inline static constexpr unsigned int VolumeCtrl_TypeDefinitionIndex = 71199;
 
 	class VolumeCtrl : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::UnityEngine::Rendering::Volume* LDKDDDGKGGI; // 0x18
+		::UnityEngine::Rendering::Volume* CJFBMAFHMCD; // 0x18
 
 		::System::Void _ctor()
 		{

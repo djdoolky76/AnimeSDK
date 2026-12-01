@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIURBANMAPRIGHTTASTLISTWIDGET03WIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x167EDCF0)
+#define MOLEMOLE_UIURBANMAPRIGHTTASTLISTWIDGET03WIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A22E120)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapRightTastListWidget03WidgetController_Context_TypeDefinitionIndex = 88089;
+	inline static constexpr unsigned int UIUrbanMapRightTastListWidget03WidgetController_Context_TypeDefinitionIndex = 63443;
 
 	class UIUrbanMapRightTastListWidget03WidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

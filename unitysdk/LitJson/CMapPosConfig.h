@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LITJSON_CMAPPOSCONFIG__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1DB30B20)
-#define LITJSON_CMAPPOSCONFIG__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1DB30B30)
-#define LITJSON_CMAPPOSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB30B10)
+#define LITJSON_CMAPPOSCONFIG__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F0D7840)
+#define LITJSON_CMAPPOSCONFIG__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1F0D7850)
+#define LITJSON_CMAPPOSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0D7830)
 
 namespace LitJson
 {
-	inline static constexpr unsigned int CMapPosConfig_TypeDefinitionIndex = 8001;
+	inline static constexpr unsigned int CMapPosConfig_TypeDefinitionIndex = 8235;
 
 	class CMapPosConfig : public ::System::Object
 	{

@@ -13,33 +13,33 @@ namespace System::Collections::Generic { template <typename T> class Queue_1; }
 namespace UnityEngine { class Collider; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_AWAKE_OFFSET UNITYSDK_OFFSET(0x12B4CD90)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_CHECKENTERTRIGGER_OFFSET UNITYSDK_OFFSET(0x12B4EEF0)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_CHECKEXITTRIGGER_OFFSET UNITYSDK_OFFSET(0x12B4EE50)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_CONFIGCOLLIDER_OFFSET UNITYSDK_OFFSET(0x12B4E090)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_DIPLKADNKPG_OFFSET UNITYSDK_OFFSET(0x12B4DBD0)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_GET_ENABLESTATE_OFFSET UNITYSDK_OFFSET(0x12B4DF00)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_IKEPAJPLKKA_OFFSET UNITYSDK_OFFSET(0x12B4D8A0)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_OKGBHBDKEDG_OFFSET UNITYSDK_OFFSET(0x12B4EFE0)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x12B4D190)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x12B4CF40)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x12B4EC80)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0x12B4ED60)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_SET_ENABLESTATE_OFFSET UNITYSDK_OFFSET(0x12B4DF10)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x12B4D400)
-#define MOLEMOLE_LEVELNODEEVENTTRIGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x12B4EF80)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_AWAKE_OFFSET UNITYSDK_OFFSET(0x14F03770)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_BFBHNKBLEIO_OFFSET UNITYSDK_OFFSET(0x14F045B0)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_CHECKENTERTRIGGER_OFFSET UNITYSDK_OFFSET(0x14F058D0)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_CHECKEXITTRIGGER_OFFSET UNITYSDK_OFFSET(0x14F05830)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_CONFIGCOLLIDER_OFFSET UNITYSDK_OFFSET(0x14F04A70)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_GET_ENABLESTATE_OFFSET UNITYSDK_OFFSET(0x14F048E0)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_LHDONKPBNBJ_OFFSET UNITYSDK_OFFSET(0x14F059C0)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x14F03B70)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x14F03920)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x14F05660)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0x14F05740)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_PIIGFFBPBGH_OFFSET UNITYSDK_OFFSET(0x14F04280)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_SET_ENABLESTATE_OFFSET UNITYSDK_OFFSET(0x14F048F0)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x14F03DE0)
+#define MOLEMOLE_LEVELNODEEVENTTRIGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x14F05960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LevelNodeEventTrigger_TypeDefinitionIndex = 38388;
+	inline static constexpr unsigned int LevelNodeEventTrigger_TypeDefinitionIndex = 46506;
 
 	class LevelNodeEventTrigger : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::UnityEngine::Collider* MLGFMBDJKFO; // 0x18
-		::System::Boolean IKDFKGEEAGE; // 0x20
+		::UnityEngine::Collider* FNEHBBGEBKO; // 0x18
+		::System::Boolean CHADMPPJBFL; // 0x20
 		::System::Byte _padding0[0x7];
-		::UnityEngine::Transform* BPLGIIGPIGK; // 0x28
+		::UnityEngine::Transform* FJKLBNHCIDA; // 0x28
 		::System::Boolean enableAvatar; // 0x30
 		::System::Boolean enableMonster; // 0x31
 		::System::Byte _padding1[0x6];
@@ -48,12 +48,12 @@ namespace MoleMole
 		::Foundation::CustomEventAction_1<::MoleMole::Battle::Entity*>* TriggerStayDelegate; // 0x48
 		::Foundation::CustomEventAction_1<::MoleMole::Battle::Entity*>* TriggerExitDelegate; // 0x50
 		::System::Single stayTickInterval; // 0x58
-		::System::Single PEPALPOBPOK; // 0x5C
-		::System::Collections::Generic::List_1<::MoleMole::Battle::Entity*>* JOEMALFMDCG; // 0x60
-		::System::Collections::Generic::Queue_1<::UnityEngine::Collider*>* LHDDBBIGIEA; // 0x68
-		::System::Collections::Generic::HashSet_1<::System::Int32>* AKMGGGNFABE; // 0x70
-		::System::Collections::Generic::Queue_1<::UnityEngine::Collider*>* OBFOLELCHMJ; // 0x78
-		::System::Collections::Generic::HashSet_1<::System::Int32>* CLGGMEJEIBE; // 0x80
+		::System::Single JHPKOHGEHFO; // 0x5C
+		::System::Collections::Generic::List_1<::MoleMole::Battle::Entity*>* AJOCKMMOMAK; // 0x60
+		::System::Collections::Generic::Queue_1<::UnityEngine::Collider*>* LADLCGDJHGH; // 0x68
+		::System::Collections::Generic::HashSet_1<::System::Int32>* MAJDAOEBKPH; // 0x70
+		::System::Collections::Generic::Queue_1<::UnityEngine::Collider*>* EPMKEPMDAOG; // 0x78
+		::System::Collections::Generic::HashSet_1<::System::Int32>* AJCFHCMDIKF; // 0x80
 
 		::System::Void _ctor()
 		{
@@ -85,49 +85,49 @@ namespace MoleMole
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_GET_ENABLESTATE_OFFSET))(this);
 		}
 
-		::System::Void set_EnableState(::System::Boolean EGEGIMGMJHN)
+		::System::Void set_EnableState(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_SET_ENABLESTATE_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_SET_ENABLESTATE_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void ConfigCollider(::UnityEngine::Vector3 CKPGOKHECCH, ::UnityEngine::Vector3 BEPMDFENBMH, ::MoleMole::LevelTriggerShapParam* HNOPAJLDCFB)
+		::System::Void ConfigCollider(::UnityEngine::Vector3 LHCBBLIBCLL, ::UnityEngine::Vector3 FPKAHLPGPBG, ::MoleMole::LevelTriggerShapParam* DFAEJKIBHIJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::MoleMole::LevelTriggerShapParam*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_CONFIGCOLLIDER_OFFSET))(this, CKPGOKHECCH, BEPMDFENBMH, HNOPAJLDCFB);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::MoleMole::LevelTriggerShapParam*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_CONFIGCOLLIDER_OFFSET))(this, LHCBBLIBCLL, FPKAHLPGPBG, DFAEJKIBHIJ);
 		}
 
-		::System::Void OnTriggerEnter(::UnityEngine::Collider* LIBPKNHDIGP)
+		::System::Void OnTriggerEnter(::UnityEngine::Collider* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_ONTRIGGERENTER_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_ONTRIGGERENTER_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		::System::Void OnTriggerExit(::UnityEngine::Collider* LIBPKNHDIGP)
+		::System::Void OnTriggerExit(::UnityEngine::Collider* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_ONTRIGGEREXIT_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_ONTRIGGEREXIT_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		::System::Boolean CheckExitTrigger(::MoleMole::Battle::Entity* KECKGDFIALJ)
+		::System::Boolean CheckExitTrigger(::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_CHECKEXITTRIGGER_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_CHECKEXITTRIGGER_OFFSET))(this, GKLLGGAELNG);
 		}
 
-		::System::Boolean CheckEnterTrigger(::MoleMole::Battle::Entity* KECKGDFIALJ)
+		::System::Boolean CheckEnterTrigger(::MoleMole::Battle::Entity* GKLLGGAELNG)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_CHECKENTERTRIGGER_OFFSET))(this, KECKGDFIALJ);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_CHECKENTERTRIGGER_OFFSET))(this, GKLLGGAELNG);
 		}
 
-		::System::Void IKEPAJPLKKA(::UnityEngine::Collider* LIBPKNHDIGP)
+		::System::Void BFBHNKBLEIO(::UnityEngine::Collider* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_IKEPAJPLKKA_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_BFBHNKBLEIO_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		::System::Void DIPLKADNKPG(::UnityEngine::Collider* LIBPKNHDIGP)
+		::System::Void PIIGFFBPBGH(::UnityEngine::Collider* AKKLNKEOECJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_DIPLKADNKPG_OFFSET))(this, LIBPKNHDIGP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_PIIGFFBPBGH_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		::System::Boolean OKGBHBDKEDG(::MoleMole::Battle::Entity* HOLFNDIMGJJ)
+		::System::Boolean LHDONKPBNBJ(::MoleMole::Battle::Entity* IIEKNHJHMDC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_OKGBHBDKEDG_OFFSET))(this, HOLFNDIMGJJ);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_LEVELNODEEVENTTRIGGER_LHDONKPBNBJ_OFFSET))(this, IIEKNHJHMDC);
 		}
 	};
 }

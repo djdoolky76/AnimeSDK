@@ -6,7 +6,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int RichTextTagAttribute_TypeDefinitionIndex = 37914;
+	inline static constexpr unsigned int RichTextTagAttribute_TypeDefinitionIndex = 38832;
 
 	struct alignas(4) RichTextTagAttribute
 	{

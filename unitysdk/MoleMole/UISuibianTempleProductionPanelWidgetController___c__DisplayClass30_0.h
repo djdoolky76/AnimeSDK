@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class JAKDNKECEHC;
+class ONKBGGOJIHG;
 namespace MoleMole { class UISuibianTempleProductionPanelWidgetController; }
 
-#define MOLEMOLE_UISUIBIANTEMPLEPRODUCTIONPANELWIDGETCONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x185B5340)
-#define MOLEMOLE_UISUIBIANTEMPLEPRODUCTIONPANELWIDGETCONTROLLER___C__DISPLAYCLASS30_0__INITPRODUCTIONDESK_B__0_OFFSET UNITYSDK_OFFSET(0x185B5350)
+#define MOLEMOLE_UISUIBIANTEMPLEPRODUCTIONPANELWIDGETCONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18446110)
+#define MOLEMOLE_UISUIBIANTEMPLEPRODUCTIONPANELWIDGETCONTROLLER___C__DISPLAYCLASS30_0__INITPRODUCTIONDESK_B__0_OFFSET UNITYSDK_OFFSET(0x18446120)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleProductionPanelWidgetController___c__DisplayClass30_0_TypeDefinitionIndex = 92251;
+	inline static constexpr unsigned int UISuibianTempleProductionPanelWidgetController___c__DisplayClass30_0_TypeDefinitionIndex = 71243;
 
 	class UISuibianTempleProductionPanelWidgetController___c__DisplayClass30_0 : public ::System::Object
 	{
 	public:
-		::JAKDNKECEHC* worker; // 0x10
+		::ONKBGGOJIHG* worker; // 0x10
 		::MoleMole::UISuibianTempleProductionPanelWidgetController* __4__this; // 0x18
 
 		::System::Void _ctor()

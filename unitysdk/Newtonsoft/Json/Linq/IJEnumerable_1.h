@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int IJEnumerable_1_TypeDefinitionIndex = 7178;
+	inline static constexpr unsigned int IJEnumerable_1_TypeDefinitionIndex = 7183;
 
 	template <typename T>
 	class IJEnumerable_1

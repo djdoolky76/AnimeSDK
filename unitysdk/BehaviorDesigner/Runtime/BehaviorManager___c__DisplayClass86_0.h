@@ -5,12 +5,12 @@
 namespace BehaviorDesigner::Runtime { class BehaviorManager_BehaviorTree; }
 namespace System { template <typename T> class Action_1; }
 
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER___C__DISPLAYCLASS86_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CD5D0)
-#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER___C__DISPLAYCLASS86_0__ENABLEBEHAVIOR_B__0_OFFSET UNITYSDK_OFFSET(0x1F9CD5E0)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER___C__DISPLAYCLASS86_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2115C0D0)
+#define BEHAVIORDESIGNER_RUNTIME_BEHAVIORMANAGER___C__DISPLAYCLASS86_0__ENABLEBEHAVIOR_B__0_OFFSET UNITYSDK_OFFSET(0x2115C0E0)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int BehaviorManager___c__DisplayClass86_0_TypeDefinitionIndex = 33414;
+	inline static constexpr unsigned int BehaviorManager___c__DisplayClass86_0_TypeDefinitionIndex = 34322;
 
 	class BehaviorManager___c__DisplayClass86_0 : public ::System::Object
 	{

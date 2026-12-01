@@ -3,15 +3,15 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowLayoutPlatform_TypeDefinitionIndex = 79657;
+	inline static constexpr unsigned int HollowLayoutPlatform_TypeDefinitionIndex = 83071;
 
 	enum class HollowLayoutPlatform : ::System::Int32
 	{
-		None = 0,
-		Console = 3,
-		Mobile = 1,
-		MobileConsole = 4,
 		PC = 2,
 		VirtualStick = 5,
+		None = 0,
+		Mobile = 1,
+		MobileConsole = 4,
+		Console = 3,
 	};
 }

@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int Property_1_TypeDefinitionIndex = 27804;
+	inline static constexpr unsigned int Property_1_TypeDefinitionIndex = 28697;
 
 	template <typename T>
 	class Property_1 : public ::UnrealTypes::Property

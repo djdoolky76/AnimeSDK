@@ -4,12 +4,12 @@
 
 namespace UnityEngine::UI { class Slider; }
 
-#define UNITYENGINE_UI_SLIDEREXTENSIONS_SAFESETACTIVE_OFFSET UNITYSDK_OFFSET(0x1BA14800)
-#define UNITYENGINE_UI_SLIDEREXTENSIONS_SAFESETVALUE_OFFSET UNITYSDK_OFFSET(0x1BA14AD0)
+#define UNITYENGINE_UI_SLIDEREXTENSIONS_SAFESETACTIVE_OFFSET UNITYSDK_OFFSET(0x2162F630)
+#define UNITYENGINE_UI_SLIDEREXTENSIONS_SAFESETVALUE_OFFSET UNITYSDK_OFFSET(0x2162F900)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int SliderExtensions_TypeDefinitionIndex = 65518;
+	inline static constexpr unsigned int SliderExtensions_TypeDefinitionIndex = 45096;
 
 	class SliderExtensions : public ::System::Object
 	{

@@ -5,64 +5,64 @@
 namespace System { class Action; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13B196B0)
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__CHANGETOFISHQTE_B__53_0_OFFSET UNITYSDK_OFFSET(0x13B1A2A0)
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__CHANGETOSTARTFISH_B__52_0_OFFSET UNITYSDK_OFFSET(0x13B1A0F0)
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__CHANGETOWAITFISH_B__51_1_OFFSET UNITYSDK_OFFSET(0x13B1A020)
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13B196F0)
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONFISHINGSTARTSINGLEBATTLEHANDLE_B__54_0_OFFSET UNITYSDK_OFFSET(0x13B1A450)
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONFISHINGSTARTSINGLEBATTLEHANDLE_B__54_1_OFFSET UNITYSDK_OFFSET(0x13B1A520)
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONUIINIT_B__5_2_OFFSET UNITYSDK_OFFSET(0x13B19700)
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONUIINIT_B__5_3_OFFSET UNITYSDK_OFFSET(0x13B19B90)
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONUIINIT_B__5_4_OFFSET UNITYSDK_OFFSET(0x13B19AB0)
-#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONUIINIT_B__5_5_OFFSET UNITYSDK_OFFSET(0x13B19F40)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x172D6C00)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__CHANGETOFISHQTE_B__53_0_OFFSET UNITYSDK_OFFSET(0x172D77F0)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__CHANGETOSTARTFISH_B__52_0_OFFSET UNITYSDK_OFFSET(0x172D7640)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__CHANGETOWAITFISH_B__51_1_OFFSET UNITYSDK_OFFSET(0x172D7570)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x172D6C40)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONFISHINGSTARTSINGLEBATTLEHANDLE_B__54_0_OFFSET UNITYSDK_OFFSET(0x172D79A0)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONFISHINGSTARTSINGLEBATTLEHANDLE_B__54_1_OFFSET UNITYSDK_OFFSET(0x172D7A70)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONUIINIT_B__5_2_OFFSET UNITYSDK_OFFSET(0x172D6C50)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONUIINIT_B__5_3_OFFSET UNITYSDK_OFFSET(0x172D70E0)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONUIINIT_B__5_4_OFFSET UNITYSDK_OFFSET(0x172D7000)
+#define MOLEMOLE_UISUMMERFISHPLAYPAGECONTROLLER___C__ONUIINIT_B__5_5_OFFSET UNITYSDK_OFFSET(0x172D7490)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerFishPlayPageController___c_TypeDefinitionIndex = 64780;
+	inline static constexpr unsigned int UISummerFishPlayPageController___c_TypeDefinitionIndex = 85309;
 
 	class UISummerFishPlayPageController___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__51_1()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C590);
-		}
-		static ::System::Action** StaticGet___9__52_0()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C598);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C5A0);
-		}
-		static ::System::Action** StaticGet___9__54_1()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C5A8);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C060);
 		}
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__5_2()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C5B0);
-		}
-		static ::System::Action** StaticGet___9__53_0()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C5B8);
-		}
-		static ::System::Action** StaticGet___9__5_5()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C5C0);
-		}
-		static ::System::Action** StaticGet___9__5_4()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C5C8);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C068);
 		}
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__5_3()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C5D0);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C070);
+		}
+		static ::System::Action** StaticGet___9__54_1()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C078);
+		}
+		static ::System::Action** StaticGet___9__5_5()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C080);
+		}
+		static ::System::Action** StaticGet___9__52_0()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C088);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C090);
 		}
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__54_0()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C5D8);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C098);
+		}
+		static ::System::Action** StaticGet___9__53_0()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C0A0);
+		}
+		static ::System::Action** StaticGet___9__5_4()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UISummerFishPlayPageController___c_TypeDefinitionIndex)->GetStaticField(0x4C0A8);
 		}
 
 		static ::System::Void _cctor()

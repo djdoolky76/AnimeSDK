@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CAMERAMODULEDELAYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10796FD0)
+#define MOLEMOLE_CAMERAMODULEDELAYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13319010)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraModuleDelayData_TypeDefinitionIndex = 47514;
+	inline static constexpr unsigned int CameraModuleDelayData_TypeDefinitionIndex = 39564;
 
 	class CameraModuleDelayData : public ::System::Object
 	{

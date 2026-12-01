@@ -8,12 +8,12 @@ namespace RootMotion::FinalIK { class InteractionTrigger_CharacterPosition; }
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define ROOTMOTION_FINALIK_INTERACTIONTRIGGER_RANGE_ISINRANGE_OFFSET UNITYSDK_OFFSET(0x1FD2C000)
-#define ROOTMOTION_FINALIK_INTERACTIONTRIGGER_RANGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD2C0D0)
+#define ROOTMOTION_FINALIK_INTERACTIONTRIGGER_RANGE_ISINRANGE_OFFSET UNITYSDK_OFFSET(0x2146EA30)
+#define ROOTMOTION_FINALIK_INTERACTIONTRIGGER_RANGE__CTOR_OFFSET UNITYSDK_OFFSET(0x2146EB00)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int InteractionTrigger_Range_TypeDefinitionIndex = 36892;
+	inline static constexpr unsigned int InteractionTrigger_Range_TypeDefinitionIndex = 37780;
 
 	class InteractionTrigger_Range : public ::System::Object
 	{

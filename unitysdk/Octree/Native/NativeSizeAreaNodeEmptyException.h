@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define OCTREE_NATIVE_NATIVESIZEAREANODEEMPTYEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x11B4D540)
+#define OCTREE_NATIVE_NATIVESIZEAREANODEEMPTYEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1B88E310)
 
 namespace Octree::Native
 {
-	inline static constexpr unsigned int NativeSizeAreaNodeEmptyException_TypeDefinitionIndex = 85615;
+	inline static constexpr unsigned int NativeSizeAreaNodeEmptyException_TypeDefinitionIndex = 72451;
 
 	class NativeSizeAreaNodeEmptyException : public ::System::Exception
 	{

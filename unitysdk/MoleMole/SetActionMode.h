@@ -3,29 +3,29 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/Action.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 
-class NBNJNBOMFOJ;
+class MLIENBJJJCM;
 namespace BehaviorDesigner::Runtime { class SharedInt; }
 namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_SETACTIONMODE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x14BC2720)
-#define MOLEMOLE_SETACTIONMODE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14BC2910)
-#define MOLEMOLE_SETACTIONMODE__CTOR_OFFSET UNITYSDK_OFFSET(0x14BC2A80)
-#define MOLEMOLE_SETACTIONMODE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x14BC2B10)
-#define MOLEMOLE_SETACTIONMODE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x14BC2BA0)
+#define MOLEMOLE_SETACTIONMODE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x18D22990)
+#define MOLEMOLE_SETACTIONMODE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x18D22B80)
+#define MOLEMOLE_SETACTIONMODE__CTOR_OFFSET UNITYSDK_OFFSET(0x18D22CF0)
+#define MOLEMOLE_SETACTIONMODE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x18D22D80)
+#define MOLEMOLE_SETACTIONMODE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x18D22E10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SetActionMode_TypeDefinitionIndex = 47515;
+	inline static constexpr unsigned int SetActionMode_TypeDefinitionIndex = 67819;
 
 	class SetActionMode : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::MoleMole::Battle::Entity* ownerEntity; // 0x58
-		::NBNJNBOMFOJ* _levelAIComponent; // 0x60
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x68
-		::BehaviorDesigner::Runtime::SharedInt* storeResult; // 0x70
-		::BehaviorDesigner::Runtime::SharedInt* intValue; // 0x78
+		::BehaviorDesigner::Runtime::SharedInt* intValue; // 0x58
+		::MoleMole::Battle::Entity* ownerEntity; // 0x60
+		::BehaviorDesigner::Runtime::SharedInt* storeResult; // 0x68
+		::MLIENBJJJCM* _levelAIComponent; // 0x70
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x78
 
 		::System::Void _ctor()
 		{

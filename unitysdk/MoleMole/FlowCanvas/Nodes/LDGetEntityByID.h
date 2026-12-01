@@ -3,12 +3,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETENTITYBYID_INVOKE_OFFSET UNITYSDK_OFFSET(0x1B4B0540)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDGETENTITYBYID__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4B06B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETENTITYBYID_INVOKE_OFFSET UNITYSDK_OFFSET(0x13CFB340)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDGETENTITYBYID__CTOR_OFFSET UNITYSDK_OFFSET(0x13CFB4C0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDGetEntityByID_TypeDefinitionIndex = 80791;
+	inline static constexpr unsigned int LDGetEntityByID_TypeDefinitionIndex = 54431;
 
 	class LDGetEntityByID
 	{

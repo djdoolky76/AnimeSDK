@@ -4,7 +4,7 @@
 
 namespace ToolBuddy::ThirdParty::VectorGraphics
 {
-	inline static constexpr unsigned int SVGDocument_MaskData_TypeDefinitionIndex = 31187;
+	inline static constexpr unsigned int SVGDocument_MaskData_TypeDefinitionIndex = 32096;
 
 	struct alignas(4) SVGDocument_MaskData
 	{

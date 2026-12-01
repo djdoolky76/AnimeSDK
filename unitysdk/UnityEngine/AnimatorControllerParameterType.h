@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimatorControllerParameterType_TypeDefinitionIndex = 6627;
+	inline static constexpr unsigned int AnimatorControllerParameterType_TypeDefinitionIndex = 6630;
 
 	enum class AnimatorControllerParameterType : ::System::Int32
 	{

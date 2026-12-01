@@ -5,9 +5,9 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define FRAMEENDREFRESHMANAGER_QUEUEDACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x3657B0)
+#define FRAMEENDREFRESHMANAGER_QUEUEDACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x38E580)
 
-inline static constexpr unsigned int FrameEndRefreshManager_QueuedAction_TypeDefinitionIndex = 90692;
+inline static constexpr unsigned int FrameEndRefreshManager_QueuedAction_TypeDefinitionIndex = 57488;
 
 struct alignas(8) FrameEndRefreshManager_QueuedAction
 {

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIABYSSENTRANCECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x198E7130)
+#define MOLEMOLE_UIABYSSENTRANCECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B459800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssEntranceContext_TypeDefinitionIndex = 54902;
+	inline static constexpr unsigned int UIAbyssEntranceContext_TypeDefinitionIndex = 48189;
 
 	class UIAbyssEntranceContext : public ::MoleMole::UIControllerContextBase
 	{

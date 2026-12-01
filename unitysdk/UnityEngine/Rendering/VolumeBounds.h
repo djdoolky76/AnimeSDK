@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/VolumeBounds_NativeSRP.h"
 
-#define UNITYENGINE_RENDERING_VOLUMEBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D722080)
+#define UNITYENGINE_RENDERING_VOLUMEBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC0C5D0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int VolumeBounds_TypeDefinitionIndex = 26933;
+	inline static constexpr unsigned int VolumeBounds_TypeDefinitionIndex = 27619;
 
 	class VolumeBounds : public ::UnityEngine::NAPRenderPipeline0::VolumeBounds_NativeSRP
 	{

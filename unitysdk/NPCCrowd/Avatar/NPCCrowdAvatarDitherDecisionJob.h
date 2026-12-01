@@ -7,11 +7,11 @@
 
 namespace System { class Object; }
 
-#define NPCCROWD_AVATAR_NPCCROWDAVATARDITHERDECISIONJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x635830)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARDITHERDECISIONJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6D68B0)
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int NPCCrowdAvatarDitherDecisionJob_TypeDefinitionIndex = 59044;
+	inline static constexpr unsigned int NPCCrowdAvatarDitherDecisionJob_TypeDefinitionIndex = 58580;
 
 	struct alignas(8) NPCCrowdAvatarDitherDecisionJob
 	{

@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int IDTSingleton_TypeDefinitionIndex = 28430;
+	inline static constexpr unsigned int IDTSingleton_TypeDefinitionIndex = 29326;
 
 	class IDTSingleton
 	{

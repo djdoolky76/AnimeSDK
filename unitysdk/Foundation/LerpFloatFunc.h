@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_LERPFLOATFUNC_FOUNDATION_ILERPFUNC_SYSTEM_SINGLE__LERP_OFFSET UNITYSDK_OFFSET(0x9AD000)
+#define FOUNDATION_LERPFLOATFUNC_FOUNDATION_ILERPFUNC_SYSTEM_SINGLE__LERP_OFFSET UNITYSDK_OFFSET(0xA32410)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LerpFloatFunc_TypeDefinitionIndex = 8947;
+	inline static constexpr unsigned int LerpFloatFunc_TypeDefinitionIndex = 8869;
 
 	struct alignas(4) LerpFloatFunc
 	{

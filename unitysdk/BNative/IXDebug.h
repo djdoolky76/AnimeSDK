@@ -3,7 +3,7 @@
 
 namespace BNative
 {
-	inline static constexpr unsigned int IXDebug_TypeDefinitionIndex = 75149;
+	inline static constexpr unsigned int IXDebug_TypeDefinitionIndex = 63383;
 
 	class IXDebug
 	{

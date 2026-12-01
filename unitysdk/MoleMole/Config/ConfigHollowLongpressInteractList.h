@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigHollowInteractBase; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWLONGPRESSINTERACTLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA2E6D0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWLONGPRESSINTERACTLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4D94F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowLongpressInteractList_TypeDefinitionIndex = 49942;
+	inline static constexpr unsigned int ConfigHollowLongpressInteractList_TypeDefinitionIndex = 47608;
 
 	class ConfigHollowLongpressInteractList : public ::System::Object
 	{

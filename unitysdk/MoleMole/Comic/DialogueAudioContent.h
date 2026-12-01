@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_COMIC_DIALOGUEAUDIOCONTENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCBB0F0)
+#define MOLEMOLE_COMIC_DIALOGUEAUDIOCONTENT__CTOR_OFFSET UNITYSDK_OFFSET(0x213F94C0)
 
 namespace MoleMole::Comic
 {
-	inline static constexpr unsigned int DialogueAudioContent_TypeDefinitionIndex = 32227;
+	inline static constexpr unsigned int DialogueAudioContent_TypeDefinitionIndex = 33135;
 
 	class DialogueAudioContent : public ::System::Object
 	{

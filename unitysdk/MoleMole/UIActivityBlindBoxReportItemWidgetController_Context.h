@@ -4,17 +4,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIACTIVITYBLINDBOXREPORTITEMWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13A1A3C0)
+#define MOLEMOLE_UIACTIVITYBLINDBOXREPORTITEMWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1868E9B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBlindBoxReportItemWidgetController_Context_TypeDefinitionIndex = 72854;
+	inline static constexpr unsigned int UIActivityBlindBoxReportItemWidgetController_Context_TypeDefinitionIndex = 65106;
 
 	class UIActivityBlindBoxReportItemWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* InfoTitleKey; // 0x28
-		::System::String* InfoIcon; // 0x30
+		::System::String* InfoIcon; // 0x28
+		::System::String* InfoTitleKey; // 0x30
 		::System::Int32 InfoNum; // 0x38
 
 		::System::Void _ctor()

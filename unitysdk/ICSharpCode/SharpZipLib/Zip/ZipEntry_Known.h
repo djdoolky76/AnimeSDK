@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int ZipEntry_Known_TypeDefinitionIndex = 6860;
+	inline static constexpr unsigned int ZipEntry_Known_TypeDefinitionIndex = 6863;
 
 	enum class ZipEntry_Known : ::System::Byte
 	{

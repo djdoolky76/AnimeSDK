@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
 
-#define MOLEMOLE_CONFIG_CONFIGSTEALTHMONSTER__CTOR_OFFSET UNITYSDK_OFFSET(0x190A7F60)
+#define MOLEMOLE_CONFIG_CONFIGSTEALTHMONSTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8933D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigStealthMonster_TypeDefinitionIndex = 54462;
+	inline static constexpr unsigned int ConfigStealthMonster_TypeDefinitionIndex = 57572;
 
 	class ConfigStealthMonster : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUIImageNumberWithKUnity_NumRandomType_TypeDefinitionIndex = 83613;
+	inline static constexpr unsigned int MonoUIImageNumberWithKUnity_NumRandomType_TypeDefinitionIndex = 92251;
 
 	enum class MonoUIImageNumberWithKUnity_NumRandomType : ::System::Int32
 	{

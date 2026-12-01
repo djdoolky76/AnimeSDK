@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIACTIVITYDETECTIVEMISSIONROWWIDGETCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19D1B9A0)
-#define MOLEMOLE_UIACTIVITYDETECTIVEMISSIONROWWIDGETCONTROLLER___C__DISPLAYCLASS16_0__TRACKQUESTTHENTELEPORT_B__0_OFFSET UNITYSDK_OFFSET(0x19D1B9B0)
+#define MOLEMOLE_UIACTIVITYDETECTIVEMISSIONROWWIDGETCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA3E160)
+#define MOLEMOLE_UIACTIVITYDETECTIVEMISSIONROWWIDGETCONTROLLER___C__DISPLAYCLASS16_0__TRACKQUESTTHENTELEPORT_B__0_OFFSET UNITYSDK_OFFSET(0x1CA3E170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityDetectiveMissionRowWidgetController___c__DisplayClass16_0_TypeDefinitionIndex = 73116;
+	inline static constexpr unsigned int UIActivityDetectiveMissionRowWidgetController___c__DisplayClass16_0_TypeDefinitionIndex = 65320;
 
 	class UIActivityDetectiveMissionRowWidgetController___c__DisplayClass16_0 : public ::System::Object
 	{

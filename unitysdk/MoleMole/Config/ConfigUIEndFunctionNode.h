@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGUIENDFUNCTIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6DC6C0)
+#define MOLEMOLE_CONFIG_CONFIGUIENDFUNCTIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA53920)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigUIEndFunctionNode_TypeDefinitionIndex = 42109;
+	inline static constexpr unsigned int ConfigUIEndFunctionNode_TypeDefinitionIndex = 49378;
 
 	class ConfigUIEndFunctionNode : public ::MoleMole::Config::ConfigUIBaseFunctionNode
 	{

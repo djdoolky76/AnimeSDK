@@ -5,29 +5,29 @@
 #include "unitysdk/MoleMole/AICompareType.h"
 #include "unitysdk/MoleMole/AITargetType.h"
 
-class CAPAFILOMGC;
-class HJDNNLKBHBA;
+class MKPBONFLAJL;
+class ODOCOHDEKDM;
 namespace MoleMole { class SharedGameEntity; }
 
-#define MOLEMOLE_COMPAREHP_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x11A55590)
-#define MOLEMOLE_COMPAREHP_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x11A557C0)
-#define MOLEMOLE_COMPAREHP__CTOR_OFFSET UNITYSDK_OFFSET(0x11A55B10)
-#define MOLEMOLE_COMPAREHP___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x11A55BA0)
-#define MOLEMOLE_COMPAREHP___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x11A55C30)
+#define MOLEMOLE_COMPAREHP_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x12354E50)
+#define MOLEMOLE_COMPAREHP_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x12355080)
+#define MOLEMOLE_COMPAREHP__CTOR_OFFSET UNITYSDK_OFFSET(0x123553D0)
+#define MOLEMOLE_COMPAREHP___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x12355460)
+#define MOLEMOLE_COMPAREHP___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x123554F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CompareHP_TypeDefinitionIndex = 48362;
+	inline static constexpr unsigned int CompareHP_TypeDefinitionIndex = 60600;
 
 	class CompareHP : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{
 	public:
-		::HJDNNLKBHBA* dataComponent; // 0x50
-		::CAPAFILOMGC* attackTargetComponent; // 0x58
+		::MKPBONFLAJL* attackTargetComponent; // 0x50
+		::ODOCOHDEKDM* dataComponent; // 0x58
 		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x60
 		::MoleMole::AITargetType TargetType; // 0x68
-		::System::Single TargetHPPercent; // 0x6C
-		::MoleMole::AICompareType CompareType; // 0x70
+		::MoleMole::AICompareType CompareType; // 0x6C
+		::System::Single TargetHPPercent; // 0x70
 
 		::System::Void _ctor()
 		{

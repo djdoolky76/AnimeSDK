@@ -3,13 +3,13 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDQueryEntityProperty_QueriedBaseProperty_TypeDefinitionIndex = 82806;
+	inline static constexpr unsigned int LDQueryEntityProperty_QueriedBaseProperty_TypeDefinitionIndex = 40906;
 
 	enum class LDQueryEntityProperty_QueriedBaseProperty : ::System::Int32
 	{
-		CurSP = 7,
-		CurHP = 0,
 		MaxHP = 1,
+		CurSP = 7,
 		MaxSP = 8,
+		CurHP = 0,
 	};
 }

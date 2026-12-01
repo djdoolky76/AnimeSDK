@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LGLPGGLOHDO.h"
+#include "unitysdk/MGJDOCJNBPF.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/MoleMole/Config/RuntimePolygonBound.h"
 #include "unitysdk/UnityEngine/Color.h"
@@ -15,65 +15,65 @@ namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ADNFCFDCMDF_OFFSET UNITYSDK_OFFSET(0x146A1A10)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_AJNEBCAFACH_OFFSET UNITYSDK_OFFSET(0x146A1AC0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_APNGLCBFEOC_OFFSET UNITYSDK_OFFSET(0x146A2CE0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_CLLFMPAPEME_OFFSET UNITYSDK_OFFSET(0x146A2EE0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_CLMBAGNMBEK_OFFSET UNITYSDK_OFFSET(0x146A21E0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_DJCNIJGGKDI_OFFSET UNITYSDK_OFFSET(0x146A4010)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_FGDHEIJNPFF_OFFSET UNITYSDK_OFFSET(0x146A2010)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_HDJAOMKJAIC_1_OFFSET UNITYSDK_OFFSET(0x146A3F40)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_HDJAOMKJAIC_OFFSET UNITYSDK_OFFSET(0x146A3EE0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_HECGPAAPNBO_OFFSET UNITYSDK_OFFSET(0x146A1F00)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ICGHIJHGGHE_OFFSET UNITYSDK_OFFSET(0x146A17B0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_IDKDIHEBKEJ_OFFSET UNITYSDK_OFFSET(0x146A2C70)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_IGNJOGIKNLP_OFFSET UNITYSDK_OFFSET(0x146A0DC0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_INHHBCOAMOA_OFFSET UNITYSDK_OFFSET(0x146A3D40)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_IOCMEGENEED_OFFSET UNITYSDK_OFFSET(0x146A3C80)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_JGDBMDAJMNC_OFFSET UNITYSDK_OFFSET(0x1469FBF0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KDIGIGKCPMI_OFFSET UNITYSDK_OFFSET(0x146A2A40)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_LCGJKKJIJEJ_OFFSET UNITYSDK_OFFSET(0x1469FF30)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_MCBOCKAGKHH_OFFSET UNITYSDK_OFFSET(0x146A1580)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_MLENBIADKCD_OFFSET UNITYSDK_OFFSET(0x146A2F70)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_MPPMAKOBDIO_OFFSET UNITYSDK_OFFSET(0x146A2110)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_OBNKBAGFDJN_OFFSET UNITYSDK_OFFSET(0x146A0700)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x146A0650)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ONSUBMITPOLYGON_OFFSET UNITYSDK_OFFSET(0x1469F7C0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_PENAABAABML_OFFSET UNITYSDK_OFFSET(0x146A29D0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_PFJCKCKKNPG_OFFSET UNITYSDK_OFFSET(0x146A1CB0)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_PKNJCOICMBG_OFFSET UNITYSDK_OFFSET(0x146A3570)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_POBMNPCECJO_OFFSET UNITYSDK_OFFSET(0x146A0920)
-#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x146A06A0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_AGFAKPNGJHN_OFFSET UNITYSDK_OFFSET(0x164BD1E0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ALGMNGFNAHC_OFFSET UNITYSDK_OFFSET(0x164BD5E0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_BDNFIOBKJJI_OFFSET UNITYSDK_OFFSET(0x164BCF20)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_CACGGIFMKNP_OFFSET UNITYSDK_OFFSET(0x164BC530)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_CBANKFJKOOB_OFFSET UNITYSDK_OFFSET(0x164BE1B0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_DBEOOMLKHJB_OFFSET UNITYSDK_OFFSET(0x164BE380)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_DKCOKCMJMNA_1_OFFSET UNITYSDK_OFFSET(0x164BE320)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_DKCOKCMJMNA_OFFSET UNITYSDK_OFFSET(0x164BD2F0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_DPPNENFJCFC_OFFSET UNITYSDK_OFFSET(0x164BBA20)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_FJOONNJECLB_OFFSET UNITYSDK_OFFSET(0x164BE260)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_FKNIHEBAIEG_OFFSET UNITYSDK_OFFSET(0x164BD170)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_GIMPLCDKOCF_OFFSET UNITYSDK_OFFSET(0x164BBD60)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_HIHEMOGAKFC_OFFSET UNITYSDK_OFFSET(0x164BCD80)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_HKGHPCBBDBB_OFFSET UNITYSDK_OFFSET(0x164BD910)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_IKIDACGFIIE_OFFSET UNITYSDK_OFFSET(0x164BC5C0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_IOHKPPCEGNN_OFFSET UNITYSDK_OFFSET(0x164BEF10)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KADEEEEDNNN_OFFSET UNITYSDK_OFFSET(0x164BE5E0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KAOGNOEICJF_OFFSET UNITYSDK_OFFSET(0x164BDAA0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KCHGGAAAKJI_OFFSET UNITYSDK_OFFSET(0x164BEE40)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KLDEDHCHKAN_OFFSET UNITYSDK_OFFSET(0x164BF5E0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KLGBBEBOOHD_OFFSET UNITYSDK_OFFSET(0x164BF7D0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_LIGGBEENNLG_OFFSET UNITYSDK_OFFSET(0x164BF3B0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_LPKEDHFMIFK_OFFSET UNITYSDK_OFFSET(0x164BD810)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_MIICMFJCBDO_OFFSET UNITYSDK_OFFSET(0x164BFDD0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_NJEFGFGCDBK_OFFSET UNITYSDK_OFFSET(0x164BE650)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_OMNLOLKABBM_OFFSET UNITYSDK_OFFSET(0x164BD3C0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x164BC480)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ONSUBMITPOLYGON_OFFSET UNITYSDK_OFFSET(0x164BB5F0)
+#define MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x164BC4D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int NapLevel_MiasmaSprayerMeshGenerator_TypeDefinitionIndex = 70041;
+	inline static constexpr unsigned int NapLevel_MiasmaSprayerMeshGenerator_TypeDefinitionIndex = 90490;
 
 	class NapLevel_MiasmaSprayerMeshGenerator : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		// static const ::System::Single PHGIFJBOGPB; // 0x0
-		// static const ::System::Int32 NPAPDLIJLDH = 0x20; // 0x0
+		// static const ::System::Single IFLHOFLKMKI; // 0x0
+		// static const ::System::Int32 PIOIMFKNOEM = 0x20; // 0x0
 		::UnityEngine::MeshRenderer* m_TargetMeshRenderer; // 0x18
 		::UnityEngine::MeshFilter* m_TargetMeshFilter; // 0x20
-		::LGLPGGLOHDO _uvMode; // 0x28
+		::MGJDOCJNBPF _uvMode; // 0x28
 		::System::Single _planarTilingSize; // 0x2C
 		::System::Boolean _enableEdgeTransition; // 0x30
 		::System::Byte _padding0[0x3];
 		::System::Single _edgeTransitionDistance; // 0x34
 		::System::Single _heightOffset; // 0x38
 		::System::Byte _padding1[0x4];
-		::UnityEngine::Mesh* BFDOGKGJIAP; // 0x40
-		::UnityEngine::Material* OIJKKAAIBAJ; // 0x48
+		::UnityEngine::Mesh* LDAJEKDBMDI; // 0x40
+		::UnityEngine::Material* IHADGJMECDH; // 0x48
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnSubmitPolygon(::System::String* PLAAMNBJHFN, ::System::Collections::Generic::List_1<::MoleMole::Config::RuntimePolygonBound>* JLKFFJEIMAP, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* HPMOIAMHPLC)
+		::System::Void OnSubmitPolygon(::System::String* OMEOABGJECN, ::System::Collections::Generic::List_1<::MoleMole::Config::RuntimePolygonBound>* DCDAEDBCLHE, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* PDAMCMNOAGO)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Collections::Generic::List_1<::MoleMole::Config::RuntimePolygonBound>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ONSUBMITPOLYGON_OFFSET))(this, PLAAMNBJHFN, JLKFFJEIMAP, HPMOIAMHPLC);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Collections::Generic::List_1<::MoleMole::Config::RuntimePolygonBound>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ONSUBMITPOLYGON_OFFSET))(this, OMEOABGJECN, DCDAEDBCLHE, PDAMCMNOAGO);
 		}
 
 		::System::Void OnDestroy()
@@ -81,134 +81,134 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ONDESTROY_OFFSET))(this);
 		}
 
-		static ::System::Void OBNKBAGFDJN(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* FBBKCBCPNDM, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* GAJHHPOMOBF, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CHPCHCGAFIN)
+		static ::System::Boolean CACGGIFMKNP(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JLKJKFJNEFP, ::System::Single BBDMNCGNJMI, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*& DJEFDKOCEKG)
 		{
-			return ((::System::Void(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_OBNKBAGFDJN_OFFSET))(FBBKCBCPNDM, GAJHHPOMOBF, CHPCHCGAFIN);
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Single, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_CACGGIFMKNP_OFFSET))(JLKJKFJNEFP, BBDMNCGNJMI, DJEFDKOCEKG);
 		}
 
-		::System::Void POBMNPCECJO(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CELGKCKLPJC, ::UnityEngine::Vector3 EIIDOADGOIF, ::UnityEngine::Quaternion BFBELMDIAHI, ::UnityEngine::Vector3 AAFIKENFLAL, ::System::Single KGHNBNOMMJI, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* DDCMDFBCOCJ, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* AGLPILADKGJ, ::System::Collections::Generic::List_1<::UnityEngine::Color>* COEABFOGOBI)
+		static ::System::Boolean BDNFIOBKJJI(::UnityEngine::Vector2 JOMFADIEDAC, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* EHKOCMBIHDB, ::System::Boolean DGCOCAKKFAC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::UnityEngine::Vector3, ::System::Single, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::UnityEngine::Color>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_POBMNPCECJO_OFFSET))(this, CELGKCKLPJC, EIIDOADGOIF, BFBELMDIAHI, AAFIKENFLAL, KGHNBNOMMJI, DDCMDFBCOCJ, AGLPILADKGJ, COEABFOGOBI);
+			return ((::System::Boolean(*)(::UnityEngine::Vector2, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_BDNFIOBKJJI_OFFSET))(JOMFADIEDAC, EHKOCMBIHDB, DGCOCAKKFAC);
 		}
 
-		::System::Void JGDBMDAJMNC()
+		static ::System::Single AGFAKPNGJHN(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JLKJKFJNEFP)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_JGDBMDAJMNC_OFFSET))(this);
+			return ((::System::Single(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_AGFAKPNGJHN_OFFSET))(JLKJKFJNEFP);
 		}
 
-		static ::System::Boolean IGNJOGIKNLP(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CELGKCKLPJC, ::System::Single BDEDDEGJFKL, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*& JFMLEBOIEIC)
+		::System::Void DKCOKCMJMNA(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CLALMNEEBGB, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* LIKFAJIIGCF, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* MIFOCELLOJG)
 		{
-			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Single, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_IGNJOGIKNLP_OFFSET))(CELGKCKLPJC, BDEDDEGJFKL, JFMLEBOIEIC);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_DKCOKCMJMNA_OFFSET))(this, CLALMNEEBGB, LIKFAJIIGCF, MIFOCELLOJG);
 		}
 
-		static ::System::Single HECGPAAPNBO(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CELGKCKLPJC)
+		::System::Void KAOGNOEICJF(::MoleMole::Config::RuntimePolygonBound MBCHHDDHAPB, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* KDPCCJHCFBN, ::System::Collections::Generic::List_1<::System::Int32>* CAJPFLHMIDA, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* MIFOCELLOJG, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* PACKLOHGAID, ::System::Collections::Generic::List_1<::UnityEngine::Color>* AFGPPFLKLIH)
 		{
-			return ((::System::Single(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_HECGPAAPNBO_OFFSET))(CELGKCKLPJC);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::RuntimePolygonBound, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::System::Int32>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::UnityEngine::Color>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KAOGNOEICJF_OFFSET))(this, MBCHHDDHAPB, KDPCCJHCFBN, CAJPFLHMIDA, MIFOCELLOJG, PACKLOHGAID, AFGPPFLKLIH);
 		}
 
-		::System::Void FGDHEIJNPFF(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CELGKCKLPJC, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CHPCHCGAFIN)
+		static ::System::Void HKGHPCBBDBB(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JLKJKFJNEFP, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* MIFOCELLOJG)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_FGDHEIJNPFF_OFFSET))(this, CELGKCKLPJC, CHPCHCGAFIN);
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_HKGHPCBBDBB_OFFSET))(JLKJKFJNEFP, MIFOCELLOJG);
 		}
 
-		static ::System::Boolean MPPMAKOBDIO(::UnityEngine::Vector2 JNDDJMAHNAI, ::UnityEngine::Vector2 EJCBEJMGFAJ, ::UnityEngine::Vector2 EBFCACIEKBC)
+		static ::System::Boolean DBEOOMLKHJB(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JLKJKFJNEFP)
 		{
-			return ((::System::Boolean(*)(::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_MPPMAKOBDIO_OFFSET))(JNDDJMAHNAI, EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_DBEOOMLKHJB_OFFSET))(JLKJKFJNEFP);
 		}
 
-		static ::System::Boolean CLMBAGNMBEK(::UnityEngine::Vector2 OJEAHHBCAAN, ::UnityEngine::Vector2 EEBGKAHLFNO, ::UnityEngine::Vector2 JJGPBPEDLNO, ::UnityEngine::Vector2 IJFHKDLHBMH)
+		static ::System::Boolean NJEFGFGCDBK(::UnityEngine::Vector2 DNMHFBILLNE, ::UnityEngine::Vector2 BGADJDPAGCC, ::UnityEngine::Vector2 LHFJODFGMJJ, ::UnityEngine::Vector2 JDHDJJMFKFM)
 		{
-			return ((::System::Boolean(*)(::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_CLMBAGNMBEK_OFFSET))(OJEAHHBCAAN, EEBGKAHLFNO, JJGPBPEDLNO, IJFHKDLHBMH);
+			return ((::System::Boolean(*)(::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_NJEFGFGCDBK_OFFSET))(DNMHFBILLNE, BGADJDPAGCC, LHFJODFGMJJ, JDHDJJMFKFM);
 		}
 
-		static ::System::Void KDIGIGKCPMI(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* FBBKCBCPNDM, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* GAJHHPOMOBF, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CHPCHCGAFIN)
+		static ::System::Single CBANKFJKOOB(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* PCHMIDIIEPM)
 		{
-			return ((::System::Void(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KDIGIGKCPMI_OFFSET))(FBBKCBCPNDM, GAJHHPOMOBF, CHPCHCGAFIN);
+			return ((::System::Single(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_CBANKFJKOOB_OFFSET))(PCHMIDIIEPM);
 		}
 
-		static ::System::Boolean ICGHIJHGGHE(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CELGKCKLPJC)
+		::System::Void IOHKPPCEGNN(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JLKJKFJNEFP, ::UnityEngine::Vector3 JFAIHMOFIDD, ::UnityEngine::Quaternion GPFCLIJHAMB, ::UnityEngine::Vector3 KBNEJNCPEOK, ::System::Single INEFLHAIBOH, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* KDPCCJHCFBN, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* PACKLOHGAID, ::System::Collections::Generic::List_1<::UnityEngine::Color>* AFGPPFLKLIH)
 		{
-			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ICGHIJHGGHE_OFFSET))(CELGKCKLPJC);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::UnityEngine::Vector3, ::System::Single, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::UnityEngine::Color>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_IOHKPPCEGNN_OFFSET))(this, JLKJKFJNEFP, JFAIHMOFIDD, GPFCLIJHAMB, KBNEJNCPEOK, INEFLHAIBOH, KDPCCJHCFBN, PACKLOHGAID, AFGPPFLKLIH);
 		}
 
-		::System::Void APNGLCBFEOC(::MoleMole::Config::RuntimePolygonBound PLKKOIKIMMA, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* DDCMDFBCOCJ, ::System::Collections::Generic::List_1<::System::Int32>* JOLIICIAMBF, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CHPCHCGAFIN, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* AGLPILADKGJ, ::System::Collections::Generic::List_1<::UnityEngine::Color>* COEABFOGOBI)
+		static ::System::Boolean IKIDACGFIIE(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JLKJKFJNEFP, ::System::Single BBDMNCGNJMI, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*& DJEFDKOCEKG)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::RuntimePolygonBound, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::System::Int32>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::UnityEngine::Color>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_APNGLCBFEOC_OFFSET))(this, PLKKOIKIMMA, DDCMDFBCOCJ, JOLIICIAMBF, CHPCHCGAFIN, AGLPILADKGJ, COEABFOGOBI);
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Single, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_IKIDACGFIIE_OFFSET))(JLKJKFJNEFP, BBDMNCGNJMI, DJEFDKOCEKG);
 		}
 
-		static ::System::Boolean MCBOCKAGKHH(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CELGKCKLPJC)
+		::System::Void KLGBBEBOOHD(::MoleMole::Config::RuntimePolygonBound MBCHHDDHAPB, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* DJEFDKOCEKG, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* KDPCCJHCFBN, ::System::Collections::Generic::List_1<::System::Int32>* CAJPFLHMIDA, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* MIFOCELLOJG, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* PACKLOHGAID, ::System::Collections::Generic::List_1<::UnityEngine::Color>* AFGPPFLKLIH)
 		{
-			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_MCBOCKAGKHH_OFFSET))(CELGKCKLPJC);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::RuntimePolygonBound, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::System::Int32>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::UnityEngine::Color>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KLGBBEBOOHD_OFFSET))(this, MBCHHDDHAPB, DJEFDKOCEKG, KDPCCJHCFBN, CAJPFLHMIDA, MIFOCELLOJG, PACKLOHGAID, AFGPPFLKLIH);
 		}
 
-		static ::System::Void IOCMEGENEED(::System::Collections::Generic::List_1<::System::Int32>* JOLIICIAMBF, ::System::Int32 EJCBEJMGFAJ, ::System::Int32 EBFCACIEKBC, ::System::Int32 CBLGCIFLMKL, ::System::Boolean IKIAINGDFMJ)
+		static ::System::Single FKNIHEBAIEG(::UnityEngine::Vector2 PCFDCCAFEGO, ::UnityEngine::Vector2 MDIDIAOPKEI)
 		{
-			return ((::System::Void(*)(::System::Collections::Generic::List_1<::System::Int32>*, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_IOCMEGENEED_OFFSET))(JOLIICIAMBF, EJCBEJMGFAJ, EBFCACIEKBC, CBLGCIFLMKL, IKIAINGDFMJ);
+			return ((::System::Single(*)(::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_FKNIHEBAIEG_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 
-		static ::System::Boolean PFJCKCKKNPG(::UnityEngine::Vector2 OPMPKFEHOBM, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* ICCPGFIBMBD, ::System::Boolean IKIAINGDFMJ)
+		::System::Void MIICMFJCBDO(::MoleMole::Config::RuntimePolygonBound MBCHHDDHAPB, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* KDPCCJHCFBN, ::System::Collections::Generic::List_1<::System::Int32>* CAJPFLHMIDA, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* MIFOCELLOJG, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* PACKLOHGAID, ::System::Collections::Generic::List_1<::UnityEngine::Color>* AFGPPFLKLIH)
 		{
-			return ((::System::Boolean(*)(::UnityEngine::Vector2, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_PFJCKCKKNPG_OFFSET))(OPMPKFEHOBM, ICCPGFIBMBD, IKIAINGDFMJ);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::RuntimePolygonBound, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::System::Int32>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::UnityEngine::Color>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_MIICMFJCBDO_OFFSET))(this, MBCHHDDHAPB, KDPCCJHCFBN, CAJPFLHMIDA, MIFOCELLOJG, PACKLOHGAID, AFGPPFLKLIH);
 		}
 
-		static ::System::Boolean CLLFMPAPEME(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CELGKCKLPJC, ::System::Single BDEDDEGJFKL, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*& JFMLEBOIEIC)
+		static ::System::Void ALGMNGFNAHC(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CLALMNEEBGB, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* LIKFAJIIGCF, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* MIFOCELLOJG)
 		{
-			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Single, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_CLLFMPAPEME_OFFSET))(CELGKCKLPJC, BDEDDEGJFKL, JFMLEBOIEIC);
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ALGMNGFNAHC_OFFSET))(CLALMNEEBGB, LIKFAJIIGCF, MIFOCELLOJG);
 		}
 
-		::System::Void HDJAOMKJAIC(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CELGKCKLPJC, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CHPCHCGAFIN)
+		::System::Void LPKEDHFMIFK(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JLKJKFJNEFP, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* MIFOCELLOJG)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_HDJAOMKJAIC_OFFSET))(this, CELGKCKLPJC, CHPCHCGAFIN);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_LPKEDHFMIFK_OFFSET))(this, JLKJKFJNEFP, MIFOCELLOJG);
 		}
 
-		static ::System::Boolean AJNEBCAFACH(::UnityEngine::Vector2 FEEFJKNGPAD, ::UnityEngine::Vector2 EJKCCEHMDDO, ::UnityEngine::Vector2 BAFOIFLFFPH, ::UnityEngine::Vector2 HHNBDNMLOCD, ::UnityEngine::Vector2& GPPDFABNGMG)
+		static ::System::Boolean HIHEMOGAKFC(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JLKJKFJNEFP, ::System::Single BBDMNCGNJMI, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*& DJEFDKOCEKG)
 		{
-			return ((::System::Boolean(*)(::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2&))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_AJNEBCAFACH_OFFSET))(FEEFJKNGPAD, EJKCCEHMDDO, BAFOIFLFFPH, HHNBDNMLOCD, GPPDFABNGMG);
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Single, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_HIHEMOGAKFC_OFFSET))(JLKJKFJNEFP, BBDMNCGNJMI, DJEFDKOCEKG);
 		}
 
-		static ::System::Single PENAABAABML(::UnityEngine::Vector2 EJCBEJMGFAJ, ::UnityEngine::Vector2 EBFCACIEKBC)
+		static ::System::Boolean LIGGBEENNLG(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JLKJKFJNEFP)
 		{
-			return ((::System::Single(*)(::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_PENAABAABML_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_LIGGBEENNLG_OFFSET))(JLKJKFJNEFP);
 		}
 
-		static ::System::Void DJCNIJGGKDI(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CELGKCKLPJC, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CHPCHCGAFIN)
+		static ::System::Void FJOONNJECLB(::System::Collections::Generic::List_1<::System::Int32>* CAJPFLHMIDA, ::System::Int32 PCFDCCAFEGO, ::System::Int32 MDIDIAOPKEI, ::System::Int32 GOPGFMPGLAA, ::System::Boolean DGCOCAKKFAC)
 		{
-			return ((::System::Void(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_DJCNIJGGKDI_OFFSET))(CELGKCKLPJC, CHPCHCGAFIN);
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::System::Int32>*, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_FJOONNJECLB_OFFSET))(CAJPFLHMIDA, PCFDCCAFEGO, MDIDIAOPKEI, GOPGFMPGLAA, DGCOCAKKFAC);
 		}
 
-		static ::System::Single ADNFCFDCMDF(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* KPBGFGOPMJJ)
+		::System::Void DPPNENFJCFC()
 		{
-			return ((::System::Single(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_ADNFCFDCMDF_OFFSET))(KPBGFGOPMJJ);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_DPPNENFJCFC_OFFSET))(this);
 		}
 
-		static ::System::Boolean IDKDIHEBKEJ(::System::Int32 EJCBEJMGFAJ, ::System::Int32 EBFCACIEKBC, ::System::Int32 JHFKDGBCOBA)
+		::System::Void DKCOKCMJMNA_1(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JLKJKFJNEFP, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* MIFOCELLOJG)
 		{
-			return ((::System::Boolean(*)(::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_IDKDIHEBKEJ_OFFSET))(EJCBEJMGFAJ, EBFCACIEKBC, JHFKDGBCOBA);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_DKCOKCMJMNA_1_OFFSET))(this, JLKJKFJNEFP, MIFOCELLOJG);
 		}
 
-		::UnityEngine::Mesh* LCGJKKJIJEJ(::System::Collections::Generic::List_1<::MoleMole::Config::RuntimePolygonBound>* GFCPEGNMKFC, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* HPMOIAMHPLC)
+		static ::System::Void OMNLOLKABBM(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CLALMNEEBGB, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* LIKFAJIIGCF, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* MIFOCELLOJG)
 		{
-			return ((::UnityEngine::Mesh*(*)(::PVOID, ::System::Collections::Generic::List_1<::MoleMole::Config::RuntimePolygonBound>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_LCGJKKJIJEJ_OFFSET))(this, GFCPEGNMKFC, HPMOIAMHPLC);
+			return ((::System::Void(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_OMNLOLKABBM_OFFSET))(CLALMNEEBGB, LIKFAJIIGCF, MIFOCELLOJG);
 		}
 
-		::System::Void HDJAOMKJAIC_1(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* FBBKCBCPNDM, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* GAJHHPOMOBF, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CHPCHCGAFIN)
+		static ::System::Boolean KLDEDHCHKAN(::UnityEngine::Vector2 EOLLJIGDALM, ::UnityEngine::Vector2 EKICHNLDCDO, ::UnityEngine::Vector2 CIIAJDPDHHP, ::UnityEngine::Vector2 LJKCEADADOK, ::UnityEngine::Vector2& HLBJKEBCNFK)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_HDJAOMKJAIC_1_OFFSET))(this, FBBKCBCPNDM, GAJHHPOMOBF, CHPCHCGAFIN);
+			return ((::System::Boolean(*)(::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2&))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KLDEDHCHKAN_OFFSET))(EOLLJIGDALM, EKICHNLDCDO, CIIAJDPDHHP, LJKCEADADOK, HLBJKEBCNFK);
 		}
 
-		::System::Void PKNJCOICMBG(::MoleMole::Config::RuntimePolygonBound PLKKOIKIMMA, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* DDCMDFBCOCJ, ::System::Collections::Generic::List_1<::System::Int32>* JOLIICIAMBF, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CHPCHCGAFIN, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* AGLPILADKGJ, ::System::Collections::Generic::List_1<::UnityEngine::Color>* COEABFOGOBI)
+		static ::System::Boolean KADEEEEDNNN(::System::Int32 PCFDCCAFEGO, ::System::Int32 MDIDIAOPKEI, ::System::Int32 GFFMHPMPOKP)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::RuntimePolygonBound, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::System::Int32>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::UnityEngine::Color>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_PKNJCOICMBG_OFFSET))(this, PLKKOIKIMMA, DDCMDFBCOCJ, JOLIICIAMBF, CHPCHCGAFIN, AGLPILADKGJ, COEABFOGOBI);
+			return ((::System::Boolean(*)(::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KADEEEEDNNN_OFFSET))(PCFDCCAFEGO, MDIDIAOPKEI, GFFMHPMPOKP);
 		}
 
-		::System::Void MLENBIADKCD(::MoleMole::Config::RuntimePolygonBound PLKKOIKIMMA, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* JFMLEBOIEIC, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* DDCMDFBCOCJ, ::System::Collections::Generic::List_1<::System::Int32>* JOLIICIAMBF, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CHPCHCGAFIN, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* AGLPILADKGJ, ::System::Collections::Generic::List_1<::UnityEngine::Color>* COEABFOGOBI)
+		static ::System::Boolean KCHGGAAAKJI(::UnityEngine::Vector2 LIAKPCCGNHN, ::UnityEngine::Vector2 PCFDCCAFEGO, ::UnityEngine::Vector2 MDIDIAOPKEI)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Config::RuntimePolygonBound, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::System::Int32>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*, ::System::Collections::Generic::List_1<::UnityEngine::Color>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_MLENBIADKCD_OFFSET))(this, PLKKOIKIMMA, JFMLEBOIEIC, DDCMDFBCOCJ, JOLIICIAMBF, CHPCHCGAFIN, AGLPILADKGJ, COEABFOGOBI);
+			return ((::System::Boolean(*)(::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_KCHGGAAAKJI_OFFSET))(LIAKPCCGNHN, PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 
-		static ::System::Boolean INHHBCOAMOA(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* CELGKCKLPJC, ::System::Single BDEDDEGJFKL, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*& JFMLEBOIEIC)
+		::UnityEngine::Mesh* GIMPLCDKOCF(::System::Collections::Generic::List_1<::MoleMole::Config::RuntimePolygonBound>* HGMCEMFJDLC, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>* PDAMCMNOAGO)
 		{
-			return ((::System::Boolean(*)(::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Single, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*&))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_INHHBCOAMOA_OFFSET))(CELGKCKLPJC, BDEDDEGJFKL, JFMLEBOIEIC);
+			return ((::UnityEngine::Mesh*(*)(::PVOID, ::System::Collections::Generic::List_1<::MoleMole::Config::RuntimePolygonBound>*, ::System::Collections::Generic::List_1<::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + MOLEMOLE_NAPLEVEL_MIASMASPRAYERMESHGENERATOR_GIMPLCDKOCF_OFFSET))(this, HGMCEMFJDLC, PDAMCMNOAGO);
 		}
 	};
 }

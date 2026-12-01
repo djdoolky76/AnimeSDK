@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int ListExtension_TypeDefinitionIndex = 37641;
+	inline static constexpr unsigned int ListExtension_TypeDefinitionIndex = 38533;
 
 	class ListExtension : public ::System::Object
 	{

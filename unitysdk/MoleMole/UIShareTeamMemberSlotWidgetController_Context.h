@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class EPAPNDIDBOK;
-class JIFOIGOOCII;
+class BOMPEPPEDPA;
+class KDBMKGPODEA;
 
-#define MOLEMOLE_UISHARETEAMMEMBERSLOTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16902990)
+#define MOLEMOLE_UISHARETEAMMEMBERSLOTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A06DF70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIShareTeamMemberSlotWidgetController_Context_TypeDefinitionIndex = 79461;
+	inline static constexpr unsigned int UIShareTeamMemberSlotWidgetController_Context_TypeDefinitionIndex = 80469;
 
 	class UIShareTeamMemberSlotWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JIFOIGOOCII* Buddy; // 0x28
-		::EPAPNDIDBOK* Avatar; // 0x30
+		::BOMPEPPEDPA* Avatar; // 0x28
+		::KDBMKGPODEA* Buddy; // 0x30
 		::System::Boolean IsAvatar; // 0x38
 		::System::Boolean IsEmpty; // 0x39
 

@@ -15,12 +15,12 @@ namespace MoleMole::Cameras { class DelayBlenderSettings; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CAMERAMODULEAVATARDATACONFIG_INNERINIT_OFFSET UNITYSDK_OFFSET(0x1921C440)
-#define MOLEMOLE_CAMERAMODULEAVATARDATACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1921C4A0)
+#define MOLEMOLE_CAMERAMODULEAVATARDATACONFIG_INNERINIT_OFFSET UNITYSDK_OFFSET(0x14933CE0)
+#define MOLEMOLE_CAMERAMODULEAVATARDATACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14933D40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraModuleAvatarDataConfig_TypeDefinitionIndex = 85895;
+	inline static constexpr unsigned int CameraModuleAvatarDataConfig_TypeDefinitionIndex = 77457;
 
 	class CameraModuleAvatarDataConfig : public ::System::Object
 	{

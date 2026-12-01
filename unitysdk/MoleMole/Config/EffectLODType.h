@@ -3,14 +3,14 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int EffectLODType_TypeDefinitionIndex = 42580;
+	inline static constexpr unsigned int EffectLODType_TypeDefinitionIndex = 59086;
 
 	enum class EffectLODType : ::System::Int32
 	{
-		Default = 0,
 		High = 3,
-		Low = 1,
+		Default = 0,
 		Medium = 2,
+		Low = 1,
 		LowBefore = 4,
 	};
 }

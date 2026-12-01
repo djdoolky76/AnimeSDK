@@ -3,12 +3,12 @@
 
 namespace MoleMole::MaterialPropertyModifierEnumDefine
 {
-	inline static constexpr unsigned int MaskChannelType_TypeDefinitionIndex = 68689;
+	inline static constexpr unsigned int MaskChannelType_TypeDefinitionIndex = 96523;
 
 	enum class MaskChannelType : ::System::Byte
 	{
+		B = 2,
 		G = 1,
 		R = 0,
-		B = 2,
 	};
 }

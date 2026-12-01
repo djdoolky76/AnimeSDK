@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GDFACCLFDIE.h"
+#include "unitysdk/HOKDBJOLOGE.h"
+
+class JAEJALJGCKA;
+class PMKDGNGJDKG;
+namespace MoleMole { class UIUrbanMapPointWidgetContext; }
+
+#define KONKNGAEBHK_BNLALKLCLIM_OFFSET UNITYSDK_OFFSET(0x15B87780)
+#define KONKNGAEBHK_CJPOJFHAOIC_1_OFFSET UNITYSDK_OFFSET(0x15B876A0)
+#define KONKNGAEBHK_CJPOJFHAOIC_OFFSET UNITYSDK_OFFSET(0x15B87650)
+#define KONKNGAEBHK_GILFMJMHDHN_OFFSET UNITYSDK_OFFSET(0x15B875F0)
+#define KONKNGAEBHK_JMFGHNJPHHL_OFFSET UNITYSDK_OFFSET(0x15B87560)
+#define KONKNGAEBHK_NPKCCMHEPJM_OFFSET UNITYSDK_OFFSET(0x15B875A0)
+#define KONKNGAEBHK__CTOR_OFFSET UNITYSDK_OFFSET(0x15B86670)
+
+inline static constexpr unsigned int KONKNGAEBHK_TypeDefinitionIndex = 63687;
+
+class KONKNGAEBHK : public ::HOKDBJOLOGE
+{
+public:
+	::GDFACCLFDIE PEJHMAJJIIL; // 0x10
+
+	::System::Void _ctor(::GDFACCLFDIE FJMKJNLDGLJ, ::PMKDGNGJDKG* JMAMDKNEIMK, ::JAEJALJGCKA* KGMDNMEJOKP)
+	{
+		return ((::System::Void(*)(::PVOID, ::GDFACCLFDIE, ::PMKDGNGJDKG*, ::JAEJALJGCKA*))((::PBYTE)hIl2Cpp + KONKNGAEBHK__CTOR_OFFSET))(this, FJMKJNLDGLJ, JMAMDKNEIMK, KGMDNMEJOKP);
+	}
+
+	::System::Boolean JMFGHNJPHHL()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + KONKNGAEBHK_JMFGHNJPHHL_OFFSET))(this);
+	}
+
+	::System::Boolean NPKCCMHEPJM(::MoleMole::UIUrbanMapPointWidgetContext* GCCPDNECMBC)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::MoleMole::UIUrbanMapPointWidgetContext*))((::PBYTE)hIl2Cpp + KONKNGAEBHK_NPKCCMHEPJM_OFFSET))(this, GCCPDNECMBC);
+	}
+
+	::System::Boolean GILFMJMHDHN(::GDFACCLFDIE KDGLIEKCDJB)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::GDFACCLFDIE))((::PBYTE)hIl2Cpp + KONKNGAEBHK_GILFMJMHDHN_OFFSET))(this, KDGLIEKCDJB);
+	}
+
+	::System::Boolean CJPOJFHAOIC(::MoleMole::UIUrbanMapPointWidgetContext* GCCPDNECMBC)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::MoleMole::UIUrbanMapPointWidgetContext*))((::PBYTE)hIl2Cpp + KONKNGAEBHK_CJPOJFHAOIC_OFFSET))(this, GCCPDNECMBC);
+	}
+
+	::System::Boolean CJPOJFHAOIC_1(::GDFACCLFDIE KDGLIEKCDJB)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::GDFACCLFDIE))((::PBYTE)hIl2Cpp + KONKNGAEBHK_CJPOJFHAOIC_1_OFFSET))(this, KDGLIEKCDJB);
+	}
+
+	::GDFACCLFDIE BNLALKLCLIM()
+	{
+		return ((::GDFACCLFDIE(*)(::PVOID))((::PBYTE)hIl2Cpp + KONKNGAEBHK_BNLALKLCLIM_OFFSET))(this);
+	}
+};

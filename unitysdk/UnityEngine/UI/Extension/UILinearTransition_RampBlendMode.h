@@ -3,11 +3,11 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UILinearTransition_RampBlendMode_TypeDefinitionIndex = 77283;
+	inline static constexpr unsigned int UILinearTransition_RampBlendMode_TypeDefinitionIndex = 89003;
 
 	enum class UILinearTransition_RampBlendMode : ::System::Int32
 	{
-		Multiply = 1,
 		Normal = 0,
+		Multiply = 1,
 	};
 }

@@ -3,7 +3,7 @@
 
 namespace Octree::Native
 {
-	inline static constexpr unsigned int NativeSizeAreaOptions_TypeDefinitionIndex = 83798;
+	inline static constexpr unsigned int NativeSizeAreaOptions_TypeDefinitionIndex = 44614;
 
 	enum class NativeSizeAreaOptions : ::System::Int32
 	{

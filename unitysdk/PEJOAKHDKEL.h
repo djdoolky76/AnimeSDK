@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ABCIMGFEFKI.h"
+#include "unitysdk/EICFKECNLAJ.h"
+#include "unitysdk/OHBJHLMCLKM.h"
+#include "unitysdk/OODKOLPLKHP.h"
+#include "unitysdk/PJNNIODGMLI.h"
+#include "unitysdk/PMGAIABELPD.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { class String; }
+
+#define PEJOAKHDKEL_HFIAKGIJCDI_OFFSET UNITYSDK_OFFSET(0x1B8B2290)
+#define PEJOAKHDKEL__CTOR_OFFSET UNITYSDK_OFFSET(0x8848F0)
+
+inline static constexpr unsigned int PEJOAKHDKEL_TypeDefinitionIndex = 48263;
+
+struct alignas(4) PEJOAKHDKEL
+{
+	::OODKOLPLKHP PFCLMBAHEFA; // 0x10
+	::PJNNIODGMLI JFHACILLMCO; // 0x38
+	::PMGAIABELPD LCFDADFGCDK; // 0x48
+	::ABCIMGFEFKI CFFAJIADEPC; // 0x60
+	::OHBJHLMCLKM ALHNKEPIDFN; // 0x178
+	::EICFKECNLAJ FNLFJIEFHCM; // 0x190
+
+	::System::Void _ctor(::OODKOLPLKHP& EDMBGNKCDLG, ::PJNNIODGMLI& ADDPKLEGACN, ::PMGAIABELPD& KKFHHIDELOC, ::ABCIMGFEFKI& GDMFFIKOLBJ, ::OHBJHLMCLKM& IJDANNHABDO, ::EICFKECNLAJ& FILNIFOMHFL)
+	{
+		return ((::System::Void(*)(::PVOID, ::OODKOLPLKHP&, ::PJNNIODGMLI&, ::PMGAIABELPD&, ::ABCIMGFEFKI&, ::OHBJHLMCLKM&, ::EICFKECNLAJ&))((::PBYTE)hIl2Cpp + PEJOAKHDKEL__CTOR_OFFSET))(this, EDMBGNKCDLG, ADDPKLEGACN, KKFHHIDELOC, GDMFFIKOLBJ, IJDANNHABDO, FILNIFOMHFL);
+	}
+
+	static ::System::Void HFIAKGIJCDI(::System::Boolean EIHKOMDCOCP, ::System::String* KPGJGFDFPLM)
+	{
+		return ((::System::Void(*)(::System::Boolean, ::System::String*))((::PBYTE)hIl2Cpp + PEJOAKHDKEL_HFIAKGIJCDI_OFFSET))(EIHKOMDCOCP, KPGJGFDFPLM);
+	}
+};

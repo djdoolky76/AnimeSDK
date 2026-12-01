@@ -5,18 +5,18 @@
 namespace MoleMole { class UIMainCityRewardTipsWidgetController; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIMAINCITYREWARDTIPSWIDGETCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15D0D150)
-#define MOLEMOLE_UIMAINCITYREWARDTIPSWIDGETCONTROLLER___C__DISPLAYCLASS12_0__PLAYREWARDFADEIN_B__0_OFFSET UNITYSDK_OFFSET(0x15D0D160)
+#define MOLEMOLE_UIMAINCITYREWARDTIPSWIDGETCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B77ABB0)
+#define MOLEMOLE_UIMAINCITYREWARDTIPSWIDGETCONTROLLER___C__DISPLAYCLASS12_0__PLAYREWARDFADEIN_B__0_OFFSET UNITYSDK_OFFSET(0x1B77ABC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityRewardTipsWidgetController___c__DisplayClass12_0_TypeDefinitionIndex = 44063;
+	inline static constexpr unsigned int UIMainCityRewardTipsWidgetController___c__DisplayClass12_0_TypeDefinitionIndex = 55026;
 
 	class UIMainCityRewardTipsWidgetController___c__DisplayClass12_0 : public ::System::Object
 	{
 	public:
-		::System::String* stateName; // 0x10
-		::MoleMole::UIMainCityRewardTipsWidgetController* __4__this; // 0x18
+		::MoleMole::UIMainCityRewardTipsWidgetController* __4__this; // 0x10
+		::System::String* stateName; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -11,7 +11,7 @@ namespace UnityEngine { class Transform; }
 
 namespace DG::Tweening::Plugins::Options
 {
-	inline static constexpr unsigned int PathOptions_TypeDefinitionIndex = 27998;
+	inline static constexpr unsigned int PathOptions_TypeDefinitionIndex = 28894;
 
 	struct alignas(8) PathOptions
 	{

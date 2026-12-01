@@ -6,11 +6,11 @@
 namespace NPCCrowd::AI { class SpawnPointGroup; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_SPAWNPOINTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x115B3AC0)
+#define NPCCROWD_AI_SPAWNPOINTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xF096050)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int SpawnPointConfig_TypeDefinitionIndex = 56536;
+	inline static constexpr unsigned int SpawnPointConfig_TypeDefinitionIndex = 76395;
 
 	class SpawnPointConfig : public ::System::Object
 	{

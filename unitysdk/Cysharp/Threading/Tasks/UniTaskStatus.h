@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskStatus_TypeDefinitionIndex = 31247;
+	inline static constexpr unsigned int UniTaskStatus_TypeDefinitionIndex = 32156;
 
 	enum class UniTaskStatus : ::System::Int32
 	{

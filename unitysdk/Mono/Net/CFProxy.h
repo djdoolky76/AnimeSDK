@@ -6,16 +6,16 @@
 namespace Mono::Net { class CFDictionary; }
 namespace System { class String; }
 
-#define MONO_NET_CFPROXY_CFPROXYTYPETOENUM_OFFSET UNITYSDK_OFFSET(0x1DB98B00)
-#define MONO_NET_CFPROXY_GET_AUTOCONFIGURATIONJAVASCRIPT_OFFSET UNITYSDK_OFFSET(0x1DB979A0)
-#define MONO_NET_CFPROXY_GET_AUTOCONFIGURATIONURL_OFFSET UNITYSDK_OFFSET(0x1DB97B30)
-#define MONO_NET_CFPROXY_GET_HOSTNAME_OFFSET UNITYSDK_OFFSET(0x1DB97010)
-#define MONO_NET_CFPROXY_GET_PASSWORD_OFFSET UNITYSDK_OFFSET(0x1DB96E70)
-#define MONO_NET_CFPROXY_GET_PORT_OFFSET UNITYSDK_OFFSET(0x1DB971B0)
-#define MONO_NET_CFPROXY_GET_PROXYTYPE_OFFSET UNITYSDK_OFFSET(0x1DB96B30)
-#define MONO_NET_CFPROXY_GET_USERNAME_OFFSET UNITYSDK_OFFSET(0x1DB96CD0)
-#define MONO_NET_CFPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB97DA0)
-#define MONO_NET_CFPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB98AF0)
+#define MONO_NET_CFPROXY_CFPROXYTYPETOENUM_OFFSET UNITYSDK_OFFSET(0x1F22CEC0)
+#define MONO_NET_CFPROXY_GET_AUTOCONFIGURATIONJAVASCRIPT_OFFSET UNITYSDK_OFFSET(0x1F22BD60)
+#define MONO_NET_CFPROXY_GET_AUTOCONFIGURATIONURL_OFFSET UNITYSDK_OFFSET(0x1F22BEF0)
+#define MONO_NET_CFPROXY_GET_HOSTNAME_OFFSET UNITYSDK_OFFSET(0x1F22B3D0)
+#define MONO_NET_CFPROXY_GET_PASSWORD_OFFSET UNITYSDK_OFFSET(0x1F22B230)
+#define MONO_NET_CFPROXY_GET_PORT_OFFSET UNITYSDK_OFFSET(0x1F22B570)
+#define MONO_NET_CFPROXY_GET_PROXYTYPE_OFFSET UNITYSDK_OFFSET(0x1F22AEF0)
+#define MONO_NET_CFPROXY_GET_USERNAME_OFFSET UNITYSDK_OFFSET(0x1F22B090)
+#define MONO_NET_CFPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F22C160)
+#define MONO_NET_CFPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F22CEB0)
 
 namespace Mono::Net
 {
@@ -24,55 +24,55 @@ namespace Mono::Net
 	class CFProxy : public ::System::Object
 	{
 	public:
-		static ::System::IntPtr* StaticGet_kCFProxyAutoConfigurationJavaScriptKey()
+		static ::System::IntPtr* StaticGet_kCFProxyPortNumberKey()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x12F0);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyTypeAutoConfigurationURL()
+		static ::System::IntPtr* StaticGet_kCFProxyAutoConfigurationJavaScriptKey()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x12F8);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyTypeFTP()
+		static ::System::IntPtr* StaticGet_kCFProxyPasswordKey()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1300);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyTypeKey()
+		static ::System::IntPtr* StaticGet_kCFProxyHostNameKey()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1308);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyTypeSOCKS()
+		static ::System::IntPtr* StaticGet_kCFProxyTypeAutoConfigurationJavaScript()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1310);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyPasswordKey()
+		static ::System::IntPtr* StaticGet_kCFProxyAutoConfigurationURLKey()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1318);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyAutoConfigurationURLKey()
+		static ::System::IntPtr* StaticGet_kCFProxyUsernameKey()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1320);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyTypeHTTP()
+		static ::System::IntPtr* StaticGet_kCFProxyTypeHTTPS()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1328);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyTypeAutoConfigurationJavaScript()
+		static ::System::IntPtr* StaticGet_kCFProxyTypeAutoConfigurationURL()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1330);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyPortNumberKey()
+		static ::System::IntPtr* StaticGet_kCFProxyTypeKey()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1338);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyHostNameKey()
+		static ::System::IntPtr* StaticGet_kCFProxyTypeSOCKS()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1340);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyUsernameKey()
+		static ::System::IntPtr* StaticGet_kCFProxyTypeHTTP()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1348);
 		}
-		static ::System::IntPtr* StaticGet_kCFProxyTypeHTTPS()
+		static ::System::IntPtr* StaticGet_kCFProxyTypeFTP()
 		{
 			return (::System::IntPtr*)Il2CppClass::FromTypeDefinitionIndex(CFProxy_TypeDefinitionIndex)->GetStaticField(0x1350);
 		}

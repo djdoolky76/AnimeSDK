@@ -4,11 +4,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Foundation/StateMachine/StateId.h"
 
-#define NPCCROWD_ANIMATION_CPUSTATEMACHINE_ANIMATIONSTATEDATAMULTILAYER_INITDATA_OFFSET UNITYSDK_OFFSET(0x70F320)
+#define NPCCROWD_ANIMATION_CPUSTATEMACHINE_ANIMATIONSTATEDATAMULTILAYER_INITDATA_OFFSET UNITYSDK_OFFSET(0x7D0A10)
 
 namespace NPCCrowd::Animation::CPUStateMachine
 {
-	inline static constexpr unsigned int AnimationStateDataMultiLayer_TypeDefinitionIndex = 74173;
+	inline static constexpr unsigned int AnimationStateDataMultiLayer_TypeDefinitionIndex = 56354;
 
 	struct alignas(4) AnimationStateDataMultiLayer
 	{

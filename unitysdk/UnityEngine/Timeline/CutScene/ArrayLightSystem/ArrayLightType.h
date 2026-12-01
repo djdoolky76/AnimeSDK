@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline::CutScene::ArrayLightSystem
 {
-	inline static constexpr unsigned int ArrayLightType_TypeDefinitionIndex = 32544;
+	inline static constexpr unsigned int ArrayLightType_TypeDefinitionIndex = 33452;
 
 	enum class ArrayLightType : ::System::Int32
 	{

@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Color.h"
+
+#define MOLEMOLE_AUDIO_MONOSOUND_SIMPLEMASTS_WATCHER_OMEHHGBIKOI_IDJNLKMINDP_OFFSET UNITYSDK_OFFSET(0x14930ED0)
+#define MOLEMOLE_AUDIO_MONOSOUND_SIMPLEMASTS_WATCHER_OMEHHGBIKOI_LNHIGGKHBCI_OFFSET UNITYSDK_OFFSET(0x14930FE0)
+#define MOLEMOLE_AUDIO_MONOSOUND_SIMPLEMASTS_WATCHER_OMEHHGBIKOI_ONDEGGHFJBA_OFFSET UNITYSDK_OFFSET(0x14931070)
+#define MOLEMOLE_AUDIO_MONOSOUND_SIMPLEMASTS_WATCHER_OMEHHGBIKOI_OOEFFNHLOAH_OFFSET UNITYSDK_OFFSET(0x14931100)
+#define MOLEMOLE_AUDIO_MONOSOUND_SIMPLEMASTS_WATCHER_OMEHHGBIKOI__CTOR_OFFSET UNITYSDK_OFFSET(0x14930E80)
+
+namespace MoleMole::Audio
+{
+	inline static constexpr unsigned int MonoSound_SimpleMASTS_Watcher_OMEHHGBIKOI_TypeDefinitionIndex = 49168;
+
+	class MonoSound_SimpleMASTS_Watcher_OMEHHGBIKOI : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::System::Single>* ELEKMBEIOPB; // 0x10
+		::System::Single JAOOKHPKFDB; // 0x18
+		::System::Single JLJKLPEPDNB; // 0x1C
+		::System::Single HCEAIBCNALA; // 0x20
+		::System::Single KKJDONKPAFH; // 0x24
+		::System::Int32 BLPKBPHIMHK; // 0x28
+
+		::System::Void _ctor(::System::Int32 LGNAEJNKFLN)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSOUND_SIMPLEMASTS_WATCHER_OMEHHGBIKOI__CTOR_OFFSET))(this, LGNAEJNKFLN);
+		}
+
+		::System::Single IDJNLKMINDP(::System::Int32 JAOJEDCCMND)
+		{
+			return ((::System::Single(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSOUND_SIMPLEMASTS_WATCHER_OMEHHGBIKOI_IDJNLKMINDP_OFFSET))(this, JAOJEDCCMND);
+		}
+
+		::UnityEngine::Color LNHIGGKHBCI(::System::Single HNKPIJBBEMN)
+		{
+			return ((::UnityEngine::Color(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSOUND_SIMPLEMASTS_WATCHER_OMEHHGBIKOI_LNHIGGKHBCI_OFFSET))(this, HNKPIJBBEMN);
+		}
+
+		::UnityEngine::Color ONDEGGHFJBA(::System::Single HNKPIJBBEMN)
+		{
+			return ((::UnityEngine::Color(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSOUND_SIMPLEMASTS_WATCHER_OMEHHGBIKOI_ONDEGGHFJBA_OFFSET))(this, HNKPIJBBEMN);
+		}
+
+		::System::Void OOEFFNHLOAH(::System::Single HNKPIJBBEMN)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_AUDIO_MONOSOUND_SIMPLEMASTS_WATCHER_OMEHHGBIKOI_OOEFFNHLOAH_OFFSET))(this, HNKPIJBBEMN);
+		}
+	};
+}

@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIGeneralToggleWidgetController; }
 
-#define MOLEMOLE_UIBALLGAMEBOXDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19BBBCC0)
-#define MOLEMOLE_UIBALLGAMEBOXDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_B__1_OFFSET UNITYSDK_OFFSET(0x19BBBCD0)
+#define MOLEMOLE_UIBALLGAMEBOXDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA2B830)
+#define MOLEMOLE_UIBALLGAMEBOXDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__ONUIINIT_B__1_OFFSET UNITYSDK_OFFSET(0x1BA2B840)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameBoxDialogPopWindowController___c__DisplayClass8_0_TypeDefinitionIndex = 63685;
+	inline static constexpr unsigned int UIBallGameBoxDialogPopWindowController___c__DisplayClass8_0_TypeDefinitionIndex = 66448;
 
 	class UIBallGameBoxDialogPopWindowController___c__DisplayClass8_0 : public ::System::Object
 	{

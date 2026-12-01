@@ -7,9 +7,9 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define BAKEREFMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x18DBBB70)
+#define BAKEREFMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1835EF60)
 
-inline static constexpr unsigned int BakeRefManager_TypeDefinitionIndex = 57550;
+inline static constexpr unsigned int BakeRefManager_TypeDefinitionIndex = 64482;
 
 class BakeRefManager : public ::UnityEngine::MonoBehaviour
 {

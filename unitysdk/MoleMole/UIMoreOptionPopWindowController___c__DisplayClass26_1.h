@@ -4,19 +4,19 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIMOREOPTIONPOPWINDOWCONTROLLER___C__DISPLAYCLASS26_1__CTOR_OFFSET UNITYSDK_OFFSET(0x14CA8A90)
-#define MOLEMOLE_UIMOREOPTIONPOPWINDOWCONTROLLER___C__DISPLAYCLASS26_1__OPENPHOTOWALLPAGE_B__3_OFFSET UNITYSDK_OFFSET(0x14CA8AA0)
+#define MOLEMOLE_UIMOREOPTIONPOPWINDOWCONTROLLER___C__DISPLAYCLASS26_1__CTOR_OFFSET UNITYSDK_OFFSET(0x157FFE60)
+#define MOLEMOLE_UIMOREOPTIONPOPWINDOWCONTROLLER___C__DISPLAYCLASS26_1__OPENPHOTOWALLPAGE_B__3_OFFSET UNITYSDK_OFFSET(0x157FFE70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMoreOptionPopWindowController___c__DisplayClass26_1_TypeDefinitionIndex = 70624;
+	inline static constexpr unsigned int UIMoreOptionPopWindowController___c__DisplayClass26_1_TypeDefinitionIndex = 90929;
 
 	template <typename T>
 	class UIMoreOptionPopWindowController___c__DisplayClass26_1 : public ::System::Object
 	{
 	public:
-		::System::Object* CS___8__locals1; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* allFriends; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* allFriends; // 0x10
+		::System::Object* CS___8__locals1; // 0x18
 		::System::Int32 index; // 0x20
 
 		::System::Void _ctor()

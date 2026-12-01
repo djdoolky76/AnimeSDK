@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define RICHTAP_SOURCE_LOOPSETTING_TOSTRING_OFFSET UNITYSDK_OFFSET(0x97DB70)
+#define RICHTAP_SOURCE_LOOPSETTING_TOSTRING_OFFSET UNITYSDK_OFFSET(0xA01B60)
 
 namespace RichTap::Source
 {
-	inline static constexpr unsigned int LoopSetting_TypeDefinitionIndex = 36748;
+	inline static constexpr unsigned int LoopSetting_TypeDefinitionIndex = 37666;
 
 	struct alignas(4) LoopSetting
 	{

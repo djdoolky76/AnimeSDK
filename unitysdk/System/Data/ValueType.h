@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int ValueType_TypeDefinitionIndex = 37295;
+	inline static constexpr unsigned int ValueType_TypeDefinitionIndex = 38213;
 
 	enum class ValueType : ::System::Int32
 	{

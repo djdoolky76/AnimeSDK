@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define IFIX_PATCHATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E432F70)
+#define IFIX_PATCHATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A0700)
 
 namespace IFix
 {
-	inline static constexpr unsigned int PatchAttribute_TypeDefinitionIndex = 6920;
+	inline static constexpr unsigned int PatchAttribute_TypeDefinitionIndex = 6923;
 
 	class PatchAttribute : public ::System::Attribute
 	{

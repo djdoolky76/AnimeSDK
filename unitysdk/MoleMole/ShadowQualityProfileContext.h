@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/SSAOQuality.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/ShadowQuality.h"
 
-#define MOLEMOLE_SHADOWQUALITYPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x146AC4A0)
+#define MOLEMOLE_SHADOWQUALITYPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4D9BC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ShadowQualityProfileContext_TypeDefinitionIndex = 44842;
+	inline static constexpr unsigned int ShadowQualityProfileContext_TypeDefinitionIndex = 57499;
 
 	class ShadowQualityProfileContext : public ::MoleMole::GraphicSettingProfileContextBase
 	{

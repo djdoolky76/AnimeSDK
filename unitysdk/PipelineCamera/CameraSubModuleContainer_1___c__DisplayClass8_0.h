@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraSubModuleContainer_1___c__DisplayClass8_0_TypeDefinitionIndex = 36198;
+	inline static constexpr unsigned int CameraSubModuleContainer_1___c__DisplayClass8_0_TypeDefinitionIndex = 37115;
 
 	template <typename T>
 	class CameraSubModuleContainer_1___c__DisplayClass8_0 : public ::System::Object

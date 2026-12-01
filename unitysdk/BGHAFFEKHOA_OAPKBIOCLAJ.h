@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class APNNKJOFKCL;
+class BGHAFFEKHOA_CMFBNMBGOPH;
+class PEHKAFBIEOD;
+
+#define BGHAFFEKHOA_OAPKBIOCLAJ_NEBKMBHCLFM_OFFSET UNITYSDK_OFFSET(0x1FB746B0)
+#define BGHAFFEKHOA_OAPKBIOCLAJ__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB746A0)
+
+inline static constexpr unsigned int BGHAFFEKHOA_OAPKBIOCLAJ_TypeDefinitionIndex = 98167;
+
+class BGHAFFEKHOA_OAPKBIOCLAJ : public ::System::Object
+{
+public:
+	::BGHAFFEKHOA_CMFBNMBGOPH* JOKIHLJDNPP; // 0x10
+	::PEHKAFBIEOD* BPCOEFHKJDL; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BGHAFFEKHOA_OAPKBIOCLAJ__CTOR_OFFSET))(this);
+	}
+
+	::System::Int32 NEBKMBHCLFM(::APNNKJOFKCL* PCFDCCAFEGO, ::APNNKJOFKCL* MDIDIAOPKEI)
+	{
+		return ((::System::Int32(*)(::PVOID, ::APNNKJOFKCL*, ::APNNKJOFKCL*))((::PBYTE)hIl2Cpp + BGHAFFEKHOA_OAPKBIOCLAJ_NEBKMBHCLFM_OFFSET))(this, PCFDCCAFEGO, MDIDIAOPKEI);
+	}
+};

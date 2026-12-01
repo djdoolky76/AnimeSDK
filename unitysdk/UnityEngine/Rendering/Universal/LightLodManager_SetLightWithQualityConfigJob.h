@@ -8,11 +8,11 @@
 
 namespace System { class Object; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTLODMANAGER_SETLIGHTWITHQUALITYCONFIGJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x91B7E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTLODMANAGER_SETLIGHTWITHQUALITYCONFIGJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x99E9B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LightLodManager_SetLightWithQualityConfigJob_TypeDefinitionIndex = 27227;
+	inline static constexpr unsigned int LightLodManager_SetLightWithQualityConfigJob_TypeDefinitionIndex = 27800;
 
 	struct alignas(8) LightLodManager_SetLightWithQualityConfigJob
 	{

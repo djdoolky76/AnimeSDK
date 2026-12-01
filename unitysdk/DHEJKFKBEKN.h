@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/HOCAEGOMPEF.h"
+#include "unitysdk/PGPNJLGBBLH.h"
+
+class AGLAPKDIHHE;
+class LNDMHMPEIBC;
+
+#define DHEJKFKBEKN_BFGBIOEGNFA_OFFSET UNITYSDK_OFFSET(0x210031A0)
+#define DHEJKFKBEKN_HAPGGIGHKEA_OFFSET UNITYSDK_OFFSET(0x21004BF0)
+#define DHEJKFKBEKN__CTOR_OFFSET UNITYSDK_OFFSET(0x21004D00)
+
+inline static constexpr unsigned int DHEJKFKBEKN_TypeDefinitionIndex = 99256;
+
+class DHEJKFKBEKN : public ::HOCAEGOMPEF
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DHEJKFKBEKN__CTOR_OFFSET))(this);
+	}
+
+	::System::Void BFGBIOEGNFA(::AGLAPKDIHHE* OJPIHHCBGEA, ::AGLAPKDIHHE* IHEOKKINOOE, ::LNDMHMPEIBC* OFEELLAKHGG)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGLAPKDIHHE*, ::AGLAPKDIHHE*, ::LNDMHMPEIBC*))((::PBYTE)hIl2Cpp + DHEJKFKBEKN_BFGBIOEGNFA_OFFSET))(this, OJPIHHCBGEA, IHEOKKINOOE, OFEELLAKHGG);
+	}
+
+	::PGPNJLGBBLH HAPGGIGHKEA(::System::Int32 DLKFGBDLMKG, ::System::Single CLNKAKKJGIA, ::System::Single HIMMKKMFJGD, ::System::Int32 GFFMHPMPOKP)
+	{
+		return ((::PGPNJLGBBLH(*)(::PVOID, ::System::Int32, ::System::Single, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + DHEJKFKBEKN_HAPGGIGHKEA_OFFSET))(this, DLKFGBDLMKG, CLNKAKKJGIA, HIMMKKMFJGD, GFFMHPMPOKP);
+	}
+};

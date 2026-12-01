@@ -10,25 +10,25 @@ namespace NodeCanvas::Framework { class IBlackboard; }
 namespace NodeCanvas::Framework { class Task; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_MONITOR_GET_ACTION_OFFSET UNITYSDK_OFFSET(0x1EF8D290)
-#define NODECANVAS_BEHAVIOURTREES_MONITOR_GET_TASK_OFFSET UNITYSDK_OFFSET(0x1EF8D2B0)
-#define NODECANVAS_BEHAVIOURTREES_MONITOR_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF8D330)
-#define NODECANVAS_BEHAVIOURTREES_MONITOR_ONRESET_OFFSET UNITYSDK_OFFSET(0x1EF8D4D0)
-#define NODECANVAS_BEHAVIOURTREES_MONITOR_SET_ACTION_OFFSET UNITYSDK_OFFSET(0x1EF8D2A0)
-#define NODECANVAS_BEHAVIOURTREES_MONITOR_SET_TASK_OFFSET UNITYSDK_OFFSET(0x1EF8D2C0)
-#define NODECANVAS_BEHAVIOURTREES_MONITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF8D520)
+#define NODECANVAS_BEHAVIOURTREES_MONITOR_GET_ACTION_OFFSET UNITYSDK_OFFSET(0x2062D870)
+#define NODECANVAS_BEHAVIOURTREES_MONITOR_GET_TASK_OFFSET UNITYSDK_OFFSET(0x2062D890)
+#define NODECANVAS_BEHAVIOURTREES_MONITOR_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x2062D910)
+#define NODECANVAS_BEHAVIOURTREES_MONITOR_ONRESET_OFFSET UNITYSDK_OFFSET(0x2062DAB0)
+#define NODECANVAS_BEHAVIOURTREES_MONITOR_SET_ACTION_OFFSET UNITYSDK_OFFSET(0x2062D880)
+#define NODECANVAS_BEHAVIOURTREES_MONITOR_SET_TASK_OFFSET UNITYSDK_OFFSET(0x2062D8A0)
+#define NODECANVAS_BEHAVIOURTREES_MONITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x2062DB00)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Monitor_TypeDefinitionIndex = 29845;
+	inline static constexpr unsigned int Monitor_TypeDefinitionIndex = 30408;
 
 	class Monitor : public ::NodeCanvas::BehaviourTrees::BTDecorator
 	{
 	public:
 		::NodeCanvas::Framework::ActionTask* _action; // 0x78
-		::NodeCanvas::BehaviourTrees::Monitor_ReturnStatusMode returnMode; // 0x80
-		::NodeCanvas::Framework::Status decoratorActionStatus; // 0x84
-		::NodeCanvas::BehaviourTrees::Monitor_MonitorMode monitorMode; // 0x88
+		::NodeCanvas::Framework::Status decoratorActionStatus; // 0x80
+		::NodeCanvas::BehaviourTrees::Monitor_MonitorMode monitorMode; // 0x84
+		::NodeCanvas::BehaviourTrees::Monitor_ReturnStatusMode returnMode; // 0x88
 
 		::System::Void _ctor()
 		{

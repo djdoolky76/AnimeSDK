@@ -4,19 +4,19 @@
 #include "unitysdk/MoleMole/Interaction/AxisSign.h"
 #include "unitysdk/MoleMole/BaseConfigEnvironmentFeatureModifier.h"
 
-#define MOLEMOLE_CONFIGSINGLEAXISDAMPER__CTOR_OFFSET UNITYSDK_OFFSET(0x103E3CE0)
+#define MOLEMOLE_CONFIGSINGLEAXISDAMPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC5A900)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigSingleAxisDamper_TypeDefinitionIndex = 82575;
+	inline static constexpr unsigned int ConfigSingleAxisDamper_TypeDefinitionIndex = 40774;
 
 	class ConfigSingleAxisDamper : public ::MoleMole::BaseConfigEnvironmentFeatureModifier
 	{
 	public:
-		::System::Single RefRootMotionVelocityMagnitude; // 0x18
-		::MoleMole::Battle::ProceduralAnimDamperParam DamperParams; // 0x1C
-		::MoleMole::Interaction::AxisSign LocalAxis; // 0x2C
-		::System::Single RefRootMotionVelocityRatio; // 0x30
+		::MoleMole::Battle::ProceduralAnimDamperParam DamperParams; // 0x18
+		::System::Single RefRootMotionVelocityMagnitude; // 0x28
+		::System::Single RefRootMotionVelocityRatio; // 0x2C
+		::MoleMole::Interaction::AxisSign LocalAxis; // 0x30
 
 		::System::Void _ctor()
 		{

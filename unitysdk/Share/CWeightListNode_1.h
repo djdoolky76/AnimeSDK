@@ -7,7 +7,7 @@ namespace Share { template <typename T> class CWeightList_1; }
 
 namespace Share
 {
-	inline static constexpr unsigned int CWeightListNode_1_TypeDefinitionIndex = 10554;
+	inline static constexpr unsigned int CWeightListNode_1_TypeDefinitionIndex = 16532;
 
 	template <typename T>
 	class CWeightListNode_1 : public ::System::Object

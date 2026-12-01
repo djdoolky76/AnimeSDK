@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LowLevelUtils_TypeDefinitionIndex = 8964;
+	inline static constexpr unsigned int LowLevelUtils_TypeDefinitionIndex = 8940;
 
 	class LowLevelUtils : public ::System::Object
 	{

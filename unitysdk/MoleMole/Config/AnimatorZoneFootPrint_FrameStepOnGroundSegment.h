@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorZoneFootPrint_FrameStepOnGroundSegment_TypeDefinitionIndex = 84503;
+	inline static constexpr unsigned int AnimatorZoneFootPrint_FrameStepOnGroundSegment_TypeDefinitionIndex = 91592;
 
 	struct alignas(4) AnimatorZoneFootPrint_FrameStepOnGroundSegment
 	{

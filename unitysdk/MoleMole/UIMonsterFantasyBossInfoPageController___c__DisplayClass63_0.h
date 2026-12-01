@@ -5,18 +5,18 @@
 namespace MoleMole { class UIMonsterFantasyBossInfoPageController; }
 namespace MoleMole { class UIMonsterFantasyBossInfoPageController_PageContext; }
 
-#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS63_0__CTOR_OFFSET UNITYSDK_OFFSET(0x147DD820)
-#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS63_0__ONCHECKBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x147DD830)
+#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS63_0__CTOR_OFFSET UNITYSDK_OFFSET(0x181F3ED0)
+#define MOLEMOLE_UIMONSTERFANTASYBOSSINFOPAGECONTROLLER___C__DISPLAYCLASS63_0__ONCHECKBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x181F3EE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMonsterFantasyBossInfoPageController___c__DisplayClass63_0_TypeDefinitionIndex = 59120;
+	inline static constexpr unsigned int UIMonsterFantasyBossInfoPageController___c__DisplayClass63_0_TypeDefinitionIndex = 86448;
 
 	class UIMonsterFantasyBossInfoPageController___c__DisplayClass63_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIMonsterFantasyBossInfoPageController_PageContext* context; // 0x10
-		::MoleMole::UIMonsterFantasyBossInfoPageController* __4__this; // 0x18
+		::MoleMole::UIMonsterFantasyBossInfoPageController* __4__this; // 0x10
+		::MoleMole::UIMonsterFantasyBossInfoPageController_PageContext* context; // 0x18
 
 		::System::Void _ctor()
 		{

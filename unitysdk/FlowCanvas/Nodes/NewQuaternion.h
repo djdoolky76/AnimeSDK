@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 
-#define FLOWCANVAS_NODES_NEWQUATERNION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D475710)
-#define FLOWCANVAS_NODES_NEWQUATERNION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D475740)
+#define FLOWCANVAS_NODES_NEWQUATERNION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F4BE5F0)
+#define FLOWCANVAS_NODES_NEWQUATERNION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4BE620)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int NewQuaternion_TypeDefinitionIndex = 29703;
+	inline static constexpr unsigned int NewQuaternion_TypeDefinitionIndex = 31644;
 
 	class NewQuaternion
 	{

@@ -5,11 +5,11 @@
 namespace System { class Type; }
 namespace UnrealTypes { class Property; }
 
-#define STATETREECORE_PROPERTYREFHELPERS_ISSOURCEPROPERTYVALIDFORTYPE_OFFSET UNITYSDK_OFFSET(0x1FEFA6F0)
+#define STATETREECORE_PROPERTYREFHELPERS_ISSOURCEPROPERTYVALIDFORTYPE_OFFSET UNITYSDK_OFFSET(0x2166E280)
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int PropertyRefHelpers_TypeDefinitionIndex = 31095;
+	inline static constexpr unsigned int PropertyRefHelpers_TypeDefinitionIndex = 32001;
 
 	class PropertyRefHelpers : public ::System::Object
 	{

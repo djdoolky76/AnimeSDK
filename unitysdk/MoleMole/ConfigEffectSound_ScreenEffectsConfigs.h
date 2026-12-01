@@ -6,7 +6,7 @@ namespace MoleMole::Config { class ConfigSoundActionGeneral; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigEffectSound_ScreenEffectsConfigs_TypeDefinitionIndex = 54590;
+	inline static constexpr unsigned int ConfigEffectSound_ScreenEffectsConfigs_TypeDefinitionIndex = 66585;
 
 	struct alignas(8) ConfigEffectSound_ScreenEffectsConfigs
 	{

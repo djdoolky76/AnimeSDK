@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/UIBlackEdge_MCLHJPJBIIK.h"
+#include "unitysdk/MoleMole/UIBlackEdge_IHBGHLKHNOI.h"
 #include "unitysdk/System/Nullable_1.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/System/ValueTuple_2.h"
@@ -10,35 +10,35 @@ namespace UnityEngine { class CanvasGroup; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::UI { class Image; }
 
-#define MOLEMOLE_UIBLACKEDGE_BMOGOLBNPCF_OFFSET UNITYSDK_OFFSET(0x188FDC60)
-#define MOLEMOLE_UIBLACKEDGE_CALCULATELAYOUT_OFFSET UNITYSDK_OFFSET(0x188FC700)
-#define MOLEMOLE_UIBLACKEDGE_DJFLFBMCHLH_OFFSET UNITYSDK_OFFSET(0x188FDB10)
-#define MOLEMOLE_UIBLACKEDGE_GETPIXELSCREENSIZEEXCLUDEBLACKEDGE_OFFSET UNITYSDK_OFFSET(0x188FD9C0)
-#define MOLEMOLE_UIBLACKEDGE_HAADJNGKGOO_OFFSET UNITYSDK_OFFSET(0x188FDB20)
-#define MOLEMOLE_UIBLACKEDGE_INIT_OFFSET UNITYSDK_OFFSET(0x188FC450)
-#define MOLEMOLE_UIBLACKEDGE_INLEAIPJAHP_OFFSET UNITYSDK_OFFSET(0x188FD7C0)
-#define MOLEMOLE_UIBLACKEDGE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x188FC650)
-#define MOLEMOLE_UIBLACKEDGE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x188FC3C0)
-#define MOLEMOLE_UIBLACKEDGE_PIOOPLAPDPK_OFFSET UNITYSDK_OFFSET(0x188FDC20)
-#define MOLEMOLE_UIBLACKEDGE__CTOR_OFFSET UNITYSDK_OFFSET(0x188FDAC0)
+#define MOLEMOLE_UIBLACKEDGE_CALCULATELAYOUT_OFFSET UNITYSDK_OFFSET(0x1CCD2600)
+#define MOLEMOLE_UIBLACKEDGE_GETPIXELSCREENSIZEEXCLUDEBLACKEDGE_OFFSET UNITYSDK_OFFSET(0x1CCD38C0)
+#define MOLEMOLE_UIBLACKEDGE_INIT_OFFSET UNITYSDK_OFFSET(0x1CCD2350)
+#define MOLEMOLE_UIBLACKEDGE_KABJHIGGBPF_OFFSET UNITYSDK_OFFSET(0x1CCD3A70)
+#define MOLEMOLE_UIBLACKEDGE_KOEALHKEBBF_OFFSET UNITYSDK_OFFSET(0x1CCD3A10)
+#define MOLEMOLE_UIBLACKEDGE_MPKFMIMJJKP_OFFSET UNITYSDK_OFFSET(0x1CCD3A50)
+#define MOLEMOLE_UIBLACKEDGE_NDIPDJLPBIF_OFFSET UNITYSDK_OFFSET(0x1CCD3A60)
+#define MOLEMOLE_UIBLACKEDGE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1CCD2550)
+#define MOLEMOLE_UIBLACKEDGE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1CCD22C0)
+#define MOLEMOLE_UIBLACKEDGE_PIPGMBKPILH_OFFSET UNITYSDK_OFFSET(0x1CCD36C0)
+#define MOLEMOLE_UIBLACKEDGE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CCD39C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBlackEdge_TypeDefinitionIndex = 83060;
+	inline static constexpr unsigned int UIBlackEdge_TypeDefinitionIndex = 41372;
 
 	class UIBlackEdge : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::MoleMole::UIBlackEdge_MCLHJPJBIIK EJHGOKAMACC; // 0x18
+		::MoleMole::UIBlackEdge_IHBGHLKHNOI JPIAOOEBPAG; // 0x18
 		::System::Byte _padding0[0x4];
-		::UnityEngine::CanvasGroup* HAEHJMCNKJB; // 0x20
-		::UnityEngine::UI::Image* LEDEGAFKEJO; // 0x28
-		::System::Nullable_1<::System::Int32> NNDEPIABPMF; // 0x30
-		::UnityEngine::RectTransform* LMAMOJPPHKE; // 0x38
+		::UnityEngine::CanvasGroup* CDOMKGIHNKN; // 0x20
+		::UnityEngine::UI::Image* NBCBAMFKGMH; // 0x28
+		::System::Nullable_1<::System::Int32> ELNCLGCJBMK; // 0x30
+		::UnityEngine::RectTransform* KACNNMCEOBJ; // 0x38
 		::System::Boolean _isTop; // 0x40
 		::System::Byte _padding1[0x7];
-		::UnityEngine::Canvas* LHHCBJMINFM; // 0x48
-		::System::Boolean _ADPHDBHIELK_k__BackingField; // 0x50
+		::UnityEngine::Canvas* INKMAGMCGKN; // 0x48
+		::System::Boolean _EFCCKLKPILL_k__BackingField; // 0x50
 
 		::System::Void _ctor()
 		{
@@ -50,9 +50,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_ONENABLE_OFFSET))(this);
 		}
 
-		::System::Void Init(::UnityEngine::RectTransform* IAPKABMDJNF, ::System::Boolean NGKPICICOHL, ::System::Nullable_1<::System::Int32> KMOHKCADPNA)
+		::System::Void Init(::UnityEngine::RectTransform* FLMBHOFPEPN, ::System::Boolean LJAGAHEDMCO, ::System::Nullable_1<::System::Int32> IDHKCLCPPFK)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::RectTransform*, ::System::Boolean, ::System::Nullable_1<::System::Int32>))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_INIT_OFFSET))(this, IAPKABMDJNF, NGKPICICOHL, KMOHKCADPNA);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::RectTransform*, ::System::Boolean, ::System::Nullable_1<::System::Int32>))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_INIT_OFFSET))(this, FLMBHOFPEPN, LJAGAHEDMCO, IDHKCLCPPFK);
 		}
 
 		::System::Void OnDestroy()
@@ -70,29 +70,29 @@ namespace MoleMole
 			return ((::System::ValueTuple_2<::System::Int32, ::System::Int32>(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_GETPIXELSCREENSIZEEXCLUDEBLACKEDGE_OFFSET))();
 		}
 
-		::UnityEngine::Canvas* INLEAIPJAHP()
+		::System::Void KOEALHKEBBF()
 		{
-			return ((::UnityEngine::Canvas*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_INLEAIPJAHP_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_KOEALHKEBBF_OFFSET))(this);
 		}
 
-		::System::Boolean DJFLFBMCHLH()
+		::System::Void MPKFMIMJJKP(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_DJFLFBMCHLH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_MPKFMIMJJKP_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void HAADJNGKGOO(::System::Int32 KMOHKCADPNA, ::System::Int32 JHFKDGBCOBA, ::System::Single KGHNBNOMMJI)
+		::UnityEngine::Canvas* PIPGMBKPILH()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_HAADJNGKGOO_OFFSET))(this, KMOHKCADPNA, JHFKDGBCOBA, KGHNBNOMMJI);
+			return ((::UnityEngine::Canvas*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_PIPGMBKPILH_OFFSET))(this);
 		}
 
-		::System::Void PIOOPLAPDPK()
+		::System::Boolean NDIPDJLPBIF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_PIOOPLAPDPK_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_NDIPDJLPBIF_OFFSET))(this);
 		}
 
-		::System::Void BMOGOLBNPCF(::System::Boolean EGEGIMGMJHN)
+		::System::Void KABJHIGGBPF(::System::Int32 IDHKCLCPPFK, ::System::Int32 GFFMHPMPOKP, ::System::Single INEFLHAIBOH)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_BMOGOLBNPCF_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBLACKEDGE_KABJHIGGBPF_OFFSET))(this, IDHKCLCPPFK, GFFMHPMPOKP, INEFLHAIBOH);
 		}
 	};
 }

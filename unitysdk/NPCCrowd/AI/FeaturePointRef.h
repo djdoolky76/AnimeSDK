@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_AI_FEATUREPOINTREF_GET_POINTINDEX_OFFSET UNITYSDK_OFFSET(0xEE72200)
-#define NPCCROWD_AI_FEATUREPOINTREF__CTOR_OFFSET UNITYSDK_OFFSET(0xEE722B0)
+#define NPCCROWD_AI_FEATUREPOINTREF_GET_POINTINDEX_OFFSET UNITYSDK_OFFSET(0x11F154F0)
+#define NPCCROWD_AI_FEATUREPOINTREF__CTOR_OFFSET UNITYSDK_OFFSET(0x11F155A0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int FeaturePointRef_TypeDefinitionIndex = 87011;
+	inline static constexpr unsigned int FeaturePointRef_TypeDefinitionIndex = 66009;
 
 	class FeaturePointRef : public ::System::Object
 	{

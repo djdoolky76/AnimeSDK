@@ -8,20 +8,20 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NODECANVAS_TASKS_CONDITIONS_INVOKESIGNAL_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EF22700)
-#define NODECANVAS_TASKS_CONDITIONS_INVOKESIGNAL_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF22800)
-#define NODECANVAS_TASKS_CONDITIONS_INVOKESIGNAL_ONINIT_OFFSET UNITYSDK_OFFSET(0x1EF22720)
-#define NODECANVAS_TASKS_CONDITIONS_INVOKESIGNAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF22A60)
+#define NODECANVAS_TASKS_CONDITIONS_INVOKESIGNAL_GET_INFO_OFFSET UNITYSDK_OFFSET(0x205FC7C0)
+#define NODECANVAS_TASKS_CONDITIONS_INVOKESIGNAL_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x205FC8C0)
+#define NODECANVAS_TASKS_CONDITIONS_INVOKESIGNAL_ONINIT_OFFSET UNITYSDK_OFFSET(0x205FC7E0)
+#define NODECANVAS_TASKS_CONDITIONS_INVOKESIGNAL__CTOR_OFFSET UNITYSDK_OFFSET(0x205FCB20)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int InvokeSignal_TypeDefinitionIndex = 29664;
+	inline static constexpr unsigned int InvokeSignal_TypeDefinitionIndex = 31366;
 
 	class InvokeSignal
 	{
 	public:
-		::Il2CppArray<::System::Object*>* args; // 0x60
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::NodeCanvas::Framework::Internal::BBObjectParameter*>* argumentsMap; // 0x68
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::NodeCanvas::Framework::Internal::BBObjectParameter*>* argumentsMap; // 0x60
+		::Il2CppArray<::System::Object*>* args; // 0x68
 		::NodeCanvas::Framework::BBParameter_1<::NodeCanvas::Framework::SignalDefinition*>* signalDefinition; // 0x70
 		::System::Boolean global; // 0x78
 

@@ -4,7 +4,7 @@
 
 namespace MoleMole::DataStructures::Lists
 {
-	inline static constexpr unsigned int EasySerializeDictionaryEntry_2_TypeDefinitionIndex = 28054;
+	inline static constexpr unsigned int EasySerializeDictionaryEntry_2_TypeDefinitionIndex = 28954;
 
 	template <typename T1, typename T2>
 	class EasySerializeDictionaryEntry_2 : public ::System::Object

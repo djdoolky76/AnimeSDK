@@ -6,12 +6,12 @@
 namespace NodeCanvas::Framework { class IBlackboard; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_OPTIONAL_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EBB13C0)
-#define NODECANVAS_BEHAVIOURTREES_OPTIONAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB1650)
+#define NODECANVAS_BEHAVIOURTREES_OPTIONAL_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x2026A690)
+#define NODECANVAS_BEHAVIOURTREES_OPTIONAL__CTOR_OFFSET UNITYSDK_OFFSET(0x2026A920)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Optional_TypeDefinitionIndex = 30925;
+	inline static constexpr unsigned int Optional_TypeDefinitionIndex = 31437;
 
 	class Optional : public ::NodeCanvas::BehaviourTrees::BTDecorator
 	{

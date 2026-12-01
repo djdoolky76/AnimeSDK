@@ -3,7 +3,7 @@
 
 namespace ParadoxNotion::Serialization::FullSerializer
 {
-	inline static constexpr unsigned int IMigratable_TypeDefinitionIndex = 29945;
+	inline static constexpr unsigned int IMigratable_TypeDefinitionIndex = 30515;
 
 	class IMigratable
 	{

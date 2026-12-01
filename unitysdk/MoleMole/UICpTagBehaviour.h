@@ -8,11 +8,11 @@ namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class TextItalicAdobeStyle; }
 namespace UnityEngine::UI::Extension { class UILocalizationText; }
 
-#define MOLEMOLE_UICPTAGBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4A1AA0)
+#define MOLEMOLE_UICPTAGBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x215B4010)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICpTagBehaviour_TypeDefinitionIndex = 96539;
+	inline static constexpr unsigned int UICpTagBehaviour_TypeDefinitionIndex = 100545;
 
 	class UICpTagBehaviour : public ::UnityEngine::MonoBehaviour
 	{

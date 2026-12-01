@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CLIPPERLIB_SCANBEAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1E617870)
+#define CLIPPERLIB_SCANBEAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCCB710)
 
 namespace ClipperLib
 {
-	inline static constexpr unsigned int Scanbeam_TypeDefinitionIndex = 32879;
+	inline static constexpr unsigned int Scanbeam_TypeDefinitionIndex = 33787;
 
 	class Scanbeam : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int EMaterialLodType_TypeDefinitionIndex = 27242;
+	inline static constexpr unsigned int EMaterialLodType_TypeDefinitionIndex = 27836;
 
 	enum class EMaterialLodType : ::System::Int32
 	{

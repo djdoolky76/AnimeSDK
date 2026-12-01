@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/UriParser.h"
 
-#define SYSTEM_NETTCPSTYLEURIPARSER__CTOR_OFFSET UNITYSDK_OFFSET(0x1CBF7370)
+#define SYSTEM_NETTCPSTYLEURIPARSER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E355CD0)
 
 namespace System
 {

@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PCSuperResolutionType_TypeDefinitionIndex = 64578;
+	inline static constexpr unsigned int PCSuperResolutionType_TypeDefinitionIndex = 78332;
 
 	enum class PCSuperResolutionType : ::System::Int32
 	{
 		None = 0,
 		XeSS = 3,
-		DLSS = 1,
 		FSR = 2,
+		DLSS = 1,
 	};
 }

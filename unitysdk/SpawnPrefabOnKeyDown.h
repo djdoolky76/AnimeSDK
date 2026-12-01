@@ -5,10 +5,10 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define SPAWNPREFABONKEYDOWN_UPDATE_OFFSET UNITYSDK_OFFSET(0x1BF44EC0)
-#define SPAWNPREFABONKEYDOWN__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF45110)
+#define SPAWNPREFABONKEYDOWN_UPDATE_OFFSET UNITYSDK_OFFSET(0x1E1A50C0)
+#define SPAWNPREFABONKEYDOWN__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1A5310)
 
-inline static constexpr unsigned int SpawnPrefabOnKeyDown_TypeDefinitionIndex = 87958;
+inline static constexpr unsigned int SpawnPrefabOnKeyDown_TypeDefinitionIndex = 65689;
 
 class SpawnPrefabOnKeyDown : public ::UnityEngine::MonoBehaviour
 {

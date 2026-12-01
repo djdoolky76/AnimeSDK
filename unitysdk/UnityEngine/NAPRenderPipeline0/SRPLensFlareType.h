@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SRPLensFlareType_TypeDefinitionIndex = 18041;
+	inline static constexpr unsigned int SRPLensFlareType_TypeDefinitionIndex = 18612;
 
 	enum class SRPLensFlareType : ::System::Int32
 	{

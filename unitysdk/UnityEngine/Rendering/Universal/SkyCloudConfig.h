@@ -4,14 +4,15 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
+namespace System { class String; }
 namespace UnityEngine { class Gradient; }
 namespace UnityEngine { class Texture; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SKYCLOUDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4592B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SKYCLOUDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E470700)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SkyCloudConfig_TypeDefinitionIndex = 26937;
+	inline static constexpr unsigned int SkyCloudConfig_TypeDefinitionIndex = 27665;
 
 	class SkyCloudConfig : public ::System::Object
 	{
@@ -38,21 +39,29 @@ namespace UnityEngine::Rendering::Universal
 		::UnityEngine::Texture* lowCloudTexture; // 0x70
 		::UnityEngine::Texture* highCloudTexture; // 0x78
 		::UnityEngine::Texture* cloudDistortMap; // 0x80
-		::System::Boolean lowEarthEnabled; // 0x88
+		::System::Boolean enableVideoSkybox; // 0x88
 		::System::Byte _padding1[0x7];
-		::UnityEngine::Texture* lowEarthTexture; // 0x90
-		::System::Single lowEarthAlpha; // 0x98
-		::System::Single lowEarthUvScale; // 0x9C
-		::System::Single lowEarthPerspectiveTiling; // 0xA0
-		::UnityEngine::Vector2 lowEarthUvOffset; // 0xA4
-		::System::Single lowEarthCurvature; // 0xAC
-		::System::Single lowEarthHorizonStart; // 0xB0
-		::System::Single lowEarthHorizonFade; // 0xB4
-		::UnityEngine::Color lowEarthTint; // 0xB8
-		::UnityEngine::Color lowEarthFogColor; // 0xC8
-		::System::Single lowEarthRimWidth; // 0xD8
-		::UnityEngine::Color lowEarthRimColor; // 0xDC
-		::System::Single lowEarthRimPower; // 0xEC
+		::System::String* videoSkyboxPath; // 0x90
+		::System::Single videoSkyboxRotSpeed; // 0x98
+		::System::Single videoSkyboxArcStrength; // 0x9C
+		::System::Single videoSkyboxBrightness; // 0xA0
+		::System::Boolean videoSkyboxColorRemap; // 0xA4
+		::System::Boolean overrideSkyCloudEarthArc; // 0xA5
+		::System::Boolean lowEarthEnabled; // 0xA6
+		::System::Byte _padding2[0x1];
+		::UnityEngine::Texture* lowEarthTexture; // 0xA8
+		::System::Single lowEarthAlpha; // 0xB0
+		::System::Single lowEarthUvScale; // 0xB4
+		::System::Single lowEarthPerspectiveTiling; // 0xB8
+		::UnityEngine::Vector2 lowEarthUvOffset; // 0xBC
+		::System::Single lowEarthCurvature; // 0xC4
+		::System::Single lowEarthHorizonStart; // 0xC8
+		::System::Single lowEarthHorizonFade; // 0xCC
+		::UnityEngine::Color lowEarthTint; // 0xD0
+		::UnityEngine::Color lowEarthFogColor; // 0xE0
+		::System::Single lowEarthRimWidth; // 0xF0
+		::UnityEngine::Color lowEarthRimColor; // 0xF4
+		::System::Single lowEarthRimPower; // 0x104
 
 		::System::Void _ctor()
 		{

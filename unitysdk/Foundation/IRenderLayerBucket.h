@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IRenderLayerBucket_TypeDefinitionIndex = 95151;
+	inline static constexpr unsigned int IRenderLayerBucket_TypeDefinitionIndex = 98812;
 
 	class IRenderLayerBucket
 	{

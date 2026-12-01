@@ -8,11 +8,11 @@
 #include "unitysdk/DG/Tweening/UpdateType.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define DG_TWEENING_CORE_DOTWEENSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEDB580)
+#define DG_TWEENING_CORE_DOTWEENSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x2164D500)
 
 namespace DG::Tweening::Core
 {
-	inline static constexpr unsigned int DOTweenSettings_TypeDefinitionIndex = 28031;
+	inline static constexpr unsigned int DOTweenSettings_TypeDefinitionIndex = 28927;
 
 	class DOTweenSettings : public ::UnityEngine::ScriptableObject
 	{

@@ -8,13 +8,13 @@
 namespace MoleMole::Timeline { class ColorAdjustmentsBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_COLORADJUSTMENTSCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x162F7DF0)
-#define MOLEMOLE_TIMELINE_COLORADJUSTMENTSCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x162F7DE0)
-#define MOLEMOLE_TIMELINE_COLORADJUSTMENTSCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x162F7FD0)
+#define MOLEMOLE_TIMELINE_COLORADJUSTMENTSCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1B5B8FD0)
+#define MOLEMOLE_TIMELINE_COLORADJUSTMENTSCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1B5B8FC0)
+#define MOLEMOLE_TIMELINE_COLORADJUSTMENTSCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B91B0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int ColorAdjustmentsClip_TypeDefinitionIndex = 69619;
+	inline static constexpr unsigned int ColorAdjustmentsClip_TypeDefinitionIndex = 84670;
 
 	class ColorAdjustmentsClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -31,9 +31,9 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_COLORADJUSTMENTSCLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_COLORADJUSTMENTSCLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_COLORADJUSTMENTSCLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 	};
 }

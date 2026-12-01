@@ -3,18 +3,18 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int BakedPointShadowBakeFaceMask_TypeDefinitionIndex = 26973;
+	inline static constexpr unsigned int BakedPointShadowBakeFaceMask_TypeDefinitionIndex = 27211;
 
 	enum class BakedPointShadowBakeFaceMask : ::System::Int32
 	{
-		NegativeY = 8,
-		None = 0,
-		All = 63,
-		PositiveY = 4,
-		NegativeX = 2,
-		NegativeZ = 32,
 		PositiveX = 1,
+		NegativeZ = 32,
+		NegativeY = 8,
+		All = 63,
+		None = 0,
 		PositiveZ = 16,
+		NegativeX = 2,
+		PositiveY = 4,
 		HorizontalRing = 51,
 	};
 }

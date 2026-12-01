@@ -4,7 +4,7 @@
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int DoEntityHandle_TypeDefinitionIndex = 36388;
+	inline static constexpr unsigned int DoEntityHandle_TypeDefinitionIndex = 37306;
 
 	struct alignas(4) DoEntityHandle
 	{

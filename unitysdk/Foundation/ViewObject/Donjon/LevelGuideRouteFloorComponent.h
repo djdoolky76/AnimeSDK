@@ -4,12 +4,12 @@
 
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define FOUNDATION_VIEWOBJECT_DONJON_LEVELGUIDEROUTEFLOORCOMPONENT_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0x142C15B0)
-#define FOUNDATION_VIEWOBJECT_DONJON_LEVELGUIDEROUTEFLOORCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x142C1600)
+#define FOUNDATION_VIEWOBJECT_DONJON_LEVELGUIDEROUTEFLOORCOMPONENT_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0x13B75E20)
+#define FOUNDATION_VIEWOBJECT_DONJON_LEVELGUIDEROUTEFLOORCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x13B75E70)
 
 namespace Foundation::ViewObject::Donjon
 {
-	inline static constexpr unsigned int LevelGuideRouteFloorComponent_TypeDefinitionIndex = 60043;
+	inline static constexpr unsigned int LevelGuideRouteFloorComponent_TypeDefinitionIndex = 79179;
 
 	class LevelGuideRouteFloorComponent
 	{

@@ -1,38 +1,38 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MCLHKGHFKLE.h"
+#include "unitysdk/OLNIDGCACKM.h"
 #include "unitysdk/UnityEngine/Timeline/GroupTrack.h"
 #include "unitysdk/UnityEngine/Color.h"
 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_GETCUSTOMCOLOR_OFFSET UNITYSDK_OFFSET(0x162FC100)
-#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_HASCUSTOMCOLOR_OFFSET UNITYSDK_OFFSET(0x162FC0C0)
-#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_KJEIKFDIOEJ_OFFSET UNITYSDK_OFFSET(0x162FC490)
-#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_NNFPJJCIFOM_OFFSET UNITYSDK_OFFSET(0x162FC480)
-#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK__CCTOR_OFFSET UNITYSDK_OFFSET(0x162FC2E0)
-#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x162FC280)
+#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_BKAKGNDMAMP_OFFSET UNITYSDK_OFFSET(0x1B5BD690)
+#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_GETCUSTOMCOLOR_OFFSET UNITYSDK_OFFSET(0x1B5BD300)
+#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_HASCUSTOMCOLOR_OFFSET UNITYSDK_OFFSET(0x1B5BD2C0)
+#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_KNGALFOFEIM_OFFSET UNITYSDK_OFFSET(0x1B5BD680)
+#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B5BD4E0)
+#define MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5BD480)
 
 namespace MoleMole::Timeline::ZNet
 {
-	inline static constexpr unsigned int ZNetGroupTrack_TypeDefinitionIndex = 90770;
+	inline static constexpr unsigned int ZNetGroupTrack_TypeDefinitionIndex = 72839;
 
 	class ZNetGroupTrack : public ::UnityEngine::Timeline::GroupTrack
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::MCLHKGHFKLE, ::UnityEngine::Color>** StaticGet_s_GroupTypeToTrackColor()
+		static ::System::Collections::Generic::Dictionary_2<::OLNIDGCACKM, ::UnityEngine::Color>** StaticGet_s_GroupTypeToTrackColor()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::MCLHKGHFKLE, ::UnityEngine::Color>**)Il2CppClass::FromTypeDefinitionIndex(ZNetGroupTrack_TypeDefinitionIndex)->GetStaticField(0x46D20);
+			return (::System::Collections::Generic::Dictionary_2<::OLNIDGCACKM, ::UnityEngine::Color>**)Il2CppClass::FromTypeDefinitionIndex(ZNetGroupTrack_TypeDefinitionIndex)->GetStaticField(0x4F8F0);
 		}
 		static ::UnityEngine::Color* StaticGet_s_DefaultColor()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(ZNetGroupTrack_TypeDefinitionIndex)->GetStaticField(0x105F0);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(ZNetGroupTrack_TypeDefinitionIndex)->GetStaticField(0x13660);
 		}
 		static ::UnityEngine::Color* StaticGet_s_DynamicAttachColor()
 		{
-			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(ZNetGroupTrack_TypeDefinitionIndex)->GetStaticField(0x10600);
+			return (::UnityEngine::Color*)Il2CppClass::FromTypeDefinitionIndex(ZNetGroupTrack_TypeDefinitionIndex)->GetStaticField(0x13670);
 		}
-		::MCLHKGHFKLE groupTrackType; // 0xB0
+		::OLNIDGCACKM groupTrackType; // 0xB0
 
 		::System::Void _ctor()
 		{
@@ -54,14 +54,14 @@ namespace MoleMole::Timeline::ZNet
 			return ((::UnityEngine::Color(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_GETCUSTOMCOLOR_OFFSET))(this);
 		}
 
-		::System::Boolean NNFPJJCIFOM()
+		::System::Boolean KNGALFOFEIM()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_NNFPJJCIFOM_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_KNGALFOFEIM_OFFSET))(this);
 		}
 
-		::UnityEngine::Color KJEIKFDIOEJ()
+		::UnityEngine::Color BKAKGNDMAMP()
 		{
-			return ((::UnityEngine::Color(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_KJEIKFDIOEJ_OFFSET))(this);
+			return ((::UnityEngine::Color(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNET_ZNETGROUPTRACK_BKAKGNDMAMP_OFFSET))(this);
 		}
 	};
 }

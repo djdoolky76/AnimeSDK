@@ -8,26 +8,26 @@ namespace Nap::NapECS { class EcsWorld; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NAP_NAPECS_ECSQUERYGROUP_COLLECTEXISTINGRELATEDARCHETYPES_OFFSET UNITYSDK_OFFSET(0x1CE0DF00)
-#define NAP_NAPECS_ECSQUERYGROUP_DESTROY_OFFSET UNITYSDK_OFFSET(0x1CE0E1C0)
-#define NAP_NAPECS_ECSQUERYGROUP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1CE0E210)
-#define NAP_NAPECS_ECSQUERYGROUP_GETORCREATEQUERY_1_OFFSET UNITYSDK_OFFSET(0x1CE0E110)
-#define NAP_NAPECS_ECSQUERYGROUP_GETORCREATEQUERY_OFFSET UNITYSDK_OFFSET(0x1CE0D4B0)
-#define NAP_NAPECS_ECSQUERYGROUP_GET_COMPRELATEDQUERYMAP_OFFSET UNITYSDK_OFFSET(0x1CE0D320)
-#define NAP_NAPECS_ECSQUERYGROUP_GET_QUERIES_OFFSET UNITYSDK_OFFSET(0x1CE0D310)
-#define NAP_NAPECS_ECSQUERYGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE0D330)
+#define NAP_NAPECS_ECSQUERYGROUP_COLLECTEXISTINGRELATEDARCHETYPES_OFFSET UNITYSDK_OFFSET(0x1E427AC0)
+#define NAP_NAPECS_ECSQUERYGROUP_DESTROY_OFFSET UNITYSDK_OFFSET(0x1E427D80)
+#define NAP_NAPECS_ECSQUERYGROUP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E427DD0)
+#define NAP_NAPECS_ECSQUERYGROUP_GETORCREATEQUERY_1_OFFSET UNITYSDK_OFFSET(0x1E427CD0)
+#define NAP_NAPECS_ECSQUERYGROUP_GETORCREATEQUERY_OFFSET UNITYSDK_OFFSET(0x1E427070)
+#define NAP_NAPECS_ECSQUERYGROUP_GET_COMPRELATEDQUERYMAP_OFFSET UNITYSDK_OFFSET(0x1E426EE0)
+#define NAP_NAPECS_ECSQUERYGROUP_GET_QUERIES_OFFSET UNITYSDK_OFFSET(0x1E426ED0)
+#define NAP_NAPECS_ECSQUERYGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1E426EF0)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsQueryGroup_TypeDefinitionIndex = 36012;
+	inline static constexpr unsigned int EcsQueryGroup_TypeDefinitionIndex = 36948;
 
 	class EcsQueryGroup : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::List_1<::Nap::NapECS::EcsQuery*>*>* _compRelatedQueryMap; // 0x10
-		::System::Collections::Generic::List_1<::Nap::NapECS::EcsQuery*>* _queries; // 0x18
-		::System::Collections::Generic::Dictionary_2<::Nap::NapECS::QueryMask, ::Nap::NapECS::EcsQuery*>* _queryMaskMap; // 0x20
-		::Nap::NapECS::EcsWorld* _world; // 0x28
+		::System::Collections::Generic::List_1<::Nap::NapECS::EcsQuery*>* _queries; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::List_1<::Nap::NapECS::EcsQuery*>*>* _compRelatedQueryMap; // 0x18
+		::Nap::NapECS::EcsWorld* _world; // 0x20
+		::System::Collections::Generic::Dictionary_2<::Nap::NapECS::QueryMask, ::Nap::NapECS::EcsQuery*>* _queryMaskMap; // 0x28
 
 		::System::Void _ctor(::Nap::NapECS::EcsWorld* world)
 		{

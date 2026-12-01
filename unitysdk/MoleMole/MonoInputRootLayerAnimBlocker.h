@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/MonoInputAnimBlocker.h"
 
-#define MOLEMOLE_MONOINPUTROOTLAYERANIMBLOCKER__CTOR_OFFSET UNITYSDK_OFFSET(0x14AFFD90)
+#define MOLEMOLE_MONOINPUTROOTLAYERANIMBLOCKER__CTOR_OFFSET UNITYSDK_OFFSET(0x13D24F10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoInputRootLayerAnimBlocker_TypeDefinitionIndex = 40888;
+	inline static constexpr unsigned int MonoInputRootLayerAnimBlocker_TypeDefinitionIndex = 46359;
 
 	class MonoInputRootLayerAnimBlocker : public ::MoleMole::MonoInputAnimBlocker
 	{

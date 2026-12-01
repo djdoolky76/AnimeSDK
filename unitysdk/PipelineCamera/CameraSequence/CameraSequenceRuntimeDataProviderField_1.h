@@ -7,7 +7,7 @@ namespace System::Reflection { class FieldInfo; }
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceRuntimeDataProviderField_1_TypeDefinitionIndex = 36517;
+	inline static constexpr unsigned int CameraSequenceRuntimeDataProviderField_1_TypeDefinitionIndex = 37435;
 
 	template <typename T>
 	class CameraSequenceRuntimeDataProviderField_1 : public ::System::Object

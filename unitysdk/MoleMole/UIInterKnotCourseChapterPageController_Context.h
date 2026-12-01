@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIINTERKNOTCOURSECHAPTERPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18CF7B30)
+#define MOLEMOLE_UIINTERKNOTCOURSECHAPTERPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2F4C90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotCourseChapterPageController_Context_TypeDefinitionIndex = 68928;
+	inline static constexpr unsigned int UIInterKnotCourseChapterPageController_Context_TypeDefinitionIndex = 76173;
 
 	class UIInterKnotCourseChapterPageController_Context : public ::MoleMole::UIControllerContextBase
 	{

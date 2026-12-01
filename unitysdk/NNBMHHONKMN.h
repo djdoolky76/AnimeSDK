@@ -1,0 +1,64 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NDJMLGEEHAC.h"
+
+class GMECMBKBLBC;
+template <typename T> class OFFOKECEPFF_1;
+
+#define NNBMHHONKMN_AGKGNNAIJAF_OFFSET UNITYSDK_OFFSET(0x12A2E0E0)
+#define NNBMHHONKMN_CBKACONHBPC_OFFSET UNITYSDK_OFFSET(0x12A2DF70)
+#define NNBMHHONKMN_DMCEPNJFCDC_OFFSET UNITYSDK_OFFSET(0x12A2DF80)
+#define NNBMHHONKMN_GCBPCEEKCKB_OFFSET UNITYSDK_OFFSET(0x12A2DF90)
+#define NNBMHHONKMN_NHNDIMBGHMI_OFFSET UNITYSDK_OFFSET(0x12A2DFB0)
+#define NNBMHHONKMN_NOFKLBPAOKO_OFFSET UNITYSDK_OFFSET(0x12A2DFA0)
+#define NNBMHHONKMN_ONCREATEPROPERTY_OFFSET UNITYSDK_OFFSET(0x12A2DDC0)
+#define NNBMHHONKMN__CTOR_OFFSET UNITYSDK_OFFSET(0x12A2DF60)
+
+inline static constexpr unsigned int NNBMHHONKMN_TypeDefinitionIndex = 82997;
+
+class NNBMHHONKMN : public ::NDJMLGEEHAC
+{
+public:
+	::OFFOKECEPFF_1<::System::Int32>* _KBCHHBCAOAD_k__BackingField; // 0x88
+	::OFFOKECEPFF_1<::GMECMBKBLBC*>* _ACLOFJLBIPM_k__BackingField; // 0x90
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NNBMHHONKMN__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OnCreateProperty()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NNBMHHONKMN_ONCREATEPROPERTY_OFFSET))(this);
+	}
+
+	::OFFOKECEPFF_1<::GMECMBKBLBC*>* CBKACONHBPC()
+	{
+		return ((::OFFOKECEPFF_1<::GMECMBKBLBC*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + NNBMHHONKMN_CBKACONHBPC_OFFSET))(this);
+	}
+
+	::System::Void DMCEPNJFCDC(::OFFOKECEPFF_1<::System::Int32>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::System::Int32>*))((::PBYTE)hIl2Cpp + NNBMHHONKMN_DMCEPNJFCDC_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::OFFOKECEPFF_1<::System::Int32>* GCBPCEEKCKB()
+	{
+		return ((::OFFOKECEPFF_1<::System::Int32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + NNBMHHONKMN_GCBPCEEKCKB_OFFSET))(this);
+	}
+
+	::System::Void NOFKLBPAOKO(::OFFOKECEPFF_1<::GMECMBKBLBC*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::OFFOKECEPFF_1<::GMECMBKBLBC*>*))((::PBYTE)hIl2Cpp + NNBMHHONKMN_NOFKLBPAOKO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void NHNDIMBGHMI(::System::Int32 ONFHHJELJBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NNBMHHONKMN_NHNDIMBGHMI_OFFSET))(this, ONFHHJELJBN);
+	}
+
+	::System::Int32 AGKGNNAIJAF()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NNBMHHONKMN_AGKGNNAIJAF_OFFSET))(this);
+	}
+};

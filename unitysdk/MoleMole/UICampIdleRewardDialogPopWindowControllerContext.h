@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/JNHGEEOLJKL.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/PPPCOEPIBHN.h"
 
-#define MOLEMOLE_UICAMPIDLEREWARDDIALOGPOPWINDOWCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1738C7B0)
+#define MOLEMOLE_UICAMPIDLEREWARDDIALOGPOPWINDOWCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA50E60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICampIdleRewardDialogPopWindowControllerContext_TypeDefinitionIndex = 60141;
+	inline static constexpr unsigned int UICampIdleRewardDialogPopWindowControllerContext_TypeDefinitionIndex = 88613;
 
 	class UICampIdleRewardDialogPopWindowControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JNHGEEOLJKL m_playType; // 0x28
+		::PPPCOEPIBHN m_playType; // 0x28
 
 		::System::Void _ctor()
 		{

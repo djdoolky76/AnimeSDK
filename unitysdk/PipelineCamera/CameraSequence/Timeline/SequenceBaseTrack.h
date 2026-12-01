@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/PipelineCamera/CameraSequence/Timeline/SequenceCompositeTrack.h"
 
-#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_SEQUENCEBASETRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x200700F0)
+#define PIPELINECAMERA_CAMERASEQUENCE_TIMELINE_SEQUENCEBASETRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x217ED4C0)
 
 namespace PipelineCamera::CameraSequence::Timeline
 {
-	inline static constexpr unsigned int SequenceBaseTrack_TypeDefinitionIndex = 96111;
+	inline static constexpr unsigned int SequenceBaseTrack_TypeDefinitionIndex = 100008;
 
 	class SequenceBaseTrack : public ::PipelineCamera::CameraSequence::Timeline::SequenceCompositeTrack
 	{

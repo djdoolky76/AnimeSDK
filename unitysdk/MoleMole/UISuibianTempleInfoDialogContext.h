@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UISUIBIANTEMPLEINFODIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C8E0B0)
+#define MOLEMOLE_UISUIBIANTEMPLEINFODIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FE0B40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleInfoDialogContext_TypeDefinitionIndex = 64534;
+	inline static constexpr unsigned int UISuibianTempleInfoDialogContext_TypeDefinitionIndex = 62261;
 
 	class UISuibianTempleInfoDialogContext : public ::MoleMole::UIControllerContextBase
 	{

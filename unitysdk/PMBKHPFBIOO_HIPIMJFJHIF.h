@@ -1,0 +1,90 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BNLIKOENJOF.h"
+#include "unitysdk/MoleMole/HollowChessboard/RenderDataHandle.h"
+#include "unitysdk/PIHDMPHIPAH.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/NJHAJMMJLCG.h"
+
+class ALIMKIBDGOD;
+class HCJLBODBDDJ;
+class LJDDBDCCKOE;
+class OBKFMNHJDAC;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define PMBKHPFBIOO_HIPIMJFJHIF_BHOKBPEPDHP_OFFSET UNITYSDK_OFFSET(0x1878E360)
+#define PMBKHPFBIOO_HIPIMJFJHIF_EDBCNNNPDBA_OFFSET UNITYSDK_OFFSET(0x1878E370)
+#define PMBKHPFBIOO_HIPIMJFJHIF_IBIKIOCLIFM_OFFSET UNITYSDK_OFFSET(0x1878E2E0)
+#define PMBKHPFBIOO_HIPIMJFJHIF_JHFCANNGIEH_OFFSET UNITYSDK_OFFSET(0x1878E2D0)
+#define PMBKHPFBIOO_HIPIMJFJHIF_KEEAOKKEBJL_OFFSET UNITYSDK_OFFSET(0x1878E5B0)
+#define PMBKHPFBIOO_HIPIMJFJHIF_KEKGIILLABG_OFFSET UNITYSDK_OFFSET(0x1878E940)
+#define PMBKHPFBIOO_HIPIMJFJHIF_LMECMJAMCLI_OFFSET UNITYSDK_OFFSET(0x1878E990)
+#define PMBKHPFBIOO_HIPIMJFJHIF_MHPACIPADJO_OFFSET UNITYSDK_OFFSET(0x1878E8B0)
+#define PMBKHPFBIOO_HIPIMJFJHIF_PJPMNEMEHCJ_OFFSET UNITYSDK_OFFSET(0x1878E9A0)
+#define PMBKHPFBIOO_HIPIMJFJHIF_PLJLHJJNFGB_OFFSET UNITYSDK_OFFSET(0x1878EA00)
+#define PMBKHPFBIOO_HIPIMJFJHIF__CTOR_OFFSET UNITYSDK_OFFSET(0x1878E2C0)
+
+inline static constexpr unsigned int PMBKHPFBIOO_HIPIMJFJHIF_TypeDefinitionIndex = 76020;
+
+class PMBKHPFBIOO_HIPIMJFJHIF : public ::System::Object
+{
+public:
+	::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::RenderDataHandle>* _FPKBFIBLLLF_k__BackingField; // 0x10
+	::LJDDBDCCKOE* _IDALKIJFEKC_k__BackingField; // 0x18
+	::BNLIKOENJOF CINOKGCNFLK; // 0x20
+
+	::System::Void _ctor(::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::RenderDataHandle>* POFHLHFPKFK)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::RenderDataHandle>*))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF__CTOR_OFFSET))(this, POFHLHFPKFK);
+	}
+
+	::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::RenderDataHandle>* JHFCANNGIEH()
+	{
+		return ((::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::RenderDataHandle>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF_JHFCANNGIEH_OFFSET))(this);
+	}
+
+	::System::Boolean IBIKIOCLIFM()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF_IBIKIOCLIFM_OFFSET))(this);
+	}
+
+	::PIHDMPHIPAH BHOKBPEPDHP()
+	{
+		return ((::PIHDMPHIPAH(*)(::PVOID))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF_BHOKBPEPDHP_OFFSET))(this);
+	}
+
+	::System::Void EDBCNNNPDBA(::NJHAJMMJLCG& JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::NJHAJMMJLCG&))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF_EDBCNNNPDBA_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void KEEAOKKEBJL(::NJHAJMMJLCG& JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::NJHAJMMJLCG&))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF_KEEAOKKEBJL_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void MHPACIPADJO(::OBKFMNHJDAC* EABOFIEFIDM)
+	{
+		return ((::System::Void(*)(::PVOID, ::OBKFMNHJDAC*))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF_MHPACIPADJO_OFFSET))(this, EABOFIEFIDM);
+	}
+
+	::System::Void KEKGIILLABG(::ALIMKIBDGOD* EABOFIEFIDM)
+	{
+		return ((::System::Void(*)(::PVOID, ::ALIMKIBDGOD*))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF_KEKGIILLABG_OFFSET))(this, EABOFIEFIDM);
+	}
+
+	::System::Void LMECMJAMCLI(::LJDDBDCCKOE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::LJDDBDCCKOE*))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF_LMECMJAMCLI_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void PJPMNEMEHCJ(::HCJLBODBDDJ* HFEKEOAHPJP)
+	{
+		return ((::System::Void(*)(::PVOID, ::HCJLBODBDDJ*))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF_PJPMNEMEHCJ_OFFSET))(this, HFEKEOAHPJP);
+	}
+
+	::LJDDBDCCKOE* PLJLHJJNFGB()
+	{
+		return ((::LJDDBDCCKOE*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMBKHPFBIOO_HIPIMJFJHIF_PLJLHJJNFGB_OFFSET))(this);
+	}
+};

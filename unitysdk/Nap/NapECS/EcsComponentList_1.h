@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsComponentList_1_TypeDefinitionIndex = 36036;
+	inline static constexpr unsigned int EcsComponentList_1_TypeDefinitionIndex = 36936;
 
 	template <typename T>
 	class EcsComponentList_1 : public ::System::Object

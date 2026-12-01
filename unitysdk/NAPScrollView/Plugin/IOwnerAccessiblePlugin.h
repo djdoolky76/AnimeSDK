@@ -3,7 +3,7 @@
 
 namespace NAPScrollView::Plugin
 {
-	inline static constexpr unsigned int IOwnerAccessiblePlugin_TypeDefinitionIndex = 80119;
+	inline static constexpr unsigned int IOwnerAccessiblePlugin_TypeDefinitionIndex = 80688;
 
 	class IOwnerAccessiblePlugin
 	{

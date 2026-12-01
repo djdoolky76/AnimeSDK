@@ -3,7 +3,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int Graph_HashSetFormatter_1_TypeDefinitionIndex = 29195;
+	inline static constexpr unsigned int Graph_HashSetFormatter_1_TypeDefinitionIndex = 30965;
 
 	template <typename T>
 	class Graph_HashSetFormatter_1

@@ -6,12 +6,12 @@ namespace MoleMole::Timeline::OverrideAnimation { class SkinOverrideAnimationTra
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define MOLEMOLE_TIMELINE_OVERRIDEANIMATION_SKINOVERRIDEANIMATIONPLAYABLEASSET_ANICLIPKEYS_OFFSET UNITYSDK_OFFSET(0x1FF32300)
-#define MOLEMOLE_TIMELINE_OVERRIDEANIMATION_SKINOVERRIDEANIMATIONPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF32310)
+#define MOLEMOLE_TIMELINE_OVERRIDEANIMATION_SKINOVERRIDEANIMATIONPLAYABLEASSET_ANICLIPKEYS_OFFSET UNITYSDK_OFFSET(0x2169FC00)
+#define MOLEMOLE_TIMELINE_OVERRIDEANIMATION_SKINOVERRIDEANIMATIONPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x2169FC10)
 
 namespace MoleMole::Timeline::OverrideAnimation
 {
-	inline static constexpr unsigned int SkinOverrideAnimationPlayableAsset_TypeDefinitionIndex = 32316;
+	inline static constexpr unsigned int SkinOverrideAnimationPlayableAsset_TypeDefinitionIndex = 33224;
 
 	class SkinOverrideAnimationPlayableAsset : public ::UnityEngine::Timeline::AnimationPlayableAsset
 	{

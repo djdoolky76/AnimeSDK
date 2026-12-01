@@ -4,24 +4,24 @@
 
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_CONFIG_CURVEMOVETRAIT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A040990)
-#define MOLEMOLE_CONFIG_CURVEMOVETRAIT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0409D0)
-#define MOLEMOLE_CONFIG_CURVEMOVETRAIT___C__ONPOSTENTITYREADY_B__18_0_OFFSET UNITYSDK_OFFSET(0x1A0409E0)
+#define MOLEMOLE_CONFIG_CURVEMOVETRAIT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18CBDB60)
+#define MOLEMOLE_CONFIG_CURVEMOVETRAIT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18CBDBA0)
+#define MOLEMOLE_CONFIG_CURVEMOVETRAIT___C__ONPOSTENTITYREADY_B__18_0_OFFSET UNITYSDK_OFFSET(0x18CBDBB0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CurveMoveTrait___c_TypeDefinitionIndex = 48720;
+	inline static constexpr unsigned int CurveMoveTrait___c_TypeDefinitionIndex = 48407;
 
 	class CurveMoveTrait___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CurveMoveTrait___c_TypeDefinitionIndex)->GetStaticField(0x46C00);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CurveMoveTrait___c_TypeDefinitionIndex)->GetStaticField(0x4B9D0);
 		}
 		static ::System::Func_2<::System::Int32, ::System::Single>** StaticGet___9__18_0()
 		{
-			return (::System::Func_2<::System::Int32, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(CurveMoveTrait___c_TypeDefinitionIndex)->GetStaticField(0x46C08);
+			return (::System::Func_2<::System::Int32, ::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(CurveMoveTrait___c_TypeDefinitionIndex)->GetStaticField(0x4B9D8);
 		}
 
 		static ::System::Void _cctor()

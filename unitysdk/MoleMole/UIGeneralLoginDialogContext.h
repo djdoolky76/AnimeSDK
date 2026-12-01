@@ -5,11 +5,11 @@
 namespace MiHoYo::SDK::PluginUI { class MiHoYoSDKUIContainer; }
 namespace MoleMole { class UILoginPageController; }
 
-#define MOLEMOLE_UIGENERALLOGINDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C2CD10)
+#define MOLEMOLE_UIGENERALLOGINDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CDA8940)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralLoginDialogContext_TypeDefinitionIndex = 67923;
+	inline static constexpr unsigned int UIGeneralLoginDialogContext_TypeDefinitionIndex = 47146;
 
 	class UIGeneralLoginDialogContext : public ::MoleMole::UIControllerContextBase
 	{

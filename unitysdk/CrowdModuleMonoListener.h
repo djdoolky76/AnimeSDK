@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define CROWDMODULEMONOLISTENER_UPDATE_OFFSET UNITYSDK_OFFSET(0x193F1110)
-#define CROWDMODULEMONOLISTENER__CTOR_OFFSET UNITYSDK_OFFSET(0x193F1240)
+#define CROWDMODULEMONOLISTENER_UPDATE_OFFSET UNITYSDK_OFFSET(0x103F7FD0)
+#define CROWDMODULEMONOLISTENER__CTOR_OFFSET UNITYSDK_OFFSET(0x103F8100)
 
-inline static constexpr unsigned int CrowdModuleMonoListener_TypeDefinitionIndex = 62435;
+inline static constexpr unsigned int CrowdModuleMonoListener_TypeDefinitionIndex = 79291;
 
 class CrowdModuleMonoListener : public ::UnityEngine::MonoBehaviour
 {

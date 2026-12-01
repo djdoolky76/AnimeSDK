@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickSequencer_1_TypeDefinitionIndex = 8800;
+	inline static constexpr unsigned int TickSequencer_1_TypeDefinitionIndex = 8912;
 
 	template <typename T>
 	class TickSequencer_1 : public ::System::Object

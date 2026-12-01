@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SDoubleKeyValue_3_TypeDefinitionIndex = 8061;
+	inline static constexpr unsigned int SDoubleKeyValue_3_TypeDefinitionIndex = 8604;
 
 	template <typename T1, typename T2, typename T3>
 	struct alignas(8) SDoubleKeyValue_3

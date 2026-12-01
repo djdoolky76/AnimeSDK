@@ -6,19 +6,19 @@
 
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_CONDITIONS_CHECKKEYBOARDINPUT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1DEAC6C0)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKKEYBOARDINPUT_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1DEAC790)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKKEYBOARDINPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEAC7D0)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKKEYBOARDINPUT_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1F4F9BC0)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKKEYBOARDINPUT_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1F4F9C90)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKKEYBOARDINPUT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4F9CD0)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CheckKeyboardInput_TypeDefinitionIndex = 30945;
+	inline static constexpr unsigned int CheckKeyboardInput_TypeDefinitionIndex = 31360;
 
 	class CheckKeyboardInput : public ::NodeCanvas::Framework::ConditionTask
 	{
 	public:
-		::ParadoxNotion::PressTypes pressType; // 0x60
-		::UnityEngine::KeyCode key; // 0x64
+		::UnityEngine::KeyCode key; // 0x60
+		::ParadoxNotion::PressTypes pressType; // 0x64
 
 		::System::Void _ctor()
 		{

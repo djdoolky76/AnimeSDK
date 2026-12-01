@@ -1,32 +1,32 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/FBFAEBLCJMD.h"
+#include "unitysdk/HIIDPCHKCAD.h"
 #include "unitysdk/System/Object.h"
 
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Object; }
 
-#define MOLEMOLE_UICONTROLITEM_DGNAAPGKIPL_OFFSET UNITYSDK_OFFSET(0x19851740)
-#define MOLEMOLE_UICONTROLITEM_DLBFECLPPMN_OFFSET UNITYSDK_OFFSET(0x19851170)
-#define MOLEMOLE_UICONTROLITEM_EQUALS_OFFSET UNITYSDK_OFFSET(0x19850E00)
-#define MOLEMOLE_UICONTROLITEM_FMGMOOODOEF_OFFSET UNITYSDK_OFFSET(0x19851560)
-#define MOLEMOLE_UICONTROLITEM_INCFIJKMIGG_OFFSET UNITYSDK_OFFSET(0x19851100)
-#define MOLEMOLE_UICONTROLITEM_ISMATCH_OFFSET UNITYSDK_OFFSET(0x19850AD0)
-#define MOLEMOLE_UICONTROLITEM_JGBGPJACDOG_OFFSET UNITYSDK_OFFSET(0x19851870)
-#define MOLEMOLE_UICONTROLITEM_NOGJIJMACNO_OFFSET UNITYSDK_OFFSET(0x19851070)
-#define MOLEMOLE_UICONTROLITEM_PADHEHLKBDO_OFFSET UNITYSDK_OFFSET(0x19850EA0)
-#define MOLEMOLE_UICONTROLITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x19851060)
+#define MOLEMOLE_UICONTROLITEM_DFKGBHLNJNB_OFFSET UNITYSDK_OFFSET(0x1BE3E900)
+#define MOLEMOLE_UICONTROLITEM_EMMNMANLOIN_OFFSET UNITYSDK_OFFSET(0x1BE3EAA0)
+#define MOLEMOLE_UICONTROLITEM_EQUALS_OFFSET UNITYSDK_OFFSET(0x1BE3E690)
+#define MOLEMOLE_UICONTROLITEM_FCJEACJMACP_OFFSET UNITYSDK_OFFSET(0x1BE3F080)
+#define MOLEMOLE_UICONTROLITEM_GCBMLKHCMPC_OFFSET UNITYSDK_OFFSET(0x1BE3EA30)
+#define MOLEMOLE_UICONTROLITEM_ILGJKHHHFCN_OFFSET UNITYSDK_OFFSET(0x1BE3F070)
+#define MOLEMOLE_UICONTROLITEM_ISMATCH_OFFSET UNITYSDK_OFFSET(0x1BE3E360)
+#define MOLEMOLE_UICONTROLITEM_LFCIIGEBLMJ_OFFSET UNITYSDK_OFFSET(0x1BE3EE90)
+#define MOLEMOLE_UICONTROLITEM_PAHJGAJIPPK_OFFSET UNITYSDK_OFFSET(0x1BE3E730)
+#define MOLEMOLE_UICONTROLITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE3E8F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIControlItem_TypeDefinitionIndex = 58522;
+	inline static constexpr unsigned int UIControlItem_TypeDefinitionIndex = 75914;
 
 	class UIControlItem : public ::System::Object
 	{
 	public:
 		::System::String* ExportName; // 0x10
-		::FBFAEBLCJMD ExportType; // 0x18
+		::HIIDPCHKCAD ExportType; // 0x18
 		::System::Byte _padding0[0x4];
 		::UnityEngine::Object* ExportObject; // 0x20
 		::System::String* CustomExportTypeName; // 0x28
@@ -36,49 +36,49 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean IsMatch(::System::String* LFPLEJICDJL)
+		::System::Boolean IsMatch(::System::String* GEHLGMNBNFI)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_ISMATCH_OFFSET))(this, LFPLEJICDJL);
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_ISMATCH_OFFSET))(this, GEHLGMNBNFI);
 		}
 
-		::System::Boolean Equals(::System::Object* EIFONLCJOPG)
+		::System::Boolean Equals(::System::Object* CCPFNEJPEPE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_EQUALS_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_EQUALS_OFFSET))(this, CCPFNEJPEPE);
 		}
 
-		::System::Boolean PADHEHLKBDO(::MoleMole::UIControlItem* LIBPKNHDIGP)
+		::MoleMole::UIControlItem* DFKGBHLNJNB()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::UIControlItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_PADHEHLKBDO_OFFSET))(this, LIBPKNHDIGP);
+			return ((::MoleMole::UIControlItem*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_DFKGBHLNJNB_OFFSET))(this);
 		}
 
-		static ::System::Boolean NOGJIJMACNO(::MoleMole::UIControlItem* FFKBEGIHIGG, ::MoleMole::UIControlItem* CKADGLGJJAB)
+		::System::Boolean PAHJGAJIPPK(::MoleMole::UIControlItem* AKKLNKEOECJ)
 		{
-			return ((::System::Boolean(*)(::MoleMole::UIControlItem*, ::MoleMole::UIControlItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_NOGJIJMACNO_OFFSET))(FFKBEGIHIGG, CKADGLGJJAB);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::UIControlItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_PAHJGAJIPPK_OFFSET))(this, AKKLNKEOECJ);
 		}
 
-		static ::System::Boolean INCFIJKMIGG(::MoleMole::UIControlItem* FFKBEGIHIGG, ::MoleMole::UIControlItem* CKADGLGJJAB)
+		static ::System::Boolean GCBMLKHCMPC(::MoleMole::UIControlItem* BIEMAHMEEOM, ::MoleMole::UIControlItem* KHENOEGPMPK)
 		{
-			return ((::System::Boolean(*)(::MoleMole::UIControlItem*, ::MoleMole::UIControlItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_INCFIJKMIGG_OFFSET))(FFKBEGIHIGG, CKADGLGJJAB);
+			return ((::System::Boolean(*)(::MoleMole::UIControlItem*, ::MoleMole::UIControlItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_GCBMLKHCMPC_OFFSET))(BIEMAHMEEOM, KHENOEGPMPK);
 		}
 
-		::System::Void DLBFECLPPMN(::System::Boolean DMPCHKMCDLL, ::UnityEngine::GameObject* JEIDPPCEHLD)
+		::System::Void EMMNMANLOIN(::System::Boolean JNALAKDNCJL, ::UnityEngine::GameObject* NNMAMNEJJAL)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_DLBFECLPPMN_OFFSET))(this, DMPCHKMCDLL, JEIDPPCEHLD);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_EMMNMANLOIN_OFFSET))(this, JNALAKDNCJL, NNMAMNEJJAL);
 		}
 
-		::UnityEngine::GameObject* FMGMOOODOEF()
+		::UnityEngine::GameObject* LFCIIGEBLMJ()
 		{
-			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_FMGMOOODOEF_OFFSET))(this);
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_LFCIIGEBLMJ_OFFSET))(this);
 		}
 
-		::MoleMole::UIControlItem* DGNAAPGKIPL()
+		::System::Boolean ILGJKHHHFCN(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::MoleMole::UIControlItem*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_DGNAAPGKIPL_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_ILGJKHHHFCN_OFFSET))(this, JHCNJMPAMGC);
 		}
 
-		::System::Boolean JGBGPJACDOG(::System::Object* MIALFKCCCPI)
+		static ::System::Boolean FCJEACJMACP(::MoleMole::UIControlItem* BIEMAHMEEOM, ::MoleMole::UIControlItem* KHENOEGPMPK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_JGBGPJACDOG_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Boolean(*)(::MoleMole::UIControlItem*, ::MoleMole::UIControlItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_UICONTROLITEM_FCJEACJMACP_OFFSET))(BIEMAHMEEOM, KHENOEGPMPK);
 		}
 	};
 }

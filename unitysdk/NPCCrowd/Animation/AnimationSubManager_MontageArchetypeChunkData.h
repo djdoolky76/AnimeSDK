@@ -3,15 +3,15 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_MontageArchetypeChunkData_TypeDefinitionIndex = 81124;
+	inline static constexpr unsigned int AnimationSubManager_MontageArchetypeChunkData_TypeDefinitionIndex = 84341;
 
 	enum class AnimationSubManager_MontageArchetypeChunkData : ::System::Int32
 	{
-		BlendingRequest = 3,
-		ClipData = 1,
-		MontageData = 4,
-		TickData = 0,
 		EntityId = 2,
+		ClipData = 1,
+		TickData = 0,
+		BlendingRequest = 3,
 		Max = 5,
+		MontageData = 4,
 	};
 }

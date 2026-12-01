@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int LazyFormatter_1_TypeDefinitionIndex = 30470;
+	inline static constexpr unsigned int LazyFormatter_1_TypeDefinitionIndex = 30911;
 
 	template <typename T>
 	class LazyFormatter_1 : public ::System::Object

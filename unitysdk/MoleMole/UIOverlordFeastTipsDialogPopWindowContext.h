@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class FAFDOHEJMBH;
+class BMCCOANLABH;
 
-#define MOLEMOLE_UIOVERLORDFEASTTIPSDIALOGPOPWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19060000)
+#define MOLEMOLE_UIOVERLORDFEASTTIPSDIALOGPOPWINDOWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A186AD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOverlordFeastTipsDialogPopWindowContext_TypeDefinitionIndex = 89567;
+	inline static constexpr unsigned int UIOverlordFeastTipsDialogPopWindowContext_TypeDefinitionIndex = 51693;
 
 	class UIOverlordFeastTipsDialogPopWindowContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::FAFDOHEJMBH* DevConfig; // 0x28
+		::BMCCOANLABH* DevConfig; // 0x28
 
 		::System::Void _ctor()
 		{

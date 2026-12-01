@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceCollectionInstance_StepResult_TypeDefinitionIndex = 36464;
+	inline static constexpr unsigned int CameraSequenceCollectionInstance_StepResult_TypeDefinitionIndex = 37382;
 
 	enum class CameraSequenceCollectionInstance_StepResult : ::System::Int32
 	{

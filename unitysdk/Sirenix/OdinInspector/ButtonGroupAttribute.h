@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_BUTTONGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7FE80)
+#define SIRENIX_ODININSPECTOR_BUTTONGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D95A0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ButtonGroupAttribute_TypeDefinitionIndex = 7275;
+	inline static constexpr unsigned int ButtonGroupAttribute_TypeDefinitionIndex = 7280;
 
 	class ButtonGroupAttribute : public ::Sirenix::OdinInspector::PropertyGroupAttribute
 	{

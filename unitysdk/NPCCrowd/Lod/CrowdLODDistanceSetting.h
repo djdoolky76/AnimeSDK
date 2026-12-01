@@ -3,12 +3,12 @@
 #include "unitysdk/NPCCrowd/Lod/ELODLevel.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_LOD_CROWDLODDISTANCESETTING_GETLODLEVEL_OFFSET UNITYSDK_OFFSET(0x633750)
-#define NPCCROWD_LOD_CROWDLODDISTANCESETTING_INITLODDEFAULTSETTING_OFFSET UNITYSDK_OFFSET(0x105FAFA0)
+#define NPCCROWD_LOD_CROWDLODDISTANCESETTING_GETLODLEVEL_OFFSET UNITYSDK_OFFSET(0x71FD20)
+#define NPCCROWD_LOD_CROWDLODDISTANCESETTING_INITLODDEFAULTSETTING_OFFSET UNITYSDK_OFFSET(0x120C0620)
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int CrowdLODDistanceSetting_TypeDefinitionIndex = 71449;
+	inline static constexpr unsigned int CrowdLODDistanceSetting_TypeDefinitionIndex = 91065;
 
 	struct alignas(8) CrowdLODDistanceSetting
 	{

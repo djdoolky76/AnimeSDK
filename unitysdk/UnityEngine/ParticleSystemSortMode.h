@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemSortMode_TypeDefinitionIndex = 7755;
+	inline static constexpr unsigned int ParticleSystemSortMode_TypeDefinitionIndex = 7762;
 
 	enum class ParticleSystemSortMode : ::System::Int32
 	{

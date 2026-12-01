@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaEntrustInfoRowWidgetController_EChallengeType_TypeDefinitionIndex = 49762;
+	inline static constexpr unsigned int UIYorozuyaEntrustInfoRowWidgetController_EChallengeType_TypeDefinitionIndex = 64007;
 
 	enum class UIYorozuyaEntrustInfoRowWidgetController_EChallengeType : ::System::Int32
 	{
-		Rally = 1,
 		Hollow = 0,
+		Rally = 1,
 	};
 }

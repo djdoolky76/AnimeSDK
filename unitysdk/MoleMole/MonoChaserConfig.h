@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MONOCHASERCONFIG_GET_DELTA_OFFSET UNITYSDK_OFFSET(0x180F8FA0)
-#define MOLEMOLE_MONOCHASERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x180F8FB0)
+#define MOLEMOLE_MONOCHASERCONFIG_GET_DELTA_OFFSET UNITYSDK_OFFSET(0x1AD4B930)
+#define MOLEMOLE_MONOCHASERCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD4B940)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoChaserConfig_TypeDefinitionIndex = 63814;
+	inline static constexpr unsigned int MonoChaserConfig_TypeDefinitionIndex = 44414;
 
 	class MonoChaserConfig : public ::UnityEngine::MonoBehaviour
 	{

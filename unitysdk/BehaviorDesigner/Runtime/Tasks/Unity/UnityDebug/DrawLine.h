@@ -8,24 +8,24 @@ namespace BehaviorDesigner::Runtime { class SharedColor; }
 namespace BehaviorDesigner::Runtime { class SharedFloat; }
 namespace BehaviorDesigner::Runtime { class SharedVector3; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYDEBUG_DRAWLINE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1F5E45E0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYDEBUG_DRAWLINE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1F5E4210)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYDEBUG_DRAWLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5E46A0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYDEBUG_DRAWLINE___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1F5E4760)
-#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYDEBUG_DRAWLINE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1F5E47F0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYDEBUG_DRAWLINE_ONRESET_OFFSET UNITYSDK_OFFSET(0x20CCBA60)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYDEBUG_DRAWLINE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x20CCB690)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYDEBUG_DRAWLINE__CTOR_OFFSET UNITYSDK_OFFSET(0x20CCBB20)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYDEBUG_DRAWLINE___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x20CCBBE0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKS_UNITY_UNITYDEBUG_DRAWLINE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x20CCBC70)
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::UnityDebug
 {
-	inline static constexpr unsigned int DrawLine_TypeDefinitionIndex = 33908;
+	inline static constexpr unsigned int DrawLine_TypeDefinitionIndex = 34816;
 
 	class DrawLine : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedVector3* end; // 0x58
-		::BehaviorDesigner::Runtime::SharedVector3* start; // 0x60
+		::BehaviorDesigner::Runtime::SharedColor* color; // 0x58
+		::BehaviorDesigner::Runtime::SharedVector3* end; // 0x60
 		::BehaviorDesigner::Runtime::SharedFloat* duration; // 0x68
-		::BehaviorDesigner::Runtime::SharedBool* depthTest; // 0x70
-		::BehaviorDesigner::Runtime::SharedColor* color; // 0x78
+		::BehaviorDesigner::Runtime::SharedVector3* start; // 0x70
+		::BehaviorDesigner::Runtime::SharedBool* depthTest; // 0x78
 
 		::System::Void _ctor()
 		{

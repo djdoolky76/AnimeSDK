@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SkinWeights_TypeDefinitionIndex = 5234;
+	inline static constexpr unsigned int SkinWeights_TypeDefinitionIndex = 5235;
 
 	enum class SkinWeights : ::System::Int32
 	{

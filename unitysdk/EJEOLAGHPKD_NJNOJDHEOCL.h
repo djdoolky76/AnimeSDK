@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/MulticastDelegate.h"
+#include "unitysdk/BMEEHJMEJHI.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+#include "unitysdk/JBDIGMDLACF.h"
+
+class NCAINPCGNCK;
+namespace System { class AsyncCallback; }
+namespace System { class IAsyncResult; }
+namespace System { class Object; }
+
+#define EJEOLAGHPKD_NJNOJDHEOCL_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x17CF42F0)
+#define EJEOLAGHPKD_NJNOJDHEOCL_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x17CF4390)
+#define EJEOLAGHPKD_NJNOJDHEOCL_INVOKE_OFFSET UNITYSDK_OFFSET(0x17CF25E0)
+#define EJEOLAGHPKD_NJNOJDHEOCL__CTOR_OFFSET UNITYSDK_OFFSET(0x17CF0E20)
+
+inline static constexpr unsigned int EJEOLAGHPKD_NJNOJDHEOCL_TypeDefinitionIndex = 61100;
+
+class EJEOLAGHPKD_NJNOJDHEOCL : public ::System::MulticastDelegate
+{
+public:
+	::System::Void _ctor(::System::Object* NHFGOAFILOJ, ::System::IntPtr PJOLMACIHMF)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::IntPtr))((::PBYTE)hIl2Cpp + EJEOLAGHPKD_NJNOJDHEOCL__CTOR_OFFSET))(this, NHFGOAFILOJ, PJOLMACIHMF);
+	}
+
+	::JBDIGMDLACF Invoke(::EFMNFHEMMBN& AADBGMDGJPB, ::BMEEHJMEJHI& JJBDHCABOFN, ::NCAINPCGNCK* PEBMKMOHILN)
+	{
+		return ((::JBDIGMDLACF(*)(::PVOID, ::EFMNFHEMMBN&, ::BMEEHJMEJHI&, ::NCAINPCGNCK*))((::PBYTE)hIl2Cpp + EJEOLAGHPKD_NJNOJDHEOCL_INVOKE_OFFSET))(this, AADBGMDGJPB, JJBDHCABOFN, PEBMKMOHILN);
+	}
+
+	::System::IAsyncResult* BeginInvoke(::EFMNFHEMMBN& AADBGMDGJPB, ::BMEEHJMEJHI& JJBDHCABOFN, ::NCAINPCGNCK* PEBMKMOHILN, ::System::AsyncCallback* FBOBPCBMJCP, ::System::Object* NHFGOAFILOJ)
+	{
+		return ((::System::IAsyncResult*(*)(::PVOID, ::EFMNFHEMMBN&, ::BMEEHJMEJHI&, ::NCAINPCGNCK*, ::System::AsyncCallback*, ::System::Object*))((::PBYTE)hIl2Cpp + EJEOLAGHPKD_NJNOJDHEOCL_BEGININVOKE_OFFSET))(this, AADBGMDGJPB, JJBDHCABOFN, PEBMKMOHILN, FBOBPCBMJCP, NHFGOAFILOJ);
+	}
+
+	::JBDIGMDLACF EndInvoke(::EFMNFHEMMBN& AADBGMDGJPB, ::BMEEHJMEJHI& JJBDHCABOFN, ::System::IAsyncResult* FEJGHKDKIIL)
+	{
+		return ((::JBDIGMDLACF(*)(::PVOID, ::EFMNFHEMMBN&, ::BMEEHJMEJHI&, ::System::IAsyncResult*))((::PBYTE)hIl2Cpp + EJEOLAGHPKD_NJNOJDHEOCL_ENDINVOKE_OFFSET))(this, AADBGMDGJPB, JJBDHCABOFN, FEJGHKDKIIL);
+	}
+};

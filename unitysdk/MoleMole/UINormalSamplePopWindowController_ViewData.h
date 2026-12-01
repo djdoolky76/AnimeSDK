@@ -4,21 +4,21 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UINORMALSAMPLEPOPWINDOWCONTROLLER_VIEWDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15C37F00)
+#define MOLEMOLE_UINORMALSAMPLEPOPWINDOWCONTROLLER_VIEWDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1867D6B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINormalSamplePopWindowController_ViewData_TypeDefinitionIndex = 45689;
+	inline static constexpr unsigned int UINormalSamplePopWindowController_ViewData_TypeDefinitionIndex = 67682;
 
 	class UINormalSamplePopWindowController_ViewData : public ::System::Object
 	{
 	public:
-		::System::String* InputText2; // 0x10
+		::System::String* TextmapKey; // 0x10
 		::System::String* InputText1; // 0x18
-		::System::String* TextmapKey; // 0x20
+		::System::String* InputText2; // 0x20
 		::System::Int32 SomeValue; // 0x28
-		::System::Int32 EntityID; // 0x2C
-		::System::Int32 ItemID; // 0x30
+		::System::Int32 ItemID; // 0x2C
+		::System::Int32 EntityID; // 0x30
 
 		::System::Void _ctor()
 		{

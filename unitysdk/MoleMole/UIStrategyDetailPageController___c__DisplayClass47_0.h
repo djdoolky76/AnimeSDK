@@ -4,12 +4,12 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UISTRATEGYDETAILPAGECONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13AFF150)
-#define MOLEMOLE_UISTRATEGYDETAILPAGECONTROLLER___C__DISPLAYCLASS47_0__ONSTRATEGYBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x13AFF160)
+#define MOLEMOLE_UISTRATEGYDETAILPAGECONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x172BC850)
+#define MOLEMOLE_UISTRATEGYDETAILPAGECONTROLLER___C__DISPLAYCLASS47_0__ONSTRATEGYBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x172BC860)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyDetailPageController___c__DisplayClass47_0_TypeDefinitionIndex = 77811;
+	inline static constexpr unsigned int UIStrategyDetailPageController___c__DisplayClass47_0_TypeDefinitionIndex = 83477;
 
 	class UIStrategyDetailPageController___c__DisplayClass47_0 : public ::System::Object
 	{

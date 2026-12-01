@@ -6,59 +6,59 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Collider; }
 
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_ADDHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468E0F0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_AJEEBNCNHMN_OFFSET UNITYSDK_OFFSET(0x1468FED0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_CLEARHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468E080)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_DLIDBNKMKCO_OFFSET UNITYSDK_OFFSET(0x1468D7D0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_EMPTY_OFFSET UNITYSDK_OFFSET(0x1468F020)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_HASHULLCOLLIDERWITHNOCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468F9B0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_JMPNKFCKKFG_OFFSET UNITYSDK_OFFSET(0x1468FF30)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_LOFMNKAMILC_OFFSET UNITYSDK_OFFSET(0x1468D500)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1468D9E0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1468D710)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1468D440)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468E210)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERHULLCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468E610)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTEROTHERCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468ED00)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERWALLCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468EA40)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_SETDEFAULTHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468E1C0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYCOLLIDERINSTANCEID_OFFSET UNITYSDK_OFFSET(0x1468F5F0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYHITCOLLIDER_1_OFFSET UNITYSDK_OFFSET(0x1468F4E0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468F2E0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYWALLCOLLIDERINSTANCEID_OFFSET UNITYSDK_OFFSET(0x1468F8A0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTERHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468DB20)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTERHULLCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468DC40)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTEROTHERCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468DE90)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTERWALLCOLLIDER_OFFSET UNITYSDK_OFFSET(0x1468DD60)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1468FBD0)
-#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1468FAA0)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_ADDHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A9260)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_CLEARHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A91F0)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_EJNOCDLGEII_OFFSET UNITYSDK_OFFSET(0x164AB1C0)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_EMPTY_OFFSET UNITYSDK_OFFSET(0x164AA280)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_HASHULLCOLLIDERWITHNOCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164AAC40)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_HIEEEIFAPIL_OFFSET UNITYSDK_OFFSET(0x164AB160)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_MOMPAGGCGNO_OFFSET UNITYSDK_OFFSET(0x164A8850)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_OGBIOAILLCO_OFFSET UNITYSDK_OFFSET(0x164A8580)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x164A8A60)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x164A8790)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x164A84C0)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A9380)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERHULLCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A97B0)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTEROTHERCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A9F30)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERWALLCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A9C30)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_SETDEFAULTHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A9330)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYCOLLIDERINSTANCEID_OFFSET UNITYSDK_OFFSET(0x164AA880)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYHITCOLLIDER_1_OFFSET UNITYSDK_OFFSET(0x164AA770)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164AA570)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYWALLCOLLIDERINSTANCEID_OFFSET UNITYSDK_OFFSET(0x164AAB30)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTERHITCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A8BA0)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTERHULLCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A8D00)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTEROTHERCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A8FC0)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTERWALLCOLLIDER_OFFSET UNITYSDK_OFFSET(0x164A8E60)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x164AAE60)
+#define MOLEMOLE_MONOENTITYCOLLIDERMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x164AAD30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEntityColliderManager_TypeDefinitionIndex = 65576;
+	inline static constexpr unsigned int MonoEntityColliderManager_TypeDefinitionIndex = 96717;
 
 	class MonoEntityColliderManager : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>** StaticGet_BFGDEACGEHP()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>** StaticGet_KDGLHILBGCD()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityColliderManager_TypeDefinitionIndex)->GetStaticField(0x4C160);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityColliderManager_TypeDefinitionIndex)->GetStaticField(0x4BAC0);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>** StaticGet_DFJMNPNEKEE()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>** StaticGet_JLJOMOPLODJ()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityColliderManager_TypeDefinitionIndex)->GetStaticField(0x4C168);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityColliderManager_TypeDefinitionIndex)->GetStaticField(0x4BAC8);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>** StaticGet_OGHGFDEHIED()
+		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet_DOGPCOMEPDJ()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityColliderManager_TypeDefinitionIndex)->GetStaticField(0x4C170);
+			return (::System::Collections::Generic::List_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityColliderManager_TypeDefinitionIndex)->GetStaticField(0x4BAD0);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>** StaticGet_AFPBDDODGIF()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>** StaticGet_HICKIGFHMKF()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityColliderManager_TypeDefinitionIndex)->GetStaticField(0x4C178);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityColliderManager_TypeDefinitionIndex)->GetStaticField(0x4BAD8);
 		}
-		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet_BKBJDFKFCOM()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>** StaticGet_PNNICPIILLA()
 		{
-			return (::System::Collections::Generic::List_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityColliderManager_TypeDefinitionIndex)->GetStaticField(0x4C180);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityColliderManager_TypeDefinitionIndex)->GetStaticField(0x4BAE0);
 		}
 		::UnityEngine::Collider* defaultHitCollider; // 0x18
 		::System::Collections::Generic::List_1<::UnityEngine::Collider*>* triggerColliderList; // 0x20
@@ -68,18 +68,18 @@ namespace MoleMole
 		::System::Collections::Generic::List_1<::UnityEngine::Collider*>* hullColliderInitEntityNoCollider; // 0x40
 		::Il2CppArray<::UnityEngine::Collider*>* hullColliderWithEntityNoCollider; // 0x48
 		::System::Collections::Generic::List_1<::UnityEngine::Collider*>* otherColliderList; // 0x50
-		::System::Boolean OAJGKAAHKAE; // 0x58
+		::System::Boolean FGELJFMLPGE; // 0x58
 		::System::Byte _padding0[0x7];
-		::System::Collections::Generic::List_1<::System::Int32>* FLOGEFJPHII; // 0x60
-		::System::Boolean DNKFJAOELPI; // 0x68
+		::System::Collections::Generic::List_1<::System::Int32>* KMGCLBCGGEA; // 0x60
+		::System::Boolean OKCDEKGAIDO; // 0x68
 		::System::Byte _padding1[0x7];
-		::System::Collections::Generic::List_1<::System::Int32>* FCAEHCBNFFP; // 0x70
-		::System::Boolean GEIFFLGICCJ; // 0x78
+		::System::Collections::Generic::List_1<::System::Int32>* GPCFJKDBOHO; // 0x70
+		::System::Boolean JFIJKCHPGJC; // 0x78
 		::System::Byte _padding2[0x7];
-		::System::Collections::Generic::List_1<::System::Int32>* EFCFBBGFKFE; // 0x80
-		::System::Boolean GAILFABCDFJ; // 0x88
+		::System::Collections::Generic::List_1<::System::Int32>* PKNLHBLCOFF; // 0x80
+		::System::Boolean KFFKAAANGCE; // 0x88
 		::System::Byte _padding3[0x7];
-		::System::Collections::Generic::List_1<::System::Int32>* GCDECEHOIDJ; // 0x90
+		::System::Collections::Generic::List_1<::System::Int32>* ICKNMEDPKGA; // 0x90
 
 		::System::Void _ctor()
 		{
@@ -111,19 +111,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_CLEARHITCOLLIDER_OFFSET))(this);
 		}
 
-		::System::Void AddHitCollider(::UnityEngine::Collider* GACDOMHGKFG)
+		::System::Void AddHitCollider(::UnityEngine::Collider* BDGDECMOEKC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_ADDHITCOLLIDER_OFFSET))(this, GACDOMHGKFG);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_ADDHITCOLLIDER_OFFSET))(this, BDGDECMOEKC);
 		}
 
-		::System::Void SetDefaultHitCollider(::UnityEngine::Collider* GACDOMHGKFG)
+		::System::Void SetDefaultHitCollider(::UnityEngine::Collider* BDGDECMOEKC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_SETDEFAULTHITCOLLIDER_OFFSET))(this, GACDOMHGKFG);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_SETDEFAULTHITCOLLIDER_OFFSET))(this, BDGDECMOEKC);
 		}
 
-		::System::Void RegisterHitCollider(::System::UInt32 BKLGNCBNEGM)
+		::System::Void RegisterHitCollider(::System::UInt32 HJCGMCBJIIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERHITCOLLIDER_OFFSET))(this, BKLGNCBNEGM);
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERHITCOLLIDER_OFFSET))(this, HJCGMCBJIIM);
 		}
 
 		::System::Void UnRegisterHitCollider()
@@ -131,9 +131,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTERHITCOLLIDER_OFFSET))(this);
 		}
 
-		::System::Void RegisterHullCollider(::System::UInt32 BKLGNCBNEGM)
+		::System::Void RegisterHullCollider(::System::UInt32 HJCGMCBJIIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERHULLCOLLIDER_OFFSET))(this, BKLGNCBNEGM);
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERHULLCOLLIDER_OFFSET))(this, HJCGMCBJIIM);
 		}
 
 		::System::Void UnRegisterHullCollider()
@@ -141,9 +141,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTERHULLCOLLIDER_OFFSET))(this);
 		}
 
-		::System::Void RegisterWallCollider(::System::UInt32 BKLGNCBNEGM)
+		::System::Void RegisterWallCollider(::System::UInt32 HJCGMCBJIIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERWALLCOLLIDER_OFFSET))(this, BKLGNCBNEGM);
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTERWALLCOLLIDER_OFFSET))(this, HJCGMCBJIIM);
 		}
 
 		::System::Void UnRegisterWallCollider()
@@ -151,9 +151,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_UNREGISTERWALLCOLLIDER_OFFSET))(this);
 		}
 
-		::System::Void RegisterOtherCollider(::System::UInt32 BKLGNCBNEGM)
+		::System::Void RegisterOtherCollider(::System::UInt32 HJCGMCBJIIM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTEROTHERCOLLIDER_OFFSET))(this, BKLGNCBNEGM);
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_REGISTEROTHERCOLLIDER_OFFSET))(this, HJCGMCBJIIM);
 		}
 
 		::System::Void UnRegisterOtherCollider()
@@ -166,49 +166,49 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_EMPTY_OFFSET))();
 		}
 
-		static ::System::Boolean TryGetRegisterEntityByHitCollider(::UnityEngine::Collider* EHHHMFKHNAI, ::System::UInt32& BKLGNCBNEGM)
+		static ::System::Boolean TryGetRegisterEntityByHitCollider(::UnityEngine::Collider* ECPAKIFJBGP, ::System::UInt32& HJCGMCBJIIM)
 		{
-			return ((::System::Boolean(*)(::UnityEngine::Collider*, ::System::UInt32&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYHITCOLLIDER_OFFSET))(EHHHMFKHNAI, BKLGNCBNEGM);
+			return ((::System::Boolean(*)(::UnityEngine::Collider*, ::System::UInt32&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYHITCOLLIDER_OFFSET))(ECPAKIFJBGP, HJCGMCBJIIM);
 		}
 
-		static ::System::Boolean TryGetRegisterEntityByHitCollider_1(::System::Int32 PIPGGOOELKG, ::System::UInt32& BKLGNCBNEGM)
+		static ::System::Boolean TryGetRegisterEntityByHitCollider_1(::System::Int32 OJOFHKBFGGH, ::System::UInt32& HJCGMCBJIIM)
 		{
-			return ((::System::Boolean(*)(::System::Int32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYHITCOLLIDER_1_OFFSET))(PIPGGOOELKG, BKLGNCBNEGM);
+			return ((::System::Boolean(*)(::System::Int32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYHITCOLLIDER_1_OFFSET))(OJOFHKBFGGH, HJCGMCBJIIM);
 		}
 
-		static ::System::Boolean TryGetRegisterEntityByColliderInstanceId(::System::Int32 PIPGGOOELKG, ::System::UInt32& BKLGNCBNEGM)
+		static ::System::Boolean TryGetRegisterEntityByColliderInstanceId(::System::Int32 OJOFHKBFGGH, ::System::UInt32& HJCGMCBJIIM)
 		{
-			return ((::System::Boolean(*)(::System::Int32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYCOLLIDERINSTANCEID_OFFSET))(PIPGGOOELKG, BKLGNCBNEGM);
+			return ((::System::Boolean(*)(::System::Int32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYCOLLIDERINSTANCEID_OFFSET))(OJOFHKBFGGH, HJCGMCBJIIM);
 		}
 
-		static ::System::Boolean TryGetRegisterEntityByWallColliderInstanceId(::System::Int32 MGGAKIBNMMF, ::System::UInt32& BKLGNCBNEGM)
+		static ::System::Boolean TryGetRegisterEntityByWallColliderInstanceId(::System::Int32 PJFONPIFAAF, ::System::UInt32& HJCGMCBJIIM)
 		{
-			return ((::System::Boolean(*)(::System::Int32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYWALLCOLLIDERINSTANCEID_OFFSET))(MGGAKIBNMMF, BKLGNCBNEGM);
+			return ((::System::Boolean(*)(::System::Int32, ::System::UInt32&))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_TRYGETREGISTERENTITYBYWALLCOLLIDERINSTANCEID_OFFSET))(PJFONPIFAAF, HJCGMCBJIIM);
 		}
 
-		static ::System::Boolean HasHullColliderWithNoCollider(::System::Int32 COMHHPENHFH)
+		static ::System::Boolean HasHullColliderWithNoCollider(::System::Int32 AFEMMCAAAIP)
 		{
-			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_HASHULLCOLLIDERWITHNOCOLLIDER_OFFSET))(COMHHPENHFH);
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_HASHULLCOLLIDERWITHNOCOLLIDER_OFFSET))(AFEMMCAAAIP);
 		}
 
-		::System::Void DLIDBNKMKCO()
+		::System::Void HIEEEIFAPIL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_DLIDBNKMKCO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_HIEEEIFAPIL_OFFSET))(this);
 		}
 
-		::System::Void AJEEBNCNHMN()
+		::System::Void EJNOCDLGEII()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_AJEEBNCNHMN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_EJNOCDLGEII_OFFSET))(this);
 		}
 
-		::System::Void JMPNKFCKKFG()
+		::System::Void MOMPAGGCGNO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_JMPNKFCKKFG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_MOMPAGGCGNO_OFFSET))(this);
 		}
 
-		::System::Void LOFMNKAMILC()
+		::System::Void OGBIOAILLCO()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_LOFMNKAMILC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYCOLLIDERMANAGER_OGBIOAILLCO_OFFSET))(this);
 		}
 	};
 }

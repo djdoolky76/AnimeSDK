@@ -5,22 +5,22 @@
 namespace MoleMole { class ConfigRhythmMoveBeatMap; }
 namespace System { template <typename T> class Func_1; }
 
-#define CONFIGRHYTHMMOVEBEATMAPDATAMODULE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x12050740)
-#define CONFIGRHYTHMMOVEBEATMAPDATAMODULE___C__CREATEOP_B__2_0_OFFSET UNITYSDK_OFFSET(0x12050790)
-#define CONFIGRHYTHMMOVEBEATMAPDATAMODULE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x12050780)
+#define CONFIGRHYTHMMOVEBEATMAPDATAMODULE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x191DF900)
+#define CONFIGRHYTHMMOVEBEATMAPDATAMODULE___C__CREATEOP_B__2_0_OFFSET UNITYSDK_OFFSET(0x191DF950)
+#define CONFIGRHYTHMMOVEBEATMAPDATAMODULE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x191DF940)
 
-inline static constexpr unsigned int ConfigRhythmMoveBeatMapDataModule___c_TypeDefinitionIndex = 90935;
+inline static constexpr unsigned int ConfigRhythmMoveBeatMapDataModule___c_TypeDefinitionIndex = 78542;
 
 class ConfigRhythmMoveBeatMapDataModule___c : public ::System::Object
 {
 public:
-	static ::System::Func_1<::MoleMole::ConfigRhythmMoveBeatMap*>** StaticGet___9__2_0()
-	{
-		return (::System::Func_1<::MoleMole::ConfigRhythmMoveBeatMap*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigRhythmMoveBeatMapDataModule___c_TypeDefinitionIndex)->GetStaticField(0x430E0);
-	}
 	static ::System::Object** StaticGet___9()
 	{
-		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ConfigRhythmMoveBeatMapDataModule___c_TypeDefinitionIndex)->GetStaticField(0x430E8);
+		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ConfigRhythmMoveBeatMapDataModule___c_TypeDefinitionIndex)->GetStaticField(0x43690);
+	}
+	static ::System::Func_1<::MoleMole::ConfigRhythmMoveBeatMap*>** StaticGet___9__2_0()
+	{
+		return (::System::Func_1<::MoleMole::ConfigRhythmMoveBeatMap*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigRhythmMoveBeatMapDataModule___c_TypeDefinitionIndex)->GetStaticField(0x43698);
 	}
 
 	static ::System::Void _cctor()

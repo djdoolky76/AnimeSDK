@@ -5,18 +5,18 @@
 namespace MoleMole { class UIInLevelRamielCrosshairChildWindowController; }
 namespace MoleMole::Battle { class HighLightAirCombatSubSystem; }
 
-#define MOLEMOLE_BATTLE_HIGHLIGHTAIRCOMBATSUBSYSTEM___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x131BA630)
-#define MOLEMOLE_BATTLE_HIGHLIGHTAIRCOMBATSUBSYSTEM___C__DISPLAYCLASS20_0__SETCROSSHAIRVISIBLE_B__0_OFFSET UNITYSDK_OFFSET(0x131BA640)
+#define MOLEMOLE_BATTLE_HIGHLIGHTAIRCOMBATSUBSYSTEM___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x144F7260)
+#define MOLEMOLE_BATTLE_HIGHLIGHTAIRCOMBATSUBSYSTEM___C__DISPLAYCLASS20_0__SETCROSSHAIRVISIBLE_B__0_OFFSET UNITYSDK_OFFSET(0x144F7270)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int HighLightAirCombatSubSystem___c__DisplayClass20_0_TypeDefinitionIndex = 83430;
+	inline static constexpr unsigned int HighLightAirCombatSubSystem___c__DisplayClass20_0_TypeDefinitionIndex = 43168;
 
 	class HighLightAirCombatSubSystem___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::Battle::HighLightAirCombatSubSystem* __4__this; // 0x10
-		::MoleMole::UIInLevelRamielCrosshairChildWindowController* controller; // 0x18
+		::MoleMole::UIInLevelRamielCrosshairChildWindowController* controller; // 0x10
+		::MoleMole::Battle::HighLightAirCombatSubSystem* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

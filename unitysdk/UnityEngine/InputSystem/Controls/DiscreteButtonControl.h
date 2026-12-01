@@ -3,23 +3,23 @@
 #include "unitysdk/UnityEngine/InputSystem/Controls/ButtonControl.h"
 #include "unitysdk/UnityEngine/InputSystem/Controls/DiscreteButtonControl_WriteMode.h"
 
-#define UNITYENGINE_INPUTSYSTEM_CONTROLS_DISCRETEBUTTONCONTROL_FINISHSETUP_OFFSET UNITYSDK_OFFSET(0x1F5E9840)
-#define UNITYENGINE_INPUTSYSTEM_CONTROLS_DISCRETEBUTTONCONTROL_READUNPROCESSEDVALUEFROMSTATE_OFFSET UNITYSDK_OFFSET(0x1F5E9940)
-#define UNITYENGINE_INPUTSYSTEM_CONTROLS_DISCRETEBUTTONCONTROL_WRITEVALUEINTOSTATE_OFFSET UNITYSDK_OFFSET(0x1F5E99E0)
-#define UNITYENGINE_INPUTSYSTEM_CONTROLS_DISCRETEBUTTONCONTROL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5E9AB0)
+#define UNITYENGINE_INPUTSYSTEM_CONTROLS_DISCRETEBUTTONCONTROL_FINISHSETUP_OFFSET UNITYSDK_OFFSET(0x20CD0CD0)
+#define UNITYENGINE_INPUTSYSTEM_CONTROLS_DISCRETEBUTTONCONTROL_READUNPROCESSEDVALUEFROMSTATE_OFFSET UNITYSDK_OFFSET(0x20CD0DD0)
+#define UNITYENGINE_INPUTSYSTEM_CONTROLS_DISCRETEBUTTONCONTROL_WRITEVALUEINTOSTATE_OFFSET UNITYSDK_OFFSET(0x20CD0E70)
+#define UNITYENGINE_INPUTSYSTEM_CONTROLS_DISCRETEBUTTONCONTROL__CTOR_OFFSET UNITYSDK_OFFSET(0x20CD0F40)
 
 namespace UnityEngine::InputSystem::Controls
 {
-	inline static constexpr unsigned int DiscreteButtonControl_TypeDefinitionIndex = 32079;
+	inline static constexpr unsigned int DiscreteButtonControl_TypeDefinitionIndex = 32987;
 
 	class DiscreteButtonControl : public ::UnityEngine::InputSystem::Controls::ButtonControl
 	{
 	public:
-		::System::Int32 maxValue; // 0x120
+		::System::Int32 nullValue; // 0x120
 		::System::Int32 wrapAtValue; // 0x124
 		::System::Int32 minValue; // 0x128
-		::System::Int32 nullValue; // 0x12C
-		::UnityEngine::InputSystem::Controls::DiscreteButtonControl_WriteMode writeMode; // 0x130
+		::UnityEngine::InputSystem::Controls::DiscreteButtonControl_WriteMode writeMode; // 0x12C
+		::System::Int32 maxValue; // 0x130
 
 		::System::Void _ctor()
 		{

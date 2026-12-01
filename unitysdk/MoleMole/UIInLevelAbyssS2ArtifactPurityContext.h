@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace System { class Action; }
 
-#define MOLEMOLE_UIINLEVELABYSSS2ARTIFACTPURITYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18C7F3E0)
+#define MOLEMOLE_UIINLEVELABYSSS2ARTIFACTPURITYCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2C2FA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelAbyssS2ArtifactPurityContext_TypeDefinitionIndex = 66967;
+	inline static constexpr unsigned int UIInLevelAbyssS2ArtifactPurityContext_TypeDefinitionIndex = 69435;
 
 	class UIInLevelAbyssS2ArtifactPurityContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::HGAJKHIMKJP* TargetItemData; // 0x28
-		::System::Action* OnFinish; // 0x30
-		::HGAJKHIMKJP* SourceItemData; // 0x38
+		::LLCDNGJDBDO* SourceItemData; // 0x28
+		::LLCDNGJDBDO* TargetItemData; // 0x30
+		::System::Action* OnFinish; // 0x38
 		::System::Boolean IsNew; // 0x40
 
 		::System::Void _ctor()

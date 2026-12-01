@@ -5,24 +5,24 @@
 namespace MoleMole::Config { class FloorStreamingLayerLoadGroupStateEntry; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x142C1540)
-#define FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x142C1580)
-#define FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__ONENABLE_B__2_0_OFFSET UNITYSDK_OFFSET(0x142C1590)
+#define FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13B75DB0)
+#define FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13B75DF0)
+#define FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__ONENABLE_B__2_0_OFFSET UNITYSDK_OFFSET(0x13B75E00)
 
 namespace Foundation::ViewObject::Donjon
 {
-	inline static constexpr unsigned int FloorStreamingLayerLoadComponent___c_TypeDefinitionIndex = 45919;
+	inline static constexpr unsigned int FloorStreamingLayerLoadComponent___c_TypeDefinitionIndex = 57808;
 
 	class FloorStreamingLayerLoadComponent___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::MoleMole::Config::FloorStreamingLayerLoadGroupStateEntry*, ::System::Int32>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::MoleMole::Config::FloorStreamingLayerLoadGroupStateEntry*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(FloorStreamingLayerLoadComponent___c_TypeDefinitionIndex)->GetStaticField(0x3ADF0);
+			return (::System::Func_2<::MoleMole::Config::FloorStreamingLayerLoadGroupStateEntry*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(FloorStreamingLayerLoadComponent___c_TypeDefinitionIndex)->GetStaticField(0x3DCC0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(FloorStreamingLayerLoadComponent___c_TypeDefinitionIndex)->GetStaticField(0x3ADF8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(FloorStreamingLayerLoadComponent___c_TypeDefinitionIndex)->GetStaticField(0x3DCC8);
 		}
 
 		static ::System::Void _cctor()

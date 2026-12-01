@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIABYSSS2ROLECHALLENGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14BE7870)
+#define MOLEMOLE_UIABYSSS2ROLECHALLENGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC93210)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2RoleChallengeContext_TypeDefinitionIndex = 50777;
+	inline static constexpr unsigned int UIAbyssS2RoleChallengeContext_TypeDefinitionIndex = 78428;
 
 	class UIAbyssS2RoleChallengeContext : public ::MoleMole::UIControllerContextBase
 	{

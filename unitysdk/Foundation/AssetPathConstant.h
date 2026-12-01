@@ -5,61 +5,61 @@
 
 namespace System { class String; }
 
-#define FOUNDATION_ASSETPATHCONSTANT_GETUPDATEBLOCKPATH_1_OFFSET UNITYSDK_OFFSET(0x1F3760A0)
-#define FOUNDATION_ASSETPATHCONSTANT_GETUPDATEBLOCKPATH_OFFSET UNITYSDK_OFFSET(0x1F375F40)
-#define FOUNDATION_ASSETPATHCONSTANT_GETUPDATEBLOCKRELATIVEPATH_OFFSET UNITYSDK_OFFSET(0x1F3764C0)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEAUDIOPATH_OFFSET UNITYSDK_OFFSET(0x1F375CA0)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEBLOCKROOT_OFFSET UNITYSDK_OFFSET(0x1F3755E0)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEBUNDLEROOT_OFFSET UNITYSDK_OFFSET(0x1F375500)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEFILEROOT_OFFSET UNITYSDK_OFFSET(0x1F375240)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEMISCPATH_OFFSET UNITYSDK_OFFSET(0x1F375E60)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEVIDEOPATH_OFFSET UNITYSDK_OFFSET(0x1F375D80)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_TEMPFILEROOT_OFFSET UNITYSDK_OFFSET(0x1F3753A0)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEAUDIOPATH_OFFSET UNITYSDK_OFFSET(0x1F375A00)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEBLOCKPATH_OFFSET UNITYSDK_OFFSET(0x1F3758A0)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEBUNDLEPATH_OFFSET UNITYSDK_OFFSET(0x1F375740)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEFILEROOT_OFFSET UNITYSDK_OFFSET(0x1F3750E0)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEMISCPATH_OFFSET UNITYSDK_OFFSET(0x1F375BC0)
-#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEVIDEOPATH_OFFSET UNITYSDK_OFFSET(0x1F375AE0)
+#define FOUNDATION_ASSETPATHCONSTANT_GETUPDATEBLOCKPATH_1_OFFSET UNITYSDK_OFFSET(0x208F13A0)
+#define FOUNDATION_ASSETPATHCONSTANT_GETUPDATEBLOCKPATH_OFFSET UNITYSDK_OFFSET(0x208F1240)
+#define FOUNDATION_ASSETPATHCONSTANT_GETUPDATEBLOCKRELATIVEPATH_OFFSET UNITYSDK_OFFSET(0x208F17C0)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEAUDIOPATH_OFFSET UNITYSDK_OFFSET(0x208F0FA0)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEBLOCKROOT_OFFSET UNITYSDK_OFFSET(0x208F08E0)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEBUNDLEROOT_OFFSET UNITYSDK_OFFSET(0x208F0800)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEFILEROOT_OFFSET UNITYSDK_OFFSET(0x208F0540)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEMISCPATH_OFFSET UNITYSDK_OFFSET(0x208F1160)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_BASEVIDEOPATH_OFFSET UNITYSDK_OFFSET(0x208F1080)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_TEMPFILEROOT_OFFSET UNITYSDK_OFFSET(0x208F06A0)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEAUDIOPATH_OFFSET UNITYSDK_OFFSET(0x208F0D00)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEBLOCKPATH_OFFSET UNITYSDK_OFFSET(0x208F0BA0)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEBUNDLEPATH_OFFSET UNITYSDK_OFFSET(0x208F0A40)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEFILEROOT_OFFSET UNITYSDK_OFFSET(0x208F03E0)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEMISCPATH_OFFSET UNITYSDK_OFFSET(0x208F0EC0)
+#define FOUNDATION_ASSETPATHCONSTANT_GET_UPDATEVIDEOPATH_OFFSET UNITYSDK_OFFSET(0x208F0DE0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AssetPathConstant_TypeDefinitionIndex = 7904;
+	inline static constexpr unsigned int AssetPathConstant_TypeDefinitionIndex = 7879;
 
 	class AssetPathConstant : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet__UpdateBundlePath()
+		static ::System::String** StaticGet__cacheVersionFilePath()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x7480);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74C0);
 		}
 		static ::System::String** StaticGet__updateFileRoot()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x7488);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74C8);
 		}
-		static ::System::String** StaticGet__cacheConfigBinFilePath()
+		static ::System::String** StaticGet__UpdateBundlePath()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x7490);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74D0);
 		}
 		static ::System::String** StaticGet__baseFileRoot()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x7498);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74D8);
 		}
-		static ::System::String** StaticGet__cacheVersionFilePath()
+		static ::System::String** StaticGet__cacheConfigBinFilePath()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74A0);
-		}
-		static ::System::String** StaticGet__BaseBlockRoot()
-		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74A8);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74E0);
 		}
 		static ::System::String** StaticGet__UpdateBlockPath()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74B0);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74E8);
 		}
 		static ::System::String** StaticGet__tempFileRoot()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74B8);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74F0);
+		}
+		static ::System::String** StaticGet__BaseBlockRoot()
+		{
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AssetPathConstant_TypeDefinitionIndex)->GetStaticField(0x74F8);
 		}
 		// static const ::System::String* AppStoreCDNUrl; // 0x0
 		// static const ::System::String* RealCDNUrl; // 0x0

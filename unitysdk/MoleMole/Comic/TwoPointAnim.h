@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_COMIC_TWOPOINTANIM_ONSTARTPOSITIONCHANGE_OFFSET UNITYSDK_OFFSET(0x1FF301B0)
-#define MOLEMOLE_COMIC_TWOPOINTANIM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF301C0)
+#define MOLEMOLE_COMIC_TWOPOINTANIM_ONSTARTPOSITIONCHANGE_OFFSET UNITYSDK_OFFSET(0x2169DAB0)
+#define MOLEMOLE_COMIC_TWOPOINTANIM__CTOR_OFFSET UNITYSDK_OFFSET(0x2169DAC0)
 
 namespace MoleMole::Comic
 {
-	inline static constexpr unsigned int TwoPointAnim_TypeDefinitionIndex = 32221;
+	inline static constexpr unsigned int TwoPointAnim_TypeDefinitionIndex = 33129;
 
 	class TwoPointAnim : public ::MoleMole::Comic::IComicAnim
 	{

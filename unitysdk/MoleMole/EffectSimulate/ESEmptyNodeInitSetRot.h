@@ -5,13 +5,13 @@
 namespace MoleMole::EffectSimulate { class EffectMeshRendererBillboardComponent; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT_MLOKIDFFEPH_OFFSET UNITYSDK_OFFSET(0x1B8C8B60)
-#define MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT_PKOOKCIHDHF_OFFSET UNITYSDK_OFFSET(0x1B8C8750)
-#define MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8C8B40)
+#define MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT_AOGLMMAELAJ_OFFSET UNITYSDK_OFFSET(0x1D2024D0)
+#define MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT_HFJGHOBBBBN_OFFSET UNITYSDK_OFFSET(0x1D2020C0)
+#define MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2024B0)
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int ESEmptyNodeInitSetRot_TypeDefinitionIndex = 63156;
+	inline static constexpr unsigned int ESEmptyNodeInitSetRot_TypeDefinitionIndex = 65989;
 
 	class ESEmptyNodeInitSetRot : public ::MoleMole::EffectSimulate::ESEmptyNodeInitTransformBehavior
 	{
@@ -23,14 +23,14 @@ namespace MoleMole::EffectSimulate
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT__CTOR_OFFSET))(this);
 		}
 
-		::System::Void PKOOKCIHDHF(::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::System::Void HFJGHOBBBBN(::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT_PKOOKCIHDHF_OFFSET))(this, NJOAJLDJCCJ);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT_HFJGHOBBBBN_OFFSET))(this, GMMOMGHMCJI);
 		}
 
-		::System::Void MLOKIDFFEPH(::UnityEngine::GameObject* MIALFKCCCPI)
+		::System::Void AOGLMMAELAJ(::UnityEngine::GameObject* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT_MLOKIDFFEPH_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESEMPTYNODEINITSETROT_AOGLMMAELAJ_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

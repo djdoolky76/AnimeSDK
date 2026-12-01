@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int IAimModeCameraConfig_TypeDefinitionIndex = 71840;
+	inline static constexpr unsigned int IAimModeCameraConfig_TypeDefinitionIndex = 84127;
 
 	class IAimModeCameraConfig
 	{

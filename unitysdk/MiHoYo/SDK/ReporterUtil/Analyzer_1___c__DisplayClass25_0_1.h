@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::ReporterUtil
 {
-	inline static constexpr unsigned int Analyzer_1___c__DisplayClass25_0_1_TypeDefinitionIndex = 35666;
+	inline static constexpr unsigned int Analyzer_1___c__DisplayClass25_0_1_TypeDefinitionIndex = 36581;
 
 	template <typename T>
 	class Analyzer_1___c__DisplayClass25_0_1 : public ::System::Object

@@ -7,33 +7,33 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAINIT_GETZOOMRANGE_OFFSET UNITYSDK_OFFSET(0x1B9200F0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAINIT_INITCAMERAPIPELINE_OFFSET UNITYSDK_OFFSET(0x1B91FD10)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAINIT_ONCHANGEUSECAMERAPIPELINE_OFFSET UNITYSDK_OFFSET(0x1B91FCD0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAINIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B920180)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAINIT_GETZOOMRANGE_OFFSET UNITYSDK_OFFSET(0x1D164250)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAINIT_INITCAMERAPIPELINE_OFFSET UNITYSDK_OFFSET(0x1D163E70)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAINIT_ONCHANGEUSECAMERAPIPELINE_OFFSET UNITYSDK_OFFSET(0x1D163E30)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERAINIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1642E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowCameraInit_TypeDefinitionIndex = 81847;
+	inline static constexpr unsigned int ConfigHollowCameraInit_TypeDefinitionIndex = 68591;
 
 	class ConfigHollowCameraInit : public ::System::Object
 	{
 	public:
 		::System::String* centerKey; // 0x10
 		::System::String* safeAreaKey; // 0x18
-		::System::Boolean IsEnableLog; // 0x20
-		::System::Boolean UseCameraPipeline; // 0x21
-		::System::Boolean EnableGuiCamAnim; // 0x22
-		::System::Boolean OpenPipelineFullLog; // 0x23
-		::System::Single zZoomDumpTime; // 0x24
-		::UnityEngine::Vector3 eulerAngle; // 0x28
-		::System::Single initZ; // 0x34
-		::System::Single zZoomChangeSpeedBtn; // 0x38
-		::UnityEngine::Camera_FieldOfViewAxis foxAxis; // 0x3C
-		::System::Single zZoomChangeSpeed; // 0x40
-		::UnityEngine::Vector2 initZRange; // 0x44
-		::System::Single fieldOfView; // 0x4C
-		::System::Single zZoomChangeSpeedMouseScroll; // 0x50
+		::UnityEngine::Vector3 eulerAngle; // 0x20
+		::System::Single initZ; // 0x2C
+		::System::Boolean IsEnableLog; // 0x30
+		::System::Boolean OpenPipelineFullLog; // 0x31
+		::System::Boolean UseCameraPipeline; // 0x32
+		::System::Boolean EnableGuiCamAnim; // 0x33
+		::System::Single fieldOfView; // 0x34
+		::System::Single zZoomChangeSpeed; // 0x38
+		::System::Single zZoomChangeSpeedMouseScroll; // 0x3C
+		::System::Single zZoomChangeSpeedBtn; // 0x40
+		::System::Single zZoomDumpTime; // 0x44
+		::UnityEngine::Vector2 initZRange; // 0x48
+		::UnityEngine::Camera_FieldOfViewAxis foxAxis; // 0x50
 
 		::System::Void _ctor()
 		{

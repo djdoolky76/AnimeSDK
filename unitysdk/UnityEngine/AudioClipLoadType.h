@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AudioClipLoadType_TypeDefinitionIndex = 17903;
+	inline static constexpr unsigned int AudioClipLoadType_TypeDefinitionIndex = 18334;
 
 	enum class AudioClipLoadType : ::System::Int32
 	{

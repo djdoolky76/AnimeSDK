@@ -4,13 +4,13 @@
 
 namespace MoleMole::Timeline::AutoGenerateComps { class CompTimelineBaseConfig; }
 
-#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPCONTROLBEHAVIOR_GET_COMPTIMELINECONFIG_OFFSET UNITYSDK_OFFSET(0x198D54F0)
-#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPCONTROLBEHAVIOR_NMBJIKEJKCK_OFFSET UNITYSDK_OFFSET(0x198D5500)
-#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPCONTROLBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x198D5540)
+#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPCONTROLBEHAVIOR_GET_COMPTIMELINECONFIG_OFFSET UNITYSDK_OFFSET(0x1B447200)
+#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPCONTROLBEHAVIOR_HAICBGJDCMB_OFFSET UNITYSDK_OFFSET(0x1B447210)
+#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPCONTROLBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B447250)
 
 namespace MoleMole::Timeline::AutoGenerateComps
 {
-	inline static constexpr unsigned int CompControlBehavior_TypeDefinitionIndex = 44326;
+	inline static constexpr unsigned int CompControlBehavior_TypeDefinitionIndex = 74217;
 
 	class CompControlBehavior : public ::UnityEngine::Playables::PlayableBehaviour
 	{
@@ -27,9 +27,9 @@ namespace MoleMole::Timeline::AutoGenerateComps
 			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPCONTROLBEHAVIOR_GET_COMPTIMELINECONFIG_OFFSET))(this);
 		}
 
-		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* NMBJIKEJKCK()
+		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* HAICBGJDCMB()
 		{
-			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPCONTROLBEHAVIOR_NMBJIKEJKCK_OFFSET))(this);
+			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPCONTROLBEHAVIOR_HAICBGJDCMB_OFFSET))(this);
 		}
 	};
 }

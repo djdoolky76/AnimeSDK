@@ -7,11 +7,11 @@ namespace MoleMole { class UIAvatarShowSetting; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGBUDDYAVATARSHOWSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8BA990)
+#define MOLEMOLE_CONFIGBUDDYAVATARSHOWSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1F7080)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigBuddyAvatarShowSettings_TypeDefinitionIndex = 77790;
+	inline static constexpr unsigned int ConfigBuddyAvatarShowSettings_TypeDefinitionIndex = 83819;
 
 	class ConfigBuddyAvatarShowSettings : public ::Foundation::MihoyoSerializedScriptableObject
 	{

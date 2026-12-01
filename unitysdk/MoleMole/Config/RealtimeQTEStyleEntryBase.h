@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class KCKJCNDLCEM;
-class LDIENANCAPG;
+class HDKOHFBNGNP;
+class IEBENMCNKDG;
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_REALTIMEQTESTYLEENTRYBASE_GETBUTTONSTYLE_OFFSET UNITYSDK_OFFSET(0x1A04BBF0)
-#define MOLEMOLE_CONFIG_REALTIMEQTESTYLEENTRYBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A04BC40)
+#define MOLEMOLE_CONFIG_REALTIMEQTESTYLEENTRYBASE_GETBUTTONSTYLE_OFFSET UNITYSDK_OFFSET(0x18CC9680)
+#define MOLEMOLE_CONFIG_REALTIMEQTESTYLEENTRYBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x18CC96D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int RealtimeQTEStyleEntryBase_TypeDefinitionIndex = 87313;
+	inline static constexpr unsigned int RealtimeQTEStyleEntryBase_TypeDefinitionIndex = 49847;
 
 	class RealtimeQTEStyleEntryBase : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_REALTIMEQTESTYLEENTRYBASE__CTOR_OFFSET))(this);
 		}
 
-		::KCKJCNDLCEM* GetButtonStyle(::LDIENANCAPG* task)
+		::IEBENMCNKDG* GetButtonStyle(::HDKOHFBNGNP* task)
 		{
-			return ((::KCKJCNDLCEM*(*)(::PVOID, ::LDIENANCAPG*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_REALTIMEQTESTYLEENTRYBASE_GETBUTTONSTYLE_OFFSET))(this, task);
+			return ((::IEBENMCNKDG*(*)(::PVOID, ::HDKOHFBNGNP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_REALTIMEQTESTYLEENTRYBASE_GETBUTTONSTYLE_OFFSET))(this, task);
 		}
 	};
 }

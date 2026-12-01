@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int BehaviorMode_TypeDefinitionIndex = 33421;
+	inline static constexpr unsigned int BehaviorMode_TypeDefinitionIndex = 34329;
 
 	enum class BehaviorMode : ::System::Int32
 	{

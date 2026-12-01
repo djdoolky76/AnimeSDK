@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Jobs
 {
-	inline static constexpr unsigned int ChunkJobForExtensions_JobStruct_1_ExecuteJobFunction_TypeDefinitionIndex = 8786;
+	inline static constexpr unsigned int ChunkJobForExtensions_JobStruct_1_ExecuteJobFunction_TypeDefinitionIndex = 8898;
 
 	template <typename T>
 	class ChunkJobForExtensions_JobStruct_1_ExecuteJobFunction : public ::System::MulticastDelegate

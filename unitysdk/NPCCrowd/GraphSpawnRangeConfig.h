@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NPCCrowd/SpawnRangeConfig.h"
 
-#define NPCCROWD_GRAPHSPAWNRANGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xFD2F690)
+#define NPCCROWD_GRAPHSPAWNRANGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12040FA0)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int GraphSpawnRangeConfig_TypeDefinitionIndex = 44628;
+	inline static constexpr unsigned int GraphSpawnRangeConfig_TypeDefinitionIndex = 45819;
 
 	class GraphSpawnRangeConfig : public ::NPCCrowd::SpawnRangeConfig
 	{
 	public:
-		::System::Int32 graphID; // 0x20
+		::System::Int32 graphID; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SPINE_UNITY_SPINEATLASREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x2002AE20)
+#define SPINE_UNITY_SPINEATLASREGION__CTOR_OFFSET UNITYSDK_OFFSET(0x217A73E0)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SpineAtlasRegion_TypeDefinitionIndex = 38211;
+	inline static constexpr unsigned int SpineAtlasRegion_TypeDefinitionIndex = 39131;
 
 	class SpineAtlasRegion : public ::UnityEngine::PropertyAttribute
 	{

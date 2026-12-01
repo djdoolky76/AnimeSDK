@@ -8,29 +8,29 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOATTACHPOINT_AJEEBNCNHMN_OFFSET UNITYSDK_OFFSET(0x12473180)
-#define MOLEMOLE_MONOATTACHPOINT_EMPTY_OFFSET UNITYSDK_OFFSET(0x12472DC0)
-#define MOLEMOLE_MONOATTACHPOINT_GETATTACHPOINTTRANSBYNAME_OFFSET UNITYSDK_OFFSET(0x12472AE0)
-#define MOLEMOLE_MONOATTACHPOINT_GETCOMPONENTSAFELY_OFFSET UNITYSDK_OFFSET(0x12472ED0)
-#define MOLEMOLE_MONOATTACHPOINT_JMPNKFCKKFG_OFFSET UNITYSDK_OFFSET(0x124731E0)
-#define MOLEMOLE_MONOATTACHPOINT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x124728A0)
-#define MOLEMOLE_MONOATTACHPOINT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x124726D0)
-#define MOLEMOLE_MONOATTACHPOINT_ONREALDISABLE_OFFSET UNITYSDK_OFFSET(0x12472960)
-#define MOLEMOLE_MONOATTACHPOINT_ONREALENABLE_OFFSET UNITYSDK_OFFSET(0x12472790)
-#define MOLEMOLE_MONOATTACHPOINT_REMOVEITEMBYNAME_OFFSET UNITYSDK_OFFSET(0x12472C10)
-#define MOLEMOLE_MONOATTACHPOINT__CCTOR_OFFSET UNITYSDK_OFFSET(0x124730E0)
-#define MOLEMOLE_MONOATTACHPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x12473000)
+#define MOLEMOLE_MONOATTACHPOINT_EJNOCDLGEII_OFFSET UNITYSDK_OFFSET(0x147EA4C0)
+#define MOLEMOLE_MONOATTACHPOINT_EMPTY_OFFSET UNITYSDK_OFFSET(0x147EA0A0)
+#define MOLEMOLE_MONOATTACHPOINT_GETATTACHPOINTTRANSBYNAME_OFFSET UNITYSDK_OFFSET(0x147E9DC0)
+#define MOLEMOLE_MONOATTACHPOINT_GETCOMPONENTSAFELY_OFFSET UNITYSDK_OFFSET(0x147EA1B0)
+#define MOLEMOLE_MONOATTACHPOINT_HIEEEIFAPIL_OFFSET UNITYSDK_OFFSET(0x147EA460)
+#define MOLEMOLE_MONOATTACHPOINT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x147E9B80)
+#define MOLEMOLE_MONOATTACHPOINT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x147E99B0)
+#define MOLEMOLE_MONOATTACHPOINT_ONREALDISABLE_OFFSET UNITYSDK_OFFSET(0x147E9C40)
+#define MOLEMOLE_MONOATTACHPOINT_ONREALENABLE_OFFSET UNITYSDK_OFFSET(0x147E9A70)
+#define MOLEMOLE_MONOATTACHPOINT_REMOVEITEMBYNAME_OFFSET UNITYSDK_OFFSET(0x147E9EF0)
+#define MOLEMOLE_MONOATTACHPOINT__CCTOR_OFFSET UNITYSDK_OFFSET(0x147EA3C0)
+#define MOLEMOLE_MONOATTACHPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x147EA2E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoAttachPoint_TypeDefinitionIndex = 63978;
+	inline static constexpr unsigned int MonoAttachPoint_TypeDefinitionIndex = 90058;
 
 	class MonoAttachPoint : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoAttachPoint*>** StaticGet_MBNFHLPNEJH()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoAttachPoint*>** StaticGet_KMCPHFFLJLP()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoAttachPoint*>**)Il2CppClass::FromTypeDefinitionIndex(MonoAttachPoint_TypeDefinitionIndex)->GetStaticField(0x41BB0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoAttachPoint*>**)Il2CppClass::FromTypeDefinitionIndex(MonoAttachPoint_TypeDefinitionIndex)->GetStaticField(0x522F0);
 		}
 		::System::Boolean AlawaysNeedAttachPointsPosition; // 0x18
 		::System::Byte _padding0[0x7];
@@ -56,14 +56,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_ONDISABLE_OFFSET))(this);
 		}
 
-		::UnityEngine::Transform* GetAttachPointTransByName(::System::String* HIAIKHDFCLN)
+		::UnityEngine::Transform* GetAttachPointTransByName(::System::String* NEMKIJAJPDC)
 		{
-			return ((::UnityEngine::Transform*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_GETATTACHPOINTTRANSBYNAME_OFFSET))(this, HIAIKHDFCLN);
+			return ((::UnityEngine::Transform*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_GETATTACHPOINTTRANSBYNAME_OFFSET))(this, NEMKIJAJPDC);
 		}
 
-		::System::Void RemoveItemByName(::System::String* HIAIKHDFCLN)
+		::System::Void RemoveItemByName(::System::String* NEMKIJAJPDC)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_REMOVEITEMBYNAME_OFFSET))(this, HIAIKHDFCLN);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_REMOVEITEMBYNAME_OFFSET))(this, NEMKIJAJPDC);
 		}
 
 		static ::System::Void Empty()
@@ -71,9 +71,9 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_EMPTY_OFFSET))();
 		}
 
-		static ::MoleMole::MonoAttachPoint* GetComponentSafely(::System::Int32 HLJEFIIDMFA)
+		static ::MoleMole::MonoAttachPoint* GetComponentSafely(::System::Int32 EODNLNKHOHF)
 		{
-			return ((::MoleMole::MonoAttachPoint*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_GETCOMPONENTSAFELY_OFFSET))(HLJEFIIDMFA);
+			return ((::MoleMole::MonoAttachPoint*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_GETCOMPONENTSAFELY_OFFSET))(EODNLNKHOHF);
 		}
 
 		::System::Void OnRealEnable()
@@ -86,14 +86,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_ONREALDISABLE_OFFSET))(this);
 		}
 
-		::System::Void AJEEBNCNHMN()
+		::System::Void HIEEEIFAPIL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_AJEEBNCNHMN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_HIEEEIFAPIL_OFFSET))(this);
 		}
 
-		::System::Void JMPNKFCKKFG()
+		::System::Void EJNOCDLGEII()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_JMPNKFCKKFG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOATTACHPOINT_EJNOCDLGEII_OFFSET))(this);
 		}
 	};
 }

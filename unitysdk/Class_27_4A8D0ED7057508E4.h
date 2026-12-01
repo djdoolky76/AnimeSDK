@@ -1,0 +1,47 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int Class_27_4A8D0ED7057508E4_TypeDefinitionIndex = 91086;
+
+enum class Class_27_4A8D0ED7057508E4 : ::System::Int32
+{
+	Value = 10,
+	Value = 103,
+	Value = 19,
+	Value = 25,
+	Value = 29,
+	Value = 5,
+	Value = 8,
+	Value = 102,
+	Value = 16,
+	Value = 21,
+	Value = 9,
+	Value = 1,
+	Value = 14,
+	Value = 200,
+	Value = 28,
+	Value = 18,
+	Value = 15,
+	Value = 30,
+	Value = 31,
+	Value = 23,
+	Value = 2,
+	Value = 27,
+	Value = 12,
+	Value = 11,
+	Value = 32,
+	Value = 3,
+	Value = 24,
+	Value = 4,
+	Value = 100,
+	Value = 13,
+	Value = 17,
+	Value = 7,
+	Value = 0,
+	Value = 104,
+	Value = 26,
+	Value = 20,
+	Value = 101,
+	Value = 6,
+	Value = 22,
+};

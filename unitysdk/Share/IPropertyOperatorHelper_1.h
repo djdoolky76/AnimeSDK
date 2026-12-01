@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int IPropertyOperatorHelper_1_TypeDefinitionIndex = 9307;
+	inline static constexpr unsigned int IPropertyOperatorHelper_1_TypeDefinitionIndex = 17900;
 
 	template <typename T>
 	class IPropertyOperatorHelper_1

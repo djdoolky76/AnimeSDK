@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RigidbodySleepMode2D_TypeDefinitionIndex = 17933;
+	inline static constexpr unsigned int RigidbodySleepMode2D_TypeDefinitionIndex = 18370;
 
 	enum class RigidbodySleepMode2D : ::System::Int32
 	{

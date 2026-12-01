@@ -3,12 +3,12 @@
 
 namespace MoleMole::MaterialPropertyModifierEnumDefine
 {
-	inline static constexpr unsigned int MatCapType_TypeDefinitionIndex = 79915;
+	inline static constexpr unsigned int MatCapType_TypeDefinitionIndex = 92298;
 
 	enum class MatCapType : ::System::Byte
 	{
-		Fx = 2,
 		On = 1,
+		Fx = 2,
 		Off = 0,
 	};
 }

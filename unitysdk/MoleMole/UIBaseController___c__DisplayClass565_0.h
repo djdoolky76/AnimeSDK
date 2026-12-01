@@ -1,34 +1,40 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIBaseController_FadeFlag.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class UIBaseController; }
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIBASECONTROLLER___C__DISPLAYCLASS565_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17ED1A80)
-#define MOLEMOLE_UIBASECONTROLLER___C__DISPLAYCLASS565_0__PLAYANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x17ED1A90)
+#define MOLEMOLE_UIBASECONTROLLER___C__DISPLAYCLASS565_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B3498A0)
+#define MOLEMOLE_UIBASECONTROLLER___C__DISPLAYCLASS565_0__PLAYANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x1B3498B0)
+#define MOLEMOLE_UIBASECONTROLLER___C__DISPLAYCLASS565_0__PLAYANIMATION_B__1_OFFSET UNITYSDK_OFFSET(0x1B3498D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBaseController___c__DisplayClass565_0_TypeDefinitionIndex = 55816;
+	inline static constexpr unsigned int UIBaseController___c__DisplayClass565_0_TypeDefinitionIndex = 60654;
 
 	class UIBaseController___c__DisplayClass565_0 : public ::System::Object
 	{
 	public:
-		::System::String* anim; // 0x10
+		::System::Action* callback; // 0x10
 		::MoleMole::UIBaseController* __4__this; // 0x18
-		::System::Action* callback; // 0x20
-		::System::Single startNormalizedTime; // 0x28
+		::MoleMole::UIBaseController_FadeFlag flag; // 0x20
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASECONTROLLER___C__DISPLAYCLASS565_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _PlayAnimation_b__0()
+		::System::Void _PlayAnimation_b__0(::System::String* backAnim)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASECONTROLLER___C__DISPLAYCLASS565_0__PLAYANIMATION_B__0_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASECONTROLLER___C__DISPLAYCLASS565_0__PLAYANIMATION_B__0_OFFSET))(this, backAnim);
+		}
+
+		::System::Void _PlayAnimation_b__1(::System::String* backAnim)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBASECONTROLLER___C__DISPLAYCLASS565_0__PLAYANIMATION_B__1_OFFSET))(this, backAnim);
 		}
 	};
 }

@@ -6,10 +6,10 @@
 
 namespace System { class String; }
 
-#define PARTICLEBASEDATATYPE_GETSHADERPROPERTYID_OFFSET UNITYSDK_OFFSET(0x1C8292C0)
-#define PARTICLEBASEDATATYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C829330)
+#define PARTICLEBASEDATATYPE_GETSHADERPROPERTYID_OFFSET UNITYSDK_OFFSET(0x1DC0F920)
+#define PARTICLEBASEDATATYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC0F990)
 
-inline static constexpr unsigned int ParticleBaseDataType_TypeDefinitionIndex = 26539;
+inline static constexpr unsigned int ParticleBaseDataType_TypeDefinitionIndex = 27528;
 
 class ParticleBaseDataType : public ::System::Object
 {

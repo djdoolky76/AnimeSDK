@@ -9,7 +9,7 @@ namespace UnityEngine::NAPRenderPipeline0 { template <typename T> class DynamicA
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int PostCullRenderingData_TypeDefinitionIndex = 5960;
+	inline static constexpr unsigned int PostCullRenderingData_TypeDefinitionIndex = 5963;
 
 	struct alignas(8) PostCullRenderingData
 	{

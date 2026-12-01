@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/COKHIPDMIFN.h"
+#include "unitysdk/COKHIPDMIFN_JDNFFBFHEEH.h"
+
+class NBKKOGDFLKB;
+
+#define ENEHJBGFDAE_BCPAEEJCNDE_OFFSET UNITYSDK_OFFSET(0x19A4D510)
+#define ENEHJBGFDAE_COOGBFAIECB_OFFSET UNITYSDK_OFFSET(0x19A4D710)
+#define ENEHJBGFDAE_FCMCFAJKCED_OFFSET UNITYSDK_OFFSET(0x19A4D760)
+#define ENEHJBGFDAE_HHBAKEHKMJB_OFFSET UNITYSDK_OFFSET(0x19A4D880)
+#define ENEHJBGFDAE_HHJMJLDCLEN_OFFSET UNITYSDK_OFFSET(0x19A4D520)
+#define ENEHJBGFDAE_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x19A4D7F0)
+#define ENEHJBGFDAE_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x19A4D6D0)
+#define ENEHJBGFDAE__CTOR_OFFSET UNITYSDK_OFFSET(0x19A4D750)
+
+inline static constexpr unsigned int ENEHJBGFDAE_TypeDefinitionIndex = 47182;
+
+class ENEHJBGFDAE : public ::COKHIPDMIFN
+{
+public:
+	::System::Int32 MINHDLBCPNM; // 0x20
+	::System::Boolean JECJPNEPFFC; // 0x24
+	::System::Byte _padding0[0x3];
+	::System::Int32 EAOILJMMLFE; // 0x28
+	::System::Int32 BMPBDDMMMFP; // 0x2C
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENEHJBGFDAE__CTOR_OFFSET))(this);
+	}
+
+	::COKHIPDMIFN_JDNFFBFHEEH BCPAEEJCNDE()
+	{
+		return ((::COKHIPDMIFN_JDNFFBFHEEH(*)(::PVOID))((::PBYTE)hIl2Cpp + ENEHJBGFDAE_BCPAEEJCNDE_OFFSET))(this);
+	}
+
+	::System::Single HHJMJLDCLEN(::NBKKOGDFLKB* MLECCMEGHOD, ::System::Single DNDEDPBHDOD)
+	{
+		return ((::System::Single(*)(::PVOID, ::NBKKOGDFLKB*, ::System::Single))((::PBYTE)hIl2Cpp + ENEHJBGFDAE_HHJMJLDCLEN_OFFSET))(this, MLECCMEGHOD, DNDEDPBHDOD);
+	}
+
+	::System::Void PJOICDKBJKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENEHJBGFDAE_PJOICDKBJKE_OFFSET))(this);
+	}
+
+	::System::Void COOGBFAIECB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENEHJBGFDAE_COOGBFAIECB_OFFSET))(this);
+	}
+
+	static ::ENEHJBGFDAE* FCMCFAJKCED(::System::Int32 AFECEHLCIKJ, ::System::Int32 HEJIDGIGBFC, ::System::Boolean JECJPNEPFFC)
+	{
+		return ((::ENEHJBGFDAE*(*)(::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + ENEHJBGFDAE_FCMCFAJKCED_OFFSET))(AFECEHLCIKJ, HEJIDGIGBFC, JECJPNEPFFC);
+	}
+
+	::System::Void HLFIANNEPJE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENEHJBGFDAE_HLFIANNEPJE_OFFSET))(this);
+	}
+
+	::System::Void HHBAKEHKMJB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENEHJBGFDAE_HHBAKEHKMJB_OFFSET))(this);
+	}
+};

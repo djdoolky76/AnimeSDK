@@ -8,13 +8,13 @@
 namespace MoleMole::Timeline { class PartialBlurBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_PARTIALBLURCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x19B6A9D0)
-#define MOLEMOLE_TIMELINE_PARTIALBLURCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x19B6A9C0)
-#define MOLEMOLE_TIMELINE_PARTIALBLURCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x19B6ABB0)
+#define MOLEMOLE_TIMELINE_PARTIALBLURCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1AD7D200)
+#define MOLEMOLE_TIMELINE_PARTIALBLURCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1AD7D1F0)
+#define MOLEMOLE_TIMELINE_PARTIALBLURCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD7D3E0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int PartialBlurClip_TypeDefinitionIndex = 78757;
+	inline static constexpr unsigned int PartialBlurClip_TypeDefinitionIndex = 71619;
 
 	class PartialBlurClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -31,9 +31,9 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_PARTIALBLURCLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_PARTIALBLURCLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_PARTIALBLURCLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 	};
 }

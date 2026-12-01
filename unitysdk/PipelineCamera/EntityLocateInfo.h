@@ -6,7 +6,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int EntityLocateInfo_TypeDefinitionIndex = 36176;
+	inline static constexpr unsigned int EntityLocateInfo_TypeDefinitionIndex = 37093;
 
 	struct alignas(4) EntityLocateInfo
 	{

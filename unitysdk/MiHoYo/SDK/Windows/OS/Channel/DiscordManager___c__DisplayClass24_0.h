@@ -6,18 +6,18 @@ namespace MiHoYo::SDK { class NetworkResponseModel; }
 namespace MiHoYo::SDK::Windows::OS::Channel { class DiscordManager; }
 namespace MiHoYo::SDK::Windows::OS::Channel { class DiscordManager_DiscordFetchResultCallback; }
 
-#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4B0EC0)
-#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS24_0__FETCHDISCORDPRESENCETOKEN_B__0_OFFSET UNITYSDK_OFFSET(0x1C4B0ED0)
+#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS24_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D66D920)
+#define MIHOYO_SDK_WINDOWS_OS_CHANNEL_DISCORDMANAGER___C__DISPLAYCLASS24_0__FETCHDISCORDPRESENCETOKEN_B__0_OFFSET UNITYSDK_OFFSET(0x1D66D930)
 
 namespace MiHoYo::SDK::Windows::OS::Channel
 {
-	inline static constexpr unsigned int DiscordManager___c__DisplayClass24_0_TypeDefinitionIndex = 19638;
+	inline static constexpr unsigned int DiscordManager___c__DisplayClass24_0_TypeDefinitionIndex = 20212;
 
 	class DiscordManager___c__DisplayClass24_0 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::Windows::OS::Channel::DiscordManager_DiscordFetchResultCallback* done; // 0x10
-		::MiHoYo::SDK::Windows::OS::Channel::DiscordManager* __4__this; // 0x18
+		::MiHoYo::SDK::Windows::OS::Channel::DiscordManager* __4__this; // 0x10
+		::MiHoYo::SDK::Windows::OS::Channel::DiscordManager_DiscordFetchResultCallback* done; // 0x18
 
 		::System::Void _ctor()
 		{

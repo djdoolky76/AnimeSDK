@@ -1,0 +1,26 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IBHPDEAICGM_KPEOIPLFPIG.h"
+#include "unitysdk/System/Object.h"
+
+class AGLAPKDIHHE;
+namespace System { class String; }
+
+#define AAPABGCBMEG_GFBIMOFNOJJ_OFFSET UNITYSDK_OFFSET(0x1E061390)
+#define AAPABGCBMEG_MIIDAJMLCNN_OFFSET UNITYSDK_OFFSET(0x1E061190)
+
+inline static constexpr unsigned int AAPABGCBMEG_TypeDefinitionIndex = 29913;
+
+class AAPABGCBMEG : public ::System::Object
+{
+public:
+	static ::System::Void MIIDAJMLCNN(::AGLAPKDIHHE* BPCOEFHKJDL, ::IBHPDEAICGM_KPEOIPLFPIG EDLHIBBHHIK, ::System::String* NEMKIJAJPDC)
+	{
+		return ((::System::Void(*)(::AGLAPKDIHHE*, ::IBHPDEAICGM_KPEOIPLFPIG, ::System::String*))((::PBYTE)hIl2Cpp + AAPABGCBMEG_MIIDAJMLCNN_OFFSET))(BPCOEFHKJDL, EDLHIBBHHIK, NEMKIJAJPDC);
+	}
+
+	static ::System::Void GFBIMOFNOJJ(::AGLAPKDIHHE* BPCOEFHKJDL, ::IBHPDEAICGM_KPEOIPLFPIG EDLHIBBHHIK)
+	{
+		return ((::System::Void(*)(::AGLAPKDIHHE*, ::IBHPDEAICGM_KPEOIPLFPIG))((::PBYTE)hIl2Cpp + AAPABGCBMEG_GFBIMOFNOJJ_OFFSET))(BPCOEFHKJDL, EDLHIBBHHIK);
+	}
+};

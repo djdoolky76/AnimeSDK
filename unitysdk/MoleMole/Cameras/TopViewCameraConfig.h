@@ -5,11 +5,11 @@
 
 namespace MoleMole::Cameras { class CameraTrackBlending; }
 
-#define MOLEMOLE_CAMERAS_TOPVIEWCAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19222DD0)
+#define MOLEMOLE_CAMERAS_TOPVIEWCAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1493ACA0)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int TopViewCameraConfig_TypeDefinitionIndex = 89356;
+	inline static constexpr unsigned int TopViewCameraConfig_TypeDefinitionIndex = 46590;
 
 	class TopViewCameraConfig : public ::System::Object
 	{

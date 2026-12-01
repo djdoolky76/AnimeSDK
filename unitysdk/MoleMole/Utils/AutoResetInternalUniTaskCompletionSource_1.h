@@ -5,7 +5,7 @@
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int AutoResetInternalUniTaskCompletionSource_1_TypeDefinitionIndex = 59000;
+	inline static constexpr unsigned int AutoResetInternalUniTaskCompletionSource_1_TypeDefinitionIndex = 55630;
 
 	template <typename T>
 	class AutoResetInternalUniTaskCompletionSource_1 : public ::System::Object

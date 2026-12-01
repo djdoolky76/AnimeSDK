@@ -8,13 +8,13 @@
 namespace MoleMole::Timeline { class FilmGrainBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_FILMGRAINCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x18126090)
-#define MOLEMOLE_TIMELINE_FILMGRAINCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x18126080)
-#define MOLEMOLE_TIMELINE_FILMGRAINCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x18126270)
+#define MOLEMOLE_TIMELINE_FILMGRAINCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1AD7AAF0)
+#define MOLEMOLE_TIMELINE_FILMGRAINCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1AD7AAE0)
+#define MOLEMOLE_TIMELINE_FILMGRAINCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD7ACD0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int FilmGrainClip_TypeDefinitionIndex = 50422;
+	inline static constexpr unsigned int FilmGrainClip_TypeDefinitionIndex = 79453;
 
 	class FilmGrainClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -31,9 +31,9 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FILMGRAINCLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FILMGRAINCLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_FILMGRAINCLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 	};
 }

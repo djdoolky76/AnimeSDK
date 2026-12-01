@@ -3,17 +3,17 @@
 #include "unitysdk/MoleMole/ConfigChessEntity.h"
 #include "unitysdk/MoleMole/ConfigChessEntity_StateMachineParamsWrapper.h"
 
-#define MOLEMOLE_DEFENSESCENE_CONFIGDEFENSESCENEVIRUSENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1A06B080)
+#define MOLEMOLE_DEFENSESCENE_CONFIGDEFENSESCENEVIRUSENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x19514640)
 
 namespace MoleMole::DefenseScene
 {
-	inline static constexpr unsigned int ConfigDefenseSceneVirusEntity_TypeDefinitionIndex = 46451;
+	inline static constexpr unsigned int ConfigDefenseSceneVirusEntity_TypeDefinitionIndex = 91878;
 
 	class ConfigDefenseSceneVirusEntity : public ::MoleMole::ConfigChessEntity
 	{
 	public:
-		::MoleMole::ConfigChessEntity_StateMachineParamsWrapper RemoveStateParams; // 0x50
-		::MoleMole::ConfigChessEntity_StateMachineParamsWrapper AddStateParams; // 0x78
+		::MoleMole::ConfigChessEntity_StateMachineParamsWrapper AddStateParams; // 0x50
+		::MoleMole::ConfigChessEntity_StateMachineParamsWrapper RemoveStateParams; // 0x78
 		::System::Single VirusLifeTime; // 0xA0
 		::System::Single VirusDestroyDuration; // 0xA4
 

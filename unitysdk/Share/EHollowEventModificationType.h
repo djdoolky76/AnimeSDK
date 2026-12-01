@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EHollowEventModificationType_TypeDefinitionIndex = 17217;
+	inline static constexpr unsigned int EHollowEventModificationType_TypeDefinitionIndex = 14345;
 
 	enum class EHollowEventModificationType : ::System::Int16
 	{

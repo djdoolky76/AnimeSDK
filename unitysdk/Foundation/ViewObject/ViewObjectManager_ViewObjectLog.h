@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectManager_ViewObjectLog_TypeDefinitionIndex = 66679;
+	inline static constexpr unsigned int ViewObjectManager_ViewObjectLog_TypeDefinitionIndex = 55174;
 
 	struct alignas(8) ViewObjectManager_ViewObjectLog
 	{

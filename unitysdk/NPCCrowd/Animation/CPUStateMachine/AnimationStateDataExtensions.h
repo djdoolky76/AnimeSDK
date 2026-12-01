@@ -4,11 +4,11 @@
 #include "unitysdk/NPCCrowd/Animation/CPUStateMachine/AnimationStateData.h"
 #include "unitysdk/NPCCrowd/Animation/CPUStateMachine/AnimationStateDataMultiLayer.h"
 
-#define NPCCROWD_ANIMATION_CPUSTATEMACHINE_ANIMATIONSTATEDATAEXTENSIONS_GETLAYERSTATEREF_OFFSET UNITYSDK_OFFSET(0x105F3CE0)
+#define NPCCROWD_ANIMATION_CPUSTATEMACHINE_ANIMATIONSTATEDATAEXTENSIONS_GETLAYERSTATEREF_OFFSET UNITYSDK_OFFSET(0x120B9110)
 
 namespace NPCCrowd::Animation::CPUStateMachine
 {
-	inline static constexpr unsigned int AnimationStateDataExtensions_TypeDefinitionIndex = 60463;
+	inline static constexpr unsigned int AnimationStateDataExtensions_TypeDefinitionIndex = 48748;
 
 	class AnimationStateDataExtensions : public ::System::Object
 	{

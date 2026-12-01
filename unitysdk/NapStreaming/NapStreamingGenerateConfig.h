@@ -10,11 +10,11 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NAPSTREAMING_NAPSTREAMINGGENERATECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10605240)
+#define NAPSTREAMING_NAPSTREAMINGGENERATECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x120C6A60)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int NapStreamingGenerateConfig_TypeDefinitionIndex = 46372;
+	inline static constexpr unsigned int NapStreamingGenerateConfig_TypeDefinitionIndex = 61622;
 
 	class NapStreamingGenerateConfig : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

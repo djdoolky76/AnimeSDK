@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Widget_TypeDefinitionIndex = 35213;
+	inline static constexpr unsigned int MHYSDKC_Widget_TypeDefinitionIndex = 36121;
 
 	class MHYSDKC_Widget : public ::System::Object
 	{

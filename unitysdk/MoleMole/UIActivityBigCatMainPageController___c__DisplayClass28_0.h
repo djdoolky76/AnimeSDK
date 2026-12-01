@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class AOJKLCGGPAK;
+class OKDKNEJEKLP;
 namespace MoleMole { class UIActivityBigCatMainPageController; }
 
-#define MOLEMOLE_UIACTIVITYBIGCATMAINPAGECONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13F35C30)
-#define MOLEMOLE_UIACTIVITYBIGCATMAINPAGECONTROLLER___C__DISPLAYCLASS28_0__REFRESHFINALREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x13F35C40)
+#define MOLEMOLE_UIACTIVITYBIGCATMAINPAGECONTROLLER___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C49D210)
+#define MOLEMOLE_UIACTIVITYBIGCATMAINPAGECONTROLLER___C__DISPLAYCLASS28_0__REFRESHFINALREWARD_B__0_OFFSET UNITYSDK_OFFSET(0x1C49D220)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBigCatMainPageController___c__DisplayClass28_0_TypeDefinitionIndex = 67320;
+	inline static constexpr unsigned int UIActivityBigCatMainPageController___c__DisplayClass28_0_TypeDefinitionIndex = 59715;
 
 	class UIActivityBigCatMainPageController___c__DisplayClass28_0 : public ::System::Object
 	{
 	public:
-		::AOJKLCGGPAK* task; // 0x10
-		::MoleMole::UIActivityBigCatMainPageController* __4__this; // 0x18
+		::MoleMole::UIActivityBigCatMainPageController* __4__this; // 0x10
+		::OKDKNEJEKLP* task; // 0x18
 
 		::System::Void _ctor()
 		{

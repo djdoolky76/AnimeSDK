@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_UIGALGAMECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B450AC0)
+#define MOLEMOLE_CONFIG_UIGALGAMECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCBB690)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UIGalgameConfig_TypeDefinitionIndex = 80153;
+	inline static constexpr unsigned int UIGalgameConfig_TypeDefinitionIndex = 85726;
 
 	class UIGalgameConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

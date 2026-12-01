@@ -3,7 +3,7 @@
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int Code128Writer_CType_TypeDefinitionIndex = 18677;
+	inline static constexpr unsigned int Code128Writer_CType_TypeDefinitionIndex = 19249;
 
 	enum class Code128Writer_CType : ::System::Int32
 	{

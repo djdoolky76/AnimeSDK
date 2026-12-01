@@ -7,9 +7,9 @@
 
 class PerObjectShadow;
 
-#define PEROBJECTSHADOWDATABLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x8AA1E0)
+#define PEROBJECTSHADOWDATABLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x8DA090)
 
-inline static constexpr unsigned int PerObjectShadowDataBlock_TypeDefinitionIndex = 26891;
+inline static constexpr unsigned int PerObjectShadowDataBlock_TypeDefinitionIndex = 27543;
 
 struct alignas(4) PerObjectShadowDataBlock
 {

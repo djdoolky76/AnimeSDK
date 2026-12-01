@@ -3,12 +3,12 @@
 #include "unitysdk/PipelineCamera/PositionDampingAxis.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define PIPELINECAMERA_CAMERASEQUENCE_POSITIONDAMPINGPOLICY_PROCESS_OFFSET UNITYSDK_OFFSET(0x1EFF9B40)
-#define PIPELINECAMERA_CAMERASEQUENCE_POSITIONDAMPINGPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFF9C10)
+#define PIPELINECAMERA_CAMERASEQUENCE_POSITIONDAMPINGPOLICY_PROCESS_OFFSET UNITYSDK_OFFSET(0x20671F30)
+#define PIPELINECAMERA_CAMERASEQUENCE_POSITIONDAMPINGPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x20672000)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int PositionDampingPolicy_TypeDefinitionIndex = 36576;
+	inline static constexpr unsigned int PositionDampingPolicy_TypeDefinitionIndex = 37494;
 
 	class PositionDampingPolicy
 	{

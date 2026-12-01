@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIBossChallengePageController; }
 
-#define MOLEMOLE_UIBOSSCHALLENGEPAGECONTROLLER___C__DISPLAYCLASS65_0__CLOSEINFOWIDGET_B__0_OFFSET UNITYSDK_OFFSET(0x19FB03E0)
-#define MOLEMOLE_UIBOSSCHALLENGEPAGECONTROLLER___C__DISPLAYCLASS65_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19FB03D0)
+#define MOLEMOLE_UIBOSSCHALLENGEPAGECONTROLLER___C__DISPLAYCLASS65_0__CLOSEINFOWIDGET_B__0_OFFSET UNITYSDK_OFFSET(0x1C00EF60)
+#define MOLEMOLE_UIBOSSCHALLENGEPAGECONTROLLER___C__DISPLAYCLASS65_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C00EF50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBossChallengePageController___c__DisplayClass65_0_TypeDefinitionIndex = 83253;
+	inline static constexpr unsigned int UIBossChallengePageController___c__DisplayClass65_0_TypeDefinitionIndex = 73294;
 
 	class UIBossChallengePageController___c__DisplayClass65_0 : public ::System::Object
 	{

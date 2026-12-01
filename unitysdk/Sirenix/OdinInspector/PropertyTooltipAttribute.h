@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_PROPERTYTOOLTIPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB816F0)
+#define SIRENIX_ODININSPECTOR_PROPERTYTOOLTIPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DADE0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int PropertyTooltipAttribute_TypeDefinitionIndex = 7356;
+	inline static constexpr unsigned int PropertyTooltipAttribute_TypeDefinitionIndex = 7361;
 
 	class PropertyTooltipAttribute : public ::System::Attribute
 	{

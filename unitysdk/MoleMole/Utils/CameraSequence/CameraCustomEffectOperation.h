@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole::Utils::CameraSequence
 {
-	inline static constexpr unsigned int CameraCustomEffectOperation_TypeDefinitionIndex = 38312;
+	inline static constexpr unsigned int CameraCustomEffectOperation_TypeDefinitionIndex = 49558;
 
 	struct alignas(8) CameraCustomEffectOperation
 	{

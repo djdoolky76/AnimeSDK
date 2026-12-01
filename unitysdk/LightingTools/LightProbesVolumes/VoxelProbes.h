@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace LightingTools::LightProbesVolumes
 {
-	inline static constexpr unsigned int VoxelProbes_TypeDefinitionIndex = 96129;
+	inline static constexpr unsigned int VoxelProbes_TypeDefinitionIndex = 100175;
 
 	struct alignas(8) VoxelProbes
 	{

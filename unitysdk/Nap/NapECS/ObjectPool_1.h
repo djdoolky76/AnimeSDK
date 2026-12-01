@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class Stack_1; }
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int ObjectPool_1_TypeDefinitionIndex = 35924;
+	inline static constexpr unsigned int ObjectPool_1_TypeDefinitionIndex = 36845;
 
 	template <typename T>
 	class ObjectPool_1 : public ::System::Object

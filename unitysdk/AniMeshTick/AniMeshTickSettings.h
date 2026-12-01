@@ -3,12 +3,12 @@
 #include "unitysdk/AniMeshTick/TickStage.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define ANIMESHTICK_ANIMESHTICKSETTINGS_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x134F78C0)
-#define ANIMESHTICK_ANIMESHTICKSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x134F7970)
+#define ANIMESHTICK_ANIMESHTICKSETTINGS_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1CE9E3B0)
+#define ANIMESHTICK_ANIMESHTICKSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE9E460)
 
 namespace AniMeshTick
 {
-	inline static constexpr unsigned int AniMeshTickSettings_TypeDefinitionIndex = 42147;
+	inline static constexpr unsigned int AniMeshTickSettings_TypeDefinitionIndex = 73237;
 
 	class AniMeshTickSettings : public ::UnityEngine::ScriptableObject
 	{

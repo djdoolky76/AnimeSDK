@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int IFrame_TypeDefinitionIndex = 32377;
+	inline static constexpr unsigned int IFrame_TypeDefinitionIndex = 33285;
 
 	class IFrame
 	{

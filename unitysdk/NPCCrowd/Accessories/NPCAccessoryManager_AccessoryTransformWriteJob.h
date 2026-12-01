@@ -6,11 +6,11 @@
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 #include "unitysdk/UnityEngine/Jobs/TransformAccess.h"
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER_ACCESSORYTRANSFORMWRITEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x67E310)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER_ACCESSORYTRANSFORMWRITEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x4E60A0)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryManager_AccessoryTransformWriteJob_TypeDefinitionIndex = 52998;
+	inline static constexpr unsigned int NPCAccessoryManager_AccessoryTransformWriteJob_TypeDefinitionIndex = 60284;
 
 	struct alignas(8) NPCAccessoryManager_AccessoryTransformWriteJob
 	{

@@ -3,11 +3,11 @@
 
 namespace MoleMole::MaterialPropertyModifierEnumDefine
 {
-	inline static constexpr unsigned int ScreenMaskUVType_TypeDefinitionIndex = 78992;
+	inline static constexpr unsigned int ScreenMaskUVType_TypeDefinitionIndex = 52847;
 
 	enum class ScreenMaskUVType : ::System::Byte
 	{
-		UV0 = 0,
 		UV1 = 1,
+		UV0 = 0,
 	};
 }

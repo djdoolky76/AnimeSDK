@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Bounds.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_EXTRACTBOUNDS_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E9C6AD0)
-#define FLOWCANVAS_NODES_EXTRACTBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C6B60)
+#define FLOWCANVAS_NODES_EXTRACTBOUNDS_INVOKE_OFFSET UNITYSDK_OFFSET(0x200F64F0)
+#define FLOWCANVAS_NODES_EXTRACTBOUNDS__CTOR_OFFSET UNITYSDK_OFFSET(0x200F6580)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractBounds_TypeDefinitionIndex = 30577;
+	inline static constexpr unsigned int ExtractBounds_TypeDefinitionIndex = 30214;
 
 	class ExtractBounds
 	{

@@ -5,13 +5,13 @@
 
 namespace System { class Object; }
 
-#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE_EQUALS_OFFSET UNITYSDK_OFFSET(0x1D799D90)
-#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1D799DF0)
-#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE_GET_LISTBINDABLE_OFFSET UNITYSDK_OFFSET(0x1D799D80)
-#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE_ISDEFAULTATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1D799E00)
-#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D799EC0)
-#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D799D70)
-#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D799D60)
+#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE_EQUALS_OFFSET UNITYSDK_OFFSET(0x1EE3E790)
+#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1EE3E7F0)
+#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE_GET_LISTBINDABLE_OFFSET UNITYSDK_OFFSET(0x1EE3E780)
+#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE_ISDEFAULTATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1EE3E800)
+#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EE3E8C0)
+#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EE3E770)
+#define SYSTEM_COMPONENTMODEL_LISTBINDABLEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EE3E760)
 
 namespace System::ComponentModel
 {
@@ -20,11 +20,11 @@ namespace System::ComponentModel
 	class ListBindableAttribute : public ::System::Attribute
 	{
 	public:
-		static ::System::ComponentModel::ListBindableAttribute** StaticGet_No()
+		static ::System::ComponentModel::ListBindableAttribute** StaticGet_Yes()
 		{
 			return (::System::ComponentModel::ListBindableAttribute**)Il2CppClass::FromTypeDefinitionIndex(ListBindableAttribute_TypeDefinitionIndex)->GetStaticField(0x3660);
 		}
-		static ::System::ComponentModel::ListBindableAttribute** StaticGet_Yes()
+		static ::System::ComponentModel::ListBindableAttribute** StaticGet_No()
 		{
 			return (::System::ComponentModel::ListBindableAttribute**)Il2CppClass::FromTypeDefinitionIndex(ListBindableAttribute_TypeDefinitionIndex)->GetStaticField(0x3668);
 		}
@@ -32,8 +32,8 @@ namespace System::ComponentModel
 		{
 			return (::System::ComponentModel::ListBindableAttribute**)Il2CppClass::FromTypeDefinitionIndex(ListBindableAttribute_TypeDefinitionIndex)->GetStaticField(0x3670);
 		}
-		::System::Boolean isDefault; // 0x10
-		::System::Boolean listBindable; // 0x11
+		::System::Boolean listBindable; // 0x10
+		::System::Boolean isDefault; // 0x11
 
 		::System::Void _ctor(::System::Boolean listBindable)
 		{

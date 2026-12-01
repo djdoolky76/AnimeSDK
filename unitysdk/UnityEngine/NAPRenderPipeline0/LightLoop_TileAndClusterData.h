@@ -5,15 +5,15 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class ComputeBuffer; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_TILEANDCLUSTERDATA_ALLOCATERESOLUTIONDEPENDENTBUFFERS_OFFSET UNITYSDK_OFFSET(0x1F0D9A30)
-#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_TILEANDCLUSTERDATA_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1F0DA250)
-#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_TILEANDCLUSTERDATA_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1F0D98A0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_TILEANDCLUSTERDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0DACB0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_TILEANDCLUSTERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0DABF0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_TILEANDCLUSTERDATA_ALLOCATERESOLUTIONDEPENDENTBUFFERS_OFFSET UNITYSDK_OFFSET(0x2078AA90)
+#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_TILEANDCLUSTERDATA_CLEANUP_OFFSET UNITYSDK_OFFSET(0x2078B2B0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_TILEANDCLUSTERDATA_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x2078A900)
+#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_TILEANDCLUSTERDATA__CCTOR_OFFSET UNITYSDK_OFFSET(0x2078BD10)
+#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_TILEANDCLUSTERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x2078BC50)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int LightLoop_TileAndClusterData_TypeDefinitionIndex = 6014;
+	inline static constexpr unsigned int LightLoop_TileAndClusterData_TypeDefinitionIndex = 6017;
 
 	class LightLoop_TileAndClusterData : public ::System::Object
 	{
@@ -22,11 +22,11 @@ namespace UnityEngine::NAPRenderPipeline0
 		{
 			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>**)Il2CppClass::FromTypeDefinitionIndex(LightLoop_TileAndClusterData_TypeDefinitionIndex)->GetStaticField(0x55D0);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>** StaticGet_s_CachedFeatureFlags()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>** StaticGet_s_CachedPunctualLightList()
 		{
 			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>**)Il2CppClass::FromTypeDefinitionIndex(LightLoop_TileAndClusterData_TypeDefinitionIndex)->GetStaticField(0x55D8);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>** StaticGet_s_CachedPunctualLightList()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>** StaticGet_s_CachedPerVoxelLightLists()
 		{
 			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>**)Il2CppClass::FromTypeDefinitionIndex(LightLoop_TileAndClusterData_TypeDefinitionIndex)->GetStaticField(0x55E0);
 		}
@@ -34,7 +34,7 @@ namespace UnityEngine::NAPRenderPipeline0
 		{
 			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>**)Il2CppClass::FromTypeDefinitionIndex(LightLoop_TileAndClusterData_TypeDefinitionIndex)->GetStaticField(0x55E8);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>** StaticGet_s_CachedPerVoxelLightLists()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>** StaticGet_s_CachedFeatureFlags()
 		{
 			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::ComputeBuffer*>**)Il2CppClass::FromTypeDefinitionIndex(LightLoop_TileAndClusterData_TypeDefinitionIndex)->GetStaticField(0x55F0);
 		}

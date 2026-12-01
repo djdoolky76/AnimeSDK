@@ -7,7 +7,7 @@ namespace UnityEngine { class GameObject; }
 
 namespace ParadoxNotion
 {
-	inline static constexpr unsigned int EventData_1_TypeDefinitionIndex = 29935;
+	inline static constexpr unsigned int EventData_1_TypeDefinitionIndex = 30896;
 
 	template <typename T>
 	struct alignas(8) EventData_1

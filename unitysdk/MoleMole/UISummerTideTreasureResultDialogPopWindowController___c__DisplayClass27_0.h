@@ -6,18 +6,18 @@ namespace MoleMole { class UISummerTideTreasureResultDialogPopWindowController; 
 namespace MoleMole { class UISummerTideTreasureRewardItemWidgetController_Data; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_UISUMMERTIDETREASURERESULTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x167DC4D0)
-#define MOLEMOLE_UISUMMERTIDETREASURERESULTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS27_0__INITVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x167DC4E0)
+#define MOLEMOLE_UISUMMERTIDETREASURERESULTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS27_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A21C9E0)
+#define MOLEMOLE_UISUMMERTIDETREASURERESULTDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS27_0__INITVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1A21C9F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureResultDialogPopWindowController___c__DisplayClass27_0_TypeDefinitionIndex = 39645;
+	inline static constexpr unsigned int UISummerTideTreasureResultDialogPopWindowController___c__DisplayClass27_0_TypeDefinitionIndex = 89953;
 
 	class UISummerTideTreasureResultDialogPopWindowController___c__DisplayClass27_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UISummerTideTreasureResultDialogPopWindowController* __4__this; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* rewardSourceSortInfoMap; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* rewardSourceSortInfoMap; // 0x10
+		::MoleMole::UISummerTideTreasureResultDialogPopWindowController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

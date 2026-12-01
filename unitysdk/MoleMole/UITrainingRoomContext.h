@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UITRAININGROOMCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12BFAD40)
+#define MOLEMOLE_UITRAININGROOMCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13E2D1C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITrainingRoomContext_TypeDefinitionIndex = 73933;
+	inline static constexpr unsigned int UITrainingRoomContext_TypeDefinitionIndex = 92632;
 
 	class UITrainingRoomContext : public ::MoleMole::UIControllerContextBase
 	{

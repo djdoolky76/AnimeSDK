@@ -3,7 +3,7 @@
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ICollectionEventDispatcher_TypeDefinitionIndex = 28278;
+	inline static constexpr unsigned int ICollectionEventDispatcher_TypeDefinitionIndex = 29184;
 
 	class ICollectionEventDispatcher
 	{

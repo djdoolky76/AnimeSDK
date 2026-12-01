@@ -5,12 +5,12 @@
 
 namespace MiHoYo::SDK::UI::Internal::OS { class ThirdpartyOAuthWaiting; }
 
-#define MIHOYO_SDK_UI_INTERNAL_OS_THIRDPARTYOAUTHWAITING___C__DISPLAYCLASS31_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D350B40)
-#define MIHOYO_SDK_UI_INTERNAL_OS_THIRDPARTYOAUTHWAITING___C__DISPLAYCLASS31_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1D350B50)
+#define MIHOYO_SDK_UI_INTERNAL_OS_THIRDPARTYOAUTHWAITING___C__DISPLAYCLASS31_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C8B90)
+#define MIHOYO_SDK_UI_INTERNAL_OS_THIRDPARTYOAUTHWAITING___C__DISPLAYCLASS31_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1E9C8BA0)
 
 namespace MiHoYo::SDK::UI::Internal::OS
 {
-	inline static constexpr unsigned int ThirdpartyOAuthWaiting___c__DisplayClass31_0_TypeDefinitionIndex = 19708;
+	inline static constexpr unsigned int ThirdpartyOAuthWaiting___c__DisplayClass31_0_TypeDefinitionIndex = 20284;
 
 	class ThirdpartyOAuthWaiting___c__DisplayClass31_0 : public ::System::Object
 	{

@@ -3,12 +3,12 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int MousePickEvent_ButtonKeys_TypeDefinitionIndex = 30901;
+	inline static constexpr unsigned int MousePickEvent_ButtonKeys_TypeDefinitionIndex = 30983;
 
 	enum class MousePickEvent_ButtonKeys : ::System::Int32
 	{
-		Left = 0,
-		Middle = 2,
 		Right = 1,
+		Middle = 2,
+		Left = 0,
 	};
 }

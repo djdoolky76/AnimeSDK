@@ -5,7 +5,7 @@
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int BezierDetail_SurfaceControlPointMatrixProxy_1_TypeDefinitionIndex = 8791;
+	inline static constexpr unsigned int BezierDetail_SurfaceControlPointMatrixProxy_1_TypeDefinitionIndex = 8775;
 
 	template <typename T>
 	struct alignas(8) BezierDetail_SurfaceControlPointMatrixProxy_1

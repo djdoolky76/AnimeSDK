@@ -6,15 +6,15 @@
 namespace MoleMole { class SceneSoundPolygonData; }
 namespace System { class String; }
 
-#define MOLEMOLE_SCENESOUNDPORTALDATA_GETOPENINGCENTER_OFFSET UNITYSDK_OFFSET(0x1C0BDDD0)
-#define MOLEMOLE_SCENESOUNDPORTALDATA_GETOPENINGCORNERSWORLD_OFFSET UNITYSDK_OFFSET(0x1C0BDE70)
-#define MOLEMOLE_SCENESOUNDPORTALDATA_NEPEAAGJBEN_OFFSET UNITYSDK_OFFSET(0x1C0BE6B0)
-#define MOLEMOLE_SCENESOUNDPORTALDATA_PEDMHMEGFPI_OFFSET UNITYSDK_OFFSET(0x1C0BE450)
-#define MOLEMOLE_SCENESOUNDPORTALDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0BE3E0)
+#define MOLEMOLE_SCENESOUNDPORTALDATA_BHGEJHLAING_OFFSET UNITYSDK_OFFSET(0x118A41E0)
+#define MOLEMOLE_SCENESOUNDPORTALDATA_GETOPENINGCENTER_OFFSET UNITYSDK_OFFSET(0x118A3900)
+#define MOLEMOLE_SCENESOUNDPORTALDATA_GETOPENINGCORNERSWORLD_OFFSET UNITYSDK_OFFSET(0x118A39A0)
+#define MOLEMOLE_SCENESOUNDPORTALDATA_MDAMAEELNJK_OFFSET UNITYSDK_OFFSET(0x118A3F80)
+#define MOLEMOLE_SCENESOUNDPORTALDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x118A3F10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SceneSoundPortalData_TypeDefinitionIndex = 83746;
+	inline static constexpr unsigned int SceneSoundPortalData_TypeDefinitionIndex = 50522;
 
 	class SceneSoundPortalData : public ::UnityEngine::MonoBehaviour
 	{
@@ -40,19 +40,19 @@ namespace MoleMole
 			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDPORTALDATA_GETOPENINGCENTER_OFFSET))(this);
 		}
 
-		::System::Void GetOpeningCornersWorld(::Il2CppArray<::UnityEngine::Vector3>* IAPHBCJMGFE)
+		::System::Void GetOpeningCornersWorld(::Il2CppArray<::UnityEngine::Vector3>* OONKCMFDKNN)
 		{
-			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDPORTALDATA_GETOPENINGCORNERSWORLD_OFFSET))(this, IAPHBCJMGFE);
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDPORTALDATA_GETOPENINGCORNERSWORLD_OFFSET))(this, OONKCMFDKNN);
 		}
 
-		::System::Boolean PEDMHMEGFPI(::MoleMole::SceneSoundPolygonData* EGEGIMGMJHN)
+		::System::Boolean MDAMAEELNJK(::MoleMole::SceneSoundPolygonData* HNKPIJBBEMN)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::SceneSoundPolygonData*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDPORTALDATA_PEDMHMEGFPI_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::SceneSoundPolygonData*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDPORTALDATA_MDAMAEELNJK_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Boolean NEPEAAGJBEN(::MoleMole::SceneSoundPolygonData* EGEGIMGMJHN)
+		::System::Boolean BHGEJHLAING(::MoleMole::SceneSoundPolygonData* HNKPIJBBEMN)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::SceneSoundPolygonData*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDPORTALDATA_NEPEAAGJBEN_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::SceneSoundPolygonData*))((::PBYTE)hIl2Cpp + MOLEMOLE_SCENESOUNDPORTALDATA_BHGEJHLAING_OFFSET))(this, HNKPIJBBEMN);
 		}
 	};
 }

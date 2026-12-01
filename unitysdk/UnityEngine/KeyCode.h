@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int KeyCode_TypeDefinitionIndex = 5288;
+	inline static constexpr unsigned int KeyCode_TypeDefinitionIndex = 5289;
 
 	enum class KeyCode : ::System::Int32
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGCAMERANOISE__CTOR_OFFSET UNITYSDK_OFFSET(0xFFD12E0)
+#define MOLEMOLE_CONFIG_CONFIGCAMERANOISE__CTOR_OFFSET UNITYSDK_OFFSET(0x1087D4B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCameraNoise_TypeDefinitionIndex = 58964;
+	inline static constexpr unsigned int ConfigCameraNoise_TypeDefinitionIndex = 78044;
 
 	class ConfigCameraNoise : public ::System::Object
 	{

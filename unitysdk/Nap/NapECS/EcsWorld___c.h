@@ -7,34 +7,34 @@ namespace Nap::NapECS { class EcsFilter; }
 namespace System { template <typename T> class Comparison_1; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define NAP_NAPECS_ECSWORLD___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CE1E320)
-#define NAP_NAPECS_ECSWORLD___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE1E360)
-#define NAP_NAPECS_ECSWORLD___C__LINKFILTERARCHETYPE_B__58_0_OFFSET UNITYSDK_OFFSET(0x1CE1E390)
-#define NAP_NAPECS_ECSWORLD___C__MODIFYENTITYCOMPONENTSINTERNAL_B__52_0_OFFSET UNITYSDK_OFFSET(0x1CE1E370)
-#define NAP_NAPECS_ECSWORLD___C__MODIFYENTITYCOMPONENTSINTERNAL_B__52_1_OFFSET UNITYSDK_OFFSET(0x1CE1E380)
+#define NAP_NAPECS_ECSWORLD___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E437F20)
+#define NAP_NAPECS_ECSWORLD___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E437F60)
+#define NAP_NAPECS_ECSWORLD___C__LINKFILTERARCHETYPE_B__58_0_OFFSET UNITYSDK_OFFSET(0x1E437F90)
+#define NAP_NAPECS_ECSWORLD___C__MODIFYENTITYCOMPONENTSINTERNAL_B__52_0_OFFSET UNITYSDK_OFFSET(0x1E437F70)
+#define NAP_NAPECS_ECSWORLD___C__MODIFYENTITYCOMPONENTSINTERNAL_B__52_1_OFFSET UNITYSDK_OFFSET(0x1E437F80)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsWorld___c_TypeDefinitionIndex = 36019;
+	inline static constexpr unsigned int EcsWorld___c_TypeDefinitionIndex = 36900;
 
 	class EcsWorld___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::Nap::NapECS::EcsFilter*>** StaticGet___9__58_0()
-		{
-			return (::System::Comparison_1<::Nap::NapECS::EcsFilter*>**)Il2CppClass::FromTypeDefinitionIndex(EcsWorld___c_TypeDefinitionIndex)->GetStaticField(0x2B740);
-		}
-		static ::System::Predicate_1<::Nap::NapECS::EcsComponent*>** StaticGet___9__52_0()
-		{
-			return (::System::Predicate_1<::Nap::NapECS::EcsComponent*>**)Il2CppClass::FromTypeDefinitionIndex(EcsWorld___c_TypeDefinitionIndex)->GetStaticField(0x2B748);
-		}
 		static ::System::Predicate_1<::Nap::NapECS::EcsComponent*>** StaticGet___9__52_1()
 		{
-			return (::System::Predicate_1<::Nap::NapECS::EcsComponent*>**)Il2CppClass::FromTypeDefinitionIndex(EcsWorld___c_TypeDefinitionIndex)->GetStaticField(0x2B750);
+			return (::System::Predicate_1<::Nap::NapECS::EcsComponent*>**)Il2CppClass::FromTypeDefinitionIndex(EcsWorld___c_TypeDefinitionIndex)->GetStaticField(0x2CB20);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(EcsWorld___c_TypeDefinitionIndex)->GetStaticField(0x2B758);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(EcsWorld___c_TypeDefinitionIndex)->GetStaticField(0x2CB28);
+		}
+		static ::System::Comparison_1<::Nap::NapECS::EcsFilter*>** StaticGet___9__58_0()
+		{
+			return (::System::Comparison_1<::Nap::NapECS::EcsFilter*>**)Il2CppClass::FromTypeDefinitionIndex(EcsWorld___c_TypeDefinitionIndex)->GetStaticField(0x2CB30);
+		}
+		static ::System::Predicate_1<::Nap::NapECS::EcsComponent*>** StaticGet___9__52_0()
+		{
+			return (::System::Predicate_1<::Nap::NapECS::EcsComponent*>**)Il2CppClass::FromTypeDefinitionIndex(EcsWorld___c_TypeDefinitionIndex)->GetStaticField(0x2CB38);
 		}
 
 		static ::System::Void _cctor()

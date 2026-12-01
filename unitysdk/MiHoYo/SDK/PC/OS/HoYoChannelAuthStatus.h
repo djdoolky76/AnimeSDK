@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelAuthStatus_TypeDefinitionIndex = 19878;
+	inline static constexpr unsigned int HoYoChannelAuthStatus_TypeDefinitionIndex = 20444;
 
 	enum class HoYoChannelAuthStatus : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/WwiseObjectReference.h"
 #include "unitysdk/WwiseObjectType.h"
 
-#define WWISESTATEGROUPREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x1FDDA540)
-#define WWISESTATEGROUPREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDDA550)
+#define WWISESTATEGROUPREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x2153B270)
+#define WWISESTATEGROUPREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x2153B280)
 
-inline static constexpr unsigned int WwiseStateGroupReference_TypeDefinitionIndex = 33294;
+inline static constexpr unsigned int WwiseStateGroupReference_TypeDefinitionIndex = 34202;
 
 class WwiseStateGroupReference : public ::WwiseObjectReference
 {

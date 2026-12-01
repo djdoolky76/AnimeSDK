@@ -3,13 +3,13 @@
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int Grounding_Quality_TypeDefinitionIndex = 36823;
+	inline static constexpr unsigned int Grounding_Quality_TypeDefinitionIndex = 37855;
 
 	enum class Grounding_Quality : ::System::Int32
 	{
+		Best = 2,
+		Fastest = 0,
 		Simple = 1,
 		Balanced = 3,
-		Fastest = 0,
-		Best = 2,
 	};
 }

@@ -3,12 +3,12 @@
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int ScrollToTargetContext_AlignParamType_TypeDefinitionIndex = 73320;
+	inline static constexpr unsigned int ScrollToTargetContext_AlignParamType_TypeDefinitionIndex = 48270;
 
 	enum class ScrollToTargetContext_AlignParamType : ::System::Int32
 	{
 		None = 0,
-		Select = 2,
 		Focus = 1,
+		Select = 2,
 	};
 }

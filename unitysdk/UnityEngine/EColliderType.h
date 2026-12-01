@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int EColliderType_TypeDefinitionIndex = 7804;
+	inline static constexpr unsigned int EColliderType_TypeDefinitionIndex = 7811;
 
 	enum class EColliderType : ::System::Int32
 	{

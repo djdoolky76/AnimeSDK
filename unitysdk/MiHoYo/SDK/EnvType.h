@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int EnvType_TypeDefinitionIndex = 19337;
+	inline static constexpr unsigned int EnvType_TypeDefinitionIndex = 19910;
 
 	enum class EnvType : ::System::Int32
 	{

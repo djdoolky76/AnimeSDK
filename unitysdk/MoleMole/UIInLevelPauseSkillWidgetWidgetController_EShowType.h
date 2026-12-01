@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelPauseSkillWidgetWidgetController_EShowType_TypeDefinitionIndex = 60966;
+	inline static constexpr unsigned int UIInLevelPauseSkillWidgetWidgetController_EShowType_TypeDefinitionIndex = 96006;
 
 	enum class UIInLevelPauseSkillWidgetWidgetController_EShowType : ::System::Int32
 	{

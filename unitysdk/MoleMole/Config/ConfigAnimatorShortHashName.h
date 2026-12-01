@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGANIMATORSHORTHASHNAME__CTOR_OFFSET UNITYSDK_OFFSET(0x121B2AC0)
+#define MOLEMOLE_CONFIG_CONFIGANIMATORSHORTHASHNAME__CTOR_OFFSET UNITYSDK_OFFSET(0x127C0C50)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigAnimatorShortHashName_TypeDefinitionIndex = 39938;
+	inline static constexpr unsigned int ConfigAnimatorShortHashName_TypeDefinitionIndex = 67333;
 
 	class ConfigAnimatorShortHashName : public ::Foundation::MihoyoSerializedScriptableObject
 	{

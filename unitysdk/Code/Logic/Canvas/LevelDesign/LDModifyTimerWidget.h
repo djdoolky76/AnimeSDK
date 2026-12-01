@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/InLevelTimerWidgetOperation.h"
 
-#define CODE_LOGIC_CANVAS_LEVELDESIGN_LDMODIFYTIMERWIDGET_INVOKE_OFFSET UNITYSDK_OFFSET(0x193F0E10)
-#define CODE_LOGIC_CANVAS_LEVELDESIGN_LDMODIFYTIMERWIDGET__CTOR_OFFSET UNITYSDK_OFFSET(0x193F1040)
+#define CODE_LOGIC_CANVAS_LEVELDESIGN_LDMODIFYTIMERWIDGET_INVOKE_OFFSET UNITYSDK_OFFSET(0x103F7CC0)
+#define CODE_LOGIC_CANVAS_LEVELDESIGN_LDMODIFYTIMERWIDGET__CTOR_OFFSET UNITYSDK_OFFSET(0x103F7F00)
 
 namespace Code::Logic::Canvas::LevelDesign
 {
-	inline static constexpr unsigned int LDModifyTimerWidget_TypeDefinitionIndex = 42547;
+	inline static constexpr unsigned int LDModifyTimerWidget_TypeDefinitionIndex = 55382;
 
 	class LDModifyTimerWidget
 	{

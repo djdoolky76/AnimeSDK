@@ -1,15 +1,15 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LNGGGPCDLCA.h"
+#include "unitysdk/MOCLIDNDOHI.h"
 #include "unitysdk/System/ValueType.h"
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_TIMELINE_CAMERAPROCEDURALAXISSETTINGS_OIOCDLMKFHN_OFFSET UNITYSDK_OFFSET(0x1A7234A0)
+#define MOLEMOLE_TIMELINE_CAMERAPROCEDURALAXISSETTINGS_OFOMMODJPGB_OFFSET UNITYSDK_OFFSET(0x1D933CA0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int CameraProceduralAxisSettings_TypeDefinitionIndex = 82757;
+	inline static constexpr unsigned int CameraProceduralAxisSettings_TypeDefinitionIndex = 67670;
 
 	struct alignas(8) CameraProceduralAxisSettings
 	{
@@ -22,14 +22,14 @@ namespace MoleMole::Timeline
 		::System::Single Frequency; // 0x24
 		::System::Boolean EnableDisturbance; // 0x28
 		::System::Byte _padding1[0x3];
-		::LNGGGPCDLCA NoiseMode; // 0x2C
+		::MOCLIDNDOHI NoiseMode; // 0x2C
 		::UnityEngine::AnimationCurve* PreGeneratedSignal; // 0x30
 		::System::Int32 PreGeneratedSignature; // 0x38
 
 		/*
-		static ::MoleMole::Timeline::CameraProceduralAxisSettings OIOCDLMKFHN(::System::Single DFDHNBFGMFM)
+		static ::MoleMole::Timeline::CameraProceduralAxisSettings OFOMMODJPGB(::System::Single ALCHDMHLNAP)
 		{
-			return ((::MoleMole::Timeline::CameraProceduralAxisSettings(*)(::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CAMERAPROCEDURALAXISSETTINGS_OIOCDLMKFHN_OFFSET))(DFDHNBFGMFM);
+			return ((::MoleMole::Timeline::CameraProceduralAxisSettings(*)(::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_CAMERAPROCEDURALAXISSETTINGS_OFOMMODJPGB_OFFSET))(ALCHDMHLNAP);
 		}
 		*/
 	};

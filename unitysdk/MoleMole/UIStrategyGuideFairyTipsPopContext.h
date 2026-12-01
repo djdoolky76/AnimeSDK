@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISTRATEGYGUIDEFAIRYTIPSPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13AFF1B0)
+#define MOLEMOLE_UISTRATEGYGUIDEFAIRYTIPSPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x172BC8B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuideFairyTipsPopContext_TypeDefinitionIndex = 68138;
+	inline static constexpr unsigned int UIStrategyGuideFairyTipsPopContext_TypeDefinitionIndex = 43029;
 
 	class UIStrategyGuideFairyTipsPopContext : public ::MoleMole::UIControllerContextBase
 	{

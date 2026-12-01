@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int HollowSystemStateType_TypeDefinitionIndex = 67347;
+	inline static constexpr unsigned int HollowSystemStateType_TypeDefinitionIndex = 72949;
 
 	enum class HollowSystemStateType : ::System::Int32
 	{

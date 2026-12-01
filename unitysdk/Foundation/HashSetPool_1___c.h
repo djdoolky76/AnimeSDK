@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int HashSetPool_1___c_TypeDefinitionIndex = 7820;
+	inline static constexpr unsigned int HashSetPool_1___c_TypeDefinitionIndex = 8609;
 
 	template <typename T>
 	class HashSetPool_1___c : public ::System::Object

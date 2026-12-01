@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define NPCCROWD_GPUPREFAB_GPUPREFABCROWDBENCHMARKBEHAVIOR_GPUPREFABSPAWNENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x11FC3260)
+#define NPCCROWD_GPUPREFAB_GPUPREFABCROWDBENCHMARKBEHAVIOR_GPUPREFABSPAWNENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1290FB60)
 
 namespace NPCCrowd::GPUPrefab
 {
-	inline static constexpr unsigned int GPUPrefabCrowdBenchmarkBehavior_GPUPrefabSpawnEntry_TypeDefinitionIndex = 73804;
+	inline static constexpr unsigned int GPUPrefabCrowdBenchmarkBehavior_GPUPrefabSpawnEntry_TypeDefinitionIndex = 92630;
 
 	class GPUPrefabCrowdBenchmarkBehavior_GPUPrefabSpawnEntry : public ::System::Object
 	{

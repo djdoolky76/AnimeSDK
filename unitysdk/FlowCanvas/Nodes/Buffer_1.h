@@ -5,7 +5,7 @@ namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int Buffer_1_TypeDefinitionIndex = 30806;
+	inline static constexpr unsigned int Buffer_1_TypeDefinitionIndex = 31218;
 
 	template <typename T>
 	class Buffer_1

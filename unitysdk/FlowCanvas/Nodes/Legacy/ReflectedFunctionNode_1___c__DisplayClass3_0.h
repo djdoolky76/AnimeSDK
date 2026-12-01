@@ -7,7 +7,7 @@ namespace FlowCanvas::Nodes::Legacy { template <typename T> class ReflectedFunct
 
 namespace FlowCanvas::Nodes::Legacy
 {
-	inline static constexpr unsigned int ReflectedFunctionNode_1___c__DisplayClass3_0_TypeDefinitionIndex = 29454;
+	inline static constexpr unsigned int ReflectedFunctionNode_1___c__DisplayClass3_0_TypeDefinitionIndex = 30732;
 
 	template <typename T>
 	class ReflectedFunctionNode_1___c__DisplayClass3_0 : public ::System::Object

@@ -4,29 +4,29 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIACTIVITYAETHERXAWSDDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x17E90BC0)
-#define MOLEMOLE_UIACTIVITYAETHERXAWSDDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x17E90C00)
-#define MOLEMOLE_UIACTIVITYAETHERXAWSDDIALOGPOPWINDOWCONTROLLER___C__GETCHOOSEWEAPON_B__13_1_OFFSET UNITYSDK_OFFSET(0x17E90C20)
-#define MOLEMOLE_UIACTIVITYAETHERXAWSDDIALOGPOPWINDOWCONTROLLER___C__GETCHOOSEWEAPON_B__13_3_OFFSET UNITYSDK_OFFSET(0x17E90C10)
+#define MOLEMOLE_UIACTIVITYAETHERXAWSDDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x17D8A340)
+#define MOLEMOLE_UIACTIVITYAETHERXAWSDDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x17D8A380)
+#define MOLEMOLE_UIACTIVITYAETHERXAWSDDIALOGPOPWINDOWCONTROLLER___C__GETCHOOSEWEAPON_B__13_1_OFFSET UNITYSDK_OFFSET(0x17D8A3A0)
+#define MOLEMOLE_UIACTIVITYAETHERXAWSDDIALOGPOPWINDOWCONTROLLER___C__GETCHOOSEWEAPON_B__13_3_OFFSET UNITYSDK_OFFSET(0x17D8A390)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityAetherXAwsdDialogPopWindowController___c_TypeDefinitionIndex = 49602;
+	inline static constexpr unsigned int UIActivityAetherXAwsdDialogPopWindowController___c_TypeDefinitionIndex = 87276;
 
 	class UIActivityAetherXAwsdDialogPopWindowController___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__13_1()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXAwsdDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x34BF0);
-		}
-		static ::System::Action** StaticGet___9__13_3()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXAwsdDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x34BF8);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXAwsdDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x371F0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXAwsdDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x34C00);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXAwsdDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x371F8);
+		}
+		static ::System::Action** StaticGet___9__13_3()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXAwsdDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x37200);
 		}
 
 		static ::System::Void _cctor()

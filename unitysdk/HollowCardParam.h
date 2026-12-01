@@ -5,9 +5,9 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define HOLLOWCARDPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x15393E00)
+#define HOLLOWCARDPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x15CB5AA0)
 
-inline static constexpr unsigned int HollowCardParam_TypeDefinitionIndex = 59794;
+inline static constexpr unsigned int HollowCardParam_TypeDefinitionIndex = 53808;
 
 class HollowCardParam : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 {

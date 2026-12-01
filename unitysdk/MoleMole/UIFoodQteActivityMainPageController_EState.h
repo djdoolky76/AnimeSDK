@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFoodQteActivityMainPageController_EState_TypeDefinitionIndex = 52101;
+	inline static constexpr unsigned int UIFoodQteActivityMainPageController_EState_TypeDefinitionIndex = 70820;
 
 	enum class UIFoodQteActivityMainPageController_EState : ::System::Int32
 	{
-		None = 0,
-		InGame = 2,
 		Settle = 3,
+		None = 0,
 		SelectLevel = 1,
+		InGame = 2,
 	};
 }

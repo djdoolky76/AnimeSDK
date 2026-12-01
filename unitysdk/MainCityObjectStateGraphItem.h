@@ -5,9 +5,9 @@
 class MainCityObjectLoopStateCondition;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MAINCITYOBJECTSTATEGRAPHITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x19212D00)
+#define MAINCITYOBJECTSTATEGRAPHITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x14929D70)
 
-inline static constexpr unsigned int MainCityObjectStateGraphItem_TypeDefinitionIndex = 48971;
+inline static constexpr unsigned int MainCityObjectStateGraphItem_TypeDefinitionIndex = 79638;
 
 class MainCityObjectStateGraphItem : public ::System::Object
 {

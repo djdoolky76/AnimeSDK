@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SafeObjectPoolProxy_1_TypeDefinitionIndex = 8342;
+	inline static constexpr unsigned int SafeObjectPoolProxy_1_TypeDefinitionIndex = 8084;
 
 	template <typename T>
 	class SafeObjectPoolProxy_1

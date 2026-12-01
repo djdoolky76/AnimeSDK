@@ -6,13 +6,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Xml { class XmlDocument; }
 
-#define SYSTEM_DATA_XMLIGNORENAMESPACEREADER_MOVETOFIRSTATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1F994B50)
-#define SYSTEM_DATA_XMLIGNORENAMESPACEREADER_MOVETONEXTATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1F994CE0)
-#define SYSTEM_DATA_XMLIGNORENAMESPACEREADER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F994AE0)
+#define SYSTEM_DATA_XMLIGNORENAMESPACEREADER_MOVETOFIRSTATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x211014D0)
+#define SYSTEM_DATA_XMLIGNORENAMESPACEREADER_MOVETONEXTATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x21101660)
+#define SYSTEM_DATA_XMLIGNORENAMESPACEREADER__CTOR_OFFSET UNITYSDK_OFFSET(0x21101460)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int XmlIgnoreNamespaceReader_TypeDefinitionIndex = 37355;
+	inline static constexpr unsigned int XmlIgnoreNamespaceReader_TypeDefinitionIndex = 38273;
 
 	class XmlIgnoreNamespaceReader : public ::System::Xml::XmlNodeReader
 	{

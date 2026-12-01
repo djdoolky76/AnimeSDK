@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int CrowdConditionLogic_TypeDefinitionIndex = 64808;
+	inline static constexpr unsigned int CrowdConditionLogic_TypeDefinitionIndex = 94133;
 
 	enum class CrowdConditionLogic : ::System::Int32
 	{

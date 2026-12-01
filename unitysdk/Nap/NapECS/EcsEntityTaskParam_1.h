@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsEntityTaskParam_1_TypeDefinitionIndex = 36025;
+	inline static constexpr unsigned int EcsEntityTaskParam_1_TypeDefinitionIndex = 36913;
 
 	template <typename T>
 	class EcsEntityTaskParam_1 : public ::System::MulticastDelegate

@@ -3,7 +3,7 @@
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int ValueType_TypeDefinitionIndex = 6937;
+	inline static constexpr unsigned int ValueType_TypeDefinitionIndex = 6940;
 
 	enum class ValueType : ::System::Int32
 	{

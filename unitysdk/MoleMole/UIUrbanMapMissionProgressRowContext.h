@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class DHMNFJBEEDP;
+class GLGAPJFAFAK;
 
-#define MOLEMOLE_UIURBANMAPMISSIONPROGRESSROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17195360)
+#define MOLEMOLE_UIURBANMAPMISSIONPROGRESSROWCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19839220)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIUrbanMapMissionProgressRowContext_TypeDefinitionIndex = 66517;
+	inline static constexpr unsigned int UIUrbanMapMissionProgressRowContext_TypeDefinitionIndex = 75777;
 
 	class UIUrbanMapMissionProgressRowContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::DHMNFJBEEDP* CollectData; // 0x28
+		::GLGAPJFAFAK* CollectData; // 0x28
 
 		::System::Void _ctor()
 		{

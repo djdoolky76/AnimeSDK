@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int RemoveComponent_1_TypeDefinitionIndex = 29158;
+	inline static constexpr unsigned int RemoveComponent_1_TypeDefinitionIndex = 31340;
 
 	template <typename T>
 	class RemoveComponent_1

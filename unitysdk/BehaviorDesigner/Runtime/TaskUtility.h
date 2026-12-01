@@ -11,57 +11,57 @@ namespace System::Reflection { class Assembly; }
 namespace System::Reflection { class FieldInfo; }
 namespace System::Reflection { class MemberInfo; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_COMPARETYPE_OFFSET UNITYSDK_OFFSET(0x1E6B1A60)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x1E6B0C70)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETALLFIELDS_OFFSET UNITYSDK_OFFSET(0x1E6B0D20)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETFIELDS_OFFSET UNITYSDK_OFFSET(0x1E6B1000)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETNAME_OFFSET UNITYSDK_OFFSET(0x1E6B1B20)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETPUBLICFIELDS_OFFSET UNITYSDK_OFFSET(0x1E6B1350)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETSERIALIZABLEFIELDS_1_OFFSET UNITYSDK_OFFSET(0x1E6B1630)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETSERIALIZABLEFIELDS_OFFSET UNITYSDK_OFFSET(0x1E6A76A0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETTYPEWITHINASSEMBLY_OFFSET UNITYSDK_OFFSET(0x1E6A1020)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_HASATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1E6A7FE0)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E6B1D20)
-#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6B1D10)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_COMPARETYPE_OFFSET UNITYSDK_OFFSET(0x1FDFC110)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x1FDFB320)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETALLFIELDS_OFFSET UNITYSDK_OFFSET(0x1FDFB3D0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETFIELDS_OFFSET UNITYSDK_OFFSET(0x1FDFB6B0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETNAME_OFFSET UNITYSDK_OFFSET(0x1FDFC1D0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETPUBLICFIELDS_OFFSET UNITYSDK_OFFSET(0x1FDFBA00)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETSERIALIZABLEFIELDS_1_OFFSET UNITYSDK_OFFSET(0x1FDFBCE0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETSERIALIZABLEFIELDS_OFFSET UNITYSDK_OFFSET(0x1FDF1D50)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_GETTYPEWITHINASSEMBLY_OFFSET UNITYSDK_OFFSET(0x1FDEB6B0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY_HASATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1FDF2690)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDFC3D0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKUTILITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDFC3C0)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int TaskUtility_TypeDefinitionIndex = 33450;
+	inline static constexpr unsigned int TaskUtility_TypeDefinitionIndex = 34358;
 
 	class TaskUtility : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::String*>** StaticGet_memberNameLookup()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x29F20);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>** StaticGet_typeLookup()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x29F28);
-		}
-		static ::Il2CppArray<::System::Char>** StaticGet_TrimCharacters()
-		{
-			return (::Il2CppArray<::System::Char>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x29F30);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>** StaticGet_allFieldsLookup()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x29F38);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>** StaticGet_publicFieldsLookup()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x29F40);
+			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::MemberInfo*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x2B310);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>** StaticGet_serializableFieldsLookup()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x29F48);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::FieldInfo*, ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Boolean>*>** StaticGet_hasFieldLookup()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::FieldInfo*, ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Boolean>*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x29F50);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x2B318);
 		}
 		static ::System::Collections::Generic::List_1<::System::Reflection::Assembly*>** StaticGet_loadedAssemblies()
 		{
-			return (::System::Collections::Generic::List_1<::System::Reflection::Assembly*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x29F58);
+			return (::System::Collections::Generic::List_1<::System::Reflection::Assembly*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x2B320);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>** StaticGet_allFieldsLookup()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x2B328);
+		}
+		static ::Il2CppArray<::System::Char>** StaticGet_TrimCharacters()
+		{
+			return (::Il2CppArray<::System::Char>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x2B330);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Reflection::FieldInfo*, ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Boolean>*>** StaticGet_hasFieldLookup()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Reflection::FieldInfo*, ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Boolean>*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x2B338);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>** StaticGet_typeLookup()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x2B340);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>** StaticGet_publicFieldsLookup()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::Il2CppArray<::System::Reflection::FieldInfo*>*>**)Il2CppClass::FromTypeDefinitionIndex(TaskUtility_TypeDefinitionIndex)->GetStaticField(0x2B348);
 		}
 
 		::System::Void _ctor()

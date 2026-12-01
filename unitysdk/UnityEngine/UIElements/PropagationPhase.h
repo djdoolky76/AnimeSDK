@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int PropagationPhase_TypeDefinitionIndex = 27540;
+	inline static constexpr unsigned int PropagationPhase_TypeDefinitionIndex = 28434;
 
 	enum class PropagationPhase : ::System::Int32
 	{

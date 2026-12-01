@@ -3,22 +3,22 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FOUNDATION_GEOMETRY_VECTOR3BEZIERCONTROLPOINTPOLICY_LERP_OFFSET UNITYSDK_OFFSET(0x1FEB4860)
-#define FOUNDATION_GEOMETRY_VECTOR3BEZIERCONTROLPOINTPOLICY_PLUS_OFFSET UNITYSDK_OFFSET(0x1FEB48F0)
-#define FOUNDATION_GEOMETRY_VECTOR3BEZIERCONTROLPOINTPOLICY_SCALE_OFFSET UNITYSDK_OFFSET(0x1FEB48C0)
-#define FOUNDATION_GEOMETRY_VECTOR3BEZIERCONTROLPOINTPOLICY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEB4930)
-#define FOUNDATION_GEOMETRY_VECTOR3BEZIERCONTROLPOINTPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB4920)
+#define FOUNDATION_GEOMETRY_VECTOR3BEZIERCONTROLPOINTPOLICY_LERP_OFFSET UNITYSDK_OFFSET(0x216246A0)
+#define FOUNDATION_GEOMETRY_VECTOR3BEZIERCONTROLPOINTPOLICY_PLUS_OFFSET UNITYSDK_OFFSET(0x21624730)
+#define FOUNDATION_GEOMETRY_VECTOR3BEZIERCONTROLPOINTPOLICY_SCALE_OFFSET UNITYSDK_OFFSET(0x21624700)
+#define FOUNDATION_GEOMETRY_VECTOR3BEZIERCONTROLPOINTPOLICY__CCTOR_OFFSET UNITYSDK_OFFSET(0x21624770)
+#define FOUNDATION_GEOMETRY_VECTOR3BEZIERCONTROLPOINTPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x21624760)
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int Vector3BezierControlPointPolicy_TypeDefinitionIndex = 8938;
+	inline static constexpr unsigned int Vector3BezierControlPointPolicy_TypeDefinitionIndex = 8908;
 
 	class Vector3BezierControlPointPolicy : public ::System::Object
 	{
 	public:
 		static ::Foundation::Geometry::Vector3BezierControlPointPolicy** StaticGet_Instance()
 		{
-			return (::Foundation::Geometry::Vector3BezierControlPointPolicy**)Il2CppClass::FromTypeDefinitionIndex(Vector3BezierControlPointPolicy_TypeDefinitionIndex)->GetStaticField(0x75B0);
+			return (::Foundation::Geometry::Vector3BezierControlPointPolicy**)Il2CppClass::FromTypeDefinitionIndex(Vector3BezierControlPointPolicy_TypeDefinitionIndex)->GetStaticField(0x75F0);
 		}
 
 		::System::Void _ctor()

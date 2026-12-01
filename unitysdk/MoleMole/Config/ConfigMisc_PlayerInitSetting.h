@@ -4,12 +4,12 @@
 
 namespace System::Collections { class IEnumerable; }
 
-#define MOLEMOLE_CONFIG_CONFIGMISC_PLAYERINITSETTING_GETALLAVATARIDS_OFFSET UNITYSDK_OFFSET(0x12775D60)
-#define MOLEMOLE_CONFIG_CONFIGMISC_PLAYERINITSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x12775DC0)
+#define MOLEMOLE_CONFIG_CONFIGMISC_PLAYERINITSETTING_GETALLAVATARIDS_OFFSET UNITYSDK_OFFSET(0x1C12DF40)
+#define MOLEMOLE_CONFIG_CONFIGMISC_PLAYERINITSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1C12DFA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMisc_PlayerInitSetting_TypeDefinitionIndex = 92040;
+	inline static constexpr unsigned int ConfigMisc_PlayerInitSetting_TypeDefinitionIndex = 86681;
 
 	class ConfigMisc_PlayerInitSetting : public ::System::Object
 	{

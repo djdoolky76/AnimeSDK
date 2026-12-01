@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class BMPJMFDDBEF_KEOCFFHFCMP;
+class CAJPOMFEFDH;
+class NBDOAOJGFON;
+class NLIHOEHICEJ;
+namespace System { class Action; }
+
+#define NLIHOEHICEJ_OGNDANLMNCL_HJEGMPODBFC_OFFSET UNITYSDK_OFFSET(0x14EC70B0)
+#define NLIHOEHICEJ_OGNDANLMNCL_HKOMBHALCLJ_OFFSET UNITYSDK_OFFSET(0x14EC7050)
+#define NLIHOEHICEJ_OGNDANLMNCL__CTOR_OFFSET UNITYSDK_OFFSET(0x14EC7040)
+
+inline static constexpr unsigned int NLIHOEHICEJ_OGNDANLMNCL_TypeDefinitionIndex = 39415;
+
+class NLIHOEHICEJ_OGNDANLMNCL : public ::System::Object
+{
+public:
+	::System::Action* MFMEIHEEHAM; // 0x10
+	::BMPJMFDDBEF_KEOCFFHFCMP* IGCKGJAIFEC; // 0x18
+	::System::Action* LACNGPIHBON; // 0x20
+	::NLIHOEHICEJ* FNBOEMNMCMG; // 0x28
+	::System::Int32 EFLKAGDKMCI; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NLIHOEHICEJ_OGNDANLMNCL__CTOR_OFFSET))(this);
+	}
+
+	::System::Void HKOMBHALCLJ(::NBDOAOJGFON* KGJJFADDCOI)
+	{
+		return ((::System::Void(*)(::PVOID, ::NBDOAOJGFON*))((::PBYTE)hIl2Cpp + NLIHOEHICEJ_OGNDANLMNCL_HKOMBHALCLJ_OFFSET))(this, KGJJFADDCOI);
+	}
+
+	::System::Void HJEGMPODBFC(::CAJPOMFEFDH* OOFOCBNMLHG)
+	{
+		return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + NLIHOEHICEJ_OGNDANLMNCL_HJEGMPODBFC_OFFSET))(this, OOFOCBNMLHG);
+	}
+};

@@ -4,7 +4,7 @@
 
 namespace DG::Tweening::Core
 {
-	inline static constexpr unsigned int DOSetter_1_TypeDefinitionIndex = 28022;
+	inline static constexpr unsigned int DOSetter_1_TypeDefinitionIndex = 28918;
 
 	template <typename T>
 	class DOSetter_1 : public ::System::MulticastDelegate

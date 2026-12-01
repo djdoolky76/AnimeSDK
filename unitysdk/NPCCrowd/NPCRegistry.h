@@ -6,63 +6,63 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class EGOJNNIFDJJ;
-class GKMJINDLJMI;
+class IHPIAEEIKIC;
+class MMOPEGONCLP;
 namespace NPCCrowd { class NPCPerformanceConfigSO; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class ISet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_NPCREGISTRY_ADDFRONTPRIORITYHANDLE_OFFSET UNITYSDK_OFFSET(0x105FCCB0)
-#define NPCCROWD_NPCREGISTRY_BEGINPOLLINGSYNC_OFFSET UNITYSDK_OFFSET(0x105FCD40)
-#define NPCCROWD_NPCREGISTRY_CLEAR_OFFSET UNITYSDK_OFFSET(0x105FFC40)
-#define NPCCROWD_NPCREGISTRY_COMPARERESTOREORDER_OFFSET UNITYSDK_OFFSET(0x105FE6A0)
-#define NPCCROWD_NPCREGISTRY_CONTAINS_OFFSET UNITYSDK_OFFSET(0x105FD9E0)
-#define NPCCROWD_NPCREGISTRY_ENDPOLLINGSYNC_OFFSET UNITYSDK_OFFSET(0x105FD530)
-#define NPCCROWD_NPCREGISTRY_GETBACKSTAGEENTRIESFORRESTORE_OFFSET UNITYSDK_OFFSET(0x105FDD50)
-#define NPCCROWD_NPCREGISTRY_GETBACKSTAGEENTRIES_OFFSET UNITYSDK_OFFSET(0x105FDA50)
-#define NPCCROWD_NPCREGISTRY_GETCULLCANDIDATES_OFFSET UNITYSDK_OFFSET(0x105FEDD0)
-#define NPCCROWD_NPCREGISTRY_GETDEBUGSTATS_OFFSET UNITYSDK_OFFSET(0x105FFA30)
-#define NPCCROWD_NPCREGISTRY_GETDISTANCESQCACHED_OFFSET UNITYSDK_OFFSET(0x105FF3D0)
-#define NPCCROWD_NPCREGISTRY_GETFRONTSTAGECOUNT_OFFSET UNITYSDK_OFFSET(0x105FBE00)
-#define NPCCROWD_NPCREGISTRY_GETFRONTSTAGELIFETIME_OFFSET UNITYSDK_OFFSET(0x105FFEE0)
-#define NPCCROWD_NPCREGISTRY_GET_FRONTCULLABLECOUNT_OFFSET UNITYSDK_OFFSET(0x105FC8C0)
-#define NPCCROWD_NPCREGISTRY_GET_FRONTDELAYABLECOUNT_OFFSET UNITYSDK_OFFSET(0x105FC8A0)
-#define NPCCROWD_NPCREGISTRY_GET_TOTALCOUNT_OFFSET UNITYSDK_OFFSET(0x105FC880)
-#define NPCCROWD_NPCREGISTRY_REGISTER_OFFSET UNITYSDK_OFFSET(0x105FC9E0)
-#define NPCCROWD_NPCREGISTRY_REMOVEFRONTPRIORITYHANDLE_OFFSET UNITYSDK_OFFSET(0x105FD1D0)
-#define NPCCROWD_NPCREGISTRY_SETBACKSTAGE_OFFSET UNITYSDK_OFFSET(0x105FD260)
-#define NPCCROWD_NPCREGISTRY_SHOULDBLOCKRESTOREBYNEARDISTANCE_OFFSET UNITYSDK_OFFSET(0x105FE490)
-#define NPCCROWD_NPCREGISTRY_TRYGETENTRY_OFFSET UNITYSDK_OFFSET(0x105FC8E0)
-#define NPCCROWD_NPCREGISTRY_TRYGETFRONTENTRY_OFFSET UNITYSDK_OFFSET(0x105FFFA0)
-#define NPCCROWD_NPCREGISTRY_TRYGETMOSTCULLABLE_OFFSET UNITYSDK_OFFSET(0x105FF490)
-#define NPCCROWD_NPCREGISTRY_TRYGETMOSTDISTANTFROMBUCKET_OFFSET UNITYSDK_OFFSET(0x105FF5D0)
-#define NPCCROWD_NPCREGISTRY_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x105FD8B0)
-#define NPCCROWD_NPCREGISTRY_UPSERTFROMPOLLING_OFFSET UNITYSDK_OFFSET(0x105FCDD0)
-#define NPCCROWD_NPCREGISTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x105FC690)
+#define NPCCROWD_NPCREGISTRY_ADDFRONTPRIORITYHANDLE_OFFSET UNITYSDK_OFFSET(0x120C2330)
+#define NPCCROWD_NPCREGISTRY_BEGINPOLLINGSYNC_OFFSET UNITYSDK_OFFSET(0x120C23C0)
+#define NPCCROWD_NPCREGISTRY_CLEAR_OFFSET UNITYSDK_OFFSET(0x120C52C0)
+#define NPCCROWD_NPCREGISTRY_COMPARERESTOREORDER_OFFSET UNITYSDK_OFFSET(0x120C3D20)
+#define NPCCROWD_NPCREGISTRY_CONTAINS_OFFSET UNITYSDK_OFFSET(0x120C3060)
+#define NPCCROWD_NPCREGISTRY_ENDPOLLINGSYNC_OFFSET UNITYSDK_OFFSET(0x120C2BB0)
+#define NPCCROWD_NPCREGISTRY_GETBACKSTAGEENTRIESFORRESTORE_OFFSET UNITYSDK_OFFSET(0x120C33D0)
+#define NPCCROWD_NPCREGISTRY_GETBACKSTAGEENTRIES_OFFSET UNITYSDK_OFFSET(0x120C30D0)
+#define NPCCROWD_NPCREGISTRY_GETCULLCANDIDATES_OFFSET UNITYSDK_OFFSET(0x120C4450)
+#define NPCCROWD_NPCREGISTRY_GETDEBUGSTATS_OFFSET UNITYSDK_OFFSET(0x120C50B0)
+#define NPCCROWD_NPCREGISTRY_GETDISTANCESQCACHED_OFFSET UNITYSDK_OFFSET(0x120C4A50)
+#define NPCCROWD_NPCREGISTRY_GETFRONTSTAGECOUNT_OFFSET UNITYSDK_OFFSET(0x120C1480)
+#define NPCCROWD_NPCREGISTRY_GETFRONTSTAGELIFETIME_OFFSET UNITYSDK_OFFSET(0x120C5570)
+#define NPCCROWD_NPCREGISTRY_GET_FRONTCULLABLECOUNT_OFFSET UNITYSDK_OFFSET(0x120C1F40)
+#define NPCCROWD_NPCREGISTRY_GET_FRONTDELAYABLECOUNT_OFFSET UNITYSDK_OFFSET(0x120C1F20)
+#define NPCCROWD_NPCREGISTRY_GET_TOTALCOUNT_OFFSET UNITYSDK_OFFSET(0x120C1F00)
+#define NPCCROWD_NPCREGISTRY_REGISTER_OFFSET UNITYSDK_OFFSET(0x120C2060)
+#define NPCCROWD_NPCREGISTRY_REMOVEFRONTPRIORITYHANDLE_OFFSET UNITYSDK_OFFSET(0x120C2850)
+#define NPCCROWD_NPCREGISTRY_SETBACKSTAGE_OFFSET UNITYSDK_OFFSET(0x120C28E0)
+#define NPCCROWD_NPCREGISTRY_SHOULDBLOCKRESTOREBYNEARDISTANCE_OFFSET UNITYSDK_OFFSET(0x120C3B10)
+#define NPCCROWD_NPCREGISTRY_TRYGETENTRY_OFFSET UNITYSDK_OFFSET(0x120C1F60)
+#define NPCCROWD_NPCREGISTRY_TRYGETFRONTENTRY_OFFSET UNITYSDK_OFFSET(0x120C5630)
+#define NPCCROWD_NPCREGISTRY_TRYGETMOSTCULLABLE_OFFSET UNITYSDK_OFFSET(0x120C4B10)
+#define NPCCROWD_NPCREGISTRY_TRYGETMOSTDISTANTFROMBUCKET_OFFSET UNITYSDK_OFFSET(0x120C4C50)
+#define NPCCROWD_NPCREGISTRY_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x120C2F30)
+#define NPCCROWD_NPCREGISTRY_UPSERTFROMPOLLING_OFFSET UNITYSDK_OFFSET(0x120C2450)
+#define NPCCROWD_NPCREGISTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x120C1D10)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCRegistry_TypeDefinitionIndex = 92445;
+	inline static constexpr unsigned int NPCRegistry_TypeDefinitionIndex = 86693;
 
 	class NPCRegistry : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::System::Object*>* _cullCandidateBuffer; // 0x10
-		::System::Collections::Generic::List_1<::Foundation::ViewObject::ViewObjectHandle>* _pollingRemoveBuffer; // 0x18
-		::System::Collections::Generic::List_1<::NPCCrowd::NPCRegistryEntry>* _sortBuffer; // 0x20
-		::System::Collections::Generic::HashSet_1<::Foundation::ViewObject::ViewObjectHandle>* _frontDelayableHandles; // 0x28
-		::System::Collections::Generic::HashSet_1<::Foundation::ViewObject::ViewObjectHandle>* _backStageHandles; // 0x30
+		::System::Collections::Generic::HashSet_1<::Foundation::ViewObject::ViewObjectHandle>* _pollingSeenHandles; // 0x18
+		::NPCCrowd::NPCPerformanceConfigSO* _config; // 0x20
+		::System::Collections::Generic::List_1<::Foundation::ViewObject::ViewObjectHandle>* _pollingRemoveBuffer; // 0x28
+		::System::Collections::Generic::List_1<::NPCCrowd::NPCRegistryEntry>* _sortBuffer; // 0x30
 		::System::Collections::Generic::Dictionary_2<::Foundation::ViewObject::ViewObjectHandle, ::NPCCrowd::NPCRegistryEntry>* _entries; // 0x38
-		::NPCCrowd::NPCPerformanceConfigSO* _config; // 0x40
-		::System::Collections::Generic::HashSet_1<::Foundation::ViewObject::ViewObjectHandle>* _frontCullableHandles; // 0x48
-		::System::Collections::Generic::HashSet_1<::Foundation::ViewObject::ViewObjectHandle>* _pollingSeenHandles; // 0x50
-		::System::Boolean _bInPollingSync; // 0x58
+		::System::Collections::Generic::HashSet_1<::Foundation::ViewObject::ViewObjectHandle>* _frontCullableHandles; // 0x40
+		::System::Collections::Generic::HashSet_1<::Foundation::ViewObject::ViewObjectHandle>* _frontDelayableHandles; // 0x48
+		::System::Collections::Generic::HashSet_1<::Foundation::ViewObject::ViewObjectHandle>* _backStageHandles; // 0x50
+		::System::UInt64 _registerSeqCounter; // 0x58
+		::System::Int32 _frontStageCount; // 0x60
+		::System::Boolean _bInPollingSync; // 0x64
 		::System::Byte _padding0[0x3];
-		::System::Int32 _frontStageCount; // 0x5C
-		::System::UInt64 _backStageSeqCounter; // 0x60
-		::System::UInt64 _registerSeqCounter; // 0x68
+		::System::UInt64 _backStageSeqCounter; // 0x68
 
 		::System::Void _ctor(::NPCCrowd::NPCPerformanceConfigSO* config)
 		{
@@ -99,9 +99,9 @@ namespace NPCCrowd
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_NPCREGISTRY_BEGINPOLLINGSYNC_OFFSET))(this);
 		}
 
-		::System::Void UpsertFromPolling(::Foundation::ViewObject::ViewObjectHandle handle, ::NPCCrowd::EDynamicUnloadPriority dynamicUnloadPriority, ::System::UInt32 groupID, ::System::Boolean isBackStage, ::GKMJINDLJMI* builderComp, ::EGOJNNIFDJJ* memberComp)
+		::System::Void UpsertFromPolling(::Foundation::ViewObject::ViewObjectHandle handle, ::NPCCrowd::EDynamicUnloadPriority dynamicUnloadPriority, ::System::UInt32 groupID, ::System::Boolean isBackStage, ::IHPIAEEIKIC* builderComp, ::MMOPEGONCLP* memberComp)
 		{
-			return ((::System::Void(*)(::PVOID, ::Foundation::ViewObject::ViewObjectHandle, ::NPCCrowd::EDynamicUnloadPriority, ::System::UInt32, ::System::Boolean, ::GKMJINDLJMI*, ::EGOJNNIFDJJ*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCREGISTRY_UPSERTFROMPOLLING_OFFSET))(this, handle, dynamicUnloadPriority, groupID, isBackStage, builderComp, memberComp);
+			return ((::System::Void(*)(::PVOID, ::Foundation::ViewObject::ViewObjectHandle, ::NPCCrowd::EDynamicUnloadPriority, ::System::UInt32, ::System::Boolean, ::IHPIAEEIKIC*, ::MMOPEGONCLP*))((::PBYTE)hIl2Cpp + NPCCROWD_NPCREGISTRY_UPSERTFROMPOLLING_OFFSET))(this, handle, dynamicUnloadPriority, groupID, isBackStage, builderComp, memberComp);
 		}
 
 		::System::Void EndPollingSync()

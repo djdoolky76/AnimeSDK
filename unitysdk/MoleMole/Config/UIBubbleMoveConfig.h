@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_UIBUBBLEMOVECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA4DDD0)
+#define MOLEMOLE_CONFIG_UIBUBBLEMOVECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4F9730)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UIBubbleMoveConfig_TypeDefinitionIndex = 43466;
+	inline static constexpr unsigned int UIBubbleMoveConfig_TypeDefinitionIndex = 57906;
 
 	class UIBubbleMoveConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

@@ -2,43 +2,43 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IANDOOLAALI_DLAAJNDJPLO;
-class IANDOOLAALI_NGKHGAPPFDA;
-class OAEFGCLEHHO;
+class CAJPOMFEFDH;
+class MBEPEBFDHGC_HDDFEHJDLOC;
+class MBEPEBFDHGC_HIBGLJIDNBK;
 
-#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14B2D3A0)
-#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__CTOR_OFFSET UNITYSDK_OFFSET(0x14B2D3E0)
-#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__FINISHANDSENDREQUEST_B__16_0_OFFSET UNITYSDK_OFFSET(0x14B2D410)
-#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__FINISHANDSENDREQUEST_B__16_1_OFFSET UNITYSDK_OFFSET(0x14B2D420)
-#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__STARTBEATMAP_B__8_0_OFFSET UNITYSDK_OFFSET(0x14B2D3F0)
-#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__STARTBEATMAP_B__8_1_OFFSET UNITYSDK_OFFSET(0x14B2D400)
+#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13D53D30)
+#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13D53D70)
+#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__FINISHANDSENDREQUEST_B__16_0_OFFSET UNITYSDK_OFFSET(0x13D53DA0)
+#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__FINISHANDSENDREQUEST_B__16_1_OFFSET UNITYSDK_OFFSET(0x13D53DB0)
+#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__STARTBEATMAP_B__8_0_OFFSET UNITYSDK_OFFSET(0x13D53D80)
+#define MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__STARTBEATMAP_B__8_1_OFFSET UNITYSDK_OFFSET(0x13D53D90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SummerShootingLogSubsystem___c_TypeDefinitionIndex = 73150;
+	inline static constexpr unsigned int SummerShootingLogSubsystem___c_TypeDefinitionIndex = 96319;
 
 	class SummerShootingLogSubsystem___c : public ::System::Object
 	{
 	public:
-		static ::IANDOOLAALI_DLAAJNDJPLO** StaticGet___9__8_0()
+		static ::MBEPEBFDHGC_HDDFEHJDLOC** StaticGet___9__16_1()
 		{
-			return (::IANDOOLAALI_DLAAJNDJPLO**)Il2CppClass::FromTypeDefinitionIndex(SummerShootingLogSubsystem___c_TypeDefinitionIndex)->GetStaticField(0x48800);
+			return (::MBEPEBFDHGC_HDDFEHJDLOC**)Il2CppClass::FromTypeDefinitionIndex(SummerShootingLogSubsystem___c_TypeDefinitionIndex)->GetStaticField(0x46FD0);
 		}
-		static ::IANDOOLAALI_DLAAJNDJPLO** StaticGet___9__16_0()
+		static ::MBEPEBFDHGC_HDDFEHJDLOC** StaticGet___9__8_1()
 		{
-			return (::IANDOOLAALI_DLAAJNDJPLO**)Il2CppClass::FromTypeDefinitionIndex(SummerShootingLogSubsystem___c_TypeDefinitionIndex)->GetStaticField(0x48808);
-		}
-		static ::IANDOOLAALI_NGKHGAPPFDA** StaticGet___9__8_1()
-		{
-			return (::IANDOOLAALI_NGKHGAPPFDA**)Il2CppClass::FromTypeDefinitionIndex(SummerShootingLogSubsystem___c_TypeDefinitionIndex)->GetStaticField(0x48810);
+			return (::MBEPEBFDHGC_HDDFEHJDLOC**)Il2CppClass::FromTypeDefinitionIndex(SummerShootingLogSubsystem___c_TypeDefinitionIndex)->GetStaticField(0x46FD8);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SummerShootingLogSubsystem___c_TypeDefinitionIndex)->GetStaticField(0x48818);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SummerShootingLogSubsystem___c_TypeDefinitionIndex)->GetStaticField(0x46FE0);
 		}
-		static ::IANDOOLAALI_NGKHGAPPFDA** StaticGet___9__16_1()
+		static ::MBEPEBFDHGC_HIBGLJIDNBK** StaticGet___9__8_0()
 		{
-			return (::IANDOOLAALI_NGKHGAPPFDA**)Il2CppClass::FromTypeDefinitionIndex(SummerShootingLogSubsystem___c_TypeDefinitionIndex)->GetStaticField(0x48820);
+			return (::MBEPEBFDHGC_HIBGLJIDNBK**)Il2CppClass::FromTypeDefinitionIndex(SummerShootingLogSubsystem___c_TypeDefinitionIndex)->GetStaticField(0x46FE8);
+		}
+		static ::MBEPEBFDHGC_HIBGLJIDNBK** StaticGet___9__16_0()
+		{
+			return (::MBEPEBFDHGC_HIBGLJIDNBK**)Il2CppClass::FromTypeDefinitionIndex(SummerShootingLogSubsystem___c_TypeDefinitionIndex)->GetStaticField(0x46FF0);
 		}
 
 		static ::System::Void _cctor()
@@ -51,24 +51,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _StartBeatmap_b__8_0(::OAEFGCLEHHO* msg)
+		::System::Void _StartBeatmap_b__8_0(::CAJPOMFEFDH* msg)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__STARTBEATMAP_B__8_0_OFFSET))(this, msg);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__STARTBEATMAP_B__8_0_OFFSET))(this, msg);
 		}
 
-		::System::Void _StartBeatmap_b__8_1(::OAEFGCLEHHO* error)
+		::System::Void _StartBeatmap_b__8_1(::CAJPOMFEFDH* error)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__STARTBEATMAP_B__8_1_OFFSET))(this, error);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__STARTBEATMAP_B__8_1_OFFSET))(this, error);
 		}
 
-		::System::Void _FinishAndSendRequest_b__16_0(::OAEFGCLEHHO* msg)
+		::System::Void _FinishAndSendRequest_b__16_0(::CAJPOMFEFDH* msg)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__FINISHANDSENDREQUEST_B__16_0_OFFSET))(this, msg);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__FINISHANDSENDREQUEST_B__16_0_OFFSET))(this, msg);
 		}
 
-		::System::Void _FinishAndSendRequest_b__16_1(::OAEFGCLEHHO* error)
+		::System::Void _FinishAndSendRequest_b__16_1(::CAJPOMFEFDH* error)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__FINISHANDSENDREQUEST_B__16_1_OFFSET))(this, error);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_SUMMERSHOOTINGLOGSUBSYSTEM___C__FINISHANDSENDREQUEST_B__16_1_OFFSET))(this, error);
 		}
 	};
 }

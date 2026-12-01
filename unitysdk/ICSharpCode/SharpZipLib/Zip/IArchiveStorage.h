@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int IArchiveStorage_TypeDefinitionIndex = 6891;
+	inline static constexpr unsigned int IArchiveStorage_TypeDefinitionIndex = 6894;
 
 	class IArchiveStorage
 	{

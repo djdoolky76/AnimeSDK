@@ -4,12 +4,12 @@
 
 namespace IFix::Core { class VirtualMachine; }
 
-#define IFIX_CORE_SIMPLEVIRTUALMACHINEBUILDER_CREATEVIRTUALMACHINE_OFFSET UNITYSDK_OFFSET(0x1E41B890)
-#define IFIX_CORE_SIMPLEVIRTUALMACHINEBUILDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E41BED0)
+#define IFIX_CORE_SIMPLEVIRTUALMACHINEBUILDER_CREATEVIRTUALMACHINE_OFFSET UNITYSDK_OFFSET(0x1F989200)
+#define IFIX_CORE_SIMPLEVIRTUALMACHINEBUILDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F989840)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int SimpleVirtualMachineBuilder_TypeDefinitionIndex = 6933;
+	inline static constexpr unsigned int SimpleVirtualMachineBuilder_TypeDefinitionIndex = 6936;
 
 	class SimpleVirtualMachineBuilder : public ::System::Object
 	{

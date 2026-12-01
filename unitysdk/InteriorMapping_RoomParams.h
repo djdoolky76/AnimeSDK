@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define INTERIORMAPPING_ROOMPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFF1B50)
+#define INTERIORMAPPING_ROOMPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x2176C6F0)
 
-inline static constexpr unsigned int InteriorMapping_RoomParams_TypeDefinitionIndex = 34875;
+inline static constexpr unsigned int InteriorMapping_RoomParams_TypeDefinitionIndex = 35783;
 
 class InteriorMapping_RoomParams : public ::System::Object
 {

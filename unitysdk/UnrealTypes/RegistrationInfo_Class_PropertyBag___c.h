@@ -4,20 +4,20 @@
 
 namespace UnrealTypes { class Class; }
 
-#define UNREALTYPES_REGISTRATIONINFO_CLASS_PROPERTYBAG___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2B4050)
-#define UNREALTYPES_REGISTRATIONINFO_CLASS_PROPERTYBAG___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2B4090)
-#define UNREALTYPES_REGISTRATIONINFO_CLASS_PROPERTYBAG___C___CCTOR_B__3_0_OFFSET UNITYSDK_OFFSET(0x1E2B40A0)
+#define UNREALTYPES_REGISTRATIONINFO_CLASS_PROPERTYBAG___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F751D40)
+#define UNREALTYPES_REGISTRATIONINFO_CLASS_PROPERTYBAG___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F751D80)
+#define UNREALTYPES_REGISTRATIONINFO_CLASS_PROPERTYBAG___C___CCTOR_B__3_0_OFFSET UNITYSDK_OFFSET(0x1F751D90)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int RegistrationInfo_Class_PropertyBag___c_TypeDefinitionIndex = 27868;
+	inline static constexpr unsigned int RegistrationInfo_Class_PropertyBag___c_TypeDefinitionIndex = 28764;
 
 	class RegistrationInfo_Class_PropertyBag___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_PropertyBag___c_TypeDefinitionIndex)->GetStaticField(0x25190);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_PropertyBag___c_TypeDefinitionIndex)->GetStaticField(0x26580);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int Tokens_TypeDefinitionIndex = 37299;
+	inline static constexpr unsigned int Tokens_TypeDefinitionIndex = 38217;
 
 	enum class Tokens : ::System::Int32
 	{

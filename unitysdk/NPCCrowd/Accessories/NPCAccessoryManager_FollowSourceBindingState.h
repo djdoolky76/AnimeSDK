@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryManager_FollowSourceBindingState_TypeDefinitionIndex = 52993;
+	inline static constexpr unsigned int NPCAccessoryManager_FollowSourceBindingState_TypeDefinitionIndex = 60287;
 
 	struct alignas(4) NPCAccessoryManager_FollowSourceBindingState
 	{

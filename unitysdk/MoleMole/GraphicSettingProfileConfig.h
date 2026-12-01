@@ -6,11 +6,11 @@ namespace MoleMole { class GeneralGraphicQualityProfile; }
 namespace MoleMole { class GraphicSettingProfileBase; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_GRAPHICSETTINGPROFILECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x104267C0)
+#define MOLEMOLE_GRAPHICSETTINGPROFILECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x118601C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GraphicSettingProfileConfig_TypeDefinitionIndex = 46871;
+	inline static constexpr unsigned int GraphicSettingProfileConfig_TypeDefinitionIndex = 43321;
 
 	class GraphicSettingProfileConfig : public ::System::Object
 	{

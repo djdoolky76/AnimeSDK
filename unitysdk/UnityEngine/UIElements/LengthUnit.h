@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int LengthUnit_TypeDefinitionIndex = 27600;
+	inline static constexpr unsigned int LengthUnit_TypeDefinitionIndex = 28494;
 
 	enum class LengthUnit : ::System::Int32
 	{

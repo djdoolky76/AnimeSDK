@@ -6,18 +6,18 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIACTIVITYBATTLECOMMONRECORDPOPWINDOWCONTROLLER_RECORDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A756AD0)
+#define MOLEMOLE_UIACTIVITYBATTLECOMMONRECORDPOPWINDOWCONTROLLER_RECORDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D96F2C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBattleCommonRecordPopWindowController_RecordData_TypeDefinitionIndex = 90329;
+	inline static constexpr unsigned int UIActivityBattleCommonRecordPopWindowController_RecordData_TypeDefinitionIndex = 61935;
 
 	class UIActivityBattleCommonRecordPopWindowController_RecordData : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Object*>* infoList; // 0x10
+		::System::String* noPassTimeTitle; // 0x10
 		::System::String* gradeTitle; // 0x18
-		::System::String* noPassTimeTitle; // 0x20
+		::System::Collections::Generic::List_1<::System::Object*>* infoList; // 0x20
 		::System::Int32 passTime; // 0x28
 		::MoleMole::Level::RatingType ratingType; // 0x2C
 

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-class GEIHCPAOKKK;
+class NPMDJLIFFLE;
 namespace MoleMole { class MonoEntityModelModifier_ConfigModifier; }
 namespace MoleMole::Battle { class Entity; }
 namespace System { class Object; }
@@ -11,28 +11,28 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class Collider; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOENTITYMODELMODIFIER_APPLYMODIFIER_OFFSET UNITYSDK_OFFSET(0x15ABF120)
-#define MOLEMOLE_MONOENTITYMODELMODIFIER_BGFPOGGNIDP_1_OFFSET UNITYSDK_OFFSET(0x15AC0C70)
-#define MOLEMOLE_MONOENTITYMODELMODIFIER_BGFPOGGNIDP_OFFSET UNITYSDK_OFFSET(0x15AC0A00)
-#define MOLEMOLE_MONOENTITYMODELMODIFIER_EMPTY_OFFSET UNITYSDK_OFFSET(0x15ABEC50)
-#define MOLEMOLE_MONOENTITYMODELMODIFIER_GETCOMPONENTSAFELY_OFFSET UNITYSDK_OFFSET(0x15ABED60)
-#define MOLEMOLE_MONOENTITYMODELMODIFIER_IMBGLAACLLB_OFFSET UNITYSDK_OFFSET(0x15ABF3C0)
-#define MOLEMOLE_MONOENTITYMODELMODIFIER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x15ABEFA0)
-#define MOLEMOLE_MONOENTITYMODELMODIFIER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x15ABEE90)
-#define MOLEMOLE_MONOENTITYMODELMODIFIER_REMOVEMODIFIER_OFFSET UNITYSDK_OFFSET(0x15AC0B00)
-#define MOLEMOLE_MONOENTITYMODELMODIFIER__CCTOR_OFFSET UNITYSDK_OFFSET(0x15AC0BD0)
-#define MOLEMOLE_MONOENTITYMODELMODIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x15AC0B40)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER_ALGHDKCFEDK_1_OFFSET UNITYSDK_OFFSET(0x131A7F90)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER_ALGHDKCFEDK_OFFSET UNITYSDK_OFFSET(0x131A8200)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER_APPLYMODIFIER_OFFSET UNITYSDK_OFFSET(0x131A66B0)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER_CPLKMFPBEDE_OFFSET UNITYSDK_OFFSET(0x131A6950)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER_EMPTY_OFFSET UNITYSDK_OFFSET(0x131A61E0)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER_GETCOMPONENTSAFELY_OFFSET UNITYSDK_OFFSET(0x131A62F0)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x131A6530)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x131A6420)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER_REMOVEMODIFIER_OFFSET UNITYSDK_OFFSET(0x131A8090)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER__CCTOR_OFFSET UNITYSDK_OFFSET(0x131A8160)
+#define MOLEMOLE_MONOENTITYMODELMODIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x131A80D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEntityModelModifier_TypeDefinitionIndex = 45077;
+	inline static constexpr unsigned int MonoEntityModelModifier_TypeDefinitionIndex = 93707;
 
 	class MonoEntityModelModifier : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoEntityModelModifier*>** StaticGet_KNIFKCGJHNF()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoEntityModelModifier*>** StaticGet_MBFLJEAOEEL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoEntityModelModifier*>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityModelModifier_TypeDefinitionIndex)->GetStaticField(0x4F8C0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoEntityModelModifier*>**)Il2CppClass::FromTypeDefinitionIndex(MonoEntityModelModifier_TypeDefinitionIndex)->GetStaticField(0x53550);
 		}
 		::System::String* _originPoint; // 0x18
 		::System::String* _controlPoint1; // 0x20
@@ -55,9 +55,9 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_EMPTY_OFFSET))();
 		}
 
-		static ::MoleMole::MonoEntityModelModifier* GetComponentSafely(::System::Int32 HLJEFIIDMFA)
+		static ::MoleMole::MonoEntityModelModifier* GetComponentSafely(::System::Int32 EODNLNKHOHF)
 		{
-			return ((::MoleMole::MonoEntityModelModifier*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_GETCOMPONENTSAFELY_OFFSET))(HLJEFIIDMFA);
+			return ((::MoleMole::MonoEntityModelModifier*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_GETCOMPONENTSAFELY_OFFSET))(EODNLNKHOHF);
 		}
 
 		::System::Void OnEnable()
@@ -70,9 +70,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_ONDISABLE_OFFSET))(this);
 		}
 
-		::System::Void ApplyModifier(::GEIHCPAOKKK* BIEHMPHDGCO)
+		::System::Void ApplyModifier(::NPMDJLIFFLE* HOGFCNEIBGM)
 		{
-			return ((::System::Void(*)(::PVOID, ::GEIHCPAOKKK*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_APPLYMODIFIER_OFFSET))(this, BIEHMPHDGCO);
+			return ((::System::Void(*)(::PVOID, ::NPMDJLIFFLE*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_APPLYMODIFIER_OFFSET))(this, HOGFCNEIBGM);
 		}
 
 		::System::Void RemoveModifier()
@@ -80,19 +80,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_REMOVEMODIFIER_OFFSET))(this);
 		}
 
-		::System::Void BGFPOGGNIDP(::MoleMole::Battle::Entity* KECKGDFIALJ, ::UnityEngine::Transform* LPPGDECAAPM, ::UnityEngine::Transform* OIPGLPFLFIP, ::UnityEngine::Transform* NKDFOLHACDD)
+		::System::Void ALGHDKCFEDK(::UnityEngine::Collider* ECPAKIFJBGP, ::UnityEngine::Transform* BJMJDCIMEMI, ::UnityEngine::Transform* ADGNHGKDKHP, ::UnityEngine::Transform* CHEAKAIIKCB)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::Transform*, ::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_BGFPOGGNIDP_OFFSET))(this, KECKGDFIALJ, LPPGDECAAPM, OIPGLPFLFIP, NKDFOLHACDD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*, ::UnityEngine::Transform*, ::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_ALGHDKCFEDK_OFFSET))(this, ECPAKIFJBGP, BJMJDCIMEMI, ADGNHGKDKHP, CHEAKAIIKCB);
 		}
 
-		::System::Void IMBGLAACLLB(::UnityEngine::Transform* LPPGDECAAPM, ::UnityEngine::Transform* OIPGLPFLFIP, ::UnityEngine::Transform* NKDFOLHACDD)
+		::System::Void CPLKMFPBEDE(::UnityEngine::Transform* BJMJDCIMEMI, ::UnityEngine::Transform* ADGNHGKDKHP, ::UnityEngine::Transform* CHEAKAIIKCB)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_IMBGLAACLLB_OFFSET))(this, LPPGDECAAPM, OIPGLPFLFIP, NKDFOLHACDD);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_CPLKMFPBEDE_OFFSET))(this, BJMJDCIMEMI, ADGNHGKDKHP, CHEAKAIIKCB);
 		}
 
-		::System::Void BGFPOGGNIDP_1(::UnityEngine::Collider* EHHHMFKHNAI, ::UnityEngine::Transform* LPPGDECAAPM, ::UnityEngine::Transform* OIPGLPFLFIP, ::UnityEngine::Transform* NKDFOLHACDD)
+		::System::Void ALGHDKCFEDK_1(::MoleMole::Battle::Entity* GKLLGGAELNG, ::UnityEngine::Transform* BJMJDCIMEMI, ::UnityEngine::Transform* ADGNHGKDKHP, ::UnityEngine::Transform* CHEAKAIIKCB)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Collider*, ::UnityEngine::Transform*, ::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_BGFPOGGNIDP_1_OFFSET))(this, EHHHMFKHNAI, LPPGDECAAPM, OIPGLPFLFIP, NKDFOLHACDD);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::Battle::Entity*, ::UnityEngine::Transform*, ::UnityEngine::Transform*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOENTITYMODELMODIFIER_ALGHDKCFEDK_1_OFFSET))(this, GKLLGGAELNG, BJMJDCIMEMI, ADGNHGKDKHP, CHEAKAIIKCB);
 		}
 	};
 }

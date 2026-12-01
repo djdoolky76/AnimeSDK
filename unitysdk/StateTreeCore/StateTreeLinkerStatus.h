@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeLinkerStatus_TypeDefinitionIndex = 31022;
+	inline static constexpr unsigned int StateTreeLinkerStatus_TypeDefinitionIndex = 31923;
 
 	enum class StateTreeLinkerStatus : ::System::Int32
 	{

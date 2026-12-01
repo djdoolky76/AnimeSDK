@@ -3,12 +3,12 @@
 
 namespace ParadoxNotion
 {
-	inline static constexpr unsigned int PlayDirections_TypeDefinitionIndex = 30673;
+	inline static constexpr unsigned int PlayDirections_TypeDefinitionIndex = 31701;
 
 	enum class PlayDirections : ::System::Int32
 	{
-		Backward = 1,
-		Forward = 0,
 		Toggle = 2,
+		Forward = 0,
+		Backward = 1,
 	};
 }

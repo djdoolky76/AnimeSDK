@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class BPHGNMNLLHF;
-class FAKLNMJEGOJ;
+class KGAEGGJLLHK;
+class OMAEGAOCBAK;
 
-#define MOLEMOLE_UIZENKOVROLEINFOTABWIDGETCONTROLLER_CONTEXT_GET_AVATARID_OFFSET UNITYSDK_OFFSET(0x13B40610)
-#define MOLEMOLE_UIZENKOVROLEINFOTABWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13B40640)
+#define MOLEMOLE_UIZENKOVROLEINFOTABWIDGETCONTROLLER_CONTEXT_GET_AVATARID_OFFSET UNITYSDK_OFFSET(0x140A1C80)
+#define MOLEMOLE_UIZENKOVROLEINFOTABWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x140A1CB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovRoleInfoTabWidgetController_Context_TypeDefinitionIndex = 61542;
+	inline static constexpr unsigned int UIZenkovRoleInfoTabWidgetController_Context_TypeDefinitionIndex = 84267;
 
 	class UIZenkovRoleInfoTabWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BPHGNMNLLHF* AvatarItemData; // 0x28
-		::FAKLNMJEGOJ* KovItem; // 0x30
+		::KGAEGGJLLHK* KovItem; // 0x28
+		::OMAEGAOCBAK* AvatarItemData; // 0x30
 		::System::Int32 WeaponID; // 0x38
 
 		::System::Void _ctor()

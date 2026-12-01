@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMarcelNameWidgetController_Display_TypeDefinitionIndex = 67353;
+	inline static constexpr unsigned int UIMarcelNameWidgetController_Display_TypeDefinitionIndex = 64714;
 
 	enum class UIMarcelNameWidgetController_Display : ::System::Int32
 	{
-		Self = 0,
-		Teammate = 1,
 		Other = 2,
+		Teammate = 1,
+		Self = 0,
 	};
 }

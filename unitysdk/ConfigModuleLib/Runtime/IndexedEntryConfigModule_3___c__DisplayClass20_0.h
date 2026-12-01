@@ -7,7 +7,7 @@ namespace ConfigModuleLib::Runtime { template <typename T1, typename T2, typenam
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int IndexedEntryConfigModule_3___c__DisplayClass20_0_TypeDefinitionIndex = 8317;
+	inline static constexpr unsigned int IndexedEntryConfigModule_3___c__DisplayClass20_0_TypeDefinitionIndex = 8087;
 
 	template <typename T1, typename T2, typename T3>
 	class IndexedEntryConfigModule_3___c__DisplayClass20_0 : public ::System::Object

@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriFsLoader_Status_TypeDefinitionIndex = 34503;
+	inline static constexpr unsigned int CriFsLoader_Status_TypeDefinitionIndex = 35411;
 
 	enum class CriFsLoader_Status : ::System::Int32
 	{

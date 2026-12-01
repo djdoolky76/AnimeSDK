@@ -7,7 +7,7 @@ namespace MoleMole::FlowCanvas::Nodes { template <typename T1, typename T2> clas
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int CustomSetVariableNode_2___c__DisplayClass4_0_TypeDefinitionIndex = 82435;
+	inline static constexpr unsigned int CustomSetVariableNode_2___c__DisplayClass4_0_TypeDefinitionIndex = 72362;
 
 	template <typename T1, typename T2>
 	class CustomSetVariableNode_2___c__DisplayClass4_0 : public ::System::Object

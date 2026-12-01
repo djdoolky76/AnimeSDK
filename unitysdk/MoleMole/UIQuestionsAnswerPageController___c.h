@@ -6,34 +6,34 @@ namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIQUESTIONSANSWERPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x186EECF0)
-#define MOLEMOLE_UIQUESTIONSANSWERPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x186EED30)
-#define MOLEMOLE_UIQUESTIONSANSWERPAGECONTROLLER___C__PLAYTIMELINE_B__28_0_OFFSET UNITYSDK_OFFSET(0x186EED40)
-#define MOLEMOLE_UIQUESTIONSANSWERPAGECONTROLLER___C__PLAYTIMELINE_B__28_1_OFFSET UNITYSDK_OFFSET(0x186EED50)
-#define MOLEMOLE_UIQUESTIONSANSWERPAGECONTROLLER___C__PLAYTIMELINE_B__28_2_OFFSET UNITYSDK_OFFSET(0x186EED60)
+#define MOLEMOLE_UIQUESTIONSANSWERPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x18AABC40)
+#define MOLEMOLE_UIQUESTIONSANSWERPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x18AABC80)
+#define MOLEMOLE_UIQUESTIONSANSWERPAGECONTROLLER___C__PLAYTIMELINE_B__28_0_OFFSET UNITYSDK_OFFSET(0x18AABC90)
+#define MOLEMOLE_UIQUESTIONSANSWERPAGECONTROLLER___C__PLAYTIMELINE_B__28_1_OFFSET UNITYSDK_OFFSET(0x18AABCA0)
+#define MOLEMOLE_UIQUESTIONSANSWERPAGECONTROLLER___C__PLAYTIMELINE_B__28_2_OFFSET UNITYSDK_OFFSET(0x18AABCB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIQuestionsAnswerPageController___c_TypeDefinitionIndex = 52850;
+	inline static constexpr unsigned int UIQuestionsAnswerPageController___c_TypeDefinitionIndex = 81324;
 
 	class UIQuestionsAnswerPageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::UnityEngine::Transform*>** StaticGet___9__28_0()
-		{
-			return (::System::Action_1<::UnityEngine::Transform*>**)Il2CppClass::FromTypeDefinitionIndex(UIQuestionsAnswerPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C5A0);
-		}
 		static ::System::Action** StaticGet___9__28_2()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIQuestionsAnswerPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C5A8);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIQuestionsAnswerPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F700);
+		}
+		static ::System::Action_1<::UnityEngine::Transform*>** StaticGet___9__28_0()
+		{
+			return (::System::Action_1<::UnityEngine::Transform*>**)Il2CppClass::FromTypeDefinitionIndex(UIQuestionsAnswerPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F708);
 		}
 		static ::System::Action** StaticGet___9__28_1()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIQuestionsAnswerPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C5B0);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIQuestionsAnswerPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F710);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIQuestionsAnswerPageController___c_TypeDefinitionIndex)->GetStaticField(0x3C5B8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIQuestionsAnswerPageController___c_TypeDefinitionIndex)->GetStaticField(0x3F718);
 		}
 
 		static ::System::Void _cctor()

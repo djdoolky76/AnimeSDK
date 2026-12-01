@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PARADOXNOTION_DESIGN_DONOTLISTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDD10D0)
+#define PARADOXNOTION_DESIGN_DONOTLISTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204FDF00)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int DoNotListAttribute_TypeDefinitionIndex = 30772;
+	inline static constexpr unsigned int DoNotListAttribute_TypeDefinitionIndex = 30804;
 
 	class DoNotListAttribute : public ::System::Attribute
 	{

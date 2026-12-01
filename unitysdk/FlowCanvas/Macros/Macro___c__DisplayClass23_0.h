@@ -4,12 +4,12 @@
 
 namespace ParadoxNotion { class DynamicParameterDefinition; }
 
-#define FLOWCANVAS_MACROS_MACRO___C__DISPLAYCLASS23_0__ADDOUTPUTDEFINITION_B__0_OFFSET UNITYSDK_OFFSET(0x1DE96460)
-#define FLOWCANVAS_MACROS_MACRO___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE95C30)
+#define FLOWCANVAS_MACROS_MACRO___C__DISPLAYCLASS23_0__ADDOUTPUTDEFINITION_B__0_OFFSET UNITYSDK_OFFSET(0x1F4E3980)
+#define FLOWCANVAS_MACROS_MACRO___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E3150)
 
 namespace FlowCanvas::Macros
 {
-	inline static constexpr unsigned int Macro___c__DisplayClass23_0_TypeDefinitionIndex = 30232;
+	inline static constexpr unsigned int Macro___c__DisplayClass23_0_TypeDefinitionIndex = 31352;
 
 	class Macro___c__DisplayClass23_0 : public ::System::Object
 	{

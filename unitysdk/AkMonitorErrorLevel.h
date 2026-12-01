@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkMonitorErrorLevel_TypeDefinitionIndex = 33172;
+inline static constexpr unsigned int AkMonitorErrorLevel_TypeDefinitionIndex = 34080;
 
 enum class AkMonitorErrorLevel : ::System::Int32
 {

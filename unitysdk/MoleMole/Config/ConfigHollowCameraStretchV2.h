@@ -8,54 +8,54 @@
 namespace MoleMole::Config { class AnimCurveParam; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERASTRETCHV2_DISTOTARGET_OFFSET UNITYSDK_OFFSET(0x1A7645A0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERASTRETCHV2__CTOR_OFFSET UNITYSDK_OFFSET(0x1A764620)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERASTRETCHV2_DISTOTARGET_OFFSET UNITYSDK_OFFSET(0x1BEA0790)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCAMERASTRETCHV2__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEA0810)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowCameraStretchV2_TypeDefinitionIndex = 78985;
+	inline static constexpr unsigned int ConfigHollowCameraStretchV2_TypeDefinitionIndex = 46067;
 
 	class ConfigHollowCameraStretchV2 : public ::System::Object
 	{
 	public:
-		::MoleMole::Config::AnimCurveParam* BackwardRotCurveZ; // 0x10
-		::MoleMole::Config::AnimCurveParam* ForwardRotCurveY; // 0x18
-		::MoleMole::Config::AnimCurveParam* BackwardFovCurve; // 0x20
-		::MoleMole::Config::AnimCurveParam* BackwardRotCurveX; // 0x28
-		::MoleMole::Config::AnimCurveParam* ForwardFovCurve; // 0x30
-		::MoleMole::Config::AnimCurveParam* ForwardRotCurveZ; // 0x38
-		::MoleMole::Config::AnimCurveParam* BackwardDistortionCurve; // 0x40
-		::MoleMole::Config::AnimCurveParam* ForwardDistortionCurve; // 0x48
-		::MoleMole::Config::AnimCurveParam* BackwardRotCurveY; // 0x50
-		::MoleMole::Config::AnimCurveParam* ForwardPosCurveZ; // 0x58
-		::MoleMole::Config::AnimCurveParam* ForwardPosCurveY; // 0x60
-		::MoleMole::Config::AnimCurveParam* BackwardPosCurveX; // 0x68
-		::MoleMole::Config::AnimCurveParam* ForwardPosCurveX; // 0x70
-		::System::String* ForwardSoundActionKey; // 0x78
-		::MoleMole::Config::AnimCurveParam* BackwardPosCurveZ; // 0x80
-		::MoleMole::Config::AnimCurveParam* ForwardRotCurveX; // 0x88
-		::System::String* BackwardSoundActionKey; // 0x90
-		::MoleMole::Config::AnimCurveParam* BackwardPosCurveY; // 0x98
-		::System::Int32 BackwardSoundID; // 0xA0
-		::System::Single TargetFov; // 0xA4
-		::MoleMole::Config::HollowCameraTypeZ ConfigHollowCameraTypeZ; // 0xA8
-		::UnityEngine::Vector3 TargetRotDelta; // 0xAC
+		::MoleMole::Config::AnimCurveParam* BackwardRotCurveX; // 0x10
+		::MoleMole::Config::AnimCurveParam* BackwardPosCurveZ; // 0x18
+		::System::String* BackwardSoundActionKey; // 0x20
+		::MoleMole::Config::AnimCurveParam* ForwardRotCurveZ; // 0x28
+		::MoleMole::Config::AnimCurveParam* ForwardRotCurveY; // 0x30
+		::MoleMole::Config::AnimCurveParam* ForwardRotCurveX; // 0x38
+		::MoleMole::Config::AnimCurveParam* ForwardDistortionCurve; // 0x40
+		::MoleMole::Config::AnimCurveParam* ForwardPosCurveX; // 0x48
+		::MoleMole::Config::AnimCurveParam* ForwardFovCurve; // 0x50
+		::MoleMole::Config::AnimCurveParam* BackwardRotCurveZ; // 0x58
+		::MoleMole::Config::AnimCurveParam* BackwardDistortionCurve; // 0x60
+		::System::String* ForwardSoundActionKey; // 0x68
+		::MoleMole::Config::AnimCurveParam* ForwardPosCurveZ; // 0x70
+		::MoleMole::Config::AnimCurveParam* BackwardRotCurveY; // 0x78
+		::MoleMole::Config::AnimCurveParam* BackwardPosCurveY; // 0x80
+		::MoleMole::Config::AnimCurveParam* ForwardPosCurveY; // 0x88
+		::MoleMole::Config::AnimCurveParam* BackwardPosCurveX; // 0x90
+		::MoleMole::Config::AnimCurveParam* BackwardFovCurve; // 0x98
+		::System::Single TargetDistortionIntensity; // 0xA0
+		::UnityEngine::Vector2 PosOffsetXY; // 0xA4
+		::System::Int32 BackwardSoundID; // 0xAC
+		::System::Single ConfigDisToTarget; // 0xB0
+		::System::Single TargetFov; // 0xB4
 		::System::Boolean IsBackwardPosCurveSameXY; // 0xB8
-		::System::Boolean IsForwardPosCurveSameXY; // 0xB9
-		::System::Boolean IsBackwardRotCurveSameXYZ; // 0xBA
-		::System::Boolean IsForwardBackwardPosSameXY; // 0xBB
-		::System::Single TargetDistortionIntensity; // 0xBC
-		::System::Single GroupFramingSize; // 0xC0
-		::System::Single ConfigDisToTarget; // 0xC4
-		::System::Int32 ForwardSoundID; // 0xC8
-		::UnityEngine::Vector2 ScreenCenter; // 0xCC
-		::System::Boolean IsForwardRotCurveSameXYZ; // 0xD4
-		::System::Boolean IsForwardBackwardSameDistortionCurve; // 0xD5
-		::System::Boolean IsForwardBackwardSameZ; // 0xD6
-		::System::Boolean IsForwardBackwardRotSame; // 0xD7
-		::System::Boolean IsForwardBackwardSameFovCurve; // 0xD8
+		::System::Boolean IsForwardBackwardRotSame; // 0xB9
+		::System::Boolean IsForwardBackwardPosSameXY; // 0xBA
+		::System::Boolean IsForwardBackwardSameFovCurve; // 0xBB
+		::MoleMole::Config::HollowCameraTypeZ ConfigHollowCameraTypeZ; // 0xBC
+		::System::Boolean IsForwardBackwardSameDistortionCurve; // 0xC0
+		::System::Boolean IsBackwardRotCurveSameXYZ; // 0xC1
+		::System::Boolean IsForwardPosCurveSameXY; // 0xC2
+		::System::Boolean IsForwardBackwardSameZ; // 0xC3
+		::System::Boolean IsForwardRotCurveSameXYZ; // 0xC4
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Vector2 PosOffsetXY; // 0xDC
+		::UnityEngine::Vector3 TargetRotDelta; // 0xC8
+		::System::Int32 ForwardSoundID; // 0xD4
+		::UnityEngine::Vector2 ScreenCenter; // 0xD8
+		::System::Single GroupFramingSize; // 0xE0
 
 		::System::Void _ctor()
 		{

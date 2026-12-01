@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MONOUILOOPEMPTY__CTOR_OFFSET UNITYSDK_OFFSET(0x13B4BA00)
+#define MONOUILOOPEMPTY__CTOR_OFFSET UNITYSDK_OFFSET(0x140ADF50)
 
-inline static constexpr unsigned int MonoUILoopEmpty_TypeDefinitionIndex = 40236;
+inline static constexpr unsigned int MonoUILoopEmpty_TypeDefinitionIndex = 48691;
 
 class MonoUILoopEmpty : public ::System::Object
 {

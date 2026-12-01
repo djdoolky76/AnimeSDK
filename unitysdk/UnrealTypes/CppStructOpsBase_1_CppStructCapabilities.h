@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int CppStructOpsBase_1_CppStructCapabilities_TypeDefinitionIndex = 27738;
+	inline static constexpr unsigned int CppStructOpsBase_1_CppStructCapabilities_TypeDefinitionIndex = 28632;
 
 	template <typename T>
 	struct alignas(4) CppStructOpsBase_1_CppStructCapabilities

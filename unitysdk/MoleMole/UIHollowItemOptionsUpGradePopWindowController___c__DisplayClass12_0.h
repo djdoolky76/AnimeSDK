@@ -5,19 +5,19 @@
 namespace MoleMole { class UIHollowItemOptionsUpGradeControllerContext; }
 namespace MoleMole { class UIHollowItemOptionsUpGradePopWindowController; }
 
-#define MOLEMOLE_UIHOLLOWITEMOPTIONSUPGRADEPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A40A620)
-#define MOLEMOLE_UIHOLLOWITEMOPTIONSUPGRADEPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1A40A630)
-#define MOLEMOLE_UIHOLLOWITEMOPTIONSUPGRADEPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1A40A670)
+#define MOLEMOLE_UIHOLLOWITEMOPTIONSUPGRADEPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C22CB60)
+#define MOLEMOLE_UIHOLLOWITEMOPTIONSUPGRADEPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1C22CB70)
+#define MOLEMOLE_UIHOLLOWITEMOPTIONSUPGRADEPOPWINDOWCONTROLLER___C__DISPLAYCLASS12_0__INITVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1C22CBB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowItemOptionsUpGradePopWindowController___c__DisplayClass12_0_TypeDefinitionIndex = 51317;
+	inline static constexpr unsigned int UIHollowItemOptionsUpGradePopWindowController___c__DisplayClass12_0_TypeDefinitionIndex = 84883;
 
 	class UIHollowItemOptionsUpGradePopWindowController___c__DisplayClass12_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIHollowItemOptionsUpGradePopWindowController* __4__this; // 0x10
-		::MoleMole::UIHollowItemOptionsUpGradeControllerContext* openCtrlContext; // 0x18
+		::MoleMole::UIHollowItemOptionsUpGradeControllerContext* openCtrlContext; // 0x10
+		::MoleMole::UIHollowItemOptionsUpGradePopWindowController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

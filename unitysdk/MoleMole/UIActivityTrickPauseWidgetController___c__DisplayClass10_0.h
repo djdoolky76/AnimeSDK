@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class KNICNDJMCJE;
+class FKHJJAKMPGF;
 namespace MoleMole { class UIActivityTrickPauseWidgetController; }
 
-#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18860520)
-#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__DISPLAYCLASS10_0__REFRESHVIEW_B__5_OFFSET UNITYSDK_OFFSET(0x18860530)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0FF4A0)
+#define MOLEMOLE_UIACTIVITYTRICKPAUSEWIDGETCONTROLLER___C__DISPLAYCLASS10_0__REFRESHVIEW_B__5_OFFSET UNITYSDK_OFFSET(0x1B0FF4B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityTrickPauseWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 52770;
+	inline static constexpr unsigned int UIActivityTrickPauseWidgetController___c__DisplayClass10_0_TypeDefinitionIndex = 86845;
 
 	class UIActivityTrickPauseWidgetController___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::KNICNDJMCJE* template_; // 0x10
-		::MoleMole::UIActivityTrickPauseWidgetController* __4__this; // 0x18
+		::MoleMole::UIActivityTrickPauseWidgetController* __4__this; // 0x10
+		::FKHJJAKMPGF* template_; // 0x18
 
 		::System::Void _ctor()
 		{

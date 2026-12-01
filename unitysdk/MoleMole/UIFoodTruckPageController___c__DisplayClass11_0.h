@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIFoodTruckPageController; }
 
-#define MOLEMOLE_UIFOODTRUCKPAGECONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17091280)
-#define MOLEMOLE_UIFOODTRUCKPAGECONTROLLER___C__DISPLAYCLASS11_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x17091290)
+#define MOLEMOLE_UIFOODTRUCKPAGECONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x196AED70)
+#define MOLEMOLE_UIFOODTRUCKPAGECONTROLLER___C__DISPLAYCLASS11_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x196AED80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFoodTruckPageController___c__DisplayClass11_0_TypeDefinitionIndex = 61895;
+	inline static constexpr unsigned int UIFoodTruckPageController___c__DisplayClass11_0_TypeDefinitionIndex = 70874;
 
 	class UIFoodTruckPageController___c__DisplayClass11_0 : public ::System::Object
 	{

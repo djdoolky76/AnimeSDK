@@ -3,7 +3,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int RemoveListItem_1_TypeDefinitionIndex = 30014;
+	inline static constexpr unsigned int RemoveListItem_1_TypeDefinitionIndex = 30720;
 
 	template <typename T>
 	class RemoveListItem_1

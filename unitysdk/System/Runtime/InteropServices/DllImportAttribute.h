@@ -7,8 +7,8 @@
 namespace System { class String; }
 namespace System::Reflection { class RuntimeMethodInfo; }
 
-#define SYSTEM_RUNTIME_INTEROPSERVICES_DLLIMPORTATTRIBUTE_GETCUSTOMATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1E48FC00)
-#define SYSTEM_RUNTIME_INTEROPSERVICES_DLLIMPORTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E48FCF0)
+#define SYSTEM_RUNTIME_INTEROPSERVICES_DLLIMPORTATTRIBUTE_GETCUSTOMATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1FAFE5E0)
+#define SYSTEM_RUNTIME_INTEROPSERVICES_DLLIMPORTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FAFE6D0)
 
 namespace System::Runtime::InteropServices
 {
@@ -19,13 +19,13 @@ namespace System::Runtime::InteropServices
 	public:
 		::System::String* EntryPoint; // 0x10
 		::System::String* _val; // 0x18
-		::System::Boolean PreserveSig; // 0x20
-		::System::Boolean SetLastError; // 0x21
+		::System::Boolean ExactSpelling; // 0x20
+		::System::Boolean PreserveSig; // 0x21
 		::System::Byte _padding0[0x2];
-		::System::Runtime::InteropServices::CharSet CharSet; // 0x24
-		::System::Runtime::InteropServices::CallingConvention CallingConvention; // 0x28
+		::System::Runtime::InteropServices::CallingConvention CallingConvention; // 0x24
+		::System::Runtime::InteropServices::CharSet CharSet; // 0x28
 		::System::Boolean ThrowOnUnmappableChar; // 0x2C
-		::System::Boolean ExactSpelling; // 0x2D
+		::System::Boolean SetLastError; // 0x2D
 		::System::Boolean BestFitMapping; // 0x2E
 
 		::System::Void _ctor(::System::String* dllName, ::System::String* entryPoint, ::System::Runtime::InteropServices::CharSet charSet, ::System::Boolean exactSpelling, ::System::Boolean setLastError, ::System::Boolean preserveSig, ::System::Runtime::InteropServices::CallingConvention callingConvention, ::System::Boolean bestFitMapping, ::System::Boolean throwOnUnmappableChar)

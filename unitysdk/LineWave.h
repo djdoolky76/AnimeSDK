@@ -9,11 +9,11 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class LineRenderer; }
 namespace UnityEngine { class Material; }
 
-#define LINEWAVE_AWAKE_OFFSET UNITYSDK_OFFSET(0x2000BA10)
-#define LINEWAVE_UPDATE_OFFSET UNITYSDK_OFFSET(0x2000BAE0)
-#define LINEWAVE__CTOR_OFFSET UNITYSDK_OFFSET(0x2000C3E0)
+#define LINEWAVE_AWAKE_OFFSET UNITYSDK_OFFSET(0x217873E0)
+#define LINEWAVE_UPDATE_OFFSET UNITYSDK_OFFSET(0x217874B0)
+#define LINEWAVE__CTOR_OFFSET UNITYSDK_OFFSET(0x21787DB0)
 
-inline static constexpr unsigned int LineWave_TypeDefinitionIndex = 34890;
+inline static constexpr unsigned int LineWave_TypeDefinitionIndex = 35798;
 
 class LineWave : public ::UnityEngine::MonoBehaviour
 {

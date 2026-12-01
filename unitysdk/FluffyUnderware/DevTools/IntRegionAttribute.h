@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FluffyUnderware/DevTools/DTRegionAttribute.h"
 
-#define FLUFFYUNDERWARE_DEVTOOLS_INTREGIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5EE40)
+#define FLUFFYUNDERWARE_DEVTOOLS_INTREGIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D8020)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int IntRegionAttribute_TypeDefinitionIndex = 28415;
+	inline static constexpr unsigned int IntRegionAttribute_TypeDefinitionIndex = 29311;
 
 	class IntRegionAttribute : public ::FluffyUnderware::DevTools::DTRegionAttribute
 	{

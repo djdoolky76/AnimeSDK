@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIRABTRAINRATEDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18EE6DF0)
+#define MOLEMOLE_UIRABTRAINRATEDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5EA0F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABTrainRateDialogPopWindowController_Context_TypeDefinitionIndex = 51038;
+	inline static constexpr unsigned int UIRABTrainRateDialogPopWindowController_Context_TypeDefinitionIndex = 41540;
 
 	class UIRABTrainRateDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

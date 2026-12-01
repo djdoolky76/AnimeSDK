@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CJIEIHEDMME;
+class EHKAKHCIPKA;
 
-#define MOLEMOLE_ACTIVITYWATERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x164F9AC0)
+#define MOLEMOLE_ACTIVITYWATERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15ED80B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityWaterContext_TypeDefinitionIndex = 49114;
+	inline static constexpr unsigned int ActivityWaterContext_TypeDefinitionIndex = 79116;
 
 	class ActivityWaterContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CJIEIHEDMME* rootActivityData; // 0x28
+		::EHKAKHCIPKA* rootActivityData; // 0x28
 
 		::System::Void _ctor()
 		{

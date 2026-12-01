@@ -6,18 +6,19 @@
 
 namespace System { class Object; }
 
-#define GAUSSIANBLURVOLUMETIMELINEBEHAVIOUR_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x15B38190)
-#define GAUSSIANBLURVOLUMETIMELINEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x15B38220)
-#define GAUSSIANBLURVOLUMETIMELINEBEHAVIOUR___BASE_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x15B38230)
+#define GAUSSIANBLURVOLUMETIMELINEBEHAVIOUR_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x178A6D40)
+#define GAUSSIANBLURVOLUMETIMELINEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x178A6DD0)
+#define GAUSSIANBLURVOLUMETIMELINEBEHAVIOUR___BASE_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x178A6DE0)
 
-inline static constexpr unsigned int GaussianBlurVolumeTimelineBehaviour_TypeDefinitionIndex = 67834;
+inline static constexpr unsigned int GaussianBlurVolumeTimelineBehaviour_TypeDefinitionIndex = 56091;
 
 class GaussianBlurVolumeTimelineBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 {
 public:
-	::System::Single maskRotation; // 0x10
-	::System::Single maskTiling; // 0x14
-	::System::Boolean isActive; // 0x18
+	::System::Single maskTiling; // 0x10
+	::System::Boolean isActive; // 0x14
+	::System::Byte _padding0[0x3];
+	::System::Single maskRotation; // 0x18
 
 	::System::Void _ctor()
 	{

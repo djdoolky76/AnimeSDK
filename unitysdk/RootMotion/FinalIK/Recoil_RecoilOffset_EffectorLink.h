@@ -3,11 +3,11 @@
 #include "unitysdk/RootMotion/FinalIK/FullBodyBipedEffector.h"
 #include "unitysdk/System/Object.h"
 
-#define ROOTMOTION_FINALIK_RECOIL_RECOILOFFSET_EFFECTORLINK__CTOR_OFFSET UNITYSDK_OFFSET(0x1FAEA700)
+#define ROOTMOTION_FINALIK_RECOIL_RECOILOFFSET_EFFECTORLINK__CTOR_OFFSET UNITYSDK_OFFSET(0x21250E50)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int Recoil_RecoilOffset_EffectorLink_TypeDefinitionIndex = 36965;
+	inline static constexpr unsigned int Recoil_RecoilOffset_EffectorLink_TypeDefinitionIndex = 37823;
 
 	class Recoil_RecoilOffset_EffectorLink : public ::System::Object
 	{

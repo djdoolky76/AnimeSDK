@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int DepthBits_TypeDefinitionIndex = 5872;
+	inline static constexpr unsigned int DepthBits_TypeDefinitionIndex = 5875;
 
 	enum class DepthBits : ::System::Int32
 	{

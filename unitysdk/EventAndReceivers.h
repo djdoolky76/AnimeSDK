@@ -5,7 +5,7 @@
 
 namespace UnityEngine { class GameObject; }
 
-inline static constexpr unsigned int EventAndReceivers_TypeDefinitionIndex = 87553;
+inline static constexpr unsigned int EventAndReceivers_TypeDefinitionIndex = 64011;
 
 struct alignas(8) EventAndReceivers
 {

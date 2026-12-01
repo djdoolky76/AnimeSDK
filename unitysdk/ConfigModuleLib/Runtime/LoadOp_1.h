@@ -4,7 +4,7 @@
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int LoadOp_1_TypeDefinitionIndex = 8013;
+	inline static constexpr unsigned int LoadOp_1_TypeDefinitionIndex = 8575;
 
 	template <typename T>
 	class LoadOp_1 : public ::ConfigModuleLib::Runtime::LoadOp

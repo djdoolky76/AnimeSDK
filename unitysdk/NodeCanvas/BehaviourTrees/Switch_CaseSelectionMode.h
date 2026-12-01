@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Switch_CaseSelectionMode_TypeDefinitionIndex = 30391;
+	inline static constexpr unsigned int Switch_CaseSelectionMode_TypeDefinitionIndex = 31560;
 
 	enum class Switch_CaseSelectionMode : ::System::Int32
 	{

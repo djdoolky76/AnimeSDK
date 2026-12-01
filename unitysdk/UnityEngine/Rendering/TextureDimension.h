@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int TextureDimension_TypeDefinitionIndex = 6206;
+	inline static constexpr unsigned int TextureDimension_TypeDefinitionIndex = 6209;
 
 	enum class TextureDimension : ::System::Int32
 	{

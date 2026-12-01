@@ -8,11 +8,11 @@ namespace MiHoYo::SDK::PC::OS { class EpicPayInfo; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PC_OS_EPICPAYMENTNETWORKREQUEST_DETECTPAY_OFFSET UNITYSDK_OFFSET(0x1E060A00)
+#define MIHOYO_SDK_PC_OS_EPICPAYMENTNETWORKREQUEST_DETECTPAY_OFFSET UNITYSDK_OFFSET(0x1F2F4840)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int EpicPaymentNetworkRequest_TypeDefinitionIndex = 19819;
+	inline static constexpr unsigned int EpicPaymentNetworkRequest_TypeDefinitionIndex = 20395;
 
 	class EpicPaymentNetworkRequest : public ::System::Object
 	{

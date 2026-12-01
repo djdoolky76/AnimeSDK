@@ -6,11 +6,11 @@ namespace MoleMole { class UIAbyssS2RelicSelectPageController; }
 namespace MoleMole { class UserLocalDataItem; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIABYSSS2RELICSELECTPAGECONTROLLER___C__DISPLAYCLASS56_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1883E700)
+#define MOLEMOLE_UIABYSSS2RELICSELECTPAGECONTROLLER___C__DISPLAYCLASS56_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0DC5B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2RelicSelectPageController___c__DisplayClass56_0_TypeDefinitionIndex = 44293;
+	inline static constexpr unsigned int UIAbyssS2RelicSelectPageController___c__DisplayClass56_0_TypeDefinitionIndex = 41560;
 
 	class UIAbyssS2RelicSelectPageController___c__DisplayClass56_0 : public ::System::Object
 	{

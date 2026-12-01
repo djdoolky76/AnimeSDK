@@ -5,29 +5,29 @@
 #include "unitysdk/NPCCrowd/Lod/NPCLODRendererItem.h"
 #include "unitysdk/System/ValueType.h"
 
-class GIGFDLPMNND;
+class INBIFBBJNMN;
 namespace NPCCrowd::Animation { class NPCUnionAnimator; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER___STARTFADE_G__STARTFADEANDRELEASE_140_0_D_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x5C73D0)
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER___STARTFADE_G__STARTFADEANDRELEASE_140_0_D_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER___STARTFADE_G__STARTFADEANDRELEASE_140_0_D_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x771120)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYMANAGER___STARTFADE_G__STARTFADEANDRELEASE_140_0_D_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryManager___StartFade_g__StartFadeAndRelease_140_0_d_TypeDefinitionIndex = 52992;
+	inline static constexpr unsigned int NPCAccessoryManager___StartFade_g__StartFadeAndRelease_140_0_d_TypeDefinitionIndex = 60281;
 
 	struct alignas(8) NPCAccessoryManager___StartFade_g__StartFadeAndRelease_140_0_d
 	{
-		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskMethodBuilder __t__builder; // 0x10
-		::Cysharp::Threading::Tasks::UniTask_Awaiter __u__1; // 0x20
-		::Il2CppArray<::NPCCrowd::Lod::NPCLODRendererItem>* renderers; // 0x30
-		::NPCCrowd::Animation::NPCUnionAnimator* unionAnimator; // 0x38
-		::GIGFDLPMNND* matComponent; // 0x40
-		::System::Boolean fadeIn; // 0x48
+		::NPCCrowd::Animation::NPCUnionAnimator* unionAnimator; // 0x10
+		::INBIFBBJNMN* matComponent; // 0x18
+		::Il2CppArray<::NPCCrowd::Lod::NPCLODRendererItem>* renderers; // 0x20
+		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskMethodBuilder __t__builder; // 0x28
+		::Cysharp::Threading::Tasks::UniTask_Awaiter __u__1; // 0x38
+		::System::Int32 rendererInstanceID; // 0x48
+		::System::Single fadeTime; // 0x4C
+		::System::Boolean fadeIn; // 0x50
 		::System::Byte _padding0[0x3];
-		::System::Int32 __1__state; // 0x4C
-		::System::Single fadeTime; // 0x50
-		::System::Int32 rendererInstanceID; // 0x54
+		::System::Int32 __1__state; // 0x54
 
 		::System::Void MoveNext()
 		{

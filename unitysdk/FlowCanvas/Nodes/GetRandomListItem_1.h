@@ -3,7 +3,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int GetRandomListItem_1_TypeDefinitionIndex = 29351;
+	inline static constexpr unsigned int GetRandomListItem_1_TypeDefinitionIndex = 31636;
 
 	template <typename T>
 	class GetRandomListItem_1

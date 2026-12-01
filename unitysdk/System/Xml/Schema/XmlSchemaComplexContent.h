@@ -4,9 +4,9 @@
 
 namespace System::Xml::Schema { class XmlSchemaContent; }
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXCONTENT_GET_CONTENT_OFFSET UNITYSDK_OFFSET(0x1F4069E0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXCONTENT_SET_ISMIXED_OFFSET UNITYSDK_OFFSET(0x1F4069D0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXCONTENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4069F0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXCONTENT_GET_CONTENT_OFFSET UNITYSDK_OFFSET(0x20AF5950)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXCONTENT_SET_ISMIXED_OFFSET UNITYSDK_OFFSET(0x20AF5940)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXCONTENT__CTOR_OFFSET UNITYSDK_OFFSET(0x20AF5960)
 
 namespace System::Xml::Schema
 {
@@ -16,8 +16,8 @@ namespace System::Xml::Schema
 	{
 	public:
 		::System::Xml::Schema::XmlSchemaContent* content; // 0x50
-		::System::Boolean isMixed; // 0x58
-		::System::Boolean hasMixedAttribute; // 0x59
+		::System::Boolean hasMixedAttribute; // 0x58
+		::System::Boolean isMixed; // 0x59
 
 		::System::Void _ctor()
 		{

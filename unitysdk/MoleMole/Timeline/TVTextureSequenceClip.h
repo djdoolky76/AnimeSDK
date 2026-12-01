@@ -8,13 +8,13 @@
 namespace MoleMole::Timeline { class TVTextureSequenceBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x19B721F0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x19B721E0)
-#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCECLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x19B72340)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1AD85CB0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1AD85CA0)
+#define MOLEMOLE_TIMELINE_TVTEXTURESEQUENCECLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD85E00)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int TVTextureSequenceClip_TypeDefinitionIndex = 41672;
+	inline static constexpr unsigned int TVTextureSequenceClip_TypeDefinitionIndex = 96522;
 
 	class TVTextureSequenceClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -31,9 +31,9 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCECLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCECLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_TVTEXTURESEQUENCECLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 	};
 }

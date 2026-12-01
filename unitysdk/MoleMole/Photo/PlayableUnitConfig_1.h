@@ -4,7 +4,7 @@
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int PlayableUnitConfig_1_TypeDefinitionIndex = 59704;
+	inline static constexpr unsigned int PlayableUnitConfig_1_TypeDefinitionIndex = 85130;
 
 	template <typename T>
 	class PlayableUnitConfig_1 : public ::System::Object

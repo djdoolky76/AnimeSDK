@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int DefaultValueHandling_TypeDefinitionIndex = 6993;
+	inline static constexpr unsigned int DefaultValueHandling_TypeDefinitionIndex = 6998;
 
 	enum class DefaultValueHandling : ::System::Int32
 	{

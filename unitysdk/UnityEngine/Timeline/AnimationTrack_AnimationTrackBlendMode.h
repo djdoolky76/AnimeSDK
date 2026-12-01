@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int AnimationTrack_AnimationTrackBlendMode_TypeDefinitionIndex = 32342;
+	inline static constexpr unsigned int AnimationTrack_AnimationTrackBlendMode_TypeDefinitionIndex = 33250;
 
 	enum class AnimationTrack_AnimationTrackBlendMode : ::System::Int32
 	{

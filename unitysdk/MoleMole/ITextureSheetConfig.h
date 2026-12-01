@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ITextureSheetConfig_TypeDefinitionIndex = 68771;
+	inline static constexpr unsigned int ITextureSheetConfig_TypeDefinitionIndex = 71470;
 
 	class ITextureSheetConfig
 	{

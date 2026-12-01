@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Jobs
 {
-	inline static constexpr unsigned int ChunkJobForExtensions_ChunkJobPair_2_TypeDefinitionIndex = 8787;
+	inline static constexpr unsigned int ChunkJobForExtensions_ChunkJobPair_2_TypeDefinitionIndex = 8899;
 
 	template <typename T1, typename T2>
 	struct alignas(8) ChunkJobForExtensions_ChunkJobPair_2

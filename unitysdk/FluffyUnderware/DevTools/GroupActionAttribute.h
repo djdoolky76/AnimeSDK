@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_GROUPACTIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5E8E0)
+#define FLUFFYUNDERWARE_DEVTOOLS_GROUPACTIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D7AC0)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int GroupActionAttribute_TypeDefinitionIndex = 28371;
+	inline static constexpr unsigned int GroupActionAttribute_TypeDefinitionIndex = 29267;
 
 	class GroupActionAttribute : public ::FluffyUnderware::DevTools::ActionAttribute
 	{

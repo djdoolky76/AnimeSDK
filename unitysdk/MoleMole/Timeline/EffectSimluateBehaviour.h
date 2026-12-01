@@ -4,11 +4,11 @@
 
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define MOLEMOLE_TIMELINE_EFFECTSIMLUATEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1C0C2700)
+#define MOLEMOLE_TIMELINE_EFFECTSIMLUATEBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1DDB9A10)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int EffectSimluateBehaviour_TypeDefinitionIndex = 54915;
+	inline static constexpr unsigned int EffectSimluateBehaviour_TypeDefinitionIndex = 91347;
 
 	class EffectSimluateBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

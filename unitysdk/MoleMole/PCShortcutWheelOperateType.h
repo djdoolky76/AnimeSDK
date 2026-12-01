@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PCShortcutWheelOperateType_TypeDefinitionIndex = 46455;
+	inline static constexpr unsigned int PCShortcutWheelOperateType_TypeDefinitionIndex = 47517;
 
 	enum class PCShortcutWheelOperateType : ::System::Int32
 	{
-		ClickTrigger = 1,
 		None = 0,
+		ClickTrigger = 1,
 		ReleaseTrigger = 2,
 	};
 }

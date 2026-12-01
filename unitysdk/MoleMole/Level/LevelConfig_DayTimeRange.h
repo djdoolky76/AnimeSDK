@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/Config/TimePeriodType.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_LEVEL_LEVELCONFIG_DAYTIMERANGE_CHECKINTIMERANGE_OFFSET UNITYSDK_OFFSET(0x7076F0)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_DAYTIMERANGE_CHECKINTIMERANGE_OFFSET UNITYSDK_OFFSET(0x7CA9F0)
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int LevelConfig_DayTimeRange_TypeDefinitionIndex = 40484;
+	inline static constexpr unsigned int LevelConfig_DayTimeRange_TypeDefinitionIndex = 93139;
 
 	struct alignas(4) LevelConfig_DayTimeRange
 	{

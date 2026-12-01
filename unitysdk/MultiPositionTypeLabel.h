@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MultiPositionTypeLabel_TypeDefinitionIndex = 33311;
+inline static constexpr unsigned int MultiPositionTypeLabel_TypeDefinitionIndex = 34219;
 
 enum class MultiPositionTypeLabel : ::System::Int32
 {

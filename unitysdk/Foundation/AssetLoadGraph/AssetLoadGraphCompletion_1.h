@@ -6,7 +6,7 @@ namespace Foundation::AssetLoadGraph { template <typename T> class IAssetLoadGra
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphCompletion_1_TypeDefinitionIndex = 8509;
+	inline static constexpr unsigned int AssetLoadGraphCompletion_1_TypeDefinitionIndex = 8345;
 
 	template <typename T>
 	struct alignas(8) AssetLoadGraphCompletion_1

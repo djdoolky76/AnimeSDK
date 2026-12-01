@@ -6,14 +6,14 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class RectTransform; }
 
-#define MOLEMOLE_MONOGAMEPADSPACETARGET_DOCOPYRESET_OFFSET UNITYSDK_OFFSET(0x18102670)
-#define MOLEMOLE_MONOGAMEPADSPACETARGET_GETNAVIGATEFORBID_OFFSET UNITYSDK_OFFSET(0x181025F0)
-#define MOLEMOLE_MONOGAMEPADSPACETARGET_GETNAVIGATEOBJ_OFFSET UNITYSDK_OFFSET(0x18102570)
-#define MOLEMOLE_MONOGAMEPADSPACETARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x181026C0)
+#define MOLEMOLE_MONOGAMEPADSPACETARGET_DOCOPYRESET_OFFSET UNITYSDK_OFFSET(0x1AD54510)
+#define MOLEMOLE_MONOGAMEPADSPACETARGET_GETNAVIGATEFORBID_OFFSET UNITYSDK_OFFSET(0x1AD54490)
+#define MOLEMOLE_MONOGAMEPADSPACETARGET_GETNAVIGATEOBJ_OFFSET UNITYSDK_OFFSET(0x1AD54410)
+#define MOLEMOLE_MONOGAMEPADSPACETARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD54560)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoGamepadSpaceTarget_TypeDefinitionIndex = 84197;
+	inline static constexpr unsigned int MonoGamepadSpaceTarget_TypeDefinitionIndex = 42771;
 
 	class MonoGamepadSpaceTarget : public ::UnityEngine::MonoBehaviour
 	{
@@ -33,14 +33,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADSPACETARGET__CTOR_OFFSET))(this);
 		}
 
-		::UnityEngine::GameObject* GetNavigateObj(::MoleMole::InputLogicEventType DHNEEJCNAID)
+		::UnityEngine::GameObject* GetNavigateObj(::MoleMole::InputLogicEventType KMEEPADJDBF)
 		{
-			return ((::UnityEngine::GameObject*(*)(::PVOID, ::MoleMole::InputLogicEventType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADSPACETARGET_GETNAVIGATEOBJ_OFFSET))(this, DHNEEJCNAID);
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::MoleMole::InputLogicEventType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADSPACETARGET_GETNAVIGATEOBJ_OFFSET))(this, KMEEPADJDBF);
 		}
 
-		::System::Boolean GetNavigateForbid(::MoleMole::InputLogicEventType DHNEEJCNAID)
+		::System::Boolean GetNavigateForbid(::MoleMole::InputLogicEventType KMEEPADJDBF)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputLogicEventType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADSPACETARGET_GETNAVIGATEFORBID_OFFSET))(this, DHNEEJCNAID);
+			return ((::System::Boolean(*)(::PVOID, ::MoleMole::InputLogicEventType))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADSPACETARGET_GETNAVIGATEFORBID_OFFSET))(this, KMEEPADJDBF);
 		}
 
 		::System::Void DoCopyReset()

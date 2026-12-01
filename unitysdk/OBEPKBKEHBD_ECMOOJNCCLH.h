@@ -1,0 +1,84 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+
+class OBEPKBKEHBD;
+class OBEPKBKEHBD_HMIHKOLOJCH;
+namespace UnityEngine::InputSystem { class InputAction; }
+namespace UnityEngine::InputSystem { class InputActionMap; }
+
+#define OBEPKBKEHBD_ECMOOJNCCLH_BGMKLALLGEO_OFFSET UNITYSDK_OFFSET(0x158EA720)
+#define OBEPKBKEHBD_ECMOOJNCCLH_CCJJGECIJDC_OFFSET UNITYSDK_OFFSET(0x7E40F0)
+#define OBEPKBKEHBD_ECMOOJNCCLH_FMNLNHLLBAH_OFFSET UNITYSDK_OFFSET(0x7E41A0)
+#define OBEPKBKEHBD_ECMOOJNCCLH_FOAPOHBPHIM_OFFSET UNITYSDK_OFFSET(0x7E4180)
+#define OBEPKBKEHBD_ECMOOJNCCLH_GPJHHHPNBKC_OFFSET UNITYSDK_OFFSET(0x7E40C0)
+#define OBEPKBKEHBD_ECMOOJNCCLH_HELILMBHKAG_OFFSET UNITYSDK_OFFSET(0x7E4040)
+#define OBEPKBKEHBD_ECMOOJNCCLH_IFKLAMPDINK_OFFSET UNITYSDK_OFFSET(0x7E40E0)
+#define OBEPKBKEHBD_ECMOOJNCCLH_LKFGEHPMPCB_OFFSET UNITYSDK_OFFSET(0x7E4060)
+#define OBEPKBKEHBD_ECMOOJNCCLH_MDCEMLNODEA_OFFSET UNITYSDK_OFFSET(0x7E4100)
+#define OBEPKBKEHBD_ECMOOJNCCLH_NPBOLHNIKFL_OFFSET UNITYSDK_OFFSET(0x7E4170)
+#define OBEPKBKEHBD_ECMOOJNCCLH__CTOR_OFFSET UNITYSDK_OFFSET(0x38A6C0)
+
+inline static constexpr unsigned int OBEPKBKEHBD_ECMOOJNCCLH_TypeDefinitionIndex = 92985;
+
+struct alignas(8) OBEPKBKEHBD_ECMOOJNCCLH
+{
+	::OBEPKBKEHBD* PPPNFANPOPL; // 0x10
+
+	::System::Void _ctor(::OBEPKBKEHBD* PGOHHIJFBPC)
+	{
+		return ((::System::Void(*)(::PVOID, ::OBEPKBKEHBD*))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH__CTOR_OFFSET))(this, PGOHHIJFBPC);
+	}
+
+	::UnityEngine::InputSystem::InputAction* HELILMBHKAG()
+	{
+		return ((::UnityEngine::InputSystem::InputAction*(*)(::PVOID))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH_HELILMBHKAG_OFFSET))(this);
+	}
+
+	::UnityEngine::InputSystem::InputActionMap* LKFGEHPMPCB()
+	{
+		return ((::UnityEngine::InputSystem::InputActionMap*(*)(::PVOID))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH_LKFGEHPMPCB_OFFSET))(this);
+	}
+
+	/*
+	static ::UnityEngine::InputSystem::InputActionMap* BGMKLALLGEO(::OBEPKBKEHBD_ECMOOJNCCLH EIHKMJKDAOF)
+	{
+		return ((::UnityEngine::InputSystem::InputActionMap*(*)(::OBEPKBKEHBD_ECMOOJNCCLH))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH_BGMKLALLGEO_OFFSET))(EIHKMJKDAOF);
+	}
+	*/
+
+	::UnityEngine::InputSystem::InputAction* GPJHHHPNBKC()
+	{
+		return ((::UnityEngine::InputSystem::InputAction*(*)(::PVOID))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH_GPJHHHPNBKC_OFFSET))(this);
+	}
+
+	::System::Void IFKLAMPDINK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH_IFKLAMPDINK_OFFSET))(this);
+	}
+
+	::System::Void CCJJGECIJDC(::OBEPKBKEHBD_HMIHKOLOJCH* FANKJIKKAJJ)
+	{
+		return ((::System::Void(*)(::PVOID, ::OBEPKBKEHBD_HMIHKOLOJCH*))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH_CCJJGECIJDC_OFFSET))(this, FANKJIKKAJJ);
+	}
+
+	::System::Boolean MDCEMLNODEA()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH_MDCEMLNODEA_OFFSET))(this);
+	}
+
+	::System::Void NPBOLHNIKFL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH_NPBOLHNIKFL_OFFSET))(this);
+	}
+
+	::UnityEngine::InputSystem::InputAction* FOAPOHBPHIM()
+	{
+		return ((::UnityEngine::InputSystem::InputAction*(*)(::PVOID))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH_FOAPOHBPHIM_OFFSET))(this);
+	}
+
+	::UnityEngine::InputSystem::InputAction* FMNLNHLLBAH()
+	{
+		return ((::UnityEngine::InputSystem::InputAction*(*)(::PVOID))((::PBYTE)hIl2Cpp + OBEPKBKEHBD_ECMOOJNCCLH_FMNLNHLLBAH_OFFSET))(this);
+	}
+};

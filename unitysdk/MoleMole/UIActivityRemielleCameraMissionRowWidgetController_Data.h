@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGIDAMPAOGK;
-class MKFCCEABOBN;
+class JKKPCJJIEAM;
+class MPMBMAIKCNH;
 
-#define MOLEMOLE_UIACTIVITYREMIELLECAMERAMISSIONROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x19D2A1F0)
+#define MOLEMOLE_UIACTIVITYREMIELLECAMERAMISSIONROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA4CA80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityRemielleCameraMissionRowWidgetController_Data_TypeDefinitionIndex = 68531;
+	inline static constexpr unsigned int UIActivityRemielleCameraMissionRowWidgetController_Data_TypeDefinitionIndex = 80687;
 
 	class UIActivityRemielleCameraMissionRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::MKFCCEABOBN* template_; // 0x10
-		::HGIDAMPAOGK* GeneralLevel; // 0x18
+		::MPMBMAIKCNH* template_; // 0x10
+		::JKKPCJJIEAM* GeneralLevel; // 0x18
 
 		::System::Void _ctor()
 		{

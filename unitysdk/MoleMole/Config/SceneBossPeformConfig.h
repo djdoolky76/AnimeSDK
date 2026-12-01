@@ -4,34 +4,34 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/Nullable_1.h"
 
-class IAEOCKOHIMH;
+class CHJBACEMBBL;
 namespace MoleMole::Config { class SceneEntityCutSceneConfig; }
 namespace MoleMole::Config { class ScenePeformAnimatorParam; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_INIT_OFFSET UNITYSDK_OFFSET(0x1C6EC100)
-#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_GET_FLOWCANVASDELAYTIME_OFFSET UNITYSDK_OFFSET(0x1C6EC2C0)
-#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_GET_INPUTMUTEDELAYTIME_OFFSET UNITYSDK_OFFSET(0x1C6EC270)
-#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_GET_SHOWUIDELAYTIME_OFFSET UNITYSDK_OFFSET(0x1C6EC310)
-#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_SETUP_OFFSET UNITYSDK_OFFSET(0x1C6EC360)
-#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6EC5E0)
+#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_INIT_OFFSET UNITYSDK_OFFSET(0x1DA66B10)
+#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_GET_FLOWCANVASDELAYTIME_OFFSET UNITYSDK_OFFSET(0x1DA66CD0)
+#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_GET_INPUTMUTEDELAYTIME_OFFSET UNITYSDK_OFFSET(0x1DA66C80)
+#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_GET_SHOWUIDELAYTIME_OFFSET UNITYSDK_OFFSET(0x1DA66D20)
+#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_SETUP_OFFSET UNITYSDK_OFFSET(0x1DA66D70)
+#define MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA66FF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SceneBossPeformConfig_TypeDefinitionIndex = 86191;
+	inline static constexpr unsigned int SceneBossPeformConfig_TypeDefinitionIndex = 61860;
 
 	class SceneBossPeformConfig : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::Il2CppArray<::MoleMole::Config::ScenePeformAnimatorParam*>*>* AnimParams; // 0x10
 		::System::String* CameraShotKey; // 0x18
-		::System::Boolean IsGroupShotData; // 0x20
-		::System::Boolean EntityVisible; // 0x21
-		::MoleMole::Config::CutSceneEndMode finishMode; // 0x22
-		::System::Single InputMuteDelayTime; // 0x24
-		::System::Single FlowCanvasDelayTime; // 0x28
-		::System::Single ShowUIDelayTime; // 0x2C
+		::System::Single ShowUIDelayTime; // 0x20
+		::System::Single FlowCanvasDelayTime; // 0x24
+		::System::Single InputMuteDelayTime; // 0x28
+		::MoleMole::Config::CutSceneEndMode finishMode; // 0x2C
+		::System::Boolean EntityVisible; // 0x2D
+		::System::Boolean IsGroupShotData; // 0x2E
 
 		::System::Void _ctor()
 		{
@@ -58,9 +58,9 @@ namespace MoleMole::Config
 			return ((::System::Nullable_1<::System::Single>(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_GET_SHOWUIDELAYTIME_OFFSET))(this);
 		}
 
-		::System::Void MoleMole_Config_IScenePerformConfig_Setup(::IAEOCKOHIMH* node)
+		::System::Void MoleMole_Config_IScenePerformConfig_Setup(::CHJBACEMBBL* node)
 		{
-			return ((::System::Void(*)(::PVOID, ::IAEOCKOHIMH*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_SETUP_OFFSET))(this, node);
+			return ((::System::Void(*)(::PVOID, ::CHJBACEMBBL*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SCENEBOSSPEFORMCONFIG_MOLEMOLE_CONFIG_ISCENEPERFORMCONFIG_SETUP_OFFSET))(this, node);
 		}
 	};
 }

@@ -11,7 +11,7 @@ namespace System::Linq::Expressions { class Expression; }
 
 namespace SQLite
 {
-	inline static constexpr unsigned int TableQuery_1_TypeDefinitionIndex = 37081;
+	inline static constexpr unsigned int TableQuery_1_TypeDefinitionIndex = 37999;
 
 	template <typename T>
 	class TableQuery_1 : public ::SQLite::BaseTableQuery

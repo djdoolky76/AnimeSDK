@@ -10,24 +10,24 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_TASKS_CONDITIONS_CHECKMOUSEPICK2D_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1E9D5950)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKMOUSEPICK2D_ONCHECK_OFFSET UNITYSDK_OFFSET(0x1E9D5A90)
-#define NODECANVAS_TASKS_CONDITIONS_CHECKMOUSEPICK2D__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9D5E90)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKMOUSEPICK2D_GET_INFO_OFFSET UNITYSDK_OFFSET(0x20105370)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKMOUSEPICK2D_ONCHECK_OFFSET UNITYSDK_OFFSET(0x201054B0)
+#define NODECANVAS_TASKS_CONDITIONS_CHECKMOUSEPICK2D__CTOR_OFFSET UNITYSDK_OFFSET(0x201058B0)
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CheckMousePick2D_TypeDefinitionIndex = 30615;
+	inline static constexpr unsigned int CheckMousePick2D_TypeDefinitionIndex = 30837;
 
 	class CheckMousePick2D : public ::NodeCanvas::Framework::ConditionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* savePosAs; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::GameObject*>* saveGoAs; // 0x68
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* saveDistanceAs; // 0x70
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* saveDistanceAs; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* savePosAs; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::GameObject*>* saveGoAs; // 0x70
 		::UnityEngine::RaycastHit2D hit; // 0x78
 		::ParadoxNotion::ButtonKeys buttonKey; // 0x9C
-		::UnityEngine::LayerMask mask; // 0xA0
-		::System::Int32 buttonID; // 0xA4
+		::System::Int32 buttonID; // 0xA0
+		::UnityEngine::LayerMask mask; // 0xA4
 
 		::System::Void _ctor()
 		{

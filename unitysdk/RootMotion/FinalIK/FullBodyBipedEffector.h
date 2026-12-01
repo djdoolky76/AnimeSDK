@@ -3,18 +3,18 @@
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int FullBodyBipedEffector_TypeDefinitionIndex = 36967;
+	inline static constexpr unsigned int FullBodyBipedEffector_TypeDefinitionIndex = 37702;
 
 	enum class FullBodyBipedEffector : ::System::Int32
 	{
-		LeftHand = 5,
-		RightHand = 6,
+		Body = 0,
 		LeftThigh = 3,
 		LeftShoulder = 1,
 		LeftFoot = 7,
 		RightThigh = 4,
-		RightFoot = 8,
 		RightShoulder = 2,
-		Body = 0,
+		RightFoot = 8,
+		LeftHand = 5,
+		RightHand = 6,
 	};
 }

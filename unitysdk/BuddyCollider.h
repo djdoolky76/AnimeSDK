@@ -1,72 +1,72 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GGHKECHINNA.h"
+#include "unitysdk/KJOIEHBAFAG.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BUDDYCOLLIDER_CALCONTAINSGRIDS_OFFSET UNITYSDK_OFFSET(0x14C5F680)
-#define BUDDYCOLLIDER_GETLOCALPOSITION_OFFSET UNITYSDK_OFFSET(0x14C5F010)
-#define BUDDYCOLLIDER_GET_CONTAINSGRIDLIST_OFFSET UNITYSDK_OFFSET(0x14C5E2B0)
-#define BUDDYCOLLIDER_GET_GRIDSCALE_OFFSET UNITYSDK_OFFSET(0x14C5E2D0)
-#define BUDDYCOLLIDER_GET_ISCANPUTDOWN_OFFSET UNITYSDK_OFFSET(0x14C5E2E0)
-#define BUDDYCOLLIDER_GET_MESH_OFFSET UNITYSDK_OFFSET(0x14C5E290)
-#define BUDDYCOLLIDER_GET_RECTS_OFFSET UNITYSDK_OFFSET(0x14C5E270)
-#define BUDDYCOLLIDER_ISFULLENCIRCLEMENT_OFFSET UNITYSDK_OFFSET(0x14C5F4A0)
-#define BUDDYCOLLIDER_ISINGRIDMAP_OFFSET UNITYSDK_OFFSET(0x14C5F1E0)
-#define BUDDYCOLLIDER_REBUILDCOLLIDERMESH_OFFSET UNITYSDK_OFFSET(0x14C5E590)
-#define BUDDYCOLLIDER_ROTATE2_OFFSET UNITYSDK_OFFSET(0x14C5EC70)
-#define BUDDYCOLLIDER_ROTATEPOINT_OFFSET UNITYSDK_OFFSET(0x14C5EED0)
-#define BUDDYCOLLIDER_ROTATE_OFFSET UNITYSDK_OFFSET(0x14C5EAE0)
-#define BUDDYCOLLIDER_SETRCTPOSITION_OFFSET UNITYSDK_OFFSET(0x14C5E8D0)
-#define BUDDYCOLLIDER_SET_CONTAINSGRIDLIST_OFFSET UNITYSDK_OFFSET(0x14C5E2C0)
-#define BUDDYCOLLIDER_SET_ISCANPUTDOWN_OFFSET UNITYSDK_OFFSET(0x14C5E2F0)
-#define BUDDYCOLLIDER_SET_MESH_OFFSET UNITYSDK_OFFSET(0x14C5E2A0)
-#define BUDDYCOLLIDER_SET_RECTS_OFFSET UNITYSDK_OFFSET(0x14C5E280)
-#define BUDDYCOLLIDER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x14C5EA40)
-#define BUDDYCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x14C5E300)
+#define BUDDYCOLLIDER_CALCONTAINSGRIDS_OFFSET UNITYSDK_OFFSET(0x13929030)
+#define BUDDYCOLLIDER_GETLOCALPOSITION_OFFSET UNITYSDK_OFFSET(0x139289C0)
+#define BUDDYCOLLIDER_GET_CONTAINSGRIDLIST_OFFSET UNITYSDK_OFFSET(0x13927C60)
+#define BUDDYCOLLIDER_GET_GRIDSCALE_OFFSET UNITYSDK_OFFSET(0x13927C80)
+#define BUDDYCOLLIDER_GET_ISCANPUTDOWN_OFFSET UNITYSDK_OFFSET(0x13927C90)
+#define BUDDYCOLLIDER_GET_MESH_OFFSET UNITYSDK_OFFSET(0x13927C40)
+#define BUDDYCOLLIDER_GET_RECTS_OFFSET UNITYSDK_OFFSET(0x13927C20)
+#define BUDDYCOLLIDER_ISFULLENCIRCLEMENT_OFFSET UNITYSDK_OFFSET(0x13928E50)
+#define BUDDYCOLLIDER_ISINGRIDMAP_OFFSET UNITYSDK_OFFSET(0x13928B90)
+#define BUDDYCOLLIDER_REBUILDCOLLIDERMESH_OFFSET UNITYSDK_OFFSET(0x13927F40)
+#define BUDDYCOLLIDER_ROTATE2_OFFSET UNITYSDK_OFFSET(0x13928620)
+#define BUDDYCOLLIDER_ROTATEPOINT_OFFSET UNITYSDK_OFFSET(0x13928880)
+#define BUDDYCOLLIDER_ROTATE_OFFSET UNITYSDK_OFFSET(0x13928490)
+#define BUDDYCOLLIDER_SETRCTPOSITION_OFFSET UNITYSDK_OFFSET(0x13928280)
+#define BUDDYCOLLIDER_SET_CONTAINSGRIDLIST_OFFSET UNITYSDK_OFFSET(0x13927C70)
+#define BUDDYCOLLIDER_SET_ISCANPUTDOWN_OFFSET UNITYSDK_OFFSET(0x13927CA0)
+#define BUDDYCOLLIDER_SET_MESH_OFFSET UNITYSDK_OFFSET(0x13927C50)
+#define BUDDYCOLLIDER_SET_RECTS_OFFSET UNITYSDK_OFFSET(0x13927C30)
+#define BUDDYCOLLIDER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x139283F0)
+#define BUDDYCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x13927CB0)
 
-inline static constexpr unsigned int BuddyCollider_TypeDefinitionIndex = 75701;
+inline static constexpr unsigned int BuddyCollider_TypeDefinitionIndex = 85894;
 
 class BuddyCollider : public ::System::Object
 {
 public:
-	::System::Collections::Generic::List_1<::UnityEngine::Vector2>* initMesh; // 0x10
-	::System::Collections::Generic::List_1<::UnityEngine::Vector2>* initLocalPos; // 0x18
-	::System::Collections::Generic::List_1<::UnityEngine::Vector2>* _Mesh_k__BackingField; // 0x20
-	::System::Collections::Generic::List_1<::GGHKECHINNA>* _Rects_k__BackingField; // 0x28
-	::System::Collections::Generic::List_1<::UnityEngine::Vector2>* _ContainsGridList_k__BackingField; // 0x30
-	::UnityEngine::Vector2 gridMin; // 0x38
-	::UnityEngine::Vector2 Spacing; // 0x40
-	::UnityEngine::Vector2 centerOffset; // 0x48
-	::UnityEngine::Vector2 outLineSize; // 0x50
-	::UnityEngine::Vector2 gridMax; // 0x58
-	::GGHKECHINNA outLineRect; // 0x60
-	::System::Boolean _IsCanPutDown_k__BackingField; // 0x78
+	::System::Collections::Generic::List_1<::UnityEngine::Vector2>* initLocalPos; // 0x10
+	::System::Collections::Generic::List_1<::UnityEngine::Vector2>* _Mesh_k__BackingField; // 0x18
+	::System::Collections::Generic::List_1<::UnityEngine::Vector2>* initMesh; // 0x20
+	::System::Collections::Generic::List_1<::UnityEngine::Vector2>* _ContainsGridList_k__BackingField; // 0x28
+	::System::Collections::Generic::List_1<::KJOIEHBAFAG>* _Rects_k__BackingField; // 0x30
+	::KJOIEHBAFAG outLineRect; // 0x38
+	::System::Int32 currentAngle; // 0x50
+	::UnityEngine::Vector2 centerOffset; // 0x54
+	::System::Boolean _IsCanPutDown_k__BackingField; // 0x5C
 	::System::Byte _padding0[0x3];
-	::UnityEngine::Vector2 center; // 0x7C
-	::System::Int32 currentAngle; // 0x84
-	::System::Int32 gridScale; // 0x88
+	::UnityEngine::Vector2 center; // 0x60
+	::System::Int32 gridScale; // 0x68
+	::UnityEngine::Vector2 gridMax; // 0x6C
+	::UnityEngine::Vector2 gridMin; // 0x74
+	::UnityEngine::Vector2 outLineSize; // 0x7C
+	::UnityEngine::Vector2 Spacing; // 0x84
 
 	::System::Void _ctor(::System::Collections::Generic::List_1<::UnityEngine::Vector2>* mesh, ::System::Int32 gridScale)
 	{
 		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::Vector2>*, ::System::Int32))((::PBYTE)hIl2Cpp + BUDDYCOLLIDER__CTOR_OFFSET))(this, mesh, gridScale);
 	}
 
-	::System::Void _ctor_1(::GGHKECHINNA rect)
+	::System::Void _ctor_1(::KJOIEHBAFAG rect)
 	{
-		return ((::System::Void(*)(::PVOID, ::GGHKECHINNA))((::PBYTE)hIl2Cpp + BUDDYCOLLIDER__CTOR_1_OFFSET))(this, rect);
+		return ((::System::Void(*)(::PVOID, ::KJOIEHBAFAG))((::PBYTE)hIl2Cpp + BUDDYCOLLIDER__CTOR_1_OFFSET))(this, rect);
 	}
 
-	::System::Collections::Generic::List_1<::GGHKECHINNA>* get_Rects()
+	::System::Collections::Generic::List_1<::KJOIEHBAFAG>* get_Rects()
 	{
-		return ((::System::Collections::Generic::List_1<::GGHKECHINNA>*(*)(::PVOID))((::PBYTE)hIl2Cpp + BUDDYCOLLIDER_GET_RECTS_OFFSET))(this);
+		return ((::System::Collections::Generic::List_1<::KJOIEHBAFAG>*(*)(::PVOID))((::PBYTE)hIl2Cpp + BUDDYCOLLIDER_GET_RECTS_OFFSET))(this);
 	}
 
-	::System::Void set_Rects(::System::Collections::Generic::List_1<::GGHKECHINNA>* value)
+	::System::Void set_Rects(::System::Collections::Generic::List_1<::KJOIEHBAFAG>* value)
 	{
-		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::GGHKECHINNA>*))((::PBYTE)hIl2Cpp + BUDDYCOLLIDER_SET_RECTS_OFFSET))(this, value);
+		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::KJOIEHBAFAG>*))((::PBYTE)hIl2Cpp + BUDDYCOLLIDER_SET_RECTS_OFFSET))(this, value);
 	}
 
 	::System::Collections::Generic::List_1<::UnityEngine::Vector2>* get_Mesh()

@@ -15,7 +15,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceCollection_5_TypeDefinitionIndex = 36444;
+	inline static constexpr unsigned int CameraSequenceCollection_5_TypeDefinitionIndex = 37362;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5>
 	class CameraSequenceCollection_5 : public ::Sirenix::OdinInspector::SerializedScriptableObject

@@ -5,12 +5,12 @@
 
 namespace MoleMole { class UITriDiceOracleCardItemCollectPageController; }
 
-#define MOLEMOLE_UITRIDICEORACLECARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19CA2BB0)
-#define MOLEMOLE_UITRIDICEORACLECARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS17_0__INITTAB_B__0_OFFSET UNITYSDK_OFFSET(0x19CA2BC0)
+#define MOLEMOLE_UITRIDICEORACLECARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18FF5950)
+#define MOLEMOLE_UITRIDICEORACLECARDITEMCOLLECTPAGECONTROLLER___C__DISPLAYCLASS17_0__INITTAB_B__0_OFFSET UNITYSDK_OFFSET(0x18FF5960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITriDiceOracleCardItemCollectPageController___c__DisplayClass17_0_TypeDefinitionIndex = 74375;
+	inline static constexpr unsigned int UITriDiceOracleCardItemCollectPageController___c__DisplayClass17_0_TypeDefinitionIndex = 52084;
 
 	class UITriDiceOracleCardItemCollectPageController___c__DisplayClass17_0 : public ::System::Object
 	{

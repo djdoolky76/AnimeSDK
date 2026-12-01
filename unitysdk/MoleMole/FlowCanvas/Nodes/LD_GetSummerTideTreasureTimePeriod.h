@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/TimePeriodType.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETSUMMERTIDETREASURETIMEPERIOD_INVOKE_OFFSET UNITYSDK_OFFSET(0x1A8F3AB0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETSUMMERTIDETREASURETIMEPERIOD__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8F3B40)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETSUMMERTIDETREASURETIMEPERIOD_INVOKE_OFFSET UNITYSDK_OFFSET(0x1B92DFB0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_GETSUMMERTIDETREASURETIMEPERIOD__CTOR_OFFSET UNITYSDK_OFFSET(0x1B92E040)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_GetSummerTideTreasureTimePeriod_TypeDefinitionIndex = 81671;
+	inline static constexpr unsigned int LD_GetSummerTideTreasureTimePeriod_TypeDefinitionIndex = 53528;
 
 	class LD_GetSummerTideTreasureTimePeriod
 	{

@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AdjustmentBlendingTransformData_1_TypeDefinitionIndex = 81147;
+	inline static constexpr unsigned int AnimationSubManager_AdjustmentBlendingTransformData_1_TypeDefinitionIndex = 84382;
 
 	template <typename T>
 	struct alignas(8) AnimationSubManager_AdjustmentBlendingTransformData_1

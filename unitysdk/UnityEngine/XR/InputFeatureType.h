@@ -3,7 +3,7 @@
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int InputFeatureType_TypeDefinitionIndex = 27658;
+	inline static constexpr unsigned int InputFeatureType_TypeDefinitionIndex = 28552;
 
 	enum class InputFeatureType : ::System::UInt32
 	{

@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class KFNDABIHAMO;
+class NPGMCAJDMEF;
 
-#define MOLEMOLE_UIPINBALLSTORYPREPAREROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14CB7C50)
+#define MOLEMOLE_UIPINBALLSTORYPREPAREROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1580F040)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballStoryPrepareRowWidgetController_Data_TypeDefinitionIndex = 69130;
+	inline static constexpr unsigned int UIPinballStoryPrepareRowWidgetController_Data_TypeDefinitionIndex = 89284;
 
 	class UIPinballStoryPrepareRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::KFNDABIHAMO* LevelData; // 0x10
+		::NPGMCAJDMEF* LevelData; // 0x10
 		::System::Int32 Index; // 0x18
 
 		::System::Void _ctor()

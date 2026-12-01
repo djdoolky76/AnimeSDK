@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MaterialPropertyModifierValueColor_TypeDefinitionIndex = 46016;
+	inline static constexpr unsigned int MaterialPropertyModifierValueColor_TypeDefinitionIndex = 91161;
 
 	struct alignas(4) MaterialPropertyModifierValueColor
 	{

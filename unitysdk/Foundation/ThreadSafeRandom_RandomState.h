@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_THREADSAFERANDOM_RANDOMSTATE_NEXT_OFFSET UNITYSDK_OFFSET(0x98EE60)
-#define FOUNDATION_THREADSAFERANDOM_RANDOMSTATE_SETSEED_OFFSET UNITYSDK_OFFSET(0x98ED20)
+#define FOUNDATION_THREADSAFERANDOM_RANDOMSTATE_NEXT_OFFSET UNITYSDK_OFFSET(0xA143A0)
+#define FOUNDATION_THREADSAFERANDOM_RANDOMSTATE_SETSEED_OFFSET UNITYSDK_OFFSET(0xA14260)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ThreadSafeRandom_RandomState_TypeDefinitionIndex = 8951;
+	inline static constexpr unsigned int ThreadSafeRandom_RandomState_TypeDefinitionIndex = 8809;
 
 	struct alignas(4) ThreadSafeRandom_RandomState
 	{

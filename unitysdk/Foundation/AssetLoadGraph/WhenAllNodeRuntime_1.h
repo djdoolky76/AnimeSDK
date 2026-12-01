@@ -5,7 +5,7 @@ namespace Foundation::AssetLoadGraph { template <typename T> class WhenAllNode_1
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int WhenAllNodeRuntime_1_TypeDefinitionIndex = 8229;
+	inline static constexpr unsigned int WhenAllNodeRuntime_1_TypeDefinitionIndex = 8535;
 
 	template <typename T>
 	class WhenAllNodeRuntime_1

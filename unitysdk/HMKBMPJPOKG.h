@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JAIDAAPFAGC.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+
+class DFFGEPEAHIN;
+class JAMCMFGEAIM;
+class KNIMJBJMJID;
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+
+#define HMKBMPJPOKG_DJCHPEPEAJO_OFFSET UNITYSDK_OFFSET(0x18A10C60)
+#define HMKBMPJPOKG_HGMKFHOHDIJ_OFFSET UNITYSDK_OFFSET(0x18A10BC0)
+#define HMKBMPJPOKG_ILNLGHCLCGP_OFFSET UNITYSDK_OFFSET(0x18A10AB0)
+#define HMKBMPJPOKG_INIAAEIPOBF_OFFSET UNITYSDK_OFFSET(0x18A10A00)
+#define HMKBMPJPOKG_LNNGJAIFIPB_OFFSET UNITYSDK_OFFSET(0x18A10460)
+#define HMKBMPJPOKG_NDPMNAOLOPA_OFFSET UNITYSDK_OFFSET(0x18A10320)
+#define HMKBMPJPOKG__CTOR_OFFSET UNITYSDK_OFFSET(0x18A109F0)
+
+inline static constexpr unsigned int HMKBMPJPOKG_TypeDefinitionIndex = 85116;
+
+class HMKBMPJPOKG : public ::JAIDAAPFAGC
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HMKBMPJPOKG__CTOR_OFFSET))(this);
+	}
+
+	::System::Void NDPMNAOLOPA(::KNIMJBJMJID* EEMMJIIDEIO, ::DFFGEPEAHIN*& OCKKGDNJMOJ, ::JAMCMFGEAIM* DCILDJDMLEN)
+	{
+		return ((::System::Void(*)(::PVOID, ::KNIMJBJMJID*, ::DFFGEPEAHIN*&, ::JAMCMFGEAIM*))((::PBYTE)hIl2Cpp + HMKBMPJPOKG_NDPMNAOLOPA_OFFSET))(this, EEMMJIIDEIO, OCKKGDNJMOJ, DCILDJDMLEN);
+	}
+
+	::System::Void LNNGJAIFIPB(::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + HMKBMPJPOKG_LNNGJAIFIPB_OFFSET))(this, AADBGMDGJPB);
+	}
+
+	static ::System::Collections::Generic::IEnumerator_1<::System::Single>* INIAAEIPOBF(::EFMNFHEMMBN AADBGMDGJPB)
+	{
+		return ((::System::Collections::Generic::IEnumerator_1<::System::Single>*(*)(::EFMNFHEMMBN))((::PBYTE)hIl2Cpp + HMKBMPJPOKG_INIAAEIPOBF_OFFSET))(AADBGMDGJPB);
+	}
+
+	::System::Void ILNLGHCLCGP(::KNIMJBJMJID* EEMMJIIDEIO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KNIMJBJMJID*))((::PBYTE)hIl2Cpp + HMKBMPJPOKG_ILNLGHCLCGP_OFFSET))(this, EEMMJIIDEIO);
+	}
+
+	::System::Void HGMKFHOHDIJ(::KNIMJBJMJID* JHCNJMPAMGC, ::DFFGEPEAHIN*& HKHKMBJKEBI, ::JAMCMFGEAIM* JCDFFNBNOJL)
+	{
+		return ((::System::Void(*)(::PVOID, ::KNIMJBJMJID*, ::DFFGEPEAHIN*&, ::JAMCMFGEAIM*))((::PBYTE)hIl2Cpp + HMKBMPJPOKG_HGMKFHOHDIJ_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
+	}
+
+	static ::System::Collections::Generic::IEnumerator_1<::System::Single>* DJCHPEPEAJO(::EFMNFHEMMBN AADBGMDGJPB)
+	{
+		return ((::System::Collections::Generic::IEnumerator_1<::System::Single>*(*)(::EFMNFHEMMBN))((::PBYTE)hIl2Cpp + HMKBMPJPOKG_DJCHPEPEAJO_OFFSET))(AADBGMDGJPB);
+	}
+};

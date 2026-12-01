@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ActivityCommonUIUtil_LevelChallengeStyle_TypeDefinitionIndex = 62553;
+inline static constexpr unsigned int ActivityCommonUIUtil_LevelChallengeStyle_TypeDefinitionIndex = 50183;
 
 enum class ActivityCommonUIUtil_LevelChallengeStyle : ::System::Int32
 {

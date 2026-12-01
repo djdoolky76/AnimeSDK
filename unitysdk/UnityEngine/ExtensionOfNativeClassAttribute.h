@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define UNITYENGINE_EXTENSIONOFNATIVECLASSATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E849120)
+#define UNITYENGINE_EXTENSIONOFNATIVECLASSATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF5EFB0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ExtensionOfNativeClassAttribute_TypeDefinitionIndex = 5342;
+	inline static constexpr unsigned int ExtensionOfNativeClassAttribute_TypeDefinitionIndex = 5344;
 
 	class ExtensionOfNativeClassAttribute : public ::System::Attribute
 	{

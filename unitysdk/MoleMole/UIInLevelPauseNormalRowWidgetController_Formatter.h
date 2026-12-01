@@ -8,22 +8,22 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIINLEVELPAUSENORMALROWWIDGETCONTROLLER_FORMATTER__CTOR_OFFSET UNITYSDK_OFFSET(0x196D7780)
+#define MOLEMOLE_UIINLEVELPAUSENORMALROWWIDGETCONTROLLER_FORMATTER__CTOR_OFFSET UNITYSDK_OFFSET(0x199A2CA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelPauseNormalRowWidgetController_Formatter_TypeDefinitionIndex = 83515;
+	inline static constexpr unsigned int UIInLevelPauseNormalRowWidgetController_Formatter_TypeDefinitionIndex = 80442;
 
 	class UIInLevelPauseNormalRowWidgetController_Formatter : public ::System::Object
 	{
 	public:
-		::System::Func_2<::UnityEngine::Transform*, ::System::Collections::Generic::List_1<::MoleMole::UIWidgetController*>*>* itemCreateFunc; // 0x10
-		::System::String* titleIcon; // 0x18
-		::System::String* titleText; // 0x20
+		::System::String* titleIcon; // 0x10
+		::System::String* titleText; // 0x18
+		::System::Func_2<::UnityEngine::Transform*, ::System::Collections::Generic::List_1<::MoleMole::UIWidgetController*>*>* itemCreateFunc; // 0x20
 		::System::Int32 numRight; // 0x28
 		::System::Boolean showNum; // 0x2C
-		::System::Boolean showItem; // 0x2D
-		::System::Boolean showTitleIcon; // 0x2E
+		::System::Boolean showTitleIcon; // 0x2D
+		::System::Boolean showItem; // 0x2E
 		::System::Byte _padding0[0x1];
 		::System::Int32 numLeft; // 0x30
 

@@ -3,20 +3,20 @@
 #include "unitysdk/EngineChecker_CheckLevel.h"
 #include "unitysdk/System/Object.h"
 
-#define ENGINECHECKER_GET_BASEOBJECTCHECKLEVEL_OFFSET UNITYSDK_OFFSET(0x15E3F4F0)
-#define ENGINECHECKER_INITENGINECHECKFLAGS_OFFSET UNITYSDK_OFFSET(0x15E3F590)
-#define ENGINECHECKER_SET_BASEOBJECTCHECKLEVEL_OFFSET UNITYSDK_OFFSET(0x15E3F500)
-#define ENGINECHECKER__CCTOR_OFFSET UNITYSDK_OFFSET(0x15E3F660)
-#define ENGINECHECKER__CTOR_OFFSET UNITYSDK_OFFSET(0x15E3F650)
+#define ENGINECHECKER_GET_BASEOBJECTCHECKLEVEL_OFFSET UNITYSDK_OFFSET(0x19F545C0)
+#define ENGINECHECKER_INITENGINECHECKFLAGS_OFFSET UNITYSDK_OFFSET(0x19F54660)
+#define ENGINECHECKER_SET_BASEOBJECTCHECKLEVEL_OFFSET UNITYSDK_OFFSET(0x19F545D0)
+#define ENGINECHECKER__CCTOR_OFFSET UNITYSDK_OFFSET(0x19F54730)
+#define ENGINECHECKER__CTOR_OFFSET UNITYSDK_OFFSET(0x19F54720)
 
-inline static constexpr unsigned int EngineChecker_TypeDefinitionIndex = 89326;
+inline static constexpr unsigned int EngineChecker_TypeDefinitionIndex = 66175;
 
 class EngineChecker : public ::System::Object
 {
 public:
 	static ::EngineChecker_CheckLevel* StaticGet_s_LastSetLevel()
 	{
-		return (::EngineChecker_CheckLevel*)Il2CppClass::FromTypeDefinitionIndex(EngineChecker_TypeDefinitionIndex)->GetStaticField(0x13780);
+		return (::EngineChecker_CheckLevel*)Il2CppClass::FromTypeDefinitionIndex(EngineChecker_TypeDefinitionIndex)->GetStaticField(0x13A40);
 	}
 
 	::System::Void _ctor()

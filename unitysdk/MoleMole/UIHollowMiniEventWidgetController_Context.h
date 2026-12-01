@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class NCJABLONOJL;
+class FAJOJFKANFD;
 namespace MoleMole::Config { class HollowPopInteractInfo; }
 
-#define MOLEMOLE_UIHOLLOWMINIEVENTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17C38840)
+#define MOLEMOLE_UIHOLLOWMINIEVENTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18814280)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMiniEventWidgetController_Context_TypeDefinitionIndex = 78181;
+	inline static constexpr unsigned int UIHollowMiniEventWidgetController_Context_TypeDefinitionIndex = 67679;
 
 	class UIHollowMiniEventWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::NCJABLONOJL* PopInteractNetInfo; // 0x28
+		::FAJOJFKANFD* PopInteractNetInfo; // 0x28
 		::MoleMole::Config::HollowPopInteractInfo* PopInteractAssetInfo; // 0x30
 
 		::System::Void _ctor()

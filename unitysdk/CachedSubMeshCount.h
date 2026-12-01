@@ -7,11 +7,11 @@ namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class SkinnedMeshRenderer; }
 
-#define CACHEDSUBMESHCOUNT_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x8B0130)
-#define CACHEDSUBMESHCOUNT_RESET_OFFSET UNITYSDK_OFFSET(0x8B0150)
-#define CACHEDSUBMESHCOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x8B0140)
+#define CACHEDSUBMESHCOUNT_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x92D980)
+#define CACHEDSUBMESHCOUNT_RESET_OFFSET UNITYSDK_OFFSET(0x92D9A0)
+#define CACHEDSUBMESHCOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x92D990)
 
-inline static constexpr unsigned int CachedSubMeshCount_TypeDefinitionIndex = 27079;
+inline static constexpr unsigned int CachedSubMeshCount_TypeDefinitionIndex = 27782;
 
 struct alignas(8) CachedSubMeshCount
 {

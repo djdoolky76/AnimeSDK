@@ -24,56 +24,57 @@ namespace UnityEngine::Rendering::Universal { class WaterInteractiveObject; }
 namespace UnityEngine::Rendering::Universal::Internal { class WaterInteractionPass_GlobalHistoryBufferDatas; }
 namespace UnityEngine::Rendering::Universal::Internal { class WaterInteractionPass_WaterDepthHistoryBuffer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_ALLOCATERESOURCE_OFFSET UNITYSDK_OFFSET(0x1D8CBF20)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_CHECKALLOCATETEXTURE_OFFSET UNITYSDK_OFFSET(0x1D8D2180)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1D8D2030)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1D8D20F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_CLEARRENDERTEXTURE_OFFSET UNITYSDK_OFFSET(0x1D8CC2E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_DRAWINTERACTIVEOBJECTTODEPTH_OFFSET UNITYSDK_OFFSET(0x1D8CC4E0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1D8CCAE0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_MARKDEPTHTEXTUREDIRTY_OFFSET UNITYSDK_OFFSET(0x1D8CBC70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_RESETHEIGHTMAPINDEX_OFFSET UNITYSDK_OFFSET(0x1D8CBE50)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1D8CC480)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8D2630)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8CBCF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_ALLOCATERESOURCE_OFFSET UNITYSDK_OFFSET(0x1ED3C440)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_CHECKALLOCATETEXTURE_OFFSET UNITYSDK_OFFSET(0x1ED426E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1ED42540)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1ED42630)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_CLEARRENDERTEXTURE_OFFSET UNITYSDK_OFFSET(0x1ED3C7F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_DRAWINTERACTIVEOBJECTTODEPTH_OFFSET UNITYSDK_OFFSET(0x1ED3C9F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1ED3CFF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_MARKDEPTHTEXTUREDIRTY_OFFSET UNITYSDK_OFFSET(0x1ED3C190)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_RESETHEIGHTMAPINDEX_OFFSET UNITYSDK_OFFSET(0x1ED3C370)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1ED3C990)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED42B90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_WATERINTERACTIONPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED3C210)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int WaterInteractionPass_TypeDefinitionIndex = 26634;
+	inline static constexpr unsigned int WaterInteractionPass_TypeDefinitionIndex = 27583;
 
 	class WaterInteractionPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
 		static ::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>** StaticGet_WaterInteractionDebug()
 		{
-			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(WaterInteractionPass_TypeDefinitionIndex)->GetStaticField(0x249C0);
+			return (::UnityEngine::NAPRenderPipeline0::ConsoleVariableT_1<::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(WaterInteractionPass_TypeDefinitionIndex)->GetStaticField(0x25DB0);
 		}
 		static ::System::Boolean* StaticGet_s_DepthTextureDirty()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(WaterInteractionPass_TypeDefinitionIndex)->GetStaticField(0x7310);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(WaterInteractionPass_TypeDefinitionIndex)->GetStaticField(0x7950);
 		}
 		// static const ::System::Int32 WaterInteractKernelID = 0x0; // 0x0
 		// static const ::System::Int32 InitWaterHeightKernelID = 0x1; // 0x0
-		::UnityEngine::RenderTexture* m_WaterInteractionObjectDepthTexture; // 0xA8
-		::UnityEngine::RenderTexture* m_DynamicDepthTexture; // 0xB0
-		::UnityEngine::RenderTexture* m_TempWaterHeightMap; // 0xB8
-		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xC0
-		::UnityEngine::MaterialPropertyBlock* staticObjectProperty; // 0xC8
-		::System::String* m_ProfilerTag; // 0xD0
+		::UnityEngine::RenderTexture* m_PrePreviousWaterHeightMap; // 0xA8
+		::UnityEngine::RenderTexture* m_WaterInteractionObjectDepthTexture; // 0xB0
+		::UnityEngine::RenderTexture* m_StaticDepthTexture; // 0xB8
+		::UnityEngine::MaterialPropertyBlock* staticObjectProperty; // 0xC0
+		::UnityEngine::Rendering::Universal::Internal::WaterInteractionPass_WaterDepthHistoryBuffer* m_DepthHistory; // 0xC8
+		::UnityEngine::Rendering::Universal::Internal::WaterInteractionPass_GlobalHistoryBufferDatas* m_HistoryBufferDatas; // 0xD0
 		::UnityEngine::MaterialPropertyBlock* dynamicObjectProperty; // 0xD8
-		::UnityEngine::RenderTexture* m_CurrentWaterHeightMap; // 0xE0
-		::UnityEngine::ComputeShader* m_SetupWaterHeightCS; // 0xE8
-		::UnityEngine::Rendering::Universal::Internal::WaterInteractionPass_WaterDepthHistoryBuffer* m_DepthHistory; // 0xF0
-		::UnityEngine::RenderTexture* m_PrePreviousWaterHeightMap; // 0xF8
-		::UnityEngine::RenderTexture* m_StaticDepthTexture; // 0x100
+		::UnityEngine::RenderTexture* m_DynamicDepthTexture; // 0xE0
+		::System::String* m_ProfilerTag; // 0xE8
+		::UnityEngine::RenderTexture* m_CurrentWaterHeightMap; // 0xF0
+		::UnityEngine::ComputeShader* m_SetupWaterHeightCS; // 0xF8
+		::UnityEngine::RenderTexture* m_TempWaterHeightMap; // 0x100
 		::UnityEngine::ComputeShader* m_WaterInteractCS; // 0x108
-		::UnityEngine::Rendering::Universal::Internal::WaterInteractionPass_GlobalHistoryBufferDatas* m_HistoryBufferDatas; // 0x110
-		::UnityEngine::RenderTexture* m_PreviousWaterHeightMap; // 0x118
-		::System::Int32 m_InteractionTextureSize; // 0x120
-		::System::Single m_TimeUpdate; // 0x124
-		::System::Boolean m_IsFirstFrame; // 0x128
-		::System::Boolean bAllocated; // 0x129
-		::System::Boolean m_StaticBoundaryInitialized; // 0x12A
+		::UnityEngine::RenderTexture* m_PreviousWaterHeightMap; // 0x110
+		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0x118
+		::System::Boolean m_IsFirstFrame; // 0x120
+		::System::Boolean m_StaticBoundaryInitialized; // 0x121
+		::System::Boolean bAllocated; // 0x122
+		::System::Byte _padding0[0x1];
+		::System::Int32 m_InteractionTextureSize; // 0x124
+		::System::Single m_TimeUpdate; // 0x128
 
 		::System::Void _ctor(::System::String* profilerTag, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::NAPRenderPipeline0::RenderPassEvent>* renderPassEventConfig, ::UnityEngine::ComputeShader* waterInteractCS, ::UnityEngine::ComputeShader* setupWaterHeightCS)
 		{

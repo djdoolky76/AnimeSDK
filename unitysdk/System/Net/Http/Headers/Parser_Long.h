@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SYSTEM_NET_HTTP_HEADERS_PARSER_LONG_TRYPARSE_OFFSET UNITYSDK_OFFSET(0x1EAE97F0)
+#define SYSTEM_NET_HTTP_HEADERS_PARSER_LONG_TRYPARSE_OFFSET UNITYSDK_OFFSET(0x201EC110)
 
 namespace System::Net::Http::Headers
 {
-	inline static constexpr unsigned int Parser_Long_TypeDefinitionIndex = 26104;
+	inline static constexpr unsigned int Parser_Long_TypeDefinitionIndex = 26930;
 
 	class Parser_Long : public ::System::Object
 	{

@@ -6,12 +6,12 @@ namespace MoleMole::Config { class ConfigHighLightAirCombatCamera; }
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBATCAMERA___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA2CC70)
-#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBATCAMERA___C__DISPLAYCLASS4_0__RELOADFROMFILE_B__0_OFFSET UNITYSDK_OFFSET(0x1BA2CC80)
+#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBATCAMERA___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4D7310)
+#define MOLEMOLE_CONFIG_CONFIGHIGHLIGHTAIRCOMBATCAMERA___C__DISPLAYCLASS4_0__RELOADFROMFILE_B__0_OFFSET UNITYSDK_OFFSET(0x1D4D7320)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHighLightAirCombatCamera___c__DisplayClass4_0_TypeDefinitionIndex = 38575;
+	inline static constexpr unsigned int ConfigHighLightAirCombatCamera___c__DisplayClass4_0_TypeDefinitionIndex = 82506;
 
 	class ConfigHighLightAirCombatCamera___c__DisplayClass4_0 : public ::System::Object
 	{

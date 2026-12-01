@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int CNPayTradeType_TypeDefinitionIndex = 19361;
+	inline static constexpr unsigned int CNPayTradeType_TypeDefinitionIndex = 19934;
 
 	enum class CNPayTradeType : ::System::Int32
 	{

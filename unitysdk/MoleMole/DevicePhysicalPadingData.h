@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_DEVICEPHYSICALPADINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B94AF10)
+#define MOLEMOLE_DEVICEPHYSICALPADINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1899F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int DevicePhysicalPadingData_TypeDefinitionIndex = 59951;
+	inline static constexpr unsigned int DevicePhysicalPadingData_TypeDefinitionIndex = 52454;
 
 	class DevicePhysicalPadingData : public ::System::Object
 	{

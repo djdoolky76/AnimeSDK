@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKListModel_1_TypeDefinitionIndex = 35375;
+	inline static constexpr unsigned int MiHoYoSDKListModel_1_TypeDefinitionIndex = 36283;
 
 	template <typename T>
 	class MiHoYoSDKListModel_1 : public ::System::Object

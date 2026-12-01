@@ -4,7 +4,7 @@
 
 namespace ToolBuddy::Pooling::Collections
 {
-	inline static constexpr unsigned int SubArray_1_TypeDefinitionIndex = 26127;
+	inline static constexpr unsigned int SubArray_1_TypeDefinitionIndex = 26953;
 
 	template <typename T>
 	struct alignas(8) SubArray_1

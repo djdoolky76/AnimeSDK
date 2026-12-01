@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class PKMJPMFCNBK;
+class LNPHFPJPOHO;
 namespace MoleMole::Config { class AnimatorStateTimeSegment; }
 namespace MoleMole::Config { class AnimatorZone; }
 namespace System { class String; }
 
-#define NPCCROWD_ANIMATION_ANIMATORZONESEGMENTWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xE11AC80)
+#define NPCCROWD_ANIMATION_ANIMATORZONESEGMENTWRAP__CTOR_OFFSET UNITYSDK_OFFSET(0xFC0E6A0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimatorZoneSegmentWrap_TypeDefinitionIndex = 80199;
+	inline static constexpr unsigned int AnimatorZoneSegmentWrap_TypeDefinitionIndex = 51080;
 
 	class AnimatorZoneSegmentWrap : public ::System::Object
 	{
 	public:
-		::PKMJPMFCNBK* zoneInfo; // 0x10
+		::MoleMole::Config::AnimatorZone* zone; // 0x10
 		::MoleMole::Config::AnimatorStateTimeSegment* segment; // 0x18
-		::MoleMole::Config::AnimatorZone* zone; // 0x20
+		::LNPHFPJPOHO* zoneInfo; // 0x20
 
 		::System::Void _ctor(::MoleMole::Config::AnimatorZone* zone, ::MoleMole::Config::AnimatorStateTimeSegment* segment, ::System::String* key)
 		{

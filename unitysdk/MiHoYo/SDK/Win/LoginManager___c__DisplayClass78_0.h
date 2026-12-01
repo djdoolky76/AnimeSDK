@@ -10,23 +10,23 @@ namespace MiHoYo::SDK::Win { class LoginManager; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS78_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CAF6000)
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS78_0__REQUESTLOGINBYAUTHTICKET_B__0_OFFSET UNITYSDK_OFFSET(0x1CAF6010)
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS78_0__REQUESTLOGINBYAUTHTICKET_G__SUCCESSCALLBACK_1_OFFSET UNITYSDK_OFFSET(0x1CAF7D80)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS78_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E120DE0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS78_0__REQUESTLOGINBYAUTHTICKET_B__0_OFFSET UNITYSDK_OFFSET(0x1E120DF0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS78_0__REQUESTLOGINBYAUTHTICKET_G__SUCCESSCALLBACK_1_OFFSET UNITYSDK_OFFSET(0x1E122B60)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass78_0_TypeDefinitionIndex = 20748;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass78_0_TypeDefinitionIndex = 21342;
 
 	class LoginManager___c__DisplayClass78_0 : public ::System::Object
 	{
 	public:
-		::System::String* traceId; // 0x10
+		::MiHoYo::SDK::Win::LoginManager* __4__this; // 0x10
 		::System::Action_1<::MiHoYo::SDK::CallbackModel_1<::MiHoYo::SDK::AccountModel*>*>* callback; // 0x18
-		::MiHoYo::SDK::JSONObject* reportBody; // 0x20
+		::System::String* authTicket; // 0x20
 		::System::String* loginType; // 0x28
-		::MiHoYo::SDK::Win::LoginManager* __4__this; // 0x30
-		::System::String* authTicket; // 0x38
+		::System::String* traceId; // 0x30
+		::MiHoYo::SDK::JSONObject* reportBody; // 0x38
 
 		::System::Void _ctor()
 		{

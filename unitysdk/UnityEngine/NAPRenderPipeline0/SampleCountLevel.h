@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SampleCountLevel_TypeDefinitionIndex = 5825;
+	inline static constexpr unsigned int SampleCountLevel_TypeDefinitionIndex = 5828;
 
 	enum class SampleCountLevel : ::System::Int32
 	{

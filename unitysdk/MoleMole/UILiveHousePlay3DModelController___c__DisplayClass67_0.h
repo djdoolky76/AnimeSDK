@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UILiveHousePlay3DModelController; }
 
-#define MOLEMOLE_UILIVEHOUSEPLAY3DMODELCONTROLLER___C__DISPLAYCLASS67_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14C8C750)
-#define MOLEMOLE_UILIVEHOUSEPLAY3DMODELCONTROLLER___C__DISPLAYCLASS67_0__PLAYEMOJI_B__0_OFFSET UNITYSDK_OFFSET(0x14C8C760)
+#define MOLEMOLE_UILIVEHOUSEPLAY3DMODELCONTROLLER___C__DISPLAYCLASS67_0__CTOR_OFFSET UNITYSDK_OFFSET(0x157E3A00)
+#define MOLEMOLE_UILIVEHOUSEPLAY3DMODELCONTROLLER___C__DISPLAYCLASS67_0__PLAYEMOJI_B__0_OFFSET UNITYSDK_OFFSET(0x157E3A10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILiveHousePlay3DModelController___c__DisplayClass67_0_TypeDefinitionIndex = 46549;
+	inline static constexpr unsigned int UILiveHousePlay3DModelController___c__DisplayClass67_0_TypeDefinitionIndex = 88558;
 
 	class UILiveHousePlay3DModelController___c__DisplayClass67_0 : public ::System::Object
 	{

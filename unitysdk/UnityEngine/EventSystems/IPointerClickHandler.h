@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int IPointerClickHandler_TypeDefinitionIndex = 18523;
+	inline static constexpr unsigned int IPointerClickHandler_TypeDefinitionIndex = 19095;
 
 	class IPointerClickHandler
 	{

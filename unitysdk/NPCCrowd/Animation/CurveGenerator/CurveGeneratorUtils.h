@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation::CurveGenerator
 {
-	inline static constexpr unsigned int CurveGeneratorUtils_TypeDefinitionIndex = 82699;
+	inline static constexpr unsigned int CurveGeneratorUtils_TypeDefinitionIndex = 46142;
 
 	class CurveGeneratorUtils : public ::System::Object
 	{

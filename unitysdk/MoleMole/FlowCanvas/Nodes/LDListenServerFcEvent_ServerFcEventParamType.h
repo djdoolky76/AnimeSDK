@@ -3,11 +3,11 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDListenServerFcEvent_ServerFcEventParamType_TypeDefinitionIndex = 51537;
+	inline static constexpr unsigned int LDListenServerFcEvent_ServerFcEventParamType_TypeDefinitionIndex = 92174;
 
 	enum class LDListenServerFcEvent_ServerFcEventParamType : ::System::Int32
 	{
-		String = 0,
 		Int = 1,
+		String = 0,
 	};
 }

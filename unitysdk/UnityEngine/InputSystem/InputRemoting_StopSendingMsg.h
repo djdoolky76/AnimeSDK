@@ -4,11 +4,11 @@
 
 namespace UnityEngine::InputSystem { class InputRemoting; }
 
-#define UNITYENGINE_INPUTSYSTEM_INPUTREMOTING_STOPSENDINGMSG_PROCESS_OFFSET UNITYSDK_OFFSET(0x1FBFAAB0)
+#define UNITYENGINE_INPUTSYSTEM_INPUTREMOTING_STOPSENDINGMSG_PROCESS_OFFSET UNITYSDK_OFFSET(0x2133DED0)
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputRemoting_StopSendingMsg_TypeDefinitionIndex = 31719;
+	inline static constexpr unsigned int InputRemoting_StopSendingMsg_TypeDefinitionIndex = 32627;
 
 	class InputRemoting_StopSendingMsg : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELFRIENDLISTPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D847C00)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELFRIENDLISTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D847C10)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELFRIENDLISTPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1EF10A80)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELFRIENDLISTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF10A90)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelFriendListParams_TypeDefinitionIndex = 19909;
+	inline static constexpr unsigned int HoYoChannelFriendListParams_TypeDefinitionIndex = 20475;
 
 	class HoYoChannelFriendListParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{

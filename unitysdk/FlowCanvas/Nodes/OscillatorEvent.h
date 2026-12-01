@@ -6,24 +6,24 @@ namespace FlowCanvas { class FlowOutput; }
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define FLOWCANVAS_NODES_OSCILLATOREVENT_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x1F2F9590)
-#define FLOWCANVAS_NODES_OSCILLATOREVENT_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1F2F94E0)
-#define FLOWCANVAS_NODES_OSCILLATOREVENT_UPDATE_OFFSET UNITYSDK_OFFSET(0x1F2F95A0)
-#define FLOWCANVAS_NODES_OSCILLATOREVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F9340)
-#define FLOWCANVAS_NODES_OSCILLATOREVENT__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x1F2F96D0)
+#define FLOWCANVAS_NODES_OSCILLATOREVENT_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x209E41E0)
+#define FLOWCANVAS_NODES_OSCILLATOREVENT_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x209E4130)
+#define FLOWCANVAS_NODES_OSCILLATOREVENT_UPDATE_OFFSET UNITYSDK_OFFSET(0x209E41F0)
+#define FLOWCANVAS_NODES_OSCILLATOREVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x209E3F90)
+#define FLOWCANVAS_NODES_OSCILLATOREVENT__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x209E4320)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int OscillatorEvent_TypeDefinitionIndex = 29936;
+	inline static constexpr unsigned int OscillatorEvent_TypeDefinitionIndex = 30335;
 
 	class OscillatorEvent : public ::FlowCanvas::Nodes::EventNode
 	{
 	public:
 		::FlowCanvas::FlowOutput* low; // 0xA8
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::AnimationCurve*>* curve; // 0xB0
-		::FlowCanvas::FlowOutput* hi; // 0xB8
-		::System::Single value; // 0xC0
-		::System::Single time; // 0xC4
+		::FlowCanvas::FlowOutput* hi; // 0xB0
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::AnimationCurve*>* curve; // 0xB8
+		::System::Single time; // 0xC0
+		::System::Single value; // 0xC4
 
 		::System::Void _ctor()
 		{

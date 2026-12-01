@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_YOROZUYACUBEGRIDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x120A8310)
+#define MOLEMOLE_YOROZUYACUBEGRIDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x12DCEA40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int YorozuyaCubeGridData_TypeDefinitionIndex = 76314;
+	inline static constexpr unsigned int YorozuyaCubeGridData_TypeDefinitionIndex = 70792;
 
 	class YorozuyaCubeGridData : public ::System::Object
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZENKOVBATTLEINFOTIPSWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1671A070)
+#define MOLEMOLE_UIZENKOVBATTLEINFOTIPSWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14FB6290)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovBattleInfoTipsWidgetController_Context_TypeDefinitionIndex = 40792;
+	inline static constexpr unsigned int UIZenkovBattleInfoTipsWidgetController_Context_TypeDefinitionIndex = 51565;
 
 	class UIZenkovBattleInfoTipsWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

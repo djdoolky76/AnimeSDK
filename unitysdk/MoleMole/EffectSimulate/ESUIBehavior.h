@@ -5,13 +5,13 @@
 namespace MoleMole::EffectSimulate { class NESUIDataCache; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR_MLOKIDFFEPH_OFFSET UNITYSDK_OFFSET(0x118FFB90)
-#define MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR_PKOOKCIHDHF_OFFSET UNITYSDK_OFFSET(0x118FF990)
-#define MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x118FFB20)
+#define MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR_AOGLMMAELAJ_OFFSET UNITYSDK_OFFSET(0x16E3EF10)
+#define MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR_HFJGHOBBBBN_OFFSET UNITYSDK_OFFSET(0x16E3ED10)
+#define MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x16E3EEA0)
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int ESUIBehavior_TypeDefinitionIndex = 85372;
+	inline static constexpr unsigned int ESUIBehavior_TypeDefinitionIndex = 96097;
 
 	class ESUIBehavior : public ::MoleMole::EffectSimulate::ESLoopable
 	{
@@ -24,14 +24,14 @@ namespace MoleMole::EffectSimulate
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR__CTOR_OFFSET))(this);
 		}
 
-		::System::Void PKOOKCIHDHF(::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::System::Void HFJGHOBBBBN(::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR_PKOOKCIHDHF_OFFSET))(this, NJOAJLDJCCJ);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR_HFJGHOBBBBN_OFFSET))(this, GMMOMGHMCJI);
 		}
 
-		::System::Void MLOKIDFFEPH(::UnityEngine::GameObject* MIALFKCCCPI)
+		::System::Void AOGLMMAELAJ(::UnityEngine::GameObject* JHCNJMPAMGC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR_MLOKIDFFEPH_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_EFFECTSIMULATE_ESUIBEHAVIOR_AOGLMMAELAJ_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

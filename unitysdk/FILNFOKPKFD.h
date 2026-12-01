@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DPLAAAHPODL.h"
+
+class BCELJLLOAFK;
+class HHNMCKBIJAE;
+class MFGAHCEBGLE;
+class NPMDJLIFFLE;
+
+#define FILNFOKPKFD_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x17ECF010)
+#define FILNFOKPKFD_LNGEAACMLEP_OFFSET UNITYSDK_OFFSET(0x17ECEB70)
+#define FILNFOKPKFD__CTOR_OFFSET UNITYSDK_OFFSET(0x17ECF000)
+
+inline static constexpr unsigned int FILNFOKPKFD_TypeDefinitionIndex = 81034;
+
+class FILNFOKPKFD : public ::DPLAAAHPODL
+{
+public:
+	::BCELJLLOAFK* KFHBLOFJJML; // 0x28
+	::MFGAHCEBGLE* HOFLIEMOGGP; // 0x30
+	::HHNMCKBIJAE* ANEIHPLJDAH; // 0x38
+	::NPMDJLIFFLE* INHJOMNBAEF; // 0x40
+	::System::Boolean KCKDHLIDPFL; // 0x48
+	::System::Byte _padding0[0x3];
+	::System::Single IHGCLBHHANP; // 0x4C
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FILNFOKPKFD__CTOR_OFFSET))(this);
+	}
+
+	::System::Void LNGEAACMLEP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FILNFOKPKFD_LNGEAACMLEP_OFFSET))(this);
+	}
+
+	::System::Void KBMCCJFGBFI(::MFGAHCEBGLE* MHADLIAJLNE, ::HHNMCKBIJAE* JOAAFHNJDAN, ::NPMDJLIFFLE* LOJHPNADACG, ::BCELJLLOAFK* DDOLAPJDGPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::MFGAHCEBGLE*, ::HHNMCKBIJAE*, ::NPMDJLIFFLE*, ::BCELJLLOAFK*))((::PBYTE)hIl2Cpp + FILNFOKPKFD_KBMCCJFGBFI_OFFSET))(this, MHADLIAJLNE, JOAAFHNJDAN, LOJHPNADACG, DDOLAPJDGPB);
+	}
+};

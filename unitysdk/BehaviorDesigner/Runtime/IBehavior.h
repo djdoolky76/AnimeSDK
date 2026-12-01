@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int IBehavior_TypeDefinitionIndex = 33425;
+	inline static constexpr unsigned int IBehavior_TypeDefinitionIndex = 34333;
 
 	class IBehavior
 	{

@@ -5,8 +5,8 @@
 
 namespace System::Threading { class Timer; }
 
-#define SYSTEM_THREADING_TASKS_TASK_DELAYPROMISE_COMPLETE_OFFSET UNITYSDK_OFFSET(0x1C8C0F00)
-#define SYSTEM_THREADING_TASKS_TASK_DELAYPROMISE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C8C0DD0)
+#define SYSTEM_THREADING_TASKS_TASK_DELAYPROMISE_COMPLETE_OFFSET UNITYSDK_OFFSET(0x1DE95FB0)
+#define SYSTEM_THREADING_TASKS_TASK_DELAYPROMISE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE95E80)
 
 namespace System::Threading::Tasks
 {
@@ -16,8 +16,8 @@ namespace System::Threading::Tasks
 	{
 	public:
 		::System::Threading::CancellationTokenRegistration Registration; // 0x50
-		::System::Threading::CancellationToken Token; // 0x68
-		::System::Threading::Timer* Timer; // 0x70
+		::System::Threading::Timer* Timer; // 0x68
+		::System::Threading::CancellationToken Token; // 0x70
 
 		::System::Void _ctor(::System::Threading::CancellationToken token)
 		{

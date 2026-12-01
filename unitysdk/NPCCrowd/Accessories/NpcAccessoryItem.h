@@ -8,12 +8,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYITEM_GET_ISMIX_OFFSET UNITYSDK_OFFSET(0x114C03B0)
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x114C0400)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYITEM_GET_ISMIX_OFFSET UNITYSDK_OFFSET(0xC9262A0)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYITEM__CTOR_OFFSET UNITYSDK_OFFSET(0xC9262F0)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NpcAccessoryItem_TypeDefinitionIndex = 68480;
+	inline static constexpr unsigned int NpcAccessoryItem_TypeDefinitionIndex = 75722;
 
 	class NpcAccessoryItem : public ::System::Object
 	{

@@ -5,11 +5,11 @@
 namespace MoleMole::Config { class FootPrintConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_FOOTPRINTCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0xFACDD50)
+#define MOLEMOLE_CONFIG_FOOTPRINTCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x125BE3B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int FootPrintConfigs_TypeDefinitionIndex = 72072;
+	inline static constexpr unsigned int FootPrintConfigs_TypeDefinitionIndex = 80738;
 
 	class FootPrintConfigs : public ::Foundation::MihoyoSerializedScriptableObject
 	{

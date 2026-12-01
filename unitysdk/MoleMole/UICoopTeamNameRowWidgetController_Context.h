@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class FBHPDPBIGPK;
-class JDAPCJLHKIO;
+class ANBNOOBJMOD;
+class GHFKIDECCBL;
 
-#define MOLEMOLE_UICOOPTEAMNAMEROWWIDGETCONTROLLER_CONTEXT_GET_BRIEFINFO_OFFSET UNITYSDK_OFFSET(0x191A6DA0)
-#define MOLEMOLE_UICOOPTEAMNAMEROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x191A6E80)
+#define MOLEMOLE_UICOOPTEAMNAMEROWWIDGETCONTROLLER_CONTEXT_GET_BRIEFINFO_OFFSET UNITYSDK_OFFSET(0x1B24EE50)
+#define MOLEMOLE_UICOOPTEAMNAMEROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B24EF30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopTeamNameRowWidgetController_Context_TypeDefinitionIndex = 85566;
+	inline static constexpr unsigned int UICoopTeamNameRowWidgetController_Context_TypeDefinitionIndex = 72035;
 
 	class UICoopTeamNameRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::JDAPCJLHKIO* FightInfo; // 0x28
-		::FBHPDPBIGPK* _briefInfo; // 0x30
+		::ANBNOOBJMOD* _briefInfo; // 0x28
+		::GHFKIDECCBL* FightInfo; // 0x30
 		::System::Int32 Index; // 0x38
 
 		::System::Void _ctor()
@@ -24,9 +24,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICOOPTEAMNAMEROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET))(this);
 		}
 
-		::FBHPDPBIGPK* get_briefInfo()
+		::ANBNOOBJMOD* get_briefInfo()
 		{
-			return ((::FBHPDPBIGPK*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICOOPTEAMNAMEROWWIDGETCONTROLLER_CONTEXT_GET_BRIEFINFO_OFFSET))(this);
+			return ((::ANBNOOBJMOD*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UICOOPTEAMNAMEROWWIDGETCONTROLLER_CONTEXT_GET_BRIEFINFO_OFFSET))(this);
 		}
 	};
 }

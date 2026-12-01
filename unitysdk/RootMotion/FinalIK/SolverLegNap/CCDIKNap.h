@@ -6,20 +6,20 @@
 namespace RootMotion::FinalIK::SolverLegNap { class BoneChain; }
 namespace UnityEngine { class Transform; }
 
-#define ROOTMOTION_FINALIK_SOLVERLEGNAP_CCDIKNAP_SOLVECCDIK_1_OFFSET UNITYSDK_OFFSET(0x1F706B70)
-#define ROOTMOTION_FINALIK_SOLVERLEGNAP_CCDIKNAP_SOLVECCDIK_OFFSET UNITYSDK_OFFSET(0x1F706A20)
-#define ROOTMOTION_FINALIK_SOLVERLEGNAP_CCDIKNAP__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F707050)
+#define ROOTMOTION_FINALIK_SOLVERLEGNAP_CCDIKNAP_SOLVECCDIK_1_OFFSET UNITYSDK_OFFSET(0x20E150C0)
+#define ROOTMOTION_FINALIK_SOLVERLEGNAP_CCDIKNAP_SOLVECCDIK_OFFSET UNITYSDK_OFFSET(0x20E14F70)
+#define ROOTMOTION_FINALIK_SOLVERLEGNAP_CCDIKNAP__CCTOR_OFFSET UNITYSDK_OFFSET(0x20E155A0)
 
 namespace RootMotion::FinalIK::SolverLegNap
 {
-	inline static constexpr unsigned int CCDIKNap_TypeDefinitionIndex = 36924;
+	inline static constexpr unsigned int CCDIKNap_TypeDefinitionIndex = 37834;
 
 	class CCDIKNap : public ::System::Object
 	{
 	public:
 		static ::RootMotion::FinalIK::SolverLegNap::BoneChain** StaticGet__boneChian()
 		{
-			return (::RootMotion::FinalIK::SolverLegNap::BoneChain**)Il2CppClass::FromTypeDefinitionIndex(CCDIKNap_TypeDefinitionIndex)->GetStaticField(0x2BBD0);
+			return (::RootMotion::FinalIK::SolverLegNap::BoneChain**)Il2CppClass::FromTypeDefinitionIndex(CCDIKNap_TypeDefinitionIndex)->GetStaticField(0x2CFB0);
 		}
 
 		static ::System::Void _cctor()

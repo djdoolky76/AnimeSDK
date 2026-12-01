@@ -4,11 +4,11 @@
 #include "unitysdk/MoleMole/Config/ConfigCircularSector3D.h"
 #include "unitysdk/MoleMole/Config/ConfigPhotoQuestAreaAnchor.h"
 
-#define MOLEMOLE_CONFIG_CONFIGPHOTOQUESTAREA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6CC4E0)
+#define MOLEMOLE_CONFIG_CONFIGPHOTOQUESTAREA__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA41810)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPhotoQuestArea_TypeDefinitionIndex = 69918;
+	inline static constexpr unsigned int ConfigPhotoQuestArea_TypeDefinitionIndex = 66227;
 
 	class ConfigPhotoQuestArea : public ::Foundation::MihoyoSerializedScriptableObject
 	{

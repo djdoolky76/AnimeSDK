@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/_PrivateImplementationDetails__4B59ACEE505EAD72___StaticArrayInitTypeSize_12.h"
 
-inline static constexpr unsigned int _PrivateImplementationDetails__4B59ACEE505EAD72_TypeDefinitionIndex = 37928;
+inline static constexpr unsigned int _PrivateImplementationDetails__4B59ACEE505EAD72_TypeDefinitionIndex = 38846;
 
 class _PrivateImplementationDetails__4B59ACEE505EAD72 : public ::System::Object
 {

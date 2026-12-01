@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_COMICSCREENINFO_ANIMINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1ACFC0)
+#define MOLEMOLE_COMICSCREENINFO_ANIMINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x20891770)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicScreenInfo_AnimInfo_TypeDefinitionIndex = 32208;
+	inline static constexpr unsigned int ComicScreenInfo_AnimInfo_TypeDefinitionIndex = 33116;
 
 	class ComicScreenInfo_AnimInfo : public ::System::Object
 	{

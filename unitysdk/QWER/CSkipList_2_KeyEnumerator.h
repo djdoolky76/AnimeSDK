@@ -4,7 +4,7 @@
 
 namespace QWER
 {
-	inline static constexpr unsigned int CSkipList_2_KeyEnumerator_TypeDefinitionIndex = 9130;
+	inline static constexpr unsigned int CSkipList_2_KeyEnumerator_TypeDefinitionIndex = 9154;
 
 	template <typename T1, typename T2>
 	class CSkipList_2_KeyEnumerator : public ::System::Object

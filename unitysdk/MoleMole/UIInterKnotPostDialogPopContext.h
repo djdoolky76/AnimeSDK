@@ -3,27 +3,26 @@
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 #include "unitysdk/MoleMole/UIInterKnotPostDialogPopContext_EOpenMode.h"
 
-class GLAHOCGCKCF;
-class PHECEIPKGFA;
+class HHKKFMGBINL;
+class PEEDIPHLOMG;
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIINTERKNOTPOSTDIALOGPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x175F7E50)
+#define MOLEMOLE_UIINTERKNOTPOSTDIALOGPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18820800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotPostDialogPopContext_TypeDefinitionIndex = 60625;
+	inline static constexpr unsigned int UIInterKnotPostDialogPopContext_TypeDefinitionIndex = 56598;
 
 	class UIInterKnotPostDialogPopContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action* OnHide; // 0x28
-		::System::String* from; // 0x30
-		::PHECEIPKGFA* PostData; // 0x38
-		::GLAHOCGCKCF* FansChangeInfo; // 0x40
-		::System::Boolean ClientPost; // 0x48
-		::System::Byte _padding0[0x3];
-		::MoleMole::UIInterKnotPostDialogPopContext_EOpenMode OpenMode; // 0x4C
+		::PEEDIPHLOMG* FansChangeInfo; // 0x28
+		::System::Action* OnHide; // 0x30
+		::System::String* from; // 0x38
+		::HHKKFMGBINL* PostData; // 0x40
+		::MoleMole::UIInterKnotPostDialogPopContext_EOpenMode OpenMode; // 0x48
+		::System::Boolean ClientPost; // 0x4C
 
 		::System::Void _ctor()
 		{

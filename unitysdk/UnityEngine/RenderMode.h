@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RenderMode_TypeDefinitionIndex = 17962;
+	inline static constexpr unsigned int RenderMode_TypeDefinitionIndex = 18399;
 
 	enum class RenderMode : ::System::Int32
 	{

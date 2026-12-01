@@ -6,12 +6,12 @@ namespace ZenFulcrum::EmbeddedBrowser { class Browser; }
 namespace ZenFulcrum::EmbeddedBrowser { class JSONNode; }
 namespace ZenFulcrum::EmbeddedBrowser { template <typename T> class Promise_1; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS219_0__CTOR_OFFSET UNITYSDK_OFFSET(0x200452C0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS219_0__EVALJSDIRECTLY_B__0_OFFSET UNITYSDK_OFFSET(0x200452D0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS219_0__CTOR_OFFSET UNITYSDK_OFFSET(0x217BE0E0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS219_0__EVALJSDIRECTLY_B__0_OFFSET UNITYSDK_OFFSET(0x217BE0F0)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Browser___c__DisplayClass219_0_TypeDefinitionIndex = 32628;
+	inline static constexpr unsigned int Browser___c__DisplayClass219_0_TypeDefinitionIndex = 33536;
 
 	class Browser___c__DisplayClass219_0 : public ::System::Object
 	{

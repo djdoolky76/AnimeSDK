@@ -8,7 +8,7 @@ namespace UnityEngine { class RectTransform; }
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int LayoutRebuilder___c__DisplayClass19_0_TypeDefinitionIndex = 18415;
+	inline static constexpr unsigned int LayoutRebuilder___c__DisplayClass19_0_TypeDefinitionIndex = 18987;
 
 	struct alignas(8) LayoutRebuilder___c__DisplayClass19_0
 	{

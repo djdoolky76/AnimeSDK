@@ -5,24 +5,24 @@
 namespace MiHoYo::SDK::PC::OS::CXHandheld { class HandheldQRBindingDialog; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDQRBINDINGDIALOG___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D13AB20)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDQRBINDINGDIALOG___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1D13AB60)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDQRBINDINGDIALOG___C__SHOW_B__40_0_OFFSET UNITYSDK_OFFSET(0x1D13AB70)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDQRBINDINGDIALOG___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E6BF3F0)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDQRBINDINGDIALOG___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6BF430)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDQRBINDINGDIALOG___C__SHOW_B__40_0_OFFSET UNITYSDK_OFFSET(0x1E6BF440)
 
 namespace MiHoYo::SDK::PC::OS::CXHandheld
 {
-	inline static constexpr unsigned int HandheldQRBindingDialog___c_TypeDefinitionIndex = 20113;
+	inline static constexpr unsigned int HandheldQRBindingDialog___c_TypeDefinitionIndex = 20705;
 
 	class HandheldQRBindingDialog___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::MiHoYo::SDK::PC::OS::CXHandheld::HandheldQRBindingDialog*>** StaticGet___9__40_0()
 		{
-			return (::System::Action_1<::MiHoYo::SDK::PC::OS::CXHandheld::HandheldQRBindingDialog*>**)Il2CppClass::FromTypeDefinitionIndex(HandheldQRBindingDialog___c_TypeDefinitionIndex)->GetStaticField(0x9160);
+			return (::System::Action_1<::MiHoYo::SDK::PC::OS::CXHandheld::HandheldQRBindingDialog*>**)Il2CppClass::FromTypeDefinitionIndex(HandheldQRBindingDialog___c_TypeDefinitionIndex)->GetStaticField(0x9480);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HandheldQRBindingDialog___c_TypeDefinitionIndex)->GetStaticField(0x9168);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HandheldQRBindingDialog___c_TypeDefinitionIndex)->GetStaticField(0x9488);
 		}
 
 		static ::System::Void _cctor()

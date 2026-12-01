@@ -3,30 +3,30 @@
 #include "unitysdk/FlowCanvas/Nodes/FlowControlNode.h"
 #include "unitysdk/FlowCanvas/Flow.h"
 
-class GAHFPBIIKPP;
+class NDGCKEDJJFI;
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTSHOOTTIMELIMITTASK_CLOSE_OFFSET UNITYSDK_OFFSET(0x1623B2B0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTSHOOTTIMELIMITTASK_ONTIMELINEFINISH_OFFSET UNITYSDK_OFFSET(0x1623B3A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTSHOOTTIMELIMITTASK_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1623ADB0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTSHOOTTIMELIMITTASK_START_OFFSET UNITYSDK_OFFSET(0x1623AF50)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTSHOOTTIMELIMITTASK__CTOR_OFFSET UNITYSDK_OFFSET(0x1623B4F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTSHOOTTIMELIMITTASK_CLOSE_OFFSET UNITYSDK_OFFSET(0x1342D140)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTSHOOTTIMELIMITTASK_ONTIMELINEFINISH_OFFSET UNITYSDK_OFFSET(0x1342D230)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTSHOOTTIMELIMITTASK_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1342CC40)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTSHOOTTIMELIMITTASK_START_OFFSET UNITYSDK_OFFSET(0x1342CDE0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTSHOOTTIMELIMITTASK__CTOR_OFFSET UNITYSDK_OFFSET(0x1342D3D0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDStartShootTimeLimitTask_TypeDefinitionIndex = 73520;
+	inline static constexpr unsigned int LDStartShootTimeLimitTask_TypeDefinitionIndex = 56514;
 
 	class LDStartShootTimeLimitTask : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* _success; // 0xA8
+		::FlowCanvas::FlowOutput* _fail; // 0xA8
 		::FlowCanvas::ValueInput_1<::System::Int32>* _totalTarget; // 0xB0
 		::FlowCanvas::FlowOutput* _out; // 0xB8
-		::FlowCanvas::ValueInput_1<::System::Single>* _totalTime; // 0xC0
-		::FlowCanvas::FlowOutput* _fail; // 0xC8
-		::FlowCanvas::ValueInput_1<::System::Int32>* _rewardScore; // 0xD0
-		::GAHFPBIIKPP* _task; // 0xD8
+		::FlowCanvas::FlowOutput* _success; // 0xC0
+		::FlowCanvas::ValueInput_1<::System::Int32>* _rewardScore; // 0xC8
+		::FlowCanvas::ValueInput_1<::System::Single>* _totalTime; // 0xD0
+		::NDGCKEDJJFI* _task; // 0xD8
 
 		::System::Void _ctor()
 		{

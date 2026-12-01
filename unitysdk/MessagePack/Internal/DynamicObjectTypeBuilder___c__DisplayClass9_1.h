@@ -5,12 +5,12 @@
 namespace MessagePack::Internal { class DynamicObjectTypeBuilder_DeserializeInfo; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS9_1__BUILDDESERIALIZE_B__4_OFFSET UNITYSDK_OFFSET(0x1EA5ED50)
-#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS9_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5ED40)
+#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS9_1__BUILDDESERIALIZE_B__4_OFFSET UNITYSDK_OFFSET(0x2017F710)
+#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER___C__DISPLAYCLASS9_1__CTOR_OFFSET UNITYSDK_OFFSET(0x2017F700)
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int DynamicObjectTypeBuilder___c__DisplayClass9_1_TypeDefinitionIndex = 30635;
+	inline static constexpr unsigned int DynamicObjectTypeBuilder___c__DisplayClass9_1_TypeDefinitionIndex = 31732;
 
 	template <typename T>
 	class DynamicObjectTypeBuilder___c__DisplayClass9_1 : public ::System::Object

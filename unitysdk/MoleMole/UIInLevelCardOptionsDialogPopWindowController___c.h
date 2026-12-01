@@ -5,29 +5,29 @@
 namespace System { class Action; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIINLEVELCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A2A06A0)
-#define MOLEMOLE_UIINLEVELCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2A06E0)
-#define MOLEMOLE_UIINLEVELCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITINLEVELCARDOBJ_B__9_2_OFFSET UNITYSDK_OFFSET(0x1A2A0820)
-#define MOLEMOLE_UIINLEVELCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INIT_B__4_0_OFFSET UNITYSDK_OFFSET(0x1A2A06F0)
+#define MOLEMOLE_UIINLEVELCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1BA91790)
+#define MOLEMOLE_UIINLEVELCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA917D0)
+#define MOLEMOLE_UIINLEVELCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INITINLEVELCARDOBJ_B__9_2_OFFSET UNITYSDK_OFFSET(0x1BA91910)
+#define MOLEMOLE_UIINLEVELCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__INIT_B__4_0_OFFSET UNITYSDK_OFFSET(0x1BA917E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelCardOptionsDialogPopWindowController___c_TypeDefinitionIndex = 43504;
+	inline static constexpr unsigned int UIInLevelCardOptionsDialogPopWindowController___c_TypeDefinitionIndex = 95771;
 
 	class UIInLevelCardOptionsDialogPopWindowController___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__9_2()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIInLevelCardOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x3EFF0);
-		}
-		static ::UnityEngine::Events::UnityAction** StaticGet___9__4_0()
-		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIInLevelCardOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x3EFF8);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIInLevelCardOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x421D0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIInLevelCardOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x3F000);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIInLevelCardOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x421D8);
+		}
+		static ::UnityEngine::Events::UnityAction** StaticGet___9__4_0()
+		{
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIInLevelCardOptionsDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x421E0);
 		}
 
 		static ::System::Void _cctor()

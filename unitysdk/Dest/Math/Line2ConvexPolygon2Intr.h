@@ -6,7 +6,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Line2ConvexPolygon2Intr_TypeDefinitionIndex = 34915;
+	inline static constexpr unsigned int Line2ConvexPolygon2Intr_TypeDefinitionIndex = 35823;
 
 	struct alignas(4) Line2ConvexPolygon2Intr
 	{

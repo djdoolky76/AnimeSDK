@@ -6,7 +6,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaPerformance3DModelController_CameraInfo_TypeDefinitionIndex = 52562;
+	inline static constexpr unsigned int UIGachaPerformance3DModelController_CameraInfo_TypeDefinitionIndex = 92404;
 
 	struct alignas(4) UIGachaPerformance3DModelController_CameraInfo
 	{

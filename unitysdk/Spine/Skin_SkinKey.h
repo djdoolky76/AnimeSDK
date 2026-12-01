@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SPINE_SKIN_SKINKEY__CTOR_OFFSET UNITYSDK_OFFSET(0x995660)
+#define SPINE_SKIN_SKINKEY__CTOR_OFFSET UNITYSDK_OFFSET(0xA19650)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Skin_SkinKey_TypeDefinitionIndex = 33064;
+	inline static constexpr unsigned int Skin_SkinKey_TypeDefinitionIndex = 33972;
 
 	struct alignas(8) Skin_SkinKey
 	{

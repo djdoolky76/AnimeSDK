@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int IBitArray_TypeDefinitionIndex = 17872;
+	inline static constexpr unsigned int IBitArray_TypeDefinitionIndex = 18303;
 
 	class IBitArray
 	{

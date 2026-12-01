@@ -4,7 +4,7 @@
 
 namespace DG::Tweening::Plugins::Core
 {
-	inline static constexpr unsigned int ABSTweenPlugin_3_TypeDefinitionIndex = 28012;
+	inline static constexpr unsigned int ABSTweenPlugin_3_TypeDefinitionIndex = 28908;
 
 	template <typename T1, typename T2, typename T3>
 	class ABSTweenPlugin_3 : public ::System::Object

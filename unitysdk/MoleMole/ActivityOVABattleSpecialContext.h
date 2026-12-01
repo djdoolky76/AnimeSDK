@@ -3,22 +3,21 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class NHJBOMLNMIH;
+class LPENEBCEPEC;
 
-#define MOLEMOLE_ACTIVITYOVABATTLESPECIALCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19216F80)
+#define MOLEMOLE_ACTIVITYOVABATTLESPECIALCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1492DFF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityOVABattleSpecialContext_TypeDefinitionIndex = 87000;
+	inline static constexpr unsigned int ActivityOVABattleSpecialContext_TypeDefinitionIndex = 92593;
 
 	class ActivityOVABattleSpecialContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::Foundation::AssetPath BackGroundPic; // 0x28
-		::NHJBOMLNMIH* entryData; // 0x38
-		::System::Boolean selectHard; // 0x40
-		::System::Byte _padding0[0x3];
-		::System::Int32 selectLevel; // 0x44
+		::LPENEBCEPEC* entryData; // 0x28
+		::Foundation::AssetPath BackGroundPic; // 0x30
+		::System::Int32 selectLevel; // 0x40
+		::System::Boolean selectHard; // 0x44
 
 		::System::Void _ctor()
 		{

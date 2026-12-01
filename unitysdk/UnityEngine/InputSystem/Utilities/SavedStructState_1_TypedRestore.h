@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int SavedStructState_1_TypedRestore_TypeDefinitionIndex = 32152;
+	inline static constexpr unsigned int SavedStructState_1_TypedRestore_TypeDefinitionIndex = 33060;
 
 	template <typename T>
 	class SavedStructState_1_TypedRestore : public ::System::MulticastDelegate

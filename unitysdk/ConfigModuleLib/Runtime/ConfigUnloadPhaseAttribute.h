@@ -3,12 +3,12 @@
 #include "unitysdk/ConfigModuleLib/Runtime/UnloadPhase.h"
 #include "unitysdk/System/Attribute.h"
 
-#define CONFIGMODULELIB_RUNTIME_CONFIGUNLOADPHASEATTRIBUTE_GET_PHASE_OFFSET UNITYSDK_OFFSET(0x1DB01950)
-#define CONFIGMODULELIB_RUNTIME_CONFIGUNLOADPHASEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB01960)
+#define CONFIGMODULELIB_RUNTIME_CONFIGUNLOADPHASEATTRIBUTE_GET_PHASE_OFFSET UNITYSDK_OFFSET(0x1F0A76E0)
+#define CONFIGMODULELIB_RUNTIME_CONFIGUNLOADPHASEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0A76F0)
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int ConfigUnloadPhaseAttribute_TypeDefinitionIndex = 8680;
+	inline static constexpr unsigned int ConfigUnloadPhaseAttribute_TypeDefinitionIndex = 8376;
 
 	class ConfigUnloadPhaseAttribute : public ::System::Attribute
 	{

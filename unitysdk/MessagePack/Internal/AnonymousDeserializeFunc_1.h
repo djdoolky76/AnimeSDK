@@ -4,7 +4,7 @@
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int AnonymousDeserializeFunc_1_TypeDefinitionIndex = 30122;
+	inline static constexpr unsigned int AnonymousDeserializeFunc_1_TypeDefinitionIndex = 31308;
 
 	template <typename T>
 	class AnonymousDeserializeFunc_1 : public ::System::MulticastDelegate

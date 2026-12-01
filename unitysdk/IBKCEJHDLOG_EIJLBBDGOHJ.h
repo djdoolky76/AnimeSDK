@@ -1,0 +1,126 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NCDBOLPGMJP.h"
+
+class FBHGBBPGIDE;
+class LMFCMMCLHCM;
+namespace MoleMole { class UIControlCollection; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine::UI::Extension { class UILocalizationText; }
+namespace UnityEngine::UI::Extension { class UITabButton; }
+
+#define IBKCEJHDLOG_EIJLBBDGOHJ_CKNIJKCJGCH_OFFSET UNITYSDK_OFFSET(0x19CFC5E0)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_CNAGMAGDPOJ_OFFSET UNITYSDK_OFFSET(0x19CFC620)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_DAAKAGBHLFN_OFFSET UNITYSDK_OFFSET(0x19CFC530)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_DCDCCIPFMHB_OFFSET UNITYSDK_OFFSET(0x19CFC610)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_DPGIDOIOLMI_OFFSET UNITYSDK_OFFSET(0x19CFC2E0)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_FGNHHMMHEEI_OFFSET UNITYSDK_OFFSET(0x19CFC630)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_HINLDJAMLOA_OFFSET UNITYSDK_OFFSET(0x19CFC680)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x19CFC540)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_HPMEBBDCKNC_OFFSET UNITYSDK_OFFSET(0x19CFC670)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_JJCJCLAKGCF_OFFSET UNITYSDK_OFFSET(0x19CFC600)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_LPKLPCBGMEJ_OFFSET UNITYSDK_OFFSET(0x19CFC660)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_MIFKMFFMGMM_OFFSET UNITYSDK_OFFSET(0x19CFC5F0)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_MPPGKNPBKNP_OFFSET UNITYSDK_OFFSET(0x19CFC650)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x19CFC430)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x19CFC100)
+#define IBKCEJHDLOG_EIJLBBDGOHJ_PLDOLOIEIJM_OFFSET UNITYSDK_OFFSET(0x19CFC640)
+#define IBKCEJHDLOG_EIJLBBDGOHJ__CTOR_OFFSET UNITYSDK_OFFSET(0x19CFC520)
+
+inline static constexpr unsigned int IBKCEJHDLOG_EIJLBBDGOHJ_TypeDefinitionIndex = 60954;
+
+class IBKCEJHDLOG_EIJLBBDGOHJ : public ::NCDBOLPGMJP
+{
+public:
+	::FBHGBBPGIDE* _AICJKLNLHDE_k__BackingField; // 0x18
+	::UnityEngine::UI::Extension::UITabButton* _BKADCNOJMJF_k__BackingField; // 0x20
+	::FBHGBBPGIDE* _CABFNHHJFFG_k__BackingField; // 0x28
+	::System::Collections::Generic::List_1<::UnityEngine::UI::Extension::UILocalizationText*>* _MLPIEIKFKAI_k__BackingField; // 0x30
+	::FBHGBBPGIDE* _BCDCFCIJAPO_k__BackingField; // 0x38
+	::FBHGBBPGIDE* _CPNJPIJNMEA_k__BackingField; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::System::Void DAAKAGBHLFN(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_DAAKAGBHLFN_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void HLFIANNEPJE(::LMFCMMCLHCM* JHCNJMPAMGC, ::MoleMole::UIControlCollection* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_HLFIANNEPJE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::System::Void CKNIJKCJGCH(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_CKNIJKCJGCH_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Collections::Generic::List_1<::UnityEngine::UI::Extension::UILocalizationText*>* MIFKMFFMGMM()
+	{
+		return ((::System::Collections::Generic::List_1<::UnityEngine::UI::Extension::UILocalizationText*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_MIFKMFFMGMM_OFFSET))(this);
+	}
+
+	::System::Void JJCJCLAKGCF(::System::Collections::Generic::List_1<::UnityEngine::UI::Extension::UILocalizationText*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::UnityEngine::UI::Extension::UILocalizationText*>*))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_JJCJCLAKGCF_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::FBHGBBPGIDE* DCDCCIPFMHB()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_DCDCCIPFMHB_OFFSET))(this);
+	}
+
+	::FBHGBBPGIDE* CNAGMAGDPOJ()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_CNAGMAGDPOJ_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::List_1<::UnityEngine::UI::Extension::UILocalizationText*>* DPGIDOIOLMI(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* LCDJGKMCPIG)
+	{
+		return ((::System::Collections::Generic::List_1<::UnityEngine::UI::Extension::UILocalizationText*>*(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_DPGIDOIOLMI_OFFSET))(this, CFMIJDHCKFN, LCDJGKMCPIG);
+	}
+
+	::System::Void FGNHHMMHEEI(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_FGNHHMMHEEI_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::FBHGBBPGIDE* PLDOLOIEIJM()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_PLDOLOIEIJM_OFFSET))(this);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_OOMHGIGLFKE_OFFSET))(this);
+	}
+
+	::FBHGBBPGIDE* MPPGKNPBKNP()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_MPPGKNPBKNP_OFFSET))(this);
+	}
+
+	::System::Void LPKLPCBGMEJ(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_LPKLPCBGMEJ_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::UnityEngine::UI::Extension::UITabButton* HPMEBBDCKNC()
+	{
+		return ((::UnityEngine::UI::Extension::UITabButton*(*)(::PVOID))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_HPMEBBDCKNC_OFFSET))(this);
+	}
+
+	::System::Void HINLDJAMLOA(::UnityEngine::UI::Extension::UITabButton* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::Extension::UITabButton*))((::PBYTE)hIl2Cpp + IBKCEJHDLOG_EIJLBBDGOHJ_HINLDJAMLOA_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

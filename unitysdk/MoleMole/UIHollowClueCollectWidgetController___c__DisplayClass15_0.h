@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class EKOMAFPIPMA_MKHNHHPDENB;
+class HJBJCPPDAKK_NOOMOBBNGOO;
 
-#define MOLEMOLE_UIHOLLOWCLUECOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18C79290)
-#define MOLEMOLE_UIHOLLOWCLUECOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS15_0__ONCLICKGOTOAGENCY_B__0_OFFSET UNITYSDK_OFFSET(0x18C792A0)
+#define MOLEMOLE_UIHOLLOWCLUECOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2BA040)
+#define MOLEMOLE_UIHOLLOWCLUECOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS15_0__ONCLICKGOTOAGENCY_B__0_OFFSET UNITYSDK_OFFSET(0x1B2BA050)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowClueCollectWidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 53942;
+	inline static constexpr unsigned int UIHollowClueCollectWidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 45487;
 
 	class UIHollowClueCollectWidgetController___c__DisplayClass15_0 : public ::System::Object
 	{
 	public:
-		::EKOMAFPIPMA_MKHNHHPDENB* runningParas; // 0x10
+		::HJBJCPPDAKK_NOOMOBBNGOO* runningParas; // 0x10
 
 		::System::Void _ctor()
 		{

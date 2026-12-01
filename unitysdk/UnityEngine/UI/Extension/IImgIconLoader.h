@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int IImgIconLoader_TypeDefinitionIndex = 46671;
+	inline static constexpr unsigned int IImgIconLoader_TypeDefinitionIndex = 61832;
 
 	class IImgIconLoader
 	{

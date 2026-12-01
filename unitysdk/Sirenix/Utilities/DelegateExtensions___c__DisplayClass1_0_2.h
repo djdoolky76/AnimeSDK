@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int DelegateExtensions___c__DisplayClass1_0_2_TypeDefinitionIndex = 6449;
+	inline static constexpr unsigned int DelegateExtensions___c__DisplayClass1_0_2_TypeDefinitionIndex = 6452;
 
 	template <typename T1, typename T2>
 	class DelegateExtensions___c__DisplayClass1_0_2 : public ::System::Object

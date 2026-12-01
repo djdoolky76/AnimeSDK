@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int IStructWrapper_1_TypeDefinitionIndex = 27725;
+	inline static constexpr unsigned int IStructWrapper_1_TypeDefinitionIndex = 28619;
 
 	template <typename T>
 	class IStructWrapper_1

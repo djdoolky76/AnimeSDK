@@ -4,7 +4,7 @@
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FNamePoolShard_1_TypeDefinitionIndex = 8842;
+	inline static constexpr unsigned int FNamePoolShard_1_TypeDefinitionIndex = 8971;
 
 	template <typename T>
 	struct alignas(8) FNamePoolShard_1

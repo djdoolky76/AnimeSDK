@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/EKHMNJCJCDK.h"
+
+class APMBNDGPOOO;
+class JGBLDDBEOBC;
+class OMAEKOKNCNO;
+
+#define BKEMOBKLBLD_BHCDDMFPKFL_OFFSET UNITYSDK_OFFSET(0x17473480)
+#define BKEMOBKLBLD_OGMIIJIOAAN_OFFSET UNITYSDK_OFFSET(0x17473760)
+#define BKEMOBKLBLD_PFOIPHCBBDI_OFFSET UNITYSDK_OFFSET(0x17473520)
+#define BKEMOBKLBLD__CTOR_OFFSET UNITYSDK_OFFSET(0x17473750)
+
+inline static constexpr unsigned int BKEMOBKLBLD_TypeDefinitionIndex = 93781;
+
+class BKEMOBKLBLD : public ::EKHMNJCJCDK
+{
+public:
+	::APMBNDGPOOO* EPEOGGOICBI; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BKEMOBKLBLD__CTOR_OFFSET))(this);
+	}
+
+	::JGBLDDBEOBC* BHCDDMFPKFL()
+	{
+		return ((::JGBLDDBEOBC*(*)(::PVOID))((::PBYTE)hIl2Cpp + BKEMOBKLBLD_BHCDDMFPKFL_OFFSET))(this);
+	}
+
+	::System::Void PFOIPHCBBDI(::OMAEKOKNCNO* IIBIAEJLAKC)
+	{
+		return ((::System::Void(*)(::PVOID, ::OMAEKOKNCNO*))((::PBYTE)hIl2Cpp + BKEMOBKLBLD_PFOIPHCBBDI_OFFSET))(this, IIBIAEJLAKC);
+	}
+
+	::System::Void OGMIIJIOAAN(::OMAEKOKNCNO* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::OMAEKOKNCNO*))((::PBYTE)hIl2Cpp + BKEMOBKLBLD_OGMIIJIOAAN_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

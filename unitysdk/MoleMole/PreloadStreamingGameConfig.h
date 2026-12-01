@@ -5,11 +5,11 @@
 namespace MoleMole { class PreloadSingleStreaminGameConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_PRELOADSTREAMINGGAMECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13F0F130)
+#define MOLEMOLE_PRELOADSTREAMINGGAMECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x15324980)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PreloadStreamingGameConfig_TypeDefinitionIndex = 63270;
+	inline static constexpr unsigned int PreloadStreamingGameConfig_TypeDefinitionIndex = 79383;
 
 	class PreloadStreamingGameConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

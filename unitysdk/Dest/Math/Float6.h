@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define DEST_MATH_FLOAT6_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x9C6B10)
-#define DEST_MATH_FLOAT6_SET_ITEM_OFFSET UNITYSDK_OFFSET(0x9C6B70)
+#define DEST_MATH_FLOAT6_GET_ITEM_OFFSET UNITYSDK_OFFSET(0xA4B860)
+#define DEST_MATH_FLOAT6_SET_ITEM_OFFSET UNITYSDK_OFFSET(0xA4B8C0)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Float6_TypeDefinitionIndex = 34935;
+	inline static constexpr unsigned int Float6_TypeDefinitionIndex = 35843;
 
 	struct alignas(4) Float6
 	{

@@ -6,7 +6,7 @@ namespace System { class Action; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int GameService___c__8_1_TypeDefinitionIndex = 8777;
+	inline static constexpr unsigned int GameService___c__8_1_TypeDefinitionIndex = 8866;
 
 	template <typename T>
 	class GameService___c__8_1 : public ::System::Object

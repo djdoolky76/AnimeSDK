@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ICreatable_TypeDefinitionIndex = 8563;
+	inline static constexpr unsigned int ICreatable_TypeDefinitionIndex = 8383;
 
 	class ICreatable
 	{

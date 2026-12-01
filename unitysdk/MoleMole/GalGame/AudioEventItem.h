@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_AUDIOEVENTITEM__CTOR_1_OFFSET UNITYSDK_OFFSET(0x180E9E00)
-#define MOLEMOLE_GALGAME_AUDIOEVENTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x180E9DF0)
+#define MOLEMOLE_GALGAME_AUDIOEVENTITEM__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1AD35170)
+#define MOLEMOLE_GALGAME_AUDIOEVENTITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD35160)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int AudioEventItem_TypeDefinitionIndex = 82060;
+	inline static constexpr unsigned int AudioEventItem_TypeDefinitionIndex = 42518;
 
 	class AudioEventItem : public ::System::Object
 	{

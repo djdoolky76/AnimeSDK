@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IRenderElement_TypeDefinitionIndex = 95121;
+	inline static constexpr unsigned int IRenderElement_TypeDefinitionIndex = 98996;
 
 	class IRenderElement
 	{

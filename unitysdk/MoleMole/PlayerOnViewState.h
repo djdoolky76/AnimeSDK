@@ -3,19 +3,19 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PlayerOnViewState_TypeDefinitionIndex = 40028;
+	inline static constexpr unsigned int PlayerOnViewState_TypeDefinitionIndex = 84528;
 
 	enum class PlayerOnViewState : ::System::Byte
 	{
-		Born = 1,
-		JumpMove = 8,
 		LF = 3,
-		Teleport = 2,
-		RT = 4,
-		None = 0,
 		TeleportOut = 7,
-		UP = 5,
-		BM = 6,
+		Teleport = 2,
 		MoveFail = 9,
+		JumpMove = 8,
+		None = 0,
+		Born = 1,
+		UP = 5,
+		RT = 4,
+		BM = 6,
 	};
 }

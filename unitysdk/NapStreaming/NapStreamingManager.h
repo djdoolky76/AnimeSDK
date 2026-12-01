@@ -20,136 +20,142 @@ namespace UnityEngine { class Camera; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Object; }
 
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_ADDADDITIONALPOSITION_OFFSET UNITYSDK_OFFSET(0x10605FE0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_ADDSTREAMINGPOSPROVIDER_OFFSET UNITYSDK_OFFSET(0x10606630)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_APPLYSTREAMINGLAYERNEEDLOAD_OFFSET UNITYSDK_OFFSET(0x13A35AA0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_AWAKE_OFFSET UNITYSDK_OFFSET(0x10605410)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_CHECKISSTREAMINGDONE_OFFSET UNITYSDK_OFFSET(0x13A363D0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_COMPLETEINITASSETASYNC_OFFSET UNITYSDK_OFFSET(0x13A372C0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_COMPLETEINITLOADING_OFFSET UNITYSDK_OFFSET(0x13A374A0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_DESTROYOBJECT_OFFSET UNITYSDK_OFFSET(0x10607EE0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_FORCEUPDATESTREAMING_OFFSET UNITYSDK_OFFSET(0x10606DA0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_GETCURRENTINITLOADINGCOUNT_OFFSET UNITYSDK_OFFSET(0x13A371D0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_GETLOGGINGCOSTTIME_OFFSET UNITYSDK_OFFSET(0x106053D0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_GETLOGGINGSUPPORT_OFFSET UNITYSDK_OFFSET(0x10605340)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_GETSTREAMINGLAYERLOADDISTANCE_OFFSET UNITYSDK_OFFSET(0x13A350E0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_GETSTREAMINGLAYERNEEDLOAD_OFFSET UNITYSDK_OFFSET(0x106080C0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_GET_ININITLOADING_OFFSET UNITYSDK_OFFSET(0x10607790)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_GET_INSTREAMINGSCENE_OFFSET UNITYSDK_OFFSET(0x10607640)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_INVOKEADDITIONALPOSITIONLOADDONE_OFFSET UNITYSDK_OFFSET(0x10606270)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x13A37AD0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_LOADASSETASYNC_OFFSET UNITYSDK_OFFSET(0x10607DE0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_LOADINITASSET_OFFSET UNITYSDK_OFFSET(0x106079B0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x13A37BA0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_RECONCILEINITASSETSASYNC_OFFSET UNITYSDK_OFFSET(0x13A36F20)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_REGISTERORRUNAFTERLOADACTION_OFFSET UNITYSDK_OFFSET(0x10607450)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_REMOVEADDITIONALPOSITION_OFFSET UNITYSDK_OFFSET(0x10606400)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_REMOVECOMPLETEDINITASYNCLOADSTATES_OFFSET UNITYSDK_OFFSET(0x13A35EF0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_REMOVESTREAMINGPOSPROVIDER_OFFSET UNITYSDK_OFFSET(0x10606820)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETENABLEPOI_OFFSET UNITYSDK_OFFSET(0x10605E10)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETENABLEPVS_OFFSET UNITYSDK_OFFSET(0x10605C40)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETLOGGINGCOSTTIME_OFFSET UNITYSDK_OFFSET(0x10605380)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETLOGGINGSUPPORT_OFFSET UNITYSDK_OFFSET(0x106052F0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETSTREAMINGLAYERLOADDISTANCE_OFFSET UNITYSDK_OFFSET(0x13A35420)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETSTREAMINGLAYERNEEDLOAD_OFFSET UNITYSDK_OFFSET(0x13A34B90)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETSTREAMINGOBJECTSVISIBLE_OFFSET UNITYSDK_OFFSET(0x13A35760)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_STARTSTREAMING_OFFSET UNITYSDK_OFFSET(0x13A35DD0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_START_OFFSET UNITYSDK_OFFSET(0x10605880)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_SUBMITINITASSETSASYNC_OFFSET UNITYSDK_OFFSET(0x13A367F0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_TRYCOMPLETEINITLOADING_OFFSET UNITYSDK_OFFSET(0x13A37110)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_UNLOADASSET_OFFSET UNITYSDK_OFFSET(0x10607F60)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_UPDATESTREAMINGBYMAINCAMERA_OFFSET UNITYSDK_OFFSET(0x13A37520)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_UPDATESTREAMING_OFFSET UNITYSDK_OFFSET(0x13A36050)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x13A379F0)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x13A38160)
-#define NAPSTREAMING_NAPSTREAMINGMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x13A37F70)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_ADDADDITIONALPOSITION_OFFSET UNITYSDK_OFFSET(0x120C7D20)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_ADDSTREAMINGPOSPROVIDER_OFFSET UNITYSDK_OFFSET(0x120C8370)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_APPLYSTREAMINGLAYERNEEDLOAD_OFFSET UNITYSDK_OFFSET(0x120C7290)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_AWAKE_OFFSET UNITYSDK_OFFSET(0x120C6EE0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_CHECKISSTREAMINGDONE_OFFSET UNITYSDK_OFFSET(0x120CB290)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_COMPLETEINITASSETASYNC_OFFSET UNITYSDK_OFFSET(0x1487AE10)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_COMPLETEINITLOADING_OFFSET UNITYSDK_OFFSET(0x1487B210)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_DESTROYOBJECT_OFFSET UNITYSDK_OFFSET(0x120C9DD0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_FORCEUPDATESTREAMING_OFFSET UNITYSDK_OFFSET(0x120C8B60)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_GETCURRENTINITLOADINGCOUNT_OFFSET UNITYSDK_OFFSET(0x1487AB30)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_GETLOGGINGCOSTTIME_OFFSET UNITYSDK_OFFSET(0x120C6EA0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_GETLOGGINGSUPPORT_OFFSET UNITYSDK_OFFSET(0x120C6E10)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_GETSTREAMINGLAYERLOADDISTANCE_OFFSET UNITYSDK_OFFSET(0x120CA8D0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_GETSTREAMINGLAYERNEEDLOAD_OFFSET UNITYSDK_OFFSET(0x120C9FB0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_GET_ININITLOADING_OFFSET UNITYSDK_OFFSET(0x120C9680)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_GET_INSTREAMINGSCENE_OFFSET UNITYSDK_OFFSET(0x120C9530)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_INVOKEADDITIONALPOSITIONLOADDONE_OFFSET UNITYSDK_OFFSET(0x120C7FB0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1487BBE0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_LOADASSETASYNC_OFFSET UNITYSDK_OFFSET(0x120C9CD0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_LOADINITASSET_OFFSET UNITYSDK_OFFSET(0x120C98A0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1487BCB0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_RECONCILEINITASSETSASYNC_OFFSET UNITYSDK_OFFSET(0x1487AC20)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_REFRESHSCENESHADOWOFFONMOBILECACHE_OFFSET UNITYSDK_OFFSET(0x120C6B10)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_REGISTERORRUNAFTERLOADACTION_OFFSET UNITYSDK_OFFSET(0x120C9220)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_REMOVEADDITIONALPOSITION_OFFSET UNITYSDK_OFFSET(0x120C8140)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_REMOVECOMPLETEDINITASYNCLOADSTATES_OFFSET UNITYSDK_OFFSET(0x1487AFF0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_REMOVESTREAMINGPOSPROVIDER_OFFSET UNITYSDK_OFFSET(0x120C8560)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETENABLEPOI_OFFSET UNITYSDK_OFFSET(0x120C7B50)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETENABLEPVS_OFFSET UNITYSDK_OFFSET(0x120C7980)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETLOGGINGCOSTTIME_OFFSET UNITYSDK_OFFSET(0x120C6E50)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETLOGGINGSUPPORT_OFFSET UNITYSDK_OFFSET(0x120C6DC0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETSTREAMINGLAYERLOADDISTANCE_OFFSET UNITYSDK_OFFSET(0x120CAC10)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETSTREAMINGLAYERNEEDLOAD_OFFSET UNITYSDK_OFFSET(0x120CA380)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_SETSTREAMINGOBJECTSVISIBLE_OFFSET UNITYSDK_OFFSET(0x120CAF50)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_STARTSTREAMING_OFFSET UNITYSDK_OFFSET(0x120C9410)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_START_OFFSET UNITYSDK_OFFSET(0x120C75C0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_SUBMITINITASSETSASYNC_OFFSET UNITYSDK_OFFSET(0x120CB6B0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_TRYCOMPLETEINITLOADING_OFFSET UNITYSDK_OFFSET(0x1487B150)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_UNLOADASSET_OFFSET UNITYSDK_OFFSET(0x120C9E50)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_UPDATESTREAMINGBYMAINCAMERA_OFFSET UNITYSDK_OFFSET(0x1487B290)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_UPDATESTREAMING_OFFSET UNITYSDK_OFFSET(0x1487B780)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1487BB00)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1487C1C0)
+#define NAPSTREAMING_NAPSTREAMINGMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1487BFD0)
 
 namespace NapStreaming
 {
-	inline static constexpr unsigned int NapStreamingManager_TypeDefinitionIndex = 64449;
+	inline static constexpr unsigned int NapStreamingManager_TypeDefinitionIndex = 78786;
 
 	class NapStreamingManager : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Action*>** StaticGet_AdditionalLoadDoneCallbacks()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Action*>**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x35940);
-		}
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>** StaticGet_PosProviders()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x35948);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::NapStreaming::StreamingLayer, ::System::Boolean>** StaticGet_ModifiedLayerLoadDict()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::NapStreaming::StreamingLayer, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x35950);
-		}
-		static ::NapStreaming::NapStreamingManager** StaticGet_s_currentInstance()
-		{
-			return (::NapStreaming::NapStreamingManager**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x35958);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector3>** StaticGet_AdditionalPositions()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x35960);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x37DB0);
 		}
 		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet_ProviderTags()
 		{
-			return (::System::Collections::Generic::List_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x35968);
+			return (::System::Collections::Generic::List_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x37DB8);
 		}
-		static ::System::Single* StaticGet_LoadDistanceCoefficient()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector3>** StaticGet_AdditionalPositions()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB570);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector3>**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x37DC0);
 		}
-		static ::System::Int32* StaticGet_UnloadCurrentCount()
+		static ::System::Collections::Generic::Dictionary_2<::NapStreaming::StreamingLayer, ::System::Boolean>** StaticGet_ModifiedLayerLoadDict()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB574);
+			return (::System::Collections::Generic::Dictionary_2<::NapStreaming::StreamingLayer, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x37DC8);
 		}
-		static ::System::Boolean* StaticGet_OpenLowPrefab()
+		static ::NapStreaming::NapStreamingManager** StaticGet_s_currentInstance()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB578);
+			return (::NapStreaming::NapStreamingManager**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x37DD0);
 		}
-		static ::System::Boolean* StaticGet_Enable()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Action*>** StaticGet_AdditionalLoadDoneCallbacks()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB579);
-		}
-		static ::System::Boolean* StaticGet_EnablePVS()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB57A);
-		}
-		static ::System::Boolean* StaticGet_EnablePOI()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB57B);
-		}
-		static ::UnityEngine::Vector3* StaticGet_ForceUpdateGap()
-		{
-			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB57C);
-		}
-		static ::System::Boolean* StaticGet_OpenLoad()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB588);
-		}
-		static ::System::Boolean* StaticGet_UseLowPrefab()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB589);
-		}
-		static ::System::Boolean* StaticGet_EnableAsyncInitLoading()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB58A);
-		}
-		static ::System::Int32* StaticGet_AdditionalGlobalId()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB58C);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Action*>**)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0x37DD8);
 		}
 		static ::System::Int32* StaticGet_UnloadBatchCount()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB590);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF70);
+		}
+		static ::System::Int32* StaticGet_UnloadCurrentCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF74);
 		}
 		static ::System::Single* StaticGet_HLODDistanceCoefficient()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xB594);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF78);
+		}
+		static ::System::Boolean* StaticGet_EnablePOI()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF7C);
+		}
+		static ::System::Boolean* StaticGet_SceneTagSceneShadowOffOnMobileOn()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF7D);
+		}
+		static ::System::Boolean* StaticGet_OpenLoad()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF7E);
+		}
+		static ::System::Boolean* StaticGet_OpenLowPrefab()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF7F);
+		}
+		static ::System::Int32* StaticGet_AdditionalGlobalId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF80);
+		}
+		static ::UnityEngine::Vector3* StaticGet_ForceUpdateGap()
+		{
+			return (::UnityEngine::Vector3*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF84);
+		}
+		static ::System::Boolean* StaticGet_UseLowPrefab()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF90);
+		}
+		static ::System::Boolean* StaticGet_EnablePVS()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF91);
+		}
+		static ::System::Boolean* StaticGet_Enable()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF92);
+		}
+		static ::System::Boolean* StaticGet_EnableAsyncInitLoading()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF93);
+		}
+		static ::System::Single* StaticGet_LoadDistanceCoefficient()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NapStreamingManager_TypeDefinitionIndex)->GetStaticField(0xBF94);
 		}
 		// static const ::System::String* SceneLoadTag; // 0x0
 		// static const ::System::Int32 InitTickCount = 0x3C; // 0x0
 		// static const ::System::Single AdditionDistanceGap; // 0x0
+		// static const ::System::Int32 ProviderLastPosTimeoutFrames = 0xA; // 0x0
 		::NapStreaming::NapStreamingData* data; // 0x18
 		::System::Boolean showAll; // 0x20
 		::System::Byte _padding0[0x3];
@@ -173,7 +179,8 @@ namespace NapStreaming
 		::UnityEngine::Camera* mainCamera; // 0x68
 		::UnityEngine::Vector3 providerLastPos; // 0x70
 		::System::Single exitProviderGap; // 0x7C
-		::System::Boolean isForceLowPrefab; // 0x80
+		::System::Int32 providerLastPosRemainingFrames; // 0x80
+		::System::Boolean isForceLowPrefab; // 0x84
 
 		::System::Void _ctor()
 		{
@@ -183,6 +190,11 @@ namespace NapStreaming
 		static ::System::Void _cctor()
 		{
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + NAPSTREAMING_NAPSTREAMINGMANAGER__CCTOR_OFFSET))();
+		}
+
+		static ::System::Void RefreshSceneShadowOffOnMobileCache()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + NAPSTREAMING_NAPSTREAMINGMANAGER_REFRESHSCENESHADOWOFFONMOBILECACHE_OFFSET))();
 		}
 
 		static ::System::Void SetLoggingSupport(::System::Boolean b)

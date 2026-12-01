@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ScrollRect_MovementType_TypeDefinitionIndex = 18436;
+	inline static constexpr unsigned int ScrollRect_MovementType_TypeDefinitionIndex = 19008;
 
 	enum class ScrollRect_MovementType : ::System::Int32
 	{

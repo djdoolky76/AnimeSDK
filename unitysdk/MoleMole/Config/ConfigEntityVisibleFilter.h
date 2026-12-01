@@ -4,12 +4,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYVISIBLEFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x19B17AC0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYVISIBLEFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x19B17C80)
+#define MOLEMOLE_CONFIG_CONFIGENTITYVISIBLEFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x1333C630)
+#define MOLEMOLE_CONFIG_CONFIGENTITYVISIBLEFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1333C7F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityVisibleFilter_TypeDefinitionIndex = 51591;
+	inline static constexpr unsigned int ConfigEntityVisibleFilter_TypeDefinitionIndex = 94913;
 
 	class ConfigEntityVisibleFilter : public ::MoleMole::Config::ConfigEntityFilter
 	{

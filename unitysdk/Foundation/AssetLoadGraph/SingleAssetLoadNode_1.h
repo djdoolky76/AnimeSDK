@@ -7,7 +7,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int SingleAssetLoadNode_1_TypeDefinitionIndex = 7901;
+	inline static constexpr unsigned int SingleAssetLoadNode_1_TypeDefinitionIndex = 8627;
 
 	template <typename T>
 	class SingleAssetLoadNode_1

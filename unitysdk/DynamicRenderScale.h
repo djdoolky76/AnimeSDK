@@ -2,37 +2,37 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define DYNAMICRENDERSCALE_GET_OPENDYNAMICSCALE_OFFSET UNITYSDK_OFFSET(0x172188C0)
-#define DYNAMICRENDERSCALE_SETDYNAMICRENDERSCALEPARAMS_OFFSET UNITYSDK_OFFSET(0x17218980)
-#define DYNAMICRENDERSCALE_SET_OPENDYNAMICSCALE_OFFSET UNITYSDK_OFFSET(0x17218920)
-#define DYNAMICRENDERSCALE_UPDATE_OFFSET UNITYSDK_OFFSET(0x17218A60)
-#define DYNAMICRENDERSCALE__CCTOR_OFFSET UNITYSDK_OFFSET(0x17218AF0)
-#define DYNAMICRENDERSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x17218AA0)
+#define DYNAMICRENDERSCALE_GET_OPENDYNAMICSCALE_OFFSET UNITYSDK_OFFSET(0x15550720)
+#define DYNAMICRENDERSCALE_SETDYNAMICRENDERSCALEPARAMS_OFFSET UNITYSDK_OFFSET(0x155507E0)
+#define DYNAMICRENDERSCALE_SET_OPENDYNAMICSCALE_OFFSET UNITYSDK_OFFSET(0x15550780)
+#define DYNAMICRENDERSCALE_UPDATE_OFFSET UNITYSDK_OFFSET(0x155508C0)
+#define DYNAMICRENDERSCALE__CCTOR_OFFSET UNITYSDK_OFFSET(0x15550950)
+#define DYNAMICRENDERSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x15550900)
 
-inline static constexpr unsigned int DynamicRenderScale_TypeDefinitionIndex = 48930;
+inline static constexpr unsigned int DynamicRenderScale_TypeDefinitionIndex = 85686;
 
 class DynamicRenderScale : public ::UnityEngine::MonoBehaviour
 {
 public:
+	static ::System::Single* StaticGet__globalScaleMin()
+	{
+		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(DynamicRenderScale_TypeDefinitionIndex)->GetStaticField(0xE980);
+	}
 	static ::System::Boolean* StaticGet_forceCloseDynamicScale()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(DynamicRenderScale_TypeDefinitionIndex)->GetStaticField(0x12C20);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(DynamicRenderScale_TypeDefinitionIndex)->GetStaticField(0xE984);
 	}
 	static ::System::Boolean* StaticGet__openDynamicScale()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(DynamicRenderScale_TypeDefinitionIndex)->GetStaticField(0x12C21);
-	}
-	static ::System::Single* StaticGet__globalScaleMin()
-	{
-		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(DynamicRenderScale_TypeDefinitionIndex)->GetStaticField(0x12C24);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(DynamicRenderScale_TypeDefinitionIndex)->GetStaticField(0xE985);
 	}
 	static ::System::Single* StaticGet_currentScale()
 	{
-		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(DynamicRenderScale_TypeDefinitionIndex)->GetStaticField(0x12C28);
+		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(DynamicRenderScale_TypeDefinitionIndex)->GetStaticField(0xE988);
 	}
 	static ::System::Single* StaticGet__globalScaleMax()
 	{
-		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(DynamicRenderScale_TypeDefinitionIndex)->GetStaticField(0x12C2C);
+		return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(DynamicRenderScale_TypeDefinitionIndex)->GetStaticField(0xE98C);
 	}
 	::System::Int32 calcCount; // 0x18
 	::System::Single deltaStep; // 0x1C

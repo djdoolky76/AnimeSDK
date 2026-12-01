@@ -4,12 +4,12 @@
 
 namespace System::IO { class Stream; }
 
-#define ICSHARPCODE_SHARPZIPLIB_BZIP2_BZIP2_COMPRESS_OFFSET UNITYSDK_OFFSET(0x1ED2A390)
-#define ICSHARPCODE_SHARPZIPLIB_BZIP2_BZIP2_DECOMPRESS_OFFSET UNITYSDK_OFFSET(0x1ED2A1D0)
+#define ICSHARPCODE_SHARPZIPLIB_BZIP2_BZIP2_COMPRESS_OFFSET UNITYSDK_OFFSET(0x204A89E0)
+#define ICSHARPCODE_SHARPZIPLIB_BZIP2_BZIP2_DECOMPRESS_OFFSET UNITYSDK_OFFSET(0x204A8820)
 
 namespace ICSharpCode::SharpZipLib::BZip2
 {
-	inline static constexpr unsigned int BZip2_TypeDefinitionIndex = 6775;
+	inline static constexpr unsigned int BZip2_TypeDefinitionIndex = 6778;
 
 	class BZip2 : public ::System::Object
 	{

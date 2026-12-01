@@ -3,14 +3,14 @@
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int ChallengeSubTypeCharacterCounter_StatusTypeCounter_TypeDefinitionIndex = 45368;
+	inline static constexpr unsigned int ChallengeSubTypeCharacterCounter_StatusTypeCounter_TypeDefinitionIndex = 47866;
 
 	enum class ChallengeSubTypeCharacterCounter_StatusTypeCounter : ::System::Int32
 	{
-		BE_HIT_COUNT = 1,
 		NONE = 0,
-		ULTRA_SKILL_COUNT = 3,
+		BE_HIT_COUNT = 1,
 		QTE_SKILL_COUNT = 2,
+		ULTRA_SKILL_COUNT = 3,
 		ANY_HIT = 4,
 	};
 }

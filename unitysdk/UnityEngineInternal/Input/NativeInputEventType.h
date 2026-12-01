@@ -3,7 +3,7 @@
 
 namespace UnityEngineInternal::Input
 {
-	inline static constexpr unsigned int NativeInputEventType_TypeDefinitionIndex = 27443;
+	inline static constexpr unsigned int NativeInputEventType_TypeDefinitionIndex = 28337;
 
 	enum class NativeInputEventType : ::System::Int32
 	{

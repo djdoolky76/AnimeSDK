@@ -5,19 +5,19 @@
 namespace MoleMole { class UIRABAutoBattleBase3DModelController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17996B80)
-#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS9_0__PLAYMANUFACTUREANI_B__0_OFFSET UNITYSDK_OFFSET(0x17996B90)
-#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS9_0__PLAYMANUFACTUREANI_B__1_OFFSET UNITYSDK_OFFSET(0x17996CA0)
+#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17296F70)
+#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS9_0__PLAYMANUFACTUREANI_B__0_OFFSET UNITYSDK_OFFSET(0x17296F80)
+#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS9_0__PLAYMANUFACTUREANI_B__1_OFFSET UNITYSDK_OFFSET(0x17297090)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABAutoBattleBase3DModelController___c__DisplayClass9_0_TypeDefinitionIndex = 60598;
+	inline static constexpr unsigned int UIRABAutoBattleBase3DModelController___c__DisplayClass9_0_TypeDefinitionIndex = 56390;
 
 	class UIRABAutoBattleBase3DModelController___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIRABAutoBattleBase3DModelController* __4__this; // 0x10
-		::System::Action* onComplete; // 0x18
+		::System::Action* onComplete; // 0x10
+		::MoleMole::UIRABAutoBattleBase3DModelController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

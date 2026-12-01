@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/EBGABOFHFHL.h"
-#include "unitysdk/KDIBDJABMDM.h"
-#include "unitysdk/KMGGCBGCNPM.h"
-#include "unitysdk/MoleMole/Battle/RBDBattleManager_OJBIDAFMHMM.h"
+#include "unitysdk/CKPLCLEOMAD.h"
+#include "unitysdk/MCODFNMIHFO.h"
+#include "unitysdk/MoleMole/Battle/RBDBattleManager_PIPCFFBBBFA.h"
+#include "unitysdk/NJBFBDACDFK.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/RaycastHit.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class CIEODNAJCEO;
-class DIAEPBNFKBO;
-class GHLDLOHAOGM;
-class PFFLAOOPDII;
-class POJCPPEHHFE;
+class CBILFGBOPIB;
+class KLNKCOHCDCA;
+class KNENEOAOHHE;
+class MFGAHCEBGLE;
+class PAEIFNFHIPG;
 namespace MoleMole::Battle { class Entity; }
 namespace MoleMole::Battle { class RBDBattleData; }
 namespace MoleMole::Battle { class RBDEffectInfo; }
@@ -23,93 +23,93 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_ADHJBHIOADO_OFFSET UNITYSDK_OFFSET(0x11A3E770)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_AOKOMHPOJKA_OFFSET UNITYSDK_OFFSET(0x11A38370)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BBOMJDBNHIC_OFFSET UNITYSDK_OFFSET(0x11A3DC40)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BJANDJKKNCD_OFFSET UNITYSDK_OFFSET(0x11A3E100)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BULLETTRIGGERDESTRUCTIBLEHIT_OFFSET UNITYSDK_OFFSET(0x11A386B0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CHECKENTITYINRUSH_OFFSET UNITYSDK_OFFSET(0x11A398E0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CHECKRESVALID_OFFSET UNITYSDK_OFFSET(0x11A378B0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CJOMMNANKKA_OFFSET UNITYSDK_OFFSET(0x11A3D930)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_DKIMMFCKEPC_OFFSET UNITYSDK_OFFSET(0x11A3F520)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_EBHBPCBLEMM_OFFSET UNITYSDK_OFFSET(0x11A3FD10)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_EJLNOEOJOLN_OFFSET UNITYSDK_OFFSET(0x11A3F300)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_FBDFJNFGOPC_OFFSET UNITYSDK_OFFSET(0x11A3F890)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_FFIJLGONBLL_OFFSET UNITYSDK_OFFSET(0x11A39660)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x11A3AA60)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_GETRUNTIMEDATA_OFFSET UNITYSDK_OFFSET(0x11A39A90)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_GFCLGINCAOO_OFFSET UNITYSDK_OFFSET(0x11A3BED0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_HITDESTRUCTIBLE_OFFSET UNITYSDK_OFFSET(0x11A37480)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_IFEBHFNACDJ_OFFSET UNITYSDK_OFFSET(0x11A40480)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_JLNFNJCNEJL_OFFSET UNITYSDK_OFFSET(0x11A3EEE0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_KANMDKIGDOJ_OFFSET UNITYSDK_OFFSET(0x11A3FFA0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_KMILCKPHIKM_OFFSET UNITYSDK_OFFSET(0x11A3ACA0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_KPAFDDABDKB_OFFSET UNITYSDK_OFFSET(0x11A3C3D0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_LLDNJOADIEN_OFFSET UNITYSDK_OFFSET(0x11A3BC10)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_LPKDCIOMKMD_OFFSET UNITYSDK_OFFSET(0x11A39F60)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_MDJIBGABKBF_OFFSET UNITYSDK_OFFSET(0x11A40250)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_NPPPMCMDKIJ_OFFSET UNITYSDK_OFFSET(0x11A3D260)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_OICLJNDGLKL_OFFSET UNITYSDK_OFFSET(0x11A3ED00)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x11A3E0B0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_OOGCFKMGADO_OFFSET UNITYSDK_OFFSET(0x11A37D40)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSDESTROY_OFFSET UNITYSDK_OFFSET(0x11A3D710)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSGROUNDED_OFFSET UNITYSDK_OFFSET(0x11A3D4F0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSHITBREAK_OFFSET UNITYSDK_OFFSET(0x11A3C1A0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_START_OFFSET UNITYSDK_OFFSET(0x11A3DBF0)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_TRIGGERCOLLIDERASYNC_OFFSET UNITYSDK_OFFSET(0x11A38A60)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x11A3E540)
-#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x11A3E420)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_ABMIPHLAAKF_OFFSET UNITYSDK_OFFSET(0x1233C250)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_ADFPELOIKAL_OFFSET UNITYSDK_OFFSET(0x1233F2A0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_AGKGLJNLJLO_OFFSET UNITYSDK_OFFSET(0x12336CA0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BCEJBDGFJGK_OFFSET UNITYSDK_OFFSET(0x1233AE80)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BDLGNJFMMBA_OFFSET UNITYSDK_OFFSET(0x1233E120)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BPJHAOFKNPJ_OFFSET UNITYSDK_OFFSET(0x1233D760)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BULLETTRIGGERDESTRUCTIBLEHIT_OFFSET UNITYSDK_OFFSET(0x12337660)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CHECKENTITYINRUSH_OFFSET UNITYSDK_OFFSET(0x12338890)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CHECKRESVALID_OFFSET UNITYSDK_OFFSET(0x12336800)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CIMGJNBCKKP_OFFSET UNITYSDK_OFFSET(0x1233D0F0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CLIOIDPFKAA_OFFSET UNITYSDK_OFFSET(0x1233DE30)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_FAPFMJICPNJ_OFFSET UNITYSDK_OFFSET(0x1233C920)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x12339A10)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_GETRUNTIMEDATA_OFFSET UNITYSDK_OFFSET(0x12338A40)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_GJHADCGOJPP_OFFSET UNITYSDK_OFFSET(0x1233E9A0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_HITDESTRUCTIBLE_OFFSET UNITYSDK_OFFSET(0x123363D0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_IBEIIPDHBDF_OFFSET UNITYSDK_OFFSET(0x1233E0C0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_IKLINIPPFKB_OFFSET UNITYSDK_OFFSET(0x12338610)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_IONONPOFKAP_OFFSET UNITYSDK_OFFSET(0x1233ABC0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_JCHLPEKAFJJ_OFFSET UNITYSDK_OFFSET(0x1233B380)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_JCKHPBEPFJE_OFFSET UNITYSDK_OFFSET(0x12339C50)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_JLNKBJCGGGA_OFFSET UNITYSDK_OFFSET(0x1233EF30)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x1233CC30)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_KNGOAEAGMNO_OFFSET UNITYSDK_OFFSET(0x1233DA10)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_LBDDLNCPDFE_OFFSET UNITYSDK_OFFSET(0x1233E780)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1233D0A0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PCKPHFDJCPB_OFFSET UNITYSDK_OFFSET(0x12338F10)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PGLLJEINMEG_OFFSET UNITYSDK_OFFSET(0x1233E5A0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PHFBBPCBLOE_OFFSET UNITYSDK_OFFSET(0x12337320)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSDESTROY_OFFSET UNITYSDK_OFFSET(0x1233C700)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSGROUNDED_OFFSET UNITYSDK_OFFSET(0x1233C4E0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSHITBREAK_OFFSET UNITYSDK_OFFSET(0x1233B150)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_START_OFFSET UNITYSDK_OFFSET(0x1233CBE0)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER_TRIGGERCOLLIDERASYNC_OFFSET UNITYSDK_OFFSET(0x12337A10)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1233D530)
+#define MOLEMOLE_BATTLE_RBDBATTLEMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1233D410)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int RBDBattleManager_TypeDefinitionIndex = 82383;
+	inline static constexpr unsigned int RBDBattleManager_TypeDefinitionIndex = 48122;
 
 	class RBDBattleManager : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::Il2CppArray<::UnityEngine::RaycastHit>** StaticGet__raycastHits()
+		static ::System::Collections::Generic::List_1<::KNENEOAOHHE*>** StaticGet_m_lstRuntimeAudioInfos()
 		{
-			return (::Il2CppArray<::UnityEngine::RaycastHit>**)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0x31830);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::Battle::RBDBattleData*>** StaticGet_m_dicRuntimeDatas()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::Battle::RBDBattleData*>**)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0x31838);
-		}
-		static ::System::Collections::Generic::List_1<::POJCPPEHHFE*>** StaticGet_m_lstRuntimeAudioInfos()
-		{
-			return (::System::Collections::Generic::List_1<::POJCPPEHHFE*>**)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0x31840);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::Queue_1<::CIEODNAJCEO*>*>** StaticGet_m_dicRuntimeEffects()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::Queue_1<::CIEODNAJCEO*>*>**)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0x31848);
+			return (::System::Collections::Generic::List_1<::KNENEOAOHHE*>**)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0x341E0);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Battle::RBDEffectInfo*>** StaticGet_m_dicEffectLimits()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Battle::RBDEffectInfo*>**)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0x31850);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::Battle::RBDEffectInfo*>**)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0x341E8);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::Battle::RBDBattleData*>** StaticGet_m_dicRuntimeDatas()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::Battle::RBDBattleData*>**)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0x341F0);
+		}
+		static ::Il2CppArray<::UnityEngine::RaycastHit>** StaticGet__raycastHits()
+		{
+			return (::Il2CppArray<::UnityEngine::RaycastHit>**)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0x341F8);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::Queue_1<::PAEIFNFHIPG*>*>** StaticGet_m_dicRuntimeEffects()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::Queue_1<::PAEIFNFHIPG*>*>**)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0x34200);
 		}
 		static ::Unity::Collections::NativeArray_1<::System::Object*>* StaticGet__castJobInDatas()
 		{
-			return (::Unity::Collections::NativeArray_1<::System::Object*>*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xA740);
-		}
-		static ::Unity::Collections::NativeArray_1<::UnityEngine::RaycastHit>* StaticGet__hitResults()
-		{
-			return (::Unity::Collections::NativeArray_1<::UnityEngine::RaycastHit>*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xA750);
-		}
-		static ::System::Int32* StaticGet_m_nArrayCurIndex()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xA760);
-		}
-		static ::System::Boolean* StaticGet_ENABLE_HIT_DESTRUCTIBLE()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xA764);
+			return (::Unity::Collections::NativeArray_1<::System::Object*>*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xB3E0);
 		}
 		static ::Unity::Collections::NativeArray_1<::System::Int32>* StaticGet__hitCounts()
 		{
-			return (::Unity::Collections::NativeArray_1<::System::Int32>*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xA768);
+			return (::Unity::Collections::NativeArray_1<::System::Int32>*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xB3F0);
 		}
 		static ::Unity::Collections::NativeArray_1<::System::Object*>* StaticGet__castBaseDatas()
 		{
-			return (::Unity::Collections::NativeArray_1<::System::Object*>*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xA778);
+			return (::Unity::Collections::NativeArray_1<::System::Object*>*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xB400);
+		}
+		static ::System::Boolean* StaticGet_ENABLE_HIT_DESTRUCTIBLE()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xB410);
+		}
+		static ::System::Int32* StaticGet_m_nArrayCurIndex()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xB414);
+		}
+		static ::Unity::Collections::NativeArray_1<::UnityEngine::RaycastHit>* StaticGet__hitResults()
+		{
+			return (::Unity::Collections::NativeArray_1<::UnityEngine::RaycastHit>*)Il2CppClass::FromTypeDefinitionIndex(RBDBattleManager_TypeDefinitionIndex)->GetStaticField(0xB418);
 		}
 		static ::Il2CppArray<::UnityEngine::RaycastHit>** StaticGet__hitResultsInJob()
 		{
@@ -137,54 +137,54 @@ namespace MoleMole::Battle
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER__CCTOR_OFFSET))();
 		}
 
-		static ::System::Boolean HitDestructible(::KDIBDJABMDM IMLLDOHDCNC, ::System::UInt32 IJAENCFFJEA, ::System::Collections::Generic::List_1<::GHLDLOHAOGM*>* JFGCINDEHOP)
+		static ::System::Boolean HitDestructible(::MCODFNMIHFO FMFNCMCILOL, ::System::UInt32 OKOACODPMBF, ::System::Collections::Generic::List_1<::KLNKCOHCDCA*>* LCCCAABHNAD)
 		{
-			return ((::System::Boolean(*)(::KDIBDJABMDM, ::System::UInt32, ::System::Collections::Generic::List_1<::GHLDLOHAOGM*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_HITDESTRUCTIBLE_OFFSET))(IMLLDOHDCNC, IJAENCFFJEA, JFGCINDEHOP);
+			return ((::System::Boolean(*)(::MCODFNMIHFO, ::System::UInt32, ::System::Collections::Generic::List_1<::KLNKCOHCDCA*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_HITDESTRUCTIBLE_OFFSET))(FMFNCMCILOL, OKOACODPMBF, LCCCAABHNAD);
 		}
 
-		static ::System::Void BulletTriggerDestructibleHit(::KDIBDJABMDM IMLLDOHDCNC, ::System::UInt32 IJAENCFFJEA, ::PFFLAOOPDII* FEJBAMAHKKA)
+		static ::System::Void BulletTriggerDestructibleHit(::MCODFNMIHFO FMFNCMCILOL, ::System::UInt32 OKOACODPMBF, ::CBILFGBOPIB* CLJHEOHKJCF)
 		{
-			return ((::System::Void(*)(::KDIBDJABMDM, ::System::UInt32, ::PFFLAOOPDII*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BULLETTRIGGERDESTRUCTIBLEHIT_OFFSET))(IMLLDOHDCNC, IJAENCFFJEA, FEJBAMAHKKA);
+			return ((::System::Void(*)(::MCODFNMIHFO, ::System::UInt32, ::CBILFGBOPIB*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BULLETTRIGGERDESTRUCTIBLEHIT_OFFSET))(FMFNCMCILOL, OKOACODPMBF, CLJHEOHKJCF);
 		}
 
-		static ::System::Void TriggerColliderAsync(::KDIBDJABMDM IMLLDOHDCNC, ::System::UInt32 IJAENCFFJEA)
+		static ::System::Void TriggerColliderAsync(::MCODFNMIHFO FMFNCMCILOL, ::System::UInt32 OKOACODPMBF)
 		{
-			return ((::System::Void(*)(::KDIBDJABMDM, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_TRIGGERCOLLIDERASYNC_OFFSET))(IMLLDOHDCNC, IJAENCFFJEA);
+			return ((::System::Void(*)(::MCODFNMIHFO, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_TRIGGERCOLLIDERASYNC_OFFSET))(FMFNCMCILOL, OKOACODPMBF);
 		}
 
-		static ::System::Boolean CheckEntityInRush(::DIAEPBNFKBO* HBNBIBADGNH)
+		static ::System::Boolean CheckEntityInRush(::MFGAHCEBGLE* FDFGJKEHCEN)
 		{
-			return ((::System::Boolean(*)(::DIAEPBNFKBO*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CHECKENTITYINRUSH_OFFSET))(HBNBIBADGNH);
+			return ((::System::Boolean(*)(::MFGAHCEBGLE*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CHECKENTITYINRUSH_OFFSET))(FDFGJKEHCEN);
 		}
 
-		static ::MoleMole::Battle::RBDBattleManager_OJBIDAFMHMM CheckResValid(::KDIBDJABMDM IMLLDOHDCNC, ::System::UInt32 IJAENCFFJEA, ::System::Int32 DOLFGBPBAIN, ::UnityEngine::Vector3 LKKJMPKFCIA, ::UnityEngine::Vector3 LBKMCOKBJEA, ::UnityEngine::Vector3 ANNNDENOJJG)
+		static ::MoleMole::Battle::RBDBattleManager_PIPCFFBBBFA CheckResValid(::MCODFNMIHFO FMFNCMCILOL, ::System::UInt32 OKOACODPMBF, ::System::Int32 MGFLOPGHGLG, ::UnityEngine::Vector3 AOMKDCKOPAK, ::UnityEngine::Vector3 BAHAPIMNFCA, ::UnityEngine::Vector3 MEDEKALDHCK)
 		{
-			return ((::MoleMole::Battle::RBDBattleManager_OJBIDAFMHMM(*)(::KDIBDJABMDM, ::System::UInt32, ::System::Int32, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CHECKRESVALID_OFFSET))(IMLLDOHDCNC, IJAENCFFJEA, DOLFGBPBAIN, LKKJMPKFCIA, LBKMCOKBJEA, ANNNDENOJJG);
+			return ((::MoleMole::Battle::RBDBattleManager_PIPCFFBBBFA(*)(::MCODFNMIHFO, ::System::UInt32, ::System::Int32, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CHECKRESVALID_OFFSET))(FMFNCMCILOL, OKOACODPMBF, MGFLOPGHGLG, AOMKDCKOPAK, BAHAPIMNFCA, MEDEKALDHCK);
 		}
 
-		static ::MoleMole::Battle::RBDBattleData* GetRuntimeData(::System::Int32 MGMDLMBEDJF)
+		static ::MoleMole::Battle::RBDBattleData* GetRuntimeData(::System::Int32 NPEBDKCKMOI)
 		{
-			return ((::MoleMole::Battle::RBDBattleData*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_GETRUNTIMEDATA_OFFSET))(MGMDLMBEDJF);
+			return ((::MoleMole::Battle::RBDBattleData*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_GETRUNTIMEDATA_OFFSET))(NPEBDKCKMOI);
 		}
 
-		static ::System::Void FixedUpdate(::System::Single LHLNCMNBGAG)
+		static ::System::Void FixedUpdate(::System::Single AKCCIDNABEL)
 		{
-			return ((::System::Void(*)(::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_FIXEDUPDATE_OFFSET))(LHLNCMNBGAG);
+			return ((::System::Void(*)(::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_FIXEDUPDATE_OFFSET))(AKCCIDNABEL);
 		}
 
-		static ::System::Void ProcessHitBreak(::Il2CppArray<::System::Object*>* FHGFMBBLNPA, ::System::Int32 ANFFADCGGHI)
+		static ::System::Void ProcessHitBreak(::Il2CppArray<::System::Object*>* PEKMLOHDBHO, ::System::Int32 INLGHFDPFFC)
 		{
-			return ((::System::Void(*)(::Il2CppArray<::System::Object*>*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSHITBREAK_OFFSET))(FHGFMBBLNPA, ANFFADCGGHI);
+			return ((::System::Void(*)(::Il2CppArray<::System::Object*>*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSHITBREAK_OFFSET))(PEKMLOHDBHO, INLGHFDPFFC);
 		}
 
-		static ::System::Void ProcessGrounded(::Il2CppArray<::System::Object*>* FHGFMBBLNPA, ::System::Int32 ANFFADCGGHI)
+		static ::System::Void ProcessGrounded(::Il2CppArray<::System::Object*>* PEKMLOHDBHO, ::System::Int32 INLGHFDPFFC)
 		{
-			return ((::System::Void(*)(::Il2CppArray<::System::Object*>*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSGROUNDED_OFFSET))(FHGFMBBLNPA, ANFFADCGGHI);
+			return ((::System::Void(*)(::Il2CppArray<::System::Object*>*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSGROUNDED_OFFSET))(PEKMLOHDBHO, INLGHFDPFFC);
 		}
 
-		static ::System::Void ProcessDestroy(::Il2CppArray<::System::Object*>* FHGFMBBLNPA, ::System::Int32 ANFFADCGGHI)
+		static ::System::Void ProcessDestroy(::Il2CppArray<::System::Object*>* PEKMLOHDBHO, ::System::Int32 INLGHFDPFFC)
 		{
-			return ((::System::Void(*)(::Il2CppArray<::System::Object*>*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSDESTROY_OFFSET))(FHGFMBBLNPA, ANFFADCGGHI);
+			return ((::System::Void(*)(::Il2CppArray<::System::Object*>*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PROCESSDESTROY_OFFSET))(PEKMLOHDBHO, INLGHFDPFFC);
 		}
 
 		::System::Void Start()
@@ -197,114 +197,114 @@ namespace MoleMole::Battle
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_ONDESTROY_OFFSET))(this);
 		}
 
-		static ::System::Void LLDNJOADIEN(::System::Boolean FBILHHBPEHD, ::MoleMole::Battle::RBDBattleData* MKBCMHIAMHF)
+		static ::System::Void JCKHPBEPFJE()
 		{
-			return ((::System::Void(*)(::System::Boolean, ::MoleMole::Battle::RBDBattleData*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_LLDNJOADIEN_OFFSET))(FBILHHBPEHD, MKBCMHIAMHF);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_JCKHPBEPFJE_OFFSET))();
 		}
 
-		static ::System::Single OOGCFKMGADO(::System::Int32 HJIJHNHLPOJ, ::KDIBDJABMDM IMLLDOHDCNC, ::System::UInt32 IJAENCFFJEA)
+		static ::System::Single AGKGLJNLJLO(::System::Int32 JFMCONDOBKL, ::MCODFNMIHFO FMFNCMCILOL, ::System::UInt32 OKOACODPMBF)
 		{
-			return ((::System::Single(*)(::System::Int32, ::KDIBDJABMDM, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_OOGCFKMGADO_OFFSET))(HJIJHNHLPOJ, IMLLDOHDCNC, IJAENCFFJEA);
+			return ((::System::Single(*)(::System::Int32, ::MCODFNMIHFO, ::System::UInt32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_AGKGLJNLJLO_OFFSET))(JFMCONDOBKL, FMFNCMCILOL, OKOACODPMBF);
 		}
 
-		static ::System::Void AOKOMHPOJKA(::System::Int32 HJIJHNHLPOJ, ::UnityEngine::Vector3 ANNNDENOJJG)
+		static ::System::Void PHFBBPCBLOE(::System::Int32 JFMCONDOBKL, ::UnityEngine::Vector3 MEDEKALDHCK)
 		{
-			return ((::System::Void(*)(::System::Int32, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_AOKOMHPOJKA_OFFSET))(HJIJHNHLPOJ, ANNNDENOJJG);
+			return ((::System::Void(*)(::System::Int32, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PHFBBPCBLOE_OFFSET))(JFMCONDOBKL, MEDEKALDHCK);
 		}
 
-		static ::System::Void GFCLGINCAOO()
+		static ::System::Void ABMIPHLAAKF(::System::Int32 INLGHFDPFFC, ::System::Int32 FHOFJABBGJI)
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_GFCLGINCAOO_OFFSET))();
+			return ((::System::Void(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_ABMIPHLAAKF_OFFSET))(INLGHFDPFFC, FHOFJABBGJI);
 		}
 
-		::System::Void BBOMJDBNHIC()
+		static ::System::Void BPJHAOFKNPJ(::System::String* NEMKIJAJPDC, ::MoleMole::Battle::RBDBattleData* MHPFMEMMLOO, ::System::Boolean NBOECFBPJPC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BBOMJDBNHIC_OFFSET))(this);
+			return ((::System::Void(*)(::System::String*, ::MoleMole::Battle::RBDBattleData*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BPJHAOFKNPJ_OFFSET))(NEMKIJAJPDC, MHPFMEMMLOO, NBOECFBPJPC);
 		}
 
-		static ::System::Void JLNFNJCNEJL(::MoleMole::Battle::RBDBattleData* MKBCMHIAMHF)
+		static ::System::Void CLIOIDPFKAA()
 		{
-			return ((::System::Void(*)(::MoleMole::Battle::RBDBattleData*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_JLNFNJCNEJL_OFFSET))(MKBCMHIAMHF);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CLIOIDPFKAA_OFFSET))();
 		}
 
-		static ::MoleMole::Battle::RBDBattleManager_OJBIDAFMHMM LPKDCIOMKMD(::MoleMole::Battle::RBDBattleData* MKBCMHIAMHF, ::KDIBDJABMDM IMLLDOHDCNC, ::UnityEngine::Vector3 LKKJMPKFCIA, ::UnityEngine::Vector3 LBKMCOKBJEA, ::UnityEngine::Vector3 ANNNDENOJJG, ::MoleMole::Battle::Entity* MFMPICKHAMJ)
+		::System::Boolean IBEIIPDHBDF()
 		{
-			return ((::MoleMole::Battle::RBDBattleManager_OJBIDAFMHMM(*)(::MoleMole::Battle::RBDBattleData*, ::KDIBDJABMDM, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_LPKDCIOMKMD_OFFSET))(MKBCMHIAMHF, IMLLDOHDCNC, LKKJMPKFCIA, LBKMCOKBJEA, ANNNDENOJJG, MFMPICKHAMJ);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_IBEIIPDHBDF_OFFSET))(this);
 		}
 
-		static ::System::Void EJLNOEOJOLN()
+		static ::System::Void KNGOAEAGMNO(::MoleMole::Battle::RBDBattleData* MHPFMEMMLOO)
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_EJLNOEOJOLN_OFFSET))();
+			return ((::System::Void(*)(::MoleMole::Battle::RBDBattleData*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_KNGOAEAGMNO_OFFSET))(MHPFMEMMLOO);
 		}
 
-		static ::System::Void KMILCKPHIKM()
+		static ::System::Void IKLINIPPFKB(::MCODFNMIHFO IDOIHICMIIB, ::System::UInt32 PNDEIEMJOGK, ::NJBFBDACDFK LEFNKIIDHCE, ::UnityEngine::Vector3 AADLGFICALL, ::UnityEngine::Vector3 JHOBLHGBAHB, ::System::Single GCLGPANBPLF, ::UnityEngine::Vector3 DLKFGBDLMKG, ::System::Single LAMEBIJKKPA, ::System::Int32 ECGJLIKEBJH)
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_KMILCKPHIKM_OFFSET))();
+			return ((::System::Void(*)(::MCODFNMIHFO, ::System::UInt32, ::NJBFBDACDFK, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::UnityEngine::Vector3, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_IKLINIPPFKB_OFFSET))(IDOIHICMIIB, PNDEIEMJOGK, LEFNKIIDHCE, AADLGFICALL, JHOBLHGBAHB, GCLGPANBPLF, DLKFGBDLMKG, LAMEBIJKKPA, ECGJLIKEBJH);
 		}
 
-		static ::System::Boolean DKIMMFCKEPC(::System::String* KIPAABMPICE, ::UnityEngine::Vector3 CKPGOKHECCH)
+		::System::Void BDLGNJFMMBA()
 		{
-			return ((::System::Boolean(*)(::System::String*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_DKIMMFCKEPC_OFFSET))(KIPAABMPICE, CKPGOKHECCH);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BDLGNJFMMBA_OFFSET))(this);
 		}
 
-		static ::System::Void CJOMMNANKKA(::System::Int32 ANFFADCGGHI, ::System::Int32 BDNCMNNDOBB)
+		static ::System::Void PGLLJEINMEG()
 		{
-			return ((::System::Void(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CJOMMNANKKA_OFFSET))(ANFFADCGGHI, BDNCMNNDOBB);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PGLLJEINMEG_OFFSET))();
 		}
 
-		::System::Void BJANDJKKNCD()
+		static ::System::Void LBDDLNCPDFE()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BJANDJKKNCD_OFFSET))(this);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_LBDDLNCPDFE_OFFSET))();
 		}
 
-		::System::Void FBDFJNFGOPC()
+		static ::System::Void FAPFMJICPNJ(::System::Int32 INLGHFDPFFC, ::System::Int32 FHOFJABBGJI)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_FBDFJNFGOPC_OFFSET))(this);
+			return ((::System::Void(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_FAPFMJICPNJ_OFFSET))(INLGHFDPFFC, FHOFJABBGJI);
 		}
 
-		static ::System::Void NPPPMCMDKIJ(::System::Int32 ANFFADCGGHI, ::System::Int32 BDNCMNNDOBB)
+		static ::System::Void BCEJBDGFJGK()
 		{
-			return ((::System::Void(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_NPPPMCMDKIJ_OFFSET))(ANFFADCGGHI, BDNCMNNDOBB);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_BCEJBDGFJGK_OFFSET))();
 		}
 
-		static ::System::Void KANMDKIGDOJ(::System::String* HIAIKHDFCLN, ::MoleMole::Battle::RBDBattleData* MKBCMHIAMHF, ::System::Boolean BCILCINLCGC)
+		::System::Void GJHADCGOJPP()
 		{
-			return ((::System::Void(*)(::System::String*, ::MoleMole::Battle::RBDBattleData*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_KANMDKIGDOJ_OFFSET))(HIAIKHDFCLN, MKBCMHIAMHF, BCILCINLCGC);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_GJHADCGOJPP_OFFSET))(this);
 		}
 
-		static ::System::Void EBHBPCBLEMM()
+		static ::System::Void IONONPOFKAP(::System::Boolean GBKFBFNDLCL, ::MoleMole::Battle::RBDBattleData* MHPFMEMMLOO)
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_EBHBPCBLEMM_OFFSET))();
+			return ((::System::Void(*)(::System::Boolean, ::MoleMole::Battle::RBDBattleData*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_IONONPOFKAP_OFFSET))(GBKFBFNDLCL, MHPFMEMMLOO);
 		}
 
-		static ::System::Void FFIJLGONBLL(::KDIBDJABMDM BNCDPFLLGKD, ::System::UInt32 LONODJEPPGL, ::EBGABOFHFHL GKNOAHFGNKJ, ::UnityEngine::Vector3 FGLJPLFOOKH, ::UnityEngine::Vector3 JKJBHEJKNDO, ::System::Single NCCDJLDKFGA, ::UnityEngine::Vector3 DAAEHEHLLLD, ::System::Single KGKGLNJAJGN, ::System::Int32 LBPIPEAKPDG)
+		static ::MoleMole::Battle::RBDBattleManager_PIPCFFBBBFA PCKPHFDJCPB(::MoleMole::Battle::RBDBattleData* MHPFMEMMLOO, ::MCODFNMIHFO FMFNCMCILOL, ::UnityEngine::Vector3 AOMKDCKOPAK, ::UnityEngine::Vector3 BAHAPIMNFCA, ::UnityEngine::Vector3 MEDEKALDHCK, ::MoleMole::Battle::Entity* IGGLFNJMIMD)
 		{
-			return ((::System::Void(*)(::KDIBDJABMDM, ::System::UInt32, ::EBGABOFHFHL, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::UnityEngine::Vector3, ::System::Single, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_FFIJLGONBLL_OFFSET))(BNCDPFLLGKD, LONODJEPPGL, GKNOAHFGNKJ, FGLJPLFOOKH, JKJBHEJKNDO, NCCDJLDKFGA, DAAEHEHLLLD, KGKGLNJAJGN, LBPIPEAKPDG);
+			return ((::MoleMole::Battle::RBDBattleManager_PIPCFFBBBFA(*)(::MoleMole::Battle::RBDBattleData*, ::MCODFNMIHFO, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::MoleMole::Battle::Entity*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_PCKPHFDJCPB_OFFSET))(MHPFMEMMLOO, FMFNCMCILOL, AOMKDCKOPAK, BAHAPIMNFCA, MEDEKALDHCK, IGGLFNJMIMD);
 		}
 
-		static ::System::Boolean MDJIBGABKBF(::System::String* KIPAABMPICE)
+		static ::System::Void JCHLPEKAFJJ(::CKPLCLEOMAD FMFNCMCILOL, ::System::Int32 INLGHFDPFFC, ::System::Int32 FHOFJABBGJI, ::UnityEngine::Vector3 LHCBBLIBCLL, ::UnityEngine::Vector3 DLKFGBDLMKG, ::System::Single FOKAKPOJMCK)
 		{
-			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_MDJIBGABKBF_OFFSET))(KIPAABMPICE);
+			return ((::System::Void(*)(::CKPLCLEOMAD, ::System::Int32, ::System::Int32, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_JCHLPEKAFJJ_OFFSET))(FMFNCMCILOL, INLGHFDPFFC, FHOFJABBGJI, LHCBBLIBCLL, DLKFGBDLMKG, FOKAKPOJMCK);
 		}
 
-		::System::Boolean IFEBHFNACDJ()
+		static ::System::Boolean JLNKBJCGGGA(::System::String* MCJCLPEMDLC, ::UnityEngine::Vector3 LHCBBLIBCLL)
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_IFEBHFNACDJ_OFFSET))(this);
+			return ((::System::Boolean(*)(::System::String*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_JLNKBJCGGGA_OFFSET))(MCJCLPEMDLC, LHCBBLIBCLL);
 		}
 
-		::System::Void ADHJBHIOADO()
+		static ::System::Boolean ADFPELOIKAL(::System::String* MCJCLPEMDLC)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_ADHJBHIOADO_OFFSET))(this);
+			return ((::System::Boolean(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_ADFPELOIKAL_OFFSET))(MCJCLPEMDLC);
 		}
 
-		static ::System::Void KPAFDDABDKB(::KMGGCBGCNPM IMLLDOHDCNC, ::System::Int32 ANFFADCGGHI, ::System::Int32 BDNCMNNDOBB, ::UnityEngine::Vector3 CKPGOKHECCH, ::UnityEngine::Vector3 DAAEHEHLLLD, ::System::Single AINCMLCGIDK)
+		::System::Void KBMCCJFGBFI()
 		{
-			return ((::System::Void(*)(::KMGGCBGCNPM, ::System::Int32, ::System::Int32, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_KPAFDDABDKB_OFFSET))(IMLLDOHDCNC, ANFFADCGGHI, BDNCMNNDOBB, CKPGOKHECCH, DAAEHEHLLLD, AINCMLCGIDK);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_KBMCCJFGBFI_OFFSET))(this);
 		}
 
-		static ::System::Void OICLJNDGLKL()
+		::System::Void CIMGJNBCKKP()
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_OICLJNDGLKL_OFFSET))();
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_RBDBATTLEMANAGER_CIMGJNBCKKP_OFFSET))(this);
 		}
 	};
 }

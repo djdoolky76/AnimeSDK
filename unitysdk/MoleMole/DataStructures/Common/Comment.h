@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_DATASTRUCTURES_COMMON_COMMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDBD650)
+#define MOLEMOLE_DATASTRUCTURES_COMMON_COMMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x21511C50)
 
 namespace MoleMole::DataStructures::Common
 {
-	inline static constexpr unsigned int Comment_TypeDefinitionIndex = 28163;
+	inline static constexpr unsigned int Comment_TypeDefinitionIndex = 29242;
 
 	class Comment : public ::System::Object
 	{

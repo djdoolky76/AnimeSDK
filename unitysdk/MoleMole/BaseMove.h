@@ -14,22 +14,22 @@
 #include "unitysdk/UnityEngine/LayerMask.h"
 #include "unitysdk/UnityEngine/RaycastHit.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-#include "unitysdk/MGHNAPKHBOG.h"
+#include "unitysdk/GGDFJOBIIIC.h"
 #include "unitysdk/System/ValueTuple_2.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-class ACNLKLCDALA;
-class BFALGJKKGCH;
-class CAPAFILOMGC;
-class DIAEPBNFKBO;
-class DKPJAEANAPO;
-class EIMHGJELHGN;
-class GEIHCPAOKKK;
-class HAFLGNENJDI;
-class JOOHBDMHGCA;
-class LACHKEHCGNO;
-class NBNJNBOMFOJ;
-class NLNIIPDCABP;
+class BCELJLLOAFK;
+class DKDEPLEBEDP;
+class FHDIMDAKGBK;
+class GFGLPJPJPHG;
+class GHABGNEMJHA;
+class GKAEAGMDGPL;
+class HHNMCKBIJAE;
+class MFGAHCEBGLE;
+class MKPBONFLAJL;
+class MLIENBJJJCM;
+class MNAAEEIBKEJ;
+class NPMDJLIFFLE;
 namespace BehaviorDesigner::Runtime { class SharedBool; }
 namespace BehaviorDesigner::Runtime { class SharedFloat; }
 namespace BehaviorDesigner::Runtime { class SharedString; }
@@ -45,164 +45,164 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_BASEMOVE_ALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x11E5BCC0)
-#define MOLEMOLE_BASEMOVE_CALCULATEPATHINNAVMESH_OFFSET UNITYSDK_OFFSET(0x11E5F1D0)
-#define MOLEMOLE_BASEMOVE_CANMOVE_OFFSET UNITYSDK_OFFSET(0x11E5C2B0)
-#define MOLEMOLE_BASEMOVE_CHECKHITTEDSTATE_1_OFFSET UNITYSDK_OFFSET(0x11E5F2F0)
-#define MOLEMOLE_BASEMOVE_CHECKHITTEDSTATE_OFFSET UNITYSDK_OFFSET(0x11E65700)
-#define MOLEMOLE_BASEMOVE_CLEARLERPPARAMETER_OFFSET UNITYSDK_OFFSET(0x11E62180)
-#define MOLEMOLE_BASEMOVE_CORRECTDIRECTION_OFFSET UNITYSDK_OFFSET(0x11E63C70)
-#define MOLEMOLE_BASEMOVE_CUSTOMLERPANGLE_OFFSET UNITYSDK_OFFSET(0x11E64BB0)
-#define MOLEMOLE_BASEMOVE_CUSTOMLERP_OFFSET UNITYSDK_OFFSET(0x11E64E30)
-#define MOLEMOLE_BASEMOVE_DEALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x11E621F0)
-#define MOLEMOLE_BASEMOVE_GETAITARGETPOS_OFFSET UNITYSDK_OFFSET(0x11E62C20)
-#define MOLEMOLE_BASEMOVE_GETANGLE360_OFFSET UNITYSDK_OFFSET(0x11E64030)
-#define MOLEMOLE_BASEMOVE_GETANGLEXY_OFFSET UNITYSDK_OFFSET(0x11E64A10)
-#define MOLEMOLE_BASEMOVE_GETAROUNDTARGETPOS_OFFSET UNITYSDK_OFFSET(0x11E64F60)
-#define MOLEMOLE_BASEMOVE_GETBLENDDATA_OFFSET UNITYSDK_OFFSET(0x11E64220)
-#define MOLEMOLE_BASEMOVE_GETHITTEDDIRECTION_OFFSET UNITYSDK_OFFSET(0x11E60650)
-#define MOLEMOLE_BASEMOVE_GETMIRRORANGLE_OFFSET UNITYSDK_OFFSET(0x11E5F430)
-#define MOLEMOLE_BASEMOVE_GETNEARESTDIRECTION_OFFSET UNITYSDK_OFFSET(0x11E64AB0)
-#define MOLEMOLE_BASEMOVE_GETSELFFORWARD_OFFSET UNITYSDK_OFFSET(0x11E62410)
-#define MOLEMOLE_BASEMOVE_GETSELFRIGHT_OFFSET UNITYSDK_OFFSET(0x11E62830)
-#define MOLEMOLE_BASEMOVE_GETTARGETENTITY_OFFSET UNITYSDK_OFFSET(0x11E622E0)
-#define MOLEMOLE_BASEMOVE_GETTARGET_OFFSET UNITYSDK_OFFSET(0x11E62390)
-#define MOLEMOLE_BASEMOVE_ISFREESTYLE_OFFSET UNITYSDK_OFFSET(0x11E5F020)
-#define MOLEMOLE_BASEMOVE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x11E59E50)
-#define MOLEMOLE_BASEMOVE_ONEND_OFFSET UNITYSDK_OFFSET(0x11E62060)
-#define MOLEMOLE_BASEMOVE_ONSTART_OFFSET UNITYSDK_OFFSET(0x11E5A980)
-#define MOLEMOLE_BASEMOVE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x11E5C490)
-#define MOLEMOLE_BASEMOVE_SETAROUNDTARGETRANGEANDANGLE_OFFSET UNITYSDK_OFFSET(0x11E5B200)
-#define MOLEMOLE_BASEMOVE_SETBLENDDATA_OFFSET UNITYSDK_OFFSET(0x11E5BA70)
-#define MOLEMOLE_BASEMOVE_TARGETDIRECTIONPOSTPROCESS_OFFSET UNITYSDK_OFFSET(0x11E5F4B0)
-#define MOLEMOLE_BASEMOVE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x11E65D10)
-#define MOLEMOLE_BASEMOVE_UPDATEAROUNDTARGETPOS_OFFSET UNITYSDK_OFFSET(0x11E5B740)
-#define MOLEMOLE_BASEMOVE_UPDATELERPPARAMETER_OFFSET UNITYSDK_OFFSET(0x11E619B0)
-#define MOLEMOLE_BASEMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x11E66320)
-#define MOLEMOLE_BASEMOVE__GETAROUNDTARGETPOS_G__RANDOMPOS_143_0_OFFSET UNITYSDK_OFFSET(0x11E65670)
-#define MOLEMOLE_BASEMOVE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x11E66530)
-#define MOLEMOLE_BASEMOVE___BASE_ONEND_OFFSET UNITYSDK_OFFSET(0x11E665C0)
-#define MOLEMOLE_BASEMOVE___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x11E66650)
-#define MOLEMOLE_BASEMOVE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x11E666E0)
-#define MOLEMOLE_BASEMOVE___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x11E66770)
+#define MOLEMOLE_BASEMOVE_ALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x13629BD0)
+#define MOLEMOLE_BASEMOVE_CALCULATEPATHINNAVMESH_OFFSET UNITYSDK_OFFSET(0x1362D150)
+#define MOLEMOLE_BASEMOVE_CANMOVE_OFFSET UNITYSDK_OFFSET(0x1362A1E0)
+#define MOLEMOLE_BASEMOVE_CHECKHITTEDSTATE_1_OFFSET UNITYSDK_OFFSET(0x1362D270)
+#define MOLEMOLE_BASEMOVE_CHECKHITTEDSTATE_OFFSET UNITYSDK_OFFSET(0x13633720)
+#define MOLEMOLE_BASEMOVE_CLEARLERPPARAMETER_OFFSET UNITYSDK_OFFSET(0x13630120)
+#define MOLEMOLE_BASEMOVE_CORRECTDIRECTION_OFFSET UNITYSDK_OFFSET(0x13631C10)
+#define MOLEMOLE_BASEMOVE_CUSTOMLERPANGLE_OFFSET UNITYSDK_OFFSET(0x13632B40)
+#define MOLEMOLE_BASEMOVE_CUSTOMLERP_OFFSET UNITYSDK_OFFSET(0x13632DC0)
+#define MOLEMOLE_BASEMOVE_DEALLOCATECONTINUESTICKTASK_OFFSET UNITYSDK_OFFSET(0x13630190)
+#define MOLEMOLE_BASEMOVE_GETAITARGETPOS_OFFSET UNITYSDK_OFFSET(0x13630BC0)
+#define MOLEMOLE_BASEMOVE_GETANGLE360_OFFSET UNITYSDK_OFFSET(0x13631FD0)
+#define MOLEMOLE_BASEMOVE_GETANGLEXY_OFFSET UNITYSDK_OFFSET(0x136329A0)
+#define MOLEMOLE_BASEMOVE_GETAROUNDTARGETPOS_OFFSET UNITYSDK_OFFSET(0x13632EF0)
+#define MOLEMOLE_BASEMOVE_GETBLENDDATA_OFFSET UNITYSDK_OFFSET(0x136321C0)
+#define MOLEMOLE_BASEMOVE_GETHITTEDDIRECTION_OFFSET UNITYSDK_OFFSET(0x1362E5D0)
+#define MOLEMOLE_BASEMOVE_GETMIRRORANGLE_OFFSET UNITYSDK_OFFSET(0x1362D3B0)
+#define MOLEMOLE_BASEMOVE_GETNEARESTDIRECTION_OFFSET UNITYSDK_OFFSET(0x13632A40)
+#define MOLEMOLE_BASEMOVE_GETSELFFORWARD_OFFSET UNITYSDK_OFFSET(0x136303B0)
+#define MOLEMOLE_BASEMOVE_GETSELFRIGHT_OFFSET UNITYSDK_OFFSET(0x136307D0)
+#define MOLEMOLE_BASEMOVE_GETTARGETENTITY_OFFSET UNITYSDK_OFFSET(0x13630280)
+#define MOLEMOLE_BASEMOVE_GETTARGET_OFFSET UNITYSDK_OFFSET(0x13630330)
+#define MOLEMOLE_BASEMOVE_ISFREESTYLE_OFFSET UNITYSDK_OFFSET(0x1362CFA0)
+#define MOLEMOLE_BASEMOVE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13627D50)
+#define MOLEMOLE_BASEMOVE_ONEND_OFFSET UNITYSDK_OFFSET(0x13630000)
+#define MOLEMOLE_BASEMOVE_ONSTART_OFFSET UNITYSDK_OFFSET(0x13628880)
+#define MOLEMOLE_BASEMOVE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1362A3C0)
+#define MOLEMOLE_BASEMOVE_SETAROUNDTARGETRANGEANDANGLE_OFFSET UNITYSDK_OFFSET(0x13629100)
+#define MOLEMOLE_BASEMOVE_SETBLENDDATA_OFFSET UNITYSDK_OFFSET(0x13629970)
+#define MOLEMOLE_BASEMOVE_TARGETDIRECTIONPOSTPROCESS_OFFSET UNITYSDK_OFFSET(0x1362D430)
+#define MOLEMOLE_BASEMOVE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x13633D30)
+#define MOLEMOLE_BASEMOVE_UPDATEAROUNDTARGETPOS_OFFSET UNITYSDK_OFFSET(0x13629640)
+#define MOLEMOLE_BASEMOVE_UPDATELERPPARAMETER_OFFSET UNITYSDK_OFFSET(0x1362F930)
+#define MOLEMOLE_BASEMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x13634340)
+#define MOLEMOLE_BASEMOVE__GETAROUNDTARGETPOS_G__RANDOMPOS_143_0_OFFSET UNITYSDK_OFFSET(0x13633690)
+#define MOLEMOLE_BASEMOVE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13634540)
+#define MOLEMOLE_BASEMOVE___BASE_ONEND_OFFSET UNITYSDK_OFFSET(0x136345D0)
+#define MOLEMOLE_BASEMOVE___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x13634660)
+#define MOLEMOLE_BASEMOVE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x136346F0)
+#define MOLEMOLE_BASEMOVE___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x13634780)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BaseMove_TypeDefinitionIndex = 68890;
+	inline static constexpr unsigned int BaseMove_TypeDefinitionIndex = 89654;
 
 	class BaseMove : public ::BehaviorDesigner::Runtime::Tasks::ContinuesTickAction
 	{
 	public:
-		::BehaviorDesigner::Runtime::SharedFloat* AroundRangeMax; // 0x58
-		::BehaviorDesigner::Runtime::SharedBool* AroundFaceToAttackTarget; // 0x60
-		::MoleMole::SkillCharacterScriptConfig* config; // 0x68
-		::BFALGJKKGCH* baseMoveTask; // 0x70
-		::NLNIIPDCABP* animCharacter; // 0x78
-		::EIMHGJELHGN* aiComponent; // 0x80
-		::BehaviorDesigner::Runtime::SharedFloat* SkipPointDistance; // 0x88
-		::BehaviorDesigner::Runtime::SharedBool* bSkipNearPoint; // 0x90
-		::BehaviorDesigner::Runtime::SharedFloat* moveTime; // 0x98
-		::ACNLKLCDALA* inputComp; // 0xA0
-		::System::String* AsideVerticalCurveKey; // 0xA8
-		::BehaviorDesigner::Runtime::SharedString* targetAttachPoint; // 0xB0
-		::NBNJNBOMFOJ* levelaiComponent; // 0xB8
-		::BehaviorDesigner::Runtime::SharedVariable* steerVar; // 0xC0
-		::BehaviorDesigner::Runtime::SharedVector3* OverrideBornPos; // 0xC8
-		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* calculatePath; // 0xD0
-		::System::String* AsideHorizontalCurveKey; // 0xD8
-		::CAPAFILOMGC* attackTargetComponent; // 0xE0
-		::DIAEPBNFKBO* characterData; // 0xE8
-		::BehaviorDesigner::Runtime::SharedVariable* steerLengthVar; // 0xF0
+		::BehaviorDesigner::Runtime::SharedString* selfForwardAttachPoint; // 0x58
+		::BehaviorDesigner::Runtime::SharedBool* bSkipNearPoint; // 0x60
+		::BehaviorDesigner::Runtime::SharedString* targetAttachPoint; // 0x68
+		::BehaviorDesigner::Runtime::SharedFloat* AroundAngleMin; // 0x70
+		::System::String* AsideVerticalCurveKey; // 0x78
+		::System::String* TargetAngleCurve; // 0x80
+		::BehaviorDesigner::Runtime::SharedFloat* AroundRange; // 0x88
+		::DKDEPLEBEDP* animCharacter; // 0x90
+		::BehaviorDesigner::Runtime::SharedVariable* steerLengthVar; // 0x98
+		::GFGLPJPJPHG* navmeshAgentComponent; // 0xA0
+		::BehaviorDesigner::Runtime::SharedFloat* minDistanceNegtive; // 0xA8
+		::MoleMole::Battle::Entity* ownerEntity; // 0xB0
+		::System::String* SavePointTargetCustomKey; // 0xB8
+		::MFGAHCEBGLE* characterData; // 0xC0
+		::GHABGNEMJHA* aiComponent; // 0xC8
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0xD0
+		::BehaviorDesigner::Runtime::SharedFloat* CollisionCheckWidth; // 0xD8
+		::BehaviorDesigner::Runtime::SharedFloat* moveTime; // 0xE0
+		::NPMDJLIFFLE* characterModel; // 0xE8
+		::BehaviorDesigner::Runtime::SharedFloat* SteerMinThinkTime; // 0xF0
 		::BehaviorDesigner::Runtime::SharedBool* ApplyAvoidObstacle; // 0xF8
-		::HAFLGNENJDI* characterBattle; // 0x100
-		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* _checkStartPos; // 0x108
-		::MoleMole::AnimatorBlendData* _blendData; // 0x110
-		::BehaviorDesigner::Runtime::SharedFloat* minDistanceNegtive; // 0x118
-		::BehaviorDesigner::Runtime::SharedFloat* CollisionCheckWidth; // 0x120
-		::BehaviorDesigner::Runtime::SharedString* targetFloorPoint; // 0x128
-		::System::String* SavePointTargetCustomKey; // 0x130
-		::BehaviorDesigner::Runtime::SharedFloat* AroundAngleMax; // 0x138
-		::BehaviorDesigner::Runtime::SharedFloat* AroundRangeMin; // 0x140
-		::GEIHCPAOKKK* characterModel; // 0x148
-		::BehaviorDesigner::Runtime::SharedVariable* canIdleVar; // 0x150
-		::BehaviorDesigner::Runtime::SharedFloat* AroundAngleMin; // 0x158
-		::System::String* TargetAngleCurve; // 0x160
-		::BehaviorDesigner::Runtime::SharedFloat* AroundRange; // 0x168
-		::UnityEngine::Transform* _selfForwardPoint; // 0x170
-		::LACHKEHCGNO* navmeshAgentComponent; // 0x178
-		::JOOHBDMHGCA* characterMovement; // 0x180
-		::BehaviorDesigner::Runtime::SharedFloat* minDistancePositive; // 0x188
-		::BehaviorDesigner::Runtime::SharedFloat* HitCheckRadius; // 0x190
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x198
-		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* _recheckcheckStartPos; // 0x1A0
-		::BehaviorDesigner::Runtime::SharedFloat* SteerMinThinkTime; // 0x1A8
-		::MoleMole::Battle::Entity* ownerEntity; // 0x1B0
-		::BehaviorDesigner::Runtime::SharedString* selfForwardAttachPoint; // 0x1B8
-		::BehaviorDesigner::Runtime::SharedString* targetAnchorName; // 0x1C0
-		::BehaviorDesigner::Runtime::SharedString* targetGroupPoint; // 0x1C8
-		::BehaviorDesigner::Runtime::SharedFloat* SteerMaxThinkTime; // 0x1D0
-		::BehaviorDesigner::Runtime::SharedFloat* maxDistance; // 0x1D8
-		::BehaviorDesigner::Runtime::SharedString* TargetSavePointName; // 0x1E0
-		::DKPJAEANAPO* steerComponent; // 0x1E8
-		::BehaviorDesigner::Runtime::SharedFloat* minDistance; // 0x1F0
-		::UnityEngine::Vector3 AroundTargetPos; // 0x1F8
-		::System::Single AroundDirRefreshInterval; // 0x204
-		::System::Single AroundDirRefreshMaxDistance; // 0x208
-		::System::Single randomCurveMirror; // 0x20C
-		::System::Single _targetDistance; // 0x210
-		::MoleMole::BaseMove_TypeOfAngleCheck TypeOfChecking; // 0x214
-		::System::Single angleOffsetB; // 0x218
-		::System::Single _moveTimer; // 0x21C
-		::BehaviorDesigner::Runtime::Tasks::TaskStatus reachMaxRst; // 0x220
-		::UnityEngine::Vector3 TargetSourceVec; // 0x224
-		::System::Single AngleMin; // 0x230
-		::BehaviorDesigner::Runtime::Tasks::TaskStatus ExitAngleRst; // 0x234
-		::MoleMole::Config::BaseMoveType MoveType; // 0x238
-		::System::Single AngleMax; // 0x23C
-		::System::Single _lerpAngle; // 0x240
-		::MoleMole::BaseMove_MoveDirectionMode directionMode; // 0x244
-		::MoleMole::BaseMove_AroundUpdateMode AroundMode; // 0x248
-		::System::Single _selectTargetDir; // 0x24C
-		::System::Int32 _slotIndex; // 0x250
-		::UnityEngine::Vector3 lastVect; // 0x254
-		::UnityEngine::RaycastHit _hitInfo; // 0x260
-		::System::Single _idleThinkTimer; // 0x294
-		::System::Boolean _isHitted; // 0x298
-		::System::Boolean IsOverrideBornPos; // 0x299
-		::System::Boolean TestSteerMode; // 0x29A
-		::System::Boolean applyMoveTime; // 0x29B
-		::System::Single _fixMinDistance; // 0x29C
-		::System::Single angleOffsetA; // 0x2A0
-		::System::Int32 _moveType; // 0x2A4
-		::MoleMole::BaseMove_AroundAxis Axis; // 0x2A8
-		::UnityEngine::LayerMask _collisionLayerMask; // 0x2AC
-		::System::Single _curTargetAngle; // 0x2B0
-		::System::Single RandomAroundRange; // 0x2B4
-		::UnityEngine::Vector3 _slotTargetPos; // 0x2B8
-		::System::Single _followCheckTimer; // 0x2C4
-		::System::Single _asideTimer; // 0x2C8
-		::System::Boolean IsSymmetry; // 0x2CC
-		::System::Boolean IsTargetAngleCurveMirror; // 0x2CD
-		::System::Boolean ApplyAngleExitCheck; // 0x2CE
+		::BehaviorDesigner::Runtime::SharedString* TargetSavePointName; // 0x100
+		::BehaviorDesigner::Runtime::SharedString* targetFloorPoint; // 0x108
+		::BCELJLLOAFK* inputComp; // 0x110
+		::BehaviorDesigner::Runtime::SharedVector3* OverrideBornPos; // 0x118
+		::MoleMole::AnimatorBlendData* _blendData; // 0x120
+		::BehaviorDesigner::Runtime::SharedFloat* AroundAngleMax; // 0x128
+		::BehaviorDesigner::Runtime::SharedString* targetGroupPoint; // 0x130
+		::GKAEAGMDGPL* baseMoveTask; // 0x138
+		::BehaviorDesigner::Runtime::SharedString* targetAnchorName; // 0x140
+		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* _recheckcheckStartPos; // 0x148
+		::UnityEngine::Transform* _selfForwardPoint; // 0x150
+		::BehaviorDesigner::Runtime::SharedFloat* SkipPointDistance; // 0x158
+		::MLIENBJJJCM* levelaiComponent; // 0x160
+		::System::String* AsideHorizontalCurveKey; // 0x168
+		::BehaviorDesigner::Runtime::SharedVariable* steerVar; // 0x170
+		::MKPBONFLAJL* attackTargetComponent; // 0x178
+		::MNAAEEIBKEJ* steerComponent; // 0x180
+		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* calculatePath; // 0x188
+		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* _checkStartPos; // 0x190
+		::BehaviorDesigner::Runtime::SharedFloat* minDistance; // 0x198
+		::BehaviorDesigner::Runtime::SharedFloat* maxDistance; // 0x1A0
+		::MoleMole::SkillCharacterScriptConfig* config; // 0x1A8
+		::HHNMCKBIJAE* characterMovement; // 0x1B0
+		::FHDIMDAKGBK* characterBattle; // 0x1B8
+		::BehaviorDesigner::Runtime::SharedBool* AroundFaceToAttackTarget; // 0x1C0
+		::BehaviorDesigner::Runtime::SharedFloat* AroundRangeMax; // 0x1C8
+		::BehaviorDesigner::Runtime::SharedFloat* minDistancePositive; // 0x1D0
+		::BehaviorDesigner::Runtime::SharedFloat* HitCheckRadius; // 0x1D8
+		::BehaviorDesigner::Runtime::SharedFloat* AroundRangeMin; // 0x1E0
+		::BehaviorDesigner::Runtime::SharedVariable* canIdleVar; // 0x1E8
+		::BehaviorDesigner::Runtime::SharedFloat* SteerMaxThinkTime; // 0x1F0
+		::System::Single angleOffsetB; // 0x1F8
+		::BehaviorDesigner::Runtime::Tasks::TaskStatus reachMoveTimeRst; // 0x1FC
+		::UnityEngine::RaycastHit _hitInfo; // 0x200
+		::MoleMole::BaseMove_AroundUpdateMode AroundMode; // 0x234
+		::MoleMole::Config::Boolean IgnoreTimeScale; // 0x238
+		::System::Int32 _slotIndex; // 0x23C
+		::System::Single _currentLerp; // 0x240
+		::System::Single _asideTimer; // 0x244
+		::BehaviorDesigner::Runtime::Tasks::TaskStatus reachMaxRst; // 0x248
+		::UnityEngine::Vector3 lastVect; // 0x24C
+		::System::Single _selectTargetDir; // 0x258
+		::MoleMole::BaseMove_MoveDirectionMode directionMode; // 0x25C
+		::System::Single _followCheckTimer; // 0x260
+		::BehaviorDesigner::Runtime::Tasks::TaskStatus reachMinRst; // 0x264
+		::System::Single AroundDirRefreshMaxDistance; // 0x268
+		::System::Single _currentLerpK; // 0x26C
+		::MoleMole::BaseMove_TypeOfAngleCheck TypeOfChecking; // 0x270
+		::MoleMole::BaseMove_AroundAxis Axis; // 0x274
+		::UnityEngine::Vector3 _lastForce; // 0x278
+		::System::Single _lerpAngle; // 0x284
+		::UnityEngine::Vector3 TargetSourceVec; // 0x288
+		::System::Single AngleMin; // 0x294
+		::System::Single _fixMinDistance; // 0x298
+		::BehaviorDesigner::Runtime::Tasks::TaskStatus ExitAngleRst; // 0x29C
+		::System::Single AngleMax; // 0x2A0
+		::MoleMole::BaseMove_EAroundMoveMode AroundMoveMode; // 0x2A4
+		::System::Int32 _moveType; // 0x2A8
+		::MoleMole::Config::BaseMoveType MoveType; // 0x2AC
+		::System::Single _targetDistance; // 0x2B0
+		::System::Single angleOffsetA; // 0x2B4
+		::System::Boolean _targetDirLocked; // 0x2B8
+		::System::Boolean ApplyAngleExitCheck; // 0x2B9
+		::System::Boolean IsOverrideBornPos; // 0x2BA
+		::System::Boolean applyMoveTime; // 0x2BB
+		::System::Boolean _isHitted; // 0x2BC
+		::System::Boolean TestSteerMode; // 0x2BD
+		::System::Boolean TestSteerLog; // 0x2BE
 		::System::Byte _padding0[0x1];
-		::BehaviorDesigner::Runtime::Tasks::TaskStatus reachMoveTimeRst; // 0x2D0
-		::MoleMole::BaseMove_AIMoveTargetState _moveState; // 0x2D4
-		::System::Single _currentLerp; // 0x2D8
-		::System::Single TestSteerAngle; // 0x2DC
-		::System::Single _freeTimer; // 0x2E0
-		::System::Boolean _targetDirLocked; // 0x2E4
-		::System::Boolean TestSteerLog; // 0x2E5
-		::System::Boolean _isBlendMoving; // 0x2E6
-		::System::Boolean applyMinDistanceRange; // 0x2E7
-		::MoleMole::BaseMove_EAroundMoveMode AroundMoveMode; // 0x2E8
-		::UnityEngine::Vector3 _lastForce; // 0x2EC
-		::MoleMole::AIMoveTargetType type; // 0x2F8
-		::System::Single _currentLerpK; // 0x2FC
-		::UnityEngine::Vector3 _checkBefore; // 0x300
-		::BehaviorDesigner::Runtime::Tasks::TaskStatus reachMinRst; // 0x30C
-		::MoleMole::Config::Boolean IgnoreTimeScale; // 0x310
-		::System::Single _lastAngle; // 0x314
-		::System::Single RandomAroundAngle; // 0x318
+		::System::Single _curTargetAngle; // 0x2C0
+		::MoleMole::AIMoveTargetType type; // 0x2C4
+		::System::Single RandomAroundAngle; // 0x2C8
+		::UnityEngine::Vector3 _checkBefore; // 0x2CC
+		::System::Single _freeTimer; // 0x2D8
+		::UnityEngine::Vector3 AroundTargetPos; // 0x2DC
+		::System::Single _idleThinkTimer; // 0x2E8
+		::UnityEngine::LayerMask _collisionLayerMask; // 0x2EC
+		::System::Single _moveTimer; // 0x2F0
+		::UnityEngine::Vector3 _slotTargetPos; // 0x2F4
+		::System::Single TestSteerAngle; // 0x300
+		::System::Single _lastAngle; // 0x304
+		::System::Boolean _isBlendMoving; // 0x308
+		::System::Boolean IsSymmetry; // 0x309
+		::System::Boolean applyMinDistanceRange; // 0x30A
+		::System::Boolean IsTargetAngleCurveMirror; // 0x30B
+		::System::Single randomCurveMirror; // 0x30C
+		::MoleMole::BaseMove_AIMoveTargetState _moveState; // 0x310
+		::System::Single AroundDirRefreshInterval; // 0x314
+		::System::Single RandomAroundRange; // 0x318
 
 		::System::Void _ctor()
 		{
@@ -249,9 +249,9 @@ namespace MoleMole
 			return ((::MoleMole::Battle::Entity*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BASEMOVE_GETTARGETENTITY_OFFSET))(this);
 		}
 
-		::MGHNAPKHBOG GetTarget()
+		::GGDFJOBIIIC GetTarget()
 		{
-			return ((::MGHNAPKHBOG(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BASEMOVE_GETTARGET_OFFSET))(this);
+			return ((::GGDFJOBIIIC(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BASEMOVE_GETTARGET_OFFSET))(this);
 		}
 
 		::UnityEngine::Vector3 GetSelfForward()

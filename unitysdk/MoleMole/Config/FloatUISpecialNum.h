@@ -4,12 +4,12 @@
 
 namespace MoleMole::Config { class UISpecialNumGroup; }
 
-#define MOLEMOLE_CONFIG_FLOATUISPECIALNUM_GET_OFFSET UNITYSDK_OFFSET(0x192B0F20)
-#define MOLEMOLE_CONFIG_FLOATUISPECIALNUM__CTOR_OFFSET UNITYSDK_OFFSET(0x192B1030)
+#define MOLEMOLE_CONFIG_FLOATUISPECIALNUM_GET_OFFSET UNITYSDK_OFFSET(0x1BCB00D0)
+#define MOLEMOLE_CONFIG_FLOATUISPECIALNUM__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCB01E0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int FloatUISpecialNum_TypeDefinitionIndex = 39828;
+	inline static constexpr unsigned int FloatUISpecialNum_TypeDefinitionIndex = 78499;
 
 	class FloatUISpecialNum : public ::MoleMole::Config::BaseObjectUISpecialNum
 	{

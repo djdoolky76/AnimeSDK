@@ -4,12 +4,12 @@
 
 namespace Foundation::Geometry { template <typename T> class IBezierControlPointPolicy_1; }
 
-#define FOUNDATION_GEOMETRY_SMOOTHBEZIERSURFACE3D_GET_POLICY_OFFSET UNITYSDK_OFFSET(0x1FEB47F0)
-#define FOUNDATION_GEOMETRY_SMOOTHBEZIERSURFACE3D__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB4850)
+#define FOUNDATION_GEOMETRY_SMOOTHBEZIERSURFACE3D_GET_POLICY_OFFSET UNITYSDK_OFFSET(0x21624630)
+#define FOUNDATION_GEOMETRY_SMOOTHBEZIERSURFACE3D__CTOR_OFFSET UNITYSDK_OFFSET(0x21624690)
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int SmoothBezierSurface3D_TypeDefinitionIndex = 8746;
+	inline static constexpr unsigned int SmoothBezierSurface3D_TypeDefinitionIndex = 9022;
 
 	class SmoothBezierSurface3D
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int IMaterialModifier_TypeDefinitionIndex = 18424;
+	inline static constexpr unsigned int IMaterialModifier_TypeDefinitionIndex = 18996;
 
 	class IMaterialModifier
 	{

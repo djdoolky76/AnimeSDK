@@ -5,12 +5,12 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class AnimationState; }
 
-#define MOLEMOLE_CONFIG_UIANIMDELAYPARA_GETWAITTIME_OFFSET UNITYSDK_OFFSET(0xFFED950)
-#define MOLEMOLE_CONFIG_UIANIMDELAYPARA__CTOR_OFFSET UNITYSDK_OFFSET(0xFFED9C0)
+#define MOLEMOLE_CONFIG_UIANIMDELAYPARA_GETWAITTIME_OFFSET UNITYSDK_OFFSET(0x1B8E7740)
+#define MOLEMOLE_CONFIG_UIANIMDELAYPARA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8E77B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UIAnimDelayPara_TypeDefinitionIndex = 81781;
+	inline static constexpr unsigned int UIAnimDelayPara_TypeDefinitionIndex = 41253;
 
 	class UIAnimDelayPara : public ::UnityEngine::MonoBehaviour
 	{
@@ -29,9 +29,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_UIANIMDELAYPARA__CTOR_OFFSET))(this);
 		}
 
-		::System::Single GetWaitTime(::UnityEngine::AnimationState* BKOLCDPOJAL)
+		::System::Single GetWaitTime(::UnityEngine::AnimationState* ILMBBAJJKMH)
 		{
-			return ((::System::Single(*)(::PVOID, ::UnityEngine::AnimationState*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_UIANIMDELAYPARA_GETWAITTIME_OFFSET))(this, BKOLCDPOJAL);
+			return ((::System::Single(*)(::PVOID, ::UnityEngine::AnimationState*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_UIANIMDELAYPARA_GETWAITTIME_OFFSET))(this, ILMBBAJJKMH);
 		}
 	};
 }

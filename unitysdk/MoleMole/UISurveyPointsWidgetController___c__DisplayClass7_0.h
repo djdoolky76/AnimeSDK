@@ -2,29 +2,29 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class DKNANPCGMLK;
-class GMBDKAPICHA;
+class JAPMCIHDCHB;
+class KMBMNFKDFIK;
 namespace MoleMole { class UISurveyPointsWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x185CECC0)
-#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_0__REFRESHVIEW_B__4_OFFSET UNITYSDK_OFFSET(0x185CECD0)
-#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_0__REFRESHVIEW_B__6_OFFSET UNITYSDK_OFFSET(0x185CF140)
-#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_0__REFRESHVIEW_G__ONPROGRESS_0_OFFSET UNITYSDK_OFFSET(0x185CEF20)
+#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A482220)
+#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_0__REFRESHVIEW_B__4_OFFSET UNITYSDK_OFFSET(0x1A482230)
+#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_0__REFRESHVIEW_B__6_OFFSET UNITYSDK_OFFSET(0x1A4826A0)
+#define MOLEMOLE_UISURVEYPOINTSWIDGETCONTROLLER___C__DISPLAYCLASS7_0__REFRESHVIEW_G__ONPROGRESS_0_OFFSET UNITYSDK_OFFSET(0x1A482480)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISurveyPointsWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 77133;
+	inline static constexpr unsigned int UISurveyPointsWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 61503;
 
 	class UISurveyPointsWidgetController___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
-		::DKNANPCGMLK* viewdata; // 0x10
-		::System::Action* __9__6; // 0x18
-		::MoleMole::UISurveyPointsWidgetController* __4__this; // 0x20
-		::GMBDKAPICHA* data; // 0x28
-		::System::Single timer; // 0x30
-		::System::Int32 newLevel; // 0x34
+		::KMBMNFKDFIK* viewdata; // 0x10
+		::JAPMCIHDCHB* data; // 0x18
+		::System::Action* __9__6; // 0x20
+		::MoleMole::UISurveyPointsWidgetController* __4__this; // 0x28
+		::System::Int32 newLevel; // 0x30
+		::System::Single timer; // 0x34
 
 		::System::Void _ctor()
 		{

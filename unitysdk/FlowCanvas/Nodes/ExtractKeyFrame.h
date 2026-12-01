@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Keyframe.h"
 
-#define FLOWCANVAS_NODES_EXTRACTKEYFRAME_INVOKE_OFFSET UNITYSDK_OFFSET(0x1DE976C0)
-#define FLOWCANVAS_NODES_EXTRACTKEYFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE976F0)
+#define FLOWCANVAS_NODES_EXTRACTKEYFRAME_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F4E4BC0)
+#define FLOWCANVAS_NODES_EXTRACTKEYFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E4BF0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractKeyFrame_TypeDefinitionIndex = 30211;
+	inline static constexpr unsigned int ExtractKeyFrame_TypeDefinitionIndex = 31554;
 
 	class ExtractKeyFrame
 	{

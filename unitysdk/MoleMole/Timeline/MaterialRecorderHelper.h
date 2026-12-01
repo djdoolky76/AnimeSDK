@@ -4,11 +4,11 @@
 
 namespace MoleMole::Timeline { class MaterialInfo; }
 
-#define MOLEMOLE_TIMELINE_MATERIALRECORDERHELPER_COPYFROM_OFFSET UNITYSDK_OFFSET(0x1F4855D0)
+#define MOLEMOLE_TIMELINE_MATERIALRECORDERHELPER_COPYFROM_OFFSET UNITYSDK_OFFSET(0x20B66630)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int MaterialRecorderHelper_TypeDefinitionIndex = 32277;
+	inline static constexpr unsigned int MaterialRecorderHelper_TypeDefinitionIndex = 33185;
 
 	class MaterialRecorderHelper : public ::System::Object
 	{

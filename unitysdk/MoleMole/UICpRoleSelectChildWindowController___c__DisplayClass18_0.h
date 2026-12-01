@@ -5,18 +5,18 @@
 namespace MoleMole { class UICpRoleSelectChildWindowController; }
 namespace MoleMole { class UICpRoleSelectDifficultyScript; }
 
-#define MOLEMOLE_UICPROLESELECTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB70230)
-#define MOLEMOLE_UICPROLESELECTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_0__ONENABLE_B__0_OFFSET UNITYSDK_OFFSET(0x1EB70240)
+#define MOLEMOLE_UICPROLESELECTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x21593DB0)
+#define MOLEMOLE_UICPROLESELECTCHILDWINDOWCONTROLLER___C__DISPLAYCLASS18_0__ONENABLE_B__0_OFFSET UNITYSDK_OFFSET(0x21593DC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICpRoleSelectChildWindowController___c__DisplayClass18_0_TypeDefinitionIndex = 96420;
+	inline static constexpr unsigned int UICpRoleSelectChildWindowController___c__DisplayClass18_0_TypeDefinitionIndex = 100510;
 
 	class UICpRoleSelectChildWindowController___c__DisplayClass18_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UICpRoleSelectDifficultyScript* sc; // 0x10
-		::MoleMole::UICpRoleSelectChildWindowController* __4__this; // 0x18
+		::MoleMole::UICpRoleSelectChildWindowController* __4__this; // 0x10
+		::MoleMole::UICpRoleSelectDifficultyScript* sc; // 0x18
 
 		::System::Void _ctor()
 		{

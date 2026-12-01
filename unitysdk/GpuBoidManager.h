@@ -16,128 +16,128 @@ namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define GPUBOIDMANAGER_BOIDCALCNEWPOSITIONSCOMPUTE_OFFSET UNITYSDK_OFFSET(0x1D6E99C0)
-#define GPUBOIDMANAGER_BOIDINITPOSITIONSCOMPUTE_OFFSET UNITYSDK_OFFSET(0x1D6E9790)
-#define GPUBOIDMANAGER_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1D6E92C0)
-#define GPUBOIDMANAGER_CREATEBOIDBUFFER_OFFSET UNITYSDK_OFFSET(0x1D6E8FA0)
-#define GPUBOIDMANAGER_CREATEDEBUGGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x1D6E9400)
-#define GPUBOIDMANAGER_DRAWBOIDBUFFER_OFFSET UNITYSDK_OFFSET(0x1D6EA3F0)
-#define GPUBOIDMANAGER_GET_BOUNDSFORCULLING_OFFSET UNITYSDK_OFFSET(0x1D6E93C0)
-#define GPUBOIDMANAGER_GET_ISVISIABLE_OFFSET UNITYSDK_OFFSET(0x1D6EA190)
-#define GPUBOIDMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x1D6E8930)
-#define GPUBOIDMANAGER_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x1D6E9520)
-#define GPUBOIDMANAGER_ISINCULLINGMASK_OFFSET UNITYSDK_OFFSET(0x1D6EA260)
-#define GPUBOIDMANAGER_ISVALID_OFFSET UNITYSDK_OFFSET(0x1D6EA1B0)
-#define GPUBOIDMANAGER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1D6E9130)
-#define GPUBOIDMANAGER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1D6E85F0)
-#define GPUBOIDMANAGER_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1D6E9320)
-#define GPUBOIDMANAGER_SET_BOUNDSFORCULLING_OFFSET UNITYSDK_OFFSET(0x1D6E93E0)
-#define GPUBOIDMANAGER_SET_ISVISIABLE_OFFSET UNITYSDK_OFFSET(0x1D6EA1A0)
-#define GPUBOIDMANAGER_UPDATEBOUNDS_OFFSET UNITYSDK_OFFSET(0x1D6E8990)
-#define GPUBOIDMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D6E9370)
-#define GPUBOIDMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D6EA6E0)
-#define GPUBOIDMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6EA610)
+#define GPUBOIDMANAGER_BOIDCALCNEWPOSITIONSCOMPUTE_OFFSET UNITYSDK_OFFSET(0x1EBD1DF0)
+#define GPUBOIDMANAGER_BOIDINITPOSITIONSCOMPUTE_OFFSET UNITYSDK_OFFSET(0x1EBD1BC0)
+#define GPUBOIDMANAGER_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1EBD16F0)
+#define GPUBOIDMANAGER_CREATEBOIDBUFFER_OFFSET UNITYSDK_OFFSET(0x1EBD12F0)
+#define GPUBOIDMANAGER_CREATEDEBUGGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x1EBD1830)
+#define GPUBOIDMANAGER_DRAWBOIDBUFFER_OFFSET UNITYSDK_OFFSET(0x1EBD2820)
+#define GPUBOIDMANAGER_GET_BOUNDSFORCULLING_OFFSET UNITYSDK_OFFSET(0x1EBD17F0)
+#define GPUBOIDMANAGER_GET_ISVISIABLE_OFFSET UNITYSDK_OFFSET(0x1EBD25C0)
+#define GPUBOIDMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x1EBD0C80)
+#define GPUBOIDMANAGER_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x1EBD1950)
+#define GPUBOIDMANAGER_ISINCULLINGMASK_OFFSET UNITYSDK_OFFSET(0x1EBD2690)
+#define GPUBOIDMANAGER_ISVALID_OFFSET UNITYSDK_OFFSET(0x1EBD25E0)
+#define GPUBOIDMANAGER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1EBD1480)
+#define GPUBOIDMANAGER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1EBD0860)
+#define GPUBOIDMANAGER_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1EBD17A0)
+#define GPUBOIDMANAGER_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1EBD1750)
+#define GPUBOIDMANAGER_SET_BOUNDSFORCULLING_OFFSET UNITYSDK_OFFSET(0x1EBD1810)
+#define GPUBOIDMANAGER_SET_ISVISIABLE_OFFSET UNITYSDK_OFFSET(0x1EBD25D0)
+#define GPUBOIDMANAGER_UPDATEBOUNDS_OFFSET UNITYSDK_OFFSET(0x1EBD0CE0)
+#define GPUBOIDMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBD2B10)
+#define GPUBOIDMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD2A40)
 
-inline static constexpr unsigned int GpuBoidManager_TypeDefinitionIndex = 26671;
+inline static constexpr unsigned int GpuBoidManager_TypeDefinitionIndex = 27380;
 
 class GpuBoidManager : public ::UnityEngine::MonoBehaviour
 {
 public:
-	static ::System::Int32* StaticGet__BoidInstanceBuffer()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DD0);
-	}
-	static ::System::Int32* StaticGet__SoftAndHardBoundsStrength()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DD4);
-	}
-	static ::System::Int32* StaticGet__AlignmentStrength()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DD8);
-	}
-	static ::System::Int32* StaticGet__LeaderInfluenceDistSq()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DDC);
-	}
-	static ::System::Int32* StaticGet__Boids()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DE0);
-	}
-	static ::System::Int32* StaticGet__ZConstraint()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DE4);
-	}
-	static ::System::Int32* StaticGet__InstanceMeshScale()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DE8);
-	}
-	static ::System::Int32* StaticGet__CohesionStrength()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DEC);
-	}
-	static ::System::Boolean* StaticGet_s_DebugBoidValid()
-	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DF0);
-	}
-	static ::System::Int32* StaticGet__MaxSpeed()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DF4);
-	}
-	static ::System::Int32* StaticGet__TestBoidConstant2()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DF8);
-	}
-	static ::System::Int32* StaticGet__DeltaTime()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6DFC);
-	}
 	static ::System::Int32* StaticGet__InvMass()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E00);
-	}
-	static ::System::Int32* StaticGet__RevertSpeed()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E04);
-	}
-	static ::System::Int32* StaticGet__MaxAccel()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E08);
-	}
-	static ::System::Int32* StaticGet__SqrPerceptionRange()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E0C);
-	}
-	static ::System::Int32* StaticGet__HardBounds()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E10);
-	}
-	static ::System::Int32* StaticGet__LeaderPosAndStrength()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E14);
-	}
-	static ::System::Int32* StaticGet__TestBoidConstant()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E18);
-	}
-	static ::System::Int32* StaticGet__BoidRadiusAndSq()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E1C);
-	}
-	static ::System::Int32* StaticGet__SeparationStrength()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E20);
-	}
-	static ::System::Int32* StaticGet__FlockObjectToWorld()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E24);
-	}
-	static ::System::Int32* StaticGet__NumBoids()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E28);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73C0);
 	}
 	static ::System::Int32* StaticGet__SeparationDistanceSq()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x6E2C);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73C4);
+	}
+	static ::System::Int32* StaticGet__SoftAndHardBoundsStrength()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73C8);
+	}
+	static ::System::Int32* StaticGet__BoidRadiusAndSq()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73CC);
+	}
+	static ::System::Int32* StaticGet__Boids()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73D0);
+	}
+	static ::System::Int32* StaticGet__BoidInstanceBuffer()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73D4);
+	}
+	static ::System::Int32* StaticGet__HardBounds()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73D8);
+	}
+	static ::System::Int32* StaticGet__AlignmentStrength()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73DC);
+	}
+	static ::System::Int32* StaticGet__FlockObjectToWorld()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73E0);
+	}
+	static ::System::Int32* StaticGet__TestBoidConstant2()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73E4);
+	}
+	static ::System::Int32* StaticGet__RevertSpeed()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73E8);
+	}
+	static ::System::Int32* StaticGet__LeaderInfluenceDistSq()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73EC);
+	}
+	static ::System::Int32* StaticGet__LeaderPosAndStrength()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73F0);
+	}
+	static ::System::Int32* StaticGet__CohesionStrength()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73F4);
+	}
+	static ::System::Boolean* StaticGet_s_DebugBoidValid()
+	{
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73F8);
+	}
+	static ::System::Int32* StaticGet__SqrPerceptionRange()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x73FC);
+	}
+	static ::System::Int32* StaticGet__MaxAccel()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x7400);
+	}
+	static ::System::Int32* StaticGet__ZConstraint()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x7404);
+	}
+	static ::System::Int32* StaticGet__DeltaTime()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x7408);
+	}
+	static ::System::Int32* StaticGet__TestBoidConstant()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x740C);
+	}
+	static ::System::Int32* StaticGet__NumBoids()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x7410);
+	}
+	static ::System::Int32* StaticGet__MaxSpeed()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x7414);
+	}
+	static ::System::Int32* StaticGet__InstanceMeshScale()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x7418);
+	}
+	static ::System::Int32* StaticGet__SeparationStrength()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(GpuBoidManager_TypeDefinitionIndex)->GetStaticField(0x741C);
 	}
 	// static const ::System::Int32 BLOCK_SIZE_X = 0x100; // 0x0
 	// static const ::System::Int32 MAX_INSTANCE_COUNT = 0x100; // 0x0
@@ -204,9 +204,9 @@ public:
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GPUBOIDMANAGER_ONVALIDATE_OFFSET))(this);
 	}
 
-	::System::Void Update()
+	::System::Void OnUpdate()
 	{
-		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GPUBOIDMANAGER_UPDATE_OFFSET))(this);
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GPUBOIDMANAGER_ONUPDATE_OFFSET))(this);
 	}
 
 	::UnityEngine::Bounds get_boundsForCulling()

@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickCollector_1_TimeListHeader_TypeDefinitionIndex = 8741;
+	inline static constexpr unsigned int TickCollector_1_TimeListHeader_TypeDefinitionIndex = 9103;
 
 	template <typename T>
 	struct alignas(8) TickCollector_1_TimeListHeader

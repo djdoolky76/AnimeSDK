@@ -3,15 +3,15 @@
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int StateNodeType_TypeDefinitionIndex = 56836;
+	inline static constexpr unsigned int StateNodeType_TypeDefinitionIndex = 86350;
 
 	enum class StateNodeType : ::System::Int32
 	{
+		State = 2,
+		AnyState = 5,
 		UpState = 4,
 		Exit = 1,
-		AnyState = 5,
-		Entry = 0,
-		State = 2,
 		SubState = 3,
+		Entry = 0,
 	};
 }

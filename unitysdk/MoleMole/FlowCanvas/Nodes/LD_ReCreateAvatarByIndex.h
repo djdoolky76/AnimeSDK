@@ -6,20 +6,20 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECREATEAVATARBYINDEX_PROCESS_OFFSET UNITYSDK_OFFSET(0x1430D590)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECREATEAVATARBYINDEX_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1430D4A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECREATEAVATARBYINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1430D980)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECREATEAVATARBYINDEX__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x1430D9C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECREATEAVATARBYINDEX_PROCESS_OFFSET UNITYSDK_OFFSET(0x131744B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECREATEAVATARBYINDEX_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x131743C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECREATEAVATARBYINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x13174900)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_RECREATEAVATARBYINDEX__REGISTERPORTS_B__2_0_OFFSET UNITYSDK_OFFSET(0x13174940)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_ReCreateAvatarByIndex_TypeDefinitionIndex = 90409;
+	inline static constexpr unsigned int LD_ReCreateAvatarByIndex_TypeDefinitionIndex = 49734;
 
 	class LD_ReCreateAvatarByIndex : public ::FlowCanvas::FlowNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* _flowOutput; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Int32>* TargetAvatarIndex; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::Int32>* TargetAvatarIndex; // 0xA8
+		::FlowCanvas::FlowOutput* _flowOutput; // 0xB0
 
 		::System::Void _ctor()
 		{

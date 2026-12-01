@@ -4,9 +4,9 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/System/Object.h"
 
-#define PARTMATERIALS__CTOR_OFFSET UNITYSDK_OFFSET(0x194C4CF0)
+#define PARTMATERIALS__CTOR_OFFSET UNITYSDK_OFFSET(0x187A6E10)
 
-inline static constexpr unsigned int PartMaterials_TypeDefinitionIndex = 73336;
+inline static constexpr unsigned int PartMaterials_TypeDefinitionIndex = 72841;
 
 class PartMaterials : public ::System::Object
 {

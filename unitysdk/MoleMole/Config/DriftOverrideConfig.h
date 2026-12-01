@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_DRIFTOVERRIDECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1641F8A0)
+#define MOLEMOLE_CONFIG_DRIFTOVERRIDECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17607070)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int DriftOverrideConfig_TypeDefinitionIndex = 73872;
+	inline static constexpr unsigned int DriftOverrideConfig_TypeDefinitionIndex = 65632;
 
 	class DriftOverrideConfig : public ::System::Object
 	{

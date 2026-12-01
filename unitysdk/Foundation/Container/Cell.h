@@ -3,13 +3,13 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Foundation/Container/CellLocation.h"
 
-#define FOUNDATION_CONTAINER_CELL_GET_ISEMPTY_OFFSET UNITYSDK_OFFSET(0x9A49C0)
-#define FOUNDATION_CONTAINER_CELL_GET_LOCATION_OFFSET UNITYSDK_OFFSET(0x9A49A0)
-#define FOUNDATION_CONTAINER_CELL__CTOR_OFFSET UNITYSDK_OFFSET(0x9A49E0)
+#define FOUNDATION_CONTAINER_CELL_GET_ISEMPTY_OFFSET UNITYSDK_OFFSET(0xA2A450)
+#define FOUNDATION_CONTAINER_CELL_GET_LOCATION_OFFSET UNITYSDK_OFFSET(0xA2A430)
+#define FOUNDATION_CONTAINER_CELL__CTOR_OFFSET UNITYSDK_OFFSET(0xA2A470)
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int Cell_TypeDefinitionIndex = 8965;
+	inline static constexpr unsigned int Cell_TypeDefinitionIndex = 8943;
 
 	struct alignas(4) Cell
 	{

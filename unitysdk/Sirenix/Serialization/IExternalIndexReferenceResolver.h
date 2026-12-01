@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int IExternalIndexReferenceResolver_TypeDefinitionIndex = 7524;
+	inline static constexpr unsigned int IExternalIndexReferenceResolver_TypeDefinitionIndex = 7529;
 
 	class IExternalIndexReferenceResolver
 	{

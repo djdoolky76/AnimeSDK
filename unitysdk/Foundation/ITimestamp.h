@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ITimestamp_TypeDefinitionIndex = 9020;
+	inline static constexpr unsigned int ITimestamp_TypeDefinitionIndex = 8947;
 
 	class ITimestamp
 	{

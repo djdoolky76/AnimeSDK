@@ -7,11 +7,11 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_SPECIALFOOTPRINTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1CED86E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_SPECIALFOOTPRINTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4F8410)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int SpecialFootPrintConfig_TypeDefinitionIndex = 26235;
+	inline static constexpr unsigned int SpecialFootPrintConfig_TypeDefinitionIndex = 27411;
 
 	class SpecialFootPrintConfig : public ::System::Object
 	{

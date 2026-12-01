@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int IInfiniteClipTrack_TypeDefinitionIndex = 32471;
+	inline static constexpr unsigned int IInfiniteClipTrack_TypeDefinitionIndex = 33379;
 
 	class IInfiniteClipTrack
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int IVisualEnvironmentE_TypeDefinitionIndex = 5926;
+	inline static constexpr unsigned int IVisualEnvironmentE_TypeDefinitionIndex = 5929;
 
 	class IVisualEnvironmentE
 	{

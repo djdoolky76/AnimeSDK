@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int UserCenterManager_UserCenterType_TypeDefinitionIndex = 20776;
+	inline static constexpr unsigned int UserCenterManager_UserCenterType_TypeDefinitionIndex = 21370;
 
 	enum class UserCenterManager_UserCenterType : ::System::Int32
 	{

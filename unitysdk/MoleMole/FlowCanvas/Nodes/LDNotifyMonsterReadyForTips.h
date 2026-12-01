@@ -5,20 +5,20 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDNOTIFYMONSTERREADYFORTIPS_INVOKE_OFFSET UNITYSDK_OFFSET(0x1190F230)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDNOTIFYMONSTERREADYFORTIPS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1190F430)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDNOTIFYMONSTERREADYFORTIPS__CTOR_OFFSET UNITYSDK_OFFSET(0x1190F410)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDNOTIFYMONSTERREADYFORTIPS_INVOKE_OFFSET UNITYSDK_OFFSET(0x16E4DB70)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDNOTIFYMONSTERREADYFORTIPS__CCTOR_OFFSET UNITYSDK_OFFSET(0x16E4DD70)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDNOTIFYMONSTERREADYFORTIPS__CTOR_OFFSET UNITYSDK_OFFSET(0x16E4DD50)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDNotifyMonsterReadyForTips_TypeDefinitionIndex = 44402;
+	inline static constexpr unsigned int LDNotifyMonsterReadyForTips_TypeDefinitionIndex = 47982;
 
 	class LDNotifyMonsterReadyForTips
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::MoleMole::Config::MonsterStrengthType, ::System::String*>** StaticGet_MonsterStrengthType2StringMap()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::MoleMole::Config::MonsterStrengthType, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(LDNotifyMonsterReadyForTips_TypeDefinitionIndex)->GetStaticField(0x51740);
+			return (::System::Collections::Generic::Dictionary_2<::MoleMole::Config::MonsterStrengthType, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(LDNotifyMonsterReadyForTips_TypeDefinitionIndex)->GetStaticField(0x550D0);
 		}
 		// static const ::System::String* IS_LAST_FIGHT; // 0x0
 		// static const ::System::String* NOT_LAST_FIGHT; // 0x0

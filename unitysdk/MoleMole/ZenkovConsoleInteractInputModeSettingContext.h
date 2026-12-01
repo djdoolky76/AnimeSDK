@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/EZenkovConsoleInteractInputMode.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_ZENKOVCONSOLEINTERACTINPUTMODESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14E5D9C0)
+#define MOLEMOLE_ZENKOVCONSOLEINTERACTINPUTMODESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16AB79D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ZenkovConsoleInteractInputModeSettingContext_TypeDefinitionIndex = 70615;
+	inline static constexpr unsigned int ZenkovConsoleInteractInputModeSettingContext_TypeDefinitionIndex = 43993;
 
 	class ZenkovConsoleInteractInputModeSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

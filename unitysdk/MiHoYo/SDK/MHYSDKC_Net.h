@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Net_TypeDefinitionIndex = 35242;
+	inline static constexpr unsigned int MHYSDKC_Net_TypeDefinitionIndex = 36150;
 
 	class MHYSDKC_Net : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MeshTopology_TypeDefinitionIndex = 5235;
+	inline static constexpr unsigned int MeshTopology_TypeDefinitionIndex = 5236;
 
 	enum class MeshTopology : ::System::Int32
 	{

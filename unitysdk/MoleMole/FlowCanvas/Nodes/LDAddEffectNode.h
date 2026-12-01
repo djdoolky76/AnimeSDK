@@ -5,12 +5,12 @@ namespace MoleMole::Battle { class Entity; }
 namespace MoleMole::FlowCanvas::Nodes { class ConfigPosRotWithReferTarget; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDADDEFFECTNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x142F7690)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDADDEFFECTNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x142F78E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDADDEFFECTNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1315E080)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDADDEFFECTNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1315E310)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDAddEffectNode_TypeDefinitionIndex = 47193;
+	inline static constexpr unsigned int LDAddEffectNode_TypeDefinitionIndex = 96310;
 
 	class LDAddEffectNode
 	{

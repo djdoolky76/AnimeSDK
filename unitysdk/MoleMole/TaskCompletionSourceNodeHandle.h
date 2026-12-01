@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class FJMFECAAPHD;
+class NLKNOCGFJLA;
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TaskCompletionSourceNodeHandle_TypeDefinitionIndex = 45761;
+	inline static constexpr unsigned int TaskCompletionSourceNodeHandle_TypeDefinitionIndex = 52017;
 
 	struct alignas(8) TaskCompletionSourceNodeHandle
 	{
-		::FJMFECAAPHD* node; // 0x10
+		::NLKNOCGFJLA* node; // 0x10
 	};
 }

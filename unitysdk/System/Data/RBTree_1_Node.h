@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace System::Data
 {
-	inline static constexpr unsigned int RBTree_1_Node_TypeDefinitionIndex = 37327;
+	inline static constexpr unsigned int RBTree_1_Node_TypeDefinitionIndex = 38245;
 
 	template <typename T>
 	struct alignas(8) RBTree_1_Node

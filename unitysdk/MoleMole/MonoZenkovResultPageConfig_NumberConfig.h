@@ -6,7 +6,7 @@ namespace UnityEngine { class GameObject; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoZenkovResultPageConfig_NumberConfig_TypeDefinitionIndex = 87884;
+	inline static constexpr unsigned int MonoZenkovResultPageConfig_NumberConfig_TypeDefinitionIndex = 72814;
 
 	struct alignas(8) MonoZenkovResultPageConfig_NumberConfig
 	{

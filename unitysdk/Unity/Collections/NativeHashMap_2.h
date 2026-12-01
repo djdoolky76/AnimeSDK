@@ -5,7 +5,7 @@
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int NativeHashMap_2_TypeDefinitionIndex = 18017;
+	inline static constexpr unsigned int NativeHashMap_2_TypeDefinitionIndex = 18577;
 
 	template <typename T1, typename T2>
 	struct alignas(8) NativeHashMap_2

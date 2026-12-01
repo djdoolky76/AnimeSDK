@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NativeMemoryView_1_TypeDefinitionIndex = 9109;
+	inline static constexpr unsigned int NativeMemoryView_1_TypeDefinitionIndex = 9095;
 
 	template <typename T>
 	struct alignas(8) NativeMemoryView_1

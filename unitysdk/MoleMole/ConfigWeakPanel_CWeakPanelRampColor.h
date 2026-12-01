@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define MOLEMOLE_CONFIGWEAKPANEL_CWEAKPANELRAMPCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x142CEC30)
+#define MOLEMOLE_CONFIGWEAKPANEL_CWEAKPANELRAMPCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1662B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigWeakPanel_CWeakPanelRampColor_TypeDefinitionIndex = 85871;
+	inline static constexpr unsigned int ConfigWeakPanel_CWeakPanelRampColor_TypeDefinitionIndex = 63649;
 
 	class ConfigWeakPanel_CWeakPanelRampColor : public ::System::Object
 	{

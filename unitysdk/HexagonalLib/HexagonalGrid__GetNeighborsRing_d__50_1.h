@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2, typename T3> class Func_3
 
 namespace HexagonalLib
 {
-	inline static constexpr unsigned int HexagonalGrid__GetNeighborsRing_d__50_1_TypeDefinitionIndex = 28718;
+	inline static constexpr unsigned int HexagonalGrid__GetNeighborsRing_d__50_1_TypeDefinitionIndex = 29926;
 
 	template <typename T>
 	class HexagonalGrid__GetNeighborsRing_d__50_1 : public ::System::Object

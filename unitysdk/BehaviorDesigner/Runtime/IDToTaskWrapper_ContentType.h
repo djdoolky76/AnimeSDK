@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int IDToTaskWrapper_ContentType_TypeDefinitionIndex = 33441;
+	inline static constexpr unsigned int IDToTaskWrapper_ContentType_TypeDefinitionIndex = 34349;
 
 	enum class IDToTaskWrapper_ContentType : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/Config/ConfigPageCamera.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_CONFIG_HOLLOWRESULTCONFIGPAGECAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0xFAD02D0)
+#define MOLEMOLE_CONFIG_HOLLOWRESULTCONFIGPAGECAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x125C0930)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowResultConfigPageCamera_TypeDefinitionIndex = 39541;
+	inline static constexpr unsigned int HollowResultConfigPageCamera_TypeDefinitionIndex = 65536;
 
 	class HollowResultConfigPageCamera : public ::MoleMole::Config::ConfigPageCamera
 	{

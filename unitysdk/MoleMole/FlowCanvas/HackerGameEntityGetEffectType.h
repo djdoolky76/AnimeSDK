@@ -4,12 +4,12 @@
 
 namespace MoleMole { class ChessEntity; }
 
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEENTITYGETEFFECTTYPE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1622D470)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEENTITYGETEFFECTTYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1622D520)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEENTITYGETEFFECTTYPE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1341ED70)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEENTITYGETEFFECTTYPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1341EE20)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int HackerGameEntityGetEffectType_TypeDefinitionIndex = 73695;
+	inline static constexpr unsigned int HackerGameEntityGetEffectType_TypeDefinitionIndex = 65824;
 
 	class HackerGameEntityGetEffectType
 	{

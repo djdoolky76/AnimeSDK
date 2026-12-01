@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_ConfigSpeedModifier_SlopeV2_Type_TypeDefinitionIndex = 54277;
+	inline static constexpr unsigned int ConfigZipLine_ConfigSpeedModifier_SlopeV2_Type_TypeDefinitionIndex = 64219;
 
 	enum class ConfigZipLine_ConfigSpeedModifier_SlopeV2_Type : ::System::Int32
 	{

@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIVIEWREFERENCE_SHOWEXPORTDIR_OFFSET UNITYSDK_OFFSET(0x14E2E470)
-#define MOLEMOLE_UIVIEWREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x14E2E4C0)
+#define MOLEMOLE_UIVIEWREFERENCE_SHOWEXPORTDIR_OFFSET UNITYSDK_OFFSET(0x176D1FF0)
+#define MOLEMOLE_UIVIEWREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x176D2040)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIViewReference_TypeDefinitionIndex = 61591;
+	inline static constexpr unsigned int UIViewReference_TypeDefinitionIndex = 57555;
 
 	class UIViewReference : public ::MoleMole::UIExportCollection
 	{

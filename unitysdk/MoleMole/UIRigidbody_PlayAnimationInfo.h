@@ -6,23 +6,26 @@ namespace Spine::Unity { class SkeletonAnimation; }
 namespace System { class String; }
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_UIRIGIDBODY_PLAYANIMATIONINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x18EE7EF0)
+#define MOLEMOLE_UIRIGIDBODY_PLAYANIMATIONINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5ED610)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRigidbody_PlayAnimationInfo_TypeDefinitionIndex = 91376;
+	inline static constexpr unsigned int UIRigidbody_PlayAnimationInfo_TypeDefinitionIndex = 74100;
 
 	class UIRigidbody_PlayAnimationInfo : public ::System::Object
 	{
 	public:
-		::UnityEngine::Animation* Target; // 0x10
-		::Spine::Unity::SkeletonAnimation* SkeletalTarget; // 0x18
-		::System::String* SkeletalAnimationName; // 0x20
-		::System::String* SkeletalIdleName; // 0x28
-		::System::String* ClipName; // 0x30
-		::System::String* StartMusic; // 0x38
-		::System::String* EndMusic; // 0x40
-		::System::String* UIDisableMusic; // 0x48
+		::System::Boolean IsOnce; // 0x10
+		::System::Byte _padding0[0x7];
+		::UnityEngine::Animation* Target; // 0x18
+		::Spine::Unity::SkeletonAnimation* SkeletalTarget; // 0x20
+		::System::String* SkeletalAnimationName; // 0x28
+		::System::String* SkeletalIdleName; // 0x30
+		::System::String* ClipName; // 0x38
+		::System::String* ResetClipName; // 0x40
+		::System::String* StartMusic; // 0x48
+		::System::String* EndMusic; // 0x50
+		::System::String* UIDisableMusic; // 0x58
 
 		::System::Void _ctor()
 		{

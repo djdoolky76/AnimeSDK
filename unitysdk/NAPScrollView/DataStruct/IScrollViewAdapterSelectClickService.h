@@ -3,7 +3,7 @@
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int IScrollViewAdapterSelectClickService_TypeDefinitionIndex = 42723;
+	inline static constexpr unsigned int IScrollViewAdapterSelectClickService_TypeDefinitionIndex = 64974;
 
 	class IScrollViewAdapterSelectClickService
 	{

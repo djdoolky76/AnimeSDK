@@ -5,13 +5,13 @@
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-#define FOUNDATION_DELEGATEX_CALLSAFELY_1_OFFSET UNITYSDK_OFFSET(0x1F2D5920)
-#define FOUNDATION_DELEGATEX_INVOKESAFELY_1_OFFSET UNITYSDK_OFFSET(0x1F2D57A0)
-#define FOUNDATION_DELEGATEX_INVOKESAFELY_OFFSET UNITYSDK_OFFSET(0x1F2D55E0)
+#define FOUNDATION_DELEGATEX_CALLSAFELY_1_OFFSET UNITYSDK_OFFSET(0x20883C20)
+#define FOUNDATION_DELEGATEX_INVOKESAFELY_1_OFFSET UNITYSDK_OFFSET(0x20883AA0)
+#define FOUNDATION_DELEGATEX_INVOKESAFELY_OFFSET UNITYSDK_OFFSET(0x208838E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int DelegateX_TypeDefinitionIndex = 8344;
+	inline static constexpr unsigned int DelegateX_TypeDefinitionIndex = 8720;
 
 	class DelegateX : public ::System::Object
 	{

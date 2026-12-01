@@ -6,11 +6,11 @@
 #include "unitysdk/Unity/Collections/NativeHashMap_2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define NPCCROWD_ABILITY_CROWDSPLINESNAPSHOT_ISVALIDFORSAMPLING_OFFSET UNITYSDK_OFFSET(0x633FB0)
+#define NPCCROWD_ABILITY_CROWDSPLINESNAPSHOT_ISVALIDFORSAMPLING_OFFSET UNITYSDK_OFFSET(0x6D4AF0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int CrowdSplineSnapshot_TypeDefinitionIndex = 78263;
+	inline static constexpr unsigned int CrowdSplineSnapshot_TypeDefinitionIndex = 93757;
 
 	struct alignas(8) CrowdSplineSnapshot
 	{

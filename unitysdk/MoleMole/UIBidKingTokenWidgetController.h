@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIGeneralTokenWidgetController.h"
+
+namespace System { class EventArgs; }
+
+#define MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER_FBLNAICPIDG_OFFSET UNITYSDK_OFFSET(0x1C447B40)
+#define MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1C4470B0)
+#define MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER_POIHAPPANCH_OFFSET UNITYSDK_OFFSET(0x1C447750)
+#define MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER_REFRESHBIDKINGVIEW_OFFSET UNITYSDK_OFFSET(0x1C447280)
+#define MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER_SETBIDKINGITEM_OFFSET UNITYSDK_OFFSET(0x1C447150)
+#define MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4476E0)
+#define MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1C447740)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIBidKingTokenWidgetController_TypeDefinitionIndex = 68734;
+
+	class UIBidKingTokenWidgetController : public ::MoleMole::UIGeneralTokenWidgetController
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void SetBidKingItem()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER_SETBIDKINGITEM_OFFSET))(this);
+		}
+
+		::System::Void RefreshBidKingView()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER_REFRESHBIDKINGVIEW_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void POIHAPPANCH()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER_POIHAPPANCH_OFFSET))(this);
+		}
+
+		::System::Void FBLNAICPIDG(::System::EventArgs* JKPKOLGAMFD)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::EventArgs*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBIDKINGTOKENWIDGETCONTROLLER_FBLNAICPIDG_OFFSET))(this, JKPKOLGAMFD);
+		}
+	};
+}

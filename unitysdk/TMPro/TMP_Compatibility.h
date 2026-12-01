@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/TMPro/TextAlignmentOptions.h"
 
-#define TMPRO_TMP_COMPATIBILITY_CONVERTTEXTALIGNMENTENUMVALUES_OFFSET UNITYSDK_OFFSET(0x2002B2D0)
+#define TMPRO_TMP_COMPATIBILITY_CONVERTTEXTALIGNMENTENUMVALUES_OFFSET UNITYSDK_OFFSET(0x217A7890)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_Compatibility_TypeDefinitionIndex = 37774;
+	inline static constexpr unsigned int TMP_Compatibility_TypeDefinitionIndex = 38692;
 
 	class TMP_Compatibility : public ::System::Object
 	{

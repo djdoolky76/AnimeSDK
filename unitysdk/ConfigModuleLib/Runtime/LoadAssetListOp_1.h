@@ -10,7 +10,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int LoadAssetListOp_1_TypeDefinitionIndex = 8531;
+	inline static constexpr unsigned int LoadAssetListOp_1_TypeDefinitionIndex = 7840;
 
 	template <typename T>
 	class LoadAssetListOp_1

@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/DFMEBNHHCDP.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/MGEKAMGBCCL.h"
+
+class CGKHKPFHPAE;
+class FFAMPOCOKKA;
+
+#define JANPLHDJIOI_DOMHAGGCLBP_OFFSET UNITYSDK_OFFSET(0x165B0690)
+#define JANPLHDJIOI_IOHIOPCDCBF_OFFSET UNITYSDK_OFFSET(0x165B0710)
+#define JANPLHDJIOI_JNKGPKKGAGE_OFFSET UNITYSDK_OFFSET(0x165B06A0)
+#define JANPLHDJIOI_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x165B0770)
+#define JANPLHDJIOI__CTOR_OFFSET UNITYSDK_OFFSET(0x165B0760)
+
+inline static constexpr unsigned int JANPLHDJIOI_TypeDefinitionIndex = 43365;
+
+class JANPLHDJIOI : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JANPLHDJIOI__CTOR_OFFSET))(this);
+	}
+
+	::DFMEBNHHCDP DOMHAGGCLBP()
+	{
+		return ((::DFMEBNHHCDP(*)(::PVOID))((::PBYTE)hIl2Cpp + JANPLHDJIOI_DOMHAGGCLBP_OFFSET))(this);
+	}
+
+	::CGKHKPFHPAE* JNKGPKKGAGE(::MGEKAMGBCCL BCHICEFAALO)
+	{
+		return ((::CGKHKPFHPAE*(*)(::PVOID, ::MGEKAMGBCCL))((::PBYTE)hIl2Cpp + JANPLHDJIOI_JNKGPKKGAGE_OFFSET))(this, BCHICEFAALO);
+	}
+
+	::System::Void IOHIOPCDCBF(::CGKHKPFHPAE* DIFMLICNKEM)
+	{
+		return ((::System::Void(*)(::PVOID, ::CGKHKPFHPAE*))((::PBYTE)hIl2Cpp + JANPLHDJIOI_IOHIOPCDCBF_OFFSET))(this, DIFMLICNKEM);
+	}
+
+	::System::Void KBMCCJFGBFI(::FFAMPOCOKKA* DIFMLICNKEM)
+	{
+		return ((::System::Void(*)(::PVOID, ::FFAMPOCOKKA*))((::PBYTE)hIl2Cpp + JANPLHDJIOI_KBMCCJFGBFI_OFFSET))(this, DIFMLICNKEM);
+	}
+};

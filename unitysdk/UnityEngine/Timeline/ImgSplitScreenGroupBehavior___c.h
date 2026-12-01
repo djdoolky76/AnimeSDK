@@ -6,29 +6,29 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine::Timeline { class EventTriggerMarker; }
 namespace UnityEngine::Timeline { class IMarker; }
 
-#define UNITYENGINE_TIMELINE_IMGSPLITSCREENGROUPBEHAVIOR___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD7A9A0)
-#define UNITYENGINE_TIMELINE_IMGSPLITSCREENGROUPBEHAVIOR___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD7A9E0)
-#define UNITYENGINE_TIMELINE_IMGSPLITSCREENGROUPBEHAVIOR___C__PROCESSFRAME_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FD7A9F0)
-#define UNITYENGINE_TIMELINE_IMGSPLITSCREENGROUPBEHAVIOR___C__PROCESSFRAME_B__23_1_OFFSET UNITYSDK_OFFSET(0x1FD7AA60)
+#define UNITYENGINE_TIMELINE_IMGSPLITSCREENGROUPBEHAVIOR___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x214C0180)
+#define UNITYENGINE_TIMELINE_IMGSPLITSCREENGROUPBEHAVIOR___C__CTOR_OFFSET UNITYSDK_OFFSET(0x214C01C0)
+#define UNITYENGINE_TIMELINE_IMGSPLITSCREENGROUPBEHAVIOR___C__PROCESSFRAME_B__23_0_OFFSET UNITYSDK_OFFSET(0x214C01D0)
+#define UNITYENGINE_TIMELINE_IMGSPLITSCREENGROUPBEHAVIOR___C__PROCESSFRAME_B__23_1_OFFSET UNITYSDK_OFFSET(0x214C0240)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ImgSplitScreenGroupBehavior___c_TypeDefinitionIndex = 32432;
+	inline static constexpr unsigned int ImgSplitScreenGroupBehavior___c_TypeDefinitionIndex = 33340;
 
 	class ImgSplitScreenGroupBehavior___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ImgSplitScreenGroupBehavior___c_TypeDefinitionIndex)->GetStaticField(0x29140);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ImgSplitScreenGroupBehavior___c_TypeDefinitionIndex)->GetStaticField(0x2A530);
 		}
 		static ::System::Func_2<::UnityEngine::Timeline::EventTriggerMarker*, ::System::Boolean>** StaticGet___9__23_1()
 		{
-			return (::System::Func_2<::UnityEngine::Timeline::EventTriggerMarker*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(ImgSplitScreenGroupBehavior___c_TypeDefinitionIndex)->GetStaticField(0x29148);
+			return (::System::Func_2<::UnityEngine::Timeline::EventTriggerMarker*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(ImgSplitScreenGroupBehavior___c_TypeDefinitionIndex)->GetStaticField(0x2A538);
 		}
 		static ::System::Func_2<::UnityEngine::Timeline::IMarker*, ::UnityEngine::Timeline::EventTriggerMarker*>** StaticGet___9__23_0()
 		{
-			return (::System::Func_2<::UnityEngine::Timeline::IMarker*, ::UnityEngine::Timeline::EventTriggerMarker*>**)Il2CppClass::FromTypeDefinitionIndex(ImgSplitScreenGroupBehavior___c_TypeDefinitionIndex)->GetStaticField(0x29150);
+			return (::System::Func_2<::UnityEngine::Timeline::IMarker*, ::UnityEngine::Timeline::EventTriggerMarker*>**)Il2CppClass::FromTypeDefinitionIndex(ImgSplitScreenGroupBehavior___c_TypeDefinitionIndex)->GetStaticField(0x2A540);
 		}
 
 		static ::System::Void _cctor()

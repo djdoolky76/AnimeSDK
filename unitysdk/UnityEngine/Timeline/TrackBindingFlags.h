@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TrackBindingFlags_TypeDefinitionIndex = 32499;
+	inline static constexpr unsigned int TrackBindingFlags_TypeDefinitionIndex = 33407;
 
 	enum class TrackBindingFlags : ::System::Int32
 	{

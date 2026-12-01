@@ -4,7 +4,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int SparseArrayFreeIndex_TypeDefinitionIndex = 8809;
+	inline static constexpr unsigned int SparseArrayFreeIndex_TypeDefinitionIndex = 8963;
 
 	struct alignas(4) SparseArrayFreeIndex
 	{

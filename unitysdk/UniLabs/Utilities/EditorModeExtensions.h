@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UniLabs/Utilities/EditorMode.h"
 
-#define UNILABS_UTILITIES_EDITORMODEEXTENSIONS_HASFLAGFAST_OFFSET UNITYSDK_OFFSET(0x1FFBDE00)
+#define UNILABS_UTILITIES_EDITORMODEEXTENSIONS_HASFLAGFAST_OFFSET UNITYSDK_OFFSET(0x21736DE0)
 
 namespace UniLabs::Utilities
 {
-	inline static constexpr unsigned int EditorModeExtensions_TypeDefinitionIndex = 96685;
+	inline static constexpr unsigned int EditorModeExtensions_TypeDefinitionIndex = 100731;
 
 	class EditorModeExtensions : public ::System::Object
 	{

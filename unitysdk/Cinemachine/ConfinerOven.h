@@ -11,18 +11,18 @@
 namespace Cinemachine { class ConfinerOven_BakedSolution; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CINEMACHINE_CONFINEROVEN_BAKECONFINER_OFFSET UNITYSDK_OFFSET(0x1FE47FE0)
-#define CINEMACHINE_CONFINEROVEN_COMPUTESKELETON_OFFSET UNITYSDK_OFFSET(0x1FE484B0)
-#define CINEMACHINE_CONFINEROVEN_GETBAKEDSOLUTION_OFFSET UNITYSDK_OFFSET(0x1FE47AF0)
-#define CINEMACHINE_CONFINEROVEN_GETPOLYGONBOUNDINGBOX_OFFSET UNITYSDK_OFFSET(0x1FE47EF0)
-#define CINEMACHINE_CONFINEROVEN_GET_STATE_OFFSET UNITYSDK_OFFSET(0x1FE47ED0)
-#define CINEMACHINE_CONFINEROVEN_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1FE47490)
-#define CINEMACHINE_CONFINEROVEN_SET_STATE_OFFSET UNITYSDK_OFFSET(0x1FE47EE0)
-#define CINEMACHINE_CONFINEROVEN__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE473C0)
+#define CINEMACHINE_CONFINEROVEN_BAKECONFINER_OFFSET UNITYSDK_OFFSET(0x215A9C10)
+#define CINEMACHINE_CONFINEROVEN_COMPUTESKELETON_OFFSET UNITYSDK_OFFSET(0x215AA0E0)
+#define CINEMACHINE_CONFINEROVEN_GETBAKEDSOLUTION_OFFSET UNITYSDK_OFFSET(0x215A9720)
+#define CINEMACHINE_CONFINEROVEN_GETPOLYGONBOUNDINGBOX_OFFSET UNITYSDK_OFFSET(0x215A9B20)
+#define CINEMACHINE_CONFINEROVEN_GET_STATE_OFFSET UNITYSDK_OFFSET(0x215A9B00)
+#define CINEMACHINE_CONFINEROVEN_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x215A90C0)
+#define CINEMACHINE_CONFINEROVEN_SET_STATE_OFFSET UNITYSDK_OFFSET(0x215A9B10)
+#define CINEMACHINE_CONFINEROVEN__CTOR_OFFSET UNITYSDK_OFFSET(0x215A8FF0)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int ConfinerOven_TypeDefinitionIndex = 34314;
+	inline static constexpr unsigned int ConfinerOven_TypeDefinitionIndex = 35222;
 
 	class ConfinerOven : public ::System::Object
 	{
@@ -30,15 +30,15 @@ namespace Cinemachine
 		// static const ::System::Int64 k_FloatToIntScaler = 0x186A0; // 0x0
 		// static const ::System::Single k_IntToFloatScaler; // 0x0
 		// static const ::System::Single k_MinStepSize; // 0x0
-		::Cinemachine::ConfinerOven_BakingStateCache m_Cache; // 0x10
-		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::ClipperLib::IntPoint>*>* m_Skeleton; // 0x58
+		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::ClipperLib::IntPoint>*>* m_Skeleton; // 0x10
+		::Cinemachine::ConfinerOven_BakingStateCache m_Cache; // 0x18
 		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::ClipperLib::IntPoint>*>* m_OriginalPolygon; // 0x60
-		::System::Single m_MinFrustumHeightWithBones; // 0x68
+		::Cinemachine::ConfinerOven_BakingState _State_k__BackingField; // 0x68
 		::Cinemachine::ConfinerOven_AspectStretcher m_AspectStretcher; // 0x6C
 		::UnityEngine::Rect m_PolygonRect; // 0x78
 		::System::Single m_maxComputationTimeForFullSkeletonBakeInSeconds; // 0x88
-		::Cinemachine::ConfinerOven_BakingState _State_k__BackingField; // 0x8C
-		::System::Single m_BakeProgress; // 0x90
+		::System::Single m_BakeProgress; // 0x8C
+		::System::Single m_MinFrustumHeightWithBones; // 0x90
 
 		::System::Void _ctor(::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::UnityEngine::Vector2>*>*& inputPath, ::System::Single& aspectRatio, ::System::Single maxFrustumHeight)
 		{

@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/XftWeapon/XWeaponTrail.h"
 
-#define MOLEMOLE_BATTLE_XWEAPONTRAILCUSTOM__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6D6E0)
+#define MOLEMOLE_BATTLE_XWEAPONTRAILCUSTOM__CTOR_OFFSET UNITYSDK_OFFSET(0x20392240)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int XWeaponTrailCustom_TypeDefinitionIndex = 37964;
+	inline static constexpr unsigned int XWeaponTrailCustom_TypeDefinitionIndex = 38883;
 
 	class XWeaponTrailCustom : public ::XftWeapon::XWeaponTrail
 	{
 	public:
-		::System::Single CloseDuration; // 0x1F8
+		::System::Single CloseDuration; // 0x200
 
 		::System::Void _ctor()
 		{

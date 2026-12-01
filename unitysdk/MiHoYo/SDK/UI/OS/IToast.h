@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int IToast_TypeDefinitionIndex = 19742;
+	inline static constexpr unsigned int IToast_TypeDefinitionIndex = 20318;
 
 	class IToast
 	{

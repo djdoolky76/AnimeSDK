@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UISocialCircleFriendCardContext; }
 
-#define MOLEMOLE_UISOCIALCIRCLEFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x164A9FE0)
-#define MOLEMOLE_UISOCIALCIRCLEFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__INITCIRCLEPLAYERICONBTN_B__0_OFFSET UNITYSDK_OFFSET(0x164A9FF0)
+#define MOLEMOLE_UISOCIALCIRCLEFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x182ECAC0)
+#define MOLEMOLE_UISOCIALCIRCLEFRIENDCARDROWWIDGETCONTROLLER___C__DISPLAYCLASS8_0__INITCIRCLEPLAYERICONBTN_B__0_OFFSET UNITYSDK_OFFSET(0x182ECAD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleFriendCardRowWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 91326;
+	inline static constexpr unsigned int UISocialCircleFriendCardRowWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 46933;
 
 	class UISocialCircleFriendCardRowWidgetController___c__DisplayClass8_0 : public ::System::Object
 	{

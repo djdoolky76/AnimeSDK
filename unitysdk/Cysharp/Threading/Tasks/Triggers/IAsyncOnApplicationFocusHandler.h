@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnApplicationFocusHandler_TypeDefinitionIndex = 31399;
+	inline static constexpr unsigned int IAsyncOnApplicationFocusHandler_TypeDefinitionIndex = 32307;
 
 	class IAsyncOnApplicationFocusHandler
 	{

@@ -5,23 +5,23 @@
 
 namespace MoleMole { class UIPhotoWallPageController; }
 
-#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS85_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18FE7800)
-#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS85_0__MOVECAMERATO_B__0_OFFSET UNITYSDK_OFFSET(0x18FE7810)
-#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS85_0__MOVECAMERATO_B__1_OFFSET UNITYSDK_OFFSET(0x18FE7820)
-#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS85_0__MOVECAMERATO_B__2_OFFSET UNITYSDK_OFFSET(0x18FE7A70)
+#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS85_0__CTOR_OFFSET UNITYSDK_OFFSET(0x183EBF00)
+#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS85_0__MOVECAMERATO_B__0_OFFSET UNITYSDK_OFFSET(0x183EBF10)
+#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS85_0__MOVECAMERATO_B__1_OFFSET UNITYSDK_OFFSET(0x183EBF20)
+#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS85_0__MOVECAMERATO_B__2_OFFSET UNITYSDK_OFFSET(0x183EC170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPhotoWallPageController___c__DisplayClass85_0_TypeDefinitionIndex = 46562;
+	inline static constexpr unsigned int UIPhotoWallPageController___c__DisplayClass85_0_TypeDefinitionIndex = 88477;
 
 	class UIPhotoWallPageController___c__DisplayClass85_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIPhotoWallPageController* __4__this; // 0x10
-		::UnityEngine::Vector2 deltaPos; // 0x18
-		::System::Single time; // 0x20
-		::UnityEngine::Vector2 currentPos; // 0x24
-		::System::Single currentFov; // 0x2C
+		::UnityEngine::Vector2 currentPos; // 0x18
+		::UnityEngine::Vector2 deltaPos; // 0x20
+		::System::Single currentFov; // 0x28
+		::System::Single time; // 0x2C
 		::System::Single fov; // 0x30
 
 		::System::Void _ctor()

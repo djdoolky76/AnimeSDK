@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define UNITYENGINE_RESOURCEREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDB2580)
+#define UNITYENGINE_RESOURCEREQUEST__CTOR_OFFSET UNITYSDK_OFFSET(0x204C9420)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ResourceRequest_TypeDefinitionIndex = 5320;
+	inline static constexpr unsigned int ResourceRequest_TypeDefinitionIndex = 5321;
 
 	class ResourceRequest : public ::UnityEngine::AsyncOperation
 	{

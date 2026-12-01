@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int TargetUIOperation_TypeDefinitionIndex = 55204;
+	inline static constexpr unsigned int TargetUIOperation_TypeDefinitionIndex = 59928;
 
 	enum class TargetUIOperation : ::System::Int32
 	{

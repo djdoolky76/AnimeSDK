@@ -5,13 +5,13 @@
 namespace UnityEngine { class Canvas; }
 namespace UnityEngine { class Transform; }
 
-#define UNITYENGINE_UI_PARTICLEAUTOORDER_SEARCHCANVAS_OFFSET UNITYSDK_OFFSET(0x1E1B12B0)
-#define UNITYENGINE_UI_PARTICLEAUTOORDER_START_OFFSET UNITYSDK_OFFSET(0x1E1B0E80)
-#define UNITYENGINE_UI_PARTICLEAUTOORDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1B1590)
+#define UNITYENGINE_UI_PARTICLEAUTOORDER_SEARCHCANVAS_OFFSET UNITYSDK_OFFSET(0x1F71C9D0)
+#define UNITYENGINE_UI_PARTICLEAUTOORDER_START_OFFSET UNITYSDK_OFFSET(0x1F71C5A0)
+#define UNITYENGINE_UI_PARTICLEAUTOORDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F71CCB0)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ParticleAutoOrder_TypeDefinitionIndex = 92944;
+	inline static constexpr unsigned int ParticleAutoOrder_TypeDefinitionIndex = 81721;
 
 	class ParticleAutoOrder : public ::UnityEngine::MonoBehaviour
 	{

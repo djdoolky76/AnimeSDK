@@ -3,12 +3,12 @@
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvyPlane_TypeDefinitionIndex = 37629;
+	inline static constexpr unsigned int CurvyPlane_TypeDefinitionIndex = 38606;
 
 	enum class CurvyPlane : ::System::Int32
 	{
-		XY = 0,
 		XZ = 1,
+		XY = 0,
 		YZ = 2,
 	};
 }

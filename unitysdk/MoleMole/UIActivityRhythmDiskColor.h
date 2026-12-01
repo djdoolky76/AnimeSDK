@@ -3,16 +3,16 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityRhythmDiskColor_TypeDefinitionIndex = 41684;
+	inline static constexpr unsigned int UIActivityRhythmDiskColor_TypeDefinitionIndex = 84166;
 
 	enum class UIActivityRhythmDiskColor : ::System::Int32
 	{
-		Green = 3,
-		Purple = 0,
 		Blue = 1,
-		NavyBlue = 2,
-		Yellow = 4,
+		Green = 3,
 		Orange = 5,
+		Yellow = 4,
 		Red = 6,
+		NavyBlue = 2,
+		Purple = 0,
 	};
 }

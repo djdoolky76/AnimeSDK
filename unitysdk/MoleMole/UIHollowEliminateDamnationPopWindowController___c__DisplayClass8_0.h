@@ -6,20 +6,20 @@ namespace MoleMole { class UIHollowEliminateDamnationPopWindowController; }
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIHOLLOWELIMINATEDAMNATIONPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18CC8AD0)
-#define MOLEMOLE_UIHOLLOWELIMINATEDAMNATIONPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__STARTREMOVE_B__0_OFFSET UNITYSDK_OFFSET(0x18CC8AE0)
-#define MOLEMOLE_UIHOLLOWELIMINATEDAMNATIONPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__STARTREMOVE_B__1_OFFSET UNITYSDK_OFFSET(0x18CC8B70)
+#define MOLEMOLE_UIHOLLOWELIMINATEDAMNATIONPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2BE910)
+#define MOLEMOLE_UIHOLLOWELIMINATEDAMNATIONPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__STARTREMOVE_B__0_OFFSET UNITYSDK_OFFSET(0x1A2BE920)
+#define MOLEMOLE_UIHOLLOWELIMINATEDAMNATIONPOPWINDOWCONTROLLER___C__DISPLAYCLASS8_0__STARTREMOVE_B__1_OFFSET UNITYSDK_OFFSET(0x1A2BE9B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowEliminateDamnationPopWindowController___c__DisplayClass8_0_TypeDefinitionIndex = 67258;
+	inline static constexpr unsigned int UIHollowEliminateDamnationPopWindowController___c__DisplayClass8_0_TypeDefinitionIndex = 67155;
 
 	class UIHollowEliminateDamnationPopWindowController___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::System::Action* __9__1; // 0x10
+		::MoleMole::UIHollowEliminateDamnationPopWindowController* __4__this; // 0x10
 		::System::String* fadeOutName; // 0x18
-		::MoleMole::UIHollowEliminateDamnationPopWindowController* __4__this; // 0x20
+		::System::Action* __9__1; // 0x20
 
 		::System::Void _ctor()
 		{

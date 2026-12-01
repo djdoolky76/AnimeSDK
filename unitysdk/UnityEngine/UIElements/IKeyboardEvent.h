@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int IKeyboardEvent_TypeDefinitionIndex = 27545;
+	inline static constexpr unsigned int IKeyboardEvent_TypeDefinitionIndex = 28439;
 
 	class IKeyboardEvent
 	{

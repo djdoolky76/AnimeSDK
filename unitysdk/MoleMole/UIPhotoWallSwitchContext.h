@@ -4,11 +4,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIPHOTOWALLSWITCHCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17BAC020)
+#define MOLEMOLE_UIPHOTOWALLSWITCHCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18883770)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPhotoWallSwitchContext_TypeDefinitionIndex = 59108;
+	inline static constexpr unsigned int UIPhotoWallSwitchContext_TypeDefinitionIndex = 72592;
 
 	class UIPhotoWallSwitchContext : public ::MoleMole::UIControllerContextBase
 	{

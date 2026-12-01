@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ZXING_ONED_EANMANUFACTURERORGSUPPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C31CD00)
+#define ZXING_ONED_EANMANUFACTURERORGSUPPORT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D7BC6C0)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int EANManufacturerOrgSupport_TypeDefinitionIndex = 18675;
+	inline static constexpr unsigned int EANManufacturerOrgSupport_TypeDefinitionIndex = 19247;
 
 	class EANManufacturerOrgSupport : public ::System::Object
 	{

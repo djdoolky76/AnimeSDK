@@ -10,41 +10,41 @@ namespace System { class String; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETDIRTFLICKFREQUENCY_OFFSET UNITYSDK_OFFSET(0x165396E0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETDIRTTEXTUREOVERLAYSCALEOFFSET_OFFSET UNITYSDK_OFFSET(0x16539640)
-#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETDIRTTEXTUREOVERLAY_OFFSET UNITYSDK_OFFSET(0x165395D0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETDIRTTEXTURESCALEOFFSET_OFFSET UNITYSDK_OFFSET(0x16539340)
-#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETDIRTTEXTURE_OFFSET UNITYSDK_OFFSET(0x165391E0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETENABLE_OFFSET UNITYSDK_OFFSET(0x16539250)
-#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x165392C0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GET_DIRTTEXTUREOVERLAY_OFFSET UNITYSDK_OFFSET(0x165393E0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GET_DIRTTEXTURE_OFFSET UNITYSDK_OFFSET(0x16538FF0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x16539760)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETDIRTFLICKFREQUENCY_OFFSET UNITYSDK_OFFSET(0x1AB17580)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETDIRTTEXTUREOVERLAYSCALEOFFSET_OFFSET UNITYSDK_OFFSET(0x1AB174E0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETDIRTTEXTUREOVERLAY_OFFSET UNITYSDK_OFFSET(0x1AB17470)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETDIRTTEXTURESCALEOFFSET_OFFSET UNITYSDK_OFFSET(0x1AB171E0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETDIRTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1AB17080)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETENABLE_OFFSET UNITYSDK_OFFSET(0x1AB170F0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x1AB17160)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GET_DIRTTEXTUREOVERLAY_OFFSET UNITYSDK_OFFSET(0x1AB17280)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT_GET_DIRTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1AB16E90)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLENSDIRTEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB17600)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityLensDirtEffect_TypeDefinitionIndex = 58509;
+	inline static constexpr unsigned int ConfigEntityLensDirtEffect_TypeDefinitionIndex = 71946;
 
 	class ConfigEntityLensDirtEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectFloat* dirtFlickFrequency; // 0x40
-		::MoleMole::Config::ScreenEffectVector4* dirtTextureOverlayScaleOffset; // 0x48
-		::System::String* dirtTextureOverlayPath; // 0x50
-		::UnityEngine::Texture2D* _dirtTexture; // 0x58
-		::MoleMole::Config::ScreenEffectVector4* dirtTextureScaleOffset; // 0x60
-		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x68
-		::UnityEngine::Texture2D* _dirtTextureOverlay; // 0x70
-		::System::String* dirtTexturePath; // 0x78
-		::MoleMole::Config::ScreenEffectFieldHandleType dirtTextureOverlayHandleType; // 0x80
-		::MoleMole::Config::ScreenEffectFieldHandleType dirtTextureOverlayScaleOffsetHandleType; // 0x84
-		::MoleMole::Config::ScreenEffectFieldHandleType dirtFlickFrequencyHandleType; // 0x88
-		::MoleMole::Config::ScreenEffectFieldHandleType dirtTextureScaleOffsetHandleType; // 0x8C
-		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x90
-		::System::Boolean enable; // 0x94
+		::UnityEngine::Texture2D* _dirtTexture; // 0x40
+		::System::String* dirtTexturePath; // 0x48
+		::MoleMole::Config::ScreenEffectFloat* dirtFlickFrequency; // 0x50
+		::MoleMole::Config::ScreenEffectVector4* dirtTextureOverlayScaleOffset; // 0x58
+		::MoleMole::Config::ScreenEffectFloat* intensity; // 0x60
+		::UnityEngine::Texture2D* _dirtTextureOverlay; // 0x68
+		::MoleMole::Config::ScreenEffectVector4* dirtTextureScaleOffset; // 0x70
+		::System::String* dirtTextureOverlayPath; // 0x78
+		::MoleMole::Config::ScreenEffectFieldHandleType dirtTextureOverlayScaleOffsetHandleType; // 0x80
+		::MoleMole::Config::ScreenEffectFieldHandleType dirtFlickFrequencyHandleType; // 0x84
+		::MoleMole::Config::ScreenEffectFieldHandleType dirtTextureHandleType; // 0x88
+		::MoleMole::Config::ScreenEffectFieldHandleType enableHandleType; // 0x8C
+		::System::Boolean enable; // 0x90
 		::System::Byte _padding0[0x3];
-		::MoleMole::Config::ScreenEffectFieldHandleType dirtTextureHandleType; // 0x98
-		::MoleMole::Config::ScreenEffectFieldHandleType enableHandleType; // 0x9C
+		::MoleMole::Config::ScreenEffectFieldHandleType intensityHandleType; // 0x94
+		::MoleMole::Config::ScreenEffectFieldHandleType dirtTextureScaleOffsetHandleType; // 0x98
+		::MoleMole::Config::ScreenEffectFieldHandleType dirtTextureOverlayHandleType; // 0x9C
 
 		::System::Void _ctor()
 		{

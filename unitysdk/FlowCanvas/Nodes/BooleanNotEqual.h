@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FLOWCANVAS_NODES_BOOLEANNOTEQUAL_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EB7C290)
-#define FLOWCANVAS_NODES_BOOLEANNOTEQUAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB7C2A0)
+#define FLOWCANVAS_NODES_BOOLEANNOTEQUAL_INVOKE_OFFSET UNITYSDK_OFFSET(0x2024F0C0)
+#define FLOWCANVAS_NODES_BOOLEANNOTEQUAL__CTOR_OFFSET UNITYSDK_OFFSET(0x2024F0D0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int BooleanNotEqual_TypeDefinitionIndex = 29565;
+	inline static constexpr unsigned int BooleanNotEqual_TypeDefinitionIndex = 30377;
 
 	class BooleanNotEqual
 	{

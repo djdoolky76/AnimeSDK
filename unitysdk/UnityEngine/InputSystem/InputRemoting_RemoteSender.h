@@ -7,7 +7,7 @@ namespace System { class Object; }
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputRemoting_RemoteSender_TypeDefinitionIndex = 31714;
+	inline static constexpr unsigned int InputRemoting_RemoteSender_TypeDefinitionIndex = 32622;
 
 	struct alignas(8) InputRemoting_RemoteSender
 	{

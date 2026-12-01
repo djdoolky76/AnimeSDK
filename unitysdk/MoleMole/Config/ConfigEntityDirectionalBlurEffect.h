@@ -8,30 +8,30 @@
 
 namespace MoleMole::Config { class ScreenEffectFloat; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT_GETDIRECTION_OFFSET UNITYSDK_OFFSET(0x16534E00)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT_GETDOWNSAMPLE_OFFSET UNITYSDK_OFFSET(0x16534C30)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT_GETRADIUS_OFFSET UNITYSDK_OFFSET(0x16534D80)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT_GETSAMPLECOUNT_OFFSET UNITYSDK_OFFSET(0x16534D10)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT_GETSAMPLEDISTANCEMODE_OFFSET UNITYSDK_OFFSET(0x16534CA0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x16534E70)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT_GETDIRECTION_OFFSET UNITYSDK_OFFSET(0x1AB12BB0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT_GETDOWNSAMPLE_OFFSET UNITYSDK_OFFSET(0x1AB129E0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT_GETRADIUS_OFFSET UNITYSDK_OFFSET(0x1AB12B30)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT_GETSAMPLECOUNT_OFFSET UNITYSDK_OFFSET(0x1AB12AC0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT_GETSAMPLEDISTANCEMODE_OFFSET UNITYSDK_OFFSET(0x1AB12A50)
+#define MOLEMOLE_CONFIG_CONFIGENTITYDIRECTIONALBLUREFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB12C20)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityDirectionalBlurEffect_TypeDefinitionIndex = 93212;
+	inline static constexpr unsigned int ConfigEntityDirectionalBlurEffect_TypeDefinitionIndex = 43033;
 
 	class ConfigEntityDirectionalBlurEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
 		::MoleMole::Config::ScreenEffectFloat* radius; // 0x40
-		::UnityEngine::Rendering::Universal::DownSampleLevel downSample; // 0x48
-		::UnityEngine::Rendering::Universal::SampleDistanceMode sampleDistanceMode; // 0x4C
-		::UnityEngine::Vector2 direction; // 0x50
+		::UnityEngine::Vector2 direction; // 0x48
+		::UnityEngine::Rendering::Universal::SampleDistanceMode sampleDistanceMode; // 0x50
+		::System::Int32 sampleCount; // 0x54
 		::MoleMole::Config::ScreenEffectFieldHandleType directionHandleType; // 0x58
-		::System::Int32 sampleCount; // 0x5C
-		::MoleMole::Config::ScreenEffectFieldHandleType sampleCountHandleType; // 0x60
-		::MoleMole::Config::ScreenEffectFieldHandleType downSampleHandleType; // 0x64
-		::MoleMole::Config::ScreenEffectFieldHandleType sampleDistanceModeHandleType; // 0x68
-		::MoleMole::Config::ScreenEffectFieldHandleType radiusHandleType; // 0x6C
+		::MoleMole::Config::ScreenEffectFieldHandleType radiusHandleType; // 0x5C
+		::MoleMole::Config::ScreenEffectFieldHandleType downSampleHandleType; // 0x60
+		::UnityEngine::Rendering::Universal::DownSampleLevel downSample; // 0x64
+		::MoleMole::Config::ScreenEffectFieldHandleType sampleCountHandleType; // 0x68
+		::MoleMole::Config::ScreenEffectFieldHandleType sampleDistanceModeHandleType; // 0x6C
 
 		::System::Void _ctor()
 		{

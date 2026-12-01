@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::Interactions
 {
-	inline static constexpr unsigned int MultiTapInteraction_TapPhase_TypeDefinitionIndex = 32096;
+	inline static constexpr unsigned int MultiTapInteraction_TapPhase_TypeDefinitionIndex = 33004;
 
 	enum class MultiTapInteraction_TapPhase : ::System::Int32
 	{

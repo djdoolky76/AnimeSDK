@@ -15,31 +15,30 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS_CONFIGURE_OFFSET UNITYSDK_OFFSET(0x1CF821C0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1CF82520)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1CF829F0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1CF82140)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CF82B00)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF81F20)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS___BASE_CONFIGURE_OFFSET UNITYSDK_OFFSET(0x1CF82B40)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1CF82B50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS_CONFIGURE_OFFSET UNITYSDK_OFFSET(0x1E3E2CC0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E3E3020)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1E3E34F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1E3E2C40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3E3600)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E2A20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS___BASE_CONFIGURE_OFFSET UNITYSDK_OFFSET(0x1E3E3640)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_REACTIVEMASKPASS___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1E3E3650)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int ReactiveMaskPass_TypeDefinitionIndex = 27074;
+	inline static constexpr unsigned int ReactiveMaskPass_TypeDefinitionIndex = 27653;
 
 	class ReactiveMaskPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{
 	public:
 		static ::System::Int32* StaticGet__ReactiveValue()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ReactiveMaskPass_TypeDefinitionIndex)->GetStaticField(0x6640);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ReactiveMaskPass_TypeDefinitionIndex)->GetStaticField(0x6BF0);
 		}
-		::System::String* m_ProfilerTag; // 0xA8
-		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xB0
+		::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_ProfilingSampler; // 0xA8
+		::System::String* m_ProfilerTag; // 0xB0
 		::System::Collections::Generic::List_1<::UnityEngine::Rendering::ShaderTagId>* m_ShaderTagIdList; // 0xB8
 		::UnityEngine::Rendering::FilteringSettings m_FilteringSettings; // 0xC0
-		::System::Byte _padding0[0x4];
 		::UnityEngine::Rendering::RenderTargetIdentifier m_DepthRT; // 0xE0
 
 		::System::Void _ctor(::System::String* profilerTag, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::NAPRenderPipeline0::RenderPassEvent>* renderPassEventConfig)

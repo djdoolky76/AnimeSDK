@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class AHNHEANMAML;
+class IGAHIFNBIPP;
 
-#define MOLEMOLE_UIHOLLOWCHESSBOARD3DMODELCONTROLLER___C__DISPLAYCLASS192_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17C34140)
+#define MOLEMOLE_UIHOLLOWCHESSBOARD3DMODELCONTROLLER___C__DISPLAYCLASS192_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1880FA20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowChessboard3DModelController___c__DisplayClass192_0_TypeDefinitionIndex = 43483;
+	inline static constexpr unsigned int UIHollowChessboard3DModelController___c__DisplayClass192_0_TypeDefinitionIndex = 60350;
 
 	class UIHollowChessboard3DModelController___c__DisplayClass192_0 : public ::System::Object
 	{
 	public:
-		::AHNHEANMAML* playerData; // 0x10
+		::IGAHIFNBIPP* playerData; // 0x10
 
 		::System::Void _ctor()
 		{

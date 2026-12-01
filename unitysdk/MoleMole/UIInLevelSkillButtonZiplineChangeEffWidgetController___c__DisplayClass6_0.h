@@ -5,18 +5,18 @@
 namespace MoleMole { class UIInLevelSkillButtonZiplineChangeEffWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIINLEVELSKILLBUTTONZIPLINECHANGEEFFWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1937FAC0)
-#define MOLEMOLE_UIINLEVELSKILLBUTTONZIPLINECHANGEEFFWIDGETCONTROLLER___C__DISPLAYCLASS6_0__PLAYFEEDBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1937FAD0)
+#define MOLEMOLE_UIINLEVELSKILLBUTTONZIPLINECHANGEEFFWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6922A0)
+#define MOLEMOLE_UIINLEVELSKILLBUTTONZIPLINECHANGEEFFWIDGETCONTROLLER___C__DISPLAYCLASS6_0__PLAYFEEDBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1C6922B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelSkillButtonZiplineChangeEffWidgetController___c__DisplayClass6_0_TypeDefinitionIndex = 62597;
+	inline static constexpr unsigned int UIInLevelSkillButtonZiplineChangeEffWidgetController___c__DisplayClass6_0_TypeDefinitionIndex = 65515;
 
 	class UIInLevelSkillButtonZiplineChangeEffWidgetController___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::System::Action* callback; // 0x10
-		::MoleMole::UIInLevelSkillButtonZiplineChangeEffWidgetController* __4__this; // 0x18
+		::MoleMole::UIInLevelSkillButtonZiplineChangeEffWidgetController* __4__this; // 0x10
+		::System::Action* callback; // 0x18
 
 		::System::Void _ctor()
 		{

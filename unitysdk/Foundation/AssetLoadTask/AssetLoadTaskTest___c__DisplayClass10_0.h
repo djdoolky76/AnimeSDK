@@ -6,12 +6,12 @@
 namespace Foundation::AssetLoadTask { template <typename T> class AssetLoadTask_1; }
 namespace UnityEngine { class TextAsset; }
 
-#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS10_0__CASE8_FAILUREKEEPSLOADEDRESOURCE_B__0_OFFSET UNITYSDK_OFFSET(0x1E081090)
-#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E081080)
+#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS10_0__CASE8_FAILUREKEEPSLOADEDRESOURCE_B__0_OFFSET UNITYSDK_OFFSET(0x1F19CC60)
+#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKTEST___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F19CC50)
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadTaskTest___c__DisplayClass10_0_TypeDefinitionIndex = 8130;
+	inline static constexpr unsigned int AssetLoadTaskTest___c__DisplayClass10_0_TypeDefinitionIndex = 8374;
 
 	class AssetLoadTaskTest___c__DisplayClass10_0 : public ::System::Object
 	{

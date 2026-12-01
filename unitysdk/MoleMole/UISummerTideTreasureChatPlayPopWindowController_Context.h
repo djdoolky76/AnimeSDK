@@ -5,18 +5,18 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UISUMMERTIDETREASURECHATPLAYPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1718B670)
+#define MOLEMOLE_UISUMMERTIDETREASURECHATPLAYPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1982D300)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureChatPlayPopWindowController_Context_TypeDefinitionIndex = 48897;
+	inline static constexpr unsigned int UISummerTideTreasureChatPlayPopWindowController_Context_TypeDefinitionIndex = 83798;
 
 	class UISummerTideTreasureChatPlayPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* Name; // 0x28
-		::System::String* Content; // 0x30
-		::System::Action* OnClickNext; // 0x38
+		::System::String* Content; // 0x28
+		::System::Action* OnClickNext; // 0x30
+		::System::String* Name; // 0x38
 
 		::System::Void _ctor()
 		{

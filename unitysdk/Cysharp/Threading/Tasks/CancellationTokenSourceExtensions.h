@@ -9,20 +9,20 @@ namespace System { class IDisposable; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Threading { class CancellationTokenSource; }
 
-#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENSOURCEEXTENSIONS_CANCELAFTERSLIM_OFFSET UNITYSDK_OFFSET(0x1FE8AFE0)
-#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENSOURCEEXTENSIONS_CANCELCANCELLATIONTOKENSOURCESTATE_OFFSET UNITYSDK_OFFSET(0x1FE8AF60)
-#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENSOURCEEXTENSIONS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE8B090)
+#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENSOURCEEXTENSIONS_CANCELAFTERSLIM_OFFSET UNITYSDK_OFFSET(0x215FE310)
+#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENSOURCEEXTENSIONS_CANCELCANCELLATIONTOKENSOURCESTATE_OFFSET UNITYSDK_OFFSET(0x215FE290)
+#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENSOURCEEXTENSIONS__CCTOR_OFFSET UNITYSDK_OFFSET(0x215FE3C0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int CancellationTokenSourceExtensions_TypeDefinitionIndex = 31238;
+	inline static constexpr unsigned int CancellationTokenSourceExtensions_TypeDefinitionIndex = 32147;
 
 	class CancellationTokenSourceExtensions : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::System::Object*>** StaticGet_CancelCancellationTokenSourceStateDelegate()
 		{
-			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(CancellationTokenSourceExtensions_TypeDefinitionIndex)->GetStaticField(0x282F0);
+			return (::System::Action_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(CancellationTokenSourceExtensions_TypeDefinitionIndex)->GetStaticField(0x296E0);
 		}
 
 		static ::System::Void _cctor()

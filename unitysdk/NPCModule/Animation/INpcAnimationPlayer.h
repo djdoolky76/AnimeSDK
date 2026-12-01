@@ -3,7 +3,7 @@
 
 namespace NPCModule::Animation
 {
-	inline static constexpr unsigned int INpcAnimationPlayer_TypeDefinitionIndex = 57173;
+	inline static constexpr unsigned int INpcAnimationPlayer_TypeDefinitionIndex = 50558;
 
 	class INpcAnimationPlayer
 	{

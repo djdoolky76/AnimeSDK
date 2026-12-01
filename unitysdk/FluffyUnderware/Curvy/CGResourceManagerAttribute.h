@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_CURVY_CGRESOURCEMANAGERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F80BEA0)
+#define FLUFFYUNDERWARE_CURVY_CGRESOURCEMANAGERATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20F2E9F0)
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CGResourceManagerAttribute_TypeDefinitionIndex = 37536;
+	inline static constexpr unsigned int CGResourceManagerAttribute_TypeDefinitionIndex = 38442;
 
 	class CGResourceManagerAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{

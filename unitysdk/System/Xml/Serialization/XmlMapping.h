@@ -8,8 +8,8 @@ namespace System::Collections { class ArrayList; }
 namespace System::Xml::Serialization { class ObjectMap; }
 namespace System::Xml::Serialization { class SerializationSource; }
 
-#define SYSTEM_XML_SERIALIZATION_XMLMAPPING__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E78F7B0)
-#define SYSTEM_XML_SERIALIZATION_XMLMAPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x1E78F7A0)
+#define SYSTEM_XML_SERIALIZATION_XMLMAPPING__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FEC0080)
+#define SYSTEM_XML_SERIALIZATION_XMLMAPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEC0070)
 
 namespace System::Xml::Serialization
 {
@@ -18,10 +18,10 @@ namespace System::Xml::Serialization
 	class XmlMapping : public ::System::Object
 	{
 	public:
-		::System::Xml::Serialization::SerializationSource* source; // 0x10
+		::System::String* _elementName; // 0x10
 		::System::String* key; // 0x18
 		::System::Collections::ArrayList* relatedMaps; // 0x20
-		::System::String* _elementName; // 0x28
+		::System::Xml::Serialization::SerializationSource* source; // 0x28
 		::System::Xml::Serialization::ObjectMap* map; // 0x30
 		::System::String* _namespace; // 0x38
 		::System::Xml::Serialization::SerializationFormat format; // 0x40

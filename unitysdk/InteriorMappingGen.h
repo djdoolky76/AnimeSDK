@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define INTERIORMAPPINGGEN__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFF1B60)
+#define INTERIORMAPPINGGEN__CTOR_OFFSET UNITYSDK_OFFSET(0x2176C700)
 
-inline static constexpr unsigned int InteriorMappingGen_TypeDefinitionIndex = 34873;
+inline static constexpr unsigned int InteriorMappingGen_TypeDefinitionIndex = 35784;
 
 class InteriorMappingGen : public ::UnityEngine::MonoBehaviour
 {

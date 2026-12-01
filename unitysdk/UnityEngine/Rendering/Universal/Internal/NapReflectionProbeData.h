@@ -6,11 +6,11 @@ namespace UnityEngine { class CubemapArray; }
 namespace UnityEngine { class Texture; }
 namespace UnityEngine::Rendering::Universal { class DeferredReflectionProbe; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPREFLECTIONPROBEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4DE10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_NAPREFLECTIONPROBEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x20023E20)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int NapReflectionProbeData_TypeDefinitionIndex = 26280;
+	inline static constexpr unsigned int NapReflectionProbeData_TypeDefinitionIndex = 28142;
 
 	class NapReflectionProbeData : public ::System::Object
 	{

@@ -5,7 +5,7 @@ namespace Sirenix::Serialization { template <typename T> class Serializer_1; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int MultiDimensionalArrayFormatter_2_TypeDefinitionIndex = 7483;
+	inline static constexpr unsigned int MultiDimensionalArrayFormatter_2_TypeDefinitionIndex = 7488;
 
 	template <typename T1, typename T2>
 	class MultiDimensionalArrayFormatter_2

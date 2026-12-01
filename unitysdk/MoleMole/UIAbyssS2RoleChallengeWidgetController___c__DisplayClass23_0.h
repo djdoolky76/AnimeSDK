@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class ALDOKCCIFNB;
+class CHGCELJKKPK;
 
-#define MOLEMOLE_UIABYSSS2ROLECHALLENGEWIDGETCONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B83680)
-#define MOLEMOLE_UIABYSSS2ROLECHALLENGEWIDGETCONTROLLER___C__DISPLAYCLASS23_0__ONBEGINBATTLE_B__1_OFFSET UNITYSDK_OFFSET(0x19B83690)
+#define MOLEMOLE_UIABYSSS2ROLECHALLENGEWIDGETCONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9F1380)
+#define MOLEMOLE_UIABYSSS2ROLECHALLENGEWIDGETCONTROLLER___C__DISPLAYCLASS23_0__ONBEGINBATTLE_B__1_OFFSET UNITYSDK_OFFSET(0x1B9F1390)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2RoleChallengeWidgetController___c__DisplayClass23_0_TypeDefinitionIndex = 63304;
+	inline static constexpr unsigned int UIAbyssS2RoleChallengeWidgetController___c__DisplayClass23_0_TypeDefinitionIndex = 72234;
 
 	class UIAbyssS2RoleChallengeWidgetController___c__DisplayClass23_0 : public ::System::Object
 	{
 	public:
-		::ALDOKCCIFNB* data; // 0x10
+		::CHGCELJKKPK* data; // 0x10
 
 		::System::Void _ctor()
 		{

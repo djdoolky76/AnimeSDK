@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/SQLite/IndexedAttribute.h"
 
-#define SQLITE_UNIQUEATTRIBUTE_GET_UNIQUE_OFFSET UNITYSDK_OFFSET(0x1ED02BB0)
-#define SQLITE_UNIQUEATTRIBUTE_SET_UNIQUE_OFFSET UNITYSDK_OFFSET(0x1ED02BC0)
-#define SQLITE_UNIQUEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED02BD0)
+#define SQLITE_UNIQUEATTRIBUTE_GET_UNIQUE_OFFSET UNITYSDK_OFFSET(0x2047CA70)
+#define SQLITE_UNIQUEATTRIBUTE_SET_UNIQUE_OFFSET UNITYSDK_OFFSET(0x2047CA80)
+#define SQLITE_UNIQUEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2047CA90)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int UniqueAttribute_TypeDefinitionIndex = 37046;
+	inline static constexpr unsigned int UniqueAttribute_TypeDefinitionIndex = 37964;
 
 	class UniqueAttribute : public ::SQLite::IndexedAttribute
 	{

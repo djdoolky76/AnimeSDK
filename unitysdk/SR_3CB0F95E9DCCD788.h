@@ -4,9 +4,9 @@
 
 namespace System { class String; }
 
-#define SR_3CB0F95E9DCCD788_FORMAT_OFFSET UNITYSDK_OFFSET(0x20072F30)
+#define SR_3CB0F95E9DCCD788_FORMAT_OFFSET UNITYSDK_OFFSET(0x217F01C0)
 
-inline static constexpr unsigned int SR_3CB0F95E9DCCD788_TypeDefinitionIndex = 6538;
+inline static constexpr unsigned int SR_3CB0F95E9DCCD788_TypeDefinitionIndex = 6541;
 
 class SR_3CB0F95E9DCCD788 : public ::System::Object
 {

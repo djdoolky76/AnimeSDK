@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_CONFIG_UIACTIVEPROPSPAGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A772490)
+#define MOLEMOLE_CONFIG_UIACTIVEPROPSPAGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEAFBB0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UIActivePropsPageConfig_TypeDefinitionIndex = 90678;
+	inline static constexpr unsigned int UIActivePropsPageConfig_TypeDefinitionIndex = 70950;
 
 	class UIActivePropsPageConfig : public ::UnityEngine::MonoBehaviour
 	{

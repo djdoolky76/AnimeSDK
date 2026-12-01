@@ -8,7 +8,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadReceiver_1_TypeDefinitionIndex = 8519;
+	inline static constexpr unsigned int AssetLoadReceiver_1_TypeDefinitionIndex = 8296;
 
 	template <typename T>
 	class AssetLoadReceiver_1 : public ::System::Object

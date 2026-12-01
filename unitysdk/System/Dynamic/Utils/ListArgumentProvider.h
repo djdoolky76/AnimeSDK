@@ -4,10 +4,10 @@
 namespace System::Linq::Expressions { class Expression; }
 namespace System::Linq::Expressions { class IArgumentProvider; }
 
-#define SYSTEM_DYNAMIC_UTILS_LISTARGUMENTPROVIDER_GETELEMENT_OFFSET UNITYSDK_OFFSET(0x1E7FD230)
-#define SYSTEM_DYNAMIC_UTILS_LISTARGUMENTPROVIDER_GET_ELEMENTCOUNT_OFFSET UNITYSDK_OFFSET(0x1E7FD150)
-#define SYSTEM_DYNAMIC_UTILS_LISTARGUMENTPROVIDER_GET_FIRST_OFFSET UNITYSDK_OFFSET(0x1E7FD140)
-#define SYSTEM_DYNAMIC_UTILS_LISTARGUMENTPROVIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7FD120)
+#define SYSTEM_DYNAMIC_UTILS_LISTARGUMENTPROVIDER_GETELEMENT_OFFSET UNITYSDK_OFFSET(0x1FF1C750)
+#define SYSTEM_DYNAMIC_UTILS_LISTARGUMENTPROVIDER_GET_ELEMENTCOUNT_OFFSET UNITYSDK_OFFSET(0x1FF1C670)
+#define SYSTEM_DYNAMIC_UTILS_LISTARGUMENTPROVIDER_GET_FIRST_OFFSET UNITYSDK_OFFSET(0x1FF1C660)
+#define SYSTEM_DYNAMIC_UTILS_LISTARGUMENTPROVIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF1C640)
 
 namespace System::Dynamic::Utils
 {
@@ -16,8 +16,8 @@ namespace System::Dynamic::Utils
 	class ListArgumentProvider
 	{
 	public:
-		::System::Linq::Expressions::IArgumentProvider* _provider; // 0x10
-		::System::Linq::Expressions::Expression* _arg0; // 0x18
+		::System::Linq::Expressions::Expression* _arg0; // 0x10
+		::System::Linq::Expressions::IArgumentProvider* _provider; // 0x18
 
 		::System::Void _ctor(::System::Linq::Expressions::IArgumentProvider* provider, ::System::Linq::Expressions::Expression* arg0)
 		{

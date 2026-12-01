@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDINT_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x1FB8AA70)
-#define BEHAVIORDESIGNER_RUNTIME_SHAREDINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB8AB30)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDINT_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x212DCA80)
+#define BEHAVIORDESIGNER_RUNTIME_SHAREDINT__CTOR_OFFSET UNITYSDK_OFFSET(0x212DCB40)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int SharedInt_TypeDefinitionIndex = 33466;
+	inline static constexpr unsigned int SharedInt_TypeDefinitionIndex = 34374;
 
 	class SharedInt
 	{

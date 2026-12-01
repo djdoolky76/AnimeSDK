@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int Property_TypeDefinitionIndex = 32895;
+	inline static constexpr unsigned int Property_TypeDefinitionIndex = 33803;
 
 	enum class Property : ::System::Int32
 	{

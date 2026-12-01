@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IDoubleKeyDictionary_3_TypeDefinitionIndex = 8095;
+	inline static constexpr unsigned int IDoubleKeyDictionary_3_TypeDefinitionIndex = 8607;
 
 	template <typename T1, typename T2, typename T3>
 	class IDoubleKeyDictionary_3

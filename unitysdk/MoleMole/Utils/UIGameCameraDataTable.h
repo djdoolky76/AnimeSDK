@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_UTILS_UIGAMECAMERADATATABLE__CTOR_OFFSET UNITYSDK_OFFSET(0xE544730)
+#define MOLEMOLE_UTILS_UIGAMECAMERADATATABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x173991F0)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int UIGameCameraDataTable_TypeDefinitionIndex = 54757;
+	inline static constexpr unsigned int UIGameCameraDataTable_TypeDefinitionIndex = 50625;
 
 	class UIGameCameraDataTable
 	{

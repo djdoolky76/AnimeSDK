@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/OPMHPKDOLGA.h"
+
+class JDKJOJGLAPE;
+class LOJJOHIHACI;
+
+#define NHPKILGOGDO_BBAECNDHJNK_OFFSET UNITYSDK_OFFSET(0x14FF8F30)
+#define NHPKILGOGDO_DBGOMAPICPA_OFFSET UNITYSDK_OFFSET(0x14FF8F20)
+#define NHPKILGOGDO_EGLHIMAKACN_OFFSET UNITYSDK_OFFSET(0x14FF8E80)
+#define NHPKILGOGDO__CTOR_OFFSET UNITYSDK_OFFSET(0x14FF8EA0)
+
+inline static constexpr unsigned int NHPKILGOGDO_TypeDefinitionIndex = 57603;
+
+class NHPKILGOGDO : public ::OPMHPKDOLGA
+{
+public:
+	::LOJJOHIHACI* CEMGOLKHBCB; // 0x30
+	::JDKJOJGLAPE* _ECEHADLPNEM_k__BackingField; // 0x38
+
+	::System::Void _ctor(::JDKJOJGLAPE* FHEDLLNKDHC)
+	{
+		return ((::System::Void(*)(::PVOID, ::JDKJOJGLAPE*))((::PBYTE)hIl2Cpp + NHPKILGOGDO__CTOR_OFFSET))(this, FHEDLLNKDHC);
+	}
+
+	::System::Int32 EGLHIMAKACN()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NHPKILGOGDO_EGLHIMAKACN_OFFSET))(this);
+	}
+
+	::System::Void DBGOMAPICPA(::JDKJOJGLAPE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::JDKJOJGLAPE*))((::PBYTE)hIl2Cpp + NHPKILGOGDO_DBGOMAPICPA_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::JDKJOJGLAPE* BBAECNDHJNK()
+	{
+		return ((::JDKJOJGLAPE*(*)(::PVOID))((::PBYTE)hIl2Cpp + NHPKILGOGDO_BBAECNDHJNK_OFFSET))(this);
+	}
+};

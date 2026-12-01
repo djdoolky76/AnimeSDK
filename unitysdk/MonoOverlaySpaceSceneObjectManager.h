@@ -5,20 +5,20 @@
 class MonoOverlaySpaceSceneObjectProxy;
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define MONOOVERLAYSPACESCENEOBJECTMANAGER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1D8A9F30)
-#define MONOOVERLAYSPACESCENEOBJECTMANAGER_RESETALLTONORMALSTATE_OFFSET UNITYSDK_OFFSET(0x1D8AA0C0)
-#define MONOOVERLAYSPACESCENEOBJECTMANAGER_SETTOSPECIALSTATE_OFFSET UNITYSDK_OFFSET(0x1D8AA350)
-#define MONOOVERLAYSPACESCENEOBJECTMANAGER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x1D8AA010)
-#define MONOOVERLAYSPACESCENEOBJECTMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8AA570)
+#define MONOOVERLAYSPACESCENEOBJECTMANAGER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1ED185A0)
+#define MONOOVERLAYSPACESCENEOBJECTMANAGER_RESETALLTONORMALSTATE_OFFSET UNITYSDK_OFFSET(0x1ED18730)
+#define MONOOVERLAYSPACESCENEOBJECTMANAGER_SETTOSPECIALSTATE_OFFSET UNITYSDK_OFFSET(0x1ED189C0)
+#define MONOOVERLAYSPACESCENEOBJECTMANAGER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x1ED18680)
+#define MONOOVERLAYSPACESCENEOBJECTMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED18BE0)
 
-inline static constexpr unsigned int MonoOverlaySpaceSceneObjectManager_TypeDefinitionIndex = 26337;
+inline static constexpr unsigned int MonoOverlaySpaceSceneObjectManager_TypeDefinitionIndex = 27920;
 
 class MonoOverlaySpaceSceneObjectManager : public ::System::Object
 {
 public:
 	static ::System::Collections::Generic::HashSet_1<::MonoOverlaySpaceSceneObjectProxy*>** StaticGet_s_ProxyList()
 	{
-		return (::System::Collections::Generic::HashSet_1<::MonoOverlaySpaceSceneObjectProxy*>**)Il2CppClass::FromTypeDefinitionIndex(MonoOverlaySpaceSceneObjectManager_TypeDefinitionIndex)->GetStaticField(0x24940);
+		return (::System::Collections::Generic::HashSet_1<::MonoOverlaySpaceSceneObjectProxy*>**)Il2CppClass::FromTypeDefinitionIndex(MonoOverlaySpaceSceneObjectManager_TypeDefinitionIndex)->GetStaticField(0x25D30);
 	}
 
 	static ::System::Void _cctor()

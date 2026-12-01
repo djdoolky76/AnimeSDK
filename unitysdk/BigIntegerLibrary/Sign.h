@@ -3,7 +3,7 @@
 
 namespace BigIntegerLibrary
 {
-	inline static constexpr unsigned int Sign_TypeDefinitionIndex = 18668;
+	inline static constexpr unsigned int Sign_TypeDefinitionIndex = 19240;
 
 	enum class Sign : ::System::Int32
 	{

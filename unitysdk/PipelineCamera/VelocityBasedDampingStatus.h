@@ -3,12 +3,12 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/PipelineCamera/ValueBasedDampingStatus.h"
 
-#define PIPELINECAMERA_VELOCITYBASEDDAMPINGSTATUS_OP_EXPLICIT_OFFSET UNITYSDK_OFFSET(0x1F5016A0)
-#define PIPELINECAMERA_VELOCITYBASEDDAMPINGSTATUS__CTOR_OFFSET UNITYSDK_OFFSET(0x409320)
+#define PIPELINECAMERA_VELOCITYBASEDDAMPINGSTATUS_OP_EXPLICIT_OFFSET UNITYSDK_OFFSET(0x20B8B3B0)
+#define PIPELINECAMERA_VELOCITYBASEDDAMPINGSTATUS__CTOR_OFFSET UNITYSDK_OFFSET(0x42C020)
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int VelocityBasedDampingStatus_TypeDefinitionIndex = 36314;
+	inline static constexpr unsigned int VelocityBasedDampingStatus_TypeDefinitionIndex = 37232;
 
 	struct alignas(4) VelocityBasedDampingStatus
 	{

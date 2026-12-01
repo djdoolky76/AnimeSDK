@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_MONOMAINCITYNPCMOVEINSPECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x135BDDB0)
+#define MOLEMOLE_MONOMAINCITYNPCMOVEINSPECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1513EED0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMainCityNpcMoveInspector_TypeDefinitionIndex = 52403;
+	inline static constexpr unsigned int MonoMainCityNpcMoveInspector_TypeDefinitionIndex = 53431;
 
 	class MonoMainCityNpcMoveInspector : public ::UnityEngine::MonoBehaviour
 	{

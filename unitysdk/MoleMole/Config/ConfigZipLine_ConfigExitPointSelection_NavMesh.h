@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGEXITPOINTSELECTION_NAVMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x19B22500)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGEXITPOINTSELECTION_NAVMESH__CTOR_OFFSET UNITYSDK_OFFSET(0x1C285D70)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_ConfigExitPointSelection_NavMesh_TypeDefinitionIndex = 54281;
+	inline static constexpr unsigned int ConfigZipLine_ConfigExitPointSelection_NavMesh_TypeDefinitionIndex = 64214;
 
 	class ConfigZipLine_ConfigExitPointSelection_NavMesh : public ::System::Object
 	{

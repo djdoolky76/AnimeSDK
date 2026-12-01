@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPathGraphManager___c__DisplayClass55_0_TypeDefinitionIndex = 71336;
+	inline static constexpr unsigned int NPCPathGraphManager___c__DisplayClass55_0_TypeDefinitionIndex = 49063;
 
 	struct alignas(8) NPCPathGraphManager___c__DisplayClass55_0
 	{

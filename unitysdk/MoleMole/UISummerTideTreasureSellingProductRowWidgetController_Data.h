@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UISUMMERTIDETREASURESELLINGPRODUCTROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14E06370)
+#define MOLEMOLE_UISUMMERTIDETREASURESELLINGPRODUCTROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x176AA9C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureSellingProductRowWidgetController_Data_TypeDefinitionIndex = 87454;
+	inline static constexpr unsigned int UISummerTideTreasureSellingProductRowWidgetController_Data_TypeDefinitionIndex = 52741;
 
 	class UISummerTideTreasureSellingProductRowWidgetController_Data : public ::System::Object
 	{

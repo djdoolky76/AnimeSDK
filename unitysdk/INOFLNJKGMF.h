@@ -1,0 +1,73 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ABOAIIFNBEF.h"
+
+class GIOGDBGFHLA;
+class JAECMDOJCCE;
+class NPFMKGEICHB;
+
+#define INOFLNJKGMF_AGJFGEPMKNE_OFFSET UNITYSDK_OFFSET(0x1CB46A90)
+#define INOFLNJKGMF_DIOHMLKHOHL_OFFSET UNITYSDK_OFFSET(0x1CB46F10)
+#define INOFLNJKGMF_GETCLASSID_OFFSET UNITYSDK_OFFSET(0x1CB46930)
+#define INOFLNJKGMF_GNKOMIEMKDG_OFFSET UNITYSDK_OFFSET(0x1CB46A10)
+#define INOFLNJKGMF_GNOLBINPFII_OFFSET UNITYSDK_OFFSET(0x1CB46C90)
+#define INOFLNJKGMF_LIJNDOGACCE_OFFSET UNITYSDK_OFFSET(0x1CB46CF0)
+#define INOFLNJKGMF_ONCLEAN_OFFSET UNITYSDK_OFFSET(0x1CB468C0)
+#define INOFLNJKGMF__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB46980)
+#define INOFLNJKGMF__CTOR_OFFSET UNITYSDK_OFFSET(0x1CB46A00)
+
+inline static constexpr unsigned int INOFLNJKGMF_TypeDefinitionIndex = 86038;
+
+class INOFLNJKGMF : public ::ABOAIIFNBEF
+{
+public:
+	// static const ::System::Int32 FKGEPDNENDL = 0x4C; // 0x0
+	::JAECMDOJCCE* MMEMPNICCMA; // 0x48
+	::GIOGDBGFHLA* PJOLJGJLNII; // 0x50
+	::NPFMKGEICHB* OOJPDIIMLAA; // 0x58
+
+	static ::System::Void _cctor()
+	{
+		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + INOFLNJKGMF__CCTOR_OFFSET))();
+	}
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + INOFLNJKGMF__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OnClean()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + INOFLNJKGMF_ONCLEAN_OFFSET))(this);
+	}
+
+	::System::Int32 GetClassID()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + INOFLNJKGMF_GETCLASSID_OFFSET))(this);
+	}
+
+	static ::INOFLNJKGMF* GNKOMIEMKDG()
+	{
+		return ((::INOFLNJKGMF*(*)())((::PBYTE)hIl2Cpp + INOFLNJKGMF_GNKOMIEMKDG_OFFSET))();
+	}
+
+	::NPFMKGEICHB* AGJFGEPMKNE()
+	{
+		return ((::NPFMKGEICHB*(*)(::PVOID))((::PBYTE)hIl2Cpp + INOFLNJKGMF_AGJFGEPMKNE_OFFSET))(this);
+	}
+
+	::JAECMDOJCCE* GNOLBINPFII()
+	{
+		return ((::JAECMDOJCCE*(*)(::PVOID))((::PBYTE)hIl2Cpp + INOFLNJKGMF_GNOLBINPFII_OFFSET))(this);
+	}
+
+	::GIOGDBGFHLA* LIJNDOGACCE()
+	{
+		return ((::GIOGDBGFHLA*(*)(::PVOID))((::PBYTE)hIl2Cpp + INOFLNJKGMF_LIJNDOGACCE_OFFSET))(this);
+	}
+
+	::System::Int32 DIOHMLKHOHL()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + INOFLNJKGMF_DIOHMLKHOHL_OFFSET))(this);
+	}
+};

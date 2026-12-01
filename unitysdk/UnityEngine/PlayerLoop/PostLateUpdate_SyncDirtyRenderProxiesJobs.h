@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_SyncDirtyRenderProxiesJobs_TypeDefinitionIndex = 5651;
+	inline static constexpr unsigned int PostLateUpdate_SyncDirtyRenderProxiesJobs_TypeDefinitionIndex = 5654;
 
 	struct alignas(4) PostLateUpdate_SyncDirtyRenderProxiesJobs
 	{

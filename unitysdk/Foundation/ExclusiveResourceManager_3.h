@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ExclusiveResourceManager_3_TypeDefinitionIndex = 8838;
+	inline static constexpr unsigned int ExclusiveResourceManager_3_TypeDefinitionIndex = 9040;
 
 	template <typename T1, typename T2, typename T3>
 	class ExclusiveResourceManager_3 : public ::Foundation::ExclusiveResourceManager

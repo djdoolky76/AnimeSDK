@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class NHMEMHGJIML_HHFAHGFICAE;
+class KLPNKGCOEPE_GPOGLKGMPAB;
 
-#define MOLEMOLE_UIWORKBENCHTRUSTDEGREEDETAILSCARDBASEINFOWIDGETCONTROLLER___C__DISPLAYCLASS16_1__CTOR_OFFSET UNITYSDK_OFFSET(0x105657B0)
-#define MOLEMOLE_UIWORKBENCHTRUSTDEGREEDETAILSCARDBASEINFOWIDGETCONTROLLER___C__DISPLAYCLASS16_1__REFRESHPROGRESSBARITEMS_B__2_OFFSET UNITYSDK_OFFSET(0x105657C0)
+#define MOLEMOLE_UIWORKBENCHTRUSTDEGREEDETAILSCARDBASEINFOWIDGETCONTROLLER___C__DISPLAYCLASS16_1__CTOR_OFFSET UNITYSDK_OFFSET(0x166796E0)
+#define MOLEMOLE_UIWORKBENCHTRUSTDEGREEDETAILSCARDBASEINFOWIDGETCONTROLLER___C__DISPLAYCLASS16_1__REFRESHPROGRESSBARITEMS_B__2_OFFSET UNITYSDK_OFFSET(0x166796F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIWorkBenchTrustDegreeDetailsCardBaseInfoWidgetController___c__DisplayClass16_1_TypeDefinitionIndex = 93216;
+	inline static constexpr unsigned int UIWorkBenchTrustDegreeDetailsCardBaseInfoWidgetController___c__DisplayClass16_1_TypeDefinitionIndex = 39733;
 
 	template <typename T>
 	class UIWorkBenchTrustDegreeDetailsCardBaseInfoWidgetController___c__DisplayClass16_1 : public ::System::Object
 	{
 	public:
-		::System::Object* CS___8__locals1; // 0x10
-		::NHMEMHGJIML_HHFAHGFICAE* progressPoint; // 0x18
+		::KLPNKGCOEPE_GPOGLKGMPAB* progressPoint; // 0x10
+		::System::Object* CS___8__locals1; // 0x18
 		::System::Int32 progressPointLv; // 0x20
 
 		::System::Void _ctor()

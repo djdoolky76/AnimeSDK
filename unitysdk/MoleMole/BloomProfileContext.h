@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/GraphicSettingProfileContextBase.h"
 
-#define MOLEMOLE_BLOOMPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x131C2470)
+#define MOLEMOLE_BLOOMPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1450A9F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BloomProfileContext_TypeDefinitionIndex = 60623;
+	inline static constexpr unsigned int BloomProfileContext_TypeDefinitionIndex = 90734;
 
 	class BloomProfileContext : public ::MoleMole::GraphicSettingProfileContextBase
 	{

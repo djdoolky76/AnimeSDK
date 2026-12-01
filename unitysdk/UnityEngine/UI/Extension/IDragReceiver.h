@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int IDragReceiver_TypeDefinitionIndex = 90157;
+	inline static constexpr unsigned int IDragReceiver_TypeDefinitionIndex = 44734;
 
 	class IDragReceiver
 	{

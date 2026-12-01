@@ -5,11 +5,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGDYNAMICCHECKTREE__CTOR_OFFSET UNITYSDK_OFFSET(0x190C2390)
+#define MOLEMOLE_CONFIGDYNAMICCHECKTREE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8AE420)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDynamicCheckTree_TypeDefinitionIndex = 60330;
+	inline static constexpr unsigned int ConfigDynamicCheckTree_TypeDefinitionIndex = 94853;
 
 	class ConfigDynamicCheckTree : public ::Foundation::MihoyoSerializedScriptableObject
 	{

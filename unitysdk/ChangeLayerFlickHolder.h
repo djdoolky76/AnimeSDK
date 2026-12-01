@@ -5,9 +5,9 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define CHANGELAYERFLICKHOLDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1327FA60)
+#define CHANGELAYERFLICKHOLDER__CTOR_OFFSET UNITYSDK_OFFSET(0x18B77B30)
 
-inline static constexpr unsigned int ChangeLayerFlickHolder_TypeDefinitionIndex = 74051;
+inline static constexpr unsigned int ChangeLayerFlickHolder_TypeDefinitionIndex = 78161;
 
 class ChangeLayerFlickHolder : public ::System::Object
 {

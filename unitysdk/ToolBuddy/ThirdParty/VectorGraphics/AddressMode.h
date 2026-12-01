@@ -3,7 +3,7 @@
 
 namespace ToolBuddy::ThirdParty::VectorGraphics
 {
-	inline static constexpr unsigned int AddressMode_TypeDefinitionIndex = 31218;
+	inline static constexpr unsigned int AddressMode_TypeDefinitionIndex = 32127;
 
 	enum class AddressMode : ::System::Int32
 	{

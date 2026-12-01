@@ -6,12 +6,12 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelPresenceResult; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_HOYOCHANNELSOCIALSERVICES___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EE8A370)
-#define MIHOYO_SDK_HOYOCHANNELSOCIALSERVICES___C__DISPLAYCLASS28_0__ONPRESENCECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1EE8A380)
+#define MIHOYO_SDK_HOYOCHANNELSOCIALSERVICES___C__DISPLAYCLASS28_0__CTOR_OFFSET UNITYSDK_OFFSET(0x205CA670)
+#define MIHOYO_SDK_HOYOCHANNELSOCIALSERVICES___C__DISPLAYCLASS28_0__ONPRESENCECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x205CA680)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelSocialServices___c__DisplayClass28_0_TypeDefinitionIndex = 35578;
+	inline static constexpr unsigned int HoYoChannelSocialServices___c__DisplayClass28_0_TypeDefinitionIndex = 36487;
 
 	class HoYoChannelSocialServices___c__DisplayClass28_0 : public ::System::Object
 	{

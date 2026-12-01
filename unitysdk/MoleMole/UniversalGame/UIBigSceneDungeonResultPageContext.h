@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class LPGNKALPGAF;
+class AKLGHPMENAL;
 namespace System { class Action; }
 
-#define MOLEMOLE_UNIVERSALGAME_UIBIGSCENEDUNGEONRESULTPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1286E7D0)
+#define MOLEMOLE_UNIVERSALGAME_UIBIGSCENEDUNGEONRESULTPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15F993A0)
 
 namespace MoleMole::UniversalGame
 {
-	inline static constexpr unsigned int UIBigSceneDungeonResultPageContext_TypeDefinitionIndex = 56389;
+	inline static constexpr unsigned int UIBigSceneDungeonResultPageContext_TypeDefinitionIndex = 87426;
 
 	class UIBigSceneDungeonResultPageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action* OnExitBattleAction; // 0x28
-		::LPGNKALPGAF* Notify; // 0x30
+		::AKLGHPMENAL* Notify; // 0x28
+		::System::Action* OnExitBattleAction; // 0x30
 
 		::System::Void _ctor()
 		{

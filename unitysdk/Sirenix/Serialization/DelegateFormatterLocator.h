@@ -7,12 +7,12 @@ namespace Sirenix::Serialization { class IFormatter; }
 namespace Sirenix::Serialization { class ISerializationPolicy; }
 namespace System { class Type; }
 
-#define SIRENIX_SERIALIZATION_DELEGATEFORMATTERLOCATOR_TRYGETFORMATTER_OFFSET UNITYSDK_OFFSET(0x1FFD75B0)
-#define SIRENIX_SERIALIZATION_DELEGATEFORMATTERLOCATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFD7780)
+#define SIRENIX_SERIALIZATION_DELEGATEFORMATTERLOCATOR_TRYGETFORMATTER_OFFSET UNITYSDK_OFFSET(0x2174F740)
+#define SIRENIX_SERIALIZATION_DELEGATEFORMATTERLOCATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x2174F910)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int DelegateFormatterLocator_TypeDefinitionIndex = 7444;
+	inline static constexpr unsigned int DelegateFormatterLocator_TypeDefinitionIndex = 7449;
 
 	class DelegateFormatterLocator : public ::System::Object
 	{

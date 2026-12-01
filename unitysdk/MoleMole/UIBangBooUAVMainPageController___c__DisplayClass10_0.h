@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIBANGBOOUAVMAINPAGECONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x191857F0)
-#define MOLEMOLE_UIBANGBOOUAVMAINPAGECONTROLLER___C__DISPLAYCLASS10_0__REFRESHLOCK_B__0_OFFSET UNITYSDK_OFFSET(0x19185800)
+#define MOLEMOLE_UIBANGBOOUAVMAINPAGECONTROLLER___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C38FE50)
+#define MOLEMOLE_UIBANGBOOUAVMAINPAGECONTROLLER___C__DISPLAYCLASS10_0__REFRESHLOCK_B__0_OFFSET UNITYSDK_OFFSET(0x1C38FE60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangBooUAVMainPageController___c__DisplayClass10_0_TypeDefinitionIndex = 62303;
+	inline static constexpr unsigned int UIBangBooUAVMainPageController___c__DisplayClass10_0_TypeDefinitionIndex = 61736;
 
 	class UIBangBooUAVMainPageController___c__DisplayClass10_0 : public ::System::Object
 	{

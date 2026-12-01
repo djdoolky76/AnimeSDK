@@ -6,12 +6,12 @@
 
 namespace System { class String; }
 
-#define NODECANVAS_FRAMEWORK_CANVASGROUP__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F3003A0)
-#define NODECANVAS_FRAMEWORK_CANVASGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1F300390)
+#define NODECANVAS_FRAMEWORK_CANVASGROUP__CTOR_1_OFFSET UNITYSDK_OFFSET(0x209EB000)
+#define NODECANVAS_FRAMEWORK_CANVASGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x209EAFF0)
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int CanvasGroup_TypeDefinitionIndex = 30951;
+	inline static constexpr unsigned int CanvasGroup_TypeDefinitionIndex = 31013;
 
 	class CanvasGroup : public ::System::Object
 	{

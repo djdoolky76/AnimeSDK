@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int LetAssetLoadTask_2_TypeDefinitionIndex = 8399;
+	inline static constexpr unsigned int LetAssetLoadTask_2_TypeDefinitionIndex = 8600;
 
 	template <typename T1, typename T2>
 	class LetAssetLoadTask_2

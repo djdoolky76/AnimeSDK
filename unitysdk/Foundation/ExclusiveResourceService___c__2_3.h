@@ -6,7 +6,7 @@ namespace System { class Action; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ExclusiveResourceService___c__2_3_TypeDefinitionIndex = 8943;
+	inline static constexpr unsigned int ExclusiveResourceService___c__2_3_TypeDefinitionIndex = 8885;
 
 	template <typename T1, typename T2, typename T3>
 	class ExclusiveResourceService___c__2_3 : public ::System::Object

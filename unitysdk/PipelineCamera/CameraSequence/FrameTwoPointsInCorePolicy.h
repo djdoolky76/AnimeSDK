@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define PIPELINECAMERA_CAMERASEQUENCE_FRAMETWOPOINTSINCOREPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F501130)
+#define PIPELINECAMERA_CAMERASEQUENCE_FRAMETWOPOINTSINCOREPOLICY__CTOR_OFFSET UNITYSDK_OFFSET(0x20B8AE40)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int FrameTwoPointsInCorePolicy_TypeDefinitionIndex = 36570;
+	inline static constexpr unsigned int FrameTwoPointsInCorePolicy_TypeDefinitionIndex = 37488;
 
 	class FrameTwoPointsInCorePolicy
 	{

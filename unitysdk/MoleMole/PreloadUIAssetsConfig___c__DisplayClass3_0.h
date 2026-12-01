@@ -6,12 +6,12 @@ namespace MoleMole { class PreloadObject; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define MOLEMOLE_PRELOADUIASSETSCONFIG___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1810F100)
-#define MOLEMOLE_PRELOADUIASSETSCONFIG___C__DISPLAYCLASS3_0__REMOVEREPEATEDS_G__RMFUNC_0_OFFSET UNITYSDK_OFFSET(0x1810F110)
+#define MOLEMOLE_PRELOADUIASSETSCONFIG___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD635B0)
+#define MOLEMOLE_PRELOADUIASSETSCONFIG___C__DISPLAYCLASS3_0__REMOVEREPEATEDS_G__RMFUNC_0_OFFSET UNITYSDK_OFFSET(0x1AD635C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PreloadUIAssetsConfig___c__DisplayClass3_0_TypeDefinitionIndex = 41016;
+	inline static constexpr unsigned int PreloadUIAssetsConfig___c__DisplayClass3_0_TypeDefinitionIndex = 85708;
 
 	class PreloadUIAssetsConfig___c__DisplayClass3_0 : public ::System::Object
 	{

@@ -7,36 +7,36 @@
 #include "unitysdk/Foundation/ViewObject/ViewObjectHandle.h"
 #include "unitysdk/MoleMole/EntityHandle.h"
 
-class EKHEOJOFLLA;
-class FKNIEPCILLG;
-class MJHDNMKGLBJ;
-class OHDHAGLCAEB;
+class ABOAIIFNBEF;
+class LCNOKPIKJGM;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_BUILDENTITY_OFFSET UNITYSDK_OFFSET(0x192AFDF0)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x192AEF00)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x192AF000)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x192AEEF0)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x192AF750)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x192AF280)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x192AFCD0)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x192AEFF0)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_GET_BUILDENTITYTYPE_OFFSET UNITYSDK_OFFSET(0x192AFCB0)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_GET_ENABLETRAITFITTING_OFFSET UNITYSDK_OFFSET(0x192AFCC0)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x192AF7B0)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x192AF300)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x192AFB20)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x192AF610)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x192B03D0)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x192B03E0)
-#define MOLEMOLE_CONFIG_DROPITEMTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x192B03F0)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_BUILDENTITY_OFFSET UNITYSDK_OFFSET(0x1BCAEF60)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1BCAE070)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1BCAE170)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1BCAE060)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BCAE8C0)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1BCAE3F0)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1BCAEE40)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1BCAE160)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_GET_BUILDENTITYTYPE_OFFSET UNITYSDK_OFFSET(0x1BCAEE20)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_GET_ENABLETRAITFITTING_OFFSET UNITYSDK_OFFSET(0x1BCAEE30)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BCAE920)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1BCAE470)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1BCAEC90)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1BCAE780)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCAF540)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1BCAF550)
+#define MOLEMOLE_CONFIG_DROPITEMTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1BCAF560)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int DropItemTrait_TypeDefinitionIndex = 72341;
+	inline static constexpr unsigned int DropItemTrait_TypeDefinitionIndex = 70677;
 
 	class DropItemTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
@@ -64,9 +64,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -84,19 +84,19 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::DropItemTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::DropItemTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::DropItemTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::DropItemTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::DropItemTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
 		::MoleMole::Config::EntityType get_BuildEntityType()
@@ -109,24 +109,24 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_GET_ENABLETRAITFITTING_OFFSET))(this);
 		}
 
-		::System::Boolean GenerateComponent(::EKHEOJOFLLA* buildContext)
+		::System::Boolean GenerateComponent(::LCNOKPIKJGM* buildContext)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
 		}
 
-		::MoleMole::EntityHandle BuildEntity(::Foundation::ViewObject::ViewObjectHandle handle, ::System::Collections::Generic::List_1<::MJHDNMKGLBJ*>* extraComponents)
+		::MoleMole::EntityHandle BuildEntity(::Foundation::ViewObject::ViewObjectHandle handle, ::System::Collections::Generic::List_1<::ABOAIIFNBEF*>* extraComponents)
 		{
-			return ((::MoleMole::EntityHandle(*)(::PVOID, ::Foundation::ViewObject::ViewObjectHandle, ::System::Collections::Generic::List_1<::MJHDNMKGLBJ*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_BUILDENTITY_OFFSET))(this, handle, extraComponents);
+			return ((::MoleMole::EntityHandle(*)(::PVOID, ::Foundation::ViewObject::ViewObjectHandle, ::System::Collections::Generic::List_1<::ABOAIIFNBEF*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT_BUILDENTITY_OFFSET))(this, handle, extraComponents);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 
-		::System::Boolean __base_GenerateComponent(::EKHEOJOFLLA* P0)
+		::System::Boolean __base_GenerateComponent(::LCNOKPIKJGM* P0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_DROPITEMTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
 		}
 	};
 }

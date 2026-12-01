@@ -4,19 +4,19 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIGENERALSUBTITLE05EDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A271BE0)
+#define MOLEMOLE_UIGENERALSUBTITLE05EDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA5B520)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralSubtitle05EDContext_TypeDefinitionIndex = 39026;
+	inline static constexpr unsigned int UIGeneralSubtitle05EDContext_TypeDefinitionIndex = 74840;
 
 	class UIGeneralSubtitle05EDContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* leftTopTextKey; // 0x28
+		::System::String* bottomSubtitleKey; // 0x28
 		::Il2CppArray<::System::String*>* leftTextKeys; // 0x30
-		::System::String* middleTextKey; // 0x38
-		::System::String* bottomSubtitleKey; // 0x40
+		::System::String* leftTopTextKey; // 0x38
+		::System::String* middleTextKey; // 0x40
 
 		::System::Void _ctor()
 		{

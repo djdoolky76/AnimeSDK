@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace System::Data
 {
-	inline static constexpr unsigned int Listeners_1_TypeDefinitionIndex = 37343;
+	inline static constexpr unsigned int Listeners_1_TypeDefinitionIndex = 38261;
 
 	template <typename T>
 	class Listeners_1 : public ::System::Object

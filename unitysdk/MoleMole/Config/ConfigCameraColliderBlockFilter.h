@@ -4,12 +4,12 @@
 
 namespace MoleMole::Battle { class Entity; }
 
-#define MOLEMOLE_CONFIG_CONFIGCAMERACOLLIDERBLOCKFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x131DBCA0)
-#define MOLEMOLE_CONFIG_CONFIGCAMERACOLLIDERBLOCKFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x131DBF10)
+#define MOLEMOLE_CONFIG_CONFIGCAMERACOLLIDERBLOCKFILTER_VALUEPASS_OFFSET UNITYSDK_OFFSET(0x14528F40)
+#define MOLEMOLE_CONFIG_CONFIGCAMERACOLLIDERBLOCKFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x145291B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCameraColliderBlockFilter_TypeDefinitionIndex = 46377;
+	inline static constexpr unsigned int ConfigCameraColliderBlockFilter_TypeDefinitionIndex = 56693;
 
 	class ConfigCameraColliderBlockFilter : public ::MoleMole::Config::ConfigEntityFilter
 	{

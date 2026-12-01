@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Jobs
 {
-	inline static constexpr unsigned int IChunkJobParallelForExtensions_ParallelForJobStruct_1_TypeDefinitionIndex = 9006;
+	inline static constexpr unsigned int IChunkJobParallelForExtensions_ParallelForJobStruct_1_TypeDefinitionIndex = 8847;
 
 	template <typename T>
 	struct alignas(4) IChunkJobParallelForExtensions_ParallelForJobStruct_1

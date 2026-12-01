@@ -5,21 +5,21 @@
 namespace MoleMole { class UIPhotoWallPageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS37_0__CHANGETOWATCHMODE_B__0_OFFSET UNITYSDK_OFFSET(0x18ED22F0)
-#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS37_0__CHANGETOWATCHMODE_B__1_OFFSET UNITYSDK_OFFSET(0x18ED2BD0)
-#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS37_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18ED22E0)
+#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS37_0__CHANGETOWATCHMODE_B__0_OFFSET UNITYSDK_OFFSET(0x1A5D4300)
+#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS37_0__CHANGETOWATCHMODE_B__1_OFFSET UNITYSDK_OFFSET(0x1A5D4BE0)
+#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS37_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5D42F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPhotoWallPageController___c__DisplayClass37_0_TypeDefinitionIndex = 46557;
+	inline static constexpr unsigned int UIPhotoWallPageController___c__DisplayClass37_0_TypeDefinitionIndex = 88471;
 
 	class UIPhotoWallPageController___c__DisplayClass37_0 : public ::System::Object
 	{
 	public:
-		::System::Action* __9__1; // 0x10
-		::MoleMole::UIPhotoWallPageController* __4__this; // 0x18
-		::System::Boolean curtain; // 0x20
-		::System::Boolean anim; // 0x21
+		::MoleMole::UIPhotoWallPageController* __4__this; // 0x10
+		::System::Action* __9__1; // 0x18
+		::System::Boolean anim; // 0x20
+		::System::Boolean curtain; // 0x21
 
 		::System::Void _ctor()
 		{

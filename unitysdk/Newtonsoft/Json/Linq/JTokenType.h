@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int JTokenType_TypeDefinitionIndex = 7204;
+	inline static constexpr unsigned int JTokenType_TypeDefinitionIndex = 7209;
 
 	enum class JTokenType : ::System::Int32
 	{

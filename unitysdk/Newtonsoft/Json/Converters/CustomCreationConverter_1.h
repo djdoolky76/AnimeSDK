@@ -4,7 +4,7 @@
 
 namespace Newtonsoft::Json::Converters
 {
-	inline static constexpr unsigned int CustomCreationConverter_1_TypeDefinitionIndex = 7232;
+	inline static constexpr unsigned int CustomCreationConverter_1_TypeDefinitionIndex = 7237;
 
 	template <typename T>
 	class CustomCreationConverter_1 : public ::Newtonsoft::Json::JsonConverter

@@ -8,11 +8,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGZENKOVSPECIALAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x19B22440)
+#define MOLEMOLE_CONFIG_CONFIGZENKOVSPECIALAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x1C285CB0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZenkovSpecialAvatar_TypeDefinitionIndex = 40708;
+	inline static constexpr unsigned int ConfigZenkovSpecialAvatar_TypeDefinitionIndex = 58798;
 
 	class ConfigZenkovSpecialAvatar : public ::Foundation::MihoyoSerializedScriptableObject
 	{

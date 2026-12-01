@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_VECTOR3MULTIPLY_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EF88210)
-#define FLOWCANVAS_NODES_VECTOR3MULTIPLY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF88230)
+#define FLOWCANVAS_NODES_VECTOR3MULTIPLY_INVOKE_OFFSET UNITYSDK_OFFSET(0x206287F0)
+#define FLOWCANVAS_NODES_VECTOR3MULTIPLY__CTOR_OFFSET UNITYSDK_OFFSET(0x20628810)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int Vector3Multiply_TypeDefinitionIndex = 30176;
+	inline static constexpr unsigned int Vector3Multiply_TypeDefinitionIndex = 31368;
 
 	class Vector3Multiply
 	{

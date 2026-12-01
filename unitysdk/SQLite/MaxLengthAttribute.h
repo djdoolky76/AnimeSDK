@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SQLITE_MAXLENGTHATTRIBUTE_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x1ECEFED0)
-#define SQLITE_MAXLENGTHATTRIBUTE_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x1ECEFEE0)
-#define SQLITE_MAXLENGTHATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECEFEF0)
+#define SQLITE_MAXLENGTHATTRIBUTE_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x20469D80)
+#define SQLITE_MAXLENGTHATTRIBUTE_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x20469D90)
+#define SQLITE_MAXLENGTHATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20469DA0)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int MaxLengthAttribute_TypeDefinitionIndex = 37047;
+	inline static constexpr unsigned int MaxLengthAttribute_TypeDefinitionIndex = 37965;
 
 	class MaxLengthAttribute : public ::System::Attribute
 	{

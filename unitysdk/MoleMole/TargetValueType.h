@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TargetValueType_TypeDefinitionIndex = 77215;
+	inline static constexpr unsigned int TargetValueType_TypeDefinitionIndex = 64999;
 
 	enum class TargetValueType : ::System::Int32
 	{
-		Dynamic = 0,
 		InitTargetValue = 1,
+		Dynamic = 0,
 	};
 }

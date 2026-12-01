@@ -7,7 +7,7 @@ namespace UnityEngine { class Transform; }
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int NapCapsuleAoNodeBinding_TypeDefinitionIndex = 5965;
+	inline static constexpr unsigned int NapCapsuleAoNodeBinding_TypeDefinitionIndex = 5968;
 
 	struct alignas(8) NapCapsuleAoNodeBinding
 	{

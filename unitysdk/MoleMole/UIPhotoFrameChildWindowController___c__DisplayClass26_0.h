@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIPHOTOFRAMECHILDWINDOWCONTROLLER___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x179872A0)
-#define MOLEMOLE_UIPHOTOFRAMECHILDWINDOWCONTROLLER___C__DISPLAYCLASS26_0__REFRESHPLAYERINFO_B__0_OFFSET UNITYSDK_OFFSET(0x179872B0)
+#define MOLEMOLE_UIPHOTOFRAMECHILDWINDOWCONTROLLER___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C34CAC0)
+#define MOLEMOLE_UIPHOTOFRAMECHILDWINDOWCONTROLLER___C__DISPLAYCLASS26_0__REFRESHPLAYERINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1C34CAD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPhotoFrameChildWindowController___c__DisplayClass26_0_TypeDefinitionIndex = 44846;
+	inline static constexpr unsigned int UIPhotoFrameChildWindowController___c__DisplayClass26_0_TypeDefinitionIndex = 89374;
 
 	class UIPhotoFrameChildWindowController___c__DisplayClass26_0 : public ::System::Object
 	{

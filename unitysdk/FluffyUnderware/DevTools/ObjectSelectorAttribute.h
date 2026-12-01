@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_OBJECTSELECTORATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5F130)
+#define FLUFFYUNDERWARE_DEVTOOLS_OBJECTSELECTORATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204D8320)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int ObjectSelectorAttribute_TypeDefinitionIndex = 28409;
+	inline static constexpr unsigned int ObjectSelectorAttribute_TypeDefinitionIndex = 29305;
 
 	class ObjectSelectorAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{

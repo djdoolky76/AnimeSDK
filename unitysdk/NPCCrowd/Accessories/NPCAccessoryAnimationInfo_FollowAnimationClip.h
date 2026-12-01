@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYANIMATIONINFO_FOLLOWANIMATIONCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0xE0C54A0)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYANIMATIONINFO_FOLLOWANIMATIONCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x12A41C90)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryAnimationInfo_FollowAnimationClip_TypeDefinitionIndex = 69680;
+	inline static constexpr unsigned int NPCAccessoryAnimationInfo_FollowAnimationClip_TypeDefinitionIndex = 74124;
 
 	class NPCAccessoryAnimationInfo_FollowAnimationClip : public ::System::Object
 	{

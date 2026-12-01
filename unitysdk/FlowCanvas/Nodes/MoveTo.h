@@ -5,13 +5,13 @@
 namespace System::Collections { class IEnumerator; }
 namespace UnityEngine::AI { class NavMeshAgent; }
 
-#define FLOWCANVAS_NODES_MOVETO_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E3F3010)
-#define FLOWCANVAS_NODES_MOVETO_ONBREAK_OFFSET UNITYSDK_OFFSET(0x1E3F30A0)
-#define FLOWCANVAS_NODES_MOVETO__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3F30C0)
+#define FLOWCANVAS_NODES_MOVETO_INVOKE_OFFSET UNITYSDK_OFFSET(0x1FA60CE0)
+#define FLOWCANVAS_NODES_MOVETO_ONBREAK_OFFSET UNITYSDK_OFFSET(0x1FA60D70)
+#define FLOWCANVAS_NODES_MOVETO__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA60D90)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int MoveTo_TypeDefinitionIndex = 30000;
+	inline static constexpr unsigned int MoveTo_TypeDefinitionIndex = 30597;
 
 	class MoveTo
 	{

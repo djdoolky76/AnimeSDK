@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickSequencer_1_Scheduler_Header_TypeDefinitionIndex = 8804;
+	inline static constexpr unsigned int TickSequencer_1_Scheduler_Header_TypeDefinitionIndex = 8916;
 
 	template <typename T>
 	struct alignas(8) TickSequencer_1_Scheduler_Header

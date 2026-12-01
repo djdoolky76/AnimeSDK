@@ -4,12 +4,12 @@
 
 namespace Foundation { class ExclusiveResourceManager; }
 
-#define FOUNDATION_EXCLUSIVERESOURCEMANAGER_TICKER_DOTICK_OFFSET UNITYSDK_OFFSET(0x1FCC3A60)
-#define FOUNDATION_EXCLUSIVERESOURCEMANAGER_TICKER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCC3AA0)
+#define FOUNDATION_EXCLUSIVERESOURCEMANAGER_TICKER_DOTICK_OFFSET UNITYSDK_OFFSET(0x214075D0)
+#define FOUNDATION_EXCLUSIVERESOURCEMANAGER_TICKER__CTOR_OFFSET UNITYSDK_OFFSET(0x21407610)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ExclusiveResourceManager_Ticker_TypeDefinitionIndex = 8935;
+	inline static constexpr unsigned int ExclusiveResourceManager_Ticker_TypeDefinitionIndex = 8821;
 
 	class ExclusiveResourceManager_Ticker
 	{

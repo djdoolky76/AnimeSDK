@@ -4,7 +4,7 @@
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int StateMachineNormalEntityAction_1_TypeDefinitionIndex = 66293;
+	inline static constexpr unsigned int StateMachineNormalEntityAction_1_TypeDefinitionIndex = 51733;
 
 	template <typename T>
 	class StateMachineNormalEntityAction_1 : public ::MoleMole::ChessStateMachine::StateMachineEntityAction

@@ -8,22 +8,22 @@ namespace Nap::NapECS { class EcsEntity; }
 namespace Nap::NapECS { class EcsWorld; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NAP_NAPECS_ECSARCHETYPEGROUP_GETARCHETYPE_OFFSET UNITYSDK_OFFSET(0x1CE00A60)
-#define NAP_NAPECS_ECSARCHETYPEGROUP_GET_ARCHETYPECOUNT_OFFSET UNITYSDK_OFFSET(0x1CE00A30)
-#define NAP_NAPECS_ECSARCHETYPEGROUP_GET_ARCHETYPEINDEX_OFFSET UNITYSDK_OFFSET(0x1CE00A50)
-#define NAP_NAPECS_ECSARCHETYPEGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE008D0)
+#define NAP_NAPECS_ECSARCHETYPEGROUP_GETARCHETYPE_OFFSET UNITYSDK_OFFSET(0x1E419EE0)
+#define NAP_NAPECS_ECSARCHETYPEGROUP_GET_ARCHETYPECOUNT_OFFSET UNITYSDK_OFFSET(0x1E419EB0)
+#define NAP_NAPECS_ECSARCHETYPEGROUP_GET_ARCHETYPEINDEX_OFFSET UNITYSDK_OFFSET(0x1E419ED0)
+#define NAP_NAPECS_ECSARCHETYPEGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1E419D50)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsArchetypeGroup_TypeDefinitionIndex = 35940;
+	inline static constexpr unsigned int EcsArchetypeGroup_TypeDefinitionIndex = 36885;
 
 	class EcsArchetypeGroup : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::Nap::NapECS::EcsEntity*, ::Nap::NapECS::EcsArchetype*>* _cachedLastArchetype; // 0x10
+		::Nap::NapECS::EcsWorld* _refWorld; // 0x10
 		::System::Collections::Generic::Dictionary_2<::Nap::NapECS::ComponentMask, ::Nap::NapECS::EcsArchetype*>* _archetypeIndex; // 0x18
 		::Nap::NapECS::EcsArchetype* OrphanArchetype; // 0x20
-		::Nap::NapECS::EcsWorld* _refWorld; // 0x28
+		::System::Collections::Generic::Dictionary_2<::Nap::NapECS::EcsEntity*, ::Nap::NapECS::EcsArchetype*>* _cachedLastArchetype; // 0x28
 
 		::System::Void _ctor(::Nap::NapECS::EcsWorld* world)
 		{

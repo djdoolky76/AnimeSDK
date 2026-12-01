@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GameSubsystemBaseEx_1_TypeDefinitionIndex = 80750;
+	inline static constexpr unsigned int GameSubsystemBaseEx_1_TypeDefinitionIndex = 79509;
 
 	template <typename T>
 	class GameSubsystemBaseEx_1 : public ::MoleMole::GameSubsystemBase

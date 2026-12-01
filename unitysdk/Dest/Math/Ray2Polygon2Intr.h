@@ -6,7 +6,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int Ray2Polygon2Intr_TypeDefinitionIndex = 34924;
+	inline static constexpr unsigned int Ray2Polygon2Intr_TypeDefinitionIndex = 35832;
 
 	struct alignas(4) Ray2Polygon2Intr
 	{

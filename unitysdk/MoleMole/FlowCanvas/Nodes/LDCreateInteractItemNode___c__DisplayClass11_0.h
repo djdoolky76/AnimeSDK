@@ -5,12 +5,12 @@
 namespace MoleMole::FlowCanvas::Nodes { class LDCreateInteractItemNode; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEINTERACTITEMNODE___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1190BB90)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEINTERACTITEMNODE___C__DISPLAYCLASS11_0__REGISTERPORTS_B__2_OFFSET UNITYSDK_OFFSET(0x1190BBA0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEINTERACTITEMNODE___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16E4A440)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCREATEINTERACTITEMNODE___C__DISPLAYCLASS11_0__REGISTERPORTS_B__2_OFFSET UNITYSDK_OFFSET(0x16E4A450)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDCreateInteractItemNode___c__DisplayClass11_0_TypeDefinitionIndex = 76140;
+	inline static constexpr unsigned int LDCreateInteractItemNode___c__DisplayClass11_0_TypeDefinitionIndex = 43700;
 
 	class LDCreateInteractItemNode___c__DisplayClass11_0 : public ::System::Object
 	{

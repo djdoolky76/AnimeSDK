@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/MonoGamepadNestedListDelegate_LPIOEMEMPNB.h"
+#include "unitysdk/System/Nullable_1.h"
+
+#define MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_NDNNHHLOIKP_BLJKAGMFCKG_OFFSET UNITYSDK_OFFSET(0x12AB9760)
+#define MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_NDNNHHLOIKP_HDOCEHGEKHK_OFFSET UNITYSDK_OFFSET(0x12AB95B0)
+#define MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_NDNNHHLOIKP__CTOR_OFFSET UNITYSDK_OFFSET(0x12AB97C0)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int MonoGamepadNestedListDelegate_NDNNHHLOIKP_TypeDefinitionIndex = 91261;
+
+	class MonoGamepadNestedListDelegate_NDNNHHLOIKP : public ::MoleMole::MonoGamepadNestedListDelegate_LPIOEMEMPNB
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_NDNNHHLOIKP__CTOR_OFFSET))(this);
+		}
+
+		::System::Nullable_1<::System::Boolean> HDOCEHGEKHK()
+		{
+			return ((::System::Nullable_1<::System::Boolean>(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_NDNNHHLOIKP_HDOCEHGEKHK_OFFSET))(this);
+		}
+
+		::System::Void BLJKAGMFCKG()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGAMEPADNESTEDLISTDELEGATE_NDNNHHLOIKP_BLJKAGMFCKG_OFFSET))(this);
+		}
+	};
+}

@@ -4,21 +4,21 @@
 namespace Nap::NapECS { class EcsWorld; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NAP_NAPECS_ECSWORLDMANAGER_CREATEWORLD_OFFSET UNITYSDK_OFFSET(0x1CE20D30)
-#define NAP_NAPECS_ECSWORLDMANAGER_DESTROYWORLD_OFFSET UNITYSDK_OFFSET(0x1CE20DA0)
-#define NAP_NAPECS_ECSWORLDMANAGER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1CE20C80)
-#define NAP_NAPECS_ECSWORLDMANAGER_NAP_NAPECS_ICREATABLE_ONCREATE_OFFSET UNITYSDK_OFFSET(0x1CE20BB0)
-#define NAP_NAPECS_ECSWORLDMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE20EC0)
+#define NAP_NAPECS_ECSWORLDMANAGER_CREATEWORLD_OFFSET UNITYSDK_OFFSET(0x1E43A880)
+#define NAP_NAPECS_ECSWORLDMANAGER_DESTROYWORLD_OFFSET UNITYSDK_OFFSET(0x1E43A8F0)
+#define NAP_NAPECS_ECSWORLDMANAGER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E43A7D0)
+#define NAP_NAPECS_ECSWORLDMANAGER_NAP_NAPECS_ICREATABLE_ONCREATE_OFFSET UNITYSDK_OFFSET(0x1E43A700)
+#define NAP_NAPECS_ECSWORLDMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E43AA10)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsWorldManager_TypeDefinitionIndex = 36004;
+	inline static constexpr unsigned int EcsWorldManager_TypeDefinitionIndex = 36886;
 
 	class EcsWorldManager
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::Nap::NapECS::EcsWorld*>* worldDict; // 0x10
-		::Nap::NapECS::EcsWorld* defaultWorld; // 0x18
+		::Nap::NapECS::EcsWorld* defaultWorld; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::Nap::NapECS::EcsWorld*>* worldDict; // 0x18
 
 		::System::Void _ctor()
 		{

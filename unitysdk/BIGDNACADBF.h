@@ -1,0 +1,87 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/AJLCDOCAEBP.h"
+
+class FABDKOBEGCN;
+class GOLKKNIFHMD;
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define BIGDNACADBF_ANKEEPNEFGP_OFFSET UNITYSDK_OFFSET(0x210F0F80)
+#define BIGDNACADBF_BLCGJEODCKJ_OFFSET UNITYSDK_OFFSET(0x210F10A0)
+#define BIGDNACADBF_CBBPNIDAHEP_OFFSET UNITYSDK_OFFSET(0x210F09C0)
+#define BIGDNACADBF_CPMFGPIIBLL_OFFSET UNITYSDK_OFFSET(0x210F0FD0)
+#define BIGDNACADBF_EQUALS_OFFSET UNITYSDK_OFFSET(0x210F07C0)
+#define BIGDNACADBF_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x210F08A0)
+#define BIGDNACADBF_IBDNHIPGNAO_OFFSET UNITYSDK_OFFSET(0x210F0940)
+#define BIGDNACADBF_KDDOLOOICGB_OFFSET UNITYSDK_OFFSET(0x210F16C0)
+#define BIGDNACADBF_LABNOEJPNNI_OFFSET UNITYSDK_OFFSET(0x210F1050)
+#define BIGDNACADBF_LOGNFMPODPL_OFFSET UNITYSDK_OFFSET(0x210F1160)
+#define BIGDNACADBF__CTOR_OFFSET UNITYSDK_OFFSET(0x210F07B0)
+
+inline static constexpr unsigned int BIGDNACADBF_TypeDefinitionIndex = 18690;
+
+class BIGDNACADBF : public ::System::Object
+{
+public:
+	::System::Collections::Generic::List_1<::FABDKOBEGCN*>* KNHNJCOCELF; // 0x10
+	::System::Collections::Generic::List_1<::GOLKKNIFHMD*>* PMBAPGFPMHC; // 0x18
+	::System::Collections::Generic::List_1<::System::UInt32>* HBHOBOODPLK; // 0x20
+	::System::Collections::Generic::List_1<::System::UInt64>* CGEDDKKOINN; // 0x28
+	::System::Collections::Generic::List_1<::System::UInt64>* BGOADODENBC; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BIGDNACADBF__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean Equals(::System::Object* AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + BIGDNACADBF_EQUALS_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Int32 GetHashCode()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + BIGDNACADBF_GETHASHCODE_OFFSET))(this);
+	}
+
+	::BIGDNACADBF* IBDNHIPGNAO(::System::UInt32 HNKPIJBBEMN)
+	{
+		return ((::BIGDNACADBF*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + BIGDNACADBF_IBDNHIPGNAO_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void CBBPNIDAHEP(::System::Int32 KPPHMLCILDG, ::AJLCDOCAEBP& KFDENPFLIEI)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Int32, ::AJLCDOCAEBP&))((::PBYTE)hIl2Cpp + BIGDNACADBF_CBBPNIDAHEP_OFFSET))(this, KPPHMLCILDG, KFDENPFLIEI);
+	}
+
+	::BIGDNACADBF* ANKEEPNEFGP(::FABDKOBEGCN* HNKPIJBBEMN)
+	{
+		return ((::BIGDNACADBF*(*)(::PVOID, ::FABDKOBEGCN*))((::PBYTE)hIl2Cpp + BIGDNACADBF_ANKEEPNEFGP_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::BIGDNACADBF* CPMFGPIIBLL(::System::UInt64 HNKPIJBBEMN)
+	{
+		return ((::BIGDNACADBF*(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + BIGDNACADBF_CPMFGPIIBLL_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::BIGDNACADBF* LABNOEJPNNI(::GOLKKNIFHMD* HNKPIJBBEMN)
+	{
+		return ((::BIGDNACADBF*(*)(::PVOID, ::GOLKKNIFHMD*))((::PBYTE)hIl2Cpp + BIGDNACADBF_LABNOEJPNNI_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::BIGDNACADBF* BLCGJEODCKJ(::BIGDNACADBF* AKKLNKEOECJ)
+	{
+		return ((::BIGDNACADBF*(*)(::PVOID, ::BIGDNACADBF*))((::PBYTE)hIl2Cpp + BIGDNACADBF_BLCGJEODCKJ_OFFSET))(this, AKKLNKEOECJ);
+	}
+
+	::System::Int32 LOGNFMPODPL(::System::Int32 KPPHMLCILDG)
+	{
+		return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + BIGDNACADBF_LOGNFMPODPL_OFFSET))(this, KPPHMLCILDG);
+	}
+
+	::BIGDNACADBF* KDDOLOOICGB(::System::UInt64 HNKPIJBBEMN)
+	{
+		return ((::BIGDNACADBF*(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + BIGDNACADBF_KDDOLOOICGB_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

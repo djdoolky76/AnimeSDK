@@ -3,12 +3,12 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ExceptionInfo_ExceptionType_TypeDefinitionIndex = 7913;
+	inline static constexpr unsigned int ExceptionInfo_ExceptionType_TypeDefinitionIndex = 8007;
 
 	enum class ExceptionInfo_ExceptionType : ::System::Int32
 	{
-		None = 0,
 		Error = 2,
+		None = 0,
 		Warning = 1,
 	};
 }

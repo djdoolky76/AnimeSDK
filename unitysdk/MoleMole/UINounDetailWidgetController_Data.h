@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UINOUNDETAILWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x193B9CC0)
+#define MOLEMOLE_UINOUNDETAILWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x191082E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINounDetailWidgetController_Data_TypeDefinitionIndex = 43294;
+	inline static constexpr unsigned int UINounDetailWidgetController_Data_TypeDefinitionIndex = 67062;
 
 	class UINounDetailWidgetController_Data : public ::System::Object
 	{

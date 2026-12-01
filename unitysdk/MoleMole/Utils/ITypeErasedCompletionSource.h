@@ -3,7 +3,7 @@
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int ITypeErasedCompletionSource_TypeDefinitionIndex = 43927;
+	inline static constexpr unsigned int ITypeErasedCompletionSource_TypeDefinitionIndex = 43548;
 
 	class ITypeErasedCompletionSource
 	{

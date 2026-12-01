@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class OCIAMHMOLOF;
+class KECCFLAGEFG;
 namespace MoleMole { class UIOverlordFeastServePageController; }
 
-#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS77_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1905FFA0)
-#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS77_0__GETGUESTDELICIOUSNESS_B__0_OFFSET UNITYSDK_OFFSET(0x1905FFB0)
+#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS77_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A186A70)
+#define MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS77_0__GETGUESTDELICIOUSNESS_B__0_OFFSET UNITYSDK_OFFSET(0x1A186A80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOverlordFeastServePageController___c__DisplayClass77_0_TypeDefinitionIndex = 66429;
+	inline static constexpr unsigned int UIOverlordFeastServePageController___c__DisplayClass77_0_TypeDefinitionIndex = 93507;
 
 	class UIOverlordFeastServePageController___c__DisplayClass77_0 : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS77_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _GetGuestDeliciousness_b__0(::OCIAMHMOLOF* context)
+		::System::Boolean _GetGuestDeliciousness_b__0(::KECCFLAGEFG* context)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::OCIAMHMOLOF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS77_0__GETGUESTDELICIOUSNESS_B__0_OFFSET))(this, context);
+			return ((::System::Boolean(*)(::PVOID, ::KECCFLAGEFG*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIOVERLORDFEASTSERVEPAGECONTROLLER___C__DISPLAYCLASS77_0__GETGUESTDELICIOUSNESS_B__0_OFFSET))(this, context);
 		}
 	};
 }

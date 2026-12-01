@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ButtonPressType_TypeDefinitionIndex = 51116;
+	inline static constexpr unsigned int ButtonPressType_TypeDefinitionIndex = 89542;
 
 	enum class ButtonPressType : ::System::Int32
 	{
-		Down = 0,
 		Pressed = 1,
+		Down = 0,
 		Up = 2,
 	};
 }

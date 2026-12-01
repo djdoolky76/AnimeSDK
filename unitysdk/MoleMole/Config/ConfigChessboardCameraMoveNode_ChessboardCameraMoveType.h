@@ -3,20 +3,20 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigChessboardCameraMoveNode_ChessboardCameraMoveType_TypeDefinitionIndex = 44675;
+	inline static constexpr unsigned int ConfigChessboardCameraMoveNode_ChessboardCameraMoveType_TypeDefinitionIndex = 61787;
 
 	enum class ConfigChessboardCameraMoveNode_ChessboardCameraMoveType : ::System::Int32
 	{
-		RelativePosition = 8,
+		MoveToPlayer = 7,
+		PredefinedAnim = 5,
+		StretchToPresetBound = 10,
 		Stretch = 4,
-		StretchBackWards = 9,
-		WorkFirst = 1,
+		WorkLast = 2,
 		MoveToCenter = 6,
 		MoveToStart = 0,
-		StretchToPresetBound = 10,
+		RelativePosition = 8,
+		WorkFirst = 1,
 		DesignatedSpot = 3,
-		PredefinedAnim = 5,
-		WorkLast = 2,
-		MoveToPlayer = 7,
+		StretchBackWards = 9,
 	};
 }

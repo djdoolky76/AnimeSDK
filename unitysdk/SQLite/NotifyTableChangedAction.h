@@ -3,7 +3,7 @@
 
 namespace SQLite
 {
-	inline static constexpr unsigned int NotifyTableChangedAction_TypeDefinitionIndex = 37038;
+	inline static constexpr unsigned int NotifyTableChangedAction_TypeDefinitionIndex = 37956;
 
 	enum class NotifyTableChangedAction : ::System::Int32
 	{

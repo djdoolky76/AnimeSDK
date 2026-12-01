@@ -4,12 +4,12 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIHOLLOWRELICOPTIONITEMWIDGETCONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x182AB6F0)
-#define MOLEMOLE_UIHOLLOWRELICOPTIONITEMWIDGETCONTROLLER___C__DISPLAYCLASS23_0__INITLEVELVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x182AB700)
+#define MOLEMOLE_UIHOLLOWRELICOPTIONITEMWIDGETCONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19AB7D50)
+#define MOLEMOLE_UIHOLLOWRELICOPTIONITEMWIDGETCONTROLLER___C__DISPLAYCLASS23_0__INITLEVELVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x19AB7D60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowRelicOptionItemWidgetController___c__DisplayClass23_0_TypeDefinitionIndex = 76031;
+	inline static constexpr unsigned int UIHollowRelicOptionItemWidgetController___c__DisplayClass23_0_TypeDefinitionIndex = 47133;
 
 	class UIHollowRelicOptionItemWidgetController___c__DisplayClass23_0 : public ::System::Object
 	{

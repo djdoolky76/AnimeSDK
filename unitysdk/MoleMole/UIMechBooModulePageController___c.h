@@ -1,80 +1,80 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BFMAKOAGGCP_GIDHEJGHNLO.h"
+#include "unitysdk/CIAANLLLDGF_KEBJIGDJJCC.h"
 #include "unitysdk/System/Object.h"
 
-class BPMGPHLMPJI;
-class DGDNKBFMHME;
-class OBCHINACLEL;
+class AMMNFMAFDNE;
+class LOGKGHOKKFF;
+class MMHBCFKAKAN;
 class UIControllerExtensionData;
 namespace System { class Action; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_11_OFFSET UNITYSDK_OFFSET(0x14C9F860)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_12_OFFSET UNITYSDK_OFFSET(0x14C9F820)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_13_OFFSET UNITYSDK_OFFSET(0x14C9F8A0)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_8_OFFSET UNITYSDK_OFFSET(0x14C9F800)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14C9F670)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x14C9F6B0)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_0_OFFSET UNITYSDK_OFFSET(0x14C9F6D0)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_1_OFFSET UNITYSDK_OFFSET(0x14C9F6E0)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_2_OFFSET UNITYSDK_OFFSET(0x14C9F6F0)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_3_OFFSET UNITYSDK_OFFSET(0x14C9F7D0)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__ONCLICKTAB_B__21_0_OFFSET UNITYSDK_OFFSET(0x14C9F7F0)
-#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__ONUIOPEN_B__12_0_OFFSET UNITYSDK_OFFSET(0x14C9F6C0)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_11_OFFSET UNITYSDK_OFFSET(0x157F76F0)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_12_OFFSET UNITYSDK_OFFSET(0x157F7660)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_13_OFFSET UNITYSDK_OFFSET(0x157F7780)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_8_OFFSET UNITYSDK_OFFSET(0x157F7640)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x157F74B0)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x157F74F0)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_0_OFFSET UNITYSDK_OFFSET(0x157F7510)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_1_OFFSET UNITYSDK_OFFSET(0x157F7520)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_2_OFFSET UNITYSDK_OFFSET(0x157F7530)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_3_OFFSET UNITYSDK_OFFSET(0x157F7610)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__ONCLICKTAB_B__21_0_OFFSET UNITYSDK_OFFSET(0x157F7630)
+#define MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__ONUIOPEN_B__12_0_OFFSET UNITYSDK_OFFSET(0x157F7500)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMechBooModulePageController___c_TypeDefinitionIndex = 63151;
+	inline static constexpr unsigned int UIMechBooModulePageController___c_TypeDefinitionIndex = 62227;
 
 	class UIMechBooModulePageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Converter_2<::UIControllerExtensionData*, ::UnityEngine::GameObject*>** StaticGet___9__18_3()
-		{
-			return (::System::Converter_2<::UIControllerExtensionData*, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F180);
-		}
 		static ::System::Converter_2<::System::Int32, ::System::Object*>** StaticGet___9__18_1()
 		{
-			return (::System::Converter_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F188);
+			return (::System::Converter_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x42360);
 		}
-		static ::System::Action_1<::DGDNKBFMHME*>** StaticGet___9__32_13()
+		static ::System::Converter_2<::UIControllerExtensionData*, ::UnityEngine::GameObject*>** StaticGet___9__18_3()
 		{
-			return (::System::Action_1<::DGDNKBFMHME*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F190);
+			return (::System::Converter_2<::UIControllerExtensionData*, ::UnityEngine::GameObject*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x42368);
 		}
-		static ::System::Action_1<::BPMGPHLMPJI*>** StaticGet___9__32_12()
+		static ::System::Action_1<::AMMNFMAFDNE*>** StaticGet___9__32_11()
 		{
-			return (::System::Action_1<::BPMGPHLMPJI*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F198);
+			return (::System::Action_1<::AMMNFMAFDNE*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x42370);
 		}
-		static ::System::Action_1<::BPMGPHLMPJI*>** StaticGet___9__32_11()
+		static ::System::Converter_2<::System::Int32, ::MMHBCFKAKAN*>** StaticGet___9__18_2()
 		{
-			return (::System::Action_1<::BPMGPHLMPJI*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F1A0);
+			return (::System::Converter_2<::System::Int32, ::MMHBCFKAKAN*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x42378);
+		}
+		static ::System::Converter_2<::MMHBCFKAKAN*, ::System::Int32>** StaticGet___9__32_8()
+		{
+			return (::System::Converter_2<::MMHBCFKAKAN*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x42380);
+		}
+		static ::System::Action_1<::AMMNFMAFDNE*>** StaticGet___9__32_12()
+		{
+			return (::System::Action_1<::AMMNFMAFDNE*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x42388);
 		}
 		static ::System::Converter_2<::System::Int32, ::System::Object*>** StaticGet___9__18_0()
 		{
-			return (::System::Converter_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F1A8);
-		}
-		static ::System::Converter_2<::OBCHINACLEL*, ::System::Int32>** StaticGet___9__32_8()
-		{
-			return (::System::Converter_2<::OBCHINACLEL*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F1B0);
-		}
-		static ::System::Converter_2<::System::Int32, ::System::Int32>** StaticGet___9__21_0()
-		{
-			return (::System::Converter_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F1B8);
-		}
-		static ::System::Converter_2<::System::Int32, ::OBCHINACLEL*>** StaticGet___9__18_2()
-		{
-			return (::System::Converter_2<::System::Int32, ::OBCHINACLEL*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F1C0);
-		}
-		static ::System::Action** StaticGet___9__12_0()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F1C8);
+			return (::System::Converter_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x42390);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x3F1D0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x42398);
+		}
+		static ::System::Converter_2<::System::Int32, ::System::Int32>** StaticGet___9__21_0()
+		{
+			return (::System::Converter_2<::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x423A0);
+		}
+		static ::System::Action** StaticGet___9__12_0()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x423A8);
+		}
+		static ::System::Action_1<::LOGKGHOKKFF*>** StaticGet___9__32_13()
+		{
+			return (::System::Action_1<::LOGKGHOKKFF*>**)Il2CppClass::FromTypeDefinitionIndex(UIMechBooModulePageController___c_TypeDefinitionIndex)->GetStaticField(0x423B0);
 		}
 
 		static ::System::Void _cctor()
@@ -92,19 +92,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__ONUIOPEN_B__12_0_OFFSET))(this);
 		}
 
-		::BFMAKOAGGCP_GIDHEJGHNLO _InitTabs_b__18_0(::System::Int32 x)
+		::CIAANLLLDGF_KEBJIGDJJCC _InitTabs_b__18_0(::System::Int32 x)
 		{
-			return ((::BFMAKOAGGCP_GIDHEJGHNLO(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_0_OFFSET))(this, x);
+			return ((::CIAANLLLDGF_KEBJIGDJJCC(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_0_OFFSET))(this, x);
 		}
 
-		::BFMAKOAGGCP_GIDHEJGHNLO _InitTabs_b__18_1(::System::Int32 x)
+		::CIAANLLLDGF_KEBJIGDJJCC _InitTabs_b__18_1(::System::Int32 x)
 		{
-			return ((::BFMAKOAGGCP_GIDHEJGHNLO(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_1_OFFSET))(this, x);
+			return ((::CIAANLLLDGF_KEBJIGDJJCC(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_1_OFFSET))(this, x);
 		}
 
-		::OBCHINACLEL* _InitTabs_b__18_2(::System::Int32 x)
+		::MMHBCFKAKAN* _InitTabs_b__18_2(::System::Int32 x)
 		{
-			return ((::OBCHINACLEL*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_2_OFFSET))(this, x);
+			return ((::MMHBCFKAKAN*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__INITTABS_B__18_2_OFFSET))(this, x);
 		}
 
 		::UnityEngine::GameObject* _InitTabs_b__18_3(::UIControllerExtensionData* x)
@@ -117,24 +117,24 @@ namespace MoleMole
 			return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__ONCLICKTAB_B__21_0_OFFSET))(this, x);
 		}
 
-		::System::Int32 _BuildViewModelDataBinding_b__32_8(::OBCHINACLEL* x)
+		::System::Int32 _BuildViewModelDataBinding_b__32_8(::MMHBCFKAKAN* x)
 		{
-			return ((::System::Int32(*)(::PVOID, ::OBCHINACLEL*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_8_OFFSET))(this, x);
+			return ((::System::Int32(*)(::PVOID, ::MMHBCFKAKAN*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_8_OFFSET))(this, x);
 		}
 
-		::System::Void _BuildViewModelDataBinding_b__32_12(::BPMGPHLMPJI* rsp)
+		::System::Void _BuildViewModelDataBinding_b__32_12(::AMMNFMAFDNE* rsp)
 		{
-			return ((::System::Void(*)(::PVOID, ::BPMGPHLMPJI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_12_OFFSET))(this, rsp);
+			return ((::System::Void(*)(::PVOID, ::AMMNFMAFDNE*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_12_OFFSET))(this, rsp);
 		}
 
-		::System::Void _BuildViewModelDataBinding_b__32_11(::BPMGPHLMPJI* rsp)
+		::System::Void _BuildViewModelDataBinding_b__32_11(::AMMNFMAFDNE* rsp)
 		{
-			return ((::System::Void(*)(::PVOID, ::BPMGPHLMPJI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_11_OFFSET))(this, rsp);
+			return ((::System::Void(*)(::PVOID, ::AMMNFMAFDNE*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_11_OFFSET))(this, rsp);
 		}
 
-		::System::Void _BuildViewModelDataBinding_b__32_13(::DGDNKBFMHME* vp)
+		::System::Void _BuildViewModelDataBinding_b__32_13(::LOGKGHOKKFF* vp)
 		{
-			return ((::System::Void(*)(::PVOID, ::DGDNKBFMHME*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_13_OFFSET))(this, vp);
+			return ((::System::Void(*)(::PVOID, ::LOGKGHOKKFF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIMECHBOOMODULEPAGECONTROLLER___C__BUILDVIEWMODELDATABINDING_B__32_13_OFFSET))(this, vp);
 		}
 	};
 }

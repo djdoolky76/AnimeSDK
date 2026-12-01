@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIPINBALLRESULTWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x15D28380)
+#define MOLEMOLE_UIPINBALLRESULTWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B795C80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballResultWidgetController_Data_TypeDefinitionIndex = 63144;
+	inline static constexpr unsigned int UIPinballResultWidgetController_Data_TypeDefinitionIndex = 50232;
 
 	class UIPinballResultWidgetController_Data : public ::System::Object
 	{

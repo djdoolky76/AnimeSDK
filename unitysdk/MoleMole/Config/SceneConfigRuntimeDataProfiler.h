@@ -4,20 +4,20 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_CONFIG_SCENECONFIGRUNTIMEDATAPROFILER_TRYOPEN_OFFSET UNITYSDK_OFFSET(0x1279A7F0)
-#define MOLEMOLE_CONFIG_SCENECONFIGRUNTIMEDATAPROFILER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1279AA20)
-#define MOLEMOLE_CONFIG_SCENECONFIGRUNTIMEDATAPROFILER__CTOR_OFFSET UNITYSDK_OFFSET(0x1279A9D0)
+#define MOLEMOLE_CONFIG_SCENECONFIGRUNTIMEDATAPROFILER_TRYOPEN_OFFSET UNITYSDK_OFFSET(0x1C155970)
+#define MOLEMOLE_CONFIG_SCENECONFIGRUNTIMEDATAPROFILER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C155BA0)
+#define MOLEMOLE_CONFIG_SCENECONFIGRUNTIMEDATAPROFILER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C155B50)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SceneConfigRuntimeDataProfiler_TypeDefinitionIndex = 68916;
+	inline static constexpr unsigned int SceneConfigRuntimeDataProfiler_TypeDefinitionIndex = 85291;
 
 	class SceneConfigRuntimeDataProfiler : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::UnityEngine::GameObject** StaticGet_OAJIELDIGNH()
+		static ::UnityEngine::GameObject** StaticGet_CPCNGFFCLGO()
 		{
-			return (::UnityEngine::GameObject**)Il2CppClass::FromTypeDefinitionIndex(SceneConfigRuntimeDataProfiler_TypeDefinitionIndex)->GetStaticField(0x4F870);
+			return (::UnityEngine::GameObject**)Il2CppClass::FromTypeDefinitionIndex(SceneConfigRuntimeDataProfiler_TypeDefinitionIndex)->GetStaticField(0x534E0);
 		}
 
 		::System::Void _ctor()

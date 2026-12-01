@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SHADERGENERATECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10D5D220)
+#define MOLEMOLE_SHADERGENERATECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2C8080)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ShaderGenerateConfig_TypeDefinitionIndex = 63068;
+	inline static constexpr unsigned int ShaderGenerateConfig_TypeDefinitionIndex = 63673;
 
 	class ShaderGenerateConfig : public ::System::Object
 	{

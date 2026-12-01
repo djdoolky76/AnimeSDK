@@ -5,9 +5,9 @@
 class NPCPrefabInfo;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCPREFABTABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x10600110)
+#define NPCPREFABTABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x120C5740)
 
-inline static constexpr unsigned int NPCPrefabTable_TypeDefinitionIndex = 70016;
+inline static constexpr unsigned int NPCPrefabTable_TypeDefinitionIndex = 92140;
 
 class NPCPrefabTable : public ::UnityEngine::ScriptableObject
 {

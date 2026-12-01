@@ -6,7 +6,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int RTHandleProperties_TypeDefinitionIndex = 5951;
+	inline static constexpr unsigned int RTHandleProperties_TypeDefinitionIndex = 5954;
 
 	struct alignas(4) RTHandleProperties
 	{

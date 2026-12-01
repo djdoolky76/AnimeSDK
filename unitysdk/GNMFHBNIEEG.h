@@ -1,0 +1,60 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JAIDAAPFAGC.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+
+class CBLMHFEDBMB;
+class DKCKLFPAHEL;
+class KLEAOGNADDK;
+class NAKBMNEBOEM;
+template <typename T> class PALBHFKANAL_1;
+
+#define GNMFHBNIEEG_BHFHBKGLGOL_OFFSET UNITYSDK_OFFSET(0x17E1DF20)
+#define GNMFHBNIEEG_BNAEBGCGAEL_OFFSET UNITYSDK_OFFSET(0x17E1E5F0)
+#define GNMFHBNIEEG_JACLADOPDJL_OFFSET UNITYSDK_OFFSET(0x17E1DD40)
+#define GNMFHBNIEEG_LNNGJAIFIPB_OFFSET UNITYSDK_OFFSET(0x17E1E180)
+#define GNMFHBNIEEG_PDNGCECNDCF_OFFSET UNITYSDK_OFFSET(0x17E1E560)
+#define GNMFHBNIEEG__CTOR_OFFSET UNITYSDK_OFFSET(0x17E1E360)
+
+inline static constexpr unsigned int GNMFHBNIEEG_TypeDefinitionIndex = 96590;
+
+class GNMFHBNIEEG : public ::JAIDAAPFAGC
+{
+public:
+	::CBLMHFEDBMB* IKCDBHBGBNL; // 0x18
+	::KLEAOGNADDK* CODNAKKAIEC; // 0x20
+	::PALBHFKANAL_1<::System::Boolean>* OIGMBOBHKDD; // 0x28
+	::PALBHFKANAL_1<::System::Boolean>* PFIMDFMAFOL; // 0x30
+	::NAKBMNEBOEM* FBGHFKOFOGJ; // 0x38
+	::PALBHFKANAL_1<::System::Int32>* NPEGMCOPHDD; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GNMFHBNIEEG__CTOR_OFFSET))(this);
+	}
+
+	::System::Void JACLADOPDJL(::DKCKLFPAHEL* EHBFHJGNBCB)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKCKLFPAHEL*))((::PBYTE)hIl2Cpp + GNMFHBNIEEG_JACLADOPDJL_OFFSET))(this, EHBFHJGNBCB);
+	}
+
+	::System::Void BHFHBKGLGOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GNMFHBNIEEG_BHFHBKGLGOL_OFFSET))(this);
+	}
+
+	::System::Void LNNGJAIFIPB(::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + GNMFHBNIEEG_LNNGJAIFIPB_OFFSET))(this, AADBGMDGJPB);
+	}
+
+	::System::Void PDNGCECNDCF(::DKCKLFPAHEL* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKCKLFPAHEL*))((::PBYTE)hIl2Cpp + GNMFHBNIEEG_PDNGCECNDCF_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void BNAEBGCGAEL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GNMFHBNIEEG_BNAEBGCGAEL_OFFSET))(this);
+	}
+};

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_MBBLENDSHAPEFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1F93B400)
+#define DIGITALOPUS_MB_CORE_MB3_MESHCOMBINERSINGLE_MBBLENDSHAPEFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x2109EDB0)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_MeshCombinerSingle_MBBlendShapeFrame_TypeDefinitionIndex = 96258;
+	inline static constexpr unsigned int MB3_MeshCombinerSingle_MBBlendShapeFrame_TypeDefinitionIndex = 100304;
 
 	class MB3_MeshCombinerSingle_MBBlendShapeFrame : public ::System::Object
 	{

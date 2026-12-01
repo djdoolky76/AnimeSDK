@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AudioBasePathType_TypeDefinitionIndex = 89523;
+	inline static constexpr unsigned int AudioBasePathType_TypeDefinitionIndex = 95541;
 
 	enum class AudioBasePathType : ::System::Int32
 	{

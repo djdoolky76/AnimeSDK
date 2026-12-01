@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MPFLLBAFCNB;
+class JCJBGAHGDFD;
 
-#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS63_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19649F30)
-#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS63_0__ONGETHISTORYINFOHANDLE_B__0_OFFSET UNITYSDK_OFFSET(0x19649F40)
+#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS63_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C428D00)
+#define MOLEMOLE_UIAUTOBATTLEPVPPAGECONTROLLER___C__DISPLAYCLASS63_0__ONGETHISTORYINFOHANDLE_B__0_OFFSET UNITYSDK_OFFSET(0x1C428D10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAutoBattlePVPPageController___c__DisplayClass63_0_TypeDefinitionIndex = 62975;
+	inline static constexpr unsigned int UIAutoBattlePVPPageController___c__DisplayClass63_0_TypeDefinitionIndex = 51139;
 
 	class UIAutoBattlePVPPageController___c__DisplayClass63_0 : public ::System::Object
 	{
 	public:
-		::MPFLLBAFCNB* rsp; // 0x10
+		::JCJBGAHGDFD* rsp; // 0x10
 
 		::System::Void _ctor()
 		{

@@ -6,20 +6,20 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas::Nodes { class LatchBool; }
 
-#define FLOWCANVAS_NODES_LATCHBOOL___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E954CE0)
-#define FLOWCANVAS_NODES_LATCHBOOL___C__DISPLAYCLASS1_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1E954CF0)
-#define FLOWCANVAS_NODES_LATCHBOOL___C__DISPLAYCLASS1_0__REGISTERPORTS_B__1_OFFSET UNITYSDK_OFFSET(0x1E954D50)
-#define FLOWCANVAS_NODES_LATCHBOOL___C__DISPLAYCLASS1_0__REGISTERPORTS_B__2_OFFSET UNITYSDK_OFFSET(0x1E954DB0)
+#define FLOWCANVAS_NODES_LATCHBOOL___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2009CA40)
+#define FLOWCANVAS_NODES_LATCHBOOL___C__DISPLAYCLASS1_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x2009CA50)
+#define FLOWCANVAS_NODES_LATCHBOOL___C__DISPLAYCLASS1_0__REGISTERPORTS_B__1_OFFSET UNITYSDK_OFFSET(0x2009CAB0)
+#define FLOWCANVAS_NODES_LATCHBOOL___C__DISPLAYCLASS1_0__REGISTERPORTS_B__2_OFFSET UNITYSDK_OFFSET(0x2009CB10)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LatchBool___c__DisplayClass1_0_TypeDefinitionIndex = 30111;
+	inline static constexpr unsigned int LatchBool___c__DisplayClass1_0_TypeDefinitionIndex = 30821;
 
 	class LatchBool___c__DisplayClass1_0 : public ::System::Object
 	{
 	public:
-		::FlowCanvas::Nodes::LatchBool* __4__this; // 0x10
-		::FlowCanvas::FlowOutput* o; // 0x18
+		::FlowCanvas::FlowOutput* o; // 0x10
+		::FlowCanvas::Nodes::LatchBool* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

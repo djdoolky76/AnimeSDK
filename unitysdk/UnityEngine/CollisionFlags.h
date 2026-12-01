@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int CollisionFlags_TypeDefinitionIndex = 7793;
+	inline static constexpr unsigned int CollisionFlags_TypeDefinitionIndex = 7800;
 
 	enum class CollisionFlags : ::System::Int32
 	{

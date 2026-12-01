@@ -3,11 +3,11 @@
 #include "unitysdk/NPCCrowd/AI/SpawnCheckType.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_AI_SPAWNCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x5A70F0)
+#define NPCCROWD_AI_SPAWNCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x710D50)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int SpawnConfig_TypeDefinitionIndex = 44340;
+	inline static constexpr unsigned int SpawnConfig_TypeDefinitionIndex = 60157;
 
 	struct alignas(4) SpawnConfig
 	{

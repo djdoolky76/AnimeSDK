@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/LargeVector.h"
 
-#define CURVEPOINT_GET_T_OFFSET UNITYSDK_OFFSET(0x7E93C0)
-#define CURVEPOINT_GET_VECTOR_OFFSET UNITYSDK_OFFSET(0x2E38E0)
-#define CURVEPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x7E93E0)
+#define CURVEPOINT_GET_T_OFFSET UNITYSDK_OFFSET(0x741970)
+#define CURVEPOINT_GET_VECTOR_OFFSET UNITYSDK_OFFSET(0x30BF10)
+#define CURVEPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x741990)
 
-inline static constexpr unsigned int CurvePoint_TypeDefinitionIndex = 61998;
+inline static constexpr unsigned int CurvePoint_TypeDefinitionIndex = 89279;
 
 struct alignas(8) CurvePoint
 {

@@ -5,18 +5,18 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGSLIDEROPECAMERA___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16419690)
-#define MOLEMOLE_CONFIG_CONFIGSLIDEROPECAMERA___C__DISPLAYCLASS5_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x164196A0)
+#define MOLEMOLE_CONFIG_CONFIGSLIDEROPECAMERA___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17600690)
+#define MOLEMOLE_CONFIG_CONFIGSLIDEROPECAMERA___C__DISPLAYCLASS5_0__RELOADFROMFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x176006A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSlideRopeCamera___c__DisplayClass5_0_TypeDefinitionIndex = 74035;
+	inline static constexpr unsigned int ConfigSlideRopeCamera___c__DisplayClass5_0_TypeDefinitionIndex = 51062;
 
 	class ConfigSlideRopeCamera___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::System::String* dataName; // 0x10
-		::System::Action_1<::System::String*>* finishCallback; // 0x18
+		::System::Action_1<::System::String*>* finishCallback; // 0x10
+		::System::String* dataName; // 0x18
 		::System::Action_1<::System::Single>* moveOneStepCallback; // 0x20
 		::System::Single progressSpan; // 0x28
 

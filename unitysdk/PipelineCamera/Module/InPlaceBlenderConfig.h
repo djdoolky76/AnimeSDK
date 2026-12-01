@@ -5,7 +5,7 @@
 
 namespace PipelineCamera::Module
 {
-	inline static constexpr unsigned int InPlaceBlenderConfig_TypeDefinitionIndex = 36662;
+	inline static constexpr unsigned int InPlaceBlenderConfig_TypeDefinitionIndex = 37580;
 
 	struct alignas(4) InPlaceBlenderConfig
 	{

@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGENTERPOINTSELECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1B92EED0)
+#define MOLEMOLE_CONFIG_CONFIGZIPLINE_CONFIGENTERPOINTSELECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D16EC20)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigZipLine_ConfigEnterPointSelection_TypeDefinitionIndex = 54265;
+	inline static constexpr unsigned int ConfigZipLine_ConfigEnterPointSelection_TypeDefinitionIndex = 64227;
 
 	class ConfigZipLine_ConfigEnterPointSelection : public ::System::Object
 	{

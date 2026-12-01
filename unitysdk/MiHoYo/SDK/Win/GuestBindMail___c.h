@@ -5,24 +5,24 @@
 namespace MiHoYo::SDK::Win { class GuestBindMail; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_GUESTBINDMAIL___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E0781C0)
-#define MIHOYO_SDK_WIN_GUESTBINDMAIL___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E078200)
-#define MIHOYO_SDK_WIN_GUESTBINDMAIL___C__SHOW_B__31_0_OFFSET UNITYSDK_OFFSET(0x1E078210)
+#define MIHOYO_SDK_WIN_GUESTBINDMAIL___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F30E750)
+#define MIHOYO_SDK_WIN_GUESTBINDMAIL___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F30E790)
+#define MIHOYO_SDK_WIN_GUESTBINDMAIL___C__SHOW_B__31_0_OFFSET UNITYSDK_OFFSET(0x1F30E7A0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int GuestBindMail___c_TypeDefinitionIndex = 20794;
+	inline static constexpr unsigned int GuestBindMail___c_TypeDefinitionIndex = 21386;
 
 	class GuestBindMail___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::MiHoYo::SDK::Win::GuestBindMail*>** StaticGet___9__31_0()
-		{
-			return (::System::Action_1<::MiHoYo::SDK::Win::GuestBindMail*>**)Il2CppClass::FromTypeDefinitionIndex(GuestBindMail___c_TypeDefinitionIndex)->GetStaticField(0xAD00);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(GuestBindMail___c_TypeDefinitionIndex)->GetStaticField(0xAD08);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(GuestBindMail___c_TypeDefinitionIndex)->GetStaticField(0xB050);
+		}
+		static ::System::Action_1<::MiHoYo::SDK::Win::GuestBindMail*>** StaticGet___9__31_0()
+		{
+			return (::System::Action_1<::MiHoYo::SDK::Win::GuestBindMail*>**)Il2CppClass::FromTypeDefinitionIndex(GuestBindMail___c_TypeDefinitionIndex)->GetStaticField(0xB058);
 		}
 
 		static ::System::Void _cctor()

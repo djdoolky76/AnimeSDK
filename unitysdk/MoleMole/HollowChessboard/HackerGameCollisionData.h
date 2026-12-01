@@ -5,7 +5,7 @@
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int HackerGameCollisionData_TypeDefinitionIndex = 60882;
+	inline static constexpr unsigned int HackerGameCollisionData_TypeDefinitionIndex = 59760;
 
 	struct alignas(4) HackerGameCollisionData
 	{

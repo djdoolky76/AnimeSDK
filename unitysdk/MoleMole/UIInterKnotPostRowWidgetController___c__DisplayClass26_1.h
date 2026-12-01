@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_UIINTERKNOTPOSTROWWIDGETCONTROLLER___C__DISPLAYCLASS26_1__CTOR_OFFSET UNITYSDK_OFFSET(0x173F1DD0)
-#define MOLEMOLE_UIINTERKNOTPOSTROWWIDGETCONTROLLER___C__DISPLAYCLASS26_1__PLAYIMAGEANIMATION_B__1_OFFSET UNITYSDK_OFFSET(0x173F1DE0)
+#define MOLEMOLE_UIINTERKNOTPOSTROWWIDGETCONTROLLER___C__DISPLAYCLASS26_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19DF6FA0)
+#define MOLEMOLE_UIINTERKNOTPOSTROWWIDGETCONTROLLER___C__DISPLAYCLASS26_1__PLAYIMAGEANIMATION_B__1_OFFSET UNITYSDK_OFFSET(0x19DF6FB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotPostRowWidgetController___c__DisplayClass26_1_TypeDefinitionIndex = 63668;
+	inline static constexpr unsigned int UIInterKnotPostRowWidgetController___c__DisplayClass26_1_TypeDefinitionIndex = 52428;
 
 	template <typename T>
 	class UIInterKnotPostRowWidgetController___c__DisplayClass26_1 : public ::System::Object

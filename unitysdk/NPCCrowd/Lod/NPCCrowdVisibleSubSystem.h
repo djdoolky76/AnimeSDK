@@ -1,78 +1,98 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/Foundation/AssetRequestHandle.h"
 #include "unitysdk/NPCCrowd/NPCCrowdModuleSubSystemBase.h"
-#include "unitysdk/Unity/Collections/NativeList_1.h"
+#include "unitysdk/NPCCrowd/Lod/ConditionData.h"
+#include "unitysdk/NPCCrowd/FrustumConditionData.h"
 
-class COCJHGGDBCA;
-class NapRenderEntity;
+class FCJGEEGPFAC;
+namespace NPCCrowd { class INPCCrowdFrustumObserverInterface; }
+namespace NPCCrowd { class INPCCrowdFrustumPositionInterface; }
+namespace NPCCrowd { class NPCCrowdFrustumManager_NpcCrowdFrustumCheck; }
+namespace NPCCrowd::Ability { class NPCAbility; }
+namespace NPCCrowd::Lod { class INPCCrowdDistanceCheckInterface; }
+namespace NPCCrowd::Lod { class NPCCrowdDistanceManager_NpcCrowdDistanceCheck; }
+namespace NPCCrowd::Lod { class NPCCrowdVisibleSubSystem_FrustumDistanceVisibilityState; }
 namespace Nap::NapECS { class EcsEntity; }
 namespace Nap::NapECS { class EcsWorld; }
 namespace System { class Object; }
+namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
-namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
-namespace UnityEngine { class Renderer; }
+namespace UnityEngine { class Object; }
 
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ADDPENDINGRENDERERVISIBILITY_OFFSET UNITYSDK_OFFSET(0xEEAD9B0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_APPLYRENDERERVISIBILITYRESULT_OFFSET UNITYSDK_OFFSET(0xEEAD240)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_CLEARSTATICSTATEONSUBSYSTEMREGISTRATION_OFFSET UNITYSDK_OFFSET(0xEEAB9E0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_COLLECTRENDERERVISIBILITYFROMLODRENDERERS_OFFSET UNITYSDK_OFFSET(0xEEADB40)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_COLLECTRENDERERVISIBILITYFROMRENDERENTITY_OFFSET UNITYSDK_OFFSET(0xEEAE220)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0xEEABCE0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ENSUREVISIBILITYQUERYRESULT_OFFSET UNITYSDK_OFFSET(0xEEAD060)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_GETLASTVISIBILITYRANGEINDEXBYCOUNT_OFFSET UNITYSDK_OFFSET(0xEEAE5E0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_GETVISIBILITYENTITYID_OFFSET UNITYSDK_OFFSET(0xEEAD7C0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_GET_OFFSET UNITYSDK_OFFSET(0xEEABC90)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ISVALIDVISIBILITYDATARANGE_OFFSET UNITYSDK_OFFSET(0xEEAEE80)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ISVALIDVISIBILITYRANGEINDEX_OFFSET UNITYSDK_OFFSET(0xEEAE440)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONCROWDENTITYVISIBILITYADD_OFFSET UNITYSDK_OFFSET(0xEEAC190)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONCROWDENTITYVISIBILITYREMOVE_OFFSET UNITYSDK_OFFSET(0xEEAC4A0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xEEAC600)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONENTITYREADY_OFFSET UNITYSDK_OFFSET(0xEEABF00)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONENTITYREMOVE_OFFSET UNITYSDK_OFFSET(0xEEAC320)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_PREPARERENDERERVISIBILITYQUERY_OFFSET UNITYSDK_OFFSET(0xEEACE80)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_PREUPDATE_OFFSET UNITYSDK_OFFSET(0xEEAC7F0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_PROCESSPENDINGRENDERERVISIBILITY_OFFSET UNITYSDK_OFFSET(0xEEAD3B0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REBUILDVISIBILITYINDICES_OFFSET UNITYSDK_OFFSET(0xEEAE4C0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVEPENDINGRENDERERVISIBILITY_OFFSET UNITYSDK_OFFSET(0xEEACA90)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVERENDERERVISIBILITYDATARANGE_OFFSET UNITYSDK_OFFSET(0xEEAECC0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVERENDERERVISIBILITYRANGEANDSHIFTFOLLOWING_OFFSET UNITYSDK_OFFSET(0xEEAE8C0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVERENDERERVISIBILITYRANGE_OFFSET UNITYSDK_OFFSET(0xEEACAF0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVEVISIBILITYRANGEATSWAPBACK_OFFSET UNITYSDK_OFFSET(0xEEAEBB0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_SAMECOUNTSWAP_OFFSET UNITYSDK_OFFSET(0xEEAE670)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_SHIFTVISIBILITYRANGESTARTINDEXAFTERDATAREMOVE_OFFSET UNITYSDK_OFFSET(0xEEAED90)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_SWAPRENDERERVISIBILITYDATARANGE_OFFSET UNITYSDK_OFFSET(0xEEAE960)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_TRYADDRENDERERVISIBILITYRANGE_OFFSET UNITYSDK_OFFSET(0xEEAD810)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_UPDATERENDERERVISIBILITYBATCH_OFFSET UNITYSDK_OFFSET(0xEEACDF0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0xEEABA80)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM___BASE_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0xEEAEEF0)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xEEAEF00)
-#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM___BASE_PREUPDATE_OFFSET UNITYSDK_OFFSET(0xEEAEF90)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ADDFRUSTUMDISTANCEENTITY_OFFSET UNITYSDK_OFFSET(0x15016190)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_APPLYCOMBINEDVISIBILITY_OFFSET UNITYSDK_OFFSET(0x15016F90)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_CLEARSTATICSTATEONSUBSYSTEMREGISTRATION_OFFSET UNITYSDK_OFFSET(0x15014900)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0x15015360)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ENSUREVISIBILITYCALLBACKS_OFFSET UNITYSDK_OFFSET(0x15016030)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ENTERFRUSTUMDISTANCEVISIBILITY_OFFSET UNITYSDK_OFFSET(0x15015F50)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_EXITFRUSTUMDISTANCEVISIBILITY_OFFSET UNITYSDK_OFFSET(0x15015C40)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_GET_OFFSET UNITYSDK_OFFSET(0x15014B40)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ISABILITYREADYFORVISIBILITY_OFFSET UNITYSDK_OFFSET(0x150167C0)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONCIRCLEVISIBILITYCHANGED_OFFSET UNITYSDK_OFFSET(0x15016D60)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONCROWDENTITYVISIBILITYADD_OFFSET UNITYSDK_OFFSET(0x150157A0)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONCROWDENTITYVISIBILITYREMOVE_OFFSET UNITYSDK_OFFSET(0x15015A90)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x15015AE0)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONENTITYPOSTADD_OFFSET UNITYSDK_OFFSET(0x15015590)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONENTITYREMOVE_OFFSET UNITYSDK_OFFSET(0x15015850)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONFRUSTUMVISIBILITYCHANGED_OFFSET UNITYSDK_OFFSET(0x15017020)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONVISIBLECONFIGLOADED_OFFSET UNITYSDK_OFFSET(0x15014EC0)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_PRELOADASSETS_OFFSET UNITYSDK_OFFSET(0x15014BC0)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_PREUPDATE_OFFSET UNITYSDK_OFFSET(0x15015E20)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REGISTERFRUSTUMDISTANCESTATE_OFFSET UNITYSDK_OFFSET(0x15016510)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVEFRUSTUMDISTANCEENTITY_OFFSET UNITYSDK_OFFSET(0x150163B0)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_TRYGETCACHEDVISIBLEFOV_OFFSET UNITYSDK_OFFSET(0x15016840)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_TRYGETCALLBACKSTATE_OFFSET UNITYSDK_OFFSET(0x15016BE0)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_UNREGISTERFRUSTUMDISTANCESTATE_OFFSET UNITYSDK_OFFSET(0x15016100)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x15017210)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x15014A80)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM___BASE_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0x15017230)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x15017240)
+#define NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM___BASE_PREUPDATE_OFFSET UNITYSDK_OFFSET(0x150172D0)
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int NPCCrowdVisibleSubSystem_TypeDefinitionIndex = 92534;
+	inline static constexpr unsigned int NPCCrowdVisibleSubSystem_TypeDefinitionIndex = 56572;
 
 	class NPCCrowdVisibleSubSystem : public ::NPCCrowd::NPCCrowdModuleSubSystemBase
 	{
 	public:
 		static ::NPCCrowd::Lod::NPCCrowdVisibleSubSystem** StaticGet__instance()
 		{
-			return (::NPCCrowd::Lod::NPCCrowdVisibleSubSystem**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdVisibleSubSystem_TypeDefinitionIndex)->GetStaticField(0x45780);
+			return (::NPCCrowd::Lod::NPCCrowdVisibleSubSystem**)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdVisibleSubSystem_TypeDefinitionIndex)->GetStaticField(0x45550);
 		}
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* visibilityRangeIndexByEntityId; // 0x20
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* tmpSet; // 0x28
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* delayRemovedEntityIDs; // 0x30
-		::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* visibilityQueryData; // 0x38
-		::System::Collections::Generic::List_1<::System::Object*>* visibilityQueryRanges; // 0x40
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::COCJHGGDBCA*>* pendingVisibilityCollectIndexByEntityId; // 0x48
-		::Unity::Collections::NativeList_1<::System::Boolean> visibilityQueryResult; // 0x50
-		::System::Byte _padding0[0x8];
-		::System::Boolean previousFrameVisibilityControlEnabled; // 0x60
+		static ::Foundation::AssetRequestHandle* StaticGet_visibleConfigRequest()
+		{
+			return (::Foundation::AssetRequestHandle*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdVisibleSubSystem_TypeDefinitionIndex)->GetStaticField(0x45558);
+		}
+		static ::System::Single* StaticGet_resolvedNearVisibleRadius()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdVisibleSubSystem_TypeDefinitionIndex)->GetStaticField(0x10AB0);
+		}
+		static ::System::Single* StaticGet_resolvedFovExtraDegrees()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(NPCCrowdVisibleSubSystem_TypeDefinitionIndex)->GetStaticField(0x10AB4);
+		}
+		// static const ::System::String* VisibleConfigPath; // 0x0
+		// static const ::System::Single DefaultFovExtraDegrees; // 0x0
+		// static const ::System::Single DefaultNearVisibleRadius; // 0x0
+		// static const ::System::Single CircleBoundaryEpsilon; // 0x0
+		::NPCCrowd::NPCCrowdFrustumManager_NpcCrowdFrustumCheck* frustumVisibilityCallback; // 0x20
+		::NPCCrowd::Lod::NPCCrowdDistanceManager_NpcCrowdDistanceCheck* circleCallback; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* frustumDistanceStates; // 0x30
+		::System::Boolean usingFrustumDistanceVisibility; // 0x38
+		::System::Byte _padding0[0x3];
+		::System::Single cachedVisibleFov; // 0x3C
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM__CCTOR_OFFSET))();
 		}
 
 		static ::System::Void ClearStaticStateOnSubsystemRegistration()
@@ -85,14 +105,24 @@ namespace NPCCrowd::Lod
 			return ((::NPCCrowd::Lod::NPCCrowdVisibleSubSystem*(*)())((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_GET_OFFSET))();
 		}
 
+		static ::System::Void PreloadAssets(::System::String* packedTag, ::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>* waitedRequest)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_PRELOADASSETS_OFFSET))(packedTag, waitedRequest);
+		}
+
+		static ::System::Void OnVisibleConfigLoaded(::UnityEngine::Object* asset, ::Foundation::AssetRequestHandle request)
+		{
+			return ((::System::Void(*)(::UnityEngine::Object*, ::Foundation::AssetRequestHandle))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONVISIBLECONFIGLOADED_OFFSET))(asset, request);
+		}
+
 		::System::Void CreateFilters(::Nap::NapECS::EcsWorld* world)
 		{
 			return ((::System::Void(*)(::PVOID, ::Nap::NapECS::EcsWorld*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_CREATEFILTERS_OFFSET))(this, world);
 		}
 
-		static ::System::Void OnEntityReady(::System::UInt32 entityId)
+		static ::System::Void OnEntityPostAdd(::Nap::NapECS::EcsEntity* entity)
 		{
-			return ((::System::Void(*)(::System::UInt32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONENTITYREADY_OFFSET))(entityId);
+			return ((::System::Void(*)(::Nap::NapECS::EcsEntity*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONENTITYPOSTADD_OFFSET))(entity);
 		}
 
 		static ::System::Void OnEntityRemove(::Nap::NapECS::EcsEntity* entity)
@@ -110,124 +140,79 @@ namespace NPCCrowd::Lod
 			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_PREUPDATE_OFFSET))(this, deltaTime);
 		}
 
-		::System::Void UpdateRendererVisibilityBatch()
+		::System::Void EnterFrustumDistanceVisibility()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_UPDATERENDERERVISIBILITYBATCH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ENTERFRUSTUMDISTANCEVISIBILITY_OFFSET))(this);
 		}
 
-		::System::Boolean PrepareRendererVisibilityQuery(::System::Int32& queryCount)
+		::System::Void ExitFrustumDistanceVisibility()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32&))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_PREPARERENDERERVISIBILITYQUERY_OFFSET))(this, queryCount);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_EXITFRUSTUMDISTANCEVISIBILITY_OFFSET))(this);
 		}
 
-		::System::Void ApplyRendererVisibilityResult()
+		::System::Void OnCrowdEntityVisibilityAdd(::FCJGEEGPFAC* npc)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_APPLYRENDERERVISIBILITYRESULT_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONCROWDENTITYVISIBILITYADD_OFFSET))(this, npc);
 		}
 
-		::System::Void OnCrowdEntityVisibilityAdd(::COCJHGGDBCA* npcComp)
+		::System::Void EnsureVisibilityCallbacks()
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONCROWDENTITYVISIBILITYADD_OFFSET))(this, npcComp);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ENSUREVISIBILITYCALLBACKS_OFFSET))(this);
 		}
 
-		::System::Void OnCrowdEntityVisibilityRemove(::COCJHGGDBCA* npcComp)
+		::System::Void OnCrowdEntityVisibilityRemove(::FCJGEEGPFAC* npc)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONCROWDENTITYVISIBILITYREMOVE_OFFSET))(this, npcComp);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONCROWDENTITYVISIBILITYREMOVE_OFFSET))(this, npc);
 		}
 
-		::System::Void ProcessPendingRendererVisibility()
+		::System::Void AddFrustumDistanceEntity(::FCJGEEGPFAC* npc)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_PROCESSPENDINGRENDERERVISIBILITY_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ADDFRUSTUMDISTANCEENTITY_OFFSET))(this, npc);
 		}
 
-		::System::Boolean TryAddRendererVisibilityRange(::COCJHGGDBCA* npcComp)
+		::System::Void RemoveFrustumDistanceEntity(::FCJGEEGPFAC* npc)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_TRYADDRENDERERVISIBILITYRANGE_OFFSET))(this, npcComp);
+			return ((::System::Void(*)(::PVOID, ::FCJGEEGPFAC*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVEFRUSTUMDISTANCEENTITY_OFFSET))(this, npc);
 		}
 
-		::System::Void CollectRendererVisibilityFromRenderEntity(::NapRenderEntity* renderEntity)
+		::System::Void UnregisterFrustumDistanceState(::NPCCrowd::Lod::NPCCrowdVisibleSubSystem_FrustumDistanceVisibilityState* state)
 		{
-			return ((::System::Void(*)(::PVOID, ::NapRenderEntity*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_COLLECTRENDERERVISIBILITYFROMRENDERENTITY_OFFSET))(this, renderEntity);
+			return ((::System::Void(*)(::PVOID, ::NPCCrowd::Lod::NPCCrowdVisibleSubSystem_FrustumDistanceVisibilityState*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_UNREGISTERFRUSTUMDISTANCESTATE_OFFSET))(this, state);
 		}
 
-		::System::Void CollectRendererVisibilityFromLODRenderers(::COCJHGGDBCA* npcComp)
+		static ::System::Boolean IsAbilityReadyForVisibility(::NPCCrowd::Ability::NPCAbility* ability, ::System::UInt32 entityId)
 		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_COLLECTRENDERERVISIBILITYFROMLODRENDERERS_OFFSET))(this, npcComp);
+			return ((::System::Boolean(*)(::NPCCrowd::Ability::NPCAbility*, ::System::UInt32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ISABILITYREADYFORVISIBILITY_OFFSET))(ability, entityId);
 		}
 
-		::System::Void RemoveRendererVisibilityRange(::System::UInt32 entityId)
+		::System::Boolean TryGetCachedVisibleFov(::System::Single& fullFov)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVERENDERERVISIBILITYRANGE_OFFSET))(this, entityId);
+			return ((::System::Boolean(*)(::PVOID, ::System::Single&))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_TRYGETCACHEDVISIBLEFOV_OFFSET))(this, fullFov);
 		}
 
-		::System::Void SameCountSwap(::System::Int32 rangeIndex, ::System::Int32 sameCountLastRangeIndex)
+		::System::Void RegisterFrustumDistanceState(::NPCCrowd::Lod::NPCCrowdVisibleSubSystem_FrustumDistanceVisibilityState* state)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_SAMECOUNTSWAP_OFFSET))(this, rangeIndex, sameCountLastRangeIndex);
+			return ((::System::Void(*)(::PVOID, ::NPCCrowd::Lod::NPCCrowdVisibleSubSystem_FrustumDistanceVisibilityState*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REGISTERFRUSTUMDISTANCESTATE_OFFSET))(this, state);
 		}
 
-		::System::Void RemoveRendererVisibilityRangeAndShiftFollowing(::System::Int32 rangeIndex)
+		::System::Boolean TryGetCallbackState(::NPCCrowd::Ability::NPCAbility* ability, ::NPCCrowd::Lod::NPCCrowdVisibleSubSystem_FrustumDistanceVisibilityState*& state)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVERENDERERVISIBILITYRANGEANDSHIFTFOLLOWING_OFFSET))(this, rangeIndex);
+			return ((::System::Boolean(*)(::PVOID, ::NPCCrowd::Ability::NPCAbility*, ::NPCCrowd::Lod::NPCCrowdVisibleSubSystem_FrustumDistanceVisibilityState*&))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_TRYGETCALLBACKSTATE_OFFSET))(this, ability, state);
 		}
 
-		::System::Boolean SwapRendererVisibilityDataRange(::System::Int32 firstStartIndex, ::System::Int32 secondStartIndex, ::System::Int32 count)
+		::System::Void OnCircleVisibilityChanged(::NPCCrowd::Lod::ConditionData condition, ::System::Boolean greater, ::NPCCrowd::Lod::INPCCrowdDistanceCheckInterface* p1, ::NPCCrowd::Lod::INPCCrowdDistanceCheckInterface* p2)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_SWAPRENDERERVISIBILITYDATARANGE_OFFSET))(this, firstStartIndex, secondStartIndex, count);
+			return ((::System::Void(*)(::PVOID, ::NPCCrowd::Lod::ConditionData, ::System::Boolean, ::NPCCrowd::Lod::INPCCrowdDistanceCheckInterface*, ::NPCCrowd::Lod::INPCCrowdDistanceCheckInterface*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONCIRCLEVISIBILITYCHANGED_OFFSET))(this, condition, greater, p1, p2);
 		}
 
-		::System::Void RemoveVisibilityRangeAtSwapBack(::System::Int32 rangeIndex)
+		::System::Void OnFrustumVisibilityChanged(::NPCCrowd::FrustumConditionData condition, ::System::Boolean outside, ::NPCCrowd::INPCCrowdFrustumObserverInterface* observer, ::NPCCrowd::INPCCrowdFrustumPositionInterface* target)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVEVISIBILITYRANGEATSWAPBACK_OFFSET))(this, rangeIndex);
+			return ((::System::Void(*)(::PVOID, ::NPCCrowd::FrustumConditionData, ::System::Boolean, ::NPCCrowd::INPCCrowdFrustumObserverInterface*, ::NPCCrowd::INPCCrowdFrustumPositionInterface*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ONFRUSTUMVISIBILITYCHANGED_OFFSET))(this, condition, outside, observer, target);
 		}
 
-		::System::Void RemoveRendererVisibilityDataRange(::System::Int32 startIndex, ::System::Int32 count)
+		static ::System::Void ApplyCombinedVisibility(::NPCCrowd::Lod::NPCCrowdVisibleSubSystem_FrustumDistanceVisibilityState* state, ::System::Boolean wasVisible)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVERENDERERVISIBILITYDATARANGE_OFFSET))(this, startIndex, count);
-		}
-
-		::System::Void ShiftVisibilityRangeStartIndexAfterDataRemove(::System::Int32 removedStartIndex, ::System::Int32 removedCount)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_SHIFTVISIBILITYRANGESTARTINDEXAFTERDATAREMOVE_OFFSET))(this, removedStartIndex, removedCount);
-		}
-
-		::System::Int32 GetLastVisibilityRangeIndexByCount(::System::Int32 count)
-		{
-			return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_GETLASTVISIBILITYRANGEINDEXBYCOUNT_OFFSET))(this, count);
-		}
-
-		::System::Boolean IsValidVisibilityRangeIndex(::System::UInt32 entityId, ::System::Int32 rangeIndex)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ISVALIDVISIBILITYRANGEINDEX_OFFSET))(this, entityId, rangeIndex);
-		}
-
-		::System::Void RebuildVisibilityIndices()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REBUILDVISIBILITYINDICES_OFFSET))(this);
-		}
-
-		::System::Boolean IsValidVisibilityDataRange(::System::Int32 startIndex, ::System::Int32 count)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ISVALIDVISIBILITYDATARANGE_OFFSET))(this, startIndex, count);
-		}
-
-		::System::Void AddPendingRendererVisibility(::COCJHGGDBCA* npcComp)
-		{
-			return ((::System::Void(*)(::PVOID, ::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ADDPENDINGRENDERERVISIBILITY_OFFSET))(this, npcComp);
-		}
-
-		::System::Void RemovePendingRendererVisibility(::System::UInt32 entityId)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_REMOVEPENDINGRENDERERVISIBILITY_OFFSET))(this, entityId);
-		}
-
-		static ::System::UInt32 GetVisibilityEntityId(::COCJHGGDBCA* npcComp)
-		{
-			return ((::System::UInt32(*)(::COCJHGGDBCA*))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_GETVISIBILITYENTITYID_OFFSET))(npcComp);
-		}
-
-		::System::Void EnsureVisibilityQueryResult(::System::Int32 queryCount)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_ENSUREVISIBILITYQUERYRESULT_OFFSET))(this, queryCount);
+			return ((::System::Void(*)(::NPCCrowd::Lod::NPCCrowdVisibleSubSystem_FrustumDistanceVisibilityState*, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCCROWD_LOD_NPCCROWDVISIBLESUBSYSTEM_APPLYCOMBINEDVISIBILITY_OFFSET))(state, wasVisible);
 		}
 
 		::System::Void __base_CreateFilters(::Nap::NapECS::EcsWorld* P0)

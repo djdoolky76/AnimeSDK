@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZENKOVRANDOMEVENTINFODIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18C15050)
+#define MOLEMOLE_UIZENKOVRANDOMEVENTINFODIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B1AA4F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovRandomEventInfoDialogPopWindowController_Context_TypeDefinitionIndex = 69845;
+	inline static constexpr unsigned int UIZenkovRandomEventInfoDialogPopWindowController_Context_TypeDefinitionIndex = 60113;
 
 	class UIZenkovRandomEventInfoDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

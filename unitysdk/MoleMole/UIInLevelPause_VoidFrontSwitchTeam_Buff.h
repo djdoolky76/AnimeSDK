@@ -1,0 +1,77 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/UIInLevelPauseBuffWidgetController.h"
+
+namespace MoleMole { class UIControllerContextBase; }
+
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF_INITROLEBTN_OFFSET UNITYSDK_OFFSET(0x19AECC90)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF_ONCLICKDROPDOWN_OFFSET UNITYSDK_OFFSET(0x19AED920)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF_ONDROPDOWNCHANGE_OFFSET UNITYSDK_OFFSET(0x19AEDD80)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x19AECBD0)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF_PPDDHIIOPMK_OFFSET UNITYSDK_OFFSET(0x19AEDEA0)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF__CTOR_OFFSET UNITYSDK_OFFSET(0x19AEDE00)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF___BASE_INITROLEBTN_OFFSET UNITYSDK_OFFSET(0x19AEDE60)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF___BASE_ONCLICKDROPDOWN_OFFSET UNITYSDK_OFFSET(0x19AEDE70)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF___BASE_ONDROPDOWNCHANGE_OFFSET UNITYSDK_OFFSET(0x19AEDE80)
+#define MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF___BASE_ONUIOPEN_OFFSET UNITYSDK_OFFSET(0x19AEDE90)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIInLevelPause_VoidFrontSwitchTeam_Buff_TypeDefinitionIndex = 39828;
+
+	class UIInLevelPause_VoidFrontSwitchTeam_Buff : public ::MoleMole::UIInLevelPauseBuffWidgetController
+	{
+	public:
+		::System::Int32 ECODACHNIIO; // 0x300
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnUIOpen(::MoleMole::UIControllerContextBase* openCtrlContext)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF_ONUIOPEN_OFFSET))(this, openCtrlContext);
+		}
+
+		::System::Void InitRoleBtn()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF_INITROLEBTN_OFFSET))(this);
+		}
+
+		::System::Void OnClickDropDown()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF_ONCLICKDROPDOWN_OFFSET))(this);
+		}
+
+		::System::Void OnDropDownChange(::System::Int32 index, ::System::Boolean select)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF_ONDROPDOWNCHANGE_OFFSET))(this, index, select);
+		}
+
+		::System::Void __base_InitRoleBtn()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF___BASE_INITROLEBTN_OFFSET))(this);
+		}
+
+		::System::Void __base_OnClickDropDown()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF___BASE_ONCLICKDROPDOWN_OFFSET))(this);
+		}
+
+		::System::Void __base_OnDropDownChange(::System::Int32 P0, ::System::Boolean P1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF___BASE_ONDROPDOWNCHANGE_OFFSET))(this, P0, P1);
+		}
+
+		::System::Void __base_OnUIOpen(::MoleMole::UIControllerContextBase* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF___BASE_ONUIOPEN_OFFSET))(this, P0);
+		}
+
+		::System::Void PPDDHIIOPMK(::System::Int32 FNAFPLLBPPB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINLEVELPAUSE_VOIDFRONTSWITCHTEAM_BUFF_PPDDHIIOPMK_OFFSET))(this, FNAFPLLBPPB);
+		}
+	};
+}

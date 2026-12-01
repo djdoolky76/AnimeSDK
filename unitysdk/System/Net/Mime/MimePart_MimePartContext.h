@@ -6,7 +6,7 @@ namespace System::IO { class Stream; }
 namespace System::Net { class LazyAsyncResult; }
 namespace System::Net::Mime { class BaseWriter; }
 
-#define SYSTEM_NET_MIME_MIMEPART_MIMEPARTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE85C0)
+#define SYSTEM_NET_MIME_MIMEPART_MIMEPARTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1DEF60)
 
 namespace System::Net::Mime
 {
@@ -15,12 +15,12 @@ namespace System::Net::Mime
 	class MimePart_MimePartContext : public ::System::Object
 	{
 	public:
-		::System::IO::Stream* outputStream; // 0x10
-		::Il2CppArray<::System::Byte>* buffer; // 0x18
+		::Il2CppArray<::System::Byte>* buffer; // 0x10
+		::System::IO::Stream* outputStream; // 0x18
 		::System::Net::Mime::BaseWriter* writer; // 0x20
 		::System::Net::LazyAsyncResult* result; // 0x28
-		::System::Boolean completedSynchronously; // 0x30
-		::System::Boolean completed; // 0x31
+		::System::Boolean completed; // 0x30
+		::System::Boolean completedSynchronously; // 0x31
 		::System::Byte _padding0[0x2];
 		::System::Int32 bytesLeft; // 0x34
 

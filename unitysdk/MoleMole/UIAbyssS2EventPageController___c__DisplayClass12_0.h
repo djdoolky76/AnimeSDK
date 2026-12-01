@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIAbyssS2EventPageController; }
 
-#define MOLEMOLE_UIABYSSS2EVENTPAGECONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0C04A0)
-#define MOLEMOLE_UIABYSSS2EVENTPAGECONTROLLER___C__DISPLAYCLASS12_0__ONABYSSS2EVENTSELECT_B__0_OFFSET UNITYSDK_OFFSET(0x1A0C04B0)
+#define MOLEMOLE_UIABYSSS2EVENTPAGECONTROLLER___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C50EA70)
+#define MOLEMOLE_UIABYSSS2EVENTPAGECONTROLLER___C__DISPLAYCLASS12_0__ONABYSSS2EVENTSELECT_B__0_OFFSET UNITYSDK_OFFSET(0x1C50EA80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2EventPageController___c__DisplayClass12_0_TypeDefinitionIndex = 89972;
+	inline static constexpr unsigned int UIAbyssS2EventPageController___c__DisplayClass12_0_TypeDefinitionIndex = 95278;
 
 	class UIAbyssS2EventPageController___c__DisplayClass12_0 : public ::System::Object
 	{

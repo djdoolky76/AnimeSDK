@@ -6,7 +6,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CinemaDistanceRatioRotationStruct_TypeDefinitionIndex = 79760;
+	inline static constexpr unsigned int CinemaDistanceRatioRotationStruct_TypeDefinitionIndex = 58273;
 
 	struct alignas(8) CinemaDistanceRatioRotationStruct
 	{

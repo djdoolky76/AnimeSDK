@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LIEHONKJPMA.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class HMFKLNIKKFM;
+
+#define LGHDEOFHOEH_EFEKALLDKBK_OFFSET UNITYSDK_OFFSET(0x12657D00)
+#define LGHDEOFHOEH_POABIPDGLDC_OFFSET UNITYSDK_OFFSET(0x12657950)
+#define LGHDEOFHOEH__CTOR_OFFSET UNITYSDK_OFFSET(0x12657CF0)
+
+inline static constexpr unsigned int LGHDEOFHOEH_TypeDefinitionIndex = 77819;
+
+class LGHDEOFHOEH : public ::LIEHONKJPMA
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LGHDEOFHOEH__CTOR_OFFSET))(this);
+	}
+
+	::System::Void POABIPDGLDC(::GFFJFFCMDGN& FIOJACKOECH, ::HMFKLNIKKFM* JDNCPNEKEGN)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + LGHDEOFHOEH_POABIPDGLDC_OFFSET))(this, FIOJACKOECH, JDNCPNEKEGN);
+	}
+
+	::System::Void EFEKALLDKBK(::GFFJFFCMDGN& JHCNJMPAMGC, ::HMFKLNIKKFM* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::HMFKLNIKKFM*))((::PBYTE)hIl2Cpp + LGHDEOFHOEH_EFEKALLDKBK_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+};

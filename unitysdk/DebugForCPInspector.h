@@ -9,24 +9,24 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::UI { class Text; }
 
-#define DEBUGFORCPINSPECTOR_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1EF26950)
-#define DEBUGFORCPINSPECTOR_RESETDATA_OFFSET UNITYSDK_OFFSET(0x1EF26900)
-#define DEBUGFORCPINSPECTOR_START_OFFSET UNITYSDK_OFFSET(0x1EF25F20)
-#define DEBUGFORCPINSPECTOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF285B0)
-#define DEBUGFORCPINSPECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF283C0)
+#define DEBUGFORCPINSPECTOR_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x204DE4B0)
+#define DEBUGFORCPINSPECTOR_RESETDATA_OFFSET UNITYSDK_OFFSET(0x204DE460)
+#define DEBUGFORCPINSPECTOR_START_OFFSET UNITYSDK_OFFSET(0x204DDA80)
+#define DEBUGFORCPINSPECTOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x204E0120)
+#define DEBUGFORCPINSPECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x204DFF30)
 
-inline static constexpr unsigned int DebugForCPInspector_TypeDefinitionIndex = 96427;
+inline static constexpr unsigned int DebugForCPInspector_TypeDefinitionIndex = 100492;
 
 class DebugForCPInspector : public ::UnityEngine::MonoBehaviour
 {
 public:
-	static ::System::Comparison_1<::System::Object*>** StaticGet_CompareMethord()
-	{
-		return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(DebugForCPInspector_TypeDefinitionIndex)->GetStaticField(0x52E90);
-	}
 	static ::System::Comparison_1<::System::Object*>** StaticGet_CompareBuffMethord()
 	{
-		return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(DebugForCPInspector_TypeDefinitionIndex)->GetStaticField(0x52E98);
+		return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(DebugForCPInspector_TypeDefinitionIndex)->GetStaticField(0x568D0);
+	}
+	static ::System::Comparison_1<::System::Object*>** StaticGet_CompareMethord()
+	{
+		return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(DebugForCPInspector_TypeDefinitionIndex)->GetStaticField(0x568D8);
 	}
 	::UnityEngine::UI::Text* entityText; // 0x18
 	::UnityEngine::UI::Text* cpText; // 0x20

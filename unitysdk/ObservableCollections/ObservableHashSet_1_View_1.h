@@ -13,7 +13,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ObservableHashSet_1_View_1_TypeDefinitionIndex = 28286;
+	inline static constexpr unsigned int ObservableHashSet_1_View_1_TypeDefinitionIndex = 28997;
 
 	template <typename T>
 	class ObservableHashSet_1_View_1 : public ::System::Object

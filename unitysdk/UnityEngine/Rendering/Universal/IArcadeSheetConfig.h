@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int IArcadeSheetConfig_TypeDefinitionIndex = 27275;
+	inline static constexpr unsigned int IArcadeSheetConfig_TypeDefinitionIndex = 26966;
 
 	class IArcadeSheetConfig
 	{

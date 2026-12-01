@@ -3,7 +3,7 @@
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int ConfigHollowEntityBehaviorSelectorGroup_Connectives_TypeDefinitionIndex = 62546;
+	inline static constexpr unsigned int ConfigHollowEntityBehaviorSelectorGroup_Connectives_TypeDefinitionIndex = 50847;
 
 	enum class ConfigHollowEntityBehaviorSelectorGroup_Connectives : ::System::Int32
 	{

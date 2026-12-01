@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIFishingContestLevelWidgetController; }
 
-#define MOLEMOLE_UIFISHINGCONTESTLEVELWIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x189307E0)
-#define MOLEMOLE_UIFISHINGCONTESTLEVELWIDGETCONTROLLER___C__DISPLAYCLASS15_0__PLAYLEVELUPANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x189307F0)
+#define MOLEMOLE_UIFISHINGCONTESTLEVELWIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6CFC50)
+#define MOLEMOLE_UIFISHINGCONTESTLEVELWIDGETCONTROLLER___C__DISPLAYCLASS15_0__PLAYLEVELUPANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x1C6CFC60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFishingContestLevelWidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 73557;
+	inline static constexpr unsigned int UIFishingContestLevelWidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 59808;
 
 	class UIFishingContestLevelWidgetController___c__DisplayClass15_0 : public ::System::Object
 	{

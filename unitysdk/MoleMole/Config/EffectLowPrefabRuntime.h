@@ -6,36 +6,36 @@
 namespace MoleMole::Config { class EffectLowPrefabHashMap; }
 namespace System { class Action; }
 
-#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_CFPGCEODJGC_OFFSET UNITYSDK_OFFSET(0x1641FF20)
-#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_CHCDIPFANAL_OFFSET UNITYSDK_OFFSET(0x1641FCB0)
-#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_CPDFCDONECK_OFFSET UNITYSDK_OFFSET(0x1641FAF0)
-#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_FJJHNCEKPIM_OFFSET UNITYSDK_OFFSET(0x1641FC60)
-#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_FMACJNCGEKH_OFFSET UNITYSDK_OFFSET(0x1641F970)
-#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_HJPFFOCAFKL_OFFSET UNITYSDK_OFFSET(0x1641FD30)
-#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_NEEKICPBCED_OFFSET UNITYSDK_OFFSET(0x1641FF80)
-#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_REGISTERASSETPATHREMAPPER_OFFSET UNITYSDK_OFFSET(0x1641F8B0)
-#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME__CCTOR_OFFSET UNITYSDK_OFFSET(0x1641F960)
+#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_BPABFIKNAMI_OFFSET UNITYSDK_OFFSET(0x17607140)
+#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_HDCIPLMGKMD_OFFSET UNITYSDK_OFFSET(0x176074F0)
+#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_HMMHBKAJGKA_OFFSET UNITYSDK_OFFSET(0x17607700)
+#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_IHLBKDKMMGB_OFFSET UNITYSDK_OFFSET(0x176076F0)
+#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_IMIHKGHPAHG_OFFSET UNITYSDK_OFFSET(0x17607300)
+#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_KKEDNNINDEK_OFFSET UNITYSDK_OFFSET(0x176072B0)
+#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_KPNFHIIAKHO_OFFSET UNITYSDK_OFFSET(0x17607670)
+#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_REGISTERASSETPATHREMAPPER_OFFSET UNITYSDK_OFFSET(0x17607080)
+#define MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME__CCTOR_OFFSET UNITYSDK_OFFSET(0x17607130)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int EffectLowPrefabRuntime_TypeDefinitionIndex = 85171;
+	inline static constexpr unsigned int EffectLowPrefabRuntime_TypeDefinitionIndex = 75859;
 
 	class EffectLowPrefabRuntime : public ::System::Object
 	{
 	public:
-		static ::MoleMole::Config::EffectLowPrefabHashMap** StaticGet_DDIHNLOKCCJ()
+		static ::MoleMole::Config::EffectLowPrefabHashMap** StaticGet_JDMLMPGNBGF()
 		{
-			return (::MoleMole::Config::EffectLowPrefabHashMap**)Il2CppClass::FromTypeDefinitionIndex(EffectLowPrefabRuntime_TypeDefinitionIndex)->GetStaticField(0x44B00);
+			return (::MoleMole::Config::EffectLowPrefabHashMap**)Il2CppClass::FromTypeDefinitionIndex(EffectLowPrefabRuntime_TypeDefinitionIndex)->GetStaticField(0x44850);
 		}
-		static ::System::Boolean* StaticGet_IFOAPLENDFK()
+		static ::System::Boolean* StaticGet_DOINHOBILNB()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(EffectLowPrefabRuntime_TypeDefinitionIndex)->GetStaticField(0xFDB0);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(EffectLowPrefabRuntime_TypeDefinitionIndex)->GetStaticField(0x10890);
 		}
-		static ::System::Boolean* StaticGet_LMPIFJHBEGH()
+		static ::System::Boolean* StaticGet_JKHKJHELKEJ()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(EffectLowPrefabRuntime_TypeDefinitionIndex)->GetStaticField(0xFDB1);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(EffectLowPrefabRuntime_TypeDefinitionIndex)->GetStaticField(0x10891);
 		}
-		// static const ::System::String* AILDFEHMIBM; // 0x0
+		// static const ::System::String* JGDCLPCGIGC; // 0x0
 
 		static ::System::Void _cctor()
 		{
@@ -47,39 +47,39 @@ namespace MoleMole::Config
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_REGISTERASSETPATHREMAPPER_OFFSET))();
 		}
 
-		static ::System::Void FMACJNCGEKH()
+		static ::System::Void BPABFIKNAMI(::System::Boolean CGPLGGDOKPK, ::System::Action* CJOMFDLAFLI)
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_FMACJNCGEKH_OFFSET))();
+			return ((::System::Void(*)(::System::Boolean, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_BPABFIKNAMI_OFFSET))(CGPLGGDOKPK, CJOMFDLAFLI);
 		}
 
-		static ::System::Void FJJHNCEKPIM(::MoleMole::Config::EffectLowPrefabHashMap* FFJOEPDPPON)
+		static ::System::Void KKEDNNINDEK(::MoleMole::Config::EffectLowPrefabHashMap* IBEOKHOEPLO)
 		{
-			return ((::System::Void(*)(::MoleMole::Config::EffectLowPrefabHashMap*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_FJJHNCEKPIM_OFFSET))(FFJOEPDPPON);
+			return ((::System::Void(*)(::MoleMole::Config::EffectLowPrefabHashMap*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_KKEDNNINDEK_OFFSET))(IBEOKHOEPLO);
 		}
 
-		static ::System::Void CPDFCDONECK(::System::Boolean EBAJLMBGMFE, ::System::Action* IBNICCGMILF)
+		static ::System::Boolean IMIHKGHPAHG(::Foundation::AssetPath& KBOLAOHHOPB, ::Foundation::AssetPath& MEIMAFNBBOE)
 		{
-			return ((::System::Void(*)(::System::Boolean, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_CPDFCDONECK_OFFSET))(EBAJLMBGMFE, IBNICCGMILF);
+			return ((::System::Boolean(*)(::Foundation::AssetPath&, ::Foundation::AssetPath&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_IMIHKGHPAHG_OFFSET))(KBOLAOHHOPB, MEIMAFNBBOE);
 		}
 
-		static ::Foundation::AssetPath CHCDIPFANAL(::Foundation::AssetPath KHGFAKJKDGG)
+		static ::Foundation::AssetPath KPNFHIIAKHO(::Foundation::AssetPath KBOLAOHHOPB)
 		{
-			return ((::Foundation::AssetPath(*)(::Foundation::AssetPath))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_CHCDIPFANAL_OFFSET))(KHGFAKJKDGG);
+			return ((::Foundation::AssetPath(*)(::Foundation::AssetPath))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_KPNFHIIAKHO_OFFSET))(KBOLAOHHOPB);
 		}
 
-		static ::System::Boolean HJPFFOCAFKL(::Foundation::AssetPath& KHGFAKJKDGG, ::Foundation::AssetPath& OLPLDOBCLPE)
+		static ::System::Void HDCIPLMGKMD()
 		{
-			return ((::System::Boolean(*)(::Foundation::AssetPath&, ::Foundation::AssetPath&))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_HJPFFOCAFKL_OFFSET))(KHGFAKJKDGG, OLPLDOBCLPE);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_HDCIPLMGKMD_OFFSET))();
 		}
 
-		static ::System::Void CFPGCEODJGC(::System::Boolean EGEGIMGMJHN)
+		static ::System::Boolean IHLBKDKMMGB()
 		{
-			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_CFPGCEODJGC_OFFSET))(EGEGIMGMJHN);
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_IHLBKDKMMGB_OFFSET))();
 		}
 
-		static ::System::Boolean NEEKICPBCED()
+		static ::System::Void HMMHBKAJGKA(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_NEEKICPBCED_OFFSET))();
+			return ((::System::Void(*)(::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_EFFECTLOWPREFABRUNTIME_HMMHBKAJGKA_OFFSET))(HNKPIJBBEMN);
 		}
 	};
 }

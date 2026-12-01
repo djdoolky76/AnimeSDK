@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityColorCurvesEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x12772280)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCOLORCURVESEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C127260)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityColorCurvesEffects_TypeDefinitionIndex = 76106;
+	inline static constexpr unsigned int ConfigEntityColorCurvesEffects_TypeDefinitionIndex = 46783;
 
 	class ConfigEntityColorCurvesEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

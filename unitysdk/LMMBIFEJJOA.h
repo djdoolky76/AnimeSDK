@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/PIFNPPIMBFF.h"
+
+class AGLAPKDIHHE;
+class EGNDIFKPMLO;
+class FJDHFOKIAAH;
+class JLACBMFIHLF;
+class NJNLEFLOGMJ;
+class NLMOHGFCAAO;
+namespace System { template <typename T> class Action_1; }
+
+#define LMMBIFEJJOA_APNOPDLLKKA_OFFSET UNITYSDK_OFFSET(0x1F7DEF10)
+#define LMMBIFEJJOA_CKFBLHJPIBJ_OFFSET UNITYSDK_OFFSET(0x1F7DF050)
+#define LMMBIFEJJOA_HLCDBPCBDCD_OFFSET UNITYSDK_OFFSET(0x1F7DEC00)
+#define LMMBIFEJJOA_IECJJMBMDDA_OFFSET UNITYSDK_OFFSET(0x1F7DF450)
+#define LMMBIFEJJOA_MKGPILMNMEJ_OFFSET UNITYSDK_OFFSET(0x1F7DF3B0)
+#define LMMBIFEJJOA_OGABIOEGNKD_OFFSET UNITYSDK_OFFSET(0x1F7DF290)
+#define LMMBIFEJJOA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DEFD0)
+
+inline static constexpr unsigned int LMMBIFEJJOA_TypeDefinitionIndex = 98005;
+
+class LMMBIFEJJOA : public ::PIFNPPIMBFF
+{
+public:
+	::FJDHFOKIAAH* OLANEHKLFBJ; // 0x28
+	::EGNDIFKPMLO* CKBOMHMGDEE; // 0x30
+	::System::Action_1<::NLMOHGFCAAO*>* MOKHDKFNHBE; // 0x38
+	::System::Action_1<::NJNLEFLOGMJ*>* NCNEDPNBOKG; // 0x40
+	::JLACBMFIHLF* KNIHNKFNMCN; // 0x48
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LMMBIFEJJOA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void HLCDBPCBDCD(::AGLAPKDIHHE* BPCOEFHKJDL)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGLAPKDIHHE*))((::PBYTE)hIl2Cpp + LMMBIFEJJOA_HLCDBPCBDCD_OFFSET))(this, BPCOEFHKJDL);
+	}
+
+	::System::Void APNOPDLLKKA(::System::Single JIFKLPMPILA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + LMMBIFEJJOA_APNOPDLLKKA_OFFSET))(this, JIFKLPMPILA);
+	}
+
+	::System::Void CKFBLHJPIBJ(::NLMOHGFCAAO* EDEHMJKIHED)
+	{
+		return ((::System::Void(*)(::PVOID, ::NLMOHGFCAAO*))((::PBYTE)hIl2Cpp + LMMBIFEJJOA_CKFBLHJPIBJ_OFFSET))(this, EDEHMJKIHED);
+	}
+
+	::System::Void OGABIOEGNKD(::NJNLEFLOGMJ* KIHELALEJJL)
+	{
+		return ((::System::Void(*)(::PVOID, ::NJNLEFLOGMJ*))((::PBYTE)hIl2Cpp + LMMBIFEJJOA_OGABIOEGNKD_OFFSET))(this, KIHELALEJJL);
+	}
+
+	::System::Void MKGPILMNMEJ(::System::Single JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + LMMBIFEJJOA_MKGPILMNMEJ_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void IECJJMBMDDA(::AGLAPKDIHHE* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::AGLAPKDIHHE*))((::PBYTE)hIl2Cpp + LMMBIFEJJOA_IECJJMBMDDA_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

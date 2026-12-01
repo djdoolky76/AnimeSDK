@@ -5,12 +5,12 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MOLEMOLE_BATTLE_FIELDINFO_EVENTINFO_K_COUNT_EQUALS_OFFSET UNITYSDK_OFFSET(0x7D8C80)
-#define MOLEMOLE_BATTLE_FIELDINFO_EVENTINFO_K_COUNT_JGBGPJACDOG_OFFSET UNITYSDK_OFFSET(0x7D8C90)
+#define MOLEMOLE_BATTLE_FIELDINFO_EVENTINFO_K_COUNT_EQUALS_OFFSET UNITYSDK_OFFSET(0x7C73B0)
+#define MOLEMOLE_BATTLE_FIELDINFO_EVENTINFO_K_COUNT_ILGJKHHHFCN_OFFSET UNITYSDK_OFFSET(0x7C73C0)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int FieldInfo_EventInfo_K_Count_TypeDefinitionIndex = 47247;
+	inline static constexpr unsigned int FieldInfo_EventInfo_K_Count_TypeDefinitionIndex = 58527;
 
 	struct alignas(8) FieldInfo_EventInfo_K_Count
 	{
@@ -18,14 +18,14 @@ namespace MoleMole::Battle
 		::System::Int32 kCount; // 0x18
 		::System::Single time; // 0x1C
 
-		::System::Boolean Equals(::System::Object* EIFONLCJOPG)
+		::System::Boolean Equals(::System::Object* CCPFNEJPEPE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_FIELDINFO_EVENTINFO_K_COUNT_EQUALS_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_FIELDINFO_EVENTINFO_K_COUNT_EQUALS_OFFSET))(this, CCPFNEJPEPE);
 		}
 
-		::System::Boolean JGBGPJACDOG(::System::Object* MIALFKCCCPI)
+		::System::Boolean ILGJKHHHFCN(::System::Object* JHCNJMPAMGC)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_FIELDINFO_EVENTINFO_K_COUNT_JGBGPJACDOG_OFFSET))(this, MIALFKCCCPI);
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_FIELDINFO_EVENTINFO_K_COUNT_ILGJKHHHFCN_OFFSET))(this, JHCNJMPAMGC);
 		}
 	};
 }

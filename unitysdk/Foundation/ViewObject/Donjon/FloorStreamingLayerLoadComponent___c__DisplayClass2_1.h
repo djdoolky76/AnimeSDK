@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IHLLEPCIGGO;
+class ANOIOJECHFC;
 
-#define FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__DISPLAYCLASS2_1__CTOR_OFFSET UNITYSDK_OFFSET(0x10ED78E0)
-#define FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__DISPLAYCLASS2_1__ONENABLE_B__1_OFFSET UNITYSDK_OFFSET(0x10ED78F0)
+#define FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__DISPLAYCLASS2_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1C7E7810)
+#define FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__DISPLAYCLASS2_1__ONENABLE_B__1_OFFSET UNITYSDK_OFFSET(0x1C7E7820)
 
 namespace Foundation::ViewObject::Donjon
 {
-	inline static constexpr unsigned int FloorStreamingLayerLoadComponent___c__DisplayClass2_1_TypeDefinitionIndex = 45921;
+	inline static constexpr unsigned int FloorStreamingLayerLoadComponent___c__DisplayClass2_1_TypeDefinitionIndex = 57810;
 
 	template <typename T>
 	class FloorStreamingLayerLoadComponent___c__DisplayClass2_1 : public ::System::Object
@@ -23,9 +23,9 @@ namespace Foundation::ViewObject::Donjon
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__DISPLAYCLASS2_1__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _OnEnable_b__1(::System::Boolean success, ::IHLLEPCIGGO* rsp)
+		::System::Void _OnEnable_b__1(::System::Boolean success, ::ANOIOJECHFC* rsp)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::IHLLEPCIGGO*))((::PBYTE)hIl2Cpp + FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__DISPLAYCLASS2_1__ONENABLE_B__1_OFFSET))(this, success, rsp);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::ANOIOJECHFC*))((::PBYTE)hIl2Cpp + FOUNDATION_VIEWOBJECT_DONJON_FLOORSTREAMINGLAYERLOADCOMPONENT___C__DISPLAYCLASS2_1__ONENABLE_B__1_OFFSET))(this, success, rsp);
 		}
 	};
 }

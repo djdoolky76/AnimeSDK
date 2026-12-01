@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GPGJDLDJEGF.h"
+#include "unitysdk/System/Object.h"
+
+class ACGPGGIIGBN;
+class AHAEIKDMHFI;
+class BPPDIKCGPCF;
+class DPMFPGCNFLL;
+class DPMLLCIDFCK;
+class GNIBGECCLAF;
+class HDNLCMAGBLN;
+class IIBFLFHJMID;
+class IJIIALHFOKJ;
+class JDGCOMMPCHO;
+class KCDDMKKNMHM;
+class LLOIANILNIF;
+class OJANAIIIHLA;
+namespace System { class String; }
+
+#define DLGKNJGCNGG_KFGEBFBEOFF_OFFSET UNITYSDK_OFFSET(0x12EEEFD0)
+#define DLGKNJGCNGG__CTOR_OFFSET UNITYSDK_OFFSET(0x12EEEF50)
+
+inline static constexpr unsigned int DLGKNJGCNGG_TypeDefinitionIndex = 54638;
+
+class DLGKNJGCNGG : public ::System::Object
+{
+public:
+	::GNIBGECCLAF* DBKIDHCAANA; // 0x10
+	::IIBFLFHJMID* NCNAFFFDDDD; // 0x18
+	::KCDDMKKNMHM* JLBPKELJFFI; // 0x20
+	::LLOIANILNIF* KEHIIDOMBOJ; // 0x28
+	::DPMLLCIDFCK* ANFNLBEMNND; // 0x30
+	::BPPDIKCGPCF* KPAGGHGIPMB; // 0x38
+	::JDGCOMMPCHO* AHJOFEBJINL; // 0x40
+	::OJANAIIIHLA* BBBHFBEMAKJ; // 0x48
+	::DPMFPGCNFLL* PHOOFJLJNEL; // 0x50
+	::HDNLCMAGBLN* AKKBPHKONKG; // 0x58
+	::System::String* FKGELHNAGCC; // 0x60
+	::IJIIALHFOKJ* BAAJKJPICBH; // 0x68
+	::GPGJDLDJEGF JCNOLIOCAGD; // 0x70
+
+	::System::Void _ctor(::ACGPGGIIGBN* FKGELHNAGCC)
+	{
+		return ((::System::Void(*)(::PVOID, ::ACGPGGIIGBN*))((::PBYTE)hIl2Cpp + DLGKNJGCNGG__CTOR_OFFSET))(this, FKGELHNAGCC);
+	}
+
+	::System::Boolean KFGEBFBEOFF(::AHAEIKDMHFI*& PHHDCIKMJBO)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::AHAEIKDMHFI*&))((::PBYTE)hIl2Cpp + DLGKNJGCNGG_KFGEBFBEOFF_OFFSET))(this, PHHDCIKMJBO);
+	}
+};

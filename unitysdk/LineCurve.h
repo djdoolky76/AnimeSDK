@@ -8,11 +8,11 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class LineRenderer; }
 namespace UnityEngine { class Material; }
 
-#define LINECURVE_AWAKE_OFFSET UNITYSDK_OFFSET(0x200091C0)
-#define LINECURVE_UPDATE_OFFSET UNITYSDK_OFFSET(0x200092D0)
-#define LINECURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x20009820)
+#define LINECURVE_AWAKE_OFFSET UNITYSDK_OFFSET(0x21784B90)
+#define LINECURVE_UPDATE_OFFSET UNITYSDK_OFFSET(0x21784CA0)
+#define LINECURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x217851F0)
 
-inline static constexpr unsigned int LineCurve_TypeDefinitionIndex = 34883;
+inline static constexpr unsigned int LineCurve_TypeDefinitionIndex = 35791;
 
 class LineCurve : public ::UnityEngine::MonoBehaviour
 {

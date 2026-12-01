@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int IAccountListDialog_TypeDefinitionIndex = 19735;
+	inline static constexpr unsigned int IAccountListDialog_TypeDefinitionIndex = 20313;
 
 	class IAccountListDialog
 	{

@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LightLODChange_TypeDefinitionIndex = 26286;
+	inline static constexpr unsigned int LightLODChange_TypeDefinitionIndex = 27870;
 
 	struct alignas(4) LightLODChange
 	{
@@ -14,6 +14,7 @@ namespace UnityEngine::Rendering::Universal
 		// static const ::System::Byte kLightShadowTypeChange = 0x4; // 0x0
 		// static const ::System::Byte kLightEnableChange = 0x8; // 0x0
 		// static const ::System::Byte kLightShouldCullChange = 0x10; // 0x0
+		// static const ::System::Byte kPerFrameUpdateAdd = 0x20; // 0x0
 		::System::Byte changeType; // 0x10
 		::System::Byte _padding0[0x3];
 		::System::Int32 index; // 0x14

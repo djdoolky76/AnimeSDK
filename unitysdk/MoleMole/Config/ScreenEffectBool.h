@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_CONFIG_SCREENEFFECTBOOL_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1B44FFF0)
-#define MOLEMOLE_CONFIG_SCREENEFFECTBOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4500B0)
+#define MOLEMOLE_CONFIG_SCREENEFFECTBOOL_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1DCBABC0)
+#define MOLEMOLE_CONFIG_SCREENEFFECTBOOL__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCBAC80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ScreenEffectBool_TypeDefinitionIndex = 63204;
+	inline static constexpr unsigned int ScreenEffectBool_TypeDefinitionIndex = 42851;
 
 	class ScreenEffectBool
 	{

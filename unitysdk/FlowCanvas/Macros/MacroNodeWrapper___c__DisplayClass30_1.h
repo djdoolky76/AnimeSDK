@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FLOWCANVAS_MACROS_MACRONODEWRAPPER___C__DISPLAYCLASS30_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDC37D0)
+#define FLOWCANVAS_MACROS_MACRONODEWRAPPER___C__DISPLAYCLASS30_1__CTOR_OFFSET UNITYSDK_OFFSET(0x204F05D0)
 
 namespace FlowCanvas::Macros
 {
-	inline static constexpr unsigned int MacroNodeWrapper___c__DisplayClass30_1_TypeDefinitionIndex = 29588;
+	inline static constexpr unsigned int MacroNodeWrapper___c__DisplayClass30_1_TypeDefinitionIndex = 31152;
 
 	template <typename T>
 	class MacroNodeWrapper___c__DisplayClass30_1 : public ::System::Object

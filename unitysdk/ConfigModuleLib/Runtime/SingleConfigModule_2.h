@@ -5,7 +5,7 @@ namespace ConfigModuleLib::Runtime { template <typename T> class LoadOp_1; }
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int SingleConfigModule_2_TypeDefinitionIndex = 8690;
+	inline static constexpr unsigned int SingleConfigModule_2_TypeDefinitionIndex = 8663;
 
 	template <typename T1, typename T2>
 	class SingleConfigModule_2

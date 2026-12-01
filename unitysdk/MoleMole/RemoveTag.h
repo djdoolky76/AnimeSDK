@@ -4,30 +4,30 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 #include "unitysdk/MoleMole/AITargetType.h"
 
-class CAPAFILOMGC;
-class HJDNNLKBHBA;
+class MKPBONFLAJL;
+class ODOCOHDEKDM;
 namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_REMOVETAG_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1044CAF0)
-#define MOLEMOLE_REMOVETAG_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1044CD60)
-#define MOLEMOLE_REMOVETAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1044D010)
-#define MOLEMOLE_REMOVETAG___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1044D0A0)
-#define MOLEMOLE_REMOVETAG___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1044D130)
+#define MOLEMOLE_REMOVETAG_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1189D710)
+#define MOLEMOLE_REMOVETAG_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1189D980)
+#define MOLEMOLE_REMOVETAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1189DC30)
+#define MOLEMOLE_REMOVETAG___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1189DCC0)
+#define MOLEMOLE_REMOVETAG___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1189DD50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RemoveTag_TypeDefinitionIndex = 87306;
+	inline static constexpr unsigned int RemoveTag_TypeDefinitionIndex = 95673;
 
 	class RemoveTag : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::System::String* TagName; // 0x58
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x60
-		::CAPAFILOMGC* attackTargetComponent; // 0x68
-		::MoleMole::Battle::Entity* ownerEntity; // 0x70
-		::HJDNNLKBHBA* characterData; // 0x78
+		::MKPBONFLAJL* attackTargetComponent; // 0x58
+		::MoleMole::Battle::Entity* ownerEntity; // 0x60
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x68
+		::System::String* TagName; // 0x70
+		::ODOCOHDEKDM* characterData; // 0x78
 		::MoleMole::AITargetType TargetType; // 0x80
 
 		::System::Void _ctor()

@@ -6,12 +6,12 @@ class MonoUITableScrollV2;
 namespace NAPScrollView::DataStruct { class IScrollViewAdapterServices; }
 namespace NAPScrollView::DataStruct { class SimpleScrollViewAdapterServices; }
 
-#define NAPSCROLLVIEW_DATASTRUCT_SIMPLESCROLLVIEWADAPTER_GET_SERVICES_OFFSET UNITYSDK_OFFSET(0x18F947F0)
-#define NAPSCROLLVIEW_DATASTRUCT_SIMPLESCROLLVIEWADAPTER__CTOR_OFFSET UNITYSDK_OFFSET(0x18F947A0)
+#define NAPSCROLLVIEW_DATASTRUCT_SIMPLESCROLLVIEWADAPTER_GET_SERVICES_OFFSET UNITYSDK_OFFSET(0x12B8F380)
+#define NAPSCROLLVIEW_DATASTRUCT_SIMPLESCROLLVIEWADAPTER__CTOR_OFFSET UNITYSDK_OFFSET(0x12B8F330)
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int SimpleScrollViewAdapter_TypeDefinitionIndex = 85598;
+	inline static constexpr unsigned int SimpleScrollViewAdapter_TypeDefinitionIndex = 40198;
 
 	class SimpleScrollViewAdapter : public ::System::Object
 	{

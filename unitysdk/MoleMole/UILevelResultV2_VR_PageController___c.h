@@ -2,125 +2,125 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IACHPNGHDOJ;
-class KOIDMLPJGML;
-class NFGHOLFKEPK;
+class BDMFCBNNEEM;
+class JNHKEENAHLC;
+class MAGEMNPKIHD;
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x183DFCF0)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x183DFD30)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_0_OFFSET UNITYSDK_OFFSET(0x183E03C0)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_10_OFFSET UNITYSDK_OFFSET(0x183E00B0)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_11_OFFSET UNITYSDK_OFFSET(0x183E0100)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_12_OFFSET UNITYSDK_OFFSET(0x183E01A0)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_13_OFFSET UNITYSDK_OFFSET(0x183E0200)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_14_OFFSET UNITYSDK_OFFSET(0x183E0290)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_15_OFFSET UNITYSDK_OFFSET(0x183E02E0)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_16_OFFSET UNITYSDK_OFFSET(0x183E0330)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_19_OFFSET UNITYSDK_OFFSET(0x183E0360)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_1_OFFSET UNITYSDK_OFFSET(0x183E0410)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_22_OFFSET UNITYSDK_OFFSET(0x183E0390)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_2_OFFSET UNITYSDK_OFFSET(0x183E0420)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_3_OFFSET UNITYSDK_OFFSET(0x183DFD40)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_4_OFFSET UNITYSDK_OFFSET(0x183DFDE0)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_5_OFFSET UNITYSDK_OFFSET(0x183DFE40)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_6_OFFSET UNITYSDK_OFFSET(0x183DFED0)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_7_OFFSET UNITYSDK_OFFSET(0x183DFF20)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_8_OFFSET UNITYSDK_OFFSET(0x183DFFC0)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_9_OFFSET UNITYSDK_OFFSET(0x183E0020)
-#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C___ONCLICKRESTARTWITHCOST_B__17_0_OFFSET UNITYSDK_OFFSET(0x183E0580)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B4A30F0)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4A3130)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_0_OFFSET UNITYSDK_OFFSET(0x1B4A37C0)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_10_OFFSET UNITYSDK_OFFSET(0x1B4A34B0)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_11_OFFSET UNITYSDK_OFFSET(0x1B4A3500)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_12_OFFSET UNITYSDK_OFFSET(0x1B4A35A0)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_13_OFFSET UNITYSDK_OFFSET(0x1B4A3600)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_14_OFFSET UNITYSDK_OFFSET(0x1B4A3690)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_15_OFFSET UNITYSDK_OFFSET(0x1B4A36E0)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_16_OFFSET UNITYSDK_OFFSET(0x1B4A3730)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_19_OFFSET UNITYSDK_OFFSET(0x1B4A3760)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_1_OFFSET UNITYSDK_OFFSET(0x1B4A3820)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_22_OFFSET UNITYSDK_OFFSET(0x1B4A3790)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_2_OFFSET UNITYSDK_OFFSET(0x1B4A3830)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_3_OFFSET UNITYSDK_OFFSET(0x1B4A3140)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_4_OFFSET UNITYSDK_OFFSET(0x1B4A31E0)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_5_OFFSET UNITYSDK_OFFSET(0x1B4A3240)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_6_OFFSET UNITYSDK_OFFSET(0x1B4A32D0)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_7_OFFSET UNITYSDK_OFFSET(0x1B4A3320)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_8_OFFSET UNITYSDK_OFFSET(0x1B4A33C0)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_9_OFFSET UNITYSDK_OFFSET(0x1B4A3420)
+#define MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C___ONCLICKRESTARTWITHCOST_B__17_0_OFFSET UNITYSDK_OFFSET(0x1B4A3990)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelResultV2_VR_PageController___c_TypeDefinitionIndex = 43738;
+	inline static constexpr unsigned int UILevelResultV2_VR_PageController___c_TypeDefinitionIndex = 62626;
 
 	class UILevelResultV2_VR_PageController___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__10_9()
+		static ::System::Action_1<::MAGEMNPKIHD*>** StaticGet___9__17_0()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x35470);
-		}
-		static ::System::Func_2<::KOIDMLPJGML*, ::System::Int32>** StaticGet___9__10_22()
-		{
-			return (::System::Func_2<::KOIDMLPJGML*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x35478);
-		}
-		static ::System::Func_2<::KOIDMLPJGML*, ::System::Int32>** StaticGet___9__10_16()
-		{
-			return (::System::Func_2<::KOIDMLPJGML*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x35480);
-		}
-		static ::System::Func_2<::KOIDMLPJGML*, ::System::Object*>** StaticGet___9__10_11()
-		{
-			return (::System::Func_2<::KOIDMLPJGML*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x35488);
-		}
-		static ::System::Func_2<::KOIDMLPJGML*, ::System::Object*>** StaticGet___9__10_3()
-		{
-			return (::System::Func_2<::KOIDMLPJGML*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x35490);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__10_14()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x35498);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354A0);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__10_10()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354A8);
-		}
-		static ::System::Func_2<::IACHPNGHDOJ*, ::System::Boolean>** StaticGet___9__10_1()
-		{
-			return (::System::Func_2<::IACHPNGHDOJ*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354B0);
-		}
-		static ::System::Func_2<::IACHPNGHDOJ*, ::System::Boolean>** StaticGet___9__10_2()
-		{
-			return (::System::Func_2<::IACHPNGHDOJ*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354B8);
-		}
-		static ::System::Func_2<::KOIDMLPJGML*, ::System::Boolean>** StaticGet___9__10_15()
-		{
-			return (::System::Func_2<::KOIDMLPJGML*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354C0);
-		}
-		static ::System::Func_2<::KOIDMLPJGML*, ::IACHPNGHDOJ*>** StaticGet___9__10_0()
-		{
-			return (::System::Func_2<::KOIDMLPJGML*, ::IACHPNGHDOJ*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354C8);
-		}
-		static ::System::Func_2<::KOIDMLPJGML*, ::System::Int32>** StaticGet___9__10_19()
-		{
-			return (::System::Func_2<::KOIDMLPJGML*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354D0);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__10_6()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354D8);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__10_12()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354E0);
-		}
-		static ::System::Func_2<::KOIDMLPJGML*, ::System::Object*>** StaticGet___9__10_7()
-		{
-			return (::System::Func_2<::KOIDMLPJGML*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354E8);
+			return (::System::Action_1<::MAGEMNPKIHD*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x37850);
 		}
 		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__10_4()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354F0);
+			return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x37858);
 		}
-		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__10_8()
+		static ::System::Func_2<::JNHKEENAHLC*, ::System::Object*>** StaticGet___9__10_11()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x354F8);
+			return (::System::Func_2<::JNHKEENAHLC*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x37860);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__10_10()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x37868);
+		}
+		static ::System::Func_2<::JNHKEENAHLC*, ::BDMFCBNNEEM*>** StaticGet___9__10_0()
+		{
+			return (::System::Func_2<::JNHKEENAHLC*, ::BDMFCBNNEEM*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x37870);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__10_12()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x37878);
+		}
+		static ::System::Func_2<::BDMFCBNNEEM*, ::System::Boolean>** StaticGet___9__10_1()
+		{
+			return (::System::Func_2<::BDMFCBNNEEM*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x37880);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x37888);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__10_14()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x37890);
+		}
+		static ::System::Func_2<::JNHKEENAHLC*, ::System::Boolean>** StaticGet___9__10_15()
+		{
+			return (::System::Func_2<::JNHKEENAHLC*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x37898);
+		}
+		static ::System::Func_2<::JNHKEENAHLC*, ::System::Object*>** StaticGet___9__10_7()
+		{
+			return (::System::Func_2<::JNHKEENAHLC*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378A0);
+		}
+		static ::System::Func_2<::JNHKEENAHLC*, ::System::Int32>** StaticGet___9__10_19()
+		{
+			return (::System::Func_2<::JNHKEENAHLC*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378A8);
 		}
 		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__10_13()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x35500);
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378B0);
 		}
-		static ::System::Action_1<::NFGHOLFKEPK*>** StaticGet___9__17_0()
+		static ::System::Func_2<::JNHKEENAHLC*, ::System::Int32>** StaticGet___9__10_22()
 		{
-			return (::System::Action_1<::NFGHOLFKEPK*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x35508);
+			return (::System::Func_2<::JNHKEENAHLC*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378B8);
+		}
+		static ::System::Func_2<::JNHKEENAHLC*, ::System::Object*>** StaticGet___9__10_3()
+		{
+			return (::System::Func_2<::JNHKEENAHLC*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378C0);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__10_9()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378C8);
+		}
+		static ::System::Func_2<::JNHKEENAHLC*, ::System::Int32>** StaticGet___9__10_16()
+		{
+			return (::System::Func_2<::JNHKEENAHLC*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378D0);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__10_6()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378D8);
 		}
 		static ::System::Func_2<::System::Object*, ::System::Object*>** StaticGet___9__10_5()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x35510);
+			return (::System::Func_2<::System::Object*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378E0);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__10_8()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378E8);
+		}
+		static ::System::Func_2<::BDMFCBNNEEM*, ::System::Boolean>** StaticGet___9__10_2()
+		{
+			return (::System::Func_2<::BDMFCBNNEEM*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UILevelResultV2_VR_PageController___c_TypeDefinitionIndex)->GetStaticField(0x378F0);
 		}
 
 		static ::System::Void _cctor()
@@ -133,9 +133,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Object* _RefreshFairyBtnState_b__10_3(::KOIDMLPJGML* reward)
+		::System::Object* _RefreshFairyBtnState_b__10_3(::JNHKEENAHLC* reward)
 		{
-			return ((::System::Object*(*)(::PVOID, ::KOIDMLPJGML*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_3_OFFSET))(this, reward);
+			return ((::System::Object*(*)(::PVOID, ::JNHKEENAHLC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_3_OFFSET))(this, reward);
 		}
 
 		::System::Boolean _RefreshFairyBtnState_b__10_4(::System::Object* __h__TransparentIdentifier0)
@@ -153,9 +153,9 @@ namespace MoleMole
 			return ((::System::Int32(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_6_OFFSET))(this, __h__TransparentIdentifier1);
 		}
 
-		::System::Object* _RefreshFairyBtnState_b__10_7(::KOIDMLPJGML* reward)
+		::System::Object* _RefreshFairyBtnState_b__10_7(::JNHKEENAHLC* reward)
 		{
-			return ((::System::Object*(*)(::PVOID, ::KOIDMLPJGML*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_7_OFFSET))(this, reward);
+			return ((::System::Object*(*)(::PVOID, ::JNHKEENAHLC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_7_OFFSET))(this, reward);
 		}
 
 		::System::Boolean _RefreshFairyBtnState_b__10_8(::System::Object* __h__TransparentIdentifier0)
@@ -173,9 +173,9 @@ namespace MoleMole
 			return ((::System::Int32(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_10_OFFSET))(this, __h__TransparentIdentifier1);
 		}
 
-		::System::Object* _RefreshFairyBtnState_b__10_11(::KOIDMLPJGML* reward)
+		::System::Object* _RefreshFairyBtnState_b__10_11(::JNHKEENAHLC* reward)
 		{
-			return ((::System::Object*(*)(::PVOID, ::KOIDMLPJGML*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_11_OFFSET))(this, reward);
+			return ((::System::Object*(*)(::PVOID, ::JNHKEENAHLC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_11_OFFSET))(this, reward);
 		}
 
 		::System::Boolean _RefreshFairyBtnState_b__10_12(::System::Object* __h__TransparentIdentifier0)
@@ -193,44 +193,44 @@ namespace MoleMole
 			return ((::System::Int32(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_14_OFFSET))(this, __h__TransparentIdentifier1);
 		}
 
-		::System::Boolean _RefreshFairyBtnState_b__10_15(::KOIDMLPJGML* reward)
+		::System::Boolean _RefreshFairyBtnState_b__10_15(::JNHKEENAHLC* reward)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::KOIDMLPJGML*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_15_OFFSET))(this, reward);
+			return ((::System::Boolean(*)(::PVOID, ::JNHKEENAHLC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_15_OFFSET))(this, reward);
 		}
 
-		::System::Int32 _RefreshFairyBtnState_b__10_16(::KOIDMLPJGML* reward)
+		::System::Int32 _RefreshFairyBtnState_b__10_16(::JNHKEENAHLC* reward)
 		{
-			return ((::System::Int32(*)(::PVOID, ::KOIDMLPJGML*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_16_OFFSET))(this, reward);
+			return ((::System::Int32(*)(::PVOID, ::JNHKEENAHLC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_16_OFFSET))(this, reward);
 		}
 
-		::System::Int32 _RefreshFairyBtnState_b__10_19(::KOIDMLPJGML* reward)
+		::System::Int32 _RefreshFairyBtnState_b__10_19(::JNHKEENAHLC* reward)
 		{
-			return ((::System::Int32(*)(::PVOID, ::KOIDMLPJGML*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_19_OFFSET))(this, reward);
+			return ((::System::Int32(*)(::PVOID, ::JNHKEENAHLC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_19_OFFSET))(this, reward);
 		}
 
-		::System::Int32 _RefreshFairyBtnState_b__10_22(::KOIDMLPJGML* reward)
+		::System::Int32 _RefreshFairyBtnState_b__10_22(::JNHKEENAHLC* reward)
 		{
-			return ((::System::Int32(*)(::PVOID, ::KOIDMLPJGML*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_22_OFFSET))(this, reward);
+			return ((::System::Int32(*)(::PVOID, ::JNHKEENAHLC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_22_OFFSET))(this, reward);
 		}
 
-		::IACHPNGHDOJ* _RefreshFairyBtnState_b__10_0(::KOIDMLPJGML* itemData)
+		::BDMFCBNNEEM* _RefreshFairyBtnState_b__10_0(::JNHKEENAHLC* itemData)
 		{
-			return ((::IACHPNGHDOJ*(*)(::PVOID, ::KOIDMLPJGML*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_0_OFFSET))(this, itemData);
+			return ((::BDMFCBNNEEM*(*)(::PVOID, ::JNHKEENAHLC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_0_OFFSET))(this, itemData);
 		}
 
-		::System::Boolean _RefreshFairyBtnState_b__10_1(::IACHPNGHDOJ* equipmentTemplate)
+		::System::Boolean _RefreshFairyBtnState_b__10_1(::BDMFCBNNEEM* equipmentTemplate)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::IACHPNGHDOJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_1_OFFSET))(this, equipmentTemplate);
+			return ((::System::Boolean(*)(::PVOID, ::BDMFCBNNEEM*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_1_OFFSET))(this, equipmentTemplate);
 		}
 
-		::System::Boolean _RefreshFairyBtnState_b__10_2(::IACHPNGHDOJ* equipmentTemplate)
+		::System::Boolean _RefreshFairyBtnState_b__10_2(::BDMFCBNNEEM* equipmentTemplate)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::IACHPNGHDOJ*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_2_OFFSET))(this, equipmentTemplate);
+			return ((::System::Boolean(*)(::PVOID, ::BDMFCBNNEEM*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C__REFRESHFAIRYBTNSTATE_B__10_2_OFFSET))(this, equipmentTemplate);
 		}
 
-		::System::Void __OnClickRestartWithCost_b__17_0(::NFGHOLFKEPK* msg)
+		::System::Void __OnClickRestartWithCost_b__17_0(::MAGEMNPKIHD* msg)
 		{
-			return ((::System::Void(*)(::PVOID, ::NFGHOLFKEPK*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C___ONCLICKRESTARTWITHCOST_B__17_0_OFFSET))(this, msg);
+			return ((::System::Void(*)(::PVOID, ::MAGEMNPKIHD*))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTV2_VR_PAGECONTROLLER___C___ONCLICKRESTARTWITHCOST_B__17_0_OFFSET))(this, msg);
 		}
 	};
 }

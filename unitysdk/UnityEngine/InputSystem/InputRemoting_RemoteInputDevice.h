@@ -5,7 +5,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputRemoting_RemoteInputDevice_TypeDefinitionIndex = 31715;
+	inline static constexpr unsigned int InputRemoting_RemoteInputDevice_TypeDefinitionIndex = 32623;
 
 	struct alignas(4) InputRemoting_RemoteInputDevice
 	{

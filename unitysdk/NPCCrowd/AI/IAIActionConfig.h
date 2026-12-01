@@ -3,7 +3,7 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int IAIActionConfig_TypeDefinitionIndex = 57924;
+	inline static constexpr unsigned int IAIActionConfig_TypeDefinitionIndex = 52421;
 
 	class IAIActionConfig
 	{

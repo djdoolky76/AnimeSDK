@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MOLEMOLE_CASETEST_REMOTECONDITIONATTRIBUTE_GET_ID_OFFSET UNITYSDK_OFFSET(0x18B7C890)
-#define MOLEMOLE_CASETEST_REMOTECONDITIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x18B7C8A0)
+#define MOLEMOLE_CASETEST_REMOTECONDITIONATTRIBUTE_GET_ID_OFFSET UNITYSDK_OFFSET(0x18C8A800)
+#define MOLEMOLE_CASETEST_REMOTECONDITIONATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x18C8A810)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int RemoteConditionAttribute_TypeDefinitionIndex = 64989;
+	inline static constexpr unsigned int RemoteConditionAttribute_TypeDefinitionIndex = 81830;
 
 	class RemoteConditionAttribute : public ::System::Attribute
 	{

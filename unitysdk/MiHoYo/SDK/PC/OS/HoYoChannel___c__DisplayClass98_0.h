@@ -6,12 +6,12 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelShowTextEntryResult; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNEL___C__DISPLAYCLASS98_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D847070)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNEL___C__DISPLAYCLASS98_0__SHOWVIRTUALKEYBOARD_B__0_OFFSET UNITYSDK_OFFSET(0x1D847080)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNEL___C__DISPLAYCLASS98_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF0FEF0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNEL___C__DISPLAYCLASS98_0__SHOWVIRTUALKEYBOARD_B__0_OFFSET UNITYSDK_OFFSET(0x1EF0FF00)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannel___c__DisplayClass98_0_TypeDefinitionIndex = 19786;
+	inline static constexpr unsigned int HoYoChannel___c__DisplayClass98_0_TypeDefinitionIndex = 20362;
 
 	class HoYoChannel___c__DisplayClass98_0 : public ::System::Object
 	{

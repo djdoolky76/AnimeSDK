@@ -5,12 +5,12 @@
 namespace MoleMole { class UIActivityDemoInfoWidgetWidgetController; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIACTIVITYDEMOINFOWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CLICKJUMPROLEPV_B__0_OFFSET UNITYSDK_OFFSET(0x17E95730)
-#define MOLEMOLE_UIACTIVITYDEMOINFOWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17E95720)
+#define MOLEMOLE_UIACTIVITYDEMOINFOWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CLICKJUMPROLEPV_B__0_OFFSET UNITYSDK_OFFSET(0x17D8EE50)
+#define MOLEMOLE_UIACTIVITYDEMOINFOWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17D8EE40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityDemoInfoWidgetWidgetController___c__DisplayClass6_0_TypeDefinitionIndex = 43247;
+	inline static constexpr unsigned int UIActivityDemoInfoWidgetWidgetController___c__DisplayClass6_0_TypeDefinitionIndex = 73920;
 
 	class UIActivityDemoInfoWidgetWidgetController___c__DisplayClass6_0 : public ::System::Object
 	{

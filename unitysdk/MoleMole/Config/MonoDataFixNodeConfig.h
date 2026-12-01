@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_MONODATAFIXNODECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6E6BC0)
+#define MOLEMOLE_CONFIG_MONODATAFIXNODECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5E130)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int MonoDataFixNodeConfig_TypeDefinitionIndex = 59499;
+	inline static constexpr unsigned int MonoDataFixNodeConfig_TypeDefinitionIndex = 52800;
 
 	class MonoDataFixNodeConfig : public ::UnityEngine::MonoBehaviour
 	{

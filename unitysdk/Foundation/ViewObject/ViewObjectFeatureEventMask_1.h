@@ -4,7 +4,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectFeatureEventMask_1_TypeDefinitionIndex = 86535;
+	inline static constexpr unsigned int ViewObjectFeatureEventMask_1_TypeDefinitionIndex = 44815;
 
 	template <typename T>
 	class ViewObjectFeatureEventMask_1 : public ::System::Object

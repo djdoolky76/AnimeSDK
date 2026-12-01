@@ -7,19 +7,19 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_DESTROYGAMEOBJECTNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x11913730)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_DESTROYGAMEOBJECTNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x11913820)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_DESTROYGAMEOBJECTNODE__REGISTERPORTS_B__3_0_OFFSET UNITYSDK_OFFSET(0x11913860)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_DESTROYGAMEOBJECTNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x16E52370)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_DESTROYGAMEOBJECTNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E52460)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_DESTROYGAMEOBJECTNODE__REGISTERPORTS_B__3_0_OFFSET UNITYSDK_OFFSET(0x16E524A0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_DestroyGameObjectNode_TypeDefinitionIndex = 85657;
+	inline static constexpr unsigned int LD_DestroyGameObjectNode_TypeDefinitionIndex = 54156;
 
 	class LD_DestroyGameObjectNode : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* _output; // 0xA8
-		::FlowCanvas::ValueInput_1<::UnityEngine::GameObject*>* _inputObject; // 0xB0
+		::FlowCanvas::ValueInput_1<::UnityEngine::GameObject*>* _inputObject; // 0xA8
+		::FlowCanvas::FlowOutput* _output; // 0xB0
 		::System::Boolean isExecuted; // 0xB8
 
 		::System::Void _ctor()

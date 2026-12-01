@@ -4,9 +4,9 @@
 
 namespace System { class String; }
 
-#define NPCEMOTIONEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0xF1598B0)
+#define NPCEMOTIONEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0xE59EF10)
 
-inline static constexpr unsigned int NPCEmotionEffect_TypeDefinitionIndex = 60917;
+inline static constexpr unsigned int NPCEmotionEffect_TypeDefinitionIndex = 71937;
 
 class NPCEmotionEffect : public ::System::Object
 {

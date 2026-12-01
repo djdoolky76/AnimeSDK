@@ -6,11 +6,11 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_ANIMATIONTRIGGERVOLUME_TARGETINITIALPOSE__CTOR_OFFSET UNITYSDK_OFFSET(0x11A35120)
+#define MOLEMOLE_ANIMATIONTRIGGERVOLUME_TARGETINITIALPOSE__CTOR_OFFSET UNITYSDK_OFFSET(0x12333C40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AnimationTriggerVolume_TargetInitialPose_TypeDefinitionIndex = 63100;
+	inline static constexpr unsigned int AnimationTriggerVolume_TargetInitialPose_TypeDefinitionIndex = 76298;
 
 	class AnimationTriggerVolume_TargetInitialPose : public ::System::Object
 	{

@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class GameObject; }
 
-#define MONOGAMEOBJECTREFERENCE_GETGAMEOBJECTBYKEY_OFFSET UNITYSDK_OFFSET(0x18F81A30)
-#define MONOGAMEOBJECTREFERENCE_GETGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x18F81B40)
-#define MONOGAMEOBJECTREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x18F81C60)
+#define MONOGAMEOBJECTREFERENCE_GETGAMEOBJECTBYKEY_OFFSET UNITYSDK_OFFSET(0x12B81550)
+#define MONOGAMEOBJECTREFERENCE_GETGAMEOBJECT_OFFSET UNITYSDK_OFFSET(0x12B81660)
+#define MONOGAMEOBJECTREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x12B81780)
 
-inline static constexpr unsigned int MonoGameObjectReference_TypeDefinitionIndex = 52205;
+inline static constexpr unsigned int MonoGameObjectReference_TypeDefinitionIndex = 63924;
 
 class MonoGameObjectReference : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 {

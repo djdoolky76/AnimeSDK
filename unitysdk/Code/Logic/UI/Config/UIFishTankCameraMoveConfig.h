@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define CODE_LOGIC_UI_CONFIG_UIFISHTANKCAMERAMOVECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18318930)
+#define CODE_LOGIC_UI_CONFIG_UIFISHTANKCAMERAMOVECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17BEDD90)
 
 namespace Code::Logic::UI::Config
 {
-	inline static constexpr unsigned int UIFishTankCameraMoveConfig_TypeDefinitionIndex = 39340;
+	inline static constexpr unsigned int UIFishTankCameraMoveConfig_TypeDefinitionIndex = 89910;
 
 	class UIFishTankCameraMoveConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

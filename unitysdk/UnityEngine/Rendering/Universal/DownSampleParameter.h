@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/DownSampleLevel.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_DOWNSAMPLEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA41F40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DOWNSAMPLEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF68500)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int DownSampleParameter_TypeDefinitionIndex = 26726;
+	inline static constexpr unsigned int DownSampleParameter_TypeDefinitionIndex = 27553;
 
 	class DownSampleParameter
 	{

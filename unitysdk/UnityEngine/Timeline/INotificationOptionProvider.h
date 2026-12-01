@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int INotificationOptionProvider_TypeDefinitionIndex = 32457;
+	inline static constexpr unsigned int INotificationOptionProvider_TypeDefinitionIndex = 33365;
 
 	class INotificationOptionProvider
 	{

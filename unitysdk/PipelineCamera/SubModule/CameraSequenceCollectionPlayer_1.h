@@ -13,7 +13,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace PipelineCamera::SubModule
 {
-	inline static constexpr unsigned int CameraSequenceCollectionPlayer_1_TypeDefinitionIndex = 36690;
+	inline static constexpr unsigned int CameraSequenceCollectionPlayer_1_TypeDefinitionIndex = 37608;
 
 	template <typename T>
 	class CameraSequenceCollectionPlayer_1 : public ::System::Object

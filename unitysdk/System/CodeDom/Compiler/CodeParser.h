@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_CODEDOM_COMPILER_CODEPARSER__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF1B3B0)
+#define SYSTEM_CODEDOM_COMPILER_CODEPARSER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5339A0)
 
 namespace System::CodeDom::Compiler
 {

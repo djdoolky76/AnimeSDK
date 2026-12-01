@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskLoopRunners_UniTaskLoopRunnerPostLateUpdate_TypeDefinitionIndex = 31259;
+	inline static constexpr unsigned int UniTaskLoopRunners_UniTaskLoopRunnerPostLateUpdate_TypeDefinitionIndex = 32168;
 
 	struct alignas(4) UniTaskLoopRunners_UniTaskLoopRunnerPostLateUpdate
 	{

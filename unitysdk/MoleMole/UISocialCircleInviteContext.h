@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class FBHPDPBIGPK;
+class ANBNOOBJMOD;
 
-#define MOLEMOLE_UISOCIALCIRCLEINVITECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15D63F70)
+#define MOLEMOLE_UISOCIALCIRCLEINVITECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1663FFD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISocialCircleInviteContext_TypeDefinitionIndex = 65201;
+	inline static constexpr unsigned int UISocialCircleInviteContext_TypeDefinitionIndex = 58100;
 
 	class UISocialCircleInviteContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::FBHPDPBIGPK* Info; // 0x28
+		::ANBNOOBJMOD* Info; // 0x28
 
 		::System::Void _ctor()
 		{

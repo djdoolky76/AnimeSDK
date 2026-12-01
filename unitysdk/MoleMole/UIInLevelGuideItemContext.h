@@ -4,11 +4,11 @@
 
 namespace MoleMole { class ItemStyle; }
 
-#define MOLEMOLE_UIINLEVELGUIDEITEMCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x182B80A0)
+#define MOLEMOLE_UIINLEVELGUIDEITEMCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19AC8360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelGuideItemContext_TypeDefinitionIndex = 70949;
+	inline static constexpr unsigned int UIInLevelGuideItemContext_TypeDefinitionIndex = 49891;
 
 	class UIInLevelGuideItemContext : public ::MoleMole::UIControllerContextBase
 	{

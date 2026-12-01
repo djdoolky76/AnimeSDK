@@ -1,23 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ADLCDHJKFIO.h"
+#include "unitysdk/JFEPLMJJLPK.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class UISuibianTempleManageDetailPageController; }
 
-#define MOLEMOLE_UISUIBIANTEMPLEMANAGEDETAILPAGECONTROLLER___C__DISPLAYCLASS36_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17176FB0)
-#define MOLEMOLE_UISUIBIANTEMPLEMANAGEDETAILPAGECONTROLLER___C__DISPLAYCLASS36_0__REFRESHINFO_B__2_OFFSET UNITYSDK_OFFSET(0x17176FC0)
-#define MOLEMOLE_UISUIBIANTEMPLEMANAGEDETAILPAGECONTROLLER___C__DISPLAYCLASS36_0__REFRESHINFO_G___REFRESHINFO_0_OFFSET UNITYSDK_OFFSET(0x17177070)
+#define MOLEMOLE_UISUIBIANTEMPLEMANAGEDETAILPAGECONTROLLER___C__DISPLAYCLASS36_0__CTOR_OFFSET UNITYSDK_OFFSET(0x198180F0)
+#define MOLEMOLE_UISUIBIANTEMPLEMANAGEDETAILPAGECONTROLLER___C__DISPLAYCLASS36_0__REFRESHINFO_B__2_OFFSET UNITYSDK_OFFSET(0x19818100)
+#define MOLEMOLE_UISUIBIANTEMPLEMANAGEDETAILPAGECONTROLLER___C__DISPLAYCLASS36_0__REFRESHINFO_G___REFRESHINFO_0_OFFSET UNITYSDK_OFFSET(0x198181B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleManageDetailPageController___c__DisplayClass36_0_TypeDefinitionIndex = 53522;
+	inline static constexpr unsigned int UISuibianTempleManageDetailPageController___c__DisplayClass36_0_TypeDefinitionIndex = 50926;
 
 	class UISuibianTempleManageDetailPageController___c__DisplayClass36_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UISuibianTempleManageDetailPageController* __4__this; // 0x10
-		::ADLCDHJKFIO type; // 0x18
+		::JFEPLMJJLPK type; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -1,0 +1,72 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GPPFIDGEEIJ.h"
+#include "unitysdk/KPDIMOAKGEA_FDKNJACINEL.h"
+
+class FEFNEDMDEKD;
+
+#define KPDIMOAKGEA_FAHPOPGEIJF_OFFSET UNITYSDK_OFFSET(0x17F531E0)
+#define KPDIMOAKGEA_FCLPPMDJIIC_OFFSET UNITYSDK_OFFSET(0x17F530D0)
+#define KPDIMOAKGEA_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x17F53300)
+#define KPDIMOAKGEA_LBBIIDAFMLM_OFFSET UNITYSDK_OFFSET(0x17F52E70)
+#define KPDIMOAKGEA_MACFOPOFLBF_OFFSET UNITYSDK_OFFSET(0x17F53390)
+#define KPDIMOAKGEA_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x17F52D30)
+#define KPDIMOAKGEA_PKBFKEOLKMJ_OFFSET UNITYSDK_OFFSET(0x17F53270)
+#define KPDIMOAKGEA_POLALEFBFPL_OFFSET UNITYSDK_OFFSET(0x17F53110)
+#define KPDIMOAKGEA__CTOR_OFFSET UNITYSDK_OFFSET(0x17F531D0)
+
+inline static constexpr unsigned int KPDIMOAKGEA_TypeDefinitionIndex = 87868;
+
+class KPDIMOAKGEA : public ::GPPFIDGEEIJ
+{
+public:
+	// static const ::System::String* PPFJEIICDGJ; // 0x0
+	::System::Int32 BPCOAAALPDJ; // 0x60
+	::System::Int32 MBDNAKBPEBF; // 0x64
+	::KPDIMOAKGEA_FDKNJACINEL IDNGBENLNPA; // 0x68
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPDIMOAKGEA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPDIMOAKGEA_PJOICDKBJKE_OFFSET))(this);
+	}
+
+	::System::Void LBBIIDAFMLM(::FEFNEDMDEKD* LBAFKCEPDEL)
+	{
+		return ((::System::Void(*)(::PVOID, ::FEFNEDMDEKD*))((::PBYTE)hIl2Cpp + KPDIMOAKGEA_LBBIIDAFMLM_OFFSET))(this, LBAFKCEPDEL);
+	}
+
+	::System::Void FCLPPMDJIIC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPDIMOAKGEA_FCLPPMDJIIC_OFFSET))(this);
+	}
+
+	::System::Void POLALEFBFPL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPDIMOAKGEA_POLALEFBFPL_OFFSET))(this);
+	}
+
+	::System::Void FAHPOPGEIJF(::FEFNEDMDEKD* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::FEFNEDMDEKD*))((::PBYTE)hIl2Cpp + KPDIMOAKGEA_FAHPOPGEIJF_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void PKBFKEOLKMJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPDIMOAKGEA_PKBFKEOLKMJ_OFFSET))(this);
+	}
+
+	::System::Void HLFIANNEPJE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPDIMOAKGEA_HLFIANNEPJE_OFFSET))(this);
+	}
+
+	::System::Void MACFOPOFLBF()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPDIMOAKGEA_MACFOPOFLBF_OFFSET))(this);
+	}
+};

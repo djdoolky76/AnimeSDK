@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define SIRENIX_ODININSPECTOR_EXTENSION_NAPTEXTAREAATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E0A9430)
-#define SIRENIX_ODININSPECTOR_EXTENSION_NAPTEXTAREAATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E0A9420)
+#define SIRENIX_ODININSPECTOR_EXTENSION_NAPTEXTAREAATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F1C79A0)
+#define SIRENIX_ODININSPECTOR_EXTENSION_NAPTEXTAREAATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1C7990)
 
 namespace Sirenix::OdinInspector::Extension
 {
-	inline static constexpr unsigned int NapTextAreaAttribute_TypeDefinitionIndex = 7914;
+	inline static constexpr unsigned int NapTextAreaAttribute_TypeDefinitionIndex = 8569;
 
 	class NapTextAreaAttribute : public ::UnityEngine::PropertyAttribute
 	{
 	public:
-		::System::Int32 maxLines; // 0x10
-		::System::Int32 minLines; // 0x14
+		::System::Int32 minLines; // 0x10
+		::System::Int32 maxLines; // 0x14
 
 		::System::Void _ctor()
 		{

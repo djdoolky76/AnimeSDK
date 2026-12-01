@@ -3,7 +3,7 @@
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalSwitchSceneGroupNode_AnimLength_TypeDefinitionIndex = 41675;
+	inline static constexpr unsigned int GalSwitchSceneGroupNode_AnimLength_TypeDefinitionIndex = 66499;
 
 	enum class GalSwitchSceneGroupNode_AnimLength : ::System::Int32
 	{

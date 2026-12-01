@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int DisableBatchingType_TypeDefinitionIndex = 5394;
+	inline static constexpr unsigned int DisableBatchingType_TypeDefinitionIndex = 5396;
 
 	enum class DisableBatchingType : ::System::Int32
 	{

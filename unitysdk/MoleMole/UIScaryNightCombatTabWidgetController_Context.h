@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class EOLACICGJBD;
+class GBHCMBOFFDL;
 
-#define MOLEMOLE_UISCARYNIGHTCOMBATTABWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17DA15A0)
+#define MOLEMOLE_UISCARYNIGHTCOMBATTABWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17686590)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightCombatTabWidgetController_Context_TypeDefinitionIndex = 78462;
+	inline static constexpr unsigned int UIScaryNightCombatTabWidgetController_Context_TypeDefinitionIndex = 87394;
 
 	class UIScaryNightCombatTabWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::EOLACICGJBD* Avatar; // 0x28
+		::GBHCMBOFFDL* Avatar; // 0x28
 
 		::System::Void _ctor()
 		{

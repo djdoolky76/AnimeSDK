@@ -5,12 +5,12 @@
 
 namespace MoleMole { class ChessEntity; }
 
-#define MOLEMOLE_FLOWCANVAS_GETENTITYRELATIVEPOSITION_INVOKE_OFFSET UNITYSDK_OFFSET(0x10D091A0)
-#define MOLEMOLE_FLOWCANVAS_GETENTITYRELATIVEPOSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x10D09300)
+#define MOLEMOLE_FLOWCANVAS_GETENTITYRELATIVEPOSITION_INVOKE_OFFSET UNITYSDK_OFFSET(0x12A81D30)
+#define MOLEMOLE_FLOWCANVAS_GETENTITYRELATIVEPOSITION__CTOR_OFFSET UNITYSDK_OFFSET(0x12A81E90)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int GetEntityRelativePosition_TypeDefinitionIndex = 69420;
+	inline static constexpr unsigned int GetEntityRelativePosition_TypeDefinitionIndex = 76987;
 
 	class GetEntityRelativePosition
 	{

@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int ICinemachineTargetGroup_TypeDefinitionIndex = 34229;
+	inline static constexpr unsigned int ICinemachineTargetGroup_TypeDefinitionIndex = 35137;
 
 	class ICinemachineTargetGroup
 	{

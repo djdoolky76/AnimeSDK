@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CHESSBOARDCUTSCENEKEYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19B11D30)
+#define MOLEMOLE_CONFIG_CHESSBOARDCUTSCENEKEYCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13335650)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ChessBoardCutSceneKeyConfig_TypeDefinitionIndex = 70152;
+	inline static constexpr unsigned int ChessBoardCutSceneKeyConfig_TypeDefinitionIndex = 48072;
 
 	class ChessBoardCutSceneKeyConfig : public ::System::Object
 	{
 	public:
 		::System::String* MediumSizeCameraShotKey; // 0x10
-		::System::String* LargeSizeCameraShotKey; // 0x18
-		::System::String* NomalSizeCameraShotKey; // 0x20
+		::System::String* NomalSizeCameraShotKey; // 0x18
+		::System::String* LargeSizeCameraShotKey; // 0x20
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int IUITextPopRuntimeHost_TypeDefinitionIndex = 73260;
+	inline static constexpr unsigned int IUITextPopRuntimeHost_TypeDefinitionIndex = 85583;
 
 	class IUITextPopRuntimeHost
 	{

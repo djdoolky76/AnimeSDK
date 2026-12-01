@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace MoleMole::DataStructures::Lists
 {
-	inline static constexpr unsigned int EasySerializeDictionary_3_TypeDefinitionIndex = 28234;
+	inline static constexpr unsigned int EasySerializeDictionary_3_TypeDefinitionIndex = 29238;
 
 	template <typename T1, typename T2, typename T3>
 	class EasySerializeDictionary_3 : public ::System::Object

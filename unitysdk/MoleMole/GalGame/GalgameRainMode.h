@@ -3,13 +3,13 @@
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int GalgameRainMode_TypeDefinitionIndex = 59168;
+	inline static constexpr unsigned int GalgameRainMode_TypeDefinitionIndex = 62195;
 
 	enum class GalgameRainMode : ::System::Int32
 	{
-		None = 0,
-		ForceRain = 2,
 		ForceClear = 3,
 		FollowScene = 1,
+		ForceRain = 2,
+		None = 0,
 	};
 }

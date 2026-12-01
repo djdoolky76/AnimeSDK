@@ -6,7 +6,7 @@ namespace Sirenix::Utilities { class GlobalConfigAttribute; }
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int GlobalConfig_1_TypeDefinitionIndex = 6499;
+	inline static constexpr unsigned int GlobalConfig_1_TypeDefinitionIndex = 6502;
 
 	template <typename T>
 	class GlobalConfig_1 : public ::UnityEngine::ScriptableObject

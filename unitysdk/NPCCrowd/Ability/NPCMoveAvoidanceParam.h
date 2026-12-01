@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_ABILITY_NPCMOVEAVOIDANCEPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0xE0C3820)
+#define NPCCROWD_ABILITY_NPCMOVEAVOIDANCEPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x12A40010)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCMoveAvoidanceParam_TypeDefinitionIndex = 76689;
+	inline static constexpr unsigned int NPCMoveAvoidanceParam_TypeDefinitionIndex = 51347;
 
 	class NPCMoveAvoidanceParam : public ::System::Object
 	{

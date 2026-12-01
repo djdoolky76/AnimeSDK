@@ -4,12 +4,12 @@
 
 namespace DigitalOpus::MB::Core { class ShaderTextureProperty; }
 
-#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPIPELINE___C__DISPLAYCLASS7_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFF8AC0)
-#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPIPELINE___C__DISPLAYCLASS7_1___COLLECTPROPERTYNAMES_B__0_OFFSET UNITYSDK_OFFSET(0x1FFF8AD0)
+#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPIPELINE___C__DISPLAYCLASS7_1__CTOR_OFFSET UNITYSDK_OFFSET(0x21775550)
+#define DIGITALOPUS_MB_CORE_MB3_TEXTURECOMBINERPIPELINE___C__DISPLAYCLASS7_1___COLLECTPROPERTYNAMES_B__0_OFFSET UNITYSDK_OFFSET(0x21775560)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_TextureCombinerPipeline___c__DisplayClass7_1_TypeDefinitionIndex = 96365;
+	inline static constexpr unsigned int MB3_TextureCombinerPipeline___c__DisplayClass7_1_TypeDefinitionIndex = 100411;
 
 	template <typename T>
 	class MB3_TextureCombinerPipeline___c__DisplayClass7_1 : public ::System::Object

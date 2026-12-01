@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IPositionRenderElement_TypeDefinitionIndex = 94956;
+	inline static constexpr unsigned int IPositionRenderElement_TypeDefinitionIndex = 99007;
 
 	class IPositionRenderElement
 	{

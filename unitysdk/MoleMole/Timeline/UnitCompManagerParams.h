@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_UNITCOMPMANAGERPARAMS_IBBLCAOMCKF_OFFSET UNITYSDK_OFFSET(0x18973440)
-#define MOLEMOLE_TIMELINE_UNITCOMPMANAGERPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x18973430)
+#define MOLEMOLE_TIMELINE_UNITCOMPMANAGERPARAMS_IGBJPLONOJB_OFFSET UNITYSDK_OFFSET(0x1477B7D0)
+#define MOLEMOLE_TIMELINE_UNITCOMPMANAGERPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1477B7C0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int UnitCompManagerParams_TypeDefinitionIndex = 39652;
+	inline static constexpr unsigned int UnitCompManagerParams_TypeDefinitionIndex = 83635;
 
 	class UnitCompManagerParams : public ::System::Object
 	{
@@ -25,9 +25,9 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_UNITCOMPMANAGERPARAMS__CTOR_OFFSET))(this);
 		}
 
-		::System::Void IBBLCAOMCKF(::UnityEngine::GameObject* ICPNADIPFKI)
+		::System::Void IGBJPLONOJB(::UnityEngine::GameObject* DPDJEINACPC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_UNITCOMPMANAGERPARAMS_IBBLCAOMCKF_OFFSET))(this, ICPNADIPFKI);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_UNITCOMPMANAGERPARAMS_IGBJPLONOJB_OFFSET))(this, DPDJEINACPC);
 		}
 	};
 }

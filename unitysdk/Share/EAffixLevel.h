@@ -3,13 +3,13 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EAffixLevel_TypeDefinitionIndex = 17645;
+	inline static constexpr unsigned int EAffixLevel_TypeDefinitionIndex = 11473;
 
 	enum class EAffixLevel : ::System::Int16
 	{
-		SSR = 3,
-		SR = 2,
-		R = 1,
 		EnumCount = 4,
+		SR = 2,
+		SSR = 3,
+		R = 1,
 	};
 }

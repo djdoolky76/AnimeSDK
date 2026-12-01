@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_CONFIGSUMMERMAINPAGEGYRO__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7772A0)
+#define MOLEMOLE_CONFIGSUMMERMAINPAGEGYRO__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEB0A30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigSummerMainPageGyro_TypeDefinitionIndex = 39509;
+	inline static constexpr unsigned int ConfigSummerMainPageGyro_TypeDefinitionIndex = 61745;
 
 	class ConfigSummerMainPageGyro : public ::System::Object
 	{

@@ -14,7 +14,7 @@ namespace UnityEngine::UIElements::UIR { class RenderChainCommand; }
 
 namespace UnityEngine::UIElements::UIR
 {
-	inline static constexpr unsigned int RenderChainVEData_TypeDefinitionIndex = 27631;
+	inline static constexpr unsigned int RenderChainVEData_TypeDefinitionIndex = 28525;
 
 	struct alignas(8) RenderChainVEData
 	{

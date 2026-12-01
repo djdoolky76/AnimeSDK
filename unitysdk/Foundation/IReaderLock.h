@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IReaderLock_TypeDefinitionIndex = 8867;
+	inline static constexpr unsigned int IReaderLock_TypeDefinitionIndex = 9026;
 
 	class IReaderLock
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_FOGMASKCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1D2AAE10)
-#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_FOGMASKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2AB2D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_FOGMASKCONFIG_DOLERP_OFFSET UNITYSDK_OFFSET(0x1E772330)
+#define UNITYENGINE_RENDERING_UNIVERSAL_WEATHERSYSTEM_FOGMASKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7727F0)
 
 namespace UnityEngine::Rendering::Universal::WeatherSystem
 {
-	inline static constexpr unsigned int FogMaskConfig_TypeDefinitionIndex = 26985;
+	inline static constexpr unsigned int FogMaskConfig_TypeDefinitionIndex = 27144;
 
 	class FogMaskConfig
 	{

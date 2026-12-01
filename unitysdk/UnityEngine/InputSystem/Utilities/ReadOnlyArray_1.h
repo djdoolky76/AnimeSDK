@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int ReadOnlyArray_1_TypeDefinitionIndex = 32147;
+	inline static constexpr unsigned int ReadOnlyArray_1_TypeDefinitionIndex = 33055;
 
 	template <typename T>
 	struct alignas(8) ReadOnlyArray_1

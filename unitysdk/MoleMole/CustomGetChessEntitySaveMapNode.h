@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_CUSTOMGETCHESSENTITYSAVEMAPNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A06B030)
+#define MOLEMOLE_CUSTOMGETCHESSENTITYSAVEMAPNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x195145F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CustomGetChessEntitySaveMapNode_TypeDefinitionIndex = 39884;
+	inline static constexpr unsigned int CustomGetChessEntitySaveMapNode_TypeDefinitionIndex = 91343;
 
 	class CustomGetChessEntitySaveMapNode
 	{

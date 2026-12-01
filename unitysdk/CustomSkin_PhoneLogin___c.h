@@ -4,22 +4,22 @@
 
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define CUSTOMSKIN_PHONELOGIN___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13E24FC0)
-#define CUSTOMSKIN_PHONELOGIN___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13E25000)
-#define CUSTOMSKIN_PHONELOGIN___C__SETTHIRDENTRY_B__21_0_OFFSET UNITYSDK_OFFSET(0x13E25010)
+#define CUSTOMSKIN_PHONELOGIN___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1AE52A20)
+#define CUSTOMSKIN_PHONELOGIN___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1AE52A60)
+#define CUSTOMSKIN_PHONELOGIN___C__SETTHIRDENTRY_B__21_0_OFFSET UNITYSDK_OFFSET(0x1AE52A70)
 
-inline static constexpr unsigned int CustomSkin_PhoneLogin___c_TypeDefinitionIndex = 71935;
+inline static constexpr unsigned int CustomSkin_PhoneLogin___c_TypeDefinitionIndex = 65645;
 
 class CustomSkin_PhoneLogin___c : public ::System::Object
 {
 public:
-	static ::System::Func_2<::System::Boolean, ::System::Boolean>** StaticGet___9__21_0()
-	{
-		return (::System::Func_2<::System::Boolean, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(CustomSkin_PhoneLogin___c_TypeDefinitionIndex)->GetStaticField(0x4E240);
-	}
 	static ::System::Object** StaticGet___9()
 	{
-		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CustomSkin_PhoneLogin___c_TypeDefinitionIndex)->GetStaticField(0x4E248);
+		return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CustomSkin_PhoneLogin___c_TypeDefinitionIndex)->GetStaticField(0x53DB0);
+	}
+	static ::System::Func_2<::System::Boolean, ::System::Boolean>** StaticGet___9__21_0()
+	{
+		return (::System::Func_2<::System::Boolean, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(CustomSkin_PhoneLogin___c_TypeDefinitionIndex)->GetStaticField(0x53DB8);
 	}
 
 	static ::System::Void _cctor()

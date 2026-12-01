@@ -4,34 +4,34 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/Foundation/AssetRequestHandle.h"
 
-class GIEDOGIBIMC;
+class LKEAENMAAPN;
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_DCMPBIJMDJM_OFFSET UNITYSDK_OFFSET(0x12B49A10)
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_IKMENOAKDFD_OFFSET UNITYSDK_OFFSET(0x12B4A2C0)
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_ILOIJGCLNBL_OFFSET UNITYSDK_OFFSET(0x12B49AE0)
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_JHGGINBEFPK_OFFSET UNITYSDK_OFFSET(0x12B4A020)
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_NBJFMOLDOHK_OFFSET UNITYSDK_OFFSET(0x12B4A2D0)
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_NKLNCMGDCJO_OFFSET UNITYSDK_OFFSET(0x12B49530)
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_OBCMFBAHHGA_OFFSET UNITYSDK_OFFSET(0x12B49F10)
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_PEAFFJIJFMO_OFFSET UNITYSDK_OFFSET(0x12B49F90)
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_PMGBGAHFOOF_OFFSET UNITYSDK_OFFSET(0x12B49A00)
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_RESET_OFFSET UNITYSDK_OFFSET(0x12B49380)
-#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x12B49490)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_ADGJPALMJMK_OFFSET UNITYSDK_OFFSET(0x14EF5C70)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_CHKLNIEDHHP_OFFSET UNITYSDK_OFFSET(0x14EF5300)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_EPLNLJEILPO_OFFSET UNITYSDK_OFFSET(0x14EF60A0)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_GOPCELFBJLH_OFFSET UNITYSDK_OFFSET(0x14EF5320)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_IJPFEMHCBPF_OFFSET UNITYSDK_OFFSET(0x14EF5870)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_JDPOBKBIDAO_OFFSET UNITYSDK_OFFSET(0x14EF5940)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_KLPOHELAAME_OFFSET UNITYSDK_OFFSET(0x14EF5310)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_OKABHLCPOLJ_OFFSET UNITYSDK_OFFSET(0x14EF57F0)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_PPOGDPGGMFM_OFFSET UNITYSDK_OFFSET(0x14EF5BE0)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_RESET_OFFSET UNITYSDK_OFFSET(0x14EF5150)
+#define MOLEMOLE_GROUPCHALLENGECONFIGMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x14EF5260)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GroupChallengeConfigManager_TypeDefinitionIndex = 51486;
+	inline static constexpr unsigned int GroupChallengeConfigManager_TypeDefinitionIndex = 67820;
 
 	class GroupChallengeConfigManager : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::GIEDOGIBIMC*>** StaticGet_DONBLIIMPPI()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::LKEAENMAAPN*>** StaticGet_ODEPILLHHNM()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::GIEDOGIBIMC*>**)Il2CppClass::FromTypeDefinitionIndex(GroupChallengeConfigManager_TypeDefinitionIndex)->GetStaticField(0x46CA0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::LKEAENMAAPN*>**)Il2CppClass::FromTypeDefinitionIndex(GroupChallengeConfigManager_TypeDefinitionIndex)->GetStaticField(0x4E110);
 		}
 
 		static ::System::Void _cctor()
@@ -44,49 +44,49 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_RESET_OFFSET))();
 		}
 
-		static ::System::Boolean NKLNCMGDCJO(::Foundation::AssetPath CJBJONJDOLI, ::Foundation::AssetRequestHandle& FCEIKAIDHPM)
+		static ::System::Boolean CHKLNIEDHHP()
 		{
-			return ((::System::Boolean(*)(::Foundation::AssetPath, ::Foundation::AssetRequestHandle&))((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_NKLNCMGDCJO_OFFSET))(CJBJONJDOLI, FCEIKAIDHPM);
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_CHKLNIEDHHP_OFFSET))();
 		}
 
-		static ::System::String* PMGBGAHFOOF()
+		static ::System::String* KLPOHELAAME()
 		{
-			return ((::System::String*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_PMGBGAHFOOF_OFFSET))();
+			return ((::System::String*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_KLPOHELAAME_OFFSET))();
 		}
 
-		static ::Il2CppArray<::Foundation::AssetPath>* DCMPBIJMDJM()
+		static ::System::Boolean GOPCELFBJLH(::Foundation::AssetPath PNMFOKAHPHG, ::Foundation::AssetRequestHandle& BKEJKCDFKHE)
 		{
-			return ((::Il2CppArray<::Foundation::AssetPath>*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_DCMPBIJMDJM_OFFSET))();
+			return ((::System::Boolean(*)(::Foundation::AssetPath, ::Foundation::AssetRequestHandle&))((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_GOPCELFBJLH_OFFSET))(PNMFOKAHPHG, BKEJKCDFKHE);
 		}
 
-		static ::System::Void ILOIJGCLNBL()
+		static ::Il2CppArray<::Foundation::AssetPath>* OKABHLCPOLJ()
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_ILOIJGCLNBL_OFFSET))();
+			return ((::Il2CppArray<::Foundation::AssetPath>*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_OKABHLCPOLJ_OFFSET))();
 		}
 
-		static ::System::Collections::IEnumerator* PEAFFJIJFMO(::System::Single HBFKHANEEND, ::System::Action_1<::System::Single>* JOLIEKHCGDJ)
+		static ::LKEAENMAAPN* JDPOBKBIDAO(::System::Int32 IAMKHIDIDOB)
 		{
-			return ((::System::Collections::IEnumerator*(*)(::System::Single, ::System::Action_1<::System::Single>*))((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_PEAFFJIJFMO_OFFSET))(HBFKHANEEND, JOLIEKHCGDJ);
+			return ((::LKEAENMAAPN*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_JDPOBKBIDAO_OFFSET))(IAMKHIDIDOB);
 		}
 
-		static ::GIEDOGIBIMC* JHGGINBEFPK(::System::Int32 AEIAFDJOACK)
+		static ::System::Collections::IEnumerator* PPOGDPGGMFM(::System::Single CMAMOLLCAJB, ::System::Action_1<::System::Single>* HACCGEHBGIM)
 		{
-			return ((::GIEDOGIBIMC*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_JHGGINBEFPK_OFFSET))(AEIAFDJOACK);
+			return ((::System::Collections::IEnumerator*(*)(::System::Single, ::System::Action_1<::System::Single>*))((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_PPOGDPGGMFM_OFFSET))(CMAMOLLCAJB, HACCGEHBGIM);
 		}
 
-		static ::System::Boolean IKMENOAKDFD()
+		static ::Il2CppArray<::Foundation::AssetPath>* IJPFEMHCBPF()
 		{
-			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_IKMENOAKDFD_OFFSET))();
+			return ((::Il2CppArray<::Foundation::AssetPath>*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_IJPFEMHCBPF_OFFSET))();
 		}
 
-		static ::System::Boolean NBJFMOLDOHK(::System::Int32 AEIAFDJOACK, ::GIEDOGIBIMC*& DFMKILICPFB)
+		static ::System::Void ADGJPALMJMK()
 		{
-			return ((::System::Boolean(*)(::System::Int32, ::GIEDOGIBIMC*&))((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_NBJFMOLDOHK_OFFSET))(AEIAFDJOACK, DFMKILICPFB);
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_ADGJPALMJMK_OFFSET))();
 		}
 
-		static ::Il2CppArray<::Foundation::AssetPath>* OBCMFBAHHGA()
+		static ::System::Boolean EPLNLJEILPO(::System::Int32 IAMKHIDIDOB, ::LKEAENMAAPN*& HBJOMBHDEDL)
 		{
-			return ((::Il2CppArray<::Foundation::AssetPath>*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_OBCMFBAHHGA_OFFSET))();
+			return ((::System::Boolean(*)(::System::Int32, ::LKEAENMAAPN*&))((::PBYTE)hIl2Cpp + MOLEMOLE_GROUPCHALLENGECONFIGMANAGER_EPLNLJEILPO_OFFSET))(IAMKHIDIDOB, HBJOMBHDEDL);
 		}
 	};
 }

@@ -6,18 +6,18 @@ namespace MiHoYo::SDK { class AccountModel; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS112_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1CAF4640)
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS112_0__GETCOOKIETOKEN_B__0_OFFSET UNITYSDK_OFFSET(0x1CAF4650)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS112_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E11F420)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS112_0__GETCOOKIETOKEN_B__0_OFFSET UNITYSDK_OFFSET(0x1E11F430)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass112_0_TypeDefinitionIndex = 20761;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass112_0_TypeDefinitionIndex = 21355;
 
 	class LoginManager___c__DisplayClass112_0 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::AccountModel* account; // 0x10
-		::System::Action_1<::System::String*>* callback; // 0x18
+		::System::Action_1<::System::String*>* callback; // 0x10
+		::MiHoYo::SDK::AccountModel* account; // 0x18
 
 		::System::Void _ctor()
 		{

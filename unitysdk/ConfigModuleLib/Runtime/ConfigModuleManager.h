@@ -16,22 +16,22 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_CHECKSTEPLOADINGFRAME_OFFSET UNITYSDK_OFFSET(0x1F2CDFB0)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_CLEARPHASEREGISTRATIONS_OFFSET UNITYSDK_OFFSET(0x1F2CD870)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_CREATEMODULEINSTANCE_1_OFFSET UNITYSDK_OFFSET(0x1F2CE900)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_DISPOSEMODULESAFE_OFFSET UNITYSDK_OFFSET(0x1F2CE5B0)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_GETORCREATE_OFFSET UNITYSDK_OFFSET(0x1F2CDDE0)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_GETPHASESCACHE_OFFSET UNITYSDK_OFFSET(0x1F2CD980)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_PRELOADBYPHASEASYNC_OFFSET UNITYSDK_OFFSET(0x1F2CE0A0)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_PRELOADBYPHASE_OFFSET UNITYSDK_OFFSET(0x1F2CDB60)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_RECORDLAZYSYNCLOAD_OFFSET UNITYSDK_OFFSET(0x1F2CD820)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_UNLOADALL_OFFSET UNITYSDK_OFFSET(0x1F2CE6A0)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_UNLOADBYPHASE_OFFSET UNITYSDK_OFFSET(0x1F2CE140)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2CEC00)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_CHECKSTEPLOADINGFRAME_OFFSET UNITYSDK_OFFSET(0x2087BD90)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_CLEARPHASEREGISTRATIONS_OFFSET UNITYSDK_OFFSET(0x2087B410)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_CREATEMODULEINSTANCE_1_OFFSET UNITYSDK_OFFSET(0x2087C860)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_DISPOSEMODULESAFE_OFFSET UNITYSDK_OFFSET(0x2087C440)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_GETORCREATE_OFFSET UNITYSDK_OFFSET(0x2087BBC0)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_GETPHASESCACHE_OFFSET UNITYSDK_OFFSET(0x2087B520)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_PRELOADBYPHASEASYNC_OFFSET UNITYSDK_OFFSET(0x2087BE80)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_PRELOADBYPHASE_OFFSET UNITYSDK_OFFSET(0x2087B700)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_RECORDLAZYSYNCLOAD_OFFSET UNITYSDK_OFFSET(0x2087B3C0)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_UNLOADALL_OFFSET UNITYSDK_OFFSET(0x2087C530)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER_UNLOADBYPHASE_OFFSET UNITYSDK_OFFSET(0x2087BF20)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULEMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x2087CB60)
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int ConfigModuleManager_TypeDefinitionIndex = 8192;
+	inline static constexpr unsigned int ConfigModuleManager_TypeDefinitionIndex = 8499;
 
 	class ConfigModuleManager : public ::System::Object
 	{
@@ -44,53 +44,53 @@ namespace ConfigModuleLib::Runtime
 		{
 			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::ConfigModuleLib::Runtime::ConfigModule*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x6668);
 		}
-		static ::System::Func_1<::System::String*>** StaticGet_LazyLoadLogContextProvider()
-		{
-			return (::System::Func_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x6670);
-		}
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>** StaticGet_PhasesCaches()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x6678);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x6670);
 		}
-		static ::System::Int32* StaticGet_LazyLoadLogMaxFileCount()
+		static ::System::Func_1<::System::String*>** StaticGet_LazyLoadLogContextProvider()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3300);
-		}
-		static ::System::Boolean* StaticGet_UseGameInsConfigModule()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3304);
-		}
-		static ::System::Boolean* StaticGet_LazyLoadLogEnabled()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3305);
-		}
-		static ::System::Boolean* StaticGet_UseGlobalConfigModule()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3306);
-		}
-		static ::System::Boolean* StaticGet_UseConfigModule()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3307);
-		}
-		static ::System::Single* StaticGet_s_stepLoadingWindowBegin()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3308);
-		}
-		static ::System::Single* StaticGet_s_stepLoadingFrameBudget()
-		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x330C);
-		}
-		static ::System::Boolean* StaticGet_EnablePhaseUnload()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3310);
-		}
-		static ::System::Boolean* StaticGet_EnablePhasePreload()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3311);
+			return (::System::Func_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x6678);
 		}
 		static ::System::Boolean* StaticGet_ValidatePhaseAttributeConsistency()
 		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3310);
+		}
+		static ::System::Boolean* StaticGet_UseGameInsConfigModule()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3311);
+		}
+		static ::System::Boolean* StaticGet_EnablePhasePreload()
+		{
 			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3312);
+		}
+		static ::System::Boolean* StaticGet_UseGlobalConfigModule()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3313);
+		}
+		static ::System::Int32* StaticGet_LazyLoadLogMaxFileCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3314);
+		}
+		static ::System::Boolean* StaticGet_UseConfigModule()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3318);
+		}
+		static ::System::Boolean* StaticGet_EnablePhaseUnload()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3319);
+		}
+		static ::System::Boolean* StaticGet_LazyLoadLogEnabled()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x331A);
+		}
+		static ::System::Single* StaticGet_s_stepLoadingFrameBudget()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x331C);
+		}
+		static ::System::Single* StaticGet_s_stepLoadingWindowBegin()
+		{
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(ConfigModuleManager_TypeDefinitionIndex)->GetStaticField(0x3320);
 		}
 
 		static ::System::Void _cctor()

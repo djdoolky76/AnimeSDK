@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class GCDMLDNBPMN;
+class PNHNOOMDHIM;
 
-#define MOLEMOLE_UIRABDEPOSITORYSKILLROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1799C640)
+#define MOLEMOLE_UIRABDEPOSITORYSKILLROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1729CA30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABDepositorySkillRowWidgetController_Context_TypeDefinitionIndex = 45743;
+	inline static constexpr unsigned int UIRABDepositorySkillRowWidgetController_Context_TypeDefinitionIndex = 77364;
 
 	class UIRABDepositorySkillRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::GCDMLDNBPMN* SkillData; // 0x28
+		::PNHNOOMDHIM* SkillData; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/RuntimeTimelineData.h"
 
-#define MOLEMOLE_CHATPLUSTIMELINEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA15DA0)
+#define MOLEMOLE_CHATPLUSTIMELINEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x142B7E30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ChatPlusTimelineData_TypeDefinitionIndex = 92769;
+	inline static constexpr unsigned int ChatPlusTimelineData_TypeDefinitionIndex = 71866;
 
 	class ChatPlusTimelineData : public ::MoleMole::RuntimeTimelineData
 	{

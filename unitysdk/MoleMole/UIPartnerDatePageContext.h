@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIPARTNERDATEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17B94990)
+#define MOLEMOLE_UIPARTNERDATEPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18869AD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPartnerDatePageContext_TypeDefinitionIndex = 56714;
+	inline static constexpr unsigned int UIPartnerDatePageContext_TypeDefinitionIndex = 90923;
 
 	class UIPartnerDatePageContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AuthTicketThirdParty_TypeDefinitionIndex = 19344;
+	inline static constexpr unsigned int AuthTicketThirdParty_TypeDefinitionIndex = 19917;
 
 	enum class AuthTicketThirdParty : ::System::Int32
 	{

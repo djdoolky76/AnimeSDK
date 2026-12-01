@@ -5,12 +5,12 @@
 namespace MoleMole::LevelPerform { class LevelPerformConfig; }
 namespace System { class Action; }
 
-#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x10D25C40)
-#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG___C__DISPLAYCLASS5_0__RELOADFROMFILE_B__0_OFFSET UNITYSDK_OFFSET(0x10D25C50)
+#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12AA2460)
+#define MOLEMOLE_LEVELPERFORM_LEVELPERFORMCONFIG___C__DISPLAYCLASS5_0__RELOADFROMFILE_B__0_OFFSET UNITYSDK_OFFSET(0x12AA2470)
 
 namespace MoleMole::LevelPerform
 {
-	inline static constexpr unsigned int LevelPerformConfig___c__DisplayClass5_0_TypeDefinitionIndex = 44997;
+	inline static constexpr unsigned int LevelPerformConfig___c__DisplayClass5_0_TypeDefinitionIndex = 95242;
 
 	class LevelPerformConfig___c__DisplayClass5_0 : public ::System::Object
 	{

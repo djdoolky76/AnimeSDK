@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int InputStateHistory_RecordHeader__m_StateWithControlIndex_e__FixedBuffer_TypeDefinitionIndex = 32022;
+	inline static constexpr unsigned int InputStateHistory_RecordHeader__m_StateWithControlIndex_e__FixedBuffer_TypeDefinitionIndex = 32930;
 
 	struct alignas(4) InputStateHistory_RecordHeader__m_StateWithControlIndex_e__FixedBuffer
 	{

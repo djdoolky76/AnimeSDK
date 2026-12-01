@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_EXISTFLAG__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA77800)
+#define FOUNDATION_EXISTFLAG__CTOR_OFFSET UNITYSDK_OFFSET(0x20160D00)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ExistFlag_TypeDefinitionIndex = 8343;
+	inline static constexpr unsigned int ExistFlag_TypeDefinitionIndex = 8486;
 
 	class ExistFlag : public ::System::Object
 	{

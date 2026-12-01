@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOHOLLOWBOTTOMNOTIFY_TRYSHOWBOTTOMPANEL_OFFSET UNITYSDK_OFFSET(0x120C3130)
-#define MONOHOLLOWBOTTOMNOTIFY__CTOR_OFFSET UNITYSDK_OFFSET(0x120C3250)
+#define MONOHOLLOWBOTTOMNOTIFY_TRYSHOWBOTTOMPANEL_OFFSET UNITYSDK_OFFSET(0x12DEBE80)
+#define MONOHOLLOWBOTTOMNOTIFY__CTOR_OFFSET UNITYSDK_OFFSET(0x12DEBFA0)
 
-inline static constexpr unsigned int MonoHollowBottomNotify_TypeDefinitionIndex = 64726;
+inline static constexpr unsigned int MonoHollowBottomNotify_TypeDefinitionIndex = 60554;
 
 class MonoHollowBottomNotify : public ::UnityEngine::MonoBehaviour
 {

@@ -12,36 +12,36 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Threading { class Mutex; }
 
-#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_CHECKDEBUGVARIABLES_OFFSET UNITYSDK_OFFSET(0x1E35FDD0)
-#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_CHECKDEBUGVARIABLE_OFFSET UNITYSDK_OFFSET(0x1E3602F0)
-#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_GET_ENABLE_OFFSET UNITYSDK_OFFSET(0x1E3602D0)
-#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_REMOVEASSETS_OFFSET UNITYSDK_OFFSET(0x1E35FFC0)
-#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_RESET_OFFSET UNITYSDK_OFFSET(0x1E35DA90)
-#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_SET_ENABLE_OFFSET UNITYSDK_OFFSET(0x1E3602E0)
-#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_UPDATE_OFFSET UNITYSDK_OFFSET(0x1E35DC70)
-#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E35D8D0)
+#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_CHECKDEBUGVARIABLES_OFFSET UNITYSDK_OFFSET(0x1F762AE0)
+#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_CHECKDEBUGVARIABLE_OFFSET UNITYSDK_OFFSET(0x1F763000)
+#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_GET_ENABLE_OFFSET UNITYSDK_OFFSET(0x1F762FE0)
+#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_REMOVEASSETS_OFFSET UNITYSDK_OFFSET(0x1F762CD0)
+#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_RESET_OFFSET UNITYSDK_OFFSET(0x1F7607A0)
+#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_SET_ENABLE_OFFSET UNITYSDK_OFFSET(0x1F762FF0)
+#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA_UPDATE_OFFSET UNITYSDK_OFFSET(0x1F760980)
+#define TESTLYRASECTORLOADER_CLIPMAPLOADERDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7605E0)
 
-inline static constexpr unsigned int TestLyraSectorLoader_ClipmapLoaderData_TypeDefinitionIndex = 27098;
+inline static constexpr unsigned int TestLyraSectorLoader_ClipmapLoaderData_TypeDefinitionIndex = 28179;
 
 class TestLyraSectorLoader_ClipmapLoaderData : public ::System::Object
 {
 public:
-	::System::Collections::Generic::Dictionary_2<::LyraSector::LyraSectorCoord, ::LyraSector::LyraPackedAsset*>* m_LoadedPackedAssets; // 0x10
+	::System::Threading::Mutex* m_Mutex; // 0x10
 	::System::Collections::Generic::List_1<::LyraSector::LyraSectorCoord>* m_UnloadCoords; // 0x18
-	::System::Collections::Generic::HashSet_1<::LyraSector::LyraSectorCoord>* m_LoadedCoords; // 0x20
+	::Il2CppArray<::LyraSector::LyraSectorCoord>* m_CachedLoadedCoordsArray; // 0x20
 	::System::String* m_SectorSceneVoxelAssetPathFormat; // 0x28
 	::TestLyraSectorLoader* m_LyraLoader; // 0x30
 	::System::String* m_SsectorDistanceFieldAssetPathFormat; // 0x38
-	::Il2CppArray<::LyraSector::LyraSectorCoord>* m_CachedLoadedCoordsArray; // 0x40
-	::System::Threading::Mutex* m_Mutex; // 0x48
-	::System::Int32 m_ForceFullUpdateID; // 0x50
-	::System::Int32 m_VisualizeMode; // 0x54
-	::System::Boolean m_Enabled; // 0x58
-	::System::Boolean m_CachedLoadedCoordsArrayDirty; // 0x59
-	::System::Boolean m_IsForDistanceField; // 0x5A
-	::System::Boolean m_ForceFullUpdate; // 0x5B
-	::System::Boolean m_EnableDebugView; // 0x5C
+	::System::Collections::Generic::Dictionary_2<::LyraSector::LyraSectorCoord, ::LyraSector::LyraPackedAsset*>* m_LoadedPackedAssets; // 0x40
+	::System::Collections::Generic::HashSet_1<::LyraSector::LyraSectorCoord>* m_LoadedCoords; // 0x48
+	::System::Boolean m_EnableDebugView; // 0x50
+	::System::Boolean m_CachedLoadedCoordsArrayDirty; // 0x51
+	::System::Boolean m_ForceFullUpdate; // 0x52
+	::System::Boolean m_IsForDistanceField; // 0x53
+	::System::Boolean m_Enabled; // 0x54
 	::System::Byte _padding0[0x3];
+	::System::Int32 m_VisualizeMode; // 0x58
+	::System::Int32 m_ForceFullUpdateID; // 0x5C
 	::System::Int32 m_VisualizeModeID; // 0x60
 
 	::System::Void _ctor(::System::String* lyraAssetDir, ::System::Boolean isForDistanceField, ::TestLyraSectorLoader* lyraLoader)

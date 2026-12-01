@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class LFDLJMGBHAD;
+class GCOMJPIIHKM;
 
-#define MOLEMOLE_UIRABENEMYROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x16779590)
+#define MOLEMOLE_UIRABENEMYROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1898C360)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABEnemyRowWidgetController_Data_TypeDefinitionIndex = 81955;
+	inline static constexpr unsigned int UIRABEnemyRowWidgetController_Data_TypeDefinitionIndex = 72271;
 
 	class UIRABEnemyRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::LFDLJMGBHAD* bindData; // 0x10
+		::GCOMJPIIHKM* bindData; // 0x10
 
 		::System::Void _ctor()
 		{

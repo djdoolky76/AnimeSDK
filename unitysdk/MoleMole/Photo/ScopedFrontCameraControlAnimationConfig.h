@@ -5,11 +5,11 @@
 namespace MoleMole::Photo { class FrontCameraAnimationGraphConfig; }
 namespace MoleMole::Photo { class ReferenceSkeletonConfig; }
 
-#define MOLEMOLE_PHOTO_SCOPEDFRONTCAMERACONTROLANIMATIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14B14E80)
+#define MOLEMOLE_PHOTO_SCOPEDFRONTCAMERACONTROLANIMATIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13D3B210)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int ScopedFrontCameraControlAnimationConfig_TypeDefinitionIndex = 62513;
+	inline static constexpr unsigned int ScopedFrontCameraControlAnimationConfig_TypeDefinitionIndex = 68470;
 
 	class ScopedFrontCameraControlAnimationConfig : public ::System::Object
 	{

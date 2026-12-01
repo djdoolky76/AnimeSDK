@@ -11,25 +11,25 @@ namespace UnityEngine::Rendering { class CommandBuffer; }
 namespace UnityEngine::Rendering::Universal { class NapCapture; }
 namespace UnityEngine::Rendering::Universal { class UniversalAdditionalCameraData; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE___C__DISPLAYCLASS3_0__CAPTURE_B__0_OFFSET UNITYSDK_OFFSET(0x1E8EFAD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EFAC0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE___C__DISPLAYCLASS3_0__CAPTURE_B__0_OFFSET UNITYSDK_OFFSET(0x1FFC98B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCAPTURE___C__DISPLAYCLASS3_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFC98A0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapCapture___c__DisplayClass3_0_TypeDefinitionIndex = 26174;
+	inline static constexpr unsigned int NapCapture___c__DisplayClass3_0_TypeDefinitionIndex = 27504;
 
 	class NapCapture___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::Rendering::Universal::NapCapture* __4__this; // 0x10
-		::UnityEngine::Rendering::Universal::UniversalAdditionalCameraData* cameraData; // 0x18
-		::UnityEngine::Rendering::Universal::NapCapture_CaptureData captureData; // 0x20
-		::System::Action* finishedAction; // 0x38
-		::System::Int32 downSample; // 0x40
-		::System::Boolean srgb; // 0x44
+		::System::Action* finishedAction; // 0x10
+		::UnityEngine::Rendering::Universal::NapCapture* __4__this; // 0x18
+		::UnityEngine::Rendering::Universal::UniversalAdditionalCameraData* cameraData; // 0x20
+		::UnityEngine::Rendering::Universal::NapCapture_CaptureData captureData; // 0x28
+		::System::Single blurRadius; // 0x40
+		::System::Int32 downSample; // 0x44
+		::System::Boolean srgb; // 0x48
 		::System::Byte _padding0[0x3];
-		::System::Int32 propertyID; // 0x48
-		::System::Single blurRadius; // 0x4C
+		::System::Int32 propertyID; // 0x4C
 
 		::System::Void _ctor()
 		{

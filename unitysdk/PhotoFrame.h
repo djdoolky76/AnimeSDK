@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/CAIMBOBMNGA.h"
+#include "unitysdk/MIOFBEBFGPD.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/System/ValueTuple_2.h"
@@ -8,11 +8,11 @@
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::UI { class RawImage; }
 
-#define PHOTOFRAME_CALTEXTURESIZEINPHOTOIMAGE_OFFSET UNITYSDK_OFFSET(0x1D1FC8D0)
-#define PHOTOFRAME_GETPHOTOCANVASSIZE_OFFSET UNITYSDK_OFFSET(0x1D1FBE10)
-#define PHOTOFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1FC980)
+#define PHOTOFRAME_CALTEXTURESIZEINPHOTOIMAGE_OFFSET UNITYSDK_OFFSET(0x1D0E7370)
+#define PHOTOFRAME_GETPHOTOCANVASSIZE_OFFSET UNITYSDK_OFFSET(0x1D0E68B0)
+#define PHOTOFRAME__CTOR_OFFSET UNITYSDK_OFFSET(0x1D0E7420)
 
-inline static constexpr unsigned int PhotoFrame_TypeDefinitionIndex = 78160;
+inline static constexpr unsigned int PhotoFrame_TypeDefinitionIndex = 79926;
 
 class PhotoFrame : public ::UnityEngine::MonoBehaviour
 {
@@ -23,7 +23,7 @@ public:
 	::UnityEngine::RectTransform* PhotoOuterEdgeCustomSize; // 0x30
 	::UnityEngine::RectTransform* FrameOuterBackRoot; // 0x38
 	::UnityEngine::RectTransform* FrameOuterFrontRoot; // 0x40
-	::CAIMBOBMNGA SaveMode; // 0x48
+	::MIOFBEBFGPD SaveMode; // 0x48
 	::UnityEngine::Vector2 m_RenderCanvasSize; // 0x4C
 
 	::System::Void _ctor()

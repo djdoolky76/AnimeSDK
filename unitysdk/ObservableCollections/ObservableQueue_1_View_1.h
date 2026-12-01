@@ -13,7 +13,7 @@ namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ObservableQueue_1_View_1_TypeDefinitionIndex = 28076;
+	inline static constexpr unsigned int ObservableQueue_1_View_1_TypeDefinitionIndex = 29135;
 
 	template <typename T>
 	class ObservableQueue_1_View_1 : public ::System::Object

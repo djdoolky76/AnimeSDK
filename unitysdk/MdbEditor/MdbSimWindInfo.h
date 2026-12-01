@@ -5,7 +5,7 @@
 
 namespace MdbEditor
 {
-	inline static constexpr unsigned int MdbSimWindInfo_TypeDefinitionIndex = 96775;
+	inline static constexpr unsigned int MdbSimWindInfo_TypeDefinitionIndex = 100787;
 
 	struct alignas(4) MdbSimWindInfo
 	{

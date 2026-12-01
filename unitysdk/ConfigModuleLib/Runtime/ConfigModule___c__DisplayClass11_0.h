@@ -5,18 +5,18 @@
 namespace ConfigModuleLib::Runtime { class PreloadOp; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULE___C__DISPLAYCLASS11_0__CREATEPRELOADOP_B__0_OFFSET UNITYSDK_OFFSET(0x1F3E9E70)
-#define CONFIGMODULELIB_RUNTIME_CONFIGMODULE___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E9E60)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULE___C__DISPLAYCLASS11_0__CREATEPRELOADOP_B__0_OFFSET UNITYSDK_OFFSET(0x20A02920)
+#define CONFIGMODULELIB_RUNTIME_CONFIGMODULE___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20A02910)
 
 namespace ConfigModuleLib::Runtime
 {
-	inline static constexpr unsigned int ConfigModule___c__DisplayClass11_0_TypeDefinitionIndex = 7997;
+	inline static constexpr unsigned int ConfigModule___c__DisplayClass11_0_TypeDefinitionIndex = 8031;
 
 	class ConfigModule___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::ConfigModuleLib::Runtime::PreloadOp* op; // 0x10
-		::System::Func_2<::ConfigModuleLib::Runtime::PreloadOp*, ::System::Boolean>* onResolved; // 0x18
+		::System::Func_2<::ConfigModuleLib::Runtime::PreloadOp*, ::System::Boolean>* onResolved; // 0x10
+		::ConfigModuleLib::Runtime::PreloadOp* op; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -6,21 +6,21 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_PLAYSUMMERSHOOTINGCLOSINGAUDIO_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x130D8A40)
-#define MOLEMOLE_FLOWCANVAS_NODES_PLAYSUMMERSHOOTINGCLOSINGAUDIO_START_OFFSET UNITYSDK_OFFSET(0x130D8B00)
-#define MOLEMOLE_FLOWCANVAS_NODES_PLAYSUMMERSHOOTINGCLOSINGAUDIO__CCTOR_OFFSET UNITYSDK_OFFSET(0x130D8E20)
-#define MOLEMOLE_FLOWCANVAS_NODES_PLAYSUMMERSHOOTINGCLOSINGAUDIO__CTOR_OFFSET UNITYSDK_OFFSET(0x130D8DE0)
+#define MOLEMOLE_FLOWCANVAS_NODES_PLAYSUMMERSHOOTINGCLOSINGAUDIO_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1C2E5970)
+#define MOLEMOLE_FLOWCANVAS_NODES_PLAYSUMMERSHOOTINGCLOSINGAUDIO_START_OFFSET UNITYSDK_OFFSET(0x1C2E5A30)
+#define MOLEMOLE_FLOWCANVAS_NODES_PLAYSUMMERSHOOTINGCLOSINGAUDIO__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C2E5D50)
+#define MOLEMOLE_FLOWCANVAS_NODES_PLAYSUMMERSHOOTINGCLOSINGAUDIO__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2E5D10)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int PlaySummerShootingClosingAudio_TypeDefinitionIndex = 67459;
+	inline static constexpr unsigned int PlaySummerShootingClosingAudio_TypeDefinitionIndex = 74590;
 
 	class PlaySummerShootingClosingAudio : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_Event()
 		{
-			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(PlaySummerShootingClosingAudio_TypeDefinitionIndex)->GetStaticField(0x34A00);
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(PlaySummerShootingClosingAudio_TypeDefinitionIndex)->GetStaticField(0x37020);
 		}
 		::FlowCanvas::FlowOutput* _out; // 0xA8
 

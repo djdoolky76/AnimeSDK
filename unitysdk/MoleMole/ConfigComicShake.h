@@ -6,11 +6,11 @@ namespace MoleMole { class ConfigComicShakeData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGCOMICSHAKE__CTOR_OFFSET UNITYSDK_OFFSET(0x19268290)
+#define MOLEMOLE_CONFIGCOMICSHAKE__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC52150)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigComicShake_TypeDefinitionIndex = 91513;
+	inline static constexpr unsigned int ConfigComicShake_TypeDefinitionIndex = 39264;
 
 	class ConfigComicShake : public ::Foundation::MihoyoSerializedScriptableObject
 	{

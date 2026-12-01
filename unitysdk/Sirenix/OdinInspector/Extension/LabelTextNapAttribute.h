@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_EXTENSION_LABELTEXTNAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA31650)
+#define SIRENIX_ODININSPECTOR_EXTENSION_LABELTEXTNAPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF48FA0)
 
 namespace Sirenix::OdinInspector::Extension
 {
-	inline static constexpr unsigned int LabelTextNapAttribute_TypeDefinitionIndex = 8298;
+	inline static constexpr unsigned int LabelTextNapAttribute_TypeDefinitionIndex = 8729;
 
 	class LabelTextNapAttribute : public ::System::Attribute
 	{

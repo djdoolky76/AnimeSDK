@@ -6,7 +6,7 @@ namespace SQLite { template <typename T> class TableQuery_1; }
 
 namespace SQLite
 {
-	inline static constexpr unsigned int AsyncTableQuery_1_TypeDefinitionIndex = 37141;
+	inline static constexpr unsigned int AsyncTableQuery_1_TypeDefinitionIndex = 38059;
 
 	template <typename T>
 	class AsyncTableQuery_1 : public ::System::Object

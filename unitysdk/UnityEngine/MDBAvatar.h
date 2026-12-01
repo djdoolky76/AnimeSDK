@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Object.h"
 
-#define UNITYENGINE_MDBAVATAR_INTERNAL_CREATEMDBAVATAR_OFFSET UNITYSDK_OFFSET(0x200602D0)
-#define UNITYENGINE_MDBAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x20060270)
+#define UNITYENGINE_MDBAVATAR_INTERNAL_CREATEMDBAVATAR_OFFSET UNITYSDK_OFFSET(0x217DA760)
+#define UNITYENGINE_MDBAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x217DA700)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MDBAvatar_TypeDefinitionIndex = 6658;
+	inline static constexpr unsigned int MDBAvatar_TypeDefinitionIndex = 6661;
 
 	class MDBAvatar : public ::UnityEngine::Object
 	{

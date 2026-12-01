@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define OSCILLATOR_START_OFFSET UNITYSDK_OFFSET(0x16F98D70)
-#define OSCILLATOR_UPDATE_OFFSET UNITYSDK_OFFSET(0x16F98E00)
-#define OSCILLATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x16F98F50)
+#define OSCILLATOR_START_OFFSET UNITYSDK_OFFSET(0x17B60810)
+#define OSCILLATOR_UPDATE_OFFSET UNITYSDK_OFFSET(0x17B608A0)
+#define OSCILLATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x17B609F0)
 
-inline static constexpr unsigned int Oscillator_TypeDefinitionIndex = 89287;
+inline static constexpr unsigned int Oscillator_TypeDefinitionIndex = 78530;
 
 class Oscillator : public ::UnityEngine::MonoBehaviour
 {

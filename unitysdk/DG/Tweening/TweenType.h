@@ -3,7 +3,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int TweenType_TypeDefinitionIndex = 27977;
+	inline static constexpr unsigned int TweenType_TypeDefinitionIndex = 28873;
 
 	enum class TweenType : ::System::Int32
 	{

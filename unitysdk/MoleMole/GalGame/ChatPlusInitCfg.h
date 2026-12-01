@@ -3,7 +3,7 @@
 #include "unitysdk/ProtoScript/ModTimeType.h"
 #include "unitysdk/ProtoScript/TimePeriodType.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/KMEBHGEGMLM.h"
+#include "unitysdk/IGCGCOKCKNJ.h"
 
 namespace MoleMole::GalGame { class DynamicObjectModifyActiveCfg; }
 namespace MoleMole::GalGame { class LookIKCfg; }
@@ -15,12 +15,12 @@ namespace MoleMole::GalGame { class TimelinePair; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_GALGAME_CHATPLUSINITCFG_CREATTIMECFG_OFFSET UNITYSDK_OFFSET(0x124621A0)
-#define MOLEMOLE_GALGAME_CHATPLUSINITCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x12462220)
+#define MOLEMOLE_GALGAME_CHATPLUSINITCFG_CREATTIMECFG_OFFSET UNITYSDK_OFFSET(0x147DA420)
+#define MOLEMOLE_GALGAME_CHATPLUSINITCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x147DA4A0)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int ChatPlusInitCfg_TypeDefinitionIndex = 86618;
+	inline static constexpr unsigned int ChatPlusInitCfg_TypeDefinitionIndex = 97030;
 
 	class ChatPlusInitCfg : public ::System::Object
 	{
@@ -59,9 +59,9 @@ namespace MoleMole::GalGame
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_CHATPLUSINITCFG__CTOR_OFFSET))(this);
 		}
 
-		::KMEBHGEGMLM CreatTimeCfg()
+		::IGCGCOKCKNJ CreatTimeCfg()
 		{
-			return ((::KMEBHGEGMLM(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_CHATPLUSINITCFG_CREATTIMECFG_OFFSET))(this);
+			return ((::IGCGCOKCKNJ(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAME_CHATPLUSINITCFG_CREATTIMECFG_OFFSET))(this);
 		}
 	};
 }

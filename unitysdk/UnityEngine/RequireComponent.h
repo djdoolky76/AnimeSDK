@@ -4,19 +4,19 @@
 
 namespace System { class Type; }
 
-#define UNITYENGINE_REQUIRECOMPONENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EC9C400)
-#define UNITYENGINE_REQUIRECOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9C3F0)
+#define UNITYENGINE_REQUIRECOMPONENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x202E65A0)
+#define UNITYENGINE_REQUIRECOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x202E6590)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RequireComponent_TypeDefinitionIndex = 5328;
+	inline static constexpr unsigned int RequireComponent_TypeDefinitionIndex = 5329;
 
 	class RequireComponent : public ::System::Attribute
 	{
 	public:
-		::System::Type* m_Type1; // 0x10
-		::System::Type* m_Type2; // 0x18
-		::System::Type* m_Type0; // 0x20
+		::System::Type* m_Type2; // 0x10
+		::System::Type* m_Type0; // 0x18
+		::System::Type* m_Type1; // 0x20
 
 		::System::Void _ctor(::System::Type* requiredComponent)
 		{

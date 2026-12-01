@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_ONPASTECALLBACKATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB81130)
+#define SIRENIX_ODININSPECTOR_ONPASTECALLBACKATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DA830)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int OnPasteCallbackAttribute_TypeDefinitionIndex = 7346;
+	inline static constexpr unsigned int OnPasteCallbackAttribute_TypeDefinitionIndex = 7351;
 
 	class OnPasteCallbackAttribute : public ::System::Attribute
 	{

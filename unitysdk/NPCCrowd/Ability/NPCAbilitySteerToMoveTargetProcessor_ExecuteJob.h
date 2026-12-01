@@ -10,11 +10,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ABILITY_NPCABILITYSTEERTOMOVETARGETPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6089C0)
+#define NPCCROWD_ABILITY_NPCABILITYSTEERTOMOVETARGETPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x648A80)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilitySteerToMoveTargetProcessor_ExecuteJob_TypeDefinitionIndex = 61468;
+	inline static constexpr unsigned int NPCAbilitySteerToMoveTargetProcessor_ExecuteJob_TypeDefinitionIndex = 67842;
 
 	struct alignas(8) NPCAbilitySteerToMoveTargetProcessor_ExecuteJob
 	{

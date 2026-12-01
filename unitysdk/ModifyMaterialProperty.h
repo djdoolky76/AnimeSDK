@@ -4,9 +4,9 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MODIFYMATERIALPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1C5A1F60)
+#define MODIFYMATERIALPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x142A2260)
 
-inline static constexpr unsigned int ModifyMaterialProperty_TypeDefinitionIndex = 44853;
+inline static constexpr unsigned int ModifyMaterialProperty_TypeDefinitionIndex = 95847;
 
 class ModifyMaterialProperty : public ::System::Object
 {

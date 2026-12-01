@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ContentSizeFitter_FitMode_TypeDefinitionIndex = 18395;
+	inline static constexpr unsigned int ContentSizeFitter_FitMode_TypeDefinitionIndex = 18967;
 
 	enum class ContentSizeFitter_FitMode : ::System::Int32
 	{

@@ -1,27 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/AIAGIBGBIKO.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
-#include "unitysdk/PABFMPEAHNM.h"
 
-class FDMFHPAJENA;
-class JKFDIFGCMEF;
+class BHNDDGJLEMK;
+class JAGCIAAIABI;
 
-#define MOLEMOLE_UIGENERALROLESELECTLISTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1759FBB0)
+#define MOLEMOLE_UIGENERALROLESELECTLISTWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187E1C10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralRoleSelectListWidgetController_Context_TypeDefinitionIndex = 43932;
+	inline static constexpr unsigned int UIGeneralRoleSelectListWidgetController_Context_TypeDefinitionIndex = 95384;
 
 	class UIGeneralRoleSelectListWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::FDMFHPAJENA* DataSource; // 0x28
-		::JKFDIFGCMEF* TeamRowContext; // 0x30
+		::BHNDDGJLEMK* TeamRowContext; // 0x28
+		::JAGCIAAIABI* DataSource; // 0x30
 		::System::Boolean ShowPreset; // 0x38
-		::System::Boolean EnableSpecial; // 0x39
-		::System::Boolean ShowBuddy; // 0x3A
+		::System::Boolean ShowBuddy; // 0x39
+		::System::Boolean EnableSpecial; // 0x3A
 		::System::Byte _padding0[0x1];
-		::PABFMPEAHNM InitialMode; // 0x3C
+		::AIAGIBGBIKO InitialMode; // 0x3C
 
 		::System::Void _ctor()
 		{

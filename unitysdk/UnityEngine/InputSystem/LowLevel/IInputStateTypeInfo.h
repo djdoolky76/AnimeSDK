@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int IInputStateTypeInfo_TypeDefinitionIndex = 32012;
+	inline static constexpr unsigned int IInputStateTypeInfo_TypeDefinitionIndex = 32920;
 
 	class IInputStateTypeInfo
 	{

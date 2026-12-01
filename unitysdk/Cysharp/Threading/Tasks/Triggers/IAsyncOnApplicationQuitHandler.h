@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnApplicationQuitHandler_TypeDefinitionIndex = 31403;
+	inline static constexpr unsigned int IAsyncOnApplicationQuitHandler_TypeDefinitionIndex = 32311;
 
 	class IAsyncOnApplicationQuitHandler
 	{

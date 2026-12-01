@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class BLCIDFMMHIL;
+class KHCMGKKBMNH;
 namespace System { class String; }
 
 namespace Foundation::ViewObject::Structures
 {
-	inline static constexpr unsigned int FAgentInteractionArgs_TypeDefinitionIndex = 78864;
+	inline static constexpr unsigned int FAgentInteractionArgs_TypeDefinitionIndex = 52165;
 
 	struct alignas(8) FAgentInteractionArgs
 	{
@@ -18,6 +18,6 @@ namespace Foundation::ViewObject::Structures
 		::System::Single RequiredInputHoldTime; // 0x24
 		::System::Single CurrentInputHoldTime; // 0x28
 		::System::Byte _padding0[0x4];
-		::BLCIDFMMHIL* Instance; // 0x30
+		::KHCMGKKBMNH* Instance; // 0x30
 	};
 }

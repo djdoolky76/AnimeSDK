@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_PHASESECTION_LOSSFUNCTIONRESULT_UPDATE_OFFSET UNITYSDK_OFFSET(0x594C20)
+#define NPCCROWD_ANIMATION_PHASESECTION_LOSSFUNCTIONRESULT_UPDATE_OFFSET UNITYSDK_OFFSET(0x5ECF10)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int PhaseSection_LossFunctionResult_TypeDefinitionIndex = 89754;
+	inline static constexpr unsigned int PhaseSection_LossFunctionResult_TypeDefinitionIndex = 41495;
 
 	struct alignas(4) PhaseSection_LossFunctionResult
 	{

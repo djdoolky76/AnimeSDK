@@ -8,7 +8,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int InteractionRangeParam_1_TypeDefinitionIndex = 54487;
+	inline static constexpr unsigned int InteractionRangeParam_1_TypeDefinitionIndex = 68716;
 
 	template <typename T>
 	class InteractionRangeParam_1 : public ::System::Object

@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int ICameraSequenceContextVariableExporter_TypeDefinitionIndex = 36604;
+	inline static constexpr unsigned int ICameraSequenceContextVariableExporter_TypeDefinitionIndex = 37522;
 
 	class ICameraSequenceContextVariableExporter
 	{

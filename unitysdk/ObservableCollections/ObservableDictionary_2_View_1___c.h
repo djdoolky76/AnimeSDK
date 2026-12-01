@@ -7,7 +7,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ObservableDictionary_2_View_1___c_TypeDefinitionIndex = 28089;
+	inline static constexpr unsigned int ObservableDictionary_2_View_1___c_TypeDefinitionIndex = 29210;
 
 	template <typename T1, typename T2>
 	class ObservableDictionary_2_View_1___c : public ::System::Object

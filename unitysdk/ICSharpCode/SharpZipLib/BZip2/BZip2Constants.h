@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ICSHARPCODE_SHARPZIPLIB_BZIP2_BZIP2CONSTANTS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF730F0)
-#define ICSHARPCODE_SHARPZIPLIB_BZIP2_BZIP2CONSTANTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF730E0)
+#define ICSHARPCODE_SHARPZIPLIB_BZIP2_BZIP2CONSTANTS__CCTOR_OFFSET UNITYSDK_OFFSET(0x216E8020)
+#define ICSHARPCODE_SHARPZIPLIB_BZIP2_BZIP2CONSTANTS__CTOR_OFFSET UNITYSDK_OFFSET(0x216E8010)
 
 namespace ICSharpCode::SharpZipLib::BZip2
 {
-	inline static constexpr unsigned int BZip2Constants_TypeDefinitionIndex = 6776;
+	inline static constexpr unsigned int BZip2Constants_TypeDefinitionIndex = 6779;
 
 	class BZip2Constants : public ::System::Object
 	{

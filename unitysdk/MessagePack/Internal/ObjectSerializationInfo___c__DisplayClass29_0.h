@@ -6,13 +6,13 @@ namespace MessagePack::Internal { class ObjectSerializationInfo_EmittableMember;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Reflection { class ConstructorInfo; }
 
-#define MESSAGEPACK_INTERNAL_OBJECTSERIALIZATIONINFO___C__DISPLAYCLASS29_0__CREATEORNULL_B__11_OFFSET UNITYSDK_OFFSET(0x1DEA4C40)
-#define MESSAGEPACK_INTERNAL_OBJECTSERIALIZATIONINFO___C__DISPLAYCLASS29_0__CREATEORNULL_B__1_OFFSET UNITYSDK_OFFSET(0x1DEA4BE0)
-#define MESSAGEPACK_INTERNAL_OBJECTSERIALIZATIONINFO___C__DISPLAYCLASS29_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1DEA49A0)
+#define MESSAGEPACK_INTERNAL_OBJECTSERIALIZATIONINFO___C__DISPLAYCLASS29_0__CREATEORNULL_B__11_OFFSET UNITYSDK_OFFSET(0x1F4F2140)
+#define MESSAGEPACK_INTERNAL_OBJECTSERIALIZATIONINFO___C__DISPLAYCLASS29_0__CREATEORNULL_B__1_OFFSET UNITYSDK_OFFSET(0x1F4F20E0)
+#define MESSAGEPACK_INTERNAL_OBJECTSERIALIZATIONINFO___C__DISPLAYCLASS29_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4F1EA0)
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int ObjectSerializationInfo___c__DisplayClass29_0_TypeDefinitionIndex = 29167;
+	inline static constexpr unsigned int ObjectSerializationInfo___c__DisplayClass29_0_TypeDefinitionIndex = 31298;
 
 	class ObjectSerializationInfo___c__DisplayClass29_0 : public ::System::Object
 	{

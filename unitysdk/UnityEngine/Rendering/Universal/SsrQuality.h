@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SsrQuality_TypeDefinitionIndex = 27166;
+	inline static constexpr unsigned int SsrQuality_TypeDefinitionIndex = 28119;
 
 	enum class SsrQuality : ::System::Int32
 	{

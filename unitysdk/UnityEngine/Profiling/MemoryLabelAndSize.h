@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Profiling
 {
-	inline static constexpr unsigned int MemoryLabelAndSize_TypeDefinitionIndex = 5437;
+	inline static constexpr unsigned int MemoryLabelAndSize_TypeDefinitionIndex = 5440;
 
 	struct alignas(4) MemoryLabelAndSize
 	{

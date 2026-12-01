@@ -11,21 +11,21 @@ namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 namespace UnityEngine::Rendering::Universal { class VolumetricCloudConfig; }
 
-#define VOLUMETRICCLOUDPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1D1AAA90)
-#define VOLUMETRICCLOUDPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1D1AAE40)
-#define VOLUMETRICCLOUDPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1D1AA860)
-#define VOLUMETRICCLOUDPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1AA740)
-#define VOLUMETRICCLOUDPASS___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1D1AAE90)
+#define VOLUMETRICCLOUDPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E80F1D0)
+#define VOLUMETRICCLOUDPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1E80F580)
+#define VOLUMETRICCLOUDPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1E80EFA0)
+#define VOLUMETRICCLOUDPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E80EE80)
+#define VOLUMETRICCLOUDPASS___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1E80F5D0)
 
-inline static constexpr unsigned int VolumetricCloudPass_TypeDefinitionIndex = 27378;
+inline static constexpr unsigned int VolumetricCloudPass_TypeDefinitionIndex = 27789;
 
 class VolumetricCloudPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 {
 public:
 	// static const ::System::String* k_ProfilerTag; // 0x0
-	::UnityEngine::ComputeShader* m_CloudCompute; // 0xA8
-	::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_Sampler; // 0xB0
-	::UnityEngine::Rendering::Universal::VolumetricCloudConfig* m_VolumetricCloudConfig; // 0xB8
+	::UnityEngine::Rendering::Universal::VolumetricCloudConfig* m_VolumetricCloudConfig; // 0xA8
+	::UnityEngine::ComputeShader* m_CloudCompute; // 0xB0
+	::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_Sampler; // 0xB8
 	::System::Boolean m_NeedDrawVolumetricCloud; // 0xC0
 	::System::Boolean m_NeedDrawVolumetricMist; // 0xC1
 

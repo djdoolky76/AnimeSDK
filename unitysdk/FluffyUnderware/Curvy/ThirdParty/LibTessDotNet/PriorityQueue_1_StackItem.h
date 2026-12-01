@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::Curvy::ThirdParty::LibTessDotNet
 {
-	inline static constexpr unsigned int PriorityQueue_1_StackItem_TypeDefinitionIndex = 28477;
+	inline static constexpr unsigned int PriorityQueue_1_StackItem_TypeDefinitionIndex = 29373;
 
 	template <typename T>
 	class PriorityQueue_1_StackItem : public ::System::Object

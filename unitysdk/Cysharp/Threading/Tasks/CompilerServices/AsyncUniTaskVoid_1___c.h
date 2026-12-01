@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::CompilerServices
 {
-	inline static constexpr unsigned int AsyncUniTaskVoid_1___c_TypeDefinitionIndex = 31565;
+	inline static constexpr unsigned int AsyncUniTaskVoid_1___c_TypeDefinitionIndex = 32473;
 
 	template <typename T>
 	class AsyncUniTaskVoid_1___c : public ::System::Object

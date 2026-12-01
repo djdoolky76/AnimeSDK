@@ -4,9 +4,9 @@
 
 namespace System::Net { class BufferOffsetSize; }
 
-#define SYSTEM_NET_SPLITWRITESSTATE_GETNEXTBUFFERS_OFFSET UNITYSDK_OFFSET(0x1D89BF70)
-#define SYSTEM_NET_SPLITWRITESSTATE_GET_ISDONE_OFFSET UNITYSDK_OFFSET(0x1D89BED0)
-#define SYSTEM_NET_SPLITWRITESSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D89BEB0)
+#define SYSTEM_NET_SPLITWRITESSTATE_GETNEXTBUFFERS_OFFSET UNITYSDK_OFFSET(0x1EF99270)
+#define SYSTEM_NET_SPLITWRITESSTATE_GET_ISDONE_OFFSET UNITYSDK_OFFSET(0x1EF991D0)
+#define SYSTEM_NET_SPLITWRITESSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF991C0)
 
 namespace System::Net
 {
@@ -16,10 +16,10 @@ namespace System::Net
 	{
 	public:
 		// static const ::System::Int32 c_SplitEncryptedBuffersSize = 0x10000; // 0x0
-		::Il2CppArray<::System::Net::BufferOffsetSize*>* _RealBuffers; // 0x10
-		::Il2CppArray<::System::Net::BufferOffsetSize*>* _UserBuffers; // 0x18
-		::System::Int32 _Index; // 0x20
-		::System::Int32 _LastBufferConsumed; // 0x24
+		::Il2CppArray<::System::Net::BufferOffsetSize*>* _UserBuffers; // 0x10
+		::Il2CppArray<::System::Net::BufferOffsetSize*>* _RealBuffers; // 0x18
+		::System::Int32 _LastBufferConsumed; // 0x20
+		::System::Int32 _Index; // 0x24
 
 		::System::Void _ctor(::Il2CppArray<::System::Net::BufferOffsetSize*>* buffers)
 		{

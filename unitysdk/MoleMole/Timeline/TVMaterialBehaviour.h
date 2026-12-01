@@ -6,11 +6,11 @@
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define MOLEMOLE_TIMELINE_TVMATERIALBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x17E7CC60)
+#define MOLEMOLE_TIMELINE_TVMATERIALBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x17D76B90)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int TVMaterialBehaviour_TypeDefinitionIndex = 85646;
+	inline static constexpr unsigned int TVMaterialBehaviour_TypeDefinitionIndex = 64781;
 
 	class TVMaterialBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIWidgetController.h"
-#include "unitysdk/LIBOIKJGAIH.h"
+#include "unitysdk/GFFJFFCMDGN.h"
 
-class NPBPICMAHFI;
+class HBGJBNLNFGC;
 namespace MoleMole { class UIControlReference; }
 namespace MoleMole { class UIControllerContextBase; }
 
-#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_OGMPOGIHBIK_OFFSET UNITYSDK_OFFSET(0x16683330)
-#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x166830D0)
-#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x16683170)
-#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x166833A0)
-#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x16683400)
-#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x166834A0)
+#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x1851FAB0)
+#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1851F850)
+#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1851F8F0)
+#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1851FB20)
+#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1851FB80)
+#define MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER___BASE_ONSHOW_OFFSET UNITYSDK_OFFSET(0x1851FC20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDigibooContentWidgetController_TypeDefinitionIndex = 91801;
+	inline static constexpr unsigned int UIDigibooContentWidgetController_TypeDefinitionIndex = 58320;
 
 	class UIDigibooContentWidgetController : public ::MoleMole::UIWidgetController
 	{
@@ -26,9 +26,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnCreateViewModel(::LIBOIKJGAIH& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
 		{
-			return ((::System::Void(*)(::PVOID, ::LIBOIKJGAIH&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
 		}
 
 		::System::Void OnShow(::MoleMole::UIControllerContextBase* showCtrlContext)
@@ -36,9 +36,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_ONSHOW_OFFSET))(this, showCtrlContext);
 		}
 
-		::System::Void __base_OnCreateViewModel(::LIBOIKJGAIH& P0, ::MoleMole::UIControlReference* P1)
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::LIBOIKJGAIH&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
 		}
 
 		::System::Void __base_OnShow(::MoleMole::UIControllerContextBase* P0)
@@ -46,9 +46,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControllerContextBase*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER___BASE_ONSHOW_OFFSET))(this, P0);
 		}
 
-		::NPBPICMAHFI* OGMPOGIHBIK()
+		::HBGJBNLNFGC* ALEDLFCFHEK()
 		{
-			return ((::NPBPICMAHFI*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_OGMPOGIHBIK_OFFSET))(this);
+			return ((::HBGJBNLNFGC*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDIGIBOOCONTENTWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET))(this);
 		}
 	};
 }

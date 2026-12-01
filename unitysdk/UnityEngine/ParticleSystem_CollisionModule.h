@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class ParticleSystem; }
 
-#define UNITYENGINE_PARTICLESYSTEM_COLLISIONMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x358B00)
+#define UNITYENGINE_PARTICLESYSTEM_COLLISIONMODULE__CTOR_OFFSET UNITYSDK_OFFSET(0x38A6C0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystem_CollisionModule_TypeDefinitionIndex = 7747;
+	inline static constexpr unsigned int ParticleSystem_CollisionModule_TypeDefinitionIndex = 7754;
 
 	struct alignas(8) ParticleSystem_CollisionModule
 	{

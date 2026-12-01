@@ -1,0 +1,73 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/ScrollViewItemWidgetController.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class MIKLAPEENNP;
+namespace MoleMole { class UIControlReference; }
+namespace MoleMole { class UIShoppingMallRecommendationGiftRowWidgetController_Data; }
+namespace System { class Object; }
+
+#define MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET UNITYSDK_OFFSET(0x1AA55A60)
+#define MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER_KIEMPAOPOEL_OFFSET UNITYSDK_OFFSET(0x1AA558F0)
+#define MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1AA55750)
+#define MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER_ONSCROLLITEMRECYCLE_OFFSET UNITYSDK_OFFSET(0x1AA559A0)
+#define MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1AA557F0)
+#define MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA55AD0)
+#define MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET UNITYSDK_OFFSET(0x1AA55AE0)
+#define MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER___BASE_ONSCROLLITEMRECYCLE_OFFSET UNITYSDK_OFFSET(0x1AA55B80)
+#define MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1AA55C10)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIShoppingMallRecommendationGiftRowWidgetController_TypeDefinitionIndex = 91886;
+
+	class UIShoppingMallRecommendationGiftRowWidgetController : public ::MoleMole::ScrollViewItemWidgetController
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnCreateViewModel(::GFFJFFCMDGN& binderInfo, ::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER_ONCREATEVIEWMODEL_OFFSET))(this, binderInfo, controlReference);
+		}
+
+		::System::Void OnScrollItemUpdate(::System::Int32 index, ::System::Object* data, ::System::Boolean init)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET))(this, index, data, init);
+		}
+
+		::System::Void OnScrollItemRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER_ONSCROLLITEMRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void __base_OnCreateViewModel(::GFFJFFCMDGN& P0, ::MoleMole::UIControlReference* P1)
+		{
+			return ((::System::Void(*)(::PVOID, ::GFFJFFCMDGN&, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER___BASE_ONCREATEVIEWMODEL_OFFSET))(this, P0, P1);
+		}
+
+		::System::Void __base_OnScrollItemRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER___BASE_ONSCROLLITEMRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void __base_OnScrollItemUpdate(::System::Int32 P0, ::System::Object* P1, ::System::Boolean P2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET))(this, P0, P1, P2);
+		}
+
+		::MIKLAPEENNP* ALEDLFCFHEK()
+		{
+			return ((::MIKLAPEENNP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER_ALEDLFCFHEK_OFFSET))(this);
+		}
+
+		::System::Void KIEMPAOPOEL(::MoleMole::UIShoppingMallRecommendationGiftRowWidgetController_Data* PHHDCIKMJBO)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIShoppingMallRecommendationGiftRowWidgetController_Data*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISHOPPINGMALLRECOMMENDATIONGIFTROWWIDGETCONTROLLER_KIEMPAOPOEL_OFFSET))(this, PHHDCIKMJBO);
+		}
+	};
+}

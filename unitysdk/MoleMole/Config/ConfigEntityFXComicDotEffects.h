@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityFXComicDotEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYFXCOMICDOTEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x12772360)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFXCOMICDOTEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C127340)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityFXComicDotEffects_TypeDefinitionIndex = 62439;
+	inline static constexpr unsigned int ConfigEntityFXComicDotEffects_TypeDefinitionIndex = 64727;
 
 	class ConfigEntityFXComicDotEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

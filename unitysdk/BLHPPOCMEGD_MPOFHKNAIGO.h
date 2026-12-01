@@ -1,0 +1,35 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class DAIOPBANLIE;
+class KBEIFFIJAFP;
+class NOHFKCMGFDF;
+
+#define BLHPPOCMEGD_MPOFHKNAIGO_GGOKDINPHCP_OFFSET UNITYSDK_OFFSET(0x17477C90)
+#define BLHPPOCMEGD_MPOFHKNAIGO_HNMALMEALCB_OFFSET UNITYSDK_OFFSET(0x17477B00)
+#define BLHPPOCMEGD_MPOFHKNAIGO__CTOR_OFFSET UNITYSDK_OFFSET(0x17477AF0)
+
+inline static constexpr unsigned int BLHPPOCMEGD_MPOFHKNAIGO_TypeDefinitionIndex = 62297;
+
+class BLHPPOCMEGD_MPOFHKNAIGO : public ::System::Object
+{
+public:
+	::KBEIFFIJAFP* CKIBKCOOHPF; // 0x10
+	::DAIOPBANLIE* HGBGAAKHOFO; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BLHPPOCMEGD_MPOFHKNAIGO__CTOR_OFFSET))(this);
+	}
+
+	::System::Void HNMALMEALCB(::NOHFKCMGFDF* BNBBGIJCELL)
+	{
+		return ((::System::Void(*)(::PVOID, ::NOHFKCMGFDF*))((::PBYTE)hIl2Cpp + BLHPPOCMEGD_MPOFHKNAIGO_HNMALMEALCB_OFFSET))(this, BNBBGIJCELL);
+	}
+
+	::System::Void GGOKDINPHCP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BLHPPOCMEGD_MPOFHKNAIGO_GGOKDINPHCP_OFFSET))(this);
+	}
+};

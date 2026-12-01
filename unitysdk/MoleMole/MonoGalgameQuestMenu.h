@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/KKMAPOKOHOI.h"
+#include "unitysdk/FONKBMDDFIE.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-class POIIGDJBBPI;
+class EPEPEKEOAEG;
 namespace MoleMole::GalGame { class TransitionDisplayItem; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Action_2; }
@@ -12,15 +12,15 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine::UI { class Text; }
 namespace UnityEngine::UI::Extension { class UIButtonEx; }
 
-#define MOLEMOLE_MONOGALGAMEQUESTMENU_IHHLIDJIGLC_OFFSET UNITYSDK_OFFSET(0x10434150)
-#define MOLEMOLE_MONOGALGAMEQUESTMENU_INIT_OFFSET UNITYSDK_OFFSET(0x10433630)
-#define MOLEMOLE_MONOGALGAMEQUESTMENU_SETBUTTONINTERACTABLE_OFFSET UNITYSDK_OFFSET(0x10433F20)
-#define MOLEMOLE_MONOGALGAMEQUESTMENU_SETDATA_OFFSET UNITYSDK_OFFSET(0x10433900)
-#define MOLEMOLE_MONOGALGAMEQUESTMENU__CTOR_OFFSET UNITYSDK_OFFSET(0x10434070)
+#define MOLEMOLE_MONOGALGAMEQUESTMENU_AAOGGBLGACD_OFFSET UNITYSDK_OFFSET(0x11883530)
+#define MOLEMOLE_MONOGALGAMEQUESTMENU_INIT_OFFSET UNITYSDK_OFFSET(0x11882A10)
+#define MOLEMOLE_MONOGALGAMEQUESTMENU_SETBUTTONINTERACTABLE_OFFSET UNITYSDK_OFFSET(0x11883300)
+#define MOLEMOLE_MONOGALGAMEQUESTMENU_SETDATA_OFFSET UNITYSDK_OFFSET(0x11882CE0)
+#define MOLEMOLE_MONOGALGAMEQUESTMENU__CTOR_OFFSET UNITYSDK_OFFSET(0x11883450)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoGalgameQuestMenu_TypeDefinitionIndex = 86388;
+	inline static constexpr unsigned int MonoGalgameQuestMenu_TypeDefinitionIndex = 82358;
 
 	class MonoGalgameQuestMenu : public ::UnityEngine::MonoBehaviour
 	{
@@ -28,11 +28,11 @@ namespace MoleMole
 		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* menuItemList; // 0x18
 		::System::Collections::Generic::List_1<::UnityEngine::UI::Extension::UIButtonEx*>* buttonList; // 0x20
 		::System::Collections::Generic::List_1<::UnityEngine::UI::Text*>* textList; // 0x28
-		::System::Action_2<::MoleMole::GalGame::TransitionDisplayItem*, ::KKMAPOKOHOI>* clickItemAction; // 0x30
-		::System::String* CKHHBGJNGKD; // 0x38
-		::System::Collections::Generic::List_1<::MoleMole::GalGame::TransitionDisplayItem*>* PMHJBOFDPEJ; // 0x40
-		::System::Int32 CGDODMLHOKJ; // 0x48
-		::System::Int32 FNBKALEMHJL; // 0x4C
+		::System::Action_2<::MoleMole::GalGame::TransitionDisplayItem*, ::FONKBMDDFIE>* clickItemAction; // 0x30
+		::System::String* HOOFANNCLDJ; // 0x38
+		::System::Collections::Generic::List_1<::MoleMole::GalGame::TransitionDisplayItem*>* OKLOCAOCBJD; // 0x40
+		::System::Int32 AKDLPPGIFCD; // 0x48
+		::System::Int32 DIEJACEJDJD; // 0x4C
 
 		::System::Void _ctor()
 		{
@@ -44,19 +44,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGALGAMEQUESTMENU_INIT_OFFSET))(this);
 		}
 
-		::System::Void SetData(::POIIGDJBBPI* PGAAHNEBDJB, ::System::Collections::Generic::List_1<::System::Int32>* FIPNKPAKPPA)
+		::System::Void SetData(::EPEPEKEOAEG* IFABDLGKCCB, ::System::Collections::Generic::List_1<::System::Int32>* JCPHOBLACDI)
 		{
-			return ((::System::Void(*)(::PVOID, ::POIIGDJBBPI*, ::System::Collections::Generic::List_1<::System::Int32>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGALGAMEQUESTMENU_SETDATA_OFFSET))(this, PGAAHNEBDJB, FIPNKPAKPPA);
+			return ((::System::Void(*)(::PVOID, ::EPEPEKEOAEG*, ::System::Collections::Generic::List_1<::System::Int32>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGALGAMEQUESTMENU_SETDATA_OFFSET))(this, IFABDLGKCCB, JCPHOBLACDI);
 		}
 
-		::System::Void SetButtonInteractable(::System::Boolean PFPJFCGFNFL)
+		::System::Void SetButtonInteractable(::System::Boolean JCPLDLELOKB)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGALGAMEQUESTMENU_SETBUTTONINTERACTABLE_OFFSET))(this, PFPJFCGFNFL);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGALGAMEQUESTMENU_SETBUTTONINTERACTABLE_OFFSET))(this, JCPLDLELOKB);
 		}
 
-		::System::Void IHHLIDJIGLC(::System::Int32 ABHBKFJKINO)
+		::System::Void AAOGGBLGACD(::System::Int32 BIOCAHKFBAA)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGALGAMEQUESTMENU_IHHLIDJIGLC_OFFSET))(this, ABHBKFJKINO);
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOGALGAMEQUESTMENU_AAOGGBLGACD_OFFSET))(this, BIOCAHKFBAA);
 		}
 	};
 }

@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class GADAMOACKNE;
+class EOIDEOHJLFN;
 
-#define MOLEMOLE_UIGENERALBATTLEQUICKTASKWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18F07260)
+#define MOLEMOLE_UIGENERALBATTLEQUICKTASKWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x196C22D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralBattleQuickTaskWidgetController_Context_TypeDefinitionIndex = 51662;
+	inline static constexpr unsigned int UIGeneralBattleQuickTaskWidgetController_Context_TypeDefinitionIndex = 80619;
 
 	class UIGeneralBattleQuickTaskWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::GADAMOACKNE* challengeConfig; // 0x28
+		::EOIDEOHJLFN* challengeConfig; // 0x28
 		::System::Int32 levelAbilityId; // 0x30
 
 		::System::Void _ctor()

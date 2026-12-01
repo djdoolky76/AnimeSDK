@@ -4,31 +4,31 @@
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class EKHEOJOFLLA;
-class FKNIEPCILLG;
-class OHDHAGLCAEB;
+class LCNOKPIKJGM;
+class LODKMMPEDHL;
+class MLPHJKCMKPO;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0xFFEC730)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0xFFEC830)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0xFFEC720)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0xFFED1B0)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0xFFECB90)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0xFFED7E0)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0xFFEC820)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0xFFED210)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0xFFECC10)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0xFFED650)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0xFFED070)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0xFFED890)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0xFFED8A0)
-#define MOLEMOLE_CONFIG_SHOWHINTTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0xFFED8B0)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_CLONE_OFFSET UNITYSDK_OFFSET(0x1B8E55C0)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1B8E56C0)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_FOREACHREFTYPEMEMBER_OFFSET UNITYSDK_OFFSET(0x1B8E55B0)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1B8E6040)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1B8E5A20)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1B8E6670)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_GETHASHNUM_OFFSET UNITYSDK_OFFSET(0x1B8E56B0)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1B8E60A0)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1B8E5AA0)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_PARSEFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1B8E64E0)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT_PARSEFROMFLX_OFFSET UNITYSDK_OFFSET(0x1B8E5F00)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8E6720)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT___BASE_EXPOSEMEMBER_OFFSET UNITYSDK_OFFSET(0x1B8E6730)
+#define MOLEMOLE_CONFIG_SHOWHINTTRAIT___BASE_GENERATECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1B8E6740)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ShowHintTrait_TypeDefinitionIndex = 59969;
+	inline static constexpr unsigned int ShowHintTrait_TypeDefinitionIndex = 96539;
 
 	class ShowHintTrait : public ::MoleMole::Config::ConfigViewObjectTraitBase
 	{
@@ -58,9 +58,9 @@ namespace MoleMole::Config
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_GETHASHNUM_OFFSET))(this);
 		}
 
-		::System::Void ExposeMember(::OHDHAGLCAEB* processor, ::System::String* prefix)
+		::System::Void ExposeMember(::MLPHJKCMKPO* processor, ::System::String* prefix)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_EXPOSEMEMBER_OFFSET))(this, processor, prefix);
 		}
 
 		::System::Boolean FromFlx(::FlexBuffers::FlxValue node)
@@ -78,34 +78,34 @@ namespace MoleMole::Config
 			return ((::MoleMole::Config::ShowHintTrait*(*)(::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_PARSEFROMFLX_OFFSET))(node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		static ::MoleMole::Config::ShowHintTrait* ParseFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		static ::MoleMole::Config::ShowHintTrait* ParseFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::MoleMole::Config::ShowHintTrait*(*)(::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
+			return ((::MoleMole::Config::ShowHintTrait*(*)(::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_PARSEFROMBINARY_OFFSET))(byteArray, threadFlag);
 		}
 
-		::System::Boolean GenerateComponent(::EKHEOJOFLLA* buildContext)
+		::System::Boolean GenerateComponent(::LCNOKPIKJGM* buildContext)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT_GENERATECOMPONENT_OFFSET))(this, buildContext);
 		}
 
-		::System::Void __base_ExposeMember(::OHDHAGLCAEB* P0, ::System::String* P1)
+		::System::Void __base_ExposeMember(::MLPHJKCMKPO* P0, ::System::String* P1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OHDHAGLCAEB*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
+			return ((::System::Void(*)(::PVOID, ::MLPHJKCMKPO*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT___BASE_EXPOSEMEMBER_OFFSET))(this, P0, P1);
 		}
 
-		::System::Boolean __base_GenerateComponent(::EKHEOJOFLLA* P0)
+		::System::Boolean __base_GenerateComponent(::LCNOKPIKJGM* P0)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::EKHEOJOFLLA*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
+			return ((::System::Boolean(*)(::PVOID, ::LCNOKPIKJGM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SHOWHINTTRAIT___BASE_GENERATECOMPONENT_OFFSET))(this, P0);
 		}
 	};
 }

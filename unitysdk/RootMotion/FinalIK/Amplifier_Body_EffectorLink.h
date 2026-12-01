@@ -3,11 +3,11 @@
 #include "unitysdk/RootMotion/FinalIK/FullBodyBipedEffector.h"
 #include "unitysdk/System/Object.h"
 
-#define ROOTMOTION_FINALIK_AMPLIFIER_BODY_EFFECTORLINK__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B6AB0)
+#define ROOTMOTION_FINALIK_AMPLIFIER_BODY_EFFECTORLINK__CTOR_OFFSET UNITYSDK_OFFSET(0x20EB9B70)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int Amplifier_Body_EffectorLink_TypeDefinitionIndex = 36990;
+	inline static constexpr unsigned int Amplifier_Body_EffectorLink_TypeDefinitionIndex = 37889;
 
 	class Amplifier_Body_EffectorLink : public ::System::Object
 	{

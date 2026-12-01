@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIGeneralTipsPopWindowController; }
 
-#define MOLEMOLE_UIMAINCITYMENUSOPTIONWIDGETCONTROLLER___C__DISPLAYCLASS7_1__CTOR_OFFSET UNITYSDK_OFFSET(0x183E7380)
-#define MOLEMOLE_UIMAINCITYMENUSOPTIONWIDGETCONTROLLER___C__DISPLAYCLASS7_1__SHOWOPITON_B__24_OFFSET UNITYSDK_OFFSET(0x183E7390)
+#define MOLEMOLE_UIMAINCITYMENUSOPTIONWIDGETCONTROLLER___C__DISPLAYCLASS7_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4AA6A0)
+#define MOLEMOLE_UIMAINCITYMENUSOPTIONWIDGETCONTROLLER___C__DISPLAYCLASS7_1__SHOWOPITON_B__24_OFFSET UNITYSDK_OFFSET(0x1B4AA6B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMenusOptionWidgetController___c__DisplayClass7_1_TypeDefinitionIndex = 57697;
+	inline static constexpr unsigned int UIMainCityMenusOptionWidgetController___c__DisplayClass7_1_TypeDefinitionIndex = 42883;
 
 	template <typename T>
 	class UIMainCityMenusOptionWidgetController___c__DisplayClass7_1 : public ::System::Object

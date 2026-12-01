@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class AGFBDEFDLAM;
+class BIBDBOIDICL;
 namespace MoleMole { class UISummerEventPrepPageController; }
 
-#define MOLEMOLE_UISUMMEREVENTPREPPAGECONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1562ACF0)
-#define MOLEMOLE_UISUMMEREVENTPREPPAGECONTROLLER___C__DISPLAYCLASS17_0__ONUIINIT_B__0_OFFSET UNITYSDK_OFFSET(0x1562AD00)
-#define MOLEMOLE_UISUMMEREVENTPREPPAGECONTROLLER___C__DISPLAYCLASS17_0__ONUIINIT_B__1_OFFSET UNITYSDK_OFFSET(0x1562AD40)
+#define MOLEMOLE_UISUMMEREVENTPREPPAGECONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12B3B530)
+#define MOLEMOLE_UISUMMEREVENTPREPPAGECONTROLLER___C__DISPLAYCLASS17_0__ONUIINIT_B__0_OFFSET UNITYSDK_OFFSET(0x12B3B540)
+#define MOLEMOLE_UISUMMEREVENTPREPPAGECONTROLLER___C__DISPLAYCLASS17_0__ONUIINIT_B__1_OFFSET UNITYSDK_OFFSET(0x12B3B580)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerEventPrepPageController___c__DisplayClass17_0_TypeDefinitionIndex = 39407;
+	inline static constexpr unsigned int UISummerEventPrepPageController___c__DisplayClass17_0_TypeDefinitionIndex = 92428;
 
 	class UISummerEventPrepPageController___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
-		::AGFBDEFDLAM* compBtnData; // 0x10
-		::MoleMole::UISummerEventPrepPageController* __4__this; // 0x18
-		::AGFBDEFDLAM* compBtnDataSkin; // 0x20
+		::MoleMole::UISummerEventPrepPageController* __4__this; // 0x10
+		::BIBDBOIDICL* compBtnDataSkin; // 0x18
+		::BIBDBOIDICL* compBtnData; // 0x20
 
 		::System::Void _ctor()
 		{

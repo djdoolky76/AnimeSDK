@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TouchType_TypeDefinitionIndex = 7702;
+	inline static constexpr unsigned int TouchType_TypeDefinitionIndex = 7709;
 
 	enum class TouchType : ::System::Int32
 	{

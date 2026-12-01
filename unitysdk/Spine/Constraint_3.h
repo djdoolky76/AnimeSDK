@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int Constraint_3_TypeDefinitionIndex = 32987;
+	inline static constexpr unsigned int Constraint_3_TypeDefinitionIndex = 33895;
 
 	template <typename T1, typename T2, typename T3>
 	class Constraint_3

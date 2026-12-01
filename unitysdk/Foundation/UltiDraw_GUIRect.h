@@ -3,13 +3,13 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define FOUNDATION_ULTIDRAW_GUIRECT_GETPOSITION_OFFSET UNITYSDK_OFFSET(0x1DB304D0)
-#define FOUNDATION_ULTIDRAW_GUIRECT_GETSIZE_OFFSET UNITYSDK_OFFSET(0x1DB30510)
-#define FOUNDATION_ULTIDRAW_GUIRECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB30550)
+#define FOUNDATION_ULTIDRAW_GUIRECT_GETPOSITION_OFFSET UNITYSDK_OFFSET(0x1F0D7160)
+#define FOUNDATION_ULTIDRAW_GUIRECT_GETSIZE_OFFSET UNITYSDK_OFFSET(0x1F0D71A0)
+#define FOUNDATION_ULTIDRAW_GUIRECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0D71E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int UltiDraw_GUIRect_TypeDefinitionIndex = 7985;
+	inline static constexpr unsigned int UltiDraw_GUIRect_TypeDefinitionIndex = 8523;
 
 	class UltiDraw_GUIRect : public ::System::Object
 	{

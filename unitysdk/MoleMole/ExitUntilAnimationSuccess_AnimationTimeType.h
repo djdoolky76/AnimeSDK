@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ExitUntilAnimationSuccess_AnimationTimeType_TypeDefinitionIndex = 66435;
+	inline static constexpr unsigned int ExitUntilAnimationSuccess_AnimationTimeType_TypeDefinitionIndex = 68273;
 
 	enum class ExitUntilAnimationSuccess_AnimationTimeType : ::System::Int32
 	{
-		FrameCount = 1,
 		NormalizedTime = 0,
+		FrameCount = 1,
 	};
 }

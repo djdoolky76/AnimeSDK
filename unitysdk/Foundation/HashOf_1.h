@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int HashOf_1_TypeDefinitionIndex = 8851;
+	inline static constexpr unsigned int HashOf_1_TypeDefinitionIndex = 8961;
 
 	template <typename T>
 	class HashOf_1 : public ::System::Object

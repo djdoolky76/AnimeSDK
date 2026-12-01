@@ -3,14 +3,14 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int CharacterSimplifyMode_TypeDefinitionIndex = 26488;
+	inline static constexpr unsigned int CharacterSimplifyMode_TypeDefinitionIndex = 27148;
 
 	enum class CharacterSimplifyMode : ::System::Int32
 	{
+		LightDirectionFromCamera = 2,
 		Battle = 1,
 		FrontendGame = 0,
-		Count = 4,
 		BlackCurtain = 3,
-		LightDirectionFromCamera = 2,
+		Count = 4,
 	};
 }

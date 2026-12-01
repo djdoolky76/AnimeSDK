@@ -5,12 +5,12 @@
 
 namespace MoleMole::FlowCanvas::Nodes { class LD_StartMusicBattle; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTMUSICBATTLE___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x10D1CFE0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTMUSICBATTLE___C__DISPLAYCLASS6_0__PLAYTIMELINE_B__0_OFFSET UNITYSDK_OFFSET(0x10D1CFF0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTMUSICBATTLE___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12A95EB0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_STARTMUSICBATTLE___C__DISPLAYCLASS6_0__PLAYTIMELINE_B__0_OFFSET UNITYSDK_OFFSET(0x12A95EC0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_StartMusicBattle___c__DisplayClass6_0_TypeDefinitionIndex = 83977;
+	inline static constexpr unsigned int LD_StartMusicBattle___c__DisplayClass6_0_TypeDefinitionIndex = 53953;
 
 	class LD_StartMusicBattle___c__DisplayClass6_0 : public ::System::Object
 	{

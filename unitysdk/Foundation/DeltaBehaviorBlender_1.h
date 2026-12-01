@@ -11,7 +11,7 @@ namespace Foundation { template <typename T> class IPlusFunc_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int DeltaBehaviorBlender_1_TypeDefinitionIndex = 8766;
+	inline static constexpr unsigned int DeltaBehaviorBlender_1_TypeDefinitionIndex = 8989;
 
 	template <typename T>
 	class DeltaBehaviorBlender_1 : public ::System::Object

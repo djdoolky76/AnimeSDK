@@ -3,7 +3,7 @@
 
 namespace DG::Tweening::Core::Enums
 {
-	inline static constexpr unsigned int SpecialStartupMode_TypeDefinitionIndex = 28041;
+	inline static constexpr unsigned int SpecialStartupMode_TypeDefinitionIndex = 28937;
 
 	enum class SpecialStartupMode : ::System::Int32
 	{

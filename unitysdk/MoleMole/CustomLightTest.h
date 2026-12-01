@@ -6,13 +6,13 @@
 namespace UnityEngine { class Cubemap; }
 namespace UnityEngine { class Material; }
 
-#define MOLEMOLE_CUSTOMLIGHTTEST_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16550530)
-#define MOLEMOLE_CUSTOMLIGHTTEST_UPDATE_OFFSET UNITYSDK_OFFSET(0x16550610)
-#define MOLEMOLE_CUSTOMLIGHTTEST__CTOR_OFFSET UNITYSDK_OFFSET(0x16550910)
+#define MOLEMOLE_CUSTOMLIGHTTEST_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1AB323E0)
+#define MOLEMOLE_CUSTOMLIGHTTEST_UPDATE_OFFSET UNITYSDK_OFFSET(0x1AB324C0)
+#define MOLEMOLE_CUSTOMLIGHTTEST__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB327C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CustomLightTest_TypeDefinitionIndex = 48215;
+	inline static constexpr unsigned int CustomLightTest_TypeDefinitionIndex = 88258;
 
 	class CustomLightTest : public ::UnityEngine::MonoBehaviour
 	{
@@ -24,7 +24,7 @@ namespace MoleMole
 		::UnityEngine::Cubemap* ReflectionCube; // 0x40
 		::System::Single ReflectionCubeRotation; // 0x48
 		::System::Byte _padding1[0x4];
-		::UnityEngine::Material* OIJKKAAIBAJ; // 0x50
+		::UnityEngine::Material* IHADGJMECDH; // 0x50
 
 		::System::Void _ctor()
 		{

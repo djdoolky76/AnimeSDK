@@ -5,12 +5,12 @@
 namespace System { class Type; }
 namespace System::Reflection { class MethodInfo; }
 
-#define SQLITE_FASTCOLUMNSETTER_GETFASTSETTERMETHODINFOUNSAFE_OFFSET UNITYSDK_OFFSET(0x1ECEFC80)
-#define SQLITE_FASTCOLUMNSETTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECEFE30)
+#define SQLITE_FASTCOLUMNSETTER_GETFASTSETTERMETHODINFOUNSAFE_OFFSET UNITYSDK_OFFSET(0x20469B30)
+#define SQLITE_FASTCOLUMNSETTER__CTOR_OFFSET UNITYSDK_OFFSET(0x20469CE0)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int FastColumnSetter_TypeDefinitionIndex = 37070;
+	inline static constexpr unsigned int FastColumnSetter_TypeDefinitionIndex = 37988;
 
 	class FastColumnSetter : public ::System::Object
 	{

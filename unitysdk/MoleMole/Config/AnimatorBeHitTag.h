@@ -3,23 +3,23 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AnimatorBeHitTag_TypeDefinitionIndex = 52540;
+	inline static constexpr unsigned int AnimatorBeHitTag_TypeDefinitionIndex = 83065;
 
 	enum class AnimatorBeHitTag : ::System::Int32
 	{
-		IceBreak = 505,
-		ExhaustedStart = 501,
-		Chaos = 34,
 		Overload = 31,
-		SubPartDestroy = 503,
-		Strike = 35,
 		Electric = 27,
+		Strike = 35,
+		ExhaustedStart = 501,
 		Unknown = 500,
-		SwitchPhase = 504,
+		ExhaustedEnd = 502,
+		SubPartDestroy = 503,
+		Wind = 39,
+		Ignite = 30,
+		Chaos = 34,
+		IceBreak = 505,
 		Frostbite = 36,
 		Stun = 1,
-		Ignite = 30,
-		Wind = 39,
-		ExhaustedEnd = 502,
+		SwitchPhase = 504,
 	};
 }

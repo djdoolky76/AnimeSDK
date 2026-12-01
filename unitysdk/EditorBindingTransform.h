@@ -4,10 +4,10 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define EDITORBINDINGTRANSFORM_EDITORUPDATE_OFFSET UNITYSDK_OFFSET(0x1FF7BCD0)
-#define EDITORBINDINGTRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF7C0E0)
+#define EDITORBINDINGTRANSFORM_EDITORUPDATE_OFFSET UNITYSDK_OFFSET(0x216F0C00)
+#define EDITORBINDINGTRANSFORM__CTOR_OFFSET UNITYSDK_OFFSET(0x216F1010)
 
-inline static constexpr unsigned int EditorBindingTransform_TypeDefinitionIndex = 96670;
+inline static constexpr unsigned int EditorBindingTransform_TypeDefinitionIndex = 100718;
 
 class EditorBindingTransform : public ::EditorUpdateScript
 {

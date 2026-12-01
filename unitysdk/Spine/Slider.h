@@ -7,24 +7,24 @@ namespace Spine { class IConstraint; }
 namespace Spine { class Skeleton; }
 namespace Spine { class SliderData; }
 
-#define SPINE_SLIDER_COPY_OFFSET UNITYSDK_OFFSET(0x1FE0DF10)
-#define SPINE_SLIDER_GET_BONE_OFFSET UNITYSDK_OFFSET(0x1FE0E9B0)
-#define SPINE_SLIDER_SET_BONE_OFFSET UNITYSDK_OFFSET(0x1FE0E9C0)
-#define SPINE_SLIDER_SORT_OFFSET UNITYSDK_OFFSET(0x1FE0E330)
-#define SPINE_SLIDER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1FE0DFA0)
-#define SPINE_SLIDER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE0E9D0)
-#define SPINE_SLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE0DDA0)
+#define SPINE_SLIDER_COPY_OFFSET UNITYSDK_OFFSET(0x21572870)
+#define SPINE_SLIDER_GET_BONE_OFFSET UNITYSDK_OFFSET(0x21573310)
+#define SPINE_SLIDER_SET_BONE_OFFSET UNITYSDK_OFFSET(0x21573320)
+#define SPINE_SLIDER_SORT_OFFSET UNITYSDK_OFFSET(0x21572C90)
+#define SPINE_SLIDER_UPDATE_OFFSET UNITYSDK_OFFSET(0x21572900)
+#define SPINE_SLIDER__CCTOR_OFFSET UNITYSDK_OFFSET(0x21573330)
+#define SPINE_SLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x21572700)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Slider_TypeDefinitionIndex = 33066;
+	inline static constexpr unsigned int Slider_TypeDefinitionIndex = 33974;
 
 	class Slider
 	{
 	public:
 		static ::Il2CppArray<::System::Single>** StaticGet_offsets()
 		{
-			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(Slider_TypeDefinitionIndex)->GetStaticField(0x29C20);
+			return (::Il2CppArray<::System::Single>**)Il2CppClass::FromTypeDefinitionIndex(Slider_TypeDefinitionIndex)->GetStaticField(0x2B010);
 		}
 		::Spine::Bone* bone; // 0x38
 

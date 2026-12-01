@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimatorCullingMode_TypeDefinitionIndex = 6632;
+	inline static constexpr unsigned int AnimatorCullingMode_TypeDefinitionIndex = 6635;
 
 	enum class AnimatorCullingMode : ::System::Int32
 	{

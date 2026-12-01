@@ -4,7 +4,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int PathGraphShadowOverrideApplier_ShadowFadeState_TypeDefinitionIndex = 62252;
+	inline static constexpr unsigned int PathGraphShadowOverrideApplier_ShadowFadeState_TypeDefinitionIndex = 51484;
 
 	struct alignas(4) PathGraphShadowOverrideApplier_ShadowFadeState
 	{

@@ -3,12 +3,12 @@
 
 namespace MoleMole::MathUtil
 {
-	inline static constexpr unsigned int FloatExtension_eEpsType_TypeDefinitionIndex = 91846;
+	inline static constexpr unsigned int FloatExtension_eEpsType_TypeDefinitionIndex = 56742;
 
 	enum class FloatExtension_eEpsType : ::System::Int32
 	{
-		Normal = 1,
 		Mild = 0,
+		Normal = 1,
 		Strong = 2,
 	};
 }

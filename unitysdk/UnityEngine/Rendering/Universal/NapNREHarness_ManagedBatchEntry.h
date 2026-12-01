@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapNREHarness_ManagedBatchEntry_TypeDefinitionIndex = 26861;
+	inline static constexpr unsigned int NapNREHarness_ManagedBatchEntry_TypeDefinitionIndex = 28212;
 
 	struct alignas(4) NapNREHarness_ManagedBatchEntry
 	{

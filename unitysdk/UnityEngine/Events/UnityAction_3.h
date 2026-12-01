@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Events
 {
-	inline static constexpr unsigned int UnityAction_3_TypeDefinitionIndex = 5507;
+	inline static constexpr unsigned int UnityAction_3_TypeDefinitionIndex = 5510;
 
 	template <typename T1, typename T2, typename T3>
 	class UnityAction_3 : public ::System::MulticastDelegate

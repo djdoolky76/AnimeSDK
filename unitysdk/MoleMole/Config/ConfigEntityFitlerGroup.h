@@ -6,12 +6,12 @@ namespace MoleMole::Battle { class Entity; }
 namespace MoleMole::Config { class ConfigEntityFilter; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYFITLERGROUP_PASS_OFFSET UNITYSDK_OFFSET(0x18B95690)
-#define MOLEMOLE_CONFIG_CONFIGENTITYFITLERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x18B957F0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFITLERGROUP_PASS_OFFSET UNITYSDK_OFFSET(0x18CA5A40)
+#define MOLEMOLE_CONFIG_CONFIGENTITYFITLERGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x18CA5BA0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityFitlerGroup_TypeDefinitionIndex = 65968;
+	inline static constexpr unsigned int ConfigEntityFitlerGroup_TypeDefinitionIndex = 60957;
 
 	class ConfigEntityFitlerGroup : public ::System::Object
 	{

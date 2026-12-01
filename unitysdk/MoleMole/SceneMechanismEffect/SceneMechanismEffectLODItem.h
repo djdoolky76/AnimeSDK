@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class ParticleSystem; }
 
-#define MOLEMOLE_SCENEMECHANISMEFFECT_SCENEMECHANISMEFFECTLODITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x14BC1710)
+#define MOLEMOLE_SCENEMECHANISMEFFECT_SCENEMECHANISMEFFECTLODITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x18D21530)
 
 namespace MoleMole::SceneMechanismEffect
 {
-	inline static constexpr unsigned int SceneMechanismEffectLODItem_TypeDefinitionIndex = 88145;
+	inline static constexpr unsigned int SceneMechanismEffectLODItem_TypeDefinitionIndex = 45615;
 
 	class SceneMechanismEffectLODItem : public ::UnityEngine::MonoBehaviour
 	{

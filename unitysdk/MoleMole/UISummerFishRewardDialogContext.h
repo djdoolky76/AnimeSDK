@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class FANBKJPNEDB;
-template <typename T> class DFDEIDBBGHG_1;
+class AFMDIDNNNFJ;
+template <typename T> class GNLPHIKEIML_1;
 
-#define MOLEMOLE_UISUMMERFISHREWARDDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C9C480)
+#define MOLEMOLE_UISUMMERFISHREWARDDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18FEEC50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerFishRewardDialogContext_TypeDefinitionIndex = 41913;
+	inline static constexpr unsigned int UISummerFishRewardDialogContext_TypeDefinitionIndex = 47962;
 
 	class UISummerFishRewardDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::DFDEIDBBGHG_1<::FANBKJPNEDB*>* FishList; // 0x28
+		::GNLPHIKEIML_1<::AFMDIDNNNFJ*>* FishList; // 0x28
 		::System::Int64 LastGotTime; // 0x30
 
 		::System::Void _ctor()

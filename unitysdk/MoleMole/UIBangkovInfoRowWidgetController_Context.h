@@ -4,17 +4,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIBANGKOVINFOROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x198450B0)
+#define MOLEMOLE_UIBANGKOVINFOROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE31A80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovInfoRowWidgetController_Context_TypeDefinitionIndex = 84068;
+	inline static constexpr unsigned int UIBangkovInfoRowWidgetController_Context_TypeDefinitionIndex = 43364;
 
 	class UIBangkovInfoRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::String* valueText; // 0x28
-		::System::String* nameText; // 0x30
+		::System::String* nameText; // 0x28
+		::System::String* valueText; // 0x30
 
 		::System::Void _ctor()
 		{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine { class Material; }
 
-inline static constexpr unsigned int UISinWaveGraphic_MaterialEntry_TypeDefinitionIndex = 51875;
+inline static constexpr unsigned int UISinWaveGraphic_MaterialEntry_TypeDefinitionIndex = 92962;
 
 struct alignas(8) UISinWaveGraphic_MaterialEntry
 {

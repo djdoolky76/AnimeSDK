@@ -4,11 +4,11 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UISWITCHPAGELISTWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14E07650)
+#define MOLEMOLE_UISWITCHPAGELISTWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x176ABDA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISwitchPageListWidgetContext_TypeDefinitionIndex = 84061;
+	inline static constexpr unsigned int UISwitchPageListWidgetContext_TypeDefinitionIndex = 53424;
 
 	class UISwitchPageListWidgetContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -6,7 +6,7 @@ namespace UnityEngine::Events { template <typename T1, typename T2> class UnityA
 
 namespace UnityEngine::Events
 {
-	inline static constexpr unsigned int InvokableCall_2_TypeDefinitionIndex = 5492;
+	inline static constexpr unsigned int InvokableCall_2_TypeDefinitionIndex = 5495;
 
 	template <typename T1, typename T2>
 	class InvokableCall_2 : public ::UnityEngine::Events::BaseInvokableCall

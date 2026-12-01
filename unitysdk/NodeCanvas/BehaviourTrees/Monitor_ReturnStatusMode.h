@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Monitor_ReturnStatusMode_TypeDefinitionIndex = 29846;
+	inline static constexpr unsigned int Monitor_ReturnStatusMode_TypeDefinitionIndex = 30410;
 
 	enum class Monitor_ReturnStatusMode : ::System::Int32
 	{

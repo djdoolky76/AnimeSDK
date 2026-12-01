@@ -4,7 +4,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int WeakValueSetter_1_TypeDefinitionIndex = 6492;
+	inline static constexpr unsigned int WeakValueSetter_1_TypeDefinitionIndex = 6495;
 
 	template <typename T>
 	class WeakValueSetter_1 : public ::System::MulticastDelegate

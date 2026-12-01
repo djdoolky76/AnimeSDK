@@ -3,19 +3,19 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ButtonQTETaskInputType_TypeDefinitionIndex = 53065;
+	inline static constexpr unsigned int ButtonQTETaskInputType_TypeDefinitionIndex = 67882;
 
 	enum class ButtonQTETaskInputType : ::System::Int32
 	{
-		InLevelEvade = 4,
-		None = 0,
-		InLevelInteract = 9,
 		InLevelSpecialAttack = 2,
-		MonsterFantasyQTEEvade = 7,
-		InLevelSwitchAvatar = 5,
-		MonsterFantasyQTEAttack = 6,
-		InLevelCommonSkill = 8,
-		InLevelExQTEAttack = 3,
+		InLevelEvade = 4,
+		InLevelInteract = 9,
 		InLevelNormalAttack = 1,
+		InLevelSwitchAvatar = 5,
+		InLevelCommonSkill = 8,
+		MonsterFantasyQTEAttack = 6,
+		None = 0,
+		MonsterFantasyQTEEvade = 7,
+		InLevelExQTEAttack = 3,
 	};
 }

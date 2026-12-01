@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ShadowTintQuality_TypeDefinitionIndex = 5893;
+	inline static constexpr unsigned int ShadowTintQuality_TypeDefinitionIndex = 5896;
 
 	enum class ShadowTintQuality : ::System::Int32
 	{

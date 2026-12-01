@@ -7,7 +7,7 @@ namespace MoleMole { class ChessEntity; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HackerGamePlayerEffectTypeChangedData_TypeDefinitionIndex = 83544;
+	inline static constexpr unsigned int HackerGamePlayerEffectTypeChangedData_TypeDefinitionIndex = 62084;
 
 	struct alignas(8) HackerGamePlayerEffectTypeChangedData
 	{

@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_CHESSHIDEUIVIEW_INVOKE_OFFSET UNITYSDK_OFFSET(0x1B4A6B40)
-#define MOLEMOLE_FLOWCANVAS_CHESSHIDEUIVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4A6C50)
+#define MOLEMOLE_FLOWCANVAS_CHESSHIDEUIVIEW_INVOKE_OFFSET UNITYSDK_OFFSET(0x1DD1AF60)
+#define MOLEMOLE_FLOWCANVAS_CHESSHIDEUIVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x1DD1B070)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessHideUIView_TypeDefinitionIndex = 83766;
+	inline static constexpr unsigned int ChessHideUIView_TypeDefinitionIndex = 75731;
 
 	class ChessHideUIView
 	{

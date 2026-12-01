@@ -10,7 +10,7 @@ namespace System::Collections::Generic { template <typename T> class IComparer_1
 
 namespace QWER
 {
-	inline static constexpr unsigned int CSkipList_2_TypeDefinitionIndex = 9128;
+	inline static constexpr unsigned int CSkipList_2_TypeDefinitionIndex = 9152;
 
 	template <typename T1, typename T2>
 	class CSkipList_2 : public ::System::Object

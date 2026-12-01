@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_THREADING_READERWRITERCOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F281070)
+#define SYSTEM_THREADING_READERWRITERCOUNT__CTOR_OFFSET UNITYSDK_OFFSET(0x20984CA0)
 
 namespace System::Threading
 {
@@ -12,8 +12,8 @@ namespace System::Threading
 	{
 	public:
 		::System::Threading::ReaderWriterCount* next; // 0x10
-		::System::Int32 writercount; // 0x18
-		::System::Int32 readercount; // 0x1C
+		::System::Int32 readercount; // 0x18
+		::System::Int32 writercount; // 0x1C
 		::System::Int32 upgradecount; // 0x20
 		::System::Byte _padding0[0x4];
 		::System::Int64 lockID; // 0x28

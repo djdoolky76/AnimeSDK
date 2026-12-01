@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Playables
 {
-	inline static constexpr unsigned int IPlayable_TypeDefinitionIndex = 6300;
+	inline static constexpr unsigned int IPlayable_TypeDefinitionIndex = 6303;
 
 	class IPlayable
 	{

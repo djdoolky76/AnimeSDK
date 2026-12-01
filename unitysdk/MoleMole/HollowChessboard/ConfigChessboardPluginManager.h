@@ -4,36 +4,36 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/Foundation/AssetRequestHandle.h"
 
-class LLCFODKNNLB;
+class KPEJGDLFFGH;
 namespace System { class Action; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_AJFJMCNBJFM_OFFSET UNITYSDK_OFFSET(0x14328AE0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_CPDFCDONECK_OFFSET UNITYSDK_OFFSET(0x14328D90)
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_DGMLFELCAIO_OFFSET UNITYSDK_OFFSET(0x14329050)
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_HGIDNDOPCAO_OFFSET UNITYSDK_OFFSET(0x143289D0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_INAPNCICFAP_OFFSET UNITYSDK_OFFSET(0x14329160)
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_MFNJBPJCDLI_OFFSET UNITYSDK_OFFSET(0x14329640)
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_OECFMDLGAOC_OFFSET UNITYSDK_OFFSET(0x14328FC0)
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_RESET_OFFSET UNITYSDK_OFFSET(0x14328820)
-#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x14328930)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_ACBINBCJBEC_OFFSET UNITYSDK_OFFSET(0x13192380)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_AEDOGOEKMJI_OFFSET UNITYSDK_OFFSET(0x13192CB0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_BJPDEHNLALN_OFFSET UNITYSDK_OFFSET(0x13192F60)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_BPABFIKNAMI_OFFSET UNITYSDK_OFFSET(0x13192A80)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_HPFMGJDMNAG_OFFSET UNITYSDK_OFFSET(0x13192490)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_NELBOMJBPOL_OFFSET UNITYSDK_OFFSET(0x13191FF0)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_OALFCBHCICA_OFFSET UNITYSDK_OFFSET(0x13192970)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_RESET_OFFSET UNITYSDK_OFFSET(0x13191E40)
+#define MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x13191F50)
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int ConfigChessboardPluginManager_TypeDefinitionIndex = 62584;
+	inline static constexpr unsigned int ConfigChessboardPluginManager_TypeDefinitionIndex = 45517;
 
 	class ConfigChessboardPluginManager : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::LLCFODKNNLB*>** StaticGet_GGBMKDKPCIE()
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::KPEJGDLFFGH*>** StaticGet_EIBIEPCCBJC()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::LLCFODKNNLB*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigChessboardPluginManager_TypeDefinitionIndex)->GetStaticField(0x46CC0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::KPEJGDLFFGH*>**)Il2CppClass::FromTypeDefinitionIndex(ConfigChessboardPluginManager_TypeDefinitionIndex)->GetStaticField(0x4BA70);
 		}
-		// static const ::System::String* HFBBNNDOJFM; // 0x0
-		// static const ::System::String* DLINKKCLCCD; // 0x0
+		// static const ::System::String* LDJIOJOOMBD; // 0x0
+		// static const ::System::String* AMNIGMHKKJO; // 0x0
 
 		static ::System::Void _cctor()
 		{
@@ -45,39 +45,39 @@ namespace MoleMole::HollowChessboard
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_RESET_OFFSET))();
 		}
 
-		static ::Il2CppArray<::Foundation::AssetPath>* HGIDNDOPCAO()
+		static ::System::Void NELBOMJBPOL()
 		{
-			return ((::Il2CppArray<::Foundation::AssetPath>*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_HGIDNDOPCAO_OFFSET))();
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_NELBOMJBPOL_OFFSET))();
 		}
 
-		static ::LLCFODKNNLB* AJFJMCNBJFM(::System::String* HHBKGNAMDJN)
+		static ::System::Void OALFCBHCICA(::System::Single CMAMOLLCAJB, ::System::Action_1<::System::Single>* HACCGEHBGIM, ::System::Action_1<::System::String*>* PFMDDKMKGOI, ::System::String* BEPHKLCCNAF)
 		{
-			return ((::LLCFODKNNLB*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_AJFJMCNBJFM_OFFSET))(HHBKGNAMDJN);
+			return ((::System::Void(*)(::System::Single, ::System::Action_1<::System::Single>*, ::System::Action_1<::System::String*>*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_OALFCBHCICA_OFFSET))(CMAMOLLCAJB, HACCGEHBGIM, PFMDDKMKGOI, BEPHKLCCNAF);
 		}
 
-		static ::System::Void CPDFCDONECK(::System::Boolean GHOLINNCJCE, ::System::Action* IBNICCGMILF)
+		static ::System::Void BPABFIKNAMI(::System::Boolean JJFLDBGACAE, ::System::Action* CJOMFDLAFLI)
 		{
-			return ((::System::Void(*)(::System::Boolean, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_CPDFCDONECK_OFFSET))(GHOLINNCJCE, IBNICCGMILF);
+			return ((::System::Void(*)(::System::Boolean, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_BPABFIKNAMI_OFFSET))(JJFLDBGACAE, CJOMFDLAFLI);
 		}
 
-		static ::System::Collections::IEnumerator* OECFMDLGAOC(::System::Single HBFKHANEEND, ::System::Action_1<::System::Single>* JOLIEKHCGDJ)
+		static ::KPEJGDLFFGH* AEDOGOEKMJI(::System::String* GKPPEDCFLFA)
 		{
-			return ((::System::Collections::IEnumerator*(*)(::System::Single, ::System::Action_1<::System::Single>*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_OECFMDLGAOC_OFFSET))(HBFKHANEEND, JOLIEKHCGDJ);
+			return ((::KPEJGDLFFGH*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_AEDOGOEKMJI_OFFSET))(GKPPEDCFLFA);
 		}
 
-		static ::System::Void DGMLFELCAIO(::System::Single HBFKHANEEND, ::System::Action_1<::System::Single>* JOLIEKHCGDJ, ::System::Action_1<::System::String*>* MGAKJHJAGJI, ::System::String* GDGGMIJHAJJ)
+		static ::Il2CppArray<::Foundation::AssetPath>* ACBINBCJBEC()
 		{
-			return ((::System::Void(*)(::System::Single, ::System::Action_1<::System::Single>*, ::System::Action_1<::System::String*>*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_DGMLFELCAIO_OFFSET))(HBFKHANEEND, JOLIEKHCGDJ, MGAKJHJAGJI, GDGGMIJHAJJ);
+			return ((::Il2CppArray<::Foundation::AssetPath>*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_ACBINBCJBEC_OFFSET))();
 		}
 
-		static ::System::Boolean INAPNCICFAP(::Foundation::AssetPath IEEPOKBMJKC, ::Foundation::AssetRequestHandle& FCEIKAIDHPM)
+		static ::System::Boolean HPFMGJDMNAG(::Foundation::AssetPath JCDFCBKNAPG, ::Foundation::AssetRequestHandle& BKEJKCDFKHE)
 		{
-			return ((::System::Boolean(*)(::Foundation::AssetPath, ::Foundation::AssetRequestHandle&))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_INAPNCICFAP_OFFSET))(IEEPOKBMJKC, FCEIKAIDHPM);
+			return ((::System::Boolean(*)(::Foundation::AssetPath, ::Foundation::AssetRequestHandle&))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_HPFMGJDMNAG_OFFSET))(JCDFCBKNAPG, BKEJKCDFKHE);
 		}
 
-		static ::System::Void MFNJBPJCDLI()
+		static ::System::Collections::IEnumerator* BJPDEHNLALN(::System::Single CMAMOLLCAJB, ::System::Action_1<::System::Single>* HACCGEHBGIM)
 		{
-			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_MFNJBPJCDLI_OFFSET))();
+			return ((::System::Collections::IEnumerator*(*)(::System::Single, ::System::Action_1<::System::Single>*))((::PBYTE)hIl2Cpp + MOLEMOLE_HOLLOWCHESSBOARD_CONFIGCHESSBOARDPLUGINMANAGER_BJPDEHNLALN_OFFSET))(CMAMOLLCAJB, HACCGEHBGIM);
 		}
 	};
 }

@@ -6,13 +6,13 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CHECKSUMMONEDENTITY_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x131C3790)
-#define MOLEMOLE_CHECKSUMMONEDENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x131C3A60)
-#define MOLEMOLE_CHECKSUMMONEDENTITY___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x131C3AF0)
+#define MOLEMOLE_CHECKSUMMONEDENTITY_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1450BEB0)
+#define MOLEMOLE_CHECKSUMMONEDENTITY__CTOR_OFFSET UNITYSDK_OFFSET(0x1450C180)
+#define MOLEMOLE_CHECKSUMMONEDENTITY___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1450C210)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CheckSummonedEntity_TypeDefinitionIndex = 40554;
+	inline static constexpr unsigned int CheckSummonedEntity_TypeDefinitionIndex = 90989;
 
 	class CheckSummonedEntity : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{

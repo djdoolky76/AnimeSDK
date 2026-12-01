@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SceneObject_MainCityCurveMove_Animation_SceneObjActionStateInfo_TypeDefinitionIndex = 65839;
+	inline static constexpr unsigned int SceneObject_MainCityCurveMove_Animation_SceneObjActionStateInfo_TypeDefinitionIndex = 95923;
 
 	struct alignas(8) SceneObject_MainCityCurveMove_Animation_SceneObjActionStateInfo
 	{

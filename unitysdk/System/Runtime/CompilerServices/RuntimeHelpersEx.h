@@ -4,7 +4,7 @@
 
 namespace System::Runtime::CompilerServices
 {
-	inline static constexpr unsigned int RuntimeHelpersEx_TypeDefinitionIndex = 28233;
+	inline static constexpr unsigned int RuntimeHelpersEx_TypeDefinitionIndex = 29053;
 
 	class RuntimeHelpersEx : public ::System::Object
 	{

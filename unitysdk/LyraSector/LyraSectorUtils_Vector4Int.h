@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define LYRASECTOR_LYRASECTORUTILS_VECTOR4INT__CTOR_OFFSET UNITYSDK_OFFSET(0x6C98D0)
+#define LYRASECTOR_LYRASECTORUTILS_VECTOR4INT__CTOR_OFFSET UNITYSDK_OFFSET(0x749C20)
 
 namespace LyraSector
 {
-	inline static constexpr unsigned int LyraSectorUtils_Vector4Int_TypeDefinitionIndex = 26255;
+	inline static constexpr unsigned int LyraSectorUtils_Vector4Int_TypeDefinitionIndex = 27516;
 
 	struct alignas(4) LyraSectorUtils_Vector4Int
 	{

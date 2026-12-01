@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_CONFIGVIEWOBJECTMISC_PROJECTILEDROP_BHHCPCGABJI_OFFSET UNITYSDK_OFFSET(0x6C45C0)
+#define MOLEMOLE_CONFIG_CONFIGVIEWOBJECTMISC_PROJECTILEDROP_NNJKLJBDHMD_OFFSET UNITYSDK_OFFSET(0x8CC510)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigViewObjectMisc_ProjectileDrop_TypeDefinitionIndex = 57425;
+	inline static constexpr unsigned int ConfigViewObjectMisc_ProjectileDrop_TypeDefinitionIndex = 79515;
 
 	struct alignas(8) ConfigViewObjectMisc_ProjectileDrop
 	{
@@ -20,9 +20,9 @@ namespace MoleMole::Config
 		::System::Single totalDuration; // 0x28
 		::System::Single launchHeight; // 0x2C
 
-		::UnityEngine::AnimationCurve* BHHCPCGABJI()
+		::UnityEngine::AnimationCurve* NNJKLJBDHMD()
 		{
-			return ((::UnityEngine::AnimationCurve*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGVIEWOBJECTMISC_PROJECTILEDROP_BHHCPCGABJI_OFFSET))(this);
+			return ((::UnityEngine::AnimationCurve*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGVIEWOBJECTMISC_PROJECTILEDROP_NNJKLJBDHMD_OFFSET))(this);
 		}
 	};
 }

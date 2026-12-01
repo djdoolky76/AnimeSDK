@@ -6,23 +6,23 @@
 #include "unitysdk/System/NumberBuffer.h"
 #include "unitysdk/System/ReadOnlySpan_1_F48FB86071006F3E.h"
 
-#define SYSTEM_BUFFERS_TEXT_UTF8PARSER_TRYPARSENUMBER_OFFSET UNITYSDK_OFFSET(0x1F41E480)
-#define SYSTEM_BUFFERS_TEXT_UTF8PARSER_TRYPARSEUINT32D_OFFSET UNITYSDK_OFFSET(0x1F41EF40)
-#define SYSTEM_BUFFERS_TEXT_UTF8PARSER_TRYPARSE_OFFSET UNITYSDK_OFFSET(0x1F41E260)
-#define SYSTEM_BUFFERS_TEXT_UTF8PARSER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F41F500)
+#define SYSTEM_BUFFERS_TEXT_UTF8PARSER_TRYPARSENUMBER_OFFSET UNITYSDK_OFFSET(0x20A87740)
+#define SYSTEM_BUFFERS_TEXT_UTF8PARSER_TRYPARSEUINT32D_OFFSET UNITYSDK_OFFSET(0x20A88200)
+#define SYSTEM_BUFFERS_TEXT_UTF8PARSER_TRYPARSE_OFFSET UNITYSDK_OFFSET(0x20A87520)
+#define SYSTEM_BUFFERS_TEXT_UTF8PARSER__CCTOR_OFFSET UNITYSDK_OFFSET(0x20A887C0)
 
 namespace System::Buffers::Text
 {
-	inline static constexpr unsigned int Utf8Parser_TypeDefinitionIndex = 6598;
+	inline static constexpr unsigned int Utf8Parser_TypeDefinitionIndex = 6601;
 
 	class Utf8Parser : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_daysToMonth365()
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_daysToMonth366()
 		{
 			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(Utf8Parser_TypeDefinitionIndex)->GetStaticField(0x59F0);
 		}
-		static ::Il2CppArray<::System::Int32>** StaticGet_s_daysToMonth366()
+		static ::Il2CppArray<::System::Int32>** StaticGet_s_daysToMonth365()
 		{
 			return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(Utf8Parser_TypeDefinitionIndex)->GetStaticField(0x59F8);
 		}

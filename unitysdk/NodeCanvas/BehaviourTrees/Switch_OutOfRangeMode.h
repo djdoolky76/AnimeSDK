@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Switch_OutOfRangeMode_TypeDefinitionIndex = 30392;
+	inline static constexpr unsigned int Switch_OutOfRangeMode_TypeDefinitionIndex = 31559;
 
 	enum class Switch_OutOfRangeMode : ::System::Int32
 	{

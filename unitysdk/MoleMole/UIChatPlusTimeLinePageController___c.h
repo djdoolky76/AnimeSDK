@@ -4,24 +4,24 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UICHATPLUSTIMELINEPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1738DF10)
-#define MOLEMOLE_UICHATPLUSTIMELINEPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1738DF50)
-#define MOLEMOLE_UICHATPLUSTIMELINEPAGECONTROLLER___C__ONNORMALGRAPHEXIT_B__37_0_OFFSET UNITYSDK_OFFSET(0x1738DF60)
+#define MOLEMOLE_UICHATPLUSTIMELINEPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x19141C60)
+#define MOLEMOLE_UICHATPLUSTIMELINEPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x19141CA0)
+#define MOLEMOLE_UICHATPLUSTIMELINEPAGECONTROLLER___C__ONNORMALGRAPHEXIT_B__37_0_OFFSET UNITYSDK_OFFSET(0x19141CB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIChatPlusTimeLinePageController___c_TypeDefinitionIndex = 42315;
+	inline static constexpr unsigned int UIChatPlusTimeLinePageController___c_TypeDefinitionIndex = 68510;
 
 	class UIChatPlusTimeLinePageController___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__37_0()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIChatPlusTimeLinePageController___c_TypeDefinitionIndex)->GetStaticField(0x4EA90);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIChatPlusTimeLinePageController___c_TypeDefinitionIndex)->GetStaticField(0x50FC0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIChatPlusTimeLinePageController___c_TypeDefinitionIndex)->GetStaticField(0x4EA98);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIChatPlusTimeLinePageController___c_TypeDefinitionIndex)->GetStaticField(0x50FC8);
 		}
 
 		static ::System::Void _cctor()

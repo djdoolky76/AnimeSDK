@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int IConstraintData_TypeDefinitionIndex = 32989;
+	inline static constexpr unsigned int IConstraintData_TypeDefinitionIndex = 33897;
 
 	class IConstraintData
 	{

@@ -4,7 +4,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int AdditiveCameraSequenceTrack_3_TypeDefinitionIndex = 36531;
+	inline static constexpr unsigned int AdditiveCameraSequenceTrack_3_TypeDefinitionIndex = 37449;
 
 	template <typename T1, typename T2, typename T3>
 	class AdditiveCameraSequenceTrack_3 : public ::System::Object

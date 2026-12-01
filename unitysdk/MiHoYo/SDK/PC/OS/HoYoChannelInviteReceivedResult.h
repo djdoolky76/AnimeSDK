@@ -6,12 +6,12 @@ namespace MiHoYo::SDK::PC::OS { class DiscordInviteReceivedExtension; }
 namespace MiHoYo::SDK::PC::OS { class XboxInviteReceivedExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITERECEIVEDRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DA33110)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITERECEIVEDRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA33120)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITERECEIVEDRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1F065990)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITERECEIVEDRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0659A0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelInviteReceivedResult_TypeDefinitionIndex = 19935;
+	inline static constexpr unsigned int HoYoChannelInviteReceivedResult_TypeDefinitionIndex = 20501;
 
 	class HoYoChannelInviteReceivedResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{

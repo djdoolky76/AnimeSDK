@@ -6,12 +6,12 @@
 
 namespace System { class String; }
 
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS5_0__CASE5_THEN_B__1_OFFSET UNITYSDK_OFFSET(0x1F374C40)
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F370F40)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS5_0__CASE5_THEN_B__1_OFFSET UNITYSDK_OFFSET(0x208EF760)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS5_0__CTOR_OFFSET UNITYSDK_OFFSET(0x208EBA70)
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass5_0_TypeDefinitionIndex = 8218;
+	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass5_0_TypeDefinitionIndex = 7937;
 
 	class AssetLoadGraphTest___c__DisplayClass5_0 : public ::System::Object
 	{

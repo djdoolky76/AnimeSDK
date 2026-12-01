@@ -5,7 +5,7 @@
 
 namespace Foundation::Geometry
 {
-	inline static constexpr unsigned int ConicSection2D_1_TypeDefinitionIndex = 8780;
+	inline static constexpr unsigned int ConicSection2D_1_TypeDefinitionIndex = 8732;
 
 	template <typename T>
 	struct alignas(8) ConicSection2D_1

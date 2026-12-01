@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation::ViewObject::Structures
 {
-	inline static constexpr unsigned int FChatUIClosedEventArgs_TypeDefinitionIndex = 61480;
+	inline static constexpr unsigned int FChatUIClosedEventArgs_TypeDefinitionIndex = 48582;
 
 	struct alignas(8) FChatUIClosedEventArgs
 	{

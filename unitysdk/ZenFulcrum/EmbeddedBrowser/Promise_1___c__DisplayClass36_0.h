@@ -11,7 +11,7 @@ namespace ZenFulcrum::EmbeddedBrowser { class Promise; }
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Promise_1___c__DisplayClass36_0_TypeDefinitionIndex = 32797;
+	inline static constexpr unsigned int Promise_1___c__DisplayClass36_0_TypeDefinitionIndex = 33705;
 
 	template <typename T>
 	class Promise_1___c__DisplayClass36_0 : public ::System::Object

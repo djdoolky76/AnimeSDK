@@ -6,28 +6,29 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER_PANELDATA_GET_HASBUBBLE_OFFSET UNITYSDK_OFFSET(0x199D8550)
-#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER_PANELDATA_GET_HASREDDOT_OFFSET UNITYSDK_OFFSET(0x199D8420)
-#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER_PANELDATA_GET_NOTIFYPRIORITY_OFFSET UNITYSDK_OFFSET(0x199D8570)
-#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x199D85E0)
+#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER_PANELDATA_GET_HASBUBBLE_OFFSET UNITYSDK_OFFSET(0x1B2A42F0)
+#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER_PANELDATA_GET_HASREDDOT_OFFSET UNITYSDK_OFFSET(0x1B2A41C0)
+#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER_PANELDATA_GET_NOTIFYPRIORITY_OFFSET UNITYSDK_OFFSET(0x1B2A4310)
+#define MOLEMOLE_UIHANDBOOKRABITEMROWWIDGETCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2A4380)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookRABItemRowWidgetController_PanelData_TypeDefinitionIndex = 60898;
+	inline static constexpr unsigned int UIHandBookRABItemRowWidgetController_PanelData_TypeDefinitionIndex = 76606;
 
 	class UIHandBookRABItemRowWidgetController_PanelData : public ::System::Object
 	{
 	public:
-		::System::String* LockDescText; // 0x10
+		::System::String* TitleKey; // 0x10
 		::System::String* LockTitleKey; // 0x18
-		::System::String* TitleKey; // 0x20
+		::System::String* LockDescText; // 0x20
 		::System::String* BtnTipsKey; // 0x28
-		::System::Int32 LockTipGroupId; // 0x30
-		::System::Int32 LockAccessId; // 0x34
-		::System::Int32 ShowPriority; // 0x38
-		::MoleMole::UIHandBookRABItemRowWidgetController_RABSectionType SectionType; // 0x3C
-		::Share::ENotificationBadgeType RedSignType; // 0x40
-		::System::Boolean IsLocked; // 0x44
+		::System::Int32 LockAccessId; // 0x30
+		::Share::ENotificationBadgeType RedSignType; // 0x34
+		::System::Int32 LockTipGroupId; // 0x38
+		::System::Boolean IsLocked; // 0x3C
+		::System::Byte _padding0[0x3];
+		::System::Int32 ShowPriority; // 0x40
+		::MoleMole::UIHandBookRABItemRowWidgetController_RABSectionType SectionType; // 0x44
 
 		::System::Void _ctor()
 		{

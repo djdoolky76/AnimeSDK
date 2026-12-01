@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int MemoryFormatter_1_TypeDefinitionIndex = 30283;
+	inline static constexpr unsigned int MemoryFormatter_1_TypeDefinitionIndex = 30814;
 
 	template <typename T>
 	class MemoryFormatter_1 : public ::System::Object

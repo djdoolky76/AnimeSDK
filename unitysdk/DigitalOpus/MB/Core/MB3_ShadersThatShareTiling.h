@@ -7,21 +7,21 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Material; }
 
-#define DIGITALOPUS_MB_CORE_MB3_SHADERSTHATSHARETILING_GETSCALEANDOFFSETFORTEXTUREPROP_OFFSET UNITYSDK_OFFSET(0x1E9EABD0)
-#define DIGITALOPUS_MB_CORE_MB3_SHADERSTHATSHARETILING_GETSHADERSTHATSHARETILING_OFFSET UNITYSDK_OFFSET(0x1E9EA7F0)
-#define DIGITALOPUS_MB_CORE_MB3_SHADERSTHATSHARETILING_INIT_OFFSET UNITYSDK_OFFSET(0x1E9EA830)
-#define DIGITALOPUS_MB_CORE_MB3_SHADERSTHATSHARETILING__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9EAE20)
+#define DIGITALOPUS_MB_CORE_MB3_SHADERSTHATSHARETILING_GETSCALEANDOFFSETFORTEXTUREPROP_OFFSET UNITYSDK_OFFSET(0x2011A600)
+#define DIGITALOPUS_MB_CORE_MB3_SHADERSTHATSHARETILING_GETSHADERSTHATSHARETILING_OFFSET UNITYSDK_OFFSET(0x2011A220)
+#define DIGITALOPUS_MB_CORE_MB3_SHADERSTHATSHARETILING_INIT_OFFSET UNITYSDK_OFFSET(0x2011A260)
+#define DIGITALOPUS_MB_CORE_MB3_SHADERSTHATSHARETILING__CTOR_OFFSET UNITYSDK_OFFSET(0x2011A850)
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB3_ShadersThatShareTiling_TypeDefinitionIndex = 96272;
+	inline static constexpr unsigned int MB3_ShadersThatShareTiling_TypeDefinitionIndex = 100318;
 
 	class MB3_ShadersThatShareTiling : public ::System::Object
 	{
 	public:
 		static ::DigitalOpus::MB::Core::MB3_ShadersThatShareTiling** StaticGet__singleton()
 		{
-			return (::DigitalOpus::MB::Core::MB3_ShadersThatShareTiling**)Il2CppClass::FromTypeDefinitionIndex(MB3_ShadersThatShareTiling_TypeDefinitionIndex)->GetStaticField(0x52DB0);
+			return (::DigitalOpus::MB::Core::MB3_ShadersThatShareTiling**)Il2CppClass::FromTypeDefinitionIndex(MB3_ShadersThatShareTiling_TypeDefinitionIndex)->GetStaticField(0x567A0);
 		}
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* shadersThatShareTiling; // 0x10
 

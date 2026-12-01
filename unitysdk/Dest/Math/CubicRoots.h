@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define DEST_MATH_CUBICROOTS_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x97B2E0)
+#define DEST_MATH_CUBICROOTS_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x9FF4C0)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int CubicRoots_TypeDefinitionIndex = 34993;
+	inline static constexpr unsigned int CubicRoots_TypeDefinitionIndex = 35901;
 
 	struct alignas(4) CubicRoots
 	{

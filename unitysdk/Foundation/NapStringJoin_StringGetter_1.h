@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NapStringJoin_StringGetter_1_TypeDefinitionIndex = 8352;
+	inline static constexpr unsigned int NapStringJoin_StringGetter_1_TypeDefinitionIndex = 7907;
 
 	template <typename T>
 	class NapStringJoin_StringGetter_1 : public ::System::MulticastDelegate

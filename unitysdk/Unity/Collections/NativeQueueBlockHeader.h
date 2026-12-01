@@ -4,7 +4,7 @@
 
 namespace Unity::Collections
 {
-	inline static constexpr unsigned int NativeQueueBlockHeader_TypeDefinitionIndex = 18022;
+	inline static constexpr unsigned int NativeQueueBlockHeader_TypeDefinitionIndex = 18582;
 
 	struct alignas(8) NativeQueueBlockHeader
 	{

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELBLOCKLISTPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1CAE1080)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELBLOCKLISTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1CAE1090)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELBLOCKLISTPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1E10C320)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELBLOCKLISTPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E10C330)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelBlockListParams_TypeDefinitionIndex = 19912;
+	inline static constexpr unsigned int HoYoChannelBlockListParams_TypeDefinitionIndex = 20478;
 
 	class HoYoChannelBlockListParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{

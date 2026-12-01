@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_UpdateCustomRenderTextures_TypeDefinitionIndex = 5638;
+	inline static constexpr unsigned int PostLateUpdate_UpdateCustomRenderTextures_TypeDefinitionIndex = 5641;
 
 	struct alignas(4) PostLateUpdate_UpdateCustomRenderTextures
 	{

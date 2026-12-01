@@ -3,10 +3,10 @@
 #include "unitysdk/FreeCam_RotationAxes.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define FREECAM_UPDATE_OFFSET UNITYSDK_OFFSET(0x142C2BB0)
-#define FREECAM__CTOR_OFFSET UNITYSDK_OFFSET(0x142C31C0)
+#define FREECAM_UPDATE_OFFSET UNITYSDK_OFFSET(0x13B77E20)
+#define FREECAM__CTOR_OFFSET UNITYSDK_OFFSET(0x13B78430)
 
-inline static constexpr unsigned int FreeCam_TypeDefinitionIndex = 75354;
+inline static constexpr unsigned int FreeCam_TypeDefinitionIndex = 67204;
 
 class FreeCam : public ::UnityEngine::MonoBehaviour
 {

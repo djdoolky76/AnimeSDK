@@ -5,11 +5,11 @@
 namespace System { template <typename T> class Func_1; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define UNREALTYPES_STRUCTPROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2B50A0)
+#define UNREALTYPES_STRUCTPROPERTYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F752D90)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int StructPropertyParams_TypeDefinitionIndex = 27784;
+	inline static constexpr unsigned int StructPropertyParams_TypeDefinitionIndex = 28678;
 
 	class StructPropertyParams : public ::UnrealTypes::PropertyParamsBase
 	{

@@ -12,12 +12,13 @@ namespace System::Collections { class IEnumerable; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_TIMELINEDATAEXTRA_GETIDS_OFFSET UNITYSDK_OFFSET(0x1882AF10)
-#define MOLEMOLE_TIMELINEDATAEXTRA__CTOR_OFFSET UNITYSDK_OFFSET(0x1882B050)
+#define MOLEMOLE_TIMELINEDATAEXTRA_COLLECTROOTTRANSFORMSCENEOBJTAGREBIND_OFFSET UNITYSDK_OFFSET(0x1B0C8A90)
+#define MOLEMOLE_TIMELINEDATAEXTRA_GETIDS_OFFSET UNITYSDK_OFFSET(0x1B0C8950)
+#define MOLEMOLE_TIMELINEDATAEXTRA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B0C8E00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TimelineDataExtra_TypeDefinitionIndex = 90381;
+	inline static constexpr unsigned int TimelineDataExtra_TypeDefinitionIndex = 84637;
 
 	class TimelineDataExtra : public ::System::Object
 	{
@@ -46,14 +47,15 @@ namespace MoleMole
 		::System::Boolean DisableHizCulling; // 0x70
 		::System::Boolean ForceNPCLOD; // 0x71
 		::System::Boolean ForceOpenDither; // 0x72
-		::System::Boolean muteCameraDither; // 0x73
-		::System::Boolean muteAllCameraDither; // 0x74
-		::System::Boolean muteLocalAvatarCameraDither; // 0x75
-		::System::Boolean muteAvatarCameraDither; // 0x76
-		::System::Boolean muteMonsterCameraDither; // 0x77
-		::System::Boolean muteBuddyCameraDither; // 0x78
-		::System::Boolean muteCustomAbilityTarget; // 0x79
-		::System::Byte _padding4[0x6];
+		::System::Boolean SkipMainEvaluateAfterHoldEnd; // 0x73
+		::System::Boolean muteCameraDither; // 0x74
+		::System::Boolean muteAllCameraDither; // 0x75
+		::System::Boolean muteLocalAvatarCameraDither; // 0x76
+		::System::Boolean muteAvatarCameraDither; // 0x77
+		::System::Boolean muteMonsterCameraDither; // 0x78
+		::System::Boolean muteBuddyCameraDither; // 0x79
+		::System::Boolean muteCustomAbilityTarget; // 0x7A
+		::System::Byte _padding4[0x5];
 		::System::Collections::Generic::List_1<::System::String*>* CustomAbilityTargetKeyList; // 0x80
 		::System::Boolean ForceSyncLoad; // 0x88
 		::System::Boolean ForceDisableAllColliderInTimelinePrefab; // 0x89
@@ -79,17 +81,18 @@ namespace MoleMole
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::GameplayTag>* RuntimeTimelineObjTransformDict; // 0xD8
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::GameplayTag>* RootTransformEntityTagRebindDict; // 0xE0
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::GameplayTag>* RootTransformSceneObjTagRebindDict; // 0xE8
-		::System::Boolean EnableSeamlessTimeline; // 0xF0
-		::System::Boolean EnableSeamlessTimelineBlendIn; // 0xF1
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::GameplayTag>* RootTransformSceneObjTagRebindDictFromEditor; // 0xF0
+		::System::Boolean EnableSeamlessTimeline; // 0xF8
+		::System::Boolean EnableSeamlessTimelineBlendIn; // 0xF9
 		::System::Byte _padding8[0x6];
-		::Cinemachine::CinemachineBlendDefinition SeamlessTimelineCameraCustomBlendIn; // 0xF8
-		::System::Boolean EnableSeamlessTimelineBlendOut; // 0x108
+		::Cinemachine::CinemachineBlendDefinition SeamlessTimelineCameraCustomBlendIn; // 0x100
+		::System::Boolean EnableSeamlessTimelineBlendOut; // 0x110
 		::System::Byte _padding9[0x7];
-		::Cinemachine::CinemachineBlendDefinition SeamlessTimelineCameraCustomBlendOut; // 0x110
-		::System::Boolean UsePipelineBlendCamera; // 0x120
-		::System::Boolean skipTimelineCutsceneFadeOut; // 0x121
+		::Cinemachine::CinemachineBlendDefinition SeamlessTimelineCameraCustomBlendOut; // 0x118
+		::System::Boolean UsePipelineBlendCamera; // 0x128
+		::System::Boolean skipTimelineCutsceneFadeOut; // 0x129
 		::System::Byte _padding10[0x2];
-		::MoleMole::ParallelTimelineTimeScaleType ParallelTimelineTickTimeScaleType; // 0x124
+		::MoleMole::ParallelTimelineTimeScaleType ParallelTimelineTickTimeScaleType; // 0x12C
 
 		::System::Void _ctor()
 		{
@@ -99,6 +102,11 @@ namespace MoleMole
 		static ::System::Collections::IEnumerable* GetIDs()
 		{
 			return ((::System::Collections::IEnumerable*(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINEDATAEXTRA_GETIDS_OFFSET))();
+		}
+
+		::System::Void CollectRootTransformSceneObjTagRebind(::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::GameplayTag>* result)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::GameplayTag>*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINEDATAEXTRA_COLLECTROOTTRANSFORMSCENEOBJTAGREBIND_OFFSET))(this, result);
 		}
 	};
 }

@@ -5,18 +5,18 @@
 namespace MoleMole { class UIStrategyGuidePageController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS71_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13AFF200)
-#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS71_0__REFRESHRECOMMENDTEAMPANEL_B__0_OFFSET UNITYSDK_OFFSET(0x13AFF210)
+#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS71_0__CTOR_OFFSET UNITYSDK_OFFSET(0x172BC900)
+#define MOLEMOLE_UISTRATEGYGUIDEPAGECONTROLLER___C__DISPLAYCLASS71_0__REFRESHRECOMMENDTEAMPANEL_B__0_OFFSET UNITYSDK_OFFSET(0x172BC910)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuidePageController___c__DisplayClass71_0_TypeDefinitionIndex = 52231;
+	inline static constexpr unsigned int UIStrategyGuidePageController___c__DisplayClass71_0_TypeDefinitionIndex = 48655;
 
 	class UIStrategyGuidePageController___c__DisplayClass71_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* top1Ids; // 0x10
-		::MoleMole::UIStrategyGuidePageController* __4__this; // 0x18
+		::MoleMole::UIStrategyGuidePageController* __4__this; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* top1Ids; // 0x18
 
 		::System::Void _ctor()
 		{

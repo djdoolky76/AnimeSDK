@@ -5,12 +5,12 @@
 
 namespace MoleMole::FlowCanvas::Nodes { class LDHollowShowCountDownUINode; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHOLLOWSHOWCOUNTDOWNUINODE___C__DISPLAYCLASS19_0__BEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x130C7FB0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDHOLLOWSHOWCOUNTDOWNUINODE___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x130C7FA0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHOLLOWSHOWCOUNTDOWNUINODE___C__DISPLAYCLASS19_0__BEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1C2D4610)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDHOLLOWSHOWCOUNTDOWNUINODE___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2D4600)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDHollowShowCountDownUINode___c__DisplayClass19_0_TypeDefinitionIndex = 74491;
+	inline static constexpr unsigned int LDHollowShowCountDownUINode___c__DisplayClass19_0_TypeDefinitionIndex = 89403;
 
 	class LDHollowShowCountDownUINode___c__DisplayClass19_0 : public ::System::Object
 	{

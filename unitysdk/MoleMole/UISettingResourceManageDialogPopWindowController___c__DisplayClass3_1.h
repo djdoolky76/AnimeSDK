@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class CFLGDJEMLAF;
+class JBPGCMIAOBI;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS3_1__CTOR_OFFSET UNITYSDK_OFFSET(0x167C55F0)
-#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS3_1__ONUIINIT_B__4_OFFSET UNITYSDK_OFFSET(0x167C5600)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS3_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A204D80)
+#define MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS3_1__ONUIINIT_B__4_OFFSET UNITYSDK_OFFSET(0x1A204D90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISettingResourceManageDialogPopWindowController___c__DisplayClass3_1_TypeDefinitionIndex = 48220;
+	inline static constexpr unsigned int UISettingResourceManageDialogPopWindowController___c__DisplayClass3_1_TypeDefinitionIndex = 42813;
 
 	template <typename T>
 	class UISettingResourceManageDialogPopWindowController___c__DisplayClass3_1 : public ::System::Object
@@ -24,9 +24,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS3_1__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _OnUIInit_b__4(::CFLGDJEMLAF* itemData)
+		::System::Void _OnUIInit_b__4(::JBPGCMIAOBI* itemData)
 		{
-			return ((::System::Void(*)(::PVOID, ::CFLGDJEMLAF*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS3_1__ONUIINIT_B__4_OFFSET))(this, itemData);
+			return ((::System::Void(*)(::PVOID, ::JBPGCMIAOBI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISETTINGRESOURCEMANAGEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS3_1__ONUIINIT_B__4_OFFSET))(this, itemData);
 		}
 	};
 }

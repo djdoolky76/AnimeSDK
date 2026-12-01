@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EZenkovPyroisBlinkHoldInputType_TypeDefinitionIndex = 71140;
+	inline static constexpr unsigned int EZenkovPyroisBlinkHoldInputType_TypeDefinitionIndex = 96618;
 
 	enum class EZenkovPyroisBlinkHoldInputType : ::System::Int32
 	{

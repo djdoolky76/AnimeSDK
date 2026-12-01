@@ -4,12 +4,12 @@
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace UnityEngine { class Transform; }
 
-#define FLOWCANVAS_NODES_GETCHILDTRANSFORMS_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EBAB2C0)
-#define FLOWCANVAS_NODES_GETCHILDTRANSFORMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBAB300)
+#define FLOWCANVAS_NODES_GETCHILDTRANSFORMS_INVOKE_OFFSET UNITYSDK_OFFSET(0x202645A0)
+#define FLOWCANVAS_NODES_GETCHILDTRANSFORMS__CTOR_OFFSET UNITYSDK_OFFSET(0x202645E0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int GetChildTransforms_TypeDefinitionIndex = 30374;
+	inline static constexpr unsigned int GetChildTransforms_TypeDefinitionIndex = 31010;
 
 	class GetChildTransforms
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIRABBOSSSWEEPINFODIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16778140)
+#define MOLEMOLE_UIRABBOSSSWEEPINFODIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1898AF10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABBossSweepInfoDialogPopWindowController_Context_TypeDefinitionIndex = 88513;
+	inline static constexpr unsigned int UIRABBossSweepInfoDialogPopWindowController_Context_TypeDefinitionIndex = 60257;
 
 	class UIRABBossSweepInfoDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

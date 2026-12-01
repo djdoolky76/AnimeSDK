@@ -2,17 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIHOLLOWINFOEVENTATLASWIDGETCONTROLLER_EVENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A4094E0)
+#define MOLEMOLE_UIHOLLOWINFOEVENTATLASWIDGETCONTROLLER_EVENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C22BA90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowInfoEventAtlasWidgetController_EventData_TypeDefinitionIndex = 76860;
+	inline static constexpr unsigned int UIHollowInfoEventAtlasWidgetController_EventData_TypeDefinitionIndex = 94027;
 
 	class UIHollowInfoEventAtlasWidgetController_EventData : public ::System::Object
 	{
 	public:
-		::System::Int32 Id; // 0x10
-		::System::Boolean IsNewTips; // 0x14
+		::System::Boolean IsNewTips; // 0x10
+		::System::Byte _padding0[0x3];
+		::System::Int32 Id; // 0x14
 
 		::System::Void _ctor(::System::Int32 id, ::System::Boolean newTips)
 		{

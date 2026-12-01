@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Arcade/CompanionProject/CpSkillEffectData.h"
 
-#define MOLEMOLE_ARCADE_COMPANIONPROJECT_CPSKILLEFFECTBULLETDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3BC010)
+#define MOLEMOLE_ARCADE_COMPANIONPROJECT_CPSKILLEFFECTBULLETDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x200BC170)
 
 namespace MoleMole::Arcade::CompanionProject
 {
-	inline static constexpr unsigned int CpSkillEffectBulletData_TypeDefinitionIndex = 94400;
+	inline static constexpr unsigned int CpSkillEffectBulletData_TypeDefinitionIndex = 98502;
 
 	class CpSkillEffectBulletData : public ::MoleMole::Arcade::CompanionProject::CpSkillEffectData
 	{

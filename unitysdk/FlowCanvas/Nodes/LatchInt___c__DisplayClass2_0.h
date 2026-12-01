@@ -5,12 +5,12 @@
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas::Nodes { class LatchInt; }
 
-#define FLOWCANVAS_NODES_LATCHINT___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE97A00)
-#define FLOWCANVAS_NODES_LATCHINT___C__DISPLAYCLASS2_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1DE97A10)
+#define FLOWCANVAS_NODES_LATCHINT___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E4F00)
+#define FLOWCANVAS_NODES_LATCHINT___C__DISPLAYCLASS2_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1F4E4F10)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LatchInt___c__DisplayClass2_0_TypeDefinitionIndex = 29674;
+	inline static constexpr unsigned int LatchInt___c__DisplayClass2_0_TypeDefinitionIndex = 31501;
 
 	class LatchInt___c__DisplayClass2_0 : public ::System::Object
 	{

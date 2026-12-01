@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/MihoyoSerializedScriptableObject.h"
-#include "unitysdk/NDAKCMCCFLF.h"
+#include "unitysdk/LIFNLOCODFM.h"
 #include "unitysdk/MoleMole/Vector2Int.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK_GETPUSHINTERVAL_OFFSET UNITYSDK_OFFSET(0xFAC7390)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK_GETPUSHSTARTDELAY_OFFSET UNITYSDK_OFFSET(0xFAC7330)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK_GETSPRINGPUSHTRIGGERKEY_OFFSET UNITYSDK_OFFSET(0xFAC73F0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK__CTOR_OFFSET UNITYSDK_OFFSET(0xFAC7470)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK_GETPUSHINTERVAL_OFFSET UNITYSDK_OFFSET(0x125B74C0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK_GETPUSHSTARTDELAY_OFFSET UNITYSDK_OFFSET(0x125B7460)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK_GETSPRINGPUSHTRIGGERKEY_OFFSET UNITYSDK_OFFSET(0x125B7520)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK__CTOR_OFFSET UNITYSDK_OFFSET(0x125B75A0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowNpcPushBack_TypeDefinitionIndex = 56459;
+	inline static constexpr unsigned int ConfigHollowNpcPushBack_TypeDefinitionIndex = 92143;
 
 	class ConfigHollowNpcPushBack : public ::Foundation::MihoyoSerializedScriptableObject
 	{
@@ -35,14 +35,14 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK__CTOR_OFFSET))(this);
 		}
 
-		::System::Single GetPushStartDelay(::NDAKCMCCFLF type)
+		::System::Single GetPushStartDelay(::LIFNLOCODFM type)
 		{
-			return ((::System::Single(*)(::PVOID, ::NDAKCMCCFLF))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK_GETPUSHSTARTDELAY_OFFSET))(this, type);
+			return ((::System::Single(*)(::PVOID, ::LIFNLOCODFM))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK_GETPUSHSTARTDELAY_OFFSET))(this, type);
 		}
 
-		::System::Single GetPushInterval(::NDAKCMCCFLF type)
+		::System::Single GetPushInterval(::LIFNLOCODFM type)
 		{
-			return ((::System::Single(*)(::PVOID, ::NDAKCMCCFLF))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK_GETPUSHINTERVAL_OFFSET))(this, type);
+			return ((::System::Single(*)(::PVOID, ::LIFNLOCODFM))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGHOLLOWNPCPUSHBACK_GETPUSHINTERVAL_OFFSET))(this, type);
 		}
 
 		::System::String* GetSpringPushTriggerKey(::MoleMole::Vector2Int dir)

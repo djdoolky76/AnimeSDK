@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int IFilter_TypeDefinitionIndex = 37308;
+	inline static constexpr unsigned int IFilter_TypeDefinitionIndex = 38226;
 
 	class IFilter
 	{

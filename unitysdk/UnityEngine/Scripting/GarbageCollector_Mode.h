@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Scripting
 {
-	inline static constexpr unsigned int GarbageCollector_Mode_TypeDefinitionIndex = 5514;
+	inline static constexpr unsigned int GarbageCollector_Mode_TypeDefinitionIndex = 5517;
 
 	enum class GarbageCollector_Mode : ::System::Int32
 	{

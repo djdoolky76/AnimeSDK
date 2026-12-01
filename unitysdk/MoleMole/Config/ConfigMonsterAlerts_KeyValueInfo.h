@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class PNDIFMAINIM;
+class FOOFNOGHPCF;
 namespace MoleMole::Config { class ConfigMonsterAlerts_ConfigMonsterAlertItemSurrogate; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_KEYVALUEINFO__CTOR_1_OFFSET UNITYSDK_OFFSET(0x12775EE0)
-#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_KEYVALUEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x12775ED0)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_KEYVALUEINFO__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1C12E0C0)
+#define MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_KEYVALUEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1C12E0B0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMonsterAlerts_KeyValueInfo_TypeDefinitionIndex = 85199;
+	inline static constexpr unsigned int ConfigMonsterAlerts_KeyValueInfo_TypeDefinitionIndex = 83160;
 
 	class ConfigMonsterAlerts_KeyValueInfo : public ::System::Object
 	{
@@ -24,9 +24,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_KEYVALUEINFO__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _ctor_1(::System::String* _keyInst, ::PNDIFMAINIM* _valueInst)
+		::System::Void _ctor_1(::System::String* _keyInst, ::FOOFNOGHPCF* _valueInst)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::PNDIFMAINIM*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_KEYVALUEINFO__CTOR_1_OFFSET))(this, _keyInst, _valueInst);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::FOOFNOGHPCF*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGMONSTERALERTS_KEYVALUEINFO__CTOR_1_OFFSET))(this, _keyInst, _valueInst);
 		}
 	};
 }

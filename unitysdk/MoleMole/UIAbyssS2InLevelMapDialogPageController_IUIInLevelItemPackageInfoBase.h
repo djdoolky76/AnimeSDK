@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2InLevelMapDialogPageController_IUIInLevelItemPackageInfoBase_TypeDefinitionIndex = 45480;
+	inline static constexpr unsigned int UIAbyssS2InLevelMapDialogPageController_IUIInLevelItemPackageInfoBase_TypeDefinitionIndex = 54168;
 
 	class UIAbyssS2InLevelMapDialogPageController_IUIInLevelItemPackageInfoBase
 	{

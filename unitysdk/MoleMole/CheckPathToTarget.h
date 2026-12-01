@@ -11,28 +11,30 @@ namespace MoleMole::Battle { class Entity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::AI { class NavMeshPath; }
 
-#define MOLEMOLE_CHECKPATHTOTARGET_CHECKPATH_OFFSET UNITYSDK_OFFSET(0x1079E790)
-#define MOLEMOLE_CHECKPATHTOTARGET_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1079E5B0)
-#define MOLEMOLE_CHECKPATHTOTARGET_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1079E740)
-#define MOLEMOLE_CHECKPATHTOTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x1079ED10)
-#define MOLEMOLE_CHECKPATHTOTARGET___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1079EE00)
-#define MOLEMOLE_CHECKPATHTOTARGET___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1079EE90)
+#define MOLEMOLE_CHECKPATHTOTARGET_CHECKPATH_OFFSET UNITYSDK_OFFSET(0x13321850)
+#define MOLEMOLE_CHECKPATHTOTARGET_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13321670)
+#define MOLEMOLE_CHECKPATHTOTARGET_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x13321800)
+#define MOLEMOLE_CHECKPATHTOTARGET__CTOR_OFFSET UNITYSDK_OFFSET(0x13321EF0)
+#define MOLEMOLE_CHECKPATHTOTARGET___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x13321FE0)
+#define MOLEMOLE_CHECKPATHTOTARGET___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x13322070)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CheckPathToTarget_TypeDefinitionIndex = 78232;
+	inline static constexpr unsigned int CheckPathToTarget_TypeDefinitionIndex = 73577;
 
 	class CheckPathToTarget : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{
 	public:
 		::UnityEngine::AI::NavMeshPath* navpath; // 0x50
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x58
+		::Il2CppArray<::UnityEngine::Vector3>* navMeshPathCorners; // 0x58
 		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* _cachedDataPath; // 0x60
-		::MoleMole::Battle::Entity* _ownerEntity; // 0x68
-		::Il2CppArray<::UnityEngine::Vector3>* navMeshPathCorners; // 0x70
-		::MoleMole::Config::ValueCompareType compareType; // 0x78
-		::MoleMole::CheckPathToTarget_TargetType type; // 0x7C
-		::System::Single distance; // 0x80
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x68
+		::MoleMole::Battle::Entity* _ownerEntity; // 0x70
+		::MoleMole::CheckPathToTarget_TargetType type; // 0x78
+		::System::Boolean UseNavmeshAgentAreaMask; // 0x7C
+		::System::Byte _padding0[0x3];
+		::MoleMole::Config::ValueCompareType compareType; // 0x80
+		::System::Single distance; // 0x84
 
 		::System::Void _ctor()
 		{

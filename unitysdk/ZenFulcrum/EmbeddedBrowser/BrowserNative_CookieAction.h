@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative_CookieAction_TypeDefinitionIndex = 32670;
+	inline static constexpr unsigned int BrowserNative_CookieAction_TypeDefinitionIndex = 33578;
 
 	enum class BrowserNative_CookieAction : ::System::Int32
 	{

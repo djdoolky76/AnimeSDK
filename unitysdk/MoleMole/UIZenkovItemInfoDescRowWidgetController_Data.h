@@ -5,17 +5,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIZENKOVITEMINFODESCROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1138FFE0)
+#define MOLEMOLE_UIZENKOVITEMINFODESCROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13FBA8C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovItemInfoDescRowWidgetController_Data_TypeDefinitionIndex = 91585;
+	inline static constexpr unsigned int UIZenkovItemInfoDescRowWidgetController_Data_TypeDefinitionIndex = 59048;
 
 	class UIZenkovItemInfoDescRowWidgetController_Data : public ::System::Object
 	{
 	public:
-		::System::String* Desc; // 0x10
-		::System::String* Title; // 0x18
+		::System::String* Title; // 0x10
+		::System::String* Desc; // 0x18
 		::System::String* Num; // 0x20
 		::UnityEngine::Color NumColor; // 0x28
 

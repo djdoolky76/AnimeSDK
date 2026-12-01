@@ -3,7 +3,7 @@
 
 namespace ParadoxNotion::Serialization
 {
-	inline static constexpr unsigned int ISerializedReflectedInfo_TypeDefinitionIndex = 29155;
+	inline static constexpr unsigned int ISerializedReflectedInfo_TypeDefinitionIndex = 30075;
 
 	class ISerializedReflectedInfo
 	{

@@ -5,12 +5,12 @@
 
 namespace FlowCanvas { class FlowOutput; }
 
-#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDMETHODNODE___C__DISPLAYCLASS8_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AA770)
-#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDMETHODNODE___C__DISPLAYCLASS8_1__REGISTERPORTS_B__2_OFFSET UNITYSDK_OFFSET(0x1E7AA780)
+#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDMETHODNODE___C__DISPLAYCLASS8_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEC9F10)
+#define FLOWCANVAS_NODES_LEGACY_PUREREFLECTEDMETHODNODE___C__DISPLAYCLASS8_1__REGISTERPORTS_B__2_OFFSET UNITYSDK_OFFSET(0x1FEC9F20)
 
 namespace FlowCanvas::Nodes::Legacy
 {
-	inline static constexpr unsigned int PureReflectedMethodNode___c__DisplayClass8_1_TypeDefinitionIndex = 30181;
+	inline static constexpr unsigned int PureReflectedMethodNode___c__DisplayClass8_1_TypeDefinitionIndex = 30638;
 
 	template <typename T>
 	class PureReflectedMethodNode___c__DisplayClass8_1 : public ::System::Object

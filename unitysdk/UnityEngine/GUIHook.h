@@ -4,12 +4,12 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define UNITYENGINE_GUIHOOK_INVOKE_ONHOOKGUISETCHANGED_OFFSET UNITYSDK_OFFSET(0x1EDA5750)
-#define UNITYENGINE_GUIHOOK__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDA57B0)
+#define UNITYENGINE_GUIHOOK_INVOKE_ONHOOKGUISETCHANGED_OFFSET UNITYSDK_OFFSET(0x204BC4E0)
+#define UNITYENGINE_GUIHOOK__CTOR_OFFSET UNITYSDK_OFFSET(0x204BC540)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int GUIHook_TypeDefinitionIndex = 5346;
+	inline static constexpr unsigned int GUIHook_TypeDefinitionIndex = 5348;
 
 	class GUIHook : public ::System::Object
 	{

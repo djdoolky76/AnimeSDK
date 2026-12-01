@@ -3,7 +3,7 @@
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int InputDeviceCharacteristics_TypeDefinitionIndex = 27660;
+	inline static constexpr unsigned int InputDeviceCharacteristics_TypeDefinitionIndex = 28554;
 
 	enum class InputDeviceCharacteristics : ::System::UInt32
 	{

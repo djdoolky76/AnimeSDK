@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int PostProcessPass_Level_TypeDefinitionIndex = 26470;
+	inline static constexpr unsigned int PostProcessPass_Level_TypeDefinitionIndex = 28235;
 
 	struct alignas(4) PostProcessPass_Level
 	{

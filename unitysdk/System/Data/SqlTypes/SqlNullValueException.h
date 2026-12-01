@@ -5,12 +5,12 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define SYSTEM_DATA_SQLTYPES_SQLNULLVALUEEXCEPTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D309EE0)
-#define SYSTEM_DATA_SQLTYPES_SQLNULLVALUEEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1D309E10)
+#define SYSTEM_DATA_SQLTYPES_SQLNULLVALUEEXCEPTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EA2D840)
+#define SYSTEM_DATA_SQLTYPES_SQLNULLVALUEEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA2D770)
 
 namespace System::Data::SqlTypes
 {
-	inline static constexpr unsigned int SqlNullValueException_TypeDefinitionIndex = 37390;
+	inline static constexpr unsigned int SqlNullValueException_TypeDefinitionIndex = 38308;
 
 	class SqlNullValueException : public ::System::Data::SqlTypes::SqlTypeException
 	{

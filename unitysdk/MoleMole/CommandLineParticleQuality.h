@@ -6,13 +6,13 @@
 namespace MoleMole { class ParticleQualityProfileContext; }
 namespace System { class Object; }
 
-#define MOLEMOLE_COMMANDLINEPARTICLEQUALITY_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x19B02890)
-#define MOLEMOLE_COMMANDLINEPARTICLEQUALITY_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x19B02A20)
-#define MOLEMOLE_COMMANDLINEPARTICLEQUALITY__CTOR_OFFSET UNITYSDK_OFFSET(0x19B029E0)
+#define MOLEMOLE_COMMANDLINEPARTICLEQUALITY_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x13326FC0)
+#define MOLEMOLE_COMMANDLINEPARTICLEQUALITY_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x13327150)
+#define MOLEMOLE_COMMANDLINEPARTICLEQUALITY__CTOR_OFFSET UNITYSDK_OFFSET(0x13327110)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineParticleQuality_TypeDefinitionIndex = 89779;
+	inline static constexpr unsigned int CommandLineParticleQuality_TypeDefinitionIndex = 50682;
 
 	class CommandLineParticleQuality
 	{
@@ -32,14 +32,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEPARTICLEQUALITY__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineParticleQuality* ALEKEEINDAO(::MoleMole::ParticleQualityProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineParticleQuality* ICBKMNGPBJL(::MoleMole::ParticleQualityProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineParticleQuality*(*)(::PVOID, ::MoleMole::ParticleQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEPARTICLEQUALITY_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineParticleQuality*(*)(::PVOID, ::MoleMole::ParticleQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEPARTICLEQUALITY_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::ParticleQualityProfileContext* PMKOMFHNKOE(::MoleMole::ParticleQualityProfileContext* LJBPECKCCEA)
+		::MoleMole::ParticleQualityProfileContext* PEPACCOCMBP(::MoleMole::ParticleQualityProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::ParticleQualityProfileContext*(*)(::PVOID, ::MoleMole::ParticleQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEPARTICLEQUALITY_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::ParticleQualityProfileContext*(*)(::PVOID, ::MoleMole::ParticleQualityProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEPARTICLEQUALITY_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

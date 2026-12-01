@@ -3,15 +3,15 @@
 
 namespace ProtoScript
 {
-	inline static constexpr unsigned int TimePeriodType_TypeDefinitionIndex = 22622;
+	inline static constexpr unsigned int TimePeriodType_TypeDefinitionIndex = 26298;
 
 	enum class TimePeriodType : ::System::Int32
 	{
-		TIME_PERIOD_TYPE_NONE = 0,
-		NOW = 99,
 		EVENING = 3,
+		TIME_PERIOD_TYPE_NONE = 0,
+		MORNING = 1,
 		NIGHT = 4,
 		AFTERNOON = 2,
-		MORNING = 1,
+		NOW = 99,
 	};
 }

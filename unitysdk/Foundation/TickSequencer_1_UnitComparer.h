@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickSequencer_1_UnitComparer_TypeDefinitionIndex = 8802;
+	inline static constexpr unsigned int TickSequencer_1_UnitComparer_TypeDefinitionIndex = 8913;
 
 	template <typename T>
 	class TickSequencer_1_UnitComparer : public ::System::Object

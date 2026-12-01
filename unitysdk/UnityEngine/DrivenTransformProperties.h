@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int DrivenTransformProperties_TypeDefinitionIndex = 5413;
+	inline static constexpr unsigned int DrivenTransformProperties_TypeDefinitionIndex = 5416;
 
 	enum class DrivenTransformProperties : ::System::Int32
 	{

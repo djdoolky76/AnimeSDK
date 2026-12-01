@@ -7,7 +7,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelDamageTextContainerChildWindowController_DamageTextTypeRecord_TypeDefinitionIndex = 69646;
+	inline static constexpr unsigned int UIInLevelDamageTextContainerChildWindowController_DamageTextTypeRecord_TypeDefinitionIndex = 56663;
 
 	struct alignas(4) UIInLevelDamageTextContainerChildWindowController_DamageTextTypeRecord
 	{

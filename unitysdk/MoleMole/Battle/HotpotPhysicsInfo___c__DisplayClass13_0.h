@@ -6,12 +6,12 @@
 namespace MoleMole::Battle { class HotpotPhysicsInfo; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_BATTLE_HOTPOTPHYSICSINFO___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x107953F0)
-#define MOLEMOLE_BATTLE_HOTPOTPHYSICSINFO___C__DISPLAYCLASS13_0__GENERATEPOINTSINRING_B__0_OFFSET UNITYSDK_OFFSET(0x10795400)
+#define MOLEMOLE_BATTLE_HOTPOTPHYSICSINFO___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13312E90)
+#define MOLEMOLE_BATTLE_HOTPOTPHYSICSINFO___C__DISPLAYCLASS13_0__GENERATEPOINTSINRING_B__0_OFFSET UNITYSDK_OFFSET(0x13312EA0)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int HotpotPhysicsInfo___c__DisplayClass13_0_TypeDefinitionIndex = 49858;
+	inline static constexpr unsigned int HotpotPhysicsInfo___c__DisplayClass13_0_TypeDefinitionIndex = 58201;
 
 	class HotpotPhysicsInfo___c__DisplayClass13_0 : public ::System::Object
 	{

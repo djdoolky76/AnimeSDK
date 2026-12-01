@@ -4,7 +4,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int SkyCoverTimeParams_TypeDefinitionIndex = 5930;
+	inline static constexpr unsigned int SkyCoverTimeParams_TypeDefinitionIndex = 5933;
 
 	struct alignas(4) SkyCoverTimeParams
 	{

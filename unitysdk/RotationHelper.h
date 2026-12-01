@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define ROTATIONHELPER_GETROTATIONBYTWOPOSITION_OFFSET UNITYSDK_OFFSET(0x1C2C9E20)
+#define ROTATIONHELPER_GETROTATIONBYTWOPOSITION_OFFSET UNITYSDK_OFFSET(0x1CA9DBB0)
 
-inline static constexpr unsigned int RotationHelper_TypeDefinitionIndex = 86417;
+inline static constexpr unsigned int RotationHelper_TypeDefinitionIndex = 74355;
 
 class RotationHelper : public ::System::Object
 {

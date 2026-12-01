@@ -6,7 +6,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int NapTransformData_TypeDefinitionIndex = 6660;
+	inline static constexpr unsigned int NapTransformData_TypeDefinitionIndex = 6663;
 
 	struct alignas(4) NapTransformData
 	{

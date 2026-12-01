@@ -5,12 +5,12 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define SYSTEM_DATA_SQLTYPES_SQLTRUNCATEEXCEPTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F465D40)
-#define SYSTEM_DATA_SQLTYPES_SQLTRUNCATEEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1F465C70)
+#define SYSTEM_DATA_SQLTYPES_SQLTRUNCATEEXCEPTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x20B370A0)
+#define SYSTEM_DATA_SQLTYPES_SQLTRUNCATEEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x20B36FD0)
 
 namespace System::Data::SqlTypes
 {
-	inline static constexpr unsigned int SqlTruncateException_TypeDefinitionIndex = 37391;
+	inline static constexpr unsigned int SqlTruncateException_TypeDefinitionIndex = 38309;
 
 	class SqlTruncateException : public ::System::Data::SqlTypes::SqlTypeException
 	{

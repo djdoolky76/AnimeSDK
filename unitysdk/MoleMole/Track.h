@@ -1,23 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/EEJPPDCAJDL.h"
+#include "unitysdk/ANNMHHBBNHA.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_TRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x19F64100)
+#define MOLEMOLE_TRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2E5690)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int Track_TypeDefinitionIndex = 69041;
+	inline static constexpr unsigned int Track_TypeDefinitionIndex = 88952;
 
 	class Track : public ::System::Object
 	{
 	public:
 		::System::String* Id; // 0x10
 		::System::String* Name; // 0x18
-		::EEJPPDCAJDL Type; // 0x20
+		::ANNMHHBBNHA Type; // 0x20
 		::System::Int32 NoteLaneId; // 0x24
 		::UnityEngine::Color Color; // 0x28
 		::System::Boolean IsVisible; // 0x38

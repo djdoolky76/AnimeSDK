@@ -6,7 +6,7 @@ namespace System::Text { class StringBuilder; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int ThreeDimensionalArrayFormatter_1_TypeDefinitionIndex = 7488;
+	inline static constexpr unsigned int ThreeDimensionalArrayFormatter_1_TypeDefinitionIndex = 7493;
 
 	template <typename T>
 	class ThreeDimensionalArrayFormatter_1

@@ -4,12 +4,12 @@
 
 namespace System { class Object; }
 
-#define ROOTMOTION_FINALIK_AMPLIFIER_ONMODIFYOFFSET_OFFSET UNITYSDK_OFFSET(0x1F7DC4E0)
-#define ROOTMOTION_FINALIK_AMPLIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DC680)
+#define ROOTMOTION_FINALIK_AMPLIFIER_ONMODIFYOFFSET_OFFSET UNITYSDK_OFFSET(0x20EED2F0)
+#define ROOTMOTION_FINALIK_AMPLIFIER__CTOR_OFFSET UNITYSDK_OFFSET(0x20EED490)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int Amplifier_TypeDefinitionIndex = 36988;
+	inline static constexpr unsigned int Amplifier_TypeDefinitionIndex = 37887;
 
 	class Amplifier : public ::RootMotion::FinalIK::OffsetModifier
 	{

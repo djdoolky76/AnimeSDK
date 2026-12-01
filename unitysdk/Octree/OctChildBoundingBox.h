@@ -3,11 +3,11 @@
 #include "unitysdk/Octree/BoundingBox.h"
 #include "unitysdk/System/ValueType.h"
 
-#define OCTREE_OCTCHILDBOUNDINGBOX_EQUALS_OFFSET UNITYSDK_OFFSET(0x800520)
+#define OCTREE_OCTCHILDBOUNDINGBOX_EQUALS_OFFSET UNITYSDK_OFFSET(0x7E4A90)
 
 namespace Octree
 {
-	inline static constexpr unsigned int OctChildBoundingBox_TypeDefinitionIndex = 91758;
+	inline static constexpr unsigned int OctChildBoundingBox_TypeDefinitionIndex = 92353;
 
 	struct alignas(4) OctChildBoundingBox
 	{

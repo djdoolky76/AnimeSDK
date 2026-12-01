@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_TAROTCARDINITDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x10D5EB70)
+#define MOLEMOLE_TAROTCARDINITDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2CBAD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TarotCardInitData_TypeDefinitionIndex = 46606;
+	inline static constexpr unsigned int TarotCardInitData_TypeDefinitionIndex = 77534;
 
 	class TarotCardInitData : public ::System::Object
 	{

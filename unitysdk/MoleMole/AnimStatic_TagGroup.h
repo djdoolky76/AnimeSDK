@@ -3,15 +3,15 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AnimStatic_TagGroup_TypeDefinitionIndex = 64174;
+	inline static constexpr unsigned int AnimStatic_TagGroup_TypeDefinitionIndex = 53307;
 
 	enum class AnimStatic_TagGroup : ::System::Int32
 	{
-		MuteMove = 0,
-		AttackOrSkill = 3,
-		MuteSkill = 1,
-		Movement = 5,
 		MuteSteer = 2,
+		Movement = 5,
+		AttackOrSkill = 3,
 		Stable = 4,
+		MuteSkill = 1,
+		MuteMove = 0,
 	};
 }

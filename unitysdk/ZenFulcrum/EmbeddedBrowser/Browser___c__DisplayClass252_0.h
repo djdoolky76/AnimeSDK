@@ -4,21 +4,21 @@
 
 namespace ZenFulcrum::EmbeddedBrowser { class Browser; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS252_0__CB_REPORTFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x1F4B1570)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS252_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4AFBD0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS252_0__CB_REPORTFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x20B84AF0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS252_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20B83150)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Browser___c__DisplayClass252_0_TypeDefinitionIndex = 32640;
+	inline static constexpr unsigned int Browser___c__DisplayClass252_0_TypeDefinitionIndex = 33548;
 
 	class Browser___c__DisplayClass252_0 : public ::System::Object
 	{
 	public:
 		::ZenFulcrum::EmbeddedBrowser::Browser* browser; // 0x10
-		::System::Int32 eventId; // 0x18
-		::System::Int32 browserId; // 0x1C
-		::System::Int64 param1; // 0x20
-		::System::Int64 param2; // 0x28
+		::System::Int64 param1; // 0x18
+		::System::Int64 param2; // 0x20
+		::System::Int32 eventId; // 0x28
+		::System::Int32 browserId; // 0x2C
 
 		::System::Void _ctor()
 		{

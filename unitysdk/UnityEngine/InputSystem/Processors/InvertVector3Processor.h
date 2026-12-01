@@ -5,20 +5,20 @@
 namespace System { class String; }
 namespace UnityEngine::InputSystem { class InputControl; }
 
-#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_INVERTVECTOR3PROCESSOR_PROCESS_OFFSET UNITYSDK_OFFSET(0x1F5F2960)
-#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_INVERTVECTOR3PROCESSOR_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F5F29C0)
-#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_INVERTVECTOR3PROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5F2A80)
+#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_INVERTVECTOR3PROCESSOR_PROCESS_OFFSET UNITYSDK_OFFSET(0x20CD9E00)
+#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_INVERTVECTOR3PROCESSOR_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20CD9E60)
+#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_INVERTVECTOR3PROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x20CD9F20)
 
 namespace UnityEngine::InputSystem::Processors
 {
-	inline static constexpr unsigned int InvertVector3Processor_TypeDefinitionIndex = 32035;
+	inline static constexpr unsigned int InvertVector3Processor_TypeDefinitionIndex = 32943;
 
 	class InvertVector3Processor
 	{
 	public:
-		::System::Boolean invertZ; // 0x10
-		::System::Boolean invertX; // 0x11
-		::System::Boolean invertY; // 0x12
+		::System::Boolean invertY; // 0x10
+		::System::Boolean invertZ; // 0x11
+		::System::Boolean invertX; // 0x12
 
 		::System::Void _ctor()
 		{

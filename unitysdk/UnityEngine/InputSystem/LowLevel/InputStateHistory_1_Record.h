@@ -6,7 +6,7 @@ namespace UnityEngine::InputSystem::LowLevel { template <typename T> class Input
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int InputStateHistory_1_Record_TypeDefinitionIndex = 32026;
+	inline static constexpr unsigned int InputStateHistory_1_Record_TypeDefinitionIndex = 32934;
 
 	template <typename T>
 	struct alignas(8) InputStateHistory_1_Record

@@ -6,11 +6,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ABILITY_NPCABILITYPATHFOLLOWPHYSICSDIRTYPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6006D0)
+#define NPCCROWD_ABILITY_NPCABILITYPATHFOLLOWPHYSICSDIRTYPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x7194B0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityPathFollowPhysicsDirtyProcessor_ExecuteJob_TypeDefinitionIndex = 85608;
+	inline static constexpr unsigned int NPCAbilityPathFollowPhysicsDirtyProcessor_ExecuteJob_TypeDefinitionIndex = 62566;
 
 	struct alignas(8) NPCAbilityPathFollowPhysicsDirtyProcessor_ExecuteJob
 	{

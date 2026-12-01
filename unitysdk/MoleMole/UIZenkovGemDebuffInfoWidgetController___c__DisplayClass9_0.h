@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIZenkovGemDebuffInfoWidgetController; }
 
-#define MOLEMOLE_UIZENKOVGEMDEBUFFINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0xE53DDF0)
-#define MOLEMOLE_UIZENKOVGEMDEBUFFINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__HIDEWITHFADEOUT_B__0_OFFSET UNITYSDK_OFFSET(0xE53DE00)
+#define MOLEMOLE_UIZENKOVGEMDEBUFFINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x173902C0)
+#define MOLEMOLE_UIZENKOVGEMDEBUFFINFOWIDGETCONTROLLER___C__DISPLAYCLASS9_0__HIDEWITHFADEOUT_B__0_OFFSET UNITYSDK_OFFSET(0x173902D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovGemDebuffInfoWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 87210;
+	inline static constexpr unsigned int UIZenkovGemDebuffInfoWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 89481;
 
 	class UIZenkovGemDebuffInfoWidgetController___c__DisplayClass9_0 : public ::System::Object
 	{

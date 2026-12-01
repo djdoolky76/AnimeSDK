@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBattleCommonRecordPopWindowController_RecordType_TypeDefinitionIndex = 90330;
+	inline static constexpr unsigned int UIActivityBattleCommonRecordPopWindowController_RecordType_TypeDefinitionIndex = 61933;
 
 	enum class UIActivityBattleCommonRecordPopWindowController_RecordType : ::System::Int32
 	{
 		Last = 1,
-		None = 2,
 		Best = 0,
+		None = 2,
 	};
 }

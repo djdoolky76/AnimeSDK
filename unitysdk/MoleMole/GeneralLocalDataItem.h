@@ -7,15 +7,15 @@ namespace MoleMole { class SystemSettingLocalData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_GENERALLOCALDATAITEM_CEACGLPNCKN_OFFSET UNITYSDK_OFFSET(0x14326530)
-#define MOLEMOLE_GENERALLOCALDATAITEM_JGECEJIHMLG_OFFSET UNITYSDK_OFFSET(0x14326020)
-#define MOLEMOLE_GENERALLOCALDATAITEM_JIDMADDMGIE_OFFSET UNITYSDK_OFFSET(0x14325AC0)
-#define MOLEMOLE_GENERALLOCALDATAITEM_LGJBBHMPDFG_OFFSET UNITYSDK_OFFSET(0x14325FE0)
-#define MOLEMOLE_GENERALLOCALDATAITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x143256C0)
+#define MOLEMOLE_GENERALLOCALDATAITEM_CIKBBIICOLN_OFFSET UNITYSDK_OFFSET(0x1318E2F0)
+#define MOLEMOLE_GENERALLOCALDATAITEM_EANAOEFODOE_OFFSET UNITYSDK_OFFSET(0x1318E880)
+#define MOLEMOLE_GENERALLOCALDATAITEM_OGDGAAACAOA_OFFSET UNITYSDK_OFFSET(0x1318E810)
+#define MOLEMOLE_GENERALLOCALDATAITEM_PJKNOJLJHEN_OFFSET UNITYSDK_OFFSET(0x1318ED90)
+#define MOLEMOLE_GENERALLOCALDATAITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1318DEF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GeneralLocalDataItem_TypeDefinitionIndex = 74251;
+	inline static constexpr unsigned int GeneralLocalDataItem_TypeDefinitionIndex = 69539;
 
 	class GeneralLocalDataItem : public ::System::Object
 	{
@@ -52,24 +52,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GENERALLOCALDATAITEM__CTOR_OFFSET))(this);
 		}
 
-		static ::MoleMole::GeneralLocalDataItem* JIDMADDMGIE(::System::String* AAOCANGHBDG)
+		static ::MoleMole::GeneralLocalDataItem* CIKBBIICOLN(::System::String* JFOCNGJBBPF)
 		{
-			return ((::MoleMole::GeneralLocalDataItem*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_GENERALLOCALDATAITEM_JIDMADDMGIE_OFFSET))(AAOCANGHBDG);
+			return ((::MoleMole::GeneralLocalDataItem*(*)(::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_GENERALLOCALDATAITEM_CIKBBIICOLN_OFFSET))(JFOCNGJBBPF);
 		}
 
-		::System::Void LGJBBHMPDFG()
+		::System::Void OGDGAAACAOA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GENERALLOCALDATAITEM_LGJBBHMPDFG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GENERALLOCALDATAITEM_OGDGAAACAOA_OFFSET))(this);
 		}
 
-		static ::System::String* JGECEJIHMLG(::MoleMole::GeneralLocalDataItem* BNHIFIHNCHD)
+		static ::System::String* EANAOEFODOE(::MoleMole::GeneralLocalDataItem* CPHHAKAPELD)
 		{
-			return ((::System::String*(*)(::MoleMole::GeneralLocalDataItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_GENERALLOCALDATAITEM_JGECEJIHMLG_OFFSET))(BNHIFIHNCHD);
+			return ((::System::String*(*)(::MoleMole::GeneralLocalDataItem*))((::PBYTE)hIl2Cpp + MOLEMOLE_GENERALLOCALDATAITEM_EANAOEFODOE_OFFSET))(CPHHAKAPELD);
 		}
 
-		::System::Void CEACGLPNCKN()
+		::System::Void PJKNOJLJHEN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GENERALLOCALDATAITEM_CEACGLPNCKN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GENERALLOCALDATAITEM_PJKNOJLJHEN_OFFSET))(this);
 		}
 	};
 }

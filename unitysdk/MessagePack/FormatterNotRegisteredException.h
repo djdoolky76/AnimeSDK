@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MESSAGEPACK_FORMATTERNOTREGISTEREDEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF88860)
+#define MESSAGEPACK_FORMATTERNOTREGISTEREDEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x20628E40)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int FormatterNotRegisteredException_TypeDefinitionIndex = 29549;
+	inline static constexpr unsigned int FormatterNotRegisteredException_TypeDefinitionIndex = 31480;
 
 	class FormatterNotRegisteredException : public ::MessagePack::MessagePackSerializationException
 	{

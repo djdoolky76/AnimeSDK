@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
+class LLCDNGJDBDO;
 namespace MoleMole { class UIHollowRewardBagDialogPopWindowController; }
 
-#define MOLEMOLE_UIHOLLOWREWARDBAGDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16F0E1C0)
-#define MOLEMOLE_UIHOLLOWREWARDBAGDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__OPENEQUIPDETAIL_B__0_OFFSET UNITYSDK_OFFSET(0x16F0E1D0)
+#define MOLEMOLE_UIHOLLOWREWARDBAGDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19E6FF50)
+#define MOLEMOLE_UIHOLLOWREWARDBAGDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__OPENEQUIPDETAIL_B__0_OFFSET UNITYSDK_OFFSET(0x19E6FF60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowRewardBagDialogPopWindowController___c__DisplayClass18_0_TypeDefinitionIndex = 90147;
+	inline static constexpr unsigned int UIHollowRewardBagDialogPopWindowController___c__DisplayClass18_0_TypeDefinitionIndex = 47819;
 
 	class UIHollowRewardBagDialogPopWindowController___c__DisplayClass18_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIHollowRewardBagDialogPopWindowController* __4__this; // 0x10
-		::HGAJKHIMKJP* itemData; // 0x18
+		::LLCDNGJDBDO* itemData; // 0x10
+		::MoleMole::UIHollowRewardBagDialogPopWindowController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

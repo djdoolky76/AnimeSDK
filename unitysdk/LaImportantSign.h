@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define LAIMPORTANTSIGN__CTOR_OFFSET UNITYSDK_OFFSET(0x16C6E5A0)
+#define LAIMPORTANTSIGN__CTOR_OFFSET UNITYSDK_OFFSET(0x1AFE2850)
 
-inline static constexpr unsigned int LaImportantSign_TypeDefinitionIndex = 89826;
+inline static constexpr unsigned int LaImportantSign_TypeDefinitionIndex = 73793;
 
 class LaImportantSign : public ::UnityEngine::MonoBehaviour
 {

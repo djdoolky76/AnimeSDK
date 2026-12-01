@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/AssetPath.h"
-#include "unitysdk/HNBABCBHNBE.h"
+#include "unitysdk/LMJAJCGGDEC.h"
 #include "unitysdk/MoleMole/Config/TerrainMatType.h"
 #include "unitysdk/MoleMole/Level/BangbooAbilityConfig.h"
 #include "unitysdk/MoleMole/Level/BangbooAbilityTemplateConfig.h"
@@ -26,17 +26,17 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT_ONCONVERTTOSPLIT_OFFSET UNITYSDK_OFFSET(0x13597030)
-#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT_ONMERGESPLIT_OFFSET UNITYSDK_OFFSET(0x135972D0)
-#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT_ONRUNTIMEPREPARE_OFFSET UNITYSDK_OFFSET(0x13596650)
-#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT__CTOR_OFFSET UNITYSDK_OFFSET(0x1359C4D0)
-#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT___BASE_ONCONVERTTOSPLIT_OFFSET UNITYSDK_OFFSET(0x1359CEB0)
-#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT___BASE_ONMERGESPLIT_OFFSET UNITYSDK_OFFSET(0x1359CEC0)
-#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT___BASE_ONRUNTIMEPREPARE_OFFSET UNITYSDK_OFFSET(0x1359CF50)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT_ONCONVERTTOSPLIT_OFFSET UNITYSDK_OFFSET(0x1511AF90)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT_ONMERGESPLIT_OFFSET UNITYSDK_OFFSET(0x1511B230)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT_ONRUNTIMEPREPARE_OFFSET UNITYSDK_OFFSET(0x1511A5B0)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT__CTOR_OFFSET UNITYSDK_OFFSET(0x15120430)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT___BASE_ONCONVERTTOSPLIT_OFFSET UNITYSDK_OFFSET(0x15120E10)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT___BASE_ONMERGESPLIT_OFFSET UNITYSDK_OFFSET(0x15120E20)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_SPLIT___BASE_ONRUNTIMEPREPARE_OFFSET UNITYSDK_OFFSET(0x15120EB0)
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int LevelConfig_Split_TypeDefinitionIndex = 80576;
+	inline static constexpr unsigned int LevelConfig_Split_TypeDefinitionIndex = 77458;
 
 	class LevelConfig_Split : public ::MoleMole::NapSplitSerialized_BranchScriptableObject
 	{
@@ -47,7 +47,7 @@ namespace MoleMole::Level
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* sceneMoveGroup; // 0x70
 		::System::Collections::Generic::List_1<::System::Object*>* resultRankingItemConfig; // 0x78
 		::System::Collections::Generic::Dictionary_2<::MoleMole::MissionResult, ::System::Int32>* LongFightMissionResultTypeReflect; // 0x80
-		::System::Collections::Generic::List_1<::HNBABCBHNBE>* ApplyRatingQuestTypes; // 0x88
+		::System::Collections::Generic::List_1<::LMJAJCGGDEC>* ApplyRatingQuestTypes; // 0x88
 		::System::Collections::Generic::Dictionary_2<::MoleMole::MissionResult, ::System::Int32>* LongFightMissionResultWithFinish; // 0x90
 		::System::Collections::Generic::List_1<::System::Int32>* SupportAreaCullingBattleEventIDs; // 0x98
 		::System::Collections::Generic::List_1<::MoleMole::GameplayTag>* NotSupportAreaCullingEntityTags; // 0xA0

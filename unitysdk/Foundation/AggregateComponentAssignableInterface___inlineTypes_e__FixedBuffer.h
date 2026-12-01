@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AggregateComponentAssignableInterface___inlineTypes_e__FixedBuffer_TypeDefinitionIndex = 8927;
+	inline static constexpr unsigned int AggregateComponentAssignableInterface___inlineTypes_e__FixedBuffer_TypeDefinitionIndex = 8860;
 
 	struct alignas(4) AggregateComponentAssignableInterface___inlineTypes_e__FixedBuffer
 	{

@@ -4,29 +4,28 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE_GET_PATHS_OFFSET UNITYSDK_OFFSET(0x1FB7F8D0)
-#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE_SET_PATHS_OFFSET UNITYSDK_OFFSET(0x1FB7F760)
-#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7F950)
+#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE_GET_PATHS_OFFSET UNITYSDK_OFFSET(0x212D8FD0)
+#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE_SET_PATHS_OFFSET UNITYSDK_OFFSET(0x212D8E60)
+#define SIRENIX_ODININSPECTOR_ASSETSELECTORATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9050)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int AssetSelectorAttribute_TypeDefinitionIndex = 7270;
+	inline static constexpr unsigned int AssetSelectorAttribute_TypeDefinitionIndex = 7275;
 
 	class AssetSelectorAttribute : public ::System::Attribute
 	{
 	public:
 		::System::String* DropdownTitle; // 0x10
-		::Il2CppArray<::System::String*>* SearchInFolders; // 0x18
-		::System::String* Filter; // 0x20
-		::System::Boolean DisableListAddButtonBehaviour; // 0x28
-		::System::Boolean FlattenTreeView; // 0x29
-		::System::Byte _padding0[0x2];
-		::System::Int32 DropdownWidth; // 0x2C
-		::System::Int32 DropdownHeight; // 0x30
-		::System::Boolean ExcludeExistingValuesInList; // 0x34
-		::System::Boolean DrawDropdownForListElements; // 0x35
-		::System::Boolean ExpandAllMenuItems; // 0x36
-		::System::Boolean IsUniqueList; // 0x37
+		::System::String* Filter; // 0x18
+		::Il2CppArray<::System::String*>* SearchInFolders; // 0x20
+		::System::Boolean DrawDropdownForListElements; // 0x28
+		::System::Boolean IsUniqueList; // 0x29
+		::System::Boolean DisableListAddButtonBehaviour; // 0x2A
+		::System::Boolean FlattenTreeView; // 0x2B
+		::System::Int32 DropdownHeight; // 0x2C
+		::System::Int32 DropdownWidth; // 0x30
+		::System::Boolean ExpandAllMenuItems; // 0x34
+		::System::Boolean ExcludeExistingValuesInList; // 0x35
 
 		::System::Void _ctor()
 		{

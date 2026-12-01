@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int TestOperation_TypeDefinitionIndex = 6873;
+	inline static constexpr unsigned int TestOperation_TypeDefinitionIndex = 6876;
 
 	enum class TestOperation : ::System::Int32
 	{

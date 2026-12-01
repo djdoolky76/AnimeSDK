@@ -5,11 +5,11 @@
 namespace MoleMole { class ConfigHollowChessboardCameraDragSpeedItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGHOLLOWCHESSBOARDCAMERADRAGSPEED__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8BB220)
+#define MOLEMOLE_CONFIGHOLLOWCHESSBOARDCAMERADRAGSPEED__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1F71E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigHollowChessboardCameraDragSpeed_TypeDefinitionIndex = 39881;
+	inline static constexpr unsigned int ConfigHollowChessboardCameraDragSpeed_TypeDefinitionIndex = 70558;
 
 	class ConfigHollowChessboardCameraDragSpeed : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

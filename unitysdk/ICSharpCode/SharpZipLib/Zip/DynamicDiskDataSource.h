@@ -6,12 +6,12 @@ namespace ICSharpCode::SharpZipLib::Zip { class ZipEntry; }
 namespace System { class String; }
 namespace System::IO { class Stream; }
 
-#define ICSHARPCODE_SHARPZIPLIB_ZIP_DYNAMICDISKDATASOURCE_GETSOURCE_OFFSET UNITYSDK_OFFSET(0x1ED3AF80)
-#define ICSHARPCODE_SHARPZIPLIB_ZIP_DYNAMICDISKDATASOURCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED3AF70)
+#define ICSHARPCODE_SHARPZIPLIB_ZIP_DYNAMICDISKDATASOURCE_GETSOURCE_OFFSET UNITYSDK_OFFSET(0x204B9640)
+#define ICSHARPCODE_SHARPZIPLIB_ZIP_DYNAMICDISKDATASOURCE__CTOR_OFFSET UNITYSDK_OFFSET(0x204B9630)
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int DynamicDiskDataSource_TypeDefinitionIndex = 6890;
+	inline static constexpr unsigned int DynamicDiskDataSource_TypeDefinitionIndex = 6893;
 
 	class DynamicDiskDataSource : public ::System::Object
 	{

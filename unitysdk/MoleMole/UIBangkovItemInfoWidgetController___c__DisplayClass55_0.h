@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IFOHGNLIAKH;
+class FNNGPGNPAME;
 namespace MoleMole { class UIBangkovItemInfoWidgetController; }
 
-#define MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS55_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19BC4840)
-#define MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS55_0__REFRESHREWARDINFO_B__0_OFFSET UNITYSDK_OFFSET(0x19BC4850)
+#define MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS55_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA34340)
+#define MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS55_0__REFRESHREWARDINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1BA34350)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangkovItemInfoWidgetController___c__DisplayClass55_0_TypeDefinitionIndex = 69220;
+	inline static constexpr unsigned int UIBangkovItemInfoWidgetController___c__DisplayClass55_0_TypeDefinitionIndex = 47877;
 
 	class UIBangkovItemInfoWidgetController___c__DisplayClass55_0 : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS55_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _RefreshRewardInfo_b__0(::IFOHGNLIAKH* ctrl)
+		::System::Void _RefreshRewardInfo_b__0(::FNNGPGNPAME* ctrl)
 		{
-			return ((::System::Void(*)(::PVOID, ::IFOHGNLIAKH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS55_0__REFRESHREWARDINFO_B__0_OFFSET))(this, ctrl);
+			return ((::System::Void(*)(::PVOID, ::FNNGPGNPAME*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIBANGKOVITEMINFOWIDGETCONTROLLER___C__DISPLAYCLASS55_0__REFRESHREWARDINFO_B__0_OFFSET))(this, ctrl);
 		}
 	};
 }

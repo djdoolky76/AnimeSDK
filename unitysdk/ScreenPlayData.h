@@ -7,9 +7,9 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define SCREENPLAYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1CB5FBA0)
+#define SCREENPLAYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14CD7FE0)
 
-inline static constexpr unsigned int ScreenPlayData_TypeDefinitionIndex = 50771;
+inline static constexpr unsigned int ScreenPlayData_TypeDefinitionIndex = 50052;
 
 class ScreenPlayData : public ::System::Object
 {

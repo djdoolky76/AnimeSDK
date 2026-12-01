@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_READONLYTIMESTAMPATTRIBUTE_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x1D757650)
-#define SIRENIX_ODININSPECTOR_READONLYTIMESTAMPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D757660)
+#define SIRENIX_ODININSPECTOR_READONLYTIMESTAMPATTRIBUTE_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x1EEF48D0)
+#define SIRENIX_ODININSPECTOR_READONLYTIMESTAMPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEF48E0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ReadOnlyTimestampAttribute_TypeDefinitionIndex = 8415;
+	inline static constexpr unsigned int ReadOnlyTimestampAttribute_TypeDefinitionIndex = 8563;
 
 	class ReadOnlyTimestampAttribute : public ::Sirenix::OdinInspector::ShowInInspectorAttribute
 	{

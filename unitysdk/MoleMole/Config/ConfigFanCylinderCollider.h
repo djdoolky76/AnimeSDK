@@ -1,32 +1,32 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/EBGABOFHFHL.h"
 #include "unitysdk/MoleMole/Config/ConfigTimeDrivenAttackCollider.h"
+#include "unitysdk/NJBFBDACDFK.h"
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x1929E770)
-#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_CLEAN_OFFSET UNITYSDK_OFFSET(0x1929E920)
-#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_DEALLOCATE_OFFSET UNITYSDK_OFFSET(0x1929E800)
-#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_GETCOLLIDERTYPE_OFFSET UNITYSDK_OFFSET(0x1929E990)
-#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_GETLAYERMASK_OFFSET UNITYSDK_OFFSET(0x1929EA60)
-#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_GETPREFABNAME_OFFSET UNITYSDK_OFFSET(0x1929E9E0)
-#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1929EAF0)
+#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x1BC9E110)
+#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_CLEAN_OFFSET UNITYSDK_OFFSET(0x1BC9E2C0)
+#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_DEALLOCATE_OFFSET UNITYSDK_OFFSET(0x1BC9E1A0)
+#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_GETCOLLIDERTYPE_OFFSET UNITYSDK_OFFSET(0x1BC9E330)
+#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_GETLAYERMASK_OFFSET UNITYSDK_OFFSET(0x1BC9E400)
+#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_GETPREFABNAME_OFFSET UNITYSDK_OFFSET(0x1BC9E380)
+#define MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC9E490)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigFanCylinderCollider_TypeDefinitionIndex = 90585;
+	inline static constexpr unsigned int ConfigFanCylinderCollider_TypeDefinitionIndex = 39201;
 
 	class ConfigFanCylinderCollider : public ::MoleMole::Config::ConfigTimeDrivenAttackCollider
 	{
 	public:
-		::System::Int32 numberOfRays; // 0x28
-		::System::Single InvalidRadius; // 0x2C
-		::System::Int32 vertexNum; // 0x30
-		::System::Int32 angle; // 0x34
-		::System::Single InvalidAngle; // 0x38
-		::System::Single height; // 0x3C
-		::System::Single radius; // 0x40
+		::System::Single InvalidRadius; // 0x28
+		::System::Int32 vertexNum; // 0x2C
+		::System::Single height; // 0x30
+		::System::Int32 numberOfRays; // 0x34
+		::System::Single radius; // 0x38
+		::System::Int32 angle; // 0x3C
+		::System::Single InvalidAngle; // 0x40
 
 		::System::Void _ctor()
 		{
@@ -48,9 +48,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_CLEAN_OFFSET))(this);
 		}
 
-		::EBGABOFHFHL GetColliderType()
+		::NJBFBDACDFK GetColliderType()
 		{
-			return ((::EBGABOFHFHL(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_GETCOLLIDERTYPE_OFFSET))(this);
+			return ((::NJBFBDACDFK(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGFANCYLINDERCOLLIDER_GETCOLLIDERTYPE_OFFSET))(this);
 		}
 
 		::System::String* GetPrefabName(::System::Boolean isConfigurablePrefab)

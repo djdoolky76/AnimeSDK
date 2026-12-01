@@ -4,11 +4,11 @@
 
 namespace NPCCrowd::Ability { class NPCAbilitySmoothOrientationWeights; }
 
-#define NPCCROWD_ABILITY_NPCABILITYSMOOTHORIENTATIONPARAMETERS__CTOR_OFFSET UNITYSDK_OFFSET(0x105DF950)
+#define NPCCROWD_ABILITY_NPCABILITYSMOOTHORIENTATIONPARAMETERS__CTOR_OFFSET UNITYSDK_OFFSET(0x120A4CA0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilitySmoothOrientationParameters_TypeDefinitionIndex = 54177;
+	inline static constexpr unsigned int NPCAbilitySmoothOrientationParameters_TypeDefinitionIndex = 95738;
 
 	class NPCAbilitySmoothOrientationParameters : public ::System::Object
 	{

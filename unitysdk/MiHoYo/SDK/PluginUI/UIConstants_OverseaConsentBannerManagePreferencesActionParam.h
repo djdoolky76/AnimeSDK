@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_OverseaConsentBannerManagePreferencesActionParam_TypeDefinitionIndex = 35905;
+	inline static constexpr unsigned int UIConstants_OverseaConsentBannerManagePreferencesActionParam_TypeDefinitionIndex = 36820;
 
 	class UIConstants_OverseaConsentBannerManagePreferencesActionParam : public ::System::Object
 	{

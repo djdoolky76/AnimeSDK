@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_BATTLE_PINBALLABILITYCONFIGDATA_GET_HASANYABILITYID_OFFSET UNITYSDK_OFFSET(0x6D5220)
-#define MOLEMOLE_BATTLE_PINBALLABILITYCONFIGDATA_OHJFDIAEGIC_OFFSET UNITYSDK_OFFSET(0x1218DEA0)
+#define MOLEMOLE_BATTLE_PINBALLABILITYCONFIGDATA_GET_HASANYABILITYID_OFFSET UNITYSDK_OFFSET(0x73C940)
+#define MOLEMOLE_BATTLE_PINBALLABILITYCONFIGDATA_KFONLJMMHMM_OFFSET UNITYSDK_OFFSET(0x127983C0)
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int PinballAbilityConfigData_TypeDefinitionIndex = 87836;
+	inline static constexpr unsigned int PinballAbilityConfigData_TypeDefinitionIndex = 84032;
 
 	struct alignas(8) PinballAbilityConfigData
 	{
@@ -24,9 +24,9 @@ namespace MoleMole::Battle
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_PINBALLABILITYCONFIGDATA_GET_HASANYABILITYID_OFFSET))(this);
 		}
 
-		static ::System::Boolean OHJFDIAEGIC(::Il2CppArray<::System::Int32>* IGAPKICBCPD)
+		static ::System::Boolean KFONLJMMHMM(::Il2CppArray<::System::Int32>* ALKFOGPFGAF)
 		{
-			return ((::System::Boolean(*)(::Il2CppArray<::System::Int32>*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_PINBALLABILITYCONFIGDATA_OHJFDIAEGIC_OFFSET))(IGAPKICBCPD);
+			return ((::System::Boolean(*)(::Il2CppArray<::System::Int32>*))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLE_PINBALLABILITYCONFIGDATA_KFONLJMMHMM_OFFSET))(ALKFOGPFGAF);
 		}
 	};
 }

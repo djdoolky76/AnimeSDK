@@ -4,12 +4,12 @@
 
 namespace FluffyUnderware::Curvy::Generator { class CGBounds; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__DISPLAYCLASS75_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2094B0)
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__DISPLAYCLASS75_1__REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0x1F20B1B0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__DISPLAYCLASS75_1__CTOR_OFFSET UNITYSDK_OFFSET(0x2090C0B0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__DISPLAYCLASS75_1__REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0x2090DDB0)
 
 namespace FluffyUnderware::Curvy::Generator::Modules
 {
-	inline static constexpr unsigned int BuildVolumeSpots___c__DisplayClass75_1_TypeDefinitionIndex = 37603;
+	inline static constexpr unsigned int BuildVolumeSpots___c__DisplayClass75_1_TypeDefinitionIndex = 38405;
 
 	template <typename T>
 	class BuildVolumeSpots___c__DisplayClass75_1 : public ::System::Object

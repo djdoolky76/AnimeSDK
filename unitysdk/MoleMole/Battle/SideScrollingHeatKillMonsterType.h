@@ -3,13 +3,13 @@
 
 namespace MoleMole::Battle
 {
-	inline static constexpr unsigned int SideScrollingHeatKillMonsterType_TypeDefinitionIndex = 55670;
+	inline static constexpr unsigned int SideScrollingHeatKillMonsterType_TypeDefinitionIndex = 93269;
 
 	enum class SideScrollingHeatKillMonsterType : ::System::Int32
 	{
-		None = 0,
 		Elite = 3,
 		NormalLevelUp = 2,
+		None = 0,
 		Normal = 1,
 	};
 }

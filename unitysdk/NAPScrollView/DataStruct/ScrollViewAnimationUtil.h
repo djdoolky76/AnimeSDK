@@ -7,12 +7,12 @@ namespace UnityEngine { class Animation; }
 namespace UnityEngine { class AnimationClip; }
 namespace UnityEngine { class GameObject; }
 
-#define NAPSCROLLVIEW_DATASTRUCT_SCROLLVIEWANIMATIONUTIL_GETANIMATIONCLIP_OFFSET UNITYSDK_OFFSET(0x1059AF70)
-#define NAPSCROLLVIEW_DATASTRUCT_SCROLLVIEWANIMATIONUTIL_GETANIMATION_OFFSET UNITYSDK_OFFSET(0x1059AD70)
+#define NAPSCROLLVIEW_DATASTRUCT_SCROLLVIEWANIMATIONUTIL_GETANIMATIONCLIP_OFFSET UNITYSDK_OFFSET(0x137AFDA0)
+#define NAPSCROLLVIEW_DATASTRUCT_SCROLLVIEWANIMATIONUTIL_GETANIMATION_OFFSET UNITYSDK_OFFSET(0x137AFBA0)
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int ScrollViewAnimationUtil_TypeDefinitionIndex = 45370;
+	inline static constexpr unsigned int ScrollViewAnimationUtil_TypeDefinitionIndex = 44076;
 
 	class ScrollViewAnimationUtil : public ::System::Object
 	{

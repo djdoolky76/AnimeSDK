@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_GAMIFIEDPROPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1278F370)
+#define MOLEMOLE_CONFIG_GAMIFIEDPROPCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C149C60)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int GamifiedPropConfig_TypeDefinitionIndex = 62718;
+	inline static constexpr unsigned int GamifiedPropConfig_TypeDefinitionIndex = 40259;
 
 	class GamifiedPropConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

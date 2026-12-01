@@ -9,7 +9,7 @@ namespace System { class String; }
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessShowUIView_CanvasRTParams_TypeDefinitionIndex = 86864;
+	inline static constexpr unsigned int ChessShowUIView_CanvasRTParams_TypeDefinitionIndex = 74546;
 
 	struct alignas(8) ChessShowUIView_CanvasRTParams
 	{

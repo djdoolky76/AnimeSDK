@@ -1,0 +1,26 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int MJGBGLJAKPD_TypeDefinitionIndex = 22493;
+
+enum class MJGBGLJAKPD : ::System::Int32
+{
+	BIABAOAIJBA = 18,
+	HJKBLNOCIMM = 4,
+	CIDLLODOFHO = 3,
+	HLACDNPHOAC = 2,
+	LLIFKJGGJJI = 12,
+	CJMMGLNBIPG = 16,
+	LCCHJDCNHIP = 13,
+	HGMGPLALGOE = 9,
+	OFAIJEKHBMO = 0,
+	IHEOBPALINH = 8,
+	NHLKNPLHANG = 11,
+	BPNNMIMONCI = 10,
+	JLOAMNFEEDD = 5,
+	COEFOFPKNKN = 1,
+	BKNOAOKPMPP = 15,
+	BOJNLBFDBFD = 6,
+	MABPMDIOIDM = 14,
+	HJMDEEKJCGD = 7,
+};

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_ANIMATIONCURVEEXATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED52050)
+#define FLUFFYUNDERWARE_DEVTOOLS_ANIMATIONCURVEEXATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204CB230)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int AnimationCurveExAttribute_TypeDefinitionIndex = 28402;
+	inline static constexpr unsigned int AnimationCurveExAttribute_TypeDefinitionIndex = 29298;
 
 	class AnimationCurveExAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{

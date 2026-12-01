@@ -5,7 +5,7 @@ namespace Foundation { template <typename T> class IObjectPoolAllocator_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectPoolInstanceWithAllocator_1_TypeDefinitionIndex = 8271;
+	inline static constexpr unsigned int ObjectPoolInstanceWithAllocator_1_TypeDefinitionIndex = 8577;
 
 	template <typename T>
 	class ObjectPoolInstanceWithAllocator_1

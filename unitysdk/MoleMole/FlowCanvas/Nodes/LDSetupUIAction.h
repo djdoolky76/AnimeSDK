@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-class GOAJFEFIODL;
+class MDHLGOFMDCE;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETUPUIACTION_INVOKE_OFFSET UNITYSDK_OFFSET(0x14307470)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETUPUIACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x143075D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETUPUIACTION_INVOKE_OFFSET UNITYSDK_OFFSET(0x1316E0F0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETUPUIACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1316E250)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSetupUIAction_TypeDefinitionIndex = 57303;
+	inline static constexpr unsigned int LDSetupUIAction_TypeDefinitionIndex = 61335;
 
 	class LDSetupUIAction
 	{
 	public:
-		::GOAJFEFIODL* _cacheActionConfig; // 0x30
+		::MDHLGOFMDCE* _cacheActionConfig; // 0x30
 
 		::System::Void _ctor()
 		{

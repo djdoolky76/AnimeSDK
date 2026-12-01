@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_AI_SPAWNGROUPREF_GET_GROUPINDEX_OFFSET UNITYSDK_OFFSET(0x16B99040)
-#define NPCCROWD_AI_SPAWNGROUPREF__CTOR_OFFSET UNITYSDK_OFFSET(0x16B990F0)
+#define NPCCROWD_AI_SPAWNGROUPREF_GET_GROUPINDEX_OFFSET UNITYSDK_OFFSET(0x107EE3D0)
+#define NPCCROWD_AI_SPAWNGROUPREF__CTOR_OFFSET UNITYSDK_OFFSET(0x107EE480)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int SpawnGroupRef_TypeDefinitionIndex = 93114;
+	inline static constexpr unsigned int SpawnGroupRef_TypeDefinitionIndex = 94839;
 
 	class SpawnGroupRef : public ::System::Object
 	{

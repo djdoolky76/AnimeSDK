@@ -4,7 +4,7 @@
 
 namespace Ara
 {
-	inline static constexpr unsigned int ElasticArray_1_TypeDefinitionIndex = 33110;
+	inline static constexpr unsigned int ElasticArray_1_TypeDefinitionIndex = 34018;
 
 	template <typename T>
 	class ElasticArray_1 : public ::System::Object

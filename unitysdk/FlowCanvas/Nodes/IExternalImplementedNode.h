@@ -3,7 +3,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int IExternalImplementedNode_TypeDefinitionIndex = 29712;
+	inline static constexpr unsigned int IExternalImplementedNode_TypeDefinitionIndex = 30758;
 
 	class IExternalImplementedNode
 	{

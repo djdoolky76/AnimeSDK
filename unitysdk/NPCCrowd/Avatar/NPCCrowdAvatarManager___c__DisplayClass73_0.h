@@ -6,21 +6,22 @@
 
 namespace NPCCrowd::Accessories { class NPCAccessory; }
 
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS73_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11FC2C20)
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS73_0__INITACCESSORYMDBCOMPONENT_B__0_OFFSET UNITYSDK_OFFSET(0x11FC2C30)
-#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS73_0__INITACCESSORYMDBCOMPONENT_G__GETMDBSTATE_1_OFFSET UNITYSDK_OFFSET(0x11FC2C40)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS73_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1290F7D0)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS73_0__INITACCESSORYMDBCOMPONENT_B__0_OFFSET UNITYSDK_OFFSET(0x1290F7E0)
+#define NPCCROWD_AVATAR_NPCCROWDAVATARMANAGER___C__DISPLAYCLASS73_0__INITACCESSORYMDBCOMPONENT_G__GETMDBSTATE_1_OFFSET UNITYSDK_OFFSET(0x1290F7F0)
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int NPCCrowdAvatarManager___c__DisplayClass73_0_TypeDefinitionIndex = 61122;
+	inline static constexpr unsigned int NPCCrowdAvatarManager___c__DisplayClass73_0_TypeDefinitionIndex = 89261;
 
 	class NPCCrowdAvatarManager___c__DisplayClass73_0 : public ::System::Object
 	{
 	public:
 		::NPCCrowd::Accessories::NPCAccessory* accessory; // 0x10
 		::NPCCrowd::Accessories::NPCAccessoryAnimationInfo_FollowMdbPose poseInfo; // 0x18
-		::System::Int32 animationID; // 0x28
-		::System::Boolean isPathNpc; // 0x2C
+		::System::Boolean isPathNpc; // 0x28
+		::System::Byte _padding0[0x3];
+		::System::Int32 animationID; // 0x2C
 
 		::System::Void _ctor()
 		{

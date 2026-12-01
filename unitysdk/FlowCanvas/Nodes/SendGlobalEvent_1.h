@@ -3,7 +3,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SendGlobalEvent_1_TypeDefinitionIndex = 30276;
+	inline static constexpr unsigned int SendGlobalEvent_1_TypeDefinitionIndex = 30168;
 
 	template <typename T>
 	class SendGlobalEvent_1

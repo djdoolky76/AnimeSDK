@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Animation; }
 
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS35_0__CTOR_OFFSET UNITYSDK_OFFSET(0x183F3010)
-#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS35_0__ITEMSFADEOUT_B__1_OFFSET UNITYSDK_OFFSET(0x183F3020)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS35_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4B69D0)
+#define MOLEMOLE_UIMAINSTORYPAGECONTROLLER___C__DISPLAYCLASS35_0__ITEMSFADEOUT_B__1_OFFSET UNITYSDK_OFFSET(0x1B4B69E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass35_0_TypeDefinitionIndex = 60165;
+	inline static constexpr unsigned int UIMainStoryPageController___c__DisplayClass35_0_TypeDefinitionIndex = 92749;
 
 	class UIMainStoryPageController___c__DisplayClass35_0 : public ::System::Object
 	{

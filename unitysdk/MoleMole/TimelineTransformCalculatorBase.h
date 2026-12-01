@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_TIMELINETRANSFORMCALCULATORBASE_PROCESSS_OFFSET UNITYSDK_OFFSET(0x19B77FF0)
-#define MOLEMOLE_TIMELINETRANSFORMCALCULATORBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x19B78060)
+#define MOLEMOLE_TIMELINETRANSFORMCALCULATORBASE_PROCESSS_OFFSET UNITYSDK_OFFSET(0x1AD8BE20)
+#define MOLEMOLE_TIMELINETRANSFORMCALCULATORBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD8BE90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TimelineTransformCalculatorBase_TypeDefinitionIndex = 46608;
+	inline static constexpr unsigned int TimelineTransformCalculatorBase_TypeDefinitionIndex = 42948;
 
 	class TimelineTransformCalculatorBase : public ::System::Object
 	{

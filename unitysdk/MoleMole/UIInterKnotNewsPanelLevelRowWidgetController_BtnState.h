@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotNewsPanelLevelRowWidgetController_BtnState_TypeDefinitionIndex = 53657;
+	inline static constexpr unsigned int UIInterKnotNewsPanelLevelRowWidgetController_BtnState_TypeDefinitionIndex = 93609;
 
 	enum class UIInterKnotNewsPanelLevelRowWidgetController_BtnState : ::System::Int32
 	{

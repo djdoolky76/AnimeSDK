@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int NotificationFlags_TypeDefinitionIndex = 32486;
+	inline static constexpr unsigned int NotificationFlags_TypeDefinitionIndex = 33394;
 
 	enum class NotificationFlags : ::System::Int16
 	{

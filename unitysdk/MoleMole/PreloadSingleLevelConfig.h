@@ -5,11 +5,11 @@
 namespace MoleMole { class PreloadSingleGroupConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_PRELOADSINGLELEVELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A714780)
+#define MOLEMOLE_PRELOADSINGLELEVELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13480E70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PreloadSingleLevelConfig_TypeDefinitionIndex = 61928;
+	inline static constexpr unsigned int PreloadSingleLevelConfig_TypeDefinitionIndex = 94994;
 
 	class PreloadSingleLevelConfig : public ::System::Object
 	{

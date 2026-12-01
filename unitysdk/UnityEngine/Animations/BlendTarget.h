@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Animations
 {
-	inline static constexpr unsigned int BlendTarget_TypeDefinitionIndex = 6690;
+	inline static constexpr unsigned int BlendTarget_TypeDefinitionIndex = 6693;
 
 	enum class BlendTarget : ::System::Int32
 	{

@@ -6,18 +6,18 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define ROOTMOTION_SHOWLARGEHEADERIF__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FCA4360)
-#define ROOTMOTION_SHOWLARGEHEADERIF__CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA42D0)
+#define ROOTMOTION_SHOWLARGEHEADERIF__CTOR_1_OFFSET UNITYSDK_OFFSET(0x213E2730)
+#define ROOTMOTION_SHOWLARGEHEADERIF__CTOR_OFFSET UNITYSDK_OFFSET(0x213E26A0)
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int ShowLargeHeaderIf_TypeDefinitionIndex = 36912;
+	inline static constexpr unsigned int ShowLargeHeaderIf_TypeDefinitionIndex = 37827;
 
 	class ShowLargeHeaderIf : public ::RootMotion::ShowIfAttribute
 	{
 	public:
-		::System::String* name; // 0x30
-		::System::String* color; // 0x38
+		::System::String* color; // 0x30
+		::System::String* name; // 0x38
 
 		::System::Void _ctor(::System::String* name, ::System::String* propertyName, ::System::Object* propertyValue, ::System::Object* otherPropertyValue, ::System::Boolean indent, ::RootMotion::ShowIfMode mode)
 		{

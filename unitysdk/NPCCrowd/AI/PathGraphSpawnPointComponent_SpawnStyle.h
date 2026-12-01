@@ -3,16 +3,16 @@
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphSpawnPointComponent_SpawnStyle_TypeDefinitionIndex = 45811;
+	inline static constexpr unsigned int PathGraphSpawnPointComponent_SpawnStyle_TypeDefinitionIndex = 84047;
 
 	enum class PathGraphSpawnPointComponent_SpawnStyle : ::System::Int32
 	{
-		MoveToSplineNearestPoint = 5,
 		MoveToSplineEndPoint = 4,
-		MoveToSplineStartPoint = 3,
 		TeleportToSplineStartPoint = 0,
-		MoveBlendWithSplinePoints = 6,
 		TeleportToSplineNearestPoint = 2,
+		MoveToSplineStartPoint = 3,
+		MoveToSplineNearestPoint = 5,
 		TeleportToSplineEndPoint = 1,
+		MoveBlendWithSplinePoints = 6,
 	};
 }

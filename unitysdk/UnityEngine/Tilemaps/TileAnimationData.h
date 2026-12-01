@@ -6,7 +6,7 @@ namespace UnityEngine { class Sprite; }
 
 namespace UnityEngine::Tilemaps
 {
-	inline static constexpr unsigned int TileAnimationData_TypeDefinitionIndex = 95416;
+	inline static constexpr unsigned int TileAnimationData_TypeDefinitionIndex = 99311;
 
 	struct alignas(8) TileAnimationData
 	{

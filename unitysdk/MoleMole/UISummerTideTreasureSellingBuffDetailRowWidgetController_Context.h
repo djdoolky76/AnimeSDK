@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISUMMERTIDETREASURESELLINGBUFFDETAILROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1135F130)
+#define MOLEMOLE_UISUMMERTIDETREASURESELLINGBUFFDETAILROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13F88DB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureSellingBuffDetailRowWidgetController_Context_TypeDefinitionIndex = 44398;
+	inline static constexpr unsigned int UISummerTideTreasureSellingBuffDetailRowWidgetController_Context_TypeDefinitionIndex = 80509;
 
 	class UISummerTideTreasureSellingBuffDetailRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

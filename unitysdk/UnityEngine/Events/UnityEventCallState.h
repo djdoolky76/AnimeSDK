@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Events
 {
-	inline static constexpr unsigned int UnityEventCallState_TypeDefinitionIndex = 5496;
+	inline static constexpr unsigned int UnityEventCallState_TypeDefinitionIndex = 5499;
 
 	enum class UnityEventCallState : ::System::Int32
 	{

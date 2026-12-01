@@ -6,7 +6,7 @@
 
 namespace NapGPUInstancedDemo
 {
-	inline static constexpr unsigned int NapGPUInstancedDemoGPUBuffer_InstanceData_TypeDefinitionIndex = 96783;
+	inline static constexpr unsigned int NapGPUInstancedDemoGPUBuffer_InstanceData_TypeDefinitionIndex = 100846;
 
 	struct alignas(4) NapGPUInstancedDemoGPUBuffer_InstanceData
 	{

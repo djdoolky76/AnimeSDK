@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_DONTAPPLYTOLISTELEMENTSATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB80110)
+#define SIRENIX_ODININSPECTOR_DONTAPPLYTOLISTELEMENTSATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9830)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int DontApplyToListElementsAttribute_TypeDefinitionIndex = 7298;
+	inline static constexpr unsigned int DontApplyToListElementsAttribute_TypeDefinitionIndex = 7303;
 
 	class DontApplyToListElementsAttribute : public ::System::Attribute
 	{

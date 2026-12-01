@@ -3,7 +3,7 @@
 #include "unitysdk/FlowCanvas/Nodes/FlowControlNode.h"
 #include "unitysdk/FlowCanvas/Flow.h"
 
-class KPACKGEBECC;
+class FAFKPDIAJCI;
 namespace FlowCanvas { class FlowInput; }
 namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
@@ -12,41 +12,41 @@ namespace MoleMole::Battle { class Entity; }
 namespace System::Collections { class IEnumerator; }
 namespace UnityEngine { class Coroutine; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_BEIGIN_OFFSET UNITYSDK_OFFSET(0x1A8E8000)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_BREAK_OFFSET UNITYSDK_OFFSET(0x1A8E8260)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_CACHECURVEMOVECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1A8E8400)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_CHECKFINISH_OFFSET UNITYSDK_OFFSET(0x1A8E8880)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_INTERNALCOROUTINE_OFFSET UNITYSDK_OFFSET(0x1A8E81B0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1A8E7DC0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_STARTMOVE_OFFSET UNITYSDK_OFFSET(0x1A8E85D0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_STOPANDCLEARCURVEMOVECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1A8E8330)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8E88E0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE__REGISTERPORTS_B__14_0_OFFSET UNITYSDK_OFFSET(0x1A8E8920)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE__REGISTERPORTS_B__14_1_OFFSET UNITYSDK_OFFSET(0x1A8E8950)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE__REGISTERPORTS_B__14_2_OFFSET UNITYSDK_OFFSET(0x1A8E8980)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE__REGISTERPORTS_B__14_3_OFFSET UNITYSDK_OFFSET(0x1A8E89B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_BEIGIN_OFFSET UNITYSDK_OFFSET(0x1B921610)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_BREAK_OFFSET UNITYSDK_OFFSET(0x1B921870)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_CACHECURVEMOVECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1B921A10)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_CHECKFINISH_OFFSET UNITYSDK_OFFSET(0x1B921E90)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_INTERNALCOROUTINE_OFFSET UNITYSDK_OFFSET(0x1B9217C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1B9213D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_STARTMOVE_OFFSET UNITYSDK_OFFSET(0x1B921BE0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE_STOPANDCLEARCURVEMOVECOMPONENT_OFFSET UNITYSDK_OFFSET(0x1B921940)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1B921EF0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE__REGISTERPORTS_B__14_0_OFFSET UNITYSDK_OFFSET(0x1B921F30)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE__REGISTERPORTS_B__14_1_OFFSET UNITYSDK_OFFSET(0x1B921F60)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE__REGISTERPORTS_B__14_2_OFFSET UNITYSDK_OFFSET(0x1B921F90)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCURVEMOVE__REGISTERPORTS_B__14_3_OFFSET UNITYSDK_OFFSET(0x1B921FC0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDCurveMove_TypeDefinitionIndex = 41177;
+	inline static constexpr unsigned int LDCurveMove_TypeDefinitionIndex = 77501;
 
 	class LDCurveMove : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueOutput_1<::MoleMole::Battle::Entity*>* entityOutPut; // 0xA8
-		::MoleMole::Battle::Entity* cacheEntity; // 0xB0
-		::FlowCanvas::FlowOutput* finishOutput; // 0xB8
-		::FlowCanvas::FlowInput* start; // 0xC0
-		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* entityInput; // 0xC8
-		::UnityEngine::Coroutine* coroutine; // 0xD0
-		::KPACKGEBECC* curveMoveComponent; // 0xD8
-		::FlowCanvas::FlowInput* restart; // 0xE0
-		::FlowCanvas::FlowOutput* breakOutput; // 0xE8
+		::UnityEngine::Coroutine* coroutine; // 0xA8
+		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* entityInput; // 0xB0
+		::FlowCanvas::FlowInput* breakInput; // 0xB8
+		::FlowCanvas::ValueOutput_1<::MoleMole::Battle::Entity*>* entityOutPut; // 0xC0
+		::FlowCanvas::FlowInput* start; // 0xC8
+		::MoleMole::Battle::Entity* cacheEntity; // 0xD0
+		::FlowCanvas::FlowOutput* output; // 0xD8
+		::FlowCanvas::FlowOutput* breakOutput; // 0xE0
+		::FlowCanvas::FlowOutput* finishOutput; // 0xE8
 		::FlowCanvas::ValueInput_1<::System::Int32>* indexInput; // 0xF0
-		::FlowCanvas::FlowInput* breakInput; // 0xF8
-		::FlowCanvas::FlowOutput* output; // 0x100
-		::System::Boolean isStart; // 0x108
-		::System::Boolean finish; // 0x109
+		::FlowCanvas::FlowInput* restart; // 0xF8
+		::FAFKPDIAJCI* curveMoveComponent; // 0x100
+		::System::Boolean finish; // 0x108
+		::System::Boolean isStart; // 0x109
 
 		::System::Void _ctor()
 		{

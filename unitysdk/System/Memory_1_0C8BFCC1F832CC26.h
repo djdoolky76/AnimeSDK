@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace System
 {
-	inline static constexpr unsigned int Memory_1_0C8BFCC1F832CC26_TypeDefinitionIndex = 6562;
+	inline static constexpr unsigned int Memory_1_0C8BFCC1F832CC26_TypeDefinitionIndex = 6565;
 
 	template <typename T>
 	struct alignas(8) Memory_1_0C8BFCC1F832CC26

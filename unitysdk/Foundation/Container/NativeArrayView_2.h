@@ -5,7 +5,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeArrayView_2_TypeDefinitionIndex = 8724;
+	inline static constexpr unsigned int NativeArrayView_2_TypeDefinitionIndex = 8752;
 
 	template <typename T1, typename T2>
 	struct alignas(8) NativeArrayView_2

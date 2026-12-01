@@ -2,25 +2,25 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class LBCPMIJEKOI;
-class OAEFGCLEHHO;
+class AABIIOADOKA;
+class CAJPOMFEFDH;
 namespace MoleMole { class UINewbieGuideSelectPopWindowController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17D5A910)
-#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__0_OFFSET UNITYSDK_OFFSET(0x17D5F8E0)
-#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__1_OFFSET UNITYSDK_OFFSET(0x17D5FD10)
-#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__2_OFFSET UNITYSDK_OFFSET(0x17D5FC10)
+#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A26BA60)
+#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__0_OFFSET UNITYSDK_OFFSET(0x1A26CDA0)
+#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__1_OFFSET UNITYSDK_OFFSET(0x1A26D1E0)
+#define MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__2_OFFSET UNITYSDK_OFFSET(0x1A26D0E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UINewbieGuideSelectPopWindowController___c__DisplayClass66_0_TypeDefinitionIndex = 61162;
+	inline static constexpr unsigned int UINewbieGuideSelectPopWindowController___c__DisplayClass66_0_TypeDefinitionIndex = 95319;
 
 	class UINewbieGuideSelectPopWindowController___c__DisplayClass66_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UINewbieGuideSelectPopWindowController* __4__this; // 0x10
-		::System::Action* __9__2; // 0x18
+		::System::Action* __9__2; // 0x10
+		::MoleMole::UINewbieGuideSelectPopWindowController* __4__this; // 0x18
 		::System::Int32 itemId; // 0x20
 
 		::System::Void _ctor()
@@ -28,9 +28,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _DoFetchRequest_b__0(::LBCPMIJEKOI* rsp)
+		::System::Void _DoFetchRequest_b__0(::AABIIOADOKA* rsp)
 		{
-			return ((::System::Void(*)(::PVOID, ::LBCPMIJEKOI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__0_OFFSET))(this, rsp);
+			return ((::System::Void(*)(::PVOID, ::AABIIOADOKA*))((::PBYTE)hIl2Cpp + MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__0_OFFSET))(this, rsp);
 		}
 
 		::System::Void _DoFetchRequest_b__2()
@@ -38,9 +38,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__2_OFFSET))(this);
 		}
 
-		::System::Void _DoFetchRequest_b__1(::OAEFGCLEHHO* error)
+		::System::Void _DoFetchRequest_b__1(::CAJPOMFEFDH* error)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__1_OFFSET))(this, error);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UINEWBIEGUIDESELECTPOPWINDOWCONTROLLER___C__DISPLAYCLASS66_0__DOFETCHREQUEST_B__1_OFFSET))(this, error);
 		}
 	};
 }

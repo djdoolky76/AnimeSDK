@@ -3,11 +3,11 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int TextureSheetInterruptType_TypeDefinitionIndex = 58026;
+	inline static constexpr unsigned int TextureSheetInterruptType_TypeDefinitionIndex = 51534;
 
 	enum class TextureSheetInterruptType : ::System::Int32
 	{
-		Interrupt = 0,
 		Queue = 1,
+		Interrupt = 0,
 	};
 }

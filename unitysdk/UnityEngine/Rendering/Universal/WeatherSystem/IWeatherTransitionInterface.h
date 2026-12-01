@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering::Universal::WeatherSystem
 {
-	inline static constexpr unsigned int IWeatherTransitionInterface_TypeDefinitionIndex = 27057;
+	inline static constexpr unsigned int IWeatherTransitionInterface_TypeDefinitionIndex = 27931;
 
 	class IWeatherTransitionInterface
 	{

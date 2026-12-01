@@ -5,23 +5,23 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define SCENEHIDDENOBJECTSET_REFRESH_OFFSET UNITYSDK_OFFSET(0x119AD900)
-#define SCENEHIDDENOBJECTSET_START_OFFSET UNITYSDK_OFFSET(0x119AD790)
-#define SCENEHIDDENOBJECTSET__CCTOR_OFFSET UNITYSDK_OFFSET(0x119ADBA0)
-#define SCENEHIDDENOBJECTSET__CTOR_OFFSET UNITYSDK_OFFSET(0x119ADA60)
+#define SCENEHIDDENOBJECTSET_REFRESH_OFFSET UNITYSDK_OFFSET(0x1FFA1480)
+#define SCENEHIDDENOBJECTSET_START_OFFSET UNITYSDK_OFFSET(0x1FFA1310)
+#define SCENEHIDDENOBJECTSET__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFA1720)
+#define SCENEHIDDENOBJECTSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA15E0)
 
-inline static constexpr unsigned int SceneHiddenObjectSet_TypeDefinitionIndex = 84496;
+inline static constexpr unsigned int SceneHiddenObjectSet_TypeDefinitionIndex = 53951;
 
 class SceneHiddenObjectSet : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::SceneHiddenObjectSet** StaticGet_Instance()
 	{
-		return (::SceneHiddenObjectSet**)Il2CppClass::FromTypeDefinitionIndex(SceneHiddenObjectSet_TypeDefinitionIndex)->GetStaticField(0x31930);
+		return (::SceneHiddenObjectSet**)Il2CppClass::FromTypeDefinitionIndex(SceneHiddenObjectSet_TypeDefinitionIndex)->GetStaticField(0x52AF0);
 	}
 	static ::System::Boolean* StaticGet_HideSceneSmallObject()
 	{
-		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SceneHiddenObjectSet_TypeDefinitionIndex)->GetStaticField(0xA7D0);
+		return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SceneHiddenObjectSet_TypeDefinitionIndex)->GetStaticField(0x147E0);
 	}
 	::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* SmallObjectList; // 0x18
 	::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* MiddleObjectList; // 0x20

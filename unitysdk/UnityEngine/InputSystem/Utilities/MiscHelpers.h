@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int MiscHelpers_TypeDefinitionIndex = 32127;
+	inline static constexpr unsigned int MiscHelpers_TypeDefinitionIndex = 33035;
 
 	class MiscHelpers : public ::System::Object
 	{

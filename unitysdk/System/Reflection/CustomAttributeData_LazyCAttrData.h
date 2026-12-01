@@ -4,7 +4,7 @@
 
 namespace System::Reflection { class Assembly; }
 
-#define SYSTEM_REFLECTION_CUSTOMATTRIBUTEDATA_LAZYCATTRDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E48E020)
+#define SYSTEM_REFLECTION_CUSTOMATTRIBUTEDATA_LAZYCATTRDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1FAFC9F0)
 
 namespace System::Reflection
 {
@@ -14,8 +14,9 @@ namespace System::Reflection
 	{
 	public:
 		::System::Reflection::Assembly* assembly; // 0x10
-		::System::IntPtr data; // 0x18
-		::System::UInt32 data_length; // 0x20
+		::System::UInt32 data_length; // 0x18
+		::System::Byte _padding0[0x4];
+		::System::IntPtr data; // 0x20
 
 		::System::Void _ctor()
 		{

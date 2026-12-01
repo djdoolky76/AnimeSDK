@@ -6,60 +6,60 @@
 namespace MoleMole::Config { class ScreenEffectBool; }
 namespace MoleMole::Config { class ScreenEffectFloat; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETBILATERALUPSAMPLE_OFFSET UNITYSDK_OFFSET(0xFAC0B40)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETBLURSHARPNESS_OFFSET UNITYSDK_OFFSET(0xFAC08C0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETDEBUGMODE_OFFSET UNITYSDK_OFFSET(0xFAC0CC0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETDENOISERRADIUS_OFFSET UNITYSDK_OFFSET(0xFAC0A40)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETDENOISE_OFFSET UNITYSDK_OFFSET(0xFAC09C0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETDIRECTIONCOUNT_OFFSET UNITYSDK_OFFSET(0xFAC0C40)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETDIRECTLIGHTINGSTRENGTH_OFFSET UNITYSDK_OFFSET(0xFAC0640)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETFULLRESOLUTION_OFFSET UNITYSDK_OFFSET(0xFAC0740)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETGHOSTINGREDUCTION_OFFSET UNITYSDK_OFFSET(0xFAC0840)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0xFAC05C0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETMAXIMUMRADIUSINPIXELS_OFFSET UNITYSDK_OFFSET(0xFAC0BC0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETRADIUS_OFFSET UNITYSDK_OFFSET(0xFAC06C0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETSAMPLECOUNT_OFFSET UNITYSDK_OFFSET(0xFAC0940)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETSTEPCOUNT_OFFSET UNITYSDK_OFFSET(0xFAC0AC0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETTEMPORALACCUMULATION_OFFSET UNITYSDK_OFFSET(0xFAC07C0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0xFAC0D40)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETBILATERALUPSAMPLE_OFFSET UNITYSDK_OFFSET(0x125AEF90)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETBLURSHARPNESS_OFFSET UNITYSDK_OFFSET(0x125AED10)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETDEBUGMODE_OFFSET UNITYSDK_OFFSET(0x125AF110)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETDENOISERRADIUS_OFFSET UNITYSDK_OFFSET(0x125AEE90)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETDENOISE_OFFSET UNITYSDK_OFFSET(0x125AEE10)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETDIRECTIONCOUNT_OFFSET UNITYSDK_OFFSET(0x125AF090)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETDIRECTLIGHTINGSTRENGTH_OFFSET UNITYSDK_OFFSET(0x125AEA90)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETFULLRESOLUTION_OFFSET UNITYSDK_OFFSET(0x125AEB90)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETGHOSTINGREDUCTION_OFFSET UNITYSDK_OFFSET(0x125AEC90)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETINTENSITY_OFFSET UNITYSDK_OFFSET(0x125AEA10)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETMAXIMUMRADIUSINPIXELS_OFFSET UNITYSDK_OFFSET(0x125AF010)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETRADIUS_OFFSET UNITYSDK_OFFSET(0x125AEB10)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETSAMPLECOUNT_OFFSET UNITYSDK_OFFSET(0x125AED90)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETSTEPCOUNT_OFFSET UNITYSDK_OFFSET(0x125AEF10)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT_GETTEMPORALACCUMULATION_OFFSET UNITYSDK_OFFSET(0x125AEC10)
+#define MOLEMOLE_CONFIG_CONFIGENTITYSCREENSPACEAMBIENTOCCLUSIONEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x125AF190)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityScreenSpaceAmbientOcclusionEffect_TypeDefinitionIndex = 40448;
+	inline static constexpr unsigned int ConfigEntityScreenSpaceAmbientOcclusionEffect_TypeDefinitionIndex = 49566;
 
 	class ConfigEntityScreenSpaceAmbientOcclusionEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectFloat* Radius; // 0x40
-		::MoleMole::Config::ScreenEffectFloat* StepCount; // 0x48
-		::MoleMole::Config::ScreenEffectFloat* GhostingReduction; // 0x50
+		::MoleMole::Config::ScreenEffectBool* FullResolution; // 0x40
+		::MoleMole::Config::ScreenEffectFloat* Radius; // 0x48
+		::MoleMole::Config::ScreenEffectBool* Denoise; // 0x50
 		::MoleMole::Config::ScreenEffectFloat* DenoiserRadius; // 0x58
-		::MoleMole::Config::ScreenEffectFloat* DirectionCount; // 0x60
-		::MoleMole::Config::ScreenEffectFloat* BlurSharpness; // 0x68
-		::MoleMole::Config::ScreenEffectBool* Denoise; // 0x70
-		::MoleMole::Config::ScreenEffectFloat* Intensity; // 0x78
-		::MoleMole::Config::ScreenEffectFloat* SampleCount; // 0x80
-		::MoleMole::Config::ScreenEffectBool* DebugMode; // 0x88
-		::MoleMole::Config::ScreenEffectBool* TemporalAccumulation; // 0x90
-		::MoleMole::Config::ScreenEffectFloat* DirectLightingStrength; // 0x98
-		::MoleMole::Config::ScreenEffectBool* FullResolution; // 0xA0
-		::MoleMole::Config::ScreenEffectBool* BilateralUpsample; // 0xA8
-		::MoleMole::Config::ScreenEffectFloat* MaximumRadiusInPixels; // 0xB0
-		::MoleMole::Config::ScreenEffectFieldHandleType MaximumRadiusInPixelsHandleType; // 0xB8
-		::MoleMole::Config::ScreenEffectFieldHandleType IntensityHandleType; // 0xBC
-		::MoleMole::Config::ScreenEffectFieldHandleType BlurSharpnessHandleType; // 0xC0
-		::MoleMole::Config::ScreenEffectFieldHandleType SampleCountHandleType; // 0xC4
-		::MoleMole::Config::ScreenEffectFieldHandleType DenoiseHandleType; // 0xC8
-		::MoleMole::Config::ScreenEffectFieldHandleType DenoiserRadiusHandleType; // 0xCC
-		::MoleMole::Config::ScreenEffectFieldHandleType FullResolutionHandleType; // 0xD0
-		::MoleMole::Config::ScreenEffectFieldHandleType TemporalAccumulationHandleType; // 0xD4
-		::MoleMole::Config::ScreenEffectFieldHandleType DebugModeHandleType; // 0xD8
-		::MoleMole::Config::ScreenEffectFieldHandleType BilateralUpsampleHandleType; // 0xDC
-		::MoleMole::Config::ScreenEffectFieldHandleType RadiusHandleType; // 0xE0
-		::MoleMole::Config::ScreenEffectFieldHandleType DirectionCountHandleType; // 0xE4
-		::MoleMole::Config::ScreenEffectFieldHandleType StepCountHandleType; // 0xE8
-		::MoleMole::Config::ScreenEffectFieldHandleType DirectLightingStrengthHandleType; // 0xEC
-		::MoleMole::Config::ScreenEffectFieldHandleType GhostingReductionHandleType; // 0xF0
+		::MoleMole::Config::ScreenEffectFloat* Intensity; // 0x60
+		::MoleMole::Config::ScreenEffectBool* DebugMode; // 0x68
+		::MoleMole::Config::ScreenEffectFloat* DirectLightingStrength; // 0x70
+		::MoleMole::Config::ScreenEffectFloat* DirectionCount; // 0x78
+		::MoleMole::Config::ScreenEffectBool* TemporalAccumulation; // 0x80
+		::MoleMole::Config::ScreenEffectFloat* GhostingReduction; // 0x88
+		::MoleMole::Config::ScreenEffectFloat* StepCount; // 0x90
+		::MoleMole::Config::ScreenEffectBool* BilateralUpsample; // 0x98
+		::MoleMole::Config::ScreenEffectFloat* MaximumRadiusInPixels; // 0xA0
+		::MoleMole::Config::ScreenEffectFloat* BlurSharpness; // 0xA8
+		::MoleMole::Config::ScreenEffectFloat* SampleCount; // 0xB0
+		::MoleMole::Config::ScreenEffectFieldHandleType BlurSharpnessHandleType; // 0xB8
+		::MoleMole::Config::ScreenEffectFieldHandleType TemporalAccumulationHandleType; // 0xBC
+		::MoleMole::Config::ScreenEffectFieldHandleType DebugModeHandleType; // 0xC0
+		::MoleMole::Config::ScreenEffectFieldHandleType GhostingReductionHandleType; // 0xC4
+		::MoleMole::Config::ScreenEffectFieldHandleType IntensityHandleType; // 0xC8
+		::MoleMole::Config::ScreenEffectFieldHandleType SampleCountHandleType; // 0xCC
+		::MoleMole::Config::ScreenEffectFieldHandleType DenoiseHandleType; // 0xD0
+		::MoleMole::Config::ScreenEffectFieldHandleType FullResolutionHandleType; // 0xD4
+		::MoleMole::Config::ScreenEffectFieldHandleType StepCountHandleType; // 0xD8
+		::MoleMole::Config::ScreenEffectFieldHandleType RadiusHandleType; // 0xDC
+		::MoleMole::Config::ScreenEffectFieldHandleType DirectLightingStrengthHandleType; // 0xE0
+		::MoleMole::Config::ScreenEffectFieldHandleType BilateralUpsampleHandleType; // 0xE4
+		::MoleMole::Config::ScreenEffectFieldHandleType DenoiserRadiusHandleType; // 0xE8
+		::MoleMole::Config::ScreenEffectFieldHandleType MaximumRadiusInPixelsHandleType; // 0xEC
+		::MoleMole::Config::ScreenEffectFieldHandleType DirectionCountHandleType; // 0xF0
 
 		::System::Void _ctor()
 		{

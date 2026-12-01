@@ -7,11 +7,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_WALLCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0xEB3A3C0)
+#define MOLEMOLE_WALLCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x10D281D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int WallConfig_TypeDefinitionIndex = 59801;
+	inline static constexpr unsigned int WallConfig_TypeDefinitionIndex = 94895;
 
 	class WallConfig : public ::System::Object
 	{

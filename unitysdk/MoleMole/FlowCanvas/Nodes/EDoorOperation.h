@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int EDoorOperation_TypeDefinitionIndex = 63251;
+	inline static constexpr unsigned int EDoorOperation_TypeDefinitionIndex = 52642;
 
 	enum class EDoorOperation : ::System::Int32
 	{

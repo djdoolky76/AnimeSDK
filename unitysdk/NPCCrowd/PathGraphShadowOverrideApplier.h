@@ -5,32 +5,32 @@
 #include "unitysdk/NPCCrowd/PathGraphShadowOverrideApplier_CachedNpcShadowState.h"
 #include "unitysdk/NPCCrowd/PathGraphShadowOverrideApplier_ShadowFadeState.h"
 
-class COCJHGGDBCA;
+class FCJGEEGPFAC;
 class MonoRenderEntity;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Rendering::Universal { class MonoPerObjectShadow; }
 
-#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_APPLYFORSPAWNEDNPC_OFFSET UNITYSDK_OFFSET(0xE126F70)
-#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_APPLYOVERRIDE_1_OFFSET UNITYSDK_OFFSET(0xE128410)
-#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_APPLYOVERRIDE_OFFSET UNITYSDK_OFFSET(0xE127FE0)
-#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_APPLY_OFFSET UNITYSDK_OFFSET(0xE127260)
-#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_CAPTURE_OFFSET UNITYSDK_OFFSET(0xE1285A0)
-#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_CLEARCACHE_OFFSET UNITYSDK_OFFSET(0xE126E60)
-#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_REFRESHSNAPSHOTSIFNEEDED_OFFSET UNITYSDK_OFFSET(0xE1280A0)
-#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_RESTORE_OFFSET UNITYSDK_OFFSET(0xE1284D0)
-#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER__CCTOR_OFFSET UNITYSDK_OFFSET(0xE128640)
+#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_APPLYFORSPAWNEDNPC_OFFSET UNITYSDK_OFFSET(0xFC1AB70)
+#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_APPLYOVERRIDE_1_OFFSET UNITYSDK_OFFSET(0xFC1C020)
+#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_APPLYOVERRIDE_OFFSET UNITYSDK_OFFSET(0xFC1BBF0)
+#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_APPLY_OFFSET UNITYSDK_OFFSET(0xFC1AE70)
+#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_CAPTURE_OFFSET UNITYSDK_OFFSET(0xFC1C1B0)
+#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_CLEARCACHE_OFFSET UNITYSDK_OFFSET(0xFC1AA60)
+#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_REFRESHSNAPSHOTSIFNEEDED_OFFSET UNITYSDK_OFFSET(0xFC1BCB0)
+#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_RESTORE_OFFSET UNITYSDK_OFFSET(0xFC1C0E0)
+#define NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER__CCTOR_OFFSET UNITYSDK_OFFSET(0xFC1C250)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int PathGraphShadowOverrideApplier_TypeDefinitionIndex = 62250;
+	inline static constexpr unsigned int PathGraphShadowOverrideApplier_TypeDefinitionIndex = 51483;
 
 	class PathGraphShadowOverrideApplier : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_s_cachedStateByGoId()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(PathGraphShadowOverrideApplier_TypeDefinitionIndex)->GetStaticField(0x427F0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(PathGraphShadowOverrideApplier_TypeDefinitionIndex)->GetStaticField(0x529B0);
 		}
 
 		static ::System::Void _cctor()
@@ -43,9 +43,9 @@ namespace NPCCrowd
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_CLEARCACHE_OFFSET))();
 		}
 
-		static ::System::Void ApplyForSpawnedNpc(::COCJHGGDBCA* npcComp, ::System::Int32 graphID)
+		static ::System::Void ApplyForSpawnedNpc(::FCJGEEGPFAC* npcComp, ::System::Int32 graphID)
 		{
-			return ((::System::Void(*)(::COCJHGGDBCA*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_APPLYFORSPAWNEDNPC_OFFSET))(npcComp, graphID);
+			return ((::System::Void(*)(::FCJGEEGPFAC*, ::System::Int32))((::PBYTE)hIl2Cpp + NPCCROWD_PATHGRAPHSHADOWOVERRIDEAPPLIER_APPLYFORSPAWNEDNPC_OFFSET))(npcComp, graphID);
 		}
 
 		static ::System::Void Apply(::UnityEngine::GameObject* rootGo, ::System::Boolean enableOverride, ::NPCCrowd::AI::PathGraphShadowOverrideConfig config)

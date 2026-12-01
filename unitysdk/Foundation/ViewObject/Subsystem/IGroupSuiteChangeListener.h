@@ -3,7 +3,7 @@
 
 namespace Foundation::ViewObject::Subsystem
 {
-	inline static constexpr unsigned int IGroupSuiteChangeListener_TypeDefinitionIndex = 59749;
+	inline static constexpr unsigned int IGroupSuiteChangeListener_TypeDefinitionIndex = 62241;
 
 	class IGroupSuiteChangeListener
 	{

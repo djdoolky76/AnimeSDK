@@ -3,28 +3,28 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/Action.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 
-class FLNIDONOPNI;
+class FHINLMOEGBK;
 namespace BehaviorDesigner::Runtime { class SharedBool; }
 namespace MoleMole { class SharedGameEntity; }
 
-#define MOLEMOLE_HOLDALERTVALUE_ONRESET_OFFSET UNITYSDK_OFFSET(0x13EE9A90)
-#define MOLEMOLE_HOLDALERTVALUE_ONSTART_OFFSET UNITYSDK_OFFSET(0x13EE9890)
-#define MOLEMOLE_HOLDALERTVALUE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x13EE99E0)
-#define MOLEMOLE_HOLDALERTVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x13EE9AE0)
-#define MOLEMOLE_HOLDALERTVALUE___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x13EE9B70)
-#define MOLEMOLE_HOLDALERTVALUE___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x13EE9C00)
-#define MOLEMOLE_HOLDALERTVALUE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x13EE9C90)
+#define MOLEMOLE_HOLDALERTVALUE_ONRESET_OFFSET UNITYSDK_OFFSET(0x152FC620)
+#define MOLEMOLE_HOLDALERTVALUE_ONSTART_OFFSET UNITYSDK_OFFSET(0x152FC420)
+#define MOLEMOLE_HOLDALERTVALUE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x152FC570)
+#define MOLEMOLE_HOLDALERTVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x152FC670)
+#define MOLEMOLE_HOLDALERTVALUE___BASE_ONRESET_OFFSET UNITYSDK_OFFSET(0x152FC700)
+#define MOLEMOLE_HOLDALERTVALUE___BASE_ONSTART_OFFSET UNITYSDK_OFFSET(0x152FC790)
+#define MOLEMOLE_HOLDALERTVALUE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x152FC820)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HoldAlertValue_TypeDefinitionIndex = 57922;
+	inline static constexpr unsigned int HoldAlertValue_TypeDefinitionIndex = 48675;
 
 	class HoldAlertValue : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x58
-		::FLNIDONOPNI* _enterBattleComponent; // 0x60
-		::BehaviorDesigner::Runtime::SharedBool* IsHold; // 0x68
+		::BehaviorDesigner::Runtime::SharedBool* IsHold; // 0x58
+		::FHINLMOEGBK* _enterBattleComponent; // 0x60
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x68
 
 		::System::Void _ctor()
 		{

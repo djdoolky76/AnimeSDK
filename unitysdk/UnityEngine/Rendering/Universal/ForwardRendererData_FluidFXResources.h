@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Shader; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_FORWARDRENDERERDATA_FLUIDFXRESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF7C9C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FORWARDRENDERERDATA_FLUIDFXRESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3DD490)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ForwardRendererData_FluidFXResources_TypeDefinitionIndex = 27351;
+	inline static constexpr unsigned int ForwardRendererData_FluidFXResources_TypeDefinitionIndex = 27611;
 
 	class ForwardRendererData_FluidFXResources : public ::System::Object
 	{

@@ -7,43 +7,43 @@ namespace Dest::Math { class PoissonDiskSampler_PointDelegate; }
 namespace Dest::Math { class Rand; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DEST_MATH_POISSONDISKSAMPLER_ADDPOINT_OFFSET UNITYSDK_OFFSET(0x1FF40630)
-#define DEST_MATH_POISSONDISKSAMPLER_CALCGRIDINDICES_OFFSET UNITYSDK_OFFSET(0x1FF40560)
-#define DEST_MATH_POISSONDISKSAMPLER_GET_MAXPOINTS_OFFSET UNITYSDK_OFFSET(0x1FF40300)
-#define DEST_MATH_POISSONDISKSAMPLER_INSERTINTOGRID_OFFSET UNITYSDK_OFFSET(0x1FF40590)
-#define DEST_MATH_POISSONDISKSAMPLER_SAMPLE_OFFSET UNITYSDK_OFFSET(0x1FF40B70)
-#define DEST_MATH_POISSONDISKSAMPLER_SET_MAXPOINTS_OFFSET UNITYSDK_OFFSET(0x1FF40310)
-#define DEST_MATH_POISSONDISKSAMPLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF40320)
-#define DEST_MATH_POISSONDISKSAMPLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF40330)
+#define DEST_MATH_POISSONDISKSAMPLER_ADDPOINT_OFFSET UNITYSDK_OFFSET(0x216ADF10)
+#define DEST_MATH_POISSONDISKSAMPLER_CALCGRIDINDICES_OFFSET UNITYSDK_OFFSET(0x216ADE40)
+#define DEST_MATH_POISSONDISKSAMPLER_GET_MAXPOINTS_OFFSET UNITYSDK_OFFSET(0x216ADC00)
+#define DEST_MATH_POISSONDISKSAMPLER_INSERTINTOGRID_OFFSET UNITYSDK_OFFSET(0x216ADE70)
+#define DEST_MATH_POISSONDISKSAMPLER_SAMPLE_OFFSET UNITYSDK_OFFSET(0x216AE450)
+#define DEST_MATH_POISSONDISKSAMPLER_SET_MAXPOINTS_OFFSET UNITYSDK_OFFSET(0x216ADC10)
+#define DEST_MATH_POISSONDISKSAMPLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x216ADC20)
+#define DEST_MATH_POISSONDISKSAMPLER__CTOR_OFFSET UNITYSDK_OFFSET(0x216ADC30)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int PoissonDiskSampler_TypeDefinitionIndex = 35034;
+	inline static constexpr unsigned int PoissonDiskSampler_TypeDefinitionIndex = 35942;
 
 	class PoissonDiskSampler : public ::System::Object
 	{
 	public:
 		static ::System::Single* StaticGet_one_div_sqrtTwo()
 		{
-			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(PoissonDiskSampler_TypeDefinitionIndex)->GetStaticField(0x8AD0);
+			return (::System::Single*)Il2CppClass::FromTypeDefinitionIndex(PoissonDiskSampler_TypeDefinitionIndex)->GetStaticField(0x9150);
 		}
-		::System::Collections::Generic::List_1<::UnityEngine::Vector2>* _points; // 0x10
-		::Dest::Math::Rand* _rand; // 0x18
+		::System::Collections::Generic::List_1<::System::Int32>* _activeList; // 0x10
+		::System::Object* _grid; // 0x18
 		::Dest::Math::PoissonDiskSampler_PointDelegate* DistanceFilter; // 0x20
-		::System::Collections::Generic::List_1<::System::Int32>* _activeList; // 0x28
-		::System::Object* _grid; // 0x30
-		::System::Single _rSquared; // 0x38
-		::System::Single _r; // 0x3C
-		::UnityEngine::Vector2 _max; // 0x40
-		::System::Int32 _MaxPoints_k__BackingField; // 0x48
-		::System::Single _rMin; // 0x4C
-		::System::Int32 PointsPerStep; // 0x50
-		::UnityEngine::Vector2 _size; // 0x54
-		::System::Int32 _cellsY; // 0x5C
-		::System::Int32 _cellsX; // 0x60
+		::Dest::Math::Rand* _rand; // 0x28
+		::System::Collections::Generic::List_1<::UnityEngine::Vector2>* _points; // 0x30
+		::UnityEngine::Vector2 _max; // 0x38
+		::System::Single _r; // 0x40
+		::System::Single _rMin; // 0x44
+		::System::Single _cellSize; // 0x48
+		::System::Int32 _cellsY; // 0x4C
+		::System::Int32 _MaxPoints_k__BackingField; // 0x50
+		::System::Single _rTwo; // 0x54
+		::System::Int32 _cellsX; // 0x58
+		::UnityEngine::Vector2 _size; // 0x5C
 		::UnityEngine::Vector2 _min; // 0x64
-		::System::Single _cellSize; // 0x6C
-		::System::Single _rTwo; // 0x70
+		::System::Single _rSquared; // 0x6C
+		::System::Int32 PointsPerStep; // 0x70
 
 		static ::System::Void _cctor()
 		{

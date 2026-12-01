@@ -7,7 +7,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigMisc_HPBarLineParam_TypeDefinitionIndex = 92043;
+	inline static constexpr unsigned int ConfigMisc_HPBarLineParam_TypeDefinitionIndex = 86684;
 
 	struct alignas(8) ConfigMisc_HPBarLineParam
 	{

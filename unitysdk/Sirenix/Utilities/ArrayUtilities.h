@@ -4,7 +4,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int ArrayUtilities_TypeDefinitionIndex = 6487;
+	inline static constexpr unsigned int ArrayUtilities_TypeDefinitionIndex = 6490;
 
 	class ArrayUtilities : public ::System::Object
 	{

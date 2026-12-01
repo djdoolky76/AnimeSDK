@@ -1,0 +1,163 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NCDBOLPGMJP.h"
+
+class EBCLJGKEICM;
+class FBHGBBPGIDE;
+class LMFCMMCLHCM;
+namespace MoleMole { class MonoGamepadCustomList; }
+namespace MoleMole { class MonoGamepadSelectable; }
+namespace MoleMole { class MonoUIColorCollection; }
+namespace MoleMole { class NotificationBadgeEx; }
+namespace MoleMole { class UIControlCollection; }
+namespace MoleMole { class UIItemIconBtnSmallWidgetController; }
+template <typename T> class DKHLMKMHCDN_1;
+
+#define PMAKIJBGOOK_GOJLFGCDKGL_ACNBDGNAKKE_OFFSET UNITYSDK_OFFSET(0x1F95BBE0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_BBDFDHAGLDI_OFFSET UNITYSDK_OFFSET(0x1F95BB90)
+#define PMAKIJBGOOK_GOJLFGCDKGL_BPBIMCBDLBA_OFFSET UNITYSDK_OFFSET(0x1F95BCD0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_CBIIFPKOOBK_OFFSET UNITYSDK_OFFSET(0x1F95BD00)
+#define PMAKIJBGOOK_GOJLFGCDKGL_CBMFCPIFNAJ_OFFSET UNITYSDK_OFFSET(0x1F95BBB0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_EMKCEGCNOMN_OFFSET UNITYSDK_OFFSET(0x1F95BCC0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_FOGFACAOHCM_OFFSET UNITYSDK_OFFSET(0x1F95BD20)
+#define PMAKIJBGOOK_GOJLFGCDKGL_GBLKBIHEGKF_OFFSET UNITYSDK_OFFSET(0x1F95BBC0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_GKFLFNCAOII_OFFSET UNITYSDK_OFFSET(0x1F95BBA0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_HDBDPOJPCAG_OFFSET UNITYSDK_OFFSET(0x1F95BCF0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x1F95BC10)
+#define PMAKIJBGOOK_GOJLFGCDKGL_JLNAEEDNCJJ_OFFSET UNITYSDK_OFFSET(0x1F95BC00)
+#define PMAKIJBGOOK_GOJLFGCDKGL_KIGMJAEPAKI_OFFSET UNITYSDK_OFFSET(0x1F95BBD0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_KPFJOFNMGEH_OFFSET UNITYSDK_OFFSET(0x1F95BB70)
+#define PMAKIJBGOOK_GOJLFGCDKGL_KPKBGCJHEOB_OFFSET UNITYSDK_OFFSET(0x1F95BCE0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_NPACNCPOHCD_OFFSET UNITYSDK_OFFSET(0x1F95BD10)
+#define PMAKIJBGOOK_GOJLFGCDKGL_OEBFDAFGMCH_OFFSET UNITYSDK_OFFSET(0x1F95BBF0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_OIIIKHENLKC_OFFSET UNITYSDK_OFFSET(0x1F95BCB0)
+#define PMAKIJBGOOK_GOJLFGCDKGL_OOMHGIGLFKE_OFFSET UNITYSDK_OFFSET(0x1F95BA70)
+#define PMAKIJBGOOK_GOJLFGCDKGL_PJKPFFICBFH_OFFSET UNITYSDK_OFFSET(0x1F95BB80)
+#define PMAKIJBGOOK_GOJLFGCDKGL_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x1F95B810)
+#define PMAKIJBGOOK_GOJLFGCDKGL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F95BB60)
+
+inline static constexpr unsigned int PMAKIJBGOOK_GOJLFGCDKGL_TypeDefinitionIndex = 62799;
+
+class PMAKIJBGOOK_GOJLFGCDKGL : public ::NCDBOLPGMJP
+{
+public:
+	::FBHGBBPGIDE* _FLNOPGANDOP_k__BackingField; // 0x18
+	::DKHLMKMHCDN_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* _MDJNBLDNKCJ_k__BackingField; // 0x20
+	::MoleMole::MonoUIColorCollection* _PNAEAOPBJCF_k__BackingField; // 0x28
+	::EBCLJGKEICM* _NAGMBKKLNJD_k__BackingField; // 0x30
+	::MoleMole::MonoGamepadSelectable* _CIAKCABFPCM_k__BackingField; // 0x38
+	::FBHGBBPGIDE* _FHBFMJIPBPN_k__BackingField; // 0x40
+	::MoleMole::NotificationBadgeEx* _LFJDCJPABFI_k__BackingField; // 0x48
+	::MoleMole::MonoUIColorCollection* _FENOOCEMDOP_k__BackingField; // 0x50
+	::MoleMole::MonoGamepadCustomList* _KCMGIHGHDHI_k__BackingField; // 0x58
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL__CTOR_OFFSET))(this);
+	}
+
+	::System::Void PJOICDKBJKE(::LMFCMMCLHCM* CFMIJDHCKFN, ::MoleMole::UIControlCollection* MEGAAJPIGIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_PJOICDKBJKE_OFFSET))(this, CFMIJDHCKFN, MEGAAJPIGIE);
+	}
+
+	::System::Void KPFJOFNMGEH(::MoleMole::MonoUIColorCollection* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::MonoUIColorCollection*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_KPFJOFNMGEH_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void PJKPFFICBFH(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_PJKPFFICBFH_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void BBDFDHAGLDI(::MoleMole::MonoUIColorCollection* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::MonoUIColorCollection*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_BBDFDHAGLDI_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void OOMHGIGLFKE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_OOMHGIGLFKE_OFFSET))(this);
+	}
+
+	::System::Void GKFLFNCAOII(::FBHGBBPGIDE* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_GKFLFNCAOII_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::MoleMole::NotificationBadgeEx* CBMFCPIFNAJ()
+	{
+		return ((::MoleMole::NotificationBadgeEx*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_CBMFCPIFNAJ_OFFSET))(this);
+	}
+
+	::MoleMole::MonoUIColorCollection* GBLKBIHEGKF()
+	{
+		return ((::MoleMole::MonoUIColorCollection*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_GBLKBIHEGKF_OFFSET))(this);
+	}
+
+	::DKHLMKMHCDN_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* KIGMJAEPAKI()
+	{
+		return ((::DKHLMKMHCDN_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_KIGMJAEPAKI_OFFSET))(this);
+	}
+
+	::System::Void ACNBDGNAKKE(::MoleMole::NotificationBadgeEx* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::NotificationBadgeEx*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_ACNBDGNAKKE_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::MoleMole::MonoUIColorCollection* OEBFDAFGMCH()
+	{
+		return ((::MoleMole::MonoUIColorCollection*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_OEBFDAFGMCH_OFFSET))(this);
+	}
+
+	::MoleMole::MonoGamepadSelectable* JLNAEEDNCJJ()
+	{
+		return ((::MoleMole::MonoGamepadSelectable*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_JLNAEEDNCJJ_OFFSET))(this);
+	}
+
+	::System::Void HLFIANNEPJE(::LMFCMMCLHCM* JHCNJMPAMGC, ::MoleMole::UIControlCollection* HKHKMBJKEBI)
+	{
+		return ((::System::Void(*)(::PVOID, ::LMFCMMCLHCM*, ::MoleMole::UIControlCollection*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_HLFIANNEPJE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::System::Void OIIIKHENLKC(::MoleMole::MonoGamepadSelectable* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadSelectable*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_OIIIKHENLKC_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::EBCLJGKEICM* EMKCEGCNOMN()
+	{
+		return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_EMKCEGCNOMN_OFFSET))(this);
+	}
+
+	::MoleMole::MonoGamepadCustomList* BPBIMCBDLBA()
+	{
+		return ((::MoleMole::MonoGamepadCustomList*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_BPBIMCBDLBA_OFFSET))(this);
+	}
+
+	::System::Void KPKBGCJHEOB(::EBCLJGKEICM* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::EBCLJGKEICM*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_KPKBGCJHEOB_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::FBHGBBPGIDE* HDBDPOJPCAG()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_HDBDPOJPCAG_OFFSET))(this);
+	}
+
+	::System::Void CBIIFPKOOBK(::DKHLMKMHCDN_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKHLMKMHCDN_1<::MoleMole::UIItemIconBtnSmallWidgetController*>*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_CBIIFPKOOBK_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void NPACNCPOHCD(::MoleMole::MonoGamepadCustomList* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::MonoGamepadCustomList*))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_NPACNCPOHCD_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::FBHGBBPGIDE* FOGFACAOHCM()
+	{
+		return ((::FBHGBBPGIDE*(*)(::PVOID))((::PBYTE)hIl2Cpp + PMAKIJBGOOK_GOJLFGCDKGL_FOGFACAOHCM_OFFSET))(this);
+	}
+};

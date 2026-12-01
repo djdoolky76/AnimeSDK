@@ -5,12 +5,12 @@
 namespace ParadoxNotion { class DynamicParameterDefinition; }
 namespace System { class String; }
 
-#define NODECANVAS_FRAMEWORK_SIGNALDEFINITION___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E406DF0)
-#define NODECANVAS_FRAMEWORK_SIGNALDEFINITION___C__DISPLAYCLASS10_0__REMOVEPARAMETER_B__0_OFFSET UNITYSDK_OFFSET(0x1E406E00)
+#define NODECANVAS_FRAMEWORK_SIGNALDEFINITION___C__DISPLAYCLASS10_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA74A80)
+#define NODECANVAS_FRAMEWORK_SIGNALDEFINITION___C__DISPLAYCLASS10_0__REMOVEPARAMETER_B__0_OFFSET UNITYSDK_OFFSET(0x1FA74A90)
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int SignalDefinition___c__DisplayClass10_0_TypeDefinitionIndex = 30464;
+	inline static constexpr unsigned int SignalDefinition___c__DisplayClass10_0_TypeDefinitionIndex = 30200;
 
 	class SignalDefinition___c__DisplayClass10_0 : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSHOWERRORDIALOGPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DA33230)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSHOWERRORDIALOGPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA33240)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSHOWERRORDIALOGPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1F065AB0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSHOWERRORDIALOGPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F065AC0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelShowErrorDialogParams_TypeDefinitionIndex = 19907;
+	inline static constexpr unsigned int HoYoChannelShowErrorDialogParams_TypeDefinitionIndex = 20473;
 
 	class HoYoChannelShowErrorDialogParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{

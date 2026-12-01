@@ -3,7 +3,7 @@
 
 namespace System::Data
 {
-	inline static constexpr unsigned int RBTreeError_TypeDefinitionIndex = 37323;
+	inline static constexpr unsigned int RBTreeError_TypeDefinitionIndex = 38241;
 
 	enum class RBTreeError : ::System::Int32
 	{

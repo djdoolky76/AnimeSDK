@@ -5,12 +5,12 @@
 namespace MoleMole { class ConfigActivePropsBuddySetting; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGBUDDYUISETTING_GETACTIVEPROPSBUDDYSETTING_OFFSET UNITYSDK_OFFSET(0x1A04F5D0)
-#define MOLEMOLE_CONFIGBUDDYUISETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1A04F7A0)
+#define MOLEMOLE_CONFIGBUDDYUISETTING_GETACTIVEPROPSBUDDYSETTING_OFFSET UNITYSDK_OFFSET(0x194F8640)
+#define MOLEMOLE_CONFIGBUDDYUISETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x194F8810)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigBuddyUISetting_TypeDefinitionIndex = 62144;
+	inline static constexpr unsigned int ConfigBuddyUISetting_TypeDefinitionIndex = 87952;
 
 	class ConfigBuddyUISetting : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int RubyFeature_RubyQuadTextBinding_TypeDefinitionIndex = 74765;
+	inline static constexpr unsigned int RubyFeature_RubyQuadTextBinding_TypeDefinitionIndex = 54700;
 
 	struct alignas(4) RubyFeature_RubyQuadTextBinding
 	{

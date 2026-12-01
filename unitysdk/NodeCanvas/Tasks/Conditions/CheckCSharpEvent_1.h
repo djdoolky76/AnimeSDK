@@ -8,7 +8,7 @@ namespace System { class Delegate; }
 
 namespace NodeCanvas::Tasks::Conditions
 {
-	inline static constexpr unsigned int CheckCSharpEvent_1_TypeDefinitionIndex = 29357;
+	inline static constexpr unsigned int CheckCSharpEvent_1_TypeDefinitionIndex = 31101;
 
 	template <typename T>
 	class CheckCSharpEvent_1 : public ::NodeCanvas::Framework::ConditionTask

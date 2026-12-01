@@ -6,7 +6,7 @@ namespace MoleMole { class UISuibianTempleManageInfoTabIconBtnWidgetController; 
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleResolvePageController_Tab_TypeDefinitionIndex = 58821;
+	inline static constexpr unsigned int UISuibianTempleResolvePageController_Tab_TypeDefinitionIndex = 62044;
 
 	struct alignas(8) UISuibianTempleResolvePageController_Tab
 	{

@@ -7,12 +7,12 @@ namespace PipelineCamera::CameraSequence { class CameraSequenceCollectionInstanc
 namespace PipelineCamera::CameraSequence { class CameraSequenceContext; }
 namespace PipelineCamera::CameraSequence { class CameraSequenceEvent; }
 
-#define PIPELINECAMERA_CAMERASEQUENCE_CAMERASEQUENCEEVENTQUEUE_OPERATION_INVOKE_OFFSET UNITYSDK_OFFSET(0x8D8FD0)
-#define PIPELINECAMERA_CAMERASEQUENCE_CAMERASEQUENCEEVENTQUEUE_OPERATION__CTOR_OFFSET UNITYSDK_OFFSET(0x3CF5C0)
+#define PIPELINECAMERA_CAMERASEQUENCE_CAMERASEQUENCEEVENTQUEUE_OPERATION_INVOKE_OFFSET UNITYSDK_OFFSET(0x95B1D0)
+#define PIPELINECAMERA_CAMERASEQUENCE_CAMERASEQUENCEEVENTQUEUE_OPERATION__CTOR_OFFSET UNITYSDK_OFFSET(0x40BFC0)
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceEventQueue_Operation_TypeDefinitionIndex = 36498;
+	inline static constexpr unsigned int CameraSequenceEventQueue_Operation_TypeDefinitionIndex = 37416;
 
 	struct alignas(8) CameraSequenceEventQueue_Operation
 	{

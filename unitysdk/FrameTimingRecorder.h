@@ -6,22 +6,22 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FRAMETIMINGRECORDER_ENDPROFILING_OFFSET UNITYSDK_OFFSET(0x15E87320)
-#define FRAMETIMINGRECORDER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x15E86FD0)
-#define FRAMETIMINGRECORDER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x15E877E0)
-#define FRAMETIMINGRECORDER_STARTPROFILING_OFFSET UNITYSDK_OFFSET(0x15E87200)
-#define FRAMETIMINGRECORDER_UPDATE_OFFSET UNITYSDK_OFFSET(0x15E87740)
-#define FRAMETIMINGRECORDER_WRITETOFILE_OFFSET UNITYSDK_OFFSET(0x15E873F0)
-#define FRAMETIMINGRECORDER__CTOR_OFFSET UNITYSDK_OFFSET(0x15E87830)
+#define FRAMETIMINGRECORDER_ENDPROFILING_OFFSET UNITYSDK_OFFSET(0x17DF26F0)
+#define FRAMETIMINGRECORDER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x17DF23A0)
+#define FRAMETIMINGRECORDER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x17DF2BB0)
+#define FRAMETIMINGRECORDER_STARTPROFILING_OFFSET UNITYSDK_OFFSET(0x17DF25D0)
+#define FRAMETIMINGRECORDER_UPDATE_OFFSET UNITYSDK_OFFSET(0x17DF2B10)
+#define FRAMETIMINGRECORDER_WRITETOFILE_OFFSET UNITYSDK_OFFSET(0x17DF27C0)
+#define FRAMETIMINGRECORDER__CTOR_OFFSET UNITYSDK_OFFSET(0x17DF2C00)
 
-inline static constexpr unsigned int FrameTimingRecorder_TypeDefinitionIndex = 71129;
+inline static constexpr unsigned int FrameTimingRecorder_TypeDefinitionIndex = 65627;
 
 class FrameTimingRecorder : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::FrameTimingRecorder** StaticGet__instance()
 	{
-		return (::FrameTimingRecorder**)Il2CppClass::FromTypeDefinitionIndex(FrameTimingRecorder_TypeDefinitionIndex)->GetStaticField(0x51EA0);
+		return (::FrameTimingRecorder**)Il2CppClass::FromTypeDefinitionIndex(FrameTimingRecorder_TypeDefinitionIndex)->GetStaticField(0x50710);
 	}
 	::System::String* _filePath; // 0x18
 	::System::Boolean _isRecording; // 0x20

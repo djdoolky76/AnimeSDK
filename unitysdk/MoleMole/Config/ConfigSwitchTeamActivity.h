@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGSWITCHTEAMACTIVITY__CTOR_OFFSET UNITYSDK_OFFSET(0xFACAA70)
+#define MOLEMOLE_CONFIG_CONFIGSWITCHTEAMACTIVITY__CTOR_OFFSET UNITYSDK_OFFSET(0x125BB3D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSwitchTeamActivity_TypeDefinitionIndex = 65607;
+	inline static constexpr unsigned int ConfigSwitchTeamActivity_TypeDefinitionIndex = 86270;
 
 	class ConfigSwitchTeamActivity : public ::Foundation::MihoyoSerializedScriptableObject
 	{

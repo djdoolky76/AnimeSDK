@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIDoubleWeekScheduleRowWidgetController; }
 
-#define MOLEMOLE_UIDOUBLEWEEKPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1807D720)
-#define MOLEMOLE_UIDOUBLEWEEKPAGECONTROLLER___C__DISPLAYCLASS22_0__DOREFRESHBINGOFORSINGLEGRID_B__0_OFFSET UNITYSDK_OFFSET(0x1807D730)
+#define MOLEMOLE_UIDOUBLEWEEKPAGECONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x193EFEE0)
+#define MOLEMOLE_UIDOUBLEWEEKPAGECONTROLLER___C__DISPLAYCLASS22_0__DOREFRESHBINGOFORSINGLEGRID_B__0_OFFSET UNITYSDK_OFFSET(0x193EFEF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDoubleWeekPageController___c__DisplayClass22_0_TypeDefinitionIndex = 51931;
+	inline static constexpr unsigned int UIDoubleWeekPageController___c__DisplayClass22_0_TypeDefinitionIndex = 65771;
 
 	class UIDoubleWeekPageController___c__DisplayClass22_0 : public ::System::Object
 	{

@@ -6,7 +6,7 @@ namespace MeshDecimator::Collections { template <typename T> class ResizableArra
 
 namespace MeshDecimator::Collections
 {
-	inline static constexpr unsigned int UVChannels_1_TypeDefinitionIndex = 35062;
+	inline static constexpr unsigned int UVChannels_1_TypeDefinitionIndex = 35970;
 
 	template <typename T>
 	class UVChannels_1 : public ::System::Object

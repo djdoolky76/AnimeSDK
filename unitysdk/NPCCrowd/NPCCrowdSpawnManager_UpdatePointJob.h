@@ -5,11 +5,11 @@
 
 namespace System { class Object; }
 
-#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEPOINTJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x776CF0)
+#define NPCCROWD_NPCCROWDSPAWNMANAGER_UPDATEPOINTJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x712A60)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCCrowdSpawnManager_UpdatePointJob_TypeDefinitionIndex = 43263;
+	inline static constexpr unsigned int NPCCrowdSpawnManager_UpdatePointJob_TypeDefinitionIndex = 65593;
 
 	struct alignas(8) NPCCrowdSpawnManager_UpdatePointJob
 	{
@@ -17,7 +17,7 @@ namespace NPCCrowd
 		::System::Byte _padding0[0x8];
 		::System::Object* validIndices; // 0x20
 		::System::Byte _padding1[0x8];
-		::System::Single deltaTime; // 0x30
+		::System::Double currentTime; // 0x30
 
 		::System::Void Execute(::System::Int32 index)
 		{

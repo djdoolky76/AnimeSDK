@@ -5,7 +5,7 @@
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int RingBufferSpan_1_TypeDefinitionIndex = 28137;
+	inline static constexpr unsigned int RingBufferSpan_1_TypeDefinitionIndex = 29140;
 
 	template <typename T>
 	struct alignas(8) RingBufferSpan_1

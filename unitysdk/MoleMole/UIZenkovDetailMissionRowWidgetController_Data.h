@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIZENKOVDETAILMISSIONROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13BF7030)
+#define MOLEMOLE_UIZENKOVDETAILMISSIONROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x16DA1F20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovDetailMissionRowWidgetController_Data_TypeDefinitionIndex = 51753;
+	inline static constexpr unsigned int UIZenkovDetailMissionRowWidgetController_Data_TypeDefinitionIndex = 64138;
 
 	class UIZenkovDetailMissionRowWidgetController_Data : public ::System::Object
 	{

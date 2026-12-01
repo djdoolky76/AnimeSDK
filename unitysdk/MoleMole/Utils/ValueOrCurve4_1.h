@@ -7,7 +7,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int ValueOrCurve4_1_TypeDefinitionIndex = 52458;
+	inline static constexpr unsigned int ValueOrCurve4_1_TypeDefinitionIndex = 66289;
 
 	template <typename T>
 	class ValueOrCurve4_1 : public ::System::Object

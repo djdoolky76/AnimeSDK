@@ -6,14 +6,14 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MOLEMOLE_UILEVELRESULTDELAYEVENT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x196112C0)
-#define MOLEMOLE_UILEVELRESULTDELAYEVENT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x19611100)
-#define MOLEMOLE_UILEVELRESULTDELAYEVENT_TRYFIREEVENT_OFFSET UNITYSDK_OFFSET(0x19611140)
-#define MOLEMOLE_UILEVELRESULTDELAYEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x19611300)
+#define MOLEMOLE_UILEVELRESULTDELAYEVENT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1C765D60)
+#define MOLEMOLE_UILEVELRESULTDELAYEVENT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1C765BB0)
+#define MOLEMOLE_UILEVELRESULTDELAYEVENT_TRYFIREEVENT_OFFSET UNITYSDK_OFFSET(0x1C765BF0)
+#define MOLEMOLE_UILEVELRESULTDELAYEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C765DA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelResultDelayEvent_TypeDefinitionIndex = 76569;
+	inline static constexpr unsigned int UILevelResultDelayEvent_TypeDefinitionIndex = 73437;
 
 	class UILevelResultDelayEvent : public ::UnityEngine::MonoBehaviour
 	{
@@ -32,9 +32,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTDELAYEVENT_ONENABLE_OFFSET))(this);
 		}
 
-		::System::Void TryFireEvent(::MoleMole::UILevelResultV2_PageController_ResultState JKBLDFBGBPK)
+		::System::Void TryFireEvent(::MoleMole::UILevelResultV2_PageController_ResultState BAOFJNDGGCL)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::UILevelResultV2_PageController_ResultState))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTDELAYEVENT_TRYFIREEVENT_OFFSET))(this, JKBLDFBGBPK);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UILevelResultV2_PageController_ResultState))((::PBYTE)hIl2Cpp + MOLEMOLE_UILEVELRESULTDELAYEVENT_TRYFIREEVENT_OFFSET))(this, BAOFJNDGGCL);
 		}
 
 		::System::Void OnDisable()

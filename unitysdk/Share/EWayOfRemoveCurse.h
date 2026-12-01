@@ -3,12 +3,12 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int EWayOfRemoveCurse_TypeDefinitionIndex = 12718;
+	inline static constexpr unsigned int EWayOfRemoveCurse_TypeDefinitionIndex = 13226;
 
 	enum class EWayOfRemoveCurse : ::System::Int16
 	{
-		Passive = 2,
 		Initiative = 1,
 		EnumCount = 3,
+		Passive = 2,
 	};
 }

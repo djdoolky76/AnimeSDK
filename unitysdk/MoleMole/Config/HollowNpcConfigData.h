@@ -5,11 +5,11 @@
 namespace MoleMole::Config { class HollowNpcSkinConfig; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_HOLLOWNPCCONFIGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x192B1F30)
+#define MOLEMOLE_CONFIG_HOLLOWNPCCONFIGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCB0DE0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowNpcConfigData_TypeDefinitionIndex = 73258;
+	inline static constexpr unsigned int HollowNpcConfigData_TypeDefinitionIndex = 89179;
 
 	class HollowNpcConfigData : public ::System::Object
 	{

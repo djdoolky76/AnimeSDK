@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIINLEVELTIPSWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187E8540)
+#define MOLEMOLE_UIINLEVELTIPSWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A62E020)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelTipsWidgetController_Context_TypeDefinitionIndex = 66055;
+	inline static constexpr unsigned int UIInLevelTipsWidgetController_Context_TypeDefinitionIndex = 82613;
 
 	class UIInLevelTipsWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

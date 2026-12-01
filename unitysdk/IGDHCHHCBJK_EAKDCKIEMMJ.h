@@ -1,0 +1,26 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IFNLMOMJCCJ.h"
+
+class LLCDNGJDBDO;
+
+#define IGDHCHHCBJK_EAKDCKIEMMJ_AKNPNAICBGP_OFFSET UNITYSDK_OFFSET(0x1699DF20)
+#define IGDHCHHCBJK_EAKDCKIEMMJ__CTOR_OFFSET UNITYSDK_OFFSET(0x1699DEE0)
+
+inline static constexpr unsigned int IGDHCHHCBJK_EAKDCKIEMMJ_TypeDefinitionIndex = 51091;
+
+class IGDHCHHCBJK_EAKDCKIEMMJ
+{
+public:
+	::IFNLMOMJCCJ GHJPEBGHIMP; // 0x18
+
+	::System::Void _ctor(::IFNLMOMJCCJ CFCOPLBDPMB)
+	{
+		return ((::System::Void(*)(::PVOID, ::IFNLMOMJCCJ))((::PBYTE)hIl2Cpp + IGDHCHHCBJK_EAKDCKIEMMJ__CTOR_OFFSET))(this, CFCOPLBDPMB);
+	}
+
+	::System::Void AKNPNAICBGP(::LLCDNGJDBDO* NLIGAOIEMNM)
+	{
+		return ((::System::Void(*)(::PVOID, ::LLCDNGJDBDO*))((::PBYTE)hIl2Cpp + IGDHCHHCBJK_EAKDCKIEMMJ_AKNPNAICBGP_OFFSET))(this, NLIGAOIEMNM);
+	}
+};

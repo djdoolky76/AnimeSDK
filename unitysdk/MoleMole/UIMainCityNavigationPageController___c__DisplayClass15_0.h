@@ -5,12 +5,12 @@
 namespace MoleMole { class UIMainCityNavigationAreaRowWidgetController; }
 namespace MoleMole { class UIMainCityNavigationPageController; }
 
-#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1939FFC0)
-#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS15_0__LATEUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x1939FFD0)
+#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x190EC820)
+#define MOLEMOLE_UIMAINCITYNAVIGATIONPAGECONTROLLER___C__DISPLAYCLASS15_0__LATEUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x190EC830)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityNavigationPageController___c__DisplayClass15_0_TypeDefinitionIndex = 80964;
+	inline static constexpr unsigned int UIMainCityNavigationPageController___c__DisplayClass15_0_TypeDefinitionIndex = 95359;
 
 	class UIMainCityNavigationPageController___c__DisplayClass15_0 : public ::System::Object
 	{

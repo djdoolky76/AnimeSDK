@@ -1,0 +1,88 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NBIEPGAMFPK_ANNFAKPGGEO.h"
+#include "unitysdk/NBIEPGAMFPK_EGEEONCFOBC.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+
+#define NBIEPGAMFPK_IIJOJAHMIPP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x5C6A60)
+#define NBIEPGAMFPK_IIJOJAHMIPP_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x5C6AB0)
+#define NBIEPGAMFPK_IIJOJAHMIPP_IEPMNKNIKKE_OFFSET UNITYSDK_OFFSET(0x5C6BE0)
+#define NBIEPGAMFPK_IIJOJAHMIPP_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x5C6AA0)
+#define NBIEPGAMFPK_IIJOJAHMIPP_NCNLMFAPGAP_OFFSET UNITYSDK_OFFSET(0x5C6B90)
+#define NBIEPGAMFPK_IIJOJAHMIPP_OCBKAGJIFII_OFFSET UNITYSDK_OFFSET(0x5C6C70)
+#define NBIEPGAMFPK_IIJOJAHMIPP_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_MOLEMOLE_PROPERTYPROXY_SPROVIDEDPROPERTY__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x5C6B70)
+#define NBIEPGAMFPK_IIJOJAHMIPP_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x5C6B80)
+#define NBIEPGAMFPK_IIJOJAHMIPP_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x5C6AD0)
+#define NBIEPGAMFPK_IIJOJAHMIPP_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x5C6B60)
+#define NBIEPGAMFPK_IIJOJAHMIPP__CTOR_OFFSET UNITYSDK_OFFSET(0x5C6A30)
+
+inline static constexpr unsigned int NBIEPGAMFPK_IIJOJAHMIPP_TypeDefinitionIndex = 73417;
+
+struct alignas(8) NBIEPGAMFPK_IIJOJAHMIPP
+{
+	::NBIEPGAMFPK_ANNFAKPGGEO ACMOGFGLMLK; // 0x10
+	::NBIEPGAMFPK_EGEEONCFOBC GCEIEJJHKGD; // 0x48
+	::System::String* IPOHIBIHKFM; // 0x68
+
+	::System::Void _ctor(::NBIEPGAMFPK_ANNFAKPGGEO ACMOGFGLMLK, ::System::String* NEMKIJAJPDC)
+	{
+		return ((::System::Void(*)(::PVOID, ::NBIEPGAMFPK_ANNFAKPGGEO, ::System::String*))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP__CTOR_OFFSET))(this, ACMOGFGLMLK, NEMKIJAJPDC);
+	}
+
+	::System::Void Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Boolean MoveNext()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP_MOVENEXT_OFFSET))(this);
+	}
+
+	::NBIEPGAMFPK_EGEEONCFOBC get_Current()
+	{
+		return ((::NBIEPGAMFPK_EGEEONCFOBC(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP_GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Object* System_Collections_IEnumerator_get_Current()
+	{
+		return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+	}
+
+	::System::Void System_Collections_IEnumerator_Reset()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+	}
+
+	::System::Collections::Generic::IEnumerator_1<::System::Object*>* System_Collections_Generic_IEnumerable_MoleMole_PropertyProxy_SProvidedProperty__GetEnumerator()
+	{
+		return ((::System::Collections::Generic::IEnumerator_1<::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_MOLEMOLE_PROPERTYPROXY_SPROVIDEDPROPERTY__GETENUMERATOR_OFFSET))(this);
+	}
+
+	::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+	{
+		return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+	}
+
+	::System::Boolean NCNLMFAPGAP()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP_NCNLMFAPGAP_OFFSET))(this);
+	}
+
+	/*
+	::NBIEPGAMFPK_IIJOJAHMIPP IEPMNKNIKKE()
+	{
+		return ((::NBIEPGAMFPK_IIJOJAHMIPP(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP_IEPMNKNIKKE_OFFSET))(this);
+	}
+	*/
+
+	::System::Void OCBKAGJIFII()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBIEPGAMFPK_IIJOJAHMIPP_OCBKAGJIFII_OFFSET))(this);
+	}
+};

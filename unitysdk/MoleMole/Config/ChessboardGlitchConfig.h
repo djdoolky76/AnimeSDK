@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CHESSBOARDGLITCHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19294D10)
+#define MOLEMOLE_CONFIG_CHESSBOARDGLITCHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC94870)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ChessboardGlitchConfig_TypeDefinitionIndex = 92898;
+	inline static constexpr unsigned int ChessboardGlitchConfig_TypeDefinitionIndex = 82293;
 
 	class ChessboardGlitchConfig : public ::System::Object
 	{

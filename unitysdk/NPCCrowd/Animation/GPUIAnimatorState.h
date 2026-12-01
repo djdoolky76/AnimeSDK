@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define NPCCROWD_ANIMATION_GPUIANIMATORSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x105F41F0)
+#define NPCCROWD_ANIMATION_GPUIANIMATORSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x120B9620)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int GPUIAnimatorState_TypeDefinitionIndex = 62636;
+	inline static constexpr unsigned int GPUIAnimatorState_TypeDefinitionIndex = 75098;
 
 	class GPUIAnimatorState : public ::System::Object
 	{

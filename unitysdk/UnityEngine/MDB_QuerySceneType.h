@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MDB_QuerySceneType_TypeDefinitionIndex = 37955;
+	inline static constexpr unsigned int MDB_QuerySceneType_TypeDefinitionIndex = 38873;
 
 	enum class MDB_QuerySceneType : ::System::Int32
 	{

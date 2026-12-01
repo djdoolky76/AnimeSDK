@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define PROFILINGRECORDER_SYSTEMTIMERECORDER_SYSTEMTIMEENTRY_GET_AVERAGEMS_OFFSET UNITYSDK_OFFSET(0x860B90)
-#define PROFILINGRECORDER_SYSTEMTIMERECORDER_SYSTEMTIMEENTRY_TOJSON_OFFSET UNITYSDK_OFFSET(0x860C40)
+#define PROFILINGRECORDER_SYSTEMTIMERECORDER_SYSTEMTIMEENTRY_GET_AVERAGEMS_OFFSET UNITYSDK_OFFSET(0x8DC5B0)
+#define PROFILINGRECORDER_SYSTEMTIMERECORDER_SYSTEMTIMEENTRY_TOJSON_OFFSET UNITYSDK_OFFSET(0x8DC660)
 
 namespace ProfilingRecorder
 {
-	inline static constexpr unsigned int SystemTimeRecorder_SystemTimeEntry_TypeDefinitionIndex = 36009;
+	inline static constexpr unsigned int SystemTimeRecorder_SystemTimeEntry_TypeDefinitionIndex = 36942;
 
 	struct alignas(8) SystemTimeRecorder_SystemTimeEntry
 	{

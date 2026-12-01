@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem_PinballMoverFrameContext_TypeDefinitionIndex = 56761;
+	inline static constexpr unsigned int PinballSubsystem_PinballMoverFrameContext_TypeDefinitionIndex = 69712;
 
 	struct alignas(4) PinballSubsystem_PinballMoverFrameContext
 	{

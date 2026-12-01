@@ -5,11 +5,11 @@
 
 namespace MoleMole::Photo { class PlayableGraphFloatAttributeConfig; }
 
-#define MOLEMOLE_PHOTO_BLENDPOSEPERBONEPOSESETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x139FFF90)
+#define MOLEMOLE_PHOTO_BLENDPOSEPERBONEPOSESETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1726F9C0)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int BlendPosePerBonePoseSetting_TypeDefinitionIndex = 74091;
+	inline static constexpr unsigned int BlendPosePerBonePoseSetting_TypeDefinitionIndex = 75654;
 
 	class BlendPosePerBonePoseSetting : public ::System::Object
 	{

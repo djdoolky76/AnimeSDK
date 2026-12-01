@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MBBLMLFDOMJ.h"
+#include "unitysdk/ONIKCACGJCM.h"
 #include "unitysdk/System/ValueType.h"
 
-class KFMKEIJENBH;
+class MALLJNELHEH;
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityCompTaskFlowerArrangementWidgetController_ActivityListGroupStateStruct_TypeDefinitionIndex = 83219;
+	inline static constexpr unsigned int UIActivityCompTaskFlowerArrangementWidgetController_ActivityListGroupStateStruct_TypeDefinitionIndex = 91958;
 
 	struct alignas(8) UIActivityCompTaskFlowerArrangementWidgetController_ActivityListGroupStateStruct
 	{
-		::MBBLMLFDOMJ questState; // 0x10
+		::ONIKCACGJCM questState; // 0x10
 		::System::Byte _padding0[0x4];
-		::KFMKEIJENBH* nowGroupData; // 0x18
-		::KFMKEIJENBH* nextGroupData; // 0x20
+		::MALLJNELHEH* nowGroupData; // 0x18
+		::MALLJNELHEH* nextGroupData; // 0x20
 	};
 }

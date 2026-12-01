@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/DDLPJCBNIJE.h"
+#include "unitysdk/JCAAOCGNFCO.h"
 #include "unitysdk/MoleMole/BattleMapSubsystem_BattleCellInfo.h"
 #include "unitysdk/MoleMole/EntityHandle.h"
-#include "unitysdk/FDIGBIBAMIJ.h"
+#include "unitysdk/GCKKBLDNHBJ.h"
 #include "unitysdk/UnityEngine/Bounds.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
@@ -11,39 +11,39 @@ namespace MoleMole { class ConfigPointScoreCalculatePipe; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM_CALCULATESPAWNPOINTSCORE_OFFSET UNITYSDK_OFFSET(0x1650DEE0)
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM_DRAWINFO_OFFSET UNITYSDK_OFFSET(0x1650E0B0)
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLINFOBYPOSITION_1_OFFSET UNITYSDK_OFFSET(0x1650D650)
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLINFOBYPOSITION_OFFSET UNITYSDK_OFFSET(0x1650D320)
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLUNIQUEINDEX_OFFSET UNITYSDK_OFFSET(0x1650D090)
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM_GET_OFFSET UNITYSDK_OFFSET(0x1650D250)
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM_REGISTERSPAWNPOINTINFO_OFFSET UNITYSDK_OFFSET(0x1650D7D0)
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM_UNIQUEINDEX2POSITION_OFFSET UNITYSDK_OFFSET(0x1650D160)
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM_UPDATEENTITYBOUNDS_OFFSET UNITYSDK_OFFSET(0x1650DA50)
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1650E1D0)
-#define MOLEMOLE_BATTLEMAPSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1650E0F0)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM_CALCULATESPAWNPOINTSCORE_OFFSET UNITYSDK_OFFSET(0x15EF7660)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM_DRAWINFO_OFFSET UNITYSDK_OFFSET(0x15EF7830)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLINFOBYPOSITION_1_OFFSET UNITYSDK_OFFSET(0x15EF6DD0)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLINFOBYPOSITION_OFFSET UNITYSDK_OFFSET(0x15EF6AA0)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLUNIQUEINDEX_OFFSET UNITYSDK_OFFSET(0x15EF67C0)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM_GET_OFFSET UNITYSDK_OFFSET(0x15EF6980)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM_REGISTERSPAWNPOINTINFO_OFFSET UNITYSDK_OFFSET(0x15EF6F50)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM_UNIQUEINDEX2POSITION_OFFSET UNITYSDK_OFFSET(0x15EF6890)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM_UPDATEENTITYBOUNDS_OFFSET UNITYSDK_OFFSET(0x15EF71D0)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x15EF7950)
+#define MOLEMOLE_BATTLEMAPSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x15EF7870)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BattleMapSubsystem_TypeDefinitionIndex = 49645;
+	inline static constexpr unsigned int BattleMapSubsystem_TypeDefinitionIndex = 89761;
 
 	class BattleMapSubsystem
 	{
 	public:
+		static ::System::Boolean* StaticGet_EnableBattleMapSystem()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(BattleMapSubsystem_TypeDefinitionIndex)->GetStaticField(0xEA30);
+		}
 		static ::System::Boolean* StaticGet_EnableRandomByScore()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(BattleMapSubsystem_TypeDefinitionIndex)->GetStaticField(0xE160);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(BattleMapSubsystem_TypeDefinitionIndex)->GetStaticField(0xEA31);
 		}
 		static ::MoleMole::BattleMapSubsystem_BattleCellInfo* StaticGet_EmptyBattleCellInfo()
 		{
-			return (::MoleMole::BattleMapSubsystem_BattleCellInfo*)Il2CppClass::FromTypeDefinitionIndex(BattleMapSubsystem_TypeDefinitionIndex)->GetStaticField(0xE161);
-		}
-		static ::System::Boolean* StaticGet_EnableBattleMapSystem()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(BattleMapSubsystem_TypeDefinitionIndex)->GetStaticField(0xE164);
+			return (::MoleMole::BattleMapSubsystem_BattleCellInfo*)Il2CppClass::FromTypeDefinitionIndex(BattleMapSubsystem_TypeDefinitionIndex)->GetStaticField(0xEA32);
 		}
 		::System::Collections::Generic::Dictionary_2<::System::Int64, ::System::Object*>* _battleCellMap; // 0x10
-		::System::Collections::Generic::Dictionary_2<::MoleMole::EntityHandle, ::DDLPJCBNIJE>* _battleMapEntityInfos; // 0x18
+		::System::Collections::Generic::Dictionary_2<::MoleMole::EntityHandle, ::JCAAOCGNFCO>* _battleMapEntityInfos; // 0x18
 
 		::System::Void _ctor()
 		{
@@ -55,14 +55,14 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLEMAPSUBSYSTEM__CCTOR_OFFSET))();
 		}
 
-		static ::FDIGBIBAMIJ GetCellUniqueIndex(::UnityEngine::Vector3 position)
+		static ::GCKKBLDNHBJ GetCellUniqueIndex(::UnityEngine::Vector3 position)
 		{
-			return ((::FDIGBIBAMIJ(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLUNIQUEINDEX_OFFSET))(position);
+			return ((::GCKKBLDNHBJ(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLUNIQUEINDEX_OFFSET))(position);
 		}
 
-		static ::UnityEngine::Vector3 UniqueIndex2Position(::FDIGBIBAMIJ index)
+		static ::UnityEngine::Vector3 UniqueIndex2Position(::GCKKBLDNHBJ index)
 		{
-			return ((::UnityEngine::Vector3(*)(::FDIGBIBAMIJ))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLEMAPSUBSYSTEM_UNIQUEINDEX2POSITION_OFFSET))(index);
+			return ((::UnityEngine::Vector3(*)(::GCKKBLDNHBJ))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLEMAPSUBSYSTEM_UNIQUEINDEX2POSITION_OFFSET))(index);
 		}
 
 		static ::MoleMole::BattleMapSubsystem* Get()
@@ -75,9 +75,9 @@ namespace MoleMole
 			return ((::MoleMole::BattleMapSubsystem_BattleCellInfo(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLINFOBYPOSITION_OFFSET))(this, position);
 		}
 
-		::MoleMole::BattleMapSubsystem_BattleCellInfo GetCellInfoByPosition_1(::FDIGBIBAMIJ index)
+		::MoleMole::BattleMapSubsystem_BattleCellInfo GetCellInfoByPosition_1(::GCKKBLDNHBJ index)
 		{
-			return ((::MoleMole::BattleMapSubsystem_BattleCellInfo(*)(::PVOID, ::FDIGBIBAMIJ))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLINFOBYPOSITION_1_OFFSET))(this, index);
+			return ((::MoleMole::BattleMapSubsystem_BattleCellInfo(*)(::PVOID, ::GCKKBLDNHBJ))((::PBYTE)hIl2Cpp + MOLEMOLE_BATTLEMAPSUBSYSTEM_GETCELLINFOBYPOSITION_1_OFFSET))(this, index);
 		}
 
 		::System::Void RegisterSpawnPointInfo(::UnityEngine::Vector3 position)

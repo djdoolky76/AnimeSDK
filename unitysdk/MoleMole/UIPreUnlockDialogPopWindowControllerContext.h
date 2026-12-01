@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class BABMKAFEADA;
+class KDIFJCDKNBC;
 namespace System { class Action; }
 
-#define MOLEMOLE_UIPREUNLOCKDIALOGPOPWINDOWCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18236D20)
+#define MOLEMOLE_UIPREUNLOCKDIALOGPOPWINDOWCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4E6800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPreUnlockDialogPopWindowControllerContext_TypeDefinitionIndex = 62362;
+	inline static constexpr unsigned int UIPreUnlockDialogPopWindowControllerContext_TypeDefinitionIndex = 49421;
 
 	class UIPreUnlockDialogPopWindowControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::BABMKAFEADA* cfg; // 0x28
-		::System::Action* okBtnCallback; // 0x30
+		::System::Action* okBtnCallback; // 0x28
+		::KDIFJCDKNBC* cfg; // 0x30
 		::System::Action* cancelBtnCallback; // 0x38
 
 		::System::Void _ctor()

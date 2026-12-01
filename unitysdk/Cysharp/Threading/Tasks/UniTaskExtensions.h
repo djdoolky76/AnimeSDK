@@ -11,17 +11,17 @@ namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Func_1; }
 namespace System::Collections { class IEnumerator; }
 
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_ATTACHEXTERNALCANCELLATION_OFFSET UNITYSDK_OFFSET(0x1FE8D900)
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_CONTINUEWITH_2_OFFSET UNITYSDK_OFFSET(0x1FE8E050)
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_CONTINUEWITH_3_OFFSET UNITYSDK_OFFSET(0x1FE8E0B0)
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_FORGETCOREWITHCATCH_OFFSET UNITYSDK_OFFSET(0x1FE8DFF0)
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_FORGET_1_OFFSET UNITYSDK_OFFSET(0x1FE8DF70)
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_FORGET_OFFSET UNITYSDK_OFFSET(0x1FE8DC00)
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_TOCOROUTINE_OFFSET UNITYSDK_OFFSET(0x1FE8DBA0)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_ATTACHEXTERNALCANCELLATION_OFFSET UNITYSDK_OFFSET(0x21600C40)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_CONTINUEWITH_1_OFFSET UNITYSDK_OFFSET(0x216013A0)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_CONTINUEWITH_2_OFFSET UNITYSDK_OFFSET(0x21601410)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_FORGETCOREWITHCATCH_OFFSET UNITYSDK_OFFSET(0x21601340)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_FORGET_1_OFFSET UNITYSDK_OFFSET(0x216012B0)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_FORGET_OFFSET UNITYSDK_OFFSET(0x21600F40)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_TOCOROUTINE_OFFSET UNITYSDK_OFFSET(0x21600EE0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskExtensions_TypeDefinitionIndex = 31357;
+	inline static constexpr unsigned int UniTaskExtensions_TypeDefinitionIndex = 32266;
 
 	class UniTaskExtensions : public ::System::Object
 	{
@@ -51,14 +51,14 @@ namespace Cysharp::Threading::Tasks
 			return ((::Cysharp::Threading::Tasks::UniTaskVoid(*)(::Cysharp::Threading::Tasks::UniTask, ::System::Action_1<::System::Exception*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_FORGETCOREWITHCATCH_OFFSET))(task, exceptionHandler, handleExceptionOnMainThread);
 		}
 
-		static ::Cysharp::Threading::Tasks::UniTask ContinueWith_2(::Cysharp::Threading::Tasks::UniTask task, ::System::Action* continuationFunction)
+		static ::Cysharp::Threading::Tasks::UniTask ContinueWith_1(::Cysharp::Threading::Tasks::UniTask task, ::System::Action* continuationFunction)
 		{
-			return ((::Cysharp::Threading::Tasks::UniTask(*)(::Cysharp::Threading::Tasks::UniTask, ::System::Action*))((::PBYTE)hIl2Cpp + CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_CONTINUEWITH_2_OFFSET))(task, continuationFunction);
+			return ((::Cysharp::Threading::Tasks::UniTask(*)(::Cysharp::Threading::Tasks::UniTask, ::System::Action*))((::PBYTE)hIl2Cpp + CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_CONTINUEWITH_1_OFFSET))(task, continuationFunction);
 		}
 
-		static ::Cysharp::Threading::Tasks::UniTask ContinueWith_3(::Cysharp::Threading::Tasks::UniTask task, ::System::Func_1<::Cysharp::Threading::Tasks::UniTask>* continuationFunction)
+		static ::Cysharp::Threading::Tasks::UniTask ContinueWith_2(::Cysharp::Threading::Tasks::UniTask task, ::System::Func_1<::Cysharp::Threading::Tasks::UniTask>* continuationFunction)
 		{
-			return ((::Cysharp::Threading::Tasks::UniTask(*)(::Cysharp::Threading::Tasks::UniTask, ::System::Func_1<::Cysharp::Threading::Tasks::UniTask>*))((::PBYTE)hIl2Cpp + CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_CONTINUEWITH_3_OFFSET))(task, continuationFunction);
+			return ((::Cysharp::Threading::Tasks::UniTask(*)(::Cysharp::Threading::Tasks::UniTask, ::System::Func_1<::Cysharp::Threading::Tasks::UniTask>*))((::PBYTE)hIl2Cpp + CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_CONTINUEWITH_2_OFFSET))(task, continuationFunction);
 		}
 	};
 }

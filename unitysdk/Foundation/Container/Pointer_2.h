@@ -4,7 +4,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int Pointer_2_TypeDefinitionIndex = 9054;
+	inline static constexpr unsigned int Pointer_2_TypeDefinitionIndex = 9042;
 
 	template <typename T1, typename T2>
 	struct alignas(8) Pointer_2

@@ -4,12 +4,12 @@
 
 namespace UnityEngine::NAPRenderPipeline0 { class BlueNoiseSampler; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_BLUENOISESAMPLER_NESTED__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0D66B0)
-#define UNITYENGINE_NAPRENDERPIPELINE0_BLUENOISESAMPLER_NESTED__CTOR_OFFSET UNITYSDK_OFFSET(0x1F0D6700)
+#define UNITYENGINE_NAPRENDERPIPELINE0_BLUENOISESAMPLER_NESTED__CCTOR_OFFSET UNITYSDK_OFFSET(0x20787710)
+#define UNITYENGINE_NAPRENDERPIPELINE0_BLUENOISESAMPLER_NESTED__CTOR_OFFSET UNITYSDK_OFFSET(0x20787760)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int BlueNoiseSampler_Nested_TypeDefinitionIndex = 5798;
+	inline static constexpr unsigned int BlueNoiseSampler_Nested_TypeDefinitionIndex = 5801;
 
 	class BlueNoiseSampler_Nested : public ::System::Object
 	{

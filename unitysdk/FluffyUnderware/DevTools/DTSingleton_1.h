@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int DTSingleton_1_TypeDefinitionIndex = 28429;
+	inline static constexpr unsigned int DTSingleton_1_TypeDefinitionIndex = 29325;
 
 	template <typename T>
 	class DTSingleton_1 : public ::UnityEngine::MonoBehaviour

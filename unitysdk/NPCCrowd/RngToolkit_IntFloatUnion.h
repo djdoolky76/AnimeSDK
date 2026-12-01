@@ -4,7 +4,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int RngToolkit_IntFloatUnion_TypeDefinitionIndex = 39256;
+	inline static constexpr unsigned int RngToolkit_IntFloatUnion_TypeDefinitionIndex = 90477;
 
 	struct alignas(4) RngToolkit_IntFloatUnion
 	{

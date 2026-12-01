@@ -4,19 +4,19 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UILOGINPAGECONTROLLER___C__DISPLAYCLASS23_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18808090)
-#define MOLEMOLE_UILOGINPAGECONTROLLER___C__DISPLAYCLASS23_1__REQUESTSERVERLIST_B__3_OFFSET UNITYSDK_OFFSET(0x18808280)
+#define MOLEMOLE_UILOGINPAGECONTROLLER___C__DISPLAYCLASS23_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A64E640)
+#define MOLEMOLE_UILOGINPAGECONTROLLER___C__DISPLAYCLASS23_1__REQUESTSERVERLIST_B__3_OFFSET UNITYSDK_OFFSET(0x1A64E830)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILoginPageController___c__DisplayClass23_1_TypeDefinitionIndex = 39127;
+	inline static constexpr unsigned int UILoginPageController___c__DisplayClass23_1_TypeDefinitionIndex = 67861;
 
 	template <typename T>
 	class UILoginPageController___c__DisplayClass23_1 : public ::System::Object
 	{
 	public:
-		::System::Object* CS___8__locals1; // 0x10
-		::System::String* url; // 0x18
+		::System::String* url; // 0x10
+		::System::Object* CS___8__locals1; // 0x18
 
 		::System::Void _ctor()
 		{

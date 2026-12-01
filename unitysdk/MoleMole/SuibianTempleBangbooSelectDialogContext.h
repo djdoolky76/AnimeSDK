@@ -1,28 +1,28 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ADLCDHJKFIO.h"
+#include "unitysdk/JFEPLMJJLPK.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_SUIBIANTEMPLEBANGBOOSELECTDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x162F5170)
+#define MOLEMOLE_SUIBIANTEMPLEBANGBOOSELECTDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5B7810)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SuibianTempleBangbooSelectDialogContext_TypeDefinitionIndex = 44066;
+	inline static constexpr unsigned int SuibianTempleBangbooSelectDialogContext_TypeDefinitionIndex = 46473;
 
 	class SuibianTempleBangbooSelectDialogContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::Action_1<::System::UInt32>* OnSelectBuddy; // 0x28
 		::System::Int32 ProductID; // 0x30
-		::System::UInt32 CurShelveID; // 0x34
-		::System::UInt32 InitSelectBuddy; // 0x38
-		::ADLCDHJKFIO Type; // 0x3C
+		::System::UInt32 InitSelectBuddy; // 0x34
+		::System::UInt32 ProductWorkerBuddy; // 0x38
+		::JFEPLMJJLPK Type; // 0x3C
 		::System::Boolean ConfirmDontCloseUI; // 0x40
 		::System::Byte _padding0[0x3];
-		::System::UInt32 WorkBenchID; // 0x44
-		::System::UInt32 ProductWorkerBuddy; // 0x48
+		::System::UInt32 CurShelveID; // 0x44
+		::System::UInt32 WorkBenchID; // 0x48
 
 		::System::Void _ctor()
 		{

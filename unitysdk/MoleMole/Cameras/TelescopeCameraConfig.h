@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CAMERAS_TELESCOPECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x19086A40)
+#define MOLEMOLE_CAMERAS_TELESCOPECAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14F9B7D0)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int TelescopeCameraConfig_TypeDefinitionIndex = 54101;
+	inline static constexpr unsigned int TelescopeCameraConfig_TypeDefinitionIndex = 79587;
 
 	class TelescopeCameraConfig : public ::System::Object
 	{

@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIHOLLOWWEAPONCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x183BEA70)
-#define MOLEMOLE_UIHOLLOWWEAPONCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS4_0__INITSORT_B__1_OFFSET UNITYSDK_OFFSET(0x183BEA80)
+#define MOLEMOLE_UIHOLLOWWEAPONCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A767AC0)
+#define MOLEMOLE_UIHOLLOWWEAPONCOLLECTWIDGETCONTROLLER___C__DISPLAYCLASS4_0__INITSORT_B__1_OFFSET UNITYSDK_OFFSET(0x1A767AD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowWeaponCollectWidgetController___c__DisplayClass4_0_TypeDefinitionIndex = 83050;
+	inline static constexpr unsigned int UIHollowWeaponCollectWidgetController___c__DisplayClass4_0_TypeDefinitionIndex = 53390;
 
 	class UIHollowWeaponCollectWidgetController___c__DisplayClass4_0 : public ::System::Object
 	{

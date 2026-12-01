@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int SerializableDictionary_2_TypeDefinitionIndex = 38050;
+	inline static constexpr unsigned int SerializableDictionary_2_TypeDefinitionIndex = 38974;
 
 	template <typename T1, typename T2>
 	class SerializableDictionary_2 : public ::System::Object

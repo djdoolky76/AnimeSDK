@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/LensFlareDataSRP_NativeSRP.h"
 
-#define UNITYENGINE_RENDERING_LENSFLAREDATASRP__CTOR_OFFSET UNITYSDK_OFFSET(0x1CED1780)
+#define UNITYENGINE_RENDERING_LENSFLAREDATASRP__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4F14B0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int LensFlareDataSRP_TypeDefinitionIndex = 26412;
+	inline static constexpr unsigned int LensFlareDataSRP_TypeDefinitionIndex = 27208;
 
 	class LensFlareDataSRP : public ::UnityEngine::NAPRenderPipeline0::LensFlareDataSRP_NativeSRP
 	{

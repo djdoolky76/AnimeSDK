@@ -5,12 +5,12 @@
 namespace UnityEngine::Rendering::Universal { class PostProcessData_ShaderResources; }
 namespace UnityEngine::Rendering::Universal { class PostProcessData_TextureResources; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_POSTPROCESSDATA_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1D458E20)
-#define UNITYENGINE_RENDERING_UNIVERSAL_POSTPROCESSDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D459100)
+#define UNITYENGINE_RENDERING_UNIVERSAL_POSTPROCESSDATA_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1E470270)
+#define UNITYENGINE_RENDERING_UNIVERSAL_POSTPROCESSDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E470550)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int PostProcessData_TypeDefinitionIndex = 27248;
+	inline static constexpr unsigned int PostProcessData_TypeDefinitionIndex = 28270;
 
 	class PostProcessData : public ::UnityEngine::ScriptableObject
 	{

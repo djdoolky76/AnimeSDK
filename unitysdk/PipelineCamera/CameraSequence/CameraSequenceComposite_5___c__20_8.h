@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceComposite_5___c__20_8_TypeDefinitionIndex = 36475;
+	inline static constexpr unsigned int CameraSequenceComposite_5___c__20_8_TypeDefinitionIndex = 37393;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8>
 	class CameraSequenceComposite_5___c__20_8 : public ::System::Object

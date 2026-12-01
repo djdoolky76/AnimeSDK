@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_HOYOCHANNELHELPER_REQUESTIDCONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4263E0)
+#define MIHOYO_SDK_HOYOCHANNELHELPER_REQUESTIDCONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0x20BAEF70)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelHelper_RequestIdContainer_TypeDefinitionIndex = 35547;
+	inline static constexpr unsigned int HoYoChannelHelper_RequestIdContainer_TypeDefinitionIndex = 36456;
 
 	class HoYoChannelHelper_RequestIdContainer : public ::System::Object
 	{

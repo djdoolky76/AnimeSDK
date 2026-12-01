@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_UITEXTLINK_HREFCLICKEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x12BF2EF0)
+#define MOLEMOLE_UITEXTLINK_HREFCLICKEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x13E249C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITextLink_HrefClickEvent_TypeDefinitionIndex = 74692;
+	inline static constexpr unsigned int UITextLink_HrefClickEvent_TypeDefinitionIndex = 90410;
 
 	class UITextLink_HrefClickEvent
 	{

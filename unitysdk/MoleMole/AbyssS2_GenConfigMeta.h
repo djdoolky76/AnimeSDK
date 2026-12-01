@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_ABYSSS2_GENCONFIGMETA_ONVALUECHANGED_OFFSET UNITYSDK_OFFSET(0x63CBB0)
-#define MOLEMOLE_ABYSSS2_GENCONFIGMETA_VALIDATE_OFFSET UNITYSDK_OFFSET(0x63CBF0)
+#define MOLEMOLE_ABYSSS2_GENCONFIGMETA_ONVALUECHANGED_OFFSET UNITYSDK_OFFSET(0x7647B0)
+#define MOLEMOLE_ABYSSS2_GENCONFIGMETA_VALIDATE_OFFSET UNITYSDK_OFFSET(0x7647F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssS2_GenConfigMeta_TypeDefinitionIndex = 93073;
+	inline static constexpr unsigned int AbyssS2_GenConfigMeta_TypeDefinitionIndex = 82929;
 
 	struct alignas(4) AbyssS2_GenConfigMeta
 	{

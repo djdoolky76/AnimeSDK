@@ -5,7 +5,7 @@
 
 namespace UnityEngineInternal::Input
 {
-	inline static constexpr unsigned int NativeInputEvent_TypeDefinitionIndex = 27445;
+	inline static constexpr unsigned int NativeInputEvent_TypeDefinitionIndex = 28339;
 
 	struct alignas(4) NativeInputEvent
 	{

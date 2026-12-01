@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AudioDataLoadState_TypeDefinitionIndex = 17902;
+	inline static constexpr unsigned int AudioDataLoadState_TypeDefinitionIndex = 18333;
 
 	enum class AudioDataLoadState : ::System::Int32
 	{

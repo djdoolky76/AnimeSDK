@@ -5,12 +5,12 @@
 namespace FlowCanvas::Macros { class MacroInputNode; }
 namespace ParadoxNotion { class DynamicParameterDefinition; }
 
-#define FLOWCANVAS_MACROS_MACROINPUTNODE___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5CFE20)
-#define FLOWCANVAS_MACROS_MACROINPUTNODE___C__DISPLAYCLASS4_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1D5CFE30)
+#define FLOWCANVAS_MACROS_MACROINPUTNODE___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC84510)
+#define FLOWCANVAS_MACROS_MACROINPUTNODE___C__DISPLAYCLASS4_0__REGISTERPORTS_B__0_OFFSET UNITYSDK_OFFSET(0x1EC84520)
 
 namespace FlowCanvas::Macros
 {
-	inline static constexpr unsigned int MacroInputNode___c__DisplayClass4_0_TypeDefinitionIndex = 30698;
+	inline static constexpr unsigned int MacroInputNode___c__DisplayClass4_0_TypeDefinitionIndex = 31531;
 
 	class MacroInputNode___c__DisplayClass4_0 : public ::System::Object
 	{

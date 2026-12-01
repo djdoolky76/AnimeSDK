@@ -4,9 +4,9 @@
 
 namespace System { class String; }
 
-#define TRAFFICREDLIMITAREA__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF474A0)
+#define TRAFFICREDLIMITAREA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1A7990)
 
-inline static constexpr unsigned int TrafficRedLimitArea_TypeDefinitionIndex = 52864;
+inline static constexpr unsigned int TrafficRedLimitArea_TypeDefinitionIndex = 93031;
 
 class TrafficRedLimitArea : public ::System::Object
 {

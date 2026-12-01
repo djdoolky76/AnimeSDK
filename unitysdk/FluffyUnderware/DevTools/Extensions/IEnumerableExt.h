@@ -4,7 +4,7 @@
 
 namespace FluffyUnderware::DevTools::Extensions
 {
-	inline static constexpr unsigned int IEnumerableExt_TypeDefinitionIndex = 28452;
+	inline static constexpr unsigned int IEnumerableExt_TypeDefinitionIndex = 29348;
 
 	class IEnumerableExt : public ::System::Object
 	{

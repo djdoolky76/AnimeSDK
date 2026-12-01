@@ -6,7 +6,7 @@ namespace System::Threading { class AutoResetEvent; }
 namespace System::Threading { class Thread; }
 template <typename T> class LockFreeSPSCQueue_1;
 
-inline static constexpr unsigned int LockFreeWorkerPool_1_TypeDefinitionIndex = 38086;
+inline static constexpr unsigned int LockFreeWorkerPool_1_TypeDefinitionIndex = 39006;
 
 template <typename T>
 class LockFreeWorkerPool_1 : public ::System::Object

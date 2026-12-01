@@ -7,20 +7,20 @@ namespace MoleMole { class UIActivityHotpotFoodItemWidgetController; }
 namespace System { class Object; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define MOLEMOLE_UIACTIVITYHOTPOTFOODITEMWIDGETCONTROLLER__ONFOODFETCHEDFROMPOTTOPANEL_D__15_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x7DAD00)
-#define MOLEMOLE_UIACTIVITYHOTPOTFOODITEMWIDGETCONTROLLER__ONFOODFETCHEDFROMPOTTOPANEL_D__15_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2BEAE0)
+#define MOLEMOLE_UIACTIVITYHOTPOTFOODITEMWIDGETCONTROLLER__ONFOODFETCHEDFROMPOTTOPANEL_D__15_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x88C170)
+#define MOLEMOLE_UIACTIVITYHOTPOTFOODITEMWIDGETCONTROLLER__ONFOODFETCHEDFROMPOTTOPANEL_D__15_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x2E5B40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotpotFoodItemWidgetController__OnFoodFetchedFromPotToPanel_d__15_TypeDefinitionIndex = 61507;
+	inline static constexpr unsigned int UIActivityHotpotFoodItemWidgetController__OnFoodFetchedFromPotToPanel_d__15_TypeDefinitionIndex = 57516;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13, typename T14, typename T15>
 	struct alignas(8) UIActivityHotpotFoodItemWidgetController__OnFoodFetchedFromPotToPanel_d__15
 	{
-		::MoleMole::UIActivityHotpotFoodItemWidgetController* __4__this; // 0x10
-		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskMethodBuilder __t__builder; // 0x18
-		::System::Object* __u__1; // 0x28
+		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskMethodBuilder __t__builder; // 0x10
+		::System::Object* __u__1; // 0x20
 		::System::Byte _padding0[0x8];
+		::MoleMole::UIActivityHotpotFoodItemWidgetController* __4__this; // 0x30
 		::System::Int32 __1__state; // 0x38
 
 		::System::Void MoveNext()

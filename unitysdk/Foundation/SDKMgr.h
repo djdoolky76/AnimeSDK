@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_SDKMGR_INIT_OFFSET UNITYSDK_OFFSET(0x15E84170)
-#define FOUNDATION_SDKMGR__CCTOR_OFFSET UNITYSDK_OFFSET(0x15E841D0)
-#define FOUNDATION_SDKMGR__CTOR_OFFSET UNITYSDK_OFFSET(0x15E841C0)
+#define FOUNDATION_SDKMGR_INIT_OFFSET UNITYSDK_OFFSET(0x17F03860)
+#define FOUNDATION_SDKMGR__CCTOR_OFFSET UNITYSDK_OFFSET(0x17F038C0)
+#define FOUNDATION_SDKMGR__CTOR_OFFSET UNITYSDK_OFFSET(0x17F038B0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SDKMgr_TypeDefinitionIndex = 61966;
+	inline static constexpr unsigned int SDKMgr_TypeDefinitionIndex = 62861;
 
 	class SDKMgr : public ::System::Object
 	{
 	public:
 		static ::System::Boolean* StaticGet_isInit()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SDKMgr_TypeDefinitionIndex)->GetStaticField(0x137A0);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(SDKMgr_TypeDefinitionIndex)->GetStaticField(0x13A80);
 		}
 
 		::System::Void _ctor()

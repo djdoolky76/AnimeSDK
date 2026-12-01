@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/miHoYoEmotion/BaseShape.h"
 
-#define MIHOYOEMOTION_FRAMESHAPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D59E570)
+#define MIHOYOEMOTION_FRAMESHAPE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB87D70)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int FrameShape_TypeDefinitionIndex = 37980;
+	inline static constexpr unsigned int FrameShape_TypeDefinitionIndex = 38980;
 
 	class FrameShape : public ::miHoYoEmotion::BaseShape
 	{

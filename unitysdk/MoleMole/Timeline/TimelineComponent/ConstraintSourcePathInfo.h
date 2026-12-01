@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_CONSTRAINTSOURCEPATHINFO__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1A729530)
-#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_CONSTRAINTSOURCEPATHINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7294F0)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_CONSTRAINTSOURCEPATHINFO__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D939C00)
+#define MOLEMOLE_TIMELINE_TIMELINECOMPONENT_CONSTRAINTSOURCEPATHINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1D939BC0)
 
 namespace MoleMole::Timeline::TimelineComponent
 {
-	inline static constexpr unsigned int ConstraintSourcePathInfo_TypeDefinitionIndex = 42433;
+	inline static constexpr unsigned int ConstraintSourcePathInfo_TypeDefinitionIndex = 64820;
 
 	class ConstraintSourcePathInfo : public ::System::Object
 	{

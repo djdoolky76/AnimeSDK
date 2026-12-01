@@ -2,17 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIVOIDFRONTPREPAREPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12F91A10)
+#define MOLEMOLE_UIVOIDFRONTPREPAREPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x171C8040)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVoidFrontPreparePageContext_TypeDefinitionIndex = 61012;
+	inline static constexpr unsigned int UIVoidFrontPreparePageContext_TypeDefinitionIndex = 81025;
 
 	class UIVoidFrontPreparePageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Int32 battleId; // 0x28
-		::System::Boolean showMainBtn; // 0x2C
+		::System::Boolean showMainBtn; // 0x28
+		::System::Byte _padding0[0x3];
+		::System::Int32 battleId; // 0x2C
 
 		::System::Void _ctor()
 		{

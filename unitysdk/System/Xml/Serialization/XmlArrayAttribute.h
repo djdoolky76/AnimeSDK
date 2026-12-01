@@ -6,9 +6,9 @@
 namespace System { class String; }
 namespace System::Text { class StringBuilder; }
 
-#define SYSTEM_XML_SERIALIZATION_XMLARRAYATTRIBUTE_ADDKEYHASH_OFFSET UNITYSDK_OFFSET(0x1F4CD580)
-#define SYSTEM_XML_SERIALIZATION_XMLARRAYATTRIBUTE_GET_ELEMENTNAME_OFFSET UNITYSDK_OFFSET(0x1F4CD560)
-#define SYSTEM_XML_SERIALIZATION_XMLARRAYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4CD550)
+#define SYSTEM_XML_SERIALIZATION_XMLARRAYATTRIBUTE_ADDKEYHASH_OFFSET UNITYSDK_OFFSET(0x20BA8880)
+#define SYSTEM_XML_SERIALIZATION_XMLARRAYATTRIBUTE_GET_ELEMENTNAME_OFFSET UNITYSDK_OFFSET(0x20BA8860)
+#define SYSTEM_XML_SERIALIZATION_XMLARRAYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20BA8850)
 
 namespace System::Xml::Serialization
 {
@@ -17,11 +17,12 @@ namespace System::Xml::Serialization
 	class XmlArrayAttribute : public ::System::Attribute
 	{
 	public:
-		::System::String* elementName; // 0x10
-		::System::String* ns; // 0x18
+		::System::String* ns; // 0x10
+		::System::String* elementName; // 0x18
 		::System::Xml::Schema::XmlSchemaForm form; // 0x20
-		::System::Int32 order; // 0x24
-		::System::Boolean isNullable; // 0x28
+		::System::Boolean isNullable; // 0x24
+		::System::Byte _padding0[0x3];
+		::System::Int32 order; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -6,7 +6,7 @@ namespace UnityEngine { class RenderTexture; }
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapCapture_CaptureData_TypeDefinitionIndex = 26175;
+	inline static constexpr unsigned int NapCapture_CaptureData_TypeDefinitionIndex = 27505;
 
 	struct alignas(8) NapCapture_CaptureData
 	{

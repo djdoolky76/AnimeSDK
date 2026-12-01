@@ -1,0 +1,63 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/GFFJFFCMDGN.h"
+
+class FCJLCKKCMIP;
+class JFFMPEOKEGL;
+class JFPLNBDEDBL;
+class MMDKJCBFICG;
+namespace MoleMole { class ScrollViewItemWidgetController; }
+namespace MoleMole { class UIBangkovBangbooSelectItemWidgetController_Data; }
+
+#define MMDKJCBFICG_FDLKFHFFELL_BIKEKEOHDBI_OFFSET UNITYSDK_OFFSET(0x14DFB5E0)
+#define MMDKJCBFICG_FDLKFHFFELL_DCCJMPAPNNC_OFFSET UNITYSDK_OFFSET(0x14DFB0F0)
+#define MMDKJCBFICG_FDLKFHFFELL_DNEDAIEIOEF_OFFSET UNITYSDK_OFFSET(0x14DFADD0)
+#define MMDKJCBFICG_FDLKFHFFELL_GGNGLDGOKGL_OFFSET UNITYSDK_OFFSET(0x14DFAA30)
+#define MMDKJCBFICG_FDLKFHFFELL_HOFJBKPBNAB_OFFSET UNITYSDK_OFFSET(0x14DFABF0)
+#define MMDKJCBFICG_FDLKFHFFELL_OGKBODDKJOO_OFFSET UNITYSDK_OFFSET(0x14DFB3F0)
+#define MMDKJCBFICG_FDLKFHFFELL__CTOR_OFFSET UNITYSDK_OFFSET(0x14DFAA20)
+
+inline static constexpr unsigned int MMDKJCBFICG_FDLKFHFFELL_TypeDefinitionIndex = 48282;
+
+class MMDKJCBFICG_FDLKFHFFELL : public ::System::Object
+{
+public:
+	::MMDKJCBFICG* FNBOEMNMCMG; // 0x10
+	::FCJLCKKCMIP* HFPALBLPPOO; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MMDKJCBFICG_FDLKFHFFELL__CTOR_OFFSET))(this);
+	}
+
+	::JFPLNBDEDBL* GGNGLDGOKGL()
+	{
+		return ((::JFPLNBDEDBL*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMDKJCBFICG_FDLKFHFFELL_GGNGLDGOKGL_OFFSET))(this);
+	}
+
+	::JFFMPEOKEGL* HOFJBKPBNAB()
+	{
+		return ((::JFFMPEOKEGL*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMDKJCBFICG_FDLKFHFFELL_HOFJBKPBNAB_OFFSET))(this);
+	}
+
+	::System::Int32 DNEDAIEIOEF()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MMDKJCBFICG_FDLKFHFFELL_DNEDAIEIOEF_OFFSET))(this);
+	}
+
+	::System::Void DCCJMPAPNNC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MMDKJCBFICG_FDLKFHFFELL_DCCJMPAPNNC_OFFSET))(this);
+	}
+
+	::MoleMole::UIBangkovBangbooSelectItemWidgetController_Data* OGKBODDKJOO()
+	{
+		return ((::MoleMole::UIBangkovBangbooSelectItemWidgetController_Data*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMDKJCBFICG_FDLKFHFFELL_OGKBODDKJOO_OFFSET))(this);
+	}
+
+	::MoleMole::ScrollViewItemWidgetController* BIKEKEOHDBI(::GFFJFFCMDGN HEJPKOIKIOB)
+	{
+		return ((::MoleMole::ScrollViewItemWidgetController*(*)(::PVOID, ::GFFJFFCMDGN))((::PBYTE)hIl2Cpp + MMDKJCBFICG_FDLKFHFFELL_BIKEKEOHDBI_OFFSET))(this, HEJPKOIKIOB);
+	}
+};

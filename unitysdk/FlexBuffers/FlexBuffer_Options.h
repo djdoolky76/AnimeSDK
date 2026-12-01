@@ -3,7 +3,7 @@
 
 namespace FlexBuffers
 {
-	inline static constexpr unsigned int FlexBuffer_Options_TypeDefinitionIndex = 6751;
+	inline static constexpr unsigned int FlexBuffer_Options_TypeDefinitionIndex = 6754;
 
 	enum class FlexBuffer_Options : ::System::Byte
 	{

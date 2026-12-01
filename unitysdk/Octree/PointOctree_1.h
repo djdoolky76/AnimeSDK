@@ -6,7 +6,7 @@
 
 namespace Octree
 {
-	inline static constexpr unsigned int PointOctree_1_TypeDefinitionIndex = 66462;
+	inline static constexpr unsigned int PointOctree_1_TypeDefinitionIndex = 94499;
 
 	template <typename T>
 	class PointOctree_1 : public ::System::Object

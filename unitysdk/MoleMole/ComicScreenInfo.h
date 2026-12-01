@@ -7,13 +7,13 @@ namespace MoleMole { class ComicScreenInfo_AnimInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_COMICSCREENINFO_READDATATOUIGO_OFFSET UNITYSDK_OFFSET(0x1F6DB0F0)
-#define MOLEMOLE_COMICSCREENINFO_WRITEDATAFROMUIGO_OFFSET UNITYSDK_OFFSET(0x1F6DB4F0)
-#define MOLEMOLE_COMICSCREENINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6DB9C0)
+#define MOLEMOLE_COMICSCREENINFO_READDATATOUIGO_OFFSET UNITYSDK_OFFSET(0x20DE9730)
+#define MOLEMOLE_COMICSCREENINFO_WRITEDATAFROMUIGO_OFFSET UNITYSDK_OFFSET(0x20DE9B30)
+#define MOLEMOLE_COMICSCREENINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x20DEA000)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicScreenInfo_TypeDefinitionIndex = 32207;
+	inline static constexpr unsigned int ComicScreenInfo_TypeDefinitionIndex = 33115;
 
 	class ComicScreenInfo : public ::System::Object
 	{

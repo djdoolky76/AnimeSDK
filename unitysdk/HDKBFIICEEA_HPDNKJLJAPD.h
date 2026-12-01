@@ -1,0 +1,46 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BIEALELKABP.h"
+#include "unitysdk/System/Object.h"
+
+class HDKBFIICEEA_DCNEKHECOJJ;
+
+#define HDKBFIICEEA_HPDNKJLJAPD_BEFORERECYCLE_OFFSET UNITYSDK_OFFSET(0x17E3F190)
+#define HDKBFIICEEA_HPDNKJLJAPD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17E3EFA0)
+#define HDKBFIICEEA_HPDNKJLJAPD_KGAAPENDAKF_OFFSET UNITYSDK_OFFSET(0x17E3F240)
+#define HDKBFIICEEA_HPDNKJLJAPD_MBBDDIBOEDL_OFFSET UNITYSDK_OFFSET(0x17E3EFF0)
+#define HDKBFIICEEA_HPDNKJLJAPD__CTOR_OFFSET UNITYSDK_OFFSET(0x17E3F1E0)
+
+inline static constexpr unsigned int HDKBFIICEEA_HPDNKJLJAPD_TypeDefinitionIndex = 88081;
+
+class HDKBFIICEEA_HPDNKJLJAPD : public ::System::Object
+{
+public:
+	::HDKBFIICEEA_DCNEKHECOJJ* LBAFGIKJDIL; // 0x10
+	::BIEALELKABP HHGOLEOLHAO; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDKBFIICEEA_HPDNKJLJAPD__CTOR_OFFSET))(this);
+	}
+
+	::System::Void Dispose()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDKBFIICEEA_HPDNKJLJAPD_DISPOSE_OFFSET))(this);
+	}
+
+	::System::Void BeforeRecycle()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDKBFIICEEA_HPDNKJLJAPD_BEFORERECYCLE_OFFSET))(this);
+	}
+
+	::System::Void MBBDDIBOEDL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDKBFIICEEA_HPDNKJLJAPD_MBBDDIBOEDL_OFFSET))(this);
+	}
+
+	::HDKBFIICEEA_DCNEKHECOJJ* KGAAPENDAKF()
+	{
+		return ((::HDKBFIICEEA_DCNEKHECOJJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + HDKBFIICEEA_HPDNKJLJAPD_KGAAPENDAKF_OFFSET))(this);
+	}
+};

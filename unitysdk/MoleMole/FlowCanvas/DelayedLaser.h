@@ -4,7 +4,7 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-class FBAMLABJMKF;
+class FLIAIFKGEGI;
 namespace MoleMole { class ChessEntity; }
 namespace MoleMole { class ChessEntityCollection; }
 namespace MoleMole { class HackerGameBaseDamage; }
@@ -14,47 +14,46 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_APPLYLASERDAMAGE_1_OFFSET UNITYSDK_OFFSET(0x1B4A9F30)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_APPLYLASERDAMAGE_OFFSET UNITYSDK_OFFSET(0x1B4A8E70)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_DESTROYALERTENTITIES_OFFSET UNITYSDK_OFFSET(0x1B4A8400)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_EXECUTEDELAYEDLASER_OFFSET UNITYSDK_OFFSET(0x1B4A87F0)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_GET_ALERTSTARTTIME_OFFSET UNITYSDK_OFFSET(0x1B4A8350)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_GET_ALERTSTOPTIME_OFFSET UNITYSDK_OFFSET(0x1B4A8360)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_GET_DAMAGESTARTTIME_OFFSET UNITYSDK_OFFSET(0x1B4A8380)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_GET_DAMAGESTOPTIME_OFFSET UNITYSDK_OFFSET(0x1B4A8390)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_GET_PERFORMSTARTTIME_OFFSET UNITYSDK_OFFSET(0x1B4A8370)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_ISINLASERAREA_OFFSET UNITYSDK_OFFSET(0x1B4A9EA0)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1B4A83B0)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_UPDATELASERPARTICLE_OFFSET UNITYSDK_OFFSET(0x1B4A8880)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1B4A8640)
-#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4A9FF0)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_APPLYLASERDAMAGE_1_OFFSET UNITYSDK_OFFSET(0x13CF4A80)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_APPLYLASERDAMAGE_OFFSET UNITYSDK_OFFSET(0x13CF3930)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_DESTROYALERTENTITIES_OFFSET UNITYSDK_OFFSET(0x1DD1C820)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_EXECUTEDELAYEDLASER_OFFSET UNITYSDK_OFFSET(0x1DD1CCC0)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_GET_ALERTSTARTTIME_OFFSET UNITYSDK_OFFSET(0x1DD1C770)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_GET_ALERTSTOPTIME_OFFSET UNITYSDK_OFFSET(0x1DD1C780)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_GET_DAMAGESTARTTIME_OFFSET UNITYSDK_OFFSET(0x1DD1C7A0)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_GET_DAMAGESTOPTIME_OFFSET UNITYSDK_OFFSET(0x1DD1C7B0)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_GET_PERFORMSTARTTIME_OFFSET UNITYSDK_OFFSET(0x1DD1C790)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_ISINLASERAREA_OFFSET UNITYSDK_OFFSET(0x13CF4A00)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1DD1C7D0)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_UPDATELASERPARTICLE_OFFSET UNITYSDK_OFFSET(0x13CF3340)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1DD1CB10)
+#define MOLEMOLE_FLOWCANVAS_DELAYEDLASER__CTOR_OFFSET UNITYSDK_OFFSET(0x13CF4B40)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int DelayedLaser_TypeDefinitionIndex = 41977;
+	inline static constexpr unsigned int DelayedLaser_TypeDefinitionIndex = 81728;
 
 	class DelayedLaser : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Single>* LaserPerformSequence; // 0x10
+		::System::String* LaserParticleKey; // 0x10
 		::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowEntity*>* RenderDataHandles; // 0x18
-		::MoleMole::HackerGameBaseDamage* Damage; // 0x20
-		::System::Collections::Generic::HashSet_1<::MoleMole::ChessEntity*>* DamagedChessEntities; // 0x28
-		::FBAMLABJMKF* CurrentChessboard; // 0x30
-		::System::Collections::IEnumerator* Enumerator; // 0x38
-		::System::String* LaserParticleKey; // 0x40
+		::System::Collections::Generic::HashSet_1<::MoleMole::ChessEntity*>* DamagedChessEntities; // 0x20
+		::MoleMole::ChessEntityCollection* ChessEntityCollection; // 0x28
+		::FLIAIFKGEGI* CurrentChessboard; // 0x30
+		::MoleMole::HackerGameBaseDamage* Damage; // 0x38
+		::System::Collections::Generic::List_1<::System::Single>* LaserPerformSequence; // 0x40
 		::MoleMole::ChessEntityCollection* PlayerEntityCollection; // 0x48
-		::MoleMole::ChessEntityCollection* ChessEntityCollection; // 0x50
-		::MoleMole::HollowChessboard::HollowCell TriggerPoint; // 0x58
-		::System::Single AlertDuration; // 0x64
-		::System::Boolean IsFinished; // 0x68
-		::System::Byte _padding0[0x3];
-		::System::Int32 PerformSequenceIndex; // 0x6C
-		::System::Single DamageDelay; // 0x70
-		::System::Single Timer; // 0x74
-		::System::ValueTuple_2<::System::Int32, ::System::Int32> XRange; // 0x78
+		::System::Collections::IEnumerator* Enumerator; // 0x50
+		::System::Int32 PerformSequenceIndex; // 0x58
+		::System::Single Timer; // 0x5C
+		::System::Single DamageDelay; // 0x60
+		::MoleMole::HollowChessboard::HollowCell TriggerPoint; // 0x64
+		::System::Single AlertDuration; // 0x70
+		::System::ValueTuple_2<::System::Int32, ::System::Int32> XRange; // 0x74
+		::System::Single DamageDuration; // 0x7C
 		::System::ValueTuple_2<::System::Int32, ::System::Int32> YRange; // 0x80
-		::System::Single DamageDuration; // 0x88
+		::System::Boolean IsFinished; // 0x88
 
 		::System::Void _ctor()
 		{

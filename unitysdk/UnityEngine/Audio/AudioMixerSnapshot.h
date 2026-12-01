@@ -4,12 +4,12 @@
 
 namespace UnityEngine::Audio { class AudioMixer; }
 
-#define UNITYENGINE_AUDIO_AUDIOMIXERSNAPSHOT_GET_AUDIOMIXER_OFFSET UNITYSDK_OFFSET(0x1FD9CE20)
-#define UNITYENGINE_AUDIO_AUDIOMIXERSNAPSHOT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD9D4B0)
+#define UNITYENGINE_AUDIO_AUDIOMIXERSNAPSHOT_GET_AUDIOMIXER_OFFSET UNITYSDK_OFFSET(0x214E5170)
+#define UNITYENGINE_AUDIO_AUDIOMIXERSNAPSHOT__CTOR_OFFSET UNITYSDK_OFFSET(0x214E5800)
 
 namespace UnityEngine::Audio
 {
-	inline static constexpr unsigned int AudioMixerSnapshot_TypeDefinitionIndex = 17921;
+	inline static constexpr unsigned int AudioMixerSnapshot_TypeDefinitionIndex = 18352;
 
 	class AudioMixerSnapshot : public ::UnityEngine::Object
 	{

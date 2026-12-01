@@ -6,7 +6,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputSystem_StateEventBuffer_TypeDefinitionIndex = 31667;
+	inline static constexpr unsigned int InputSystem_StateEventBuffer_TypeDefinitionIndex = 32575;
 
 	struct alignas(4) InputSystem_StateEventBuffer
 	{

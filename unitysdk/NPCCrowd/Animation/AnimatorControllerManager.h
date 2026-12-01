@@ -13,21 +13,21 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimatorOverrideController; }
 
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_ALLOCATECHUNK_OFFSET UNITYSDK_OFFSET(0x137A1CE0)
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x137A1DC0)
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x137A2FF0)
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_FINDORADD_OFFSET UNITYSDK_OFFSET(0x137A2B10)
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_GETARCHETYPE_OFFSET UNITYSDK_OFFSET(0x137A1BA0)
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_GETINSTANCECONTROLLER_OFFSET UNITYSDK_OFFSET(0x137A34E0)
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_GETINSTANCEPARAM_OFFSET UNITYSDK_OFFSET(0x137A33B0)
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_GETINSTANCESTATE_OFFSET UNITYSDK_OFFSET(0x137A3440)
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_ISVALIDINSTANCE_OFFSET UNITYSDK_OFFSET(0x137A2E80)
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_NEW_OFFSET UNITYSDK_OFFSET(0x137A21A0)
-#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x137A3560)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_ALLOCATECHUNK_OFFSET UNITYSDK_OFFSET(0x152663C0)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x152664A0)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x152676D0)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_FINDORADD_OFFSET UNITYSDK_OFFSET(0x152671F0)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_GETARCHETYPE_OFFSET UNITYSDK_OFFSET(0x15266280)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_GETINSTANCECONTROLLER_OFFSET UNITYSDK_OFFSET(0x15267BC0)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_GETINSTANCEPARAM_OFFSET UNITYSDK_OFFSET(0x15267A90)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_GETINSTANCESTATE_OFFSET UNITYSDK_OFFSET(0x15267B20)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_ISVALIDINSTANCE_OFFSET UNITYSDK_OFFSET(0x15267560)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER_NEW_OFFSET UNITYSDK_OFFSET(0x15266880)
+#define NPCCROWD_ANIMATION_ANIMATORCONTROLLERMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x15267C40)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimatorControllerManager_TypeDefinitionIndex = 76482;
+	inline static constexpr unsigned int AnimatorControllerManager_TypeDefinitionIndex = 66991;
 
 	class AnimatorControllerManager : public ::System::Object
 	{
@@ -35,8 +35,8 @@ namespace NPCCrowd::Animation
 		// static const ::System::Int32 ChunkSize = 0x8; // 0x0
 		// static const ::System::Int32 ChunkSizeBit = 0x3; // 0x0
 		// static const ::System::Int32 ChunkMask = 0x7; // 0x0
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::ValueTuple_2<::System::Collections::Generic::List_1<::System::ValueTuple_2<::Unity::Collections::NativeArray_1<::NPCCrowd::Animation::AnimatorControllerStateEntry>, ::Unity::Collections::NativeArray_1<::NPCCrowd::Animation::AnimatorControllerParamEntry>>>*, ::System::Int32>>* _archetypeData; // 0x10
-		::System::Collections::Generic::Dictionary_2<::NPCCrowd::Animation::AnimationControllerInstanceConfig*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::ValueTuple_2<::UnityEngine::AnimatorOverrideController*, ::System::Object*>>*>* _instanceData; // 0x18
+		::System::Collections::Generic::Dictionary_2<::NPCCrowd::Animation::AnimationControllerInstanceConfig*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::ValueTuple_2<::UnityEngine::AnimatorOverrideController*, ::System::Object*>>*>* _instanceData; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::ValueTuple_2<::System::Collections::Generic::List_1<::System::ValueTuple_2<::Unity::Collections::NativeArray_1<::NPCCrowd::Animation::AnimatorControllerStateEntry>, ::Unity::Collections::NativeArray_1<::NPCCrowd::Animation::AnimatorControllerParamEntry>>>*, ::System::Int32>>* _archetypeData; // 0x18
 
 		::System::Void _ctor()
 		{

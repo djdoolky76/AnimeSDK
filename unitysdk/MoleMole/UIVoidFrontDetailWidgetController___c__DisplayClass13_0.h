@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIVOIDFRONTDETAILWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15649A10)
-#define MOLEMOLE_UIVOIDFRONTDETAILWIDGETCONTROLLER___C__DISPLAYCLASS13_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x15649A20)
+#define MOLEMOLE_UIVOIDFRONTDETAILWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12B59C40)
+#define MOLEMOLE_UIVOIDFRONTDETAILWIDGETCONTROLLER___C__DISPLAYCLASS13_0__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x12B59C50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVoidFrontDetailWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 38296;
+	inline static constexpr unsigned int UIVoidFrontDetailWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 64098;
 
 	class UIVoidFrontDetailWidgetController___c__DisplayClass13_0 : public ::System::Object
 	{

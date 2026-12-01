@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int GridLayoutGroup_Corner_TypeDefinitionIndex = 18397;
+	inline static constexpr unsigned int GridLayoutGroup_Corner_TypeDefinitionIndex = 18969;
 
 	enum class GridLayoutGroup_Corner : ::System::Int32
 	{

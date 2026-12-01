@@ -7,14 +7,14 @@ namespace NodeGraph { class GraphOutputValuePort; }
 namespace NodeGraph { template <typename T> class GraphPortList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NODEGRAPH_GRAPHVALUECONNECTION_ADDOUTPORT_OFFSET UNITYSDK_OFFSET(0x114DE890)
-#define NODEGRAPH_GRAPHVALUECONNECTION_REMOVEOUTPORT_OFFSET UNITYSDK_OFFSET(0x114DE9D0)
-#define NODEGRAPH_GRAPHVALUECONNECTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0x114DE680)
-#define NODEGRAPH_GRAPHVALUECONNECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x114DE590)
+#define NODEGRAPH_GRAPHVALUECONNECTION_ADDOUTPORT_OFFSET UNITYSDK_OFFSET(0xC94BC40)
+#define NODEGRAPH_GRAPHVALUECONNECTION_REMOVEOUTPORT_OFFSET UNITYSDK_OFFSET(0xC94BD80)
+#define NODEGRAPH_GRAPHVALUECONNECTION__CTOR_1_OFFSET UNITYSDK_OFFSET(0xC94BA20)
+#define NODEGRAPH_GRAPHVALUECONNECTION__CTOR_OFFSET UNITYSDK_OFFSET(0xC94B930)
 
 namespace NodeGraph
 {
-	inline static constexpr unsigned int GraphValueConnection_TypeDefinitionIndex = 53009;
+	inline static constexpr unsigned int GraphValueConnection_TypeDefinitionIndex = 57893;
 
 	class GraphValueConnection : public ::System::Object
 	{

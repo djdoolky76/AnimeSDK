@@ -8,7 +8,7 @@ namespace System::Threading { class CancellationTokenSource; }
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int TaskBasedEventCollection_1_TypeDefinitionIndex = 60410;
+	inline static constexpr unsigned int TaskBasedEventCollection_1_TypeDefinitionIndex = 75537;
 
 	template <typename T>
 	class TaskBasedEventCollection_1 : public ::System::Object

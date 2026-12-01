@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UICOOPLEVELREWARDPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x184A45A0)
+#define MOLEMOLE_UICOOPLEVELREWARDPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A824300)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopLevelRewardPageController_Context_TypeDefinitionIndex = 88414;
+	inline static constexpr unsigned int UICoopLevelRewardPageController_Context_TypeDefinitionIndex = 55124;
 
 	class UICoopLevelRewardPageController_Context : public ::MoleMole::UIControllerContextBase
 	{

@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class Collider; }
 
-#define FLOWCANVAS_NODES_EXTRACTCONTACTPOINT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EB7CA60)
-#define FLOWCANVAS_NODES_EXTRACTCONTACTPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB7CAB0)
+#define FLOWCANVAS_NODES_EXTRACTCONTACTPOINT_INVOKE_OFFSET UNITYSDK_OFFSET(0x2024F8A0)
+#define FLOWCANVAS_NODES_EXTRACTCONTACTPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x2024F8F0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractContactPoint_TypeDefinitionIndex = 29854;
+	inline static constexpr unsigned int ExtractContactPoint_TypeDefinitionIndex = 30258;
 
 	class ExtractContactPoint
 	{

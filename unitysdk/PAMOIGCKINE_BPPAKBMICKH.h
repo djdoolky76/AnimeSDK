@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class IGGOILOHOCP_BACKCCCHJJI;
+namespace MoleMole { class UIWindowController; }
+
+#define PAMOIGCKINE_BPPAKBMICKH_AECHCGDJIOJ_OFFSET UNITYSDK_OFFSET(0x1C5E4160)
+#define PAMOIGCKINE_BPPAKBMICKH_BKKECNCFEON_OFFSET UNITYSDK_OFFSET(0x1C5E4480)
+#define PAMOIGCKINE_BPPAKBMICKH_PFALNOMPAAC_OFFSET UNITYSDK_OFFSET(0x1C5E4220)
+#define PAMOIGCKINE_BPPAKBMICKH__CTOR_OFFSET UNITYSDK_OFFSET(0x1C5E4150)
+
+inline static constexpr unsigned int PAMOIGCKINE_BPPAKBMICKH_TypeDefinitionIndex = 48097;
+
+class PAMOIGCKINE_BPPAKBMICKH : public ::System::Object
+{
+public:
+	::System::Int32 POHNJGLLFEO; // 0x10
+	::System::Int32 LPDKPGPADIP; // 0x14
+	::System::Int32 CHECOHPJJCI; // 0x18
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PAMOIGCKINE_BPPAKBMICKH__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean AECHCGDJIOJ(::IGGOILOHOCP_BACKCCCHJJI* NLIGAOIEMNM)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::IGGOILOHOCP_BACKCCCHJJI*))((::PBYTE)hIl2Cpp + PAMOIGCKINE_BPPAKBMICKH_AECHCGDJIOJ_OFFSET))(this, NLIGAOIEMNM);
+	}
+
+	::MoleMole::UIWindowController* PFALNOMPAAC()
+	{
+		return ((::MoleMole::UIWindowController*(*)(::PVOID))((::PBYTE)hIl2Cpp + PAMOIGCKINE_BPPAKBMICKH_PFALNOMPAAC_OFFSET))(this);
+	}
+
+	::System::Boolean BKKECNCFEON(::IGGOILOHOCP_BACKCCCHJJI* NLIGAOIEMNM)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::IGGOILOHOCP_BACKCCCHJJI*))((::PBYTE)hIl2Cpp + PAMOIGCKINE_BPPAKBMICKH_BKKECNCFEON_OFFSET))(this, NLIGAOIEMNM);
+	}
+};

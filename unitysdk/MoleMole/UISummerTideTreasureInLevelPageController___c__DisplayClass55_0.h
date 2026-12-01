@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UISummerTideTreasureBuffRowChildWindowController; }
 
-#define MOLEMOLE_UISUMMERTIDETREASUREINLEVELPAGECONTROLLER___C__DISPLAYCLASS55_0__CTOR_OFFSET UNITYSDK_OFFSET(0x166EA3F0)
-#define MOLEMOLE_UISUMMERTIDETREASUREINLEVELPAGECONTROLLER___C__DISPLAYCLASS55_0__REMOVEBUFF_B__0_OFFSET UNITYSDK_OFFSET(0x166EA400)
+#define MOLEMOLE_UISUMMERTIDETREASUREINLEVELPAGECONTROLLER___C__DISPLAYCLASS55_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1CC060)
+#define MOLEMOLE_UISUMMERTIDETREASUREINLEVELPAGECONTROLLER___C__DISPLAYCLASS55_0__REMOVEBUFF_B__0_OFFSET UNITYSDK_OFFSET(0x1A1CC070)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISummerTideTreasureInLevelPageController___c__DisplayClass55_0_TypeDefinitionIndex = 88912;
+	inline static constexpr unsigned int UISummerTideTreasureInLevelPageController___c__DisplayClass55_0_TypeDefinitionIndex = 86499;
 
 	class UISummerTideTreasureInLevelPageController___c__DisplayClass55_0 : public ::System::Object
 	{

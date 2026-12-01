@@ -1,0 +1,46 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class PGNEFAGONGH_IKCNMFMLAFH;
+
+#define PGNEFAGONGH_CNPMANAEOFF_FAGJFMEAEOA_OFFSET UNITYSDK_OFFSET(0x195A0BA0)
+#define PGNEFAGONGH_CNPMANAEOFF_HEGAIBDNLMD_OFFSET UNITYSDK_OFFSET(0x195A0BB0)
+#define PGNEFAGONGH_CNPMANAEOFF_JLFGJDAECDI_OFFSET UNITYSDK_OFFSET(0x195A0C50)
+#define PGNEFAGONGH_CNPMANAEOFF_KKAFGJMCMDC_OFFSET UNITYSDK_OFFSET(0x195A0C90)
+#define PGNEFAGONGH_CNPMANAEOFF__CTOR_OFFSET UNITYSDK_OFFSET(0x195A0B90)
+
+inline static constexpr unsigned int PGNEFAGONGH_CNPMANAEOFF_TypeDefinitionIndex = 54028;
+
+class PGNEFAGONGH_CNPMANAEOFF : public ::System::Object
+{
+public:
+	::PGNEFAGONGH_IKCNMFMLAFH* JOKIHLJDNPP; // 0x10
+	::System::Single FMFNCMCILOL; // 0x18
+	::System::Boolean FEKNEFKEHLF; // 0x1C
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PGNEFAGONGH_CNPMANAEOFF__CTOR_OFFSET))(this);
+	}
+
+	::System::Single FAGJFMEAEOA()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + PGNEFAGONGH_CNPMANAEOFF_FAGJFMEAEOA_OFFSET))(this);
+	}
+
+	::System::Void HEGAIBDNLMD(::System::Single LCMEEOLHOKG)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + PGNEFAGONGH_CNPMANAEOFF_HEGAIBDNLMD_OFFSET))(this, LCMEEOLHOKG);
+	}
+
+	::System::Void JLFGJDAECDI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PGNEFAGONGH_CNPMANAEOFF_JLFGJDAECDI_OFFSET))(this);
+	}
+
+	::System::Boolean KKAFGJMCMDC()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + PGNEFAGONGH_CNPMANAEOFF_KKAFGJMCMDC_OFFSET))(this);
+	}
+};

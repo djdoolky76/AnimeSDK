@@ -5,7 +5,7 @@
 #include "unitysdk/Foundation/ViewObject/ViewObjectReadyFlagsRequest.h"
 #include "unitysdk/System/Object.h"
 
-class FLDPBAPLICI;
+class CNMGONAFCOM;
 namespace Foundation::ViewObject { template <typename T> class IViewObjectComponent_1; }
 namespace Foundation::ViewObject::Container { template <typename T> class ComponentContainer_1; }
 namespace System { class String; }
@@ -13,7 +13,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectBase_1_TypeDefinitionIndex = 73249;
+	inline static constexpr unsigned int ViewObjectBase_1_TypeDefinitionIndex = 71302;
 
 	template <typename T>
 	class ViewObjectBase_1 : public ::System::Object
@@ -26,7 +26,7 @@ namespace Foundation::ViewObject
 		::System::UInt16 _Version_k__BackingField; // 0x0
 		::Foundation::ViewObject::Container::ComponentContainer_1<::Foundation::ViewObject::IViewObjectComponent_1<T>*>* ComponentContainer; // 0x0
 		::System::Boolean _enable; // 0x0
-		::FLDPBAPLICI* _ConfigViewObject_k__BackingField; // 0x0
+		::CNMGONAFCOM* _ConfigViewObject_k__BackingField; // 0x0
 		::System::Boolean _MarkedForDestroy_k__BackingField; // 0x0
 		::System::Boolean _Recycling_k__BackingField; // 0x0
 		::System::Boolean _Awoken_k__BackingField; // 0x0

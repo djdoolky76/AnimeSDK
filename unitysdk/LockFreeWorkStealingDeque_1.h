@@ -4,7 +4,7 @@
 
 template <typename T> class CircularArray_1;
 
-inline static constexpr unsigned int LockFreeWorkStealingDeque_1_TypeDefinitionIndex = 38082;
+inline static constexpr unsigned int LockFreeWorkStealingDeque_1_TypeDefinitionIndex = 39002;
 
 template <typename T>
 class LockFreeWorkStealingDeque_1 : public ::System::Object

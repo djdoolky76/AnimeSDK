@@ -5,7 +5,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int EnumField_1_TypeDefinitionIndex = 36305;
+	inline static constexpr unsigned int EnumField_1_TypeDefinitionIndex = 37223;
 
 	template <typename T>
 	class EnumField_1 : public ::System::Object

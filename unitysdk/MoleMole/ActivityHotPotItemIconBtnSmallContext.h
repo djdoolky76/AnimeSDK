@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_ACTIVITYHOTPOTITEMICONBTNSMALLCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1274F080)
+#define MOLEMOLE_ACTIVITYHOTPOTITEMICONBTNSMALLCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13DF8250)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityHotPotItemIconBtnSmallContext_TypeDefinitionIndex = 82701;
+	inline static constexpr unsigned int ActivityHotPotItemIconBtnSmallContext_TypeDefinitionIndex = 55531;
 
 	class ActivityHotPotItemIconBtnSmallContext : public ::MoleMole::UIControllerContextBase
 	{

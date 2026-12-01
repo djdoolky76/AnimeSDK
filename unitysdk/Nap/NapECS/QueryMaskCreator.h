@@ -5,22 +5,22 @@
 
 namespace Nap::NapECS { class EcsWorld; }
 
-#define NAP_NAPECS_QUERYMASKCREATOR_CREATE_OFFSET UNITYSDK_OFFSET(0x1CE22EF0)
-#define NAP_NAPECS_QUERYMASKCREATOR_GET_OFFSET UNITYSDK_OFFSET(0x1CE22BE0)
-#define NAP_NAPECS_QUERYMASKCREATOR_INCLUDE_OFFSET UNITYSDK_OFFSET(0x1CE22D00)
-#define NAP_NAPECS_QUERYMASKCREATOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CE22F60)
-#define NAP_NAPECS_QUERYMASKCREATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1CE22CF0)
+#define NAP_NAPECS_QUERYMASKCREATOR_CREATE_OFFSET UNITYSDK_OFFSET(0x1E43C9E0)
+#define NAP_NAPECS_QUERYMASKCREATOR_GET_OFFSET UNITYSDK_OFFSET(0x1E43C6D0)
+#define NAP_NAPECS_QUERYMASKCREATOR_INCLUDE_OFFSET UNITYSDK_OFFSET(0x1E43C7F0)
+#define NAP_NAPECS_QUERYMASKCREATOR__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E43CA50)
+#define NAP_NAPECS_QUERYMASKCREATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1E43C7E0)
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int QueryMaskCreator_TypeDefinitionIndex = 36034;
+	inline static constexpr unsigned int QueryMaskCreator_TypeDefinitionIndex = 36881;
 
 	class QueryMaskCreator : public ::System::Object
 	{
 	public:
 		static ::Nap::NapECS::QueryMaskCreator** StaticGet__mainThreadCreator()
 		{
-			return (::Nap::NapECS::QueryMaskCreator**)Il2CppClass::FromTypeDefinitionIndex(QueryMaskCreator_TypeDefinitionIndex)->GetStaticField(0x2B780);
+			return (::Nap::NapECS::QueryMaskCreator**)Il2CppClass::FromTypeDefinitionIndex(QueryMaskCreator_TypeDefinitionIndex)->GetStaticField(0x2CB60);
 		}
 		::Nap::NapECS::EcsWorld* _ecsWorld; // 0x10
 		::Nap::NapECS::QueryMask _queryMask; // 0x18

@@ -1,0 +1,22 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/ValueType.h"
+#include "unitysdk/CKFKNIMHIPE.h"
+
+#define GJGDMGDHFEG_CKKFCFECAAB_OFFSET UNITYSDK_OFFSET(0x6D0E20)
+#define GJGDMGDHFEG_FHCPOAENJDB_OFFSET UNITYSDK_OFFSET(0x6D0DA0)
+
+inline static constexpr unsigned int GJGDMGDHFEG_TypeDefinitionIndex = 53454;
+
+struct alignas(4) GJGDMGDHFEG
+{
+	::CKFKNIMHIPE FHCPOAENJDB(::CKFKNIMHIPE& BAOFJNDGGCL)
+	{
+		return ((::CKFKNIMHIPE(*)(::PVOID, ::CKFKNIMHIPE&))((::PBYTE)hIl2Cpp + GJGDMGDHFEG_FHCPOAENJDB_OFFSET))(this, BAOFJNDGGCL);
+	}
+
+	::CKFKNIMHIPE CKKFCFECAAB(::CKFKNIMHIPE& BAOFJNDGGCL)
+	{
+		return ((::CKFKNIMHIPE(*)(::PVOID, ::CKFKNIMHIPE&))((::PBYTE)hIl2Cpp + GJGDMGDHFEG_CKKFCFECAAB_OFFSET))(this, BAOFJNDGGCL);
+	}
+};

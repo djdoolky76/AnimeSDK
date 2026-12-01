@@ -7,13 +7,13 @@ namespace FlowCanvas { class FlowNode; }
 namespace ParadoxNotion { class ActionCall; }
 namespace System::Reflection { class MethodInfo; }
 
-#define FLOWCANVAS_NODES_LEGACY_REFLECTEDACTIONNODE_CALL_OFFSET UNITYSDK_OFFSET(0x1EF5F540)
-#define FLOWCANVAS_NODES_LEGACY_REFLECTEDACTIONNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1EF5F560)
-#define FLOWCANVAS_NODES_LEGACY_REFLECTEDACTIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF5F670)
+#define FLOWCANVAS_NODES_LEGACY_REFLECTEDACTIONNODE_CALL_OFFSET UNITYSDK_OFFSET(0x1FE35470)
+#define FLOWCANVAS_NODES_LEGACY_REFLECTEDACTIONNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1FE35490)
+#define FLOWCANVAS_NODES_LEGACY_REFLECTEDACTIONNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE355A0)
 
 namespace FlowCanvas::Nodes::Legacy
 {
-	inline static constexpr unsigned int ReflectedActionNode_TypeDefinitionIndex = 29842;
+	inline static constexpr unsigned int ReflectedActionNode_TypeDefinitionIndex = 31502;
 
 	class ReflectedActionNode : public ::FlowCanvas::Nodes::Legacy::ReflectedMethodNode
 	{

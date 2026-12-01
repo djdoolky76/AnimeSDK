@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIABInLevelCampInfoWidgetController; }
 
-#define MOLEMOLE_UIABINLEVELGENERALWIDGETCONTROLLER___C__DISPLAYCLASS21_1__CTOR_OFFSET UNITYSDK_OFFSET(0x198E43F0)
-#define MOLEMOLE_UIABINLEVELGENERALWIDGETCONTROLLER___C__DISPLAYCLASS21_1__TOGGLECAMPINFO_B__0_OFFSET UNITYSDK_OFFSET(0x198E4400)
+#define MOLEMOLE_UIABINLEVELGENERALWIDGETCONTROLLER___C__DISPLAYCLASS21_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1B456A90)
+#define MOLEMOLE_UIABINLEVELGENERALWIDGETCONTROLLER___C__DISPLAYCLASS21_1__TOGGLECAMPINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1B456AA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIABInLevelGeneralWidgetController___c__DisplayClass21_1_TypeDefinitionIndex = 86030;
+	inline static constexpr unsigned int UIABInLevelGeneralWidgetController___c__DisplayClass21_1_TypeDefinitionIndex = 77595;
 
 	template <typename T>
 	class UIABInLevelGeneralWidgetController___c__DisplayClass21_1 : public ::System::Object

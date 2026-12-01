@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::UI
 {
-	inline static constexpr unsigned int UIPointerBehavior_TypeDefinitionIndex = 31835;
+	inline static constexpr unsigned int UIPointerBehavior_TypeDefinitionIndex = 32743;
 
 	enum class UIPointerBehavior : ::System::Int32
 	{

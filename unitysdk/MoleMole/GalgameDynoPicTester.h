@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define MOLEMOLE_GALGAMEDYNOPICTESTER_CHACFGGPGAB_OFFSET UNITYSDK_OFFSET(0x10D22470)
-#define MOLEMOLE_GALGAMEDYNOPICTESTER_KNFLBLIJENB_OFFSET UNITYSDK_OFFSET(0x10D22300)
-#define MOLEMOLE_GALGAMEDYNOPICTESTER__CTOR_OFFSET UNITYSDK_OFFSET(0x10D222B0)
+#define MOLEMOLE_GALGAMEDYNOPICTESTER_JNLFLMAMKIG_OFFSET UNITYSDK_OFFSET(0x12A9C710)
+#define MOLEMOLE_GALGAMEDYNOPICTESTER_OOPIPOIAGOF_OFFSET UNITYSDK_OFFSET(0x12A9C6C0)
+#define MOLEMOLE_GALGAMEDYNOPICTESTER__CTOR_OFFSET UNITYSDK_OFFSET(0x12A9C670)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GalgameDynoPicTester_TypeDefinitionIndex = 40777;
+	inline static constexpr unsigned int GalgameDynoPicTester_TypeDefinitionIndex = 84226;
 
 	class GalgameDynoPicTester : public ::UnityEngine::MonoBehaviour
 	{
@@ -19,14 +19,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAMEDYNOPICTESTER__CTOR_OFFSET))(this);
 		}
 
-		::UnityEngine::Color KNFLBLIJENB()
+		::System::Void OOPIPOIAGOF()
 		{
-			return ((::UnityEngine::Color(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAMEDYNOPICTESTER_KNFLBLIJENB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAMEDYNOPICTESTER_OOPIPOIAGOF_OFFSET))(this);
 		}
 
-		::System::Void CHACFGGPGAB()
+		::UnityEngine::Color JNLFLMAMKIG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAMEDYNOPICTESTER_CHACFGGPGAB_OFFSET))(this);
+			return ((::UnityEngine::Color(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GALGAMEDYNOPICTESTER_JNLFLMAMKIG_OFFSET))(this);
 		}
 	};
 }

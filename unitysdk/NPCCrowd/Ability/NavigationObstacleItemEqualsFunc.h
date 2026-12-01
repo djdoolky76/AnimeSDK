@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/NPCCrowd/Ability/NavigationObstacleItem.h"
 
-#define NPCCROWD_ABILITY_NAVIGATIONOBSTACLEITEMEQUALSFUNC_EQUALS_OFFSET UNITYSDK_OFFSET(0x597550)
+#define NPCCROWD_ABILITY_NAVIGATIONOBSTACLEITEMEQUALSFUNC_EQUALS_OFFSET UNITYSDK_OFFSET(0x59BC80)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NavigationObstacleItemEqualsFunc_TypeDefinitionIndex = 89513;
+	inline static constexpr unsigned int NavigationObstacleItemEqualsFunc_TypeDefinitionIndex = 73069;
 
 	struct alignas(4) NavigationObstacleItemEqualsFunc
 	{

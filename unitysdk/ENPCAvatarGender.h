@@ -1,26 +1,26 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ENPCAvatarGender_TypeDefinitionIndex = 38353;
+inline static constexpr unsigned int ENPCAvatarGender_TypeDefinitionIndex = 47024;
 
 enum class ENPCAvatarGender : ::System::Int32
 {
-	Cat = 6,
-	Lizard = 7,
-	Female = 1,
+	Crustaceans = 13,
 	Mongoose = 12,
+	Male = 2,
+	Furry = 4,
+	Device = 5,
+	Child = 3,
+	Fish = 16,
+	Cat = 6,
+	Mammals = 14,
+	Bird = 10,
+	Poultry = 11,
 	Dog = 8,
 	Aquatic = 17,
-	Device = 5,
-	Furry = 4,
-	Crustaceans = 13,
-	Mammals = 14,
 	Tortoise = 9,
+	Female = 1,
 	Bangboo = 15,
-	Poultry = 11,
+	Lizard = 7,
 	Undefine = 0,
-	Fish = 16,
-	Male = 2,
-	Bird = 10,
-	Child = 3,
 };

@@ -3,7 +3,7 @@
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int DoubleScreenShiftState_TypeDefinitionIndex = 63113;
+	inline static constexpr unsigned int DoubleScreenShiftState_TypeDefinitionIndex = 86132;
 
 	enum class DoubleScreenShiftState : ::System::Int32
 	{

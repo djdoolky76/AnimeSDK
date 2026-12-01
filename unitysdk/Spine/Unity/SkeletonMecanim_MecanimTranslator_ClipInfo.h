@@ -6,7 +6,7 @@ namespace Spine { class Animation; }
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SkeletonMecanim_MecanimTranslator_ClipInfo_TypeDefinitionIndex = 38143;
+	inline static constexpr unsigned int SkeletonMecanim_MecanimTranslator_ClipInfo_TypeDefinitionIndex = 39063;
 
 	struct alignas(8) SkeletonMecanim_MecanimTranslator_ClipInfo
 	{

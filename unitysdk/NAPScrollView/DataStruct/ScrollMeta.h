@@ -6,7 +6,7 @@ class MonoUITableScrollV2;
 
 namespace NAPScrollView::DataStruct
 {
-	inline static constexpr unsigned int ScrollMeta_TypeDefinitionIndex = 58469;
+	inline static constexpr unsigned int ScrollMeta_TypeDefinitionIndex = 58168;
 
 	struct alignas(8) ScrollMeta
 	{

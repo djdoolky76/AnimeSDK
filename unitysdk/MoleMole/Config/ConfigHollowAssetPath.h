@@ -7,12 +7,12 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWASSETPATH_GETASSETPATH_OFFSET UNITYSDK_OFFSET(0x121C0DF0)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWASSETPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x121C0EA0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWASSETPATH_GETASSETPATH_OFFSET UNITYSDK_OFFSET(0x1D1D64D0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWASSETPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1D6580)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowAssetPath_TypeDefinitionIndex = 87222;
+	inline static constexpr unsigned int ConfigHollowAssetPath_TypeDefinitionIndex = 90458;
 
 	class ConfigHollowAssetPath : public ::Foundation::MihoyoSerializedScriptableObject
 	{

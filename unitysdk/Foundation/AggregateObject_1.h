@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AggregateObject_1_TypeDefinitionIndex = 8856;
+	inline static constexpr unsigned int AggregateObject_1_TypeDefinitionIndex = 8849;
 
 	template <typename T>
 	class AggregateObject_1 : public ::System::Object

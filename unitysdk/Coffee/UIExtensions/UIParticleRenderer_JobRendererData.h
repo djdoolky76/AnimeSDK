@@ -11,7 +11,7 @@ namespace UnityEngine { class Transform; }
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticleRenderer_JobRendererData_TypeDefinitionIndex = 34418;
+	inline static constexpr unsigned int UIParticleRenderer_JobRendererData_TypeDefinitionIndex = 35326;
 
 	struct alignas(8) UIParticleRenderer_JobRendererData
 	{

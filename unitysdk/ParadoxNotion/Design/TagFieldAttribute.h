@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ParadoxNotion/Design/DrawerAttribute.h"
 
-#define PARADOXNOTION_DESIGN_TAGFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F304720)
+#define PARADOXNOTION_DESIGN_TAGFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x209EF360)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int TagFieldAttribute_TypeDefinitionIndex = 29532;
+	inline static constexpr unsigned int TagFieldAttribute_TypeDefinitionIndex = 30634;
 
 	class TagFieldAttribute : public ::ParadoxNotion::Design::DrawerAttribute
 	{

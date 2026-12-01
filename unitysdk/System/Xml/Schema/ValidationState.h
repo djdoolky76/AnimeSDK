@@ -12,7 +12,7 @@ namespace System::Xml::Schema { class BitSet; }
 namespace System::Xml::Schema { class ConstraintStruct; }
 namespace System::Xml::Schema { class SchemaElementDecl; }
 
-#define SYSTEM_XML_SCHEMA_VALIDATIONSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6F9490)
+#define SYSTEM_XML_SCHEMA_VALIDATIONSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE69BA0)
 
 namespace System::Xml::Schema
 {
@@ -21,25 +21,25 @@ namespace System::Xml::Schema
 	class ValidationState : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Xml::Schema::RangePositionInfo>* RunningPositions; // 0x10
+		::System::String* Namespace; // 0x10
 		::Il2CppArray<::System::Xml::Schema::BitSet*>* CurPos; // 0x18
 		::System::Xml::Schema::SchemaElementDecl* ElementDecl; // 0x20
-		::System::String* Namespace; // 0x28
-		::System::String* LocalName; // 0x30
-		::Il2CppArray<::System::Xml::Schema::ConstraintStruct*>* Constr; // 0x38
-		::System::Xml::Schema::SchemaElementDecl* ElementDeclBeforeXsi; // 0x40
-		::System::Xml::Schema::BitSet* AllElementsSet; // 0x48
+		::System::String* LocalName; // 0x28
+		::Il2CppArray<::System::Xml::Schema::ConstraintStruct*>* Constr; // 0x30
+		::System::Collections::Generic::List_1<::System::Xml::Schema::RangePositionInfo>* RunningPositions; // 0x38
+		::System::Xml::Schema::BitSet* AllElementsSet; // 0x40
+		::System::Xml::Schema::SchemaElementDecl* ElementDeclBeforeXsi; // 0x48
 		::System::Xml::Schema::StateUnion CurrentState; // 0x50
-		::System::Boolean HasMatched; // 0x54
-		::System::Boolean NeedValidateChildren; // 0x55
-		::System::Boolean IsNill; // 0x56
+		::System::Xml::Schema::XmlSchemaContentProcessing ProcessContents; // 0x54
+		::System::Boolean IsNill; // 0x58
+		::System::Boolean CheckRequiredAttribute; // 0x59
+		::System::Boolean ValidationSkipped; // 0x5A
+		::System::Boolean IsDefault; // 0x5B
+		::System::Boolean NeedValidateChildren; // 0x5C
+		::System::Boolean HasMatched; // 0x5D
+		::System::Boolean TooComplex; // 0x5E
 		::System::Byte _padding0[0x1];
-		::System::Xml::Schema::XmlSchemaValidity Validity; // 0x58
-		::System::Xml::Schema::XmlSchemaContentProcessing ProcessContents; // 0x5C
-		::System::Boolean CheckRequiredAttribute; // 0x60
-		::System::Boolean ValidationSkipped; // 0x61
-		::System::Boolean TooComplex; // 0x62
-		::System::Boolean IsDefault; // 0x63
+		::System::Xml::Schema::XmlSchemaValidity Validity; // 0x60
 
 		::System::Void _ctor()
 		{

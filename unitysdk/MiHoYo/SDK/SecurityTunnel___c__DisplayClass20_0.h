@@ -5,19 +5,19 @@
 
 namespace MiHoYo::SDK { class SecurityTunnel; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD4FEB0)
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS20_0__TRYCONNECT_B__0_OFFSET UNITYSDK_OFFSET(0x1FD4FEC0)
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS20_0__TRYCONNECT_B__1_OFFSET UNITYSDK_OFFSET(0x1FD4FF30)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2148FA40)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS20_0__TRYCONNECT_B__0_OFFSET UNITYSDK_OFFSET(0x2148FA50)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS20_0__TRYCONNECT_B__1_OFFSET UNITYSDK_OFFSET(0x2148FAC0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass20_0_TypeDefinitionIndex = 35441;
+	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass20_0_TypeDefinitionIndex = 36349;
 
 	class SecurityTunnel___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::SecurityTunnel_AuthInfo info; // 0x10
-		::Il2CppArray<::System::Object*>* addresses; // 0x50
+		::Il2CppArray<::System::Object*>* addresses; // 0x10
+		::MiHoYo::SDK::SecurityTunnel_AuthInfo info; // 0x18
 		::MiHoYo::SDK::SecurityTunnel* __4__this; // 0x58
 
 		::System::Void _ctor()

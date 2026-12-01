@@ -4,7 +4,7 @@
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int Utilities_TypeDefinitionIndex = 30251;
+	inline static constexpr unsigned int Utilities_TypeDefinitionIndex = 31176;
 
 	class Utilities : public ::System::Object
 	{

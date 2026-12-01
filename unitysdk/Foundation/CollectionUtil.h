@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int CollectionUtil_TypeDefinitionIndex = 7994;
+	inline static constexpr unsigned int CollectionUtil_TypeDefinitionIndex = 8131;
 
 	class CollectionUtil : public ::System::Object
 	{

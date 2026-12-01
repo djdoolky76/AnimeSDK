@@ -63,7 +63,7 @@
 
 namespace System { class String; }
 
-#define _PRIVATEIMPLEMENTATIONDETAILS__COMPUTESTRINGHASH_OFFSET UNITYSDK_OFFSET(0x1D75D410)
+#define _PRIVATEIMPLEMENTATIONDETAILS__COMPUTESTRINGHASH_OFFSET UNITYSDK_OFFSET(0x1EE01D50)
 
 inline static constexpr unsigned int _PrivateImplementationDetails__TypeDefinitionIndex = 1567;
 

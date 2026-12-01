@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Windows::WebCam
 {
-	inline static constexpr unsigned int VideoCapture_VideoCaptureResult_TypeDefinitionIndex = 5480;
+	inline static constexpr unsigned int VideoCapture_VideoCaptureResult_TypeDefinitionIndex = 5483;
 
 	struct alignas(4) VideoCapture_VideoCaptureResult
 	{

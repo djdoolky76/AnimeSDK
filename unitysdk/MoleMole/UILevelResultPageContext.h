@@ -1,45 +1,46 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/MEKMOALBGAL.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
-#include "unitysdk/OJHHBGPMJAK.h"
 
-class AEPIGACPJDL;
-class EHKBIMEMOCP;
-class GDCLGFPAMDH;
-class JFFIPPCGFPF;
+class DJIBBKGJAGB;
+class FMPDNNGPLMH;
+class MFNLKNJGLHC;
+class MKMBJKEKEHD;
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
-template <typename T1, typename T2> class ELKFEFPPPFL_2;
+template <typename T1, typename T2> class KCIJJHEEDEC_2;
 
-#define MOLEMOLE_UILEVELRESULTPAGECONTEXT_ISADDITIONAUPITEM_OFFSET UNITYSDK_OFFSET(0x17F88500)
-#define MOLEMOLE_UILEVELRESULTPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17F88560)
+#define MOLEMOLE_UILEVELRESULTPAGECONTEXT_ISADDITIONAUPITEM_OFFSET UNITYSDK_OFFSET(0x1BD4AF90)
+#define MOLEMOLE_UILEVELRESULTPAGECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD4AFF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UILevelResultPageContext_TypeDefinitionIndex = 76092;
+	inline static constexpr unsigned int UILevelResultPageContext_TypeDefinitionIndex = 67464;
 
 	class UILevelResultPageContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action* OnExitBattleAction; // 0x28
-		::System::Action* OnContinueAction; // 0x30
-		::ELKFEFPPPFL_2<::System::UInt32, ::EHKBIMEMOCP*>* RawRewardItemReasonMap; // 0x38
-		::System::Action* OnFairyBtnAction; // 0x40
-		::GDCLGFPAMDH* dungeonDoneRet; // 0x48
-		::System::Action* OnRestartBattleAction; // 0x50
-		::System::Collections::Generic::HashSet_1<::System::Int32>* additionalUpItemSet; // 0x58
-		::System::Action* OnStartFadeInFinsh; // 0x60
-		::System::Collections::Generic::IDictionary_2<::System::UInt32, ::AEPIGACPJDL*>* FightRewards; // 0x68
-		::ELKFEFPPPFL_2<::System::UInt32, ::JFFIPPCGFPF*>* RawRewardReasonItemMap; // 0x70
-		::System::Boolean Procedure; // 0x78
-		::System::Boolean IsOvernight; // 0x79
-		::System::Byte _padding0[0x2];
-		::OJHHBGPMJAK ShowType; // 0x7C
-		::System::Single delayExitTime; // 0x80
-		::System::Boolean isWin; // 0x84
-		::System::Boolean canRevive; // 0x85
-		::System::Boolean enableDelayExit; // 0x86
+		::DJIBBKGJAGB* dungeonDoneRet; // 0x28
+		::System::Action* OnRestartBattleAction; // 0x30
+		::System::Action* OnStartFadeInFinsh; // 0x38
+		::System::Action* OnExitBattleAction; // 0x40
+		::System::Action* OnFairyBtnAction; // 0x48
+		::System::Collections::Generic::IDictionary_2<::System::UInt32, ::MKMBJKEKEHD*>* FightRewards; // 0x50
+		::KCIJJHEEDEC_2<::System::UInt32, ::MFNLKNJGLHC*>* RawRewardItemReasonMap; // 0x58
+		::KCIJJHEEDEC_2<::System::UInt32, ::FMPDNNGPLMH*>* RawRewardReasonItemMap; // 0x60
+		::System::Collections::Generic::HashSet_1<::System::Int32>* additionalUpItemSet; // 0x68
+		::System::Action* OnContinueAction; // 0x70
+		::System::Boolean isWin; // 0x78
+		::System::Boolean canRevive; // 0x79
+		::System::Boolean IsOvernight; // 0x7A
+		::System::Byte _padding0[0x1];
+		::MEKMOALBGAL ShowType; // 0x7C
+		::System::Boolean enableDelayExit; // 0x80
+		::System::Boolean Procedure; // 0x81
+		::System::Byte _padding1[0x2];
+		::System::Single delayExitTime; // 0x84
 
 		::System::Void _ctor()
 		{

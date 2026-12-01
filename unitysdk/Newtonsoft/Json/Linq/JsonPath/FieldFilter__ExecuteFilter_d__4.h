@@ -11,37 +11,37 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
 
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1FC09940)
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_NEWTONSOFT_JSON_LINQ_JTOKEN__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1FC0A180)
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_NEWTONSOFT_JSON_LINQ_JTOKEN__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1FC0A110)
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1FC0A370)
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1FC0A170)
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1FC0A120)
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1FC09570)
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC09490)
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4___M__FINALLY1_OFFSET UNITYSDK_OFFSET(0x1FC09860)
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4___M__FINALLY2_OFFSET UNITYSDK_OFFSET(0x1FC09780)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x2134CD60)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_NEWTONSOFT_JSON_LINQ_JTOKEN__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x2134D5A0)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_NEWTONSOFT_JSON_LINQ_JTOKEN__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x2134D530)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x2134D790)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x2134D590)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x2134D540)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x2134C990)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4__CTOR_OFFSET UNITYSDK_OFFSET(0x2134C8B0)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4___M__FINALLY1_OFFSET UNITYSDK_OFFSET(0x2134CC80)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_FIELDFILTER__EXECUTEFILTER_D__4___M__FINALLY2_OFFSET UNITYSDK_OFFSET(0x2134CBA0)
 
 namespace Newtonsoft::Json::Linq::JsonPath
 {
-	inline static constexpr unsigned int FieldFilter__ExecuteFilter_d__4_TypeDefinitionIndex = 7216;
+	inline static constexpr unsigned int FieldFilter__ExecuteFilter_d__4_TypeDefinitionIndex = 7221;
 
 	template <typename T1, typename T2, typename T3, typename T4>
 	class FieldFilter__ExecuteFilter_d__4 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* current; // 0x10
-		::Newtonsoft::Json::Linq::JToken* __2__current; // 0x18
-		::Newtonsoft::Json::Linq::JsonPath::FieldFilter* __4__this; // 0x20
-		::System::Collections::Generic::IEnumerator_1<::System::Collections::Generic::KeyValuePair_2<::System::String*, ::Newtonsoft::Json::Linq::JToken*>>* __7__wrap2; // 0x28
-		::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* __3__current; // 0x30
-		::System::Collections::Generic::IEnumerator_1<::Newtonsoft::Json::Linq::JToken*>* __7__wrap1; // 0x38
+		::Newtonsoft::Json::Linq::JToken* _t_5__2; // 0x10
+		::Newtonsoft::Json::Linq::JsonPath::FieldFilter* __4__this; // 0x18
+		::System::Collections::Generic::IEnumerator_1<::System::Collections::Generic::KeyValuePair_2<::System::String*, ::Newtonsoft::Json::Linq::JToken*>>* __7__wrap2; // 0x20
+		::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* current; // 0x28
+		::System::Collections::Generic::IEnumerator_1<::Newtonsoft::Json::Linq::JToken*>* __7__wrap1; // 0x30
+		::Newtonsoft::Json::Linq::JToken* __2__current; // 0x38
 		::Newtonsoft::Json::Linq::JObject* _o_5__1; // 0x40
-		::Newtonsoft::Json::Linq::JToken* _t_5__2; // 0x48
-		::System::Boolean __3__errorWhenNoMatch; // 0x50
-		::System::Boolean errorWhenNoMatch; // 0x51
+		::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* __3__current; // 0x48
+		::System::Int32 __1__state; // 0x50
+		::System::Boolean __3__errorWhenNoMatch; // 0x54
+		::System::Boolean errorWhenNoMatch; // 0x55
 		::System::Byte _padding0[0x2];
-		::System::Int32 __1__state; // 0x54
 		::System::Int32 __l__initialThreadId; // 0x58
 
 		::System::Void _ctor(::System::Int32 __1__state)

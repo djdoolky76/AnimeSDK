@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Experimental::Rendering::Universal::LibTessDotNet
 {
-	inline static constexpr unsigned int Dict_1_Node_TypeDefinitionIndex = 26765;
+	inline static constexpr unsigned int Dict_1_Node_TypeDefinitionIndex = 27866;
 
 	template <typename T>
 	class Dict_1_Node : public ::System::Object

@@ -3,11 +3,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MOLEMOLE_PINBALLSUBSYSTEM_EXTERNALMOVEINTENT_GET_CANAPPLY_OFFSET UNITYSDK_OFFSET(0x7241B0)
+#define MOLEMOLE_PINBALLSUBSYSTEM_EXTERNALMOVEINTENT_GET_CANAPPLY_OFFSET UNITYSDK_OFFSET(0x7D5300)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem_ExternalMoveIntent_TypeDefinitionIndex = 56741;
+	inline static constexpr unsigned int PinballSubsystem_ExternalMoveIntent_TypeDefinitionIndex = 69702;
 
 	struct alignas(4) PinballSubsystem_ExternalMoveIntent
 	{

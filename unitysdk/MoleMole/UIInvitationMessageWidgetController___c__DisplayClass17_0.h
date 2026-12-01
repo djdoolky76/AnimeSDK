@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class OAEFGCLEHHO;
+class CAJPOMFEFDH;
 namespace MoleMole { class UIInvitationMessageWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIINVITATIONMESSAGEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x187EE1B0)
-#define MOLEMOLE_UIINVITATIONMESSAGEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__ONCLICKTRUSTBTN_B__0_OFFSET UNITYSDK_OFFSET(0x187EE1C0)
-#define MOLEMOLE_UIINVITATIONMESSAGEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__ONCLICKTRUSTBTN_B__1_OFFSET UNITYSDK_OFFSET(0x187EE260)
+#define MOLEMOLE_UIINVITATIONMESSAGEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A6338A0)
+#define MOLEMOLE_UIINVITATIONMESSAGEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__ONCLICKTRUSTBTN_B__0_OFFSET UNITYSDK_OFFSET(0x1A6338B0)
+#define MOLEMOLE_UIINVITATIONMESSAGEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__ONCLICKTRUSTBTN_B__1_OFFSET UNITYSDK_OFFSET(0x1A633950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInvitationMessageWidgetController___c__DisplayClass17_0_TypeDefinitionIndex = 44696;
+	inline static constexpr unsigned int UIInvitationMessageWidgetController___c__DisplayClass17_0_TypeDefinitionIndex = 81106;
 
 	class UIInvitationMessageWidgetController___c__DisplayClass17_0 : public ::System::Object
 	{
@@ -26,9 +26,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINVITATIONMESSAGEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _OnClickTrustBtn_b__0(::OAEFGCLEHHO* msg)
+		::System::Void _OnClickTrustBtn_b__0(::CAJPOMFEFDH* msg)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAEFGCLEHHO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINVITATIONMESSAGEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__ONCLICKTRUSTBTN_B__0_OFFSET))(this, msg);
+			return ((::System::Void(*)(::PVOID, ::CAJPOMFEFDH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIINVITATIONMESSAGEWIDGETCONTROLLER___C__DISPLAYCLASS17_0__ONCLICKTRUSTBTN_B__0_OFFSET))(this, msg);
 		}
 
 		::System::Void _OnClickTrustBtn_b__1()

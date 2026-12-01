@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/AssetPath.h"
 
-#define NPCCROWD_NPCSOFTAVATARPATH__CTOR_1_OFFSET UNITYSDK_OFFSET(0x15F492C0)
-#define NPCCROWD_NPCSOFTAVATARPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x15F492A0)
+#define NPCCROWD_NPCSOFTAVATARPATH__CTOR_1_OFFSET UNITYSDK_OFFSET(0x11F6C350)
+#define NPCCROWD_NPCSOFTAVATARPATH__CTOR_OFFSET UNITYSDK_OFFSET(0x11F6C330)
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSoftAvatarPath_TypeDefinitionIndex = 87839;
+	inline static constexpr unsigned int NPCSoftAvatarPath_TypeDefinitionIndex = 96051;
 
 	class NPCSoftAvatarPath
 	{

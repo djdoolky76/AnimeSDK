@@ -7,13 +7,13 @@
 #include "unitysdk/Unity/Collections/NativeSlice_1.h"
 #include "unitysdk/UnityEngine/Animations/AnimatorControllerPlayable.h"
 
-#define NPCCROWD_ANIMATION_INSTANCEEXTENSION_SET_1_OFFSET UNITYSDK_OFFSET(0xEE9CF40)
-#define NPCCROWD_ANIMATION_INSTANCEEXTENSION_SET_2_OFFSET UNITYSDK_OFFSET(0xEE9CFA0)
-#define NPCCROWD_ANIMATION_INSTANCEEXTENSION_SET_OFFSET UNITYSDK_OFFSET(0xEE9CEE0)
+#define NPCCROWD_ANIMATION_INSTANCEEXTENSION_SET_1_OFFSET UNITYSDK_OFFSET(0x150054B0)
+#define NPCCROWD_ANIMATION_INSTANCEEXTENSION_SET_2_OFFSET UNITYSDK_OFFSET(0x15005510)
+#define NPCCROWD_ANIMATION_INSTANCEEXTENSION_SET_OFFSET UNITYSDK_OFFSET(0x15005450)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int InstanceExtension_TypeDefinitionIndex = 51250;
+	inline static constexpr unsigned int InstanceExtension_TypeDefinitionIndex = 52090;
 
 	class InstanceExtension : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UILinearTransition_RampDirection_TypeDefinitionIndex = 77278;
+	inline static constexpr unsigned int UILinearTransition_RampDirection_TypeDefinitionIndex = 89001;
 
 	enum class UILinearTransition_RampDirection : ::System::Int32
 	{
-		V = 1,
 		U = 0,
+		V = 1,
 	};
 }

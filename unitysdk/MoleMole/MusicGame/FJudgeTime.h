@@ -4,7 +4,7 @@
 
 namespace MoleMole::MusicGame
 {
-	inline static constexpr unsigned int FJudgeTime_TypeDefinitionIndex = 60364;
+	inline static constexpr unsigned int FJudgeTime_TypeDefinitionIndex = 89780;
 
 	struct alignas(4) FJudgeTime
 	{

@@ -9,11 +9,11 @@ namespace System::Xml::Schema { class XmlSchemaGroupBase; }
 namespace System::Xml::Schema { class XmlSchemaObject; }
 namespace System::Xml::Schema { class XmlSchemaParticle; }
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUP_CLONE_1_OFFSET UNITYSDK_OFFSET(0x1F5224D0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUP_CLONE_OFFSET UNITYSDK_OFFSET(0x1F5224C0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUP_GET_NAMEATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1F5224A0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUP_SET_NAMEATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1F5224B0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5226C0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUP_CLONE_1_OFFSET UNITYSDK_OFFSET(0x20C25D80)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUP_CLONE_OFFSET UNITYSDK_OFFSET(0x20C25D70)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUP_GET_NAMEATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x20C25D50)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUP_SET_NAMEATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x20C25D60)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x20C25F70)
 
 namespace System::Xml::Schema
 {
@@ -22,11 +22,11 @@ namespace System::Xml::Schema
 	class XmlSchemaGroup : public ::System::Xml::Schema::XmlSchemaAnnotated
 	{
 	public:
-		::System::Xml::XmlQualifiedName* qname; // 0x50
-		::System::String* name; // 0x58
+		::System::Xml::Schema::XmlSchemaParticle* canonicalParticle; // 0x50
+		::System::Xml::Schema::XmlSchemaGroupBase* particle; // 0x58
 		::System::Xml::Schema::XmlSchemaGroup* redefined; // 0x60
-		::System::Xml::Schema::XmlSchemaGroupBase* particle; // 0x68
-		::System::Xml::Schema::XmlSchemaParticle* canonicalParticle; // 0x70
+		::System::String* name; // 0x68
+		::System::Xml::XmlQualifiedName* qname; // 0x70
 		::System::Int32 selfReferenceCount; // 0x78
 
 		::System::Void _ctor()

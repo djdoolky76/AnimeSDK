@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_UTILS_STRETCHDATATABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x170DD500)
+#define MOLEMOLE_UTILS_STRETCHDATATABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x193AA240)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int StretchDataTable_TypeDefinitionIndex = 56292;
+	inline static constexpr unsigned int StretchDataTable_TypeDefinitionIndex = 79135;
 
 	class StretchDataTable
 	{

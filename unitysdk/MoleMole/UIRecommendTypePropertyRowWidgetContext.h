@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class EMONNCFEDAO;
-class IKFBCIGNNEP;
+class DDHECDLKNIB;
+class PHEMCEAOMEL;
 namespace MoleMole { template <typename T> class UIRoleEquipRecommendPopContext_1; }
 
-#define MOLEMOLE_UIRECOMMENDTYPEPROPERTYROWWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x168EC510)
+#define MOLEMOLE_UIRECOMMENDTYPEPROPERTYROWWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A054950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRecommendTypePropertyRowWidgetContext_TypeDefinitionIndex = 76533;
+	inline static constexpr unsigned int UIRecommendTypePropertyRowWidgetContext_TypeDefinitionIndex = 76531;
 
 	class UIRecommendTypePropertyRowWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::MoleMole::UIRoleEquipRecommendPopContext_1<::EMONNCFEDAO*>* RoleEquipRecommendPopContext; // 0x28
-		::IKFBCIGNNEP* avatarRecommendPropertyData; // 0x30
+		::PHEMCEAOMEL* avatarRecommendPropertyData; // 0x28
+		::MoleMole::UIRoleEquipRecommendPopContext_1<::DDHECDLKNIB*>* RoleEquipRecommendPopContext; // 0x30
 		::System::Boolean isConfigData; // 0x38
 
 		::System::Void _ctor()

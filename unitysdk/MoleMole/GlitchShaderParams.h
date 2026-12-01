@@ -7,25 +7,25 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_GLITCHSHADERPARAMS_AJIMPCPMAHH_OFFSET UNITYSDK_OFFSET(0x14AED390)
-#define MOLEMOLE_GLITCHSHADERPARAMS_AWAKE_OFFSET UNITYSDK_OFFSET(0x14AED340)
-#define MOLEMOLE_GLITCHSHADERPARAMS_KEDEPOMAEMI_OFFSET UNITYSDK_OFFSET(0x14AED4F0)
-#define MOLEMOLE_GLITCHSHADERPARAMS_UPDATE_OFFSET UNITYSDK_OFFSET(0x14AED620)
-#define MOLEMOLE_GLITCHSHADERPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x14AED670)
+#define MOLEMOLE_GLITCHSHADERPARAMS_AWAKE_OFFSET UNITYSDK_OFFSET(0x13D15EE0)
+#define MOLEMOLE_GLITCHSHADERPARAMS_CHMCHMFCNHF_OFFSET UNITYSDK_OFFSET(0x13D16090)
+#define MOLEMOLE_GLITCHSHADERPARAMS_IFJEAGPAPNH_OFFSET UNITYSDK_OFFSET(0x13D15F30)
+#define MOLEMOLE_GLITCHSHADERPARAMS_UPDATE_OFFSET UNITYSDK_OFFSET(0x13D161C0)
+#define MOLEMOLE_GLITCHSHADERPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x13D16210)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GlitchShaderParams_TypeDefinitionIndex = 72035;
+	inline static constexpr unsigned int GlitchShaderParams_TypeDefinitionIndex = 55521;
 
 	class GlitchShaderParams : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::System::Int32 IPEMEIMPFFH; // 0x18
-		::UnityEngine::Vector4 POOIOKJFMFI; // 0x1C
+		::System::Int32 CCIEAIDBPBJ; // 0x18
+		::UnityEngine::Vector4 NKKNNPAIHPO; // 0x1C
 		::System::Byte _padding0[0x4];
-		::UnityEngine::Renderer* KAPAGFKJMIJ; // 0x30
-		::UnityEngine::Transform* CNGFOPNJNLG; // 0x38
-		::UnityEngine::MaterialPropertyBlock* BEGMMDCKLHH; // 0x40
+		::UnityEngine::Renderer* HLAIMLFBOAD; // 0x30
+		::UnityEngine::Transform* KGFNALCOMNN; // 0x38
+		::UnityEngine::MaterialPropertyBlock* DJAGBMGHIDL; // 0x40
 
 		::System::Void _ctor()
 		{
@@ -42,14 +42,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GLITCHSHADERPARAMS_UPDATE_OFFSET))(this);
 		}
 
-		::System::Void KEDEPOMAEMI()
+		::System::Void CHMCHMFCNHF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GLITCHSHADERPARAMS_KEDEPOMAEMI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GLITCHSHADERPARAMS_CHMCHMFCNHF_OFFSET))(this);
 		}
 
-		::System::Void AJIMPCPMAHH()
+		::System::Void IFJEAGPAPNH()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GLITCHSHADERPARAMS_AJIMPCPMAHH_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_GLITCHSHADERPARAMS_IFJEAGPAPNH_OFFSET))(this);
 		}
 	};
 }

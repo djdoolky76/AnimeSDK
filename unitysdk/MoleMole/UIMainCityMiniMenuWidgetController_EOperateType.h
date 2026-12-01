@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMiniMenuWidgetController_EOperateType_TypeDefinitionIndex = 68968;
+	inline static constexpr unsigned int UIMainCityMiniMenuWidgetController_EOperateType_TypeDefinitionIndex = 42198;
 
 	enum class UIMainCityMiniMenuWidgetController_EOperateType : ::System::Int32
 	{
-		ClickBtn = 0,
 		ClickFolder = 1,
+		ClickBtn = 0,
 	};
 }

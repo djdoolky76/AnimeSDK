@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityWaterRewardWidgetController_ERewardType_TypeDefinitionIndex = 72668;
+	inline static constexpr unsigned int UIActivityWaterRewardWidgetController_ERewardType_TypeDefinitionIndex = 93562;
 
 	enum class UIActivityWaterRewardWidgetController_ERewardType : ::System::Int32
 	{
-		Accessory = 1,
 		Item = 0,
 		Skin = 2,
+		Accessory = 1,
 	};
 }

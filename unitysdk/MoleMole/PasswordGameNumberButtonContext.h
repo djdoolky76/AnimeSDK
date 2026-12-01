@@ -3,20 +3,20 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class EMJFNIIAPEA;
+class BJGOJABMKDG;
 
-#define MOLEMOLE_PASSWORDGAMENUMBERBUTTONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A712EC0)
+#define MOLEMOLE_PASSWORDGAMENUMBERBUTTONCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1347ED00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PasswordGameNumberButtonContext_TypeDefinitionIndex = 85399;
+	inline static constexpr unsigned int PasswordGameNumberButtonContext_TypeDefinitionIndex = 41478;
 
 	class PasswordGameNumberButtonContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::Foundation::AssetPath NumImageKey; // 0x28
-		::Foundation::AssetPath NumTextImageKey; // 0x38
-		::EMJFNIIAPEA* UIModel; // 0x48
+		::Foundation::AssetPath NumTextImageKey; // 0x28
+		::BJGOJABMKDG* UIModel; // 0x38
+		::Foundation::AssetPath NumImageKey; // 0x40
 		::System::Boolean IsLocked; // 0x50
 		::System::Byte _padding0[0x1];
 		::System::Char Input; // 0x52

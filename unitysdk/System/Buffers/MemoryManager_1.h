@@ -4,7 +4,7 @@
 
 namespace System::Buffers
 {
-	inline static constexpr unsigned int MemoryManager_1_TypeDefinitionIndex = 6595;
+	inline static constexpr unsigned int MemoryManager_1_TypeDefinitionIndex = 6598;
 
 	template <typename T>
 	class MemoryManager_1 : public ::System::Object

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/SubsystemBase.h"
 
-#define MOLEMOLE_GAMESUBSYSTEMBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x10425E30)
+#define MOLEMOLE_GAMESUBSYSTEMBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1185F790)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GameSubsystemBase_TypeDefinitionIndex = 48419;
+	inline static constexpr unsigned int GameSubsystemBase_TypeDefinitionIndex = 59498;
 
 	class GameSubsystemBase : public ::MoleMole::SubsystemBase
 	{

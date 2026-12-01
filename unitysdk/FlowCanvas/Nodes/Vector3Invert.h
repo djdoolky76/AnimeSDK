@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_VECTOR3INVERT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EF17860)
-#define FLOWCANVAS_NODES_VECTOR3INVERT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF17890)
+#define FLOWCANVAS_NODES_VECTOR3INVERT_INVOKE_OFFSET UNITYSDK_OFFSET(0x205F1910)
+#define FLOWCANVAS_NODES_VECTOR3INVERT__CTOR_OFFSET UNITYSDK_OFFSET(0x205F1940)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int Vector3Invert_TypeDefinitionIndex = 29564;
+	inline static constexpr unsigned int Vector3Invert_TypeDefinitionIndex = 31306;
 
 	class Vector3Invert
 	{

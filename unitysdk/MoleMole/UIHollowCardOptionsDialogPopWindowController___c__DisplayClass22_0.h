@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class LHGBGMHHEKD;
+class EPFPCBPGLHO;
 namespace MoleMole { class UIHollowCardOptionsDialogPopWindowController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIHOLLOWCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17C33F90)
-#define MOLEMOLE_UIHOLLOWCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS22_0__INITBANGBOOOBJ_B__0_OFFSET UNITYSDK_OFFSET(0x17C33FA0)
-#define MOLEMOLE_UIHOLLOWCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS22_0__INITBANGBOOOBJ_B__1_OFFSET UNITYSDK_OFFSET(0x17C34090)
+#define MOLEMOLE_UIHOLLOWCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS22_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1880F860)
+#define MOLEMOLE_UIHOLLOWCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS22_0__INITBANGBOOOBJ_B__0_OFFSET UNITYSDK_OFFSET(0x1880F870)
+#define MOLEMOLE_UIHOLLOWCARDOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS22_0__INITBANGBOOOBJ_B__1_OFFSET UNITYSDK_OFFSET(0x1880F960)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCardOptionsDialogPopWindowController___c__DisplayClass22_0_TypeDefinitionIndex = 70962;
+	inline static constexpr unsigned int UIHollowCardOptionsDialogPopWindowController___c__DisplayClass22_0_TypeDefinitionIndex = 82395;
 
 	class UIHollowCardOptionsDialogPopWindowController___c__DisplayClass22_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIHollowCardOptionsDialogPopWindowController* __4__this; // 0x10
-		::LHGBGMHHEKD* choice; // 0x18
-		::System::Action* __9__1; // 0x20
+		::System::Action* __9__1; // 0x18
+		::EPFPCBPGLHO* choice; // 0x20
 		::System::Int32 choiceIndex; // 0x28
 
 		::System::Void _ctor()

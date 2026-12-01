@@ -5,24 +5,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UISTRATEGYGUIDEGETITEMROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x14CD3CD0)
-#define MOLEMOLE_UISTRATEGYGUIDEGETITEMROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x14CD3D10)
-#define MOLEMOLE_UISTRATEGYGUIDEGETITEMROWWIDGETCONTROLLER___C__ONSPECIALTRAININGGETBTNCLICK_B__14_1_OFFSET UNITYSDK_OFFSET(0x14CD3D20)
+#define MOLEMOLE_UISTRATEGYGUIDEGETITEMROWWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1582C320)
+#define MOLEMOLE_UISTRATEGYGUIDEGETITEMROWWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1582C360)
+#define MOLEMOLE_UISTRATEGYGUIDEGETITEMROWWIDGETCONTROLLER___C__ONSPECIALTRAININGGETBTNCLICK_B__14_1_OFFSET UNITYSDK_OFFSET(0x1582C370)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuideGetItemRowWidgetController___c_TypeDefinitionIndex = 76241;
+	inline static constexpr unsigned int UIStrategyGuideGetItemRowWidgetController___c_TypeDefinitionIndex = 52724;
 
 	class UIStrategyGuideGetItemRowWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Int32, ::System::String*>** StaticGet___9__14_1()
 		{
-			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIStrategyGuideGetItemRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x39120);
+			return (::System::Func_2<::System::Int32, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIStrategyGuideGetItemRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3C2D0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIStrategyGuideGetItemRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x39128);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIStrategyGuideGetItemRowWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3C2D8);
 		}
 
 		static ::System::Void _cctor()

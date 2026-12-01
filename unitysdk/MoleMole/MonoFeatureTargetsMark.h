@@ -7,23 +7,23 @@ namespace MoleMole { class ConfigFeatureTarget; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOFEATURETARGETSMARK_EMPTY_OFFSET UNITYSDK_OFFSET(0x14AFEF40)
-#define MOLEMOLE_MONOFEATURETARGETSMARK_GETCOMPONENTSAFELY_OFFSET UNITYSDK_OFFSET(0x14AFF050)
-#define MOLEMOLE_MONOFEATURETARGETSMARK_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x14AFF290)
-#define MOLEMOLE_MONOFEATURETARGETSMARK_ONENABLE_OFFSET UNITYSDK_OFFSET(0x14AFF180)
-#define MOLEMOLE_MONOFEATURETARGETSMARK__CCTOR_OFFSET UNITYSDK_OFFSET(0x14AFF550)
-#define MOLEMOLE_MONOFEATURETARGETSMARK__CTOR_OFFSET UNITYSDK_OFFSET(0x14AFF410)
+#define MOLEMOLE_MONOFEATURETARGETSMARK_EMPTY_OFFSET UNITYSDK_OFFSET(0x13D24730)
+#define MOLEMOLE_MONOFEATURETARGETSMARK_GETCOMPONENTSAFELY_OFFSET UNITYSDK_OFFSET(0x13D24840)
+#define MOLEMOLE_MONOFEATURETARGETSMARK_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x13D24A80)
+#define MOLEMOLE_MONOFEATURETARGETSMARK_ONENABLE_OFFSET UNITYSDK_OFFSET(0x13D24970)
+#define MOLEMOLE_MONOFEATURETARGETSMARK__CCTOR_OFFSET UNITYSDK_OFFSET(0x13D24D40)
+#define MOLEMOLE_MONOFEATURETARGETSMARK__CTOR_OFFSET UNITYSDK_OFFSET(0x13D24C00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoFeatureTargetsMark_TypeDefinitionIndex = 67552;
+	inline static constexpr unsigned int MonoFeatureTargetsMark_TypeDefinitionIndex = 83770;
 
 	class MonoFeatureTargetsMark : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoFeatureTargetsMark*>** StaticGet_LHMIMIPOKDC()
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoFeatureTargetsMark*>** StaticGet_LHHAIGEKLEO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoFeatureTargetsMark*>**)Il2CppClass::FromTypeDefinitionIndex(MonoFeatureTargetsMark_TypeDefinitionIndex)->GetStaticField(0x487D0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::MonoFeatureTargetsMark*>**)Il2CppClass::FromTypeDefinitionIndex(MonoFeatureTargetsMark_TypeDefinitionIndex)->GetStaticField(0x46FA0);
 		}
 		::System::Boolean IsAutoDisableRootTarget; // 0x18
 		::System::Byte _padding0[0x7];
@@ -45,9 +45,9 @@ namespace MoleMole
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_MONOFEATURETARGETSMARK_EMPTY_OFFSET))();
 		}
 
-		static ::MoleMole::MonoFeatureTargetsMark* GetComponentSafely(::System::Int32 HLJEFIIDMFA)
+		static ::MoleMole::MonoFeatureTargetsMark* GetComponentSafely(::System::Int32 EODNLNKHOHF)
 		{
-			return ((::MoleMole::MonoFeatureTargetsMark*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOFEATURETARGETSMARK_GETCOMPONENTSAFELY_OFFSET))(HLJEFIIDMFA);
+			return ((::MoleMole::MonoFeatureTargetsMark*(*)(::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOFEATURETARGETSMARK_GETCOMPONENTSAFELY_OFFSET))(EODNLNKHOHF);
 		}
 
 		::System::Void OnEnable()

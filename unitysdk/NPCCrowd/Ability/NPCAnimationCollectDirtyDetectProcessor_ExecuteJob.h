@@ -13,11 +13,11 @@
 
 namespace System { class Object; }
 
-#define NPCCROWD_ABILITY_NPCANIMATIONCOLLECTDIRTYDETECTPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x5974E0)
+#define NPCCROWD_ABILITY_NPCANIMATIONCOLLECTDIRTYDETECTPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x59BC10)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAnimationCollectDirtyDetectProcessor_ExecuteJob_TypeDefinitionIndex = 69358;
+	inline static constexpr unsigned int NPCAnimationCollectDirtyDetectProcessor_ExecuteJob_TypeDefinitionIndex = 44225;
 
 	struct alignas(8) NPCAnimationCollectDirtyDetectProcessor_ExecuteJob
 	{

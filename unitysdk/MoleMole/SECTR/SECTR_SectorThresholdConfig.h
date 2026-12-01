@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_SECTR_SECTR_SECTORTHRESHOLDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13A05610)
+#define MOLEMOLE_SECTR_SECTR_SECTORTHRESHOLDCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17275860)
 
 namespace MoleMole::SECTR
 {
-	inline static constexpr unsigned int SECTR_SectorThresholdConfig_TypeDefinitionIndex = 81665;
+	inline static constexpr unsigned int SECTR_SectorThresholdConfig_TypeDefinitionIndex = 49581;
 
 	class SECTR_SectorThresholdConfig : public ::System::Object
 	{

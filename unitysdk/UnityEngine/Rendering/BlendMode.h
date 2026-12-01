@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int BlendMode_TypeDefinitionIndex = 6174;
+	inline static constexpr unsigned int BlendMode_TypeDefinitionIndex = 6177;
 
 	enum class BlendMode : ::System::Int32
 	{

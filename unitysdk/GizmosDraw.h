@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define GIZMOSDRAW_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1D6E84C0)
-#define GIZMOSDRAW_SELECTPARENT_OFFSET UNITYSDK_OFFSET(0x1D6E8480)
-#define GIZMOSDRAW__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6E8590)
+#define GIZMOSDRAW_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1EBD0730)
+#define GIZMOSDRAW_SELECTPARENT_OFFSET UNITYSDK_OFFSET(0x1EBD06F0)
+#define GIZMOSDRAW__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD0800)
 
-inline static constexpr unsigned int GizmosDraw_TypeDefinitionIndex = 26926;
+inline static constexpr unsigned int GizmosDraw_TypeDefinitionIndex = 27748;
 
 class GizmosDraw : public ::UnityEngine::MonoBehaviour
 {

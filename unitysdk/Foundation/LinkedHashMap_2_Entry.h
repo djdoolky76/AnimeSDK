@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int LinkedHashMap_2_Entry_TypeDefinitionIndex = 8236;
+	inline static constexpr unsigned int LinkedHashMap_2_Entry_TypeDefinitionIndex = 8202;
 
 	template <typename T1, typename T2>
 	struct alignas(8) LinkedHashMap_2_Entry

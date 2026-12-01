@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIPINBALLGIMMICKINFOPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x147EB610)
+#define MOLEMOLE_UIPINBALLGIMMICKINFOPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18203410)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballGimmickInfoPopWindowController_Context_TypeDefinitionIndex = 45365;
+	inline static constexpr unsigned int UIPinballGimmickInfoPopWindowController_Context_TypeDefinitionIndex = 83983;
 
 	class UIPinballGimmickInfoPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

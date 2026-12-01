@@ -7,7 +7,7 @@ namespace UnityEngine::InputSystem { class InputDevice; }
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputManager___c__60_1_TypeDefinitionIndex = 31757;
+	inline static constexpr unsigned int InputManager___c__60_1_TypeDefinitionIndex = 32665;
 
 	template <typename T>
 	class InputManager___c__60_1 : public ::System::Object

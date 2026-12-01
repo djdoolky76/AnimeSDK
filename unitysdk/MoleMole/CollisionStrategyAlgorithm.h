@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CollisionStrategyAlgorithm_TypeDefinitionIndex = 44106;
+	inline static constexpr unsigned int CollisionStrategyAlgorithm_TypeDefinitionIndex = 76180;
 
 	enum class CollisionStrategyAlgorithm : ::System::Int32
 	{

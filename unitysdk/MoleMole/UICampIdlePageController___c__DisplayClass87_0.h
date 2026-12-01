@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UICampIdlePageController; }
 
-#define MOLEMOLE_UICAMPIDLEPAGECONTROLLER___C__DISPLAYCLASS87_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18067620)
-#define MOLEMOLE_UICAMPIDLEPAGECONTROLLER___C__DISPLAYCLASS87_0__SCROLLTOID_B__0_OFFSET UNITYSDK_OFFSET(0x18067630)
+#define MOLEMOLE_UICAMPIDLEPAGECONTROLLER___C__DISPLAYCLASS87_0__CTOR_OFFSET UNITYSDK_OFFSET(0x193D92C0)
+#define MOLEMOLE_UICAMPIDLEPAGECONTROLLER___C__DISPLAYCLASS87_0__SCROLLTOID_B__0_OFFSET UNITYSDK_OFFSET(0x193D92D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICampIdlePageController___c__DisplayClass87_0_TypeDefinitionIndex = 38826;
+	inline static constexpr unsigned int UICampIdlePageController___c__DisplayClass87_0_TypeDefinitionIndex = 48868;
 
 	class UICampIdlePageController___c__DisplayClass87_0 : public ::System::Object
 	{

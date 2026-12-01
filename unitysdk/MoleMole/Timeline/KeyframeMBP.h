@@ -8,12 +8,12 @@
 namespace MoleMole::Timeline { class RuntimeKeyFrame; }
 namespace System { class String; }
 
-#define MOLEMOLE_TIMELINE_KEYFRAMEMBP_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F5F3F70)
-#define MOLEMOLE_TIMELINE_KEYFRAMEMBP__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5F3EF0)
+#define MOLEMOLE_TIMELINE_KEYFRAMEMBP_EQUALS_OFFSET UNITYSDK_OFFSET(0x20CDB420)
+#define MOLEMOLE_TIMELINE_KEYFRAMEMBP__CTOR_OFFSET UNITYSDK_OFFSET(0x20CDB3A0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int KeyframeMBP_TypeDefinitionIndex = 32242;
+	inline static constexpr unsigned int KeyframeMBP_TypeDefinitionIndex = 33150;
 
 	class KeyframeMBP : public ::System::Object
 	{

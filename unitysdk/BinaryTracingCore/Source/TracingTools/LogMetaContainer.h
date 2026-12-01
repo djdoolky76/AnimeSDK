@@ -7,20 +7,20 @@ namespace BinaryTracingCore::Source::TracingTools { class LogMeta; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGMETACONTAINER_REGISTERLOGMETA_OFFSET UNITYSDK_OFFSET(0x1FA34220)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGMETACONTAINER_TRYGETMETA_1_OFFSET UNITYSDK_OFFSET(0x1FA34410)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGMETACONTAINER_TRYGETMETA_OFFSET UNITYSDK_OFFSET(0x1FA34340)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGMETACONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA344F0)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGMETACONTAINER_REGISTERLOGMETA_OFFSET UNITYSDK_OFFSET(0x211C6130)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGMETACONTAINER_TRYGETMETA_1_OFFSET UNITYSDK_OFFSET(0x211C6320)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGMETACONTAINER_TRYGETMETA_OFFSET UNITYSDK_OFFSET(0x211C6250)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGMETACONTAINER__CTOR_OFFSET UNITYSDK_OFFSET(0x211C6400)
 
 namespace BinaryTracingCore::Source::TracingTools
 {
-	inline static constexpr unsigned int LogMetaContainer_TypeDefinitionIndex = 34142;
+	inline static constexpr unsigned int LogMetaContainer_TypeDefinitionIndex = 35050;
 
 	class LogMetaContainer : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::BinaryTracingCore::Source::TracingTools::LogMeta*>* LogArchetypesNameMap; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::Guid, ::BinaryTracingCore::Source::TracingTools::LogMeta*>* LogMetasMap; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::Guid, ::BinaryTracingCore::Source::TracingTools::LogMeta*>* LogMetasMap; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::BinaryTracingCore::Source::TracingTools::LogMeta*>* LogArchetypesNameMap; // 0x18
 
 		::System::Void _ctor()
 		{

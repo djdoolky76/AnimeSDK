@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class DENNNBBPNEO;
+class PLHDDFJPBFN;
 
-#define MOLEMOLE_RABDATASTATWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BDE19A0)
+#define MOLEMOLE_RABDATASTATWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D722E00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RABDataStatWidgetContext_TypeDefinitionIndex = 72071;
+	inline static constexpr unsigned int RABDataStatWidgetContext_TypeDefinitionIndex = 95887;
 
 	class RABDataStatWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::DENNNBBPNEO* InLevelData; // 0x28
+		::PLHDDFJPBFN* InLevelData; // 0x28
 
 		::System::Void _ctor()
 		{

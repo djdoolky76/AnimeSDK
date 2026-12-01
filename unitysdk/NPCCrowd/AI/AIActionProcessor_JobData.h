@@ -13,12 +13,12 @@
 #include "unitysdk/NPCCrowd/AI/AIActionProcessor_ExecuteJob.h"
 #include "unitysdk/NPCCrowd/Ability/BeforeNavMeshCombineProcessor_ExecuteJob.h"
 
-#define NPCCROWD_AI_AIACTIONPROCESSOR_JOBDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x7A42E0)
-#define NPCCROWD_AI_AIACTIONPROCESSOR_JOBDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x7A4150)
+#define NPCCROWD_AI_AIACTIONPROCESSOR_JOBDATA__CTOR_1_OFFSET UNITYSDK_OFFSET(0x64EFE0)
+#define NPCCROWD_AI_AIACTIONPROCESSOR_JOBDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x64EE50)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionProcessor_JobData_TypeDefinitionIndex = 38373;
+	inline static constexpr unsigned int AIActionProcessor_JobData_TypeDefinitionIndex = 58823;
 
 	struct alignas(8) AIActionProcessor_JobData
 	{

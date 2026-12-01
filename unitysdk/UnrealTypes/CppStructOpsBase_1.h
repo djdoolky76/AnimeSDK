@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int CppStructOpsBase_1_TypeDefinitionIndex = 27737;
+	inline static constexpr unsigned int CppStructOpsBase_1_TypeDefinitionIndex = 28631;
 
 	template <typename T>
 	class CppStructOpsBase_1 : public ::System::Object

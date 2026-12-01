@@ -8,24 +8,24 @@ namespace Cinemachine { class CinemachineBlend; }
 namespace Cinemachine { class ICinemachineCamera; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_ANFODOPJJKG_OFFSET UNITYSDK_OFFSET(0x12757E50)
-#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_BLENDCAMERAOVERRIDE_OFFSET UNITYSDK_OFFSET(0x12757750)
-#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_GET_STATE_OFFSET UNITYSDK_OFFSET(0x12757720)
-#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_INTERNALUPDATECAMERASTATE_OFFSET UNITYSDK_OFFSET(0x12757990)
-#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_JFIOGGEDFHB_OFFSET UNITYSDK_OFFSET(0x12757E40)
-#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_ONTRANSFORMPARENTCHANGED_OFFSET UNITYSDK_OFFSET(0x12757AA0)
-#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x12757AF0)
+#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_BLENDCAMERAOVERRIDE_OFFSET UNITYSDK_OFFSET(0x13E00B60)
+#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_FMLCGOOIGEB_OFFSET UNITYSDK_OFFSET(0x13E01250)
+#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_GET_STATE_OFFSET UNITYSDK_OFFSET(0x13E00B30)
+#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_HKACCJNPJBF_OFFSET UNITYSDK_OFFSET(0x13E01260)
+#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_INTERNALUPDATECAMERASTATE_OFFSET UNITYSDK_OFFSET(0x13E00DA0)
+#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_ONTRANSFORMPARENTCHANGED_OFFSET UNITYSDK_OFFSET(0x13E00EB0)
+#define MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x13E00F00)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int AnimationVirtualCamera_TypeDefinitionIndex = 57796;
+	inline static constexpr unsigned int AnimationVirtualCamera_TypeDefinitionIndex = 50951;
 
 	class AnimationVirtualCamera : public ::Cinemachine::CinemachineVirtualCamera
 	{
 	public:
-		::Cinemachine::CameraState JBDIJLLGBKA; // 0x1C8
-		::Cinemachine::CinemachineBlend* NGPKLFDGNBK; // 0x2B0
-		::UnityEngine::AnimationCurve* NEELHAEEJNN; // 0x2B8
+		::Cinemachine::CameraState FIKOKGDMNDC; // 0x1C8
+		::Cinemachine::CinemachineBlend* HOHGILFNODH; // 0x2B0
+		::UnityEngine::AnimationCurve* PABGPKEIAJP; // 0x2B8
 
 		::System::Void _ctor()
 		{
@@ -37,14 +37,14 @@ namespace MoleMole::Cameras
 			return ((::Cinemachine::CameraState(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_GET_STATE_OFFSET))(this);
 		}
 
-		::System::Void BlendCameraOverride(::Cinemachine::ICinemachineCamera* ONMMJBIJBJJ, ::Cinemachine::ICinemachineCamera* CBIEBJOONOL, ::System::Single IMDNDAMHPAL, ::System::Single PMNLNNGEIFM)
+		::System::Void BlendCameraOverride(::Cinemachine::ICinemachineCamera* LABPILNBOBH, ::Cinemachine::ICinemachineCamera* GLFJMBJOLNG, ::System::Single CIILDGJOKEF, ::System::Single JIFKLPMPILA)
 		{
-			return ((::System::Void(*)(::PVOID, ::Cinemachine::ICinemachineCamera*, ::Cinemachine::ICinemachineCamera*, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_BLENDCAMERAOVERRIDE_OFFSET))(this, ONMMJBIJBJJ, CBIEBJOONOL, IMDNDAMHPAL, PMNLNNGEIFM);
+			return ((::System::Void(*)(::PVOID, ::Cinemachine::ICinemachineCamera*, ::Cinemachine::ICinemachineCamera*, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_BLENDCAMERAOVERRIDE_OFFSET))(this, LABPILNBOBH, GLFJMBJOLNG, CIILDGJOKEF, JIFKLPMPILA);
 		}
 
-		::System::Void InternalUpdateCameraState(::UnityEngine::Vector3 NFLNBCPPJGL, ::System::Single PMNLNNGEIFM)
+		::System::Void InternalUpdateCameraState(::UnityEngine::Vector3 FLBLDMNCAFL, ::System::Single JIFKLPMPILA)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_INTERNALUPDATECAMERASTATE_OFFSET))(this, NFLNBCPPJGL, PMNLNNGEIFM);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_INTERNALUPDATECAMERASTATE_OFFSET))(this, FLBLDMNCAFL, JIFKLPMPILA);
 		}
 
 		::System::Void OnTransformParentChanged()
@@ -52,14 +52,14 @@ namespace MoleMole::Cameras
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_ONTRANSFORMPARENTCHANGED_OFFSET))(this);
 		}
 
-		::System::Void JFIOGGEDFHB()
+		::System::Void FMLCGOOIGEB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_JFIOGGEDFHB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_FMLCGOOIGEB_OFFSET))(this);
 		}
 
-		::System::Void ANFODOPJJKG(::UnityEngine::Vector3 MIALFKCCCPI, ::System::Single KMGKAIDEIBA)
+		::System::Void HKACCJNPJBF(::UnityEngine::Vector3 JHCNJMPAMGC, ::System::Single HKHKMBJKEBI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_ANFODOPJJKG_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_ANIMATIONVIRTUALCAMERA_HKACCJNPJBF_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
 		}
 	};
 }

@@ -5,7 +5,7 @@
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int IntervalBound_1_TypeDefinitionIndex = 8900;
+	inline static constexpr unsigned int IntervalBound_1_TypeDefinitionIndex = 9030;
 
 	template <typename T>
 	struct alignas(8) IntervalBound_1

@@ -3,37 +3,37 @@
 #include "unitysdk/MoleMole/Config/ConfigSoundActionGeneral.h"
 #include "unitysdk/MoleMole/Config/ConfigSoundAction_Random_RandomType.h"
 
-class EIOKLKEJAME;
+class FJOCMCHCHEP;
 namespace MoleMole::Config { class SoundActionWithWeight; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1924D060)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_GET_CANDEFEREXECUTION_OFFSET UNITYSDK_OFFSET(0x1924CDA0)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_GET_INSPECTORLABEL_OFFSET UNITYSDK_OFFSET(0x1924CD60)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_ISMATCH_OFFSET UNITYSDK_OFFSET(0x1924D960)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_RESETDATA_OFFSET UNITYSDK_OFFSET(0x1924CF00)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_WALK_OFFSET UNITYSDK_OFFSET(0x1924DBE0)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM__CTOR_OFFSET UNITYSDK_OFFSET(0x1924DEB0)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM___BASE_GET_CANDEFEREXECUTION_OFFSET UNITYSDK_OFFSET(0x1924DF70)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM___BASE_ISMATCH_OFFSET UNITYSDK_OFFSET(0x1924DF80)
-#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM___BASE_WALK_OFFSET UNITYSDK_OFFSET(0x1924DF90)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1CC34720)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_GET_CANDEFEREXECUTION_OFFSET UNITYSDK_OFFSET(0x1CC34460)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_GET_INSPECTORLABEL_OFFSET UNITYSDK_OFFSET(0x1CC34420)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_ISMATCH_OFFSET UNITYSDK_OFFSET(0x1CC35020)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_RESETDATA_OFFSET UNITYSDK_OFFSET(0x1CC345C0)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_WALK_OFFSET UNITYSDK_OFFSET(0x1CC352A0)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC35570)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM___BASE_GET_CANDEFEREXECUTION_OFFSET UNITYSDK_OFFSET(0x1CC35630)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM___BASE_ISMATCH_OFFSET UNITYSDK_OFFSET(0x1CC35640)
+#define MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM___BASE_WALK_OFFSET UNITYSDK_OFFSET(0x1CC35650)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSoundAction_Random_TypeDefinitionIndex = 45141;
+	inline static constexpr unsigned int ConfigSoundAction_Random_TypeDefinitionIndex = 43388;
 
 	class ConfigSoundAction_Random : public ::MoleMole::Config::ConfigSoundActionGeneral
 	{
 	public:
-		::System::Collections::Generic::List_1<::MoleMole::Config::SoundActionWithWeight*>* randoms; // 0x20
-		::System::Collections::Generic::List_1<::MoleMole::Config::SoundActionWithWeight*>* candidates; // 0x28
-		::System::Boolean avoidRepeating; // 0x30
+		::System::Collections::Generic::List_1<::MoleMole::Config::SoundActionWithWeight*>* candidates; // 0x20
+		::System::Collections::Generic::List_1<::MoleMole::Config::SoundActionWithWeight*>* randoms; // 0x28
+		::System::Int32 playTimeIndex; // 0x30
+		::System::Boolean avoidRepeating; // 0x34
 		::System::Byte _padding0[0x3];
-		::System::Int32 avoidRepeatingCount; // 0x34
 		::MoleMole::Config::ConfigSoundAction_Random_RandomType randomType; // 0x38
-		::System::Int32 playTimeIndex; // 0x3C
+		::System::Int32 avoidRepeatingCount; // 0x3C
 
 		::System::Void _ctor()
 		{
@@ -55,9 +55,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_RESETDATA_OFFSET))(this);
 		}
 
-		::System::Void Execute(::EIOKLKEJAME* context)
+		::System::Void Execute(::FJOCMCHCHEP* context)
 		{
-			return ((::System::Void(*)(::PVOID, ::EIOKLKEJAME*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_EXECUTE_OFFSET))(this, context);
+			return ((::System::Void(*)(::PVOID, ::FJOCMCHCHEP*))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGSOUNDACTION_RANDOM_EXECUTE_OFFSET))(this, context);
 		}
 
 		::System::Boolean IsMatch(::System::String* pattern)

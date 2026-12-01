@@ -4,13 +4,13 @@
 #include "unitysdk/Standart/Hash/xxHash/uint128.h"
 #include "unitysdk/System/Guid.h"
 
-#define STANDART_HASH_XXHASH_UTILS_BLOCKCOPY_OFFSET UNITYSDK_OFFSET(0x1EF12E60)
-#define STANDART_HASH_XXHASH_UTILS_TOBYTES_OFFSET UNITYSDK_OFFSET(0x1EF12DE0)
-#define STANDART_HASH_XXHASH_UTILS_TOGUID_OFFSET UNITYSDK_OFFSET(0x1EF12D70)
+#define STANDART_HASH_XXHASH_UTILS_BLOCKCOPY_OFFSET UNITYSDK_OFFSET(0x205B7F50)
+#define STANDART_HASH_XXHASH_UTILS_TOBYTES_OFFSET UNITYSDK_OFFSET(0x205B7ED0)
+#define STANDART_HASH_XXHASH_UTILS_TOGUID_OFFSET UNITYSDK_OFFSET(0x205B7E60)
 
 namespace Standart::Hash::xxHash
 {
-	inline static constexpr unsigned int Utils_TypeDefinitionIndex = 7900;
+	inline static constexpr unsigned int Utils_TypeDefinitionIndex = 7912;
 
 	class Utils : public ::System::Object
 	{

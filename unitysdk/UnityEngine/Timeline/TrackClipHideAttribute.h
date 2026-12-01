@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define UNITYENGINE_TIMELINE_TRACKCLIPHIDEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD90210)
+#define UNITYENGINE_TIMELINE_TRACKCLIPHIDEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x214D8560)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TrackClipHideAttribute_TypeDefinitionIndex = 32498;
+	inline static constexpr unsigned int TrackClipHideAttribute_TypeDefinitionIndex = 33406;
 
 	class TrackClipHideAttribute : public ::System::Attribute
 	{

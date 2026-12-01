@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIACTIVITYSKYPOPREWARDWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19911810)
+#define MOLEMOLE_UIACTIVITYSKYPOPREWARDWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B485A80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivitySkyPopRewardWidgetController_Context_TypeDefinitionIndex = 70204;
+	inline static constexpr unsigned int UIActivitySkyPopRewardWidgetController_Context_TypeDefinitionIndex = 85856;
 
 	class UIActivitySkyPopRewardWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

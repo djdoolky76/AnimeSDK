@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerator
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int LinqExtensions__PrependIf_d__18_1_TypeDefinitionIndex = 6469;
+	inline static constexpr unsigned int LinqExtensions__PrependIf_d__18_1_TypeDefinitionIndex = 6472;
 
 	template <typename T>
 	class LinqExtensions__PrependIf_d__18_1 : public ::System::Object

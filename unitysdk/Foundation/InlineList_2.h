@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int InlineList_2_TypeDefinitionIndex = 9034;
+	inline static constexpr unsigned int InlineList_2_TypeDefinitionIndex = 8906;
 
 	template <typename T1, typename T2>
 	struct alignas(8) InlineList_2

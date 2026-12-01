@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIGachaStage3DModelControllerBase; }
 
-#define MOLEMOLE_UIGACHASTAGE3DMODELCONTROLLERBASE___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17839A20)
+#define MOLEMOLE_UIGACHASTAGE3DMODELCONTROLLERBASE___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170A60B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaStage3DModelControllerBase___c__DisplayClass19_0_TypeDefinitionIndex = 87921;
+	inline static constexpr unsigned int UIGachaStage3DModelControllerBase___c__DisplayClass19_0_TypeDefinitionIndex = 54911;
 
 	class UIGachaStage3DModelControllerBase___c__DisplayClass19_0 : public ::System::Object
 	{

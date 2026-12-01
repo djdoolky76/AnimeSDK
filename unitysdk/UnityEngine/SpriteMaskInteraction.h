@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SpriteMaskInteraction_TypeDefinitionIndex = 5423;
+	inline static constexpr unsigned int SpriteMaskInteraction_TypeDefinitionIndex = 5426;
 
 	enum class SpriteMaskInteraction : ::System::Int32
 	{

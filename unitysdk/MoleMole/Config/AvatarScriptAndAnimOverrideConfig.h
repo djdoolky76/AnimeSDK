@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_AVATARSCRIPTANDANIMOVERRIDECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x174F2C00)
+#define MOLEMOLE_CONFIG_AVATARSCRIPTANDANIMOVERRIDECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE95FD0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AvatarScriptAndAnimOverrideConfig_TypeDefinitionIndex = 72085;
+	inline static constexpr unsigned int AvatarScriptAndAnimOverrideConfig_TypeDefinitionIndex = 65574;
 
 	class AvatarScriptAndAnimOverrideConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

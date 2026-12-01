@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_LOD_CONDITIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x594CB0)
+#define NPCCROWD_LOD_CONDITIONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x5ECFA0)
 
 namespace NPCCrowd::Lod
 {
-	inline static constexpr unsigned int ConditionData_TypeDefinitionIndex = 38843;
+	inline static constexpr unsigned int ConditionData_TypeDefinitionIndex = 95596;
 
 	struct alignas(4) ConditionData
 	{

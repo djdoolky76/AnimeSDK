@@ -7,7 +7,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace FluffyUnderware::Curvy::Generator
 {
-	inline static constexpr unsigned int CGModuleInputSlot___c__14_1_TypeDefinitionIndex = 37529;
+	inline static constexpr unsigned int CGModuleInputSlot___c__14_1_TypeDefinitionIndex = 38431;
 
 	template <typename T>
 	class CGModuleInputSlot___c__14_1 : public ::System::Object

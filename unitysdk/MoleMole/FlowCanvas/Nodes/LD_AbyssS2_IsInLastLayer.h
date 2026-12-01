@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_ISINLASTLAYER_INVOKE_OFFSET UNITYSDK_OFFSET(0x11912820)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_ISINLASTLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x11912950)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_ISINLASTLAYER_INVOKE_OFFSET UNITYSDK_OFFSET(0x16E51510)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSSS2_ISINLASTLAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x16E51640)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_AbyssS2_IsInLastLayer_TypeDefinitionIndex = 69974;
+	inline static constexpr unsigned int LD_AbyssS2_IsInLastLayer_TypeDefinitionIndex = 72420;
 
 	class LD_AbyssS2_IsInLastLayer
 	{

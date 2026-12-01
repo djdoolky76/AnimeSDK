@@ -4,11 +4,11 @@
 
 namespace MoleMole { class UIRABAutoBattleBase3DModelController; }
 
-#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS43_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17BBABC0)
+#define MOLEMOLE_UIRABAUTOBATTLEBASE3DMODELCONTROLLER___C__DISPLAYCLASS43_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18FA4C50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABAutoBattleBase3DModelController___c__DisplayClass43_0_TypeDefinitionIndex = 60601;
+	inline static constexpr unsigned int UIRABAutoBattleBase3DModelController___c__DisplayClass43_0_TypeDefinitionIndex = 56393;
 
 	class UIRABAutoBattleBase3DModelController___c__DisplayClass43_0 : public ::System::Object
 	{

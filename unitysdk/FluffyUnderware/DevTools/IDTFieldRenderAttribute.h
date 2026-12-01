@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int IDTFieldRenderAttribute_TypeDefinitionIndex = 28353;
+	inline static constexpr unsigned int IDTFieldRenderAttribute_TypeDefinitionIndex = 29249;
 
 	class IDTFieldRenderAttribute
 	{

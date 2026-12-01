@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_PhysicsResetInterpolatedTransformPosition_TypeDefinitionIndex = 5568;
+	inline static constexpr unsigned int EarlyUpdate_PhysicsResetInterpolatedTransformPosition_TypeDefinitionIndex = 5571;
 
 	struct alignas(4) EarlyUpdate_PhysicsResetInterpolatedTransformPosition
 	{

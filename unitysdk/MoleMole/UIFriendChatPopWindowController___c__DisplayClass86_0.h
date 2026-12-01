@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class LHKMKCIPOLD;
+class IOMBLOPLJAF;
 namespace MoleMole { class UIFriendChatPopWindowController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER___C__DISPLAYCLASS86_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1999F170)
-#define MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER___C__DISPLAYCLASS86_0__ONRECEIVEFRIENDCHATLIST_B__0_OFFSET UNITYSDK_OFFSET(0x1999F180)
+#define MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER___C__DISPLAYCLASS86_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B267C70)
+#define MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER___C__DISPLAYCLASS86_0__ONRECEIVEFRIENDCHATLIST_B__0_OFFSET UNITYSDK_OFFSET(0x1B267C80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendChatPopWindowController___c__DisplayClass86_0_TypeDefinitionIndex = 77442;
+	inline static constexpr unsigned int UIFriendChatPopWindowController___c__DisplayClass86_0_TypeDefinitionIndex = 44504;
 
 	class UIFriendChatPopWindowController___c__DisplayClass86_0 : public ::System::Object
 	{
@@ -24,9 +24,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER___C__DISPLAYCLASS86_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _OnReceiveFriendChatList_b__0(::System::Collections::Generic::List_1<::LHKMKCIPOLD*>* msgList)
+		::System::Void _OnReceiveFriendChatList_b__0(::System::Collections::Generic::List_1<::IOMBLOPLJAF*>* msgList)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::LHKMKCIPOLD*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER___C__DISPLAYCLASS86_0__ONRECEIVEFRIENDCHATLIST_B__0_OFFSET))(this, msgList);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::IOMBLOPLJAF*>*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIFRIENDCHATPOPWINDOWCONTROLLER___C__DISPLAYCLASS86_0__ONRECEIVEFRIENDCHATLIST_B__0_OFFSET))(this, msgList);
 		}
 	};
 }

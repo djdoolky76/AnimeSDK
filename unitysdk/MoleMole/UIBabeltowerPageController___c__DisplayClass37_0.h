@@ -5,22 +5,23 @@
 namespace MoleMole { class UIBabeltowerFightingInfoWidgetController; }
 namespace MoleMole { class UIBabeltowerPageController; }
 
-#define MOLEMOLE_UIBABELTOWERPAGECONTROLLER___C__DISPLAYCLASS37_0__CTOR_OFFSET UNITYSDK_OFFSET(0x159491B0)
-#define MOLEMOLE_UIBABELTOWERPAGECONTROLLER___C__DISPLAYCLASS37_0__OPENFIGHTINGWIDGET_G__ONCLOSE_0_OFFSET UNITYSDK_OFFSET(0x159491C0)
-#define MOLEMOLE_UIBABELTOWERPAGECONTROLLER___C__DISPLAYCLASS37_0__OPENFIGHTINGWIDGET_G___OPENFIGHTINGWIDGET_1_OFFSET UNITYSDK_OFFSET(0x15949250)
+#define MOLEMOLE_UIBABELTOWERPAGECONTROLLER___C__DISPLAYCLASS37_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186C67E0)
+#define MOLEMOLE_UIBABELTOWERPAGECONTROLLER___C__DISPLAYCLASS37_0__OPENFIGHTINGWIDGET_G__ONCLOSE_0_OFFSET UNITYSDK_OFFSET(0x186C67F0)
+#define MOLEMOLE_UIBABELTOWERPAGECONTROLLER___C__DISPLAYCLASS37_0__OPENFIGHTINGWIDGET_G___OPENFIGHTINGWIDGET_1_OFFSET UNITYSDK_OFFSET(0x186C6880)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabeltowerPageController___c__DisplayClass37_0_TypeDefinitionIndex = 87202;
+	inline static constexpr unsigned int UIBabeltowerPageController___c__DisplayClass37_0_TypeDefinitionIndex = 42599;
 
 	class UIBabeltowerPageController___c__DisplayClass37_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIBabeltowerPageController* __4__this; // 0x10
-		::MoleMole::UIBabeltowerFightingInfoWidgetController* ctrl; // 0x18
-		::System::UInt32 floor; // 0x20
+		::MoleMole::UIBabeltowerFightingInfoWidgetController* ctrl; // 0x10
+		::MoleMole::UIBabeltowerPageController* __4__this; // 0x18
+		::System::Boolean directOpen; // 0x20
+		::System::Byte _padding0[0x3];
 		::System::Int32 initSelectBuf; // 0x24
-		::System::Boolean directOpen; // 0x28
+		::System::UInt32 floor; // 0x28
 
 		::System::Void _ctor()
 		{

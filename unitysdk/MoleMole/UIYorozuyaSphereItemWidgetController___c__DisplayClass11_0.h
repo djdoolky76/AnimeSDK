@@ -5,18 +5,18 @@
 namespace MoleMole { class UIYorozuyaSphereItemWidgetController; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIYOROZUYASPHEREITEMWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170C2A80)
-#define MOLEMOLE_UIYOROZUYASPHEREITEMWIDGETCONTROLLER___C__DISPLAYCLASS11_0__PLAYIDLEANI_B__0_OFFSET UNITYSDK_OFFSET(0x170C2A90)
+#define MOLEMOLE_UIYOROZUYASPHEREITEMWIDGETCONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x193838F0)
+#define MOLEMOLE_UIYOROZUYASPHEREITEMWIDGETCONTROLLER___C__DISPLAYCLASS11_0__PLAYIDLEANI_B__0_OFFSET UNITYSDK_OFFSET(0x19383900)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaSphereItemWidgetController___c__DisplayClass11_0_TypeDefinitionIndex = 90081;
+	inline static constexpr unsigned int UIYorozuyaSphereItemWidgetController___c__DisplayClass11_0_TypeDefinitionIndex = 68247;
 
 	class UIYorozuyaSphereItemWidgetController___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::System::String* idle; // 0x10
-		::MoleMole::UIYorozuyaSphereItemWidgetController* __4__this; // 0x18
+		::MoleMole::UIYorozuyaSphereItemWidgetController* __4__this; // 0x10
+		::System::String* idle; // 0x18
 
 		::System::Void _ctor()
 		{

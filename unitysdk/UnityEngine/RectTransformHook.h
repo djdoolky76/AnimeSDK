@@ -6,12 +6,12 @@
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace UnityEngine { class RectTransform; }
 
-#define UNITYENGINE_RECTTRANSFORMHOOK_INVOKE_ONHOOKRECTTRANSFORMHOOKSETANCHOREDPOSITION_OFFSET UNITYSDK_OFFSET(0x1ED88BC0)
-#define UNITYENGINE_RECTTRANSFORMHOOK__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED88C30)
+#define UNITYENGINE_RECTTRANSFORMHOOK_INVOKE_ONHOOKRECTTRANSFORMHOOKSETANCHOREDPOSITION_OFFSET UNITYSDK_OFFSET(0x20466B70)
+#define UNITYENGINE_RECTTRANSFORMHOOK__CTOR_OFFSET UNITYSDK_OFFSET(0x20466BE0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RectTransformHook_TypeDefinitionIndex = 5348;
+	inline static constexpr unsigned int RectTransformHook_TypeDefinitionIndex = 5350;
 
 	class RectTransformHook : public ::UnityEngine::TransformHook
 	{

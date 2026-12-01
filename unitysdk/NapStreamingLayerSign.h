@@ -5,9 +5,9 @@
 
 namespace System { class String; }
 
-#define NAPSTREAMINGLAYERSIGN__CTOR_OFFSET UNITYSDK_OFFSET(0x15F4E880)
+#define NAPSTREAMINGLAYERSIGN__CTOR_OFFSET UNITYSDK_OFFSET(0x11F6E710)
 
-inline static constexpr unsigned int NapStreamingLayerSign_TypeDefinitionIndex = 52511;
+inline static constexpr unsigned int NapStreamingLayerSign_TypeDefinitionIndex = 65673;
 
 class NapStreamingLayerSign : public ::UnityEngine::MonoBehaviour
 {

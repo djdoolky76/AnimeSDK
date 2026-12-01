@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define BINARYTRACINGCORE_SOURCE_TRACINGREAD_UNITVIEWREADEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA31960)
+#define BINARYTRACINGCORE_SOURCE_TRACINGREAD_UNITVIEWREADEXCEPTION__CTOR_OFFSET UNITYSDK_OFFSET(0x211C3870)
 
 namespace BinaryTracingCore::Source::TracingRead
 {
-	inline static constexpr unsigned int UnitViewReadException_TypeDefinitionIndex = 34150;
+	inline static constexpr unsigned int UnitViewReadException_TypeDefinitionIndex = 35058;
 
 	class UnitViewReadException : public ::System::Exception
 	{

@@ -6,13 +6,13 @@
 namespace RootMotion::FinalIK { class AimPoser_Pose; }
 namespace System { class Object; }
 
-#define ROOTMOTION_FINALIK_AIMPOSER_GETPOSE_OFFSET UNITYSDK_OFFSET(0x1F25DEF0)
-#define ROOTMOTION_FINALIK_AIMPOSER_SETPOSEACTIVE_OFFSET UNITYSDK_OFFSET(0x1F25DFF0)
-#define ROOTMOTION_FINALIK_AIMPOSER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F25E050)
+#define ROOTMOTION_FINALIK_AIMPOSER_GETPOSE_OFFSET UNITYSDK_OFFSET(0x20961B20)
+#define ROOTMOTION_FINALIK_AIMPOSER_SETPOSEACTIVE_OFFSET UNITYSDK_OFFSET(0x20961C20)
+#define ROOTMOTION_FINALIK_AIMPOSER__CTOR_OFFSET UNITYSDK_OFFSET(0x20961C80)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int AimPoser_TypeDefinitionIndex = 36841;
+	inline static constexpr unsigned int AimPoser_TypeDefinitionIndex = 37721;
 
 	class AimPoser : public ::UnityEngine::MonoBehaviour
 	{

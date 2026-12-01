@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIGENERALNOUNDETAILDIALOGPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A269100)
+#define MOLEMOLE_UIGENERALNOUNDETAILDIALOGPOPCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA530E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNounDetailDialogPopContext_TypeDefinitionIndex = 76088;
+	inline static constexpr unsigned int UIGeneralNounDetailDialogPopContext_TypeDefinitionIndex = 54194;
 
 	class UIGeneralNounDetailDialogPopContext : public ::MoleMole::UIControllerContextBase
 	{

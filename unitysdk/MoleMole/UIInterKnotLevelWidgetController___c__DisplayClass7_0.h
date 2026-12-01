@@ -4,18 +4,18 @@
 
 namespace MoleMole { class UIInterKnotLevelWidgetController; }
 
-#define MOLEMOLE_UIINTERKNOTLEVELWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19A58360)
+#define MOLEMOLE_UIINTERKNOTLEVELWIDGETCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BF0C710)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotLevelWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 45051;
+	inline static constexpr unsigned int UIInterKnotLevelWidgetController___c__DisplayClass7_0_TypeDefinitionIndex = 47950;
 
 	class UIInterKnotLevelWidgetController___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
 		::MoleMole::UIInterKnotLevelWidgetController* __4__this; // 0x10
-		::System::Int32 remainExp; // 0x18
-		::System::Int32 curLv; // 0x1C
+		::System::Int32 curLv; // 0x18
+		::System::Int32 remainExp; // 0x1C
 		::System::Int32 expNeededForNxtLv; // 0x20
 
 		::System::Void _ctor()

@@ -11,46 +11,46 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Reflection { class Assembly; }
 
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_BINDTONAME_OFFSET UNITYSDK_OFFSET(0x1EBCA9C0)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_BINDTOTYPE_OFFSET UNITYSDK_OFFSET(0x1EBCB520)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_CONTAINSTYPE_OFFSET UNITYSDK_OFFSET(0x1EBCB390)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_PARSEGENERICANDORARRAYTYPE_OFFSET UNITYSDK_OFFSET(0x1EBCC270)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_PARSENAME_OFFSET UNITYSDK_OFFSET(0x1EBCC7C0)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_PARSETYPENAME_OFFSET UNITYSDK_OFFSET(0x1EBCB8F0)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_PEEK_OFFSET UNITYSDK_OFFSET(0x1EBCD0A0)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_READGENERICARG_OFFSET UNITYSDK_OFFSET(0x1EBCD120)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_REGISTERALLQUEUEDASSEMBLIESREPEATING_OFFSET UNITYSDK_OFFSET(0x1EBC9C20)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_REGISTERASSEMBLY_OFFSET UNITYSDK_OFFSET(0x1EBCA330)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_REGISTERQUEUEDASSEMBLIES_OFFSET UNITYSDK_OFFSET(0x1EBC9CA0)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_REGISTERQUEUEDASSEMBLYLOADEVENTS_OFFSET UNITYSDK_OFFSET(0x1EBC9FC0)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TRYPARSEGENERICANDORARRAYTYPENAME_OFFSET UNITYSDK_OFFSET(0x1EBCCA10)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBC94C0)
-#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBCD280)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_BINDTONAME_OFFSET UNITYSDK_OFFSET(0x202A8890)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_BINDTOTYPE_OFFSET UNITYSDK_OFFSET(0x202A93F0)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_CONTAINSTYPE_OFFSET UNITYSDK_OFFSET(0x202A9260)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_PARSEGENERICANDORARRAYTYPE_OFFSET UNITYSDK_OFFSET(0x202AA140)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_PARSENAME_OFFSET UNITYSDK_OFFSET(0x202AA690)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_PARSETYPENAME_OFFSET UNITYSDK_OFFSET(0x202A97C0)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_PEEK_OFFSET UNITYSDK_OFFSET(0x202AAF70)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_READGENERICARG_OFFSET UNITYSDK_OFFSET(0x202AAFF0)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_REGISTERALLQUEUEDASSEMBLIESREPEATING_OFFSET UNITYSDK_OFFSET(0x202A7AF0)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_REGISTERASSEMBLY_OFFSET UNITYSDK_OFFSET(0x202A8200)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_REGISTERQUEUEDASSEMBLIES_OFFSET UNITYSDK_OFFSET(0x202A7B70)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_REGISTERQUEUEDASSEMBLYLOADEVENTS_OFFSET UNITYSDK_OFFSET(0x202A7E90)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TRYPARSEGENERICANDORARRAYTYPENAME_OFFSET UNITYSDK_OFFSET(0x202AA8E0)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER__CCTOR_OFFSET UNITYSDK_OFFSET(0x202A7390)
+#define SIRENIX_SERIALIZATION_DEFAULTSERIALIZATIONBINDER__CTOR_OFFSET UNITYSDK_OFFSET(0x202AB150)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int DefaultSerializationBinder_TypeDefinitionIndex = 7512;
+	inline static constexpr unsigned int DefaultSerializationBinder_TypeDefinitionIndex = 7517;
 
 	class DefaultSerializationBinder : public ::Sirenix::Serialization::TwoWaySerializationBinder
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::System::AssemblyLoadEventArgs*>** StaticGet_assemblyLoadEventsQueuedForRegister()
+		static ::System::Collections::Generic::List_1<::System::Reflection::Assembly*>** StaticGet_assembliesQueuedForRegister()
 		{
-			return (::System::Collections::Generic::List_1<::System::AssemblyLoadEventArgs*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x60E0);
+			return (::System::Collections::Generic::List_1<::System::Reflection::Assembly*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x60E0);
 		}
 		static ::System::Object** StaticGet_ASSEMBLY_LOOKUP_LOCK()
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x60E8);
 		}
-		static ::System::Collections::Generic::List_1<::System::Reflection::Assembly*>** StaticGet_assembliesQueuedForRegister()
+		static ::System::Object** StaticGet_ASSEMBLY_REGISTER_QUEUE_LOCK()
 		{
-			return (::System::Collections::Generic::List_1<::System::Reflection::Assembly*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x60F0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x60F0);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>** StaticGet_typeMap()
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>** StaticGet_nameMap()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x60F8);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x60F8);
 		}
-		static ::System::Object** StaticGet_TYPETONAME_LOCK()
+		static ::System::Object** StaticGet_NAMETOTYPE_LOCK()
 		{
 			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6100);
 		}
@@ -58,29 +58,29 @@ namespace Sirenix::Serialization
 		{
 			return (::System::Collections::Generic::List_1<::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6108);
 		}
-		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>** StaticGet_nameMap()
+		static ::System::Object** StaticGet_TYPETONAME_LOCK()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6110);
-		}
-		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet_genericArgNamesList()
-		{
-			return (::System::Collections::Generic::List_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6118);
-		}
-		static ::System::Object** StaticGet_NAMETOTYPE_LOCK()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6120);
-		}
-		static ::System::Object** StaticGet_ASSEMBLY_REGISTER_QUEUE_LOCK()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6128);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::Assembly*>** StaticGet_assemblyNameLookUp()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::Assembly*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6130);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6110);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>** StaticGet_customTypeNameToTypeBindings()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6138);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6118);
+		}
+		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet_genericArgNamesList()
+		{
+			return (::System::Collections::Generic::List_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6120);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::Assembly*>** StaticGet_assemblyNameLookUp()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Reflection::Assembly*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6128);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>** StaticGet_typeMap()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6130);
+		}
+		static ::System::Collections::Generic::List_1<::System::AssemblyLoadEventArgs*>** StaticGet_assemblyLoadEventsQueuedForRegister()
+		{
+			return (::System::Collections::Generic::List_1<::System::AssemblyLoadEventArgs*>**)Il2CppClass::FromTypeDefinitionIndex(DefaultSerializationBinder_TypeDefinitionIndex)->GetStaticField(0x6138);
 		}
 
 		static ::System::Void _cctor()

@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/LanguageKeyboardLayoutType.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_LANGUAGEKEYBOARDLAYOUTSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12B4CD70)
+#define MOLEMOLE_LANGUAGEKEYBOARDLAYOUTSETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14F03750)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LanguageKeyboardLayoutSettingContext_TypeDefinitionIndex = 69649;
+	inline static constexpr unsigned int LanguageKeyboardLayoutSettingContext_TypeDefinitionIndex = 54665;
 
 	class LanguageKeyboardLayoutSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

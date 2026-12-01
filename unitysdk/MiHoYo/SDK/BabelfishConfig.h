@@ -4,41 +4,28 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_BABELFISHCONFIG_GET_MAXBATCHSIZE_OFFSET UNITYSDK_OFFSET(0x1F146F70)
-#define MIHOYO_SDK_BABELFISHCONFIG_GET_MAXTOKENSPERITEM_OFFSET UNITYSDK_OFFSET(0x1F146F90)
-#define MIHOYO_SDK_BABELFISHCONFIG_GET_PROVIDER_OFFSET UNITYSDK_OFFSET(0x1F146F30)
-#define MIHOYO_SDK_BABELFISHCONFIG_GET_SUPPORTEDLANGUAGES_OFFSET UNITYSDK_OFFSET(0x1F146F50)
-#define MIHOYO_SDK_BABELFISHCONFIG_SET_MAXBATCHSIZE_OFFSET UNITYSDK_OFFSET(0x1F146F80)
-#define MIHOYO_SDK_BABELFISHCONFIG_SET_MAXTOKENSPERITEM_OFFSET UNITYSDK_OFFSET(0x1F146FA0)
-#define MIHOYO_SDK_BABELFISHCONFIG_SET_PROVIDER_OFFSET UNITYSDK_OFFSET(0x1F146F40)
-#define MIHOYO_SDK_BABELFISHCONFIG_SET_SUPPORTEDLANGUAGES_OFFSET UNITYSDK_OFFSET(0x1F146F60)
-#define MIHOYO_SDK_BABELFISHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1F146FB0)
+#define MIHOYO_SDK_BABELFISHCONFIG_GET_MAXBATCHSIZE_OFFSET UNITYSDK_OFFSET(0x208190D0)
+#define MIHOYO_SDK_BABELFISHCONFIG_GET_MAXCHARSPERITEM_OFFSET UNITYSDK_OFFSET(0x208190F0)
+#define MIHOYO_SDK_BABELFISHCONFIG_GET_SUPPORTEDLANGUAGES_OFFSET UNITYSDK_OFFSET(0x208190B0)
+#define MIHOYO_SDK_BABELFISHCONFIG_SET_MAXBATCHSIZE_OFFSET UNITYSDK_OFFSET(0x208190E0)
+#define MIHOYO_SDK_BABELFISHCONFIG_SET_MAXCHARSPERITEM_OFFSET UNITYSDK_OFFSET(0x20819100)
+#define MIHOYO_SDK_BABELFISHCONFIG_SET_SUPPORTEDLANGUAGES_OFFSET UNITYSDK_OFFSET(0x208190C0)
+#define MIHOYO_SDK_BABELFISHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x20819110)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int BabelfishConfig_TypeDefinitionIndex = 35601;
+	inline static constexpr unsigned int BabelfishConfig_TypeDefinitionIndex = 36511;
 
 	class BabelfishConfig : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::String*>* _SupportedLanguages_k__BackingField; // 0x10
-		::System::String* _Provider_k__BackingField; // 0x18
-		::System::Int32 _MaxBatchSize_k__BackingField; // 0x20
-		::System::Int32 _MaxTokensPerItem_k__BackingField; // 0x24
+		::System::Int32 _MaxCharsPerItem_k__BackingField; // 0x18
+		::System::Int32 _MaxBatchSize_k__BackingField; // 0x1C
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_BABELFISHCONFIG__CTOR_OFFSET))(this);
-		}
-
-		::System::String* get_Provider()
-		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_BABELFISHCONFIG_GET_PROVIDER_OFFSET))(this);
-		}
-
-		::System::Void set_Provider(::System::String* value)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_BABELFISHCONFIG_SET_PROVIDER_OFFSET))(this, value);
 		}
 
 		::Il2CppArray<::System::String*>* get_SupportedLanguages()
@@ -61,14 +48,14 @@ namespace MiHoYo::SDK
 			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_BABELFISHCONFIG_SET_MAXBATCHSIZE_OFFSET))(this, value);
 		}
 
-		::System::Int32 get_MaxTokensPerItem()
+		::System::Int32 get_MaxCharsPerItem()
 		{
-			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_BABELFISHCONFIG_GET_MAXTOKENSPERITEM_OFFSET))(this);
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_BABELFISHCONFIG_GET_MAXCHARSPERITEM_OFFSET))(this);
 		}
 
-		::System::Void set_MaxTokensPerItem(::System::Int32 value)
+		::System::Void set_MaxCharsPerItem(::System::Int32 value)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_BABELFISHCONFIG_SET_MAXTOKENSPERITEM_OFFSET))(this, value);
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MIHOYO_SDK_BABELFISHCONFIG_SET_MAXCHARSPERITEM_OFFSET))(this, value);
 		}
 	};
 }

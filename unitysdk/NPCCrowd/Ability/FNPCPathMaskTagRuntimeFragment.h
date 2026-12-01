@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int FNPCPathMaskTagRuntimeFragment_TypeDefinitionIndex = 86378;
+	inline static constexpr unsigned int FNPCPathMaskTagRuntimeFragment_TypeDefinitionIndex = 93703;
 
 	struct alignas(4) FNPCPathMaskTagRuntimeFragment
 	{

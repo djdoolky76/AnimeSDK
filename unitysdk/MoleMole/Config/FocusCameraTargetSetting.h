@@ -6,7 +6,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int FocusCameraTargetSetting_TypeDefinitionIndex = 90310;
+	inline static constexpr unsigned int FocusCameraTargetSetting_TypeDefinitionIndex = 53796;
 
 	struct alignas(4) FocusCameraTargetSetting
 	{

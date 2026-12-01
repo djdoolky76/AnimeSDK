@@ -4,20 +4,20 @@
 
 namespace System { class String; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_RANGEEXATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1ED61330)
-#define FLUFFYUNDERWARE_DEVTOOLS_RANGEEXATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x1ED61360)
-#define FLUFFYUNDERWARE_DEVTOOLS_RANGEEXATTRIBUTE__CTOR_3_OFFSET UNITYSDK_OFFSET(0x1ED61390)
-#define FLUFFYUNDERWARE_DEVTOOLS_RANGEEXATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED61300)
+#define FLUFFYUNDERWARE_DEVTOOLS_RANGEEXATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x204DA520)
+#define FLUFFYUNDERWARE_DEVTOOLS_RANGEEXATTRIBUTE__CTOR_2_OFFSET UNITYSDK_OFFSET(0x204DA550)
+#define FLUFFYUNDERWARE_DEVTOOLS_RANGEEXATTRIBUTE__CTOR_3_OFFSET UNITYSDK_OFFSET(0x204DA580)
+#define FLUFFYUNDERWARE_DEVTOOLS_RANGEEXATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204DA4F0)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int RangeExAttribute_TypeDefinitionIndex = 28406;
+	inline static constexpr unsigned int RangeExAttribute_TypeDefinitionIndex = 29302;
 
 	class RangeExAttribute : public ::FluffyUnderware::DevTools::DTPropertyAttribute
 	{
 	public:
-		::System::String* MaxFieldOrPropertyName; // 0x30
-		::System::String* MinFieldOrPropertyName; // 0x38
+		::System::String* MinFieldOrPropertyName; // 0x30
+		::System::String* MaxFieldOrPropertyName; // 0x38
 		::System::Boolean Slider; // 0x40
 		::System::Byte _padding0[0x3];
 		::System::Single MaxValue; // 0x44

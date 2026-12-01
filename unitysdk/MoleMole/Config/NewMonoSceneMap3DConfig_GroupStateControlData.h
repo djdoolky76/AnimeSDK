@@ -4,12 +4,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_GROUPSTATECONTROLDATA_ABDLEONNPAJ_OFFSET UNITYSDK_OFFSET(0x1B9358C0)
-#define MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_GROUPSTATECONTROLDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B935840)
+#define MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_GROUPSTATECONTROLDATA_MIGGKCKPLPP_OFFSET UNITYSDK_OFFSET(0x1D1723E0)
+#define MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_GROUPSTATECONTROLDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1D172360)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int NewMonoSceneMap3DConfig_GroupStateControlData_TypeDefinitionIndex = 45119;
+	inline static constexpr unsigned int NewMonoSceneMap3DConfig_GroupStateControlData_TypeDefinitionIndex = 84044;
 
 	class NewMonoSceneMap3DConfig_GroupStateControlData : public ::System::Object
 	{
@@ -21,9 +21,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_GROUPSTATECONTROLDATA__CTOR_OFFSET))(this);
 		}
 
-		::System::Void ABDLEONNPAJ()
+		::System::Void MIGGKCKPLPP()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_GROUPSTATECONTROLDATA_ABDLEONNPAJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_GROUPSTATECONTROLDATA_MIGGKCKPLPP_OFFSET))(this);
 		}
 	};
 }

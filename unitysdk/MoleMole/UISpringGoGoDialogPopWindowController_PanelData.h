@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISPRINGGOGODIALOGPOPWINDOWCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x167C8BC0)
+#define MOLEMOLE_UISPRINGGOGODIALOGPOPWINDOWCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A208B30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISpringGoGoDialogPopWindowController_PanelData_TypeDefinitionIndex = 73108;
+	inline static constexpr unsigned int UISpringGoGoDialogPopWindowController_PanelData_TypeDefinitionIndex = 58617;
 
 	class UISpringGoGoDialogPopWindowController_PanelData : public ::MoleMole::UIControllerContextBase
 	{

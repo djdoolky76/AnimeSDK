@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/IDCGMDKLNED.h"
-#include "unitysdk/IGOJCCPHHAC.h"
+#include "unitysdk/KGDLFJAMEDL.h"
+#include "unitysdk/PFFNLFMJMKJ.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/BHGCFCKEDAP.h"
+#include "unitysdk/EGAFOPHOBAN.h"
 #include "unitysdk/Foundation/NativeMemoryBlob.h"
 #include "unitysdk/Foundation/NativeMemoryRequestHandle.h"
 #include "unitysdk/Foundation/NativeVariableArray_1.h"
-#include "unitysdk/OANIIFNKPDK.h"
-#include "unitysdk/PMBCHGNJMKF.h"
+#include "unitysdk/GEGKBEKBOJN.h"
+#include "unitysdk/JIPODHINPFC.h"
 #include "unitysdk/System/ReadOnlySpan_1_F48FB86071006F3E.h"
 #include "unitysdk/System/Span_1_9011FAD97750D224.h"
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
@@ -20,21 +20,21 @@ namespace MoleMole::Photo { class Skeleton; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Animator; }
 
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_BHDFOAEAGHM_OFFSET UNITYSDK_OFFSET(0x1194E270)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_CNBEOBKNCHD_OFFSET UNITYSDK_OFFSET(0x1194D930)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_CREATE_OFFSET UNITYSDK_OFFSET(0x1194AD80)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_GET_DYNAMICMEMORYCOUNT_OFFSET UNITYSDK_OFFSET(0x1194D390)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_HAACGBPDBEL_OFFSET UNITYSDK_OFFSET(0x1194E7B0)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_HCNJJMAHKHK_OFFSET UNITYSDK_OFFSET(0x1194DF10)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_LKIKCGDHDHN_OFFSET UNITYSDK_OFFSET(0x1194E400)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_MCAJJHDAHCG_OFFSET UNITYSDK_OFFSET(0x1194DBB0)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_NFEMHIJAKND_OFFSET UNITYSDK_OFFSET(0x1194DA50)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_REQUEST_OFFSET UNITYSDK_OFFSET(0x1194D3A0)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1194D920)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_CKFAIHHFIMN_OFFSET UNITYSDK_OFFSET(0x14756D40)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_CREATE_OFFSET UNITYSDK_OFFSET(0x14753300)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_DEEKJONJCMK_OFFSET UNITYSDK_OFFSET(0x14756210)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_FLJHNBGPFMB_OFFSET UNITYSDK_OFFSET(0x14756830)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_GDPCCHONOPG_OFFSET UNITYSDK_OFFSET(0x14756BE0)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_GET_DYNAMICMEMORYCOUNT_OFFSET UNITYSDK_OFFSET(0x14755910)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_IPFNBMKHINC_OFFSET UNITYSDK_OFFSET(0x14755EB0)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_MOFLGFNDOON_OFFSET UNITYSDK_OFFSET(0x147564D0)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_OIKLGLKBKLB_OFFSET UNITYSDK_OFFSET(0x14756340)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_REQUEST_OFFSET UNITYSDK_OFFSET(0x14755920)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14755EA0)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int PlayableGraphReferenceCurveConfig_TypeDefinitionIndex = 68681;
+	inline static constexpr unsigned int PlayableGraphReferenceCurveConfig_TypeDefinitionIndex = 42781;
 
 	class PlayableGraphReferenceCurveConfig : public ::System::Object
 	{
@@ -45,16 +45,16 @@ namespace MoleMole::Photo
 		// static const ::System::Int32 IntegrateAllocIndex = 0x3; // 0x0
 		// static const ::System::Int32 AllocCount = 0x4; // 0x0
 		::UnityEngine::AnimationCurve* curve; // 0x10
-		::IDCGMDKLNED flag; // 0x18
+		::KGDLFJAMEDL flag; // 0x18
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG__CTOR_OFFSET))(this);
 		}
 
-		::BHGCFCKEDAP Create(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::Animator* ICAAMDMMDDJ, ::PMBCHGNJMKF& AAOCANGHBDG, ::Foundation::NativeMemory* HOMNNKAIOHF, ::System::ReadOnlySpan_1_F48FB86071006F3E<::Foundation::NativeMemoryRequestHandle> BBCMGINHDNK)
+		::EGAFOPHOBAN Create(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::Animator* OMAKEFHEICM, ::GEGKBEKBOJN& JFOCNGJBBPF, ::Foundation::NativeMemory* MHJNJEMEPHH, ::System::ReadOnlySpan_1_F48FB86071006F3E<::Foundation::NativeMemoryRequestHandle> MDFAPBGMKPJ)
 		{
-			return ((::BHGCFCKEDAP(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::Animator*, ::PMBCHGNJMKF&, ::Foundation::NativeMemory*, ::System::ReadOnlySpan_1_F48FB86071006F3E<::Foundation::NativeMemoryRequestHandle>))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_CREATE_OFFSET))(this, MHPNGBGGMMN, ICAAMDMMDDJ, AAOCANGHBDG, HOMNNKAIOHF, BBCMGINHDNK);
+			return ((::EGAFOPHOBAN(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::Animator*, ::GEGKBEKBOJN&, ::Foundation::NativeMemory*, ::System::ReadOnlySpan_1_F48FB86071006F3E<::Foundation::NativeMemoryRequestHandle>))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_CREATE_OFFSET))(this, EEMMJIIDEIO, OMAKEFHEICM, JFOCNGJBBPF, MHJNJEMEPHH, MDFAPBGMKPJ);
 		}
 
 		::System::Int32 get_DynamicMemoryCount()
@@ -62,44 +62,44 @@ namespace MoleMole::Photo
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_GET_DYNAMICMEMORYCOUNT_OFFSET))(this);
 		}
 
-		::System::Void Request(::UnityEngine::Animator* ICAAMDMMDDJ, ::MoleMole::Photo::Skeleton* NEGDIIDKGIA, ::Foundation::NativeMemoryBuilder* GENNIFDPOAM, ::System::Span_1_9011FAD97750D224<::Foundation::NativeMemoryRequestHandle> AJMCCOEAIFE)
+		::System::Void Request(::UnityEngine::Animator* OMAKEFHEICM, ::MoleMole::Photo::Skeleton* CCFKLDBOFHO, ::Foundation::NativeMemoryBuilder* EGCKBJEDPEB, ::System::Span_1_9011FAD97750D224<::Foundation::NativeMemoryRequestHandle> KFDENPFLIEI)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Animator*, ::MoleMole::Photo::Skeleton*, ::Foundation::NativeMemoryBuilder*, ::System::Span_1_9011FAD97750D224<::Foundation::NativeMemoryRequestHandle>))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_REQUEST_OFFSET))(this, ICAAMDMMDDJ, NEGDIIDKGIA, GENNIFDPOAM, AJMCCOEAIFE);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Animator*, ::MoleMole::Photo::Skeleton*, ::Foundation::NativeMemoryBuilder*, ::System::Span_1_9011FAD97750D224<::Foundation::NativeMemoryRequestHandle>))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_REQUEST_OFFSET))(this, OMAKEFHEICM, CCFKLDBOFHO, EGCKBJEDPEB, KFDENPFLIEI);
 		}
 
-		::System::Boolean CNBEOBKNCHD(::Foundation::NativeMemory* KCMFABOHGCD, ::Foundation::NativeMemoryRequestHandle HPCILAJBBHH, ::Foundation::NativeVariableArray_1<::OANIIFNKPDK>& PHHDHIBOCKA)
+		::System::Boolean IPFNBMKHINC(::Foundation::NativeMemory* EDDFMENHOOM, ::Foundation::NativeMemoryRequestHandle LMHGPLJONJO, ::Foundation::NativeMemoryBlob& GLOKBHBFPLB)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::Foundation::NativeMemory*, ::Foundation::NativeMemoryRequestHandle, ::Foundation::NativeVariableArray_1<::OANIIFNKPDK>&))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_CNBEOBKNCHD_OFFSET))(this, KCMFABOHGCD, HPCILAJBBHH, PHHDHIBOCKA);
+			return ((::System::Boolean(*)(::PVOID, ::Foundation::NativeMemory*, ::Foundation::NativeMemoryRequestHandle, ::Foundation::NativeMemoryBlob&))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_IPFNBMKHINC_OFFSET))(this, EDDFMENHOOM, LMHGPLJONJO, GLOKBHBFPLB);
 		}
 
-		static ::System::Void NFEMHIJAKND(::UnityEngine::Keyframe& FFKBEGIHIGG, ::UnityEngine::Keyframe& CKADGLGJJAB, ::Foundation::NativeMemoryBlob CJLBBGMPBDP, ::System::Int32& BOGPAHGJOJK, ::IGOJCCPHHAC IMOAKEGINJP)
+		static ::System::Void DEEKJONJCMK(::UnityEngine::Keyframe& BIEMAHMEEOM, ::UnityEngine::Keyframe& KHENOEGPMPK, ::Foundation::NativeMemoryBlob CMNONAEPHDE, ::System::Int32& FEFLDILBLMD, ::PFFNLFMJMKJ FGEPOFPEBBO)
 		{
-			return ((::System::Void(*)(::UnityEngine::Keyframe&, ::UnityEngine::Keyframe&, ::Foundation::NativeMemoryBlob, ::System::Int32&, ::IGOJCCPHHAC))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_NFEMHIJAKND_OFFSET))(FFKBEGIHIGG, CKADGLGJJAB, CJLBBGMPBDP, BOGPAHGJOJK, IMOAKEGINJP);
+			return ((::System::Void(*)(::UnityEngine::Keyframe&, ::UnityEngine::Keyframe&, ::Foundation::NativeMemoryBlob, ::System::Int32&, ::PFFNLFMJMKJ))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_DEEKJONJCMK_OFFSET))(BIEMAHMEEOM, KHENOEGPMPK, CMNONAEPHDE, FEFLDILBLMD, FGEPOFPEBBO);
 		}
 
-		::System::Boolean MCAJJHDAHCG(::Foundation::NativeMemory* KCMFABOHGCD, ::Foundation::NativeMemoryRequestHandle ACLAAGKMJCF, ::Foundation::NativeMemoryBlob& PHHDHIBOCKA)
+		static ::System::Void OIKLGLKBKLB(::UnityEngine::Keyframe& BIEMAHMEEOM, ::UnityEngine::Keyframe& KHENOEGPMPK, ::Foundation::NativeMemoryBlob CMNONAEPHDE, ::System::Int32& FEFLDILBLMD, ::PFFNLFMJMKJ FGEPOFPEBBO)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::Foundation::NativeMemory*, ::Foundation::NativeMemoryRequestHandle, ::Foundation::NativeMemoryBlob&))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_MCAJJHDAHCG_OFFSET))(this, KCMFABOHGCD, ACLAAGKMJCF, PHHDHIBOCKA);
+			return ((::System::Void(*)(::UnityEngine::Keyframe&, ::UnityEngine::Keyframe&, ::Foundation::NativeMemoryBlob, ::System::Int32&, ::PFFNLFMJMKJ))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_OIKLGLKBKLB_OFFSET))(BIEMAHMEEOM, KHENOEGPMPK, CMNONAEPHDE, FEFLDILBLMD, FGEPOFPEBBO);
 		}
 
-		::System::Boolean HCNJJMAHKHK(::Foundation::NativeMemory* KCMFABOHGCD, ::Foundation::NativeMemoryRequestHandle CDAMAAPCCBM, ::Foundation::NativeMemoryBlob& PHHDHIBOCKA)
+		::System::Boolean MOFLGFNDOON(::Foundation::NativeMemory* EDDFMENHOOM, ::Foundation::NativeMemoryRequestHandle AFKOHGHIMFD, ::Foundation::NativeMemoryBlob& GLOKBHBFPLB)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::Foundation::NativeMemory*, ::Foundation::NativeMemoryRequestHandle, ::Foundation::NativeMemoryBlob&))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_HCNJJMAHKHK_OFFSET))(this, KCMFABOHGCD, CDAMAAPCCBM, PHHDHIBOCKA);
+			return ((::System::Boolean(*)(::PVOID, ::Foundation::NativeMemory*, ::Foundation::NativeMemoryRequestHandle, ::Foundation::NativeMemoryBlob&))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_MOFLGFNDOON_OFFSET))(this, EDDFMENHOOM, AFKOHGHIMFD, GLOKBHBFPLB);
 		}
 
-		static ::System::Void BHDFOAEAGHM(::UnityEngine::Keyframe& FFKBEGIHIGG, ::UnityEngine::Keyframe& CKADGLGJJAB, ::Foundation::NativeMemoryBlob CJLBBGMPBDP, ::System::Int32& BOGPAHGJOJK, ::IGOJCCPHHAC IMOAKEGINJP)
+		::System::Boolean FLJHNBGPFMB(::Foundation::NativeMemory* EDDFMENHOOM, ::Foundation::NativeMemoryRequestHandle MAMKBIGOEFB, ::Foundation::NativeMemoryBlob& GLOKBHBFPLB)
 		{
-			return ((::System::Void(*)(::UnityEngine::Keyframe&, ::UnityEngine::Keyframe&, ::Foundation::NativeMemoryBlob, ::System::Int32&, ::IGOJCCPHHAC))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_BHDFOAEAGHM_OFFSET))(FFKBEGIHIGG, CKADGLGJJAB, CJLBBGMPBDP, BOGPAHGJOJK, IMOAKEGINJP);
+			return ((::System::Boolean(*)(::PVOID, ::Foundation::NativeMemory*, ::Foundation::NativeMemoryRequestHandle, ::Foundation::NativeMemoryBlob&))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_FLJHNBGPFMB_OFFSET))(this, EDDFMENHOOM, MAMKBIGOEFB, GLOKBHBFPLB);
 		}
 
-		::System::Boolean LKIKCGDHDHN(::Foundation::NativeMemory* KCMFABOHGCD, ::Foundation::NativeMemoryRequestHandle KGLGHNANAEG, ::Foundation::NativeMemoryBlob& PHHDHIBOCKA)
+		static ::System::Void GDPCCHONOPG(::UnityEngine::Keyframe& BIEMAHMEEOM, ::UnityEngine::Keyframe& KHENOEGPMPK, ::Foundation::NativeMemoryBlob CMNONAEPHDE, ::System::Int32& FEFLDILBLMD, ::PFFNLFMJMKJ FGEPOFPEBBO)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::Foundation::NativeMemory*, ::Foundation::NativeMemoryRequestHandle, ::Foundation::NativeMemoryBlob&))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_LKIKCGDHDHN_OFFSET))(this, KCMFABOHGCD, KGLGHNANAEG, PHHDHIBOCKA);
+			return ((::System::Void(*)(::UnityEngine::Keyframe&, ::UnityEngine::Keyframe&, ::Foundation::NativeMemoryBlob, ::System::Int32&, ::PFFNLFMJMKJ))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_GDPCCHONOPG_OFFSET))(BIEMAHMEEOM, KHENOEGPMPK, CMNONAEPHDE, FEFLDILBLMD, FGEPOFPEBBO);
 		}
 
-		static ::System::Void HAACGBPDBEL(::UnityEngine::Keyframe& FFKBEGIHIGG, ::UnityEngine::Keyframe& CKADGLGJJAB, ::Foundation::NativeMemoryBlob CJLBBGMPBDP, ::System::Int32& BOGPAHGJOJK, ::IGOJCCPHHAC IMOAKEGINJP)
+		::System::Boolean CKFAIHHFIMN(::Foundation::NativeMemory* EDDFMENHOOM, ::Foundation::NativeMemoryRequestHandle ODKENGMNCLL, ::Foundation::NativeVariableArray_1<::JIPODHINPFC>& GLOKBHBFPLB)
 		{
-			return ((::System::Void(*)(::UnityEngine::Keyframe&, ::UnityEngine::Keyframe&, ::Foundation::NativeMemoryBlob, ::System::Int32&, ::IGOJCCPHHAC))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_HAACGBPDBEL_OFFSET))(FFKBEGIHIGG, CKADGLGJJAB, CJLBBGMPBDP, BOGPAHGJOJK, IMOAKEGINJP);
+			return ((::System::Boolean(*)(::PVOID, ::Foundation::NativeMemory*, ::Foundation::NativeMemoryRequestHandle, ::Foundation::NativeVariableArray_1<::JIPODHINPFC>&))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHREFERENCECURVECONFIG_CKFAIHHFIMN_OFFSET))(this, EDDFMENHOOM, ODKENGMNCLL, GLOKBHBFPLB);
 		}
 	};
 }

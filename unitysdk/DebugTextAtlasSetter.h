@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define DEBUGTEXTATLASSETTER_START_OFFSET UNITYSDK_OFFSET(0x200438A0)
-#define DEBUGTEXTATLASSETTER_UPDATE_OFFSET UNITYSDK_OFFSET(0x20043A90)
-#define DEBUGTEXTATLASSETTER__CTOR_OFFSET UNITYSDK_OFFSET(0x20043AD0)
+#define DEBUGTEXTATLASSETTER_START_OFFSET UNITYSDK_OFFSET(0x214E8D40)
+#define DEBUGTEXTATLASSETTER_UPDATE_OFFSET UNITYSDK_OFFSET(0x214E8F30)
+#define DEBUGTEXTATLASSETTER__CTOR_OFFSET UNITYSDK_OFFSET(0x214E8F70)
 
-inline static constexpr unsigned int DebugTextAtlasSetter_TypeDefinitionIndex = 96714;
+inline static constexpr unsigned int DebugTextAtlasSetter_TypeDefinitionIndex = 100778;
 
 class DebugTextAtlasSetter : public ::UnityEngine::MonoBehaviour
 {

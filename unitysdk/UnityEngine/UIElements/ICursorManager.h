@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int ICursorManager_TypeDefinitionIndex = 27459;
+	inline static constexpr unsigned int ICursorManager_TypeDefinitionIndex = 28353;
 
 	class ICursorManager
 	{

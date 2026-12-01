@@ -6,11 +6,11 @@ namespace MoleMole::Config { class AnimatorZone; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_SKILLCHARACTERANIMATORZONEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1249EA10)
+#define MOLEMOLE_SKILLCHARACTERANIMATORZONEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x14814B70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SkillCharacterAnimatorZoneData_TypeDefinitionIndex = 65390;
+	inline static constexpr unsigned int SkillCharacterAnimatorZoneData_TypeDefinitionIndex = 75643;
 
 	class SkillCharacterAnimatorZoneData : public ::Foundation::MihoyoSerializedScriptableObject
 	{

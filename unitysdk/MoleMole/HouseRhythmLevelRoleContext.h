@@ -4,11 +4,11 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_HOUSERHYTHMLEVELROLECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x162D1D30)
+#define MOLEMOLE_HOUSERHYTHMLEVELROLECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1954A2D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int HouseRhythmLevelRoleContext_TypeDefinitionIndex = 86518;
+	inline static constexpr unsigned int HouseRhythmLevelRoleContext_TypeDefinitionIndex = 78514;
 
 	class HouseRhythmLevelRoleContext : public ::MoleMole::UIControllerContextBase
 	{

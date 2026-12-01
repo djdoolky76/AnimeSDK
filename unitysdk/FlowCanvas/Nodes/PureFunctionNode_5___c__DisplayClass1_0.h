@@ -7,7 +7,7 @@ namespace FlowCanvas::Nodes { template <typename T1, typename T2, typename T3, t
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int PureFunctionNode_5___c__DisplayClass1_0_TypeDefinitionIndex = 30644;
+	inline static constexpr unsigned int PureFunctionNode_5___c__DisplayClass1_0_TypeDefinitionIndex = 31418;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5>
 	class PureFunctionNode_5___c__DisplayClass1_0 : public ::System::Object

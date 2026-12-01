@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/PlanarReflectionCubeProbe_NativeSRP.h"
 
-#define PLANARREFLECTIONCUBEPROBE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DD6C0)
+#define PLANARREFLECTIONCUBEPROBE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFB6380)
 
-inline static constexpr unsigned int PlanarReflectionCubeProbe_TypeDefinitionIndex = 26264;
+inline static constexpr unsigned int PlanarReflectionCubeProbe_TypeDefinitionIndex = 27984;
 
 class PlanarReflectionCubeProbe : public ::UnityEngine::NAPRenderPipeline0::PlanarReflectionCubeProbe_NativeSRP
 {

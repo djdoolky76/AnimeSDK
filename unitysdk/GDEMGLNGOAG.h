@@ -1,0 +1,68 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BCHOLDOPJHK.h"
+#include "unitysdk/System/Object.h"
+
+class BCNPJJCEJPI;
+class CDODCEGNFND;
+class LLCDNGJDBDO;
+namespace System { class String; }
+
+#define GDEMGLNGOAG_EFFCNMKLBLL_OFFSET UNITYSDK_OFFSET(0x19899800)
+#define GDEMGLNGOAG_FABICBDPDFP_OFFSET UNITYSDK_OFFSET(0x198997F0)
+#define GDEMGLNGOAG_FADFCFEIGFG_OFFSET UNITYSDK_OFFSET(0x198999E0)
+#define GDEMGLNGOAG_KMFHNLFLGMP_OFFSET UNITYSDK_OFFSET(0x19899790)
+#define GDEMGLNGOAG_NIJJGKDCMMK_OFFSET UNITYSDK_OFFSET(0x198997A0)
+#define GDEMGLNGOAG_OCJELKMFMPF_OFFSET UNITYSDK_OFFSET(0x198999A0)
+#define GDEMGLNGOAG_PPBCKPPJHCF_OFFSET UNITYSDK_OFFSET(0x19899940)
+#define GDEMGLNGOAG__CTOR_OFFSET UNITYSDK_OFFSET(0x198995D0)
+
+inline static constexpr unsigned int GDEMGLNGOAG_TypeDefinitionIndex = 93650;
+
+class GDEMGLNGOAG : public ::System::Object
+{
+public:
+	::BCNPJJCEJPI* PJJOPOLEENF; // 0x10
+	::CDODCEGNFND* DIFODDPNPPH; // 0x18
+	::BCHOLDOPJHK _KEBCLAEDNHP_k__BackingField; // 0x20
+
+	::System::Void _ctor(::System::UInt32 NPEBDKCKMOI)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + GDEMGLNGOAG__CTOR_OFFSET))(this, NPEBDKCKMOI);
+	}
+
+	::BCHOLDOPJHK KMFHNLFLGMP()
+	{
+		return ((::BCHOLDOPJHK(*)(::PVOID))((::PBYTE)hIl2Cpp + GDEMGLNGOAG_KMFHNLFLGMP_OFFSET))(this);
+	}
+
+	::System::Int32 NIJJGKDCMMK()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + GDEMGLNGOAG_NIJJGKDCMMK_OFFSET))(this);
+	}
+
+	::System::Void FABICBDPDFP(::BCHOLDOPJHK HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::BCHOLDOPJHK))((::PBYTE)hIl2Cpp + GDEMGLNGOAG_FABICBDPDFP_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::LLCDNGJDBDO* EFFCNMKLBLL()
+	{
+		return ((::LLCDNGJDBDO*(*)(::PVOID))((::PBYTE)hIl2Cpp + GDEMGLNGOAG_EFFCNMKLBLL_OFFSET))(this);
+	}
+
+	::System::Int32 PPBCKPPJHCF()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + GDEMGLNGOAG_PPBCKPPJHCF_OFFSET))(this);
+	}
+
+	::BCNPJJCEJPI* OCJELKMFMPF()
+	{
+		return ((::BCNPJJCEJPI*(*)(::PVOID))((::PBYTE)hIl2Cpp + GDEMGLNGOAG_OCJELKMFMPF_OFFSET))(this);
+	}
+
+	::System::String* FADFCFEIGFG()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + GDEMGLNGOAG_FADFCFEIGFG_OFFSET))(this);
+	}
+};

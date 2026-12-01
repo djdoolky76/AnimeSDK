@@ -5,7 +5,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeHashSetView_3_Element_TypeDefinitionIndex = 9105;
+	inline static constexpr unsigned int NativeHashSetView_3_Element_TypeDefinitionIndex = 9126;
 
 	template <typename T1, typename T2, typename T3>
 	struct alignas(8) NativeHashSetView_3_Element

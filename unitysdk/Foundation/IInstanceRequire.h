@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IInstanceRequire_TypeDefinitionIndex = 8200;
+	inline static constexpr unsigned int IInstanceRequire_TypeDefinitionIndex = 8172;
 
 	class IInstanceRequire
 	{

@@ -10,13 +10,13 @@ namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BEHAVIORDESIGNER_RUNTIME_TASKFIELDASSIGNER_SETTASKFIELD_OFFSET UNITYSDK_OFFSET(0x97D890)
-#define BEHAVIORDESIGNER_RUNTIME_TASKFIELDASSIGNER__CTOR_1_OFFSET UNITYSDK_OFFSET(0x97D860)
-#define BEHAVIORDESIGNER_RUNTIME_TASKFIELDASSIGNER__CTOR_OFFSET UNITYSDK_OFFSET(0x97D840)
+#define BEHAVIORDESIGNER_RUNTIME_TASKFIELDASSIGNER_SETTASKFIELD_OFFSET UNITYSDK_OFFSET(0xA018A0)
+#define BEHAVIORDESIGNER_RUNTIME_TASKFIELDASSIGNER__CTOR_1_OFFSET UNITYSDK_OFFSET(0xA01870)
+#define BEHAVIORDESIGNER_RUNTIME_TASKFIELDASSIGNER__CTOR_OFFSET UNITYSDK_OFFSET(0xA01850)
 
 namespace BehaviorDesigner::Runtime
 {
-	inline static constexpr unsigned int TaskFieldAssigner_TypeDefinitionIndex = 33442;
+	inline static constexpr unsigned int TaskFieldAssigner_TypeDefinitionIndex = 34350;
 
 	struct alignas(8) TaskFieldAssigner
 	{

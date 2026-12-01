@@ -4,7 +4,7 @@
 
 namespace BinaryTracingFramework::Foundation
 {
-	inline static constexpr unsigned int GuidUtils_GuidWarp__buffer_e__FixedBuffer_TypeDefinitionIndex = 34173;
+	inline static constexpr unsigned int GuidUtils_GuidWarp__buffer_e__FixedBuffer_TypeDefinitionIndex = 35081;
 
 	struct alignas(4) GuidUtils_GuidWarp__buffer_e__FixedBuffer
 	{

@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime::Tasks
 {
-	inline static constexpr unsigned int AbortType_TypeDefinitionIndex = 33530;
+	inline static constexpr unsigned int AbortType_TypeDefinitionIndex = 34438;
 
 	enum class AbortType : ::System::Int32
 	{

@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdMontageManager_MontageLayerMetaCache_TypeDefinitionIndex = 39856;
+	inline static constexpr unsigned int NPCCrowdMontageManager_MontageLayerMetaCache_TypeDefinitionIndex = 43356;
 
 	struct alignas(8) NPCCrowdMontageManager_MontageLayerMetaCache
 	{

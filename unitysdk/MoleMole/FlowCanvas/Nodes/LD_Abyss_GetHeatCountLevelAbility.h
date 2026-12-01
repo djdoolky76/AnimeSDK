@@ -3,12 +3,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSS_GETHEATCOUNTLEVELABILITY_INVOKE_OFFSET UNITYSDK_OFFSET(0x10D19C60)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSS_GETHEATCOUNTLEVELABILITY__CTOR_OFFSET UNITYSDK_OFFSET(0x10D19F20)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSS_GETHEATCOUNTLEVELABILITY_INVOKE_OFFSET UNITYSDK_OFFSET(0x12A92AD0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_ABYSS_GETHEATCOUNTLEVELABILITY__CTOR_OFFSET UNITYSDK_OFFSET(0x12A92D90)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_Abyss_GetHeatCountLevelAbility_TypeDefinitionIndex = 91126;
+	inline static constexpr unsigned int LD_Abyss_GetHeatCountLevelAbility_TypeDefinitionIndex = 66312;
 
 	class LD_Abyss_GetHeatCountLevelAbility
 	{

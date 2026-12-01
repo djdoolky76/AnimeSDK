@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int Graph_BBParameter_Formatter_1_TypeDefinitionIndex = 30753;
+	inline static constexpr unsigned int Graph_BBParameter_Formatter_1_TypeDefinitionIndex = 31551;
 
 	template <typename T>
 	class Graph_BBParameter_Formatter_1 : public ::System::Object

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CHESSSTATEMACHINE_CONNECTIONSETTING_GETTRANSITIONTIME_OFFSET UNITYSDK_OFFSET(0x1BA16B30)
-#define MOLEMOLE_CHESSSTATEMACHINE_CONNECTIONSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA16B80)
+#define MOLEMOLE_CHESSSTATEMACHINE_CONNECTIONSETTING_GETTRANSITIONTIME_OFFSET UNITYSDK_OFFSET(0x142B8FF0)
+#define MOLEMOLE_CHESSSTATEMACHINE_CONNECTIONSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x142B9040)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int ConnectionSetting_TypeDefinitionIndex = 82791;
+	inline static constexpr unsigned int ConnectionSetting_TypeDefinitionIndex = 73819;
 
 	class ConnectionSetting : public ::System::Object
 	{

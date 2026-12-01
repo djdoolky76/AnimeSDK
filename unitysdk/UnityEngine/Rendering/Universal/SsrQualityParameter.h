@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/SsrQuality.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SSRQUALITYPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x16E88C90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SSRQUALITYPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x12CD2F80)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SsrQualityParameter_TypeDefinitionIndex = 26177;
+	inline static constexpr unsigned int SsrQualityParameter_TypeDefinitionIndex = 27906;
 
 	class SsrQualityParameter
 	{

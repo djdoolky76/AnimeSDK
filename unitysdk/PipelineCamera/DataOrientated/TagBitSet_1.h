@@ -5,7 +5,7 @@
 
 namespace PipelineCamera::DataOrientated
 {
-	inline static constexpr unsigned int TagBitSet_1_TypeDefinitionIndex = 36392;
+	inline static constexpr unsigned int TagBitSet_1_TypeDefinitionIndex = 37310;
 
 	template <typename T>
 	struct alignas(4) TagBitSet_1

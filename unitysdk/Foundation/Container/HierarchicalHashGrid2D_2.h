@@ -7,7 +7,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int HierarchicalHashGrid2D_2_TypeDefinitionIndex = 8756;
+	inline static constexpr unsigned int HierarchicalHashGrid2D_2_TypeDefinitionIndex = 8746;
 
 	template <typename T1, typename T2>
 	struct alignas(8) HierarchicalHashGrid2D_2

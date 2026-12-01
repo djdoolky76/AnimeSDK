@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KHMPEOHFPBM.h"
+#include "unitysdk/System/Object.h"
+
+class DBLNCLEHJNN;
+class GOLKKNIFHMD;
+class LHBJBALOCAD;
+
+#define IKCCBHMBLPN_DNAKDJCKIMH_OFFSET UNITYSDK_OFFSET(0x18B6A760)
+#define IKCCBHMBLPN_LNHPEHNEGCF_OFFSET UNITYSDK_OFFSET(0x18B6A6E0)
+#define IKCCBHMBLPN_NDBNJODOKMF_OFFSET UNITYSDK_OFFSET(0x18B6A7B0)
+#define IKCCBHMBLPN__CTOR_OFFSET UNITYSDK_OFFSET(0x18B6A7F0)
+
+inline static constexpr unsigned int IKCCBHMBLPN_TypeDefinitionIndex = 61224;
+
+class IKCCBHMBLPN : public ::System::Object
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IKCCBHMBLPN__CTOR_OFFSET))(this);
+	}
+
+	::KHMPEOHFPBM LNHPEHNEGCF(::System::UInt32 HFCELLALNJC, ::GOLKKNIFHMD* JEDMMAJIIBK, ::DBLNCLEHJNN* OLJPLCKGFFD, ::LHBJBALOCAD*& FPEJPEMEPFM)
+	{
+		return ((::KHMPEOHFPBM(*)(::PVOID, ::System::UInt32, ::GOLKKNIFHMD*, ::DBLNCLEHJNN*, ::LHBJBALOCAD*&))((::PBYTE)hIl2Cpp + IKCCBHMBLPN_LNHPEHNEGCF_OFFSET))(this, HFCELLALNJC, JEDMMAJIIBK, OLJPLCKGFFD, FPEJPEMEPFM);
+	}
+
+	::System::Void DNAKDJCKIMH(::System::UInt32 HFCELLALNJC, ::GOLKKNIFHMD* JEDMMAJIIBK)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32, ::GOLKKNIFHMD*))((::PBYTE)hIl2Cpp + IKCCBHMBLPN_DNAKDJCKIMH_OFFSET))(this, HFCELLALNJC, JEDMMAJIIBK);
+	}
+
+	::System::Boolean NDBNJODOKMF()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + IKCCBHMBLPN_NDBNJODOKMF_OFFSET))(this);
+	}
+};

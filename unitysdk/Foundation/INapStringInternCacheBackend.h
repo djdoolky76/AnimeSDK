@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int INapStringInternCacheBackend_TypeDefinitionIndex = 8322;
+	inline static constexpr unsigned int INapStringInternCacheBackend_TypeDefinitionIndex = 7976;
 
 	class INapStringInternCacheBackend
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define COMICBUBBLEIMGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x193F1070)
+#define COMICBUBBLEIMGCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x103F7F30)
 
-inline static constexpr unsigned int ComicBubbleImgConfig_TypeDefinitionIndex = 53498;
+inline static constexpr unsigned int ComicBubbleImgConfig_TypeDefinitionIndex = 82116;
 
 class ComicBubbleImgConfig : public ::UnityEngine::MonoBehaviour
 {

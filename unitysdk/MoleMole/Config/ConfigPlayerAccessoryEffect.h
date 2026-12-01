@@ -7,11 +7,11 @@ namespace MoleMole { class ConfigOutlineObjectRenderer_Global; }
 namespace MoleMole { class ConfigOutlineObjectRenderer_Local; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGPLAYERACCESSORYEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B928FC0)
+#define MOLEMOLE_CONFIG_CONFIGPLAYERACCESSORYEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D169F70)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigPlayerAccessoryEffect_TypeDefinitionIndex = 88515;
+	inline static constexpr unsigned int ConfigPlayerAccessoryEffect_TypeDefinitionIndex = 89455;
 
 	class ConfigPlayerAccessoryEffect : public ::Foundation::MihoyoSerializedScriptableObject
 	{

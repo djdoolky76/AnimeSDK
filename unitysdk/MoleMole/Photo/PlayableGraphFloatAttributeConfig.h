@@ -4,18 +4,18 @@
 #include "unitysdk/PipelineCamera/SerializableHashString.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/Foundation/Unreal/FName.h"
-#include "unitysdk/LKEBCNKGCEA.h"
+#include "unitysdk/KPMPOLPGHIF.h"
 
 namespace System { class String; }
 namespace UnityEngine { class Animator; }
 
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHFLOATATTRIBUTECONFIG_APPLY_OFFSET UNITYSDK_OFFSET(0x12B86070)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHFLOATATTRIBUTECONFIG_GETMULTIPLIERCURVENAME_OFFSET UNITYSDK_OFFSET(0x12B85FE0)
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHFLOATATTRIBUTECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12B86420)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHFLOATATTRIBUTECONFIG_APPLY_OFFSET UNITYSDK_OFFSET(0x1B439860)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHFLOATATTRIBUTECONFIG_GETMULTIPLIERCURVENAME_OFFSET UNITYSDK_OFFSET(0x1B4397D0)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHFLOATATTRIBUTECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B439C10)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int PlayableGraphFloatAttributeConfig_TypeDefinitionIndex = 50594;
+	inline static constexpr unsigned int PlayableGraphFloatAttributeConfig_TypeDefinitionIndex = 44083;
 
 	class PlayableGraphFloatAttributeConfig : public ::System::Object
 	{
@@ -39,9 +39,9 @@ namespace MoleMole::Photo
 			return ((::Foundation::Unreal::FName(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHFLOATATTRIBUTECONFIG_GETMULTIPLIERCURVENAME_OFFSET))(this);
 		}
 
-		::System::Void Apply(::LKEBCNKGCEA& attribute, ::UnityEngine::Animator* animator)
+		::System::Void Apply(::KPMPOLPGHIF& attribute, ::UnityEngine::Animator* animator)
 		{
-			return ((::System::Void(*)(::PVOID, ::LKEBCNKGCEA&, ::UnityEngine::Animator*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHFLOATATTRIBUTECONFIG_APPLY_OFFSET))(this, attribute, animator);
+			return ((::System::Void(*)(::PVOID, ::KPMPOLPGHIF&, ::UnityEngine::Animator*))((::PBYTE)hIl2Cpp + MOLEMOLE_PHOTO_PLAYABLEGRAPHFLOATATTRIBUTECONFIG_APPLY_OFFSET))(this, attribute, animator);
 		}
 	};
 }

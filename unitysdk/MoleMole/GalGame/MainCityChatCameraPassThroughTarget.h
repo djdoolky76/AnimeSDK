@@ -3,11 +3,11 @@
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int MainCityChatCameraPassThroughTarget_TypeDefinitionIndex = 52412;
+	inline static constexpr unsigned int MainCityChatCameraPassThroughTarget_TypeDefinitionIndex = 84290;
 
 	enum class MainCityChatCameraPassThroughTarget : ::System::Int32
 	{
-		Original = 1,
 		Input = 0,
+		Original = 1,
 	};
 }

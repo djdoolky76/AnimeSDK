@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BOGHMNOJHMP.h"
+
+class FHINGBBAOKM;
+
+#define IPBAOEKKHGD_CHOAFCMLODE_OFFSET UNITYSDK_OFFSET(0x160BAC40)
+#define IPBAOEKKHGD_EMLOOBAKCDH_OFFSET UNITYSDK_OFFSET(0x160BAC50)
+#define IPBAOEKKHGD_GNKOMIEMKDG_OFFSET UNITYSDK_OFFSET(0x160BABD0)
+#define IPBAOEKKHGD__CTOR_OFFSET UNITYSDK_OFFSET(0x160BABC0)
+
+inline static constexpr unsigned int IPBAOEKKHGD_TypeDefinitionIndex = 67906;
+
+class IPBAOEKKHGD : public ::BOGHMNOJHMP
+{
+public:
+	::FHINGBBAOKM* _MCLCPCFGHJM_k__BackingField; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IPBAOEKKHGD__CTOR_OFFSET))(this);
+	}
+
+	static ::IPBAOEKKHGD* GNKOMIEMKDG()
+	{
+		return ((::IPBAOEKKHGD*(*)())((::PBYTE)hIl2Cpp + IPBAOEKKHGD_GNKOMIEMKDG_OFFSET))();
+	}
+
+	::FHINGBBAOKM* CHOAFCMLODE()
+	{
+		return ((::FHINGBBAOKM*(*)(::PVOID))((::PBYTE)hIl2Cpp + IPBAOEKKHGD_CHOAFCMLODE_OFFSET))(this);
+	}
+
+	::System::Void EMLOOBAKCDH(::FHINGBBAOKM* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::FHINGBBAOKM*))((::PBYTE)hIl2Cpp + IPBAOEKKHGD_EMLOOBAKCDH_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

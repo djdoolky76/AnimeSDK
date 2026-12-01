@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define MOLEMOLE_ROLEHUDSPCOLORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1044D6C0)
+#define MOLEMOLE_ROLEHUDSPCOLORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1189E2E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RoleHudSpColorConfig_TypeDefinitionIndex = 45314;
+	inline static constexpr unsigned int RoleHudSpColorConfig_TypeDefinitionIndex = 67846;
 
 	class RoleHudSpColorConfig : public ::System::Object
 	{

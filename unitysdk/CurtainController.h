@@ -4,18 +4,18 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-class GEIHCPAOKKK;
+class NPMDJLIFFLE;
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class Transform; }
 
-#define CURTAINCONTROLLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x12B96590)
-#define CURTAINCONTROLLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x12B96380)
-#define CURTAINCONTROLLER_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x12B96AD0)
-#define CURTAINCONTROLLER_START_OFFSET UNITYSDK_OFFSET(0x12B96840)
-#define CURTAINCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x12B97030)
+#define CURTAINCONTROLLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x16F70020)
+#define CURTAINCONTROLLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16F6FE10)
+#define CURTAINCONTROLLER_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x16F70560)
+#define CURTAINCONTROLLER_START_OFFSET UNITYSDK_OFFSET(0x16F702D0)
+#define CURTAINCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x16F70AD0)
 
-inline static constexpr unsigned int CurtainController_TypeDefinitionIndex = 85426;
+inline static constexpr unsigned int CurtainController_TypeDefinitionIndex = 64785;
 
 class CurtainController : public ::UnityEngine::MonoBehaviour
 {
@@ -33,7 +33,7 @@ public:
 	::System::Single transitionSpeed; // 0x54
 	::UnityEngine::Vector3 AvatarPosition; // 0x58
 	::UnityEngine::Vector3 LastAvatarPosion; // 0x64
-	::GEIHCPAOKKK* charModelComp; // 0x70
+	::NPMDJLIFFLE* charModelComp; // 0x70
 	::System::Boolean subscribed; // 0x78
 	::System::Byte _padding0[0x7];
 	::UnityEngine::MaterialPropertyBlock* mpb; // 0x80

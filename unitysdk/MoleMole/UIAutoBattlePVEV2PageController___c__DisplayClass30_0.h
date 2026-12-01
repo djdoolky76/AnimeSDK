@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HFAKENNLPND;
+class JOMKLPKBGNE;
 
-#define MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19F9BEA0)
-#define MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS30_0__ONCLICKLEFTTAB_B__0_OFFSET UNITYSDK_OFFSET(0x19F9BEB0)
+#define MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BFF68F0)
+#define MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS30_0__ONCLICKLEFTTAB_B__0_OFFSET UNITYSDK_OFFSET(0x1BFF6900)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAutoBattlePVEV2PageController___c__DisplayClass30_0_TypeDefinitionIndex = 69386;
+	inline static constexpr unsigned int UIAutoBattlePVEV2PageController___c__DisplayClass30_0_TypeDefinitionIndex = 55682;
 
 	class UIAutoBattlePVEV2PageController___c__DisplayClass30_0 : public ::System::Object
 	{
@@ -21,9 +21,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS30_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _OnClickLeftTab_b__0(::HFAKENNLPND* x)
+		::System::Boolean _OnClickLeftTab_b__0(::JOMKLPKBGNE* x)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::HFAKENNLPND*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS30_0__ONCLICKLEFTTAB_B__0_OFFSET))(this, x);
+			return ((::System::Boolean(*)(::PVOID, ::JOMKLPKBGNE*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIAUTOBATTLEPVEV2PAGECONTROLLER___C__DISPLAYCLASS30_0__ONCLICKLEFTTAB_B__0_OFFSET))(this, x);
 		}
 	};
 }

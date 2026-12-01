@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::TerrainAPI
 {
-	inline static constexpr unsigned int TerrainUtility_TerrainMap_ErrorCode_TypeDefinitionIndex = 32581;
+	inline static constexpr unsigned int TerrainUtility_TerrainMap_ErrorCode_TypeDefinitionIndex = 33489;
 
 	enum class TerrainUtility_TerrainMap_ErrorCode : ::System::Int32
 	{

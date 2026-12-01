@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_CAMERAOFFSETINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x18FF0EE0)
+#define MOLEMOLE_UIQUESTIONSANSWERCONFIGMONO_CAMERAOFFSETINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x183F65F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIQuestionsAnswerConfigMono_CameraOffsetInfo_TypeDefinitionIndex = 61851;
+	inline static constexpr unsigned int UIQuestionsAnswerConfigMono_CameraOffsetInfo_TypeDefinitionIndex = 58158;
 
 	class UIQuestionsAnswerConfigMono_CameraOffsetInfo : public ::System::Object
 	{

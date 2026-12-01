@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GRAPHREGISTRYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x13EE58C0)
+#define MOLEMOLE_GRAPHREGISTRYINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x152F8650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GraphRegistryInfo_TypeDefinitionIndex = 83365;
+	inline static constexpr unsigned int GraphRegistryInfo_TypeDefinitionIndex = 70577;
 
 	class GraphRegistryInfo : public ::System::Object
 	{

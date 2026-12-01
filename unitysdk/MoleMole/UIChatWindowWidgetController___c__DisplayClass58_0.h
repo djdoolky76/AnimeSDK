@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIChatWindowWidgetController; }
 
-#define MOLEMOLE_UICHATWINDOWWIDGETCONTROLLER___C__DISPLAYCLASS58_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17EE0FB0)
-#define MOLEMOLE_UICHATWINDOWWIDGETCONTROLLER___C__DISPLAYCLASS58_0__ONCLICKSENDFRIENDEMOJI_B__0_OFFSET UNITYSDK_OFFSET(0x17EE0FC0)
+#define MOLEMOLE_UICHATWINDOWWIDGETCONTROLLER___C__DISPLAYCLASS58_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B35AF10)
+#define MOLEMOLE_UICHATWINDOWWIDGETCONTROLLER___C__DISPLAYCLASS58_0__ONCLICKSENDFRIENDEMOJI_B__0_OFFSET UNITYSDK_OFFSET(0x1B35AF20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIChatWindowWidgetController___c__DisplayClass58_0_TypeDefinitionIndex = 73438;
+	inline static constexpr unsigned int UIChatWindowWidgetController___c__DisplayClass58_0_TypeDefinitionIndex = 43790;
 
 	class UIChatWindowWidgetController___c__DisplayClass58_0 : public ::System::Object
 	{

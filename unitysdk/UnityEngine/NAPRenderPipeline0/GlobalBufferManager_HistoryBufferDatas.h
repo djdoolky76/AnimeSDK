@@ -5,12 +5,12 @@
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_GLOBALBUFFERMANAGER_HISTORYBUFFERDATAS_RELEASE_OFFSET UNITYSDK_OFFSET(0x1E648170)
-#define UNITYENGINE_NAPRENDERPIPELINE0_GLOBALBUFFERMANAGER_HISTORYBUFFERDATAS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E648380)
+#define UNITYENGINE_NAPRENDERPIPELINE0_GLOBALBUFFERMANAGER_HISTORYBUFFERDATAS_RELEASE_OFFSET UNITYSDK_OFFSET(0x1FD5EC50)
+#define UNITYENGINE_NAPRENDERPIPELINE0_GLOBALBUFFERMANAGER_HISTORYBUFFERDATAS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD5EE60)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int GlobalBufferManager_HistoryBufferDatas_TypeDefinitionIndex = 6035;
+	inline static constexpr unsigned int GlobalBufferManager_HistoryBufferDatas_TypeDefinitionIndex = 6038;
 
 	class GlobalBufferManager_HistoryBufferDatas : public ::System::Object
 	{

@@ -3,27 +3,27 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/MoleMole/UIFriendChatSpecialWidgetController_ForumPostDataResult.h"
 
-class KCEGEPBLFEF;
+class IIBFLFHJMID;
 namespace MoleMole { class UIFriendChatSpecialWidgetController; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS39_0__CTOR_OFFSET UNITYSDK_OFFSET(0x184C2190)
-#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS39_0__INITSHARESELFFORUMPOSTUIVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x184C21A0)
-#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS39_0__INITSHARESELFFORUMPOSTUIVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x184C2450)
-#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS39_0__INITSHARESELFFORUMPOSTUIVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x184C25F0)
+#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS39_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A842A70)
+#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS39_0__INITSHARESELFFORUMPOSTUIVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1A842A80)
+#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS39_0__INITSHARESELFFORUMPOSTUIVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1A842D30)
+#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER___C__DISPLAYCLASS39_0__INITSHARESELFFORUMPOSTUIVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x1A842ED0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendChatSpecialWidgetController___c__DisplayClass39_0_TypeDefinitionIndex = 87413;
+	inline static constexpr unsigned int UIFriendChatSpecialWidgetController___c__DisplayClass39_0_TypeDefinitionIndex = 66473;
 
 	class UIFriendChatSpecialWidgetController___c__DisplayClass39_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIFriendChatSpecialWidgetController* __4__this; // 0x10
-		::KCEGEPBLFEF* forumPost; // 0x18
-		::UnityEngine::Events::UnityAction* __9__1; // 0x20
-		::System::Action_1<::System::Object*>* __9__2; // 0x28
+		::UnityEngine::Events::UnityAction* __9__1; // 0x10
+		::IIBFLFHJMID* forumPost; // 0x18
+		::System::Action_1<::System::Object*>* __9__2; // 0x20
+		::MoleMole::UIFriendChatSpecialWidgetController* __4__this; // 0x28
 
 		::System::Void _ctor()
 		{

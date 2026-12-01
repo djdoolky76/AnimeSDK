@@ -7,12 +7,12 @@ namespace SQLite { class CreateTablesResult; }
 namespace SQLite { class SQLiteConnectionWithLock; }
 namespace System { class Type; }
 
-#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS42_0__CREATETABLESASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1ECF61C0)
-#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF3580)
+#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS42_0__CREATETABLESASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x20470070)
+#define SQLITE_SQLITEASYNCCONNECTION___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2046D430)
 
 namespace SQLite
 {
-	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass42_0_TypeDefinitionIndex = 37094;
+	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass42_0_TypeDefinitionIndex = 38012;
 
 	class SQLiteAsyncConnection___c__DisplayClass42_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace SQLite
 {
-	inline static constexpr unsigned int ISQLiteAsyncConnection_TypeDefinitionIndex = 37084;
+	inline static constexpr unsigned int ISQLiteAsyncConnection_TypeDefinitionIndex = 38002;
 
 	class ISQLiteAsyncConnection
 	{

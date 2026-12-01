@@ -10,13 +10,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_NODETOGGLER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EBB0F30)
-#define NODECANVAS_BEHAVIOURTREES_NODETOGGLER_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x1EBB0EC0)
-#define NODECANVAS_BEHAVIOURTREES_NODETOGGLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB13B0)
+#define NODECANVAS_BEHAVIOURTREES_NODETOGGLER_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x2026A200)
+#define NODECANVAS_BEHAVIOURTREES_NODETOGGLER_ONGRAPHSTARTED_OFFSET UNITYSDK_OFFSET(0x2026A190)
+#define NODECANVAS_BEHAVIOURTREES_NODETOGGLER__CTOR_OFFSET UNITYSDK_OFFSET(0x2026A680)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int NodeToggler_TypeDefinitionIndex = 29232;
+	inline static constexpr unsigned int NodeToggler_TypeDefinitionIndex = 30057;
 
 	class NodeToggler : public ::NodeCanvas::BehaviourTrees::BTNode
 	{

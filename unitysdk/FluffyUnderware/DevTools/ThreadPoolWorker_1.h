@@ -10,7 +10,7 @@ namespace System::Threading { class WaitCallback; }
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int ThreadPoolWorker_1_TypeDefinitionIndex = 28424;
+	inline static constexpr unsigned int ThreadPoolWorker_1_TypeDefinitionIndex = 29320;
 
 	template <typename T>
 	class ThreadPoolWorker_1 : public ::System::Object

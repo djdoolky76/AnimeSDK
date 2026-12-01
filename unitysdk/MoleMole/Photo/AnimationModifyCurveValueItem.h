@@ -5,12 +5,12 @@
 
 namespace MoleMole::Photo { class PlayableGraphReferenceCurveConfig; }
 
-#define MOLEMOLE_PHOTO_ANIMATIONMODIFYCURVEVALUEITEM_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x15AD07C0)
-#define MOLEMOLE_PHOTO_ANIMATIONMODIFYCURVEVALUEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x15AD0820)
+#define MOLEMOLE_PHOTO_ANIMATIONMODIFYCURVEVALUEITEM_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x17A6A260)
+#define MOLEMOLE_PHOTO_ANIMATIONMODIFYCURVEVALUEITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x17A6A2C0)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int AnimationModifyCurveValueItem_TypeDefinitionIndex = 45459;
+	inline static constexpr unsigned int AnimationModifyCurveValueItem_TypeDefinitionIndex = 43999;
 
 	class AnimationModifyCurveValueItem : public ::System::Object
 	{

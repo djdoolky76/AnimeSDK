@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/FlowCanvas/Flow.h"
 
-#define FLOWCANVAS_NODES_LATCHINT___C__DISPLAYCLASS2_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1DE97A30)
-#define FLOWCANVAS_NODES_LATCHINT___C__DISPLAYCLASS2_1__REGISTERPORTS_B__1_OFFSET UNITYSDK_OFFSET(0x1DE97A40)
+#define FLOWCANVAS_NODES_LATCHINT___C__DISPLAYCLASS2_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E4F30)
+#define FLOWCANVAS_NODES_LATCHINT___C__DISPLAYCLASS2_1__REGISTERPORTS_B__1_OFFSET UNITYSDK_OFFSET(0x1F4E4F40)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LatchInt___c__DisplayClass2_1_TypeDefinitionIndex = 29675;
+	inline static constexpr unsigned int LatchInt___c__DisplayClass2_1_TypeDefinitionIndex = 31500;
 
 	template <typename T>
 	class LatchInt___c__DisplayClass2_1 : public ::System::Object

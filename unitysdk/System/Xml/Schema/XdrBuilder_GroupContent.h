@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_XML_SCHEMA_XDRBUILDER_GROUPCONTENT_COPY_1_OFFSET UNITYSDK_OFFSET(0x1E6FB220)
-#define SYSTEM_XML_SCHEMA_XDRBUILDER_GROUPCONTENT_COPY_OFFSET UNITYSDK_OFFSET(0x1E701EA0)
-#define SYSTEM_XML_SCHEMA_XDRBUILDER_GROUPCONTENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6F97F0)
+#define SYSTEM_XML_SCHEMA_XDRBUILDER_GROUPCONTENT_COPY_1_OFFSET UNITYSDK_OFFSET(0x1FE6B910)
+#define SYSTEM_XML_SCHEMA_XDRBUILDER_GROUPCONTENT_COPY_OFFSET UNITYSDK_OFFSET(0x1FE72560)
+#define SYSTEM_XML_SCHEMA_XDRBUILDER_GROUPCONTENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE69EE0)
 
 namespace System::Xml::Schema
 {
@@ -13,12 +13,12 @@ namespace System::Xml::Schema
 	class XdrBuilder_GroupContent : public ::System::Object
 	{
 	public:
-		::System::Boolean _HasMaxAttr; // 0x10
-		::System::Boolean _HasMinAttr; // 0x11
+		::System::Boolean _HasMinAttr; // 0x10
+		::System::Boolean _HasMaxAttr; // 0x11
 		::System::Byte _padding0[0x2];
-		::System::Int32 _Order; // 0x14
+		::System::UInt32 _MinVal; // 0x14
 		::System::UInt32 _MaxVal; // 0x18
-		::System::UInt32 _MinVal; // 0x1C
+		::System::Int32 _Order; // 0x1C
 
 		::System::Void _ctor()
 		{

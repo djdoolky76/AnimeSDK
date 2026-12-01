@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/SystemSettingContextBase.h"
 
-#define MOLEMOLE_SUBMITCANCELTOGGLESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14BC8F10)
+#define MOLEMOLE_SUBMITCANCELTOGGLESETTINGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18D28B90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SubmitCancelToggleSettingContext_TypeDefinitionIndex = 62517;
+	inline static constexpr unsigned int SubmitCancelToggleSettingContext_TypeDefinitionIndex = 89213;
 
 	class SubmitCancelToggleSettingContext : public ::MoleMole::SystemSettingContextBase
 	{

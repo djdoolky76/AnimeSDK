@@ -3,7 +3,7 @@
 
 namespace Octree::Native
 {
-	inline static constexpr unsigned int INativeUtils_TypeDefinitionIndex = 50577;
+	inline static constexpr unsigned int INativeUtils_TypeDefinitionIndex = 51974;
 
 	class INativeUtils
 	{

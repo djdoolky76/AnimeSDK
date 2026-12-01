@@ -1,42 +1,42 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MoleMole/UISafeAreaHandler_OFHBMCHLDDC.h"
+#include "unitysdk/MoleMole/UISafeAreaHandler_FBMOODBEHFC.h"
 #include "unitysdk/UnityEngine/EventSystems/UIBehaviour.h"
 #include "unitysdk/System/ValueTuple_4.h"
 #include "unitysdk/UnityEngine/Rect.h"
 
 namespace UnityEngine { class Canvas; }
 
-#define MOLEMOLE_UISAFEAREAHANDLER_AEHDIIDKIOK_OFFSET UNITYSDK_OFFSET(0x1480C9F0)
-#define MOLEMOLE_UISAFEAREAHANDLER_BJNOGPOCMNJ_1_OFFSET UNITYSDK_OFFSET(0x1480E4A0)
-#define MOLEMOLE_UISAFEAREAHANDLER_BJNOGPOCMNJ_OFFSET UNITYSDK_OFFSET(0x1480E870)
-#define MOLEMOLE_UISAFEAREAHANDLER_BMOGOLBNPCF_OFFSET UNITYSDK_OFFSET(0x1480E750)
-#define MOLEMOLE_UISAFEAREAHANDLER_DJFLFBMCHLH_OFFSET UNITYSDK_OFFSET(0x1480E860)
-#define MOLEMOLE_UISAFEAREAHANDLER_FFGLPEBPCBE_OFFSET UNITYSDK_OFFSET(0x1480E2E0)
-#define MOLEMOLE_UISAFEAREAHANDLER_GETSAFEAREARECT_OFFSET UNITYSDK_OFFSET(0x1480C590)
-#define MOLEMOLE_UISAFEAREAHANDLER_GGPCOLFPHPN_OFFSET UNITYSDK_OFFSET(0x1480D190)
-#define MOLEMOLE_UISAFEAREAHANDLER_INLEAIPJAHP_OFFSET UNITYSDK_OFFSET(0x1480E0E0)
-#define MOLEMOLE_UISAFEAREAHANDLER_KDOIBCBFBAG_OFFSET UNITYSDK_OFFSET(0x1480E7D0)
-#define MOLEMOLE_UISAFEAREAHANDLER_LLHBHJNDOFD_OFFSET UNITYSDK_OFFSET(0x1480E760)
-#define MOLEMOLE_UISAFEAREAHANDLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1480C270)
-#define MOLEMOLE_UISAFEAREAHANDLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1480C0D0)
-#define MOLEMOLE_UISAFEAREAHANDLER_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1480C3C0)
-#define MOLEMOLE_UISAFEAREAHANDLER_PIOOPLAPDPK_OFFSET UNITYSDK_OFFSET(0x1480E8E0)
-#define MOLEMOLE_UISAFEAREAHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1480D140)
+#define MOLEMOLE_UISAFEAREAHANDLER_ADLKBAKPMFC_OFFSET UNITYSDK_OFFSET(0x18222DA0)
+#define MOLEMOLE_UISAFEAREAHANDLER_ALNPHNFEABH_OFFSET UNITYSDK_OFFSET(0x18222AD0)
+#define MOLEMOLE_UISAFEAREAHANDLER_AMDOILBENEC_1_OFFSET UNITYSDK_OFFSET(0x18222F60)
+#define MOLEMOLE_UISAFEAREAHANDLER_AMDOILBENEC_OFFSET UNITYSDK_OFFSET(0x18223210)
+#define MOLEMOLE_UISAFEAREAHANDLER_CBGIFPPCHEP_OFFSET UNITYSDK_OFFSET(0x18222420)
+#define MOLEMOLE_UISAFEAREAHANDLER_GETSAFEAREARECT_OFFSET UNITYSDK_OFFSET(0x18221FC0)
+#define MOLEMOLE_UISAFEAREAHANDLER_KOEALHKEBBF_OFFSET UNITYSDK_OFFSET(0x18222D60)
+#define MOLEMOLE_UISAFEAREAHANDLER_MPKFMIMJJKP_OFFSET UNITYSDK_OFFSET(0x18223290)
+#define MOLEMOLE_UISAFEAREAHANDLER_NDIPDJLPBIF_OFFSET UNITYSDK_OFFSET(0x18223280)
+#define MOLEMOLE_UISAFEAREAHANDLER_NMGHGHHEFOA_OFFSET UNITYSDK_OFFSET(0x182240A0)
+#define MOLEMOLE_UISAFEAREAHANDLER_OKDALHJGNGN_OFFSET UNITYSDK_OFFSET(0x182232A0)
+#define MOLEMOLE_UISAFEAREAHANDLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x18221CA0)
+#define MOLEMOLE_UISAFEAREAHANDLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x18221B00)
+#define MOLEMOLE_UISAFEAREAHANDLER_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x18221DF0)
+#define MOLEMOLE_UISAFEAREAHANDLER_PIPGMBKPILH_OFFSET UNITYSDK_OFFSET(0x18222B60)
+#define MOLEMOLE_UISAFEAREAHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x18222A80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISafeAreaHandler_TypeDefinitionIndex = 90337;
+	inline static constexpr unsigned int UISafeAreaHandler_TypeDefinitionIndex = 66809;
 
 	class UISafeAreaHandler : public ::UnityEngine::EventSystems::UIBehaviour
 	{
 	public:
-		::MoleMole::UISafeAreaHandler_OFHBMCHLDDC extraPaddingType; // 0x18
+		::MoleMole::UISafeAreaHandler_FBMOODBEHFC extraPaddingType; // 0x18
 		::System::Byte _padding0[0x4];
-		::UnityEngine::Canvas* LHHCBJMINFM; // 0x20
-		::System::Boolean JJJFLPOLELO; // 0x28
-		::System::Boolean MELPIBODJAL; // 0x29
-		::System::Boolean _ADPHDBHIELK_k__BackingField; // 0x2A
+		::UnityEngine::Canvas* INKMAGMCGKN; // 0x20
+		::System::Boolean NNAPELILLNP; // 0x28
+		::System::Boolean OGLNMOKGLCH; // 0x29
+		::System::Boolean _EFCCKLKPILL_k__BackingField; // 0x2A
 
 		::System::Void _ctor()
 		{
@@ -58,64 +58,64 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_ONUPDATE_OFFSET))(this);
 		}
 
-		static ::UnityEngine::Rect GetSafeAreaRect(::MoleMole::UISafeAreaHandler_OFHBMCHLDDC DJHHDNDDGFL, ::UnityEngine::Canvas* FAKJDBJMJCH)
+		static ::UnityEngine::Rect GetSafeAreaRect(::MoleMole::UISafeAreaHandler_FBMOODBEHFC EGMPIKLMELA, ::UnityEngine::Canvas* DBCJKDDFGCO)
 		{
-			return ((::UnityEngine::Rect(*)(::MoleMole::UISafeAreaHandler_OFHBMCHLDDC, ::UnityEngine::Canvas*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_GETSAFEAREARECT_OFFSET))(DJHHDNDDGFL, FAKJDBJMJCH);
+			return ((::UnityEngine::Rect(*)(::MoleMole::UISafeAreaHandler_FBMOODBEHFC, ::UnityEngine::Canvas*))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_GETSAFEAREARECT_OFFSET))(EGMPIKLMELA, DBCJKDDFGCO);
 		}
 
-		::System::Void GGPCOLFPHPN()
+		::System::Void ALNPHNFEABH()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_GGPCOLFPHPN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_ALNPHNFEABH_OFFSET))(this);
 		}
 
-		static ::UnityEngine::Rect AEHDIIDKIOK(::MoleMole::UISafeAreaHandler* AOKHOHCJNFJ, ::MoleMole::UISafeAreaHandler_OFHBMCHLDDC DJHHDNDDGFL)
+		::UnityEngine::Canvas* PIPGMBKPILH()
 		{
-			return ((::UnityEngine::Rect(*)(::MoleMole::UISafeAreaHandler*, ::MoleMole::UISafeAreaHandler_OFHBMCHLDDC))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_AEHDIIDKIOK_OFFSET))(AOKHOHCJNFJ, DJHHDNDDGFL);
+			return ((::UnityEngine::Canvas*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_PIPGMBKPILH_OFFSET))(this);
 		}
 
-		::System::Void BMOGOLBNPCF(::System::Boolean EGEGIMGMJHN)
+		::System::Void KOEALHKEBBF()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_BMOGOLBNPCF_OFFSET))(this, EGEGIMGMJHN);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_KOEALHKEBBF_OFFSET))(this);
 		}
 
-		static ::UnityEngine::Rect LLHBHJNDOFD(::MoleMole::UISafeAreaHandler_OFHBMCHLDDC DJHHDNDDGFL)
+		static ::UnityEngine::Rect CBGIFPPCHEP(::MoleMole::UISafeAreaHandler* AHNPJOCMLEI, ::MoleMole::UISafeAreaHandler_FBMOODBEHFC EGMPIKLMELA)
 		{
-			return ((::UnityEngine::Rect(*)(::MoleMole::UISafeAreaHandler_OFHBMCHLDDC))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_LLHBHJNDOFD_OFFSET))(DJHHDNDDGFL);
+			return ((::UnityEngine::Rect(*)(::MoleMole::UISafeAreaHandler*, ::MoleMole::UISafeAreaHandler_FBMOODBEHFC))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_CBGIFPPCHEP_OFFSET))(AHNPJOCMLEI, EGMPIKLMELA);
 		}
 
-		::System::Void KDOIBCBFBAG()
+		static ::System::Boolean ADLKBAKPMFC(::UnityEngine::Rect FDLNMAIOIBB, ::System::Int32 PBOBGKAANBB, ::System::Int32 EHADDBLCBOF)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_KDOIBCBFBAG_OFFSET))(this);
+			return ((::System::Boolean(*)(::UnityEngine::Rect, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_ADLKBAKPMFC_OFFSET))(FDLNMAIOIBB, PBOBGKAANBB, EHADDBLCBOF);
 		}
 
-		::System::Boolean DJFLFBMCHLH()
+		::System::ValueTuple_4<::System::Single, ::System::Single, ::System::Single, ::System::Single> AMDOILBENEC()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_DJFLFBMCHLH_OFFSET))(this);
+			return ((::System::ValueTuple_4<::System::Single, ::System::Single, ::System::Single, ::System::Single>(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_AMDOILBENEC_OFFSET))(this);
 		}
 
-		::System::ValueTuple_4<::System::Single, ::System::Single, ::System::Single, ::System::Single> BJNOGPOCMNJ()
+		::System::Boolean NDIPDJLPBIF()
 		{
-			return ((::System::ValueTuple_4<::System::Single, ::System::Single, ::System::Single, ::System::Single>(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_BJNOGPOCMNJ_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_NDIPDJLPBIF_OFFSET))(this);
 		}
 
-		static ::System::ValueTuple_4<::System::Single, ::System::Single, ::System::Single, ::System::Single> BJNOGPOCMNJ_1(::MoleMole::UISafeAreaHandler_OFHBMCHLDDC DJHHDNDDGFL)
+		static ::System::ValueTuple_4<::System::Single, ::System::Single, ::System::Single, ::System::Single> AMDOILBENEC_1(::MoleMole::UISafeAreaHandler_FBMOODBEHFC EGMPIKLMELA)
 		{
-			return ((::System::ValueTuple_4<::System::Single, ::System::Single, ::System::Single, ::System::Single>(*)(::MoleMole::UISafeAreaHandler_OFHBMCHLDDC))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_BJNOGPOCMNJ_1_OFFSET))(DJHHDNDDGFL);
+			return ((::System::ValueTuple_4<::System::Single, ::System::Single, ::System::Single, ::System::Single>(*)(::MoleMole::UISafeAreaHandler_FBMOODBEHFC))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_AMDOILBENEC_1_OFFSET))(EGMPIKLMELA);
 		}
 
-		::UnityEngine::Canvas* INLEAIPJAHP()
+		::System::Void MPKFMIMJJKP(::System::Boolean HNKPIJBBEMN)
 		{
-			return ((::UnityEngine::Canvas*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_INLEAIPJAHP_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_MPKFMIMJJKP_OFFSET))(this, HNKPIJBBEMN);
 		}
 
-		::System::Void PIOOPLAPDPK()
+		::System::Void OKDALHJGNGN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_PIOOPLAPDPK_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_OKDALHJGNGN_OFFSET))(this);
 		}
 
-		static ::System::Boolean FFGLPEBPCBE(::UnityEngine::Rect HIAEJKLMKEC, ::System::Int32 NGIAEEBHCOC, ::System::Int32 EHEGJCCCJCA)
+		static ::UnityEngine::Rect NMGHGHHEFOA(::MoleMole::UISafeAreaHandler_FBMOODBEHFC EGMPIKLMELA)
 		{
-			return ((::System::Boolean(*)(::UnityEngine::Rect, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_FFGLPEBPCBE_OFFSET))(HIAEJKLMKEC, NGIAEEBHCOC, EHEGJCCCJCA);
+			return ((::UnityEngine::Rect(*)(::MoleMole::UISafeAreaHandler_FBMOODBEHFC))((::PBYTE)hIl2Cpp + MOLEMOLE_UISAFEAREAHANDLER_NMGHGHHEFOA_OFFSET))(EGMPIKLMELA);
 		}
 	};
 }

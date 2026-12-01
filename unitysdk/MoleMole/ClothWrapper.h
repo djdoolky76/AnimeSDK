@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class TextAsset; }
 
-#define MOLEMOLE_CLOTHWRAPPER_COMPARETO_OFFSET UNITYSDK_OFFSET(0x19224290)
-#define MOLEMOLE_CLOTHWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x192242E0)
+#define MOLEMOLE_CLOTHWRAPPER_COMPARETO_OFFSET UNITYSDK_OFFSET(0x1493C110)
+#define MOLEMOLE_CLOTHWRAPPER__CTOR_OFFSET UNITYSDK_OFFSET(0x1493C160)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ClothWrapper_TypeDefinitionIndex = 84847;
+	inline static constexpr unsigned int ClothWrapper_TypeDefinitionIndex = 50346;
 
 	class ClothWrapper : public ::System::Object
 	{
@@ -21,9 +21,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CLOTHWRAPPER__CTOR_OFFSET))(this);
 		}
 
-		::System::Int32 CompareTo(::System::Object* EIFONLCJOPG)
+		::System::Int32 CompareTo(::System::Object* CCPFNEJPEPE)
 		{
-			return ((::System::Int32(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_CLOTHWRAPPER_COMPARETO_OFFSET))(this, EIFONLCJOPG);
+			return ((::System::Int32(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MOLEMOLE_CLOTHWRAPPER_COMPARETO_OFFSET))(this, CCPFNEJPEPE);
 		}
 	};
 }

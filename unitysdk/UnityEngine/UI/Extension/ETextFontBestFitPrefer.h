@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int ETextFontBestFitPrefer_TypeDefinitionIndex = 72386;
+	inline static constexpr unsigned int ETextFontBestFitPrefer_TypeDefinitionIndex = 53721;
 
 	enum class ETextFontBestFitPrefer : ::System::Int32
 	{

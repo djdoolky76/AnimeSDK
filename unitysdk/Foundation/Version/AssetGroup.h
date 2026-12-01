@@ -6,11 +6,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOUNDATION_VERSION_ASSETGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x11C82E00)
+#define FOUNDATION_VERSION_ASSETGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x134C5530)
 
 namespace Foundation::Version
 {
-	inline static constexpr unsigned int AssetGroup_TypeDefinitionIndex = 89299;
+	inline static constexpr unsigned int AssetGroup_TypeDefinitionIndex = 61207;
 
 	class AssetGroup : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

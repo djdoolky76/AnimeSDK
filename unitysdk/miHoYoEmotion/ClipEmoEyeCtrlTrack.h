@@ -10,38 +10,37 @@ namespace miHoYoEmotion { class ElementManager; }
 namespace miHoYoEmotion { class EyeKey; }
 namespace miHoYoEmotion { class SequenceClipBakeData_EyeCtrlData; }
 
-#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK_ADDEYECTRLLIST_OFFSET UNITYSDK_OFFSET(0x1D57A580)
-#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK_APPLY_OFFSET UNITYSDK_OFFSET(0x1D57AB60)
-#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK_INIT_OFFSET UNITYSDK_OFFSET(0x1D57A220)
-#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D57A7C0)
-#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D57AFD0)
-#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1D57ADE0)
-#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK___BASE_APPLY_OFFSET UNITYSDK_OFFSET(0x1D57B010)
-#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK___BASE_INIT_OFFSET UNITYSDK_OFFSET(0x1D57B0E0)
-#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK___BASE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D57B180)
+#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK_ADDEYECTRLLIST_OFFSET UNITYSDK_OFFSET(0x1EB63490)
+#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK_APPLY_OFFSET UNITYSDK_OFFSET(0x1EB63A80)
+#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK_INIT_OFFSET UNITYSDK_OFFSET(0x1EB63140)
+#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK_UPDATE_OFFSET UNITYSDK_OFFSET(0x1EB636D0)
+#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EB63F00)
+#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB63D10)
+#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK___BASE_APPLY_OFFSET UNITYSDK_OFFSET(0x1EB63F40)
+#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK___BASE_INIT_OFFSET UNITYSDK_OFFSET(0x1EB64010)
+#define MIHOYOEMOTION_CLIPEMOEYECTRLTRACK___BASE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1EB640B0)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int ClipEmoEyeCtrlTrack_TypeDefinitionIndex = 38017;
+	inline static constexpr unsigned int ClipEmoEyeCtrlTrack_TypeDefinitionIndex = 38986;
 
 	class ClipEmoEyeCtrlTrack : public ::miHoYoEmotion::EmoTrack
 	{
 	public:
 		static ::System::Int32* StaticGet_FaceBlushStrength()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ClipEmoEyeCtrlTrack_TypeDefinitionIndex)->GetStaticField(0x9E40);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ClipEmoEyeCtrlTrack_TypeDefinitionIndex)->GetStaticField(0xA4C0);
 		}
-		::miHoYoEmotion::SequenceClipBakeData_EyeCtrlData* _lastData; // 0x58
-		::miHoYoEmotion::EyeKey* _eyeKey; // 0x60
-		::UnityEngine::GameObject* _eyeStar; // 0x68
-		::System::Collections::Generic::List_1<::System::Object*>* _currList; // 0x70
-		::miHoYoEmotion::SequenceClipBakeData_EyeCtrlData* _currData; // 0x78
-		::miHoYoEmotion::ClipShapeManager* _clipManager; // 0x80
-		::System::Single _currTime; // 0x88
-		::System::Boolean _isPlayAtTime; // 0x8C
-		::System::Boolean _isPlaying; // 0x8D
-		::System::Byte _padding0[0x2];
-		::System::Int32 _currIndex; // 0x90
+		::miHoYoEmotion::ClipShapeManager* _clipManager; // 0x58
+		::UnityEngine::GameObject* _eyeStar; // 0x60
+		::miHoYoEmotion::EyeKey* _eyeKey; // 0x68
+		::miHoYoEmotion::SequenceClipBakeData_EyeCtrlData* _lastData; // 0x70
+		::System::Collections::Generic::List_1<::System::Object*>* _currList; // 0x78
+		::miHoYoEmotion::SequenceClipBakeData_EyeCtrlData* _currData; // 0x80
+		::System::Int32 _currIndex; // 0x88
+		::System::Single _currTime; // 0x8C
+		::System::Boolean _isPlaying; // 0x90
+		::System::Boolean _isPlayAtTime; // 0x91
 
 		::System::Void _ctor()
 		{

@@ -1,0 +1,69 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BFCJLLBKIMK.h"
+#include "unitysdk/NLKGFAJPEEL.h"
+
+class EIDHHAKMHHP;
+class LKCLJLMMECD;
+namespace System { class String; }
+
+#define AFCJAHIPIEJ_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x13A7DBD0)
+#define AFCJAHIPIEJ_CEPAOGEELIO_OFFSET UNITYSDK_OFFSET(0x13A7DA40)
+#define AFCJAHIPIEJ_EIOEKLBADDO_OFFSET UNITYSDK_OFFSET(0x13A7DC10)
+#define AFCJAHIPIEJ_FIOJBJKCBLC_OFFSET UNITYSDK_OFFSET(0x13A7DC80)
+#define AFCJAHIPIEJ_HGGDOALBHOI_OFFSET UNITYSDK_OFFSET(0x13A7D940)
+#define AFCJAHIPIEJ_HNGIGFPCPCM_OFFSET UNITYSDK_OFFSET(0x13A7D9E0)
+#define AFCJAHIPIEJ_PDAGLIECNBH_OFFSET UNITYSDK_OFFSET(0x13A7D950)
+#define AFCJAHIPIEJ_TOSTRING_OFFSET UNITYSDK_OFFSET(0x13A7DAD0)
+#define AFCJAHIPIEJ__CTOR_OFFSET UNITYSDK_OFFSET(0x13A7DBC0)
+
+inline static constexpr unsigned int AFCJAHIPIEJ_TypeDefinitionIndex = 59690;
+
+class AFCJAHIPIEJ : public ::NLKGFAJPEEL
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCJAHIPIEJ__CTOR_OFFSET))(this);
+	}
+
+	::BFCJLLBKIMK HGGDOALBHOI()
+	{
+		return ((::BFCJLLBKIMK(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCJAHIPIEJ_HGGDOALBHOI_OFFSET))(this);
+	}
+
+	::System::Void PDAGLIECNBH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCJAHIPIEJ_PDAGLIECNBH_OFFSET))(this);
+	}
+
+	::System::Void HNGIGFPCPCM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCJAHIPIEJ_HNGIGFPCPCM_OFFSET))(this);
+	}
+
+	::System::Void CEPAOGEELIO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCJAHIPIEJ_CEPAOGEELIO_OFFSET))(this);
+	}
+
+	::System::String* ToString()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCJAHIPIEJ_TOSTRING_OFFSET))(this);
+	}
+
+	::System::String* BAFJFFOCDAC()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCJAHIPIEJ_BAFJFFOCDAC_OFFSET))(this);
+	}
+
+	::AFCJAHIPIEJ* EIOEKLBADDO(::LKCLJLMMECD* ONNCKLMECIJ)
+	{
+		return ((::AFCJAHIPIEJ*(*)(::PVOID, ::LKCLJLMMECD*))((::PBYTE)hIl2Cpp + AFCJAHIPIEJ_EIOEKLBADDO_OFFSET))(this, ONNCKLMECIJ);
+	}
+
+	::EIDHHAKMHHP* FIOJBJKCBLC()
+	{
+		return ((::EIDHHAKMHHP*(*)(::PVOID))((::PBYTE)hIl2Cpp + AFCJAHIPIEJ_FIOJBJKCBLC_OFFSET))(this);
+	}
+};

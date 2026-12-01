@@ -11,78 +11,78 @@ namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Sprite; }
 namespace UnityEngine::UI { class MaskableGraphic; }
 
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_AWAKE_OFFSET UNITYSDK_OFFSET(0x162FDD60)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_DJDFLPPNCCH_OFFSET UNITYSDK_OFFSET(0x162FEF50)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_FLGGPNDJAMA_OFFSET UNITYSDK_OFFSET(0x162FF220)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_FNPJJIBJLGA_OFFSET UNITYSDK_OFFSET(0x162FF070)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GETMODIFIEDMATERIALPOST_OFFSET UNITYSDK_OFFSET(0x162FE850)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GETMODIFIEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x162FE610)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GLHGKPIGJLJ_OFFSET UNITYSDK_OFFSET(0x162FF100)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GPGLNOBDBGJ_OFFSET UNITYSDK_OFFSET(0x162FEE30)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_IFHNMAGGFAE_OFFSET UNITYSDK_OFFSET(0x162FEEC0)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x162FDA20)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_JFIOGGEDFHB_OFFSET UNITYSDK_OFFSET(0x162FEFE0)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_MODIFIERSORTORDER_OFFSET UNITYSDK_OFFSET(0x162FE810)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_OFOBKCNGAHF_OFFSET UNITYSDK_OFFSET(0x162FF190)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONCANVASGROUPCHANGED_OFFSET UNITYSDK_OFFSET(0x162FE290)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONCANVASHIERARCHYCHANGED_OFFSET UNITYSDK_OFFSET(0x162FE320)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x162FE3B0)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONDIDAPPLYANIMATIONPROPERTIES_OFFSET UNITYSDK_OFFSET(0x162FE200)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONRECTTRANSFORMDIMENSIONSCHANGE_OFFSET UNITYSDK_OFFSET(0x162FE0E0)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONTRANSFORMPARENTCHANGED_OFFSET UNITYSDK_OFFSET(0x162FE170)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN__CCTOR_OFFSET UNITYSDK_OFFSET(0x162FEB80)
-#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN__CTOR_OFFSET UNITYSDK_OFFSET(0x162FEB10)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_AWAKE_OFFSET UNITYSDK_OFFSET(0x1B5BF240)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_DGOPHPDMBAJ_OFFSET UNITYSDK_OFFSET(0x1B5C0700)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_DKCCGOEKPOE_OFFSET UNITYSDK_OFFSET(0x1B5C0310)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_DONKPCCONLP_OFFSET UNITYSDK_OFFSET(0x1B5C04C0)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_FMLCGOOIGEB_OFFSET UNITYSDK_OFFSET(0x1B5C0670)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GBJFCALLIKN_OFFSET UNITYSDK_OFFSET(0x1B5C0550)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GDIHHMLCLLB_OFFSET UNITYSDK_OFFSET(0x1B5C05E0)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GETMODIFIEDMATERIALPOST_OFFSET UNITYSDK_OFFSET(0x1B5BFD30)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GETMODIFIEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1B5BFAF0)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x1B5BEF00)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_MJANMCIGDEN_OFFSET UNITYSDK_OFFSET(0x1B5C03A0)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_MODIFIERSORTORDER_OFFSET UNITYSDK_OFFSET(0x1B5BFCF0)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_NMNHIBDPGKA_OFFSET UNITYSDK_OFFSET(0x1B5C0430)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONCANVASGROUPCHANGED_OFFSET UNITYSDK_OFFSET(0x1B5BF770)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONCANVASHIERARCHYCHANGED_OFFSET UNITYSDK_OFFSET(0x1B5BF800)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1B5BF890)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONDIDAPPLYANIMATIONPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1B5BF6E0)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONRECTTRANSFORMDIMENSIONSCHANGE_OFFSET UNITYSDK_OFFSET(0x1B5BF5C0)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONTRANSFORMPARENTCHANGED_OFFSET UNITYSDK_OFFSET(0x1B5BF650)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B5C0060)
+#define MOLEMOLE_UGUIEXTENSIONS_UIPATTERN__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5BFFF0)
 
 namespace MoleMole::UGUIExtensions
 {
-	inline static constexpr unsigned int UIPattern_TypeDefinitionIndex = 41176;
+	inline static constexpr unsigned int UIPattern_TypeDefinitionIndex = 79656;
 
 	class UIPattern : public ::UnityEngine::EventSystems::UIBehaviour
 	{
 	public:
-		static ::UnityEngine::UI::SharedUnityObjectResource_1<::UnityEngine::Material*>* StaticGet_PMLAAPKHHBJ()
+		static ::UnityEngine::UI::SharedUnityObjectResource_1<::UnityEngine::Material*>* StaticGet_MDNJIOKNHJN()
 		{
-			return (::UnityEngine::UI::SharedUnityObjectResource_1<::UnityEngine::Material*>*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x46D30);
+			return (::UnityEngine::UI::SharedUnityObjectResource_1<::UnityEngine::Material*>*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x4F900);
 		}
-		static ::System::Collections::Generic::IEnumerable_1<::Sirenix::OdinInspector::ValueDropdownItem_1<::System::Int32>>** StaticGet_GFBLPMFMHCK()
+		static ::System::Collections::Generic::IEnumerable_1<::Sirenix::OdinInspector::ValueDropdownItem_1<::System::Int32>>** StaticGet_BOJNKHEADHF()
 		{
-			return (::System::Collections::Generic::IEnumerable_1<::Sirenix::OdinInspector::ValueDropdownItem_1<::System::Int32>>**)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x46D68);
+			return (::System::Collections::Generic::IEnumerable_1<::Sirenix::OdinInspector::ValueDropdownItem_1<::System::Int32>>**)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x4F938);
 		}
-		static ::System::Collections::Generic::IEnumerable_1<::Sirenix::OdinInspector::ValueDropdownItem_1<::System::Int32>>** StaticGet_COCKLAAGHMA()
+		static ::System::Collections::Generic::IEnumerable_1<::Sirenix::OdinInspector::ValueDropdownItem_1<::System::Int32>>** StaticGet_MICOAONBHIJ()
 		{
-			return (::System::Collections::Generic::IEnumerable_1<::Sirenix::OdinInspector::ValueDropdownItem_1<::System::Int32>>**)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x46D70);
+			return (::System::Collections::Generic::IEnumerable_1<::Sirenix::OdinInspector::ValueDropdownItem_1<::System::Int32>>**)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x4F940);
 		}
-		static ::System::Int32* StaticGet_MOJDFCPJNHH()
+		static ::System::Int32* StaticGet_BKFGFHKJLHJ()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x10610);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x13680);
 		}
-		static ::System::Int32* StaticGet_INOILEPJMLI()
+		static ::System::Int32* StaticGet_MGAIILJMEOH()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x10614);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x13684);
 		}
-		static ::System::Int32* StaticGet_MMHAHEDPKHM()
+		static ::System::Int32* StaticGet_IADALHDEKFF()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x10618);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x13688);
 		}
-		static ::System::Int32* StaticGet_MBLIIGFJHJD()
+		static ::System::Int32* StaticGet_AMHBMCNLOIG()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x1061C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x1368C);
 		}
-		static ::System::Int32* StaticGet_GAOCDNPHDCN()
+		static ::System::Int32* StaticGet_IIJKIJGHLFI()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x10620);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x13690);
 		}
-		static ::System::Int32* StaticGet_CBJBIDGCHKH()
+		static ::System::Int32* StaticGet_OBCHCBMNLHA()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x10624);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x13694);
 		}
-		static ::System::Int32* StaticGet_CNABPPNCFJL()
+		static ::System::Int32* StaticGet_JPLFOANLBBO()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x10628);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIPattern_TypeDefinitionIndex)->GetStaticField(0x13698);
 		}
-		// static const ::System::String* AOBGAKIPAAG; // 0x0
-		// static const ::System::String* DCLFGPKGOKN; // 0x0
-		// static const ::System::String* NJJAAELLOEE; // 0x0
+		// static const ::System::String* MNLHJKEOKAH; // 0x0
+		// static const ::System::String* JLAFNENDPBA; // 0x0
+		// static const ::System::String* HKBIENIACJA; // 0x0
 		::UnityEngine::Sprite* Pattern; // 0x18
 		::UnityEngine::Color PatternColor; // 0x20
 		::System::Single PatternTiling; // 0x30
@@ -93,9 +93,9 @@ namespace MoleMole::UGUIExtensions
 		::System::Byte _padding0[0x2];
 		::System::Int32 ImageMode; // 0x40
 		::System::Int32 BlendMode; // 0x44
-		::UnityEngine::Material* AOJKEPNHFCM; // 0x48
-		::UnityEngine::RectTransform* IENPIOEEOLI; // 0x50
-		::UnityEngine::UI::MaskableGraphic* EBCFCJEINDE; // 0x58
+		::UnityEngine::Material* CEIGICCMGNB; // 0x48
+		::UnityEngine::RectTransform* CHABKKICOID; // 0x50
+		::UnityEngine::UI::MaskableGraphic* LBFIDABJBJI; // 0x58
 
 		::System::Void _ctor()
 		{
@@ -147,9 +147,9 @@ namespace MoleMole::UGUIExtensions
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_ONDESTROY_OFFSET))(this);
 		}
 
-		::UnityEngine::Material* GetModifiedMaterial(::UnityEngine::Material* GPFKPAIDODB)
+		::UnityEngine::Material* GetModifiedMaterial(::UnityEngine::Material* NJJIBJPCPEO)
 		{
-			return ((::UnityEngine::Material*(*)(::PVOID, ::UnityEngine::Material*))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GETMODIFIEDMATERIAL_OFFSET))(this, GPFKPAIDODB);
+			return ((::UnityEngine::Material*(*)(::PVOID, ::UnityEngine::Material*))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GETMODIFIEDMATERIAL_OFFSET))(this, NJJIBJPCPEO);
 		}
 
 		::System::Int32 ModifierSortOrder()
@@ -157,49 +157,49 @@ namespace MoleMole::UGUIExtensions
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_MODIFIERSORTORDER_OFFSET))(this);
 		}
 
-		::System::Void GetModifiedMaterialPost(::UnityEngine::Material* GPFKPAIDODB)
+		::System::Void GetModifiedMaterialPost(::UnityEngine::Material* NJJIBJPCPEO)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Material*))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GETMODIFIEDMATERIALPOST_OFFSET))(this, GPFKPAIDODB);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Material*))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GETMODIFIEDMATERIALPOST_OFFSET))(this, NJJIBJPCPEO);
 		}
 
-		::System::Void GPGLNOBDBGJ()
+		::System::Void DKCCGOEKPOE()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GPGLNOBDBGJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_DKCCGOEKPOE_OFFSET))(this);
 		}
 
-		::System::Void IFHNMAGGFAE()
+		::System::Void MJANMCIGDEN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_IFHNMAGGFAE_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_MJANMCIGDEN_OFFSET))(this);
 		}
 
-		::System::Void DJDFLPPNCCH()
+		::System::Boolean NMNHIBDPGKA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_DJDFLPPNCCH_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_NMNHIBDPGKA_OFFSET))(this);
 		}
 
-		::System::Void JFIOGGEDFHB()
+		::System::Void DONKPCCONLP()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_JFIOGGEDFHB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_DONKPCCONLP_OFFSET))(this);
 		}
 
-		::System::Void FNPJJIBJLGA()
+		::System::Void GBJFCALLIKN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_FNPJJIBJLGA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GBJFCALLIKN_OFFSET))(this);
 		}
 
-		::System::Void GLHGKPIGJLJ()
+		::System::Void GDIHHMLCLLB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GLHGKPIGJLJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_GDIHHMLCLLB_OFFSET))(this);
 		}
 
-		::System::Void OFOBKCNGAHF()
+		::System::Void FMLCGOOIGEB()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_OFOBKCNGAHF_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_FMLCGOOIGEB_OFFSET))(this);
 		}
 
-		::System::Boolean FLGGPNDJAMA()
+		::System::Void DGOPHPDMBAJ()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_FLGGPNDJAMA_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UGUIEXTENSIONS_UIPATTERN_DGOPHPDMBAJ_OFFSET))(this);
 		}
 	};
 }

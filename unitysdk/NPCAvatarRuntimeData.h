@@ -13,45 +13,49 @@ namespace NPCCrowd::Avatar { class NPCEmotionControl; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Threading { class CancellationTokenSource; }
 
-#define NPCAVATARRUNTIMEDATA_CLEAN_OFFSET UNITYSDK_OFFSET(0x13179280)
-#define NPCAVATARRUNTIMEDATA_GET_COLLISIONDITHER_OFFSET UNITYSDK_OFFSET(0x13178B60)
-#define NPCAVATARRUNTIMEDATA_GET_ENABLEAUDIO_OFFSET UNITYSDK_OFFSET(0x13178B70)
-#define NPCAVATARRUNTIMEDATA_GET_ISFIXTAG_OFFSET UNITYSDK_OFFSET(0x13178B80)
-#define NPCAVATARRUNTIMEDATA_GET_STARTFADEOUT_OFFSET UNITYSDK_OFFSET(0x13178B50)
-#define NPCAVATARRUNTIMEDATA_REBUILDAUDIOANDGAMEPLAYTAGACTIONCACHE_OFFSET UNITYSDK_OFFSET(0x13178F10)
-#define NPCAVATARRUNTIMEDATA_RELEASEEMOTION_OFFSET UNITYSDK_OFFSET(0x13179220)
-#define NPCAVATARRUNTIMEDATA_SETCOLLISIONDITHER_OFFSET UNITYSDK_OFFSET(0x13178CE0)
-#define NPCAVATARRUNTIMEDATA_SETENABLEAUDIO_OFFSET UNITYSDK_OFFSET(0x13178DB0)
-#define NPCAVATARRUNTIMEDATA_SETSTARTFADEOUT_OFFSET UNITYSDK_OFFSET(0x13178C10)
-#define NPCAVATARRUNTIMEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13179470)
+#define NPCAVATARRUNTIMEDATA_CLEAN_OFFSET UNITYSDK_OFFSET(0xFBE2A90)
+#define NPCAVATARRUNTIMEDATA_GET_CHATDITHER_OFFSET UNITYSDK_OFFSET(0xFBE2220)
+#define NPCAVATARRUNTIMEDATA_GET_COLLISIONDITHER_OFFSET UNITYSDK_OFFSET(0xFBE2210)
+#define NPCAVATARRUNTIMEDATA_GET_ENABLEAUDIO_OFFSET UNITYSDK_OFFSET(0xFBE2230)
+#define NPCAVATARRUNTIMEDATA_GET_ISFIXTAG_OFFSET UNITYSDK_OFFSET(0xFBE2240)
+#define NPCAVATARRUNTIMEDATA_GET_STARTFADEOUT_OFFSET UNITYSDK_OFFSET(0xFBE2200)
+#define NPCAVATARRUNTIMEDATA_REBUILDAUDIOANDGAMEPLAYTAGACTIONCACHE_OFFSET UNITYSDK_OFFSET(0xFBE2730)
+#define NPCAVATARRUNTIMEDATA_RELEASEEMOTION_OFFSET UNITYSDK_OFFSET(0xFBE2A30)
+#define NPCAVATARRUNTIMEDATA_SETCHATDITHER_OFFSET UNITYSDK_OFFSET(0xFBE2470)
+#define NPCAVATARRUNTIMEDATA_SETCOLLISIONDITHER_OFFSET UNITYSDK_OFFSET(0xFBE23A0)
+#define NPCAVATARRUNTIMEDATA_SETENABLEAUDIO_OFFSET UNITYSDK_OFFSET(0xFBE2540)
+#define NPCAVATARRUNTIMEDATA_SETSTARTFADEOUT_OFFSET UNITYSDK_OFFSET(0xFBE22D0)
+#define NPCAVATARRUNTIMEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0xFBE2C90)
 
-inline static constexpr unsigned int NPCAvatarRuntimeData_TypeDefinitionIndex = 89274;
+inline static constexpr unsigned int NPCAvatarRuntimeData_TypeDefinitionIndex = 53050;
 
 class NPCAvatarRuntimeData : public ::System::Object
 {
 public:
-	::System::Threading::CancellationTokenSource* avatarCts; // 0x10
-	::System::Collections::Generic::List_1<::System::Object*>* mergedGameplayTagMaskActions; // 0x18
-	::NPCCrowd::Avatar::NPCAvatarGOReference* avatarGoRef; // 0x20
-	::NPCCrowd::Avatar::NPCEmotionControl* emotionControl; // 0x28
-	::Foundation::Unreal::FGameplayTagQuery* blackTagQuery; // 0x30
-	::FNpcAvatarGenericParams avatarParams; // 0x38
-	::NPCAvatarAudioAssetsSO* avatarAudioAssetSo; // 0xD8
+	::System::Collections::Generic::List_1<::System::Object*>* mergedGameplayTagMaskActions; // 0x10
+	::System::Threading::CancellationTokenSource* avatarCts; // 0x18
+	::NPCAvatarAudioAssetsSO* avatarAudioAssetSo; // 0x20
+	::FNpcAvatarGenericParams avatarParams; // 0x28
+	::System::Collections::Generic::List_1<::FNpcAvatarGenericParams_AccessoryInfo>* accessoryInfos; // 0xC8
+	::NPCAvatarMeshAssetsSO* avatarAssetSo; // 0xD0
+	::NPCCrowd::Avatar::NPCEmotionControl* emotionControl; // 0xD8
 	::System::Collections::Generic::List_1<::System::Int32>* unionLogicTags; // 0xE0
-	::Foundation::Unreal::FGameplayTagQuery* whiteTagQuery; // 0xE8
-	::NPCAvatarMeshAssetsSO* avatarAssetSo; // 0xF0
-	::System::Collections::Generic::List_1<::FNpcAvatarGenericParams_AccessoryInfo>* accessoryInfos; // 0xF8
-	::NPCAvatarMeshAssetsSO_FNpcAudioSettings resolvedAudioSettings; // 0x100
-	::System::Int32 avatarRandomLibID; // 0x138
-	::System::Int32 populationID; // 0x13C
-	::System::Int32 audioTagActionStartIndex; // 0x140
-	::System::Int32 avatarParamsID; // 0x144
-	::System::Boolean isPathNpc; // 0x148
-	::System::Boolean shouldFadeInOnCreate; // 0x149
-	::System::Boolean _startFadeOut; // 0x14A
-	::System::Boolean _enableAudio; // 0x14B
-	::System::Boolean shouldFadeOutOnDestroy; // 0x14C
-	::System::Boolean _collisionDither; // 0x14D
+	::NPCAvatarMeshAssetsSO_FNpcAudioSettings resolvedAudioSettings; // 0xE8
+	::Foundation::Unreal::FGameplayTagQuery* whiteTagQuery; // 0x120
+	::Foundation::Unreal::FGameplayTagQuery* blackTagQuery; // 0x128
+	::NPCCrowd::Avatar::NPCAvatarGOReference* avatarGoRef; // 0x130
+	::System::Int32 audioTagActionStartIndex; // 0x138
+	::System::Int32 avatarParamsID; // 0x13C
+	::System::Boolean isPathNpc; // 0x140
+	::System::Boolean _chatDither; // 0x141
+	::System::Boolean _collisionDither; // 0x142
+	::System::Boolean shouldFadeOutOnDestroy; // 0x143
+	::System::Boolean _enableAudio; // 0x144
+	::System::Boolean _startFadeOut; // 0x145
+	::System::Boolean shouldFadeInOnCreate; // 0x146
+	::System::Byte _padding0[0x1];
+	::System::Int32 populationID; // 0x148
+	::System::Int32 avatarRandomLibID; // 0x14C
 
 	::System::Void _ctor()
 	{
@@ -66,6 +70,11 @@ public:
 	::System::Boolean get_collisionDither()
 	{
 		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCAVATARRUNTIMEDATA_GET_COLLISIONDITHER_OFFSET))(this);
+	}
+
+	::System::Boolean get_chatDither()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPCAVATARRUNTIMEDATA_GET_CHATDITHER_OFFSET))(this);
 	}
 
 	::System::Boolean get_enableAudio()
@@ -86,6 +95,11 @@ public:
 	::System::Boolean SetCollisionDither(::System::UInt32 entityId, ::System::Boolean value, ::System::Boolean forceDirty)
 	{
 		return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARRUNTIMEDATA_SETCOLLISIONDITHER_OFFSET))(this, entityId, value, forceDirty);
+	}
+
+	::System::Boolean SetChatDither(::System::UInt32 entityId, ::System::Boolean value, ::System::Boolean forceDirty)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::UInt32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + NPCAVATARRUNTIMEDATA_SETCHATDITHER_OFFSET))(this, entityId, value, forceDirty);
 	}
 
 	::System::Boolean SetEnableAudio(::System::UInt32 entityId, ::System::Boolean value, ::System::Boolean forceDirty)

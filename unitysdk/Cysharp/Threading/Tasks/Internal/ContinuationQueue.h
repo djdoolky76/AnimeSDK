@@ -7,33 +7,33 @@
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_INTERNAL_CONTINUATIONQUEUE_ENQUEUEWITHUSERDATA_OFFSET UNITYSDK_OFFSET(0x1FFE5DF0)
-#define CYSHARP_THREADING_TASKS_INTERNAL_CONTINUATIONQUEUE_ENQUEUE_OFFSET UNITYSDK_OFFSET(0x1FFE5B10)
-#define CYSHARP_THREADING_TASKS_INTERNAL_CONTINUATIONQUEUE_RUNCORE_OFFSET UNITYSDK_OFFSET(0x1FFE6340)
-#define CYSHARP_THREADING_TASKS_INTERNAL_CONTINUATIONQUEUE_RUN_OFFSET UNITYSDK_OFFSET(0x1FFE6330)
-#define CYSHARP_THREADING_TASKS_INTERNAL_CONTINUATIONQUEUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE5A50)
+#define CYSHARP_THREADING_TASKS_INTERNAL_CONTINUATIONQUEUE_ENQUEUEWITHUSERDATA_OFFSET UNITYSDK_OFFSET(0x2175F580)
+#define CYSHARP_THREADING_TASKS_INTERNAL_CONTINUATIONQUEUE_ENQUEUE_OFFSET UNITYSDK_OFFSET(0x2175F2A0)
+#define CYSHARP_THREADING_TASKS_INTERNAL_CONTINUATIONQUEUE_RUNCORE_OFFSET UNITYSDK_OFFSET(0x2175FAD0)
+#define CYSHARP_THREADING_TASKS_INTERNAL_CONTINUATIONQUEUE_RUN_OFFSET UNITYSDK_OFFSET(0x2175FAC0)
+#define CYSHARP_THREADING_TASKS_INTERNAL_CONTINUATIONQUEUE__CTOR_OFFSET UNITYSDK_OFFSET(0x2175F1E0)
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int ContinuationQueue_TypeDefinitionIndex = 31542;
+	inline static constexpr unsigned int ContinuationQueue_TypeDefinitionIndex = 32450;
 
 	class ContinuationQueue : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Action*>* actionList; // 0x10
-		::Il2CppArray<::System::Action*>* waitingList; // 0x18
-		::Il2CppArray<::System::Object*>* userdata; // 0x20
-		::Il2CppArray<::System::Action_1<::System::Object*>*>* userdataActionList; // 0x28
-		::Il2CppArray<::System::Action_1<::System::Object*>*>* userdataWaitingList; // 0x30
-		::Il2CppArray<::System::Object*>* userdataWaiting; // 0x38
+		::Il2CppArray<::System::Object*>* userdataWaiting; // 0x10
+		::Il2CppArray<::System::Action*>* actionList; // 0x18
+		::Il2CppArray<::System::Action_1<::System::Object*>*>* userdataActionList; // 0x20
+		::Il2CppArray<::System::Object*>* userdata; // 0x28
+		::Il2CppArray<::System::Action*>* waitingList; // 0x30
+		::Il2CppArray<::System::Action_1<::System::Object*>*>* userdataWaitingList; // 0x38
 		::System::Threading::SpinLock gate; // 0x40
 		::System::Int32 waitingListCount; // 0x44
-		::Cysharp::Threading::Tasks::PlayerLoopTiming timing; // 0x48
+		::System::Int32 actionListCount; // 0x48
 		::System::Boolean dequing; // 0x4C
 		::System::Byte _padding0[0x3];
-		::System::Int32 actionListCount; // 0x50
-		::System::Int32 userdataActionListCount; // 0x54
-		::System::Int32 userdataWaitingListCount; // 0x58
+		::Cysharp::Threading::Tasks::PlayerLoopTiming timing; // 0x50
+		::System::Int32 userdataWaitingListCount; // 0x54
+		::System::Int32 userdataActionListCount; // 0x58
 
 		::System::Void _ctor(::Cysharp::Threading::Tasks::PlayerLoopTiming timing)
 		{

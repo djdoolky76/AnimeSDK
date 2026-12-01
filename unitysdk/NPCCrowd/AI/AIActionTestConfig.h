@@ -4,12 +4,12 @@
 #include "unitysdk/NPCCrowd/Animation/NPCUnionAnimatorManager_NPCAnimationStateParams.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_AI_AIACTIONTESTCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x793900)
-#define NPCCROWD_AI_AIACTIONTESTCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x793950)
+#define NPCCROWD_AI_AIACTIONTESTCONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x646E70)
+#define NPCCROWD_AI_AIACTIONTESTCONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x646EC0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionTestConfig_TypeDefinitionIndex = 84961;
+	inline static constexpr unsigned int AIActionTestConfig_TypeDefinitionIndex = 44213;
 
 	struct alignas(4) AIActionTestConfig
 	{

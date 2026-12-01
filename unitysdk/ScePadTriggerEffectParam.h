@@ -3,7 +3,7 @@
 #include "unitysdk/ScePadTriggerEffectCommand.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int ScePadTriggerEffectParam_TypeDefinitionIndex = 84082;
+inline static constexpr unsigned int ScePadTriggerEffectParam_TypeDefinitionIndex = 72612;
 
 struct alignas(8) ScePadTriggerEffectParam
 {

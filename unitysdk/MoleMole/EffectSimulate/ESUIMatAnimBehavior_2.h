@@ -8,7 +8,7 @@ namespace UnityEngine { class Material; }
 
 namespace MoleMole::EffectSimulate
 {
-	inline static constexpr unsigned int ESUIMatAnimBehavior_2_TypeDefinitionIndex = 78734;
+	inline static constexpr unsigned int ESUIMatAnimBehavior_2_TypeDefinitionIndex = 41001;
 
 	template <typename T1, typename T2>
 	class ESUIMatAnimBehavior_2

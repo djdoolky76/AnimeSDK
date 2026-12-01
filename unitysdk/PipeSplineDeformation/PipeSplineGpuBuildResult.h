@@ -5,7 +5,7 @@
 
 namespace PipeSplineDeformation
 {
-	inline static constexpr unsigned int PipeSplineGpuBuildResult_TypeDefinitionIndex = 26202;
+	inline static constexpr unsigned int PipeSplineGpuBuildResult_TypeDefinitionIndex = 27618;
 
 	struct alignas(4) PipeSplineGpuBuildResult
 	{

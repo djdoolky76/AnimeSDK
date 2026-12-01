@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KGOFMNKNAMI.h"
+#include "unitysdk/System/ValueType.h"
+
+class IHFICGMIAEC;
+
+#define ALPNAABCJIC_BHBMKICIHKE_JMLMIKDEKNJ_OFFSET UNITYSDK_OFFSET(0x772270)
+#define ALPNAABCJIC_BHBMKICIHKE__CTOR_OFFSET UNITYSDK_OFFSET(0x772250)
+
+inline static constexpr unsigned int ALPNAABCJIC_BHBMKICIHKE_TypeDefinitionIndex = 76800;
+
+struct alignas(8) ALPNAABCJIC_BHBMKICIHKE
+{
+	::IHFICGMIAEC* NOLPLBOOAIG; // 0x10
+	::System::Int32 JGEPCIMLLKM; // 0x18
+	::System::Byte _padding0[0x4];
+	::KGOFMNKNAMI HNAJGBGFMGC; // 0x20
+	::System::UInt32 MPCNHLOLOHM; // 0x30
+
+	::System::Void _ctor(::IHFICGMIAEC* GBIEFMPMCNN, ::System::Int32 BIOCAHKFBAA, ::KGOFMNKNAMI& GJJPOGNPLIC, ::System::UInt32 DOJIMCLEAIE)
+	{
+		return ((::System::Void(*)(::PVOID, ::IHFICGMIAEC*, ::System::Int32, ::KGOFMNKNAMI&, ::System::UInt32))((::PBYTE)hIl2Cpp + ALPNAABCJIC_BHBMKICIHKE__CTOR_OFFSET))(this, GBIEFMPMCNN, BIOCAHKFBAA, GJJPOGNPLIC, DOJIMCLEAIE);
+	}
+
+	::System::Boolean JMLMIKDEKNJ(::KGOFMNKNAMI& GJJPOGNPLIC, ::System::UInt32 DOJIMCLEAIE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::KGOFMNKNAMI&, ::System::UInt32))((::PBYTE)hIl2Cpp + ALPNAABCJIC_BHBMKICIHKE_JMLMIKDEKNJ_OFFSET))(this, GJJPOGNPLIC, DOJIMCLEAIE);
+	}
+};

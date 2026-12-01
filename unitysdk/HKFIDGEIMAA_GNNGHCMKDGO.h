@@ -1,0 +1,78 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/ConfigUICommon_Input_PositionType.h"
+#include "unitysdk/MoleMole/ConfigUICommon_Input_SceneType.h"
+#include "unitysdk/System/ValueType.h"
+
+namespace System { class Object; }
+
+#define HKFIDGEIMAA_GNNGHCMKDGO_BCCHMGBPBDH_OFFSET UNITYSDK_OFFSET(0x116574D0)
+#define HKFIDGEIMAA_GNNGHCMKDGO_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x6CFDE0)
+#define HKFIDGEIMAA_GNNGHCMKDGO_EQUALS_OFFSET UNITYSDK_OFFSET(0x6CFD80)
+#define HKFIDGEIMAA_GNNGHCMKDGO_FCJEACJMACP_OFFSET UNITYSDK_OFFSET(0x11657440)
+#define HKFIDGEIMAA_GNNGHCMKDGO_GCBMLKHCMPC_OFFSET UNITYSDK_OFFSET(0x11657540)
+#define HKFIDGEIMAA_GNNGHCMKDGO_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x6CFDF0)
+#define HKFIDGEIMAA_GNNGHCMKDGO_ILGJKHHHFCN_OFFSET UNITYSDK_OFFSET(0x6CFEA0)
+#define HKFIDGEIMAA_GNNGHCMKDGO_KFOEDOONLKE_OFFSET UNITYSDK_OFFSET(0x6CFE40)
+#define HKFIDGEIMAA_GNNGHCMKDGO__CTOR_OFFSET UNITYSDK_OFFSET(0x30B7E0)
+
+inline static constexpr unsigned int HKFIDGEIMAA_GNNGHCMKDGO_TypeDefinitionIndex = 71371;
+
+struct alignas(4) HKFIDGEIMAA_GNNGHCMKDGO
+{
+	::MoleMole::ConfigUICommon_Input_SceneType COOKBKANKJM; // 0x10
+	::MoleMole::ConfigUICommon_Input_PositionType KIBJIFHPJGJ; // 0x14
+
+	::System::Void _ctor(::MoleMole::ConfigUICommon_Input_SceneType ANJNMCHFCPG, ::MoleMole::ConfigUICommon_Input_PositionType CLFNLDDENML)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::ConfigUICommon_Input_SceneType, ::MoleMole::ConfigUICommon_Input_PositionType))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_GNNGHCMKDGO__CTOR_OFFSET))(this, ANJNMCHFCPG, CLFNLDDENML);
+	}
+
+	/*
+	::System::Boolean Equals(::HKFIDGEIMAA_GNNGHCMKDGO AKKLNKEOECJ)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::HKFIDGEIMAA_GNNGHCMKDGO))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_GNNGHCMKDGO_EQUALS_OFFSET))(this, AKKLNKEOECJ);
+	}
+	*/
+
+	::System::Boolean Equals_1(::System::Object* CCPFNEJPEPE)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_GNNGHCMKDGO_EQUALS_1_OFFSET))(this, CCPFNEJPEPE);
+	}
+
+	::System::Int32 GetHashCode()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_GNNGHCMKDGO_GETHASHCODE_OFFSET))(this);
+	}
+
+	::System::Int32 KFOEDOONLKE()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_GNNGHCMKDGO_KFOEDOONLKE_OFFSET))(this);
+	}
+
+	/*
+	static ::System::Boolean FCJEACJMACP(::HKFIDGEIMAA_GNNGHCMKDGO GOGJODBCPHH, ::HKFIDGEIMAA_GNNGHCMKDGO LFNGCGMMHGK)
+	{
+		return ((::System::Boolean(*)(::HKFIDGEIMAA_GNNGHCMKDGO, ::HKFIDGEIMAA_GNNGHCMKDGO))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_GNNGHCMKDGO_FCJEACJMACP_OFFSET))(GOGJODBCPHH, LFNGCGMMHGK);
+	}
+	*/
+
+	/*
+	static ::HKFIDGEIMAA_GNNGHCMKDGO BCCHMGBPBDH()
+	{
+		return ((::HKFIDGEIMAA_GNNGHCMKDGO(*)())((::PBYTE)hIl2Cpp + HKFIDGEIMAA_GNNGHCMKDGO_BCCHMGBPBDH_OFFSET))();
+	}
+	*/
+
+	::System::Boolean ILGJKHHHFCN(::System::Object* JHCNJMPAMGC)
+	{
+		return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_GNNGHCMKDGO_ILGJKHHHFCN_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	/*
+	static ::System::Boolean GCBMLKHCMPC(::HKFIDGEIMAA_GNNGHCMKDGO GOGJODBCPHH, ::HKFIDGEIMAA_GNNGHCMKDGO LFNGCGMMHGK)
+	{
+		return ((::System::Boolean(*)(::HKFIDGEIMAA_GNNGHCMKDGO, ::HKFIDGEIMAA_GNNGHCMKDGO))((::PBYTE)hIl2Cpp + HKFIDGEIMAA_GNNGHCMKDGO_GCBMLKHCMPC_OFFSET))(GOGJODBCPHH, LFNGCGMMHGK);
+	}
+	*/
+};

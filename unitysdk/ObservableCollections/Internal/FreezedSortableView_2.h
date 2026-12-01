@@ -10,7 +10,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace ObservableCollections::Internal
 {
-	inline static constexpr unsigned int FreezedSortableView_2_TypeDefinitionIndex = 28268;
+	inline static constexpr unsigned int FreezedSortableView_2_TypeDefinitionIndex = 29229;
 
 	template <typename T1, typename T2>
 	class FreezedSortableView_2 : public ::System::Object

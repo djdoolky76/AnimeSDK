@@ -11,24 +11,24 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEPOSEPROCESSOR_PARALLELJOB_BONEEXTRACT_OFFSET UNITYSDK_OFFSET(0xFD2B4D0)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEPOSEPROCESSOR_PARALLELJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x601800)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEPOSEPROCESSOR_PARALLELJOB_EXTRACTPOSE_OFFSET UNITYSDK_OFFSET(0xFD29BF0)
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEPOSEPROCESSOR_PARALLELJOB_TRYRESOLVEDISPATCHINDEX_OFFSET UNITYSDK_OFFSET(0xFD27D30)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEPOSEPROCESSOR_PARALLELJOB_BONEEXTRACT_OFFSET UNITYSDK_OFFSET(0x1203CB30)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEPOSEPROCESSOR_PARALLELJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x71A5E0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEPOSEPROCESSOR_PARALLELJOB_EXTRACTPOSE_OFFSET UNITYSDK_OFFSET(0x1203B250)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_SAMPLEPOSEPROCESSOR_PARALLELJOB_TRYRESOLVEDISPATCHINDEX_OFFSET UNITYSDK_OFFSET(0x12039390)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_SamplePoseProcessor_ParallelJob_TypeDefinitionIndex = 81232;
+	inline static constexpr unsigned int AnimationSubManager_SamplePoseProcessor_ParallelJob_TypeDefinitionIndex = 84319;
 
 	struct alignas(4) AnimationSubManager_SamplePoseProcessor_ParallelJob
 	{
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_s_sources()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_SamplePoseProcessor_ParallelJob_TypeDefinitionIndex)->GetStaticField(0x3CB50);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_SamplePoseProcessor_ParallelJob_TypeDefinitionIndex)->GetStaticField(0x3FDC0);
 		}
 		static ::System::Object** StaticGet_s_extractBoneMap()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_SamplePoseProcessor_ParallelJob_TypeDefinitionIndex)->GetStaticField(0xDE20);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(AnimationSubManager_SamplePoseProcessor_ParallelJob_TypeDefinitionIndex)->GetStaticField(0xF5A0);
 		}
 		::System::Int32 _sourceIndex; // 0x10
 

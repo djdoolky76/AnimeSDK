@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PinballSubsystem_PinballCollisionPolicyResult_TypeDefinitionIndex = 56749;
+	inline static constexpr unsigned int PinballSubsystem_PinballCollisionPolicyResult_TypeDefinitionIndex = 69727;
 
 	struct alignas(4) PinballSubsystem_PinballCollisionPolicyResult
 	{

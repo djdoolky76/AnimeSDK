@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ENTITYPARTHIDERUNTIMESTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x15F46DB0)
+#define NPCCROWD_ANIMATION_NPCCROWDFRAMEKEYMANAGER_ENTITYPARTHIDERUNTIMESTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x11F69E40)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdFrameKeyManager_EntityPartHideRuntimeState_TypeDefinitionIndex = 91486;
+	inline static constexpr unsigned int NPCCrowdFrameKeyManager_EntityPartHideRuntimeState_TypeDefinitionIndex = 79283;
 
 	class NPCCrowdFrameKeyManager_EntityPartHideRuntimeState : public ::System::Object
 	{

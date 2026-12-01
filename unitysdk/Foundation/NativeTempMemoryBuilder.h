@@ -8,12 +8,12 @@
 #include "unitysdk/System/Span_1_9011FAD97750D224.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define FOUNDATION_NATIVETEMPMEMORYBUILDER_ALLOCATESTORAGE_OFFSET UNITYSDK_OFFSET(0x1FCC4A70)
-#define FOUNDATION_NATIVETEMPMEMORYBUILDER_REQUESTINTERNAL_OFFSET UNITYSDK_OFFSET(0x1FCC49F0)
+#define FOUNDATION_NATIVETEMPMEMORYBUILDER_ALLOCATESTORAGE_OFFSET UNITYSDK_OFFSET(0x214085E0)
+#define FOUNDATION_NATIVETEMPMEMORYBUILDER_REQUESTINTERNAL_OFFSET UNITYSDK_OFFSET(0x21408560)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NativeTempMemoryBuilder_TypeDefinitionIndex = 9002;
+	inline static constexpr unsigned int NativeTempMemoryBuilder_TypeDefinitionIndex = 8939;
 
 	class NativeTempMemoryBuilder : public ::System::Object
 	{

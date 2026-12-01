@@ -3,12 +3,12 @@
 #include "unitysdk/MoleMole/Utils/NapCameraSequenceContext.h"
 #include "unitysdk/PipelineCamera/WorldBasicCameraData.h"
 
-#define MOLEMOLE_UTILS_LEVELFAILEDCAMERASEQUENCECONTEXT_CALCULATEDESIREDFIELDOFVIEW_OFFSET UNITYSDK_OFFSET(0x18C3DBF0)
-#define MOLEMOLE_UTILS_LEVELFAILEDCAMERASEQUENCECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18C3DF60)
+#define MOLEMOLE_UTILS_LEVELFAILEDCAMERASEQUENCECONTEXT_CALCULATEDESIREDFIELDOFVIEW_OFFSET UNITYSDK_OFFSET(0x1B1D42A0)
+#define MOLEMOLE_UTILS_LEVELFAILEDCAMERASEQUENCECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B1D4610)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int LevelFailedCameraSequenceContext_TypeDefinitionIndex = 67751;
+	inline static constexpr unsigned int LevelFailedCameraSequenceContext_TypeDefinitionIndex = 62004;
 
 	class LevelFailedCameraSequenceContext : public ::MoleMole::Utils::NapCameraSequenceContext
 	{

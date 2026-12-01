@@ -3,13 +3,13 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AimIKLockTargetType_TypeDefinitionIndex = 76981;
+	inline static constexpr unsigned int AimIKLockTargetType_TypeDefinitionIndex = 73772;
 
 	enum class AimIKLockTargetType : ::System::Int32
 	{
-		CustomPosRot = 1,
-		CrossHair = 3,
-		Self = 2,
 		Target = 0,
+		Self = 2,
+		CrossHair = 3,
+		CustomPosRot = 1,
 	};
 }

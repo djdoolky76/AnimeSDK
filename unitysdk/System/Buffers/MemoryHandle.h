@@ -5,12 +5,12 @@
 
 namespace System::Buffers { class IPinnable; }
 
-#define SYSTEM_BUFFERS_MEMORYHANDLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x9723E0)
-#define SYSTEM_BUFFERS_MEMORYHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x6CFF90)
+#define SYSTEM_BUFFERS_MEMORYHANDLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x9F3130)
+#define SYSTEM_BUFFERS_MEMORYHANDLE__CTOR_OFFSET UNITYSDK_OFFSET(0x6F16C0)
 
 namespace System::Buffers
 {
-	inline static constexpr unsigned int MemoryHandle_TypeDefinitionIndex = 6594;
+	inline static constexpr unsigned int MemoryHandle_TypeDefinitionIndex = 6597;
 
 	struct alignas(8) MemoryHandle
 	{

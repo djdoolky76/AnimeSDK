@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_FISHDAMAGECURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x16229BE0)
+#define MOLEMOLE_FISHDAMAGECURVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1341B430)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FishDamageCurve_TypeDefinitionIndex = 83822;
+	inline static constexpr unsigned int FishDamageCurve_TypeDefinitionIndex = 55643;
 
 	class FishDamageCurve : public ::System::Object
 	{

@@ -4,29 +4,29 @@
 
 namespace System { class Object; }
 
-#define FOUNDATION_BITSET256_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x99D820)
-#define FOUNDATION_BITSET256_EQUALS_OFFSET UNITYSDK_OFFSET(0x99D730)
-#define FOUNDATION_BITSET256_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x99D7C0)
-#define FOUNDATION_BITSET256_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x99D630)
-#define FOUNDATION_BITSET256_OP_BITWISEAND_OFFSET UNITYSDK_OFFSET(0x1FCC27D0)
-#define FOUNDATION_BITSET256_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x1FCC2800)
-#define FOUNDATION_BITSET256_SET_ITEM_OFFSET UNITYSDK_OFFSET(0x99D6A0)
-#define FOUNDATION_BITSET256__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCC29E0)
-#define FOUNDATION_BITSET256__CTOR_OFFSET UNITYSDK_OFFSET(0x3FD6C0)
+#define FOUNDATION_BITSET256_EQUALS_1_OFFSET UNITYSDK_OFFSET(0xA21AB0)
+#define FOUNDATION_BITSET256_EQUALS_OFFSET UNITYSDK_OFFSET(0xA219C0)
+#define FOUNDATION_BITSET256_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xA21A50)
+#define FOUNDATION_BITSET256_GET_ITEM_OFFSET UNITYSDK_OFFSET(0xA218C0)
+#define FOUNDATION_BITSET256_OP_BITWISEAND_OFFSET UNITYSDK_OFFSET(0x21406340)
+#define FOUNDATION_BITSET256_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x21406370)
+#define FOUNDATION_BITSET256_SET_ITEM_OFFSET UNITYSDK_OFFSET(0xA21930)
+#define FOUNDATION_BITSET256__CCTOR_OFFSET UNITYSDK_OFFSET(0x21406550)
+#define FOUNDATION_BITSET256__CTOR_OFFSET UNITYSDK_OFFSET(0x4688A0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BitSet256_TypeDefinitionIndex = 9085;
+	inline static constexpr unsigned int BitSet256_TypeDefinitionIndex = 9018;
 
 	struct alignas(4) BitSet256
 	{
-		static ::Foundation::BitSet256* StaticGet_Empty()
-		{
-			return (::Foundation::BitSet256*)Il2CppClass::FromTypeDefinitionIndex(BitSet256_TypeDefinitionIndex)->GetStaticField(0x3B60);
-		}
 		static ::Foundation::BitSet256* StaticGet_Full()
 		{
-			return (::Foundation::BitSet256*)Il2CppClass::FromTypeDefinitionIndex(BitSet256_TypeDefinitionIndex)->GetStaticField(0x3B80);
+			return (::Foundation::BitSet256*)Il2CppClass::FromTypeDefinitionIndex(BitSet256_TypeDefinitionIndex)->GetStaticField(0x3BB0);
+		}
+		static ::Foundation::BitSet256* StaticGet_Empty()
+		{
+			return (::Foundation::BitSet256*)Il2CppClass::FromTypeDefinitionIndex(BitSet256_TypeDefinitionIndex)->GetStaticField(0x3BD0);
 		}
 		::System::UInt64 data1; // 0x10
 		::System::UInt64 data2; // 0x18

@@ -2,26 +2,26 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class LJLBLOOMDOK;
+class HBFOOIDLNOL;
 namespace MoleMole::ChessStateMachine { class ConditionData; }
 namespace MoleMole::ChessStateMachine { class GlobalParamsConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_CHECKCONDITIONLISTVALID_OFFSET UNITYSDK_OFFSET(0x1BA165D0)
-#define MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_GET_ISNULL_OFFSET UNITYSDK_OFFSET(0x1BA16560)
-#define MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_RESETAFTERCHECKVALID_OFFSET UNITYSDK_OFFSET(0x1BA16880)
-#define MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA16AA0)
+#define MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_CHECKCONDITIONLISTVALID_OFFSET UNITYSDK_OFFSET(0x142B8A90)
+#define MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_GET_ISNULL_OFFSET UNITYSDK_OFFSET(0x142B8A20)
+#define MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_RESETAFTERCHECKVALID_OFFSET UNITYSDK_OFFSET(0x142B8D40)
+#define MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x142B8F60)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int ConditionGroup_TypeDefinitionIndex = 41953;
+	inline static constexpr unsigned int ConditionGroup_TypeDefinitionIndex = 50493;
 
 	class ConditionGroup : public ::System::Object
 	{
 	public:
-		::System::String* unitId; // 0x10
-		::System::Collections::Generic::List_1<::MoleMole::ChessStateMachine::ConditionData*>* ConditionList; // 0x18
+		::System::Collections::Generic::List_1<::MoleMole::ChessStateMachine::ConditionData*>* ConditionList; // 0x10
+		::System::String* unitId; // 0x18
 		::MoleMole::ChessStateMachine::GlobalParamsConfig* globalParams; // 0x20
 		::System::Boolean waitActionEnd; // 0x28
 
@@ -35,14 +35,14 @@ namespace MoleMole::ChessStateMachine
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_GET_ISNULL_OFFSET))(this);
 		}
 
-		::System::Boolean CheckConditionListValid(::LJLBLOOMDOK* GlobalParams)
+		::System::Boolean CheckConditionListValid(::HBFOOIDLNOL* GlobalParams)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::LJLBLOOMDOK*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_CHECKCONDITIONLISTVALID_OFFSET))(this, GlobalParams);
+			return ((::System::Boolean(*)(::PVOID, ::HBFOOIDLNOL*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_CHECKCONDITIONLISTVALID_OFFSET))(this, GlobalParams);
 		}
 
-		::System::Void ResetAfterCheckValid(::LJLBLOOMDOK* GlobalParams)
+		::System::Void ResetAfterCheckValid(::HBFOOIDLNOL* GlobalParams)
 		{
-			return ((::System::Void(*)(::PVOID, ::LJLBLOOMDOK*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_RESETAFTERCHECKVALID_OFFSET))(this, GlobalParams);
+			return ((::System::Void(*)(::PVOID, ::HBFOOIDLNOL*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_CONDITIONGROUP_RESETAFTERCHECKVALID_OFFSET))(this, GlobalParams);
 		}
 	};
 }

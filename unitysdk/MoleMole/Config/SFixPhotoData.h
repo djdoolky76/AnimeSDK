@@ -5,7 +5,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SFixPhotoData_TypeDefinitionIndex = 78617;
+	inline static constexpr unsigned int SFixPhotoData_TypeDefinitionIndex = 93248;
 
 	struct alignas(4) SFixPhotoData
 	{

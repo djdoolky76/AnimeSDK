@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIOnlineChatTipsContainerWidgetController_OnlineChatOperateDataModify_EType_TypeDefinitionIndex = 41576;
+	inline static constexpr unsigned int UIOnlineChatTipsContainerWidgetController_OnlineChatOperateDataModify_EType_TypeDefinitionIndex = 55247;
 
 	enum class UIOnlineChatTipsContainerWidgetController_OnlineChatOperateDataModify_EType : ::System::Int32
 	{

@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FJOFKBNIKNL;
+class NKDGBAKDPLH;
 
-#define MOLEMOLE_UITESTNAVIGATIONDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11361080)
-#define MOLEMOLE_UITESTNAVIGATIONDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS7_0__INIT_B__0_OFFSET UNITYSDK_OFFSET(0x11361090)
+#define MOLEMOLE_UITESTNAVIGATIONDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS7_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13F8ACA0)
+#define MOLEMOLE_UITESTNAVIGATIONDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS7_0__INIT_B__0_OFFSET UNITYSDK_OFFSET(0x13F8ACB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITestNavigationDialogPopWindowController___c__DisplayClass7_0_TypeDefinitionIndex = 61580;
+	inline static constexpr unsigned int UITestNavigationDialogPopWindowController___c__DisplayClass7_0_TypeDefinitionIndex = 89524;
 
 	class UITestNavigationDialogPopWindowController___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
-		::FJOFKBNIKNL* config; // 0x10
+		::NKDGBAKDPLH* config; // 0x10
 
 		::System::Void _ctor()
 		{

@@ -8,7 +8,7 @@ namespace System::Threading { template <typename T> class ThreadLocal_1; }
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceComposite_5_TypeDefinitionIndex = 36465;
+	inline static constexpr unsigned int CameraSequenceComposite_5_TypeDefinitionIndex = 37383;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5>
 	class CameraSequenceComposite_5

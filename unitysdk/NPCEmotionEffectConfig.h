@@ -6,11 +6,11 @@ class NPCEmotionEffect;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCEMOTIONEFFECTCONFIG_GETEFFECTKEY_OFFSET UNITYSDK_OFFSET(0x12907390)
-#define NPCEMOTIONEFFECTCONFIG_UNLOADASSETS_OFFSET UNITYSDK_OFFSET(0x12907510)
-#define NPCEMOTIONEFFECTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x12907550)
+#define NPCEMOTIONEFFECTCONFIG_GETEFFECTKEY_OFFSET UNITYSDK_OFFSET(0x1412BCB0)
+#define NPCEMOTIONEFFECTCONFIG_UNLOADASSETS_OFFSET UNITYSDK_OFFSET(0x1412BE30)
+#define NPCEMOTIONEFFECTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1412BE70)
 
-inline static constexpr unsigned int NPCEmotionEffectConfig_TypeDefinitionIndex = 61471;
+inline static constexpr unsigned int NPCEmotionEffectConfig_TypeDefinitionIndex = 89296;
 
 class NPCEmotionEffectConfig : public ::System::Object
 {

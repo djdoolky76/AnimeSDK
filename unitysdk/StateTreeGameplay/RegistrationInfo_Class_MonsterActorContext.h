@@ -7,24 +7,24 @@ namespace UnrealTypes { class Class; }
 namespace UnrealTypes { class ClassParams; }
 namespace UnrealTypes { class Object; }
 
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_MONSTERACTORCONTEXT_CONSTRUCTOR_OFFSET UNITYSDK_OFFSET(0x1D646A50)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_MONSTERACTORCONTEXT_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1D646C00)
-#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_MONSTERACTORCONTEXT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1D646AA0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_MONSTERACTORCONTEXT_CONSTRUCTOR_OFFSET UNITYSDK_OFFSET(0x1662BCA0)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_MONSTERACTORCONTEXT_ENSURERUNTIMEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1662BE50)
+#define STATETREEGAMEPLAY_REGISTRATIONINFO_CLASS_MONSTERACTORCONTEXT__CCTOR_OFFSET UNITYSDK_OFFSET(0x1662BCF0)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int RegistrationInfo_Class_MonsterActorContext_TypeDefinitionIndex = 43150;
+	inline static constexpr unsigned int RegistrationInfo_Class_MonsterActorContext_TypeDefinitionIndex = 80253;
 
 	class RegistrationInfo_Class_MonsterActorContext : public ::System::Object
 	{
 	public:
 		static ::UnrealTypes::Class** StaticGet_Class()
 		{
-			return (::UnrealTypes::Class**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_MonsterActorContext_TypeDefinitionIndex)->GetStaticField(0x4B350);
+			return (::UnrealTypes::Class**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_MonsterActorContext_TypeDefinitionIndex)->GetStaticField(0x4A510);
 		}
 		static ::UnrealTypes::ClassParams** StaticGet_ClassParams()
 		{
-			return (::UnrealTypes::ClassParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_MonsterActorContext_TypeDefinitionIndex)->GetStaticField(0x4B358);
+			return (::UnrealTypes::ClassParams**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_Class_MonsterActorContext_TypeDefinitionIndex)->GetStaticField(0x4A518);
 		}
 
 		static ::System::Void _cctor()

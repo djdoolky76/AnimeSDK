@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define MOLEMOLE_UIACTIVITYBLINDBOXREWARDPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0C97A0)
+#define MOLEMOLE_UIACTIVITYBLINDBOXREWARDPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C5187B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBlindBoxRewardPopWindowController_Context_TypeDefinitionIndex = 48512;
+	inline static constexpr unsigned int UIActivityBlindBoxRewardPopWindowController_Context_TypeDefinitionIndex = 72556;
 
 	class UIActivityBlindBoxRewardPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

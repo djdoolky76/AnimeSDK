@@ -1,0 +1,26 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KHMPEOHFPBM.h"
+
+class BALKOBNMAKE;
+class DBLNCLEHJNN;
+class LHBJBALOCAD;
+
+#define HLBANODPMAL_OKCNLFFGBLO_OFFSET UNITYSDK_OFFSET(0x188CE880)
+#define HLBANODPMAL__CTOR_OFFSET UNITYSDK_OFFSET(0x188CE8E0)
+
+inline static constexpr unsigned int HLBANODPMAL_TypeDefinitionIndex = 70833;
+
+class HLBANODPMAL
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HLBANODPMAL__CTOR_OFFSET))(this);
+	}
+
+	::KHMPEOHFPBM OKCNLFFGBLO(::BALKOBNMAKE* PHHDCIKMJBO, ::DBLNCLEHJNN* OLJPLCKGFFD, ::LHBJBALOCAD*& FPEJPEMEPFM)
+	{
+		return ((::KHMPEOHFPBM(*)(::PVOID, ::BALKOBNMAKE*, ::DBLNCLEHJNN*, ::LHBJBALOCAD*&))((::PBYTE)hIl2Cpp + HLBANODPMAL_OKCNLFFGBLO_OFFSET))(this, PHHDCIKMJBO, OLJPLCKGFFD, FPEJPEMEPFM);
+	}
+};

@@ -6,11 +6,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIGHOLLOWCHESSBOARDENTITYBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1A772D40)
+#define MOLEMOLE_CONFIGHOLLOWCHESSBOARDENTITYBEHAVIOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEB0110)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigHollowChessboardEntityBehavior_TypeDefinitionIndex = 59966;
+	inline static constexpr unsigned int ConfigHollowChessboardEntityBehavior_TypeDefinitionIndex = 86615;
 
 	class ConfigHollowChessboardEntityBehavior : public ::Foundation::MihoyoSerializedScriptableObject
 	{

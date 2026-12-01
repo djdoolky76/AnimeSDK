@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIWidgetController.h"
 
-#define MOLEMOLE_UIGACHAPANELWIDGET_GET_IGNOREFADING_OFFSET UNITYSDK_OFFSET(0x18026BF0)
-#define MOLEMOLE_UIGACHAPANELWIDGET__CTOR_OFFSET UNITYSDK_OFFSET(0x18026C00)
+#define MOLEMOLE_UIGACHAPANELWIDGET_GET_IGNOREFADING_OFFSET UNITYSDK_OFFSET(0x1AA14CA0)
+#define MOLEMOLE_UIGACHAPANELWIDGET__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA14CB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaPanelWidget_TypeDefinitionIndex = 68483;
+	inline static constexpr unsigned int UIGachaPanelWidget_TypeDefinitionIndex = 52584;
 
 	class UIGachaPanelWidget : public ::MoleMole::UIWidgetController
 	{

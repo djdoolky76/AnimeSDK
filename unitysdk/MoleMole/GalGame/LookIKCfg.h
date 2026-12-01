@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAME_LOOKIKCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x13EE1920)
+#define MOLEMOLE_GALGAME_LOOKIKCFG__CTOR_OFFSET UNITYSDK_OFFSET(0x152F5880)
 
 namespace MoleMole::GalGame
 {
-	inline static constexpr unsigned int LookIKCfg_TypeDefinitionIndex = 43719;
+	inline static constexpr unsigned int LookIKCfg_TypeDefinitionIndex = 79941;
 
 	class LookIKCfg : public ::System::Object
 	{

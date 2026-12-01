@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIDIGIBOOPLAYERCHANGEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x184AA8E0)
+#define MOLEMOLE_UIDIGIBOOPLAYERCHANGEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A82AF80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDigibooPlayerChangeWidgetController_Context_TypeDefinitionIndex = 71084;
+	inline static constexpr unsigned int UIDigibooPlayerChangeWidgetController_Context_TypeDefinitionIndex = 79896;
 
 	class UIDigibooPlayerChangeWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

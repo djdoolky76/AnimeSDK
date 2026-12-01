@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_UIHOLLOWMAINBOTTOMWIDGETCONTROLLER___C__DISPLAYCLASS81_1__CTOR_OFFSET UNITYSDK_OFFSET(0x187CAFD0)
-#define MOLEMOLE_UIHOLLOWMAINBOTTOMWIDGETCONTROLLER___C__DISPLAYCLASS81_1__MOVELEFTAVATAR_B__1_OFFSET UNITYSDK_OFFSET(0x187CAFE0)
+#define MOLEMOLE_UIHOLLOWMAINBOTTOMWIDGETCONTROLLER___C__DISPLAYCLASS81_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A60C9E0)
+#define MOLEMOLE_UIHOLLOWMAINBOTTOMWIDGETCONTROLLER___C__DISPLAYCLASS81_1__MOVELEFTAVATAR_B__1_OFFSET UNITYSDK_OFFSET(0x1A60C9F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowMainBottomWidgetController___c__DisplayClass81_1_TypeDefinitionIndex = 43691;
+	inline static constexpr unsigned int UIHollowMainBottomWidgetController___c__DisplayClass81_1_TypeDefinitionIndex = 71321;
 
 	template <typename T>
 	class UIHollowMainBottomWidgetController___c__DisplayClass81_1 : public ::System::Object

@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/BIEALELKABP.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class IDABFNEIOHH;
+class MGPIJMNCDCE;
+namespace MoleMole { class UIHollowChessboard3DModelController; }
+
+#define MGPIJMNCDCE_OACKKIECJCO_AIKBBAJCOMP_OFFSET UNITYSDK_OFFSET(0x15E9D170)
+#define MGPIJMNCDCE_OACKKIECJCO_DEHILBNIIBE_OFFSET UNITYSDK_OFFSET(0x15E9CDF0)
+#define MGPIJMNCDCE_OACKKIECJCO_FKMMKECEFFL_OFFSET UNITYSDK_OFFSET(0x15E9CB90)
+#define MGPIJMNCDCE_OACKKIECJCO_HPMDDNENPCF_OFFSET UNITYSDK_OFFSET(0x15E9CF10)
+#define MGPIJMNCDCE_OACKKIECJCO__CTOR_OFFSET UNITYSDK_OFFSET(0x15E9CB80)
+
+inline static constexpr unsigned int MGPIJMNCDCE_OACKKIECJCO_TypeDefinitionIndex = 60224;
+
+class MGPIJMNCDCE_OACKKIECJCO : public ::System::Object
+{
+public:
+	::MGPIJMNCDCE* FNBOEMNMCMG; // 0x10
+	::MoleMole::UIHollowChessboard3DModelController* NNNDHAIAPNO; // 0x18
+	::IDABFNEIOHH* EOJCNIPLAID; // 0x20
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MGPIJMNCDCE_OACKKIECJCO__CTOR_OFFSET))(this);
+	}
+
+	::System::Void FKMMKECEFFL(::BIEALELKABP ONFHHJELJBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::BIEALELKABP))((::PBYTE)hIl2Cpp + MGPIJMNCDCE_OACKKIECJCO_FKMMKECEFFL_OFFSET))(this, ONFHHJELJBN);
+	}
+
+	::System::Void DEHILBNIIBE(::UnityEngine::Vector3 DPMGKOELAAK)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + MGPIJMNCDCE_OACKKIECJCO_DEHILBNIIBE_OFFSET))(this, DPMGKOELAAK);
+	}
+
+	::System::Void HPMDDNENPCF(::BIEALELKABP ONFHHJELJBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::BIEALELKABP))((::PBYTE)hIl2Cpp + MGPIJMNCDCE_OACKKIECJCO_HPMDDNENPCF_OFFSET))(this, ONFHHJELJBN);
+	}
+
+	::System::Void AIKBBAJCOMP(::BIEALELKABP GLOKBHBFPLB)
+	{
+		return ((::System::Void(*)(::PVOID, ::BIEALELKABP))((::PBYTE)hIl2Cpp + MGPIJMNCDCE_OACKKIECJCO_AIKBBAJCOMP_OFFSET))(this, GLOKBHBFPLB);
+	}
+};

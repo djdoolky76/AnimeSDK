@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int DiscordStatusDisplayType_TypeDefinitionIndex = 19799;
+	inline static constexpr unsigned int DiscordStatusDisplayType_TypeDefinitionIndex = 20375;
 
 	enum class DiscordStatusDisplayType : ::System::Int32
 	{

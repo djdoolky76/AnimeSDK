@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_HIDEINTABLESDYNAMICATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB80800)
+#define SIRENIX_ODININSPECTOR_HIDEINTABLESDYNAMICATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D9F20)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int HideInTablesDynamicAttribute_TypeDefinitionIndex = 7322;
+	inline static constexpr unsigned int HideInTablesDynamicAttribute_TypeDefinitionIndex = 7327;
 
 	class HideInTablesDynamicAttribute : public ::System::Attribute
 	{

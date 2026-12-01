@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/ConfigUICommon_Input_SceneType.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIINLEVELBUTTONPOSTEMPLATEDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x183BF520)
+#define MOLEMOLE_UIINLEVELBUTTONPOSTEMPLATEDIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A76CD00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelButtonPosTemplateDialogPopWindowController_Context_TypeDefinitionIndex = 39005;
+	inline static constexpr unsigned int UIInLevelButtonPosTemplateDialogPopWindowController_Context_TypeDefinitionIndex = 69507;
 
 	class UIInLevelButtonPosTemplateDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

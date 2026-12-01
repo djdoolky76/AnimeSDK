@@ -6,11 +6,11 @@ namespace MoleMole { class NpcPrototypeNavMeshObstacleData; }
 namespace MoleMole { class NpcPrototypeRigidbodyData; }
 namespace System { class String; }
 
-#define MOLEMOLE_NPCPROTOTYPEDATAINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x14BB5040)
+#define MOLEMOLE_NPCPROTOTYPEDATAINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x18D14BD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int NpcPrototypeDataInfo_TypeDefinitionIndex = 49044;
+	inline static constexpr unsigned int NpcPrototypeDataInfo_TypeDefinitionIndex = 88264;
 
 	class NpcPrototypeDataInfo : public ::System::Object
 	{

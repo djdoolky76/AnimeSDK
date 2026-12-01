@@ -6,7 +6,7 @@ namespace UnityEngine::NAPRenderPipeline0 { class PerCameraLensFlareData; }
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int LensFlareDataDrivenJobData_TypeDefinitionIndex = 18047;
+	inline static constexpr unsigned int LensFlareDataDrivenJobData_TypeDefinitionIndex = 18618;
 
 	struct alignas(8) LensFlareDataDrivenJobData
 	{

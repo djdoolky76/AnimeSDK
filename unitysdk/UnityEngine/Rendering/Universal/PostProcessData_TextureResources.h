@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class Texture2D; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_POSTPROCESSDATA_TEXTURERESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1E160F30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_POSTPROCESSDATA_TEXTURERESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6CBC00)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int PostProcessData_TextureResources_TypeDefinitionIndex = 27250;
+	inline static constexpr unsigned int PostProcessData_TextureResources_TypeDefinitionIndex = 28272;
 
 	class PostProcessData_TextureResources : public ::System::Object
 	{

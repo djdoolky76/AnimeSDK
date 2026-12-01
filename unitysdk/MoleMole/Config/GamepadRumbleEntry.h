@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_GAMEPADRUMBLEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x190B3E00)
+#define MOLEMOLE_CONFIG_GAMEPADRUMBLEENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D89FED0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int GamepadRumbleEntry_TypeDefinitionIndex = 65643;
+	inline static constexpr unsigned int GamepadRumbleEntry_TypeDefinitionIndex = 89850;
 
 	class GamepadRumbleEntry : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int IInputRuntime_TypeDefinitionIndex = 31998;
+	inline static constexpr unsigned int IInputRuntime_TypeDefinitionIndex = 32906;
 
 	class IInputRuntime
 	{

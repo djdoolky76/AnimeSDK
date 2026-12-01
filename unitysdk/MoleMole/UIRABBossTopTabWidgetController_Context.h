@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIRABBOSSTOPTABWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16778190)
+#define MOLEMOLE_UIRABBOSSTOPTABWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1898AF60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABBossTopTabWidgetController_Context_TypeDefinitionIndex = 86262;
+	inline static constexpr unsigned int UIRABBossTopTabWidgetController_Context_TypeDefinitionIndex = 87722;
 
 	class UIRABBossTopTabWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

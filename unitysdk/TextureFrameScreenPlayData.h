@@ -7,9 +7,9 @@ namespace MoleMole { class TextureSheetLoopFrame; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define TEXTUREFRAMESCREENPLAYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A80BCF0)
+#define TEXTUREFRAMESCREENPLAYDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x131419A0)
 
-inline static constexpr unsigned int TextureFrameScreenPlayData_TypeDefinitionIndex = 69622;
+inline static constexpr unsigned int TextureFrameScreenPlayData_TypeDefinitionIndex = 59748;
 
 class TextureFrameScreenPlayData : public ::ScreenPlayData
 {

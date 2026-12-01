@@ -1,0 +1,82 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/ADMDKMIIEMH.h"
+#include "unitysdk/ADMDKMIIEMH_GCFPEIEOHIK.h"
+
+class NLKNPILIMMJ;
+namespace MoleMole { class UIFashionStoreGameKeyOnTrailWidgetController; }
+namespace MoleMole { class UIFashionStoreGamePageController; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define NMMJEFNNDFE_DFPLNBCEOLB_OFFSET UNITYSDK_OFFSET(0x140F94F0)
+#define NMMJEFNNDFE_DMNIOLOFGJL_OFFSET UNITYSDK_OFFSET(0x140F9570)
+#define NMMJEFNNDFE_DNAKANBNPNB_OFFSET UNITYSDK_OFFSET(0x140F9710)
+#define NMMJEFNNDFE_DNAKCFCFDIB_OFFSET UNITYSDK_OFFSET(0x140F98D0)
+#define NMMJEFNNDFE_HHNLOAKIPGB_OFFSET UNITYSDK_OFFSET(0x140F9680)
+#define NMMJEFNNDFE_IHEGJMEMDOB_OFFSET UNITYSDK_OFFSET(0x140F94A0)
+#define NMMJEFNNDFE_IKJKOKLHINL_OFFSET UNITYSDK_OFFSET(0x140F97A0)
+#define NMMJEFNNDFE_KCCCAPBGDLI_OFFSET UNITYSDK_OFFSET(0x140F9840)
+#define NMMJEFNNDFE_LNGEAACMLEP_OFFSET UNITYSDK_OFFSET(0x140F95F0)
+#define NMMJEFNNDFE_PIIDNNCLBIM_OFFSET UNITYSDK_OFFSET(0x140F9640)
+#define NMMJEFNNDFE__CTOR_OFFSET UNITYSDK_OFFSET(0x140F9480)
+
+inline static constexpr unsigned int NMMJEFNNDFE_TypeDefinitionIndex = 58677;
+
+class NMMJEFNNDFE : public ::ADMDKMIIEMH
+{
+public:
+	::System::Void _ctor(::MoleMole::UIFashionStoreGamePageController* DCFGPKLKLCF, ::NLKNPILIMMJ* OGKLOGEONGL, ::System::Collections::Generic::List_1<::MoleMole::UIFashionStoreGameKeyOnTrailWidgetController*>* IJOHECBOIGD)
+	{
+		return ((::System::Void(*)(::PVOID, ::MoleMole::UIFashionStoreGamePageController*, ::NLKNPILIMMJ*, ::System::Collections::Generic::List_1<::MoleMole::UIFashionStoreGameKeyOnTrailWidgetController*>*))((::PBYTE)hIl2Cpp + NMMJEFNNDFE__CTOR_OFFSET))(this, DCFGPKLKLCF, OGKLOGEONGL, IJOHECBOIGD);
+	}
+
+	::ADMDKMIIEMH_GCFPEIEOHIK IHEGJMEMDOB()
+	{
+		return ((::ADMDKMIIEMH_GCFPEIEOHIK(*)(::PVOID))((::PBYTE)hIl2Cpp + NMMJEFNNDFE_IHEGJMEMDOB_OFFSET))(this);
+	}
+
+	::System::Void DFPLNBCEOLB(::ADMDKMIIEMH* MCBONAIJDFE)
+	{
+		return ((::System::Void(*)(::PVOID, ::ADMDKMIIEMH*))((::PBYTE)hIl2Cpp + NMMJEFNNDFE_DFPLNBCEOLB_OFFSET))(this, MCBONAIJDFE);
+	}
+
+	::System::Void DMNIOLOFGJL(::ADMDKMIIEMH* NPNHHANBACG)
+	{
+		return ((::System::Void(*)(::PVOID, ::ADMDKMIIEMH*))((::PBYTE)hIl2Cpp + NMMJEFNNDFE_DMNIOLOFGJL_OFFSET))(this, NPNHHANBACG);
+	}
+
+	::ADMDKMIIEMH* LNGEAACMLEP()
+	{
+		return ((::ADMDKMIIEMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + NMMJEFNNDFE_LNGEAACMLEP_OFFSET))(this);
+	}
+
+	::System::Void PIIDNNCLBIM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NMMJEFNNDFE_PIIDNNCLBIM_OFFSET))(this);
+	}
+
+	::System::Void HHNLOAKIPGB(::ADMDKMIIEMH* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::ADMDKMIIEMH*))((::PBYTE)hIl2Cpp + NMMJEFNNDFE_HHNLOAKIPGB_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Void DNAKANBNPNB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NMMJEFNNDFE_DNAKANBNPNB_OFFSET))(this);
+	}
+
+	::System::Void IKJKOKLHINL(::ADMDKMIIEMH* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::ADMDKMIIEMH*))((::PBYTE)hIl2Cpp + NMMJEFNNDFE_IKJKOKLHINL_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::ADMDKMIIEMH_GCFPEIEOHIK KCCCAPBGDLI()
+	{
+		return ((::ADMDKMIIEMH_GCFPEIEOHIK(*)(::PVOID))((::PBYTE)hIl2Cpp + NMMJEFNNDFE_KCCCAPBGDLI_OFFSET))(this);
+	}
+
+	::ADMDKMIIEMH* DNAKCFCFDIB()
+	{
+		return ((::ADMDKMIIEMH*(*)(::PVOID))((::PBYTE)hIl2Cpp + NMMJEFNNDFE_DNAKCFCFDIB_OFFSET))(this);
+	}
+};

@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIComposeItemPopWindowController_Mode_TypeDefinitionIndex = 49884;
+	inline static constexpr unsigned int UIComposeItemPopWindowController_Mode_TypeDefinitionIndex = 90451;
 
 	enum class UIComposeItemPopWindowController_Mode : ::System::Int32
 	{

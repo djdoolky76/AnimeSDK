@@ -4,10 +4,10 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define DUNGEONMANAGER_AWAKE_OFFSET UNITYSDK_OFFSET(0x13532C50)
-#define DUNGEONMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x13533230)
+#define DUNGEONMANAGER_AWAKE_OFFSET UNITYSDK_OFFSET(0x17087DD0)
+#define DUNGEONMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x170883B0)
 
-inline static constexpr unsigned int DungeonManager_TypeDefinitionIndex = 91470;
+inline static constexpr unsigned int DungeonManager_TypeDefinitionIndex = 67767;
 
 class DungeonManager : public ::UnityEngine::MonoBehaviour
 {

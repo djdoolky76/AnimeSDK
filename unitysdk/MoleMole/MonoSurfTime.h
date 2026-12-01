@@ -3,15 +3,15 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-class HNLACBJDCGI;
+class LMFCMMCLHCM;
 namespace MoleMole { class MonoSurfDoubleDigit; }
 
-#define MOLEMOLE_MONOSURFTIME_SETVALUE_OFFSET UNITYSDK_OFFSET(0x139F8C50)
-#define MOLEMOLE_MONOSURFTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x139F8D70)
+#define MOLEMOLE_MONOSURFTIME_SETVALUE_OFFSET UNITYSDK_OFFSET(0x172691E0)
+#define MOLEMOLE_MONOSURFTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x17269300)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoSurfTime_TypeDefinitionIndex = 52071;
+	inline static constexpr unsigned int MonoSurfTime_TypeDefinitionIndex = 39341;
 
 	class MonoSurfTime : public ::UnityEngine::MonoBehaviour
 	{
@@ -26,9 +26,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFTIME__CTOR_OFFSET))(this);
 		}
 
-		::System::Void SetValue(::System::Int32 EGEGIMGMJHN, ::HNLACBJDCGI* CENDLIKDNJA)
+		::System::Void SetValue(::System::Int32 HNKPIJBBEMN, ::LMFCMMCLHCM* KJHCACIPENN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::HNLACBJDCGI*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFTIME_SETVALUE_OFFSET))(this, EGEGIMGMJHN, CENDLIKDNJA);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::LMFCMMCLHCM*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFTIME_SETVALUE_OFFSET))(this, HNKPIJBBEMN, KJHCACIPENN);
 		}
 	};
 }

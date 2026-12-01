@@ -13,7 +13,7 @@ namespace System::Threading { class CancellationTokenSource; }
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskExtensions__TimeoutWithoutException_d__40_1_TypeDefinitionIndex = 31365;
+	inline static constexpr unsigned int UniTaskExtensions__TimeoutWithoutException_d__40_1_TypeDefinitionIndex = 32274;
 
 	template <typename T>
 	struct alignas(8) UniTaskExtensions__TimeoutWithoutException_d__40_1

@@ -5,10 +5,10 @@
 
 namespace MoleMole { class ConfigTextureSheet; }
 
-#define CONFIGTEXTURESHEETDATA___C__DISPLAYCLASS4_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1497EC50)
-#define CONFIGTEXTURESHEETDATA___C__DISPLAYCLASS4_1__RELOADTEXTURESHEETFROMFILE_B__1_OFFSET UNITYSDK_OFFSET(0x1497EC60)
+#define CONFIGTEXTURESHEETDATA___C__DISPLAYCLASS4_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18F7E900)
+#define CONFIGTEXTURESHEETDATA___C__DISPLAYCLASS4_1__RELOADTEXTURESHEETFROMFILE_B__1_OFFSET UNITYSDK_OFFSET(0x18F7E910)
 
-inline static constexpr unsigned int ConfigTextureSheetData___c__DisplayClass4_1_TypeDefinitionIndex = 47978;
+inline static constexpr unsigned int ConfigTextureSheetData___c__DisplayClass4_1_TypeDefinitionIndex = 43398;
 
 template <typename T>
 class ConfigTextureSheetData___c__DisplayClass4_1 : public ::System::Object

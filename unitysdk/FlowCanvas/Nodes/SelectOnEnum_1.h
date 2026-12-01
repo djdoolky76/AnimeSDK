@@ -6,7 +6,7 @@ namespace ParadoxNotion::Serialization { class SerializedTypeInfo; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SelectOnEnum_1_TypeDefinitionIndex = 29460;
+	inline static constexpr unsigned int SelectOnEnum_1_TypeDefinitionIndex = 30523;
 
 	template <typename T>
 	class SelectOnEnum_1 : public ::FlowCanvas::Nodes::FlowControlNode

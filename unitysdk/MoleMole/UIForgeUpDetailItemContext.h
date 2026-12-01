@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIFORGEUPDETAILITEMCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18931F50)
+#define MOLEMOLE_UIFORGEUPDETAILITEMCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6D13C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIForgeUpDetailItemContext_TypeDefinitionIndex = 62229;
+	inline static constexpr unsigned int UIForgeUpDetailItemContext_TypeDefinitionIndex = 74219;
 
 	class UIForgeUpDetailItemContext : public ::MoleMole::UIControllerContextBase
 	{

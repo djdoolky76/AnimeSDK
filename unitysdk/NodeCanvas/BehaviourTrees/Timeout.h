@@ -7,12 +7,12 @@ namespace NodeCanvas::Framework { class IBlackboard; }
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace UnityEngine { class Component; }
 
-#define NODECANVAS_BEHAVIOURTREES_TIMEOUT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EB86950)
-#define NODECANVAS_BEHAVIOURTREES_TIMEOUT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB86B70)
+#define NODECANVAS_BEHAVIOURTREES_TIMEOUT_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x202597B0)
+#define NODECANVAS_BEHAVIOURTREES_TIMEOUT__CTOR_OFFSET UNITYSDK_OFFSET(0x202599D0)
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Timeout_TypeDefinitionIndex = 29596;
+	inline static constexpr unsigned int Timeout_TypeDefinitionIndex = 31518;
 
 	class Timeout : public ::NodeCanvas::BehaviourTrees::BTDecorator
 	{

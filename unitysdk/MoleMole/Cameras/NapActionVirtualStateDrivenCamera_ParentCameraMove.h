@@ -4,20 +4,20 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CAMERAS_NAPACTIONVIRTUALSTATEDRIVENCAMERA_PARENTCAMERAMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x3657B0)
+#define MOLEMOLE_CAMERAS_NAPACTIONVIRTUALSTATEDRIVENCAMERA_PARENTCAMERAMOVE__CTOR_OFFSET UNITYSDK_OFFSET(0x38E580)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int NapActionVirtualStateDrivenCamera_ParentCameraMove_TypeDefinitionIndex = 64475;
+	inline static constexpr unsigned int NapActionVirtualStateDrivenCamera_ParentCameraMove_TypeDefinitionIndex = 56105;
 
 	struct alignas(8) NapActionVirtualStateDrivenCamera_ParentCameraMove
 	{
 		::System::String* m_CameraMoveMode; // 0x10
 		::System::String* m_ParentCameraMoveMode; // 0x18
 
-		::System::Void _ctor(::System::String* DMIAICJPPDL, ::System::String* JNDDJMAHNAI)
+		::System::Void _ctor(::System::String* OIHIBNMFEMG, ::System::String* LIAKPCCGNHN)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_NAPACTIONVIRTUALSTATEDRIVENCAMERA_PARENTCAMERAMOVE__CTOR_OFFSET))(this, DMIAICJPPDL, JNDDJMAHNAI);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_NAPACTIONVIRTUALSTATEDRIVENCAMERA_PARENTCAMERAMOVE__CTOR_OFFSET))(this, OIHIBNMFEMG, LIAKPCCGNHN);
 		}
 	};
 }

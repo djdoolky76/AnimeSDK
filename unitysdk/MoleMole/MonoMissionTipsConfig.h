@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_MONOMISSIONTIPSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11940E30)
+#define MOLEMOLE_MONOMISSIONTIPSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x16E881D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoMissionTipsConfig_TypeDefinitionIndex = 38720;
+	inline static constexpr unsigned int MonoMissionTipsConfig_TypeDefinitionIndex = 66063;
 
 	class MonoMissionTipsConfig : public ::UnityEngine::MonoBehaviour
 	{

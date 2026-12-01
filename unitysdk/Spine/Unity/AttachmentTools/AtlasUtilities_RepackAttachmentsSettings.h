@@ -8,25 +8,25 @@ namespace System { class String; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Shader; }
 
-#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSSETTINGS_USEBLENDMODEMATERIALSFROM_OFFSET UNITYSDK_OFFSET(0x975640)
-#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSSETTINGS_USESOURCEMATERIALSFROM_OFFSET UNITYSDK_OFFSET(0x975630)
-#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSSETTINGS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F476AF0)
-#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSSETTINGS__CTOR_1_OFFSET UNITYSDK_OFFSET(0x975570)
-#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x9754D0)
+#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSSETTINGS_USEBLENDMODEMATERIALSFROM_OFFSET UNITYSDK_OFFSET(0x9F89A0)
+#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSSETTINGS_USESOURCEMATERIALSFROM_OFFSET UNITYSDK_OFFSET(0x9F8990)
+#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSSETTINGS__CCTOR_OFFSET UNITYSDK_OFFSET(0x20B57B50)
+#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSSETTINGS__CTOR_1_OFFSET UNITYSDK_OFFSET(0x9F88D0)
+#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_REPACKATTACHMENTSSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x9F8830)
 
 namespace Spine::Unity::AttachmentTools
 {
-	inline static constexpr unsigned int AtlasUtilities_RepackAttachmentsSettings_TypeDefinitionIndex = 38231;
+	inline static constexpr unsigned int AtlasUtilities_RepackAttachmentsSettings_TypeDefinitionIndex = 39151;
 
 	struct alignas(8) AtlasUtilities_RepackAttachmentsSettings
 	{
 		static ::Spine::Unity::AttachmentTools::AtlasUtilities_RepackAttachmentsSettings* StaticGet_Default()
 		{
-			return (::Spine::Unity::AttachmentTools::AtlasUtilities_RepackAttachmentsSettings*)Il2CppClass::FromTypeDefinitionIndex(AtlasUtilities_RepackAttachmentsSettings_TypeDefinitionIndex)->GetStaticField(0x2DCE0);
+			return (::Spine::Unity::AttachmentTools::AtlasUtilities_RepackAttachmentsSettings*)Il2CppClass::FromTypeDefinitionIndex(AtlasUtilities_RepackAttachmentsSettings_TypeDefinitionIndex)->GetStaticField(0x2F0C0);
 		}
 		static ::System::String** StaticGet_DefaultTextureName()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AtlasUtilities_RepackAttachmentsSettings_TypeDefinitionIndex)->GetStaticField(0x2DD38);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(AtlasUtilities_RepackAttachmentsSettings_TypeDefinitionIndex)->GetStaticField(0x2F118);
 		}
 		::System::String* newAssetName; // 0x10
 		::UnityEngine::Shader* shader; // 0x18

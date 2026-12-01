@@ -6,28 +6,28 @@ namespace System { class Action; }
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace UnityEngine { class RemoteSettings_UpdatedEventHandler; }
 
-#define UNITYENGINE_REMOTESETTINGS_REMOTESETTINGSBEFOREFETCHFROMSERVER_OFFSET UNITYSDK_OFFSET(0x20048840)
-#define UNITYENGINE_REMOTESETTINGS_REMOTESETTINGSUPDATECOMPLETED_OFFSET UNITYSDK_OFFSET(0x20048860)
-#define UNITYENGINE_REMOTESETTINGS_REMOTESETTINGSUPDATED_OFFSET UNITYSDK_OFFSET(0x20048590)
+#define UNITYENGINE_REMOTESETTINGS_REMOTESETTINGSBEFOREFETCHFROMSERVER_OFFSET UNITYSDK_OFFSET(0x217C0DB0)
+#define UNITYENGINE_REMOTESETTINGS_REMOTESETTINGSUPDATECOMPLETED_OFFSET UNITYSDK_OFFSET(0x217C0DD0)
+#define UNITYENGINE_REMOTESETTINGS_REMOTESETTINGSUPDATED_OFFSET UNITYSDK_OFFSET(0x217C0B00)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RemoteSettings_TypeDefinitionIndex = 95418;
+	inline static constexpr unsigned int RemoteSettings_TypeDefinitionIndex = 99313;
 
 	class RemoteSettings : public ::System::Object
 	{
 	public:
-		static ::System::Action_3<::System::Boolean, ::System::Boolean, ::System::Int32>** StaticGet_Completed()
-		{
-			return (::System::Action_3<::System::Boolean, ::System::Boolean, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RemoteSettings_TypeDefinitionIndex)->GetStaticField(0x52BE0);
-		}
 		static ::UnityEngine::RemoteSettings_UpdatedEventHandler** StaticGet_Updated()
 		{
-			return (::UnityEngine::RemoteSettings_UpdatedEventHandler**)Il2CppClass::FromTypeDefinitionIndex(RemoteSettings_TypeDefinitionIndex)->GetStaticField(0x52BE8);
+			return (::UnityEngine::RemoteSettings_UpdatedEventHandler**)Il2CppClass::FromTypeDefinitionIndex(RemoteSettings_TypeDefinitionIndex)->GetStaticField(0x56560);
 		}
 		static ::System::Action** StaticGet_BeforeFetchFromServer()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(RemoteSettings_TypeDefinitionIndex)->GetStaticField(0x52BF0);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(RemoteSettings_TypeDefinitionIndex)->GetStaticField(0x56568);
+		}
+		static ::System::Action_3<::System::Boolean, ::System::Boolean, ::System::Int32>** StaticGet_Completed()
+		{
+			return (::System::Action_3<::System::Boolean, ::System::Boolean, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(RemoteSettings_TypeDefinitionIndex)->GetStaticField(0x56570);
 		}
 
 		static ::System::Void RemoteSettingsUpdated(::System::Boolean wasLastUpdatedFromServer)

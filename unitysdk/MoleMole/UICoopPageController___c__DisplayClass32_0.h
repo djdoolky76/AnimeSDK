@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class AIBEBJMLHID;
+class IFIJPBHCELE;
 namespace MoleMole { class UICoopPageController; }
 
-#define MOLEMOLE_UICOOPPAGECONTROLLER___C__DISPLAYCLASS32_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18D49800)
+#define MOLEMOLE_UICOOPPAGECONTROLLER___C__DISPLAYCLASS32_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19C9F480)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopPageController___c__DisplayClass32_0_TypeDefinitionIndex = 48004;
+	inline static constexpr unsigned int UICoopPageController___c__DisplayClass32_0_TypeDefinitionIndex = 59332;
 
 	class UICoopPageController___c__DisplayClass32_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UICoopPageController* __4__this; // 0x10
-		::AIBEBJMLHID* questCfg; // 0x18
+		::IFIJPBHCELE* questCfg; // 0x10
+		::MoleMole::UICoopPageController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

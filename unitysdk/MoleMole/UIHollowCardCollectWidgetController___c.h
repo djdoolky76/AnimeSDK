@@ -5,29 +5,29 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x187C9310)
-#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x187C9350)
-#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__INITSORT_B__16_0_OFFSET UNITYSDK_OFFSET(0x187C9360)
-#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__INITSORT_B__16_2_OFFSET UNITYSDK_OFFSET(0x187C9370)
+#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A60AE20)
+#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A60AE60)
+#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__INITSORT_B__16_0_OFFSET UNITYSDK_OFFSET(0x1A60AE70)
+#define MOLEMOLE_UIHOLLOWCARDCOLLECTWIDGETCONTROLLER___C__INITSORT_B__16_2_OFFSET UNITYSDK_OFFSET(0x1A60AE80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowCardCollectWidgetController___c_TypeDefinitionIndex = 84545;
+	inline static constexpr unsigned int UIHollowCardCollectWidgetController___c_TypeDefinitionIndex = 47936;
 
 	class UIHollowCardCollectWidgetController___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__16_2()
 		{
-			return (::System::Func_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowCardCollectWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4FA20);
-		}
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHollowCardCollectWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4FA28);
+			return (::System::Func_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowCardCollectWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x53710);
 		}
 		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__16_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowCardCollectWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x4FA30);
+			return (::System::Func_2<::System::String*, ::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIHollowCardCollectWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x53718);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHollowCardCollectWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x53720);
 		}
 
 		static ::System::Void _cctor()

@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class JGAOCMLAJBA;
+class IFLBAHPJBDM;
 namespace MoleMole { class UICinemaCollectPageController; }
 
-#define MOLEMOLE_UICINEMACOLLECTPROPOINTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A36DA90)
+#define MOLEMOLE_UICINEMACOLLECTPROPOINTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC06370)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICinemaCollectProPointContext_TypeDefinitionIndex = 58015;
+	inline static constexpr unsigned int UICinemaCollectProPointContext_TypeDefinitionIndex = 62832;
 
 	class UICinemaCollectProPointContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::MoleMole::UICinemaCollectPageController* collectPage; // 0x28
-		::JGAOCMLAJBA* rewardData; // 0x30
+		::IFLBAHPJBDM* rewardData; // 0x30
 
 		::System::Void _ctor()
 		{

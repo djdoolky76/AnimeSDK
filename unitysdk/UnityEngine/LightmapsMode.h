@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LightmapsMode_TypeDefinitionIndex = 5249;
+	inline static constexpr unsigned int LightmapsMode_TypeDefinitionIndex = 5250;
 
 	enum class LightmapsMode : ::System::Int32
 	{

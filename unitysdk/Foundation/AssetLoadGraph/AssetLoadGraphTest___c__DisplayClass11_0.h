@@ -6,19 +6,19 @@
 
 namespace UnityEngine { class TextAsset; }
 
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3DA380)
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS11_0__RUNFAILFAST_B__1_OFFSET UNITYSDK_OFFSET(0x1F3DA390)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20F3A5D0)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS11_0__RUNFAILFAST_B__1_OFFSET UNITYSDK_OFFSET(0x20F3A5E0)
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass11_0_TypeDefinitionIndex = 8217;
+	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass11_0_TypeDefinitionIndex = 7947;
 
 	class AssetLoadGraphTest___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> bad; // 0x10
+		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::System::Boolean> afterBad; // 0x10
 		::System::Byte _padding0[0x10];
-		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::System::Boolean> afterBad; // 0x28
+		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> bad; // 0x28
 
 		::System::Void _ctor()
 		{

@@ -10,28 +10,28 @@ namespace FlowCanvas::Editor { template <typename T> class FCValueDropList_1; }
 namespace MoleMole::Battle { class Entity; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW_ONENTITYREADY_OFFSET UNITYSDK_OFFSET(0x130D2590)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x130D1F30)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW_SENDENTITYSHOWTARGETUI_OFFSET UNITYSDK_OFFSET(0x130D2320)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW_START_INVOKE_OFFSET UNITYSDK_OFFSET(0x130D20C0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW__CTOR_OFFSET UNITYSDK_OFFSET(0x130D2630)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW__INITKEY_OFFSET UNITYSDK_OFFSET(0x130D2080)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW__REGISTERPORTS_B__7_0_OFFSET UNITYSDK_OFFSET(0x130D26B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW_ONENTITYREADY_OFFSET UNITYSDK_OFFSET(0x1C2DF090)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1C2DEA10)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW_SENDENTITYSHOWTARGETUI_OFFSET UNITYSDK_OFFSET(0x1C2DEE00)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW_START_INVOKE_OFFSET UNITYSDK_OFFSET(0x1C2DEBA0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2DF130)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW__INITKEY_OFFSET UNITYSDK_OFFSET(0x1C2DEB60)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSHOWTARGETENTITYFOUCSUINEW__REGISTERPORTS_B__7_0_OFFSET UNITYSDK_OFFSET(0x1C2DF1B0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDShowTargetEntityFoucsUINew_TypeDefinitionIndex = 79201;
+	inline static constexpr unsigned int LDShowTargetEntityFoucsUINew_TypeDefinitionIndex = 49142;
 
 	class LDShowTargetEntityFoucsUINew : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::Editor::FCValueDropList_1<::System::String*>* focusIconKey; // 0xA8
-		::FlowCanvas::ValueInput_1<::MoleMole::FlowCanvas::Nodes::FocusUISpecialIconParam>* specialIconParam; // 0xB0
-		::FlowCanvas::FlowOutput* output; // 0xB8
-		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* entityInput; // 0xC0
-		::System::String* hpBarPointName; // 0xC8
+		::System::String* hpBarPointName; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Boolean>* hpBarInput; // 0xB0
+		::FlowCanvas::ValueInput_1<::MoleMole::Battle::Entity*>* entityInput; // 0xB8
+		::FlowCanvas::Editor::FCValueDropList_1<::System::String*>* focusIconKey; // 0xC0
+		::FlowCanvas::ValueInput_1<::MoleMole::FlowCanvas::Nodes::FocusUISpecialIconParam>* specialIconParam; // 0xC8
 		::FlowCanvas::ValueInput_1<::System::Boolean>* enabled3dOcclusion; // 0xD0
-		::FlowCanvas::ValueInput_1<::System::Boolean>* hpBarInput; // 0xD8
+		::FlowCanvas::FlowOutput* output; // 0xD8
 
 		::System::Void _ctor()
 		{

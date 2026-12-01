@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace SQLite
 {
-	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass83_0_1_TypeDefinitionIndex = 37134;
+	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass83_0_1_TypeDefinitionIndex = 38052;
 
 	template <typename T>
 	class SQLiteAsyncConnection___c__DisplayClass83_0_1 : public ::System::Object

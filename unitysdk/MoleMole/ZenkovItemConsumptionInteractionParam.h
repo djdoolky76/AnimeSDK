@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_ZENKOVITEMCONSUMPTIONINTERACTIONPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x12876670)
+#define MOLEMOLE_ZENKOVITEMCONSUMPTIONINTERACTIONPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x15FA1440)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ZenkovItemConsumptionInteractionParam_TypeDefinitionIndex = 43667;
+	inline static constexpr unsigned int ZenkovItemConsumptionInteractionParam_TypeDefinitionIndex = 63109;
 
 	class ZenkovItemConsumptionInteractionParam : public ::MoleMole::InteractionSpecialParamBase
 	{

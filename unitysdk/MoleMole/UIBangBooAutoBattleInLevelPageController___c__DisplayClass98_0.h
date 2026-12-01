@@ -4,18 +4,19 @@
 
 namespace MoleMole { class UIABInLevelItemInfoWidgetController; }
 
-#define MOLEMOLE_UIBANGBOOAUTOBATTLEINLEVELPAGECONTROLLER___C__DISPLAYCLASS98_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19929D10)
-#define MOLEMOLE_UIBANGBOOAUTOBATTLEINLEVELPAGECONTROLLER___C__DISPLAYCLASS98_0__OPENITEMINFOFAKE_B__0_OFFSET UNITYSDK_OFFSET(0x19929D20)
+#define MOLEMOLE_UIBANGBOOAUTOBATTLEINLEVELPAGECONTROLLER___C__DISPLAYCLASS98_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19443BE0)
+#define MOLEMOLE_UIBANGBOOAUTOBATTLEINLEVELPAGECONTROLLER___C__DISPLAYCLASS98_0__OPENITEMINFOFAKE_B__0_OFFSET UNITYSDK_OFFSET(0x19443BF0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangBooAutoBattleInLevelPageController___c__DisplayClass98_0_TypeDefinitionIndex = 74776;
+	inline static constexpr unsigned int UIBangBooAutoBattleInLevelPageController___c__DisplayClass98_0_TypeDefinitionIndex = 83183;
 
 	class UIBangBooAutoBattleInLevelPageController___c__DisplayClass98_0 : public ::System::Object
 	{
 	public:
-		::System::Int32 itemId; // 0x10
-		::System::Boolean isAvatar; // 0x14
+		::System::Boolean isAvatar; // 0x10
+		::System::Byte _padding0[0x3];
+		::System::Int32 itemId; // 0x14
 
 		::System::Void _ctor()
 		{

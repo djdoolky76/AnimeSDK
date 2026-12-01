@@ -6,12 +6,12 @@ namespace MoleMole { class UIArcadeBasePlayChildWindowController; }
 namespace MoleMole::MiniGame { class MiniGameWorldBase; }
 namespace System { class String; }
 
-#define MOLEMOLE_MINIGAME_MINIGAMECONTEXT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x77C840)
-#define MOLEMOLE_MINIGAME_MINIGAMECONTEXT___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x77C850)
+#define MOLEMOLE_MINIGAME_MINIGAMECONTEXT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x76A7E0)
+#define MOLEMOLE_MINIGAME_MINIGAMECONTEXT___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x76A7F0)
 
 namespace MoleMole::MiniGame
 {
-	inline static constexpr unsigned int MiniGameContext_TypeDefinitionIndex = 86679;
+	inline static constexpr unsigned int MiniGameContext_TypeDefinitionIndex = 83834;
 
 	struct alignas(8) MiniGameContext
 	{

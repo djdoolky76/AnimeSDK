@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/PP_Quality.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_PPQUALITYPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1CF94930)
+#define UNITYENGINE_RENDERING_UNIVERSAL_PPQUALITYPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E3F5410)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int PPQualityParameter_TypeDefinitionIndex = 27361;
+	inline static constexpr unsigned int PPQualityParameter_TypeDefinitionIndex = 27481;
 
 	class PPQualityParameter
 	{

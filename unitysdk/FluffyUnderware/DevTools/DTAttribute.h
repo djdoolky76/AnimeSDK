@@ -4,22 +4,23 @@
 
 namespace System { class Object; }
 
-#define FLUFFYUNDERWARE_DEVTOOLS_DTATTRIBUTE_COMPARETO_OFFSET UNITYSDK_OFFSET(0x1ED53C90)
-#define FLUFFYUNDERWARE_DEVTOOLS_DTATTRIBUTE_GET_TYPESORT_OFFSET UNITYSDK_OFFSET(0x1ED53C70)
-#define FLUFFYUNDERWARE_DEVTOOLS_DTATTRIBUTE_SET_TYPESORT_OFFSET UNITYSDK_OFFSET(0x1ED53C80)
-#define FLUFFYUNDERWARE_DEVTOOLS_DTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED51D00)
+#define FLUFFYUNDERWARE_DEVTOOLS_DTATTRIBUTE_COMPARETO_OFFSET UNITYSDK_OFFSET(0x204CCE70)
+#define FLUFFYUNDERWARE_DEVTOOLS_DTATTRIBUTE_GET_TYPESORT_OFFSET UNITYSDK_OFFSET(0x204CCE50)
+#define FLUFFYUNDERWARE_DEVTOOLS_DTATTRIBUTE_SET_TYPESORT_OFFSET UNITYSDK_OFFSET(0x204CCE60)
+#define FLUFFYUNDERWARE_DEVTOOLS_DTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204CAEE0)
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int DTAttribute_TypeDefinitionIndex = 28354;
+	inline static constexpr unsigned int DTAttribute_TypeDefinitionIndex = 29250;
 
 	class DTAttribute : public ::System::Attribute
 	{
 	public:
 		::System::Int32 Space; // 0x10
-		::System::Int32 _TypeSort_k__BackingField; // 0x14
+		::System::Boolean ShowBelowProperty; // 0x14
+		::System::Byte _padding0[0x3];
 		::System::Int32 Sort; // 0x18
-		::System::Boolean ShowBelowProperty; // 0x1C
+		::System::Int32 _TypeSort_k__BackingField; // 0x1C
 
 		::System::Void _ctor(::System::Int32 sortOrder, ::System::Boolean showBelow)
 		{

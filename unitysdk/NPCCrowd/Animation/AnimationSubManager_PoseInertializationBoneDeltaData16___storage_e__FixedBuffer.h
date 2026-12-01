@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_PoseInertializationBoneDeltaData16___storage_e__FixedBuffer_TypeDefinitionIndex = 81153;
+	inline static constexpr unsigned int AnimationSubManager_PoseInertializationBoneDeltaData16___storage_e__FixedBuffer_TypeDefinitionIndex = 84336;
 
 	struct alignas(4) AnimationSubManager_PoseInertializationBoneDeltaData16___storage_e__FixedBuffer
 	{

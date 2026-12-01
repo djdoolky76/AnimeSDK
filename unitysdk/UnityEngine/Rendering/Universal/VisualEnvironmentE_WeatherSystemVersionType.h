@@ -3,11 +3,11 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VisualEnvironmentE_WeatherSystemVersionType_TypeDefinitionIndex = 26361;
+	inline static constexpr unsigned int VisualEnvironmentE_WeatherSystemVersionType_TypeDefinitionIndex = 28012;
 
 	enum class VisualEnvironmentE_WeatherSystemVersionType : ::System::Int32
 	{
-		WeatherV2 = 1,
 		Default = 0,
+		WeatherV2 = 1,
 	};
 }

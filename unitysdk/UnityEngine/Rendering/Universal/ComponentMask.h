@@ -3,12 +3,12 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ComponentMask_TypeDefinitionIndex = 26214;
+	inline static constexpr unsigned int ComponentMask_TypeDefinitionIndex = 27702;
 
 	enum class ComponentMask : ::System::Int32
 	{
-		Scene = 1,
-		All = 0,
 		Character = 2,
+		All = 0,
+		Scene = 1,
 	};
 }

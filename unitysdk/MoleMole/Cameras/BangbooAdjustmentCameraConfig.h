@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/LayerMask.h"
 
-#define MOLEMOLE_CAMERAS_BANGBOOADJUSTMENTCAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x107972F0)
+#define MOLEMOLE_CAMERAS_BANGBOOADJUSTMENTCAMERACONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13319030)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int BangbooAdjustmentCameraConfig_TypeDefinitionIndex = 66282;
+	inline static constexpr unsigned int BangbooAdjustmentCameraConfig_TypeDefinitionIndex = 89182;
 
 	class BangbooAdjustmentCameraConfig : public ::System::Object
 	{

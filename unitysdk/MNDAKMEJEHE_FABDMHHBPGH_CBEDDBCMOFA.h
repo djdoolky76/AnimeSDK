@@ -1,0 +1,48 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+class GONKFOODKFC;
+class MNDAKMEJEHE_FABDMHHBPGH;
+
+#define MNDAKMEJEHE_FABDMHHBPGH_CBEDDBCMOFA_LDMDIECABEK_OFFSET UNITYSDK_OFFSET(0x1491BF40)
+#define MNDAKMEJEHE_FABDMHHBPGH_CBEDDBCMOFA_MEPPGHEEFGN_OFFSET UNITYSDK_OFFSET(0x1491C3C0)
+#define MNDAKMEJEHE_FABDMHHBPGH_CBEDDBCMOFA_OEJEHNHKDKN_OFFSET UNITYSDK_OFFSET(0x1491BEE0)
+#define MNDAKMEJEHE_FABDMHHBPGH_CBEDDBCMOFA__CTOR_OFFSET UNITYSDK_OFFSET(0x1491BED0)
+
+inline static constexpr unsigned int MNDAKMEJEHE_FABDMHHBPGH_CBEDDBCMOFA_TypeDefinitionIndex = 91465;
+
+class MNDAKMEJEHE_FABDMHHBPGH_CBEDDBCMOFA : public ::System::Object
+{
+public:
+	::MNDAKMEJEHE_FABDMHHBPGH* FNBOEMNMCMG; // 0x10
+	::GONKFOODKFC* HDFAJIJJLMA; // 0x18
+	::GONKFOODKFC* KLJCHDIGJCE; // 0x20
+	::System::Boolean DMPHDBOFKDH; // 0x28
+	::System::Byte _padding0[0x3];
+	::System::Single GFLHMPDPDFP; // 0x2C
+	::System::Single PICACBHEPEJ; // 0x30
+	::UnityEngine::Vector3 OFPKANOIGHM; // 0x34
+	::System::Single LDDPFNPFLGE; // 0x40
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_CBEDDBCMOFA__CTOR_OFFSET))(this);
+	}
+
+	::System::Void OEJEHNHKDKN()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_CBEDDBCMOFA_OEJEHNHKDKN_OFFSET))(this);
+	}
+
+	::System::Void LDMDIECABEK(::System::Single KFMBAPKDPDL, ::System::Boolean JPHOHPOBAHE)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Boolean))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_CBEDDBCMOFA_LDMDIECABEK_OFFSET))(this, KFMBAPKDPDL, JPHOHPOBAHE);
+	}
+
+	::System::Void MEPPGHEEFGN()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNDAKMEJEHE_FABDMHHBPGH_CBEDDBCMOFA_MEPPGHEEFGN_OFFSET))(this);
+	}
+};

@@ -3,7 +3,7 @@
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int RecorderMaterialType_TypeDefinitionIndex = 32257;
+	inline static constexpr unsigned int RecorderMaterialType_TypeDefinitionIndex = 33165;
 
 	enum class RecorderMaterialType : ::System::Int32
 	{

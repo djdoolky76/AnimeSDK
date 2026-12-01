@@ -5,29 +5,29 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIG_SCREENEFFECTVECTOR3_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1B8B69E0)
-#define MOLEMOLE_CONFIG_SCREENEFFECTVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8B6B40)
+#define MOLEMOLE_CONFIG_SCREENEFFECTVECTOR3_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1D1F30D0)
+#define MOLEMOLE_CONFIG_SCREENEFFECTVECTOR3__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1F3230)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ScreenEffectVector3_TypeDefinitionIndex = 55042;
+	inline static constexpr unsigned int ScreenEffectVector3_TypeDefinitionIndex = 67023;
 
 	class ScreenEffectVector3 : public ::System::Object
 	{
 	public:
-		::UnityEngine::AnimationCurve* XCurve; // 0x10
+		::UnityEngine::AnimationCurve* ZCurve; // 0x10
 		::UnityEngine::AnimationCurve* YCurve; // 0x18
-		::UnityEngine::AnimationCurve* ZCurve; // 0x20
-		::System::Single XValue; // 0x28
-		::System::Single YValue; // 0x2C
-		::System::Boolean YUseCurve; // 0x30
+		::UnityEngine::AnimationCurve* XCurve; // 0x20
+		::System::Boolean EnableFade; // 0x28
 		::System::Byte _padding0[0x3];
-		::System::Single ZValue; // 0x34
-		::System::Boolean ZUseCurve; // 0x38
-		::System::Boolean XUseCurve; // 0x39
-		::System::Boolean EnableFade; // 0x3A
-		::System::Boolean EnableOverrideDefaultValue; // 0x3B
-		::UnityEngine::Vector3 OverrideDefaultValue; // 0x3C
+		::System::Single XValue; // 0x2C
+		::System::Single YValue; // 0x30
+		::UnityEngine::Vector3 OverrideDefaultValue; // 0x34
+		::System::Single ZValue; // 0x40
+		::System::Boolean ZUseCurve; // 0x44
+		::System::Boolean XUseCurve; // 0x45
+		::System::Boolean EnableOverrideDefaultValue; // 0x46
+		::System::Boolean YUseCurve; // 0x47
 
 		::System::Void _ctor()
 		{

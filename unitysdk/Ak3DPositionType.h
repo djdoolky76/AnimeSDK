@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int Ak3DPositionType_TypeDefinitionIndex = 33118;
+inline static constexpr unsigned int Ak3DPositionType_TypeDefinitionIndex = 34026;
 
 enum class Ak3DPositionType : ::System::Int32
 {

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FlowCanvas/FlowNode.h"
 
-#define FLOWCANVAS_NODES_RELAYVALUEOUTPUTBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F96E0)
+#define FLOWCANVAS_NODES_RELAYVALUEOUTPUTBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x209E4330)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int RelayValueOutputBase_TypeDefinitionIndex = 30580;
+	inline static constexpr unsigned int RelayValueOutputBase_TypeDefinitionIndex = 31143;
 
 	class RelayValueOutputBase : public ::FlowCanvas::FlowNode
 	{

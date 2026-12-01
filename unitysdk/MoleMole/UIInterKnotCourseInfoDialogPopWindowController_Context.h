@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIINTERKNOTCOURSEINFODIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187EA790)
+#define MOLEMOLE_UIINTERKNOTCOURSEINFODIALOGPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A62FEB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInterKnotCourseInfoDialogPopWindowController_Context_TypeDefinitionIndex = 83510;
+	inline static constexpr unsigned int UIInterKnotCourseInfoDialogPopWindowController_Context_TypeDefinitionIndex = 73469;
 
 	class UIInterKnotCourseInfoDialogPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{

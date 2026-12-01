@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class IEqualityCo
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ArrayExt___c__DisplayClass27_0_1_TypeDefinitionIndex = 8672;
+	inline static constexpr unsigned int ArrayExt___c__DisplayClass27_0_1_TypeDefinitionIndex = 8560;
 
 	template <typename T>
 	class ArrayExt___c__DisplayClass27_0_1 : public ::System::Object

@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIHOLLOWDEVELOPBAGDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS31_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18F25490)
-#define MOLEMOLE_UIHOLLOWDEVELOPBAGDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS31_1__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x18F254A0)
+#define MOLEMOLE_UIHOLLOWDEVELOPBAGDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS31_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1C647320)
+#define MOLEMOLE_UIHOLLOWDEVELOPBAGDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS31_1__REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1C647330)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowDevelopBagDialogPopWindowController___c__DisplayClass31_1_TypeDefinitionIndex = 91653;
+	inline static constexpr unsigned int UIHollowDevelopBagDialogPopWindowController___c__DisplayClass31_1_TypeDefinitionIndex = 53697;
 
 	template <typename T>
 	class UIHollowDevelopBagDialogPopWindowController___c__DisplayClass31_1 : public ::System::Object

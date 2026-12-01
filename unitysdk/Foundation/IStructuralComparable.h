@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IStructuralComparable_TypeDefinitionIndex = 8321;
+	inline static constexpr unsigned int IStructuralComparable_TypeDefinitionIndex = 8116;
 
 	class IStructuralComparable
 	{

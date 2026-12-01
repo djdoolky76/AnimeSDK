@@ -6,7 +6,7 @@ namespace Cysharp::Threading::Tasks { template <typename T> class UniTaskComplet
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int SoftScriptObjectReference_1___c__DisplayClass1_0_TypeDefinitionIndex = 68337;
+	inline static constexpr unsigned int SoftScriptObjectReference_1___c__DisplayClass1_0_TypeDefinitionIndex = 55499;
 
 	template <typename T>
 	class SoftScriptObjectReference_1___c__DisplayClass1_0 : public ::System::Object

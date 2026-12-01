@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GeneralBuffRowContext_EBuffType_TypeDefinitionIndex = 39505;
+	inline static constexpr unsigned int GeneralBuffRowContext_EBuffType_TypeDefinitionIndex = 68258;
 
 	enum class GeneralBuffRowContext_EBuffType : ::System::Int32
 	{
-		PairUp = 2,
 		Coffee = 1,
 		Ramen = 0,
+		PairUp = 2,
 	};
 }

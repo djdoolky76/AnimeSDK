@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CHESSSTATEMACHINE_CONFIGBASE__CTOR_OFFSET UNITYSDK_OFFSET(0xFA9C550)
+#define MOLEMOLE_CHESSSTATEMACHINE_CONFIGBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1258A3A0)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int ConfigBase_TypeDefinitionIndex = 45278;
+	inline static constexpr unsigned int ConfigBase_TypeDefinitionIndex = 75582;
 
 	class ConfigBase : public ::System::Object
 	{
 	public:
-		::System::String* name; // 0x10
-		::System::String* guid; // 0x18
-		::System::String* smId; // 0x20
+		::System::String* guid; // 0x10
+		::System::String* smId; // 0x18
+		::System::String* name; // 0x20
 
 		::System::Void _ctor()
 		{

@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/Rendering/RenderPipelineVersion.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define UNITYENGINE_RENDERING_RENDERPIPELINEVERSIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D17AD70)
+#define UNITYENGINE_RENDERING_RENDERPIPELINEVERSIONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DD820)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int RenderPipelineVersionConfig_TypeDefinitionIndex = 26395;
+	inline static constexpr unsigned int RenderPipelineVersionConfig_TypeDefinitionIndex = 28064;
 
 	class RenderPipelineVersionConfig : public ::UnityEngine::ScriptableObject
 	{

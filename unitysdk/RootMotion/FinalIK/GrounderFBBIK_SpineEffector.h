@@ -3,12 +3,12 @@
 #include "unitysdk/RootMotion/FinalIK/FullBodyBipedEffector.h"
 #include "unitysdk/System/Object.h"
 
-#define ROOTMOTION_FINALIK_GROUNDERFBBIK_SPINEEFFECTOR__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FE2D030)
-#define ROOTMOTION_FINALIK_GROUNDERFBBIK_SPINEEFFECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE2D020)
+#define ROOTMOTION_FINALIK_GROUNDERFBBIK_SPINEEFFECTOR__CTOR_1_OFFSET UNITYSDK_OFFSET(0x2158B6F0)
+#define ROOTMOTION_FINALIK_GROUNDERFBBIK_SPINEEFFECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x2158B6E0)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int GrounderFBBIK_SpineEffector_TypeDefinitionIndex = 36858;
+	inline static constexpr unsigned int GrounderFBBIK_SpineEffector_TypeDefinitionIndex = 37740;
 
 	class GrounderFBBIK_SpineEffector : public ::System::Object
 	{

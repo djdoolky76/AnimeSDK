@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DynamicBone_FreezeAxis_TypeDefinitionIndex = 34853;
+inline static constexpr unsigned int DynamicBone_FreezeAxis_TypeDefinitionIndex = 35761;
 
 enum class DynamicBone_FreezeAxis : ::System::Int32
 {

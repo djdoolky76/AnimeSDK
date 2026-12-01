@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIViewReference_UIViewType_TypeDefinitionIndex = 61592;
+	inline static constexpr unsigned int UIViewReference_UIViewType_TypeDefinitionIndex = 57556;
 
 	enum class UIViewReference_UIViewType : ::System::Int32
 	{

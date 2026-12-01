@@ -5,18 +5,18 @@
 namespace MoleMole { class UIArcadeTeamChildWindowController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIARCADETEAMCHILDWINDOWCONTROLLER___C__DISPLAYCLASS44_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17EA94F0)
-#define MOLEMOLE_UIARCADETEAMCHILDWINDOWCONTROLLER___C__DISPLAYCLASS44_0__PLAYROOTANIM_B__0_OFFSET UNITYSDK_OFFSET(0x17EA9500)
+#define MOLEMOLE_UIARCADETEAMCHILDWINDOWCONTROLLER___C__DISPLAYCLASS44_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B320D00)
+#define MOLEMOLE_UIARCADETEAMCHILDWINDOWCONTROLLER___C__DISPLAYCLASS44_0__PLAYROOTANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1B320D10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIArcadeTeamChildWindowController___c__DisplayClass44_0_TypeDefinitionIndex = 61212;
+	inline static constexpr unsigned int UIArcadeTeamChildWindowController___c__DisplayClass44_0_TypeDefinitionIndex = 86782;
 
 	class UIArcadeTeamChildWindowController___c__DisplayClass44_0 : public ::System::Object
 	{
 	public:
-		::System::Action* callback; // 0x10
-		::MoleMole::UIArcadeTeamChildWindowController* __4__this; // 0x18
+		::MoleMole::UIArcadeTeamChildWindowController* __4__this; // 0x10
+		::System::Action* callback; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BAHHAALPBIE.h"
+#include "unitysdk/BOJAPGEJOHM.h"
+#include "unitysdk/System/Object.h"
+
+namespace Foundation { class IEntity; }
+
+#define MKIBDGLNLHA_AIDOODBGFGF_OFFSET UNITYSDK_OFFSET(0x20529930)
+#define MKIBDGLNLHA_DIECKMBHIND_OFFSET UNITYSDK_OFFSET(0x20529910)
+#define MKIBDGLNLHA_EEIGPADJHCM_OFFSET UNITYSDK_OFFSET(0x20529940)
+#define MKIBDGLNLHA_ELAPGODHOHP_OFFSET UNITYSDK_OFFSET(0x20529900)
+#define MKIBDGLNLHA_FMPEKGHEDAM_OFFSET UNITYSDK_OFFSET(0x2051B0C0)
+#define MKIBDGLNLHA_KGCKNEKHBBH_OFFSET UNITYSDK_OFFSET(0x20529920)
+#define MKIBDGLNLHA_MDGEAPIIHMM_OFFSET UNITYSDK_OFFSET(0x205298F0)
+#define MKIBDGLNLHA__CTOR_OFFSET UNITYSDK_OFFSET(0x205298E0)
+
+inline static constexpr unsigned int MKIBDGLNLHA_TypeDefinitionIndex = 19315;
+
+class MKIBDGLNLHA : public ::System::Object
+{
+public:
+	::Foundation::IEntity* _NLICOHLKEKA_k__BackingField; // 0x10
+	::BOJAPGEJOHM _MHIKNDHLLMK_k__BackingField; // 0x18
+	::BAHHAALPBIE _JPADKDPNJAM_k__BackingField; // 0x1C
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MKIBDGLNLHA__CTOR_OFFSET))(this);
+	}
+
+	::Foundation::IEntity* MDGEAPIIHMM()
+	{
+		return ((::Foundation::IEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + MKIBDGLNLHA_MDGEAPIIHMM_OFFSET))(this);
+	}
+
+	::BAHHAALPBIE ELAPGODHOHP()
+	{
+		return ((::BAHHAALPBIE(*)(::PVOID))((::PBYTE)hIl2Cpp + MKIBDGLNLHA_ELAPGODHOHP_OFFSET))(this);
+	}
+
+	static ::MKIBDGLNLHA* FMPEKGHEDAM(::Foundation::IEntity* GKLLGGAELNG, ::BAHHAALPBIE HLEOOIPMIAG, ::BOJAPGEJOHM KPIOOEIGMBG)
+	{
+		return ((::MKIBDGLNLHA*(*)(::Foundation::IEntity*, ::BAHHAALPBIE, ::BOJAPGEJOHM))((::PBYTE)hIl2Cpp + MKIBDGLNLHA_FMPEKGHEDAM_OFFSET))(GKLLGGAELNG, HLEOOIPMIAG, KPIOOEIGMBG);
+	}
+
+	::System::Void DIECKMBHIND(::BOJAPGEJOHM HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::BOJAPGEJOHM))((::PBYTE)hIl2Cpp + MKIBDGLNLHA_DIECKMBHIND_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Void KGCKNEKHBBH(::Foundation::IEntity* HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::Foundation::IEntity*))((::PBYTE)hIl2Cpp + MKIBDGLNLHA_KGCKNEKHBBH_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::BOJAPGEJOHM AIDOODBGFGF()
+	{
+		return ((::BOJAPGEJOHM(*)(::PVOID))((::PBYTE)hIl2Cpp + MKIBDGLNLHA_AIDOODBGFGF_OFFSET))(this);
+	}
+
+	::System::Void EEIGPADJHCM(::BAHHAALPBIE HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::BAHHAALPBIE))((::PBYTE)hIl2Cpp + MKIBDGLNLHA_EEIGPADJHCM_OFFSET))(this, HNKPIJBBEMN);
+	}
+};

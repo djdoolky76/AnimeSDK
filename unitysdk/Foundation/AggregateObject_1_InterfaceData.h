@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AggregateObject_1_InterfaceData_TypeDefinitionIndex = 8860;
+	inline static constexpr unsigned int AggregateObject_1_InterfaceData_TypeDefinitionIndex = 8855;
 
 	template <typename T>
 	struct alignas(4) AggregateObject_1_InterfaceData

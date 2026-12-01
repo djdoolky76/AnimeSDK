@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NativeMemoryRequest_Blob_TypeDefinitionIndex = 8894;
+	inline static constexpr unsigned int NativeMemoryRequest_Blob_TypeDefinitionIndex = 8988;
 
 	struct alignas(4) NativeMemoryRequest_Blob
 	{

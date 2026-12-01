@@ -4,20 +4,20 @@
 
 namespace UnrealTypes { class ICppStructOps; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORUSETASKINSTANCEDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xB2CF7B0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORUSETASKINSTANCEDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0xB2CF7F0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORUSETASKINSTANCEDATA___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xB2CF800)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORUSETASKINSTANCEDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x108A2110)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORUSETASKINSTANCEDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x108A2150)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORUSETASKINSTANCEDATA___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x108A2160)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_AttractorUseTaskInstanceData___c_TypeDefinitionIndex = 63493;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_AttractorUseTaskInstanceData___c_TypeDefinitionIndex = 83621;
 
 	class RegistrationInfo_ScriptStruct_AttractorUseTaskInstanceData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_AttractorUseTaskInstanceData___c_TypeDefinitionIndex)->GetStaticField(0x35C80);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_AttractorUseTaskInstanceData___c_TypeDefinitionIndex)->GetStaticField(0x38170);
 		}
 
 		static ::System::Void _cctor()

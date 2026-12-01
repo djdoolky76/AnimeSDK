@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_REGIONSWITCHFUNC__CTOR_OFFSET UNITYSDK_OFFSET(0x14B16710)
+#define MOLEMOLE_REGIONSWITCHFUNC__CTOR_OFFSET UNITYSDK_OFFSET(0x13D3CA70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RegionSwitchFunc_TypeDefinitionIndex = 86754;
+	inline static constexpr unsigned int RegionSwitchFunc_TypeDefinitionIndex = 51879;
 
 	class RegionSwitchFunc : public ::System::Object
 	{
@@ -38,31 +38,31 @@ namespace MoleMole
 		::System::Int32 disableMeshLet; // 0x68
 		::System::Int32 disableIOSMTLHeapOpt; // 0x6C
 		::System::Int32 disableVKPSOJob; // 0x70
-		::System::Int32 disableDriverInfo; // 0x74
-		::System::Int32 disablePSOCheck; // 0x78
-		::System::Int32 perfSwitch1; // 0x7C
-		::System::Int32 perfSwitch2; // 0x80
-		::System::Int32 enableNoticeMobileConsole; // 0x84
-		::System::Int32 enableGachaMobileConsole; // 0x88
-		::System::Int32 enableNoticeMobileConsole_cloud; // 0x8C
-		::System::Int32 enableGachaMobileConsole_cloud; // 0x90
-		::System::Int32 forceExternalWebLinksInPC_cloud; // 0x94
-		::System::Int32 forceExternalWebLinksInMac_cloud; // 0x98
-		::System::Int32 isKcp; // 0x9C
-		::System::Int32 Disable_Audio_Download; // 0xA0
-		::System::Int32 Play_The_Music; // 0xA4
-		::System::Int32 Hide_download_progress; // 0xA8
-		::System::Int32 Medium_Package_Play; // 0xAC
-		::System::Int32 Hide_Download_complete_resources; // 0xB0
-		::System::Int32 Hide_Download_resources_popups; // 0xB4
-		::System::Int32 Close_Medium_Package_Download; // 0xB8
-		::System::Int32 open_hotfix_popups; // 0xBC
-		::System::Int32 Disable_Popup_Notification; // 0xC0
-		::System::Int32 Force_Verify_all_assets; // 0xC4
-		::System::Int32 Force_CleanExpire_next_boot; // 0xC8
-		::System::Int32 Skip_PC_StreamingVerify; // 0xCC
-		::System::Int32 EnableWaterMark; // 0xD0
-		::System::Byte _padding0[0x4];
+		::System::Int32 disablePBDBatchSolverJobs; // 0x74
+		::System::Int32 disableDriverInfo; // 0x78
+		::System::Int32 disablePSOCheck; // 0x7C
+		::System::Int32 perfSwitch1; // 0x80
+		::System::Int32 perfSwitch2; // 0x84
+		::System::Int32 enableNoticeMobileConsole; // 0x88
+		::System::Int32 enableGachaMobileConsole; // 0x8C
+		::System::Int32 enableNoticeMobileConsole_cloud; // 0x90
+		::System::Int32 enableGachaMobileConsole_cloud; // 0x94
+		::System::Int32 forceExternalWebLinksInPC_cloud; // 0x98
+		::System::Int32 forceExternalWebLinksInMac_cloud; // 0x9C
+		::System::Int32 isKcp; // 0xA0
+		::System::Int32 Disable_Audio_Download; // 0xA4
+		::System::Int32 Play_The_Music; // 0xA8
+		::System::Int32 Hide_download_progress; // 0xAC
+		::System::Int32 Medium_Package_Play; // 0xB0
+		::System::Int32 Hide_Download_complete_resources; // 0xB4
+		::System::Int32 Hide_Download_resources_popups; // 0xB8
+		::System::Int32 Close_Medium_Package_Download; // 0xBC
+		::System::Int32 open_hotfix_popups; // 0xC0
+		::System::Int32 Disable_Popup_Notification; // 0xC4
+		::System::Int32 Force_Verify_all_assets; // 0xC8
+		::System::Int32 Force_CleanExpire_next_boot; // 0xCC
+		::System::Int32 Skip_PC_StreamingVerify; // 0xD0
+		::System::Int32 EnableWaterMark; // 0xD4
 		::System::String* mtrConfig; // 0xD8
 		::System::Int32 enableOperationLog; // 0xE0
 		::System::Int32 Turnoff_Push_notifications; // 0xE4
@@ -80,7 +80,7 @@ namespace MoleMole
 		::System::Int32 Force_Console_AllLangAudio; // 0x114
 		::System::Int32 Show_CloudGameEntrance; // 0x118
 		::System::Boolean CloseNetworkObjectPool; // 0x11C
-		::System::Byte _padding1[0x3];
+		::System::Byte _padding0[0x3];
 		::System::Int32 Disable_ConfigModule_RuntimeUnload; // 0x120
 
 		::System::Void _ctor()

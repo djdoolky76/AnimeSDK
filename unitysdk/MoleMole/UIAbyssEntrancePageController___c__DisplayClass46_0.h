@@ -5,19 +5,19 @@
 namespace Cysharp::Threading::Tasks { class UniTaskCompletionSource; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS46_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A113AE0)
-#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS46_0__SHOWENDTIMETIP_UNITASK_B__0_OFFSET UNITYSDK_OFFSET(0x1A113AF0)
-#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS46_0__SHOWENDTIMETIP_UNITASK_B__1_OFFSET UNITYSDK_OFFSET(0x1A113D50)
+#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS46_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B159E40)
+#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS46_0__SHOWENDTIMETIP_UNITASK_B__0_OFFSET UNITYSDK_OFFSET(0x1B159E50)
+#define MOLEMOLE_UIABYSSENTRANCEPAGECONTROLLER___C__DISPLAYCLASS46_0__SHOWENDTIMETIP_UNITASK_B__1_OFFSET UNITYSDK_OFFSET(0x1B15A0B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssEntrancePageController___c__DisplayClass46_0_TypeDefinitionIndex = 90999;
+	inline static constexpr unsigned int UIAbyssEntrancePageController___c__DisplayClass46_0_TypeDefinitionIndex = 43669;
 
 	class UIAbyssEntrancePageController___c__DisplayClass46_0 : public ::System::Object
 	{
 	public:
-		::System::Action* __9__1; // 0x10
-		::Cysharp::Threading::Tasks::UniTaskCompletionSource* tcs; // 0x18
+		::Cysharp::Threading::Tasks::UniTaskCompletionSource* tcs; // 0x10
+		::System::Action* __9__1; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace Coffee::UISoftMask
 {
-	inline static constexpr unsigned int SoftMask_DownSamplingRate_TypeDefinitionIndex = 96121;
+	inline static constexpr unsigned int SoftMask_DownSamplingRate_TypeDefinitionIndex = 100018;
 
 	enum class SoftMask_DownSamplingRate : ::System::Int32
 	{

@@ -8,23 +8,22 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System::Collections { class IEnumerable; }
 
-#define FLOWCANVAS_NODES_FOREACH_GETNODEWILDDEFINITIONTYPE_OFFSET UNITYSDK_OFFSET(0x1EF5F210)
-#define FLOWCANVAS_NODES_FOREACH_ONPORTCONNECTED_OFFSET UNITYSDK_OFFSET(0x1EF5F240)
-#define FLOWCANVAS_NODES_FOREACH_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1EF5F050)
-#define FLOWCANVAS_NODES_FOREACH__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF5F400)
+#define FLOWCANVAS_NODES_FOREACH_GETNODEWILDDEFINITIONTYPE_OFFSET UNITYSDK_OFFSET(0x1FE35140)
+#define FLOWCANVAS_NODES_FOREACH_ONPORTCONNECTED_OFFSET UNITYSDK_OFFSET(0x1FE35170)
+#define FLOWCANVAS_NODES_FOREACH_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1FE34F80)
+#define FLOWCANVAS_NODES_FOREACH__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE35330)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ForEach_TypeDefinitionIndex = 29958;
+	inline static constexpr unsigned int ForEach_TypeDefinitionIndex = 30076;
 
 	class ForEach : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::Collections::IEnumerable*>* enumerableInput; // 0xA8
-		::System::Object* currentObject; // 0xB0
-		::System::Boolean broken; // 0xB8
-		::System::Byte _padding0[0x3];
-		::System::Int32 currentIndex; // 0xBC
+		::System::Object* currentObject; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Collections::IEnumerable*>* enumerableInput; // 0xB0
+		::System::Int32 currentIndex; // 0xB8
+		::System::Boolean broken; // 0xBC
 
 		::System::Void _ctor()
 		{

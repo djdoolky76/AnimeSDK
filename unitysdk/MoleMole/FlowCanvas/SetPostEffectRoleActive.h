@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_SETPOSTEFFECTROLEACTIVE_INVOKE_OFFSET UNITYSDK_OFFSET(0x14669FC0)
-#define MOLEMOLE_FLOWCANVAS_SETPOSTEFFECTROLEACTIVE__CTOR_OFFSET UNITYSDK_OFFSET(0x1466A010)
+#define MOLEMOLE_FLOWCANVAS_SETPOSTEFFECTROLEACTIVE_INVOKE_OFFSET UNITYSDK_OFFSET(0x16482240)
+#define MOLEMOLE_FLOWCANVAS_SETPOSTEFFECTROLEACTIVE__CTOR_OFFSET UNITYSDK_OFFSET(0x16482290)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int SetPostEffectRoleActive_TypeDefinitionIndex = 72195;
+	inline static constexpr unsigned int SetPostEffectRoleActive_TypeDefinitionIndex = 45179;
 
 	class SetPostEffectRoleActive
 	{

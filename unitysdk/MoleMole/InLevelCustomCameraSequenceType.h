@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int InLevelCustomCameraSequenceType_TypeDefinitionIndex = 59668;
+	inline static constexpr unsigned int InLevelCustomCameraSequenceType_TypeDefinitionIndex = 46364;
 
 	enum class InLevelCustomCameraSequenceType : ::System::Int32
 	{
-		FastLevelEnd = 2,
 		LevelEnd = 1,
+		FastLevelEnd = 2,
 		Default = 0,
 	};
 }

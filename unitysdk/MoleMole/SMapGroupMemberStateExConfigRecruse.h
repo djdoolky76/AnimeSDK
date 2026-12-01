@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SMapGroupMemberStateExConfigRecruse_TypeDefinitionIndex = 49965;
+	inline static constexpr unsigned int SMapGroupMemberStateExConfigRecruse_TypeDefinitionIndex = 61160;
 
 	struct alignas(8) SMapGroupMemberStateExConfigRecruse
 	{

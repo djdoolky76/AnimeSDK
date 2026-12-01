@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class ADAOIJIHDEO;
+class DMFGONCLPFG;
 
-#define MOLEMOLE_UIBABELTOWERFIGHTINGINFOCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19D37330)
+#define MOLEMOLE_UIBABELTOWERFIGHTINGINFOCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CA59CD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabeltowerFightingInfoContext_TypeDefinitionIndex = 44919;
+	inline static constexpr unsigned int UIBabeltowerFightingInfoContext_TypeDefinitionIndex = 54501;
 
 	class UIBabeltowerFightingInfoContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::ADAOIJIHDEO* SelectData; // 0x28
+		::DMFGONCLPFG* SelectData; // 0x28
 
 		::System::Void _ctor()
 		{

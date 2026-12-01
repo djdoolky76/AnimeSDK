@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CYSHARP_THREADING_TASKS_UNITASK_YIELDPROMISE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFB1280)
-#define CYSHARP_THREADING_TASKS_UNITASK_YIELDPROMISE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFB12C0)
-#define CYSHARP_THREADING_TASKS_UNITASK_YIELDPROMISE___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x1FFB12D0)
+#define CYSHARP_THREADING_TASKS_UNITASK_YIELDPROMISE___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x2172A010)
+#define CYSHARP_THREADING_TASKS_UNITASK_YIELDPROMISE___C__CTOR_OFFSET UNITYSDK_OFFSET(0x2172A050)
+#define CYSHARP_THREADING_TASKS_UNITASK_YIELDPROMISE___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x2172A060)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_YieldPromise___c_TypeDefinitionIndex = 31299;
+	inline static constexpr unsigned int UniTask_YieldPromise___c_TypeDefinitionIndex = 32208;
 
 	class UniTask_YieldPromise___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UniTask_YieldPromise___c_TypeDefinitionIndex)->GetStaticField(0x28180);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UniTask_YieldPromise___c_TypeDefinitionIndex)->GetStaticField(0x29570);
 		}
 
 		static ::System::Void _cctor()

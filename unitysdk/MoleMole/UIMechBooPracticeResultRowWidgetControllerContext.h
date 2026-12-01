@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/BFMAKOAGGCP_BAEGPLBIDBJ.h"
+#include "unitysdk/CIAANLLLDGF_JBHCDPDBHNO.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIMECHBOOPRACTICERESULTROWWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17F9E550)
+#define MOLEMOLE_UIMECHBOOPRACTICERESULTROWWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A2536B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMechBooPracticeResultRowWidgetControllerContext_TypeDefinitionIndex = 52106;
+	inline static constexpr unsigned int UIMechBooPracticeResultRowWidgetControllerContext_TypeDefinitionIndex = 58958;
 
 	class UIMechBooPracticeResultRowWidgetControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Int32 OldVal; // 0x28
+		::System::Int32 NewVal; // 0x28
 		::System::Int32 CriticalNum; // 0x2C
-		::System::Int32 NewVal; // 0x30
-		::BFMAKOAGGCP_BAEGPLBIDBJ PropertyType; // 0x34
+		::System::Int32 OldVal; // 0x30
+		::CIAANLLLDGF_JBHCDPDBHNO PropertyType; // 0x34
 
 		::System::Void _ctor()
 		{

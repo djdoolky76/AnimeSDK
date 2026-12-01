@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_WORLD3DUICONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12C1DDF0)
+#define MOLEMOLE_WORLD3DUICONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13E595C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int World3DUIContext_TypeDefinitionIndex = 71836;
+	inline static constexpr unsigned int World3DUIContext_TypeDefinitionIndex = 67718;
 
 	class World3DUIContext : public ::MoleMole::UIControllerContextBase
 	{

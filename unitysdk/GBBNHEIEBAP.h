@@ -1,0 +1,24 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+class EHKAKHCIPKA;
+
+#define GBBNHEIEBAP_BCCBNIPJKFA_OFFSET UNITYSDK_OFFSET(0x15D08350)
+#define GBBNHEIEBAP_IDGKPCPPFPA_OFFSET UNITYSDK_OFFSET(0x15D07EB0)
+
+inline static constexpr unsigned int GBBNHEIEBAP_TypeDefinitionIndex = 40700;
+
+class GBBNHEIEBAP : public ::System::Object
+{
+public:
+	static ::System::Void IDGKPCPPFPA(::EHKAKHCIPKA* KDMDPEPOECP, ::EHKAKHCIPKA* MGKNLEIEKNL)
+	{
+		return ((::System::Void(*)(::EHKAKHCIPKA*, ::EHKAKHCIPKA*))((::PBYTE)hIl2Cpp + GBBNHEIEBAP_IDGKPCPPFPA_OFFSET))(KDMDPEPOECP, MGKNLEIEKNL);
+	}
+
+	static ::System::Void BCCBNIPJKFA(::EHKAKHCIPKA* KDMDPEPOECP, ::EHKAKHCIPKA* MGKNLEIEKNL)
+	{
+		return ((::System::Void(*)(::EHKAKHCIPKA*, ::EHKAKHCIPKA*))((::PBYTE)hIl2Cpp + GBBNHEIEBAP_BCCBNIPJKFA_OFFSET))(KDMDPEPOECP, MGKNLEIEKNL);
+	}
+};

@@ -4,7 +4,7 @@
 
 namespace System { class Delegate; }
 
-#define SYSTEM_COMPONENTMODEL_EVENTHANDLERLIST_LISTENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF1E220)
+#define SYSTEM_COMPONENTMODEL_EVENTHANDLERLIST_LISTENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F536810)
 
 namespace System::ComponentModel
 {
@@ -13,8 +13,8 @@ namespace System::ComponentModel
 	class EventHandlerList_ListEntry : public ::System::Object
 	{
 	public:
-		::System::Object* key; // 0x10
-		::System::ComponentModel::EventHandlerList_ListEntry* next; // 0x18
+		::System::ComponentModel::EventHandlerList_ListEntry* next; // 0x10
+		::System::Object* key; // 0x18
 		::System::Delegate* handler; // 0x20
 
 		::System::Void _ctor(::System::Object* key, ::System::Delegate* handler, ::System::ComponentModel::EventHandlerList_ListEntry* next)

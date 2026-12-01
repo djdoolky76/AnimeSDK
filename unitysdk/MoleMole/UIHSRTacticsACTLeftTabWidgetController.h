@@ -1,0 +1,128 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MoleMole/Level/RatingType.h"
+#include "unitysdk/MoleMole/ScrollViewItemWidgetController.h"
+#include "unitysdk/MoleMole/UIHSRTacticsACTLeftTabWidgetController_Data.h"
+#include "unitysdk/Foundation/AssetPath.h"
+
+class FBHGBBPGIDE;
+class JIOMKBBGCFI;
+namespace MoleMole { class UIControlReference; }
+namespace System { class Object; }
+namespace UnityEngine { class GameObject; }
+
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_GMBKOBGGAFA_OFFSET UNITYSDK_OFFSET(0x1A85AC20)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ICCPINFHHBF_OFFSET UNITYSDK_OFFSET(0x1A85B420)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_JFOFBKDCELB_OFFSET UNITYSDK_OFFSET(0x1A85B2C0)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_LBAIGHHPJEO_OFFSET UNITYSDK_OFFSET(0x1A85AD50)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1A85A800)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONITEMSELECT_OFFSET UNITYSDK_OFFSET(0x1A85AE80)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONSCROLLITEMRECYCLE_OFFSET UNITYSDK_OFFSET(0x1A85ADC0)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1A85A980)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1A85A890)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1A85A5A0)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1A85AF40)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET UNITYSDK_OFFSET(0x1A85AF50)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONITEMSELECT_OFFSET UNITYSDK_OFFSET(0x1A85AFE0)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONSCROLLITEMRECYCLE_OFFSET UNITYSDK_OFFSET(0x1A85B070)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET UNITYSDK_OFFSET(0x1A85B100)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET UNITYSDK_OFFSET(0x1A85B1A0)
+#define MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET UNITYSDK_OFFSET(0x1A85B230)
+
+namespace MoleMole
+{
+	inline static constexpr unsigned int UIHSRTacticsACTLeftTabWidgetController_TypeDefinitionIndex = 56645;
+
+	class UIHSRTacticsACTLeftTabWidgetController : public ::MoleMole::ScrollViewItemWidgetController
+	{
+	public:
+		::JIOMKBBGCFI* _view; // 0x2E8
+		::MoleMole::UIHSRTacticsACTLeftTabWidgetController_Data BMGHOAPOMMH; // 0x2F0
+		::System::Boolean CNLJDAJIKIB; // 0x318
+
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER__CTOR_OFFSET))(this);
+		}
+
+		::System::Void OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Void OnCreateView(::MoleMole::UIControlReference* controlReference)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONCREATEVIEW_OFFSET))(this, controlReference);
+		}
+
+		::System::Void OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void OnScrollItemUpdate(::System::Int32 index, ::System::Object* data, ::System::Boolean init)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONSCROLLITEMUPDATE_OFFSET))(this, index, data, init);
+		}
+
+		::System::Void OnScrollItemRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONSCROLLITEMRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void OnItemSelect(::System::Boolean isSelect)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ONITEMSELECT_OFFSET))(this, isSelect);
+		}
+
+		::System::Void __base_OnCreateView(::MoleMole::UIControlReference* P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::MoleMole::UIControlReference*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONCREATEVIEW_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnItemSelect(::System::Boolean P0)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONITEMSELECT_OFFSET))(this, P0);
+		}
+
+		::System::Void __base_OnScrollItemRecycle()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONSCROLLITEMRECYCLE_OFFSET))(this);
+		}
+
+		::System::Void __base_OnScrollItemUpdate(::System::Int32 P0, ::System::Object* P1, ::System::Boolean P2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONSCROLLITEMUPDATE_OFFSET))(this, P0, P1, P2);
+		}
+
+		::System::Void __base_OnUIDestroy()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONUIDESTROY_OFFSET))(this);
+		}
+
+		::System::Void __base_OnUIInit()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER___BASE_ONUIINIT_OFFSET))(this);
+		}
+
+		::System::Boolean JFOFBKDCELB()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_JFOFBKDCELB_OFFSET))(this);
+		}
+
+		::System::Void GMBKOBGGAFA(::FBHGBBPGIDE* BJHEMCAHKIE, ::UnityEngine::GameObject* NNKBJJEIMOG, ::UnityEngine::GameObject* COMEDMNGJKH, ::System::Boolean AFJFDFOKBHB, ::MoleMole::Level::RatingType ELOALDMDPBH)
+		{
+			return ((::System::Void(*)(::PVOID, ::FBHGBBPGIDE*, ::UnityEngine::GameObject*, ::UnityEngine::GameObject*, ::System::Boolean, ::MoleMole::Level::RatingType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_GMBKOBGGAFA_OFFSET))(this, BJHEMCAHKIE, NNKBJJEIMOG, COMEDMNGJKH, AFJFDFOKBHB, ELOALDMDPBH);
+		}
+
+		::Foundation::AssetPath ICCPINFHHBF(::MoleMole::Level::RatingType ELOALDMDPBH)
+		{
+			return ((::Foundation::AssetPath(*)(::PVOID, ::MoleMole::Level::RatingType))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_ICCPINFHHBF_OFFSET))(this, ELOALDMDPBH);
+		}
+
+		::System::Void LBAIGHHPJEO(::System::Boolean JHJHKGKICBB)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHSRTACTICSACTLEFTTABWIDGETCONTROLLER_LBAIGHHPJEO_OFFSET))(this, JHJHKGKICBB);
+		}
+	};
+}

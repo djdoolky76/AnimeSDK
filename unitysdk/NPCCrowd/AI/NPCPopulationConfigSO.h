@@ -6,11 +6,11 @@ namespace NPCCrowd::AI { class PopulationConfig; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_NPCPOPULATIONCONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0x11F981E0)
+#define NPCCROWD_AI_NPCPOPULATIONCONFIGSO__CTOR_OFFSET UNITYSDK_OFFSET(0x128E4E20)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int NPCPopulationConfigSO_TypeDefinitionIndex = 90783;
+	inline static constexpr unsigned int NPCPopulationConfigSO_TypeDefinitionIndex = 44727;
 
 	class NPCPopulationConfigSO : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

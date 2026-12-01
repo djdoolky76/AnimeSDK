@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define COLORWHEELATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C821470)
+#define COLORWHEELATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1DC07AF0)
 
-inline static constexpr unsigned int ColorWheelAttribute_TypeDefinitionIndex = 26992;
+inline static constexpr unsigned int ColorWheelAttribute_TypeDefinitionIndex = 27868;
 
 class ColorWheelAttribute : public ::UnityEngine::PropertyAttribute
 {

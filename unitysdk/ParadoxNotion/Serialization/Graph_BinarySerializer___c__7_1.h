@@ -9,7 +9,7 @@ namespace System { template <typename T> class Comparison_1; }
 
 namespace ParadoxNotion::Serialization
 {
-	inline static constexpr unsigned int Graph_BinarySerializer___c__7_1_TypeDefinitionIndex = 30368;
+	inline static constexpr unsigned int Graph_BinarySerializer___c__7_1_TypeDefinitionIndex = 31535;
 
 	template <typename T>
 	class Graph_BinarySerializer___c__7_1 : public ::System::Object

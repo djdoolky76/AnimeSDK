@@ -7,21 +7,21 @@ namespace FlowCanvas { class FlowNode; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEBOUND_INVOKE_OFFSET UNITYSDK_OFFSET(0x1A0838F0)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEBOUND_ONREGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1A0836C0)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEBOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x1A083A30)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEBOUND_INVOKE_OFFSET UNITYSDK_OFFSET(0x1952CFB0)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEBOUND_ONREGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1952CD80)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEBOUND__CTOR_OFFSET UNITYSDK_OFFSET(0x1952D0F0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int HackerGameBound_TypeDefinitionIndex = 76298;
+	inline static constexpr unsigned int HackerGameBound_TypeDefinitionIndex = 61378;
 
 	class HackerGameBound : public ::FlowCanvas::Nodes::CallableFunctionNodeBase
 	{
 	public:
 		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>*>* _bound; // 0x38
-		::System::Int32 maxY; // 0x40
-		::System::Int32 minX; // 0x44
-		::System::Int32 maxX; // 0x48
+		::System::Int32 maxX; // 0x40
+		::System::Int32 maxY; // 0x44
+		::System::Int32 minX; // 0x48
 		::System::Int32 minY; // 0x4C
 
 		::System::Void _ctor()

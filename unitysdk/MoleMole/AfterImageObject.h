@@ -2,29 +2,29 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-class AGJFDPBLDDF;
-class GEIHCPAOKKK;
+class BBGBBECMGGA;
+class NPMDJLIFFLE;
 namespace MoleMole { class AfterImage; }
 namespace MoleMole { class FollowAnimator; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_AFTERIMAGEOBJECT_AWAKE_OFFSET UNITYSDK_OFFSET(0x1274F730)
-#define MOLEMOLE_AFTERIMAGEOBJECT_BEGINBLURSHADOW_OFFSET UNITYSDK_OFFSET(0x1274F7C0)
-#define MOLEMOLE_AFTERIMAGEOBJECT_CENFOFONDFN_OFFSET UNITYSDK_OFFSET(0x12750120)
-#define MOLEMOLE_AFTERIMAGEOBJECT_CPPHHNGGCPJ_OFFSET UNITYSDK_OFFSET(0x12750440)
-#define MOLEMOLE_AFTERIMAGEOBJECT_ELJMIDHGECN_OFFSET UNITYSDK_OFFSET(0x1274FF60)
-#define MOLEMOLE_AFTERIMAGEOBJECT_JBFOPOFLHNM_OFFSET UNITYSDK_OFFSET(0x1274F9F0)
-#define MOLEMOLE_AFTERIMAGEOBJECT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x12750170)
-#define MOLEMOLE_AFTERIMAGEOBJECT_PIPGAGDAHEE_OFFSET UNITYSDK_OFFSET(0x127503C0)
-#define MOLEMOLE_AFTERIMAGEOBJECT_STOPBLURSHADOW_OFFSET UNITYSDK_OFFSET(0x1274FE40)
-#define MOLEMOLE_AFTERIMAGEOBJECT_UPDATE_OFFSET UNITYSDK_OFFSET(0x12750030)
-#define MOLEMOLE_AFTERIMAGEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x12750370)
+#define MOLEMOLE_AFTERIMAGEOBJECT_AWAKE_OFFSET UNITYSDK_OFFSET(0x13DF88A0)
+#define MOLEMOLE_AFTERIMAGEOBJECT_BEGINBLURSHADOW_OFFSET UNITYSDK_OFFSET(0x13DF8930)
+#define MOLEMOLE_AFTERIMAGEOBJECT_BGMBOKDNELO_OFFSET UNITYSDK_OFFSET(0x13DF8B60)
+#define MOLEMOLE_AFTERIMAGEOBJECT_HDAGFKBJCCM_OFFSET UNITYSDK_OFFSET(0x13DF95B0)
+#define MOLEMOLE_AFTERIMAGEOBJECT_IFNCJMKABLM_OFFSET UNITYSDK_OFFSET(0x13DF9530)
+#define MOLEMOLE_AFTERIMAGEOBJECT_ILBGGPHDOFL_OFFSET UNITYSDK_OFFSET(0x13DF9290)
+#define MOLEMOLE_AFTERIMAGEOBJECT_JGOHHKELJKM_OFFSET UNITYSDK_OFFSET(0x13DF90D0)
+#define MOLEMOLE_AFTERIMAGEOBJECT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x13DF92E0)
+#define MOLEMOLE_AFTERIMAGEOBJECT_STOPBLURSHADOW_OFFSET UNITYSDK_OFFSET(0x13DF8FB0)
+#define MOLEMOLE_AFTERIMAGEOBJECT_UPDATE_OFFSET UNITYSDK_OFFSET(0x13DF91A0)
+#define MOLEMOLE_AFTERIMAGEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x13DF94E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AfterImageObject_TypeDefinitionIndex = 44436;
+	inline static constexpr unsigned int AfterImageObject_TypeDefinitionIndex = 63006;
 
 	class AfterImageObject : public ::UnityEngine::MonoBehaviour
 	{
@@ -33,17 +33,17 @@ namespace MoleMole
 		::UnityEngine::Transform* TargetRoot; // 0x20
 		::System::Boolean use2ndFixedMaterial; // 0x28
 		::System::Byte _padding0[0x7];
-		::MoleMole::AfterImage* IAPEAPJKOGH; // 0x30
-		::MoleMole::FollowAnimator* PEFLPDADHPC; // 0x38
+		::MoleMole::AfterImage* KBAOGAIOOKN; // 0x30
+		::MoleMole::FollowAnimator* GBMEMHPIFBH; // 0x38
 		::System::Boolean UseLowPrefab; // 0x40
 		::System::Byte _padding1[0x7];
-		::UnityEngine::GameObject* GPBOLNKLBJP; // 0x48
-		::System::Boolean APNNODMBFKP; // 0x50
-		::System::Boolean MKJFJPMCOEK; // 0x51
+		::UnityEngine::GameObject* BEMEILFCOHB; // 0x48
+		::System::Boolean NMCDLPAPCMJ; // 0x50
+		::System::Boolean CBALEFIDMLM; // 0x51
 		::System::Byte _padding2[0x6];
-		::GEIHCPAOKKK* LEOKEOFNDLH; // 0x58
-		::AGJFDPBLDDF* CGLBABFPANL; // 0x60
-		::System::Boolean MHJKCFANKBD; // 0x68
+		::NPMDJLIFFLE* OLMKFIMMCAG; // 0x58
+		::BBGBBECMGGA* AIBKIDNJCMB; // 0x60
+		::System::Boolean HNPCBNNFPBA; // 0x68
 
 		::System::Void _ctor()
 		{
@@ -55,14 +55,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_AWAKE_OFFSET))(this);
 		}
 
-		::System::Void BeginBlurShadow(::System::Int32 MLJMAOLJIBH, ::System::Single FAOPLCFLJLE, ::System::Single BBHIMJMPIGL, ::GEIHCPAOKKK* KECKGDFIALJ, ::System::Boolean KFFBHGGPGPG, ::System::Boolean FCMPANBIMHM, ::System::Single MDPPNMIPDMP)
+		::System::Void BeginBlurShadow(::System::Int32 HLOPCFBLMNO, ::System::Single LIGGANFFGAH, ::System::Single ICOIMFILHCH, ::NPMDJLIFFLE* GKLLGGAELNG, ::System::Boolean HEDJMIGPACK, ::System::Boolean LAOEFHCDPEE, ::System::Single HNADDAHLIFJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Single, ::System::Single, ::GEIHCPAOKKK*, ::System::Boolean, ::System::Boolean, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_BEGINBLURSHADOW_OFFSET))(this, MLJMAOLJIBH, FAOPLCFLJLE, BBHIMJMPIGL, KECKGDFIALJ, KFFBHGGPGPG, FCMPANBIMHM, MDPPNMIPDMP);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Single, ::System::Single, ::NPMDJLIFFLE*, ::System::Boolean, ::System::Boolean, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_BEGINBLURSHADOW_OFFSET))(this, HLOPCFBLMNO, LIGGANFFGAH, ICOIMFILHCH, GKLLGGAELNG, HEDJMIGPACK, LAOEFHCDPEE, HNADDAHLIFJ);
 		}
 
-		::System::Void StopBlurShadow(::System::Boolean FCMPANBIMHM)
+		::System::Void StopBlurShadow(::System::Boolean LAOEFHCDPEE)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_STOPBLURSHADOW_OFFSET))(this, FCMPANBIMHM);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_STOPBLURSHADOW_OFFSET))(this, LAOEFHCDPEE);
 		}
 
 		::System::Void Update()
@@ -75,29 +75,29 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Void ELJMIDHGECN()
+		::System::Void IFNCJMKABLM(::System::Boolean EPCJKBCFBCL)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_ELJMIDHGECN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_IFNCJMKABLM_OFFSET))(this, EPCJKBCFBCL);
 		}
 
-		::System::Void CENFOFONDFN()
+		::System::Void ILBGGPHDOFL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_CENFOFONDFN_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_ILBGGPHDOFL_OFFSET))(this);
 		}
 
-		::System::Void JBFOPOFLHNM(::System::Int32 MLJMAOLJIBH, ::System::Single FAOPLCFLJLE, ::System::Single BBHIMJMPIGL, ::GEIHCPAOKKK* KECKGDFIALJ, ::System::Boolean KFFBHGGPGPG, ::System::Single MDPPNMIPDMP)
+		::System::Void BGMBOKDNELO(::System::Int32 HLOPCFBLMNO, ::System::Single LIGGANFFGAH, ::System::Single ICOIMFILHCH, ::NPMDJLIFFLE* GKLLGGAELNG, ::System::Boolean HEDJMIGPACK, ::System::Single HNADDAHLIFJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Single, ::System::Single, ::GEIHCPAOKKK*, ::System::Boolean, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_JBFOPOFLHNM_OFFSET))(this, MLJMAOLJIBH, FAOPLCFLJLE, BBHIMJMPIGL, KECKGDFIALJ, KFFBHGGPGPG, MDPPNMIPDMP);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Single, ::System::Single, ::NPMDJLIFFLE*, ::System::Boolean, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_BGMBOKDNELO_OFFSET))(this, HLOPCFBLMNO, LIGGANFFGAH, ICOIMFILHCH, GKLLGGAELNG, HEDJMIGPACK, HNADDAHLIFJ);
 		}
 
-		::System::Void CPPHHNGGCPJ(::System::Boolean FIPHFGHNNBE)
+		::System::Void HDAGFKBJCCM(::System::Boolean HFNJIODCBFM)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_CPPHHNGGCPJ_OFFSET))(this, FIPHFGHNNBE);
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_HDAGFKBJCCM_OFFSET))(this, HFNJIODCBFM);
 		}
 
-		::System::Void PIPGAGDAHEE(::System::Boolean DEFJLANCGGO)
+		::System::Void JGOHHKELJKM()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_PIPGAGDAHEE_OFFSET))(this, DEFJLANCGGO);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_AFTERIMAGEOBJECT_JGOHHKELJKM_OFFSET))(this);
 		}
 	};
 }

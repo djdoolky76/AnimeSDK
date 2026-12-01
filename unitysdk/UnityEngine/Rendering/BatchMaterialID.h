@@ -4,20 +4,20 @@
 
 namespace System { class Object; }
 
-#define UNITYENGINE_RENDERING_BATCHMATERIALID_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x44D8D0)
-#define UNITYENGINE_RENDERING_BATCHMATERIALID_EQUALS_OFFSET UNITYSDK_OFFSET(0x925BC0)
-#define UNITYENGINE_RENDERING_BATCHMATERIALID_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x359320)
-#define UNITYENGINE_RENDERING_BATCHMATERIALID__CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC9C3E0)
+#define UNITYENGINE_RENDERING_BATCHMATERIALID_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x541320)
+#define UNITYENGINE_RENDERING_BATCHMATERIALID_EQUALS_OFFSET UNITYSDK_OFFSET(0x9A7480)
+#define UNITYENGINE_RENDERING_BATCHMATERIALID_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x38C9A0)
+#define UNITYENGINE_RENDERING_BATCHMATERIALID__CCTOR_OFFSET UNITYSDK_OFFSET(0x202E6580)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int BatchMaterialID_TypeDefinitionIndex = 6225;
+	inline static constexpr unsigned int BatchMaterialID_TypeDefinitionIndex = 6228;
 
 	struct alignas(4) BatchMaterialID
 	{
 		static ::UnityEngine::Rendering::BatchMaterialID* StaticGet_Null()
 		{
-			return (::UnityEngine::Rendering::BatchMaterialID*)Il2CppClass::FromTypeDefinitionIndex(BatchMaterialID_TypeDefinitionIndex)->GetStaticField(0x2E60);
+			return (::UnityEngine::Rendering::BatchMaterialID*)Il2CppClass::FromTypeDefinitionIndex(BatchMaterialID_TypeDefinitionIndex)->GetStaticField(0x2E80);
 		}
 		::System::UInt32 value; // 0x10
 

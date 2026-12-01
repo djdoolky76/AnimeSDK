@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/InputSystem/LowLevel/InputEvent.h"
 #include "unitysdk/UnityEngine/InputSystem/Utilities/FourCC.h"
 
-#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_DEVICERESETEVENT_CREATE_OFFSET UNITYSDK_OFFSET(0x1EE2D560)
-#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_DEVICERESETEVENT_GET_TYPESTATIC_OFFSET UNITYSDK_OFFSET(0x939010)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_DEVICERESETEVENT_CREATE_OFFSET UNITYSDK_OFFSET(0x2055FBE0)
+#define UNITYENGINE_INPUTSYSTEM_LOWLEVEL_DEVICERESETEVENT_GET_TYPESTATIC_OFFSET UNITYSDK_OFFSET(0x9BD050)
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int DeviceResetEvent_TypeDefinitionIndex = 31973;
+	inline static constexpr unsigned int DeviceResetEvent_TypeDefinitionIndex = 32881;
 
 	struct alignas(4) DeviceResetEvent
 	{

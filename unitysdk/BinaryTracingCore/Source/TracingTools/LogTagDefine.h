@@ -5,12 +5,12 @@
 namespace BinaryTracingCore::Source::TracingTools { class LogTagDefine_LogTag; }
 namespace System { class String; }
 
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGTAGDEFINE_DEFINELOGTAG_OFFSET UNITYSDK_OFFSET(0x1FA347B0)
-#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGTAGDEFINE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FA34830)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGTAGDEFINE_DEFINELOGTAG_OFFSET UNITYSDK_OFFSET(0x211C66C0)
+#define BINARYTRACINGCORE_SOURCE_TRACINGTOOLS_LOGTAGDEFINE__CTOR_OFFSET UNITYSDK_OFFSET(0x211C6740)
 
 namespace BinaryTracingCore::Source::TracingTools
 {
-	inline static constexpr unsigned int LogTagDefine_TypeDefinitionIndex = 34143;
+	inline static constexpr unsigned int LogTagDefine_TypeDefinitionIndex = 35051;
 
 	class LogTagDefine : public ::System::Object
 	{

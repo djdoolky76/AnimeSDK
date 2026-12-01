@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-class HELBPHOMBOK;
+class OEFFMOLCILK;
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETTARGETPOSUIWARNNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x180E0630)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETTARGETPOSUIWARNNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x180E07A0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETTARGETPOSUIWARNNODE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1BCE5860)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETTARGETPOSUIWARNNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCE59D0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSetTargetPosUIWarnNode_TypeDefinitionIndex = 58265;
+	inline static constexpr unsigned int LDSetTargetPosUIWarnNode_TypeDefinitionIndex = 70182;
 
 	class LDSetTargetPosUIWarnNode
 	{
 	public:
-		::HELBPHOMBOK* param; // 0x40
+		::OEFFMOLCILK* param; // 0x40
 
 		::System::Void _ctor()
 		{

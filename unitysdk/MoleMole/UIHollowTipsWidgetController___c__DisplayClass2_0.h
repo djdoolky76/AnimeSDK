@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIHollowTipsWidgetController; }
 
-#define MOLEMOLE_UIHOLLOWTIPSWIDGETCONTROLLER___C__DISPLAYCLASS2_0__CLOSEWIDGETWITHFADE_B__0_OFFSET UNITYSDK_OFFSET(0x17F5C850)
-#define MOLEMOLE_UIHOLLOWTIPSWIDGETCONTROLLER___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17F5C840)
+#define MOLEMOLE_UIHOLLOWTIPSWIDGETCONTROLLER___C__DISPLAYCLASS2_0__CLOSEWIDGETWITHFADE_B__0_OFFSET UNITYSDK_OFFSET(0x1BD1C8A0)
+#define MOLEMOLE_UIHOLLOWTIPSWIDGETCONTROLLER___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD1C890)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowTipsWidgetController___c__DisplayClass2_0_TypeDefinitionIndex = 87867;
+	inline static constexpr unsigned int UIHollowTipsWidgetController___c__DisplayClass2_0_TypeDefinitionIndex = 54648;
 
 	class UIHollowTipsWidgetController___c__DisplayClass2_0 : public ::System::Object
 	{

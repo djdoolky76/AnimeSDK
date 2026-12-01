@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int EngineRendererType_TypeDefinitionIndex = 6163;
+	inline static constexpr unsigned int EngineRendererType_TypeDefinitionIndex = 6166;
 
 	enum class EngineRendererType : ::System::Int32
 	{

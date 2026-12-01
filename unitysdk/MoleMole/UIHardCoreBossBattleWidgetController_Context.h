@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class IGPKLGJGBCI;
+class DFKLLNMHNFH;
 
-#define MOLEMOLE_UIHARDCOREBOSSBATTLEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1785B600)
+#define MOLEMOLE_UIHARDCOREBOSSBATTLEWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170CEBA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHardCoreBossBattleWidgetController_Context_TypeDefinitionIndex = 69718;
+	inline static constexpr unsigned int UIHardCoreBossBattleWidgetController_Context_TypeDefinitionIndex = 67795;
 
 	class UIHardCoreBossBattleWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::IGPKLGJGBCI* LevelData; // 0x28
+		::DFKLLNMHNFH* LevelData; // 0x28
 		::System::Int32 ModeTabIndex; // 0x30
 
 		::System::Void _ctor()

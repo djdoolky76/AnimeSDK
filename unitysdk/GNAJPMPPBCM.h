@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/GNAJPMPPBCM_NMMNEHNJMPL.h"
+
+#define GNAJPMPPBCM_EHNJLAKGPNH_OFFSET UNITYSDK_OFFSET(0x18893C20)
+#define GNAJPMPPBCM_FCBFNNLDKDK_OFFSET UNITYSDK_OFFSET(0x18893A50)
+#define GNAJPMPPBCM_PKLJEFHMOKO_OFFSET UNITYSDK_OFFSET(0x18893840)
+
+inline static constexpr unsigned int GNAJPMPPBCM_TypeDefinitionIndex = 70825;
+
+class GNAJPMPPBCM : public ::System::Object
+{
+public:
+	static ::System::Boolean PKLJEFHMOKO(::GNAJPMPPBCM_NMMNEHNJMPL LIAKPCCGNHN)
+	{
+		return ((::System::Boolean(*)(::GNAJPMPPBCM_NMMNEHNJMPL))((::PBYTE)hIl2Cpp + GNAJPMPPBCM_PKLJEFHMOKO_OFFSET))(LIAKPCCGNHN);
+	}
+
+	static ::System::Boolean FCBFNNLDKDK(::GNAJPMPPBCM_NMMNEHNJMPL LIAKPCCGNHN)
+	{
+		return ((::System::Boolean(*)(::GNAJPMPPBCM_NMMNEHNJMPL))((::PBYTE)hIl2Cpp + GNAJPMPPBCM_FCBFNNLDKDK_OFFSET))(LIAKPCCGNHN);
+	}
+
+	static ::System::Boolean EHNJLAKGPNH(::GNAJPMPPBCM_NMMNEHNJMPL LIAKPCCGNHN)
+	{
+		return ((::System::Boolean(*)(::GNAJPMPPBCM_NMMNEHNJMPL))((::PBYTE)hIl2Cpp + GNAJPMPPBCM_EHNJLAKGPNH_OFFSET))(LIAKPCCGNHN);
+	}
+};

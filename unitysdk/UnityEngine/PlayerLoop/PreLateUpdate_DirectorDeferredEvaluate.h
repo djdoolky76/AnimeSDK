@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PreLateUpdate_DirectorDeferredEvaluate_TypeDefinitionIndex = 5612;
+	inline static constexpr unsigned int PreLateUpdate_DirectorDeferredEvaluate_TypeDefinitionIndex = 5615;
 
 	struct alignas(4) PreLateUpdate_DirectorDeferredEvaluate
 	{

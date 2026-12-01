@@ -5,21 +5,21 @@
 namespace UnrealTypes { class ICppStructOps; }
 namespace UnrealTypes { class ScriptStruct; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEUPDATEENVIRONMENTTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xE786B60)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEUPDATEENVIRONMENTTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0xE786BA0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEUPDATEENVIRONMENTTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xE786BB0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEUPDATEENVIRONMENTTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0xE786C10)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEUPDATEENVIRONMENTTASK___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x11F57DF0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEUPDATEENVIRONMENTTASK___C__CTOR_OFFSET UNITYSDK_OFFSET(0x11F57E30)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEUPDATEENVIRONMENTTASK___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x11F57E40)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_CARQUEUEUPDATEENVIRONMENTTASK___C___CCTOR_B__2_1_OFFSET UNITYSDK_OFFSET(0x11F57EA0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_CarQueueUpdateEnvironmentTask___c_TypeDefinitionIndex = 65889;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_CarQueueUpdateEnvironmentTask___c_TypeDefinitionIndex = 81055;
 
 	class RegistrationInfo_ScriptStruct_CarQueueUpdateEnvironmentTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_CarQueueUpdateEnvironmentTask___c_TypeDefinitionIndex)->GetStaticField(0x3F760);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_CarQueueUpdateEnvironmentTask___c_TypeDefinitionIndex)->GetStaticField(0x42990);
 		}
 
 		static ::System::Void _cctor()

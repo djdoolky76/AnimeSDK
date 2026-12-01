@@ -5,11 +5,11 @@
 namespace MoleMole { class ConfigTempleLevelUpEvent; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGTEMPLELEVELUPSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x1A05CBC0)
+#define MOLEMOLE_CONFIGTEMPLELEVELUPSETTING__CTOR_OFFSET UNITYSDK_OFFSET(0x19506AA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigTempleLevelUpSetting_TypeDefinitionIndex = 48460;
+	inline static constexpr unsigned int ConfigTempleLevelUpSetting_TypeDefinitionIndex = 65737;
 
 	class ConfigTempleLevelUpSetting : public ::System::Object
 	{

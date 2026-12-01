@@ -8,25 +8,25 @@
 
 namespace UnityEngine { class TextAsset; }
 
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS6_0__CASE6_DYNAMICLOADANDLETASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1F3DB450)
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS6_0__CASE6_DYNAMICLOADANDLETASYNC_B__3_OFFSET UNITYSDK_OFFSET(0x1F3DB600)
-#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3DB440)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS6_0__CASE6_DYNAMICLOADANDLETASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x20F3B6A0)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS6_0__CASE6_DYNAMICLOADANDLETASYNC_B__3_OFFSET UNITYSDK_OFFSET(0x20F3B850)
+#define FOUNDATION_ASSETLOADGRAPH_ASSETLOADGRAPHTEST___C__DISPLAYCLASS6_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20F3B690)
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass6_0_TypeDefinitionIndex = 8210;
+	inline static constexpr unsigned int AssetLoadGraphTest___c__DisplayClass6_0_TypeDefinitionIndex = 7942;
 
 	class AssetLoadGraphTest___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> afterSelectedToken; // 0x10
+		::Il2CppArray<::Foundation::AssetPath>* paths; // 0x10
+		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> branchToken; // 0x18
 		::System::Byte _padding0[0x10];
-		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> branchToken; // 0x28
+		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> rootToken; // 0x30
 		::System::Byte _padding1[0x10];
-		::Il2CppArray<::Foundation::AssetPath>* paths; // 0x40
-		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::System::Int32> lengthToken; // 0x48
+		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> afterSelectedToken; // 0x48
 		::System::Byte _padding2[0x10];
-		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::UnityEngine::TextAsset*> rootToken; // 0x60
+		::Foundation::AssetLoadGraph::AssetLoadNodeToken_1<::System::Int32> lengthToken; // 0x60
 
 		::System::Void _ctor()
 		{

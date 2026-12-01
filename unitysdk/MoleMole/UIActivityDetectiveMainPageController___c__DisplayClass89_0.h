@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIActivityDetectiveMainPageController; }
 
-#define MOLEMOLE_UIACTIVITYDETECTIVEMAINPAGECONTROLLER___C__DISPLAYCLASS89_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19820CE0)
-#define MOLEMOLE_UIACTIVITYDETECTIVEMAINPAGECONTROLLER___C__DISPLAYCLASS89_0__FLOWLAYOUTWITHRESPLIT_B__0_OFFSET UNITYSDK_OFFSET(0x19820CF0)
+#define MOLEMOLE_UIACTIVITYDETECTIVEMAINPAGECONTROLLER___C__DISPLAYCLASS89_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17AC3FB0)
+#define MOLEMOLE_UIACTIVITYDETECTIVEMAINPAGECONTROLLER___C__DISPLAYCLASS89_0__FLOWLAYOUTWITHRESPLIT_B__0_OFFSET UNITYSDK_OFFSET(0x17AC3FC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityDetectiveMainPageController___c__DisplayClass89_0_TypeDefinitionIndex = 91855;
+	inline static constexpr unsigned int UIActivityDetectiveMainPageController___c__DisplayClass89_0_TypeDefinitionIndex = 39742;
 
 	class UIActivityDetectiveMainPageController___c__DisplayClass89_0 : public ::System::Object
 	{

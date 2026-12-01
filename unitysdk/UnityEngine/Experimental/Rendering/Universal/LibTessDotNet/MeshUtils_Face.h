@@ -3,24 +3,25 @@
 
 namespace UnityEngine::Experimental::Rendering::Universal::LibTessDotNet { class MeshUtils_Edge; }
 
-#define UNITYENGINE_EXPERIMENTAL_RENDERING_UNIVERSAL_LIBTESSDOTNET_MESHUTILS_FACE_GET_VERTSCOUNT_OFFSET UNITYSDK_OFFSET(0x1D6FA530)
-#define UNITYENGINE_EXPERIMENTAL_RENDERING_UNIVERSAL_LIBTESSDOTNET_MESHUTILS_FACE_RESET_OFFSET UNITYSDK_OFFSET(0x1D6FA590)
-#define UNITYENGINE_EXPERIMENTAL_RENDERING_UNIVERSAL_LIBTESSDOTNET_MESHUTILS_FACE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D6FA5E0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_UNIVERSAL_LIBTESSDOTNET_MESHUTILS_FACE_GET_VERTSCOUNT_OFFSET UNITYSDK_OFFSET(0x1EBE2B40)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_UNIVERSAL_LIBTESSDOTNET_MESHUTILS_FACE_RESET_OFFSET UNITYSDK_OFFSET(0x1EBE2BA0)
+#define UNITYENGINE_EXPERIMENTAL_RENDERING_UNIVERSAL_LIBTESSDOTNET_MESHUTILS_FACE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE2C00)
 
 namespace UnityEngine::Experimental::Rendering::Universal::LibTessDotNet
 {
-	inline static constexpr unsigned int MeshUtils_Face_TypeDefinitionIndex = 26898;
+	inline static constexpr unsigned int MeshUtils_Face_TypeDefinitionIndex = 27308;
 
 	class MeshUtils_Face
 	{
 	public:
-		::UnityEngine::Experimental::Rendering::Universal::LibTessDotNet::MeshUtils_Face* _next; // 0x10
-		::UnityEngine::Experimental::Rendering::Universal::LibTessDotNet::MeshUtils_Face* _trail; // 0x18
-		::UnityEngine::Experimental::Rendering::Universal::LibTessDotNet::MeshUtils_Face* _prev; // 0x20
-		::UnityEngine::Experimental::Rendering::Universal::LibTessDotNet::MeshUtils_Edge* _anEdge; // 0x28
-		::System::Int32 _n; // 0x30
-		::System::Boolean _inside; // 0x34
-		::System::Boolean _marked; // 0x35
+		::UnityEngine::Experimental::Rendering::Universal::LibTessDotNet::MeshUtils_Face* _prev; // 0x10
+		::UnityEngine::Experimental::Rendering::Universal::LibTessDotNet::MeshUtils_Edge* _anEdge; // 0x18
+		::UnityEngine::Experimental::Rendering::Universal::LibTessDotNet::MeshUtils_Face* _trail; // 0x20
+		::UnityEngine::Experimental::Rendering::Universal::LibTessDotNet::MeshUtils_Face* _next; // 0x28
+		::System::Boolean _inside; // 0x30
+		::System::Boolean _marked; // 0x31
+		::System::Byte _padding0[0x2];
+		::System::Int32 _n; // 0x34
 
 		::System::Void _ctor()
 		{

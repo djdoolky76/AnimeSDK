@@ -3,7 +3,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int IImmutableList_TypeDefinitionIndex = 6502;
+	inline static constexpr unsigned int IImmutableList_TypeDefinitionIndex = 6505;
 
 	class IImmutableList
 	{

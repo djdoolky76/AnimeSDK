@@ -5,20 +5,21 @@
 namespace MoleMole::GalGame { class MainCityChatShowUIConfig_OnCloseWithIndex; }
 namespace System { class String; }
 
-#define MOLEMOLE_UIBANGBOOCOUNTGAMECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x188ECE60)
+#define MOLEMOLE_UIBANGBOOCOUNTGAMECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CCC2520)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooCountGameContext_TypeDefinitionIndex = 48010;
+	inline static constexpr unsigned int UIBangbooCountGameContext_TypeDefinitionIndex = 39970;
 
 	class UIBangbooCountGameContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
 		::System::String* ConfigCameraBezierSurface; // 0x28
 		::MoleMole::GalGame::MainCityChatShowUIConfig_OnCloseWithIndex* OnClose; // 0x30
-		::System::UInt32 CountDownSeconds; // 0x38
-		::System::Int32 MainCityGameUIConfigGameID; // 0x3C
-		::System::Boolean IsHideCameraMove; // 0x40
+		::System::Int32 MainCityGameUIConfigGameID; // 0x38
+		::System::Boolean IsHideCameraMove; // 0x3C
+		::System::Byte _padding0[0x3];
+		::System::UInt32 CountDownSeconds; // 0x40
 
 		::System::Void _ctor()
 		{

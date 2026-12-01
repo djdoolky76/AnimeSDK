@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/OAOOLPCNHKA.h"
+#include "unitysdk/NDJOJFEBDBM.h"
 #include "unitysdk/Unity/Jobs/JobHandle.h"
 
 namespace NPCCrowd::AI { class AttractorBaseProcessor; }
@@ -12,53 +12,52 @@ namespace NPCCrowd::AI { class IAttractorProcessor; }
 namespace Nap::NapECS { class EcsFilter; }
 namespace Nap::NapECS { class EcsWorld; }
 
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0xE77E9F0)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_DISPATCHJOB_OFFSET UNITYSDK_OFFSET(0xE77F0A0)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_DISPATCH_OFFSET UNITYSDK_OFFSET(0xE77F510)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_END_OFFSET UNITYSDK_OFFSET(0xE77F4A0)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_GET_OFFSET UNITYSDK_OFFSET(0xE77E710)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xE77EA40)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xE77F430)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_START_OFFSET UNITYSDK_OFFSET(0xE77E790)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_UPDATE_OFFSET UNITYSDK_OFFSET(0xE77E8C0)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_WAIT_OFFSET UNITYSDK_OFFSET(0xE77E990)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0xE77F640)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0xE77E620)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___BASE_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0xE77F660)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___BASE_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xE77F6F0)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xE77F780)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___BASE_START_OFFSET UNITYSDK_OFFSET(0xE77F810)
-#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___BASE_UPDATE_OFFSET UNITYSDK_OFFSET(0xE77F8A0)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0x11F4F8F0)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_DISPATCHJOB_OFFSET UNITYSDK_OFFSET(0x11F4FF40)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_DISPATCH_OFFSET UNITYSDK_OFFSET(0x11F503B0)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_END_OFFSET UNITYSDK_OFFSET(0x11F50340)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_GET_OFFSET UNITYSDK_OFFSET(0x11F4F490)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x11F4F940)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x11F502D0)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_START_OFFSET UNITYSDK_OFFSET(0x11F4F510)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_UPDATE_OFFSET UNITYSDK_OFFSET(0x11F4F640)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM_WAIT_OFFSET UNITYSDK_OFFSET(0x11F4F890)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x11F504E0)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x11F4F3A0)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___BASE_CREATEFILTERS_OFFSET UNITYSDK_OFFSET(0x11F50500)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___BASE_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x11F50590)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___BASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x11F50620)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___BASE_START_OFFSET UNITYSDK_OFFSET(0x11F506B0)
+#define NPCCROWD_AI_NPCATTRACTORMAINSYSTEM___BASE_UPDATE_OFFSET UNITYSDK_OFFSET(0x11F50740)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int NPCAttractorMainSystem_TypeDefinitionIndex = 39870;
+	inline static constexpr unsigned int NPCAttractorMainSystem_TypeDefinitionIndex = 50626;
 
-	class NPCAttractorMainSystem : public ::OAOOLPCNHKA
+	class NPCAttractorMainSystem : public ::NDJOJFEBDBM
 	{
 	public:
 		static ::NPCCrowd::AI::NPCAttractorMainSystem** StaticGet__self()
 		{
-			return (::NPCCrowd::AI::NPCAttractorMainSystem**)Il2CppClass::FromTypeDefinitionIndex(NPCAttractorMainSystem_TypeDefinitionIndex)->GetStaticField(0x3F6E0);
-		}
-		static ::System::Boolean* StaticGet_PauseAttractorFlag()
-		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCAttractorMainSystem_TypeDefinitionIndex)->GetStaticField(0xEA90);
+			return (::NPCCrowd::AI::NPCAttractorMainSystem**)Il2CppClass::FromTypeDefinitionIndex(NPCAttractorMainSystem_TypeDefinitionIndex)->GetStaticField(0x42910);
 		}
 		static ::System::Int32* StaticGet_MaxAttractorNum()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NPCAttractorMainSystem_TypeDefinitionIndex)->GetStaticField(0xEA94);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NPCAttractorMainSystem_TypeDefinitionIndex)->GetStaticField(0x102A0);
 		}
-		::NPCCrowd::AI::AttractorConflictQueryProcessor* conflictQueryProcessor; // 0x20
-		::NPCCrowd::AI::AttractorRuntimeData* runtimeData; // 0x28
-		::Nap::NapECS::EcsWorld* ecsWorld; // 0x30
-		::Nap::NapECS::EcsFilter* filter; // 0x38
-		::NPCCrowd::AI::AttractorBaseProcessor* baseProcessor; // 0x40
+		static ::System::Boolean* StaticGet_PauseAttractorFlag()
+		{
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(NPCAttractorMainSystem_TypeDefinitionIndex)->GetStaticField(0x102A4);
+		}
+		::NPCCrowd::AI::AttractorBaseProcessor* baseProcessor; // 0x20
+		::NPCCrowd::AI::AttractorQueryEntityProcessor* queryProcessor; // 0x28
+		::Nap::NapECS::EcsFilter* filter; // 0x30
+		::NPCCrowd::AI::AttractorConflictQueryProcessor* conflictQueryProcessor; // 0x38
+		::Nap::NapECS::EcsWorld* ecsWorld; // 0x40
 		::NPCCrowd::AI::AttractorManager* attractorManager; // 0x48
-		::NPCCrowd::AI::AttractorQueryEntityProcessor* queryProcessor; // 0x50
-		::System::Boolean conflictQuerying; // 0x58
-		::System::Byte _padding0[0x7];
-		::Unity::Jobs::JobHandle _jobHandle; // 0x60
+		::NPCCrowd::AI::AttractorRuntimeData* runtimeData; // 0x50
+		::Unity::Jobs::JobHandle _jobHandle; // 0x58
+		::System::Boolean conflictQuerying; // 0x68
 
 		::System::Void _ctor()
 		{

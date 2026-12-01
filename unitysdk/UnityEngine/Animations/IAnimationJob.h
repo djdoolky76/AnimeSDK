@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Animations
 {
-	inline static constexpr unsigned int IAnimationJob_TypeDefinitionIndex = 6677;
+	inline static constexpr unsigned int IAnimationJob_TypeDefinitionIndex = 6680;
 
 	class IAnimationJob
 	{

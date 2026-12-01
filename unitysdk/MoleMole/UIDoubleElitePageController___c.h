@@ -2,78 +2,78 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FOLOGHLENFB;
-class KOIDMLPJGML;
-class PABFKMAGGMB_PLDCCCJEPEC;
+class BNKDILCGJPM_KKAHJOFFPAH;
+class JNHKEENAHLC;
+class NCADIOKJGCI;
 namespace MoleMole { class UILineupSelectPageController; }
 namespace System { class Action; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__BINDCLICKS_B__29_2_OFFSET UNITYSDK_OFFSET(0x184ADF30)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__BINDCLICKS_B__29_3_OFFSET UNITYSDK_OFFSET(0x184ADFB0)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__BINDCLICKS_B__29_4_OFFSET UNITYSDK_OFFSET(0x184ADE70)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x184AD550)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x184AD590)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONCLICKFORMATIONREAL_B__36_2_OFFSET UNITYSDK_OFFSET(0x184AE010)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_4_OFFSET UNITYSDK_OFFSET(0x184AD5A0)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_6_OFFSET UNITYSDK_OFFSET(0x184ADC00)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_7_OFFSET UNITYSDK_OFFSET(0x184ADC50)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_8_OFFSET UNITYSDK_OFFSET(0x184ADC80)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__REFRESHSWEEPPOPWINDOW_B__57_1_OFFSET UNITYSDK_OFFSET(0x184AE070)
-#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__REFRESHSWEEPPOPWINDOW_B__57_2_OFFSET UNITYSDK_OFFSET(0x184AE100)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__BINDCLICKS_B__29_2_OFFSET UNITYSDK_OFFSET(0x1A82E500)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__BINDCLICKS_B__29_3_OFFSET UNITYSDK_OFFSET(0x1A82E580)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__BINDCLICKS_B__29_4_OFFSET UNITYSDK_OFFSET(0x1A82E440)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1A82DAF0)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1A82DB30)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONCLICKFORMATIONREAL_B__36_2_OFFSET UNITYSDK_OFFSET(0x1A82E5E0)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_4_OFFSET UNITYSDK_OFFSET(0x1A82DB40)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_6_OFFSET UNITYSDK_OFFSET(0x1A82E1C0)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_7_OFFSET UNITYSDK_OFFSET(0x1A82E220)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_8_OFFSET UNITYSDK_OFFSET(0x1A82E250)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__REFRESHSWEEPPOPWINDOW_B__57_1_OFFSET UNITYSDK_OFFSET(0x1A82E640)
+#define MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__REFRESHSWEEPPOPWINDOW_B__57_2_OFFSET UNITYSDK_OFFSET(0x1A82E6D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDoubleElitePageController___c_TypeDefinitionIndex = 55848;
+	inline static constexpr unsigned int UIDoubleElitePageController___c_TypeDefinitionIndex = 67559;
 
 	class UIDoubleElitePageController___c : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::Events::UnityAction** StaticGet___9__29_2()
-		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x42070);
-		}
 		static ::System::Action_1<::MoleMole::UILineupSelectPageController*>** StaticGet___9__36_2()
 		{
-			return (::System::Action_1<::MoleMole::UILineupSelectPageController*>**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x42078);
-		}
-		static ::System::Func_2<::KOIDMLPJGML*, ::FOLOGHLENFB*>** StaticGet___9__19_6()
-		{
-			return (::System::Func_2<::KOIDMLPJGML*, ::FOLOGHLENFB*>**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x42080);
-		}
-		static ::System::Action** StaticGet___9__57_1()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x42088);
-		}
-		static ::System::Action** StaticGet___9__29_4()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x42090);
-		}
-		static ::System::Func_2<::FOLOGHLENFB*, ::System::Boolean>** StaticGet___9__19_8()
-		{
-			return (::System::Func_2<::FOLOGHLENFB*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x42098);
-		}
-		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__19_4()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x420A0);
+			return (::System::Action_1<::MoleMole::UILineupSelectPageController*>**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52530);
 		}
 		static ::UnityEngine::Events::UnityAction** StaticGet___9__29_3()
 		{
-			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x420A8);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52538);
 		}
-		static ::System::Func_2<::FOLOGHLENFB*, ::System::Boolean>** StaticGet___9__19_7()
+		static ::UnityEngine::Events::UnityAction** StaticGet___9__29_2()
 		{
-			return (::System::Func_2<::FOLOGHLENFB*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x420B0);
-		}
-		static ::System::Action** StaticGet___9__57_2()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x420B8);
+			return (::UnityEngine::Events::UnityAction**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52540);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x420C0);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52548);
+		}
+		static ::System::Action** StaticGet___9__29_4()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52550);
+		}
+		static ::System::Func_2<::JNHKEENAHLC*, ::NCADIOKJGCI*>** StaticGet___9__19_6()
+		{
+			return (::System::Func_2<::JNHKEENAHLC*, ::NCADIOKJGCI*>**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52558);
+		}
+		static ::System::Action** StaticGet___9__57_2()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52560);
+		}
+		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__19_4()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52568);
+		}
+		static ::System::Func_2<::NCADIOKJGCI*, ::System::Boolean>** StaticGet___9__19_8()
+		{
+			return (::System::Func_2<::NCADIOKJGCI*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52570);
+		}
+		static ::System::Action** StaticGet___9__57_1()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52578);
+		}
+		static ::System::Func_2<::NCADIOKJGCI*, ::System::Boolean>** StaticGet___9__19_7()
+		{
+			return (::System::Func_2<::NCADIOKJGCI*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(UIDoubleElitePageController___c_TypeDefinitionIndex)->GetStaticField(0x52580);
 		}
 
 		static ::System::Void _cctor()
@@ -86,24 +86,24 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Int32 _OnUIOpen_b__19_4(::PABFKMAGGMB_PLDCCCJEPEC* chapterInfo)
+		::System::Int32 _OnUIOpen_b__19_4(::BNKDILCGJPM_KKAHJOFFPAH* chapterInfo)
 		{
-			return ((::System::Int32(*)(::PVOID, ::PABFKMAGGMB_PLDCCCJEPEC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_4_OFFSET))(this, chapterInfo);
+			return ((::System::Int32(*)(::PVOID, ::BNKDILCGJPM_KKAHJOFFPAH*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_4_OFFSET))(this, chapterInfo);
 		}
 
-		::FOLOGHLENFB* _OnUIOpen_b__19_6(::KOIDMLPJGML* itemData)
+		::NCADIOKJGCI* _OnUIOpen_b__19_6(::JNHKEENAHLC* itemData)
 		{
-			return ((::FOLOGHLENFB*(*)(::PVOID, ::KOIDMLPJGML*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_6_OFFSET))(this, itemData);
+			return ((::NCADIOKJGCI*(*)(::PVOID, ::JNHKEENAHLC*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_6_OFFSET))(this, itemData);
 		}
 
-		::System::Boolean _OnUIOpen_b__19_7(::FOLOGHLENFB* itemTemplate)
+		::System::Boolean _OnUIOpen_b__19_7(::NCADIOKJGCI* itemTemplate)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FOLOGHLENFB*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_7_OFFSET))(this, itemTemplate);
+			return ((::System::Boolean(*)(::PVOID, ::NCADIOKJGCI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_7_OFFSET))(this, itemTemplate);
 		}
 
-		::System::Boolean _OnUIOpen_b__19_8(::FOLOGHLENFB* itemTemplate)
+		::System::Boolean _OnUIOpen_b__19_8(::NCADIOKJGCI* itemTemplate)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FOLOGHLENFB*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_8_OFFSET))(this, itemTemplate);
+			return ((::System::Boolean(*)(::PVOID, ::NCADIOKJGCI*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIDOUBLEELITEPAGECONTROLLER___C__ONUIOPEN_B__19_8_OFFSET))(this, itemTemplate);
 		}
 
 		::System::Void _BindClicks_b__29_4()

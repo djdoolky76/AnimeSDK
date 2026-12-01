@@ -5,18 +5,18 @@
 namespace MoleMole { class UIMainCityMissionWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMAINCITYMISSIONWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19043BA0)
-#define MOLEMOLE_UIMAINCITYMISSIONWIDGETCONTROLLER___C__DISPLAYCLASS9_0__SHOWCURRENTMISSIONFINISHANDSWITCH_B__0_OFFSET UNITYSDK_OFFSET(0x19043BB0)
+#define MOLEMOLE_UIMAINCITYMISSIONWIDGETCONTROLLER___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19E9D9A0)
+#define MOLEMOLE_UIMAINCITYMISSIONWIDGETCONTROLLER___C__DISPLAYCLASS9_0__SHOWCURRENTMISSIONFINISHANDSWITCH_B__0_OFFSET UNITYSDK_OFFSET(0x19E9D9B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMissionWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 65734;
+	inline static constexpr unsigned int UIMainCityMissionWidgetController___c__DisplayClass9_0_TypeDefinitionIndex = 76456;
 
 	class UIMainCityMissionWidgetController___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::System::Action* callback; // 0x10
-		::MoleMole::UIMainCityMissionWidgetController* __4__this; // 0x18
+		::MoleMole::UIMainCityMissionWidgetController* __4__this; // 0x10
+		::System::Action* callback; // 0x18
 		::System::Int32 questId; // 0x20
 		::System::Boolean playSound; // 0x24
 

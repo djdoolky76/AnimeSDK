@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnDragHandler_TypeDefinitionIndex = 31511;
+	inline static constexpr unsigned int IAsyncOnDragHandler_TypeDefinitionIndex = 32419;
 
 	class IAsyncOnDragHandler
 	{

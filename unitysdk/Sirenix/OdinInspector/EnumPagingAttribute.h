@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SIRENIX_ODININSPECTOR_ENUMPAGINGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB801A0)
+#define SIRENIX_ODININSPECTOR_ENUMPAGINGATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212D98C0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int EnumPagingAttribute_TypeDefinitionIndex = 7304;
+	inline static constexpr unsigned int EnumPagingAttribute_TypeDefinitionIndex = 7309;
 
 	class EnumPagingAttribute : public ::System::Attribute
 	{

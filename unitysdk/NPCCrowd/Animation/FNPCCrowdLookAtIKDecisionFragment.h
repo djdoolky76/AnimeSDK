@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int FNPCCrowdLookAtIKDecisionFragment_TypeDefinitionIndex = 85553;
+	inline static constexpr unsigned int FNPCCrowdLookAtIKDecisionFragment_TypeDefinitionIndex = 71477;
 
 	struct alignas(4) FNPCCrowdLookAtIKDecisionFragment
 	{

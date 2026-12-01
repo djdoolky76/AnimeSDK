@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int BlendShapeData_TypeDefinitionIndex = 89470;
+	inline static constexpr unsigned int BlendShapeData_TypeDefinitionIndex = 69988;
 
 	struct alignas(8) BlendShapeData
 	{

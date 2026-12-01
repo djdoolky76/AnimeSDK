@@ -5,18 +5,18 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace UnityEngine { class GameObject; }
 
-#define NODECANVAS_TASKS_ACTIONS_ROTATEAWAY_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1EA67480)
-#define NODECANVAS_TASKS_ACTIONS_ROTATEAWAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA67BA0)
+#define NODECANVAS_TASKS_ACTIONS_ROTATEAWAY_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x20187E40)
+#define NODECANVAS_TASKS_ACTIONS_ROTATEAWAY__CTOR_OFFSET UNITYSDK_OFFSET(0x20188560)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int RotateAway_TypeDefinitionIndex = 30516;
+	inline static constexpr unsigned int RotateAway_TypeDefinitionIndex = 31246;
 
 	class RotateAway
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* speed; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* angleDifference; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* angleDifference; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* speed; // 0x68
 		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* upVector; // 0x70
 		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::GameObject*>* target; // 0x78
 		::System::Boolean waitActionFinish; // 0x80

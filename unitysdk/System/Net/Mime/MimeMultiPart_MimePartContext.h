@@ -8,7 +8,7 @@ namespace System::Net { class LazyAsyncResult; }
 namespace System::Net::Mime { class BaseWriter; }
 namespace System::Net::Mime { class MimeBasePart; }
 
-#define SYSTEM_NET_MIME_MIMEMULTIPART_MIMEPARTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D930A80)
+#define SYSTEM_NET_MIME_MIMEMULTIPART_MIMEPARTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFF69F0)
 
 namespace System::Net::Mime
 {
@@ -18,8 +18,8 @@ namespace System::Net::Mime
 	{
 	public:
 		::System::Net::Mime::BaseWriter* writer; // 0x10
-		::System::Net::LazyAsyncResult* result; // 0x18
-		::System::Collections::Generic::IEnumerator_1<::System::Net::Mime::MimeBasePart*>* partsEnumerator; // 0x20
+		::System::Collections::Generic::IEnumerator_1<::System::Net::Mime::MimeBasePart*>* partsEnumerator; // 0x18
+		::System::Net::LazyAsyncResult* result; // 0x20
 		::System::IO::Stream* outputStream; // 0x28
 		::System::Boolean completed; // 0x30
 		::System::Boolean completedSynchronously; // 0x31

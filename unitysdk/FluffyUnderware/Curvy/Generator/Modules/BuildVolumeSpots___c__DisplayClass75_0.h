@@ -4,11 +4,11 @@
 
 namespace FluffyUnderware::Curvy::Generator::Modules { class BuildVolumeSpots_EndGroupData; }
 
-#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__DISPLAYCLASS75_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2094A0)
+#define FLUFFYUNDERWARE_CURVY_GENERATOR_MODULES_BUILDVOLUMESPOTS___C__DISPLAYCLASS75_0__CTOR_OFFSET UNITYSDK_OFFSET(0x2090C0A0)
 
 namespace FluffyUnderware::Curvy::Generator::Modules
 {
-	inline static constexpr unsigned int BuildVolumeSpots___c__DisplayClass75_0_TypeDefinitionIndex = 37604;
+	inline static constexpr unsigned int BuildVolumeSpots___c__DisplayClass75_0_TypeDefinitionIndex = 38404;
 
 	class BuildVolumeSpots___c__DisplayClass75_0 : public ::System::Object
 	{

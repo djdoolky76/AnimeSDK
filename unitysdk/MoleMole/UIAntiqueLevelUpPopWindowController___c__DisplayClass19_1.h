@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIANTIQUELEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0DD610)
-#define MOLEMOLE_UIANTIQUELEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_1__REFRESHLEVELTXTVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1A0DD620)
-#define MOLEMOLE_UIANTIQUELEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_1__REFRESHLEVELTXTVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x1A0DD6D0)
+#define MOLEMOLE_UIANTIQUELEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1C52D320)
+#define MOLEMOLE_UIANTIQUELEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_1__REFRESHLEVELTXTVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1C52D330)
+#define MOLEMOLE_UIANTIQUELEVELUPPOPWINDOWCONTROLLER___C__DISPLAYCLASS19_1__REFRESHLEVELTXTVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x1C52D3E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAntiqueLevelUpPopWindowController___c__DisplayClass19_1_TypeDefinitionIndex = 63931;
+	inline static constexpr unsigned int UIAntiqueLevelUpPopWindowController___c__DisplayClass19_1_TypeDefinitionIndex = 91102;
 
 	template <typename T>
 	class UIAntiqueLevelUpPopWindowController___c__DisplayClass19_1 : public ::System::Object
 	{
 	public:
 		::System::Object* CS___8__locals1; // 0x10
-		::System::Single prvExpRatio; // 0x18
-		::System::Single realExpProgressDuration; // 0x1C
-		::System::Single timer; // 0x20
-		::System::Single remainExpRatio; // 0x24
+		::System::Single remainExpRatio; // 0x18
+		::System::Single timer; // 0x1C
+		::System::Single prvExpRatio; // 0x20
+		::System::Single realExpProgressDuration; // 0x24
 
 		::System::Void _ctor()
 		{

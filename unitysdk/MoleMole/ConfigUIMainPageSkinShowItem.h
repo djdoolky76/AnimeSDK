@@ -5,11 +5,11 @@
 namespace MoleMole { class ConfigUIMainPageShowSetting; }
 namespace MoleMole { class MainPageItemShowSetting; }
 
-#define MOLEMOLE_CONFIGUIMAINPAGESKINSHOWITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x118F70D0)
+#define MOLEMOLE_CONFIGUIMAINPAGESKINSHOWITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x16E37460)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUIMainPageSkinShowItem_TypeDefinitionIndex = 80090;
+	inline static constexpr unsigned int ConfigUIMainPageSkinShowItem_TypeDefinitionIndex = 54022;
 
 	class ConfigUIMainPageSkinShowItem : public ::System::Object
 	{

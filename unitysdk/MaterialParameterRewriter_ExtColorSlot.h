@@ -7,7 +7,7 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-inline static constexpr unsigned int MaterialParameterRewriter_ExtColorSlot_TypeDefinitionIndex = 26452;
+inline static constexpr unsigned int MaterialParameterRewriter_ExtColorSlot_TypeDefinitionIndex = 28164;
 
 struct alignas(8) MaterialParameterRewriter_ExtColorSlot
 {
@@ -16,7 +16,10 @@ struct alignas(8) MaterialParameterRewriter_ExtColorSlot
 	::System::String* paramName; // 0x18
 	::UnityEngine::Color value; // 0x20
 	::System::Single colorIntensity; // 0x30
-	::MaterialParameterRewriter_ApplicationScope scope; // 0x34
-	::UnityEngine::Transform* targetNode; // 0x38
-	::System::Boolean includeChildren; // 0x40
+	::System::Byte _padding1[0x4];
+	::System::String* keyword; // 0x38
+	::MaterialParameterRewriter_ApplicationScope scope; // 0x40
+	::System::Byte _padding2[0x4];
+	::UnityEngine::Transform* targetNode; // 0x48
+	::System::Boolean includeChildren; // 0x50
 };

@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGDIGIBOONEWBIE__CTOR_OFFSET UNITYSDK_OFFSET(0x190C22B0)
+#define MOLEMOLE_CONFIGDIGIBOONEWBIE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8AE340)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigDigibooNewbie_TypeDefinitionIndex = 64907;
+	inline static constexpr unsigned int ConfigDigibooNewbie_TypeDefinitionIndex = 95012;
 
 	class ConfigDigibooNewbie : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_RealPersonElements_TypeDefinitionIndex = 35868;
+	inline static constexpr unsigned int UIConstants_RealPersonElements_TypeDefinitionIndex = 36783;
 
 	class UIConstants_RealPersonElements : public ::System::Object
 	{

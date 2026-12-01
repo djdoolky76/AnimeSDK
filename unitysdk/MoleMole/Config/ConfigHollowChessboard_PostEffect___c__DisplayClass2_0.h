@@ -5,12 +5,12 @@
 namespace MoleMole::Config { class ConfigHollowChessboard_PostEffect; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_POSTEFFECT___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19B18A80)
-#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_POSTEFFECT___C__DISPLAYCLASS2_0__RUN_B__0_OFFSET UNITYSDK_OFFSET(0x19B18A90)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_POSTEFFECT___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1333D5F0)
+#define MOLEMOLE_CONFIG_CONFIGHOLLOWCHESSBOARD_POSTEFFECT___C__DISPLAYCLASS2_0__RUN_B__0_OFFSET UNITYSDK_OFFSET(0x1333D600)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHollowChessboard_PostEffect___c__DisplayClass2_0_TypeDefinitionIndex = 46318;
+	inline static constexpr unsigned int ConfigHollowChessboard_PostEffect___c__DisplayClass2_0_TypeDefinitionIndex = 88387;
 
 	class ConfigHollowChessboard_PostEffect___c__DisplayClass2_0 : public ::System::Object
 	{

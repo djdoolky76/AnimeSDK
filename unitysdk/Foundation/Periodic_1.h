@@ -6,7 +6,7 @@ namespace Foundation { template <typename T> class IPeriodicPolicy_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Periodic_1_TypeDefinitionIndex = 8716;
+	inline static constexpr unsigned int Periodic_1_TypeDefinitionIndex = 9113;
 
 	template <typename T>
 	struct alignas(8) Periodic_1

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int RendererUpdateAllAsyncHandle_TypeDefinitionIndex = 6164;
+	inline static constexpr unsigned int RendererUpdateAllAsyncHandle_TypeDefinitionIndex = 6167;
 
 	struct alignas(4) RendererUpdateAllAsyncHandle
 	{

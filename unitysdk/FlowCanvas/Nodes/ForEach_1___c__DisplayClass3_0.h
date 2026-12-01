@@ -10,7 +10,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ForEach_1___c__DisplayClass3_0_TypeDefinitionIndex = 29457;
+	inline static constexpr unsigned int ForEach_1___c__DisplayClass3_0_TypeDefinitionIndex = 30801;
 
 	template <typename T>
 	class ForEach_1___c__DisplayClass3_0 : public ::System::Object

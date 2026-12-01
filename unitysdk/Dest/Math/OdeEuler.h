@@ -4,12 +4,12 @@
 
 namespace Dest::Math { class OdeFunction; }
 
-#define DEST_MATH_ODEEULER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1F6CADC0)
-#define DEST_MATH_ODEEULER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6CAD60)
+#define DEST_MATH_ODEEULER_UPDATE_OFFSET UNITYSDK_OFFSET(0x20DBEE60)
+#define DEST_MATH_ODEEULER__CTOR_OFFSET UNITYSDK_OFFSET(0x20DBEE00)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int OdeEuler_TypeDefinitionIndex = 34989;
+	inline static constexpr unsigned int OdeEuler_TypeDefinitionIndex = 35897;
 
 	class OdeEuler : public ::Dest::Math::OdeSolver
 	{

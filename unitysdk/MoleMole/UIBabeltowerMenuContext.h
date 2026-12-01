@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIBABELTOWERMENUCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0F21A0)
+#define MOLEMOLE_UIBABELTOWERMENUCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19C69D50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBabeltowerMenuContext_TypeDefinitionIndex = 91546;
+	inline static constexpr unsigned int UIBabeltowerMenuContext_TypeDefinitionIndex = 67553;
 
 	class UIBabeltowerMenuContext : public ::MoleMole::UIControllerContextBase
 	{

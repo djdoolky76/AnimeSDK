@@ -3,11 +3,11 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int GlobalBlackboard_SingletonMode_TypeDefinitionIndex = 29401;
+	inline static constexpr unsigned int GlobalBlackboard_SingletonMode_TypeDefinitionIndex = 30138;
 
 	enum class GlobalBlackboard_SingletonMode : ::System::Int32
 	{
-		DestroyEntireGameObject = 1,
 		DestroyComponentOnly = 0,
+		DestroyEntireGameObject = 1,
 	};
 }

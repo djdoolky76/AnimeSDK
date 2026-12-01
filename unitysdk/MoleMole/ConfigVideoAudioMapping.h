@@ -7,12 +7,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGVIDEOAUDIOMAPPING_BUILDMAP_OFFSET UNITYSDK_OFFSET(0x118F70E0)
-#define MOLEMOLE_CONFIGVIDEOAUDIOMAPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x118F7300)
+#define MOLEMOLE_CONFIGVIDEOAUDIOMAPPING_BUILDMAP_OFFSET UNITYSDK_OFFSET(0x16E37470)
+#define MOLEMOLE_CONFIGVIDEOAUDIOMAPPING__CTOR_OFFSET UNITYSDK_OFFSET(0x16E37690)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigVideoAudioMapping_TypeDefinitionIndex = 85604;
+	inline static constexpr unsigned int ConfigVideoAudioMapping_TypeDefinitionIndex = 77383;
 
 	class ConfigVideoAudioMapping : public ::Foundation::MihoyoSerializedScriptableObject
 	{

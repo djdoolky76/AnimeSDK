@@ -3,12 +3,12 @@
 
 namespace MoleMole::FlatBuffers::Config { class RABMapConfigTemplate; }
 
-#define MOLEMOLE_FLOWCANVAS_LDREADRABDATA_INVOKE_OFFSET UNITYSDK_OFFSET(0x130C5520)
-#define MOLEMOLE_FLOWCANVAS_LDREADRABDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x130C5670)
+#define MOLEMOLE_FLOWCANVAS_LDREADRABDATA_INVOKE_OFFSET UNITYSDK_OFFSET(0x1C2D1A10)
+#define MOLEMOLE_FLOWCANVAS_LDREADRABDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2D1B60)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int LDReadRABData_TypeDefinitionIndex = 59092;
+	inline static constexpr unsigned int LDReadRABData_TypeDefinitionIndex = 87890;
 
 	class LDReadRABData
 	{

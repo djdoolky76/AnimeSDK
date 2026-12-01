@@ -9,23 +9,23 @@ namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace MoleMole::FlowCanvas::Nodes { class LevelQuestConditionModifyData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDLEVELQUESTCONDITIONMODIFY_BEGIN_OFFSET UNITYSDK_OFFSET(0x180D99B0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDLEVELQUESTCONDITIONMODIFY_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x180D9870)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDLEVELQUESTCONDITIONMODIFY__CTOR_OFFSET UNITYSDK_OFFSET(0x180DA130)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDLEVELQUESTCONDITIONMODIFY__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x180DA170)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDLEVELQUESTCONDITIONMODIFY_BEGIN_OFFSET UNITYSDK_OFFSET(0x1BCDEB10)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDLEVELQUESTCONDITIONMODIFY_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1BCDE9D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDLEVELQUESTCONDITIONMODIFY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCDF290)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDLEVELQUESTCONDITIONMODIFY__REGISTERPORTS_B__5_0_OFFSET UNITYSDK_OFFSET(0x1BCDF2D0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDLevelQuestConditionModify_TypeDefinitionIndex = 47686;
+	inline static constexpr unsigned int LDLevelQuestConditionModify_TypeDefinitionIndex = 80311;
 
 	class LDLevelQuestConditionModify : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* output; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::FlowCanvas::Nodes::LevelQuestConditionModifyData*>*>* successConditions; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::Int32>* levelQuestID; // 0xB8
-		::FlowCanvas::FlowInput* input; // 0xC0
-		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::FlowCanvas::Nodes::LevelQuestConditionModifyData*>*>* failConditions; // 0xC8
+		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::FlowCanvas::Nodes::LevelQuestConditionModifyData*>*>* failConditions; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Int32>* levelQuestID; // 0xB0
+		::FlowCanvas::FlowOutput* output; // 0xB8
+		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::FlowCanvas::Nodes::LevelQuestConditionModifyData*>*>* successConditions; // 0xC0
+		::FlowCanvas::FlowInput* input; // 0xC8
 
 		::System::Void _ctor()
 		{

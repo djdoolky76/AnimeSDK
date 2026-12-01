@@ -1,0 +1,28 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int MJCEDFFOEKK_TypeDefinitionIndex = 24700;
+
+enum class MJCEDFFOEKK : ::System::Int32
+{
+	HFEFNJCMEPM = 10,
+	LMBOGFHIKEB = 100,
+	OMFHCCCFJCF = 103,
+	NCJLGPGNOEA = 9,
+	IDMPOHELCKM = 7,
+	BCDONHOHBAA = 11,
+	IBIEHHMDKPN = 4,
+	HGOEGBMEDBN = 8,
+	FJEBPBFJAIH = 2,
+	AGOLADCHEKO = 1,
+	JNFBOKJFLAN = 102,
+	KFIKDHGLAFF = 201,
+	DAFLPIDNKJL = 3,
+	FLHCJPBLGDF = 5,
+	GMIJIJALOEK = 6,
+	OIFKICABFFJ = 0,
+	CJLMBGJJPCM = 12,
+	HOIHAKHDIEE = 202,
+	CDCGCHLNBBM = 104,
+	DIFMEIACHDE = 101,
+};

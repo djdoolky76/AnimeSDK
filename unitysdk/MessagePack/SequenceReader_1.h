@@ -8,7 +8,7 @@
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int SequenceReader_1_TypeDefinitionIndex = 30812;
+	inline static constexpr unsigned int SequenceReader_1_TypeDefinitionIndex = 30663;
 
 	template <typename T>
 	struct alignas(8) SequenceReader_1

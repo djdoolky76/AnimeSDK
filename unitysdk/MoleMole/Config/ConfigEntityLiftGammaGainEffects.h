@@ -6,11 +6,11 @@ namespace MoleMole::Config { class ConfigEntityLiftGammaGainEffect; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYLIFTGAMMAGAINEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x19B16FA0)
+#define MOLEMOLE_CONFIG_CONFIGENTITYLIFTGAMMAGAINEFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1333BF30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityLiftGammaGainEffects_TypeDefinitionIndex = 80179;
+	inline static constexpr unsigned int ConfigEntityLiftGammaGainEffects_TypeDefinitionIndex = 54863;
 
 	class ConfigEntityLiftGammaGainEffects : public ::Foundation::MihoyoSerializedScriptableObject
 	{

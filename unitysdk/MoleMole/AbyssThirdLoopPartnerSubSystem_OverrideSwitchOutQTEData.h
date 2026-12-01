@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AbyssThirdLoopPartnerSubSystem_OverrideSwitchOutQTEData_TypeDefinitionIndex = 38316;
+	inline static constexpr unsigned int AbyssThirdLoopPartnerSubSystem_OverrideSwitchOutQTEData_TypeDefinitionIndex = 69551;
 
 	struct alignas(8) AbyssThirdLoopPartnerSubSystem_OverrideSwitchOutQTEData
 	{

@@ -4,36 +4,36 @@
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class FKNIEPCILLG;
+class LODKMMPEDHL;
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGCAMERASTORY_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x19098020)
-#define MOLEMOLE_CONFIG_CONFIGCAMERASTORY_FROMFLX_OFFSET UNITYSDK_OFFSET(0x190969C0)
-#define MOLEMOLE_CONFIG_CONFIGCAMERASTORY_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x190980D0)
-#define MOLEMOLE_CONFIG_CONFIGCAMERASTORY_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x19096A90)
-#define MOLEMOLE_CONFIG_CONFIGCAMERASTORY__CTOR_OFFSET UNITYSDK_OFFSET(0x19098560)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASTORY_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1D882B20)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASTORY_FROMFLX_OFFSET UNITYSDK_OFFSET(0x1D8814C0)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASTORY_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1D882BD0)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASTORY_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x1D881590)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASTORY__CTOR_OFFSET UNITYSDK_OFFSET(0x1D883060)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCameraStory_TypeDefinitionIndex = 38504;
+	inline static constexpr unsigned int ConfigCameraStory_TypeDefinitionIndex = 82002;
 
 	class ConfigCameraStory : public ::System::Object
 	{
 	public:
 		::System::String* EnterCurveKey; // 0x10
 		::System::String* ExitCurveKey; // 0x18
-		::System::Single CameraFov; // 0x20
-		::System::Single AvatarBackRotateAngle; // 0x24
+		::System::Single TargetBackRotateAngle; // 0x20
+		::System::Single EnterTime; // 0x24
 		::System::Single MinElevationRatio; // 0x28
-		::System::Single TargetBackRotateAngle; // 0x2C
-		::System::Single ExitTime; // 0x30
-		::System::Single MaxElevationRatio; // 0x34
-		::System::Single AvaiableFanAngle; // 0x38
-		::System::Single ViewDistance; // 0x3C
-		::System::Single CameraYOffset; // 0x40
-		::System::Single EnterTime; // 0x44
-		::System::Single FollowPositionRatio; // 0x48
-		::System::Single TargetElevationRatio; // 0x4C
+		::System::Single TargetElevationRatio; // 0x2C
+		::System::Single CameraYOffset; // 0x30
+		::System::Single CameraFov; // 0x34
+		::System::Single FollowPositionRatio; // 0x38
+		::System::Single AvaiableFanAngle; // 0x3C
+		::System::Single AvatarBackRotateAngle; // 0x40
+		::System::Single ViewDistance; // 0x44
+		::System::Single MaxElevationRatio; // 0x48
+		::System::Single ExitTime; // 0x4C
 
 		::System::Void _ctor()
 		{
@@ -50,14 +50,14 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCAMERASTORY_INTERNALFROMFLX_OFFSET))(this, node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCAMERASTORY_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCAMERASTORY_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCAMERASTORY_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCAMERASTORY_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 	};
 }

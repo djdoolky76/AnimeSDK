@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class CJIEIHEDMME;
+class EHKAKHCIPKA;
 
-#define MOLEMOLE_UIACTIVITYCOMMONBIGREWARDPOPWINDOWCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0CEF70)
+#define MOLEMOLE_UIACTIVITYCOMMONBIGREWARDPOPWINDOWCONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C51DFB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityCommonBigRewardPopWindowController_PanelData_TypeDefinitionIndex = 39518;
+	inline static constexpr unsigned int UIActivityCommonBigRewardPopWindowController_PanelData_TypeDefinitionIndex = 87867;
 
 	class UIActivityCommonBigRewardPopWindowController_PanelData : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::CJIEIHEDMME* ActivityData; // 0x28
+		::EHKAKHCIPKA* ActivityData; // 0x28
 
 		::System::Void _ctor()
 		{

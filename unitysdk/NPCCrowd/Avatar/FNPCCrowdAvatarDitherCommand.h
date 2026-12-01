@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int FNPCCrowdAvatarDitherCommand_TypeDefinitionIndex = 90943;
+	inline static constexpr unsigned int FNPCCrowdAvatarDitherCommand_TypeDefinitionIndex = 90413;
 
 	struct alignas(4) FNPCCrowdAvatarDitherCommand
 	{

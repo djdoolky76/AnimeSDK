@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int INativeElementAllocator_1_TypeDefinitionIndex = 9110;
+	inline static constexpr unsigned int INativeElementAllocator_1_TypeDefinitionIndex = 9051;
 
 	template <typename T>
 	class INativeElementAllocator_1

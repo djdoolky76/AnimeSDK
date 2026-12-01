@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/CompressionType.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define LYRASECTOR_LYRAASSETDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E1552F0)
+#define LYRASECTOR_LYRAASSETDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6BFF30)
 
 namespace LyraSector
 {
-	inline static constexpr unsigned int LyraAssetData_TypeDefinitionIndex = 26812;
+	inline static constexpr unsigned int LyraAssetData_TypeDefinitionIndex = 27819;
 
 	class LyraAssetData : public ::UnityEngine::ScriptableObject
 	{

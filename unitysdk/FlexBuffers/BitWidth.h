@@ -3,7 +3,7 @@
 
 namespace FlexBuffers
 {
-	inline static constexpr unsigned int BitWidth_TypeDefinitionIndex = 6747;
+	inline static constexpr unsigned int BitWidth_TypeDefinitionIndex = 6750;
 
 	enum class BitWidth : ::System::Byte
 	{

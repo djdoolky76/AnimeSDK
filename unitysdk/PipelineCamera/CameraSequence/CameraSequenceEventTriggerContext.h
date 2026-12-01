@@ -6,7 +6,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceEventTriggerContext_TypeDefinitionIndex = 36487;
+	inline static constexpr unsigned int CameraSequenceEventTriggerContext_TypeDefinitionIndex = 37405;
 
 	struct alignas(4) CameraSequenceEventTriggerContext
 	{

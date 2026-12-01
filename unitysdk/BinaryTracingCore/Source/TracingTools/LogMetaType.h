@@ -3,7 +3,7 @@
 
 namespace BinaryTracingCore::Source::TracingTools
 {
-	inline static constexpr unsigned int LogMetaType_TypeDefinitionIndex = 34137;
+	inline static constexpr unsigned int LogMetaType_TypeDefinitionIndex = 35045;
 
 	enum class LogMetaType : ::System::Int32
 	{

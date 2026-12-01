@@ -6,12 +6,12 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelAchievementsResult; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_HOYOCHANNELGAMEPLAYSERVICES___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4EF3A0)
-#define MIHOYO_SDK_HOYOCHANNELGAMEPLAYSERVICES___C__DISPLAYCLASS12_0__ONACHIEVEMENTSCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x1F4EF3B0)
+#define MIHOYO_SDK_HOYOCHANNELGAMEPLAYSERVICES___C__DISPLAYCLASS12_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20BD2F50)
+#define MIHOYO_SDK_HOYOCHANNELGAMEPLAYSERVICES___C__DISPLAYCLASS12_0__ONACHIEVEMENTSCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x20BD2F60)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelGameplayServices___c__DisplayClass12_0_TypeDefinitionIndex = 35534;
+	inline static constexpr unsigned int HoYoChannelGameplayServices___c__DisplayClass12_0_TypeDefinitionIndex = 36443;
 
 	class HoYoChannelGameplayServices___c__DisplayClass12_0 : public ::System::Object
 	{

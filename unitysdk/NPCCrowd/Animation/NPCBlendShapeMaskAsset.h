@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_ANIMATION_NPCBLENDSHAPEMASKASSET__CTOR_OFFSET UNITYSDK_OFFSET(0xED66DD0)
+#define NPCCROWD_ANIMATION_NPCBLENDSHAPEMASKASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1367BBD0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCBlendShapeMaskAsset_TypeDefinitionIndex = 74003;
+	inline static constexpr unsigned int NPCBlendShapeMaskAsset_TypeDefinitionIndex = 43443;
 
 	class NPCBlendShapeMaskAsset : public ::Foundation::MihoyoSerializedScriptableObject
 	{

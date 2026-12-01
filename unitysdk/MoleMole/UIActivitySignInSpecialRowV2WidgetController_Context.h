@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIACTIVITYSIGNINSPECIALROWV2WIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A214020)
+#define MOLEMOLE_UIACTIVITYSIGNINSPECIALROWV2WIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5FEE70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivitySignInSpecialRowV2WidgetController_Context_TypeDefinitionIndex = 38953;
+	inline static constexpr unsigned int UIActivitySignInSpecialRowV2WidgetController_Context_TypeDefinitionIndex = 94030;
 
 	class UIActivitySignInSpecialRowV2WidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

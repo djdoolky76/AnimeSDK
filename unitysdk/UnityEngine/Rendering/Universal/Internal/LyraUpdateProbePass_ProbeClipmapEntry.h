@@ -6,7 +6,7 @@
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int LyraUpdateProbePass_ProbeClipmapEntry_TypeDefinitionIndex = 26785;
+	inline static constexpr unsigned int LyraUpdateProbePass_ProbeClipmapEntry_TypeDefinitionIndex = 28069;
 
 	struct alignas(4) LyraUpdateProbePass_ProbeClipmapEntry
 	{

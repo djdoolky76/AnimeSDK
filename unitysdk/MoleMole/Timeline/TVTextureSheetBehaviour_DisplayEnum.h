@@ -3,7 +3,7 @@
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int TVTextureSheetBehaviour_DisplayEnum_TypeDefinitionIndex = 48726;
+	inline static constexpr unsigned int TVTextureSheetBehaviour_DisplayEnum_TypeDefinitionIndex = 39255;
 
 	enum class TVTextureSheetBehaviour_DisplayEnum : ::System::Int32
 	{

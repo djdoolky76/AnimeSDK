@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapNREHarness_RendererVisibilityRecord_TypeDefinitionIndex = 26862;
+	inline static constexpr unsigned int NapNREHarness_RendererVisibilityRecord_TypeDefinitionIndex = 28207;
 
 	struct alignas(4) NapNREHarness_RendererVisibilityRecord
 	{

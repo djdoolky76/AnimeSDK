@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::Framework
 {
-	inline static constexpr unsigned int ISubTasksContainer_TypeDefinitionIndex = 30051;
+	inline static constexpr unsigned int ISubTasksContainer_TypeDefinitionIndex = 30968;
 
 	class ISubTasksContainer
 	{

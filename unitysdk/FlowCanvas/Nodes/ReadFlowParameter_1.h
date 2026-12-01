@@ -4,7 +4,7 @@
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ReadFlowParameter_1_TypeDefinitionIndex = 30583;
+	inline static constexpr unsigned int ReadFlowParameter_1_TypeDefinitionIndex = 31604;
 
 	template <typename T>
 	class ReadFlowParameter_1 : public ::FlowCanvas::Nodes::FlowControlNode

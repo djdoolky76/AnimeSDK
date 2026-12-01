@@ -6,7 +6,7 @@ namespace Foundation::DataStructures { template <typename T> class HashSet_1; }
 
 namespace Foundation::DataStructures
 {
-	inline static constexpr unsigned int HashSet_1_Enumerator_TypeDefinitionIndex = 8592;
+	inline static constexpr unsigned int HashSet_1_Enumerator_TypeDefinitionIndex = 8229;
 
 	template <typename T>
 	struct alignas(8) HashSet_1_Enumerator

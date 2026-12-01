@@ -5,12 +5,12 @@
 namespace MoleMole { class UIDataFixNodeWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS52_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1AFEA940)
-#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS52_0__PLAYANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1AFEA950)
+#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS52_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D36E050)
+#define MOLEMOLE_UIDATAFIXNODEWIDGETCONTROLLER___C__DISPLAYCLASS52_0__PLAYANIM_B__0_OFFSET UNITYSDK_OFFSET(0x1D36E060)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDataFixNodeWidgetController___c__DisplayClass52_0_TypeDefinitionIndex = 47374;
+	inline static constexpr unsigned int UIDataFixNodeWidgetController___c__DisplayClass52_0_TypeDefinitionIndex = 77915;
 
 	class UIDataFixNodeWidgetController___c__DisplayClass52_0 : public ::System::Object
 	{

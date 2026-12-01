@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int CharacterAimSlowdown_TypeDefinitionIndex = 53567;
+	inline static constexpr unsigned int CharacterAimSlowdown_TypeDefinitionIndex = 48366;
 
 	struct alignas(8) CharacterAimSlowdown
 	{

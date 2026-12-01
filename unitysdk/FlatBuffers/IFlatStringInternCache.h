@@ -3,7 +3,7 @@
 
 namespace FlatBuffers
 {
-	inline static constexpr unsigned int IFlatStringInternCache_TypeDefinitionIndex = 6734;
+	inline static constexpr unsigned int IFlatStringInternCache_TypeDefinitionIndex = 6737;
 
 	class IFlatStringInternCache
 	{

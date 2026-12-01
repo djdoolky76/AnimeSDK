@@ -7,7 +7,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace ParadoxNotion::Services
 {
-	inline static constexpr unsigned int Threader___c__DisplayClass13_0_3_TypeDefinitionIndex = 29289;
+	inline static constexpr unsigned int Threader___c__DisplayClass13_0_3_TypeDefinitionIndex = 30345;
 
 	template <typename T1, typename T2, typename T3>
 	class Threader___c__DisplayClass13_0_3 : public ::System::Object

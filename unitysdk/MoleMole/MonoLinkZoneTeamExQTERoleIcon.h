@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/AssetRequestHandle.h"
-#include "unitysdk/GKJHGODMNHE.h"
+#include "unitysdk/LPDICNKDECA.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
-#include "unitysdk/GKAMNEHCNLP.h"
+#include "unitysdk/GAELIHBNOPM.h"
 
 namespace MoleMole::Config { class LinkZoneTeamExQTEAvatarSlotInfo; }
 namespace System { class String; }
@@ -12,34 +12,34 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Texture2D; }
 
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_BLJNFECIBLH_OFFSET UNITYSDK_OFFSET(0x12B71600)
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_CNHBDOMKKDE_OFFSET UNITYSDK_OFFSET(0x12B71BC0)
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_EALHIINGLFG_OFFSET UNITYSDK_OFFSET(0x12B714A0)
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_GBMOGIHOEAL_OFFSET UNITYSDK_OFFSET(0x12B72070)
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_JMPNKFCKKFG_OFFSET UNITYSDK_OFFSET(0x12B71B60)
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_LMECAGKHDGE_OFFSET UNITYSDK_OFFSET(0x12B71C70)
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_LOFMNKAMILC_OFFSET UNITYSDK_OFFSET(0x12B71000)
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x12B71150)
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_ONENABLE_OFFSET UNITYSDK_OFFSET(0x12B70F40)
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON__CCTOR_OFFSET UNITYSDK_OFFSET(0x12B71460)
-#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON__CTOR_OFFSET UNITYSDK_OFFSET(0x12B71390)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_EJNOCDLGEII_OFFSET UNITYSDK_OFFSET(0x14F2A440)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_IDGLNGIHEIE_OFFSET UNITYSDK_OFFSET(0x14F298D0)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_LOCJEHCKIPF_OFFSET UNITYSDK_OFFSET(0x14F2A230)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_NHLLHOPABJA_OFFSET UNITYSDK_OFFSET(0x14F29530)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_NPIOIHKLHFI_OFFSET UNITYSDK_OFFSET(0x14F29E30)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_OGBIOAILLCO_OFFSET UNITYSDK_OFFSET(0x14F29090)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x14F291E0)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_ONENABLE_OFFSET UNITYSDK_OFFSET(0x14F28FD0)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_PJPMNEMEHCJ_OFFSET UNITYSDK_OFFSET(0x14F2A390)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON__CCTOR_OFFSET UNITYSDK_OFFSET(0x14F294F0)
+#define MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON__CTOR_OFFSET UNITYSDK_OFFSET(0x14F29420)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoLinkZoneTeamExQTERoleIcon_TypeDefinitionIndex = 44166;
+	inline static constexpr unsigned int MonoLinkZoneTeamExQTERoleIcon_TypeDefinitionIndex = 56371;
 
 	class MonoLinkZoneTeamExQTERoleIcon : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Int32* StaticGet_CFCPGMEEJDI()
+		static ::System::Int32* StaticGet_HELNHNBIEEA()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoLinkZoneTeamExQTERoleIcon_TypeDefinitionIndex)->GetStaticField(0x122E0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(MonoLinkZoneTeamExQTERoleIcon_TypeDefinitionIndex)->GetStaticField(0x12F30);
 		}
 		::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* RoleIconPsRenders; // 0x18
-		::GKJHGODMNHE TeamExQTEType; // 0x20
+		::LPDICNKDECA TeamExQTEType; // 0x20
 		::System::Byte _padding0[0x4];
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Texture2D*>* HCCPCHAFHEH; // 0x28
-		::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>* HIKDOHBGHFL; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Texture2D*>* BDDOPMPHCAG; // 0x28
+		::System::Collections::Generic::List_1<::Foundation::AssetRequestHandle>* OIGEJODBCCE; // 0x30
 
 		::System::Void _ctor()
 		{
@@ -61,39 +61,39 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_ONDESTROY_OFFSET))(this);
 		}
 
-		::System::Void EALHIINGLFG(::System::Collections::Generic::List_1<::GKAMNEHCNLP>* KKGGMCEOELP)
+		::System::Void NHLLHOPABJA()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::GKAMNEHCNLP>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_EALHIINGLFG_OFFSET))(this, KKGGMCEOELP);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_NHLLHOPABJA_OFFSET))(this);
 		}
 
-		::System::Void JMPNKFCKKFG()
+		::System::Void IDGLNGIHEIE(::UnityEngine::Renderer* LMGCMELBBOF, ::System::String* DJMLEPOOMFA, ::System::Int32 OALDPIAPJDD, ::System::Int32 NAOOJMBJMCH, ::System::Int32 PKLLJJCNPHE)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_JMPNKFCKKFG_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Renderer*, ::System::String*, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_IDGLNGIHEIE_OFFSET))(this, LMGCMELBBOF, DJMLEPOOMFA, OALDPIAPJDD, NAOOJMBJMCH, PKLLJJCNPHE);
 		}
 
-		::System::Void LOFMNKAMILC()
+		::System::Void LOCJEHCKIPF(::System::Collections::Generic::List_1<::GAELIHBNOPM>* AGPEEKIACJG)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_LOFMNKAMILC_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::GAELIHBNOPM>*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_LOCJEHCKIPF_OFFSET))(this, AGPEEKIACJG);
 		}
 
-		::System::Void BLJNFECIBLH(::UnityEngine::Renderer* LAEMJKCIKDI, ::System::String* FHPEOMCOMNN, ::System::Int32 PFLKNLADAOI, ::System::Int32 PKMFBJMJCOO, ::System::Int32 CJPLACFCFBP)
+		::System::Void PJPMNEMEHCJ()
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Renderer*, ::System::String*, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_BLJNFECIBLH_OFFSET))(this, LAEMJKCIKDI, FHPEOMCOMNN, PFLKNLADAOI, PKMFBJMJCOO, CJPLACFCFBP);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_PJPMNEMEHCJ_OFFSET))(this);
 		}
 
-		::System::Void GBMOGIHOEAL()
+		::MoleMole::Config::LinkZoneTeamExQTEAvatarSlotInfo* NPIOIHKLHFI(::System::Int32 NAOOJMBJMCH, ::System::Int32 PKLLJJCNPHE, ::System::Int32 IMABEPIIOFM)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_GBMOGIHOEAL_OFFSET))(this);
+			return ((::MoleMole::Config::LinkZoneTeamExQTEAvatarSlotInfo*(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_NPIOIHKLHFI_OFFSET))(this, NAOOJMBJMCH, PKLLJJCNPHE, IMABEPIIOFM);
 		}
 
-		::System::Void CNHBDOMKKDE()
+		::System::Void EJNOCDLGEII()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_CNHBDOMKKDE_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_EJNOCDLGEII_OFFSET))(this);
 		}
 
-		::MoleMole::Config::LinkZoneTeamExQTEAvatarSlotInfo* LMECAGKHDGE(::System::Int32 PKMFBJMJCOO, ::System::Int32 CJPLACFCFBP, ::System::Int32 ECAFPALMHLI)
+		::System::Void OGBIOAILLCO()
 		{
-			return ((::MoleMole::Config::LinkZoneTeamExQTEAvatarSlotInfo*(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_LMECAGKHDGE_OFFSET))(this, PKMFBJMJCOO, CJPLACFCFBP, ECAFPALMHLI);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOLINKZONETEAMEXQTEROLEICON_OGBIOAILLCO_OFFSET))(this);
 		}
 	};
 }

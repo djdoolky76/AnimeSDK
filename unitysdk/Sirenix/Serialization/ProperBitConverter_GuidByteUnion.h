@@ -5,7 +5,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int ProperBitConverter_GuidByteUnion_TypeDefinitionIndex = 7537;
+	inline static constexpr unsigned int ProperBitConverter_GuidByteUnion_TypeDefinitionIndex = 7542;
 
 	struct alignas(4) ProperBitConverter_GuidByteUnion
 	{

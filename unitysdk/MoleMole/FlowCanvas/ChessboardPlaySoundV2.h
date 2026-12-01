@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDPLAYSOUNDV2_INVOKE_OFFSET UNITYSDK_OFFSET(0x1B4A7760)
-#define MOLEMOLE_FLOWCANVAS_CHESSBOARDPLAYSOUNDV2__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4A78D0)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDPLAYSOUNDV2_INVOKE_OFFSET UNITYSDK_OFFSET(0x1DD1BB80)
+#define MOLEMOLE_FLOWCANVAS_CHESSBOARDPLAYSOUNDV2__CTOR_OFFSET UNITYSDK_OFFSET(0x1DD1BCF0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessboardPlaySoundV2_TypeDefinitionIndex = 79174;
+	inline static constexpr unsigned int ChessboardPlaySoundV2_TypeDefinitionIndex = 92200;
 
 	class ChessboardPlaySoundV2
 	{

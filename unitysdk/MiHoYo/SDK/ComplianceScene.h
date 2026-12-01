@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_COMPLIANCESCENE__CTOR_OFFSET UNITYSDK_OFFSET(0x1D321250)
+#define MIHOYO_SDK_COMPLIANCESCENE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E99A390)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ComplianceScene_TypeDefinitionIndex = 19154;
+	inline static constexpr unsigned int ComplianceScene_TypeDefinitionIndex = 19728;
 
 	class ComplianceScene : public ::System::Object
 	{

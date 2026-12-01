@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_CONFIG_CONFIGFLOWERSHOPACTIVITYSCRIPTABLEOBJECT_FLOWERCHANGEEFFECTDICENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1929EB20)
+#define MOLEMOLE_CONFIG_CONFIGFLOWERSHOPACTIVITYSCRIPTABLEOBJECT_FLOWERCHANGEEFFECTDICENTRY__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC9E4C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigFlowerShopActivityScriptableObject_FlowerChangeEffectDicEntry_TypeDefinitionIndex = 83942;
+	inline static constexpr unsigned int ConfigFlowerShopActivityScriptableObject_FlowerChangeEffectDicEntry_TypeDefinitionIndex = 75415;
 
 	class ConfigFlowerShopActivityScriptableObject_FlowerChangeEffectDicEntry
 	{

@@ -6,7 +6,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ScreenEffectValue_1_TypeDefinitionIndex = 72142;
+	inline static constexpr unsigned int ScreenEffectValue_1_TypeDefinitionIndex = 54846;
 
 	template <typename T>
 	class ScreenEffectValue_1 : public ::System::Object

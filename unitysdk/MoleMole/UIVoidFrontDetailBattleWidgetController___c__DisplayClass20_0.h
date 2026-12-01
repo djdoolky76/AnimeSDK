@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class IJMLAAFMCCG_BFGABGAICCF;
+class OBKCJEMPKHO_GIPANIEBLHO;
 namespace MoleMole { class UIVoidFrontDetailBattleWidgetController; }
 
-#define MOLEMOLE_UIVOIDFRONTDETAILBATTLEWIDGETCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170AFDF0)
-#define MOLEMOLE_UIVOIDFRONTDETAILBATTLEWIDGETCONTROLLER___C__DISPLAYCLASS20_0__ONCLICKITEM_B__0_OFFSET UNITYSDK_OFFSET(0x170B00B0)
+#define MOLEMOLE_UIVOIDFRONTDETAILBATTLEWIDGETCONTROLLER___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19370FE0)
+#define MOLEMOLE_UIVOIDFRONTDETAILBATTLEWIDGETCONTROLLER___C__DISPLAYCLASS20_0__ONCLICKITEM_B__0_OFFSET UNITYSDK_OFFSET(0x19371370)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIVoidFrontDetailBattleWidgetController___c__DisplayClass20_0_TypeDefinitionIndex = 41197;
+	inline static constexpr unsigned int UIVoidFrontDetailBattleWidgetController___c__DisplayClass20_0_TypeDefinitionIndex = 64349;
 
 	class UIVoidFrontDetailBattleWidgetController___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
-		::IJMLAAFMCCG_BFGABGAICCF* data; // 0x10
-		::MoleMole::UIVoidFrontDetailBattleWidgetController* __4__this; // 0x18
+		::MoleMole::UIVoidFrontDetailBattleWidgetController* __4__this; // 0x10
+		::OBKCJEMPKHO_GIPANIEBLHO* data; // 0x18
 
 		::System::Void _ctor()
 		{

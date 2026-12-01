@@ -4,7 +4,7 @@
 
 namespace UnityEngine { class RectTransform; }
 
-inline static constexpr unsigned int GridLayoutGroupV2_Placement_TypeDefinitionIndex = 49541;
+inline static constexpr unsigned int GridLayoutGroupV2_Placement_TypeDefinitionIndex = 40769;
 
 struct alignas(8) GridLayoutGroupV2_Placement
 {

@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace PipelineCamera::Detail
 {
-	inline static constexpr unsigned int CameraModuleTracker_2_TypeDefinitionIndex = 36697;
+	inline static constexpr unsigned int CameraModuleTracker_2_TypeDefinitionIndex = 37615;
 
 	template <typename T1, typename T2>
 	class CameraModuleTracker_2 : public ::System::Object

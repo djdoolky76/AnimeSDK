@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_TIMELINE_ZNET_ZNETABILITYSCRIPTGROUPTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1A0B9790)
+#define MOLEMOLE_TIMELINE_ZNET_ZNETABILITYSCRIPTGROUPTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1C507BA0)
 
 namespace MoleMole::Timeline::ZNet
 {
-	inline static constexpr unsigned int ZNetAbilityScriptGroupTrack_TypeDefinitionIndex = 53805;
+	inline static constexpr unsigned int ZNetAbilityScriptGroupTrack_TypeDefinitionIndex = 51587;
 
 	class ZNetAbilityScriptGroupTrack : public ::MoleMole::Timeline::ZNet::ZNetGroupTrack
 	{

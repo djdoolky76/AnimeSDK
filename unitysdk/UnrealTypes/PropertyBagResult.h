@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int PropertyBagResult_TypeDefinitionIndex = 27842;
+	inline static constexpr unsigned int PropertyBagResult_TypeDefinitionIndex = 28738;
 
 	enum class PropertyBagResult : ::System::Byte
 	{

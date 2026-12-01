@@ -15,38 +15,38 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x1622AE50)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1622B000)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE_START_OFFSET UNITYSDK_OFFSET(0x1622B290)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1622D110)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1622D2F0)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE__REGISTERPORTS_B__3_0_OFFSET UNITYSDK_OFFSET(0x1622D430)
-#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE___BASE_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x1622D460)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x1341C6A0)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1341C850)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE_START_OFFSET UNITYSDK_OFFSET(0x1341CAE0)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1341EA10)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1341EBF0)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE__REGISTERPORTS_B__3_0_OFFSET UNITYSDK_OFFSET(0x1341ED30)
+#define MOLEMOLE_FLOWCANVAS_HACKERGAMEDELAYEDLASERNODE___BASE_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x1341ED60)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int HackerGameDelayedLaserNode_TypeDefinitionIndex = 56311;
+	inline static constexpr unsigned int HackerGameDelayedLaserNode_TypeDefinitionIndex = 56790;
 
 	class HackerGameDelayedLaserNode : public ::MoleMole::FlowCanvas::ChessboardFlowNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::MoleMole::HollowChessboard::HollowCell>* triggerPoint; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::String*>* laserParticleKey; // 0xB0
-		::FlowCanvas::FlowInput* start; // 0xB8
-		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::System::Single>*>* laserPerformSequence; // 0xC0
-		::FlowCanvas::ValueInput_1<::MoleMole::HackerGameBaseDamage*>* damage; // 0xC8
-		::FlowCanvas::ValueInput_1<::System::Single>* damageDuration; // 0xD0
-		::System::Collections::Generic::List_1<::MoleMole::FlowCanvas::DelayedLaser*>* Data; // 0xD8
-		::FlowCanvas::ValueInput_1<::MoleMole::ChessEntityCollection*>* chessEntityCollection; // 0xE0
-		::FlowCanvas::ValueInput_1<::System::String*>* alertTextureKey; // 0xE8
-		::System::Collections::Generic::Dictionary_2<::MoleMole::HollowChessboard::HollowCell, ::MoleMole::HollowChessboard::HollowEntity*>* PerformCache; // 0xF0
-		::FlowCanvas::ValueInput_1<::System::Single>* alertDuration; // 0xF8
-		::FlowCanvas::ValueInput_1<::System::Single>* damageDelay; // 0x100
-		::FlowCanvas::ValueInput_1<::MoleMole::ChessEntityCollection*>* playerEntityCollection; // 0x108
-		::FlowCanvas::ValueInput_1<::System::Int32>* laserWidthExtend; // 0x110
-		::FlowCanvas::ValueInput_1<::System::Int32>* screenIndex; // 0x118
-		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>*>* boundList; // 0x120
-		::FlowCanvas::FlowOutput* output; // 0x128
+		::FlowCanvas::ValueInput_1<::MoleMole::ChessEntityCollection*>* chessEntityCollection; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::System::Single>*>* laserPerformSequence; // 0xB0
+		::FlowCanvas::ValueInput_1<::System::String*>* laserParticleKey; // 0xB8
+		::FlowCanvas::FlowInput* start; // 0xC0
+		::System::Collections::Generic::Dictionary_2<::MoleMole::HollowChessboard::HollowCell, ::MoleMole::HollowChessboard::HollowEntity*>* PerformCache; // 0xC8
+		::FlowCanvas::FlowOutput* output; // 0xD0
+		::FlowCanvas::ValueInput_1<::MoleMole::HackerGameBaseDamage*>* damage; // 0xD8
+		::FlowCanvas::ValueInput_1<::System::String*>* alertTextureKey; // 0xE0
+		::FlowCanvas::ValueInput_1<::System::Single>* alertDuration; // 0xE8
+		::FlowCanvas::ValueInput_1<::MoleMole::ChessEntityCollection*>* playerEntityCollection; // 0xF0
+		::FlowCanvas::ValueInput_1<::System::Single>* damageDuration; // 0xF8
+		::FlowCanvas::ValueInput_1<::System::Collections::Generic::List_1<::MoleMole::HollowChessboard::HollowCell>*>* boundList; // 0x100
+		::FlowCanvas::ValueInput_1<::System::Single>* damageDelay; // 0x108
+		::System::Collections::Generic::List_1<::MoleMole::FlowCanvas::DelayedLaser*>* Data; // 0x110
+		::FlowCanvas::ValueInput_1<::MoleMole::HollowChessboard::HollowCell>* triggerPoint; // 0x118
+		::FlowCanvas::ValueInput_1<::System::Int32>* screenIndex; // 0x120
+		::FlowCanvas::ValueInput_1<::System::Int32>* laserWidthExtend; // 0x128
 
 		::System::Void _ctor()
 		{

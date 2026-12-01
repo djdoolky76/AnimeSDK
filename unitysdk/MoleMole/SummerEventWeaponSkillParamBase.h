@@ -8,11 +8,11 @@
 namespace MoleMole::Config { class ConfigSoundActionGeneral; }
 namespace System { class String; }
 
-#define MOLEMOLE_SUMMEREVENTWEAPONSKILLPARAMBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x13F14D00)
+#define MOLEMOLE_SUMMEREVENTWEAPONSKILLPARAMBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C478E10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SummerEventWeaponSkillParamBase_TypeDefinitionIndex = 53067;
+	inline static constexpr unsigned int SummerEventWeaponSkillParamBase_TypeDefinitionIndex = 80090;
 
 	class SummerEventWeaponSkillParamBase : public ::System::Object
 	{
@@ -21,11 +21,11 @@ namespace MoleMole
 		::System::String* SkillInterruptedEventName; // 0x18
 		::Foundation::AssetPath SkillOverrideCrosshairPath; // 0x20
 		::MoleMole::Config::ConfigSoundActionGeneral* skillEndSoundAction; // 0x30
-		::System::Single duration; // 0x38
-		::System::Boolean changeWeaponSkill; // 0x3C
+		::UnityEngine::Vector2 crossHairBoxRayParam; // 0x38
+		::System::Boolean changeWeaponSkill; // 0x40
 		::System::Byte _padding0[0x3];
-		::System::Single OverrideSkillCrosshairRaycastRadius; // 0x40
-		::UnityEngine::Vector2 crossHairBoxRayParam; // 0x44
+		::System::Single duration; // 0x44
+		::System::Single OverrideSkillCrosshairRaycastRadius; // 0x48
 		::MoleMole::SummerWeaponConfig_CrossHairRayShape crossHairRayShape; // 0x4C
 
 		::System::Void _ctor()

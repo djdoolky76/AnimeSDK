@@ -4,7 +4,7 @@
 
 namespace QWER
 {
-	inline static constexpr unsigned int CVector_1_TypeDefinitionIndex = 9134;
+	inline static constexpr unsigned int CVector_1_TypeDefinitionIndex = 9158;
 
 	template <typename T>
 	class CVector_1 : public ::System::Object

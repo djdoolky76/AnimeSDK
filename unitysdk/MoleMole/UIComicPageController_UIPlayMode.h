@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIComicPageController_UIPlayMode_TypeDefinitionIndex = 84213;
+	inline static constexpr unsigned int UIComicPageController_UIPlayMode_TypeDefinitionIndex = 72466;
 
 	enum class UIComicPageController_UIPlayMode : ::System::Byte
 	{

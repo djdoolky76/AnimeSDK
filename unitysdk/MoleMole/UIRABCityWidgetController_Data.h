@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIRABCITYWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x147F3590)
+#define MOLEMOLE_UIRABCITYWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1820B7D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABCityWidgetController_Data_TypeDefinitionIndex = 53739;
+	inline static constexpr unsigned int UIRABCityWidgetController_Data_TypeDefinitionIndex = 47300;
 
 	class UIRABCityWidgetController_Data : public ::System::Object
 	{
 	public:
-		::System::Int32 MissionId; // 0x10
-		::System::Int32 ChallengeId; // 0x14
+		::System::Int32 ChallengeId; // 0x10
+		::System::Int32 MissionId; // 0x14
 
 		::System::Void _ctor()
 		{

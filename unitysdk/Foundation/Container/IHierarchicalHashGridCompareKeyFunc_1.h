@@ -3,7 +3,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int IHierarchicalHashGridCompareKeyFunc_1_TypeDefinitionIndex = 9084;
+	inline static constexpr unsigned int IHierarchicalHashGridCompareKeyFunc_1_TypeDefinitionIndex = 8840;
 
 	template <typename T>
 	class IHierarchicalHashGridCompareKeyFunc_1

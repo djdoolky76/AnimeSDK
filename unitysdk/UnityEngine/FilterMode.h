@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int FilterMode_TypeDefinitionIndex = 5239;
+	inline static constexpr unsigned int FilterMode_TypeDefinitionIndex = 5240;
 
 	enum class FilterMode : ::System::Int32
 	{

@@ -6,12 +6,12 @@ namespace MoleMole { class UIRecycleSmartSetDialogPopWindowController; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIRECYCLESMARTSETDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14CC1B10)
-#define MOLEMOLE_UIRECYCLESMARTSETDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS40_0__ONOKBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x14CC1B20)
+#define MOLEMOLE_UIRECYCLESMARTSETDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1581A3A0)
+#define MOLEMOLE_UIRECYCLESMARTSETDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS40_0__ONOKBTNCLICK_B__0_OFFSET UNITYSDK_OFFSET(0x1581A3B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRecycleSmartSetDialogPopWindowController___c__DisplayClass40_0_TypeDefinitionIndex = 55126;
+	inline static constexpr unsigned int UIRecycleSmartSetDialogPopWindowController___c__DisplayClass40_0_TypeDefinitionIndex = 76934;
 
 	class UIRecycleSmartSetDialogPopWindowController___c__DisplayClass40_0 : public ::System::Object
 	{

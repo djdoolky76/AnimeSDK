@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class BDNDEKNMBOH;
-class LPGNKALPGAF;
+class AKLGHPMENAL;
+class MOCIEOOKKLD;
 
-#define MOLEMOLE_UIZENKOVRESULTPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x170D8F50)
+#define MOLEMOLE_UIZENKOVRESULTPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193A5AB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovResultPopWindowController_Context_TypeDefinitionIndex = 40679;
+	inline static constexpr unsigned int UIZenkovResultPopWindowController_Context_TypeDefinitionIndex = 46088;
 
 	class UIZenkovResultPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::LPGNKALPGAF* DirectNotify; // 0x28
-		::BDNDEKNMBOH* GameContext; // 0x30
+		::MOCIEOOKKLD* GameContext; // 0x28
+		::AKLGHPMENAL* DirectNotify; // 0x30
 
 		::System::Void _ctor()
 		{

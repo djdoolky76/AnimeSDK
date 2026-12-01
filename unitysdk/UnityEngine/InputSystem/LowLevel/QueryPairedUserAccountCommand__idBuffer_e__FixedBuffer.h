@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::LowLevel
 {
-	inline static constexpr unsigned int QueryPairedUserAccountCommand__idBuffer_e__FixedBuffer_TypeDefinitionIndex = 31932;
+	inline static constexpr unsigned int QueryPairedUserAccountCommand__idBuffer_e__FixedBuffer_TypeDefinitionIndex = 32840;
 
 	struct alignas(4) QueryPairedUserAccountCommand__idBuffer_e__FixedBuffer
 	{

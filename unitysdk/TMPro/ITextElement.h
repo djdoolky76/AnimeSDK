@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int ITextElement_TypeDefinitionIndex = 37867;
+	inline static constexpr unsigned int ITextElement_TypeDefinitionIndex = 38785;
 
 	class ITextElement
 	{

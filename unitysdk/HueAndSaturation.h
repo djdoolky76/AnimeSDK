@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int HueAndSaturation_TypeDefinitionIndex = 40502;
+inline static constexpr unsigned int HueAndSaturation_TypeDefinitionIndex = 74087;
 
 struct alignas(4) HueAndSaturation
 {

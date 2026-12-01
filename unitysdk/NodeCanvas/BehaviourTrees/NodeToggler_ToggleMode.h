@@ -3,12 +3,12 @@
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int NodeToggler_ToggleMode_TypeDefinitionIndex = 29233;
+	inline static constexpr unsigned int NodeToggler_ToggleMode_TypeDefinitionIndex = 30058;
 
 	enum class NodeToggler_ToggleMode : ::System::Int32
 	{
-		Toggle = 2,
 		Enable = 0,
 		Disable = 1,
+		Toggle = 2,
 	};
 }

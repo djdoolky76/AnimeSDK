@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/InputSystem/XR/XRHMD.h"
 
-#define UNITY_XR_GOOGLEVR_DAYDREAMHMD__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFE4A90)
+#define UNITY_XR_GOOGLEVR_DAYDREAMHMD__CTOR_OFFSET UNITYSDK_OFFSET(0x2065CDA0)
 
 namespace Unity::XR::GoogleVr
 {
-	inline static constexpr unsigned int DaydreamHMD_TypeDefinitionIndex = 31585;
+	inline static constexpr unsigned int DaydreamHMD_TypeDefinitionIndex = 32493;
 
 	class DaydreamHMD : public ::UnityEngine::InputSystem::XR::XRHMD
 	{

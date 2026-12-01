@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int JsonToken_TypeDefinitionIndex = 7025;
+	inline static constexpr unsigned int JsonToken_TypeDefinitionIndex = 7030;
 
 	enum class JsonToken : ::System::Int32
 	{

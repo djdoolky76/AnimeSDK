@@ -5,24 +5,24 @@
 namespace Dest::Math { class ConvexHull1_SortedVertex; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define DEST_MATH_CONVEXHULL1___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE582D0)
-#define DEST_MATH_CONVEXHULL1___C__CREATE_B__1_0_OFFSET UNITYSDK_OFFSET(0x1FE58320)
-#define DEST_MATH_CONVEXHULL1___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE58310)
+#define DEST_MATH_CONVEXHULL1___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x215C1EA0)
+#define DEST_MATH_CONVEXHULL1___C__CREATE_B__1_0_OFFSET UNITYSDK_OFFSET(0x215C1EF0)
+#define DEST_MATH_CONVEXHULL1___C__CTOR_OFFSET UNITYSDK_OFFSET(0x215C1EE0)
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int ConvexHull1___c_TypeDefinitionIndex = 34901;
+	inline static constexpr unsigned int ConvexHull1___c_TypeDefinitionIndex = 35809;
 
 	class ConvexHull1___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__1_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ConvexHull1___c_TypeDefinitionIndex)->GetStaticField(0x2A740);
+			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(ConvexHull1___c_TypeDefinitionIndex)->GetStaticField(0x2BB30);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ConvexHull1___c_TypeDefinitionIndex)->GetStaticField(0x2A748);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ConvexHull1___c_TypeDefinitionIndex)->GetStaticField(0x2BB38);
 		}
 
 		static ::System::Void _cctor()

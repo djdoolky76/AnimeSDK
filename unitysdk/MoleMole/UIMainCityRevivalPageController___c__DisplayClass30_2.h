@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS30_2__CTOR_OFFSET UNITYSDK_OFFSET(0x196195B0)
-#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS30_2__REFRESHMATERIALPROGRESSVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x196195C0)
+#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS30_2__CTOR_OFFSET UNITYSDK_OFFSET(0x1C76E9C0)
+#define MOLEMOLE_UIMAINCITYREVIVALPAGECONTROLLER___C__DISPLAYCLASS30_2__REFRESHMATERIALPROGRESSVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x1C76E9D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityRevivalPageController___c__DisplayClass30_2_TypeDefinitionIndex = 77941;
+	inline static constexpr unsigned int UIMainCityRevivalPageController___c__DisplayClass30_2_TypeDefinitionIndex = 60943;
 
 	template <typename T1, typename T2>
 	class UIMainCityRevivalPageController___c__DisplayClass30_2 : public ::System::Object

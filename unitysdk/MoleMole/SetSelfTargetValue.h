@@ -8,35 +8,35 @@
 #include "unitysdk/MoleMole/TargetValueType.h"
 #include "unitysdk/MoleMole/GameplayTag.h"
 
-class HAFLGNENJDI;
+class FHDIMDAKGBK;
 namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole::Battle { class Entity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_SETSELFTARGETVALUE_COLLECTTARGETENTITYTAGS_OFFSET UNITYSDK_OFFSET(0x146ABF70)
-#define MOLEMOLE_SETSELFTARGETVALUE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x146AB740)
-#define MOLEMOLE_SETSELFTARGETVALUE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x146AB900)
-#define MOLEMOLE_SETSELFTARGETVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x146AC1E0)
-#define MOLEMOLE_SETSELFTARGETVALUE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x146AC380)
-#define MOLEMOLE_SETSELFTARGETVALUE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x146AC410)
+#define MOLEMOLE_SETSELFTARGETVALUE_COLLECTTARGETENTITYTAGS_OFFSET UNITYSDK_OFFSET(0x1C4D9680)
+#define MOLEMOLE_SETSELFTARGETVALUE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1C4D8E60)
+#define MOLEMOLE_SETSELFTARGETVALUE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1C4D9020)
+#define MOLEMOLE_SETSELFTARGETVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4D9900)
+#define MOLEMOLE_SETSELFTARGETVALUE___BASE_ONAWAKE_OFFSET UNITYSDK_OFFSET(0x1C4D9AA0)
+#define MOLEMOLE_SETSELFTARGETVALUE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1C4D9B30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SetSelfTargetValue_TypeDefinitionIndex = 62656;
+	inline static constexpr unsigned int SetSelfTargetValue_TypeDefinitionIndex = 54707;
 
 	class SetSelfTargetValue : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::Il2CppArray<::MoleMole::Config::MonsterFunctionType>* monsterFunctionTypeArray; // 0x58
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x60
-		::System::Collections::Generic::List_1<::System::UInt32>* enemyEntityList; // 0x68
-		::HAFLGNENJDI* characterBattleData; // 0x70
-		::MoleMole::Battle::Entity* ownerEntity; // 0x78
-		::System::Collections::Generic::List_1<::MoleMole::Config::TeamRelationship>* relationShipList; // 0x80
-		::System::Single modifyValue; // 0x88
-		::MoleMole::Config::TargetValueModifyFunc ModifyType; // 0x8C
-		::MoleMole::TargetValueType valueType; // 0x90
-		::MoleMole::Config::TeamRelationship TargetRelationShip; // 0x94
+		::System::Collections::Generic::List_1<::System::UInt32>* enemyEntityList; // 0x58
+		::MoleMole::Battle::Entity* ownerEntity; // 0x60
+		::FHDIMDAKGBK* characterBattleData; // 0x68
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x70
+		::System::Collections::Generic::List_1<::MoleMole::Config::TeamRelationship>* relationShipList; // 0x78
+		::Il2CppArray<::MoleMole::Config::MonsterFunctionType>* monsterFunctionTypeArray; // 0x80
+		::MoleMole::Config::TeamRelationship TargetRelationShip; // 0x88
+		::MoleMole::TargetValueType valueType; // 0x8C
+		::System::Single modifyValue; // 0x90
+		::MoleMole::Config::TargetValueModifyFunc ModifyType; // 0x94
 
 		::System::Void _ctor()
 		{

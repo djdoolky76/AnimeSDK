@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FlowCanvas/Nodes/FlowControlNode.h"
 
-class GEDILNJLFHM;
+class LPJNGAJJMOC;
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDREADBLOCKCONFIG_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x162383A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDREADBLOCKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x162386E0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDREADBLOCKCONFIG_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1342A170)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDREADBLOCKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1342A4B0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDReadBlockConfig_TypeDefinitionIndex = 75944;
+	inline static constexpr unsigned int LDReadBlockConfig_TypeDefinitionIndex = 90025;
 
 	class LDReadBlockConfig : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::GEDILNJLFHM* template_; // 0xA8
+		::LPJNGAJJMOC* template_; // 0xA8
 
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int JustAssetLoadTask_1_TypeDefinitionIndex = 8310;
+	inline static constexpr unsigned int JustAssetLoadTask_1_TypeDefinitionIndex = 8660;
 
 	template <typename T>
 	class JustAssetLoadTask_1

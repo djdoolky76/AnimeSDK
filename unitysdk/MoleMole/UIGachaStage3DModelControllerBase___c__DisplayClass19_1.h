@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIGACHASTAGE3DMODELCONTROLLERBASE___C__DISPLAYCLASS19_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17839A30)
-#define MOLEMOLE_UIGACHASTAGE3DMODELCONTROLLERBASE___C__DISPLAYCLASS19_1__PRELOADITEMSTAGE_B__0_OFFSET UNITYSDK_OFFSET(0x17839A40)
+#define MOLEMOLE_UIGACHASTAGE3DMODELCONTROLLERBASE___C__DISPLAYCLASS19_1__CTOR_OFFSET UNITYSDK_OFFSET(0x170A60C0)
+#define MOLEMOLE_UIGACHASTAGE3DMODELCONTROLLERBASE___C__DISPLAYCLASS19_1__PRELOADITEMSTAGE_B__0_OFFSET UNITYSDK_OFFSET(0x170A60D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaStage3DModelControllerBase___c__DisplayClass19_1_TypeDefinitionIndex = 87924;
+	inline static constexpr unsigned int UIGachaStage3DModelControllerBase___c__DisplayClass19_1_TypeDefinitionIndex = 54907;
 
 	template <typename T>
 	class UIGachaStage3DModelControllerBase___c__DisplayClass19_1 : public ::System::Object

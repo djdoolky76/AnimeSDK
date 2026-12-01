@@ -4,13 +4,13 @@
 namespace NodeCanvas::DialogueTrees { class Statement; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_SAY_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1F301CF0)
-#define NODECANVAS_TASKS_ACTIONS_SAY_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1F301DE0)
-#define NODECANVAS_TASKS_ACTIONS_SAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F301FD0)
+#define NODECANVAS_TASKS_ACTIONS_SAY_GET_INFO_OFFSET UNITYSDK_OFFSET(0x209EC950)
+#define NODECANVAS_TASKS_ACTIONS_SAY_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x209ECA40)
+#define NODECANVAS_TASKS_ACTIONS_SAY__CTOR_OFFSET UNITYSDK_OFFSET(0x209ECC30)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int Say_TypeDefinitionIndex = 29229;
+	inline static constexpr unsigned int Say_TypeDefinitionIndex = 30930;
 
 	class Say
 	{

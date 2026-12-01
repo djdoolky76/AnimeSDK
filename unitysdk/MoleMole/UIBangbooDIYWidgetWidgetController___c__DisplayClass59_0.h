@@ -5,12 +5,12 @@
 namespace MoleMole { class UIBuddyDIYBagItemWidgetController; }
 namespace MoleMole { class UIBuddyDIYComponentWidgetController; }
 
-#define MOLEMOLE_UIBANGBOODIYWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS59_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1965BC10)
-#define MOLEMOLE_UIBANGBOODIYWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS59_0__ONSELECTITEMTOEDITOR_B__0_OFFSET UNITYSDK_OFFSET(0x1965BC20)
+#define MOLEMOLE_UIBANGBOODIYWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS59_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C43F540)
+#define MOLEMOLE_UIBANGBOODIYWIDGETWIDGETCONTROLLER___C__DISPLAYCLASS59_0__ONSELECTITEMTOEDITOR_B__0_OFFSET UNITYSDK_OFFSET(0x1C43F550)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooDIYWidgetWidgetController___c__DisplayClass59_0_TypeDefinitionIndex = 89262;
+	inline static constexpr unsigned int UIBangbooDIYWidgetWidgetController___c__DisplayClass59_0_TypeDefinitionIndex = 54675;
 
 	class UIBangbooDIYWidgetWidgetController___c__DisplayClass59_0 : public ::System::Object
 	{

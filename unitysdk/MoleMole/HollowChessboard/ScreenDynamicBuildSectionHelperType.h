@@ -3,7 +3,7 @@
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int ScreenDynamicBuildSectionHelperType_TypeDefinitionIndex = 46032;
+	inline static constexpr unsigned int ScreenDynamicBuildSectionHelperType_TypeDefinitionIndex = 52732;
 
 	enum class ScreenDynamicBuildSectionHelperType : ::System::UInt32
 	{

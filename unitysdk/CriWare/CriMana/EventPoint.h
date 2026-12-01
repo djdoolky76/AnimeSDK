@@ -4,7 +4,7 @@
 
 namespace CriWare::CriMana
 {
-	inline static constexpr unsigned int EventPoint_TypeDefinitionIndex = 34603;
+	inline static constexpr unsigned int EventPoint_TypeDefinitionIndex = 35511;
 
 	struct alignas(4) EventPoint
 	{

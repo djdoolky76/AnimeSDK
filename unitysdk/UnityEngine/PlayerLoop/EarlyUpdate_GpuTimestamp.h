@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_GpuTimestamp_TypeDefinitionIndex = 5541;
+	inline static constexpr unsigned int EarlyUpdate_GpuTimestamp_TypeDefinitionIndex = 5544;
 
 	struct alignas(4) EarlyUpdate_GpuTimestamp
 	{

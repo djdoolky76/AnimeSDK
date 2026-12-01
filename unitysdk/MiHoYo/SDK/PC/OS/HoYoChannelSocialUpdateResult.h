@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::PC::OS { class XboxSocialUpdateExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSOCIALUPDATERESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D4A9CA0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSOCIALUPDATERESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4A9CB0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSOCIALUPDATERESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1EB9EB20)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSOCIALUPDATERESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB9EB30)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelSocialUpdateResult_TypeDefinitionIndex = 19917;
+	inline static constexpr unsigned int HoYoChannelSocialUpdateResult_TypeDefinitionIndex = 20483;
 
 	class HoYoChannelSocialUpdateResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{

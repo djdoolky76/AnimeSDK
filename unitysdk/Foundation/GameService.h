@@ -6,26 +6,26 @@ namespace Foundation { class TickService; }
 namespace System { class Action; }
 namespace UnityEngine { class Coroutine; }
 
-#define FOUNDATION_GAMESERVICE_GETGAMESERVICE_OFFSET UNITYSDK_OFFSET(0x1FEB3EE0)
-#define FOUNDATION_GAMESERVICE_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1FEB43F0)
-#define FOUNDATION_GAMESERVICE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1FEB46D0)
-#define FOUNDATION_GAMESERVICE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1FEB4070)
-#define FOUNDATION_GAMESERVICE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB47A0)
+#define FOUNDATION_GAMESERVICE_GETGAMESERVICE_OFFSET UNITYSDK_OFFSET(0x21623D20)
+#define FOUNDATION_GAMESERVICE_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x21624230)
+#define FOUNDATION_GAMESERVICE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x21624510)
+#define FOUNDATION_GAMESERVICE_UPDATE_OFFSET UNITYSDK_OFFSET(0x21623EB0)
+#define FOUNDATION_GAMESERVICE__CTOR_OFFSET UNITYSDK_OFFSET(0x216245E0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int GameService_TypeDefinitionIndex = 8776;
+	inline static constexpr unsigned int GameService_TypeDefinitionIndex = 8863;
 
 	class GameService : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		static ::Foundation::GameService** StaticGet__instance()
 		{
-			return (::Foundation::GameService**)Il2CppClass::FromTypeDefinitionIndex(GameService_TypeDefinitionIndex)->GetStaticField(0x7530);
+			return (::Foundation::GameService**)Il2CppClass::FromTypeDefinitionIndex(GameService_TypeDefinitionIndex)->GetStaticField(0x7570);
 		}
 		static ::System::Boolean* StaticGet__isInit()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameService_TypeDefinitionIndex)->GetStaticField(0x3AD0);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(GameService_TypeDefinitionIndex)->GetStaticField(0x3B20);
 		}
 		::UnityEngine::Coroutine* _endOfFrameCoroutine; // 0x18
 		::Foundation::TickService* _tickService; // 0x20

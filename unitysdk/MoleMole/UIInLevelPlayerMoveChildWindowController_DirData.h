@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FGCOIBFFCHB;
+class FBHGBBPGIDE;
 
-#define MOLEMOLE_UIINLEVELPLAYERMOVECHILDWINDOWCONTROLLER_DIRDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x175F1520)
+#define MOLEMOLE_UIINLEVELPLAYERMOVECHILDWINDOWCONTROLLER_DIRDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A79C070)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelPlayerMoveChildWindowController_DirData_TypeDefinitionIndex = 67152;
+	inline static constexpr unsigned int UIInLevelPlayerMoveChildWindowController_DirData_TypeDefinitionIndex = 97165;
 
 	class UIInLevelPlayerMoveChildWindowController_DirData : public ::System::Object
 	{
 	public:
-		::FGCOIBFFCHB* trans; // 0x10
-		::System::Single rBegin; // 0x18
-		::System::Single rEnd; // 0x1C
+		::FBHGBBPGIDE* trans; // 0x10
+		::System::Single rEnd; // 0x18
+		::System::Single rBegin; // 0x1C
 
 		::System::Void _ctor()
 		{

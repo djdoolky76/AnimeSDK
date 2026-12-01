@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigAudioFetchAnimatorParam_AnimatorParamType_TypeDefinitionIndex = 48291;
+	inline static constexpr unsigned int ConfigAudioFetchAnimatorParam_AnimatorParamType_TypeDefinitionIndex = 90514;
 
 	enum class ConfigAudioFetchAnimatorParam_AnimatorParamType : ::System::Int32
 	{

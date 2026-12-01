@@ -3,13 +3,13 @@
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/Conditional.h"
 #include "unitysdk/BehaviorDesigner/Runtime/Tasks/TaskStatus.h"
 
-#define MOLEMOLE_CHECKHASGUIDETARGETPOS_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1079E2E0)
-#define MOLEMOLE_CHECKHASGUIDETARGETPOS__CTOR_OFFSET UNITYSDK_OFFSET(0x1079E490)
-#define MOLEMOLE_CHECKHASGUIDETARGETPOS___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1079E520)
+#define MOLEMOLE_CHECKHASGUIDETARGETPOS_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x133213A0)
+#define MOLEMOLE_CHECKHASGUIDETARGETPOS__CTOR_OFFSET UNITYSDK_OFFSET(0x13321550)
+#define MOLEMOLE_CHECKHASGUIDETARGETPOS___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x133215E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CheckHasGuideTargetPos_TypeDefinitionIndex = 87871;
+	inline static constexpr unsigned int CheckHasGuideTargetPos_TypeDefinitionIndex = 58550;
 
 	class CheckHasGuideTargetPos : public ::BehaviorDesigner::Runtime::Tasks::Conditional
 	{

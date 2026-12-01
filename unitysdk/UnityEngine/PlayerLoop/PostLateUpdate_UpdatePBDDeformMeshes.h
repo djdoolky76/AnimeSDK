@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int PostLateUpdate_UpdatePBDDeformMeshes_TypeDefinitionIndex = 5644;
+	inline static constexpr unsigned int PostLateUpdate_UpdatePBDDeformMeshes_TypeDefinitionIndex = 5647;
 
 	struct alignas(4) PostLateUpdate_UpdatePBDDeformMeshes
 	{

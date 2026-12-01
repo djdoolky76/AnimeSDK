@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LazyLoadReference_1_TypeDefinitionIndex = 5353;
+	inline static constexpr unsigned int LazyLoadReference_1_TypeDefinitionIndex = 5355;
 
 	template <typename T>
 	struct alignas(4) LazyLoadReference_1

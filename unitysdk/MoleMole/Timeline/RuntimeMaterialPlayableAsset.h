@@ -10,15 +10,15 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class AnimationTrack; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_CNHBDOMKKDE_OFFSET UNITYSDK_OFFSET(0x162F9360)
-#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x162F93F0)
-#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x162F93E0)
-#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_NOMHEOMCMMH_OFFSET UNITYSDK_OFFSET(0x162F9660)
-#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x162F9540)
+#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1B5BA520)
+#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_DMPCEKCGJAL_OFFSET UNITYSDK_OFFSET(0x1B5BA7A0)
+#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1B5BA510)
+#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_PJPMNEMEHCJ_OFFSET UNITYSDK_OFFSET(0x1B5BA490)
+#define MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5BA670)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int RuntimeMaterialPlayableAsset_TypeDefinitionIndex = 56705;
+	inline static constexpr unsigned int RuntimeMaterialPlayableAsset_TypeDefinitionIndex = 71656;
 
 	class RuntimeMaterialPlayableAsset : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -30,9 +30,9 @@ namespace MoleMole::Timeline
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET__CTOR_OFFSET))(this);
 		}
 
-		::System::Void CNHBDOMKKDE(::UnityEngine::GameObject* HKEHGLFJFII, ::UnityEngine::Timeline::AnimationTrack* JDBLFJPLPHK, ::UnityEngine::Timeline::TimelineClip* MOIHAKKIAMA)
+		::System::Void PJPMNEMEHCJ(::UnityEngine::GameObject* IBFGJMEBGGJ, ::UnityEngine::Timeline::AnimationTrack* GFJDEPGAFGP, ::UnityEngine::Timeline::TimelineClip* CDLFCPPNIOC)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Timeline::AnimationTrack*, ::UnityEngine::Timeline::TimelineClip*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_CNHBDOMKKDE_OFFSET))(this, HKEHGLFJFII, JDBLFJPLPHK, MOIHAKKIAMA);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Timeline::AnimationTrack*, ::UnityEngine::Timeline::TimelineClip*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_PJPMNEMEHCJ_OFFSET))(this, IBFGJMEBGGJ, GFJDEPGAFGP, CDLFCPPNIOC);
 		}
 
 		::UnityEngine::Timeline::ClipCaps get_clipCaps()
@@ -40,14 +40,14 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, NJOAJLDJCCJ);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, GMMOMGHMCJI);
 		}
 
-		::System::Void NOMHEOMCMMH(::UnityEngine::GameObject* HKEHGLFJFII)
+		::System::Void DMPCEKCGJAL(::UnityEngine::GameObject* IBFGJMEBGGJ)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_NOMHEOMCMMH_OFFSET))(this, HKEHGLFJFII);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_RUNTIMEMATERIALPLAYABLEASSET_DMPCEKCGJAL_OFFSET))(this, IBFGJMEBGGJ);
 		}
 	};
 }

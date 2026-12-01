@@ -4,11 +4,11 @@
 
 class NapGradient;
 
-#define MOLEMOLE_CONFIG_OVERLAYOUTLINECONFIG_ANIMPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x12795400)
+#define MOLEMOLE_CONFIG_OVERLAYOUTLINECONFIG_ANIMPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C14FFF0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int OverlayOutlineConfig_AnimParams_TypeDefinitionIndex = 38858;
+	inline static constexpr unsigned int OverlayOutlineConfig_AnimParams_TypeDefinitionIndex = 75312;
 
 	class OverlayOutlineConfig_AnimParams : public ::System::Object
 	{

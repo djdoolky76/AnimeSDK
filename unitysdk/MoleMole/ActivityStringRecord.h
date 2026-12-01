@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_ACTIVITYSTRINGRECORD_GET_RECORDVERSION_OFFSET UNITYSDK_OFFSET(0x18B6C8B0)
-#define MOLEMOLE_ACTIVITYSTRINGRECORD__CTOR_OFFSET UNITYSDK_OFFSET(0x18B6C8C0)
+#define MOLEMOLE_ACTIVITYSTRINGRECORD_GET_RECORDVERSION_OFFSET UNITYSDK_OFFSET(0x18C710F0)
+#define MOLEMOLE_ACTIVITYSTRINGRECORD__CTOR_OFFSET UNITYSDK_OFFSET(0x18C71100)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ActivityStringRecord_TypeDefinitionIndex = 83638;
+	inline static constexpr unsigned int ActivityStringRecord_TypeDefinitionIndex = 57937;
 
 	class ActivityStringRecord : public ::MoleMole::ActivityBaseRecord
 	{

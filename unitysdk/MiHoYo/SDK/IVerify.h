@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int IVerify_TypeDefinitionIndex = 35284;
+	inline static constexpr unsigned int IVerify_TypeDefinitionIndex = 36192;
 
 	class IVerify
 	{

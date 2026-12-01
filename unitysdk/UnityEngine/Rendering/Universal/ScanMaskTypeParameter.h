@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/ScanMaskType.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SCANMASKTYPEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D718A10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SCANMASKTYPEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC017B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ScanMaskTypeParameter_TypeDefinitionIndex = 27081;
+	inline static constexpr unsigned int ScanMaskTypeParameter_TypeDefinitionIndex = 27643;
 
 	class ScanMaskTypeParameter
 	{

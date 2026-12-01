@@ -2,32 +2,34 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-namespace MiHoYo::SDK::PC::OS { class HoYoChannelConsumeResult; }
-namespace System { template <typename T> class Action_1; }
+namespace MiHoYo::SDK::PC::OS { class ProductData; }
+namespace System { class String; }
+namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
+namespace System { template <typename T> class Predicate_1; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CC71D70)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC71DB0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__PROCESSENTITLEMENT_B__18_1_OFFSET UNITYSDK_OFFSET(0x1CC71DD0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__VERIFYORDER_B__13_3_OFFSET UNITYSDK_OFFSET(0x1CC71DC0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2B0C30)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2B0C70)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__GETPRODUCTLIST_B__6_0_OFFSET UNITYSDK_OFFSET(0x1E2B0C80)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__GETPRODUCTLIST_B__6_1_OFFSET UNITYSDK_OFFSET(0x1E2B0CE0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelGooglePlay___c_TypeDefinitionIndex = 19868;
+	inline static constexpr unsigned int HoYoChannelGooglePlay___c_TypeDefinitionIndex = 20436;
 
 	class HoYoChannelGooglePlay___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelConsumeResult*>** StaticGet___9__18_1()
-		{
-			return (::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelConsumeResult*>**)Il2CppClass::FromTypeDefinitionIndex(HoYoChannelGooglePlay___c_TypeDefinitionIndex)->GetStaticField(0x9D30);
-		}
-		static ::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelConsumeResult*>** StaticGet___9__13_3()
-		{
-			return (::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelConsumeResult*>**)Il2CppClass::FromTypeDefinitionIndex(HoYoChannelGooglePlay___c_TypeDefinitionIndex)->GetStaticField(0x9D38);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HoYoChannelGooglePlay___c_TypeDefinitionIndex)->GetStaticField(0x9D40);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(HoYoChannelGooglePlay___c_TypeDefinitionIndex)->GetStaticField(0xAC50);
+		}
+		static ::System::Predicate_1<::System::String*>** StaticGet___9__6_0()
+		{
+			return (::System::Predicate_1<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(HoYoChannelGooglePlay___c_TypeDefinitionIndex)->GetStaticField(0xAC58);
+		}
+		static ::System::Action_3<::System::Int32, ::System::String*, ::Il2CppArray<::MiHoYo::SDK::PC::OS::ProductData*>*>** StaticGet___9__6_1()
+		{
+			return (::System::Action_3<::System::Int32, ::System::String*, ::Il2CppArray<::MiHoYo::SDK::PC::OS::ProductData*>*>**)Il2CppClass::FromTypeDefinitionIndex(HoYoChannelGooglePlay___c_TypeDefinitionIndex)->GetStaticField(0xAC60);
 		}
 
 		static ::System::Void _cctor()
@@ -40,14 +42,14 @@ namespace MiHoYo::SDK::PC::OS
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _VerifyOrder_b__13_3(::MiHoYo::SDK::PC::OS::HoYoChannelConsumeResult* consumeResult)
+		::System::Boolean _GetProductList_b__6_0(::System::String* id)
 		{
-			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::PC::OS::HoYoChannelConsumeResult*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__VERIFYORDER_B__13_3_OFFSET))(this, consumeResult);
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__GETPRODUCTLIST_B__6_0_OFFSET))(this, id);
 		}
 
-		::System::Void _ProcessEntitlement_b__18_1(::MiHoYo::SDK::PC::OS::HoYoChannelConsumeResult* consumeResult)
+		::System::Void _GetProductList_b__6_1(::System::Int32 result, ::System::String* message, ::Il2CppArray<::MiHoYo::SDK::PC::OS::ProductData*>* products)
 		{
-			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::PC::OS::HoYoChannelConsumeResult*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__PROCESSENTITLEMENT_B__18_1_OFFSET))(this, consumeResult);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::String*, ::Il2CppArray<::MiHoYo::SDK::PC::OS::ProductData*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELGOOGLEPLAY___C__GETPRODUCTLIST_B__6_1_OFFSET))(this, result, message, products);
 		}
 	};
 }

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnrealTypes/StructOpsTraitsBase.h"
 
-#define STATETREEGAMEPLAY_PLAYANIMATIONTASKINSTANCEDATA_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x1C1F1120)
-#define STATETREEGAMEPLAY_PLAYANIMATIONTASKINSTANCEDATA_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1F1130)
+#define STATETREEGAMEPLAY_PLAYANIMATIONTASKINSTANCEDATA_STRUCTOPSTYPETRAITS_GET_ISPLAINOLDDATA_OFFSET UNITYSDK_OFFSET(0x18053750)
+#define STATETREEGAMEPLAY_PLAYANIMATIONTASKINSTANCEDATA_STRUCTOPSTYPETRAITS__CTOR_OFFSET UNITYSDK_OFFSET(0x18053760)
 
 namespace StateTreeGameplay
 {
-	inline static constexpr unsigned int PlayAnimationTaskInstanceData_StructOpsTypeTraits_TypeDefinitionIndex = 50708;
+	inline static constexpr unsigned int PlayAnimationTaskInstanceData_StructOpsTypeTraits_TypeDefinitionIndex = 82668;
 
 	class PlayAnimationTaskInstanceData_StructOpsTypeTraits : public ::UnrealTypes::StructOpsTraitsBase
 	{

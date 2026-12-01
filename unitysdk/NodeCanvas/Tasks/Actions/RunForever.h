@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NodeCanvas/Framework/ActionTask.h"
 
-#define NODECANVAS_TASKS_ACTIONS_RUNFOREVER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB8490)
+#define NODECANVAS_TASKS_ACTIONS_RUNFOREVER__CTOR_OFFSET UNITYSDK_OFFSET(0x20271740)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int RunForever_TypeDefinitionIndex = 30399;
+	inline static constexpr unsigned int RunForever_TypeDefinitionIndex = 30937;
 
 	class RunForever : public ::NodeCanvas::Framework::ActionTask
 	{

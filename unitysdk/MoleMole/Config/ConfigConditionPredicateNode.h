@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/Config/ConfigConditionPredicate.h"
 #include "unitysdk/MoleMole/Config/ConfigUIBaseActionNode.h"
 
-#define MOLEMOLE_CONFIG_CONFIGCONDITIONPREDICATENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x18B91E20)
+#define MOLEMOLE_CONFIG_CONFIGCONDITIONPREDICATENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x18CA12C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigConditionPredicateNode_TypeDefinitionIndex = 63680;
+	inline static constexpr unsigned int ConfigConditionPredicateNode_TypeDefinitionIndex = 49811;
 
 	class ConfigConditionPredicateNode : public ::MoleMole::Config::ConfigUIBaseActionNode
 	{

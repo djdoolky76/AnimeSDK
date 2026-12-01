@@ -5,18 +5,18 @@
 namespace MoleMole { class UIMainCityPersonalOutWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMAINCITYPERSONALOUTWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1880C520)
-#define MOLEMOLE_UIMAINCITYPERSONALOUTWIDGETCONTROLLER___C__DISPLAYCLASS8_0__REFRESHPARTNERDATEVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1880C530)
+#define MOLEMOLE_UIMAINCITYPERSONALOUTWIDGETCONTROLLER___C__DISPLAYCLASS8_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A651D70)
+#define MOLEMOLE_UIMAINCITYPERSONALOUTWIDGETCONTROLLER___C__DISPLAYCLASS8_0__REFRESHPARTNERDATEVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1A651D80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityPersonalOutWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 83355;
+	inline static constexpr unsigned int UIMainCityPersonalOutWidgetController___c__DisplayClass8_0_TypeDefinitionIndex = 71858;
 
 	class UIMainCityPersonalOutWidgetController___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::System::Action* callback; // 0x10
-		::MoleMole::UIMainCityPersonalOutWidgetController* __4__this; // 0x18
+		::MoleMole::UIMainCityPersonalOutWidgetController* __4__this; // 0x10
+		::System::Action* callback; // 0x18
 
 		::System::Void _ctor()
 		{

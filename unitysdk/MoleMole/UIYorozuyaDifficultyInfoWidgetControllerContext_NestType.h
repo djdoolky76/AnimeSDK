@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaDifficultyInfoWidgetControllerContext_NestType_TypeDefinitionIndex = 71941;
+	inline static constexpr unsigned int UIYorozuyaDifficultyInfoWidgetControllerContext_NestType_TypeDefinitionIndex = 53275;
 
 	enum class UIYorozuyaDifficultyInfoWidgetControllerContext_NestType : ::System::Int32
 	{

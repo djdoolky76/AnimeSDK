@@ -5,12 +5,12 @@
 namespace MoleMole { class UIScaryNightInLevelSmallCardWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UISCARYNIGHTINLEVELSMALLCARDWIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1825A390)
-#define MOLEMOLE_UISCARYNIGHTINLEVELSMALLCARDWIDGETCONTROLLER___C__DISPLAYCLASS15_0__PLAYCARDPLAYFADEIN_B__0_OFFSET UNITYSDK_OFFSET(0x1825A3A0)
+#define MOLEMOLE_UISCARYNIGHTINLEVELSMALLCARDWIDGETCONTROLLER___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9A0CC0)
+#define MOLEMOLE_UISCARYNIGHTINLEVELSMALLCARDWIDGETCONTROLLER___C__DISPLAYCLASS15_0__PLAYCARDPLAYFADEIN_B__0_OFFSET UNITYSDK_OFFSET(0x1B9A0CD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightInLevelSmallCardWidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 53619;
+	inline static constexpr unsigned int UIScaryNightInLevelSmallCardWidgetController___c__DisplayClass15_0_TypeDefinitionIndex = 63372;
 
 	class UIScaryNightInLevelSmallCardWidgetController___c__DisplayClass15_0 : public ::System::Object
 	{

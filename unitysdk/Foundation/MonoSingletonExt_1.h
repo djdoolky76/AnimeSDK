@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int MonoSingletonExt_1_TypeDefinitionIndex = 8514;
+	inline static constexpr unsigned int MonoSingletonExt_1_TypeDefinitionIndex = 8640;
 
 	template <typename T>
 	class MonoSingletonExt_1 : public ::UnityEngine::MonoBehaviour

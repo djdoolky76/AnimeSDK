@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceTriggerOffsetType_TypeDefinitionIndex = 36484;
+	inline static constexpr unsigned int CameraSequenceTriggerOffsetType_TypeDefinitionIndex = 37402;
 
 	enum class CameraSequenceTriggerOffsetType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int PositionDampingAxis_TypeDefinitionIndex = 36312;
+	inline static constexpr unsigned int PositionDampingAxis_TypeDefinitionIndex = 37230;
 
 	enum class PositionDampingAxis : ::System::Int32
 	{

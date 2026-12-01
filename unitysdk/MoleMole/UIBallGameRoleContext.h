@@ -1,22 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/IJAKAMBLNJH.h"
+#include "unitysdk/JEOPEHNDEDG.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class AGAEFOGEGAB;
+class NDFBAPNGOGA;
 
-#define MOLEMOLE_UIBALLGAMEROLECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1983EE40)
+#define MOLEMOLE_UIBALLGAMEROLECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE2B6F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameRoleContext_TypeDefinitionIndex = 56724;
+	inline static constexpr unsigned int UIBallGameRoleContext_TypeDefinitionIndex = 95720;
 
 	class UIBallGameRoleContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::AGAEFOGEGAB* levelData; // 0x28
-		::IJAKAMBLNJH levelType; // 0x30
-		::System::Boolean isFromArchive; // 0x34
+		::NDFBAPNGOGA* levelData; // 0x28
+		::System::Boolean isFromArchive; // 0x30
+		::System::Byte _padding0[0x3];
+		::JEOPEHNDEDG levelType; // 0x34
 
 		::System::Void _ctor()
 		{

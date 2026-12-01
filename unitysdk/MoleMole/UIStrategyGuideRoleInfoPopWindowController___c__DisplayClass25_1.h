@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIStrategyGuideRoleInfoPopWindowController; }
 
-#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_1__CTOR_OFFSET UNITYSDK_OFFSET(0x19C8C460)
-#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_1__REFRESHSUITS_B__1_OFFSET UNITYSDK_OFFSET(0x19C8C470)
+#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_1__CTOR_OFFSET UNITYSDK_OFFSET(0x18FDEF00)
+#define MOLEMOLE_UISTRATEGYGUIDEROLEINFOPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_1__REFRESHSUITS_B__1_OFFSET UNITYSDK_OFFSET(0x18FDEF10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIStrategyGuideRoleInfoPopWindowController___c__DisplayClass25_1_TypeDefinitionIndex = 63843;
+	inline static constexpr unsigned int UIStrategyGuideRoleInfoPopWindowController___c__DisplayClass25_1_TypeDefinitionIndex = 91339;
 
 	template <typename T>
 	class UIStrategyGuideRoleInfoPopWindowController___c__DisplayClass25_1 : public ::System::Object

@@ -4,12 +4,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIZKFRIENDMARKETTASKDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170C3440)
-#define MOLEMOLE_UIZKFRIENDMARKETTASKDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__ONCLAIMALLCLICK_B__2_OFFSET UNITYSDK_OFFSET(0x170C3450)
+#define MOLEMOLE_UIZKFRIENDMARKETTASKDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1938B300)
+#define MOLEMOLE_UIZKFRIENDMARKETTASKDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS25_0__ONCLAIMALLCLICK_B__2_OFFSET UNITYSDK_OFFSET(0x1938B310)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZKFriendMarketTaskDialogPopWindowController___c__DisplayClass25_0_TypeDefinitionIndex = 54031;
+	inline static constexpr unsigned int UIZKFriendMarketTaskDialogPopWindowController___c__DisplayClass25_0_TypeDefinitionIndex = 65881;
 
 	class UIZKFriendMarketTaskDialogPopWindowController___c__DisplayClass25_0 : public ::System::Object
 	{

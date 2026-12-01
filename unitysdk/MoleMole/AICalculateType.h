@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AICalculateType_TypeDefinitionIndex = 39586;
+	inline static constexpr unsigned int AICalculateType_TypeDefinitionIndex = 71834;
 
 	enum class AICalculateType : ::System::Int32
 	{
-		Div = 3,
 		Mul = 2,
-		Sub = 1,
+		Div = 3,
 		Add = 0,
+		Sub = 1,
 	};
 }

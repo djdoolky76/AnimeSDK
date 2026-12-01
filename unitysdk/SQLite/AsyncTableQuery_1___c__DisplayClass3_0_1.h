@@ -9,7 +9,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace SQLite
 {
-	inline static constexpr unsigned int AsyncTableQuery_1___c__DisplayClass3_0_1_TypeDefinitionIndex = 37143;
+	inline static constexpr unsigned int AsyncTableQuery_1___c__DisplayClass3_0_1_TypeDefinitionIndex = 38061;
 
 	template <typename T>
 	class AsyncTableQuery_1___c__DisplayClass3_0_1 : public ::System::Object

@@ -6,29 +6,29 @@ namespace FluffyUnderware::Curvy { class CurvySplineSegment; }
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define FLUFFYUNDERWARE_CURVY_CURVYSPLINE_DIRTINESSMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F887240)
-#define FLUFFYUNDERWARE_CURVY_CURVYSPLINE_DIRTINESSMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F887280)
-#define FLUFFYUNDERWARE_CURVY_CURVYSPLINE_DIRTINESSMANAGER___C__SYNCHRONIZESPLINESWITHNULLCPS_B__39_0_OFFSET UNITYSDK_OFFSET(0x1F887350)
-#define FLUFFYUNDERWARE_CURVY_CURVYSPLINE_DIRTINESSMANAGER___C___CTOR_B__21_0_OFFSET UNITYSDK_OFFSET(0x1F887290)
+#define FLUFFYUNDERWARE_CURVY_CURVYSPLINE_DIRTINESSMANAGER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20FCA6C0)
+#define FLUFFYUNDERWARE_CURVY_CURVYSPLINE_DIRTINESSMANAGER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20FCA700)
+#define FLUFFYUNDERWARE_CURVY_CURVYSPLINE_DIRTINESSMANAGER___C__SYNCHRONIZESPLINESWITHNULLCPS_B__39_0_OFFSET UNITYSDK_OFFSET(0x20FCA7D0)
+#define FLUFFYUNDERWARE_CURVY_CURVYSPLINE_DIRTINESSMANAGER___C___CTOR_B__21_0_OFFSET UNITYSDK_OFFSET(0x20FCA710)
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvySpline_DirtinessManager___c_TypeDefinitionIndex = 37474;
+	inline static constexpr unsigned int CurvySpline_DirtinessManager___c_TypeDefinitionIndex = 38393;
 
 	class CurvySpline_DirtinessManager___c : public ::System::Object
 	{
 	public:
-		static ::System::Predicate_1<::FluffyUnderware::Curvy::CurvySplineSegment*>** StaticGet___9__39_0()
+		static ::System::Action_3<::FluffyUnderware::Curvy::CurvySplineSegment*, ::System::Int32, ::System::Int32>** StaticGet___9__21_0()
 		{
-			return (::System::Predicate_1<::FluffyUnderware::Curvy::CurvySplineSegment*>**)Il2CppClass::FromTypeDefinitionIndex(CurvySpline_DirtinessManager___c_TypeDefinitionIndex)->GetStaticField(0x2C250);
+			return (::System::Action_3<::FluffyUnderware::Curvy::CurvySplineSegment*, ::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(CurvySpline_DirtinessManager___c_TypeDefinitionIndex)->GetStaticField(0x2D630);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CurvySpline_DirtinessManager___c_TypeDefinitionIndex)->GetStaticField(0x2C258);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(CurvySpline_DirtinessManager___c_TypeDefinitionIndex)->GetStaticField(0x2D638);
 		}
-		static ::System::Action_3<::FluffyUnderware::Curvy::CurvySplineSegment*, ::System::Int32, ::System::Int32>** StaticGet___9__21_0()
+		static ::System::Predicate_1<::FluffyUnderware::Curvy::CurvySplineSegment*>** StaticGet___9__39_0()
 		{
-			return (::System::Action_3<::FluffyUnderware::Curvy::CurvySplineSegment*, ::System::Int32, ::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(CurvySpline_DirtinessManager___c_TypeDefinitionIndex)->GetStaticField(0x2C260);
+			return (::System::Predicate_1<::FluffyUnderware::Curvy::CurvySplineSegment*>**)Il2CppClass::FromTypeDefinitionIndex(CurvySpline_DirtinessManager___c_TypeDefinitionIndex)->GetStaticField(0x2D640);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int IScenePerformConfig_TypeDefinitionIndex = 81745;
+	inline static constexpr unsigned int IScenePerformConfig_TypeDefinitionIndex = 73538;
 
 	class IScenePerformConfig
 	{

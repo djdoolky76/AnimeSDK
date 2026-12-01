@@ -6,9 +6,9 @@ namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class SkinnedMeshRenderer; }
 
-#define MB3_BONEWEIGHTCOPIER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1DC890)
+#define MB3_BONEWEIGHTCOPIER__CTOR_OFFSET UNITYSDK_OFFSET(0x208CAFD0)
 
-inline static constexpr unsigned int MB3_BoneWeightCopier_TypeDefinitionIndex = 96157;
+inline static constexpr unsigned int MB3_BoneWeightCopier_TypeDefinitionIndex = 100203;
 
 class MB3_BoneWeightCopier : public ::UnityEngine::MonoBehaviour
 {

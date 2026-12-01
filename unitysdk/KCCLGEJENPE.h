@@ -1,0 +1,53 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/CLNCICPGEBF.h"
+#include "unitysdk/KCCLGEJENPE_NCIGKMIKOGA.h"
+
+#define KCCLGEJENPE_BLELIFNNMIG_OFFSET UNITYSDK_OFFSET(0x181251A0)
+#define KCCLGEJENPE_CHIILOADIMA_OFFSET UNITYSDK_OFFSET(0x18125160)
+#define KCCLGEJENPE_DNAKCFCFDIB_OFFSET UNITYSDK_OFFSET(0x18125300)
+#define KCCLGEJENPE_GMGIMKKJFJP_OFFSET UNITYSDK_OFFSET(0x181251E0)
+#define KCCLGEJENPE_LNGEAACMLEP_OFFSET UNITYSDK_OFFSET(0x18125220)
+#define KCCLGEJENPE_PANFNFNBJKC_OFFSET UNITYSDK_OFFSET(0x18125120)
+#define KCCLGEJENPE__CTOR_OFFSET UNITYSDK_OFFSET(0x18124FC0)
+
+inline static constexpr unsigned int KCCLGEJENPE_TypeDefinitionIndex = 84169;
+
+class KCCLGEJENPE : public ::CLNCICPGEBF
+{
+public:
+	::System::Void _ctor(::CLNCICPGEBF* GICBEDAJCNI)
+	{
+		return ((::System::Void(*)(::PVOID, ::CLNCICPGEBF*))((::PBYTE)hIl2Cpp + KCCLGEJENPE__CTOR_OFFSET))(this, GICBEDAJCNI);
+	}
+
+	::KCCLGEJENPE_NCIGKMIKOGA PANFNFNBJKC()
+	{
+		return ((::KCCLGEJENPE_NCIGKMIKOGA(*)(::PVOID))((::PBYTE)hIl2Cpp + KCCLGEJENPE_PANFNFNBJKC_OFFSET))(this);
+	}
+
+	::System::Int32 CHIILOADIMA()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + KCCLGEJENPE_CHIILOADIMA_OFFSET))(this);
+	}
+
+	::System::Single BLELIFNNMIG()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + KCCLGEJENPE_BLELIFNNMIG_OFFSET))(this);
+	}
+
+	::System::Int32 GMGIMKKJFJP()
+	{
+		return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + KCCLGEJENPE_GMGIMKKJFJP_OFFSET))(this);
+	}
+
+	::System::Void LNGEAACMLEP(::System::Single JIFKLPMPILA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + KCCLGEJENPE_LNGEAACMLEP_OFFSET))(this, JIFKLPMPILA);
+	}
+
+	::System::Void DNAKCFCFDIB(::System::Single JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + KCCLGEJENPE_DNAKCFCFDIB_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

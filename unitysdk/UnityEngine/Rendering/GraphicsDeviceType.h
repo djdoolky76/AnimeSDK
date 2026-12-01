@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int GraphicsDeviceType_TypeDefinitionIndex = 6190;
+	inline static constexpr unsigned int GraphicsDeviceType_TypeDefinitionIndex = 6193;
 
 	enum class GraphicsDeviceType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole::MonoEffectContrllerModule
 {
-	inline static constexpr unsigned int EndShapeType_TypeDefinitionIndex = 78900;
+	inline static constexpr unsigned int EndShapeType_TypeDefinitionIndex = 58367;
 
 	enum class EndShapeType : ::System::Int32
 	{

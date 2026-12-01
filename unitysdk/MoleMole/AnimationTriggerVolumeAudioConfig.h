@@ -8,14 +8,14 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_ELADDKAOAIO_OFFSET UNITYSDK_OFFSET(0x131B6120)
-#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_KCHDPEMEHPB_OFFSET UNITYSDK_OFFSET(0x131B5F00)
-#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_PGHMCEBMNCF_OFFSET UNITYSDK_OFFSET(0x131B6240)
-#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x131B5E20)
+#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_GNGNDENFBFN_OFFSET UNITYSDK_OFFSET(0x144F4200)
+#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_HNMKCOAJEHP_OFFSET UNITYSDK_OFFSET(0x144F40E0)
+#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_PACLBMDKMBL_OFFSET UNITYSDK_OFFSET(0x144F3EC0)
+#define MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x144F3DE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AnimationTriggerVolumeAudioConfig_TypeDefinitionIndex = 84655;
+	inline static constexpr unsigned int AnimationTriggerVolumeAudioConfig_TypeDefinitionIndex = 74002;
 
 	class AnimationTriggerVolumeAudioConfig : public ::UnityEngine::ScriptableObject
 	{
@@ -28,19 +28,19 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG__CTOR_OFFSET))(this);
 		}
 
-		::System::Void KCHDPEMEHPB()
+		::System::Void PACLBMDKMBL()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_KCHDPEMEHPB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_PACLBMDKMBL_OFFSET))(this);
 		}
 
-		::MoleMole::AnimationTriggerVolumeAudioConfig_SegmentAudio* ELADDKAOAIO(::System::String* OBGNOPJGIHM)
+		::MoleMole::AnimationTriggerVolumeAudioConfig_SegmentAudio* HNMKCOAJEHP(::System::String* CIOKMJNCCOP)
 		{
-			return ((::MoleMole::AnimationTriggerVolumeAudioConfig_SegmentAudio*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_ELADDKAOAIO_OFFSET))(this, OBGNOPJGIHM);
+			return ((::MoleMole::AnimationTriggerVolumeAudioConfig_SegmentAudio*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_HNMKCOAJEHP_OFFSET))(this, CIOKMJNCCOP);
 		}
 
-		::System::Void PGHMCEBMNCF()
+		::System::Void GNGNDENFBFN()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_PGHMCEBMNCF_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_ANIMATIONTRIGGERVOLUMEAUDIOCONFIG_GNGNDENFBFN_OFFSET))(this);
 		}
 	};
 }

@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace МοleМοle
 {
-	inline static constexpr unsigned int __HOLLOW__1_0_7E8290D7C25F5CF9_TypeDefinitionIndex = 18052;
+	inline static constexpr unsigned int __HOLLOW__1_0_7E8290D7C25F5CF9_TypeDefinitionIndex = 18623;
 
 	class __HOLLOW__1_0_7E8290D7C25F5CF9 : public ::System::Object
 	{

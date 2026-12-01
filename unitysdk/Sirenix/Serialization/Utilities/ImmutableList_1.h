@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class IList_1; }
 
 namespace Sirenix::Serialization::Utilities
 {
-	inline static constexpr unsigned int ImmutableList_1_TypeDefinitionIndex = 7671;
+	inline static constexpr unsigned int ImmutableList_1_TypeDefinitionIndex = 7676;
 
 	template <typename T>
 	class ImmutableList_1 : public ::System::Object

@@ -5,7 +5,7 @@ namespace UnityEngine::UIElements { class IEventHandler; }
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int PointerCaptureEventBase_1_TypeDefinitionIndex = 27505;
+	inline static constexpr unsigned int PointerCaptureEventBase_1_TypeDefinitionIndex = 28399;
 
 	template <typename T>
 	class PointerCaptureEventBase_1

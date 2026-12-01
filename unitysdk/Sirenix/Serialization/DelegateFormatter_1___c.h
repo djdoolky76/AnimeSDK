@@ -8,7 +8,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int DelegateFormatter_1___c_TypeDefinitionIndex = 7463;
+	inline static constexpr unsigned int DelegateFormatter_1___c_TypeDefinitionIndex = 7468;
 
 	template <typename T>
 	class DelegateFormatter_1___c : public ::System::Object

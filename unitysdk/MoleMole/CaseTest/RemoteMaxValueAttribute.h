@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MOLEMOLE_CASETEST_REMOTEMAXVALUEATTRIBUTE_GET_MAXVALUE_OFFSET UNITYSDK_OFFSET(0xFFBFE70)
-#define MOLEMOLE_CASETEST_REMOTEMAXVALUEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0xFFBFE80)
+#define MOLEMOLE_CASETEST_REMOTEMAXVALUEATTRIBUTE_GET_MAXVALUE_OFFSET UNITYSDK_OFFSET(0x10865EB0)
+#define MOLEMOLE_CASETEST_REMOTEMAXVALUEATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x10865EC0)
 
 namespace MoleMole::CaseTest
 {
-	inline static constexpr unsigned int RemoteMaxValueAttribute_TypeDefinitionIndex = 52755;
+	inline static constexpr unsigned int RemoteMaxValueAttribute_TypeDefinitionIndex = 45076;
 
 	class RemoteMaxValueAttribute : public ::System::Attribute
 	{

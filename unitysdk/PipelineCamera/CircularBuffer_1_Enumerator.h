@@ -6,7 +6,7 @@ namespace PipelineCamera { template <typename T> class CircularBuffer_1; }
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CircularBuffer_1_Enumerator_TypeDefinitionIndex = 36302;
+	inline static constexpr unsigned int CircularBuffer_1_Enumerator_TypeDefinitionIndex = 37220;
 
 	template <typename T>
 	struct alignas(8) CircularBuffer_1_Enumerator

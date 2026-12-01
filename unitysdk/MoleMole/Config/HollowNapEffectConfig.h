@@ -7,11 +7,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_HOLLOWNAPEFFECTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A046420)
+#define MOLEMOLE_CONFIG_HOLLOWNAPEFFECTCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18CC38C0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int HollowNapEffectConfig_TypeDefinitionIndex = 65223;
+	inline static constexpr unsigned int HollowNapEffectConfig_TypeDefinitionIndex = 49301;
 
 	class HollowNapEffectConfig : public ::System::Object
 	{

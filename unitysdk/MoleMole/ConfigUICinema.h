@@ -16,11 +16,11 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_CONFIGUICINEMA__CTOR_OFFSET UNITYSDK_OFFSET(0x19B35540)
+#define MOLEMOLE_CONFIGUICINEMA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C299B20)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigUICinema_TypeDefinitionIndex = 87528;
+	inline static constexpr unsigned int ConfigUICinema_TypeDefinitionIndex = 90293;
 
 	class ConfigUICinema : public ::Foundation::MihoyoSerializedScriptableObject
 	{

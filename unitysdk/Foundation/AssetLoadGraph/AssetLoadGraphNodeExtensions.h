@@ -4,7 +4,7 @@
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int AssetLoadGraphNodeExtensions_TypeDefinitionIndex = 7883;
+	inline static constexpr unsigned int AssetLoadGraphNodeExtensions_TypeDefinitionIndex = 8399;
 
 	class AssetLoadGraphNodeExtensions : public ::System::Object
 	{

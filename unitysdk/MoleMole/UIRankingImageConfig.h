@@ -6,12 +6,12 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Sprite; }
 
-#define MOLEMOLE_UIRANKINGIMAGECONFIG_GETSPRITE_OFFSET UNITYSDK_OFFSET(0x18EE6EA0)
-#define MOLEMOLE_UIRANKINGIMAGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18EE6FC0)
+#define MOLEMOLE_UIRANKINGIMAGECONFIG_GETSPRITE_OFFSET UNITYSDK_OFFSET(0x1A5EA1A0)
+#define MOLEMOLE_UIRANKINGIMAGECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5EA2C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRankingImageConfig_TypeDefinitionIndex = 43317;
+	inline static constexpr unsigned int UIRankingImageConfig_TypeDefinitionIndex = 92046;
 
 	class UIRankingImageConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

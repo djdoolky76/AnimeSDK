@@ -5,8 +5,8 @@
 namespace Mono::Net { class CFProxy; }
 namespace Mono::Net { class CFRunLoop; }
 
-#define MONO_NET_CFNETWORK___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D0E1600)
-#define MONO_NET_CFNETWORK___C__DISPLAYCLASS13_0__EXECUTEPROXYAUTOCONFIGURATIONURL_B__0_OFFSET UNITYSDK_OFFSET(0x1D0E1610)
+#define MONO_NET_CFNETWORK___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E892530)
+#define MONO_NET_CFNETWORK___C__DISPLAYCLASS13_0__EXECUTEPROXYAUTOCONFIGURATIONURL_B__0_OFFSET UNITYSDK_OFFSET(0x1E892540)
 
 namespace Mono::Net
 {
@@ -15,8 +15,8 @@ namespace Mono::Net
 	class CFNetwork___c__DisplayClass13_0 : public ::System::Object
 	{
 	public:
-		::Mono::Net::CFRunLoop* runLoop; // 0x10
-		::Il2CppArray<::Mono::Net::CFProxy*>* proxies; // 0x18
+		::Il2CppArray<::Mono::Net::CFProxy*>* proxies; // 0x10
+		::Mono::Net::CFRunLoop* runLoop; // 0x18
 
 		::System::Void _ctor()
 		{

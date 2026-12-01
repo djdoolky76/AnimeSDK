@@ -7,7 +7,7 @@ namespace System { template <typename T> class IObservable_1; }
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int WhereObservable_1_TypeDefinitionIndex = 32142;
+	inline static constexpr unsigned int WhereObservable_1_TypeDefinitionIndex = 33050;
 
 	template <typename T>
 	class WhereObservable_1 : public ::System::Object

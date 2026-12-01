@@ -12,60 +12,60 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Shader; }
 
-#define DOCTORSTRANGEBUILDINGMATRIX_APPLYPROPERTIESTORENDERER_OFFSET UNITYSDK_OFFSET(0x10625450)
-#define DOCTORSTRANGEBUILDINGMATRIX_APPLYSTOPANIMATIONPROPERTIES_OFFSET UNITYSDK_OFFSET(0x10626100)
-#define DOCTORSTRANGEBUILDINGMATRIX_APPLYTORENDERERS_OFFSET UNITYSDK_OFFSET(0x10625730)
-#define DOCTORSTRANGEBUILDINGMATRIX_GETCURRENTNAPTIME_OFFSET UNITYSDK_OFFSET(0x106252C0)
-#define DOCTORSTRANGEBUILDINGMATRIX_GETEFFECTIVESPEED_OFFSET UNITYSDK_OFFSET(0x10625370)
-#define DOCTORSTRANGEBUILDINGMATRIX_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x106267A0)
-#define DOCTORSTRANGEBUILDINGMATRIX_ONENABLE_OFFSET UNITYSDK_OFFSET(0x10626620)
-#define DOCTORSTRANGEBUILDINGMATRIX_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x106268F0)
-#define DOCTORSTRANGEBUILDINGMATRIX_RESETANIMATIONSTATELIKEENABLE_OFFSET UNITYSDK_OFFSET(0x106264B0)
-#define DOCTORSTRANGEBUILDINGMATRIX_UPDATECLIPPLANE_OFFSET UNITYSDK_OFFSET(0x10626960)
-#define DOCTORSTRANGEBUILDINGMATRIX_UPDATEPLAYONCEROTATION_OFFSET UNITYSDK_OFFSET(0x10625B10)
-#define DOCTORSTRANGEBUILDINGMATRIX__CCTOR_OFFSET UNITYSDK_OFFSET(0x10626C60)
-#define DOCTORSTRANGEBUILDINGMATRIX__CTOR_OFFSET UNITYSDK_OFFSET(0x10626B60)
+#define DOCTORSTRANGEBUILDINGMATRIX_APPLYPROPERTIESTORENDERER_OFFSET UNITYSDK_OFFSET(0x16D342A0)
+#define DOCTORSTRANGEBUILDINGMATRIX_APPLYSTOPANIMATIONPROPERTIES_OFFSET UNITYSDK_OFFSET(0x16D34F50)
+#define DOCTORSTRANGEBUILDINGMATRIX_APPLYTORENDERERS_OFFSET UNITYSDK_OFFSET(0x16D34580)
+#define DOCTORSTRANGEBUILDINGMATRIX_GETCURRENTNAPTIME_OFFSET UNITYSDK_OFFSET(0x16D34110)
+#define DOCTORSTRANGEBUILDINGMATRIX_GETEFFECTIVESPEED_OFFSET UNITYSDK_OFFSET(0x16D341C0)
+#define DOCTORSTRANGEBUILDINGMATRIX_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x16D355F0)
+#define DOCTORSTRANGEBUILDINGMATRIX_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16D35470)
+#define DOCTORSTRANGEBUILDINGMATRIX_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x16D35750)
+#define DOCTORSTRANGEBUILDINGMATRIX_RESETANIMATIONSTATELIKEENABLE_OFFSET UNITYSDK_OFFSET(0x16D35300)
+#define DOCTORSTRANGEBUILDINGMATRIX_UPDATECLIPPLANE_OFFSET UNITYSDK_OFFSET(0x16D357C0)
+#define DOCTORSTRANGEBUILDINGMATRIX_UPDATEPLAYONCEROTATION_OFFSET UNITYSDK_OFFSET(0x16D34960)
+#define DOCTORSTRANGEBUILDINGMATRIX__CCTOR_OFFSET UNITYSDK_OFFSET(0x16D35AC0)
+#define DOCTORSTRANGEBUILDINGMATRIX__CTOR_OFFSET UNITYSDK_OFFSET(0x16D359C0)
 
-inline static constexpr unsigned int DoctorStrangeBuildingMatrix_TypeDefinitionIndex = 73753;
+inline static constexpr unsigned int DoctorStrangeBuildingMatrix_TypeDefinitionIndex = 93929;
 
 class DoctorStrangeBuildingMatrix : public ::UnityEngine::MonoBehaviour
 {
 public:
-	static ::System::Int32* StaticGet__ClipPlaneOffset()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0xED90);
-	}
-	static ::System::Int32* StaticGet__RotateTimeOffset()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0xED94);
-	}
-	static ::System::Int32* StaticGet__FractalAxis()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0xED98);
-	}
-	static ::System::Int32* StaticGet__RotateMin()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0xED9C);
-	}
-	static ::System::Int32* StaticGet__RotateAroundSpeed()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0xEDA0);
-	}
 	static ::System::Int32* StaticGet__CopyCount()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0xEDA4);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0x141F0);
+	}
+	static ::System::Int32* StaticGet__ClipPlaneOffset()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0x141F4);
 	}
 	static ::System::Int32* StaticGet__RotateMax()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0xEDA8);
-	}
-	static ::System::Int32* StaticGet__GlobalTimeParamsBId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0xEDAC);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0x141F8);
 	}
 	static ::System::Int32* StaticGet__CopyIndex()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0xEDB0);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0x141FC);
+	}
+	static ::System::Int32* StaticGet__RotateTimeOffset()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0x14200);
+	}
+	static ::System::Int32* StaticGet__RotateAroundSpeed()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0x14204);
+	}
+	static ::System::Int32* StaticGet__GlobalTimeParamsBId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0x14208);
+	}
+	static ::System::Int32* StaticGet__RotateMin()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0x1420C);
+	}
+	static ::System::Int32* StaticGet__FractalAxis()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(DoctorStrangeBuildingMatrix_TypeDefinitionIndex)->GetStaticField(0x14210);
 	}
 	// static const ::System::String* shaderPath; // 0x0
 	::UnityEngine::GameObject* copyTarget; // 0x18

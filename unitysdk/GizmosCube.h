@@ -7,10 +7,10 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define GIZMOSCUBE_START_OFFSET UNITYSDK_OFFSET(0x17A31570)
-#define GIZMOSCUBE__CTOR_OFFSET UNITYSDK_OFFSET(0x17A316E0)
+#define GIZMOSCUBE_START_OFFSET UNITYSDK_OFFSET(0x15FDEA50)
+#define GIZMOSCUBE__CTOR_OFFSET UNITYSDK_OFFSET(0x15FDEBC0)
 
-inline static constexpr unsigned int GizmosCube_TypeDefinitionIndex = 71204;
+inline static constexpr unsigned int GizmosCube_TypeDefinitionIndex = 44020;
 
 class GizmosCube : public ::UnityEngine::MonoBehaviour
 {

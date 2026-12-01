@@ -7,12 +7,12 @@ namespace MiHoYo::SDK { class JSONObject; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MIHOYO_SDK_NETWORKRESPONSEMODELEX_TOJSONOBJECT_OFFSET UNITYSDK_OFFSET(0x1D377A50)
-#define MIHOYO_SDK_NETWORKRESPONSEMODELEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1D377D20)
+#define MIHOYO_SDK_NETWORKRESPONSEMODELEX_TOJSONOBJECT_OFFSET UNITYSDK_OFFSET(0x1E976F40)
+#define MIHOYO_SDK_NETWORKRESPONSEMODELEX__CTOR_OFFSET UNITYSDK_OFFSET(0x1E977210)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int NetworkResponseModelEx_TypeDefinitionIndex = 19434;
+	inline static constexpr unsigned int NetworkResponseModelEx_TypeDefinitionIndex = 20007;
 
 	class NetworkResponseModelEx : public ::System::Object
 	{

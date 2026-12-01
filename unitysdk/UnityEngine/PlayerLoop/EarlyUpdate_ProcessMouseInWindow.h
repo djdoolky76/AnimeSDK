@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_ProcessMouseInWindow_TypeDefinitionIndex = 5546;
+	inline static constexpr unsigned int EarlyUpdate_ProcessMouseInWindow_TypeDefinitionIndex = 5549;
 
 	struct alignas(4) EarlyUpdate_ProcessMouseInWindow
 	{

@@ -8,25 +8,25 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
 namespace UnityEngine::UI::Extension { class UILocalizationText; }
 
-#define UNITYENGINE_UI_EXTENSION_UILOCALIZATIONTEXT_DEFERMARKDIRTY_FLUSHALLREQUEST_OFFSET UNITYSDK_OFFSET(0x1CB71470)
-#define UNITYENGINE_UI_EXTENSION_UILOCALIZATIONTEXT_DEFERMARKDIRTY_REMOVEDEFERMARKDIRTYREQUEST_OFFSET UNITYSDK_OFFSET(0x1CB714E0)
-#define UNITYENGINE_UI_EXTENSION_UILOCALIZATIONTEXT_DEFERMARKDIRTY_REQUIREDEFERMARKDIRTY_OFFSET UNITYSDK_OFFSET(0x1CB711F0)
-#define UNITYENGINE_UI_EXTENSION_UILOCALIZATIONTEXT_DEFERMARKDIRTY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB715B0)
+#define UNITYENGINE_UI_EXTENSION_UILOCALIZATIONTEXT_DEFERMARKDIRTY_FLUSHALLREQUEST_OFFSET UNITYSDK_OFFSET(0x14CE9E00)
+#define UNITYENGINE_UI_EXTENSION_UILOCALIZATIONTEXT_DEFERMARKDIRTY_REMOVEDEFERMARKDIRTYREQUEST_OFFSET UNITYSDK_OFFSET(0x14CE9E70)
+#define UNITYENGINE_UI_EXTENSION_UILOCALIZATIONTEXT_DEFERMARKDIRTY_REQUIREDEFERMARKDIRTY_OFFSET UNITYSDK_OFFSET(0x14CE9B30)
+#define UNITYENGINE_UI_EXTENSION_UILOCALIZATIONTEXT_DEFERMARKDIRTY__CCTOR_OFFSET UNITYSDK_OFFSET(0x14CE9F40)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UILocalizationText_DeferMarkDirty_TypeDefinitionIndex = 69435;
+	inline static constexpr unsigned int UILocalizationText_DeferMarkDirty_TypeDefinitionIndex = 68356;
 
 	class UILocalizationText_DeferMarkDirty : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::HashSet_1<::UnityEngine::UI::Extension::UILocalizationText*>** StaticGet__requests()
 		{
-			return (::System::Collections::Generic::HashSet_1<::UnityEngine::UI::Extension::UILocalizationText*>**)Il2CppClass::FromTypeDefinitionIndex(UILocalizationText_DeferMarkDirty_TypeDefinitionIndex)->GetStaticField(0x45B50);
+			return (::System::Collections::Generic::HashSet_1<::UnityEngine::UI::Extension::UILocalizationText*>**)Il2CppClass::FromTypeDefinitionIndex(UILocalizationText_DeferMarkDirty_TypeDefinitionIndex)->GetStaticField(0x45AA0);
 		}
 		static ::Foundation::Coroutine::CoroutineHandle* StaticGet__deferHandle()
 		{
-			return (::Foundation::Coroutine::CoroutineHandle*)Il2CppClass::FromTypeDefinitionIndex(UILocalizationText_DeferMarkDirty_TypeDefinitionIndex)->GetStaticField(0x10170);
+			return (::Foundation::Coroutine::CoroutineHandle*)Il2CppClass::FromTypeDefinitionIndex(UILocalizationText_DeferMarkDirty_TypeDefinitionIndex)->GetStaticField(0x10B30);
 		}
 
 		static ::System::Void _cctor()

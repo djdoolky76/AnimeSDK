@@ -3,7 +3,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int Direction_TypeDefinitionIndex = 6483;
+	inline static constexpr unsigned int Direction_TypeDefinitionIndex = 6486;
 
 	enum class Direction : ::System::Int32
 	{

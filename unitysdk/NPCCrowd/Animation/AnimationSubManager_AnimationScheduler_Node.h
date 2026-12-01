@@ -4,11 +4,11 @@
 #include "unitysdk/NPCCrowd/Animation/AnimationSubManager_AnimationScheduler_NodeFlag.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ANIMATIONSCHEDULER_NODE_EQUALS_OFFSET UNITYSDK_OFFSET(0x5977B0)
+#define NPCCROWD_ANIMATION_ANIMATIONSUBMANAGER_ANIMATIONSCHEDULER_NODE_EQUALS_OFFSET UNITYSDK_OFFSET(0x59BEE0)
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_Node_TypeDefinitionIndex = 81190;
+	inline static constexpr unsigned int AnimationSubManager_AnimationScheduler_Node_TypeDefinitionIndex = 84353;
 
 	struct alignas(4) AnimationSubManager_AnimationScheduler_Node
 	{

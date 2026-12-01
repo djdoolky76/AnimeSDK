@@ -6,7 +6,7 @@ namespace System { class Action; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityMiniMenuWidgetController_SUnlockAnimInfo_TypeDefinitionIndex = 68966;
+	inline static constexpr unsigned int UIMainCityMiniMenuWidgetController_SUnlockAnimInfo_TypeDefinitionIndex = 42197;
 
 	struct alignas(8) UIMainCityMiniMenuWidgetController_SUnlockAnimInfo
 	{

@@ -3,7 +3,7 @@
 
 namespace ICSharpCode::SharpZipLib::Zip
 {
-	inline static constexpr unsigned int ZipEntryFactory_TimeSetting_TypeDefinitionIndex = 6862;
+	inline static constexpr unsigned int ZipEntryFactory_TimeSetting_TypeDefinitionIndex = 6865;
 
 	enum class ZipEntryFactory_TimeSetting : ::System::Int32
 	{

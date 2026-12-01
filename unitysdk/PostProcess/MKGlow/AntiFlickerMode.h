@@ -3,11 +3,11 @@
 
 namespace PostProcess::MKGlow
 {
-	inline static constexpr unsigned int AntiFlickerMode_TypeDefinitionIndex = 27180;
+	inline static constexpr unsigned int AntiFlickerMode_TypeDefinitionIndex = 28267;
 
 	enum class AntiFlickerMode : ::System::Int32
 	{
-		Strong = 1,
 		Balanced = 0,
+		Strong = 1,
 	};
 }

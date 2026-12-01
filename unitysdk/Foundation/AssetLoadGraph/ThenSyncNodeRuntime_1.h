@@ -5,7 +5,7 @@ namespace Foundation::AssetLoadGraph { template <typename T> class ThenSyncNode_
 
 namespace Foundation::AssetLoadGraph
 {
-	inline static constexpr unsigned int ThenSyncNodeRuntime_1_TypeDefinitionIndex = 8262;
+	inline static constexpr unsigned int ThenSyncNodeRuntime_1_TypeDefinitionIndex = 8029;
 
 	template <typename T>
 	class ThenSyncNodeRuntime_1

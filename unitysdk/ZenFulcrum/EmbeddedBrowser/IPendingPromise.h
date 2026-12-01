@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int IPendingPromise_TypeDefinitionIndex = 32816;
+	inline static constexpr unsigned int IPendingPromise_TypeDefinitionIndex = 33724;
 
 	class IPendingPromise
 	{

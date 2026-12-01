@@ -3,7 +3,7 @@
 
 namespace Share
 {
-	inline static constexpr unsigned int ENpcType_TypeDefinitionIndex = 10363;
+	inline static constexpr unsigned int ENpcType_TypeDefinitionIndex = 11857;
 
 	enum class ENpcType : ::System::Int16
 	{

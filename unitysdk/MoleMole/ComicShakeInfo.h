@@ -4,17 +4,17 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define MOLEMOLE_COMICSHAKEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC2FC10)
+#define MOLEMOLE_COMICSHAKEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x21374EC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicShakeInfo_TypeDefinitionIndex = 32213;
+	inline static constexpr unsigned int ComicShakeInfo_TypeDefinitionIndex = 33121;
 
 	class ComicShakeInfo : public ::System::Object
 	{
 	public:
-		::UnityEngine::Vector2 shakePivot; // 0x10
-		::MoleMole::ComicImgPart imgTarget; // 0x18
+		::MoleMole::ComicImgPart imgTarget; // 0x10
+		::UnityEngine::Vector2 shakePivot; // 0x14
 
 		::System::Void _ctor()
 		{

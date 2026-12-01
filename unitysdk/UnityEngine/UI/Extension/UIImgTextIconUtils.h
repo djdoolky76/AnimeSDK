@@ -5,52 +5,52 @@
 #include "unitysdk/System/ValueTuple_2.h"
 #include "unitysdk/UnityEngine/UI/Extension/UITextTagReplacer_Matched.h"
 
-class GJDLKFAMLAC;
+class ANGDGHALPMF;
 namespace System { class String; }
 namespace System::Text { class StringBuilder; }
 namespace UnityEngine::UI::Extension { class IImgIconLoader; }
 
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_BUILDICONQUAD_OFFSET UNITYSDK_OFFSET(0x1BA0B400)
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GENTOKENMATCHER_OFFSET UNITYSDK_OFFSET(0x1BA0B590)
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GETACTIONICONQUAD_OFFSET UNITYSDK_OFFSET(0x1BA0BD30)
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GETICONMAPQUAD_OFFSET UNITYSDK_OFFSET(0x1BA0BBD0)
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GETPREFIX_OFFSET UNITYSDK_OFFSET(0x1BA0B2F0)
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GETQUAD_OFFSET UNITYSDK_OFFSET(0x1BA0BA90)
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_READFLOAT_OFFSET UNITYSDK_OFFSET(0x1BA0C450)
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_READNAME_OFFSET UNITYSDK_OFFSET(0x1BA0C310)
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_REPLACEICONTAG_OFFSET UNITYSDK_OFFSET(0x1BA0B650)
-#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1BA0C510)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_BUILDICONQUAD_OFFSET UNITYSDK_OFFSET(0x1CB24B50)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GENTOKENMATCHER_OFFSET UNITYSDK_OFFSET(0x1CB24CE0)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GETACTIONICONQUAD_OFFSET UNITYSDK_OFFSET(0x1CB254A0)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GETICONMAPQUAD_OFFSET UNITYSDK_OFFSET(0x1CB25320)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GETPREFIX_OFFSET UNITYSDK_OFFSET(0x1CB24A40)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GETQUAD_OFFSET UNITYSDK_OFFSET(0x1CB251E0)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_READFLOAT_OFFSET UNITYSDK_OFFSET(0x1CB25BF0)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_READNAME_OFFSET UNITYSDK_OFFSET(0x1CB25AB0)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_REPLACEICONTAG_OFFSET UNITYSDK_OFFSET(0x1CB24DA0)
+#define UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB25CB0)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UIImgTextIconUtils_TypeDefinitionIndex = 91534;
+	inline static constexpr unsigned int UIImgTextIconUtils_TypeDefinitionIndex = 89513;
 
 	class UIImgTextIconUtils : public ::System::Object
 	{
 	public:
-		static ::GJDLKFAMLAC** StaticGet__quadMatchers()
+		static ::UnityEngine::UI::Extension::IImgIconLoader** StaticGet__curLoader()
 		{
-			return (::GJDLKFAMLAC**)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x45B30);
-		}
-		static ::Il2CppArray<::System::String*>** StaticGet__Prefix()
-		{
-			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x45B38);
+			return (::UnityEngine::UI::Extension::IImgIconLoader**)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x45A80);
 		}
 		static ::Il2CppArray<::System::String*>** StaticGet__Word()
 		{
-			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x45B40);
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x45A88);
 		}
-		static ::UnityEngine::UI::Extension::IImgIconLoader** StaticGet__curLoader()
+		static ::Il2CppArray<::System::String*>** StaticGet__Prefix()
 		{
-			return (::UnityEngine::UI::Extension::IImgIconLoader**)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x45B48);
+			return (::Il2CppArray<::System::String*>**)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x45A90);
+		}
+		static ::ANGDGHALPMF** StaticGet__quadMatchers()
+		{
+			return (::ANGDGHALPMF**)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x45A98);
 		}
 		static ::System::Boolean* StaticGet__curImgBestFit()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x10160);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x10B20);
 		}
 		static ::System::Int32* StaticGet__curStandFontSize()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x10164);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(UIImgTextIconUtils_TypeDefinitionIndex)->GetStaticField(0x10B24);
 		}
 		// static const ::System::String* OVERRIDE_HEIGHT_KEY; // 0x0
 
@@ -69,9 +69,9 @@ namespace UnityEngine::UI::Extension
 			return ((::System::String*(*)(::System::String*, ::UnityEngine::UI::Extension::IImgIconLoader*, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_BUILDICONQUAD_OFFSET))(inStr, iconLoader, imgBestFit, standFontSize);
 		}
 
-		static ::GJDLKFAMLAC* GenTokenMatcher()
+		static ::ANGDGHALPMF* GenTokenMatcher()
 		{
-			return ((::GJDLKFAMLAC*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GENTOKENMATCHER_OFFSET))();
+			return ((::ANGDGHALPMF*(*)())((::PBYTE)hIl2Cpp + UNITYENGINE_UI_EXTENSION_UIIMGTEXTICONUTILS_GENTOKENMATCHER_OFFSET))();
 		}
 
 		static ::System::Void ReplaceIconTag(::System::String* rawStr, ::UnityEngine::UI::Extension::UITextTagReplacer_Matched matched, ::System::Text::StringBuilder* sb)

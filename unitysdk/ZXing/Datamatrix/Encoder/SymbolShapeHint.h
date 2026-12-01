@@ -3,7 +3,7 @@
 
 namespace ZXing::Datamatrix::Encoder
 {
-	inline static constexpr unsigned int SymbolShapeHint_TypeDefinitionIndex = 18644;
+	inline static constexpr unsigned int SymbolShapeHint_TypeDefinitionIndex = 19216;
 
 	enum class SymbolShapeHint : ::System::Int32
 	{

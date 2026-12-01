@@ -3,7 +3,7 @@
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessboardCallableFunctionNode_2_TypeDefinitionIndex = 62924;
+	inline static constexpr unsigned int ChessboardCallableFunctionNode_2_TypeDefinitionIndex = 44945;
 
 	template <typename T1, typename T2>
 	class ChessboardCallableFunctionNode_2

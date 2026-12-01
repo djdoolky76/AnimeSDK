@@ -4,7 +4,7 @@
 
 namespace ParadoxNotion
 {
-	inline static constexpr unsigned int ActionCall_6_TypeDefinitionIndex = 29580;
+	inline static constexpr unsigned int ActionCall_6_TypeDefinitionIndex = 30869;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6>
 	class ActionCall_6 : public ::System::MulticastDelegate

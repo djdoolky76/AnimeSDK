@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/NapLightData.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_LIGHTDATAFORCPU_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x1E84E450)
-#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_LIGHTDATAFORCPU__CTOR_OFFSET UNITYSDK_OFFSET(0x1E84E4C0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_LIGHTDATAFORCPU_ALLOCATE_OFFSET UNITYSDK_OFFSET(0x1FF64310)
+#define UNITYENGINE_NAPRENDERPIPELINE0_LIGHTLOOP_LIGHTDATAFORCPU__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF64380)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int LightLoop_LightDataForCPU_TypeDefinitionIndex = 6013;
+	inline static constexpr unsigned int LightLoop_LightDataForCPU_TypeDefinitionIndex = 6016;
 
 	class LightLoop_LightDataForCPU : public ::System::Object
 	{

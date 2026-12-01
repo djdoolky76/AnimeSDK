@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_TIMELINE_COMICSHAKEEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF1B6E0)
+#define UNITYENGINE_TIMELINE_COMICSHAKEEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x21680B10)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ComicShakeEvent_TypeDefinitionIndex = 32421;
+	inline static constexpr unsigned int ComicShakeEvent_TypeDefinitionIndex = 33329;
 
 	class ComicShakeEvent : public ::UnityEngine::Timeline::LogicEventBase
 	{

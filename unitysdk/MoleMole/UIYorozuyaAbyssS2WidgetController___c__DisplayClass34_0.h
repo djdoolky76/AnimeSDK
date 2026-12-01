@@ -4,12 +4,12 @@
 
 namespace MoleMole { class UIYorozuyaAbyssS2WidgetController; }
 
-#define MOLEMOLE_UIYOROZUYAABYSSS2WIDGETCONTROLLER___C__DISPLAYCLASS34_0__CTOR_OFFSET UNITYSDK_OFFSET(0x11388BC0)
-#define MOLEMOLE_UIYOROZUYAABYSSS2WIDGETCONTROLLER___C__DISPLAYCLASS34_0__SETCHAPTERSCROLLVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x11388BD0)
+#define MOLEMOLE_UIYOROZUYAABYSSS2WIDGETCONTROLLER___C__DISPLAYCLASS34_0__CTOR_OFFSET UNITYSDK_OFFSET(0x13FB1620)
+#define MOLEMOLE_UIYOROZUYAABYSSS2WIDGETCONTROLLER___C__DISPLAYCLASS34_0__SETCHAPTERSCROLLVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x13FB1630)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIYorozuyaAbyssS2WidgetController___c__DisplayClass34_0_TypeDefinitionIndex = 74362;
+	inline static constexpr unsigned int UIYorozuyaAbyssS2WidgetController___c__DisplayClass34_0_TypeDefinitionIndex = 64305;
 
 	class UIYorozuyaAbyssS2WidgetController___c__DisplayClass34_0 : public ::System::Object
 	{

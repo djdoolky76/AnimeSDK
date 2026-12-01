@@ -3,7 +3,7 @@
 
 namespace Plugins::TA
 {
-	inline static constexpr unsigned int CGCustomGlobalAnimation_CustomDataType_TypeDefinitionIndex = 36720;
+	inline static constexpr unsigned int CGCustomGlobalAnimation_CustomDataType_TypeDefinitionIndex = 37638;
 
 	enum class CGCustomGlobalAnimation_CustomDataType : ::System::Int32
 	{

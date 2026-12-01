@@ -7,12 +7,12 @@ namespace UnityEngine::NAPRenderPipeline0 { class ClampedFloatParameter; }
 namespace UnityEngine::NAPRenderPipeline0 { class FloatParameter; }
 namespace UnityEngine::NAPRenderPipeline0 { class FloatRangeParameter; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_AUTOEXPOSURE_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x1EA3E2B0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_AUTOEXPOSURE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA3E320)
+#define UNITYENGINE_RENDERING_UNIVERSAL_AUTOEXPOSURE_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x200130C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_AUTOEXPOSURE__CTOR_OFFSET UNITYSDK_OFFSET(0x20013130)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int AutoExposure_TypeDefinitionIndex = 26964;
+	inline static constexpr unsigned int AutoExposure_TypeDefinitionIndex = 27423;
 
 	class AutoExposure : public ::UnityEngine::NAPRenderPipeline0::VolumeComponent
 	{

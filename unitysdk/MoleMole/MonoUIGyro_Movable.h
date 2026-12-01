@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOUIGYRO_MOVABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1469E0D0)
+#define MOLEMOLE_MONOUIGYRO_MOVABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x164B8FD0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUIGyro_Movable_TypeDefinitionIndex = 56640;
+	inline static constexpr unsigned int MonoUIGyro_Movable_TypeDefinitionIndex = 65856;
 
 	class MonoUIGyro_Movable : public ::System::Object
 	{

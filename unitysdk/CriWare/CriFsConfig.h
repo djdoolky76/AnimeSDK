@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define CRIWARE_CRIFSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD1D310)
+#define CRIWARE_CRIFSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x2144DF40)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriFsConfig_TypeDefinitionIndex = 34548;
+	inline static constexpr unsigned int CriFsConfig_TypeDefinitionIndex = 35456;
 
 	class CriFsConfig : public ::System::Object
 	{

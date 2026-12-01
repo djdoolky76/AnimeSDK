@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int ISkeletonAnimation_TypeDefinitionIndex = 38177;
+	inline static constexpr unsigned int ISkeletonAnimation_TypeDefinitionIndex = 39097;
 
 	class ISkeletonAnimation
 	{

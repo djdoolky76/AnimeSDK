@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHackInteractPointChildWindowController_UIState_TypeDefinitionIndex = 65464;
+	inline static constexpr unsigned int UIHackInteractPointChildWindowController_UIState_TypeDefinitionIndex = 95791;
 
 	enum class UIHackInteractPointChildWindowController_UIState : ::System::Int32
 	{
-		Interactive = 2,
-		Active = 1,
 		Inactive = 0,
+		Active = 1,
+		Interactive = 2,
 	};
 }

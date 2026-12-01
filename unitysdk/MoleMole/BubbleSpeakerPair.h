@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BubbleSpeakerPair_TypeDefinitionIndex = 87697;
+	inline static constexpr unsigned int BubbleSpeakerPair_TypeDefinitionIndex = 58950;
 
 	struct alignas(8) BubbleSpeakerPair
 	{

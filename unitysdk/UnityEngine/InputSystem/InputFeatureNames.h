@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem
 {
-	inline static constexpr unsigned int InputFeatureNames_TypeDefinitionIndex = 31750;
+	inline static constexpr unsigned int InputFeatureNames_TypeDefinitionIndex = 32658;
 
 	class InputFeatureNames : public ::System::Object
 	{

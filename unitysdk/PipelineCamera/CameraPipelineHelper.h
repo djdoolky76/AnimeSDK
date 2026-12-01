@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraPipelineHelper_TypeDefinitionIndex = 36185;
+	inline static constexpr unsigned int CameraPipelineHelper_TypeDefinitionIndex = 37102;
 
 	class CameraPipelineHelper : public ::System::Object
 	{

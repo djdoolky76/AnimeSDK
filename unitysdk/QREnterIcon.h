@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-class EABNMEAOMOE_JEHGCOHMOEO;
+class PAEKHKMOGAP_CAKKLAAHEGK;
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define QRENTERICON_INITBUTTONTIPS_OFFSET UNITYSDK_OFFSET(0x6A3A80)
-#define QRENTERICON_ONENTERAPPICON_OFFSET UNITYSDK_OFFSET(0x6A3A90)
-#define QRENTERICON_ONEXITAPPICON_OFFSET UNITYSDK_OFFSET(0x6A3AA0)
+#define QRENTERICON_INITBUTTONTIPS_OFFSET UNITYSDK_OFFSET(0x99B960)
+#define QRENTERICON_ONENTERAPPICON_OFFSET UNITYSDK_OFFSET(0x99B970)
+#define QRENTERICON_ONEXITAPPICON_OFFSET UNITYSDK_OFFSET(0x99B980)
 
-inline static constexpr unsigned int QREnterIcon_TypeDefinitionIndex = 43057;
+inline static constexpr unsigned int QREnterIcon_TypeDefinitionIndex = 50159;
 
 struct alignas(8) QREnterIcon
 {
-	::EABNMEAOMOE_JEHGCOHMOEO* appIconView; // 0x10
+	::PAEKHKMOGAP_CAKKLAAHEGK* appIconView; // 0x10
 	::UnityEngine::GameObject* iconGameObject; // 0x18
 	::System::Boolean isCreated; // 0x20
 	::System::Byte _padding0[0x7];

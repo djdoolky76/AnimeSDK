@@ -4,7 +4,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int NativeArrayExtensions_TypeDefinitionIndex = 27690;
+	inline static constexpr unsigned int NativeArrayExtensions_TypeDefinitionIndex = 28584;
 
 	class NativeArrayExtensions : public ::System::Object
 	{

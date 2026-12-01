@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Tilemaps
 {
-	inline static constexpr unsigned int Tile_ColliderType_TypeDefinitionIndex = 95410;
+	inline static constexpr unsigned int Tile_ColliderType_TypeDefinitionIndex = 99305;
 
 	enum class Tile_ColliderType : ::System::Int32
 	{

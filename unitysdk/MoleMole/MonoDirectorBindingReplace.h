@@ -11,28 +11,28 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Object; }
 namespace UnityEngine::Playables { class PlayableDirector; }
 
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_AWAKE_OFFSET UNITYSDK_OFFSET(0x119362F0)
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_COLLECTBINDINGDICT_OFFSET UNITYSDK_OFFSET(0x11936340)
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_COLLECTBRANCHBINDINGDICT_OFFSET UNITYSDK_OFFSET(0x11936D50)
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_GETTRACKBINDING_OFFSET UNITYSDK_OFFSET(0x11937DD0)
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_GET_ISBRANCHTIMELINEV2_OFFSET UNITYSDK_OFFSET(0x11936290)
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_ISANIMATIONTRACK_OFFSET UNITYSDK_OFFSET(0x11938260)
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKBLENDTARGET_OFFSET UNITYSDK_OFFSET(0x11938540)
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKOUTPUTWEIGHT_1_OFFSET UNITYSDK_OFFSET(0x11938A10)
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKOUTPUTWEIGHT_OFFSET UNITYSDK_OFFSET(0x11938890)
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETTRACKDYNAMIC_OFFSET UNITYSDK_OFFSET(0x11937950)
-#define MOLEMOLE_MONODIRECTORBINDINGREPLACE__CTOR_OFFSET UNITYSDK_OFFSET(0x11938D20)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_AWAKE_OFFSET UNITYSDK_OFFSET(0x16E7CD70)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_COLLECTBINDINGDICT_OFFSET UNITYSDK_OFFSET(0x16E7CDC0)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_COLLECTBRANCHBINDINGDICT_OFFSET UNITYSDK_OFFSET(0x16E7D7D0)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_GETTRACKBINDING_OFFSET UNITYSDK_OFFSET(0x16E7E850)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_GET_ISBRANCHTIMELINEV2_OFFSET UNITYSDK_OFFSET(0x16E7CD10)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_ISANIMATIONTRACK_OFFSET UNITYSDK_OFFSET(0x16E7ECE0)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKBLENDTARGET_OFFSET UNITYSDK_OFFSET(0x16E7EFC0)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKOUTPUTWEIGHT_1_OFFSET UNITYSDK_OFFSET(0x16E7F490)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKOUTPUTWEIGHT_OFFSET UNITYSDK_OFFSET(0x16E7F310)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETTRACKDYNAMIC_OFFSET UNITYSDK_OFFSET(0x16E7E3D0)
+#define MOLEMOLE_MONODIRECTORBINDINGREPLACE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E7F7A0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoDirectorBindingReplace_TypeDefinitionIndex = 39441;
+	inline static constexpr unsigned int MonoDirectorBindingReplace_TypeDefinitionIndex = 53313;
 
 	class MonoDirectorBindingReplace : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		::UnityEngine::Playables::PlayableDirector* LEMDDJFGKMM; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Playables::PlayableBinding>* MMMIGECPPGC; // 0x20
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::Playables::PlayableDirector*, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Playables::PlayableBinding>*>* OMLLIEBPGAA; // 0x28
+		::UnityEngine::Playables::PlayableDirector* OIAMPNIFPEA; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Playables::PlayableBinding>* LMEIPEDJFFF; // 0x20
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::Playables::PlayableDirector*, ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Playables::PlayableBinding>*>* POPHBEKCELD; // 0x28
 
 		::System::Void _ctor()
 		{
@@ -59,34 +59,34 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_COLLECTBRANCHBINDINGDICT_OFFSET))(this);
 		}
 
-		::System::Void SetTrackDynamic(::System::String* BAJMDFNHLNN, ::UnityEngine::GameObject* NJOAJLDJCCJ)
+		::System::Void SetTrackDynamic(::System::String* ECDJPJAADOJ, ::UnityEngine::GameObject* GMMOMGHMCJI)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETTRACKDYNAMIC_OFFSET))(this, BAJMDFNHLNN, NJOAJLDJCCJ);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETTRACKDYNAMIC_OFFSET))(this, ECDJPJAADOJ, GMMOMGHMCJI);
 		}
 
-		::UnityEngine::Object* GetTrackBinding(::System::String* BAJMDFNHLNN)
+		::UnityEngine::Object* GetTrackBinding(::System::String* ECDJPJAADOJ)
 		{
-			return ((::UnityEngine::Object*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_GETTRACKBINDING_OFFSET))(this, BAJMDFNHLNN);
+			return ((::UnityEngine::Object*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_GETTRACKBINDING_OFFSET))(this, ECDJPJAADOJ);
 		}
 
-		::System::Boolean IsAnimationTrack(::System::String* BAJMDFNHLNN)
+		::System::Boolean IsAnimationTrack(::System::String* ECDJPJAADOJ)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_ISANIMATIONTRACK_OFFSET))(this, BAJMDFNHLNN);
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_ISANIMATIONTRACK_OFFSET))(this, ECDJPJAADOJ);
 		}
 
-		::System::Void SetAnimationTrackBlendTarget(::System::String* BAJMDFNHLNN, ::UnityEngine::Animations::BlendTarget FECIHLIHCJL)
+		::System::Void SetAnimationTrackBlendTarget(::System::String* ECDJPJAADOJ, ::UnityEngine::Animations::BlendTarget LGBOAOHEGDH)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Animations::BlendTarget))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKBLENDTARGET_OFFSET))(this, BAJMDFNHLNN, FECIHLIHCJL);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::Animations::BlendTarget))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKBLENDTARGET_OFFSET))(this, ECDJPJAADOJ, LGBOAOHEGDH);
 		}
 
-		::System::Void SetAnimationTrackOutputWeight(::System::Collections::Generic::List_1<::System::String*>* NCCEFMKIKBA, ::System::Single IECOJPMPJMP)
+		::System::Void SetAnimationTrackOutputWeight(::System::Collections::Generic::List_1<::System::String*>* OODHDDGGGCA, ::System::Single PINOEPMCMDB)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::String*>*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKOUTPUTWEIGHT_OFFSET))(this, NCCEFMKIKBA, IECOJPMPJMP);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::String*>*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKOUTPUTWEIGHT_OFFSET))(this, OODHDDGGGCA, PINOEPMCMDB);
 		}
 
-		::System::Void SetAnimationTrackOutputWeight_1(::System::String* BAJMDFNHLNN, ::System::Single IECOJPMPJMP)
+		::System::Void SetAnimationTrackOutputWeight_1(::System::String* ECDJPJAADOJ, ::System::Single PINOEPMCMDB)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKOUTPUTWEIGHT_1_OFFSET))(this, BAJMDFNHLNN, IECOJPMPJMP);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_MONODIRECTORBINDINGREPLACE_SETANIMATIONTRACKOUTPUTWEIGHT_1_OFFSET))(this, ECDJPJAADOJ, PINOEPMCMDB);
 		}
 	};
 }

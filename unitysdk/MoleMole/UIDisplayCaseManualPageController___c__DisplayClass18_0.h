@@ -6,18 +6,18 @@
 namespace MoleMole { class UIDisplayCaseManualPageController; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_UIDISPLAYCASEMANUALPAGECONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x19990210)
-#define MOLEMOLE_UIDISPLAYCASEMANUALPAGECONTROLLER___C__DISPLAYCLASS18_0__ONRTBUILT_B__0_OFFSET UNITYSDK_OFFSET(0x19990220)
+#define MOLEMOLE_UIDISPLAYCASEMANUALPAGECONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B258CB0)
+#define MOLEMOLE_UIDISPLAYCASEMANUALPAGECONTROLLER___C__DISPLAYCLASS18_0__ONRTBUILT_B__0_OFFSET UNITYSDK_OFFSET(0x1B258CC0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDisplayCaseManualPageController___c__DisplayClass18_0_TypeDefinitionIndex = 44007;
+	inline static constexpr unsigned int UIDisplayCaseManualPageController___c__DisplayClass18_0_TypeDefinitionIndex = 66058;
 
 	class UIDisplayCaseManualPageController___c__DisplayClass18_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* go; // 0x10
-		::MoleMole::UIDisplayCaseManualPageController* __4__this; // 0x18
+		::MoleMole::UIDisplayCaseManualPageController* __4__this; // 0x10
+		::UnityEngine::GameObject* go; // 0x18
 
 		::System::Void _ctor()
 		{

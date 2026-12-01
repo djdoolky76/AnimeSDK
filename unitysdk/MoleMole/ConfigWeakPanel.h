@@ -6,11 +6,11 @@ namespace MoleMole { class ConfigWeakPanel_CWeakPanelColor; }
 namespace MoleMole { class ConfigWeakPanel_CWeakPanelColorDic; }
 namespace MoleMole { class ConfigWeakPanel_CWeakPanelRampColor; }
 
-#define MOLEMOLE_CONFIGWEAKPANEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4566E0)
+#define MOLEMOLE_CONFIGWEAKPANEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCB110)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigWeakPanel_TypeDefinitionIndex = 85869;
+	inline static constexpr unsigned int ConfigWeakPanel_TypeDefinitionIndex = 63646;
 
 	class ConfigWeakPanel : public ::System::Object
 	{

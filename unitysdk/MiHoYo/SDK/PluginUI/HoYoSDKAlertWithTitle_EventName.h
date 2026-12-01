@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int HoYoSDKAlertWithTitle_EventName_TypeDefinitionIndex = 35770;
+	inline static constexpr unsigned int HoYoSDKAlertWithTitle_EventName_TypeDefinitionIndex = 36685;
 
 	class HoYoSDKAlertWithTitle_EventName : public ::System::Object
 	{

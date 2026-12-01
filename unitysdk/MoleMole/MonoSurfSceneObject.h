@@ -2,38 +2,38 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/Config/SurfGameTriggerDataEntry.h"
 #include "unitysdk/MoleMole/MonoSceneObjectBase.h"
-#include "unitysdk/LGNMDDLDMMN.h"
+#include "unitysdk/EACFBFMICMJ.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 
 namespace MoleMole { class MonoTriggerEventDispatcher; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace UnityEngine { class Collider; }
 
-#define MOLEMOLE_MONOSURFSCENEOBJECT_DALOAOKJKLM_OFFSET UNITYSDK_OFFSET(0x11946570)
-#define MOLEMOLE_MONOSURFSCENEOBJECT_DGAHJACDEGM_OFFSET UNITYSDK_OFFSET(0x119463C0)
-#define MOLEMOLE_MONOSURFSCENEOBJECT_EFCEJPPPGEE_OFFSET UNITYSDK_OFFSET(0x11946840)
-#define MOLEMOLE_MONOSURFSCENEOBJECT_GETROTATION_OFFSET UNITYSDK_OFFSET(0x11946B90)
-#define MOLEMOLE_MONOSURFSCENEOBJECT_JBIMGICMDHM_OFFSET UNITYSDK_OFFSET(0x11946A60)
-#define MOLEMOLE_MONOSURFSCENEOBJECT_LBIAMHEKNKC_OFFSET UNITYSDK_OFFSET(0x11946B30)
-#define MOLEMOLE_MONOSURFSCENEOBJECT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x11946520)
-#define MOLEMOLE_MONOSURFSCENEOBJECT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x11946320)
-#define MOLEMOLE_MONOSURFSCENEOBJECT_ONTRIGGEREVENT_OFFSET UNITYSDK_OFFSET(0x11946730)
-#define MOLEMOLE_MONOSURFSCENEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x11946C20)
+#define MOLEMOLE_MONOSURFSCENEOBJECT_BPAAFPJHJHM_OFFSET UNITYSDK_OFFSET(0x16E8E390)
+#define MOLEMOLE_MONOSURFSCENEOBJECT_CLGADMPFDHC_OFFSET UNITYSDK_OFFSET(0x16E8DDD0)
+#define MOLEMOLE_MONOSURFSCENEOBJECT_FNLKHGOKJHH_OFFSET UNITYSDK_OFFSET(0x16E8E0A0)
+#define MOLEMOLE_MONOSURFSCENEOBJECT_GETROTATION_OFFSET UNITYSDK_OFFSET(0x16E8E3F0)
+#define MOLEMOLE_MONOSURFSCENEOBJECT_HANBNCACEJA_OFFSET UNITYSDK_OFFSET(0x16E8E2C0)
+#define MOLEMOLE_MONOSURFSCENEOBJECT_NFPADAJEDDJ_OFFSET UNITYSDK_OFFSET(0x16E8DC20)
+#define MOLEMOLE_MONOSURFSCENEOBJECT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x16E8DD80)
+#define MOLEMOLE_MONOSURFSCENEOBJECT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16E8DB80)
+#define MOLEMOLE_MONOSURFSCENEOBJECT_ONTRIGGEREVENT_OFFSET UNITYSDK_OFFSET(0x16E8DF90)
+#define MOLEMOLE_MONOSURFSCENEOBJECT__CTOR_OFFSET UNITYSDK_OFFSET(0x16E8E480)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoSurfSceneObject_TypeDefinitionIndex = 71882;
+	inline static constexpr unsigned int MonoSurfSceneObject_TypeDefinitionIndex = 96902;
 
 	class MonoSurfSceneObject : public ::MoleMole::MonoSceneObjectBase
 	{
 	public:
-		::UnityEngine::Collider* TriggerCollider; // 0x38
-		::System::Int32 SurfSceneObjectID; // 0x40
+		::UnityEngine::Collider* TriggerCollider; // 0x30
+		::System::Int32 SurfSceneObjectID; // 0x38
 		::System::Byte _padding0[0x4];
-		::MoleMole::Config::SurfGameTriggerDataEntry CEJENBBHBBG; // 0x48
-		::System::Boolean HLAGLLJGOHB; // 0x60
+		::MoleMole::Config::SurfGameTriggerDataEntry JHGIBLBPCCG; // 0x40
+		::System::Boolean GOMNAPJGNLG; // 0x58
 		::System::Byte _padding1[0x7];
-		::System::Collections::Generic::HashSet_1<::MoleMole::MonoTriggerEventDispatcher*>* FHFACCFPKOC; // 0x68
+		::System::Collections::Generic::HashSet_1<::MoleMole::MonoTriggerEventDispatcher*>* DKFIIJMBPHG; // 0x60
 
 		::System::Void _ctor()
 		{
@@ -50,9 +50,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_ONDISABLE_OFFSET))(this);
 		}
 
-		::System::Void OnTriggerEvent(::LGNMDDLDMMN FFNKDGGHBPP)
+		::System::Void OnTriggerEvent(::EACFBFMICMJ CKIBKCOOHPF)
 		{
-			return ((::System::Void(*)(::PVOID, ::LGNMDDLDMMN))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_ONTRIGGEREVENT_OFFSET))(this, FFNKDGGHBPP);
+			return ((::System::Void(*)(::PVOID, ::EACFBFMICMJ))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_ONTRIGGEREVENT_OFFSET))(this, CKIBKCOOHPF);
 		}
 
 		::UnityEngine::Quaternion GetRotation()
@@ -60,29 +60,29 @@ namespace MoleMole
 			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_GETROTATION_OFFSET))(this);
 		}
 
-		::System::Void DGAHJACDEGM(::MoleMole::MonoTriggerEventDispatcher* ICILGJFKNDB)
+		::System::Void FNLKHGOKJHH(::EACFBFMICMJ CKIBKCOOHPF)
 		{
-			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoTriggerEventDispatcher*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_DGAHJACDEGM_OFFSET))(this, ICILGJFKNDB);
+			return ((::System::Void(*)(::PVOID, ::EACFBFMICMJ))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_FNLKHGOKJHH_OFFSET))(this, CKIBKCOOHPF);
 		}
 
-		::System::Void DALOAOKJKLM()
+		::System::Void BPAAFPJHJHM(::EACFBFMICMJ CKIBKCOOHPF)
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_DALOAOKJKLM_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID, ::EACFBFMICMJ))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_BPAAFPJHJHM_OFFSET))(this, CKIBKCOOHPF);
 		}
 
-		::System::Void LBIAMHEKNKC(::LGNMDDLDMMN FFNKDGGHBPP)
+		::System::Void NFPADAJEDDJ(::MoleMole::MonoTriggerEventDispatcher* BJAOLGEBLML)
 		{
-			return ((::System::Void(*)(::PVOID, ::LGNMDDLDMMN))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_LBIAMHEKNKC_OFFSET))(this, FFNKDGGHBPP);
+			return ((::System::Void(*)(::PVOID, ::MoleMole::MonoTriggerEventDispatcher*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_NFPADAJEDDJ_OFFSET))(this, BJAOLGEBLML);
 		}
 
-		::System::Void EFCEJPPPGEE(::LGNMDDLDMMN FFNKDGGHBPP)
+		::System::Void CLGADMPFDHC()
 		{
-			return ((::System::Void(*)(::PVOID, ::LGNMDDLDMMN))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_EFCEJPPPGEE_OFFSET))(this, FFNKDGGHBPP);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_CLGADMPFDHC_OFFSET))(this);
 		}
 
-		::System::Void JBIMGICMDHM(::LGNMDDLDMMN FFNKDGGHBPP)
+		::System::Void HANBNCACEJA(::EACFBFMICMJ CKIBKCOOHPF)
 		{
-			return ((::System::Void(*)(::PVOID, ::LGNMDDLDMMN))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_JBIMGICMDHM_OFFSET))(this, FFNKDGGHBPP);
+			return ((::System::Void(*)(::PVOID, ::EACFBFMICMJ))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSURFSCENEOBJECT_HANBNCACEJA_OFFSET))(this, CKIBKCOOHPF);
 		}
 	};
 }

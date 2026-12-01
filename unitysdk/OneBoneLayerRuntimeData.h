@@ -6,7 +6,7 @@
 
 namespace UnityEngine { class Transform; }
 
-inline static constexpr unsigned int OneBoneLayerRuntimeData_TypeDefinitionIndex = 91137;
+inline static constexpr unsigned int OneBoneLayerRuntimeData_TypeDefinitionIndex = 78119;
 
 struct alignas(8) OneBoneLayerRuntimeData
 {

@@ -4,7 +4,7 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int NPCCrowdMontageManager_SequenceLayerSourceData_TypeDefinitionIndex = 39854;
+	inline static constexpr unsigned int NPCCrowdMontageManager_SequenceLayerSourceData_TypeDefinitionIndex = 43358;
 
 	struct alignas(4) NPCCrowdMontageManager_SequenceLayerSourceData
 	{

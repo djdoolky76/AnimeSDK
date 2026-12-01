@@ -3,7 +3,7 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int CloudLightningController_LightningSlot_TypeDefinitionIndex = 26164;
+inline static constexpr unsigned int CloudLightningController_LightningSlot_TypeDefinitionIndex = 27757;
 
 struct alignas(4) CloudLightningController_LightningSlot
 {

@@ -8,21 +8,21 @@ namespace BehaviorDesigner::Runtime { class SharedString; }
 namespace MoleMole { class SharedGameEntity; }
 namespace MoleMole { class SharedStrList; }
 
-#define MOLEMOLE_FINDANCHOR_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1A8DDCC0)
-#define MOLEMOLE_FINDANCHOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8DE5F0)
-#define MOLEMOLE_FINDANCHOR___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1A8DE680)
+#define MOLEMOLE_FINDANCHOR_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1B916E90)
+#define MOLEMOLE_FINDANCHOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B9177C0)
+#define MOLEMOLE_FINDANCHOR___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1B917850)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int FindAnchor_TypeDefinitionIndex = 63234;
+	inline static constexpr unsigned int FindAnchor_TypeDefinitionIndex = 83857;
 
 	class FindAnchor : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
 		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x58
-		::BehaviorDesigner::Runtime::SharedFloat* radius; // 0x60
-		::BehaviorDesigner::Runtime::SharedString* prefix; // 0x68
-		::MoleMole::SharedStrList* OutList; // 0x70
+		::MoleMole::SharedStrList* OutList; // 0x60
+		::BehaviorDesigner::Runtime::SharedFloat* radius; // 0x68
+		::BehaviorDesigner::Runtime::SharedString* prefix; // 0x70
 
 		::System::Void _ctor()
 		{

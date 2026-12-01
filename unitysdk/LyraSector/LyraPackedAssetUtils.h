@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LYRASECTOR_LYRAPACKEDASSETUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x1D26FFC0)
+#define LYRASECTOR_LYRAPACKEDASSETUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E733220)
 
 namespace LyraSector
 {
-	inline static constexpr unsigned int LyraPackedAssetUtils_TypeDefinitionIndex = 26194;
+	inline static constexpr unsigned int LyraPackedAssetUtils_TypeDefinitionIndex = 28102;
 
 	class LyraPackedAssetUtils : public ::System::Object
 	{

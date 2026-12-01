@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ReportType_TypeDefinitionIndex = 18851;
+	inline static constexpr unsigned int ReportType_TypeDefinitionIndex = 19425;
 
 	enum class ReportType : ::System::Int32
 	{
@@ -80,8 +80,6 @@ namespace MiHoYo::SDK
 		PaySteam = 16,
 		PaymentNotMatch = 1,
 		PaymentInvaliedToken = 2,
-		GoogleOAuth = 1,
-		GoogleOAuthConfirm = 2,
 		RestrictionPay = 1,
 		RestrictionTime = 2,
 		OtherDeviceLogin = 1,
@@ -92,5 +90,8 @@ namespace MiHoYo::SDK
 		AgeGateLogin = 2,
 		AgeGatePayment = 3,
 		UnderAgeBan = 2,
+		PayRestrictionBlock = 1,
+		PayRestrictionAgeAssurance = 2,
+		PayRestrictionParentalAuth = 3,
 	};
 }

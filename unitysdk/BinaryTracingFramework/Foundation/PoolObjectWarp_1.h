@@ -4,7 +4,7 @@
 
 namespace BinaryTracingFramework::Foundation
 {
-	inline static constexpr unsigned int PoolObjectWarp_1_TypeDefinitionIndex = 34175;
+	inline static constexpr unsigned int PoolObjectWarp_1_TypeDefinitionIndex = 35083;
 
 	template <typename T>
 	struct alignas(8) PoolObjectWarp_1

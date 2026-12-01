@@ -3,12 +3,12 @@
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int TimestampType_TypeDefinitionIndex = 8083;
+	inline static constexpr unsigned int TimestampType_TypeDefinitionIndex = 8158;
 
 	enum class TimestampType : ::System::Int32
 	{
-		UnixTimeMilliseconds = 1,
-		UtcTicks = 0,
 		UnixTimeSeconds = 2,
+		UtcTicks = 0,
+		UnixTimeMilliseconds = 1,
 	};
 }

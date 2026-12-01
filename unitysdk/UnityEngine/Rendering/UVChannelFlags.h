@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int UVChannelFlags_TypeDefinitionIndex = 7776;
+	inline static constexpr unsigned int UVChannelFlags_TypeDefinitionIndex = 7783;
 
 	enum class UVChannelFlags : ::System::Int32
 	{

@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class KBDGKAJPALP;
+class FJDHFOKIAAH;
 
-#define MOLEMOLE_UIBALLGAMEICONCARDWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F695340)
+#define MOLEMOLE_UIBALLGAMEICONCARDWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x20A49A90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameIconCardWidgetController_Context_TypeDefinitionIndex = 95019;
+	inline static constexpr unsigned int UIBallGameIconCardWidgetController_Context_TypeDefinitionIndex = 98872;
 
 	class UIBallGameIconCardWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::KBDGKAJPALP* world; // 0x28
+		::FJDHFOKIAAH* world; // 0x28
 		::System::Boolean FromOptions; // 0x30
 
 		::System::Void _ctor()

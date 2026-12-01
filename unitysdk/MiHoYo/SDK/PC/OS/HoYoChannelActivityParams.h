@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::PC::OS { class XboxActivityParamExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELACTIVITYPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1CC6B9D0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELACTIVITYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC6B9E0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELACTIVITYPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1E2AA880)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELACTIVITYPARAMS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2AA890)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelActivityParams_TypeDefinitionIndex = 19925;
+	inline static constexpr unsigned int HoYoChannelActivityParams_TypeDefinitionIndex = 20491;
 
 	class HoYoChannelActivityParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{

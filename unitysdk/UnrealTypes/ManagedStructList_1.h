@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int ManagedStructList_1_TypeDefinitionIndex = 27699;
+	inline static constexpr unsigned int ManagedStructList_1_TypeDefinitionIndex = 28592;
 
 	template <typename T>
 	class ManagedStructList_1

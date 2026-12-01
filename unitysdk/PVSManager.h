@@ -8,11 +8,11 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define PVSMANAGER_STARTWITHLEVEL_OFFSET UNITYSDK_OFFSET(0x200694E0)
-#define PVSMANAGER_START_OFFSET UNITYSDK_OFFSET(0x200693D0)
-#define PVSMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x200698B0)
+#define PVSMANAGER_STARTWITHLEVEL_OFFSET UNITYSDK_OFFSET(0x217E6F90)
+#define PVSMANAGER_START_OFFSET UNITYSDK_OFFSET(0x217E6E80)
+#define PVSMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x217E7360)
 
-inline static constexpr unsigned int PVSManager_TypeDefinitionIndex = 36101;
+inline static constexpr unsigned int PVSManager_TypeDefinitionIndex = 37018;
 
 class PVSManager : public ::UnityEngine::MonoBehaviour
 {

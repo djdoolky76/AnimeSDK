@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define PARADOXNOTION_DESIGN_CATEGORYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B8BF0)
+#define PARADOXNOTION_DESIGN_CATEGORYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FED83D0)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int CategoryAttribute_TypeDefinitionIndex = 29659;
+	inline static constexpr unsigned int CategoryAttribute_TypeDefinitionIndex = 30909;
 
 	class CategoryAttribute : public ::System::Attribute
 	{

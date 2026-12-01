@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MOLEMOLE_UTILS_CLOSEUPDATATABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x120A76B0)
+#define MOLEMOLE_UTILS_CLOSEUPDATATABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x12DCDC80)
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int CloseUpDataTable_TypeDefinitionIndex = 74718;
+	inline static constexpr unsigned int CloseUpDataTable_TypeDefinitionIndex = 64548;
 
 	class CloseUpDataTable
 	{

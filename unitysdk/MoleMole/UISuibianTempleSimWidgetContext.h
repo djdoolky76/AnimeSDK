@@ -5,11 +5,11 @@
 namespace MoleMole { class UISuibianTempleManageInfoContext; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOLEMOLE_UISUIBIANTEMPLESIMWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x188D25C0)
+#define MOLEMOLE_UISUIBIANTEMPLESIMWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA87390)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleSimWidgetContext_TypeDefinitionIndex = 75453;
+	inline static constexpr unsigned int UISuibianTempleSimWidgetContext_TypeDefinitionIndex = 95349;
 
 	class UISuibianTempleSimWidgetContext : public ::MoleMole::UIControllerContextBase
 	{

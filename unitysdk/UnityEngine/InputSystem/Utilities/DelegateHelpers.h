@@ -6,11 +6,11 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define UNITYENGINE_INPUTSYSTEM_UTILITIES_DELEGATEHELPERS_INVOKECALLBACKSSAFE_OFFSET UNITYSDK_OFFSET(0x1EA07790)
+#define UNITYENGINE_INPUTSYSTEM_UTILITIES_DELEGATEHELPERS_INVOKECALLBACKSSAFE_OFFSET UNITYSDK_OFFSET(0x201371E0)
 
 namespace UnityEngine::InputSystem::Utilities
 {
-	inline static constexpr unsigned int DelegateHelpers_TypeDefinitionIndex = 32112;
+	inline static constexpr unsigned int DelegateHelpers_TypeDefinitionIndex = 33020;
 
 	class DelegateHelpers : public ::System::Object
 	{

@@ -5,7 +5,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int CameraVariableFetchContext_1_TypeDefinitionIndex = 36203;
+	inline static constexpr unsigned int CameraVariableFetchContext_1_TypeDefinitionIndex = 37120;
 
 	template <typename T>
 	struct alignas(8) CameraVariableFetchContext_1

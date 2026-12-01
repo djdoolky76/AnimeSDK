@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class IComparer_1
 
 namespace ObservableCollections::Internal
 {
-	inline static constexpr unsigned int SortedViewViewComparer_3_Comparer_TypeDefinitionIndex = 28193;
+	inline static constexpr unsigned int SortedViewViewComparer_3_Comparer_TypeDefinitionIndex = 29076;
 
 	template <typename T1, typename T2, typename T3>
 	class SortedViewViewComparer_3_Comparer : public ::System::Object

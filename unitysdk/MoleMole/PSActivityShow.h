@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-#define MOLEMOLE_PSACTIVITYSHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x119492E0)
-#define MOLEMOLE_PSACTIVITYSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x119492F0)
-#define MOLEMOLE_PSACTIVITYSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x11949440)
+#define MOLEMOLE_PSACTIVITYSHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x14751860)
+#define MOLEMOLE_PSACTIVITYSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x14751870)
+#define MOLEMOLE_PSACTIVITYSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x147519C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PSActivityShow_TypeDefinitionIndex = 80020;
+	inline static constexpr unsigned int PSActivityShow_TypeDefinitionIndex = 96065;
 
 	class PSActivityShow : public ::MoleMole::DisplayMessageBase
 	{

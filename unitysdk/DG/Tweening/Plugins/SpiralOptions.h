@@ -6,7 +6,7 @@
 
 namespace DG::Tweening::Plugins
 {
-	inline static constexpr unsigned int SpiralOptions_TypeDefinitionIndex = 34687;
+	inline static constexpr unsigned int SpiralOptions_TypeDefinitionIndex = 35595;
 
 	struct alignas(4) SpiralOptions
 	{

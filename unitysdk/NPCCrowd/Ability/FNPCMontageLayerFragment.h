@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int FNPCMontageLayerFragment_TypeDefinitionIndex = 62027;
+	inline static constexpr unsigned int FNPCMontageLayerFragment_TypeDefinitionIndex = 81738;
 
 	struct alignas(4) FNPCMontageLayerFragment
 	{

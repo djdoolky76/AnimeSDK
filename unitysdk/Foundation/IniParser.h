@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FOUNDATION_INIPARSER_LOADANDPARSE_OFFSET UNITYSDK_OFFSET(0x1DB189C0)
+#define FOUNDATION_INIPARSER_LOADANDPARSE_OFFSET UNITYSDK_OFFSET(0x1F0BF650)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IniParser_TypeDefinitionIndex = 7864;
+	inline static constexpr unsigned int IniParser_TypeDefinitionIndex = 8721;
 
 	class IniParser : public ::System::Object
 	{

@@ -4,21 +4,21 @@
 
 namespace XftWeapon { class VertexPool; }
 
-#define XFTWEAPON_VERTEXPOOL_VERTEXSEGMENT_CLEARINDICES_OFFSET UNITYSDK_OFFSET(0x1EC759F0)
-#define XFTWEAPON_VERTEXPOOL_VERTEXSEGMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC74B00)
+#define XFTWEAPON_VERTEXPOOL_VERTEXSEGMENT_CLEARINDICES_OFFSET UNITYSDK_OFFSET(0x2039A580)
+#define XFTWEAPON_VERTEXPOOL_VERTEXSEGMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x20399660)
 
 namespace XftWeapon
 {
-	inline static constexpr unsigned int VertexPool_VertexSegment_TypeDefinitionIndex = 37969;
+	inline static constexpr unsigned int VertexPool_VertexSegment_TypeDefinitionIndex = 38888;
 
 	class VertexPool_VertexSegment : public ::System::Object
 	{
 	public:
 		::XftWeapon::VertexPool* Pool; // 0x10
-		::System::Int32 IndexStart; // 0x18
-		::System::Int32 VertCount; // 0x1C
-		::System::Int32 IndexCount; // 0x20
-		::System::Int32 VertStart; // 0x24
+		::System::Int32 VertStart; // 0x18
+		::System::Int32 IndexStart; // 0x1C
+		::System::Int32 VertCount; // 0x20
+		::System::Int32 IndexCount; // 0x24
 
 		::System::Void _ctor(::System::Int32 start, ::System::Int32 count, ::System::Int32 istart, ::System::Int32 icount, ::XftWeapon::VertexPool* pool)
 		{

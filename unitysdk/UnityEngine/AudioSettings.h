@@ -4,19 +4,19 @@
 
 namespace UnityEngine { class AudioSettings_AudioConfigurationChangeHandler; }
 
-#define UNITYENGINE_AUDIOSETTINGS_INVOKEONAUDIOCONFIGURATIONCHANGED_OFFSET UNITYSDK_OFFSET(0x1FD9F140)
-#define UNITYENGINE_AUDIOSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD9F4E0)
+#define UNITYENGINE_AUDIOSETTINGS_INVOKEONAUDIOCONFIGURATIONCHANGED_OFFSET UNITYSDK_OFFSET(0x214E7490)
+#define UNITYENGINE_AUDIOSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x214E7830)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AudioSettings_TypeDefinitionIndex = 17908;
+	inline static constexpr unsigned int AudioSettings_TypeDefinitionIndex = 18339;
 
 	class AudioSettings : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::AudioSettings_AudioConfigurationChangeHandler** StaticGet_OnAudioConfigurationChanged()
 		{
-			return (::UnityEngine::AudioSettings_AudioConfigurationChangeHandler**)Il2CppClass::FromTypeDefinitionIndex(AudioSettings_TypeDefinitionIndex)->GetStaticField(0x7C60);
+			return (::UnityEngine::AudioSettings_AudioConfigurationChangeHandler**)Il2CppClass::FromTypeDefinitionIndex(AudioSettings_TypeDefinitionIndex)->GetStaticField(0x7E30);
 		}
 
 		::System::Void _ctor()

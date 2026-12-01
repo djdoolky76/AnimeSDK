@@ -8,16 +8,16 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Reflection { class MethodInfo; }
 
-#define IFIX_CORE_UTILS_ENUMUNDERLYING_OFFSET UNITYSDK_OFFSET(0x1E41C520)
-#define IFIX_CORE_UTILS_ISASSIGNABLE_1_OFFSET UNITYSDK_OFFSET(0x1E41C060)
-#define IFIX_CORE_UTILS_ISASSIGNABLE_OFFSET UNITYSDK_OFFSET(0x1E41BFF0)
-#define IFIX_CORE_UTILS_TRYADAPTERTODELEGATE_OFFSET UNITYSDK_OFFSET(0x1E41C580)
-#define IFIX_CORE_UTILS_TYPEMATCH_OFFSET UNITYSDK_OFFSET(0x1E41C2B0)
-#define IFIX_CORE_UTILS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E41CCE0)
+#define IFIX_CORE_UTILS_ENUMUNDERLYING_OFFSET UNITYSDK_OFFSET(0x1F989E90)
+#define IFIX_CORE_UTILS_ISASSIGNABLE_1_OFFSET UNITYSDK_OFFSET(0x1F9899D0)
+#define IFIX_CORE_UTILS_ISASSIGNABLE_OFFSET UNITYSDK_OFFSET(0x1F989960)
+#define IFIX_CORE_UTILS_TRYADAPTERTODELEGATE_OFFSET UNITYSDK_OFFSET(0x1F989EF0)
+#define IFIX_CORE_UTILS_TYPEMATCH_OFFSET UNITYSDK_OFFSET(0x1F989C20)
+#define IFIX_CORE_UTILS__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F98A650)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int Utils_TypeDefinitionIndex = 6955;
+	inline static constexpr unsigned int Utils_TypeDefinitionIndex = 6958;
 
 	class Utils : public ::System::Object
 	{
@@ -28,11 +28,11 @@ namespace IFix::Core
 		}
 		static ::System::Boolean* StaticGet_DisableValueTypeFieldFix()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(Utils_TypeDefinitionIndex)->GetStaticField(0x31B0);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(Utils_TypeDefinitionIndex)->GetStaticField(0x31C0);
 		}
 		static ::System::Boolean* StaticGet_CheckNewFieldTypeFix()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(Utils_TypeDefinitionIndex)->GetStaticField(0x31B1);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(Utils_TypeDefinitionIndex)->GetStaticField(0x31C1);
 		}
 
 		static ::System::Void _cctor()

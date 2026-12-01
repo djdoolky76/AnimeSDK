@@ -3,13 +3,13 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/ClipperLib/IntPoint.h"
 
-#define CLIPPERLIB_DOUBLEPOINT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x358470)
-#define CLIPPERLIB_DOUBLEPOINT__CTOR_2_OFFSET UNITYSDK_OFFSET(0x90BD60)
-#define CLIPPERLIB_DOUBLEPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x902120)
+#define CLIPPERLIB_DOUBLEPOINT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x395BE0)
+#define CLIPPERLIB_DOUBLEPOINT__CTOR_2_OFFSET UNITYSDK_OFFSET(0x991690)
+#define CLIPPERLIB_DOUBLEPOINT__CTOR_OFFSET UNITYSDK_OFFSET(0x7056A0)
 
 namespace ClipperLib
 {
-	inline static constexpr unsigned int DoublePoint_TypeDefinitionIndex = 32862;
+	inline static constexpr unsigned int DoublePoint_TypeDefinitionIndex = 33770;
 
 	struct alignas(4) DoublePoint
 	{

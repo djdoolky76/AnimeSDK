@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/BIEALELKABP.h"
+#include "unitysdk/NFGANGLAOMO.h"
+#include "unitysdk/System/ValueType.h"
+
+#define JACOAJCPMPB_BOCBGOFMMPK_OFFSET UNITYSDK_OFFSET(0x38C830)
+#define JACOAJCPMPB_GCMHOIDGOKK_OFFSET UNITYSDK_OFFSET(0x30BF10)
+#define JACOAJCPMPB_KLOIOCDONJE_OFFSET UNITYSDK_OFFSET(0x82E740)
+#define JACOAJCPMPB_LGDKINAJBDH_OFFSET UNITYSDK_OFFSET(0x38C9A0)
+#define JACOAJCPMPB_OCAIGCOAONP_OFFSET UNITYSDK_OFFSET(0x3F62E0)
+
+inline static constexpr unsigned int JACOAJCPMPB_TypeDefinitionIndex = 89415;
+
+struct alignas(4) JACOAJCPMPB
+{
+	::NFGANGLAOMO _LGOPDNCGNGC_k__BackingField; // 0x10
+	::System::Byte _padding0[0x4];
+	::BIEALELKABP _NCBANBIDGOC_k__BackingField; // 0x18
+
+	::NFGANGLAOMO LGDKINAJBDH()
+	{
+		return ((::NFGANGLAOMO(*)(::PVOID))((::PBYTE)hIl2Cpp + JACOAJCPMPB_LGDKINAJBDH_OFFSET))(this);
+	}
+
+	::System::Void BOCBGOFMMPK(::NFGANGLAOMO HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::NFGANGLAOMO))((::PBYTE)hIl2Cpp + JACOAJCPMPB_BOCBGOFMMPK_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::BIEALELKABP GCMHOIDGOKK()
+	{
+		return ((::BIEALELKABP(*)(::PVOID))((::PBYTE)hIl2Cpp + JACOAJCPMPB_GCMHOIDGOKK_OFFSET))(this);
+	}
+
+	::System::Void OCAIGCOAONP(::BIEALELKABP HNKPIJBBEMN)
+	{
+		return ((::System::Void(*)(::PVOID, ::BIEALELKABP))((::PBYTE)hIl2Cpp + JACOAJCPMPB_OCAIGCOAONP_OFFSET))(this, HNKPIJBBEMN);
+	}
+
+	::System::Boolean KLOIOCDONJE()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + JACOAJCPMPB_KLOIOCDONJE_OFFSET))(this);
+	}
+};

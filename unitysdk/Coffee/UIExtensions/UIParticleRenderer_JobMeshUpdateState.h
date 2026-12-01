@@ -10,7 +10,7 @@ namespace UnityEngine { class Transform; }
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticleRenderer_JobMeshUpdateState_TypeDefinitionIndex = 34417;
+	inline static constexpr unsigned int UIParticleRenderer_JobMeshUpdateState_TypeDefinitionIndex = 35325;
 
 	struct alignas(8) UIParticleRenderer_JobMeshUpdateState
 	{

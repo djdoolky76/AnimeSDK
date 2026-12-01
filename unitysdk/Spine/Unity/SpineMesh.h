@@ -4,11 +4,11 @@
 
 namespace UnityEngine { class Mesh; }
 
-#define SPINE_UNITY_SPINEMESH_NEWSKELETONMESH_OFFSET UNITYSDK_OFFSET(0x1FB28B90)
+#define SPINE_UNITY_SPINEMESH_NEWSKELETONMESH_OFFSET UNITYSDK_OFFSET(0x21289F50)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SpineMesh_TypeDefinitionIndex = 38196;
+	inline static constexpr unsigned int SpineMesh_TypeDefinitionIndex = 39116;
 
 	class SpineMesh : public ::System::Object
 	{

@@ -6,11 +6,11 @@
 
 namespace PathCreation { class PathCreator; }
 
-#define MOLEMOLE_VEHICLESPLINESEGMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x13B46990)
+#define MOLEMOLE_VEHICLESPLINESEGMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x140A8390)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int VehicleSplineSegment_TypeDefinitionIndex = 73678;
+	inline static constexpr unsigned int VehicleSplineSegment_TypeDefinitionIndex = 57714;
 
 	class VehicleSplineSegment : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int DefaultControls_IFactoryControls_TypeDefinitionIndex = 18354;
+	inline static constexpr unsigned int DefaultControls_IFactoryControls_TypeDefinitionIndex = 18926;
 
 	class DefaultControls_IFactoryControls
 	{

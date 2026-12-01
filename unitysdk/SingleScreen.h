@@ -4,9 +4,9 @@
 
 class ScreenPlayData;
 
-#define SINGLESCREEN__CTOR_OFFSET UNITYSDK_OFFSET(0x1A808B10)
+#define SINGLESCREEN__CTOR_OFFSET UNITYSDK_OFFSET(0x1313EAA0)
 
-inline static constexpr unsigned int SingleScreen_TypeDefinitionIndex = 70045;
+inline static constexpr unsigned int SingleScreen_TypeDefinitionIndex = 66324;
 
 class SingleScreen : public ::System::Object
 {

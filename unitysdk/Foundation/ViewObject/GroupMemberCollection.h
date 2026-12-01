@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define FOUNDATION_VIEWOBJECT_GROUPMEMBERCOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x116D19B0)
+#define FOUNDATION_VIEWOBJECT_GROUPMEMBERCOLLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1605A180)
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int GroupMemberCollection_TypeDefinitionIndex = 44318;
+	inline static constexpr unsigned int GroupMemberCollection_TypeDefinitionIndex = 88857;
 
 	class GroupMemberCollection : public ::System::Object
 	{

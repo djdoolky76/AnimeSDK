@@ -4,7 +4,7 @@
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCPerformanceTierSettings_TypeDefinitionIndex = 89472;
+	inline static constexpr unsigned int NPCPerformanceTierSettings_TypeDefinitionIndex = 86145;
 
 	struct alignas(4) NPCPerformanceTierSettings
 	{

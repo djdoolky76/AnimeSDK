@@ -8,7 +8,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace SQLite
 {
-	inline static constexpr unsigned int SQLiteConnection_IndexInfo_TypeDefinitionIndex = 37029;
+	inline static constexpr unsigned int SQLiteConnection_IndexInfo_TypeDefinitionIndex = 37947;
 
 	struct alignas(8) SQLiteConnection_IndexInfo
 	{

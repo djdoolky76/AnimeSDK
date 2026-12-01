@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UISWITCHTEAMBATTLELEVELROWWIDGETCONTROLLER_DATA_GET_QUESTID_OFFSET UNITYSDK_OFFSET(0x13BBACB0)
-#define MOLEMOLE_UISWITCHTEAMBATTLELEVELROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13BBAD40)
+#define MOLEMOLE_UISWITCHTEAMBATTLELEVELROWWIDGETCONTROLLER_DATA_GET_QUESTID_OFFSET UNITYSDK_OFFSET(0x18750730)
+#define MOLEMOLE_UISWITCHTEAMBATTLELEVELROWWIDGETCONTROLLER_DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x187507C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISwitchTeamBattleLevelRowWidgetController_Data_TypeDefinitionIndex = 76172;
+	inline static constexpr unsigned int UISwitchTeamBattleLevelRowWidgetController_Data_TypeDefinitionIndex = 66693;
 
 	class UISwitchTeamBattleLevelRowWidgetController_Data : public ::System::Object
 	{

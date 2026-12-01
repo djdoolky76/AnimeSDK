@@ -4,16 +4,16 @@
 
 class WeatherConfig;
 
-#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_GHEBADNHCKH_OFFSET UNITYSDK_OFFSET(0x131256E0)
-#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_HEGPPHAGDCO_OFFSET UNITYSDK_OFFSET(0x131255E0)
-#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_IIHOMIJLDMI_OFFSET UNITYSDK_OFFSET(0x131256A0)
-#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_KCCOAKONDDJ_OFFSET UNITYSDK_OFFSET(0x13125650)
-#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_NGPINNOAPDG_OFFSET UNITYSDK_OFFSET(0x13125770)
-#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x13125760)
+#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_CMOHEPGKJJP_OFFSET UNITYSDK_OFFSET(0x17D6C900)
+#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_DFFJPBMMHKE_OFFSET UNITYSDK_OFFSET(0x17D6C870)
+#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_JGCIBNGHAMP_OFFSET UNITYSDK_OFFSET(0x17D6C7E0)
+#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_KECKMKPOJCE_OFFSET UNITYSDK_OFFSET(0x17D6C770)
+#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_MNBOGAJEFEF_OFFSET UNITYSDK_OFFSET(0x17D6C830)
+#define MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x17D6C8F0)
 
 namespace MoleMole::Timeline::AutoGenerateComps
 {
-	inline static constexpr unsigned int CompTimelineBaseConfig_TypeDefinitionIndex = 48860;
+	inline static constexpr unsigned int CompTimelineBaseConfig_TypeDefinitionIndex = 45204;
 
 	class CompTimelineBaseConfig : public ::System::Object
 	{
@@ -25,29 +25,29 @@ namespace MoleMole::Timeline::AutoGenerateComps
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG__CTOR_OFFSET))(this);
 		}
 
-		::System::Void HEGPPHAGDCO(::WeatherConfig* HMOGPGGAJLO)
+		::System::Void KECKMKPOJCE(::WeatherConfig* FDMACLAGMKN)
 		{
-			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_HEGPPHAGDCO_OFFSET))(this, HMOGPGGAJLO);
+			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_KECKMKPOJCE_OFFSET))(this, FDMACLAGMKN);
 		}
 
-		::System::Void IIHOMIJLDMI()
+		::System::Void MNBOGAJEFEF()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_IIHOMIJLDMI_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_MNBOGAJEFEF_OFFSET))(this);
 		}
 
-		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* GHEBADNHCKH(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* EJCBEJMGFAJ, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* EBFCACIEKBC)
+		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* DFFJPBMMHKE(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* PCFDCCAFEGO, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* MDIDIAOPKEI)
 		{
-			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_GHEBADNHCKH_OFFSET))(this, EJCBEJMGFAJ, EBFCACIEKBC);
+			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_DFFJPBMMHKE_OFFSET))(this, PCFDCCAFEGO, MDIDIAOPKEI);
 		}
 
-		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* NGPINNOAPDG(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* EJCBEJMGFAJ, ::System::Single LJHKPBDPDLG)
+		::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* CMOHEPGKJJP(::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig* PCFDCCAFEGO, ::System::Single DNJIJCAOLKC)
 		{
-			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_NGPINNOAPDG_OFFSET))(this, EJCBEJMGFAJ, LJHKPBDPDLG);
+			return ((::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*(*)(::PVOID, ::MoleMole::Timeline::AutoGenerateComps::CompTimelineBaseConfig*, ::System::Single))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_CMOHEPGKJJP_OFFSET))(this, PCFDCCAFEGO, DNJIJCAOLKC);
 		}
 
-		::System::Void KCCOAKONDDJ(::WeatherConfig* HMOGPGGAJLO)
+		::System::Void JGCIBNGHAMP(::WeatherConfig* FDMACLAGMKN)
 		{
-			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_KCCOAKONDDJ_OFFSET))(this, HMOGPGGAJLO);
+			return ((::System::Void(*)(::PVOID, ::WeatherConfig*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_AUTOGENERATECOMPS_COMPTIMELINEBASECONFIG_JGCIBNGHAMP_OFFSET))(this, FDMACLAGMKN);
 		}
 	};
 }

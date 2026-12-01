@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Object.h"
 
-#define UNITYENGINE_LOWERRESBLITTEXTURE_LOWERRESBLITTEXTUREDONTSTRIPME_OFFSET UNITYSDK_OFFSET(0x1ED7F690)
-#define UNITYENGINE_LOWERRESBLITTEXTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED7F6A0)
+#define UNITYENGINE_LOWERRESBLITTEXTURE_LOWERRESBLITTEXTUREDONTSTRIPME_OFFSET UNITYSDK_OFFSET(0x2045D640)
+#define UNITYENGINE_LOWERRESBLITTEXTURE__CTOR_OFFSET UNITYSDK_OFFSET(0x2045D650)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LowerResBlitTexture_TypeDefinitionIndex = 5401;
+	inline static constexpr unsigned int LowerResBlitTexture_TypeDefinitionIndex = 5403;
 
 	class LowerResBlitTexture : public ::UnityEngine::Object
 	{

@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class HGAJKHIMKJP;
-template <typename T> class DHLIOFKOPIP_1;
+class LLCDNGJDBDO;
+template <typename T> class BIENKJPKGKB_1;
 
-#define MOLEMOLE_UIRECYCLEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15C556C0)
-#define MOLEMOLE_UIRECYCLEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS47_0__INITUI_B__0_OFFSET UNITYSDK_OFFSET(0x15C556D0)
+#define MOLEMOLE_UIRECYCLEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS47_0__CTOR_OFFSET UNITYSDK_OFFSET(0x186FFF90)
+#define MOLEMOLE_UIRECYCLEDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS47_0__INITUI_B__0_OFFSET UNITYSDK_OFFSET(0x186FFFA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRecycleDialogPopWindowController___c__DisplayClass47_0_TypeDefinitionIndex = 42931;
+	inline static constexpr unsigned int UIRecycleDialogPopWindowController___c__DisplayClass47_0_TypeDefinitionIndex = 78534;
 
 	class UIRecycleDialogPopWindowController___c__DisplayClass47_0 : public ::System::Object
 	{
 	public:
-		::DHLIOFKOPIP_1<::HGAJKHIMKJP*>* slotFilterGroup; // 0x10
+		::BIENKJPKGKB_1<::LLCDNGJDBDO*>* slotFilterGroup; // 0x10
 
 		::System::Void _ctor()
 		{

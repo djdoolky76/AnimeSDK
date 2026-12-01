@@ -3,18 +3,18 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int EViewObjectComponentFeatureEvent_TypeDefinitionIndex = 70123;
+	inline static constexpr unsigned int EViewObjectComponentFeatureEvent_TypeDefinitionIndex = 44662;
 
 	enum class EViewObjectComponentFeatureEvent : ::System::Int32
 	{
-		OnEntityReset = 5,
 		OnExitBackStage = 8,
-		None = 0,
 		OnEntityReady = 3,
-		OnEnterBackStage = 7,
-		OnPostReady = 1,
-		OnAfterPostReady = 6,
+		OnEntityReset = 5,
 		OnEntityAndGraphReady = 4,
+		OnPostReady = 1,
 		OnEntityPreReady = 2,
+		OnAfterPostReady = 6,
+		None = 0,
+		OnEnterBackStage = 7,
 	};
 }

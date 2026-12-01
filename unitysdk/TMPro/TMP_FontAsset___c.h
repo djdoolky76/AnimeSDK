@@ -6,29 +6,29 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace TMPro { class TMP_Character; }
 namespace UnityEngine::TextCore { class Glyph; }
 
-#define TMPRO_TMP_FONTASSET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E7DF6A0)
-#define TMPRO_TMP_FONTASSET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DF6E0)
-#define TMPRO_TMP_FONTASSET___C__SORTCHARACTERTABLE_B__124_0_OFFSET UNITYSDK_OFFSET(0x1E7DF6F0)
-#define TMPRO_TMP_FONTASSET___C__SORTGLYPHTABLE_B__125_0_OFFSET UNITYSDK_OFFSET(0x1E7DF710)
+#define TMPRO_TMP_FONTASSET___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEFEBB0)
+#define TMPRO_TMP_FONTASSET___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEFEBF0)
+#define TMPRO_TMP_FONTASSET___C__SORTCHARACTERTABLE_B__124_0_OFFSET UNITYSDK_OFFSET(0x1FEFEC00)
+#define TMPRO_TMP_FONTASSET___C__SORTGLYPHTABLE_B__125_0_OFFSET UNITYSDK_OFFSET(0x1FEFEC20)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_FontAsset___c_TypeDefinitionIndex = 37795;
+	inline static constexpr unsigned int TMP_FontAsset___c_TypeDefinitionIndex = 38713;
 
 	class TMP_FontAsset___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::TextCore::Glyph*, ::System::UInt32>** StaticGet___9__125_0()
-		{
-			return (::System::Func_2<::UnityEngine::TextCore::Glyph*, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(TMP_FontAsset___c_TypeDefinitionIndex)->GetStaticField(0x2C310);
-		}
 		static ::System::Func_2<::TMPro::TMP_Character*, ::System::UInt32>** StaticGet___9__124_0()
 		{
-			return (::System::Func_2<::TMPro::TMP_Character*, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(TMP_FontAsset___c_TypeDefinitionIndex)->GetStaticField(0x2C318);
+			return (::System::Func_2<::TMPro::TMP_Character*, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(TMP_FontAsset___c_TypeDefinitionIndex)->GetStaticField(0x2D6F0);
 		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(TMP_FontAsset___c_TypeDefinitionIndex)->GetStaticField(0x2C320);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(TMP_FontAsset___c_TypeDefinitionIndex)->GetStaticField(0x2D6F8);
+		}
+		static ::System::Func_2<::UnityEngine::TextCore::Glyph*, ::System::UInt32>** StaticGet___9__125_0()
+		{
+			return (::System::Func_2<::UnityEngine::TextCore::Glyph*, ::System::UInt32>**)Il2CppClass::FromTypeDefinitionIndex(TMP_FontAsset___c_TypeDefinitionIndex)->GetStaticField(0x2D700);
 		}
 
 		static ::System::Void _cctor()

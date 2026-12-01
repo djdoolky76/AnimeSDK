@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraOrbialElevationAngles_TypeDefinitionIndex = 91781;
+	inline static constexpr unsigned int CameraOrbialElevationAngles_TypeDefinitionIndex = 43662;
 
 	struct alignas(4) CameraOrbialElevationAngles
 	{

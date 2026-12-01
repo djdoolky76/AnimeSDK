@@ -3,12 +3,12 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/miHoYoEmotion/BlendShapeData.h"
 
-#define MIHOYOEMOTION_BLENDSHAPEDATAINDEXCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x8B9CF0)
-#define MIHOYOEMOTION_BLENDSHAPEDATAINDEXCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x8B9E00)
+#define MIHOYOEMOTION_BLENDSHAPEDATAINDEXCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x9360F0)
+#define MIHOYOEMOTION_BLENDSHAPEDATAINDEXCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x936200)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int BlendShapeDataIndexComparer_TypeDefinitionIndex = 38074;
+	inline static constexpr unsigned int BlendShapeDataIndexComparer_TypeDefinitionIndex = 38970;
 
 	struct alignas(4) BlendShapeDataIndexComparer
 	{

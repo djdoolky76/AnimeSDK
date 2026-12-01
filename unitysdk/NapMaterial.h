@@ -14,115 +14,115 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine::Profiling { class CustomSampler; }
 
-#define NAPMATERIAL_COLLECTMATCAPVECTORARRAYPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1C9715E0)
-#define NAPMATERIAL_GETMATERIALFROMCONTAINER_OFFSET UNITYSDK_OFFSET(0x1C970C40)
-#define NAPMATERIAL_GET_CACHEDSHAREDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1C970FA0)
-#define NAPMATERIAL_GET_HASINSTANCEDMAT_OFFSET UNITYSDK_OFFSET(0x1C970830)
-#define NAPMATERIAL_GET_MATERIAL_OFFSET UNITYSDK_OFFSET(0x1C970940)
-#define NAPMATERIAL_GET_SHAREDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1C970EC0)
-#define NAPMATERIAL_GET_SUPPORTPEROBJECTSHADOW_OFFSET UNITYSDK_OFFSET(0x1C9712B0)
-#define NAPMATERIAL_HASFLAG_OFFSET UNITYSDK_OFFSET(0x1C971350)
-#define NAPMATERIAL_REFRESHMATCAPVECTORARRAYPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1C972530)
-#define NAPMATERIAL_REFRESHMATERIALMATCAPVECTORARRAY_OFFSET UNITYSDK_OFFSET(0x1C971A20)
-#define NAPMATERIAL_REPLACEINSTANCEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1C971590)
-#define NAPMATERIAL_RESET_OFFSET UNITYSDK_OFFSET(0x1C9713C0)
-#define NAPMATERIAL_SETFLAG_OFFSET UNITYSDK_OFFSET(0x1C971530)
-#define NAPMATERIAL__CCTOR_OFFSET UNITYSDK_OFFSET(0x1C973000)
-#define NAPMATERIAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1C972FC0)
-#define NAPMATERIAL__REFRESHMATCAPVECTORARRAYPROPERTIES_G__GETFLOAT_50_0_OFFSET UNITYSDK_OFFSET(0x1C972F70)
+#define NAPMATERIAL_COLLECTMATCAPVECTORARRAYPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1DB731C0)
+#define NAPMATERIAL_GETMATERIALFROMCONTAINER_OFFSET UNITYSDK_OFFSET(0x1DB72820)
+#define NAPMATERIAL_GET_CACHEDSHAREDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1DB72B80)
+#define NAPMATERIAL_GET_HASINSTANCEDMAT_OFFSET UNITYSDK_OFFSET(0x1DB72410)
+#define NAPMATERIAL_GET_MATERIAL_OFFSET UNITYSDK_OFFSET(0x1DB72520)
+#define NAPMATERIAL_GET_SHAREDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1DB72AA0)
+#define NAPMATERIAL_GET_SUPPORTPEROBJECTSHADOW_OFFSET UNITYSDK_OFFSET(0x1DB72E90)
+#define NAPMATERIAL_HASFLAG_OFFSET UNITYSDK_OFFSET(0x1DB72F30)
+#define NAPMATERIAL_REFRESHMATCAPVECTORARRAYPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1DB74110)
+#define NAPMATERIAL_REFRESHMATERIALMATCAPVECTORARRAY_OFFSET UNITYSDK_OFFSET(0x1DB73600)
+#define NAPMATERIAL_REPLACEINSTANCEDMATERIAL_OFFSET UNITYSDK_OFFSET(0x1DB73170)
+#define NAPMATERIAL_RESET_OFFSET UNITYSDK_OFFSET(0x1DB72FA0)
+#define NAPMATERIAL_SETFLAG_OFFSET UNITYSDK_OFFSET(0x1DB73110)
+#define NAPMATERIAL__CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB74BE0)
+#define NAPMATERIAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB74BA0)
+#define NAPMATERIAL__REFRESHMATCAPVECTORARRAYPROPERTIES_G__GETFLOAT_50_0_OFFSET UNITYSDK_OFFSET(0x1DB74B50)
 
-inline static constexpr unsigned int NapMaterial_TypeDefinitionIndex = 27373;
+inline static constexpr unsigned int NapMaterial_TypeDefinitionIndex = 26976;
 
 class NapMaterial : public ::System::Object
 {
 public:
-	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapAlphaBurst()
+	static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_matcapVectorArrayProperties()
 	{
-		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24300);
-	}
-	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapColorBurst()
-	{
-		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24308);
-	}
-	static ::Il2CppArray<::System::ValueTuple_2<::System::Int32, ::Il2CppArray<::System::Int32>*>>** StaticGet_vectorProperties()
-	{
-		return (::Il2CppArray<::System::ValueTuple_2<::System::Int32, ::Il2CppArray<::System::Int32>*>>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24310);
-	}
-	static ::Il2CppArray<::System::Int32>** StaticGet__RefractDepth()
-	{
-		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24318);
-	}
-	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapUSpeed()
-	{
-		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24320);
-	}
-	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapVSpeed()
-	{
-		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24328);
-	}
-	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapBlendMode()
-	{
-		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24330);
+		return (::System::Collections::Generic::HashSet_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x256B0);
 	}
 	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapRefract()
 	{
-		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24338);
+		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x256B8);
+	}
+	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapBlendMode()
+	{
+		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x256C0);
 	}
 	static ::Il2CppArray<::System::Int32>** StaticGet__RefractParam()
 	{
-		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24340);
+		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x256C8);
 	}
 	static ::Il2CppArray<::System::ValueTuple_5<::System::Int32, ::Il2CppArray<::System::Int32>*, ::Il2CppArray<::System::Int32>*, ::Il2CppArray<::System::Int32>*, ::Il2CppArray<::System::Int32>*>>** StaticGet_floatPackSettings()
 	{
-		return (::Il2CppArray<::System::ValueTuple_5<::System::Int32, ::Il2CppArray<::System::Int32>*, ::Il2CppArray<::System::Int32>*, ::Il2CppArray<::System::Int32>*, ::Il2CppArray<::System::Int32>*>>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24348);
-	}
-	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapColorTint()
-	{
-		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24350);
+		return (::Il2CppArray<::System::ValueTuple_5<::System::Int32, ::Il2CppArray<::System::Int32>*, ::Il2CppArray<::System::Int32>*, ::Il2CppArray<::System::Int32>*, ::Il2CppArray<::System::Int32>*>>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x256D0);
 	}
 	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapTexID()
 	{
-		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24358);
+		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x256D8);
+	}
+	static ::Il2CppArray<::System::ValueTuple_2<::System::Int32, ::Il2CppArray<::System::Int32>*>>** StaticGet_vectorProperties()
+	{
+		return (::Il2CppArray<::System::ValueTuple_2<::System::Int32, ::Il2CppArray<::System::Int32>*>>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x256E0);
+	}
+	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapUSpeed()
+	{
+		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x256E8);
+	}
+	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapColorBurst()
+	{
+		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x256F0);
+	}
+	static ::Il2CppArray<::System::Int32>** StaticGet__RefractDepth()
+	{
+		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x256F8);
+	}
+	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapAlphaBurst()
+	{
+		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x25700);
+	}
+	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapVSpeed()
+	{
+		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x25708);
+	}
+	static ::Il2CppArray<::System::Int32>** StaticGet__MatCapColorTint()
+	{
+		return (::Il2CppArray<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x25710);
 	}
 	static ::UnityEngine::Profiling::CustomSampler** StaticGet_sampler_RefreshMatCapVectorArrayProperties()
 	{
-		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24360);
-	}
-	static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_matcapVectorArrayProperties()
-	{
-		return (::System::Collections::Generic::HashSet_1<::System::Int32>**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x24368);
-	}
-	static ::System::Int32* StaticGet__MatCapTexID_MatCapColorBurst_MatCapAlphaBurst_MatCapUSpeedID()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x6710);
-	}
-	static ::System::Int32* StaticGet__MatCapColorTintArrayID()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x6714);
-	}
-	static ::System::Int32* StaticGet__RefractParamArrayID()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x6718);
+		return (::UnityEngine::Profiling::CustomSampler**)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x25718);
 	}
 	static ::System::Int32* StaticGet__MatCapVSpeed_MatCapBlendMode_MatCapRefract_RefractDepthID()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x671C);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x6CF0);
+	}
+	static ::System::Int32* StaticGet__RefractParamArrayID()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x6CF4);
+	}
+	static ::System::Int32* StaticGet__MatCapColorTintArrayID()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x6CF8);
+	}
+	static ::System::Int32* StaticGet__MatCapTexID_MatCapColorBurst_MatCapAlphaBurst_MatCapUSpeedID()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapMaterial_TypeDefinitionIndex)->GetStaticField(0x6CFC);
 	}
 	// static const ::System::Int32 MAX_ARRAY_PROPERTY_COUNT = 0x5; // 0x0
-	::Il2CppArray<::System::Int32>* cachedTexIDs; // 0x10
-	::UnityEngine::Material* _material; // 0x18
-	::VectorArrayBuffer* arrayPropertyBuffer; // 0x20
-	::Il2CppArray<::UnityEngine::Vector4>* arrayValues; // 0x28
-	::Il2CppArray<::System::Object*>* rampInput; // 0x30
-	::NapRenderer* napRenderer; // 0x38
-	::System::Int32 matIndex; // 0x40
-	::NapMaterialFlags flags; // 0x44
-	::System::Int32 prevResbuildVersion; // 0x48
-	::System::Int32 materialIDCount; // 0x4C
-	::System::Single albedoSmoothness; // 0x50
-	::UnityEngine::Vector4 _RampTexParams1; // 0x54
-	::System::Single _RampTexParams0_w; // 0x64
-	::System::Int32 usedMaterialIDCount; // 0x68
+	::NapRenderer* napRenderer; // 0x10
+	::VectorArrayBuffer* arrayPropertyBuffer; // 0x18
+	::Il2CppArray<::UnityEngine::Vector4>* arrayValues; // 0x20
+	::Il2CppArray<::System::Int32>* cachedTexIDs; // 0x28
+	::UnityEngine::Material* _material; // 0x30
+	::Il2CppArray<::System::Object*>* rampInput; // 0x38
+	::System::Int32 usedMaterialIDCount; // 0x40
+	::System::Single _RampTexParams0_w; // 0x44
+	::UnityEngine::Vector4 _RampTexParams1; // 0x48
+	::System::Int32 materialIDCount; // 0x58
+	::NapMaterialFlags flags; // 0x5C
+	::System::Single albedoSmoothness; // 0x60
+	::System::Int32 matIndex; // 0x64
+	::System::Int32 prevResbuildVersion; // 0x68
 
 	::System::Void _ctor()
 	{

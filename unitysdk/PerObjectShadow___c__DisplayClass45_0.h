@@ -4,7 +4,7 @@
 
 class NapRenderer;
 
-inline static constexpr unsigned int PerObjectShadow___c__DisplayClass45_0_TypeDefinitionIndex = 27398;
+inline static constexpr unsigned int PerObjectShadow___c__DisplayClass45_0_TypeDefinitionIndex = 27253;
 
 struct alignas(8) PerObjectShadow___c__DisplayClass45_0
 {

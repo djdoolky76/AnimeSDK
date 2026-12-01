@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class ALDOKCCIFNB;
+class CHGCELJKKPK;
 
-#define MOLEMOLE_UIABYSSAPREGGIOTEAMWIDGETCONTROLLER___C__DISPLAYCLASS20_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17E83DB0)
-#define MOLEMOLE_UIABYSSAPREGGIOTEAMWIDGETCONTROLLER___C__DISPLAYCLASS20_1__GOTOBEGINBATTLE_B__4_OFFSET UNITYSDK_OFFSET(0x17E83F90)
+#define MOLEMOLE_UIABYSSAPREGGIOTEAMWIDGETCONTROLLER___C__DISPLAYCLASS20_1__CTOR_OFFSET UNITYSDK_OFFSET(0x17D7D500)
+#define MOLEMOLE_UIABYSSAPREGGIOTEAMWIDGETCONTROLLER___C__DISPLAYCLASS20_1__GOTOBEGINBATTLE_B__4_OFFSET UNITYSDK_OFFSET(0x17D7D6E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssApreggioTeamWidgetController___c__DisplayClass20_1_TypeDefinitionIndex = 86948;
+	inline static constexpr unsigned int UIAbyssApreggioTeamWidgetController___c__DisplayClass20_1_TypeDefinitionIndex = 74601;
 
 	template <typename T>
 	class UIAbyssApreggioTeamWidgetController___c__DisplayClass20_1 : public ::System::Object
 	{
 	public:
-		::ALDOKCCIFNB* data; // 0x10
+		::CHGCELJKKPK* data; // 0x10
 
 		::System::Void _ctor()
 		{

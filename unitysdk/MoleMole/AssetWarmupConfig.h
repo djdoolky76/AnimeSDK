@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AssetWarmupConfig_TypeDefinitionIndex = 42507;
+	inline static constexpr unsigned int AssetWarmupConfig_TypeDefinitionIndex = 87319;
 
 	struct alignas(4) AssetWarmupConfig
 	{

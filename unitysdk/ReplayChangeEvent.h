@@ -4,9 +4,9 @@
 
 namespace System { class String; }
 
-#define REPLAYCHANGEEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CEAFD70)
+#define REPLAYCHANGEEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E5357C0)
 
-inline static constexpr unsigned int ReplayChangeEvent_TypeDefinitionIndex = 34759;
+inline static constexpr unsigned int ReplayChangeEvent_TypeDefinitionIndex = 35659;
 
 class ReplayChangeEvent : public ::System::Object
 {

@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ILerpFunc_1_TypeDefinitionIndex = 8744;
+	inline static constexpr unsigned int ILerpFunc_1_TypeDefinitionIndex = 9027;
 
 	template <typename T>
 	class ILerpFunc_1

@@ -7,7 +7,7 @@ namespace UnityEngine { class Mesh; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoNPCIndicator___c__44_1_TypeDefinitionIndex = 68089;
+	inline static constexpr unsigned int MonoNPCIndicator___c__44_1_TypeDefinitionIndex = 59403;
 
 	template <typename T>
 	class MonoNPCIndicator___c__44_1 : public ::System::Object

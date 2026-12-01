@@ -5,11 +5,11 @@
 
 namespace System { template <typename T> class Action_1; }
 
-#define FOUNDATION_TEXTDATAASSETPROXY_LOADBYTESASSET_OFFSET UNITYSDK_OFFSET(0x15F05F70)
+#define FOUNDATION_TEXTDATAASSETPROXY_LOADBYTESASSET_OFFSET UNITYSDK_OFFSET(0x15756670)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TextDataAssetProxy_TypeDefinitionIndex = 80378;
+	inline static constexpr unsigned int TextDataAssetProxy_TypeDefinitionIndex = 51769;
 
 	class TextDataAssetProxy : public ::System::Object
 	{

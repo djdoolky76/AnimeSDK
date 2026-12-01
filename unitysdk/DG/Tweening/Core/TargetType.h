@@ -3,7 +3,7 @@
 
 namespace DG::Tweening::Core
 {
-	inline static constexpr unsigned int TargetType_TypeDefinitionIndex = 34693;
+	inline static constexpr unsigned int TargetType_TypeDefinitionIndex = 35601;
 
 	enum class TargetType : ::System::Int32
 	{

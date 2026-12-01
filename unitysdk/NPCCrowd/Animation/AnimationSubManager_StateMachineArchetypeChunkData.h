@@ -3,16 +3,16 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int AnimationSubManager_StateMachineArchetypeChunkData_TypeDefinitionIndex = 81132;
+	inline static constexpr unsigned int AnimationSubManager_StateMachineArchetypeChunkData_TypeDefinitionIndex = 84327;
 
 	enum class AnimationSubManager_StateMachineArchetypeChunkData : ::System::Int32
 	{
+		BlendingRequest = 5,
+		State = 3,
+		EntityId = 4,
+		TickData = 1,
+		Parameter = 0,
 		ClipData = 2,
 		Max = 6,
-		EntityId = 4,
-		BlendingRequest = 5,
-		Parameter = 0,
-		TickData = 1,
-		State = 3,
 	};
 }

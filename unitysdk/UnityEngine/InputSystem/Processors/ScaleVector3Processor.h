@@ -5,20 +5,20 @@
 namespace System { class String; }
 namespace UnityEngine::InputSystem { class InputControl; }
 
-#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_SCALEVECTOR3PROCESSOR_PROCESS_OFFSET UNITYSDK_OFFSET(0x1F571A30)
-#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_SCALEVECTOR3PROCESSOR_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F571A60)
-#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_SCALEVECTOR3PROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F571B30)
+#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_SCALEVECTOR3PROCESSOR_PROCESS_OFFSET UNITYSDK_OFFSET(0x20C4D410)
+#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_SCALEVECTOR3PROCESSOR_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20C4D440)
+#define UNITYENGINE_INPUTSYSTEM_PROCESSORS_SCALEVECTOR3PROCESSOR__CTOR_OFFSET UNITYSDK_OFFSET(0x20C4D510)
 
 namespace UnityEngine::InputSystem::Processors
 {
-	inline static constexpr unsigned int ScaleVector3Processor_TypeDefinitionIndex = 32041;
+	inline static constexpr unsigned int ScaleVector3Processor_TypeDefinitionIndex = 32949;
 
 	class ScaleVector3Processor
 	{
 	public:
-		::System::Single x; // 0x10
-		::System::Single y; // 0x14
-		::System::Single z; // 0x18
+		::System::Single y; // 0x10
+		::System::Single z; // 0x14
+		::System::Single x; // 0x18
 
 		::System::Void _ctor()
 		{

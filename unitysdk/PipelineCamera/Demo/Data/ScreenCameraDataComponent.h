@@ -7,11 +7,11 @@
 namespace UnityEngine { class Camera; }
 namespace UnityEngine { class Transform; }
 
-#define PIPELINECAMERA_DEMO_DATA_SCREENCAMERADATACOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFFA160)
+#define PIPELINECAMERA_DEMO_DATA_SCREENCAMERADATACOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x20672550)
 
 namespace PipelineCamera::Demo::Data
 {
-	inline static constexpr unsigned int ScreenCameraDataComponent_TypeDefinitionIndex = 36419;
+	inline static constexpr unsigned int ScreenCameraDataComponent_TypeDefinitionIndex = 37337;
 
 	class ScreenCameraDataComponent : public ::UnityEngine::MonoBehaviour
 	{

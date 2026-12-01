@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int INullableCoreCameraData_TypeDefinitionIndex = 36228;
+	inline static constexpr unsigned int INullableCoreCameraData_TypeDefinitionIndex = 37145;
 
 	class INullableCoreCameraData
 	{

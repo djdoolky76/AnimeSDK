@@ -9,7 +9,7 @@
 
 namespace UnityEngine::Experimental::GlobalIllumination
 {
-	inline static constexpr unsigned int RectangleLight_TypeDefinitionIndex = 6334;
+	inline static constexpr unsigned int RectangleLight_TypeDefinitionIndex = 6337;
 
 	struct alignas(4) RectangleLight
 	{

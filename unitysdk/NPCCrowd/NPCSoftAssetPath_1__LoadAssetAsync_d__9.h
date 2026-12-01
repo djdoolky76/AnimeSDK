@@ -9,7 +9,7 @@ namespace System { class Object; }
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCSoftAssetPath_1__LoadAssetAsync_d__9_TypeDefinitionIndex = 52608;
+	inline static constexpr unsigned int NPCSoftAssetPath_1__LoadAssetAsync_d__9_TypeDefinitionIndex = 63377;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9>
 	struct alignas(8) NPCSoftAssetPath_1__LoadAssetAsync_d__9

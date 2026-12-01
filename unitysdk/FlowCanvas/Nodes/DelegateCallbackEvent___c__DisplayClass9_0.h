@@ -4,12 +4,12 @@
 
 namespace FlowCanvas::Nodes { class DelegateCallbackEvent; }
 
-#define FLOWCANVAS_NODES_DELEGATECALLBACKEVENT___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4755A0)
-#define FLOWCANVAS_NODES_DELEGATECALLBACKEVENT___C__DISPLAYCLASS9_0__REGISTERPORTS_B__1_OFFSET UNITYSDK_OFFSET(0x1D4755B0)
+#define FLOWCANVAS_NODES_DELEGATECALLBACKEVENT___C__DISPLAYCLASS9_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4BE480)
+#define FLOWCANVAS_NODES_DELEGATECALLBACKEVENT___C__DISPLAYCLASS9_0__REGISTERPORTS_B__1_OFFSET UNITYSDK_OFFSET(0x1F4BE490)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int DelegateCallbackEvent___c__DisplayClass9_0_TypeDefinitionIndex = 29157;
+	inline static constexpr unsigned int DelegateCallbackEvent___c__DisplayClass9_0_TypeDefinitionIndex = 30560;
 
 	class DelegateCallbackEvent___c__DisplayClass9_0 : public ::System::Object
 	{

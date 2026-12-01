@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/EIBKLBICJKM.h"
+#include "unitysdk/ECPKNGADFIC.h"
 #include "unitysdk/FlowCanvas/Nodes/FlowControlNode.h"
 #include "unitysdk/MoleMole/EntityHandle.h"
 #include "unitysdk/FlowCanvas/Flow.h"
@@ -11,27 +11,27 @@ namespace System { class String; }
 namespace System::Collections { class IEnumerator; }
 namespace UnityEngine { class Coroutine; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN_LOOKTWEENSTATE_OFFSET UNITYSDK_OFFSET(0x1B4B4A60)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x1B4B4AE0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1B4B3EA0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN_START_OFFSET UNITYSDK_OFFSET(0x1B4B4100)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4B4B40)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x1B4B4B80)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN___BASE_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x1B4B4BB0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN_LOOKTWEENSTATE_OFFSET UNITYSDK_OFFSET(0x13CFF930)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x13CFF9B0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x13CFED70)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN_START_OFFSET UNITYSDK_OFFSET(0x13CFEFD0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN__CTOR_OFFSET UNITYSDK_OFFSET(0x13CFFA10)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x13CFFA50)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPROCESSSTAGETWEEN___BASE_ONGRAPHSTOPED_OFFSET UNITYSDK_OFFSET(0x13CFFA80)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDProcessStageTween_TypeDefinitionIndex = 52166;
+	inline static constexpr unsigned int LDProcessStageTween_TypeDefinitionIndex = 72146;
 
 	class LDProcessStageTween : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::MoleMole::EntityHandle>* entityValueInput; // 0xA8
-		::FlowCanvas::ValueInput_1<::System::String*>* DatanameInput; // 0xB0
-		::FlowCanvas::ValueInput_1<::EIBKLBICJKM>* OperatorTypeInput; // 0xB8
-		::FlowCanvas::FlowOutput* _output; // 0xC0
-		::UnityEngine::Coroutine* listenHandle; // 0xC8
-		::FlowCanvas::FlowOutput* _finishOutput; // 0xD0
+		::FlowCanvas::ValueInput_1<::System::String*>* DatanameInput; // 0xA8
+		::FlowCanvas::ValueInput_1<::ECPKNGADFIC>* OperatorTypeInput; // 0xB0
+		::UnityEngine::Coroutine* listenHandle; // 0xB8
+		::FlowCanvas::ValueInput_1<::MoleMole::EntityHandle>* entityValueInput; // 0xC0
+		::FlowCanvas::FlowOutput* _finishOutput; // 0xC8
+		::FlowCanvas::FlowOutput* _output; // 0xD0
 
 		::System::Void _ctor()
 		{

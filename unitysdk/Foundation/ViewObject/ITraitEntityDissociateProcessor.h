@@ -3,7 +3,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ITraitEntityDissociateProcessor_TypeDefinitionIndex = 57345;
+	inline static constexpr unsigned int ITraitEntityDissociateProcessor_TypeDefinitionIndex = 65853;
 
 	class ITraitEntityDissociateProcessor
 	{

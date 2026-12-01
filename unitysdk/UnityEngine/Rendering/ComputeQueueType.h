@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ComputeQueueType_TypeDefinitionIndex = 6208;
+	inline static constexpr unsigned int ComputeQueueType_TypeDefinitionIndex = 6211;
 
 	enum class ComputeQueueType : ::System::Int32
 	{

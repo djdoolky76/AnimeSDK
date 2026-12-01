@@ -7,12 +7,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 
-#define MOLEMOLE_CONFIG_CONFIGACTIVITYLIVEHOUSELEVELSCENE_GETFLOORMATERIAL_OFFSET UNITYSDK_OFFSET(0x174F4450)
-#define MOLEMOLE_CONFIG_CONFIGACTIVITYLIVEHOUSELEVELSCENE__CTOR_OFFSET UNITYSDK_OFFSET(0x174F4620)
+#define MOLEMOLE_CONFIG_CONFIGACTIVITYLIVEHOUSELEVELSCENE_GETFLOORMATERIAL_OFFSET UNITYSDK_OFFSET(0x1BE97860)
+#define MOLEMOLE_CONFIG_CONFIGACTIVITYLIVEHOUSELEVELSCENE__CTOR_OFFSET UNITYSDK_OFFSET(0x1BE97A30)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigActivityLiveHouseLevelScene_TypeDefinitionIndex = 42887;
+	inline static constexpr unsigned int ConfigActivityLiveHouseLevelScene_TypeDefinitionIndex = 63369;
 
 	class ConfigActivityLiveHouseLevelScene : public ::Foundation::MihoyoSerializedScriptableObject
 	{

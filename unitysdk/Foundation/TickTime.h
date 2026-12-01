@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_TICKTIME_NEW_1_OFFSET UNITYSDK_OFFSET(0x2000CED0)
-#define FOUNDATION_TICKTIME_NEW_OFFSET UNITYSDK_OFFSET(0x2000CEB0)
-#define FOUNDATION_TICKTIME__CTOR_OFFSET UNITYSDK_OFFSET(0x9B7160)
+#define FOUNDATION_TICKTIME_NEW_1_OFFSET UNITYSDK_OFFSET(0x217888A0)
+#define FOUNDATION_TICKTIME_NEW_OFFSET UNITYSDK_OFFSET(0x21788880)
+#define FOUNDATION_TICKTIME__CTOR_OFFSET UNITYSDK_OFFSET(0xA3CBD0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int TickTime_TypeDefinitionIndex = 8717;
+	inline static constexpr unsigned int TickTime_TypeDefinitionIndex = 8903;
 
 	struct alignas(4) TickTime
 	{

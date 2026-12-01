@@ -15,40 +15,40 @@ namespace System::Net::Http { class HttpRequestMessage; }
 namespace System::Net::Http { class HttpResponseMessage; }
 namespace System::Threading::Tasks { template <typename T> class Task_1; }
 
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_CREATERESPONSEMESSAGE_OFFSET UNITYSDK_OFFSET(0x1EAF1290)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_CREATEWEBREQUEST_OFFSET UNITYSDK_OFFSET(0x1EAF0770)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1EAF06F0)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_GET_COOKIECONTAINER_OFFSET UNITYSDK_OFFSET(0x1EAF0690)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_METHODHASBODY_OFFSET UNITYSDK_OFFSET(0x1EAF1780)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_SENDASYNC_OFFSET UNITYSDK_OFFSET(0x1EAF18C0)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEEC50)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_CREATERESPONSEMESSAGE_OFFSET UNITYSDK_OFFSET(0x201F3B70)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_CREATEWEBREQUEST_OFFSET UNITYSDK_OFFSET(0x201F3060)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x201F2FE0)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_GET_COOKIECONTAINER_OFFSET UNITYSDK_OFFSET(0x201F2F80)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_METHODHASBODY_OFFSET UNITYSDK_OFFSET(0x201F4060)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_SENDASYNC_OFFSET UNITYSDK_OFFSET(0x201F41A0)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x201F1570)
 
 namespace System::Net::Http
 {
-	inline static constexpr unsigned int HttpClientHandler_TypeDefinitionIndex = 26049;
+	inline static constexpr unsigned int HttpClientHandler_TypeDefinitionIndex = 26875;
 
 	class HttpClientHandler : public ::System::Net::Http::HttpMessageHandler
 	{
 	public:
 		static ::System::Int64* StaticGet_groupCounter()
 		{
-			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(HttpClientHandler_TypeDefinitionIndex)->GetStaticField(0x4780);
+			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(HttpClientHandler_TypeDefinitionIndex)->GetStaticField(0x4C70);
 		}
-		::System::String* connectionGroupName; // 0x10
+		::System::Net::IWebProxy* proxy; // 0x10
 		::System::Net::CookieContainer* cookieContainer; // 0x18
-		::System::Net::IWebProxy* proxy; // 0x20
+		::System::String* connectionGroupName; // 0x20
 		::System::Net::ICredentials* credentials; // 0x28
-		::System::Boolean useDefaultCredentials; // 0x30
-		::System::Boolean allowAutoRedirect; // 0x31
-		::System::Boolean disposed; // 0x32
-		::System::Boolean preAuthenticate; // 0x33
-		::System::Int32 maxAutomaticRedirections; // 0x34
-		::System::Net::DecompressionMethods automaticDecompression; // 0x38
-		::System::Boolean useProxy; // 0x3C
-		::System::Boolean useCookies; // 0x3D
-		::System::Boolean sentRequest; // 0x3E
+		::System::Boolean preAuthenticate; // 0x30
+		::System::Boolean disposed; // 0x31
+		::System::Boolean allowAutoRedirect; // 0x32
 		::System::Byte _padding0[0x1];
-		::System::Int64 maxRequestContentBufferSize; // 0x40
+		::System::Net::DecompressionMethods automaticDecompression; // 0x34
+		::System::Int64 maxRequestContentBufferSize; // 0x38
+		::System::Int32 maxAutomaticRedirections; // 0x40
+		::System::Boolean useCookies; // 0x44
+		::System::Boolean useDefaultCredentials; // 0x45
+		::System::Boolean useProxy; // 0x46
+		::System::Boolean sentRequest; // 0x47
 
 		::System::Void _ctor()
 		{

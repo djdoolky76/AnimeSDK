@@ -5,20 +5,20 @@
 namespace Cinemachine { class CinemachineVirtualCameraBase; }
 namespace System { class String; }
 
-#define MOLEMOLE_CAMERAS_NAPTIMELINEVIRTUALCAMERA_SYNCCAMERASTATE_OFFSET UNITYSDK_OFFSET(0x11A47600)
-#define MOLEMOLE_CAMERAS_NAPTIMELINEVIRTUALCAMERA__CCTOR_OFFSET UNITYSDK_OFFSET(0x11A47C00)
-#define MOLEMOLE_CAMERAS_NAPTIMELINEVIRTUALCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x11A47BF0)
+#define MOLEMOLE_CAMERAS_NAPTIMELINEVIRTUALCAMERA_SYNCCAMERASTATE_OFFSET UNITYSDK_OFFSET(0x12346390)
+#define MOLEMOLE_CAMERAS_NAPTIMELINEVIRTUALCAMERA__CCTOR_OFFSET UNITYSDK_OFFSET(0x12346990)
+#define MOLEMOLE_CAMERAS_NAPTIMELINEVIRTUALCAMERA__CTOR_OFFSET UNITYSDK_OFFSET(0x12346980)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int NapTimelineVirtualCamera_TypeDefinitionIndex = 70198;
+	inline static constexpr unsigned int NapTimelineVirtualCamera_TypeDefinitionIndex = 57911;
 
 	class NapTimelineVirtualCamera : public ::Cinemachine::CinemachineVirtualCamera
 	{
 	public:
 		static ::System::String** StaticGet_VIRTUAL_CAMERA_NAME()
 		{
-			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapTimelineVirtualCamera_TypeDefinitionIndex)->GetStaticField(0x37430);
+			return (::System::String**)Il2CppClass::FromTypeDefinitionIndex(NapTimelineVirtualCamera_TypeDefinitionIndex)->GetStaticField(0x4E090);
 		}
 		::System::Boolean CameraApplyOnTransitionYRatio; // 0x1C8
 		::System::Byte _padding0[0x3];
@@ -36,9 +36,9 @@ namespace MoleMole::Cameras
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_NAPTIMELINEVIRTUALCAMERA__CCTOR_OFFSET))();
 		}
 
-		::System::Void SyncCameraState(::Cinemachine::CinemachineVirtualCameraBase* ADCMOECNMLG, ::System::Boolean JJHIBNDODIK)
+		::System::Void SyncCameraState(::Cinemachine::CinemachineVirtualCameraBase* PJHFNAOEGAP, ::System::Boolean KMOLIDIJLLK)
 		{
-			return ((::System::Void(*)(::PVOID, ::Cinemachine::CinemachineVirtualCameraBase*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_NAPTIMELINEVIRTUALCAMERA_SYNCCAMERASTATE_OFFSET))(this, ADCMOECNMLG, JJHIBNDODIK);
+			return ((::System::Void(*)(::PVOID, ::Cinemachine::CinemachineVirtualCameraBase*, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_CAMERAS_NAPTIMELINEVIRTUALCAMERA_SYNCCAMERASTATE_OFFSET))(this, PJHFNAOEGAP, KMOLIDIJLLK);
 		}
 	};
 }

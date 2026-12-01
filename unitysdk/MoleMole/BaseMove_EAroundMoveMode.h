@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BaseMove_EAroundMoveMode_TypeDefinitionIndex = 68894;
+	inline static constexpr unsigned int BaseMove_EAroundMoveMode_TypeDefinitionIndex = 89658;
 
 	enum class BaseMove_EAroundMoveMode : ::System::Int32
 	{

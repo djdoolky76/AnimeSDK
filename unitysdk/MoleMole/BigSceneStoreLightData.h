@@ -5,11 +5,11 @@
 namespace MoleMole { class ConfigUILightParam; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_BIGSCENESTORELIGHTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x16510490)
+#define MOLEMOLE_BIGSCENESTORELIGHTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1AAF0480)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int BigSceneStoreLightData_TypeDefinitionIndex = 58516;
+	inline static constexpr unsigned int BigSceneStoreLightData_TypeDefinitionIndex = 81331;
 
 	class BigSceneStoreLightData : public ::System::Object
 	{

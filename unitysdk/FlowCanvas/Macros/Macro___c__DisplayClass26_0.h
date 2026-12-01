@@ -5,12 +5,12 @@
 namespace ParadoxNotion { class DynamicParameterDefinition; }
 namespace System { class String; }
 
-#define FLOWCANVAS_MACROS_MACRO___C__DISPLAYCLASS26_0__CALLFLOWINPUT_B__0_OFFSET UNITYSDK_OFFSET(0x1E7A7B20)
-#define FLOWCANVAS_MACROS_MACRO___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A7B10)
+#define FLOWCANVAS_MACROS_MACRO___C__DISPLAYCLASS26_0__CALLFLOWINPUT_B__0_OFFSET UNITYSDK_OFFSET(0x1FEC72C0)
+#define FLOWCANVAS_MACROS_MACRO___C__DISPLAYCLASS26_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FEC72B0)
 
 namespace FlowCanvas::Macros
 {
-	inline static constexpr unsigned int Macro___c__DisplayClass26_0_TypeDefinitionIndex = 30231;
+	inline static constexpr unsigned int Macro___c__DisplayClass26_0_TypeDefinitionIndex = 31355;
 
 	class Macro___c__DisplayClass26_0 : public ::System::Object
 	{

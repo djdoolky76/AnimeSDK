@@ -4,12 +4,12 @@
 
 namespace System { class Object; }
 
-#define ROOTMOTION_FINALIK_PENETRATIONAVOIDANCE_ONMODIFYOFFSET_OFFSET UNITYSDK_OFFSET(0x1FC4E560)
-#define ROOTMOTION_FINALIK_PENETRATIONAVOIDANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4E5E0)
+#define ROOTMOTION_FINALIK_PENETRATIONAVOIDANCE_ONMODIFYOFFSET_OFFSET UNITYSDK_OFFSET(0x21393810)
+#define ROOTMOTION_FINALIK_PENETRATIONAVOIDANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x21393890)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int PenetrationAvoidance_TypeDefinitionIndex = 36956;
+	inline static constexpr unsigned int PenetrationAvoidance_TypeDefinitionIndex = 37800;
 
 	class PenetrationAvoidance : public ::RootMotion::FinalIK::OffsetModifier
 	{

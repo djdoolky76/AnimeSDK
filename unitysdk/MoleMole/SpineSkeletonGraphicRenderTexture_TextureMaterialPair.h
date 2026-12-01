@@ -5,20 +5,20 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Texture; }
 
-#define MOLEMOLE_SPINESKELETONGRAPHICRENDERTEXTURE_TEXTUREMATERIALPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x3657B0)
+#define MOLEMOLE_SPINESKELETONGRAPHICRENDERTEXTURE_TEXTUREMATERIALPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x38E580)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SpineSkeletonGraphicRenderTexture_TextureMaterialPair_TypeDefinitionIndex = 41793;
+	inline static constexpr unsigned int SpineSkeletonGraphicRenderTexture_TextureMaterialPair_TypeDefinitionIndex = 77313;
 
 	struct alignas(8) SpineSkeletonGraphicRenderTexture_TextureMaterialPair
 	{
 		::UnityEngine::Texture* texture; // 0x10
 		::UnityEngine::Material* material; // 0x18
 
-		::System::Void _ctor(::UnityEngine::Texture* GLBPBKDPCBD, ::UnityEngine::Material* AEIHFBNNLBP)
+		::System::Void _ctor(::UnityEngine::Texture* MBJBMGMAFMN, ::UnityEngine::Material* DIBNAONEAPG)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Texture*, ::UnityEngine::Material*))((::PBYTE)hIl2Cpp + MOLEMOLE_SPINESKELETONGRAPHICRENDERTEXTURE_TEXTUREMATERIALPAIR__CTOR_OFFSET))(this, GLBPBKDPCBD, AEIHFBNNLBP);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Texture*, ::UnityEngine::Material*))((::PBYTE)hIl2Cpp + MOLEMOLE_SPINESKELETONGRAPHICRENDERTEXTURE_TEXTUREMATERIALPAIR__CTOR_OFFSET))(this, MBJBMGMAFMN, DIBNAONEAPG);
 		}
 	};
 }

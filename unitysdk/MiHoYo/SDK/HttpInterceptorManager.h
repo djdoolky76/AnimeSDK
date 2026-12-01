@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_HTTPINTERCEPTORMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x1E059500)
+#define MIHOYO_SDK_HTTPINTERCEPTORMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0x1F2ECAC0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HttpInterceptorManager_TypeDefinitionIndex = 19218;
+	inline static constexpr unsigned int HttpInterceptorManager_TypeDefinitionIndex = 19790;
 
 	class HttpInterceptorManager : public ::System::Object
 	{

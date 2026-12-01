@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/EGIGINPJPDE.h"
+#include "unitysdk/NBAOAADCOJA.h"
+
+class GJEMCLNHMKJ;
+namespace System { class String; }
+
+#define IGMEFKJIEKK_HLFIANNEPJE_OFFSET UNITYSDK_OFFSET(0x211C0660)
+#define IGMEFKJIEKK_PJOICDKBJKE_OFFSET UNITYSDK_OFFSET(0x211C0510)
+#define IGMEFKJIEKK__CTOR_OFFSET UNITYSDK_OFFSET(0x211C0650)
+
+inline static constexpr unsigned int IGMEFKJIEKK_TypeDefinitionIndex = 99285;
+
+class IGMEFKJIEKK : public ::EGIGINPJPDE
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IGMEFKJIEKK__CTOR_OFFSET))(this);
+	}
+
+	::EGIGINPJPDE* PJOICDKBJKE(::GJEMCLNHMKJ* JFOCNGJBBPF, ::NBAOAADCOJA OCFJCOOCFGL, ::System::String* PHIMFDECCMP, ::System::String* FAALOGJOPIF)
+	{
+		return ((::EGIGINPJPDE*(*)(::PVOID, ::GJEMCLNHMKJ*, ::NBAOAADCOJA, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + IGMEFKJIEKK_PJOICDKBJKE_OFFSET))(this, JFOCNGJBBPF, OCFJCOOCFGL, PHIMFDECCMP, FAALOGJOPIF);
+	}
+
+	::EGIGINPJPDE* HLFIANNEPJE(::GJEMCLNHMKJ* JHCNJMPAMGC, ::NBAOAADCOJA HKHKMBJKEBI, ::System::String* JCDFFNBNOJL, ::System::String* KCKPGINALFP)
+	{
+		return ((::EGIGINPJPDE*(*)(::PVOID, ::GJEMCLNHMKJ*, ::NBAOAADCOJA, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + IGMEFKJIEKK_HLFIANNEPJE_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL, KCKPGINALFP);
+	}
+};

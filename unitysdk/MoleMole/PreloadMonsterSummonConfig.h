@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_PRELOADMONSTERSUMMONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14BC0580)
+#define MOLEMOLE_PRELOADMONSTERSUMMONCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x18D20380)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PreloadMonsterSummonConfig_TypeDefinitionIndex = 81651;
+	inline static constexpr unsigned int PreloadMonsterSummonConfig_TypeDefinitionIndex = 60937;
 
 	class PreloadMonsterSummonConfig : public ::System::Object
 	{

@@ -5,11 +5,11 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_DICTIONARYDRAWERSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7FFD0)
+#define SIRENIX_ODININSPECTOR_DICTIONARYDRAWERSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x212D96F0)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int DictionaryDrawerSettings_TypeDefinitionIndex = 7285;
+	inline static constexpr unsigned int DictionaryDrawerSettings_TypeDefinitionIndex = 7290;
 
 	class DictionaryDrawerSettings : public ::System::Attribute
 	{

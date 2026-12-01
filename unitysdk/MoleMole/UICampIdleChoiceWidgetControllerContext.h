@@ -5,17 +5,17 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MOLEMOLE_UICAMPIDLECHOICEWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1738BB30)
+#define MOLEMOLE_UICAMPIDLECHOICEWIDGETCONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA501E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICampIdleChoiceWidgetControllerContext_TypeDefinitionIndex = 48359;
+	inline static constexpr unsigned int UICampIdleChoiceWidgetControllerContext_TypeDefinitionIndex = 95712;
 
 	class UICampIdleChoiceWidgetControllerContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action* OnClickAction; // 0x28
-		::System::String* Desc; // 0x30
+		::System::String* Desc; // 0x28
+		::System::Action* OnClickAction; // 0x30
 		::System::Boolean IsStoryQA; // 0x38
 		::System::Boolean IsCorrectAnswer; // 0x39
 

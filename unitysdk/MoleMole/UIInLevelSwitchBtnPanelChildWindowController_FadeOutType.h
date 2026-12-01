@@ -3,11 +3,11 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelSwitchBtnPanelChildWindowController_FadeOutType_TypeDefinitionIndex = 71875;
+	inline static constexpr unsigned int UIInLevelSwitchBtnPanelChildWindowController_FadeOutType_TypeDefinitionIndex = 75459;
 
 	enum class UIInLevelSwitchBtnPanelChildWindowController_FadeOutType : ::System::Int32
 	{
-		FadeOutWhenSwitch = 0,
 		FadeOutWhenUp = 1,
+		FadeOutWhenSwitch = 0,
 	};
 }

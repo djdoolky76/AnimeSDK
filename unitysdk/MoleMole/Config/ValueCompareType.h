@@ -3,17 +3,17 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ValueCompareType_TypeDefinitionIndex = 65457;
+	inline static constexpr unsigned int ValueCompareType_TypeDefinitionIndex = 94471;
 
 	enum class ValueCompareType : ::System::Int32
 	{
-		Less = 3,
-		NotEqual = 6,
 		NotNullOrEmpty = 7,
-		LessEqual = 4,
-		Equal = 2,
-		Between = 5,
+		NotEqual = 6,
 		Greater = 0,
+		Between = 5,
 		GreaterEqual = 1,
+		LessEqual = 4,
+		Less = 3,
+		Equal = 2,
 	};
 }

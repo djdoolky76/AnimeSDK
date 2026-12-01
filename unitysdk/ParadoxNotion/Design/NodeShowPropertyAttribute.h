@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PARADOXNOTION_DESIGN_NODESHOWPROPERTYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDD10E0)
+#define PARADOXNOTION_DESIGN_NODESHOWPROPERTYATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x204FDF10)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int NodeShowPropertyAttribute_TypeDefinitionIndex = 29876;
+	inline static constexpr unsigned int NodeShowPropertyAttribute_TypeDefinitionIndex = 30797;
 
 	class NodeShowPropertyAttribute : public ::System::Attribute
 	{

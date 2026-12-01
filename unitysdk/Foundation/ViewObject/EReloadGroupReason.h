@@ -3,18 +3,18 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int EReloadGroupReason_TypeDefinitionIndex = 49968;
+	inline static constexpr unsigned int EReloadGroupReason_TypeDefinitionIndex = 52483;
 
 	enum class EReloadGroupReason : ::System::Int32
 	{
+		Default = 0,
+		TeamChange = 7,
+		TeamAllDead_Revive = 5,
 		GM = 2,
 		GraphNode_ReloadGroup = 9,
 		Unstuck = 3,
-		TeamChange = 7,
-		TeamAllDead_Revive = 5,
-		GraphNode_RollbackPoint = 6,
-		Default = 0,
 		GraphNode_ReloadSuite = 8,
+		GraphNode_RollbackPoint = 6,
 		ServerNotify = 1,
 		TeamAllDead = 4,
 	};

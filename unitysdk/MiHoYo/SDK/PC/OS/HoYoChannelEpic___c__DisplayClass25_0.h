@@ -6,12 +6,12 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelAuthTokenResult; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D8F5500)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__DISPLAYCLASS25_0__LOGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1D8F5510)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EFBBB30)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__DISPLAYCLASS25_0__LOGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1EFBBB40)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelEpic___c__DisplayClass25_0_TypeDefinitionIndex = 19809;
+	inline static constexpr unsigned int HoYoChannelEpic___c__DisplayClass25_0_TypeDefinitionIndex = 20385;
 
 	class HoYoChannelEpic___c__DisplayClass25_0 : public ::System::Object
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int HorizontalFlowLayoutGroup_ChildForceExpandParam_TypeDefinitionIndex = 87169;
+inline static constexpr unsigned int HorizontalFlowLayoutGroup_ChildForceExpandParam_TypeDefinitionIndex = 50901;
 
 struct alignas(4) HorizontalFlowLayoutGroup_ChildForceExpandParam
 {

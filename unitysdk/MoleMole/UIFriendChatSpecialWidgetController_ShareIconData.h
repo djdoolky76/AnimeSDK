@@ -1,23 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ICOMBDDCIDK.h"
+#include "unitysdk/EHPIEGOGAKC.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER_SHAREICONDATA_COMPARETO_OFFSET UNITYSDK_OFFSET(0x18939FA0)
-#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER_SHAREICONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18936E90)
+#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER_SHAREICONDATA_COMPARETO_OFFSET UNITYSDK_OFFSET(0x1C6D93B0)
+#define MOLEMOLE_UIFRIENDCHATSPECIALWIDGETCONTROLLER_SHAREICONDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6D5180)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFriendChatSpecialWidgetController_ShareIconData_TypeDefinitionIndex = 87414;
+	inline static constexpr unsigned int UIFriendChatSpecialWidgetController_ShareIconData_TypeDefinitionIndex = 66476;
 
 	class UIFriendChatSpecialWidgetController_ShareIconData : public ::System::Object
 	{
 	public:
-		::System::Int32 index; // 0x10
-		::System::Int32 count; // 0x14
-		::ICOMBDDCIDK type; // 0x18
+		::System::Int32 count; // 0x10
+		::System::Boolean isUpItem; // 0x14
+		::System::Byte _padding0[0x3];
+		::System::Int32 index; // 0x18
 		::System::Int32 itemID; // 0x1C
-		::System::Boolean isUpItem; // 0x20
+		::EHPIEGOGAKC type; // 0x20
 
 		::System::Void _ctor()
 		{

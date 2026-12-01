@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIMECHBOOREFORMPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193AA460)
+#define MOLEMOLE_UIMECHBOOREFORMPAGECONTROLLERCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x190F8800)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMechBooReformPageControllerContext_TypeDefinitionIndex = 86010;
+	inline static constexpr unsigned int UIMechBooReformPageControllerContext_TypeDefinitionIndex = 85868;
 
 	class UIMechBooReformPageControllerContext : public ::MoleMole::UIControllerContextBase
 	{

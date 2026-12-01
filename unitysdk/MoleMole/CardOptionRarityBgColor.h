@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define MOLEMOLE_CARDOPTIONRARITYBGCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0xFFBFE60)
+#define MOLEMOLE_CARDOPTIONRARITYBGCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x10865EA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CardOptionRarityBgColor_TypeDefinitionIndex = 93131;
+	inline static constexpr unsigned int CardOptionRarityBgColor_TypeDefinitionIndex = 86688;
 
 	class CardOptionRarityBgColor : public ::System::Object
 	{

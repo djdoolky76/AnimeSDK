@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class FHJNKLNBJFJ_AGFIBCFBNPI;
+class KHJJADANINJ_PBBBOGHCFKK;
 namespace MoleMole { class UICoopEquipGroupWidgetController; }
 
-#define MOLEMOLE_UICOOPEQUIPGROUPWIDGETCONTROLLER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x184A4450)
-#define MOLEMOLE_UICOOPEQUIPGROUPWIDGETCONTROLLER___C__DISPLAYCLASS33_0__PLAYCHANGEEQUIPANI_B__0_OFFSET UNITYSDK_OFFSET(0x184A4460)
-#define MOLEMOLE_UICOOPEQUIPGROUPWIDGETCONTROLLER___C__DISPLAYCLASS33_0__PLAYCHANGEEQUIPANI_B__1_OFFSET UNITYSDK_OFFSET(0x184A4480)
+#define MOLEMOLE_UICOOPEQUIPGROUPWIDGETCONTROLLER___C__DISPLAYCLASS33_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8241B0)
+#define MOLEMOLE_UICOOPEQUIPGROUPWIDGETCONTROLLER___C__DISPLAYCLASS33_0__PLAYCHANGEEQUIPANI_B__0_OFFSET UNITYSDK_OFFSET(0x1A8241C0)
+#define MOLEMOLE_UICOOPEQUIPGROUPWIDGETCONTROLLER___C__DISPLAYCLASS33_0__PLAYCHANGEEQUIPANI_B__1_OFFSET UNITYSDK_OFFSET(0x1A8241E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICoopEquipGroupWidgetController___c__DisplayClass33_0_TypeDefinitionIndex = 54191;
+	inline static constexpr unsigned int UICoopEquipGroupWidgetController___c__DisplayClass33_0_TypeDefinitionIndex = 57093;
 
 	class UICoopEquipGroupWidgetController___c__DisplayClass33_0 : public ::System::Object
 	{
 	public:
-		::FHJNKLNBJFJ_AGFIBCFBNPI* equipView; // 0x10
-		::MoleMole::UICoopEquipGroupWidgetController* __4__this; // 0x18
+		::MoleMole::UICoopEquipGroupWidgetController* __4__this; // 0x10
+		::KHJJADANINJ_PBBBOGHCFKK* equipView; // 0x18
 
 		::System::Void _ctor()
 		{

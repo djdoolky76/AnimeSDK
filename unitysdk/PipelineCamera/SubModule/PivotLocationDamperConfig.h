@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace PipelineCamera::SubModule
 {
-	inline static constexpr unsigned int PivotLocationDamperConfig_TypeDefinitionIndex = 36686;
+	inline static constexpr unsigned int PivotLocationDamperConfig_TypeDefinitionIndex = 37604;
 
 	struct alignas(8) PivotLocationDamperConfig
 	{

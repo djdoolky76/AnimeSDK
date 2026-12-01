@@ -4,7 +4,7 @@
 
 namespace System { class String; }
 
-inline static constexpr unsigned int AnimatorZoneProfiler_RowData_TypeDefinitionIndex = 38398;
+inline static constexpr unsigned int AnimatorZoneProfiler_RowData_TypeDefinitionIndex = 93161;
 
 struct alignas(8) AnimatorZoneProfiler_RowData
 {

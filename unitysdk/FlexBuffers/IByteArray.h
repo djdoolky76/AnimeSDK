@@ -3,7 +3,7 @@
 
 namespace FlexBuffers
 {
-	inline static constexpr unsigned int IByteArray_TypeDefinitionIndex = 6758;
+	inline static constexpr unsigned int IByteArray_TypeDefinitionIndex = 6761;
 
 	class IByteArray
 	{

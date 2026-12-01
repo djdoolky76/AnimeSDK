@@ -4,12 +4,12 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIINLEVELGUIDEITEMCHILDWINDOWCONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18E8ED10)
-#define MOLEMOLE_UIINLEVELGUIDEITEMCHILDWINDOWCONTROLLER___C__DISPLAYCLASS40_0__SETVISIBLE_B__0_OFFSET UNITYSDK_OFFSET(0x18E8ED20)
+#define MOLEMOLE_UIINLEVELGUIDEITEMCHILDWINDOWCONTROLLER___C__DISPLAYCLASS40_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEFC6E0)
+#define MOLEMOLE_UIINLEVELGUIDEITEMCHILDWINDOWCONTROLLER___C__DISPLAYCLASS40_0__SETVISIBLE_B__0_OFFSET UNITYSDK_OFFSET(0x1BEFC6F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelGuideItemChildWindowController___c__DisplayClass40_0_TypeDefinitionIndex = 73918;
+	inline static constexpr unsigned int UIInLevelGuideItemChildWindowController___c__DisplayClass40_0_TypeDefinitionIndex = 55344;
 
 	class UIInLevelGuideItemChildWindowController___c__DisplayClass40_0 : public ::System::Object
 	{

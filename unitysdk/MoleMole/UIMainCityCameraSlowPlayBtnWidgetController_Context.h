@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIMAINCITYCAMERASLOWPLAYBTNWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x173F8330)
+#define MOLEMOLE_UIMAINCITYCAMERASLOWPLAYBTNWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19DFD410)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityCameraSlowPlayBtnWidgetController_Context_TypeDefinitionIndex = 62350;
+	inline static constexpr unsigned int UIMainCityCameraSlowPlayBtnWidgetController_Context_TypeDefinitionIndex = 92835;
 
 	class UIMainCityCameraSlowPlayBtnWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

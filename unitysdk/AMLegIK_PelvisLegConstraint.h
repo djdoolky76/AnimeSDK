@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int AMLegIK_PelvisLegConstraint_TypeDefinitionIndex = 57189;
+inline static constexpr unsigned int AMLegIK_PelvisLegConstraint_TypeDefinitionIndex = 62701;
 
 struct alignas(4) AMLegIK_PelvisLegConstraint
 {

@@ -5,10 +5,10 @@
 
 namespace UnityEngine { class MeshCollider; }
 
-#define BUDDYINPUTHANDLER_DISPATCHUIPOINTSIGNAL_OFFSET UNITYSDK_OFFSET(0x14771CF0)
-#define BUDDYINPUTHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x14771D30)
+#define BUDDYINPUTHANDLER_DISPATCHUIPOINTSIGNAL_OFFSET UNITYSDK_OFFSET(0x126CCB40)
+#define BUDDYINPUTHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x126CCB80)
 
-inline static constexpr unsigned int BuddyInputHandler_TypeDefinitionIndex = 78742;
+inline static constexpr unsigned int BuddyInputHandler_TypeDefinitionIndex = 86826;
 
 class BuddyInputHandler : public ::System::Object
 {

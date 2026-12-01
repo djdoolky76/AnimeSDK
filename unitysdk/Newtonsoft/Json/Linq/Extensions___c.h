@@ -7,13 +7,13 @@ namespace Newtonsoft::Json::Linq { class JProperty; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define NEWTONSOFT_JSON_LINQ_EXTENSIONS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20053E30)
-#define NEWTONSOFT_JSON_LINQ_EXTENSIONS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20053E70)
-#define NEWTONSOFT_JSON_LINQ_EXTENSIONS___C__PROPERTIES_B__4_0_OFFSET UNITYSDK_OFFSET(0x20053E80)
+#define NEWTONSOFT_JSON_LINQ_EXTENSIONS___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x217CE1A0)
+#define NEWTONSOFT_JSON_LINQ_EXTENSIONS___C__CTOR_OFFSET UNITYSDK_OFFSET(0x217CE1E0)
+#define NEWTONSOFT_JSON_LINQ_EXTENSIONS___C__PROPERTIES_B__4_0_OFFSET UNITYSDK_OFFSET(0x217CE1F0)
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int Extensions___c_TypeDefinitionIndex = 7174;
+	inline static constexpr unsigned int Extensions___c_TypeDefinitionIndex = 7179;
 
 	class Extensions___c : public ::System::Object
 	{

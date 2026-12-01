@@ -1,24 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/OEFENONCHCI.h"
+#include "unitysdk/OKBEEEHMOMF.h"
 #include "unitysdk/System/Object.h"
 
 namespace MoleMole { class UIFlowerTimeLinePageController; }
-template <typename T> class JIOLFCAGOFH_1;
+template <typename T> class IPPLCLPPPNI_1;
 
-#define MOLEMOLE_UIFLOWERTIMELINEPAGECONTROLLER___C__DISPLAYCLASS11_0__BUILDVIEWMODELDATABINDING_B__5_OFFSET UNITYSDK_OFFSET(0x1A3CE440)
-#define MOLEMOLE_UIFLOWERTIMELINEPAGECONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A3CE430)
+#define MOLEMOLE_UIFLOWERTIMELINEPAGECONTROLLER___C__DISPLAYCLASS11_0__BUILDVIEWMODELDATABINDING_B__5_OFFSET UNITYSDK_OFFSET(0x1C026B70)
+#define MOLEMOLE_UIFLOWERTIMELINEPAGECONTROLLER___C__DISPLAYCLASS11_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C026B60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFlowerTimeLinePageController___c__DisplayClass11_0_TypeDefinitionIndex = 72802;
+	inline static constexpr unsigned int UIFlowerTimeLinePageController___c__DisplayClass11_0_TypeDefinitionIndex = 59399;
 
 	class UIFlowerTimeLinePageController___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIFlowerTimeLinePageController* __4__this; // 0x10
-		::JIOLFCAGOFH_1<::System::Int32>* source; // 0x18
-		::OEFENONCHCI tag; // 0x20
+		::IPPLCLPPPNI_1<::System::Int32>* source; // 0x10
+		::MoleMole::UIFlowerTimeLinePageController* __4__this; // 0x18
+		::OKBEEEHMOMF tag; // 0x20
 
 		::System::Void _ctor()
 		{

@@ -4,7 +4,7 @@
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int LazySingleton_1_TypeDefinitionIndex = 36953;
+	inline static constexpr unsigned int LazySingleton_1_TypeDefinitionIndex = 37858;
 
 	template <typename T>
 	class LazySingleton_1 : public ::UnityEngine::MonoBehaviour

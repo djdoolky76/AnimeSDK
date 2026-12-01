@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define BUBBLEPROGRESSCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x10E25750)
+#define BUBBLEPROGRESSCOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5769D0)
 
-inline static constexpr unsigned int BubbleProgressColor_TypeDefinitionIndex = 58912;
+inline static constexpr unsigned int BubbleProgressColor_TypeDefinitionIndex = 49388;
 
 class BubbleProgressColor : public ::System::Object
 {

@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ObjectHashSetPool_TypeDefinitionIndex = 8182;
+	inline static constexpr unsigned int ObjectHashSetPool_TypeDefinitionIndex = 8527;
 
 	class ObjectHashSetPool : public ::System::Object
 	{

@@ -3,17 +3,17 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ETickingGroup_TypeDefinitionIndex = 8829;
+	inline static constexpr unsigned int ETickingGroup_TypeDefinitionIndex = 8791;
 
 	enum class ETickingGroup : ::System::Byte
 	{
 		Count = 7,
-		LateUpdate = 5,
-		PostLateUpdate = 6,
-		None = 0,
 		PostUpdate = 3,
-		Update = 2,
 		PreLateUpdate = 4,
+		LateUpdate = 5,
 		PreUpdate = 1,
+		None = 0,
+		Update = 2,
+		PostLateUpdate = 6,
 	};
 }

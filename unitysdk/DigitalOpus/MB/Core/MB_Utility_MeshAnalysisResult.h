@@ -5,7 +5,7 @@
 
 namespace DigitalOpus::MB::Core
 {
-	inline static constexpr unsigned int MB_Utility_MeshAnalysisResult_TypeDefinitionIndex = 96290;
+	inline static constexpr unsigned int MB_Utility_MeshAnalysisResult_TypeDefinitionIndex = 100336;
 
 	struct alignas(4) MB_Utility_MeshAnalysisResult
 	{

@@ -3,18 +3,18 @@
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int CameraMoveModeData_MoveModeDataPriority_TypeDefinitionIndex = 59784;
+	inline static constexpr unsigned int CameraMoveModeData_MoveModeDataPriority_TypeDefinitionIndex = 96025;
 
 	enum class CameraMoveModeData_MoveModeDataPriority : ::System::Byte
 	{
-		SwitchAvatarOrbital = 98,
-		LockTargetOrbital = 97,
-		AimMode = 200,
 		NormalData = 10,
-		MidPriorityData = 99,
 		Default = 1,
-		MovePlatformOrbital = 80,
-		HighPriorityData = 225,
+		AimMode = 200,
+		SwitchAvatarOrbital = 98,
 		DragOrbital = 100,
+		MovePlatformOrbital = 80,
+		MidPriorityData = 99,
+		LockTargetOrbital = 97,
+		HighPriorityData = 225,
 	};
 }

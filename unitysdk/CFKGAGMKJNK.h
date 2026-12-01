@@ -1,0 +1,130 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/CDIMPDBONOK.h"
+#include "unitysdk/IBAGOPMAFME.h"
+#include "unitysdk/MoleMole/MiniUIGame/SimpleParkour/ETrackType.h"
+#include "unitysdk/System/Nullable_1.h"
+
+class DFHAPGCGCMO;
+class KPEEPEAAKOB;
+class LPLDKOIMEDK;
+class NIMFPHEECHM;
+class OAGBAHMNEOP;
+
+#define CFKGAGMKJNK_AEOFAODHEDN_OFFSET UNITYSDK_OFFSET(0x126EFA80)
+#define CFKGAGMKJNK_BBLKDIKCFOK_OFFSET UNITYSDK_OFFSET(0x126EF180)
+#define CFKGAGMKJNK_COLAKAJIMAA_OFFSET UNITYSDK_OFFSET(0x126EFA90)
+#define CFKGAGMKJNK_DLDEFONMMEC_OFFSET UNITYSDK_OFFSET(0x126EF2A0)
+#define CFKGAGMKJNK_ECAIGIMEKNA_OFFSET UNITYSDK_OFFSET(0x126EFA70)
+#define CFKGAGMKJNK_GICKEHJNDGO_OFFSET UNITYSDK_OFFSET(0x126EF9B0)
+#define CFKGAGMKJNK_GNPJFEMEKJC_OFFSET UNITYSDK_OFFSET(0x126EF010)
+#define CFKGAGMKJNK_HLNNCDJELIP_OFFSET UNITYSDK_OFFSET(0x126EF870)
+#define CFKGAGMKJNK_IALGKNHIMJI_OFFSET UNITYSDK_OFFSET(0x126EF9A0)
+#define CFKGAGMKJNK_LIKCKEBOLHB_OFFSET UNITYSDK_OFFSET(0x126EF990)
+#define CFKGAGMKJNK_MAENBLPKHLI_OFFSET UNITYSDK_OFFSET(0x126EF070)
+#define CFKGAGMKJNK_MBPLBIHLPCE_OFFSET UNITYSDK_OFFSET(0x126EF790)
+#define CFKGAGMKJNK_MLNOKHFEIKK_OFFSET UNITYSDK_OFFSET(0x126EF320)
+#define CFKGAGMKJNK_MLOOJMBEEPJ_OFFSET UNITYSDK_OFFSET(0x126EF820)
+#define CFKGAGMKJNK_MNALLIMEBMI_OFFSET UNITYSDK_OFFSET(0x126EF4D0)
+#define CFKGAGMKJNK_OHPAMBDIPDI_OFFSET UNITYSDK_OFFSET(0x126EF930)
+#define CFKGAGMKJNK_PLLGLFBMNNF_OFFSET UNITYSDK_OFFSET(0x126EF660)
+#define CFKGAGMKJNK__CTOR_OFFSET UNITYSDK_OFFSET(0x126EEED0)
+
+inline static constexpr unsigned int CFKGAGMKJNK_TypeDefinitionIndex = 56042;
+
+class CFKGAGMKJNK : public ::CDIMPDBONOK
+{
+public:
+	::NIMFPHEECHM* JPOMJNEEMEK; // 0x40
+	::System::Nullable_1<::IBAGOPMAFME> EECDMEBPDAP; // 0x48
+
+	::System::Void _ctor(::LPLDKOIMEDK* HBJOMBHDEDL, ::System::Single NODAEDIGLNH, ::NIMFPHEECHM* IHLDAGIKMKN)
+	{
+		return ((::System::Void(*)(::PVOID, ::LPLDKOIMEDK*, ::System::Single, ::NIMFPHEECHM*))((::PBYTE)hIl2Cpp + CFKGAGMKJNK__CTOR_OFFSET))(this, HBJOMBHDEDL, NODAEDIGLNH, IHLDAGIKMKN);
+	}
+
+	::DFHAPGCGCMO* GNPJFEMEKJC(::OAGBAHMNEOP* JIKJCOBEDBP)
+	{
+		return ((::DFHAPGCGCMO*(*)(::PVOID, ::OAGBAHMNEOP*))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_GNPJFEMEKJC_OFFSET))(this, JIKJCOBEDBP);
+	}
+
+	::System::Nullable_1<::IBAGOPMAFME> MAENBLPKHLI(::System::Single GLFOOILCILO, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType DHAOPBPGDCB, ::OAGBAHMNEOP* JIKJCOBEDBP, ::System::Boolean FBHIKENBLPO)
+	{
+		return ((::System::Nullable_1<::IBAGOPMAFME>(*)(::PVOID, ::System::Single, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::OAGBAHMNEOP*, ::System::Boolean))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_MAENBLPKHLI_OFFSET))(this, GLFOOILCILO, DHAOPBPGDCB, JIKJCOBEDBP, FBHIKENBLPO);
+	}
+
+	::System::Nullable_1<::IBAGOPMAFME> BBLKDIKCFOK(::System::Single GLFOOILCILO, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType DHAOPBPGDCB, ::OAGBAHMNEOP* JIKJCOBEDBP, ::System::Boolean FBHIKENBLPO)
+	{
+		return ((::System::Nullable_1<::IBAGOPMAFME>(*)(::PVOID, ::System::Single, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::OAGBAHMNEOP*, ::System::Boolean))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_BBLKDIKCFOK_OFFSET))(this, GLFOOILCILO, DHAOPBPGDCB, JIKJCOBEDBP, FBHIKENBLPO);
+	}
+
+	::System::Nullable_1<::IBAGOPMAFME> MLNOKHFEIKK(::System::Single GLFOOILCILO, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType DHAOPBPGDCB, ::DFHAPGCGCMO* JGBDDFMFHEI, ::System::Boolean FBHIKENBLPO)
+	{
+		return ((::System::Nullable_1<::IBAGOPMAFME>(*)(::PVOID, ::System::Single, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::DFHAPGCGCMO*, ::System::Boolean))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_MLNOKHFEIKK_OFFSET))(this, GLFOOILCILO, DHAOPBPGDCB, JGBDDFMFHEI, FBHIKENBLPO);
+	}
+
+	::System::Nullable_1<::IBAGOPMAFME> MNALLIMEBMI(::System::Single GLFOOILCILO, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType DHAOPBPGDCB, ::DFHAPGCGCMO* JGBDDFMFHEI, ::System::Boolean FBHIKENBLPO)
+	{
+		return ((::System::Nullable_1<::IBAGOPMAFME>(*)(::PVOID, ::System::Single, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::DFHAPGCGCMO*, ::System::Boolean))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_MNALLIMEBMI_OFFSET))(this, GLFOOILCILO, DHAOPBPGDCB, JGBDDFMFHEI, FBHIKENBLPO);
+	}
+
+	::System::Nullable_1<::IBAGOPMAFME> PLLGLFBMNNF(::System::Single GLFOOILCILO, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType PIILFJIIPLN, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType PINDBFFLKMH, ::OAGBAHMNEOP* JIKJCOBEDBP, ::System::Boolean FBHIKENBLPO)
+	{
+		return ((::System::Nullable_1<::IBAGOPMAFME>(*)(::PVOID, ::System::Single, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::OAGBAHMNEOP*, ::System::Boolean))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_PLLGLFBMNNF_OFFSET))(this, GLFOOILCILO, PIILFJIIPLN, PINDBFFLKMH, JIKJCOBEDBP, FBHIKENBLPO);
+	}
+
+	::System::Single MBPLBIHLPCE(::IBAGOPMAFME FEJGHKDKIIL, ::DFHAPGCGCMO* JGBDDFMFHEI)
+	{
+		return ((::System::Single(*)(::PVOID, ::IBAGOPMAFME, ::DFHAPGCGCMO*))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_MBPLBIHLPCE_OFFSET))(this, FEJGHKDKIIL, JGBDDFMFHEI);
+	}
+
+	::System::Void MLOOJMBEEPJ(::KPEEPEAAKOB* HFPALBLPPOO)
+	{
+		return ((::System::Void(*)(::PVOID, ::KPEEPEAAKOB*))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_MLOOJMBEEPJ_OFFSET))(this, HFPALBLPPOO);
+	}
+
+	::System::Nullable_1<::IBAGOPMAFME> HLNNCDJELIP(::System::Single JHCNJMPAMGC, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType HKHKMBJKEBI, ::OAGBAHMNEOP* JCDFFNBNOJL, ::System::Boolean KCKPGINALFP)
+	{
+		return ((::System::Nullable_1<::IBAGOPMAFME>(*)(::PVOID, ::System::Single, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::OAGBAHMNEOP*, ::System::Boolean))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_HLNNCDJELIP_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL, KCKPGINALFP);
+	}
+
+	::DFHAPGCGCMO* OHPAMBDIPDI(::OAGBAHMNEOP* JHCNJMPAMGC)
+	{
+		return ((::DFHAPGCGCMO*(*)(::PVOID, ::OAGBAHMNEOP*))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_OHPAMBDIPDI_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Nullable_1<::IBAGOPMAFME> LIKCKEBOLHB(::System::Single JHCNJMPAMGC, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType HKHKMBJKEBI, ::DFHAPGCGCMO* JCDFFNBNOJL, ::System::Boolean KCKPGINALFP)
+	{
+		return ((::System::Nullable_1<::IBAGOPMAFME>(*)(::PVOID, ::System::Single, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::DFHAPGCGCMO*, ::System::Boolean))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_LIKCKEBOLHB_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL, KCKPGINALFP);
+	}
+
+	::System::Void IALGKNHIMJI(::KPEEPEAAKOB* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::KPEEPEAAKOB*))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_IALGKNHIMJI_OFFSET))(this, JHCNJMPAMGC);
+	}
+
+	::System::Nullable_1<::IBAGOPMAFME> GICKEHJNDGO(::System::Single JHCNJMPAMGC, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType HKHKMBJKEBI, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType JCDFFNBNOJL, ::OAGBAHMNEOP* KCKPGINALFP, ::System::Boolean PMCFFHCDIPL)
+	{
+		return ((::System::Nullable_1<::IBAGOPMAFME>(*)(::PVOID, ::System::Single, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::OAGBAHMNEOP*, ::System::Boolean))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_GICKEHJNDGO_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL, KCKPGINALFP, PMCFFHCDIPL);
+	}
+
+	::System::Single ECAIGIMEKNA(::IBAGOPMAFME JHCNJMPAMGC, ::DFHAPGCGCMO* HKHKMBJKEBI)
+	{
+		return ((::System::Single(*)(::PVOID, ::IBAGOPMAFME, ::DFHAPGCGCMO*))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_ECAIGIMEKNA_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI);
+	}
+
+	::System::Void DLDEFONMMEC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_DLDEFONMMEC_OFFSET))(this);
+	}
+
+	::System::Nullable_1<::IBAGOPMAFME> AEOFAODHEDN(::System::Single JHCNJMPAMGC, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType HKHKMBJKEBI, ::OAGBAHMNEOP* JCDFFNBNOJL, ::System::Boolean KCKPGINALFP)
+	{
+		return ((::System::Nullable_1<::IBAGOPMAFME>(*)(::PVOID, ::System::Single, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::OAGBAHMNEOP*, ::System::Boolean))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_AEOFAODHEDN_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL, KCKPGINALFP);
+	}
+
+	::System::Nullable_1<::IBAGOPMAFME> COLAKAJIMAA(::System::Single JHCNJMPAMGC, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType HKHKMBJKEBI, ::DFHAPGCGCMO* JCDFFNBNOJL, ::System::Boolean KCKPGINALFP)
+	{
+		return ((::System::Nullable_1<::IBAGOPMAFME>(*)(::PVOID, ::System::Single, ::MoleMole::MiniUIGame::SimpleParkour::ETrackType, ::DFHAPGCGCMO*, ::System::Boolean))((::PBYTE)hIl2Cpp + CFKGAGMKJNK_COLAKAJIMAA_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL, KCKPGINALFP);
+	}
+};

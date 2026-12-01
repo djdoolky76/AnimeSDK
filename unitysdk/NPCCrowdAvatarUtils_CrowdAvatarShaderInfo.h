@@ -5,17 +5,17 @@
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define NPCCROWDAVATARUTILS_CROWDAVATARSHADERINFO__CTOR_OFFSET UNITYSDK_OFFSET(0xB2F4A00)
+#define NPCCROWDAVATARUTILS_CROWDAVATARSHADERINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x108C8990)
 
-inline static constexpr unsigned int NPCCrowdAvatarUtils_CrowdAvatarShaderInfo_TypeDefinitionIndex = 86660;
+inline static constexpr unsigned int NPCCrowdAvatarUtils_CrowdAvatarShaderInfo_TypeDefinitionIndex = 83773;
 
 class NPCCrowdAvatarUtils_CrowdAvatarShaderInfo : public ::System::Object
 {
 public:
 	::System::String* CrowdShaderMatPath; // 0x10
 	::System::String* CrowdShaderName; // 0x18
-	::System::String* StandShaderName; // 0x20
-	::UnityEngine::Material* CrowdMat; // 0x28
+	::UnityEngine::Material* CrowdMat; // 0x20
+	::System::String* StandShaderName; // 0x28
 
 	::System::Void _ctor()
 	{

@@ -8,7 +8,7 @@ namespace System { class Object; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int DoubleKeyDictionary_3_EnumeratorV2_TypeDefinitionIndex = 8012;
+	inline static constexpr unsigned int DoubleKeyDictionary_3_EnumeratorV2_TypeDefinitionIndex = 7926;
 
 	template <typename T1, typename T2, typename T3>
 	struct alignas(8) DoubleKeyDictionary_3_EnumeratorV2

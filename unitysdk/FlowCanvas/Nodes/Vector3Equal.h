@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_VECTOR3EQUAL_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D4760C0)
-#define FLOWCANVAS_NODES_VECTOR3EQUAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1D476110)
+#define FLOWCANVAS_NODES_VECTOR3EQUAL_INVOKE_OFFSET UNITYSDK_OFFSET(0x1F4BEFA0)
+#define FLOWCANVAS_NODES_VECTOR3EQUAL__CTOR_OFFSET UNITYSDK_OFFSET(0x1F4BEFF0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int Vector3Equal_TypeDefinitionIndex = 29609;
+	inline static constexpr unsigned int Vector3Equal_TypeDefinitionIndex = 31601;
 
 	class Vector3Equal
 	{

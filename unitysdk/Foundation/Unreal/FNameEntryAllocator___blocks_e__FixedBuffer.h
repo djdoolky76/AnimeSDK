@@ -4,7 +4,7 @@
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int FNameEntryAllocator___blocks_e__FixedBuffer_TypeDefinitionIndex = 9067;
+	inline static constexpr unsigned int FNameEntryAllocator___blocks_e__FixedBuffer_TypeDefinitionIndex = 8949;
 
 	struct alignas(4) FNameEntryAllocator___blocks_e__FixedBuffer
 	{

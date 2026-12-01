@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int BinaryEntryType_TypeDefinitionIndex = 7432;
+	inline static constexpr unsigned int BinaryEntryType_TypeDefinitionIndex = 7437;
 
 	enum class BinaryEntryType : ::System::Byte
 	{

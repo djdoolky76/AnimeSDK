@@ -5,7 +5,7 @@
 
 namespace Standart::Hash::xxHash
 {
-	inline static constexpr unsigned int XXHash64Update_State_TypeDefinitionIndex = 8506;
+	inline static constexpr unsigned int XXHash64Update_State_TypeDefinitionIndex = 8704;
 
 	struct alignas(4) XXHash64Update_State
 	{

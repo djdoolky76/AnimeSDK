@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define NAPSTREAMINGPOISKIPSIGN__CTOR_OFFSET UNITYSDK_OFFSET(0x1365BDA0)
+#define NAPSTREAMINGPOISKIPSIGN__CTOR_OFFSET UNITYSDK_OFFSET(0x14D02B20)
 
-inline static constexpr unsigned int NapStreamingPOISkipSign_TypeDefinitionIndex = 71203;
+inline static constexpr unsigned int NapStreamingPOISkipSign_TypeDefinitionIndex = 51833;
 
 class NapStreamingPOISkipSign : public ::UnityEngine::MonoBehaviour
 {

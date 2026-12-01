@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIFLOWERMAINTABWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x173B2250)
+#define MOLEMOLE_UIFLOWERMAINTABWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19166F90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFlowerMainTabWidgetController_Context_TypeDefinitionIndex = 38479;
+	inline static constexpr unsigned int UIFlowerMainTabWidgetController_Context_TypeDefinitionIndex = 92179;
 
 	class UIFlowerMainTabWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

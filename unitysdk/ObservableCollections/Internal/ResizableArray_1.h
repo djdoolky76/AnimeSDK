@@ -4,7 +4,7 @@
 
 namespace ObservableCollections::Internal
 {
-	inline static constexpr unsigned int ResizableArray_1_TypeDefinitionIndex = 28067;
+	inline static constexpr unsigned int ResizableArray_1_TypeDefinitionIndex = 29172;
 
 	template <typename T>
 	struct alignas(8) ResizableArray_1

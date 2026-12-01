@@ -5,12 +5,12 @@
 namespace MessagePack { class UnionAttribute; }
 namespace System::Reflection::Emit { class ILGenerator; }
 
-#define MESSAGEPACK_RESOLVERS_DYNAMICUNIONRESOLVER___C__DISPLAYCLASS13_0__BUILDDESERIALIZE_B__0_OFFSET UNITYSDK_OFFSET(0x1F2FF5B0)
-#define MESSAGEPACK_RESOLVERS_DYNAMICUNIONRESOLVER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2FF5A0)
+#define MESSAGEPACK_RESOLVERS_DYNAMICUNIONRESOLVER___C__DISPLAYCLASS13_0__BUILDDESERIALIZE_B__0_OFFSET UNITYSDK_OFFSET(0x209EA210)
+#define MESSAGEPACK_RESOLVERS_DYNAMICUNIONRESOLVER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x209EA200)
 
 namespace MessagePack::Resolvers
 {
-	inline static constexpr unsigned int DynamicUnionResolver___c__DisplayClass13_0_TypeDefinitionIndex = 30118;
+	inline static constexpr unsigned int DynamicUnionResolver___c__DisplayClass13_0_TypeDefinitionIndex = 30585;
 
 	class DynamicUnionResolver___c__DisplayClass13_0 : public ::System::Object
 	{

@@ -5,17 +5,17 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER_MISSIONROW__CTOR_OFFSET UNITYSDK_OFFSET(0x18F2D2A0)
+#define MOLEMOLE_UIHOLLOWRESULTPAGECONTROLLER_MISSIONROW__CTOR_OFFSET UNITYSDK_OFFSET(0x1C64EE80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHollowResultPageController_MissionRow_TypeDefinitionIndex = 71572;
+	inline static constexpr unsigned int UIHollowResultPageController_MissionRow_TypeDefinitionIndex = 71456;
 
 	class UIHollowResultPageController_MissionRow : public ::System::Object
 	{
 	public:
-		::System::String* strValue; // 0x10
-		::System::Object* Data; // 0x18
+		::System::Object* Data; // 0x10
+		::System::String* strValue; // 0x18
 		::System::Boolean showComplete; // 0x20
 		::System::Byte _padding0[0x3];
 		::MoleMole::UIHollowResultPageController_MissionRowType Type; // 0x24

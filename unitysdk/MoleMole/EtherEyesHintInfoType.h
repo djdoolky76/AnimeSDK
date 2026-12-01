@@ -3,20 +3,20 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EtherEyesHintInfoType_TypeDefinitionIndex = 53232;
+	inline static constexpr unsigned int EtherEyesHintInfoType_TypeDefinitionIndex = 62649;
 
 	enum class EtherEyesHintInfoType : ::System::Int32
 	{
-		Fix = 6,
-		BreakCoreFocus = 1,
-		Empty = 0,
+		FixInteractFinish = 9,
+		FindHoldInteract = 4,
+		ShowFocus = 2,
 		None = -1,
 		FindFocus = 3,
-		FindHoldInteract = 4,
+		Fix = 6,
+		Empty = 0,
 		FixFocus = 7,
+		BreakCoreFocus = 1,
 		FixHoldInteract = 8,
-		ShowFocus = 2,
-		FixInteractFinish = 9,
 		FindInteractFinish = 5,
 	};
 }

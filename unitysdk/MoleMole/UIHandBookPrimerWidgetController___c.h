@@ -5,24 +5,24 @@
 namespace MoleMole { class UIHandBookPrimerWidgetController_TabItem; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MOLEMOLE_UIHANDBOOKPRIMERWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x199D7B50)
-#define MOLEMOLE_UIHANDBOOKPRIMERWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x199D7B90)
-#define MOLEMOLE_UIHANDBOOKPRIMERWIDGETCONTROLLER___C__INITTAB_B__12_0_OFFSET UNITYSDK_OFFSET(0x199D7BA0)
+#define MOLEMOLE_UIHANDBOOKPRIMERWIDGETCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B2A38F0)
+#define MOLEMOLE_UIHANDBOOKPRIMERWIDGETCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1B2A3930)
+#define MOLEMOLE_UIHANDBOOKPRIMERWIDGETCONTROLLER___C__INITTAB_B__12_0_OFFSET UNITYSDK_OFFSET(0x1B2A3940)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookPrimerWidgetController___c_TypeDefinitionIndex = 91321;
+	inline static constexpr unsigned int UIHandBookPrimerWidgetController___c_TypeDefinitionIndex = 61150;
 
 	class UIHandBookPrimerWidgetController___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::System::Object*>** StaticGet___9__12_0()
-		{
-			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIHandBookPrimerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3C260);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHandBookPrimerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3C268);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIHandBookPrimerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3F3C0);
+		}
+		static ::System::Comparison_1<::System::Object*>** StaticGet___9__12_0()
+		{
+			return (::System::Comparison_1<::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(UIHandBookPrimerWidgetController___c_TypeDefinitionIndex)->GetStaticField(0x3F3C8);
 		}
 
 		static ::System::Void _cctor()

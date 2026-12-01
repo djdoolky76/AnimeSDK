@@ -1,0 +1,23 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int CHHDCDLEGAH_TypeDefinitionIndex = 97752;
+
+enum class CHHDCDLEGAH : ::System::Int32
+{
+	IMNBLEBEMBL = 104,
+	CLILFAHJAOC = 101,
+	ODJHDNDAEED = 114,
+	GHEKJNPHMJH = 108,
+	HIJCIMNHDEC = 107,
+	PEAPOAIJNJH = 102,
+	KOODPCDKFGD = 105,
+	HAFKJJDLBJF = 111,
+	DDJILFDPPKD = 106,
+	BGAHBPHCCBD = 112,
+	EEDLMHPNJNG = 113,
+	PMFAJFGOPLG = 103,
+	LNPOPFOJOAE = 109,
+	JHMKJECLBGF = 110,
+	PAJFIBDFCFJ = 100,
+};

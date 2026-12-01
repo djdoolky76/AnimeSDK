@@ -6,12 +6,12 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define UNITYENGINE_TIMELINE_PROPERTYCONSTANT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F1BCDB0)
-#define UNITYENGINE_TIMELINE_PROPERTYCONSTANT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1BCD40)
+#define UNITYENGINE_TIMELINE_PROPERTYCONSTANT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x208A1560)
+#define UNITYENGINE_TIMELINE_PROPERTYCONSTANT__CTOR_OFFSET UNITYSDK_OFFSET(0x208A14F0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int PropertyConstant_TypeDefinitionIndex = 32378;
+	inline static constexpr unsigned int PropertyConstant_TypeDefinitionIndex = 33286;
 
 	class PropertyConstant : public ::System::Object
 	{

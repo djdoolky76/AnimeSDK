@@ -1,0 +1,62 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IMOGAOBIKAG_GFJOAKOKOBO.h"
+#include "unitysdk/JAHDEHDFHEO.h"
+#include "unitysdk/LFKKCHNEOHP.h"
+
+class MFMJJPPCBLI;
+
+#define IMOGAOBIKAG_ABHKFJHDIEN_OFFSET UNITYSDK_OFFSET(0x17707440)
+#define IMOGAOBIKAG_DHKMGPIGMJG_OFFSET UNITYSDK_OFFSET(0x17707580)
+#define IMOGAOBIKAG_FFOJEHOAOPJ_OFFSET UNITYSDK_OFFSET(0x17707490)
+#define IMOGAOBIKAG_JEDIMHECIJD_OFFSET UNITYSDK_OFFSET(0x177074E0)
+#define IMOGAOBIKAG_NAHHMMBPOBG_OFFSET UNITYSDK_OFFSET(0x17707530)
+#define IMOGAOBIKAG_OGFFFIJEEEK_OFFSET UNITYSDK_OFFSET(0x177075D0)
+#define IMOGAOBIKAG_POLDGJDPIBI_OFFSET UNITYSDK_OFFSET(0x177073F0)
+#define IMOGAOBIKAG__CTOR_OFFSET UNITYSDK_OFFSET(0x177073E0)
+
+inline static constexpr unsigned int IMOGAOBIKAG_TypeDefinitionIndex = 11192;
+
+class IMOGAOBIKAG : public ::JAHDEHDFHEO
+{
+public:
+	::System::Void _ctor(::LFKKCHNEOHP PHHDCIKMJBO, ::MFMJJPPCBLI* HCKFGMGHFLF)
+	{
+		return ((::System::Void(*)(::PVOID, ::LFKKCHNEOHP, ::MFMJJPPCBLI*))((::PBYTE)hIl2Cpp + IMOGAOBIKAG__CTOR_OFFSET))(this, PHHDCIKMJBO, HCKFGMGHFLF);
+	}
+
+	::IMOGAOBIKAG_GFJOAKOKOBO POLDGJDPIBI()
+	{
+		return ((::IMOGAOBIKAG_GFJOAKOKOBO(*)(::PVOID))((::PBYTE)hIl2Cpp + IMOGAOBIKAG_POLDGJDPIBI_OFFSET))(this);
+	}
+
+	::System::Boolean ABHKFJHDIEN()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + IMOGAOBIKAG_ABHKFJHDIEN_OFFSET))(this);
+	}
+
+	::System::Boolean FFOJEHOAOPJ()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + IMOGAOBIKAG_FFOJEHOAOPJ_OFFSET))(this);
+	}
+
+	::System::Boolean JEDIMHECIJD()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + IMOGAOBIKAG_JEDIMHECIJD_OFFSET))(this);
+	}
+
+	::System::Boolean NAHHMMBPOBG()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + IMOGAOBIKAG_NAHHMMBPOBG_OFFSET))(this);
+	}
+
+	::System::Boolean DHKMGPIGMJG()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + IMOGAOBIKAG_DHKMGPIGMJG_OFFSET))(this);
+	}
+
+	::System::Boolean OGFFFIJEEEK()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + IMOGAOBIKAG_OGFFFIJEEEK_OFFSET))(this);
+	}
+};

@@ -7,28 +7,28 @@ namespace LyraSector { class LyraPackedAssetSectorData; }
 namespace LyraSector { class LyraSceneVoxelAsset; }
 namespace UnityEngine { class ComputeBuffer; }
 
-#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_EMPTY_OFFSET UNITYSDK_OFFSET(0x1C9705B0)
-#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_INITOFFSET_1_OFFSET UNITYSDK_OFFSET(0x1C9706F0)
-#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_INITOFFSET_2_OFFSET UNITYSDK_OFFSET(0x1C970750)
-#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_INITOFFSET_OFFSET UNITYSDK_OFFSET(0x1C9706A0)
-#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_SETBUFFERDATA_OFFSET UNITYSDK_OFFSET(0x1C970600)
-#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_SETOFFSET_OFFSET UNITYSDK_OFFSET(0x1C9707C0)
-#define LYRASECTOR_LYRASPARSETREEBAKEDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C970820)
+#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_EMPTY_OFFSET UNITYSDK_OFFSET(0x1DB72020)
+#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_INITOFFSET_1_OFFSET UNITYSDK_OFFSET(0x1DB72160)
+#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_INITOFFSET_2_OFFSET UNITYSDK_OFFSET(0x1DB721C0)
+#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_INITOFFSET_OFFSET UNITYSDK_OFFSET(0x1DB72110)
+#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_SETBUFFERDATA_OFFSET UNITYSDK_OFFSET(0x1DB72070)
+#define LYRASECTOR_LYRASPARSETREEBAKEDDATA_SETOFFSET_OFFSET UNITYSDK_OFFSET(0x1DB72230)
+#define LYRASECTOR_LYRASPARSETREEBAKEDDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB72290)
 
 namespace LyraSector
 {
-	inline static constexpr unsigned int LyraSparseTreeBakedData_TypeDefinitionIndex = 27179;
+	inline static constexpr unsigned int LyraSparseTreeBakedData_TypeDefinitionIndex = 27126;
 
 	class LyraSparseTreeBakedData : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Byte>* m_PackedData; // 0x10
-		::System::Int32 m_EntityBufferSize; // 0x18
-		::System::Int32 m_NodeArrayStart; // 0x1C
-		::System::Int32 m_EmissionPaletteOffset; // 0x20
-		::System::Int32 m_NodeArraySize; // 0x24
-		::System::Int32 m_EntityBufferStart; // 0x28
-		::System::Int32 m_EmissionNodeArrayOffset; // 0x2C
+		::System::Int32 m_EntityBufferStart; // 0x18
+		::System::Int32 m_EntityBufferSize; // 0x1C
+		::System::Int32 m_NodeArraySize; // 0x20
+		::System::Int32 m_EmissionPaletteOffset; // 0x24
+		::System::Int32 m_EmissionNodeArrayOffset; // 0x28
+		::System::Int32 m_NodeArrayStart; // 0x2C
 
 		::System::Void _ctor()
 		{

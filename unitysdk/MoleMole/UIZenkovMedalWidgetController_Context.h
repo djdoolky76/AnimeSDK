@@ -4,11 +4,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIZENKOVMEDALWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x13EAC840)
+#define MOLEMOLE_UIZENKOVMEDALWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8C10B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovMedalWidgetController_Context_TypeDefinitionIndex = 51515;
+	inline static constexpr unsigned int UIZenkovMedalWidgetController_Context_TypeDefinitionIndex = 59455;
 
 	class UIZenkovMedalWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

@@ -4,7 +4,7 @@
 
 namespace RBDDestruction
 {
-	inline static constexpr unsigned int RBDManager_DebugInfo_TypeDefinitionIndex = 26553;
+	inline static constexpr unsigned int RBDManager_DebugInfo_TypeDefinitionIndex = 28258;
 
 	struct alignas(4) RBDManager_DebugInfo
 	{

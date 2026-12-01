@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_TIMELINE_EVENTTRIGGERMARKERINFO___C__DISPLAYCLASS15_0__CONTAINKEY_B__0_OFFSET UNITYSDK_OFFSET(0x1F5F9F50)
-#define UNITYENGINE_TIMELINE_EVENTTRIGGERMARKERINFO___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F5F9F40)
+#define UNITYENGINE_TIMELINE_EVENTTRIGGERMARKERINFO___C__DISPLAYCLASS15_0__CONTAINKEY_B__0_OFFSET UNITYSDK_OFFSET(0x20CE1400)
+#define UNITYENGINE_TIMELINE_EVENTTRIGGERMARKERINFO___C__DISPLAYCLASS15_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20CE13F0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int EventTriggerMarkerInfo___c__DisplayClass15_0_TypeDefinitionIndex = 32404;
+	inline static constexpr unsigned int EventTriggerMarkerInfo___c__DisplayClass15_0_TypeDefinitionIndex = 33312;
 
 	class EventTriggerMarkerInfo___c__DisplayClass15_0 : public ::System::Object
 	{

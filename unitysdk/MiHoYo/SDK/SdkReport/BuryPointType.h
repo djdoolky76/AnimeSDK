@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::SdkReport
 {
-	inline static constexpr unsigned int BuryPointType_TypeDefinitionIndex = 35662;
+	inline static constexpr unsigned int BuryPointType_TypeDefinitionIndex = 36577;
 
 	enum class BuryPointType : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1C9C1DB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_LIGHTOCCLUSION__CTOR_OFFSET UNITYSDK_OFFSET(0x1DBC71C0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int LightOcclusion_TypeDefinitionIndex = 26769;
+	inline static constexpr unsigned int LightOcclusion_TypeDefinitionIndex = 27501;
 
 	class LightOcclusion : public ::UnityEngine::MonoBehaviour
 	{

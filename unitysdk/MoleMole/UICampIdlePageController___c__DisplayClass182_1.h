@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UICAMPIDLEPAGECONTROLLER___C__DISPLAYCLASS182_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1738BDD0)
-#define MOLEMOLE_UICAMPIDLEPAGECONTROLLER___C__DISPLAYCLASS182_1__REFRESHCURRENTQA_B__0_OFFSET UNITYSDK_OFFSET(0x1738BDE0)
+#define MOLEMOLE_UICAMPIDLEPAGECONTROLLER___C__DISPLAYCLASS182_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA50480)
+#define MOLEMOLE_UICAMPIDLEPAGECONTROLLER___C__DISPLAYCLASS182_1__REFRESHCURRENTQA_B__0_OFFSET UNITYSDK_OFFSET(0x1BA50490)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICampIdlePageController___c__DisplayClass182_1_TypeDefinitionIndex = 38833;
+	inline static constexpr unsigned int UICampIdlePageController___c__DisplayClass182_1_TypeDefinitionIndex = 48876;
 
 	template <typename T>
 	class UICampIdlePageController___c__DisplayClass182_1 : public ::System::Object

@@ -3,12 +3,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_REMOVEAVATARBYINDEXLIST_INVOKE_OFFSET UNITYSDK_OFFSET(0x180E7F40)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_REMOVEAVATARBYINDEXLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x180E7F90)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_REMOVEAVATARBYINDEXLIST_INVOKE_OFFSET UNITYSDK_OFFSET(0x1BCED230)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_REMOVEAVATARBYINDEXLIST__CTOR_OFFSET UNITYSDK_OFFSET(0x1BCED280)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_RemoveAvatarByIndexList_TypeDefinitionIndex = 82825;
+	inline static constexpr unsigned int LD_RemoveAvatarByIndexList_TypeDefinitionIndex = 50749;
 
 	class LD_RemoveAvatarByIndexList
 	{

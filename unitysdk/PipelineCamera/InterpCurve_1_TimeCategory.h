@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int InterpCurve_1_TimeCategory_TypeDefinitionIndex = 36347;
+	inline static constexpr unsigned int InterpCurve_1_TimeCategory_TypeDefinitionIndex = 37265;
 
 	enum class InterpCurve_1_TimeCategory : ::System::Int32
 	{

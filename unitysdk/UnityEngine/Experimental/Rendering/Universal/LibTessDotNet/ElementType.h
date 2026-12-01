@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::Rendering::Universal::LibTessDotNet
 {
-	inline static constexpr unsigned int ElementType_TypeDefinitionIndex = 26531;
+	inline static constexpr unsigned int ElementType_TypeDefinitionIndex = 27907;
 
 	enum class ElementType : ::System::Int32
 	{

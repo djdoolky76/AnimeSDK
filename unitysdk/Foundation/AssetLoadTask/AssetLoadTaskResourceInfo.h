@@ -3,11 +3,11 @@
 #include "unitysdk/Foundation/AssetRequestHandle.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKRESOURCEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x93E030)
+#define FOUNDATION_ASSETLOADTASK_ASSETLOADTASKRESOURCEINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x9BFAF0)
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int AssetLoadTaskResourceInfo_TypeDefinitionIndex = 8267;
+	inline static constexpr unsigned int AssetLoadTaskResourceInfo_TypeDefinitionIndex = 8316;
 
 	struct alignas(4) AssetLoadTaskResourceInfo
 	{

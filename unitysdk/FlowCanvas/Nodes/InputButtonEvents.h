@@ -6,22 +6,22 @@ namespace FlowCanvas { class FlowOutput; }
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define FLOWCANVAS_NODES_INPUTBUTTONEVENTS_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1EB7D590)
-#define FLOWCANVAS_NODES_INPUTBUTTONEVENTS_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1EB7D6A0)
-#define FLOWCANVAS_NODES_INPUTBUTTONEVENTS_UPDATE_OFFSET UNITYSDK_OFFSET(0x1EB7D730)
-#define FLOWCANVAS_NODES_INPUTBUTTONEVENTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EB7D740)
+#define FLOWCANVAS_NODES_INPUTBUTTONEVENTS_GET_NAME_OFFSET UNITYSDK_OFFSET(0x202503D0)
+#define FLOWCANVAS_NODES_INPUTBUTTONEVENTS_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x202504E0)
+#define FLOWCANVAS_NODES_INPUTBUTTONEVENTS_UPDATE_OFFSET UNITYSDK_OFFSET(0x20250570)
+#define FLOWCANVAS_NODES_INPUTBUTTONEVENTS__CTOR_OFFSET UNITYSDK_OFFSET(0x20250580)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int InputButtonEvents_TypeDefinitionIndex = 30607;
+	inline static constexpr unsigned int InputButtonEvents_TypeDefinitionIndex = 30749;
 
 	class InputButtonEvents : public ::FlowCanvas::Nodes::EventNode
 	{
 	public:
-		::FlowCanvas::FlowOutput* pressed; // 0xA8
+		::FlowCanvas::FlowOutput* down; // 0xA8
 		::FlowCanvas::FlowOutput* up; // 0xB0
 		::NodeCanvas::Framework::BBParameter_1<::System::String*>* buttonName; // 0xB8
-		::FlowCanvas::FlowOutput* down; // 0xC0
+		::FlowCanvas::FlowOutput* pressed; // 0xC0
 
 		::System::Void _ctor()
 		{

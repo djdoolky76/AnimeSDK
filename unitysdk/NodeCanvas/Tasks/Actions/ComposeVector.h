@@ -6,21 +6,21 @@
 namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 namespace System { class String; }
 
-#define NODECANVAS_TASKS_ACTIONS_COMPOSEVECTOR_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1EF683C0)
-#define NODECANVAS_TASKS_ACTIONS_COMPOSEVECTOR_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1EF68400)
-#define NODECANVAS_TASKS_ACTIONS_COMPOSEVECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1EF684E0)
+#define NODECANVAS_TASKS_ACTIONS_COMPOSEVECTOR_GET_INFO_OFFSET UNITYSDK_OFFSET(0x1FE3E2F0)
+#define NODECANVAS_TASKS_ACTIONS_COMPOSEVECTOR_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1FE3E330)
+#define NODECANVAS_TASKS_ACTIONS_COMPOSEVECTOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE3E410)
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int ComposeVector_TypeDefinitionIndex = 30263;
+	inline static constexpr unsigned int ComposeVector_TypeDefinitionIndex = 30713;
 
 	class ComposeVector : public ::NodeCanvas::Framework::ActionTask
 	{
 	public:
-		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* saveAs; // 0x60
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* x; // 0x68
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* z; // 0x60
+		::NodeCanvas::Framework::BBParameter_1<::UnityEngine::Vector3>* saveAs; // 0x68
 		::NodeCanvas::Framework::BBParameter_1<::System::Single>* y; // 0x70
-		::NodeCanvas::Framework::BBParameter_1<::System::Single>* z; // 0x78
+		::NodeCanvas::Framework::BBParameter_1<::System::Single>* x; // 0x78
 
 		::System::Void _ctor()
 		{

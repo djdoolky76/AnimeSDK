@@ -3,11 +3,11 @@
 #include "unitysdk/NPCCrowd/AI/EConditionType.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_AI_CROWDCONDITIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x172BF830)
+#define NPCCROWD_AI_CROWDCONDITIONBASE__CTOR_OFFSET UNITYSDK_OFFSET(0x108894C0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int CrowdConditionBase_TypeDefinitionIndex = 92864;
+	inline static constexpr unsigned int CrowdConditionBase_TypeDefinitionIndex = 58354;
 
 	class CrowdConditionBase : public ::System::Object
 	{

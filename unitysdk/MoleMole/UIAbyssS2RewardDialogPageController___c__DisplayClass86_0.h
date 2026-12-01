@@ -5,18 +5,18 @@
 namespace MoleMole { class UIAbyssS2RewardDialogPageController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIABYSSS2REWARDDIALOGPAGECONTROLLER___C__DISPLAYCLASS86_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A74FC50)
-#define MOLEMOLE_UIABYSSS2REWARDDIALOGPAGECONTROLLER___C__DISPLAYCLASS86_0__ONTAKEALLREWARDERRORHANDLE_B__0_OFFSET UNITYSDK_OFFSET(0x1A74FC60)
+#define MOLEMOLE_UIABYSSS2REWARDDIALOGPAGECONTROLLER___C__DISPLAYCLASS86_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D9683F0)
+#define MOLEMOLE_UIABYSSS2REWARDDIALOGPAGECONTROLLER___C__DISPLAYCLASS86_0__ONTAKEALLREWARDERRORHANDLE_B__0_OFFSET UNITYSDK_OFFSET(0x1D968400)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAbyssS2RewardDialogPageController___c__DisplayClass86_0_TypeDefinitionIndex = 79354;
+	inline static constexpr unsigned int UIAbyssS2RewardDialogPageController___c__DisplayClass86_0_TypeDefinitionIndex = 50195;
 
 	class UIAbyssS2RewardDialogPageController___c__DisplayClass86_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* resultList; // 0x10
-		::MoleMole::UIAbyssS2RewardDialogPageController* __4__this; // 0x18
+		::MoleMole::UIAbyssS2RewardDialogPageController* __4__this; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* resultList; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/LanguageType.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_TEXTMESHSTYLE__CTOR_OFFSET UNITYSDK_OFFSET(0x13F15A20)
+#define MOLEMOLE_TEXTMESHSTYLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1C4794F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TextMeshStyle_TypeDefinitionIndex = 64766;
+	inline static constexpr unsigned int TextMeshStyle_TypeDefinitionIndex = 72253;
 
 	class TextMeshStyle : public ::System::Object
 	{

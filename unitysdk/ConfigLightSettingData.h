@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CONFIGLIGHTSETTINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x13281E30)
+#define CONFIGLIGHTSETTINGDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18B79E00)
 
-inline static constexpr unsigned int ConfigLightSettingData_TypeDefinitionIndex = 43325;
+inline static constexpr unsigned int ConfigLightSettingData_TypeDefinitionIndex = 56628;
 
 class ConfigLightSettingData : public ::System::Object
 {

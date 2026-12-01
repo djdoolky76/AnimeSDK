@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ECMMFJGJDKL.h"
-#include "unitysdk/GIDJDKCFICH.h"
+#include "unitysdk/CGBGOANPKBN.h"
+#include "unitysdk/KGMPFEEIDAN.h"
 #include "unitysdk/System/Object.h"
 
 namespace System { class String; }
 
-#define NPCAVATARMESHASSETSSO_FMONOINTERACTIONPOINTSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0xE1AFC20)
+#define NPCAVATARMESHASSETSSO_FMONOINTERACTIONPOINTSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0xE554910)
 
-inline static constexpr unsigned int NPCAvatarMeshAssetsSO_FMonoInteractionPointSettings_TypeDefinitionIndex = 48074;
+inline static constexpr unsigned int NPCAvatarMeshAssetsSO_FMonoInteractionPointSettings_TypeDefinitionIndex = 66636;
 
 class NPCAvatarMeshAssetsSO_FMonoInteractionPointSettings : public ::System::Object
 {
@@ -19,10 +19,10 @@ public:
 	::System::Single range; // 0x20
 	::System::Single minAngle; // 0x24
 	::System::Single maxAngle; // 0x28
-	::GIDJDKCFICH DirectionType; // 0x2C
+	::CGBGOANPKBN DirectionType; // 0x2C
 	::System::Boolean useNavmesh; // 0x30
 	::System::Byte _padding1[0x3];
-	::ECMMFJGJDKL interactType; // 0x34
+	::KGMPFEEIDAN interactType; // 0x34
 
 	::System::Void _ctor()
 	{

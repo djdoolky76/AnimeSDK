@@ -4,11 +4,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIPINBALLBALLSELECTPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x147EAD00)
+#define MOLEMOLE_UIPINBALLBALLSELECTPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18202B00)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPinballBallSelectPageController_Context_TypeDefinitionIndex = 67679;
+	inline static constexpr unsigned int UIPinballBallSelectPageController_Context_TypeDefinitionIndex = 76482;
 
 	class UIPinballBallSelectPageController_Context : public ::MoleMole::UIControllerContextBase
 	{

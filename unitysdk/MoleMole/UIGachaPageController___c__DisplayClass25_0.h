@@ -5,18 +5,18 @@
 namespace MoleMole { class UIGachaPageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1809A020)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS25_0__SHOWGACHAQUICK_B__0_OFFSET UNITYSDK_OFFSET(0x1809A030)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS25_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1940C030)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS25_0__SHOWGACHAQUICK_B__0_OFFSET UNITYSDK_OFFSET(0x1940C040)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaPageController___c__DisplayClass25_0_TypeDefinitionIndex = 58556;
+	inline static constexpr unsigned int UIGachaPageController___c__DisplayClass25_0_TypeDefinitionIndex = 48921;
 
 	class UIGachaPageController___c__DisplayClass25_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIGachaPageController* __4__this; // 0x10
-		::System::Action* onSuccess; // 0x18
+		::System::Action* onSuccess; // 0x10
+		::MoleMole::UIGachaPageController* __4__this; // 0x18
 		::System::Action* onFailed; // 0x20
 		::System::UInt32 num; // 0x28
 		::System::UInt32 materialID; // 0x2C

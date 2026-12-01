@@ -4,7 +4,7 @@
 
 namespace UnityEngine::XR
 {
-	inline static constexpr unsigned int XRDisplaySubsystem_XRMirrorViewBlitDesc_TypeDefinitionIndex = 27670;
+	inline static constexpr unsigned int XRDisplaySubsystem_XRMirrorViewBlitDesc_TypeDefinitionIndex = 28564;
 
 	struct alignas(4) XRDisplaySubsystem_XRMirrorViewBlitDesc
 	{

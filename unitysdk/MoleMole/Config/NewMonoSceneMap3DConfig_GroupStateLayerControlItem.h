@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_GROUPSTATELAYERCONTROLITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1A76FAD0)
+#define MOLEMOLE_CONFIG_NEWMONOSCENEMAP3DCONFIG_GROUPSTATELAYERCONTROLITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1BEACAC0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int NewMonoSceneMap3DConfig_GroupStateLayerControlItem_TypeDefinitionIndex = 45125;
+	inline static constexpr unsigned int NewMonoSceneMap3DConfig_GroupStateLayerControlItem_TypeDefinitionIndex = 84045;
 
 	class NewMonoSceneMap3DConfig_GroupStateLayerControlItem : public ::System::Object
 	{

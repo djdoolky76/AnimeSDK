@@ -7,7 +7,7 @@ namespace System { class Object; }
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeVectorView_3_TypeDefinitionIndex = 8831;
+	inline static constexpr unsigned int NativeVectorView_3_TypeDefinitionIndex = 8867;
 
 	template <typename T1, typename T2, typename T3>
 	struct alignas(8) NativeVectorView_3

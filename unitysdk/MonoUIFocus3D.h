@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MonoUIFocusBase.h"
 
-#define MONOUIFOCUS3D__CTOR_OFFSET UNITYSDK_OFFSET(0x17268D80)
+#define MONOUIFOCUS3D__CTOR_OFFSET UNITYSDK_OFFSET(0x14FC74D0)
 
-inline static constexpr unsigned int MonoUIFocus3D_TypeDefinitionIndex = 89381;
+inline static constexpr unsigned int MonoUIFocus3D_TypeDefinitionIndex = 48630;
 
 class MonoUIFocus3D : public ::MonoUIFocusBase
 {

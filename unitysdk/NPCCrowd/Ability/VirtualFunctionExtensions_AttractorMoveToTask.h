@@ -2,20 +2,29 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/StateTreeCore/StateTreeRunStatus.h"
 #include "unitysdk/System/Object.h"
+#include "unitysdk/UnrealTypes/DataValidationResult.h"
 #include "unitysdk/NPCCrowd/Ability/AttractorMoveToTask.h"
+#include "unitysdk/StateTreeCore/StateTreeActiveStates.h"
+#include "unitysdk/StateTreeCore/StateTreeDataView.h"
 #include "unitysdk/StateTreeCore/StateTreeExecutionContext.h"
 #include "unitysdk/StateTreeCore/StateTreeTransitionResult.h"
+#include "unitysdk/UnrealTypes/TObjectHandle_1.h"
 
 namespace StateTreeCore { class StateTreeLinker; }
+namespace UnrealTypes { class Struct; }
 
-#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_ENTERSTATE_OFFSET UNITYSDK_OFFSET(0x1378C750)
-#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_EXITSTATE_OFFSET UNITYSDK_OFFSET(0x1378C810)
-#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_LINK_OFFSET UNITYSDK_OFFSET(0x1378C6E0)
-#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_TICK_OFFSET UNITYSDK_OFFSET(0x1378C8D0)
+#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_COMPILE_OFFSET UNITYSDK_OFFSET(0x15250410)
+#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_ENTERSTATE_OFFSET UNITYSDK_OFFSET(0x1524FFA0)
+#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_EXITSTATE_OFFSET UNITYSDK_OFFSET(0x15250060)
+#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_GETINSTANCEDATATYPE_OFFSET UNITYSDK_OFFSET(0x152501F0)
+#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_LINK_OFFSET UNITYSDK_OFFSET(0x1524FF30)
+#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_STATECOMPLETED_OFFSET UNITYSDK_OFFSET(0x152502A0)
+#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_TICK_OFFSET UNITYSDK_OFFSET(0x15250120)
+#define NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_TRIGGERTRANSITIONS_OFFSET UNITYSDK_OFFSET(0x15250370)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int VirtualFunctionExtensions_AttractorMoveToTask_TypeDefinitionIndex = 79366;
+	inline static constexpr unsigned int VirtualFunctionExtensions_AttractorMoveToTask_TypeDefinitionIndex = 59571;
 
 	class VirtualFunctionExtensions_AttractorMoveToTask : public ::System::Object
 	{
@@ -38,6 +47,26 @@ namespace NPCCrowd::Ability
 		static ::StateTreeCore::StateTreeRunStatus Tick(::NPCCrowd::Ability::AttractorMoveToTask& self, ::StateTreeCore::StateTreeExecutionContext& context, ::System::Single deltaTime)
 		{
 			return ((::StateTreeCore::StateTreeRunStatus(*)(::NPCCrowd::Ability::AttractorMoveToTask&, ::StateTreeCore::StateTreeExecutionContext&, ::System::Single))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_TICK_OFFSET))(self, context, deltaTime);
+		}
+
+		static ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Struct*> GetInstanceDataType(::NPCCrowd::Ability::AttractorMoveToTask& self)
+		{
+			return ((::UnrealTypes::TObjectHandle_1<::UnrealTypes::Struct*>(*)(::NPCCrowd::Ability::AttractorMoveToTask&))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_GETINSTANCEDATATYPE_OFFSET))(self);
+		}
+
+		static ::System::Void StateCompleted(::NPCCrowd::Ability::AttractorMoveToTask& self, ::StateTreeCore::StateTreeExecutionContext& context, ::StateTreeCore::StateTreeRunStatus completionStatus, ::StateTreeCore::StateTreeActiveStates& completedActiveStates)
+		{
+			return ((::System::Void(*)(::NPCCrowd::Ability::AttractorMoveToTask&, ::StateTreeCore::StateTreeExecutionContext&, ::StateTreeCore::StateTreeRunStatus, ::StateTreeCore::StateTreeActiveStates&))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_STATECOMPLETED_OFFSET))(self, context, completionStatus, completedActiveStates);
+		}
+
+		static ::System::Void TriggerTransitions(::NPCCrowd::Ability::AttractorMoveToTask& self, ::StateTreeCore::StateTreeExecutionContext& context)
+		{
+			return ((::System::Void(*)(::NPCCrowd::Ability::AttractorMoveToTask&, ::StateTreeCore::StateTreeExecutionContext&))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_TRIGGERTRANSITIONS_OFFSET))(self, context);
+		}
+
+		static ::UnrealTypes::DataValidationResult Compile(::NPCCrowd::Ability::AttractorMoveToTask& self, ::StateTreeCore::StateTreeDataView instanceDataView)
+		{
+			return ((::UnrealTypes::DataValidationResult(*)(::NPCCrowd::Ability::AttractorMoveToTask&, ::StateTreeCore::StateTreeDataView))((::PBYTE)hIl2Cpp + NPCCROWD_ABILITY_VIRTUALFUNCTIONEXTENSIONS_ATTRACTORMOVETOTASK_COMPILE_OFFSET))(self, instanceDataView);
 		}
 	};
 }

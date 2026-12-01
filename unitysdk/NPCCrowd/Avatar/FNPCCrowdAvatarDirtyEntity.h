@@ -5,7 +5,7 @@
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int FNPCCrowdAvatarDirtyEntity_TypeDefinitionIndex = 57127;
+	inline static constexpr unsigned int FNPCCrowdAvatarDirtyEntity_TypeDefinitionIndex = 60003;
 
 	struct alignas(4) FNPCCrowdAvatarDirtyEntity
 	{

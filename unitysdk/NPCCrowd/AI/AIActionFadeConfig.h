@@ -3,12 +3,12 @@
 #include "unitysdk/NPCCrowd/AI/BaseActionConfig.h"
 #include "unitysdk/System/ValueType.h"
 
-#define NPCCROWD_AI_AIACTIONFADECONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x67CE10)
-#define NPCCROWD_AI_AIACTIONFADECONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x67CE60)
+#define NPCCROWD_AI_AIACTIONFADECONFIG_GETBASEACTIONCONFIG_OFFSET UNITYSDK_OFFSET(0x4E4990)
+#define NPCCROWD_AI_AIACTIONFADECONFIG_ISMULTITHREAD_OFFSET UNITYSDK_OFFSET(0x4E49E0)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int AIActionFadeConfig_TypeDefinitionIndex = 45590;
+	inline static constexpr unsigned int AIActionFadeConfig_TypeDefinitionIndex = 39166;
 
 	struct alignas(4) AIActionFadeConfig
 	{

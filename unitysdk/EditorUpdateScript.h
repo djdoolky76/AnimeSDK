@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define EDITORUPDATESCRIPT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FF7C130)
+#define EDITORUPDATESCRIPT__CTOR_OFFSET UNITYSDK_OFFSET(0x216F1060)
 
-inline static constexpr unsigned int EditorUpdateScript_TypeDefinitionIndex = 96673;
+inline static constexpr unsigned int EditorUpdateScript_TypeDefinitionIndex = 100723;
 
 class EditorUpdateScript : public ::UnityEngine::MonoBehaviour
 {

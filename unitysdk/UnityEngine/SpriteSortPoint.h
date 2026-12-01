@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SpriteSortPoint_TypeDefinitionIndex = 5428;
+	inline static constexpr unsigned int SpriteSortPoint_TypeDefinitionIndex = 5431;
 
 	enum class SpriteSortPoint : ::System::Int32
 	{

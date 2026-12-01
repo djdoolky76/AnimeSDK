@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_ShareType_TypeDefinitionIndex = 35231;
+	inline static constexpr unsigned int MHYSDKC_ShareType_TypeDefinitionIndex = 36139;
 
 	class MHYSDKC_ShareType : public ::System::Object
 	{

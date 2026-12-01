@@ -9,8 +9,8 @@ namespace System { class Uri; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 namespace System::Xml { class XmlUrlResolver; }
 
-#define SYSTEM_XML_XMLURLRESOLVER__GETENTITYASYNC_D__15_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x972390)
-#define SYSTEM_XML_XMLURLRESOLVER__GETENTITYASYNC_D__15_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x4B0120)
+#define SYSTEM_XML_XMLURLRESOLVER__GETENTITYASYNC_D__15_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x9F6370)
+#define SYSTEM_XML_XMLURLRESOLVER__GETENTITYASYNC_D__15_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x562820)
 
 namespace System::Xml
 {
@@ -22,9 +22,9 @@ namespace System::Xml
 		::System::Object* __u__1; // 0x10
 		::System::Byte _padding0[0x8];
 		::System::Xml::XmlUrlResolver* __4__this; // 0x20
-		::System::Uri* absoluteUri; // 0x28
-		::System::Runtime::CompilerServices::AsyncTaskMethodBuilder_1<::System::Object*> __t__builder; // 0x30
+		::System::Runtime::CompilerServices::AsyncTaskMethodBuilder_1<::System::Object*> __t__builder; // 0x28
 		::System::Byte _padding1[0x10];
+		::System::Uri* absoluteUri; // 0x40
 		::System::Type* ofObjectToReturn; // 0x48
 		::System::Int32 __1__state; // 0x50
 

@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UIELEMENTS_MOUSEOVEREVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5B6DE0)
+#define UNITYENGINE_UIELEMENTS_MOUSEOVEREVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6B4C0)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int MouseOverEvent_TypeDefinitionIndex = 27564;
+	inline static constexpr unsigned int MouseOverEvent_TypeDefinitionIndex = 28458;
 
 	class MouseOverEvent
 	{

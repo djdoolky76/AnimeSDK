@@ -5,12 +5,12 @@
 namespace MoleMole { class SlidingConfig; }
 namespace System { class Action; }
 
-#define MOLEMOLE_SLIDINGCONFIG___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A71A990)
-#define MOLEMOLE_SLIDINGCONFIG___C__DISPLAYCLASS20_0__RELOADFROMFILE_G__LOADCALLBACK_0_OFFSET UNITYSDK_OFFSET(0x1A71A9A0)
+#define MOLEMOLE_SLIDINGCONFIG___C__DISPLAYCLASS20_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1D928A50)
+#define MOLEMOLE_SLIDINGCONFIG___C__DISPLAYCLASS20_0__RELOADFROMFILE_G__LOADCALLBACK_0_OFFSET UNITYSDK_OFFSET(0x1D928A60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SlidingConfig___c__DisplayClass20_0_TypeDefinitionIndex = 70699;
+	inline static constexpr unsigned int SlidingConfig___c__DisplayClass20_0_TypeDefinitionIndex = 46640;
 
 	class SlidingConfig___c__DisplayClass20_0 : public ::System::Object
 	{

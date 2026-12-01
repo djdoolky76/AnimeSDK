@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class MPDDADKFPBP;
+class KOLEKOKOALN;
 
-#define MOLEMOLE_UIITEMICONBTNWIDGETCONTROLLER___C__DISPLAYCLASS136_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17C4DC60)
-#define MOLEMOLE_UIITEMICONBTNWIDGETCONTROLLER___C__DISPLAYCLASS136_0__REFRESHVIEWINNER_B__0_OFFSET UNITYSDK_OFFSET(0x17C4DC70)
+#define MOLEMOLE_UIITEMICONBTNWIDGETCONTROLLER___C__DISPLAYCLASS136_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18639AD0)
+#define MOLEMOLE_UIITEMICONBTNWIDGETCONTROLLER___C__DISPLAYCLASS136_0__REFRESHVIEWINNER_B__0_OFFSET UNITYSDK_OFFSET(0x18639AE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIItemIconBtnWidgetController___c__DisplayClass136_0_TypeDefinitionIndex = 55108;
+	inline static constexpr unsigned int UIItemIconBtnWidgetController___c__DisplayClass136_0_TypeDefinitionIndex = 83499;
 
 	class UIItemIconBtnWidgetController___c__DisplayClass136_0 : public ::System::Object
 	{
 	public:
-		::MPDDADKFPBP* itemView; // 0x10
+		::KOLEKOKOALN* itemView; // 0x10
 
 		::System::Void _ctor()
 		{

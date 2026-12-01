@@ -6,12 +6,12 @@
 namespace MoleMole::Photo { class ScopedFrontCameraControlAnimationConfig; }
 namespace MoleMole::Photo { class ScopedFrontCameraControlMotionConfig; }
 
-#define MOLEMOLE_PHOTO_SCOPEDFRONTCAMERACONTROLCONFIG_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x1194E8E0)
-#define MOLEMOLE_PHOTO_SCOPEDFRONTCAMERACONTROLCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1194E940)
+#define MOLEMOLE_PHOTO_SCOPEDFRONTCAMERACONTROLCONFIG_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x14756E60)
+#define MOLEMOLE_PHOTO_SCOPEDFRONTCAMERACONTROLCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x14756EC0)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int ScopedFrontCameraControlConfig_TypeDefinitionIndex = 62343;
+	inline static constexpr unsigned int ScopedFrontCameraControlConfig_TypeDefinitionIndex = 79632;
 
 	class ScopedFrontCameraControlConfig : public ::System::Object
 	{

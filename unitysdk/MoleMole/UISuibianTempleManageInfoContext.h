@@ -1,23 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/ADLCDHJKFIO.h"
+#include "unitysdk/JFEPLMJJLPK.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISUIBIANTEMPLEMANAGEINFOCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14820430)
+#define MOLEMOLE_UISUIBIANTEMPLEMANAGEINFOCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A86C840)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISuibianTempleManageInfoContext_TypeDefinitionIndex = 49380;
+	inline static constexpr unsigned int UISuibianTempleManageInfoContext_TypeDefinitionIndex = 59845;
 
 	class UISuibianTempleManageInfoContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Int32 InitSelectProductID; // 0x28
-		::System::UInt32 CraftBenchID; // 0x2C
-		::System::Boolean FromJump; // 0x30
-		::System::Byte _padding0[0x3];
-		::System::UInt32 GoodShelveID; // 0x34
-		::ADLCDHJKFIO OpenType; // 0x38
+		::System::UInt32 GoodShelveID; // 0x28
+		::JFEPLMJJLPK OpenType; // 0x2C
+		::System::UInt32 CraftBenchID; // 0x30
+		::System::Int32 InitSelectProductID; // 0x34
+		::System::Boolean FromJump; // 0x38
 
 		::System::Void _ctor()
 		{

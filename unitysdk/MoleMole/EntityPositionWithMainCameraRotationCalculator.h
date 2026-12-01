@@ -6,22 +6,22 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_ENTITYPOSITIONWITHMAINCAMERAROTATIONCALCULATOR_PROCESSS_OFFSET UNITYSDK_OFFSET(0x1A7B2D60)
-#define MOLEMOLE_ENTITYPOSITIONWITHMAINCAMERAROTATIONCALCULATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1A7B35E0)
-#define MOLEMOLE_ENTITYPOSITIONWITHMAINCAMERAROTATIONCALCULATOR___BASE_PROCESSS_OFFSET UNITYSDK_OFFSET(0x1A7B35F0)
+#define MOLEMOLE_ENTITYPOSITIONWITHMAINCAMERAROTATIONCALCULATOR_PROCESSS_OFFSET UNITYSDK_OFFSET(0x152CB830)
+#define MOLEMOLE_ENTITYPOSITIONWITHMAINCAMERAROTATIONCALCULATOR__CTOR_OFFSET UNITYSDK_OFFSET(0x152CC0A0)
+#define MOLEMOLE_ENTITYPOSITIONWITHMAINCAMERAROTATIONCALCULATOR___BASE_PROCESSS_OFFSET UNITYSDK_OFFSET(0x152CC0B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int EntityPositionWithMainCameraRotationCalculator_TypeDefinitionIndex = 89026;
+	inline static constexpr unsigned int EntityPositionWithMainCameraRotationCalculator_TypeDefinitionIndex = 95070;
 
 	class EntityPositionWithMainCameraRotationCalculator : public ::MoleMole::TimelineTransformCalculatorBase
 	{
 	public:
 		::System::String* EntityTag; // 0x10
-		::System::Boolean ApplyYaw; // 0x18
-		::System::Boolean ApplyRoll; // 0x19
+		::System::Boolean ApplyRoll; // 0x18
+		::System::Boolean BreakRotation; // 0x19
 		::System::Boolean ApplyPitch; // 0x1A
-		::System::Boolean BreakRotation; // 0x1B
+		::System::Boolean ApplyYaw; // 0x1B
 
 		::System::Void _ctor()
 		{

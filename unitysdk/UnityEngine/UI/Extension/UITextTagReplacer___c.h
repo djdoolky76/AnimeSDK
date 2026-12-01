@@ -2,26 +2,26 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class GJDLKFAMLAC_KOBHCOPIIBJ;
+class ANGDGHALPMF_PCJMCPHOHMC;
 
-#define UNITYENGINE_UI_EXTENSION_UITEXTTAGREPLACER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1CDCA0)
-#define UNITYENGINE_UI_EXTENSION_UITEXTTAGREPLACER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1F1CDCE0)
-#define UNITYENGINE_UI_EXTENSION_UITEXTTAGREPLACER___C__REPLACE_B__3_0_OFFSET UNITYSDK_OFFSET(0x1F1CDCF0)
+#define UNITYENGINE_UI_EXTENSION_UITEXTTAGREPLACER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFB2040)
+#define UNITYENGINE_UI_EXTENSION_UITEXTTAGREPLACER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFB2080)
+#define UNITYENGINE_UI_EXTENSION_UITEXTTAGREPLACER___C__REPLACE_B__3_0_OFFSET UNITYSDK_OFFSET(0x1FFB2090)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UITextTagReplacer___c_TypeDefinitionIndex = 45819;
+	inline static constexpr unsigned int UITextTagReplacer___c_TypeDefinitionIndex = 94963;
 
 	class UITextTagReplacer___c : public ::System::Object
 	{
 	public:
-		static ::GJDLKFAMLAC_KOBHCOPIIBJ** StaticGet___9__3_0()
-		{
-			return (::GJDLKFAMLAC_KOBHCOPIIBJ**)Il2CppClass::FromTypeDefinitionIndex(UITextTagReplacer___c_TypeDefinitionIndex)->GetStaticField(0x42BE0);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UITextTagReplacer___c_TypeDefinitionIndex)->GetStaticField(0x42BE8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UITextTagReplacer___c_TypeDefinitionIndex)->GetStaticField(0x52BD0);
+		}
+		static ::ANGDGHALPMF_PCJMCPHOHMC** StaticGet___9__3_0()
+		{
+			return (::ANGDGHALPMF_PCJMCPHOHMC**)Il2CppClass::FromTypeDefinitionIndex(UITextTagReplacer___c_TypeDefinitionIndex)->GetStaticField(0x52BD8);
 		}
 
 		static ::System::Void _cctor()

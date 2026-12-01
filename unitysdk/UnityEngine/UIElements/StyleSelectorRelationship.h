@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int StyleSelectorRelationship_TypeDefinitionIndex = 27620;
+	inline static constexpr unsigned int StyleSelectorRelationship_TypeDefinitionIndex = 28514;
 
 	enum class StyleSelectorRelationship : ::System::Int32
 	{

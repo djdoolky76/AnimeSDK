@@ -9,22 +9,22 @@ namespace UnityEngine { class Camera; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define LAYOUTBLOCK_AWAKE_OFFSET UNITYSDK_OFFSET(0x1FFB55F0)
-#define LAYOUTBLOCK_CREATEBLOCKSBYPOS_OFFSET UNITYSDK_OFFSET(0x1FFB5BB0)
-#define LAYOUTBLOCK_CREATEWALL_1_OFFSET UNITYSDK_OFFSET(0x1FFB5880)
-#define LAYOUTBLOCK_CREATEWALL_OFFSET UNITYSDK_OFFSET(0x1FFB5760)
-#define LAYOUTBLOCK_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1FFB55E0)
-#define LAYOUTBLOCK_REALCREATEWALL_OFFSET UNITYSDK_OFFSET(0x1FFB58F0)
-#define LAYOUTBLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFB5DF0)
+#define LAYOUTBLOCK_AWAKE_OFFSET UNITYSDK_OFFSET(0x20E25820)
+#define LAYOUTBLOCK_CREATEBLOCKSBYPOS_OFFSET UNITYSDK_OFFSET(0x20E25DE0)
+#define LAYOUTBLOCK_CREATEWALL_1_OFFSET UNITYSDK_OFFSET(0x20E25AB0)
+#define LAYOUTBLOCK_CREATEWALL_OFFSET UNITYSDK_OFFSET(0x20E25990)
+#define LAYOUTBLOCK_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x20E25810)
+#define LAYOUTBLOCK_REALCREATEWALL_OFFSET UNITYSDK_OFFSET(0x20E25B20)
+#define LAYOUTBLOCK__CTOR_OFFSET UNITYSDK_OFFSET(0x20E26020)
 
-inline static constexpr unsigned int LayoutBlock_TypeDefinitionIndex = 96628;
+inline static constexpr unsigned int LayoutBlock_TypeDefinitionIndex = 100671;
 
 class LayoutBlock : public ::UnityEngine::MonoBehaviour
 {
 public:
 	static ::LayoutBlock** StaticGet_instance()
 	{
-		return (::LayoutBlock**)Il2CppClass::FromTypeDefinitionIndex(LayoutBlock_TypeDefinitionIndex)->GetStaticField(0x52FC0);
+		return (::LayoutBlock**)Il2CppClass::FromTypeDefinitionIndex(LayoutBlock_TypeDefinitionIndex)->GetStaticField(0x56960);
 	}
 	::UnityEngine::Transform* entityRoot; // 0x18
 	::UnityEngine::Camera* camera; // 0x20

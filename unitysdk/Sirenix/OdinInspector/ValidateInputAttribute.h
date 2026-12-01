@@ -5,14 +5,14 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_VALIDATEINPUTATTRIBUTE_GET_CONTINIOUSVALIDATIONCHECK_OFFSET UNITYSDK_OFFSET(0x1FB82F30)
-#define SIRENIX_ODININSPECTOR_VALIDATEINPUTATTRIBUTE_SET_CONTINIOUSVALIDATIONCHECK_OFFSET UNITYSDK_OFFSET(0x1FB82F40)
-#define SIRENIX_ODININSPECTOR_VALIDATEINPUTATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FB82F70)
-#define SIRENIX_ODININSPECTOR_VALIDATEINPUTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB82F50)
+#define SIRENIX_ODININSPECTOR_VALIDATEINPUTATTRIBUTE_GET_CONTINIOUSVALIDATIONCHECK_OFFSET UNITYSDK_OFFSET(0x212DC630)
+#define SIRENIX_ODININSPECTOR_VALIDATEINPUTATTRIBUTE_SET_CONTINIOUSVALIDATIONCHECK_OFFSET UNITYSDK_OFFSET(0x212DC640)
+#define SIRENIX_ODININSPECTOR_VALIDATEINPUTATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x212DC670)
+#define SIRENIX_ODININSPECTOR_VALIDATEINPUTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DC650)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ValidateInputAttribute_TypeDefinitionIndex = 7389;
+	inline static constexpr unsigned int ValidateInputAttribute_TypeDefinitionIndex = 7394;
 
 	class ValidateInputAttribute : public ::System::Attribute
 	{
@@ -20,9 +20,10 @@ namespace Sirenix::OdinInspector
 		::System::String* MemberName; // 0x10
 		::System::String* Condition; // 0x18
 		::System::String* DefaultMessage; // 0x20
-		::Sirenix::OdinInspector::InfoMessageType MessageType; // 0x28
-		::System::Boolean ContinuousValidationCheck; // 0x2C
-		::System::Boolean IncludeChildren; // 0x2D
+		::System::Boolean ContinuousValidationCheck; // 0x28
+		::System::Boolean IncludeChildren; // 0x29
+		::System::Byte _padding0[0x2];
+		::Sirenix::OdinInspector::InfoMessageType MessageType; // 0x2C
 
 		::System::Void _ctor(::System::String* condition, ::System::String* defaultMessage, ::Sirenix::OdinInspector::InfoMessageType messageType)
 		{

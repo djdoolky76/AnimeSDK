@@ -3,28 +3,28 @@
 #include "unitysdk/System/Nullable_1.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_THREADID_GET_ISINMAINTHREAD_OFFSET UNITYSDK_OFFSET(0x1F37E220)
-#define FOUNDATION_THREADID_GET_MAINTHREADID_OFFSET UNITYSDK_OFFSET(0x1F37DF50)
-#define FOUNDATION_THREADID_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x1F37DC10)
-#define FOUNDATION_THREADID_INITIALIZEMAINTHREADID_OFFSET UNITYSDK_OFFSET(0x1F37DAC0)
-#define FOUNDATION_THREADID__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F37E2B0)
+#define FOUNDATION_THREADID_GET_ISINMAINTHREAD_OFFSET UNITYSDK_OFFSET(0x208F9610)
+#define FOUNDATION_THREADID_GET_MAINTHREADID_OFFSET UNITYSDK_OFFSET(0x208F9340)
+#define FOUNDATION_THREADID_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x208F9000)
+#define FOUNDATION_THREADID_INITIALIZEMAINTHREADID_OFFSET UNITYSDK_OFFSET(0x208F8EB0)
+#define FOUNDATION_THREADID__CCTOR_OFFSET UNITYSDK_OFFSET(0x208F96A0)
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ThreadId_TypeDefinitionIndex = 7848;
+	inline static constexpr unsigned int ThreadId_TypeDefinitionIndex = 8526;
 
 	class ThreadId : public ::System::Object
 	{
 	public:
 		static ::System::Int32* StaticGet__mainThreadId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ThreadId_TypeDefinitionIndex)->GetStaticField(0x3A50);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ThreadId_TypeDefinitionIndex)->GetStaticField(0x3AD0);
 		}
-		static ::System::Nullable_1<::System::Int32>* StaticGet__value()
+		static ::System::Nullable_1<::System::Int32>* StaticGet__mainThreadIdCache()
 		{
 			return (::System::Nullable_1<::System::Int32>*)Il2CppClass::FromTypeDefinitionIndex(ThreadId_TypeDefinitionIndex)->GetStaticField(0x0);
 		}
-		static ::System::Nullable_1<::System::Int32>* StaticGet__mainThreadIdCache()
+		static ::System::Nullable_1<::System::Int32>* StaticGet__value()
 		{
 			return (::System::Nullable_1<::System::Int32>*)Il2CppClass::FromTypeDefinitionIndex(ThreadId_TypeDefinitionIndex)->GetStaticField(0x0);
 		}

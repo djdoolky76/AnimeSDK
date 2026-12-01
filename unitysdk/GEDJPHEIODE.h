@@ -1,0 +1,82 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/GHKAECNIHOE.h"
+#include "unitysdk/JFOCBOFPCFA.h"
+#include "unitysdk/MoleMole/EntityHandle.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+
+namespace MoleMole::Config { class PerceptionSenseConfig; }
+
+#define GEDJPHEIODE_ACOEPDDDGDE_OFFSET UNITYSDK_OFFSET(0x1C6297D0)
+#define GEDJPHEIODE_HBGMOPCFACF_OFFSET UNITYSDK_OFFSET(0x1C629550)
+#define GEDJPHEIODE_HFHABCAODNB_OFFSET UNITYSDK_OFFSET(0x1C628F10)
+#define GEDJPHEIODE_JEJFGHIDMIE_OFFSET UNITYSDK_OFFSET(0x1C628720)
+#define GEDJPHEIODE_KDPIGJNAGJE_OFFSET UNITYSDK_OFFSET(0x1C628360)
+#define GEDJPHEIODE_KFOCEHHCPFK_OFFSET UNITYSDK_OFFSET(0x1C628940)
+#define GEDJPHEIODE_KJLDDNKAJHO_1_OFFSET UNITYSDK_OFFSET(0x1C628670)
+#define GEDJPHEIODE_KJLDDNKAJHO_OFFSET UNITYSDK_OFFSET(0x1C6286D0)
+#define GEDJPHEIODE_LGHGNNMCIBD_OFFSET UNITYSDK_OFFSET(0x1C628C50)
+#define GEDJPHEIODE_NJIJPKCJJOG_OFFSET UNITYSDK_OFFSET(0x1C629340)
+#define GEDJPHEIODE_PGBMCNEJMEN_OFFSET UNITYSDK_OFFSET(0x1C629130)
+
+inline static constexpr unsigned int GEDJPHEIODE_TypeDefinitionIndex = 68654;
+
+class GEDJPHEIODE : public ::System::Object
+{
+public:
+	static ::System::Boolean KDPIGJNAGJE(::JFOCBOFPCFA GLOKBHBFPLB, ::System::Int32 BIOCAHKFBAA, ::GHKAECNIHOE& FEJGHKDKIIL)
+	{
+		return ((::System::Boolean(*)(::JFOCBOFPCFA, ::System::Int32, ::GHKAECNIHOE&))((::PBYTE)hIl2Cpp + GEDJPHEIODE_KDPIGJNAGJE_OFFSET))(GLOKBHBFPLB, BIOCAHKFBAA, FEJGHKDKIIL);
+	}
+
+	static ::System::Boolean KJLDDNKAJHO(::MoleMole::Config::PerceptionSenseConfig* HBJOMBHDEDL)
+	{
+		return ((::System::Boolean(*)(::MoleMole::Config::PerceptionSenseConfig*))((::PBYTE)hIl2Cpp + GEDJPHEIODE_KJLDDNKAJHO_OFFSET))(HBJOMBHDEDL);
+	}
+
+	static ::System::Boolean KJLDDNKAJHO_1(::JFOCBOFPCFA GLOKBHBFPLB)
+	{
+		return ((::System::Boolean(*)(::JFOCBOFPCFA))((::PBYTE)hIl2Cpp + GEDJPHEIODE_KJLDDNKAJHO_1_OFFSET))(GLOKBHBFPLB);
+	}
+
+	static ::System::Void JEJFGHIDMIE(::JFOCBOFPCFA GLOKBHBFPLB, ::System::Int32 OIDDBNNGJFD)
+	{
+		return ((::System::Void(*)(::JFOCBOFPCFA, ::System::Int32))((::PBYTE)hIl2Cpp + GEDJPHEIODE_JEJFGHIDMIE_OFFSET))(GLOKBHBFPLB, OIDDBNNGJFD);
+	}
+
+	static ::JFOCBOFPCFA KFOCEHHCPFK(::MoleMole::Config::PerceptionSenseConfig* HBJOMBHDEDL, ::UnityEngine::Vector3 FAMHCMKDHNF, ::UnityEngine::Vector3 KOJOGEIJCOL, ::MoleMole::EntityHandle BKPCDAMPGJF)
+	{
+		return ((::JFOCBOFPCFA(*)(::MoleMole::Config::PerceptionSenseConfig*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::MoleMole::EntityHandle))((::PBYTE)hIl2Cpp + GEDJPHEIODE_KFOCEHHCPFK_OFFSET))(HBJOMBHDEDL, FAMHCMKDHNF, KOJOGEIJCOL, BKPCDAMPGJF);
+	}
+
+	static ::System::Boolean LGHGNNMCIBD(::JFOCBOFPCFA GLOKBHBFPLB)
+	{
+		return ((::System::Boolean(*)(::JFOCBOFPCFA))((::PBYTE)hIl2Cpp + GEDJPHEIODE_LGHGNNMCIBD_OFFSET))(GLOKBHBFPLB);
+	}
+
+	static ::System::Void HFHABCAODNB(::JFOCBOFPCFA GLOKBHBFPLB, ::System::Int32 OIDDBNNGJFD)
+	{
+		return ((::System::Void(*)(::JFOCBOFPCFA, ::System::Int32))((::PBYTE)hIl2Cpp + GEDJPHEIODE_HFHABCAODNB_OFFSET))(GLOKBHBFPLB, OIDDBNNGJFD);
+	}
+
+	static ::System::Boolean PGBMCNEJMEN(::JFOCBOFPCFA GLOKBHBFPLB, ::System::Int32 OIDDBNNGJFD, ::System::Boolean AJFEGCIIIFK)
+	{
+		return ((::System::Boolean(*)(::JFOCBOFPCFA, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + GEDJPHEIODE_PGBMCNEJMEN_OFFSET))(GLOKBHBFPLB, OIDDBNNGJFD, AJFEGCIIIFK);
+	}
+
+	static ::System::Void NJIJPKCJJOG(::JFOCBOFPCFA GLOKBHBFPLB)
+	{
+		return ((::System::Void(*)(::JFOCBOFPCFA))((::PBYTE)hIl2Cpp + GEDJPHEIODE_NJIJPKCJJOG_OFFSET))(GLOKBHBFPLB);
+	}
+
+	static ::System::Void HBGMOPCFACF(::JFOCBOFPCFA GLOKBHBFPLB)
+	{
+		return ((::System::Void(*)(::JFOCBOFPCFA))((::PBYTE)hIl2Cpp + GEDJPHEIODE_HBGMOPCFACF_OFFSET))(GLOKBHBFPLB);
+	}
+
+	static ::System::Void ACOEPDDDGDE(::JFOCBOFPCFA GLOKBHBFPLB)
+	{
+		return ((::System::Void(*)(::JFOCBOFPCFA))((::PBYTE)hIl2Cpp + GEDJPHEIODE_ACOEPDDDGDE_OFFSET))(GLOKBHBFPLB);
+	}
+};

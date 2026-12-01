@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/IHMFPHBDBAD.h"
+#include "unitysdk/ILDBHAJGHGN.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12FA7000)
+#define MOLEMOLE_UIZENKOVDELEGATEBOARDPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x171DD4E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovDelegateBoardPageController_Context_TypeDefinitionIndex = 51355;
+	inline static constexpr unsigned int UIZenkovDelegateBoardPageController_Context_TypeDefinitionIndex = 53840;
 
 	class UIZenkovDelegateBoardPageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::IHMFPHBDBAD DelegateSubType; // 0x28
+		::ILDBHAJGHGN DelegateSubType; // 0x28
 		::System::UInt32 TargetQuestId; // 0x2C
 
 		::System::Void _ctor()

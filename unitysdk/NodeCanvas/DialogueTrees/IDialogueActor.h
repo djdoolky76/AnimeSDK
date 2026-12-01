@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::DialogueTrees
 {
-	inline static constexpr unsigned int IDialogueActor_TypeDefinitionIndex = 30281;
+	inline static constexpr unsigned int IDialogueActor_TypeDefinitionIndex = 31347;
 
 	class IDialogueActor
 	{

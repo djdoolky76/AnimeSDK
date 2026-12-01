@@ -8,13 +8,13 @@
 namespace MoleMole::Timeline { class VREffectsBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_VREFFECTSCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x14BDA340)
-#define MOLEMOLE_TIMELINE_VREFFECTSCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x14BDA330)
-#define MOLEMOLE_TIMELINE_VREFFECTSCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x14BDA520)
+#define MOLEMOLE_TIMELINE_VREFFECTSCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1CC85DD0)
+#define MOLEMOLE_TIMELINE_VREFFECTSCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1CC85DC0)
+#define MOLEMOLE_TIMELINE_VREFFECTSCLIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC85FB0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int VREffectsClip_TypeDefinitionIndex = 40765;
+	inline static constexpr unsigned int VREffectsClip_TypeDefinitionIndex = 39558;
 
 	class VREffectsClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -31,9 +31,9 @@ namespace MoleMole::Timeline
 			return ((::UnityEngine::Timeline::ClipCaps(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VREFFECTSCLIP_GET_CLIPCAPS_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* AMNIHACKELI)
+		::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* FJMKJNLDGLJ)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VREFFECTSCLIP_CREATEPLAYABLE_OFFSET))(this, MHPNGBGGMMN, AMNIHACKELI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_VREFFECTSCLIP_CREATEPLAYABLE_OFFSET))(this, EEMMJIIDEIO, FJMKJNLDGLJ);
 		}
 	};
 }

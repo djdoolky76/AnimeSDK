@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDPRODUCT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8D2DD0)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDPRODUCT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x94E340)
 
 namespace MiHoYo::SDK::PC::OS::CXHandheld
 {
-	inline static constexpr unsigned int HandheldProduct_TypeDefinitionIndex = 20062;
+	inline static constexpr unsigned int HandheldProduct_TypeDefinitionIndex = 20647;
 
 	struct alignas(8) HandheldProduct
 	{

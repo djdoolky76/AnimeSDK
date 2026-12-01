@@ -8,12 +8,12 @@ namespace MoleMole::Cameras { class CameraTrackBlending; }
 namespace PipelineCamera { class ICameraDataBlender; }
 namespace System { class String; }
 
-#define MOLEMOLE_CAMERAS_CAMERATRACKBLENDING___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x163E2CA0)
-#define MOLEMOLE_CAMERAS_CAMERATRACKBLENDING___C__DISPLAYCLASS4_0__GENERATEBLENDERBUILDER_B__0_OFFSET UNITYSDK_OFFSET(0x163E2CB0)
+#define MOLEMOLE_CAMERAS_CAMERATRACKBLENDING___C__DISPLAYCLASS4_0__CTOR_OFFSET UNITYSDK_OFFSET(0x175C4C80)
+#define MOLEMOLE_CAMERAS_CAMERATRACKBLENDING___C__DISPLAYCLASS4_0__GENERATEBLENDERBUILDER_B__0_OFFSET UNITYSDK_OFFSET(0x175C4C90)
 
 namespace MoleMole::Cameras
 {
-	inline static constexpr unsigned int CameraTrackBlending___c__DisplayClass4_0_TypeDefinitionIndex = 64994;
+	inline static constexpr unsigned int CameraTrackBlending___c__DisplayClass4_0_TypeDefinitionIndex = 40025;
 
 	class CameraTrackBlending___c__DisplayClass4_0 : public ::System::Object
 	{

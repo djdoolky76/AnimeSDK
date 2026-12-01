@@ -6,7 +6,7 @@ namespace UnityEngine::NAPRenderPipeline0 { template <typename T> class ObjectPo
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int ObjectPool_1_PooledObject_TypeDefinitionIndex = 5977;
+	inline static constexpr unsigned int ObjectPool_1_PooledObject_TypeDefinitionIndex = 5980;
 
 	template <typename T>
 	struct alignas(8) ObjectPool_1_PooledObject

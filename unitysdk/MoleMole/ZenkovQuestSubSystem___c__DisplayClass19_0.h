@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_ZENKOVQUESTSUBSYSTEM___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x170DE250)
-#define MOLEMOLE_ZENKOVQUESTSUBSYSTEM___C__DISPLAYCLASS19_0__SHOWEVACUATIONCOUNTDOWNTIPS_B__0_OFFSET UNITYSDK_OFFSET(0x170DE260)
+#define MOLEMOLE_ZENKOVQUESTSUBSYSTEM___C__DISPLAYCLASS19_0__CTOR_OFFSET UNITYSDK_OFFSET(0x193AB560)
+#define MOLEMOLE_ZENKOVQUESTSUBSYSTEM___C__DISPLAYCLASS19_0__SHOWEVACUATIONCOUNTDOWNTIPS_B__0_OFFSET UNITYSDK_OFFSET(0x193AB570)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ZenkovQuestSubSystem___c__DisplayClass19_0_TypeDefinitionIndex = 52926;
+	inline static constexpr unsigned int ZenkovQuestSubSystem___c__DisplayClass19_0_TypeDefinitionIndex = 68638;
 
 	class ZenkovQuestSubSystem___c__DisplayClass19_0 : public ::System::Object
 	{

@@ -3,13 +3,13 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int PCFrameGenType_TypeDefinitionIndex = 86144;
+	inline static constexpr unsigned int PCFrameGenType_TypeDefinitionIndex = 49349;
 
 	enum class PCFrameGenType : ::System::Int32
 	{
+		XeSSFG = 3,
 		None = 0,
 		FSRFG = 2,
-		XeSSFG = 3,
 		DLSSFG = 1,
 	};
 }

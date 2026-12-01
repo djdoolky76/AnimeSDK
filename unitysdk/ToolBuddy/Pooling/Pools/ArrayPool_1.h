@@ -7,7 +7,7 @@ namespace System { class Random; }
 
 namespace ToolBuddy::Pooling::Pools
 {
-	inline static constexpr unsigned int ArrayPool_1_TypeDefinitionIndex = 26125;
+	inline static constexpr unsigned int ArrayPool_1_TypeDefinitionIndex = 26951;
 
 	template <typename T>
 	class ArrayPool_1 : public ::System::Object

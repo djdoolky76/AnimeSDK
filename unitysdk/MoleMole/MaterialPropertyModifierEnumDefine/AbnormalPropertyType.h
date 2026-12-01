@@ -3,12 +3,12 @@
 
 namespace MoleMole::MaterialPropertyModifierEnumDefine
 {
-	inline static constexpr unsigned int AbnormalPropertyType_TypeDefinitionIndex = 68712;
+	inline static constexpr unsigned int AbnormalPropertyType_TypeDefinitionIndex = 52837;
 
 	enum class AbnormalPropertyType : ::System::Byte
 	{
-		Fire = 1,
 		Ice = 2,
+		Fire = 1,
 		Lightting = 0,
 	};
 }

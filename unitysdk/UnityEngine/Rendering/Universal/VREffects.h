@@ -1,9 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/NAPRenderPipeline0/VREffects_NativeSRP.h"
+#include "unitysdk/UnityEngine/Vector4.h"
 
 namespace UnityEngine::NAPRenderPipeline0 { class BoolParameter; }
 namespace UnityEngine::NAPRenderPipeline0 { class ClampedFloatParameter; }
+namespace UnityEngine::NAPRenderPipeline0 { class ClampedIntParameter; }
 namespace UnityEngine::NAPRenderPipeline0 { class ColorParameter; }
 namespace UnityEngine::NAPRenderPipeline0 { class FloatParameter; }
 namespace UnityEngine::NAPRenderPipeline0 { class IntParameter; }
@@ -17,22 +19,27 @@ namespace UnityEngine::Rendering::Universal { class DistanceDistortionBlendModeP
 namespace UnityEngine::Rendering::Universal { class ScanMaskTypeParameter; }
 namespace UnityEngine::Rendering::Universal { class ScanTypeParameter; }
 namespace UnityEngine::Rendering::Universal { class ScanlineBlendModeParameter; }
+namespace UnityEngine::Rendering::Universal { class VREffectsDistortionModeParameter; }
+namespace UnityEngine::Rendering::Universal { class VREffectsSourceSampleModeParameter; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_GET_USESTENCIL_OFFSET UNITYSDK_OFFSET(0x1F91FB60)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISFXOVERLAYOUTLINEACTIVE_OFFSET UNITYSDK_OFFSET(0x1F91FD90)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISLENSDISTORTIONACTIVE_OFFSET UNITYSDK_OFFSET(0x1F91FB70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISOPAQUEOUTLINEACTIVE_OFFSET UNITYSDK_OFFSET(0x1F91FC50)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISSCANMASKACTIVE_OFFSET UNITYSDK_OFFSET(0x1F91FE40)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISUBERPOSTOUTLINEACTIVE_OFFSET UNITYSDK_OFFSET(0x1F91FCF0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F91FF40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_COPYBLOCKDISTORTIONDATA_OFFSET UNITYSDK_OFFSET(0x20774960)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_GET_USESTENCIL_OFFSET UNITYSDK_OFFSET(0x20774950)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISBLOCKDISTORTIONACTIVE_OFFSET UNITYSDK_OFFSET(0x20775200)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISFXOVERLAYOUTLINEACTIVE_OFFSET UNITYSDK_OFFSET(0x20775600)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISLENSDISTORTIONACTIVE_OFFSET UNITYSDK_OFFSET(0x207753E0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISOPAQUEOUTLINEACTIVE_OFFSET UNITYSDK_OFFSET(0x207754C0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISSCANMASKACTIVE_OFFSET UNITYSDK_OFFSET(0x207756B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISUBERPOSTOUTLINEACTIVE_OFFSET UNITYSDK_OFFSET(0x20775560)
+#define UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS__CTOR_OFFSET UNITYSDK_OFFSET(0x207757B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int VREffects_TypeDefinitionIndex = 26638;
+	inline static constexpr unsigned int VREffects_TypeDefinitionIndex = 27581;
 
 	class VREffects : public ::UnityEngine::NAPRenderPipeline0::VREffects_NativeSRP
 	{
 	public:
+		// static const ::System::Int32 MaxBlockDistortionCount = 0x10; // 0x0
 		::UnityEngine::NAPRenderPipeline0::BoolParameter* useStencil; // 0x1D8
 		::UnityEngine::NAPRenderPipeline0::BoolParameter* applyBeforeUberPost; // 0x1E0
 		::UnityEngine::NAPRenderPipeline0::BoolParameter* gridOn; // 0x1E8
@@ -112,12 +119,57 @@ namespace UnityEngine::Rendering::Universal
 		::UnityEngine::NAPRenderPipeline0::Vector3Parameter* distanceColorizationOffsetSpeed; // 0x438
 		::UnityEngine::NAPRenderPipeline0::FloatParameter* distanceColorizationTiling; // 0x440
 		::UnityEngine::Rendering::Universal::DistanceDistortionBlendModeParameter* distanceDistortionBlendMode; // 0x448
-		::UnityEngine::NAPRenderPipeline0::BoolParameter* enable2DSpot; // 0x450
-		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* spotCenter; // 0x458
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* spotRadius; // 0x460
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* blackIntensity; // 0x468
-		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* overlayIntensity; // 0x470
-		::UnityEngine::NAPRenderPipeline0::MinFloatParameter* curvePower; // 0x478
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* enableBlockDistortion; // 0x450
+		::UnityEngine::Rendering::Universal::VREffectsDistortionModeParameter* blockDistortionMode; // 0x458
+		::UnityEngine::NAPRenderPipeline0::TextureParameter* blockDistortionTexture; // 0x460
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockDistortionTextureST; // 0x468
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* blockDistortionGlobalIntensity; // 0x470
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* blockDistortionOverridePrevious; // 0x478
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* blockDistortionPreserveAspect; // 0x480
+		::UnityEngine::Rendering::Universal::VREffectsSourceSampleModeParameter* distortionSourceSampleMode; // 0x488
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* distortionSourceOffset0; // 0x490
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* distortionSourceOffset1; // 0x498
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* distortionSourceOffset2; // 0x4A0
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* distortionSourceOffset3; // 0x4A8
+		::UnityEngine::NAPRenderPipeline0::ClampedIntParameter* blockDistortionCount; // 0x4B0
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect; // 0x4B8
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity; // 0x4C0
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect1; // 0x4C8
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity1; // 0x4D0
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect2; // 0x4D8
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity2; // 0x4E0
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect3; // 0x4E8
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity3; // 0x4F0
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect4; // 0x4F8
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity4; // 0x500
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect5; // 0x508
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity5; // 0x510
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect6; // 0x518
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity6; // 0x520
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect7; // 0x528
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity7; // 0x530
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect8; // 0x538
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity8; // 0x540
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect9; // 0x548
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity9; // 0x550
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect10; // 0x558
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity10; // 0x560
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect11; // 0x568
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity11; // 0x570
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect12; // 0x578
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity12; // 0x580
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect13; // 0x588
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity13; // 0x590
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect14; // 0x598
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity14; // 0x5A0
+		::UnityEngine::NAPRenderPipeline0::Vector4Parameter* blockRect15; // 0x5A8
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* blockDistortionIntensity15; // 0x5B0
+		::UnityEngine::NAPRenderPipeline0::BoolParameter* enable2DSpot; // 0x5B8
+		::UnityEngine::NAPRenderPipeline0::Vector2Parameter* spotCenter; // 0x5C0
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* spotRadius; // 0x5C8
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* blackIntensity; // 0x5D0
+		::UnityEngine::NAPRenderPipeline0::ClampedFloatParameter* overlayIntensity; // 0x5D8
+		::UnityEngine::NAPRenderPipeline0::MinFloatParameter* curvePower; // 0x5E0
 
 		::System::Void _ctor()
 		{
@@ -127,6 +179,16 @@ namespace UnityEngine::Rendering::Universal
 		::System::Boolean get_UseStencil()
 		{
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_GET_USESTENCIL_OFFSET))(this);
+		}
+
+		::System::Void CopyBlockDistortionData(::Il2CppArray<::UnityEngine::Vector4>* rects, ::Il2CppArray<::UnityEngine::Vector4>* intensities)
+		{
+			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::UnityEngine::Vector4>*, ::Il2CppArray<::UnityEngine::Vector4>*))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_COPYBLOCKDISTORTIONDATA_OFFSET))(this, rects, intensities);
+		}
+
+		::System::Boolean IsBlockDistortionActive()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_UNIVERSAL_VREFFECTS_ISBLOCKDISTORTIONACTIVE_OFFSET))(this);
 		}
 
 		::System::Boolean IsLensDistortionActive()

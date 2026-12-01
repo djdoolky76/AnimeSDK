@@ -7,11 +7,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_AVATARUIELEMENTCOLORCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x14D9E310)
+#define MOLEMOLE_AVATARUIELEMENTCOLORCONFIGS__CTOR_OFFSET UNITYSDK_OFFSET(0x10856E90)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int AvatarUIElementColorConfigs_TypeDefinitionIndex = 75562;
+	inline static constexpr unsigned int AvatarUIElementColorConfigs_TypeDefinitionIndex = 86477;
 
 	class AvatarUIElementColorConfigs : public ::System::Object
 	{

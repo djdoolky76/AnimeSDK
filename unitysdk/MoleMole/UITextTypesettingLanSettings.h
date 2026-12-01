@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/LanguageType.h"
 #include "unitysdk/MoleMole/UITextTypesettingSettings.h"
 
-#define MOLEMOLE_UITEXTTYPESETTINGLANSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x14839D40)
+#define MOLEMOLE_UITEXTTYPESETTINGLANSETTINGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1A886730)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITextTypesettingLanSettings_TypeDefinitionIndex = 71644;
+	inline static constexpr unsigned int UITextTypesettingLanSettings_TypeDefinitionIndex = 48615;
 
 	class UITextTypesettingLanSettings : public ::MoleMole::UITextTypesettingSettings
 	{

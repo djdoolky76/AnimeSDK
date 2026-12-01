@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UICINEMAREWARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x175643A0)
+#define MOLEMOLE_UICINEMAREWARDCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BDA8DE0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICinemaRewardContext_TypeDefinitionIndex = 49116;
+	inline static constexpr unsigned int UICinemaRewardContext_TypeDefinitionIndex = 93811;
 
 	class UICinemaRewardContext : public ::MoleMole::UIControllerContextBase
 	{

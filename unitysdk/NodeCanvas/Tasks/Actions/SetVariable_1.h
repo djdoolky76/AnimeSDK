@@ -6,7 +6,7 @@ namespace NodeCanvas::Framework { template <typename T> class BBParameter_1; }
 
 namespace NodeCanvas::Tasks::Actions
 {
-	inline static constexpr unsigned int SetVariable_1_TypeDefinitionIndex = 30652;
+	inline static constexpr unsigned int SetVariable_1_TypeDefinitionIndex = 31053;
 
 	template <typename T>
 	class SetVariable_1 : public ::NodeCanvas::Framework::ActionTask

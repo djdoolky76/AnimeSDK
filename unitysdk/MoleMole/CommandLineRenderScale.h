@@ -4,13 +4,13 @@
 
 namespace MoleMole { class RenderScaleProfileContext; }
 
-#define MOLEMOLE_COMMANDLINERENDERSCALE_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0x19B03410)
-#define MOLEMOLE_COMMANDLINERENDERSCALE_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0x19B03550)
-#define MOLEMOLE_COMMANDLINERENDERSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x19B03510)
+#define MOLEMOLE_COMMANDLINERENDERSCALE_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x13327B30)
+#define MOLEMOLE_COMMANDLINERENDERSCALE_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x13327C70)
+#define MOLEMOLE_COMMANDLINERENDERSCALE__CTOR_OFFSET UNITYSDK_OFFSET(0x13327C30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineRenderScale_TypeDefinitionIndex = 46976;
+	inline static constexpr unsigned int CommandLineRenderScale_TypeDefinitionIndex = 60799;
 
 	class CommandLineRenderScale
 	{
@@ -23,14 +23,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINERENDERSCALE__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineRenderScale* ALEKEEINDAO(::MoleMole::RenderScaleProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineRenderScale* ICBKMNGPBJL(::MoleMole::RenderScaleProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineRenderScale*(*)(::PVOID, ::MoleMole::RenderScaleProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINERENDERSCALE_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineRenderScale*(*)(::PVOID, ::MoleMole::RenderScaleProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINERENDERSCALE_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::RenderScaleProfileContext* PMKOMFHNKOE(::MoleMole::RenderScaleProfileContext* LJBPECKCCEA)
+		::MoleMole::RenderScaleProfileContext* PEPACCOCMBP(::MoleMole::RenderScaleProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::RenderScaleProfileContext*(*)(::PVOID, ::MoleMole::RenderScaleProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINERENDERSCALE_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::RenderScaleProfileContext*(*)(::PVOID, ::MoleMole::RenderScaleProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINERENDERSCALE_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class AIPAFAGLLGH;
+class JJEDBGIGFJL;
 
-#define MOLEMOLE_UICINEMASINGLEPLAYWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16EB8250)
+#define MOLEMOLE_UICINEMASINGLEPLAYWIDGETCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19461B30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UICinemaSinglePlayWidgetContext_TypeDefinitionIndex = 46517;
+	inline static constexpr unsigned int UICinemaSinglePlayWidgetContext_TypeDefinitionIndex = 46370;
 
 	class UICinemaSinglePlayWidgetContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::AIPAFAGLLGH* singlePlayController; // 0x28
+		::JJEDBGIGFJL* singlePlayController; // 0x28
 
 		::System::Void _ctor()
 		{

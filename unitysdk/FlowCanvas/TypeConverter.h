@@ -4,12 +4,12 @@
 
 namespace System { class Type; }
 
-#define FLOWCANVAS_TYPECONVERTER_HASCONVERTION_OFFSET UNITYSDK_OFFSET(0x1EF4FE30)
-#define FLOWCANVAS_TYPECONVERTER_QUICKCONVERT_1_OFFSET UNITYSDK_OFFSET(0x1EF4FEB0)
+#define FLOWCANVAS_TYPECONVERTER_HASCONVERTION_OFFSET UNITYSDK_OFFSET(0x206107E0)
+#define FLOWCANVAS_TYPECONVERTER_QUICKCONVERT_1_OFFSET UNITYSDK_OFFSET(0x20610860)
 
 namespace FlowCanvas
 {
-	inline static constexpr unsigned int TypeConverter_TypeDefinitionIndex = 30590;
+	inline static constexpr unsigned int TypeConverter_TypeDefinitionIndex = 30992;
 
 	class TypeConverter : public ::System::Object
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Foundation/AssetPath.h"
-#include "unitysdk/HNBABCBHNBE.h"
+#include "unitysdk/LMJAJCGGDEC.h"
 #include "unitysdk/MoleMole/Config/TerrainMatType.h"
 #include "unitysdk/MoleMole/Level/BangbooAbilityConfig.h"
 #include "unitysdk/MoleMole/Level/BangbooAbilityTemplateConfig.h"
@@ -32,13 +32,13 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_LEVEL_LEVELCONFIG_GETLEVELABYSSGLOBALAICONFIG_OFFSET UNITYSDK_OFFSET(0x1246B310)
-#define MOLEMOLE_LEVEL_LEVELCONFIG_TRYGETFOCUSICONPATH_OFFSET UNITYSDK_OFFSET(0x1246B420)
-#define MOLEMOLE_LEVEL_LEVELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1246B530)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_GETLEVELABYSSGLOBALAICONFIG_OFFSET UNITYSDK_OFFSET(0x147E3CA0)
+#define MOLEMOLE_LEVEL_LEVELCONFIG_TRYGETFOCUSICONPATH_OFFSET UNITYSDK_OFFSET(0x147E3DB0)
+#define MOLEMOLE_LEVEL_LEVELCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x147E3EC0)
 
 namespace MoleMole::Level
 {
-	inline static constexpr unsigned int LevelConfig_TypeDefinitionIndex = 40479;
+	inline static constexpr unsigned int LevelConfig_TypeDefinitionIndex = 93138;
 
 	class LevelConfig : public ::MoleMole::NapSplitSerialized_MainScriptableObject
 	{
@@ -89,7 +89,7 @@ namespace MoleMole::Level
 		::System::Single LongFight_Fadeout_BlackDuration; // 0x13C
 		::UnityEngine::AnimationCurve* LongFight_Fadeout_Curve; // 0x140
 		::System::Collections::Generic::Dictionary_2<::MoleMole::MissionResult, ::System::Int32>* LongFightMissionResultTypeReflect; // 0x148
-		::System::Collections::Generic::List_1<::HNBABCBHNBE>* ApplyRatingQuestTypes; // 0x150
+		::System::Collections::Generic::List_1<::LMJAJCGGDEC>* ApplyRatingQuestTypes; // 0x150
 		::System::Collections::Generic::Dictionary_2<::MoleMole::MissionResult, ::System::Int32>* LongFightMissionResultWithFinish; // 0x158
 		::System::Boolean use_checkarea_culling; // 0x160
 		::System::Boolean use_checkarea_effect_culling; // 0x161

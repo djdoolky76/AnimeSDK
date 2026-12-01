@@ -7,7 +7,7 @@
 
 namespace PipelineCamera::Module
 {
-	inline static constexpr unsigned int DefaultRotationInputConfig_TypeDefinitionIndex = 36659;
+	inline static constexpr unsigned int DefaultRotationInputConfig_TypeDefinitionIndex = 37577;
 
 	struct alignas(4) DefaultRotationInputConfig
 	{

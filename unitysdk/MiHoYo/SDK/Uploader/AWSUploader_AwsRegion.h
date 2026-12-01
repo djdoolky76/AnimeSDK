@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::Uploader
 {
-	inline static constexpr unsigned int AWSUploader_AwsRegion_TypeDefinitionIndex = 35698;
+	inline static constexpr unsigned int AWSUploader_AwsRegion_TypeDefinitionIndex = 36613;
 
 	class AWSUploader_AwsRegion : public ::System::Object
 	{

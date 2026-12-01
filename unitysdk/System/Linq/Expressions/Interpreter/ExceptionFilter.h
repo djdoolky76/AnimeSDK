@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_EXCEPTIONFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBD3180)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_EXCEPTIONFILTER__CTOR_OFFSET UNITYSDK_OFFSET(0x2131C9C0)
 
 namespace System::Linq::Expressions::Interpreter
 {

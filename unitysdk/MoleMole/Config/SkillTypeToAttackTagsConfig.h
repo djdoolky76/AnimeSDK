@@ -7,11 +7,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_SKILLTYPETOATTACKTAGSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6EF250)
+#define MOLEMOLE_CONFIG_SKILLTYPETOATTACKTAGSCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DA69C80)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SkillTypeToAttackTagsConfig_TypeDefinitionIndex = 55494;
+	inline static constexpr unsigned int SkillTypeToAttackTagsConfig_TypeDefinitionIndex = 74245;
 
 	class SkillTypeToAttackTagsConfig : public ::Foundation::MihoyoSerializedScriptableObject
 	{

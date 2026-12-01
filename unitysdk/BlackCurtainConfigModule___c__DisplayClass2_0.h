@@ -5,10 +5,10 @@
 
 namespace MoleMole::Config { class ConfigBlackCurtains; }
 
-#define BLACKCURTAINCONFIGMODULE___C__DISPLAYCLASS2_0__CREATEOP_B__0_OFFSET UNITYSDK_OFFSET(0x18590480)
-#define BLACKCURTAINCONFIGMODULE___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18590470)
+#define BLACKCURTAINCONFIGMODULE___C__DISPLAYCLASS2_0__CREATEOP_B__0_OFFSET UNITYSDK_OFFSET(0x177C78C0)
+#define BLACKCURTAINCONFIGMODULE___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x177C78B0)
 
-inline static constexpr unsigned int BlackCurtainConfigModule___c__DisplayClass2_0_TypeDefinitionIndex = 64244;
+inline static constexpr unsigned int BlackCurtainConfigModule___c__DisplayClass2_0_TypeDefinitionIndex = 50249;
 
 class BlackCurtainConfigModule___c__DisplayClass2_0 : public ::System::Object
 {

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOUIDAILYQUESTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x17268D20)
+#define MONOUIDAILYQUESTPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x14FC7470)
 
-inline static constexpr unsigned int MonoUIDailyQuestParam_TypeDefinitionIndex = 64685;
+inline static constexpr unsigned int MonoUIDailyQuestParam_TypeDefinitionIndex = 62259;
 
 class MonoUIDailyQuestParam : public ::UnityEngine::MonoBehaviour
 {

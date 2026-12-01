@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ICreateIndexRenderElement_TypeDefinitionIndex = 95120;
+	inline static constexpr unsigned int ICreateIndexRenderElement_TypeDefinitionIndex = 99057;
 
 	class ICreateIndexRenderElement
 	{

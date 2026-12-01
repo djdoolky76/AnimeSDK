@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int WindZoneMode_TypeDefinitionIndex = 18588;
+	inline static constexpr unsigned int WindZoneMode_TypeDefinitionIndex = 19160;
 
 	enum class WindZoneMode : ::System::Int32
 	{

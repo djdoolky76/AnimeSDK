@@ -1,16 +1,16 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-class BOFJAODPMNI;
+class KLGLIBDKDCO;
 namespace System { class String; }
 
-#define MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION_RUNINNER_OFFSET UNITYSDK_OFFSET(0x1BA16BF0)
-#define MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION_RUN_OFFSET UNITYSDK_OFFSET(0x1BA16B90)
-#define MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA16ED0)
+#define MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION_RUNINNER_OFFSET UNITYSDK_OFFSET(0x142B90B0)
+#define MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION_RUN_OFFSET UNITYSDK_OFFSET(0x142B9050)
+#define MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION__CTOR_OFFSET UNITYSDK_OFFSET(0x142B9390)
 
 namespace MoleMole::ChessStateMachine
 {
-	inline static constexpr unsigned int EntitySendEventAction_TypeDefinitionIndex = 45546;
+	inline static constexpr unsigned int EntitySendEventAction_TypeDefinitionIndex = 74150;
 
 	class EntitySendEventAction
 	{
@@ -22,14 +22,14 @@ namespace MoleMole::ChessStateMachine
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION__CTOR_OFFSET))(this);
 		}
 
-		::System::Void Run(::BOFJAODPMNI* context)
+		::System::Void Run(::KLGLIBDKDCO* context)
 		{
-			return ((::System::Void(*)(::PVOID, ::BOFJAODPMNI*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION_RUN_OFFSET))(this, context);
+			return ((::System::Void(*)(::PVOID, ::KLGLIBDKDCO*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION_RUN_OFFSET))(this, context);
 		}
 
-		::System::Void RunInner(::BOFJAODPMNI* context)
+		::System::Void RunInner(::KLGLIBDKDCO* context)
 		{
-			return ((::System::Void(*)(::PVOID, ::BOFJAODPMNI*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION_RUNINNER_OFFSET))(this, context);
+			return ((::System::Void(*)(::PVOID, ::KLGLIBDKDCO*))((::PBYTE)hIl2Cpp + MOLEMOLE_CHESSSTATEMACHINE_ENTITYSENDEVENTACTION_RUNINNER_OFFSET))(this, context);
 		}
 	};
 }

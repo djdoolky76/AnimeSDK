@@ -4,20 +4,20 @@
 
 namespace UnrealTypes { class ICppStructOps; }
 
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITIONINSTANCEDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x114BCF60)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITIONINSTANCEDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0x114BCFA0)
-#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITIONINSTANCEDATA___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x114BCFB0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITIONINSTANCEDATA___C__CCTOR_OFFSET UNITYSDK_OFFSET(0xC922C60)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITIONINSTANCEDATA___C__CTOR_OFFSET UNITYSDK_OFFSET(0xC922CA0)
+#define NPCCROWD_ABILITY_REGISTRATIONINFO_SCRIPTSTRUCT_ATTRACTORCANDIDATECONDITIONINSTANCEDATA___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xC922CB0)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_AttractorCandidateConditionInstanceData___c_TypeDefinitionIndex = 50593;
+	inline static constexpr unsigned int RegistrationInfo_ScriptStruct_AttractorCandidateConditionInstanceData___c_TypeDefinitionIndex = 73800;
 
 	class RegistrationInfo_ScriptStruct_AttractorCandidateConditionInstanceData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_AttractorCandidateConditionInstanceData___c_TypeDefinitionIndex)->GetStaticField(0x39A20);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(RegistrationInfo_ScriptStruct_AttractorCandidateConditionInstanceData___c_TypeDefinitionIndex)->GetStaticField(0x3C800);
 		}
 
 		static ::System::Void _cctor()

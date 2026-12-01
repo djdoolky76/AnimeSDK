@@ -7,12 +7,12 @@ namespace NPCCrowd::AI { class FeaturePointPathRefList; }
 namespace NPCCrowd::AI { class SpawnPoint; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_SPAWNPOINTGROUP_GETPOPULATIONIDS_OFFSET UNITYSDK_OFFSET(0x115B40C0)
-#define NPCCROWD_AI_SPAWNPOINTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0x115B41E0)
+#define NPCCROWD_AI_SPAWNPOINTGROUP_GETPOPULATIONIDS_OFFSET UNITYSDK_OFFSET(0xF096650)
+#define NPCCROWD_AI_SPAWNPOINTGROUP__CTOR_OFFSET UNITYSDK_OFFSET(0xF096770)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int SpawnPointGroup_TypeDefinitionIndex = 61960;
+	inline static constexpr unsigned int SpawnPointGroup_TypeDefinitionIndex = 96894;
 
 	class SpawnPointGroup : public ::System::Object
 	{

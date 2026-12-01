@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_GALGAMEEFFECTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x139E7990)
+#define MOLEMOLE_GALGAMEEFFECTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x17258570)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GalgameEffectData_TypeDefinitionIndex = 59446;
+	inline static constexpr unsigned int GalgameEffectData_TypeDefinitionIndex = 53157;
 
 	class GalgameEffectData : public ::System::Object
 	{

@@ -1,0 +1,50 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FEFNEDMDEKD.h"
+
+class AAJOIGCAFEE;
+class ADNKNIJIFCA;
+class IDAFOLMDCDG;
+
+#define PIHFOLPOJOG_AAGICKFIPFH_OFFSET UNITYSDK_OFFSET(0x20592FA0)
+#define PIHFOLPOJOG_CGKDKLOLOCK_OFFSET UNITYSDK_OFFSET(0x20583710)
+#define PIHFOLPOJOG_DDDLMPCHGGE_OFFSET UNITYSDK_OFFSET(0x20592F90)
+#define PIHFOLPOJOG_IDACCPHEMCB_OFFSET UNITYSDK_OFFSET(0x20592F20)
+#define PIHFOLPOJOG_OKDBLDDEPIO_OFFSET UNITYSDK_OFFSET(0x20592BE0)
+#define PIHFOLPOJOG__CTOR_OFFSET UNITYSDK_OFFSET(0x20583890)
+
+inline static constexpr unsigned int PIHFOLPOJOG_TypeDefinitionIndex = 29769;
+
+class PIHFOLPOJOG : public ::FEFNEDMDEKD
+{
+public:
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PIHFOLPOJOG__CTOR_OFFSET))(this);
+	}
+
+	::ADNKNIJIFCA* OKDBLDDEPIO()
+	{
+		return ((::ADNKNIJIFCA*(*)(::PVOID))((::PBYTE)hIl2Cpp + PIHFOLPOJOG_OKDBLDDEPIO_OFFSET))(this);
+	}
+
+	::System::Void CGKDKLOLOCK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PIHFOLPOJOG_CGKDKLOLOCK_OFFSET))(this);
+	}
+
+	::IDAFOLMDCDG* DDDLMPCHGGE()
+	{
+		return ((::IDAFOLMDCDG*(*)(::PVOID))((::PBYTE)hIl2Cpp + PIHFOLPOJOG_DDDLMPCHGGE_OFFSET))(this);
+	}
+
+	::AAJOIGCAFEE* IDACCPHEMCB()
+	{
+		return ((::AAJOIGCAFEE*(*)(::PVOID))((::PBYTE)hIl2Cpp + PIHFOLPOJOG_IDACCPHEMCB_OFFSET))(this);
+	}
+
+	::System::Void AAGICKFIPFH()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PIHFOLPOJOG_AAGICKFIPFH_OFFSET))(this);
+	}
+};

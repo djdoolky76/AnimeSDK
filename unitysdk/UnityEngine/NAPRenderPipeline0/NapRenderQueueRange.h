@@ -3,20 +3,20 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Rendering/RenderQueueRange.h"
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_NAPRENDERQUEUERANGE__CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED9C2C0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_NAPRENDERQUEUERANGE__CCTOR_OFFSET UNITYSDK_OFFSET(0x203EC400)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int NapRenderQueueRange_TypeDefinitionIndex = 5857;
+	inline static constexpr unsigned int NapRenderQueueRange_TypeDefinitionIndex = 5860;
 
 	class NapRenderQueueRange : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::Rendering::RenderQueueRange* StaticGet_transparentTop()
+		static ::UnityEngine::Rendering::RenderQueueRange* StaticGet_transparent()
 		{
 			return (::UnityEngine::Rendering::RenderQueueRange*)Il2CppClass::FromTypeDefinitionIndex(NapRenderQueueRange_TypeDefinitionIndex)->GetStaticField(0x2320);
 		}
-		static ::UnityEngine::Rendering::RenderQueueRange* StaticGet_transparent()
+		static ::UnityEngine::Rendering::RenderQueueRange* StaticGet_transparentTop()
 		{
 			return (::UnityEngine::Rendering::RenderQueueRange*)Il2CppClass::FromTypeDefinitionIndex(NapRenderQueueRange_TypeDefinitionIndex)->GetStaticField(0x2328);
 		}

@@ -1,0 +1,74 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine { class MonoBehaviour; }
+
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1AD8BAC0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_UNITYENGINE_MONOBEHAVIOUR__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1AD8BD20)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_UNITYENGINE_MONOBEHAVIOUR__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1AD8BCB0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1AD8BDA0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1AD8BD10)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1AD8BCC0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1AD8BAB0)
+#define MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD8BA90)
+
+namespace MoleMole::Timeline
+{
+	inline static constexpr unsigned int ZNetEffectPlayableAsset_IMPGGPOPBDM_TypeDefinitionIndex = 50030;
+
+	class ZNetEffectPlayableAsset_IMPGGPOPBDM : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::UnityEngine::MonoBehaviour*>* OOLEGOBOPHC; // 0x10
+		::UnityEngine::GameObject* FLMBHOFPEPN; // 0x18
+		::UnityEngine::GameObject* AMMFLIOBLGC; // 0x20
+		::UnityEngine::MonoBehaviour* JDGPOCBBICN; // 0x28
+		::System::Int32 KDJCFDLEBCI; // 0x30
+		::System::Int32 ILPAEFFCCLI; // 0x34
+		::System::Int32 MKKFGKAKCJO; // 0x38
+
+		::System::Void _ctor(::System::Int32 MKKFGKAKCJO)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM__CTOR_OFFSET))(this, MKKFGKAKCJO);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_MOVENEXT_OFFSET))(this);
+		}
+
+		::UnityEngine::MonoBehaviour* System_Collections_Generic_IEnumerator_UnityEngine_MonoBehaviour__get_Current()
+		{
+			return ((::UnityEngine::MonoBehaviour*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_UNITYENGINE_MONOBEHAVIOUR__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerator_1<::UnityEngine::MonoBehaviour*>* System_Collections_Generic_IEnumerable_UnityEngine_MonoBehaviour__GetEnumerator()
+		{
+			return ((::System::Collections::Generic::IEnumerator_1<::UnityEngine::MonoBehaviour*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_UNITYENGINE_MONOBEHAVIOUR__GETENUMERATOR_OFFSET))(this);
+		}
+
+		::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_ZNETEFFECTPLAYABLEASSET_IMPGGPOPBDM_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+		}
+	};
+}

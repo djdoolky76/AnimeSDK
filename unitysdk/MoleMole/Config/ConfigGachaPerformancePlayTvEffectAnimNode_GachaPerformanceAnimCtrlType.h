@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigGachaPerformancePlayTvEffectAnimNode_GachaPerformanceAnimCtrlType_TypeDefinitionIndex = 56854;
+	inline static constexpr unsigned int ConfigGachaPerformancePlayTvEffectAnimNode_GachaPerformanceAnimCtrlType_TypeDefinitionIndex = 94782;
 
 	enum class ConfigGachaPerformancePlayTvEffectAnimNode_GachaPerformanceAnimCtrlType : ::System::Int32
 	{

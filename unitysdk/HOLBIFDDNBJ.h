@@ -1,0 +1,94 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JCOMMAABLBE.h"
+#include "unitysdk/System/Object.h"
+
+class FMKBHKDFEKF;
+
+#define HOLBIFDDNBJ_BGGGBKNIKKP_OFFSET UNITYSDK_OFFSET(0x178E4690)
+#define HOLBIFDDNBJ_CJEAPPMMJGO_OFFSET UNITYSDK_OFFSET(0x178E4780)
+#define HOLBIFDDNBJ_DGNEODNBFLD_OFFSET UNITYSDK_OFFSET(0x178E3E10)
+#define HOLBIFDDNBJ_DIGNFCDIPMO_OFFSET UNITYSDK_OFFSET(0x178E4280)
+#define HOLBIFDDNBJ_EAAMCMMBAJK_OFFSET UNITYSDK_OFFSET(0x178E4AD0)
+#define HOLBIFDDNBJ_EJDHKCHNDDL_OFFSET UNITYSDK_OFFSET(0x178E4030)
+#define HOLBIFDDNBJ_ENEMJBOEEON_OFFSET UNITYSDK_OFFSET(0x178E4540)
+#define HOLBIFDDNBJ_LEAMAIHONAI_OFFSET UNITYSDK_OFFSET(0x178E4820)
+#define HOLBIFDDNBJ_LPDFEFLNMGB_OFFSET UNITYSDK_OFFSET(0x178E4AF0)
+#define HOLBIFDDNBJ_MNCCFBBKHNK_OFFSET UNITYSDK_OFFSET(0x178E4980)
+#define HOLBIFDDNBJ_NDHAAKIMHDD_OFFSET UNITYSDK_OFFSET(0x178E4400)
+#define HOLBIFDDNBJ_NNIFNHJODIA_OFFSET UNITYSDK_OFFSET(0x178E4730)
+#define HOLBIFDDNBJ__CTOR_OFFSET UNITYSDK_OFFSET(0x178E3E00)
+
+inline static constexpr unsigned int HOLBIFDDNBJ_TypeDefinitionIndex = 84710;
+
+class HOLBIFDDNBJ : public ::System::Object
+{
+public:
+	::FMKBHKDFEKF* OECJHDJOBKH; // 0x10
+	::System::Boolean NPIHJDDGJMA; // 0x18
+
+	::System::Void _ctor(::FMKBHKDFEKF* KIHJKGJBOGD)
+	{
+		return ((::System::Void(*)(::PVOID, ::FMKBHKDFEKF*))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ__CTOR_OFFSET))(this, KIHJKGJBOGD);
+	}
+
+	::System::Void DGNEODNBFLD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_DGNEODNBFLD_OFFSET))(this);
+	}
+
+	::System::Void EJDHKCHNDDL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_EJDHKCHNDDL_OFFSET))(this);
+	}
+
+	::System::Void DIGNFCDIPMO(::System::UInt32 IGGAEFKBMBA)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_DIGNFCDIPMO_OFFSET))(this, IGGAEFKBMBA);
+	}
+
+	::System::Void NDHAAKIMHDD(::System::Boolean IOLPBLAIPME)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_NDHAAKIMHDD_OFFSET))(this, IOLPBLAIPME);
+	}
+
+	::System::Void ENEMJBOEEON()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_ENEMJBOEEON_OFFSET))(this);
+	}
+
+	::System::Void BGGGBKNIKKP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_BGGGBKNIKKP_OFFSET))(this);
+	}
+
+	::System::Void NNIFNHJODIA(::JCOMMAABLBE PHMDHAPANBN)
+	{
+		return ((::System::Void(*)(::PVOID, ::JCOMMAABLBE))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_NNIFNHJODIA_OFFSET))(this, PHMDHAPANBN);
+	}
+
+	::System::Void LEAMAIHONAI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_LEAMAIHONAI_OFFSET))(this);
+	}
+
+	::System::Void MNCCFBBKHNK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_MNCCFBBKHNK_OFFSET))(this);
+	}
+
+	::System::Void CJEAPPMMJGO()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_CJEAPPMMJGO_OFFSET))(this);
+	}
+
+	::System::Void EAAMCMMBAJK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_EAAMCMMBAJK_OFFSET))(this);
+	}
+
+	::System::Void LPDFEFLNMGB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOLBIFDDNBJ_LPDFEFLNMGB_OFFSET))(this);
+	}
+};

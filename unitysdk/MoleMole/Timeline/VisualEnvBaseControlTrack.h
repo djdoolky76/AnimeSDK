@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define MOLEMOLE_TIMELINE_VISUALENVBASECONTROLTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x19B77920)
+#define MOLEMOLE_TIMELINE_VISUALENVBASECONTROLTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD8B3C0)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int VisualEnvBaseControlTrack_TypeDefinitionIndex = 63966;
+	inline static constexpr unsigned int VisualEnvBaseControlTrack_TypeDefinitionIndex = 67105;
 
 	class VisualEnvBaseControlTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

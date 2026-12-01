@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class LPJMCCAHJBE;
+class LOGIPBKBCIG;
 
-#define MOLEMOLE_UIBALLGAMEOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1EEF04B0)
-#define MOLEMOLE_UIBALLGAMEOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS16_0__SENDEVENT_B__0_OFFSET UNITYSDK_OFFSET(0x1EEF04C0)
+#define MOLEMOLE_UIBALLGAMEOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS16_0__CTOR_OFFSET UNITYSDK_OFFSET(0x20A58640)
+#define MOLEMOLE_UIBALLGAMEOPTIONSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS16_0__SENDEVENT_B__0_OFFSET UNITYSDK_OFFSET(0x20A58650)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBallGameOptionsDialogPopWindowController___c__DisplayClass16_0_TypeDefinitionIndex = 94923;
+	inline static constexpr unsigned int UIBallGameOptionsDialogPopWindowController___c__DisplayClass16_0_TypeDefinitionIndex = 98969;
 
 	class UIBallGameOptionsDialogPopWindowController___c__DisplayClass16_0 : public ::System::Object
 	{
 	public:
-		::LPJMCCAHJBE* getbullet; // 0x10
+		::LOGIPBKBCIG* getbullet; // 0x10
 
 		::System::Void _ctor()
 		{

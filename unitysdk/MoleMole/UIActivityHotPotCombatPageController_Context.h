@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/IFFADNLENPN.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
+#include "unitysdk/OMHEOEFMCOJ.h"
 
-#define MOLEMOLE_UIACTIVITYHOTPOTCOMBATPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1899DB80)
+#define MOLEMOLE_UIACTIVITYHOTPOTCOMBATPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x147A4690)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityHotPotCombatPageController_Context_TypeDefinitionIndex = 41690;
+	inline static constexpr unsigned int UIActivityHotPotCombatPageController_Context_TypeDefinitionIndex = 84805;
 
 	class UIActivityHotPotCombatPageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Int32 DefaultChapter; // 0x28
-		::IFFADNLENPN PageType; // 0x2C
+		::OMHEOEFMCOJ PageType; // 0x28
+		::System::Int32 DefaultChapter; // 0x2C
 
 		::System::Void _ctor()
 		{

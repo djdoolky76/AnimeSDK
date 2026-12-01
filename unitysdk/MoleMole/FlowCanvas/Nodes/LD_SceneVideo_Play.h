@@ -5,12 +5,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_SCENEVIDEO_PLAY_INVOKE_OFFSET UNITYSDK_OFFSET(0x130D82F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LD_SCENEVIDEO_PLAY__CTOR_OFFSET UNITYSDK_OFFSET(0x130D8580)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_SCENEVIDEO_PLAY_INVOKE_OFFSET UNITYSDK_OFFSET(0x1C2E5220)
+#define MOLEMOLE_FLOWCANVAS_NODES_LD_SCENEVIDEO_PLAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1C2E54B0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LD_SceneVideo_Play_TypeDefinitionIndex = 49481;
+	inline static constexpr unsigned int LD_SceneVideo_Play_TypeDefinitionIndex = 72084;
 
 	class LD_SceneVideo_Play
 	{

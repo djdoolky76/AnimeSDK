@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_UIHACKERBLASTING3DMODELCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x175A89C0)
+#define MOLEMOLE_UIHACKERBLASTING3DMODELCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x187F0F80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHackerBlasting3DModelController_Context_TypeDefinitionIndex = 69025;
+	inline static constexpr unsigned int UIHackerBlasting3DModelController_Context_TypeDefinitionIndex = 45969;
 
 	class UIHackerBlasting3DModelController_Context : public ::MoleMole::UIControllerContextBase
 	{

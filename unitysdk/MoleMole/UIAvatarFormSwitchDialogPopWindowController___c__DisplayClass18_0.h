@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIAVATARFORMSWITCHDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__CLOSEANDCHANGEMODEL_B__0_OFFSET UNITYSDK_OFFSET(0x1A22B210)
-#define MOLEMOLE_UIAVATARFORMSWITCHDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A22B200)
+#define MOLEMOLE_UIAVATARFORMSWITCHDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__CLOSEANDCHANGEMODEL_B__0_OFFSET UNITYSDK_OFFSET(0x1BD6EF50)
+#define MOLEMOLE_UIAVATARFORMSWITCHDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS18_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1BD6EF40)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIAvatarFormSwitchDialogPopWindowController___c__DisplayClass18_0_TypeDefinitionIndex = 86348;
+	inline static constexpr unsigned int UIAvatarFormSwitchDialogPopWindowController___c__DisplayClass18_0_TypeDefinitionIndex = 44419;
 
 	class UIAvatarFormSwitchDialogPopWindowController___c__DisplayClass18_0 : public ::System::Object
 	{

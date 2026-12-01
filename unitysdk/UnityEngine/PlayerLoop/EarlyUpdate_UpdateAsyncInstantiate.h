@@ -4,7 +4,7 @@
 
 namespace UnityEngine::PlayerLoop
 {
-	inline static constexpr unsigned int EarlyUpdate_UpdateAsyncInstantiate_TypeDefinitionIndex = 5555;
+	inline static constexpr unsigned int EarlyUpdate_UpdateAsyncInstantiate_TypeDefinitionIndex = 5558;
 
 	struct alignas(4) EarlyUpdate_UpdateAsyncInstantiate
 	{

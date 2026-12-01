@@ -8,11 +8,11 @@ namespace MoleMole::MiniGame::TartarusHounds::View { class PlayerExtraSheetConfi
 namespace MoleMole::MiniGame::TartarusHounds::View { class PlayerSheetConfigData; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_VIEW_PLAYERSHEETCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1042AC60)
+#define MOLEMOLE_MINIGAME_TARTARUSHOUNDS_VIEW_PLAYERSHEETCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x11879F90)
 
 namespace MoleMole::MiniGame::TartarusHounds::View
 {
-	inline static constexpr unsigned int PLayerSheetConfig_TypeDefinitionIndex = 67775;
+	inline static constexpr unsigned int PLayerSheetConfig_TypeDefinitionIndex = 40786;
 
 	class PLayerSheetConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

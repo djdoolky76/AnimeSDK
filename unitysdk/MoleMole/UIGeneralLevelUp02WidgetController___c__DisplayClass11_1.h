@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_UIGENERALLEVELUP02WIDGETCONTROLLER___C__DISPLAYCLASS11_1__CTOR_OFFSET UNITYSDK_OFFSET(0x178450A0)
-#define MOLEMOLE_UIGENERALLEVELUP02WIDGETCONTROLLER___C__DISPLAYCLASS11_1__REFRESHLEVELTXTVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x178450B0)
-#define MOLEMOLE_UIGENERALLEVELUP02WIDGETCONTROLLER___C__DISPLAYCLASS11_1__REFRESHLEVELTXTVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x17845160)
+#define MOLEMOLE_UIGENERALLEVELUP02WIDGETCONTROLLER___C__DISPLAYCLASS11_1__CTOR_OFFSET UNITYSDK_OFFSET(0x170B03F0)
+#define MOLEMOLE_UIGENERALLEVELUP02WIDGETCONTROLLER___C__DISPLAYCLASS11_1__REFRESHLEVELTXTVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x170B0400)
+#define MOLEMOLE_UIGENERALLEVELUP02WIDGETCONTROLLER___C__DISPLAYCLASS11_1__REFRESHLEVELTXTVIEW_B__2_OFFSET UNITYSDK_OFFSET(0x170B04B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralLevelUp02WidgetController___c__DisplayClass11_1_TypeDefinitionIndex = 70196;
+	inline static constexpr unsigned int UIGeneralLevelUp02WidgetController___c__DisplayClass11_1_TypeDefinitionIndex = 89743;
 
 	template <typename T>
 	class UIGeneralLevelUp02WidgetController___c__DisplayClass11_1 : public ::System::Object
 	{
 	public:
 		::System::Object* CS___8__locals1; // 0x10
-		::System::Single timer; // 0x18
+		::System::Single remainExpRatio; // 0x18
 		::System::Single realExpProgressDuration; // 0x1C
-		::System::Single remainExpRatio; // 0x20
-		::System::Single prvExpRatio; // 0x24
+		::System::Single prvExpRatio; // 0x20
+		::System::Single timer; // 0x24
 
 		::System::Void _ctor()
 		{

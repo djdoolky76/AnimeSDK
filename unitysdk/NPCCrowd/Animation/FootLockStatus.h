@@ -3,15 +3,15 @@
 
 namespace NPCCrowd::Animation
 {
-	inline static constexpr unsigned int FootLockStatus_TypeDefinitionIndex = 65041;
+	inline static constexpr unsigned int FootLockStatus_TypeDefinitionIndex = 87964;
 
 	enum class FootLockStatus : ::System::Int32
 	{
-		RightToLeft = 5,
-		RightFoot = 2,
-		None = 0,
 		Both = 3,
-		LeftFoot = 1,
+		RightFoot = 2,
+		RightToLeft = 5,
 		LeftToRight = 4,
+		LeftFoot = 1,
+		None = 0,
 	};
 }

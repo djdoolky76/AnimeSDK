@@ -6,12 +6,12 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_URBANMAPMESHHEIGHTINFO_IKMDJAAJAEI_OFFSET UNITYSDK_OFFSET(0x18F76040)
-#define MOLEMOLE_URBANMAPMESHHEIGHTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x18F75FE0)
+#define MOLEMOLE_URBANMAPMESHHEIGHTINFO_GADJBKIOPJP_OFFSET UNITYSDK_OFFSET(0x12B76E00)
+#define MOLEMOLE_URBANMAPMESHHEIGHTINFO__CTOR_OFFSET UNITYSDK_OFFSET(0x12B76DA0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UrbanMapMeshHeightInfo_TypeDefinitionIndex = 75696;
+	inline static constexpr unsigned int UrbanMapMeshHeightInfo_TypeDefinitionIndex = 47508;
 
 	class UrbanMapMeshHeightInfo : public ::System::Object
 	{
@@ -27,9 +27,9 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_URBANMAPMESHHEIGHTINFO__CTOR_OFFSET))(this);
 		}
 
-		::System::Single IKMDJAAJAEI(::UnityEngine::Vector2 KFGFBJFHPDK, ::System::Boolean NPIFDFOMCNM)
+		::System::Single GADJBKIOPJP(::UnityEngine::Vector2 MNOIFJGABHG, ::System::Boolean FCFLKPKGPOP)
 		{
-			return ((::System::Single(*)(::PVOID, ::UnityEngine::Vector2, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_URBANMAPMESHHEIGHTINFO_IKMDJAAJAEI_OFFSET))(this, KFGFBJFHPDK, NPIFDFOMCNM);
+			return ((::System::Single(*)(::PVOID, ::UnityEngine::Vector2, ::System::Boolean))((::PBYTE)hIl2Cpp + MOLEMOLE_URBANMAPMESHHEIGHTINFO_GADJBKIOPJP_OFFSET))(this, MNOIFJGABHG, FCFLKPKGPOP);
 		}
 	};
 }

@@ -5,19 +5,19 @@
 namespace MoleMole { class UIHollowHollowLayerResultDialogContext; }
 namespace MoleMole { class UIMusicBattleResultPopWindowController; }
 
-#define MOLEMOLE_UIMUSICBATTLERESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18EB1AD0)
-#define MOLEMOLE_UIMUSICBATTLERESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS1_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x18EB1AE0)
-#define MOLEMOLE_UIMUSICBATTLERESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS1_0__ONUIOPEN_B__1_OFFSET UNITYSDK_OFFSET(0x18EB1CA0)
+#define MOLEMOLE_UIMUSICBATTLERESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS1_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1A5B4490)
+#define MOLEMOLE_UIMUSICBATTLERESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS1_0__ONUIOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x1A5B44A0)
+#define MOLEMOLE_UIMUSICBATTLERESULTPOPWINDOWCONTROLLER___C__DISPLAYCLASS1_0__ONUIOPEN_B__1_OFFSET UNITYSDK_OFFSET(0x1A5B4660)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMusicBattleResultPopWindowController___c__DisplayClass1_0_TypeDefinitionIndex = 75391;
+	inline static constexpr unsigned int UIMusicBattleResultPopWindowController___c__DisplayClass1_0_TypeDefinitionIndex = 69294;
 
 	class UIMusicBattleResultPopWindowController___c__DisplayClass1_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIMusicBattleResultPopWindowController* __4__this; // 0x10
-		::MoleMole::UIHollowHollowLayerResultDialogContext* context; // 0x18
+		::MoleMole::UIHollowHollowLayerResultDialogContext* context; // 0x10
+		::MoleMole::UIMusicBattleResultPopWindowController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

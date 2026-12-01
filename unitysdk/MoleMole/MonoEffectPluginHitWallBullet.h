@@ -6,11 +6,11 @@ namespace MoleMole::Battle { class BulletHoleConfigObject; }
 namespace MoleMole::Config { class HitWallCameraShakeConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINHITWALLBULLET__CTOR_OFFSET UNITYSDK_OFFSET(0x10D39BA0)
+#define MOLEMOLE_MONOEFFECTPLUGINHITWALLBULLET__CTOR_OFFSET UNITYSDK_OFFSET(0x12AB7D50)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginHitWallBullet_TypeDefinitionIndex = 68946;
+	inline static constexpr unsigned int MonoEffectPluginHitWallBullet_TypeDefinitionIndex = 72655;
 
 	class MonoEffectPluginHitWallBullet : public ::MoleMole::MonoEffectSerializedPluginBase
 	{

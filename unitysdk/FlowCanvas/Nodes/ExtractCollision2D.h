@@ -6,12 +6,12 @@
 namespace UnityEngine { class Collision2D; }
 namespace UnityEngine { class GameObject; }
 
-#define FLOWCANVAS_NODES_EXTRACTCOLLISION2D_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EDC3E70)
-#define FLOWCANVAS_NODES_EXTRACTCOLLISION2D__CTOR_OFFSET UNITYSDK_OFFSET(0x1EDC3FC0)
+#define FLOWCANVAS_NODES_EXTRACTCOLLISION2D_INVOKE_OFFSET UNITYSDK_OFFSET(0x204F0C70)
+#define FLOWCANVAS_NODES_EXTRACTCOLLISION2D__CTOR_OFFSET UNITYSDK_OFFSET(0x204F0DC0)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ExtractCollision2D_TypeDefinitionIndex = 29371;
+	inline static constexpr unsigned int ExtractCollision2D_TypeDefinitionIndex = 30545;
 
 	class ExtractCollision2D
 	{

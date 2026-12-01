@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AgeGateFlowType_TypeDefinitionIndex = 18818;
+	inline static constexpr unsigned int AgeGateFlowType_TypeDefinitionIndex = 19390;
 
 	enum class AgeGateFlowType : ::System::Int32
 	{
@@ -11,5 +11,6 @@ namespace MiHoYo::SDK
 		REGISTER = 1,
 		LOGIN = 2,
 		PAYMENT = 3,
+		ASSURANCE = 4,
 	};
 }

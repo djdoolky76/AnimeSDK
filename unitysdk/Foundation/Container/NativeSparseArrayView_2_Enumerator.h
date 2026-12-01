@@ -6,7 +6,7 @@
 
 namespace Foundation::Container
 {
-	inline static constexpr unsigned int NativeSparseArrayView_2_Enumerator_TypeDefinitionIndex = 9056;
+	inline static constexpr unsigned int NativeSparseArrayView_2_Enumerator_TypeDefinitionIndex = 8930;
 
 	template <typename T1, typename T2>
 	struct alignas(8) NativeSparseArrayView_2_Enumerator

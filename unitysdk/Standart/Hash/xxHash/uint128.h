@@ -4,7 +4,7 @@
 
 namespace Standart::Hash::xxHash
 {
-	inline static constexpr unsigned int uint128_TypeDefinitionIndex = 8059;
+	inline static constexpr unsigned int uint128_TypeDefinitionIndex = 8514;
 
 	struct alignas(4) uint128
 	{

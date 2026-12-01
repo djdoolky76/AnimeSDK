@@ -7,7 +7,7 @@ namespace System::Linq::Expressions { template <typename T> class Expression_1; 
 
 namespace SQLite
 {
-	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass67_0_1_TypeDefinitionIndex = 37119;
+	inline static constexpr unsigned int SQLiteAsyncConnection___c__DisplayClass67_0_1_TypeDefinitionIndex = 38037;
 
 	template <typename T>
 	class SQLiteAsyncConnection___c__DisplayClass67_0_1 : public ::System::Object

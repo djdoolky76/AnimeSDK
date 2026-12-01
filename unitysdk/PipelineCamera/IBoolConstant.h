@@ -3,7 +3,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int IBoolConstant_TypeDefinitionIndex = 36360;
+	inline static constexpr unsigned int IBoolConstant_TypeDefinitionIndex = 37278;
 
 	class IBoolConstant
 	{

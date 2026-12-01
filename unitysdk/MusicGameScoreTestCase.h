@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MUSICGAMESCORETESTCASE_TEST_OFFSET UNITYSDK_OFFSET(0x13B4BB10)
-#define MUSICGAMESCORETESTCASE__CTOR_OFFSET UNITYSDK_OFFSET(0x13B4BC10)
+#define MUSICGAMESCORETESTCASE_TEST_OFFSET UNITYSDK_OFFSET(0x140AE860)
+#define MUSICGAMESCORETESTCASE__CTOR_OFFSET UNITYSDK_OFFSET(0x140AE960)
 
-inline static constexpr unsigned int MusicGameScoreTestCase_TypeDefinitionIndex = 38420;
+inline static constexpr unsigned int MusicGameScoreTestCase_TypeDefinitionIndex = 78088;
 
 class MusicGameScoreTestCase : public ::UnityEngine::MonoBehaviour
 {

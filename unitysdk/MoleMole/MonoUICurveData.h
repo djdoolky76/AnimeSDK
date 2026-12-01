@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOLEMOLE_MONOUICURVEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1A70F700)
+#define MOLEMOLE_MONOUICURVEDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1347B2E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoUICurveData_TypeDefinitionIndex = 75617;
+	inline static constexpr unsigned int MonoUICurveData_TypeDefinitionIndex = 56463;
 
 	class MonoUICurveData : public ::System::Object
 	{

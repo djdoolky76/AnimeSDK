@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_SERVERCODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E069350)
+#define MIHOYO_SDK_SERVERCODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F2FF8F0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ServerCode_TypeDefinitionIndex = 18825;
+	inline static constexpr unsigned int ServerCode_TypeDefinitionIndex = 19399;
 
 	class ServerCode : public ::System::Object
 	{
@@ -30,8 +30,6 @@ namespace MiHoYo::SDK
 		// static const ::System::Int32 PAY_NOT_ELIGIBLE_PURCHASE = 0x8D; // 0x0
 		// static const ::System::Int32 ACTION_TICKET_INVALID = -0x114; // 0x0
 		// static const ::System::Int32 PAY_ACCOUNT_ERROR = 0x73; // 0x0
-		// static const ::System::Int32 GOOGLE_PC_TOKEN_ERROR = 0x8A; // 0x0
-		// static const ::System::Int32 PGOOGLE_PC_API_ERROR = 0x8B; // 0x0
 		// static const ::System::Int32 CN_PAY_ORDER_OVERDUE = 0xBBA; // 0x0
 		// static const ::System::Int32 CN_PAY_ORDER_CLOSE = 0xBBB; // 0x0
 		// static const ::System::Int32 CN_PAY_ORDER_FINISH = 0xBBC; // 0x0
@@ -39,7 +37,6 @@ namespace MiHoYo::SDK
 		// static const ::System::Int32 LOGIN_AGE_GATE_REGISTER_RESTRICTED_CHALLENGE = -0x2BF; // 0x0
 		// static const ::System::Int32 RISK_EC_BEGIN = 0x12C; // 0x0
 		// static const ::System::Int32 RISK_EC_BLOCKED = 0x12C; // 0x0
-		// static const ::System::Int32 RISK_EC_BLOCKED_BY_GOOGLEPC = 0x12D; // 0x0
 		// static const ::System::Int32 RISK_EC_END = 0x18F; // 0x0
 		// static const ::System::Int32 ACCOUNT_PLAT_INVALID_PARAMS = -0xBB9; // 0x0
 		// static const ::System::Int32 ACCOUNT_PLAT_ACTION_TICKET_INVALID = -0xBBB; // 0x0
@@ -65,10 +62,14 @@ namespace MiHoYo::SDK
 		// static const ::System::Int32 INVALID_AGE_GATE_EMAIL = -0x106D; // 0x0
 		// static const ::System::Int32 AGE_GATE_INVALID_PAYLOAD = -0x1071; // 0x0
 		// static const ::System::Int32 AGE_GATE_BR_CHALLENGE = -0x1081; // 0x0
+		// static const ::System::Int32 AGE_GATE_LOGIN_NEED_BIRTHDAY = -0x1083; // 0x0
+		// static const ::System::Int32 AGE_GATE_LOGIN_GAME_PERMISSION_DENIED = -0x1084; // 0x0
 		// static const ::System::Int32 AGE_GATE_TEEN_WITHOUT_VPC = 0x94; // 0x0
 		// static const ::System::Int32 AGE_GATE_NEED_PERMISSION = 0x95; // 0x0
 		// static const ::System::Int32 AGE_GATE_MINOR_WITHOUT_VPC = 0x96; // 0x0
 		// static const ::System::Int32 AGE_GATE_INVALID_GAME_TOKEN = 0x73; // 0x0
+		// static const ::System::Int32 AGE_GATE_BR_ADULT_NEED_AGE_ASSURANCE = 0x99; // 0x0
+		// static const ::System::Int32 AGE_GATE_BR_PAYMENT_FORBIDDEN = 0x9A; // 0x0
 		// static const ::System::Int32 UGC_TOKEN_INVALID = -0xF43F1; // 0x0
 		// static const ::System::Int32 UGC_TOKEN_EXPIRED = -0xF43F2; // 0x0
 		// static const ::System::Int32 ACTION_TICKET_EXPIRED = -0xBBB; // 0x0

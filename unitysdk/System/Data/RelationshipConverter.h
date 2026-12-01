@@ -7,13 +7,13 @@ namespace System { class Type; }
 namespace System::ComponentModel { class ITypeDescriptorContext; }
 namespace System::Globalization { class CultureInfo; }
 
-#define SYSTEM_DATA_RELATIONSHIPCONVERTER_CANCONVERTTO_OFFSET UNITYSDK_OFFSET(0x1EE1CFD0)
-#define SYSTEM_DATA_RELATIONSHIPCONVERTER_CONVERTTO_OFFSET UNITYSDK_OFFSET(0x1EE1D040)
-#define SYSTEM_DATA_RELATIONSHIPCONVERTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1EE1CFC0)
+#define SYSTEM_DATA_RELATIONSHIPCONVERTER_CANCONVERTTO_OFFSET UNITYSDK_OFFSET(0x2054F610)
+#define SYSTEM_DATA_RELATIONSHIPCONVERTER_CONVERTTO_OFFSET UNITYSDK_OFFSET(0x2054F680)
+#define SYSTEM_DATA_RELATIONSHIPCONVERTER__CTOR_OFFSET UNITYSDK_OFFSET(0x2054F600)
 
 namespace System::Data
 {
-	inline static constexpr unsigned int RelationshipConverter_TypeDefinitionIndex = 37333;
+	inline static constexpr unsigned int RelationshipConverter_TypeDefinitionIndex = 38251;
 
 	class RelationshipConverter : public ::System::ComponentModel::ExpandableObjectConverter
 	{

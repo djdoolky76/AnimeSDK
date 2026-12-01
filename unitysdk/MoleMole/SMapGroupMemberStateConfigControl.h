@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SMapGroupMemberStateConfigControl_TypeDefinitionIndex = 65747;
+	inline static constexpr unsigned int SMapGroupMemberStateConfigControl_TypeDefinitionIndex = 56442;
 
 	struct alignas(8) SMapGroupMemberStateConfigControl
 	{

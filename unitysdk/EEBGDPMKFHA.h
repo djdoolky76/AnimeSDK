@@ -1,0 +1,70 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/NDBGKBBPBHK.h"
+#include "unitysdk/POHFHEDEPIP.h"
+
+namespace UnityEngine { class RectTransform; }
+template <typename T> class GANPOKIFOBM_1;
+
+#define EEBGDPMKFHA_AMGLACOFBCK_OFFSET UNITYSDK_OFFSET(0x1569DFB0)
+#define EEBGDPMKFHA_BDIPNCMOGFN_OFFSET UNITYSDK_OFFSET(0x1569E060)
+#define EEBGDPMKFHA_CBNHNCLIKDE_OFFSET UNITYSDK_OFFSET(0x1569E1D0)
+#define EEBGDPMKFHA_CKDDDAJDOOD_OFFSET UNITYSDK_OFFSET(0x1569E0F0)
+#define EEBGDPMKFHA_DJHMJLLENBP_OFFSET UNITYSDK_OFFSET(0x1569DFC0)
+#define EEBGDPMKFHA_HEAAFAIJPCM_OFFSET UNITYSDK_OFFSET(0x1569E230)
+#define EEBGDPMKFHA_INFFDFMCNFC_OFFSET UNITYSDK_OFFSET(0x1569E1C0)
+#define EEBGDPMKFHA_KOGINABEBLF_OFFSET UNITYSDK_OFFSET(0x1569E100)
+#define EEBGDPMKFHA__CTOR_OFFSET UNITYSDK_OFFSET(0x1569E1E0)
+
+inline static constexpr unsigned int EEBGDPMKFHA_TypeDefinitionIndex = 68720;
+
+class EEBGDPMKFHA
+{
+public:
+	::GANPOKIFOBM_1<::POHFHEDEPIP>* HPCDBAFOKGA; // 0x230
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EEBGDPMKFHA__CTOR_OFFSET))(this);
+	}
+
+	::System::Boolean AMGLACOFBCK()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EEBGDPMKFHA_AMGLACOFBCK_OFFSET))(this);
+	}
+
+	::System::Boolean DJHMJLLENBP()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + EEBGDPMKFHA_DJHMJLLENBP_OFFSET))(this);
+	}
+
+	::UnityEngine::RectTransform* BDIPNCMOGFN()
+	{
+		return ((::UnityEngine::RectTransform*(*)(::PVOID))((::PBYTE)hIl2Cpp + EEBGDPMKFHA_BDIPNCMOGFN_OFFSET))(this);
+	}
+
+	::System::Single CKDDDAJDOOD()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + EEBGDPMKFHA_CKDDDAJDOOD_OFFSET))(this);
+	}
+
+	::GANPOKIFOBM_1<::POHFHEDEPIP>* KOGINABEBLF()
+	{
+		return ((::GANPOKIFOBM_1<::POHFHEDEPIP>*(*)(::PVOID))((::PBYTE)hIl2Cpp + EEBGDPMKFHA_KOGINABEBLF_OFFSET))(this);
+	}
+
+	::NDBGKBBPBHK INFFDFMCNFC()
+	{
+		return ((::NDBGKBBPBHK(*)(::PVOID))((::PBYTE)hIl2Cpp + EEBGDPMKFHA_INFFDFMCNFC_OFFSET))(this);
+	}
+
+	::System::Single CBNHNCLIKDE()
+	{
+		return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + EEBGDPMKFHA_CBNHNCLIKDE_OFFSET))(this);
+	}
+
+	::POHFHEDEPIP HEAAFAIJPCM()
+	{
+		return ((::POHFHEDEPIP(*)(::PVOID))((::PBYTE)hIl2Cpp + EEBGDPMKFHA_HEAAFAIJPCM_OFFSET))(this);
+	}
+};

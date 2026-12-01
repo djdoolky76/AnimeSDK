@@ -9,7 +9,7 @@ namespace System::Reflection { class MemberInfo; }
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int ParamDef_TypeDefinitionIndex = 29903;
+	inline static constexpr unsigned int ParamDef_TypeDefinitionIndex = 30546;
 
 	struct alignas(8) ParamDef
 	{

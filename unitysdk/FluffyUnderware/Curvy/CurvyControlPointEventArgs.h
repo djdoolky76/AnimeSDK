@@ -8,11 +8,11 @@ namespace FluffyUnderware::Curvy { class CurvySplineSegment; }
 namespace System { class Object; }
 namespace UnityEngine { class MonoBehaviour; }
 
-#define FLUFFYUNDERWARE_CURVY_CURVYCONTROLPOINTEVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x1FBB0420)
+#define FLUFFYUNDERWARE_CURVY_CURVYCONTROLPOINTEVENTARGS__CTOR_OFFSET UNITYSDK_OFFSET(0x21301B20)
 
 namespace FluffyUnderware::Curvy
 {
-	inline static constexpr unsigned int CurvyControlPointEventArgs_TypeDefinitionIndex = 37710;
+	inline static constexpr unsigned int CurvyControlPointEventArgs_TypeDefinitionIndex = 38625;
 
 	class CurvyControlPointEventArgs : public ::FluffyUnderware::Curvy::CurvySplineEventArgs
 	{

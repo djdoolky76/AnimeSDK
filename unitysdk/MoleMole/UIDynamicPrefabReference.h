@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIDYNAMICPREFABREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1757FC70)
+#define MOLEMOLE_UIDYNAMICPREFABREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x187BFC80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDynamicPrefabReference_TypeDefinitionIndex = 39900;
+	inline static constexpr unsigned int UIDynamicPrefabReference_TypeDefinitionIndex = 79216;
 
 	class UIDynamicPrefabReference : public ::UnityEngine::MonoBehaviour
 	{

@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/GJPMJCFPNMI.h"
+#include "unitysdk/OFMIFDEOMKJ.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
@@ -12,21 +12,21 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class LineRenderer; }
 namespace UnityEngine { class Material; }
 
-#define MINIUIGAMECURVESRENDERER_CHANGEMOVEDIRECTION_OFFSET UNITYSDK_OFFSET(0x131B4020)
-#define MINIUIGAMECURVESRENDERER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x131B37C0)
-#define MINIUIGAMECURVESRENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x131B2AF0)
-#define MINIUIGAMECURVESRENDERER_SETUPCURVEMATERIALS_OFFSET UNITYSDK_OFFSET(0x131B2B40)
-#define MINIUIGAMECURVESRENDERER_UPDATE_OFFSET UNITYSDK_OFFSET(0x131B3910)
-#define MINIUIGAMECURVESRENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x131B4270)
+#define MINIUIGAMECURVESRENDERER_CHANGEMOVEDIRECTION_OFFSET UNITYSDK_OFFSET(0x144F1F80)
+#define MINIUIGAMECURVESRENDERER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x144F1720)
+#define MINIUIGAMECURVESRENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x144F0A50)
+#define MINIUIGAMECURVESRENDERER_SETUPCURVEMATERIALS_OFFSET UNITYSDK_OFFSET(0x144F0AA0)
+#define MINIUIGAMECURVESRENDERER_UPDATE_OFFSET UNITYSDK_OFFSET(0x144F1870)
+#define MINIUIGAMECURVESRENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x144F21D0)
 
-inline static constexpr unsigned int MiniUIGameCurvesRenderer_TypeDefinitionIndex = 90852;
+inline static constexpr unsigned int MiniUIGameCurvesRenderer_TypeDefinitionIndex = 46886;
 
 class MiniUIGameCurvesRenderer : public ::UnityEngine::MonoBehaviour
 {
 public:
 	::UnityEngine::LineRenderer* lr; // 0x18
 	::UnityEngine::GameObject* point; // 0x20
-	::GJPMJCFPNMI uiType; // 0x28
+	::OFMIFDEOMKJ uiType; // 0x28
 	::System::Byte _padding0[0x4];
 	::UnityEngine::Material* curvyMat; // 0x30
 	::System::Single overallAlpha; // 0x38

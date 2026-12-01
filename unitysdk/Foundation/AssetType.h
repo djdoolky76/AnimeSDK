@@ -3,12 +3,12 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int AssetType_TypeDefinitionIndex = 8676;
+	inline static constexpr unsigned int AssetType_TypeDefinitionIndex = 8101;
 
 	enum class AssetType : ::System::Int32
 	{
-		UI = 1,
-		Effect = 2,
 		Default = 0,
+		Effect = 2,
+		UI = 1,
 	};
 }

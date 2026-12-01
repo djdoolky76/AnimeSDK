@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LKLIMEKJOBP.h"
+
+class FLIAIFKGEGI;
+class KFHEPOEHEJC;
+class MMBBJPKNCOJ;
+
+#define IDADPCFNOFE_DJMPFDMLMIA_OFFSET UNITYSDK_OFFSET(0x18A28F60)
+#define IDADPCFNOFE_ICIGKKOPOGM_OFFSET UNITYSDK_OFFSET(0x18A28F00)
+#define IDADPCFNOFE__CTOR_OFFSET UNITYSDK_OFFSET(0x18A28F50)
+
+inline static constexpr unsigned int IDADPCFNOFE_TypeDefinitionIndex = 73067;
+
+class IDADPCFNOFE : public ::LKLIMEKJOBP
+{
+public:
+	::KFHEPOEHEJC* PPPDDBIBGMO; // 0x20
+	::MMBBJPKNCOJ* CKBOMHMGDEE; // 0x28
+	::FLIAIFKGEGI* OGAAOBDNDMA; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IDADPCFNOFE__CTOR_OFFSET))(this);
+	}
+
+	::System::Void ICIGKKOPOGM(::MMBBJPKNCOJ* JFOCNGJBBPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + IDADPCFNOFE_ICIGKKOPOGM_OFFSET))(this, JFOCNGJBBPF);
+	}
+
+	::System::Void DJMPFDMLMIA(::MMBBJPKNCOJ* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::MMBBJPKNCOJ*))((::PBYTE)hIl2Cpp + IDADPCFNOFE_DJMPFDMLMIA_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

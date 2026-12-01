@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_TIMELINE_COMIC_MAININFOPLAYABLEASSET_DIALOGUETEXTSTRUCT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD8FA80)
+#define UNITYENGINE_TIMELINE_COMIC_MAININFOPLAYABLEASSET_DIALOGUETEXTSTRUCT__CTOR_OFFSET UNITYSDK_OFFSET(0x214D7DD0)
 
 namespace UnityEngine::Timeline::Comic
 {
-	inline static constexpr unsigned int MainInfoPlayableAsset_DialogueTextStruct_TypeDefinitionIndex = 32549;
+	inline static constexpr unsigned int MainInfoPlayableAsset_DialogueTextStruct_TypeDefinitionIndex = 33457;
 
 	class MainInfoPlayableAsset_DialogueTextStruct : public ::System::Object
 	{

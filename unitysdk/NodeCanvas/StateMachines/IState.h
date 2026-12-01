@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::StateMachines
 {
-	inline static constexpr unsigned int IState_TypeDefinitionIndex = 29787;
+	inline static constexpr unsigned int IState_TypeDefinitionIndex = 30178;
 
 	class IState
 	{

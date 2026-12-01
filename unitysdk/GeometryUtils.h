@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define GEOMETRYUTILS_SEGMENTSEGMENTCPA_OFFSET UNITYSDK_OFFSET(0x146D6DB0)
-#define GEOMETRYUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x146D70F0)
+#define GEOMETRYUTILS_SEGMENTSEGMENTCPA_OFFSET UNITYSDK_OFFSET(0x1A3E1910)
+#define GEOMETRYUTILS__CTOR_OFFSET UNITYSDK_OFFSET(0x1A3E1C50)
 
-inline static constexpr unsigned int GeometryUtils_TypeDefinitionIndex = 48471;
+inline static constexpr unsigned int GeometryUtils_TypeDefinitionIndex = 59519;
 
 class GeometryUtils : public ::System::Object
 {

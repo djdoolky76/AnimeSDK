@@ -20,12 +20,12 @@ namespace MiHoYo::SDK { class WebViewRenderMethodBoxConfig; }
 namespace MiHoYo::SDK { class WebViewReportBoxConfig; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_BOXMODEL_CHECKDIVISORENABLE_OFFSET UNITYSDK_OFFSET(0x1D4E3560)
-#define MIHOYO_SDK_BOXMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4DF400)
+#define MIHOYO_SDK_BOXMODEL_CHECKDIVISORENABLE_OFFSET UNITYSDK_OFFSET(0x1EAEE650)
+#define MIHOYO_SDK_BOXMODEL__CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEA1E0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int BoxModel_TypeDefinitionIndex = 19185;
+	inline static constexpr unsigned int BoxModel_TypeDefinitionIndex = 19757;
 
 	class BoxModel : public ::System::Object
 	{
@@ -55,33 +55,36 @@ namespace MiHoYo::SDK
 		::MiHoYo::SDK::WebViewAPMBoxConfig* webview_apm_config; // 0x80
 		::MiHoYo::SDK::WebViewReportBoxConfig* webview_report_config; // 0x88
 		::System::Int32 list_goods_work_mode; // 0x90
-		::System::Int32 kibana_ps_log_method; // 0x94
-		::MiHoYo::SDK::WebViewRenderMethodBoxConfig* webview_rendermethod_config; // 0x98
-		::System::String* webview_async_init; // 0xA0
-		::System::Boolean enable_webview_joypad; // 0xA8
-		::System::Byte _padding3[0x7];
-		::MiHoYo::SDK::LoginFlowNotificationBoxConfig* login_flow_notification; // 0xB0
-		::System::Boolean enable_register_autologin; // 0xB8
-		::System::Boolean enable_logout_ann_redpoint; // 0xB9
-		::System::Byte _padding4[0x6];
-		::MiHoYo::SDK::LoginRecordBoxConfig* login_record_config; // 0xC0
-		::System::Int32 launch_user_agreement_timeout; // 0xC8
-		::System::Int32 console_collectionsid_timeout; // 0xCC
-		::System::String* block_unsupported_region; // 0xD0
-		::System::Int32 apm_ftc_switch_type; // 0xD8
-		::System::Boolean webview_module_fallback; // 0xDC
-		::System::Boolean enable_spint_prodqa_realname; // 0xDD
-		::System::Boolean webview_enable_delegate_esc; // 0xDE
-		::System::Byte _padding5[0x1];
-		::MiHoYo::SDK::PS4BindMobileConfig* ps4_bind_mobile_config; // 0xE0
-		::System::Boolean domain_region_enable; // 0xE8
-		::System::Byte _padding6[0x7];
-		::MiHoYo::SDK::NoticeNativeTaskConfig* notice_native_task_config; // 0xF0
-		::MiHoYo::SDK::ProtocolNativeTaskConfig* protocol_native_task_config; // 0xF8
-		::System::Boolean enable_separate_render_method; // 0x100
+		::System::Int32 google_product_info_retry_count; // 0x94
+		::System::Int32 kibana_ps_log_method; // 0x98
+		::System::Byte _padding3[0x4];
+		::MiHoYo::SDK::WebViewRenderMethodBoxConfig* webview_rendermethod_config; // 0xA0
+		::System::String* webview_async_init; // 0xA8
+		::System::Boolean enable_webview_joypad; // 0xB0
+		::System::Byte _padding4[0x7];
+		::MiHoYo::SDK::LoginFlowNotificationBoxConfig* login_flow_notification; // 0xB8
+		::System::Boolean enable_register_autologin; // 0xC0
+		::System::Boolean enable_logout_ann_redpoint; // 0xC1
+		::System::Byte _padding5[0x6];
+		::MiHoYo::SDK::LoginRecordBoxConfig* login_record_config; // 0xC8
+		::System::Int32 launch_user_agreement_timeout; // 0xD0
+		::System::Int32 console_collectionsid_timeout; // 0xD4
+		::System::String* block_unsupported_region; // 0xD8
+		::System::Int32 apm_ftc_switch_type; // 0xE0
+		::System::Boolean webview_module_fallback; // 0xE4
+		::System::Boolean enable_spint_prodqa_realname; // 0xE5
+		::System::Boolean webview_enable_delegate_esc; // 0xE6
+		::System::Byte _padding6[0x1];
+		::MiHoYo::SDK::PS4BindMobileConfig* ps4_bind_mobile_config; // 0xE8
+		::System::Boolean domain_region_enable; // 0xF0
 		::System::Byte _padding7[0x7];
-		::System::String* vox_asr_config; // 0x108
-		::System::Boolean disable_device_limit; // 0x110
+		::MiHoYo::SDK::NoticeNativeTaskConfig* notice_native_task_config; // 0xF8
+		::MiHoYo::SDK::ProtocolNativeTaskConfig* protocol_native_task_config; // 0x100
+		::System::Boolean enable_separate_render_method; // 0x108
+		::System::Byte _padding8[0x7];
+		::System::String* vox_asr_config; // 0x110
+		::System::String* translate_config; // 0x118
+		::System::Boolean disable_device_limit; // 0x120
 
 		::System::Void _ctor(::MiHoYo::SDK::JSONNode* json)
 		{

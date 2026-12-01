@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ParticleBaseDataType.h"
 
-#define PARTICLEVECTOR4DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1E358580)
+#define PARTICLEVECTOR4DATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1F75AD30)
 
-inline static constexpr unsigned int ParticleVector4Data_TypeDefinitionIndex = 26305;
+inline static constexpr unsigned int ParticleVector4Data_TypeDefinitionIndex = 27013;
 
 class ParticleVector4Data : public ::ParticleBaseDataType
 {

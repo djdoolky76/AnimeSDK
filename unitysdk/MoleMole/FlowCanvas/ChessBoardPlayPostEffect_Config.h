@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessBoardPlayPostEffect_Config_TypeDefinitionIndex = 46927;
+	inline static constexpr unsigned int ChessBoardPlayPostEffect_Config_TypeDefinitionIndex = 63691;
 
 	struct alignas(8) ChessBoardPlayPostEffect_Config
 	{

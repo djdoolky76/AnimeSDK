@@ -5,12 +5,12 @@
 namespace MoleMole { class UIGeneralLoginTipsContextV2; }
 namespace MoleMole { class UIGeneralTipsWidgetController; }
 
-#define MOLEMOLE_UIGENERALLOGINTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18045A90)
-#define MOLEMOLE_UIGENERALLOGINTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS17_0__SHOWTIPS_B__0_OFFSET UNITYSDK_OFFSET(0x18045AA0)
+#define MOLEMOLE_UIGENERALLOGINTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS17_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1AA30C70)
+#define MOLEMOLE_UIGENERALLOGINTIPSDIALOGPOPWINDOWCONTROLLER___C__DISPLAYCLASS17_0__SHOWTIPS_B__0_OFFSET UNITYSDK_OFFSET(0x1AA30C80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralLoginTipsDialogPopWindowController___c__DisplayClass17_0_TypeDefinitionIndex = 48744;
+	inline static constexpr unsigned int UIGeneralLoginTipsDialogPopWindowController___c__DisplayClass17_0_TypeDefinitionIndex = 55509;
 
 	class UIGeneralLoginTipsDialogPopWindowController___c__DisplayClass17_0 : public ::System::Object
 	{

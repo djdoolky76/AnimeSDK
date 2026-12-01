@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HMPPOPMFAEI.h"
+#include "unitysdk/BDNJNFBGGJE.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define MOLEMOLE_NOTETYPECOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x139FD8F0)
+#define MOLEMOLE_NOTETYPECOLOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1726D320)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int NoteTypeColor_TypeDefinitionIndex = 89451;
+	inline static constexpr unsigned int NoteTypeColor_TypeDefinitionIndex = 92523;
 
 	class NoteTypeColor : public ::System::Object
 	{
 	public:
-		::HMPPOPMFAEI Type; // 0x10
+		::BDNJNFBGGJE Type; // 0x10
 		::UnityEngine::Color Color; // 0x14
 
 		::System::Void _ctor()

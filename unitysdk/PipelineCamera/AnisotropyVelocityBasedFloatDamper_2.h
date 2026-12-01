@@ -6,7 +6,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int AnisotropyVelocityBasedFloatDamper_2_TypeDefinitionIndex = 36327;
+	inline static constexpr unsigned int AnisotropyVelocityBasedFloatDamper_2_TypeDefinitionIndex = 37245;
 
 	template <typename T1, typename T2>
 	struct alignas(8) AnisotropyVelocityBasedFloatDamper_2

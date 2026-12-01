@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Net::Http::Headers { class NameValueHeaderValue; }
 
-#define SYSTEM_NET_HTTP_HEADERS_COLLECTIONEXTENSIONS_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1EADF260)
+#define SYSTEM_NET_HTTP_HEADERS_COLLECTIONEXTENSIONS_SETVALUE_OFFSET UNITYSDK_OFFSET(0x201E1B70)
 
 namespace System::Net::Http::Headers
 {
-	inline static constexpr unsigned int CollectionExtensions_TypeDefinitionIndex = 26068;
+	inline static constexpr unsigned int CollectionExtensions_TypeDefinitionIndex = 26894;
 
 	class CollectionExtensions : public ::System::Object
 	{

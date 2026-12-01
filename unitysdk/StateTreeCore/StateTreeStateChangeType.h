@@ -3,7 +3,7 @@
 
 namespace StateTreeCore
 {
-	inline static constexpr unsigned int StateTreeStateChangeType_TypeDefinitionIndex = 30976;
+	inline static constexpr unsigned int StateTreeStateChangeType_TypeDefinitionIndex = 31872;
 
 	enum class StateTreeStateChangeType : ::System::Byte
 	{

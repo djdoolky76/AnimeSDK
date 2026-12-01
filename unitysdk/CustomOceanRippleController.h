@@ -4,33 +4,33 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define CUSTOMOCEANRIPPLECONTROLLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1831AC30)
-#define CUSTOMOCEANRIPPLECONTROLLER_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1831B130)
-#define CUSTOMOCEANRIPPLECONTROLLER_PUSHRIPPLEPARAMS_OFFSET UNITYSDK_OFFSET(0x1831AE60)
-#define CUSTOMOCEANRIPPLECONTROLLER_SANITIZERIPPLEPARAMS_OFFSET UNITYSDK_OFFSET(0x1831AD70)
-#define CUSTOMOCEANRIPPLECONTROLLER_SETRIPPLEDATA_OFFSET UNITYSDK_OFFSET(0x1831B4E0)
-#define CUSTOMOCEANRIPPLECONTROLLER_SETRIPPLEENABLED_OFFSET UNITYSDK_OFFSET(0x1831B690)
-#define CUSTOMOCEANRIPPLECONTROLLER_TRIGGERRIPPLE_OFFSET UNITYSDK_OFFSET(0x1831B3A0)
-#define CUSTOMOCEANRIPPLECONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1831B240)
-#define CUSTOMOCEANRIPPLECONTROLLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1831B770)
-#define CUSTOMOCEANRIPPLECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1831B710)
+#define CUSTOMOCEANRIPPLECONTROLLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x17BF05C0)
+#define CUSTOMOCEANRIPPLECONTROLLER_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x17BF0AC0)
+#define CUSTOMOCEANRIPPLECONTROLLER_PUSHRIPPLEPARAMS_OFFSET UNITYSDK_OFFSET(0x17BF07F0)
+#define CUSTOMOCEANRIPPLECONTROLLER_SANITIZERIPPLEPARAMS_OFFSET UNITYSDK_OFFSET(0x17BF0700)
+#define CUSTOMOCEANRIPPLECONTROLLER_SETRIPPLEDATA_OFFSET UNITYSDK_OFFSET(0x17BF0E70)
+#define CUSTOMOCEANRIPPLECONTROLLER_SETRIPPLEENABLED_OFFSET UNITYSDK_OFFSET(0x17BF1020)
+#define CUSTOMOCEANRIPPLECONTROLLER_TRIGGERRIPPLE_OFFSET UNITYSDK_OFFSET(0x17BF0D30)
+#define CUSTOMOCEANRIPPLECONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0x17BF0BD0)
+#define CUSTOMOCEANRIPPLECONTROLLER__CCTOR_OFFSET UNITYSDK_OFFSET(0x17BF1100)
+#define CUSTOMOCEANRIPPLECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x17BF10A0)
 
-inline static constexpr unsigned int CustomOceanRippleController_TypeDefinitionIndex = 79251;
+inline static constexpr unsigned int CustomOceanRippleController_TypeDefinitionIndex = 73101;
 
 class CustomOceanRippleController : public ::UnityEngine::MonoBehaviour
 {
 public:
-	static ::System::Int32* StaticGet_CustomSingleRippleParams2ID()
+	static ::System::Int32* StaticGet_CustomSingleRippleParams1ID()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(CustomOceanRippleController_TypeDefinitionIndex)->GetStaticField(0x136F0);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(CustomOceanRippleController_TypeDefinitionIndex)->GetStaticField(0x13A00);
 	}
 	static ::System::Int32* StaticGet_CustomSingleRippleParams0ID()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(CustomOceanRippleController_TypeDefinitionIndex)->GetStaticField(0x136F4);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(CustomOceanRippleController_TypeDefinitionIndex)->GetStaticField(0x13A04);
 	}
-	static ::System::Int32* StaticGet_CustomSingleRippleParams1ID()
+	static ::System::Int32* StaticGet_CustomSingleRippleParams2ID()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(CustomOceanRippleController_TypeDefinitionIndex)->GetStaticField(0x136F8);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(CustomOceanRippleController_TypeDefinitionIndex)->GetStaticField(0x13A08);
 	}
 	// static const ::System::Single MinRippleRange; // 0x0
 	// static const ::System::Single MaxRippleRange; // 0x0

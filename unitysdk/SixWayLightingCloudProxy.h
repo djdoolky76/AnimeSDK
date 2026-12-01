@@ -11,114 +11,117 @@ namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine { class Texture; }
 
-#define SIXWAYLIGHTINGCLOUDPROXY_APPLYBILLBOARDROTATION_OFFSET UNITYSDK_OFFSET(0x1E35C750)
-#define SIXWAYLIGHTINGCLOUDPROXY_APPLYPROPERTYBLOCK_OFFSET UNITYSDK_OFFSET(0x1E35CB00)
-#define SIXWAYLIGHTINGCLOUDPROXY_ENSURECOMPONENTS_OFFSET UNITYSDK_OFFSET(0x1E35C580)
-#define SIXWAYLIGHTINGCLOUDPROXY_GETBILLBOARDTARGETCAMERA_OFFSET UNITYSDK_OFFSET(0x1E35D480)
-#define SIXWAYLIGHTINGCLOUDPROXY_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1E35D2A0)
-#define SIXWAYLIGHTINGCLOUDPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1E35C520)
-#define SIXWAYLIGHTINGCLOUDPROXY_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x1E35D1E0)
-#define SIXWAYLIGHTINGCLOUDPROXY_RESET_OFFSET UNITYSDK_OFFSET(0x1E35D240)
-#define SIXWAYLIGHTINGCLOUDPROXY_SETTEXTUREIFVALID_OFFSET UNITYSDK_OFFSET(0x1E35D2F0)
-#define SIXWAYLIGHTINGCLOUDPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E35D6E0)
-#define SIXWAYLIGHTINGCLOUDPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E35D610)
+#define SIXWAYLIGHTINGCLOUDPROXY_APPLYBILLBOARDROTATION_OFFSET UNITYSDK_OFFSET(0x1F75F350)
+#define SIXWAYLIGHTINGCLOUDPROXY_APPLYPROPERTYBLOCK_OFFSET UNITYSDK_OFFSET(0x1F75F700)
+#define SIXWAYLIGHTINGCLOUDPROXY_AWAKE_OFFSET UNITYSDK_OFFSET(0x1F75ED60)
+#define SIXWAYLIGHTINGCLOUDPROXY_ENSURECOMPONENTS_OFFSET UNITYSDK_OFFSET(0x1F75FFC0)
+#define SIXWAYLIGHTINGCLOUDPROXY_GETBILLBOARDTARGETCAMERA_OFFSET UNITYSDK_OFFSET(0x1F760190)
+#define SIXWAYLIGHTINGCLOUDPROXY_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1F75F170)
+#define SIXWAYLIGHTINGCLOUDPROXY_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1F75EF50)
+#define SIXWAYLIGHTINGCLOUDPROXY_ONLATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1F75FDE0)
+#define SIXWAYLIGHTINGCLOUDPROXY_REFRESHPROXY_OFFSET UNITYSDK_OFFSET(0x1F75F0F0)
+#define SIXWAYLIGHTINGCLOUDPROXY_RESET_OFFSET UNITYSDK_OFFSET(0x1F75F2C0)
+#define SIXWAYLIGHTINGCLOUDPROXY_SETRENDERERVISIBLE_OFFSET UNITYSDK_OFFSET(0x1F75EDB0)
+#define SIXWAYLIGHTINGCLOUDPROXY_SETTEXTUREIFVALID_OFFSET UNITYSDK_OFFSET(0x1F75FE30)
+#define SIXWAYLIGHTINGCLOUDPROXY__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7603F0)
+#define SIXWAYLIGHTINGCLOUDPROXY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F760320)
 
-inline static constexpr unsigned int SixWayLightingCloudProxy_TypeDefinitionIndex = 26193;
+inline static constexpr unsigned int SixWayLightingCloudProxy_TypeDefinitionIndex = 27221;
 
 class SixWayLightingCloudProxy : public ::UnityEngine::MonoBehaviour
 {
 public:
-	static ::System::Int32* StaticGet_MaskTexTilingId()
+	static ::System::Int32* StaticGet_UseMaskTexId()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6390);
-	}
-	static ::System::Int32* StaticGet_SoftParticlesNearFadeDistanceId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6394);
-	}
-	static ::System::Int32* StaticGet_UseCustomSunLightColorId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6398);
-	}
-	static ::System::Int32* StaticGet_DistortionTexSpeedId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x639C);
-	}
-	static ::System::Int32* StaticGet_SoftParticlesFarFadeDistanceId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63A0);
-	}
-	static ::System::Int32* StaticGet_SoftParticlesId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63A4);
-	}
-	static ::System::Int32* StaticGet_DistortionPowerId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63A8);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6940);
 	}
 	static ::System::Int32* StaticGet_SunEulerAngleId()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63AC);
-	}
-	static ::System::Int32* StaticGet_LightmapFlowId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63B0);
-	}
-	static ::System::Int32* StaticGet_DistortionTexId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63B4);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6944);
 	}
 	static ::System::Int32* StaticGet_UseCustomSunDirId()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63B8);
-	}
-	static ::System::Int32* StaticGet_CloudLightingLdfId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63BC);
-	}
-	static ::System::Int32* StaticGet_CustomSunLightColorId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63C0);
-	}
-	static ::System::Int32* StaticGet_AlphaPowerId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63C4);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6948);
 	}
 	static ::System::Int32* StaticGet_CloudLightingRtbId()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63C8);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x694C);
 	}
-	static ::System::Int32* StaticGet_CustomSkyLightColorId()
+	static ::System::Int32* StaticGet_MaskTexTilingId()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63CC);
-	}
-	static ::System::Int32* StaticGet_FogIntensityId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63D0);
-	}
-	static ::System::Int32* StaticGet_UseCustomSkyLightColorId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63D4);
-	}
-	static ::System::Int32* StaticGet_MaskTexFlowId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63D8);
-	}
-	static ::System::Int32* StaticGet_MainColorId()
-	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63DC);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6950);
 	}
 	static ::System::Int32* StaticGet_CameraFadeDistanceId()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63E0);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6954);
 	}
-	static ::System::Int32* StaticGet_UseMaskTexId()
+	static ::System::Int32* StaticGet_MaskTexFlowId()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63E4);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6958);
+	}
+	static ::System::Int32* StaticGet_DistortionTexId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x695C);
+	}
+	static ::System::Int32* StaticGet_CustomSkyLightColorId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6960);
+	}
+	static ::System::Int32* StaticGet_FogIntensityId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6964);
+	}
+	static ::System::Int32* StaticGet_UseCustomSkyLightColorId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6968);
 	}
 	static ::System::Int32* StaticGet_MaskTexId()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x63E8);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x696C);
+	}
+	static ::System::Int32* StaticGet_DistortionPowerId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6970);
+	}
+	static ::System::Int32* StaticGet_CustomSunLightColorId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6974);
+	}
+	static ::System::Int32* StaticGet_SoftParticlesNearFadeDistanceId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6978);
+	}
+	static ::System::Int32* StaticGet_UseCustomSunLightColorId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x697C);
+	}
+	static ::System::Int32* StaticGet_MainColorId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6980);
+	}
+	static ::System::Int32* StaticGet_AlphaPowerId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6984);
+	}
+	static ::System::Int32* StaticGet_LightmapFlowId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6988);
+	}
+	static ::System::Int32* StaticGet_SoftParticlesId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x698C);
+	}
+	static ::System::Int32* StaticGet_SoftParticlesFarFadeDistanceId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6990);
+	}
+	static ::System::Int32* StaticGet_DistortionTexSpeedId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6994);
+	}
+	static ::System::Int32* StaticGet_CloudLightingLdfId()
+	{
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(SixWayLightingCloudProxy_TypeDefinitionIndex)->GetStaticField(0x6998);
 	}
 	::UnityEngine::Texture2D* cloudLightingRTB; // 0x18
 	::UnityEngine::Texture2D* cloudLightingLDF; // 0x20
@@ -166,14 +169,19 @@ public:
 		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY__CCTOR_OFFSET))();
 	}
 
+	::System::Void Awake()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY_AWAKE_OFFSET))(this);
+	}
+
 	::System::Void OnEnable()
 	{
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY_ONENABLE_OFFSET))(this);
 	}
 
-	::System::Void OnValidate()
+	::System::Void OnDisable()
 	{
-		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY_ONVALIDATE_OFFSET))(this);
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY_ONDISABLE_OFFSET))(this);
 	}
 
 	::System::Void Reset()
@@ -181,9 +189,14 @@ public:
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY_RESET_OFFSET))(this);
 	}
 
-	::System::Void LateUpdate()
+	::System::Void RefreshProxy()
 	{
-		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY_LATEUPDATE_OFFSET))(this);
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY_REFRESHPROXY_OFFSET))(this);
+	}
+
+	::System::Void OnLateUpdate()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY_ONLATEUPDATE_OFFSET))(this);
 	}
 
 	::System::Void ApplyPropertyBlock()
@@ -199,6 +212,11 @@ public:
 	::System::Void EnsureComponents()
 	{
 		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY_ENSURECOMPONENTS_OFFSET))(this);
+	}
+
+	::System::Void SetRendererVisible(::System::Boolean visible)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + SIXWAYLIGHTINGCLOUDPROXY_SETRENDERERVISIBLE_OFFSET))(this, visible);
 	}
 
 	::System::Void ApplyBillboardRotation()

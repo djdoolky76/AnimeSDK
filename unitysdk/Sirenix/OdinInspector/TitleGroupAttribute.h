@@ -5,20 +5,20 @@
 
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_TITLEGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x1FB827E0)
-#define SIRENIX_ODININSPECTOR_TITLEGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FB82730)
+#define SIRENIX_ODININSPECTOR_TITLEGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x212DBEE0)
+#define SIRENIX_ODININSPECTOR_TITLEGROUPATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x212DBE30)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int TitleGroupAttribute_TypeDefinitionIndex = 7381;
+	inline static constexpr unsigned int TitleGroupAttribute_TypeDefinitionIndex = 7386;
 
 	class TitleGroupAttribute : public ::Sirenix::OdinInspector::PropertyGroupAttribute
 	{
 	public:
 		::System::String* Subtitle; // 0x30
-		::System::Boolean Indent; // 0x38
-		::System::Boolean BoldTitle; // 0x39
-		::System::Boolean HorizontalLine; // 0x3A
+		::System::Boolean BoldTitle; // 0x38
+		::System::Boolean HorizontalLine; // 0x39
+		::System::Boolean Indent; // 0x3A
 		::System::Byte _padding0[0x1];
 		::Sirenix::OdinInspector::TitleAlignments Alignment; // 0x3C
 

@@ -5,26 +5,26 @@
 #include "unitysdk/FlexBuffers/FlxValue.h"
 #include "unitysdk/Foundation/AssetPath.h"
 
-class FKNIEPCILLG;
+class LODKMMPEDHL;
 namespace MoleMole::Config { class IndexAssetRef; }
 namespace MoleMole::Config { class IndexBlockRef; }
 namespace MoleMole::Config { class IndexBundleRef; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_ASSETINDEX_CAGNDHJIOGB_OFFSET UNITYSDK_OFFSET(0x16402180)
-#define MOLEMOLE_CONFIG_ASSETINDEX_DFFLIKFAENB_OFFSET UNITYSDK_OFFSET(0x16402080)
-#define MOLEMOLE_CONFIG_ASSETINDEX_DPIHOJBBGLA_OFFSET UNITYSDK_OFFSET(0x16402040)
-#define MOLEMOLE_CONFIG_ASSETINDEX_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x16401D20)
-#define MOLEMOLE_CONFIG_ASSETINDEX_FROMFLX_OFFSET UNITYSDK_OFFSET(0x164017F0)
-#define MOLEMOLE_CONFIG_ASSETINDEX_IAEALJJMOKA_OFFSET UNITYSDK_OFFSET(0x16401D80)
-#define MOLEMOLE_CONFIG_ASSETINDEX_PDHKICNJNGG_OFFSET UNITYSDK_OFFSET(0x16401870)
-#define MOLEMOLE_CONFIG_ASSETINDEX_TOSTRING_OFFSET UNITYSDK_OFFSET(0x16401230)
-#define MOLEMOLE_CONFIG_ASSETINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x16402030)
+#define MOLEMOLE_CONFIG_ASSETINDEX_BAFJFFOCDAC_OFFSET UNITYSDK_OFFSET(0x175E2660)
+#define MOLEMOLE_CONFIG_ASSETINDEX_DLBKMFAMCBB_OFFSET UNITYSDK_OFFSET(0x175E2310)
+#define MOLEMOLE_CONFIG_ASSETINDEX_FDOMEIFGCJK_OFFSET UNITYSDK_OFFSET(0x175E2410)
+#define MOLEMOLE_CONFIG_ASSETINDEX_FKBMHLOJCHN_OFFSET UNITYSDK_OFFSET(0x175E2050)
+#define MOLEMOLE_CONFIG_ASSETINDEX_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x175E1FF0)
+#define MOLEMOLE_CONFIG_ASSETINDEX_FROMFLX_OFFSET UNITYSDK_OFFSET(0x175E1AC0)
+#define MOLEMOLE_CONFIG_ASSETINDEX_GMIALPLHMHP_OFFSET UNITYSDK_OFFSET(0x175E1B40)
+#define MOLEMOLE_CONFIG_ASSETINDEX_TOSTRING_OFFSET UNITYSDK_OFFSET(0x175E1500)
+#define MOLEMOLE_CONFIG_ASSETINDEX__CTOR_OFFSET UNITYSDK_OFFSET(0x175E2300)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AssetIndex_TypeDefinitionIndex = 39151;
+	inline static constexpr unsigned int AssetIndex_TypeDefinitionIndex = 71041;
 
 	class AssetIndex : public ::System::Object
 	{
@@ -43,39 +43,39 @@ namespace MoleMole::Config
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_TOSTRING_OFFSET))(this);
 		}
 
-		::System::Boolean FromFlx(::FlexBuffers::FlxValue HHIJHDFHPOI)
+		::System::Boolean FromFlx(::FlexBuffers::FlxValue HJONGEBNAHE)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_FROMFLX_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxValue))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_FROMFLX_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::Boolean FromBinary(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_FROMBINARY_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_FROMBINARY_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 
-		::System::Boolean PDHKICNJNGG(::FlexBuffers::FlxMap HHIJHDFHPOI)
+		::System::Collections::Generic::List_1<::System::UInt64>* DLBKMFAMCBB()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_PDHKICNJNGG_OFFSET))(this, HHIJHDFHPOI);
+			return ((::System::Collections::Generic::List_1<::System::UInt64>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_DLBKMFAMCBB_OFFSET))(this);
 		}
 
-		::System::String* DPIHOJBBGLA()
+		::System::Boolean GMIALPLHMHP(::FlexBuffers::FlxMap HJONGEBNAHE)
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_DPIHOJBBGLA_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_GMIALPLHMHP_OFFSET))(this, HJONGEBNAHE);
 		}
 
-		::System::Collections::Generic::List_1<::System::UInt64>* DFFLIKFAENB()
+		::System::Boolean FKBMHLOJCHN(::LODKMMPEDHL* EIPIDIJDGME, ::System::Int32 GNAOALKJCNK)
 		{
-			return ((::System::Collections::Generic::List_1<::System::UInt64>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_DFFLIKFAENB_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_FKBMHLOJCHN_OFFSET))(this, EIPIDIJDGME, GNAOALKJCNK);
 		}
 
-		::System::Collections::Generic::List_1<::Foundation::AssetPath>* CAGNDHJIOGB()
+		::System::Collections::Generic::List_1<::Foundation::AssetPath>* FDOMEIFGCJK()
 		{
-			return ((::System::Collections::Generic::List_1<::Foundation::AssetPath>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_CAGNDHJIOGB_OFFSET))(this);
+			return ((::System::Collections::Generic::List_1<::Foundation::AssetPath>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_FDOMEIFGCJK_OFFSET))(this);
 		}
 
-		::System::Boolean IAEALJJMOKA(::FKNIEPCILLG* EAIMGHKJLNF, ::System::Int32 PIIOJAOKMDK)
+		::System::String* BAFJFFOCDAC()
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_IAEALJJMOKA_OFFSET))(this, EAIMGHKJLNF, PIIOJAOKMDK);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_ASSETINDEX_BAFJFFOCDAC_OFFSET))(this);
 		}
 	};
 }

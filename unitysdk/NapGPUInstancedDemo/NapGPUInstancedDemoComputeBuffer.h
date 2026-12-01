@@ -9,60 +9,60 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class NapGPUInstancedRenderer; }
 
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_BUILDBUFFER_OFFSET UNITYSDK_OFFSET(0x11085E30)
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_BUILDUNITCUBE_OFFSET UNITYSDK_OFFSET(0x110850D0)
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_CALCULATECONSERVATIVEBOUNDS_OFFSET UNITYSDK_OFFSET(0x11086370)
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_CONFIGURERENDERER_OFFSET UNITYSDK_OFFSET(0x11086190)
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_DISPATCHANIMATION_OFFSET UNITYSDK_OFFSET(0x11085F20)
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x110865C0)
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_START_OFFSET UNITYSDK_OFFSET(0x11084810)
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_UPDATE_OFFSET UNITYSDK_OFFSET(0x11086320)
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_WARNONUNSUPPORTEDTRANSFORM_OFFSET UNITYSDK_OFFSET(0x11084EF0)
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER__CCTOR_OFFSET UNITYSDK_OFFSET(0x11086990)
-#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER__CTOR_OFFSET UNITYSDK_OFFSET(0x11086930)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_BUILDBUFFER_OFFSET UNITYSDK_OFFSET(0xDD38F20)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_BUILDUNITCUBE_OFFSET UNITYSDK_OFFSET(0xDD381C0)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_CALCULATECONSERVATIVEBOUNDS_OFFSET UNITYSDK_OFFSET(0xDD39460)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_CONFIGURERENDERER_OFFSET UNITYSDK_OFFSET(0xDD39280)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_DISPATCHANIMATION_OFFSET UNITYSDK_OFFSET(0xDD39010)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xDD396B0)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_START_OFFSET UNITYSDK_OFFSET(0xDD37900)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_UPDATE_OFFSET UNITYSDK_OFFSET(0xDD39410)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER_WARNONUNSUPPORTEDTRANSFORM_OFFSET UNITYSDK_OFFSET(0xDD37FE0)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER__CCTOR_OFFSET UNITYSDK_OFFSET(0xDD39A80)
+#define NAPGPUINSTANCEDDEMO_NAPGPUINSTANCEDDEMOCOMPUTEBUFFER__CTOR_OFFSET UNITYSDK_OFFSET(0xDD39A20)
 
 namespace NapGPUInstancedDemo
 {
-	inline static constexpr unsigned int NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex = 96745;
+	inline static constexpr unsigned int NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex = 100803;
 
 	class NapGPUInstancedDemoComputeBuffer : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Int32* StaticGet_k_InstanceCountId()
+		static ::System::Int32* StaticGet_k_SpacingId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x14260);
-		}
-		static ::System::Int32* StaticGet_k_GridSizeId()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x14264);
-		}
-		static ::System::Int32* StaticGet_k_InstanceBufferId()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x14268);
-		}
-		static ::System::Int32* StaticGet_k_ScalePulseId()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x1426C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x163F0);
 		}
 		static ::System::Int32* StaticGet_k_AnimTimeId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x14270);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x163F4);
 		}
-		static ::System::Int32* StaticGet_k_HeightVariationId()
+		static ::System::Int32* StaticGet_k_InstanceBufferId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x14274);
-		}
-		static ::System::Int32* StaticGet_k_OriginId()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x14278);
-		}
-		static ::System::Int32* StaticGet_k_SpacingId()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x1427C);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x163F8);
 		}
 		static ::System::Int32* StaticGet_k_RotationSpeedId()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x14280);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x163FC);
+		}
+		static ::System::Int32* StaticGet_k_InstanceCountId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x16400);
+		}
+		static ::System::Int32* StaticGet_k_OriginId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x16404);
+		}
+		static ::System::Int32* StaticGet_k_HeightVariationId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x16408);
+		}
+		static ::System::Int32* StaticGet_k_GridSizeId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x1640C);
+		}
+		static ::System::Int32* StaticGet_k_ScalePulseId()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapGPUInstancedDemoComputeBuffer_TypeDefinitionIndex)->GetStaticField(0x16410);
 		}
 		// static const ::System::String* k_KernelName; // 0x0
 		// static const ::System::Int32 k_ThreadGroupSize = 0x40; // 0x0

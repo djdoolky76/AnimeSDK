@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/HollowChessboard/HollowCell.h"
 
-#define MOLEMOLE_FLOWCANVAS_PLAYITEMCOLLECTEFFECT_INVOKE_OFFSET UNITYSDK_OFFSET(0x12461580)
-#define MOLEMOLE_FLOWCANVAS_PLAYITEMCOLLECTEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x12461950)
+#define MOLEMOLE_FLOWCANVAS_PLAYITEMCOLLECTEFFECT_INVOKE_OFFSET UNITYSDK_OFFSET(0x147D9800)
+#define MOLEMOLE_FLOWCANVAS_PLAYITEMCOLLECTEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x147D9BD0)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int PlayItemCollectEffect_TypeDefinitionIndex = 39335;
+	inline static constexpr unsigned int PlayItemCollectEffect_TypeDefinitionIndex = 47619;
 
 	class PlayItemCollectEffect
 	{

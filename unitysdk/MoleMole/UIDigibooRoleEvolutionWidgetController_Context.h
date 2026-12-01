@@ -4,11 +4,11 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIDIGIBOOROLEEVOLUTIONWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1807D000)
+#define MOLEMOLE_UIDIGIBOOROLEEVOLUTIONWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x193EF7C0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIDigibooRoleEvolutionWidgetController_Context_TypeDefinitionIndex = 44128;
+	inline static constexpr unsigned int UIDigibooRoleEvolutionWidgetController_Context_TypeDefinitionIndex = 73328;
 
 	class UIDigibooRoleEvolutionWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

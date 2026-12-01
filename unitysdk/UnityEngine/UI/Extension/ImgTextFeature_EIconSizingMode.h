@@ -3,11 +3,11 @@
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int ImgTextFeature_EIconSizingMode_TypeDefinitionIndex = 40775;
+	inline static constexpr unsigned int ImgTextFeature_EIconSizingMode_TypeDefinitionIndex = 50349;
 
 	enum class ImgTextFeature_EIconSizingMode : ::System::Int32
 	{
-		ResizeGraphic = 0,
 		ScalePrefabRoot = 1,
+		ResizeGraphic = 0,
 	};
 }

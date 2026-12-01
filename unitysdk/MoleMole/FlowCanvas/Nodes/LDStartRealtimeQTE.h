@@ -7,23 +7,23 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTREALTIMEQTE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1A090330)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTREALTIMEQTE_STARTREALTIMEQTE_OFFSET UNITYSDK_OFFSET(0x1A0904A0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTREALTIMEQTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1A090720)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTREALTIMEQTE__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x1A090760)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTREALTIMEQTE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x19539D50)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTREALTIMEQTE_STARTREALTIMEQTE_OFFSET UNITYSDK_OFFSET(0x19539EC0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTREALTIMEQTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1953A140)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSTARTREALTIMEQTE__REGISTERPORTS_B__6_0_OFFSET UNITYSDK_OFFSET(0x1953A180)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDStartRealtimeQTE_TypeDefinitionIndex = 73077;
+	inline static constexpr unsigned int LDStartRealtimeQTE_TypeDefinitionIndex = 78204;
 
 	class LDStartRealtimeQTE : public ::FlowCanvas::Nodes::FlowControlNode
 	{
 	public:
-		::FlowCanvas::ValueInput_1<::System::String*>* _configKey; // 0xA8
+		::FlowCanvas::ValueInput_1<::System::String*>* _customTag; // 0xA8
 		::FlowCanvas::FlowOutput* _output; // 0xB0
-		::FlowCanvas::ValueInput_1<::System::String*>* _customTag; // 0xB8
-		::FlowCanvas::FlowOutput* _onFail; // 0xC0
-		::FlowCanvas::FlowOutput* _onFinish; // 0xC8
+		::FlowCanvas::ValueInput_1<::System::String*>* _configKey; // 0xB8
+		::FlowCanvas::FlowOutput* _onFinish; // 0xC0
+		::FlowCanvas::FlowOutput* _onFail; // 0xC8
 		::FlowCanvas::FlowOutput* _onSuccess; // 0xD0
 
 		::System::Void _ctor()

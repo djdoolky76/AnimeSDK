@@ -6,7 +6,7 @@ namespace NPCCrowd::Accessories { class NPCAccessoryManager_DeviceWheelMotionBat
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryManager_DeviceWheelBindingState_TypeDefinitionIndex = 52994;
+	inline static constexpr unsigned int NPCAccessoryManager_DeviceWheelBindingState_TypeDefinitionIndex = 60282;
 
 	struct alignas(8) NPCAccessoryManager_DeviceWheelBindingState
 	{

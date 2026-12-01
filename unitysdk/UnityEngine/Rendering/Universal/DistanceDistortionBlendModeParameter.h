@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/DistanceDistortionBlendMode.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_DISTANCEDISTORTIONBLENDMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1D282370)
+#define UNITYENGINE_RENDERING_UNIVERSAL_DISTANCEDISTORTIONBLENDMODEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7455C0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int DistanceDistortionBlendModeParameter_TypeDefinitionIndex = 26890;
+	inline static constexpr unsigned int DistanceDistortionBlendModeParameter_TypeDefinitionIndex = 27718;
 
 	class DistanceDistortionBlendModeParameter
 	{

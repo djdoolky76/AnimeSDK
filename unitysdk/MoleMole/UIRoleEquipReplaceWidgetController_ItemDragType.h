@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController_ItemDragType_TypeDefinitionIndex = 40802;
+	inline static constexpr unsigned int UIRoleEquipReplaceWidgetController_ItemDragType_TypeDefinitionIndex = 69866;
 
 	enum class UIRoleEquipReplaceWidgetController_ItemDragType : ::System::Byte
 	{

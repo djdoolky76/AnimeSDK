@@ -4,7 +4,7 @@
 
 namespace PipelineCamera::CameraSequence
 {
-	inline static constexpr unsigned int CameraSequenceVariable_1_TypeDefinitionIndex = 36596;
+	inline static constexpr unsigned int CameraSequenceVariable_1_TypeDefinitionIndex = 37514;
 
 	template <typename T>
 	class CameraSequenceVariable_1 : public ::System::MulticastDelegate

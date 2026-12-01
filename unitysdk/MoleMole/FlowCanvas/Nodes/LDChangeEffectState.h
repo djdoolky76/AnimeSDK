@@ -4,12 +4,12 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEEFFECTSTATE_INVOKE_OFFSET UNITYSDK_OFFSET(0x1190B4F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEEFFECTSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x1190B6C0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEEFFECTSTATE_INVOKE_OFFSET UNITYSDK_OFFSET(0x16E49D70)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDCHANGEEFFECTSTATE__CTOR_OFFSET UNITYSDK_OFFSET(0x16E49F40)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDChangeEffectState_TypeDefinitionIndex = 54966;
+	inline static constexpr unsigned int LDChangeEffectState_TypeDefinitionIndex = 86518;
 
 	class LDChangeEffectState
 	{

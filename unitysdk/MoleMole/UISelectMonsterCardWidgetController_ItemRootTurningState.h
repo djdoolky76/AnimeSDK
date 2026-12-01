@@ -5,7 +5,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UISelectMonsterCardWidgetController_ItemRootTurningState_TypeDefinitionIndex = 70901;
+	inline static constexpr unsigned int UISelectMonsterCardWidgetController_ItemRootTurningState_TypeDefinitionIndex = 59884;
 
 	struct alignas(4) UISelectMonsterCardWidgetController_ItemRootTurningState
 	{

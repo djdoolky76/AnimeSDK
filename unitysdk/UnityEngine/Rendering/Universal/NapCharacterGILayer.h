@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Color32.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCHARACTERGILAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x916110)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPCHARACTERGILAYER__CTOR_OFFSET UNITYSDK_OFFSET(0x99E2F0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapCharacterGILayer_TypeDefinitionIndex = 27125;
+	inline static constexpr unsigned int NapCharacterGILayer_TypeDefinitionIndex = 27300;
 
 	struct alignas(4) NapCharacterGILayer
 	{

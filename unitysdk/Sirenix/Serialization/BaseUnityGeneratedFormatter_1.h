@@ -3,7 +3,7 @@
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int BaseUnityGeneratedFormatter_1_TypeDefinitionIndex = 7613;
+	inline static constexpr unsigned int BaseUnityGeneratedFormatter_1_TypeDefinitionIndex = 7618;
 
 	template <typename T>
 	class BaseUnityGeneratedFormatter_1

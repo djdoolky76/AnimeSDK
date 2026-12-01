@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-inline static constexpr unsigned int Audio_PINVOKE_ScePadContainerIdInfo_TypeDefinitionIndex = 38675;
+inline static constexpr unsigned int Audio_PINVOKE_ScePadContainerIdInfo_TypeDefinitionIndex = 97002;
 
 struct alignas(8) Audio_PINVOKE_ScePadContainerIdInfo
 {

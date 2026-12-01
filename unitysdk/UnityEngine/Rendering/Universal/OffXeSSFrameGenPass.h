@@ -9,12 +9,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_OFFXESSFRAMEGENPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x16E86E70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_OFFXESSFRAMEGENPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x16E86DE0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OFFXESSFRAMEGENPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x12CD1100)
+#define UNITYENGINE_RENDERING_UNIVERSAL_OFFXESSFRAMEGENPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x12CD1070)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int OffXeSSFrameGenPass_TypeDefinitionIndex = 26351;
+	inline static constexpr unsigned int OffXeSSFrameGenPass_TypeDefinitionIndex = 27758;
 
 	class OffXeSSFrameGenPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 	{

@@ -8,27 +8,27 @@ namespace FlowCanvas { class FlowOutput; }
 namespace FlowCanvas { template <typename T> class ValueInput_1; }
 namespace FlowCanvas { template <typename T> class ValueOutput_1; }
 
-#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE_ADVANCE_OFFSET UNITYSDK_OFFSET(0x1622AAE0)
-#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1622A940)
-#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE_START_OFFSET UNITYSDK_OFFSET(0x1622ABD0)
-#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1622ACC0)
-#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE__REGISTERPORTS_B__0_0_OFFSET UNITYSDK_OFFSET(0x1622AD00)
-#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE__REGISTERPORTS_B__0_1_OFFSET UNITYSDK_OFFSET(0x1622AE10)
-#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE__REGISTERPORTS_B__0_2_OFFSET UNITYSDK_OFFSET(0x1622AE40)
+#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE_ADVANCE_OFFSET UNITYSDK_OFFSET(0x1341C330)
+#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE_REGISTERPORTS_OFFSET UNITYSDK_OFFSET(0x1341C190)
+#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE_START_OFFSET UNITYSDK_OFFSET(0x1341C420)
+#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE__CTOR_OFFSET UNITYSDK_OFFSET(0x1341C510)
+#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE__REGISTERPORTS_B__0_0_OFFSET UNITYSDK_OFFSET(0x1341C550)
+#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE__REGISTERPORTS_B__0_1_OFFSET UNITYSDK_OFFSET(0x1341C660)
+#define MOLEMOLE_FLOWCANVAS_FEVERUPDATENODE__REGISTERPORTS_B__0_2_OFFSET UNITYSDK_OFFSET(0x1341C690)
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int FeverUpdateNode_TypeDefinitionIndex = 70031;
+	inline static constexpr unsigned int FeverUpdateNode_TypeDefinitionIndex = 40067;
 
 	class FeverUpdateNode : public ::FlowCanvas::FlowNode
 	{
 	public:
-		::FlowCanvas::FlowInput* _start; // 0xA8
-		::FlowCanvas::FlowOutput* _finish; // 0xB0
+		::FlowCanvas::FlowOutput* _update; // 0xA8
+		::FlowCanvas::FlowInput* _start; // 0xB0
 		::FlowCanvas::ValueInput_1<::System::Int32>* feverFrame; // 0xB8
-		::FlowCanvas::FlowOutput* _update; // 0xC0
-		::FlowCanvas::ValueOutput_1<::System::Int32>* Frame; // 0xC8
-		::FlowCanvas::FlowInput* _advance; // 0xD0
+		::FlowCanvas::FlowOutput* _finish; // 0xC0
+		::FlowCanvas::FlowInput* _advance; // 0xC8
+		::FlowCanvas::ValueOutput_1<::System::Int32>* Frame; // 0xD0
 		::System::Int32 _curFrameCount; // 0xD8
 
 		::System::Void _ctor()

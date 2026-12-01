@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int PanelClearFlags_TypeDefinitionIndex = 27478;
+	inline static constexpr unsigned int PanelClearFlags_TypeDefinitionIndex = 28372;
 
 	enum class PanelClearFlags : ::System::Int32
 	{

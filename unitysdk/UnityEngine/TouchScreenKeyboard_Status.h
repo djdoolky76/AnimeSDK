@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TouchScreenKeyboard_Status_TypeDefinitionIndex = 5410;
+	inline static constexpr unsigned int TouchScreenKeyboard_Status_TypeDefinitionIndex = 5412;
 
 	enum class TouchScreenKeyboard_Status : ::System::Int32
 	{

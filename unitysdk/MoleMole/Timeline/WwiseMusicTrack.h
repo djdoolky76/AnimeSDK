@@ -4,48 +4,48 @@
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 
-class NEADCLHFNIB;
+class JOJELPECLLG;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define MOLEMOLE_TIMELINE_WWISEMUSICTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x1A73CD80)
-#define MOLEMOLE_TIMELINE_WWISEMUSICTRACK_DFBHNIGIMPO_OFFSET UNITYSDK_OFFSET(0x1A73D1D0)
-#define MOLEMOLE_TIMELINE_WWISEMUSICTRACK_JGJPMNIKFEB_OFFSET UNITYSDK_OFFSET(0x1A73CFD0)
-#define MOLEMOLE_TIMELINE_WWISEMUSICTRACK_LGAGFNHGIGH_OFFSET UNITYSDK_OFFSET(0x1A73CF90)
-#define MOLEMOLE_TIMELINE_WWISEMUSICTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1A73CEE0)
+#define MOLEMOLE_TIMELINE_WWISEMUSICTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x1D954720)
+#define MOLEMOLE_TIMELINE_WWISEMUSICTRACK_DJMDFKBAEPA_OFFSET UNITYSDK_OFFSET(0x1D954970)
+#define MOLEMOLE_TIMELINE_WWISEMUSICTRACK_IMCKPDEGIGJ_OFFSET UNITYSDK_OFFSET(0x1D954930)
+#define MOLEMOLE_TIMELINE_WWISEMUSICTRACK_NJJAOAHFNJG_OFFSET UNITYSDK_OFFSET(0x1D954B90)
+#define MOLEMOLE_TIMELINE_WWISEMUSICTRACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1D954880)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int WwiseMusicTrack_TypeDefinitionIndex = 71586;
+	inline static constexpr unsigned int WwiseMusicTrack_TypeDefinitionIndex = 62486;
 
 	class WwiseMusicTrack : public ::UnityEngine::Timeline::TrackAsset
 	{
 	public:
-		::System::Collections::Generic::List_1<::NEADCLHFNIB*>* paramList; // 0xB0
+		::System::Collections::Generic::List_1<::JOJELPECLLG*>* paramList; // 0xB0
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICTRACK__CTOR_OFFSET))(this);
 		}
 
-		::UnityEngine::Playables::Playable CreateTrackMixer(::UnityEngine::Playables::PlayableGraph MHPNGBGGMMN, ::UnityEngine::GameObject* NJOAJLDJCCJ, ::System::Int32 BMHCCJPEFPI)
+		::UnityEngine::Playables::Playable CreateTrackMixer(::UnityEngine::Playables::PlayableGraph EEMMJIIDEIO, ::UnityEngine::GameObject* GMMOMGHMCJI, ::System::Int32 KBPFFPAINDC)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICTRACK_CREATETRACKMIXER_OFFSET))(this, MHPNGBGGMMN, NJOAJLDJCCJ, BMHCCJPEFPI);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICTRACK_CREATETRACKMIXER_OFFSET))(this, EEMMJIIDEIO, GMMOMGHMCJI, KBPFFPAINDC);
 		}
 
-		::UnityEngine::Playables::Playable LGAGFNHGIGH(::UnityEngine::Playables::PlayableGraph MIALFKCCCPI, ::UnityEngine::GameObject* KMGKAIDEIBA, ::System::Int32 FDHMCIFPNCK)
+		::UnityEngine::Playables::Playable IMCKPDEGIGJ(::UnityEngine::Playables::PlayableGraph JHCNJMPAMGC, ::UnityEngine::GameObject* HKHKMBJKEBI, ::System::Int32 JCDFFNBNOJL)
 		{
-			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICTRACK_LGAGFNHGIGH_OFFSET))(this, MIALFKCCCPI, KMGKAIDEIBA, FDHMCIFPNCK);
+			return ((::UnityEngine::Playables::Playable(*)(::PVOID, ::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICTRACK_IMCKPDEGIGJ_OFFSET))(this, JHCNJMPAMGC, HKHKMBJKEBI, JCDFFNBNOJL);
 		}
 
-		::System::Void JGJPMNIKFEB()
+		::System::Void DJMDFKBAEPA()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICTRACK_JGJPMNIKFEB_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICTRACK_DJMDFKBAEPA_OFFSET))(this);
 		}
 
-		::System::Void DFBHNIGIMPO()
+		::System::Void NJJAOAHFNJG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICTRACK_DFBHNIGIMPO_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_TIMELINE_WWISEMUSICTRACK_NJJAOAHFNJG_OFFSET))(this);
 		}
 	};
 }

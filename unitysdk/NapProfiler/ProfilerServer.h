@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-class MEKLFHEOCDC;
+class PKBCFHNDBKB;
 namespace NapProfiler { class FpsCalc; }
 namespace System { class Object; }
 namespace System { class String; }
@@ -11,45 +11,45 @@ namespace System::Net::Sockets { class TcpClient; }
 namespace System::Net::Sockets { class TcpListener; }
 namespace System::Threading { class Thread; }
 
-#define NAPPROFILER_PROFILERSERVER_APPENDDATA_OFFSET UNITYSDK_OFFSET(0x14F49350)
-#define NAPPROFILER_PROFILERSERVER_CLOSE_OFFSET UNITYSDK_OFFSET(0x14F49680)
-#define NAPPROFILER_PROFILERSERVER_GETFPS_OFFSET UNITYSDK_OFFSET(0x14F48ED0)
-#define NAPPROFILER_PROFILERSERVER_GETIPADDRESS_OFFSET UNITYSDK_OFFSET(0x14F499E0)
-#define NAPPROFILER_PROFILERSERVER_HADEPEEANED_OFFSET UNITYSDK_OFFSET(0x14F49C70)
-#define NAPPROFILER_PROFILERSERVER_MAGKIFNFMLD_OFFSET UNITYSDK_OFFSET(0x14F4A220)
-#define NAPPROFILER_PROFILERSERVER_MNMLODIGJFJ_OFFSET UNITYSDK_OFFSET(0x14F4A020)
-#define NAPPROFILER_PROFILERSERVER_ONSTARTUP_OFFSET UNITYSDK_OFFSET(0x14F489D0)
-#define NAPPROFILER_PROFILERSERVER_QUERYFPS_OFFSET UNITYSDK_OFFSET(0x14F48D00)
-#define NAPPROFILER_PROFILERSERVER_SENDDATA_OFFSET UNITYSDK_OFFSET(0x14F49060)
-#define NAPPROFILER_PROFILERSERVER_STARTSERVER_OFFSET UNITYSDK_OFFSET(0x14F48A10)
-#define NAPPROFILER_PROFILERSERVER_START_OFFSET UNITYSDK_OFFSET(0x14F49820)
-#define NAPPROFILER_PROFILERSERVER_STOPSERVER_OFFSET UNITYSDK_OFFSET(0x14F49470)
-#define NAPPROFILER_PROFILERSERVER_UPDATE_OFFSET UNITYSDK_OFFSET(0x14F49A60)
-#define NAPPROFILER_PROFILERSERVER__CCTOR_OFFSET UNITYSDK_OFFSET(0x14F49FF0)
-#define NAPPROFILER_PROFILERSERVER__CTOR_OFFSET UNITYSDK_OFFSET(0x14F49F50)
+#define NAPPROFILER_PROFILERSERVER_ANBCPOHAFCH_OFFSET UNITYSDK_OFFSET(0x18A666B0)
+#define NAPPROFILER_PROFILERSERVER_APPENDDATA_OFFSET UNITYSDK_OFFSET(0x18A659E0)
+#define NAPPROFILER_PROFILERSERVER_CLOSE_OFFSET UNITYSDK_OFFSET(0x18A65D10)
+#define NAPPROFILER_PROFILERSERVER_GAJDAJHIOLG_OFFSET UNITYSDK_OFFSET(0x18A668B0)
+#define NAPPROFILER_PROFILERSERVER_GETFPS_OFFSET UNITYSDK_OFFSET(0x18A65560)
+#define NAPPROFILER_PROFILERSERVER_GETIPADDRESS_OFFSET UNITYSDK_OFFSET(0x18A66070)
+#define NAPPROFILER_PROFILERSERVER_MPEABFNEAGN_OFFSET UNITYSDK_OFFSET(0x18A66300)
+#define NAPPROFILER_PROFILERSERVER_ONSTARTUP_OFFSET UNITYSDK_OFFSET(0x18A65060)
+#define NAPPROFILER_PROFILERSERVER_QUERYFPS_OFFSET UNITYSDK_OFFSET(0x18A65390)
+#define NAPPROFILER_PROFILERSERVER_SENDDATA_OFFSET UNITYSDK_OFFSET(0x18A656F0)
+#define NAPPROFILER_PROFILERSERVER_STARTSERVER_OFFSET UNITYSDK_OFFSET(0x18A650A0)
+#define NAPPROFILER_PROFILERSERVER_START_OFFSET UNITYSDK_OFFSET(0x18A65EB0)
+#define NAPPROFILER_PROFILERSERVER_STOPSERVER_OFFSET UNITYSDK_OFFSET(0x18A65B00)
+#define NAPPROFILER_PROFILERSERVER_UPDATE_OFFSET UNITYSDK_OFFSET(0x18A660F0)
+#define NAPPROFILER_PROFILERSERVER__CCTOR_OFFSET UNITYSDK_OFFSET(0x18A66680)
+#define NAPPROFILER_PROFILERSERVER__CTOR_OFFSET UNITYSDK_OFFSET(0x18A665E0)
 
 namespace NapProfiler
 {
-	inline static constexpr unsigned int ProfilerServer_TypeDefinitionIndex = 40783;
+	inline static constexpr unsigned int ProfilerServer_TypeDefinitionIndex = 51873;
 
 	class ProfilerServer : public ::UnityEngine::MonoBehaviour
 	{
 	public:
-		static ::System::Object** StaticGet_PIMAICCKPMP()
+		static ::NapProfiler::ProfilerServer** StaticGet_NMOHKPMLGDJ()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ProfilerServer_TypeDefinitionIndex)->GetStaticField(0x49140);
+			return (::NapProfiler::ProfilerServer**)Il2CppClass::FromTypeDefinitionIndex(ProfilerServer_TypeDefinitionIndex)->GetStaticField(0x47B90);
 		}
-		static ::NapProfiler::ProfilerServer** StaticGet_PIGLBPEIAIC()
+		static ::System::Object** StaticGet_BDMIHJJHACN()
 		{
-			return (::NapProfiler::ProfilerServer**)Il2CppClass::FromTypeDefinitionIndex(ProfilerServer_TypeDefinitionIndex)->GetStaticField(0x49148);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(ProfilerServer_TypeDefinitionIndex)->GetStaticField(0x47B98);
 		}
 		// static const ::System::Int32 Port = 0x1F74; // 0x0
-		::System::Net::Sockets::TcpListener* PAJNPEDPFAM; // 0x18
-		::System::Threading::Thread* LMDGOHKOCKF; // 0x20
-		::System::Net::Sockets::TcpClient* CABCCNNNAIF; // 0x28
-		::System::Collections::Concurrent::ConcurrentQueue_1<::MEKLFHEOCDC*>* LCJKJCBCJEN; // 0x30
-		::NapProfiler::FpsCalc* IPALFBAFKKA; // 0x38
-		::System::String* KKIKNLPBIOH; // 0x40
+		::System::Net::Sockets::TcpListener* BCEPDMDCBLA; // 0x18
+		::System::Threading::Thread* PFHBJADNNIE; // 0x20
+		::System::Net::Sockets::TcpClient* NACIAGGICKM; // 0x28
+		::System::Collections::Concurrent::ConcurrentQueue_1<::PKBCFHNDBKB*>* IEKNLIBAADF; // 0x30
+		::NapProfiler::FpsCalc* JPLIEANKPKJ; // 0x38
+		::System::String* BJNNKLDJCCI; // 0x40
 
 		::System::Void _ctor()
 		{
@@ -76,9 +76,9 @@ namespace NapProfiler
 			return ((::System::Single(*)())((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_QUERYFPS_OFFSET))();
 		}
 
-		static ::System::Void SendData(::MEKLFHEOCDC* LJBPECKCCEA)
+		static ::System::Void SendData(::PKBCFHNDBKB* PHHDCIKMJBO)
 		{
-			return ((::System::Void(*)(::MEKLFHEOCDC*))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_SENDDATA_OFFSET))(LJBPECKCCEA);
+			return ((::System::Void(*)(::PKBCFHNDBKB*))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_SENDDATA_OFFSET))(PHHDCIKMJBO);
 		}
 
 		static ::System::Void StopServer()
@@ -106,9 +106,9 @@ namespace NapProfiler
 			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_GETFPS_OFFSET))(this);
 		}
 
-		::System::Void AppendData(::MEKLFHEOCDC* LJBPECKCCEA)
+		::System::Void AppendData(::PKBCFHNDBKB* PHHDCIKMJBO)
 		{
-			return ((::System::Void(*)(::PVOID, ::MEKLFHEOCDC*))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_APPENDDATA_OFFSET))(this, LJBPECKCCEA);
+			return ((::System::Void(*)(::PVOID, ::PKBCFHNDBKB*))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_APPENDDATA_OFFSET))(this, PHHDCIKMJBO);
 		}
 
 		::System::Void Close()
@@ -116,19 +116,19 @@ namespace NapProfiler
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_CLOSE_OFFSET))(this);
 		}
 
-		::System::String* MNMLODIGJFJ()
+		::System::Void MPEABFNEAGN()
 		{
-			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_MNMLODIGJFJ_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_MPEABFNEAGN_OFFSET))(this);
 		}
 
-		::System::Void MAGKIFNFMLD()
+		::System::String* ANBCPOHAFCH()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_MAGKIFNFMLD_OFFSET))(this);
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_ANBCPOHAFCH_OFFSET))(this);
 		}
 
-		::System::Void HADEPEEANED()
+		::System::Void GAJDAJHIOLG()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_HADEPEEANED_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NAPPROFILER_PROFILERSERVER_GAJDAJHIOLG_OFFSET))(this);
 		}
 	};
 }

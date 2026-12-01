@@ -5,12 +5,12 @@
 namespace MoleMole { class UIGeneralTipsPopWindowController; }
 namespace MoleMole { class UIZenkovLotteryGamePageController; }
 
-#define MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS71_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1671BAE0)
-#define MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS71_0__PUSHTIP_B__0_OFFSET UNITYSDK_OFFSET(0x1671BAF0)
+#define MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS71_0__CTOR_OFFSET UNITYSDK_OFFSET(0x14FB8230)
+#define MOLEMOLE_UIZENKOVLOTTERYGAMEPAGECONTROLLER___C__DISPLAYCLASS71_0__PUSHTIP_B__0_OFFSET UNITYSDK_OFFSET(0x14FB8240)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIZenkovLotteryGamePageController___c__DisplayClass71_0_TypeDefinitionIndex = 57267;
+	inline static constexpr unsigned int UIZenkovLotteryGamePageController___c__DisplayClass71_0_TypeDefinitionIndex = 53255;
 
 	class UIZenkovLotteryGamePageController___c__DisplayClass71_0 : public ::System::Object
 	{

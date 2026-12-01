@@ -6,11 +6,11 @@
 
 namespace UnityEngine::EventSystems { class AxisEventData; }
 
-#define UNITYENGINE_INPUTSYSTEM_UI_NAVIGATIONMODEL_RESET_OFFSET UNITYSDK_OFFSET(0x8B7D30)
+#define UNITYENGINE_INPUTSYSTEM_UI_NAVIGATIONMODEL_RESET_OFFSET UNITYSDK_OFFSET(0x933EE0)
 
 namespace UnityEngine::InputSystem::UI
 {
-	inline static constexpr unsigned int NavigationModel_TypeDefinitionIndex = 31839;
+	inline static constexpr unsigned int NavigationModel_TypeDefinitionIndex = 32747;
 
 	struct alignas(8) NavigationModel
 	{

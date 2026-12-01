@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define PARADOXNOTION_DESIGN_FIELDDROPDOWNATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E9D84C0)
+#define PARADOXNOTION_DESIGN_FIELDDROPDOWNATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x20107EE0)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int FieldDropDownAttribute_TypeDefinitionIndex = 30435;
+	inline static constexpr unsigned int FieldDropDownAttribute_TypeDefinitionIndex = 30729;
 
 	class FieldDropDownAttribute : public ::ParadoxNotion::Design::DrawerAttribute
 	{

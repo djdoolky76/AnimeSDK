@@ -3,13 +3,13 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GPUGrassBillboardSourceMaterialSwitchStage_TypeDefinitionIndex = 27076;
+	inline static constexpr unsigned int GPUGrassBillboardSourceMaterialSwitchStage_TypeDefinitionIndex = 27953;
 
 	enum class GPUGrassBillboardSourceMaterialSwitchStage : ::System::Int32
 	{
 		LOD0 = 0,
-		LOD2 = 2,
 		DistanceCulled = 3,
+		LOD2 = 2,
 		LOD1 = 1,
 	};
 }

@@ -7,24 +7,24 @@
 #include "unitysdk/UnityEngine/Rendering/Universal/GraphicSettings_EParticleLodLevel.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/GraphicSettings_EParticleResolutionLevel.h"
 
-#define MOLEMOLE_PARTICLEQUALITYPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1249B8E0)
+#define MOLEMOLE_PARTICLEQUALITYPROFILECONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x14811910)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ParticleQualityProfileContext_TypeDefinitionIndex = 79753;
+	inline static constexpr unsigned int ParticleQualityProfileContext_TypeDefinitionIndex = 61425;
 
 	class ParticleQualityProfileContext : public ::MoleMole::GraphicSettingProfileContextBase
 	{
 	public:
-		::UnityEngine::Rendering::Universal::GraphicSettings_EParticleLodLevel ParticleLodLevel; // 0x18
-		::UnityEngine::Rendering::Universal::GraphicSettings_EParticleLightLevel ParticleLightLevel; // 0x1C
-		::UnityEngine::Rendering::Universal::GraphicSettings_EDamageDecalQuality DamageDecalQuality; // 0x20
-		::System::Boolean DisableCutMarks; // 0x24
-		::System::Boolean DisableAbilityActionEffect; // 0x25
-		::System::Boolean DisableGhostEffect; // 0x26
-		::System::Boolean DisableDropItemBornIdleEffect; // 0x27
-		::MoleMole::EMaterialModifierPerformanceLevel MaterialModifierPerformanceLevel; // 0x28
-		::UnityEngine::Rendering::Universal::GraphicSettings_EParticleResolutionLevel ParticleResolutionLevel; // 0x2C
+		::UnityEngine::Rendering::Universal::GraphicSettings_EParticleResolutionLevel ParticleResolutionLevel; // 0x18
+		::System::Boolean DisableCutMarks; // 0x1C
+		::System::Boolean DisableGhostEffect; // 0x1D
+		::System::Boolean DisableAbilityActionEffect; // 0x1E
+		::System::Boolean DisableDropItemBornIdleEffect; // 0x1F
+		::UnityEngine::Rendering::Universal::GraphicSettings_EParticleLightLevel ParticleLightLevel; // 0x20
+		::UnityEngine::Rendering::Universal::GraphicSettings_EDamageDecalQuality DamageDecalQuality; // 0x24
+		::UnityEngine::Rendering::Universal::GraphicSettings_EParticleLodLevel ParticleLodLevel; // 0x28
+		::MoleMole::EMaterialModifierPerformanceLevel MaterialModifierPerformanceLevel; // 0x2C
 
 		::System::Void _ctor()
 		{

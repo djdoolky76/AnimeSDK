@@ -4,9 +4,9 @@
 namespace System { class String; }
 namespace System::IO { class SearchResult; }
 
-#define SYSTEM_IO_STRINGRESULTHANDLER_CREATEOBJECT_OFFSET UNITYSDK_OFFSET(0x1E6CD840)
-#define SYSTEM_IO_STRINGRESULTHANDLER_ISRESULTINCLUDED_OFFSET UNITYSDK_OFFSET(0x1E6CD7E0)
-#define SYSTEM_IO_STRINGRESULTHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6CD7C0)
+#define SYSTEM_IO_STRINGRESULTHANDLER_CREATEOBJECT_OFFSET UNITYSDK_OFFSET(0x1FE17F00)
+#define SYSTEM_IO_STRINGRESULTHANDLER_ISRESULTINCLUDED_OFFSET UNITYSDK_OFFSET(0x1FE17EA0)
+#define SYSTEM_IO_STRINGRESULTHANDLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE17E80)
 
 namespace System::IO
 {
@@ -15,8 +15,8 @@ namespace System::IO
 	class StringResultHandler
 	{
 	public:
-		::System::Boolean _includeDirs; // 0x10
-		::System::Boolean _includeFiles; // 0x11
+		::System::Boolean _includeFiles; // 0x10
+		::System::Boolean _includeDirs; // 0x11
 
 		::System::Void _ctor(::System::Boolean includeFiles, ::System::Boolean includeDirs)
 		{

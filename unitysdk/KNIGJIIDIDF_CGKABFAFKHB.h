@@ -1,0 +1,88 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KNIGJIIDIDF_IDOECEALCAN.h"
+#include "unitysdk/System/Object.h"
+
+class KNIGJIIDIDF;
+namespace UnityEngine { class GameObject; }
+namespace UnityEngine::UI { class Button; }
+namespace UnityEngine::UI { class Image; }
+namespace UnityEngine::UI { class Text; }
+
+#define KNIGJIIDIDF_CGKABFAFKHB_DHHPIPGIEKA_OFFSET UNITYSDK_OFFSET(0x15953860)
+#define KNIGJIIDIDF_CGKABFAFKHB_EKLNFHKAOLF_OFFSET UNITYSDK_OFFSET(0x15953D00)
+#define KNIGJIIDIDF_CGKABFAFKHB_HKJCNHLNEIN_OFFSET UNITYSDK_OFFSET(0x15953EB0)
+#define KNIGJIIDIDF_CGKABFAFKHB_JNKHEBLNCKE_OFFSET UNITYSDK_OFFSET(0x15953E00)
+#define KNIGJIIDIDF_CGKABFAFKHB_JODINGKICKG_OFFSET UNITYSDK_OFFSET(0x15953AB0)
+#define KNIGJIIDIDF_CGKABFAFKHB_KBMCCJFGBFI_OFFSET UNITYSDK_OFFSET(0x15953710)
+#define KNIGJIIDIDF_CGKABFAFKHB_LFEPLHKODCB_OFFSET UNITYSDK_OFFSET(0x15953800)
+#define KNIGJIIDIDF_CGKABFAFKHB_LMIINKBAKOD_OFFSET UNITYSDK_OFFSET(0x15952FA0)
+#define KNIGJIIDIDF_CGKABFAFKHB_NMOKLCFKDMK_OFFSET UNITYSDK_OFFSET(0x159537C0)
+#define KNIGJIIDIDF_CGKABFAFKHB__CTOR_OFFSET UNITYSDK_OFFSET(0x15952F70)
+
+inline static constexpr unsigned int KNIGJIIDIDF_CGKABFAFKHB_TypeDefinitionIndex = 78286;
+
+class KNIGJIIDIDF_CGKABFAFKHB : public ::System::Object
+{
+public:
+	::KNIGJIIDIDF* IHLDAGIKMKN; // 0x10
+	::UnityEngine::UI::Text* ODCLLKNCAHA; // 0x18
+	::UnityEngine::UI::Text* DDGBGJNIEMB; // 0x20
+	::UnityEngine::UI::Image* PEAMMBJHFOP; // 0x28
+	::UnityEngine::GameObject* FLMBHOFPEPN; // 0x30
+	::UnityEngine::UI::Button* GHEGMFIDFIL; // 0x38
+	::UnityEngine::UI::Button* DLLOPPHKPCH; // 0x40
+	::UnityEngine::UI::Text* HPLENCHOAFP; // 0x48
+	::KNIGJIIDIDF_IDOECEALCAN EDLHIBBHHIK; // 0x50
+	::System::Boolean ONMGKELJEKE; // 0x54
+
+	::System::Void _ctor(::UnityEngine::GameObject* FLMBHOFPEPN, ::KNIGJIIDIDF* IHLDAGIKMKN, ::KNIGJIIDIDF_IDOECEALCAN EDLHIBBHHIK)
+	{
+		return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::KNIGJIIDIDF*, ::KNIGJIIDIDF_IDOECEALCAN))((::PBYTE)hIl2Cpp + KNIGJIIDIDF_CGKABFAFKHB__CTOR_OFFSET))(this, FLMBHOFPEPN, IHLDAGIKMKN, EDLHIBBHHIK);
+	}
+
+	::System::Boolean NMOKLCFKDMK()
+	{
+		return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + KNIGJIIDIDF_CGKABFAFKHB_NMOKLCFKDMK_OFFSET))(this);
+	}
+
+	::System::Void KBMCCJFGBFI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNIGJIIDIDF_CGKABFAFKHB_KBMCCJFGBFI_OFFSET))(this);
+	}
+
+	::System::Void EKLNFHKAOLF()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNIGJIIDIDF_CGKABFAFKHB_EKLNFHKAOLF_OFFSET))(this);
+	}
+
+	::System::Void LFEPLHKODCB()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNIGJIIDIDF_CGKABFAFKHB_LFEPLHKODCB_OFFSET))(this);
+	}
+
+	::System::Void DHHPIPGIEKA()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNIGJIIDIDF_CGKABFAFKHB_DHHPIPGIEKA_OFFSET))(this);
+	}
+
+	::System::Void HKJCNHLNEIN()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNIGJIIDIDF_CGKABFAFKHB_HKJCNHLNEIN_OFFSET))(this);
+	}
+
+	::System::Void JNKHEBLNCKE(::System::Boolean PEAMMBJHFOP)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + KNIGJIIDIDF_CGKABFAFKHB_JNKHEBLNCKE_OFFSET))(this, PEAMMBJHFOP);
+	}
+
+	::System::Void LMIINKBAKOD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNIGJIIDIDF_CGKABFAFKHB_LMIINKBAKOD_OFFSET))(this);
+	}
+
+	::System::Void JODINGKICKG()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNIGJIIDIDF_CGKABFAFKHB_JODINGKICKG_OFFSET))(this);
+	}
+};

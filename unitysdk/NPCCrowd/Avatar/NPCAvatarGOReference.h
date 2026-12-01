@@ -23,46 +23,47 @@ namespace miHoYoEmotion { class ClipShapeManager; }
 namespace miHoYoEmotion { class EmoSync; }
 namespace miHoYoEmotion { class EyeKey; }
 
-#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_GET_GOPOS_OFFSET UNITYSDK_OFFSET(0x106C1740)
-#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_GET_GOROT_OFFSET UNITYSDK_OFFSET(0x106C1AE0)
-#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_GET_GO_OFFSET UNITYSDK_OFFSET(0x106C1720)
-#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_SET_GOPOS_OFFSET UNITYSDK_OFFSET(0x106C1930)
-#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_SET_GOROT_OFFSET UNITYSDK_OFFSET(0x106C1CB0)
-#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_SET_GO_OFFSET UNITYSDK_OFFSET(0x106C1730)
-#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x106C1E50)
+#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_GET_GOPOS_OFFSET UNITYSDK_OFFSET(0x1181DBE0)
+#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_GET_GOROT_OFFSET UNITYSDK_OFFSET(0x1181DF80)
+#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_GET_GO_OFFSET UNITYSDK_OFFSET(0x1181DBC0)
+#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_SET_GOPOS_OFFSET UNITYSDK_OFFSET(0x1181DDD0)
+#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_SET_GOROT_OFFSET UNITYSDK_OFFSET(0x1181E150)
+#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE_SET_GO_OFFSET UNITYSDK_OFFSET(0x1181DBD0)
+#define NPCCROWD_AVATAR_NPCAVATARGOREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1181E2F0)
 
 namespace NPCCrowd::Avatar
 {
-	inline static constexpr unsigned int NPCAvatarGOReference_TypeDefinitionIndex = 60231;
+	inline static constexpr unsigned int NPCAvatarGOReference_TypeDefinitionIndex = 47648;
 
 	class NPCAvatarGOReference : public ::System::Object
 	{
 	public:
-		::MoleMole::MonoFeaturePoint* monoFeaturePointComp; // 0x10
-		::miHoYoEmotion::ClipShapeManager* clipShapeManager; // 0x18
-		::System::Collections::Generic::List_1<::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo*>* parts; // 0x20
-		::UnityEngine::MdbComponent* partMdbComponent; // 0x28
-		::UnityEngine::AI::NavMeshObstacle* navObs; // 0x30
-		::miHoYoEmotion::EmoSync* emoSync; // 0x38
-		::NPCCrowd::Avatar::NPCAvatarGOReferenceSimpleModelComponentInfo* simpleModelComponentInfo; // 0x40
-		::UnityEngine::Animator* animator; // 0x48
-		::System::Threading::CancellationTokenSource* partMdbLodTaskToken; // 0x50
+		::UnityEngine::MdbComponent* partMdbComponent; // 0x10
+		::MoleMole::MonoItemState* monoItemStateComp; // 0x18
+		::UnityEngine::GameObject* audioEmitter; // 0x20
+		::UnityEngine::Collider* collider; // 0x28
+		::miHoYoEmotion::EyeKey* eyeKey; // 0x30
+		::MoleMole::MonoFeaturePoint* monoFeaturePointComp; // 0x38
+		::System::Threading::CancellationTokenSource* partMdbLodTaskToken; // 0x40
+		::miHoYoEmotion::ClipShapeManager* clipShapeManager; // 0x48
+		::UnityEngine::AI::NavMeshObstacle* navObs; // 0x50
 		::UnityEngine::Rigidbody* rigid; // 0x58
-		::MoleMole::MonoInteractionPoint* monoInteractionPointComp; // 0x60
-		::NPCCrowd::Avatar::NPCAvatarGOReferenceShadowProxyComponentInfo* shadowProxyComponentInfo; // 0x68
-		::UnityEngine::GameObject* audioEmitter; // 0x70
+		::NPCCrowd::Avatar::NPCAvatarGOReferenceSimpleModelComponentInfo* simpleModelComponentInfo; // 0x60
+		::UnityEngine::Animator* animator; // 0x68
+		::MoleMole::MonoInteractionPoint* monoInteractionPointComp; // 0x70
 		::UnityEngine::GameObject* _go; // 0x78
 		::NPCCrowd::NPCMonoDelegate* monoDelegate; // 0x80
-		::MoleMole::MonoItemState* monoItemStateComp; // 0x88
-		::UnityEngine::Collider* collider; // 0x90
-		::miHoYoEmotion::EyeKey* eyeKey; // 0x98
-		::System::Int32 id; // 0xA0
-		::System::Int32 shadowProxyMeshIndex; // 0xA4
-		::UnityEngine::Vector3 bornPosition; // 0xA8
-		::System::UInt32 audioLoopEventID; // 0xB4
-		::System::Single audioLastTriggerTime; // 0xB8
-		::UnityEngine::Quaternion bornRot; // 0xBC
-		::System::Boolean audioEnableTrigger; // 0xCC
+		::System::Collections::Generic::List_1<::NPCCrowd::Avatar::NPCAvatarGOReferenceComponentInfo*>* parts; // 0x88
+		::NPCCrowd::Avatar::NPCAvatarGOReferenceShadowProxyComponentInfo* shadowProxyComponentInfo; // 0x90
+		::miHoYoEmotion::EmoSync* emoSync; // 0x98
+		::System::Single audioLastTriggerTime; // 0xA0
+		::UnityEngine::Quaternion bornRot; // 0xA4
+		::UnityEngine::Vector3 bornPosition; // 0xB4
+		::System::Int32 shadowProxyMeshIndex; // 0xC0
+		::System::Int32 id; // 0xC4
+		::System::Boolean audioEnableTrigger; // 0xC8
+		::System::Byte _padding0[0x3];
+		::System::UInt32 audioLoopEventID; // 0xCC
 
 		::System::Void _ctor()
 		{

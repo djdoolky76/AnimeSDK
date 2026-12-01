@@ -7,11 +7,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_CONFIGSPECIALEFFECTHITWALL__CTOR_OFFSET UNITYSDK_OFFSET(0x190A7F00)
+#define MOLEMOLE_CONFIG_CONFIGSPECIALEFFECTHITWALL__CTOR_OFFSET UNITYSDK_OFFSET(0x1D893370)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigSpecialEffectHitWall_TypeDefinitionIndex = 45778;
+	inline static constexpr unsigned int ConfigSpecialEffectHitWall_TypeDefinitionIndex = 41154;
 
 	class ConfigSpecialEffectHitWall : public ::Foundation::MihoyoSerializedScriptableObject
 	{

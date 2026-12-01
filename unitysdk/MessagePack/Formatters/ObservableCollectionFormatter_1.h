@@ -3,7 +3,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int ObservableCollectionFormatter_1_TypeDefinitionIndex = 30190;
+	inline static constexpr unsigned int ObservableCollectionFormatter_1_TypeDefinitionIndex = 31348;
 
 	template <typename T>
 	class ObservableCollectionFormatter_1

@@ -7,35 +7,35 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace UnrealTypes { class Object; }
 
-#define UNREALTYPES_OBJECTHASHTABLES_ADDTONAMEHASH_OFFSET UNITYSDK_OFFSET(0x1E2AF590)
-#define UNREALTYPES_OBJECTHASHTABLES_ADDTOOUTERHASH_OFFSET UNITYSDK_OFFSET(0x1E2AF6E0)
-#define UNREALTYPES_OBJECTHASHTABLES_ADDTOOUTERMAP_OFFSET UNITYSDK_OFFSET(0x1E2AF830)
-#define UNREALTYPES_OBJECTHASHTABLES_FINDOBJECTBYTYPEID_OFFSET UNITYSDK_OFFSET(0x1E2B0370)
-#define UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMNAMEHASH_OFFSET UNITYSDK_OFFSET(0x1E2AF980)
-#define UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMOUTERHASH_OFFSET UNITYSDK_OFFSET(0x1E2AFA90)
-#define UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMOUTERMAP_OFFSET UNITYSDK_OFFSET(0x1E2AFBA0)
-#define UNREALTYPES_OBJECTHASHTABLES__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2B04A0)
-#define UNREALTYPES_OBJECTHASHTABLES__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2B01E0)
+#define UNREALTYPES_OBJECTHASHTABLES_ADDTONAMEHASH_OFFSET UNITYSDK_OFFSET(0x1F74D120)
+#define UNREALTYPES_OBJECTHASHTABLES_ADDTOOUTERHASH_OFFSET UNITYSDK_OFFSET(0x1F74D340)
+#define UNREALTYPES_OBJECTHASHTABLES_ADDTOOUTERMAP_OFFSET UNITYSDK_OFFSET(0x1F74D560)
+#define UNREALTYPES_OBJECTHASHTABLES_FINDOBJECTBYTYPEID_OFFSET UNITYSDK_OFFSET(0x1F74E1E0)
+#define UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMNAMEHASH_OFFSET UNITYSDK_OFFSET(0x1F74D780)
+#define UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMOUTERHASH_OFFSET UNITYSDK_OFFSET(0x1F74D890)
+#define UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMOUTERMAP_OFFSET UNITYSDK_OFFSET(0x1F74D9A0)
+#define UNREALTYPES_OBJECTHASHTABLES__CCTOR_OFFSET UNITYSDK_OFFSET(0x1F74E310)
+#define UNREALTYPES_OBJECTHASHTABLES__CTOR_OFFSET UNITYSDK_OFFSET(0x1F74E020)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int ObjectHashTables_TypeDefinitionIndex = 27795;
+	inline static constexpr unsigned int ObjectHashTables_TypeDefinitionIndex = 28688;
 
 	class ObjectHashTables : public ::System::Object
 	{
 	public:
 		static ::UnrealTypes::ObjectHashTables** StaticGet_Instance()
 		{
-			return (::UnrealTypes::ObjectHashTables**)Il2CppClass::FromTypeDefinitionIndex(ObjectHashTables_TypeDefinitionIndex)->GetStaticField(0x24F60);
+			return (::UnrealTypes::ObjectHashTables**)Il2CppClass::FromTypeDefinitionIndex(ObjectHashTables_TypeDefinitionIndex)->GetStaticField(0x26350);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>>** StaticGet_TypeId2ObjectHandle()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>>**)Il2CppClass::FromTypeDefinitionIndex(ObjectHashTables_TypeDefinitionIndex)->GetStaticField(0x24F68);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>>**)Il2CppClass::FromTypeDefinitionIndex(ObjectHashTables_TypeDefinitionIndex)->GetStaticField(0x26358);
 		}
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::HashSet_1<::System::Int32>*>* ObjectOuterMap; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::HashSet_1<::System::Int32>*>* Hash; // 0x18
-		::System::Object* Lock; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::HashSet_1<::System::Int32>*>* HashOuter; // 0x28
+		::System::Collections::Generic::Dictionary_2<::UnrealTypes::Object*, ::System::Collections::Generic::HashSet_1<::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>>*>* ObjectOuterMap; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::HashSet_1<::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>>*>* Hash; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::HashSet_1<::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>>*>* HashOuter; // 0x20
+		::System::Object* Lock; // 0x28
 
 		::System::Void _ctor()
 		{
@@ -47,34 +47,34 @@ namespace UnrealTypes
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES__CCTOR_OFFSET))();
 		}
 
-		::System::Boolean AddToNameHash(::System::Int32 hash, ::System::Int32 objectIndex)
+		::System::Boolean AddToNameHash(::System::Int32 hash, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*> objectHandle)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_ADDTONAMEHASH_OFFSET))(this, hash, objectIndex);
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_ADDTONAMEHASH_OFFSET))(this, hash, objectHandle);
 		}
 
-		::System::Boolean RemoveFromNameHash(::System::Int32 hash, ::System::Int32 objectIndex)
+		::System::Boolean RemoveFromNameHash(::System::Int32 hash, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*> objectHandle)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMNAMEHASH_OFFSET))(this, hash, objectIndex);
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMNAMEHASH_OFFSET))(this, hash, objectHandle);
 		}
 
-		::System::Boolean AddToOuterHash(::System::Int32 outerHash, ::System::Int32 objectIndex)
+		::System::Boolean AddToOuterHash(::System::Int32 outerHash, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*> objectHandle)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_ADDTOOUTERHASH_OFFSET))(this, outerHash, objectIndex);
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_ADDTOOUTERHASH_OFFSET))(this, outerHash, objectHandle);
 		}
 
-		::System::Boolean RemoveFromOuterHash(::System::Int32 outerHash, ::System::Int32 objectIndex)
+		::System::Boolean RemoveFromOuterHash(::System::Int32 outerHash, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*> objectHandle)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMOUTERHASH_OFFSET))(this, outerHash, objectIndex);
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMOUTERHASH_OFFSET))(this, outerHash, objectHandle);
 		}
 
-		::System::Boolean AddToOuterMap(::System::Int32 outerObjectIndex, ::System::Int32 objectIndex)
+		::System::Boolean AddToOuterMap(::UnrealTypes::Object* outer, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*> objectHandle)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_ADDTOOUTERMAP_OFFSET))(this, outerObjectIndex, objectIndex);
+			return ((::System::Boolean(*)(::PVOID, ::UnrealTypes::Object*, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_ADDTOOUTERMAP_OFFSET))(this, outer, objectHandle);
 		}
 
-		::System::Boolean RemoveFromOuterMap(::System::Int32 outerObjectIndex, ::System::Int32 objectIndex)
+		::System::Boolean RemoveFromOuterMap(::UnrealTypes::Object* outer, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*> objectHandle)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMOUTERMAP_OFFSET))(this, outerObjectIndex, objectIndex);
+			return ((::System::Boolean(*)(::PVOID, ::UnrealTypes::Object*, ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*>))((::PBYTE)hIl2Cpp + UNREALTYPES_OBJECTHASHTABLES_REMOVEFROMOUTERMAP_OFFSET))(this, outer, objectHandle);
 		}
 
 		static ::UnrealTypes::TObjectHandle_1<::UnrealTypes::Object*> FindObjectByTypeId(::System::UInt32 typeId)

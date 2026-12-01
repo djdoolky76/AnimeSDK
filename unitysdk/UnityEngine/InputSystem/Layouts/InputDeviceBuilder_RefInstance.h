@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTDEVICEBUILDER_REFINSTANCE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x938E90)
+#define UNITYENGINE_INPUTSYSTEM_LAYOUTS_INPUTDEVICEBUILDER_REFINSTANCE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x9BCED0)
 
 namespace UnityEngine::InputSystem::Layouts
 {
-	inline static constexpr unsigned int InputDeviceBuilder_RefInstance_TypeDefinitionIndex = 32067;
+	inline static constexpr unsigned int InputDeviceBuilder_RefInstance_TypeDefinitionIndex = 32975;
 
 	struct alignas(4) InputDeviceBuilder_RefInstance
 	{

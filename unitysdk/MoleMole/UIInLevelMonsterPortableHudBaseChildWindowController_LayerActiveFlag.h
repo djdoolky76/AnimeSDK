@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelMonsterPortableHudBaseChildWindowController_LayerActiveFlag_TypeDefinitionIndex = 44711;
+	inline static constexpr unsigned int UIInLevelMonsterPortableHudBaseChildWindowController_LayerActiveFlag_TypeDefinitionIndex = 56007;
 
 	enum class UIInLevelMonsterPortableHudBaseChildWindowController_LayerActiveFlag : ::System::Int32
 	{

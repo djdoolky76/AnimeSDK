@@ -3,7 +3,7 @@
 
 namespace PipelineCamera::Demo::Movement
 {
-	inline static constexpr unsigned int DemoMovementAction_TypeDefinitionIndex = 36421;
+	inline static constexpr unsigned int DemoMovementAction_TypeDefinitionIndex = 37339;
 
 	enum class DemoMovementAction : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOUNDATION_VIEWOBJECT_VIEWOBJECTCONST_ISDYNAMICCONFIGID_OFFSET UNITYSDK_OFFSET(0xBB7BF40)
+#define FOUNDATION_VIEWOBJECT_VIEWOBJECTCONST_ISDYNAMICCONFIGID_OFFSET UNITYSDK_OFFSET(0x12D73440)
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectConst_TypeDefinitionIndex = 78361;
+	inline static constexpr unsigned int ViewObjectConst_TypeDefinitionIndex = 87055;
 
 	class ViewObjectConst : public ::System::Object
 	{

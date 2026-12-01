@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESCOREFILLBARPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFFFC90)
+#define MOLEMOLE_ARCADE_SNAKEDEMO_SNAKESCOREFILLBARPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x21551640)
 
 namespace MoleMole::Arcade::SnakeDemo
 {
-	inline static constexpr unsigned int SnakeScoreFillBarParam_TypeDefinitionIndex = 96600;
+	inline static constexpr unsigned int SnakeScoreFillBarParam_TypeDefinitionIndex = 100618;
 
 	class SnakeScoreFillBarParam : public ::UnityEngine::MonoBehaviour
 	{

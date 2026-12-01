@@ -7,13 +7,13 @@ namespace System { class Exception; }
 namespace System::Threading { class ManualResetEvent; }
 namespace System::Threading { class WaitHandle; }
 
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_COMPLETE_1_OFFSET UNITYSDK_OFFSET(0x1DBA5C50)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_COMPLETE_OFFSET UNITYSDK_OFFSET(0x1DBA5C40)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ASYNCSTATE_OFFSET UNITYSDK_OFFSET(0x1DBA5D90)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ASYNCWAITHANDLE_OFFSET UNITYSDK_OFFSET(0x1DBA5DA0)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_COMPLETEDSYNCHRONOUSLY_OFFSET UNITYSDK_OFFSET(0x1DBA5EB0)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ISCOMPLETED_OFFSET UNITYSDK_OFFSET(0x1DBA5EC0)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1DBA5F70)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_COMPLETE_1_OFFSET UNITYSDK_OFFSET(0x1F23A010)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_COMPLETE_OFFSET UNITYSDK_OFFSET(0x1F23A000)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ASYNCSTATE_OFFSET UNITYSDK_OFFSET(0x1F23A150)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ASYNCWAITHANDLE_OFFSET UNITYSDK_OFFSET(0x1F23A160)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_COMPLETEDSYNCHRONOUSLY_OFFSET UNITYSDK_OFFSET(0x1F23A270)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ISCOMPLETED_OFFSET UNITYSDK_OFFSET(0x1F23A280)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT__CTOR_OFFSET UNITYSDK_OFFSET(0x1F23A330)
 
 namespace System::Net
 {
@@ -22,17 +22,17 @@ namespace System::Net
 	class HttpStreamAsyncResult : public ::System::Object
 	{
 	public:
-		::System::Object* locker; // 0x10
-		::System::Exception* Error; // 0x18
-		::System::Object* State; // 0x20
-		::System::Threading::ManualResetEvent* handle; // 0x28
-		::System::AsyncCallback* Callback; // 0x30
-		::Il2CppArray<::System::Byte>* Buffer; // 0x38
+		::System::Object* State; // 0x10
+		::Il2CppArray<::System::Byte>* Buffer; // 0x18
+		::System::AsyncCallback* Callback; // 0x20
+		::System::Object* locker; // 0x28
+		::System::Threading::ManualResetEvent* handle; // 0x30
+		::System::Exception* Error; // 0x38
 		::System::Int32 SynchRead; // 0x40
-		::System::Int32 Offset; // 0x44
-		::System::Boolean completed; // 0x48
+		::System::Boolean completed; // 0x44
 		::System::Byte _padding0[0x3];
-		::System::Int32 Count; // 0x4C
+		::System::Int32 Count; // 0x48
+		::System::Int32 Offset; // 0x4C
 
 		::System::Void _ctor()
 		{

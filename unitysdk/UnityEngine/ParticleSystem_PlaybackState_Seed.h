@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystem_PlaybackState_Seed_TypeDefinitionIndex = 7724;
+	inline static constexpr unsigned int ParticleSystem_PlaybackState_Seed_TypeDefinitionIndex = 7731;
 
 	struct alignas(4) ParticleSystem_PlaybackState_Seed
 	{

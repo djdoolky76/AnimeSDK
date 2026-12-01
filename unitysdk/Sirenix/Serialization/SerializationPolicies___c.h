@@ -5,25 +5,25 @@
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Reflection { class MemberInfo; }
 
-#define SIRENIX_SERIALIZATION_SERIALIZATIONPOLICIES___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x20032F00)
-#define SIRENIX_SERIALIZATION_SERIALIZATIONPOLICIES___C__CTOR_OFFSET UNITYSDK_OFFSET(0x20032F40)
-#define SIRENIX_SERIALIZATION_SERIALIZATIONPOLICIES___C__GET_EVERYTHING_B__6_0_OFFSET UNITYSDK_OFFSET(0x20032F50)
-#define SIRENIX_SERIALIZATION_SERIALIZATIONPOLICIES___C__GET_STRICT_B__10_0_OFFSET UNITYSDK_OFFSET(0x20032FE0)
+#define SIRENIX_SERIALIZATION_SERIALIZATIONPOLICIES___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x217AF490)
+#define SIRENIX_SERIALIZATION_SERIALIZATIONPOLICIES___C__CTOR_OFFSET UNITYSDK_OFFSET(0x217AF4D0)
+#define SIRENIX_SERIALIZATION_SERIALIZATIONPOLICIES___C__GET_EVERYTHING_B__6_0_OFFSET UNITYSDK_OFFSET(0x217AF4E0)
+#define SIRENIX_SERIALIZATION_SERIALIZATIONPOLICIES___C__GET_STRICT_B__10_0_OFFSET UNITYSDK_OFFSET(0x217AF570)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int SerializationPolicies___c_TypeDefinitionIndex = 7545;
+	inline static constexpr unsigned int SerializationPolicies___c_TypeDefinitionIndex = 7550;
 
 	class SerializationPolicies___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SerializationPolicies___c_TypeDefinitionIndex)->GetStaticField(0x63B0);
-		}
 		static ::System::Func_2<::System::Reflection::MemberInfo*, ::System::Boolean>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::System::Reflection::MemberInfo*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(SerializationPolicies___c_TypeDefinitionIndex)->GetStaticField(0x63B8);
+			return (::System::Func_2<::System::Reflection::MemberInfo*, ::System::Boolean>**)Il2CppClass::FromTypeDefinitionIndex(SerializationPolicies___c_TypeDefinitionIndex)->GetStaticField(0x63B0);
+		}
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SerializationPolicies___c_TypeDefinitionIndex)->GetStaticField(0x63B8);
 		}
 		static ::System::Func_2<::System::Reflection::MemberInfo*, ::System::Boolean>** StaticGet___9__6_0()
 		{

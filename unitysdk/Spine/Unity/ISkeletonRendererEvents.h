@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int ISkeletonRendererEvents_TypeDefinitionIndex = 38184;
+	inline static constexpr unsigned int ISkeletonRendererEvents_TypeDefinitionIndex = 39104;
 
 	class ISkeletonRendererEvents
 	{

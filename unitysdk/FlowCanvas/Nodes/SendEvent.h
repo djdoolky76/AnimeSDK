@@ -4,12 +4,12 @@
 namespace NodeCanvas::Framework { class GraphOwner; }
 namespace System { class String; }
 
-#define FLOWCANVAS_NODES_SENDEVENT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D5D2560)
-#define FLOWCANVAS_NODES_SENDEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D5D2590)
+#define FLOWCANVAS_NODES_SENDEVENT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EC86C50)
+#define FLOWCANVAS_NODES_SENDEVENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1EC86C80)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int SendEvent_TypeDefinitionIndex = 30040;
+	inline static constexpr unsigned int SendEvent_TypeDefinitionIndex = 31254;
 
 	class SendEvent
 	{

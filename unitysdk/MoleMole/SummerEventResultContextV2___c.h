@@ -7,24 +7,24 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MOLEMOLE_SUMMEREVENTRESULTCONTEXTV2___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1311C0E0)
-#define MOLEMOLE_SUMMEREVENTRESULTCONTEXTV2___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1311C120)
-#define MOLEMOLE_SUMMEREVENTRESULTCONTEXTV2___C__GET_ROWDATALIST_B__10_0_OFFSET UNITYSDK_OFFSET(0x1311C130)
+#define MOLEMOLE_SUMMEREVENTRESULTCONTEXTV2___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x17D63BE0)
+#define MOLEMOLE_SUMMEREVENTRESULTCONTEXTV2___C__CTOR_OFFSET UNITYSDK_OFFSET(0x17D63C20)
+#define MOLEMOLE_SUMMEREVENTRESULTCONTEXTV2___C__GET_ROWDATALIST_B__10_0_OFFSET UNITYSDK_OFFSET(0x17D63C30)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SummerEventResultContextV2___c_TypeDefinitionIndex = 71263;
+	inline static constexpr unsigned int SummerEventResultContextV2___c_TypeDefinitionIndex = 57634;
 
 	class SummerEventResultContextV2___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SummerEventResultContextV2___c_TypeDefinitionIndex)->GetStaticField(0x34B40);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(SummerEventResultContextV2___c_TypeDefinitionIndex)->GetStaticField(0x37140);
 		}
 		static ::System::Func_2<::System::ValueTuple_2<::System::String*, ::System::String*>, ::System::Object*>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::System::ValueTuple_2<::System::String*, ::System::String*>, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(SummerEventResultContextV2___c_TypeDefinitionIndex)->GetStaticField(0x34B48);
+			return (::System::Func_2<::System::ValueTuple_2<::System::String*, ::System::String*>, ::System::Object*>**)Il2CppClass::FromTypeDefinitionIndex(SummerEventResultContextV2___c_TypeDefinitionIndex)->GetStaticField(0x37148);
 		}
 
 		static ::System::Void _cctor()

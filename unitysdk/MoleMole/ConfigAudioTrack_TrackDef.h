@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIGAUDIOTRACK_TRACKDEF__CTOR_OFFSET UNITYSDK_OFFSET(0x1654A0F0)
+#define MOLEMOLE_CONFIGAUDIOTRACK_TRACKDEF__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB2D950)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ConfigAudioTrack_TrackDef_TypeDefinitionIndex = 79301;
+	inline static constexpr unsigned int ConfigAudioTrack_TrackDef_TypeDefinitionIndex = 83393;
 
 	class ConfigAudioTrack_TrackDef : public ::System::Object
 	{

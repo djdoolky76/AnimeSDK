@@ -8,7 +8,7 @@
 #include "unitysdk/_PrivateImplementationDetails__47AEBF43D3837BD4___StaticArrayInitTypeSize_52.h"
 #include "unitysdk/_PrivateImplementationDetails__47AEBF43D3837BD4___StaticArrayInitTypeSize_64.h"
 
-inline static constexpr unsigned int _PrivateImplementationDetails__47AEBF43D3837BD4_TypeDefinitionIndex = 37436;
+inline static constexpr unsigned int _PrivateImplementationDetails__47AEBF43D3837BD4_TypeDefinitionIndex = 38354;
 
 class _PrivateImplementationDetails__47AEBF43D3837BD4 : public ::System::Object
 {

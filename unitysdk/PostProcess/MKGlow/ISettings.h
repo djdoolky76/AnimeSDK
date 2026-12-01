@@ -3,7 +3,7 @@
 
 namespace PostProcess::MKGlow
 {
-	inline static constexpr unsigned int ISettings_TypeDefinitionIndex = 26889;
+	inline static constexpr unsigned int ISettings_TypeDefinitionIndex = 28037;
 
 	class ISettings
 	{

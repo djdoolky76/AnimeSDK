@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Object; }
 
-#define UNITYENGINE_UI_PROFILERSAMPLE_CREATE_OFFSET UNITYSDK_OFFSET(0x1FF17420)
-#define UNITYENGINE_UI_PROFILERSAMPLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x9AED30)
+#define UNITYENGINE_UI_PROFILERSAMPLE_CREATE_OFFSET UNITYSDK_OFFSET(0x21688FD0)
+#define UNITYENGINE_UI_PROFILERSAMPLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xA33F10)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ProfilerSample_TypeDefinitionIndex = 18430;
+	inline static constexpr unsigned int ProfilerSample_TypeDefinitionIndex = 19002;
 
 	struct alignas(4) ProfilerSample
 	{

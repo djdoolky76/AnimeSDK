@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int ChannelProtocolDisplayType_TypeDefinitionIndex = 19722;
+	inline static constexpr unsigned int ChannelProtocolDisplayType_TypeDefinitionIndex = 20300;
 
 	enum class ChannelProtocolDisplayType : ::System::Int32
 	{

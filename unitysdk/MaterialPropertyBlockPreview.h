@@ -6,11 +6,11 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define MATERIALPROPERTYBLOCKPREVIEW_REFRESH_OFFSET UNITYSDK_OFFSET(0x1EA3C1D0)
-#define MATERIALPROPERTYBLOCKPREVIEW_UPDATE_OFFSET UNITYSDK_OFFSET(0x1EA3CA20)
-#define MATERIALPROPERTYBLOCKPREVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA3CA70)
+#define MATERIALPROPERTYBLOCKPREVIEW_REFRESH_OFFSET UNITYSDK_OFFSET(0x20010FE0)
+#define MATERIALPROPERTYBLOCKPREVIEW_UPDATE_OFFSET UNITYSDK_OFFSET(0x20011830)
+#define MATERIALPROPERTYBLOCKPREVIEW__CTOR_OFFSET UNITYSDK_OFFSET(0x20011880)
 
-inline static constexpr unsigned int MaterialPropertyBlockPreview_TypeDefinitionIndex = 26270;
+inline static constexpr unsigned int MaterialPropertyBlockPreview_TypeDefinitionIndex = 27898;
 
 class MaterialPropertyBlockPreview : public ::UnityEngine::MonoBehaviour
 {

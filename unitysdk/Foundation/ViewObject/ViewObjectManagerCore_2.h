@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int ViewObjectManagerCore_2_TypeDefinitionIndex = 47717;
+	inline static constexpr unsigned int ViewObjectManagerCore_2_TypeDefinitionIndex = 85757;
 
 	template <typename T1, typename T2>
 	class ViewObjectManagerCore_2 : public ::System::Object

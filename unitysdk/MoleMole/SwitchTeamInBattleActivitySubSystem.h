@@ -1,34 +1,46 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/Unity/Profiling/ProfilerMarker.h"
 
 namespace MoleMole { class SwitchTeamInBattleActivitySubSystem_EndReportData; }
 namespace MoleMole { class UIGeneralNewsBubbleRowWidgetController; }
 namespace System { class String; }
 
-#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_CANSWITCHTEAM_OFFSET UNITYSDK_OFFSET(0x198D5280)
-#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_DISPOSESWITCHTEAMINFIGHTDATA_OFFSET UNITYSDK_OFFSET(0x198D51A0)
-#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_INITSWITCHTEAMINFIGHTDATA_OFFSET UNITYSDK_OFFSET(0x198D5110)
-#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x198D4E40)
-#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_SETBUFFLEVEL_OFFSET UNITYSDK_OFFSET(0x198D4EB0)
-#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x198D53B0)
-#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x198D5460)
+#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_CANSWITCHTEAMINCURRENTSTATE_OFFSET UNITYSDK_OFFSET(0x1B446F10)
+#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_CANSWITCHTEAM_OFFSET UNITYSDK_OFFSET(0x1B446DC0)
+#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_DISPOSESWITCHTEAMINFIGHTDATA_OFFSET UNITYSDK_OFFSET(0x1B446CE0)
+#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_INITSWITCHTEAMINFIGHTDATA_OFFSET UNITYSDK_OFFSET(0x1B446C50)
+#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1B4468C0)
+#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_SETBUFFLEVEL_OFFSET UNITYSDK_OFFSET(0x1B4469F0)
+#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM__CCTOR_OFFSET UNITYSDK_OFFSET(0x1B447130)
+#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM__CTOR_OFFSET UNITYSDK_OFFSET(0x1B447080)
+#define MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1B447170)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int SwitchTeamInBattleActivitySubSystem_TypeDefinitionIndex = 71385;
+	inline static constexpr unsigned int SwitchTeamInBattleActivitySubSystem_TypeDefinitionIndex = 91974;
 
 	class SwitchTeamInBattleActivitySubSystem
 	{
 	public:
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_s_OnUpdateDetailMarker0()
+		{
+			return (::Unity::Profiling::ProfilerMarker*)Il2CppClass::FromTypeDefinitionIndex(SwitchTeamInBattleActivitySubSystem_TypeDefinitionIndex)->GetStaticField(0x12FB0);
+		}
 		// static const ::System::String* FINAL_ACTIVITY_SCORE; // 0x0
-		::MoleMole::UIGeneralNewsBubbleRowWidgetController* tipController; // 0x10
-		::MoleMole::SwitchTeamInBattleActivitySubSystem_EndReportData* reportData; // 0x18
-		::System::String* StrBuffProName; // 0x20
-		::System::String* StrBuffLevelName; // 0x28
+		::MoleMole::SwitchTeamInBattleActivitySubSystem_EndReportData* reportData; // 0x10
+		::System::String* StrBuffProName; // 0x18
+		::System::String* StrBuffLevelName; // 0x20
+		::MoleMole::UIGeneralNewsBubbleRowWidgetController* tipController; // 0x28
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM__CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM__CCTOR_OFFSET))();
 		}
 
 		::System::Void OnUpdate()
@@ -54,6 +66,11 @@ namespace MoleMole
 		::System::Boolean CanSwitchTeam()
 		{
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_CANSWITCHTEAM_OFFSET))(this);
+		}
+
+		::System::Boolean CanSwitchTeamInCurrentState()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_SWITCHTEAMINBATTLEACTIVITYSUBSYSTEM_CANSWITCHTEAMINCURRENTSTATE_OFFSET))(this);
 		}
 
 		::System::Void __base_OnUpdate()

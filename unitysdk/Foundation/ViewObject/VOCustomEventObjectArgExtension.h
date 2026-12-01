@@ -4,7 +4,7 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int VOCustomEventObjectArgExtension_TypeDefinitionIndex = 48644;
+	inline static constexpr unsigned int VOCustomEventObjectArgExtension_TypeDefinitionIndex = 81536;
 
 	class VOCustomEventObjectArgExtension : public ::System::Object
 	{

@@ -5,11 +5,11 @@
 
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOEFFECTPLUGINCONSTANTSCREENSIZE__CTOR_OFFSET UNITYSDK_OFFSET(0x162673D0)
+#define MOLEMOLE_MONOEFFECTPLUGINCONSTANTSCREENSIZE__CTOR_OFFSET UNITYSDK_OFFSET(0x1345CD80)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoEffectPluginConstantScreenSize_TypeDefinitionIndex = 90685;
+	inline static constexpr unsigned int MonoEffectPluginConstantScreenSize_TypeDefinitionIndex = 81684;
 
 	class MonoEffectPluginConstantScreenSize : public ::MoleMole::MonoEffectPluginBase
 	{

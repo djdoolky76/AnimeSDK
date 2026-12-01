@@ -5,7 +5,7 @@
 
 namespace MoleMole::Utils
 {
-	inline static constexpr unsigned int InternalUniTaskCompletionSource_1_TypeDefinitionIndex = 59613;
+	inline static constexpr unsigned int InternalUniTaskCompletionSource_1_TypeDefinitionIndex = 93339;
 
 	template <typename T>
 	class InternalUniTaskCompletionSource_1 : public ::System::Object

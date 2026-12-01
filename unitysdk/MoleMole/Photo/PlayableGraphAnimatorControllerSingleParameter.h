@@ -3,11 +3,11 @@
 #include "unitysdk/MoleMole/Photo/FPlayableGraphAnimatorControllerParam.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_PHOTO_PLAYABLEGRAPHANIMATORCONTROLLERSINGLEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1249BEF0)
+#define MOLEMOLE_PHOTO_PLAYABLEGRAPHANIMATORCONTROLLERSINGLEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x14811F20)
 
 namespace MoleMole::Photo
 {
-	inline static constexpr unsigned int PlayableGraphAnimatorControllerSingleParameter_TypeDefinitionIndex = 84596;
+	inline static constexpr unsigned int PlayableGraphAnimatorControllerSingleParameter_TypeDefinitionIndex = 71409;
 
 	class PlayableGraphAnimatorControllerSingleParameter : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 
 namespace MoleMole::FlowCanvas::Nodes { class LDPlayShootingStartTips; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYSHOOTINGSTARTTIPS___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x104121F0)
-#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYSHOOTINGSTARTTIPS___C__DISPLAYCLASS2_0__START_G__CONTINUEFLOW_0_OFFSET UNITYSDK_OFFSET(0x10412200)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYSHOOTINGSTARTTIPS___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1184F1D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDPLAYSHOOTINGSTARTTIPS___C__DISPLAYCLASS2_0__START_G__CONTINUEFLOW_0_OFFSET UNITYSDK_OFFSET(0x1184F1E0)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDPlayShootingStartTips___c__DisplayClass2_0_TypeDefinitionIndex = 39709;
+	inline static constexpr unsigned int LDPlayShootingStartTips___c__DisplayClass2_0_TypeDefinitionIndex = 89137;
 
 	class LDPlayShootingStartTips___c__DisplayClass2_0 : public ::System::Object
 	{

@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int ExclusiveResourceManager_3_TickState_TypeDefinitionIndex = 8839;
+	inline static constexpr unsigned int ExclusiveResourceManager_3_TickState_TypeDefinitionIndex = 9041;
 
 	template <typename T1, typename T2, typename T3>
 	struct alignas(8) ExclusiveResourceManager_3_TickState

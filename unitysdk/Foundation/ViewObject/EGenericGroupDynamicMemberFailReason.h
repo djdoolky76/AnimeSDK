@@ -3,21 +3,21 @@
 
 namespace Foundation::ViewObject
 {
-	inline static constexpr unsigned int EGenericGroupDynamicMemberFailReason_TypeDefinitionIndex = 76697;
+	inline static constexpr unsigned int EGenericGroupDynamicMemberFailReason_TypeDefinitionIndex = 79676;
 
 	enum class EGenericGroupDynamicMemberFailReason : ::System::Int32
 	{
-		None = 0,
-		ViewObjectConfigNotFound = 4,
-		GroupNotFound = 1,
 		NoPositionSource = 7,
-		FullCleanupInProgress = 11,
-		GroupUnloading = 10,
-		MemberIdExhausted = 8,
-		PointNotFound = 6,
-		InvalidMemberType = 3,
 		MonsterIdUnresolvable = 5,
+		GroupNotFound = 1,
+		MemberIdExhausted = 8,
 		BuildFailed = 9,
+		InvalidMemberType = 3,
+		GroupUnloading = 10,
 		GroupNotLocal = 2,
+		ViewObjectConfigNotFound = 4,
+		FullCleanupInProgress = 11,
+		None = 0,
+		PointNotFound = 6,
 	};
 }

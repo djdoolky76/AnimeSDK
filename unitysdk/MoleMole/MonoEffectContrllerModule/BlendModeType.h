@@ -3,7 +3,7 @@
 
 namespace MoleMole::MonoEffectContrllerModule
 {
-	inline static constexpr unsigned int BlendModeType_TypeDefinitionIndex = 76843;
+	inline static constexpr unsigned int BlendModeType_TypeDefinitionIndex = 50818;
 
 	enum class BlendModeType : ::System::Int32
 	{

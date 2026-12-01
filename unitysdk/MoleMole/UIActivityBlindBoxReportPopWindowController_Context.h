@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIACTIVITYBLINDBOXREPORTPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17E93750)
+#define MOLEMOLE_UIACTIVITYBLINDBOXREPORTPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x17D8CE60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityBlindBoxReportPopWindowController_Context_TypeDefinitionIndex = 78862;
+	inline static constexpr unsigned int UIActivityBlindBoxReportPopWindowController_Context_TypeDefinitionIndex = 59083;
 
 	class UIActivityBlindBoxReportPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Int32 GameID; // 0x28
-		::System::Int32 StageID; // 0x2C
+		::System::Int32 StageID; // 0x28
+		::System::Int32 GameID; // 0x2C
 
 		::System::Void _ctor()
 		{

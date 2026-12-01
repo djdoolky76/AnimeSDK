@@ -5,18 +5,18 @@
 
 namespace DG::Tweening { class TweenCallback; }
 
-#define DG_TWEENING_CORE_ABSSEQUENTIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x2004F080)
+#define DG_TWEENING_CORE_ABSSEQUENTIABLE__CTOR_OFFSET UNITYSDK_OFFSET(0x217C75F0)
 
 namespace DG::Tweening::Core
 {
-	inline static constexpr unsigned int ABSSequentiable_TypeDefinitionIndex = 28020;
+	inline static constexpr unsigned int ABSSequentiable_TypeDefinitionIndex = 28916;
 
 	class ABSSequentiable : public ::System::Object
 	{
 	public:
 		::DG::Tweening::TweenCallback* onStart; // 0x10
-		::System::Single sequencedEndPosition; // 0x18
-		::DG::Tweening::TweenType tweenType; // 0x1C
+		::DG::Tweening::TweenType tweenType; // 0x18
+		::System::Single sequencedEndPosition; // 0x1C
 		::System::Single sequencedPosition; // 0x20
 
 		::System::Void _ctor()

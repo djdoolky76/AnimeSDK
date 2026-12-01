@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ActivityCommonUIUtil_HeadRowType.h"
 #include "unitysdk/ActivityCommonUIUtil_LevelChallengeStyle.h"
-#include "unitysdk/IEAOPOBDBBK.h"
+#include "unitysdk/NKDDDIGEHDG.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/Foundation/AssetPath.h"
 
-class CALIGLPABNP;
-class FGOEJNLJPPM;
-class KOIDMLPJGML;
-class PDHGEKBAEBE;
+class ELJLOACDBOG;
+class IEAIGMHOHFH;
+class JNHKEENAHLC;
+class OHAGGEDEBEL;
 namespace MoleMole { class UIActivitySelectLevelDoubleIconWidgetController; }
 namespace MoleMole { class UIBaseController; }
 namespace MoleMole { class UIGeneralHeadRowWidgetController; }
@@ -20,33 +20,33 @@ namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define ACTIVITYCOMMONUIUTIL_CREATEACTIVITYFIGHTUILEVELGROUP_OFFSET UNITYSDK_OFFSET(0x18221730)
-#define ACTIVITYCOMMONUIUTIL_CREATEHEADROW_OFFSET UNITYSDK_OFFSET(0x1821FA50)
-#define ACTIVITYCOMMONUIUTIL_CREATELEVELCHALLENGE2_OFFSET UNITYSDK_OFFSET(0x1821F6A0)
-#define ACTIVITYCOMMONUIUTIL_CREATELEVELCHALLENGE_OFFSET UNITYSDK_OFFSET(0x1821F4B0)
-#define ACTIVITYCOMMONUIUTIL_CREATEQUESTREWARD_OFFSET UNITYSDK_OFFSET(0x1821F180)
-#define ACTIVITYCOMMONUIUTIL_GETBIGSCENETEAMDATABINDDATAS_OFFSET UNITYSDK_OFFSET(0x182223F0)
-#define ACTIVITYCOMMONUIUTIL_GETCHALLENGEFINISHCOUNT_OFFSET UNITYSDK_OFFSET(0x18220960)
-#define ACTIVITYCOMMONUIUTIL_GETCHALLENGERESULTLEVELICON_OFFSET UNITYSDK_OFFSET(0x18220820)
-#define ACTIVITYCOMMONUIUTIL_GETGROUPCHALLENGEPREVIEWREWARD_OFFSET UNITYSDK_OFFSET(0x18221AE0)
-#define ACTIVITYCOMMONUIUTIL_GETGROUPMONSTERCONFIGS_OFFSET UNITYSDK_OFFSET(0x18221800)
-#define ACTIVITYCOMMONUIUTIL_GETQUESTFIRSTREWARD_OFFSET UNITYSDK_OFFSET(0x1821EEC0)
-#define ACTIVITYCOMMONUIUTIL_GETSELECTICONTYPE_OFFSET UNITYSDK_OFFSET(0x18220350)
-#define ACTIVITYCOMMONUIUTIL_OPENGOAVATARACTIVITYSTORYINFOPOP_OFFSET UNITYSDK_OFFSET(0x18221030)
-#define ACTIVITYCOMMONUIUTIL_OPENMAINBATTLEPARTNERINFOPOP_OFFSET UNITYSDK_OFFSET(0x18220B70)
-#define ACTIVITYCOMMONUIUTIL_OPENSELECTICONWIDGET_DOUBLEICON_OFFSET UNITYSDK_OFFSET(0x1821F970)
-#define ACTIVITYCOMMONUIUTIL_SHOWPERIODTIMETIPS_OFFSET UNITYSDK_OFFSET(0x182205D0)
-#define ACTIVITYCOMMONUIUTIL__CCTOR_OFFSET UNITYSDK_OFFSET(0x18222800)
-#define ACTIVITYCOMMONUIUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x182227F0)
+#define ACTIVITYCOMMONUIUTIL_CREATEACTIVITYFIGHTUILEVELGROUP_OFFSET UNITYSDK_OFFSET(0x13A9EB00)
+#define ACTIVITYCOMMONUIUTIL_CREATEHEADROW_OFFSET UNITYSDK_OFFSET(0x13A9CE80)
+#define ACTIVITYCOMMONUIUTIL_CREATELEVELCHALLENGE2_OFFSET UNITYSDK_OFFSET(0x13A9CAD0)
+#define ACTIVITYCOMMONUIUTIL_CREATELEVELCHALLENGE_OFFSET UNITYSDK_OFFSET(0x13A9C8D0)
+#define ACTIVITYCOMMONUIUTIL_CREATEQUESTREWARD_OFFSET UNITYSDK_OFFSET(0x13A9C590)
+#define ACTIVITYCOMMONUIUTIL_GETBIGSCENETEAMDATABINDDATAS_OFFSET UNITYSDK_OFFSET(0x13A9F880)
+#define ACTIVITYCOMMONUIUTIL_GETCHALLENGEFINISHCOUNT_OFFSET UNITYSDK_OFFSET(0x13A9DD30)
+#define ACTIVITYCOMMONUIUTIL_GETCHALLENGERESULTLEVELICON_OFFSET UNITYSDK_OFFSET(0x13A9DBF0)
+#define ACTIVITYCOMMONUIUTIL_GETGROUPCHALLENGEPREVIEWREWARD_OFFSET UNITYSDK_OFFSET(0x13A9EEB0)
+#define ACTIVITYCOMMONUIUTIL_GETGROUPMONSTERCONFIGS_OFFSET UNITYSDK_OFFSET(0x13A9EBD0)
+#define ACTIVITYCOMMONUIUTIL_GETQUESTFIRSTREWARD_OFFSET UNITYSDK_OFFSET(0x13A9C2C0)
+#define ACTIVITYCOMMONUIUTIL_GETSELECTICONTYPE_OFFSET UNITYSDK_OFFSET(0x13A9D720)
+#define ACTIVITYCOMMONUIUTIL_OPENGOAVATARACTIVITYSTORYINFOPOP_OFFSET UNITYSDK_OFFSET(0x13A9E400)
+#define ACTIVITYCOMMONUIUTIL_OPENMAINBATTLEPARTNERINFOPOP_OFFSET UNITYSDK_OFFSET(0x13A9DF40)
+#define ACTIVITYCOMMONUIUTIL_OPENSELECTICONWIDGET_DOUBLEICON_OFFSET UNITYSDK_OFFSET(0x13A9CDA0)
+#define ACTIVITYCOMMONUIUTIL_SHOWPERIODTIMETIPS_OFFSET UNITYSDK_OFFSET(0x13A9D9A0)
+#define ACTIVITYCOMMONUIUTIL__CCTOR_OFFSET UNITYSDK_OFFSET(0x13A9FC90)
+#define ACTIVITYCOMMONUIUTIL__CTOR_OFFSET UNITYSDK_OFFSET(0x13A9FC80)
 
-inline static constexpr unsigned int ActivityCommonUIUtil_TypeDefinitionIndex = 62551;
+inline static constexpr unsigned int ActivityCommonUIUtil_TypeDefinitionIndex = 50178;
 
 class ActivityCommonUIUtil : public ::System::Object
 {
 public:
 	static ::System::Int32* StaticGet_MaxAvatarTeamCount()
 	{
-		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ActivityCommonUIUtil_TypeDefinitionIndex)->GetStaticField(0x132D0);
+		return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(ActivityCommonUIUtil_TypeDefinitionIndex)->GetStaticField(0x156D0);
 	}
 
 	::System::Void _ctor()
@@ -59,9 +59,9 @@ public:
 		return ((::System::Void(*)())((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL__CCTOR_OFFSET))();
 	}
 
-	static ::System::Collections::Generic::List_1<::KOIDMLPJGML*>* GetQuestFirstReward(::System::Int32 quest)
+	static ::System::Collections::Generic::List_1<::JNHKEENAHLC*>* GetQuestFirstReward(::System::Int32 quest)
 	{
-		return ((::System::Collections::Generic::List_1<::KOIDMLPJGML*>*(*)(::System::Int32))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_GETQUESTFIRSTREWARD_OFFSET))(quest);
+		return ((::System::Collections::Generic::List_1<::JNHKEENAHLC*>*(*)(::System::Int32))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_GETQUESTFIRSTREWARD_OFFSET))(quest);
 	}
 
 	static ::System::Collections::Generic::List_1<::MoleMole::UIItemIconBtnSmallWidgetController*>* CreateQuestReward(::System::Int32 quest, ::UnityEngine::Transform* parent, ::MoleMole::UIBaseController* parentWidget, ::System::Boolean isShowNum)
@@ -84,9 +84,9 @@ public:
 		return ((::MoleMole::UIActivitySelectLevelDoubleIconWidgetController*(*)(::UnityEngine::Transform*, ::MoleMole::UIBaseController*, ::System::Collections::Generic::List_1<::System::Int32>*))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_OPENSELECTICONWIDGET_DOUBLEICON_OFFSET))(parent, parentWidget, ids);
 	}
 
-	static ::MoleMole::UIGeneralHeadRowWidgetController* CreateHeadRow(::IEAOPOBDBBK state, ::UnityEngine::Transform* parent, ::MoleMole::UIBaseController* parentWidget, ::System::Int32 id)
+	static ::MoleMole::UIGeneralHeadRowWidgetController* CreateHeadRow(::NKDDDIGEHDG state, ::UnityEngine::Transform* parent, ::MoleMole::UIBaseController* parentWidget, ::System::Int32 id)
 	{
-		return ((::MoleMole::UIGeneralHeadRowWidgetController*(*)(::IEAOPOBDBBK, ::UnityEngine::Transform*, ::MoleMole::UIBaseController*, ::System::Int32))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_CREATEHEADROW_OFFSET))(state, parent, parentWidget, id);
+		return ((::MoleMole::UIGeneralHeadRowWidgetController*(*)(::NKDDDIGEHDG, ::UnityEngine::Transform*, ::MoleMole::UIBaseController*, ::System::Int32))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_CREATEHEADROW_OFFSET))(state, parent, parentWidget, id);
 	}
 
 	static ::MoleMole::UIGeneralTipsPopWindowController* ShowPeriodTimeTips(::System::Int32 activityID, ::System::Int32 periodID)
@@ -119,23 +119,23 @@ public:
 		return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_OPENGOAVATARACTIVITYSTORYINFOPOP_OFFSET))(entryQuestID);
 	}
 
-	static ::FGOEJNLJPPM* CreateActivityFightUILevelGroup(::System::Int32 groupID, ::System::Boolean isBigSceneLevel)
+	static ::OHAGGEDEBEL* CreateActivityFightUILevelGroup(::System::Int32 groupID, ::System::Boolean isBigSceneLevel)
 	{
-		return ((::FGOEJNLJPPM*(*)(::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_CREATEACTIVITYFIGHTUILEVELGROUP_OFFSET))(groupID, isBigSceneLevel);
+		return ((::OHAGGEDEBEL*(*)(::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_CREATEACTIVITYFIGHTUILEVELGROUP_OFFSET))(groupID, isBigSceneLevel);
 	}
 
-	static ::System::Collections::Generic::List_1<::CALIGLPABNP*>* GetGroupMonsterConfigs(::System::Int32 groupID)
+	static ::System::Collections::Generic::List_1<::IEAIGMHOHFH*>* GetGroupMonsterConfigs(::System::Int32 groupID)
 	{
-		return ((::System::Collections::Generic::List_1<::CALIGLPABNP*>*(*)(::System::Int32))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_GETGROUPMONSTERCONFIGS_OFFSET))(groupID);
+		return ((::System::Collections::Generic::List_1<::IEAIGMHOHFH*>*(*)(::System::Int32))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_GETGROUPMONSTERCONFIGS_OFFSET))(groupID);
 	}
 
-	static ::System::Collections::Generic::List_1<::KOIDMLPJGML*>* GetGroupChallengePreviewReward(::System::Int32 groupChallengeID, ::System::Boolean isGet)
+	static ::System::Collections::Generic::List_1<::JNHKEENAHLC*>* GetGroupChallengePreviewReward(::System::Int32 groupChallengeID, ::System::Boolean isGet)
 	{
-		return ((::System::Collections::Generic::List_1<::KOIDMLPJGML*>*(*)(::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_GETGROUPCHALLENGEPREVIEWREWARD_OFFSET))(groupChallengeID, isGet);
+		return ((::System::Collections::Generic::List_1<::JNHKEENAHLC*>*(*)(::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_GETGROUPCHALLENGEPREVIEWREWARD_OFFSET))(groupChallengeID, isGet);
 	}
 
-	static ::System::Collections::Generic::List_1<::PDHGEKBAEBE*>* GetBigSceneTeamDataBindDatas(::System::Action* onClick)
+	static ::System::Collections::Generic::List_1<::ELJLOACDBOG*>* GetBigSceneTeamDataBindDatas(::System::Action* onClick)
 	{
-		return ((::System::Collections::Generic::List_1<::PDHGEKBAEBE*>*(*)(::System::Action*))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_GETBIGSCENETEAMDATABINDDATAS_OFFSET))(onClick);
+		return ((::System::Collections::Generic::List_1<::ELJLOACDBOG*>*(*)(::System::Action*))((::PBYTE)hIl2Cpp + ACTIVITYCOMMONUIUTIL_GETBIGSCENETEAMDATABINDDATAS_OFFSET))(onClick);
 	}
 };

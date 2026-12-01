@@ -7,9 +7,9 @@ namespace System { class String; }
 namespace System::Runtime::Serialization { class SerializationInfo; }
 namespace System::Security::Cryptography { class RSA; }
 
-#define SYSTEM_REFLECTION_STRONGNAMEKEYPAIR_SYSTEM_RUNTIME_SERIALIZATION_IDESERIALIZATIONCALLBACK_ONDESERIALIZATION_OFFSET UNITYSDK_OFFSET(0x1DF81CB0)
-#define SYSTEM_REFLECTION_STRONGNAMEKEYPAIR_SYSTEM_RUNTIME_SERIALIZATION_ISERIALIZABLE_GETOBJECTDATA_OFFSET UNITYSDK_OFFSET(0x1DF81B10)
-#define SYSTEM_REFLECTION_STRONGNAMEKEYPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x1DF81990)
+#define SYSTEM_REFLECTION_STRONGNAMEKEYPAIR_SYSTEM_RUNTIME_SERIALIZATION_IDESERIALIZATIONCALLBACK_ONDESERIALIZATION_OFFSET UNITYSDK_OFFSET(0x1F56DD00)
+#define SYSTEM_REFLECTION_STRONGNAMEKEYPAIR_SYSTEM_RUNTIME_SERIALIZATION_ISERIALIZABLE_GETOBJECTDATA_OFFSET UNITYSDK_OFFSET(0x1F56DB60)
+#define SYSTEM_REFLECTION_STRONGNAMEKEYPAIR__CTOR_OFFSET UNITYSDK_OFFSET(0x1F56D9E0)
 
 namespace System::Reflection
 {
@@ -19,9 +19,9 @@ namespace System::Reflection
 	{
 	public:
 		::Il2CppArray<::System::Byte>* _publicKey; // 0x10
-		::System::String* _keyPairContainer; // 0x18
+		::Il2CppArray<::System::Byte>* _keyPairArray; // 0x18
 		::System::Security::Cryptography::RSA* _rsa; // 0x20
-		::Il2CppArray<::System::Byte>* _keyPairArray; // 0x28
+		::System::String* _keyPairContainer; // 0x28
 		::System::Boolean _keyPairExported; // 0x30
 
 		::System::Void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context)

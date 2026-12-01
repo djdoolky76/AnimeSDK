@@ -7,12 +7,12 @@ namespace UnityEngine { class Shader; }
 namespace UnityEngine { class TextAsset; }
 namespace UnityEngine::Experimental::Rendering { class RayTracingShader; }
 
-#define UNITYENGINE_NAPRENDERPIPELINE0_RAYTRACINGRESOURCES_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1ED9FC90)
-#define UNITYENGINE_NAPRENDERPIPELINE0_RAYTRACINGRESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1ED9FCA0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RAYTRACINGRESOURCES_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x203EFEB0)
+#define UNITYENGINE_NAPRENDERPIPELINE0_RAYTRACINGRESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x203EFEC0)
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int RayTracingResources_TypeDefinitionIndex = 6047;
+	inline static constexpr unsigned int RayTracingResources_TypeDefinitionIndex = 6050;
 
 	class RayTracingResources : public ::System::Object
 	{

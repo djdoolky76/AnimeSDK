@@ -7,7 +7,7 @@
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int GPUGrassRenderNoteData_TypeDefinitionIndex = 26291;
+	inline static constexpr unsigned int GPUGrassRenderNoteData_TypeDefinitionIndex = 27728;
 
 	struct alignas(4) GPUGrassRenderNoteData
 	{

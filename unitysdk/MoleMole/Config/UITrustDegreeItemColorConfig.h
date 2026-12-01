@@ -6,11 +6,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MOLEMOLE_CONFIG_UITRUSTDEGREEITEMCOLORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B450BA0)
+#define MOLEMOLE_CONFIG_UITRUSTDEGREEITEMCOLORCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCBB770)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int UITrustDegreeItemColorConfig_TypeDefinitionIndex = 39437;
+	inline static constexpr unsigned int UITrustDegreeItemColorConfig_TypeDefinitionIndex = 88810;
 
 	class UITrustDegreeItemColorConfig : public ::Sirenix::OdinInspector::SerializedMonoBehaviour
 	{

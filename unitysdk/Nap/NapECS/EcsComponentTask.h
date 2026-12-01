@@ -4,7 +4,7 @@
 
 namespace Nap::NapECS
 {
-	inline static constexpr unsigned int EcsComponentTask_TypeDefinitionIndex = 35982;
+	inline static constexpr unsigned int EcsComponentTask_TypeDefinitionIndex = 36878;
 
 	struct alignas(4) EcsComponentTask
 	{

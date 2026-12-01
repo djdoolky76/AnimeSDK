@@ -7,12 +7,12 @@
 
 namespace MoleMole::Cameras { class CameraTrackSetting; }
 
-#define MOLEMOLE_CAMERAMODELSPHEREDATA_GETOVERRIDETRACK_OFFSET UNITYSDK_OFFSET(0x1C5ADAE0)
-#define MOLEMOLE_CAMERAMODELSPHEREDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1C5ADC80)
+#define MOLEMOLE_CAMERAMODELSPHEREDATA_GETOVERRIDETRACK_OFFSET UNITYSDK_OFFSET(0x142B4F30)
+#define MOLEMOLE_CAMERAMODELSPHEREDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x142B50D0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CameraModelSphereData_TypeDefinitionIndex = 73518;
+	inline static constexpr unsigned int CameraModelSphereData_TypeDefinitionIndex = 90496;
 
 	class CameraModelSphereData : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace MoleMole::HollowChessboard
 {
-	inline static constexpr unsigned int ICondition_TypeDefinitionIndex = 42274;
+	inline static constexpr unsigned int ICondition_TypeDefinitionIndex = 71637;
 
 	class ICondition
 	{

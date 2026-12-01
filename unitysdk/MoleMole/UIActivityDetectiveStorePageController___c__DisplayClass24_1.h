@@ -4,13 +4,13 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIACTIVITYDETECTIVESTOREPAGECONTROLLER___C__DISPLAYCLASS24_1__CTOR_OFFSET UNITYSDK_OFFSET(0x16322730)
-#define MOLEMOLE_UIACTIVITYDETECTIVESTOREPAGECONTROLLER___C__DISPLAYCLASS24_1__REFRESHSCROLLVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x16322740)
-#define MOLEMOLE_UIACTIVITYDETECTIVESTOREPAGECONTROLLER___C__DISPLAYCLASS24_1__REFRESHSCROLLVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x16322970)
+#define MOLEMOLE_UIACTIVITYDETECTIVESTOREPAGECONTROLLER___C__DISPLAYCLASS24_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1B5E3960)
+#define MOLEMOLE_UIACTIVITYDETECTIVESTOREPAGECONTROLLER___C__DISPLAYCLASS24_1__REFRESHSCROLLVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1B5E3970)
+#define MOLEMOLE_UIACTIVITYDETECTIVESTOREPAGECONTROLLER___C__DISPLAYCLASS24_1__REFRESHSCROLLVIEW_B__1_OFFSET UNITYSDK_OFFSET(0x1B5E3BB0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityDetectiveStorePageController___c__DisplayClass24_1_TypeDefinitionIndex = 54708;
+	inline static constexpr unsigned int UIActivityDetectiveStorePageController___c__DisplayClass24_1_TypeDefinitionIndex = 47601;
 
 	template <typename T>
 	class UIActivityDetectiveStorePageController___c__DisplayClass24_1 : public ::System::Object
@@ -19,8 +19,8 @@ namespace MoleMole
 		::System::Action* __9__1; // 0x10
 		::System::Action* refreshHandler; // 0x18
 		::System::Object* CS___8__locals1; // 0x20
-		::System::Int32 capturedScrollIdx; // 0x28
-		::System::Int32 capturedSelectIdx; // 0x2C
+		::System::Int32 capturedSelectIdx; // 0x28
+		::System::Int32 capturedScrollIdx; // 0x2C
 
 		::System::Void _ctor()
 		{

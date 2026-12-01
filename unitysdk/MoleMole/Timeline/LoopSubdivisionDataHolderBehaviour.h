@@ -4,11 +4,11 @@
 
 namespace MoleMole::Timeline { class LoopSubdivisionDataHolderParams; }
 
-#define MOLEMOLE_TIMELINE_LOOPSUBDIVISIONDATAHOLDERBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x14BD4D60)
+#define MOLEMOLE_TIMELINE_LOOPSUBDIVISIONDATAHOLDERBEHAVIOUR__CTOR_OFFSET UNITYSDK_OFFSET(0x1CC80780)
 
 namespace MoleMole::Timeline
 {
-	inline static constexpr unsigned int LoopSubdivisionDataHolderBehaviour_TypeDefinitionIndex = 50575;
+	inline static constexpr unsigned int LoopSubdivisionDataHolderBehaviour_TypeDefinitionIndex = 59105;
 
 	class LoopSubdivisionDataHolderBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

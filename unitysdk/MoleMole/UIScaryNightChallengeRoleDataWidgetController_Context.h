@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISCARYNIGHTCHALLENGEROLEDATAWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x164A14D0)
+#define MOLEMOLE_UISCARYNIGHTCHALLENGEROLEDATAWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x182E4070)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightChallengeRoleDataWidgetController_Context_TypeDefinitionIndex = 52432;
+	inline static constexpr unsigned int UIScaryNightChallengeRoleDataWidgetController_Context_TypeDefinitionIndex = 87058;
 
 	class UIScaryNightChallengeRoleDataWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{

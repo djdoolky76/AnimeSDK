@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MOLEMOLE_CONFIG_CHESSBOARDTIMELINEELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x19294D20)
+#define MOLEMOLE_CONFIG_CHESSBOARDTIMELINEELEMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BC94880)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ChessboardTimeLineElement_TypeDefinitionIndex = 72059;
+	inline static constexpr unsigned int ChessboardTimeLineElement_TypeDefinitionIndex = 50203;
 
 	class ChessboardTimeLineElement : public ::System::Object
 	{

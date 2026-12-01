@@ -6,11 +6,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_GAMEPADINPUTMODIFIER_MAKEDEFAULT_OFFSET UNITYSDK_OFFSET(0xFACDE90)
+#define MOLEMOLE_CONFIG_GAMEPADINPUTMODIFIER_MAKEDEFAULT_OFFSET UNITYSDK_OFFSET(0x125BE4F0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int GamepadInputModifier_TypeDefinitionIndex = 72281;
+	inline static constexpr unsigned int GamepadInputModifier_TypeDefinitionIndex = 41814;
 
 	struct alignas(8) GamepadInputModifier
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define FOUNDATION_STATEMACHINE_STATEMETADATA_GET_TRANSITIONCOUNT_OFFSET UNITYSDK_OFFSET(0x9B2210)
-#define FOUNDATION_STATEMACHINE_STATEMETADATA_GET_TRANSITIONINDEX_OFFSET UNITYSDK_OFFSET(0x9B2200)
+#define FOUNDATION_STATEMACHINE_STATEMETADATA_GET_TRANSITIONCOUNT_OFFSET UNITYSDK_OFFSET(0xA37EA0)
+#define FOUNDATION_STATEMACHINE_STATEMETADATA_GET_TRANSITIONINDEX_OFFSET UNITYSDK_OFFSET(0xA37E90)
 
 namespace Foundation::StateMachine
 {
-	inline static constexpr unsigned int StateMetadata_TypeDefinitionIndex = 8889;
+	inline static constexpr unsigned int StateMetadata_TypeDefinitionIndex = 8819;
 
 	struct alignas(4) StateMetadata
 	{

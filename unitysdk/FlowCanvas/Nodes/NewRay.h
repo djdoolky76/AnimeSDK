@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Ray.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLOWCANVAS_NODES_NEWRAY_INVOKE_OFFSET UNITYSDK_OFFSET(0x1EBAC4D0)
-#define FLOWCANVAS_NODES_NEWRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x1EBAC550)
+#define FLOWCANVAS_NODES_NEWRAY_INVOKE_OFFSET UNITYSDK_OFFSET(0x202657A0)
+#define FLOWCANVAS_NODES_NEWRAY__CTOR_OFFSET UNITYSDK_OFFSET(0x20265820)
 
 namespace FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int NewRay_TypeDefinitionIndex = 29913;
+	inline static constexpr unsigned int NewRay_TypeDefinitionIndex = 30418;
 
 	class NewRay
 	{

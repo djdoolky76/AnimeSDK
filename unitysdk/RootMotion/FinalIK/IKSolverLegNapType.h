@@ -3,12 +3,12 @@
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int IKSolverLegNapType_TypeDefinitionIndex = 36836;
+	inline static constexpr unsigned int IKSolverLegNapType_TypeDefinitionIndex = 37897;
 
 	enum class IKSolverLegNapType : ::System::Int32
 	{
-		CCDIK = 2,
 		FABRIK = 1,
+		CCDIK = 2,
 		Trigonometric = 0,
 	};
 }

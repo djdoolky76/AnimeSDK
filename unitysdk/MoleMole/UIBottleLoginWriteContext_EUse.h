@@ -3,7 +3,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBottleLoginWriteContext_EUse_TypeDefinitionIndex = 74000;
+	inline static constexpr unsigned int UIBottleLoginWriteContext_EUse_TypeDefinitionIndex = 67797;
 
 	enum class UIBottleLoginWriteContext_EUse : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace FluffyUnderware::DevTools
 {
-	inline static constexpr unsigned int IPool_TypeDefinitionIndex = 28388;
+	inline static constexpr unsigned int IPool_TypeDefinitionIndex = 29284;
 
 	class IPool
 	{

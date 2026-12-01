@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int IInitializePotentialDragHandler_TypeDefinitionIndex = 18525;
+	inline static constexpr unsigned int IInitializePotentialDragHandler_TypeDefinitionIndex = 19097;
 
 	class IInitializePotentialDragHandler
 	{

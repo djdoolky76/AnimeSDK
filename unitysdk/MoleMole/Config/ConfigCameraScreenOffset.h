@@ -4,33 +4,34 @@
 #include "unitysdk/FlexBuffers/FlxMap.h"
 #include "unitysdk/FlexBuffers/FlxValue.h"
 
-class FKNIEPCILLG;
+class LODKMMPEDHL;
 namespace MoleMole::Config { class ConfigCameraComposer; }
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_FROMBINARY_OFFSET UNITYSDK_OFFSET(0xFABC2B0)
-#define MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_FROMFLX_OFFSET UNITYSDK_OFFSET(0xFABB200)
-#define MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0xFABC310)
-#define MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0xFABB280)
-#define MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET__CTOR_OFFSET UNITYSDK_OFFSET(0xFABC800)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x125AA8D0)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_FROMFLX_OFFSET UNITYSDK_OFFSET(0x125A9820)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_INTERNALFROMBINARY_OFFSET UNITYSDK_OFFSET(0x125AA930)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_INTERNALFROMFLX_OFFSET UNITYSDK_OFFSET(0x125A98A0)
+#define MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET__CTOR_OFFSET UNITYSDK_OFFSET(0x125AAE20)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigCameraScreenOffset_TypeDefinitionIndex = 62605;
+	inline static constexpr unsigned int ConfigCameraScreenOffset_TypeDefinitionIndex = 51696;
 
 	class ConfigCameraScreenOffset : public ::System::Object
 	{
 	public:
-		::System::String* EndCurveKey; // 0x10
-		::System::String* StartCurveKey; // 0x18
-		::MoleMole::Config::ConfigCameraComposer* CameraComposerParam; // 0x20
-		::System::Single StretchTime; // 0x28
-		::System::Single HoldTime; // 0x2C
-		::System::Single RecoilTime; // 0x30
+		::System::String* StartCurveKey; // 0x10
+		::MoleMole::Config::ConfigCameraComposer* CameraComposerParam; // 0x18
+		::System::String* EndCurveKey; // 0x20
+		::System::Single RecoilTime; // 0x28
+		::System::Boolean MuteDelay; // 0x2C
+		::System::Boolean IngoreTimeScale; // 0x2D
+		::System::Boolean KeepCameraDirection; // 0x2E
+		::System::Byte _padding0[0x1];
+		::System::Single StretchTime; // 0x30
 		::System::Single DelayTime; // 0x34
-		::System::Boolean KeepCameraDirection; // 0x38
-		::System::Boolean MuteDelay; // 0x39
-		::System::Boolean IngoreTimeScale; // 0x3A
+		::System::Single HoldTime; // 0x38
 
 		::System::Void _ctor()
 		{
@@ -47,14 +48,14 @@ namespace MoleMole::Config
 			return ((::System::Boolean(*)(::PVOID, ::FlexBuffers::FlxMap))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_INTERNALFROMFLX_OFFSET))(this, node);
 		}
 
-		::System::Boolean FromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean FromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_FROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 
-		::System::Boolean InternalFromBinary(::FKNIEPCILLG* byteArray, ::System::Int32 threadFlag)
+		::System::Boolean InternalFromBinary(::LODKMMPEDHL* byteArray, ::System::Int32 threadFlag)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FKNIEPCILLG*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
+			return ((::System::Boolean(*)(::PVOID, ::LODKMMPEDHL*, ::System::Int32))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_CONFIGCAMERASCREENOFFSET_INTERNALFROMBINARY_OFFSET))(this, byteArray, threadFlag);
 		}
 	};
 }

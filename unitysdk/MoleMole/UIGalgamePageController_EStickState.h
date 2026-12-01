@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGalgamePageController_EStickState_TypeDefinitionIndex = 44764;
+	inline static constexpr unsigned int UIGalgamePageController_EStickState_TypeDefinitionIndex = 88767;
 
 	enum class UIGalgamePageController_EStickState : ::System::Int32
 	{
-		WaitReStartGyro = 2,
 		Gyro = 0,
+		WaitReStartGyro = 2,
 		Stick = 1,
 	};
 }

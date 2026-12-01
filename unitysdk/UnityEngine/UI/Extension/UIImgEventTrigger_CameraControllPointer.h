@@ -5,25 +5,25 @@
 
 namespace System { class String; }
 
-#define UNITYENGINE_UI_EXTENSION_UIIMGEVENTTRIGGER_CAMERACONTROLLPOINTER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1A815D70)
-#define UNITYENGINE_UI_EXTENSION_UIIMGEVENTTRIGGER_CAMERACONTROLLPOINTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1A8139D0)
-#define UNITYENGINE_UI_EXTENSION_UIIMGEVENTTRIGGER_CAMERACONTROLLPOINTER___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1A816100)
+#define UNITYENGINE_UI_EXTENSION_UIIMGEVENTTRIGGER_CAMERACONTROLLPOINTER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20D0B180)
+#define UNITYENGINE_UI_EXTENSION_UIIMGEVENTTRIGGER_CAMERACONTROLLPOINTER__CTOR_OFFSET UNITYSDK_OFFSET(0x20D0B510)
+#define UNITYENGINE_UI_EXTENSION_UIIMGEVENTTRIGGER_CAMERACONTROLLPOINTER___BASE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20D0B520)
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int UIImgEventTrigger_CameraControllPointer_TypeDefinitionIndex = 90301;
+	inline static constexpr unsigned int UIImgEventTrigger_CameraControllPointer_TypeDefinitionIndex = 75591;
 
 	class UIImgEventTrigger_CameraControllPointer : public ::System::Object
 	{
 	public:
-		::System::Boolean isDrag; // 0x10
-		::System::Boolean isValid; // 0x11
+		::UnityEngine::Vector2 enterPoint; // 0x10
+		::UnityEngine::Vector2 beforeDragingPoint; // 0x18
+		::UnityEngine::Vector2 offsetPoint; // 0x20
+		::System::Int32 pointerId; // 0x28
+		::System::Boolean isValid; // 0x2C
+		::System::Boolean isDrag; // 0x2D
 		::System::Byte _padding0[0x2];
-		::UnityEngine::Vector2 beforeDragingPoint; // 0x14
-		::UnityEngine::Vector2 offsetPoint; // 0x1C
-		::UnityEngine::Vector2 dragingPoint; // 0x24
-		::System::Int32 pointerId; // 0x2C
-		::UnityEngine::Vector2 enterPoint; // 0x30
+		::UnityEngine::Vector2 dragingPoint; // 0x30
 
 		::System::Void _ctor()
 		{

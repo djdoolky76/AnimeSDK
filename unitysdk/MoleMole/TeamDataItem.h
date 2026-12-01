@@ -9,28 +9,27 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_TEAMDATAITEM_CONFIRMFIRSTAVAILABLEAVATARINDEX_OFFSET UNITYSDK_OFFSET(0x189685C0)
-#define MOLEMOLE_TEAMDATAITEM_GET_SELECTINDEX_OFFSET UNITYSDK_OFFSET(0x18968560)
-#define MOLEMOLE_TEAMDATAITEM_MARKCLEARRECREATE_OFFSET UNITYSDK_OFFSET(0x189688C0)
-#define MOLEMOLE_TEAMDATAITEM_RUNTIMEREMOVEAVATARDATAITEMBYINDEX_OFFSET UNITYSDK_OFFSET(0x18968400)
-#define MOLEMOLE_TEAMDATAITEM__CONFIRMFIRSTAVAILABLEAVATARINDEX_G___MARKLOADSHOW_8_0_OFFSET UNITYSDK_OFFSET(0x189688A0)
-#define MOLEMOLE_TEAMDATAITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x189689B0)
+#define MOLEMOLE_TEAMDATAITEM_CONFIRMFIRSTAVAILABLEAVATARINDEX_OFFSET UNITYSDK_OFFSET(0x14770280)
+#define MOLEMOLE_TEAMDATAITEM_GET_SELECTINDEX_OFFSET UNITYSDK_OFFSET(0x14770220)
+#define MOLEMOLE_TEAMDATAITEM_MARKCLEARRECREATE_OFFSET UNITYSDK_OFFSET(0x14770580)
+#define MOLEMOLE_TEAMDATAITEM_RUNTIMEREMOVEAVATARDATAITEMBYINDEX_OFFSET UNITYSDK_OFFSET(0x147700C0)
+#define MOLEMOLE_TEAMDATAITEM__CONFIRMFIRSTAVAILABLEAVATARINDEX_G___MARKLOADSHOW_8_0_OFFSET UNITYSDK_OFFSET(0x14770560)
+#define MOLEMOLE_TEAMDATAITEM__CTOR_OFFSET UNITYSDK_OFFSET(0x14770670)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int TeamDataItem_TypeDefinitionIndex = 66576;
+	inline static constexpr unsigned int TeamDataItem_TypeDefinitionIndex = 95585;
 
 	class TeamDataItem : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::MoleMole::InLevelBuddyDataItem*>* EquipedBuddys; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::InLevelAvatarDataItem*>* removedAvatarMemberList; // 0x18
-		::System::Collections::Generic::List_1<::MoleMole::InLevelAvatarDataItem*>* avatarMemberList; // 0x20
+		::System::Collections::Generic::List_1<::MoleMole::InLevelAvatarDataItem*>* partnerAvatarMemberList; // 0x10
+		::System::Collections::Generic::List_1<::MoleMole::InLevelAvatarDataItem*>* avatarMemberList; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::MoleMole::InLevelAvatarDataItem*>* removedAvatarMemberList; // 0x20
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::MoleMole::TeamUniqueAbility>* teamUniqueAbility; // 0x28
-		::System::Collections::Generic::List_1<::MoleMole::InLevelAvatarDataItem*>* partnerAvatarMemberList; // 0x30
-		::System::Boolean excludePartnerMainTeam; // 0x38
-		::System::Byte _padding0[0x3];
-		::System::Int32 initTeamMemberIndex; // 0x3C
+		::System::Collections::Generic::List_1<::MoleMole::InLevelBuddyDataItem*>* EquipedBuddys; // 0x30
+		::System::Int32 initTeamMemberIndex; // 0x38
+		::System::Boolean excludePartnerMainTeam; // 0x3C
 
 		::System::Void _ctor()
 		{

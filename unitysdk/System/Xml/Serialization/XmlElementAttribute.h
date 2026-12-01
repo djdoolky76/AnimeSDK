@@ -7,11 +7,11 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Text { class StringBuilder; }
 
-#define SYSTEM_XML_SERIALIZATION_XMLELEMENTATTRIBUTE_ADDKEYHASH_OFFSET UNITYSDK_OFFSET(0x1E5CFFD0)
-#define SYSTEM_XML_SERIALIZATION_XMLELEMENTATTRIBUTE_GET_DATATYPE_OFFSET UNITYSDK_OFFSET(0x1E5CFF90)
-#define SYSTEM_XML_SERIALIZATION_XMLELEMENTATTRIBUTE_GET_ELEMENTNAME_OFFSET UNITYSDK_OFFSET(0x1E5CFFB0)
-#define SYSTEM_XML_SERIALIZATION_XMLELEMENTATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E5CFF80)
-#define SYSTEM_XML_SERIALIZATION_XMLELEMENTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1E5CFF70)
+#define SYSTEM_XML_SERIALIZATION_XMLELEMENTATTRIBUTE_ADDKEYHASH_OFFSET UNITYSDK_OFFSET(0x1FC63CC0)
+#define SYSTEM_XML_SERIALIZATION_XMLELEMENTATTRIBUTE_GET_DATATYPE_OFFSET UNITYSDK_OFFSET(0x1FC63C80)
+#define SYSTEM_XML_SERIALIZATION_XMLELEMENTATTRIBUTE_GET_ELEMENTNAME_OFFSET UNITYSDK_OFFSET(0x1FC63CA0)
+#define SYSTEM_XML_SERIALIZATION_XMLELEMENTATTRIBUTE__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FC63C70)
+#define SYSTEM_XML_SERIALIZATION_XMLELEMENTATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1FC63C60)
 
 namespace System::Xml::Serialization
 {
@@ -20,14 +20,13 @@ namespace System::Xml::Serialization
 	class XmlElementAttribute : public ::System::Attribute
 	{
 	public:
-		::System::Type* type; // 0x10
+		::System::String* ns; // 0x10
 		::System::String* dataType; // 0x18
-		::System::String* ns; // 0x20
+		::System::Type* type; // 0x20
 		::System::String* elementName; // 0x28
-		::System::Boolean isNullable; // 0x30
-		::System::Byte _padding0[0x3];
+		::System::Xml::Schema::XmlSchemaForm form; // 0x30
 		::System::Int32 order; // 0x34
-		::System::Xml::Schema::XmlSchemaForm form; // 0x38
+		::System::Boolean isNullable; // 0x38
 
 		::System::Void _ctor()
 		{

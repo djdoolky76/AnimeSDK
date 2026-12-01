@@ -5,7 +5,7 @@ namespace Foundation::AssetLoadTask { template <typename T> class AssetLoadOpera
 
 namespace Foundation::AssetLoadTask
 {
-	inline static constexpr unsigned int WhenAll2AssetLoadOperation_2_TypeDefinitionIndex = 8004;
+	inline static constexpr unsigned int WhenAll2AssetLoadOperation_2_TypeDefinitionIndex = 8342;
 
 	template <typename T1, typename T2>
 	class WhenAll2AssetLoadOperation_2

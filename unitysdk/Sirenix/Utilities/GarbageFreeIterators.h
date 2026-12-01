@@ -4,7 +4,7 @@
 
 namespace Sirenix::Utilities
 {
-	inline static constexpr unsigned int GarbageFreeIterators_TypeDefinitionIndex = 6450;
+	inline static constexpr unsigned int GarbageFreeIterators_TypeDefinitionIndex = 6453;
 
 	class GarbageFreeIterators : public ::System::Object
 	{

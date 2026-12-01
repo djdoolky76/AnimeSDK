@@ -5,11 +5,11 @@
 namespace MoleMole { class UIPhotoWallPageController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS57_0__CTOR_OFFSET UNITYSDK_OFFSET(0x15D28020)
+#define MOLEMOLE_UIPHOTOWALLPAGECONTROLLER___C__DISPLAYCLASS57_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B795920)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPhotoWallPageController___c__DisplayClass57_0_TypeDefinitionIndex = 46556;
+	inline static constexpr unsigned int UIPhotoWallPageController___c__DisplayClass57_0_TypeDefinitionIndex = 88478;
 
 	class UIPhotoWallPageController___c__DisplayClass57_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PBDUpdateStage_TypeDefinitionIndex = 18303;
+	inline static constexpr unsigned int PBDUpdateStage_TypeDefinitionIndex = 18874;
 
 	enum class PBDUpdateStage : ::System::Int32
 	{

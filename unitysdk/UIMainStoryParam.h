@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define UIMAINSTORYPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x1C681300)
+#define UIMAINSTORYPARAM__CTOR_OFFSET UNITYSDK_OFFSET(0x2083F010)
 
-inline static constexpr unsigned int UIMainStoryParam_TypeDefinitionIndex = 50092;
+inline static constexpr unsigned int UIMainStoryParam_TypeDefinitionIndex = 88034;
 
 class UIMainStoryParam : public ::UnityEngine::MonoBehaviour
 {

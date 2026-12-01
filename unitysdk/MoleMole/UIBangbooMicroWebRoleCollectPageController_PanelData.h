@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIBANGBOOMICROWEBROLECOLLECTPAGECONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x18883800)
+#define MOLEMOLE_UIBANGBOOMICROWEBROLECOLLECTPAGECONTROLLER_PANELDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1B11F9E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBangbooMicroWebRoleCollectPageController_PanelData_TypeDefinitionIndex = 85723;
+	inline static constexpr unsigned int UIBangbooMicroWebRoleCollectPageController_PanelData_TypeDefinitionIndex = 81857;
 
 	class UIBangbooMicroWebRoleCollectPageController_PanelData : public ::MoleMole::UIControllerContextBase
 	{

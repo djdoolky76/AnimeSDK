@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define CAPTUREANIMATIONTOVAT__CTOR_OFFSET UNITYSDK_OFFSET(0x1CEB9770)
+#define CAPTUREANIMATIONTOVAT__CTOR_OFFSET UNITYSDK_OFFSET(0x1E4D8BF0)
 
-inline static constexpr unsigned int CaptureAnimationToVAT_TypeDefinitionIndex = 27200;
+inline static constexpr unsigned int CaptureAnimationToVAT_TypeDefinitionIndex = 27991;
 
 class CaptureAnimationToVAT : public ::UnityEngine::MonoBehaviour
 {

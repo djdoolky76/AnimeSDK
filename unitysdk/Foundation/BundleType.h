@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int BundleType_TypeDefinitionIndex = 7894;
+	inline static constexpr unsigned int BundleType_TypeDefinitionIndex = 8289;
 
 	enum class BundleType : ::System::Byte
 	{

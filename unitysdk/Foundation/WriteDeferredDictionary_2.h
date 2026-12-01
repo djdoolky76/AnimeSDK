@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Foundation
 {
-	inline static constexpr unsigned int WriteDeferredDictionary_2_TypeDefinitionIndex = 8691;
+	inline static constexpr unsigned int WriteDeferredDictionary_2_TypeDefinitionIndex = 8630;
 
 	template <typename T1, typename T2>
 	class WriteDeferredDictionary_2 : public ::System::Object

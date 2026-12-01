@@ -5,12 +5,12 @@
 namespace UnrealTypes { class FloatPropertyParams; }
 namespace UnrealTypes { class IFieldVariant; }
 
-#define UNREALTYPES_FLOATPROPERTY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E2A07A0)
-#define UNREALTYPES_FLOATPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1E2AD700)
+#define UNREALTYPES_FLOATPROPERTY__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F73E0F0)
+#define UNREALTYPES_FLOATPROPERTY__CTOR_OFFSET UNITYSDK_OFFSET(0x1F74AE20)
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int FloatProperty_TypeDefinitionIndex = 27815;
+	inline static constexpr unsigned int FloatProperty_TypeDefinitionIndex = 28708;
 
 	class FloatProperty
 	{

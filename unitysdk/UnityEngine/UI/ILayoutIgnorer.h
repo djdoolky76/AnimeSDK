@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ILayoutIgnorer_TypeDefinitionIndex = 18406;
+	inline static constexpr unsigned int ILayoutIgnorer_TypeDefinitionIndex = 18978;
 
 	class ILayoutIgnorer
 	{

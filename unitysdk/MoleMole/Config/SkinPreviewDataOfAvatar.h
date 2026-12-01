@@ -4,12 +4,12 @@
 
 namespace UnityEngine::UI::Extension { class InteractionRangeParamFloat; }
 
-#define MOLEMOLE_CONFIG_SKINPREVIEWDATAOFAVATAR_CMIDJIKAAMN_OFFSET UNITYSDK_OFFSET(0x1B4500D0)
-#define MOLEMOLE_CONFIG_SKINPREVIEWDATAOFAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x1B4500C0)
+#define MOLEMOLE_CONFIG_SKINPREVIEWDATAOFAVATAR_DDBGJGOJLDI_OFFSET UNITYSDK_OFFSET(0x1DCBACA0)
+#define MOLEMOLE_CONFIG_SKINPREVIEWDATAOFAVATAR__CTOR_OFFSET UNITYSDK_OFFSET(0x1DCBAC90)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int SkinPreviewDataOfAvatar_TypeDefinitionIndex = 54303;
+	inline static constexpr unsigned int SkinPreviewDataOfAvatar_TypeDefinitionIndex = 70859;
 
 	class SkinPreviewDataOfAvatar : public ::System::Object
 	{
@@ -23,9 +23,9 @@ namespace MoleMole::Config
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SKINPREVIEWDATAOFAVATAR__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::Config::SkinPreviewDataOfAvatar* CMIDJIKAAMN()
+		::MoleMole::Config::SkinPreviewDataOfAvatar* DDBGJGOJLDI()
 		{
-			return ((::MoleMole::Config::SkinPreviewDataOfAvatar*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SKINPREVIEWDATAOFAVATAR_CMIDJIKAAMN_OFFSET))(this);
+			return ((::MoleMole::Config::SkinPreviewDataOfAvatar*(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_CONFIG_SKINPREVIEWDATAOFAVATAR_DDBGJGOJLDI_OFFSET))(this);
 		}
 	};
 }

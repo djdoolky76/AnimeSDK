@@ -1,0 +1,52 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/PACOINAIIGI.h"
+#include "unitysdk/EANNBELEHBF.h"
+
+namespace System { class String; }
+namespace System::Text { class StringBuilder; }
+
+#define ICMBJLAAMMI_IFICMNGEBGG_OFFSET UNITYSDK_OFFSET(0x18B38A90)
+#define ICMBJLAAMMI_JACPFLBGALP_OFFSET UNITYSDK_OFFSET(0x18B37FF0)
+#define ICMBJLAAMMI_NGLPPADPPJC_OFFSET UNITYSDK_OFFSET(0x18B38490)
+#define ICMBJLAAMMI_NPKAGNCHGHC_OFFSET UNITYSDK_OFFSET(0x18B38030)
+#define ICMBJLAAMMI_OAEAGNDDKAL_OFFSET UNITYSDK_OFFSET(0x18B38240)
+#define ICMBJLAAMMI__CTOR_OFFSET UNITYSDK_OFFSET(0x18B38450)
+
+inline static constexpr unsigned int ICMBJLAAMMI_TypeDefinitionIndex = 69952;
+
+class ICMBJLAAMMI : public ::PACOINAIIGI
+{
+public:
+	::Il2CppArray<::System::Int32>* PEENNJBMMPH; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ICMBJLAAMMI__CTOR_OFFSET))(this);
+	}
+
+	::System::String* JACPFLBGALP()
+	{
+		return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + ICMBJLAAMMI_JACPFLBGALP_OFFSET))(this);
+	}
+
+	::EANNBELEHBF NPKAGNCHGHC(::EANNBELEHBF PLAMFHPMFEN, ::EANNBELEHBF EBMCCACHMGH)
+	{
+		return ((::EANNBELEHBF(*)(::PVOID, ::EANNBELEHBF, ::EANNBELEHBF))((::PBYTE)hIl2Cpp + ICMBJLAAMMI_NPKAGNCHGHC_OFFSET))(this, PLAMFHPMFEN, EBMCCACHMGH);
+	}
+
+	::EANNBELEHBF OAEAGNDDKAL(::EANNBELEHBF PLAMFHPMFEN, ::EANNBELEHBF EBMCCACHMGH)
+	{
+		return ((::EANNBELEHBF(*)(::PVOID, ::EANNBELEHBF, ::EANNBELEHBF))((::PBYTE)hIl2Cpp + ICMBJLAAMMI_OAEAGNDDKAL_OFFSET))(this, PLAMFHPMFEN, EBMCCACHMGH);
+	}
+
+	::System::Void NGLPPADPPJC(::System::Double GPBBLLJJGAN, ::System::Text::StringBuilder* OIGJFODGGEB)
+	{
+		return ((::System::Void(*)(::PVOID, ::System::Double, ::System::Text::StringBuilder*))((::PBYTE)hIl2Cpp + ICMBJLAAMMI_NGLPPADPPJC_OFFSET))(this, GPBBLLJJGAN, OIGJFODGGEB);
+	}
+
+	::System::Int32 IFICMNGEBGG(::System::Int32 GPBBLLJJGAN)
+	{
+		return ((::System::Int32(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + ICMBJLAAMMI_IFICMNGEBGG_OFFSET))(this, GPBBLLJJGAN);
+	}
+};

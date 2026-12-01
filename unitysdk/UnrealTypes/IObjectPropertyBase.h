@@ -3,7 +3,7 @@
 
 namespace UnrealTypes
 {
-	inline static constexpr unsigned int IObjectPropertyBase_TypeDefinitionIndex = 27818;
+	inline static constexpr unsigned int IObjectPropertyBase_TypeDefinitionIndex = 28711;
 
 	class IObjectPropertyBase
 	{

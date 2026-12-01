@@ -6,12 +6,12 @@ namespace IFix::Core { class GenericDelegate; }
 namespace System { class Delegate; }
 namespace System::Reflection { class MethodInfo; }
 
-#define IFIX_CORE_GENERICDELEGATEFACTORY___C__DISPLAYCLASS4_1__CREATE_B__6_OFFSET UNITYSDK_OFFSET(0x1E414EC0)
-#define IFIX_CORE_GENERICDELEGATEFACTORY___C__DISPLAYCLASS4_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1E414B70)
+#define IFIX_CORE_GENERICDELEGATEFACTORY___C__DISPLAYCLASS4_1__CREATE_B__6_OFFSET UNITYSDK_OFFSET(0x1F981620)
+#define IFIX_CORE_GENERICDELEGATEFACTORY___C__DISPLAYCLASS4_1__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9812C0)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int GenericDelegateFactory___c__DisplayClass4_1_TypeDefinitionIndex = 6942;
+	inline static constexpr unsigned int GenericDelegateFactory___c__DisplayClass4_1_TypeDefinitionIndex = 6945;
 
 	template <typename T>
 	class GenericDelegateFactory___c__DisplayClass4_1 : public ::System::Object

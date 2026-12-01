@@ -6,7 +6,7 @@ namespace UnityEngine { class Sprite; }
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIBattlePortal_HadalZoneConfig_CfgZoneInfoItem_TypeDefinitionIndex = 47558;
+	inline static constexpr unsigned int UIBattlePortal_HadalZoneConfig_CfgZoneInfoItem_TypeDefinitionIndex = 55622;
 
 	struct alignas(8) UIBattlePortal_HadalZoneConfig_CfgZoneInfoItem
 	{

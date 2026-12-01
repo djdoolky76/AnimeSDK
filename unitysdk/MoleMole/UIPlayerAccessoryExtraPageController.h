@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIPlayerAccessoryPageController.h"
 
-#define MOLEMOLE_UIPLAYERACCESSORYEXTRAPAGECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x1744A450)
+#define MOLEMOLE_UIPLAYERACCESSORYEXTRAPAGECONTROLLER__CTOR_OFFSET UNITYSDK_OFFSET(0x19E4F850)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIPlayerAccessoryExtraPageController_TypeDefinitionIndex = 47125;
+	inline static constexpr unsigned int UIPlayerAccessoryExtraPageController_TypeDefinitionIndex = 63938;
 
 	class UIPlayerAccessoryExtraPageController : public ::MoleMole::UIPlayerAccessoryPageController
 	{

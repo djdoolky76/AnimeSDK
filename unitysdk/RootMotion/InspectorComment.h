@@ -4,18 +4,18 @@
 
 namespace System { class String; }
 
-#define ROOTMOTION_INSPECTORCOMMENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FD2C740)
-#define ROOTMOTION_INSPECTORCOMMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1FD2C6F0)
+#define ROOTMOTION_INSPECTORCOMMENT__CTOR_1_OFFSET UNITYSDK_OFFSET(0x2146F170)
+#define ROOTMOTION_INSPECTORCOMMENT__CTOR_OFFSET UNITYSDK_OFFSET(0x2146F120)
 
 namespace RootMotion
 {
-	inline static constexpr unsigned int InspectorComment_TypeDefinitionIndex = 36979;
+	inline static constexpr unsigned int InspectorComment_TypeDefinitionIndex = 37741;
 
 	class InspectorComment : public ::UnityEngine::PropertyAttribute
 	{
 	public:
-		::System::String* color; // 0x10
-		::System::String* name; // 0x18
+		::System::String* name; // 0x10
+		::System::String* color; // 0x18
 
 		::System::Void _ctor(::System::String* name)
 		{

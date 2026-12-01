@@ -10,28 +10,28 @@ namespace Spine { template <typename T> class ExposedList_1; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define SPINE_ANIMATION_APPLY_OFFSET UNITYSDK_OFFSET(0x1FAB5300)
-#define SPINE_ANIMATION_GET_BONES_OFFSET UNITYSDK_OFFSET(0x1FAB52F0)
-#define SPINE_ANIMATION_GET_DURATION_OFFSET UNITYSDK_OFFSET(0x1FAB52D0)
-#define SPINE_ANIMATION_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1FAB54E0)
-#define SPINE_ANIMATION_GET_TIMELINES_OFFSET UNITYSDK_OFFSET(0x1FAB4F50)
-#define SPINE_ANIMATION_HASTIMELINE_OFFSET UNITYSDK_OFFSET(0x1FAB5250)
-#define SPINE_ANIMATION_SETTIMELINES_OFFSET UNITYSDK_OFFSET(0x1FAB4F60)
-#define SPINE_ANIMATION_SET_DURATION_OFFSET UNITYSDK_OFFSET(0x1FAB52E0)
-#define SPINE_ANIMATION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FAB54F0)
-#define SPINE_ANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB4EE0)
+#define SPINE_ANIMATION_APPLY_OFFSET UNITYSDK_OFFSET(0x212183C0)
+#define SPINE_ANIMATION_GET_BONES_OFFSET UNITYSDK_OFFSET(0x212183B0)
+#define SPINE_ANIMATION_GET_DURATION_OFFSET UNITYSDK_OFFSET(0x21218390)
+#define SPINE_ANIMATION_GET_NAME_OFFSET UNITYSDK_OFFSET(0x212185A0)
+#define SPINE_ANIMATION_GET_TIMELINES_OFFSET UNITYSDK_OFFSET(0x21218010)
+#define SPINE_ANIMATION_HASTIMELINE_OFFSET UNITYSDK_OFFSET(0x21218310)
+#define SPINE_ANIMATION_SETTIMELINES_OFFSET UNITYSDK_OFFSET(0x21218020)
+#define SPINE_ANIMATION_SET_DURATION_OFFSET UNITYSDK_OFFSET(0x212183A0)
+#define SPINE_ANIMATION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x212185B0)
+#define SPINE_ANIMATION__CTOR_OFFSET UNITYSDK_OFFSET(0x21217FA0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Animation_TypeDefinitionIndex = 32893;
+	inline static constexpr unsigned int Animation_TypeDefinitionIndex = 33801;
 
 	class Animation : public ::System::Object
 	{
 	public:
-		::Spine::ExposedList_1<::System::Int32>* bones; // 0x10
-		::System::String* name; // 0x18
-		::System::Collections::Generic::HashSet_1<::System::UInt64>* timelineIds; // 0x20
-		::Spine::ExposedList_1<::Spine::Timeline*>* timelines; // 0x28
+		::System::String* name; // 0x10
+		::Spine::ExposedList_1<::System::Int32>* bones; // 0x18
+		::Spine::ExposedList_1<::Spine::Timeline*>* timelines; // 0x20
+		::System::Collections::Generic::HashSet_1<::System::UInt64>* timelineIds; // 0x28
 		::System::Single duration; // 0x30
 
 		::System::Void _ctor(::System::String* name)

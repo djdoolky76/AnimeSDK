@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/Universal/ScanType.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SCANTYPEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x1F91FA10)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SCANTYPEPARAMETER__CTOR_OFFSET UNITYSDK_OFFSET(0x207747B0)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int ScanTypeParameter_TypeDefinitionIndex = 26666;
+	inline static constexpr unsigned int ScanTypeParameter_TypeDefinitionIndex = 27450;
 
 	class ScanTypeParameter
 	{

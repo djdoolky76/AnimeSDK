@@ -5,11 +5,11 @@
 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_CONFIG_LEVELSHOOTGAMECONFIG_WAYPATHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1B8B3470)
+#define MOLEMOLE_CONFIG_LEVELSHOOTGAMECONFIG_WAYPATHCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1EF470)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int LevelShootGameConfig_WayPathConfig_TypeDefinitionIndex = 40521;
+	inline static constexpr unsigned int LevelShootGameConfig_WayPathConfig_TypeDefinitionIndex = 82035;
 
 	class LevelShootGameConfig_WayPathConfig : public ::System::Object
 	{

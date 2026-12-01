@@ -8,11 +8,11 @@ namespace UnityEngine { class GUIContent; }
 namespace UnityEngine { class GUIStyle; }
 namespace UnityEngine { class TouchScreenKeyboard; }
 
-#define UNITYENGINE_TEXTEDITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1E6F8AF0)
+#define UNITYENGINE_TEXTEDITOR__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDCFA40)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TextEditor_TypeDefinitionIndex = 6443;
+	inline static constexpr unsigned int TextEditor_TypeDefinitionIndex = 6446;
 
 	class TextEditor : public ::System::Object
 	{

@@ -13,82 +13,82 @@ namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_DRAWALL_OFFSET UNITYSDK_OFFSET(0x16E5A430)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_DRAWINTERNAL_OFFSET UNITYSDK_OFFSET(0x16E5A980)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_ENSURERUNTIMEMATERIAL_OFFSET UNITYSDK_OFFSET(0x16E5AEA0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_GETDEFAULTTEMPLATEMATERIAL_OFFSET UNITYSDK_OFFSET(0x16E5BAF0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_GETRENDERERMESHNAME_OFFSET UNITYSDK_OFFSET(0x16E5C2A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_HASANYVALIDRENDERER_OFFSET UNITYSDK_OFFSET(0x16E5A1A0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_ISSUPPORTEDRENDERER_OFFSET UNITYSDK_OFFSET(0x16E59FD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x16E59BA0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16E59680)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x16E59F30)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_REFRESHRENDERERS_OFFSET UNITYSDK_OFFSET(0x16E59790)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_RELEASERUNTIMEMATERIAL_OFFSET UNITYSDK_OFFSET(0x16E59CB0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_SHOULDSKIPRENDERER_OFFSET UNITYSDK_OFFSET(0x16E5BA30)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_SYNCMATERIALPROPERTIES_1_OFFSET UNITYSDK_OFFSET(0x16E5BFE0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_SYNCMATERIALPROPERTIES_OFFSET UNITYSDK_OFFSET(0x16E59A30)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER__CCTOR_OFFSET UNITYSDK_OFFSET(0x16E5C700)
-#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x16E5C5D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_DRAWALL_OFFSET UNITYSDK_OFFSET(0x12CA46D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_DRAWINTERNAL_OFFSET UNITYSDK_OFFSET(0x12CA4C20)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_ENSURERUNTIMEMATERIAL_OFFSET UNITYSDK_OFFSET(0x12CA5140)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_GETDEFAULTTEMPLATEMATERIAL_OFFSET UNITYSDK_OFFSET(0x12CA5D90)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_GETRENDERERMESHNAME_OFFSET UNITYSDK_OFFSET(0x12CA6540)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_HASANYVALIDRENDERER_OFFSET UNITYSDK_OFFSET(0x12CA4440)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_ISSUPPORTEDRENDERER_OFFSET UNITYSDK_OFFSET(0x12CA4270)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x12CA3E40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x12CA3920)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_ONVALIDATE_OFFSET UNITYSDK_OFFSET(0x12CA41D0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_REFRESHRENDERERS_OFFSET UNITYSDK_OFFSET(0x12CA3A30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_RELEASERUNTIMEMATERIAL_OFFSET UNITYSDK_OFFSET(0x12CA3F50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_SHOULDSKIPRENDERER_OFFSET UNITYSDK_OFFSET(0x12CA5CD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_SYNCMATERIALPROPERTIES_1_OFFSET UNITYSDK_OFFSET(0x12CA6280)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER_SYNCMATERIALPROPERTIES_OFFSET UNITYSDK_OFFSET(0x12CA3CD0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER__CCTOR_OFFSET UNITYSDK_OFFSET(0x12CA69A0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_INTERNAL_TRANSPARENTOCCLUDEDOVERLAYRENDERER__CTOR_OFFSET UNITYSDK_OFFSET(0x12CA6870)
 
 namespace UnityEngine::Rendering::Universal::Internal
 {
-	inline static constexpr unsigned int TransparentOccludedOverlayRenderer_TypeDefinitionIndex = 26927;
+	inline static constexpr unsigned int TransparentOccludedOverlayRenderer_TypeDefinitionIndex = 27112;
 
 	class TransparentOccludedOverlayRenderer : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		static ::System::Collections::Generic::HashSet_1<::UnityEngine::Rendering::Universal::Internal::TransparentOccludedOverlayRenderer*>** StaticGet_s_Instances()
 		{
-			return (::System::Collections::Generic::HashSet_1<::UnityEngine::Rendering::Universal::Internal::TransparentOccludedOverlayRenderer*>**)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x224B0);
-		}
-		static ::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::Internal::TransparentOccludedOverlayRenderer*>** StaticGet_s_TempInstances()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::Internal::TransparentOccludedOverlayRenderer*>**)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x224B8);
+			return (::System::Collections::Generic::HashSet_1<::UnityEngine::Rendering::Universal::Internal::TransparentOccludedOverlayRenderer*>**)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x237D0);
 		}
 		static ::UnityEngine::Material** StaticGet_s_DefaultTemplateMaterial()
 		{
-			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x224C0);
+			return (::UnityEngine::Material**)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x237D8);
 		}
-		static ::System::Int32* StaticGet__CameraNormalTexture()
+		static ::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::Internal::TransparentOccludedOverlayRenderer*>** StaticGet_s_TempInstances()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x51B0);
-		}
-		static ::System::Int32* StaticGet_OverlayBaseColorAID()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x51B4);
-		}
-		static ::System::Int32* StaticGet_OverlayColorID()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x51B8);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::Internal::TransparentOccludedOverlayRenderer*>**)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x237E0);
 		}
 		static ::System::Int32* StaticGet_OcclusionDepthEpsilonID()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x51BC);
-		}
-		static ::System::Int32* StaticGet_OverlayBaseScrollSpeedID()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x51C0);
-		}
-		static ::System::Int32* StaticGet_OverlayBaseTexID()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x51C4);
-		}
-		static ::System::Int32* StaticGet_OverlayBaseColorBID()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x51C8);
-		}
-		static ::System::Int32* StaticGet_OverlayIntensityID()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x51CC);
-		}
-		static ::System::Int32* StaticGet_OverlayBaseTexIntensityID()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x51D0);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x5750);
 		}
 		static ::System::Int32* StaticGet_OverlayBaseOcclusionThresholdID()
 		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x51D4);
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x5754);
+		}
+		static ::System::Int32* StaticGet_OverlayColorID()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x5758);
+		}
+		static ::System::Int32* StaticGet_OverlayBaseColorAID()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x575C);
+		}
+		static ::System::Int32* StaticGet_OverlayIntensityID()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x5760);
+		}
+		static ::System::Int32* StaticGet_OverlayBaseTexIntensityID()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x5764);
+		}
+		static ::System::Int32* StaticGet_OverlayBaseScrollSpeedID()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x5768);
+		}
+		static ::System::Int32* StaticGet__CameraNormalTexture()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x576C);
+		}
+		static ::System::Int32* StaticGet_OverlayBaseColorBID()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x5770);
+		}
+		static ::System::Int32* StaticGet_OverlayBaseTexID()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(TransparentOccludedOverlayRenderer_TypeDefinitionIndex)->GetStaticField(0x5774);
 		}
 		// static const ::System::String* kShaderName; // 0x0
 		// static const ::System::String* kSkipMeshNameToken; // 0x0

@@ -4,7 +4,7 @@
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int ThreadsafeTypeKeyHashTable_1___c__DisplayClass5_0_TypeDefinitionIndex = 30865;
+	inline static constexpr unsigned int ThreadsafeTypeKeyHashTable_1___c__DisplayClass5_0_TypeDefinitionIndex = 30873;
 
 	template <typename T>
 	class ThreadsafeTypeKeyHashTable_1___c__DisplayClass5_0 : public ::System::Object

@@ -5,13 +5,13 @@
 
 namespace MoleMole { class MirrorReflectionProfileContext; }
 
-#define MOLEMOLE_COMMANDLINEMIRRORREFLECTION_ALEKEEINDAO_OFFSET UNITYSDK_OFFSET(0xFAA0B90)
-#define MOLEMOLE_COMMANDLINEMIRRORREFLECTION_PMKOMFHNKOE_OFFSET UNITYSDK_OFFSET(0xFAA0CE0)
-#define MOLEMOLE_COMMANDLINEMIRRORREFLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0xFAA0CA0)
+#define MOLEMOLE_COMMANDLINEMIRRORREFLECTION_ICBKMNGPBJL_OFFSET UNITYSDK_OFFSET(0x1258D670)
+#define MOLEMOLE_COMMANDLINEMIRRORREFLECTION_PEPACCOCMBP_OFFSET UNITYSDK_OFFSET(0x1258D7C0)
+#define MOLEMOLE_COMMANDLINEMIRRORREFLECTION__CTOR_OFFSET UNITYSDK_OFFSET(0x1258D780)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int CommandLineMirrorReflection_TypeDefinitionIndex = 74985;
+	inline static constexpr unsigned int CommandLineMirrorReflection_TypeDefinitionIndex = 78897;
 
 	class CommandLineMirrorReflection
 	{
@@ -25,14 +25,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEMIRRORREFLECTION__CTOR_OFFSET))(this);
 		}
 
-		::MoleMole::CommandLineMirrorReflection* ALEKEEINDAO(::MoleMole::MirrorReflectionProfileContext* LJBPECKCCEA)
+		::MoleMole::CommandLineMirrorReflection* ICBKMNGPBJL(::MoleMole::MirrorReflectionProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::CommandLineMirrorReflection*(*)(::PVOID, ::MoleMole::MirrorReflectionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEMIRRORREFLECTION_ALEKEEINDAO_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::CommandLineMirrorReflection*(*)(::PVOID, ::MoleMole::MirrorReflectionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEMIRRORREFLECTION_ICBKMNGPBJL_OFFSET))(this, PHHDCIKMJBO);
 		}
 
-		::MoleMole::MirrorReflectionProfileContext* PMKOMFHNKOE(::MoleMole::MirrorReflectionProfileContext* LJBPECKCCEA)
+		::MoleMole::MirrorReflectionProfileContext* PEPACCOCMBP(::MoleMole::MirrorReflectionProfileContext* PHHDCIKMJBO)
 		{
-			return ((::MoleMole::MirrorReflectionProfileContext*(*)(::PVOID, ::MoleMole::MirrorReflectionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEMIRRORREFLECTION_PMKOMFHNKOE_OFFSET))(this, LJBPECKCCEA);
+			return ((::MoleMole::MirrorReflectionProfileContext*(*)(::PVOID, ::MoleMole::MirrorReflectionProfileContext*))((::PBYTE)hIl2Cpp + MOLEMOLE_COMMANDLINEMIRRORREFLECTION_PEPACCOCMBP_OFFSET))(this, PHHDCIKMJBO);
 		}
 	};
 }

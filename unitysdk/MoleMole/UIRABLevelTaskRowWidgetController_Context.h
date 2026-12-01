@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class AONHAICLNNE;
+class AKMHELBEMCO;
 
-#define MOLEMOLE_UIRABLEVELTASKROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x167A8000)
+#define MOLEMOLE_UIRABLEVELTASKROWWIDGETCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A1E72E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABLevelTaskRowWidgetController_Context_TypeDefinitionIndex = 44545;
+	inline static constexpr unsigned int UIRABLevelTaskRowWidgetController_Context_TypeDefinitionIndex = 49731;
 
 	class UIRABLevelTaskRowWidgetController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::AONHAICLNNE* data; // 0x28
+		::AKMHELBEMCO* data; // 0x28
 
 		::System::Void _ctor()
 		{

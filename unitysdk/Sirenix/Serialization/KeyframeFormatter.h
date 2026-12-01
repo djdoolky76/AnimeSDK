@@ -7,14 +7,14 @@ namespace Sirenix::Serialization { class IDataWriter; }
 namespace Sirenix::Serialization { template <typename T> class Serializer_1; }
 namespace System { class Object; }
 
-#define SIRENIX_SERIALIZATION_KEYFRAMEFORMATTER_READ_OFFSET UNITYSDK_OFFSET(0x1FE96240)
-#define SIRENIX_SERIALIZATION_KEYFRAMEFORMATTER_WRITE_OFFSET UNITYSDK_OFFSET(0x1FE96F90)
-#define SIRENIX_SERIALIZATION_KEYFRAMEFORMATTER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE95E80)
-#define SIRENIX_SERIALIZATION_KEYFRAMEFORMATTER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FE974B0)
+#define SIRENIX_SERIALIZATION_KEYFRAMEFORMATTER_READ_OFFSET UNITYSDK_OFFSET(0x216096C0)
+#define SIRENIX_SERIALIZATION_KEYFRAMEFORMATTER_WRITE_OFFSET UNITYSDK_OFFSET(0x2160A410)
+#define SIRENIX_SERIALIZATION_KEYFRAMEFORMATTER__CCTOR_OFFSET UNITYSDK_OFFSET(0x21609300)
+#define SIRENIX_SERIALIZATION_KEYFRAMEFORMATTER__CTOR_OFFSET UNITYSDK_OFFSET(0x2160A930)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int KeyframeFormatter_TypeDefinitionIndex = 7598;
+	inline static constexpr unsigned int KeyframeFormatter_TypeDefinitionIndex = 7603;
 
 	class KeyframeFormatter
 	{
@@ -33,7 +33,7 @@ namespace Sirenix::Serialization
 		}
 		static ::System::Boolean* StaticGet_Is_In_2018_1_Or_Above()
 		{
-			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(KeyframeFormatter_TypeDefinitionIndex)->GetStaticField(0x3260);
+			return (::System::Boolean*)Il2CppClass::FromTypeDefinitionIndex(KeyframeFormatter_TypeDefinitionIndex)->GetStaticField(0x3270);
 		}
 
 		static ::System::Void _cctor()

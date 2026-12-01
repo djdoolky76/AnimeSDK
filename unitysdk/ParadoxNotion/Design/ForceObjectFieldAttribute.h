@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ParadoxNotion/Design/DrawerAttribute.h"
 
-#define PARADOXNOTION_DESIGN_FORCEOBJECTFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x1EA69F10)
+#define PARADOXNOTION_DESIGN_FORCEOBJECTFIELDATTRIBUTE__CTOR_OFFSET UNITYSDK_OFFSET(0x2018A8D0)
 
 namespace ParadoxNotion::Design
 {
-	inline static constexpr unsigned int ForceObjectFieldAttribute_TypeDefinitionIndex = 29661;
+	inline static constexpr unsigned int ForceObjectFieldAttribute_TypeDefinitionIndex = 30617;
 
 	class ForceObjectFieldAttribute : public ::ParadoxNotion::Design::DrawerAttribute
 	{

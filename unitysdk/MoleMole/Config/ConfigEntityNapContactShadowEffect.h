@@ -6,23 +6,23 @@
 namespace MoleMole::Config { class ScreenEffectBool; }
 namespace MoleMole::Config { class ScreenEffectFloat; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYNAPCONTACTSHADOWEFFECT_GETENABLED_OFFSET UNITYSDK_OFFSET(0x190A1190)
-#define MOLEMOLE_CONFIG_CONFIGENTITYNAPCONTACTSHADOWEFFECT_GETSAMPLECOUNT_OFFSET UNITYSDK_OFFSET(0x190A1210)
-#define MOLEMOLE_CONFIG_CONFIGENTITYNAPCONTACTSHADOWEFFECT_GETWORLDSPACELENGTH_OFFSET UNITYSDK_OFFSET(0x190A1290)
-#define MOLEMOLE_CONFIG_CONFIGENTITYNAPCONTACTSHADOWEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x190A1310)
+#define MOLEMOLE_CONFIG_CONFIGENTITYNAPCONTACTSHADOWEFFECT_GETENABLED_OFFSET UNITYSDK_OFFSET(0x1D88C980)
+#define MOLEMOLE_CONFIG_CONFIGENTITYNAPCONTACTSHADOWEFFECT_GETSAMPLECOUNT_OFFSET UNITYSDK_OFFSET(0x1D88CA00)
+#define MOLEMOLE_CONFIG_CONFIGENTITYNAPCONTACTSHADOWEFFECT_GETWORLDSPACELENGTH_OFFSET UNITYSDK_OFFSET(0x1D88CA80)
+#define MOLEMOLE_CONFIG_CONFIGENTITYNAPCONTACTSHADOWEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D88CB00)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityNapContactShadowEffect_TypeDefinitionIndex = 62495;
+	inline static constexpr unsigned int ConfigEntityNapContactShadowEffect_TypeDefinitionIndex = 61088;
 
 	class ConfigEntityNapContactShadowEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{
 	public:
-		::MoleMole::Config::ScreenEffectFloat* worldSpaceLength; // 0x40
-		::MoleMole::Config::ScreenEffectBool* enabled; // 0x48
-		::MoleMole::Config::ScreenEffectFloat* sampleCount; // 0x50
-		::MoleMole::Config::ScreenEffectFieldHandleType sampleCountHandleType; // 0x58
-		::MoleMole::Config::ScreenEffectFieldHandleType worldSpaceLengthHandleType; // 0x5C
+		::MoleMole::Config::ScreenEffectBool* enabled; // 0x40
+		::MoleMole::Config::ScreenEffectFloat* sampleCount; // 0x48
+		::MoleMole::Config::ScreenEffectFloat* worldSpaceLength; // 0x50
+		::MoleMole::Config::ScreenEffectFieldHandleType worldSpaceLengthHandleType; // 0x58
+		::MoleMole::Config::ScreenEffectFieldHandleType sampleCountHandleType; // 0x5C
 		::MoleMole::Config::ScreenEffectFieldHandleType enabledHandleType; // 0x60
 
 		::System::Void _ctor()

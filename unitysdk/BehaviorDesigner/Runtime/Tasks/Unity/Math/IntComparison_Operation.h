@@ -3,7 +3,7 @@
 
 namespace BehaviorDesigner::Runtime::Tasks::Unity::Math
 {
-	inline static constexpr unsigned int IntComparison_Operation_TypeDefinitionIndex = 33846;
+	inline static constexpr unsigned int IntComparison_Operation_TypeDefinitionIndex = 34754;
 
 	enum class IntComparison_Operation : ::System::Int32
 	{

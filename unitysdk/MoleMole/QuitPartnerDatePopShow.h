@@ -2,21 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/DisplayMessageBase.h"
 
-#define MOLEMOLE_QUITPARTNERDATEPOPSHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x13116730)
-#define MOLEMOLE_QUITPARTNERDATEPOPSHOW_GET_PROCESSED_OFFSET UNITYSDK_OFFSET(0x13116720)
-#define MOLEMOLE_QUITPARTNERDATEPOPSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x13116790)
-#define MOLEMOLE_QUITPARTNERDATEPOPSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x13116740)
+#define MOLEMOLE_QUITPARTNERDATEPOPSHOW_GET_PRIORITY_OFFSET UNITYSDK_OFFSET(0x17D5C320)
+#define MOLEMOLE_QUITPARTNERDATEPOPSHOW_GET_PROCESSED_OFFSET UNITYSDK_OFFSET(0x17D5C310)
+#define MOLEMOLE_QUITPARTNERDATEPOPSHOW_ONPROCESS_OFFSET UNITYSDK_OFFSET(0x17D5C380)
+#define MOLEMOLE_QUITPARTNERDATEPOPSHOW__CTOR_OFFSET UNITYSDK_OFFSET(0x17D5C330)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int QuitPartnerDatePopShow_TypeDefinitionIndex = 47036;
+	inline static constexpr unsigned int QuitPartnerDatePopShow_TypeDefinitionIndex = 67386;
 
 	class QuitPartnerDatePopShow : public ::MoleMole::DisplayMessageBase
 	{
 	public:
-		::System::Int32 _ovaContextID; // 0x28
-		::System::Boolean _processed; // 0x2C
-		::System::Boolean _isInvitePartnerDate; // 0x2D
+		::System::Boolean _processed; // 0x28
+		::System::Boolean _isInvitePartnerDate; // 0x29
+		::System::Byte _padding0[0x2];
+		::System::Int32 _ovaContextID; // 0x2C
 
 		::System::Void _ctor(::System::Boolean isInvitePartnerDate, ::System::Int32 ovaContextID)
 		{

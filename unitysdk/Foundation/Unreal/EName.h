@@ -3,7 +3,7 @@
 
 namespace Foundation::Unreal
 {
-	inline static constexpr unsigned int EName_TypeDefinitionIndex = 9019;
+	inline static constexpr unsigned int EName_TypeDefinitionIndex = 8786;
 
 	enum class EName : ::System::Int32
 	{

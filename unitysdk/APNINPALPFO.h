@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/IKCFHPCIPMH.h"
+#include "unitysdk/EFMNFHEMMBN.h"
+
+class DKCKLFPAHEL;
+template <typename T> class PALBHFKANAL_1;
+
+#define APNINPALPFO_BHFHBKGLGOL_OFFSET UNITYSDK_OFFSET(0x18165910)
+#define APNINPALPFO_BNAEBGCGAEL_OFFSET UNITYSDK_OFFSET(0x18165C80)
+#define APNINPALPFO_JACLADOPDJL_OFFSET UNITYSDK_OFFSET(0x181657C0)
+#define APNINPALPFO_LDKIFKHPLBE_OFFSET UNITYSDK_OFFSET(0x18165A60)
+#define APNINPALPFO_LNNGJAIFIPB_OFFSET UNITYSDK_OFFSET(0x181659F0)
+#define APNINPALPFO_PDNGCECNDCF_OFFSET UNITYSDK_OFFSET(0x18165C90)
+#define APNINPALPFO__CTOR_OFFSET UNITYSDK_OFFSET(0x18165B90)
+
+inline static constexpr unsigned int APNINPALPFO_TypeDefinitionIndex = 46732;
+
+class APNINPALPFO : public ::IKCFHPCIPMH
+{
+public:
+	::PALBHFKANAL_1<::System::Int32>* PLGPNFOPAHA; // 0x28
+	::PALBHFKANAL_1<::System::Int32>* GDCNJNGBEIJ; // 0x30
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + APNINPALPFO__CTOR_OFFSET))(this);
+	}
+
+	::System::Void JACLADOPDJL(::DKCKLFPAHEL* EHBFHJGNBCB)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKCKLFPAHEL*))((::PBYTE)hIl2Cpp + APNINPALPFO_JACLADOPDJL_OFFSET))(this, EHBFHJGNBCB);
+	}
+
+	::System::Void BHFHBKGLGOL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + APNINPALPFO_BHFHBKGLGOL_OFFSET))(this);
+	}
+
+	::System::Void LNNGJAIFIPB(::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + APNINPALPFO_LNNGJAIFIPB_OFFSET))(this, AADBGMDGJPB);
+	}
+
+	::System::Void LDKIFKHPLBE(::EFMNFHEMMBN& AADBGMDGJPB)
+	{
+		return ((::System::Void(*)(::PVOID, ::EFMNFHEMMBN&))((::PBYTE)hIl2Cpp + APNINPALPFO_LDKIFKHPLBE_OFFSET))(this, AADBGMDGJPB);
+	}
+
+	::System::Void BNAEBGCGAEL()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + APNINPALPFO_BNAEBGCGAEL_OFFSET))(this);
+	}
+
+	::System::Void PDNGCECNDCF(::DKCKLFPAHEL* JHCNJMPAMGC)
+	{
+		return ((::System::Void(*)(::PVOID, ::DKCKLFPAHEL*))((::PBYTE)hIl2Cpp + APNINPALPFO_PDNGCECNDCF_OFFSET))(this, JHCNJMPAMGC);
+	}
+};

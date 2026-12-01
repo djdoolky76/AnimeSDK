@@ -7,19 +7,19 @@ namespace ZenFulcrum::EmbeddedBrowser { class Browser; }
 namespace ZenFulcrum::EmbeddedBrowser { class JSONNode; }
 namespace ZenFulcrum::EmbeddedBrowser { template <typename T> class Promise_1; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS220_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFAC1A0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS220_0__EVALJSCSP_B__0_OFFSET UNITYSDK_OFFSET(0x1FFAC1B0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS220_0__EVALJSCSP_B__1_OFFSET UNITYSDK_OFFSET(0x1FFAC340)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS220_0__CTOR_OFFSET UNITYSDK_OFFSET(0x21724F40)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS220_0__EVALJSCSP_B__0_OFFSET UNITYSDK_OFFSET(0x21724F50)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS220_0__EVALJSCSP_B__1_OFFSET UNITYSDK_OFFSET(0x217250E0)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Browser___c__DisplayClass220_0_TypeDefinitionIndex = 32629;
+	inline static constexpr unsigned int Browser___c__DisplayClass220_0_TypeDefinitionIndex = 33537;
 
 	class Browser___c__DisplayClass220_0 : public ::System::Object
 	{
 	public:
-		::System::String* scriptURL; // 0x10
-		::ZenFulcrum::EmbeddedBrowser::Promise_1<::ZenFulcrum::EmbeddedBrowser::JSONNode*>* promise; // 0x18
+		::ZenFulcrum::EmbeddedBrowser::Promise_1<::ZenFulcrum::EmbeddedBrowser::JSONNode*>* promise; // 0x10
+		::System::String* scriptURL; // 0x18
 		::System::String* resultJS; // 0x20
 		::ZenFulcrum::EmbeddedBrowser::Browser* __4__this; // 0x28
 		::System::Int32 id; // 0x30

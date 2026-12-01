@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Texture2D; }
 
-#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SCALABLEIMAGE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x8BC1A0)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_SCALABLEIMAGE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x939340)
 
 namespace UnityEngine::UIElements::StyleSheets
 {
-	inline static constexpr unsigned int ScalableImage_TypeDefinitionIndex = 27643;
+	inline static constexpr unsigned int ScalableImage_TypeDefinitionIndex = 28537;
 
 	struct alignas(8) ScalableImage
 	{

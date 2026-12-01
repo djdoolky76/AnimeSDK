@@ -4,7 +4,7 @@
 
 namespace PipelineCamera
 {
-	inline static constexpr unsigned int AsCameraDataType_2_TypeDefinitionIndex = 36229;
+	inline static constexpr unsigned int AsCameraDataType_2_TypeDefinitionIndex = 37146;
 
 	template <typename T1, typename T2>
 	struct alignas(8) AsCameraDataType_2

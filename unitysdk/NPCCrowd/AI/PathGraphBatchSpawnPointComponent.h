@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPCCROWD_AI_PATHGRAPHBATCHSPAWNPOINTCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x10DB0E70)
+#define NPCCROWD_AI_PATHGRAPHBATCHSPAWNPOINTCOMPONENT__CTOR_OFFSET UNITYSDK_OFFSET(0x1410CC00)
 
 namespace NPCCrowd::AI
 {
-	inline static constexpr unsigned int PathGraphBatchSpawnPointComponent_TypeDefinitionIndex = 81278;
+	inline static constexpr unsigned int PathGraphBatchSpawnPointComponent_TypeDefinitionIndex = 81071;
 
 	class PathGraphBatchSpawnPointComponent : public ::NPCCrowd::AI::PathGraphFeaturePointComponent
 	{

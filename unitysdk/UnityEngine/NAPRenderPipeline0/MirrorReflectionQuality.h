@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NAPRenderPipeline0
 {
-	inline static constexpr unsigned int MirrorReflectionQuality_TypeDefinitionIndex = 5887;
+	inline static constexpr unsigned int MirrorReflectionQuality_TypeDefinitionIndex = 5890;
 
 	enum class MirrorReflectionQuality : ::System::Int32
 	{

@@ -6,12 +6,12 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine::Rendering::Universal { class MaterialPropertyBlockContent; }
 
-#define MATERIALPROPERTYBLOCKDEBUGGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1107F5C0)
-#define MATERIALPROPERTYBLOCKDEBUGGER_REFRESH_OFFSET UNITYSDK_OFFSET(0x1107EF70)
-#define MATERIALPROPERTYBLOCKDEBUGGER_RELEASECONTENTS_OFFSET UNITYSDK_OFFSET(0x1107F400)
-#define MATERIALPROPERTYBLOCKDEBUGGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1107F610)
+#define MATERIALPROPERTYBLOCKDEBUGGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xDD1FAF0)
+#define MATERIALPROPERTYBLOCKDEBUGGER_REFRESH_OFFSET UNITYSDK_OFFSET(0xDD1F4A0)
+#define MATERIALPROPERTYBLOCKDEBUGGER_RELEASECONTENTS_OFFSET UNITYSDK_OFFSET(0xDD1F930)
+#define MATERIALPROPERTYBLOCKDEBUGGER__CTOR_OFFSET UNITYSDK_OFFSET(0xDD1FB40)
 
-inline static constexpr unsigned int MaterialPropertyBlockDebugger_TypeDefinitionIndex = 96776;
+inline static constexpr unsigned int MaterialPropertyBlockDebugger_TypeDefinitionIndex = 100789;
 
 class MaterialPropertyBlockDebugger : public ::UnityEngine::MonoBehaviour
 {

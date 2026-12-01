@@ -4,7 +4,7 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityPinkTeleportRowWidgetController_ConnectActivityTime_TypeDefinitionIndex = 91569;
+	inline static constexpr unsigned int UIActivityPinkTeleportRowWidgetController_ConnectActivityTime_TypeDefinitionIndex = 56178;
 
 	struct alignas(4) UIActivityPinkTeleportRowWidgetController_ConnectActivityTime
 	{

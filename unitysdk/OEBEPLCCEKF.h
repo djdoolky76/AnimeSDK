@@ -1,0 +1,134 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/JOOBPEFKFEF.h"
+
+class EBCLJGKEICM;
+class HGMOKPGFINB;
+class IPEJIAGCKKJ;
+namespace MoleMole { class UIBaseController; }
+namespace MoleMole { class UIGeneralKeyPanelWidgetController; }
+namespace MoleMole { class UIMainCityMessageBtnWidgetController; }
+
+#define OEBEPLCCEKF_ADDLJEBJNJJ_OFFSET UNITYSDK_OFFSET(0x1292BC10)
+#define OEBEPLCCEKF_AIOIKFIFBFK_OFFSET UNITYSDK_OFFSET(0x1292B720)
+#define OEBEPLCCEKF_ALDKPJDGAKF_OFFSET UNITYSDK_OFFSET(0x1292C1C0)
+#define OEBEPLCCEKF_BBGEIKONFPI_OFFSET UNITYSDK_OFFSET(0x1292C230)
+#define OEBEPLCCEKF_BENPGPINMFC_OFFSET UNITYSDK_OFFSET(0x1292BBA0)
+#define OEBEPLCCEKF_BEOHOPMCNBL_OFFSET UNITYSDK_OFFSET(0x1292B6C0)
+#define OEBEPLCCEKF_BNEHGAHDHDP_OFFSET UNITYSDK_OFFSET(0x1292BEF0)
+#define OEBEPLCCEKF_CGMNICEHHLM_OFFSET UNITYSDK_OFFSET(0x1292BE10)
+#define OEBEPLCCEKF_DDJPFPHACCL_OFFSET UNITYSDK_OFFSET(0x1292C220)
+#define OEBEPLCCEKF_HCEPBFANGEG_OFFSET UNITYSDK_OFFSET(0x1292B640)
+#define OEBEPLCCEKF_HLCLOLGAJFC_OFFSET UNITYSDK_OFFSET(0x1292B1D0)
+#define OEBEPLCCEKF_HMBFINGGIFD_OFFSET UNITYSDK_OFFSET(0x1292BDD0)
+#define OEBEPLCCEKF_ILENMDENOMI_OFFSET UNITYSDK_OFFSET(0x1292B250)
+#define OEBEPLCCEKF_JOFLGCKCIMJ_OFFSET UNITYSDK_OFFSET(0x1292C010)
+#define OEBEPLCCEKF_JPKMICHJBOC_OFFSET UNITYSDK_OFFSET(0x1292BF80)
+#define OEBEPLCCEKF_LABLNJHJJEK_OFFSET UNITYSDK_OFFSET(0x1292C0A0)
+#define OEBEPLCCEKF_MJKOGBPEPEI_OFFSET UNITYSDK_OFFSET(0x1292BE60)
+#define OEBEPLCCEKF_PMGOPKECJFE_OFFSET UNITYSDK_OFFSET(0x1292C130)
+#define OEBEPLCCEKF__CTOR_OFFSET UNITYSDK_OFFSET(0x1292BE50)
+
+inline static constexpr unsigned int OEBEPLCCEKF_TypeDefinitionIndex = 73159;
+
+class OEBEPLCCEKF : public ::JOOBPEFKFEF
+{
+public:
+	::IPEJIAGCKKJ* HFOLNJHPMJA; // 0x88
+	::MoleMole::UIGeneralKeyPanelWidgetController* FDNGCGAOBGP; // 0x90
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF__CTOR_OFFSET))(this);
+	}
+
+	::System::Void HLCLOLGAJFC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_HLCLOLGAJFC_OFFSET))(this);
+	}
+
+	::System::Void ILENMDENOMI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_ILENMDENOMI_OFFSET))(this);
+	}
+
+	::System::Void BENPGPINMFC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_BENPGPINMFC_OFFSET))(this);
+	}
+
+	::HGMOKPGFINB* ADDLJEBJNJJ()
+	{
+		return ((::HGMOKPGFINB*(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_ADDLJEBJNJJ_OFFSET))(this);
+	}
+
+	::System::Void HMBFINGGIFD()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_HMBFINGGIFD_OFFSET))(this);
+	}
+
+	::System::Void CGMNICEHHLM()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_CGMNICEHHLM_OFFSET))(this);
+	}
+
+	::System::Void MJKOGBPEPEI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_MJKOGBPEPEI_OFFSET))(this);
+	}
+
+	::MoleMole::UIMainCityMessageBtnWidgetController* BEOHOPMCNBL()
+	{
+		return ((::MoleMole::UIMainCityMessageBtnWidgetController*(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_BEOHOPMCNBL_OFFSET))(this);
+	}
+
+	::System::Void BNEHGAHDHDP()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_BNEHGAHDHDP_OFFSET))(this);
+	}
+
+	::System::Void JPKMICHJBOC()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_JPKMICHJBOC_OFFSET))(this);
+	}
+
+	::System::Void AIOIKFIFBFK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_AIOIKFIFBFK_OFFSET))(this);
+	}
+
+	::System::Void JOFLGCKCIMJ()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_JOFLGCKCIMJ_OFFSET))(this);
+	}
+
+	::System::Void LABLNJHJJEK()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_LABLNJHJJEK_OFFSET))(this);
+	}
+
+	::System::Void PMGOPKECJFE()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_PMGOPKECJFE_OFFSET))(this);
+	}
+
+	::EBCLJGKEICM* HCEPBFANGEG()
+	{
+		return ((::EBCLJGKEICM*(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_HCEPBFANGEG_OFFSET))(this);
+	}
+
+	::MoleMole::UIBaseController* ALDKPJDGAKF()
+	{
+		return ((::MoleMole::UIBaseController*(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_ALDKPJDGAKF_OFFSET))(this);
+	}
+
+	::HGMOKPGFINB* DDJPFPHACCL()
+	{
+		return ((::HGMOKPGFINB*(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_DDJPFPHACCL_OFFSET))(this);
+	}
+
+	::System::Void BBGEIKONFPI()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OEBEPLCCEKF_BBGEIKONFPI_OFFSET))(this);
+	}
+};

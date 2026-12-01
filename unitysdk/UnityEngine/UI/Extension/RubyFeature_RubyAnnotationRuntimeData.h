@@ -9,7 +9,7 @@ namespace System { class String; }
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int RubyFeature_RubyAnnotationRuntimeData_TypeDefinitionIndex = 74770;
+	inline static constexpr unsigned int RubyFeature_RubyAnnotationRuntimeData_TypeDefinitionIndex = 54704;
 
 	struct alignas(8) RubyFeature_RubyAnnotationRuntimeData
 	{

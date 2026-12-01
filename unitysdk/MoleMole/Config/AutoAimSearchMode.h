@@ -3,7 +3,7 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int AutoAimSearchMode_TypeDefinitionIndex = 85162;
+	inline static constexpr unsigned int AutoAimSearchMode_TypeDefinitionIndex = 82379;
 
 	enum class AutoAimSearchMode : ::System::Int32
 	{

@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class Transform; }
 
-#define PIPESPLINEDEFORMATION_PIPESPLINERUNTIMERENDERER_JSONPOSLIST___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x16E4AA50)
-#define PIPESPLINEDEFORMATION_PIPESPLINERUNTIMERENDERER_JSONPOSLIST___C__DISPLAYCLASS2_0__TOJSON_B__0_OFFSET UNITYSDK_OFFSET(0x16E4AA60)
+#define PIPESPLINEDEFORMATION_PIPESPLINERUNTIMERENDERER_JSONPOSLIST___C__DISPLAYCLASS2_0__CTOR_OFFSET UNITYSDK_OFFSET(0x12C8E020)
+#define PIPESPLINEDEFORMATION_PIPESPLINERUNTIMERENDERER_JSONPOSLIST___C__DISPLAYCLASS2_0__TOJSON_B__0_OFFSET UNITYSDK_OFFSET(0x12C8E030)
 
 namespace PipeSplineDeformation
 {
-	inline static constexpr unsigned int PipeSplineRuntimeRenderer_JsonPosList___c__DisplayClass2_0_TypeDefinitionIndex = 27148;
+	inline static constexpr unsigned int PipeSplineRuntimeRenderer_JsonPosList___c__DisplayClass2_0_TypeDefinitionIndex = 28076;
 
 	class PipeSplineRuntimeRenderer_JsonPosList___c__DisplayClass2_0 : public ::System::Object
 	{

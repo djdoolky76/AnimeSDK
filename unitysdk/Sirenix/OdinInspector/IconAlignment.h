@@ -3,7 +3,7 @@
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int IconAlignment_TypeDefinitionIndex = 7401;
+	inline static constexpr unsigned int IconAlignment_TypeDefinitionIndex = 7406;
 
 	enum class IconAlignment : ::System::Int32
 	{

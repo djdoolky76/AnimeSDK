@@ -8,12 +8,12 @@ namespace UnityEngine { class IExposedPropertyTable; }
 namespace UnityEngine::Timeline { class TimelineAsset; }
 namespace UnityEngine::Timeline { class TrackAsset; }
 
-#define MIHOYO_TOOLKIT_CGTOOLKIT_BATCHACTIVATIONREFERENCE_RECOVERREFERENCE_OFFSET UNITYSDK_OFFSET(0x14D9B9B0)
-#define MIHOYO_TOOLKIT_CGTOOLKIT_BATCHACTIVATIONREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x14D9B670)
+#define MIHOYO_TOOLKIT_CGTOOLKIT_BATCHACTIVATIONREFERENCE_RECOVERREFERENCE_OFFSET UNITYSDK_OFFSET(0x10855780)
+#define MIHOYO_TOOLKIT_CGTOOLKIT_BATCHACTIVATIONREFERENCE__CTOR_OFFSET UNITYSDK_OFFSET(0x10855440)
 
 namespace MiHoYo::ToolKit::CGToolKit
 {
-	inline static constexpr unsigned int BatchActivationReference_TypeDefinitionIndex = 78880;
+	inline static constexpr unsigned int BatchActivationReference_TypeDefinitionIndex = 47409;
 
 	class BatchActivationReference : public ::System::Object
 	{

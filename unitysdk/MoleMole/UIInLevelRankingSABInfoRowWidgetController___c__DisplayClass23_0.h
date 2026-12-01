@@ -5,12 +5,12 @@
 namespace MoleMole { class UIInLevelRankingSABInfoRowWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIINLEVELRANKINGSABINFOROWWIDGETCONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x182E4FB0)
-#define MOLEMOLE_UIINLEVELRANKINGSABINFOROWWIDGETCONTROLLER___C__DISPLAYCLASS23_0__PLAYCLOSE_B__0_OFFSET UNITYSDK_OFFSET(0x182E4FC0)
+#define MOLEMOLE_UIINLEVELRANKINGSABINFOROWWIDGETCONTROLLER___C__DISPLAYCLASS23_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1B75B6E0)
+#define MOLEMOLE_UIINLEVELRANKINGSABINFOROWWIDGETCONTROLLER___C__DISPLAYCLASS23_0__PLAYCLOSE_B__0_OFFSET UNITYSDK_OFFSET(0x1B75B6F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIInLevelRankingSABInfoRowWidgetController___c__DisplayClass23_0_TypeDefinitionIndex = 39402;
+	inline static constexpr unsigned int UIInLevelRankingSABInfoRowWidgetController___c__DisplayClass23_0_TypeDefinitionIndex = 62116;
 
 	class UIInLevelRankingSABInfoRowWidgetController___c__DisplayClass23_0 : public ::System::Object
 	{

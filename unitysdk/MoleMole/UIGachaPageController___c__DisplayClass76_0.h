@@ -2,43 +2,29 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-class DOJFNBKAOMN;
 namespace MoleMole { class UIGachaPageController; }
-namespace System { class Action; }
-namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
-namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS76_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1893AD40)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS76_0__OPENPERFORMPAGE_B__0_OFFSET UNITYSDK_OFFSET(0x1893AD50)
-#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS76_0__OPENPERFORMPAGE_B__1_OFFSET UNITYSDK_OFFSET(0x1893AD80)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS76_0__CHECKEXTRATIPSANDGACHA_B__0_OFFSET UNITYSDK_OFFSET(0x1C6DD450)
+#define MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS76_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C6DD440)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGachaPageController___c__DisplayClass76_0_TypeDefinitionIndex = 58555;
+	inline static constexpr unsigned int UIGachaPageController___c__DisplayClass76_0_TypeDefinitionIndex = 48932;
 
 	class UIGachaPageController___c__DisplayClass76_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* pointItems; // 0x10
-		::MoleMole::UIGachaPageController* __4__this; // 0x18
-		::System::Action* onPlayEnd; // 0x20
-		::System::Collections::Generic::List_1<::DOJFNBKAOMN*>* dropItems; // 0x28
-		::System::Collections::Generic::List_1<::System::Int32>* itemResults; // 0x30
-		::System::Int32 gachaID; // 0x38
+		::MoleMole::UIGachaPageController* __4__this; // 0x10
+		::System::UInt32 times; // 0x18
 
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS76_0__CTOR_OFFSET))(this);
 		}
 
-		::System::Void _OpenPerformPage_b__0()
+		::System::Void _CheckExtraTipsAndGacha_b__0()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS76_0__OPENPERFORMPAGE_B__0_OFFSET))(this);
-		}
-
-		::System::Void _OpenPerformPage_b__1()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS76_0__OPENPERFORMPAGE_B__1_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIGACHAPAGECONTROLLER___C__DISPLAYCLASS76_0__CHECKEXTRATIPSANDGACHA_B__0_OFFSET))(this);
 		}
 	};
 }

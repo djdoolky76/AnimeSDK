@@ -3,7 +3,7 @@
 
 namespace NodeCanvas::BehaviourTrees
 {
-	inline static constexpr unsigned int Filter_FilterMode_TypeDefinitionIndex = 30268;
+	inline static constexpr unsigned int Filter_FilterMode_TypeDefinitionIndex = 31201;
 
 	enum class Filter_FilterMode : ::System::Int32
 	{

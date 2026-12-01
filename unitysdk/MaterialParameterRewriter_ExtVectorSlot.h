@@ -7,7 +7,7 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-inline static constexpr unsigned int MaterialParameterRewriter_ExtVectorSlot_TypeDefinitionIndex = 26449;
+inline static constexpr unsigned int MaterialParameterRewriter_ExtVectorSlot_TypeDefinitionIndex = 28173;
 
 struct alignas(8) MaterialParameterRewriter_ExtVectorSlot
 {
@@ -15,8 +15,9 @@ struct alignas(8) MaterialParameterRewriter_ExtVectorSlot
 	::System::Byte _padding0[0x7];
 	::System::String* paramName; // 0x18
 	::UnityEngine::Vector4 value; // 0x20
-	::MaterialParameterRewriter_ApplicationScope scope; // 0x30
+	::System::String* keyword; // 0x30
+	::MaterialParameterRewriter_ApplicationScope scope; // 0x38
 	::System::Byte _padding1[0x4];
-	::UnityEngine::Transform* targetNode; // 0x38
-	::System::Boolean includeChildren; // 0x40
+	::UnityEngine::Transform* targetNode; // 0x40
+	::System::Boolean includeChildren; // 0x48
 };

@@ -10,30 +10,30 @@ namespace BehaviorDesigner::Runtime { class SharedString; }
 namespace MoleMole { class SharedGameEntity; }
 namespace System { class String; }
 
-#define MOLEMOLE_GETDISTANCE_GETTARGET1POS_OFFSET UNITYSDK_OFFSET(0x16248790)
-#define MOLEMOLE_GETDISTANCE_GETTARGET2POS_OFFSET UNITYSDK_OFFSET(0x16249D00)
-#define MOLEMOLE_GETDISTANCE_GETTARGETPOSITION_OFFSET UNITYSDK_OFFSET(0x162488A0)
-#define MOLEMOLE_GETDISTANCE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x16248690)
-#define MOLEMOLE_GETDISTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x16249E20)
-#define MOLEMOLE_GETDISTANCE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x16249EC0)
+#define MOLEMOLE_GETDISTANCE_GETTARGET1POS_OFFSET UNITYSDK_OFFSET(0x1343C900)
+#define MOLEMOLE_GETDISTANCE_GETTARGET2POS_OFFSET UNITYSDK_OFFSET(0x1343DE60)
+#define MOLEMOLE_GETDISTANCE_GETTARGETPOSITION_OFFSET UNITYSDK_OFFSET(0x1343CA20)
+#define MOLEMOLE_GETDISTANCE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1343C800)
+#define MOLEMOLE_GETDISTANCE__CTOR_OFFSET UNITYSDK_OFFSET(0x1343DF80)
+#define MOLEMOLE_GETDISTANCE___BASE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1343E020)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int GetDistance_TypeDefinitionIndex = 86236;
+	inline static constexpr unsigned int GetDistance_TypeDefinitionIndex = 93068;
 
 	class GetDistance : public ::BehaviorDesigner::Runtime::Tasks::Action
 	{
 	public:
-		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x58
+		::BehaviorDesigner::Runtime::SharedFloat* StoreResult; // 0x58
 		::System::String* Target2AttachPoint; // 0x60
-		::BehaviorDesigner::Runtime::SharedFloat* StoreResult; // 0x68
-		::BehaviorDesigner::Runtime::SharedString* TargetAnchorName1; // 0x70
-		::System::String* Target1AttachPoint; // 0x78
-		::System::String* TargetTypeCustomKey1; // 0x80
-		::BehaviorDesigner::Runtime::SharedString* TargetAnchorName2; // 0x88
-		::System::String* TargetTypeCustomKey2; // 0x90
-		::MoleMole::AIMoveTargetType TargetType2; // 0x98
-		::MoleMole::AIMoveTargetType TargetType1; // 0x9C
+		::System::String* TargetTypeCustomKey1; // 0x68
+		::MoleMole::SharedGameEntity* SharedOwnerEntity; // 0x70
+		::BehaviorDesigner::Runtime::SharedString* TargetAnchorName1; // 0x78
+		::BehaviorDesigner::Runtime::SharedString* TargetAnchorName2; // 0x80
+		::System::String* TargetTypeCustomKey2; // 0x88
+		::System::String* Target1AttachPoint; // 0x90
+		::MoleMole::AIMoveTargetType TargetType1; // 0x98
+		::MoleMole::AIMoveTargetType TargetType2; // 0x9C
 
 		::System::Void _ctor()
 		{

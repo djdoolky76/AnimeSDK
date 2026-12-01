@@ -8,7 +8,7 @@ namespace System { class String; }
 
 namespace UnityEngine::UI::Extension
 {
-	inline static constexpr unsigned int ImgTextFeature_ResolvedIconInfo_TypeDefinitionIndex = 40773;
+	inline static constexpr unsigned int ImgTextFeature_ResolvedIconInfo_TypeDefinitionIndex = 50351;
 
 	struct alignas(8) ImgTextFeature_ResolvedIconInfo
 	{

@@ -3,33 +3,33 @@
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int EntitySkillType_TypeDefinitionIndex = 76434;
+	inline static constexpr unsigned int EntitySkillType_TypeDefinitionIndex = 39176;
 
 	enum class EntitySkillType : ::System::Int32
 	{
-		CommonAid = 19,
-		None = 20,
-		Sp = 4,
-		Counter = 2,
-		Cannon = 9,
+		RandomSkill = 8,
 		Branch = 3,
+		NoEnergyPerfectSwitchAid = 18,
+		Rush = 1,
+		Shield = 10,
+		QTE = 6,
+		Field = 12,
+		BangbooAidSkill = 21,
+		Sp = 4,
+		MaxCount = 23,
 		Resonate = 11,
 		AssaultAid = 16,
-		QTE = 6,
-		RandomSkill = 8,
-		Shield = 10,
-		EvadeAid = 17,
-		MaxCount = 23,
+		Counter = 2,
+		Cannon = 9,
+		CommonAid = 19,
 		Evade = 7,
-		Rush = 1,
-		ChainAttack = 22,
-		Normal = 0,
-		BeHitAid = 14,
-		BangbooAidSkill = 21,
-		ExSp = 5,
-		NoEnergyPerfectSwitchAid = 18,
-		ExQTE = 13,
 		ParryAid = 15,
-		Field = 12,
+		ChainAttack = 22,
+		BeHitAid = 14,
+		EvadeAid = 17,
+		ExSp = 5,
+		ExQTE = 13,
+		None = 20,
+		Normal = 0,
 	};
 }

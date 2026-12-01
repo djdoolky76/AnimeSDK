@@ -3,7 +3,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int IDownloader_TypeDefinitionIndex = 8097;
+	inline static constexpr unsigned int IDownloader_TypeDefinitionIndex = 7977;
 
 	class IDownloader
 	{

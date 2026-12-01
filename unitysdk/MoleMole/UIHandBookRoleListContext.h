@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UIHANDBOOKROLELISTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x16EF49C0)
+#define MOLEMOLE_UIHANDBOOKROLELISTCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x19E56670)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHandBookRoleListContext_TypeDefinitionIndex = 52003;
+	inline static constexpr unsigned int UIHandBookRoleListContext_TypeDefinitionIndex = 84059;
 
 	class UIHandBookRoleListContext : public ::MoleMole::UIControllerContextBase
 	{

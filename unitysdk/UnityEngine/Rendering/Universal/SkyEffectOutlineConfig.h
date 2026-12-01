@@ -5,12 +5,12 @@
 
 namespace UnityEngine { class Material; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_SKYEFFECTOUTLINECONFIG_ISVALID_OFFSET UNITYSDK_OFFSET(0x1D459420)
-#define UNITYENGINE_RENDERING_UNIVERSAL_SKYEFFECTOUTLINECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1D4595B0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SKYEFFECTOUTLINECONFIG_ISVALID_OFFSET UNITYSDK_OFFSET(0x1E470890)
+#define UNITYENGINE_RENDERING_UNIVERSAL_SKYEFFECTOUTLINECONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1E470A20)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int SkyEffectOutlineConfig_TypeDefinitionIndex = 26604;
+	inline static constexpr unsigned int SkyEffectOutlineConfig_TypeDefinitionIndex = 28197;
 
 	class SkyEffectOutlineConfig : public ::System::Object
 	{

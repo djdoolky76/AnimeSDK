@@ -5,12 +5,12 @@
 
 namespace MiHoYo::SDK::Win { class LoginManager; }
 
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1E07CB20)
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS45_0__SHOWQRCODELOGINVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1E07CB30)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS45_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1F3130B0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS45_0__SHOWQRCODELOGINVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1F3130C0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass45_0_TypeDefinitionIndex = 20742;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass45_0_TypeDefinitionIndex = 21336;
 
 	class LoginManager___c__DisplayClass45_0 : public ::System::Object
 	{

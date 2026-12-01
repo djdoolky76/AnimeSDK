@@ -4,12 +4,12 @@
 
 namespace UnityEngine { class Transform; }
 
-#define PATHCREATION_EXAMPLES_GENERATEPATHEXAMPLE_START_OFFSET UNITYSDK_OFFSET(0x1F2326A0)
-#define PATHCREATION_EXAMPLES_GENERATEPATHEXAMPLE__CTOR_OFFSET UNITYSDK_OFFSET(0x1F232810)
+#define PATHCREATION_EXAMPLES_GENERATEPATHEXAMPLE_START_OFFSET UNITYSDK_OFFSET(0x20935250)
+#define PATHCREATION_EXAMPLES_GENERATEPATHEXAMPLE__CTOR_OFFSET UNITYSDK_OFFSET(0x209353C0)
 
 namespace PathCreation::Examples
 {
-	inline static constexpr unsigned int GeneratePathExample_TypeDefinitionIndex = 36121;
+	inline static constexpr unsigned int GeneratePathExample_TypeDefinitionIndex = 37038;
 
 	class GeneratePathExample : public ::UnityEngine::MonoBehaviour
 	{

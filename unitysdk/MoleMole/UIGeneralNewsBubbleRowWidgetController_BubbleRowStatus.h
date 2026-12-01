@@ -3,19 +3,19 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController_BubbleRowStatus_TypeDefinitionIndex = 80548;
+	inline static constexpr unsigned int UIGeneralNewsBubbleRowWidgetController_BubbleRowStatus_TypeDefinitionIndex = 82639;
 
 	enum class UIGeneralNewsBubbleRowWidgetController_BubbleRowStatus : ::System::Int32
 	{
-		FadeIn = 2,
-		FadeOutFinish = 4,
-		WaitForFadeIn = 0,
+		MovingWaitForFadein = 7,
 		WaitForMove = 3,
+		MovingWaitForFadeOut = 8,
+		FadeOutFinish = 4,
+		FadeIn = 2,
 		FadeInWaitMoving = 5,
 		FadeOut = 9,
-		Normal = 1,
-		MovingWaitForFadeOut = 8,
-		MovingWaitForFadein = 7,
 		Moving = 6,
+		Normal = 1,
+		WaitForFadeIn = 0,
 	};
 }

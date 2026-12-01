@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/IJGIBMLAOEG.h"
+#include "unitysdk/LKJFGCABNLJ.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_RABBATTLE3DCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x10D589A0)
+#define MOLEMOLE_RABBATTLE3DCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1D2C37E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int RABBattle3DContext_TypeDefinitionIndex = 57988;
+	inline static constexpr unsigned int RABBattle3DContext_TypeDefinitionIndex = 89298;
 
 	class RABBattle3DContext : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::IJGIBMLAOEG PageType; // 0x28
+		::LKJFGCABNLJ PageType; // 0x28
 
 		::System::Void _ctor()
 		{

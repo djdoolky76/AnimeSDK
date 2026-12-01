@@ -3,16 +3,16 @@
 
 namespace FluffyUnderware::Curvy::Controllers
 {
-	inline static constexpr unsigned int MotionConstraints_TypeDefinitionIndex = 37554;
+	inline static constexpr unsigned int MotionConstraints_TypeDefinitionIndex = 38517;
 
 	enum class MotionConstraints : ::System::Int32
 	{
-		FreezePositionZ = 4,
-		FreezeRotationY = 16,
-		FreezePositionX = 1,
-		FreezeRotationX = 8,
+		None = 0,
 		FreezePositionY = 2,
 		FreezeRotationZ = 32,
-		None = 0,
+		FreezeRotationY = 16,
+		FreezeRotationX = 8,
+		FreezePositionX = 1,
+		FreezePositionZ = 4,
 	};
 }

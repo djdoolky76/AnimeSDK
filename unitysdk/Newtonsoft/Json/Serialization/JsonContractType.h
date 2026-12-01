@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int JsonContractType_TypeDefinitionIndex = 7130;
+	inline static constexpr unsigned int JsonContractType_TypeDefinitionIndex = 7135;
 
 	enum class JsonContractType : ::System::Int32
 	{

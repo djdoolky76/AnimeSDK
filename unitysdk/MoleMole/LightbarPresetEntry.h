@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ValueType.h"
 
-#define MOLEMOLE_LIGHTBARPRESETENTRY_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x162D2420)
+#define MOLEMOLE_LIGHTBARPRESETENTRY_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1954AF70)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int LightbarPresetEntry_TypeDefinitionIndex = 59530;
+	inline static constexpr unsigned int LightbarPresetEntry_TypeDefinitionIndex = 77855;
 
 	struct alignas(4) LightbarPresetEntry
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_FOGMASKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1C97C200)
+#define UNITYENGINE_RENDERING_UNIVERSAL_FOGMASKCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7DF80)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int FogMaskConfig_TypeDefinitionIndex = 26952;
+	inline static constexpr unsigned int FogMaskConfig_TypeDefinitionIndex = 27081;
 
 	class FogMaskConfig : public ::System::Object
 	{

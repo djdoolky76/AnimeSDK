@@ -4,7 +4,7 @@
 
 namespace UnityEngine::InputSystem::GamepadEx
 {
-	inline static constexpr unsigned int TriggerEffectVibrationParam_TypeDefinitionIndex = 37742;
+	inline static constexpr unsigned int TriggerEffectVibrationParam_TypeDefinitionIndex = 38660;
 
 	struct alignas(4) TriggerEffectVibrationParam
 	{

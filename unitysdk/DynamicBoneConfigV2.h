@@ -5,31 +5,31 @@
 
 namespace UnityEngine { class AnimationCurve; }
 
-#define DYNAMICBONECONFIGV2_DEEPCOPY_OFFSET UNITYSDK_OFFSET(0x1F9A8AB0)
-#define DYNAMICBONECONFIGV2__CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A8ED0)
-#define DYNAMICBONECONFIGV2__DEEPCOPY_G__COPY_16_0_OFFSET UNITYSDK_OFFSET(0x1F9A8FC0)
+#define DYNAMICBONECONFIGV2_DEEPCOPY_OFFSET UNITYSDK_OFFSET(0x2112EEB0)
+#define DYNAMICBONECONFIGV2__CTOR_OFFSET UNITYSDK_OFFSET(0x2112F2D0)
+#define DYNAMICBONECONFIGV2__DEEPCOPY_G__COPY_16_0_OFFSET UNITYSDK_OFFSET(0x2112F3C0)
 
-inline static constexpr unsigned int DynamicBoneConfigV2_TypeDefinitionIndex = 34861;
+inline static constexpr unsigned int DynamicBoneConfigV2_TypeDefinitionIndex = 35769;
 
 class DynamicBoneConfigV2 : public ::System::Object
 {
 public:
-	::UnityEngine::AnimationCurve* m_InertDistrib; // 0x10
-	::UnityEngine::AnimationCurve* m_ElasticityDistrib; // 0x18
-	::UnityEngine::AnimationCurve* m_FrictionDistrib; // 0x20
-	::UnityEngine::AnimationCurve* m_RadiusDistrib; // 0x28
-	::UnityEngine::AnimationCurve* m_DampingDistrib; // 0x30
-	::UnityEngine::AnimationCurve* m_StiffnessDistrib; // 0x38
-	::System::Single m_Radius; // 0x40
-	::UnityEngine::Vector3 m_Gravity; // 0x44
-	::UnityEngine::Vector3 m_EndOffset; // 0x50
-	::System::Single m_Inert; // 0x5C
-	::System::Single m_Friction; // 0x60
-	::System::Single m_Stiffness; // 0x64
-	::UnityEngine::Vector3 m_Force; // 0x68
-	::System::Single m_EndLength; // 0x74
-	::System::Single m_Elasticity; // 0x78
-	::System::Single m_Damping; // 0x7C
+	::UnityEngine::AnimationCurve* m_RadiusDistrib; // 0x10
+	::UnityEngine::AnimationCurve* m_DampingDistrib; // 0x18
+	::UnityEngine::AnimationCurve* m_StiffnessDistrib; // 0x20
+	::UnityEngine::AnimationCurve* m_ElasticityDistrib; // 0x28
+	::UnityEngine::AnimationCurve* m_InertDistrib; // 0x30
+	::UnityEngine::AnimationCurve* m_FrictionDistrib; // 0x38
+	::System::Single m_EndLength; // 0x40
+	::System::Single m_Radius; // 0x44
+	::System::Single m_Inert; // 0x48
+	::System::Single m_Damping; // 0x4C
+	::System::Single m_Friction; // 0x50
+	::UnityEngine::Vector3 m_Force; // 0x54
+	::UnityEngine::Vector3 m_EndOffset; // 0x60
+	::System::Single m_Stiffness; // 0x6C
+	::System::Single m_Elasticity; // 0x70
+	::UnityEngine::Vector3 m_Gravity; // 0x74
 
 	::System::Void _ctor()
 	{

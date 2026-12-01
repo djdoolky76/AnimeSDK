@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SettingsTriState_TypeDefinitionIndex = 38220;
+	inline static constexpr unsigned int SettingsTriState_TypeDefinitionIndex = 39140;
 
 	enum class SettingsTriState : ::System::Int32
 	{

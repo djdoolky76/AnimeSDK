@@ -6,75 +6,75 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 namespace UnityEngine { class Material; }
 
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_CLEARDUMMYCACHEDSHADERKEYWORDS_OFFSET UNITYSDK_OFFSET(0x1E8F2050)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_ENQUEUEGAMEPLAYKEYWORD_OFFSET UNITYSDK_OFFSET(0x1E8F0BA0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_ENQUEUEGAMEPLAYPENDINGKEYWORD_OFFSET UNITYSDK_OFFSET(0x1E8F1210)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_FLUSHGAMEPLAYKEYWORDS_OFFSET UNITYSDK_OFFSET(0x1E8F1410)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_RENTINNERKEYWORDDICT_OFFSET UNITYSDK_OFFSET(0x1E8F0FD0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_RENTOUTERKEYWORDDICT_OFFSET UNITYSDK_OFFSET(0x1E8F1A80)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_RETURNINNERKEYWORDDICT_OFFSET UNITYSDK_OFFSET(0x1E8F2730)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_RETURNOUTERKEYWORDDICT_OFFSET UNITYSDK_OFFSET(0x1E8F1C70)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_SETKEYWORDFORURP_OFFSET UNITYSDK_OFFSET(0x1E8F2850)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_SHOWGAMEPLAYKEYWORDSCACHERATE_OFFSET UNITYSDK_OFFSET(0x1E8F1E80)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_SHOWKEYWORDSCACHERATE_OFFSET UNITYSDK_OFFSET(0x1E8F2CB0)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_UPDATECACHEDKEYWORDSTATE_OFFSET UNITYSDK_OFFSET(0x1E8F1160)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1E8F2E80)
-#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F2E70)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_CLEARDUMMYCACHEDSHADERKEYWORDS_OFFSET UNITYSDK_OFFSET(0x1FFCBE30)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_ENQUEUEGAMEPLAYKEYWORD_OFFSET UNITYSDK_OFFSET(0x1FFCA980)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_ENQUEUEGAMEPLAYPENDINGKEYWORD_OFFSET UNITYSDK_OFFSET(0x1FFCAFF0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_FLUSHGAMEPLAYKEYWORDS_OFFSET UNITYSDK_OFFSET(0x1FFCB1F0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_RENTINNERKEYWORDDICT_OFFSET UNITYSDK_OFFSET(0x1FFCADB0)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_RENTOUTERKEYWORDDICT_OFFSET UNITYSDK_OFFSET(0x1FFCB860)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_RETURNINNERKEYWORDDICT_OFFSET UNITYSDK_OFFSET(0x1FFCC500)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_RETURNOUTERKEYWORDDICT_OFFSET UNITYSDK_OFFSET(0x1FFCBA50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_SETKEYWORDFORURP_OFFSET UNITYSDK_OFFSET(0x1FFCC620)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_SHOWGAMEPLAYKEYWORDSCACHERATE_OFFSET UNITYSDK_OFFSET(0x1FFCBC60)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_SHOWKEYWORDSCACHERATE_OFFSET UNITYSDK_OFFSET(0x1FFCCA80)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER_UPDATECACHEDKEYWORDSTATE_OFFSET UNITYSDK_OFFSET(0x1FFCAF40)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER__CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFCCC50)
+#define UNITYENGINE_RENDERING_UNIVERSAL_NAPKEYWORDMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1FFCCC40)
 
 namespace UnityEngine::Rendering::Universal
 {
-	inline static constexpr unsigned int NapKeyWordManager_TypeDefinitionIndex = 27055;
+	inline static constexpr unsigned int NapKeyWordManager_TypeDefinitionIndex = 27340;
 
 	class NapKeyWordManager : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet_s_GameplayKeywordLock()
-		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x24860);
-		}
 		static ::System::Collections::Generic::Stack_1<::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>** StaticGet_s_InnerKeywordDictPool()
 		{
-			return (::System::Collections::Generic::Stack_1<::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x24868);
-		}
-		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>** StaticGet_s_EngineKeywordsMap()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x24870);
+			return (::System::Collections::Generic::Stack_1<::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x25C50);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>** StaticGet_s_GameplayKeywordsMap()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x24878);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x25C58);
+		}
+		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>** StaticGet_s_EngineKeywordsMap()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x25C60);
+		}
+		static ::System::Object** StaticGet_s_GameplayKeywordLock()
+		{
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x25C68);
 		}
 		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>** StaticGet_s_GameplayPendingKeywords()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x24880);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x25C70);
 		}
 		static ::System::Collections::Generic::Stack_1<::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>*>** StaticGet_s_OuterKeywordDictPool()
 		{
-			return (::System::Collections::Generic::Stack_1<::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>*>**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x24888);
-		}
-		static ::System::Int64* StaticGet_s_CacheHitCount()
-		{
-			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7040);
-		}
-		static ::System::Int32* StaticGet_tickCount()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7048);
-		}
-		static ::System::Int32* StaticGet_s_GameplayTickCount()
-		{
-			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x704C);
+			return (::System::Collections::Generic::Stack_1<::System::Collections::Generic::Dictionary_2<::UnityEngine::Material*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Boolean>*>*>**)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x25C78);
 		}
 		static ::System::Int64* StaticGet_s_InvokeCount()
 		{
-			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7050);
-		}
-		static ::System::Int64* StaticGet_s_GameplayKeywordSetCount()
-		{
-			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7058);
+			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7650);
 		}
 		static ::System::Int64* StaticGet_s_GameplayInvokeCount()
 		{
-			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7060);
+			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7658);
+		}
+		static ::System::Int64* StaticGet_s_CacheHitCount()
+		{
+			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7660);
+		}
+		static ::System::Int64* StaticGet_s_GameplayKeywordSetCount()
+		{
+			return (::System::Int64*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7668);
+		}
+		static ::System::Int32* StaticGet_s_GameplayTickCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7670);
+		}
+		static ::System::Int32* StaticGet_tickCount()
+		{
+			return (::System::Int32*)Il2CppClass::FromTypeDefinitionIndex(NapKeyWordManager_TypeDefinitionIndex)->GetStaticField(0x7674);
 		}
 
 		::System::Void _ctor()

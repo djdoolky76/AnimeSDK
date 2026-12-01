@@ -6,7 +6,7 @@ namespace System { template <typename T> class Comparison_1; }
 
 namespace MiHoYo::SDK::ReporterUtil
 {
-	inline static constexpr unsigned int Analyzer_1___c_TypeDefinitionIndex = 35667;
+	inline static constexpr unsigned int Analyzer_1___c_TypeDefinitionIndex = 36582;
 
 	template <typename T>
 	class Analyzer_1___c : public ::System::Object

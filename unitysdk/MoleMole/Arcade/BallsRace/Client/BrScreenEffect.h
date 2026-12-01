@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace MoleMole::Arcade::BallsRace::Client
 {
-	inline static constexpr unsigned int BrScreenEffect_TypeDefinitionIndex = 95003;
+	inline static constexpr unsigned int BrScreenEffect_TypeDefinitionIndex = 98918;
 
 	struct alignas(8) BrScreenEffect
 	{

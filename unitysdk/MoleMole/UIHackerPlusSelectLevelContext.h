@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class ODCBCMEIOGG;
+class MDPKJKOEHJO;
 
-#define MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT_ONBACKSTREAMING_OFFSET UNITYSDK_OFFSET(0x1A27B500)
-#define MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1A27B570)
-#define MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT___BASE_ONBACKSTREAMING_OFFSET UNITYSDK_OFFSET(0x1A27B5C0)
+#define MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT_ONBACKSTREAMING_OFFSET UNITYSDK_OFFSET(0x1BA65720)
+#define MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x1BA65790)
+#define MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT___BASE_ONBACKSTREAMING_OFFSET UNITYSDK_OFFSET(0x1BA657E0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIHackerPlusSelectLevelContext_TypeDefinitionIndex = 79783;
+	inline static constexpr unsigned int UIHackerPlusSelectLevelContext_TypeDefinitionIndex = 70288;
 
 	class UIHackerPlusSelectLevelContext : public ::MoleMole::UIControllerContextBase
 	{
@@ -20,14 +20,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT__CTOR_OFFSET))(this);
 		}
 
-		::System::Void OnBackStreaming(::ODCBCMEIOGG* backBigScene)
+		::System::Void OnBackStreaming(::MDPKJKOEHJO* backBigScene)
 		{
-			return ((::System::Void(*)(::PVOID, ::ODCBCMEIOGG*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT_ONBACKSTREAMING_OFFSET))(this, backBigScene);
+			return ((::System::Void(*)(::PVOID, ::MDPKJKOEHJO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT_ONBACKSTREAMING_OFFSET))(this, backBigScene);
 		}
 
-		::System::Void __base_OnBackStreaming(::ODCBCMEIOGG* P0)
+		::System::Void __base_OnBackStreaming(::MDPKJKOEHJO* P0)
 		{
-			return ((::System::Void(*)(::PVOID, ::ODCBCMEIOGG*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT___BASE_ONBACKSTREAMING_OFFSET))(this, P0);
+			return ((::System::Void(*)(::PVOID, ::MDPKJKOEHJO*))((::PBYTE)hIl2Cpp + MOLEMOLE_UIHACKERPLUSSELECTLEVELCONTEXT___BASE_ONBACKSTREAMING_OFFSET))(this, P0);
 		}
 	};
 }

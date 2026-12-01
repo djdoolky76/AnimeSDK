@@ -6,12 +6,12 @@ namespace Cysharp::Threading::Tasks::Triggers { class AsyncDestroyTrigger; }
 namespace UnityEngine { class Component; }
 namespace UnityEngine { class GameObject; }
 
-#define CYSHARP_THREADING_TASKS_TRIGGERS_ASYNCTRIGGEREXTENSIONS_GETASYNCDESTROYTRIGGER_1_OFFSET UNITYSDK_OFFSET(0x1FF2F570)
-#define CYSHARP_THREADING_TASKS_TRIGGERS_ASYNCTRIGGEREXTENSIONS_GETASYNCDESTROYTRIGGER_OFFSET UNITYSDK_OFFSET(0x1FF2F530)
+#define CYSHARP_THREADING_TASKS_TRIGGERS_ASYNCTRIGGEREXTENSIONS_GETASYNCDESTROYTRIGGER_1_OFFSET UNITYSDK_OFFSET(0x2169CE50)
+#define CYSHARP_THREADING_TASKS_TRIGGERS_ASYNCTRIGGEREXTENSIONS_GETASYNCDESTROYTRIGGER_OFFSET UNITYSDK_OFFSET(0x2169CE10)
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int AsyncTriggerExtensions_TypeDefinitionIndex = 31380;
+	inline static constexpr unsigned int AsyncTriggerExtensions_TypeDefinitionIndex = 32288;
 
 	class AsyncTriggerExtensions : public ::System::Object
 	{

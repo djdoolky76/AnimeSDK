@@ -4,29 +4,29 @@
 
 namespace System { class Action; }
 
-#define MOLEMOLE_UIACTIVITYAETHERXROLEPOOLDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x13A16960)
-#define MOLEMOLE_UIACTIVITYAETHERXROLEPOOLDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x13A169A0)
-#define MOLEMOLE_UIACTIVITYAETHERXROLEPOOLDIALOGPOPWINDOWCONTROLLER___C__GETNEWBIECHOOSEAVATAR_B__12_1_OFFSET UNITYSDK_OFFSET(0x13A169C0)
-#define MOLEMOLE_UIACTIVITYAETHERXROLEPOOLDIALOGPOPWINDOWCONTROLLER___C__GETNEWBIECHOOSEAVATAR_B__12_3_OFFSET UNITYSDK_OFFSET(0x13A169B0)
+#define MOLEMOLE_UIACTIVITYAETHERXROLEPOOLDIALOGPOPWINDOWCONTROLLER___C__CCTOR_OFFSET UNITYSDK_OFFSET(0x1868AD10)
+#define MOLEMOLE_UIACTIVITYAETHERXROLEPOOLDIALOGPOPWINDOWCONTROLLER___C__CTOR_OFFSET UNITYSDK_OFFSET(0x1868AD50)
+#define MOLEMOLE_UIACTIVITYAETHERXROLEPOOLDIALOGPOPWINDOWCONTROLLER___C__GETNEWBIECHOOSEAVATAR_B__12_1_OFFSET UNITYSDK_OFFSET(0x1868AD70)
+#define MOLEMOLE_UIACTIVITYAETHERXROLEPOOLDIALOGPOPWINDOWCONTROLLER___C__GETNEWBIECHOOSEAVATAR_B__12_3_OFFSET UNITYSDK_OFFSET(0x1868AD60)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIActivityAetherXRolePoolDialogPopWindowController___c_TypeDefinitionIndex = 91664;
+	inline static constexpr unsigned int UIActivityAetherXRolePoolDialogPopWindowController___c_TypeDefinitionIndex = 44041;
 
 	class UIActivityAetherXRolePoolDialogPopWindowController___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__12_3()
-		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXRolePoolDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44CD0);
-		}
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXRolePoolDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44CD8);
+			return (::System::Object**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXRolePoolDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x449F0);
+		}
+		static ::System::Action** StaticGet___9__12_3()
+		{
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXRolePoolDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x449F8);
 		}
 		static ::System::Action** StaticGet___9__12_1()
 		{
-			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXRolePoolDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44CE0);
+			return (::System::Action**)Il2CppClass::FromTypeDefinitionIndex(UIActivityAetherXRolePoolDialogPopWindowController___c_TypeDefinitionIndex)->GetStaticField(0x44A00);
 		}
 
 		static ::System::Void _cctor()

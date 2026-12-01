@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int Tuple_6_TypeDefinitionIndex = 8086;
+	inline static constexpr unsigned int Tuple_6_TypeDefinitionIndex = 8034;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6>
 	struct alignas(8) Tuple_6

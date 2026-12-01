@@ -7,13 +7,13 @@ namespace System::Collections { class IEnumerator; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class Transform; }
 
-#define MOLEMOLE_MONOSUMMEREVENTSTARTTIP_JPPNEEBKNNE_OFFSET UNITYSDK_OFFSET(0x18106480)
-#define MOLEMOLE_MONOSUMMEREVENTSTARTTIP_RUN_OFFSET UNITYSDK_OFFSET(0x18106290)
-#define MOLEMOLE_MONOSUMMEREVENTSTARTTIP__CTOR_OFFSET UNITYSDK_OFFSET(0x18106510)
+#define MOLEMOLE_MONOSUMMEREVENTSTARTTIP_FDKIFGMEJEL_OFFSET UNITYSDK_OFFSET(0x1AD5A120)
+#define MOLEMOLE_MONOSUMMEREVENTSTARTTIP_RUN_OFFSET UNITYSDK_OFFSET(0x1AD59EF0)
+#define MOLEMOLE_MONOSUMMEREVENTSTARTTIP__CTOR_OFFSET UNITYSDK_OFFSET(0x1AD5A1B0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int MonoSummerEventStartTip_TypeDefinitionIndex = 55731;
+	inline static constexpr unsigned int MonoSummerEventStartTip_TypeDefinitionIndex = 51556;
 
 	class MonoSummerEventStartTip : public ::UnityEngine::MonoBehaviour
 	{
@@ -27,14 +27,14 @@ namespace MoleMole
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSUMMEREVENTSTARTTIP__CTOR_OFFSET))(this);
 		}
 
-		::System::Void Run(::System::Action* EJGDHCIBCJH)
+		::System::Void Run(::System::Action* FBOBPCBMJCP)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSUMMEREVENTSTARTTIP_RUN_OFFSET))(this, EJGDHCIBCJH);
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSUMMEREVENTSTARTTIP_RUN_OFFSET))(this, FBOBPCBMJCP);
 		}
 
-		::System::Collections::IEnumerator* JPPNEEBKNNE(::System::Action* EJGDHCIBCJH)
+		::System::Collections::IEnumerator* FDKIFGMEJEL(::System::Action* FBOBPCBMJCP)
 		{
-			return ((::System::Collections::IEnumerator*(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSUMMEREVENTSTARTTIP_JPPNEEBKNNE_OFFSET))(this, EJGDHCIBCJH);
+			return ((::System::Collections::IEnumerator*(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + MOLEMOLE_MONOSUMMEREVENTSTARTTIP_FDKIFGMEJEL_OFFSET))(this, FBOBPCBMJCP);
 		}
 	};
 }

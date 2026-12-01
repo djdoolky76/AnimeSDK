@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Net/Http/Headers/HttpHeaders.h"
 
-#define SYSTEM_NET_HTTP_HEADERS_HTTPRESPONSEHEADERS__CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE6FD0)
+#define SYSTEM_NET_HTTP_HEADERS_HTTPRESPONSEHEADERS__CTOR_OFFSET UNITYSDK_OFFSET(0x201E98F0)
 
 namespace System::Net::Http::Headers
 {
-	inline static constexpr unsigned int HttpResponseHeaders_TypeDefinitionIndex = 26088;
+	inline static constexpr unsigned int HttpResponseHeaders_TypeDefinitionIndex = 26914;
 
 	class HttpResponseHeaders : public ::System::Net::Http::Headers::HttpHeaders
 	{

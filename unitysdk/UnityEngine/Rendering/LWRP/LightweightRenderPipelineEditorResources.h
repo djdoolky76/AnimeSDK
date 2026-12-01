@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_RENDERING_LWRP_LIGHTWEIGHTRENDERPIPELINEEDITORRESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1719A0)
+#define UNITYENGINE_RENDERING_LWRP_LIGHTWEIGHTRENDERPIPELINEEDITORRESOURCES__CTOR_OFFSET UNITYSDK_OFFSET(0x1E7D4450)
 
 namespace UnityEngine::Rendering::LWRP
 {
-	inline static constexpr unsigned int LightweightRenderPipelineEditorResources_TypeDefinitionIndex = 26810;
+	inline static constexpr unsigned int LightweightRenderPipelineEditorResources_TypeDefinitionIndex = 27911;
 
 	class LightweightRenderPipelineEditorResources : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_FLOWCANVAS_NODES_LDSETINLEVELSTATEGROUPV2_STATEGROUPKEYVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x12B3D0D0)
+#define MOLEMOLE_FLOWCANVAS_NODES_LDSETINLEVELSTATEGROUPV2_STATEGROUPKEYVALUE__CTOR_OFFSET UNITYSDK_OFFSET(0x14EEC910)
 
 namespace MoleMole::FlowCanvas::Nodes
 {
-	inline static constexpr unsigned int LDSetInLevelStateGroupV2_StateGroupKeyValue_TypeDefinitionIndex = 54681;
+	inline static constexpr unsigned int LDSetInLevelStateGroupV2_StateGroupKeyValue_TypeDefinitionIndex = 40672;
 
 	class LDSetInLevelStateGroupV2_StateGroupKeyValue : public ::System::Object
 	{

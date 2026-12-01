@@ -12,11 +12,11 @@ namespace UnityEngine::Timeline::Comic::DataSplitter { class FloatSplitter; }
 namespace UnityEngine::Timeline::Comic::DataSplitter { class PageDataSplitter; }
 namespace UnityEngine::Timeline::Comic::DataSplitter { class StringSplitter; }
 
-#define MOLEMOLE_COMICCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x20022E50)
+#define MOLEMOLE_COMICCONFIG__CTOR_OFFSET UNITYSDK_OFFSET(0x2179F3F0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int ComicConfig_TypeDefinitionIndex = 32203;
+	inline static constexpr unsigned int ComicConfig_TypeDefinitionIndex = 33111;
 
 	class ComicConfig : public ::Sirenix::OdinInspector::SerializedScriptableObject
 	{

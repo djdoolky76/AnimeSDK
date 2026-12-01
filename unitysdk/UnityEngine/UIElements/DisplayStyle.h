@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int DisplayStyle_TypeDefinitionIndex = 27489;
+	inline static constexpr unsigned int DisplayStyle_TypeDefinitionIndex = 28383;
 
 	enum class DisplayStyle : ::System::Int32
 	{

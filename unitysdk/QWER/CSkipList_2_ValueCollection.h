@@ -7,7 +7,7 @@ namespace QWER { template <typename T1, typename T2> class CSkipList_2; }
 
 namespace QWER
 {
-	inline static constexpr unsigned int CSkipList_2_ValueCollection_TypeDefinitionIndex = 9133;
+	inline static constexpr unsigned int CSkipList_2_ValueCollection_TypeDefinitionIndex = 9157;
 
 	template <typename T1, typename T2>
 	class CSkipList_2_ValueCollection : public ::System::Object

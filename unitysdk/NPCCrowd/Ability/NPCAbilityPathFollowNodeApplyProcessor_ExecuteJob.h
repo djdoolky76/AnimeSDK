@@ -4,11 +4,11 @@
 #include "unitysdk/System/ValueType.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define NPCCROWD_ABILITY_NPCABILITYPATHFOLLOWNODEAPPLYPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x6808F0)
+#define NPCCROWD_ABILITY_NPCABILITYPATHFOLLOWNODEAPPLYPROCESSOR_EXECUTEJOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x5C8430)
 
 namespace NPCCrowd::Ability
 {
-	inline static constexpr unsigned int NPCAbilityPathFollowNodeApplyProcessor_ExecuteJob_TypeDefinitionIndex = 67967;
+	inline static constexpr unsigned int NPCAbilityPathFollowNodeApplyProcessor_ExecuteJob_TypeDefinitionIndex = 75293;
 
 	struct alignas(8) NPCAbilityPathFollowNodeApplyProcessor_ExecuteJob
 	{

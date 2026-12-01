@@ -2,19 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UISCARYNIGHTRECOMMENDPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15C68A40)
+#define MOLEMOLE_UISCARYNIGHTRECOMMENDPAGECONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x18714600)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIScaryNightRecommendPageController_Context_TypeDefinitionIndex = 71012;
+	inline static constexpr unsigned int UIScaryNightRecommendPageController_Context_TypeDefinitionIndex = 96136;
 
 	class UIScaryNightRecommendPageController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Boolean OnlyShowSelectIndex; // 0x28
-		::System::Byte _padding0[0x3];
+		::System::Int32 SelectBuildIndex; // 0x28
 		::System::Int32 SelectAvatarIndex; // 0x2C
-		::System::Int32 SelectBuildIndex; // 0x30
+		::System::Boolean OnlyShowSelectIndex; // 0x30
 
 		::System::Void _ctor()
 		{

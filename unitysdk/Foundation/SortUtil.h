@@ -4,7 +4,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int SortUtil_TypeDefinitionIndex = 70579;
+	inline static constexpr unsigned int SortUtil_TypeDefinitionIndex = 59985;
 
 	class SortUtil : public ::System::Object
 	{

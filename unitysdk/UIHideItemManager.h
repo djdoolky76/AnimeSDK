@@ -4,7 +4,7 @@
 #include "unitysdk/MonoUIHideItem_ShowStatus.h"
 #include "unitysdk/System/Object.h"
 
-class GOAJFEFIODL;
+class MDHLGOFMDCE;
 class MonoUIHideItem;
 namespace MoleMole::Config { class AnimatorZoneHideUI; }
 namespace System { class Action; }
@@ -13,31 +13,31 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define UIHIDEITEMMANAGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1C1F3300)
-#define UIHIDEITEMMANAGER_HANDLESETUPUIANIMLENGTHMAX_OFFSET UNITYSDK_OFFSET(0x1C1F4260)
-#define UIHIDEITEMMANAGER_HANDLESETUPUIFINISHCB_OFFSET UNITYSDK_OFFSET(0x1C1F4300)
-#define UIHIDEITEMMANAGER_INTERRUPTSETUPUIBYTYPE_OFFSET UNITYSDK_OFFSET(0x1C1F5DE0)
-#define UIHIDEITEMMANAGER_INTERRUPTSETUPUI_OFFSET UNITYSDK_OFFSET(0x1C1F5A30)
-#define UIHIDEITEMMANAGER_ISITEMSHOW_OFFSET UNITYSDK_OFFSET(0x1C1F61D0)
-#define UIHIDEITEMMANAGER_POP_OFFSET UNITYSDK_OFFSET(0x1C1F37F0)
-#define UIHIDEITEMMANAGER_PUSH_OFFSET UNITYSDK_OFFSET(0x1C1F3490)
-#define UIHIDEITEMMANAGER_RESETHIDEITEMS_OFFSET UNITYSDK_OFFSET(0x1C1F6300)
-#define UIHIDEITEMMANAGER_SETUPUIBYACTION_OFFSET UNITYSDK_OFFSET(0x1C1F4B20)
-#define UIHIDEITEMMANAGER_SETUPUIBYZONE_OFFSET UNITYSDK_OFFSET(0x1C1F5930)
-#define UIHIDEITEMMANAGER_SETUPUI_1_OFFSET UNITYSDK_OFFSET(0x1C1F43D0)
-#define UIHIDEITEMMANAGER_SETUPUI_2_OFFSET UNITYSDK_OFFSET(0x1C1F4BC0)
-#define UIHIDEITEMMANAGER_SETUPUI_OFFSET UNITYSDK_OFFSET(0x1C1F3A20)
-#define UIHIDEITEMMANAGER_TRYGETHIDEITEM_OFFSET UNITYSDK_OFFSET(0x1C1F6740)
-#define UIHIDEITEMMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x1C1F3400)
+#define UIHIDEITEMMANAGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x18055900)
+#define UIHIDEITEMMANAGER_HANDLESETUPUIANIMLENGTHMAX_OFFSET UNITYSDK_OFFSET(0x18056860)
+#define UIHIDEITEMMANAGER_HANDLESETUPUIFINISHCB_OFFSET UNITYSDK_OFFSET(0x18056900)
+#define UIHIDEITEMMANAGER_INTERRUPTSETUPUIBYTYPE_OFFSET UNITYSDK_OFFSET(0x180583D0)
+#define UIHIDEITEMMANAGER_INTERRUPTSETUPUI_OFFSET UNITYSDK_OFFSET(0x18058020)
+#define UIHIDEITEMMANAGER_ISITEMSHOW_OFFSET UNITYSDK_OFFSET(0x180587C0)
+#define UIHIDEITEMMANAGER_POP_OFFSET UNITYSDK_OFFSET(0x18055DF0)
+#define UIHIDEITEMMANAGER_PUSH_OFFSET UNITYSDK_OFFSET(0x18055A90)
+#define UIHIDEITEMMANAGER_RESETHIDEITEMS_OFFSET UNITYSDK_OFFSET(0x180588F0)
+#define UIHIDEITEMMANAGER_SETUPUIBYACTION_OFFSET UNITYSDK_OFFSET(0x18057120)
+#define UIHIDEITEMMANAGER_SETUPUIBYZONE_OFFSET UNITYSDK_OFFSET(0x18057F20)
+#define UIHIDEITEMMANAGER_SETUPUI_1_OFFSET UNITYSDK_OFFSET(0x180569D0)
+#define UIHIDEITEMMANAGER_SETUPUI_2_OFFSET UNITYSDK_OFFSET(0x180571C0)
+#define UIHIDEITEMMANAGER_SETUPUI_OFFSET UNITYSDK_OFFSET(0x18056020)
+#define UIHIDEITEMMANAGER_TRYGETHIDEITEM_OFFSET UNITYSDK_OFFSET(0x18058D30)
+#define UIHIDEITEMMANAGER__CTOR_OFFSET UNITYSDK_OFFSET(0x18055A00)
 
-inline static constexpr unsigned int UIHideItemManager_TypeDefinitionIndex = 70397;
+inline static constexpr unsigned int UIHideItemManager_TypeDefinitionIndex = 63216;
 
 class UIHideItemManager : public ::System::Object
 {
 public:
 	static ::UIHideItemManager** StaticGet__instance()
 	{
-		return (::UIHideItemManager**)Il2CppClass::FromTypeDefinitionIndex(UIHideItemManager_TypeDefinitionIndex)->GetStaticField(0x494A0);
+		return (::UIHideItemManager**)Il2CppClass::FromTypeDefinitionIndex(UIHideItemManager_TypeDefinitionIndex)->GetStaticField(0x47F30);
 	}
 	// static const ::System::String* HIDE_UI_ZONE_SETUP_TAG; // 0x0
 	::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::MonoUIHideItem*>*>* _itemDic; // 0x10
@@ -84,9 +84,9 @@ public:
 		return ((::System::Void(*)(::PVOID, ::MonoUIHideItem_HandleSource, ::System::String*, ::MonoUIHideItem_ShowStatus, ::System::Boolean, ::System::Collections::Generic::List_1<::System::String*>*, ::System::Int32, ::System::Action*))((::PBYTE)hIl2Cpp + UIHIDEITEMMANAGER_SETUPUI_1_OFFSET))(this, handleSource, setupTag, showStatus, ignoreAnimation, uiTags, priority, setupFinishCB);
 	}
 
-	::System::Void SetupUIByAction(::GOAJFEFIODL* setupUIAction, ::System::Action* setupFinishCB)
+	::System::Void SetupUIByAction(::MDHLGOFMDCE* setupUIAction, ::System::Action* setupFinishCB)
 	{
-		return ((::System::Void(*)(::PVOID, ::GOAJFEFIODL*, ::System::Action*))((::PBYTE)hIl2Cpp + UIHIDEITEMMANAGER_SETUPUIBYACTION_OFFSET))(this, setupUIAction, setupFinishCB);
+		return ((::System::Void(*)(::PVOID, ::MDHLGOFMDCE*, ::System::Action*))((::PBYTE)hIl2Cpp + UIHIDEITEMMANAGER_SETUPUIBYACTION_OFFSET))(this, setupUIAction, setupFinishCB);
 	}
 
 	::System::Void SetupUI_2(::MonoUIHideItem_HandleSource handleSource, ::System::String* setupTag, ::System::Int32 priority, ::System::Collections::Generic::List_1<::System::String*>* showTags, ::System::Collections::Generic::List_1<::System::String*>* hideTags, ::System::Collections::Generic::List_1<::System::String*>* highlightTags, ::System::Boolean ignoreAnimation, ::System::Action* setupFinishCB)

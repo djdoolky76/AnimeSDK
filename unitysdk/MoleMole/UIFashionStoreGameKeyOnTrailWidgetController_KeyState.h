@@ -3,12 +3,12 @@
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIFashionStoreGameKeyOnTrailWidgetController_KeyState_TypeDefinitionIndex = 89254;
+	inline static constexpr unsigned int UIFashionStoreGameKeyOnTrailWidgetController_KeyState_TypeDefinitionIndex = 65408;
 
 	enum class UIFashionStoreGameKeyOnTrailWidgetController_KeyState : ::System::Int32
 	{
-		Handled = 2,
-		Empty = 0,
 		NotHandled = 1,
+		Empty = 0,
+		Handled = 2,
 	};
 }

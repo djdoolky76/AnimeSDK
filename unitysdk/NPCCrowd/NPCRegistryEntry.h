@@ -4,12 +4,12 @@
 #include "unitysdk/NPCCrowd/EDynamicUnloadPriority.h"
 #include "unitysdk/System/ValueType.h"
 
-class EGOJNNIFDJJ;
-class GKMJINDLJMI;
+class IHPIAEEIKIC;
+class MMOPEGONCLP;
 
 namespace NPCCrowd
 {
-	inline static constexpr unsigned int NPCRegistryEntry_TypeDefinitionIndex = 58189;
+	inline static constexpr unsigned int NPCRegistryEntry_TypeDefinitionIndex = 57699;
 
 	struct alignas(8) NPCRegistryEntry
 	{
@@ -25,7 +25,7 @@ namespace NPCCrowd
 		::System::Byte _padding1[0x4];
 		::System::UInt64 registerOrderSeq; // 0x40
 		::System::UInt64 backStageOrderSeq; // 0x48
-		::GKMJINDLJMI* cachedBuilderComp; // 0x50
-		::EGOJNNIFDJJ* cachedMemberComp; // 0x58
+		::IHPIAEEIKIC* cachedBuilderComp; // 0x50
+		::MMOPEGONCLP* cachedMemberComp; // 0x58
 	};
 }

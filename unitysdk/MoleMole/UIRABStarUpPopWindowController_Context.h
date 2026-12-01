@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-class DCFKHKBLIMA;
+class AEBADJPENNG;
 namespace System { class Action; }
 
-#define MOLEMOLE_UIRABSTARUPPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x179A1AD0)
+#define MOLEMOLE_UIRABSTARUPPOPWINDOWCONTROLLER_CONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x172A1ED0)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIRABStarUpPopWindowController_Context_TypeDefinitionIndex = 44033;
+	inline static constexpr unsigned int UIRABStarUpPopWindowController_Context_TypeDefinitionIndex = 89778;
 
 	class UIRABStarUpPopWindowController_Context : public ::MoleMole::UIControllerContextBase
 	{
 	public:
-		::System::Action* OnConfirm; // 0x28
-		::DCFKHKBLIMA* BuddyData; // 0x30
+		::AEBADJPENNG* BuddyData; // 0x28
+		::System::Action* OnConfirm; // 0x30
 		::System::Int32 FromStar; // 0x38
 		::System::Int32 ToStar; // 0x3C
 

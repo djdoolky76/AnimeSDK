@@ -5,7 +5,7 @@
 
 namespace Foundation
 {
-	inline static constexpr unsigned int NativeMemoryRefEnumerator_1_TypeDefinitionIndex = 8819;
+	inline static constexpr unsigned int NativeMemoryRefEnumerator_1_TypeDefinitionIndex = 8952;
 
 	template <typename T>
 	struct alignas(8) NativeMemoryRefEnumerator_1

@@ -3,7 +3,7 @@
 
 namespace DG::Tweening
 {
-	inline static constexpr unsigned int UpdateType_TypeDefinitionIndex = 27978;
+	inline static constexpr unsigned int UpdateType_TypeDefinitionIndex = 28874;
 
 	enum class UpdateType : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MoleMole/UIControllerContextBase.h"
 
-#define MOLEMOLE_UITRIDICEORACLEMISSIONDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x15638B80)
+#define MOLEMOLE_UITRIDICEORACLEMISSIONDIALOGCONTEXT__CTOR_OFFSET UNITYSDK_OFFSET(0x12B49E10)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UITriDiceOracleMissionDialogContext_TypeDefinitionIndex = 71408;
+	inline static constexpr unsigned int UITriDiceOracleMissionDialogContext_TypeDefinitionIndex = 47355;
 
 	class UITriDiceOracleMissionDialogContext : public ::MoleMole::UIControllerContextBase
 	{

@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MAINCITYOBJECTLOOPSTATECONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0xFA84110)
+#define MAINCITYOBJECTLOOPSTATECONDITION__CTOR_OFFSET UNITYSDK_OFFSET(0x12570050)
 
-inline static constexpr unsigned int MainCityObjectLoopStateCondition_TypeDefinitionIndex = 90486;
+inline static constexpr unsigned int MainCityObjectLoopStateCondition_TypeDefinitionIndex = 92330;
 
 class MainCityObjectLoopStateCondition : public ::System::Object
 {
 public:
-	::System::Int32 nextStateID; // 0x10
+	::System::Int32 nextTime; // 0x10
 	::System::Int32 stateID; // 0x14
-	::System::Int32 nextTime; // 0x18
+	::System::Int32 nextStateID; // 0x18
 
 	::System::Void _ctor()
 	{

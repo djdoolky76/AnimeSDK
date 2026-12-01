@@ -5,7 +5,7 @@ namespace FlowCanvas { class FlowOutput; }
 
 namespace MoleMole::FlowCanvas
 {
-	inline static constexpr unsigned int ChessboardEventNode_1_TypeDefinitionIndex = 83730;
+	inline static constexpr unsigned int ChessboardEventNode_1_TypeDefinitionIndex = 95687;
 
 	template <typename T>
 	class ChessboardEventNode_1

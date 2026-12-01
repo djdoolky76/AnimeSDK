@@ -4,11 +4,11 @@
 
 namespace System { class Type; }
 
-#define SIRENIX_SERIALIZATION_GENERICCOLLECTIONFORMATTER_CANFORMAT_OFFSET UNITYSDK_OFFSET(0x1EBCD2D0)
+#define SIRENIX_SERIALIZATION_GENERICCOLLECTIONFORMATTER_CANFORMAT_OFFSET UNITYSDK_OFFSET(0x202AB1A0)
 
 namespace Sirenix::Serialization
 {
-	inline static constexpr unsigned int GenericCollectionFormatter_TypeDefinitionIndex = 7473;
+	inline static constexpr unsigned int GenericCollectionFormatter_TypeDefinitionIndex = 7478;
 
 	class GenericCollectionFormatter : public ::System::Object
 	{

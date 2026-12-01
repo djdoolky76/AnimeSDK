@@ -12,20 +12,20 @@ namespace UnityEngine::NAPRenderPipeline0 { class ProfilingSampler; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 namespace UnityEngine::Rendering::Universal { class VolumetricCloudConfig; }
 
-#define VOLUMETRICCLOUDBLITPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E17C890)
-#define VOLUMETRICCLOUDBLITPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1E17CC60)
-#define VOLUMETRICCLOUDBLITPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1E17C790)
-#define VOLUMETRICCLOUDBLITPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1E17C680)
-#define VOLUMETRICCLOUDBLITPASS___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1E17CCB0)
+#define VOLUMETRICCLOUDBLITPASS_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1F6E7C90)
+#define VOLUMETRICCLOUDBLITPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1F6E8060)
+#define VOLUMETRICCLOUDBLITPASS_SETUP_OFFSET UNITYSDK_OFFSET(0x1F6E7B90)
+#define VOLUMETRICCLOUDBLITPASS__CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E7A80)
+#define VOLUMETRICCLOUDBLITPASS___BASE_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1F6E80B0)
 
-inline static constexpr unsigned int VolumetricCloudBlitPass_TypeDefinitionIndex = 27205;
+inline static constexpr unsigned int VolumetricCloudBlitPass_TypeDefinitionIndex = 27379;
 
 class VolumetricCloudBlitPass : public ::UnityEngine::NAPRenderPipeline0::ScriptableRenderPass
 {
 public:
-	::UnityEngine::Material* cloudSampleMat; // 0xA8
+	::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_Sampler; // 0xA8
 	::UnityEngine::Rendering::Universal::VolumetricCloudConfig* m_CloudConfig; // 0xB0
-	::UnityEngine::NAPRenderPipeline0::ProfilingSampler* m_Sampler; // 0xB8
+	::UnityEngine::Material* cloudSampleMat; // 0xB8
 	::System::Boolean m_NeedVolumetricCloudBlit; // 0xC0
 	::System::Boolean m_NeedVolumetricMistBlit; // 0xC1
 

@@ -3,11 +3,11 @@
 #include "unitysdk/Foundation/AssetPath.h"
 #include "unitysdk/System/Object.h"
 
-#define NPCCROWD_ACCESSORIES_NPCACCESSORYMDBPOSE__CTOR_OFFSET UNITYSDK_OFFSET(0x10694EA0)
+#define NPCCROWD_ACCESSORIES_NPCACCESSORYMDBPOSE__CTOR_OFFSET UNITYSDK_OFFSET(0x117F1630)
 
 namespace NPCCrowd::Accessories
 {
-	inline static constexpr unsigned int NPCAccessoryMDBPose_TypeDefinitionIndex = 52269;
+	inline static constexpr unsigned int NPCAccessoryMDBPose_TypeDefinitionIndex = 59324;
 
 	class NPCAccessoryMDBPose : public ::System::Object
 	{

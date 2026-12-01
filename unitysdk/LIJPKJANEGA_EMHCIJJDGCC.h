@@ -1,0 +1,34 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/GAJKHNMLFAG_HBMNEJHODFP.h"
+#include "unitysdk/System/Object.h"
+
+class APHDOOFNPNJ;
+class GAJKHNMLFAG;
+
+#define LIJPKJANEGA_EMHCIJJDGCC_ABICFEALMFH_OFFSET UNITYSDK_OFFSET(0x131BF5C0)
+#define LIJPKJANEGA_EMHCIJJDGCC_OPICJKPLCEM_OFFSET UNITYSDK_OFFSET(0x131BF5E0)
+#define LIJPKJANEGA_EMHCIJJDGCC__CTOR_OFFSET UNITYSDK_OFFSET(0x131BF5B0)
+
+inline static constexpr unsigned int LIJPKJANEGA_EMHCIJJDGCC_TypeDefinitionIndex = 89829;
+
+class LIJPKJANEGA_EMHCIJJDGCC : public ::System::Object
+{
+public:
+	::GAJKHNMLFAG_HBMNEJHODFP AJNHCKDHPBB; // 0x10
+
+	::System::Void _ctor()
+	{
+		return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LIJPKJANEGA_EMHCIJJDGCC__CTOR_OFFSET))(this);
+	}
+
+	::System::Void ABICFEALMFH(::GAJKHNMLFAG* CKIBKCOOHPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::GAJKHNMLFAG*))((::PBYTE)hIl2Cpp + LIJPKJANEGA_EMHCIJJDGCC_ABICFEALMFH_OFFSET))(this, CKIBKCOOHPF);
+	}
+
+	::System::Void OPICJKPLCEM(::APHDOOFNPNJ* CKIBKCOOHPF)
+	{
+		return ((::System::Void(*)(::PVOID, ::APHDOOFNPNJ*))((::PBYTE)hIl2Cpp + LIJPKJANEGA_EMHCIJJDGCC_OPICJKPLCEM_OFFSET))(this, CKIBKCOOHPF);
+	}
+};

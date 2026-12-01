@@ -10,30 +10,29 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Collider; }
 namespace UnityEngine { class GameObject; }
 
-#define AKGAMEOBJENVIRONMENTDATA_ADDAKENVIRONMENT_OFFSET UNITYSDK_OFFSET(0x1FDD6190)
-#define AKGAMEOBJENVIRONMENTDATA_ADDHIGHESTPRIORITYENVIRONMENTSFROMPORTALS_OFFSET UNITYSDK_OFFSET(0x1FDD4F90)
-#define AKGAMEOBJENVIRONMENTDATA_ADDHIGHESTPRIORITYENVIRONMENTS_OFFSET UNITYSDK_OFFSET(0x1FDD5AE0)
-#define AKGAMEOBJENVIRONMENTDATA_AKENVIRONMENTBELONGSTOACTIVEPORTALS_OFFSET UNITYSDK_OFFSET(0x1FDD6410)
-#define AKGAMEOBJENVIRONMENTDATA_REMOVEAKENVIRONMENT_OFFSET UNITYSDK_OFFSET(0x1FDD6580)
-#define AKGAMEOBJENVIRONMENTDATA_REMOVEENVIRONMENT_OFFSET UNITYSDK_OFFSET(0x1FDD6110)
-#define AKGAMEOBJENVIRONMENTDATA_TRYADDENVIRONMENT_OFFSET UNITYSDK_OFFSET(0x1FDD5ED0)
-#define AKGAMEOBJENVIRONMENTDATA_UPDATEAUXSEND_OFFSET UNITYSDK_OFFSET(0x1FDD5DE0)
-#define AKGAMEOBJENVIRONMENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x1FDD6E20)
+#define AKGAMEOBJENVIRONMENTDATA_ADDAKENVIRONMENT_OFFSET UNITYSDK_OFFSET(0x21536EC0)
+#define AKGAMEOBJENVIRONMENTDATA_ADDHIGHESTPRIORITYENVIRONMENTSFROMPORTALS_OFFSET UNITYSDK_OFFSET(0x21535CC0)
+#define AKGAMEOBJENVIRONMENTDATA_ADDHIGHESTPRIORITYENVIRONMENTS_OFFSET UNITYSDK_OFFSET(0x21536810)
+#define AKGAMEOBJENVIRONMENTDATA_AKENVIRONMENTBELONGSTOACTIVEPORTALS_OFFSET UNITYSDK_OFFSET(0x21537140)
+#define AKGAMEOBJENVIRONMENTDATA_REMOVEAKENVIRONMENT_OFFSET UNITYSDK_OFFSET(0x215372B0)
+#define AKGAMEOBJENVIRONMENTDATA_REMOVEENVIRONMENT_OFFSET UNITYSDK_OFFSET(0x21536E40)
+#define AKGAMEOBJENVIRONMENTDATA_TRYADDENVIRONMENT_OFFSET UNITYSDK_OFFSET(0x21536C00)
+#define AKGAMEOBJENVIRONMENTDATA_UPDATEAUXSEND_OFFSET UNITYSDK_OFFSET(0x21536B10)
+#define AKGAMEOBJENVIRONMENTDATA__CTOR_OFFSET UNITYSDK_OFFSET(0x21537B50)
 
-inline static constexpr unsigned int AkGameObjEnvironmentData_TypeDefinitionIndex = 33334;
+inline static constexpr unsigned int AkGameObjEnvironmentData_TypeDefinitionIndex = 34242;
 
 class AkGameObjEnvironmentData : public ::System::Object
 {
 public:
 	::System::Collections::Generic::List_1<::AkEnvironment*>* activeEnvironmentsFromPortals; // 0x10
-	::System::Collections::Generic::List_1<::AkEnvironment*>* activeEnvironments; // 0x18
-	::System::Collections::Generic::List_1<::AkEnvironmentPortal*>* activePortals; // 0x20
-	::AkAuxSendArray* auxSendValues; // 0x28
-	::System::Boolean hasActivePortalListChanged; // 0x30
-	::System::Boolean hasSentZero; // 0x31
-	::System::Boolean hasEnvironmentListChanged; // 0x32
-	::System::Byte _padding0[0x1];
-	::UnityEngine::Vector3 lastPosition; // 0x34
+	::System::Collections::Generic::List_1<::AkEnvironmentPortal*>* activePortals; // 0x18
+	::AkAuxSendArray* auxSendValues; // 0x20
+	::System::Collections::Generic::List_1<::AkEnvironment*>* activeEnvironments; // 0x28
+	::UnityEngine::Vector3 lastPosition; // 0x30
+	::System::Boolean hasEnvironmentListChanged; // 0x3C
+	::System::Boolean hasActivePortalListChanged; // 0x3D
+	::System::Boolean hasSentZero; // 0x3E
 
 	::System::Void _ctor()
 	{

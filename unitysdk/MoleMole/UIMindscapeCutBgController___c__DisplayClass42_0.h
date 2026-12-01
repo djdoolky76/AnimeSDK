@@ -4,18 +4,18 @@
 
 namespace MoleMole { class UIMindscapeCutBgController; }
 
-#define MOLEMOLE_UIMINDSCAPECUTBGCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1961B370)
-#define MOLEMOLE_UIMINDSCAPECUTBGCONTROLLER___C__DISPLAYCLASS42_0__SETMASKBGSTATE_G__SETSTATE_0_OFFSET UNITYSDK_OFFSET(0x1961B380)
+#define MOLEMOLE_UIMINDSCAPECUTBGCONTROLLER___C__DISPLAYCLASS42_0__CTOR_OFFSET UNITYSDK_OFFSET(0x1C771070)
+#define MOLEMOLE_UIMINDSCAPECUTBGCONTROLLER___C__DISPLAYCLASS42_0__SETMASKBGSTATE_G__SETSTATE_0_OFFSET UNITYSDK_OFFSET(0x1C771080)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMindscapeCutBgController___c__DisplayClass42_0_TypeDefinitionIndex = 72894;
+	inline static constexpr unsigned int UIMindscapeCutBgController___c__DisplayClass42_0_TypeDefinitionIndex = 44876;
 
 	class UIMindscapeCutBgController___c__DisplayClass42_0 : public ::System::Object
 	{
 	public:
-		::MoleMole::UIMindscapeCutBgController* __4__this; // 0x10
-		::Il2CppArray<::System::Boolean>* tabState; // 0x18
+		::Il2CppArray<::System::Boolean>* tabState; // 0x10
+		::MoleMole::UIMindscapeCutBgController* __4__this; // 0x18
 
 		::System::Void _ctor()
 		{

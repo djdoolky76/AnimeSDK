@@ -5,18 +5,18 @@
 namespace MoleMole { class UIMainCityRewardTipsWidgetController; }
 namespace System { class Action; }
 
-#define MOLEMOLE_UIMAINCITYREWARDTIPSWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x17619650)
-#define MOLEMOLE_UIMAINCITYREWARDTIPSWIDGETCONTROLLER___C__DISPLAYCLASS13_0__PLAYREWARDFADEOUT_B__0_OFFSET UNITYSDK_OFFSET(0x17619660)
+#define MOLEMOLE_UIMAINCITYREWARDTIPSWIDGETCONTROLLER___C__DISPLAYCLASS13_0__CTOR_OFFSET UNITYSDK_OFFSET(0x18842370)
+#define MOLEMOLE_UIMAINCITYREWARDTIPSWIDGETCONTROLLER___C__DISPLAYCLASS13_0__PLAYREWARDFADEOUT_B__0_OFFSET UNITYSDK_OFFSET(0x18842380)
 
 namespace MoleMole
 {
-	inline static constexpr unsigned int UIMainCityRewardTipsWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 44064;
+	inline static constexpr unsigned int UIMainCityRewardTipsWidgetController___c__DisplayClass13_0_TypeDefinitionIndex = 55025;
 
 	class UIMainCityRewardTipsWidgetController___c__DisplayClass13_0 : public ::System::Object
 	{
 	public:
-		::System::Action* fadeOutCallback; // 0x10
-		::MoleMole::UIMainCityRewardTipsWidgetController* __4__this; // 0x18
+		::MoleMole::UIMainCityRewardTipsWidgetController* __4__this; // 0x10
+		::System::Action* fadeOutCallback; // 0x18
 
 		::System::Void _ctor()
 		{

@@ -4,11 +4,11 @@
 
 namespace System { class String; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYCAMERASTRETCH__CTOR_OFFSET UNITYSDK_OFFSET(0x16534B90)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCAMERASTRETCH__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB12640)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityCameraStretch_TypeDefinitionIndex = 71553;
+	inline static constexpr unsigned int ConfigEntityCameraStretch_TypeDefinitionIndex = 55414;
 
 	class ConfigEntityCameraStretch : public ::System::Object
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_GuestBindElements_TypeDefinitionIndex = 35856;
+	inline static constexpr unsigned int UIConstants_GuestBindElements_TypeDefinitionIndex = 36771;
 
 	class UIConstants_GuestBindElements : public ::System::Object
 	{

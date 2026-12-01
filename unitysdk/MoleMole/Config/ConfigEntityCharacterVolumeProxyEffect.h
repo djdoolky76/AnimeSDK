@@ -5,12 +5,12 @@
 
 namespace MoleMole::Config { class ScreenEffectFloat; }
 
-#define MOLEMOLE_CONFIG_CONFIGENTITYCHARACTERVOLUMEPROXYEFFECT_GETINDOORWEIGHT_OFFSET UNITYSDK_OFFSET(0x16534BA0)
-#define MOLEMOLE_CONFIG_CONFIGENTITYCHARACTERVOLUMEPROXYEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x16534C20)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCHARACTERVOLUMEPROXYEFFECT_GETINDOORWEIGHT_OFFSET UNITYSDK_OFFSET(0x1AB12950)
+#define MOLEMOLE_CONFIG_CONFIGENTITYCHARACTERVOLUMEPROXYEFFECT__CTOR_OFFSET UNITYSDK_OFFSET(0x1AB129D0)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigEntityCharacterVolumeProxyEffect_TypeDefinitionIndex = 61424;
+	inline static constexpr unsigned int ConfigEntityCharacterVolumeProxyEffect_TypeDefinitionIndex = 48575;
 
 	class ConfigEntityCharacterVolumeProxyEffect : public ::MoleMole::Config::ConfigEntityScreenEffectBase
 	{

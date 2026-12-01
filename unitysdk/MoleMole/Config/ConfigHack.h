@@ -15,11 +15,11 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace UnityEngine { class Gradient; }
 namespace UnityEngine { class Texture2D; }
 
-#define MOLEMOLE_CONFIG_CONFIGHACK__CTOR_OFFSET UNITYSDK_OFFSET(0x121C0020)
+#define MOLEMOLE_CONFIG_CONFIGHACK__CTOR_OFFSET UNITYSDK_OFFSET(0x1D1D6210)
 
 namespace MoleMole::Config
 {
-	inline static constexpr unsigned int ConfigHack_TypeDefinitionIndex = 79027;
+	inline static constexpr unsigned int ConfigHack_TypeDefinitionIndex = 69617;
 
 	class ConfigHack : public ::Foundation::MihoyoSerializedScriptableObject
 	{

@@ -5,7 +5,7 @@ namespace UnityEngine::UIElements { class IPanel; }
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int PanelChangedEventBase_1_TypeDefinitionIndex = 27568;
+	inline static constexpr unsigned int PanelChangedEventBase_1_TypeDefinitionIndex = 28462;
 
 	template <typename T>
 	class PanelChangedEventBase_1
